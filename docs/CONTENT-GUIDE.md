@@ -1,6 +1,6 @@
 # Content guide
 
-Status: draft 0.2, 2026-12-23 — not yet approved by the owner (gate G2)
+Status: version 1.0, approved by the owner on 2026-12-23 (gate G2). The owner's decisions of that day on points 26, 27 and 29 are recorded in section 17
 
 This is the manual for the agents that draft, check and translate pages, and the yardstick the owner reviews against. It applies [`PRD.md`](PRD.md) (sections 3 to 9) and [`PLAN.md`](PLAN.md) (section 7). Where it disagrees with the PRD, the PRD wins and this guide is wrong.
 
@@ -555,7 +555,7 @@ In the order of the content chain (`PLAN.md`, section 7). `<key>` is the page ke
 
 ## 17. Open points for the owner
 
-Each is a rule this draft assumed, or a place where the guide and the tools differ. The recommended answer is what the guide now says, unless the point says otherwise.
+Each is a rule the draft assumed, or a place where the guide and the tools differ. The owner approved the guide on 2026-12-23, so the recommended answer of each point is the rule, and what the guide says. Where a point left the answer to the owner, the decision is written under it. Where the tools do not yet do what a point says, that is a task for the plan, not an open question.
 
 **Template and lengths**
 
@@ -596,10 +596,10 @@ Each is a rule this draft assumed, or a place where the guide and the tools diff
 
 **Citations: translators and editions**
 
-26. Felix Genzmer translated a set of stanzas in the German *Edda* (section 11); `SOURCES.md` does not name him. May they be used? The year of his death is **to be verified**: 1959 was recalled in the session and has not been checked in any catalogue. *Recommended: the owner checks it against the public-domain rule (PRD, section 8); until then nothing of these stanzas is quoted or translated.*
-27. Kazimierz Brodziński translated poems V and VI of Lelewel's *Edda* of 1828; `SOURCES.md` names Lelewel alone. May they be quoted under his name? *Recommended: yes, once the owner has confirmed that the public-domain rule holds for him.*
+26. Felix Genzmer translated a set of stanzas in the German *Edda* (section 11); `SOURCES.md` does not name him. May they be used? The year of his death is **to be verified**: 1959 was recalled in the session and has not been checked in any catalogue. *Recommended: the owner checks it against the public-domain rule (PRD, section 8); until then nothing of these stanzas is quoted or translated.* **Decided by the owner, 2026-12-23:** Genzmer's stanzas are excluded. The book stays in use for the prose of Neckel and Niedner; the stanzas the note on its printed page 357 gives to Genzmer are never quoted, translated or used as evidence.
+27. Kazimierz Brodziński translated poems V and VI of Lelewel's *Edda* of 1828; `SOURCES.md` names Lelewel alone. May they be quoted under his name? *Recommended: yes, once the owner has confirmed that the public-domain rule holds for him.* **Decided by the owner, 2026-12-23:** yes; a quote from printed pages 33–45 names Brodziński as its translator.
 28. Extend `sources.yaml` to name the translator of a work or a range (*Eneida* 10–12, Lelewel's poems V and VI)? *Recommended: yes, before the first quote from such a part.*
-29. The scans of `metamorphoses-1`, `metamorphoses-2` and `plutarch-1` are reprints of 1951, 1958 and 1959, and Bulfinch's title page has no year. Keep them, or fetch other scans? *Recommended: the owner decides against the public-domain rule; this guide assumes nothing.*
+29. The scans of `metamorphoses-1`, `metamorphoses-2` and `plutarch-1` are reprints of 1951, 1958 and 1959, and Bulfinch's title page has no year. Keep them, or fetch other scans? *Recommended: the owner decides against the public-domain rule; this guide assumes nothing.* **Decided by the owner, 2026-12-23:** the four scans are replaced by scans of printings from before 1931 with a dated title page. Where no such scan is found, the volume is not quoted until the owner decides.
 30. `odyssey-1` lacks the English of *Odyssey* 9.76–104. Accept the gap? *Recommended: yes, until a page needs those lines.*
 31. Allow `fromImage` for the Greek pages of `hesiod-hymns` and `odyssey-2`, whose recognised text is noise? Today the mark is only for a volume without recognised text. *Recommended: yes, when the first original from them is cited.*
 
