@@ -41,7 +41,7 @@ domains:
     check:
       verdict: supported
       date: 2026-12-23
-      fingerprint: sha256:a6a72ae5004fd675
+      fingerprint: sha256:eab689a2f286f270
   - domain: thunder
     cites:
       - source: hesiod
@@ -109,7 +109,7 @@ domains:
     check:
       verdict: supported
       date: 2026-12-23
-      fingerprint: sha256:c5fe357734b78dbb
+      fingerprint: sha256:a0624d630740c893
   - domain: hospitality
     cites:
       - source: hesiod
@@ -218,7 +218,7 @@ symbols:
     check:
       verdict: supported
       date: 2026-12-23
-      fingerprint: sha256:aa697eb3fa7b15ce
+      fingerprint: sha256:6276de405e7d6608
 relatives:
   - id: parent-cronos
     kind: parent
@@ -393,7 +393,7 @@ relatives:
     check:
       verdict: supported
       date: 2026-12-23
-      fingerprint: sha256:a7bddffb5e8a5876
+      fingerprint: sha256:11de610b929315f4
   - id: consort-metis
     kind: consort
     name: { en: Metis }
@@ -733,9 +733,10 @@ relatives:
               dear mother, -white-armed Hera
           - text: to do pleasure to our dear father Zeus
     check:
-      verdict: supported
+      verdict: partly
+      note: "Not carried outright: that Zeus begot Hephaestus. In Iliad 1.571–578 Hephaestus calls Hera “my mother” and speaks of “our dear father Zeus”. “Father” alone does not settle birth in this book: Zeus is “their father” to all the gods together (1.533–534, scan page 69), and Hera, his sister and wife, addresses him as “Father Zeus” (5.757, scan pages 275 and 277). The cited lines carry what v-hephaestus-1 says (that he calls Zeus his father), and the relation “child” only by implication."
       date: 2026-12-23
-      fingerprint: sha256:288b0b295de372e2
+      fingerprint: sha256:9380281f2638a3c8
   - id: child-persephone
     kind: child
     name: { en: Persephone }
@@ -894,7 +895,7 @@ summary:
     check:
       verdict: supported
       date: 2026-12-23
-      fingerprint: sha256:6a0335a6768031e7
+      fingerprint: sha256:91563f55e022447b
   - id: s3
     text:
       en: His sister [[hera|Hera]] is his wife.
@@ -918,7 +919,7 @@ summary:
     check:
       verdict: supported
       date: 2026-12-23
-      fingerprint: sha256:cf619d40d0754e0c
+      fingerprint: sha256:61ff2c942e4bea0c
   - id: s4
     text:
       en: He reigns in the sky and holds the lightning and the thunderbolt.
@@ -947,7 +948,7 @@ summary:
     check:
       verdict: supported
       date: 2026-12-23
-      fingerprint: sha256:0d11b2b7116b5e9a
+      fingerprint: sha256:2958a91b7cc06ace
   - id: s5
     text:
       en: He overcomes his father Cronos by might and drives the Titans from heaven.
@@ -975,7 +976,7 @@ summary:
     check:
       verdict: supported
       date: 2026-12-23
-      fingerprint: sha256:7a71fc4b0660ea92
+      fingerprint: sha256:15fef76e608c53eb
 myths:
   - id: birth
     title:
@@ -1028,7 +1029,7 @@ myths:
         check:
           verdict: supported
           date: 2026-12-23
-          fingerprint: sha256:d342315812250bec
+          fingerprint: sha256:e425d638e95b8c9a
       - id: birth-3
         text:
           en:
@@ -1056,7 +1057,7 @@ myths:
         check:
           verdict: supported
           date: 2026-12-23
-          fingerprint: sha256:b78e883ddf13f6e0
+          fingerprint: sha256:0bc1a9ab2012299f
       - id: birth-4
         text:
           en:
@@ -1137,12 +1138,12 @@ myths:
         check:
           verdict: supported
           date: 2026-12-23
-          fingerprint: sha256:cde76cc6700e9bcf
+          fingerprint: sha256:29c079caed36ec17
         flags:
           - note: "The two cited passages name different givers of the stone. In Theogony 485–491 as stored, “she gave a great stone” follows sentences whose subject is Earth (“Thither came Earth … and hid him …; but to the … son of Heaven … she gave”). Apollodorus 1.1.7 says “Rhea wrapped a stone in swaddling clothes and gave it to Cronus”. The sentence is in the passive and names no giver, so both passages support it, but the reader is not told that they differ. Is that acceptable, or should the giver follow Hesiod, with Apollodorus as a variant (guide, section 7)?"
             by: checker
             date: 2026-12-23
-            status: open
+            status: resolved
       - id: birth-7
         text:
           en:
@@ -1217,7 +1218,7 @@ myths:
         check:
           verdict: supported
           date: 2026-12-23
-          fingerprint: sha256:ad0e7bab3c2ccd4a
+          fingerprint: sha256:10aac957b083d768
       - id: titans-8
         text:
           en: In gratitude they give him thunder, the thunderbolt and lightning.
@@ -1240,6 +1241,10 @@ myths:
                   "and gave him thunder and the glowing thunderbolt and lightning: for
                   before that, huge Earth had"
                 page: 173
+        check:
+          verdict: supported
+          date: 2026-12-23
+          fingerprint: sha256:46a97eeb02f6c0de
       - id: titans-2
         text:
           en: For ten full years the Titan gods fight the gods born of Rhea and Cronos.
@@ -1260,7 +1265,7 @@ myths:
         check:
           verdict: supported
           date: 2026-12-23
-          fingerprint: sha256:81cafd4273ecf2df
+          fingerprint: sha256:4c521a2d8f44b962
       - id: titans-9
         text:
           en:
@@ -1289,6 +1294,11 @@ myths:
                   with Obriareus and Cottus and Gyes, he bound them in cruel bonds, because
                   he was jealous of their exceeding manhood and comeliness and
                   great size
+        check:
+          verdict: partly
+          note: "Two things are not carried by the cited lines. (1) “each”: Theogony 147–152 says of the three “From their shoulders sprang an hundred arms” and uses “each” only of the fifty heads; that all alike have a hundred arms is said at 671–673 (scan page 185), which is not cited. (2) That Obriareus is Briareos: 147–152 prints “Briareos”, 617–623 prints “Obriareus”, each time beside Cottus and Gyes, and neither says that the two are one; it is implied only (see the open flag). The parents, the number of brothers and the names are carried."
+          date: 2026-12-23
+          fingerprint: sha256:0dc8d3ba1a280c28
         flags:
           - note:
               "Name form. The stored Theogony prints “Briareos” at 149, 714 and 817 and
@@ -1328,9 +1338,9 @@ myths:
                   Erebus beneath the earth
         check:
           verdict: partly
-          note: "Not carried by the cited lines: “out of their bonds”. Theogony 617–628 says that their father “bound them in cruel bonds” and made them live beneath the earth, and that the son of Cronos and the other gods born of Rhea “brought them up again to the light at Earth’s advising”; 664–670 says that Zeus “brought [them] up to the light from Erebus”. Neither passage says that the bonds were loosed; the cited lines only imply it. It is said in the speeches of Zeus and of Cottus between the two cited passages, at about lines 651–660 (scan page 183: “from your cruel bondage”, “from our merciless bonds”), which are not cited. The rest of the sentence is carried."
+          note: "Not carried by the cited lines: “the three”. Theogony 624–628 says that Zeus and the other gods “brought them up again to the light”, and 664–670 speaks of “those dread, mighty ones”; neither gives a number or a name. Who “they” are stands in 617–623 (“Obriareus and Cottus and Gyes”), which is cited on titans-9 and not here. The rest is carried: Earth’s advice, Zeus, the other gods born of Rhea, the light, beneath the earth."
           date: 2026-12-23
-          fingerprint: sha256:dfaacabaf112d88f
+          fingerprint: sha256:8331638bf5044f3e
       - id: titans-4
         text:
           en: Zeus then holds back his might no longer and comes from heaven and
@@ -1349,7 +1359,7 @@ myths:
         check:
           verdict: supported
           date: 2026-12-23
-          fingerprint: sha256:015edbe8ace268ba
+          fingerprint: sha256:9ebf0c05df6aeb2f
       - id: titans-5
         text:
           en:
@@ -1372,12 +1382,12 @@ myths:
         check:
           verdict: supported
           date: 2026-12-23
-          fingerprint: sha256:bfab8823eb87ff35
+          fingerprint: sha256:6f7f8cc3967bd371
         flags:
           - note: "The passage prints “Cottus and Briareos and Gyes”; titans-3 and titans-6 print “Obriareus”, as lines 617 and 734 do. No cited passage says that Briareos and Obriareus are one figure: the sequence of the story implies it, and the index of the edition equates them (“Obriareus (= Briareus, q.v.)”). Also, “These three” follows a sentence about Zeus (titans-4), two sentences after the three were named."
             by: checker
             date: 2026-12-23
-            status: open
+            status: resolved
       - id: titans-6
         text:
           en: By the counsel of Zeus the Titan gods are hidden in
@@ -1402,7 +1412,7 @@ myths:
         check:
           verdict: supported
           date: 2026-12-23
-          fingerprint: sha256:0ee75ee737e703a3
+          fingerprint: sha256:f3e853806595f9a5
   - id: typhoeus
     title:
       en: Typhoeus and the kingship of Zeus
@@ -1426,7 +1436,7 @@ myths:
         check:
           verdict: supported
           date: 2026-12-23
-          fingerprint: sha256:7e61170060197fc1
+          fingerprint: sha256:605034e401bcc920
       - id: typhoeus-2
         text:
           en: A hundred snake heads grow from his shoulders.
@@ -1479,7 +1489,7 @@ myths:
         check:
           verdict: supported
           date: 2026-12-23
-          fingerprint: sha256:a46d156c360c136b
+          fingerprint: sha256:6a8ffa7be218bfca
       - id: typhoeus-4
         text:
           en:
@@ -1517,7 +1527,7 @@ myths:
         check:
           verdict: supported
           date: 2026-12-23
-          fingerprint: sha256:8f6f1c78803d40df
+          fingerprint: sha256:e0c81022b0659131
       - id: typhoeus-6
         text:
           en: In his anger Zeus casts him into Tartarus.
@@ -1529,6 +1539,11 @@ myths:
             pages: [199]
             quotes:
               - text: And in the bitterness of his anger Zeus cast him into wide Tartarus
+        check:
+          verdict: partly
+          note: "Not carried by the cited line: who “him” is. Theogony 868 reads “And in the bitterness of his anger Zeus cast him into wide Tartarus”. That this is Typhoeus follows from 853–858, which is not cited here. The anger, Zeus and Tartarus are carried."
+          date: 2026-12-23
+          fingerprint: sha256:76307cc0099d08cb
       - id: titans-7
         text:
           en:
@@ -1550,7 +1565,7 @@ myths:
         check:
           verdict: supported
           date: 2026-12-23
-          fingerprint: sha256:b14750a0e15a85f9
+          fingerprint: sha256:87cbb6e890faad0c
       - id: typhoeus-7
         text:
           en: He then divides their honours among them.
@@ -1565,6 +1580,10 @@ myths:
                   the Titans, they pressed far-seeing Olympian Zeus to reign and to rule
                   over them, by Earth’s prompting. So he divided their dignities
                   amongst them
+        check:
+          verdict: supported
+          date: 2026-12-23
+          fingerprint: sha256:1876cb5fd0816f40
   - id: prometheus
     title:
       en: Prometheus, fire and Pandora
@@ -1598,7 +1617,7 @@ myths:
         check:
           verdict: supported
           date: 2026-12-23
-          fingerprint: sha256:f26c6d441a368093
+          fingerprint: sha256:e9276134524186f8
       - id: prometheus-2
         text:
           en: For Zeus he sets out the white bones, covered with shining fat.
@@ -1707,7 +1726,7 @@ myths:
         check:
           verdict: supported
           date: 2026-12-23
-          fingerprint: sha256:2249d92da5203d8c
+          fingerprint: sha256:710b199d8ea8d09b
       - id: prometheus-6
         text:
           en: She is called Pandora, because all who dwell on Olympus each give a gift.
@@ -1724,7 +1743,12 @@ myths:
         check:
           verdict: supported
           date: 2026-12-23
-          fingerprint: sha256:ea9a654c5e7470c2
+          fingerprint: sha256:1c5f517fa29940f1
+        flags:
+          - note: "Missing attribution. The sentence explains a name (“She is called Pandora, because …”). Guide, section 5, rule 2 of “When the sentence must name its source”: a sentence that gives an explanation or the meaning of a name says whose it is, whichever book it comes from. The explanation is Hesiod’s, in Works and Days 80–82, and the sentence does not say so."
+            by: checker
+            date: 2026-12-23
+            status: open
       - id: prometheus-7
         text:
           en:
@@ -1743,9 +1767,10 @@ myths:
                   her thought caused sorrow
               - text: and mischief to men
         check:
-          verdict: supported
+          verdict: partly
+          note: "Not carried: “what it holds”. Works and Days 90–99 says, after naming “ills and hard toil and heavy sicknesses”, that she “scattered all these”, and then that “Only Hope remained there … under the rim of the great jar”. So not everything in the jar is scattered, and the sentence, which excepts nothing, says more than the passage. The woman, the lid, the great jar and the sorrow of men are carried."
           date: 2026-12-23
-          fingerprint: sha256:728e87e818be6223
+          fingerprint: sha256:ffdb921f31ddefaf
       - id: prometheus-8
         text:
           en:
@@ -1808,7 +1833,7 @@ myths:
         check:
           verdict: supported
           date: 2026-12-23
-          fingerprint: sha256:5ee06b38879c6ef2
+          fingerprint: sha256:da75bb33b189a288
       - id: athena-2
         text:
           en:
@@ -1921,7 +1946,7 @@ myths:
         check:
           verdict: supported
           date: 2026-12-23
-          fingerprint: sha256:f784de987cb51abb
+          fingerprint: sha256:aa97ccb9102b7cb3
       - id: athena-7
         text:
           en: "[[hera|Hera]], angry with Zeus, bears Hephaestus without union with him."
@@ -1970,6 +1995,10 @@ myths:
               - text:
                   And Hephaestus, the famous Lame One, made Aglaea, youngest of the Graces,
                   his buxom wife
+        check:
+          verdict: supported
+          date: 2026-12-23
+          fingerprint: sha256:8012bca6a2950c48
   - id: thetis
     title:
       en: The promise to Thetis
@@ -1994,6 +2023,10 @@ myths:
             pages: [39]
             quotes:
               - text: of mighty strife and evil war, and drew them taut over both armies
+        check:
+          verdict: supported
+          date: 2026-12-23
+          fingerprint: sha256:9a229fea81635452
       - id: thetis-1
         text:
           en:
@@ -2015,7 +2048,7 @@ myths:
         check:
           verdict: supported
           date: 2026-12-23
-          fingerprint: sha256:33cb0ead07f8e44d
+          fingerprint: sha256:5ef3f32f24910482
       - id: thetis-2
         text:
           en: Zeus sits a long time in silence.
@@ -2031,7 +2064,7 @@ myths:
         check:
           verdict: supported
           date: 2026-12-23
-          fingerprint: sha256:ed57d54e65fa35e7
+          fingerprint: sha256:6c4aabf409bb2098
       - id: thetis-7
         text:
           en: He then says that Hera already blames him for helping the Trojans.
@@ -2046,6 +2079,10 @@ myths:
               - text:
                   Even now is she wont ever to upbraid me among the immortal gods, and to
                   declare that I give aid to the Trojans in battle
+        check:
+          verdict: supported
+          date: 2026-12-23
+          fingerprint: sha256:6ae602c24213443f
       - id: thetis-3
         text:
           en: He says that no word of his can be recalled once he bows his head to it.
@@ -2091,7 +2128,7 @@ myths:
         check:
           verdict: supported
           date: 2026-12-23
-          fingerprint: sha256:3f4415211bcdfc02
+          fingerprint: sha256:6c4e6ece817276bd
       - id: thetis-5
         text:
           en:
@@ -2176,7 +2213,7 @@ variants:
         check:
           verdict: supported
           date: 2026-12-23
-          fingerprint: sha256:483b5663518796ce
+          fingerprint: sha256:8891c5d02f5a5b06
   - id: v-lots
     of: typhoeus-7
     claims:
@@ -2208,12 +2245,12 @@ variants:
         check:
           verdict: supported
           date: 2026-12-23
-          fingerprint: sha256:0601ec4396665054
+          fingerprint: sha256:eb594099151e92d9
         flags:
           - note: "The casting of lots is told by Poseidon, in an angry speech to Iris in which he claims equal honour with Zeus (Iliad 15.184–199); the narrator does not tell it. “In the Iliad” is true, but the sentence reads as narration. Apollodorus 1.2.1, cited on v-lots-2, tells of the lots in his own voice. Should the sentence name the speaker?"
             by: checker
             date: 2026-12-23
-            status: open
+            status: resolved
       - id: v-lots-2
         text:
           en: Zeus wins the sky, Poseidon the sea and [[hades|Hades]] the murky darkness.
@@ -2240,7 +2277,7 @@ variants:
         check:
           verdict: supported
           date: 2026-12-23
-          fingerprint: sha256:e2a521d4e87ac838
+          fingerprint: sha256:44205b56fc6deadd
   - id: v-typhon
     of: typhoeus
     claims:
@@ -2267,9 +2304,10 @@ variants:
                   sickle from him severed the sinews of his hands and feet
                 page: 113
         check:
-          verdict: supported
+          verdict: partly
+          note: "Not carried by the cited lines: that Typhon is “the monster” of the page, Typhoeus (“there called Typhon”). Apollodorus 1.6.3 names only Typhon, a child of Earth and Tartarus, and does not mention the name Typhoeus; that the two are one is implied by the parents only. It is said outright in Frazer’s note on the same scan page 111, printed page 47 (“As to Typhon, or Typhoeus, as he is also called”), which is not cited. The cutting of the sinews of the hands and feet of Zeus is carried."
           date: 2026-12-23
-          fingerprint: sha256:a2da08599bf1a175
+          fingerprint: sha256:e222a464f0b36430
       - id: v-typhon-2
         text:
           en:
@@ -2293,7 +2331,7 @@ variants:
         check:
           verdict: supported
           date: 2026-12-23
-          fingerprint: sha256:7af6b0fa51864b80
+          fingerprint: sha256:3d3cd8d85eb13343
 flags:
   - note: "Relatives: the kind “consort” (heading “Consorts”, in Polish „Małżonkowie”) stands on ten relatives. The cited passages say “wife” or “married” of three only: Metis, Themis and Hera. Of the others they say that she bore him children (Eurynome), that he came to her bed or lay with her (Demeter, Mnemosyne), or that she “was joined in love” with him or went up into his bed (Leto, Maia, Semele, Alcmene). Guide, section 6: “Do not sharpen.” Is “Consorts” the right heading for all ten, and is „Małżonkowie” (spouses) the right Polish label?"
     by: checker
@@ -2306,4 +2344,4 @@ flags:
   - note: "Guide, section 3 (“Say who someone is at first mention”) and section 5 (every special term explained or linked): the page names without a word of introduction Prometheus (prometheus-1), Thetis (thetis-1), Obriareus, Cottus and Gyes (titans-3) and Aegipan (v-typhon-2), and the places Mecone (prometheus-1) and Othrys (titans-2). Earth and Heaven are said to be Rhea’s parents at their second mention (birth-3), not at their first (birth-2). The Trojans and the Achaeans (thetis-1) are not explained."
     by: checker
     date: 2026-12-23
-    status: open
+    status: resolved
