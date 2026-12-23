@@ -34,17 +34,18 @@ The `awk` line prints one scan page (here 88). `resolve` takes the address with 
 ## Steps
 
 1. Run the counts and note them for `search`. An existing evidence file is supplemented, never written anew: keep its ids and its story labels.
-2. Read every hit in context, the flagged ones too, and decide whether it is the god. Where the source has a continuous account (a poem, a chapter, an article), read it whole: the god is often only "he", "the father", a by-name.
-3. Keep a passage when it says something a page could state: a relation, a domain, a symbol, a by-name with its meaning, a deed, worship, a festival, a description, a disagreement. Skip oaths, formulas and bare mentions; record each by-name once.
+2. Read every hit in context, the flagged ones too, and decide whether it is the god. Where the source has a continuous account (a poem, a chapter, an article), read it whole: the god is often only "he", "the father", a by-name. The name map misses some places: compare the hits with the book's own index, and in a bilingual edition search the facing original too (recognised Latin prints "luppiter", "lovis"). Long pages are easier to read when you write a range of them to a scratch file.
+3. Keep a passage when it says something a page could state: a relation, a domain, a symbol, a by-name with its meaning, a deed, worship, a festival, a description, a disagreement. Skip oaths, formulas and bare mentions; record each by-name once. If only a footnote says that a figure or a by-name is the god, keep the passage with a note that says so; the footnote itself goes to `edition-notes`. If the lines name no god at all, keep it only when the scene leaves no doubt, and say so.
 4. Give a long story one entry per step, each with its own narrow address, pages, `says` and quote, and the same `story` label. Before you make a label, look for one in use:
    `grep -rhoE 'story: .*' evidence | sort | uniq -c`
 5. Write into `note` what the Drafter and the Checker will need:
    - who "he", "she" or "they" is, when the lines do not print the name: the nearest line that does, with its address and words;
    - who speaks, when a character says it, and to whom;
    - what a `variant` disagrees with; a damaged text; an address that you placed by reading.
-6. Copy quotes from the stored text exactly, errors included. Take the words that carry the fact, with subject and verb.
+6. Copy quotes from the stored text exactly, errors included. Take the words that carry the fact, with subject and verb. A quote starts and ends with a whole word: cut around a word broken at a line end, a printed line number or a marginal note, with two quotes if need be.
 7. Record under `silent` each topic you searched for and did not find.
-8. Set `coverage: full` only if every hit was read in context. Otherwise `partial`, and `unread` says exactly what was not read.
+8. Set `coverage: full` only if every hit was read in context. Otherwise `partial`, and `unread` says exactly what was not read. `full` speaks of hits, not of pages: write into `search` which pages without a hit you read and which you only searched.
+9. The topic `variant` stands on each passage that disagrees, with another source or within this one; the note names the other side.
 
 A complete file is not a long one: with hundreds of hits, 30 to 150 passages are usual.
 
@@ -61,7 +62,7 @@ You write `evidence/<pantheon>/<god>/<source>.yaml` for each source you were giv
 
 ## Must pass
 
-`node tools/evidence/check.ts evidence/<pantheon>/<god>/<source>.yaml` with 0 errors. Read every note it prints: "cannot be exact" means that you look at the page.
+`node tools/evidence/check.ts evidence/<pantheon>/<god>/<source>.yaml` with 0 errors. Read every note it prints: "cannot be exact" means that you look at the page. In `aeneid`, `fasti` and `metamorphoses` it stands on every passage, because the English lines are estimated: there you set each address by the facing Latin and look for the other notes among them. The check does not compare `says` or `names` with the page: that is your work.
 
 ## Report
 
@@ -71,7 +72,7 @@ Hits, read, kept, by topic · story labels, new ones marked · by-names · relat
 
 1. Count for every source: `node tools/sources/find.ts <pantheon>/<god> --count --content text`, and again with `--content notes`. Choose the sources with the table in `sources.md`.
 2. Divide them over agents, one writer per file. One large source is one agent's work; two or three small ones fit together. `prose-edda` and `juengere-edda` go to one agent, because the first is checked against the second. At most three agents run at once. How to start an agent: `.claude/skills/god-page/SKILL.md`.
-3. Give each agent the labels in use and, for stories you can foresee, the labels to use. Agents that work side by side cannot see each other's.
+3. Give each agent the labels in use and, for stories you can foresee, the labels to use, with a word on what each covers where two stories are alike. For a god with a counterpart, take the labels of the counterpart's `index.md`. Agents that work side by side cannot see each other's.
 4. When all have reported, make the labels one: list them with
    `grep -noE 'story: .*' evidence/<pantheon>/<god>/*.yaml`
    and read the passages before you call two stories the same. This is an edit of labels only.
