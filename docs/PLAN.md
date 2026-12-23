@@ -1,6 +1,6 @@
 # Build plan: Numina, built by AI agents
 
-Status: draft 0.1, 2026-12-23
+Status: draft 0.2, 2026-12-23
 
 This plan says how AI coding agents build the site described in [`PRD.md`](PRD.md), and what the owner does along the way. Phase 1 is planned in detail; phases 2 and 3 are outlined. The plan contains no code.
 
@@ -10,9 +10,10 @@ Everything here is Claude's proposal. Choices that belong to the owner are colle
 
 1. **Rules and checks first.** Before any feature, the repository gets a rules file for agents, automated checks and automatic deployment. Every later task is judged by those checks.
 2. **The books go into the repository.** The listed printings are fetched once and stored as text. Agents write from these files, never from memory, and a script confirms that every quoted passage really is in the book.
-3. **One god from start to finish.** Zeus goes through the whole chain (draft, pre-check, owner review, Polish, image, publication) before anything is scaled up. Jupiter and Odin follow, to prove the Roman and Norse cases.
-4. **Then scale.** The remaining site features and the other 39 gods proceed side by side, in batches that match the owner's review pace.
-5. **The owner approves at fixed gates.** Agents never approve anything.
+3. **One god from start to finish.** Zeus goes through the whole chain (draft, pre-check, owner review, Polish, image) before anything is scaled up. Jupiter and Odin follow, to prove the Roman and Norse cases.
+4. **Then scale.** The remaining site features and the other 39 gods proceed side by side, in rounds of four or five pages.
+5. **One release.** The public address shows a "coming soon" page until all 42 pages are approved. Then phase 1 goes public at once.
+6. **The owner approves at fixed gates.** Agents never approve anything.
 
 ## 2. How agents work
 
@@ -42,7 +43,7 @@ The work is cut into tasks (section 6). A task is sized for one agent session. T
 
 - **Sources only.** Statements about mythology come from the source library, never from the model's memory.
 - **Only the owner approves.** An agent records an approval only after the owner has given it in plain words.
-- **Nothing unapproved is public.** Drafts never appear on the public site.
+- **Nothing is public before the release.** Until the owner signs off phase 1, the public site is a "coming soon" page. Unapproved text never appears on the public site, before the release or after it.
 - **Protected files.** No change to `PRD.md`, to the list in `SOURCES.md` or to an approved text without the owner.
 - **Honest checks.** A failing check is fixed at its cause. Checks are not weakened, skipped or deleted to get a pass.
 - **No outside requests.** A page loads nothing from other servers: no trackers, analytics, outside fonts or script hosts.
@@ -89,13 +90,13 @@ tests/               tests for the site and for the tools
 
 | # | Milestone | Result | Owner gate |
 |---|---|---|---|
-| M0 | Groundwork | Rules file; an empty site in two languages is live; checks and deployment run | G1: the site address works |
+| M0 | Groundwork | Rules file; a "coming soon" page in two languages is live; checks and deployment run | G1: the site address works |
 | M1 | Source library | The listed books are in the repository as text and can be cited by passage | – |
 | M2 | Content model and checks | Page format, content checks, content guide, review sheets | G2: the content guide |
-| M3 | Pilot | Zeus is live in both languages, then Jupiter and Odin | G3: the design. G4: each page in each language |
+| M3 | Pilot | Zeus is approved in both languages, then Jupiter and Odin | G3: the design. G4: each page in each language |
 | M4 | Site features | Everything in phase 1 of the PRD besides the god pages | G5: the About and privacy texts |
 | M5 | Content at scale | The other 39 gods, the glossary, the introductions | G4 again for each page |
-| M6 | Phase 1 release | The full audit passes | G6: sign-off |
+| M6 | Phase 1 release | The full audit passes and the 42 pages go public together | G6: sign-off |
 
 M0 and M1 can run side by side. M4 and M5 run side by side once M3 is done.
 
@@ -108,8 +109,8 @@ Size: S is part of a session, M is one session, L is several sessions. Status: t
 | ID | Task | Done when | Size | Status |
 |---|---|---|---|---|
 | 0.1 | **Rules file.** `CLAUDE.md` with the rules of section 2, the commands, the layout, and pointers to the PRD, the sources and this plan | A fresh session can state the rules and find the next task unaided | S | todo |
-| 0.2 | **Project skeleton.** Astro project, strict TypeScript, formatter, linter, one `check` command. The `/gods` address prefix is one setting. `/en/` and `/pl/` each have a placeholder page | The site builds, both pages open, installed versions are recorded | M | todo |
-| 0.3 | **Checks on GitHub and deployment.** Every push runs `check`; a passing `main` is deployed to GitHub Pages | The placeholder site is live at its address; a failing check stops deployment (tried once on purpose) | S | todo |
+| 0.2 | **Project skeleton.** Astro project, strict TypeScript, formatter, linter, one `check` command. The `/gods` address prefix is one setting. `/en/` and `/pl/` each have a "coming soon" page | The site builds, both pages open, installed versions are recorded | M | todo |
+| 0.3 | **Checks on GitHub and deployment.** Every push runs `check`; a passing `main` is deployed to GitHub Pages | The "coming soon" page is live at its address; a failing check stops deployment (tried once on purpose) | S | todo |
 | 0.4 | **Test harness.** Unit tests, browser tests, an accessibility test, a link check and a "no outside requests" check, all inside `check` | Each kind has one real test that passes, and fails when the thing it guards is broken | M | todo |
 
 ### M1 Source library
@@ -128,11 +129,11 @@ Lelewel's *Edda* has no recognised text at the library. Its passages are read fr
 
 | ID | Task | Done when | Size | Status |
 |---|---|---|---|---|
-| 2.1 | **Page format.** The structure of god pages, group pages, glossary entries, image records and plain pages. Pantheons, languages, domains and kinds of relation are data, not code | The format is documented; a sample file passes; a broken sample fails with a clear message; a test adds a fourth pantheon and a third language without code changes | M | todo |
+| 2.1 | **Page format.** The structure of god pages, group pages, glossary entries, image records and plain pages. Pantheons, languages, domains and kinds of relation are data, not code. A page may name a god who has no page yet: the name shows as plain text until that page exists | The format is documented; a sample file passes; a broken sample fails with a clear message; a test adds a fourth pantheon and a third language without code changes | M | todo |
 | 2.2 | **Content checks.** Every content check of section 8 | Each check has one passing and one failing test case | L | todo |
 | 2.3 | **Content guide.** `docs/CONTENT-GUIDE.md`: page template and lengths, tone, sensitive content, variants, Greek and Roman names, quotes and brackets, citation style, and the main names and spellings of the 42 gods in both languages | Gate G2: the owner approves the guide | M | todo |
 | 2.4 | **Review sheets.** A tool that turns a page file into a sheet for the owner: each claim with its passage, a link to the scan page and the checker's verdict; for Polish, both languages side by side | The sheet for the sample file reads well on GitHub | M | todo |
-| 2.5 | **Draft preview.** A local build shows unapproved pages under a "draft" banner; the public build leaves them out | A check proves the public build holds no unapproved page | S | todo |
+| 2.5 | **Draft preview and release switch.** A local build shows every page, with a "draft" banner on unapproved ones. The public build shows only the "coming soon" page until one release setting is switched, and approved pages only after that | A check proves both states of the public build | S | todo |
 
 ### M3 Pilot
 
@@ -143,8 +144,8 @@ Lelewel's *Edda* has no recognised text at the library. Its passages are read fr
 | 3.3 | **Zeus in Polish.** Translation, Polish quotes from the listed Polish printings (modern spelling, changed names in brackets), language check | Gate G4: the owner approves the Polish page | M | todo |
 | 3.4 | **Zeus's image.** Two or three candidates with full records, checked against the image rules by looking at them; alt texts in both languages | The owner picks one | S | todo |
 | 3.5 | **Checker trial.** Plant known errors in a copy of the Zeus draft: a wrong parent, a Roman name for a Greek god, an unsupported claim, an altered quote, graphic wording | Every planted error is caught by the pre-check or a script. If not, the procedure is fixed and the trial repeated | S | todo |
-| 3.6 | **Publish Zeus and write the procedures.** The steps that worked become checked-in procedures for harvest, draft, pre-check, translation, image and recording an approval | Zeus is live in both languages; a fresh session can run each procedure from its file alone | M | todo |
-| 3.7 | **Jupiter and Odin.** The procedures run on the first Roman and the first Norse god | Both are live. Guide, format and procedures are updated with what was learned; time and agent runs per page are noted | L | todo |
+| 3.6 | **Finish Zeus and write the procedures.** The steps that worked become checked-in procedures for harvest, draft, pre-check, translation, image and recording an approval | Zeus is approved in both languages and complete in the draft preview; a fresh session can run each procedure from its file alone | M | todo |
+| 3.7 | **Jupiter and Odin.** The procedures run on the first Roman and the first Norse god | Both are approved in both languages. Guide, format and procedures are updated with what was learned; time and agent runs per page are noted | L | todo |
 
 ### M4 Site features
 
@@ -183,7 +184,7 @@ Each batch runs the chain of section 7 for its pages. Glossary entries are draft
 | ID | Task | Done when | Size | Status |
 |---|---|---|---|---|
 | 6.1 | **Full audit.** All checks; every page meets the PRD's definition of done; manual accessibility checklist; every image record; every link | No open finding | M | todo |
-| 6.2 | **Sign-off.** The owner accepts phase 1; the release is tagged | Gate G6 | S | todo |
+| 6.2 | **Sign-off and release.** The owner accepts phase 1. The release setting is switched, the 42 pages go public together, and the release is tagged | Gate G6; the public site shows every approved page | S | todo |
 | D1 | **1 January 2027.** The public-domain limits move to 1956 and 1931. Re-check `SOURCES.md` on that day | The list is re-checked and its status line updated | S | todo |
 
 ## 7. The content chain for one page
@@ -198,7 +199,7 @@ Each batch runs the chain of section 7 for its pages. Glossary entries are draft
 | 6 Language check | A fresh agent | Both texts | Notes on changed meaning, name forms, style | No open note, or flagged for the owner |
 | 7 Review | Owner | Sheet with both languages side by side | Approval, or comments | – |
 | 8 Image | Image scout | Open museum and library collections | Candidates with full records; the owner picks | Record complete; image rules checked by looking at the image |
-| 9 Publish | Script | The approvals | The page in the public build | Each approval matches the text exactly |
+| 9 Ready | Script | The approvals | The page counts as ready for the release | Each approval matches the text exactly |
 
 - **Approval record.** An approval stores the date and a fingerprint of the approved text. If the text changes later, the fingerprint no longer matches and the build fails until the owner approves again. Approved text cannot change unnoticed.
 - **Published quotes.** Recognised text of scans has errors. A quote that appears on a page is proofread against the page image, and the image wins.
@@ -220,7 +221,7 @@ Added by this plan:
 - Every sentence about mythology has at least one citation.
 - Where versions differ, the main version cites the highest-ranked source.
 - Every approval matches the current text.
-- The public build contains only approved pages.
+- Before the release the public build holds the "coming soon" page alone; after it, approved pages only.
 - Built pages request nothing from other servers.
 - The Sources page agrees with `SOURCES.md`.
 - The accessibility test passes on every page type, and the test searches pass.
@@ -233,7 +234,7 @@ Added by this plan:
 - **Token.** Add the "Workflows: Read and write" permission. Without it GitHub rejects the deployment file (task 0.3).
 - **GitHub Pages.** In the repository settings, set Pages to deploy from GitHub Actions (task 0.3).
 - **Sandbox network.** Node.js is not installed in the sandbox yet, and these hosts are blocked today: the npm registry (task 0.2), Wikimedia Commons and museum sites (task 3.4), perhaps the Internet Archive's download hosts (task 1.2). The agent gives the exact command when a block appears.
-- **Optional.** Publish one sandbox port to open the draft preview in a browser.
+- **Optional.** Publish one sandbox port to open the draft preview in a browser. Before the release this is the only way to browse the whole site; the design gate also comes with screenshots.
 
 **Decisions:** section 12.
 
@@ -250,10 +251,11 @@ Added by this plan:
 | The pre-check misses errors | The checker trial with planted errors, repeated whenever the procedure changes |
 | Agents drift from the plan between sessions | A rules file that every session loads; one task per session; the status tables; a report after each task |
 | An agent weakens a check to get a pass | Forbidden by the rules; the reviewer looks for it; each check has its own tests |
-| The owner's review becomes the bottleneck | Small batches; flagged claims first; pace set after the pilot |
+| The owner's review becomes the bottleneck | Rounds of four or five pages; flagged claims first; the pace is confirmed after the pilot |
 | Approved text changes unnoticed | The fingerprint in the approval record |
+| The release is the first time the full site is public | Deployment is proven from the first day with the "coming soon" page; the full draft build is tested on every push; the audit comes before the switch |
 | The sandbox blocks a host, or the token lacks a permission | Listed in section 9; the agent stops with the exact command |
-| Many agent runs: about six per page, about 250 for phase 1 before corrections | One page at a time in the pilot; the batch size is the owner's choice |
+| Many agent runs: about six per page, about 250 for phase 1 before corrections | One page at a time in the pilot; then rounds of four or five pages with up to three agents at once |
 | The public-domain limits move during the build | Dated task D1 |
 
 ## 11. After phase 1
@@ -265,13 +267,13 @@ Both reuse the page format. They are planned in detail after the release.
 
 ## 12. Decisions for the owner
 
-| # | Decision | Recommendation |
+| # | Decision | Status |
 |---|---|---|
-| 1 | **Going public.** Publish each page when it is approved, or hold everything until all 42 are ready? | Publish each page when approved: progress is visible early, and drafts stay hidden either way |
-| 2 | **Review format.** Review sheets in the repository with questions in the session, or a draft website, or both? | Sheets plus questions; the draft website only for the look |
-| 3 | **Pace.** How many pages per review round, and how many agents at once? | Four or five pages per round, up to three agents at once, after the pilot |
-| 4 | **Gods without a page yet.** Cronus is named on the Zeus page but has no page in phase 1. Plain name, glossary entry, or a page now? | Plain name without a link; the link appears when the page exists |
-| 5 | **Source texts in the public repository.** Store the text of the listed books in the repository, or keep it outside? | Store it: the books are public domain and every check can be repeated by anyone |
-| 6 | **Pilot gods.** Zeus first, then Jupiter and Odin? | Yes: Zeus has the richest sources and tests variants, sensitive myths and the "Jowisz" rule |
-| 7 | **Git during the build.** Straight to `main` as now, or a pull request per task? | Straight to `main`: unapproved content never reaches the public site |
-| 8 | **Glossary approval.** Approve glossary entries with the page that first needs them, or in separate rounds? | With the page |
+| 1 | **Going public** | Decided 2026-12-23: all 42 pages go public at once. Until then the public address shows a "coming soon" page |
+| 2 | **Review format** | Decided 2026-12-23: review sheets in the repository; doubtful claims are put as questions in the session |
+| 3 | **Pace** | Decided 2026-12-23: four or five pages per review round, up to three agents at once |
+| 4 | **Gods without a page yet** | Decided 2026-12-23: plain name without a link; the link appears when the page exists |
+| 5 | **Source texts in the public repository.** Store the text of the listed books in the repository, or keep it outside? | Open. Recommended: store it. The books are public domain, and anyone can then repeat the checks |
+| 6 | **Pilot gods.** Zeus first, then Jupiter and Odin? | Open. Recommended: yes. Zeus has the richest sources and tests variants, sensitive myths and the "Jowisz" rule |
+| 7 | **Git during the build.** Straight to `main` as now, or a pull request per task? | Open. Recommended: straight to `main`. Nothing is public before the release |
+| 8 | **Glossary approval.** With the page that first needs the entry, or in separate rounds? | Open. Recommended: with the page |

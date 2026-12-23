@@ -1,6 +1,6 @@
 # PRD: Numina, a mythology gods website
 
-Status: draft 0.4, 2026-12-23
+Status: draft 0.5, 2026-12-23
 
 Items marked *(assumed)* were chosen by Claude without an answer from the owner. Everything else is the owner's decision.
 
@@ -38,6 +38,7 @@ The site is not adults-only (18+): all text and images must suit a general audie
 - **Glossary entries:** giants, monsters, heroes, mortals, places and objects that the stories mention.
 - **Roman pages:** the Roman side only: Roman name, worship, festivals, and stories found only in Roman sources. A myth shared with a Greek god gets one line and a link to the Greek page.
 - **Thin material:** a god with too little in the sources for a page of their own is covered on a group page. *(assumed)*
+- **Gods without a page yet:** named in plain text. The link appears when the god gets a page.
 
 ## 5. Features
 
@@ -69,6 +70,8 @@ The site is not adults-only (18+): all text and images must suit a general audie
 
 A phase is finished when every page in it meets the definition of done in section 7 and its features pass the checks in section 10. *(assumed)*
 
+Phase 1 goes public in one release. Until all 42 pages are approved, the public address shows a "coming soon" page.
+
 ## 7. Content rules
 
 - **Listed books only.** Every statement about mythology or about a source, background included, is tied to a book in [`SOURCES.md`](SOURCES.md). Anything else is left out, so the site reflects knowledge up to about 1930. Pages about the site itself (About, privacy note) are exempt. *(exemption assumed)*
@@ -86,7 +89,7 @@ A phase is finished when every page in it meets the definition of done in sectio
 2. **Pre-check.** A second, independent AI pass checks each claim against its quoted source passage and flags doubts.
 3. **Review.** Each claim arrives with the quoted passage it rests on, plus any flags. The owner checks the claims and approves the page.
 4. **Polish.** The Polish page is translated from the approved English page. Its review covers language and name forms only.
-5. **Publish.** A page goes live when both languages are approved. Approval is recorded per page and language in the content files. *(both assumed)*
+5. **Publish.** A page is ready when both languages are approved. Phase 1 goes public in one release (section 6). Approval is recorded per page and language in the content files. *(record assumed)*
 
 The owner is the only person who approves pages, in both languages.
 
