@@ -1,6 +1,6 @@
 # Build plan: Numina, built by AI agents
 
-Status: draft 0.3, 2026-12-23
+Status: draft 0.4, 2026-12-23. M0 to M2 are built on the branch `milestone/m0-m2`; section 6 shows each task's status
 
 This plan says how AI coding agents build the site described in [`PRD.md`](PRD.md), and what the owner does along the way. Phase 1 is planned in detail; phases 2 and 3 are outlined. The plan contains no code.
 
@@ -118,32 +118,40 @@ Size: S is part of a session, M is one session, L is several sessions. Status: t
 
 | ID | Task | Done when | Size | Status |
 |---|---|---|---|---|
-| 0.1 | **Rules file.** `CLAUDE.md` with the rules of section 2, the commands, the layout, and pointers to the PRD, the sources and this plan | A fresh session can state the rules and find the next task unaided | S | todo |
-| 0.2 | **Project skeleton.** Astro project, strict TypeScript, formatter, linter, one `check` command. The `/gods` address prefix is one setting. `/en/` and `/pl/` each have a "coming soon" page | The site builds, both pages open, installed versions are recorded | M | todo |
-| 0.3 | **Checks on GitHub and deployment.** Every push runs `check`; a passing `main` is deployed to GitHub Pages | A failing check blocks the pull request (tried once on purpose); after the merge the "coming soon" page is live at its address | S | todo |
-| 0.4 | **Test harness.** Unit tests, browser tests, an accessibility test, a link check and a "no outside requests" check, all inside `check` | Each kind has one real test that passes, and fails when the thing it guards is broken | M | todo |
+| 0.1 | **Rules file.** `CLAUDE.md` with the rules of section 2, the commands, the layout, and pointers to the PRD, the sources and this plan | A fresh session can state the rules and find the next task unaided | S | done |
+| 0.2 | **Project skeleton.** Astro project, strict TypeScript, formatter, linter, one `check` command. The `/gods` address prefix is one setting. `/en/` and `/pl/` each have a "coming soon" page | The site builds, both pages open, installed versions are recorded | M | done |
+| 0.3 | **Checks on GitHub and deployment.** Every push runs `check`; a passing `main` is deployed to GitHub Pages | A failing check blocks the pull request (tried once on purpose); after the merge the "coming soon" page is live at its address | S | doing |
+| 0.4 | **Test harness.** Unit tests, browser tests, an accessibility test, a link check and a "no outside requests" check, all inside `check` | Each kind has one real test that passes, and fails when the thing it guards is broken | M | done |
 
 ### M1 Source library
 
 | ID | Task | Done when | Size | Status |
 |---|---|---|---|---|
-| 1.1 | **Source IDs.** A short ID for each row of `SOURCES.md` (one new column; nothing else in the file changes), used by citations. A script reads the table | A check fails on an unknown ID and reports the rank of every source | S | todo |
-| 1.2 | **Fetch trial.** For one Internet Archive book and one Polona book: get the text page by page and the page images; write the method down | For five random pages of each book, the stored text matches the page image | M | todo |
-| 1.3 | **Fetch all listed printings.** Text per work and volume with origin address, date and checksum. Scanner notices are removed. In two-language editions the translation is separated from the original | Every row of "Where to read" has text in the library, or a recorded reason why not | L | todo |
-| 1.4 | **Passage addresses.** For each source: how a passage is cited (book and line, chapter and section, poem and stanza, dictionary entry) and on which scan page it sits | For each source, ten sample citations lead to the right page, checked against the page image | L | todo |
-| 1.5 | **Name map.** How each of the 42 gods is named in each source (Zeus, Jove, Jupiter, Jowisz, Zews; Odin, Othin) | A search with the map finds known passages for every god in every source that covers them | M | todo |
+| 1.1 | **Source IDs.** A short ID for each row of `SOURCES.md` (one new column; nothing else in the file changes), used by citations. A script reads the table | A check fails on an unknown ID and reports the rank of every source | S | done |
+| 1.2 | **Fetch trial.** For one Internet Archive book and one Polona book: get the text page by page and the page images; write the method down | For five random pages of each book, the stored text matches the page image | M | done |
+| 1.3 | **Fetch all listed printings.** Text per work and volume with origin address, date and checksum. Scanner notices are removed. In two-language editions the translation is separated from the original | Every row of "Where to read" has text in the library, or a recorded reason why not | L | done |
+| 1.4 | **Passage addresses.** For each source: how a passage is cited (book and line, chapter and section, poem and stanza, dictionary entry) and on which scan page it sits | For each source, ten sample citations lead to the right page, checked against the page image | L | done |
+| 1.5 | **Name map.** How each of the 42 gods is named in each source (Zeus, Jove, Jupiter, Jowisz, Zews; Odin, Othin) | A search with the map finds known passages for every god in every source that covers them | M | done |
 
 Lelewel's *Edda* has no recognised text at the library. Its passages are read from page images when a quote is needed.
+
+Notes on the status, 2026-12-23:
+
+- **0.3** stays `doing` until its pull request is merged and the "coming soon" page is live at its address.
+- **1.3:** 34 volumes are stored. The title pages of four scans differ from `SOURCES.md`, one scan lacks a leaf, and two editions name further translators; these are listed in `sources/FETCH-METHOD.md` and `sources/passages/checks/` and wait for the owner.
+- **1.4:** 24 of the 25 address schemes are confirmed against page images. The scheme for row 23 (original texts) is provisional: it is confirmed only where an original is indexed beside its translation.
+- **1.5:** every source with stored text has a name map. The original-language pages and Lelewel's *Edda* have none.
+- **2.3** stays `doing` until gate G2: the guide is a draft with open points for the owner.
 
 ### M2 Content model and checks
 
 | ID | Task | Done when | Size | Status |
 |---|---|---|---|---|
-| 2.1 | **Page format.** The structure of god pages, group pages, glossary entries, image records and plain pages. Pantheons, languages, domains and kinds of relation are data, not code. A page may name a god who has no page yet: the name shows as plain text until that page exists | The format is documented; a sample file passes; a broken sample fails with a clear message; a test adds a fourth pantheon and a third language without code changes | M | todo |
-| 2.2 | **Content checks.** Every content check of section 8 | Each check has one passing and one failing test case | L | todo |
-| 2.3 | **Content guide.** `docs/CONTENT-GUIDE.md`: page template and lengths, tone, sensitive content, variants, Greek and Roman names, quotes and brackets, citation style, and the main names and spellings of the 42 gods in both languages | Gate G2: the owner approves the guide | M | todo |
-| 2.4 | **Review sheets.** A tool that turns a page file into a sheet for the owner: each claim with its passage, a link to the scan page and the checker's verdict; for Polish, both languages side by side | The sheet for the sample file reads well on GitHub | M | todo |
-| 2.5 | **Draft preview and release switch.** A local build shows every page, with a "draft" banner on unapproved ones. The public build shows only the "coming soon" page until one release setting is switched, and approved pages only after that | A check proves both states of the public build | S | todo |
+| 2.1 | **Page format.** The structure of god pages, group pages, glossary entries, image records and plain pages. Pantheons, languages, domains and kinds of relation are data, not code. A page may name a god who has no page yet: the name shows as plain text until that page exists | The format is documented; a sample file passes; a broken sample fails with a clear message; a test adds a fourth pantheon and a third language without code changes | M | done |
+| 2.2 | **Content checks.** Every content check of section 8 | Each check has one passing and one failing test case | L | done |
+| 2.3 | **Content guide.** `docs/CONTENT-GUIDE.md`: page template and lengths, tone, sensitive content, variants, Greek and Roman names, quotes and brackets, citation style, and the main names and spellings of the 42 gods in both languages | Gate G2: the owner approves the guide | M | doing |
+| 2.4 | **Review sheets.** A tool that turns a page file into a sheet for the owner: each claim with its passage, a link to the scan page and the checker's verdict; for Polish, both languages side by side | The sheet for the sample file reads well on GitHub | M | done |
+| 2.5 | **Draft preview and release switch.** A local build shows every page, with a "draft" banner on unapproved ones. The public build shows only the "coming soon" page until one release setting is switched, and approved pages only after that | A check proves both states of the public build | S | done |
 
 ### M3 Pilot
 
@@ -211,7 +219,7 @@ Each batch runs the chain of section 7 for its pages. Glossary entries are draft
 | 8 Image | Image scout | Open museum and library collections | Candidates with full records; the owner picks | Record complete; image rules checked by looking at the image |
 | 9 Ready | Script | The approvals | The page counts as ready for the release | Each approval matches the text exactly |
 
-- **Approval record.** An approval stores the date and a fingerprint of the approved text. If the text changes later, the fingerprint no longer matches and the build fails until the owner approves again. Approved text cannot change unnoticed.
+- **Approval record.** An approval stores the date and a fingerprint of the approved text. For the English page the fingerprint also covers the evidence of each citation: the volume, the scan pages and the stored passages. If any of these changes later, the fingerprint no longer matches and the build fails until the owner approves again. Approved text cannot change unnoticed.
 - **Published quotes.** Recognised text of scans has errors. A quote that appears on a page is proofread against the page image, and the image wins.
 - **Doubtful claims.** The session puts flagged claims to the owner as questions. The rest is approved from the sheet.
 - **Missing image.** If no public-domain image is found, the PRD allows an AI image. The tool for that is chosen when the first case appears.

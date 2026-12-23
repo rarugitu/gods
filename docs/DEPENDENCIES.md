@@ -40,6 +40,8 @@ These packages bring further packages of their own (several hundred in all). `pa
 | [npm](https://www.npmjs.com) | 11.21.3 when recorded | Artistic-2.0 | Installs the packages above |
 | Chromium | The build Playwright downloads for its version (`npx playwright install chromium`) | BSD-3-Clause and others | The browser of the browser tests. Where that download is not possible, `PW_CHROMIUM_PATH` names an installed Chromium instead |
 
+ImageMagick (its own licence, compatible with Apache-2.0) was installed in the build sandbox once, to put page images of Lelewel's *Edda* side by side while its index was made by hand. No file, tool or check of the repository uses it.
+
 ## GitHub Actions (`.github/workflows/ci.yml`)
 
 | Action | Version | Licence | What it is for |

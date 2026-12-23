@@ -18,8 +18,15 @@ export const STEPS: readonly Step[] = [
   { name: "types", command: "npm run --silent typecheck" },
   { name: "unit", command: "npm run --silent test:unit" },
   // The repository's own books and pages: the stored text is as it was
-  // fetched, and the content passes the format check and the content rules.
-  { name: "sources", command: "node tools/sources/verify.ts" },
+  // fetched and every listed scan is there, the name map and the passage
+  // indexes still agree with that text, and the content passes the format
+  // check and the content rules.
+  { name: "sources", command: "node tools/sources/verify.ts --complete" },
+  { name: "names", command: "node tools/sources/names.ts verify" },
+  {
+    name: "passages",
+    command: "node tools/sources/passages.ts verify --complete",
+  },
   { name: "content", command: "node tools/content/check.ts" },
   { name: "build", command: "npm run --silent build" },
   { name: "links", command: "node tools/check/links.ts dist", needs: "build" },

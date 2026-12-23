@@ -43,13 +43,16 @@ Read these before you work:
 | `npm run check` | Runs every check, the same as the `ci` job on GitHub. `node tools/check.ts --list` shows the steps; `--only <name>` runs one |
 | `npm run dev` | Local draft preview with every page |
 | `npm run build` | The public build, into `dist/` |
+| `npm run build:draft` | The draft build with every page, into `dist-draft/` (`npm run preview:draft` serves it) |
 | `npm run format` | Formats the code |
 | `npm run lint`, `npm run typecheck`, `npm run test:unit`, `npm run test:browser` | The single checks (`test:browser` needs a build first) |
 | `node tools/sources/list.ts` | Lists the sources with ID and rank |
 | `node tools/sources/fetch.ts <volume>` | Fetches a listed scan into the library |
 | `node tools/sources/verify.ts --complete` | Verifies the library: checksums, records, every listed scan present |
+| `node tools/sources/names.ts verify` | Verifies the name map against the stored text |
 | `node tools/sources/find.ts <pantheon>/<id>` | Finds the passages that name a god |
 | `node tools/sources/passages.ts resolve <source> "<address>"` | Finds the scan page of a passage |
+| `node tools/sources/passages.ts verify --complete` | Verifies the passage indexes: each rebuilds unchanged from the stored text |
 | `node tools/content/validate.ts` | The format check of the content files |
 | `node tools/content/check.ts` | The content checks (`--release` for the release rules, `--status` for a table of pages) |
 | `node tools/content/review-sheet.ts <page>` | Writes the review sheet for the owner |

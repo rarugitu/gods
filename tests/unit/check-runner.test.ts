@@ -163,6 +163,8 @@ test("the repository's list of steps is valid and holds every kind of check", ()
     "types",
     "unit",
     "sources",
+    "names",
+    "passages",
     "content",
     "build",
     "links",
@@ -177,7 +179,12 @@ test("the repository's list of steps is valid and holds every kind of check", ()
   // the repository: their unit tests alone would prove them on fixtures only.
   const commandOf = (name: string): string =>
     STEPS.find((step) => step.name === name)?.command ?? "";
-  assert.match(commandOf("sources"), /^node tools\/sources\/verify\.ts\b/);
+  assert.equal(commandOf("sources"), "node tools/sources/verify.ts --complete");
+  assert.equal(commandOf("names"), "node tools/sources/names.ts verify");
+  assert.equal(
+    commandOf("passages"),
+    "node tools/sources/passages.ts verify --complete",
+  );
   assert.equal(commandOf("content"), "node tools/content/check.ts");
   // The checks of the built site come after the build and depend on it.
   for (const name of ["links", "outside-requests", "public-build", "browser"]) {
