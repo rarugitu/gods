@@ -1,4 +1,4 @@
-# Zeus: the English draft (task 3.1). Not translated, not checked, not approved.
+# Zeus: the English draft (task 3.1). Not translated, not approved.
 id: zeus
 pantheon: greek
 type: god
@@ -215,6 +215,12 @@ symbols:
           - text:
               made godlike Sarpedon to sit beneath a beauteous oak of Zeus that beareth
               the aegis
+      - source: smith
+        passage: "Zeus"
+        volume: smith-3
+        pages: [1335]
+        quotes:
+          - text: "At Dodona Zeus was mainly a prophetic god, and the oaktree was sacred to him"
     check:
       verdict: supported
       date: 2026-12-23
@@ -723,6 +729,13 @@ relatives:
     ref: hephaestus
     variant: v-hephaestus
     cites:
+      - source: hesiod
+        work: theogony
+        passage: "578–580"
+        volume: hesiod-hymns
+        pages: [177]
+        quotes:
+          - text: "which the very famous Limping God made himself and worked with his own hands as a favour to Zeus his father"
       - source: iliad
         passage: "1.571–578"
         volume: iliad-1
@@ -880,7 +893,7 @@ summary:
       fingerprint: sha256:8f250fbeed9cc95f
   - id: s2
     text:
-      en: He is a son of Cronos and Rhea.
+      en: "He is a son of Cronos and Rhea and the youngest of their children."
     cites:
       - source: hesiod
         work: theogony
@@ -892,6 +905,13 @@ summary:
           - text:
               and wise Zeus, father of gods and men, by whose thunder the wide earth is
               shaken
+      - source: hesiod
+        work: theogony
+        passage: "474–480"
+        volume: hesiod-hymns
+        pages: [171]
+        quotes:
+          - text: "ready to bear great Zeus, the youngest of her children"
     check:
       verdict: supported
       date: 2026-12-23
@@ -951,7 +971,7 @@ summary:
       fingerprint: sha256:2958a91b7cc06ace
   - id: s5
     text:
-      en: He overcomes his father Cronos by might and drives the Titans from heaven.
+      en: "He overcomes his father Cronos by might, drives the Titans from heaven and shares out the honours of the gods."
     cites:
       - source: hesiod
         work: theogony
@@ -973,6 +993,13 @@ summary:
               But when Zeus had driven the Titans from heaven, huge Earth bare her
               youngest child Typhoeus of the love of Tartarus, by the aid of
               golden Aphrodite
+      - source: hesiod
+        work: theogony
+        passage: "881–885"
+        volume: hesiod-hymns
+        pages: [199]
+        quotes:
+          - text: "the Titans, they pressed far-seeing Olympian Zeus to reign and to rule over them, by Earth’s prompting. So he divided their dignities amongst them"
     check:
       verdict: supported
       date: 2026-12-23
@@ -1146,9 +1173,7 @@ myths:
             status: resolved
       - id: birth-7
         text:
-          en:
-            Later Cronos brings his children up again, and the stone he swallowed last
-            comes up first.
+          en: "Later Zeus vanquishes Cronos, who brings his children up again, the stone first."
         cites:
           - source: hesiod
             work: theogony
@@ -1172,6 +1197,14 @@ myths:
                   set it fast in the wide-pathed earth at goodly Pytho under the
                   glens of Parnassus, to be a sign thenceforth and a marvel to
                   mortal men
+          - source: hesiod
+            work: theogony
+            passage: "71–76"
+            volume: hesiod-hymns
+            pages: [139]
+            quotes:
+              - text: "when he had overcome by might his father Cronos"
+              - text: "nine daughters begotten by great Zeus"
         check:
           verdict: supported
           date: 2026-12-23
@@ -1247,7 +1280,7 @@ myths:
           fingerprint: sha256:46a97eeb02f6c0de
       - id: titans-2
         text:
-          en: For ten full years the Titan gods fight the gods born of Rhea and Cronos.
+          en: "For ten full years the [[glossary:titans|Titan]] gods fight the gods born of Rhea and Cronos."
         cites:
           - source: hesiod
             work: theogony
@@ -1268,9 +1301,7 @@ myths:
           fingerprint: sha256:4c521a2d8f44b962
       - id: titans-9
         text:
-          en:
-            Three sons of Earth and Heaven, Cottus, Briareos (also printed Obriareus)
-            and Gyes, have a hundred arms each.
+          en: "Three sons of Earth and Heaven, Cottus, Briareos and Gyes, have a hundred arms each."
         cites:
           - source: hesiod
             work: theogony
@@ -1278,35 +1309,22 @@ myths:
             volume: hesiod-hymns
             pages: [145]
             quotes:
-              - text:
-                  And again, three other sons were born of Earth and Heaven, great and
-                  doughty beyond telling,
-              - text:
-                  Cottus_and Briareos and Gyes, presumptuous children. From their shoulders
-                  sprang an hundred arms, not to be approached
+              - text: "And again, three other sons were born of Earth and Heaven, great and doughty beyond telling,"
+              - text: "Cottus_and Briareos and Gyes, presumptuous children. From their shoulders sprang an hundred arms, not to be approached"
           - source: hesiod
             work: theogony
-            passage: "617–623"
+            passage: "671–673"
             volume: hesiod-hymns
-            pages: [181]
+            pages: [185]
             quotes:
-              - text:
-                  with Obriareus and Cottus and Gyes, he bound them in cruel bonds, because
-                  he was jealous of their exceeding manhood and comeliness and
-                  great size
+              - text: "hundred arms sprang from the shoulders of all alike"
         check:
           verdict: partly
           note: "Two things are not carried by the cited lines. (1) “each”: Theogony 147–152 says of the three “From their shoulders sprang an hundred arms” and uses “each” only of the fifty heads; that all alike have a hundred arms is said at 671–673 (scan page 185), which is not cited. (2) That Obriareus is Briareos: 147–152 prints “Briareos”, 617–623 prints “Obriareus”, each time beside Cottus and Gyes, and neither says that the two are one; it is implied only (see the open flag). The parents, the number of brothers and the names are carried."
           date: 2026-12-23
           fingerprint: sha256:0dc8d3ba1a280c28
         flags:
-          - note:
-              "Name form. The stored Theogony prints “Briareos” at 149, 714 and 817 and
-              “Obriareus” at 617 and 734, each time beside Cottus and Gyes; no
-              line says that the two are one name. The page treats them as two
-              forms of one name: it writes “Briareos (also printed Obriareus)”
-              here, citing a passage for each form, and “Briareos” afterwards.
-              Is that acceptable, and is Briareos the form to use?"
+          - note: "Name form. The Theogony prints “Briareos” (149, 714, 817) and “Obriareus” (617, 734), each time beside Cottus and Gyes; the index of the edition treats the two as one. The page writes “Briareos” everywhere. Is that the form to use?"
             by: drafter
             date: 2026-12-23
             status: open
@@ -1318,24 +1336,19 @@ myths:
         cites:
           - source: hesiod
             work: theogony
-            passage: "624–628"
+            passage: "617–628"
             volume: hesiod-hymns
             pages: [181]
             quotes:
-              - text:
-                  But the son of Cronos and the other deathless gods whom rich-haired Rhea
-                  bare from union with Cronos, brought them up again to the
-                  light at Earth’s advising
+              - text: "with Obriareus and Cottus and Gyes, he bound them in cruel bonds"
+              - text: "But the son of Cronos and the other deathless gods whom rich-haired Rhea bare from union with Cronos, brought them up again to the light at Earth’s advising"
           - source: hesiod
             work: theogony
             passage: "664–670"
             volume: hesiod-hymns
             pages: [183]
             quotes:
-              - text:
-                  all that were born of Cronos together with those dread, mighty ones of
-                  overwhelming strength whom Zeus brought up to the light from
-                  Erebus beneath the earth
+              - text: "all that were born of Cronos together with those dread, mighty ones of overwhelming strength whom Zeus brought up to the light from Erebus beneath the earth"
         check:
           verdict: partly
           note: "Not carried by the cited lines: “the three”. Theogony 624–628 says that Zeus and the other gods “brought them up again to the light”, and 664–670 speaks of “those dread, mighty ones”; neither gives a number or a name. Who “they” are stands in 617–623 (“Obriareus and Cottus and Gyes”), which is cited on titans-9 and not here. The rest is carried: Earth’s advice, Zeus, the other gods born of Rhea, the light, beneath the earth."
@@ -1539,6 +1552,13 @@ myths:
             pages: [199]
             quotes:
               - text: And in the bitterness of his anger Zeus cast him into wide Tartarus
+          - source: hesiod
+            work: theogony
+            passage: "853–858"
+            volume: hesiod-hymns
+            pages: [197]
+            quotes:
+              - text: "But when Zeus had conquered him and lashed him with strokes, Typhoeus was hurled down, a maimed wreck"
         check:
           verdict: partly
           note: "Not carried by the cited line: who “him” is. Theogony 868 reads “And in the bitterness of his anger Zeus cast him into wide Tartarus”. That this is Typhoeus follows from 853–858, which is not cited here. The anger, Zeus and Tartarus are carried."
@@ -1694,9 +1714,7 @@ myths:
           fingerprint: sha256:bebdc95e6f821338
       - id: prometheus-5
         text:
-          en:
-            As the price of fire, Zeus has [[hephaestus|Hephaestus]] shape a maiden out
-            of earth.
+          en: "As the price of fire, Zeus makes an evil thing for men: he has [[hephaestus|Hephaestus]] shape a maiden out of earth."
         cites:
           - source: hesiod
             work: theogony
@@ -1729,7 +1747,7 @@ myths:
           fingerprint: sha256:710b199d8ea8d09b
       - id: prometheus-6
         text:
-          en: She is called Pandora, because all who dwell on Olympus each give a gift.
+          en: "In *Works and Days*, she is called Pandora because all who dwell on Olympus each give a gift."
         cites:
           - source: hesiod
             work: works-and-days
@@ -1751,9 +1769,7 @@ myths:
             status: open
       - id: prometheus-7
         text:
-          en:
-            The woman takes the lid off a great jar and scatters what it holds, to the
-            sorrow of men.
+          en: "The woman takes the lid off a great jar and scatters ills, hard toil and sicknesses, and only Hope remains inside."
         cites:
           - source: hesiod
             work: works-and-days
@@ -1761,11 +1777,11 @@ myths:
             volume: hesiod-hymns
             pages: [65]
             quotes:
-              - text: But the woman took
-              - text:
-                  off the great lid of the jar? with her hands and scattered all these and
-                  her thought caused sorrow
-              - text: and mischief to men
+              - text: "remote and free from ills and hard toil and heavy"
+              - text: "sicknesses which bring the Fates upon men"
+              - text: "But the woman took"
+              - text: "off the great lid of the jar? with her hands and scattered all these and her thought caused sorrow"
+              - text: "and mischief to men. Only Hope remained there in an unbreakable home within under the rim of the great jar"
         check:
           verdict: partly
           note: "Not carried: “what it holds”. Works and Days 90–99 says, after naming “ills and hard toil and heavy sicknesses”, that she “scattered all these”, and then that “Only Hope remained there … under the rim of the great jar”. So not everything in the jar is scattered, and the sentence, which excepts nothing, says more than the passage. The woman, the lid, the great jar and the sorrow of men are carried."
@@ -1972,9 +1988,7 @@ myths:
             status: open
       - id: athena-8
         text:
-          en:
-            Yet another passage of the *Theogony* calls Zeus the father of the Limping
-            God, and the poem calls Hephaestus the Lame One.
+          en: "Yet elsewhere the *Theogony* calls Zeus the father of the Limping God, and it calls Hephaestus the Lame One."
         cites:
           - source: hesiod
             work: theogony
@@ -2029,9 +2043,7 @@ myths:
           fingerprint: sha256:9a229fea81635452
       - id: thetis-1
         text:
-          en:
-            Thetis, who has risen from the sea, asks Zeus to give might to the Trojans
-            until the Achaeans honour her son.
+          en: "Thetis, daughter of the old man of the sea, asks Zeus to give might to the Trojans until the Achaeans honour her son."
         cites:
           - source: iliad
             passage: "1.495–510"
@@ -2045,6 +2057,13 @@ myths:
               - text:
                   Olympian Zeus, lord of counsel; for thus long do thou give might to the
                   Trojans, even until the Achaeans do honour to my son
+          - source: iliad
+            passage: "1.536–538"
+            volume: iliad-1
+            pages: [69]
+            quotes:
+              - text: "how that silver-footed Thetis, daughter of the old"
+              - text: "man of the sea, had taken counsel with him"
         check:
           verdict: supported
           date: 2026-12-23
@@ -2303,6 +2322,13 @@ variants:
                   But Typhon twined about him and gripped him in his coils, and wresting the
                   sickle from him severed the sinews of his hands and feet
                 page: 113
+          - source: edition-notes
+            work: apollodorus-1
+            passage: "p. 47"
+            volume: apollodorus-1
+            pages: [111]
+            quotes:
+              - text: "As to Typhon, or Typhoeus, as he is also called"
         check:
           verdict: partly
           note: "Not carried by the cited lines: that Typhon is “the monster” of the page, Typhoeus (“there called Typhon”). Apollodorus 1.6.3 names only Typhon, a child of Earth and Tartarus, and does not mention the name Typhoeus; that the two are one is implied by the parents only. It is said outright in Frazer’s note on the same scan page 111, printed page 47 (“As to Typhon, or Typhoeus, as he is also called”), which is not cited. The cutting of the sinews of the hands and feet of Zeus is carried."
