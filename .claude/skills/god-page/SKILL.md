@@ -1,0 +1,93 @@
+---
+name: god-page
+description: The whole content chain for one god, from the harvest to a page approved in both languages. Says who does each step, what may run side by side, when to commit, and how to find the step a page is at. Use when a task asks for a god's page, or to continue one that was begun.
+---
+
+# A god's page
+
+**Arguments:** `<pantheon>/<god>`, for example `roman/jupiter`. The ids are in `docs/CONTENT-GUIDE.md`, section 12.
+
+**Who:** the session the owner talks to (the lead). It starts the agents, commits their work, and speaks with the owner. It does not harvest, draft or check itself.
+
+**Read:** `CLAUDE.md`; `docs/PLAN.md`, sections 2, 6 and 7; this file. Then each step's own file when the step comes up.
+
+## The chain
+
+| #   | Step, with its file in `.claude/skills/`         | Who                                                               | State afterwards                                   |
+| --- | ------------------------------------------------ | ----------------------------------------------------------------- | -------------------------------------------------- |
+| 1   | `harvest`                                        | one agent for each group of sources; the session joins the labels | `evidence/<key>/` complete, `index.md` up to date  |
+| 2   | `draft`                                          | one agent, the Drafter                                            | the English page and entries, no verdicts          |
+| 3   | `pre-check`                                      | a fresh agent, the Checker                                        | a verdict on every statement                       |
+| 2a  | `draft`, revision                                | the same Drafter, if it can still be reached                      | the named statements changed, their verdicts stale |
+| 3a  | `pre-check`, re-check                            | the same Checker or a fresh one, never the Drafter                | no missing and no stale verdict                    |
+| 8   | `find-image`                                     | one agent, the Image scout; the owner picks                       | `image:` set, record complete in both languages    |
+| 4   | `review-sheet` `en`                              | the session with the owner                                        | the sheet pushed, the questions answered           |
+| –   | `record-approval` `en`                           | the session                                                       | English approved                                   |
+| 5   | `translate`                                      | one agent, the Translator                                         | Polish complete, English fingerprints unchanged    |
+| 6   | `language-check`                                 | a fresh agent                                                     | Polish corrected, questions flagged                |
+| 7   | `review-sheet` `pl`, then `record-approval` `pl` | the session with the owner                                        | Polish approved                                    |
+| 9   | ready                                            | the session                                                       | below                                              |
+
+The numbers are those of the plan. **The image comes before the English review**, although the plan counts it as step 8: the page's fingerprint covers the image, and one that is added later costs both approvals.
+
+Steps 2a and 3a repeat until no statement is `not-supported` and each `partly` is mended or flagged for the owner. The pilot took three revisions, each smaller than the one before, and a check after each. If the Drafter needs a passage that the evidence lacks, a Harvester supplements the file first.
+
+## Where does a page stand?
+
+```
+ls evidence/<pantheon>/<god> content/gods/<pantheon>/<god>.yaml review/gods/<pantheon>
+node tools/evidence/check.ts <pantheon>/<god>
+node .claude/skills/draft/measure.ts <pantheon>/<god>
+node tools/content/check.ts --status
+git log --oneline -15 -- evidence/<pantheon>/<god> content/gods/<pantheon>/<god>.yaml
+```
+
+Start at the first step whose state is not reached.
+
+## Side by side
+
+- Harvesters of different sources, at most three agents at once (plan, section 12, decision 3).
+- The Image scout beside the draft and the pre-check. Part 2 of its work waits until no one else writes in the page.
+- Two gods at the same time, if their agents share no file. Both may want the same glossary entry: the session gives it to one of them.
+- **Never two agents in one file**, and never a Checker while the Drafter is still at work.
+
+## Starting an agent
+
+With the Agent tool, model `opus`, effort `high` (the owner's rule, to save credits). Be sparing: an agent for a step, not for a lookup. The prompt needs no more than:
+
+```
+You are the <role> of Numina, repository <absolute path>, branch <branch>.
+Read .claude/skills/<step>/SKILL.md and follow it. It is your full instruction.
+Arguments: <…>
+Also: <story labels in use | ids to judge | findings to mend | what other agents are doing now>
+```
+
+Give the Checker nothing of the Drafter's reasoning and no hint of what you expect. Give the Drafter the Checker's findings point by point: the id, what is wrong, what is wanted; and say which points are the owner's to settle. An agent's report is not proof: run the step's checks yourself before you commit.
+
+## Commits
+
+- Agents never commit. The session commits after each step that passed, **by path** (`git add <file> …`, never `git add -A`: other work may lie in the tree), with a message that says what the step did.
+- Work on the milestone's branch, with the repository's identity. No link to a session in a commit, a pull request or anywhere else.
+- Push when a sheet is ready for the owner, and at the end of the session.
+- After each step bring the status in `docs/PLAN.md`, section 6, up to date.
+
+## The checks
+
+After each step, the two or three commands its file names. Before a push, all of them; `node tools/check.ts --list` shows the steps. The slow ones run side by side, one group for each line, with the logs in a fresh folder:
+
+```
+logs=$(mktemp -d)
+for group in format,lint,types unit sources,names passages content,evidence; do
+  node tools/check.ts --only "$group" >"$logs/$group.log" 2>&1 \
+    && echo "passed $group" || echo "FAILED $group: $logs/$group.log" &
+done
+wait
+```
+
+Steps that build or read the built site share folders and run in one group, one after the other: `build`, `links`, `outside-requests`, `public-build`, `release-switch`, whatever else the list has after them, and `browser`. The browser tests need port 4321 free, and `PW_CHROMIUM_PATH=/usr/bin/chromium` in the sandbox; a preview that is still running blocks them. Run long groups in the background.
+
+## Ready
+
+`node tools/content/check.ts --status` shows the page and its entries as ready in every language, with the image. `node tools/content/check.ts --release` has no finding for these files; findings for other pages are not yours. The page reads well in the draft preview (`npm run build:draft`, then `npm run preview:draft`).
+
+Then report to the owner: what is approved, what the chain cost (agent runs, rounds, time), and what these files, the guide or the format should learn from it. A change to the procedures is made in the same session, while it is fresh.
