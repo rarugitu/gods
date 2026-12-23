@@ -469,3 +469,20 @@ test("the table of drafts has every file with its state in each language", () =>
     true,
   ]);
 });
+
+test("a symbol with an entry leads to it, a symbol without one is plain", () => {
+  const testus = god("testian/testus");
+  const symbols = (testus.symbols ?? []).map((symbol, index) =>
+    index === 0 ? { ...symbol, ref: "glossary:mock-mountain" } : symbol,
+  );
+  const linksOf = (doc: typeof testus) => {
+    const view = godView(doc, options("draft", "en"));
+    assert.ok(view.symbols.state === "filled");
+    return view.symbols.value.map((symbol) => symbol.link);
+  };
+  assert.deepEqual(new Set(linksOf(testus)), new Set([null]));
+  assert.equal(
+    linksOf({ ...testus, symbols })[0],
+    "/en/glossary/#mock-mountain",
+  );
+});

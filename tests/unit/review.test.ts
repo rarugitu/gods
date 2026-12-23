@@ -318,6 +318,20 @@ test("the claim sheet shows each statement with its citation, passage, scan link
     /<ins>Mock Mountain<\/ins><sup>→ glossary:mock-mountain<\/sup>/u,
   );
   assert.match(entry(sheet, "s3"), /<em>lucerna<\/em><sup>la<\/sup>/u);
+  // So is a symbol that links to an entry, whether it is written or not; the
+  // sheet of the page then carries the entry.
+  assert.doesNotMatch(entry(sheet, "staff"), /→/u);
+  const linked = copyOfSample();
+  edit(linked, TESTUS, (text) =>
+    text.replace(
+      "name: { en: checkered staff, pl: laska w kratę }\n",
+      "name: { en: Mock Mountain, pl: Góra Atrap }\n    ref: glossary:mock-mountain\n",
+    ),
+  );
+  assert.match(
+    entry(sheetOf(linked, "testian/testus", "en"), "staff"),
+    /Symbol: Mock Mountain<sup>→ glossary:mock-mountain<\/sup>/u,
+  );
   // A statement without a verdict says so: on a draft that the pre-check
   // has not seen yet.
   const draft = sheetOf(SAMPLE, "testian/sample-sisters", "en");

@@ -38,6 +38,7 @@ import {
   TEMPLATE_FIELDS,
 } from "./content-schema.ts";
 import type { LangMap, PathSegment } from "./content-schema.ts";
+import { passageSpans, spansMeet } from "./content-translators.ts";
 import {
   adder,
   checkShape,
@@ -46,6 +47,62 @@ import {
   readYaml,
 } from "./content-yaml.ts";
 import type { AddProblem, Problem } from "./content-yaml.ts";
+
+/**
+ * The parts of a source by other translators: each names passages that can
+ * be read, in a work the source has, and no two of them share a passage.
+ */
+function checkTranslators(
+  add: AddProblem,
+  id: string,
+  labels: SourceLabels,
+): void {
+  const parts = labels.otherTranslators ?? [];
+  const works = Object.keys(labels.works);
+  if (labels.translator === undefined) {
+    add(
+      "rule",
+      [id, "otherTranslators"],
+      'parts by other translators need a "translator" for the rest of the source',
+    );
+  }
+  parts.forEach((part, i) => {
+    const path = [id, "otherTranslators", i];
+    if (works.length > 0 && part.work === undefined) {
+      add(
+        "rule",
+        path,
+        `the source holds several works: name one with "work" (${listOf(works)})`,
+      );
+    } else if (part.work !== undefined && !works.includes(part.work)) {
+      add(
+        "rule",
+        [...path, "work"],
+        `unknown work "${part.work}" (this source has: ${listOf(works)})`,
+      );
+    }
+    const spans = passageSpans(part.passages);
+    if (spans === null) {
+      add(
+        "rule",
+        [...path, "passages"],
+        `cannot read "${part.passages}": write the passages as the addresses of the source, or their upper levels alone ("10–12", "p. 33–45")`,
+      );
+      return;
+    }
+    for (const other of parts.slice(0, i)) {
+      if (other.work !== part.work) continue;
+      const theirs = passageSpans(other.passages) ?? [];
+      if (spans.some((span) => theirs.some((item) => spansMeet(span, item)))) {
+        add(
+          "rule",
+          [...path, "passages"],
+          `"${part.passages}" and "${other.passages}" share a passage: each passage has one translator`,
+        );
+      }
+    }
+  });
+}
 
 // ---------------------------------------------------------------------------
 // The data files
@@ -432,6 +489,13 @@ export function loadData(
       if (entry.author !== undefined) labels.author = entry.author;
       if (entry.title !== undefined) labels.title = entry.title;
       if (entry.translator !== undefined) labels.translator = entry.translator;
+      if (entry.otherTranslators !== undefined) {
+        labels.otherTranslators = entry.otherTranslators.map(
+          ({ work, ...part }) =>
+            work === undefined ? part : { ...part, work },
+        );
+        checkTranslators(add, id, labels);
+      }
       data.sourceLabels.push(labels);
     }
   }

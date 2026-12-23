@@ -202,6 +202,11 @@ export const EVIDENCE_RULES = {
     severity: "error",
     about: "a quote is in the volume, but not on the scan page it names",
   },
+  "quote-excluded": {
+    severity: "error",
+    about:
+      "a quote is taken from a part of a volume that is never quoted, translated or used as evidence",
+  },
   "quote-split-pages": {
     severity: "error",
     about:

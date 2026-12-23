@@ -161,6 +161,12 @@ export interface LevelDef {
    * ("book" / "pieśń"). Levels without a label are joined with full stops.
    */
   label?: Record<string, string>;
+  /**
+   * The edition prints extra lines (or sections) under the number before
+   * them and a letter: "929a" to "929t" after line 929. Only the last level
+   * can have them, and only where the scheme says so.
+   */
+  lettered?: boolean;
 }
 
 export interface WorkDef {
@@ -265,6 +271,14 @@ function parseLevel(value: unknown, at: string): LevelDef {
     }
     level.label = value["label"];
   }
+  if (value["lettered"] !== undefined) {
+    if (value["lettered"] !== true || type !== "number") {
+      throw new PassagesError(
+        `${at}: "lettered" can only be true, on a number level`,
+      );
+    }
+    level.lettered = true;
+  }
   return level;
 }
 
@@ -274,6 +288,11 @@ function checkLevels(levels: LevelDef[], at: string): void {
     const last = i === levels.length - 1;
     if (level.type === "page" && !last) {
       throw new PassagesError(`${at}: a page can only be the last level`);
+    }
+    if (level.lettered === true && !last) {
+      throw new PassagesError(
+        `${at}: only the last level can have numbers with a letter`,
+      );
     }
     if (level.type === "entry" && levels.length !== 1) {
       throw new PassagesError(`${at}: an entry is the only level of its work`);
@@ -516,8 +535,25 @@ function worksOf(scheme: Scheme, options?: PassagesOptions): WorkDef[] {
 // ---------------------------------------------------------------------------
 // Addresses
 
-/** A number, a roman page number in lower case, or a headword. */
+/**
+ * A number, a number with a letter ("929a"), a roman page number in lower
+ * case, or a headword.
+ */
 export type LevelValue = number | string;
+
+/**
+ * The two halves of a number with a letter: "929a" is number 929, letter
+ * "a". Null for every other value.
+ */
+export function letteredNumber(
+  value: LevelValue | undefined,
+): { number: number; letter: string } | null {
+  if (typeof value !== "string") return null;
+  const match = /^([1-9][0-9]*)([a-z])$/.exec(value);
+  if (match?.[1] === undefined || match[2] === undefined) return null;
+  if (match[1].length > MAX_DIGITS) return null;
+  return { number: Number(match[1]), letter: match[2] };
+}
 
 export interface AddressItem {
   /** The work, when the scheme has several; otherwise null. */
@@ -579,9 +615,20 @@ export function compareText(a: string, b: string): number {
   return a < b ? -1 : a > b ? 1 : 0;
 }
 
-/** Order of two values of one level; throws if they cannot be compared. */
+/**
+ * Order of two values of one level; throws if they cannot be compared. The
+ * lines with a letter stand between their number and the next: 929, 929a,
+ * 929b, 930.
+ */
 function compareValues(a: LevelValue, b: LevelValue): number {
   if (typeof a === "number" && typeof b === "number") return a - b;
+  const [la, lb] = [letteredNumber(a), letteredNumber(b)];
+  if (la !== null || lb !== null) {
+    const x = la ?? (typeof a === "number" ? { number: a, letter: "" } : null);
+    const y = lb ?? (typeof b === "number" ? { number: b, letter: "" } : null);
+    if (x !== null && y !== null)
+      return x.number - y.number || compareText(x.letter, y.letter);
+  }
   if (typeof a === "string" && typeof b === "string") {
     const [ra, rb] = [fromRoman(a), fromRoman(b)];
     if (ra !== null && rb !== null) return ra - rb;
@@ -610,14 +657,34 @@ export function compareLevels(
   return a.length - b.length;
 }
 
-function numberValue(token: string, level: LevelDef): number | string {
-  if (!/^(?:0|[1-9][0-9]*)$/.test(token)) {
-    return `"${token}" is not a whole number without leading zeros`;
+/** One number of an address, or what is wrong with it. */
+function numberValue(
+  token: string,
+  level: LevelDef,
+): { value: LevelValue } | { wrong: string } {
+  const read = readNumber(token, level);
+  if (typeof read === "string") return { wrong: read };
+  const letter = /[a-z]$/.exec(token)?.[0];
+  return { value: letter === undefined ? read : `${read}${letter}` };
+}
+
+function readNumber(token: string, level: LevelDef): number | string {
+  if (level.lettered === true && /^[a-z]$/.test(token)) {
+    return `"${token}" is a letter without its number: both ends of a range are written in full (929a${RANGE_SIGN}929t)`;
   }
-  if (token.length > MAX_DIGITS) {
+  const digits =
+    level.lettered === true
+      ? token.replace(/(?<=[1-9]|[0-9]{2})[a-z]$/, "")
+      : token;
+  if (!/^(?:0|[1-9][0-9]*)$/.test(digits)) {
+    return level.lettered !== true && /^[1-9][0-9]*[a-z]$/.test(token)
+      ? `"${token}" is not a whole number, and the scheme has no ${level.name} with a letter`
+      : `"${token}" is not a whole number without leading zeros${level.lettered === true ? ", alone or followed by one lower-case letter" : ""}`;
+  }
+  if (digits.length > MAX_DIGITS) {
     return `"${token}" is too long for a ${level.name}: a number of an address has at most ${MAX_DIGITS} digits`;
   }
-  const value = Number(token);
+  const value = Number(digits);
   const min = level.min ?? 1;
   if (value < min) return `${level.name} ${value} is below ${min}`;
   if (level.max !== undefined && value > level.max) {
@@ -626,14 +693,17 @@ function numberValue(token: string, level: LevelDef): number | string {
   return value;
 }
 
-function parseNumbers(tokens: string[], levels: LevelDef[]): number[] | string {
-  const values: number[] = [];
+function parseNumbers(
+  tokens: string[],
+  levels: LevelDef[],
+): LevelValue[] | string {
+  const values: LevelValue[] = [];
   for (let i = 0; i < tokens.length; i++) {
     const [token, level] = [tokens[i], levels[i]];
     if (token === undefined || level === undefined) return "too many levels";
-    const value = numberValue(token, level);
-    if (typeof value === "string") return value;
-    values.push(value);
+    const read = numberValue(token, level);
+    if ("wrong" in read) return read.wrong;
+    values.push(read.value);
   }
   return values;
 }
@@ -653,7 +723,7 @@ function parseLocator(
   // "26-30" has the form of a part id, and is still a range with a hyphen.
   if (
     text.includes("-") &&
-    (!SLUG.test(text) || /^[0-9.]+-[0-9.]+$/.test(text)) &&
+    (!SLUG.test(text) || /^[0-9.]+[a-z]?-[0-9.]+[a-z]?$/.test(text)) &&
     last.type !== "entry"
   ) {
     return `a range is written with an en dash (${RANGE_SIGN}), not a hyphen`;
@@ -683,7 +753,7 @@ function parseLocator(
     const head = pageAt === 0 ? "" : text.slice(0, pageAt - 1);
     const pages = text.slice(pageAt + PAGE_MARK.length).split(RANGE_SIGN);
     if (pages.length > 2) return "a range has two ends";
-    let prefix: number[] = [];
+    let prefix: LevelValue[] = [];
     if (upper.length > 0) {
       const tokens = head.split(".");
       if (head === "" || tokens.length !== upper.length) {
@@ -1041,6 +1111,29 @@ export interface PrintedRun {
 
 export type PartKind = "text" | "notes" | "other";
 
+/** Lettered lines of one page: scan page, first and last of the run. */
+export type LetteredRun = [page: number, first: string, last: string];
+
+/** "6.15a" → [6, "15a"]; null if it does not end in a number with a letter. */
+export function letteredLevels(text: string): LevelValue[] | null {
+  const tokens = text.split(".");
+  const last = tokens.pop();
+  if (last === undefined || letteredNumber(last) === null) return null;
+  if (!tokens.every((token) => /^[1-9][0-9]{0,5}$/.test(token))) return null;
+  return [...tokens.map(Number), last];
+}
+
+function isLetteredRun(value: unknown): value is LetteredRun {
+  return (
+    Array.isArray(value) &&
+    value.length === 3 &&
+    isWhole(value[0]) &&
+    [value[1], value[2]].every(
+      (end) => typeof end === "string" && letteredLevels(end) !== null,
+    )
+  );
+}
+
 export interface IndexPart {
   /** Unique in the volume; `edition-notes` addresses can name it. */
   id: string;
@@ -1077,6 +1170,13 @@ export interface IndexPart {
    * `division` (for book and line: `[page, first line, last line]`).
    */
   spans?: number[][];
+  /**
+   * The lines (or sections) that the edition prints under a number with a
+   * letter: `[scan page, first, last]`, written with the levels below
+   * `division`: `[202, "929a", "929q"]`. `spans` holds the whole numbers
+   * only; a page with such lines has a span as well.
+   */
+  lettered?: LetteredRun[];
   /**
    * Scan pages whose first number was not read from the page itself but
    * follows from counting the lines since the nearest page where it was read;
@@ -1242,6 +1342,15 @@ export function parseIndex(value: unknown, file: string): VolumeIndex {
         return bad(`${at}: "spans" must be a list of lists of whole numbers`);
       }
       part.spans = spans;
+    }
+    if (raw["lettered"] !== undefined) {
+      const runs = raw["lettered"];
+      if (!Array.isArray(runs) || !runs.every(isLetteredRun)) {
+        return bad(
+          `${at}: "lettered" must be a list of [scan page, first, last], where first and last are numbers with a letter ("929a")`,
+        );
+      }
+      part.lettered = runs;
     }
     if (raw["entries"] !== undefined) {
       const entries = raw["entries"];
@@ -1490,6 +1599,56 @@ function levelsOfSpan(
   ];
 }
 
+/** The runs of lettered lines on a scan page, with all levels. */
+function letteredOn(
+  part: IndexPart,
+  page: number | undefined,
+): [LevelValue[], LevelValue[]][] {
+  const division = part.division ?? [];
+  return (part.lettered ?? [])
+    .filter((run) => run[0] === page)
+    .map(([, first, last]) => [
+      [...division, ...(letteredLevels(first) ?? [])],
+      [...division, ...(letteredLevels(last) ?? [])],
+    ]);
+}
+
+/**
+ * First and last passage of a page as an address names them: the whole
+ * numbers of its span, or a lettered line that stands before or after them
+ * ("929r–953").
+ */
+function endsOfPage(
+  part: IndexPart,
+  page: number,
+  from: number[],
+  to: number[],
+): [LevelValue[], LevelValue[]] {
+  let [low, high]: [LevelValue[], LevelValue[]] = [from, to];
+  for (const [first, last] of letteredOn(part, page)) {
+    if (compareLevels(first, low) < 0) low = first;
+    if (compareLevels(last, high) > 0) high = last;
+  }
+  return [low, high];
+}
+
+/**
+ * The first and the last whole number that a range can hold: "929c–931"
+ * holds 930 and 931, "929a–929t" holds none (the first comes after the
+ * last). A range of whole numbers comes back as it is.
+ */
+function wholeEnds(
+  start: readonly LevelValue[],
+  end: readonly LevelValue[],
+): [LevelValue[], LevelValue[]] {
+  const at = start.length - 1;
+  const [first, last] = [letteredNumber(start[at]), letteredNumber(end[at])];
+  return [
+    first === null ? [...start] : [...start.slice(0, at), first.number + 1],
+    last === null ? [...end] : [...end.slice(0, at), last.number],
+  ];
+}
+
 function itemText(
   scheme: Scheme,
   item: AddressItem,
@@ -1503,8 +1662,8 @@ function itemText(
 function holdsText(
   scheme: Scheme,
   part: IndexPart,
-  from: number[],
-  to: number[],
+  from: LevelValue[],
+  to: LevelValue[],
   options?: PassagesOptions,
 ): string {
   const item: AddressItem = {
@@ -1560,11 +1719,17 @@ function placesInVolume(
     const depth = work.levels.length - (part.division?.length ?? 0);
     const start = item.start;
     const end = item.end ?? item.start;
-    // The spans of a text part are numbers. A roman page number ("p. xiv")
-    // is none of them: the part has no such page.
-    if (![...start, ...end].every((value) => typeof value === "number")) {
+    // The passages of a text part are numbers, some with a letter. A roman
+    // page number ("p. xiv") is none of them: the part has no such page.
+    if (
+      ![...start, ...end].every(
+        (value) => typeof value === "number" || letteredNumber(value) !== null,
+      )
+    ) {
       continue;
     }
+    const [wholeStart, wholeEnd] = wholeEnds(start, end);
+    const holdsWhole = compareLevels(wholeStart, wholeEnd) <= 0;
     for (const span of part.spans ?? []) {
       const range = levelsOfSpan(part, span, depth);
       const page = span[0];
@@ -1580,9 +1745,26 @@ function placesInVolume(
         ];
         high = [...to.slice(0, lastAt), (to[lastAt] ?? 0) + part.maxError];
       }
-      if (compareLevels(low, end) <= 0 && compareLevels(start, high) <= 0) {
+      const onPage =
+        (holdsWhole &&
+          compareLevels(low, wholeEnd) <= 0 &&
+          compareLevels(wholeStart, high) <= 0) ||
+        letteredOn(part, page).some(
+          ([first, last]) =>
+            compareLevels(first, end) <= 0 && compareLevels(start, last) <= 0,
+        );
+      if (onPage) {
         places.push(
-          place(page, holdsText(scheme, part, from, to, options), estimated),
+          place(
+            page,
+            holdsText(
+              scheme,
+              part,
+              ...endsOfPage(part, page, from, to),
+              options,
+            ),
+            estimated,
+          ),
         );
       }
     }
@@ -1618,8 +1800,10 @@ function breakNotes(
       division.some((value, i) => item.start[i] !== value || end[i] !== value)
     )
       continue;
-    const from = Number(item.start[division.length]);
-    const to = Number(end[division.length]);
+    const numberAt = (value: LevelValue | undefined): number =>
+      letteredNumber(value)?.number ?? Number(value);
+    const from = numberAt(item.start[division.length]);
+    const to = numberAt(end[division.length]);
     const spans = part.spans ?? [];
     for (const [page, step] of part.breaks) {
       const at = spans.findIndex((span) => span[0] === page);
@@ -1910,7 +2094,7 @@ export function addressesOnPage(
         found = true;
         info.addresses.push({
           source,
-          address: `${prefix}${holdsText(scheme, part, range[0], range[1], options)}`,
+          address: `${prefix}${holdsText(scheme, part, ...endsOfPage(part, page, range[0], range[1]), options)}`,
           part: part.id,
           approximate: part.estimated?.includes(page) === true,
           ...extra,
@@ -2059,6 +2243,42 @@ function partsOfDivision(
     }
   }
   return found;
+}
+
+/**
+ * What the index knows of lettered lines under the number of a passage that
+ * it does not hold ("929u"), in words. Null for a passage without a letter.
+ */
+function letteredHint(
+  lookup: Lookup,
+  item: AddressItem,
+  point: readonly LevelValue[],
+  options?: PassagesOptions,
+): string | null {
+  const { scheme } = lookup;
+  const at = point.length - 1;
+  const wanted = letteredNumber(point[at]);
+  if (wanted === null) return null;
+  const base: LevelValue[] = [...point.slice(0, at), wanted.number];
+  const runs = partsOfDivision(lookup, item, point, options)
+    .flatMap(({ part }) =>
+      (part.lettered ?? []).flatMap((run) => letteredOn(part, run[0])),
+    )
+    .filter(
+      ([first]) =>
+        letteredNumber(first[at])?.number === wanted.number &&
+        compareLevels(first.slice(0, at), base.slice(0, at)) === 0,
+    );
+  const text = (start: LevelValue[], end: LevelValue[] | null): string =>
+    itemText(scheme, { work: item.work, start, end }, options);
+  let [low, high]: [LevelValue[] | null, LevelValue[] | null] = [null, null];
+  for (const [first, last] of runs) {
+    if (low === null || compareLevels(first, low) < 0) low = first;
+    if (high === null || compareLevels(last, high) > 0) high = last;
+  }
+  if (low === null || high === null)
+    return `the index has no line or section with a letter under ${text(base, null)}`;
+  return `with a letter, the index has ${text(low, compareLevels(low, high) === 0 ? null : high)}`;
 }
 
 /**
@@ -2337,9 +2557,10 @@ export function checkCitation(
         message: `cannot be checked: the index of ${volume} lists only some entries, and "${headword}" is not among them; no line of the stored text of scan page ${page} opens with that headword either. Confirm the spelling of the headword and the page on the page image`,
       };
     }
+    const hint = letteredHint(lookup, item, item.start, options);
     return {
       status: "mismatch",
-      message: `${nameOf(item)} was not found in ${volume}: ${everywhere.status === "not-found" ? everywhere.message : `the index of ${volume} holds no such passage`}; scan page ${page} is a page ${pageHolds()}`,
+      message: `${nameOf(item)} was not found in ${volume}: ${everywhere.status === "not-found" ? everywhere.message : `the index of ${volume} holds no such passage`}${hint === null ? "" : `; ${hint}`}; scan page ${page} is a page ${pageHolds()}`,
     };
   }
 
@@ -2371,7 +2592,8 @@ export function checkCitation(
           const last =
             top.worksFrom === "volumes"
               ? null
-              : endOfDivision(lookup, single, point, options);
+              : (letteredHint(lookup, single, point, options) ??
+                endOfDivision(lookup, single, point, options));
           const why = [
             ...(top.worksFrom === "volumes" &&
             wide.resolution.status === "not-found"

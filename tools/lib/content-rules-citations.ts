@@ -24,6 +24,7 @@ import { collector, excerpt, passageRule } from "./content-rules-core.ts";
 import type { AddFinding, Finding, RuleInput } from "./content-rules-core.ts";
 import type { LibraryAccess, VolumeInfo } from "./content-rules-library.ts";
 import { allDocs } from "./content-model.ts";
+import type { ExcludedChecker } from "./excluded-text.ts";
 import { findQuote, findSplitQuote } from "./library.ts";
 import type { Page, Volume } from "./library.ts";
 import { OPTIONAL_HYPHEN, normaliseForSearch, quotePattern } from "./text.ts";
@@ -538,10 +539,19 @@ function checkQuote(
   cite: Citation,
   quote: Quote,
   volume: Volume,
+  excluded: ExcludedChecker,
 ): Page | null {
   const verdict = locateQuote(volume, cite, quote);
   if (verdict.finding !== undefined) {
     add(verdict.finding.code, doc, path, verdict.finding.message);
+  }
+  const refused = excluded(
+    volume,
+    quote.page === undefined ? cite.pages : [quote.page],
+    quote.text,
+  );
+  if (refused !== null) {
+    add("quote-excluded", doc, path, `"${excerpt(quote.text)}": ${refused}`);
   }
   return verdict.page;
 }
@@ -652,7 +662,7 @@ function checkCitation(
     const foundOn =
       volume === null || quote.fromImage === true
         ? null
-        : checkQuote(add, doc, quotePath, cite, quote, volume);
+        : checkQuote(add, doc, quotePath, cite, quote, volume, input.excluded);
     checkShown(add, doc, quotePath, quote, info, foundOn);
   });
 

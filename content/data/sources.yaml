@@ -13,6 +13,11 @@
 #     <work id>:
 #       title:   { <language>: … }
 #   translator:  …                   the translator's name as citations give it
+#   otherTranslators:                parts by another translator than the rest
+#     - work:       <work id>        for a source that holds several works
+#       passages:   …                as the source's addresses write them; the
+#                                    upper levels alone name all under them
+#       translator: …
 #
 # A citation prints: author, title, work and passage, then the translator.
 # The title of a work is set in italics. A work under a title of the source
@@ -26,14 +31,14 @@
 # tests/unit/review-data.test.ts compares the two files and names every
 # difference that is left, with its reason.
 #
-# Translators. An entry holds one name for the whole source and every
-# language. So it cannot name the translator of one part (Jakubowski for
-# Eneida 10–12, Brodziński for two poems of Lelewel's Edda of 1828, the
-# translators of the verses in the German Edda), and it cannot mark the
+# Translators. A citation prints the translator of the passage it cites:
+# "translator", or the one whose part under "otherTranslators" holds the
+# passage; a passage that runs over both prints both, in the order of the
+# text. The passage indexes record the translator of every part too, and
+# tests/unit/review-data.test.ts compares the two. An entry cannot mark the
 # language of a translation, which the guide proposes ("(ang.)" on Polish
-# pages, "(Polish)" on English ones). Both need an extension of this format:
-# see the open points of the guide. A source in our own translation (group C)
-# has no translator: the site adds "(our translation)".
+# pages, "(Polish)" on English ones): see its open points. A source in our own
+# translation (group C) has no translator: the site adds "(our translation)".
 
 # 1. Scheme confirmed (sources/passages/checks/hesiod.md).
 hesiod:
@@ -98,12 +103,15 @@ aeneid:
   translator: Fairclough
 
 # 9. Scheme confirmed (sources/PASSAGES.md, sample check). Books 10–12 are
-# by Jakubowski; the passage index records the translator of each book, and
-# an entry holds one name (see the note on translators above).
+# by Jakubowski: the publisher's notice (scan page 12) and the heading of book
+# 10 (scan page 333) say so, and docs/SOURCES.md names both.
 eneida:
   author: { en: Virgil, pl: Wergiliusz }
   title: { en: Eneida, pl: Eneida }
   translator: Dmochowski
+  otherTranslators:
+    - passages: "10–12"
+      translator: Jakubowski
 
 # 10. Scheme confirmed (checks/fasti.md).
 fasti:
@@ -268,9 +276,12 @@ prose-edda:
 
 # 17. Scheme confirmed from the page images (checks/edda-lelewel.md): the
 # edition and the printed page. Each edition is a work, so the year stands
-# with the title. In the edition of 1828 poems V and VI are verse
-# translations by Kazimierz Brodziński, as their headings say; an entry
-# holds one name (see the note on translators above).
+# with the title. In the edition of 1828 poems V and VI, printed pages
+# 33–45, are verse translations by Kazimierz Brodziński, as their headings
+# say; the owner decided on 2026-12-23 that a quote from these pages names
+# Brodziński (docs/CONTENT-GUIDE.md, section 17, point 27). Poem VII, which
+# is Lelewel's, begins on page 45 too, and an address of page 45 alone names
+# Brodziński: a quote from poem VII is taken from page 46 on.
 edda-lelewel:
   works:
     ed-1807:
@@ -278,6 +289,10 @@ edda-lelewel:
     ed-1828:
       title: { en: Edda (1828), pl: Edda (1828) }
   translator: Lelewel
+  otherTranslators:
+    - work: ed-1828
+      passages: p. 33–45
+      translator: Brodziński
 
 # 18. Scheme confirmed (checks/saxo.md): book and printed page.
 saxo:

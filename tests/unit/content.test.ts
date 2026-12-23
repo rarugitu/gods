@@ -1659,6 +1659,50 @@ test("relatives, variants and the template marks are checked", () => {
   );
 });
 
+test("a symbol may link to a glossary entry, checked like a relative", () => {
+  const NAME = "    name: { en: checkered staff, pl: laska w kratę }\n";
+  const withRef = (ref: string, name = NAME): ((text: string) => string) =>
+    swap(NAME, `${name}    ref: ${ref}\n`);
+  const symbolProblems = (ref: string, name = NAME): string[] =>
+    broken(TESTUS, withRef(ref, name)).filter((line) =>
+      line.includes("symbols["),
+    );
+  assertOneProblem(
+    symbolProblems("testia"),
+    /symbols\[0\]\.ref: a symbol is a glossary entry \("glossary:<id>"\), not "testia"$/,
+  );
+  assertOneProblem(
+    symbolProblems("page:about"),
+    /symbols\[0\]\.ref: a symbol is a glossary entry/,
+  );
+  assertOneProblem(symbolProblems("glossary:Not An Id"), /symbols\[0\]\.ref: /);
+  // The name is the entry's term, in each language.
+  const mountain = "    name: { en: Mock Mountain, pl: Góra Atrap }\n";
+  assert.deepEqual(symbolProblems("glossary:mock-mountain", mountain), []);
+  assertOneProblem(
+    symbolProblems(
+      "glossary:mock-mountain",
+      "    name: { en: Mock Mountain, pl: Góra Prób }\n",
+    ),
+    /symbols\[0\]\.name\.pl: the symbol is named "Góra Prób", but "glossary:mock-mountain" has the name "Góra Atrap" in "pl"; the two must agree$/,
+  );
+  // An entry that does not exist yet is a note, not a problem.
+  const root = copyOfSample();
+  edit(root, TESTUS, withRef("glossary:staff"));
+  const model = loadContent(root);
+  assert.deepEqual(model.problems, []);
+  assert.ok(
+    model.pending.some(
+      (item) =>
+        item.path === "symbols[0].ref" && item.target === "glossary:staff",
+    ),
+  );
+  assert.equal(
+    god(model, "testian/testus").symbols?.[0]?.ref,
+    "glossary:staff",
+  );
+});
+
 test("verdicts, flags and approvals are checked", () => {
   const note = broken(
     TESTUS,

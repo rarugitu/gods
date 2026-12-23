@@ -3,6 +3,7 @@
 // its source note. The files write a domain with a capital and a symbol
 // without one; the page gives every label a capital.
 import NoteMark from "./NoteMark.astro";
+import { href } from "../lib/site.ts";
 import type { Language } from "../lib/site.ts";
 import type { LabelledView } from "../lib/views.ts";
 
@@ -22,7 +23,11 @@ function capitalised(label: string): string {
 <ul class="fact-list">
   {items.map((item) => (
     <li>
-      {capitalised(item.label)}
+      {item.link !== null ? (
+        <a href={href(item.link)}>{capitalised(item.label)}</a>
+      ) : (
+        capitalised(item.label)
+      )}
       <NoteMark note={item.note} language={language} />
     </li>
   ))}

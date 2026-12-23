@@ -14,6 +14,8 @@ import { existsSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 
 import type { ContentModel } from "./content-model.ts";
+import { excludedCheckerFromRoot } from "./excluded-text.ts";
+import type { ExcludedChecker } from "./excluded-text.ts";
 import type { ContentDoc, PathSegment } from "./content-schema.ts";
 import { pathText } from "./content-walk.ts";
 import { readYaml } from "./content-yaml.ts";
@@ -112,6 +114,12 @@ export const RULES = {
     draft: "error",
     release: "error",
     about: "a quote is in the volume, but not on the cited scan page",
+  },
+  "quote-excluded": {
+    draft: "error",
+    release: "error",
+    about:
+      "a quote is taken from a part of a volume that is never quoted, translated or used as evidence",
   },
   "quote-split": {
     draft: "note",
@@ -443,6 +451,11 @@ export interface RuleOptions {
   library: LibraryAccess;
   /** The passage index. Left out: addresses are not checked. */
   passages?: PassageChecker;
+  /**
+   * The parts of volumes that are never quoted. Default: the data of the
+   * root (sources/passages/excluded/).
+   */
+  excluded?: ExcludedChecker;
   /** The project root. Default: the root the model was loaded from. */
   root?: string;
   /**
@@ -464,6 +477,7 @@ export interface RuleInput {
   mode: Mode;
   library: LibraryAccess;
   passages: PassageChecker | null;
+  excluded: ExcludedChecker;
   readImage: (file: string) => Uint8Array | null;
   today: string;
   locate: (file: string, path: readonly PathSegment[]) => number | undefined;
@@ -497,6 +511,7 @@ export function ruleInput(
     mode: options.mode,
     library: options.library,
     passages: options.passages ?? null,
+    excluded: options.excluded ?? excludedCheckerFromRoot(root),
     readImage:
       options.readImage ??
       ((file) => {

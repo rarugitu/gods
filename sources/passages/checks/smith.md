@@ -18,8 +18,10 @@ What the pages show (page images of `smith-1` 24, 87, 227, 435; `smith-2` 514, 6
 
 Built from the stored text with the new layout `dictionary-heads` (`tools/lib/passages-modes/layout-dictionary-heads.ts`). Each volume has one part `dictionary` with `entries` (headword → the scan pages the entry stands on) and `"partial": true`.
 
-- The recognised text misreads capitals often ("ACIIMET", "MPIRCU'RIUS"), so one reading of a headword is not trusted. A headword is in the index if (a) the profile asks for it and a line opens with exactly that headword where the running heads around allow it by the alphabet, or (b) a line opens with a headword and a running head of the same page reads the same: two readings that agree. That gives 755 headwords in volume I, 788 in II, 833 in III (2,376), of several thousand entries per volume. **An entry that is not in the index may well be in the book**; `check` says so ("lists only some entries").
-- The profiles ask for the gods below and for Bacchus, Cronus, Liber, Orcus, Pluton. To add an entry, add its headword to `entries` in the profile of its volume and rebuild; the build stops if no line opens with it.
+- The recognised text misreads capitals often ("ACIIMET", "MPIRCU'RIUS"), so one reading of a headword is not trusted. A headword is in the index if a line opens with it and (a) the profile asks for it and the running heads around allow it by the alphabet, or (b) a running head of the same page reads the same, or (c) the running text of the volume has the same name in ordinary letters, and the entry stands where the alphabet wants it: between the head of the column before and the head of its own column, or, where a head is missing or misread, between the nearest confirmed entries within two pages. That gives 1,891 headwords in volume I, 1,847 in II, 1,987 in III (5,725), of several thousand entries per volume. **An entry that is not in the index may well be in the book**; `check` says so ("lists only some entries").
+- **Why (c) was added on 2026-12-24.** A running head names only the last entry of its column, so until then every entry further up a column was missing unless the profile asked for it: Europa, Eurynome, Hebe, Horae, Metis and Mnemosyne, and 3,349 headwords in all (1,136, 1,059 and 1,154). No headword and no page went from the index; 67 entries gained a page, where a second article under the same headword opens or the last entry of a page runs on under a misread head.
+- What (c) leaves out: openings whose name the running text does not have in the same spelling (about 900 to 1,100 lines per volume; most are misread capitals, some are names that stand nowhere else), numerals, words the recognition broke, and lines out of their place in the alphabet. What it can let in: a name misread the same way twice ("Vibenna Cables" for Caeles is one). Such a headword is one nobody will cite.
+- The profiles ask for the gods below, for Bacchus, Cronus, Liber, Orcus, Pluton, and for Europa, Eurynome, Hebe, Horae, Metis, Mnemosyne. To add an entry, add its headword to `entries` in the profile of its volume and rebuild; the build stops if no line opens with it.
 - The pages of an entry: every page on which a line opens with the headword, the pages beside those whose head names it, and the page after one whose last entry it is when that page starts with text of no entry opening on it. For the 27 articles of the table below the last page was checked against the page that holds the closing initials, in the stored text: all agree.
 - Running heads were read on 1,090 of 1,093 pages in volume I, 1,215 of 1,219 in II, 1,332 of 1,334 in III (the build report lists the others).
 - Overrides: `smith-2` scan page 1060 (the opening of Mercurius, recognised as "MPIRCU'RIUS"; seen on the page image); `smith-3` scan page 13 (carries no printed number; see below).
@@ -84,6 +86,27 @@ The `sample` command draws only from parts with `spans`, so it has nothing to dr
 | Atymnius | smith-1 | 435 | 417 | right | "ATY'MNIUS … a son of Zeus and Cassiopeia" at the foot of column 1, ends at the top of column 2 "[L. S.]" |
 | Acca Laurentia | smith-1 | 24 | 6 | right | "ACCA LAURE'NTIA or LARE'NTIA, a mythical woman" in column 1, ends at the top of column 2 "[L. S.]" |
 | Narses | smith-2 | 1155 | 1141 | right | column 1 and the top of column 2 are the end of the article ("[W. P.]"); it opens on scan page 1153; head "NARSES." |
+
+10 of 10 right.
+
+### The entries added on 2026-12-24
+
+The six entries that were asked for, each read on the page image and complete on its page: Europa (`smith-2` 122, column 1), Eurynome (126, 1), Hebe (375, 1), Horae (531, 1 and 2), Metis (1082, 1), Mnemosyne (1120, 1).
+
+Ten more, drawn at random from the 3,349 new headwords and looked at on the page image. "Right" as above.
+
+| Address | Volume | Scan page | Printed | Verdict | Note |
+| --- | --- | --- | --- | --- | --- |
+| Attus Clausus | smith-1 | 435 | 417 | right | column 1, "[Clausus and Claudia Gens]", after "ATTIUS TULLIUS" |
+| Hyrieus | smith-2 | 559 | 545 | right | opens at the foot of column 2 of scan page 558 and ends at the top of 559 |
+| Tillius Cimber | smith-3 | 1141 | 1129 | right | column 2, "[Cimber.]" |
+| Merops | smith-2 | 1062 | 1048 | right | column 2, four persons |
+| Phrixus | smith-3 | 370 | 358 | right | column 1 |
+| Myrsus | smith-2 | 1146 | 1132 | right | column 1 |
+| Drymon | smith-1 | 1107 | 1089 | right | column 1 |
+| Agnaptus | smith-1 | 92 | 74 | right | column 1 |
+| Eurydamas | smith-2 | 123 | 109 | right | column 1 |
+| Scamander | smith-3 | 746 | 734 | right | column 1, two articles |
 
 10 of 10 right.
 

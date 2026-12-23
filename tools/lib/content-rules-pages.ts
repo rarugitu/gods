@@ -297,11 +297,11 @@ export function keyOfTarget(
   }
 }
 
-/** True when a page refers to a key in a sentence or as a relative. */
+/** True when a page refers to a key in a sentence, as a relative or as a symbol. */
 function refersTo(page: LoadedGodPage, key: string): boolean {
-  for (const relative of page.relatives ?? []) {
-    if (relative.ref === undefined) continue;
-    const target = parseTarget(relative.ref);
+  for (const named of [...(page.relatives ?? []), ...(page.symbols ?? [])]) {
+    if (named.ref === undefined) continue;
+    const target = parseTarget(named.ref);
     if (
       typeof target !== "string" &&
       keyOfTarget(target, page.pantheon) === key

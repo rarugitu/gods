@@ -50,6 +50,8 @@ import type {
   EvidencePassage,
   LoadedEvidence,
 } from "./evidence.ts";
+import { excludedCheckerFromRoot } from "./excluded-text.ts";
+import type { ExcludedChecker } from "./excluded-text.ts";
 import type { Volume } from "./library.ts";
 import { GODS_NAME, loadGodsFile } from "./names.ts";
 import type { GodsFile } from "./names.ts";
@@ -91,6 +93,8 @@ export interface EvidenceContext {
   passages: PassageChecker | null;
   /** The passage index for original texts. Null with `passages`. */
   originals: OriginalsBridge | null;
+  /** The parts of volumes that are never used (sources/passages/excluded/). */
+  excluded: ExcludedChecker;
 }
 
 /** A project root that the evidence cannot be checked against. One line for the user. */
@@ -260,6 +264,7 @@ export function evidenceContextFromRoot(root: string): EvidenceContext {
     library,
     passages: null,
     originals: null,
+    excluded: excludedCheckerFromRoot(root),
   };
   if (existsSync(join(root, ...PASSAGES_DIR, SCHEMES_NAME))) {
     const options: PassagesOptions = {
@@ -466,6 +471,14 @@ function checkPassage(
           [...path, "quotes", i],
           verdict.finding.message,
         );
+      }
+      const refused = context.excluded(
+        stored,
+        quote.page === undefined ? passage.pages : [quote.page],
+        quote.text,
+      );
+      if (refused !== null) {
+        add("quote-excluded", [...path, "quotes", i], refused);
       }
     });
   }

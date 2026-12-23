@@ -30,6 +30,11 @@ import {
 } from "node:fs";
 import { dirname, join } from "node:path";
 
+import {
+  ExcludedTextError,
+  loadExcluded,
+  placeExcluded,
+} from "./excluded-text.ts";
 import { TEXT_NAME, listVolumes, loadVolume, stableJson } from "./library.ts";
 import type { LibraryOptions, Page, Volume } from "./library.ts";
 import { DEFAULT_LAYOUT, MODES } from "./passages-modes/registry.ts";
@@ -51,6 +56,7 @@ import {
   SEALS_NAME,
   canonicalAddress,
   clearPassagesCache,
+  compareLevels,
   compareText,
   formatAddress,
   fromRoman,
@@ -58,6 +64,8 @@ import {
   indexPath,
   isHeadword,
   knownVolumes,
+  letteredLevels,
+  letteredNumber,
   loadIndex,
   loadSchemes,
   loadSeals,
@@ -70,6 +78,8 @@ import {
 } from "./passages.ts";
 import type {
   IndexPart,
+  LetteredRun,
+  LevelDef,
   PassagesOptions,
   PrintedRun,
   Scheme,
@@ -162,6 +172,13 @@ export interface Override {
    * page. The mode that reads it says what it means.
    */
   data?: unknown;
+  /**
+   * The lines (or sections) of the page that the edition numbers with a
+   * letter, by part of the index: `{"theogony": ["929a", "929q"]}`, first
+   * and last, written with the levels below the part's division. The core
+   * enters them in the part (`IndexPart.lettered`); no mode reads them.
+   */
+  lettered?: Record<string, [string, string]>;
   /**
    * Sets the printed numbers of a run of scan pages: scan page `from`
    * carries `first`. `first: null` says that the pages carry none.
@@ -356,6 +373,32 @@ export function parseOverrides(
       override.data = raw["data"];
       kinds++;
     }
+    if (raw["lettered"] !== undefined) {
+      const runs = raw["lettered"];
+      if (!isRecord(runs) || Object.keys(runs).length === 0) {
+        throw new PassagesError(
+          `${at}: "lettered" must map part ids to [first, last]`,
+        );
+      }
+      override.lettered = {};
+      for (const [part, run] of Object.entries(runs)) {
+        const [first, last]: unknown[] = Array.isArray(run) ? run : [];
+        if (
+          !Array.isArray(run) ||
+          run.length !== 2 ||
+          typeof first !== "string" ||
+          typeof last !== "string" ||
+          letteredLevels(first) === null ||
+          letteredLevels(last) === null
+        ) {
+          throw new PassagesError(
+            `${at}: "lettered" of part "${part}" must be [first, last], two numbers with a letter ("929a")`,
+          );
+        }
+        override.lettered[part] = [first, last];
+      }
+      kinds++;
+    }
     if (raw["printed"] !== undefined) {
       const run = raw["printed"];
       if (
@@ -391,7 +434,7 @@ export function parseOverrides(
     }
     if (kinds !== 1) {
       throw new PassagesError(
-        `${at}: must set exactly one of "class", "firstLine", "lines", "data", "printed"`,
+        `${at}: must set exactly one of "class", "firstLine", "lines", "data", "lettered", "printed"`,
       );
     }
     return override;
@@ -880,6 +923,26 @@ export function buildIndex(
     }
     ids.add(part.id);
   }
+  for (const override of mine) {
+    if (override.lettered === undefined || override.page === undefined)
+      continue;
+    used.add(override);
+    for (const [partId, [first, last]] of Object.entries(override.lettered)) {
+      const part = parts.find((p) => p.id === partId && p.kind === "text");
+      if (part === undefined) {
+        throw new PassagesError(
+          `${id}: the override of scan page ${override.page} names lettered lines of "${partId}", which is no text part of the volume`,
+        );
+      }
+      part.lettered = [
+        ...(part.lettered ?? []),
+        [override.page, first, last] satisfies LetteredRun,
+      ].sort((a, b) => a[0] - b[0]);
+      report.push(
+        `override: scan page ${override.page} holds ${first === last ? first : `${first}–${last}`} of ${partId} (${override.reason})`,
+      );
+    }
+  }
 
   const unused = mine.filter((o) => !used.has(o));
   if (unused.length > 0) {
@@ -906,6 +969,83 @@ export function buildIndex(
 
 // ---------------------------------------------------------------------------
 // Checking an index against itself
+
+/**
+ * What is wrong with the lettered lines of a part. They follow the number
+ * they are named after, so they stand on a page that holds that number or
+ * opens with the next one; and the letters run from "a" without a gap, also
+ * over the foot of a page.
+ */
+function letteredFaults(
+  part: IndexPart,
+  depth: number,
+  level: LevelDef | undefined,
+  whole: boolean,
+): string[] {
+  const faults: string[] = [];
+  const reached = new Map<string, string>();
+  for (const [page, first, last] of part.lettered ?? []) {
+    const at = `the lettered lines ${first}–${last} of scan page ${page}`;
+    if (level?.lettered !== true) {
+      faults.push(`${at}: the scheme allows no numbers with a letter there`);
+      continue;
+    }
+    const [from, to] = [letteredLevels(first), letteredLevels(last)];
+    const [low, high] = [
+      letteredNumber(from?.[depth - 1]),
+      letteredNumber(to?.[depth - 1]),
+    ];
+    if (
+      from?.length !== depth ||
+      to?.length !== depth ||
+      low === null ||
+      high === null
+    ) {
+      faults.push(`${at}: they should have ${depth} level(s)`);
+      continue;
+    }
+    const upper = from.slice(0, -1).join(".");
+    if (
+      upper !== to.slice(0, -1).join(".") ||
+      low.number !== high.number ||
+      low.letter > high.letter
+    ) {
+      faults.push(`${at}: a run has one number, and its letters rise`);
+      continue;
+    }
+    const base = [...from.slice(0, -1).map(Number), low.number];
+    const span = part.spans?.find((s) => s[0] === page);
+    const start = span?.slice(1, 1 + depth) ?? [];
+    const end = span?.slice(1 + depth) ?? [];
+    const next = [...base.slice(0, -1), low.number + 1];
+    if (
+      span === undefined ||
+      compareLevels(base, end) > 0 ||
+      (compareLevels(base, start) < 0 && compareLevels(next, start) !== 0)
+    ) {
+      faults.push(
+        `${at}: the page holds neither the number before them nor the one after`,
+      );
+    }
+    const key = base.join(".");
+    const before = reached.get(key);
+    const expected =
+      before === undefined
+        ? ["a"]
+        : [
+            String.fromCharCode(before.charCodeAt(0) + 1),
+            // A section can run over the foot of a page; a line cannot.
+            ...(whole ? [] : [before]),
+          ];
+    if (!expected.includes(low.letter)) {
+      faults.push(
+        `${at}: they should start with "${expected[0] ?? ""}"${before === undefined ? "" : `, after ${key}${before} on a page before`}`,
+      );
+    }
+    reached.set(key, high.letter);
+  }
+  return faults;
+}
 
 /**
  * Looks for faults inside an index: pages that do not exist, parts and runs
@@ -1132,6 +1272,8 @@ export function checkIndex(
           `${at}: scan page ${page} is marked counted, estimated or as a break but has no span`,
         );
     }
+    for (const fault of letteredFaults(part, depth, lastLevel, whole))
+      say(`${at}: ${fault}`);
     if ((part.estimated?.length ?? 0) > 0 && part.maxError === undefined) {
       say(`${at}: estimated pages need "maxError"`);
     }
@@ -1155,6 +1297,8 @@ export interface VerifyResult {
    * right: `checks/<source>.md`.
    */
   sampleChecks: { source: string; right: number }[];
+  /** The lists of excluded text, each found place by place in the stored text. */
+  excluded: { volume: string; places: number }[];
 }
 
 export interface VerifyOptions extends PassagesOptions {
@@ -1423,6 +1567,7 @@ export function verifyPassages(options?: VerifyOptions): VerifyResult {
     verified: [],
     byHand: [],
     sampleChecks: [],
+    excluded: [],
   };
   const guard = (what: string, run: () => void): void => {
     try {
@@ -1430,6 +1575,7 @@ export function verifyPassages(options?: VerifyOptions): VerifyResult {
     } catch (error) {
       if (
         !(error instanceof PassagesError) &&
+        !(error instanceof ExcludedTextError) &&
         !(error instanceof Error && error.name === "LibraryError")
       )
         throw error;
@@ -1441,6 +1587,16 @@ export function verifyPassages(options?: VerifyOptions): VerifyResult {
     const checks = checkSampleChecks(options);
     result.problems.push(...checks.problems);
     result.sampleChecks = checks.sampleChecks;
+  });
+  guard("excluded text", () => {
+    const root = options?.root ?? PASSAGES_ROOT;
+    for (const file of loadExcluded(root).values()) {
+      const placed = placeExcluded(
+        file,
+        loadVolume(file.volume, libraryOptions(options)),
+      );
+      result.excluded.push({ volume: file.volume, places: placed.length });
+    }
   });
   // Each volume has its own files, and a fault in one of them is a problem
   // of that volume only.

@@ -6,6 +6,7 @@
 import assert from "node:assert/strict";
 import {
   cpSync,
+  mkdirSync,
   mkdtempSync,
   readFileSync,
   rmSync,
@@ -607,6 +608,37 @@ const CASES: Case[] = [
           'passage: "2"\n            volume: testament-1\n            pages: [3]',
           'passage: "2"\n            volume: testament-1\n            pages: [2]',
         ),
+      );
+    },
+  },
+  {
+    name: "a quote from a part of a volume that is never used",
+    code: "quote-excluded",
+    file: TESTUS,
+    severity: "error",
+    message:
+      /^"In his hand Testus bore a checkered staff\.": the words are taken from the line on the staff \(scan page 2 of "testament-1"\), which is among the lines of another translator: never quoted, translated or used as evidence\. Decided in the fixture\.$/,
+    breakIt: (root) => {
+      const folder = join(root, "sources", "passages", "excluded");
+      mkdirSync(folder, { recursive: true });
+      writeFileSync(
+        join(folder, "testament-1.json"),
+        JSON.stringify({
+          format: 1,
+          volume: "testament-1",
+          what: "lines of another translator",
+          decision: "Decided in the fixture.",
+          basis: "The note of the fixture.",
+          places: [
+            {
+              page: 2,
+              what: "the line on the staff",
+              sure: "named",
+              from: "In his hand",
+              to: "staff",
+            },
+          ],
+        }),
       );
     },
   },
@@ -2373,4 +2405,41 @@ test("another spelling of the page's own god does not excuse the name of the oth
 test("the name rule never fails the check", () => {
   assert.equal(severityOf("name-other-pantheon", "draft"), "warning");
   assert.equal(severityOf("name-other-pantheon", "release"), "warning");
+});
+
+test("a page that names a glossary entry as a symbol refers to it", () => {
+  const root = copyOfSample();
+  const approvedWith = (): string[] =>
+    run(root)
+      .filter((finding) => finding.code === "approval-with")
+      .map((finding) => finding.path);
+  edit(
+    root,
+    MOUNTAIN,
+    swap(
+      `${MOUNTAIN_APPROVED_END}\n    with: testian/testus`,
+      `${MOUNTAIN_APPROVED_END}\n    with: testian/sample-sisters`,
+    ),
+  );
+  assert.deepEqual(approvedWith(), ["approvals.en.with"]);
+  edit(root, SISTERS, (text) =>
+    text.replace("domains, symbols, myths", "domains, myths").replace(
+      "\nsummary:\n",
+      `
+symbols:
+  - id: hill
+    name: { en: Mock Mountain, pl: Góra Atrap }
+    ref: glossary:mock-mountain
+    cites:
+      - source: testament
+        work: trials
+        passage: "1"
+        volume: testament-1
+        pages: [1]
+
+summary:
+`,
+    ),
+  );
+  assert.deepEqual(approvedWith(), []);
 });

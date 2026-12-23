@@ -143,6 +143,10 @@ testament: # a source id of SOURCES.md
     lamps:
       title: { en: The Lamps, pl: Lampy }
   translator: Translator # optional; printed after "trans." / "przeł."
+  otherTranslators: # optional; the parts of the source that someone else translated
+    - work: lamps # needed when the source holds several works
+      passages: "3–4" # an address or a list of addresses, as a citation writes it
+      translator: Another
 handbook:
   author: { en: Mock, pl: Mock }
   title: { en: Handbook of Invented Gods, pl: Handbook of Invented Gods } # for a source that is one work
@@ -152,11 +156,13 @@ A citation is printed as *author, title, work, passage, translator*, each part w
 
 - The title of a work is set off, in italics on the site. A work of a source that has a `title` of its own is a part of that book (a poem of a collection) and is printed plain after the title: "*Collected*, Part 3".
 - The passage is printed as it is stored. One that opens with a number follows the title after a space ("*The Trials* 1"); any other follows after a comma ("*Ballada o próbach*, stanza 1").
-- The translator follows the word for "translated by", which is an interface text of the site (`notes.translatedBy`: "trans.", „przeł.”).
+- The translator follows the word for "translated by", which is an interface text of the site (`notes.translatedBy`: "trans.", „przeł.”). It is **the translator of the passage cited**: the one of `otherTranslators` whose `passages` hold it, and `translator` everywhere else. A citation that runs over a boundary names both, in the order of the text: "*Eneida* 9.800–10.5, trans. Dmochowski, Jakubowski".
 
 A source needs its entry before the first page cites it. An entry needs at least one of `author`, `title` and `works`. For the listed sources the work ids are those of the passage schemes (`sources/passages/schemes.json`); a test compares the two files (`tests/unit/review-data.test.ts`).
 
-**What an entry cannot say.** It holds one `translator` for the whole source and every language, and nothing about the language of the translation. So a citation cannot name the translator of one part of a source (books 10–12 of the *Eneida*), mark a translation as English or Polish, or name the editor of one volume among the editors' notes. The content guide proposes all three (`CONTENT-GUIDE.md`, sections 11 and 17); each needs an extension of this file's format and is not built.
+**A source with more than one translator.** `passages` compares numbers level by level, and an address of fewer levels holds everything below it: `10–12` is books 10 to 12 of the *Eneida*, `p. 33–45` is thirteen pages. The format check refuses an entry without a main `translator`, a work the source does not have, passages it cannot read, and two parts that overlap; and a citation whose passage it cannot read in a source that has `otherTranslators`, because its translator cannot be told. A test compares every name that is printed with the translators the passage indexes record. Two sources use it: `eneida` (books 10–12: Jakubowski) and `edda-lelewel` (`ed-1828`, pp. 33–45: Brodziński, by the owner's decision, although the next poem, which is Lelewel's, begins at the foot of p. 45: quote that one from p. 46 on).
+
+**What an entry cannot say.** Nothing about the language of the translation. So a citation cannot mark a translation as English or Polish, or name the editor of one volume among the editors' notes. The content guide proposes both (`CONTENT-GUIDE.md`, sections 11 and 17); each needs an extension of this file's format and is not built.
 
 ## 5. Texts, sentences and citations
 
@@ -263,7 +269,8 @@ What is stored and what is derived:
 | Part of "Testor, *The Trials* 1–2, trans. Translator" | Comes from |
 |---|---|
 | The source and its rank | `source`, looked up in `SOURCES.md` |
-| Author, title of the work, translator | `data/sources.yaml`, by `source` and `work`, in the language of the page |
+| Author, title of the work | `data/sources.yaml`, by `source` and `work`, in the language of the page |
+| Translator | `data/sources.yaml`, by `source`, `work` and `passage` |
 | The passage | `passage`, printed as it is stored |
 | The scan page, for the review sheet and the quote check | `volume` and `pages` |
 | "our translation" after the note of a statement | A statement all of whose sources are in a group with `ourTranslation: true` (`data/source-groups.yaml`): `restsOnOurTranslation` |
@@ -309,6 +316,8 @@ The site marks "our translation" once per statement, as the PRD words it. The re
 
 A quote is plain text: inline marks are not read in it. A quote that runs over a page break is cited as two quotes.
 
+**Text that is never quoted.** A volume may hold words of a translator who is not cleared for use. They are listed in `sources/passages/excluded/` (`sources/PASSAGES.md`, "Text that is never used"): today the stanzas by Genzmer in the German *Jüngere Edda*. A quote taken from one, shown or not, is an error in a draft too (`quote-excluded`), here and in the evidence files; the prose beside it may be quoted.
+
 **A quote from a volume without recognised text.** The fetch plan marks a scan that has no text in the library (`"text": "none"`: the two scans of Lelewel's *Edda*). No script can find a quote there, so the quote is read from the page image and says so:
 
 ```yaml
@@ -347,6 +356,10 @@ domains:
 symbols:
   - id: staff
     name: { en: checkered staff, pl: laska w kratę }
+    cites: [ … ]
+  - id: mountain
+    name: { en: Mock Mountain, pl: Góra Atrap }
+    ref: glossary:mock-mountain # optional: the symbol's glossary entry, whether it exists yet or not
     cites: [ … ]
 
 relatives:
@@ -404,6 +417,7 @@ Rules the format check enforces:
 
 - **Ids.** The ids of claims, myths, variants, symbols and relatives share one space in the file and are unique in it. A statement is addressed as *file key* + *id* (`testian/testus` `s1`); a domain as `domain:<id>`.
 - **Relatives.** `name` is always given, so the page reads the same before and after the relative gets a page. When `ref` leads to a file that exists, the name must be that file's main name in each language. `ref` is a god or group page or a glossary entry.
+- **Symbols.** A symbol may have a `ref` too, to a glossary entry only (`glossary:<id>`). It is held to the same rule: when the entry exists, the name of the symbol must be the entry's term in each language; when it does not, the reference is listed as a note and the name is plain text until it does. The site and the review sheet show it as a link. A page that names an entry this way refers to it, as one whose sentence links to it does, so the entry may be approved `with` that page.
 - **Variants.** `of` names something of the main version: not a variant, not a claim inside one, not a relative marked with a `variant`. "The main version cites the highest-ranked source" is then a comparison of two sets of citations: those of what `of` names (for a myth, all its claims) and those of the variant's own claims and of the relatives marked with it. The loader gives both sets (`variantTargets`, `variantStatements`, `bestRank`).
 - **Family trees** (phase 2) read `relatives`: the entries without `variant` are the main line, those with one are the other versions, each with its source.
 - **The page template** is: `original`, `otherNames`, `domains`, `symbols`, `relatives`, `myths`, `variants`, `image`, and the `sections` its pantheon lists in `pantheons.yaml`. `name` and `summary` are always needed. A part is either filled or listed in `notKnown`, never both; a part that is neither is *missing* and the page is not done (`templateStatus`). The site prints "not known from the sources" for a part listed in `notKnown`.
@@ -532,7 +546,7 @@ check:
   fingerprint: sha256:3f0c2a9d51b7e846 # of what was checked
 ```
 
-The `fingerprint` ties the verdict to what the checker compared: the statement in the default language, its citations (source, work, passage, volume, pages) and its quoted passages. It is `sha256:` and the first 16 hex digits of a sha256, and is printed by
+The `fingerprint` ties the verdict to what the checker compared: the statement in the default language (of a relative or a symbol its `ref` too), its citations (source, work, passage, volume, pages) and its quoted passages. It is `sha256:` and the first 16 hex digits of a sha256, and is printed by
 
 ```
 node tools/content/validate.ts --check-fingerprint <file key> <ref>
@@ -579,7 +593,7 @@ What a reader sees, in every language:
 
 | File | Covered |
 |---|---|
-| God or group page | id, pantheon, type; the main name in the language; the original form and the other spellings with their tags; domains; symbols and relatives (ids, kind, name in the language, `ref`, `variant`); every claim of the summary, the myths, the variants and the sections (id, sentence in the language); the titles in the language; variant ids and `of`; `notKnown`; the id of the image; and **every citation** of all of these |
+| God or group page | id, pantheon, type; the main name in the language; the original form and the other spellings with their tags; domains; symbols and relatives (ids, kind, name in the language, `ref`, `variant`; a symbol without a `ref` counts exactly as before symbols could have one); every claim of the summary, the myths, the variants and the sections (id, sentence in the language); the titles in the language; variant ids and `of`; `notKnown`; the id of the image; and **every citation** of all of these |
 | Glossary entry | id, kind, term in the language, original form, other spellings, pantheons, the claims and their citations |
 | Image record | id, file name, **the sha256 of the image file**, title, creator, date, origin, licence, institution, credit and alt text in the language, `aiGenerated`, the AI tool and the citations of an AI image |
 | Plain page | id, place, pantheon, subject, title, every block and claim in the language, and their citations |

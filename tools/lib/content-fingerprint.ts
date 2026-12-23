@@ -205,6 +205,9 @@ export function visibleContent(doc: ContentDoc, lang: string): Json {
         symbols: (doc.symbols ?? []).map((entry) => ({
           id: entry.id,
           name: inLanguage(entry.name, lang),
+          // Only where there is one: a symbol without a reference has the
+          // fingerprint it had before symbols could have one.
+          ...(entry.ref === undefined ? {} : { ref: entry.ref }),
           cites: visibleCites(entry.cites, cover),
         })),
         relatives: (doc.relatives ?? []).map((entry) => ({
@@ -331,6 +334,7 @@ export function checkedContent(citable: Citable, lang: string): Json {
       return {
         ...head,
         name: inLanguage(citable.item.name, lang),
+        ...(citable.item.ref === undefined ? {} : { ref: citable.item.ref }),
         cites: checkedCites(citable.item.cites, lang),
       };
     case "relative":

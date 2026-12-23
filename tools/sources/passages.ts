@@ -234,6 +234,11 @@ function verify(argv: string[]): number {
   console.log(
     `sample checks: ${result.sampleChecks.length} confirmed schemes have theirs on file${few.length === 0 ? "" : `; fewer than ten samples: ${few.map((check) => `${check.source} (${check.right})`).join(", ")}`}`,
   );
+  if (result.excluded.length > 0) {
+    console.log(
+      `excluded text: ${result.excluded.map((list) => `${list.volume} (${list.places} places)`).join(", ")}, each found in the stored text`,
+    );
+  }
   if (result.notIndexed.length > 0) {
     console.log(
       `stored volumes without an index: ${result.notIndexed.join(", ")}`,

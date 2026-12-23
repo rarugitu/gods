@@ -14,7 +14,7 @@ Number of the hymn and line of the Greek text: `2.1–3`. No work id or name was
 - **How exact an address is.** As for the Iliad: exact to the page on the English side, to the line on the Greek side. On a page with several hymns the hymn is found under its numeral.
 - **The numbering is not always in step with the lines**:
   - Hymn 1 is two fragments (lines 1–9 and 10–21, with rows of asterisks).
-  - Hymn 3 prints two extra lines as 539a and 539b; hymn 31 one as 15a. They have no whole number.
+  - Lines numbered with a letter have addresses of their own since 2026-12-24 (`3.539a–539b`, `4.526a`, `4.568a–568b`, `31.15a`): hymn 3 prints two as 539a and 539b (scan pages 418 and 419), hymn 4 one as 526a (456 and 457) and two as 568a and 568b (460 and 461), hymn 31 one as 15a (514 and 515). All were read on the page images of the Greek pages. `3.539` is still line 539 alone.
   - Hymn 29: the edition prints the line numbered 10 before line 9. Lines 1–8 and 10 are on scan pages 510 and 511, lines 9 and 11–14 on 512 and 513. The index gives the first pair 1–10 and the second 9–14 and records the step back, so `29.9` and `29.10` resolve to both pairs.
   - Hymn 5 marks 141 and 156 where 140 and 155 would be expected (scan page 472): the count of the edition is not the count of the lines on the page there.
 

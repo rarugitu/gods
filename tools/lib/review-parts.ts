@@ -826,14 +826,14 @@ export function statementWords(
       return `Domain: ${escapeMarkdown(domainLabel(model, citable.item.domain, lang))}`;
     case "symbol": {
       const name = citable.item.name[lang];
-      return `Symbol: ${name === undefined ? missing : escapeMarkdown(name)}`;
+      return `Symbol: ${name === undefined ? missing : escapeMarkdown(name)}${refNote(context, view.doc, citable.item.ref, lang)}`;
     }
     case "relative": {
       const name = citable.item.name[lang];
       const kind = escapeMarkdown(
         relationLabel(model, citable.item.kind, lang),
       );
-      return `${kind}: ${name === undefined ? missing : escapeMarkdown(name)}${relativeNote(context, view.doc, citable.item.ref, lang)}`;
+      return `${kind}: ${name === undefined ? missing : escapeMarkdown(name)}${refNote(context, view.doc, citable.item.ref, lang)}`;
     }
     case "name":
       return `${citable.ref === "original" ? "Original form" : "Other spelling"}: ${nameForm(model, citable.item)}`;
@@ -848,7 +848,8 @@ export function nameForm(
   return `${escapeMarkdown(form.text)} (${code(form.lang)}, ${escapeMarkdown(tagLabel(model, form.lang))})`;
 }
 
-function relativeNote(
+/** Where the reference of a relative or a symbol leads, as a small note. */
+function refNote(
   context: ReviewContext,
   doc: ContentDoc,
   ref: string | undefined,
@@ -930,7 +931,10 @@ export function glossaryRefs(model: ContentModel, doc: ContentDoc): string[] {
     if (!ids.includes(target.id)) ids.push(target.id);
   };
   for (const citable of citables(doc)) {
-    if (citable.kind === "relative" && citable.item.ref !== undefined) {
+    if (
+      (citable.kind === "relative" || citable.kind === "symbol") &&
+      citable.item.ref !== undefined
+    ) {
       add(parseTarget(citable.item.ref));
     }
     if (citable.kind !== "claim") continue;

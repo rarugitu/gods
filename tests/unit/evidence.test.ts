@@ -185,6 +185,7 @@ test("the findings shared with the content rules have their severities, but for 
   assert.deepEqual(shared, [
     "quote-not-found",
     "quote-wrong-page",
+    "quote-excluded",
     "quote-split-pages",
     "quote-image-marker",
     "quote-from-image",

@@ -18,14 +18,22 @@
 //     that headword on a page where the heads around allow it by the
 //     alphabet, or
 //   - a line opens with a headword and the head of the same page reads the
-//     same headword: two readings that agree.
-// The index is therefore partial ("partial": true): an entry that is not in
+//     same headword: two readings that agree, or
+//   - a line opens with a headword, the running text of the volume has the
+//     same name in ordinary letters ("Horae"), which is the second reading,
+//     and it stands in the alphabet where it should: between the head of the
+//     column before and the head of its own column, or, where a head cannot
+//     be read, between the nearest openings that are confirmed otherwise.
+// Only the last entry of a column stands in a head, so the third way is the
+// only one by which an entry in the middle of a column can be confirmed.
+// The index is still partial ("partial": true): an entry that is not in
 // it may well be in the book.
 //
 // The pages of an entry: every page on which it opens (several persons can
 // have entries under one headword), every page next to those whose head
-// names it, and the page after one whose last entry it is, if that page
-// starts with text that belongs to no entry opening on it.
+// names it, and the page after one whose last entry it is (by the head, or
+// by the lines where the head is misread), if that page starts with text
+// that belongs to no entry opening on it.
 //
 // Keys of the "text" block:
 //   work       the work of the source's scheme, where it has several
@@ -111,6 +119,73 @@ function agreed(opening: string, head: string): string | null {
   const plain = opening.replace(/ /g, "");
   if (plain !== head.replace(/ /g, "")) return null;
   return opening.includes(" ") && head.includes(" ") ? null : plain;
+}
+
+/**
+ * What may stand after a headword that is taken without a head: a bracket
+ * (often misread as a brace), a comma, a full stop, or "or"/"and" and a
+ * second form. "ARCH i'BIUS" is a broken word and not the headword "Arch".
+ */
+export function endsHeadword(line: string, word: string): boolean {
+  const rest = line.replace(/['’‘]/g, "").replace(/^[*" “]*/, "");
+  return (
+    rest.startsWith(word) &&
+    /^(?:[,.]| ?[([{]| (?:or|and) \p{Lu})/u.test(rest.slice(word.length))
+  );
+}
+
+/** "III" and "LIV" open lines inside an entry; "CILIX" is a name. */
+function isNumeral(word: string): boolean {
+  return /^M{0,3}(?:CM|CD|D?C{0,3})(?:XC|XL|L?X{0,3})(?:IX|IV|V?I{0,3})$/.test(
+    word,
+  );
+}
+
+/**
+ * The headword of an opening that the running text has to confirm: without
+ * the numeral of a king ("AGESIPOLIS III"), which is no part of an address;
+ * null for a numeral alone and for a word in pieces ("ARC YON").
+ */
+export function plainHeadword(
+  word: string,
+  names: ReadonlySet<string>,
+): string | null {
+  const parts = joinedByText(word, names).split(" ");
+  while (parts.length > 0 && isNumeral(parts[parts.length - 1] ?? ""))
+    parts.pop();
+  const good =
+    parts.length > 0 &&
+    parts.every(
+      (part) => names.has(part) && (parts.length === 1 || part.length > 3),
+    );
+  return good ? parts.join(" ") : null;
+}
+
+/**
+ * The recognition puts spaces into words: "ACH AEA" is ACHAEA if the running
+ * text has "Achaea".
+ */
+export function joinedByText(word: string, names: ReadonlySet<string>): string {
+  const parts = word.split(" ");
+  for (let i = 0; i + 1 < parts.length;) {
+    const joined = `${parts[i] ?? ""}${parts[i + 1] ?? ""}`;
+    if (names.has(joined)) parts.splice(i, 2, joined);
+    else i++;
+  }
+  return parts.join(" ");
+}
+
+/** The words the running text has in ordinary letters, in capitals. */
+export function namesInText(lines: Iterable<string>): Set<string> {
+  const names = new Set<string>();
+  for (const line of lines) {
+    // A word broken at the end of the line is only a part of a word.
+    for (const found of line.matchAll(
+      /(?<!\p{L})\p{Lu}\p{Ll}{2,}(?![\p{L}-])/gu,
+    ))
+      names.add(found[0].toUpperCase());
+  }
+  return names;
 }
 
 /** "ACCA LAURENTIA" as an address writes it: "Acca Laurentia". */
@@ -365,6 +440,37 @@ export const dictionaryHeadsLayout: Layout = {
           );
         };
 
+        // The narrow bounds: an entry stands between the head of the column
+        // before its own and the head of its own column, which names the last
+        // entry that opens there. Heads that are missing or out of order are
+        // no bounds, and then nothing is known.
+        const between = (opening: Opening): boolean => {
+          const here = heads.get(opening.page);
+          const left = here?.left ?? null;
+          const right = here?.right ?? null;
+          if (here === undefined || left === null || right === null)
+            return false;
+          const first = opening.line < (here.rightLine ?? 0);
+          const before = first ? heads.get(opening.page - 1)?.right : left;
+          if (typeof before !== "string") return false;
+          const low = key(before);
+          const high = key(first ? left : right);
+          const word = key(opening.word);
+          return low <= word && word <= high;
+        };
+        const names = namesInText(
+          (function* () {
+            for (let page = start; page <= stop; page++)
+              yield* context.facts.get(page)?.lines ?? [];
+          })(),
+        );
+        const inText = (opening: Opening): Opening | null => {
+          const line = context.facts.get(opening.page)?.lines[opening.line];
+          if (!endsHeadword(line ?? "", opening.word)) return null;
+          const word = plainHeadword(opening.word, names);
+          return word === null ? null : { ...opening, word };
+        };
+
         // Which openings go into the index, and under which headword.
         const wanted = new Map(
           options.entries.map((entry) => [key(entry.toUpperCase()), entry]),
@@ -377,6 +483,8 @@ export const dictionaryHeadsLayout: Layout = {
           taken.set(filedAs, entry);
         };
         let confirmed = 0;
+        let byText = 0;
+        const left: Opening[] = [];
         for (let page = start; page <= stop; page++) {
           for (const opening of openings.get(page) ?? []) {
             const filedAs = key(opening.word);
@@ -398,9 +506,37 @@ export const dictionaryHeadsLayout: Layout = {
               if (typeof word === "string") {
                 take(addressForm(word), opening);
                 confirmed++;
+              } else {
+                const plain = inText(opening);
+                if (plain === null) continue;
+                if (between(plain)) {
+                  take(addressForm(plain.word), plain);
+                  byText++;
+                } else left.push(plain);
               }
             }
           }
+        }
+        // Where a head is missing or misread, the confirmed openings before and
+        // after are the bounds, if there are any within two pages.
+        const sure = [...taken.values()]
+          .flatMap((entry) => entry.at)
+          .sort((a, b) => a.page - b.page || a.line - b.line);
+        for (const opening of left) {
+          const next = sure.findIndex(
+            (other) =>
+              other.page > opening.page ||
+              (other.page === opening.page && other.line > opening.line),
+          );
+          const after = sure[next];
+          const before = sure[next - 1];
+          if (after === undefined || before === undefined) continue;
+          if (after.page - opening.page > 2 || opening.page - before.page > 2)
+            continue;
+          const word = key(opening.word);
+          if (key(before.word) > word || word > key(after.word)) continue;
+          take(addressForm(opening.word), opening);
+          byText++;
         }
         const missing = options.entries.filter(
           (entry) => !taken.has(key(entry.toUpperCase())),
@@ -428,9 +564,22 @@ export const dictionaryHeadsLayout: Layout = {
             // column, or, where that cannot be read, by the lines.
             const last = (at: number): boolean => {
               const right = heads.get(at)?.right;
-              if (typeof right === "string") return key(right) === filedAs;
               const all = openings.get(at) ?? [];
               const final = all[all.length - 1];
+              if (typeof right === "string") {
+                if (key(right) === filedAs) return true;
+                // A head that is no name of the text is misread, and one that
+                // gives only the first word of the headword is shortened:
+                // then the lines tell. Any other head names a later entry
+                // whose opening was not read.
+                const known = right.split(" ").every((word) => names.has(word));
+                const short = filedAs.startsWith(key(right));
+                return (
+                  final?.line === opening.line &&
+                  at === opening.page &&
+                  (!known || short)
+                );
+              }
               return final === undefined
                 ? at !== opening.page
                 : key(final.word) === filedAs;
@@ -484,7 +633,7 @@ export const dictionaryHeadsLayout: Layout = {
           );
         }
         context.report(
-          `${options.id}: heads read on ${read} of ${stop - start + 1} pages; ${Object.keys(entries).length} headwords in the index: ${options.entries.length} asked for by the profile, ${named.length} named in overrides, the others (${confirmed} openings) read the same in an opening line and in the head of the page`,
+          `${options.id}: heads read on ${read} of ${stop - start + 1} pages; ${Object.keys(entries).length} headwords in the index: ${options.entries.length} asked for by the profile, ${named.length} named in overrides, the others (${confirmed} openings) read the same in an opening line and in the head of the page, or (${byText} openings) in an opening line and in the running text`,
         );
 
         const sorted: Record<string, number[]> = {};

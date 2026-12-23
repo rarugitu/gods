@@ -81,6 +81,7 @@ export function publicCheckOptions(
           item.author,
           item.title,
           item.translator,
+          (item.otherTranslators ?? []).map((part) => part.translator),
           Object.values(item.works).map((work) => work.title),
         ]),
       ]),

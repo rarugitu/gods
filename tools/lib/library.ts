@@ -591,6 +591,51 @@ function matchesOf(
   return out;
 }
 
+/** Where the words of a quote stand: positions in the compared form of the page's text. */
+export interface QuotePlace {
+  page: number;
+  start: number;
+  end: number;
+  /** True for the half of a quote that runs over a page break. */
+  half?: true;
+}
+
+/**
+ * Every place where a quote stands on the given scan pages. When it stands
+ * whole on none of them, the two halves of a quote that runs over the break
+ * between two of them (see `QuoteMatch.kind`).
+ */
+export function quotePlaces(
+  volume: Volume,
+  quote: string,
+  pages: readonly number[],
+): QuotePlace[] {
+  const wanted = normaliseForSearch(quote);
+  if (wanted === "") return [];
+  const at = (index: number): string => {
+    const page = volume.pages.find((item) => item.index === index);
+    return page === undefined ? "" : normalisedPage(page);
+  };
+  const pattern = quotePattern(wanted);
+  const whole = pages.flatMap((page) =>
+    matchesOf(at(page), pattern).map((match) => ({ page, ...match })),
+  );
+  if (whole.length > 0) return whole;
+  const halves: QuotePlace[] = [];
+  for (const split of findQuote(volume, quote, { allowSplit: true })) {
+    const [first, second] = split.pages;
+    if (first === undefined || second === undefined) continue;
+    if (!pages.includes(first) || !pages.includes(second)) continue;
+    const head = split.firstPart ?? "";
+    const tail = wanted.slice(head.length).trim();
+    const foot = matchesOf(at(first), quotePattern(head)).pop();
+    const top = matchesOf(at(second), quotePattern(tail))[0];
+    if (foot !== undefined) halves.push({ page: first, ...foot, half: true });
+    if (top !== undefined) halves.push({ page: second, ...top, half: true });
+  }
+  return halves;
+}
+
 /**
  * The split search. The quote may break between any two of its words, also
  * after a punctuation mark; the longest first part is tried first. The

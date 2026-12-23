@@ -208,6 +208,8 @@ export const DomainEntrySchema = z.strictObject({
 export const SymbolEntrySchema = z.strictObject({
   id,
   name: langLines,
+  /** The glossary entry about the symbol, whether it exists yet or not. */
+  ref: line.optional(),
   cites,
   check: CheckSchema.optional(),
   flags,
@@ -481,6 +483,19 @@ export const SourceLabelsFileSchema = z.record(
       .optional(),
     /** The translator's name as a citation gives it. */
     translator: line.optional(),
+    /** The parts of the source that another translator translated. */
+    otherTranslators: z
+      .array(
+        z.strictObject({
+          /** The work of the passages, for a source that holds several. */
+          work: id.optional(),
+          /** The passages, as the source's addresses write them. */
+          passages: line,
+          translator: line,
+        }),
+      )
+      .min(1)
+      .optional(),
   }),
 );
 

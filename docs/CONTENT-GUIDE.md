@@ -358,7 +358,7 @@ The table gives the example address of each scheme and the line the site prints 
 | 14 | `plutarch` | `romulus 2.3–6` | Life, chapter, section | Plutarch, *Romulus* 2.3–6, trans. Perrin | Plutarch, *Romulus* 2.3–6, przeł. Perrin |
 | 15 | `poetic-edda` | `voluspo 45–46` | Poem, stanza in Bellows's numbering | *Poetic Edda*, Voluspo 45–46, trans. Bellows | *Edda poetycka*, Voluspo 45–46, przeł. Bellows |
 | 16 | `prose-edda` | `gylfe 20–22` | Part, Anderson's paragraph | Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 20–22, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, The Fooling of Gylfe 20–22, przeł. Anderson |
-| 17 | `edda-lelewel` | `ed-1828 p. 45` | Edition, printed page | *Edda (1828)*, p. 45, trans. Lelewel | *Edda (1828)*, p. 45, przeł. Lelewel |
+| 17 | `edda-lelewel` | `ed-1828 p. 45` | Edition, printed page | *Edda (1828)*, p. 45, trans. Brodziński | *Edda (1828)*, p. 45, przeł. Brodziński |
 | 18 | `saxo` | `2 p. 54` | Book, printed page | Saxo Grammaticus, *Danish History* 2 p. 54, trans. Elton | Saxo Gramatyk, *Gesta Danorum* 2 p. 54, przeł. Elton |
 | 19 | `heimskringla` | `ynglinga-saga 4` | Saga, chapter | Snorri Sturluson, *Heimskringla*, Ynglinga Saga 4, trans. Laing | Snorri Sturluson, *Heimskringla*, Saga o Ynglingach 4, przeł. Laing |
 | 20 | `edition-notes` | `iliada-3 p. 159` | Volume, printed page | *Iliada (Dmochowski), vol. 3*, p. 159 | *Iliada (Dmochowski), t. 3*, p. 159 |
@@ -370,15 +370,15 @@ The table gives the example address of each scheme and the line the site prints 
 
 Other addresses of the same schemes: `works-and-days 42–58` (row 1); `epitome 2.3` (row 7); `preface 6` (row 13); `numa` and the two comparisons, `theseus-romulus 4.1`, `lycurgus-numa 2.6` (row 14); the prose pieces by printed page, `drap-niflunga p. 448` (row 15) and `poetical-diction p. 175` (row 16); `ed-1807` (row 17); a named part of a volume, `iliada-1 preface` (row 20); `genealogies p. 11` (row 24); `skaldskaparmal 41` (row 25). In row 19 only the Ynglinga Saga has an address. Smith's volume and page are stored, not shown.
 
-**Where the print is not yet what this guide proposes.** The site prints the stored address as it stands, and `sources.yaml` holds one author, one title and one translator for a source. So a printed page keeps the English "p." on a Polish page, a book or a chapter has no word before it, a translator's own line count looks like the original's, and the language of a translation, the translator of a part, the author of an original text and Smith's contributors are not printed. The proposals for each are questions 14 to 28 of section 17; until they are settled and built, the table above is what a reader sees.
+**Where the print is not yet what this guide proposes.** The site prints the stored address as it stands, and `sources.yaml` holds one author and one title for a source. So a printed page keeps the English "p." on a Polish page, a book or a chapter has no word before it, a translator's own line count looks like the original's, and the language of a translation, the author of an original text and Smith's contributors are not printed. The proposals for each are questions 14 to 28 of section 17; until they are settled and built, the table above is what a reader sees.
 
-**Translators by part.** Three sources have more than one translator, and a citation names only the first:
+**Translators by part.** Three sources have more than one translator:
 
-- **Eneida (row 9).** Books 10–12 are W. Jakubowski's (`SOURCES.md`); the passage index records the translator of each book.
-- **Lelewel's *Edda* of 1828 (row 17).** Poems V ("För Skirnis") and VI ("Thryms quida"), printed pages 33–45, are verse translations by Kazimierz Brodziński, as their headings say (`checks/edda-lelewel.md`).
-- **The German *Edda* (row 25).** The title page names Neckel and Niedner. A note on printed page 357 divides the work: the prose is Neckel's; the skaldic stanzas of parts 2 and 3 are mostly Niedner's; the stanzas that also stand in the volumes Thule 1 and 2, the stanza on page 49, stanzas 13–16, 58, 59 and 73–75 of part 2 and stanzas 100–102 of part 3 are Felix Genzmer's (`checks/juengere-edda.md`). `SOURCES.md` does not name Genzmer.
+- **Eneida (row 9).** Books 10–12 are W. Jakubowski's (`SOURCES.md`), and a citation of them names him.
+- **Lelewel's *Edda* of 1828 (row 17).** Poems V ("För Skirnis") and VI ("Thryms quida"), printed pages 33–45, are verse translations by Kazimierz Brodziński, as their headings say (`checks/edda-lelewel.md`). A citation of these pages names him (the owner, section 17, point 27). Lelewel's own poem VII begins at the foot of page 45: quote it from page 46 on.
+- **The German *Edda* (row 25).** The title page names Neckel and Niedner. A note on printed page 357 divides the work: the prose is Neckel's; the skaldic stanzas of parts 2 and 3 are mostly Niedner's; the stanzas that also stand in the volumes Thule 1 and 2, the stanza on page 49, stanzas 13–16, 58, 59 and 73–75 of part 2 and stanzas 100–102 of part 3 are Felix Genzmer's (`checks/juengere-edda.md`). `SOURCES.md` does not name Genzmer. His stanzas are excluded (the owner, section 17, point 26): the checks refuse a quote from any place listed in `sources/passages/excluded/juengere-edda.json`. A sentence that retells such a stanza without quoting it is for the Checker to find.
 
-A quote from such a part would be credited to the wrong translator. So none is shown from *Eneida* 10–12 or from Lelewel's poems V and VI until the format can name the translator of a part, and nothing of Genzmer's stanzas is quoted or translated until the owner has decided (section 17). *(assumed)*
+The translators of parts are in `sources.yaml` (`otherTranslators`); a citation that crosses a boundary names both.
 
 ## 12. Names and spellings of the 42 gods
 

@@ -287,6 +287,8 @@ export interface NameView {
 export interface LabelledView {
   readonly id: string;
   readonly label: string;
+  /** The site path of the glossary entry of a symbol; null for a plain label. */
+  readonly link: string | null;
   readonly note: NoteView | null;
 }
 
@@ -441,6 +443,7 @@ export function godView(doc: LoadedGodPage, options: ViewOptions): GodView {
       return {
         id: entry.domain,
         label: domain === undefined ? entry.domain : builder.text(domain.label),
+        link: null,
         note: builder.note(entry.cites, true),
       };
     }),
@@ -449,6 +452,8 @@ export function godView(doc: LoadedGodPage, options: ViewOptions): GodView {
     (doc.symbols ?? []).map((entry) => ({
       id: entry.id,
       label: builder.text(entry.name),
+      link:
+        entry.ref === undefined ? null : builder.link(entry.ref, doc.pantheon),
       note: builder.note(entry.cites, true),
     })),
   );

@@ -772,6 +772,37 @@ test("a check fingerprint ignores translations, flags and the verdict itself", (
   }
 });
 
+test("the reference of a symbol is covered where there is one, and only there", () => {
+  const linked = (ref: string): LoadedGodPage =>
+    changed((doc) => (doc.symbols![0]!.ref = ref));
+  // Pinned before symbols could have a reference: a file without one keeps
+  // its approvals and its verdicts.
+  assert.equal(
+    fingerprint(page(), "en"),
+    "sha256:4ae42445baf163f2a48f7e68cc4b456e938be5c8f3a556e63fbc4dbe968da39e",
+  );
+  assert.equal(
+    fingerprint(page(), "pl"),
+    "sha256:86b706d83c614e1867dd2f6b584c3b36a378c255dae80bcc89e8007ba4361074",
+  );
+  assert.equal(
+    checkFingerprint(claim(page(), "staff"), "en"),
+    "sha256:277aef08cfcac382",
+  );
+  for (const lang of ["en", "pl"]) {
+    const seen = [
+      page(),
+      linked("glossary:staff"),
+      linked("glossary:stick"),
+    ].map((doc) => fingerprint(doc, lang));
+    assert.equal(new Set(seen).size, 3, lang);
+  }
+  assert.notEqual(
+    checkFingerprint(claim(linked("glossary:staff"), "staff"), "en"),
+    checkFingerprint(claim(page(), "staff"), "en"),
+  );
+});
+
 test("statements of different kinds have different check fingerprints", () => {
   const doc = page();
   const all = citables(doc).map((item) => checkFingerprint(item, "en"));

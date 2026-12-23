@@ -28,6 +28,8 @@ import type {
   Variant,
 } from "./content-schema.ts";
 import { citables, citeLists, localise } from "./content-walk.ts";
+import { translatorsOf } from "./content-translators.ts";
+import type { TranslatorPart } from "./content-translators.ts";
 import { formatProblem } from "./content-yaml.ts";
 import type { Problem } from "./content-yaml.ts";
 
@@ -85,7 +87,9 @@ export interface SourceLabels {
   author?: LangMap;
   title?: LangMap;
   works: Record<string, { title: LangMap }>;
+  /** The translator of the source, but for the parts under `otherTranslators`. */
   translator?: string;
+  otherTranslators?: TranslatorPart[];
 }
 
 /** What the loader needs to know of a row of docs/SOURCES.md. */
@@ -492,6 +496,7 @@ export interface CitationParts {
   /** The title of the work cited, when the source holds several. */
   work?: string;
   passage: string;
+  /** The translator of the passage cited; of two, both, joined by a comma. */
   translator?: string;
   /** True when the source is in a language we translate ourselves. */
   ourTranslation: boolean;
@@ -555,7 +560,19 @@ export function citationParts(
       ? undefined
       : localise(labels.works[cite.work]?.title, lang);
   if (work !== undefined) parts.work = work;
-  if (labels.translator !== undefined) parts.translator = labels.translator;
+  // The translator is read from the passage in the default language of the
+  // site: a passage may be written in words of its own for each language.
+  const translators = translatorsOf(
+    labels,
+    cite.work,
+    localise(cite.passage, model.defaultLanguage) ?? "",
+  ) ?? [
+    // Whose passage it is cannot be told (the format check reports it), so
+    // no one is named for another's work: every translator is named.
+    labels.translator ?? "",
+    ...(labels.otherTranslators ?? []).map((part) => part.translator),
+  ];
+  if (translators.length > 0) parts.translator = translators.join(", ");
   return parts;
 }
 
