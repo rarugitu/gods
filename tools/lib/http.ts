@@ -5,6 +5,9 @@
 // to disk as they arrive (`politeDownload`), so that a text file of 100 MB or
 // more is never held in memory as one piece.
 //
+// A redirect is followed only to the host that was asked or to a host under
+// it (`redirectProblem`); any other fails with `RedirectError`.
+//
 // When the sandbox firewall blocks a host, the request fails with
 // `BlockedHostError`, which names the host. The tools never work around a
 // block: the owner decides whether the host is allowed.
@@ -12,6 +15,7 @@
 import { createWriteStream, renameSync, rmSync } from "node:fs";
 import { Readable } from "node:stream";
 import { pipeline } from "node:stream/promises";
+import type { ReadableStream as NodeReadableStream } from "node:stream/web";
 
 export const USER_AGENT = "numina-source-fetch/1 (static site build tool)";
 
@@ -49,6 +53,34 @@ export class IncompleteDownloadError extends Error {
     super(message);
     this.name = "IncompleteDownloadError";
   }
+}
+
+/** A redirect the tools do not follow, or too many of them. */
+export class RedirectError extends Error {
+  constructor(message: string) {
+    super(message);
+    this.name = "RedirectError";
+  }
+}
+
+/**
+ * Says why a redirect from the address that was asked for may not be
+ * followed; null if it may. A scan library sends its files from its own
+ * hosts (archive.org answers from dn….archive.org), so a redirect is followed
+ * only to the host that was asked or to a host under it, and never from
+ * https to an address without it.
+ */
+export function redirectProblem(asked: string, target: string): string | null {
+  const from = new URL(asked);
+  const to = new URL(target);
+  if (to.protocol !== "https:" && to.protocol !== from.protocol) {
+    return `it leaves ${from.protocol}// for ${to.protocol}//`;
+  }
+  const [home, host] = [from.hostname.toLowerCase(), to.hostname.toLowerCase()];
+  if (host !== home && !host.endsWith(`.${home}`)) {
+    return `${host} is not ${home} or a host under it`;
+  }
+  return null;
 }
 
 export interface Fetched {
@@ -89,7 +121,21 @@ async function open(
       const location = response.headers.get("location");
       await response.arrayBuffer();
       if (location === null) throw new HttpError(response.status, current);
-      current = new URL(location, current).toString();
+      let target: string;
+      try {
+        target = new URL(location, current).toString();
+      } catch {
+        throw new RedirectError(
+          `${current} redirects to "${location}", which is not an address`,
+        );
+      }
+      const problem = redirectProblem(url, target);
+      if (problem !== null) {
+        throw new RedirectError(
+          `${current} redirects to ${target}, which is not followed: ${problem}`,
+        );
+      }
+      current = target;
       continue;
     }
     if (!response.ok) {
@@ -104,7 +150,7 @@ async function open(
     }
     return { response, finalUrl: current };
   }
-  throw new Error(`too many redirects for ${url}`);
+  throw new RedirectError(`too many redirects for ${url}`);
 }
 
 async function once(
@@ -149,6 +195,7 @@ async function withRetries<T>(
     } catch (error) {
       const retryable =
         !(error instanceof BlockedHostError) &&
+        !(error instanceof RedirectError) &&
         (!(error instanceof HttpError) ||
           error.status === 429 ||
           error.status >= 500);
@@ -212,7 +259,10 @@ export async function politeDownload(
           throw new IncompleteDownloadError(`no content from ${finalUrl}`);
         }
         let bytes = 0;
-        const counted = Readable.fromWeb(response.body).on("data", (chunk: Buffer) => {
+        // fetch() gives the stream of the web; Node's own type for it is the
+        // one `fromWeb` takes.
+        const body = response.body as unknown as NodeReadableStream<Uint8Array>;
+        const counted = Readable.fromWeb(body).on("data", (chunk: Buffer) => {
           bytes += chunk.length;
         });
         await pipeline(counted, createWriteStream(part));

@@ -18,7 +18,10 @@ import {
   stableJson,
   verifyChecksums,
 } from "../../tools/lib/library.ts";
-import type { Page } from "../../tools/lib/library.ts";
+import type { Page, VolumeMeta } from "../../tools/lib/library.ts";
+import { POLONA, polonaImages } from "../../tools/lib/fetchers.ts";
+import { checkRecord, firstOutOfOrder, isCalendarDate } from "../../tools/lib/library-records.ts";
+import type { PlanVolume } from "../../tools/lib/plan.ts";
 
 const FIXTURE = fileURLToPath(new URL("./fixtures/library/", import.meta.url));
 const root = { root: FIXTURE };
@@ -264,6 +267,44 @@ test("a broken manifest is reported", () => {
   assert.throws(() => listVolumes({ root: broken }), /duplicate volume id "a"/);
 });
 
+test("a manifest entry that lacks a field, or names a file by a path, is reported by name", () => {
+  const edited = (change: (volume: Record<string, unknown>) => void): { root: string } => {
+    const folder = copyOfFixture();
+    const path = join(folder, "volumes.json");
+    const manifest = JSON.parse(readFileSync(path, "utf8")) as { volumes: Record<string, unknown>[] };
+    const first = manifest.volumes[0];
+    assert.ok(first !== undefined);
+    change(first);
+    writeFileSync(path, stableJson(manifest));
+    return { root: folder };
+  };
+  const refused = (change: (volume: Record<string, unknown>) => void, message: RegExp): void => {
+    const options = edited(change);
+    for (const read of [() => listVolumes(options), () => verifyChecksums(options), () => loadVolume("demo", options)]) {
+      assert.throws(read, (error: unknown) => error instanceof LibraryError && message.test(error.message));
+    }
+  };
+  refused((v) => delete v["files"], /volume "demo": "files" is missing/);
+  refused((v) => delete v["sources"], /volume "demo": "sources" must be a list/);
+  refused((v) => (v["sources"] = []), /"sources" must be a list of source IDs, at least one/);
+  refused((v) => delete v["origin"], /volume "demo": "origin" is missing/);
+  refused((v) => delete (v["origin"] as Record<string, unknown>)["fetched"], /"origin\.fetched" must be a list/);
+  refused((v) => ((v["origin"] as Record<string, unknown>)["provider"] = "elsewhere"), /"origin\.provider" must be/);
+  refused((v) => (v["pageCount"] = "12"), /"pageCount" must be a whole number/);
+  refused((v) => delete v["removed"], /"removed" must be a list/);
+  refused((v) => (v["fetchedOn"] = 20261223), /"fetchedOn" must be text/);
+  // A file of a volume lies in the volume's folder: its name is no path.
+  for (const name of ["../demo/text.txt", "sub/text.txt", "..", ".hidden", "a\\b", ""]) {
+    refused((v) => {
+      const files = v["files"] as Record<string, unknown>;
+      files[name] = files["text.txt"];
+    }, /is not a plain file name/);
+  }
+  refused((v) => ((v["files"] as Record<string, unknown>)["text.txt"] = { sha256: "abc", bytes: 1 }), /the record of text\.txt must be/);
+  // The untouched entry is read as before.
+  assert.equal(listVolumes(edited(() => undefined))[0]?.id, "demo");
+});
+
 test("printedNumberBreaks finds where the printed numbers stop running on", () => {
   const pages = (labels: (string | null)[]): { index: number; printed: string | null }[] =>
     labels.map((printed, index) => ({ index, printed }));
@@ -283,4 +324,159 @@ test("printedNumberBreaks finds where the printed numbers stop running on", () =
 
 test("stableJson keeps lists of numbers on one line", () => {
   assert.equal(stableJson({ a: [1, 2, 30], b: ["x"], c: [] }), '{\n  "a": [1, 2, 30],\n  "b": [\n    "x"\n  ],\n  "c": []\n}\n');
+});
+
+// --- the record of a volume against its scan (tools/lib/library-records.ts) --
+
+const IA_PLAN: PlanVolume = {
+  id: "demo-1",
+  label: "vol. 1",
+  provider: "archive.org",
+  originId: "demobook01",
+  scanUrl: "https://archive.org/details/demobook01",
+  printing: "1900",
+  languages: ["en"],
+  text: "recognised",
+  sources: ["demo"],
+  row: "1",
+};
+
+function iaMeta(change: (meta: VolumeMeta) => void = () => undefined): VolumeMeta {
+  const meta: VolumeMeta = {
+    id: "demo-1",
+    sources: ["demo"],
+    label: "vol. 1",
+    printing: "1900",
+    languages: ["en"],
+    origin: {
+      provider: "archive.org",
+      id: "demobook01",
+      scanUrl: "https://archive.org/details/demobook01",
+      textFormat: "djvu-xml",
+      fetched: [
+        "https://archive.org/metadata/demobook01",
+        "https://archive.org/download/demobook01/demobook01_djvu.xml",
+      ],
+      record: { leaves: "6", leavesLeftOut: "5 (Color Card), 6 (no kind given)" },
+    },
+    fetchedOn: "2026-12-23",
+    pageCount: 4,
+    pagesWithText: 4,
+    pagesWithPrintedNumber: 0,
+    printedNumberBreaks: [],
+    pagesByLanguage: { en: 4 },
+    pagesReordered: 0,
+    removed: [{ rule: "internet-archive-notice", pages: [2], lines: 3, characters: 80 }],
+    files: { "text.txt": { sha256: "0".repeat(64), bytes: 10 } },
+  };
+  change(meta);
+  return meta;
+}
+
+const IA_PAGES = [1, 2, 3, 4].map((index) => ({ index }));
+
+test("the record of a stored volume: an untouched one has no fault", () => {
+  assert.deepEqual(checkRecord(iaMeta(), IA_PLAN, IA_PAGES, null), []);
+});
+
+test("the record of a stored volume: what was changed by hand is seen", () => {
+  const faults = (change: (meta: VolumeMeta) => void, pages = IA_PAGES): string =>
+    checkRecord(iaMeta(change), IA_PLAN, pages, null).join("\n");
+  assert.match(faults((m) => (m.label = "vol. 2")), /the label is "vol\. 2", the plan says "vol\. 1"/);
+  assert.match(faults((m) => (m.origin.textFormat = "alto")), /text from archive\.org is "djvu-xml"/);
+  assert.match(faults((m) => (m.fetchedOn = "9999-99-99")), /the fetch date "9999-99-99" is not a date/);
+  assert.match(faults((m) => (m.fetchedOn = "2026-02-30")), /is not a date/);
+  assert.match(faults((m) => (m.origin.fetched = [])), /no fetched address is recorded/);
+  assert.match(
+    faults((m) => m.origin.fetched.push("https://example.net/demobook01_djvu.xml")),
+    /https:\/\/example\.net\/demobook01_djvu\.xml is not an address of demobook01 at https:\/\/archive\.org/,
+  );
+  // The address of another scan of the same library.
+  assert.match(
+    faults((m) => (m.origin.fetched[1] = "https://archive.org/download/otherbook02/otherbook02_djvu.xml")),
+    /is not an address of demobook01/,
+  );
+  assert.match(
+    faults((m) => m.removed.push({ rule: "chapter-headings", pages: [3], lines: 40, characters: 900 })),
+    /names the rule "chapter-headings", which tools\/lib\/notices\.ts does not have/,
+  );
+  const notice = { rule: "internet-archive-notice", lines: 3, characters: 80 };
+  assert.match(faults((m) => (m.removed = [{ ...notice, pages: [77] }])), /names scan page 77, which the volume does not have/);
+  assert.match(faults((m) => (m.removed = [{ ...notice, pages: [] }])), /names no page/);
+});
+
+test("the record of a stored volume: the number of scan pages is the scan's own", () => {
+  // The text and the counts of another scan, put under this scan's record:
+  // 9 pages where the scan has 6 leaves, 2 of them left out.
+  const swapped = iaMeta((m) => {
+    m.pageCount = 9;
+    m.pagesWithText = 9;
+  });
+  assert.match(
+    checkRecord(swapped, IA_PLAN, [1, 2, 3, 4, 5, 6, 7, 8, 9].map((index) => ({ index })), null).join("\n"),
+    /the scan has 6 leaves and 2 are left out, but the volume has 9 scan pages/,
+  );
+  assert.match(
+    checkRecord(iaMeta(), IA_PLAN, [1, 2, 3, 5].map((index) => ({ index })), null).join("\n"),
+    /scan page 5 is stored, but the record says that leaf is left out/,
+  );
+  assert.match(
+    checkRecord(iaMeta((m) => delete m.origin.record["leaves"]), IA_PLAN, IA_PAGES, null).join("\n"),
+    /does not say how many leaves the scan has/,
+  );
+  assert.deepEqual(checkRecord(iaMeta((m) => {
+    m.origin.record["leavesLeftOut"] = "none";
+    m.origin.record["leaves"] = "4";
+  }), IA_PLAN, IA_PAGES, null), []);
+
+  // Polona: the list of page images has one entry per scan page.
+  const polonaPlan: PlanVolume = {
+    ...IA_PLAN,
+    provider: "polona",
+    originId: "1dc46930-0000-4000-8000-723744a654e0",
+    scanUrl: "https://polona.pl/preview/1dc46930-0000-4000-8000-723744a654e0",
+  };
+  const polona = (change: (meta: VolumeMeta) => void = () => undefined): VolumeMeta =>
+    iaMeta((m) => {
+      m.origin = {
+        provider: "polona",
+        id: polonaPlan.originId,
+        scanUrl: polonaPlan.scanUrl,
+        textFormat: "alto",
+        fetched: [POLONA.contents(polonaPlan.originId), POLONA.alto(polonaPlan.originId)],
+        record: {},
+      };
+      m.removed = [];
+      m.files["images.json"] = { sha256: "1".repeat(64), bytes: 20 };
+      change(m);
+    });
+  const images = (count: number): string =>
+    polonaImages(
+      Array.from({ length: count }, (_unused, index) => ({
+        fileName: `page-${index}.tif`,
+        printed: null,
+        imageId: `image-${index}`,
+        hasAlto: true,
+      })),
+    );
+  assert.deepEqual(checkRecord(polona(), polonaPlan, IA_PAGES, images(4)), []);
+  assert.match(checkRecord(polona(), polonaPlan, IA_PAGES, images(7)).join("\n"), /images\.json lists 7 page images, the volume has 4 scan pages/);
+  assert.match(checkRecord(polona(), polonaPlan, IA_PAGES, '{"pages": 4}').join("\n"), /is not the list of page images the fetch tool writes/);
+  assert.match(checkRecord(polona(), polonaPlan, IA_PAGES, "not json").join("\n"), /is not the list of page images/);
+  // The record of the list taken out of the manifest together with the file.
+  assert.match(
+    checkRecord(polona((m) => delete m.files["images.json"]), polonaPlan, IA_PAGES, null).join("\n"),
+    /the manifest records no images\.json/,
+  );
+});
+
+test("the volumes of the manifest stand in the order of the plan", () => {
+  const plan = ["a-1", "a-2", "b", "c"];
+  assert.equal(firstOutOfOrder(["a-1", "a-2", "b", "c"], plan), null);
+  assert.equal(firstOutOfOrder(["a-1", "c"], plan), null);
+  assert.equal(firstOutOfOrder(["a-2", "a-1", "b"], plan), "a-1");
+  assert.equal(firstOutOfOrder(["c", "b", "a-2", "a-1"], plan), "b");
+  assert.equal(isCalendarDate("2026-12-23"), true);
+  assert.equal(isCalendarDate("2026-13-01"), false);
+  assert.equal(isCalendarDate("23.12.2026"), false);
 });

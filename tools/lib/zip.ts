@@ -18,11 +18,40 @@ export interface ZipEntry {
   read(): Buffer;
 }
 
+/**
+ * The most one entry may hold once unpacked. The largest file of a scan's
+ * archive is a page of recognised text, a few megabytes at most; an entry
+ * that states more is refused before anything is unpacked.
+ */
+export const MAX_ENTRY_BYTES = 256 * 1024 * 1024;
+
 const END_SIGNATURE = 0x06054b50;
 const CENTRAL_SIGNATURE = 0x02014b50;
 const LOCAL_SIGNATURE = 0x04034b50;
 
+/** Reading past the end of the data, or data that does not unpack. */
+function damage<T>(what: string, run: () => T): T {
+  try {
+    return run();
+  } catch (error) {
+    if (error instanceof ZipError) throw error;
+    if (error instanceof Error) {
+      const code = (error as NodeJS.ErrnoException).code ?? "";
+      if (error instanceof RangeError || code.startsWith("Z_")) {
+        throw new ZipError(`damaged zip archive: ${what} (${error.message})`);
+      }
+    }
+    throw error;
+  }
+}
+
 export function readZip(data: Buffer): ZipEntry[] {
+  return damage("a record runs past the end of the file", () =>
+    readDirectory(data),
+  );
+}
+
+function readDirectory(data: Buffer): ZipEntry[] {
   // The end record is at most 22 + 65535 bytes from the end.
   let end = -1;
   for (let i = data.length - 22; i >= Math.max(0, data.length - 65557); i--) {
@@ -68,20 +97,47 @@ export function readZip(data: Buffer): ZipEntry[] {
       name,
       size,
       read(): Buffer {
-        if (data.readUInt32LE(localOffset) !== LOCAL_SIGNATURE) {
-          throw new ZipError(`damaged zip archive: bad header of ${name}`);
+        if (size > MAX_ENTRY_BYTES) {
+          throw new ZipError(
+            `zip entry ${name} states ${size} bytes, more than the ${MAX_ENTRY_BYTES} an entry may hold`,
+          );
         }
-        const start =
-          localOffset +
-          30 +
-          data.readUInt16LE(localOffset + 26) +
-          data.readUInt16LE(localOffset + 28);
+        const start = damage(`the header of ${name} is out of range`, () => {
+          if (data.readUInt32LE(localOffset) !== LOCAL_SIGNATURE) {
+            throw new ZipError(`damaged zip archive: bad header of ${name}`);
+          }
+          return (
+            localOffset +
+            30 +
+            data.readUInt16LE(localOffset + 26) +
+            data.readUInt16LE(localOffset + 28)
+          );
+        });
         const raw = data.subarray(start, start + compressedSize);
         let content: Buffer;
         if (method === 0) {
           content = Buffer.from(raw);
         } else if (method === 8) {
-          content = inflateRawSync(raw);
+          // Unpacking stops at the size the archive states: an entry that
+          // holds more is not unpacked to its end.
+          try {
+            content = inflateRawSync(raw, {
+              maxOutputLength: Math.max(size, 1),
+            });
+          } catch (error) {
+            const code = (error as NodeJS.ErrnoException).code ?? "";
+            if (code === "ERR_BUFFER_TOO_LARGE") {
+              throw new ZipError(
+                `zip entry ${name} unpacks to more than the ${size} bytes it states`,
+              );
+            }
+            if (code.startsWith("Z_")) {
+              throw new ZipError(
+                `zip entry ${name} cannot be unpacked (${(error as Error).message})`,
+              );
+            }
+            throw error;
+          }
         } else {
           throw new ZipError(`zip entry ${name}: unknown method ${method}`);
         }

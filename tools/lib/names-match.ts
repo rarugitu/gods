@@ -129,6 +129,20 @@ const MIN_CUT_WORD = 5;
  * apostrophe of any shape ("Laufey’s son" for the form "Laufey's son").
  */
 const PHRASE_GAP = /^(?:\s+|[-'’‘ʼ`´])$/;
+/**
+ * An apostrophe of any shape and the letters that follow it directly. After
+ * a name this is a genitive ("Thor's", "VESTA’S") or the rest of another
+ * word: the stress mark of a dictionary headword ("APOLLO'NIUS",
+ * "HERA'CLIUS"), or two words the recognition ran together ("Thor'sday").
+ */
+const APOSTROPHE_TAIL = /^['’‘ʼ`´]([\p{L}\p{M}]+)/u;
+
+/** True if the text at `end` joins what stands before it to more letters. */
+function joinedByApostrophe(text: string, end: number): boolean {
+  const tail = APOSTROPHE_TAIL.exec(text.slice(end, end + 64));
+  return tail !== null && tail[1]?.toLowerCase() !== "s";
+}
+
 const LINE_BREAK_GAP = new RegExp(`^[${BREAK_HYPHENS}][^\\S\\n]*\\n\\s*$`, "u");
 
 /** Cuts the text of one page into words. */
@@ -389,7 +403,11 @@ export interface RawHit<T> {
    * match may be a piece of a longer word ("Hel-" / "ena").
    */
   lineBreak: boolean;
-  /** A stray sign joins the match to more letters ("Hel!ena"). */
+  /**
+   * A stray sign joins the match to more letters ("Hel!ena"), or an
+   * apostrophe does and what follows is not a genitive "s" ("APOLLO'NIUS",
+   * the headword of another entry, is not Apollo).
+   */
   brokenWord: boolean;
 }
 
@@ -472,7 +490,7 @@ export function matchPage<T>(
       split: reading.split,
       lineBreak:
         !reading.split && (token.breakBefore || (!phrase && token.breakAfter)),
-      brokenWord: token.broken,
+      brokenWord: token.broken || joinedByApostrophe(text, end),
     });
   };
 

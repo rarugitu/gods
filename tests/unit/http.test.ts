@@ -10,9 +10,11 @@ import { join } from "node:path";
 import {
   BlockedHostError,
   HttpError,
+  RedirectError,
   USER_AGENT,
   politeDownload,
   politeGet,
+  redirectProblem,
 } from "../../tools/lib/http.ts";
 
 // A server on this machine stands in for the scan libraries: the tests need
@@ -34,6 +36,12 @@ before(async () => {
       response.writeHead(200, { "content-type": "text/plain" }).end("fine");
     } else if (url === "/moved") {
       response.writeHead(302, { location: "/blocked" }).end();
+    } else if (url === "/elsewhere") {
+      // The same server under another host name: for the tool, another host.
+      const port = (server.address() as { port: number }).port;
+      response.writeHead(302, { location: `http://localhost:${port}/ok` }).end();
+    } else if (url === "/loop") {
+      response.writeHead(302, { location: "/loop" }).end();
     } else if (url === "/blocked") {
       // What the sandbox proxy answers for a host that is not allowed.
       response
@@ -90,6 +98,49 @@ test("a firewall block is reported with the host, also after a redirect", async 
   });
   // A block is not tried again.
   assert.equal(seen.filter((s) => s.url === "/blocked").length, 1);
+});
+
+test("a redirect to another host is not followed, and not tried again", async () => {
+  const before = seen.length;
+  await assert.rejects(politeGet(`${base}/elsewhere`, quick), (error: unknown) => {
+    assert.ok(error instanceof RedirectError);
+    assert.match(error.message, /\/elsewhere redirects to http:\/\/localhost:\d+\/ok, which is not followed: localhost is not 127\.0\.0\.1 or a host under it/);
+    return true;
+  });
+  // One request: the address the redirect names was not asked for.
+  assert.deepEqual(seen.slice(before).map((s) => s.url), ["/elsewhere"]);
+  const folder = mkdtempSync(join(tmpdir(), "numina-http-test-"));
+  try {
+    await assert.rejects(politeDownload(`${base}/elsewhere`, join(folder, "none"), quick), RedirectError);
+    assert.deepEqual(readdirSync(folder), []);
+  } finally {
+    rmSync(folder, { recursive: true });
+  }
+});
+
+test("redirects without end are one failure, not tried again", async () => {
+  const before = seen.length;
+  await assert.rejects(politeGet(`${base}/loop`, quick), (error: unknown) => {
+    assert.ok(error instanceof RedirectError);
+    assert.match(error.message, /too many redirects/);
+    return true;
+  });
+  assert.equal(seen.slice(before).length, 7);
+});
+
+test("which redirects are followed", () => {
+  const asked = "https://archive.org/download/some-book/some-book_djvu.xml";
+  // The Internet Archive answers from its own file hosts.
+  assert.equal(redirectProblem(asked, "https://dn760002.eu.archive.org/0/items/some-book/x.xml"), null);
+  assert.equal(redirectProblem(asked, "https://archive.org/other"), null);
+  assert.equal(redirectProblem(asked, "https://ARCHIVE.org/other"), null);
+  assert.match(redirectProblem(asked, "https://archive.org.example.net/x") ?? "", /is not archive\.org or a host under it/);
+  assert.match(redirectProblem(asked, "https://notarchive.org/x") ?? "", /is not archive\.org/);
+  assert.match(redirectProblem(asked, "https://example.net/x") ?? "", /is not archive\.org/);
+  assert.match(redirectProblem(asked, "http://archive.org/other") ?? "", /leaves https:\/\/ for http:\/\//);
+  assert.match(redirectProblem(asked, "file:///etc/passwd") ?? "", /leaves https:/);
+  // From http, a step up to https is followed.
+  assert.equal(redirectProblem("http://archive.org/a", "https://archive.org/a"), null);
 });
 
 test("other refusals are plain errors and are not tried again", async () => {

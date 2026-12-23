@@ -289,8 +289,8 @@ export function loadManifest(options?: LibraryOptions): Manifest {
     );
   }
   const seen = new Set<string>();
-  for (const volume of manifest.volumes) {
-    const id: unknown = (volume as Partial<VolumeMeta>).id;
+  for (const volume of manifest.volumes as unknown[]) {
+    const id: unknown = isRecord(volume) ? volume["id"] : undefined;
     if (typeof id !== "string" || !VOLUME_ID_PATTERN.test(id)) {
       throw new LibraryError(`${path}: badly formed volume id ${String(id)}`);
     }
@@ -299,7 +299,117 @@ export function loadManifest(options?: LibraryOptions): Manifest {
     }
     seen.add(id);
   }
+  for (const volume of manifest.volumes as unknown[]) {
+    const fault = volumeFault(volume);
+    if (fault !== null) {
+      const id = String((volume as { id: unknown }).id);
+      throw new LibraryError(`${path}: volume "${id}": ${fault}`);
+    }
+  }
   return { format: MANIFEST_FORMAT, volumes: manifest.volumes };
+}
+
+function isRecord(value: unknown): value is Record<string, unknown> {
+  return typeof value === "object" && value !== null && !Array.isArray(value);
+}
+
+function isCount(value: unknown): value is number {
+  return typeof value === "number" && Number.isInteger(value) && value >= 0;
+}
+
+function isList(
+  value: unknown,
+  item: (v: unknown) => boolean,
+): value is unknown[] {
+  return Array.isArray(value) && value.every(item);
+}
+
+const isText = (value: unknown): boolean => typeof value === "string";
+
+/**
+ * A file of a volume is named by a plain name: it lies in the volume's own
+ * folder, and its name is no path.
+ */
+export const FILE_NAME_PATTERN = /^[A-Za-z0-9][A-Za-z0-9._-]*$/;
+
+/**
+ * Says what is wrong with the shape of a manifest entry; null if nothing.
+ * Every tool reads the manifest through `loadManifest`, so an entry that
+ * lacks a field is reported here, by name, and nowhere as a crash.
+ */
+function volumeFault(volume: unknown): string | null {
+  if (!isRecord(volume)) return "not an object";
+  for (const key of ["label", "printing", "fetchedOn"]) {
+    if (!isText(volume[key])) return `"${key}" must be text`;
+  }
+  if (!isList(volume["sources"], isText) || volume["sources"].length === 0) {
+    return `"sources" must be a list of source IDs, at least one`;
+  }
+  if (!isList(volume["languages"], isText)) {
+    return `"languages" must be a list of language tags`;
+  }
+  for (const key of [
+    "pageCount",
+    "pagesWithText",
+    "pagesWithPrintedNumber",
+    "pagesReordered",
+  ]) {
+    if (!isCount(volume[key])) return `"${key}" must be a whole number`;
+  }
+  if (!isList(volume["printedNumberBreaks"], isCount)) {
+    return `"printedNumberBreaks" must be a list of scan pages`;
+  }
+  const byLanguage = volume["pagesByLanguage"];
+  if (!isRecord(byLanguage) || !Object.values(byLanguage).every(isCount)) {
+    return `"pagesByLanguage" must give a number of pages per language tag`;
+  }
+  const origin = volume["origin"];
+  if (!isRecord(origin)) return `"origin" is missing`;
+  if (origin["provider"] !== "archive.org" && origin["provider"] !== "polona") {
+    return `"origin.provider" must be "archive.org" or "polona"`;
+  }
+  for (const key of ["id", "scanUrl", "textFormat"]) {
+    if (!isText(origin[key])) return `"origin.${key}" must be text`;
+  }
+  if (!isList(origin["fetched"], isText)) {
+    return `"origin.fetched" must be a list of addresses`;
+  }
+  if (
+    !isRecord(origin["record"]) ||
+    !Object.values(origin["record"]).every(isText)
+  ) {
+    return `"origin.record" must map names to text`;
+  }
+  const removed = volume["removed"];
+  if (
+    !isList(
+      removed,
+      (r) =>
+        isRecord(r) &&
+        isText(r["rule"]) &&
+        isList(r["pages"], isCount) &&
+        isCount(r["lines"]) &&
+        isCount(r["characters"]),
+    )
+  ) {
+    return `"removed" must be a list of {"rule", "pages", "lines", "characters"}`;
+  }
+  const files = volume["files"];
+  if (!isRecord(files)) return `"files" is missing`;
+  for (const [name, record] of Object.entries(files)) {
+    if (!FILE_NAME_PATTERN.test(name)) {
+      return `"files" names ${JSON.stringify(name)}, which is not a plain file name`;
+    }
+    if (
+      !isRecord(record) ||
+      typeof record["sha256"] !== "string" ||
+      !/^[0-9a-f]{64}$/.test(record["sha256"]) ||
+      !isCount(record["bytes"])
+    ) {
+      return `the record of ${name} must be {"sha256", "bytes"}`;
+    }
+  }
+  return null;
 }
 
 /** JSON as the manifest is written: 2 spaces, lists of numbers on one line. */

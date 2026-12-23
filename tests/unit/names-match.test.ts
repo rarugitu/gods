@@ -140,6 +140,53 @@ test("a piece of a hyphenated word is flagged unless the whole word is a hit", (
   assert.equal(piece[0]?.lineBreak, true);
 });
 
+test("a name joined to more letters by an apostrophe is flagged, a genitive is not", () => {
+  const forms = [
+    { text: "Apollo", ref: "apollo" },
+    { text: "Hera", ref: "hera" },
+    { text: "Thor", ref: "thor" },
+    { text: "Laufey's son", ref: "loki" },
+  ];
+  const flagged = (text: string): [string, boolean][] =>
+    search(text, forms).map((h) => [h.matched, h.brokenWord]);
+  // Headwords of a dictionary, printed with a stress mark: other people.
+  assert.deepEqual(flagged("APOLLO'NIUS (᾿Απολλώνιος), a son of"), [
+    ["APOLLO", true],
+  ]);
+  assert.deepEqual(flagged("HERA’CLIUS, the emperor. HERA'CLEON."), [
+    ["HERA", true],
+    ["HERA", true],
+  ]);
+  // Two words the recognition ran together.
+  assert.deepEqual(flagged("on Thor'sday they met"), [["Thor", true]]);
+  // Across a line-break hyphen too: "HE-" / "RA'CLIUS".
+  assert.deepEqual(flagged("see HE-\nRA'CLIUS."), [["HE-\nRA", true]]);
+  // A genitive, an apostrophe that closes a quotation, and a plain name.
+  assert.deepEqual(
+    flagged(
+      "Thor's hammer; THOR’S hammer; 'Thor' he said; Thor, Apollo's and Hera.",
+    ),
+    [
+      ["Thor", false],
+      ["THOR", false],
+      ["Thor", false],
+      ["Thor", false],
+      ["Apollo", false],
+      ["Hera", false],
+    ],
+  );
+  // Letters before the apostrophe do not put the name in doubt.
+  assert.deepEqual(flagged("d'Apollo e l'Hera"), [
+    ["Apollo", false],
+    ["Hera", false],
+  ]);
+  // A phrase with an apostrophe inside it is still one hit.
+  assert.deepEqual(flagged("Loki, Laufey's son, spoke"), [
+    ["Laufey's son", false],
+  ]);
+  assert.deepEqual(flagged("Laufey’s son'in-law"), [["Laufey’s son", true]]);
+});
+
 test("phrases match over single spaces and line breaks only", () => {
   const forms = [{ text: "oyciec bogów", ref: "z" }];
   assert.deepEqual(matched(search("Tak oyciec bogów rzekł", forms)), [
@@ -286,10 +333,11 @@ test("joinLines: a page as one line, the way the matcher reads line ends", () =>
 
 test("the stored name map verifies against the stored library", () => {
   const result = verifyNameMap();
-  // A source whose volumes are stored but which has no map file yet is work
-  // to do, which `names.ts verify` reports; it is not a fault of the map.
-  const errors = result.errors.filter((e) => !result.pending.includes(e));
-  assert.deepEqual(errors, []);
+  // Every stored source has its map: none is waiting to be written. (While
+  // one was, this test passed it over, and a map file that went missing
+  // would have passed with it.)
+  assert.deepEqual(result.pending, []);
+  assert.deepEqual(result.errors, []);
 });
 
 test("find: the command prints hits and counts", () => {

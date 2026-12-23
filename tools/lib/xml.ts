@@ -23,16 +23,30 @@ const NAMED: Readonly<Record<string, string>> = {
   apos: "'",
 };
 
+/**
+ * The character a numeric reference names. A number that names none (zero,
+ * half of a surrogate pair, beyond the last code point) leaves the reference
+ * as it was written.
+ */
+function numbered(code: number, written: string): string {
+  const named =
+    Number.isInteger(code) &&
+    code > 0 &&
+    code <= 0x10ffff &&
+    !(code >= 0xd800 && code <= 0xdfff);
+  return named ? String.fromCodePoint(code) : written;
+}
+
 export function decodeEntities(text: string): string {
   if (!text.includes("&")) return text;
   return text.replace(
     /&(#x[0-9a-fA-F]+|#[0-9]+|[a-zA-Z]+);/g,
     (all, body: string) => {
       if (body.startsWith("#x") || body.startsWith("#X")) {
-        return String.fromCodePoint(parseInt(body.slice(2), 16));
+        return numbered(parseInt(body.slice(2), 16), all);
       }
       if (body.startsWith("#")) {
-        return String.fromCodePoint(parseInt(body.slice(1), 10));
+        return numbered(parseInt(body.slice(1), 10), all);
       }
       return NAMED[body] ?? all;
     },

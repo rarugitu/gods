@@ -660,10 +660,14 @@ function checkGodEntry(
       !Number.isInteger(sample["drawn"]) ||
       !Number.isInteger(sample["confirmed"]) ||
       (sample["confirmed"] as number) > (sample["drawn"] as number) ||
+      // A sample of no hits verifies nothing, and none can be confirmed
+      // fewer than zero times.
+      (sample["drawn"] as number) < 1 ||
+      (sample["confirmed"] as number) < 0 ||
       (sample["note"] !== undefined && typeof sample["note"] !== "string")
     ) {
       problems.push(
-        `${at}: "sample" must be {"seed", "drawn", "confirmed"} with confirmed ≤ drawn`,
+        `${at}: "sample" must be {"seed", "drawn", "confirmed"} with at least one hit drawn and 0 ≤ confirmed ≤ drawn`,
       );
     }
   }
@@ -1188,7 +1192,8 @@ export function sharedWith(sourceMap: SourceMap, god: string): string[] {
  *   from the form);
  * - `line-break`: a line-break hyphen stands next to the hit, so it may be a
  *   piece of a longer word;
- * - `broken-word`: a stray sign joins the hit to more letters;
+ * - `broken-word`: a stray sign joins the hit to more letters, or an
+ *   apostrophe does and what follows is not a genitive "s";
  * - `shared`: the form is listed under another god (`see`).
  */
 export type HitFlag =

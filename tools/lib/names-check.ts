@@ -241,9 +241,12 @@ function checkAbsent(
   options: NamesOptions | undefined,
   errors: string[],
 ): void {
+  // A name is also printed in capitals (a heading, a headword): the search
+  // for an absent god reads those as it reads the name itself.
   const stems = (entry.searched ?? []).map((s) => ({
     stem: s,
     folded: fold(s),
+    capitals: fold(s.toUpperCase()),
   }));
   const other = new Set((entry.otherWords ?? []).map((o) => o.word));
   const seenOther = new Set<string>();
@@ -262,7 +265,9 @@ function checkAbsent(
     ];
     for (const token of words) {
       const folded = fold(token.text);
-      const hit = stems.find((s) => folded.startsWith(s.folded));
+      const hit = stems.find(
+        (s) => folded.startsWith(s.folded) || folded.startsWith(s.capitals),
+      );
       if (hit === undefined) continue;
       if (other.has(token.text)) {
         seenOther.add(token.text);
@@ -428,6 +433,18 @@ export function verifyNameMap(given?: NamesOptions): VerifyResult {
       if (entry.sample?.seed === 0 && row !== undefined) {
         const stale = staleFullSample(entry.sample.drawn, row);
         if (stale !== null) warnings.push(`${source}: ${god}: ${stale}`);
+      }
+      // A drawn sample is a part of the hits: it cannot hold more of them
+      // than the search finds.
+      if (
+        entry.sample !== undefined &&
+        entry.sample.seed !== 0 &&
+        row !== undefined &&
+        entry.sample.drawn > row.sure + row.doubtful
+      ) {
+        warnings.push(
+          `${source}: ${god}: the sample records ${entry.sample.drawn} hits drawn (seed ${entry.sample.seed}), but the search finds only ${row.sure + row.doubtful}: draw again`,
+        );
       }
     }
   }

@@ -8,7 +8,11 @@
 //     "Where to read" table, row by row and scan by scan;
 //   - every source ID in the plan and in the manifest is in SOURCES.md;
 //   - every volume in the manifest is in the plan, with the same scan,
-//     sources, printing and languages;
+//     sources, label, printing and languages, and in the order of the plan;
+//   - the record of every volume is one the fetch tool writes for that scan
+//     (tools/lib/library-records.ts): its addresses, its text format, its
+//     date, its removals, and a number of scan pages that agrees with the
+//     scan's own page list;
 //   - every stored file matches its recorded sha256 and size, and no file or
 //     folder is in the library without a record;
 //   - every text file parses, and its pages agree with the manifest counts.
@@ -17,11 +21,12 @@
 // is in the library, or the plan records why it has no text. Without the
 // option, scans that are not fetched yet are listed as a note.
 
-import { existsSync, readdirSync, statSync } from "node:fs";
+import { existsSync, readFileSync, readdirSync, statSync } from "node:fs";
 import { join } from "node:path";
 
 import { isExpectedError } from "../lib/errors.ts";
 import {
+  IMAGES_NAME,
   LIBRARY_ROOT,
   MANIFEST_NAME,
   TEXT_NAME,
@@ -31,6 +36,7 @@ import {
   verifyChecksums,
 } from "../lib/library.ts";
 import type { Page, VolumeMeta } from "../lib/library.ts";
+import { checkRecord, firstOutOfOrder } from "../lib/library-records.ts";
 import { checkPlan, loadPlan, planVolumes } from "../lib/plan.ts";
 import type { PlanVolume } from "../lib/plan.ts";
 import { loadSourcesFile, unknownSourceIds } from "../lib/sources.ts";
@@ -72,13 +78,20 @@ function checkVolume(meta: VolumeMeta, planned: PlanVolume | undefined): string[
       `${at}: languages are ${meta.languages.join(", ")}, the plan gives ${planned.languages.join(", ")} (fetch the volume again)`,
     );
   }
-  if (!/^[0-9]{4}-[0-9]{2}-[0-9]{2}$/.test(meta.fetchedOn)) {
-    problems.push(`${at}: the fetch date "${meta.fetchedOn}" is not a date`);
-  }
-  if (meta.origin.fetched.length === 0) {
-    problems.push(`${at}: no fetched address is recorded`);
-  }
   return problems;
+}
+
+/** The record of a volume against its scan: see tools/lib/library-records.ts. */
+function checkStoredRecord(meta: VolumeMeta, planned: PlanVolume): string[] {
+  let pages: Page[] | null = null;
+  try {
+    pages = loadVolume(meta.id).pages;
+  } catch {
+    // A text that cannot be read is reported by the checksums.
+  }
+  const imagesPath = join(LIBRARY_ROOT, meta.id, IMAGES_NAME);
+  const images = existsSync(imagesPath) ? readFileSync(imagesPath, "utf8") : null;
+  return checkRecord(meta, planned, pages, images);
 }
 
 function checkPages(meta: VolumeMeta): string[] {
@@ -186,7 +199,18 @@ function main(argv: string[]): number {
       for (const id of unknownSourceIds(meta.sources, sources.sources)) {
         problems.push(`volume "${meta.id}": unknown source ID "${id}"`);
       }
-      problems.push(...checkVolume(meta, planned.find((v) => v.id === meta.id)));
+      const inPlan = planned.find((v) => v.id === meta.id);
+      problems.push(...checkVolume(meta, inPlan));
+      if (inPlan !== undefined) problems.push(...checkStoredRecord(meta, inPlan));
+    }
+    const misplaced = firstOutOfOrder(
+      volumes.map((v) => v.id),
+      planned.map((v) => v.id),
+    );
+    if (misplaced !== null) {
+      problems.push(
+        `volume "${misplaced}" does not stand in the manifest where the plan has it (the fetch tool writes the volumes in the order of the plan)`,
+      );
     }
     const checksumProblems = verifyChecksums();
     problems.push(...checksumProblems.map((p) => p.message));

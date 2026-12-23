@@ -17,8 +17,15 @@
 // that is in the library with matching checksums is skipped unless --force
 // is given. Requests go out one at a time with a pause in between.
 //
+// The text of a recorded volume is never replaced by another text without
+// --force: pages, the name map and the passage index are checked against it.
+// If a fetch brings a text that differs from the recorded one (the scan
+// library changed its files, or the tools read them differently), the tool
+// says what differs and stores nothing; with --force it says the same and
+// stores the new text.
+//
 // Exit status: 0 every named volume is stored (or has no text by plan),
-// 1 a volume could not be fetched, 2 wrong usage.
+// 1 a volume could not be fetched or was not stored, 2 wrong usage.
 
 import {
   existsSync,
@@ -31,7 +38,7 @@ import {
   writeFileSync,
 } from "node:fs";
 import { tmpdir } from "node:os";
-import { join, relative, resolve } from "node:path";
+import { isAbsolute, join, relative, resolve, sep } from "node:path";
 import { fileURLToPath } from "node:url";
 
 import { readDjvuXmlFile } from "../lib/djvuxml.ts";
@@ -50,6 +57,7 @@ import {
   polonaPageList,
   polonaPages,
   polonaRecord,
+  textChange,
 } from "../lib/fetchers.ts";
 import type { AssembledVolume } from "../lib/fetchers.ts";
 import { BlockedHostError, politeDownload, politeGet } from "../lib/http.ts";
@@ -283,7 +291,11 @@ async function main(argv: string[]): Promise<number> {
   const cacheOption = argv.find((a) => a.startsWith("--cache="));
   const cache =
     cacheOption === undefined ? null : resolve(cacheOption.slice("--cache=".length));
-  if (cache !== null && !relative(REPOSITORY_ROOT, cache).startsWith("..")) {
+  // Outside: the way from the repository to the folder starts by going up.
+  const toCache = cache === null ? "" : relative(REPOSITORY_ROOT, cache);
+  const outside =
+    toCache === ".." || toCache.startsWith(`..${sep}`) || isAbsolute(toCache);
+  if (cache !== null && !outside) {
     console.error("--cache must name a folder outside the repository");
     return 2;
   }
@@ -341,7 +353,25 @@ async function main(argv: string[]): Promise<number> {
         volume.provider === "polona"
           ? await fetchPolona(volume, today)
           : await fetchArchive(volume, today, cache);
+      const textPath = join(LIBRARY_ROOT, volume.id, TEXT_NAME);
+      const change = textChange(
+        loadManifest().volumes.find((v) => v.id === volume.id),
+        existsSync(textPath) ? readFileSync(textPath, "utf8") : null,
+        assembled,
+      );
+      if (change !== null && !flags.has("--force")) {
+        console.error(
+          `${volume.id}: NOT stored: the fetched text is not the text the library records. Nothing was changed. If the new text is to replace it, fetch with --force, then build the name map and the passage index against it again.`,
+        );
+        for (const line of change) console.error(`  ${line}`);
+        failed.push(volume.id);
+        continue;
+      }
       store(assembled, order);
+      if (change !== null) {
+        console.log(`${volume.id}: the stored text was replaced (--force):`);
+        for (const line of change) console.log(`  ${line}`);
+      }
       const meta = assembled.meta;
       if (meta.printedNumberBreaks.length > 0) {
         console.log(
@@ -367,7 +397,7 @@ async function main(argv: string[]): Promise<number> {
     );
   }
   if (failed.length > 0) {
-    console.error(`not fetched: ${failed.join(", ")}`);
+    console.error(`not fetched or not stored: ${failed.join(", ")}`);
     return 1;
   }
   return 0;

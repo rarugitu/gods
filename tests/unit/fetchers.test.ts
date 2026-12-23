@@ -1,7 +1,10 @@
 import assert from "node:assert/strict";
+import { spawnSync } from "node:child_process";
 import { readFileSync } from "node:fs";
+import { join } from "node:path";
 import { test } from "node:test";
 import { fileURLToPath } from "node:url";
+import { crc32, deflateRawSync } from "node:zlib";
 
 import { altoToText, readingOrder } from "../../tools/lib/alto.ts";
 import { parseDjvuXml, readDjvuXmlFile } from "../../tools/lib/djvuxml.ts";
@@ -18,6 +21,7 @@ import {
   polonaImages,
   polonaPageList,
   polonaPages,
+  textChange,
   toRoman,
 } from "../../tools/lib/fetchers.ts";
 import type { RawPage } from "../../tools/lib/fetchers.ts";
@@ -29,7 +33,7 @@ import type { PlanVolume } from "../../tools/lib/plan.ts";
 import { loadSourcesFile } from "../../tools/lib/sources.ts";
 import { cleanPageText } from "../../tools/lib/text.ts";
 import { decodeEntities } from "../../tools/lib/xml.ts";
-import { ZipError, readZip } from "../../tools/lib/zip.ts";
+import { MAX_ENTRY_BYTES, ZipError, readZip } from "../../tools/lib/zip.ts";
 
 function fixture(name: string): Buffer {
   return readFileSync(fileURLToPath(new URL(`./fixtures/${name}`, import.meta.url)));
@@ -93,6 +97,11 @@ test("readingOrder leaves a block without a position where it is", () => {
 
 test("XML entities are decoded", () => {
   assert.equal(decodeEntities("a &amp; b &lt;c&gt; &quot;d&quot; &apos;e&apos; &#243; &#xF3; &unknown;"), "a & b <c> \"d\" 'e' ó ó &unknown;");
+  // A number that names no character is left as written; it does not stop the fetch.
+  assert.equal(
+    decodeEntities("x &#x110000; &#99999999999; &#0; &#xD800; &#x1F600; y"),
+    "x &#x110000; &#99999999999; &#0; &#xD800; \u{1F600} y",
+  );
 });
 
 test("Polona: page list, printed numbers and image ids", () => {
@@ -597,6 +606,63 @@ test("assembleVolume gives the same files for the same input", () => {
   assert.notEqual(changed.meta.files["text.txt"]?.sha256, first.meta.files["text.txt"]?.sha256);
 });
 
+test("a fetch that brings another text than the recorded one is described, page by page", () => {
+  const first = assembleVolume(PLAN, RAW, ORIGIN, "2026-12-23");
+  const stored = first.files["text.txt"] ?? "";
+  // No record yet, or the same text again: nothing to say.
+  assert.equal(textChange(undefined, null, first), null);
+  assert.equal(textChange(first.meta, stored, assembleVolume(PLAN, RAW, ORIGIN, "2027-01-05")), null);
+  // The scan library changed the text of one page and added a page.
+  const raw = [...RAW];
+  const second = raw[1];
+  assert.ok(second !== undefined);
+  raw[1] = { ...second, text: `${second.text}\nOne more line.` };
+  raw.push({ index: 7, printed: null, text: "A new leaf." });
+  const changed = assembleVolume(PLAN, raw, ORIGIN, "2027-01-05");
+  const lines = textChange(first.meta, stored, changed);
+  assert.ok(lines !== null);
+  const report = lines.join("\n");
+  assert.match(report, new RegExp(`text\\.txt: recorded sha256 ${first.meta.files["text.txt"]?.sha256} .*fetched 2026-12-23\\), fetched now ${changed.meta.files["text.txt"]?.sha256}`));
+  assert.match(report, new RegExp(`scan pages: ${RAW.length} recorded, ${RAW.length + 1} fetched now`));
+  assert.match(report, /new scan pages: 7$/m);
+  assert.match(report, new RegExp(`scan pages whose text differs: ${second.index}$`, "m"));
+  // Only a language tag differs (the plan names other languages now).
+  const retagged = assembleVolume({ ...PLAN, languages: ["en"] }, RAW, ORIGIN, "2027-01-05");
+  const tags = textChange(first.meta, stored, retagged);
+  assert.ok(tags !== null);
+  assert.match(tags.join("\n"), /scan pages whose printed number or language tag differs: /);
+  assert.doesNotMatch(tags.join("\n"), /whose text differs/);
+  // The file in the library is damaged or gone: the difference is still reported.
+  assert.match((textChange(first.meta, null, changed) ?? []).join("\n"), /the stored text cannot be read/);
+  assert.match(
+    (textChange(first.meta, stored.replace("father of the gods", "mother of the gods"), changed) ?? []).join("\n"),
+    /the text file in the library is not the recorded one either/,
+  );
+});
+
+test("the fetch tool keeps downloads out of the repository, also in a folder named with two dots", () => {
+  const tool = fileURLToPath(new URL("../../tools/sources/fetch.ts", import.meta.url));
+  const repository = fileURLToPath(new URL("../../", import.meta.url));
+  const run = (cache: string): { status: number | null; output: string } => {
+    const result = spawnSync(process.execPath, [tool, `--cache=${cache}`, "--list"], { encoding: "utf8" });
+    return { status: result.status, output: result.stdout + result.stderr };
+  };
+  for (const inside of [
+    repository,
+    join(repository, "sources", "raw"),
+    join(repository, "..raw"),
+    `${repository}/tools/../..cache/raw`,
+  ]) {
+    const result = run(inside);
+    assert.equal(result.status, 2, inside);
+    assert.match(result.output, /--cache must name a folder outside the repository/);
+  }
+  // A folder beside the repository is outside; --list fetches nothing.
+  const outside = run(join(repository, "..", "numina-raw-downloads"));
+  assert.equal(outside.status, 0, outside.output);
+  assert.match(outside.output, /iliad-1 +archive\.org/);
+});
+
 // --- zip -------------------------------------------------------------------
 
 test("zip: stored and deflated entries are read and checked", () => {
@@ -616,6 +682,70 @@ test("zip: damage is detected", () => {
   damaged[at] = (damaged[at] ?? 0) ^ 0xff;
   const entry = readZip(damaged)[1];
   assert.throws(() => entry?.read(), /size or checksum is wrong/);
+});
+
+/** A zip archive with one deflated entry; `stated` is what its records say. */
+function zipOf(content: Buffer, stated: { size?: number; count?: number } = {}): Buffer {
+  const name = Buffer.from("pages/page0.xml");
+  const packed = deflateRawSync(content);
+  const size = stated.size ?? content.length;
+  const local = Buffer.alloc(30);
+  local.writeUInt32LE(0x04034b50, 0);
+  local.writeUInt16LE(8, 8);
+  local.writeUInt32LE(crc32(content), 14);
+  local.writeUInt32LE(packed.length, 18);
+  local.writeUInt32LE(size, 22);
+  local.writeUInt16LE(name.length, 26);
+  const central = Buffer.alloc(46);
+  central.writeUInt32LE(0x02014b50, 0);
+  central.writeUInt16LE(8, 10);
+  central.writeUInt32LE(crc32(content), 16);
+  central.writeUInt32LE(packed.length, 20);
+  central.writeUInt32LE(size, 24);
+  central.writeUInt16LE(name.length, 28);
+  const end = Buffer.alloc(22);
+  end.writeUInt32LE(0x06054b50, 0);
+  end.writeUInt16LE(stated.count ?? 1, 8);
+  end.writeUInt16LE(stated.count ?? 1, 10);
+  end.writeUInt32LE(central.length + name.length, 12);
+  end.writeUInt32LE(local.length + name.length + packed.length, 16);
+  return Buffer.concat([local, name, packed, central, name, end]);
+}
+
+test("zip: an entry is not unpacked beyond the size it states", () => {
+  const page = Buffer.from("<alto>strona</alto>\n".repeat(50));
+  assert.ok(readZip(zipOf(page))[0]?.read().equals(page));
+  // 20 MB of zeros in 20 kB, in an entry that states 100 bytes.
+  const bomb = zipOf(Buffer.alloc(20 * 1024 * 1024), { size: 100 });
+  assert.ok(bomb.length < 40_000);
+  const entry = readZip(bomb)[0];
+  assert.throws(
+    () => entry?.read(),
+    (error: unknown) =>
+      error instanceof ZipError && /unpacks to more than the 100 bytes it states/.test(error.message),
+  );
+  // An entry that states more than any file of a scan holds is not unpacked at all.
+  const huge = readZip(zipOf(page, { size: MAX_ENTRY_BYTES + 1 }))[0];
+  assert.throws(
+    () => huge?.read(),
+    (error: unknown) => error instanceof ZipError && /more than the \d+ an entry may hold/.test(error.message),
+  );
+});
+
+test("zip: records that run past the end of the file are damage, not a crash", () => {
+  const page = Buffer.from("<alto/>");
+  // The end record counts three entries; the directory holds one.
+  assert.throws(() => readZip(zipOf(page, { count: 3 })), ZipError);
+  // The directory names a place for the entry that is not in the file.
+  const moved = zipOf(page);
+  moved.writeUInt32LE(0x00ffffff, moved.length - 22 - 15 - 46 + 42);
+  const entry = readZip(moved)[0];
+  assert.throws(() => entry?.read(), ZipError);
+  // Packed data that is not deflate.
+  const garbled = zipOf(Buffer.from("x".repeat(400)));
+  garbled.fill(0xff, 30 + 15, 30 + 15 + 4);
+  const bad = readZip(garbled)[0];
+  assert.throws(() => bad?.read(), ZipError);
 });
 
 // --- the fetch plan --------------------------------------------------------

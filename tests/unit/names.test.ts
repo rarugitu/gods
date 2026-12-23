@@ -561,6 +561,15 @@ test("verify: an absent god must stay absent, a known passage must be found", ()
     ),
     verifyNameMap(present).errors.join("\n"),
   );
+  // A name printed in capitals (a heading, a headword) is the name too: the
+  // fixture prints "PRZYPISY" and "PRZEDMOWA" as headings.
+  const inCapitals = changedMap("alpha.json", (m) => {
+    const hestia = godsOf(m)["greek/hestia"];
+    if (hestia) hestia["searched"] = ["Hest", "West", "Przyp", "Przedmow"];
+  });
+  const capitalErrors = verifyNameMap(inCapitals).errors.join("\n");
+  assert.match(capitalErrors, /greek\/hestia.*absent.*PRZYPISY/);
+  assert.match(capitalErrors, /greek\/hestia.*absent.*PRZEDMOWA/);
   const lost = changedMap("alpha.json", (m) => {
     const hera = godsOf(m)["greek/hera"];
     if (hera)
@@ -803,6 +812,40 @@ test("verify: a sample with seed 0 must record a number of hits the search gives
   }
   // A drawn sample (any other seed) is a part of the hits and is not counted.
   assert.deepEqual(warningsFor({ seed: 7, drawn: 5, confirmed: 5 }), []);
+  // But it cannot hold more hits than the search finds.
+  const drawnWarnings = (sample: Json): string[] =>
+    verifyNameMap(
+      changedMap("alpha.json", (m) => {
+        const entry = godsOf(m)["greek/zeus"];
+        if (entry) entry["sample"] = sample;
+      }),
+    ).warnings.filter((w) => /hits drawn/.test(w));
+  assert.deepEqual(drawnWarnings({ seed: 7, drawn: 17, confirmed: 17 }), []);
+  assert.deepEqual(drawnWarnings({ seed: 7, drawn: 18, confirmed: 18 }), [
+    "alpha: greek/zeus: the sample records 18 hits drawn (seed 7), but the search finds only 17: draw again",
+  ]);
+  // A sample of no hits is no verification record, and is refused.
+  for (const sample of [
+    { seed: 7, drawn: 0, confirmed: 0 },
+    { seed: 0, drawn: 0, confirmed: 0 },
+    { seed: 7, drawn: 3, confirmed: -1 },
+    { seed: 7, drawn: -2, confirmed: -2 },
+  ]) {
+    const errors = verifyNameMap(
+      changedMap("alpha.json", (m) => {
+        const entry = godsOf(m)["greek/zeus"];
+        if (entry) entry["sample"] = sample;
+      }),
+    ).errors;
+    assert.ok(
+      errors.some((e) =>
+        /"sample" must be .* at least one hit drawn and 0 ≤ confirmed ≤ drawn/.test(
+          e,
+        ),
+      ),
+      `${JSON.stringify(sample)}: ${errors.join("; ")}`,
+    );
+  }
   // The warning does not fail the check.
   assert.deepEqual(
     verifyNameMap(

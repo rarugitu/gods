@@ -15,6 +15,7 @@ const EXPECTED: readonly string[] = [
   "HttpError",
   "BlockedHostError",
   "IncompleteDownloadError",
+  "RedirectError",
   "ZipError",
   "DjvuXmlError",
   // Raised by fetch() when a request times out.

@@ -9,6 +9,7 @@ import type { DjvuPage } from "./djvuxml.ts";
 import { detectLanguage } from "./lang.ts";
 import {
   TEXT_NAME,
+  parsePages,
   printedNumberBreaks,
   serialisePages,
   sha256,
@@ -604,4 +605,75 @@ export function assembleVolume(
     files: fileRecords,
   };
   return { meta, files };
+}
+
+/**
+ * What a new fetch would change in a volume that is already recorded: null
+ * if the fetched text is the text the manifest records, else the difference
+ * in lines for the user. Pages, citations and the name map and the passage
+ * index are checked against the stored text, so the fetch tool does not put
+ * another text in its place unless it is told to (`--force`).
+ *
+ * `storedText`: the text file as it is in the library now, or null if it is
+ * not there or cannot be read.
+ */
+export function textChange(
+  previous: VolumeMeta | undefined,
+  storedText: string | null,
+  next: AssembledVolume,
+): string[] | null {
+  if (previous === undefined) return null;
+  const before = previous.files[TEXT_NAME];
+  const after = next.meta.files[TEXT_NAME];
+  if (before === undefined || after === undefined) return null;
+  if (before.sha256 === after.sha256) return null;
+  const lines = [
+    `${TEXT_NAME}: recorded sha256 ${before.sha256} (${before.bytes} bytes, fetched ${previous.fetchedOn}), fetched now ${after.sha256} (${after.bytes} bytes)`,
+  ];
+  if (previous.pageCount !== next.meta.pageCount) {
+    lines.push(
+      `scan pages: ${previous.pageCount} recorded, ${next.meta.pageCount} fetched now`,
+    );
+  }
+  let oldPages: Page[] | null;
+  try {
+    oldPages = storedText === null ? null : parsePages(storedText);
+  } catch {
+    oldPages = null;
+  }
+  if (oldPages === null) {
+    lines.push("the stored text cannot be read, so the pages are not compared");
+    return lines;
+  }
+  const newPages = parsePages(next.files[TEXT_NAME] ?? "");
+  const old = new Map(oldPages.map((p) => [p.index, p]));
+  const fresh = new Map(newPages.map((p) => [p.index, p]));
+  const list = (pages: number[]): string =>
+    `${pages.slice(0, 20).join(", ")}${pages.length > 20 ? `, … (${pages.length} in all)` : ""}`;
+  const gone = oldPages.filter((p) => !fresh.has(p.index)).map((p) => p.index);
+  const added = newPages.filter((p) => !old.has(p.index)).map((p) => p.index);
+  const text: number[] = [];
+  const marker: number[] = [];
+  for (const page of newPages) {
+    const was = old.get(page.index);
+    if (was === undefined) continue;
+    if (was.text !== page.text) text.push(page.index);
+    else if (was.printed !== page.printed || was.lang !== page.lang)
+      marker.push(page.index);
+  }
+  if (gone.length > 0) lines.push(`scan pages no longer there: ${list(gone)}`);
+  if (added.length > 0) lines.push(`new scan pages: ${list(added)}`);
+  if (text.length > 0)
+    lines.push(`scan pages whose text differs: ${list(text)}`);
+  if (marker.length > 0) {
+    lines.push(
+      `scan pages whose printed number or language tag differs: ${list(marker)}`,
+    );
+  }
+  if (storedText !== null && sha256(storedText) !== before.sha256) {
+    lines.push(
+      "the text file in the library is not the recorded one either (see tools/sources/verify.ts)",
+    );
+  }
+  return lines;
 }
