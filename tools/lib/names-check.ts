@@ -10,7 +10,7 @@
 // The procedure they serve is described in sources/NAMES.md.
 
 import { listVolumes, loadVolume } from "./library.ts";
-import { fold, plainLetters } from "./names-match.ts";
+import { fold, joinLines, plainLetters } from "./names-match.ts";
 import type { Token } from "./names-match.ts";
 import {
   coveredGods,
@@ -77,6 +77,21 @@ function libraryOptions(
     : { root: options.libraryRoot };
 }
 
+/** The same options, with only the map file of one source read. */
+function forSource<T extends NamesOptions>(
+  options: T | undefined,
+  source: string,
+): T & { mapSources: readonly string[] } {
+  return { ...(options as T), mapSources: [source] };
+}
+
+/** The same options, with every map file read. */
+function forWholeMap(options: NamesOptions | undefined): NamesOptions {
+  const whole: NamesOptions = { ...options };
+  delete whole.mapSources;
+  return whole;
+}
+
 function statusOfEntry(entry: GodEntry | undefined): CoverageStatus {
   if (entry === undefined) return "unmapped";
   if (entry.todo === true) return "todo";
@@ -117,6 +132,8 @@ export interface FormCount {
   standsFor: string | null;
   kind: FormKind;
   flags: FormFlag[];
+  /** The tolerant search looks for the form (false: `"tolerant": false`). */
+  tolerant: boolean;
   /** Hits letter for letter (the tolerant search not counted). */
   exact: number;
   /** Hits found only by the tolerant search. */
@@ -137,9 +154,9 @@ export interface GodStats {
   forms: FormCount[];
 }
 
-/** Hits per god and form in one source. */
+/** Hits per god and form in one source. Reads the map file of that source only. */
 export function stats(source: string, options: FindOptions = {}): GodStats[] {
-  const map = loadNameMap(options);
+  const map = loadNameMap(forSource(options, source));
   const sourceMap = map.sources.get(source);
   if (sourceMap === undefined) return [];
   const hits = findInSource(source, options);
@@ -166,6 +183,7 @@ export function stats(source: string, options: FindOptions = {}): GodStats[] {
           standsFor: form.standsFor,
           kind: form.kind,
           flags: [...form.flags],
+          tolerant: form.tolerant,
           exact: 0,
           fuzzy: 0,
         });
@@ -278,6 +296,22 @@ function checkAbsent(
 }
 
 /**
+ * A sample with seed 0 says that hits were read in full, not drawn. The map
+ * has no field for which hits: the notes speak of all hits, of the sure ones,
+ * of those to read, or of the hits of one form. The number recorded must be
+ * one of those counts as the search gives them now; otherwise the record is
+ * out of date or was miscounted. Returns the message, or null.
+ */
+function staleFullSample(drawn: number, row: GodStats): string | null {
+  const all = row.sure + row.doubtful;
+  if (drawn === all || drawn === row.sure || drawn === row.doubtful) {
+    return null;
+  }
+  if (row.forms.some((f) => f.exact === drawn)) return null;
+  return `the sample says that hits were read in full (seed 0) and records ${drawn}, but the search finds ${all} (${row.sure} sure, ${row.doubtful} to read) and no recorded form has ${drawn}: count again`;
+}
+
+/**
  * Verifies the map against the library:
  *
  * 1. the files are well formed (`validateNameMap`);
@@ -288,8 +322,16 @@ function checkAbsent(
  * 4. no searched stem of an absent god occurs;
  * 5. every known passage is found by the search;
  * 6. every god × covering source is mapped, absent, or waits for a volume.
+ *
+ * It warns where no verification is recorded, where a sample was not
+ * confirmed in full, and where a sample that says "all hits were read"
+ * (seed 0) records a number that the search no longer gives.
+ *
+ * Every map file is read, whatever `mapSources` says: a faulty file of any
+ * source is an error here.
  */
-export function verifyNameMap(options?: NamesOptions): VerifyResult {
+export function verifyNameMap(given?: NamesOptions): VerifyResult {
+  const options = forWholeMap(given);
   const errors = [...validateNameMap(options)];
   if (errors.length > 0) {
     return { errors, warnings: [], pending: [], coverage: [] };
@@ -381,6 +423,11 @@ export function verifyNameMap(options?: NamesOptions): VerifyResult {
         warnings.push(
           `${source}: ${god}: the sample confirmed ${entry.sample.confirmed} of ${entry.sample.drawn} hits`,
         );
+      }
+      const row = rows.find((r) => r.god === god);
+      if (entry.sample?.seed === 0 && row !== undefined) {
+        const stale = staleFullSample(entry.sample.drawn, row);
+        if (stale !== null) warnings.push(`${source}: ${god}: ${stale}`);
       }
     }
   }
@@ -578,7 +625,7 @@ export function candidates(
   source: string,
   options: CandidateOptions = {},
 ): CandidateGroup[] {
-  const map = loadNameMap(options);
+  const map = loadNameMap(forSource(options, source));
   const sourceMap = map.sources.get(source);
   if (sourceMap === undefined) return [];
   const owners = new Map<string, Set<string>>();
@@ -687,7 +734,7 @@ export function nearMisses(
   source: string,
   options: FindOptions = {},
 ): NearMiss[] {
-  const map = loadNameMap(options);
+  const map = loadNameMap(forSource(options, source));
   const sourceMap = map.sources.get(source);
   if (sourceMap === undefined) return [];
   const forms: { folded: string; word: string; god: string }[] = [];
@@ -749,39 +796,88 @@ export interface LineMatch {
   volume: string;
   page: number;
   printed: string | null;
+  /** The line of the match; for a match over several lines, the first. */
   line: number;
-  /** The line, with the lines around it if context was asked for. */
+  /** The line or lines, with the lines around them if context was asked for. */
   text: string;
+}
+
+export interface GrepOptions extends FindOptions {
+  /**
+   * Search each page as one line (`joinLines`): a word cut by a line-end
+   * hyphen is whole, and a phrase may run over a line break. `^` and `$`
+   * then stand for the start and the end of the page.
+   */
+  joined?: boolean;
+}
+
+/** The pattern with the flag that finds every match, not only the first. */
+function everyMatch(pattern: RegExp): RegExp {
+  return pattern.global
+    ? pattern
+    : new RegExp(pattern.source, `${pattern.flags}g`);
 }
 
 /**
  * Finds the lines of a source that match a pattern, whatever the map says:
  * for looking at a candidate form in context, and for locating a known
- * passage by words other than the god's name.
+ * passage by words other than the god's name. With `joined`, finds the
+ * places where the page matches when it is read as one line; a place is
+ * given once, with all the lines it runs over.
  */
 export function grepSource(
   source: string,
   pattern: RegExp,
-  options: FindOptions = {},
+  options: GrepOptions = {},
 ): LineMatch[] {
-  const map = loadNameMap(options);
+  const map = loadNameMap(forSource(options, source));
   const sourceMap = map.sources.get(source);
   if (sourceMap === undefined) return [];
   const around = options.contextLines ?? 0;
   const out: LineMatch[] = [];
   for (const { volume, page } of searchedPages(sourceMap, options)) {
     const lines = page.text.split("\n");
-    lines.forEach((line, i) => {
-      pattern.lastIndex = 0;
-      if (!pattern.test(line)) return;
+    /** Lines `first` to `last` (from 0) with the context around them. */
+    const add = (first: number, last: number): void => {
       out.push({
         volume: volume.meta.id,
         page: page.index,
         printed: page.printed,
-        line: i + 1,
-        text: lines.slice(Math.max(0, i - around), i + around + 1).join("\n"),
+        line: first + 1,
+        text: lines
+          .slice(Math.max(0, first - around), last + around + 1)
+          .join("\n"),
       });
-    });
+    };
+    if (options.joined !== true) {
+      lines.forEach((line, i) => {
+        pattern.lastIndex = 0;
+        if (pattern.test(line)) add(i, i);
+      });
+      continue;
+    }
+    const joined = joinLines(page.text);
+    /** The line (from 0) of an offset in the page text. */
+    const lineOf = (offset: number): number => {
+      let line = 0;
+      for (let i = page.text.indexOf("\n"); i >= 0 && i < offset;) {
+        line++;
+        i = page.text.indexOf("\n", i + 1);
+      }
+      return line;
+    };
+    let previous = "";
+    for (const match of joined.text.matchAll(everyMatch(pattern))) {
+      if (match[0] === "") continue;
+      const first = lineOf(joined.offsets[match.index] ?? 0);
+      const last = lineOf(
+        joined.offsets[match.index + match[0].length - 1] ?? 0,
+      );
+      // Two matches on the same lines are one place.
+      if (`${first}-${last}` === previous) continue;
+      previous = `${first}-${last}`;
+      add(first, last);
+    }
   }
   return out;
 }

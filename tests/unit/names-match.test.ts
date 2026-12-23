@@ -7,6 +7,7 @@ import {
   compileForms,
   fold,
   isWellFormedForm,
+  joinLines,
   matchPage,
   plainLetters,
   tokenise,
@@ -199,6 +200,90 @@ test("the tolerant search is tried only where the exact one finds nothing", () =
   assert.deepEqual(search("ią na brzeg", [{ text: "Jana", ref: "j" }]), []);
 });
 
+test("a form can opt out of the tolerant search", () => {
+  // "Jove" folds to "love": J, I and l are one upright stroke.
+  const text = "Jove's love, love and Iove. JOVE spoke; Jo-\nve heard luno.";
+  const juno = { text: "Juno", ref: "juno" };
+  const tolerant = search(text, [{ text: "Jove", ref: "jove" }, juno]);
+  assert.deepEqual(
+    tolerant.map((h) => [h.matched, h.via]),
+    [
+      ["Jove", "exact"],
+      ["love", "fold"],
+      ["love", "fold"],
+      ["Iove", "fold"],
+      ["JOVE", "exact"],
+      ["Jo-\nve", "exact"],
+      ["luno", "fold"],
+    ],
+  );
+  const asWritten = search(text, [
+    { text: "Jove", tolerant: false, ref: "jove" },
+    juno,
+  ]);
+  assert.deepEqual(
+    asWritten.map((h) => [h.matched, h.via, h.ref]),
+    [
+      ["Jove", "exact", "jove"],
+      ["JOVE", "exact", "jove"],
+      ["Jo-\nve", "exact", "jove"],
+      // The other forms of the map keep their tolerant search.
+      ["luno", "fold", "juno"],
+    ],
+  );
+  // The switch covers every tolerant pass: folded letters, a stray sign
+  // inside the word, a word cut in two on one line.
+  const damaged = "Pałlas, Pa!las i Pal las; Pallas.";
+  assert.deepEqual(matched(search(damaged, [{ text: "Pallas", ref: "a" }])), [
+    "Pałlas",
+    "Pa!las",
+    "Pal las",
+    "Pallas",
+  ]);
+  assert.deepEqual(
+    matched(search(damaged, [{ text: "Pallas", tolerant: false, ref: "a" }])),
+    ["Pallas"],
+  );
+  // A prefix form and a phrase opt out the same way.
+  assert.deepEqual(
+    matched(
+      search("lovely and Jovelike", [
+        { text: "Jove", prefix: true, tolerant: false, ref: "jove" },
+      ]),
+    ),
+    ["Jovelike"],
+  );
+  assert.deepEqual(
+    matched(
+      search("wife of love, wife of Jove", [
+        { text: "wife of Jove", tolerant: false, ref: "juno" },
+      ]),
+    ),
+    ["wife of Jove"],
+  );
+});
+
+test("joinLines: a page as one line, the way the matcher reads line ends", () => {
+  const page =
+    "the War-\ngod of the  \n  sea; a - b\n\nEarth¬ \nShaker. Sa- 5\nturnus";
+  const joined = joinLines(page);
+  assert.equal(
+    joined.text,
+    "the Wargod of the sea; a - b EarthShaker. Sa- 5 turnus",
+  );
+  assert.equal(joined.offsets.length, joined.text.length);
+  // Every character but the spaces put for a line break is the page's own.
+  const at = (word: string): number =>
+    joined.offsets[joined.text.indexOf(word)] ?? -1;
+  assert.equal(at("Wargod"), page.indexOf("War-"));
+  assert.equal(at("god"), page.indexOf("god"));
+  assert.equal(at("sea"), page.indexOf("sea"));
+  assert.equal(at("Shaker"), page.indexOf("Shaker"));
+  assert.equal(at("turnus"), page.indexOf("turnus"));
+  assert.equal(joinLines("no line break").text, "no line break");
+  assert.equal(joinLines("").text, "");
+});
+
 test("the stored name map verifies against the stored library", () => {
   const result = verifyNameMap();
   // A source whose volumes are stored but which has no map file yet is work
@@ -247,4 +332,36 @@ test("find: the command prints hits and counts", () => {
   );
   assert.equal(run("greek/nobody").status, 1);
   assert.equal(run().status, 2);
+});
+
+test("names grep: --ignore-case and --joined", () => {
+  const names = fileURLToPath(
+    new URL("../../tools/sources/names.ts", import.meta.url),
+  );
+  const grep = (
+    ...args: string[]
+  ): { status: number | null; first: string; stderr: string } => {
+    const done = spawnSync(process.execPath, [names, "grep", ...args], {
+      encoding: "utf8",
+    });
+    return {
+      status: done.status,
+      first: done.stdout.split("\n")[0] ?? "",
+      stderr: done.stderr,
+    };
+  };
+  // No line of the Odyseja prints the name with these capitals.
+  const asWritten = grep("odyseja", "\\bzEwS\\b", "--limit", "0");
+  assert.equal(asWritten.status, 1, asWritten.stderr);
+  assert.equal(asWritten.first, "0 line(s)");
+  for (const flag of ["--ignore-case", "-i"]) {
+    const anyCase = grep("odyseja", "\\bzEwS\\b", flag, "--limit", "0");
+    assert.equal(anyCase.status, 0, anyCase.stderr);
+    assert.match(anyCase.first, /^[1-9]\d* line\(s\)$/);
+  }
+  const joined = grep("odyseja", "\\bZews\\b", "--joined", "--limit", "0");
+  assert.equal(joined.status, 0, joined.stderr);
+  assert.match(joined.first, /^[1-9]\d* place\(s\)$/);
+  // A pattern that is no regular expression is a usage error, not a crash.
+  assert.equal(grep("odyseja", "(").status, 2);
 });

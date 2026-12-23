@@ -18,6 +18,10 @@
 // or unsure forms, tolerant matches, pieces of words at a line break) are
 // listed apart, under "To read".
 //
+// With --source only the map files of those sources are read, so a faulty
+// map file of another source does not stop the search. Without it every map
+// file is read.
+//
 // Exit status: 0 hits found, 1 no hit or a problem, 2 wrong usage.
 
 import { parseArgs } from "node:util";
@@ -106,7 +110,9 @@ function main(argv: string[]): number {
     return hits.length > 0 ? 0 : 1;
   }
 
-  const map = loadNameMap();
+  const map = loadNameMap(
+    options.sources === undefined ? undefined : { mapSources: options.sources },
+  );
   const sure = hits.filter((h) => !isDoubtful(h));
   const check = hits.filter((h) => isDoubtful(h));
   console.log(`${god}: ${hits.length} hits (${sure.length} sure, ${check.length} to read)`);

@@ -11,6 +11,7 @@ import { join } from "node:path";
 import { after, test } from "node:test";
 import { fileURLToPath } from "node:url";
 
+import { isExpectedError } from "../../tools/lib/errors.ts";
 import { verifyChecksums } from "../../tools/lib/library.ts";
 import {
   NamesError,
@@ -27,8 +28,10 @@ import {
 } from "../../tools/lib/names.ts";
 import type { NameHit, NamesOptions } from "../../tools/lib/names.ts";
 import {
+  candidates,
   coverage,
   drawSample,
+  grepSource,
   markPage,
   nearMisses,
   sampleHits,
@@ -63,6 +66,14 @@ function changedMap(file: string, change: (map: Json) => void): NamesOptions {
   writeFileSync(path, JSON.stringify(map, null, 2));
   clearNameMapCache();
   return { ...OPTIONS, namesRoot: folder };
+}
+
+/** A copy of the fixture map with one file replaced by `text`, as it is. */
+function rewrittenMap(file: string, text: string): NamesOptions {
+  const options = changedMap(file, () => undefined);
+  writeFileSync(join(options.namesRoot ?? "", file), text);
+  clearNameMapCache();
+  return options;
 }
 
 function godsOf(map: Json): Record<string, Json> {
@@ -628,4 +639,224 @@ test("near misses point at recognition errors the tolerant search cannot see", (
   const near = nearMisses("alpha", { ...OPTIONS, ocr: true });
   // "Zcws" and "Hcry" are listed in the map already; "Zewsik" is too far.
   assert.ok(!near.some((n) => n.word === "Zcws"));
+});
+
+test('a form with "tolerant": false is found only as written', () => {
+  const page3 = { volumes: ["alpha-1"], page: 3 };
+  const fuzzy = (hits: readonly NameHit[]): string[] =>
+    hits.filter((h) => h.flags.includes("ocr-fuzzy")).map((h) => h.matched);
+  const sure = (hits: readonly NameHit[]): string[] =>
+    brief(hits.filter((h) => !isDoubtful(h)));
+  clearNameMapCache();
+  const before = findGod("greek/zeus", { ...OPTIONS, sources: ["alpha"] });
+  assert.deepEqual(fuzzy(before), ["Jowifz", "łowisz", "Jow'isz"]);
+
+  const options = changedMap("alpha.json", (m) => {
+    const jowisz = formsOf(m, "greek/zeus").find((f) => f["form"] === "Jowisz");
+    assert.ok(jowisz);
+    jowisz["tolerant"] = false;
+  });
+  assert.deepEqual(validateNameMap(options), []);
+  const after = findGod("greek/zeus", { ...options, sources: ["alpha"] });
+  assert.deepEqual(fuzzy(after), []);
+  assert.deepEqual(
+    sure(after),
+    sure(before),
+    "the sure hits stay as they were",
+  );
+  assert.equal(after.length, before.length - 3);
+  // Only that form: the tolerant hits of the other gods on the page stay.
+  const athena = findGod("greek/athena", { ...options, ...page3 });
+  assert.deepEqual(fuzzy(athena), ["Minęrwa", "Mi nerwy", "Pa!lada"]);
+  const forms = formsFor("greek/zeus", "alpha", options);
+  assert.deepEqual(
+    forms.filter((f) => !f.tolerant).map((f) => f.word),
+    ["Jowisz"],
+  );
+  const zeus = stats("alpha", options).find((r) => r.god === "greek/zeus");
+  const counted = zeus?.forms.find((f) => f.word === "Jowisz");
+  assert.deepEqual(
+    [counted?.exact, counted?.fuzzy, counted?.tolerant],
+    [2, 0, false],
+  );
+  assert.deepEqual(verifyNameMap(options).errors, []);
+
+  // A listed recognition error of such a form is still found, as written.
+  const variant = changedMap("alpha.json", (m) => {
+    for (const form of formsOf(m, "greek/zeus")) {
+      if (form["stem"] === "Zews") form["tolerant"] = false;
+    }
+  });
+  const listed = findGod("greek/zeus", { ...variant, ...page3 });
+  assert.deepEqual(hitOf(listed, "Zcws").flags, ["ocr"]);
+
+  const wrong = changedMap("alpha.json", (m) => {
+    formsOf(m, "greek/zeus").push({ form: "Zeus", tolerant: "no" });
+  });
+  assert.ok(
+    validateNameMap(wrong).some((e) =>
+      /greek\/zeus\.forms\[4\]: "tolerant" must be true or false/.test(e),
+    ),
+    validateNameMap(wrong).join("\n"),
+  );
+  clearNameMapCache();
+});
+
+test("a faulty map file of one source does not stop work on another", () => {
+  for (const options of [
+    rewrittenMap("beta.json", '{ "format": 1, "source": "beta", "gods": {'),
+    changedMap("beta.json", (m) => {
+      godsOf(m)["roman/juno"] = { forms: [] };
+    }),
+  ]) {
+    // What is about alpha reads alpha.json only.
+    const alpha = { ...options, sources: ["alpha"] };
+    assert.equal(findGod("greek/zeus", alpha).length, 17);
+    assert.equal(formsFor("greek/zeus", "alpha", options).length, 7);
+    assert.equal(stats("alpha", options).length, 4);
+    assert.equal(godsOnPage("alpha-1", 2, options).length, 3);
+    assert.match(markPage("alpha-1", 2, options), /⟦Zews→greek\/zeus⟧/);
+    assert.equal(sampleHits("greek/zeus", "alpha", options).of, 13);
+    assert.equal(grepSource("alpha", /Zews/u, options).length, 8);
+    assert.ok(candidates("alpha", { ...options, min: 1 }).length > 0);
+    assert.doesNotThrow(() => nearMisses("alpha", options));
+    assert.deepEqual(
+      [...loadNameMap({ ...options, mapSources: ["alpha"] }).sources.keys()],
+      ["alpha"],
+    );
+    // gods.json and the ranked list alone, as `names.ts init` needs them.
+    const bare = loadNameMap({ ...options, mapSources: [] });
+    assert.equal(bare.sources.size, 0);
+    assert.equal(bare.gods.length, 9);
+    assert.equal(bare.ranked.length, 4);
+
+    // What is about beta, or about every source, still fails, and says why.
+    const isBeta = (error: unknown): boolean =>
+      error instanceof NamesError && /beta\.json/.test(error.message);
+    assert.throws(() => findGod("greek/zeus", options), isBeta);
+    assert.throws(
+      () => findGod("greek/zeus", { ...options, sources: ["beta"] }),
+      isBeta,
+    );
+    assert.throws(() => stats("beta", options), isBeta);
+    assert.throws(() => godsOnPage("beta-1", 0, options), isBeta);
+    assert.throws(() => loadNameMap(options), isBeta);
+    assert.throws(() => coverage(options), isBeta);
+    // verify is about the whole tree, whatever it is asked to read.
+    for (const asked of [options, { ...options, mapSources: ["alpha"] }]) {
+      const errors = verifyNameMap(asked).errors;
+      assert.ok(
+        errors.length > 0 && errors.every((e) => /beta\.json/.test(e)),
+        errors.join("\n"),
+      );
+    }
+  }
+  // Two faulty files: verify lists both; alpha's fault stops alpha only.
+  const both = changedMap("beta.json", (m) => {
+    m["format"] = 2;
+  });
+  writeFileSync(join(both.namesRoot ?? "", "alpha.json"), "[]");
+  clearNameMapCache();
+  const errors = verifyNameMap(both).errors;
+  assert.ok(errors.some((e) => /alpha\.json/.test(e)));
+  assert.ok(errors.some((e) => /beta\.json/.test(e)));
+  assert.throws(
+    () => stats("alpha", both),
+    (error: unknown) =>
+      error instanceof NamesError &&
+      /alpha\.json/.test(error.message) &&
+      !/beta\.json/.test(error.message),
+  );
+  // A source that is not in the ranked list is reported as before.
+  assert.throws(
+    () => findGod("greek/zeus", { ...OPTIONS, sources: ["../alpha"] }),
+    /unknown source ID/,
+  );
+  clearNameMapCache();
+});
+
+test("verify: a sample with seed 0 must record a number of hits the search gives", () => {
+  clearNameMapCache();
+  const zeus = stats("alpha", OPTIONS).find((r) => r.god === "greek/zeus");
+  assert.deepEqual([zeus?.sure, zeus?.doubtful], [13, 4]);
+  assert.equal(zeus?.forms.find((f) => f.word === "Zews")?.exact, 6);
+  const warningsFor = (sample: Json): string[] =>
+    verifyNameMap(
+      changedMap("alpha.json", (m) => {
+        const entry = godsOf(m)["greek/zeus"];
+        if (entry) entry["sample"] = sample;
+      }),
+    ).warnings.filter((w) => /seed 0/.test(w));
+  // All hits, the sure ones, those to read, or the hits of one form.
+  for (const drawn of [17, 13, 4, 6]) {
+    assert.deepEqual(warningsFor({ seed: 0, drawn, confirmed: drawn }), []);
+  }
+  for (const drawn of [18, 16, 5]) {
+    const warnings = warningsFor({ seed: 0, drawn, confirmed: drawn });
+    assert.equal(warnings.length, 1, warnings.join("\n"));
+    assert.match(
+      warnings[0] ?? "",
+      new RegExp(
+        `^alpha: greek/zeus: .*records ${drawn}, but the search finds 17 \\(13 sure, 4 to read\\)`,
+      ),
+    );
+  }
+  // A drawn sample (any other seed) is a part of the hits and is not counted.
+  assert.deepEqual(warningsFor({ seed: 7, drawn: 5, confirmed: 5 }), []);
+  // The warning does not fail the check.
+  assert.deepEqual(
+    verifyNameMap(
+      changedMap("alpha.json", (m) => {
+        const entry = godsOf(m)["greek/zeus"];
+        if (entry) entry["sample"] = { seed: 0, drawn: 18, confirmed: 18 };
+      }),
+    ).errors,
+    [],
+  );
+  clearNameMapCache();
+});
+
+test("the errors of the name map and of the passages are expected errors", async () => {
+  assert.ok(isExpectedError(new NamesError(["a problem"])));
+  // Imported here so that a fault in that file fails this test only.
+  const { PassagesError } = await import("../../tools/lib/passages.ts");
+  assert.ok(isExpectedError(new PassagesError("a problem")));
+  assert.ok(!isExpectedError(new Error("a programming error")));
+});
+
+test("grep: line by line, or with each page joined into one line", () => {
+  clearNameMapCache();
+  const where = (pattern: RegExp, joined: boolean, context = 0): string[] =>
+    grepSource("alpha", pattern, {
+      ...OPTIONS,
+      joined,
+      contextLines: context,
+    }).map((m) => `${m.volume}:${m.page}:${m.line} ${m.text}`);
+  // "Kro¬" / "nion" is cut by a line-end hyphen: no line holds the word.
+  assert.deepEqual(where(/Kronion/u, false), []);
+  assert.deepEqual(where(/Kronion/u, true), [
+    "alpha-1:2:4 lecz sam Kro¬\nnion, ojciec",
+  ]);
+  // A phrase over a line break; the lines around it on request.
+  assert.deepEqual(where(/ojciec bogów/u, false), []);
+  assert.deepEqual(where(/ojciec bogów/u, true), [
+    "alpha-1:2:5 nion, ojciec\nbogów. ZEWS milczał.",
+  ]);
+  assert.deepEqual(where(/Kronion, ojciec bogów/u, true, 1), [
+    "alpha-1:2:4 Nie Zewsik to ani Zewsowie mówili,\nlecz sam Kro¬\nnion, ojciec\nbogów. ZEWS milczał.\nAtene sowiooka przyszła do Hery;",
+  ]);
+  assert.deepEqual(where(/Zewsowi\b/u, false), []);
+  assert.deepEqual(where(/Zewsowi\b/u, true), [
+    "alpha-1:3:4 Dał to Zews-\nowi nikt; a Zews",
+  ]);
+  // Two matches on one line are one place, as they are one line.
+  assert.deepEqual(where(/Zews[ai]e?/u, false), [
+    "alpha-1:2:2 a przy Zewsie Hera, żona Zewsa.",
+    "alpha-1:2:3 Nie Zewsik to ani Zewsowie mówili,",
+  ]);
+  assert.deepEqual(where(/Zews[ai]e?/u, true), where(/Zews[ai]e?/u, false));
+  // Capitals count unless the pattern says otherwise.
+  assert.equal(where(/zews/u, false).length, 0);
+  assert.equal(where(/zews/iu, false).length, 9);
+  assert.equal(where(/zews/iu, true).length, 9);
 });

@@ -7,6 +7,9 @@
 //       covering source is mapped, absent or waits for its volume.
 //       A source with stored volumes and no map file is listed as "to do"
 //       and fails the check, unless --filled is given.
+//       verify, coverage and stats without a source read every map file, and
+//       a faulty file of any source stops them. The commands that name a
+//       source or a volume read only the map files they need.
 //   node tools/sources/names.ts stats [<source>…] [--forms] [--json]
 //       Hits per god per source (with --forms: per recorded form).
 //   node tools/sources/names.ts coverage [--json]
@@ -16,8 +19,13 @@
 //       Capitalised words by frequency, grouped by stem: a way to spot names
 //       the map does not list yet.
 //       (--any-case: also words without a capital.)
-//   node tools/sources/names.ts grep <source> <REGEX> [--context N] [--limit N] [--lang TAG|all]
+//   node tools/sources/names.ts grep <source> <REGEX> [--ignore-case] [--joined]
+//                                    [--context N] [--limit N] [--lang TAG|all]
 //       The lines of a source that match a pattern, whatever the map says.
+//       --ignore-case (-i): capitals and small letters are the same.
+//       --joined: each page is searched as one line, so a word cut by a
+//       line-end hyphen is whole ("Jo-" / "ve" is "Jove", "War-" / "god" is
+//       "Wargod") and a phrase may run over a line break.
 //   node tools/sources/names.ts near <source>
 //       Words one letter away from a recorded form that the search misses.
 //   node tools/sources/names.ts sample <god> <source> [--seed N] [--n N] [--doubtful]
@@ -62,7 +70,7 @@ import { PlanError } from "../lib/plan.ts";
 import { SourcesError } from "../lib/sources.ts";
 
 const USAGE =
-  "usage: node tools/sources/names.ts verify [--filled] | stats [<source>…] | coverage | candidates <source> | grep <source> <REGEX> | near <source> | sample <god> <source> | page <volume> <page> | report <source> | init <source>";
+  "usage: node tools/sources/names.ts verify [--filled] | stats [<source>…] | coverage | candidates <source> | grep <source> <REGEX> [--ignore-case] [--joined] | near <source> | sample <god> <source> | page <volume> <page> | report <source> | init <source>";
 
 class UsageError extends Error {}
 
@@ -114,8 +122,12 @@ function runVerify(filledOnly: boolean): number {
   return faults.length === 0 && filledOnly ? 0 : 1;
 }
 
+/**
+ * The sources asked for, or every source with a map. With sources named,
+ * only their map files are read and checked.
+ */
 function sourcesOrAll(ids: string[]): string[] {
-  const map = loadNameMap();
+  const map = loadNameMap(ids.length > 0 ? { mapSources: ids } : undefined);
   for (const id of ids) {
     if (!map.ranked.some((s) => s.id === id)) {
       throw new NamesError([`unknown source ID "${id}"`]);
@@ -149,9 +161,11 @@ function runStats(ids: string[], forms: boolean, json: boolean): number {
       console.log(statsLine(row));
       if (!forms) continue;
       for (const form of row.forms) {
-        const tags = [form.kind === "epithet" ? "epithet" : "", ...form.flags].filter(
-          (t) => t !== "",
-        );
+        const tags = [
+          form.kind === "epithet" ? "epithet" : "",
+          ...form.flags,
+          form.tolerant ? "" : "as written only",
+        ].filter((t) => t !== "");
         console.log(
           `    ${form.word}: ${form.exact}${form.fuzzy > 0 ? ` (+${form.fuzzy} tolerant)` : ""}${tags.length > 0 ? ` [${tags.join(", ")}]` : ""}`,
         );
@@ -225,15 +239,29 @@ function runCandidates(
 function runGrep(
   source: string,
   pattern: string,
-  options: { context?: string; limit?: string; lang?: string },
+  options: {
+    context?: string;
+    limit?: string;
+    lang?: string;
+    "ignore-case"?: boolean;
+    joined?: boolean;
+  },
 ): number {
   sourcesOrAll([source]);
-  const matches = grepSource(source, new RegExp(pattern, "u"), {
+  let regexp: RegExp;
+  try {
+    regexp = new RegExp(pattern, options["ignore-case"] === true ? "ui" : "u");
+  } catch (error) {
+    throw new UsageError(`the pattern is not a regular expression: ${String(error)}`);
+  }
+  const joined = options.joined === true;
+  const matches = grepSource(source, regexp, {
     contextLines: wholeNumber(options.context, "--context", 0),
+    joined,
     ...langsOption(options.lang),
   });
   const limit = wholeNumber(options.limit, "--limit", matches.length);
-  console.log(`${matches.length} line(s)`);
+  console.log(`${matches.length} ${joined ? "place(s)" : "line(s)"}`);
   for (const match of matches.slice(0, limit)) {
     const where = `${match.volume} p. ${match.page} l. ${match.line}`;
     if (match.text.includes("\n")) console.log(`${where}\n${indent(match.text)}`);
@@ -302,7 +330,7 @@ function cell(text: string): string {
 
 function runReport(source: string): number {
   sourcesOrAll([source]);
-  const sourceMap = loadNameMap().sources.get(source) as SourceMap;
+  const sourceMap = loadNameMap({ mapSources: [source] }).sources.get(source) as SourceMap;
   const rows = stats(source);
   console.log("| God | Forms (hits) | Hits: sure / to read | Verification | Notes |");
   console.log("|---|---|---|---|---|");
@@ -318,7 +346,11 @@ function runReport(source: string): number {
     } else {
       forms = row.forms
         .map((f) => {
-          const tags = [f.kind === "epithet" ? "epithet" : "", ...f.flags].filter((t) => t !== "");
+          const tags = [
+            f.kind === "epithet" ? "epithet" : "",
+            ...f.flags,
+            f.tolerant ? "" : "as written only",
+          ].filter((t) => t !== "");
           return `${f.word} (${f.exact})${tags.length > 0 ? ` *${tags.join(", ")}*` : ""}`;
         })
         .join(", ");
@@ -346,7 +378,8 @@ function runInit(source: string, lang: string | undefined): number {
     console.error(`sources/names/${source}.json exists already`);
     return 1;
   }
-  const map = loadNameMap();
+  // Only gods.json and the ranked list are needed: no map file is read.
+  const map = loadNameMap({ mapSources: [] });
   const ranked = map.ranked.find((s) => s.id === source);
   if (ranked === undefined) {
     throw new NamesError([`unknown source ID "${source}"`]);
@@ -388,6 +421,8 @@ function main(argv: string[]): number {
       forms: { type: "boolean" },
       unmapped: { type: "boolean" },
       "any-case": { type: "boolean" },
+      "ignore-case": { type: "boolean", short: "i" },
+      joined: { type: "boolean" },
       context: { type: "string" },
       doubtful: { type: "boolean" },
       exact: { type: "boolean" },

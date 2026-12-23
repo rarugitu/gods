@@ -208,6 +208,45 @@ export function tokenise(text: string): PageTokens {
   return { text, words, joined, loose, lineStarts };
 }
 
+/** A page read as one line: see `joinLines`. */
+export interface JoinedText {
+  /** The text with its line breaks taken out. */
+  text: string;
+  /** For each character of `text`, its offset in the page text. */
+  offsets: number[];
+}
+
+const JOINED_BREAK = new RegExp(
+  `(?<=[\\p{L}\\p{M}])[${BREAK_HYPHENS}][^\\S\\n]*\\n\\s*(?=[\\p{L}\\p{M}])|[^\\S\\n]*\\n\\s*`,
+  "gu",
+);
+
+/**
+ * The text of a page as one line, the way the matcher reads words across
+ * line ends: a word cut by a line-end hyphen is joined ("Jo¬" / "wisz" →
+ * "Jowisz", and "War-" / "god" → "Wargod"), and every other line break, with
+ * the spaces around it, becomes one space.
+ */
+export function joinLines(text: string): JoinedText {
+  let out = "";
+  const offsets: number[] = [];
+  const copy = (from: number, to: number): void => {
+    for (let i = from; i < to; i++) offsets.push(i);
+    out += text.slice(from, to);
+  };
+  let at = 0;
+  for (const gap of text.matchAll(JOINED_BREAK)) {
+    copy(at, gap.index);
+    at = gap.index + gap[0].length;
+    if (/^\s/u.test(gap[0])) {
+      out += " ";
+      offsets.push(gap.index);
+    }
+  }
+  copy(at, text.length);
+  return { text: out, offsets };
+}
+
 // ---------------------------------------------------------------------------
 // Forms
 
@@ -218,6 +257,12 @@ export interface MatchForm<T> {
   case?: CaseRule;
   /** The form may be followed by more letters ("Jowisz" finds "Jowiszowy"). */
   prefix?: boolean;
+  /**
+   * `false`: the form is found only as written, never by the tolerant search.
+   * For a form whose folded shape is a common word ("Jove" folds to "love").
+   * Default true.
+   */
+  tolerant?: boolean;
   ref: T;
 }
 
@@ -286,6 +331,7 @@ export function compileForms<T>(forms: readonly MatchForm<T>[]): Matcher<T> {
       shapes.add(written.toUpperCase());
       if (rule === "initial") shapes.add(toggleInitial(written));
     }
+    const tolerant = form.tolerant !== false;
     const foldedShapes = new Set<string>();
     for (const shape of shapes) {
       const words = shape.split(" ");
@@ -298,6 +344,9 @@ export function compileForms<T>(forms: readonly MatchForm<T>[]): Matcher<T> {
       } else {
         push(rule === "any" ? matcher.lower : matcher.exact, first, variant);
       }
+      // A form that opts out of the tolerant search has no folded shapes: the
+      // three tolerant passes of `matchPage` all look forms up by those.
+      if (!tolerant) continue;
       // The tolerant search keeps the capitals of the form, whatever the rule
       // (a form with `any` is searched in lower case and with a capital).
       for (const s of rule === "any"

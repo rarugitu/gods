@@ -32,13 +32,13 @@ The god is `<pantheon>/<id>`, as in `gods.json`. Without `--source` every filled
 
 | Option | Meaning |
 |---|---|
-| `--source ID` | Search this source only. May be repeated. |
+| `--source ID` | Search this source only. May be repeated. Only the map files of the sources named are read, so a faulty map file of another source does not stop the search. |
 | `--volume ID` | Search this volume only. May be repeated. |
 | `--page N` | Search one scan page (with one `--volume`). |
 | `--content text` or `notes` | Only the work itself, or only what stands around it (prefaces, essays, translator's notes, indexes). |
 | `--only sure` or `check` | Only the hits that need no reading, or only those that do. |
 | `--context N` | Lines printed before and after the line of a hit (default 1). |
-| `--exact` | Switch off the tolerant search for recognition errors. |
+| `--exact` | Switch off the tolerant search for recognition errors, for every form. (One form is switched off in the map, with `"tolerant": false`.) |
 | `--lang TAGS` or `all` | Search pages with these language tags. Default: the languages of the map file, plus pages tagged `mixed` and `und`. |
 | `--count` | Print the numbers only. |
 | `--json` | Print the hits as JSON. |
@@ -68,6 +68,8 @@ const forms = formsFor("greek/zeus", "iliada"); // what the map lists
 const page = godsOnPage("iliada-1", 43); // every god named on one scan page
 ```
 
+`findGod` with `sources`, and the functions that take one source (`formsFor`, `findInSource`, `stats`), read and check only the map files of those sources. Without `sources`, `findGod` reads every map file, and a faulty file of any source stops it with a `NamesError`.
+
 A `NameHit` holds `god`, `listedUnder`, `alsoFor`, `source`, `volume`, `content`, `page` (scan page), `printed`, `lang`, `line`, `column`, `offset`, `matched`, `form`, `recorded`, `kind`, `flags`, `lineStart`, `note` and `context`.
 
 ## How matching works
@@ -77,7 +79,7 @@ A `NameHit` holds `god`, `listedUnder`, `alsoFor`, `source`, `volume`, `content`
 3. **Phrases.** A form of several words (`oyciec bogów`) matches when the words follow each other with only spaces, a line break, one hyphen or one apostrophe between them. Forms are written with letters and single spaces; a straight apostrophe may stand in place of a space (`Laufey's son` is the three words Laufey, s, son, and matches "Laufey’s son" with any shape of apostrophe).
 4. **Words cut at the end of a line.** A name cut by `¬` or `-` at the end of a line (`Jo¬` / `wisz`) is read as one word. When the joined word is a form, that is the hit. When only one half is a form (`Mars¬` / `yasz`), the half is a hit with the flag `line-break`.
 5. **The longest form wins.** Where a phrase and a word inside it are both forms of one god (`Saturna synu` and `Saturna`), only the phrase is a hit.
-6. **Recognition errors, tolerant search.** Where a word is not a form as it stands, it is tried again "folded": diacritics dropped, `ł` as `l`, the upright strokes `I J i j l ! 1 |` as one letter, `f` as `s` (a long s is often read as f), `0` as `o`. So "łowisz", "Iowisz", "Jowifz" and "Wułkana" are found. A word cut in two on one line by a space or an apostrophe ("Mi nerwy", "Jow'iszu") is joined when the whole has five letters or more. All these hits carry `ocr-fuzzy`.
+6. **Recognition errors, tolerant search.** Where a word is not a form as it stands, it is tried again "folded": diacritics dropped, `ł` as `l`, the upright strokes `I J i j l ! 1 |` as one letter, `f` as `s` (a long s is often read as f), `0` as `o`. So "łowisz", "Iowisz", "Jowifz" and "Wułkana" are found. A word cut in two on one line by a space or an apostrophe ("Mi nerwy", "Jow'iszu") is joined when the whole has five letters or more. All these hits carry `ocr-fuzzy`. A form whose folded shape is a common word of the book can opt out with `"tolerant": false`: "Jove" folds to the same letters as "love", so the tolerant search reads every "love" as the god. Such a form is found only as written (also in capitals, and across a line-end hyphen).
 7. **Recognition errors, listed.** An error that folding cannot reach ("Mincrwy", "Wenety" for Wenery, "Zcws") is listed in the map under `ocr`, with the form it stands for. Such a hit is counted as sure: someone read it in context.
 8. **Languages.** Only pages in the languages of the map file are searched, plus pages tagged `mixed` or `und` (unless the map file says `"taggedOnly": true`). The Latin pages that face the Polish ones in *Przemiany* are left out. `--lang all` searches everything, but the map has no forms for the other language.
 
@@ -127,7 +129,7 @@ A source file:
 - `languages`: the language tags of the pages to search. Pages tagged `mixed` or `und` are searched too, unless the file says `"taggedOnly": true`.
 - `volumes`: every stored volume of the source, with what its pages are: `text` (the work) or `notes` (everything around it). `pages` is a range of scan pages, first and last; without it the entry holds the whole volume. The ranges of one volume must not overlap; pages outside all ranges are not searched.
 - Every god that the source covers has an entry, in exactly one of four states:
-  - `forms`: the forms, each `form` (one word or phrase) or `stem` with `endings`. `kind` is `name` (default) or `epithet` (a by-name or a describing phrase; needs a `note`). `flags`: `ambiguous` and `unsure` need a `note`; `ocr` marks a form that exists only as a recognition error.
+  - `forms`: the forms, each `form` (one word or phrase) or `stem` with `endings`. `kind` is `name` (default) or `epithet` (a by-name or a describing phrase; needs a `note`). `flags`: `ambiguous` and `unsure` need a `note`; `ocr` marks a form that exists only as a recognition error. `"tolerant": false` takes the form, and the recognition errors listed for it under `ocr`, out of the tolerant search (rule 6 of "How matching works"); on a stem it holds for every ending. Set it only after the tolerant hits of the form were read and none was the god, and say so in a note. `stats --forms` and `report` mark such a form "as written only".
   - `absent: true`: the god is not named. `searched` lists the word beginnings that were tried; `verify` searches them again, tolerant, and fails if a word turns up that `otherWords` does not explain.
   - `see`: the forms are listed under another god of the same file.
   - `todo: true`: not filled yet. `verify` reports it as an error.
@@ -155,21 +157,23 @@ node tools/sources/names.ts coverage
 node tools/sources/names.ts stats iliada --forms
 node tools/sources/names.ts init <source> --lang pl
 node tools/sources/names.ts candidates <source> [--min N] [--unmapped] [--grep REGEX] [--any-case] [--lang TAG]
-node tools/sources/names.ts grep <source> '<REGEX>' [--context N] [--lang TAG]
+node tools/sources/names.ts grep <source> '<REGEX>' [--ignore-case] [--joined] [--context N] [--limit N] [--lang TAG]
 node tools/sources/names.ts near <source>
 node tools/sources/names.ts page <volume> <scan-page>
 node tools/sources/names.ts sample <god> <source> [--seed N] [--n N] [--doubtful]
 node tools/sources/names.ts report <source>
 ```
 
-- `verify` checks the whole map and ends with exit code 1 on an error or when a source with stored volumes has no map file (listed as "to do"; `verify --filled` ignores these and checks only the sources that have a map): the files are well formed; every stored volume of a source is listed; **every recorded form occurs at least once** in the stored text (zero hits is an error); an absent god is still absent; every known passage is still found; every god of a covering source is filled. Gods of sources whose volumes are not stored are listed as `not-in-library`, not as errors. It warns where no verification is recorded.
+- `verify` checks the whole map and ends with exit code 1 on an error or when a source with stored volumes has no map file (listed as "to do"; `verify --filled` ignores these and checks only the sources that have a map): the files are well formed; every stored volume of a source is listed; **every recorded form occurs at least once** in the stored text (zero hits is an error); an absent god is still absent; every known passage is still found; every god of a covering source is filled. Gods of sources whose volumes are not stored are listed as `not-in-library`, not as errors. It warns where no verification is recorded, where a sample was not confirmed in full, and where a sample with `seed: 0` ("all hits were read") records a number that the search no longer gives. The map has no field for which hits such a sample covers, so `drawn` passes when it equals the number of all hits of the god, of the sure hits, of the hits to read, or of the hits of one recorded form; any other number is reported with the counts of today.
 - `stats` counts hits per god, and per form with `--forms`.
 - `candidates` lists the capitalised words of a source, grouped by their beginnings, with counts (all, and not at the start of a line). This is how forms are found without guessing.
-- `grep` prints lines that match a regular expression, to read a candidate in context.
+- `grep` prints lines that match a regular expression, to read a candidate in context. `--ignore-case` (`-i`) takes capitals and small letters as the same. `--joined` searches each page as one line, the way the matcher reads line ends: a word cut by a line-end hyphen is whole ("Jo-" / "ve" is found by `Jove`, "War-" / "god" by `Wargod`), and a phrase may run over a line break (`father of gods`). It prints each place once, with every line it runs over; `^` and `$` then mean the start and the end of the page.
 - `near` lists stored words one letter away from a recorded form: recognition errors that the tolerant search cannot see.
 - `page` prints one scan page with every hit marked, `⟦Jowisz→greek/zeus⟧`. For the recall probe.
 - `sample` draws hits with a seeded random choice, for reading.
 - `report` prints the table of the verification record.
+
+`verify`, `coverage` and `stats` without a source read every map file; one faulty file stops them, and `verify` lists every fault of every file. The commands that name a source or a volume (`stats <source>`, `report`, `candidates`, `grep`, `near`, `sample`, `page`, `init`, and `find.ts --source`) read `gods.json` and only the map files they need: `page` those of the sources whose volume it is, `init` none. So a map that is half written stops the work on its own source only.
 
 ## Adding a source or a volume
 
@@ -180,16 +184,16 @@ When a new volume is in the library, `verify` fails until the map lists it. Work
 3. **Collect candidates.** `names.ts candidates <source> --grep '^(Zeu|Jov|Jup|…)'` for the names you expect, and once without `--grep`, reading the top of the list for names you did not expect. General knowledge tells you what to search for; only what the text prints goes into the map.
 4. **Read before recording.** For every form: `names.ts grep <source> '\bForm\b'` and read the lines. Record the form with the right `kind`. If it also names someone else (Pallas the man in the *Eneida*, "Ateny" the city, "Hades" the realm), flag it `ambiguous` and say so in the note. Leave out a word that never names the god here, and say so in a note of a neighbouring form if a later reader could wonder.
 5. **By-names.** Search for the by-names the tradition suggests (`--any-case` helps: many are written small), and for phrases such as "father of the gods". Add those that stand in for the name. Do not add generic words ("the god", "the goddess", "father").
-6. **Verify each god.** Preferred: two or three **known passages**, found *without* the name search, through the index, the list of contents, an argument, or other words of a famous episode. Look the place up, check with `names.ts page` that the god is marked there, and record it under `known` with how it was found. Where the book offers no pointer: `names.ts sample <god> <source> --seed 7 --n 5`, read each hit, record `sample`. When a god has only a handful of hits, read them all and say so in the sample's note.
+6. **Verify each god.** Preferred: two or three **known passages**, found *without* the name search, through the index, the list of contents, an argument, or other words of a famous episode. Look the place up, check with `names.ts page` that the god is marked there, and record it under `known` with how it was found. Where the book offers no pointer: `names.ts sample <god> <source> --seed 7 --n 5`, read each hit, record `sample`. When a god has only a handful of hits, read them all, record the sample with `"seed": 0` and the number read as `drawn`, and say in the sample's note which hits were read; `verify` compares that number with the search.
 7. **Recall probe.** Read two or three full pages where gods are prominent with `names.ts page`. Every mention must carry a mark. Add what was missed, and record the page and the result under `probes`.
-8. **Recognition errors.** `names.ts near <source>`; read the plausible ones with `grep`; add them to `ocr`. Read the `ocr-fuzzy` hits of each god once (`find … --only check`): a false one usually means a form is too short for the tolerant search and should be flagged.
+8. **Recognition errors.** `names.ts near <source>`; read the plausible ones with `grep`; add them to `ocr`. Read the `ocr-fuzzy` hits of each god once (`find … --only check`): a false one usually means a form is too short for the tolerant search and should be flagged. Where the tolerant search reads a form into a common word everywhere ("Jove" and "love"), give the form `"tolerant": false` instead.
 9. **Absent gods.** Search the word beginnings in every spelling you can think of. If nothing names the god, record `absent` with `searched`, and explain other words that begin so under `otherWords`.
 10. `names.ts verify`, then `names.ts report <source>` and put the table into the record below.
 
 ### Volumes from the Internet Archive
 
 - **Loeb volumes with facing pages.** The library tags each page with its language (`en`, `grc`, `la`, `mixed`). Set `"languages": ["en"]` in the map file: only the translation is searched. The Greek and Latin pages belong to the source `originals`; map them there, with Greek or Latin forms, only when that source is taken up. Running heads and notes on an English page may still hold a Greek word; those pages are usually tagged `mixed` and are searched.
-- **Roman names for Greek gods.** Older English editions print Jove, Jupiter, Juno, Minerva, Neptune, Mars, Venus, Vulcan, Mercury, Diana, Ceres, Bacchus, Pluto for the Greek gods. Check with `candidates` which set a translator uses; some use both. A first look at the stored text (a plain count, no map yet): the English pages of `iliad-1` and `hesiod-hymns` print "Zeus" and never "Jove"; the English pages of `metamorphoses-1` print "Jove" (57 pages) and "Jupiter" (8 pages) and never "Zeus". Record under the Greek god whatever the book prints, as in the *Iliada*.
+- **Roman names for Greek gods.** Older English editions print Jove, Jupiter, Juno, Minerva, Neptune, Mars, Venus, Vulcan, Mercury, Diana, Ceres, Bacchus, Pluto for the Greek gods. Check with `candidates` which set a translator uses; some use both. A first look at the stored text (a plain count, no map yet): the English pages of `iliad-1` and `hesiod-hymns` print "Zeus" and never "Jove"; the English pages of `metamorphoses-1` print "Jove" (57 pages) and "Jupiter" (8 pages) and never "Zeus". Record under the Greek god whatever the book prints, as in the *Iliada*. "Jove" needs `"tolerant": false`: the tolerant search takes I, J and l for one letter and so reads every "love" as "Jove": 75 false hits in the *Aeneid*, 255 in the *Metamorphoses*, 44 in the *Fasti*, 100 in Bulfinch. The maps of those four sources set the switch. (In the *Fasti* it also drops one tolerant hit that is not "love": the manuscript reading "iove" in the critical note on line 478, `fasti-1` scan p. 369.) The maps of `apollodorus` and `smith` were filled before the switch existed and leave the bare "Jove" out for this reason ("The mighty Jove" once in the appendix of Apollodorus; in Smith only the phrases "infant Jove" and "thunderbolts of Jove" are listed): add it there, with the switch, when those maps are next edited and its hits have been read.
 - **Pages tagged `und`.** In `hesiod-hymns` the Greek pages were recognised as noise in Latin letters and carry the tag `und` (about 300 pages), not `grc`. By default `und` pages are searched. For such a volume set `"taggedOnly": true` in the map file: then only pages tagged with one of `languages` are searched. Look at a few `und` pages first; in other volumes they are title pages and plates.
 - **One volume, two sources.** `hesiod-hymns` holds Hesiod and the Homeric Hymns. Each source's map lists the volume with its own page ranges; pages outside the ranges of a map are not searched for that source.
 - **A source that covers Greek and Roman gods** (`metamorphoses`, `smith`, `bulfinch`, `hyginus`): list a name once and use `see`, as in *Przemiany*. In a dictionary such as Smith the Greek and the Roman god have separate articles; there each god will have forms of its own, and `see` is wrong.
@@ -207,6 +211,23 @@ When a new volume is in the library, `verify` fails until the map lists it. Work
 - **Hits in `notes` pages** are the translator, an editor or an index speaking, not the ancient work. Filter with `--content text` for the work itself. The split is by page ranges; a footnote on a text page counts as text.
 - **Badly recognised lines** can hide a name beyond what the tolerant search and the listed errors reach, above all in italics and small print (the arguments of the *Eneida*: "TVe* nery", "A poili n a"; one speaker label of the *Poetic Edda*: "Frey] a"). The known cases are in the record below.
 - **Adjectives** made from a name ("Jowiszowy", "Zewsowa córa", "marsowy") are recorded where they are written with a capital and name the god. Small-letter adjectives ("marsowe zapasy") are not.
+
+## Known limits
+
+Shortcomings of the tools that were met while the maps of the 23 sources were filled. They are not repaired; a map works around them as said here.
+
+1. **A compound cut at a line end becomes one word.** The matcher takes every hyphen at the end of a line for a break inside a word, so "War-" / "god" is read as "Wargod" and "Earth-" / "Shaker" as "EarthShaker", and the phrase form `Earth Shaker` does not match there. The maps list the joined word as a form of its own.
+2. **A piece of a longer name at a line end is a hit.** "Apollo-" / "dorus", "Hera-" / "clids" and the many names that begin "Thor-" are found as Apollo, Hera and Thor, because the joined word is no recorded form. These hits carry `line-break` and must be read.
+3. **A form holds letters, single spaces and straight apostrophes between letters only.** A phrase with an apostrophe followed by a space (the possessive of a name that ends in s), a comma, "⸗", ":" or "*" inside it cannot be listed, and neither can a recognition error with a digit or "£" inside the word ("0dm" for Odin, "£oli" for Loki).
+4. **"The longest form wins" holds within one god only.** "Saturn's daughter" is a hit for Juno (the phrase) and for Saturn (the name inside it); "daughter of Zeus who holds the aegis" is listed for Athena and for Aphrodite and counts for both.
+5. **A printed line number between the two halves of a cut name blocks the join.** In Hyginus "Sa- 5" / "turnus" is not read as "Saturnus"; such places are listed as forms of their own.
+6. **`volumes[].content` has two values, `text` and `notes`.** Parts of a book that are neither the listed work nor notes on it (the later sagas of the *Heimskringla*, the other Hesiodic poems) are marked `notes`. On the pages of Apollodorus tagged `mixed` the translation and Frazer's footnotes share a page and cannot be told apart.
+7. **A god who is not named is not found:** pronouns, descriptions, a god speaking in the first person, Odin as the unnamed "old man" in Saxo. Read the pages around each hit.
+8. **No map exists** for the original-language pages (source `originals`) and for Lelewel's *Edda* (`edda-lelewel`: the scan has no recognised text).
+9. **`near` prints too much on very large volumes.** For Smith's dictionary it lists about 400 words.
+10. **`sample` draws from the sure hits only** (with `--doubtful`: from the hits to read only), never from the hits of one form. **`known` has no field for the extent of a dictionary entry:** in the map of Smith the extent of each article is written in the `how` text.
+11. **A seeded sample shifts when the hits of the god change.** The draw is made from the list of the god's sure hits, so after a form is added to the god, or taken away, the same seed draws other hits: draw the sample again and read it again. (`"tolerant": false` changes only hits that carry `ocr-fuzzy`, which are never among the sure hits, so it moves no sample of sure hits.)
+12. **`verify` cannot tell which hits a sample with `seed: 0` covers.** It accepts the number of all hits, of the sure hits, of the hits to read, or of the hits of one form; a miscount that happens to equal one of these passes.
 
 ## Verification record
 

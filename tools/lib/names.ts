@@ -65,6 +65,14 @@ export interface NamesOptions {
   sourcesPath?: string;
   /** Path of the fetch plan. */
   planPath?: string;
+  /**
+   * Read and check only the map files of these sources (and `gods.json`).
+   * Default: every file of the folder. The functions that are about one
+   * source (`findInSource`, `formsFor`, `findGod` with `sources`, `stats`)
+   * set this themselves, so that a half-written map of another source does
+   * not stop them.
+   */
+  mapSources?: readonly string[];
 }
 
 // ---------------------------------------------------------------------------
@@ -115,6 +123,12 @@ export interface FormEntry {
   case?: CaseRule;
   /** `word` (default): whole words. `prefix`: more letters may follow. */
   match?: "word" | "prefix";
+  /**
+   * `false`: the form (with the recognition errors listed for it) is found
+   * only as written, never by the tolerant search. For a form that the
+   * tolerant search reads into a common word ("Jove" and "love").
+   */
+  tolerant?: boolean;
   note?: string;
 }
 
@@ -208,6 +222,8 @@ export interface NameForm {
   flags: FormFlag[];
   case: CaseRule;
   match: "word" | "prefix";
+  /** The tolerant search looks for the form too (the default). */
+  tolerant: boolean;
   note: string | null;
   /** For a recognition error (`ocr`): the recorded form it stands for. */
   standsFor: string | null;
@@ -372,6 +388,7 @@ function checkFormEntry(
     "flags",
     "case",
     "match",
+    "tolerant",
     "note",
   ]);
   if (extra.length > 0) {
@@ -433,6 +450,13 @@ function checkFormEntry(
   const match = value["match"];
   if (match !== undefined && match !== "word" && match !== "prefix") {
     problems.push(`${at}: "match" must be "word" or "prefix"`);
+    return null;
+  }
+  if (
+    value["tolerant"] !== undefined &&
+    typeof value["tolerant"] !== "boolean"
+  ) {
+    problems.push(`${at}: "tolerant" must be true or false`);
     return null;
   }
   if (value["note"] !== undefined && typeof value["note"] !== "string") {
@@ -897,8 +921,22 @@ interface Loaded {
   problems: string[];
 }
 
+/** What every map file is checked against. */
+interface Base extends Context {
+  /** The problems of `gods.json`. */
+  problems: string[];
+}
+
+interface CheckedFile {
+  map: SourceMap | null;
+  problems: string[];
+}
+
+const baseCache = new Map<string, Base>();
+const fileCache = new Map<string, CheckedFile>();
 const mapCache = new Map<string, Loaded>();
 
+/** The key of everything read from one set of folders and files. */
 function cacheKey(options: NamesOptions | undefined): string {
   return [
     namesRootOf(options),
@@ -908,45 +946,99 @@ function cacheKey(options: NamesOptions | undefined): string {
   ].join("\n");
 }
 
-function readAll(options: NamesOptions | undefined): Loaded {
+function readBase(options: NamesOptions | undefined): Base {
   const key = cacheKey(options);
+  let base = baseCache.get(key);
+  if (base === undefined) {
+    const problems: string[] = [];
+    base = {
+      gods: readGods(namesRootOf(options), problems),
+      ranked: loadSources(options?.sourcesPath),
+      plan: planVolumes(loadPlan(options?.planPath)),
+      problems,
+    };
+    baseCache.set(key, base);
+  }
+  return base;
+}
+
+/** Reads and checks one map file; each file is checked by itself. */
+function readMapFile(
+  options: NamesOptions | undefined,
+  base: Base,
+  file: string,
+): CheckedFile {
+  const key = `${cacheKey(options)}\n${file}`;
+  let checked = fileCache.get(key);
+  if (checked === undefined) {
+    const problems: string[] = [];
+    const parsed = readJson(join(namesRootOf(options), file), problems);
+    checked = {
+      map:
+        parsed === undefined
+          ? null
+          : checkSourceMap(
+              parsed,
+              file,
+              file.slice(0, -".json".length),
+              base,
+              problems,
+            ),
+      problems,
+    };
+    fileCache.set(key, checked);
+  }
+  return checked;
+}
+
+/**
+ * The map files to read: every file of the folder, or with `mapSources` the
+ * files of those sources that exist. An ID that is not in the ranked list is
+ * left out here; the functions that take a source ID report it.
+ */
+function mapFiles(options: NamesOptions | undefined, base: Base): string[] {
+  const root = namesRootOf(options);
+  if (!existsSync(root)) return [];
+  if (options?.mapSources === undefined) {
+    return readdirSync(root)
+      .filter((f) => f.endsWith(".json") && f !== GODS_NAME)
+      .sort();
+  }
+  return [...new Set(options.mapSources)]
+    .filter((id) => base.ranked.some((s) => s.id === id))
+    .map((id) => `${id}.json`)
+    .filter((f) => existsSync(join(root, f)))
+    .sort();
+}
+
+function readAll(options: NamesOptions | undefined): Loaded {
+  const wanted =
+    options?.mapSources === undefined
+      ? "every file"
+      : `only\n${[...new Set(options.mapSources)].sort().join("\n")}`;
+  const key = `${cacheKey(options)}\n${wanted}`;
   const cached = mapCache.get(key);
   if (cached !== undefined) return cached;
-  const root = namesRootOf(options);
-  const problems: string[] = [];
-  const gods = readGods(root, problems);
-  const ranked = loadSources(options?.sourcesPath);
-  const plan = planVolumes(loadPlan(options?.planPath));
+  const base = readBase(options);
+  const problems = [...base.problems];
   const sources = new Map<string, SourceMap>();
-  const files = existsSync(root)
-    ? readdirSync(root)
-        .filter((f) => f.endsWith(".json") && f !== GODS_NAME)
-        .sort()
-    : [];
-  for (const file of files) {
-    const parsed = readJson(join(root, file), problems);
-    if (parsed === undefined) continue;
-    const checked = checkSourceMap(
-      parsed,
-      file,
-      file.slice(0, -".json".length),
-      { gods, ranked, plan },
-      problems,
-    );
-    if (checked !== null) sources.set(checked.source, checked);
+  for (const file of mapFiles(options, base)) {
+    const checked = readMapFile(options, base, file);
+    problems.push(...checked.problems);
+    if (checked.map !== null) sources.set(checked.map.source, checked.map);
   }
   // Keep the sources in ranked order.
   const ordered = new Map<string, SourceMap>();
-  for (const source of ranked) {
+  for (const source of base.ranked) {
     const map = sources.get(source.id);
     if (map !== undefined) ordered.set(source.id, map);
   }
   const loaded = {
     map: {
-      pantheons: gods.pantheons,
-      gods: gods.gods,
+      pantheons: base.gods.pantheons,
+      gods: base.gods.gods,
       sources: ordered,
-      ranked,
+      ranked: base.ranked,
     },
     problems,
   };
@@ -954,8 +1046,28 @@ function readAll(options: NamesOptions | undefined): Loaded {
   return loaded;
 }
 
+/** The same options, for one source or a few: see `NamesOptions.mapSources`. */
+function forSources<T extends NamesOptions>(
+  options: T | undefined,
+  sources: readonly string[],
+): T & { mapSources: readonly string[] } {
+  return { ...(options as T), mapSources: sources };
+}
+
+/** The sources whose volume this is, by the fetch plan. */
+function sourcesOfVolume(
+  volume: string,
+  options: NamesOptions | undefined,
+): string[] {
+  return readBase(options)
+    .plan.filter((v) => v.id === volume)
+    .flatMap((v) => v.sources);
+}
+
 /** Forgets the map files read earlier (used after they are rewritten). */
 export function clearNameMapCache(): void {
+  baseCache.clear();
+  fileCache.clear();
   mapCache.clear();
   matcherCache.clear();
 }
@@ -964,12 +1076,16 @@ export function clearNameMapCache(): void {
  * Checks the map files and returns one message per problem. An empty list
  * means the files are well formed and agree with SOURCES.md and the fetch
  * plan. (Whether the forms occur in the books is `verifyNameMap`'s question.)
+ * Every file is checked, unless `mapSources` names the ones to check.
  */
 export function validateNameMap(options?: NamesOptions): string[] {
   return readAll(options).problems;
 }
 
-/** Reads the map. Throws a `NamesError` that lists every problem. */
+/**
+ * Reads the map: every file, or with `mapSources` the files of those sources.
+ * Throws a `NamesError` that lists every problem of the files read.
+ */
 export function loadNameMap(options?: NamesOptions): NameMap {
   const { map, problems } = readAll(options);
   if (problems.length > 0) throw new NamesError(problems);
@@ -1011,6 +1127,7 @@ export function formsOfEntry(
         flags: [...(form.flags ?? [])],
         case: form.case ?? "exact",
         match: form.match ?? "word",
+        tolerant: form.tolerant ?? true,
         note: form.note ?? null,
         standsFor: null,
       });
@@ -1042,7 +1159,7 @@ export function formsFor(
   source: string,
   options?: NamesOptions,
 ): NameForm[] {
-  const map = loadNameMap(options);
+  const map = loadNameMap(forSources(options, [source]));
   requireGod(map, god);
   const sourceMap = requireSource(map, source);
   const entry = sourceMap?.gods[god];
@@ -1174,6 +1291,7 @@ function matcherOf(
           text: form.word,
           case: form.case,
           prefix: form.match === "prefix",
+          tolerant: form.tolerant,
           ref: form,
         });
       }
@@ -1364,7 +1482,7 @@ export function findInSource(
   source: string,
   options: FindOptions = {},
 ): NameHit[] {
-  const map = loadNameMap(options);
+  const map = loadNameMap(forSources(options, [source]));
   const sourceMap = requireSource(map, source);
   if (sourceMap === undefined) return [];
   const hits: NameHit[] = [];
@@ -1384,9 +1502,17 @@ export function findInSource(
  *
  * Hits whose flags include one of `DOUBT_FLAGS` have to be read before use
  * (`isDoubtful`).
+ *
+ * Without `sources` every map file is read, and a faulty one stops the
+ * search; with `sources` only the files of those sources are read.
  */
 export function findGod(god: string, options: FindOptions = {}): NameHit[] {
-  const map = loadNameMap(options);
+  // With `sources`, only the map files of those sources are read.
+  const map = loadNameMap(
+    options.sources === undefined
+      ? options
+      : forSources(options, options.sources),
+  );
   requireGod(map, god);
   for (const id of options.sources ?? []) requireSource(map, id);
   const hits: NameHit[] = [];
@@ -1427,7 +1553,11 @@ export function godsOnPage(
   pageIndex: number,
   options: FindOptions = {},
 ): PageGods[] {
-  const map = loadNameMap(options);
+  // Only the maps that can use the page are read: those of the sources asked
+  // for, or else of the sources whose volume this is.
+  const map = loadNameMap(
+    forSources(options, options.sources ?? sourcesOfVolume(volumeId, options)),
+  );
   const volume = loadVolume(volumeId, libraryOptions(options));
   const page = volume.pages.find((p) => p.index === pageIndex);
   if (page === undefined) {
