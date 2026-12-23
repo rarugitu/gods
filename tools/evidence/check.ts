@@ -4,7 +4,8 @@
 //   node tools/evidence/check.ts
 //       Checks every file under evidence/: its format, that every quote
 //       stands word for word on its scan page, and that every passage
-//       address resolves to the scan pages given.
+//       address resolves to the scan pages given. Where a god has an
+//       overview (index.md), it must be what the files give now.
 //   node tools/evidence/check.ts greek/zeus
 //   node tools/evidence/check.ts evidence/greek/zeus/hesiod.yaml
 //       Checks the files of one god (by key, or by the path of its folder)
@@ -26,7 +27,11 @@
 //
 // Exit code: 1 when there is any error or an overview is not up to date,
 // 2 for a mistake in the arguments, 0 otherwise. Warnings and notes never
-// fail the check.
+// fail the check. An address that cannot be checked is an error: "passed"
+// means that every address was found on its pages. The one exception is a
+// root without any passage index (no sources/passages/schemes.json), as the
+// fixtures of the tests are: there no address is checked, and the tool says
+// so.
 //
 // The codes of the findings and what they mean: `EVIDENCE_RULES` in
 // tools/lib/evidence.ts.
@@ -47,6 +52,7 @@ import {
   countEvidenceFindings,
   evidenceFolder,
   formatEvidenceFinding,
+  sortEvidenceFindings,
 } from "../lib/evidence.ts";
 import type { EvidenceFinding, Severity } from "../lib/evidence.ts";
 import {
@@ -147,34 +153,35 @@ function limitOf(root: string, given: string): string {
     existsSync(path) && statSync(path).isDirectory();
   const keyed = PAGE_KEY_PATTERN.test(given) ? evidenceFolder(given) : null;
   if (keyed !== null && isFolder(join(root, keyed))) return keyed;
-  // A path is read from the working directory, as a shell completes it; one
-  // that is not there is read from the root.
-  const candidates = isAbsolute(given)
-    ? [given]
-    : [resolve(given), resolve(root, given)];
-  const path = candidates.find((candidate) => existsSync(candidate));
-  if (path === undefined) {
+  // A path is read from the working directory, as a shell completes it, or
+  // from the root: the first of the two that is there and under the
+  // evidence of the root. (With --root, the same relative path may exist
+  // under the working directory too, and that one is not meant.)
+  const candidates = (
+    isAbsolute(given) ? [given] : [resolve(given), resolve(root, given)]
+  ).filter((candidate) => existsSync(candidate));
+  if (candidates.length === 0) {
     throw new UsageError(
       keyed !== null
         ? `"${given}" has no evidence: there is no ${keyed}/`
         : `"${given}" is neither the key of a god (<pantheon>/<god>) nor a path that exists`,
     );
   }
-  const inside = relative(resolve(root), path).split(sep).join("/");
-  const parts = inside.split("/");
-  const directory = statSync(path).isDirectory();
-  const fits =
-    parts[0] === EVIDENCE_DIR &&
-    !parts.includes("..") &&
-    (directory
-      ? parts.length <= 3
-      : parts.length === 4 && inside.endsWith(EVIDENCE_EXTENSION));
-  if (!fits) {
-    throw new UsageError(
-      `"${given}" is not a folder of ${EVIDENCE_DIR}/ or an evidence file (${EVIDENCE_DIR}/<pantheon>/<god>/<source>${EVIDENCE_EXTENSION})`,
-    );
+  for (const path of candidates) {
+    const inside = relative(resolve(root), path).split(sep).join("/");
+    const parts = inside.split("/");
+    const directory = statSync(path).isDirectory();
+    const fits =
+      parts[0] === EVIDENCE_DIR &&
+      !parts.includes("..") &&
+      (directory
+        ? parts.length <= 3
+        : parts.length === 4 && inside.endsWith(EVIDENCE_EXTENSION));
+    if (fits) return inside;
   }
-  return inside;
+  throw new UsageError(
+    `"${given}" is not a folder of ${EVIDENCE_DIR}/ or an evidence file (${EVIDENCE_DIR}/<pantheon>/<god>/<source>${EVIDENCE_EXTENSION})`,
+  );
 }
 
 const SEVERITIES: readonly Severity[] = ["error", "warning", "note"];
@@ -272,6 +279,15 @@ export async function main(
     if (args.index.length > 0) return await runIndex(args, context, out, err);
 
     const check = checkEvidence(args.root, context, only);
+    // An overview on disk is part of the evidence the Drafter reads: a
+    // stale one is an error of the check, not only of --index --check.
+    if (check.loaded.length > 0) {
+      const { staleIndexFindings } = await import("../lib/evidence-index.ts");
+      const stale = staleIndexFindings(args.root, context, check, only);
+      if (stale.length > 0) {
+        check.findings = sortEvidenceFindings([...check.findings, ...stale]);
+      }
+    }
     const count = countEvidenceFindings(check.findings);
     const unaddressed = made !== undefined && made.passages === null;
     if (args.json) {

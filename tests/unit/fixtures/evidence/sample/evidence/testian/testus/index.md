@@ -2,7 +2,7 @@
 
 Written by `node tools/evidence/check.ts --index testian/testus` from the evidence files of this folder. Do not edit it: change an evidence file and run the command again.
 
-An overview, in the order of the sources' rank: what each source says on each topic, in the Harvester's words. The quotes, the forms of the names and the record of each search are in the file of the source.
+An overview in three parts: the sources that were harvested; what they have on each topic; and what they have on each story. Under a topic and under a story a passage has one line, in the order of the sources' rank: its name, its address and the opening of what it says, in the Harvester's words. The name is `source#id`: the passage with that id in the file of that source. The whole of what a passage says, its scan pages, its quotes, its note and the forms of its names are in that file, and so is the record of each search.
 
 ## Sources
 
@@ -20,50 +20,31 @@ No evidence file here yet, of the sources that cover this pantheon: `fragmenta`.
 
 Every source above is silent on: `consorts`, `birth`.
 
-## Passages by topic
+## By topic
 
 ### `names`
 
-- `ballad` `b1`: *Ballada o próbach* 1–2, trans. Tłumacz (`ballad-1`, scan page 0)
-  - Says: The first of the gods of trials is called Probus here. He guards the lamps on the Mock Mountain, and his sister counts the trials.
-  - Also under: `myth` (`relighting-of-the-lamp`)
-- `handbook` `k1`: Mock, *Handbook of Invented Gods*, Testus (`handbook-1`, scan page 0)
-  - Says: The Mockish people call the god by the same name as the Testians.
+- `ballad#b1` `1–2`: The first of the gods of trials is called Probus here. He guards the lamps on the Mock Mountain, and his sister counts the trials.
+- `handbook#k1` `Testus`: The Mockish people call the god by the same name as the Testians.
 
 ### `domains`
 
-- `testament` `t1`: Testor, *The Trials* 1–2, trans. Translator (`testament-1`, scan page 1)
-  - Says: Testus is the first of the sample gods and keeps the lamp of trials on the Mock Mountain.
-  - Also under: `symbols`
-- `handbook` `k2`: Mock, *Handbook of Invented Gods*, Testus (`handbook-1`, scan page 0)
-  - Says: Some say that Testia, not Testus, kept the lamp.
-  - Note: Disagrees with testament t1, where Testus keeps the lamp.
-  - Also under: `variant`
+- `testament#t1` `trials 1–2`: Testus is the first of the sample gods and keeps the lamp of trials on the Mock Mountain.
+- `handbook#k2` `Testus`: Some say that Testia, not Testus, kept the lamp.
 
 ### `symbols`
 
-- `testament` `t1`: Testor, *The Trials* 1–2, trans. Translator (`testament-1`, scan page 1)
-  - Says: Testus is the first of the sample gods and keeps the lamp of trials on the Mock Mountain.
-  - Also under: `domains`
-- `testament` `t3`: Testor, *The Trials* 5, trans. Translator (`testament-1`, scan page 2)
-  - Says: Testus carries a checkered staff in his hand.
-  - Also under: `appearance`
+- `testament#t1` `trials 1–2`: Testus is the first of the sample gods and keeps the lamp of trials on the Mock Mountain.
+- `testament#t3` `trials 5`: Testus carries a checkered staff in his hand.
 
 ### `parents`
 
-- `testament` `t2`: Testor, *The Trials* 3–4, trans. Translator (`testament-1`, scan page 1)
-  - Says: Testia is his sister, and Protos begat them both.
-  - Also under: `siblings`
-- `handbook` `k3`: Mock, *Handbook of Invented Gods*, Testus (`handbook-1`, scan page 0)
-  - Says: Others make Nulla the mother of Testus.
-  - Note: Testament t2 names Protos alone, as the one who begat him.
-  - Also under: `variant`
+- `testament#t2` `trials 3–4`: Testia is his sister, and Protos begat them both.
+- `handbook#k3` `Testus`: Others make Nulla the mother of Testus.
 
 ### `siblings`
 
-- `testament` `t2`: Testor, *The Trials* 3–4, trans. Translator (`testament-1`, scan page 1)
-  - Says: Testia is his sister, and Protos begat them both.
-  - Also under: `parents`
+- `testament#t2` `trials 3–4`: Testia is his sister, and Protos begat them both.
 
 ### `consorts`
 
@@ -91,25 +72,15 @@ Silent:
 
 ### `myth`
 
-#### `relighting-of-the-lamp`
-
-- `testament` `t4`: Testor, *The Lamps* 1–2, trans. Translator (`testament-1`, scan page 3)
-  - Says: When the lamp goes out, Testus lights it again from a green spark, and the trials begin anew.
-- `ballad` `b1`: *Ballada o próbach* 1–2, trans. Tłumacz (`ballad-1`, scan page 0)
-  - Says: The first of the gods of trials is called Probus here. He guards the lamps on the Mock Mountain, and his sister counts the trials.
-  - Also under: `names`
+2 passages in 1 story: under "By story" below.
 
 ### `worship`
 
-- `testament` `t5`: Testor, *The Lamps* 3, trans. Translator (`testament-1`, scan page 3)
-  - Says: The Testians clean the lamp on the first day of every week.
-  - Also under: `festivals`
+- `testament#t5` `lamps 3`: The Testians clean the lamp on the first day of every week.
 
 ### `festivals`
 
-- `testament` `t5`: Testor, *The Lamps* 3, trans. Translator (`testament-1`, scan page 3)
-  - Says: The Testians clean the lamp on the first day of every week.
-  - Also under: `worship`
+- `testament#t5` `lamps 3`: The Testians clean the lamp on the first day of every week.
 
 Silent:
 
@@ -117,21 +88,20 @@ Silent:
 
 ### `appearance`
 
-- `testament` `t3`: Testor, *The Trials* 5, trans. Translator (`testament-1`, scan page 2)
-  - Says: Testus carries a checkered staff in his hand.
-  - Also under: `symbols`
+- `testament#t3` `trials 5`: Testus carries a checkered staff in his hand.
 
 ### `variant`
 
-- `handbook` `k2`: Mock, *Handbook of Invented Gods*, Testus (`handbook-1`, scan page 0)
-  - Says: Some say that Testia, not Testus, kept the lamp.
-  - Note: Disagrees with testament t1, where Testus keeps the lamp.
-  - Also under: `domains`
-- `handbook` `k3`: Mock, *Handbook of Invented Gods*, Testus (`handbook-1`, scan page 0)
-  - Says: Others make Nulla the mother of Testus.
-  - Note: Testament t2 names Protos alone, as the one who begat him.
-  - Also under: `parents`
+- `handbook#k2` `Testus`: Some say that Testia, not Testus, kept the lamp. Note: Disagrees with testament t1, where Testus keeps the lamp.
+- `handbook#k3` `Testus`: Others make Nulla the mother of Testus. Note: Testament t2 names Protos alone, as the one who begat him.
 
 ### `other`
 
 No passage.
+
+## By story
+
+### `relighting-of-the-lamp`
+
+- `testament#t4` `lamps 1–2`: When the lamp goes out, Testus lights it again from a green spark, and the trials begin anew.
+- `ballad#b1` `1–2`: The first of the gods of trials is called Probus here. He guards the lamps on the Mock Mountain, and his sister counts the trials.

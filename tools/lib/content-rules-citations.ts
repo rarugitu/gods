@@ -104,8 +104,13 @@ function wordStarts(text: string): number[] {
   return starts;
 }
 
+/**
+ * A text as a pattern that matches it letter for letter. The pattern is
+ * read with the `u` flag, which takes a backslash only before the marks of
+ * a pattern: a hyphen is none of them, and is left as it is.
+ */
 function escapeForRegExp(text: string): string {
-  return text.replace(/[\\^$.*+?()[\]{}|/-]/g, "\\$&");
+  return text.replace(/[\\^$.*+?()[\]{}|/]/g, "\\$&");
 }
 
 function readable(normalised: string): string {

@@ -4,11 +4,17 @@ An evidence file holds the passages that one source has about one god. The Harve
 
 `node tools/evidence/check.ts` checks every file: the format, that each passage address resolves to the scan pages given, and that each quote stands word for word in the stored text of its page. It is a step of `npm run check`. `node tools/evidence/check.ts greek/zeus` checks the files of one god, and the path of a file checks that file alone. `node tools/evidence/check.ts --index greek/zeus` writes the god's `index.md` when its files pass; with `--check` it writes nothing and says whether the stored `index.md` is up to date.
 
+Only errors fail the check, and "passed" means that every quote and every address was found. So an address that the passage index cannot read (`passage-form`) or cannot check, because the volume has no page index (`passage-unchecked`), is an error here, though a content file gets a warning or a note for it. What a script cannot settle is printed and does not fail the check: a quote read from a page image, an address the index can place on the page only, a dictionary headword that neither the index nor the stored text of the page shows. A stored `index.md` that is not what the files give now is an error too: after a change to an evidence file, write it again.
+
+## The overview
+
+`index.md` is an index to the evidence files of a god, not a copy of them. It has three parts: the sources that were harvested, with their coverage and the topics each is silent on; the passages by topic; and the passages by story. Under a topic and under a story a passage has one line, in the order of the sources' rank: its name, its address and the opening of what it says (up to 150 characters); under `variant` the line ends with the opening of the note. The name is `source#id` (`hesiod#th1`): the passage with that id in the file of that source, where the whole of what it says, its scan pages, its quotes and its note are.
+
 ## Where the files are
 
 ```
 evidence/<pantheon>/<god>/<source>.yaml     one file per god and source
-evidence/<pantheon>/<god>/index.md          written by the tool: what was harvested, by topic
+evidence/<pantheon>/<god>/index.md          written by the tool: the overview of what was harvested
 ```
 
 `<pantheon>/<god>` is the page key (`greek/zeus`), `<source>` a source ID (`node tools/sources/list.ts`).

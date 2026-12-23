@@ -12,6 +12,7 @@ import {
   readFileSync,
   renameSync,
   rmSync,
+  symlinkSync,
   writeFileSync,
 } from "node:fs";
 import { tmpdir } from "node:os";
@@ -24,8 +25,11 @@ import type {
   PassageAnswer,
   PassageQuery,
 } from "../../tools/lib/content-rules.ts";
+import { locateQuote } from "../../tools/lib/content-rules-citations.ts";
+import { memoryLibrary } from "../../tools/lib/content-rules-library.ts";
 import {
   EVIDENCE_RULES,
+  STRICTER_THAN_CONTENT,
   TOPICS,
   formatEvidenceFinding,
   listEvidence,
@@ -174,7 +178,7 @@ test("the topics are those of the table of evidence/README.md, in its order", ()
   assert.deepEqual(listed, [...TOPICS]);
 });
 
-test("the findings shared with the content rules have their severities", () => {
+test("the findings shared with the content rules have their severities, but for two that are errors here", () => {
   const shared = (Object.keys(EVIDENCE_RULES) as EvidenceCode[]).filter(
     (code) => Object.hasOwn(RULES, code),
   );
@@ -191,11 +195,33 @@ test("the findings shared with the content rules have their severities", () => {
     "passage-approximate",
     "passage-not-indexed",
   ]);
+  // An address that the passage index cannot read, or cannot check, is an
+  // error of the evidence and less in a content file: a file that passes is
+  // one whose every address was found on its pages.
+  const stricter: readonly string[] = STRICTER_THAN_CONTENT;
+  assert.deepEqual(stricter, ["passage-form", "passage-unchecked"]);
   for (const code of shared) {
     const rule = RULES[code as keyof typeof RULES];
+    if (stricter.includes(code)) {
+      assert.equal(EVIDENCE_RULES[code].severity, "error", code);
+      assert.notEqual(rule.draft, "error", code);
+      assert.notEqual(rule.release, "error", code);
+      continue;
+    }
     assert.equal(EVIDENCE_RULES[code].severity, rule.draft, code);
     assert.equal(EVIDENCE_RULES[code].severity, rule.release, code);
   }
+  // Nothing that leaves an address or a quote unproved is less than an
+  // error, but the two that a person settles on the page image.
+  const lenient = (Object.keys(EVIDENCE_RULES) as EvidenceCode[]).filter(
+    (code) => EVIDENCE_RULES[code].severity !== "error",
+  );
+  assert.deepEqual(lenient, [
+    "story-unused",
+    "quote-from-image",
+    "passage-approximate",
+    "passage-not-indexed",
+  ]);
 });
 
 test("an unknown key is an error with the file and the line", () => {
@@ -322,7 +348,7 @@ test("the date, the search and the coverage", () => {
     `${BALLAD}:7 error coverage: coverage: the coverage is "partial": "unread" says which hits were not read, and why`,
   ]);
   assert.deepEqual(changed(HANDBOOK, "coverage: partial", "coverage: full"), [
-    `${HANDBOOK}:8 warning coverage-unread: unread: the coverage is "full", but "unread" names something that was not read: one of the two is wrong`,
+    `${HANDBOOK}:8 error coverage-unread: unread: the coverage is "full", but "unread" names something that was not read: one of the two is wrong`,
   ]);
 });
 
@@ -561,6 +587,28 @@ test("what a passage says, and its quotes", () => {
   ]);
 });
 
+test("a quote holds at least one word", () => {
+  // Marks alone are on every page: they would pass as "found".
+  for (const marks of ['"—"', '", . ;"', "'\"…\"'"]) {
+    const lines = changed(
+      TESTAMENT,
+      '"Testus lit it again from a green spark"',
+      marks,
+    );
+    assert.ok(
+      lines.includes(
+        `${TESTAMENT}:62 error shape: passage "t4" quotes[0].text: the quote holds no letter and no digit: a quote is words of the page, those that carry what "says" states`,
+      ),
+      `${marks}: ${lines.join("\n")}`,
+    );
+  }
+  // One word is a quote, as far as a script can tell.
+  assert.deepEqual(
+    changed(TESTAMENT, '"Testus lit it again from a green spark"', '"Testus"'),
+    [],
+  );
+});
+
 test("the topics a source is silent on", () => {
   assert.deepEqual(
     changed(TESTAMENT, "  - topic: birth", "  - topic: weather"),
@@ -618,6 +666,41 @@ test("what else lies under evidence/ is reported; the README and the overview ar
   assert.deepEqual(linesOf(root, undefined, [TESTAMENT]), []);
   assert.equal(linesOf(root, undefined, [FOLDER]).length, 3);
   assert.equal(linesOf(root).length, 7);
+});
+
+test("a link that leads nowhere is a finding, not a crash", () => {
+  const root = sampleRoot();
+  symlinkSync(join(root, "nowhere.yaml"), join(root, FOLDER, "saga.yaml"));
+  symlinkSync(join(root, "nowhere"), join(root, "evidence", "lost"));
+  const listed = listEvidence(root);
+  assert.deepEqual(
+    listed.entries.map((entry) => entry.file),
+    [BALLAD, HANDBOOK, TESTAMENT],
+  );
+  assert.deepEqual(
+    listed.findings.map((item) =>
+      formatEvidenceFinding(item).replace(/: ENOENT.*$/, ""),
+    ),
+    [
+      "evidence/lost error file: cannot be read (a link that leads nowhere?)",
+      `${FOLDER}/saga.yaml error file: cannot be read (a link that leads nowhere?)`,
+    ],
+  );
+  // The files that can be read are checked all the same.
+  const check = checkEvidence(root, () => evidenceContextFromRoot(root));
+  assert.equal(check.files, 3);
+  assert.equal(check.findings.length, 2);
+});
+
+test("an overview in a folder without evidence files is a finding", () => {
+  const root = sampleRoot();
+  mkdirSync(join(root, "evidence/testian/testia"));
+  writeFileSync(join(root, "evidence/testian/testia/index.md"), "# Old\n");
+  assert.deepEqual(linesOf(root), [
+    "evidence/testian/testia/index.md error index-stale: an overview without evidence: evidence/testian/testia/ holds no <source>.yaml file, so the overview says what no file says; remove it",
+  ]);
+  // A limit to another god leaves it out.
+  assert.deepEqual(linesOf(root, undefined, [FOLDER]), []);
 });
 
 test("without an evidence file nothing is read of the project", () => {
@@ -726,6 +809,68 @@ test("a quote stands word for word on its page, by the rule of the content check
       `${TESTAMENT}:62 error quote-not-found: passage "t4" quotes[0]: the quote "estus lit it again from a green spark" is not in the stored text of "testament-1" (cited: scan page 3); scan page 3 (printed 3) has these letters only as part of longer words: "Testus lit it again from a green spark"; a quote starts and ends with a whole word`,
     ],
   );
+});
+
+test("a changed quote with a hyphen in its last words that match is a finding, not a crash", () => {
+  // The hint of "not found" searches the page for the last words that
+  // match; a hyphen in them once made a pattern that could not be read.
+  const library = memoryLibrary([
+    {
+      id: "hymns",
+      sources: ["hymns"],
+      languages: ["en"],
+      pages: [
+        {
+          index: 4,
+          lang: "en",
+          printed: "2",
+          text: "They praised Zeus the aegis-holder and\nqueenly Hera of Argos.",
+        },
+      ],
+    },
+  ]);
+  const verdict = locateQuote(
+    library.load("hymns"),
+    { volume: "hymns", pages: [4] },
+    { text: "praised Zeus the aegis-holder or queenly Hera", page: 4 },
+  );
+  assert.equal(verdict.page, null);
+  assert.deepEqual(verdict.finding, {
+    code: "quote-not-found",
+    message:
+      'the quote "praised Zeus the aegis-holder or queenly Hera" is not in the stored text of "hymns" (cited: scan page 4); its first 5 of 8 words are on scan page 4 (printed 2); after "Zeus the aegis-holder" the page reads "and queenly Hera of Argos." where the quote has "or queenly Hera"',
+  });
+  // Every other mark a pattern reads as its own is taken as a letter too.
+  for (const marks of [
+    "a.b",
+    "a*b",
+    "a+b",
+    "a?b",
+    "(a)",
+    "[a]",
+    "{a}",
+    "a|b",
+    "a^b",
+    "a$b",
+    "a\\b",
+    "a/b",
+  ]) {
+    const page = `The first ${marks} word and the rest of the line.`;
+    const other = memoryLibrary([
+      {
+        id: "marks",
+        sources: ["hymns"],
+        languages: ["en"],
+        pages: [{ index: 0, lang: "en", text: page }],
+      },
+    ]);
+    const found = locateQuote(
+      other.load("marks"),
+      { volume: "marks", pages: [0] },
+      { text: `The first ${marks} word and another rest`, page: 0 },
+    );
+    assert.equal(found.finding?.code, "quote-not-found", marks);
+  }
 });
 
 test("a quote on another page of the volume, and one that runs over a page break", () => {
@@ -889,14 +1034,14 @@ test("the passage index is asked about every page of every passage", () => {
   assert.equal(index.asked.length, 4 + 5);
 });
 
-test("the answers of the passage index become the findings of the content check", () => {
+test("the answers of the passage index become the findings of the content check, two of them as errors", () => {
   const cases: [PassageAnswer, string][] = [
     [
       { status: "mismatch", message: "it sits elsewhere" },
       "error passage-address",
     ],
-    [{ status: "invalid", message: "not an address" }, "warning passage-form"],
-    [{ status: "unchecked", message: "no index" }, "note passage-unchecked"],
+    [{ status: "invalid", message: "not an address" }, "error passage-form"],
+    [{ status: "unchecked", message: "no index" }, "error passage-unchecked"],
     [
       { status: "unlisted", message: "not listed" },
       "warning passage-not-indexed",
@@ -935,7 +1080,7 @@ test("one answer for several pages is said once, another for each page", () => {
     query.passage === "3–4" ? { status: "unchecked", message: "no index" } : OK,
   );
   assert.deepEqual(linesOf(root, same.override), [
-    `${TESTAMENT}:28 note passage-unchecked: passage "t2" passage: no index`,
+    `${TESTAMENT}:28 error passage-unchecked: passage "t2" passage: no index`,
   ]);
   assert.deepEqual(
     same.asked
@@ -962,7 +1107,7 @@ test("the real passage index: an address on another page is an error", () => {
   edit(root, PRZEMIANY, swap('passage: "1.8–12"', 'passage: "1.21–30"'));
   edit(root, ILIADA, swap('passage: "1.20"', 'passage: "1.20-22"'));
   assert.deepEqual(linesOf(root), [
-    `${ILIADA}:11 warning passage-form: passage "i1" passage: the address cannot be checked against the passage index: iliada: "1.20-22" is not a valid address: a range is written with an en dash (–), not a hyphen`,
+    `${ILIADA}:11 error passage-form: passage "i1" passage: the address cannot be checked against the passage index: iliada: "1.20-22" is not a valid address: a range is written with an en dash (–), not a hyphen`,
     `${PRZEMIANY}:22 error passage-address: passage "p2" passage: the passage index disagrees with the citation: przemiany 1.21–30 sits on scan page 6 of dwujezyczne, not on scan page 2, which holds przemiany 1.1–10`,
     `${PRZEMIANY}:22 error passage-address: passage "p2" passage: the passage index disagrees with the citation: przemiany 1.21–30 sits on scan page 6 of dwujezyczne, not on scan page 4, which holds przemiany 1.11–20`,
   ]);
@@ -1002,7 +1147,7 @@ test("the real passage index: the original text beside a translation", () => {
   );
   assert.deepEqual(linesOf(none), [
     `${ILIADA}:14 error volume-source: passage "i1" original: the source "originals" is a text in its original language, but volume "wiersze" holds only pl: cite a volume that prints the original`,
-    `${ILIADA}:14 warning passage-form: passage "i1" original.passage: the address cannot be checked against the passage index: the citation names the work "iliada", which is no work of a source that is indexed with its original text (their works: theogony, works-and-days, library, epitome, metamorphoses, przemiany)`,
+    `${ILIADA}:14 error passage-form: passage "i1" original.passage: the address cannot be checked against the passage index: the citation names the work "iliada", which is no work of a source that is indexed with its original text (their works: theogony, works-and-days, library, epitome, metamorphoses, przemiany)`,
   ]);
   const range = bridgeRoot();
   edit(range, PRZEMIANY, swap("pages: [1] }", "pages: [1, 40] }"));
@@ -1015,6 +1160,35 @@ test("the real passage index: the original text beside a translation", () => {
       `${PRZEMIANY}:14 error passage-address: passage "p1" original.passage`,
     ],
   );
+});
+
+test("the real passage index: an address that is no address of the scheme is an error", () => {
+  // Each of these read as a warning once, and the file passed.
+  const cases: [string, RegExp][] = [
+    ["99.20", /is not a valid address/],
+    ["twenty", /is not a valid address/],
+    ["1.20 or so", /is not a valid address/],
+    ["1.30–20", /is not a valid address/],
+  ];
+  for (const [passage, message] of cases) {
+    const root = bridgeRoot();
+    edit(root, ILIADA, swap('passage: "1.20"', `passage: "${passage}"`));
+    const check = checkEvidence(root, () => evidenceContextFromRoot(root));
+    assert.equal(check.findings.length, 1, passage);
+    const [found] = check.findings;
+    assert.equal(found?.code, "passage-form", passage);
+    assert.equal(found?.severity, "error", passage);
+    assert.match(found?.message ?? "", message, passage);
+  }
+});
+
+test("the real passage index: a volume without a page index fails the check", () => {
+  const root = bridgeRoot();
+  rmSync(join(root, "sources", "passages", "index", "wiersze.json"));
+  clearPassagesCache();
+  assert.deepEqual(linesOf(root), [
+    `${ILIADA}:11 error passage-unchecked: passage "i1" passage: cannot be checked: volume wiersze is not indexed`,
+  ]);
 });
 
 test("the real passage index: a check that itself failed is an error", () => {

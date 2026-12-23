@@ -13,6 +13,7 @@
 //
 // No pantheon, language or source is named in this file: they are data.
 
+import { existsSync, readdirSync, statSync } from "node:fs";
 import { join } from "node:path";
 
 import { z } from "zod";
@@ -28,7 +29,6 @@ import { pathText } from "./content-walk.ts";
 import {
   adder,
   checkShape,
-  entriesOf,
   isRealDate,
   listOf,
   readYaml,
@@ -94,7 +94,8 @@ interface RuleDef {
 /**
  * Every finding the evidence check can make: its stable code, how severe it
  * is, and what it means. The codes of the quote and address checks are those
- * of the content rules (content-rules-core.ts), with the same severities.
+ * of the content rules (content-rules-core.ts), with the same severities but
+ * for the two of `STRICTER_THAN_CONTENT`.
  */
 export const EVIDENCE_RULES = {
   yaml: { severity: "error", about: "the file is not valid YAML" },
@@ -128,8 +129,9 @@ export const EVIDENCE_RULES = {
     about: 'the coverage is "partial" and "unread" does not say what was left',
   },
   "coverage-unread": {
-    severity: "warning",
-    about: 'the coverage is "full", but "unread" names something not read',
+    severity: "error",
+    about:
+      'the coverage is "full", but "unread" names something not read: the file contradicts itself on what "nothing found" is worth',
   },
   "passage-id": {
     severity: "error",
@@ -221,13 +223,14 @@ export const EVIDENCE_RULES = {
       "the passage index puts the passage on another scan page or in another volume",
   },
   "passage-form": {
-    severity: "warning",
-    about: "the passage is not an address the passage index can read",
+    severity: "error",
+    about:
+      "the passage is not an address the passage index can read: the passage of an evidence file is the address of the scheme",
   },
   "passage-unchecked": {
-    severity: "note",
+    severity: "error",
     about:
-      "the address cannot be checked, by the state of the index and not by a fault: the volume has no page index, or the source no address scheme",
+      "the address cannot be checked: the volume has no page index, or the source no address scheme. Nothing is known about the address until the index has it",
   },
   "passage-check-failed": {
     severity: "error",
@@ -244,9 +247,32 @@ export const EVIDENCE_RULES = {
     about:
       "a dictionary headword that the index does not hold and the stored text of the page does not show: to be confirmed on the page image",
   },
+  "index-stale": {
+    severity: "error",
+    about:
+      "the overview of a god (index.md) is not what its evidence files give now, or stands in a folder without evidence files",
+  },
 } as const satisfies Record<string, RuleDef>;
 
 export type EvidenceCode = keyof typeof EVIDENCE_RULES;
+
+/**
+ * The findings that are errors here and less in the content rules, and why.
+ * A test holds every other shared code to the severity of the content rules.
+ *
+ * The evidence check is a gate: the Drafter writes from a file that passed
+ * and from nothing else, so a "passed" must mean that every address was
+ * found on its pages. A content file may write a passage in a form the
+ * index cannot read, and its format does not forbid that; the passage of an
+ * evidence file is the address of the scheme (evidence/README.md, rule 3),
+ * so one the index cannot read breaks the rule. And an address that cannot
+ * be checked at all, because the volume has no page index, is one of which
+ * nothing is known: the file waits for the index.
+ */
+export const STRICTER_THAN_CONTENT = [
+  "passage-form",
+  "passage-unchecked",
+] as const satisfies readonly EvidenceCode[];
 
 export interface EvidenceFinding {
   code: EvidenceCode;
@@ -314,7 +340,8 @@ export function countEvidenceFindings(
   return count;
 }
 
-function finding(
+/** A finding about a file, with the severity of its code. */
+export function evidenceFinding(
   code: EvidenceCode,
   file: string,
   message: string,
@@ -436,11 +463,16 @@ export function evidenceFolder(god: string): string {
   return `${EVIDENCE_DIR}/${god}`;
 }
 
+function words(error: unknown): string {
+  return error instanceof Error ? error.message : String(error);
+}
+
 /**
  * Every evidence file under a project root, by path. What else lies under
  * `evidence/` is a finding: the folder holds the README, one folder per
  * pantheon, in it one folder per god, and in that the evidence files and
- * the overview the tool writes.
+ * the overview the tool writes. So is an overview without evidence files,
+ * and a name that cannot be read (a link that leads nowhere).
  */
 export function listEvidence(root: string): {
   entries: EvidenceEntry[];
@@ -449,9 +481,39 @@ export function listEvidence(root: string): {
   const entries: EvidenceEntry[] = [];
   const findings: EvidenceFinding[] = [];
   const unexpected = (file: string, message: string): void => {
-    findings.push(finding("file", file, message));
+    findings.push(evidenceFinding("file", file, message));
   };
-  for (const pantheon of entriesOf(join(root, EVIDENCE_DIR))) {
+  /**
+   * The names in a folder, sorted, without those that start with a full
+   * stop. A name that cannot be read is a finding, and is left out.
+   */
+  const entriesOf = (dir: string): { name: string; directory: boolean }[] => {
+    const path = join(root, dir);
+    if (!existsSync(path)) return [];
+    const out: { name: string; directory: boolean }[] = [];
+    let names: string[];
+    try {
+      names = readdirSync(path);
+    } catch (error) {
+      unexpected(dir, `the folder cannot be read: ${words(error)}`);
+      return [];
+    }
+    for (const name of names.filter((item) => !item.startsWith(".")).sort()) {
+      try {
+        out.push({
+          name,
+          directory: statSync(join(path, name)).isDirectory(),
+        });
+      } catch (error) {
+        unexpected(
+          `${dir}/${name}`,
+          `cannot be read (a link that leads nowhere?): ${words(error)}`,
+        );
+      }
+    }
+    return out;
+  };
+  for (const pantheon of entriesOf(EVIDENCE_DIR)) {
     const pantheonDir = `${EVIDENCE_DIR}/${pantheon.name}`;
     if (!pantheon.directory) {
       if (pantheon.name !== README_NAME) {
@@ -469,7 +531,7 @@ export function listEvidence(root: string): {
       );
       continue;
     }
-    for (const god of entriesOf(join(root, pantheonDir))) {
+    for (const god of entriesOf(pantheonDir)) {
       const godDir = `${pantheonDir}/${god.name}`;
       if (!god.directory) {
         unexpected(
@@ -485,8 +547,11 @@ export function listEvidence(root: string): {
         );
         continue;
       }
-      for (const item of entriesOf(join(root, godDir))) {
+      const before = entries.length;
+      let overview = false;
+      for (const item of entriesOf(godDir)) {
         const file = `${godDir}/${item.name}`;
+        if (!item.directory && item.name === INDEX_NAME) overview = true;
         if (item.directory) {
           unexpected(file, "unexpected folder");
         } else if (item.name.endsWith(EVIDENCE_EXTENSION)) {
@@ -509,6 +574,15 @@ export function listEvidence(root: string): {
             `unexpected file: the folder of a god holds <source>${EVIDENCE_EXTENSION} files and ${INDEX_NAME}`,
           );
         }
+      }
+      if (overview && entries.length === before) {
+        findings.push(
+          evidenceFinding(
+            "index-stale",
+            `${godDir}/${INDEX_NAME}`,
+            `an overview without evidence: ${godDir}/ holds no <source>${EVIDENCE_EXTENSION} file, so the overview says what no file says; remove it`,
+          ),
+        );
       }
     }
   }
@@ -533,7 +607,7 @@ function fromProblem(problem: Problem): EvidenceFinding {
       : "shape";
   const more: { line?: number; path: string } = { path: problem.path };
   if (problem.line !== undefined) more.line = problem.line;
-  return finding(code, problem.file, problem.message, more);
+  return evidenceFinding(code, problem.file, problem.message, more);
 }
 
 /**
@@ -595,7 +669,7 @@ export function evidenceCollector(loaded: LoadedEvidence): {
       const id = loaded.doc.passages?.[path[1]]?.id;
       if (id !== undefined) more.passage = id;
     }
-    findings.push(finding(code, loaded.file, message, more));
+    findings.push(evidenceFinding(code, loaded.file, message, more));
   };
   return { findings, add };
 }
@@ -821,6 +895,13 @@ export function formatRules(
       );
     }
     passage.quotes.forEach((quote, q) => {
+      if (!/[\p{L}\p{N}]/u.test(quote.text)) {
+        add(
+          "shape",
+          [...path, "quotes", q, "text"],
+          'the quote holds no letter and no digit: a quote is words of the page, those that carry what "says" states',
+        );
+      }
       if (passage.pages.length > 0 && !passage.pages.includes(quote.page)) {
         add(
           "quote-page",
