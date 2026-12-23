@@ -1,9 +1,10 @@
-# Zeus. English approved by the owner on 2026-12-24 (gate G4); not translated yet.
+# Zeus. English approved by the owner on 2026-12-24 (gate G4); Polish written, not approved yet.
 id: zeus
 pantheon: greek
 type: god
 name:
   en: Zeus
+  pl: Zeus
 original:
   text: Ζεύς
   lang: grc
@@ -136,7 +137,7 @@ domains:
       fingerprint: sha256:741b3984b109740a
 symbols:
   - id: thunderbolt
-    name: { en: thunderbolt }
+    name: { en: thunderbolt, pl: piorun }
     cites:
       - source: hesiod
         work: theogony
@@ -153,7 +154,7 @@ symbols:
       date: 2026-12-23
       fingerprint: sha256:969a2028b269cbf3
   - id: aegis
-    name: { en: aegis }
+    name: { en: aegis, pl: egida }
     cites:
       - source: hesiod
         work: theogony
@@ -176,7 +177,7 @@ symbols:
       date: 2026-12-23
       fingerprint: sha256:63cf0ab84b8d2211
   - id: eagle
-    name: { en: eagle }
+    name: { en: eagle, pl: orzeł }
     cites:
       - source: iliad
         passage: "24.290–298"
@@ -205,7 +206,7 @@ symbols:
       date: 2026-12-23
       fingerprint: sha256:675fe73ea2c64be3
   - id: oak
-    name: { en: oak }
+    name: { en: oak, pl: dąb }
     cites:
       - source: iliad
         passage: "5.692–693"
@@ -228,7 +229,7 @@ symbols:
 relatives:
   - id: parent-cronos
     kind: parent
-    name: { en: Cronos }
+    name: { en: Cronos, pl: Kronos }
     cites:
       - source: hesiod
         work: theogony
@@ -246,7 +247,7 @@ relatives:
       fingerprint: sha256:d8b12be02bdd2a9d
   - id: parent-rhea
     kind: parent
-    name: { en: Rhea }
+    name: { en: Rhea, pl: Rea }
     cites:
       - source: hesiod
         work: theogony
@@ -264,7 +265,7 @@ relatives:
       fingerprint: sha256:106a9e279622101a
   - id: sibling-hestia
     kind: sibling
-    name: { en: Hestia }
+    name: { en: Hestia, pl: Hestia }
     ref: hestia
     cites:
       - source: hesiod
@@ -284,7 +285,7 @@ relatives:
       fingerprint: sha256:61568a4ecc811238
   - id: sibling-demeter
     kind: sibling
-    name: { en: Demeter }
+    name: { en: Demeter, pl: Demeter }
     ref: demeter
     cites:
       - source: hesiod
@@ -304,7 +305,7 @@ relatives:
       fingerprint: sha256:c1dcba0e85ce4ee5
   - id: sibling-hera
     kind: sibling
-    name: { en: Hera }
+    name: { en: Hera, pl: Hera }
     ref: hera
     cites:
       - source: hesiod
@@ -326,7 +327,7 @@ relatives:
       fingerprint: sha256:5c44ef6c857d2463
   - id: sibling-hades
     kind: sibling
-    name: { en: Hades }
+    name: { en: Hades, pl: Hades }
     ref: hades
     cites:
       - source: hesiod
@@ -348,7 +349,7 @@ relatives:
       fingerprint: sha256:d953df5dbba4d48f
   - id: sibling-poseidon
     kind: sibling
-    name: { en: Poseidon }
+    name: { en: Poseidon, pl: Posejdon }
     ref: poseidon
     cites:
       - source: hesiod
@@ -377,7 +378,7 @@ relatives:
       fingerprint: sha256:912c7fb4a3e93510
   - id: consort-hera
     kind: consort
-    name: { en: Hera }
+    name: { en: Hera, pl: Hera }
     ref: hera
     cites:
       - source: hesiod
@@ -402,7 +403,7 @@ relatives:
       fingerprint: sha256:11de610b929315f4
   - id: consort-metis
     kind: consort
-    name: { en: Metis }
+    name: { en: Metis, pl: Metyda }
     cites:
       - source: hesiod
         work: theogony
@@ -420,7 +421,7 @@ relatives:
       fingerprint: sha256:243918efe2bc97a8
   - id: consort-themis
     kind: consort
-    name: { en: Themis }
+    name: { en: Themis, pl: Temida }
     cites:
       - source: hesiod
         work: theogony
@@ -448,7 +449,7 @@ relatives:
       fingerprint: sha256:91f253902f5d715f
   - id: consort-eurynome
     kind: consort
-    name: { en: Eurynome }
+    name: { en: Eurynome, pl: Eurynome }
     cites:
       - source: hesiod
         work: theogony
@@ -475,7 +476,7 @@ relatives:
       fingerprint: sha256:12f1b4394d9c2b94
   - id: consort-demeter
     kind: consort
-    name: { en: Demeter }
+    name: { en: Demeter, pl: Demeter }
     ref: demeter
     cites:
       - source: hesiod
@@ -500,7 +501,7 @@ relatives:
       fingerprint: sha256:622e798046738c36
   - id: consort-mnemosyne
     kind: consort
-    name: { en: Mnemosyne }
+    name: { en: Mnemosyne, pl: Mnemosyne }
     cites:
       - source: hesiod
         work: theogony
@@ -520,7 +521,7 @@ relatives:
       fingerprint: sha256:786ff54b4c3ae2ea
   - id: consort-leto
     kind: consort
-    name: { en: Leto }
+    name: { en: Leto, pl: Leto }
     cites:
       - source: hesiod
         work: theogony
@@ -538,7 +539,7 @@ relatives:
       fingerprint: sha256:f4dc0648bbbe629f
   - id: consort-maia
     kind: consort
-    name: { en: Maia }
+    name: { en: Maia, pl: Maja }
     cites:
       - source: hesiod
         work: theogony
@@ -555,7 +556,7 @@ relatives:
       fingerprint: sha256:1a4cd6a55c65b6f4
   - id: consort-semele
     kind: consort
-    name: { en: Semele }
+    name: { en: Semele, pl: Semele }
     cites:
       - source: hesiod
         work: theogony
@@ -581,7 +582,7 @@ relatives:
       fingerprint: sha256:3757f1cfcaf357e5
   - id: consort-alcmene
     kind: consort
-    name: { en: Alcmene }
+    name: { en: Alcmene, pl: Alkmena }
     cites:
       - source: hesiod
         work: theogony
@@ -598,7 +599,7 @@ relatives:
       fingerprint: sha256:ec3a2b6740532f1d
   - id: child-athena
     kind: child
-    name: { en: Athena }
+    name: { en: Athena, pl: Atena }
     ref: athena
     cites:
       - source: hesiod
@@ -616,7 +617,7 @@ relatives:
       fingerprint: sha256:40fcc155fb739f8a
   - id: child-apollo
     kind: child
-    name: { en: Apollo }
+    name: { en: Apollo, pl: Apollo }
     ref: apollo
     cites:
       - source: hesiod
@@ -635,7 +636,7 @@ relatives:
       fingerprint: sha256:c1154852faf44593
   - id: child-artemis
     kind: child
-    name: { en: Artemis }
+    name: { en: Artemis, pl: Artemida }
     ref: artemis
     cites:
       - source: hesiod
@@ -654,7 +655,7 @@ relatives:
       fingerprint: sha256:7371c86172d76bf7
   - id: child-ares
     kind: child
-    name: { en: Ares }
+    name: { en: Ares, pl: Ares }
     ref: ares
     cites:
       - source: hesiod
@@ -680,7 +681,7 @@ relatives:
       fingerprint: sha256:68069ad917510ddb
   - id: child-hermes
     kind: child
-    name: { en: Hermes }
+    name: { en: Hermes, pl: Hermes }
     ref: hermes
     cites:
       - source: hesiod
@@ -698,7 +699,7 @@ relatives:
       fingerprint: sha256:54307f63f88127f7
   - id: child-dionysus
     kind: child
-    name: { en: Dionysus }
+    name: { en: Dionysus, pl: Dionizos }
     ref: dionysus
     cites:
       - source: hesiod
@@ -725,7 +726,7 @@ relatives:
       fingerprint: sha256:ccc766f9004d8d03
   - id: child-hephaestus
     kind: child
-    name: { en: Hephaestus }
+    name: { en: Hephaestus, pl: Hefajstos }
     ref: hephaestus
     variant: v-hephaestus
     cites:
@@ -758,7 +759,7 @@ relatives:
       fingerprint: sha256:e1fb2e60736690fe
   - id: child-persephone
     kind: child
-    name: { en: Persephone }
+    name: { en: Persephone, pl: Persefona }
     cites:
       - source: hesiod
         work: theogony
@@ -782,7 +783,7 @@ relatives:
       fingerprint: sha256:e0616992fc983f75
   - id: child-heracles
     kind: child
-    name: { en: Heracles }
+    name: { en: Heracles, pl: Herakles }
     cites:
       - source: hesiod
         work: theogony
@@ -799,7 +800,7 @@ relatives:
       fingerprint: sha256:4404a09a7da4b869
   - id: child-hebe
     kind: child
-    name: { en: Hebe }
+    name: { en: Hebe, pl: Hebe }
     cites:
       - source: hesiod
         work: theogony
@@ -826,7 +827,7 @@ relatives:
       fingerprint: sha256:1d9ac7d9c22bb948
   - id: child-eileithyia
     kind: child
-    name: { en: Eileithyia }
+    name: { en: Eileithyia, pl: Ejlejtyja }
     cites:
       - source: hesiod
         work: theogony
@@ -851,7 +852,7 @@ relatives:
       fingerprint: sha256:810ceca0e8b7a998
   - id: counterpart-jupiter
     kind: counterpart
-    name: { en: Jupiter }
+    name: { en: Jupiter, pl: Jowisz }
     ref: roman/jupiter
     cites:
       - source: smith
@@ -871,6 +872,7 @@ summary:
   - id: s1
     text:
       en: Zeus is the king of the gods and the greatest among them.
+      pl: Zeus jest królem bogów i największym spośród nich.
     cites:
       - source: hesiod
         work: theogony
@@ -893,6 +895,9 @@ summary:
               leaning towards him.
             shown:
               en: {}
+              pl:
+                text: Zeus, pierwszy wśród bogów i największy, wszystkowidzący, pan wszystkiego, spełniciel, który szepcze Temidzie słowa mądrości, gdy ona siedzi pochylona ku niemu.
+                ours: true
     check:
       verdict: supported
       date: 2026-12-23
@@ -900,6 +905,7 @@ summary:
   - id: s2
     text:
       en: "He is a son of Cronos and Rhea and the youngest of their children."
+      pl: Jest synem Kronosa i Rei, najmłodszym z ich dzieci.
     cites:
       - source: hesiod
         work: theogony
@@ -925,6 +931,7 @@ summary:
   - id: s3
     text:
       en: His sister [[hera|Hera]] is his wife.
+      pl: Za żonę ma swoją siostrę [[hera|Herę]].
     cites:
       - source: hesiod
         work: theogony
@@ -949,6 +956,7 @@ summary:
   - id: s4
     text:
       en: He reigns in the sky and holds the lightning and the thunderbolt.
+      pl: Króluje w niebie i dzierży błyskawicę oraz piorun.
     cites:
       - source: hesiod
         work: theogony
@@ -961,6 +969,9 @@ summary:
               thunderbolt, when he had overcome by might his father Cronos
             shown:
               en: {}
+              pl:
+                text: I królował w niebie, sam dzierżąc błyskawicę i rozżarzony piorun, gdy już siłą pokonał swego ojca Kronosa
+                ours: true
           - text: nine daughters begotten by great Zeus
       - source: iliad
         passage: "15.187–193"
@@ -978,6 +989,7 @@ summary:
   - id: s5
     text:
       en: "He overcomes his father Cronos by might, drives the Titans from heaven and shares out the honours of the gods."
+      pl: Siłą pokonuje swego ojca Kronosa, wypędza Tytanów z nieba i rozdziela zaszczyty między bogów.
     cites:
       - source: hesiod
         work: theogony
@@ -1014,10 +1026,12 @@ myths:
   - id: birth
     title:
       en: The birth of Zeus
+      pl: Narodziny Zeusa
     claims:
       - id: birth-1
         text:
           en: Cronos swallows each of his children as it is born.
+          pl: Kronos połyka każde ze swoich dzieci, gdy tylko przyjdzie na świat.
         cites:
           - source: hesiod
             work: theogony
@@ -1036,6 +1050,7 @@ myths:
           en:
             He has learned from Earth and Heaven, the parents of Rhea, that his own son
             is destined to overcome him.
+          pl: Od Ziemi i Nieba, rodziców Rei, dowiedział się, że jest mu przeznaczone ulec własnemu synowi.
         cites:
           - source: hesiod
             work: theogony
@@ -1068,6 +1083,7 @@ myths:
           en:
             When Rhea is about to bear Zeus, she asks her parents for a plan to hide the
             birth.
+          pl: Tuż przed urodzeniem Zeusa Rea prosi rodziców, by obmyślili plan ukrycia narodzin.
         cites:
           - source: hesiod
             work: theogony
@@ -1096,6 +1112,7 @@ myths:
           en:
             They send her to Lyctus in Crete when she is ready to bear Zeus, the
             youngest of her children.
+          pl: Wysyłają ją do Lyktos na Krecie, gdy ma już wydać na świat Zeusa, najmłodsze ze swoich dzieci.
         cites:
           - source: hesiod
             work: theogony
@@ -1114,6 +1131,7 @@ myths:
       - id: birth-5
         text:
           en: Earth receives the child from Rhea and hides him in a cave on Mount Aegeum.
+          pl: Ziemia przyjmuje od Rei dziecko i ukrywa je w jaskini na górze Ajgajon.
         cites:
           - source: hesiod
             work: theogony
@@ -1142,6 +1160,7 @@ myths:
           en:
             Earth gives Cronos a great stone wrapped in swaddling clothes, and he
             swallows it in place of the child.
+          pl: Kronosowi Ziemia daje wielki kamień owinięty w powijaki, a on połyka go zamiast dziecka.
         cites:
           - source: hesiod
             work: theogony
@@ -1180,6 +1199,7 @@ myths:
       - id: birth-7
         text:
           en: "Later Zeus vanquishes Cronos, who brings his children up again, the stone first."
+          pl: Później Zeus pokonuje Kronosa, a ten zwraca połknięte dzieci, przed nimi zaś kamień.
         cites:
           - source: hesiod
             work: theogony
@@ -1218,6 +1238,7 @@ myths:
       - id: birth-8
         text:
           en: Zeus sets the stone at Pytho, under Parnassus, as a sign for mortal men.
+          pl: Zeus osadza kamień w Pyto, pod Parnasem, jako znak dla śmiertelnych ludzi.
         cites:
           - source: hesiod
             work: theogony
@@ -1237,10 +1258,12 @@ myths:
   - id: titans
     title:
       en: The war with the Titans
+      pl: Wojna z Tytanami
     claims:
       - id: titans-1
         text:
           en: Zeus sets free from their bonds the brothers of his father, sons of Heaven.
+          pl: Zeus uwalnia z więzów braci swego ojca, synów Nieba.
         cites:
           - source: hesiod
             work: theogony
@@ -1261,6 +1284,7 @@ myths:
       - id: titans-8
         text:
           en: In gratitude they give him thunder, the thunderbolt and lightning.
+          pl: Z wdzięczności dają mu grom, piorun i błyskawicę.
         cites:
           - source: hesiod
             work: theogony
@@ -1287,6 +1311,7 @@ myths:
       - id: titans-2
         text:
           en: "For ten full years the [[glossary:titans|Titan]] gods fight the gods born of Rhea and Cronos."
+          pl: Przez dziesięć pełnych lat bogowie [[glossary:titans|Tytani]] walczą z bogami zrodzonymi z Rei i Kronosa.
         cites:
           - source: hesiod
             work: theogony
@@ -1308,6 +1333,7 @@ myths:
       - id: titans-9
         text:
           en: "Three sons of Earth and Heaven, Cottus, Briareos and Gyes, have a hundred arms each."
+          pl: Trzej synowie Ziemi i Nieba – Kottos, Briareos i Gyes – mają po sto rąk.
         cites:
           - source: hesiod
             work: theogony
@@ -1339,6 +1365,7 @@ myths:
           en:
             On Earth's advice, Zeus and the other gods born of Rhea bring the three up
             to the light from beneath the earth.
+          pl: Za radą Ziemi Zeus i inni bogowie zrodzeni z Rei wyprowadzają wszystkich trzech spod ziemi na światło.
         cites:
           - source: hesiod
             work: theogony
@@ -1363,6 +1390,7 @@ myths:
         text:
           en: Zeus then holds back his might no longer and comes from heaven and
             [[glossary:olympus|Olympus]] hurling his lightning.
+          pl: Wtedy Zeus nie powściąga już swojej mocy i nadchodzi z nieba i [[glossary:olympus|Olimpu]], miotając błyskawice.
         cites:
           - source: hesiod
             work: theogony
@@ -1383,6 +1411,7 @@ myths:
           en:
             Cottus, Briareos and Gyes fight among the foremost, hurl the Titans beneath
             the earth and bind them in chains.
+          pl: Kottos, Briareos i Gyes walczą w pierwszych szeregach, strącają Tytanów pod ziemię i zakuwają ich w łańcuchy.
         cites:
           - source: hesiod
             work: theogony
@@ -1410,6 +1439,7 @@ myths:
         text:
           en: By the counsel of Zeus the Titan gods are hidden in
             [[glossary:tartarus|Tartarus]].
+          pl: Zgodnie z zamysłem Zeusa bogowie Tytani są ukryci w [[glossary:tartarus|Tartarze]].
         cites:
           - source: hesiod
             work: theogony
@@ -1434,12 +1464,14 @@ myths:
   - id: typhoeus
     title:
       en: Typhoeus and the kingship of Zeus
+      pl: Tyfoeus i królewska władza Zeusa
     claims:
       - id: typhoeus-1
         text:
           en:
             After Zeus has driven the Titans from heaven, Earth bears her youngest
             child, Typhoeus.
+          pl: Gdy Zeus wypędził już Tytanów z nieba, Ziemia rodzi swoje najmłodsze dziecko, Tyfoeusa.
         cites:
           - source: hesiod
             work: theogony
@@ -1458,6 +1490,7 @@ myths:
       - id: typhoeus-2
         text:
           en: A hundred snake heads grow from his shoulders.
+          pl: Z jego barków wyrasta sto wężowych głów.
         cites:
           - source: hesiod
             work: theogony
@@ -1481,6 +1514,7 @@ myths:
           en:
             Typhoeus would have come to reign over mortals and immortals if Zeus had not
             been quick to perceive it.
+          pl: Tyfoeus zapanowałby nad śmiertelnymi i nieśmiertelnymi, gdyby Zeus szybko tego nie spostrzegł.
         cites:
           - source: hesiod
             work: theogony
@@ -1513,6 +1547,7 @@ myths:
           en:
             Zeus seizes his arms, thunder, lightning and the thunderbolt, leaps from
             Olympus and strikes him.
+          pl: Zeus chwyta swoją broń – grom, błyskawicę i piorun – zeskakuje z Olimpu i uderza Tyfoeusa.
         cites:
           - source: hesiod
             work: theogony
@@ -1532,6 +1567,7 @@ myths:
       - id: typhoeus-5
         text:
           en: When Zeus has conquered him, Typhoeus is hurled down.
+          pl: Pokonany przez Zeusa, Tyfoeus zostaje strącony w dół.
         cites:
           - source: hesiod
             work: theogony
@@ -1549,6 +1585,7 @@ myths:
       - id: typhoeus-6
         text:
           en: In his anger Zeus casts him into Tartarus.
+          pl: W gniewie Zeus wtrąca go do Tartaru.
         cites:
           - source: hesiod
             work: theogony
@@ -1573,6 +1610,7 @@ myths:
           en:
             When the gods have settled their struggle with the Titans, they urge Zeus to
             reign over them.
+          pl: Gdy bogowie rozstrzygnęli walkę z Tytanami, nakłaniają Zeusa, by nad nimi królował.
         cites:
           - source: hesiod
             work: theogony
@@ -1593,6 +1631,7 @@ myths:
       - id: typhoeus-7
         text:
           en: He then divides their honours among them.
+          pl: Zeus rozdziela potem między nich zaszczyty.
         cites:
           - source: hesiod
             work: theogony
@@ -1611,12 +1650,14 @@ myths:
   - id: prometheus
     title:
       en: Prometheus, fire and Pandora
+      pl: Prometeusz, ogień i Pandora
     claims:
       - id: prometheus-1
         text:
           en:
             Prometheus, the son of Iapetus, cuts up a great ox and sets out the portions
             to trick Zeus.
+          pl: Prometeusz, syn Japeta, dzieli na części wielkiego wołu i rozkłada porcje, chcąc oszukać Zeusa.
         cites:
           - source: hesiod
             work: theogony
@@ -1645,6 +1686,7 @@ myths:
       - id: prometheus-2
         text:
           en: For Zeus he sets out the white bones, covered with shining fat.
+          pl: Dla Zeusa kładzie białe kości przykryte lśniącym tłuszczem.
         cites:
           - source: hesiod
             work: theogony
@@ -1662,6 +1704,7 @@ myths:
       - id: prometheus-3
         text:
           en: Zeus sees the trick and from that time keeps fire from mortal men.
+          pl: Zeus dostrzega podstęp i odtąd odmawia śmiertelnym ludziom ognia.
         cites:
           - source: hesiod
             work: theogony
@@ -1692,6 +1735,7 @@ myths:
       - id: prometheus-4
         text:
           en: Prometheus steals fire for men in a hollow fennel stalk.
+          pl: Prometeusz wykrada ogień dla ludzi w pustej łodydze kopru włoskiego.
         cites:
           - source: hesiod
             work: theogony
@@ -1719,6 +1763,7 @@ myths:
       - id: prometheus-5
         text:
           en: 'As the price of fire, Zeus has [[hephaestus|Hephaestus]] shape a maiden out of earth, in Hesiod''s words "an evil thing for men".'
+          pl: Jako zapłatę za ogień Zeus każe [[hephaestus|Hefajstosowi]] ulepić z ziemi dziewczynę, według słów Hezjoda „zło dla ludzi”.
         cites:
           - source: hesiod
             work: theogony
@@ -1752,6 +1797,7 @@ myths:
       - id: prometheus-6
         text:
           en: "In *Works and Days*, she is called Pandora because all who dwell on Olympus each give a gift."
+          pl: W *Pracach i dniach* nosi ona imię Pandora, ponieważ każdy z mieszkańców Olimpu ofiarowuje dar.
         cites:
           - source: hesiod
             work: works-and-days
@@ -1774,6 +1820,7 @@ myths:
       - id: prometheus-7
         text:
           en: "The woman takes the lid off a great jar and scatters ills, hard toil and sicknesses, and only Hope remains inside."
+          pl: Kobieta zdejmuje pokrywę z wielkiego dzbana i rozsiewa nieszczęścia, ciężki trud i choroby, a w środku zostaje tylko Nadzieja.
         cites:
           - source: hesiod
             work: works-and-days
@@ -1795,6 +1842,7 @@ myths:
           en:
             Zeus binds Prometheus in chains and sets on him an eagle that eats his
             liver.
+          pl: Zeus zakuwa Prometeusza w łańcuchy i zsyła na niego orła, który zjada jego wątrobę.
         cites:
           - source: hesiod
             work: theogony
@@ -1836,10 +1884,12 @@ myths:
   - id: athena
     title:
       en: The birth of Athena
+      pl: Narodziny Ateny
     claims:
       - id: athena-1
         text:
           en: Zeus makes Metis, the wisest among gods and mortal men, his first wife.
+          pl: Zeus bierze za pierwszą żonę Metydę, najmądrzejszą wśród bogów i śmiertelnych ludzi.
         cites:
           - source: hesiod
             work: theogony
@@ -1859,6 +1909,7 @@ myths:
           en:
             When she is about to bear [[athena|Athena]], Zeus deceives her with words
             and puts her in his own belly.
+          pl: Gdy Metyda ma urodzić [[athena|Atenę]], Zeus zwodzi ją słowami i umieszcza we własnym brzuchu.
         cites:
           - source: hesiod
             work: theogony
@@ -1880,6 +1931,7 @@ myths:
           en:
             Earth and Heaven advise this, so that no other god shall be king in place of
             Zeus.
+          pl: Tak radzą Ziemia i Niebo, aby żaden inny bóg nie był królem w miejsce Zeusa.
         cites:
           - source: hesiod
             work: theogony
@@ -1905,6 +1957,7 @@ myths:
           en:
             After a daughter, Metis is destined to bear a son who will be king of gods
             and men.
+          pl: Metydzie jest przeznaczone, że po córce urodzi syna, który będzie królem bogów i ludzi.
         cites:
           - source: hesiod
             work: theogony
@@ -1926,6 +1979,7 @@ myths:
       - id: athena-5
         text:
           en: Zeus himself gives birth to Athena from his own head.
+          pl: Zeus sam rodzi Atenę z własnej głowy.
         cites:
           - source: hesiod
             work: theogony
@@ -1951,6 +2005,7 @@ myths:
           en:
             In the *Homeric Hymns*, she springs from his head in arms of gold, shaking a
             sharp spear.
+          pl: W *Hymnach homeryckich* wyskakuje ona z jego głowy w złotej zbroi, potrząsając ostrą włócznią.
         cites:
           - source: homeric-hymns
             passage: "28.4–9"
@@ -1970,6 +2025,7 @@ myths:
       - id: athena-7
         text:
           en: "[[hera|Hera]], angry with Zeus, bears Hephaestus without union with him."
+          pl: Rozgniewana na Zeusa [[hera|Hera]], nie łącząc się z nim, rodzi Hefajstosa.
         cites:
           - source: hesiod
             work: theogony
@@ -1994,6 +2050,7 @@ myths:
       - id: athena-8
         text:
           en: "Yet elsewhere the *Theogony* calls Zeus the father of the Limping God, and it calls Hephaestus the Lame One."
+          pl: Gdzie indziej jednak *Teogonia* nazywa Zeusa ojcem Utykającego Boga, a Hefajstosa nazywa Kulawym.
         cites:
           - source: hesiod
             work: theogony
@@ -2021,10 +2078,12 @@ myths:
   - id: thetis
     title:
       en: The promise to Thetis
+      pl: Obietnica dana Tetydzie
     claims:
       - id: thetis-6
         text:
           en: In the *Iliad*, the Trojans and the Achaeans are two armies at war.
+          pl: W *Iliadzie* Trojanie i Achajowie to dwa wojska toczące ze sobą wojnę.
         cites:
           - source: iliad
             passage: "13.347–350"
@@ -2049,6 +2108,7 @@ myths:
       - id: thetis-1
         text:
           en: "Thetis, daughter of the old man of the sea, asks Zeus to give might to the Trojans until the Achaeans honour her son."
+          pl: Tetyda, córka morskiego starca, prosi Zeusa, by dawał siłę Trojanom, dopóki Achajowie nie okażą czci jej synowi.
         cites:
           - source: iliad
             passage: "1.495–510"
@@ -2076,6 +2136,7 @@ myths:
       - id: thetis-2
         text:
           en: Zeus sits a long time in silence.
+          pl: Zeus długo siedzi w milczeniu.
         cites:
           - source: iliad
             passage: "1.511–512"
@@ -2092,6 +2153,7 @@ myths:
       - id: thetis-7
         text:
           en: He then says that Hera already blames him for helping the Trojans.
+          pl: Potem mówi, że Hera już teraz zarzuca mu wspieranie Trojan.
         cites:
           - source: iliad
             passage: "1.517–521"
@@ -2110,6 +2172,7 @@ myths:
       - id: thetis-3
         text:
           en: He says that no word of his can be recalled once he bows his head to it.
+          pl: Mówi, że nie można cofnąć żadnego jego słowa, które potwierdzi skinieniem głowy.
         cites:
           - source: iliad
             passage: "1.511–527"
@@ -2127,6 +2190,7 @@ myths:
       - id: thetis-4
         text:
           en: He bows his head in assent, and great Olympus quakes.
+          pl: Skłania głowę na znak zgody, a wielki Olimp drży.
         cites:
           - source: iliad
             passage: "1.528–530"
@@ -2143,6 +2207,9 @@ myths:
                       The son of Cronos spake, and bowed his dark brow in assent, and the
                       ambrosial locks waved from the king’s immortal head; and
                       he made great Olympus to quake.
+                  pl:
+                    text: Tak rzekł syn Kronosa i na znak zgody skinął ciemną brwią, a ambrozyjskie włosy zafalowały na nieśmiertelnej głowie króla; i sprawił, że zadrżał wielki Olimp.
+                    ours: true
           - source: iliad
             passage: "1.517"
             volume: iliad-1
@@ -2153,11 +2220,18 @@ myths:
           verdict: supported
           date: 2026-12-23
           fingerprint: sha256:6c4e6ece817276bd
+        flags:
+          - note: "Which Polish quote? Dmochowski’s *Iliada* has this passage (iliada 1.526–528, volume iliada-1, scan page 44), read on the page image: „To wyrzekł, i brwi zmarszczył niebios pan odwieczny, / Podniosły się na głowie nieśmiertelnej włosy, / Wstrząsł się Olimp, i całe zadrżały niebiosy.” The guide (section 9) prefers it. It needs a citation of its own, and the fingerprint of the English approval covers every citation, so adding it makes that approval and the verdict of this sentence stale. Until you decide, the Polish page shows our own translation of Murray, marked as ours. Note that Dmochowski has Zeus frown, not nod. Keep our translation, or take Dmochowski’s lines and approve the English again?"
+            by: translator
+            lang: pl
+            date: 2026-12-24
+            status: open
       - id: thetis-5
         text:
           en:
             Zeus wills victory for the Trojans, to give glory to Thetis and her son
             Achilles.
+          pl: Zeus chce zwycięstwa Trojan, aby przysporzyć chwały Tetydzie i jej synowi Achillesowi.
         cites:
           - source: iliad
             passage: "13.345–357"
@@ -2181,6 +2255,7 @@ variants:
       - id: v-birthplace-1
         text:
           en: In Apollodorus, Rhea bears Zeus in a cave of Dicte in Crete.
+          pl: U Apollodorosa Rea rodzi Zeusa w jaskini Dikte na Krecie.
         cites:
           - source: apollodorus
             work: library
@@ -2201,6 +2276,7 @@ variants:
       - id: v-birth-order-1
         text:
           en: In the *Iliad*, Zeus is the elder brother of [[poseidon|Poseidon]].
+          pl: W *Iliadzie* Zeus jest starszym bratem [[poseidon|Posejdona]].
         cites:
           - source: iliad
             passage: "13.345–357"
@@ -2224,6 +2300,7 @@ variants:
       - id: v-hephaestus-1
         text:
           en: In the *Iliad*, Hephaestus is the son of Hera and calls Zeus his father.
+          pl: W *Iliadzie* Hefajstos jest synem Hery i nazywa Zeusa swoim ojcem.
         cites:
           - source: iliad
             passage: "1.571–578"
@@ -2246,6 +2323,7 @@ variants:
           en:
             In the *Iliad*, Poseidon says that he, Zeus and Hades cast lots for their
             portions.
+          pl: W *Iliadzie* Posejdon mówi, że on, Zeus i Hades ciągnęli losy o to, co któremu przypadnie.
         cites:
           - source: iliad
             passage: "15.184–193"
@@ -2278,6 +2356,7 @@ variants:
       - id: v-lots-2
         text:
           en: Zeus wins the sky, Poseidon the sea and [[hades|Hades]] the murky darkness.
+          pl: Zeusowi przypada niebo, Posejdonowi morze, a [[hades|Hadesowi]] gęsty mrok.
         cites:
           - source: iliad
             passage: "15.187–193"
@@ -2310,6 +2389,7 @@ variants:
           en:
             In Apollodorus, the monster, there called Typhon, cuts the sinews of Zeus's
             hands and feet.
+          pl: U Apollodorosa potwór, nazwany tam Tyfonem, przecina Zeusowi ścięgna rąk i stóp.
         cites:
           - source: apollodorus
             work: library
@@ -2343,6 +2423,7 @@ variants:
           en:
             "[[hermes|Hermes]] and a companion steal the sinews back, and Zeus at last
             casts Mount Etna on Typhon."
+          pl: "[[hermes|Hermes]] i jego towarzysz wykradają ścięgna z powrotem, a Zeus w końcu zrzuca na Tyfona górę Etnę."
         cites:
           - source: apollodorus
             work: library
@@ -2377,6 +2458,11 @@ flags:
     by: checker
     date: 2026-12-23
     status: resolved
+  - note: "Names. The English page says “Earth” and “Heaven”, as Evelyn-White prints them, and the Polish says „Ziemia” and „Niebo”. Polish books on mythology often have „Gaja” and „Uranos”. Keep „Ziemia” and „Niebo”?"
+    by: translator
+    lang: pl
+    date: 2026-12-24
+    status: open
 approvals:
   en:
     date: 2026-12-24
