@@ -7,6 +7,7 @@ import { test } from "node:test";
 
 import {
   RESERVED_IDS,
+  isLongName,
   citationSegments,
   glossaryView,
   godView,
@@ -251,6 +252,29 @@ test("every cited statement has one numbered note, in the order of the page", ()
       view.original.value.language,
     ],
     ["Τέστος", "grc", "Ancient Greek"],
+  );
+});
+
+test("the note of the original form comes first, as the form does", () => {
+  const doc = god("testian/testus");
+  assert.ok(doc.original !== undefined);
+  const cites = doc.summary[0]?.cites;
+  assert.ok(cites !== undefined);
+  const cited = { ...doc, original: { ...doc.original, cites } };
+  const view = godView(cited, options("draft", "en"));
+  assert.ok(view.original.state === "filled");
+  assert.equal(view.original.value.note?.number, 1);
+  assert.equal(view.summary.sentences[0]?.note?.number, 2);
+});
+
+test("a name with a word of more than six letters is a long one", () => {
+  assert.equal(isLongName("Hermes"), false);
+  assert.equal(isLongName("Testus and Testia"), false);
+  assert.equal(isLongName("Þórrinn"), true);
+  assert.equal(isLongName("The Sampler Sisters"), true);
+  assert.equal(
+    godView(god("testian/testus"), options("released", "en")).longName,
+    false,
   );
 });
 

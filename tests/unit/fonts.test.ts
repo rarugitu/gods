@@ -57,6 +57,8 @@ for (const design of DESIGNS) {
 }
 
 test("a character without a glyph is found missing", () => {
-  const have = characters("src/fonts/eb-garamond/latin-normal.woff2");
+  const [face] = fontFaces(`src/designs/${DESIGNS[0]}/fonts.css`);
+  assert.ok(face !== undefined);
+  const have = characters(face.file);
   assert.deepEqual(missing(have, ["Z", "ǫ", "ύ"]), ["ǫ", "ύ"]);
 });

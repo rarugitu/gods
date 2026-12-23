@@ -22,10 +22,6 @@ const DRAFT_ENV =
     dev: false,
   }).mode === "draft";
 
-// The styles behind "@design/": one of the two proposed designs in a draft
-// build, none in a public build (src/lib/design.ts).
-const design = resolveDesign(DRAFT_ENV, process.env) ?? "none";
-
 /**
  * Says in the log which site is being built, and names every override taken
  * from the environment, so that no build is a draft or a released build by
@@ -46,6 +42,35 @@ function buildNotice(): AstroIntegration {
         for (const override of settings.overrides) {
           logger.warn(`override in force: ${override}`);
         }
+      },
+    },
+  };
+}
+
+/**
+ * The styles behind "@design/": one of the two proposed designs in a draft
+ * build and the preview, none in a public build (src/lib/design.ts).
+ */
+function designStyles(): AstroIntegration {
+  return {
+    name: "numina-design",
+    hooks: {
+      "astro:config:setup": ({ command, updateConfig }) => {
+        const { state } = resolveBuild({
+          released: siteConfig.released,
+          env: process.env,
+          dev: command === "dev",
+        });
+        const design = resolveDesign(state === "draft", process.env) ?? "none";
+        updateConfig({
+          vite: {
+            resolve: {
+              alias: {
+                "@design": join(import.meta.dirname, "src", "designs", design),
+              },
+            },
+          },
+        });
       },
     },
   };
@@ -115,10 +140,5 @@ export default defineConfig({
     inlineStylesheets: "never",
   },
   devToolbar: { enabled: false },
-  vite: {
-    resolve: {
-      alias: { "@design": join(import.meta.dirname, "src", "designs", design) },
-    },
-  },
-  integrations: [buildNotice(), contentInDev()],
+  integrations: [buildNotice(), designStyles(), contentInDev()],
 });

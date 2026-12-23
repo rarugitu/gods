@@ -1,6 +1,7 @@
 ---
 // The domains or the symbols of a god: short labels, each with the mark of
-// its source note.
+// its source note. The files write a domain with a capital and a symbol
+// without one; the page gives every label a capital.
 import NoteMark from "./NoteMark.astro";
 import type { Language } from "../lib/site.ts";
 import type { LabelledView } from "../lib/views.ts";
@@ -11,12 +12,17 @@ interface Props {
 }
 
 const { items, language } = Astro.props;
+
+function capitalised(label: string): string {
+  const [first = "", ...rest] = label;
+  return first.toLocaleUpperCase(language.code) + rest.join("");
+}
 ---
 
-<ul class="fact-list labels">
+<ul class="fact-list">
   {items.map((item) => (
     <li>
-      <span class="label">{item.label}</span>
+      {capitalised(item.label)}
       <NoteMark note={item.note} language={language} />
     </li>
   ))}

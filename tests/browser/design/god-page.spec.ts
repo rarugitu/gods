@@ -2,10 +2,17 @@
 // it is in the repository: accessibility at the width of a phone and of a
 // desktop, no sideways scrolling, a visible focus, and the site's own fonts
 // for every letter.
+import { readFileSync } from "node:fs";
+
 import { expect, test } from "@playwright/test";
 import type { Page } from "@playwright/test";
 
-import { neededLetters, siteCharacters } from "../../site-characters.ts";
+import { isLongName } from "../../../src/lib/views.ts";
+import {
+  mainNames,
+  neededLetters,
+  siteCharacters,
+} from "../../site-characters.ts";
 import { expectNoViolations, expectPageFrame } from "../a11y.ts";
 
 const PAGE = "en/greek/zeus/";
@@ -23,10 +30,20 @@ async function open(page: Page, width: number, height = 800): Promise<void> {
 
 test("wears the design it was built with", async ({ page }, info) => {
   await open(page, 1280);
-  await expect(page.locator("html")).toHaveAttribute(
-    "data-design",
-    info.project.name.replace("design-", ""),
-  );
+  const design = info.project.name.replace("design-", "");
+  await expect(page.locator("html")).toHaveAttribute("data-design", design);
+  // Its styles are there too, not only its name.
+  const width = /--page-width: ([^;]+);/.exec(
+    readFileSync(`src/designs/${design}/index.css`, "utf8"),
+  )?.[1];
+  expect(width).toBeDefined();
+  expect(
+    await page
+      .locator("html")
+      .evaluate((element) =>
+        getComputedStyle(element).getPropertyValue("--page-width"),
+      ),
+  ).toBe(width);
   // The accent of the pantheon has reached the page.
   const accent = await page
     .locator("html")
@@ -65,6 +82,137 @@ for (const width of [320, 390, 768, 1280]) {
     expect(wide).toEqual({ scroll: 0, beyond: [] });
   });
 }
+
+// The page of Zeus has a short name, no artwork and no section of its own.
+// The next tests put into it what the pages of other gods will hold.
+
+for (const width of [320, 390, 960, 1280]) {
+  test(`has room for the name of every god at ${width} px`, async ({
+    page,
+  }) => {
+    await open(page, width);
+    const names = mainNames().headings;
+    expect(names.length).toBeGreaterThan(42);
+    const faults = await page.evaluate(
+      (list) => {
+        const heading = document.querySelector("h1");
+        if (heading === null) return ["no heading"];
+        return list.flatMap(({ name, long }) => {
+          heading.textContent = name;
+          heading.classList.toggle("long-name", long);
+          const range = document.createRange();
+          range.selectNodeContents(heading);
+          const text = range.getBoundingClientRect();
+          const box = heading.getBoundingClientRect();
+          const lines = new Set(
+            [...range.getClientRects()].map((line) => line.top),
+          ).size;
+          return lines === 1 &&
+            text.right <= box.right + 0.5 &&
+            text.right <= document.documentElement.clientWidth
+            ? []
+            : [`${name}: ${text.width} px in ${box.width} px, ${lines} lines`];
+        });
+      },
+      names.map((name) => ({ name, long: isLongName(name) })),
+    );
+    expect(faults).toEqual([]);
+  });
+}
+
+test("breaks a word that is longer than its column", async ({ page }) => {
+  await open(page, 320);
+  const wide = await page.evaluate(() => {
+    const word = "Heimdallargaldrasmiðurinn".repeat(2);
+    for (const selector of ["h1", ".god-original [lang]", ".fact-list li"]) {
+      const element = document.querySelector(selector);
+      if (element === null) throw new Error(selector);
+      element.textContent = word;
+    }
+    const root = document.documentElement;
+    return root.scrollWidth - root.clientWidth;
+  });
+  expect(wide).toBe(0);
+});
+
+test("keeps short words and note numbers whole at phone width", async ({
+  page,
+}) => {
+  await page.setViewportSize({ width: 390, height: 844 });
+  await page.goto("pl/greek/zeus/");
+  await page.evaluate(() => document.fonts.ready);
+  const broken = await page.evaluate(() =>
+    [...document.querySelectorAll("dt, .note-mark")]
+      .filter((element) => !/\s/.test(element.textContent.trim()))
+      .filter((element) => {
+        const range = document.createRange();
+        range.selectNodeContents(element);
+        const tops = [...range.getClientRects()].map((line) => line.top);
+        return Math.max(...tops) - Math.min(...tops) > 12;
+      })
+      .map((element) => element.textContent.trim()),
+  );
+  expect(broken).toEqual([]);
+});
+
+test("prints a Latin name in the letters of the file", async ({ page }) => {
+  await open(page, 1280);
+  const widths = await page
+    .locator(".god-original [lang]")
+    .evaluate((element) =>
+      ["la", "en"].map((lang) => {
+        element.setAttribute("lang", lang);
+        element.textContent = "uuuuuuuuuu";
+        return element.getBoundingClientRect().width;
+      }),
+    );
+  // A font that sets "v" for "u" in Latin makes the two differ.
+  expect(widths[0]).toBe(widths[1]);
+});
+
+test("holds an artwork with its label, and a section of the pantheon", async ({
+  page,
+}) => {
+  await open(page, 1280);
+  const found = await page.evaluate(async () => {
+    const image = document.querySelector("figure.image");
+    const prose = document.querySelector(".story .prose");
+    const part = document.querySelector(".god-part");
+    if (image === null || prose === null || part === null) return null;
+    // A statue: three times as high as it is wide.
+    const drawing =
+      '<svg xmlns="http://www.w3.org/2000/svg" width="900" height="2700"/>';
+    image.innerHTML = `<img alt="A statue." src="data:image/svg+xml,${encodeURIComponent(drawing)}">
+      <figcaption><p>Title, 1650</p>
+      <p>Licence: <a href="#main">CC0 1.0</a></p>
+      <p><a href="#main">Where the image is from</a></p></figcaption>`;
+    const section = document.createElement("section");
+    section.className = "god-part";
+    section.append(prose.cloneNode(true));
+    part.after(section);
+    const picture = image.querySelector("img");
+    await picture?.decode();
+    const text = section.querySelector(".prose")?.getBoundingClientRect();
+    const box = picture?.getBoundingClientRect();
+    return {
+      height: box?.height ?? 0,
+      shape: (box?.height ?? 0) / (box?.width ?? 1),
+      line: text?.width ?? 0,
+      links: [...image.querySelectorAll("a")].map(
+        (link) => link.getBoundingClientRect().height,
+      ),
+    };
+  });
+  expect(found).not.toBeNull();
+  expect(found?.height).toBeGreaterThan(300);
+  expect(found?.height).toBeLessThanOrEqual(640);
+  expect(found?.shape).toBeCloseTo(3, 1);
+  // About 80 characters to a line (docs/DESIGN.md, section 4).
+  expect(found?.line).toBeLessThanOrEqual(38 * 16);
+  for (const height of found?.links ?? []) {
+    expect(height).toBeGreaterThanOrEqual(24);
+  }
+});
 
 test("shows where the focus is on every link", async ({ page }) => {
   // The skip link slides in; here it is simply there.

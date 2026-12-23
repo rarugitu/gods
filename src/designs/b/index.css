@@ -121,21 +121,21 @@
 }
 
 .god-pantheon a {
-  display: inline-block;
-  padding-block: 0.25rem;
   font-weight: 600;
 }
 
 .god h1 {
   margin-left: -0.03em;
-  font-size: var(--text-title);
+  /* Room for the tails of letters such as "p" and "J". */
+  padding-bottom: 0.12em;
+  font-size: min(var(--text-title), 26cqi);
   font-weight: 500;
   line-height: 0.98;
   letter-spacing: -0.02em;
 }
 
-.god-original {
-  margin-top: var(--space-2);
+.god h1.long-name {
+  font-size: min(var(--text-title), 17cqi);
 }
 
 .god-original [lang] {
@@ -157,17 +157,22 @@
 .god .placeholder {
   outline: 0.75rem solid #ffffff;
   outline-offset: 0;
-  width: calc(100% - 1.5rem);
   margin: 0.75rem;
+}
+
+/* A tall, narrow work is as high as a screen, not higher. */
+.god .image img {
+  max-width: calc(100% - 1.5rem);
+  max-height: 40rem;
+}
+
+.god .placeholder {
+  width: calc(100% - 1.5rem);
 }
 
 .god .image figcaption {
   font-size: var(--text-note);
   line-height: 1.45;
-}
-
-.image-title {
-  font-style: italic;
 }
 
 .god .lead {
@@ -198,6 +203,18 @@
   border-left: 3px solid var(--accent);
 }
 
+/* Under a source note: in the letters and the size of the note. */
+.notes .quote {
+  gap: 0;
+  margin-block: var(--space-1);
+  padding-left: var(--space-2);
+  border-left: 2px solid var(--color-line);
+}
+
+.notes .quote :is(blockquote, figcaption) {
+  font: inherit;
+}
+
 /* Facts: columns of short lists under a heavy rule. */
 .god-facts {
   gap: var(--space-5);
@@ -209,7 +226,7 @@
 
 .fact {
   display: grid;
-  grid-template-columns: 6.25rem minmax(0, 1fr);
+  grid-template-columns: 6.75rem minmax(0, 1fr);
   gap: var(--space-1) var(--space-2);
   align-content: start;
   padding-top: var(--space-2);
@@ -249,7 +266,7 @@
   border-top: 1px solid var(--color-line);
 }
 
-.story .prose {
+.prose {
   max-width: var(--measure);
 }
 
@@ -283,10 +300,6 @@
   line-height: 1.45;
 }
 
-.notes li {
-  break-inside: avoid;
-}
-
 .notes li::marker {
   color: var(--accent);
   font-weight: 600;
@@ -297,7 +310,7 @@
 @supports selector(:has(a)) {
   .fact:has(li:nth-child(7)) .fact-list {
     columns: 6.5rem 2;
-    column-gap: var(--space-3);
+    column-gap: var(--space-2);
   }
 }
 

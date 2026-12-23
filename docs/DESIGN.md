@@ -13,13 +13,13 @@ Both print the same page from the same markup, in the same order of reading. The
 The page of a printed exhibition catalogue. One old style serif, EB Garamond, sets everything. The name stands centred above the artwork, which has the width of the page to itself; the summary follows with a large initial. Facts are a ruled table with the values run on. The myths are one column, their headings hanging in the left margin.
 
 - **Good at:** long, quiet reading; artworks of any shape, wide paintings included; the Greek, which this font draws beautifully; the smaller download.
-- **Weak at:** the first screen of a desktop shows the name and part of the artwork, and the summary only after scrolling. The page is long (7,060 px at a width of 1280 px). The accent colour is a detail, so the three mythologies look much alike.
+- **Weak at:** the first screen of a desktop shows the name and part of the artwork, and the summary only after scrolling. The page is long (7,070 px at a width of 1280 px). The accent colour is a detail, so the three mythologies look much alike.
 
 ### B, "Gallery"
 
 A room of a museum. A band in a pale tint of the pantheon's colour is the wall: the name and the summary on the left, the artwork in a white mount on the right, its label below. Under it, facts stand in columns and the myths as panels, two beside each other. Headings and quotes are in a sharp display serif, Noto Serif Display, the text in a plain sans serif, Source Sans 3.
 
-- **Good at:** the first screen of a desktop says who the god is and shows the artwork whole. Facts and myths are quick to scan, and the page is a third shorter (4,746 px). Each mythology has a room of its own colour.
+- **Good at:** the first screen of a desktop says who the god is and shows the artwork whole. Facts and myths are quick to scan, and the page is a third shorter (4,720 px). Each mythology has a room of its own colour.
 - **Weak at:** the artwork's column is 27 rem wide on a desktop, so a wide painting comes out small. The page is busier. The display serif has very fine strokes, so it is for large sizes only.
 
 On a phone the two are equally long (about 10,450 px, of which about a third is the list of sources), and both open with the name and the artwork.
@@ -68,7 +68,7 @@ Every colour, size and space is a custom property on `:root`. Styles use the nam
 
 | Name | A, phone / desktop | B, phone / desktop | Used for |
 |---|---|---|---|
-| `--text-title` | 79 / 128 px | 75 / 144 px | The god's name |
+| `--text-title` | 79 / 128 px | 75 / 144 px | The god's name. One with a word of more than six letters gets a size that follows the room it has, so that it stays on one line |
 | `--text-part` | 32 / 38 px | 36 / 48 px | Myths, Relatives, Sources |
 | `--text-story` | 23 px | 24 / 28 px | The title of a myth |
 | `--text-lead` | 22 / 25 px | 19 / 21 px | The summary |
@@ -88,7 +88,7 @@ In the order of reading: pantheon, name and original form; artwork; summary; the
 | Quote | `Quotes.astro`, `Quote.astro` | Set apart by its letters and a rule, never by colour alone, always with its passage. Our own translation is marked |
 | Note mark | `NoteMark.astro` | A raised number in the accent colour, read out as "Note 12". It never opens up the lines or starts one |
 | Sources | `Notes.astro` | One note per cited statement; the arrow leads back |
-| Short lists | `LabelList.astro` | A symbol gets its capital from the style, the file stays as it is |
+| Short lists | `LabelList.astro` | A symbol gets its capital from the page, the file stays as it is |
 | Other spellings | `Name.astro` | Names of one language stand together, the language said once |
 | Other versions | `GodPage.astro` | A version without a title of its own gets no heading |
 | Not known | `Part.astro` | "Not known from the sources." in the place of the part |
@@ -121,7 +121,7 @@ Every file is self-hosted under the SIL Open Font License 1.1: see [`src/fonts/R
 |---|---|
 | Every character of the name map, the guide's name tables, the content files and the interface texts, and all of polytonic Greek, Old Norse, macrons and Polish, has a glyph in every family and style | `tests/unit/fonts.test.ts` |
 | Contrast of every pair of colours for every accent; every pantheon has an accent | `tests/unit/design-values.test.ts` |
-| On the page of Zeus in each design: axe (WCAG 2.2 A and AA) at 390 and 1280 px, no sideways scrolling at 320, 390, 768 and 1280 px, a visible focus on every link, no letter drawn by a font of the system | `tests/browser/design/` |
+| On the page of Zeus in each design: axe (WCAG 2.2 A and AA) at 390 and 1280 px, no sideways scrolling at 320, 390, 768 and 1280 px, a visible focus on every link, no letter drawn by a font of the system. With other content put into that page: room for the name of each of the 42 gods in both languages, Latin set with its own letters, a tall artwork, a section, words longer than a column | `tests/browser/design/` |
 
 A limit for the size of a page is set in task 4.8.
 
@@ -138,6 +138,6 @@ Assumed by Claude: the artwork comes before the summary; the public page gets th
 
 1. Delete the folder of the other design in `src/designs/`, its fonts in `src/fonts/`, and `src/designs/none/`.
 2. Move the values of the chosen design into `src/styles/tokens.css` and its styles into `src/styles/`.
-3. Delete `src/lib/design.ts`, its use in `astro.config.ts`, `Base.astro` and `playwright.config.ts`, the script `build:designs` and the step `designs`; the browser tests then open one draft build of the repository's pages.
+3. Delete `src/lib/design.ts`, its use in `astro.config.ts`, `Base.astro` and `playwright.config.ts`, the script `build:designs` and the step `designs`; the browser tests then open one draft build of the repository's pages (`npm run build:draft` as a step of its own in `tools/check.ts`). `tests/unit/fonts.test.ts`, `tests/unit/design-values.test.ts` and `tests/browser/design/god-page.spec.ts` read the design's files by its letter: point them at the new places, and drop the tests of `NUMINA_DESIGN`.
 4. The public build then holds fonts. `tools/check/built-site.ts` allows stylesheets only (`BUILT_ASSET`), so it must learn that `_astro/*.woff2` files are expected.
 5. Update this document and `DEPENDENCIES.md`.

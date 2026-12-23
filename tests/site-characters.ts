@@ -15,6 +15,26 @@ function nameTables(): string {
   return guide.slice(start, end);
 }
 
+/**
+ * The main names and the original forms of the gods of phase 1, as the name
+ * tables have them: the headings the pages will carry.
+ */
+export function mainNames(): { headings: string[]; originals: string[] } {
+  const rows = nameTables()
+    .split("\n")
+    .filter((line) => /^\| `[a-z-]+` \|/.test(line))
+    .map((line) => line.split("|").map((cell) => cell.trim()));
+  // "Posejdon (Posejdona)" holds the genitive, "Ζεύς (`iliad`)" the source.
+  const word = (cell: string | undefined) =>
+    (cell ?? "").replace(/[ (].*$/, "");
+  return {
+    headings: [
+      ...new Set(rows.flatMap((cells) => [word(cells[2]), word(cells[3])])),
+    ],
+    originals: [...new Set(rows.map((cells) => word(cells[4])))],
+  };
+}
+
 /** Every character of those texts but white space, sorted. */
 export function siteCharacters(): string[] {
   const text = [

@@ -101,6 +101,7 @@
 }
 
 .god-head {
+  width: 100%;
   text-align: center;
 }
 
@@ -109,19 +110,16 @@
   font-style: italic;
 }
 
-.god-pantheon a {
-  display: inline-block;
-  padding-block: 0.25rem;
-}
-
 .god h1 {
   font-size: var(--text-title);
+  /* Room for the tails of letters such as "p" and "J". */
+  padding-bottom: 0.06em;
   line-height: 1;
   letter-spacing: -0.015em;
 }
 
-.god-original {
-  margin-top: var(--space-2);
+.god h1.long-name {
+  font-size: min(var(--text-title), 21cqi);
 }
 
 .god-original [lang] {
@@ -156,10 +154,6 @@
   line-height: 1.4;
 }
 
-.image-title {
-  font-style: italic;
-}
-
 .god .lead {
   max-width: var(--measure);
   line-height: 1.42;
@@ -185,7 +179,8 @@
   position: relative;
 }
 
-.story .quote {
+.story .quote,
+.variant .quote {
   margin-top: var(--space-2);
 }
 
@@ -206,6 +201,26 @@
 
 .quote figcaption {
   line-height: 1.4;
+}
+
+/* Under a source note: in the size of the note, without the rule. */
+.notes .quote {
+  gap: 0;
+  padding: 0;
+}
+
+.notes .quote::before {
+  content: none;
+}
+
+.notes .quote * {
+  font-size: inherit;
+}
+
+/* The font sets Latin with "v" for "u" of its own accord ("Ivppiter"); the
+   page prints a name as the file has it. */
+[lang|="la"] {
+  font-feature-settings: "locl" 0;
 }
 
 /* Facts: rows of a ruled table, their values run on as in an entry. */
@@ -240,6 +255,7 @@
 }
 
 .fact-list .note-mark a {
+  margin-right: 0;
   padding-inline: 0.12em;
 }
 
@@ -291,10 +307,6 @@
 .notes ol {
   padding-left: 1.75rem;
   line-height: 1.4;
-}
-
-.notes li {
-  break-inside: avoid;
 }
 
 .notes li::marker {

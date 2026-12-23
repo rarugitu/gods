@@ -7,6 +7,8 @@
   display: grid;
   gap: var(--space-4);
   max-width: var(--measure);
+  /* A word longer than its column breaks and does not run out of it. */
+  overflow-wrap: break-word;
 }
 
 .page *,
@@ -28,6 +30,24 @@
   display: grid;
   gap: var(--space-3);
   align-content: start;
+}
+
+/* The size of a god's name follows the room it has (`cqi`). */
+.god-head {
+  container-type: inline-size;
+}
+
+.god-pantheon a {
+  display: inline-block;
+  padding-block: 0.25rem;
+}
+
+.god-original {
+  margin-top: var(--space-2);
+}
+
+.image-title {
+  font-style: italic;
 }
 
 .page h1 {
@@ -82,19 +102,6 @@
   padding-left: 0;
 }
 
-/* The files write a domain with a capital and a symbol without one. */
-.label {
-  display: inline-block;
-}
-
-.label::first-letter {
-  text-transform: uppercase;
-}
-
-.labels li {
-  white-space: nowrap;
-}
-
 .facts {
   display: grid;
   gap: var(--space-3);
@@ -111,6 +118,7 @@
   font-size: 0.72em;
   line-height: 0;
   vertical-align: 0.45em;
+  white-space: nowrap;
 }
 
 .note-mark a {
@@ -125,7 +133,14 @@
 
 /* In a list the marks stand under each other: as high as a line, no more. */
 .fact-list .note-mark a {
-  padding: 0.4em 1em 0.4em 0.4em;
+  margin-right: -0.95em;
+  padding: 0.4em 1.2em 0.4em 0.4em;
+}
+
+/* Before the next name on the same line the mark stands close, as in text. */
+.name-form:not(:last-child) .note-mark a {
+  margin-right: 0;
+  padding-inline: 0.12em;
 }
 
 /* The way back stands at the end of the first line of its note, so the
@@ -133,6 +148,7 @@
 .notes li {
   position: relative;
   padding-right: 1.5rem;
+  break-inside: avoid;
 }
 
 .note-back {
@@ -171,6 +187,13 @@
 .image figcaption {
   font-size: var(--text-small);
   color: var(--color-text-muted);
+}
+
+/* Links on lines of their own, one under the other: each a full target. */
+.image figcaption a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 1.5rem;
 }
 
 .image img {
@@ -297,8 +320,7 @@ span.draft-mark::after {
 
   .quote,
   .image,
-  .fact,
-  .notes li {
+  .fact {
     break-inside: avoid;
   }
 

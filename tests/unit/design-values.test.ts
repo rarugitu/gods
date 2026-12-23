@@ -66,6 +66,8 @@ for (const design of DESIGNS) {
     const share = /--color-wall: color-mix\(in srgb, var\(--accent\) (\d+)%/
       .exec(sheet)
       ?.at(1);
+    // A wall that is mixed in another way must not go unchecked.
+    assert.equal(share !== undefined, /--color-wall:/.test(sheet));
     assert.ok(accentNames.length >= 2);
     for (const name of accentNames) {
       const accent = hex(accentSheet, name);

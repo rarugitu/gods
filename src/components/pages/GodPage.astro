@@ -58,7 +58,7 @@ function namesByLanguage(names: readonly NameView[]): NameView[][] {
         )}
         {view.group && <span class="muted"> ({texts.page.group})</span>}
       </p>
-      <h1>{view.name}</h1>
+      <h1 class:list={{ "long-name": view.longName }}>{view.name}</h1>
       {shown(view.original) && (
         <div class="god-original">
           <span

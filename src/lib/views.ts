@@ -340,6 +340,8 @@ export interface ImageView {
 
 export interface GodView {
   readonly name: string;
+  /** True when the name needs a smaller size to fit (`isLongName`). */
+  readonly longName: boolean;
   readonly group: boolean;
   readonly pantheon: {
     readonly id: string;
@@ -358,6 +360,15 @@ export interface GodView {
   readonly image: Part<ImageView>;
   readonly notes: readonly NoteView[];
   readonly drafts: readonly DraftNotice[];
+}
+
+/**
+ * True for a name with a word of more than six letters. Set in the largest
+ * size such a word is wider than a phone, so the designs give it a size that
+ * follows the room there is (`.long-name`).
+ */
+export function isLongName(name: string): boolean {
+  return name.split(/[\s-]+/u).some((word) => [...word].length > 6);
 }
 
 /** The site path of an image file. Image files have one address for every language. */
@@ -412,6 +423,10 @@ export function godView(doc: LoadedGodPage, options: ViewOptions): GodView {
   };
 
   // In the order of the page, which is the order of the notes.
+  const original = part("original", () =>
+    builder.name(doc.original as NameForm),
+  );
+
   const record = imageOf(model, doc);
   const image: Part<ImageView> =
     record === undefined
@@ -420,9 +435,6 @@ export function godView(doc: LoadedGodPage, options: ViewOptions): GodView {
 
   const summary = builder.claims(doc.summary, doc.pantheon);
 
-  const original = part("original", () =>
-    builder.name(doc.original as NameForm),
-  );
   const domains = part("domains", () =>
     (doc.domains ?? []).map((entry) => {
       const domain = model.domains.find((item) => item.id === entry.domain);
@@ -513,6 +525,7 @@ export function godView(doc: LoadedGodPage, options: ViewOptions): GodView {
 
   return {
     name,
+    longName: isLongName(name),
     group: doc.type === "group",
     pantheon: {
       id: doc.pantheon,
