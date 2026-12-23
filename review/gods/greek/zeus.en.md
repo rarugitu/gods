@@ -5,7 +5,7 @@
 This sheet is for the owner's review of the **English** text: every statement with the passages it rests on, a link to each scan page, and the checker's verdict. It records nothing: [only the owner approves](#approval).
 
 - **File:** `greek/zeus`, [`content/gods/greek/zeus.yaml`](../../../content/gods/greek/zeus.yaml) · god page · Greek
-- **State:** English: approved on 2026-12-24 · Polish: not written yet
+- **State:** English: approved on 2026-12-24 · Polish: written, not approved
 - **Statements:** 97 (59 sentences, 5 domains, 4 symbols, 29 relatives)
 - **Checker's verdicts:** 97 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
 - **Flags:** 0 open · 10 answered
@@ -745,7 +745,7 @@ Belongs to the variant [`v-hephaestus`](#var-v-hephaestus), not to the main vers
 
   ✅ Found word for word on scan page 505.
 
-  **Shown on the English page** as it stands.
+  **Shown on the English page** as it stands (also shown on the Polish page: see that sheet).
 
 ✅ **Checker: supported** (2026-12-23).
 
@@ -799,7 +799,7 @@ Belongs to the variant [`v-hephaestus`](#var-v-hephaestus), not to the main vers
 
   ✅ Found word for word on scan page 139.
 
-  **Shown on the English page** as it stands.
+  **Shown on the English page** as it stands (also shown on the Polish page: see that sheet).
 
   > nine daughters begotten by great Zeus
 
@@ -1727,7 +1727,7 @@ Belongs to the variant [`v-hephaestus`](#var-v-hephaestus), not to the main vers
 
   ✅ Found word for word on scan page 69.
 
-  **Shown on the English page in these words**; where they differ from the stored text they are bold:
+  **Shown on the English page in these words**; where they differ from the stored text they are bold (also shown on the Polish page: see that sheet):
 
   > The son of Cronos spake, and bowed his dark brow in assent, and the ambrosial locks waved from the <strong>king’s</strong> immortal head; and he made great Olympus to quake.
 
@@ -1950,10 +1950,62 @@ Every part of the page template is filled, or marked as not known from the sourc
 
 A glossary entry is reviewed with the page that first needs it. These entries are approved with this page; each has a file and a fingerprint of its own.
 
+### <a id="g-aegis"></a>aegis (`glossary:aegis`)
+
+- **File:** [`content/glossary/aegis.yaml`](../../../content/glossary/aegis.yaml) · Object · Greek
+- **State:** English: approved on 2026-12-24 · Polish: written, not approved
+- **Term:** aegis
+
+#### <a id="g-aegis--g1"></a>`g1`
+
+<strong>The aegis is a thing that <ins>Zeus</ins><sup>→ greek/zeus</sup> bears: it is fearful, gleams brightly and has a shaggy fringe.</strong>
+
+- Homer, *Iliad* 15\.307–310, trans. Murray<br>source `iliad` · rank 2 · group A · volume `iliad-2` · [scan page 139](https://archive.org/details/in.ernet.dli.2015.57762/page/n139/mode/1up) (printed 129)
+
+  > bearing the fell aegis, girt with shaggy fringe, awful, gleaming bright, that the smith Hephaestus gave to Zeus to bear for the putting to rout of warriors
+
+  ✅ Found word for word on scan page 139.
+
+✅ **Checker: supported** (2026-12-23).
+
+#### <a id="g-aegis--g2"></a>`g2`
+
+<strong>The smith Hephaestus<sup>→ greek/hephaestus, no page yet</sup> gave it to Zeus for putting warriors to rout.</strong>
+
+- Homer, *Iliad* 15\.307–310, trans. Murray<br>source `iliad` · rank 2 · group A · volume `iliad-2` · [scan page 139](https://archive.org/details/in.ernet.dli.2015.57762/page/n139/mode/1up) (printed 129)
+
+  > bearing the fell aegis, girt with shaggy fringe, awful, gleaming bright, that the smith Hephaestus gave to Zeus to bear for the putting to rout of warriors
+
+  ✅ Found word for word on scan page 139.
+
+✅ **Checker: supported** (2026-12-23).
+
+#### <a id="g-aegis--g3"></a>`g3`
+
+<strong>In the <em>Iliad</em>, Zeus takes the aegis, thunders and shakes it.</strong>
+
+- Homer, *Iliad* 17\.593–596, trans. Murray<br>source `iliad` · rank 2 · group A · volume `iliad-2` · [scan page 285](https://archive.org/details/in.ernet.dli.2015.57762/page/n285/mode/1up) (printed 275)
+
+  > the son of Cronos took his tasselled aegis, all gleaming bright, and enfolded Ida with clouds, and lightened and thundered mightily, and shook the aegis
+
+  ✅ Found word for word on scan page 285.
+
+  > giving victory to the Trojans, but the Achaeans he drave in rout
+
+  ✅ Found word for word on scan page 285.
+
+- Homer, *Iliad* 17\.626–627, trans. Murray<br>source `iliad` · rank 2 · group A · volume `iliad-2` · [scan page 287](https://archive.org/details/in.ernet.dli.2015.57762/page/n287/mode/1up) (printed 277)
+
+  > how that Zeus was giving to the Trojans victory to turn the tide of battle
+
+  ✅ Found word for word on scan page 287.
+
+✅ **Checker: supported** (2026-12-23).
+
 ### <a id="g-olympus"></a>Olympus (`glossary:olympus`)
 
 - **File:** [`content/glossary/olympus.yaml`](../../../content/glossary/olympus.yaml) · Place · Greek
-- **State:** English: approved on 2026-12-24 · Polish: not written yet
+- **State:** English: approved on 2026-12-24 · Polish: written, not approved
 - **Term:** Olympus
 
 #### <a id="g-olympus--g1"></a>`g1`
@@ -2003,7 +2055,7 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 ### <a id="g-tartarus"></a>Tartarus (`glossary:tartarus`)
 
 - **File:** [`content/glossary/tartarus.yaml`](../../../content/glossary/tartarus.yaml) · Place · Greek
-- **State:** English: approved on 2026-12-24 · Polish: not written yet
+- **State:** English: approved on 2026-12-24 · Polish: written, not approved
 - **Term:** Tartarus
 - **Original form:** Τάρταρος (`grc`, Ancient Greek)
 
@@ -2040,7 +2092,7 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 ### <a id="g-titans"></a>Titans (`glossary:titans`)
 
 - **File:** [`content/glossary/titans.yaml`](../../../content/glossary/titans.yaml) · Being · Greek
-- **State:** English: approved on 2026-12-24 · Polish: not written yet
+- **State:** English: approved on 2026-12-24 · Polish: written, not approved
 - **Term:** Titans
 
 #### <a id="g-titans--g1"></a>`g1`
@@ -2104,6 +2156,7 @@ The fingerprint does not cover the checker's verdicts and the flags: they are no
 | File | Language | Fingerprint an approval would record | Now |
 |---|---|---|---|
 | `greek/zeus` | `en` | `sha256:97f03c43da1d282cc94a94decf1f5e7fa360921667c1add1cdd65fcb1ec88b1d` | approved on 2026-12-24 |
+| `glossary:aegis` | `en` | `sha256:95c10fa41737f45d76a337dcbefa3bf09af91d490dcf424931e2fe84075e3927`<br>recorded with `with: greek/zeus` | approved on 2026-12-24 |
 | `glossary:olympus` | `en` | `sha256:7bf8cb16c2d3c8c644cca5af1e1bceeba8b3a7297944c45cef9718b097add922`<br>recorded with `with: greek/zeus` | approved on 2026-12-24 |
 | `glossary:tartarus` | `en` | `sha256:a5d98bf6ab48134087c1c542f5cafdfcca3ca1bc32766709c0ba1cdfbbc39d44`<br>recorded with `with: greek/zeus` | approved on 2026-12-24 |
 | `glossary:titans` | `en` | `sha256:fb8178a4320687bdfc142e4a250873dfff2077ae2dabcb5f214c072c8225966b`<br>recorded with `with: greek/zeus` | approved on 2026-12-24 |
