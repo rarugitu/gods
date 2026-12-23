@@ -24,7 +24,7 @@ import { collector, excerpt } from "./content-rules-core.ts";
 import type { AddFinding, Finding, RuleInput } from "./content-rules-core.ts";
 import type { LibraryAccess, VolumeInfo } from "./content-rules-library.ts";
 import { allDocs } from "./content-model.ts";
-import { SPLIT_REACH, findQuote } from "./library.ts";
+import { findQuote, findSplitQuote } from "./library.ts";
 import type { Page, Volume } from "./library.ts";
 import { OPTIONAL_HYPHEN, normaliseForSearch, quotePattern } from "./text.ts";
 
@@ -81,6 +81,15 @@ function fold(text: string): string {
 }
 
 const WORD = /[\p{L}\p{N}]/u;
+/** The rest of a word that a match cuts into, with a line-break hyphen in it. */
+const PART_OF_WORD_BEFORE = new RegExp(
+  `[\\p{L}\\p{M}\\p{N}${OPTIONAL_HYPHEN}]+$`,
+  "u",
+);
+const PART_OF_WORD_AFTER = new RegExp(
+  `^[\\p{L}\\p{M}\\p{N}${OPTIONAL_HYPHEN}]+`,
+  "u",
+);
 
 /** Where the words of a text start. */
 function wordStarts(text: string): number[] {
@@ -134,6 +143,23 @@ export function nearestHint(
     }
     return text;
   };
+
+  // The letters of the quote, but not as whole words: it starts or ends
+  // inside a longer word of the page.
+  const inside = quotePattern(wanted, { partWords: true });
+  for (const page of pages) {
+    const text = textOf(page);
+    const match = inside.exec(text);
+    if (match === null) continue;
+    const before = PART_OF_WORD_BEFORE.exec(text.slice(0, match.index));
+    const after = PART_OF_WORD_AFTER.exec(
+      text.slice(match.index + match[0].length),
+    );
+    const stored = readable(
+      `${before?.[0] ?? ""}${match[0]}${after?.[0] ?? ""}`,
+    );
+    return `${pageLabel(page)} has these letters only as part of longer words: "${excerpt(stored, 120)}"; a quote starts and ends with a whole word`;
+  }
 
   const folded = quotePattern(fold(wanted));
   for (const page of pages) {
@@ -208,113 +234,27 @@ export function nearestHint(
 // ---------------------------------------------------------------------------
 // A quote across a page break
 
-const LOWER_CASE = /\p{Ll}/u;
-
-function matchesOf(
-  text: string,
-  pattern: RegExp,
-): { start: number; end: number }[] {
-  const all = new RegExp(pattern.source, "gu");
-  const out: { start: number; end: number }[] = [];
-  for (;;) {
-    const match = all.exec(text);
-    if (match === null) break;
-    out.push({ start: match.index, end: match.index + match[0].length });
-    all.lastIndex = match.index + 1;
-  }
-  return out;
-}
-
-/**
- * The text of a page in the compared form, as it is and without the lines
- * at one of its edges that hold no lower-case letter: page numbers, running
- * heads in capitals, sheet marks. Only such lines may stand between the two
- * parts of a split quote; a line of running text or of a note may not,
- * because it cannot be told from words the quote leaves out.
- */
-function edgeTexts(page: Page, edge: "foot" | "head"): string[] {
-  const lines = page.text.split("\n");
-  const body = [...lines];
-  if (edge === "foot") {
-    while (body.length > 0 && !LOWER_CASE.test(body[body.length - 1] ?? ""))
-      body.pop();
-  } else {
-    while (body.length > 0 && !LOWER_CASE.test(body[0] ?? "")) body.shift();
-  }
-  const texts = [normaliseForSearch(lines.join("\n"))];
-  if (body.length !== lines.length)
-    texts.push(normaliseForSearch(body.join("\n")));
-  return texts;
-}
-
 /**
  * Finds a quote that starts at the foot of one page and ends at the head of
  * the next page with the same language tag, and returns the pairs of scan
  * pages.
  *
- * The search of the library (`findQuote` with `allowSplit`) accepts the two
- * parts anywhere on the two pages, which a changed quote can meet by chance,
- * so a check that lets a split quote pass has to ask for more. Here the
- * first part must be the last words of its page and the second the first
- * words of the next; between them may stand only lines without a lower-case
- * letter (see `edgeTexts`). Both parts are whole words, and the quote may
- * break between any two words, also after a punctuation mark. The
- * comparison itself is the library's (`normaliseForSearch`, `quotePattern`).
+ * This is the split search of the library (`findSplitQuote`): the first
+ * part must be the last words of its page and the second the first words of
+ * the next; between them may stand only lines without a lower-case letter
+ * (page numbers, running heads in capitals, sheet marks). Both parts are
+ * whole words, and the quote may break between any two words, also after a
+ * punctuation mark. Two parts that merely stand somewhere on the two pages
+ * are no match, because a changed quote can meet that by chance.
  */
 export function splitMatches(
   volume: Volume,
   quote: string,
 ): [number, number][] {
-  const wanted = normaliseForSearch(quote);
-  const cuts: { head: RegExp; tail: RegExp }[] = [];
-  for (let i = 1; i < wanted.length; i++) {
-    const here = wanted.charAt(i);
-    const before = wanted.charAt(i - 1);
-    let head: string;
-    let tail: string;
-    if (here === " ") {
-      head = wanted.slice(0, i);
-      tail = wanted.slice(i + 1);
-    } else if (before === " " || (WORD.test(before) && WORD.test(here))) {
-      continue;
-    } else {
-      head = wanted.slice(0, i);
-      tail = wanted.slice(i);
-    }
-    if (!WORD.test(head) || !WORD.test(tail)) continue;
-    cuts.push({ head: quotePattern(head), tail: quotePattern(tail) });
-  }
-  // A part is made of whole words when no word runs on past its outer edge.
-  const inWord = (text: string, at: number): boolean =>
-    WORD.test(text.charAt(at - 1)) && WORD.test(text.charAt(at));
-  const out: [number, number][] = [];
-  volume.pages.forEach((first, p) => {
-    const second = volume.pages
-      .slice(p + 1, p + 1 + SPLIT_REACH)
-      .find(
-        (candidate) =>
-          candidate.lang === first.lang &&
-          candidate.index - first.index <= SPLIT_REACH,
-      );
-    if (second === undefined) return;
-    const feet = edgeTexts(first, "foot");
-    const heads = edgeTexts(second, "head");
-    const found = cuts.some(
-      (cut) =>
-        feet.some((foot) =>
-          matchesOf(foot, cut.head).some(
-            (match) => match.end === foot.length && !inWord(foot, match.start),
-          ),
-        ) &&
-        heads.some((head) =>
-          matchesOf(head, cut.tail).some(
-            (match) => match.start === 0 && !inWord(head, match.end),
-          ),
-        ),
-    );
-    if (found) out.push([first.index, second.index]);
-  });
-  return out;
+  return findSplitQuote(volume, quote).map((match): [number, number] => [
+    match.pages[0] ?? -1,
+    match.pages[1] ?? -1,
+  ]);
 }
 
 // ---------------------------------------------------------------------------

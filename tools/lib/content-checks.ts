@@ -237,7 +237,7 @@ function checkCitation(
       );
     } else if (
       cite.work !== undefined &&
-      labels.works[cite.work] === undefined
+      !Object.hasOwn(labels.works, cite.work)
     ) {
       add(
         "source",
@@ -561,14 +561,27 @@ export function checkGodPage(
     }
   });
   const targets = new Set<string>();
+  // A relative that belongs to a variant is part of that other version.
+  const ofVariant = new Map<string, string>();
   for (const citable of citables(page)) {
     if (citable.kind === "name" || citable.kind === "domain") continue;
     if (citable.where.startsWith("variant:")) continue;
+    if (citable.kind === "relative" && citable.item.variant !== undefined) {
+      ofVariant.set(citable.item.id, citable.item.variant);
+      continue;
+    }
     targets.add(citable.item.id);
   }
   for (const myth of page.myths ?? []) targets.add(myth.id);
   (page.variants ?? []).forEach((variant, i) => {
-    if (!targets.has(variant.of)) {
+    const other = ofVariant.get(variant.of);
+    if (other !== undefined) {
+      add(
+        "reference",
+        ["variants", i, "of"],
+        `"${variant.of}" is a relative of the variant "${other}", not of the main version: "of" names what the main version says`,
+      );
+    } else if (!targets.has(variant.of)) {
       add(
         "reference",
         ["variants", i, "of"],
@@ -721,6 +734,13 @@ export function checkPlainPage(
         "reference",
         ["pantheon"],
         `unknown pantheon "${page.pantheon}" (known: ${listOf(lookup.pantheonIds)})`,
+      );
+    }
+    if (page.subject !== "mythology") {
+      add(
+        "rule",
+        ["subject"],
+        `the introduction to a mythology is about mythology: a page with "place: pantheon" has "subject: mythology", so that every sentence of it is cited or carries a reason`,
       );
     }
   } else if (page.pantheon !== undefined) {

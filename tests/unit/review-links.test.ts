@@ -154,6 +154,43 @@ test("a scan that is only in the fetch plan is addressed as far as its provider 
   );
 });
 
+test("a quote stitched from two pages is not reported as found across a page break", () => {
+  const access: VolumeAccess = {
+    id: "invented-1",
+    volume: volume("archive.org", "invented00book"),
+  };
+  // "The first line" opens page 2 and "The second page." is page 3: both
+  // parts are in the book, but the book never says this.
+  const stitched = lookUpQuote(
+    access,
+    "The first line The second page.",
+    [2, 3],
+  );
+  assert.equal(stitched.state, "not-found");
+  assert.deepEqual(stitched.pages, []);
+  // The real thing: the last words of page 2 and the first words of page 3.
+  const real = lookUpQuote(
+    access,
+    "two lines of print. The second page.",
+    [2, 3],
+  );
+  assert.equal(real.state, "split");
+  assert.deepEqual(real.pages, [2, 3]);
+  assert.equal(real.onCitedPage, true);
+  // The content check accepts a split only when the citation names both
+  // pages; the sheet says the same.
+  assert.equal(
+    lookUpQuote(access, "two lines of print. The second page.", [2])
+      .onCitedPage,
+    false,
+  );
+  // Words cut out of longer words are not found either.
+  assert.equal(
+    lookUpQuote(access, "he first line of the book", [2]).state,
+    "not-found",
+  );
+});
+
 test("a quote is looked up on the cited page first, then in the whole volume", () => {
   const access: VolumeAccess = {
     id: "invented-1",

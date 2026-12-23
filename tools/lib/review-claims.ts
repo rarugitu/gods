@@ -1077,6 +1077,21 @@ export function renderClaimSheet(
     });
   }
 
+  // The flags on the file as a whole, the answered ones too: the top of the
+  // sheet counts them, so the sheet shows them. (The record of an image and
+  // an entry carried by a page print their own.)
+  const fileFlags =
+    doc.fileType === "image"
+      ? []
+      : flagsFor(doc.flags, lang, model.defaultLanguage);
+  if (fileFlags.length > 0) {
+    sections.push({
+      id: "sec-flags",
+      title: "Flags on the file as a whole",
+      lines: fileFlags.flatMap((flag) => [`- ${flagWords(flag)}`, ""]),
+    });
+  }
+
   const attention = attentionOf(context, docs, views, lang);
   const out: string[] = [
     GENERATED_NOTE,

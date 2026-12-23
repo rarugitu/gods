@@ -40,7 +40,7 @@ This sheet is for the owner's review of the **English** text: every statement wi
 
 ## <a id="sec-domains"></a>Domains
 
-#### <a id="st-domain-trials"></a>`domain:trials`
+#### <a id="st--domain-trials"></a>`domain:trials`
 
 <strong>Domain: Trials</strong>
 

@@ -14,8 +14,10 @@ import { existsSync } from "node:fs";
 import { join, relative, sep } from "node:path";
 
 import { allDocs, docByKey, languagesOf, loadContent } from "./content.ts";
-import type { ContentDoc, ContentModel } from "./content.ts";
-import { listVolumes } from "./library.ts";
+import type { ContentDoc, ContentModel, Problem } from "./content.ts";
+import { libraryFromRoot } from "./content-rules-library.ts";
+import { PlanError } from "./plan.ts";
+import { LibraryError, listVolumes } from "./library.ts";
 import { renderClaimSheet } from "./review-claims.ts";
 import { renderLanguageSheet } from "./review-language.ts";
 import { openLibrary } from "./review-lookup.ts";
@@ -67,6 +69,14 @@ export function createContext(options: ReviewOptions): ReviewContext {
     glossaryHomes: glossaryHomes(model),
     volumes: new Map(),
   };
+  try {
+    context.volumeList = libraryFromRoot(options.root);
+  } catch (error) {
+    // Without the list, a volume serves only the sources it names itself.
+    if (!(error instanceof PlanError) && !(error instanceof LibraryError)) {
+      throw error;
+    }
+  }
   if (options.notice !== undefined) context.notice = options.notice;
   return context;
 }
@@ -173,7 +183,23 @@ export function renderSheet(
     : renderLanguageSheet(context, doc, lang, commandRoot);
 }
 
-/** True when the content could be read far enough to make sheets from it. */
+/**
+ * True when the content could be read far enough to make sheets from it:
+ * the languages are known, and the content files were read. (A fault in a
+ * data file stops the loader before it reads a single content file.)
+ */
 export function readable(model: ContentModel): boolean {
-  return model.languages.length > 0 && model.defaultLanguage !== "";
+  if (model.languages.length === 0 || model.defaultLanguage === "") {
+    return false;
+  }
+  return model.problems.length === 0 || allDocs(model).length > 0;
+}
+
+/**
+ * The problems of the format check that no sheet can show: those of files
+ * that could not be read at all, and of files that are not content files.
+ */
+export function problemsOnNoSheet(model: ContentModel): Problem[] {
+  const files = new Set(allDocs(model).map((doc) => doc.sourceFile));
+  return model.problems.filter((problem) => !files.has(problem.file));
 }

@@ -1097,10 +1097,61 @@ test("broken YAML is reported with its line", () => {
     /testus\.yaml:\d+: not valid YAML: .* \(a text that starts with \[, \{, \* or & must stand in quotes\)$/,
   );
 
+  // A tag turns a value into something the file does not show.
+  const tag = broken(TESTUS, swap("type: god\n", "type: !made-up god\n"));
+  assertOneProblem(
+    tag,
+    /^content\/gods\/testian\/testus\.yaml:5: not valid YAML: Unresolved tag: !made-up$/,
+  );
+
   const list = broken("content/pages/about.yaml", () => "- id: about\n");
   assert.deepEqual(list, [
     "content/pages/about.yaml: expected a map of keys and values, found a list",
   ]);
+});
+
+test("a key or a character that would vanish unseen is an error", () => {
+  // JavaScript does not keep this key in a map: without a check it would be
+  // dropped, and the file would pass with a line nobody reads.
+  const inside = broken(
+    TESTUS,
+    swap(
+      "name: { en: Testia, pl: Testia }\n    ref: testia",
+      "name: { en: Testia, pl: Testia, __proto__: Hidden }\n    ref: testia",
+    ),
+  );
+  assertOneProblem(
+    inside,
+    /testus\.yaml:\d+ relatives\[0\]\.name\.__proto__: unknown key "__proto__": this key cannot be used in a content file$/,
+  );
+  const top = broken(TESTUS, (text) => `${text}__proto__:\n  secret: yes\n`);
+  assertOneProblem(
+    top,
+    /testus\.yaml:\d+ __proto__: unknown key "__proto__": this key cannot be used in a content file$/,
+  );
+
+  // A control character is in no book and on no page; in a quote it could
+  // stand for the mark of a line-break hyphen.
+  const control = broken(
+    TESTUS,
+    swap(
+      "      en: Testus is the first of the sample gods and the keeper of the lamp of trials.",
+      '      en: "Testus is the first\\x01 of the sample gods and the keeper of the lamp of trials."',
+    ),
+  );
+  assert.equal(control.length, 1);
+  assert.match(
+    control[0] ?? "",
+    /testus\.yaml:\d+ summary\[0\]\.text\.en: the text holds the control character U\+0001: a text is made of letters, marks, spaces and line breaks$/,
+  );
+  const line = broken(
+    "content/pages/about.yaml",
+    swap("title:\n", 'note: "one\\u0085two"\ntitle:\n'),
+  );
+  assert.match(
+    line.join("\n"),
+    /about\.yaml:\d+ note: the text holds the control character U\+0085/,
+  );
 });
 
 test("every text of a language is present, or none", () => {
@@ -1263,6 +1314,16 @@ test("citations are checked against the sources list and the data file of source
   assertOneProblem(
     work,
     /domains\[0\]\.cites\[0\]\.work: unknown work "trails" of source "testament" \(sources\.yaml has: trials, lamps\)$/,
+  );
+
+  // A name every object of the language has is not a work of the source.
+  const inherited = broken(
+    TESTUS,
+    swap("        work: trials\n", "        work: constructor\n"),
+  );
+  assertOneProblem(
+    inherited,
+    /domains\[0\]\.cites\[0\]\.work: unknown work "constructor" of source "testament" \(sources\.yaml has: trials, lamps\)$/,
   );
 
   const noWork = broken(TESTUS, swap("        work: trials\n", ""));
@@ -1436,6 +1497,28 @@ test("relatives, variants and the template marks are checked", () => {
   assertOneProblem(
     ofVariant,
     /variants\[0\]\.of: "v2" is not the id of a claim, myth, symbol or relative of the main version/,
+  );
+
+  // A relative that belongs to a variant is not the main version: a variant
+  // that named it would be compared with its own sources, and the rule "the
+  // main version cites the highest-ranked source" would never fire.
+  const ofOwnRelative = broken(
+    TESTUS,
+    swap("    of: rel-protos\n", "    of: rel-nulla\n"),
+  );
+  assertOneProblem(
+    ofOwnRelative,
+    /variants\[1\]\.of: "rel-nulla" is a relative of the variant "mother-nulla", not of the main version: "of" names what the main version says$/,
+  );
+  const testus = sample.gods.get("testian/testus");
+  assert.ok(testus !== undefined);
+  assert.deepEqual(
+    variantTargets(testus, {
+      id: "mother-nulla",
+      of: "rel-nulla",
+      claims: testus.summary,
+    }),
+    [],
   );
 
   const variant = broken(
@@ -1618,6 +1701,17 @@ test("plain pages are checked", () => {
   assertOneProblem(
     heading,
     /home\.yaml:\d+ body\[1\]: a heading needs its "text"$/,
+  );
+
+  // The introduction to a mythology cannot be declared a page about the
+  // site: its sentences would need no citation.
+  const subject = broken(
+    "content/pages/intro-testian.yaml",
+    swap("subject: mythology\n", "subject: site\n"),
+  );
+  assertOneProblem(
+    subject,
+    /intro-testian\.yaml:6 subject: the introduction to a mythology is about mythology: a page with "place: pantheon" has "subject: mythology", so that every sentence of it is cited or carries a reason$/,
   );
 
   const place = broken(

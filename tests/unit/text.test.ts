@@ -81,6 +81,38 @@ test("letters, diacritics, capitals and words must agree exactly", () => {
   assert.ok(!found("Óðinn ok Þórr", "Odinn ok Thorr"));
 });
 
+test("a quote starts and ends with whole words", () => {
+  const page = "the immortal gods, who are un-\nknown to mortal men; 12 gods of the well-known hill";
+  assert.ok(found(page, "the immortal gods"));
+  assert.ok(found(page, "mortal men"));
+  // The same letters inside a longer word say something else.
+  assert.ok(!found(page, "mortal gods"), "the page says immortal");
+  assert.ok(!found(page, "the immortal god"), "the page says gods");
+  assert.ok(!found(page, "2 gods"), "digits are part of a word");
+  // A word broken at a line end is one word …
+  assert.ok(!found(page, "known to mortal men"), "the page says unknown");
+  assert.ok(found(page, "unknown to mortal men"));
+  assert.ok(found(page, "un-known to mortal men"));
+  // … a hyphen inside a line cannot be told from a dash, so it divides words.
+  assert.ok(found(page, "known hill"));
+  // A punctuation mark at either end of the quote is matched as it is.
+  assert.ok(found(page, "gods, who"));
+  assert.ok(found(page, "men;"));
+  assert.ok(found("«Biada mi!»", "Biada mi!"));
+  // Letters with their marks are words in every script.
+  assert.ok(!found("καὶ βωμὸν ἐρισθενέος", "ωμὸν ἐρισθενέος"));
+  assert.ok(!found("a\u0308b cd", "b cd"), "a combining mark belongs to its letter");
+});
+
+test("the mark for an optional hyphen cannot be written into a quote", () => {
+  assert.equal(normaliseForSearch(`im${OPTIONAL_HYPHEN}mortal`), "immortal");
+  assert.ok(!found("the immortal gods", `${OPTIONAL_HYPHEN}mortal gods`));
+  assert.ok(!found("the immortal gods", `the immortal god${OPTIONAL_HYPHEN}`));
+  // Handed to the pattern directly, it still opens no way round whole words.
+  assert.equal(findInNormalised("the immortal gods", `${OPTIONAL_HYPHEN}mortal gods`), -1);
+  assert.equal(findInNormalised(`im${OPTIONAL_HYPHEN}mortal gods`, "mortal gods"), -1);
+});
+
 test("a quote that is a pattern character is matched literally", () => {
   assert.ok(found("Is it so? (Yes.) [sic] a+b* 1.5", "(Yes.) [sic] a+b* 1.5"));
   assert.ok(!found("Is it so? Yes", "Is it so. Yes"));

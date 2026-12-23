@@ -35,7 +35,7 @@ This sheet is for the owner's review of the **English** text: every statement wi
 
 ## <a id="attention"></a>Needs your attention
 
-- ❔ **No verdict yet** for 12 statements: [`domain:lamps`](#st-domain-lamps), [`staff`](#st-staff), [`rel-testia`](#st-rel-testia), [`rel-protos`](#st-rel-protos), [`rel-nulla`](#st-rel-nulla), [`rel-mockish`](#st-rel-mockish), [`s3`](#st-s3), [`m1`](#st-m1), [`m2`](#st-m2), [`v1`](#st-v1), [`v2`](#st-v2), [`r1`](#st-r1).
+- ❔ **No verdict yet** for 12 statements: [`domain:lamps`](#st--domain-lamps), [`staff`](#st-staff), [`rel-testia`](#st-rel-testia), [`rel-protos`](#st-rel-protos), [`rel-nulla`](#st-rel-nulla), [`rel-mockish`](#st-rel-mockish), [`s3`](#st-s3), [`m1`](#st-m1), [`m2`](#st-m2), [`v1`](#st-v1), [`v2`](#st-v2), [`r1`](#st-r1).
 - ❔ **The pre-check has not run** (`glossary:mock-mountain`): its one statement has no verdict.
 
 4 statements to look at, the most serious first. Each links to its entry below.
@@ -44,7 +44,7 @@ This sheet is for the owner's review of the **English** text: every statement wi
 |---|---|---|
 | [`s2`](#st-s2)<br>Summary | He keeps the lamp on the <ins>Mock Mountain</ins><sup>→ glossary:mock-mountain</sup>, and his sister <ins>Testia</ins><sup>→ testian/testia</sup> counts the trials. | ⚠️ **Partly supported**, says the checker: The passage says that she counted the trials, not that she still does.<br>**Flag, answered** (checker, 2026-12-23): Is the present tense acceptable here? **Answer:** Yes, summaries are written in the present tense. |
 | [`s3`](#st-s3)<br>Summary | A Latin fragment calls the lamp <em>lucerna</em><sup>la</sup>. | Rests only on **our own translation** of the source |
-| [`other-name:1`](#st-other-name-1)<br>Names | Other spelling: Probus (`la`, Latin) | **No quoted passage** for 1 citation |
+| [`other-name:1`](#st--other-name-1)<br>Names | Other spelling: Probus (`la`, Latin) | **No quoted passage** for 1 citation |
 | [`s4`](#st-s4)<br>Summary | The Mockish people knew him too: see <ins>the Mockish Testus</ins><sup>→ mockish/testus</sup>. | **Exempt** from citation: Navigation. The pairing itself is cited under the relatives. |
 
 ## <a id="sec-names"></a>Names
@@ -55,7 +55,7 @@ This sheet is for the owner's review of the **English** text: every statement wi
 
 Name forms that carry a citation:
 
-#### <a id="st-other-name-1"></a>`other-name:1`
+#### <a id="st--other-name-1"></a>`other-name:1`
 
 <strong>Other spelling: Probus (`la`, Latin)</strong>
 
@@ -67,7 +67,7 @@ Name forms that carry a citation:
 
 ## <a id="sec-domains"></a>Domains
 
-#### <a id="st-domain-trials"></a>`domain:trials`
+#### <a id="st--domain-trials"></a>`domain:trials`
 
 <strong>Domain: Trials</strong>
 
@@ -79,7 +79,7 @@ Name forms that carry a citation:
 
 ✅ **Checker: supported** (2026-12-23).
 
-#### <a id="st-domain-lamps"></a>`domain:lamps`
+#### <a id="st--domain-lamps"></a>`domain:lamps`
 
 <strong>Domain: Lamps</strong>
 
@@ -366,7 +366,7 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 - **Term:** Mock Mountain
 - **Other spellings:** mons fictus (`la`, Latin)
 
-#### <a id="g-mock-mountain-g1"></a>`g1`
+#### <a id="g-mock-mountain--g1"></a>`g1`
 
 <strong>The Mock Mountain is where <ins>Testus</ins><sup>→ testian/testus</sup> keeps the lamp of trials.</strong>
 

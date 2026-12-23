@@ -39,6 +39,7 @@ import {
   SHEET_FOLDERS,
   createContext,
   planSheets,
+  problemsOnNoSheet,
   readable,
   renderSheet,
 } from "../lib/review.ts";
@@ -180,6 +181,9 @@ export function main(
   );
   for (const error of plan.errors) err(error);
   if (plan.errors.length > 0) return 1;
+  // With --all, a file that cannot be read gets no sheet. That must not pass
+  // for "every file has its sheet": the run says so and fails.
+  const unseen = args.all ? problemsOnNoSheet(model) : [];
 
   // The commands a sheet prints name the root the way this run was given it.
   const commandRoot = args.root === null ? "" : ` --root ${args.root}`;
@@ -234,6 +238,12 @@ export function main(
       }
     }
   }
+  for (const problem of unseen) err(formatProblem(problem));
+  if (unseen.length > 0) {
+    err(
+      `review sheets: ${unseen.length === 1 ? "1 problem of the format check is" : `${unseen.length} problems of the format check are`} on no sheet, because the file could not be read: run node tools/content/validate.ts`,
+    );
+  }
   if (args.check) {
     if (stale > 0) {
       err(
@@ -242,12 +252,12 @@ export function main(
       return 1;
     }
     out(`review sheets: ${plan.sheets.length} up to date`);
-    return 0;
+    return unseen.length > 0 ? 1 : 0;
   }
   out(
     `review sheets: ${plan.sheets.length} made, ${written} written, ${plan.sheets.length - written} unchanged`,
   );
-  return 0;
+  return unseen.length > 0 ? 1 : 0;
 }
 
 if (import.meta.main) {

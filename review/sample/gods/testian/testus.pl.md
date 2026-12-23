@@ -99,20 +99,20 @@ Each citation of the page once, as the English and the Polish page print it.
 
 | English | Polish |
 |---|---|
-| *Ballada o próbach* stanza 1, trans. Tłumacz | *Ballada o próbach* strofa 1, przeł. Tłumacz |
-| Testor, *The Trials* 1, trans. Translator | Testor, *Próby* 1, przeł. Translator |
-| Testor, *The Trials* 2, trans. Translator | Testor, *Próby* 2, przeł. Translator |
+| *Ballada o próbach* stanza 1, trans. Tłumacz | *Ballada o próbach* strofa 1, tłum. Tłumacz |
+| Testor, *The Trials* 1, trans. Translator | Testor, *Próby* 1, tłum. Translator |
+| Testor, *The Trials* 2, trans. Translator | Testor, *Próby* 2, tłum. Translator |
 | Mock, *Handbook of Invented Gods* entry "Testus" | Mock, *Handbook of Invented Gods* hasło „Testus” |
 | *Fragmenta ficta* 1 (our translation) | *Fragmenta ficta* 1 (przekład własny) |
-| Testor, *The Lamps* 1–2, trans. Translator | Testor, *Lampy* 1–2, przeł. Translator |
-| Testor, *The Lamps* 2, trans. Translator | Testor, *Lampy* 2, przeł. Translator |
-| Testor, *The Lamps* 3, trans. Translator | Testor, *Lampy* 3, przeł. Translator |
+| Testor, *The Lamps* 1–2, trans. Translator | Testor, *Lampy* 1–2, tłum. Translator |
+| Testor, *The Lamps* 2, trans. Translator | Testor, *Lampy* 2, tłum. Translator |
+| Testor, *The Lamps* 3, trans. Translator | Testor, *Lampy* 3, tłum. Translator |
 
 ## <a id="sec-quotes"></a>Quotes shown on the Polish page
 
 #### <a id="quote-1"></a>Quote 1, on [`s1`](#st-s1)
 
-Testor, *Próby* 1, przeł. Translator<br>source `testament` · rank 1 · group A · volume `testament-1` · [scan page 1](https://archive.org/details/testament00test/page/n1/mode/1up) (printed 1)
+Testor, *Próby* 1, tłum. Translator<br>source `testament` · rank 1 · group A · volume `testament-1` · [scan page 1](https://archive.org/details/testament00test/page/n1/mode/1up) (printed 1)
 
 **Our own translation**, marked as ours on the page. The passage as the library has it:
 
@@ -126,7 +126,7 @@ Shown on the Polish page:
 
 #### <a id="quote-2"></a>Quote 2, on [`s1`](#st-s1)
 
-*Ballada o próbach* strofa 1, przeł. Tłumacz<br>source `ballad` · rank 2 · group A · volume `ballad-1` · [scan page 0](https://polona.pl/item-view/00000000-0000-4000-8000-000000000001?page=0) (printed 1)
+*Ballada o próbach* strofa 1, tłum. Tłumacz<br>source `ballad` · rank 2 · group A · volume `ballad-1` · [scan page 0](https://polona.pl/item-view/00000000-0000-4000-8000-000000000001?page=0) (printed 1)
 
 Shown **in other words than the library's text has**: modern spelling, a changed name in square brackets, or a recognition error corrected against the page image. The words that differ are bold.
 
@@ -183,7 +183,7 @@ The same in every language: mons fictus (`la`, Latin).
 
 |   | English | Polish |
 |---|---|---|
-| <a id="g-mock-mountain-g1"></a>`g1` | The Mock Mountain is where <ins>Testus</ins><sup>→ testian/testus</sup> keeps the lamp of trials. | Góra Atrap to miejsce, w którym <ins>Testus</ins><sup>→ testian/testus</sup> strzeże lampy prób. |
+| <a id="g-mock-mountain--g1"></a>`g1` | The Mock Mountain is where <ins>Testus</ins><sup>→ testian/testus</sup> keeps the lamp of trials. | Góra Atrap to miejsce, w którym <ins>Testus</ins><sup>→ testian/testus</sup> strzeże lampy prób. |
 
 ## <a id="approval"></a>Approval
 

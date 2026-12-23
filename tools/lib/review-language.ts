@@ -35,6 +35,7 @@ import {
   approvalText,
   carriedEntries,
   citationFacts,
+  citationWords,
   citeView,
   docTitle,
   domainLabel,
@@ -254,6 +255,41 @@ function sentenceRow(
   ];
 }
 
+/**
+ * The notes of the language check on what has no sentence row: a domain, a
+ * symbol, a relative, and the file as a whole. Every one is printed, and the
+ * open ones are listed at the top of the sheet.
+ */
+function otherNoteLines(
+  views: readonly StatementView[],
+  item: ContentDoc,
+  base: string,
+  lang: string,
+  tally: Tally,
+): string[] {
+  const lines: string[] = [];
+  for (const view of views) {
+    if (view.citable.kind === "claim") continue;
+    const what = `${code(view.citable.ref)} (${escapeMarkdown(view.where)})`;
+    const here = link(code(view.citable.ref), `#${view.anchor}`);
+    flagsFor(statementFlags(view.citable), lang, base).forEach((flag, i) => {
+      lines.push(
+        `- ${i === 0 ? anchor(view.anchor) : ""}${what}: ${flagWords(flag)}`,
+      );
+      if (flag.status === "open") {
+        tally.notes.push(`${here}: ${flagWords(flag)}`);
+      }
+    });
+  }
+  // The record of an image prints its notes in the section of the image.
+  if (item.fileType !== "image") {
+    for (const flag of flagsFor(item.flags, lang, base)) {
+      lines.push(`- The file as a whole: ${flagWords(flag)}`);
+    }
+  }
+  return lines;
+}
+
 function sentenceTables(
   context: ReviewContext,
   views: readonly StatementView[],
@@ -448,6 +484,15 @@ export function renderLanguageSheet(
         "",
       );
     }
+    const others = otherNoteLines(views, item, base, lang, tally);
+    if (others.length > 0) {
+      body.push(
+        "Notes of the language check on names, labels and the file:",
+        "",
+        ...others,
+        "",
+      );
+    }
     if (isMain && views.some((view) => view.citable.kind === "claim")) {
       open("sec-sentences", "Sentences");
     }
@@ -628,6 +673,11 @@ export function renderLanguageSheet(
   if (tally.gaps > 0) {
     notes.push(
       `${ICON.warn} **${plural(tally.gaps, "text")} without a ${escapeMarkdown(name)} form**: each is marked "no ${escapeMarkdown(name)} text" below.`,
+    );
+  }
+  if (citations.length > 0 && citationWords(model, lang).from !== lang) {
+    notes.push(
+      `${ICON.warn} **The site has no interface texts in ${escapeMarkdown(name)} yet**: the citations below print the words for "translated by" and "our translation" in another language. They are not part of this file.`,
     );
   }
   notes.push(...tally.notes);

@@ -129,14 +129,60 @@ function locateIn(
   return { line: position.line, column: position.col };
 }
 
-/** Brings every string of a parsed value into the stored form (see `normaliseText`). */
-function normaliseStrings(value: unknown): unknown {
-  if (typeof value === "string") return normaliseText(value);
-  if (Array.isArray(value)) return value.map(normaliseStrings);
+/** A key that JavaScript would not store as a key of a map. */
+const PROTOTYPE_KEY = "__proto__";
+
+/**
+ * Characters no text of the site holds: the control characters, but for the
+ * line break and the tab. YAML only lets them in through an escape.
+ */
+// eslint-disable-next-line no-control-regex
+const CONTROL_CHARACTER = /[\u0000-\u0008\u000b-\u001f\u007f-\u009f]/u;
+
+interface Fault {
+  path: PathSegment[];
+  message: string;
+}
+
+/**
+ * Brings every string of a parsed value into the stored form (see
+ * `normaliseText`), and lists what no content file may hold: a control
+ * character in a text, and the one key that would vanish without a word.
+ */
+function normaliseStrings(
+  value: unknown,
+  path: PathSegment[],
+  faults: Fault[],
+): unknown {
+  if (typeof value === "string") {
+    const text = normaliseText(value);
+    const control = CONTROL_CHARACTER.exec(text);
+    if (control !== null) {
+      const point = (control[0].codePointAt(0) ?? 0)
+        .toString(16)
+        .toUpperCase()
+        .padStart(4, "0");
+      faults.push({
+        path,
+        message: `the text holds the control character U+${point}: a text is made of letters, marks, spaces and line breaks`,
+      });
+    }
+    return text;
+  }
+  if (Array.isArray(value)) {
+    return value.map((item, i) => normaliseStrings(item, [...path, i], faults));
+  }
   if (typeof value === "object" && value !== null) {
     const out: Record<string, unknown> = {};
     for (const [key, item] of Object.entries(value)) {
-      out[key] = normaliseStrings(item);
+      if (key === PROTOTYPE_KEY) {
+        faults.push({
+          path: [...path, key],
+          message: `unknown key "${key}": this key cannot be used in a content file`,
+        });
+        continue;
+      }
+      out[key] = normaliseStrings(item, [...path, key], faults);
     }
     return out;
   }
@@ -189,9 +235,24 @@ export function readYaml(
     }
     return none;
   }
+  // A warning of the parser is a value that was not read as written (a tag
+  // the format does not know, say): strict means that this is a problem too.
+  for (const warning of document.warnings) {
+    const position = counter.linePos(warning.pos[0]);
+    problems.push({
+      file,
+      line: position.line,
+      column: position.col,
+      path: "",
+      code: "yaml",
+      message: `not valid YAML: ${warning.message}`,
+    });
+  }
+  if (document.warnings.length > 0) return none;
   let value: unknown;
+  const faults: Fault[] = [];
   try {
-    value = normaliseStrings(document.toJS({ maxAliasCount: 0 }));
+    value = normaliseStrings(document.toJS({ maxAliasCount: 0 }), [], faults);
   } catch (error) {
     problems.push({
       file,
@@ -199,6 +260,26 @@ export function readYaml(
       code: "yaml",
       message: `not valid YAML: ${error instanceof Error ? error.message : String(error)} (anchors and aliases are not used in content files)`,
     });
+    return none;
+  }
+  if (faults.length > 0) {
+    for (const fault of faults) {
+      const position = locateIn(document, counter, fault.path);
+      const problem: Problem = {
+        file,
+        path: pathText(fault.path),
+        code:
+          fault.path[fault.path.length - 1] === PROTOTYPE_KEY
+            ? "unknown-key"
+            : "shape",
+        message: fault.message,
+      };
+      if (position !== undefined) {
+        problem.line = position.line;
+        problem.column = position.column;
+      }
+      problems.push(problem);
+    }
     return none;
   }
   return {

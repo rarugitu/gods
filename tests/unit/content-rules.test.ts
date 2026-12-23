@@ -550,6 +550,25 @@ const CASES: Case[] = [
     },
   },
   {
+    name: "a quote that starts and ends inside longer words of the page",
+    code: "quote-not-found",
+    file: TESTUS,
+    severity: "error",
+    message:
+      /is not in the stored text of "testament-1" \(cited: scan page 2\); scan page 2 \(printed 2\) has these letters only as part of longer words: "his hand Testus bore a checkered staff"; a quote starts and ends with a whole word$/,
+    breakIt: (root) => {
+      // "is hand … a checkered staff": the letters of the page, not its words.
+      edit(
+        root,
+        TESTUS,
+        swap(
+          "- text: In his hand Testus bore a checkered staff.",
+          "- text: is hand Testus bore a checkered staf",
+        ),
+      );
+    },
+  },
+  {
     name: "a quote that stands on another scan page than the cited one",
     code: "quote-wrong-page",
     file: TESTUS,
@@ -602,6 +621,26 @@ const CASES: Case[] = [
         swap(
           "- text: Protos begat them both before the first trial was run.",
           "- text: before the first trial was run. In his hand Testus bore a checkered staff.",
+        ),
+      );
+    },
+  },
+  {
+    name: "a quote across a page break that names one page of its own",
+    code: "quote-split-pages",
+    file: TESTUS,
+    severity: "error",
+    message:
+      /runs over the page break between scan pages 1 and 2 of "testament-1", but the quote names scan page 1 alone: name both pages in the citation, or cite it as two quotes$/,
+    path: "relatives[1].cites[0].quotes[0]",
+    breakIt: (root) => {
+      // The citation names both pages, but the quote says it is on one.
+      edit(
+        root,
+        TESTUS,
+        swap(
+          "        pages: [1]\n        quotes:\n          - text: Protos begat them both before the first trial was run.",
+          "        pages: [1, 2]\n        quotes:\n          - text: before the first trial was run. In his hand Testus bore a checkered staff.\n            page: 1",
         ),
       );
     },
@@ -1942,11 +1981,14 @@ test("the quote check ignores what the library's search ignores, and nothing els
     ),
   );
   assert.deepEqual(findingsOf(run(root), "quote-not-found", TESTUS), []);
-  // A missing word, a changed letter, a changed mark: each is not found.
+  // A missing word, a changed letter, a changed mark, a word cut short at
+  // either end: each is not found.
   for (const altered of [
     "In his hand Testus bore a staff.",
     "In his hand Testus bore a chequered staff.",
     "In his hand Testus bore a checkered staff!",
+    "n his hand Testus bore a checkered staff.",
+    "his hand Testus bore a check",
   ]) {
     const broken = copyOfSample();
     edit(

@@ -437,8 +437,8 @@ test("a split quote is accepted only at the foot of one page and the head of the
     [],
   );
 
-  // A first word that only stands SOMEWHERE on the first page: the search
-  // of the library reports a split, the content rule does not accept it.
+  // A first word that only stands SOMEWHERE on the first page: neither the
+  // search of the library nor the content rule takes that for a split.
   const far = memoryLibrary([
     {
       id: "book",
@@ -455,7 +455,7 @@ test("a split quote is accepted only at the foot of one page and the head of the
     },
   ]).load("book");
   const altered = "Testia a green spark lit the lamp again.";
-  assert.equal(findQuote(far, altered, { allowSplit: true }).length, 1);
+  assert.deepEqual(findQuote(far, altered, { allowSplit: true }), []);
   assert.deepEqual(splitMatches(far, altered), []);
   assert.deepEqual(
     splitMatches(far, "So it was told a green spark lit the lamp again."),

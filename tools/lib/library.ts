@@ -364,18 +364,22 @@ export interface QuoteOptions extends LibraryOptions {
   /** Search pages with this language tag only. */
   lang?: string;
   /**
-   * Also report a quote that starts on one page and ends on the next page of
-   * the same language (see `QuoteMatch.kind`). Off by default.
+   * Also report a quote that starts at the foot of one page and ends at the
+   * head of the next page of the same language (see `QuoteMatch.kind`). Off
+   * by default.
    */
   allowSplit?: boolean;
 }
 
 export interface QuoteMatch {
   /**
-   * `page`: the whole quote stands on one page. `split`: its first words are
-   * on one page and the rest on the next page with the same language tag;
-   * anything may stand between the two parts (page headings, notes), so a
-   * split match is weaker evidence and is reported only on request.
+   * `page`: the whole quote stands on one page. `split`: its first words
+   * are the last words of one page and the rest are the first words of the
+   * next page with the same language tag. Between the two parts may stand
+   * only lines without a lower-case letter (page numbers, running heads in
+   * capitals, sheet marks): a line of running text or of a note cannot be
+   * told from words the quote leaves out. A split match is still weaker
+   * evidence than one run of words, and is reported only on request.
    */
   kind: "page" | "split";
   /** Scan page indexes: one for `page`, two for `split`. */
@@ -433,24 +437,90 @@ export function findQuote(
     }
   }
   if (matches.length > 0 || options.allowSplit !== true) return matches;
+  return splitMatchesIn(pages, wanted, options.page);
+}
 
-  // Split search: every break between two words of the quote is tried, the
-  // longest first part first. The second part must be on the next page with
-  // the same language tag, at most `SPLIT_REACH` scan pages further on.
-  const parts: { head: string; first: RegExp; second: RegExp }[] = [];
-  for (let i = wanted.length - 2; i > 0; i--) {
-    if (wanted.charAt(i) !== " ") continue;
-    const head = wanted.slice(0, i);
-    parts.push({
+const LOWER_CASE = /\p{Ll}/u;
+const WORD = /[\p{L}\p{M}\p{N}]/u;
+
+/**
+ * The text of a page in the compared form, as it is and without the lines
+ * at one of its edges that hold no lower-case letter: page numbers, running
+ * heads in capitals, sheet marks. Only such lines may stand between the two
+ * parts of a split quote.
+ */
+function edgeTexts(page: Page, edge: "foot" | "head"): string[] {
+  const lines = page.text.split("\n");
+  const body = [...lines];
+  if (edge === "foot") {
+    while (body.length > 0 && !LOWER_CASE.test(body[body.length - 1] ?? ""))
+      body.pop();
+  } else {
+    while (body.length > 0 && !LOWER_CASE.test(body[0] ?? "")) body.shift();
+  }
+  const texts = [normalisedPage(page)];
+  if (body.length !== lines.length)
+    texts.push(normaliseForSearch(body.join("\n")));
+  return texts;
+}
+
+function matchesOf(
+  text: string,
+  pattern: RegExp,
+): { start: number; end: number }[] {
+  const all = new RegExp(pattern.source, "gu");
+  const out: { start: number; end: number }[] = [];
+  for (;;) {
+    const match = all.exec(text);
+    if (match === null) break;
+    out.push({ start: match.index, end: match.index + match[0].length });
+    all.lastIndex = match.index + 1;
+  }
+  return out;
+}
+
+/**
+ * The split search. The quote may break between any two of its words, also
+ * after a punctuation mark; the longest first part is tried first. The
+ * first part must END its page and the second must START the next page
+ * with the same language tag, at most `SPLIT_REACH` scan pages further on
+ * (see `edgeTexts` for what may stand between them). Two parts that are
+ * merely somewhere on the two pages are no match: a changed quote meets
+ * that by chance.
+ */
+function splitMatchesIn(
+  pages: readonly Page[],
+  wanted: string,
+  firstPage: number | undefined,
+): QuoteMatch[] {
+  const cuts: { head: string; first: RegExp; second: RegExp }[] = [];
+  for (let i = wanted.length - 1; i > 0; i--) {
+    const here = wanted.charAt(i);
+    const before = wanted.charAt(i - 1);
+    let head: string;
+    let tail: string;
+    if (here === " ") {
+      head = wanted.slice(0, i);
+      tail = wanted.slice(i + 1);
+    } else if (before === " " || (WORD.test(before) && WORD.test(here))) {
+      continue;
+    } else {
+      // White space next to a punctuation mark is not in the compared form.
+      head = wanted.slice(0, i);
+      tail = wanted.slice(i);
+    }
+    if (!WORD.test(head) || !WORD.test(tail)) continue;
+    cuts.push({
       head,
       first: quotePattern(head),
-      second: quotePattern(wanted.slice(i + 1)),
+      second: quotePattern(tail),
     });
   }
+  const matches: QuoteMatch[] = [];
   for (let p = 0; p < pages.length; p++) {
     const first = pages[p];
     if (first === undefined) continue;
-    if (options.page !== undefined && first.index !== options.page) continue;
+    if (firstPage !== undefined && first.index !== firstPage) continue;
     const second = pages
       .slice(p + 1, p + 1 + SPLIT_REACH)
       .find(
@@ -459,10 +529,16 @@ export function findQuote(
           candidate.index - first.index <= SPLIT_REACH,
       );
     if (second === undefined) continue;
-    const firstText = normalisedPage(first);
-    const secondText = normalisedPage(second);
-    const part = parts.find(
-      (c) => c.first.test(firstText) && c.second.test(secondText),
+    const feet = edgeTexts(first, "foot");
+    const heads = edgeTexts(second, "head");
+    const part = cuts.find(
+      (cut) =>
+        feet.some((foot) =>
+          matchesOf(foot, cut.first).some((match) => match.end === foot.length),
+        ) &&
+        heads.some((head) =>
+          matchesOf(head, cut.second).some((match) => match.start === 0),
+        ),
     );
     if (part !== undefined) {
       matches.push({
@@ -474,6 +550,19 @@ export function findQuote(
     }
   }
   return matches;
+}
+
+/**
+ * Finds a quote that runs over a page break, whether or not it also stands
+ * whole on some page: the same search `findQuote` makes with `allowSplit`
+ * when it finds no whole match.
+ */
+export function findSplitQuote(volume: Volume, quote: string): QuoteMatch[] {
+  const wanted = normaliseForSearch(quote);
+  if (wanted === "") {
+    throw new LibraryError("the quote is empty");
+  }
+  return splitMatchesIn(volume.pages, wanted, undefined);
 }
 
 // ---------------------------------------------------------------------------

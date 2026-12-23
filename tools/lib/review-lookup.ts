@@ -22,8 +22,9 @@ import type { ScanAddress, ScanPageLink } from "./scan-links.ts";
  * - `cited-page`: the passage stands word for word on a scan page the
  *   citation names.
  * - `elsewhere`: it is in the volume, but on other scan pages.
- * - `split`: it starts on one page and ends on the next. Weaker evidence:
- *   page headings and notes stand between the two parts.
+ * - `split`: its first words end one page and the rest start the next
+ *   (only page numbers and running heads between them). Weaker evidence
+ *   than one run of words. The same search as the content check makes.
  * - `not-found`: it is not in the stored text of the volume.
  * - `from-image`: the volume has no recognised text; the words were read
  *   from the page image and no script can find them.
@@ -41,7 +42,11 @@ export interface QuoteLookup {
   state: LookupState;
   /** The scan pages the passage was found on. */
   pages: number[];
-  /** For `split`: true when it starts on a cited page. */
+  /**
+   * For `split`: true when the citation names both pages and the quote does
+   * not name one page of its own, which is when the content check accepts
+   * the quote.
+   */
   onCitedPage?: boolean;
   /** Why it could not be checked, or what else is wrong. */
   detail?: string;
@@ -199,7 +204,7 @@ export function lookUpQuote(
       return {
         state: "split",
         pages: split.pages,
-        onCitedPage: expected.includes(split.pages[0] ?? -1),
+        onCitedPage: split.pages.every((page) => expected.includes(page)),
         ...marked,
       };
     }

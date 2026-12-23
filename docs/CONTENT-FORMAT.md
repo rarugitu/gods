@@ -45,10 +45,11 @@ Three things follow, and the format check enforces them: no pantheon may have th
 
 - YAML 1.2. `no`, `yes` and `on` are ordinary words, and a date such as `2026-12-23` is text.
 - Put a text in quotes when it starts with `[`, `{`, `*`, `"`, `'` or `&`, when it holds `: ` or ` #`, and when it is only digits (`passage: "453"`). A sentence that starts with a reference is the usual case: `en: "[[testia|Testia]] counts the trials."`
-- Anchors and aliases (`&name`, `*name`) are not used.
+- Anchors and aliases (`&name`, `*name`) are not used. Neither are tags (`!name`): a value is what it looks like.
 - A key appears once in a map. Unknown keys are errors.
 - An empty list is an error: leave the key out when there is nothing to list.
 - Every text is stored in Unicode form NFC, without white space at its ends. The loader brings texts into that form, so trailing spaces never matter.
+- A text holds no control character (YAML lets one in only through an escape such as `"\x01"`). Line breaks and tabs are the exception.
 - Comments (`# …`) are welcome. Nothing reads them.
 
 ## 4. Data files
@@ -261,7 +262,7 @@ What is stored and what is derived:
 
 **Quotes** do two jobs:
 
-1. **Evidence.** `text` is the passage the claim rests on, word for word as the *stored* text of the volume has it, recognition errors included. The quote check finds it in the library; the review sheet shows it next to the claim. Line breaks and runs of spaces in it do not matter. A quote without `shown` is evidence only and never appears on the site.
+1. **Evidence.** `text` is the passage the claim rests on, word for word as the *stored* text of the volume has it, recognition errors included. The quote check finds it in the library; the review sheet shows it next to the claim. Line breaks and runs of spaces in it do not matter. It starts and ends with a whole word of the page: letters cut out of longer words ("mortal gods" from "immortal gods") are not a quote. A quote without `shown` is evidence only and never appears on the site.
 2. **Shown quotes.** `shown` names the languages whose pages print the quote, and in which words:
 
 | Case | Written as |
@@ -379,7 +380,7 @@ Rules the format check enforces:
 
 - **Ids.** The ids of claims, myths, variants, symbols and relatives share one space in the file and are unique in it. A statement is addressed as *file key* + *id* (`testian/testus` `s1`); a domain as `domain:<id>`.
 - **Relatives.** `name` is always given, so the page reads the same before and after the relative gets a page. When `ref` leads to a file that exists, the name must be that file's main name in each language. `ref` is a god or group page or a glossary entry.
-- **Variants.** `of` names something of the main version: not a variant, not a claim inside one. "The main version cites the highest-ranked source" is then a comparison of two sets of citations: those of what `of` names (for a myth, all its claims) and those of the variant's own claims and of the relatives marked with it. The loader gives both sets (`variantTargets`, `variantStatements`, `bestRank`).
+- **Variants.** `of` names something of the main version: not a variant, not a claim inside one, not a relative marked with a `variant`. "The main version cites the highest-ranked source" is then a comparison of two sets of citations: those of what `of` names (for a myth, all its claims) and those of the variant's own claims and of the relatives marked with it. The loader gives both sets (`variantTargets`, `variantStatements`, `bestRank`).
 - **Family trees** (phase 2) read `relatives`: the entries without `variant` are the main line, those with one are the other versions, each with its source.
 - **The page template** is: `original`, `otherNames`, `domains`, `symbols`, `relatives`, `myths`, `variants`, `image`, and the `sections` its pantheon lists in `pantheons.yaml`. `name` and `summary` are always needed. A part is either filled or listed in `notKnown`, never both; a part that is neither is *missing* and the page is not done (`templateStatus`). The site prints "not known from the sources" for a part listed in `notKnown`.
 - A Roman page with one line that points to the Greek page is a claim with a reference, cited or `exempt` as the content guide says.
@@ -489,7 +490,7 @@ approvals: { … }
 **`subject` decides whether citations are needed.** It is a field, not a list in the code:
 
 - `subject: site`: the page is about the site itself (about, privacy, home, "not found"). Its sentences need neither `cites` nor `exempt`.
-- `subject: mythology`: every sentence is a claim like any other, with `cites` or `exempt`. The introductions to the mythologies are of this kind.
+- `subject: mythology`: every sentence is a claim like any other, with `cites` or `exempt`. The introductions to the mythologies are of this kind: the format check refuses a page with `place: pantheon` and another subject.
 
 The sentences of a plain page are claims too, each with its id, so that they are translated and reviewed one by one.
 

@@ -518,7 +518,7 @@ export function citationParts(
   const title = localise(labels.title, lang);
   if (title !== undefined) parts.title = title;
   const work =
-    cite.work === undefined
+    cite.work === undefined || !Object.hasOwn(labels.works, cite.work)
       ? undefined
       : localise(labels.works[cite.work]?.title, lang);
   if (work !== undefined) parts.work = work;
@@ -575,14 +575,16 @@ export function bestRank(
 /**
  * The statements of the main version that a variant differs from: the one
  * claim, symbol or relative its `of` names, or every claim of the myth it
- * names.
+ * names. A relative that belongs to a variant is not of the main version.
  */
 export function variantTargets(
   page: LoadedGodPage,
   variant: Variant,
 ): Citable[] {
   const all = citables(page).filter(
-    (citable) => !citable.where.startsWith("variant:"),
+    (citable) =>
+      !citable.where.startsWith("variant:") &&
+      !(citable.kind === "relative" && citable.item.variant !== undefined),
   );
   const myth = (page.myths ?? []).find((item) => item.id === variant.of);
   if (myth !== undefined)

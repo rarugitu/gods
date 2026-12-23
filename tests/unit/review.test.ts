@@ -7,6 +7,7 @@ import assert from "node:assert/strict";
 import {
   cpSync,
   existsSync,
+  mkdirSync,
   mkdtempSync,
   readFileSync,
   readdirSync,
@@ -241,6 +242,36 @@ test("a sheet's anchors are unique, and its links lead somewhere", () => {
   }
 });
 
+test("ids that read alike still get anchors of their own", () => {
+  // A claim may be called "domain-trials" or "original": the domain
+  // "trials" and the original form of the name have refs that read the same
+  // once the colon is gone. A link at the top must lead to the right one.
+  const root = copyOfSample();
+  edit(root, TESTUS, (text) =>
+    text
+      .replace("  - id: s3\n", "  - id: domain-trials\n")
+      .replace("  - id: s4\n", "  - id: original\n"),
+  );
+  const context = contextOf(root);
+  assert.deepEqual(context.model.problems, []);
+  for (const lang of ["en", "pl"]) {
+    const sheet = renderSheet(context, docOf(context, "testian/testus"), lang);
+    const anchors = [...sheet.matchAll(/<a id="([^"]+)"><\/a>/gu)].map(
+      (match) => match[1] ?? "",
+    );
+    assert.deepEqual(
+      anchors.filter((anchor, i) => anchors.indexOf(anchor) !== i),
+      [],
+      `${lang}: an anchor is used twice`,
+    );
+  }
+  const english = renderSheet(context, docOf(context, "testian/testus"), "en");
+  assert.match(english, /<a id="st-domain-trials"><\/a>/u);
+  assert.match(english, /<a id="st--domain-trials"><\/a>/u);
+  assert.match(english, /<a id="st-original"><\/a>/u);
+  assert.match(english, /<a id="st--other-name-1"><\/a>/u);
+});
+
 // ---------------------------------------------------------------------------
 // The claim sheet
 
@@ -319,7 +350,7 @@ test("what needs the owner's attention stands first, the most serious first", ()
   assert.match(s2, /\[`s2`\]\(#st-s2\)/u, "the row links to the entry");
   // Not supported, then our own translation, then no quote, then exempt.
   const rows = top.slice(top.indexOf("| Statement |"));
-  const order = ["s2", "s3", "other-name-1", "s4"].map((ref) =>
+  const order = ["s2", "s3", "-other-name-1", "s4"].map((ref) =>
     rows.indexOf(`](#st-${ref})`),
   );
   assert.ok(order.every((index) => index !== -1));
@@ -328,7 +359,7 @@ test("what needs the owner's attention stands first, the most serious first", ()
     [...order].sort((a, b) => a - b),
   );
   assert.match(row(top, "s3"), /Rests only on \*\*our own translation\*\*/u);
-  assert.match(row(top, "other-name-1"), /\*\*No quoted passage\*\*/u);
+  assert.match(row(top, "-other-name-1"), /\*\*No quoted passage\*\*/u);
   assert.match(row(top, "s4"), /\*\*Exempt\*\* from citation: Navigation\./u);
   // The counts at the top agree.
   assert.match(sheet, /0 partly supported · 1 not supported/u);
@@ -364,6 +395,26 @@ test("a quote that is not in the stored text is shown as failing, never hidden",
     sheet,
     /15 found word for word on the cited scan page, ⚠️ \*\*1 not\*\*/u,
   );
+});
+
+test("a quote stitched from words of two pages is not shown as found across a page break", () => {
+  const root = copyOfSample();
+  // "Testia his sister" is on scan page 1 and "bore a checkered staff." on
+  // scan page 2 of the invented book; the book never says this sentence.
+  edit(root, TESTUS, (text) =>
+    text.replace(
+      "        pages: [1]\n        quotes:\n          - text: Testia his sister counted the trials, and none was lost.",
+      "        pages: [1, 2]\n        quotes:\n          - text: Testia his sister bore a checkered staff.",
+    ),
+  );
+  const s2 = entry(sheetOf(root, "testian/testus", "en"), "s2");
+  assert.match(s2, /> Testia his sister bore a checkered staff\./u);
+  assert.match(
+    s2,
+    /❌ \*\*Not found\*\* in the stored text of `testament-1`\./u,
+  );
+  assert.doesNotMatch(s2, /across a page break/u);
+  assert.doesNotMatch(s2, /✅ Found/u);
 });
 
 test("a quote found on another page than the cited one is reported", () => {
@@ -404,6 +455,49 @@ test("a citation of a volume that is not in the library cannot be checked, and s
   assert.match(row(section(sheet, "attention"), "r1"), /Could not be checked/u);
   // The format check's own report of the file is on the sheet too.
   assert.match(section(sheet, "attention"), /❌ \*\*The format check reports/u);
+});
+
+test("the sheet warns of a volume that does not serve the source exactly where the content check fails", () => {
+  // A volume of another source: the check fails, and the sheet says so.
+  const wrong = copyOfSample();
+  edit(wrong, TESTUS, (text) =>
+    text.replace(
+      "        volume: fragmenta-1\n",
+      "        volume: handbook-1\n",
+    ),
+  );
+  assert.match(
+    row(section(sheetOf(wrong, "testian/testus", "en"), "attention"), "s3"),
+    /⚠️ Volume `handbook-1` is not a scan of source `fragmenta` \(it serves `handbook`\)/u,
+  );
+
+  // A source without volumes of its own (the notes of an edition) is cited
+  // from the volume it is printed in: the check accepts that, and the sheet
+  // raises no alarm that the owner would learn to pass over.
+  const notes = copyOfSample();
+  edit(notes, "docs/SOURCES.md", (text) =>
+    text.replace(
+      /(\| 4 \| `fragmenta` \|[^\n]*\n)/u,
+      "$1| 5 | `notes` | B | Notes of the invented editions | English | A. Translator (1900) | 1890 | Testian |\n",
+    ),
+  );
+  edit(
+    notes,
+    "content/data/sources.yaml",
+    (text) =>
+      `${text}notes:\n  title: { en: Notes of the invented editions, pl: Przypisy zmyślonych wydań }\n`,
+  );
+  edit(notes, TESTUS, (text) =>
+    text.replace(
+      "symbols:\n  - id: staff\n    name: { en: checkered staff, pl: laska w kratę }\n    cites:\n      - source: testament\n        work: trials\n",
+      "symbols:\n  - id: staff\n    name: { en: checkered staff, pl: laska w kratę }\n    cites:\n      - source: notes\n",
+    ),
+  );
+  const context = contextOf(notes);
+  assert.deepEqual(context.model.problems, []);
+  const sheet = renderSheet(context, docOf(context, "testian/testus"), "en");
+  assert.match(entry(sheet, "staff"), /Notes of the invented editions/u);
+  assert.doesNotMatch(sheet, /is not a scan of source/u);
 });
 
 test("text from the content cannot break the sheet's Markdown", () => {
@@ -491,7 +585,7 @@ test("a glossary entry is on the sheet of the page that first needs it", () => {
     glossary,
     /### <a id="g-mock-mountain"><\/a>Mock Mountain \(`glossary:mock-mountain`\)/u,
   );
-  assert.match(glossary, /#### <a id="g-mock-mountain-g1"><\/a>`g1`/u);
+  assert.match(glossary, /#### <a id="g-mock-mountain--g1"><\/a>`g1`/u);
   // Its fingerprint is in the approval table, with the page it goes with.
   assert.match(
     section(sheet, "approval"),
@@ -545,12 +639,51 @@ test("the language sheet sets the two texts side by side, sentence by sentence",
   // Citations as both pages print them.
   assert.match(
     section(sheet, "sec-citations"),
-    /\| Testor, \*The Trials\* 1, trans\. Translator \| Testor, \*Próby\* 1, przeł\. Translator \|/u,
+    /\| Testor, \*The Trials\* 1, trans\. Translator \| Testor, \*Próby\* 1, [\p{L}.]+ Translator \|/u,
   );
   // Alt text in both languages.
   assert.match(
     section(sheet, "sec-image"),
     /\| Alt text \| A marble figure of a bearded god who holds a checkered staff\. \| Marmurowa figura brodatego boga, który trzyma laskę w kratę\. \|/u,
+  );
+});
+
+test("a citation is printed with the words the site prints, not with words of the tool's own", () => {
+  // The words for "translated by" and "our translation" are interface texts
+  // of the site. The sheet reads them, so it shows what the page prints.
+  const texts = readFileSync(join(REPOSITORY, "src/i18n/pl.yaml"), "utf8");
+  const word = /^ {2}translatedBy: (.+)$/mu.exec(texts)?.[1];
+  const ours = /^ {2}ourTranslation: (.+)$/mu.exec(texts)?.[1];
+  assert.ok(word !== undefined && ours !== undefined);
+  const polish = sheetOf(SAMPLE, "testian/testus", "pl");
+  const citations = section(polish, "sec-citations");
+  assert.ok(citations.includes(`, ${word} Translator |`), citations);
+  assert.ok(citations.includes(`(${ours}) |`), citations);
+  assert.doesNotMatch(polish, /interface texts/u);
+
+  // A project root with interface texts of its own is printed with those.
+  const root = copyOfSample();
+  mkdirSync(join(root, "src/i18n"), { recursive: true });
+  writeFileSync(
+    join(root, "src/i18n/pl.yaml"),
+    "notes:\n  translatedBy: zmyśl.\n  ourTranslation: zmyślony przekład\n",
+  );
+  const own = section(sheetOf(root, "testian/testus", "pl"), "sec-citations");
+  assert.match(own, /, zmyśl\. Translator \|/u);
+  assert.match(own, /\(zmyślony przekład\) \|/u);
+  // The English column keeps the English words.
+  assert.match(own, /, trans\. Translator \|/u);
+
+  // A language the site has no interface texts in yet: the sheet says that
+  // the words are borrowed, instead of passing them off as that language.
+  const third = copyOfSample();
+  cpSync(join(SAMPLE, "../extended"), third, { recursive: true });
+  const context = contextOf(third);
+  assert.deepEqual(context.model.problems, []);
+  const german = renderSheet(context, docOf(context, "fixturian/fixtus"), "de");
+  assert.match(
+    section(german, "attention"),
+    /⚠️ \*\*The site has no interface texts in German yet\*\*: the citations below print the words for "translated by" and "our translation" in another language\./u,
   );
 });
 
@@ -639,6 +772,67 @@ test("a note of the language check is shown on the sheet of its language", () =>
   assert.doesNotMatch(
     sheetOf(root, "testian/testus", "en"),
     /brzmi naturalnie/u,
+  );
+});
+
+test("a note on a symbol, a domain or a relative is shown, not only counted", () => {
+  const root = copyOfSample();
+  edit(root, TESTUS, (text) =>
+    text.replace(
+      "          - text: In his hand Testus bore a checkered staff.\n",
+      "          - text: In his hand Testus bore a checkered staff.\n    flags:\n      - note: Czy „laska” to dobra forma?\n        by: language-check\n        lang: pl\n        date: 2026-12-23\n        status: open\n      - note: An invented doubt about the symbol.\n        date: 2026-12-23\n        status: resolved\n        answer: An invented answer.\n",
+    ),
+  );
+  const polish = sheetOf(root, "testian/testus", "pl");
+  assert.match(
+    polish,
+    /\*\*Notes of the language check:\*\* 1 open · 0 answered/u,
+  );
+  // A symbol has no sentence row: its note stands under the names, and at
+  // the top of the sheet with a link that leads to it.
+  assert.match(
+    section(polish, "sec-names"),
+    /- <a id="st-staff"><\/a>`staff` \(Symbols\): ⚠️ \*\*Open flag\*\* \(language-check, 2026-12-23\): Czy „laska” to dobra forma\?/u,
+  );
+  assert.match(
+    section(polish, "attention"),
+    /\[`staff`\]\(#st-staff\): ⚠️ \*\*Open flag\*\*/u,
+  );
+  // The claim sheet shows the answered flag of the claim review on the symbol.
+  assert.match(
+    sheetOf(root, "testian/testus", "en"),
+    /\*\*Flag, answered\*\* \(2026-12-23\): An invented doubt about the symbol\. \*\*Answer:\*\* An invented answer\./u,
+  );
+});
+
+test("an answered flag on the file as a whole is shown on both sheets", () => {
+  const root = copyOfSample();
+  edit(root, TESTUS, (text) =>
+    text.replace(
+      "\napprovals:\n",
+      "\nflags:\n  - note: An invented doubt about the whole page.\n    date: 2026-12-23\n    status: resolved\n    answer: An invented answer to it.\n  - note: Wymyślona uwaga do całej strony.\n    lang: pl\n    date: 2026-12-23\n    status: resolved\n    answer: Wymyślona odpowiedź.\n\napprovals:\n",
+    ),
+  );
+  const english = sheetOf(root, "testian/testus", "en");
+  assert.match(english, /\*\*Flags:\*\* 0 open · 2 answered/u);
+  assert.match(
+    section(english, "sec-flags"),
+    /- \*\*Flag, answered\*\* \(2026-12-23\): An invented doubt about the whole page\. \*\*Answer:\*\* An invented answer to it\./u,
+  );
+  assert.doesNotMatch(english, /Wymyślona uwaga/u);
+  const polish = sheetOf(root, "testian/testus", "pl");
+  assert.match(
+    polish,
+    /\*\*Notes of the language check:\*\* 0 open · 1 answered/u,
+  );
+  assert.match(
+    section(polish, "sec-names"),
+    /- The file as a whole: \*\*Flag, answered\*\* \(2026-12-23\): Wymyślona uwaga do całej strony\. \*\*Answer:\*\* Wymyślona odpowiedź\./u,
+  );
+  // A sheet without such flags has no such section.
+  assert.doesNotMatch(
+    sheetOf(copyOfSample(), "testian/testus", "en"),
+    /sec-flags/u,
   );
 });
 
@@ -761,6 +955,64 @@ test("the command gives a file no sheet in a language it is not written in, unle
     "gods/testian/testia.en.md",
     "gods/testian/testia.pl.md",
   ]);
+});
+
+test("the command fails when a file cannot be read, and says which", () => {
+  // A content file that fails the shape check gets no sheet: --all must not
+  // report success as if every file had one.
+  const root = copyOfSample();
+  edit(root, "content/pages/about.yaml", (text) =>
+    text.replace("subject: site\n", "subject: site\ninvented: key\n"),
+  );
+  const out: string[] = [];
+  const err: string[] = [];
+  const run = (...more: string[]): number => {
+    out.length = 0;
+    err.length = 0;
+    return main(
+      ["--all", "--root", root, ...more],
+      (line) => out.push(line),
+      (line) => err.push(line),
+    );
+  };
+  assert.equal(run(), 1);
+  assert.match(
+    err.join("\n"),
+    /^content\/pages\/about\.yaml:5 invented: unknown key "invented"/mu,
+  );
+  assert.match(
+    err.join("\n"),
+    /review sheets: 1 problem of the format check is on no sheet, because the file could not be read: run node tools\/content\/validate\.ts/u,
+  );
+  // The other files still got their sheets, and --check fails the same way.
+  assert.ok(existsSync(join(root, "review/gods/testian/testus.en.md")));
+  assert.ok(!existsSync(join(root, "review/pages/about.en.md")));
+  assert.equal(run("--check"), 1);
+  assert.match(err.join("\n"), /on no sheet/u);
+
+  // A fault in a data file: no content file is read, so no sheet is made.
+  const data = copyOfSample();
+  edit(data, "content/data/domains.yaml", (text) =>
+    text.replace("trials:\n", "trials:\n  invented: key\n"),
+  );
+  err.length = 0;
+  assert.equal(
+    main(
+      ["--all", "--root", data],
+      () => undefined,
+      (line) => err.push(line),
+    ),
+    1,
+  );
+  assert.match(
+    err.join("\n"),
+    /domains\.yaml:2 trials\.invented: unknown key/u,
+  );
+  assert.match(
+    err.join("\n"),
+    /review sheets: the content cannot be read; correct the problems above/u,
+  );
+  assert.ok(!existsSync(join(data, "review")));
 });
 
 test("the command refuses what it cannot do", () => {

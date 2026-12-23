@@ -8,6 +8,7 @@ import { fileURLToPath } from "node:url";
 import {
   LibraryError,
   findQuote,
+  findSplitQuote,
   formatMarker,
   listVolumes,
   loadVolume,
@@ -168,6 +169,53 @@ test("a quote across two pages is reported only on request, as a split", () => {
     findQuote("demo", "dances upon the lowest hill", { ...root, allowSplit: true }),
     [],
   );
+});
+
+test("a split is no match unless one part ends its page and the other starts the next", () => {
+  // Both parts are in the book, on pages 3 and 5, but "the great and holy
+  // mount" stands in the middle of page 3: the quote was never printed.
+  const stitched = "the great and holy mount highest hill and move with strong feet";
+  assert.deepEqual(findQuote("demo", stitched, { ...root, allowSplit: true }), []);
+  // The first part ends page 3, but the second is from the middle of page 5.
+  assert.deepEqual(
+    findQuote("demo", "their fair dances upon the father of the gods", { ...root, allowSplit: true }),
+    [],
+  );
+  // A one-word first part that every page has is no evidence either.
+  assert.deepEqual(findQuote("demo", "the highest hill and move", { ...root, allowSplit: true }).length, 1);
+  assert.deepEqual(findQuote("demo", "and highest hill and move", { ...root, allowSplit: true }), []);
+  // A part must be whole words: "pon the" is the end of page 3 only by its letters.
+  assert.deepEqual(findQuote("demo", "pon the highest hill", { ...root, allowSplit: true }), []);
+  assert.deepEqual(findQuote("demo", "dances upon the highest hil", { ...root, allowSplit: true }), []);
+  // The running head "5 DEMO" may stand between the parts; held to a page,
+  // the page is the one the quote starts on.
+  assert.equal(findQuote("demo", "upon the highest hill", { ...root, allowSplit: true, page: 3 }).length, 1);
+  assert.deepEqual(findQuote("demo", "upon the highest hill", { ...root, allowSplit: true, page: 5 }), []);
+  const volume = loadVolume("demo", root);
+  assert.deepEqual(
+    findSplitQuote(volume, "upon the highest hill").map((match) => match.pages),
+    [[3, 5]],
+  );
+  assert.throws(() => findSplitQuote(volume, " "), /the quote is empty/);
+});
+
+test("a quote is made of whole words", () => {
+  // The letters are on page 5 ("the father of the gods"), the words are not.
+  assert.deepEqual(findQuote("demo", "he father of the gods", root), []);
+  assert.deepEqual(findQuote("demo", "the father of the god", root), []);
+  assert.equal(findQuote("demo", "the father of the gods", root).length, 1);
+  // Page 3 prints "al-" / "mighty" over two lines: "mighty son" is not a
+  // quote of it, "almighty son" and "al-mighty son" are.
+  assert.deepEqual(findQuote("demo", "mighty son of the old god", root), []);
+  assert.deepEqual(findQuote("demo", "the altar of the al", root), []);
+  assert.equal(findQuote("demo", "almighty son of the old god", root).length, 1);
+  assert.equal(findQuote("demo", "al-mighty son of the old god", root).length, 1);
+  // A hyphen inside a line divides words, as a dash does.
+  assert.equal(findQuote("demo", "blue spring and the altar", root).length, 1);
+  // A quote may start and end with a punctuation mark.
+  assert.equal(findQuote("demo", '"the lord of the aegis,"', root).length, 1);
+  // Greek: a word is a word there too.
+  assert.deepEqual(findQuote("demo", "ρχεῦνται καὶ βωμὸν", root), []);
 });
 
 test("verifyChecksums accepts the untouched fixture", () => {

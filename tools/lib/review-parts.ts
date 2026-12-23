@@ -4,7 +4,11 @@
 //
 // A sheet reports; it never records anything. Only the owner approves.
 
-import { posix } from "node:path";
+import { existsSync, readFileSync } from "node:fs";
+import { join, posix } from "node:path";
+import { fileURLToPath } from "node:url";
+
+import { parse } from "yaml";
 
 import {
   ContentError,
@@ -36,6 +40,9 @@ import type {
   Quote,
   RefTarget,
 } from "./content.ts";
+import { volumeServes } from "./content-rules-citations.ts";
+import type { LibraryAccess } from "./content-rules-library.ts";
+import type { Volume } from "./library.ts";
 import { lookUpQuote, openVolume, scanPage } from "./review-lookup.ts";
 import type {
   Library,
@@ -69,16 +76,90 @@ export interface ReviewContext {
   glossaryHomes: Map<string, string | null>;
   /** The volumes read so far. */
   volumes: Map<string, VolumeAccess>;
+  /**
+   * The volumes as the content check knows them, for its rule on which
+   * volume may be cited for which source. Absent when they cannot be listed.
+   */
+  volumeList?: LibraryAccess;
 }
 
-/** The words a citation is printed with, per language of the site. */
-const CITATION_WORDS: Record<
-  string,
-  { translatedBy: string; ourTranslation: string }
-> = {
-  en: { translatedBy: "trans.", ourTranslation: "our translation" },
-  pl: { translatedBy: "przeł.", ourTranslation: "przekład własny" },
+/** The words a citation is printed with in a language. */
+export interface CitationWords {
+  translatedBy: string;
+  ourTranslation: string;
+  /**
+   * The language the words are in: the language asked for, or the default
+   * language where the site has no interface texts in that language yet.
+   * Null when no interface text could be read at all.
+   */
+  from: string | null;
+}
+
+/** Where the site keeps its interface texts, one file per language. */
+const INTERFACE_TEXTS = ["src", "i18n"];
+/** The repository of this tool: its interface texts serve a root without its own. */
+const OWN_ROOT = fileURLToPath(new URL("../../", import.meta.url));
+/** Used only when no interface text can be read: the sheet itself is in English. */
+const LAST_RESORT = {
+  translatedBy: "trans.",
+  ourTranslation: "our translation",
 };
+
+const citationWordsCache = new Map<string, CitationWords>();
+
+function interfaceWords(
+  root: string,
+  lang: string,
+): { translatedBy: string; ourTranslation: string } | null {
+  for (const base of [root, OWN_ROOT]) {
+    const file = join(base, ...INTERFACE_TEXTS, `${lang}.yaml`);
+    if (!existsSync(file)) continue;
+    try {
+      const notes: unknown = (
+        parse(readFileSync(file, "utf8")) as { notes?: unknown } | null
+      )?.notes;
+      if (typeof notes !== "object" || notes === null) continue;
+      const { translatedBy, ourTranslation } = notes as Record<string, unknown>;
+      if (
+        typeof translatedBy === "string" &&
+        typeof ourTranslation === "string"
+      )
+        return { translatedBy, ourTranslation };
+    } catch {
+      // A file that cannot be read is the site's fault to report, not the sheet's.
+    }
+  }
+  return null;
+}
+
+/**
+ * The words for "translated by" and "our translation" in a language. They
+ * are interface texts of the site (`src/i18n/<lang>.yaml`, under `notes`),
+ * read here so that a sheet prints a citation as the page prints it and the
+ * code names no language. `from` says when another language had to serve.
+ */
+export function citationWords(
+  model: ContentModel,
+  lang: string,
+): CitationWords {
+  const key = `${model.root}\n${lang}`;
+  let words = citationWordsCache.get(key);
+  if (words === undefined) {
+    const own = interfaceWords(model.root, lang);
+    const fallback =
+      own !== null || lang === model.defaultLanguage
+        ? null
+        : interfaceWords(model.root, model.defaultLanguage);
+    words =
+      own !== null
+        ? { ...own, from: lang }
+        : fallback !== null
+          ? { ...fallback, from: model.defaultLanguage }
+          : { ...LAST_RESORT, from: null };
+    citationWordsCache.set(key, words);
+  }
+  return words;
+}
 
 export const ICON = {
   ok: "✅",
@@ -393,6 +474,26 @@ function volumeOf(context: ReviewContext, id: string): VolumeAccess {
   return access;
 }
 
+/**
+ * Whether the volume may be cited for the source: the rule of the content
+ * check (`volumeServes`), so that the sheet warns where the check fails and
+ * nowhere else. A source without volumes of its own (the notes of an
+ * edition, an original text) is cited from the volumes of other sources.
+ */
+function servesSource(
+  context: ReviewContext,
+  volume: Volume,
+  cite: Citation,
+): boolean {
+  const info = context.volumeList?.volume(cite.volume);
+  if (context.volumeList === undefined || info === undefined) {
+    return volume.meta.sources.includes(cite.source);
+  }
+  return (
+    volumeServes(context.model, context.volumeList, info, cite.source) === null
+  );
+}
+
 export function citeView(context: ReviewContext, cite: Citation): CiteView {
   const source = context.model.sources.find((item) => item.id === cite.source);
   const group = context.model.sourceGroups.find(
@@ -407,8 +508,7 @@ export function citeView(context: ReviewContext, cite: Citation): CiteView {
     access,
     pages: cite.pages.map((index) => scanPage(access, index)),
     servesSource:
-      access.volume === null ||
-      access.volume.meta.sources.includes(cite.source),
+      access.volume === null || servesSource(context, access.volume, cite),
     quotes: (cite.quotes ?? []).map((quote) => ({
       quote,
       lookup: lookUpQuote(
@@ -431,7 +531,7 @@ export function printedCitation(
   cite: Citation,
   lang: string,
 ): string {
-  const words = CITATION_WORDS[lang] ?? CITATION_WORDS["en"];
+  const words = citationWords(model, lang);
   const passage = localise(cite.passage, lang);
   try {
     const parts = citationParts(model, cite, lang);
@@ -447,10 +547,10 @@ export function printedCitation(
       escaped.passage = `${ICON.warn} **no passage in this language**`;
     }
     const printed = formatCitation(escaped, {
-      translatedBy: words?.translatedBy ?? "trans.",
+      translatedBy: escapeMarkdown(words.translatedBy),
     });
     return parts.ourTranslation
-      ? `${printed} (${words?.ourTranslation ?? "our translation"})`
+      ? `${printed} (${escapeMarkdown(words.ourTranslation)})`
       : printed;
   } catch (error) {
     if (!(error instanceof ContentError)) throw error;
@@ -551,7 +651,7 @@ export function lookupWords(
     case "split":
       return {
         level: "warn",
-        words: `Found only **across a page break** (${pageLinks(view, lookup.pages)}${lookup.onCitedPage === true ? "" : ", not the cited page"}): weaker evidence. A quote that runs over a page break is cited as two quotes.${detail}`,
+        words: `Found only **across a page break** (${pageLinks(view, lookup.pages)}${lookup.onCitedPage === true ? "" : "; **the citation does not name both pages**"}): weaker evidence. A quote that runs over a page break is cited as two quotes.${detail}`,
       };
     case "not-found":
       return {
@@ -594,11 +694,18 @@ export interface StatementView {
   cites: CiteView[];
 }
 
-/** The anchor of a statement: unique on a sheet that carries several files. */
-export function statementAnchor(doc: ContentDoc, ref: string): string {
-  return doc.fileType === "glossary"
-    ? anchorId("g", doc.id, ref)
-    : anchorId("st", ref);
+/**
+ * The anchor of a statement: unique on a sheet that carries several files.
+ *
+ * An id holds no double hyphen, so a double hyphen divides the parts: the
+ * claim `domain-trials` (`st-domain-trials`) and the domain `trials`
+ * (`st--domain-trials`) do not meet, nor do the entry `mock` with the claim
+ * `mountain-1` and the entry `mock-mountain` with the claim `1`.
+ */
+export function statementAnchor(doc: ContentDoc, citable: Citable): string {
+  const named = citable.kind === "name" || citable.kind === "domain";
+  const part = named ? `-${anchorId(citable.ref)}` : citable.ref;
+  return doc.fileType === "glossary" ? `g-${doc.id}--${part}` : `st-${part}`;
 }
 
 export function whereWords(
@@ -667,7 +774,7 @@ export function statementViews(
   return citables(doc).map((citable) => ({
     doc,
     citable,
-    anchor: statementAnchor(doc, citable.ref),
+    anchor: statementAnchor(doc, citable),
     where: whereWords(context.model, doc, citable, lang),
     check: checkState(context.model, citable),
     cites: (citable.item.cites ?? []).map((cite) => citeView(context, cite)),

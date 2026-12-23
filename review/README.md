@@ -44,7 +44,14 @@ language and name forms only; the claims were approved in English.
   translation is shown as a gap.
 - The citations as both pages print them, the quotes the page shows (the
   stored form beside the shown form, the differing words in bold; our own
-  translations marked) and the image's texts in both languages.
+  translations marked) and the image's texts in both languages. The words for
+  "translated by" and "our translation" are read from the site's interface
+  texts (`src/i18n/<lang>.yaml`, under `notes`; those of this repository for a
+  root without its own), so a sheet prints what the page prints. Where the
+  site has no interface texts in the language yet, the sheet says so.
+- Every note of the language check is printed where its text stands: on its
+  sentence, or under the names for a symbol, a domain, a relative and the file
+  as a whole. The open ones are also listed at the top.
 
 A sheet is written in English, whatever language it reviews.
 
@@ -88,7 +95,9 @@ A file key is `<pantheon>/<id>` for a god or group page, `page:<id>`,
 The same content gives the same sheet, byte for byte: a sheet holds no time of
 writing, only the dates that the content files hold. Exit codes: 0 done, 1 an
 unknown file key or language, unreadable content, or (with `--check`) a sheet
-out of date, 2 wrong usage.
+out of date, 2 wrong usage. With `--all`, a content file that fails the format
+check so badly that it cannot be read gets no sheet: the run makes the other
+sheets, prints the problem and exits with 1.
 
 A file that fails the format check still gets a sheet. The problems stand
 first on it, and the command prints a note.
@@ -139,7 +148,10 @@ approves again.
 The fingerprint does not cover what the reader does not see: a stored passage
 that the page does not show, and the scan page of a citation. A change there
 leaves the approval as it is. It makes the checker's verdict stale, and the
-sheet lists a stale verdict under "Needs your attention".
+sheet lists a stale verdict under "Needs your attention". This holds only for
+a statement that has a verdict: where the verdict was removed or never given,
+the sheet lists the statement under "No verdict yet", and nothing else marks
+the change.
 
 To see the fingerprint of a file as it stands now:
 
