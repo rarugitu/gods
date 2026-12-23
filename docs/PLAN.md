@@ -158,8 +158,8 @@ Notes on the status, 2026-12-23:
 | ID | Task | Done when | Size | Status |
 |---|---|---|---|---|
 | 3.1 | **Zeus in English.** Harvest, draft, pre-check, review sheet | Gate G4: the owner approves the English page | L | done |
-| 3.2 | **Design and god page.** Design values and the complete god page of the PRD, built on the Zeus draft. Two variants as screenshots at phone and desktop width | Gate G3: the owner picks a variant. The accessibility test passes and every name form shows in the chosen fonts | L | todo |
-| 3.3 | **Zeus in Polish.** Translation, Polish quotes from the listed Polish printings (modern spelling, changed names in brackets), language check | Gate G4: the owner approves the Polish page | M | todo |
+| 3.2 | **Design and god page.** Design values and the complete god page of the PRD, built on the Zeus draft. Two variants as screenshots at phone and desktop width | Gate G3: the owner picks a variant. The accessibility test passes and every name form shows in the chosen fonts | L | doing |
+| 3.3 | **Zeus in Polish.** Translation, Polish quotes from the listed Polish printings (modern spelling, changed names in brackets), language check | Gate G4: the owner approves the Polish page | M | doing |
 | 3.4 | **Zeus's image.** Two or three candidates with full records, checked against the image rules by looking at them; alt texts in both languages | The owner picks one | S | todo |
 | 3.5 | **Checker trial.** Plant known errors in a copy of the Zeus draft: a wrong parent, a Roman name for a Greek god, an unsupported claim, an altered quote, graphic wording | Every planted error is caught by the pre-check or a script. If not, the procedure is fixed and the trial repeated | S | todo |
 | 3.6 | **Finish Zeus and write the procedures.** The steps that worked become checked-in procedures for harvest, draft, pre-check, translation, image and recording an approval | Zeus is approved in both languages and complete in the draft preview; a fresh session can run each procedure from its file alone | M | todo |
