@@ -1,0 +1,925 @@
+{
+  "format": 1,
+  "source": "smith",
+  "languages": [
+    "en"
+  ],
+  "note": "English, with the names of the gods in the spelling of 1849: the Greek gods under Greek names in Latin letters (Zeus, Hera, Poseidon, Demeter, Athena, Apollo, Artemis, Ares, Aphrodite, Hephaestus, Hermes, Dionysus, Hades, Hestia), the Roman gods under Latin or English names (Jupiter, Juno, Neptunus or Neptune, Ceres, Minerva, Diana, Mars, Venus, Vulcanus or Vulcan, Mercurius or Mercury, Vesta, Janus, Saturnus or Saturn). A dictionary: the Greek god and the Roman god have articles of their own, so each has forms of its own and nothing is shared, with one exception. Apollo has one article for both (its closing part treats the Roman worship), and roman/apollo points at greek/apollo. Ceres has no article: the headword \"CERES\" sends the reader to Demeter, whose article ends with the Roman goddess. A Roman name in the text counts for the Roman god also where a Latin poet tells a Greek story with it (\"the Medicean Venus\", \"Bacchus with horns\"); the reader of a hit decides. Every god's own article is recorded as a known passage: headword as printed, volume, scan page, where it begins and ends (stored line numbers; the left column is stored first, then the right one; the running heads of both columns are stored, the second one between the two columns). Headwords are in capitals; an apostrophe after a vowel marks the stress (\"DEME'TER\", \"JU'PITER\") and such headwords are listed as recognition errors of the plain name, so that they count as sure hits. The running heads (\"ZEUS.\", \"APOLLO.\") are hits too and mark the pages of an article. By-names are articles of their own in this dictionary (\"a surname of Zeus\") and name the god by the main name in their first line; they are not mapped, apart from Pallas and Phoebus. Greek words in Greek script are noise in the stored text and are not searched. Names that are the first half of a longer word cut at a line end (\"Hera-/cles\", \"Apollo-/dorus\", \"Ares-/tor\") are found by the search and flagged line-break: they are not mentions. Not recorded: \"Here\" (the goddess in three places, the English word in some 470), \"Jove\" alone (four places; the tolerant search would add every \"love\"), \"Liber\" (the Italian god has an article of his own in volume 2, scan pp. 790 to 791, and the word is a Latin book title in some 220 places), Cronus or Cronos (a Titan with his own article, not the Roman Saturnus).",
+  "volumes": [
+    {
+      "id": "smith-1",
+      "content": "notes",
+      "pages": [
+        1,
+        18
+      ],
+      "note": "Title pages, list of writers, preface, list of coins."
+    },
+    {
+      "id": "smith-1",
+      "content": "text",
+      "pages": [
+        19,
+        1111
+      ],
+      "note": "The dictionary, Abaeus to Dyspontium (printed pp. 1 to 1093). Two columns to a page."
+    },
+    {
+      "id": "smith-1",
+      "content": "notes",
+      "pages": [
+        1112,
+        1120
+      ],
+      "note": "Printer's line and the publisher's advertisements."
+    },
+    {
+      "id": "smith-2",
+      "content": "notes",
+      "pages": [
+        1,
+        14
+      ],
+      "note": "Title pages, list of writers, list of coins."
+    },
+    {
+      "id": "smith-2",
+      "content": "text",
+      "pages": [
+        15,
+        1233
+      ],
+      "note": "The dictionary, Earinus to Nyx (printed pp. 1 to 1219)."
+    },
+    {
+      "id": "smith-2",
+      "content": "notes",
+      "pages": [
+        1234,
+        1240
+      ],
+      "note": "Blank leaves and the cover."
+    },
+    {
+      "id": "smith-3",
+      "content": "notes",
+      "pages": [
+        1,
+        13
+      ],
+      "note": "Title pages, list of writers, list of coins."
+    },
+    {
+      "id": "smith-3",
+      "content": "text",
+      "pages": [
+        14,
+        1418
+      ],
+      "note": "The dictionary, Oarses to Zygia (printed pp. 2 to 1335), then the chronological tables and the lists of kings and archons (scan pp. 1348 to 1418), which are part of the work."
+    },
+    {
+      "id": "smith-3",
+      "content": "notes",
+      "pages": [
+        1419,
+        1426
+      ],
+      "note": "The publisher's advertisements and the cover."
+    }
+  ],
+  "gods": {
+    "greek/zeus": {
+      "forms": [
+        {
+          "form": "Zeus"
+        }
+      ],
+      "ocr": {
+        "Zeua": "Zeus",
+        "Zens": "Zeus"
+      },
+      "known": [
+        {
+          "volume": "smith-3",
+          "page": 1334,
+          "how": "The god's own article, headword as printed: \"ZEUS\". It begins on this page (printed 1322) in the left column, stored line 29, and ends on scan p. 1336 (printed 1324) in the left column, stored line 18, with the signature \"[L. S.]\"."
+        }
+      ],
+      "sample": {
+        "seed": 7,
+        "drawn": 5,
+        "confirmed": 5,
+        "note": "One of the five is the first word of a Greek verse that the recognition stored in Latin letters (volume 3, scan p. 1209): the god is named, in Greek."
+      }
+    },
+    "greek/hera": {
+      "forms": [
+        {
+          "form": "Hera",
+          "note": "\"Hera-\" at a line end is in nearly all places the first half of Heracles, Heracleides, Heracleia and the like; the search flags these line-break and they are not mentions."
+        },
+        {
+          "form": "temple of Here",
+          "note": "The Ionic form of the name, written out in a phrase: alone, \"Here\" is the English word in some 470 places. Volume 2, scan p. 1214."
+        },
+        {
+          "form": "those to Here",
+          "note": "Volume 3, scan p. 32. A third place, \"(as Here, Poseidon, Demeter)\" (volume 3, scan p. 1304), cannot be written as a form and is not matched."
+        }
+      ],
+      "known": [
+        {
+          "volume": "smith-2",
+          "page": 399,
+          "how": "The god's own article, headword as printed: \"HERA\". It begins on this page (printed 385) in the left column, stored line 13, and ends on scan p. 400 (printed 386) in the left column, stored line 60, with the signature \"[L. S.]\"."
+        }
+      ],
+      "sample": {
+        "seed": 7,
+        "drawn": 5,
+        "confirmed": 5
+      }
+    },
+    "greek/poseidon": {
+      "forms": [
+        {
+          "form": "Poseidon"
+        }
+      ],
+      "known": [
+        {
+          "volume": "smith-3",
+          "page": 517,
+          "how": "The god's own article, headword as printed: \"POSEIDON\". It begins on this page (printed 505) in the right column, stored line 93, and ends on scan p. 519 (printed 507) in the left column, stored line 38, with the signature \"[L. S.]\"."
+        }
+      ],
+      "sample": {
+        "seed": 7,
+        "drawn": 5,
+        "confirmed": 5
+      }
+    },
+    "greek/demeter": {
+      "forms": [
+        {
+          "form": "Demeter"
+        }
+      ],
+      "ocr": {
+        "DEME'TER": "Demeter"
+      },
+      "known": [
+        {
+          "volume": "smith-1",
+          "page": 977,
+          "how": "The god's own article, headword as printed: \"DEME'TER\". It begins on this page (printed 959) in the right column, stored line 151, and ends on scan p. 979 (printed 961) in the right column, stored line 93, with the signature \"[L. S.]\"."
+        }
+      ],
+      "sample": {
+        "seed": 7,
+        "drawn": 5,
+        "confirmed": 5
+      }
+    },
+    "greek/athena": {
+      "forms": [
+        {
+          "form": "Athena"
+        },
+        {
+          "form": "Athene"
+        },
+        {
+          "form": "Pallas",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "A by-name of Athena (\"PALLAS, a surname of Athena\", volume 3, scan p. 112) and the usual word in the descriptions of Roman coins (\"the head of Pallas\"). Also other bearers: the Titan Pallas, a son of Pandion, a giant, the son of Evander, and the freedman of Claudius (articles in volume 3, scan pp. 112 to 113)."
+        }
+      ],
+      "ocr": {
+        "ATHE'NA": "Athena",
+        "Aihena": "Athena"
+      },
+      "known": [
+        {
+          "volume": "smith-1",
+          "page": 415,
+          "how": "The god's own article, headword as printed: \"ATHE'NA\". It begins on this page (printed 397) in the right column, stored line 127, and ends on scan p. 418 (printed 400) in the left column, stored line 15, with the signature \"[L. S.]\"."
+        }
+      ],
+      "sample": {
+        "seed": 7,
+        "drawn": 5,
+        "confirmed": 5
+      }
+    },
+    "greek/apollo": {
+      "forms": [
+        {
+          "form": "Apollo",
+          "note": "\"Apollo-\" at a line end is the first half of Apollodorus or Apollonius; the search flags these line-break."
+        },
+        {
+          "form": "Phoebus",
+          "kind": "epithet",
+          "note": "\"PHOEBUS, i. e. the shining, pure or bright, occurs both as an epithet and a name of Apollo\" (volume 3, scan p. 355). The next headword is a freedman Phoebus."
+        }
+      ],
+      "ocr": {
+        "Apoilo": "Apollo"
+      },
+      "known": [
+        {
+          "volume": "smith-1",
+          "page": 248,
+          "how": "The god's own article, headword as printed: \"APOLLO\". It begins on this page (printed 230) in the left column, stored line 27, and ends on scan p. 250 (printed 232) in the right column, stored line 116, with the signature \"[L. S.]\"."
+        }
+      ],
+      "sample": {
+        "seed": 7,
+        "drawn": 5,
+        "confirmed": 5
+      }
+    },
+    "greek/artemis": {
+      "forms": [
+        {
+          "form": "Artemis"
+        }
+      ],
+      "ocr": {
+        "A'RTEMIS": "Artemis",
+        "Axtemis": "Artemis",
+        "Ariemis": "Artemis"
+      },
+      "known": [
+        {
+          "volume": "smith-1",
+          "page": 393,
+          "how": "The god's own article, headword as printed: \"A'RTEMIS\". It begins on this page (printed 375) in the left column, stored line 3, and ends on scan p. 394 (printed 376) in the right column, stored line 144, with the signature \"[L. S.]\"."
+        }
+      ],
+      "sample": {
+        "seed": 7,
+        "drawn": 5,
+        "confirmed": 5
+      }
+    },
+    "greek/ares": {
+      "forms": [
+        {
+          "form": "Ares"
+        }
+      ],
+      "known": [
+        {
+          "volume": "smith-1",
+          "page": 294,
+          "how": "The god's own article, headword as printed: \"ARES\". It begins on this page (printed 276) in the left column, stored line 10, and ends on the same page in the right column, stored line 147, with the signature \"[L. S.]\"."
+        }
+      ],
+      "sample": {
+        "seed": 7,
+        "drawn": 5,
+        "confirmed": 5
+      }
+    },
+    "greek/aphrodite": {
+      "forms": [
+        {
+          "form": "Aphrodite"
+        }
+      ],
+      "ocr": {
+        "APHRODI'TE": "Aphrodite",
+        "Aplirodite": "Aphrodite"
+      },
+      "known": [
+        {
+          "volume": "smith-1",
+          "page": 246,
+          "how": "The god's own article, headword as printed: \"APHRODI'TE\". It begins on this page (printed 228) in the left column, stored line 32, and ends on scan p. 247 (printed 229) in the left column, stored line 76, with the signature \"[L. S.]\"."
+        }
+      ],
+      "sample": {
+        "seed": 7,
+        "drawn": 5,
+        "confirmed": 5
+      }
+    },
+    "greek/hephaestus": {
+      "forms": [
+        {
+          "form": "Hephaestus"
+        }
+      ],
+      "ocr": {
+        "Hepliaestus": "Hephaestus",
+        "Hephaestos": "Hephaestus"
+      },
+      "known": [
+        {
+          "volume": "smith-2",
+          "page": 397,
+          "how": "The god's own article, headword as printed: \"HEPHAESTUS\". It begins on this page (printed 383) in the right column, stored line 152, and ends on scan p. 399 (printed 385) in the left column, stored line 6, with the signature \"[L. S.]\"."
+        }
+      ],
+      "sample": {
+        "seed": 7,
+        "drawn": 5,
+        "confirmed": 5
+      }
+    },
+    "greek/hermes": {
+      "forms": [
+        {
+          "form": "Hermes",
+          "note": "Other bearers of the name have articles after the god's: a rhetorician Hermes and Hermes Trismegistus (volume 2, scan pp. 427 to 429); \"the Hermes\" and \"Hermes-busts\" are the pillars."
+        },
+        {
+          "form": "Hermes Trismegistus",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "Not the Greek god: the Egyptian Thot under a Greek name, the reputed author of the Hermetic books (article in volume 2, scan pp. 427 to 429, where \"Hermes\" alone also means him)."
+        }
+      ],
+      "ocr": {
+        "Hennes": "Hermes"
+      },
+      "known": [
+        {
+          "volume": "smith-2",
+          "page": 425,
+          "how": "The god's own article, headword as printed: \"HERMES\". It begins on this page (printed 411) in the right column, stored line 141, and ends on scan p. 427 (printed 413) in the right column, stored line 135, with the signature \"[L. S.]\"."
+        }
+      ],
+      "sample": {
+        "seed": 7,
+        "drawn": 5,
+        "confirmed": 5,
+        "note": "One of the five is the running head of the god's own article (volume 2, scan p. 427)."
+      }
+    },
+    "greek/dionysus": {
+      "forms": [
+        {
+          "form": "Dionysus"
+        },
+        {
+          "form": "Bacchus",
+          "note": "\"He is also called both by Greeks and Romans Bacchus\" (the article Dionysus); the headword \"BACCHUS\" only sends the reader to Dionysus (volume 1, scan p. 468)."
+        },
+        {
+          "form": "DION Y'SUS",
+          "flags": [
+            "ocr"
+          ],
+          "note": "The headword of the god's own article, \"DIONY'SUS\" in print (seen on the page image), stored in two pieces."
+        }
+      ],
+      "ocr": {
+        "Dionvsus": "Dionysus",
+        "Dionysos": "Dionysus"
+      },
+      "known": [
+        {
+          "volume": "smith-1",
+          "page": 1064,
+          "how": "The god's own article, headword as printed: \"DIONY'SUS\". The stored text has \"DION Y'SUS\". It begins on this page (printed 1046) in the left column, stored line 82, and ends on scan p. 1067 (printed 1049) in the left column, stored line 51, with the signature \"[L. S.]\"."
+        },
+        {
+          "volume": "smith-1",
+          "page": 468,
+          "how": "The headword \"BACCHUS. [Dionysus.]\": a cross-reference of one line."
+        }
+      ],
+      "sample": {
+        "seed": 7,
+        "drawn": 5,
+        "confirmed": 5
+      }
+    },
+    "greek/hades": {
+      "forms": [
+        {
+          "form": "HADES or PLUTON",
+          "note": "The headword of the god's own article."
+        },
+        {
+          "form": "Hades",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The god and his realm under one word: of fifty hits read, about half are the place (\"descended into Hades\", \"in Hades\", \"the entrance of Hades\")."
+        },
+        {
+          "form": "Aides",
+          "note": "The older form of the name; the headword \"A'IDES\" sends the reader to Hades."
+        },
+        {
+          "form": "Pluto",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The god in most places. Not the god: Pluto, a daughter of Oceanus, and Pluto the mother of Tantalus (headword \"PLUTO\", volume 3, scan p. 444; also volume 1, scan p. 519, and volume 3, scan pp. 192 and 1174); once a misreading of Plato (volume 3, scan p. 1106)."
+        },
+        {
+          "form": "Pluton",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The god in the article Hades. Under the headword \"PLUTON\" (volume 3, scan p. 444) and in the article Iasion (volume 2, scan p. 566) it is Plutus, the giver of wealth."
+        },
+        {
+          "form": "Aidoneus",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The god in the article Demeter (volume 1, scan p. 978). In the article \"AIDO'NEUS\" (volume 1, scan p. 106) and in volume 3, scan p. 1112, a king of the Molossians, in whose story the article sees the legend of the rape of Persephone; in volume 2, scan p. 27, the name of an element in Empedocles."
+        },
+        {
+          "form": "Dis",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The Roman name, in three places (volume 2, scan pp. 210 and 332; volume 3, scan p. 1005). Elsewhere an abbreviation (\"Tusc. Disp.\", \"Dis.\" for Dissertatio) or the first half of a word cut at a line end."
+        },
+        {
+          "form": "Orcus",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The Roman name: \"the names Dis, Orcus, and Tartarus as synonymous with Pluton\" (volume 2, scan p. 332); the headword \"ORCUS\" sends the reader to Hades (volume 3, scan p. 53). Elsewhere the lower world (\"the entrance of Orcus\")."
+        }
+      ],
+      "ocr": {
+        "A'IDES": "Aides"
+      },
+      "known": [
+        {
+          "volume": "smith-2",
+          "page": 332,
+          "how": "The god's own article, headword as printed: \"HADES or PLUTON\". It begins on this page (printed 318) in the right column, stored line 137, and ends on scan p. 333 (printed 319) in the right column, stored line 97, with the signature \"[L. S.]\"."
+        },
+        {
+          "volume": "smith-3",
+          "page": 444,
+          "how": "The headword \"PLUTON\": a surname of Hades as the giver of wealth, then Plutus. Eight lines; the headword above it, \"PLUTO\", is a daughter of Oceanus."
+        },
+        {
+          "volume": "smith-3",
+          "page": 53,
+          "how": "The headword \"ORCUS. [Hades.]\": a cross-reference of one line."
+        }
+      ],
+      "sample": {
+        "seed": 0,
+        "drawn": 8,
+        "confirmed": 8,
+        "note": "All eight sure hits were read, not a draw (the headword of the article and \"Aides\"). The flagged forms were read apart: \"Hades\", fifty of 99 hits (about half the god, half the place); \"Pluto\", \"Pluton\", \"Aidoneus\", \"Dis\" and \"Orcus\", every hit (see the notes of the forms)."
+      }
+    },
+    "greek/hestia": {
+      "forms": [
+        {
+          "form": "Hestia"
+        }
+      ],
+      "ocr": {
+        "HE'STIA": "Hestia"
+      },
+      "known": [
+        {
+          "volume": "smith-2",
+          "page": 458,
+          "how": "The god's own article, headword as printed: \"HE'STIA\". It begins on this page (printed 444) in the right column, stored line 122, and ends on scan p. 459 (printed 445) in the left column, stored line 64, with the signature \"[L. S.]\"."
+        }
+      ],
+      "sample": {
+        "seed": 7,
+        "drawn": 5,
+        "confirmed": 5,
+        "note": "One of the five is the running head of the goddess's own article (volume 2, scan p. 458)."
+      }
+    },
+    "roman/jupiter": {
+      "forms": [
+        {
+          "form": "Jupiter"
+        },
+        {
+          "form": "Juppiter",
+          "note": "In the headword (\"JUP-/PITER\", cut at the line end) and in one Latin verse (volume 3, scan p. 892)."
+        },
+        {
+          "form": "infant Jove",
+          "note": "\"Jove\" written out in phrases: alone it would bring every \"love\" of the three volumes into the tolerant search. Volume 1, scan pp. 154 and 198."
+        },
+        {
+          "form": "thunderbolts of Jove",
+          "note": "Volume 2, scan p. 933. A fourth \"Jove\", in a Latin verse (volume 3, scan p. 722), is not matched."
+        },
+        {
+          "form": "Jovis",
+          "note": "In Latin phrases: \"Jovis facies\" (volume 2, scan p. 175), \"ante aedem Jovis Tonantis\" (volume 2, scan p. 382)."
+        },
+        {
+          "form": "Jovem",
+          "note": "\"Jovem Lapidem\", twice (volume 2, scan p. 735)."
+        }
+      ],
+      "ocr": {
+        "JU'PITER": "Jupiter",
+        "Juvem": "Jovem"
+      },
+      "known": [
+        {
+          "volume": "smith-2",
+          "page": 673,
+          "how": "The god's own article, headword as printed: \"JU'PITER, or perhaps more correctly, JUPPITER\". It begins on this page (printed 659) in the left column, stored line 57, and ends on scan p. 674 (printed 660) in the right column, stored line 66, with the signature \"[L. S.]\"."
+        }
+      ],
+      "sample": {
+        "seed": 7,
+        "drawn": 5,
+        "confirmed": 5
+      }
+    },
+    "roman/juno": {
+      "forms": [
+        {
+          "form": "Juno",
+          "note": "The recognition error \"Juiio\" (volume 3, scan p. 216, \"Juno Inferna\") is listed; through it the tolerant search also brings up three times \"Julio\" (Julius), flagged and not mentions."
+        },
+        {
+          "form": "Junonis",
+          "note": "In a Latin phrase (volume 1, scan p. 476)."
+        },
+        {
+          "form": "Junoni",
+          "note": "In a Latin verse (volume 2, scan p. 853)."
+        }
+      ],
+      "ocr": {
+        "Juao": "Juno",
+        "Juiio": "Juno"
+      },
+      "known": [
+        {
+          "volume": "smith-2",
+          "page": 672,
+          "how": "The god's own article, headword as printed: \"JUNO\". It begins on this page (printed 658) in the right column, stored line 100, and ends on scan p. 673 (printed 659) in the left column, stored line 53, with the signature \"[L. S.]\"."
+        }
+      ],
+      "sample": {
+        "seed": 7,
+        "drawn": 5,
+        "confirmed": 5
+      }
+    },
+    "roman/neptune": {
+      "forms": [
+        {
+          "form": "Neptunus"
+        },
+        {
+          "form": "Neptune"
+        }
+      ],
+      "ocr": {
+        "NEPTU'NUS": "Neptunus",
+        "Neptuue": "Neptune"
+      },
+      "known": [
+        {
+          "volume": "smith-2",
+          "page": 1173,
+          "how": "The god's own article, headword as printed: \"NEPTU'NUS\". It begins on this page (printed 1159) in the right column, stored line 111, and ends on the same page in the right column, stored line 135, with the signature \"[L. S.]\"."
+        }
+      ],
+      "sample": {
+        "seed": 7,
+        "drawn": 5,
+        "confirmed": 5
+      }
+    },
+    "roman/ceres": {
+      "forms": [
+        {
+          "form": "Ceres"
+        }
+      ],
+      "known": [
+        {
+          "volume": "smith-1",
+          "page": 979,
+          "how": "The closing part of the article \"DEME'TER\", which treats the Roman goddess: from \"The Romans received the worship of Demeter, to whom they applied the name of Ceres\" (printed p. 961, left column, stored line 36) to the end of the article in the right column (stored line 93)."
+        },
+        {
+          "volume": "smith-1",
+          "page": 691,
+          "how": "The headword \"CERES. [Demeter.]\": a cross-reference of one line. Ceres has no article of her own."
+        }
+      ],
+      "sample": {
+        "seed": 7,
+        "drawn": 5,
+        "confirmed": 5
+      }
+    },
+    "roman/minerva": {
+      "forms": [
+        {
+          "form": "Minerva"
+        }
+      ],
+      "known": [
+        {
+          "volume": "smith-2",
+          "page": 1104,
+          "how": "The god's own article, headword as printed: \"MINERVA\". It begins on this page (printed 1090) in the left column, stored line 15, and ends on the same page in the right column, stored line 112, with the signature \"[L. S.]\"."
+        }
+      ],
+      "sample": {
+        "seed": 7,
+        "drawn": 5,
+        "confirmed": 5
+      }
+    },
+    "roman/apollo": {
+      "see": "greek/apollo",
+      "known": [
+        {
+          "volume": "smith-1",
+          "page": 250,
+          "how": "The closing part of the one article \"APOLLO\", which treats the Roman worship: from \"In the religion of the early Romans there is no trace of the worship of Apollo\" (printed p. 232, left column, stored line 56) to the temple of Augustus on the Palatine (right column, about stored line 90); the works of art follow."
+        }
+      ]
+    },
+    "roman/diana": {
+      "forms": [
+        {
+          "form": "Diana"
+        }
+      ],
+      "ocr": {
+        "DIA'NA": "Diana"
+      },
+      "known": [
+        {
+          "volume": "smith-1",
+          "page": 1018,
+          "how": "The god's own article, headword as printed: \"DIA'NA\". It begins on this page (printed 1000) in the left column, stored line 46, and ends on the same page in the right column, stored line 115, with the signature \"[L. S.]\"."
+        }
+      ],
+      "sample": {
+        "seed": 7,
+        "drawn": 5,
+        "confirmed": 4,
+        "note": "Not a mention: \"the Lydia and the Diana\" (volume 1, scan p. 669), the title of a poem of Valerius Cato. One more is a German book title, \"Tempel der Diana von Ephesus\"."
+      }
+    },
+    "roman/mars": {
+      "forms": [
+        {
+          "form": "Mars"
+        }
+      ],
+      "known": [
+        {
+          "volume": "smith-2",
+          "page": 975,
+          "how": "The god's own article, headword as printed: \"MARS\". It begins on this page (printed 961) in the right column, stored line 123, and ends on scan p. 976 (printed 962) in the left column, stored line 50, with the signature \"[L. S.]\"."
+        }
+      ],
+      "sample": {
+        "seed": 7,
+        "drawn": 5,
+        "confirmed": 5
+      }
+    },
+    "roman/venus": {
+      "forms": [
+        {
+          "form": "Venus",
+          "note": "Also the planet in a few astronomical places, and the Greek goddess in works of art (\"the Medicean Venus\")."
+        }
+      ],
+      "known": [
+        {
+          "volume": "smith-3",
+          "page": 1251,
+          "how": "The god's own article, headword as printed: \"VENUS\". It begins on this page (printed 1239) in the right column, stored line 106, and ends on scan p. 1252 (printed 1240) in the right column, stored line 84, with the signature \"[L. S.]\"."
+        }
+      ],
+      "sample": {
+        "seed": 7,
+        "drawn": 5,
+        "confirmed": 5
+      }
+    },
+    "roman/vulcan": {
+      "forms": [
+        {
+          "form": "Vulcanus"
+        },
+        {
+          "form": "Vulcan"
+        }
+      ],
+      "ocr": {
+        "VULCA'NUS": "Vulcanus"
+      },
+      "known": [
+        {
+          "volume": "smith-3",
+          "page": 1297,
+          "how": "The god's own article, headword as printed: \"VULCA'NUS\". It begins on this page (printed 1285) in the left column, stored line 36, and ends on the same page in the left column, stored line 72, with the signature \"[L. S.]\"."
+        }
+      ],
+      "sample": {
+        "seed": 7,
+        "drawn": 5,
+        "confirmed": 5
+      }
+    },
+    "roman/mercury": {
+      "forms": [
+        {
+          "form": "Mercurius",
+          "note": "The next two headwords are other bearers: Mercurius Monachus and Mercurius Trismegistus (volume 2, scan p. 1060)."
+        },
+        {
+          "form": "Mercury",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The god in most places; the planet in the astronomical articles (two of twelve hits read)."
+        }
+      ],
+      "ocr": {
+        "MPIRCU'RIUS": "Mercurius",
+        "Mercuiius": "Mercurius"
+      },
+      "known": [
+        {
+          "volume": "smith-2",
+          "page": 1060,
+          "how": "The god's own article, headword as printed: \"MERCU'RIUS\". The stored text has \"MPIRCU'RIUS\"; the page image shows \"MERCU'RIUS\". It begins on this page (printed 1046) in the right column, stored line 86, and ends on the same page in the right column, stored line 123, with the signature \"[L. S.]\"."
+        }
+      ],
+      "sample": {
+        "seed": 7,
+        "drawn": 5,
+        "confirmed": 4,
+        "note": "The five sure hits are all there are, and all were read: four are the god (\"Mercurius\" in his article and in a list of gods), one is Mercurius Monachus in the next article. Of the flagged \"Mercury\", twelve hits were read: ten the god, two the planet."
+      }
+    },
+    "roman/vesta": {
+      "forms": [
+        {
+          "form": "Vesta"
+        }
+      ],
+      "known": [
+        {
+          "volume": "smith-3",
+          "page": 1261,
+          "how": "The god's own article, headword as printed: \"VESTA\". It begins on this page (printed 1249) in the left column, stored line 26, and ends on the same page in the right column, stored line 96, with the signature \"[L. S.]\"."
+        }
+      ],
+      "sample": {
+        "seed": 7,
+        "drawn": 5,
+        "confirmed": 5
+      }
+    },
+    "roman/janus": {
+      "forms": [
+        {
+          "form": "Janus",
+          "note": "The god in about nine places of ten. Not the god: the scholar Janus (L. von Jan, on Pliny: volume 3, scan pp. 566, 638, 769; Jo. Wil. Janus, volume 2, scan p. 505), the journal \"Janus\" (volume 3, scan p. 891), and first names of scholars not caught by the flagged phrases below. The tolerant search adds some twenty second halves of names cut at a line end (\"Aemi-/lianus\", \"Se-/janus\"); they are flagged and are not mentions."
+        },
+        {
+          "form": "Janus Cornarius",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "Not the god: the first name of a scholar of the sixteenth to eighteenth century, in the notes on editions."
+        },
+        {
+          "form": "Janus Comarius",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "Not the god: the first name of a scholar of the sixteenth to eighteenth century, in the notes on editions."
+        },
+        {
+          "form": "Janus Douza",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "Not the god: the first name of a scholar of the sixteenth to eighteenth century, in the notes on editions."
+        },
+        {
+          "form": "Janus Rutgersius",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "Not the god: the first name of a scholar of the sixteenth to eighteenth century, in the notes on editions."
+        },
+        {
+          "form": "Janus Lascaris",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "Not the god: the first name of a scholar of the sixteenth to eighteenth century, in the notes on editions."
+        },
+        {
+          "form": "Janus Bake",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "Not the god: the first name of a scholar of the sixteenth to eighteenth century, in the notes on editions."
+        },
+        {
+          "form": "Janus Bloch",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "Not the god: the first name of a scholar of the sixteenth to eighteenth century, in the notes on editions."
+        },
+        {
+          "form": "Janus Parrhasius",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "Not the god: the first name of a scholar of the sixteenth to eighteenth century, in the notes on editions."
+        }
+      ],
+      "known": [
+        {
+          "volume": "smith-2",
+          "page": 564,
+          "how": "The god's own article, headword as printed: \"JANUS and JANA\". It begins on this page (printed 550) in the right column, stored line 135, and ends on scan p. 566 (printed 552) in the left column, stored line 10, with the signature \"[L. S.]\"."
+        }
+      ],
+      "sample": {
+        "seed": 7,
+        "drawn": 5,
+        "confirmed": 4,
+        "note": "Not a mention: \"Janus\", a journal (volume 3, scan p. 891). All sure hits outside the god's article were then read: about ten of 86 are not the god (see the note of the form)."
+      }
+    },
+    "roman/saturn": {
+      "forms": [
+        {
+          "form": "Saturnus"
+        },
+        {
+          "form": "Saturn",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The god (\"the temple of Saturn\", \"the head of Saturn\"), and as often the abbreviated title of Macrobius' Saturnalia in references (\"Macrob. Saturn. i. 10\")."
+        }
+      ],
+      "ocr": {
+        "Saiurnus": "Saturnus"
+      },
+      "known": [
+        {
+          "volume": "smith-3",
+          "page": 738,
+          "how": "The god's own article, headword as printed: \"SATURNUS\". It begins on this page (printed 726) in the right column, stored line 94, and ends on scan p. 739 (printed 727) in the left column, stored line 16, with the signature \"[L. S.]\"."
+        }
+      ],
+      "sample": {
+        "seed": 0,
+        "drawn": 18,
+        "confirmed": 17,
+        "note": "All eighteen sure hits were read, not a draw. One is not a mention: \"Saturnus, or Saturnalia\", the title of a work (volume 2, scan p. 175). Of the flagged \"Saturn\", fourteen hits were read: four the god, ten the reference \"Macrob. Saturn.\"."
+      }
+    }
+  },
+  "probes": [
+    {
+      "volume": "smith-2",
+      "page": 673,
+      "result": "The end of the article Juno and the first page of the article Jupiter, read in full. Every mention by name is marked: Juno ×9, Jupiter ×18 with the headword and both running heads, Janus, and the Greek Zeus, Hera, Artemis. Missed at first: \"per Juvem Lopidem jurare\", a recognition error for Jovem, now listed. Not searched, by design: the by-names (Lucina, Tonans, Stator, Feretrius, Capitolinus and twenty more) and the old forms \"Diovis pater\", \"Diespiter\"."
+    },
+    {
+      "volume": "smith-1",
+      "page": 978,
+      "result": "The second page of the article Demeter, read in full. Every mention is marked: Demeter ×25, Zeus ×9, Poseidon ×2, Hestia, Hera, Aides, Hermes (once stored \"Hennes\"), \"Dio-/nysus\" over a line end, Pluto ×6 and Aidoneus ×2 (flagged, all the god here). No miss among the names. Not matched: the second running head, stored \"13EMETER\"; \"Cer.\" in a reference to Callimachus. Cronus is not mapped."
+    },
+    {
+      "volume": "smith-3",
+      "page": 769,
+      "result": "A page outside the gods' articles (the works of the sculptor Scopas), read in full. Every mention is marked: Vesta, Mars, Minerva, Hermes ×2, Athena, Apollo ×3, Neptune, \"Aphro-/dite\" over a line end. No miss. One sure hit is not the god: \"Janus, Cod. Bamb.\", a scholar; this led to reading every Janus hit outside the article (see the note of the form)."
+    }
+  ]
+}
