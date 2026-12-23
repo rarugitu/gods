@@ -17,6 +17,7 @@ import { after, test } from "node:test";
 import { fileURLToPath } from "node:url";
 
 import {
+  allDocs,
   checkFingerprint,
   citables,
   loadContent,
@@ -67,6 +68,28 @@ const INTRO = "content/pages/intro-testian.yaml";
 
 /** The day the approvals of the sample are dated. */
 const TODAY = "2026-12-23";
+
+/**
+ * The fingerprint an approval of the sample stores, read from the fixture:
+ * the tests below take approvals out and look for their first digits.
+ */
+function storedApproval(file: string, lang: string): string {
+  const doc = allDocs(loadContent(SAMPLE)).find(
+    (item) => item.sourceFile === file,
+  );
+  const print = doc?.approvals?.[lang]?.fingerprint;
+  assert.ok(print !== undefined, `${file} is approved in ${lang}`);
+  return print;
+}
+
+/** The approval of the page of Testus in the language pages are drafted in. */
+const TESTUS_APPROVED = storedApproval(TESTUS, "en");
+/** The last digits of the approval of the Mock Mountain in that language. */
+const MOUNTAIN_APPROVED_END = storedApproval(MOUNTAIN, "en").slice(-5);
+
+/** The verdict of the one claim of the Mock Mountain, as the fixture has it. */
+const MOUNTAIN_VERDICT =
+  / {4}check:\n {6}verdict: supported\n {6}date: 2026-12-23\n {6}fingerprint: sha256:[0-9a-f]{16}\n/;
 
 const temporary: string[] = [];
 after(() => {
@@ -1128,10 +1151,11 @@ const CASES: Case[] = [
     code: "approval-stale",
     file: TESTUS,
     severity: "error",
-    message:
-      /^approved text changed: the approval of 2026-12-23 in "en" was given for sha256:758fa4dbb9a4…, and the text now gives sha256:[0-9a-f]{12}…; the owner must approve again$/,
+    message: new RegExp(
+      `^approved text changed: the approval of 2026-12-23 in "en" was given for ${TESTUS_APPROVED.slice(0, 19)}…, and the text or the evidence of its citations now gives sha256:[0-9a-f]{12}…; the owner must approve again$`,
+    ),
     path: "approvals.en",
-    at: "  en:\n    date: 2026-12-23\n    fingerprint: sha256:758f",
+    at: `  en:\n    date: 2026-12-23\n    fingerprint: ${TESTUS_APPROVED.slice(0, 11)}`,
     breakIt: (root) => {
       edit(
         root,
@@ -1139,6 +1163,47 @@ const CASES: Case[] = [
         swap(
           "en: Testus is the first of the sample gods",
           "en: Testus is the second of the sample gods",
+        ),
+      );
+    },
+  },
+  {
+    // The approval of the language pages are drafted in covers the passages
+    // the owner checked the claims against: another passage of the same scan
+    // page, which the quote check finds, makes it stale.
+    name: "a passage swapped under an approved claim",
+    code: "approval-stale",
+    file: TESTUS,
+    severity: "error",
+    message:
+      /^approved text changed: the approval of 2026-12-23 in "en" was given for sha256:[0-9a-f]{12}…, and the text or the evidence of its citations now gives sha256:[0-9a-f]{12}…; the owner must approve again$/,
+    path: "approvals.en",
+    breakIt: (root) => {
+      edit(
+        root,
+        TESTUS,
+        swap(
+          "              - text: and the trials began anew.\n",
+          "              - text: On the first day of every week the Testians cleaned the lamp.\n",
+        ),
+      );
+    },
+  },
+  {
+    name: "an approved translation that changed",
+    code: "approval-stale",
+    file: TESTUS,
+    severity: "error",
+    message:
+      /^approved text changed: the approval of 2026-12-23 in "pl" was given for sha256:[0-9a-f]{12}…, and the text now gives sha256:[0-9a-f]{12}…; the owner must approve again$/,
+    path: "approvals.pl",
+    breakIt: (root) => {
+      edit(
+        root,
+        TESTUS,
+        swap(
+          "pl: Testus jest pierwszym z bogów prób",
+          "pl: Testus jest drugim z bogów prób",
         ),
       );
     },
@@ -1213,7 +1278,7 @@ const CASES: Case[] = [
         root,
         TESTUS,
         swap(
-          "  en:\n    date: 2026-12-23\n    fingerprint: sha256:758fa4dbb9a4beae5e630a68a24c6b1212f2f072cfd4a240f12771e0ae80a0f0\n",
+          `  en:\n    date: 2026-12-23\n    fingerprint: ${TESTUS_APPROVED}\n`,
           "",
         ),
       );
@@ -1225,7 +1290,7 @@ const CASES: Case[] = [
     file: TESTUS,
     severity: "error",
     message:
-      /^approved in "pl", but the "en" text changed after its approval: a translation is made from the approved "en" text/,
+      /^approved in "pl", but the "en" text or the evidence of its citations changed after its approval: a translation is made from the approved "en" text/,
     breakIt: (root) => {
       edit(
         root,
@@ -1250,8 +1315,8 @@ const CASES: Case[] = [
         root,
         MOUNTAIN,
         swap(
-          "774ee\n    with: testian/testus",
-          "774ee\n    with: testian/nobody",
+          `${MOUNTAIN_APPROVED_END}\n    with: testian/testus`,
+          `${MOUNTAIN_APPROVED_END}\n    with: testian/nobody`,
         ),
       );
     },
@@ -1269,8 +1334,8 @@ const CASES: Case[] = [
         root,
         MOUNTAIN,
         swap(
-          "774ee\n    with: testian/testus",
-          "774ee\n    with: testian/sample-sisters",
+          `${MOUNTAIN_APPROVED_END}\n    with: testian/testus`,
+          `${MOUNTAIN_APPROVED_END}\n    with: testian/sample-sisters`,
         ),
       );
     },
@@ -1410,13 +1475,54 @@ const CASES: Case[] = [
     },
   },
   {
-    name: "statements of an approved file without a verdict",
+    // Taking a verdict out must not be a way to hide a stale one: an
+    // approved file has a verdict on every statement that carries citations.
+    name: "a verdict taken out of an approved file",
     code: "verdict-missing",
     file: MOUNTAIN,
-    severity: "warning",
+    severity: "error",
     message:
-      /^1 of 1 statements have no verdict of the pre-check \(g1\): a page is pre-checked before the owner reviews it$/,
+      /^1 of 1 statements have no verdict of the pre-check \(g1\): an approved file has a current verdict on every statement that carries citations; run the pre-check on them$/,
     path: "",
+    breakIt: (root) => {
+      edit(root, MOUNTAIN, (text) => {
+        assert.equal(text.match(MOUNTAIN_VERDICT)?.length, 1);
+        return text.replace(MOUNTAIN_VERDICT, "");
+      });
+    },
+  },
+  {
+    name: "a verdict taken out of an approved file, for the release",
+    code: "verdict-missing",
+    file: MOUNTAIN,
+    severity: "error",
+    message: /^1 of 1 statements have no verdict of the pre-check \(g1\)/,
+    options: () => ({ mode: "release" }),
+    breakIt: (root) => {
+      edit(root, MOUNTAIN, (text) => text.replace(MOUNTAIN_VERDICT, ""));
+    },
+  },
+  {
+    name: "one verdict of many taken out of an approved page",
+    code: "verdict-missing",
+    file: TESTUS,
+    severity: "error",
+    message:
+      /^1 of 15 statements have no verdict of the pre-check \(s1\): an approved file has a current verdict/,
+    breakIt: (root) => {
+      edit(
+        root,
+        TESTUS,
+        swap(
+          `    check:
+      verdict: supported
+      date: 2026-12-23
+      fingerprint: sha256:1d994e1ba804639f
+`,
+          "",
+        ),
+      );
+    },
     // A file that carries no approval is not expected to be pre-checked yet.
     pass: { file: SISTERS },
   },
@@ -1831,11 +1937,7 @@ test("the sample has no errors while it is written", () => {
     findings
       .filter((finding) => finding.severity === "warning")
       .map((finding) => `${finding.file} ${finding.code}`),
-    [
-      `${MOUNTAIN} verdict-missing`,
-      `${TESTUS} verdict-missing`,
-      `${TESTUS} cites-without-quote`,
-    ],
+    [`${TESTUS} cites-without-quote`],
   );
 });
 
@@ -1880,7 +1982,10 @@ test("a rule does not report in a mode that gives it no severity", () => {
   assert.equal(severityOf("verdict-stale", "draft"), "warning");
   assert.equal(severityOf("verdict-stale", "draft", true), "error");
   assert.equal(severityOf("verdict-missing", "draft"), null);
-  assert.equal(severityOf("verdict-missing", "draft", true), "warning");
+  assert.equal(severityOf("verdict-missing", "release"), "warning");
+  // In a file that carries an approval, a missing verdict fails the check.
+  assert.equal(severityOf("verdict-missing", "draft", true), "error");
+  assert.equal(severityOf("verdict-missing", "release", true), "error");
   for (const [code, rule] of Object.entries(RULES)) {
     assert.ok(rule.about.length >= 20, code);
     assert.ok(rule.draft !== null || rule.release !== null, code);

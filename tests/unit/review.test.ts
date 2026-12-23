@@ -28,6 +28,7 @@ import {
   renderSheet,
 } from "../../tools/lib/review.ts";
 import type { ReviewContext } from "../../tools/lib/review.ts";
+import { languageName } from "../../tools/lib/review-parts.ts";
 
 const REPOSITORY = fileURLToPath(new URL("../../", import.meta.url));
 const SAMPLE = join(REPOSITORY, "tests/unit/fixtures/content/sample");
@@ -317,8 +318,14 @@ test("the claim sheet shows each statement with its citation, passage, scan link
     /<ins>Mock Mountain<\/ins><sup>→ glossary:mock-mountain<\/sup>/u,
   );
   assert.match(entry(sheet, "s3"), /<em>lucerna<\/em><sup>la<\/sup>/u);
-  // A statement without a verdict says so.
-  assert.match(entry(sheet, "m1"), /❔ \*\*Checker:\*\* no verdict yet\./u);
+  // A statement without a verdict says so: on a draft that the pre-check
+  // has not seen yet.
+  const draft = sheetOf(SAMPLE, "testian/sample-sisters", "en");
+  assert.match(entry(draft, "s1"), /❔ \*\*Checker:\*\* no verdict yet\./u);
+  assert.match(
+    section(draft, "attention"),
+    /^- ❔ \*\*The pre-check has not run\*\*: none of its 4 statements has a verdict\.$/mu,
+  );
 });
 
 test("what needs the owner's attention stands first, the most serious first", () => {
@@ -857,6 +864,105 @@ test("a sheet ends with the fingerprint an approval would record, and says who a
   // The legend follows, last.
   assert.ok(
     sheet.indexOf('## <a id="approval">') < sheet.indexOf('## <a id="legend">'),
+  );
+});
+
+test("the claim sheet says that its approval covers the passages, the language sheet that it does not", () => {
+  const claims = section(sheetOf(SAMPLE, "testian/testus", "en"), "approval");
+  assert.match(
+    claims,
+    /A fingerprint is computed from what a reader of the English page sees \([^)]*\) and from the evidence you checked each statement against, as both stand on this sheet: for every citation the volume, the scan pages and every quoted passage word for word\./u,
+  );
+  assert.match(
+    claims,
+    /if a word of the text or of a quoted passage changes afterwards, or a citation is moved to another volume or scan page, the fingerprint no longer matches, the approval counts as stale/u,
+  );
+  assert.match(
+    claims,
+    /A verdict never stands in for your approval: a new pre-check of a changed passage leaves the approval stale\./u,
+  );
+  // The old sentence, which was true before the evidence was covered.
+  assert.doesNotMatch(
+    claims,
+    /A change there does not make the approval stale/u,
+  );
+
+  const language = section(sheetOf(SAMPLE, "testian/testus", "pl"), "approval");
+  assert.match(
+    language,
+    /This review covers language and name forms only, so this fingerprint does not cover the evidence: the volume and the scan pages of a citation, and the stored passages that the Polish page does not print\. Those belong to your approval of the English text/u,
+  );
+  assert.doesNotMatch(language, /from the evidence you checked/u);
+});
+
+test("a passage swapped under an approved claim shows on both sheets as a stale approval", () => {
+  const root = copyOfSample();
+  edit(root, TESTUS, (text) =>
+    text.replace(
+      "              - text: and the trials began anew.\n",
+      "              - text: On the first day of every week the Testians cleaned the lamp.\n",
+    ),
+  );
+  const claims = sheetOf(root, "testian/testus", "en");
+  assert.match(
+    section(claims, "attention"),
+    /^- ⚠️ \*\*Approval stale\*\*: approved on 2026-12-23, but the text or the evidence of its citations has changed since\. It needs your approval again\.$/mu,
+  );
+  assert.match(
+    section(claims, "approval"),
+    /\| `testian\/testus` \| `en` \| `sha256:[0-9a-f]{64}` \| ⚠️ \*\*approval stale\*\*: approved on 2026-12-23, but the text or the evidence of its citations has changed since \|/u,
+  );
+  // The translation did not change, and its sheet says which text did.
+  const language = sheetOf(root, "testian/testus", "pl");
+  assert.match(
+    section(language, "attention"),
+    /^- ⚠️ \*\*The English text is not approved\*\*: \*\*approval stale\*\*: approved on 2026-12-23, but the text or the evidence of its citations has changed since\./mu,
+  );
+  assert.match(
+    section(language, "approval"),
+    /\| `testian\/testus` \| `pl` \| `sha256:[0-9a-f]{64}` \| approved on 2026-12-23 \|/u,
+  );
+});
+
+test("a verdict taken out of an approved page is shown as failing", () => {
+  const root = copyOfSample();
+  edit(root, TESTUS, (text) =>
+    text.replace(
+      /( {14}- text: and the trials began anew\.\n) {8}check:\n {10}verdict: supported\n {10}date: 2026-12-23\n {10}fingerprint: sha256:[0-9a-f]{16}\n/u,
+      "$1",
+    ),
+  );
+  const sheet = sheetOf(root, "testian/testus", "en");
+  assert.match(
+    section(sheet, "attention"),
+    /^- ❌ \*\*No verdict yet\*\* for 1 statement: \[`m2`\]\(#st-m2\)\. An approved file carries a verdict on every statement with citations: the content check fails until the pre-check has given it\.$/mu,
+  );
+  assert.match(entry(sheet, "m2"), /❔ \*\*Checker:\*\* no verdict yet\./u);
+});
+
+test("a sheet names a language as the language pages are drafted in names it", () => {
+  // The names come from the data: the sheets of a site that drafts its
+  // pages in another language call the same languages by other names.
+  const model = contextOf(SAMPLE).model;
+  assert.equal(languageName(model, "en"), "English");
+  assert.equal(languageName(model, "pl"), "Polish");
+  const other = { ...model, defaultLanguage: "pl" };
+  assert.equal(languageName(other, "en"), "angielski");
+  assert.equal(languageName(other, "pl"), "polski");
+  // A code that names no language: what the data file calls it, or the code.
+  const invented = {
+    ...model,
+    languages: [
+      ...model.languages,
+      { code: "qzz", name: "Fixturish", default: false },
+    ],
+  };
+  assert.equal(languageName(invented, "qzz"), "Fixturish");
+  assert.equal(languageName(model, "qzz"), "qzz");
+  // The legend of a language sheet names the language of that sheet.
+  assert.match(
+    section(sheetOf(SAMPLE, "testian/testus", "pl"), "legend"),
+    /^- A quote from a listed Polish printing is shown in modern spelling/mu,
   );
 });
 

@@ -44,6 +44,10 @@ domains:
         pages: [1]
         quotes:
           - text: he kept the lamp of trials upon the Mock Mountain
+    check:
+      verdict: supported
+      date: 2026-12-23
+      fingerprint: sha256:dacf0bf5a237e250
 
 symbols:
   - id: staff
@@ -56,6 +60,10 @@ symbols:
         pages: [2]
         quotes:
           - text: In his hand Testus bore a checkered staff.
+    check:
+      verdict: supported
+      date: 2026-12-23
+      fingerprint: sha256:071a918ad3e55e3a
 
 relatives:
   - id: rel-testia
@@ -70,6 +78,10 @@ relatives:
         pages: [1]
         quotes:
           - text: Testia his sister counted the trials
+    check:
+      verdict: supported
+      date: 2026-12-23
+      fingerprint: sha256:89b57532d526cdbe
   - id: rel-protos
     kind: parent
     name: { en: Protos, pl: Protos }
@@ -81,6 +93,10 @@ relatives:
         pages: [1]
         quotes:
           - text: Protos begat them both before the first trial was run.
+    check:
+      verdict: supported
+      date: 2026-12-23
+      fingerprint: sha256:3070caafc326518a
   - id: rel-nulla
     kind: parent
     name: { en: Nulla, pl: Nulla }
@@ -93,6 +109,10 @@ relatives:
         pages: [0]
         quotes:
           - text: Others make Nulla his mother.
+    check:
+      verdict: supported
+      date: 2026-12-23
+      fingerprint: sha256:a7187dd5e8d9dccc
   - id: rel-mockish
     kind: counterpart
     name: { en: Testus, pl: Testus }
@@ -104,6 +124,10 @@ relatives:
         pages: [0]
         quotes:
           - text: The Mockish people called him by the same name.
+    check:
+      verdict: supported
+      date: 2026-12-23
+      fingerprint: sha256:9fba1d9544dfe0fb
 
 summary:
   - id: s1
@@ -179,6 +203,10 @@ summary:
               pl:
                 text: Testus strzeże lampy na zmyślonej górze.
                 ours: true
+    check:
+      verdict: supported
+      date: 2026-12-23
+      fingerprint: sha256:b13e6da3a4be6364
   - id: s4
     text:
       en: "The Mockish people knew him too: see [[mockish/testus|the Mockish Testus]]."
@@ -202,6 +230,10 @@ myths:
             quotes:
               - text: When the lamp went out, Testus lit it again from a green spark,
                 page: 3
+        check:
+          verdict: supported
+          date: 2026-12-23
+          fingerprint: sha256:d30b7915c19ce0e1
       - id: m2
         text:
           en: Then the trials began anew, as *The Lamps* tells.
@@ -214,6 +246,10 @@ myths:
             pages: [3]
             quotes:
               - text: and the trials began anew.
+        check:
+          verdict: supported
+          date: 2026-12-23
+          fingerprint: sha256:ee419e08483cb3c3
 
 variants:
   - id: keeper-testia
@@ -231,6 +267,10 @@ variants:
             pages: [0]
             quotes:
               - text: Some say that the lamp was kept not by Testus but by Testia.
+        check:
+          verdict: supported
+          date: 2026-12-23
+          fingerprint: sha256:c7ef13ff0b98af4b
   - id: mother-nulla
     of: rel-protos
     claims:
@@ -245,6 +285,10 @@ variants:
             pages: [0]
             quotes:
               - text: Others make Nulla his mother.
+        check:
+          verdict: supported
+          date: 2026-12-23
+          fingerprint: sha256:ef304370a02e16dd
 
 sections:
   - kind: rites
@@ -261,13 +305,17 @@ sections:
             pages: [3]
             quotes:
               - text: On the first day of every week the Testians cleaned the lamp.
+        check:
+          verdict: supported
+          date: 2026-12-23
+          fingerprint: sha256:ed0256d030881fb7
 
 image: testus-statue
 
 approvals:
   en:
     date: 2026-12-23
-    fingerprint: sha256:758fa4dbb9a4beae5e630a68a24c6b1212f2f072cfd4a240f12771e0ae80a0f0
+    fingerprint: sha256:3a04afbb1db02ffc058d8bba219be604e823ee12bf6409672d6a6f5eb9dd49aa
   pl:
     date: 2026-12-23
     fingerprint: sha256:d63437273007549f3199c38cf6fd5df6aef24e94789f38911b57ad0da865f987

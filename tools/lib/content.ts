@@ -273,6 +273,7 @@ export function loadContent(options: string | LoadOptions = {}): ContentModel {
     const doc: LoadedImage = {
       ...parsed,
       fileType: "image",
+      defaultLanguage: model.defaultLanguage,
       key: `image:${nameId}`,
       sourceFile: file,
       fileSha256,
@@ -313,6 +314,7 @@ export function loadContent(options: string | LoadOptions = {}): ContentModel {
     const doc: LoadedGlossaryEntry = {
       ...parsed,
       fileType: "glossary",
+      defaultLanguage: model.defaultLanguage,
       key: `glossary:${nameId}`,
       sourceFile: file,
     };
@@ -355,6 +357,7 @@ export function loadContent(options: string | LoadOptions = {}): ContentModel {
       const doc: LoadedGodPage = {
         ...parsed,
         fileType: "god-page",
+        defaultLanguage: model.defaultLanguage,
         key,
         sourceFile: file,
       };
@@ -379,6 +382,7 @@ export function loadContent(options: string | LoadOptions = {}): ContentModel {
     const doc: LoadedPlainPage = {
       ...parsed,
       fileType: "plain-page",
+      defaultLanguage: model.defaultLanguage,
       key: `page:${nameId}`,
       sourceFile: file,
     };

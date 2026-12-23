@@ -8,6 +8,7 @@
 
 import {
   checkFingerprint,
+  coversEvidence,
   fingerprint,
   shownQuotes,
 } from "./content-fingerprint.ts";
@@ -407,13 +408,45 @@ export function resolveInline(
 // ---------------------------------------------------------------------------
 // Approvals
 
-/** `approved`: recorded, and the text has not changed since. `stale`: recorded, but the text has changed. */
+/**
+ * `approved`: recorded, and what the approval was given for has not changed
+ * since. `stale`: recorded, but it has changed: the text or, in the default
+ * language of the site, the evidence of a citation (`approvalSubject`).
+ */
 export type ApprovalState = "approved" | "stale" | "none";
 
 export function approvalState(doc: ContentDoc, lang: string): ApprovalState {
   const approval = doc.approvals?.[lang];
   if (approval === undefined) return "none";
   return approval.fingerprint === fingerprint(doc, lang) ? "approved" : "stale";
+}
+
+/**
+ * True when an approval of a file in a language is given for evidence too:
+ * the language is the default one, and the file carries a citation.
+ */
+export function hasCoveredEvidence(doc: ContentDoc, lang: string): boolean {
+  return (
+    coversEvidence(doc, lang) &&
+    citeLists(doc).some((list) => list.cites.length > 0)
+  );
+}
+
+/**
+ * What an approval of a file in a language is given for, in words for a
+ * message ("the … changed after its approval"): the text; for an image the
+ * record and its file; and in the default language of the site, where the
+ * owner reviews every claim against its passages, also the evidence of the
+ * citations (the volume, the scan pages and the stored quotes).
+ */
+export function approvalSubject(doc: ContentDoc, lang: string): string {
+  const evidence = hasCoveredEvidence(doc, lang);
+  if (doc.fileType === "image") {
+    return evidence
+      ? "record, its image file or the evidence of its citations"
+      : "record or its image file";
+  }
+  return evidence ? "text or the evidence of its citations" : "text";
 }
 
 /** True when the owner's approval is recorded for this language and matches the text as it is now. */

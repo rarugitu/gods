@@ -614,62 +614,87 @@ function setLeaf(root: unknown, path: string[], value: unknown): void {
 }
 
 test("every value of a page changes the fingerprint, except those the format leaves out", () => {
-  // What `fingerprint(page, "en")` must NOT cover, as paths of the file.
-  const leftOut: RegExp[] = [
-    /^(key|sourceFile)$/, // added by the loader, not in the file
-    /(^|\.)pl$/, // a text of the other language
-    /\.shown\.pl\./, // what pages of the other language show of a quote
-    /(^|\.)check\./, // verdicts
-    /(^|\.)flags\./, // flags
-    /^approvals\./, // approvals
-    /\.exempt$/, // the reason a claim needs no citation
-    /\.cites\.\d+\.(volume|pages\.\d+)$/, // where the passage is in the library
-    /\.quotes\.\d+\.page$/,
-  ];
   const page = god(sample, "testian/testus");
-  const before = fingerprint(page, "en");
-  let covered = 0;
-  let skipped = 0;
-  for (const leaf of leaves(page)) {
-    const path = leaf.path.join(".");
-    // The loader sets the kind of file; it is not a value of the file.
-    if (path === "fileType") continue;
-    const copy = structuredClone(page);
-    setLeaf(
-      copy,
-      leaf.path,
-      typeof leaf.value === "string"
-        ? `${leaf.value} changed`
-        : typeof leaf.value === "number"
-          ? leaf.value + 1
-          : leaf.value !== true,
-    );
-    const changed = fingerprint(copy, "en") !== before;
-    let expected = !leftOut.some((pattern) => pattern.test(path));
-    // The stored words of a quote are seen in a language only when it shows
-    // the quote without words of its own.
-    if (/\.quotes\.\d+\.text$/.test(path)) {
-      const quote = leaf.path
-        .slice(0, -1)
-        .reduce<unknown>(
-          (value, key) => (value as Record<string, unknown>)[key],
-          page,
-        ) as {
-        shown?: Record<string, { text?: string }>;
-      };
-      const shown = quote.shown?.["en"];
-      expected = shown !== undefined && shown.text === undefined;
+  const base = sample.defaultLanguage;
+  const languages = sample.languages.map((language) => language.code);
+  assert.equal(languages.length, 2);
+  for (const lang of languages) {
+    const others = languages.filter((code) => code !== lang);
+    // What `fingerprint(page, lang)` must NOT cover, as paths of the file.
+    const leftOut: RegExp[] = [
+      /^(key|sourceFile)$/, // added by the loader, not in the file
+      ...others.flatMap((code) => [
+        new RegExp(`(^|\\.)${code}$`), // a text of the other language
+        new RegExp(`\\.shown\\.${code}\\.`), // what its pages show of a quote
+      ]),
+      /(^|\.)check\./, // verdicts
+      /(^|\.)flags\./, // flags
+      /^approvals\./, // approvals
+      /\.exempt$/, // the reason a claim needs no citation
+    ];
+    // The evidence of a citation: where the passage is in the library, and
+    // the scan page of a quote. Covered in the default language only, whose
+    // review is the claim review.
+    const evidence: RegExp[] = [
+      /\.cites\.\d+\.(volume|pages\.\d+)$/,
+      /\.quotes\.\d+\.(page|fromImage)$/,
+    ];
+    const before = fingerprint(page, lang);
+    let covered = 0;
+    let skipped = 0;
+    let evidenceLeaves = 0;
+    let storedQuotes = 0;
+    for (const leaf of leaves(page)) {
+      const path = leaf.path.join(".");
+      // The loader sets the kind of file and the default language of the
+      // site; they are not values of the file.
+      if (path === "fileType" || path === "defaultLanguage") continue;
+      const copy = structuredClone(page);
+      setLeaf(
+        copy,
+        leaf.path,
+        typeof leaf.value === "string"
+          ? `${leaf.value} changed`
+          : typeof leaf.value === "number"
+            ? leaf.value + 1
+            : leaf.value !== true,
+      );
+      const changed = fingerprint(copy, lang) !== before;
+      let expected = !leftOut.some((pattern) => pattern.test(path));
+      if (evidence.some((pattern) => pattern.test(path))) {
+        expected = lang === base;
+        evidenceLeaves += 1;
+      }
+      // The stored words of a quote are evidence: covered in the default
+      // language always. Another language covers them only where its pages
+      // print them: it shows the quote without words of its own.
+      if (/\.quotes\.\d+\.text$/.test(path)) {
+        const quote = leaf.path
+          .slice(0, -1)
+          .reduce<unknown>(
+            (value, key) => (value as Record<string, unknown>)[key],
+            page,
+          ) as {
+          shown?: Record<string, { text?: string }>;
+        };
+        const shown = quote.shown?.[lang];
+        expected =
+          lang === base || (shown !== undefined && shown.text === undefined);
+        storedQuotes += 1;
+      }
+      assert.equal(
+        changed,
+        expected,
+        `${lang}: ${path}: ${changed ? "changes" : "does not change"} the fingerprint`,
+      );
+      if (expected) covered++;
+      else skipped++;
     }
-    assert.equal(
-      changed,
-      expected,
-      `${path}: ${changed ? "changes" : "does not change"} the fingerprint`,
-    );
-    if (expected) covered++;
-    else skipped++;
+    assert.ok(evidenceLeaves > 30, `only ${evidenceLeaves} values of evidence`);
+    assert.ok(storedQuotes > 12, `only ${storedQuotes} stored quotes`);
+    assert.ok(covered > 60, `${lang}: only ${covered} values are covered`);
+    assert.ok(skipped > 40, `${lang}: only ${skipped} values are left out`);
   }
-  assert.ok(covered > 60, `only ${covered} values are covered`);
-  assert.ok(skipped > 40, `only ${skipped} values are left out`);
 });
 
 test("the verdicts of the sample belong to their statements as they are", () => {
@@ -679,7 +704,23 @@ test("the verdicts of the sample belong to their statements as they are", () => 
   );
   assert.deepEqual(
     states.filter((state) => !state.endsWith(" none")),
-    ["domain:trials current", "s1 current", "s2 current"],
+    [
+      "domain:trials current",
+      "domain:lamps current",
+      "staff current",
+      "rel-testia current",
+      "rel-protos current",
+      "rel-nulla current",
+      "rel-mockish current",
+      "s1 current",
+      "s2 current",
+      "s3 current",
+      "m1 current",
+      "m2 current",
+      "v1 current",
+      "v2 current",
+      "r1 current",
+    ],
     `the fixture should store: ${citables(testus)
       .filter((citable) => checkState(sample, citable) !== "none")
       .map((citable) => `${citable.ref} ${checkFingerprint(citable, "en")}`)
@@ -1917,6 +1958,8 @@ test("the new language is checked like the others", () => {
 });
 
 test("the code names no pantheon and no language", () => {
+  // The loader, the checks and the fingerprints (content*.ts), the review
+  // sheets (review*.ts), the links to the scans and the tools built on them.
   const folders = [
     join(REPOSITORY, "tools/lib"),
     join(REPOSITORY, "tools/content"),
@@ -1926,11 +1969,28 @@ test("the code names no pantheon and no language", () => {
       .filter(
         (name) =>
           name.endsWith(".ts") &&
-          (folder.endsWith("content") || name.startsWith("content")),
+          (folder.endsWith("content") ||
+            name.startsWith("content") ||
+            name.startsWith("review") ||
+            name === "scan-links.ts"),
       )
       .map((name) => join(folder, name)),
   );
   assert.ok(files.length >= 6, `found only ${files.length} files`);
+  for (const name of [
+    "content-fingerprint.ts",
+    "review-parts.ts",
+    "review-claims.ts",
+    "review-language.ts",
+    "review.ts",
+    "scan-links.ts",
+    "review-sheet.ts",
+  ]) {
+    assert.ok(
+      files.some((file) => file.endsWith(`/${name}`)),
+      `${name} is among the files`,
+    );
+  }
   const real = loadContent(REPOSITORY);
   const names = [
     ...real.pantheons.map((pantheon) => pantheon.id),
@@ -1944,9 +2004,23 @@ test("the code names no pantheon and no language", () => {
   );
   const codes = real.languages.map((language) => language.code);
   assert.deepEqual(codes, ["en", "pl"]);
+  // What a language is called: by itself (the data file), and in the
+  // language pages are drafted in, which is how the review sheets name it.
+  const inDefault = new Intl.DisplayNames([real.defaultLanguage], {
+    type: "language",
+  });
+  const languageNames = [
+    ...new Set(
+      real.languages.flatMap((language) => [
+        language.name,
+        inDefault.of(language.code) ?? language.name,
+      ]),
+    ),
+  ];
+  assert.deepEqual(languageNames, ["English", "Polski", "Polish"]);
   for (const file of files) {
     const code = readFileSync(file, "utf8");
-    for (const name of names) {
+    for (const name of [...names, ...languageNames]) {
       assert.equal(
         new RegExp(`(?<![A-Za-z-])${name}(?![A-Za-z-])`, "i").test(code),
         false,

@@ -125,9 +125,16 @@ Inside the facing parts of the 14 two-language volumes no page of the original i
 
 Nothing else is ignored. Letters, diacritics, capitals, digits and punctuation marks must agree exactly, and no word may be left out. "Zeusa" does not match "Zewsa", and "cora" does not match "córa".
 
+**A quote starts and ends with a whole word** (`quotePattern` in `tools/lib/text.ts`). Where the quote starts with a letter, a combining mark or a digit, none of these may stand directly before it on the page, and where it ends with one, none may stand directly after it. So "mortal gods" is not found in "immortal gods". The place where a hyphen at the end of a line cut a word counts as the inside of that word: "mortal gods" is not found in "im-" / "mortal gods" either. A hyphen inside a line does divide words ("known" is found in "well-known"), because it cannot be told from a dash. An end of the quote that is a punctuation mark is not held to this rule.
+
 Limits to know:
 
-- The search runs page by page. A quote that crosses a page break is not found by default. With `allowSplit: true` it is reported as a `split` match when its first words are on one page and the rest on the next page with the same language tag (at most four scan pages on). A split match is weaker evidence, because page headings and notes stand between the two parts; a check that accepts it should say so. A quote that crosses a page break inside a hyphenated word is never found: cite the two parts.
+- The search runs page by page. A quote that crosses a page break is not found by default. With `allowSplit: true`, and only when the quote stands whole on no page, it is reported as a `split` match under all of these conditions:
+  - The quote is cut between two of its words: at a space, or next to a punctuation mark. It is never cut inside a word, and each part holds at least one letter or digit. Each part is searched as a quote of its own, so each starts and ends with a whole word. The longest first part is tried first.
+  - The first part **ends** its page, and the second part **starts** the next page with the same language tag. That page is the first with the same tag among the four pages that follow among the pages searched, and it is at most four scan page indexes on (`SPLIT_REACH`). With `page`, the first part must be on that page.
+  - Between the two parts may stand only lines **without a lower-case letter**: page numbers, running heads in capitals, sheet marks. The search tries each page as it is and without the run of such lines at the foot of the first page or at the head of the second. A line with a lower-case letter there (running text, a note, a running head in small letters) cannot be told from words the quote leaves out, so the quote is then not found.
+
+  Two parts that merely stand somewhere on the two pages are no match. A split match is still weaker evidence than one run of words; a check that accepts it should say so. A quote that crosses a page break inside a hyphenated word is never found: cite the two parts.
 - The stored text is recognised text with errors (for the trial book: `é` read as `e`, `ł` as `l` or `!`, lost dashes). A quote must be copied from the stored text to be found, and a quote that goes on a page of the site is proofread against the page image (`PLAN.md`, section 7).
 
 ## The manifest

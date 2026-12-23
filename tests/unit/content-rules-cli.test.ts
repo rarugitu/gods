@@ -21,9 +21,12 @@ import { fileURLToPath } from "node:url";
 import { main, parseArguments } from "../../tools/content/check.ts";
 import {
   allDocs,
+  approvalState,
   checkFingerprint,
+  checkState,
   citables,
   docByKey,
+  isApproved,
   isPublishable,
   loadContent,
 } from "../../tools/lib/content.ts";
@@ -170,9 +173,9 @@ test("the state of every file of the sample, language by language", () => {
   assert.equal(ready.errors, 0);
   assert.deepEqual(ready.verdicts, {
     total: 15,
-    current: 3,
+    current: 15,
     stale: 0,
-    missing: 12,
+    missing: 0,
     notSupported: 0,
   });
   assert.deepEqual(ready.languages[1], {
@@ -192,10 +195,12 @@ test("the state of every file of the sample, language by language", () => {
   assert.deepEqual(draft.languages[0]?.blockers, [
     "not approved",
     "template parts missing: image",
+    "3 statements without a verdict",
   ]);
   assert.deepEqual(draft.languages[1]?.blockers, [
     "not written",
     "template parts missing: image",
+    "3 statements without a verdict",
   ]);
   assert.equal(draft.languages[0]?.imageApproved, null);
 });
@@ -252,40 +257,222 @@ test("a changed text is stale, and neither ready nor publishable", () => {
   assert.equal(row.languages[0]?.publishable, true);
 });
 
-test("ready is stricter than publishable: a stale verdict or an error of the rules holds a page back", () => {
-  // The loader's isPublishable asks for the approvals only. A quote that is
-  // not shown is no part of the approved text, so changing it leaves the
-  // approval valid, but the verdict on the sentence stale and the quote
-  // unfound.
+test("ready is stricter than publishable: a verdict that is not in order holds an approved page back", () => {
+  // The loader's isPublishable asks for the approvals only, and a verdict is
+  // no part of an approved text. So a verdict changed to "not-supported"
+  // leaves the approvals valid and the page publishable, and still the page
+  // is not ready.
   const root = copyOfSample();
-  edit(
-    root,
-    TESTUS,
-    swap(
-      "- text: Testia his sister counted the trials, and none was lost.",
-      "- text: Testia his sister counted the trials, and none were lost.",
-    ),
-  );
+  edit(root, TESTUS, swap("verdict: partly", "verdict: not-supported"));
   const { model, findings } = check(root);
   const testus = docByKey(model, "testian/testus");
   assert.ok(testus !== undefined);
   const row = readiness(model, testus, findings);
   assert.equal(row.checksClean, false);
-  assert.equal(row.errors, 2);
+  assert.equal(row.errors, 1);
   for (const language of row.languages) {
     assert.equal(language.approval, "approved");
     assert.equal(language.publishable, true);
     assert.equal(isPublishable(model, testus, language.lang), true);
     assert.equal(language.state, "approved");
     assert.deepEqual(language.blockers, [
-      "1 stale verdict",
-      "2 errors of the content rules",
+      "1 statement not supported",
+      "1 error of the content rules",
     ]);
   }
   assert.equal(row.ready, false);
-  // Without the findings, readiness still sees the stale verdict.
+  // Without the findings, readiness still sees the verdict.
   assert.deepEqual(readiness(model, testus).languages[0]?.blockers, [
-    "1 stale verdict",
+    "1 statement not supported",
+  ]);
+});
+
+// ---------------------------------------------------------------------------
+// The evidence behind an approval. The owner approves the page in the
+// language pages are drafted in claim by claim, against the quoted passages.
+// Three ways to change such a passage under an approved claim, and what
+// stops each.
+
+/** The stored quote of the claim "m2" of Testus, which no page shows. */
+const M2_QUOTE = "              - text: and the trials began anew.\n";
+/**
+ * Another passage of the same scan page of the same volume: the quote check
+ * finds it, so nothing but the approval and the verdict can notice the swap.
+ */
+const M2_SWAPPED =
+  "              - text: On the first day of every week the Testians cleaned the lamp.\n";
+
+/** The verdict of a statement of Testus as the fixture stores it. */
+function storedVerdict(ref: string): string {
+  const testus = docByKey(loadContent(SAMPLE), "testian/testus");
+  assert.ok(testus !== undefined);
+  const citable = citables(testus).find((item) => item.ref === ref);
+  assert.ok(citable !== undefined && citable.kind !== "name");
+  const print = citable.item.check?.fingerprint;
+  assert.ok(print !== undefined, `${ref} has a verdict`);
+  return print;
+}
+
+function codesOf(findings: Finding[], file: string, severity: string) {
+  return findings
+    .filter((finding) => finding.file === file && finding.severity === severity)
+    .map((finding) => `${finding.path} ${finding.code}`);
+}
+
+test("the evidence of an approved claim is swapped: the approval is stale", () => {
+  const swaps: [string, (text: string) => string][] = [
+    ["another passage of the same page", swap(M2_QUOTE, M2_SWAPPED)],
+    [
+      "another scan page",
+      swap(
+        `            passage: "2"\n            volume: testament-1\n            pages: [3]\n`,
+        `            passage: "2"\n            volume: testament-1\n            pages: [2, 3]\n`,
+      ),
+    ],
+    [
+      "another volume",
+      swap(
+        `            passage: "2"\n            volume: testament-1\n`,
+        `            passage: "2"\n            volume: ballad-1\n`,
+      ),
+    ],
+  ];
+  // Before the swap the page is approved and ready in every language.
+  const before = check(SAMPLE);
+  const approved = docByKey(before.model, "testian/testus");
+  assert.ok(approved !== undefined);
+  assert.equal(approvalState(approved, "en"), "approved");
+  assert.equal(readiness(before.model, approved, before.findings).ready, true);
+  for (const [what, change] of swaps) {
+    const root = copyOfSample();
+    edit(root, TESTUS, change);
+    const { model, findings } = check(root);
+    const testus = docByKey(model, "testian/testus");
+    assert.ok(testus !== undefined);
+    // The approval in the language of the claim review no longer stands …
+    assert.equal(approvalState(testus, model.defaultLanguage), "stale", what);
+    assert.equal(
+      isPublishable(model, testus, model.defaultLanguage),
+      false,
+      what,
+    );
+    const errors = codesOf(findings, TESTUS, "error");
+    assert.ok(errors.includes("approvals.en approval-stale"), what);
+    // … and the translation, which was approved after it, is held with it.
+    assert.ok(errors.includes("approvals.pl approval-order"), what);
+    const row = readiness(model, testus, findings);
+    assert.equal(row.ready, false, what);
+    assert.equal(row.languages[0]?.state, "stale", what);
+    assert.equal(row.languages[1]?.state, "approved", what);
+    // The text of the other language did not change: its fingerprint covers
+    // language and name forms only.
+    assert.equal(approvalState(testus, "pl"), "approved", what);
+  }
+});
+
+test("a verdict is deleted from an approved file: an error, and the file is not ready", () => {
+  for (const mode of ["draft", "release"] as const) {
+    const root = copyOfSample();
+    edit(
+      root,
+      TESTUS,
+      swap(
+        `${M2_QUOTE}        check:\n          verdict: supported\n          date: 2026-12-23\n          fingerprint: ${storedVerdict("m2")}\n`,
+        M2_QUOTE,
+      ),
+    );
+    const { model, findings } = check(root, mode);
+    const testus = docByKey(model, "testian/testus");
+    assert.ok(testus !== undefined);
+    // A verdict is no part of the approved text: the approvals stand.
+    assert.equal(approvalState(testus, "en"), "approved");
+    assert.equal(approvalState(testus, "pl"), "approved");
+    assert.deepEqual(codesOf(findings, TESTUS, "error"), [" verdict-missing"]);
+    const row = readiness(model, testus, findings);
+    assert.equal(row.ready, false);
+    assert.equal(row.verdicts.missing, 1);
+    for (const language of row.languages) {
+      assert.equal(language.publishable, true);
+      assert.equal(language.state, "approved");
+      assert.deepEqual(language.blockers, [
+        "1 statement without a verdict",
+        "1 error of the content rules",
+      ]);
+    }
+    // Without the findings, readiness still sees the missing verdict.
+    assert.deepEqual(readiness(model, testus).languages[0]?.blockers, [
+      "1 statement without a verdict",
+    ]);
+  }
+});
+
+test("the evidence is swapped and its stale verdict deleted: both are caught", () => {
+  const root = copyOfSample();
+  edit(
+    root,
+    TESTUS,
+    swap(
+      `${M2_QUOTE}        check:\n          verdict: supported\n          date: 2026-12-23\n          fingerprint: ${storedVerdict("m2")}\n`,
+      M2_SWAPPED,
+    ),
+  );
+  const { model, findings } = check(root);
+  const testus = docByKey(model, "testian/testus");
+  assert.ok(testus !== undefined);
+  assert.equal(approvalState(testus, "en"), "stale");
+  assert.deepEqual(codesOf(findings, TESTUS, "error"), [
+    " verdict-missing",
+    "approvals.en approval-stale",
+    "approvals.pl approval-order",
+  ]);
+  assert.equal(readiness(model, testus, findings).ready, false);
+});
+
+test("the evidence is swapped and a fresh verdict recorded: the owner's approval is still stale", () => {
+  // What a new pre-check would do: it compares the claim with the new
+  // passage and records its verdict. The verdict is then current and the
+  // quote is found, so no rule about verdicts or quotes has anything to say.
+  // Only the owner approves: an agent's verdict does not stand in for it.
+  const root = copyOfSample();
+  edit(root, TESTUS, swap(M2_QUOTE, M2_SWAPPED));
+  const swapped = loadContent(root);
+  const page = docByKey(swapped, "testian/testus");
+  assert.ok(page !== undefined);
+  const m2 = citables(page).find((item) => item.ref === "m2");
+  assert.ok(m2 !== undefined);
+  assert.equal(checkState(swapped, m2), "stale");
+  const fresh = checkFingerprint(m2, swapped.defaultLanguage);
+  edit(root, TESTUS, swap(storedVerdict("m2"), fresh));
+
+  const { model, findings } = check(root);
+  const testus = docByKey(model, "testian/testus");
+  assert.ok(testus !== undefined);
+  const again = citables(testus).find((item) => item.ref === "m2");
+  assert.ok(again !== undefined);
+  assert.equal(checkState(model, again), "current");
+  const row = readiness(model, testus, findings);
+  assert.deepEqual(row.verdicts, {
+    total: 15,
+    current: 15,
+    stale: 0,
+    missing: 0,
+    notSupported: 0,
+  });
+  assert.equal(row.checksClean, true);
+  // And still the approval is stale, and the page is neither publishable in
+  // the language of the claim review nor ready.
+  assert.equal(approvalState(testus, "en"), "stale");
+  assert.equal(isApproved(testus, "en"), false);
+  assert.equal(isPublishable(model, testus, "en"), false);
+  assert.deepEqual(codesOf(findings, TESTUS, "error"), [
+    "approvals.en approval-stale",
+    "approvals.pl approval-order",
+  ]);
+  assert.equal(row.ready, false);
+  assert.equal(row.languages[0]?.state, "stale");
+  assert.deepEqual(row.languages[0]?.blockers, [
+    "the text or the evidence of its citations changed after its approval",
+    "2 errors of the content rules",
   ]);
 });
 
@@ -368,16 +555,16 @@ test("the status table lines its columns up and counts what is ready", () => {
   const table = statusTable(model, readinessOfAll(model, findings));
   assert.deepEqual(table, [
     "file                    en     pl           against the release",
-    "mockish/testus          draft  draft        not approved",
-    "testian/sample-sisters  draft  draft        not approved",
-    "testian/testia          draft  not-written  not approved; template parts missing: image; not written",
+    "mockish/testus          draft  draft        not approved; 2 statements without a verdict",
+    "testian/sample-sisters  draft  draft        not approved; 4 statements without a verdict",
+    "testian/testia          draft  not-written  not approved; template parts missing: image; 3 statements without a verdict; not written",
     "testian/testus          ready  ready",
     "glossary:mock-mountain  ready  ready",
     "image:testia-lamp       draft  draft        not approved",
     "image:testus-statue     ready  ready",
     "page:about              draft  draft        not approved",
     "page:home               draft  draft        not approved",
-    "page:intro-testian      draft  draft        not approved",
+    "page:intro-testian      draft  draft        not approved; 1 statement without a verdict",
     "page:not-found          draft  draft        not approved",
     "3 of 11 files ready for the release",
   ]);
@@ -494,16 +681,16 @@ test("the sample passes in draft mode, with its findings file by file", async ()
   assert.deepEqual(result.err, []);
   assert.equal(result.code, 0);
   assert.deepEqual(result.out.slice(0, 5), [
-    "content/glossary/mock-mountain.yaml",
-    "  warning: 1 of 1 statements have no verdict of the pre-check (g1): a page is pre-checked before the owner reviews it [verdict-missing]",
     "content/gods/mockish/testus.yaml",
     '  note :39 summary[1].exempt: "s2" has no citation, for the reason "Navigation to the page that tells the stories.": "For his stories see [[testian/testus|the Testian Testus]]." [exempt-listed]',
     "content/gods/testian/testia.yaml",
+    '  note: not written in "pl" yet: every page exists in every language of the site (en, pl) [language-missing]',
+    '  note: the page template lacks "image": fill each part, or list it in "notKnown" when the listed sources say nothing about it [template-missing]',
   ]);
   assert.deepEqual(result.out.slice(-3), [
-    "warnings: 3",
+    "warnings: 1",
     "notes: 11",
-    "content check (draft mode): 11 files, 0 errors, 3 warnings, 11 notes: passed",
+    "content check (draft mode): 11 files, 0 errors, 1 warning, 11 notes: passed",
   ]);
 });
 
@@ -511,7 +698,7 @@ test("the sample fails in release mode: files are unwritten and unapproved", asy
   const result = await run("--root", SAMPLE, "--release", "--today", TODAY);
   assert.equal(result.code, 1);
   assert.deepEqual(result.err, [
-    "content check (release mode): 11 files, 10 errors, 7 warnings, 9 notes: FAILED",
+    "content check (release mode): 11 files, 10 errors, 5 warnings, 9 notes: FAILED",
   ]);
   assert.ok(result.out.includes("errors: 10"));
   assert.ok(
@@ -541,7 +728,7 @@ test("a root where everything is finished passes in release mode", async () => {
   assert.ok(result.out.includes("3 of 3 files ready for the release"));
   assert.equal(
     result.out[result.out.length - 1],
-    "content check (release mode): 3 files, 0 errors, 3 warnings, 12 notes: passed",
+    "content check (release mode): 3 files, 0 errors, 1 warning, 12 notes: passed",
   );
 });
 
@@ -558,7 +745,7 @@ test("an altered quote fails the check, with the file, the line and the code", a
   const result = await run("--root", root, "--today", TODAY);
   assert.equal(result.code, 1);
   assert.deepEqual(result.err, [
-    "content check (draft mode): 11 files, 1 error, 3 warnings, 11 notes: FAILED",
+    "content check (draft mode): 11 files, 1 error, 1 warning, 11 notes: FAILED",
   ]);
   const at = result.out.indexOf(SISTERS);
   assert.ok(at >= 0);
@@ -622,8 +809,8 @@ test("--json prints one document with the findings, the counts and the status", 
   };
   assert.equal(parsed.mode, "release");
   assert.equal(parsed.files, 11);
-  assert.deepEqual(parsed.count, { error: 10, warning: 7, note: 9 });
-  assert.equal(parsed.findings.length, 26);
+  assert.deepEqual(parsed.count, { error: 10, warning: 5, note: 9 });
+  assert.equal(parsed.findings.length, 24);
   assert.deepEqual(
     parsed.findings.find((finding) => finding.code === "approval-missing"),
     {
@@ -728,7 +915,7 @@ test("the tool runs as a script and sets the exit code", () => {
   assert.equal(passing.status, 0, passing.stderr);
   assert.match(
     passing.stdout,
-    /content check \(draft mode\): 11 files, 0 errors, 3 warnings, 11 notes: passed\n$/,
+    /content check \(draft mode\): 11 files, 0 errors, 1 warning, 11 notes: passed\n$/,
   );
   const failing = spawnSync(
     process.execPath,
@@ -738,7 +925,7 @@ test("the tool runs as a script and sets the exit code", () => {
   assert.equal(failing.status, 1);
   assert.match(
     failing.stderr,
-    /^content check \(release mode\): 11 files, 10 errors, 7 warnings, 9 notes: FAILED\n$/,
+    /^content check \(release mode\): 11 files, 10 errors, 5 warnings, 9 notes: FAILED\n$/,
   );
   const usage = spawnSync(process.execPath, [TOOL, "--frobnicate"], {
     encoding: "utf8",

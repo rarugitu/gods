@@ -6,14 +6,16 @@
 // build uses: `isPublishable` asks only for the approval of the file and of
 // the image it shows. A file is READY in a language when it is publishable
 // there AND nothing else stands against it: every part of the template is
-// filled or marked, no verdict is stale or "not-supported", and the content
-// rules found no error in the file or in its image. So ready always implies
+// filled or marked, every statement that carries citations has a verdict, no
+// verdict is stale or "not-supported", and the content rules found no error
+// in the file or in its image. So ready always implies
 // publishable, and never the other way round; `languageReadiness.publishable`
 // keeps the loader's answer next to the stricter one.
 
 import {
   allDocs,
   approvalState,
+  approvalSubject,
   isPublishable,
   languagesOf,
   templateStatus,
@@ -33,7 +35,8 @@ import type { VerdictCount } from "./content-rules-pages.ts";
  *   are drafted in, so only that language can be in this state.
  * `approved`: the approval matches the text, but something else stands
  *   against the release (`blockers` says what).
- * `stale`: the text changed after its approval.
+ * `stale`: the text changed after its approval or, in the language pages
+ *   are drafted in, the evidence of a citation did.
  * `ready`: approved, and nothing stands against the release.
  */
 export type ReadyState =
@@ -62,7 +65,10 @@ export interface Readiness {
   /** No part of the page template is missing (always true for other files). */
   templateComplete: boolean;
   verdicts: VerdictCount;
-  /** No verdict is stale, and none is "not-supported". */
+  /**
+   * No verdict is stale, and none is "not-supported". A statement without a
+   * verdict does not count here: `verdicts.missing` says how many there are.
+   */
   checksClean: boolean;
   /** Errors the content rules found in the file or in the image it shows. */
   errors: number;
@@ -113,10 +119,16 @@ export function readiness(
     if (!written.includes(lang)) blockers.push("not written");
     else if (approval === "none") blockers.push("not approved");
     else if (approval === "stale")
-      blockers.push("the text changed after its approval");
+      blockers.push(
+        `the ${approvalSubject(doc, lang)} changed after its approval`,
+      );
     if (imageApproved === false) blockers.push("the image is not approved");
     if (missingParts.length > 0)
       blockers.push(`template parts missing: ${missingParts.join(", ")}`);
+    if (verdicts.missing > 0)
+      blockers.push(
+        `${verdicts.missing} statement${verdicts.missing === 1 ? "" : "s"} without a verdict`,
+      );
     if (verdicts.stale > 0)
       blockers.push(
         `${verdicts.stale} stale verdict${verdicts.stale === 1 ? "" : "s"}`,

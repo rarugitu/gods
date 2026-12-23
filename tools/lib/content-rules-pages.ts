@@ -6,6 +6,7 @@
 import {
   allDocs,
   approvalState,
+  approvalSubject,
   bestRank,
   checkState,
   docByKey,
@@ -323,8 +324,10 @@ function refersTo(page: LoadedGodPage, key: string): boolean {
 }
 
 /**
- * Every approval matches the current text. An approval whose fingerprint no
- * longer matches is an error until the owner approves again. An approval is
+ * Every approval matches the current text and, in the language pages are
+ * drafted in, the evidence of the citations the owner reviewed it against.
+ * An approval whose fingerprint no longer matches is an error until the
+ * owner approves again. An approval is
  * not dated in the future, a language other than the one pages are drafted
  * in is approved only after that one, and in release mode every file is
  * approved in every language.
@@ -345,7 +348,7 @@ export function approvalRules(input: RuleInput): Finding[] {
           "approval-stale",
           doc,
           path,
-          `approved text changed: the approval of ${approval.date} in "${code}" was given for ${approval.fingerprint.slice(0, 19)}…, and ${doc.fileType === "image" ? "the record or its image file" : "the text"} now gives ${fingerprint(doc, code).slice(0, 19)}…; the owner must approve again`,
+          `approved text changed: the approval of ${approval.date} in "${code}" was given for ${approval.fingerprint.slice(0, 19)}…, and the ${approvalSubject(doc, code)} now gives ${fingerprint(doc, code).slice(0, 19)}…; the owner must approve again`,
         );
       }
       if (approval.date > limit) {
@@ -365,7 +368,7 @@ export function approvalRules(input: RuleInput): Finding[] {
           "approval-order",
           doc,
           path,
-          `approved in "${code}", but ${state === "stale" ? `the "${model.defaultLanguage}" text changed after its approval` : `not approved in "${model.defaultLanguage}"`}: a translation is made from the approved "${model.defaultLanguage}" text, and approved after it`,
+          `approved in "${code}", but ${state === "stale" ? `the "${model.defaultLanguage}" ${approvalSubject(doc, model.defaultLanguage)} changed after its approval` : `not approved in "${model.defaultLanguage}"`}: a translation is made from the approved "${model.defaultLanguage}" text, and approved after it`,
         );
       }
       if ("with" in approval) {
@@ -449,7 +452,11 @@ export function verdictCount(
 /**
  * The verdicts of the pre-check belong to the text as it is. A verdict whose
  * statement changed is a warning while the page is written, and an error in
- * a file that carries an approval; so is the verdict "not-supported".
+ * a file that carries an approval; so is the verdict "not-supported". A
+ * statement with citations and no verdict is not reported while the page is
+ * written, and is an error in a file that carries an approval: the owner
+ * approves a page whose every statement the pre-check has compared with its
+ * passages, and taking a verdict out must not be a way to hide a stale one.
  */
 export function verdictRules(input: RuleInput): Finding[] {
   const { findings, add } = collector(input);
@@ -494,11 +501,12 @@ export function verdictRules(input: RuleInput): Finding[] {
       }
     }
     if (unchecked.length > 0) {
+      const approved = Object.keys(doc.approvals ?? {}).length > 0;
       add(
         "verdict-missing",
         doc,
         [],
-        `${unchecked.length} of ${checkedStatements(doc).length} statements have no verdict of the pre-check (${unchecked.slice(0, 8).join(", ")}${unchecked.length > 8 ? ", …" : ""}): a page is pre-checked before the owner reviews it`,
+        `${unchecked.length} of ${checkedStatements(doc).length} statements have no verdict of the pre-check (${unchecked.slice(0, 8).join(", ")}${unchecked.length > 8 ? ", …" : ""}): ${approved ? "an approved file has a current verdict on every statement that carries citations; run the pre-check on them" : "a page is pre-checked before the owner reviews it"}`,
       );
     }
   }

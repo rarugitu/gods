@@ -10,15 +10,15 @@ This sheet is for the owner's review of the **English** text: every statement wi
 - **File:** `testian/testus`, [`content/gods/testian/testus.yaml`](../../../../tests/unit/fixtures/content/sample/content/gods/testian/testus.yaml) · god page · Testian
 - **State:** English: approved on 2026-12-23 · Polish: approved on 2026-12-23
 - **Statements:** 17 (9 sentences, 2 domains, 1 symbol, 4 relatives, 1 cited name form)
-- **Checker's verdicts:** 2 supported · 1 partly supported · 0 not supported · 12 without a verdict · 0 stale
+- **Checker's verdicts:** 14 supported · 1 partly supported · 0 not supported · 0 without a verdict · 0 stale
 - **Flags:** 0 open · 1 answered
 - **Also:** 1 exempt sentence · 1 resting only on our own translation · 1 with a citation that quotes no passage
 - **Quoted passages:** 16; 16 found word for word on the cited scan page
-- **Fingerprint of the English text:** `sha256:758fa4dbb9a4beae5e630a68a24c6b1212f2f072cfd4a240f12771e0ae80a0f0`
+- **Fingerprint of the English text and its evidence:** `sha256:3a04afbb1db02ffc058d8bba219be604e823ee12bf6409672d6a6f5eb9dd49aa`
 
 ## <a id="contents"></a>Contents
 
-- [Needs your attention](#attention) (6)
+- [Needs your attention](#attention) (4)
 - [Names](#sec-names)
 - [Domains](#sec-domains)
 - [Symbols](#sec-symbols)
@@ -34,9 +34,6 @@ This sheet is for the owner's review of the **English** text: every statement wi
 - [Legend](#legend)
 
 ## <a id="attention"></a>Needs your attention
-
-- ❔ **No verdict yet** for 12 statements: [`domain:lamps`](#st--domain-lamps), [`staff`](#st-staff), [`rel-testia`](#st-rel-testia), [`rel-protos`](#st-rel-protos), [`rel-nulla`](#st-rel-nulla), [`rel-mockish`](#st-rel-mockish), [`s3`](#st-s3), [`m1`](#st-m1), [`m2`](#st-m2), [`v1`](#st-v1), [`v2`](#st-v2), [`r1`](#st-r1).
-- ❔ **The pre-check has not run** (`glossary:mock-mountain`): its one statement has no verdict.
 
 4 statements to look at, the most serious first. Each links to its entry below.
 
@@ -89,7 +86,7 @@ Name forms that carry a citation:
 
   ✅ Found word for word on scan page 1.
 
-❔ **Checker:** no verdict yet.
+✅ **Checker: supported** (2026-12-23).
 
 <sub>[↑ contents](#contents)</sub>
 
@@ -105,7 +102,7 @@ Name forms that carry a citation:
 
   ✅ Found word for word on scan page 2.
 
-❔ **Checker:** no verdict yet.
+✅ **Checker: supported** (2026-12-23).
 
 <sub>[↑ contents](#contents)</sub>
 
@@ -121,7 +118,7 @@ Name forms that carry a citation:
 
   ✅ Found word for word on scan page 1.
 
-❔ **Checker:** no verdict yet.
+✅ **Checker: supported** (2026-12-23).
 
 #### <a id="st-rel-protos"></a>`rel-protos`
 
@@ -133,7 +130,7 @@ Name forms that carry a citation:
 
   ✅ Found word for word on scan page 1.
 
-❔ **Checker:** no verdict yet.
+✅ **Checker: supported** (2026-12-23).
 
 #### <a id="st-rel-nulla"></a>`rel-nulla`
 
@@ -147,7 +144,7 @@ Belongs to the variant [`mother-nulla`](#var-mother-nulla), not to the main vers
 
   ✅ Found word for word on scan page 0.
 
-❔ **Checker:** no verdict yet.
+✅ **Checker: supported** (2026-12-23).
 
 #### <a id="st-rel-mockish"></a>`rel-mockish`
 
@@ -159,7 +156,7 @@ Belongs to the variant [`mother-nulla`](#var-mother-nulla), not to the main vers
 
   ✅ Found word for word on scan page 0.
 
-❔ **Checker:** no verdict yet.
+✅ **Checker: supported** (2026-12-23).
 
 <sub>[↑ contents](#contents)</sub>
 
@@ -215,7 +212,7 @@ Belongs to the variant [`mother-nulla`](#var-mother-nulla), not to the main vers
 
   > Testus keeps the lamp on the feigned mountain.
 
-❔ **Checker:** no verdict yet.
+✅ **Checker: supported** (2026-12-23).
 
 #### <a id="st-s4"></a>`s4`
 
@@ -239,7 +236,7 @@ No citation: the sentence is **exempt**. Reason given: Navigation. The pairing i
 
   ✅ Found word for word on scan page 3.
 
-❔ **Checker:** no verdict yet.
+✅ **Checker: supported** (2026-12-23).
 
 #### <a id="st-m2"></a>`m2`
 
@@ -251,7 +248,7 @@ No citation: the sentence is **exempt**. Reason given: Navigation. The pairing i
 
   ✅ Found word for word on scan page 3.
 
-❔ **Checker:** no verdict yet.
+✅ **Checker: supported** (2026-12-23).
 
 <sub>[↑ contents](#contents)</sub>
 
@@ -273,7 +270,7 @@ Main version: rank 1 (`testament`). This variant: rank 3 (`handbook`). ✅ The m
 
   ✅ Found word for word on scan page 0.
 
-❔ **Checker:** no verdict yet.
+✅ **Checker: supported** (2026-12-23).
 
 ### <a id="var-mother-nulla"></a>Variant `mother-nulla`
 
@@ -293,7 +290,7 @@ Relatives that belong to this variant: [`rel-nulla`](#st-rel-nulla).
 
   ✅ Found word for word on scan page 0.
 
-❔ **Checker:** no verdict yet.
+✅ **Checker: supported** (2026-12-23).
 
 <sub>[↑ contents](#contents)</sub>
 
@@ -309,7 +306,7 @@ Relatives that belong to this variant: [`rel-nulla`](#st-rel-nulla).
 
   ✅ Found word for word on scan page 3.
 
-❔ **Checker:** no verdict yet.
+✅ **Checker: supported** (2026-12-23).
 
 <sub>[↑ contents](#contents)</sub>
 
@@ -376,7 +373,7 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 
   ✅ Found word for word on scan page 1.
 
-❔ **Checker:** no verdict yet.
+✅ **Checker: supported** (2026-12-23).
 
 <sub>[↑ contents](#contents)</sub>
 
@@ -384,14 +381,14 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 
 **Only the owner approves.** This sheet records nothing, and no tool or agent may approve a text. To approve, say so in plain words in the session. For example: "I approve the English page of Testus." Doubtful claims come to you as questions in the session; the rest is approved from this sheet.
 
-The session then records, in each file, the date of your approval and the fingerprint below. A fingerprint is computed from what a reader of the English page sees: the names, the sentences, the citations and the quotes the page shows, as they stand on this sheet. So the approval belongs to this text and to no other: if a word of it changes afterwards, the fingerprint no longer matches, the approval counts as stale and the build fails until you approve again.
+The session then records, in each file, the date of your approval and the fingerprint below. A fingerprint is computed from what a reader of the English page sees (the names, the sentences, the citations and the quotes the page shows) and from the evidence you checked each statement against, as both stand on this sheet: for every citation the volume, the scan pages and every quoted passage word for word. So the approval belongs to this text and to these passages, and to no others: if a word of the text or of a quoted passage changes afterwards, or a citation is moved to another volume or scan page, the fingerprint no longer matches, the approval counts as stale and the build fails until you approve again.
 
-The fingerprint does not cover what the reader does not see: a stored passage that the page does not show, and the scan page of a citation. A change there does not make the approval stale. It makes the checker's verdict stale, and this sheet lists a stale verdict under [Needs your attention](#attention).
+The fingerprint does not cover the checker's verdicts and the flags: they are notes on the text, not part of it. They are guarded another way: an approved file must carry a verdict that still belongs to its statement on every statement with citations, and the content check fails where one is missing, stale or *not supported*. A verdict never stands in for your approval: a new pre-check of a changed passage leaves the approval stale.
 
 | File | Language | Fingerprint an approval would record | Now |
 |---|---|---|---|
-| `testian/testus` | `en` | `sha256:758fa4dbb9a4beae5e630a68a24c6b1212f2f072cfd4a240f12771e0ae80a0f0` | approved on 2026-12-23 |
-| `glossary:mock-mountain` | `en` | `sha256:55830c3fe46f3610f5b6e38eb2f151056c081fa072957239c7c87389d28774ee`<br>recorded with `with: testian/testus` | approved on 2026-12-23 |
+| `testian/testus` | `en` | `sha256:3a04afbb1db02ffc058d8bba219be604e823ee12bf6409672d6a6f5eb9dd49aa` | approved on 2026-12-23 |
+| `glossary:mock-mountain` | `en` | `sha256:f2a21520a2448c05326a2ea5ba9f32cac484cb7114db1063ecb661a41f68a99d`<br>recorded with `with: testian/testus` | approved on 2026-12-23 |
 | `image:testus-statue` | `en` | `sha256:bfdc413171208b45092567e0bccdfb21fe60ddf44ddad8210d877b875c77e34c` | approved on 2026-12-23 |
 
 To verify a fingerprint: `node tools/content/validate.ts --root tests/unit/fixtures/content/sample --fingerprint testian/testus en` prints it from the content file.

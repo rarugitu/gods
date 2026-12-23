@@ -13,13 +13,16 @@ import { parse } from "yaml";
 import {
   ContentError,
   approvalState,
+  approvalSubject,
   checkState,
+  coversEvidence,
   citables,
   citationParts,
   docByKey,
   fingerprint,
   formatCitation,
   formatProblem,
+  hasCoveredEvidence,
   languagesOf,
   localise,
   parseInline,
@@ -99,7 +102,7 @@ export interface CitationWords {
 const INTERFACE_TEXTS = ["src", "i18n"];
 /** The repository of this tool: its interface texts serve a root without its own. */
 const OWN_ROOT = fileURLToPath(new URL("../../", import.meta.url));
-/** Used only when no interface text can be read: the sheet itself is in English. */
+/** Used only when no interface text can be read: the words of this code, like the sheet itself. */
 const LAST_RESORT = {
   translatedBy: "trans.",
   ourTranslation: "our translation",
@@ -173,24 +176,41 @@ export function gap(languageName: string): string {
   return `${ICON.warn} **no ${escapeMarkdown(languageName)} text**`;
 }
 
-const ENGLISH_NAMES = new Intl.DisplayNames(["en"], {
-  type: "language",
-  fallback: "none",
-});
+/** The names of languages in one language, by its code; null where there are none. */
+const displayNames = new Map<string, Intl.DisplayNames | null>();
+
+function namesIn(lang: string): Intl.DisplayNames | null {
+  let names = displayNames.get(lang);
+  if (names === undefined) {
+    try {
+      names = new Intl.DisplayNames([lang], {
+        type: "language",
+        fallback: "none",
+      });
+    } catch {
+      names = null;
+    }
+    displayNames.set(lang, names);
+  }
+  return names;
+}
 
 /**
- * The name of a language of the site in the words of the sheet, which are
- * English ("Polish"); the language's own name where English has none.
+ * The name of a language of the site as a sheet prints it. The prose of a
+ * sheet is fixed in this code, but no language is named in it: a language is
+ * called what the language pages are drafted in calls it (the language of
+ * the claim review), and where that gives no name, what the language calls
+ * itself in content/data/languages.yaml.
  */
 export function languageName(model: ContentModel, lang: string): string {
-  let english: string | undefined;
+  let known: string | undefined;
   try {
-    english = ENGLISH_NAMES.of(lang);
+    known = namesIn(model.defaultLanguage)?.of(lang);
   } catch {
-    english = undefined;
+    known = undefined;
   }
   return (
-    english ?? model.languages.find((item) => item.code === lang)?.name ?? lang
+    known ?? model.languages.find((item) => item.code === lang)?.name ?? lang
   );
 }
 
@@ -363,7 +383,12 @@ export function approvalText(doc: ContentDoc, lang: string): string {
   const state = approvalState(doc, lang);
   if (approval === undefined || state === "none") return "not approved";
   if (state === "approved") return `approved on ${approval.date}`;
-  return `${ICON.warn} **approval stale**: approved on ${approval.date}, but the text has changed since`;
+  return `${ICON.warn} **approval stale**: approved on ${approval.date}, but ${staleWords(doc, lang)}`;
+}
+
+/** What happened to an approval that no longer matches: "the text has changed since". */
+export function staleWords(doc: ContentDoc, lang: string): string {
+  return `the ${approvalSubject(doc, lang)} has changed since`;
 }
 
 export interface VerdictCounts {
@@ -815,7 +840,7 @@ export function statementWords(
   }
 }
 
-/** A name form with its language: Τέστος (grc, Ancient Greek). */
+/** A name form with its language: Τέστος (grc, and the label of that tag). */
 export function nameForm(
   model: ContentModel,
   form: { text: string; lang: string },
@@ -1016,6 +1041,42 @@ export function localWords(
 }
 
 /**
+ * What an approval recorded from this sheet covers, in words for the owner.
+ * The fingerprint of the language of the claim review covers the evidence
+ * of every citation as well as the text; that of any other language covers
+ * what its readers see, because its review is of language and name forms.
+ */
+function coverageWords(
+  model: ContentModel,
+  docs: readonly ContentDoc[],
+  lang: string,
+): string[] {
+  const name = escapeMarkdown(languageName(model, lang));
+  const seen =
+    "the names, the sentences, the citations and the quotes the page shows";
+  if (docs.some((doc) => hasCoveredEvidence(doc, lang))) {
+    return [
+      `The session then records, in each file, the date of your approval and the fingerprint below. A fingerprint is computed from what a reader of the ${name} page sees (${seen}) and from the evidence you checked each statement against, as both stand on this sheet: for every citation the volume, the scan pages and every quoted passage word for word. So the approval belongs to this text and to these passages, and to no others: if a word of the text or of a quoted passage changes afterwards, or a citation is moved to another volume or scan page, the fingerprint no longer matches, the approval counts as stale and the build fails until you approve again.`,
+      "",
+      "The fingerprint does not cover the checker's verdicts and the flags: they are notes on the text, not part of it. They are guarded another way: an approved file must carry a verdict that still belongs to its statement on every statement with citations, and the content check fails where one is missing, stale or *not supported*. A verdict never stands in for your approval: a new pre-check of a changed passage leaves the approval stale.",
+      "",
+    ];
+  }
+  const plain = [
+    `The session then records, in each file, the date of your approval and the fingerprint below. A fingerprint is computed from what a reader of the ${name} page sees: ${seen}, as they stand on this sheet. So the approval belongs to this text and to no other: if a word of it changes afterwards, the fingerprint no longer matches, the approval counts as stale and the build fails until you approve again.`,
+    "",
+  ];
+  // The claim review of files that cite nothing: there is no evidence.
+  if (docs.some((doc) => coversEvidence(doc, lang))) return plain;
+  const base = escapeMarkdown(languageName(model, model.defaultLanguage));
+  return [
+    ...plain,
+    `This review covers language and name forms only, so this fingerprint does not cover the evidence: the volume and the scan pages of a citation, and the stored passages that the ${name} page does not print. Those belong to your approval of the ${base} text, which is given claim by claim against the passages and goes stale when one of them changes; the ${name} approval then waits until the ${base} text is approved again.`,
+    "",
+  ];
+}
+
+/**
  * The closing section "Approval": how the owner approves, and the
  * fingerprints an approval of what this sheet shows would record.
  */
@@ -1058,14 +1119,7 @@ export function approvalSection(
     "",
     `**Only the owner approves.** This sheet records nothing, and no tool or agent may approve a text. To approve, say so in plain words in the session.${escapeMarkdown(example)} Doubtful claims come to you as questions in the session; the rest is approved from this sheet.`,
     "",
-    `The session then records, in each file, the date of your approval and the fingerprint below. A fingerprint is computed from what a reader of the ${escapeMarkdown(name)} page sees: the names, the sentences, the citations and the quotes the page shows, as they stand on this sheet. So the approval belongs to this text and to no other: if a word of it changes afterwards, the fingerprint no longer matches, the approval counts as stale and the build fails until you approve again.`,
-    "",
-    ...(lang === model.defaultLanguage
-      ? [
-          "The fingerprint does not cover what the reader does not see: a stored passage that the page does not show, and the scan page of a citation. A change there does not make the approval stale. It makes the checker's verdict stale, and this sheet lists a stale verdict under [Needs your attention](#attention).",
-          "",
-        ]
-      : []),
+    ...coverageWords(model, docs, lang),
     ...table(
       ["File", "Language", "Fingerprint an approval would record", "Now"],
       rows,
@@ -1080,6 +1134,7 @@ export function approvalSection(
 export function legendSection(
   model: ContentModel,
   kind: "claims" | "language",
+  lang: string,
 ): string[] {
   const groups = model.sourceGroups
     .map(
@@ -1105,7 +1160,7 @@ export function legendSection(
   } else {
     lines.push(
       "- **Stored** is a quote word for word as the library's text of the scan has it, recognition errors included. **Shown** is what the page prints. Where the two differ, the differing words are in **bold** on both sides.",
-      "- A quote from a listed Polish printing is shown in modern spelling, with a changed name in square brackets. A quote marked **our translation** was translated for this site and is marked as ours on the page.",
+      `- A quote from a listed ${escapeMarkdown(languageName(model, lang))} printing is shown in modern spelling, with a changed name in square brackets. A quote marked **our translation** was translated for this site and is marked as ours on the page.`,
     );
   }
   lines.push("");

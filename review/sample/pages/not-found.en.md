@@ -44,8 +44,6 @@ No citation is needed: the page is about the site itself.
 
 The session then records, in each file, the date of your approval and the fingerprint below. A fingerprint is computed from what a reader of the English page sees: the names, the sentences, the citations and the quotes the page shows, as they stand on this sheet. So the approval belongs to this text and to no other: if a word of it changes afterwards, the fingerprint no longer matches, the approval counts as stale and the build fails until you approve again.
 
-The fingerprint does not cover what the reader does not see: a stored passage that the page does not show, and the scan page of a citation. A change there does not make the approval stale. It makes the checker's verdict stale, and this sheet lists a stale verdict under [Needs your attention](#attention).
-
 | File | Language | Fingerprint an approval would record | Now |
 |---|---|---|---|
 | `page:not-found` | `en` | `sha256:f5176c3896a90462d9767452fce080baf52b6a26f010eeb5a52f94977d5b2fb3` | draft, not approved |

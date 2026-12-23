@@ -14,7 +14,7 @@ This sheet is for the owner's review of the **English** text: every statement wi
 - **Flags:** 0 open · 0 answered
 - **Also:** 1 exempt sentence · 0 resting only on our own translation · 0 with a citation that quotes no passage
 - **Quoted passages:** 2; 2 found word for word on the cited scan page
-- **Fingerprint of the English text:** `sha256:b5456e6c062444f309715cee17cef376bb3166decc4e9f6eec5deb771411539a`
+- **Fingerprint of the English text and its evidence:** `sha256:a8f59dc2813adc2d4b8cf24c659e1f54dd5a5ddc09604de25d9d5053ec772816`
 
 ## <a id="contents"></a>Contents
 
@@ -101,13 +101,13 @@ Every part of the page template is filled, or marked as not known from the sourc
 
 **Only the owner approves.** This sheet records nothing, and no tool or agent may approve a text. To approve, say so in plain words in the session. For example: "I approve the English page of Testus." Doubtful claims come to you as questions in the session; the rest is approved from this sheet.
 
-The session then records, in each file, the date of your approval and the fingerprint below. A fingerprint is computed from what a reader of the English page sees: the names, the sentences, the citations and the quotes the page shows, as they stand on this sheet. So the approval belongs to this text and to no other: if a word of it changes afterwards, the fingerprint no longer matches, the approval counts as stale and the build fails until you approve again.
+The session then records, in each file, the date of your approval and the fingerprint below. A fingerprint is computed from what a reader of the English page sees (the names, the sentences, the citations and the quotes the page shows) and from the evidence you checked each statement against, as both stand on this sheet: for every citation the volume, the scan pages and every quoted passage word for word. So the approval belongs to this text and to these passages, and to no others: if a word of the text or of a quoted passage changes afterwards, or a citation is moved to another volume or scan page, the fingerprint no longer matches, the approval counts as stale and the build fails until you approve again.
 
-The fingerprint does not cover what the reader does not see: a stored passage that the page does not show, and the scan page of a citation. A change there does not make the approval stale. It makes the checker's verdict stale, and this sheet lists a stale verdict under [Needs your attention](#attention).
+The fingerprint does not cover the checker's verdicts and the flags: they are notes on the text, not part of it. They are guarded another way: an approved file must carry a verdict that still belongs to its statement on every statement with citations, and the content check fails where one is missing, stale or *not supported*. A verdict never stands in for your approval: a new pre-check of a changed passage leaves the approval stale.
 
 | File | Language | Fingerprint an approval would record | Now |
 |---|---|---|---|
-| `mockish/testus` | `en` | `sha256:b5456e6c062444f309715cee17cef376bb3166decc4e9f6eec5deb771411539a` | draft: the pre-check has not run |
+| `mockish/testus` | `en` | `sha256:a8f59dc2813adc2d4b8cf24c659e1f54dd5a5ddc09604de25d9d5053ec772816` | draft: the pre-check has not run |
 
 To verify a fingerprint: `node tools/content/validate.ts --root tests/unit/fixtures/content/sample --fingerprint mockish/testus en` prints it from the content file.
 

@@ -15,13 +15,14 @@ statement against the quoted passages.
 
 - At the top: the state of the page in each language, the counts (statements,
   verdicts, flags, exempt sentences, quotes found) and the fingerprint of the
-  text.
+  text and its evidence.
 - Then **Needs your attention**: everything that is not plainly in order,
   the most serious first, each with a link to its entry. That is every claim
-  the checker did not find supported, every stale verdict, every flag, every
-  quote that is not on the cited scan page, every claim that rests only on our
-  own translation, every citation without a quoted passage and every exempt
-  sentence.
+  the checker did not find supported, every stale verdict, every statement
+  without a verdict (failing, when the file is already approved), every flag,
+  every quote that is not on the cited scan page, every claim that rests only
+  on our own translation, every citation without a quoted passage and every
+  exempt sentence.
 - Then the page in the order of the page template: names, domains, symbols,
   relatives, summary, main myths, variants, the pantheon's sections, the state
   of the template, the image and the glossary entries that the page is the
@@ -138,20 +139,39 @@ owner did not give, and this tool cannot record one at all.
    lists the page, the glossary entries it carries and its image; each gets
    its own record.
 
-The fingerprint is computed from what a reader of the page sees in that
-language: the names, the sentences, the citations and the quotes the page shows
-(`docs/CONTENT-FORMAT.md`, section 10). So the approval belongs to that text and
-to no other. If a word of it changes afterwards, the fingerprint no longer
-matches, the approval counts as stale and the build fails until the owner
-approves again.
+What an approval covers depends on the kind of sheet it was given from
+(`docs/CONTENT-FORMAT.md`, section 10):
 
-The fingerprint does not cover what the reader does not see: a stored passage
-that the page does not show, and the scan page of a citation. A change there
-leaves the approval as it is. It makes the checker's verdict stale, and the
-sheet lists a stale verdict under "Needs your attention". This holds only for
-a statement that has a verdict: where the verdict was removed or never given,
-the sheet lists the statement under "No verdict yet", and nothing else marks
-the change.
+- **The claim review (the default language, English).** The fingerprint is
+  computed from what a reader of the page sees (the names, the sentences, the
+  citations and the quotes the page shows) **and from the evidence on the
+  sheet**: for every citation the volume, the scan pages and every quoted
+  passage word for word, shown on the page or not, with its scan page and the
+  mark of a passage read from the page image. So the approval belongs to that
+  text and to those passages, and to no others. If a word of the text or of a
+  passage changes afterwards, or a citation is moved to another volume or scan
+  page, the fingerprint no longer matches, the approval counts as stale and
+  the build fails until the owner approves again.
+- **The language review (every other language, Polish).** The fingerprint is
+  computed from what a reader of the page sees in that language, and from
+  nothing else: that review covers language and name forms only. A change to
+  a stored passage or a scan page leaves it as it is. It makes the English
+  approval stale, and the content check then holds the Polish approval too,
+  because a translation is approved after the text it was made from.
+
+No fingerprint of an approval covers the checker's verdicts or the flags. They
+are guarded by a rule of the content check instead: a file that carries an
+approval must have, on every statement with citations, a verdict that still
+belongs to the statement as it is. A verdict that is missing, stale or "not
+supported" fails the check there, and the claim sheet lists it under "Needs
+your attention". So a verdict cannot be taken out of an approved file
+unnoticed, and a new verdict on a changed passage does not stand in for the
+owner's approval: the approval stays stale until the owner gives it again.
+
+An approval does not reach into other files. A citation is printed with the
+author and the title that `content/data/sources.yaml` gives, and a link is
+drawn where its target may be shown; those are covered by the approvals of
+those files or by none (`docs/CONTENT-FORMAT.md`, "One file, one fingerprint").
 
 To see the fingerprint of a file as it stands now:
 

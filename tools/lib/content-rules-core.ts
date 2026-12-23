@@ -229,7 +229,8 @@ export const RULES = {
   "approval-stale": {
     draft: "error",
     release: "error",
-    about: "the approved text changed after the approval",
+    about:
+      "the approved text, or in the default language the evidence of a citation, changed after the approval",
   },
   "approval-date": {
     draft: "error",
@@ -276,8 +277,9 @@ export const RULES = {
   "verdict-missing": {
     draft: null,
     release: "warning",
-    approved: "warning",
-    about: "statements of an approved file have no verdict of the pre-check",
+    approved: "error",
+    about:
+      "statements have no verdict of the pre-check; an error in an approved file",
   },
   "flag-open": {
     draft: "note",

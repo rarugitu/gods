@@ -504,6 +504,13 @@ interface Loaded<T extends FileType> {
   key: string;
   /** The file, relative to the project root, with forward slashes. */
   sourceFile: string;
+  /**
+   * The default language of the site the file was loaded for
+   * (content/data/languages.yaml): the language pages are drafted in, whose
+   * review is the claim review. The fingerprint of a file in this language
+   * also covers the evidence of its citations (content-fingerprint.ts).
+   */
+  defaultLanguage: string;
 }
 
 export type LoadedGodPage = GodPage & Loaded<"god-page">;

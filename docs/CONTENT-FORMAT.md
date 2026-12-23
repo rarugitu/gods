@@ -12,7 +12,7 @@ This file describes the format. How pages are *written* (lengths, tone, names, c
 - **One sentence per item.** Every sentence has its own id, its text in each language and its citations. Review sheets, the pre-check and the translation all work sentence by sentence.
 - **Readable changes.** A change to one sentence is a change to a few lines of one file, which reads well on GitHub.
 - **Strict.** An unknown key, a missing text, a reference that leads nowhere: each is an error with the file, the line and what was expected.
-- **Approved text cannot change unnoticed.** An approval stores a fingerprint of what the reader sees (section 10).
+- **Approved text cannot change unnoticed, and neither can the passage it was approved against.** An approval stores a fingerprint of what the reader sees and, in the default language, of the evidence of every citation (section 10).
 
 ## 2. Files, ids and addresses
 
@@ -61,7 +61,7 @@ All in `content/data/`. Every label is given in **every** language of `languages
 ```yaml
 en:
   name: English # the language's own name for itself
-  default: true # exactly one: the language pages are drafted in, and the fallback of the bare address
+  default: true # exactly one: the language pages are drafted in and claims are reviewed in (section 10), and the fallback of the bare address
 pl:
   name: Polski
 ```
@@ -293,7 +293,7 @@ quotes:
     fromImage: true # only on a quote of a volume without recognised text
 ```
 
-The content check lists such a quote as "to be proofread against the page image" instead of searching for it. Without the mark the quote is an error, and so is the mark on a quote of a volume that has recognised text: it is not a way round the quote check. The mark is part of no fingerprint.
+The content check lists such a quote as "to be proofread against the page image" instead of searching for it. Without the mark the quote is an error, and so is the mark on a quote of a volume that has recognised text: it is not a way round the quote check. The mark is evidence: the fingerprint of an approval in the default language covers it (section 10). No other fingerprint does.
 
 ## 6. God page and group page
 
@@ -516,6 +516,10 @@ node tools/content/validate.ts --check-fingerprint <file key> <ref>
 
 When the sentence, a citation or a quoted passage changes afterwards, the stored fingerprint no longer matches and the verdict is **stale** (`checkState`). A translation, a flag or what pages show of a quote does not make it stale.
 
+**An approved file has a current verdict on every statement that needs one.** A statement needs a verdict when it carries citations and is not a name form: a claim with `cites`, a domain, a symbol, a relative. An exempt sentence and a sentence of a page about the site carry no citations and need none. In a file that carries an approval, the content check fails for a verdict that is missing (`verdict-missing`), stale (`verdict-stale`) or `not-supported` (`verdict-not-supported`), in draft mode and in release mode alike, and the file is not ready for the release. In a file without an approval a missing verdict is not reported while the page is written, and is a warning in release mode. So a verdict cannot be taken out of an approved file to hide that it went stale.
+
+A verdict is the checker's, never the owner's. It is not part of what an approval covers, and a new verdict never makes a stale approval valid again.
+
 ### Flags
 
 A flag is a doubt put to the owner. It may stand on a statement or on the file as a whole.
@@ -545,7 +549,9 @@ approvals:
 node tools/content/validate.ts --fingerprint <file key> <language>
 ```
 
-**What is fingerprinted.** `fingerprint(file, language)` is `sha256:` followed by the sha256, in hex, of a canonical JSON text that holds everything a reader of that language sees of that one file:
+**What is fingerprinted.** `fingerprint(file, language)` is `sha256:` followed by the sha256, in hex, of a canonical JSON text. It holds everything a reader of that language sees of that one file. In the **default language** it also holds the evidence of every citation.
+
+What a reader sees, in every language:
 
 | File | Covered |
 |---|---|
@@ -554,18 +560,32 @@ node tools/content/validate.ts --fingerprint <file key> <language>
 | Image record | id, file name, **the sha256 of the image file**, title, creator, date, origin, licence, institution, credit and alt text in the language, `aiGenerated`, the AI tool and the citations of an AI image |
 | Plain page | id, place, pantheon, subject, title, every block and claim in the language, and their citations |
 
-Of a citation it covers: source, work, the passage in the language, and the quotes that the language shows, in the words it shows them, with their `ours` mark.
+Of a citation it covers, in every language: source, work, the passage in the language, and the quotes that the language shows, in the words it shows them, with their `ours` mark.
 
-**Not covered:** the texts of other languages; `check`; `flags`; `approvals`; the reason in `exempt`; the place of a passage in the library (`volume`, `pages`, a quote's `page`); quotes the language does not show; and the stored words of a quote for which the language shows words of its own.
+**The evidence, in the default language only.** Of every citation of the file, in the order of the file, the fingerprint of the default language (`default: true` in `data/languages.yaml`) also covers:
 
-The canonical JSON has its keys in code-point order and no white space; its strings are in NFC without white space at their ends; lists keep their order; a part that is left out counts as empty. So the order of keys, the indentation and the quoting of the YAML never matter, and any change to a visible text in that language does. The JSON names its language and the version of these rules (`FINGERPRINT_VERSION`), so a change to the rules is a deliberate act that makes every approval stale. A test changes every value of a sample page in turn and proves that exactly the values listed above change the fingerprint.
+- `volume`;
+- `pages`, every index, in order;
+- every quote of `quotes`, in order, shown on a page or not: its stored `text` word for word, its `page` and its `fromImage` mark.
+
+This holds wherever a file carries citations: the name forms, domains, symbols, relatives and claims of a god or group page; the name forms and claims of a glossary entry; the claims of a plain page; the citations of an AI image.
+
+Why the two differ: the review in the default language is the **claim review**. The owner checks every statement against the passages quoted on the sheet and approves the page claim by claim (`PRD.md`, section 7). So that approval is given for the passages as much as for the sentences, and it must not outlive them: when a stored passage is replaced, or a citation is pointed at another volume or scan page, the approval in the default language is **stale** and the owner approves again. The review in every other language covers language and name forms only. Its fingerprint covers what the reader sees and nothing of the evidence, so a corrected scan page does not send a translation back to the owner; the translation waits all the same, because a language is approved only after the default one (`approval-order`).
+
+Which language is the default one is data. The loader writes it on every file it returns (`defaultLanguage`), and `coversEvidence(file, language)` says whether a fingerprint covers the evidence. No language is named in the code.
+
+**Not covered, in any language:** the texts of other languages; `check`; `flags`; `approvals`; the reason in `exempt`. Verdicts and flags are notes on the text, not part of it: the rule above guards the verdicts of an approved file.
+
+**Not covered, in a language other than the default one:** the place of a passage in the library (`volume`, `pages`, a quote's `page`); the `fromImage` mark; quotes the language does not show; and the stored words of a quote for which the language shows words of its own.
+
+The canonical JSON has its keys in code-point order and no white space; its strings are in NFC without white space at their ends; lists keep their order; a part that is left out counts as empty. The evidence of a citation stands under a key of its own, apart from the quotes a page shows, so that a stored quote and a shown one are never taken for each other. So the order of keys, the indentation and the quoting of the YAML never matter, and any change to a visible text in that language does, as does any change to the evidence in the default language. The JSON names its language and the version of these rules (`FINGERPRINT_VERSION`). The version is raised when the rules change in a way that would otherwise leave an old fingerprint valid for something it never covered; that is a deliberate act that makes every approval stale. Adding the evidence did not need it: the fingerprint of every file with a citation changed in the default language with the form itself, and nothing else changed. Tests change every value of a sample page in turn, in each language, and prove that exactly the values listed above change its fingerprint (`tests/unit/content.test.ts`, `tests/unit/content-fingerprint.test.ts`).
 
 **One file, one fingerprint.** A fingerprint never reaches into another file. A page's fingerprint covers *which* image it shows; the image's alt text and credit are covered by the image record's own approvals; a glossary entry has its own. What follows:
 
 | State | Means | Function |
 |---|---|---|
-| approved | An approval is recorded for the language and its fingerprint matches the text | `isApproved`, `approvalState` |
-| stale | An approval is recorded, but the text has changed since | `approvalState` |
+| approved | An approval is recorded for the language and its fingerprint matches the text and, in the default language, the evidence | `isApproved`, `approvalState` |
+| stale | An approval is recorded, but the text has changed since, or in the default language the evidence of a citation has | `approvalState`, `approvalSubject` |
 | publishable | The file is approved in the language, and so is the image a god or group page shows | `isPublishable` |
 
 The public build links only to what is publishable (`publicVisibility`); a reference to anything else shows its plain words.
@@ -595,7 +615,7 @@ The file, the line where it is known, the path inside the file, what is wrong an
 
 When a data file has a problem, the content files are not checked until it is corrected: they would fail by the hundred for the same cause. A file that fails the shape check is reported once; references to it from other files are not reported again.
 
-**What it leaves to the content checks** (`PLAN.md`, section 8), which are built on the same loader: that quotes are found word for word in the library on the cited pages; that the volume serves the cited source; that the main version cites the highest-ranked source; that approvals and verdicts match the text; that every page is written and approved in every language; that every part of the template is filled or marked; that an image record is complete in every language.
+**What it leaves to the content checks** (`PLAN.md`, section 8), which are built on the same loader: that quotes are found word for word in the library on the cited pages; that the volume serves the cited source; that the main version cites the highest-ranked source; that approvals and verdicts match the text; that an approved file has a verdict on every statement that needs one; that every page is written and approved in every language; that every part of the template is filled or marked; that an image record is complete in every language.
 
 Two lists are notes, not problems: files that are not written in every language yet, and references to pages that do not exist yet.
 
@@ -605,7 +625,9 @@ Two lists are notes, not problems: files that are not written in every language 
 
 **A language:** add it to `data/languages.yaml`, add its label to every entry of the other data files, and give the site its interface texts (`src/i18n/<code>.yaml`). Existing pages are then "not written in it yet" and their approvals in the other languages stay valid; each page is translated by adding its texts in the new language.
 
-Neither takes a change to the code. A test does both on the sample content (`tests/unit/content.test.ts`: `extended/` laid over `sample/`), and another fails if the code under `tools/lib/content*.ts` names a pantheon, a domain, a kind of relation or a language of the site.
+**Another default language** is a different matter. The fingerprint of the default language covers the evidence (section 10), so moving `default: true` changes the fingerprints of every file with citations in both languages concerned: those approvals become stale, and the owner approves again, the new default language claim by claim.
+
+Neither a pantheon nor a language takes a change to the code. A test does both on the sample content (`tests/unit/content.test.ts`: `extended/` laid over `sample/`), and another fails if the code of the content tools (`tools/lib/content*.ts`, `tools/lib/review*.ts`, `tools/lib/scan-links.ts`, `tools/content/`) names a pantheon, a domain, a kind of relation or a language of the site, by its code or by its name.
 
 ## 13. For code
 
@@ -626,7 +648,7 @@ assertNoProblems(model); // throws a ContentError that lists every problem
 | The files | `model.gods` (by `<pantheon>/<id>`), `glossary`, `images`, `plainPages` (by id); `docByKey`, `allDocs`, `pagesOfPantheon`, `introductionOf` |
 | Languages of a file | `languagesOf`, `missingLanguages` |
 | Addresses and links | `pathOf`, `resolveInline`, `resolveRef`, `parseInline`, `inlineToPlain` |
-| Approvals | `fingerprint`, `approvalState`, `isApproved`, `isPublishable`, `publicVisibility` |
+| Approvals | `fingerprint`, `coversEvidence`, `hasCoveredEvidence`, `approvalState`, `approvalSubject`, `isApproved`, `isPublishable`, `publicVisibility` |
 | Statements and citations | `citables`, `claimLists`, `citeLists`, `citableText`, `citationParts`, `formatCitation`, `shownQuotes`, `shownQuotesOf`, `restsOnOurTranslation` |
 | Ranks and variants | `rankOf`, `bestRank`, `variantTargets`, `variantStatements` |
 | Verdicts | `checkFingerprint`, `checkState` |

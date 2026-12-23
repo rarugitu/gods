@@ -7,6 +7,7 @@ import {
   bestRank,
   docByKey,
   fingerprint,
+  hasCoveredEvidence,
   languagesOf,
   localise,
   restsOnOurTranslation,
@@ -60,6 +61,7 @@ import {
   printedCitation,
   sectionTitle,
   sheetPath,
+  staleWords,
   statementFlags,
   statementViews,
   statementWords,
@@ -753,7 +755,7 @@ function attentionOf(
       approval.fingerprint !== fingerprint(doc, lang)
     ) {
       attention.notes.push(
-        `${ICON.warn} **Approval stale**${name}: approved on ${approval.date}, but the text has changed since. It needs your approval again.`,
+        `${ICON.warn} **Approval stale**${name}: approved on ${approval.date}, but ${staleWords(doc, lang)}. It needs your approval again.`,
       );
     }
     for (const flag of flagsFor(doc.flags, lang, model.defaultLanguage)) {
@@ -762,9 +764,17 @@ function attentionOf(
       }
     }
     const counts = verdictCounts(model, doc);
+    // In a file that carries an approval a statement without a verdict is
+    // an error of the content check (`verdict-missing`), not a step still
+    // to come.
+    const approved = Object.keys(doc.approvals ?? {}).length > 0;
+    const mark = approved ? ICON.fail : ICON.unknown;
+    const rule = approved
+      ? " An approved file carries a verdict on every statement with citations: the content check fails until the pre-check has given it."
+      : "";
     if (counts.total > 0 && counts.none === counts.total) {
       attention.notes.push(
-        `${ICON.unknown} **The pre-check has not run**${name}: ${counts.total === 1 ? "its one statement has no verdict" : `none of its ${counts.total} statements has a verdict`}.`,
+        `${mark} **The pre-check has not run**${name}: ${counts.total === 1 ? "its one statement has no verdict" : `none of its ${counts.total} statements has a verdict`}.${rule}`,
       );
     } else if (counts.none > 0) {
       const without = (views.get(doc) ?? [])
@@ -776,7 +786,7 @@ function attentionOf(
         )
         .map((view) => link(code(view.citable.ref), `#${view.anchor}`));
       attention.notes.push(
-        `${ICON.unknown} **No verdict yet** for ${plural(counts.none, "statement")}${name}: ${without.join(", ")}.`,
+        `${mark} **No verdict yet** for ${plural(counts.none, "statement")}${name}: ${without.join(", ")}.${rule}`,
       );
     }
     if (doc.fileType === "god-page") {
@@ -1104,7 +1114,7 @@ export function renderClaimSheet(
     `- **File:** ${code(doc.key)}, ${link(code(doc.sourceFile), linkToFile(context, sheet, doc.sourceFile))} · ${kindWords(context, doc, lang)}`,
     `- **State:** ${statesLine(model, doc)}`,
     ...(doc.fileType === "image" ? [] : countsLines(context, doc, own, lang)),
-    `- **Fingerprint of the ${escapeMarkdown(name)} text:** ${code(fingerprint(doc, lang))}`,
+    `- **Fingerprint of the ${escapeMarkdown(name)} text${hasCoveredEvidence(doc, lang) ? " and its evidence" : ""}:** ${code(fingerprint(doc, lang))}`,
     "",
     `## ${anchor("contents")}Contents`,
     "",
@@ -1128,7 +1138,7 @@ export function renderClaimSheet(
   }
   out.push(
     ...approvalSection(context, docs, lang, commandRoot),
-    ...legendSection(model, "claims"),
+    ...legendSection(model, "claims", lang),
   );
   return finish(out);
 }

@@ -60,6 +60,8 @@ The full record is on the [English sheet](testia-lamp.en.md).
 
 The session then records, in each file, the date of your approval and the fingerprint below. A fingerprint is computed from what a reader of the Polish page sees: the names, the sentences, the citations and the quotes the page shows, as they stand on this sheet. So the approval belongs to this text and to no other: if a word of it changes afterwards, the fingerprint no longer matches, the approval counts as stale and the build fails until you approve again.
 
+This review covers language and name forms only, so this fingerprint does not cover the evidence: the volume and the scan pages of a citation, and the stored passages that the Polish page does not print. Those belong to your approval of the English text, which is given claim by claim against the passages and goes stale when one of them changes; the Polish approval then waits until the English text is approved again.
+
 | File | Language | Fingerprint an approval would record | Now |
 |---|---|---|---|
 | `image:testia-lamp` | `pl` | `sha256:c4b1773136e2760012acd7a6c28d65530abb1cf99b5fcdf6830291907a7806dc` | written, not approved |

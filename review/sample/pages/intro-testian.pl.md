@@ -57,6 +57,8 @@ Each citation of the page once, as the English and the Polish page print it.
 
 The session then records, in each file, the date of your approval and the fingerprint below. A fingerprint is computed from what a reader of the Polish page sees: the names, the sentences, the citations and the quotes the page shows, as they stand on this sheet. So the approval belongs to this text and to no other: if a word of it changes afterwards, the fingerprint no longer matches, the approval counts as stale and the build fails until you approve again.
 
+This review covers language and name forms only, so this fingerprint does not cover the evidence: the volume and the scan pages of a citation, and the stored passages that the Polish page does not print. Those belong to your approval of the English text, which is given claim by claim against the passages and goes stale when one of them changes; the Polish approval then waits until the English text is approved again.
+
 | File | Language | Fingerprint an approval would record | Now |
 |---|---|---|---|
 | `page:intro-testian` | `pl` | `sha256:d462dd29fc42053bee5c2ad7ac0bb9bd848efb6fca051519bc12e4723f795af8` | written, not approved |

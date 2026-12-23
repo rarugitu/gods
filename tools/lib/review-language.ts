@@ -58,6 +58,7 @@ import {
   sectionTitle,
   sentence,
   sheetPath,
+  staleWords,
   statementFlags,
   statementViews,
   statesLine,
@@ -663,7 +664,7 @@ export function renderLanguageSheet(
     const approval = item.approvals?.[lang];
     if (approval !== undefined && approvalState(item, lang) === "stale") {
       notes.push(
-        `${ICON.warn} **Approval stale**${which}: approved on ${approval.date}, but the text has changed since. It needs your approval again.`,
+        `${ICON.warn} **Approval stale**${which}: approved on ${approval.date}, but ${staleWords(item, lang)}. It needs your approval again.`,
       );
     }
     for (const flag of flagsFor(item.flags, lang, base)) {
@@ -728,7 +729,7 @@ export function renderLanguageSheet(
   out.push(
     ...body,
     ...approvalSection(context, docs, lang, commandRoot),
-    ...legendSection(model, "language"),
+    ...legendSection(model, "language", lang),
   );
   return finish(out);
 }

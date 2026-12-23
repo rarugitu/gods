@@ -4,6 +4,16 @@
 // language. An approval stores it; when the approved text changes later, the
 // stored fingerprint no longer matches and the approval counts as stale.
 //
+// In the default language of the site it covers more: the evidence of every
+// citation (the volume, the scan pages and every stored quote). The review
+// in that language is the claim review, where the owner checks each
+// statement against its quoted passages; so the approval that follows it
+// must belong to those passages too, or a passage could be swapped under an
+// approved claim. The review in any other language covers language and name
+// forms only, and its fingerprint covers what the reader sees and no more.
+// Which language is the default one is data (content/data/languages.yaml);
+// the loader writes it on every file it returns.
+//
 // `checkFingerprint(citable, lang)` covers what the pre-check compared: one
 // statement in the language it was drafted in, with its citations and the
 // quoted passages. A verdict stores it, so that a verdict cannot outlive the
@@ -97,44 +107,80 @@ export function shownQuotes(cite: Citation, lang: string): ShownQuoteText[] {
 }
 
 // ---------------------------------------------------------------------------
-// What a reader sees
+// What a reader sees, and what the claim review rests on
 
-function visibleCites(cites: Citation[] | undefined, lang: string): Json {
+/**
+ * The evidence of one citation, as the claim review shows it: where the
+ * passage is in the library, and every stored quote word for word, with the
+ * scan page it is on and the mark of a quote read from the page image.
+ */
+function evidenceOf(cite: Citation): Json {
+  return {
+    volume: cite.volume,
+    pages: cite.pages,
+    quotes: (cite.quotes ?? []).map((quote) => ({
+      text: quote.text,
+      page: quote.page ?? null,
+      fromImage: quote.fromImage === true,
+    })),
+  };
+}
+
+/** What a fingerprint covers of the citations of a statement. */
+interface Coverage {
+  lang: string;
+  /** True for the default language of the site: the evidence is covered too. */
+  evidence: boolean;
+}
+
+function visibleCites(cites: Citation[] | undefined, cover: Coverage): Json {
   return (cites ?? []).map((cite) => ({
     source: cite.source,
     work: cite.work ?? null,
-    passage: inLanguage(cite.passage, lang),
-    quotes: shownQuotes(cite, lang).map((quote) => ({
+    passage: inLanguage(cite.passage, cover.lang),
+    quotes: shownQuotes(cite, cover.lang).map((quote) => ({
       text: quote.text,
       ours: quote.ours,
     })),
+    // A key of its own, so that a stored quote and a shown one can never be
+    // taken for each other; left out where the evidence is not covered.
+    ...(cover.evidence ? { evidence: evidenceOf(cite) } : {}),
   }));
 }
 
-function visibleClaims(claims: Claim[] | undefined, lang: string): Json {
+function visibleClaims(claims: Claim[] | undefined, cover: Coverage): Json {
   return (claims ?? []).map((claim) => ({
     id: claim.id,
-    text: inLanguage(claim.text, lang),
-    cites: visibleCites(claim.cites, lang),
+    text: inLanguage(claim.text, cover.lang),
+    cites: visibleCites(claim.cites, cover),
   }));
 }
 
-function visibleName(name: NameForm | undefined, lang: string): Json {
+function visibleName(name: NameForm | undefined, cover: Coverage): Json {
   if (name === undefined) return null;
   return {
     text: name.text,
     lang: name.lang,
-    cites: visibleCites(name.cites, lang),
+    cites: visibleCites(name.cites, cover),
   };
 }
 
+/** True when the fingerprint of `doc` in `lang` covers the evidence of its citations. */
+export function coversEvidence(doc: ContentDoc, lang: string): boolean {
+  return lang === doc.defaultLanguage;
+}
+
 /**
- * Everything a reader of `lang` sees of one file, as a plain value. Left out:
- * the texts of other languages, verdicts, flags, approvals, the reason a
- * claim is exempt, the place of a passage in the library (volume and scan
- * pages) and quotes that pages in `lang` do not show.
+ * Everything a fingerprint of one file in `lang` covers, as a plain value:
+ * what a reader of `lang` sees of the file and, in the default language of
+ * the site, the evidence of every citation (`evidenceOf`). Left out: the
+ * texts of other languages, verdicts, flags, approvals, the reason a claim
+ * is exempt and quotes that pages in `lang` do not show; in every language
+ * but the default one, also the place of a passage in the library (volume
+ * and scan pages) and the stored words of the quotes.
  */
 export function visibleContent(doc: ContentDoc, lang: string): Json {
+  const cover: Coverage = { lang, evidence: coversEvidence(doc, lang) };
   const head = {
     fingerprint: FINGERPRINT_VERSION,
     fileType: doc.fileType,
@@ -148,18 +194,18 @@ export function visibleContent(doc: ContentDoc, lang: string): Json {
         pantheon: doc.pantheon,
         type: doc.type,
         name: inLanguage(doc.name, lang),
-        original: visibleName(doc.original, lang),
+        original: visibleName(doc.original, cover),
         otherNames: (doc.otherNames ?? []).map((name) =>
-          visibleName(name, lang),
+          visibleName(name, cover),
         ),
         domains: (doc.domains ?? []).map((entry) => ({
           domain: entry.domain,
-          cites: visibleCites(entry.cites, lang),
+          cites: visibleCites(entry.cites, cover),
         })),
         symbols: (doc.symbols ?? []).map((entry) => ({
           id: entry.id,
           name: inLanguage(entry.name, lang),
-          cites: visibleCites(entry.cites, lang),
+          cites: visibleCites(entry.cites, cover),
         })),
         relatives: (doc.relatives ?? []).map((entry) => ({
           id: entry.id,
@@ -167,23 +213,23 @@ export function visibleContent(doc: ContentDoc, lang: string): Json {
           name: inLanguage(entry.name, lang),
           ref: entry.ref ?? null,
           variant: entry.variant ?? null,
-          cites: visibleCites(entry.cites, lang),
+          cites: visibleCites(entry.cites, cover),
         })),
-        summary: visibleClaims(doc.summary, lang),
+        summary: visibleClaims(doc.summary, cover),
         myths: (doc.myths ?? []).map((myth) => ({
           id: myth.id,
           title: inLanguage(myth.title, lang),
-          claims: visibleClaims(myth.claims, lang),
+          claims: visibleClaims(myth.claims, cover),
         })),
         variants: (doc.variants ?? []).map((variant) => ({
           id: variant.id,
           of: variant.of,
           title: inLanguage(variant.title, lang),
-          claims: visibleClaims(variant.claims, lang),
+          claims: visibleClaims(variant.claims, cover),
         })),
         sections: (doc.sections ?? []).map((section) => ({
           kind: section.kind,
-          claims: visibleClaims(section.claims, lang),
+          claims: visibleClaims(section.claims, cover),
         })),
         notKnown: [...(doc.notKnown ?? [])].sort(),
         image: doc.image ?? null,
@@ -193,12 +239,12 @@ export function visibleContent(doc: ContentDoc, lang: string): Json {
         ...head,
         kind: doc.kind,
         term: inLanguage(doc.term, lang),
-        original: visibleName(doc.original, lang),
+        original: visibleName(doc.original, cover),
         otherNames: (doc.otherNames ?? []).map((name) =>
-          visibleName(name, lang),
+          visibleName(name, cover),
         ),
         pantheons: doc.pantheons ?? [],
-        claims: visibleClaims(doc.claims, lang),
+        claims: visibleClaims(doc.claims, cover),
       };
     case "image":
       return {
@@ -217,7 +263,7 @@ export function visibleContent(doc: ContentDoc, lang: string): Json {
         ai:
           doc.ai === undefined
             ? null
-            : { tool: doc.ai.tool, cites: visibleCites(doc.ai.cites, lang) },
+            : { tool: doc.ai.tool, cites: visibleCites(doc.ai.cites, cover) },
       };
     case "plain-page":
       return {
@@ -229,7 +275,7 @@ export function visibleContent(doc: ContentDoc, lang: string): Json {
         body: doc.body.map((block) => ({
           type: block.type,
           text: inLanguage(block.text, lang),
-          claims: visibleClaims(block.claims, lang),
+          claims: visibleClaims(block.claims, cover),
         })),
       };
   }

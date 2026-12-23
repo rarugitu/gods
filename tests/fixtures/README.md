@@ -3,7 +3,7 @@
 Test input for the checks and browser tests of the site (`tools/check/release-switch.ts`, `tests/browser/preview/`). **Everything here is invented**: the gods (Testus, Testia, Umbra, the Sample Sisters), the pantheons, the books and their text. Nothing in it is a statement about a real mythology or a real book, and its approvals are test data, not the owner's.
 
 - `site-content/` is a small project root (`content/`, `docs/SOURCES.md`, `sources/library/`), grown from `tests/unit/fixtures/content/sample/`. It passes `node tools/content/validate.ts --root tests/fixtures/site-content`, and no approval in it is stale. The site is built from it with `NUMINA_CONTENT_ROOT`.
-- `site-content-stale/` is laid over a copy of `site-content/` by the check. It holds one page whose English sentence was changed after its approval.
+- `site-content-stale/` is laid over a copy of `site-content/` by the check. It holds one page whose English sentence was changed after its approval. It is `site-content/`'s page with that one sentence changed: the English approval is stale on purpose, and so is the verdict on that sentence; the Polish approval still matches.
 - `site-content-intro-only/` is laid over a copy of `site-content/` by the check. It holds an approved introduction to the Mockish pantheon, none of whose pages is public: the released build then has a page for that pantheon which shows the introduction and no empty list.
 
 What each file is there to prove:
@@ -23,4 +23,4 @@ What each file is there to prove:
 | `page:home`, `page:about`                             | approved in every language                                            | present                                             |
 | `page:method`, `page:intro-testian`, `page:not-found` | not approved                                                          | absent                                              |
 
-The fingerprints in the approvals are real. After a deliberate change to a fixture, print the new value with `node tools/content/validate.ts --root tests/fixtures/site-content --fingerprint <file key> <language>`.
+The fingerprints in the approvals and verdicts are real. An English fingerprint (the default language) also covers the evidence of every citation: the volume, the scan pages and the stored quotes (`docs/CONTENT-FORMAT.md`, section 10). Every file that carries an approval has a verdict on every statement with citations, because the content check asks that of an approved file; the verdicts are invented like the rest. After a deliberate change to a fixture, print the new value with `node tools/content/validate.ts --root tests/fixtures/site-content --fingerprint <file key> <language>` (or `--check-fingerprint <file key> <ref>` for a verdict), and give the stale copy the same English fingerprint as `site-content/`.
