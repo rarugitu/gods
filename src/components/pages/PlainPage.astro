@@ -1,0 +1,23 @@
+---
+// A plain page: about, privacy and the like, from its blocks.
+import Blocks from "../Blocks.astro";
+import Content from "./Content.astro";
+import { viewOptions } from "../../lib/content.ts";
+import type { SitePage } from "../../lib/pages.ts";
+import { languageOf } from "../../lib/site.ts";
+import { plainView } from "../../lib/views.ts";
+
+interface Props {
+  page: Extract<SitePage, { kind: "plain" }>;
+}
+
+const { page } = Astro.props;
+const language = languageOf(page.lang);
+const view = plainView(page.doc, viewOptions(page.lang));
+if (view === null) throw new Error(`${page.path} has no page to show`);
+---
+
+<Content page={page} title={view.title} drafts={view.drafts} notes={view.notes}>
+  <h1>{view.title}</h1>
+  <Blocks blocks={view.blocks} language={language} />
+</Content>

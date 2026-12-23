@@ -1,0 +1,44 @@
+# Invented test page: approved in every language, but its image is not, so
+# the public site leaves the page out.
+id: umbra
+pantheon: mockish
+type: god
+
+name:
+  en: Umbra
+  pl: Umbra
+
+domains:
+  - domain: lamps
+    cites:
+      - source: handbook
+        passage: { en: entry "Umbra", pl: hasło „Umbra” }
+        volume: handbook-1
+        pages: [0]
+        quotes:
+          - text: A Mockish god of shade, who walks behind the lamp.
+
+summary:
+  - id: s1
+    text:
+      en: Umbra is the Mockish god of shade and walks behind the lamp.
+      pl: Umbra jest atrapowym bogiem cienia i chodzi za lampą.
+    cites:
+      - source: handbook
+        passage: { en: entry "Umbra", pl: hasło „Umbra” }
+        volume: handbook-1
+        pages: [0]
+        quotes:
+          - text: A Mockish god of shade, who walks behind the lamp.
+
+notKnown: [original, otherNames, symbols, relatives, myths, variants]
+
+image: umbra-shade
+
+approvals:
+  en:
+    date: 2026-12-23
+    fingerprint: sha256:db93659b1c0806d3d4eb8a7de4cf40d917f164c16355915ebdb44c046fc9f266
+  pl:
+    date: 2026-12-23
+    fingerprint: sha256:be551aa1f26003ff945b19514ad18064ff78eb0c3f2b58b07095ebe2968ade71

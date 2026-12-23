@@ -6,6 +6,7 @@ import {
   UsageError,
   allPassed,
   formatSummary,
+  needsOf,
   parseArguments,
   runSteps,
   selectSteps,
@@ -80,6 +81,37 @@ test("a step is skipped, and not passed, when the step it needs failed", () => {
   assert.match(summary, /2 of 4 steps did not pass: build, links\./);
 });
 
+test("a step that needs several steps is skipped when any of them failed", () => {
+  const steps: readonly Step[] = [
+    { name: "build", command: "build-command" },
+    { name: "fixture", command: "fixture-command" },
+    {
+      name: "browser",
+      command: "browser-command",
+      needs: ["build", "fixture"],
+    },
+  ];
+  assert.deepEqual(run(steps, []).ran, [
+    "build-command",
+    "fixture-command",
+    "browser-command",
+  ]);
+  for (const failing of ["build-command", "fixture-command"]) {
+    const { ran, results } = run(steps, [failing]);
+    assert.deepEqual(ran, ["build-command", "fixture-command"]);
+    assert.equal(results[2]?.status, "skipped");
+    assert.equal(allPassed(results), false);
+  }
+  assert.throws(
+    () =>
+      validateSteps([
+        { name: "build", command: "x" },
+        { name: "browser", command: "x", needs: ["build", "fixture"] },
+      ]),
+    /needs "fixture", which is not an earlier step/,
+  );
+});
+
 test("--only runs the named steps alone, in the order of the list", () => {
   const selected = selectSteps(SAMPLE, ["links", "lint"]);
   assert.deepEqual(
@@ -133,12 +165,20 @@ test("the repository's list of steps is valid and holds every kind of check", ()
     "build",
     "links",
     "outside-requests",
+    "public-build",
+    "release-switch",
     "browser",
   ]) {
     assert.ok(names.includes(name), `the step "${name}" is missing`);
   }
   // The checks of the built site come after the build and depend on it.
-  for (const name of ["links", "outside-requests", "browser"]) {
-    assert.equal(STEPS.find((step) => step.name === name)?.needs, "build");
+  for (const name of ["links", "outside-requests", "public-build", "browser"]) {
+    const step = STEPS.find((item) => item.name === name);
+    assert.ok(step !== undefined && needsOf(step).includes("build"), name);
   }
+  // The browser tests also open the draft build of the fixture site.
+  const browser = STEPS.find((step) => step.name === "browser");
+  assert.ok(
+    browser !== undefined && needsOf(browser).includes("release-switch"),
+  );
 });

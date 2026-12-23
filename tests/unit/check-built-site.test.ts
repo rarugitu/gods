@@ -1,0 +1,568 @@
+// The rules for what a built site may hold (tools/check/built-site.ts), on
+// small built sites made here and on the fixture content of tests/fixtures/.
+import assert from "node:assert/strict";
+import { mkdirSync, mkdtempSync, rmSync, writeFileSync } from "node:fs";
+import { tmpdir } from "node:os";
+import { dirname, join } from "node:path";
+import { after, test } from "node:test";
+
+import {
+  checkComingSoon,
+  checkFileSet,
+  checkNoDraftMarks,
+  checkReleased,
+  draftMarksOf,
+  fileOfPath,
+  findTexts,
+  framePages,
+  holdsText,
+  isPublic,
+  needlesOf,
+  normaliseForSearch,
+  releasedFiles,
+  searchableTexts,
+  withoutAllowed,
+  withoutTags,
+} from "../../tools/check/built-site.ts";
+import type { PublicCheckOptions } from "../../tools/check/built-site.ts";
+import { allDocs, docByKey, loadContent } from "../../tools/lib/content.ts";
+
+const model = loadContent(
+  join(process.cwd(), "tests", "fixtures", "site-content"),
+);
+const OPTIONS: PublicCheckOptions = {
+  publicFiles: ["scripts/language-redirect.js"],
+  interfaceTexts: ["Numina", "Page not found", "English", "Polski"],
+};
+
+const temporary: string[] = [];
+after(() => {
+  for (const directory of temporary) {
+    rmSync(directory, { recursive: true, force: true });
+  }
+});
+
+/** Writes a built site into a temporary directory. */
+function site(files: Readonly<Record<string, string>>): string {
+  const directory = mkdtempSync(join(tmpdir(), "numina-built-"));
+  temporary.push(directory);
+  for (const [file, content] of Object.entries(files)) {
+    mkdirSync(dirname(join(directory, file)), { recursive: true });
+    writeFileSync(join(directory, file), content);
+  }
+  return directory;
+}
+
+const page = (body: string, head = ""): string =>
+  `<!doctype html><html lang="en"><head><title>Numina</title>${head}</head><body><main>${body}</main></body></html>`;
+const NOINDEX = '<meta name="robots" content="noindex">';
+
+/** The "coming soon" site as the build makes it. */
+const COMING_SOON: Readonly<Record<string, string>> = {
+  "index.html": page("Numina"),
+  "404.html": page("Page not found", NOINDEX),
+  "en/index.html": page("Coming soon"),
+  "pl/index.html": page("Wkrótce"),
+  "_astro/Base.abc123.css": "body{margin:0}",
+  "scripts/language-redirect.js": "(() => {})();",
+};
+
+const messages = (problems: readonly { file?: string; message: string }[]) =>
+  problems.map((problem) => `${problem.file ?? ""}: ${problem.message}`);
+
+test("a text is found as whole words only", () => {
+  assert.equal(holdsText("the hall of Hel is cold", "Hel"), true);
+  assert.equal(holdsText("Help is at hand", "Hel"), false);
+  assert.equal(holdsText("a Shelter", "Hel"), false);
+  assert.equal(holdsText("(Hel)", "Hel"), true);
+  assert.equal(holdsText("Help Hel", "Hel"), true);
+  assert.equal(holdsText("Óðinn's hall", "Óðinn"), true);
+  assert.equal(holdsText("Óðinns hall", "Óðinn"), false);
+  // A text that ends in a full stop needs no space after it.
+  assert.equal(holdsText("He sings.[1] Then", "He sings."), true);
+  assert.equal(holdsText("anything", ""), false);
+});
+
+test("a tag ends a word as a space does, and is not part of the text", () => {
+  // A heading and the paragraph after it, with nothing between the tags.
+  const page = withoutTags(
+    '<h1>Testus</h1><p><span>Testus is the <a href="/x/">first</a>, he says.</span><sup>[1]</sup></p>',
+  );
+  assert.equal(page.text, "TestusTestus is the first, he says.[1]");
+  assert.equal(holdsText(page, "Testus"), true);
+  assert.equal(holdsText(page, "Testus is the first, he says."), true);
+  assert.equal(holdsText(page, "first"), true);
+  assert.equal(holdsText(page, "Test"), false);
+  assert.equal(holdsText(page, "he say"), false);
+  // The same characters without the tags are one word.
+  assert.equal(holdsText(page.text, "Testus is the first, he says."), false);
+  // White space around tags is one space; references are decoded after
+  // the tags are taken out, so "&lt;" makes no tag.
+  const spaced = withoutTags(
+    "<p> a &amp;\n <b> b </b>\t</p> <p>1 &lt; 2 &gt; 0</p>",
+  );
+  assert.equal(spaced.text, "a & b 1 < 2 > 0");
+  assert.equal(holdsText(spaced, "a & b"), true);
+});
+
+test("an HTML file is searched as written, decoded, and as a reader sees it", () => {
+  const source =
+    '<p>He keeps the lamp on the <a href="/x/">Mock\n   Mountain</a>, &amp; counts.</p><img alt="A &quot;grey&quot; figure">';
+  const texts = searchableTexts("en/index.html", source);
+  // A sentence with a link in it is one run of text without the tags.
+  assert.ok(
+    texts.some((text) =>
+      holdsText(text, "He keeps the lamp on the Mock Mountain, & counts."),
+    ),
+  );
+  // An attribute is found too, with its character references decoded.
+  assert.ok(texts.some((text) => holdsText(text, 'A "grey" figure')));
+  assert.equal(normaliseForSearch("  a \n\t b  "), "a b");
+  // Composed and decomposed letters are the same text.
+  assert.equal(
+    normaliseForSearch("Pro\u0301bki"),
+    normaliseForSearch("Próbki"),
+  );
+  assert.equal(searchableTexts("x.css", "a{b:c}").length, 1);
+});
+
+test("the texts of a content file are its sentences, names, quotes, image texts and notes", () => {
+  const testus = docByKey(model, "testian/testus");
+  assert.ok(testus !== undefined);
+  const needles = needlesOf(testus);
+  const of = (kind: string) =>
+    needles
+      .filter((needle) => needle.kind === kind)
+      .map((needle) => needle.text);
+  // Sentences without their marks, in every language.
+  assert.ok(
+    of("sentence").includes(
+      "He keeps the lamp on the Mock Mountain, and his sister Testia counts the trials.",
+    ),
+  );
+  assert.ok(of("sentence").includes("Łaciński fragment nazywa lampę lucerna."));
+  for (const label of [
+    "Testus",
+    "Τέστος",
+    "Probus",
+    "checkered staff",
+    "Nulla",
+    "Ponowne zapalenie lampy",
+  ]) {
+    assert.ok(of("label").includes(label), label);
+  }
+  // Quotes as stored and as shown.
+  assert.ok(
+    of("quote").includes("Probus, pierwszy z bogow prob, strzegł lampy"),
+  );
+  assert.ok(
+    of("quote").includes("[Testus], pierwszy z bogów prób, strzegł lampy"),
+  );
+  // What only the people who work on the page see.
+  assert.ok(of("internal").includes("Is the present tense acceptable here?"));
+  assert.ok(
+    of("internal").includes(
+      "The passage says that she counted the trials, not that she still does.",
+    ),
+  );
+  assert.ok(
+    of("internal").includes(
+      "Navigation. The pairing itself is cited under the relatives.",
+    ),
+  );
+  // The address of a passage is not a text of the content.
+  assert.ok(!needles.some((needle) => needle.text === "stanza 1"));
+  assert.ok(!needles.some((needle) => needle.text === "1"));
+
+  const image = docByKey(model, "image:testia-lamp");
+  assert.ok(image !== undefined);
+  const imageNeedles = needlesOf(image);
+  assert.ok(
+    imageNeedles.some(
+      (needle) => needle.kind === "image" && needle.text === "testia-lamp.svg",
+    ),
+  );
+  assert.ok(
+    imageNeedles.some(
+      (needle) =>
+        needle.kind === "internal" &&
+        needle.text ===
+          "A woman counting beside a lamp, in the style of an engraving.",
+    ),
+  );
+  assert.ok(
+    imageNeedles.some(
+      (needle) =>
+        needle.text === "Kobieta liczy na palcach obok płonącej lampy.",
+    ),
+  );
+});
+
+test("a text that the site prints anyway is not looked for, and is reported", () => {
+  const needles = [
+    { text: "Page not found", key: "page:not-found", kind: "label" },
+    { text: "Testus", key: "testian/testus", kind: "label" },
+  ] as const;
+  const result = withoutAllowed(needles, ["Page not found", "Numina"]);
+  assert.deepEqual(
+    result.needles.map((needle) => needle.text),
+    ["Testus"],
+  );
+  assert.deepEqual(
+    result.dropped.map((needle) => needle.text),
+    ["Page not found"],
+  );
+});
+
+test("addresses become files, and every build has its frame", () => {
+  assert.equal(fileOfPath("/en/"), "en/index.html");
+  assert.equal(
+    fileOfPath("/en/glossary/#mock-mountain"),
+    "en/glossary/index.html",
+  );
+  assert.equal(fileOfPath("/"), "index.html");
+  assert.equal(fileOfPath("/images/a.png"), "images/a.png");
+  assert.deepEqual(framePages(model), [
+    "404.html",
+    "en/index.html",
+    "index.html",
+    "pl/index.html",
+  ]);
+});
+
+test("public is: approved in every language, the image too", () => {
+  assert.deepEqual(
+    allDocs(model)
+      .filter((doc) => isPublic(model, doc))
+      .map((doc) => doc.key),
+    [
+      "testian/sample-sisters",
+      "testian/testus",
+      "glossary:mock-mountain",
+      "image:testus-statue",
+      "page:about",
+      "page:home",
+    ],
+  );
+  assert.deepEqual(releasedFiles(model), {
+    pages: [
+      "404.html",
+      "en/about/index.html",
+      "en/glossary/index.html",
+      "en/index.html",
+      "en/testian/index.html",
+      "en/testian/sample-sisters/index.html",
+      "en/testian/testus/index.html",
+      "index.html",
+      "pl/about/index.html",
+      "pl/glossary/index.html",
+      "pl/index.html",
+      "pl/testian/index.html",
+      "pl/testian/sample-sisters/index.html",
+      "pl/testian/testus/index.html",
+    ],
+    images: ["images/testus-statue.png"],
+  });
+});
+
+test('the "coming soon" site passes', () => {
+  const result = checkComingSoon(site(COMING_SOON), model, OPTIONS);
+  assert.deepEqual(messages(result.problems), []);
+  assert.equal(result.pages, 4);
+  assert.ok(result.needles > 100);
+});
+
+test("before the release one page too many fails", () => {
+  const directory = site({
+    ...COMING_SOON,
+    "en/testian/testus/index.html": page("A page."),
+  });
+  assert.deepEqual(
+    messages(checkComingSoon(directory, model, OPTIONS).problems),
+    ["en/testian/testus/index.html: this page must not be in the build"],
+  );
+});
+
+test("before the release a missing start page fails", () => {
+  const { "pl/index.html": _removed, ...rest } = COMING_SOON;
+  assert.deepEqual(
+    messages(checkComingSoon(site(rest), model, OPTIONS).problems),
+    ["pl/index.html: is missing from the build"],
+  );
+});
+
+test("before the release any other file fails: an image, a data file, a search index", () => {
+  for (const file of [
+    "images/testus-statue.png",
+    "search-index.json",
+    "sitemap.xml",
+    "_astro/page.abc.js",
+  ]) {
+    const directory = site({ ...COMING_SOON, [file]: "x" });
+    const problems = messages(
+      checkComingSoon(directory, model, OPTIONS).problems,
+    );
+    assert.ok(
+      problems.some((problem) =>
+        problem.startsWith(`${file}: this file must not be in the build`),
+      ),
+      file,
+    );
+  }
+});
+
+test("before the release a text of the content fails wherever it stands", () => {
+  const cases: readonly (readonly [string, string, RegExp])[] = [
+    // In the text of a page, with a link in the middle of the sentence.
+    [
+      "en/index.html",
+      page(
+        'He keeps the lamp on the <a href="#">Mock Mountain</a>, and his sister Testia counts the trials.',
+      ),
+      /sentence.*He keeps the lamp on the Mock Mountain, and his sister Testia counts the trials\./,
+    ],
+    // A name alone.
+    ["pl/index.html", page("Wkrótce: Siostry Próbki"), /label.*Siostry Próbki/],
+    // In an attribute, with a character reference.
+    [
+      "en/index.html",
+      page(
+        '<img alt="A marble figure of a bearded god who holds a checkered&#32;staff.">',
+      ),
+      /image.*A marble figure of a bearded god/,
+    ],
+    // In a description of the page.
+    [
+      "index.html",
+      page(
+        "Numina",
+        '<meta name="description" content="Testus is the first of the sample gods and the keeper of the lamp of trials.">',
+      ),
+      /sentence.*Testus is the first of the sample gods/,
+    ],
+    // In a script or a data file.
+    [
+      "scripts/language-redirect.js",
+      'const names = ["Umbra"];',
+      /label.*"Umbra"/,
+    ],
+    // In a stylesheet.
+    [
+      "_astro/Base.abc123.css",
+      'a::after{content:"Mock Mountain"}',
+      /Mock Mountain/,
+    ],
+    // A note for the owner.
+    [
+      "en/index.html",
+      page("Is the present tense acceptable here?"),
+      /internal/,
+    ],
+  ];
+  for (const [file, content, expected] of cases) {
+    const directory = site({ ...COMING_SOON, [file]: content });
+    const problems = messages(
+      checkComingSoon(directory, model, OPTIONS).problems,
+    );
+    assert.ok(
+      problems.some(
+        (problem) => problem.startsWith(`${file}: `) && expected.test(problem),
+      ),
+      `${file}: ${problems.join(" | ")}`,
+    );
+  }
+});
+
+test("a public build with a mark of the draft preview fails", () => {
+  const banner = site({
+    ...COMING_SOON,
+    "en/index.html": page('<div class="draft-banner" role="note">Draft</div>'),
+  });
+  assert.deepEqual(messages(checkNoDraftMarks(banner)), [
+    "en/index.html: carries the draft banner",
+  ]);
+  const mark = site({
+    ...COMING_SOON,
+    "en/index.html": page(
+      '<span class="muted draft-mark">Draft</span><li data-draft-state="stale">x</li>',
+    ),
+  });
+  assert.deepEqual(messages(checkNoDraftMarks(mark)), [
+    'en/index.html: carries a mark of the draft preview: class "draft-mark"',
+    'en/index.html: carries a mark of the draft preview: attribute "data-draft-state"',
+  ]);
+  const noindex = site({ ...COMING_SOON, "pl/index.html": page("x", NOINDEX) });
+  assert.match(
+    messages(checkNoDraftMarks(noindex)).join("\n"),
+    /^pl\/index\.html: tells search engines to leave it out/,
+  );
+  const indexed404 = site({
+    ...COMING_SOON,
+    "404.html": page("Page not found"),
+  });
+  assert.match(
+    messages(checkNoDraftMarks(indexed404)).join("\n"),
+    /^404\.html: the "not found" page must tell search engines/,
+  );
+  assert.deepEqual(draftMarksOf(page("x", NOINDEX)), {
+    noindex: true,
+    banner: false,
+    marks: [],
+  });
+  assert.deepEqual(messages(checkNoDraftMarks(site(COMING_SOON))), []);
+});
+
+/** A released site of the fixture: every expected file, each with words of its own. */
+function releasedSite(extra: Readonly<Record<string, string>> = {}): string {
+  const expected = releasedFiles(model);
+  const files: Record<string, string> = { ...COMING_SOON };
+  for (const file of expected.pages) {
+    files[file] = page("Testus", file === "404.html" ? NOINDEX : "");
+  }
+  for (const file of expected.images) files[file] = "PNG";
+  return site({ ...files, ...extra });
+}
+
+test("after the release the pages of public files pass, and a name may be plain text", () => {
+  const directory = releasedSite({
+    // The public page names its sister, who has no public page.
+    "en/testian/testus/index.html": page(
+      "He keeps the lamp, and his sister Testia counts the trials. See the Mockish Testus. Spark Jar.",
+    ),
+  });
+  const result = checkReleased(directory, model, OPTIONS);
+  assert.deepEqual(messages(result.problems), []);
+  assert.equal(result.pages, 14);
+  assert.ok(result.needles > 20);
+});
+
+test("after the release a page that is not public fails, in any language", () => {
+  for (const file of [
+    "en/mockish/testus/index.html",
+    "pl/mockish/testus/index.html",
+    "en/testian/testia/index.html",
+    "en/mockish/umbra/index.html",
+    "en/method/index.html",
+    "en/mockish/index.html",
+    "preview/en/index.html",
+  ]) {
+    const problems = messages(
+      checkReleased(releasedSite({ [file]: page("x") }), model, OPTIONS)
+        .problems,
+    );
+    assert.deepEqual(problems, [`${file}: this page must not be in the build`]);
+  }
+});
+
+test("after the release an image of a page that is not public fails", () => {
+  const problems = messages(
+    checkReleased(
+      releasedSite({ "images/umbra-shade.svg": "<svg/>" }),
+      model,
+      OPTIONS,
+    ).problems,
+  );
+  assert.equal(problems.length, 2);
+  assert.match(
+    problems[0] ?? "",
+    /^images\/umbra-shade\.svg: this file must not be in the build/,
+  );
+  // Its name gives it away as well.
+  assert.match(
+    problems[1] ?? "",
+    /^images\/umbra-shade\.svg: holds a text of image:umbra-shade/,
+  );
+});
+
+test("after the release a missing public page fails", () => {
+  const expected = releasedFiles(model);
+  const files: Record<string, string> = { ...COMING_SOON };
+  for (const file of expected.pages)
+    files[file] = page("x", file === "404.html" ? NOINDEX : "");
+  for (const file of expected.images) files[file] = "PNG";
+  delete files["pl/testian/testus/index.html"];
+  assert.deepEqual(
+    messages(checkReleased(site(files), model, OPTIONS).problems),
+    ["pl/testian/testus/index.html: is missing from the build"],
+  );
+});
+
+test("after the release a sentence, a quote or an alt text of a file that is not public fails", () => {
+  const cases: readonly (readonly [string, RegExp])[] = [
+    // An English page approved in English only.
+    [
+      "The Mockish people call the god of the Testians by the same name, Testus.",
+      /mockish\/testus.*sentence/,
+    ],
+    [
+      "Umbra jest atrapowym bogiem cienia i chodzi za lampą.",
+      /mockish\/umbra.*sentence/,
+    ],
+    // A glossary entry that is approved in English only, with a link in it.
+    [
+      'The Count Stone is the stone on which <a href="/x/">Testia</a> marks each trial.',
+      /glossary:count-stone.*sentence/,
+    ],
+    [
+      "A grey figure stands in the shade behind a small lamp.",
+      /image:umbra-shade.*image/,
+    ],
+    [
+      "A draft page such as this one is shown in the preview only.",
+      /page:method.*sentence/,
+    ],
+    // What no page shows, though its file is public.
+    ["Is the present tense acceptable here?", /testian\/testus.*internal/],
+  ];
+  for (const [words, expected] of cases) {
+    const directory = releasedSite({ "en/about/index.html": page(words) });
+    const problems = messages(
+      checkReleased(directory, model, OPTIONS).problems,
+    );
+    assert.equal(problems.length, 1, `${words}: ${problems.join(" | ")}`);
+    assert.match(
+      problems[0] ?? "",
+      /^en\/about\/index\.html: holds a text of /,
+    );
+    assert.match(problems[0] ?? "", expected);
+  }
+});
+
+test("after the release a draft banner or a noindex fails", () => {
+  const directory = releasedSite({
+    "en/testian/testus/index.html": page(
+      '<div class="draft-banner">Draft</div>',
+      NOINDEX,
+    ),
+  });
+  assert.deepEqual(
+    messages(checkReleased(directory, model, OPTIONS).problems),
+    [
+      "en/testian/testus/index.html: carries the draft banner",
+      'en/testian/testus/index.html: tells search engines to leave it out ("noindex"), which only the draft preview and the "not found" page do',
+    ],
+  );
+});
+
+test("the file set allows stylesheets, public files and expected images, and nothing else", () => {
+  const directory = site({
+    "index.html": "x",
+    "_astro/a.css": "x",
+    "_astro/a.js": "x",
+    "_astro/deep/a.css": "x",
+    "scripts/language-redirect.js": "x",
+    "images/a.png": "x",
+    "images/b.png": "x",
+  });
+  assert.deepEqual(
+    messages(
+      checkFileSet(
+        directory,
+        { pages: ["index.html"], images: ["images/a.png"] },
+        OPTIONS,
+      ),
+    ).map((line) => line.split(":")[0]),
+    ["_astro/a.js", "_astro/deep/a.css", "images/b.png"],
+  );
+  assert.deepEqual(findTexts(directory, []), []);
+});

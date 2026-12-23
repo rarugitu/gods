@@ -1,0 +1,25 @@
+---
+// The body of a plain page: headings, paragraphs and lists.
+import Claims from "./Claims.astro";
+import type { Language } from "../lib/site.ts";
+import type { BlockView } from "../lib/views.ts";
+
+interface Props {
+  blocks: readonly BlockView[];
+  language: Language;
+}
+
+const { blocks, language } = Astro.props;
+---
+
+{blocks.map((block) =>
+  block.type === "heading" ? (
+    <h2>{block.text}</h2>
+  ) : (
+    <Claims
+      claims={block.claims}
+      language={language}
+      list={block.type === "list"}
+    />
+  ),
+)}

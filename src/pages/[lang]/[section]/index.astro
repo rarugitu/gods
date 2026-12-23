@@ -1,0 +1,41 @@
+---
+// The pages one step below a language: a pantheon (`/<lang>/<pantheon>/`),
+// the glossary (`/<lang>/glossary/`) and a plain page (`/<lang>/<id>/`).
+// The list of pages (src/lib/pages.ts) decides which exist; before the
+// release the public build has none.
+import GlossaryPage from "../../../components/pages/GlossaryPage.astro";
+import PantheonPage from "../../../components/pages/PantheonPage.astro";
+import PlainPage from "../../../components/pages/PlainPage.astro";
+import { pages } from "../../../lib/content.ts";
+import type { SitePage } from "../../../lib/pages.ts";
+
+type Page = Extract<SitePage, { kind: "pantheon" | "glossary" | "plain" }>;
+
+export function getStaticPaths() {
+  return pages
+    .filter(
+      (page): page is Page =>
+        page.kind === "pantheon" ||
+        page.kind === "glossary" ||
+        page.kind === "plain",
+    )
+    .map((page) => ({
+      params: { lang: page.lang, section: page.slug.split("/")[1] },
+      props: { page },
+    }));
+}
+
+interface Props {
+  page: Page;
+}
+
+const { page } = Astro.props;
+---
+
+{page.kind === "pantheon" ? (
+  <PantheonPage page={page} />
+) : page.kind === "glossary" ? (
+  <GlossaryPage page={page} />
+) : (
+  <PlainPage page={page} />
+)}

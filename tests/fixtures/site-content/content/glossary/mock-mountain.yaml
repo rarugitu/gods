@@ -1,0 +1,34 @@
+# Invented test entry.
+id: mock-mountain
+kind: place
+term:
+  en: Mock Mountain
+  pl: Góra Atrap
+otherNames:
+  - text: mons fictus
+    lang: la
+pantheons: [testian]
+
+claims:
+  - id: g1
+    text:
+      en: The Mock Mountain is where [[testian/testus|Testus]] keeps the lamp of trials.
+      pl: Góra Atrap to miejsce, w którym [[testian/testus|Testus]] strzeże lampy prób.
+    cites:
+      - source: testament
+        work: trials
+        passage: "1"
+        volume: testament-1
+        pages: [1]
+        quotes:
+          - text: he kept the lamp of trials upon the Mock Mountain
+
+approvals:
+  en:
+    date: 2026-12-23
+    fingerprint: sha256:55830c3fe46f3610f5b6e38eb2f151056c081fa072957239c7c87389d28774ee
+    with: testian/testus
+  pl:
+    date: 2026-12-23
+    fingerprint: sha256:78276b67e8fa38d940fa9badd660bebefac0690e86205e925ece7069fa70301f
+    with: testian/testus

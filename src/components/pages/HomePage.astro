@@ -1,0 +1,70 @@
+---
+// The start page of a language once the site shows content: the home page
+// of the content when it may be shown, then the ways into the site.
+import Blocks from "../Blocks.astro";
+import Content from "./Content.astro";
+import { pageOfKind, pages, viewOptions } from "../../lib/content.ts";
+import { textsFor } from "../../lib/i18n-texts.ts";
+import type { SitePage } from "../../lib/pages.ts";
+import { href, languageOf } from "../../lib/site.ts";
+import { plainView } from "../../lib/views.ts";
+
+interface Props {
+  page: Extract<SitePage, { kind: "home" }>;
+}
+
+const { page } = Astro.props;
+const language = languageOf(page.lang);
+const texts = textsFor(language);
+const options = viewOptions(page.lang);
+const view = plainView(page.doc, options);
+
+const here = pages.filter((other) => other.lang === page.lang);
+const pantheons = here.filter((other) => other.kind === "pantheon");
+const glossary = pageOfKind("glossary", page.lang);
+const plain = here
+  .filter((other) => other.kind === "plain")
+  .map((other) => ({
+    path: other.path,
+    title: plainView(other.doc, options)?.title ?? other.doc.id,
+  }));
+---
+
+<Content
+  page={page}
+  title={view?.title ?? texts.siteName}
+  drafts={view?.drafts}
+  notes={view?.notes}
+>
+  <h1>{view?.title ?? texts.siteName}</h1>
+  {view !== null && <Blocks blocks={view.blocks} language={language} />}
+  {pantheons.length > 0 && (
+    <nav aria-labelledby="home_pantheons">
+      <h2 id="home_pantheons">{texts.home.pantheons}</h2>
+      <ul class="link-list">
+        {pantheons.map((other) => (
+          <li>
+            <a href={href(other.path)}>{other.pantheon.mythology[page.lang]}</a>
+          </li>
+        ))}
+      </ul>
+    </nav>
+  )}
+  {(glossary !== undefined || plain.length > 0) && (
+    <nav aria-labelledby="home_more">
+      <h2 id="home_more">{texts.home.more}</h2>
+      <ul class="link-list">
+        {glossary !== undefined && (
+          <li>
+            <a href={href(glossary.path)}>{texts.glossary.title}</a>
+          </li>
+        )}
+        {plain.map((other) => (
+          <li>
+            <a href={href(other.path)}>{other.title}</a>
+          </li>
+        ))}
+      </ul>
+    </nav>
+  )}
+</Content>

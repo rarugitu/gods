@@ -1,0 +1,49 @@
+# Invented test page: an English draft that is not translated yet.
+id: testia
+pantheon: testian
+type: god
+
+name:
+  en: Testia
+
+domains:
+  - domain: trials
+    cites:
+      - source: testament
+        work: trials
+        passage: "1"
+        volume: testament-1
+        pages: [1]
+        quotes:
+          - text: Testia his sister counted the trials, and none was lost.
+
+relatives:
+  - id: rel-testus
+    kind: sibling
+    name: { en: Testus }
+    ref: testus
+    cites:
+      - source: testament
+        work: trials
+        passage: "1"
+        volume: testament-1
+        pages: [1]
+        quotes:
+          - text: Testia his sister counted the trials
+
+summary:
+  - id: s1
+    text:
+      en: Testia is the sister of [[testus|Testus]] and counts the trials.
+    cites:
+      - source: testament
+        work: trials
+        passage: "1"
+        volume: testament-1
+        pages: [1]
+        quotes:
+          - text: Testia his sister counted the trials, and none was lost.
+
+notKnown: [original, otherNames, symbols, myths, variants, rites]
+
+image: testia-lamp

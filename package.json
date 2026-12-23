@@ -9,9 +9,11 @@
     "node": "24.x"
   },
   "scripts": {
-    "dev": "ASTRO_TELEMETRY_DISABLED=1 astro dev",
-    "build": "ASTRO_TELEMETRY_DISABLED=1 astro build",
+    "dev": "NUMINA_BUILD=draft ASTRO_TELEMETRY_DISABLED=1 astro dev",
+    "build": "NUMINA_BUILD=public ASTRO_TELEMETRY_DISABLED=1 astro build",
+    "build:draft": "NUMINA_BUILD=draft ASTRO_TELEMETRY_DISABLED=1 astro build",
     "preview": "ASTRO_TELEMETRY_DISABLED=1 astro preview",
+    "preview:draft": "NUMINA_BUILD=draft ASTRO_TELEMETRY_DISABLED=1 astro preview",
     "format": "prettier --write .",
     "format:check": "prettier --check .",
     "lint": "eslint .",

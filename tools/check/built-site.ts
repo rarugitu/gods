@@ -1,0 +1,564 @@
+// What a built site may hold, checked on its files: which pages are there,
+// which text is in them, and whether anything of the draft preview got in.
+//
+// The two checks built on this are
+//
+//   tools/check/public-build.ts      `dist/`, against the repository's own
+//                                    content and release switch
+//   tools/check/release-switch.ts    the fixture site, built in every state
+//
+// The rule for what is public is worked out here from the loader alone
+// (`isPublishable` in every language), not taken from the code of the site,
+// so that the check and the site do not share a mistake.
+
+import { readFileSync } from "node:fs";
+import { join } from "node:path";
+
+import {
+  allDocs,
+  citeLists,
+  claimLists,
+  inlineToPlain,
+  introductionOf,
+  isPublishable,
+  pathOf,
+  textSites,
+} from "../lib/content.ts";
+import type { ContentDoc, ContentModel } from "../lib/content.ts";
+import { listFiles } from "./files.ts";
+import { decodeCharacterReferences, scanHtml } from "./html.ts";
+
+/** One thing wrong with a built site. */
+export interface BuiltProblem {
+  /** The file of the built site, when the problem is in one. */
+  readonly file?: string;
+  readonly message: string;
+}
+
+// ---------------------------------------------------------------------------
+// Which files a build holds
+
+/** The file a site path is built into: `/en/` is `en/index.html`. */
+export function fileOfPath(path: string): string {
+  const clean = path.replace(/#.*$/, "").replace(/^\//, "");
+  return clean === "" || clean.endsWith("/") ? `${clean}index.html` : clean;
+}
+
+/** The pages every build has: the bare address, "not found", and a start page per language. */
+export function framePages(model: ContentModel): string[] {
+  return [
+    "404.html",
+    "index.html",
+    ...model.languages.map(({ code }) => `${code}/index.html`),
+  ].sort();
+}
+
+/**
+ * True when a file may be on the public site: the loader calls it
+ * publishable in EVERY language of the site. A page that is approved in one
+ * language only is not public in any (docs/PRD.md, section 7: "a page is
+ * ready when both languages are approved").
+ */
+export function isPublic(model: ContentModel, doc: ContentDoc): boolean {
+  return (
+    model.languages.length > 0 &&
+    model.languages.every(({ code }) => isPublishable(model, doc, code))
+  );
+}
+
+export interface ExpectedFiles {
+  /** The HTML files, relative to the built directory, sorted. */
+  readonly pages: readonly string[];
+  /** The image files of the content, relative to the built directory, sorted. */
+  readonly images: readonly string[];
+}
+
+/**
+ * The pages and images of the public site after the release: for every
+ * public file its page in every language, the list of a pantheon that has a
+ * public page or introduction, the glossary when it has a public entry, and
+ * the images of public pages. Nothing else.
+ */
+export function releasedFiles(model: ContentModel): ExpectedFiles {
+  const pages = new Set<string>(framePages(model));
+  const images = new Set<string>();
+  for (const { code } of model.languages) {
+    for (const doc of allDocs(model)) {
+      if (!isPublic(model, doc)) continue;
+      const path = pathOf(doc, code);
+      if (path !== null) pages.add(fileOfPath(path));
+      if (doc.fileType === "god-page") {
+        pages.add(fileOfPath(`/${code}/${doc.pantheon}/`));
+        const image =
+          doc.image === undefined ? undefined : model.images.get(doc.image);
+        if (image !== undefined) images.add(`images/${image.file}`);
+      }
+    }
+    for (const pantheon of model.pantheons) {
+      const intro = introductionOf(model, pantheon.id);
+      if (intro !== undefined && isPublic(model, intro)) {
+        pages.add(fileOfPath(`/${code}/${pantheon.id}/`));
+      }
+    }
+  }
+  return { pages: [...pages].sort(), images: [...images].sort() };
+}
+
+/** The files of the site that are no page and no image of the content. */
+export interface OtherFiles {
+  /** The files of `public/`, which every build copies as they are. */
+  readonly publicFiles: readonly string[];
+}
+
+/** The stylesheets the build writes. They hold no text of the content. */
+const BUILT_ASSET = /^_astro\/[^/]+\.css$/;
+
+/**
+ * Compares the files of a built site with what it may hold. Every HTML file
+ * must be expected and every expected one present; every other file must be
+ * a stylesheet of the build, a file of `public/` or an expected image.
+ */
+export function checkFileSet(
+  directory: string,
+  expected: ExpectedFiles,
+  others: OtherFiles,
+): BuiltProblem[] {
+  const problems: BuiltProblem[] = [];
+  const files = listFiles(directory);
+  const present = new Set(files);
+  const pages = new Set(expected.pages);
+  const images = new Set(expected.images);
+  for (const file of files) {
+    if (file.endsWith(".html")) {
+      if (!pages.has(file)) {
+        problems.push({ file, message: "this page must not be in the build" });
+      }
+    } else if (
+      !images.has(file) &&
+      !BUILT_ASSET.test(file) &&
+      !others.publicFiles.includes(file)
+    ) {
+      problems.push({
+        file,
+        message:
+          "this file must not be in the build: it is no page, no stylesheet of the build, no file of public/ and no image of a public page",
+      });
+    }
+  }
+  for (const file of [...expected.pages, ...expected.images]) {
+    if (!present.has(file)) {
+      problems.push({ file, message: "is missing from the build" });
+    }
+  }
+  return problems;
+}
+
+// ---------------------------------------------------------------------------
+// Which text a build holds
+
+/** A text of the content that a check looks for in the files of a build. */
+export interface Needle {
+  readonly text: string;
+  /** The key of the file it is from. */
+  readonly key: string;
+  /**
+   * `sentence`: a claim. `quote`: the words of a quote. `label`: a name, a
+   * title or a term. `image`: an alt text, a credit or the name of an image
+   * file. `internal`: a text that no page ever shows (a verdict's note, a
+   * flag, the reason of an exemption, the prompt of an AI image).
+   */
+  readonly kind: "sentence" | "quote" | "label" | "image" | "internal";
+}
+
+/** The form in which texts are compared: Unicode NFC, runs of white space as one space. */
+export function normaliseForSearch(text: string): string {
+  return text.normalize("NFC").replace(/\s+/gu, " ").trim();
+}
+
+/** A text shorter than this says too little to be looked for. */
+const SHORTEST_NEEDLE = 3;
+/** An internal note shorter than this could be an ordinary word of a page. */
+const SHORTEST_INTERNAL = 20;
+
+/**
+ * Every text of a content file, in every language: what a reader would see
+ * of it and what only the people who work on it see.
+ */
+export function needlesOf(doc: ContentDoc): Needle[] {
+  const needles: Needle[] = [];
+  const add = (kind: Needle["kind"], text: string | undefined): void => {
+    if (text === undefined) return;
+    const clean = normaliseForSearch(text);
+    const shortest = kind === "internal" ? SHORTEST_INTERNAL : SHORTEST_NEEDLE;
+    if ([...clean].length >= shortest) {
+      needles.push({ text: clean, key: doc.key, kind });
+    }
+  };
+  const each = (
+    kind: Needle["kind"],
+    value: string | Readonly<Record<string, string>> | undefined,
+  ): void => {
+    if (value === undefined) return;
+    if (typeof value === "string") add(kind, value);
+    else for (const text of Object.values(value)) add(kind, text);
+  };
+
+  for (const site of textSites(doc)) {
+    const last = site.path[site.path.length - 1];
+    // The address of a passage ("1", "stanza 2") is no text of the content.
+    if (last === "passage") continue;
+    const kind: Needle["kind"] = site.rich
+      ? "sentence"
+      : doc.fileType === "image"
+        ? "image"
+        : "label";
+    if (site.rich && typeof site.value !== "string") {
+      for (const text of Object.values(site.value)) {
+        add(kind, inlineToPlain(text));
+      }
+    } else {
+      each(kind, site.value);
+    }
+  }
+  if (doc.fileType === "god-page" || doc.fileType === "glossary") {
+    add("label", doc.original?.text);
+    for (const form of doc.otherNames ?? []) add("label", form.text);
+  }
+  for (const list of citeLists(doc)) {
+    for (const cite of list.cites) {
+      for (const quote of cite.quotes ?? []) {
+        add("quote", quote.text);
+        for (const shown of Object.values(quote.shown ?? {})) {
+          add("quote", shown.text);
+        }
+      }
+    }
+  }
+  for (const list of claimLists(doc)) {
+    for (const claim of list.claims) {
+      add("internal", claim.exempt);
+      add("internal", claim.check?.note);
+      for (const flag of claim.flags ?? []) {
+        add("internal", flag.note);
+        add("internal", flag.answer);
+      }
+    }
+  }
+  for (const flag of doc.flags ?? []) {
+    add("internal", flag.note);
+    add("internal", flag.answer);
+  }
+  if (doc.fileType === "image") {
+    add("image", doc.file);
+    add("internal", doc.ai?.prompt);
+  }
+  return needles;
+}
+
+const WORD_CHARACTER = /[\p{L}\p{N}]/u;
+
+/**
+ * A text to search in, with the places where a tag stood in it. A tag ends
+ * a word as a space does: in `<h1>Testus</h1><p>Testus is …` the name and
+ * the sentence are apart, though no character stands between them.
+ */
+export interface Haystack {
+  /** Normalised as by `normaliseForSearch`. */
+  readonly text: string;
+  /** Offsets in `text` at which a tag stood. */
+  readonly breaks: ReadonlySet<number>;
+}
+
+const NO_BREAKS: ReadonlySet<number> = new Set();
+
+/**
+ * True when `needle` stands in `haystack` as whole words: "Hel" is not found
+ * in "Help". Both texts are normalised.
+ */
+export function holdsText(
+  haystack: string | Haystack,
+  needle: string,
+): boolean {
+  if (needle === "") return false;
+  const text = typeof haystack === "string" ? haystack : haystack.text;
+  const breaks = typeof haystack === "string" ? NO_BREAKS : haystack.breaks;
+  const first = [...needle][0] ?? "";
+  const last = [...needle].pop() ?? "";
+  const startsWithWord = WORD_CHARACTER.test(first);
+  const endsWithWord = WORD_CHARACTER.test(last);
+  for (
+    let at = text.indexOf(needle);
+    at >= 0;
+    at = text.indexOf(needle, at + 1)
+  ) {
+    const end = at + needle.length;
+    // One character on each side; a pair of surrogates is one character.
+    const before = [...text.slice(Math.max(0, at - 2), at)].pop() ?? "";
+    const after = [...text.slice(end, end + 2)][0] ?? "";
+    const joinedBefore =
+      startsWithWord && !breaks.has(at) && WORD_CHARACTER.test(before);
+    const joinedAfter =
+      endsWithWord && !breaks.has(end) && WORD_CHARACTER.test(after);
+    if (!joinedBefore && !joinedAfter) return true;
+  }
+  return false;
+}
+
+/** A character that no page holds; it stands for a tag while a text is read. */
+const TAG_MARK = "\uE000";
+
+/**
+ * The text of an HTML source as a reader sees it: without the tags, with
+ * the character references decoded. A sentence with a link in it is one run
+ * of text only here. Where a tag stood is kept, as a place where a word ends.
+ */
+export function withoutTags(source: string): Haystack {
+  const marked = decodeCharacterReferences(
+    source.replaceAll(TAG_MARK, "").replace(/<[^>]*>/g, TAG_MARK),
+  ).normalize("NFC");
+  const breaks = new Set<number>();
+  let text = "";
+  for (const character of marked) {
+    if (character === TAG_MARK) {
+      breaks.add(text.length);
+    } else if (/\s/u.test(character)) {
+      // Runs of white space are one space, and none at the start.
+      if (text !== "" && !text.endsWith(" ")) text += " ";
+    } else {
+      text += character;
+    }
+  }
+  return { text: text.trimEnd(), breaks };
+}
+
+/**
+ * The forms in which the text of a built file is searched: every file as
+ * written; an HTML file also with its character references decoded, and as
+ * a reader sees it, without the tags.
+ */
+export function searchableTexts(
+  file: string,
+  source: string,
+): (string | Haystack)[] {
+  const texts: (string | Haystack)[] = [normaliseForSearch(source)];
+  if (/\.(?:html?|svg|xml)$/i.test(file)) {
+    texts.push(normaliseForSearch(decodeCharacterReferences(source)));
+    texts.push(withoutTags(source));
+  }
+  return texts;
+}
+
+/** Looks for texts of the content in every file of a built site. */
+export function findTexts(
+  directory: string,
+  needles: readonly Needle[],
+): BuiltProblem[] {
+  const problems: BuiltProblem[] = [];
+  const unique = new Map<string, Needle>();
+  for (const needle of needles) {
+    if (!unique.has(needle.text)) unique.set(needle.text, needle);
+  }
+  for (const file of listFiles(directory)) {
+    // The name of a file can give a text away as well as its content.
+    const texts = [
+      normaliseForSearch(file),
+      ...searchableTexts(file, readFileSync(join(directory, file), "utf8")),
+    ];
+    for (const needle of unique.values()) {
+      if (texts.some((text) => holdsText(text, needle.text))) {
+        problems.push({
+          file,
+          message: `holds a text of ${needle.key} that must not be public (${needle.kind}): ${JSON.stringify(needle.text)}`,
+        });
+      }
+    }
+  }
+  return problems;
+}
+
+/** Leaves out the needles that also stand in texts which may be public. */
+export function withoutAllowed(
+  needles: readonly Needle[],
+  allowed: readonly string[],
+): { needles: Needle[]; dropped: Needle[] } {
+  const haystacks = allowed.map(normaliseForSearch);
+  const kept: Needle[] = [];
+  const dropped: Needle[] = [];
+  for (const needle of needles) {
+    if (haystacks.some((text) => holdsText(text, needle.text))) {
+      dropped.push(needle);
+    } else {
+      kept.push(needle);
+    }
+  }
+  return { needles: kept, dropped };
+}
+
+// ---------------------------------------------------------------------------
+// Marks of the draft preview
+
+export interface DraftMarks {
+  /** True when the page tells search engines to leave it out. */
+  readonly noindex: boolean;
+  /** True when the page carries the draft banner. */
+  readonly banner: boolean;
+  /** Every other mark of the draft preview on the page, as found. */
+  readonly marks: readonly string[];
+}
+
+/** The class of the draft banner (src/components/DraftBanner.astro). */
+export const BANNER_CLASS = "draft-banner";
+
+/** What a page shows of the draft preview: the banner, the marks, `noindex`. */
+export function draftMarksOf(source: string): DraftMarks {
+  let noindex = false;
+  let banner = false;
+  const marks: string[] = [];
+  for (const element of scanHtml(source)) {
+    if (
+      element.name === "meta" &&
+      element.attributes.get("name")?.toLowerCase() === "robots" &&
+      /\bnoindex\b/i.test(element.attributes.get("content") ?? "")
+    ) {
+      noindex = true;
+    }
+    for (const token of (element.attributes.get("class") ?? "").split(/\s+/)) {
+      if (token === BANNER_CLASS) banner = true;
+      else if (token.startsWith("draft-")) marks.push(`class "${token}"`);
+    }
+    for (const name of element.attributes.keys()) {
+      if (name.startsWith("data-draft") || name.startsWith("data-missing")) {
+        marks.push(`attribute "${name}"`);
+      }
+    }
+  }
+  return { noindex, banner, marks };
+}
+
+/**
+ * A public build shows nothing of the draft preview: no banner, no mark, no
+ * page of the preview, and `noindex` on the "not found" page only.
+ */
+export function checkNoDraftMarks(directory: string): BuiltProblem[] {
+  const problems: BuiltProblem[] = [];
+  for (const file of listFiles(directory)) {
+    if (!file.endsWith(".html")) continue;
+    const found = draftMarksOf(readFileSync(join(directory, file), "utf8"));
+    if (found.banner) {
+      problems.push({ file, message: "carries the draft banner" });
+    }
+    for (const mark of found.marks) {
+      problems.push({
+        file,
+        message: `carries a mark of the draft preview: ${mark}`,
+      });
+    }
+    if (found.noindex !== (file === "404.html")) {
+      problems.push({
+        file,
+        message: found.noindex
+          ? 'tells search engines to leave it out ("noindex"), which only the draft preview and the "not found" page do'
+          : 'the "not found" page must tell search engines to leave it out',
+      });
+    }
+  }
+  return problems;
+}
+
+// ---------------------------------------------------------------------------
+// The two states of the public build
+
+export interface PublicCheckOptions extends OtherFiles {
+  /**
+   * Texts that the site prints whatever the content is: its interface texts.
+   * A text of the content that also stands in them cannot be told apart and
+   * is not looked for.
+   */
+  readonly interfaceTexts: readonly string[];
+}
+
+export interface PublicCheckResult {
+  readonly problems: readonly BuiltProblem[];
+  /** Number of texts looked for. */
+  readonly needles: number;
+  /** Texts not looked for, because the interface texts or a public file hold them too. */
+  readonly dropped: readonly Needle[];
+  readonly pages: number;
+}
+
+/**
+ * Before the release: the build is the "coming soon" site alone. Its pages
+ * are the start pages, the bare address and "not found"; no other file is
+ * there but stylesheets and the files of `public/`; and no text of any
+ * content file stands in any file.
+ */
+export function checkComingSoon(
+  directory: string,
+  model: ContentModel,
+  options: PublicCheckOptions,
+): PublicCheckResult {
+  const expected: ExpectedFiles = { pages: framePages(model), images: [] };
+  const all = allDocs(model).flatMap(needlesOf);
+  const { needles, dropped } = withoutAllowed(all, options.interfaceTexts);
+  return {
+    problems: [
+      ...checkFileSet(directory, expected, options),
+      ...checkNoDraftMarks(directory),
+      ...findTexts(directory, needles),
+    ],
+    needles: new Set(needles.map((needle) => needle.text)).size,
+    dropped,
+    pages: expected.pages.length,
+  };
+}
+
+/**
+ * After the release: the build holds the pages of public files, in every
+ * language, and no other page; the images of public pages and no other; and
+ * no sentence, quote or image text of a file that is not public. Names and
+ * titles of such files are not looked for: a public page may print the name
+ * of a god who has no public page yet, as plain words.
+ */
+export function checkReleased(
+  directory: string,
+  model: ContentModel,
+  options: PublicCheckOptions,
+): PublicCheckResult {
+  const expected = releasedFiles(model);
+  const publicDocs = allDocs(model).filter((doc) => isPublic(model, doc));
+  const hidden = allDocs(model).filter((doc) => !isPublic(model, doc));
+  const secret = [
+    ...hidden.flatMap(needlesOf).filter((needle) => needle.kind !== "label"),
+    // What no page ever shows, of any file.
+    ...publicDocs
+      .flatMap(needlesOf)
+      .filter((needle) => needle.kind === "internal"),
+  ];
+  const { needles, dropped } = withoutAllowed(secret, [
+    ...options.interfaceTexts,
+    ...publicDocs
+      .flatMap(needlesOf)
+      .filter((needle) => needle.kind !== "internal")
+      .map((needle) => needle.text),
+  ]);
+  return {
+    problems: [
+      ...checkFileSet(directory, expected, options),
+      ...checkNoDraftMarks(directory),
+      ...findTexts(directory, needles),
+    ],
+    needles: new Set(needles.map((needle) => needle.text)).size,
+    dropped,
+    pages: expected.pages.length,
+  };
+}
+
+/** One line per problem: `dist/en/index.html: what is wrong`. */
+export function formatBuiltProblem(
+  directory: string,
+  problem: BuiltProblem,
+): string {
+  return problem.file === undefined
+    ? problem.message
+    : `${directory}/${problem.file}: ${problem.message}`;
+}

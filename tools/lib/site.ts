@@ -4,9 +4,12 @@
 //
 //   site.config.json              address, address prefix, release switch
 //   content/data/languages.yaml   the languages, in display order
+//
+// It also decides WHICH site a build makes (`resolveBuild`): the public one
+// or the draft preview, before the release or after it.
 
-import { readFileSync } from "node:fs";
-import { join } from "node:path";
+import { existsSync, readFileSync } from "node:fs";
+import { isAbsolute, join, resolve } from "node:path";
 
 import { parse as parseYaml } from "yaml";
 import { z } from "zod";
@@ -26,7 +29,11 @@ const SiteConfigSchema = z.strictObject({
   base: z.string().regex(/^\/(?:[^/?#\s]+(?:\/[^/?#\s]+)*)?$/, {
     message: 'must be "/" or start with "/" and not end with "/"',
   }),
-  /** False until the owner signs off phase 1 (used from task 2.5). */
+  /**
+   * The release switch. False until the owner signs off phase 1: the public
+   * build is then the "coming soon" page alone. True: the public build shows
+   * the approved pages.
+   */
   released: z.boolean(),
 });
 
@@ -172,4 +179,145 @@ export function baseDirectory(base: string): string {
 /** Full public address of a site path: origin, prefix and path. */
 export function absoluteUrl(config: SiteConfig, path: string): string {
   return new URL(joinBase(config.base, path), config.site).href;
+}
+
+// ---------------------------------------------------------------------------
+// Which site a build makes
+
+/**
+ * `public`: the site that is deployed. `draft`: the preview with every page,
+ * approved or not, for the owner and the agents.
+ */
+export type BuildMode = "public" | "draft";
+
+/**
+ * What a build shows:
+ *
+ *   coming-soon   public build, not released: the "coming soon" page alone
+ *   released      public build, released: the approved pages only
+ *   draft         draft build: every page, drafts marked with a banner
+ */
+export type SiteState = "coming-soon" | "released" | "draft";
+
+/**
+ * The environment variables a build reads. Nothing else in the environment
+ * changes what is built.
+ *
+ *   NUMINA_BUILD          `draft` or `public`. Without it `astro build` makes
+ *                         the public build and `astro dev` the draft preview,
+ *                         so a draft build is never made by leaving something
+ *                         out.
+ *   NUMINA_RELEASED       `true` or `false`: overrides `released` of
+ *                         site.config.json. For the checks, which build both
+ *                         states of the public site without editing the file.
+ *   NUMINA_CONTENT_ROOT   A project root (a folder with `content/` and
+ *                         `docs/SOURCES.md`) to read instead of the
+ *                         repository. For the checks, which build a fixture.
+ *
+ * The last two are overrides: a build that uses one says so in its log.
+ */
+export const BUILD_ENV = {
+  mode: "NUMINA_BUILD",
+  released: "NUMINA_RELEASED",
+  contentRoot: "NUMINA_CONTENT_ROOT",
+} as const;
+
+export interface BuildSettings {
+  readonly mode: BuildMode;
+  /** The release switch as this build reads it. */
+  readonly released: boolean;
+  readonly state: SiteState;
+  /** The project root whose `content/` and `docs/SOURCES.md` are read. */
+  readonly contentRoot: string;
+  /** The overrides in force, as `NAME=value`, for the build log. */
+  readonly overrides: readonly string[];
+}
+
+export interface ResolveBuildOptions {
+  /** `released` of site.config.json. */
+  readonly released: boolean;
+  /** The environment (`process.env`). */
+  readonly env: Readonly<Record<string, string | undefined>>;
+  /** True for the development server (`astro dev`). */
+  readonly dev: boolean;
+  /** The repository root. Default: the working directory. */
+  readonly root?: string;
+}
+
+/** What a build shows, from its mode and the release switch. */
+export function siteState(mode: BuildMode, released: boolean): SiteState {
+  if (mode === "draft") return "draft";
+  return released ? "released" : "coming-soon";
+}
+
+/**
+ * Decides what a build makes. The default is always the public build with
+ * the release switch of site.config.json: a draft build takes
+ * `NUMINA_BUILD=draft` (or the development server), and a value that is not
+ * understood stops the build instead of falling back to anything.
+ */
+export function resolveBuild(options: ResolveBuildOptions): BuildSettings {
+  const { env } = options;
+  const root = options.root ?? process.cwd();
+  const given = (name: string): string | undefined => {
+    const value = env[name]?.trim();
+    return value === undefined || value === "" ? undefined : value;
+  };
+  const overrides: string[] = [];
+
+  const modeText = given(BUILD_ENV.mode);
+  let mode: BuildMode;
+  if (modeText === undefined) mode = options.dev ? "draft" : "public";
+  else if (modeText === "draft" || modeText === "public") mode = modeText;
+  else {
+    throw new SiteConfigError(
+      `${BUILD_ENV.mode} must be "draft" or "public": got ${JSON.stringify(modeText)}`,
+    );
+  }
+
+  const releasedText = given(BUILD_ENV.released);
+  let released = options.released;
+  if (releasedText !== undefined) {
+    if (releasedText !== "true" && releasedText !== "false") {
+      throw new SiteConfigError(
+        `${BUILD_ENV.released} must be "true" or "false": got ${JSON.stringify(releasedText)}`,
+      );
+    }
+    released = releasedText === "true";
+    overrides.push(`${BUILD_ENV.released}=${releasedText}`);
+  }
+
+  const rootText = given(BUILD_ENV.contentRoot);
+  let contentRoot = root;
+  if (rootText !== undefined) {
+    contentRoot = isAbsolute(rootText) ? rootText : resolve(root, rootText);
+    if (!existsSync(join(contentRoot, "content"))) {
+      throw new SiteConfigError(
+        `${BUILD_ENV.contentRoot}: ${contentRoot} has no "content" folder`,
+      );
+    }
+    overrides.push(`${BUILD_ENV.contentRoot}=${rootText}`);
+  }
+
+  return {
+    mode,
+    released,
+    state: siteState(mode, released),
+    contentRoot,
+    overrides,
+  };
+}
+
+/** One line for the build log that says what is being built. */
+export function describeBuild(settings: BuildSettings): string {
+  const what: Readonly<Record<SiteState, string>> = {
+    "coming-soon": 'public build, not released: the "coming soon" page alone',
+    released: "public build, released: approved pages only",
+    draft: "DRAFT build: every page, approved or not. Never deploy it",
+  };
+  const overrides =
+    settings.overrides.length === 0
+      ? ""
+      : ` [overrides from the environment: ${settings.overrides.join(", ")}]`;
+  return `Numina: ${what[settings.state]}${overrides}`;
 }

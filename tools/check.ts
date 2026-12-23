@@ -6,8 +6,8 @@
 //   node tools/check.ts --list           print the steps and their commands
 //
 // To add a check, add one line to STEPS. A step passes when its command exits
-// with 0. `needs` names the earlier step whose output the step reads; when
-// that step fails, the step is skipped and counts as not passed.
+// with 0. `needs` names the earlier step (or steps) whose output the step
+// reads; when one of them fails, the step is skipped and counts as not passed.
 
 import { main } from "./check/runner.ts";
 import type { Step } from "./check/runner.ts";
@@ -24,7 +24,20 @@ export const STEPS: readonly Step[] = [
     command: "node tools/check/outside-requests.ts dist",
     needs: "build",
   },
-  { name: "browser", command: "npm run --silent test:browser", needs: "build" },
+  // `dist/` holds what the release switch allows, and nothing else.
+  {
+    name: "public-build",
+    command: "node tools/check/public-build.ts dist",
+    needs: "build",
+  },
+  // Both states of the public build and the draft preview, on a fixture
+  // site built into dist-check/. The browser tests open its draft build.
+  { name: "release-switch", command: "node tools/check/release-switch.ts" },
+  {
+    name: "browser",
+    command: "npm run --silent test:browser",
+    needs: ["build", "release-switch"],
+  },
 ];
 
 if (import.meta.main) {

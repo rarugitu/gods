@@ -1,0 +1,45 @@
+---
+// The banner of the draft preview: shown on a page that prints a file which
+// is not ready for the public site, and says what each such file lacks.
+// A public build never renders it: there `drafts` is always empty, because
+// a view refuses to print a file that is not ready (src/lib/views.ts).
+import { textsFor } from "../lib/i18n-texts.ts";
+import { languageOf } from "../lib/site.ts";
+import type { Language } from "../lib/site.ts";
+import type { DraftNotice } from "../lib/views.ts";
+
+interface Props {
+  drafts: readonly DraftNotice[];
+  language: Language;
+}
+
+const { drafts, language } = Astro.props;
+const texts = textsFor(language);
+const lines = drafts.flatMap((notice) =>
+  notice.shortfalls.map((item) => ({
+    title: notice.title,
+    item,
+    language: languageOf(item.lang),
+  })),
+);
+---
+
+{lines.length > 0 && (
+  <div class="draft-banner" role="note" aria-label={texts.draft.label}>
+    <p>
+      <strong>{texts.draft.label}.</strong> {texts.draft.intro}
+    </p>
+    <ul>
+      {lines.map((line) => (
+        <li data-draft-state={line.item.state} data-draft-lang={line.item.lang}>
+          {line.title}
+          {line.item.image ? ` (${texts.draft.image})` : ""}
+          {", "}
+          <span lang={line.language.code}>{line.language.name}</span>
+          {": "}
+          {texts.draft.states[line.item.state]}
+        </li>
+      ))}
+    </ul>
+  </div>
+)}

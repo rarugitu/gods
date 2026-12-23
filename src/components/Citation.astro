@@ -1,0 +1,14 @@
+---
+// One citation: "Testor, The Trials 1, trans. Translator", titles marked.
+import type { CitationSegment } from "../lib/views.ts";
+
+interface Props {
+  segments: readonly CitationSegment[];
+}
+
+const { segments } = Astro.props;
+---
+
+{segments.map((segment) =>
+  segment.title ? <cite>{segment.text}</cite> : segment.text,
+)}

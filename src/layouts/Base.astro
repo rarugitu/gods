@@ -1,24 +1,30 @@
 ---
 // The frame of every page: document head, skip link, header, main region.
 //
-// A page that exists in every language passes `route` (its path after the
-// language code). It then gets a language switch that stays on the same page
-// and `hreflang` links to its other versions. The two pages that belong to no
-// language (the bare address and "not found") pass no `route`.
+// A page that exists in more than one language passes `versions`: the
+// languages it exists in, each with its address. It then gets a language
+// switch that stays on the same page, offering those languages only, and
+// `hreflang` links to them. The two pages that belong to no language (the
+// bare address and "not found") pass none.
+//
+// In the draft build every page tells search engines to leave it out, and
+// the header links to the table of drafts.
 import "../styles/global.css";
 
+import { pageOfKind } from "../lib/content.ts";
+import type { PageVersion } from "../lib/content.ts";
 import { textsFor } from "../lib/i18n-texts.ts";
-import { absoluteUrl, href, languages, localizedPath } from "../lib/site.ts";
+import { absoluteUrl, build, href, localizedPath } from "../lib/site.ts";
 import type { Language } from "../lib/site.ts";
 
 interface Props {
   language: Language;
   title: string;
   description?: string;
-  /** Path of this page after the language code, e.g. `/`. */
-  route?: string;
-  /** Site path of this page, for pages without `route`. */
+  /** Site path of this page. */
   path?: string;
+  /** The languages this page exists in, this one included. */
+  versions?: readonly PageVersion[];
   /** False for pages that search engines should leave out. */
   indexed?: boolean;
 }
@@ -27,13 +33,14 @@ const {
   language,
   title,
   description,
-  route,
   path,
+  versions,
   indexed = true,
 } = Astro.props;
 const texts = textsFor(language);
-const canonicalPath =
-  route !== undefined ? localizedPath(language, route) : path;
+const draft = build.state === "draft";
+const status = pageOfKind("status", language.code);
+const isStart = path === localizedPath(language, "/");
 ---
 
 <!doctype html>
@@ -45,19 +52,17 @@ const canonicalPath =
     {description !== undefined && (
       <meta name="description" content={description} />
     )}
-    {!indexed && <meta name="robots" content="noindex" />}
-    {canonicalPath !== undefined && (
-      <link rel="canonical" href={absoluteUrl(canonicalPath)} />
-    )}
-    {route !== undefined &&
-      languages.map((other) => (
+    {(draft || !indexed) && <meta name="robots" content="noindex" />}
+    {path !== undefined && <link rel="canonical" href={absoluteUrl(path)} />}
+    {versions !== undefined &&
+      versions.map((version) => (
         <link
           rel="alternate"
-          hreflang={other.code}
-          href={absoluteUrl(localizedPath(other, route))}
+          hreflang={version.language.code}
+          href={absoluteUrl(version.path)}
         />
       ))}
-    {route === "/" && (
+    {versions !== undefined && isStart && (
       <link rel="alternate" hreflang="x-default" href={absoluteUrl("/")} />
     )}
     <slot name="head" />
@@ -70,20 +75,25 @@ const canonicalPath =
       <p class="site-name">
         <a href={href(localizedPath(language, "/"))}>{texts.siteName}</a>
       </p>
-      {route !== undefined && (
+      {status !== undefined && (
+        <p class="draft-link">
+          <a href={href(status.path)}>{texts.draft.preview}</a>
+        </p>
+      )}
+      {versions !== undefined && (
         <nav class="language-switch" aria-label={texts.languageNav}>
           <ul>
-            {languages.map((other) => (
+            {versions.map((version) => (
               <li>
                 <a
-                  href={href(localizedPath(other, route))}
-                  lang={other.code}
-                  hreflang={other.code}
+                  href={href(version.path)}
+                  lang={version.language.code}
+                  hreflang={version.language.code}
                   aria-current={
-                    other.code === language.code ? "page" : undefined
+                    version.language.code === language.code ? "page" : undefined
                   }
                 >
-                  {other.name}
+                  {version.language.name}
                 </a>
               </li>
             ))}

@@ -191,3 +191,11 @@ main:focus {
     transition: transform 0.15s ease-out;
   }
 }
+
+/* The header's link to the table of drafts (draft preview only). */
+.draft-link a {
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--target-min);
+  font-weight: 600;
+}

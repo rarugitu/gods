@@ -1,0 +1,26 @@
+# Invented test entry that is approved in one language only.
+id: count-stone
+kind: object
+term:
+  en: Count Stone
+  pl: Kamień Rachuby
+pantheons: [testian]
+
+claims:
+  - id: g1
+    text:
+      en: The Count Stone is the stone on which [[testian/testia|Testia]] marks each trial.
+      pl: Kamień Rachuby to kamień, na którym [[testian/testia|Testia]] zaznacza każdą próbę.
+    cites:
+      - source: handbook
+        passage: { en: entry "Count Stone", pl: hasło „Count Stone” }
+        volume: handbook-1
+        pages: [0]
+        quotes:
+          - text: The stone on which Testia marks each trial.
+
+approvals:
+  en:
+    date: 2026-12-23
+    fingerprint: sha256:8aa3177ddd6ed7aec4471731c50bce2eef57e344adbdb7fbb1137a13821b79dd
+    with: testian/testus

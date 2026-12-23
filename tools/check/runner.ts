@@ -13,11 +13,17 @@ export interface Step {
   /** Shell command, run from the repository root. Passes when it exits with 0. */
   readonly command: string;
   /**
-   * Name of an earlier step whose result this step reads (the built site).
-   * If that step ran and did not pass, this step is skipped and counts as
-   * not passed: it would judge stale files.
+   * Name of an earlier step whose result this step reads (the built site),
+   * or the names of several. If one of them ran and did not pass, this step
+   * is skipped and counts as not passed: it would judge stale files.
    */
-  readonly needs?: string;
+  readonly needs?: string | readonly string[];
+}
+
+/** The names of the steps a step needs. */
+export function needsOf(step: Step): readonly string[] {
+  if (step.needs === undefined) return [];
+  return typeof step.needs === "string" ? [step.needs] : step.needs;
 }
 
 export type StepStatus = "passed" | "failed" | "skipped";
@@ -79,10 +85,12 @@ export function validateSteps(steps: readonly Step[]): void {
   for (const step of steps) {
     if (seen.has(step.name))
       throw new Error(`Two steps are named "${step.name}"`);
-    if (step.needs !== undefined && !seen.has(step.needs)) {
-      throw new Error(
-        `Step "${step.name}" needs "${step.needs}", which is not an earlier step`,
-      );
+    for (const needed of needsOf(step)) {
+      if (!seen.has(needed)) {
+        throw new Error(
+          `Step "${step.name}" needs "${needed}", which is not an earlier step`,
+        );
+      }
     }
     seen.add(step.name);
   }
@@ -116,8 +124,11 @@ export function runSteps(
 ): StepResult[] {
   const results: StepResult[] = [];
   for (const step of steps) {
-    const needed = results.find((result) => result.step.name === step.needs);
-    if (needed !== undefined && needed.status !== "passed") {
+    const needed = results.find(
+      (result) =>
+        needsOf(step).includes(result.step.name) && result.status !== "passed",
+    );
+    if (needed !== undefined) {
       const reason = `"${needed.step.name}" did not pass`;
       log(`\n━━ ${step.name}: skipped, ${reason}`);
       results.push({ step, status: "skipped", seconds: 0, reason });

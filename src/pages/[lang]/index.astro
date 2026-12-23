@@ -1,9 +1,11 @@
 ---
-// The start page of each language. Until the release it is the "coming soon"
-// page. One page is built per language of `content/data/languages.yaml`.
-import Base from "../../layouts/Base.astro";
-import { textsFor } from "../../lib/i18n-texts.ts";
-import { languages } from "../../lib/site.ts";
+// The start page of each language. Before the release the public build
+// shows the "coming soon" page here, and that page alone. One page is built
+// per language of `content/data/languages.yaml`.
+import ComingSoon from "../../components/pages/ComingSoon.astro";
+import HomePage from "../../components/pages/HomePage.astro";
+import { pageOfKind } from "../../lib/content.ts";
+import { build, languages } from "../../lib/site.ts";
 import type { Language } from "../../lib/site.ts";
 
 export function getStaticPaths() {
@@ -18,18 +20,14 @@ interface Props {
 }
 
 const { language } = Astro.props;
-const texts = textsFor(language);
+const home = pageOfKind("home", language.code);
+if (build.state !== "coming-soon" && home === undefined) {
+  throw new Error(`The build has no start page for "${language.code}"`);
+}
 ---
 
-<Base
-  language={language}
-  title={texts.comingSoon.title}
-  description={texts.comingSoon.description}
-  route="/"
->
-  <div class="notice">
-    <h1>{texts.siteName}</h1>
-    <p class="lead">{texts.comingSoon.tagline}</p>
-    <p class="muted">{texts.comingSoon.status}</p>
-  </div>
-</Base>
+{home === undefined ? (
+  <ComingSoon language={language} />
+) : (
+  <HomePage page={home} />
+)}

@@ -1,0 +1,29 @@
+---
+// One part of the page template. A filled part shows its content (the
+// slot). A part marked as not known from the sources says so. A part that
+// is neither is left out of the public site; the draft preview points it
+// out.
+import { textsFor } from "../lib/i18n-texts.ts";
+import { build } from "../lib/site.ts";
+import type { Language } from "../lib/site.ts";
+
+interface Props {
+  state: "filled" | "not-known" | "missing";
+  language: Language;
+}
+
+const { state, language } = Astro.props;
+const texts = textsFor(language);
+---
+
+{state === "filled" ? (
+  <slot />
+) : state === "not-known" ? (
+  <p class="not-known">{texts.page.notKnown}</p>
+) : (
+  build.state === "draft" && (
+    <p class="draft-mark" data-missing-part>
+      {texts.page.missing}
+    </p>
+  )
+)}

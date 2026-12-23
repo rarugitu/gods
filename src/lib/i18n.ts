@@ -28,6 +28,80 @@ const InterfaceTextsSchema = z.strictObject({
     text: text,
     home: text,
   }),
+  /** The start page of a language once the site shows content. */
+  home: z.strictObject({
+    pantheons: text,
+    more: text,
+  }),
+  glossary: z.strictObject({
+    title: text,
+  }),
+  /** The labels of a god or group page. */
+  page: z.strictObject({
+    pantheon: text,
+    original: text,
+    otherNames: text,
+    domains: text,
+    symbols: text,
+    relatives: text,
+    myths: text,
+    variants: text,
+    /** Heading of a variant that has no title of its own. */
+    variant: text,
+    /** Mark on a relative that belongs to another version. */
+    otherVersion: text,
+    image: text,
+    /** For a part of the page the sources say nothing about. */
+    notKnown: text,
+    /** Draft preview only: a part that is neither filled nor marked. */
+    missing: text,
+    group: text,
+  }),
+  notes: z.strictObject({
+    title: text,
+    /** Read with the number: "Note 3". */
+    note: text,
+    back: text,
+    ourTranslation: text,
+    /** The word before a translator's name: "trans." */
+    translatedBy: text,
+  }),
+  image: z.strictObject({
+    aiGenerated: text,
+    origin: text,
+    licence: text,
+  }),
+  /** The banner and the marks of the draft preview. */
+  draft: z.strictObject({
+    label: text,
+    intro: text,
+    image: text,
+    preview: text,
+    states: z.strictObject({
+      unwritten: text,
+      unapproved: text,
+      stale: text,
+    }),
+  }),
+  /** The table of the draft preview. */
+  status: z.strictObject({
+    title: text,
+    lead: text,
+    released: text,
+    notReleased: text,
+    file: text,
+    kind: text,
+    ready: text,
+    yes: text,
+    no: text,
+    approved: text,
+    kinds: z.strictObject({
+      "god-page": text,
+      glossary: text,
+      image: text,
+      "plain-page": text,
+    }),
+  }),
 });
 
 export type InterfaceTexts = z.infer<typeof InterfaceTextsSchema>;

@@ -1,18 +1,47 @@
-// Browser tests run against the built site (`dist/`), served by Astro's
-// preview server under the address prefix of site.config.json, as on the
-// public host. Build first: `npm run build`, or run everything with
-// `npm run check`.
+// Browser tests run against built sites, served by Astro's preview server
+// under the address prefix of site.config.json, as on the public host:
+//
+//   chromium   tests/browser/*.spec.ts           the public build in `dist/`
+//   preview    tests/browser/preview/*.spec.ts   the draft build of the
+//                                                fixture site in
+//                                                `dist-check/draft/`
+//
+// Build first: `npm run build` and `node tools/check/release-switch.ts`, or
+// run everything with `npm run check`.
 import { defineConfig, devices } from "@playwright/test";
 
 import { baseDirectory, loadSiteConfig } from "./tools/lib/site.ts";
 
 const PORT = 4321;
-const origin = `http://127.0.0.1:${PORT}`;
-const siteRoot = `${origin}${baseDirectory(loadSiteConfig().base)}`;
+const PREVIEW_PORT = 4322;
+/** The draft build of the fixture site, made by tools/check/release-switch.ts. */
+const PREVIEW_DIRECTORY = "dist-check/draft";
+
+const base = baseDirectory(loadSiteConfig().base);
+const siteRoot = `http://127.0.0.1:${PORT}${base}`;
+const previewRoot = `http://127.0.0.1:${PREVIEW_PORT}${base}`;
 
 // On GitHub the tests use the browser that Playwright installs. Where that
 // download is not possible, PW_CHROMIUM_PATH names an installed Chromium.
 const chromiumPath = process.env["PW_CHROMIUM_PATH"];
+const browser = {
+  ...devices["Desktop Chrome"],
+  ...(chromiumPath ? { launchOptions: { executablePath: chromiumPath } } : {}),
+};
+
+// `--ignore-lock`: a plain server in the foreground that ends with the
+// tests. Without it Astro starts a background server when an AI agent runs
+// the command, and the tests would find no server process. It also lets the
+// two servers run side by side.
+const server = (port: number, directory?: string) => ({
+  command:
+    `npx astro preview --ignore-lock --host 127.0.0.1 --port ${port}` +
+    (directory === undefined ? "" : ` --outDir ${directory}`),
+  env: { ASTRO_TELEMETRY_DISABLED: "1" },
+  // Never test against a server left over from an earlier build.
+  reuseExistingServer: false,
+  timeout: 60_000,
+});
 
 export default defineConfig({
   testDir: "tests/browser",
@@ -22,31 +51,22 @@ export default defineConfig({
   reporter: process.env["CI"]
     ? [["list"], ["html", { open: "never" }]]
     : [["list"]],
-  use: {
-    // Tests open pages by paths relative to the site's root: `en/`, not `/en/`.
-    baseURL: siteRoot,
-    trace: "retain-on-failure",
-  },
+  use: { trace: "retain-on-failure" },
   projects: [
     {
       name: "chromium",
-      use: {
-        ...devices["Desktop Chrome"],
-        ...(chromiumPath
-          ? { launchOptions: { executablePath: chromiumPath } }
-          : {}),
-      },
+      testIgnore: "preview/**",
+      // Tests open pages by paths relative to the site's root: `en/`, not `/en/`.
+      use: { ...browser, baseURL: siteRoot },
+    },
+    {
+      name: "preview",
+      testMatch: "preview/**/*.spec.ts",
+      use: { ...browser, baseURL: previewRoot },
     },
   ],
-  webServer: {
-    // `--ignore-lock`: a plain server in the foreground that ends with the
-    // tests. Without it Astro starts a background server when an AI agent
-    // runs the command, and the tests would find no server process.
-    command: `npx astro preview --ignore-lock --host 127.0.0.1 --port ${PORT}`,
-    env: { ASTRO_TELEMETRY_DISABLED: "1" },
-    url: siteRoot,
-    // Never test against a server left over from an earlier build.
-    reuseExistingServer: false,
-    timeout: 60_000,
-  },
+  webServer: [
+    { ...server(PORT), url: siteRoot },
+    { ...server(PREVIEW_PORT, PREVIEW_DIRECTORY), url: previewRoot },
+  ],
 });
