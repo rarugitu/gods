@@ -1,0 +1,800 @@
+god: norse/odin
+source: saxo
+harvested: 2026-12-24
+
+search:
+  - how: "node tools/sources/find.ts norse/odin --source saxo --content text: 42 hits (41 sure, 1 to read), all read in context, with the pages around them. The 1 to read is Mit-othin (scan page 167), who is not Odin. Four hits stand in Elton's footnotes (scan pages 331, 331, 394, 443); his words are not harvested here (rule 6)."
+  - how: "Read whole: scan pages 155–176 (book 1), 214–221 and 224–236 (books 2 and 3), 280, 330–332, 359–366, 372, 394, 413, 422, 429–439, 442–444, 449–456, 461, 473–475, 479, 485–486, 502–505. The other pages of the nine books were searched for: god, gods, deity, divin-, War-god, Pluto, Orcus, eye, unknown age, great age, old man, aged man, Upsala, sorcer-, Walky-, Walhal-, oracle, Frigg, Balder, raven, Thor, sacrific-; the lines found were read, not every page around them."
+  - how: "The page numbers under Odin, Rostar, Wecha and Ygg in Elton's index were compared: all are covered. The index led to scan page 503, where the recognised text has lost the name Rostar. Scan pages 502, 516 and 517 are damaged in the same way; the index names nothing there, and their images were not looked at."
+  - how: "Left out because no word of the text points to Odin: the two hairless old men and the voices in the night (1 p. 35), and Pluto who weaves the dooms of the mighty (2 p. 78–79). Powell's Introduction sees Odin in some of them (saxo p. lx, lxv)."
+  - how: "The 73 hits of --content notes (Introduction and index) were read for the identifications only; they belong to edition-notes."
+coverage: full
+unread: ""
+
+passages:
+  - id: s1p28
+    passage: "1 p. 28–29"
+    volume: saxo
+    pages: [164, 165]
+    topics: [myth, appearance]
+    story: odin-and-hadding
+    says: >-
+      After Hadding had lost his foster-mother, a man of great age who had
+      lost an eye took pity on his loneliness. He bound him in a solemn
+      covenant with the rover Lysir; the two sprinkled their footsteps with
+      each other's blood.
+    quotes:
+      - text: "certain man of great age that had lost an eye, who took pity on his loneliness."
+        page: 164
+      - text: "Lysir and Hadding, being bound thus in the strictest league, declared war against Loker"
+        page: 165
+    names: [Hadding, Lysir, Loker]
+    note: >-
+      The text never names the old man; it does not say that he is Odin.
+      Powell's Introduction does (saxo p. lx; edition-notes). The nearest
+      place where Saxo himself names Odin as a one-eyed old man is 7 p. 298
+      (s7p298).
+
+  - id: s1p29
+    passage: "1 p. 29–30"
+    volume: saxo
+    pages: [165, 166]
+    topics: [myth, domains]
+    story: odin-and-hadding
+    says: >-
+      When Hadding and Lysir had been defeated, the old man carried Hadding
+      to his own house on horseback and refreshed him with a draught. In a
+      song he foretold that Hadding would be captured, and how he would get
+      free: he should slay a lion, drink its blood and eat its body to gain
+      new strength. The old man promised to put the guards to sleep. All
+      that he had foretold came about.
+    quotes:
+      - text: "took Hadding, as he fled on horseback, to his own house, and there refreshed him with a certain pleasant draught"
+        page: 165
+      - text: "will subdue the henchmen in sleep, and keep them snoring throughout the lingering night."
+        page: 165
+      - text: "of the prophecy was fulfilled upon him."
+        page: 166
+    names: [Hadding, Loker]
+    note: >-
+      The text never names the old man; it does not say that he is Odin.
+      Powell's Introduction does (saxo p. lx; edition-notes). The second
+      quote is from his song.
+
+  - id: s1p29b
+    passage: "1 p. 29"
+    volume: saxo
+    pages: [165]
+    topics: [myth, symbols]
+    story: odin-and-hadding
+    says: >-
+      The old man took Hadding back on his horse to where he had found him.
+      Hidden under the old man's mantle, Hadding looked through its holes
+      and saw that the sea lay before the steps of the horse. He was told
+      not to look.
+    quotes:
+      - text: "he took back the young man on his horse, and set him where he had found him. Hadding cowered trembling under his mantle"
+        page: 165
+      - text: "he saw that before the steps of the horse lay the sea"
+        page: 165
+    names: [Hadding]
+    note: >-
+      The text never names the old man; it does not say that he is Odin.
+      Powell's Introduction does (saxo p. lx; edition-notes). The horse has
+      no name in the text. "His mantle" can grammatically be Hadding's or
+      the old man's; Powell's Introduction (saxo p. cxix) takes it as the
+      old man's.
+
+  - id: s1p30
+    passage: "1 p. 30"
+    volume: saxo
+    pages: [166]
+    topics: [worship, variant]
+    says: >-
+      At this time there was one Odin, who was falsely held to be a god over
+      all Europe. He stayed mostly at Upsala, because of the sloth of the
+      inhabitants or because the place was pleasant.
+    quotes:
+      - text: "At this time there was one Odin, who was credited over all Europe with the honour, which was false, of godhead, but used more continually to sojourn at Upsala"
+        page: 166
+    names: [Odin, Upsala]
+    note: >-
+      Disagrees with the Eddas on what Odin is: Saxo tells of him as a man
+      who was wrongly worshipped (more in s6p225). He is not consistent:
+      elsewhere he calls Odin "the chief of the gods" (3 p. 94) and "the
+      god" (8 p. 317).
+
+  - id: s1p31a
+    passage: "1 p. 30–31"
+    volume: saxo
+    pages: [166, 167]
+    topics: [myth, worship]
+    story: odins-golden-image
+    says: >-
+      The kings of the North wished to worship Odin with more zeal. They
+      made a golden image of him, its arms thick with bracelets, and sent it
+      to Byzantium. Odin was overjoyed at the honour.
+    quotes:
+      - text: "The kings of the North, desiring more zealously"
+        page: 166
+      - text: "to worship his deity,"
+        page: 167
+      - text: "his likeness in a golden image ; and this statue, which betokened their homage, they transmitted with much show of worship to Byzantium"
+        page: 167
+      - text: "Odin was overjoyed at such notoriety"
+        page: 167
+    names: [Odin, Byzantium]
+    note: >-
+      Elton's footnote (3 p. 98) says that Saxo calls Asgard Byzantium; the
+      text does not say so. In the stored text the word before "his
+      likeness" is misread ("ernbounded").
+
+  - id: s1p31b
+    passage: "1 p. 31"
+    volume: saxo
+    pages: [167]
+    topics: [myth, consorts]
+    story: odins-golden-image
+    says: >-
+      Odin's queen Frigga wanted finer ornaments and had smiths strip the
+      gold from the statue. Odin hanged the smiths and set the statue on a
+      pedestal, and by his art made it speak when a mortal touched it.
+      Frigga gave herself to a servant, who helped her to break down the
+      image, and used the gold for herself. Wounded by both offences, Odin
+      went into exile.
+    quotes:
+      - text: "But his queen Frigga"
+        page: 167
+      - text: "Odin hanged them, and mounted the statue upon a pedestal, which by the marvellous skill of his art he made to speak when a mortal touched it."
+        page: 167
+      - text: "submitted herself to the embraces of one of her servants"
+        page: 167
+      - text: "Thus Odin, wounded by the double trespass of his wife"
+        page: 167
+    names: [Odin, Frigga]
+    note: >-
+      Compare heimskringla ynglinga-saga 3, where his brothers take Frigg
+      while he is away.
+
+  - id: s1p31c
+    passage: "1 p. 31–32"
+    volume: saxo
+    pages: [167, 168]
+    topics: [myth]
+    story: odins-golden-image
+    says: >-
+      When Odin had gone, one Mit-othin, famous for juggling tricks,
+      pretended to be a god. He taught that the gods must not be given
+      common sacrifices and set apart drink-offerings for each. When Odin
+      returned, Mit-othin fled to Finland and was killed there. Those who
+      came near his barrow died, until the people dug up the body, beheaded
+      it and drove a stake through it.
+    quotes:
+      - text: "When he had retired, one Mit-othin, who was famous for his juggling tricks"
+        page: 167
+      - text: "But when Odin was returning, he cast away all help of jugglings, went to"
+        page: 168
+    names: [Odin, Mit-othin]
+    note: >-
+      Mit-othin is not Odin. 'He' in the first quote is Odin, 'he' in the
+      second is Mit-othin. The page prints "Finland"; Elton's footnote
+      doubts the name.
+
+  - id: s1p32
+    passage: "1 p. 32"
+    volume: saxo
+    pages: [168]
+    topics: [myth]
+    story: odins-golden-image
+    says: >-
+      The death of Odin's wife restored the splendour of his name. He came
+      back from exile, forced all who had taken divine honours in his
+      absence to give them up, scattered the gangs of sorcerers and drove
+      them out of the country.
+    quotes:
+      - text: "wife revived the ancient splendour of his name"
+        page: 168
+      - text: "returning from exile, he forced all those, who had used his absence to assume the honours of divine rank, to resign them as usurped"
+        page: 168
+    names: [Odin]
+    note: >-
+      The first quote follows the words "The death of Odin's". The wife is
+      Frigga (1 p. 31).
+
+  - id: s1p38
+    passage: "1 p. 38–39"
+    volume: saxo
+    pages: [174, 175]
+    topics: [myth, domains]
+    story: odin-and-hadding
+    says: >-
+      On his way past Norway Hadding took an old man on board who had signed
+      to him from the beach with his mantle. The old man taught him to order
+      his army in a wedge, two men in the first row, four in the second,
+      eight in the third. In the battle he stood behind the warriors and
+      shot ten arrows at once from an arbalist, and drove off with a cloud
+      the storm that the enemy had raised by spells. He foretold that
+      Hadding would die by his own hand.
+    quotes:
+      - text: "beach an old man signing to him, with many wavings of his mantle, to put into shore."
+        page: 174
+      - text: "when the squadrons were arranged in the wedge, he stood himself behind the warriors"
+        page: 175
+      - text: "foretold that the death whereby he would perish would be inflicted, not by the might of an enemy, but by his own hand."
+        page: 175
+    names: [Hadding]
+    note: >-
+      The text never names the old man; it does not say that he is Odin.
+      Powell's Introduction does (saxo p. lx; edition-notes). In Saxo's own
+      text Odin is "the discoverer and imparter" of the wedge array (8 p.
+      317, s8p317). The numbers of the rows differ from those in 7 p. 299,
+      where each row grows by one man. No eye is mentioned here.
+
+  - id: s2p80
+    passage: "2 p. 80"
+    volume: saxo
+    pages: [216]
+    topics: [appearance, consorts, domains, symbols]
+    says: >-
+      In the last battle of King Rolf, Bjarke asks where he is who is
+      commonly called Odin, mighty in battle, content with a single eye.
+      Rute tells him to look under her bent arm and to hallow his eyes with
+      the victorious sign, if he wants to know the War-god face to face in
+      safety. Bjarke answers that the awful husband of Frigg, though covered
+      with his white shield and guiding his tall steed, shall not leave
+      Leire unharmed.
+    quotes:
+      - text: "But where now is he that is commonly called Odin, the mighty in battle, content ever with a single eye ?"
+        page: 216
+      - text: "if thou wilt safely know the War-god face to face."
+        page: 216
+      - text: "the awful husband of Frigg, howsoever he be covered with his white shield, and guide his tall steed, he shall in no wise go safe out of Leire"
+        page: 216
+    names: [Odin, War-god, Frigg, Bjarke, Rute]
+    note: >-
+      Speakers: Bjarke and Rute, in a poem that Saxo says he made after an
+      old Danish song. What the victorious sign is, only Elton's footnote
+      tries to say. The stored text has "Bute" once for Rute. Rute is King
+      Rolf's sister and Bjarke's wife (scan page 205).
+
+  - id: s3p84
+    passage: "3 p. 84"
+    volume: saxo
+    pages: [220]
+    topics: [children]
+    says: >-
+      Balder, the son of Odin, saw Nanna bathing and was seized with love
+      for her. Maidens of the wood tell Hother that Balder is a demigod,
+      sprung secretly from celestial seed.
+    quotes:
+      - text: "Now it befell that Balder the son of Odin was troubled at the sight of Nanna bathing"
+        page: 220
+      - text: "they declared that Balder was a demigod, sprung secretly from celestial seed."
+        page: 220
+    names: [Balder, Odin, Nanna, Hother]
+    note: >-
+      Speakers of the second statement: the wood-maidens. Balder's mother is
+      not named here.
+
+  - id: s3p88
+    passage: "3 p. 88–89"
+    volume: saxo
+    pages: [224, 225]
+    topics: [myth, variant]
+    story: death-of-baldr
+    says: >-
+      In a sea-battle for Nanna, Odin, Thor and the holy array of the gods
+      fought for Balder against Hother. The gods would have won, but Hother
+      cut the haft of Thor's club, and they fled. Saxo adds that he calls
+      them gods by custom and not because of their nature.
+    quotes:
+      - text: "for Odin and Thor and the holy array of the gods fought for Balder."
+        page: 224
+      - text: "And the gods, when they had lost this weapon, fled incontinently."
+        page: 224
+      - text: "We call them gods in a supposititious rather than in a real sense"
+        page: 225
+    names: [Odin, Thor, Balder, Hother]
+    note: >-
+      Disagrees with the Eddas on how Balder comes to die. In Saxo Hother
+      later wounds Balder with a sword and he dies after three days (3 p.
+      93, scan page 229, without Odin); in prose-edda gylfe 50 blind Hoder
+      shoots the mistletoe that Loke gave him.
+
+  - id: s3p94
+    passage: "3 p. 94–95"
+    volume: saxo
+    pages: [230, 231]
+    topics: [myth, children]
+    story: odin-and-rinda
+    says: >-
+      Odin, though he was held to be the chief of the gods, asked prophets
+      and diviners how to avenge his son. Rostioph the Finn foretold that
+      Rinda, daughter of the King of the Ruthenians, must bear him another
+      son, who was to punish the slaying of his brother.
+    quotes:
+      - text: "But Odin, though he was accounted the chief of the gods, began to inquire of the prophets and diviners concerning the way to accomplish vengeance for his son"
+        page: 230
+      - text: "foretold to him that another son must be born to him by"
+        page: 230
+    names: [Odin, Rostioph, Rinda]
+    note: >-
+      The son to be avenged is Balder (3 p. 93 and 99). The stored text
+      reads "Binda" for Rinda. Compare poetic-edda baldrs-draumar 10–11,
+      where a dead wise-woman tells Othin that Rind bears Vali.
+
+  - id: s3p95a
+    passage: "3 p. 95"
+    volume: saxo
+    pages: [231]
+    topics: [myth]
+    story: odin-and-rinda
+    says: >-
+      Odin hid his face with a cap and entered the king's service as a
+      soldier. He won a great victory as captain and then routed the enemy
+      alone. The king favoured his suit, but when Odin asked the maiden for
+      a kiss she struck him.
+    quotes:
+      - text: "this, muffled his face with a cap, that his garb might not betray him, and entered the service of the said king as a soldier"
+        page: 231
+      - text: "Odin routed the enemy single-handed"
+        page: 231
+      - text: "when he sought a kiss from the maiden, he received a cuff."
+        page: 231
+    names: [Odin]
+    note: >-
+      The maiden is Rinda (3 p. 94).
+
+  - id: s3p95b
+    passage: "3 p. 95–96"
+    volume: saxo
+    pages: [231, 232]
+    topics: [myth, names]
+    story: odin-and-rinda
+    says: >-
+      The next year Odin came back as a dirty stranger, said that his name
+      was Roster and that he was a smith, and worked in bronze and gold for
+      the king. He offered the maiden a bracelet and rings, but Rinda struck
+      him again. She would not marry an old man.
+    quotes:
+      - text: "his name was Roster"
+        page: 231
+      - text: "and that he was skilled in smithcraft."
+        page: 231
+      - text: "wrath of Rinda ; when he was fain to kiss her she cuffed him"
+        page: 231
+      - text: "she loathed to wed an old man"
+        page: 232
+    names: [Roster, Rinda]
+    note: >-
+      'He' is Odin (named on the same page). "[Hrosstheow]" after Roster is
+      Elton's addition; his index gives "Rostar, Roster (properly Roftar,
+      Hroptr)" under Odin. Compare s9p367.
+
+  - id: s3p96
+    passage: "3 p. 96"
+    volume: saxo
+    pages: [232]
+    topics: [myth, domains]
+    story: odin-and-rinda
+    says: >-
+      Odin came a third time in another form, as a skilled soldier. Those
+      skilled in magic could change their looks, age and stature at once.
+      When he tried to kiss the maiden she pushed him so that he fell on his
+      chin. He touched her with a piece of bark on which spells were written
+      and made her like one in frenzy.
+    quotes:
+      - text: "effacing the form he had worn before, went to the king for the third time, professing the completest skill in soldiership."
+        page: 232
+      - text: "those who were skilled in magic gained this power of instantly changing their aspect"
+        page: 232
+      - text: "Straightway he touched her with a piece of bark whereon spells were written, and made her like unto one in frenzy"
+        page: 232
+    names: [Odin]
+
+  - id: s3p96b
+    passage: "3 p. 96–97"
+    volume: saxo
+    pages: [232, 233]
+    topics: [myth, names]
+    story: odin-and-rinda
+    says: >-
+      The fourth time Odin came dressed as a maiden, called himself Wecha
+      and said that he was a physician. He became waiting-woman to the
+      princess. When she fell sick he said that the cure was so bitter that
+      she must be bound. Her father bound her, and Odin raped her.
+    quotes:
+      - text: "assuming the garb of a maiden, this indefatigable journey"
+        page: 232
+      - text: "he declared that his name was Wecha, and his calling that of a physician"
+        page: 233
+      - text: "the seeming remedy became an opportunity of outrage."
+        page: 233
+      - text: "not of expelling the fever, but of working his lust"
+        page: 233
+    names: [Wecha]
+    note: >-
+      'He' is Odin (3 p. 96); the princess is Rinda.
+
+  - id: s3p97
+    passage: "3 p. 97–98"
+    volume: saxo
+    pages: [233, 234]
+    topics: [myth, variant, children]
+    story: odin-and-rinda
+    says: >-
+      Saxo gives another version: the king saw that the physician was sick
+      with love and allowed him to lie secretly with his daughter. He felt
+      remorse when she bore a child.
+    quotes:
+      - text: "It will not be wearisome if I subjoin another version of this affair."
+        page: 233
+      - text: "allowed him to lie privily with his daughter."
+        page: 233
+      - text: "when his daughter bore a child."
+        page: 234
+    names: []
+    note: >-
+      Disagrees with the version just before it (s3p96b), where the king is
+      deceived by the disguise. The physician is Odin as Wecha.
+
+  - id: s3p98
+    passage: "3 p. 98"
+    volume: saxo
+    pages: [234]
+    topics: [myth, worship, variant]
+    story: odins-exile
+    says: >-
+      The gods, whose chief seat was at Byzantium, judged that Odin had
+      stained the name of godhead. They took the headship from him, outlawed
+      him and stripped him of worship. They put one Oller in his place, with
+      the signs of king and god, and gave him the name of Odin. He presided
+      for nearly ten years.
+    quotes:
+      - text: "seeing that Odin had tarnished the fair name of godhead by divers injuries to its majesty, thought that he ought to be removed from their society."
+        page: 234
+      - text: "outlawed and stripped of all worship and honour at home"
+        page: 234
+      - text: "they further gave him the name of Odin"
+        page: 234
+    names: [Odin, Byzantium, Oller]
+    note: >-
+      Disagrees with 1 p. 31 (s1p31b) on Odin's exile: there he leaves of
+      his own will because of Frigga; here the gods expel him because of
+      what he did to Rinda. The stored text reads "Oiler"; Elton adds
+      "[Wuldor ?]".
+
+  - id: s3p99a
+    passage: "3 p. 99"
+    volume: saxo
+    pages: [235]
+    topics: [myth]
+    story: odins-exile
+    says: >-
+      In the end the gods pitied Odin's exile and let him have his old
+      splendour back. Some judged him unworthy because of his stage-tricks
+      and because he had taken on a woman's work; some say that he bought
+      his return with money and bribes. Oller was driven out to Sweden,
+      where the Danes killed him. Odin was then honoured by all nations.
+    quotes:
+      - text: "at last the gods pitied the horrible exile of Odin"
+        page: 235
+      - text: "by his stage-tricks and his assumption of a woman's work he had brought the foulest scandal on the name of the gods."
+        page: 235
+      - text: "nor was any spot to be found on the earth which did not homage to his might."
+        page: 235
+    names: [Odin, Oller]
+    note: >-
+      The stored text reads "Oiler" for Oller.
+
+  - id: s3p99b
+    passage: "3 p. 99–100"
+    volume: saxo
+    pages: [235, 236]
+    topics: [myth, children, variant]
+    story: death-of-baldr
+    says: >-
+      Odin called Boe, his son by Rinda, who loved war, and told him to take
+      vengeance on the murderers of Balder rather than fight the innocent.
+      Boe met Hother in battle and killed him, but died of his wounds the
+      next day.
+    quotes:
+      - text: "Then finding that Boe, his son by Rinda, was enamoured of the hardships of war, he called him, and bade him bear in mind the slaying of his brother"
+        page: 235
+      - text: "Boe in battle and was killed ; but small joy the victory gave Boe."
+        page: 236
+      - text: "to perish next day of the pain of his wounds."
+        page: 236
+    names: [Boe, Rinda, Balder, Hother]
+    note: >-
+      'He' in the first quote is Odin ("But Odin, now that he had regained
+      the emblems of godhead"). Disagrees with the Eddas on the avenger:
+      there he is Vali, who avenges Baldr when one night old (poetic-edda
+      baldrs-draumar 10–11) and lives after Ragnarok (vafthruthnismol 51).
+
+  - id: s4p144
+    passage: "4 p. 144"
+    volume: saxo
+    pages: [280]
+    topics: [children]
+    says: >-
+      According to some, King Froger was the son of Odin. The immortal gods
+      granted him that no man should conquer him but one who could take up
+      the dust under his feet in the fight.
+    quotes:
+      - text: "According to some, he was the son of Odin, and when he begged the immortal gods to grant him a boon, received the privilege that no man should conquer him"
+        page: 280
+    names: [Odin, Froger]
+    note: >-
+      'He' is Froger, named two lines above.
+
+  - id: s5p195
+    passage: "5 p. 195"
+    volume: saxo
+    pages: [331]
+    topics: [names]
+    says: >-
+      The prophet Ygg, a man of unknown age beyond the human span, deserted
+      the king of the Huns, went over to Frode and told him of all that the
+      Huns were preparing.
+    quotes:
+      - text: "deserted by the prophet Ygg"
+        page: 331
+      - text: "a man of unknown age, which was prolonged beyond the human span : this man went as a deserter to Frode"
+        page: 331
+    names: [Ygg, Frode]
+    note: >-
+      The text does not say that Ygg is Odin; only Elton's footnote does
+      ("Uggerus, a name of Odin"). In poetic-edda grimnismol 53–54 Othin
+      uses the name Ygg of himself.
+
+  - id: s6p225a
+    passage: "6 p. 225"
+    volume: saxo
+    pages: [361]
+    topics: [worship, variant, domains]
+    says: >-
+      Of old there were men versed in sorcery, Thor, Odin and many others,
+      who won the minds of the simple and began to claim the rank of gods.
+      Norway, Sweden and Denmark above all were led to worship them, and
+      people offered them solemn prayers.
+    quotes:
+      - text: "For there were of old certain men versed in sorcery, Thor, namely, and Odin, and many others"
+        page: 361
+      - text: "began to claim the rank of gods. For, in particular, they ensnared Norway, Sweden, and Denmark in the vainest credulity"
+        page: 361
+    names: [Thor, Odin]
+    note: >-
+      Disagrees with the Eddas on what the gods are (see s1p30). It is
+      Saxo's own judgement.
+
+  - id: s6p225b
+    passage: "6 p. 225–226"
+    volume: saxo
+    pages: [361, 362]
+    topics: [names, children, worship]
+    says: >-
+      Days of the week are called after these men: Thors-day and Odins-day,
+      which the ancients called the days of Jove and of Mercury. It is
+      commonly believed among Saxo's countrymen that Thor was Odin's son.
+      Since the Latins say that Mercury was the son of Jove, Saxo concludes
+      that Thor was not Jove and Odin not Mercury.
+    quotes:
+      - text: "we take it that Thor is Jove and Odin Mercury, it follows that Jove was the son of Mercury"
+        page: 361
+      - text: "among whom it is told as a matter of common belief, that Thor was Odin's son."
+        page: 361
+      - text: "we are driven to consider that Thor was not the same as Jove, and that Odin was also different from Mercury."
+        page: 362
+    names: [Thors-day, Odins-day, Thor, Odin, Mercury, Jove]
+    note: >-
+      The stored text reads "Odins-da}T". The weekday is not given in modern
+      English here.
+
+  - id: s6p226
+    passage: "6 p. 226"
+    volume: saxo
+    pages: [362]
+    topics: [myth, domains]
+    story: starkad-and-wikar
+    says: >-
+      Some tell that Odin wished to kill Wikar, king of the Norwegians, but
+      not openly. He gave the huge Starkad bravery and skill in composing
+      spells, so that Starkad would destroy the king in thanks, and three
+      spans of mortal life, in which to commit as many abominable deeds.
+    quotes:
+      - text: "Odin once wished to slay Wikar by a grievous death"
+        page: 362
+      - text: "with skill in the composing of spells"
+        page: 362
+      - text: "he also endowed him with three spans of mortal life, that he might be able to commit in them as many abominable deeds."
+        page: 362
+    names: [Odin, Wikar, Starkad]
+    note: >-
+      Saxo gives this as "the version of some people".
+
+  - id: s6p227
+    passage: "6 p. 226–227"
+    volume: saxo
+    pages: [362, 363]
+    topics: [myth, worship]
+    story: starkad-and-wikar
+    says: >-
+      Starkad went to sea with Wikar. Storms held them so long that they
+      thought the gods must be appeased with human blood, and the lot fell
+      on the king. Starkad bound him in a noose of withies as if for show;
+      the noose strangled him, and Starkad killed him with his sword while
+      he still moved.
+    quotes:
+      - text: "So Odin resolved that Starkad's days should be prolonged by the following crime."
+        page: 362
+      - text: "they thought that the gods must be appeased with human blood."
+        page: 363
+      - text: "Then Starkad made a noose of withies and bound the king in it"
+        page: 363
+    names: [Odin, Starkad, Wikar]
+    note: >-
+      The text says "the gods", not that the victim was given to Odin. "With
+      his sword" stands for "with his steel" in the text.
+
+  - id: s7p296
+    passage: "7 p. 296"
+    volume: saxo
+    pages: [432]
+    topics: [myth, worship, domains]
+    story: odin-and-harald
+    says: >-
+      Halfdan went to Upsala to ask how his wife could have children, obeyed
+      the oracle and had a son, Harald. Odin, whose oracle was thought to be
+      the cause of the birth, favoured Harald so that steel could not hurt
+      him. In return Harald is said to have promised Odin all the souls that
+      his sword cast out of their bodies.
+    quotes:
+      - text: "Upsala in order to procure fruitfulness for her"
+        page: 432
+      - text: "received such favour from Odin (whose oracle was thought to have been the cause of his birth), that steel could not injure his perfect soundness."
+        page: 432
+      - text: "he is reported to have promised to Odin all the souls which his sword cast out of their bodies."
+        page: 432
+    names: [Odin, Halfdan, Harald, Upsala]
+
+  - id: s7p298
+    passage: "7 p. 298–300"
+    volume: saxo
+    pages: [434, 435, 436]
+    topics: [myth, appearance, domains]
+    story: odin-and-harald
+    says: >-
+      When Harald wanted to ask oracles about his war with Ing, king's son
+      of the Swedes, an old man of great height, with one eye and in a hairy
+      mantle, appeared before him. He said that he was called Odin and was
+      versed in warfare, and taught Harald how to divide his army: three
+      squadrons in wedges that begin with two men and grow by one in each
+      row, with young men, veterans and slingers behind them. With this
+      system Harald won in Sweden.
+    quotes:
+      - text: "man of great height, but lacking one eye, and clad also in a hairy mantle, appeared before him, and declared that he was called Odin, and was versed in the practice of warfare"
+        page: 434
+      - text: "the front should begin with two men, and the number in each succeeding rank should only increase by one"
+        page: 435
+      - text: "Equipped with this system of warfare, he forestalled matters in Sweden"
+        page: 436
+    names: [Odin, Harald, Ing]
+    note: >-
+      The first quote follows the words "an old" at the end of a line.
+
+  - id: s7p307
+    passage: "7 p. 307–308"
+    volume: saxo
+    pages: [443, 444]
+    topics: [myth]
+    story: odin-and-harald
+    says: >-
+      Brun, the trusted messenger of King Harald and King Ring, was drowned
+      in a river. Odin took his name and looks and by false messages sowed
+      such hate between the two kings, who were bound by friendship and
+      blood, that only war could end it.
+    quotes:
+      - text: "in a certain river ; and Odin"
+        page: 443
+      - text: "disguised under his name and looks, shook the close union of the kings by his treacherous"
+        page: 443
+      - text: "men, who were bound by friendship and blood, a bitter mutual hate, which seemed unappeasable except by war."
+        page: 444
+    names: [Odin, Brun, Harald, Ring]
+    note: >-
+      Elton's footnote quotes "the old heathen saw" "Woden sets kings
+      warring": edition-notes.
+
+  - id: s8p317
+    passage: "8 p. 317–318"
+    volume: saxo
+    pages: [453, 454]
+    topics: [myth, domains]
+    story: odin-and-harald
+    says: >-
+      In the battle old blind Harald rode in a chariot driven by Brun. He
+      heard that Ring's line was drawn up in a wedge and asked who could
+      have taught him, since Odin had invented this array and had taught it
+      to Harald alone. Brun was silent, and Harald understood that he was
+      Odin. Harald begged for victory and promised him the spirits of all
+      who fell. Brun threw him from the chariot and slew him with his own
+      club.
+    quotes:
+      - text: "as Odin was the discoverer and imparter of this teaching, and none but himself had ever learnt from him this new pattern of warfare."
+        page: 453
+      - text: "it came into the king's mind that here was Odin"
+        page: 453
+      - text: "to dedicate to him as a gift the spirits of all who fell."
+        page: 454
+      - text: "slew him with his own weapon."
+        page: 454
+    names: [Odin, Brun, Harald, Ring]
+    note: >-
+      The third quote follows the word "promising". 'He' in the fourth quote
+      is Brun, that is Odin.
+
+  - id: s8p338
+    passage: "8 p. 338"
+    volume: saxo
+    pages: [474]
+    topics: [myth, domains]
+    story: odin-and-jarmerik
+    says: >-
+      The Hellespontines attacked the stronghold of King Jarmerik, whose men
+      had been blinded by the sorceress Gudrun. Odin appeared among the
+      fighters and gave the Danes their sight back, for he always cherished
+      them with fatherly love. He told them to throw stones at the enemy,
+      who had hardened their bodies against weapons by spells. Both sides
+      perished.
+    quotes:
+      - text: "In this uproar Odin appeared, and, making for the thick of the ranks of the fighters, restored by his divine power to the Danes that vision which they had lost by sleights ; for he ever cherished them with fatherly love."
+        page: 474
+      - text: "He instructed them to shower stones to batter the"
+        page: 474
+    names: [Odin, Jarmerik, Gudrun]
+    note: >-
+      Here Saxo speaks of Odin's "divine power" without the doubt of
+      s6p225a.
+
+  - id: s9p367
+    passage: "9 p. 367"
+    volume: saxo
+    pages: [503]
+    topics: [myth, names, appearance]
+    story: odin-and-siward
+    says: >-
+      When the doctors despaired of Siward's wound, a man of amazing size
+      came to his litter. He promised to heal him if Siward would consecrate
+      to him the souls of all whom he overcame in battle, and said that he
+      was called Rostar. Siward agreed. The old man healed the wound with
+      his hand, poured dust on Siward's eyes and left; spots arose, and the
+      dust seemed to turn into little snakes.
+    quotes:
+      - text: "to approach the litter of the sick man, and"
+        page: 503
+      - text: "Nor did he oonceal his name"
+        page: 503
+      - text: "Then the old man"
+        page: 503
+    names: [Rostar, Siward]
+    note: >-
+      The stored text of this page is badly damaged; it was read on the page
+      image (scan page 503), and the quotes are the few whole pieces that
+      the stored text has. The image reads: "promised that Siward should
+      straightway rejoice and be whole, if he would consecrate unto him the
+      souls of all whom he should overcome in battle. Nor did he conceal his
+      name, but said that he was called Rostar." The text does not say that
+      Rostar is Odin; Elton's footnotes and index do ("Man of amazing size]
+      Odin"; "Roftar [Hróptr] would be a better reading"). In 3 p. 95 Odin
+      calls himself Roster. The name search does not find this page.
+
+silent:
+  - topic: parents
+    how: "No hit and no page read names his father or mother."
+  - topic: siblings
+    how: "No hit and no page read names a brother or sister."
+  - topic: birth
+    how: "No passage tells of his birth or childhood."
+  - topic: festivals
+    how: "No feast is named for Odin. The day of the week called after him (6 p. 225) is not a feast."
