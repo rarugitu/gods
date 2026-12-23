@@ -1199,7 +1199,7 @@ myths:
       - id: birth-7
         text:
           en: "Later Zeus vanquishes Cronos, who brings his children up again, the stone first."
-          pl: Później Zeus pokonuje Kronosa, a ten zwraca połknięte dzieci, przed nimi zaś kamień.
+          pl: Później Zeus pokonuje Kronosa, a ten zwraca najpierw kamień, a potem połknięte dzieci.
         cites:
           - source: hesiod
             work: theogony
@@ -1610,7 +1610,7 @@ myths:
           en:
             When the gods have settled their struggle with the Titans, they urge Zeus to
             reign over them.
-          pl: Gdy bogowie rozstrzygnęli walkę z Tytanami, nakłaniają Zeusa, by nad nimi królował.
+          pl: Po rozstrzygnięciu walki z Tytanami bogowie nakłaniają Zeusa, by nad nimi królował.
         cites:
           - source: hesiod
             work: theogony
@@ -1842,7 +1842,7 @@ myths:
           en:
             Zeus binds Prometheus in chains and sets on him an eagle that eats his
             liver.
-          pl: Zeus zakuwa Prometeusza w łańcuchy i zsyła na niego orła, który zjada jego wątrobę.
+          pl: Zeus zakuwa Prometeusza w łańcuchy i zsyła na niego orła, który zjada mu wątrobę.
         cites:
           - source: hesiod
             work: theogony
@@ -1909,7 +1909,7 @@ myths:
           en:
             When she is about to bear [[athena|Athena]], Zeus deceives her with words
             and puts her in his own belly.
-          pl: Gdy Metyda ma urodzić [[athena|Atenę]], Zeus zwodzi ją słowami i umieszcza we własnym brzuchu.
+          pl: Gdy Metyda ma już urodzić [[athena|Atenę]], Zeus zwodzi ją słowami i umieszcza we własnym brzuchu.
         cites:
           - source: hesiod
             work: theogony
@@ -1931,7 +1931,7 @@ myths:
           en:
             Earth and Heaven advise this, so that no other god shall be king in place of
             Zeus.
-          pl: Tak radzą Ziemia i Niebo, aby żaden inny bóg nie był królem w miejsce Zeusa.
+          pl: Radzą mu to Ziemia i Niebo, aby żaden inny bóg nie został królem w miejsce Zeusa.
         cites:
           - source: hesiod
             work: theogony
@@ -2050,7 +2050,7 @@ myths:
       - id: athena-8
         text:
           en: "Yet elsewhere the *Theogony* calls Zeus the father of the Limping God, and it calls Hephaestus the Lame One."
-          pl: Gdzie indziej jednak *Teogonia* nazywa Zeusa ojcem Utykającego Boga, a Hefajstosa nazywa Kulawym.
+          pl: Gdzie indziej jednak *Teogonia* nazywa Zeusa ojcem Utykającego Boga, a Hefajstosa Kulawym.
         cites:
           - source: hesiod
             work: theogony
@@ -2208,7 +2208,7 @@ myths:
                       ambrosial locks waved from the king’s immortal head; and
                       he made great Olympus to quake.
                   pl:
-                    text: Tak rzekł syn Kronosa i na znak zgody skinął ciemną brwią, a ambrozyjskie włosy zafalowały na nieśmiertelnej głowie króla; i sprawił, że zadrżał wielki Olimp.
+                    text: Tak rzekł syn Kronosa i na znak zgody skinął ciemnymi brwiami, a ambrozyjskie włosy zafalowały na nieśmiertelnej głowie króla; i sprawił, że zadrżał wielki Olimp.
                     ours: true
           - source: iliad
             passage: "1.517"
@@ -2323,7 +2323,7 @@ variants:
           en:
             In the *Iliad*, Poseidon says that he, Zeus and Hades cast lots for their
             portions.
-          pl: W *Iliadzie* Posejdon mówi, że on, Zeus i Hades ciągnęli losy o to, co któremu przypadnie.
+          pl: W *Iliadzie* Posejdon mówi, że wraz z Zeusem i Hadesem ciągnął losy o to, co któremu z nich przypadnie.
         cites:
           - source: iliad
             passage: "15.184–193"
@@ -2418,6 +2418,12 @@ variants:
           verdict: supported
           date: 2026-12-23
           fingerprint: sha256:db77b8e2a53c1b00
+        flags:
+          - note: "One verb. „Przecina … ścięgna” says that the sinews are cut through, and the next sentence then has them stolen back, which puzzles a Polish reader. In the passage Typhon severs the sinews and hides them in a bearskin (Apollodorus 1.6.3, scan page 113), so „wycina” (cuts out) would make the two sentences fit. It says a little more than the English “cuts”. Change „przecina” to „wycina”? Recommended: yes."
+            by: checker
+            lang: pl
+            date: 2026-12-24
+            status: open
       - id: v-typhon-2
         text:
           en:
