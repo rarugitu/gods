@@ -1,0 +1,22 @@
+{
+  "format": 1,
+  "source": "beta",
+  "languages": ["en"],
+  "volumes": [{ "id": "beta-1", "content": "text" }],
+  "gods": {
+    "roman/jupiter": {
+      "forms": [{ "form": "Jupiter" }, { "form": "Jove" }],
+      "sample": { "seed": 1, "drawn": 2, "confirmed": 2 }
+    },
+    "roman/juno": {
+      "forms": [{ "form": "Juno" }, { "form": "Junon", "match": "prefix", "flags": ["unsure"], "note": "Any word that starts so." }],
+      "sample": { "seed": 1, "drawn": 2, "confirmed": 2 }
+    },
+    "roman/minerva": { "forms": [{ "form": "Minerva" }], "sample": { "seed": 1, "drawn": 1, "confirmed": 1 } },
+    "roman/vesta": { "forms": [{ "form": "Vesta" }], "sample": { "seed": 1, "drawn": 1, "confirmed": 1 } },
+    "greek/zeus": { "see": "roman/jupiter" },
+    "greek/hera": { "see": "roman/juno" },
+    "greek/athena": { "see": "roman/minerva" },
+    "greek/hestia": { "see": "roman/vesta" }
+  }
+}

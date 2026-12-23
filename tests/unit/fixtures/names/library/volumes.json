@@ -1,0 +1,119 @@
+{
+  "format": 1,
+  "volumes": [
+    {
+      "id": "alpha-1",
+      "sources": [
+        "alpha"
+      ],
+      "label": "alpha-1 (test fixture, not a real book)",
+      "printing": "1900",
+      "languages": [
+        "pl"
+      ],
+      "origin": {
+        "provider": "polona",
+        "id": "alpha-1-origin",
+        "scanUrl": "https://example.invalid/alpha-1",
+        "textFormat": "fixture",
+        "fetched": [],
+        "record": {
+          "title": "alpha-1"
+        }
+      },
+      "fetchedOn": "2026-12-23",
+      "pageCount": 4,
+      "pagesWithText": 3,
+      "pagesWithPrintedNumber": 3,
+      "printedNumberBreaks": [],
+      "pagesByLanguage": {
+        "und": 1,
+        "pl": 3
+      },
+      "pagesReordered": 0,
+      "removed": [],
+      "files": {
+        "text.txt": {
+          "sha256": "75b52c5ff7678d8755f2de4949b0d008065b4241aa77bee64197736ee41761d4",
+          "bytes": 621
+        }
+      }
+    },
+    {
+      "id": "alpha-2",
+      "sources": [
+        "alpha"
+      ],
+      "label": "alpha-2 (test fixture, not a real book)",
+      "printing": "1900",
+      "languages": [
+        "pl",
+        "la"
+      ],
+      "origin": {
+        "provider": "polona",
+        "id": "alpha-2-origin",
+        "scanUrl": "https://example.invalid/alpha-2",
+        "textFormat": "fixture",
+        "fetched": [],
+        "record": {
+          "title": "alpha-2"
+        }
+      },
+      "fetchedOn": "2026-12-23",
+      "pageCount": 3,
+      "pagesWithText": 3,
+      "pagesWithPrintedNumber": 3,
+      "printedNumberBreaks": [],
+      "pagesByLanguage": {
+        "la": 1,
+        "pl": 2
+      },
+      "pagesReordered": 0,
+      "removed": [],
+      "files": {
+        "text.txt": {
+          "sha256": "ebe8d5edb57196e106f57dcaddaa2b4d66cea687469f87da63d5c212d2dfd99c",
+          "bytes": 244
+        }
+      }
+    },
+    {
+      "id": "beta-1",
+      "sources": [
+        "beta"
+      ],
+      "label": "beta-1 (test fixture, not a real book)",
+      "printing": "1900",
+      "languages": [
+        "en"
+      ],
+      "origin": {
+        "provider": "archive.org",
+        "id": "beta-1-origin",
+        "scanUrl": "https://example.invalid/beta-1",
+        "textFormat": "fixture",
+        "fetched": [],
+        "record": {
+          "title": "beta-1"
+        }
+      },
+      "fetchedOn": "2026-12-23",
+      "pageCount": 1,
+      "pagesWithText": 1,
+      "pagesWithPrintedNumber": 1,
+      "printedNumberBreaks": [],
+      "pagesByLanguage": {
+        "en": 1
+      },
+      "pagesReordered": 0,
+      "removed": [],
+      "files": {
+        "text.txt": {
+          "sha256": "4bf88beadc631e5fb15fb60fa9d806438c00bee62a0281b34769ba2396aeda55",
+          "bytes": 133
+        }
+      }
+    }
+  ]
+}

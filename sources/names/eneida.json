@@ -1,0 +1,595 @@
+{
+  "format": 1,
+  "source": "eneida",
+  "languages": [
+    "pl"
+  ],
+  "note": "Roman names throughout (Jowisz, Juno, Neptun, Minerwa or Pallas, Feb or Apollo, Dyana, Mars, Wenus, Wulkan, Merkury). The text is harder to read than the others: long s, italics in the arguments, verse numbers run into the lines. \"Pallas\" is the goddess in books 1 and 2 and a man, the son of Ewander, from book 8 on. Bachus and Pluton are named but are not among the Roman fourteen, so they are not mapped here.",
+  "volumes": [
+    {
+      "id": "eneida",
+      "content": "notes",
+      "pages": [
+        0,
+        33
+      ],
+      "note": "Title pages, the publisher's notice and the life of the translator."
+    },
+    {
+      "id": "eneida",
+      "content": "text",
+      "pages": [
+        34,
+        459
+      ],
+      "note": "The poem, books 1 to 12, some with a prose argument (\"Treść\"); from p. 444 fragments of a second translation of books 10 to 12 (\"Ułomki\")."
+    }
+  ],
+  "gods": {
+    "roman/jupiter": {
+      "forms": [
+        {
+          "stem": "Jowisz",
+          "endings": [
+            "",
+            "a",
+            "em",
+            "u",
+            "owi"
+          ]
+        },
+        {
+          "stem": "Jowiszow",
+          "endings": [
+            "a",
+            "ey",
+            "ym"
+          ],
+          "note": "The adjective \"of Jowisz\": \"Jowiszowa żona\" is Juno, \"Jowiszowey córy\" Minerwa."
+        },
+        {
+          "stem": "oy",
+          "endings": [
+            "ciec bogów",
+            "ca bogów"
+          ],
+          "kind": "epithet",
+          "case": "initial",
+          "note": "\"Father of the gods\"; \"oyca bogów żona\" is Juno."
+        },
+        {
+          "form": "bogów oyca",
+          "kind": "epithet",
+          "note": "\"Father of the gods\"."
+        },
+        {
+          "form": "król bogów",
+          "kind": "epithet",
+          "note": "\"King of the gods\"."
+        },
+        {
+          "stem": "wszechwładc",
+          "endings": [
+            "a",
+            "y"
+          ],
+          "kind": "epithet",
+          "flags": [
+            "ambiguous"
+          ],
+          "case": "initial",
+          "note": "\"Ruler of all\": Jowisz in \"wszechwładca\" and \"niebios wszechwładcy\", but \"Wszechwładcy morza\" (book 5) is Neptun."
+        }
+      ],
+      "ocr": {
+        "Oycicc bogów": "oyciec bogów"
+      },
+      "known": [
+        {
+          "volume": "eneida",
+          "page": 46,
+          "how": "The argument of book 1 (p. 34): Wenus pleads \"przed Jowiszem\"; \"Jowisz, odkrywszy wyroki przyszłe, cieszy iey żale\". On this page he is only \"Oyciec bogów i ludzi\"."
+        },
+        {
+          "volume": "eneida",
+          "page": 333,
+          "how": "The argument of book 10 (p. 332): \"Jowisz zwoławszy bogów na radę do zgody ich zachęca\"; first page of the book."
+        },
+        {
+          "volume": "eneida",
+          "page": 140,
+          "how": "The argument of book 4 (p. 130): \"Jowisz na prośbę Jarby … Merkuryusza do Eneasza wysyła\"; here \"Usłyszał oyciec bogów\"."
+        }
+      ]
+    },
+    "roman/juno": {
+      "forms": [
+        {
+          "form": "Juno"
+        },
+        {
+          "stem": "Junon",
+          "endings": [
+            "a",
+            "y",
+            "ie",
+            "ę"
+          ]
+        }
+      ],
+      "ocr": {
+        "Junonył": "Junony",
+        "Jnnona": "Junona",
+        "Luno": "Juno",
+        "Jurtonę": "Junonę"
+      },
+      "known": [
+        {
+          "volume": "eneida",
+          "page": 39,
+          "how": "The argument of book 1 (p. 34): the storm \"od Eola wiatrów króla na prośbę Junony puszczoną\"; Juno comes to Eol."
+        },
+        {
+          "volume": "eneida",
+          "page": 257,
+          "how": "The argument of book 7 (p. 234): Juno \"Jędzę z piekieł wywołuie dla zamieszania pokoiu\"; here \"Tak Jędzy rozkazała Jowiszowa żona\" and \"Juno rękę ostatnią do woyny przykłada\"."
+        }
+      ],
+      "sample": {
+        "seed": 7,
+        "drawn": 5,
+        "confirmed": 5
+      }
+    },
+    "roman/neptune": {
+      "forms": [
+        {
+          "stem": "Neptun",
+          "endings": [
+            "",
+            "a",
+            "ie",
+            "em",
+            "owi"
+          ]
+        },
+        {
+          "form": "Neptuńskie",
+          "note": "The adjective: \"Neptuńskie mury\", the walls of Troy."
+        },
+        {
+          "form": "władca morza",
+          "kind": "epithet",
+          "note": "\"Ruler of the sea\", book 5."
+        },
+        {
+          "form": "wszechwładcy morza",
+          "kind": "epithet",
+          "case": "initial",
+          "note": "\"Ruler of all the sea\", book 5."
+        }
+      ],
+      "sample": {
+        "seed": 7,
+        "drawn": 5,
+        "confirmed": 5,
+        "note": "No argument names him, so there is no known passage. The calming of the storm in book 1 (p. 42) was looked up by the place in the book and has \"Neptun\"."
+      }
+    },
+    "roman/ceres": {
+      "forms": [
+        {
+          "stem": "Cerer",
+          "endings": [
+            "a",
+            "y",
+            "ę"
+          ],
+          "note": "Also for bread and grain: \"w plecionych koszykach Cerera\", \"Kosze Cerery\"."
+        },
+        {
+          "form": "Gererze",
+          "flags": [
+            "ocr"
+          ],
+          "note": "\"Cererze\" as the stored text has it: \"kapłan święcony Gererze\" (book 6). The dative is not found with a C."
+        }
+      ],
+      "ocr": {
+        "Gererę": "Cererę",
+        "Gerery": "Cerery",
+        "Gerera": "Cerera"
+      },
+      "sample": {
+        "seed": 0,
+        "drawn": 9,
+        "confirmed": 9,
+        "note": "All nine hits were read. Four name the goddess or her temple; five stand for bread or grain (\"Niosą Cererę mokrą\", \"w plecionych koszykach Cerera\", \"Kosze Cerery\")."
+      }
+    },
+    "roman/minerva": {
+      "forms": [
+        {
+          "form": "Minerwy"
+        },
+        {
+          "stem": "Pallad",
+          "endings": [
+            "y",
+            "ę"
+          ]
+        },
+        {
+          "form": "Pallas",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The goddess in books 1 and 2 (\"Toż mogła Pallas flotę spalić\", \"Wyżey Pallas osiadła wieże\"); from book 8 on Pallas is the son of Ewander, a man. \"Pallasa\", \"Pallasie\", \"Pallasowi\" are only the man and are not recorded."
+        },
+        {
+          "form": "Trytońska",
+          "kind": "epithet",
+          "note": "\"Trytońska dziewico\", an address to the goddess. \"Tryton\" and \"Trytony\" are sea beings and a ship, not recorded."
+        }
+      ],
+      "sample": {
+        "seed": 7,
+        "drawn": 5,
+        "confirmed": 5,
+        "note": "The 27 hits of \"Pallas\" are flagged: only the two in books 1 and 2 are the goddess."
+      }
+    },
+    "roman/apollo": {
+      "forms": [
+        {
+          "form": "Apollo"
+        },
+        {
+          "form": "Apollina"
+        },
+        {
+          "stem": "Feb",
+          "endings": [
+            "",
+            "a",
+            "ie",
+            "owi",
+            "us"
+          ]
+        },
+        {
+          "stem": "Febow",
+          "endings": [
+            "e",
+            "y"
+          ],
+          "note": "The adjective: \"Febowe miasto\", \"ołtarz Febowy\"."
+        }
+      ],
+      "ocr": {
+        "Fehie": "Febie",
+        "febowi": "Febowi"
+      },
+      "known": [
+        {
+          "volume": "eneida",
+          "page": 197,
+          "how": "The argument of book 6 (p. 196): Eneasz \"radzi się Apollina wyroczni\"; first page of the book, \"do Feba wyniosłey świątyni\"."
+        },
+        {
+          "volume": "eneida",
+          "page": 199,
+          "how": "The argument of book 6 (p. 196): the prayer at the oracle, \"Febie, nad Troiańskiemi zawsze czuły ięki\"."
+        }
+      ]
+    },
+    "roman/diana": {
+      "forms": [
+        {
+          "stem": "Dyan",
+          "endings": [
+            "a",
+            "y",
+            "ie",
+            "ą"
+          ]
+        },
+        {
+          "form": "Trywii",
+          "kind": "epithet",
+          "note": "\"Trivia\": \"do Trywii gaiów\"."
+        },
+        {
+          "form": "Febe",
+          "kind": "epithet",
+          "flags": [
+            "unsure"
+          ],
+          "note": "The moon: \"Już noc zaszła, i Febe z swym nocnym furmanem\". One place."
+        }
+      ],
+      "ocr": {
+        "Dyan": "Dyany"
+      },
+      "sample": {
+        "seed": 7,
+        "drawn": 5,
+        "confirmed": 5,
+        "note": "No argument names her."
+      }
+    },
+    "roman/mars": {
+      "forms": [
+        {
+          "stem": "Mars",
+          "endings": [
+            "",
+            "a",
+            "em",
+            "owi",
+            "ie"
+          ]
+        },
+        {
+          "stem": "Marsow",
+          "endings": [
+            "e",
+            "ey",
+            "ym",
+            "y"
+          ],
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The adjective, mostly \"warlike\": \"Marsowe zapały\", \"na Marsowym polu\" (the Field of Mars)."
+        },
+        {
+          "form": "Gradywa",
+          "kind": "epithet",
+          "note": "\"Gradivus\": \"oyca Gradywa\"."
+        },
+        {
+          "form": "Grady wie",
+          "kind": "epithet",
+          "flags": [
+            "ocr"
+          ],
+          "note": "\"Gradywie\" printed or recognised in two pieces: \"dla ciebie Grady wie\"."
+        },
+        {
+          "form": "woynowładzcy",
+          "kind": "epithet",
+          "note": "\"Ruler of war\": \"Tobie wielkiemu winne woynowładzcy znaki\", the trophy at the start of book 11."
+        }
+      ],
+      "ocr": {
+        "Marsowćy": "Marsowey"
+      },
+      "known": [
+        {
+          "volume": "eneida",
+          "page": 370,
+          "how": "The argument of book 11 (p. 369): Eneasz \"wznosi pomnik dla Marsa\"; first page of the book, where the god is only \"woynowładzcy\" (missed at first, form added)."
+        }
+      ]
+    },
+    "roman/venus": {
+      "forms": [
+        {
+          "form": "Wenus"
+        },
+        {
+          "stem": "Wener",
+          "endings": [
+            "a",
+            "y",
+            "ze",
+            "ą"
+          ]
+        },
+        {
+          "form": "Cyprydzie",
+          "kind": "epithet",
+          "note": "\"The Cyprian\": \"Kupido posłuszny Cyprydzie\"."
+        }
+      ],
+      "ocr": {
+        "fVenus": "Wenus",
+        "enus": "Wenus"
+      },
+      "known": [
+        {
+          "volume": "eneida",
+          "page": 283,
+          "how": "The argument of book 8 (p. 268): \"Wulkan nakłoniony prośbami żony swoiey Wenery\"."
+        },
+        {
+          "volume": "eneida",
+          "page": 333,
+          "how": "The argument of book 10 (p. 332): the council of the gods; Wenus answers Jowisz."
+        }
+      ]
+    },
+    "roman/vulcan": {
+      "forms": [
+        {
+          "stem": "Wulkan",
+          "endings": [
+            "",
+            "a"
+          ],
+          "note": "Also for fire: \"dom Wulkan obalił\", \"Szaleie Wulkan\"."
+        },
+        {
+          "stem": "Wulkanow",
+          "endings": [
+            "",
+            "ey",
+            "y"
+          ],
+          "note": "The adjective: \"Wulkanowey zbroi\"."
+        },
+        {
+          "stem": "Wulkańsk",
+          "endings": [
+            "ą",
+            "ę"
+          ],
+          "note": "The adjective: \"Wulkańską ziemią\", \"zbroię Wulkańskę\"."
+        },
+        {
+          "stem": "Mulcyber",
+          "endings": [
+            "",
+            "a"
+          ],
+          "kind": "epithet",
+          "note": "\"Mulciber\", a second name of the god."
+        },
+        {
+          "form": "ogniowładca",
+          "kind": "epithet",
+          "note": "\"Ruler of fire\", three times in book 8 for the god at his forge."
+        }
+      ],
+      "known": [
+        {
+          "volume": "eneida",
+          "page": 283,
+          "how": "The argument of book 8 (p. 268): \"Wulkan nakłoniony prośbami żony swoiey Wenery dla pasierba swoiego broń sporządza\"."
+        },
+        {
+          "volume": "eneida",
+          "page": 285,
+          "how": "The argument of book 8 (p. 268): the forge; the god is \"ogniowładca\" twice here."
+        }
+      ]
+    },
+    "roman/mercury": {
+      "forms": [
+        {
+          "stem": "Merkur",
+          "endings": [
+            "y",
+            "ego",
+            "emu",
+            "yusza"
+          ]
+        }
+      ],
+      "known": [
+        {
+          "volume": "eneida",
+          "page": 141,
+          "how": "The argument of book 4 (p. 130): \"Jowisz … Merkuryusza do Eneasza wysyła\"."
+        },
+        {
+          "volume": "eneida",
+          "page": 153,
+          "how": "The argument of book 4 (p. 130): \"Eneasz powtórnie od Merkuryusza przestrzeżony w nocy\"; the dream figure is \"Merkuremu podobny\"."
+        }
+      ]
+    },
+    "roman/vesta": {
+      "forms": [
+        {
+          "form": "Westy"
+        },
+        {
+          "form": "Wełta",
+          "flags": [
+            "ocr"
+          ],
+          "note": "\"Westa\" as the stored text has it (a long s read as ł): \"wiara, Wełta i Kwirynus z bratem\" (book 1)."
+        }
+      ],
+      "ocr": {
+        "Welty": "Westy"
+      },
+      "sample": {
+        "seed": 0,
+        "drawn": 5,
+        "confirmed": 5,
+        "note": "All five hits were read; three are recognition variants (Wełta, Welty, Wefty). No argument names her."
+      }
+    },
+    "roman/janus": {
+      "forms": [
+        {
+          "form": "Janus"
+        },
+        {
+          "form": "Janusa"
+        },
+        {
+          "form": "Jana",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "Genitive of \"Jan\", the Polish form used twice for the god (\"dwuczelnego Jana\", \"od Jana stawiany\"); in the front matter it is the first name of Jan Kochanowski."
+        }
+      ],
+      "sample": {
+        "seed": 0,
+        "drawn": 5,
+        "confirmed": 4,
+        "note": "All five hits were read. Four name the god; \"Jana Kochanowskiego\" in the front matter does not, and the form stays flagged ambiguous."
+      }
+    },
+    "roman/saturn": {
+      "forms": [
+        {
+          "stem": "Saturn",
+          "endings": [
+            "",
+            "a",
+            "owi",
+            "ie"
+          ]
+        },
+        {
+          "stem": "Saturnow",
+          "endings": [
+            "a",
+            "e",
+            "ych"
+          ],
+          "note": "The adjective: \"Juno Saturnowa\" (daughter of Saturn), \"Saturnowe włości\". \"Saturniią\" (a town) and \"Satury\" (a lake) are not recorded."
+        }
+      ],
+      "sample": {
+        "seed": 0,
+        "drawn": 11,
+        "confirmed": 11,
+        "note": "All eleven hits were read. No argument names him."
+      }
+    }
+  },
+  "probes": [
+    {
+      "volume": "eneida",
+      "page": 34,
+      "result": "The argument of book 1, set in italics and badly recognised. Found: Junony, Junonie, Jowiszem, Jowisz, Wenus, and \"IV en us\" by the tolerant search. Not found: \"TVe* nery\" (Wenery, cut over two lines with wrong letters)."
+    },
+    {
+      "volume": "eneida",
+      "page": 46,
+      "result": "Read in full (Wenus before Jowisz, book 1). The one naming phrase, \"Oyciec bogów i ludzi\", is found. Not searched: the addresses \"panie\" and \"luba córko\"."
+    },
+    {
+      "volume": "eneida",
+      "page": 196,
+      "result": "The argument of book 6. Not found: \"A poili n a\" (Apollina, broken into four pieces by the recognition). \"Plutona\" is named, but he is not among the Roman fourteen."
+    },
+    {
+      "volume": "eneida",
+      "page": 285,
+      "result": "Read in full (the forge, book 8). All mentions found, also \"ogniowładca\" twice, added after it was seen here. Not searched: \"z boginią\" (Wenus)."
+    },
+    {
+      "volume": "eneida",
+      "page": 333,
+      "result": "Read in full (the council, book 10). Missed at first: \"Oycicc bogów\" (a recognition error), added to the variants. \"Jowifz\" is found by the tolerant search."
+    }
+  ]
+}
