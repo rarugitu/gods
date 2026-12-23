@@ -2,6 +2,7 @@
 // addresses and draws sample citations for the check against page images.
 //
 //   node tools/sources/passages.ts schemes
+//   node tools/sources/passages.ts modes
 //   node tools/sources/passages.ts build <volume>… | --all   [--dry-run] [--root <folder>]
 //   node tools/sources/passages.ts verify [--complete]
 //   node tools/sources/passages.ts resolve <source> "<address>"
@@ -23,8 +24,10 @@ import {
   buildIndex,
   drawSamples,
   expectedText,
-  loadOverrides,
-  loadProfiles,
+  loadVolumeOverrides,
+  loadVolumeProfile,
+  profiledVolumes,
+  registeredModes,
   verifyPassages,
 } from "../lib/passages-build.ts";
 import {
@@ -45,6 +48,7 @@ import { loadSources } from "../lib/sources.ts";
 
 const USAGE = `usage:
   node tools/sources/passages.ts schemes
+  node tools/sources/passages.ts modes
   node tools/sources/passages.ts build <volume>… | --all   [--dry-run] [--root <folder>]
   node tools/sources/passages.ts verify [--complete]
   node tools/sources/passages.ts resolve <source> "<address>"
@@ -77,6 +81,14 @@ function schemes(): number {
   return 0;
 }
 
+/** The registered modes: what a profile can name. */
+function modes(): number {
+  for (const [key, names] of Object.entries(registeredModes())) {
+    console.log(`"${key}": ${names.join(", ")}`);
+  }
+  return 0;
+}
+
 function build(argv: string[]): number {
   const dryRun = flag(argv, "--dry-run");
   const all = flag(argv, "--all");
@@ -86,24 +98,30 @@ function build(argv: string[]): number {
       ? undefined
       : { root: resolvePath(root), libraryRoot: join(resolvePath(root), "library") };
   const library = options?.libraryRoot === undefined ? undefined : { root: options.libraryRoot };
-  const profiles = loadProfiles(options);
-  const overrides = loadOverrides(options).overrides;
+  // Each volume is built from its own profile and overrides, so a fault in
+  // the files of one volume does not stop the others.
+  const profiled = profiledVolumes(options);
   const stored = listVolumes(library).map((v) => v.id);
-  const wanted = all ? stored.filter((id) => profiles.volumes[id] !== undefined) : argv;
+  const wanted = all ? stored.filter((id) => profiled.includes(id)) : argv;
   if (wanted.length === 0) {
     console.error(USAGE);
     return 2;
   }
   let failed = 0;
   for (const id of wanted) {
-    const profile = profiles.volumes[id];
-    if (profile === undefined) {
-      console.error(`${id}: no profile in profiles.json`);
-      failed++;
-      continue;
-    }
     try {
-      const built = buildIndex(loadVolume(id, library), profile, profiles.people, overrides);
+      const profile = loadVolumeProfile(id, options);
+      if (profile === null) {
+        console.error(`${id}: no profile (profiles/${id}.json)`);
+        failed++;
+        continue;
+      }
+      const built = buildIndex(
+        loadVolume(id, library),
+        profile,
+        profile.people,
+        loadVolumeOverrides(id, options),
+      );
       const path = indexPath(id, options);
       const before = existsSync(path) ? readFileSync(path, "utf8") : null;
       const state = before === built.json ? "unchanged" : before === null ? "new" : "changed";
@@ -247,6 +265,8 @@ function main(argv: string[]): number {
   const [command, ...rest] = argv;
   try {
     switch (command) {
+      case "modes":
+        return modes();
       case "schemes":
         return schemes();
       case "build":

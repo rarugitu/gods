@@ -28,9 +28,12 @@ import {
   headHas,
   loadOverrides,
   loadProfiles,
+  loadVolumeOverrides,
+  loadVolumeProfile,
   pageFacts,
   parseOverrides,
-  parseProfiles,
+  parseVolumeProfile,
+  registeredModes,
   seededRandom,
   verifyPassages,
   verseLines,
@@ -497,14 +500,17 @@ test("building: what does not have the shape the profile states is refused", () 
   const profiles = loadProfiles(fixture);
   const volume = loadVolume("wiersze", { root: join(FIXTURE, "library") });
   const profile = profiles.volumes["wiersze"];
-  assert.ok(profile?.text !== undefined);
-  const text = profile.text;
+  const text = profile?.texts[0];
+  assert.ok(profile !== undefined && text !== undefined);
   // Three books expected, two found.
   assert.throws(
     () =>
       buildIndex(
         volume,
-        { ...profile, text: { ...text, books: [1, 3] } },
+        {
+          ...profile,
+          texts: [{ ...text, raw: { ...text.raw, books: [1, 3] } }],
+        },
         profiles.people,
         [],
       ),
@@ -575,64 +581,162 @@ test("overrides: each one must be used, must name a page that exists, and change
 });
 
 test("overrides and profiles: the files are checked when read", () => {
-  const good = { volume: "wiersze", reason: "r", seen: "s", page: 3, lines: 2 };
-  assert.equal(
-    parseOverrides({ format: 1, overrides: [good] }).overrides.length,
-    1,
+  const good = { reason: "r", seen: "s", page: 3, lines: 2 };
+  const file = (overrides: unknown[], format = 1): unknown => ({
+    format,
+    volume: "wiersze",
+    overrides,
+  });
+  const read = parseOverrides(file([good]), "wiersze.json");
+  assert.equal(read.volume, "wiersze");
+  // Every override of the file is of the file's volume.
+  assert.deepEqual(read.overrides, [{ volume: "wiersze", ...good }]);
+  assert.throws(
+    () => parseOverrides(file([{ ...good, volume: "strony" }]), "wiersze.json"),
+    /names volume "strony" in the file of "wiersze"/,
   );
   assert.throws(
-    () => parseOverrides({ format: 1, overrides: [{ ...good, seen: " " }] }),
+    () => parseOverrides(file([{ ...good, seen: " " }]), "wiersze.json"),
     /"seen" is missing/,
   );
   assert.throws(
     () =>
-      parseOverrides({
-        format: 1,
-        overrides: [{ ...good, reason: undefined }],
-      }),
+      parseOverrides(file([{ ...good, reason: undefined }]), "wiersze.json"),
     /"reason" is missing/,
   );
   assert.throws(
-    () => parseOverrides({ format: 1, overrides: [{ ...good, firstLine: 4 }] }),
+    () => parseOverrides(file([{ ...good, firstLine: 4 }]), "wiersze.json"),
     /exactly one of/,
   );
   assert.throws(
     () =>
-      parseOverrides({
-        format: 1,
-        overrides: [{ ...good, class: "X", lines: undefined }],
-      }),
+      parseOverrides(
+        file([{ ...good, class: "X", lines: undefined }]),
+        "wiersze.json",
+      ),
     /"class" must be E, S, V or P/,
   );
   assert.throws(
-    () => parseOverrides({ format: 2, overrides: [] }),
-    /expected \{"format": 1/,
+    () => parseOverrides(file([], 2), "wiersze.json"),
+    /wiersze\.json: expected \{"format": 1/,
   );
   assert.throws(
-    () => parseProfiles({ format: 2, people: {}, volumes: {} }),
+    () => parseOverrides({ format: 1, overrides: [] }, "wiersze.json"),
+    /"volume": "<id>"/,
+  );
+  // What a mode needs to be told and the two usual kinds cannot say.
+  assert.deepEqual(
+    parseOverrides(
+      file([{ page: 3, data: { first: [1, 6, 2] }, reason: "r", seen: "s" }]),
+      "wiersze.json",
+    ).overrides[0]?.data,
+    { first: [1, 6, 2] },
+  );
+
+  const text = {
+    source: "iliada",
+    pages: [1, 2],
+    books: [1, 1],
+    bookTitle: "Księga {n}",
+    separator: "prose",
+    numbers: "running-head",
+    runningHead: "lines-before",
+    translators: [],
+  };
+  const profile = (block: unknown, format = 1): unknown => ({
+    format,
+    volume: "x",
+    people: {},
+    parts: [],
+    text: block,
+  });
+  const parsed = parseVolumeProfile(profile(text), "x.json");
+  assert.equal(parsed.volume, "x");
+  assert.deepEqual(
+    parsed.profile.texts.map((t) => [t.source, t.layout]),
+    [["iliada", "books"]],
+  );
+  // "text" can be a list of blocks; a volume without text of a work has none.
+  assert.equal(
+    parseVolumeProfile(profile([text, text]), "x.json").profile.texts.length,
+    2,
+  );
+  assert.equal(
+    parseVolumeProfile(profile(undefined), "x.json").profile.texts.length,
+    0,
+  );
+  assert.throws(
+    () => parseVolumeProfile(profile(text, 2), "x.json"),
     PassagesError,
   );
   assert.throws(
-    () =>
-      parseProfiles({
-        format: 1,
-        people: {},
-        volumes: {
-          x: {
-            parts: [],
-            text: {
-              source: "iliada",
-              pages: [1, 2],
-              books: [1, 1],
-              bookTitle: "Księga {n}",
-              separator: "prose",
-              numbers: "running-head",
-              translators: [],
-            },
-          },
-        },
-      }),
+    () => parseVolumeProfile({ format: 1, parts: [] }, "x.json"),
+    /"volume" must be the volume id/,
+  );
+});
+
+test("modes: a profile names registered modes, and each mode checks its own options", () => {
+  assert.deepEqual(registeredModes(), {
+    layout: ["books"],
+    separator: ["notes-head", "prose", "prose-after-gap"],
+    numbers: ["margin", "printed-page", "running-head"],
+    runningHead: ["first-line", "lines-before"],
+  });
+  const text = {
+    source: "iliada",
+    pages: [1, 2],
+    books: [1, 1],
+    bookTitle: "Księga {n}",
+    separator: "prose",
+    numbers: "margin",
+    translators: [],
+  };
+  const read = (block: unknown): unknown =>
+    parseVolumeProfile(
+      { format: 1, volume: "x", parts: [], text: block },
+      "x.json",
+    );
+  read(text);
+  read({ ...text, marginEvery: 10 });
+  // A mode that is not registered: the message lists those that are.
+  assert.throws(
+    () => read({ ...text, numbers: "stanzas" }),
+    /x\.json: unknown "numbers" "stanzas" \(registered: margin, printed-page, running-head\)/,
+  );
+  assert.throws(
+    () => read({ ...text, separator: "chapters" }),
+    /unknown "separator" "chapters"/,
+  );
+  assert.throws(
+    () => read({ ...text, layout: "dictionary" }),
+    /unknown "layout" "dictionary" \(registered: books\)/,
+  );
+  // The options of a mode are checked by the mode.
+  assert.throws(
+    () => read({ ...text, numbers: "running-head" }),
     /"running-head" numbers need "runningHead"/,
+  );
+  assert.throws(
+    () => read({ ...text, numbers: "running-head", runningHead: "range" }),
+    /unknown "runningHead" "range" \(registered: first-line, lines-before\)/,
+  );
+  assert.throws(
+    () => read({ ...text, marginEvery: 0 }),
+    /"marginEvery" must be a whole number/,
+  );
+  assert.throws(
+    () => read({ ...text, separator: "notes-head" }),
+    /the separator "notes-head" needs "notesHead"/,
+  );
+  // A key that belongs to a mode the block does not use is a slip, not an
+  // option.
+  assert.throws(
+    () => read({ ...text, runningHead: "first-line" }),
+    /keys that neither the layout "books" nor the separator "prose" nor the numbers "margin" know: runningHead/,
+  );
+  assert.throws(
+    () => read([text, { ...text, books: "all" }]),
+    /x\.json, text block 2: "text" needs "pages" and "books"/,
   );
 });
 
@@ -762,31 +866,57 @@ test("verify fails when an index names pages that do not exist", () => {
   assert.deepEqual(result.byHand, []);
 });
 
-test("verify fails on an override that is not used, and on a profile without its volume", () => {
+test("verify fails on an override that is not used, and on overrides without a profile", () => {
   const root = copyOfFixture();
   const options = optionsAt(root);
-  const overridesPath = join(root, "overrides.json");
-  const overrides = JSON.parse(readFileSync(overridesPath, "utf8")) as {
-    overrides: unknown[];
-  };
-  overrides.overrides.push({
-    volume: "wiersze",
-    page: 2,
-    firstLine: 9,
-    reason: "r",
-    seen: "s",
-  });
-  overrides.overrides.push({
-    volume: "nieznany",
-    page: 2,
-    lines: 9,
-    reason: "r",
-    seen: "s",
-  });
-  writeFileSync(overridesPath, JSON.stringify(overrides));
+  const entry = { page: 2, reason: "r", seen: "s" };
+  writeFileSync(
+    join(root, "overrides", "wiersze.json"),
+    JSON.stringify({
+      format: 1,
+      volume: "wiersze",
+      overrides: [{ ...entry, firstLine: 9 }],
+    }),
+  );
+  writeFileSync(
+    join(root, "overrides", "nieznany.json"),
+    JSON.stringify({
+      format: 1,
+      volume: "nieznany",
+      overrides: [{ ...entry, lines: 9 }],
+    }),
+  );
   const problems = verifyPassages(options).problems.join("\n");
   assert.match(problems, /wiersze: .*1 override is not used by the build/);
   assert.match(problems, /overrides: volume "nieznany" has no profile/);
+});
+
+test("the files of one volume do not stop the others", () => {
+  const root = copyOfFixture();
+  const options = optionsAt(root);
+  // A profile that is not JSON, overrides under the wrong name.
+  writeFileSync(join(root, "profiles", "wiersze.json"), "{ half written");
+  cpSync(
+    join(root, "overrides", "strony.json"),
+    join(root, "overrides", "dwujezyczne.json"),
+  );
+  const result = verifyPassages(options);
+  assert.equal(result.problems.length, 2);
+  assert.match(
+    result.problems.join("\n"),
+    /wiersze: .*wiersze\.json: cannot be read as JSON/,
+  );
+  assert.match(
+    result.problems.join("\n"),
+    /dwujezyczne: .*the overrides are of volume "strony", the file is named after "dwujezyczne"/,
+  );
+  assert.deepEqual(result.verified, ["strony"]);
+  // Read one at a time, the files of a sound volume are still there.
+  assert.ok(loadVolumeProfile("strony", options) !== null);
+  assert.equal(loadVolumeOverrides("strony", options).length, 1);
+  assert.equal(loadVolumeProfile("tylko-w-planie", options), null);
+  assert.deepEqual(loadVolumeOverrides("wiersze", options), []);
+  assert.throws(() => loadProfiles(options), /cannot be read as JSON/);
 });
 
 test("sample draws are repeatable and spread over the books", () => {

@@ -8,17 +8,26 @@ A citation on the site names a source and a passage (`iliada`, `1.22–47`). Thi
 
 ```
 sources/
-  PASSAGES.md              this file
+  PASSAGES.md                  this file
   passages/
-    schemes.json           how each of the 25 sources is cited (written by hand)
-    profiles.json          the shape of each indexed volume (written by hand)
-    overrides.json         corrections, each one justified by a page image (written by hand)
-    index/<volume>.json    the page index of a volume (built by the script, never edited)
+    schemes.json               how each of the 25 sources is cited (written by hand)
+    profiles/<volume>.json     the shape of one indexed volume (written by hand)
+    overrides/<volume>.json    its corrections, each justified by a page image (written by hand)
+    index/<volume>.json        the page index of a volume (built by the script, never edited)
+    checks/<source>.md         the sample check of a source (new checks go here)
 tools/
-  lib/passages.ts          addresses, indexes, resolving, checking a citation
-  lib/passages-build.ts    building and verifying the indexes, sample draws
-  sources/passages.ts      the commands
+  lib/passages.ts              addresses, indexes, resolving, checking a citation
+  lib/passages-build.ts        the core of the build; verifying the indexes; sample draws
+  lib/passages-pages.ts        what the build knows about a page; lines of verse
+  lib/passages-fit.ts          fitting read numbers and counted lines together
+  lib/passages-modes/          one module per layout, separator, numbering mode, running head
+    types.ts                   what a mode is
+    registry.ts                the list of modes: one line per mode
+    testing.ts                 a build context for the unit tests of a mode
+  sources/passages.ts          the commands
 ```
+
+Profiles, overrides and indexes are **one file per volume**, and every mode is a module of its own, so that several people can index different volumes at the same time without editing the same file. The files that are shared are `schemes.json`, `passages-modes/registry.ts` and this document; see [Working side by side](#working-side-by-side).
 
 State on 2026-12-23: all 25 sources have a scheme, 5 of them confirmed against page images and 20 provisional. The eight Polona volumes are indexed. The Internet Archive volumes arrived in the library while this was being built and are **not indexed yet**; the procedure for them is in [Indexing a new volume](#indexing-a-new-volume).
 
@@ -86,7 +95,7 @@ The display forms come from `formatAddress(source, address, "en" | "pl")`: `Ilia
 
 ## The page index
 
-`passages/index/<volume>.json` says what stands on each scan page of one volume. It is built from the stored text, `profiles.json` and `overrides.json`, and from nothing else: building twice gives the same bytes, and `verify` fails if the stored file is not what the build gives.
+`passages/index/<volume>.json` says what stands on each scan page of one volume. It is built from the stored text, the volume's profile and its overrides, and from nothing else: building twice gives the same bytes, and `verify` fails if the stored file is not what the build gives.
 
 ```json
 {
@@ -124,6 +133,7 @@ Part ids made by the build: `book-<n>`, `book-<n>-original`, `argument-<n>`, `no
 
 ```
 node tools/sources/passages.ts schemes
+node tools/sources/passages.ts modes
 node tools/sources/passages.ts build <volume>… | --all   [--dry-run] [--root <folder>]
 node tools/sources/passages.ts verify [--complete]
 node tools/sources/passages.ts resolve <source> "<address>"
@@ -134,6 +144,7 @@ node tools/sources/passages.ts sample <source> [--seed 20261223] [--count 10] [-
 
 Exit status 0 means yes (built, in order, found, citation right); 1 means a finding (problems, not found, mismatch, cannot be checked); 2 means the command was not understood.
 
+- `modes` lists the registered modes, the names a profile can use.
 - `build` writes the index of each named volume and prints the build report: every override used, every number that was read but not used, every stretch that is counted or estimated, every break. `--dry-run` prints the report and writes nothing. Read the report; it is the list of places worth a look at the page.
 - `verify` checks the schemes (every example parses and reads back, provisional schemes say what to confirm), rebuilds every index in memory and compares it with the stored file byte for byte, checks every index against itself (pages exist, parts do not overlap, lines run on from page to page except at recorded breaks, books fit the scheme), and reports overrides that the build did not use. It lists stored volumes without an index; with `--complete` that is a failure too.
 - `resolve iliada "1.567"` gives volume, scan page, printed page, what the page holds and the translator.
@@ -141,7 +152,7 @@ Exit status 0 means yes (built, in order, found, citation right); 1 means a find
 - `check iliada 1.567 iliada-1 45` answers `mismatch: iliada 1.567 sits on scan page 46 (printed 25) of iliada-1, not on scan page 45, which holds iliada 1.541–566`. For a volume without an index the answer is `unchecked: cannot be checked: volume iliad-1 is not indexed`.
 - `sample` draws citations for the check against page images. The draw depends only on the seed and the indexes, spreads over the books, and prints for each sample the line of stored text that should be found on the image.
 
-The unit tests are `tests/unit/passages.test.ts` and `tests/unit/passages-build.test.ts`; they run on made-up volumes in `tests/unit/fixtures/passages/` and need no network. The fixture holds built indexes too, and a test fails when they are not what the build gives. After a change to the build that is meant to change them, rebuild them with `node tools/sources/passages.ts build --all --root tests/unit/fixtures/passages` and read the difference before keeping it.
+The unit tests are `tests/unit/passages.test.ts`, `tests/unit/passages-build.test.ts` and `tests/unit/passages-modes.test.ts`; they run on made-up volumes in `tests/unit/fixtures/passages/` and on pages written out in the tests, and need no network. The fixture holds built indexes too, and a test fails when they are not what the build gives. After a change to the build that is meant to change them, rebuild them with `node tools/sources/passages.ts build --all --root tests/unit/fixtures/passages` and read the difference before keeping it.
 
 ### From code
 
@@ -160,22 +171,53 @@ checkCitation({ source, passage, volume, page });   // { status: "ok" | "mismatc
 
 ## How an index is built
 
-The build reads the stored text of a volume page by page. What it needs to be told is in the volume's **profile**; what it gets wrong is corrected by an **override**.
+The build reads the stored text of a volume page by page. What it needs to be told is in the volume's **profile**; how the text is laid out and numbered is the work of **modes**; what the build gets wrong is corrected by an **override**.
 
 ### Profiles
 
-`profiles.json` has one entry per indexed volume:
+`profiles/<volume>.json`, one file per indexed volume:
 
+```json
+{
+  "format": 1,
+  "volume": "przemiany-1",
+  "people": { "kicinski": "B. Kiciński" },
+  "parts": [
+    { "id": "life-of-ovid", "kind": "notes", "role": "essay", "title": "O życiu i pismach P. Owidiusza Nazona", "pages": [12, 32], "head": "PISMACH" }
+  ],
+  "text": {
+    "source": "przemiany", "pages": [52, 411], "books": [1, 5], "bookTitle": "Księga {n}",
+    "separator": "notes-head", "notesHead": "PRZYPISY",
+    "numbers": "margin",
+    "sides": { "translation": "pl", "original": "la" },
+    "translators": [{ "books": [1, 5], "by": "kicinski" }],
+    "notes": { "title": "Przypisy do księgi {n}" }
+  }
+}
+```
+
+- `volume` must be the name of the file.
+- `people`: the names behind the keys this profile uses in `translators` and `by`. Each profile lists its own; the same key must mean the same person in every profile.
 - `parts`: the parts a person has to name, with their scan pages: title pages, prefaces, essays, glossaries. Each can give a `head`, a word of its heading; the build fails unless that word stands at the top of the part's first page, so a profile cannot drift from the text unnoticed.
-- `text`: where the books of the work are and how they are laid out.
-  - `source`, `pages` (first and last scan page of the books), `books` (first and last book number), `bookTitle`.
-  - `separator`: what stands between two books. `prose-after-gap`: a half title and a page of prose, the argument (Iliada, Odyseja, Eneida). `prose`: prose pages without a half title. `notes-head`: pages of notes with a word in their running head, given as `notesHead` (Przemiany: `PRZYPISY`).
-  - `numbers`: where the numbers of the address are. `running-head`: a line number in the head of each page, with `runningHead` saying what it means, `first-line` or `lines-before`. `margin`: a number at the end of every fifth line. `printed-page`: no line numbers; the address ends in the printed page.
-  - `sides`: for a volume with the original facing the translation, the language tag of each side (`{ "translation": "pl", "original": "la" }`). Pages are told apart by the `lang` of their markers.
-  - `translators`: who translated which books. `argument`, `notes`: titles of the parts before and after each book.
-- `people`: the names behind the keys used in `translators` and `by`.
+- `text`: one block, or a list of blocks, each for text of one listed work (`source`). A volume without such text has none (`iliada-3`). A block names its `layout`; without one it is `books`. Every other key belongs to the layout and to the modes it uses, and a key that none of them knows is refused.
 
-The build fails when it does not find exactly the books the profile states. It never guesses a book that is not there.
+### Modes
+
+A mode is one way a volume can be laid out or numbered. `node tools/sources/passages.ts modes` lists the registered ones.
+
+| Kind | Key in the block | Registered | What it does |
+| --- | --- | --- | --- |
+| layout | `layout` | `books` | turns the block into parts of the index |
+| separator | `separator` | `prose-after-gap`, `prose`, `notes-head` | finds where the books start |
+| numbering | `numbers` | `running-head`, `margin`, `printed-page` | gives the pages of a book their numbers |
+| running head | `runningHead` | `first-line`, `lines-before` | says what the number in a head means |
+
+The layout **`books`** is for a work in numbered books that follow one another. Its keys: `pages` (first and last scan page of the books), `books` (first and last book number), `bookTitle`, `separator`, `numbers`, `translators` (who translated which books), and optionally `sides` (the language tag of each side where the original faces the translation; pages are told apart by the `lang` of their markers and by their alternation), `argument` and `notes` (titles of the parts before and after each book). It fails when it does not find exactly the books the profile states; it never guesses a book that is not there.
+
+- Separators. `prose-after-gap`: a half title and one page of prose, the argument (Iliada, Odyseja, Eneida). `prose`: prose pages without a half title. `notes-head`: pages of notes with a word in their running head, given as `notesHead` (Przemiany: `PRZYPISY`).
+- Numbering. `running-head`: a line number in the head of each page; `runningHead` names the reader that says what it means, `first-line` or `lines-before`. `margin`: a number at the end of every fifth line (`marginEvery` for another step). `printed-page`: no line numbers; the address ends in the printed page.
+
+How to write a new one is in [Adding a mode](#adding-a-mode).
 
 ### Printed page numbers
 
@@ -194,14 +236,15 @@ A page that is `read` or `counted` is exact as far as the stored text can tell. 
 
 ### Overrides
 
-`overrides.json` holds corrections. Each names a volume and one of:
+`overrides/<volume>.json` holds the corrections of one volume: `{ "format": 1, "volume": "<id>", "overrides": [ … ] }`. Each override is one of:
 
 - `printed`: `{ from, to, first, style }`, the printed numbers of a run of scan pages (`first: null`: they carry none);
 - `page` with `class`: `E` empty, `S` short, `V` verse, `P` prose;
-- `page` with `firstLine`: the number of the first line of the page;
-- `page` with `lines`: how many line numbers the page takes up.
+- `page` with `firstLine`: the first number of the page;
+- `page` with `lines`: how many numbers the page takes up;
+- `page` with `data`: anything else a mode needs to be told about the page. The mode that reads it says in its module what it means.
 
-Each must give `reason`, what the page shows, and `seen`, which page image was looked at and when. **An override is written only after looking at the page image**, never from the stored text alone and never from memory of the work. `verify` fails on an override that the build does not use, so a correction cannot outlive its cause.
+Each must give `reason`, what the page shows, and `seen`, which page image was looked at and when. **An override is written only after looking at the page image**, never from the stored text alone and never from memory of the work. The build fails on an override that it did not use, so a correction cannot outlive its cause.
 
 Fourteen overrides are in force, all seen on 2026-12-23:
 
@@ -313,20 +356,96 @@ These nine, and the pages behind the overrides, were chosen or drawn for the pur
 
 ## Indexing a new volume
 
-For a volume that has just been fetched into the library. Work on one volume at a time.
+For a volume that has just been fetched into the library. Work on one volume at a time. The files you write are your volume's own: `profiles/<volume>.json`, `overrides/<volume>.json`, `index/<volume>.json` (built), and `checks/<source>.md`.
 
 1. **Read the volume.** Page through `library/<volume>/text.txt` and note: where the front matter ends, where each book or part begins and what its first page looks like, where the address numbers stand (running head, margin, inside the text), which pages are notes, and which language each page has in its marker. Look at a few page images to see what the recognition dropped: `node tools/sources/page-image.ts <volume> <scan page> <file.jpg>`. Fetch images one at a time, with pauses.
-2. **Settle the scheme.** Compare what you see with the source's entry in `schemes.json`. If the book does not match it, change the scheme and say why in `basis`; do not bend the book to the scheme. Work through the `toConfirm` list of the entry.
-3. **Write the profile** in `profiles.json`: the named parts with a `head` word each, and the `text` block. Add translators and editors to `people` only as the book names them.
-4. **Build without writing**: `node tools/sources/passages.ts build <volume> --dry-run`. A failure says what the text did not match. Read the whole report.
-5. **Look at the page behind every doubt.** Each break, each estimated stretch with a large error, each firm-looking number that was not used. If the page shows that the build is wrong, add an override with `reason` and `seen`. If the same fault shows on many pages, the build needs a fix and a test, not twenty overrides.
-6. **Build, then verify**: `build <volume>`, `verify`.
-7. **Sample check.** `sample <source> --seed 20261223`; fetch and look at the image of each sample; if one is wrong, fix the index or the build, never the sample, and draw again with the same seed. Add the table to this file and set the scheme to `confirmed` when ten are right and its `toConfirm` list is empty.
-8. Check a few pages the other way round with `page <volume> <scan page>`.
+2. **Settle the scheme.** Compare what you see with the source's entry in `schemes.json` and work through its `toConfirm` list. If the book does not match the scheme, the scheme must change; do not bend the book to it. `schemes.json` is shared: see [Working side by side](#working-side-by-side).
+3. **Choose the modes.** `node tools/sources/passages.ts modes` lists them. If the registered ones do not fit the volume, write the mode first: [Adding a mode](#adding-a-mode). If the volume cannot be built from its text at all, write a [hand index](#hand-indexes-and-dictionaries) and skip to step 8.
+4. **Write the profile**, `profiles/<volume>.json`: `volume`, `people` (only as the book names them), the named parts with a `head` word each, and the `text` block or blocks.
+5. **Build without writing**: `node tools/sources/passages.ts build <volume> --dry-run`. A failure says what the text did not match. Read the whole report.
+6. **Look at the page behind every doubt.** Each break, each estimated stretch with a large error, each firm-looking number that was not used. If the page shows that the build is wrong, add an override to `overrides/<volume>.json` with `reason` and `seen`. If the same fault shows on many pages, the mode needs a fix and a test, not twenty overrides.
+7. **Build, then verify**: `build <volume>`, then `verify`. `verify` reports a fault in one volume's files as a problem of that volume and still checks the others.
+8. **Sample check.** `sample <source> --seed 20261223`; fetch and look at the image of each sample; if one is wrong, fix the index or the mode, never the sample, and draw again with the same seed. Write the table to `checks/<source>.md` with the columns of the tables above (address, volume, scan page, printed, verdict, note), the seed, the day, and what the volume showed that the next person should know. The scheme can be set to `confirmed` when ten are right and its `toConfirm` list is empty.
+9. Check a few pages the other way round with `page <volume> <scan page>`.
+
+### Adding a mode
+
+A mode is a module in `tools/lib/passages-modes/` that exports one object, and one entry in `registry.ts`. The core of the build needs no change, and should get none: if a mode cannot do its work through the interface below, say so to whoever coordinates, because the core is shared.
+
+Which kind to write:
+
+- The work is in numbered books and only the numbers stand somewhere new: a **numbering mode** (`numbering-<name>.ts`), used with the layout `books`.
+- Lines of verse with one number in the running head, printed in a new form: a **head reader** (`head-<name>.ts`), used with `"numbers": "running-head"`.
+- The books are told apart by something new: a **separator** (`separator-<name>.ts`).
+- The volume is not a row of numbered books (several works, chapters with sections, stanzas of many poems, a dictionary): a **layout** (`layout-<name>.ts`), which builds the parts itself and may use the registered separators and numbering modes through `context.modes`.
+
+The interface is `passages-modes/types.ts`; read it, it is short. In brief:
+
+- Every mode has a `name`, which is what profiles write, and a `read(raw, at, modes)` that checks the mode's own options and returns the object that does the work. `raw` is the whole "text" block as written. `read` throws a `PassagesError` that starts with `at` and says what is wrong; it runs when the profile is loaded and again at every build. Separators and numbering modes list their option keys in `keys`, so that the layout can refuse keys nobody knows.
+- **What a mode receives**: a `BuildContext`.
+  - `pages`: every scan page of the volume, each with `index`, `printed` (the scan library's label, unchecked), `lang` and `text`.
+  - `facts`: the same pages as lines, with the count of lines of running text and the class (`E`, `S`, `V`, `P`), class overrides applied.
+  - `printed(page)`: the printed number of a scan page as the index will have it, checked against the heads.
+  - `override(page, "firstLine" | "lines")` and `overrideData(page)`: the overrides of a page. Asking marks one as used.
+  - `report(line)`: a line for the build report.
+  - `modes`: the other registered modes, by name.
+- **What a numbering mode returns** for the pages of one division on one side: `spans`, `[scan page, first, last]` for every page that holds text, where first and last are numbers of the last level of the address; and the honesty flags, under the names they have in the index: `counted` (pages whose numbers follow by counting from a page where one was read), `estimated` with `maxError` (pages whose numbers are an estimate, and by how much at most), `breaks` (`[scan page, step]` where the printed numbering itself breaks). **Never return a number as read or counted that is a guess.** Mark it estimated, or fail with a message that says which pages to look at.
+- **What a separator returns**: the starts of the divisions (first page of text, and the pages of prose before it, if any) and the runs of pages of notes.
+- **What a layout returns**: finished parts of the index, of kind `text` (with `source`, `division`, `work` where the source has several, `side`, `translator`, `spans` and the flags, or `entries` and `partial`) and of kind `notes`. The core checks `translator` and `by` against the profile's `people`, refuses two parts with one id, sorts the parts and writes the index. `verify` then holds the index to the rules of every index: pages exist, spans lie inside their part and run on from page to page except at recorded breaks, divisions fit the scheme.
+- A mode imports from `types.ts`, `../passages-pages.ts` (lines, classes, heads, lines of verse), `../passages-fit.ts` (fitting read numbers and counts), `../passages.ts` and `../library.ts`. It never imports `../passages-build.ts` or `registry.ts`. Modes that number lines of verse share `line-fit.ts`: give it a function that says what a page reads about its first line, and it counts, fits, applies the overrides and reports.
+- The module's opening comment is the mode's documentation: what layout of a page it is for, its options, what its `data` overrides mean. This file only lists the modes.
+
+Steps:
+
+1. Write `tools/lib/passages-modes/<kind>-<name>.ts`. Start from the registered mode that is closest.
+2. **Test it before it touches a real volume**, in `tests/unit/passages-modes-<name>.test.ts`. `testing.ts` gives `testPages(texts)` and `testContext(pages, options)`: a context over a few pages written out in the test, with overrides by page, and with `reports` and `asked` to assert on. Write pages that show what the mode is for and what goes wrong in recognised text: a misread number, a lost line, a note at the foot, a break. `tests/unit/passages-modes.test.ts` has an example for every registered mode, and one that tries a new numbering mode through the layout before it is registered.
+3. Add the import and the entry to `registry.ts`: one line each, in alphabetical order, the entry with a comment at its end (the comment keeps the list one entry per line when the file is formatted).
+4. `node tools/sources/passages.ts modes` now lists it; profiles can name it.
+5. Before you finish: `node tools/sources/passages.ts verify` (the indexes of all other volumes must come out unchanged), `node --test "tests/unit/passages*.test.ts"`, `npx tsc --noEmit`, `npx eslint` and `npx prettier --check` on your files.
+
+A change to a registered mode changes every volume that uses it. `verify` shows which stored indexes no longer match; a change that alters an index someone else checked against page images is not yours to keep without their sample check being repeated.
+
+### Hand indexes and dictionaries
+
+Where the stored text gives nothing to build from (no recognised text, or recognition too poor to trust), the index is written by hand from page images: `index/<volume>.json` with `"text": null`, and **no profile** for the volume. `verify` does not rebuild it; it checks it against the rules of every index and lists it as written by hand. Nothing else guards it, so every entry must be right when it is written, and `checks/<source>.md` must say which page images stand behind it.
+
+```json
+{
+  "format": 1,
+  "volume": "smith-1",
+  "text": null,
+  "pageCount": 1117,
+  "printed": [{ "from": 19, "to": 1116, "first": 1, "style": "arabic" }],
+  "people": {},
+  "parts": [
+    { "id": "preface", "kind": "notes", "title": "Preface", "pages": [9, 14], "role": "preface" },
+    { "id": "entries", "kind": "text", "title": "Dictionary", "pages": [19, 1116], "source": "smith",
+      "entries": { "Achilles": [27, 28], "Aeneas": [48, 49, 50] }, "partial": true }
+  ]
+}
+```
+
+(The numbers in this example are made up; they show the form.)
+
+- `pageCount` is the number of scan pages of the stored volume, or of the scan if the volume has no stored text.
+- `printed` lists only runs that were seen on page images.
+- A part of text cited by line, section or page has `spans`, as in a built index; list only the pages that were looked at. Pages that are not listed cannot be resolved, which is the honest state.
+- A dictionary part has `entries`: the headword as the scheme writes it, and every scan page the entry stands on. `"partial": true` says that only some entries are listed: a citation of a headword that is missing is then answered "cannot be checked", not "wrong". Without `partial`, a missing headword is a mismatch, so leave it out only when every entry of the pages is listed.
+- A dictionary whose text is good enough can instead get a layout that reads the headwords from the text; the index then has `text` set and is rebuilt like any other.
+
+### Working side by side
+
+Three kinds of file are shared by everyone who indexes, and need care:
+
+- `passages-modes/registry.ts`: add your lines in alphabetical order and touch no others.
+- `schemes.json`: do not edit it while others are indexing. Write what must change (status, `basis`, `toConfirm`, a work that is missing) at the top of your `checks/<source>.md`, and the coordinator applies it. Work ids and names are also read by `content/data/sources.yaml`.
+- This document: the description of a mode lives in its module, the check of a source in `checks/<source>.md`. Neither needs an edit here.
+
+The shared helpers (`passages-pages.ts`, `passages-fit.ts`, `line-fit.ts`) and the registered modes are used by volumes that are already checked. If one of them does not do what your volume needs, write your own beside it rather than changing it.
 
 ### What the build can and cannot do today
 
-The build knows three ways of numbering (`running-head` with one number, `margin`, `printed-page`) and three ways of telling books apart. That covers the Polish editions. The Internet Archive volumes need more, and **none of it is written yet**. What was seen in their stored text on 2026-12-23, without checking page images:
+The registered modes are one layout (`books`), three ways of numbering (`running-head` with one number, `margin`, `printed-page`) and three ways of telling books apart. That covers the Polish editions. The Internet Archive volumes need more, and **none of it is written yet**. What was seen in their stored text on 2026-12-23, without checking page images:
 
 - **Loeb volumes with verse** (`iliad`, `odyssey`, `hesiod-hymns`, `aeneid`, `fasti`, `metamorphoses`): the original on left-hand pages (`lang=grc` or `la`) with line numbers at line ends, the English prose on right-hand pages. The original side is close to what `margin` with `sides` does today. The English side cannot be counted, because it is prose. Its range comes either from the running head where it prints one ("THE ILIAD, I. 146-172") or from the page it faces (Metamorphoses prints only "METAMORPHOSES BOOK I"). This needs a new way of numbering that reads a **range** from the head, with roman book numbers, and a rule that a translation page takes the range of the original page beside it. Greek text is often recognised badly; count lines, do not read them. Notes at the foot of both pages must be cut off: they are not text of the work.
 - **Loeb volumes with prose** (`apollodorus`, `livy`, `plutarch`): the head of the English page gives book, chapter and sections ("THE LIBRARY, I. vu. 2--4", "BOOK I. iv. 9-v. 5"). Roman numerals are misread ("vu" for "vii"), so a chain of heads must be fitted the way line numbers are, and a head can span two chapters. The last level of a span is then a section, and one section can run over two pages: `verify` already allows the last unit of a page to open the next. Frazer's notes fill half of many pages of Apollodorus.
@@ -335,6 +454,6 @@ The build knows three ways of numbering (`running-head` with one number, `margin
 - **Printed pages** (`saxo`): `printed-page` works once the nine books are found; the one head looked at ("SAXO GRAMMATICUS", misread) names no book.
 - **Dictionary** (`smith`): entries open with the headword in capitals. With about 3,700 pages in two columns, index the entries that are cited, as a hand index with `"partial": true`.
 
-A new way of numbering belongs in `tools/lib/passages-build.ts`, with fixture pages and tests in `tests/unit/`, before it is used on a real volume. Where a volume resists, write a **hand index**: an index file with `"text": null`, made by looking at page images, with the parts and spans or entries that are needed. `verify` checks it for consistency and lists it as written by hand. It is not rebuilt, so every entry in it must be right when it is written.
+Each of these is a mode to write ([Adding a mode](#adding-a-mode)), with tests, before it is used on a real volume. Where a volume resists, write a [hand index](#hand-indexes-and-dictionaries).
 
 Until a volume is indexed, citations into it cannot be checked. The tooling says exactly that, and nothing should read it as a pass.

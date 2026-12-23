@@ -1,11 +1,20 @@
 // Builds the page index of a volume (sources/passages/index/<volume>.json)
 // from its stored text, and verifies the stored indexes.
 //
-//   sources/passages/profiles.json   what each volume contains and how its
-//                                    pages are laid out (written by hand)
-//   sources/passages/overrides.json  corrections where the recognition of a
-//                                    page failed (written by hand, each one
-//                                    justified by a page image)
+//   sources/passages/profiles/<volume>.json   what the volume contains and
+//                                             how its pages are laid out
+//   sources/passages/overrides/<volume>.json  corrections where the
+//                                             recognition of a page failed,
+//                                             each justified by a page image
+//
+// Both are written by hand, one file per volume, so that people who index
+// different volumes never edit the same file.
+//
+// How a volume is laid out and numbered is the business of the modes in
+// passages-modes/: this file hands them the pages and puts together what
+// they return. A new layout, separator, numbering or running head is a new
+// module there and one entry in passages-modes/registry.ts; this file needs
+// no change for it.
 //
 // The build is deterministic: the same text, profile and overrides give the
 // same index, byte for byte. `verifyPassages` fails when a stored index is
@@ -17,6 +26,10 @@ import { join } from "node:path";
 
 import { TEXT_NAME, listVolumes, loadVolume, stableJson } from "./library.ts";
 import type { LibraryOptions, Page, Volume } from "./library.ts";
+import { DEFAULT_LAYOUT, MODES } from "./passages-modes/registry.ts";
+import type { BuildContext } from "./passages-modes/types.ts";
+import { headOfPageHas, pageFacts, verseLines } from "./passages-pages.ts";
+import type { PageClass, PageFacts } from "./passages-pages.ts";
 import {
   INDEX_FOLDER,
   INDEX_FORMAT,
@@ -42,8 +55,15 @@ import type {
   VolumeIndex,
 } from "./passages.ts";
 
-export const PROFILES_NAME = "profiles.json";
-export const OVERRIDES_NAME = "overrides.json";
+// The helpers that the modes share are part of this module's face too.
+export { fitLines } from "./passages-fit.ts";
+export type { FitPage, FitResult, FittedPage } from "./passages-fit.ts";
+export { registeredModes } from "./passages-modes/registry.ts";
+export { headHas, pageFacts, verseLines } from "./passages-pages.ts";
+export type { PageClass, PageFacts, VerseLine } from "./passages-pages.ts";
+
+export const PROFILES_FOLDER = "profiles";
+export const OVERRIDES_FOLDER = "overrides";
 export const PROFILES_FORMAT = 1;
 export const OVERRIDES_FORMAT = 1;
 
@@ -65,67 +85,33 @@ export interface ProfilePart {
   head?: string;
 }
 
-export interface TextProfile {
+/**
+ * One "text" block of a profile: text of a listed work, and the layout that
+ * knows how to find and number it. All keys but these two belong to the
+ * layout and to the modes it uses (passages-modes/), which check them.
+ */
+export interface TextBlock {
   source: string;
-  /** The scan pages that hold the books: from the first to the last. */
-  pages: [number, number];
-  /** Number of the first and of the last book in the volume. */
-  books: [number, number];
-  /** Title of a book part; `{n}` is the number of the book. */
-  bookTitle: string;
-  /**
-   * What stands between two books.
-   * - `prose-after-gap`: a half title, then one page of prose (the argument).
-   *   A book starts on the page after a prose page that follows a blank or
-   *   nearly blank page.
-   * - `prose`: one or more pages of prose (the argument), with no half title.
-   * - `notes-head`: pages of notes, known by a word in their running head.
-   */
-  separator: "prose-after-gap" | "prose" | "notes-head";
-  /**
-   * Where the numbers of the address are printed.
-   * - `running-head`: the head of each page gives a line number ("W. 256"):
-   *   see `runningHead`.
-   * - `margin`: every fifth (or `marginEvery`th) line has its number at the
-   *   end of the line.
-   * - `printed-page`: no line numbers; the address is book and printed page.
-   */
-  numbers: "running-head" | "margin" | "printed-page";
-  marginEvery?: number;
-  /**
-   * For `running-head`: what the number in the head is. `first-line`: the
-   * number of the first line of the page. `lines-before`: the number of
-   * lines before the page, so the page starts one line later.
-   */
-  runningHead?: "first-line" | "lines-before";
-  /** For `notes-head`: the word in the running head of the notes pages. */
-  notesHead?: string;
-  /**
-   * For a volume with the original facing the translation: the language tag
-   * of each side.
-   */
-  sides?: { translation: string; original: string };
-  /** Who translated which books. */
-  translators: { books: [number, number]; by: string }[];
-  /** The prose pages before each book. `{n}` is the number of the book. */
-  argument?: { title: string; by?: string };
-  /** The notes after each book (`notes-head`). */
-  notes?: { title: string; by?: string };
+  layout: string;
+  /** The block as written, with every key. */
+  raw: Record<string, unknown>;
 }
 
 export interface VolumeProfile {
+  /** Names of the translators and authors this profile names, by key. */
+  people: Record<string, string>;
   parts: ProfilePart[];
-  text?: TextProfile;
+  /** The "text" of the profile: one block, or a list of blocks. */
+  texts: TextBlock[];
 }
 
+/** All profiles of a folder, read together. */
 export interface ProfilesFile {
   format: number;
-  /** Names of translators and authors, by key. */
+  /** The people of all profiles. A key means the same person everywhere. */
   people: Record<string, string>;
   volumes: Record<string, VolumeProfile>;
 }
-
-export type PageClass = "E" | "S" | "V" | "P";
 
 /**
  * One correction. `reason` says what the page shows; `seen` says what was
@@ -141,9 +127,17 @@ export interface Override {
   class?: PageClass;
   /** Sets the number of the first line of the page. */
   firstLine?: number;
-  /** Sets the number of lines of the work on the page. */
+  /** Sets how many numbers the page takes up. */
   lines?: number;
-  /** Sets the printed numbers of a run of scan pages; `first: null`: none. */
+  /**
+   * For a numbering mode that needs to be told something else about the
+   * page. The mode that reads it says what it means.
+   */
+  data?: unknown;
+  /**
+   * Sets the printed numbers of a run of scan pages: scan page `from`
+   * carries `first`. `first: null` says that the pages carry none.
+   */
   printed?: {
     from: number;
     to: number;
@@ -155,6 +149,11 @@ export interface Override {
 export interface OverridesFile {
   format: number;
   overrides: Override[];
+}
+
+/** One file of overrides: those of one volume. */
+export interface VolumeOverridesFile extends OverridesFile {
+  volume: string;
 }
 
 function isRecord(value: unknown): value is Record<string, unknown> {
@@ -212,179 +211,100 @@ function parseProfilePart(raw: unknown, at: string): ProfilePart {
   return part;
 }
 
-function parseTextProfile(raw: unknown, at: string): TextProfile {
+function parseTextBlock(raw: unknown, at: string): TextBlock {
   if (!isRecord(raw) || typeof raw["source"] !== "string") {
     throw new PassagesError(`${at}: "text" needs a "source"`);
   }
-  if (!pair(raw["pages"]) || !pair(raw["books"])) {
-    throw new PassagesError(
-      `${at}: "text" needs "pages" and "books" as [first, last]`,
-    );
-  }
-  if (typeof raw["bookTitle"] !== "string") {
-    throw new PassagesError(`${at}: "text" needs a "bookTitle"`);
-  }
-  const separator = raw["separator"];
-  if (
-    separator !== "prose-after-gap" &&
-    separator !== "prose" &&
-    separator !== "notes-head"
-  ) {
-    throw new PassagesError(
-      `${at}: unknown "separator" ${JSON.stringify(separator)}`,
-    );
-  }
-  const numbers = raw["numbers"];
-  if (
-    numbers !== "running-head" &&
-    numbers !== "margin" &&
-    numbers !== "printed-page"
-  ) {
-    throw new PassagesError(
-      `${at}: unknown "numbers" ${JSON.stringify(numbers)}`,
-    );
-  }
-  const translators = raw["translators"];
-  if (
-    !Array.isArray(translators) ||
-    !translators.every(
-      (t) => isRecord(t) && pair(t["books"]) && typeof t["by"] === "string",
-    )
-  ) {
-    throw new PassagesError(
-      `${at}: "translators" must be a list of {"books": [first, last], "by"}`,
-    );
-  }
-  const text: TextProfile = {
-    source: raw["source"],
-    pages: raw["pages"],
-    books: raw["books"],
-    bookTitle: raw["bookTitle"],
-    separator,
-    numbers,
-    translators: translators as TextProfile["translators"],
-  };
-  if (raw["marginEvery"] !== undefined) {
-    if (!isWhole(raw["marginEvery"]) || raw["marginEvery"] < 1) {
-      throw new PassagesError(`${at}: "marginEvery" must be a whole number`);
-    }
-    text.marginEvery = raw["marginEvery"];
-  }
-  if (numbers === "running-head") {
-    const gives = raw["runningHead"];
-    if (gives !== "first-line" && gives !== "lines-before") {
-      throw new PassagesError(
-        `${at}: "running-head" numbers need "runningHead": "first-line" or "lines-before"`,
-      );
-    }
-    text.runningHead = gives;
-  }
-  if (separator === "notes-head") {
-    if (typeof raw["notesHead"] !== "string" || raw["notesHead"] === "") {
-      throw new PassagesError(
-        `${at}: the separator "notes-head" needs "notesHead"`,
-      );
-    }
-    text.notesHead = raw["notesHead"];
-  }
-  const sides = raw["sides"];
-  if (sides !== undefined) {
-    if (
-      !isRecord(sides) ||
-      typeof sides["translation"] !== "string" ||
-      typeof sides["original"] !== "string"
-    ) {
-      throw new PassagesError(
-        `${at}: "sides" must be {"translation", "original"}`,
-      );
-    }
-    text.sides = {
-      translation: sides["translation"],
-      original: sides["original"],
-    };
-  }
-  for (const key of ["argument", "notes"] as const) {
-    const field = raw[key];
-    if (field === undefined) continue;
-    if (!isRecord(field) || typeof field["title"] !== "string") {
-      throw new PassagesError(`${at}: "${key}" must be {"title", "by"}`);
-    }
-    text[key] = {
-      title: field["title"],
-      ...(typeof field["by"] === "string" ? { by: field["by"] } : {}),
-    };
-  }
-  return text;
+  const layout = raw["layout"] ?? DEFAULT_LAYOUT;
+  // The layout checks the rest, and the modes it uses check theirs.
+  const mode = MODES.layout(layout, at);
+  mode.read(raw, at, MODES);
+  return { source: raw["source"], layout: mode.name, raw };
 }
 
-export function parseProfiles(
+/**
+ * Reads one profile file: `{"format": 1, "volume", "people", "parts",
+ * "text"}`. "text" is one block or a list of blocks; a volume without text
+ * of a listed work has none.
+ */
+export function parseVolumeProfile(
   value: unknown,
-  file: string = PROFILES_NAME,
-): ProfilesFile {
+  file: string,
+): { volume: string; profile: VolumeProfile } {
   if (!isRecord(value) || value["format"] !== PROFILES_FORMAT) {
     throw new PassagesError(
       `${file}: expected an object with "format": ${PROFILES_FORMAT}`,
     );
   }
-  const people = value["people"];
+  if (typeof value["volume"] !== "string" || value["volume"] === "") {
+    throw new PassagesError(`${file}: "volume" must be the volume id`);
+  }
+  const people = value["people"] ?? {};
   if (
     !isRecord(people) ||
-    !Object.values(people).every((n) => typeof n === "string")
+    !Object.values(people).every((n) => typeof n === "string" && n !== "")
   ) {
     throw new PassagesError(`${file}: "people" must map keys to names`);
   }
-  if (!isRecord(value["volumes"])) {
-    throw new PassagesError(
-      `${file}: "volumes" must map volume ids to profiles`,
-    );
+  if (!Array.isArray(value["parts"])) {
+    throw new PassagesError(`${file}: "parts" must be a list`);
   }
-  const volumes: Record<string, VolumeProfile> = {};
-  for (const [id, raw] of Object.entries(value["volumes"])) {
-    const at = `${file}: volume "${id}"`;
-    if (!isRecord(raw) || !Array.isArray(raw["parts"])) {
-      throw new PassagesError(`${at}: "parts" must be a list`);
-    }
-    const profile: VolumeProfile = {
-      parts: raw["parts"].map((p) => parseProfilePart(p, at)),
-    };
-    if (raw["text"] !== undefined)
-      profile.text = parseTextProfile(raw["text"], at);
-    volumes[id] = profile;
-  }
+  const text = value["text"];
+  const blocks: unknown[] =
+    text === undefined ? [] : Array.isArray(text) ? text : [text];
   return {
-    format: PROFILES_FORMAT,
-    people: people as Record<string, string>,
-    volumes,
+    volume: value["volume"],
+    profile: {
+      people: people as Record<string, string>,
+      parts: value["parts"].map((p) => parseProfilePart(p, file)),
+      texts: blocks.map((block, n) =>
+        parseTextBlock(
+          block,
+          blocks.length === 1 ? file : `${file}, text block ${n + 1}`,
+        ),
+      ),
+    },
   };
 }
 
+/**
+ * Reads one overrides file: `{"format": 1, "volume", "overrides": […]}`.
+ * Every override is of that volume.
+ */
 export function parseOverrides(
   value: unknown,
-  file: string = OVERRIDES_NAME,
-): OverridesFile {
+  file: string,
+): VolumeOverridesFile {
   if (
     !isRecord(value) ||
     value["format"] !== OVERRIDES_FORMAT ||
+    typeof value["volume"] !== "string" ||
+    value["volume"] === "" ||
     !Array.isArray(value["overrides"])
   ) {
     throw new PassagesError(
-      `${file}: expected {"format": ${OVERRIDES_FORMAT}, "overrides": […]}`,
+      `${file}: expected {"format": ${OVERRIDES_FORMAT}, "volume": "<id>", "overrides": […]}`,
     );
   }
+  const volume = value["volume"];
   const overrides = value["overrides"].map((raw, i) => {
     const at = `${file}: override ${i + 1}`;
-    if (!isRecord(raw) || typeof raw["volume"] !== "string") {
-      throw new PassagesError(`${at}: needs a "volume"`);
+    if (!isRecord(raw)) throw new PassagesError(`${at}: must be an object`);
+    if (raw["volume"] !== undefined && raw["volume"] !== volume) {
+      throw new PassagesError(
+        `${at}: names volume ${JSON.stringify(raw["volume"])} in the file of "${volume}"`,
+      );
     }
     for (const key of ["reason", "seen"] as const) {
-      if (typeof raw[key] !== "string" || raw[key].trim() === "") {
+      const field = raw[key];
+      if (typeof field !== "string" || field.trim() === "") {
         throw new PassagesError(
           `${at}: "${key}" is missing: say what the page shows and what was looked at`,
         );
       }
     }
     const override: Override = {
-      volume: raw["volume"],
+      volume,
       reason: raw["reason"] as string,
       seen: raw["seen"] as string,
     };
@@ -402,6 +322,10 @@ export function parseOverrides(
       if (!isWhole(raw[key]))
         throw new PassagesError(`${at}: "${key}" must be a whole number`);
       override[key] = raw[key];
+      kinds++;
+    }
+    if (raw["data"] !== undefined) {
+      override.data = raw["data"];
       kinds++;
     }
     if (raw["printed"] !== undefined) {
@@ -439,121 +363,96 @@ export function parseOverrides(
     }
     if (kinds !== 1) {
       throw new PassagesError(
-        `${at}: must set exactly one of "class", "firstLine", "lines", "printed"`,
+        `${at}: must set exactly one of "class", "firstLine", "lines", "data", "printed"`,
       );
     }
     return override;
   });
-  return { format: OVERRIDES_FORMAT, overrides };
+  return { format: OVERRIDES_FORMAT, volume, overrides };
 }
 
+function folderOf(name: string, options?: PassagesOptions): string {
+  return join(options?.root ?? PASSAGES_ROOT, name);
+}
+
+/** The ids that have a file in a folder of per-volume files, sorted. */
+function idsIn(folder: string): string[] {
+  if (!existsSync(folder)) return [];
+  return readdirSync(folder)
+    .filter((name) => name.endsWith(".json"))
+    .map((name) => name.slice(0, -".json".length))
+    .sort();
+}
+
+/** The volumes that have a profile, sorted. */
+export function profiledVolumes(options?: PassagesOptions): string[] {
+  return idsIn(folderOf(PROFILES_FOLDER, options));
+}
+
+/** The volumes that have a file of overrides, sorted. */
+export function overriddenVolumes(options?: PassagesOptions): string[] {
+  return idsIn(folderOf(OVERRIDES_FOLDER, options));
+}
+
+/** The profile of one volume, or null if it has none. */
+export function loadVolumeProfile(
+  volumeId: string,
+  options?: PassagesOptions,
+): VolumeProfile | null {
+  const path = join(folderOf(PROFILES_FOLDER, options), `${volumeId}.json`);
+  if (!existsSync(path)) return null;
+  const { volume, profile } = parseVolumeProfile(readJson(path), path);
+  if (volume !== volumeId) {
+    throw new PassagesError(
+      `${path}: the profile is of volume "${volume}", the file is named after "${volumeId}"`,
+    );
+  }
+  return profile;
+}
+
+/** The overrides of one volume; none if it has no file. */
+export function loadVolumeOverrides(
+  volumeId: string,
+  options?: PassagesOptions,
+): Override[] {
+  const path = join(folderOf(OVERRIDES_FOLDER, options), `${volumeId}.json`);
+  if (!existsSync(path)) return [];
+  const { volume, overrides } = parseOverrides(readJson(path), path);
+  if (volume !== volumeId) {
+    throw new PassagesError(
+      `${path}: the overrides are of volume "${volume}", the file is named after "${volumeId}"`,
+    );
+  }
+  return overrides;
+}
+
+/** All profiles. Throws at the first file that is not in order. */
 export function loadProfiles(options?: PassagesOptions): ProfilesFile {
-  const path = join(options?.root ?? PASSAGES_ROOT, PROFILES_NAME);
-  if (!existsSync(path))
-    return { format: PROFILES_FORMAT, people: {}, volumes: {} };
-  return parseProfiles(readJson(path), path);
+  const people: Record<string, string> = {};
+  const volumes: Record<string, VolumeProfile> = {};
+  for (const id of profiledVolumes(options)) {
+    const profile = loadVolumeProfile(id, options);
+    if (profile === null) continue;
+    for (const [key, name] of Object.entries(profile.people)) {
+      if (people[key] !== undefined && people[key] !== name) {
+        throw new PassagesError(
+          `${PROFILES_FOLDER}/${id}.json: "${key}" is "${name}" here and "${people[key]}" in another profile; one key is one person`,
+        );
+      }
+      people[key] = name;
+    }
+    volumes[id] = profile;
+  }
+  return { format: PROFILES_FORMAT, people, volumes };
 }
 
+/** All overrides. Throws at the first file that is not in order. */
 export function loadOverrides(options?: PassagesOptions): OverridesFile {
-  const path = join(options?.root ?? PASSAGES_ROOT, OVERRIDES_NAME);
-  if (!existsSync(path)) return { format: OVERRIDES_FORMAT, overrides: [] };
-  return parseOverrides(readJson(path), path);
-}
-
-// ---------------------------------------------------------------------------
-// What a page looks like
-
-/** A line that reads as running text: at least three words of small letters. */
-function isTextLine(line: string): boolean {
-  return (line.match(/\p{Ll}{3,}/gu) ?? []).length >= 3;
-}
-
-function letterCount(text: string): number {
-  return (text.match(/\p{L}/gu) ?? []).length;
-}
-
-export interface PageFacts {
-  index: number;
-  /** The lines of the page that are not empty. */
-  lines: string[];
-  /**
-   * For each of `lines`, whether an empty line stood before it in the stored
-   * text.
-   */
-  afterGap: boolean[];
-  /** Lines that read as running text. */
-  textLines: number;
-  /**
-   * E: empty or nearly so. S: short (a half title, a plate with stray
-   * signs). V: verse (three quarters of its text lines start with a
-   * capital). P: prose.
-   */
-  cls: PageClass;
-}
-
-export function pageFacts(page: Pick<Page, "index" | "text">): PageFacts {
-  const lines: string[] = [];
-  const afterGap: boolean[] = [];
-  let gap = false;
-  for (const line of page.text.split("\n")) {
-    if (line.trim() === "") {
-      gap = true;
-      continue;
-    }
-    lines.push(line);
-    afterGap.push(gap);
-    gap = false;
+  const overrides: Override[] = [];
+  for (const id of overriddenVolumes(options)) {
+    overrides.push(...loadVolumeOverrides(id, options));
   }
-  const text = lines.filter(isTextLine);
-  const capitals = text.filter((l) => /^[^\p{L}]{0,3}\p{Lu}/u.test(l)).length;
-  let cls: PageClass;
-  if (letterCount(page.text) < 15) cls = "E";
-  else if (text.length < 2) cls = "S";
-  else if (capitals / text.length >= 0.75) cls = "V";
-  else cls = "P";
-  return { index: page.index, lines, afterGap, textLines: text.length, cls };
-}
-
-/** Letters only, in capitals, without diacritics: "X I Ę G A" → "XIEGA". */
-function bare(text: string): string {
-  return text
-    .normalize("NFD")
-    .replace(/\p{M}/gu, "")
-    .replace(/[łŁ]/g, "L")
-    .toUpperCase()
-    .replace(/[^A-Z0-9]/g, "");
-}
-
-/**
- * True if `word` stands in `line` letter for letter or nearly so: spacing,
- * case and diacritics are ignored, and one letter in four may be misread.
- */
-export function headHas(line: string, word: string): boolean {
-  const [text, wanted] = [bare(line), bare(word)];
-  if (wanted === "") return false;
-  const allowed = Math.floor(wanted.length / 4);
-  // Sellers' algorithm: the smallest edit distance between `wanted` and any
-  // stretch of `text`.
-  let previous = new Array<number>(text.length + 1).fill(0);
-  for (let i = 1; i <= wanted.length; i++) {
-    const current = [i];
-    for (let j = 1; j <= text.length; j++) {
-      const cost = wanted.charAt(i - 1) === text.charAt(j - 1) ? 0 : 1;
-      current.push(
-        Math.min(
-          (previous[j - 1] ?? 0) + cost,
-          (previous[j] ?? 0) + 1,
-          (current[j - 1] ?? 0) + 1,
-        ),
-      );
-    }
-    previous = current;
-  }
-  return Math.min(...previous) <= allowed;
-}
-
-function headOfPageHas(facts: PageFacts, word: string, lines: number): boolean {
-  return facts.lines.slice(0, lines).some((l) => headHas(l, word));
+  return { format: OVERRIDES_FORMAT, overrides };
 }
 
 // ---------------------------------------------------------------------------
@@ -773,579 +672,6 @@ export function derivePrinted(
 }
 
 // ---------------------------------------------------------------------------
-// Lines of verse and their numbers
-
-export interface VerseLine {
-  /** The line, without the number printed at its end. */
-  text: string;
-  /** The number printed at the end of the line, if one was read. */
-  number: number | null;
-}
-
-/**
- * Where a note in prose at the foot of a page of verse starts, as an index
- * into `lines`, or `last` + 1 if there is none. Lines of prose open with a
- * small letter or end in a divided word, which lines of verse seldom do; a
- * note is a run of lines down to the foot of the page of which at least half
- * do, and at least two, one of them with a divided word (letters misread at
- * the worn foot of a page also give lines that open with a small letter, but
- * no divided words). Its first line (a new sentence, often after a mark
- * such as "(1)") is the line before the run, if a mark or an empty line says
- * so.
- */
-function footNoteStart(facts: PageFacts, first: number, last: number): number {
-  const divided = (at: number): boolean => {
-    const line = facts.lines[at] ?? "";
-    return letterCount(line) >= 12 && /\p{L}[¬-]\s*$/u.test(line);
-  };
-  const prose = (at: number): boolean => {
-    const line = facts.lines[at] ?? "";
-    if (letterCount(line) < 12) return false;
-    return /^[^\p{L}]*\p{Ll}/u.test(line) || divided(at);
-  };
-  let inRun = 0;
-  const proseFrom: number[] = [];
-  for (let at = last; at >= first; at--) {
-    if (prose(at)) inRun++;
-    proseFrom[at] = inRun;
-  }
-  for (let at = first + 2; at <= last - 1; at++) {
-    if (!prose(at)) continue;
-    const length = last - at + 1;
-    const share = proseFrom[at] ?? 0;
-    if (share < 2 || share * 2 < length) continue;
-    let anyDivided = false;
-    for (let k = at; k < last; k++) anyDivided ||= divided(k);
-    if (!anyDivided) continue;
-    const before = facts.lines[at - 1] ?? "";
-    const marked = /^\s*(\(\s*[0-9*]+\s*\)|[0-9]\)|\*)/.test(before);
-    const opens =
-      facts.afterGap[at - 1] === true && facts.afterGap[at] !== true;
-    return marked || opens ? at - 1 : at;
-  }
-  return last + 1;
-}
-
-/** A number at the end of a line of verse: "260", "3oo", "27 5", "2.85". */
-const LINE_NUMBER =
-  /^(.*?\p{L}.*?)[\s.,;:'’*]+([0-9](?:[ .]?[0-9oO]){0,3})\s*[.,;:'’*]?$/u;
-
-/**
- * The lines of verse on a page: what stands between the running head and
- * the foot, without stray signs and without a note in prose at the foot. A
- * short line that carries on the line before (a turned-over word) is not
- * counted.
- */
-export function verseLines(facts: PageFacts): VerseLine[] {
-  const first = facts.lines.findIndex(isTextLine);
-  if (first < 0) return [];
-  let last = facts.lines.length - 1;
-  while (last > first && !isTextLine(facts.lines[last] ?? "")) last--;
-  last = footNoteStart(facts, first, last) - 1;
-  const lines: VerseLine[] = [];
-  for (const raw of facts.lines.slice(first, last + 1)) {
-    const match = LINE_NUMBER.exec(raw);
-    const text = match?.[1] ?? raw;
-    if (letterCount(text) < 12) continue;
-    // A turned-over end of the line before: short, and not opened by a capital.
-    if (lines.length > 0 && text.length < 24 && /^[^\p{L}]*\p{Ll}/u.test(text))
-      continue;
-    const digits = match?.[2]?.replace(/[ .]/g, "").replace(/[oO]/g, "0");
-    lines.push({ text, number: digits === undefined ? null : Number(digits) });
-  }
-  return lines;
-}
-
-/** The line number in a running head such as "W. 256 X I Ę G A I. 13". */
-function runningHeadNumber(facts: PageFacts): number | null {
-  const first = facts.lines.findIndex(isTextLine);
-  const head = facts.lines.slice(0, first < 0 ? 4 : Math.min(first, 4));
-  for (const line of head) {
-    const match =
-      /(?<![\p{L}\p{N}])[Ww]\s?[.,:*'’>-]{1,2}\s?([0-9]{1,4})(?![\p{L}\p{N}]|\s[0-9])/u.exec(
-        line,
-      );
-    if (match?.[1] !== undefined) return Number(match[1]);
-  }
-  return null;
-}
-
-/**
- * What the numbers at the ends of the lines of a page say about the number
- * of its first line: each value they point to, with the count of numbers
- * that point to it. Numbers are misread and, in some books, printed a line
- * too high or too low, so a page can point to more than one value.
- */
-function marginFirstLines(
-  lines: VerseLine[],
-  every: number,
-): { value: number; weight: number }[] {
-  const votes = new Map<number, number>();
-  lines.forEach((line, at) => {
-    if (
-      line.number === null ||
-      line.number < every ||
-      line.number % every !== 0
-    )
-      return;
-    const first = line.number - at;
-    if (first >= 1) votes.set(first, (votes.get(first) ?? 0) + 1);
-  });
-  return [...votes]
-    .sort((a, b) => b[1] - a[1] || a[0] - b[0])
-    .map(([value, weight]) => ({ value, weight }));
-}
-
-/** See `fitLines`: what a link between two numbers costs if the count disagrees. */
-const INEXACT_COST = 0.75;
-/**
- * See `fitLines`: what a break in the printed numbering costs. A page whose
- * numbers were misread the same way twice needs two breaks, one into it and
- * one out of it, and is dropped instead; a stretch of the book that is
- * misnumbered also needs two, but more numbers stand behind it.
- */
-const BREAK_COST = 1.5;
-/** See `fitLines`: a number read this many times on one page is firm. */
-const FIRM_WEIGHT = 2;
-
-export interface FitPage {
-  page: number;
-  /** Lines of the work counted on the page. */
-  count: number;
-  /**
-   * What was read on the page about the number of its first line: each
-   * value with its weight (how many numbers on the page point to it). At
-   * most one of them is used.
-   */
-  reads: { value: number; weight: number }[];
-  /** The first line number set by an override. */
-  forced?: number;
-}
-
-export interface FittedPage {
-  page: number;
-  from: number;
-  to: number;
-  /**
-   * `read`: the number was read on the page. `start`: the first page of a
-   * book. `counted`: counted on from the nearest page where it was read, in
-   * agreement with the next such page. `estimated`: the count disagrees
-   * with the numbers read, or a number read twice on the page itself was
-   * not used, so the lines of the page are an estimate. `override`: set by
-   * hand.
-   */
-  basis: "read" | "start" | "counted" | "estimated" | "override";
-}
-
-export interface FitResult {
-  pages: FittedPage[];
-  /** The largest disagreement between count and numbers, in lines. */
-  maxError: number;
-  /** Numbers that were read but do not fit the pages around them. */
-  rejected: { page: number; value: number }[];
-  /**
-   * Where the printed numbering itself does not run on: the page that starts
-   * `step` lines later (or, if negative, earlier) than the lines before it
-   * end.
-   */
-  breaks: { page: number; step: number }[];
-}
-
-/**
- * Gives every page of a book its first and last line number.
- *
- * The numbers read on the pages are the evidence; the count of lines joins
- * them. The largest set of numbers that agree with one another and with the
- * counts is kept (a number is misread more often than a line is miscounted),
- * and the pages between them are filled in by counting.
- *
- * The numbering printed in a book can itself be faulty: it steps back or
- * jumps ahead, and from there on runs on regularly again. Such a break is
- * accepted only between two firm numbers, each set by hand or read at least
- * twice on its page (two numbers of one margin that agree), and it is
- * reported, so that a person can look at the pages.
- */
-export function fitLines(input: readonly FitPage[]): FitResult {
-  const pages = input.filter((p) => p.count > 0 || p.forced !== undefined);
-  if (pages.length === 0)
-    return { pages: [], maxError: 0, rejected: [], breaks: [] };
-  const sums = [0];
-  for (const page of pages)
-    sums.push((sums[sums.length - 1] ?? 0) + page.count);
-  const counted = (i: number, j: number): number =>
-    (sums[j] ?? 0) - (sums[i] ?? 0);
-
-  interface Anchor {
-    at: number;
-    value: number;
-    weight: number;
-    /** Always kept: the start of the book or an override. */
-    fixed: boolean;
-    /** Trusted enough to prove a break in the printed numbering. */
-    firm: boolean;
-  }
-  const anchors: Anchor[] = [];
-  pages.forEach((page, at) => {
-    if (page.forced !== undefined)
-      anchors.push({
-        at,
-        value: page.forced,
-        weight: 1,
-        fixed: true,
-        firm: true,
-      });
-    else if (at === 0)
-      anchors.push({ at, value: 1, weight: 1, fixed: true, firm: true });
-    else {
-      for (const { value, weight } of page.reads) {
-        anchors.push({
-          at,
-          value,
-          weight,
-          fixed: false,
-          firm: weight >= FIRM_WEIGHT,
-        });
-      }
-    }
-  });
-  // The usual number of lines on a page of this book, and the most a page
-  // can hold.
-  const tally = new Map<number, number>();
-  for (const page of pages)
-    tally.set(page.count, (tally.get(page.count) ?? 0) + 1);
-  const usual =
-    [...tally].sort((x, y) => y[1] - x[1] || y[0] - x[0])[0]?.[0] ?? 0;
-  const most = usual + 2;
-  // Two numbers agree if the lines between them can be the lines counted.
-  // The count may be two lines too high on a page (a note, a line broken in
-  // two by the recognition); it may be much too low, because the recognition
-  // loses lines, but a page never holds more than `most`.
-  type Link = "exact" | "inexact" | "break" | "none";
-  const link = (a: Anchor, b: Anchor): Link => {
-    const gap = b.at - a.at;
-    const lines = counted(a.at, b.at);
-    const between = b.value - a.value;
-    if (between === lines) return "exact";
-    const slack = 2 * gap + (a.at === 0 ? 3 : 0);
-    if (
-      between > 0 &&
-      between >= lines - slack &&
-      between <= Math.max(lines + slack, most * gap)
-    ) {
-      return "inexact";
-    }
-    // Out by a whole hundred: the first digit of the numbers was lost or
-    // misread ("55" for 155), which happens to all numbers of a page alike.
-    if ((between - lines) % 100 === 0) return "none";
-    return a.firm && b.firm ? "break" : "none";
-  };
-  // The heaviest chain of anchors in which each agrees with the one before.
-  // Fixed anchors (the start of the book, overrides) are always in it.
-  const best: number[] = [];
-  const from: number[] = [];
-  anchors.forEach((anchor, j) => {
-    let score = j === 0 ? anchor.weight : Number.NEGATIVE_INFINITY;
-    let source = -1;
-    for (let i = j - 1; i >= 0; i--) {
-      const earlier = anchors[i];
-      if (earlier === undefined || earlier.at === anchor.at) continue;
-      const reached = best[i] ?? Number.NEGATIVE_INFINITY;
-      // Two links whose numbers and count differ cost more than one number
-      // read once is worth: of three numbers in a row, the middle one is
-      // dropped if it disagrees with the count on both sides and the outer
-      // two agree with it (a misread or misprinted head). One such link
-      // costs less, so the last number of a book is kept.
-      const kind = link(earlier, anchor);
-      const cost =
-        kind === "exact" ? 0 : kind === "inexact" ? INEXACT_COST : BREAK_COST;
-      const gain = reached + anchor.weight - cost;
-      if (kind !== "none" && gain > score) {
-        score = gain;
-        source = i;
-      }
-      if (earlier.fixed) break;
-    }
-    best.push(score);
-    from.push(source);
-  });
-  let lastFixed = 0;
-  anchors.forEach((anchor, j) => {
-    if (anchor.fixed) lastFixed = j;
-  });
-  let end = lastFixed;
-  for (let j = lastFixed + 1; j < anchors.length; j++) {
-    if (
-      (best[j] ?? Number.NEGATIVE_INFINITY) >
-      (best[end] ?? Number.NEGATIVE_INFINITY)
-    )
-      end = j;
-  }
-  const chain: Anchor[] = [];
-  for (let j = end; j >= 0; j = from[j] ?? -1) {
-    const anchor = anchors[j];
-    if (anchor === undefined) break;
-    chain.unshift(anchor);
-    if (j === 0) break;
-  }
-  // Of a page that gave no number to the chain, the value most numbers
-  // pointed to is reported.
-  const kept = new Set(chain.map((a) => a.at));
-  const rejected: { page: number; value: number }[] = [];
-  const reported = new Set<number>();
-  const doubted = new Map<number, number>();
-  for (const anchor of anchors) {
-    if (kept.has(anchor.at) || reported.has(anchor.at)) continue;
-    reported.add(anchor.at);
-    rejected.push({ page: pages[anchor.at]?.page ?? -1, value: anchor.value });
-    // A firm number that was not used: the page says one thing and the
-    // pages around it another.
-    if (anchor.firm) doubted.set(anchor.at, anchor.value);
-  }
-
-  const uncertainEnd = new Set<number>();
-  const breakAt = new Map<number, number>();
-  const firsts = new Array<number>(pages.length).fill(0);
-  const basis = new Array<FittedPage["basis"]>(pages.length).fill("counted");
-  let maxError = 0;
-  chain.forEach((anchor, c) => {
-    firsts[anchor.at] = anchor.value;
-    basis[anchor.at] =
-      pages[anchor.at]?.forced !== undefined
-        ? "override"
-        : anchor.at === 0
-          ? "start"
-          : "read";
-    const next = chain[c + 1];
-    const stop = next === undefined ? pages.length : next.at;
-    const total = next === undefined ? null : next.value - anchor.value;
-    const lines = counted(anchor.at, stop);
-    const kind = next === undefined ? "exact" : link(anchor, next);
-    if (kind === "exact" || kind === "break" || total === null) {
-      for (let k = anchor.at + 1; k < stop; k++) {
-        firsts[k] = anchor.value + counted(anchor.at, k);
-        basis[k] = "counted";
-      }
-      if (kind === "break" && next !== undefined && total !== null) {
-        // The numbering breaks somewhere between the two numbers. It is put
-        // before the later one; if pages lie between, they may be on the
-        // wrong side of it.
-        breakAt.set(next.at, total - lines);
-        if (stop - anchor.at > 1) {
-          maxError = Math.max(maxError, Math.abs(total - lines));
-          for (let k = anchor.at + 1; k < stop; k++) basis[k] = "estimated";
-          uncertainEnd.add(anchor.at);
-        }
-      }
-      return;
-    }
-    if (stop - anchor.at > 1)
-      maxError = Math.max(maxError, Math.abs(total - lines));
-    // The count and the numbers disagree. Lines the recognition lost are
-    // given back to the pages that fall short of the usual number; lines
-    // counted too many are taken from the pages that exceed it; what is left
-    // is spread evenly.
-    const lengths = pages.slice(anchor.at, stop).map((p) => p.count);
-    let owed = total - lines;
-    const step = owed > 0 ? 1 : -1;
-    for (let i = 0; i < lengths.length && owed !== 0; i++) {
-      const room = Math.max((usual - (lengths[i] ?? 0)) * step, 0);
-      const give = Math.min(Math.abs(owed), room);
-      lengths[i] = (lengths[i] ?? 0) + step * give;
-      owed -= step * give;
-    }
-    for (
-      let i = 0, idle = 0;
-      owed !== 0 && idle < lengths.length;
-      i = (i + 1) % lengths.length
-    ) {
-      if (step < 0 && (lengths[i] ?? 0) <= 1) {
-        idle++;
-        continue;
-      }
-      idle = 0;
-      lengths[i] = (lengths[i] ?? 0) + step;
-      owed -= step;
-    }
-    let first = anchor.value;
-    for (let k = anchor.at + 1; k < stop; k++) {
-      first += lengths[k - anchor.at - 1] ?? 0;
-      firsts[k] = first;
-      basis[k] = "estimated";
-    }
-    // The last line of the anchor's own page is an estimate too.
-    if (stop - anchor.at > 1) uncertainEnd.add(anchor.at);
-  });
-  for (const [at, value] of doubted) {
-    const off = Math.abs(value - (firsts[at] ?? value));
-    // Not a doubt: the number agrees after all, or its first digit was lost.
-    if (off % 100 === 0) continue;
-    maxError = Math.max(maxError, off);
-    uncertainEnd.add(at);
-  }
-  const fitted = pages.map((page, at): FittedPage => {
-    const first = firsts[at] ?? 1;
-    const next = firsts[at + 1];
-    const byCount = first + Math.max(page.count, 1) - 1;
-    return {
-      page: page.page,
-      from: first,
-      to:
-        next === undefined || breakAt.has(at + 1)
-          ? byCount
-          : Math.max(next - 1, first),
-      basis: uncertainEnd.has(at) ? "estimated" : (basis[at] ?? "counted"),
-    };
-  });
-  const breaks = [...breakAt].map(([at, step]) => ({
-    page: pages[at]?.page ?? -1,
-    step,
-  }));
-  return { pages: fitted, maxError, rejected, breaks };
-}
-
-// ---------------------------------------------------------------------------
-// The books of a volume
-
-interface BookPages {
-  number: number;
-  /** The prose pages before the book. */
-  argument: [number, number] | null;
-  first: number;
-  last: number;
-  /** The notes pages after the book. */
-  notes: [number, number] | null;
-}
-
-/** A book of verse is longer than this many pages; see `findBooks`. */
-const SHORTEST_BOOK = 4;
-
-function findBooks(
-  facts: Map<number, PageFacts>,
-  text: TextProfile,
-  volume: string,
-  report: string[],
-): BookPages[] {
-  const [start, stop] = text.pages;
-  const at = (i: number): PageFacts | undefined => facts.get(i);
-  const starts: { argument: [number, number] | null; first: number }[] = [];
-  const notesRuns: [number, number][] = [];
-
-  if (text.separator === "notes-head") {
-    const word = text.notesHead ?? "";
-    const kind = new Map<number, "N" | "T" | "-">();
-    for (let i = start; i <= stop; i++) {
-      const page = at(i);
-      if (page === undefined || page.cls === "E" || page.cls === "S")
-        kind.set(i, "-");
-      else {
-        // The head is a heading, not a line of running text that happens to
-        // hold a similar word.
-        const heading = page.lines.slice(0, 3).filter((l) => !isTextLine(l));
-        kind.set(i, heading.some((l) => headHas(l, word)) ? "N" : "T");
-      }
-    }
-    // A few pages without the head, right after pages of notes, are pages of
-    // notes whose head was not recognised or not printed: no book is that
-    // short.
-    for (let i = start + 1; i <= stop; i++) {
-      if (kind.get(i) !== "T" || kind.get(i - 1) !== "N") continue;
-      let end = i;
-      while (end < stop && kind.get(end + 1) === "T") end++;
-      if (end - i + 1 < SHORTEST_BOOK) {
-        for (let k = i; k <= end; k++) kind.set(k, "N");
-        report.push(
-          `scan page${end > i ? "s" : ""} ${i}${end > i ? `–${end}` : ""}: no head "${word}", but taken as notes, because ${end > i ? "they follow" : "it follows"} pages of notes and no book is shorter than ${SHORTEST_BOOK} pages`,
-        );
-      }
-    }
-    // A book opens with a page of verse. Pages of prose between the notes
-    // and that page are the end of the notes, without the head.
-    for (let i = start + 1; i <= stop; i++) {
-      if (
-        kind.get(i) === "T" &&
-        kind.get(i - 1) === "N" &&
-        at(i)?.cls === "P"
-      ) {
-        kind.set(i, "N");
-        report.push(
-          `scan page ${i}: no head "${word}", but taken as notes, because it is prose and follows pages of notes`,
-        );
-      }
-    }
-    let previous: "N" | "T" | "-" = "N";
-    for (let i = start; i <= stop; i++) {
-      const k = kind.get(i) ?? "-";
-      if (k === "-") continue;
-      if (k === "T" && previous === "N")
-        starts.push({ argument: null, first: i });
-      if (k === "N") {
-        const run = notesRuns[notesRuns.length - 1];
-        if (previous === "N" && run !== undefined) run[1] = i;
-        else notesRuns.push([i, i]);
-      }
-      previous = k;
-    }
-  } else {
-    for (let i = start; i <= stop; i++) {
-      const page = at(i);
-      if (page === undefined || page.cls !== "P") continue;
-      const before = at(i - 1);
-      if (text.separator === "prose-after-gap") {
-        const gap =
-          i === start ||
-          before === undefined ||
-          before.cls === "E" ||
-          before.cls === "S";
-        if (gap) starts.push({ argument: [i, i], first: i + 1 });
-      } else {
-        const last = starts[starts.length - 1];
-        if (
-          last !== undefined &&
-          last.argument !== null &&
-          last.argument[1] === i - 1
-        ) {
-          // The argument runs over more than one page.
-          last.argument[1] = i;
-          last.first = i + 1;
-        } else {
-          starts.push({ argument: [i, i], first: i + 1 });
-        }
-      }
-    }
-  }
-
-  const expected = text.books[1] - text.books[0] + 1;
-  if (starts.length !== expected) {
-    throw new PassagesError(
-      `${volume}: found ${starts.length} book${starts.length === 1 ? "" : "s"} on scan pages ${start}–${stop}, the profile expects ${expected} (books ${text.books[0]}–${text.books[1]}). Starts found at scan pages ${starts.map((s) => s.first).join(", ") || "none"}. Look at the pages around a wrong or a missing start and correct the class of the page in ${OVERRIDES_NAME}`,
-    );
-  }
-  return starts.map((book, n): BookPages => {
-    const next = starts[n + 1];
-    const notes =
-      notesRuns.find(
-        (run) =>
-          run[0] > book.first && (next === undefined || run[0] < next.first),
-      ) ?? null;
-    const limit =
-      notes !== null
-        ? notes[0] - 1
-        : next === undefined
-          ? stop
-          : (next.argument?.[0] ?? next.first) - 1;
-    let last = limit;
-    while (last > book.first && (at(last)?.textLines ?? 0) === 0) last--;
-    return {
-      number: text.books[0] + n,
-      argument: book.argument,
-      first: book.first,
-      last,
-      notes,
-    };
-  });
-}
-
-// ---------------------------------------------------------------------------
 // Building an index
 
 export interface BuildResult {
@@ -1356,35 +682,14 @@ export interface BuildResult {
   report: string[];
 }
 
-function title(template: string, n: number): string {
-  return template.replaceAll("{n}", String(n));
-}
-
-function translatorOf(text: TextProfile, book: number): string | undefined {
-  return text.translators.find((t) => book >= t.books[0] && book <= t.books[1])
-    ?.by;
-}
-
-function ranges(pages: number[]): string {
-  const out: string[] = [];
-  let run: [number, number] | null = null;
-  for (const page of [...pages].sort((a, b) => a - b)) {
-    if (run !== null && page === run[1] + 1) run[1] = page;
-    else {
-      if (run !== null)
-        out.push(run[0] === run[1] ? String(run[0]) : `${run[0]}–${run[1]}`);
-      run = [page, page];
-    }
-  }
-  if (run !== null)
-    out.push(run[0] === run[1] ? String(run[0]) : `${run[0]}–${run[1]}`);
-  return out.join(", ");
-}
-
 /**
- * Builds the page index of a volume from its stored text. `overrides` are
- * all overrides; those of other volumes are ignored. Throws a
- * `PassagesError` when the text does not have the shape the profile states.
+ * Builds the page index of a volume from its stored text. `overrides` may
+ * hold those of other volumes; they are ignored. Throws a `PassagesError`
+ * when the text does not have the shape the profile states.
+ *
+ * The core does what every volume needs: the classes of the pages, the
+ * printed page numbers, the parts a person named, and the check that every
+ * override was used. The "text" blocks are handed to their layouts.
  */
 export function buildIndex(
   volume: Volume,
@@ -1447,15 +752,14 @@ export function buildIndex(
   };
   const parts: IndexPart[] = [];
   const peopleUsed = new Set<string>();
-  const person = (key: string | undefined): string | undefined => {
-    if (key === undefined) return undefined;
+  const person = (key: string | undefined): void => {
+    if (key === undefined) return;
     if (people[key] === undefined) {
       throw new PassagesError(
         `${id}: the profile names "${key}", who is not in "people"`,
       );
     }
     peopleUsed.add(key);
-    return key;
   };
 
   for (const part of profile.parts) {
@@ -1472,203 +776,79 @@ export function buildIndex(
         );
       }
     }
-    const by = person(part.by);
+    person(part.by);
     parts.push({
       id: part.id,
       kind: part.kind,
       title: part.title,
       pages: part.pages,
       ...(part.role === undefined ? {} : { role: part.role }),
-      ...(by === undefined ? {} : { by }),
+      ...(part.by === undefined ? {} : { by: part.by }),
     });
   }
 
-  const text = profile.text;
-  if (text !== undefined) {
-    if (text.pages[1] >= pageCount) {
+  const context: BuildContext = {
+    volume: id,
+    pages: volume.pages,
+    facts,
+    printed(page) {
+      const run = draft.printed.find((r) => page >= r.from && page <= r.to);
+      const number = printedOf(draft, page);
+      return run === undefined || number === null
+        ? null
+        : { number, style: run.style };
+    },
+    override(page, kind) {
+      const override = mine.find(
+        (o) => o.page === page && o[kind] !== undefined,
+      );
+      if (override === undefined) return undefined;
+      if (!used.has(override)) {
+        used.add(override);
+        report.push(
+          `override: scan page ${page} ${kind === "lines" ? `holds ${override.lines ?? "?"} lines` : `starts at line ${override.firstLine ?? "?"}`} (${override.reason})`,
+        );
+      }
+      return override[kind];
+    },
+    overrideData(page) {
+      const override = mine.find(
+        (o) => o.page === page && o.data !== undefined,
+      );
+      if (override === undefined) return undefined;
+      if (!used.has(override)) {
+        used.add(override);
+        report.push(
+          `override: scan page ${page}: ${JSON.stringify(override.data)} (${override.reason})`,
+        );
+      }
+      return override.data;
+    },
+    report(line) {
+      report.push(line);
+    },
+    modes: MODES,
+  };
+  profile.texts.forEach((block, n) => {
+    const at =
+      profile.texts.length === 1
+        ? `${id}: the profile`
+        : `${id}: the profile, text block ${n + 1}`;
+    const layout = MODES.layout(block.layout, at).read(block.raw, at, MODES);
+    for (const part of layout.build(context, block.source)) {
+      person(part.translator);
+      person(part.by);
+      parts.push(part);
+    }
+  });
+  const ids = new Set<string>();
+  for (const part of parts) {
+    if (ids.has(part.id)) {
       throw new PassagesError(
-        `${id}: the profile's text pages end at ${text.pages[1]}, which does not exist`,
+        `${id}: two parts have the id "${part.id}"; ids must differ within a volume`,
       );
     }
-    const books = findBooks(facts, text, id, report);
-    const every = text.marginEvery ?? 5;
-    for (const book of books) {
-      const translator = person(translatorOf(text, book.number));
-      if (book.argument !== null && text.argument !== undefined) {
-        const by = person(text.argument.by);
-        parts.push({
-          id: `argument-${book.number}`,
-          kind: "notes",
-          title: title(text.argument.title, book.number),
-          pages: book.argument,
-          role: "argument",
-          ...(by === undefined ? {} : { by }),
-          about: [book.number],
-        });
-      }
-      const bookPages: number[] = [];
-      for (let i = book.first; i <= book.last; i++) bookPages.push(i);
-      const sides: { side: "translation" | "original"; pages: number[] }[] = [];
-      if (text.sides === undefined) {
-        sides.push({ side: "translation", pages: bookPages });
-      } else {
-        // The two languages face each other, so they alternate page by page.
-        // The language tags are a guess per page; the side of a page is
-        // taken from the tag that most pages of its parity carry.
-        const withText = bookPages.filter(
-          (i) => (facts.get(i)?.textLines ?? 0) > 0,
-        );
-        const tagOf = (i: number): string => volume.pages[i]?.lang ?? "und";
-        const originalAt = [0, 1].map(
-          (parity) =>
-            withText.filter(
-              (i) => i % 2 === parity && tagOf(i) === text.sides?.original,
-            ).length,
-        );
-        const originalParity =
-          (originalAt[0] ?? 0) >= (originalAt[1] ?? 0) ? 0 : 1;
-        const original = withText.filter((i) => i % 2 === originalParity);
-        const translation = withText.filter((i) => i % 2 !== originalParity);
-        const odd = [
-          ...original.filter((i) => tagOf(i) === text.sides?.translation),
-          ...translation.filter((i) => tagOf(i) === text.sides?.original),
-        ];
-        if (odd.length > 0) {
-          report.push(
-            `book ${book.number}: scan pages ${ranges(odd)} carry the language tag of the other side; they were placed by their position (the two languages alternate)`,
-          );
-        }
-        if (odd.length * 10 > withText.length) {
-          throw new PassagesError(
-            `${id}, book ${book.number}: the two languages do not alternate page by page on scan pages ${book.first}–${book.last} (${odd.length} of ${withText.length} pages are out of step)`,
-          );
-        }
-        sides.push(
-          { side: "translation", pages: translation },
-          { side: "original", pages: original },
-        );
-      }
-
-      for (const { side, pages } of sides) {
-        const part: IndexPart = {
-          id: `book-${book.number}${side === "original" ? "-original" : ""}`,
-          kind: "text",
-          title: title(text.bookTitle, book.number),
-          pages: [book.first, book.last],
-          source: text.source,
-          division: [book.number],
-          side,
-          ...(translator === undefined || side === "original"
-            ? {}
-            : { translator }),
-        };
-        if (text.numbers === "printed-page") {
-          const spans: number[][] = [];
-          const unnumbered: number[] = [];
-          for (const page of pages) {
-            if ((facts.get(page)?.textLines ?? 0) === 0) continue;
-            const number = printedOf(draft, page);
-            const run = draft.printed.find(
-              (r) => page >= r.from && page <= r.to,
-            );
-            if (number === null || run?.style !== "arabic")
-              unnumbered.push(page);
-            else spans.push([page, Number(number), Number(number)]);
-          }
-          if (unnumbered.length > 0) {
-            throw new PassagesError(
-              `${id}, book ${book.number}: scan pages ${ranges(unnumbered)} hold text but have no printed page number, which the address needs. Look at the pages and set their numbers in ${OVERRIDES_NAME}`,
-            );
-          }
-          part.spans = spans;
-        } else {
-          const input: FitPage[] = [];
-          for (const page of pages) {
-            const fact = facts.get(page);
-            if (fact === undefined) continue;
-            const lines = verseLines(fact);
-            const countOverride = mine.find(
-              (o) => o.page === page && o.lines !== undefined,
-            );
-            const firstOverride = mine.find(
-              (o) => o.page === page && o.firstLine !== undefined,
-            );
-            for (const override of [countOverride, firstOverride]) {
-              if (override === undefined) continue;
-              used.add(override);
-              report.push(
-                `override: scan page ${page} ${override.lines !== undefined ? `holds ${override.lines} lines` : `starts at line ${override.firstLine ?? "?"}`} (${override.reason})`,
-              );
-            }
-            let reads: FitPage["reads"] = [];
-            if (text.numbers === "running-head") {
-              const value = runningHeadNumber(fact);
-              if (value !== null) {
-                reads = [
-                  {
-                    value:
-                      value + (text.runningHead === "lines-before" ? 1 : 0),
-                    weight: 1,
-                  },
-                ];
-              }
-            } else {
-              reads = marginFirstLines(lines, every);
-            }
-            input.push({
-              page,
-              count: countOverride?.lines ?? lines.length,
-              reads,
-              ...(firstOverride?.firstLine === undefined
-                ? {}
-                : { forced: firstOverride.firstLine }),
-            });
-          }
-          const fit = fitLines(input);
-          part.spans = fit.pages.map((p) => [p.page, p.from, p.to]);
-          const counted = fit.pages
-            .filter((p) => p.basis === "counted")
-            .map((p) => p.page);
-          const estimated = fit.pages
-            .filter((p) => p.basis === "estimated")
-            .map((p) => p.page);
-          if (counted.length > 0) part.counted = counted;
-          if (estimated.length > 0) {
-            part.estimated = estimated;
-            part.maxError = fit.maxError;
-            report.push(
-              `book ${book.number}${side === "original" ? " (original)" : ""}: scan pages ${ranges(estimated)} are estimated, off by up to ${fit.maxError} line${fit.maxError === 1 ? "" : "s"}`,
-            );
-          }
-          if (fit.breaks.length > 0) {
-            part.breaks = fit.breaks.map((b) => [b.page, b.step]);
-            for (const b of fit.breaks) {
-              report.push(
-                `book ${book.number}${side === "original" ? " (original)" : ""}: the printed numbering ${b.step < 0 ? `steps back ${-b.step}` : `jumps ahead ${b.step}`} line${Math.abs(b.step) === 1 ? "" : "s"} at scan page ${b.page} (the numbers on both sides are firm: read at least twice on a page, or set by hand). If no override records it yet, look at the pages`,
-              );
-            }
-          }
-          if (fit.rejected.length > 0) {
-            report.push(
-              `book ${book.number}${side === "original" ? " (original)" : ""}: numbers read but not used, because they do not fit the pages around them: ${fit.rejected.map((r) => `${r.value} on scan page ${r.page}`).join(", ")}`,
-            );
-          }
-        }
-        parts.push(part);
-      }
-      if (book.notes !== null && text.notes !== undefined) {
-        const by = person(text.notes.by);
-        parts.push({
-          id: `notes-${book.number}`,
-          kind: "notes",
-          title: title(text.notes.title, book.number),
-          pages: book.notes,
-          role: "notes",
-          ...(by === undefined ? {} : { by }),
-          about: [book.number],
-        });
-      }
-    }
+    ids.add(part.id);
   }
 
   const unused = mine.filter((o) => !used.has(o));
@@ -2044,21 +1224,12 @@ export function verifyPassages(options?: VerifyOptions): VerifyResult {
   guard("schemes", () => {
     result.problems.push(...checkSchemes(options));
   });
-  let profiles: ProfilesFile = {
-    format: PROFILES_FORMAT,
-    people: {},
-    volumes: {},
-  };
-  let overrides: Override[] = [];
-  guard("profiles", () => {
-    profiles = loadProfiles(options);
-  });
-  guard("overrides", () => {
-    overrides = loadOverrides(options).overrides;
-  });
+  // Each volume has its own files, and a fault in one of them is a problem
+  // of that volume only.
+  const profiled = new Set(profiledVolumes(options));
   const stored = listVolumes(libraryOptions(options));
   const plan = knownVolumes(options);
-  for (const id of Object.keys(profiles.volumes)) {
+  for (const id of profiled) {
     if (!plan.some((v) => v.id === id))
       result.problems.push(
         `profiles: "${id}" is not a volume of the fetch plan`,
@@ -2066,16 +1237,13 @@ export function verifyPassages(options?: VerifyOptions): VerifyResult {
     else if (!stored.some((v) => v.id === id))
       result.problems.push(`profiles: volume "${id}" is not in the library`);
   }
-  for (const override of overrides) {
-    if (profiles.volumes[override.volume] === undefined) {
-      result.problems.push(
-        `overrides: volume "${override.volume}" has no profile`,
-      );
+  for (const id of overriddenVolumes(options)) {
+    if (!profiled.has(id)) {
+      result.problems.push(`overrides: volume "${id}" has no profile`);
     }
   }
   for (const meta of stored) {
-    const profile = profiles.volumes[meta.id];
-    if (profile === undefined) {
+    if (!profiled.has(meta.id)) {
       // Without a profile the volume has no index, or one written by hand,
       // which is checked below.
       if (!existsSync(indexPath(meta.id, options)))
@@ -2083,11 +1251,13 @@ export function verifyPassages(options?: VerifyOptions): VerifyResult {
       continue;
     }
     guard(meta.id, () => {
+      const profile = loadVolumeProfile(meta.id, options);
+      if (profile === null) return;
       const built = buildIndex(
         loadVolume(meta.id, libraryOptions(options)),
         profile,
-        profiles.people,
-        overrides,
+        profile.people,
+        loadVolumeOverrides(meta.id, options),
       );
       const path = indexPath(meta.id, options);
       if (!existsSync(path)) {
@@ -2117,8 +1287,7 @@ export function verifyPassages(options?: VerifyOptions): VerifyResult {
     : [];
   for (const file of files) {
     const id = file.slice(0, -".json".length);
-    if (profiles.volumes[id] !== undefined && stored.some((v) => v.id === id))
-      continue;
+    if (profiled.has(id) && stored.some((v) => v.id === id)) continue;
     guard(id, () => {
       const index = parseIndex(readJson(join(folder, file)), file);
       if (index.volume !== id)
