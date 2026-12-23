@@ -1,0 +1,94 @@
+{
+  "format": 1,
+  "rows": [
+    {
+      "row": "1",
+      "sources": ["testament"],
+      "printing": "1890",
+      "volumes": [
+        {
+          "id": "testament-1",
+          "label": "The Trials and The Lamps, vol. 1 (test fixture, not a real book)",
+          "provider": "archive.org",
+          "originId": "testament00test",
+          "scanUrl": "https://archive.org/details/testament00test",
+          "printing": "1890",
+          "languages": ["en"],
+          "text": "recognised"
+        },
+        {
+          "id": "testament-2",
+          "label": "The Trials and The Lamps, vol. 2 (test fixture, not a real book; planned, not fetched)",
+          "provider": "archive.org",
+          "originId": "testament02test",
+          "scanUrl": "https://archive.org/details/testament02test",
+          "printing": "1890",
+          "languages": ["en"],
+          "text": "recognised"
+        }
+      ]
+    },
+    {
+      "row": "2",
+      "sources": ["ballad"],
+      "printing": "1840",
+      "volumes": [
+        {
+          "id": "ballad-1",
+          "label": "Ballada o próbach (test fixture, not a real book)",
+          "provider": "polona",
+          "originId": "00000000-0000-4000-8000-000000000001",
+          "scanUrl": "https://polona.pl/preview/00000000-0000-4000-8000-000000000001",
+          "printing": "1840",
+          "languages": ["pl"],
+          "text": "recognised"
+        },
+        {
+          "id": "ballad-2",
+          "label": "Ballada o próbach, another printing (test fixture, not a real book)",
+          "provider": "polona",
+          "originId": "00000000-0000-4000-8000-000000000002",
+          "scanUrl": "https://polona.pl/preview/00000000-0000-4000-8000-000000000002",
+          "printing": "1840",
+          "languages": ["pl"],
+          "text": "none",
+          "reason": "Test fixture: this invented scan has no recognised text."
+        }
+      ]
+    },
+    {
+      "row": "3",
+      "sources": ["handbook"],
+      "printing": "1891",
+      "volumes": [
+        {
+          "id": "handbook-1",
+          "label": "Handbook of Invented Gods (test fixture, not a real book)",
+          "provider": "archive.org",
+          "originId": "handbook00mock",
+          "scanUrl": "https://archive.org/details/handbook00mock",
+          "printing": "1891",
+          "languages": ["en"],
+          "text": "recognised"
+        }
+      ]
+    },
+    {
+      "row": "4",
+      "sources": ["fragmenta"],
+      "printing": "1892",
+      "volumes": [
+        {
+          "id": "fragmenta-1",
+          "label": "Fragmenta ficta (test fixture, not a real book)",
+          "provider": "archive.org",
+          "originId": "fragmenta00fict",
+          "scanUrl": "https://archive.org/details/fragmenta00fict",
+          "printing": "1892",
+          "languages": ["la"],
+          "text": "recognised"
+        }
+      ]
+    }
+  ]
+}

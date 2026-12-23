@@ -86,6 +86,12 @@ export const QuoteSchema = z.strictObject({
   text,
   /** The scan page it stands on, when the citation names several. */
   page: pageIndex.optional(),
+  /**
+   * True when the words were read from the page image, because the volume
+   * has no recognised text: the quote check cannot find them, and lists the
+   * quote to be proofread against the image.
+   */
+  fromImage: z.literal(true).optional(),
   /** The languages whose pages show this quote, and in which words. */
   shown: z.record(z.string(), ShownQuoteSchema).optional(),
 });

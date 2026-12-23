@@ -284,6 +284,16 @@ What is stored and what is derived:
 
 A quote is plain text: inline marks are not read in it. A quote that runs over a page break is cited as two quotes.
 
+**A quote from a volume without recognised text.** The fetch plan marks a scan that has no text in the library (`"text": "none"`: the two scans of Lelewel's *Edda*). No script can find a quote there, so the quote is read from the page image and says so:
+
+```yaml
+quotes:
+  - text: Words read from the page image, letter for letter.
+    fromImage: true # only on a quote of a volume without recognised text
+```
+
+The content check lists such a quote as "to be proofread against the page image" instead of searching for it. Without the mark the quote is an error, and so is the mark on a quote of a volume that has recognised text: it is not a way round the quote check. The mark is part of no fingerprint.
+
 ## 6. God page and group page
 
 `content/gods/<pantheon>/<id>.yaml`. A group (the Sample Sisters) is the same file with `type: group`; its members are relatives of a kind such as `member`.

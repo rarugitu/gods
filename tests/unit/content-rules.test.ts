@@ -1,0 +1,2172 @@
+// The content rules (tools/lib/content-rules*.ts): for every rule one case
+// that passes and one that fails, on the invented content of
+// tests/unit/fixtures/content/sample and the overlays of
+// tests/unit/fixtures/content-rules.
+
+import assert from "node:assert/strict";
+import {
+  cpSync,
+  mkdtempSync,
+  readFileSync,
+  rmSync,
+  writeFileSync,
+} from "node:fs";
+import { tmpdir } from "node:os";
+import { join } from "node:path";
+import { after, test } from "node:test";
+import { fileURLToPath } from "node:url";
+
+import {
+  checkFingerprint,
+  citables,
+  loadContent,
+} from "../../tools/lib/content.ts";
+import type { SourceInfo } from "../../tools/lib/content.ts";
+import {
+  RULES,
+  bracketFault,
+  editDistance,
+  emptyReason,
+  holdsName,
+  imageFileFault,
+  libraryFromRoot,
+  memoryLibrary,
+  runContentRules,
+  severityOf,
+  tiedGods,
+  volumeServes,
+} from "../../tools/lib/content-rules.ts";
+import type {
+  Finding,
+  LibraryAccess,
+  MemoryVolume,
+  Mode,
+  PassageChecker,
+  RuleCode,
+  Severity,
+} from "../../tools/lib/content-rules.ts";
+
+const SAMPLE = fileURLToPath(
+  new URL("./fixtures/content/sample", import.meta.url),
+);
+const OVERLAYS = fileURLToPath(
+  new URL("./fixtures/content-rules", import.meta.url),
+);
+
+const TESTUS = "content/gods/testian/testus.yaml";
+const TESTIA = "content/gods/testian/testia.yaml";
+const SISTERS = "content/gods/testian/sample-sisters.yaml";
+const MOCKISH_TESTUS = "content/gods/mockish/testus.yaml";
+const MOCKUS = "content/gods/mockish/mockus.yaml";
+const MOUNTAIN = "content/glossary/mock-mountain.yaml";
+const STATUE = "content/images/testus-statue.yaml";
+const LAMP = "content/images/testia-lamp.yaml";
+const ABOUT = "content/pages/about.yaml";
+const HOME = "content/pages/home.yaml";
+const INTRO = "content/pages/intro-testian.yaml";
+
+/** The day the approvals of the sample are dated. */
+const TODAY = "2026-12-23";
+
+const temporary: string[] = [];
+after(() => {
+  for (const dir of temporary) rmSync(dir, { recursive: true, force: true });
+});
+
+/** A copy of the sample, with an overlay of the content-rules fixtures laid over it. */
+function copyOfSample(overlay?: string): string {
+  const root = mkdtempSync(join(tmpdir(), "content-rules-test-"));
+  temporary.push(root);
+  cpSync(SAMPLE, root, { recursive: true });
+  if (overlay !== undefined) {
+    cpSync(join(OVERLAYS, overlay), root, { recursive: true });
+  }
+  return root;
+}
+
+function edit(root: string, file: string, change: (text: string) => string) {
+  const path = join(root, file);
+  writeFileSync(path, change(readFileSync(path, "utf8")));
+}
+
+/** Replaces one piece of text; fails when the piece is not there exactly once. */
+function swap(from: string, to: string): (text: string) => string {
+  return (text) => {
+    assert.equal(
+      text.split(from).length - 1,
+      1,
+      `expected exactly one ${JSON.stringify(from)}`,
+    );
+    return text.replace(from, () => to);
+  };
+}
+
+function lineOf(root: string, file: string, needle: string): number {
+  const text = readFileSync(join(root, file), "utf8");
+  const index = text.indexOf(needle);
+  assert.ok(index >= 0, `${file} holds ${JSON.stringify(needle)}`);
+  return text.slice(0, index).split("\n").length;
+}
+
+interface RunOptions {
+  mode?: Mode;
+  library?: LibraryAccess;
+  passages?: PassageChecker;
+  today?: string;
+  sources?: SourceInfo[];
+}
+
+function run(root: string, options: RunOptions = {}): Finding[] {
+  const model = loadContent(
+    options.sources === undefined ? root : { root, sources: options.sources },
+  );
+  return runContentRules(model, {
+    mode: options.mode ?? "draft",
+    library: options.library ?? libraryFromRoot(root),
+    today: options.today ?? TODAY,
+    ...(options.passages === undefined ? {} : { passages: options.passages }),
+  });
+}
+
+/** The library of a root as values, changed by `tweak`. */
+function tweakedLibrary(
+  root: string,
+  tweak: (volumes: MemoryVolume[]) => void,
+): LibraryAccess {
+  const disk = libraryFromRoot(root);
+  const volumes: MemoryVolume[] = disk.list().map((info) => {
+    const volume: MemoryVolume = {
+      id: info.id,
+      sources: [...info.sources],
+      languages: [...info.languages],
+      hasText: info.hasText,
+    };
+    if (info.stored) {
+      volume.pages = disk.load(info.id).pages.map((page) => ({
+        index: page.index,
+        lang: page.lang,
+        text: page.text,
+        ...(page.printed === null ? {} : { printed: page.printed }),
+      }));
+    }
+    return volume;
+  });
+  tweak(volumes);
+  return memoryLibrary(volumes);
+}
+
+function volumeOf(volumes: MemoryVolume[], id: string): MemoryVolume {
+  const volume = volumes.find((item) => item.id === id);
+  assert.ok(volume !== undefined, `the library has ${id}`);
+  return volume;
+}
+
+/** The sources of the sample in another order of authority. */
+function ranked(...ids: string[]): SourceInfo[] {
+  const groups: Record<string, string> = {
+    testament: "A",
+    ballad: "A",
+    handbook: "B",
+    fragmenta: "C",
+  };
+  return ids.map((id, i) => ({ id, rank: i + 1, group: groups[id] ?? "A" }));
+}
+
+/**
+ * Gives the summary sentence of the Sample Sisters a verdict, with the
+ * fingerprint of the sentence as it is.
+ */
+function giveSistersVerdict(root: string, verdict: string): void {
+  const model = loadContent(root);
+  const doc = model.gods.get("testian/sample-sisters");
+  assert.ok(doc !== undefined);
+  const citable = citables(doc).find((item) => item.ref === "s1");
+  assert.ok(citable !== undefined);
+  const print = checkFingerprint(citable, model.defaultLanguage);
+  const note =
+    verdict === "supported" ? "" : "      note: An invented doubt.\n";
+  const anchor =
+    "          - text: The Sample Sisters, three in number, sang when a trial passed\n";
+  edit(
+    root,
+    SISTERS,
+    swap(
+      anchor,
+      `${anchor}    check:\n      verdict: ${verdict}\n${note}      date: ${TODAY}\n      fingerprint: ${print}\n`,
+    ),
+  );
+}
+
+// ---------------------------------------------------------------------------
+// The table: one failing and one passing case per rule
+
+interface Case {
+  /** What the failing case shows. */
+  name: string;
+  code: RuleCode;
+  /** The file the finding is about. */
+  file: string;
+  severity: Severity;
+  message: RegExp;
+  /** The path of the finding inside the file. */
+  path?: string;
+  /** A piece of the file on whose line the finding stands. */
+  at?: string;
+  /** An overlay of the content-rules fixtures, for both cases. */
+  overlay?: string;
+  /** The change that makes the rule fire. */
+  breakIt?: (root: string) => void;
+  /** How the rules are run, for both cases. */
+  options?: (root: string) => RunOptions;
+  /** How the failing case is run, when it differs. */
+  failOptions?: (root: string) => RunOptions;
+  /**
+   * The passing case. Default: the sample as it is, with the same options,
+   * has no finding of this code in the same file.
+   */
+  pass?: {
+    change?: (root: string) => void;
+    file?: string;
+    options?: (root: string) => RunOptions;
+  };
+}
+
+const HANDBOOK_CITE = `      - source: handbook
+        passage: { en: entry "Testus", pl: hasło „Testus” }
+        volume: handbook-1
+        pages: [0]
+        quotes:
+          - text: Others make Nulla his mother.`;
+
+const BALLAD_SHOWN = `text: "[Testus], pierwszy z bogów prób, strzegł lampy"`;
+
+const CASES: Case[] = [
+  // --- 1. Every page exists in every language -----------------------------
+  {
+    name: "a page that is not translated yet is a note while it is written",
+    code: "language-missing",
+    file: TESTIA,
+    severity: "note",
+    message:
+      /^not written in "pl" yet: every page exists in every language of the site \(en, pl\)$/,
+    path: "",
+    pass: { file: TESTUS },
+  },
+  {
+    name: "a page that is not translated is an error for the release",
+    code: "language-missing",
+    file: TESTIA,
+    severity: "error",
+    message: /^not written in "pl" yet/,
+    options: () => ({ mode: "release" }),
+    pass: { file: TESTUS },
+  },
+  {
+    name: "an image without alt text in a language is a note while it is written",
+    code: "image-alt",
+    file: LAMP,
+    severity: "note",
+    message:
+      /^the image has no alt text in "pl": every image has its alt text in every language of the site \(en, pl\)$/,
+    path: "alt",
+    at: "alt:",
+    breakIt: (root) => {
+      edit(root, LAMP, swap("  pl: Testia przy lampie\n", ""));
+      edit(
+        root,
+        LAMP,
+        swap("  pl: Wykonano dla tej strony narzędziem AI\n", ""),
+      );
+      edit(
+        root,
+        LAMP,
+        swap("  pl: Kobieta liczy na palcach obok płonącej lampy.\n", ""),
+      );
+    },
+  },
+  {
+    name: "an image without alt text in a language is an error for the release",
+    code: "image-alt",
+    file: LAMP,
+    severity: "error",
+    message: /^the image has no alt text in "pl"/,
+    options: () => ({ mode: "release" }),
+    breakIt: (root) => {
+      edit(root, LAMP, swap("  pl: Testia przy lampie\n", ""));
+      edit(
+        root,
+        LAMP,
+        swap("  pl: Wykonano dla tej strony narzędziem AI\n", ""),
+      );
+      edit(
+        root,
+        LAMP,
+        swap("  pl: Kobieta liczy na palcach obok płonącej lampy.\n", ""),
+      );
+    },
+  },
+  {
+    name: "an image with alt text in one language and other texts in two is half translated",
+    code: "format",
+    file: STATUE,
+    severity: "error",
+    message:
+      /^no text in "pl", though the file has "pl" texts \(the first is title\.pl\)/,
+    path: "alt",
+    breakIt: (root) => {
+      edit(
+        root,
+        STATUE,
+        swap(
+          "  pl: Marmurowa figura brodatego boga, który trzyma laskę w kratę.\n",
+          "",
+        ),
+      );
+    },
+  },
+  {
+    name: "a part of the template that is neither filled nor marked is a note while the page is written",
+    code: "template-missing",
+    file: TESTIA,
+    severity: "note",
+    message:
+      /^the page template lacks "image": fill each part, or list it in "notKnown"/,
+    pass: { file: TESTUS },
+  },
+  {
+    name: "a part of the template that is neither filled nor marked is an error for the release",
+    code: "template-missing",
+    file: SISTERS,
+    severity: "error",
+    message: /^the page template lacks "variants" and "image"/,
+    options: () => ({ mode: "release" }),
+    breakIt: (root) => {
+      edit(
+        root,
+        SISTERS,
+        swap("myths, variants, image, rites]", "myths, rites]"),
+      );
+    },
+  },
+  {
+    name: "a reference to a page that does not exist yet is listed",
+    code: "reference-pending",
+    file: TESTUS,
+    severity: "note",
+    message:
+      /^"testian\/nulla" does not exist yet; "Nulla" is shown as plain words$/,
+    path: "variants[1].claims[0].text.en",
+    at: "en: The same handbook makes",
+    pass: { file: SISTERS },
+  },
+
+  // --- 2. Citations: source, volume, pages --------------------------------
+  {
+    name: "a citation of a source that is not in SOURCES.md",
+    code: "format",
+    file: TESTUS,
+    severity: "error",
+    message:
+      /^unknown source id "testamant" \(known: testament, ballad, handbook, fragmenta\)$/,
+    path: "symbols[0].cites[0].source",
+    breakIt: (root) => {
+      edit(
+        root,
+        TESTUS,
+        swap(
+          '- source: testament\n        work: trials\n        passage: "2"',
+          '- source: testamant\n        work: trials\n        passage: "2"',
+        ),
+      );
+    },
+  },
+  {
+    name: "a citation of a volume that is in neither the plan nor the library",
+    code: "citation-volume-unknown",
+    file: TESTUS,
+    severity: "error",
+    message:
+      /^unknown volume "handbook-9": it is in neither the fetch plan nor the source library \(known: testament-1, ballad-1, handbook-1, fragmenta-1\)$/,
+    path: "relatives[3].cites[0].volume",
+    at: "volume: handbook-9",
+    breakIt: (root) => {
+      edit(
+        root,
+        TESTUS,
+        swap(
+          "volume: handbook-1\n        pages: [0]\n        quotes:\n          - text: The Mockish people",
+          "volume: handbook-9\n        pages: [0]\n        quotes:\n          - text: The Mockish people",
+        ),
+      );
+    },
+  },
+  {
+    name: "a citation whose volume serves another source",
+    code: "citation-volume-source",
+    file: TESTUS,
+    severity: "error",
+    message:
+      /^volume "handbook-1" does not serve the source "fragmenta": it serves handbook, and the volumes of "fragmenta" are fragmenta-1$/,
+    path: "summary[2].cites[0].volume",
+    breakIt: (root) => {
+      edit(
+        root,
+        TESTUS,
+        swap(
+          'passage: "1"\n        volume: fragmenta-1',
+          'passage: "1"\n        volume: handbook-1',
+        ),
+      );
+    },
+  },
+  {
+    name: "a planned volume that is not fetched is a note while the page is written",
+    code: "citation-volume-pending",
+    file: TESTUS,
+    severity: "note",
+    message:
+      /^volume "testament-2" is planned but not fetched: its pages and 1 quote cannot be checked yet$/,
+    path: "symbols[0].cites[0].volume",
+    overlay: "planned",
+    breakIt: (root) => {
+      edit(
+        root,
+        TESTUS,
+        swap(
+          'passage: "2"\n        volume: testament-1',
+          'passage: "2"\n        volume: testament-2',
+        ),
+      );
+    },
+  },
+  {
+    name: "a planned volume that is not fetched is an error for the release",
+    code: "citation-volume-pending",
+    file: TESTUS,
+    severity: "error",
+    message: /^volume "testament-2" is planned but not fetched/,
+    overlay: "planned",
+    options: () => ({ mode: "release" }),
+    breakIt: (root) => {
+      edit(
+        root,
+        TESTUS,
+        swap(
+          'passage: "2"\n        volume: testament-1',
+          'passage: "2"\n        volume: testament-2',
+        ),
+      );
+    },
+  },
+  {
+    name: "a stored volume whose text does not match its checksum",
+    code: "citation-volume-unreadable",
+    file: MOCKISH_TESTUS,
+    severity: "error",
+    message:
+      /^volume "handbook-1" cannot be read, so none of its citations is checked: volume "handbook-1": text\.txt does not match its recorded checksum$/,
+    path: "relatives[0].cites[0].volume",
+    breakIt: (root) => {
+      edit(
+        root,
+        "sources/library/handbook-1/text.txt",
+        swap("Others make", "Others made"),
+      );
+    },
+  },
+  {
+    name: "a cited scan page that the volume does not have",
+    code: "citation-page-range",
+    file: TESTUS,
+    severity: "error",
+    message:
+      /^volume "testament-1" has no scan page 9 \(it has scan pages 0 to 3\)$/,
+    path: "myths[0].claims[1].cites[0].pages[0]",
+    at: "pages: [9]",
+    breakIt: (root) => {
+      edit(
+        root,
+        TESTUS,
+        swap(
+          'passage: "2"\n            volume: testament-1\n            pages: [3]',
+          'passage: "2"\n            volume: testament-1\n            pages: [9]',
+        ),
+      );
+    },
+  },
+
+  // --- 3. Quotes ------------------------------------------------------------
+  {
+    name: "a quote with one word changed",
+    code: "quote-not-found",
+    file: TESTUS,
+    severity: "error",
+    message:
+      /^the quote "and the trials began again\." is not in the stored text of "testament-1" \(cited: scan page 3\); its first 4 of 5 words are on scan page 3 \(printed 3\); after "the trials began" the page reads "anew\. On the first day of every week th…" where the quote has "again\."$/,
+    path: "myths[0].claims[1].cites[0].quotes[0]",
+    at: "- text: and the trials began again.",
+    breakIt: (root) => {
+      edit(
+        root,
+        TESTUS,
+        swap("and the trials began anew.", "and the trials began again."),
+      );
+    },
+  },
+  {
+    name: "a quote that differs from the book in a capital letter",
+    code: "quote-not-found",
+    file: TESTUS,
+    severity: "error",
+    message:
+      /is not in the stored text of "testament-1" \(cited: scan page 2\); scan page 2 \(printed 2\) has these words with other capitals or marks: "In his hand Testus bore a checkered staff\."; a quote is copied from the stored text, letter for letter$/,
+    breakIt: (root) => {
+      edit(
+        root,
+        TESTUS,
+        swap(
+          "- text: In his hand Testus bore a checkered staff.",
+          "- text: in his hand Testus bore a checkered staff.",
+        ),
+      );
+    },
+  },
+  {
+    name: "a quote that is in no page of the volume",
+    code: "quote-not-found",
+    file: TESTUS,
+    severity: "error",
+    message:
+      /is not in the stored text of "testament-1" \(cited: scan page 2\); no page of the volume has its opening words$/,
+    breakIt: (root) => {
+      edit(
+        root,
+        TESTUS,
+        swap(
+          "- text: In his hand Testus bore a checkered staff.",
+          "- text: Nothing of this stands in the invented book.",
+        ),
+      );
+    },
+  },
+  {
+    name: "a quote that stands on another scan page than the cited one",
+    code: "quote-wrong-page",
+    file: TESTUS,
+    severity: "error",
+    message:
+      /^the quote "and the trials began anew\." is not on scan page 2 of "testament-1" as cited; it is found on scan page 3 \(printed 3\)$/,
+    path: "myths[0].claims[1].cites[0].quotes[0]",
+    breakIt: (root) => {
+      edit(
+        root,
+        TESTUS,
+        swap(
+          'passage: "2"\n            volume: testament-1\n            pages: [3]',
+          'passage: "2"\n            volume: testament-1\n            pages: [2]',
+        ),
+      );
+    },
+  },
+  {
+    name: "a quote across a page break is accepted with a note when the citation names both pages",
+    code: "quote-split",
+    file: TESTUS,
+    severity: "note",
+    message:
+      /^the quote "before the first trial was run\. In his hand Testus bore a c…" was found across the page break between scan pages 1 and 2 of "testament-1", which the citation both names: accepted, but weaker evidence/,
+    path: "relatives[1].cites[0].quotes[0]",
+    breakIt: (root) => {
+      edit(
+        root,
+        TESTUS,
+        swap(
+          "pages: [1]\n        quotes:\n          - text: Protos begat them both before the first trial was run.",
+          "pages: [1, 2]\n        quotes:\n          - text: before the first trial was run. In his hand Testus bore a checkered staff.",
+        ),
+      );
+    },
+  },
+  {
+    name: "a quote across a page break when the citation names one page",
+    code: "quote-split-pages",
+    file: TESTUS,
+    severity: "error",
+    message:
+      /runs over the page break between scan pages 1 and 2 of "testament-1", but the citation names scan page 1: name both pages in the citation, or cite it as two quotes$/,
+    path: "relatives[1].cites[0].quotes[0]",
+    breakIt: (root) => {
+      edit(
+        root,
+        TESTUS,
+        swap(
+          "- text: Protos begat them both before the first trial was run.",
+          "- text: before the first trial was run. In his hand Testus bore a checkered staff.",
+        ),
+      );
+    },
+  },
+  {
+    name: "a quote of a volume without recognised text needs its mark",
+    code: "quote-image-marker",
+    file: TESTUS,
+    severity: "error",
+    message:
+      /^volume "ballad-2" has no recognised text, so this quote cannot be found by script: read it from the page image and mark it with "fromImage: true"$/,
+    path: "summary[0].cites[1].quotes[0]",
+    overlay: "planned",
+    breakIt: (root) => {
+      edit(
+        root,
+        TESTUS,
+        swap(
+          "volume: ballad-1\n        pages: [0]\n        quotes:",
+          "volume: ballad-2\n        pages: [0]\n        quotes:",
+        ),
+      );
+    },
+  },
+  {
+    name: "the mark of a quote read from the image, on a volume that has text",
+    code: "quote-image-marker",
+    file: TESTUS,
+    severity: "error",
+    message:
+      /^volume "ballad-1" has recognised text, so this quote is checked against it: remove "fromImage", and copy the quote from the stored text$/,
+    path: "summary[0].cites[1].quotes[0].fromImage",
+    at: "fromImage: true",
+    overlay: "planned",
+    breakIt: (root) => {
+      edit(
+        root,
+        TESTUS,
+        swap(
+          "          - text: Probus, pierwszy z bogow prob, strzegł lampy\n",
+          "          - text: Probus, pierwszy z bogow prob, strzegł lampy\n            fromImage: true\n",
+        ),
+      );
+    },
+  },
+  {
+    name: "a marked quote of a volume without recognised text is listed for proofreading",
+    code: "quote-from-image",
+    file: TESTUS,
+    severity: "note",
+    message:
+      /^the quote "Probus, pierwszy z bogow prob, strzegł lampy" cannot be checked by script, because volume "ballad-2" has no recognised text: to be proofread against the page image \(scan page 0\)$/,
+    path: "summary[0].cites[1].quotes[0]",
+    overlay: "planned",
+    breakIt: (root) => {
+      edit(
+        root,
+        TESTUS,
+        swap(
+          "volume: ballad-1\n        pages: [0]\n        quotes:",
+          "volume: ballad-2\n        pages: [0]\n        quotes:",
+        ),
+      );
+      edit(
+        root,
+        TESTUS,
+        swap(
+          "          - text: Probus, pierwszy z bogow prob, strzegł lampy\n",
+          "          - text: Probus, pierwszy z bogow prob, strzegł lampy\n            fromImage: true\n",
+        ),
+      );
+    },
+  },
+  {
+    name: "a quote shown as the words of the edition in a language the volume is not in",
+    code: "shown-language",
+    file: TESTUS,
+    severity: "error",
+    message:
+      /^the quote is shown on "en" pages as the words of the edition, but volume "ballad-1" is in pl: quote an edition in "en", or give our own translation with "ours: true"$/,
+    path: "summary[0].cites[1].quotes[0].shown.en",
+    breakIt: (root) => {
+      edit(
+        root,
+        TESTUS,
+        swap(
+          `              pl:\n                ${BALLAD_SHOWN}`,
+          "              en: {}",
+        ),
+      );
+    },
+  },
+  {
+    name: "a quote shown as the words of the edition from a page tagged with another language",
+    code: "shown-page-language",
+    file: TESTUS,
+    severity: "warning",
+    message:
+      /^the quote is shown on "en" pages as the words of the edition, but scan page 1 of "testament-1" is tagged "la": look at the page$/,
+    path: "summary[0].cites[0].quotes[0].shown.en",
+    options: (root) => ({
+      library: tweakedLibrary(root, (volumes) => {
+        volumeOf(volumes, "testament-1").languages = ["en", "la"];
+      }),
+    }),
+    failOptions: (root) => ({
+      library: tweakedLibrary(root, (volumes) => {
+        const volume = volumeOf(volumes, "testament-1");
+        volume.languages = ["en", "la"];
+        for (const page of volume.pages ?? []) {
+          if (page.index === 1) page.lang = "la";
+        }
+      }),
+    }),
+  },
+  {
+    name: "a quote marked as our own translation into the language of its volume",
+    code: "shown-ours",
+    file: TESTUS,
+    severity: "warning",
+    message:
+      /^the quote is marked as our own translation into "pl", but the passage is in "pl" already: show the words of the edition$/,
+    path: "summary[0].cites[1].quotes[0].shown.pl",
+    breakIt: (root) => {
+      edit(
+        root,
+        TESTUS,
+        swap(BALLAD_SHOWN, `${BALLAD_SHOWN}\n                ours: true`),
+      );
+    },
+  },
+  {
+    name: "a shown quote with a bracket that is not closed",
+    code: "shown-brackets",
+    file: TESTUS,
+    severity: "warning",
+    message:
+      /^a "\[" is not closed: square brackets mark a changed word and come in pairs$/,
+    path: "summary[0].cites[1].quotes[0].shown.pl.text",
+    at: 'text: "[Testus, pierwszy',
+    breakIt: (root) => {
+      edit(
+        root,
+        TESTUS,
+        swap('text: "[Testus], pierwszy', 'text: "[Testus, pierwszy'),
+      );
+    },
+  },
+  {
+    name: "a shown quote with fewer lines than the stored quote",
+    code: "shown-lines",
+    file: TESTUS,
+    severity: "warning",
+    message:
+      /^the shown words have 1 line, the stored quote has 2: the lines of a quote stay as they are$/,
+    breakIt: (root) => {
+      edit(
+        root,
+        TESTUS,
+        swap(
+          "          - text: Probus, pierwszy z bogow prob, strzegł lampy\n",
+          "          - text: |-\n              Probus, pierwszy z bogow prob, strzegł lampy\n              na Gorze Atrap, a siostra jego liczyła proby.\n",
+        ),
+      );
+      edit(
+        root,
+        TESTUS,
+        swap(
+          BALLAD_SHOWN,
+          'text: "[Testus], pierwszy z bogów prób, strzegł lampy na Górze Atrap, a siostra jego liczyła próby."',
+        ),
+      );
+    },
+    pass: {
+      change: (root) => {
+        edit(
+          root,
+          TESTUS,
+          swap(
+            "          - text: Probus, pierwszy z bogow prob, strzegł lampy\n",
+            "          - text: |-\n              Probus, pierwszy z bogow prob, strzegł lampy\n              na Gorze Atrap, a siostra jego liczyła proby.\n",
+          ),
+        );
+        edit(
+          root,
+          TESTUS,
+          swap(
+            BALLAD_SHOWN,
+            "text: |-\n                  [Testus], pierwszy z bogów prób, strzegł lampy\n                  na Górze Atrap, a siostra jego liczyła próby.",
+          ),
+        );
+      },
+    },
+  },
+  {
+    name: "a shown quote with many more words than the stored quote",
+    code: "shown-length",
+    file: TESTUS,
+    severity: "warning",
+    message:
+      /^the shown words are 14 words, the stored quote is 7: a shown quote changes spelling, not what is said/,
+    breakIt: (root) => {
+      edit(
+        root,
+        TESTUS,
+        swap(
+          BALLAD_SHOWN,
+          'text: "[Testus], pierwszy z bogów prób, strzegł lampy i nigdy jej nie zgasił ani razu"',
+        ),
+      );
+    },
+  },
+  {
+    name: "a shown quote that is other words than the stored quote",
+    code: "shown-words",
+    file: TESTUS,
+    severity: "warning",
+    message:
+      /^the shown words differ from the stored quote in [0-9]+ of 36 letters, more than spelling explains: show the words of the book, or mark our own translation with "ours: true"$/,
+    breakIt: (root) => {
+      edit(
+        root,
+        TESTUS,
+        swap(
+          BALLAD_SHOWN,
+          'text: "[Testus], ostatni spośród synów burzy, zgasił świecę"',
+        ),
+      );
+    },
+  },
+  {
+    name: "a passage that the passage index puts on another page",
+    code: "passage-address",
+    file: TESTUS,
+    severity: "error",
+    message: /^testament lamps 2 sits on scan page 2, not on scan page 3$/,
+    path: "myths[0].claims[1].cites[0].passage",
+    at: 'passage: "2"\n            volume',
+    options: () => ({ passages: () => ({ status: "ok", message: "ok" }) }),
+    failOptions: () => ({
+      passages: (query) =>
+        query.work === "lamps" && query.passage === "2" && query.page === 3
+          ? {
+              status: "mismatch",
+              message:
+                "testament lamps 2 sits on scan page 2, not on scan page 3",
+            }
+          : { status: "ok", message: "ok" },
+    }),
+  },
+  {
+    name: "a passage that is not an address the passage index can read",
+    code: "passage-form",
+    file: MOCKISH_TESTUS,
+    severity: "warning",
+    message: /^handbook: "entry "Testus"" is not a valid address$/,
+    path: "relatives[0].cites[0].passage",
+    options: () => ({ passages: () => ({ status: "ok", message: "ok" }) }),
+    failOptions: () => ({
+      passages: (query) =>
+        query.source === "handbook"
+          ? {
+              status: "invalid",
+              message: `${query.source}: "${query.passage}" is not a valid address`,
+            }
+          : { status: "ok", message: "ok" },
+    }),
+  },
+  {
+    name: "a citation whose volume has no passage index",
+    code: "passage-unchecked",
+    file: MOUNTAIN,
+    severity: "note",
+    message: /^cannot be checked: volume testament-1 is not indexed$/,
+    path: "claims[0].cites[0].passage",
+    options: () => ({ passages: () => ({ status: "ok", message: "ok" }) }),
+    failOptions: () => ({
+      passages: (query) => ({
+        status: "unchecked",
+        message: `cannot be checked: volume ${query.volume} is not indexed`,
+      }),
+    }),
+  },
+
+  // --- 4. Every sentence about mythology has a citation -------------------
+  {
+    name: "a sentence with neither a citation nor a reason",
+    code: "format",
+    file: TESTUS,
+    severity: "error",
+    message:
+      /^the claim has no citation: give "cites" with at least one citation, or "exempt" with the reason the sentence says nothing about mythology$/,
+    path: "summary[3]",
+    breakIt: (root) => {
+      edit(
+        root,
+        TESTUS,
+        swap(
+          "    exempt: Navigation. The pairing itself is cited under the relatives.\n",
+          "",
+        ),
+      );
+    },
+  },
+  {
+    name: "an exempt sentence on a page about mythology is listed with its reason",
+    code: "exempt-listed",
+    file: TESTUS,
+    severity: "note",
+    message:
+      /^"s4" has no citation, for the reason "Navigation\. The pairing itself is cited under the relatives\.": "The Mockish people knew him too: see \[\[mockish\/testus\|the Mockish Testus\]\]\."$/,
+    path: "summary[3].exempt",
+    at: "exempt: Navigation. The pairing",
+    pass: { file: SISTERS },
+  },
+  {
+    name: "an exempt sentence is still listed for the release",
+    code: "exempt-listed",
+    file: INTRO,
+    severity: "note",
+    message: /^"i2" has no citation, for the reason "Navigation\."/,
+    options: () => ({ mode: "release" }),
+    pass: { file: HOME },
+  },
+  {
+    name: "a reason that says nothing is a warning while the page is written",
+    code: "exempt-reason",
+    file: INTRO,
+    severity: "warning",
+    message:
+      /^the reason "TODO" says nothing: say in a few words why the sentence "i2" states nothing about mythology, so that the owner can judge it$/,
+    path: "body[0].claims[1].exempt",
+    breakIt: (root) => {
+      edit(root, INTRO, swap("exempt: Navigation.", "exempt: TODO"));
+    },
+  },
+  {
+    name: "a reason that says nothing is an error for the release",
+    code: "exempt-reason",
+    file: INTRO,
+    severity: "error",
+    message: /^the reason "TODO" says nothing/,
+    options: () => ({ mode: "release" }),
+    breakIt: (root) => {
+      edit(root, INTRO, swap("exempt: Navigation.", "exempt: TODO"));
+    },
+  },
+  {
+    name: "a statement none of whose citations quotes its passage",
+    code: "cites-without-quote",
+    file: SISTERS,
+    severity: "warning",
+    message:
+      /^the citation of "s1" quotes no passage: give at least one quote, so that the review sheet can show the passage next to the statement$/,
+    path: "summary[0].cites",
+    breakIt: (root) => {
+      edit(
+        root,
+        SISTERS,
+        swap(
+          "        quotes:\n          - text: The Sample Sisters, three in number, sang when a trial passed\n",
+          "",
+        ),
+      );
+    },
+  },
+
+  // --- 5. The main version cites the highest-ranked source ----------------
+  {
+    name: "a variant that cites a higher-ranked source than the main version",
+    code: "variant-rank",
+    file: TESTUS,
+    severity: "error",
+    message:
+      /^the main version \("s1"\) rests on "testament" \(rank 2\), but the variant "keeper-testia" cites "handbook" \(rank 1\), which ranks higher: the highest-ranked source gives the main version, and the others follow as variants$/,
+    path: "variants[0]",
+    at: "- id: keeper-testia",
+    failOptions: () => ({
+      sources: ranked("handbook", "testament", "ballad", "fragmenta"),
+    }),
+  },
+  {
+    name: "a variant of a relative, counted with the relatives that belong to it",
+    code: "variant-rank",
+    file: TESTUS,
+    severity: "error",
+    message:
+      /^the main version \("rel-protos"\) rests on "handbook" \(rank 3\), but the variant "mother-nulla" cites "testament" \(rank 1\)/,
+    path: "variants[1]",
+    breakIt: (root) => {
+      // The main version now rests on the handbook; the relative that
+      // belongs to the variant cites the higher-ranked book.
+      edit(
+        root,
+        TESTUS,
+        swap(
+          `      - source: testament
+        work: trials
+        passage: "1"
+        volume: testament-1
+        pages: [1]
+        quotes:
+          - text: Protos begat them both before the first trial was run.`,
+          HANDBOOK_CITE,
+        ),
+      );
+      edit(
+        root,
+        TESTUS,
+        swap(
+          `    variant: mother-nulla\n    cites:\n${HANDBOOK_CITE}`,
+          `    variant: mother-nulla
+    cites:
+      - source: testament
+        work: trials
+        passage: "1"
+        volume: testament-1
+        pages: [1]
+        quotes:
+          - text: Protos begat them both before the first trial was run.`,
+        ),
+      );
+    },
+  },
+  {
+    name: "a main version without any citation, beside a cited variant",
+    code: "variant-rank",
+    file: TESTUS,
+    severity: "error",
+    message:
+      /^the main version \("s4"\) cites no source, while the variant "keeper-testia" cites "handbook" \(rank 3\): the highest-ranked source gives the main version$/,
+    breakIt: (root) => {
+      edit(
+        root,
+        TESTUS,
+        swap(
+          "  - id: keeper-testia\n    of: s1",
+          "  - id: keeper-testia\n    of: s4",
+        ),
+      );
+    },
+  },
+  {
+    name: "a variant that cites no source",
+    code: "variant-uncited",
+    file: TESTUS,
+    severity: "error",
+    message:
+      /^the variant "keeper-testia" cites no source: every other version is cited$/,
+    path: "variants[0]",
+    breakIt: (root) => {
+      edit(
+        root,
+        TESTUS,
+        swap(
+          `        cites:
+          - source: handbook
+            passage: { en: entry "Testus", pl: hasło „Testus” }
+            volume: handbook-1
+            pages: [0]
+            quotes:
+              - text: Some say that the lamp was kept not by Testus but by Testia.`,
+          "        exempt: An invented reason, for the test.",
+        ),
+      );
+    },
+  },
+  {
+    name: "citations of one statement that are not in rank order",
+    code: "cite-order",
+    file: TESTUS,
+    severity: "warning",
+    message:
+      /^"ballad" \(rank 1\) is listed after "testament" \(rank 2\): the citations of a statement are listed in rank order, the highest-ranked source first$/,
+    path: "summary[0].cites[1]",
+    at: "- source: ballad\n        passage: { en: stanza 1, pl: strofa 1 }\n        volume: ballad-1\n        pages: [0]\n        quotes:",
+    failOptions: () => ({
+      sources: ranked("ballad", "testament", "handbook", "fragmenta"),
+    }),
+  },
+
+  // --- 6. Approvals and verdicts ------------------------------------------
+  {
+    name: "an approved text that changed",
+    code: "approval-stale",
+    file: TESTUS,
+    severity: "error",
+    message:
+      /^approved text changed: the approval of 2026-12-23 in "en" was given for sha256:758fa4dbb9a4…, and the text now gives sha256:[0-9a-f]{12}…; the owner must approve again$/,
+    path: "approvals.en",
+    at: "  en:\n    date: 2026-12-23\n    fingerprint: sha256:758f",
+    breakIt: (root) => {
+      edit(
+        root,
+        TESTUS,
+        swap(
+          "en: Testus is the first of the sample gods",
+          "en: Testus is the second of the sample gods",
+        ),
+      );
+    },
+  },
+  {
+    name: "an approved image whose file changed",
+    code: "approval-stale",
+    file: STATUE,
+    severity: "error",
+    message:
+      /^approved text changed: the approval of 2026-12-23 in "pl" was given for sha256:71adf811eb54…, and the record or its image file now gives/,
+    path: "approvals.pl",
+    breakIt: (root) => {
+      const path = join(root, "content/images/testus-statue.png");
+      writeFileSync(
+        path,
+        Buffer.concat([readFileSync(path), Buffer.from([0])]),
+      );
+    },
+  },
+  {
+    name: "an approval dated in the future",
+    code: "approval-date",
+    file: MOUNTAIN,
+    severity: "error",
+    message:
+      /^the approval in "pl" is dated 2027-01-15, which is after today \(2026-12-23\): an approval is recorded on the day the owner gives it$/,
+    path: "approvals.pl.date",
+    breakIt: (root) => {
+      edit(
+        root,
+        MOUNTAIN,
+        swap("  pl:\n    date: 2026-12-23", "  pl:\n    date: 2027-01-15"),
+      );
+    },
+    pass: {
+      // The day after today is let pass: the owner may be ahead of UTC.
+      change: (root) => {
+        edit(
+          root,
+          MOUNTAIN,
+          swap("  pl:\n    date: 2026-12-23", "  pl:\n    date: 2026-12-24"),
+        );
+      },
+    },
+  },
+  {
+    name: "an approval with a date that is none",
+    code: "format",
+    file: MOUNTAIN,
+    severity: "error",
+    message: /^"2026-13-45" is not a date of the calendar$/,
+    path: "approvals.pl.date",
+    breakIt: (root) => {
+      edit(
+        root,
+        MOUNTAIN,
+        swap("  pl:\n    date: 2026-12-23", "  pl:\n    date: 2026-13-45"),
+      );
+    },
+  },
+  {
+    name: "a translation approved while the drafted language is not",
+    code: "approval-order",
+    file: TESTUS,
+    severity: "error",
+    message:
+      /^approved in "pl", but not approved in "en": a translation is made from the approved "en" text, and approved after it$/,
+    path: "approvals.pl",
+    breakIt: (root) => {
+      edit(
+        root,
+        TESTUS,
+        swap(
+          "  en:\n    date: 2026-12-23\n    fingerprint: sha256:758fa4dbb9a4beae5e630a68a24c6b1212f2f072cfd4a240f12771e0ae80a0f0\n",
+          "",
+        ),
+      );
+    },
+  },
+  {
+    name: "a translation approved, and the drafted language changed afterwards",
+    code: "approval-order",
+    file: TESTUS,
+    severity: "error",
+    message:
+      /^approved in "pl", but the "en" text changed after its approval: a translation is made from the approved "en" text/,
+    breakIt: (root) => {
+      edit(
+        root,
+        TESTUS,
+        swap(
+          "en: Testus is the first of the sample gods",
+          "en: Testus is the second of the sample gods",
+        ),
+      );
+    },
+  },
+  {
+    name: "a glossary entry approved with a page that does not exist",
+    code: "format",
+    file: MOUNTAIN,
+    severity: "error",
+    message:
+      /^no page "testian\/nobody": an entry is approved with the page that first needs it$/,
+    path: "approvals.en.with",
+    breakIt: (root) => {
+      edit(
+        root,
+        MOUNTAIN,
+        swap(
+          "774ee\n    with: testian/testus",
+          "774ee\n    with: testian/nobody",
+        ),
+      );
+    },
+  },
+  {
+    name: "a glossary entry approved with a page that does not refer to it",
+    code: "approval-with",
+    file: MOUNTAIN,
+    severity: "warning",
+    message:
+      /^the entry was approved in "en" with "testian\/sample-sisters", but that page does not refer to "glossary:mock-mountain": name the page that first needed the entry$/,
+    path: "approvals.en.with",
+    breakIt: (root) => {
+      edit(
+        root,
+        MOUNTAIN,
+        swap(
+          "774ee\n    with: testian/testus",
+          "774ee\n    with: testian/sample-sisters",
+        ),
+      );
+    },
+  },
+  {
+    name: "a file that is not approved is an error for the release, and nothing before it",
+    code: "approval-missing",
+    file: ABOUT,
+    severity: "error",
+    message:
+      /^not approved in "en" and "pl": for the release every file is approved in every language$/,
+    path: "",
+    failOptions: () => ({ mode: "release" }),
+  },
+  {
+    name: "an approved file is not reported as unapproved for the release",
+    code: "approval-missing",
+    file: SISTERS,
+    severity: "error",
+    message: /^not approved in "en" and "pl"/,
+    options: () => ({ mode: "release" }),
+    pass: { file: TESTUS },
+  },
+  {
+    name: "a statement that changed after its verdict is a warning while the page is written",
+    code: "verdict-stale",
+    file: SISTERS,
+    severity: "warning",
+    message:
+      /^"s1" changed after the pre-check of 2026-12-23 gave the verdict "supported" \("The Sample Sisters are four, and they sing when a trial pas…"\): the statement, a citation or a quote is no longer what was checked; check it again$/,
+    path: "summary[0].check",
+    at: "    check:",
+    breakIt: (root) => {
+      giveSistersVerdict(root, "supported");
+      edit(
+        root,
+        SISTERS,
+        swap(
+          "en: The Sample Sisters are three",
+          "en: The Sample Sisters are four",
+        ),
+      );
+    },
+    pass: {
+      change: (root) => {
+        giveSistersVerdict(root, "supported");
+      },
+    },
+  },
+  {
+    name: "a stale verdict in an approved file is an error",
+    code: "verdict-stale",
+    file: TESTUS,
+    severity: "error",
+    message:
+      /^"s2" changed after the pre-check of 2026-12-23 gave the verdict "partly"/,
+    path: "summary[1].check",
+    breakIt: (root) => {
+      // A quote that is not shown is no part of the approved text, but it
+      // is what the pre-check compared the sentence with.
+      edit(
+        root,
+        TESTUS,
+        swap(
+          "- text: Testia his sister counted the trials, and none was lost.",
+          "- text: Testia his sister counted the trials, and none was lost",
+        ),
+      );
+    },
+  },
+  {
+    name: "a stale verdict is an error for the release",
+    code: "verdict-stale",
+    file: SISTERS,
+    severity: "error",
+    message: /^"s1" changed after the pre-check/,
+    options: () => ({ mode: "release" }),
+    breakIt: (root) => {
+      giveSistersVerdict(root, "supported");
+      edit(
+        root,
+        SISTERS,
+        swap(
+          "en: The Sample Sisters are three",
+          "en: The Sample Sisters are four",
+        ),
+      );
+    },
+  },
+  {
+    name: 'the verdict "not-supported" is a warning while the page is written',
+    code: "verdict-not-supported",
+    file: SISTERS,
+    severity: "warning",
+    message:
+      /^the pre-check found "s1" not supported by its passages \(An invented doubt\.\): correct the statement or take it out; no such claim is left on a page$/,
+    path: "summary[0].check",
+    breakIt: (root) => {
+      giveSistersVerdict(root, "not-supported");
+    },
+  },
+  {
+    name: 'the verdict "not-supported" in an approved file is an error',
+    code: "verdict-not-supported",
+    file: TESTUS,
+    severity: "error",
+    message:
+      /^the pre-check found "s2" not supported by its passages \(The passage says that she counted the trials, not that she still does\.\)/,
+    path: "summary[1].check",
+    breakIt: (root) => {
+      edit(root, TESTUS, swap("verdict: partly", "verdict: not-supported"));
+    },
+  },
+  {
+    name: 'the verdict "partly" without a flag for the owner',
+    code: "verdict-partly",
+    file: TESTUS,
+    severity: "warning",
+    message:
+      /^the pre-check found "s2" only partly supported \(The passage says that she counted the trials, not that she still does\.\): correct the statement, or put it to the owner with a flag$/,
+    path: "summary[1].check",
+    breakIt: (root) => {
+      edit(
+        root,
+        TESTUS,
+        swap(
+          `    flags:
+      - note: Is the present tense acceptable here?
+        by: checker
+        date: 2026-12-23
+        status: resolved
+        answer: Yes, summaries are written in the present tense.
+`,
+          "",
+        ),
+      );
+    },
+  },
+  {
+    name: "statements of an approved file without a verdict",
+    code: "verdict-missing",
+    file: MOUNTAIN,
+    severity: "warning",
+    message:
+      /^1 of 1 statements have no verdict of the pre-check \(g1\): a page is pre-checked before the owner reviews it$/,
+    path: "",
+    // A file that carries no approval is not expected to be pre-checked yet.
+    pass: { file: SISTERS },
+  },
+  {
+    name: "statements without a verdict are pointed out for the release",
+    code: "verdict-missing",
+    file: SISTERS,
+    severity: "warning",
+    message:
+      /^4 of 4 statements have no verdict of the pre-check \(prima, secunda, tertia, s1\)/,
+    options: () => ({ mode: "release" }),
+    pass: {
+      file: SISTERS,
+      options: () => ({ mode: "draft" }),
+    },
+  },
+  {
+    name: "an open flag is listed while the page is written",
+    code: "flag-open",
+    file: TESTUS,
+    severity: "note",
+    message: /^open flag on "s2": Is the present tense acceptable here\?$/,
+    path: "summary[1].flags[0]",
+    at: "- note: Is the present tense acceptable here?",
+    breakIt: (root) => {
+      edit(root, TESTUS, swap("status: resolved", "status: open"));
+    },
+  },
+  {
+    name: "an open flag is a warning for the release",
+    code: "flag-open",
+    file: TESTUS,
+    severity: "warning",
+    message: /^open flag on "s2"/,
+    options: () => ({ mode: "release" }),
+    breakIt: (root) => {
+      edit(root, TESTUS, swap("status: resolved", "status: open"));
+    },
+  },
+
+  // --- 7. Images -------------------------------------------------------------
+  {
+    name: "an image without its origin",
+    code: "format",
+    file: STATUE,
+    severity: "error",
+    message: /^missing "origin": the address the image was taken from$/,
+    breakIt: (root) => {
+      edit(
+        root,
+        STATUE,
+        swap("origin: https://museum.example/objects/1\n", ""),
+      );
+    },
+  },
+  {
+    name: "an image without a licence",
+    code: "format",
+    file: STATUE,
+    severity: "error",
+    message: /^missing; expected text$/,
+    path: "licence",
+    breakIt: (root) => {
+      edit(root, STATUE, swap("licence: public-domain\n", ""));
+    },
+  },
+  {
+    name: "an image with a licence that the data file does not allow",
+    code: "format",
+    file: STATUE,
+    severity: "error",
+    message:
+      /^unknown licence "cc-by-nc" \(licences\.yaml has: public-domain, cc0\)$/,
+    path: "licence",
+    breakIt: (root) => {
+      edit(root, STATUE, swap("licence: public-domain", "licence: cc-by-nc"));
+    },
+  },
+  {
+    name: "an image record without a credit line",
+    code: "format",
+    file: STATUE,
+    severity: "error",
+    message:
+      /^expected one line of text, or one line per language; found nothing$/,
+    path: "credit",
+    breakIt: (root) => {
+      edit(
+        root,
+        STATUE,
+        swap("credit: Example Museum of Fixtures, object 1\n", ""),
+      );
+    },
+  },
+  {
+    name: "an image record without its image file",
+    code: "format",
+    file: STATUE,
+    severity: "error",
+    message: /^the image file "testus-statue\.png" is not next to its record$/,
+    path: "file",
+    breakIt: (root) => {
+      rmSync(join(root, "content/images/testus-statue.png"));
+    },
+  },
+  {
+    name: "a page that shows an image without a record",
+    code: "format",
+    file: TESTUS,
+    severity: "error",
+    message:
+      /^no image record "testus-bust" \(images\/ has: testia-lamp, testus-statue\)$/,
+    path: "image",
+    breakIt: (root) => {
+      edit(root, TESTUS, swap("image: testus-statue", "image: testus-bust"));
+    },
+  },
+  {
+    name: "an AI image that is not labelled as one",
+    code: "format",
+    file: LAMP,
+    severity: "error",
+    message:
+      /^"ai" describes an AI-generated image, but "aiGenerated" is false$/,
+    path: "ai",
+    breakIt: (root) => {
+      edit(root, LAMP, swap("aiGenerated: true", "aiGenerated: false"));
+    },
+  },
+  {
+    name: "an image record that does not say whether the image is AI-generated",
+    code: "format",
+    file: LAMP,
+    severity: "error",
+    message: /^missing; expected true or false$/,
+    path: "aiGenerated",
+    breakIt: (root) => {
+      edit(root, LAMP, swap("aiGenerated: true\n", ""));
+    },
+  },
+  {
+    name: "an image file that is not the kind of image its name says",
+    code: "image-file",
+    file: STATUE,
+    severity: "error",
+    message:
+      /^"testus-statue\.png": the file is not a PNG image; the record needs the image itself next to it$/,
+    path: "file",
+    at: "file: testus-statue.png",
+    breakIt: (root) => {
+      writeFileSync(
+        join(root, "content/images/testus-statue.png"),
+        "<html>not found</html>",
+      );
+    },
+  },
+  {
+    name: "an image file that is empty",
+    code: "image-file",
+    file: LAMP,
+    severity: "error",
+    message: /^"testia-lamp\.svg": the file is empty/,
+    breakIt: (root) => {
+      writeFileSync(join(root, "content/images/testia-lamp.svg"), "");
+    },
+  },
+  {
+    name: "an AI image that cites no passage for what it shows",
+    code: "image-ai-uncited",
+    file: LAMP,
+    severity: "warning",
+    message:
+      /^the AI-generated image cites no passage: an AI image shows only attributes described in the listed sources, so cite the passages that describe them$/,
+    path: "ai",
+    breakIt: (root) => {
+      edit(
+        root,
+        LAMP,
+        swap(
+          `  cites:
+    - source: testament
+      work: trials
+      passage: "1"
+      volume: testament-1
+      pages: [1]
+      quotes:
+        - text: Testia his sister counted the trials
+`,
+          "",
+        ),
+      );
+    },
+  },
+  {
+    name: "an image that no page shows is listed",
+    code: "image-unused",
+    file: LAMP,
+    severity: "note",
+    message: /^no page shows this image$/,
+    pass: { file: STATUE },
+  },
+  {
+    name: "a page approved in a language in which its image is not",
+    code: "image-approval",
+    file: TESTUS,
+    severity: "warning",
+    message:
+      /^the page is approved in "pl", but its image "testus-statue" is not approved in "pl": the page cannot be published in "pl" until the owner approves the image$/,
+    path: "image",
+    at: "image: testus-statue",
+    breakIt: (root) => {
+      edit(
+        root,
+        STATUE,
+        swap(
+          "  pl:\n    date: 2026-12-23\n    fingerprint: sha256:71adf811eb54bc70a9f1d7339c744870bab1870522b7648f8fb29cd9cff5ad84\n",
+          "",
+        ),
+      );
+    },
+  },
+  {
+    name: "a page approved with an unapproved image is an error for the release",
+    code: "image-approval",
+    file: TESTUS,
+    severity: "error",
+    message:
+      /^the page is approved in "pl", but its image "testus-statue" is not approved in "pl"/,
+    options: () => ({ mode: "release" }),
+    breakIt: (root) => {
+      edit(
+        root,
+        STATUE,
+        swap(
+          "  pl:\n    date: 2026-12-23\n    fingerprint: sha256:71adf811eb54bc70a9f1d7339c744870bab1870522b7648f8fb29cd9cff5ad84\n",
+          "",
+        ),
+      );
+    },
+  },
+
+  // --- 8. Names of another pantheon ---------------------------------------
+  {
+    name: "the name of a tied god of another pantheon in running text",
+    code: "name-other-pantheon",
+    file: MOCKUS,
+    severity: "warning",
+    message:
+      /^"Testia" is a name of "testian\/testia", a god of another pantheon than this page \("mockish"\): a page uses the god's own name whatever the book prints; where the other god is meant, refer to that page \(\[\[testian\/testia\|Testia\]\]\)$/,
+    path: "summary[0].text.en",
+    at: "en: Mockus is a god of the Mockish people",
+    overlay: "names",
+    breakIt: (root) => {
+      edit(root, MOCKUS, swap("[[testian/testia|Testia]]", "Testia"));
+    },
+  },
+  {
+    name: "another spelling of a tied god, on a page of the other pantheon",
+    code: "name-other-pantheon",
+    file: SISTERS,
+    severity: "warning",
+    message:
+      /^"Moccus" is a name of "mockish\/mockus", a god of another pantheon than this page \("testian"\)/,
+    path: "summary[0].text.pl",
+    overlay: "names",
+    breakIt: (root) => {
+      edit(
+        root,
+        SISTERS,
+        swap(
+          "gdy próba się powiedzie.",
+          "gdy próba się powiedzie, co słyszał Moccus.",
+        ),
+      );
+    },
+    pass: {
+      // A longer word that starts with the name is another word.
+      change: (root) => {
+        edit(
+          root,
+          SISTERS,
+          swap(
+            "gdy próba się powiedzie.",
+            "gdy próba się powiedzie, co słyszał Moccusiak.",
+          ),
+        );
+      },
+    },
+  },
+  {
+    name: "the name of a tied god who has no page yet, as the relation prints it",
+    code: "name-other-pantheon",
+    file: MOCKISH_TESTUS,
+    severity: "warning",
+    message: /^"Absentus" is a name of "testian\/absentus"/,
+    path: "summary[0].text.en",
+    overlay: "names",
+    breakIt: (root) => {
+      edit(
+        root,
+        MOCKISH_TESTUS,
+        swap(
+          "by the same name, Testus.",
+          "by the same name, Testus, and Absentus by another.",
+        ),
+      );
+    },
+  },
+  {
+    name: "the name of a tied god in a glossary entry of one pantheon",
+    code: "name-other-pantheon",
+    file: MOUNTAIN,
+    severity: "warning",
+    message: /^"Mockus" is a name of "mockish\/mockus"/,
+    path: "claims[0].text.en",
+    overlay: "names",
+    breakIt: (root) => {
+      edit(
+        root,
+        MOUNTAIN,
+        swap(
+          "keeps the lamp of trials.",
+          "keeps the lamp of trials, far from Mockus.",
+        ),
+      );
+    },
+  },
+  {
+    name: "the name of a tied god in the title of a myth",
+    code: "name-other-pantheon",
+    file: TESTUS,
+    severity: "warning",
+    message: /^"Mokus" is a name of "mockish\/mockus"/,
+    path: "myths[0].title.pl",
+    overlay: "names",
+    breakIt: (root) => {
+      edit(
+        root,
+        TESTUS,
+        swap(
+          "pl: Ponowne zapalenie lampy }",
+          "pl: Mokus i ponowne zapalenie lampy }",
+        ),
+      );
+    },
+  },
+];
+
+function findingsOf(findings: Finding[], code: RuleCode, file: string) {
+  return findings.filter(
+    (finding) => finding.code === code && finding.file === file,
+  );
+}
+
+for (const item of CASES) {
+  test(`${item.code}: passes without — ${item.name}`, () => {
+    const root = copyOfSample(item.overlay);
+    item.pass?.change?.(root);
+    const options = (item.pass?.options ?? item.options)?.(root) ?? {};
+    const file = item.pass?.file ?? item.file;
+    assert.deepEqual(findingsOf(run(root, options), item.code, file), []);
+  });
+
+  test(`${item.code}: fails — ${item.name}`, () => {
+    const root = copyOfSample(item.overlay);
+    item.breakIt?.(root);
+    const options = (item.failOptions ?? item.options)?.(root) ?? {};
+    const all = run(root, options);
+    const found = findingsOf(all, item.code, item.file).filter(
+      (finding) =>
+        item.message.test(finding.message) &&
+        (item.path === undefined || finding.path === item.path),
+    );
+    assert.equal(
+      found.length,
+      1,
+      `expected one finding ${item.code} in ${item.file} that matches ${String(item.message)}${item.path === undefined ? "" : ` at "${item.path}"`}; the findings of that code are:\n${JSON.stringify(
+        all.filter((finding) => finding.code === item.code),
+        null,
+        2,
+      )}`,
+    );
+    const finding = found[0];
+    assert.ok(finding !== undefined);
+    assert.equal(finding.severity, item.severity);
+    if (item.at !== undefined) {
+      assert.equal(finding.line, lineOf(root, item.file, item.at));
+    }
+  });
+}
+
+test("every rule has a failing and a passing case in the table", () => {
+  const covered = new Set(CASES.map((item) => item.code));
+  // Reported by `runContentRules` itself, and tried in a test of its own.
+  covered.add("rules-skipped");
+  assert.deepEqual(
+    Object.keys(RULES).filter((code) => !covered.has(code as RuleCode)),
+    [],
+  );
+});
+
+// ---------------------------------------------------------------------------
+// The whole run
+
+test("the sample has no errors while it is written", () => {
+  const findings = run(SAMPLE);
+  assert.deepEqual(
+    findings.filter((finding) => finding.severity === "error"),
+    [],
+  );
+  assert.deepEqual(
+    findings
+      .filter((finding) => finding.severity === "warning")
+      .map((finding) => `${finding.file} ${finding.code}`),
+    [
+      `${MOUNTAIN} verdict-missing`,
+      `${TESTUS} verdict-missing`,
+      `${TESTUS} cites-without-quote`,
+    ],
+  );
+});
+
+test("findings come file by file, in the order of the lines", () => {
+  const findings = run(SAMPLE, { mode: "release" });
+  const files = findings.map((finding) => finding.file);
+  assert.deepEqual(files, [...files].sort());
+  const testus = findings.filter(
+    (finding) => finding.file === TESTUS && finding.line !== undefined,
+  );
+  assert.ok(testus.length >= 4);
+  const lines = testus.map((finding) => finding.line ?? 0);
+  assert.deepEqual(
+    lines,
+    [...lines].sort((a, b) => a - b),
+  );
+});
+
+test("while the format check fails, the rules are not run, and a note says so", () => {
+  const root = copyOfSample();
+  edit(root, TESTUS, swap("type: god", "type: titan"));
+  // A fault the rules would report, in a file the format check lets pass.
+  edit(root, SISTERS, swap("three in number, sang", "four in number, sang"));
+  const findings = run(root);
+  assert.deepEqual(
+    findings.map((finding) => `${finding.severity} ${finding.code}`),
+    ["error format", "note rules-skipped"],
+  );
+  assert.match(
+    findings[0]?.message ?? "",
+    /^expected one of: god, group; found the text "titan"$/,
+  );
+  assert.equal(
+    findings[1]?.message,
+    "the content rules were not run on 10 files: correct the problem of the format check first",
+  );
+});
+
+test("a rule does not report in a mode that gives it no severity", () => {
+  assert.equal(severityOf("approval-missing", "draft"), null);
+  assert.equal(severityOf("approval-missing", "release"), "error");
+  assert.equal(severityOf("verdict-stale", "draft"), "warning");
+  assert.equal(severityOf("verdict-stale", "draft", true), "error");
+  assert.equal(severityOf("verdict-missing", "draft"), null);
+  assert.equal(severityOf("verdict-missing", "draft", true), "warning");
+  for (const [code, rule] of Object.entries(RULES)) {
+    assert.ok(rule.about.length >= 20, code);
+    assert.ok(rule.draft !== null || rule.release !== null, code);
+  }
+});
+
+// ---------------------------------------------------------------------------
+// Parts of the rules, tried on their own
+
+test("a source without volumes of its own is cited from the volumes of others", () => {
+  const model = loadContent({
+    root: SAMPLE,
+    sources: [
+      ...ranked("testament", "ballad", "handbook", "fragmenta"),
+      // Like the notes of the editions: a later group, no volume.
+      { id: "notes", rank: 5, group: "B" },
+      // Like the original texts: a group we translate ourselves, no volume.
+      { id: "texts", rank: 6, group: "C" },
+    ],
+  });
+  const library = memoryLibrary([
+    { id: "plain", sources: ["testament"], languages: ["en"] },
+    { id: "facing", sources: ["ballad"], languages: ["pl", "la"] },
+    { id: "latin", sources: ["fragmenta"], languages: ["la"] },
+  ]);
+  const volume = (id: string) => {
+    const info = library.volume(id);
+    assert.ok(info !== undefined);
+    return info;
+  };
+  assert.equal(
+    volumeServes(model, library, volume("plain"), "testament"),
+    null,
+  );
+  assert.equal(volumeServes(model, library, volume("plain"), "notes"), null);
+  assert.equal(volumeServes(model, library, volume("facing"), "notes"), null);
+  assert.equal(volumeServes(model, library, volume("facing"), "texts"), null);
+  assert.equal(volumeServes(model, library, volume("latin"), "texts"), null);
+  assert.equal(
+    volumeServes(model, library, volume("plain"), "texts"),
+    'the source "texts" is a text in its original language, but volume "plain" holds only en: cite a volume that prints the original',
+  );
+  assert.equal(
+    volumeServes(model, library, volume("plain"), "ballad"),
+    'volume "plain" does not serve the source "ballad": it serves testament, and the volumes of "ballad" are facing',
+  );
+  // A source of a group we translate ourselves that HAS a volume is cited from it alone.
+  assert.match(
+    volumeServes(model, library, volume("facing"), "fragmenta") ?? "",
+    /^volume "facing" does not serve the source "fragmenta"/,
+  );
+});
+
+test("a library is read from the fetch plan and the manifest of a root", () => {
+  const plain = libraryFromRoot(SAMPLE);
+  assert.deepEqual(
+    plain
+      .list()
+      .map((volume) => `${volume.id} ${volume.stored} ${volume.hasText}`),
+    [
+      "testament-1 true true",
+      "ballad-1 true true",
+      "handbook-1 true true",
+      "fragmenta-1 true true",
+    ],
+  );
+  const planned = libraryFromRoot(copyOfSample("planned"));
+  assert.deepEqual(
+    planned
+      .list()
+      .map((volume) => `${volume.id} ${volume.stored} ${volume.hasText}`),
+    [
+      "testament-1 true true",
+      "testament-2 false true",
+      "ballad-1 true true",
+      "ballad-2 false false",
+      "handbook-1 true true",
+      "fragmenta-1 true true",
+    ],
+  );
+  assert.deepEqual(planned.volume("ballad-2")?.sources, ["ballad"]);
+  assert.equal(planned.load("ballad-1").pages.length, 1);
+  assert.throws(() => planned.load("testament-2"), /not in the library/);
+  const empty = mkdtempSync(join(tmpdir(), "content-rules-test-"));
+  temporary.push(empty);
+  assert.deepEqual(libraryFromRoot(empty).list(), []);
+});
+
+test("the quote check ignores what the library's search ignores, and nothing else", () => {
+  const root = copyOfSample();
+  // Line breaks, runs of spaces and the kind of quote mark do not matter.
+  edit(
+    root,
+    TESTUS,
+    swap(
+      "- text: In his hand Testus bore a checkered staff.",
+      '- text: "In  his hand   Testus bore a checkered staff."',
+    ),
+  );
+  assert.deepEqual(findingsOf(run(root), "quote-not-found", TESTUS), []);
+  // A missing word, a changed letter, a changed mark: each is not found.
+  for (const altered of [
+    "In his hand Testus bore a staff.",
+    "In his hand Testus bore a chequered staff.",
+    "In his hand Testus bore a checkered staff!",
+  ]) {
+    const broken = copyOfSample();
+    edit(
+      broken,
+      TESTUS,
+      swap(
+        "- text: In his hand Testus bore a checkered staff.",
+        `- text: ${altered}`,
+      ),
+    );
+    assert.equal(
+      findingsOf(run(broken), "quote-not-found", TESTUS).length,
+      1,
+      altered,
+    );
+  }
+});
+
+test("a quote that names its own page is looked for on that page alone", () => {
+  const root = copyOfSample();
+  // The citation names pages 2 and 3; the quote says it is on page 2, but stands on 3.
+  edit(
+    root,
+    TESTUS,
+    swap(
+      "pages: [3]\n            quotes:\n              - text: When the lamp went out, Testus lit it again from a green spark,\n                page: 3",
+      "pages: [2, 3]\n            quotes:\n              - text: When the lamp went out, Testus lit it again from a green spark,\n                page: 2",
+    ),
+  );
+  const found = findingsOf(run(root), "quote-wrong-page", TESTUS);
+  assert.equal(found.length, 1);
+  assert.match(
+    found[0]?.message ?? "",
+    /is not on scan page 2 of "testament-1" as cited; it is found on scan page 3 \(printed 3\)$/,
+  );
+});
+
+test("brackets of a shown quote", () => {
+  assert.equal(bracketFault("[Testus], pierwszy z bogów [prób]"), null);
+  assert.equal(bracketFault("no brackets at all"), null);
+  assert.equal(bracketFault("words left out [...] and on"), null);
+  assert.equal(bracketFault("[Testus, pierwszy"), 'a "[" is not closed');
+  assert.equal(bracketFault("Testus], pierwszy"), 'a "]" closes nothing');
+  assert.equal(
+    bracketFault("[Testus [the first]]"),
+    'a "[" stands inside another pair of brackets',
+  );
+  assert.equal(
+    bracketFault("Testus [] pierwszy"),
+    "a pair of brackets is empty",
+  );
+});
+
+test("the number of changed letters", () => {
+  assert.equal(editDistance("", ""), 0);
+  assert.equal(editDistance("lampy", "lampy"), 0);
+  assert.equal(editDistance("iego", "jego"), 1);
+  assert.equal(editDistance("rycerfkie", "rycerskie"), 1);
+  assert.equal(editDistance("abc", ""), 3);
+  assert.equal(editDistance("kitten", "sitting"), 3);
+});
+
+test("a modernised spelling passes the comparison of shown and stored words", () => {
+  // The sample itself: an old spelling without marks, one name in brackets.
+  const findings = run(SAMPLE);
+  for (const code of [
+    "shown-words",
+    "shown-length",
+    "shown-lines",
+    "shown-brackets",
+  ] as const) {
+    assert.deepEqual(findingsOf(findings, code, TESTUS), [], code);
+  }
+});
+
+test("a reason that tells the owner nothing", () => {
+  for (const reason of [
+    "TODO",
+    "tbd",
+    "x",
+    "-",
+    "...",
+    "n/a",
+    "None.",
+    "exempt",
+  ]) {
+    assert.equal(emptyReason(reason), true, reason);
+  }
+  for (const reason of [
+    "Navigation.",
+    "Links to the glossary.",
+    "A heading in words.",
+  ]) {
+    assert.equal(emptyReason(reason), false, reason);
+  }
+});
+
+test("the first bytes of an image file", () => {
+  const bytes = (...values: number[]) => Uint8Array.from(values);
+  const text = (value: string) => new TextEncoder().encode(value);
+  assert.equal(
+    imageFileFault(
+      "a.png",
+      bytes(0x89, 0x50, 0x4e, 0x47, 0x0d, 0x0a, 0x1a, 0x0a, 0),
+    ),
+    null,
+  );
+  assert.equal(
+    imageFileFault("a.png", text("<svg></svg>")),
+    "the file is not a PNG image",
+  );
+  assert.equal(imageFileFault("a.jpg", bytes(0xff, 0xd8, 0xff, 0xe0)), null);
+  assert.equal(
+    imageFileFault("a.jpeg", bytes(0x89, 0x50)),
+    "the file is not a JPEG image",
+  );
+  assert.equal(
+    imageFileFault("a.webp", text("RIFF\u0000\u0000\u0000\u0000WEBPVP8 ")),
+    null,
+  );
+  assert.equal(
+    imageFileFault("a.webp", text("RIFF\u0000\u0000\u0000\u0000WAVEfmt ")),
+    "the file is not a WebP image",
+  );
+  assert.equal(
+    imageFileFault(
+      "a.avif",
+      text("\u0000\u0000\u0000\u001cftypavif\u0000\u0000\u0000\u0000"),
+    ),
+    null,
+  );
+  assert.equal(
+    imageFileFault("a.avif", text("\u0000\u0000\u0000\u001cftypheic")),
+    "the file is not an AVIF image",
+  );
+  assert.equal(
+    imageFileFault(
+      "a.svg",
+      text('<?xml version="1.0"?>\n<svg xmlns="http://www.w3.org/2000/svg"/>'),
+    ),
+    null,
+  );
+  assert.equal(
+    imageFileFault("a.svg", text("<html></html>")),
+    'the file is not an SVG image (no "<svg" near its start)',
+  );
+  assert.equal(imageFileFault("a.svg", bytes()), "the file is empty");
+});
+
+test("a name is matched as a whole word, letter for letter", () => {
+  assert.equal(holdsName("Then Mockus spoke.", "Mockus"), true);
+  assert.equal(holdsName("Mockus", "Mockus"), true);
+  assert.equal(holdsName("(Mockus)", "Mockus"), true);
+  assert.equal(holdsName("Mockus's staff", "Mockus"), true);
+  assert.equal(holdsName("the Mockusians", "Mockus"), false);
+  assert.equal(holdsName("Wielkomockus", "Mockus"), false);
+  assert.equal(holdsName("then mockus spoke", "Mockus"), false);
+  assert.equal(holdsName("Świętego Żmija widziano", "Żmija"), true);
+  assert.equal(holdsName("Żmijami", "Żmija"), false);
+  assert.equal(holdsName("the Sample Sisters sang", "Sample Sisters"), true);
+  assert.equal(holdsName("a name (with marks.) here", "(with marks.)"), true);
+});
+
+test("which gods are tied to which pantheon is read from the relations of the pages", () => {
+  const tied = tiedGods(loadContent(copyOfSample("names")));
+  const names = (pantheon: string) =>
+    (tied.get(pantheon) ?? []).map(
+      (god) =>
+        `${god.key}: ${[...(god.names.get("en") ?? [])].join(", ")} / ${[...(god.names.get("pl") ?? [])].join(", ")}`,
+    );
+  assert.deepEqual(names("testian"), [
+    "mockish/mockus: Mockus, Moccus / Mokus, Moccus",
+    "mockish/testus: Testus / Testus",
+  ]);
+  assert.deepEqual(names("mockish"), [
+    // Testia is written in one language only; the absent god is known by
+    // the name the relation prints.
+    "testian/testia: Testia / ",
+    "testian/absentus: Absentus / Absentus",
+    "testian/testus: Testus, Τέστος, Testos, Probus / Testus, Τέστος, Testos, Probus",
+  ]);
+  assert.deepEqual(names("samplic"), []);
+});
+
+test("a name shared by the gods of two pantheons, and a name inside a reference, pass", () => {
+  // testian/testus and mockish/testus share their main name; both pages
+  // name the other god only inside a reference or as "Testus".
+  const findings = run(copyOfSample("names"));
+  assert.deepEqual(
+    findings.filter((finding) => finding.code === "name-other-pantheon"),
+    [],
+  );
+});
+
+test("another spelling of the page's own god does not excuse the name of the other god", () => {
+  // The page of one pantheon lists the other god's name among its own
+  // other spellings, because a book prints it. The running text must still
+  // not use it.
+  const root = copyOfSample("names");
+  edit(
+    root,
+    TESTIA,
+    swap(
+      "name:\n  en: Testia\n",
+      "name:\n  en: Testia\notherNames:\n  - text: Mockus\n    lang: en\n",
+    ),
+  );
+  edit(root, TESTIA, swap("otherNames, symbols, myths", "symbols, myths"));
+  edit(
+    root,
+    TESTIA,
+    swap("and counts the trials.", "and counts the trials, as Mockus does."),
+  );
+  const found = findingsOf(run(root), "name-other-pantheon", TESTIA);
+  assert.equal(found.length, 1);
+  assert.equal(found[0]?.path, "summary[0].text.en");
+  assert.equal(found[0]?.severity, "warning");
+});
+
+test("the name rule never fails the check", () => {
+  assert.equal(severityOf("name-other-pantheon", "draft"), "warning");
+  assert.equal(severityOf("name-other-pantheon", "release"), "warning");
+});
