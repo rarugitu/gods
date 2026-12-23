@@ -224,7 +224,7 @@ symbols:
     check:
       verdict: supported
       date: 2026-12-23
-      fingerprint: sha256:6276de405e7d6608
+      fingerprint: sha256:bb5fbb929851d47b
 relatives:
   - id: parent-cronos
     kind: parent
@@ -747,9 +747,9 @@ relatives:
           - text: to do pleasure to our dear father Zeus
     check:
       verdict: partly
-      note: "Not carried outright: that Zeus begot Hephaestus. In Iliad 1.571–578 Hephaestus calls Hera “my mother” and speaks of “our dear father Zeus”. “Father” alone does not settle birth in this book: Zeus is “their father” to all the gods together (1.533–534, scan page 69), and Hera, his sister and wife, addresses him as “Father Zeus” (5.757, scan pages 275 and 277). The cited lines carry what v-hephaestus-1 says (that he calls Zeus his father), and the relation “child” only by implication."
+      note: "Not carried by the cited lines: that the Limping God is Hephaestus. Theogony 578–580 says outright that Zeus is the father of “the very famous Limping God”, but does not name Hephaestus. Iliad 1.571–578 names Hephaestus, but “our dear father Zeus” does not settle birth: Zeus is “their father” to all the gods together (1.533–534). The two are joined in lines not cited here: Theogony 945–946 (“Hephaestus, the famous Lame One”, scan page 205) or Works and Days 60–71 (scan page 63)."
       date: 2026-12-23
-      fingerprint: sha256:9380281f2638a3c8
+      fingerprint: sha256:8c6e39d660a93111
   - id: child-persephone
     kind: child
     name: { en: Persephone }
@@ -915,7 +915,7 @@ summary:
     check:
       verdict: supported
       date: 2026-12-23
-      fingerprint: sha256:91563f55e022447b
+      fingerprint: sha256:11715d883ebed473
   - id: s3
     text:
       en: His sister [[hera|Hera]] is his wife.
@@ -1003,7 +1003,7 @@ summary:
     check:
       verdict: supported
       date: 2026-12-23
-      fingerprint: sha256:15fef76e608c53eb
+      fingerprint: sha256:68d2526adda9a4b2
 myths:
   - id: birth
     title:
@@ -1208,7 +1208,7 @@ myths:
         check:
           verdict: supported
           date: 2026-12-23
-          fingerprint: sha256:4f0fb3700e4788ce
+          fingerprint: sha256:d3f86ca989fef9ef
       - id: birth-8
         text:
           en: Zeus sets the stone at Pytho, under Parnassus, as a sign for mortal men.
@@ -1298,7 +1298,7 @@ myths:
         check:
           verdict: supported
           date: 2026-12-23
-          fingerprint: sha256:4c521a2d8f44b962
+          fingerprint: sha256:70eb11a80ba2125d
       - id: titans-9
         text:
           en: "Three sons of Earth and Heaven, Cottus, Briareos and Gyes, have a hundred arms each."
@@ -1319,10 +1319,9 @@ myths:
             quotes:
               - text: "hundred arms sprang from the shoulders of all alike"
         check:
-          verdict: partly
-          note: "Two things are not carried by the cited lines. (1) “each”: Theogony 147–152 says of the three “From their shoulders sprang an hundred arms” and uses “each” only of the fifty heads; that all alike have a hundred arms is said at 671–673 (scan page 185), which is not cited. (2) That Obriareus is Briareos: 147–152 prints “Briareos”, 617–623 prints “Obriareus”, each time beside Cottus and Gyes, and neither says that the two are one; it is implied only (see the open flag). The parents, the number of brothers and the names are carried."
+          verdict: supported
           date: 2026-12-23
-          fingerprint: sha256:0dc8d3ba1a280c28
+          fingerprint: sha256:f640dbd891aef098
         flags:
           - note: "Name form. The Theogony prints “Briareos” (149, 714, 817) and “Obriareus” (617, 734), each time beside Cottus and Gyes; the index of the edition treats the two as one. The page writes “Briareos” everywhere. Is that the form to use?"
             by: drafter
@@ -1350,10 +1349,9 @@ myths:
             quotes:
               - text: "all that were born of Cronos together with those dread, mighty ones of overwhelming strength whom Zeus brought up to the light from Erebus beneath the earth"
         check:
-          verdict: partly
-          note: "Not carried by the cited lines: “the three”. Theogony 624–628 says that Zeus and the other gods “brought them up again to the light”, and 664–670 speaks of “those dread, mighty ones”; neither gives a number or a name. Who “they” are stands in 617–623 (“Obriareus and Cottus and Gyes”), which is cited on titans-9 and not here. The rest is carried: Earth’s advice, Zeus, the other gods born of Rhea, the light, beneath the earth."
+          verdict: supported
           date: 2026-12-23
-          fingerprint: sha256:8331638bf5044f3e
+          fingerprint: sha256:41720b38f0de73af
       - id: titans-4
         text:
           en: Zeus then holds back his might no longer and comes from heaven and
@@ -1560,10 +1558,9 @@ myths:
             quotes:
               - text: "But when Zeus had conquered him and lashed him with strokes, Typhoeus was hurled down, a maimed wreck"
         check:
-          verdict: partly
-          note: "Not carried by the cited line: who “him” is. Theogony 868 reads “And in the bitterness of his anger Zeus cast him into wide Tartarus”. That this is Typhoeus follows from 853–858, which is not cited here. The anger, Zeus and Tartarus are carried."
+          verdict: supported
           date: 2026-12-23
-          fingerprint: sha256:76307cc0099d08cb
+          fingerprint: sha256:4ccc35b4a69db952
       - id: titans-7
         text:
           en:
@@ -1744,7 +1741,7 @@ myths:
         check:
           verdict: supported
           date: 2026-12-23
-          fingerprint: sha256:710b199d8ea8d09b
+          fingerprint: sha256:cac2670af5a4e581
       - id: prometheus-6
         text:
           en: "In *Works and Days*, she is called Pandora because all who dwell on Olympus each give a gift."
@@ -1761,12 +1758,12 @@ myths:
         check:
           verdict: supported
           date: 2026-12-23
-          fingerprint: sha256:1c5f517fa29940f1
+          fingerprint: sha256:d6b796d82da8a7e1
         flags:
           - note: "Missing attribution. The sentence explains a name (“She is called Pandora, because …”). Guide, section 5, rule 2 of “When the sentence must name its source”: a sentence that gives an explanation or the meaning of a name says whose it is, whichever book it comes from. The explanation is Hesiod’s, in Works and Days 80–82, and the sentence does not say so."
             by: checker
             date: 2026-12-23
-            status: open
+            status: resolved
       - id: prometheus-7
         text:
           en: "The woman takes the lid off a great jar and scatters ills, hard toil and sicknesses, and only Hope remains inside."
@@ -1783,10 +1780,9 @@ myths:
               - text: "off the great lid of the jar? with her hands and scattered all these and her thought caused sorrow"
               - text: "and mischief to men. Only Hope remained there in an unbreakable home within under the rim of the great jar"
         check:
-          verdict: partly
-          note: "Not carried: “what it holds”. Works and Days 90–99 says, after naming “ills and hard toil and heavy sicknesses”, that she “scattered all these”, and then that “Only Hope remained there … under the rim of the great jar”. So not everything in the jar is scattered, and the sentence, which excepts nothing, says more than the passage. The woman, the lid, the great jar and the sorrow of men are carried."
+          verdict: supported
           date: 2026-12-23
-          fingerprint: sha256:ffdb921f31ddefaf
+          fingerprint: sha256:6d84fe4772571e31
       - id: prometheus-8
         text:
           en:
@@ -2012,7 +2008,7 @@ myths:
         check:
           verdict: supported
           date: 2026-12-23
-          fingerprint: sha256:8012bca6a2950c48
+          fingerprint: sha256:15cc6d55da0bbac6
   - id: thetis
     title:
       en: The promise to Thetis
@@ -2067,7 +2063,7 @@ myths:
         check:
           verdict: supported
           date: 2026-12-23
-          fingerprint: sha256:5ef3f32f24910482
+          fingerprint: sha256:7f9b5a8cce845f7e
       - id: thetis-2
         text:
           en: Zeus sits a long time in silence.
@@ -2330,10 +2326,9 @@ variants:
             quotes:
               - text: "As to Typhon, or Typhoeus, as he is also called"
         check:
-          verdict: partly
-          note: "Not carried by the cited lines: that Typhon is “the monster” of the page, Typhoeus (“there called Typhon”). Apollodorus 1.6.3 names only Typhon, a child of Earth and Tartarus, and does not mention the name Typhoeus; that the two are one is implied by the parents only. It is said outright in Frazer’s note on the same scan page 111, printed page 47 (“As to Typhon, or Typhoeus, as he is also called”), which is not cited. The cutting of the sinews of the hands and feet of Zeus is carried."
+          verdict: supported
           date: 2026-12-23
-          fingerprint: sha256:e222a464f0b36430
+          fingerprint: sha256:db77b8e2a53c1b00
       - id: v-typhon-2
         text:
           en:
