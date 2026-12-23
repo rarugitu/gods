@@ -1,0 +1,1547 @@
+god: norse/odin
+source: prose-edda
+harvested: 2026-12-24
+
+search:
+  - how: "node tools/sources/find.ts norse/odin --source prose-edda --content text: 132 hits (132 sure, 0 to read), all read in context"
+  - how: "The whole text of the edition was read, not only the pages with a hit: Foreword, The Fooling of Gylfe, Afterword, Brage's Talk, Afterword, Extracts from the Poetical Diction (scan pages 41–227), because the god is often 'Alfather', 'the sons of Bor', 'the gods' or 'he'"
+  - how: "Every passage kept here was compared with the same passage of juengere-edda (scan pages 56–281), also read whole for The Fooling of Gylfe and Brage's Talk; the result opens each note"
+  - how: "Anderson's own pages (preface, introduction, notes, vocabulary, index: 265 hits with --content notes) and his footnotes are not harvested here; they belong to edition-notes"
+  - how: "The stanzas of juengere-edda that Felix Genzmer translated are excluded and were not used for the comparison. Where Anderson's passage is such a stanza, the note says that the comparison is not possible"
+coverage: full
+unread: ""
+
+passages:
+  # Foreword: Odin as a man from Asia
+  - id: f4
+    work: foreword
+    passage: "4"
+    volume: prose-edda
+    pages: [47]
+    topics: [other]
+    says: >-
+      The rulers of the north trace their ancestors back to Troy and count
+      all who ruled that city among the gods. Especially they put Priamos
+      himself in the place of Odin.
+    quotes:
+      - text: "Especially do they place Priamos himself in the stead of Odin"
+        page: 47
+    names: [Odin, Priamos]
+    note: "Cross-check: not found in juengere-edda, which has no Foreword. The Foreword explains the gods as men from Troy."
+
+  - id: f8
+    work: foreword
+    passage: "8"
+    volume: prose-edda
+    pages: [51, 52]
+    topics: [myth, names, variant]
+    story: odins-journey-from-asia
+    says: >-
+      When Pompey, a Roman chieftain, harried in the east, Odin fled out of
+      Asia to the north country. He gave himself and his men their names,
+      and said that Priamos had been called Odin and his queen Frigg.
+      Whether he said this out of pride or because the tongues had changed,
+      many wise men have held it to be true.
+    quotes:
+      - text: "when Pompey, a Roman chieftain, harried in the east region, Odin fled out of Asia and hither to the north country"
+        page: 51
+      - text: "said that Priamos had hight Odin and his queen Frigg"
+        page: 51
+      - text: "this of himself out of pride, or that it was wrought by the changing of tongues"
+        page: 52
+    names: [Odin, Frigg, Priamos]
+    note: "Cross-check: not found in juengere-edda, which has no Foreword. Disagrees with foreword 10 (f10) on why Odin left: here he flees before Pompey, there he goes because he foresees his fame in the north."
+
+  - id: f9
+    work: foreword
+    passage: "9"
+    volume: prose-edda
+    pages: [53]
+    topics: [parents, consorts, names, variant]
+    says: >-
+      In the line of kings that goes back to Tror, "whom we call Thor",
+      Fjarlaf, also called Fridleif, had a son called Vodin, "whom we call
+      Odin". He was famous for wisdom and all accomplishments. His wife was
+      called Frigida, "whom we call Frigg".
+    quotes:
+      - text: "he had the son who is called Vodin, whom we call Odin; he was a famous man for wisdom and all accomplishments."
+        page: 53
+      - text: "His wife hight Frigida, whom we call Frigg."
+        page: 53
+    names: [Vodin, Odin, Frigida, Frigg, Fjarlaf, Fridleif]
+    note: "Cross-check: not found in juengere-edda, which has no Foreword. Disagrees with gylfe 6 (g6), where Odin's father is Bor, and with gylfe 9 (g9d), where Thor is Odin's son: here Thor ('Tror, him we call Thor', foreword 9, scan page 52) is a distant ancestor of Odin."
+
+  - id: f10
+    work: foreword
+    passage: "10"
+    volume: prose-edda
+    pages: [53]
+    topics: [myth, other]
+    story: odins-journey-from-asia
+    says: >-
+      Odin and his wife had the power of divination. By it he learned that
+      his name would be honoured in the north above that of all kings, and
+      so he set out from Turkey with many people and many costly things.
+      Wherever they came, they were said to be more like gods than men.
+      They reached Saxland, where Odin stayed long and subdued the country.
+    quotes:
+      - text: "Odin had the power of divination, and so had his wife, and from this knowledge he found out that his name would be held high in the north part of the world"
+        page: 53
+      - text: "he was eager to begin his journey from Turkey"
+        page: 53
+      - text: "they were said to be more like gods than men"
+        page: 53
+    names: [Odin]
+    note: "Cross-check: not found in juengere-edda, which has no Foreword."
+
+  - id: f10b
+    work: foreword
+    passage: "10"
+    volume: prose-edda
+    pages: [53, 54]
+    topics: [children]
+    says: >-
+      Odin set three sons over Saxland: Veggdegg, a strong king over East
+      Saxland; Beldegg, "whom we call Balder", who had the land now called
+      Vestfal; and Sigge, from whose line come the Volsungs.
+    quotes:
+      - text: "There Odin established his three sons as a defense of the land."
+        page: 53
+      - text: "Another son of Odin hight Beldegg, whom we call Balder"
+        page: 54
+      - text: "The third son of Odin is named Sigge"
+        page: 54
+    names: [Odin, Yeggdegg, Beldegg, Balder, Sigge]
+    note: "Cross-check: not found in juengere-edda, which has no Foreword. The stored text has 'Yeggdegg' for the first son; the V is a guess of the harvester, to be read on the page image before use."
+
+  - id: f11
+    work: foreword
+    passage: "11"
+    volume: prose-edda
+    pages: [54]
+    topics: [children, myth]
+    story: odins-journey-from-asia
+    says: >-
+      Odin went on north to Reidgotaland, now called Jutland, and took all
+      he wished in that land. He set his son Skjold over it; from him the
+      Danish kings, the Skjoldungs, are descended.
+    quotes:
+      - text: "Then Odin continued his journey northward and came into the country which was called Reidgotaland"
+        page: 54
+      - text: "He established there his son, who hight Skjold"
+        page: 54
+    names: [Odin, Skjold]
+    note: "Cross-check: not found in juengere-edda, which has no Foreword. That Skjold is Odin's son also stands in poetical-diction p. 206 (p206) and is confirmed there."
+
+  - id: f12
+    work: foreword
+    passage: "12"
+    volume: prose-edda
+    pages: [54, 55]
+    topics: [myth]
+    story: odins-journey-from-asia
+    says: >-
+      Odin came to Svithjod (Sweden), where King Gylfe offered him whatever
+      he wished in the kingdom. Wherever the men from Asia, called asas,
+      stopped, there were good crops and peace, and people believed that
+      they were the cause. Odin chose a place for a burg, now called
+      Sigtuna, and appointed twelve men as judges after the custom of Troy.
+    quotes:
+      - text: "he went to meet them, and offered Odin such things in his kingdom as he himself might desire."
+        page: 54
+      - text: "wherever they stopped in the lands, there were bountiful crops and good peace"
+        page: 55
+      - text: "The land there seemed good to Odin, and he chose there for himself a place for a burg, which is now called Sigtuna."
+        page: 55
+    names: [Odin, Gylfe]
+    note: "Cross-check: not found in juengere-edda, which has no Foreword."
+
+  - id: f13
+    work: foreword
+    passage: "13"
+    volume: prose-edda
+    pages: [55]
+    topics: [children, myth]
+    story: odins-journey-from-asia
+    says: >-
+      Odin went north to the sea and set his son Saming over the kingdom
+      now called Norway; the kings of Norway count their line back to him.
+      Another son, Yngve, was king in Sweden, and the Ynglings are
+      descended from him.
+    quotes:
+      - text: "there he established his son in the kingdom, which is now called Norway; he is hight Saming"
+        page: 55
+      - text: "But Odin had with him that son who is called Yngve, who was king in Sweden"
+        page: 55
+    names: [Odin, Saming, Yngve]
+    note: "Cross-check: not found in juengere-edda, which has no Foreword. 'He' in the first quote is Odin, named in foreword 12 (scan page 55: 'The land there seemed good to Odin')."
+
+  # The Fooling of Gylfe
+  - id: g2
+    work: gylfe
+    passage: "2"
+    volume: prose-edda
+    pages: [59]
+    topics: [myth]
+    story: valhalla
+    says: >-
+      In the burg of the asas King Gylfe saw a hall so high that he could
+      hardly look over it, its roof thatched with golden shields. The poet
+      Thjodolf of Hvin says that Valhal was thatched with shields.
+    quotes:
+      - text: "he saw there a hall so high that he could hardly look over it. Its roof was thatched with golden shields as with shingles."
+        page: 59
+      - text: "Thjodolf of Hvin, that Valhal was thatched with shields"
+        page: 59
+    names: [Valhal, Gylfe]
+    note: "Cross-check: juengere-edda gylfaginning 2 (scan page 57) agrees (prose; the stanza there is excluded). Odin is not named here; that Valhal is his is in gylfe 20 and 39 (g20b, g39a)."
+
+  - id: g3a
+    work: gylfe
+    passage: "3"
+    volume: prose-edda
+    pages: [62]
+    topics: [names]
+    says: >-
+      The highest and oldest of all the gods is called Alfather. In old
+      Asgard he had twelve names: Alfather, Herran or Herjan, Nikar or
+      Hnikar, Nikuz or Hnikud, Fjolner, Oske, Ome, Biflide or Biflinde,
+      Svidar, Svidrer, Vidrer, Jalg or Jalk.
+    quotes:
+      - text: "Who is the highest and oldest of all the gods ? Made answer Har: Alfather he is called in our tongue, but in Asgard of old he had twelve names."
+        page: 62
+    names: [Alfather, Herran, Herjan, Nikar, Hnikar, Nikuz, Hnikud, Fjolner, Oske, Ome, Biflide, Biflinde, Svidar, Svidrer, Vidrer, Jalg, Jalk]
+    note: "Cross-check: juengere-edda gylfaginning 3 (scan page 58) agrees (the same twelve names in German spelling; the fourth is there 'Nikud oder Hnikud'). Har speaks, to Ganglere. The passage does not say Odin; that Odin is called Alfather is in gylfe 9 and 20 (g9d, g20b)."
+
+  - id: g3b
+    work: gylfe
+    passage: "3"
+    volume: prose-edda
+    pages: [62, 63]
+    topics: [domains, myth]
+    story: creation-of-the-world
+    says: >-
+      Alfather lives for ever, rules over his realm and governs all things,
+      great and small. He made heaven and earth, the air and all things in
+      them, and man, to whom he gave a spirit that never perishes. All who
+      live a life of virtue shall dwell with him in Gimle; the wicked go to
+      Hel. Before heaven and earth were made he was with the frost-giants.
+    quotes:
+      - text: "He lives from everlasting to everlasting, rules over all his realm, and governs all things, great and small."
+        page: 62
+      - text: "He made heaven and earth, the air and all things in them."
+        page: 62
+      - text: "he made man and gave him a spirit, which shall live, and never perish"
+        page: 62
+      - text: "Then was he with the frost-giants."
+        page: 63
+    names: [Alfather, Gimle, Vingolf]
+    note: "Cross-check: juengere-edda gylfaginning 3 (scan page 58) disagrees on one point: Anderson has the good 'dwell with him in Gimle or Vingolf', the German only 'dort, wo es Gimle heißt' (where it is called Gimle). The rest agrees; `says` leaves Vingolf out. Har, Jafnhar and Thride speak in turn. 'He' is Alfather, named in the same paragraph."
+
+  - id: g6
+    work: gylfe
+    passage: "6"
+    volume: prose-edda
+    pages: [68]
+    topics: [parents, siblings, domains]
+    says: >-
+      Bor, the son of Bure, married Bestla, daughter of the giant Bolthorn.
+      They had three sons: Odin, Vile and Ve. Har believes that this Odin
+      and his brothers are the rulers of heaven and earth, and that Odin is
+      the greatest and most famous.
+    quotes:
+      - text: "This Bor married a woman whose name was Bestla, the daughter of the giant Bolthorn; they had three sons, — the one hight Odin, the other Vile, and the third Ve."
+        page: 68
+      - text: "it is my belief that this Odin and his brothers are the rulers of heaven and earth"
+        page: 68
+    names: [Odin, Vile, Ve, Bor, Bure, Bestla, Bolthorn]
+    note: "Cross-check: juengere-edda gylfaginning 6 (scan page 61) agrees. Bure came out of the salt-stones that the cow Audhumbla licked (same paragraph, same page). Disagrees with foreword 9 (f9), where Odin's father is Fjarlaf or Fridleif."
+
+  - id: g7
+    work: gylfe
+    passage: "7"
+    volume: prose-edda
+    pages: [68]
+    topics: [myth]
+    story: creation-of-the-world
+    says: >-
+      The sons of Bor killed the giant Ymer. So much blood flowed from his
+      wounds that all the frost-giants drowned in it except Bergelmer, who
+      escaped with his household; from him come new races of frost-giants.
+    quotes:
+      - text: "The sons of Bor slew the giant Ymer"
+        page: 68
+      - text: "they drowned therein the whole race of frost giants ; excepting one, who escaped with his household"
+        page: 68
+    names: [Ymer, Bor, Bergelmer]
+    note: "Cross-check: juengere-edda gylfaginning 7 (scan page 61) agrees in all that `says` states, and disagrees on what saved Bergelmer: Anderson 'his ark', the German 'seinen Mahlkasten' (the box of a mill). The sons of Bor are Odin, Vile and Ve (gylfe 6, same page)."
+
+  - id: g8a
+    work: gylfe
+    passage: "8"
+    volume: prose-edda
+    pages: [69]
+    topics: [myth]
+    story: creation-of-the-world
+    says: >-
+      The sons of Bor carried Ymer's body into the middle of Ginungagap and
+      made the world of it: the earth of his flesh, the seas and lakes of
+      his blood, the rocks of his bones, stones of his teeth and jaws, the
+      sky of his skull. Under each corner of the sky they set a dwarf. They
+      took glowing sparks from Muspelheim and set them in heaven to give
+      light.
+    quotes:
+      - text: "They took the body of Ymer, carried it into the midst of Ginungagap and made of him the earth."
+        page: 69
+      - text: "They took his skull and made thereof the sky, and raised it over the earth with four sides."
+        page: 69
+      - text: "placed them in the midst of the boundless heaven, both above and below, to light up heaven and earth"
+        page: 69
+    names: [Ymer, Bor, Ginungagap, Muspelheim]
+    note: "Cross-check: juengere-edda gylfaginning 8 (scan page 62) agrees. 'They' are 'the sons of Bor' (first line of the paragraph): Odin, Vile and Ve (gylfe 6)."
+
+  - id: g8b
+    work: gylfe
+    passage: "8"
+    volume: prose-edda
+    pages: [69, 70]
+    topics: [myth]
+    story: creation-of-the-world
+    says: >-
+      The sons of Bor gave the lights of heaven their places and their
+      courses. They gave the giants land on the outer shore of the sea, and
+      within, around the earth, they built a burg against the giants from
+      Ymer's eyebrows and called it Midgard. Of his brains they made the
+      clouds.
+    quotes:
+      - text: "they gave lands for the giant races to dwell in"
+        page: 70
+      - text: "they used the giant Ymer's eyebrows, and they called the burg Midgard."
+        page: 70
+    names: [Ymer, Midgard]
+    note: "Cross-check: juengere-edda gylfaginning 8 (scan pages 62, 63) agrees. 'They' are the sons of Bor, named at the opening of the paragraph (scan page 69)."
+
+  - id: g9a
+    work: gylfe
+    passage: "9"
+    volume: prose-edda
+    pages: [72]
+    topics: [myth]
+    story: first-humans
+    says: >-
+      Bor's sons walked along the shore, found two trees and made people of
+      them. The first gave them spirit and life, the second reason and
+      motion, the third form, speech, hearing and sight. The man they
+      called Ask and the woman Embla; from them all mankind is descended.
+    quotes:
+      - text: "As Bor's sons went along the sea-strand, they found two trees. These trees they took up and made men of them."
+        page: 72
+      - text: "The first gave them spirit and life; the second endowed them with reason and power of motion ; and the third gave them form, speech, hearing and eyesight."
+        page: 72
+    names: [Bor, Ask, Embla]
+    note: "Cross-check: juengere-edda gylfaginning 9 (scan page 64) agrees. Bor's sons are Odin, Vile and Ve (gylfe 6). The passage does not say which of the three gave which gift."
+
+  - id: g9b
+    work: gylfe
+    passage: "9"
+    volume: prose-edda
+    pages: [72]
+    topics: [myth]
+    story: creation-of-the-world
+    says: >-
+      The sons of Bor then made for themselves, in the middle of the world,
+      a burg called Asgard, where the gods and their kin lived.
+    quotes:
+      - text: "the sons of Bor made for themselves in the middle of the world a burg, which is called Asgard"
+        page: 72
+      - text: "There dwelt the gods and their race"
+        page: 72
+    names: [Bor, Asgard]
+    note: "Cross-check: juengere-edda gylfaginning 9 (scan page 64) disagrees on one point: Anderson adds 'and which we call Troy'; the German has only 'die heißt Asgard'. The rest agrees; `says` leaves Troy out."
+
+  - id: g9c
+    work: gylfe
+    passage: "9"
+    volume: prose-edda
+    pages: [72, 73]
+    topics: [symbols, domains]
+    says: >-
+      In Asgard is a place called Hlidskjalf. When Odin sat there in the
+      high-seat he saw over the whole world and what everyone was doing,
+      and he knew all things that he saw.
+    quotes:
+      - text: "In Asgard is a place called Hlidskjalf, and when"
+        page: 72
+      - text: "Odin seated himself there in the high-seat, he saw over the whole world, and what every man was doing, and he knew all things that he saw."
+        page: 73
+    names: [Odin, Hlidskjalf, Asgard]
+    note: "Cross-check: juengere-edda gylfaginning 9 (scan page 64) agrees (it says 'Allvater' where Anderson has 'Odin')."
+
+  - id: g9d
+    work: gylfe
+    passage: "9"
+    volume: prose-edda
+    pages: [73]
+    topics: [consorts, children, names]
+    says: >-
+      Odin's wife was Frigg, daughter of Fjorgvin; from the two is
+      descended the race of the asas. He is called Alfather because he is
+      the father of all gods and men and of all that was made by him and
+      his might. Jord (earth) was his daughter and his wife; with her he
+      had his first son, Asa-Thor.
+    quotes:
+      - text: "His wife hight Frigg, and she was the daughter of Fjorgvin"
+        page: 73
+      - text: "for this reason Odin is called Alfather, that he is the father of all gods and men"
+        page: 73
+      - text: "Jord (earth) was his daughter and his wife ; with her he begat his first son, and that is Asa-Thor."
+        page: 73
+    names: [Odin, Alfather, Frigg, Fjorgvin, Jord, Asa-Thor]
+    note: "Cross-check: juengere-edda gylfaginning 9 (scan page 64) agrees. On Jord's father gylfe 10 disagrees (g10)."
+
+  - id: g10
+    work: gylfe
+    passage: "10"
+    volume: prose-edda
+    pages: [73, 74]
+    topics: [myth, variant]
+    story: creation-of-the-world
+    says: >-
+      Night, daughter of the giant Norfe, had a daughter Jord by her
+      husband Annar and a son Day by her husband Delling, of the race of
+      the asas. Alfather took Night and Day, gave them two horses and two
+      cars, and set them in heaven to drive around the earth.
+    quotes:
+      - text: "Afterward she was married to Annar. Jord hight their daughter."
+        page: 73
+      - text: "Then took Alfather Night and her son Day, gave them two horses and two cars, and set them up in heaven to drive around the earth"
+        page: 73
+    names: [Alfather, Night, Day, Jord, Annar, Delling, Norfe]
+    note: "Cross-check: juengere-edda gylfaginning 10 (scan pages 64, 65) disagrees on one point: Anderson 'each in twelve hours by turns', the German 'in je zweimal zwölf Stunden' (each in twice twelve hours). The rest agrees; `says` leaves the hours out. Disagrees with gylfe 9 (g9d) on Jord's father: here Annar, there Odin."
+
+  - id: g14
+    work: gylfe
+    passage: "14"
+    volume: prose-edda
+    pages: [77]
+    topics: [myth, domains]
+    story: creation-of-the-world
+    says: >-
+      When Asgard had been built, Alfather first appointed rulers who were
+      to sit in judgment with him, at a place in the middle of the burg
+      called Idavoid. Their first work was a building with seats for the
+      twelve and a high-seat for Alfather. It is the best and largest house
+      on earth, like solid gold within and without, and is called
+      Gladsheim.
+    quotes:
+      - text: "In the beginning he appointed rulers"
+        page: 77
+      - text: "there were seats for all the twelve, and, besides, a high-seat for Alfather."
+        page: 77
+      - text: "This place is called Gladsheim."
+        page: 77
+    names: [Alfather, Idavoid, Gladsheim, Asgard]
+    note: "Cross-check: juengere-edda gylfaginning 14 (scan page 67) disagrees on two points: the rulers judge with Alfather 'the disputes of men' (Anderson), but 'die Menschenschicksale bestimmen', decide the fates of men (German); the building is 'a court' (Anderson), but a temple, 'der Bau des Tempels' (German). The rest agrees. The stored 'Ida- void' is printed over a line break. 'He' is Alfather, named in the question that opens the paragraph."
+
+  - id: g15a
+    work: gylfe
+    passage: "15"
+    volume: prose-edda
+    pages: [80, 81]
+    topics: [myth, appearance]
+    story: odins-eye
+    says: >-
+      Under the root of the ash Ygdrasil that reaches to the frost-giants
+      is the well of Mimer, in which knowledge and wisdom are hidden.
+      Alfather once came and asked for a drink from it, but did not get it
+      until he left one of his eyes as a pledge. The Vala's Prophecy says
+      to Odin that she knows where he hid his eye, in the well of Mimer,
+      and that Mimer drinks mead every morning from Valfather's pledge.
+    quotes:
+      - text: "is the well of Mimer, wherein knowledge and wisdom are concealed."
+        page: 80
+      - text: "Alfather once came there and asked for a drink from the well, but he did not get it before he left one of his eyes as a pledge."
+        page: 80
+      - text: "Well know I, Odin, Where you hid your eye: In the crystal-clear Well of Mimer."
+        page: 81
+    names: [Alfather, Odin, Valfather, Mimer, Ygdrasil]
+    note: "Cross-check: juengere-edda gylfaginning 15 (scan page 70) agrees (prose; the stanza there is excluded). The stanza is quoted from the Elder Edda (Anderson's footnote: The Vala's Prophecy, 24)."
+
+  - id: g15b
+    work: gylfe
+    passage: "15"
+    volume: prose-edda
+    pages: [81]
+    topics: [symbols]
+    says: >-
+      Sleipner is the best of the horses of the gods. It belongs to Odin
+      and has eight feet.
+    quotes:
+      - text: "Sleipner is the best one ; he belongs to Odin, and he has eight feet."
+        page: 81
+    names: [Odin, Sleipner]
+    note: "Cross-check: juengere-edda gylfaginning 15 (scan page 70) agrees."
+
+  - id: g17
+    work: gylfe
+    passage: "17"
+    volume: prose-edda
+    pages: [85]
+    topics: [symbols, other]
+    says: >-
+      Valaskjalf is a great dwelling in heaven that belongs to Odin. The
+      gods made it and thatched it with silver. In it is the high-seat
+      Hlidskjalf, and when Alfather sits there he sees over all the world.
+    quotes:
+      - text: "there is a great dwelling called Valaskjalf, which belongs to Odin. The gods made it and thatched it with sheer silver."
+        page: 85
+      - text: "when Alfather sits in this seat, he sees over all the world"
+        page: 85
+    names: [Odin, Alfather, Valaskjalf, Hlidskjalf]
+    note: "Cross-check: juengere-edda gylfaginning 17 (scan page 74) agrees."
+
+  - id: g20a
+    work: gylfe
+    passage: "20"
+    volume: prose-edda
+    pages: [88]
+    topics: [domains, consorts]
+    says: >-
+      Odin is the highest and oldest of the asas. He rules all things, and
+      the other gods, each by his own might, serve him as children serve a
+      father. Frigg is his wife. She knows the fate of men but does not
+      tell it, as Odin himself said to Asa-Loke.
+    quotes:
+      - text: "Odin is the highest and oldest of the asas. He rules all things, but the other gods, each according to his might, serve him as children a father."
+        page: 88
+      - text: "Frigg is his wife, and she knows the fate of men, although she tells not thereof"
+        page: 88
+    names: [Odin, Frigg, Asa-Loke]
+    note: "Cross-check: juengere-edda gylfaginning 20 (scan page 76) agrees. Thride speaks, to Ganglere."
+
+  - id: g20b
+    work: gylfe
+    passage: "20"
+    volume: prose-edda
+    pages: [88, 89]
+    topics: [names, domains, myth]
+    story: valhalla
+    says: >-
+      Odin is called Alfather, because he is the father of all the gods,
+      and Valfather, because all who fall in battle are his chosen sons.
+      For them he prepares Valhal and Vingolf, where they are called
+      einherjes. He is also called Hangagod, Haptagod and Farmagod.
+    quotes:
+      - text: "Odin is called Alfather, for he is the father of all the gods; he is also called Valfather"
+        page: 88
+      - text: "fall in fight are his chosen sons. For them he prepares Valhal and Vingolf, where they are called einherjes (heroes)."
+        page: 89
+      - text: "He is also called Hangagod, Haptagod, Farmagod"
+        page: 89
+    names: [Odin, Alfather, Valfather, Hangagod, Haptagod, Farmagod, Valhal, Vingolf]
+    note: "Cross-check: juengere-edda gylfaginning 20 (scan page 76) agrees; it also translates the last three names: god of the hanged, of the captives and of cargoes ('Gehängten- und Befangenengott [...] Lastengott')."
+
+  - id: g20c
+    work: gylfe
+    passage: "20"
+    volume: prose-edda
+    pages: [89]
+    topics: [names, myth]
+    story: odin-and-geirroth
+    says: >-
+      When he came to King Geirrod, Odin gave himself still more names. The
+      stanzas list them, among them Grim, Ganglare, Herjan, Thride, Har,
+      Sangetal, Bileyg, Baleyg, Bolverk, Fjolner, Grimner, Sidhot, Sidskeg,
+      Sigfather, Jafnhar, Harbard, Yg, Vafud, Hroptatyr, Gaut and Veratyr.
+    quotes:
+      - text: "he gave himself still more names when he came to King Geirrod"
+        page: 89
+      - text: "Grim is my name, And Ganglare"
+        page: 89
+    names: [Grim, Ganglare, Herjan, Hjalmbore, Thek, Thride, Thud, Ud, Helblinde, Har, Sad, Svipal, Sangetal, Hnikar, Bileyg, Baleyg, Bolverk, Fjolner, Grimner, Glapsvid, Fjolsvid, Sidhot, Sidskeg, Sigfather, Hnikud, Alfather, Atrid, Farmatyr, Oske, Ome, Jafnhar, Gondler, Harbard, Svidur, Svidrir, Jalk, Kjalar, Vidur, Thro, Yg, Thund, Vak, Skilfing, Vafud, Hroptatyr, Gaut, Veratyr]
+    note: "Cross-check: juengere-edda gylfaginning 20 (scan page 76) agrees that he gave himself more names when he came to the king; the list cannot be compared, because the stanza there is excluded and shortened. The stanzas are quoted from the Elder Edda (Anderson's footnote: Grimner's Lay, 46-50), which is the better source for the list. Two names are misread in the stored text ('Herteifc', 'Bifiinde') and are left out of `names`. Three names in the list, Har, Jafnhar and Thride, are also those of the three kings who answer Ganglere (gylfe 2, scan page 61); the book does not say that the kings are Odin."
+
+  - id: g20d
+    work: gylfe
+    passage: "20"
+    volume: prose-edda
+    pages: [90]
+    topics: [names, worship]
+    says: >-
+      Most of Odin's names were given to him because there are many tongues
+      in the world, and every people wished to turn his name into its own
+      tongue so as to worship him and pray to him. Other names come from
+      his journeys, which are told in old sagas.
+    quotes:
+      - text: "all peoples thought they ought to turn his name into their tongue, in order that they might be able to worship him and pray to him each in its own language."
+        page: 90
+      - text: "Other causes of these names must be sought in his journeys, which are told of in old sagas"
+        page: 90
+    names: []
+    note: "Cross-check: juengere-edda gylfaginning 20 (scan pages 76, 77) agrees. 'His' is Odin's: the answer continues the list of his names (scan page 89)."
+
+  - id: g22
+    work: gylfe
+    passage: "22"
+    volume: prose-edda
+    pages: [91]
+    topics: [children]
+    says: >-
+      Odin's second son is Balder, who is the best and is praised by all.
+    quotes:
+      - text: "Odin's second son is Balder, and of him good things are to be told."
+        page: 91
+    names: [Odin, Balder]
+    note: "Cross-check: juengere-edda gylfaginning 22 (scan page 78) agrees ('Ein zweiter Sohn Odins')."
+
+  - id: g24
+    work: gylfe
+    passage: "24"
+    volume: prose-edda
+    pages: [94]
+    topics: [domains]
+    says: >-
+      When Freyja rides to battle, half of the slain belong to her and the
+      other half to Odin.
+    quotes:
+      - text: "one half of the slain belong to her, and the other half to Odin."
+        page: 94
+    names: [Odin, Freyja]
+    note: "Cross-check: juengere-edda gylfaginning 24 (scan page 80) agrees (prose). gylfe 20 (g20b) and 39 (g39a) say that all who fall in battle are Odin's sons and come to him in Valhal."
+
+  - id: g30
+    work: gylfe
+    passage: "30"
+    volume: prose-edda
+    pages: [97]
+    topics: [children, consorts]
+    says: >-
+      Ale, or Vale, is the son of Odin and Rind.
+    quotes:
+      - text: "Ale, or Vale, is the son of Odin and Rind."
+        page: 97
+    names: [Odin, Ale, Vale, Rind]
+    note: "Cross-check: juengere-edda gylfaginning 30 (scan page 82) agrees. Rind is counted among the goddesses as Vale's mother (gylfe 37, scan page 108)."
+
+  - id: g34
+    work: gylfe
+    passage: "34"
+    volume: prose-edda
+    pages: [99, 100]
+    topics: [myth]
+    story: children-of-loki
+    says: >-
+      Prophecies told the gods that great harm would come from the three
+      children of Loke and the giantess Angerboda: the Fenris-wolf, the
+      Midgard-serpent and Hel. Alfather sent gods to fetch them. He threw
+      the serpent into the sea that surrounds all lands, and cast Hel into
+      Niflheim, giving her power over nine worlds, to house those who die
+      of sickness or old age.
+    quotes:
+      - text: "Alfather sent some of the gods to take the children and bring them to him. When they came to him he threw the serpent into the deep sea which surrounds all lands."
+        page: 100
+      - text: "gave her power over nine worlds"
+        page: 100
+      - text: "that much woe and misfortune would thence come to"
+        page: 99
+    names: [Alfather, Loke, Angerboda, Jormungand, Hel, Fenris-wolf]
+    note: "Cross-check: juengere-edda gylfaginning 34 (scan pages 83, 84) agrees; it names Odin outright as the one who cast Hel down ('Die Hel warf Odin ins Nebelheim')."
+
+  - id: g35a
+    work: gylfe
+    passage: "35"
+    volume: prose-edda
+    pages: [100, 101, 102]
+    topics: [myth]
+    story: binding-of-fenrir
+    says: >-
+      The asas brought up the wolf at home. As it grew, and all prophecies
+      said that it would be fatal to them, they tried to bind it, but it
+      broke the fetters Lading and Drome. Then Alfather sent Skirner,
+      Frey's messenger, to some dwarfs in Svartalfaheim to have the fetter
+      Gleipner made, smooth and soft as a silken string.
+    quotes:
+      - text: "The wolf was fostered by the asas at home"
+        page: 100
+      - text: "all prophecies declared that he was predestined to become fatal to them"
+        page: 101
+      - text: "So Alfather sent the youth, who is called Skirner, and is Frey's messenger, to some dwarfs"
+        page: 102
+    names: [Alfather, Skirner, Frey, Tyr, Gleipner, Lading, Drome]
+    note: "Cross-check: juengere-edda gylfaginning 34 (scan pages 84, 85) agrees."
+
+  - id: g35b
+    work: gylfe
+    passage: "35"
+    volume: prose-edda
+    pages: [103, 104]
+    topics: [myth]
+    story: binding-of-fenrir
+    says: >-
+      The wolf let itself be bound only when Tyr laid his hand in its mouth
+      as a pledge; the band held, and Tyr lost his hand. The wolf will lie
+      bound until Ragnarok. The gods did not kill it, although prophecies
+      say that it will be the death of Odin, because they would not stain
+      their holy places with its blood.
+    quotes:
+      - text: "They all laughed except Tyr; he lost his hand."
+        page: 103
+      - text: "they would not stain them with the blood of the wolf, though prophecies foretell that he must become the bane of Odin."
+        page: 104
+    names: [Odin, Tyr]
+    note: "Cross-check: juengere-edda gylfaginning 34 (scan pages 86, 87) agrees."
+
+  - id: g36
+    work: gylfe
+    passage: "36"
+    volume: prose-edda
+    pages: [106]
+    topics: [other]
+    says: >-
+      The goddess Lofn has permission from Alfather or Frigg to bring men
+      and women together, whatever difficulties stand in the way.
+    quotes:
+      - text: "she has permission from Alfather or Frigg to bring together men and women, no matter what difficulties may stand in the way"
+        page: 106
+    names: [Alfather, Frigg, Lofn]
+    note: "Cross-check: juengere-edda gylfaginning 35 (scan page 88) agrees."
+
+  - id: g37
+    work: gylfe
+    passage: "37"
+    volume: prose-edda
+    pages: [107, 108]
+    topics: [domains, myth]
+    story: valhalla
+    says: >-
+      The valkyries serve in Valhal and carry the drink around. Odin sends
+      them to all battles, where they choose those who are to be slain and
+      decide the victory.
+    quotes:
+      - text: "There are still others who are to serve in Valhal, bear the drink around"
+        page: 107
+      - text: "These are called valkyries. Odin sends them to all battles, where they choose those who are to be slain, and rule over the victory."
+        page: 108
+    names: [Odin, Valhal]
+    note: "Cross-check: juengere-edda gylfaginning 36 (scan page 89) agrees."
+
+  - id: g39a
+    work: gylfe
+    passage: "39"
+    volume: prose-edda
+    pages: [112]
+    topics: [myth, domains]
+    story: valhalla
+    says: >-
+      All men who have fallen in battle since the beginning of the world
+      have come to Odin in Valhal. Many more will come, and still they will
+      be too few when the wolf comes. They eat the flesh of the boar
+      Sahrimner, which is boiled every day and whole again in the evening.
+    quotes:
+      - text: "all men who since the beginning of the world have fallen in battle have come to Odin in Valhal."
+        page: 112
+      - text: "they will get plenty of flesh of the boar Sahrimner. He is boiled every day and is whole again in the evening."
+        page: 112
+    names: [Odin, Valhal, Sahrimner]
+    note: "Cross-check: juengere-edda gylfaginning 38 (scan page 91) agrees. The first quote is what Ganglere repeats ('You say that'); Har answers that it is true."
+
+  - id: g39b
+    work: gylfe
+    passage: "39"
+    volume: prose-edda
+    pages: [113]
+    topics: [symbols, other]
+    says: >-
+      Odin gives the food on his table to his two wolves, Gere and Freke.
+      He himself needs no food; wine is both food and drink to him.
+    quotes:
+      - text: "gives to kis two wolves, wkick kigkt Gere and Freke."
+        page: 113
+      - text: "Wine is to kim botk food and drink"
+        page: 113
+      - text: "But on wine alone Odin in arms renowned Forever lives."
+        page: 113
+    names: [Odin, Gere, Freke]
+    note: "Cross-check: juengere-edda gylfaginning 38 (scan pages 91, 92) agrees. The recognition reads h as k on this page: 'kis', 'wkick kigkt', 'botk' are printed 'his', 'which hight', 'both'."
+
+  - id: g39c
+    work: gylfe
+    passage: "39"
+    volume: prose-edda
+    pages: [113]
+    topics: [symbols, names]
+    says: >-
+      Two ravens, Hugin and Munin, sit on Odin's shoulders and tell him all
+      they hear and see. At dawn he sends them out to fly over the whole
+      world, and they are back at breakfast time. So he learns many things,
+      and is therefore called Rafnagud, raven-god.
+    quotes:
+      - text: "Two ravens sit on Odin's skoulders, and bring to kis ears all tkat tkey kear and see. Tkeir names are Hugin and Munin."
+        page: 113
+      - text: "At dawn ke sends tkem out to fly over tke wkole world"
+        page: 113
+      - text: "kence ke is called Rafnagud (raven-god)"
+        page: 113
+    names: [Odin, Hugin, Munin, Rafnagud]
+    note: "Cross-check: juengere-edda gylfaginning 38 (scan page 92) agrees. The recognition reads h as k on this page."
+
+  - id: g40
+    work: gylfe
+    passage: "40"
+    volume: prose-edda
+    pages: [114]
+    topics: [myth]
+    story: valhalla
+    says: >-
+      Alfather does not give water to the kings, jarls and other great men
+      he invites. The goat Heidrun stands up in Valhal and feeds on the
+      tree Lerad; from her teats runs so much mead that all the einherjes
+      have their fill.
+    quotes:
+      - text: "Do you suppose that Alfather invites kings, jarls, or other great men, and gives them water to drink"
+        page: 114
+      - text: "From her teats runs so much mead that she fills every day a vessel in the hall"
+        page: 114
+    names: [Alfather, Valhal, Heidrun, Lerad]
+    note: "Cross-check: juengere-edda gylfaginning 39 (scan pages 92, 93) agrees; it says that the goat stands on the roof ('auf dem Dach von Walhall')."
+
+  - id: g42
+    work: gylfe
+    passage: "42"
+    volume: prose-edda
+    pages: [115, 116]
+    topics: [myth, domains]
+    story: valhalla
+    says: >-
+      Odin is a very great chief, since he commands so great a host. Every
+      morning the einherjes arm themselves, go out into the court and fight
+      and kill each other; towards breakfast time they ride home to Valhal
+      and sit down to drink. A stanza calls Odin the foremost of the asas
+      and Sleipner of steeds.
+    quotes:
+      - text: "Odin is a very great chief, since he commands so mighty a host."
+        page: 115
+      - text: "they take their weapons and go out into the court and fight and slay each other."
+        page: 115
+      - text: "But true it is, as you said, that Odin is a great chief."
+        page: 116
+    names: [Odin, Valhal, Sleipner]
+    note: "Cross-check: juengere-edda gylfaginning 41 (scan page 94) agrees (prose; the stanzas there are excluded)."
+
+  - id: g43a
+    work: gylfe
+    passage: "43"
+    volume: prose-edda
+    pages: [117, 118]
+    topics: [myth]
+    story: sleipnir
+    says: >-
+      Ganglere asks whose horse Sleipner is. Har tells how a builder offered
+      to make the gods a burg safe against the giants, asking for Freyja,
+      the sun and the moon. The asas agreed, if it was done in one winter
+      and no man helped him; at Loke's suggestion he was allowed his horse
+      Svadilfare. Three days before summer only the gate was wanting, and
+      the gods threatened Loke with death unless he stopped the builder.
+    quotes:
+      - text: "there came a certain builder and offered to make them a burg"
+        page: 117
+      - text: "he should have Freyja, and he wanted the sun and moon besides"
+        page: 117
+      - text: "they threatened him with a cruel death if he could not contrive some way of preventing the builder"
+        page: 118
+    names: [Sleipner, Freyja, Loke, Svadilfare]
+    note: "Cross-check: juengere-edda gylfaginning 42 (scan pages 94, 95, 96) agrees. Odin is not named; Sleipner is his (gylfe 15, g15b)."
+
+  - id: g43b
+    work: gylfe
+    passage: "43"
+    volume: prose-edda
+    pages: [119, 120]
+    topics: [myth]
+    story: sleipnir
+    says: >-
+      A mare lured Svadilfare away, and the work was not finished. When the
+      asas were sure that the builder was a mountain-giant, they called on
+      Thor, who killed him with his hammer. Loke, who had run with
+      Svadilfare, later bore a grey foal with eight feet, the best horse
+      among gods and men.
+    quotes:
+      - text: "Loke had run such a race with Svadilfare that he some time after bore a foal. It was gray, and had eight feet, and this is the"
+        page: 119
+      - text: "best horse among gods and men."
+        page: 120
+    names: [Loke, Svadilfare, Thor, Mjolner]
+    note: "Cross-check: juengere-edda gylfaginning 42 (scan page 96) disagrees on one point: when he sees that he will fail, the builder 'resumed his giant form' (Anderson), but falls into a giant's rage, 'da geriet er in den Riesenzorn' (German). The rest agrees; `says` leaves the point out. The foal is Sleipner: the story answers Ganglere's question about him (scan page 117), but these lines do not print the name."
+
+  - id: g50a
+    work: gylfe
+    passage: "50"
+    volume: prose-edda
+    pages: [139, 140]
+    topics: [myth]
+    story: death-of-baldr
+    says: >-
+      Balder dreamed of danger to his life. Frigg took an oath from all
+      things not to hurt him, and the asas amused themselves by shooting
+      and throwing at him. Loke, in the likeness of a woman, learned from
+      Frigg that she had not asked the mistletoe. He gave it to the blind
+      Hoder and guided him; Hoder shot, and Balder fell dead.
+    quotes:
+      - text: "Frigg exacted an oath from fire, water, iron and all kinds of metal"
+        page: 139
+      - text: "Hoder took the mistletoe and shot at Balder under the guidance of Loke. The dart pierced him and he fell dead to the ground."
+        page: 140
+    names: [Balder, Frigg, Loke, Hoder]
+    note: "Cross-check: juengere-edda gylfaginning 49 (scan pages 110, 111) agrees. Odin does not appear in this part."
+
+  - id: g50b
+    work: gylfe
+    passage: "50"
+    volume: prose-edda
+    pages: [141]
+    topics: [myth]
+    story: death-of-baldr
+    says: >-
+      Odin took Balder's death most to heart, because he best understood how
+      great a loss it was to the asas. Frigg asked who would ride to Hel and
+      offer a ransom for Balder. Hermod undertook it, and rode away on
+      Odin's horse Sleipner.
+    quotes:
+      - text: "Odin took this misfortune most to heart, since he best comprehended how great a loss and injury the fall of Balder was to the asas."
+        page: 141
+      - text: "Odin's steed, Sleipner, was led forth. Hermod mounted him and galloped away."
+        page: 141
+    names: [Odin, Balder, Frigg, Hermod, Sleipner, Hel]
+    note: "Cross-check: juengere-edda gylfaginning 49 (scan page 112) disagrees on who Hermod is: Anderson 'Hermod, the Nimble, Odin's swain', the German 'Hermod der Kühne' (the Bold), with nothing about Odin. The rest agrees; `says` leaves the point out. Both call Hermod Balder's brother (gylfe 52, scan page 143; German scan page 114)."
+
+  - id: g51
+    work: gylfe
+    passage: "51"
+    volume: prose-edda
+    pages: [141, 142]
+    topics: [myth, symbols]
+    story: death-of-baldr
+    says: >-
+      The gods could not move Balder's ship and sent for the giantess
+      Hyrrokken; Odin set four berserks to hold her wolf. To the funeral
+      Odin came with Frigg, the valkyries and his ravens. He laid on the
+      pile his gold ring Draupner, from which every ninth night eight gold
+      rings of equal weight came.
+    quotes:
+      - text: "Odin appointed four berserks to take care of her steed"
+        page: 141
+      - text: "First of all came Odin, accompanied by Frigg and the valkyries and his ravens."
+        page: 142
+      - text: "Odin laid on the funeral-pile his gold ring, Draupner, which had the property of producing, every ninth night, eight gold rings of equal weight."
+        page: 142
+    names: [Odin, Frigg, Draupner, Hyrrokken, Balder]
+    note: "Cross-check: juengere-edda gylfaginning 49 (scan pages 112, 113) agrees."
+
+  - id: g52
+    work: gylfe
+    passage: "52"
+    volume: prose-edda
+    pages: [143, 144]
+    topics: [myth, symbols]
+    story: death-of-baldr
+    says: >-
+      Hermod rode nine nights to Hel and asked that Balder might ride home.
+      Hel would let him go if all things, quick and dead, wept for him.
+      Balder sent the ring Draupner back to Odin as a keepsake.
+    quotes:
+      - text: "he rode nine nights through deep and dark valleys"
+        page: 143
+      - text: "If all things, said she, both quick and dead, will weep for him, then he shall go back to the asas"
+        page: 144
+      - text: "He took the ring Draupner and sent it as a keepsake to Odin."
+        page: 144
+    names: [Odin, Hermod, Balder, Hel, Draupner]
+    note: "Cross-check: juengere-edda gylfaginning 49 (scan pages 113, 114) agrees. 'He' in the last quote is Balder ('Balder accompanied him out of the hall')."
+
+  - id: g53
+    work: gylfe
+    passage: "53"
+    volume: prose-edda
+    pages: [144, 145]
+    topics: [myth]
+    story: death-of-baldr
+    says: >-
+      All things wept for Balder except a giantess in a cave who called
+      herself Thok, and so he stayed with Hel. People believe that Thok was
+      Loke.
+    quotes:
+      - text: "All things did so, — men and beasts, the earth, stones, trees and all metals"
+        page: 144
+      - text: "It is generally believed tliat this Thok was Loke"
+        page: 145
+    names: [Balder, Thok, Loke, Hel]
+    note: "Cross-check: juengere-edda gylfaginning 49 (scan pages 114, 115) agrees. Odin does not appear in this part."
+
+  - id: g54
+    work: gylfe
+    passage: "54"
+    volume: prose-edda
+    pages: [145]
+    topics: [myth]
+    story: binding-of-loki
+    says: >-
+      Loke fled from the gods' anger and hid in a house with four doors.
+      Odin saw from Hlidskjalf where he was.
+    quotes:
+      - text: "Odin had seen from Hlidskjalf where Loke kept himself"
+        page: 145
+    names: [Odin, Loke, Hlidskjalf]
+    note: "Cross-check: juengere-edda gylfaginning 50 (scan page 115) agrees. The capture and binding of Loke follow (scan pages 146, 147); Odin is not named in them."
+
+  - id: g56a
+    work: gylfe
+    passage: "56"
+    volume: prose-edda
+    pages: [150]
+    topics: [myth, appearance, symbols]
+    story: ragnarok
+    says: >-
+      At Ragnarok Heimdal wakes the gods. Odin rides to Mimer's well to ask
+      advice for himself and his people. He rides first to the battle, with
+      golden helmet, shining byrnie and his spear Gungner, against the
+      Fenris-wolf. Thor beside him cannot help, for he fights the
+      Midgard-serpent.
+    quotes:
+      - text: "Odin rides to Mimer's well to ask advice of Mimer for himself and his folk."
+        page: 150
+      - text: "Odin rides first; with his golden helmet, resplendent byrnie, and his spear Gungner, he advances against the Fenris-wolf."
+        page: 150
+    names: [Odin, Mimer, Gungner, Heimdal, Fenris-wolf]
+    note: "Cross-check: juengere-edda gylfaginning 51 (scan page 118) agrees."
+
+  - id: g56b
+    work: gylfe
+    passage: "56"
+    volume: prose-edda
+    pages: [151]
+    topics: [myth, variant]
+    story: ragnarok
+    says: >-
+      The wolf swallows Odin, and that is his death. Vidar at once turns on
+      the wolf, sets one foot on its lower jaw, takes the upper jaw in his
+      hand and tears its mouth apart, and the wolf dies.
+    quotes:
+      - text: "The wolf swallows Odin, and thus causes his death ; but Vidar immediately turns and rushes at the wolf"
+        page: 151
+      - text: "With one hand Vidar seizes the upper jaw of the wolf, and thus rends asunder his mouth."
+        page: 151
+    names: [Odin, Vidar]
+    note: "Cross-check: juengere-edda gylfaginning 51 (scan page 119) agrees. Disagrees with the stanzas quoted in the same paragraph (g56d) on how the wolf dies: there Vidar thrusts his sword to its heart."
+
+  - id: g56c
+    work: gylfe
+    passage: "56"
+    volume: prose-edda
+    pages: [151]
+    topics: [myth]
+    story: mimirs-head
+    says: >-
+      When Heimdal blows his horn at Ragnarok, Odin speaks with Mimer's
+      head.
+    quotes:
+      - text: "Odin speaks With Mimer's head."
+        page: 151
+    names: [Odin, Mimer]
+    note: "Cross-check: not possible; the stanza in juengere-edda gylfaginning 51 (scan page 119) is excluded. It is quoted from the Elder Edda (the Vala's Prophecy), which is the better source. The prose has Odin ride to Mimer's well (g56a). The book does not tell how Mimer lost his head."
+
+  - id: g56d
+    work: gylfe
+    passage: "56"
+    volume: prose-edda
+    pages: [153]
+    topics: [myth, consorts, children, variant]
+    story: ragnarok
+    says: >-
+      Another woe comes to Hlin when Odin goes to fight the wolf; there
+      Frigg's beloved will fall. Odin's son Vidar goes against the beast,
+      thrusts his sword to its heart and avenges his father.
+    quotes:
+      - text: "When Odin goes With the wolf to fight"
+        page: 153
+      - text: "There will fall Frigg's beloved. Odin's son goes To fight with the wolf."
+        page: 153
+      - text: "With his hand he thrusts His sword to the heart Of the giant's child, And avenges his father."
+        page: 153
+    names: [Odin, Frigg, Hlin, Vidar]
+    note: "Cross-check: not possible; the stanzas in juengere-edda gylfaginning 51 (scan page 120) are excluded. They are quoted from the Elder Edda (the Vala's Prophecy), which is the better source. Disagrees with the prose of the same paragraph (g56b), where Vidar tears the wolf's jaws apart."
+
+  - id: g58
+    work: gylfe
+    passage: "58"
+    volume: prose-edda
+    pages: [156]
+    topics: [myth]
+    story: ragnarok
+    says: >-
+      Afterwards the earth rises again from the sea, green and fair. Vidar
+      and Vale live on the plains of Ida, where Asgard was. Mode and Magne,
+      the sons of Thor, come there, and Balder and Hoder come from Hel.
+    quotes:
+      - text: "Vidar and Vale live. Neither the sea nor Surt's fire has harmed them"
+        page: 156
+      - text: "Then come Balder and Hoder from Hel."
+        page: 156
+    names: [Vidar, Vale, Balder, Hoder, Mode, Magne]
+    note: "Cross-check: juengere-edda gylfaginning 53 (scan pages 121, 122) agrees. Odin is not named among those who live. That Vidar, Vale and Balder are his sons is in gylfe 56, 30 and 22 (g56d, g30, g22)."
+
+  # Brage's Talk
+  - id: b1
+    work: brage
+    passage: "1"
+    volume: prose-edda
+    pages: [161]
+    topics: [other]
+    says: >-
+      When Æger visited the asas in Asgard, Odin had swords brought into the
+      hall in the evening, so bright that no other light was needed while
+      they drank.
+    quotes:
+      - text: "Odin had swords brought into the hall, and they were so bright that it glistened from them so that there was no need of any other light while they sat drinking."
+        page: 161
+    names: [Odin]
+    note: "Cross-check: juengere-edda skaldskaparmal 1 (scan page 124) agrees. In the next sentence the asas go 'to their feast' (Anderson), but 'zu ihrem Opfer', to their sacrifice (German); the entry does not use it."
+
+  - id: b2a
+    work: brage
+    passage: "2"
+    volume: prose-edda
+    pages: [163, 164]
+    topics: [myth]
+    story: theft-of-idun
+    says: >-
+      Odin, Loke and Honer went on a journey and killed an ox to eat, but it
+      would not cook. An eagle in the oak above said it was the cause, and
+      asked for a share. When it took the best parts, Loke struck it with a
+      pole, stuck fast and was dragged along. To get free he had to promise
+      to bring Idun and her apples out of Asgard.
+    quotes:
+      - text: "three asas, Odin, Loke and Honer, went on a journey over mountains and heaths"
+        page: 163
+      - text: "Loke shall never get free unless he will pledge himself to bring Idun and her apples out of Asgard."
+        page: 164
+    names: [Odin, Loke, Honer, Idun]
+    note: "Cross-check: juengere-edda skaldskaparmal 1 (scan pages 124, 125) agrees in all that `says` states, and disagrees on how the ox was cooked: boiled in broth (Anderson), in a 'Seydir', between hot stones (German, with the translator's footnote)."
+
+  - id: b2b
+    work: brage
+    passage: "2"
+    volume: prose-edda
+    pages: [164, 165]
+    topics: [myth]
+    story: theft-of-idun
+    says: >-
+      Loke lured Idun out of Asgard, and the giant Thjasse, in the shape of
+      an eagle, carried her off. Without her the asas grew grey and old.
+      They forced Loke to bring her back; he flew home as a falcon with
+      Idun turned into a nut, and the asas killed Thjasse, who followed.
+    quotes:
+      - text: "The asas were ill at ease on account of the disappearance of Idun, — they became grayhaired and old."
+        page: 164
+      - text: "The asas were on hand and slew the giant Thjasse within the gates of Asgard"
+        page: 165
+    names: [Idun, Loke, Thjasse, Freyja]
+    note: "Cross-check: juengere-edda skaldskaparmal 1 (scan pages 125, 126) agrees. Odin is not named in this part."
+
+  - id: b2c
+    work: brage
+    passage: "2"
+    volume: prose-edda
+    pages: [166, 167]
+    topics: [myth]
+    story: skadis-atonement
+    says: >-
+      Skade, Thjasse's daughter, came armed to Asgard to avenge her father,
+      and the asas offered her atonement. Odin also took Thjasse's eyes,
+      cast them up into heaven and made two stars of them.
+    quotes:
+      - text: "The asas offered her ransom and atonement"
+        page: 166
+      - text: "It is said that Odin did even more than was asked, in that he took Thjasse's eyes and"
+        page: 166
+      - text: "cast them up into heaven, and made two stars of them."
+        page: 167
+    names: [Odin, Skade, Thjasse]
+    note: "Cross-check: juengere-edda skaldskaparmal 1 (scan pages 126, 127) agrees on the deed; for 'did even more than was asked' it has that Odin granted Skadi this too as compensation ('noch das als Buße gewährt'). Chapter III has no number in print: the index gives its pages to brage 2."
+
+  - id: b3a
+    work: brage
+    passage: "3"
+    volume: prose-edda
+    pages: [168]
+    topics: [myth]
+    story: war-of-the-aesir-and-vanir
+    says: >-
+      The gods had a war with the people called vans. They made peace, and
+      as its mark both sides spat into a jar. The gods made of this a man
+      called Kvaser, so wise that he could answer every question.
+    quotes:
+      - text: "the gods had a war with the people that are called vans"
+        page: 168
+      - text: "they both went to a jar and spit into it"
+        page: 168
+      - text: "shaped it into a man whose name was Kvaser"
+        page: 168
+    names: [Kvaser]
+    note: "Cross-check: juengere-edda skaldskaparmal 1 (scan page 127) agrees. Odin is not named. The exchange of hostages (Njord for Honer) is in gylfe 23 (scan page 92)."
+
+  - id: b3b
+    work: brage
+    passage: "3–4"
+    volume: prose-edda
+    pages: [168, 169]
+    topics: [myth]
+    story: mead-of-poetry
+    says: >-
+      The dwarfs Fjalar and Galar killed Kvaser and mixed his blood with
+      honey in the vessels Son, Bodn and Odrarer. Whoever drinks this mead
+      becomes a poet and sage. The dwarfs drowned the giant Gilling and had
+      his wife killed, and gave the mead to his son Suttung in atonement.
+      Suttung hid it in Hnitbjorg and set his daughter Gunlad to guard it.
+    quotes:
+      - text: "They mixed honey with the blood, and thus was produced such mead that whoever drinks from it becomes a skald and sage."
+        page: 168
+      - text: "Suttung brought the mead home with him, and hid it in a place called Hnitbjorg. He set his daughter Gunlad to guard it."
+        page: 169
+    names: [Kvaser, Fjalar, Galar, Gilling, Suttung, Gunlad, Odrarer, Bodn, Son, Hnitbjorg]
+    note: "Cross-check: juengere-edda skaldskaparmal 1 (scan pages 127, 128) agrees. Odin is not named in this part."
+
+  - id: b5a
+    work: brage
+    passage: "5"
+    volume: prose-edda
+    pages: [170, 171]
+    topics: [myth, names]
+    story: mead-of-poetry
+    says: >-
+      Odin came to nine thralls mowing hay and whetted their scythes. When
+      they wished to buy the whetstone he threw it into the air, and in the
+      scramble they cut each other's necks. He lodged with their master, the
+      giant Bauge, Suttung's brother, called himself Bolverk, and offered to
+      do the work of the nine for a drink of Suttung's mead.
+    quotes:
+      - text: "he threw the whetstone up in the air, and when all wished to catch it they scrambled about it in such a manner that each brought his scythe onto the other's neck."
+        page: 170
+      - text: "Odin called himself Bolverk. He offered to undertake"
+        page: 170
+      - text: "in payment therefor a drink of Suttung's mead"
+        page: 171
+    names: [Odin, Bolverk, Bauge, Suttung]
+    note: "Cross-check: juengere-edda skaldskaparmal 1 (scan page 129) agrees. Brage tells the story to Æger."
+
+  - id: b5b
+    work: brage
+    passage: "5"
+    volume: prose-edda
+    pages: [171]
+    topics: [myth]
+    story: mead-of-poetry
+    says: >-
+      Bolverk worked through the summer, but Suttung refused him even a drop.
+      Bolverk had Bauge bore a hole through the rock with the auger Rate,
+      turned himself into a serpent and crept in. Bauge stabbed after him
+      but missed.
+    quotes:
+      - text: "Suttung stoutly refused to give even a drop of the mead."
+        page: 171
+      - text: "Bolverk changed himself into the likeness of a serpent and crept into the auger-hole."
+        page: 171
+    names: [Bolverk, Bauge, Suttung, Rate]
+    note: "Cross-check: juengere-edda skaldskaparmal 1 (scan pages 129, 130) agrees. Bolverk is Odin ('Odin called himself Bolverk', scan page 170)."
+
+  - id: b5c
+    work: brage
+    passage: "5"
+    volume: prose-edda
+    pages: [171, 172]
+    topics: [myth, consorts]
+    story: mead-of-poetry
+    says: >-
+      Bolverk came to Gunlad and shared her bed for three nights. She then
+      promised him three draughts of the mead; with them he emptied all
+      three vessels.
+    quotes:
+      - text: "Bolverk went to where Gunlad was, and shared"
+        page: 171
+      - text: "her couch for three nights. She then promised to give him three draughts from the mead."
+        page: 172
+      - text: "thus he had all the mead"
+        page: 172
+    names: [Bolverk, Gunlad, Odrarer, Bodn, Son]
+    note: "Cross-check: juengere-edda skaldskaparmal 1 (scan page 130) agrees. Bolverk is Odin (scan page 170)."
+
+  - id: b5d
+    work: brage
+    passage: "5"
+    volume: prose-edda
+    pages: [172]
+    topics: [myth, domains]
+    story: mead-of-poetry
+    says: >-
+      Odin flew off in the shape of an eagle, and Suttung, also as an eagle,
+      flew after him. In Asgard Odin spat the mead into jars that the asas
+      had set out. Some of it he let go backwards; anyone could have that,
+      and it is called the share of poetasters. The mead itself he gave to
+      the asas and to the men who can make verses. So poetry is called
+      Odin's prey, find, drink and gift.
+    quotes:
+      - text: "Then he took on the guise of an eagle, and flew off as fast as he could."
+        page: 172
+      - text: "When Odin reached Asgard, he spewed the mead up into the jars."
+        page: 172
+      - text: "But Suttung's mead Odin gave to the asas and to those men who are able to make verses. Hence we call songship Odin's prey, Odin's find, Odin's drink, Odin's gift"
+        page: 172
+    names: [Odin, Suttung, Asgard]
+    note: "Cross-check: juengere-edda skaldskaparmal 1 (scan page 130) agrees."
+
+  - id: b6
+    work: brage
+    passage: "6"
+    volume: prose-edda
+    pages: [173]
+    topics: [names]
+    says: >-
+      In the language of poetry Odin is spoken of as Sigtyr, Hangatyr or
+      Farmatyr, and in the same way as Reidartyr.
+    quotes:
+      - text: "Thus we speak of Odin as Sigtyr, Hangatyr or Farmatyr"
+        page: 173
+      - text: "In the same manner he is called Reidartyr."
+        page: 173
+    names: [Odin, Sigtyr, Hangatyr, Farmatyr, Reidartyr]
+    note: "Cross-check: juengere-edda skaldskaparmal 1 (scan page 131) disagrees on two points. Anderson calls the names 'simple appellatives', the German 'umschriebene Namen' (names by paraphrase). And Anderson counts Reidartyr as Odin's ('he is called'), while the German only adds 'ebenso Wagen-Tyr' (likewise Tyr of the wagon) after the names of Odin, and its editor's footnote gives that name to Thor. Sigtyr, Hangatyr and Farmatyr agree (there translated: Tyr of victory, of the hanged, of cargoes)."
+
+  - id: ab168
+    work: afterword-brage
+    passage: "p. 168"
+    volume: prose-edda
+    pages: [176]
+    topics: [other]
+    says: >-
+      The Afterword explains the tales of the asas as tales about Troy. It
+      compares Pyrrhos with the Fenris-wolf, who killed Odin: Pyrrhos killed
+      the king in the temple before the altar of Thor.
+    quotes:
+      - text: "Pyrrhos they compared with the Fenris-wolf He slew Odin, and Pyrrhos might be called a wolf according to their belief"
+        page: 176
+    names: [Odin, Fenris-wolf, Pyrrhos]
+    note: "Cross-check: not found in juengere-edda: skaldskaparmal 1 (scan page 131) has the address to young skalds, without the part on Troy."
+
+  # Extracts from the Poetical Diction
+  - id: p169
+    work: poetical-diction
+    passage: "p. 169"
+    volume: prose-edda
+    pages: [177]
+    topics: [myth, appearance]
+    story: thor-and-hrungnir
+    says: >-
+      Odin rode on Sleipner to Jotunheim and came to the giant Hrungner, who
+      asked who this man with a golden helmet was that rode through the air
+      and over the sea. Odin wagered his head that no horse in Jotunheim was
+      as good. Hrungner in anger galloped after him on his horse Goldfax
+      and, before he knew it, was inside the gates of Asgard.
+    quotes:
+      - text: "Odin rode on his horse Sleipner to Jotunheim, and came to the giant whose name is Hrungner."
+        page: 177
+      - text: "with a golden helmet rode both through the air and over the sea"
+        page: 177
+      - text: "Odin said that he would wager his head that so good a horse could not be found in Jotunheim."
+        page: 177
+    names: [Odin, Sleipner, Hrungner, Goldfax]
+    note: "Cross-check: juengere-edda skaldskaparmal 17 (scan pages 151, 152) agrees."
+
+  - id: p170
+    work: poetical-diction
+    passage: "p. 170"
+    volume: prose-edda
+    pages: [178]
+    topics: [myth]
+    story: thor-and-hrungnir
+    says: >-
+      Hrungner drank in Valhal and boasted that he would carry off the hall
+      and kill the gods. When Thor came in anger, Hrungner said that Odin
+      had invited him to drink and that he was under Odin's protection.
+    quotes:
+      - text: "said that Odin had invited liim to drink, and that he was there under his protection."
+        page: 178
+    names: [Odin, Hrungner, Thor, Valhal]
+    note: "Cross-check: juengere-edda skaldskaparmal 17 (scan page 152) agrees. The page says earlier that 'the asas invited him to drink with them'; that Odin did is Hrungner's word."
+
+  - id: p173
+    work: poetical-diction
+    passage: "p. 173"
+    volume: prose-edda
+    pages: [181]
+    topics: [myth, children]
+    story: thor-and-hrungnir
+    says: >-
+      After Thor had killed Hrungner he gave the horse Goldfax to his own
+      son Magne. Odin said it was wrong to give so good a horse to the son
+      of a giantess and not to his father.
+    quotes:
+      - text: "Odin said that Thor did wrong in giving so fine a horse to the son of a giantess, instead of to his father."
+        page: 181
+    names: [Odin, Thor, Magne, Goldfax]
+    note: "Cross-check: juengere-edda skaldskaparmal 17 (scan page 154) agrees. 'His father' is most simply Thor's father, Odin himself; the German has 'nicht dem eigenen Vater'."
+
+  - id: p184
+    work: poetical-diction
+    passage: "p. 184–185"
+    volume: prose-edda
+    pages: [192, 193]
+    topics: [myth]
+    story: theft-of-idun
+    says: >-
+      In Thjodolf's song Haustlong the eagle Thjasse comes to three gods,
+      Odin, Loke and Honer, as they cook their food. The chief of the gods
+      asks who is the cause of this, and the eagle answers from the tree.
+      The lord of the earth tells Loke to share the ox with the giant.
+    quotes:
+      - text: "Who causes this? Said the chief of the gods."
+        page: 192
+      - text: "Where the unsuspecting gods, Odin, Loke and Honer, were sitting."
+        page: 193
+      - text: "The fair lord of the earth Bade Farbaute's son Quickly to share The ox with the giant"
+        page: 193
+    names: [Odin, Loke, Honer, Thjasse]
+    note: "Cross-check: juengere-edda skaldskaparmal 22, stanzas 92 to 96 (scan pages 168, 169, 170) agrees on these points. That 'the chief of the gods' and 'lord of the earth' are Odin is not said here; the footnotes of the German edition say it (scan pages 169, 170). Farbaute's son is Loke. The song tells the story of brage 2 (b2a)."
+
+  - id: p187
+    work: poetical-diction
+    passage: "p. 187–188"
+    volume: prose-edda
+    pages: [195, 196]
+    topics: [myth]
+    story: lokis-insults
+    says: >-
+      Æger invited Odin and all the asas to visit him after three months.
+      Odin came with Njord, Frey, Tyr, Brage, Vidar and Loke and with
+      Frigg and other goddesses. Bright gold lit the hall like fire, as the
+      swords do in Valhal. Loke quarrelled with all the gods and killed
+      Æger's thrall.
+    quotes:
+      - text: "he invited Odin and all the asas to come and pay him a visit after the lapse of three months."
+        page: 195
+      - text: "Then Loke bandied hasty words wdth all the gods"
+        page: 196
+    names: [Odin, Njord, Frey, Tyr, Brage, Vidar, Loke, Frigg, Freyja, Skade, Idun, Sif]
+    note: "Cross-check: juengere-edda skaldskaparmal 33 (scan pages 184, 185) agrees."
+
+  - id: p189a
+    work: poetical-diction
+    passage: "p. 189"
+    volume: prose-edda
+    pages: [197]
+    topics: [myth, names]
+    story: valhalla
+    says: >-
+      In Asgard, before the doors of Valhal, stands a grove called Glaser
+      whose leaves are all of red gold. A stanza says that it stands before
+      Sigtyr's halls.
+    quotes:
+      - text: "In Asgard, before the doors of Valhal, stands a grove which is called Glaser, and all its leaves are of red gold"
+        page: 197
+      - text: "Before Sigtyr's halls."
+        page: 197
+    names: [Sigtyr, Valhal, Glaser]
+    note: "Cross-check: juengere-edda skaldskaparmal 34 (scan page 186) agrees (prose; whose the stanza is there cannot be told, and it was not used). Sigtyr is a name of Odin (brage 6, b6)."
+
+  - id: p189b
+    work: poetical-diction
+    passage: "p. 189–191"
+    volume: prose-edda
+    pages: [197, 198, 199]
+    topics: [myth, symbols]
+    story: treasures-of-the-gods
+    says: >-
+      The dwarfs called Ivald's sons made golden hair for Sif, the ship
+      Skidbladner and Odin's spear Gungner. Loke wagered his head that the
+      dwarf Sindre could not make three things as good; Sindre made a boar
+      with golden bristles, the gold ring Draupner and a hammer. Odin, Thor
+      and Frey judged. Odin received the spear and the ring, from which
+      eight rings as heavy drop every ninth night. The hammer was judged
+      the best.
+    quotes:
+      - text: "they made the hair and Skidbladner, and the spear that Odin owned and is called Gungner."
+        page: 197
+      - text: "the smith took out of the furnace the gold ring called Draupner."
+        page: 198
+      - text: "It was agreed to abide by the decision which should be pronounced by Odin, Thor and Frey. Loke gave to Odin the spear Gungner"
+        page: 199
+      - text: "He gave to Odin the ring, saying that every ninth night eight other rings as heavy as it would drop from it"
+        page: 199
+    names: [Odin, Gungner, Draupner, Loke, Sindre, Brok, Thor, Frey, Sif, Skidbladner]
+    note: "Cross-check: juengere-edda skaldskaparmal 35 (scan pages 186, 187, 188) disagrees on what the spear does: it 'never would miss its mark' (Anderson), but never stops in its thrust, 'der Ger machte im Stoß niemals halt' (German). The rest agrees; `says` leaves the point out. The judgement on the hammer is on the next page (p. 192, scan page 200)."
+
+  - id: p193
+    work: poetical-diction
+    passage: "p. 193–194"
+    volume: prose-edda
+    pages: [201, 202]
+    topics: [myth]
+    story: andvaris-gold
+    says: >-
+      Odin, Honer and Loke set out to learn to know the whole world. Loke
+      killed an otter with a stone. At night they lodged with Hreidmar, who
+      saw that the otter was his son; he and his other sons bound the asas.
+      They offered ransom: to fill the otter's skin with red gold and cover
+      it. Odin sent Loke to the dwarf Andvare, from whom he took all his
+      gold and a ring, which the dwarf then cursed.
+    quotes:
+      - text: "three asas went abroad to learn to know the whole world, Odin, Honer and Loke."
+        page: 201
+      - text: "they should fill the belg with red gold, and then cover it with the same metal"
+        page: 202
+      - text: "Odin sent Loke to the home of the swarthy elves, and he came to the dwarf whose name is Andvare"
+        page: 202
+    names: [Odin, Honer, Loke, Hreidmar, Andvare, Fafner, Regin]
+    note: "Cross-check: juengere-edda skaldskaparmal 39 (scan pages 192, 193) agrees. The stored text has 'Fafher and Begin' for Fafner and Regin (scan page 201)."
+
+  - id: p194
+    work: poetical-diction
+    passage: "p. 194–195"
+    volume: prose-edda
+    pages: [202, 203]
+    topics: [myth, symbols]
+    story: andvaris-gold
+    says: >-
+      Odin thought the ring fair and put it aside. He covered the skin with
+      gold, but Hreidmar still saw one hair of the mouth, and Odin had to
+      cover it with the ring. When Odin had his spear again and Loke his
+      shoes, Loke said that ring and gold would be the death of whoever
+      owned them.
+    quotes:
+      - text: "when the latter saw the ring, it seemed to him a fair one, and he took it and put it aside"
+        page: 202
+      - text: "Then Odin brought forth the ring and covered with it the mouth-hair, saying that now they had paid the otter-ransom."
+        page: 203
+      - text: "when Odin had taken his spear, and Loke his shoes"
+        page: 203
+    names: [Odin, Loke, Hreidmar, Andvare]
+    note: "Cross-check: juengere-edda skaldskaparmal 39 (scan page 193) agrees. 'The latter' is Odin ('He went to Hreidmar and showed Odin the gold')."
+
+  - id: p206
+    work: poetical-diction
+    passage: "p. 206"
+    volume: prose-edda
+    pages: [214]
+    topics: [children]
+    says: >-
+      Odin had a son called Skjold, from whom the Skjoldungs are descended.
+      He ruled in the lands now called Denmark.
+    quotes:
+      - text: "Odin had a son by name Skjold, from whom the Skjoldungs are descended."
+        page: 214
+    names: [Odin, Skjold]
+    note: "Cross-check: juengere-edda skaldskaparmal 42 (scan page 202) agrees."
+
+silent:
+  - topic: birth
+    how: "The parents and brothers are named (gylfe 6), but no passage tells of his birth or childhood."
+  - topic: festivals
+    how: "No passage names a feast held for him or a date. The whole text was read."
