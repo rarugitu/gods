@@ -1,0 +1,924 @@
+{
+  "format": 1,
+  "source": "aeneid",
+  "languages": [
+    "en"
+  ],
+  "note": "Fairclough's prose translation (Loeb) prints the Roman names: Jupiter or Jove, Juno, Neptune, Ceres, Minerva or Pallas, Apollo or Phoebus, Diana, Mars or Mavors, Venus, Vulcan, Mercury, Vesta, Janus, Saturn. The two volumes also hold the Eclogues, the Georgics and the minor poems; only the pages of the Aeneid are text here, and the other works are outside every range and are not searched. The Latin stands on the facing pages (tagged la) and is not searched; two Latin pages of volume 1 tagged mixed (scan pp. 530 and 592) are cut out of the ranges. The translator's footnotes stand on the pages of the poem and count as text. The index at the end of volume 2 covers all of Virgil (A. = Aeneid) and has Latin headwords (Iuppiter, Iuno, Volcanus, Mercurius).",
+  "volumes": [
+    {
+      "id": "aeneid-1",
+      "content": "notes",
+      "pages": [
+        1,
+        24
+      ],
+      "note": "Title pages, contents, the life of Virgil, manuscripts, editions."
+    },
+    {
+      "id": "aeneid-1",
+      "content": "text",
+      "pages": [
+        265,
+        529
+      ],
+      "note": "Aeneid, books 1 to 6. The Eclogues and Georgics (scan pp. 25 to 264) are outside the source."
+    },
+    {
+      "id": "aeneid-1",
+      "content": "text",
+      "pages": [
+        531,
+        591
+      ],
+      "note": "Scan p. 530 is a Latin page tagged mixed and is left out."
+    },
+    {
+      "id": "aeneid-1",
+      "content": "text",
+      "pages": [
+        593,
+        597
+      ],
+      "note": "Scan p. 592 is a Latin page tagged mixed and is left out. The publisher's list after p. 597 is outside."
+    },
+    {
+      "id": "aeneid-2",
+      "content": "notes",
+      "pages": [
+        1,
+        12
+      ],
+      "note": "Title pages."
+    },
+    {
+      "id": "aeneid-2",
+      "content": "text",
+      "pages": [
+        13,
+        377
+      ],
+      "note": "Aeneid, books 7 to 12. The minor poems (scan pp. 378 to 522) are outside the source."
+    },
+    {
+      "id": "aeneid-2",
+      "content": "notes",
+      "pages": [
+        523,
+        563
+      ],
+      "note": "Index of proper names for all of Virgil, with Latin headwords and references by book and line; \"A.\" marks the Aeneid."
+    }
+  ],
+  "gods": {
+    "roman/jupiter": {
+      "forms": [
+        {
+          "form": "Jupiter"
+        },
+        {
+          "form": "Jove"
+        },
+        {
+          "form": "Zeus",
+          "note": "The Greek name, twice in the index (\"identified with the Greek Zeus\")."
+        },
+        {
+          "form": "Stygian Jove",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "Not Jupiter: the god of the lower world, in Dido's \"rites of Stygian Jove\" (book 4). Recorded so that the hit is flagged."
+        },
+        {
+          "form": "Hammon",
+          "kind": "epithet",
+          "note": "Iarbas is \"son of Hammon\" and prays to Jupiter (book 4); the index glosses Hammon as the Libyan god identified with Jupiter (\"Jupiter Ammon\")."
+        },
+        {
+          "form": "Father of gods",
+          "kind": "epithet",
+          "note": "\"The Father of gods and king of men\"."
+        },
+        {
+          "form": "Father of men and gods",
+          "kind": "epithet",
+          "note": "Book 1: he smiles on Venus."
+        },
+        {
+          "form": "father of the gods",
+          "kind": "epithet",
+          "case": "any",
+          "note": "\"The very father of the gods\", \"great Father of the gods\"."
+        },
+        {
+          "form": "sire of gods and king",
+          "kind": "epithet",
+          "case": "any",
+          "note": "\"The Sire of gods and King of men\". The phrase is kept this long because \"sire of gods to be\" (book 9) is said of Iulus."
+        },
+        {
+          "form": "king of the gods",
+          "kind": "epithet",
+          "note": "Book 3: \"thus the king of the gods allots the destinies\". Also in the index gloss of Iuppiter."
+        },
+        {
+          "form": "sovereign of the gods",
+          "kind": "epithet",
+          "note": "Book 4, Mercury to Aeneas."
+        },
+        {
+          "form": "ruler of the gods",
+          "kind": "epithet",
+          "note": "Book 8: \"O Jupiter, mighty ruler of the gods\"."
+        },
+        {
+          "form": "king of the lords of heaven",
+          "kind": "epithet",
+          "note": "Book 3: Aeneas sacrifices a bull \"to the high king of the lords of heaven\"."
+        },
+        {
+          "form": "king of Olympus",
+          "kind": "epithet",
+          "note": "Book 5: \"the great king of Olympus\"."
+        },
+        {
+          "form": "lord of Olympus",
+          "kind": "epithet",
+          "note": "Book 9: Cybele to her son, \"now lord of Olympus\"."
+        },
+        {
+          "form": "lord of high Olympus",
+          "kind": "epithet",
+          "note": "Book 2."
+        },
+        {
+          "form": "sovereign of high Olympus",
+          "kind": "epithet",
+          "note": "Book 7: \"the mighty sire, sovereign of high Olympus\"."
+        },
+        {
+          "form": "Father omnipotent",
+          "kind": "epithet",
+          "note": "\"Pater omnipotens\"."
+        },
+        {
+          "form": "Almighty Father",
+          "kind": "epithet",
+          "case": "any",
+          "note": "Also \"almighty Father\"."
+        },
+        {
+          "form": "Father Almighty",
+          "kind": "epithet",
+          "note": "\"Pater omnipotens\"."
+        },
+        {
+          "form": "Almighty",
+          "kind": "epithet",
+          "note": "\"The Almighty gave ear\" (book 4); otherwise before \"Jupiter\"."
+        },
+        {
+          "form": "Saturnian sire",
+          "kind": "epithet",
+          "note": "Book 4: \"neither mighty Juno nor the Saturnian sire\"."
+        },
+        {
+          "form": "Father",
+          "kind": "epithet",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "With a capital, alone: usually Jupiter (\"the Father\", \"O Father\"), but also Anchises addressed by Aeneas, \"Father Neptune\", \"Father Apennine\", \"the Father of Rome\". To be read in context."
+        },
+        {
+          "form": "Sire",
+          "kind": "epithet",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "With a capital: \"the Sire himself gives the Greeks courage\", \"the great Sire\" are Jupiter; twice \"the Sire\" is Neptune (books 1 and 5). To be read in context."
+        }
+      ],
+      "ocr": {
+        "Jupitei": "Jupiter",
+        "Father omnijjotent": "Father omnipotent"
+      },
+      "known": [
+        {
+          "volume": "aeneid-1",
+          "page": 435,
+          "how": "The index of proper names (volume 2, scan pp. 523 to 563), \"Hammon, a Libyan [god identified] with Jupiter, A. IV. [198]\": the prayer of Iarbas, \"Almighty Jupiter\"."
+        },
+        {
+          "volume": "aeneid-1",
+          "page": 437,
+          "how": "The index of proper names (volume 2, scan pp. 523 to 563), \"Mercurius, Mercury … messenger of the gods, A. IV. 222\": Jupiter hears Iarbas and sends Mercury; he is \"the Almighty\" here."
+        },
+        {
+          "volume": "aeneid-1",
+          "page": 285,
+          "how": "The index of proper names (volume 2, scan pp. 523 to 563), \"Cytheréa … i.e. Venus, A. I. 257\": Jupiter answers Venus; he is \"the Father of men and gods\" here."
+        }
+      ],
+      "sample": {
+        "seed": 7,
+        "drawn": 5,
+        "confirmed": 5,
+        "note": "The 75 hits of the tolerant search for \"Jove\" are all the common word \"love\" (the search reads J and l as one letter); they are flagged ocr-fuzzy and none is the god. All hits of \"Father\" and \"Sire\" were read; see the notes of those forms."
+      }
+    },
+    "roman/juno": {
+      "forms": [
+        {
+          "form": "Juno"
+        },
+        {
+          "form": "nether Juno",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "Not Juno: Proserpine, to whom the golden bough is sacred (book 6; the index: \"Iuno Inferna is Juno of the lower world, i.e. Proserpina\"). Recorded so that the hit is flagged."
+        },
+        {
+          "form": "Saturnia",
+          "kind": "epithet",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "\"Saturnia\" is Juno once (book 12: \"thou his consort, Saturnia\") and in the index; in book 8 it is the town that Saturn built, also in a footnote there."
+        },
+        {
+          "form": "daughter of Saturn",
+          "kind": "epithet",
+          "note": "Also \"Juno, daughter of Saturn\"."
+        },
+        {
+          "form": "Saturn's daughter",
+          "kind": "epithet",
+          "note": "Books 7 and 10."
+        },
+        {
+          "form": "Saturn's almighty daughter",
+          "kind": "epithet",
+          "note": "Book 7, Allecto to Turnus."
+        },
+        {
+          "form": "Saturn's royal daughter",
+          "kind": "epithet",
+          "note": "Book 7."
+        },
+        {
+          "form": "child of Saturn",
+          "kind": "epithet",
+          "note": "Book 12: \"the goddess, child of Saturn\"."
+        },
+        {
+          "form": "Queen of heaven",
+          "kind": "epithet",
+          "note": "Book 1, the opening."
+        },
+        {
+          "form": "queen of the gods",
+          "kind": "epithet",
+          "note": "Book 7: she opens the gates of war. Also in the index gloss of Iuno."
+        },
+        {
+          "form": "wife of Jove",
+          "kind": "epithet",
+          "note": "\"Sister at once and wife of Jove\", \"the loved wife of Jove\", \"the fierce wife of Jove\"."
+        },
+        {
+          "form": "Jove's mighty consort",
+          "kind": "epithet",
+          "note": "Book 7, Juno of herself."
+        },
+        {
+          "form": "sister of Jove",
+          "kind": "epithet",
+          "note": "Book 12, Jupiter to Juno."
+        }
+      ],
+      "known": [
+        {
+          "volume": "aeneid-2",
+          "page": 45,
+          "how": "The index of proper names (volume 2, scan pp. 523 to 563), \"Saturnia, fem. subst., Juno … VII. 428, 560, 572\": Allecto to Turnus, \"Saturn's almighty daughter bade me say\"."
+        },
+        {
+          "volume": "aeneid-2",
+          "page": 55,
+          "how": "The index of proper names (volume 2, scan pp. 523 to 563), \"Saturnia, fem. subst., Juno … VII. 428, 560, 572\": \"Saturn's royal daughter\" and Juno by name."
+        },
+        {
+          "volume": "aeneid-1",
+          "page": 513,
+          "how": "The index of proper names (volume 2, scan pp. 523 to 563), \"Saturnia, fem. subst., Juno … v. 606\": \"Juno, daughter of Saturn, sends Iris down from heaven\"."
+        }
+      ],
+      "sample": {
+        "seed": 7,
+        "drawn": 5,
+        "confirmed": 5
+      }
+    },
+    "roman/neptune": {
+      "forms": [
+        {
+          "form": "Neptune",
+          "note": "Once or twice for the sea (book 8: \"Neptune's fields redden\")."
+        },
+        {
+          "form": "Neptunus",
+          "note": "The Latin headword of the index."
+        },
+        {
+          "form": "Poseidon",
+          "note": "The Greek name, once in a footnote (book 12) and once in the index."
+        },
+        {
+          "form": "Saturn's son",
+          "kind": "epithet",
+          "note": "Book 5: \"Saturn's son, lord of the deep sea\"."
+        }
+      ],
+      "known": [
+        {
+          "volume": "aeneid-1",
+          "page": 525,
+          "how": "The index of proper names (volume 2, scan pp. 523 to 563), \"Neptunus, Neptune … A. … v. … 779, 782\": Venus speaks to Neptune and he answers (\"Saturn's son, lord of the deep sea\")."
+        },
+        {
+          "volume": "aeneid-1",
+          "page": 361,
+          "how": "The index of proper names (volume 2, scan pp. 523 to 563), \"Neptunus, Neptune … II. … 610\": \"Neptune shakes the walls\" of Troy."
+        },
+        {
+          "volume": "aeneid-1",
+          "page": 379,
+          "how": "The index of proper names (volume 2, scan pp. 523 to 563), \"Neptunus, Neptune … III. 74\": Delos, dear to \"Aegean Neptune\"."
+        }
+      ]
+    },
+    "roman/ceres": {
+      "forms": [
+        {
+          "form": "Demeter",
+          "note": "The Greek name, once in the index: \"Demeter (Ceres)\"."
+        },
+        {
+          "form": "Ceres",
+          "note": "The goddess and her temple; three times for corn or bread (\"the corn of Ceres\", \"the tools of Ceres\", \"the gifts of Ceres\"), as the index says: \"used by metonymy of corn, bread, flour\"."
+        }
+      ],
+      "known": [
+        {
+          "volume": "aeneid-1",
+          "page": 279,
+          "how": "The index of proper names (volume 2, scan pp. 523 to 563), \"Ceres … A. I. 177\": \"the corn of Ceres\", \"the tools of Ceres\"."
+        },
+        {
+          "volume": "aeneid-1",
+          "page": 369,
+          "how": "The index of proper names (volume 2, scan pp. 523 to 563), \"Ceres … II. … 714\": the \"ancient temple of forlorn Ceres\"."
+        },
+        {
+          "volume": "aeneid-1",
+          "page": 565,
+          "how": "The index of proper names (volume 2, scan pp. 523 to 563), \"Ceres … VI. 484\": \"Polyboetes, priest of Ceres\"."
+        }
+      ]
+    },
+    "roman/minerva": {
+      "forms": [
+        {
+          "form": "Minerva"
+        },
+        {
+          "form": "Athene",
+          "note": "The Greek name, three times in the index (\"Pallas Athene\", \"Athene or Minerva\")."
+        },
+        {
+          "form": "Pallas",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The goddess in books 1 to 5 and three times later (the boughs of Pallas in book 7, the aegis in book 8, the temple in book 11). From book 8 on Pallas is the son of Evander, and once his forefather; some fifty hits in volume 2 are the man."
+        },
+        {
+          "form": "Tritonia",
+          "kind": "epithet",
+          "note": "Book 2: \"did Tritonia give signs\", \"fierce Tritonia's citadel\". The index: \"Tritonia or Minerva\"."
+        },
+        {
+          "form": "Tritonian",
+          "kind": "epithet",
+          "note": "\"Tritonian Pallas\", \"Tritonian maid\". \"Triton\" and \"Tritons\" are sea-gods and a ship, and are not recorded."
+        },
+        {
+          "form": "Tritonis",
+          "kind": "epithet",
+          "note": "The Latin headword of the index: \"Pallas or Minerva\"."
+        }
+      ],
+      "known": [
+        {
+          "volume": "aeneid-2",
+          "page": 101,
+          "how": "The index of proper names (volume 2, scan pp. 523 to 563), \"Minerva … VIII. 409, 699\": \"Minerva's humble toil\"."
+        },
+        {
+          "volume": "aeneid-2",
+          "page": 121,
+          "how": "The index of proper names (volume 2, scan pp. 523 to 563), \"Minerva … VIII. 409, 699\": the gods of Egypt \"against Neptune and Venus and against Minerva\"."
+        },
+        {
+          "volume": "aeneid-1",
+          "page": 333,
+          "how": "The index of proper names (volume 2, scan pp. 523 to 563), \"Tritonis, Pallas or Minerva … Tritonia or Minerva, A. II. 171\": \"did Tritonia give signs\"."
+        }
+      ],
+      "sample": {
+        "seed": 0,
+        "drawn": 62,
+        "confirmed": 13,
+        "note": "All 62 hits of \"Pallas\" were read, not a draw: ten in the poem are the goddess (seven in books 1 to 5; books 7, 8 and 11 once each) and three in the index; the rest are the son of Evander or his forefather. The form stays flagged ambiguous."
+      }
+    },
+    "roman/apollo": {
+      "forms": [
+        {
+          "form": "Apollo"
+        },
+        {
+          "form": "Phoebus",
+          "note": "Once in \"the Phoebus-born\" (Aesculapius, book 7)."
+        },
+        {
+          "form": "Delian",
+          "kind": "epithet",
+          "note": "\"The Delian Apollo\" (book 3), \"the Delian seer\" (book 6)."
+        },
+        {
+          "form": "god of Thymbra",
+          "kind": "epithet",
+          "note": "Book 3, the prayer at Delos; the index: \"god of Thymbra, Apollo\"."
+        },
+        {
+          "form": "Archer god",
+          "kind": "epithet",
+          "case": "any",
+          "note": "Book 3: \"the grateful archer-god\" bound Delos fast; the index, for Arquitenens: \"the Archer-god, i.e. Apollo\"."
+        }
+      ],
+      "ocr": {
+        "Plioebus": "Phoebus",
+        "Apollc": "Apollo"
+      },
+      "known": [
+        {
+          "volume": "aeneid-1",
+          "page": 381,
+          "how": "The index of proper names (volume 2, scan pp. 523 to 563), \"Thymbraeus … god of Thymbra, Apollo, A. III. 85\": the prayer at Delos."
+        },
+        {
+          "volume": "aeneid-1",
+          "page": 379,
+          "how": "The index of proper names (volume 2, scan pp. 523 to 563), \"Arquitenens … the Archer-god, i.e. Apollo, A. III. 75\": \"the grateful archer-god\" and \"Apollo's town\"."
+        },
+        {
+          "volume": "aeneid-1",
+          "page": 533,
+          "how": "The index of proper names (volume 2, scan pp. 523 to 563), \"Delius … used of Apollo and Diana … VI. 12\": \"the Delian seer\"; first page of book 6."
+        }
+      ],
+      "sample": {
+        "seed": 7,
+        "drawn": 5,
+        "confirmed": 5
+      }
+    },
+    "roman/diana": {
+      "forms": [
+        {
+          "form": "Diana"
+        },
+        {
+          "form": "Trivia",
+          "kind": "epithet",
+          "note": "\"She of the three ways\"; the index: \"an epithet of Diana or Hecate\". Her grove and lake at Aricia, the priestess \"of Phoebus and Trivia\", Camilla's goddess in book 11."
+        },
+        {
+          "form": "Hecate",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The goddess of the lower world invoked by Dido and the Sibyl; the index says she is \"identified with Diana on earth, and Luna in heaven\". Whether a hit says anything of Diana is to be read in context."
+        },
+        {
+          "form": "Phoebe",
+          "kind": "epithet",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The moon (book 10: \"gracious Phoebe was trampling mid-heaven\"); the index: \"a name of Diana, as moon-goddess\"."
+        },
+        {
+          "form": "Latonian maid",
+          "kind": "epithet",
+          "note": "Book 11, the prayer of Metabus."
+        },
+        {
+          "form": "Latonia",
+          "kind": "epithet",
+          "note": "Only in the index: \"daughter of Latona, Diana\"."
+        }
+      ],
+      "known": [
+        {
+          "volume": "aeneid-1",
+          "page": 303,
+          "how": "The index of proper names (volume 2, scan pp. 523 to 563), \"Diana … A. I. 499\": the simile of Diana on the heights of Cynthus."
+        },
+        {
+          "volume": "aeneid-2",
+          "page": 283,
+          "how": "The index of proper names (volume 2, scan pp. 523 to 563), \"Diana … XI. 537\": Diana tells Opis of Camilla."
+        },
+        {
+          "volume": "aeneid-2",
+          "page": 69,
+          "how": "The index of proper names (volume 2, scan pp. 523 to 563), \"Trivia, an epithet of Diana or Hecate … VII. … 774, 778\": Hippolytus, \"Diana's love\", \"Trivia's temple\"."
+        }
+      ]
+    },
+    "roman/mars": {
+      "forms": [
+        {
+          "form": "Mars",
+          "note": "Sometimes war or battle itself (\"the heavy hand of Mars\", \"cruel Mars\"); a footnote in book 10 glosses \"Mars himself (= the battle)\"."
+        },
+        {
+          "form": "Mavors",
+          "kind": "epithet",
+          "note": "The old name; the index: \"another name of Mars\"."
+        },
+        {
+          "form": "Gradivus",
+          "kind": "epithet",
+          "note": "\"King Gradivus\"; the index: \"the strider, a name of Mars\"."
+        },
+        {
+          "form": "war god",
+          "kind": "epithet",
+          "case": "any",
+          "note": "\"The War-god\", \"the war-god's land\" (Thrace)."
+        },
+        {
+          "form": "Wargod",
+          "kind": "epithet",
+          "note": "\"War-\" and \"god\" cut at a line end (book 7); the matcher joins the halves into one word, so the phrase form does not find it."
+        },
+        {
+          "form": "god of war",
+          "kind": "epithet",
+          "note": "Twice in the poem, both for battle-fury (books 2 and 6); also the index gloss of Mars."
+        },
+        {
+          "form": "Lord of War",
+          "kind": "epithet",
+          "note": "Book 11: \"a trophy to thee, thou Lord of War\"."
+        }
+      ],
+      "ocr": {
+        "Gi'adivus": "Gradivus"
+      },
+      "known": [
+        {
+          "volume": "aeneid-1",
+          "page": 377,
+          "how": "The index of proper names (volume 2, scan pp. 523 to 563), \"Gradivus, the strider, a name of Mars, A. III. 35\": \"father Gradivus, who rules over the Getic fields\". Missed at first: the stored text has \"Gi'adivus\"; added as a recognition error."
+        },
+        {
+          "volume": "aeneid-1",
+          "page": 595,
+          "how": "The index of proper names (volume 2, scan pp. 523 to 563), \"Mavors, another name of Mars, A. VI. 872\": \"Mavors' mighty city\"."
+        },
+        {
+          "volume": "aeneid-2",
+          "page": 323,
+          "how": "The index of proper names (volume 2, scan pp. 523 to 563), \"Mavors … XII. 179\": the oath of Aeneas, \"thou, famed Mavors\"."
+        }
+      ]
+    },
+    "roman/venus": {
+      "forms": [
+        {
+          "form": "Venus"
+        },
+        {
+          "form": "Aphrodite",
+          "note": "The Greek name, once in a footnote (book 11, on Diomede) and once in the index."
+        },
+        {
+          "form": "Cytherea",
+          "kind": "epithet",
+          "note": "Book 8: \"Cytherea spake\". Also the index headword."
+        },
+        {
+          "form": "Cytherean",
+          "kind": "epithet",
+          "note": "\"The Cytherean\", \"O Cytherean\"."
+        },
+        {
+          "form": "Lady of Cythera",
+          "kind": "epithet",
+          "note": "Book 1, Jupiter to Venus."
+        },
+        {
+          "form": "Cythera's queen",
+          "kind": "epithet",
+          "note": "Book 8."
+        },
+        {
+          "form": "Acidalian",
+          "kind": "epithet",
+          "note": "Book 1: \"his Acidalian mother\" (of Cupid). The index: \"Acidalia, term applied to Venus\"."
+        },
+        {
+          "form": "Acidalia",
+          "kind": "epithet",
+          "note": "Only in the index: \"term applied to Venus from a fountain in Boeotia\"."
+        },
+        {
+          "form": "Dione's daughter",
+          "kind": "epithet",
+          "note": "Book 3: \"my mother, Dione's daughter\"."
+        }
+      ],
+      "known": [
+        {
+          "volume": "aeneid-1",
+          "page": 285,
+          "how": "The index of proper names (volume 2, scan pp. 523 to 563), \"Cytheréa … i.e. Venus, A. I. 257\": Jupiter to his daughter, \"Lady of Cythera\"."
+        },
+        {
+          "volume": "aeneid-2",
+          "page": 115,
+          "how": "The index of proper names (volume 2, scan pp. 523 to 563), \"Cytheréa … VIII. 523, 615\": \"Cytherea spake\" and gives the arms."
+        },
+        {
+          "volume": "aeneid-1",
+          "page": 317,
+          "how": "The index of proper names (volume 2, scan pp. 523 to 563), \"Acidalia, term applied to Venus … A. I. [720]\": Cupid \"mindful of his Acidalian mother\"."
+        }
+      ],
+      "sample": {
+        "seed": 7,
+        "drawn": 5,
+        "confirmed": 5
+      }
+    },
+    "roman/vulcan": {
+      "forms": [
+        {
+          "form": "Vulcan",
+          "note": "Twice for fire (book 5: \"Vulcan riots amid thwarts and oars\"; book 10)."
+        },
+        {
+          "form": "Mulciber",
+          "kind": "epithet",
+          "note": "Book 8; the index: \"a name of Vulcan\"."
+        },
+        {
+          "form": "Lord of Fire",
+          "kind": "epithet",
+          "note": "\"Ignipotens\", six times in books 8, 10 and 12."
+        },
+        {
+          "form": "lord of Lemnos",
+          "kind": "epithet",
+          "note": "Book 8: \"the lord of Lemnos\" comes to the Cyclopes."
+        },
+        {
+          "form": "Fire god",
+          "kind": "epithet",
+          "note": "Book 9: \"the Fire-god wafts to heaven\", of the burning brands."
+        },
+        {
+          "form": "Volcanus",
+          "note": "The Latin headword of the index."
+        },
+        {
+          "form": "Hephaestus",
+          "note": "The Greek name, once in a footnote (book 8): \"Hephaestus (Vulcan)\"."
+        }
+      ],
+      "ocr": {
+        "Vulean": "Vulcan"
+      },
+      "known": [
+        {
+          "volume": "aeneid-2",
+          "page": 99,
+          "how": "The index of proper names (volume 2, scan pp. 523 to 563), \"Volcanus, Vulcan … VIII. … 372, 422\": Venus asks her husband for arms; Vulcan is named in the footnote here and in the lines before."
+        },
+        {
+          "volume": "aeneid-2",
+          "page": 101,
+          "how": "The index of proper names (volume 2, scan pp. 523 to 563), \"Volcanus, Vulcan … VIII. … 372, 422\": \"the Lord of Fire\" goes to \"the home of Vulcan\"."
+        },
+        {
+          "volume": "aeneid-2",
+          "page": 103,
+          "how": "The index of proper names (volume 2, scan pp. 523 to 563), \"Lemnius … of Vulcan, A. VIII. 454\": \"the lord of Lemnos\"."
+        },
+        {
+          "volume": "aeneid-2",
+          "page": 123,
+          "how": "The index of proper names (volume 2, scan pp. 523 to 563), \"Mulciber, a name of Vulcan, A. VIII. 724\"."
+        }
+      ]
+    },
+    "roman/mercury": {
+      "forms": [
+        {
+          "form": "Mercury"
+        },
+        {
+          "form": "Hermes",
+          "note": "The Greek name, once in a footnote (book 4): \"Mercury (Hermes)\"."
+        },
+        {
+          "form": "Cyllenian",
+          "kind": "epithet",
+          "note": "Book 4: \"the Cyllenian\"."
+        },
+        {
+          "form": "Cyllene's nursling",
+          "kind": "epithet",
+          "note": "Book 4."
+        },
+        {
+          "form": "son of Maia",
+          "kind": "epithet",
+          "note": "Book 1: Jupiter \"sends the son of Maia down from heaven\"."
+        },
+        {
+          "form": "messenger of the gods",
+          "kind": "epithet",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "Book 4, twice, Aeneas of Mercury; also the index gloss of Mercurius. Once the index says the same of Iris."
+        }
+      ],
+      "known": [
+        {
+          "volume": "aeneid-1",
+          "page": 437,
+          "how": "The index of proper names (volume 2, scan pp. 523 to 563), \"Mercurius, Mercury … A. IV. 222, 558\": Jupiter speaks to Mercury."
+        },
+        {
+          "volume": "aeneid-1",
+          "page": 459,
+          "how": "The index of proper names (volume 2, scan pp. 523 to 563), \"Mercurius, Mercury … A. IV. 222, 558\": the dream figure \"in all points like Mercury\"."
+        },
+        {
+          "volume": "aeneid-1",
+          "page": 439,
+          "how": "The index of proper names (volume 2, scan pp. 523 to 563), \"Cyllenius, adj. of Cyllene … A. IV. 252, 258, 276\": \"the Cyllenian\", \"Cyllene's nursling\"."
+        }
+      ]
+    },
+    "roman/vesta": {
+      "forms": [
+        {
+          "form": "Vesta",
+          "note": "The goddess, her fire and her shrine."
+        }
+      ],
+      "known": [
+        {
+          "volume": "aeneid-1",
+          "page": 287,
+          "how": "The index of proper names (volume 2, scan pp. 523 to 563), \"Vesta … A. I. 292\": \"hoary Faith and Vesta\"."
+        },
+        {
+          "volume": "aeneid-1",
+          "page": 341,
+          "how": "The index of proper names (volume 2, scan pp. 523 to 563), \"Vesta … II. 296\": Hector brings \"great Vesta, and the undying fire\"."
+        },
+        {
+          "volume": "aeneid-2",
+          "page": 143,
+          "how": "The index of proper names (volume 2, scan pp. 523 to 563), \"Vesta … IX. 259\": \"hoary Vesta's shrine\"."
+        }
+      ]
+    },
+    "roman/janus": {
+      "forms": [
+        {
+          "form": "Janus",
+          "note": "The god, his image, and in the footnotes the temple of Janus that Augustus closed."
+        }
+      ],
+      "known": [
+        {
+          "volume": "aeneid-2",
+          "page": 27,
+          "how": "The index of proper names (volume 2, scan pp. 523 to 563), \"Ianus, a two-faced Italian deity, A. VII. 180, 610\": \"the likeness of two-faced Janus\"."
+        },
+        {
+          "volume": "aeneid-2",
+          "page": 57,
+          "how": "The index of proper names (volume 2, scan pp. 523 to 563), \"Ianus … A. VII. 180, 610\": the gates of War, \"Janus their guardian\"."
+        },
+        {
+          "volume": "aeneid-2",
+          "page": 325,
+          "how": "The index of proper names (volume 2, scan pp. 523 to 563), \"Ianus … XII. 198\": the oath of Latinus, \"two-faced Janus\"."
+        }
+      ]
+    },
+    "roman/saturn": {
+      "forms": [
+        {
+          "form": "Saturn",
+          "note": "Also in \"daughter of Saturn\" (Juno), \"Saturn's son\" (Neptune), \"the fields of Saturn\" and \"Saturn's realm\" (Italy)."
+        },
+        {
+          "form": "Saturnian",
+          "note": "The adjective: \"Saturnian Juno\" (six times), \"the Saturnian sire\" (Jupiter)."
+        },
+        {
+          "form": "Saturnus",
+          "note": "The Latin headword of the index."
+        },
+        {
+          "form": "Cronos",
+          "note": "The Greek name, once in a footnote (book 9, on Cybele)."
+        }
+      ],
+      "known": [
+        {
+          "volume": "aeneid-1",
+          "page": 589,
+          "how": "The index of proper names (volume 2, scan pp. 523 to 563), \"Saturnus, a fabled and deified king of Latium … A. VI. 794\": \"amid fields where Saturn once reigned\"."
+        },
+        {
+          "volume": "aeneid-2",
+          "page": 95,
+          "how": "The index of proper names (volume 2, scan pp. 523 to 563), \"Saturnus … VIII. 319, 357\": Evander on Saturn in Latium."
+        },
+        {
+          "volume": "aeneid-2",
+          "page": 29,
+          "how": "The index of proper names (volume 2, scan pp. 523 to 563), \"Saturnus … VII. 49, 180, 203\": \"Saturn's race\"."
+        }
+      ]
+    }
+  },
+  "probes": [
+    {
+      "volume": "aeneid-1",
+      "page": 283,
+      "result": "Read in full (book 1: Jupiter looks down, Venus speaks). Both named mentions found. Not searched: the addresses \"O thou that with eternal sway rulest the world\" and \"father\"."
+    },
+    {
+      "volume": "aeneid-1",
+      "page": 285,
+      "result": "Read in full (Jupiter's answer). Neither god is named on the page; both are found by their by-names, \"the Father of men and gods\" and \"Lady of Cythera\". Not searched: \"great king\"."
+    },
+    {
+      "volume": "aeneid-1",
+      "page": 361,
+      "result": "Read in full (book 2: the gods overturn Troy). All found: Neptune, Juno, Tritonian Pallas, \"the Sire himself\". Venus speaks the whole page without being named on it. One false hit: \"love\", read as Jove by the tolerant search."
+    },
+    {
+      "volume": "aeneid-1",
+      "page": 377,
+      "result": "Looked up from the index entry Gradivus (A. 3.35). Missed at first: \"Gi'adivus\" (a recognition error) and \"the high king of the lords of heaven\" (Jupiter); both added."
+    },
+    {
+      "volume": "aeneid-1",
+      "page": 379,
+      "result": "Looked up from the index entry Arquitenens (A. 3.75). Missed at first: \"the grateful archer-god\" (Apollo), written small; the form now ignores case."
+    },
+    {
+      "volume": "aeneid-2",
+      "page": 99,
+      "result": "Read in full (book 8: Venus and Vulcan). Found: Jove, \"almighty Father\", Vulcan twice in the footnote. In the lines of the poem Vulcan is only \"dearest consort\" and \"her lord\", Venus \"the goddess\": not searched; both are named on the page before. Missed at first: \"Hephaestus\" in the footnote, added. One false hit: \"love\"."
+    },
+    {
+      "volume": "aeneid-2",
+      "page": 101,
+      "result": "Read in full (the forge). All found: \"the Lord of Fire\" twice, Vulcan twice, Minerva, \"the Father\" (Jupiter, of the thunderbolt)."
+    },
+    {
+      "volume": "aeneid-2",
+      "page": 183,
+      "result": "Read in full (book 10: the council). All found: \"the Sire of gods and King of men\", Jupiter, Venus, \"O Father\". Not searched: \"the king begins\"."
+    }
+  ]
+}
