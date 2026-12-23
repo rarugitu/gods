@@ -1,0 +1,98 @@
+---
+// The frame of every page: document head, skip link, header, main region.
+//
+// A page that exists in every language passes `route` (its path after the
+// language code). It then gets a language switch that stays on the same page
+// and `hreflang` links to its other versions. The two pages that belong to no
+// language (the bare address and "not found") pass no `route`.
+import "../styles/global.css";
+
+import { textsFor } from "../lib/i18n-texts.ts";
+import { absoluteUrl, href, languages, localizedPath } from "../lib/site.ts";
+import type { Language } from "../lib/site.ts";
+
+interface Props {
+  language: Language;
+  title: string;
+  description?: string;
+  /** Path of this page after the language code, e.g. `/`. */
+  route?: string;
+  /** Site path of this page, for pages without `route`. */
+  path?: string;
+  /** False for pages that search engines should leave out. */
+  indexed?: boolean;
+}
+
+const {
+  language,
+  title,
+  description,
+  route,
+  path,
+  indexed = true,
+} = Astro.props;
+const texts = textsFor(language);
+const canonicalPath =
+  route !== undefined ? localizedPath(language, route) : path;
+---
+
+<!doctype html>
+<html lang={language.code}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    {description !== undefined && (
+      <meta name="description" content={description} />
+    )}
+    {!indexed && <meta name="robots" content="noindex" />}
+    {canonicalPath !== undefined && (
+      <link rel="canonical" href={absoluteUrl(canonicalPath)} />
+    )}
+    {route !== undefined &&
+      languages.map((other) => (
+        <link
+          rel="alternate"
+          hreflang={other.code}
+          href={absoluteUrl(localizedPath(other, route))}
+        />
+      ))}
+    {route === "/" && (
+      <link rel="alternate" hreflang="x-default" href={absoluteUrl("/")} />
+    )}
+    <slot name="head" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">
+      {texts.skipToContent}
+    </a>
+    <header class="site-header">
+      <p class="site-name">
+        <a href={href(localizedPath(language, "/"))}>{texts.siteName}</a>
+      </p>
+      {route !== undefined && (
+        <nav class="language-switch" aria-label={texts.languageNav}>
+          <ul>
+            {languages.map((other) => (
+              <li>
+                <a
+                  href={href(localizedPath(other, route))}
+                  lang={other.code}
+                  hreflang={other.code}
+                  aria-current={
+                    other.code === language.code ? "page" : undefined
+                  }
+                >
+                  {other.name}
+                </a>
+              </li>
+            ))}
+          </ul>
+        </nav>
+      )}
+    </header>
+    <main id="main" class="site-main" tabindex="-1">
+      <slot />
+    </main>
+  </body>
+</html>

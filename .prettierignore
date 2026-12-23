@@ -1,0 +1,21 @@
+# Build output and caches
+dist/
+.astro/
+node_modules/
+package-lock.json
+test-results/
+playwright-report/
+blob-report/
+
+# The source library, the evidence and the review sheets: data and documents
+# written by their own tools, never reformatted
+sources/
+evidence/
+review/
+
+# Documents: some are protected files, none is reformatted by a tool
+docs/
+CLAUDE.md
+
+# Test input: kept byte for byte as written
+tests/unit/fixtures/

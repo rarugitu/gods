@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <title>Clean</title>
+    <link rel="stylesheet" href="/gods/_astro/site.css">
+    <link rel="canonical" href="https://example.org/gods/">
+    <link rel="alternate" hreflang="en" href="https://example.org/gods/en/">
+    <!-- <a href="/gods/commented-out/">not a link</a> -->
+    <script>const notALink = '<a href="/gods/in-a-script/">x</a>';</script>
+  </head>
+  <body>
+    <main id="main">
+      <a name="old-anchor"></a>
+      <a href="/gods/en/">English, from the root</a>
+      <a href="en/">English, relative</a>
+      <a href="/gods/en/#main">English, main</a>
+      <a href="/gods/en/?from=home#main">English, with a query</a>
+      <a href="#main">This page, main</a>
+      <a href="#old-anchor">This page, old anchor</a>
+      <a href="#top">Top</a>
+      <a href="#">Top again</a>
+      <a href="">This page</a>
+      <a href="https://archive.org/details/some-book#page/n5">A scan on another site</a>
+      <a href="mailto:someone@example.org">Mail</a>
+      <a href=/gods/404.html>Unquoted</a>
+      <a href='/gods/img/a%20b.png'>A name with a space</a>
+      <img src="/gods/img/a.png" srcset="/gods/img/a.png 1x, /gods/img/a%20b.png 2x" alt="">
+      <img src="data:image/gif;base64,R0lGODlhAQABAAAAACw=" alt="">
+      <p style="background: url(/gods/img/a.png)">Styled</p>
+      <a href="/gods/en/#sekcja-%C5%BCycie">A fragment with a Polish letter</a>
+      <a href="/gods/en/#&#x7a;eus">A fragment written with a character reference</a>
+    </main>
+  </body>
+</html>

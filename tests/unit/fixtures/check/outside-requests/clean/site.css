@@ -1,0 +1,10 @@
+/* A comment may name https://fonts.example.net/font.css without loading it. */
+@import "./tokens.css";
+@font-face {
+  font-family: "Own";
+  src: url("/gods/fonts/own.woff2") format("woff2");
+}
+body {
+  background: url(img/paper.png);
+  background-image: image-set("img/paper.png" 1x, "img/paper@2x.png" 2x);
+}

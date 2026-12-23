@@ -1,0 +1,18 @@
+# Dependencies
+node_modules/
+
+# Build output and caches
+dist/
+.astro/
+
+# Playwright
+test-results/
+playwright-report/
+blob-report/
+playwright/.cache/
+
+# Local files
+.env
+.env.*
+.DS_Store
+*.log
