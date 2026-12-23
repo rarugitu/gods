@@ -1,0 +1,2104 @@
+god: greek/zeus
+source: hesiod
+harvested: 2026-12-23
+
+search:
+  - how: "node tools/sources/find.ts greek/zeus --source hesiod: 275 hits (262 sure, 13 to read), all read in context"
+  - how: "168 of the hits stand in the two poems (Works and Days, hesiod-hymns scan pages 59–121; Theogony, 135–211). Both poems were read whole, every English page, so passages that mean Zeus without a recorded form ('he', 'the king', 'the prince', 'his own son') were read too"
+  - how: "The 9 hits to read in the poems: 'Olympian' is Zeus in seven places (Works and Days 87, 245, 474; Theogony 390, 529, 884) and the Muses in one (Theogony 52, 'the Olympian Muses'); 'king of gods and men' is Zeus at Theogony 923 and, at Theogony 897, the son whom Metis was destined to bear"
+  - how: "107 hits stand outside the two poems: 14 in the translator's introduction (scan pages 24–49) and 93 in the other pieces printed under Hesiod's name (Astronomy, Catalogues of Women, Shield of Heracles, Great Eoiae, Melampodia and fragments, scan pages 123–337). They were read in the context the search prints and are not harvested: the introduction belongs to edition-notes, and the other pieces have no address scheme (sources/passages/checks/hesiod.md)"
+  - how: "Two places of the poems that name Zeus carry no whole line number in this edition and have no address, so they are not harvested: Theogony 929a–929t (scan pages 203 and 205: a second account of the quarrel of Hera and Zeus, the swallowing of Metis and the birth of Athene) and Works and Days 169a–169d (scan page 71: the father of men and gods released Cronos from his bonds; far-seeing Zeus made the fifth generation of men)"
+  - how: "Line numbers: the English page takes the lines of the Greek page it faces, and the tool places an address on the page only. Within a page the lines were set by the numbers the Greek page prints at every fifth line, read in the stored text of the Greek pages where the recognition kept them, and by the order of the sentences. No page image was looked at"
+coverage: full
+unread: ""
+
+passages:
+  # ---------------------------------------------------------------- Theogony
+  - id: th1
+    work: theogony
+    passage: "1–4"
+    volume: hesiod-hymns
+    pages: [135]
+    topics: [worship]
+    says: >-
+      The Heliconian Muses, who hold Mount Helicon, dance about a spring and
+      about the altar of the almighty son of Cronos.
+    quotes:
+      - text: "dance on soft feet about the deep-blue spring and the altar of the almighty son of Cronos"
+        page: 135
+    names: [the almighty son of Cronos, Heliconian Muses]
+
+  - id: th2
+    work: theogony
+    passage: "11–13"
+    volume: hesiod-hymns
+    pages: [135]
+    topics: [names, children]
+    says: >-
+      The Muses praise in song Zeus the aegis-holder, Hera of Argos, and
+      bright-eyed Athene, who is called the daughter of Zeus the aegis-holder.
+    quotes:
+      - text: "praising Zeus the aegis-holder and"
+        page: 135
+      - text: "queenly Hera of Argos who walks on golden sandals and the daughter of Zeus the aegis-holder bright-eyed Athene"
+        page: 135
+    names: [Zeus the aegis-holder, Hera of Argos, Athene]
+
+  - id: th3
+    work: theogony
+    passage: "36–43"
+    volume: hesiod-hymns
+    pages: [137]
+    topics: [names, children]
+    says: >-
+      The Muses gladden the spirit of their father Zeus in Olympus with their
+      songs, and the house of their father, Zeus the loud-thunderer, is glad
+      at their voice.
+    quotes:
+      - text: "the Muses who gladden the great spirit of their father Zeus in Olympus"
+        page: 137
+      - text: "the house of their father Zeus the loud-thunderer is glad at the lily-like voice of the goddesses"
+        page: 137
+    names: [Zeus, Zeus the loud-thunderer, Muses]
+
+  - id: th4
+    work: theogony
+    passage: "47–49"
+    volume: hesiod-hymns
+    pages: [137, 139]
+    topics: [names, domains]
+    says: >-
+      The Muses sing of Zeus, the father of gods and men, as they begin and as
+      they end their song: how he is the most excellent among the gods and
+      supreme in power.
+    quotes:
+      - text: "Then, next, the goddesses sing of Zeus, the father of gods and men, as they begin and end their strain, how much he is the most excellent among the"
+        page: 137
+      - text: "gods and supreme in power"
+        page: 139
+    names: [Zeus, the father of gods and men]
+    note: "The sentence runs over the page break; the two quotes are its two parts."
+
+  - id: th5
+    work: theogony
+    passage: "53–62"
+    volume: hesiod-hymns
+    pages: [139]
+    topics: [consorts, children, names]
+    says: >-
+      In Pieria Mnemosyne (Memory), who reigns over the hills of Eleuther,
+      bore the Muses in union with "the father, the son of Cronos". Wise Zeus
+      lay with her for nine nights, away from the immortals; when a year had
+      passed she bore nine daughters, a little way from the topmost peak of
+      Olympus.
+    quotes:
+      - text: "Them in Pieria did Mnemosyne (Memory), who reigns over the hills of Eleuther, bear of union with the father, the son of Cronos"
+        page: 139
+      - text: "For nine nights did wise Zeus lie with her, entering her holy bed remote from the immortals"
+        page: 139
+      - text: "she bare nine daughters, all of one mind"
+        page: 139
+    names: [the son of Cronos, wise Zeus, Mnemosyne]
+    note: "\"Them\" are the Muses, \"daughters of Zeus the aegis-holder\" in the sentence before."
+
+  - id: th6
+    work: theogony
+    passage: "71–74"
+    volume: hesiod-hymns
+    pages: [139]
+    topics: [domains, symbols, parents]
+    says: >-
+      The father of the Muses was reigning in heaven, himself holding the
+      lightning and the glowing thunderbolt, when he had overcome his father
+      Cronos by might; and he distributed to the immortals their portions and
+      declared their privileges.
+    quotes:
+      - text: "And he was reigning in heaven, himself holding the lightning and glowing thunderbolt, when he had overcome by might his father Cronos"
+        page: 139
+      - text: "he distributed fairly to the immortals their portions and declared their privileges"
+        page: 139
+    names: [Cronos]
+    note: >-
+      Zeus is not named in these lines: "he" is "their father", to whom the
+      Muses go up in the sentence before; the Muses are daughters of Zeus at
+      53–62 and 75–79.
+
+  - id: th7
+    work: theogony
+    passage: "75–79"
+    volume: hesiod-hymns
+    pages: [139, 141]
+    topics: [children]
+    says: >-
+      The Muses are nine daughters begotten by great Zeus: Cleio, Euterpe,
+      Thaleia, Melpomene, Terpsichore, Erato, Polyhymnia, Urania and Calliope,
+      who is the chiefest of them all.
+    quotes:
+      - text: "nine daughters begotten by great Zeus, Cleio and Euterpe, Thaleia, Melpomene and Terpsichore, and Erato and Polyhymnia and Urania"
+        page: 139
+      - text: "who is the chiefest of them all"
+        page: 141
+    names: [great Zeus, Muses, Cleio, Euterpe, Thaleia, Melpomene, Terpsichore, Erato, Polyhymnia, Urania, Calliope]
+    note: "Page 141 opens \"and Calliope,! who is the chiefest of them all\" (a note mark read as \"!\")."
+
+  - id: th8
+    work: theogony
+    passage: "94–96"
+    volume: hesiod-hymns
+    pages: [141]
+    topics: [domains]
+    says: >-
+      Singers and harpers on earth are from the Muses and Apollo, but princes
+      are of Zeus.
+    quotes:
+      - text: "For it is through the Muses and far-shooting Apollo that there are singers and harpers upon the earth; but princes are of Zeus"
+        page: 141
+    names: [Zeus, Muses, Apollo]
+
+  - id: th9
+    work: theogony
+    passage: "139–141"
+    volume: hesiod-hymns
+    pages: [145]
+    topics: [symbols]
+    says: >-
+      Earth bore the Cyclopes Brontes, Steropes and Arges, who gave Zeus the
+      thunder and made the thunderbolt.
+    quotes:
+      - text: "And again, she bare the Cyclopes, overbearing in spirit, Brontes, and Steropes and stubborn-hearted"
+        page: 145
+      - text: "who gave Zeus the thunder and made the thunderbolt"
+        page: 145
+    names: [Zeus, Cyclopes, Brontes, Steropes, Arges]
+    note: "\"She\" is Earth, who \"lay with Heaven\" in the sentence before (133)."
+
+  - id: th10
+    work: theogony
+    passage: "217–219"
+    volume: hesiod-hymns
+    pages: [151]
+    topics: [children, variant]
+    says: >-
+      Night, who lay with none, bore the Destinies and the Fates, Clotho,
+      Lachesis and Atropos, who give men at their birth both evil and good.
+    quotes:
+      - text: "And again the goddess murky Night, though she lay with none, bare Blame and painful Woe"
+        page: 151
+      - text: "Also she bare the Destinies and ruthless avenging Fates, Clotho and Lachesis and Atropos"
+        page: 151
+      - text: "who give men at their birth both evil and good to have"
+        page: 151
+    names: [Night, Fates, Clotho, Lachesis, Atropos]
+    note: >-
+      Zeus is not named. Kept because it disagrees with 901–906 of the same
+      poem, where the Moerae (Fates) Clotho, Lachesis and Atropos are borne by
+      Themis to Zeus. The first quote (213–214) shows who "she" is.
+
+  - id: th11
+    work: theogony
+    passage: "284–286"
+    volume: hesiod-hymns
+    pages: [157]
+    topics: [symbols, other]
+    says: >-
+      The horse Pegasus flew away from the earth to the gods; he dwells in the
+      house of Zeus and brings the thunder and lightning to wise Zeus.
+    quotes:
+      - text: "dwells in the house of Zeus and brings to wise Zeus the thunder and lightning"
+        page: 157
+    names: [Zeus, wise Zeus, Pegasus]
+
+  - id: th12
+    work: theogony
+    passage: "316–318"
+    volume: hesiod-hymns
+    pages: [159]
+    topics: [children]
+    says: >-
+      Heracles, "the son of Zeus, of the house of Amphitryon", with Iolaus
+      destroyed the Hydra of Lerna.
+    quotes:
+      - text: "And her Heracles, the son of Zeus, of the house of Amphitryon, together with warlike Iolaus, destroyed with the unpitying sword"
+        page: 159
+    names: [Zeus, Heracles, Amphitryon]
+
+  - id: th13
+    work: theogony
+    passage: "327–329"
+    volume: hesiod-hymns
+    pages: [159]
+    topics: [consorts]
+    says: >-
+      Hera, called the good wife of Zeus, brought up the Nemean lion.
+    quotes:
+      - text: "the Nemean lion, which Hera, the good wife of Zeus, brought up"
+        page: 159
+    names: [Zeus, Hera]
+
+  - id: th14
+    work: theogony
+    passage: "346–348"
+    volume: hesiod-hymns
+    pages: [161]
+    topics: [other]
+    says: >-
+      The daughters whom Tethys bore to Ocean have youths in their keeping,
+      with Apollo and the Rivers; Zeus appointed them to this charge.
+    quotes:
+      - text: "who with the lord Apollo and the Rivers have youths in their keeping—to this charge Zeus appointed them"
+        page: 161
+    names: [Zeus, Apollo]
+
+  - id: th15
+    work: theogony
+    passage: "383–388"
+    volume: hesiod-hymns
+    pages: [163]
+    topics: [other, names]
+    says: >-
+      Styx, daughter of Ocean, bore to Pallas Zelus (Emulation), Nike
+      (Victory), Cratos (Strength) and Bia (Force). These have no house apart
+      from Zeus, and they dwell always with Zeus the loud-thunderer.
+    quotes:
+      - text: "Also she brought forth Cratos (Strength) and Bia (Force), wonderful children. These have no house apart from Zeus, nor any dwelling nor path except that wherein God"
+        page: 163
+      - text: "but they dwell always with Zeus the loud-thunderer"
+        page: 163
+    names: [Zeus, Zeus the loud-thunderer, God, Styx, Zelus, Nike, Cratos, Bia]
+    note: "The translation prints \"God\" once for him (\"that wherein God leads them\")."
+
+  - id: th16
+    work: theogony
+    passage: "389–396"
+    volume: hesiod-hymns
+    pages: [163, 165]
+    topics: [myth, names]
+    story: titanomachy
+    says: >-
+      Styx planned this on the day when the Olympian Lightener called all the
+      gods to Olympus and said that whoever of the gods would fight with him
+      against the Titans would not lose his rights but keep the office he had
+      before; and that whoever was without office or right under Cronos would
+      be raised to both.
+    quotes:
+      - text: "Olympian Lightener called all the deathless gods to"
+        page: 163
+      - text: "great Olympus, and said that whosoever of the gods would fight with him against the Titans, he would"
+        page: 163
+      - text: "not cast him out from his rights"
+        page: 165
+      - text: "And he declared that he who was without office or right under Cronos, should be raised to both office and rights as is just"
+        page: 165
+    names: [the Olympian Lightener, Titans, Cronos, Styx]
+    note: >-
+      The name Zeus does not stand in these lines; the next lines (397–403)
+      name Zeus as the one who kept the promise.
+
+  - id: th17
+    work: theogony
+    passage: "397–403"
+    volume: hesiod-hymns
+    pages: [165]
+    topics: [myth]
+    story: titanomachy
+    says: >-
+      Styx came first to Olympus with her children, by the advice of her
+      father. Zeus honoured her and gave her great gifts: he appointed her to
+      be the great oath of the gods, and her children to live with him always.
+      What he promised he performed to them all.
+    quotes:
+      - text: "So deathless Styx came first to Olympus with her children through the wit of her dear father"
+        page: 165
+      - text: "And Zeus honoured her, and gave her very great gifts, for her he appointed to be the great oath of the gods, and her children to live with him always"
+        page: 165
+      - text: "And as he promised, so he performed fully unto them all"
+        page: 165
+    names: [Zeus, Styx]
+
+  - id: th18
+    work: theogony
+    passage: "411–415"
+    volume: hesiod-hymns
+    pages: [165]
+    topics: [other]
+    says: >-
+      Asteria bore Hecate, whom Zeus the son of Cronos honoured above all. He
+      gave her splendid gifts: a share of the earth and of the sea.
+    quotes:
+      - text: "And she conceived and bare Hecate whom Zeus the son of Cronos honoured above all. He gave her splendid gifts, to have a share of the earth and the unfruitful sea"
+        page: 165
+    names: [Zeus the son of Cronos, Hecate]
+
+  - id: th19
+    work: theogony
+    passage: "423–428"
+    volume: hesiod-hymns
+    pages: [167]
+    topics: [other]
+    says: >-
+      The son of Cronos did Hecate no wrong and took nothing away of what was
+      her portion among the former Titan gods; she keeps her privilege in
+      earth, heaven and sea. Being an only child she has not less honour but
+      much more, for Zeus honours her.
+    quotes:
+      - text: "The son of Cronos did her"
+        page: 167
+      - text: "no wrong nor took anything away of all that was her portion among the former Titan gods"
+        page: 167
+      - text: "but much more still, for Zeus honours her"
+        page: 167
+    names: [The son of Cronos, Zeus, Titan gods]
+    note: "The first two quotes are one sentence, cut at a stray sign of the recognition."
+
+  - id: th20
+    work: theogony
+    passage: "450–452"
+    volume: hesiod-hymns
+    pages: [169]
+    topics: [other]
+    says: >-
+      The son of Cronos made Hecate a nurse of the young.
+    quotes:
+      - text: "And the son of Cronos made her a nurse of"
+        page: 169
+      - text: "she is a nurse of the young, and these are her"
+        page: 169
+    names: [the son of Cronos]
+    note: "\"Her\" is Hecate, named on the page before; stray signs of the recognition cut the sentence."
+
+  - id: th21
+    work: theogony
+    passage: "453–458"
+    volume: hesiod-hymns
+    pages: [169]
+    topics: [parents, siblings, names]
+    says: >-
+      Rhea, subject in love to Cronos, bore Hestia, Demeter, Hera, Hades, the
+      loud-crashing Earth-Shaker, and wise Zeus, father of gods and men, by
+      whose thunder the earth is shaken.
+    quotes:
+      - text: "But Rhea was subject in love to Cronos and bare"
+        page: 169
+      - text: "splendid children, Hestia"
+        page: 169
+      - text: "Demeter, and gold-shod"
+        page: 169
+      - text: "Hera and strong Hades, pitiless in heart, who dwells under the earth, and the loud-crashing Earth-Shaker"
+        page: 169
+      - text: "and wise Zeus, father of gods and men, by whose thunder the wide earth is shaken"
+        page: 169
+    names: [wise Zeus, father of gods and men, Rhea, Cronos, Hestia, Demeter, Hera, Hades, Earth-Shaker]
+    note: >-
+      One sentence, quoted in five parts because stray signs of the
+      recognition stand at the line starts. The passage does not name
+      Poseidon: it prints "the loud-crashing Earth-Shaker". Zeus is named last.
+
+  - id: th22
+    work: theogony
+    passage: "459–467"
+    volume: hesiod-hymns
+    pages: [169]
+    topics: [myth, birth]
+    story: birth-of-zeus
+    says: >-
+      Cronos swallowed each of these children as it came from the womb, so
+      that no other of the sons of Heaven should hold the kingly office among
+      the gods. He had learned from Earth and Heaven that he was destined to
+      be overcome by his own son, "through the contriving of great Zeus". So
+      he watched and swallowed down his children, and Rhea grieved without
+      end.
+    quotes:
+      - text: "These great Cronos swallowed as each came forth from the womb to his"
+        page: 169
+      - text: "For he learned from Earth and starry Heaven that he was destined to be overcome by his own son, strong though he was, through the contriving of great Zeus"
+        page: 169
+      - text: "watched and swallowed down his children: and unceasing grief seized Rhea"
+        page: 169
+    names: [great Zeus, Cronos, Rhea, Earth, Heaven]
+    note: >-
+      The editor's footnote 2 on this page says the line "through the
+      contriving of great Zeus" (465) may be spurious (edition-notes, not
+      harvested here).
+
+  - id: th23
+    work: theogony
+    passage: "468–473"
+    volume: hesiod-hymns
+    pages: [169]
+    topics: [birth, myth]
+    story: birth-of-zeus
+    says: >-
+      When Rhea was about to bear Zeus, she begged her parents, Earth and
+      Heaven, to devise a plan with her, so that the birth of her child might
+      be concealed and retribution overtake Cronos for his own father and for
+      the children he had swallowed.
+    quotes:
+      - text: "But when she was about to bear Zeus, the father of gods and men, then she besought her own dear parents, Earth and starry Heaven, to devise some plan with her that the birth of her dear child might be concealed"
+        page: 169
+    names: [Zeus, the father of gods and men, Earth, Heaven, Cronos]
+
+  - id: th24
+    work: theogony
+    passage: "474–480"
+    volume: hesiod-hymns
+    pages: [171]
+    topics: [birth, myth, siblings]
+    story: birth-of-zeus
+    says: >-
+      Earth and Heaven told Rhea all that was destined to happen to Cronos and
+      his son. They sent her to Lyctus, in Crete, when she was ready to bear
+      great Zeus, the youngest of her children. Earth received him from Rhea
+      in Crete to nourish and bring up.
+    quotes:
+      - text: "So they sent her to Lyctus, to the rich land of Crete, when she was ready to bear great Zeus, the youngest of her children."
+        page: 171
+      - text: "Him did vast Earth receive from Rhea in wide Crete"
+        page: 171
+    names: [great Zeus, Rhea, Earth, Cronos]
+    note: "The words after the second quote are run together in the stored text (\"tonourishandtobringup\")."
+
+  - id: th25
+    work: theogony
+    passage: "481–484"
+    volume: hesiod-hymns
+    pages: [171]
+    topics: [birth, myth]
+    story: birth-of-zeus
+    says: >-
+      Earth carried him swiftly through the night, to Lyctus first, took him
+      in her arms and hid him in a remote cave beneath the earth on
+      thick-wooded Mount Aegeum.
+    quotes:
+      - text: "him swiftly through the black night to Lyctus first"
+        page: 171
+      - text: "and took him in her arms and hid him in a remote cave beneath the secret places of the holy earth on thick-wooded Mount Aegeum"
+        page: 171
+    names: [Earth]
+
+  - id: th26
+    work: theogony
+    passage: "485–491"
+    volume: hesiod-hymns
+    pages: [171]
+    topics: [birth, myth]
+    story: birth-of-zeus
+    says: >-
+      To "the mightily ruling son of Heaven, the earlier king of the gods" she
+      gave a great stone wrapped in swaddling clothes. He thrust it down into
+      his belly and did not know that in place of the stone his son was left
+      behind, who was soon to overcome him by force, drive him from his
+      honours and himself reign over the gods.
+    quotes:
+      - text: "but to the mightily ruling son of Heaven, the earlier king of the gods, she gave a great stone wrapped in swaddling clothes"
+        page: 171
+      - text: "Then he took it in his hands and thrust it down into his belly"
+        page: 171
+      - text: "he was soon to overcome him by force and might and drive him from his honours, himself to reign over the deathless"
+        page: 171
+    names: [son of Heaven]
+    note: >-
+      Neither Cronos nor Zeus is named in these lines. "She" follows a
+      sentence whose subject is Earth; the passage does not say "Rhea" here.
+
+  - id: th27
+    work: theogony
+    passage: "492–496"
+    volume: hesiod-hymns
+    pages: [171]
+    topics: [birth, myth]
+    story: birth-of-zeus
+    says: >-
+      After that the strength and limbs of "the prince" grew quickly. As the
+      years went on Cronos, beguiled by the suggestions of Earth, brought up
+      his offspring again, vanquished by the arts and might of his own son.
+    quotes:
+      - text: "After that, the strength and glorious limbs of the"
+        page: 171
+      - text: "great Cronos the wily"
+        page: 171
+      - text: "suggestions of Earth, and brought up again his offspring, vanquished by the arts and might of his own son"
+        page: 171
+    names: [the prince, Cronos, Earth]
+    note: >-
+      The stored text is damaged after the first quote: "| prince Rieredsed
+      quickly" for "prince increased quickly", and a stray quote mark stands
+      before "was beguiled".
+
+  - id: th28
+    work: theogony
+    passage: "497–500"
+    volume: hesiod-hymns
+    pages: [171]
+    topics: [myth, worship]
+    story: birth-of-zeus
+    says: >-
+      Cronos vomited up first the stone, which he had swallowed last. Zeus set
+      it fast in the earth at Pytho, under the glens of Parnassus, to be a
+      sign and a marvel to mortal men.
+    quotes:
+      - text: "and he vomited up first the stone which he had swallowed last. And Zeus set it fast in the wide-pathed earth at goodly Pytho under the glens of Parnassus, to be a sign thenceforth and a marvel to mortal men"
+        page: 171
+    names: [Zeus, Pytho, Parnassus]
+    note: "The editor's footnote 1 on this page cites Pausanias on a stone shown at Delphi (edition-notes, not harvested here)."
+
+  - id: th29
+    work: theogony
+    passage: "501–506"
+    volume: hesiod-hymns
+    pages: [173]
+    topics: [myth, symbols, domains]
+    story: birth-of-zeus
+    says: >-
+      He set free from their bonds the brothers of his father, sons of Heaven,
+      whom "his father in his foolishness had bound". In gratitude they gave
+      him thunder, the glowing thunderbolt and lightning, which Earth had
+      hidden before. Trusting in them he rules over mortals and immortals.
+    quotes:
+      - text: "bonds the brothers of his father, sons of Heaven"
+        page: 173
+      - text: "whom his father in his foolishness had bound"
+        page: 173
+      - text: "and gave him thunder and the glowing thunderbolt and lightning: for before that, huge Earth had"
+        page: 173
+      - text: "In them he trusts and rules over"
+        page: 173
+      - text: "mortals and immortals"
+        page: 173
+    names: [sons of Heaven, Earth]
+    note: >-
+      "He" is Zeus, named in the sentence before (497–500). The sentence opens
+      at the foot of scan page 171 ("And he set free from their deadly"), which
+      the address does not cover. The brothers are not named here; 139–141
+      says the Cyclopes gave Zeus the thunder. Stray signs of the recognition
+      cut the quotes.
+
+  - id: th30
+    work: theogony
+    passage: "511–514"
+    volume: hesiod-hymns
+    pages: [173]
+    topics: [myth]
+    story: pandora
+    says: >-
+      Epimetheus was from the first a mischief to men: it was he who first
+      took from Zeus the woman, the maiden whom he had formed.
+    quotes:
+      - text: "for it was he who first took of Zeus the woman, the maiden whom he had formed"
+        page: 173
+    names: [Zeus, Epimetheus]
+    note: >-
+      Epimetheus is one of the four sons whom Clymene bears to Iapetus in the
+      lines before (507–511). The Theogony does not give the woman a name.
+
+  - id: th31
+    work: theogony
+    passage: "514–516"
+    volume: hesiod-hymns
+    pages: [173]
+    topics: [myth, names]
+    story: menoetius
+    says: >-
+      Far-seeing Zeus struck Menoetius with a lurid thunderbolt and sent him
+      down to Erebus, because of his mad presumption and exceeding pride.
+    quotes:
+      - text: "But Menoetius was outrageous, and far-seeing Zeus struck him with a lurid thunderbolt and sent him down to Erebus, because of his mad presumption and exceeding pride"
+        page: 173
+    names: [far-seeing Zeus, Menoetius]
+    note: "Menoetius is one of the four sons whom Clymene bears to Iapetus in the lines before (507–511)."
+
+  - id: th32
+    work: theogony
+    passage: "517–520"
+    volume: hesiod-hymns
+    pages: [173]
+    topics: [myth]
+    story: atlas
+    says: >-
+      Atlas, under hard constraint, upholds the wide heaven with his head and
+      arms, standing at the borders of the earth before the Hesperides; wise
+      Zeus assigned him this lot.
+    quotes:
+      - text: "And Atlas through hard constraint upholds the wide heaven with unwearying head and arms, standing at the borders of the earth before the clear-voiced Hesperides; for this lot wise Zeus assigned"
+        page: 173
+    names: [wise Zeus, Atlas]
+    note: "The stored text goes on \"tohim\" for \"to him\"."
+
+  - id: th33
+    work: theogony
+    passage: "521–525"
+    volume: hesiod-hymns
+    pages: [173]
+    topics: [myth]
+    story: prometheus
+    says: >-
+      He bound Prometheus with inextricable bonds, drove a shaft through his
+      middle, and set on him a long-winged eagle, which ate his immortal
+      liver; by night the liver grew again as much as the bird devoured in the
+      day.
+    quotes:
+      - text: "Prometheus he bound with inextricable bonds, cruel chains, and drove a shaft through his middle, and set on him a long-winged eagle, which used to eat"
+        page: 173
+      - text: "his immortal liver; but by night the liver grew as"
+        page: 173
+    names: [Prometheus]
+    note: "\"He\" is \"wise Zeus\" of the sentence before (517–520)."
+
+  - id: th34
+    work: theogony
+    passage: "526–534"
+    volume: hesiod-hymns
+    pages: [173, 175]
+    topics: [myth, children, names]
+    story: prometheus
+    says: >-
+      Heracles, the son of Alcmene, killed that bird and released the son of
+      Iapetus from his affliction, not without the will of Olympian Zeus who
+      reigns on high, so that the glory of Heracles might be yet greater. He
+      honoured his famous son; though he was angry, he ceased from the wrath
+      he had had because Prometheus matched himself in wit with the almighty
+      son of Cronos.
+    quotes:
+      - text: "not without the will of Olympian Zeus who reigns on high"
+        page: 173
+      - text: "the glory of Heracles the Theban-born might be yet greater than it was before over the plenteous earth"
+        page: 175
+      - text: "This, then, he regarded, and honoured his famous son; though he was angry, he ceased from the wrath which he had before because Prometheus matched himself in wit with the almighty son of Cronos"
+        page: 175
+    names: [Olympian Zeus who reigns on high, the almighty son of Cronos, Heracles, Prometheus]
+    note: "The stored text of scan page 173 prints the mother's name as \"Alemene\" (for Alcmene)."
+
+  - id: th35
+    work: theogony
+    passage: "535–541"
+    volume: hesiod-hymns
+    pages: [175]
+    topics: [myth]
+    story: prometheus
+    says: >-
+      When the gods and mortal men were divided at Mecone, Prometheus cut up a
+      great ox and set portions before them, trying to befool the mind of
+      Zeus. Before the rest he set flesh and inner parts with fat upon the
+      hide, covered with an ox paunch; for Zeus he put the white bones,
+      dressed up with cunning and covered with shining fat.
+    quotes:
+      - text: "when the gods and mortal men were divided at Mecone, even then Prometheus was forward to cut up a great ox and set portions before them, trying to befool the mind of Zeus"
+        page: 175
+      - text: "put the white bones dressed up with cunning art and covered with shining fat"
+        page: 175
+    names: [Zeus, Prometheus, Mecone]
+    note: "The stored text reads \"Fer when\" for \"For when\" and \"but for: Zeus he\" before the second quote."
+
+  - id: th36
+    work: theogony
+    passage: "542–552"
+    volume: hesiod-hymns
+    pages: [175]
+    topics: [myth, names]
+    story: prometheus
+    says: >-
+      The father of men and of gods told Prometheus how unfairly he had
+      divided the portions. Prometheus answered that Zeus should take
+      whichever portion his heart bade. Zeus, "whose wisdom is everlasting",
+      saw the trick and did not fail to perceive it, and in his heart he
+      thought mischief against mortal men, which was to be fulfilled.
+    quotes:
+      - text: "Then the father of men and of gods said to him"
+        page: 175
+      - text: "take which ever of these portions your heart within you bids"
+        page: 175
+      - text: "But Zeus, whose wisdom is everlasting, saw and failed not to perceive the trick, and in his heart he thought mischief against mortal men which also was to be fulfilled"
+        page: 175
+    names: [the father of men and of gods, "Zeus whose wisdom is everlasting", Prometheus]
+
+  - id: th37
+    work: theogony
+    passage: "553–557"
+    volume: hesiod-hymns
+    pages: [175]
+    topics: [myth, worship]
+    story: prometheus
+    says: >-
+      With both hands he took up the white fat, and he was angry when he saw
+      the white ox-bones craftily tricked out. Because of this the tribes of
+      men on earth burn white bones to the gods upon altars.
+    quotes:
+      - text: "With both hands he took up the white fat and was angry at heart, and wrath came to his spirit when he saw the white ox-bones craftily tricked out: and because of this the tribes of men"
+        page: 175
+      - text: "upon earth burn white bones to the deathless gods upon fragrant altars"
+        page: 175
+    names: []
+    note: "\"He\" is Zeus of the sentence before (550–552)."
+
+  - id: th38
+    work: theogony
+    passage: "558–564"
+    volume: hesiod-hymns
+    pages: [175, 177]
+    topics: [myth, names]
+    story: prometheus
+    says: >-
+      Zeus who drives the clouds, greatly vexed, spoke to Prometheus in anger.
+      From that time he was always mindful of the trick and would not give the
+      power of fire to mortal men.
+    quotes:
+      - text: "But Zeus who drives the clouds was greatly vexed and said to him"
+        page: 175
+      - text: "and from that time he was always mindful of the trick, and would not give the power of unweatying fire to the Melian"
+        page: 177
+      - text: "race of mortal men who live on the earth"
+        page: 177
+    names: [Zeus who drives the clouds, "Zeus whose wisdom is everlasting"]
+    note: "The stored text reads \"unweatying\" for \"unwearying\"; a note mark read as \"!\" cuts the sentence after \"Melian\"."
+
+  - id: th39
+    work: theogony
+    passage: "565–569"
+    volume: hesiod-hymns
+    pages: [177]
+    topics: [myth, names]
+    story: prometheus
+    says: >-
+      The son of Iapetus outwitted him and stole the gleam of fire in a hollow
+      fennel stalk. Zeus who thunders on high was stung in spirit and angered
+      when he saw the ray of fire among men.
+    quotes:
+      - text: "But the noble son of Iapetus outwitted him and stole the far-seen gleam of unwearying fire in a hollow fennel stalk"
+        page: 177
+      - text: "Zeus who thunders on high was stung in spirit, and his dear heart was angered when he saw amongst men the far-seen ray of fire"
+        page: 177
+    names: [Zeus who thunders on high, son of Iapetus]
+
+  - id: th40
+    work: theogony
+    passage: "570–572"
+    volume: hesiod-hymns
+    pages: [177]
+    topics: [myth]
+    story: pandora
+    says: >-
+      At once he made an evil thing for men as the price of fire: the Limping
+      God formed of earth the likeness of a shy maiden, as the son of Cronos
+      willed.
+    quotes:
+      - text: "Forthwith he made an evil thing for men as the price of fire; for the very famous Limping God formed of earth the likeness of a shy maiden as the son of Cronos willed"
+        page: 177
+    names: [the son of Cronos, Limping God]
+    note: "The Theogony does not give the maiden a name, and it does not name the Limping God in this passage."
+
+  - id: th41
+    work: theogony
+    passage: "578–580"
+    volume: hesiod-hymns
+    pages: [177]
+    topics: [myth, children, variant]
+    story: pandora
+    says: >-
+      Athene put upon the maiden's head a crown of gold which the Limping God
+      had made himself, with his own hands, as a favour to Zeus his father.
+    quotes:
+      - text: "Also she put upon her head a crown of gold which the very famous Limping God made himself and worked with his own hands as a favour to Zeus his father"
+        page: 177
+    names: [Zeus, Limping God]
+    note: >-
+      The passage calls Zeus the father of the Limping God. It disagrees with
+      927–929 of the same poem, where Hera bears Hephaestus "without union
+      with Zeus". The Limping God is not named here; at 945 the poem prints
+      "Hephaestus, the famous Lame One". "She" is Pallas Athene (573–577).
+
+  - id: th42
+    work: theogony
+    passage: "585–589"
+    volume: hesiod-hymns
+    pages: [179]
+    topics: [myth]
+    story: pandora
+    says: >-
+      When he had made "the beautiful evil" to be the price for the blessing,
+      he brought her out, in the finery that the bright-eyed daughter of a
+      mighty father had given her, to the place where the other gods and men
+      were. Gods and men wondered when they saw what was sheer guile, not to
+      be withstood by men.
+    quotes:
+      - text: "But when he had made the beautiful evil tobe the"
+        page: 179
+      - text: "price for the blessing, he brought her out, delighting in the finery which the bright-eyed daughter of a mighty father had given her, to the place where the other gods and men were"
+        page: 179
+    names: []
+    note: >-
+      No one is named in these lines; "he" continues from the lines before
+      (570–584). The stored text reads "tobe" for "to be".
+
+  - id: th43
+    work: theogony
+    passage: "590–602"
+    volume: hesiod-hymns
+    pages: [179]
+    topics: [myth, names]
+    story: pandora
+    says: >-
+      From her is the race of women, who live among mortal men to their great
+      trouble. As bees feed drones, so Zeus who thunders on high made women to
+      be an evil to mortal men. And he gave them a second evil as the price
+      for the good they had.
+    quotes:
+      - text: "For from her is the race of women and female kind"
+        page: 179
+      - text: "even so Zeus who thunders on high made women to be an evil to mortal men"
+        page: 179
+      - text: "a nature to do evil. And he gave them a second evil"
+        page: 179
+    names: [Zeus who thunders on high]
+
+  - id: th44
+    work: theogony
+    passage: "613–616"
+    volume: hesiod-hymns
+    pages: [179, 181]
+    topics: [myth, other]
+    story: prometheus
+    says: >-
+      It is not possible to deceive or go beyond the will of Zeus: not even
+      Prometheus, the son of Iapetus, escaped his heavy anger; strong bands
+      confined him, although he knew many a wile.
+    quotes:
+      - text: "So it is not possible to deceive or go beyond the will of Zeus"
+        page: 179
+      - text: "Prometheus, escaped his heavy anger"
+        page: 181
+      - text: "strong bands confined him, although he knew many a wile"
+        page: 181
+    names: [Zeus, Prometheus]
+
+  - id: th45
+    work: theogony
+    passage: "617–628"
+    volume: hesiod-hymns
+    pages: [181]
+    topics: [myth]
+    story: titanomachy
+    says: >-
+      Their father had bound Obriareus, Cottus and Gyes and made them live
+      beneath the earth. The son of Cronos and the other gods whom Rhea bore
+      to Cronos brought them up again to the light at Earth's advising, for
+      she told the gods that with these they would gain victory.
+    quotes:
+      - text: "with Obriareus and Cottus and Gyes, he bound them in cruel bonds"
+        page: 181
+      - text: "But the son of Cronos and the other deathless gods whom rich-haired Rhea bare from union with Cronos, brought them up again to the light at Earth’s advising"
+        page: 181
+      - text: "how that with these they would gain victory and a glorious cause to vaunt themselves"
+        page: 181
+    names: [the son of Cronos, Rhea, Cronos, Earth, Obriareus, Cottus, Gyes]
+
+  - id: th46
+    work: theogony
+    passage: "629–638"
+    volume: hesiod-hymns
+    pages: [181]
+    topics: [myth]
+    story: titanomachy
+    says: >-
+      The Titan gods and those who sprang from Cronos had long been fighting,
+      the Titans from Othrys, and the gods whom Rhea bore to Cronos from
+      Olympus. They fought for ten full years, and the issue of the war hung
+      evenly balanced.
+    quotes:
+      - text: "For the Titan gods and as many as sprang from Cronos had long been fighting together in stubborn war"
+        page: 181
+      - text: "Titans from high Othrys, but the gods, givers of good, whom rich-haired Rhea bare in union with Cronos, from Olympus"
+        page: 181
+      - text: "fighting continually with one another at that time for ten full years"
+        page: 181
+    names: [Titans, Cronos, Rhea, Othrys, Olympus]
+    note: "Zeus is not named in these lines."
+
+  - id: th47
+    work: theogony
+    passage: "639–653"
+    volume: hesiod-hymns
+    pages: [181, 183]
+    topics: [myth, names]
+    story: titanomachy
+    says: >-
+      When he had given those three nectar and ambrosia and their spirit had
+      revived, the father of men and gods spoke to them: those sprung from
+      Cronos and the Titan gods had long fought each other for victory; they
+      should show their might and face the Titans, remembering from what
+      bondage they had come back to the light through the gods' counsels.
+    quotes:
+      - text: "then it was that the father of men and gods spoke amongst them"
+        page: 181
+      - text: "But do you show your great might and unconquerable strength, and face the Titans in bitter strife"
+        page: 183
+    names: [the father of men and gods, Titans, Cronos]
+
+  - id: th48
+    work: theogony
+    passage: "654–663"
+    volume: hesiod-hymns
+    pages: [183]
+    topics: [myth, names]
+    story: titanomachy
+    says: >-
+      Cottus answered him: they know that his wisdom and understanding are
+      exceeding and that he became a defender of the gods from doom; through
+      his devising they have come back from the gloom and their bonds; they
+      will aid his power and fight against the Titans. He addresses him as
+      "lord, son of Cronos".
+    quotes:
+      - text: "you became a defender of the deathless ones from chill doom"
+        page: 183
+      - text: "And through your devising we are come back again from the murky gloom and from our merciless bonds, enjoying what we looked not for, O lord, son of Cronos"
+        page: 183
+      - text: "we will aid your power in dreadful strife and will fight against the Titans in hard battle"
+        page: 183
+    names: [son of Cronos, Cottus, Titans]
+
+  - id: th49
+    work: theogony
+    passage: "664–670"
+    volume: hesiod-hymns
+    pages: [183]
+    topics: [myth]
+    story: titanomachy
+    says: >-
+      The gods applauded and longed for war more than before. That day all of
+      them, male and female, stirred up battle: the Titan gods, and all that
+      were born of Cronos, together with those mighty ones whom Zeus brought
+      up to the light from Erebus beneath the earth.
+    quotes:
+      - text: "all that were born of Cronos together with those dread, mighty ones of overwhelming strength whom Zeus brought up to the light from Erebus beneath the earth"
+        page: 183
+    names: [Zeus, Cronos, Titan gods, Erebus]
+
+  - id: th50
+    work: theogony
+    passage: "687–699"
+    volume: hesiod-hymns
+    pages: [185, 187]
+    topics: [myth, symbols]
+    story: titanomachy
+    says: >-
+      Then Zeus no longer held back his might. He came from Heaven and from
+      Olympus hurling his lightning; the bolts flew thick from his hand with
+      thunder and lightning. The earth and the woods burned, the land, Ocean's
+      streams and the sea seethed, the hot vapour lapped round the Titans, and
+      the glare of the thunder-stone and lightning blinded their eyes.
+    quotes:
+      - text: "Then Zeus no longer held back his might; but straight his heart was filled with fury and he showed forth all his strength. From Heaven and from Olympus he came forthwith, hurling his lightning"
+        page: 185
+      - text: "the bolts flew thick and fast from his strong hand together with thunder and lightning, whirling an awesome flame"
+        page: 185
+      - text: "the flashing glare of the thunder stone and lightning blinded their eyes for all that they were strong"
+        page: 187
+    names: [Zeus, Titans, Olympus]
+
+  - id: th51
+    work: theogony
+    passage: "706–709"
+    volume: hesiod-hymns
+    pages: [187]
+    topics: [symbols, myth]
+    story: titanomachy
+    says: >-
+      The winds brought earthquake and duststorm, thunder, lightning and the
+      lurid thunderbolt, "which are the shafts of great Zeus", and carried the
+      clangour and the warcry into the midst of the two hosts.
+    quotes:
+      - text: "thunder and lightning and the lurid thunderbolt, which are the shafts of great Zeus"
+        page: 187
+    names: [great Zeus]
+
+  - id: th52
+    work: theogony
+    passage: "711–721"
+    volume: hesiod-hymns
+    pages: [187]
+    topics: [myth]
+    story: titanomachy
+    says: >-
+      The battle inclined. Among the foremost, Cottus, Briareos and Gyes
+      launched three hundred rocks from their hands, overshadowed the Titans
+      with their missiles, hurled them beneath the earth and bound them in
+      chains, as far beneath the earth as heaven is above it.
+    quotes:
+      - text: "And amongst the foremost Cottus and Briareos and Gyes insatiate for war raised fierce fighting"
+        page: 187
+      - text: "and hurled them beneath the wide-pathed earth, and bound them in bitter chains when they had conquered them by their strength"
+        page: 187
+    names: [Cottus, Briareos, Gyes, Titans]
+    note: "Zeus is not named in these lines: the three hurl the Titans down and bind them."
+
+  - id: th53
+    work: theogony
+    passage: "729–735"
+    volume: hesiod-hymns
+    pages: [189]
+    topics: [myth, names]
+    story: titanomachy
+    says: >-
+      There (in Tartarus), by the counsel of Zeus who drives the clouds, the
+      Titan gods are hidden under misty gloom, at the ends of the earth. They
+      may not go out: Poseidon fixed gates of bronze upon it, and a wall runs
+      round it. There Gyes, Cottus and Obriareus live, trusty warders of Zeus
+      who holds the aegis.
+    quotes:
+      - text: "There by the counsel of Zeus who drives the clouds the Titan gods are hidden under misty gloom"
+        page: 189
+      - text: "There Gyes and Cottus and great-souled Obriareus live, trusty warders of Zeus who holds the aegis"
+        page: 189
+    names: [Zeus who drives the clouds, Zeus who holds the aegis, Titan gods, Poseidon, Gyes, Cottus, Obriareus]
+    note: "The place is named Tartarus in the lines before (720–725, scan page 187), not in these lines."
+
+  - id: th54
+    work: theogony
+    passage: "775–785"
+    volume: hesiod-hymns
+    pages: [191]
+    topics: [other]
+    says: >-
+      Styx, eldest daughter of Ocean, lives apart from the gods. When strife
+      and quarrel arise among the gods, and one of those who live in Olympus
+      lies, Zeus sends Iris to bring in a golden jug "the great oath of the
+      gods".
+    quotes:
+      - text: "And there dwells the goddess loathed by the deathless gods, terrible Styx"
+        page: 191
+      - text: "But when strife and quarrel arise among the deathless gods, and when any one of them who live in the house of Olympus lies, then Zeus sends Iris to bring in a golden jug the great oath of the gods"
+        page: 191
+    names: [Zeus, Styx, Iris]
+    note: "The sentence goes on over the page (786, scan page 193): \"from far away, the famous cold water\"."
+
+  - id: th55
+    work: theogony
+    passage: "815–817"
+    volume: hesiod-hymns
+    pages: [195]
+    topics: [names, myth]
+    story: titanomachy
+    says: >-
+      The allies of loud-crashing Zeus, Cottus and Gyes, have their dwelling
+      upon Ocean's foundations.
+    quotes:
+      - text: "But the glorious allies of loud-crashing Zeus have their dwelling upon Ocean's foundations, even Cottus and Gyes"
+        page: 195
+    names: [loud-crashing Zeus, Cottus, Gyes]
+
+  - id: th56
+    work: theogony
+    passage: "820–835"
+    volume: hesiod-hymns
+    pages: [195]
+    topics: [myth]
+    story: typhoeus
+    says: >-
+      When Zeus had driven the Titans from heaven, Earth bore her youngest
+      child, Typhoeus, of the love of Tartarus. From his shoulders grew a
+      hundred heads of a snake; fire flashed from his eyes, and his heads
+      uttered every kind of sound.
+    quotes:
+      - text: "But when Zeus had driven the Titans from heaven, huge Earth bare her youngest child Typhoeus of the love of Tartarus, by the aid of golden Aphrodite"
+        page: 195
+      - text: "shoulders grew an hundred heads of a snake, a fearful dragon, with dark, flickering tongues"
+        page: 195
+    names: [Zeus, Titans, Earth, Typhoeus, Tartarus]
+
+  - id: th57
+    work: theogony
+    passage: "836–843"
+    volume: hesiod-hymns
+    pages: [195, 197]
+    topics: [myth, names]
+    story: typhoeus
+    says: >-
+      Typhoeus would have come to reign over mortals and immortals, had not
+      the father of men and gods been quick to perceive it. He thundered hard,
+      and earth, heaven, sea, Ocean's streams and the nether parts of the
+      earth resounded. Olympus reeled beneath the feet of the king as he
+      arose.
+    quotes:
+      - text: "would have come to reign over mortals and immortals, had not the father of men and gods been quick to perceive it. But he thundered hard and mightily"
+        page: 195
+      - text: "reeled beneath the divine feet of the king as he arose and earth groaned thereat"
+        page: 197
+    names: [the father of men and gods, the king]
+
+  - id: th58
+    work: theogony
+    passage: "844–852"
+    volume: hesiod-hymns
+    pages: [197]
+    topics: [myth]
+    story: typhoeus
+    says: >-
+      Through the two of them heat took hold of the sea, from the thunder and
+      lightning and from the fire of the monster. Earth, sky and sea seethed.
+      Hades trembled where he rules over the dead, and so did the Titans under
+      Tartarus, who live with Cronos.
+    quotes:
+      - text: "And through the two of them heat took hold on the dark-blue sea, through the thunder and lightning, and through the fire from the monster"
+        page: 197
+      - text: "Hades trembled where he rules over the dead below, and the Titans under Tartarus who live with Cronos, because of the unending clamour and the fearful strife"
+        page: 197
+    names: [Hades, Titans, Cronos, Tartarus]
+    note: "Zeus is not named in these lines; he is one of \"the two of them\"."
+
+  - id: th59
+    work: theogony
+    passage: "853–858"
+    volume: hesiod-hymns
+    pages: [197]
+    topics: [myth, symbols]
+    story: typhoeus
+    says: >-
+      Zeus raised up his might and seized his arms, thunder, lightning and the
+      lurid thunderbolt; he leaped from Olympus and struck him, and burned all
+      the heads of the monster. When Zeus had conquered him and lashed him
+      with strokes, Typhoeus was hurled down, a maimed wreck.
+    quotes:
+      - text: "So when Zeus had raised up his might and seized his arms, thunder and lightning and lurid thunderbolt, he leaped from Olympus and struck him, and burned all the marvellous heads of the monster about him"
+        page: 197
+      - text: "But when Zeus had conquered him and lashed him with strokes, Typhoeus was hurled down, a maimed wreck"
+        page: 197
+    names: [Zeus, Typhoeus, Olympus]
+
+  - id: th60
+    work: theogony
+    passage: "859–868"
+    volume: hesiod-hymns
+    pages: [197, 199]
+    topics: [myth]
+    story: typhoeus
+    says: >-
+      Flame shot forth from the thunder-stricken lord in the glens of the
+      mount when he was smitten; a great part of the earth was scorched and
+      melted. In the bitterness of his anger Zeus cast him into wide Tartarus.
+    quotes:
+      - text: "And flame shot forth from the thunder-stricken lord in the dim rugged glens of the mount"
+        page: 197
+      - text: "And in the bitterness of his anger Zeus cast him into wide Tartarus"
+        page: 199
+    names: [Zeus, Tartarus]
+    note: "The editor's footnote 1 on scan page 197 gives other accounts of the place (edition-notes, not harvested here)."
+
+  - id: th61
+    work: theogony
+    passage: "881–885"
+    volume: hesiod-hymns
+    pages: [199]
+    topics: [myth, domains, names]
+    story: titanomachy
+    says: >-
+      When the gods had finished their toil and settled by force their
+      struggle for honours with the Titans, they pressed far-seeing Olympian
+      Zeus to reign and to rule over them, by Earth's prompting. So he divided
+      their dignities among them.
+    quotes:
+      - text: "But when the blessed gods had finished their toil"
+        page: 199
+      - text: "the Titans, they pressed far-seeing Olympian Zeus to reign and to rule over them, by Earth’s prompting. So he divided their dignities amongst them"
+        page: 199
+    names: [far-seeing Olympian Zeus, Titans, Earth]
+    note: "Between the two quotes the stored text reads \"nd settted by force their struggle for honours with\"."
+
+  - id: th62
+    work: theogony
+    passage: "886–893"
+    volume: hesiod-hymns
+    pages: [199, 201]
+    topics: [consorts, myth, names]
+    story: birth-of-athena
+    says: >-
+      Zeus, king of the gods, made Metis his wife first; she was wisest among
+      gods and mortal men. When she was about to bring forth the goddess
+      bright-eyed Athene, Zeus deceived her with cunning words and put her in
+      his own belly, as Earth and Heaven advised. They advised it so that no
+      other should hold royal sway over the gods in place of Zeus.
+    quotes:
+      - text: "Now Zeus, king of the gods, made; Metis his wife first, and she was wisest among gods and mortal men"
+        page: 199
+      - text: "But when she was about to bring forth the goddess bright-eyed Athene; Zeus craftily deceived her with cunning words and put her in his own belly, as Earth and starry Heaven advised"
+        page: 199
+      - text: "to the end that no other should hold royal sway over the eternal gods in place of Zeus"
+        page: 201
+    names: ["Zeus, king of the gods", Metis, Athene, Earth, Heaven]
+    note: "The stored text has a stray semicolon after \"made\" and one after \"Athene\"; the quotes keep them."
+
+  - id: th63
+    work: theogony
+    passage: "894–900"
+    volume: hesiod-hymns
+    pages: [201]
+    topics: [children, myth]
+    story: birth-of-athena
+    says: >-
+      Very wise children were destined to be born of Metis: first the maiden
+      bright-eyed Tritogeneia, equal to her father in strength and in wise
+      understanding; afterwards she was to bear a son of overbearing spirit,
+      king of gods and men. But Zeus put her into his own belly first, so that
+      the goddess might devise for him both good and evil.
+    quotes:
+      - text: "for very wise children were destined to be born of her, first the maiden bright-eyed Tritogeneia, equal to her father in strength and in wise understanding"
+        page: 201
+      - text: "she was to bear a son of overbearing spirit, king of gods and men"
+        page: 201
+      - text: "But Zeus put her into his own belly first, that the goddess might devise for him both good and evil"
+        page: 201
+    names: [Zeus, Tritogeneia]
+    note: >-
+      "King of gods and men" is here the son who was to be born, not Zeus. The
+      passage does not say that this son was born.
+
+  - id: th64
+    work: theogony
+    passage: "901–906"
+    volume: hesiod-hymns
+    pages: [201]
+    topics: [consorts, children, variant]
+    says: >-
+      Next he married Themis, who bore the Horae (Hours), Eunomia (Order),
+      Diké (Justice) and Eirene (Peace), who mind the works of mortal men, and
+      the Moerae (Fates), Clotho, Lachesis and Atropos, to whom wise Zeus gave
+      the greatest honour and who give mortal men evil and good.
+    quotes:
+      - text: "Next he married bright Themis who bare the Horae (Hours), and Eunomia (Order), Diké (Justice), and blooming Eirene (Peace), who mind the works of mortal men"
+        page: 201
+      - text: "and the Moerae (Fates) to whom wise Zeus gave the greatest honour, Clotho, and Lachesis, and Atropos who give mortal men evil and good to have"
+        page: 201
+    names: [wise Zeus, Themis, Horae, Eunomia, Diké, Eirene, Moerae, Clotho, Lachesis, Atropos]
+    note: >-
+      Disagrees with 217–219 of the same poem, where Night bears the Fates
+      Clotho, Lachesis and Atropos. "He" is Zeus of the lines before
+      (886–900). As printed, the Horae are named first and Eunomia, Diké and
+      Eirene follow with "and".
+
+  - id: th65
+    work: theogony
+    passage: "907–911"
+    volume: hesiod-hymns
+    pages: [201]
+    topics: [consorts, children]
+    says: >-
+      Eurynome, the daughter of Ocean, bore him three Charites (Graces):
+      Aglaea, Euphrosyne and Thaleia.
+    quotes:
+      - text: "And Eurynome, the daughter of Ocean, beautiful in form, bare him three fair-cheeked Charites (Graces), Aglaea, and Euphrosyne, and"
+        page: 201
+      - text: "Thaleia, from whose eyes as they glanced flowed love"
+        page: 201
+    names: [Eurynome, Charites, Aglaea, Euphrosyne, Thaleia]
+    note: "\"Him\" is Zeus, the \"he\" of the list that opens at 886. Stray signs of the recognition cut the sentence before \"Thaleia\"."
+
+  - id: th66
+    work: theogony
+    passage: "912–914"
+    volume: hesiod-hymns
+    pages: [201]
+    topics: [consorts, children]
+    says: >-
+      He came to the bed of Demeter, and she bore Persephone, whom Aidoneus
+      carried off from her mother; but wise Zeus gave her to him.
+    quotes:
+      - text: "Also he came to the bed of all-nourishing Demeter, and she bare white-armed Persephone whom Aidoneus carried off from her mother; but wise Zeus gave her to him"
+        page: 201
+    names: [wise Zeus, Demeter, Persephone, Aidoneus]
+
+  - id: th67
+    work: theogony
+    passage: "915–917"
+    volume: hesiod-hymns
+    pages: [201]
+    topics: [consorts, children]
+    says: >-
+      He loved Mnemosyne, and of her the nine Muses were born, who delight in
+      feasts and the pleasures of song.
+    quotes:
+      - text: "And again, he loved Mnemosyne with the beautiful hair: and of her the nine gold-crowned Muses were born who delight in feasts and the pleasures of song"
+        page: 201
+    names: [Mnemosyne, Muses]
+    note: "\"He\" is Zeus, named in the sentence before (914)."
+
+  - id: th68
+    work: theogony
+    passage: "918–920"
+    volume: hesiod-hymns
+    pages: [201]
+    topics: [consorts, children, names]
+    says: >-
+      Leto was joined in love with Zeus who holds the aegis and bore Apollo
+      and Artemis.
+    quotes:
+      - text: "And Leto was joined in love with Zeus who holds the aegis, and bare Apollo and Artemis delighting in arrows, children lovely above all the sons of Heaven"
+        page: 201
+    names: [Zeus who holds the aegis, Leto, Apollo, Artemis]
+
+  - id: th69
+    work: theogony
+    passage: "921–923"
+    volume: hesiod-hymns
+    pages: [203]
+    topics: [consorts, children, names]
+    says: >-
+      Lastly he made Hera his wife; she was joined in love with the king of
+      gods and men and bore Hebe, Ares and Eileithyia.
+    quotes:
+      - text: "Lastly, he made Hera his blooming wife: and she was joined in love with the king of gods and men, and brought forth Hebe and Ares and Hileithyia"
+        page: 203
+    names: [the king of gods and men, Hera, Hebe, Ares, Hileithyia]
+    note: >-
+      The stored text reads "Hileithyia"; the Greek page facing it prints
+      Εἰλείθυιαν (as far as its stored text shows), so the translation's
+      "Eileithyia" is meant. The page image was not looked at.
+
+  - id: th70
+    work: theogony
+    passage: "924–926"
+    volume: hesiod-hymns
+    pages: [203]
+    topics: [children, myth]
+    story: birth-of-athena
+    says: >-
+      Zeus himself gave birth from his own head to bright-eyed Tritogeneia,
+      the strife-stirring, the host-leader, who delights in tumults, wars and
+      battles.
+    quotes:
+      - text: "But Zeus himself gave birth from his own head to bright-eyed Tritogeneia"
+        page: 203
+      - text: "the awful, the strife-stirring, the host-leader, the unwearying, the queen, who delights in tumults and wars and battles"
+        page: 203
+    names: [Zeus, Tritogeneia]
+    note: >-
+      The passage prints Tritogeneia, not Athene. At 886–900 the first child
+      of Metis is "the goddess bright-eyed Athene" and "the maiden bright-eyed
+      Tritogeneia". The editor's footnote 1 on this page reads "i.e. Athena"
+      (edition-notes, not harvested here).
+
+  - id: th71
+    work: theogony
+    passage: "927–929"
+    volume: hesiod-hymns
+    pages: [203]
+    topics: [consorts, children, variant]
+    says: >-
+      Hera, without union with Zeus, for she was very angry and quarrelled
+      with her mate, bore Hephaestus, who is skilled in crafts more than all
+      the sons of Heaven.
+    quotes:
+      - text: "But Hera without union with Zeus—for she was very angry and quarrelled with her mate—bare famous Hephaestus, who is skilled in crafts more than all the sons of Heaven"
+        page: 203
+    names: [Zeus, Hera, Hephaestus]
+    note: >-
+      By this passage Hephaestus is not a son of Zeus. It disagrees with
+      578–580 of the same poem, where the Limping God works "as a favour to
+      Zeus his father". The lines that follow on this page (929a–929t, a
+      second account) have no address and are not harvested; see `search`.
+
+  - id: th72
+    work: theogony
+    passage: "938–939"
+    volume: hesiod-hymns
+    pages: [205]
+    topics: [consorts, children]
+    says: >-
+      Maia, the daughter of Atlas, went up into the bed of Zeus and bore him
+      Hermes, the herald of the gods.
+    quotes:
+      - text: "And Maia, the daughter of Atlas, bare to Zeus glorious Hermes, the herald of the deathless gods, for she went up into his holy bed"
+        page: 205
+    names: [Zeus, Maia, Atlas, Hermes]
+
+  - id: th73
+    work: theogony
+    passage: "940–942"
+    volume: hesiod-hymns
+    pages: [205]
+    topics: [consorts, children]
+    says: >-
+      Semele, daughter of Cadmus, was joined with him in love and bore him a
+      son, Dionysus: a mortal woman, an immortal son; now both are gods.
+    quotes:
+      - text: "And Semele, daughter of Cadmus was joined with him in love and bare him a splendid son, joyous"
+        page: 205
+      - text: "Dionysus,—a mortal woman an immortal son. And now they both are gods"
+        page: 205
+    names: [Semele, Cadmus, Dionysus]
+    note: "\"Him\" is Zeus, named in the sentence before (938–939)."
+
+  - id: th74
+    work: theogony
+    passage: "943–944"
+    volume: hesiod-hymns
+    pages: [205]
+    topics: [consorts, children, names]
+    says: >-
+      Alcmena was joined in love with Zeus who drives the clouds and bore
+      Heracles.
+    quotes:
+      - text: "And Alemena was joined in love with Zeus who drives the clouds and bare mighty Heracles"
+        page: 205
+    names: [Zeus who drives the clouds, Alemena, Heracles]
+    note: >-
+      The stored text reads "Alemena" twice on this page; the Greek page
+      facing it prints Ἀλκμήνη (as far as its stored text shows). The page
+      image was not looked at.
+
+  - id: th75
+    work: theogony
+    passage: "947–949"
+    volume: hesiod-hymns
+    pages: [205]
+    topics: [other]
+    says: >-
+      Dionysus made Ariadne, the daughter of Minos, his wife, and the son of
+      Cronos made her deathless and unageing for him.
+    quotes:
+      - text: "And golden-haired Dionysus made brown-haired"
+        page: 205
+      - text: "Ariadne, the daughter of Minos, his buxom wife: and the son of Cronos made her deathless and unageing for him"
+        page: 205
+    names: [the son of Cronos, Dionysus, Ariadne, Minos]
+
+  - id: th76
+    work: theogony
+    passage: "950–953"
+    volume: hesiod-hymns
+    pages: [205]
+    topics: [children]
+    says: >-
+      Heracles, the son of Alcmena, when he had finished his toils, made Hebe,
+      the child of great Zeus and Hera, his wife in Olympus.
+    quotes:
+      - text: "made Hebe the child of great Zeus and gold-shod Hera his shy wife in snowy Olympus"
+        page: 205
+    names: [great Zeus, Hera, Hebe, Heracles]
+
+  # ---------------------------------------------------------- Works and Days
+  - id: wd1
+    work: works-and-days
+    passage: "1–8"
+    volume: hesiod-hymns
+    pages: [59]
+    topics: [children, domains, names]
+    says: >-
+      The Muses of Pieria are called to tell of Zeus their father. Through him
+      mortal men are famed or unfamed, as great Zeus wills. Easily he makes
+      strong and brings the strong man low, humbles the proud and raises the
+      obscure, straightens the crooked and blasts the proud: Zeus who thunders
+      aloft and has his dwelling most high.
+    quotes:
+      - text: "Muses of Pieria who give glory through song, come hither, tell of Zeus your father and chant his praise"
+        page: 59
+      - text: "For easily he makes strong, and easily he brings the strong man low; easily he humbles the proud and raises the obscure"
+        page: 59
+      - text: "Zeus who thunders aloft and has his dwelling most high"
+        page: 59
+    names: [Zeus, great Zeus, Zeus who thunders aloft, Muses of Pieria]
+
+  - id: wd2
+    work: works-and-days
+    passage: "17–19"
+    volume: hesiod-hymns
+    pages: [59]
+    topics: [other, names]
+    says: >-
+      Of the two Strifes, the other is the elder daughter of Night; the son of
+      Cronos, who sits above and dwells in the aether, set her in the roots of
+      the earth, and she is far kinder to men.
+    quotes:
+      - text: "is the elder daughter of dark Night, and the son of Cronos who sits above and dwells in the aether, set her in the roots of the earth"
+        page: 59
+    names: [the son of Cronos who sits above and dwells in the aether, Strife, Night]
+
+  - id: wd3
+    work: works-and-days
+    passage: "42–49"
+    volume: hesiod-hymns
+    pages: [61]
+    topics: [myth]
+    story: prometheus
+    says: >-
+      The gods keep the means of life hidden from men. Zeus hid it in the
+      anger of his heart, because Prometheus the crafty deceived him;
+      therefore he planned sorrow and mischief against men.
+    quotes:
+      - text: "For the gods keep hidden from men the means of"
+        page: 61
+      - text: "But Zeus in the anger of his heart hid it, because Prometheus the crafty deceived him ; therefore he planned sorrow and mischief against"
+        page: 61
+    names: [Zeus, Prometheus]
+    note: >-
+      The stored text of scan page 61 is damaged after the first quote (the
+      word "life" and most of the next sentence are lost), so "the means of
+      life" in `says` rests on the sense of the passage, not on stored words;
+      read the page image before using it. The last word of the sentence,
+      "men", stands at the top of scan page 63.
+
+  - id: wd4
+    work: works-and-days
+    passage: "50–52"
+    volume: hesiod-hymns
+    pages: [63]
+    topics: [myth, names]
+    story: prometheus
+    says: >-
+      He hid fire; but the son of Iapetus stole it again for men from Zeus the
+      counsellor in a hollow fennel-stalk, so that Zeus who delights in
+      thunder did not see it.
+    quotes:
+      - text: "He hid fire; but that the noble son of Iapetus stole again for men from Zeus the counsellor in a hollow fennel-stalk, so that Zeus who delights in thunder did not see it"
+        page: 63
+    names: [Zeus the counsellor, Zeus who delights in thunder, son of Iapetus]
+
+  - id: wd5
+    work: works-and-days
+    passage: "53–59"
+    volume: hesiod-hymns
+    pages: [63]
+    topics: [myth, names]
+    story: pandora
+    says: >-
+      Zeus who gathers the clouds said to him in anger: he was glad to have
+      outwitted him and stolen fire, a great plague to himself and to men to
+      come; but he would give men, as the price for fire, an evil thing in
+      which they would be glad while they embraced their own destruction. So
+      said the father of men and gods, and laughed aloud.
+    quotes:
+      - text: "But afterwards Zeus who gathers the clouds said to him in anger"
+        page: 63
+      - text: "But I will give men as the price for fire an evil thing in which they may all be glad of heart while they embrace their own destruction"
+        page: 63
+      - text: "So said the father of men and gods, and laughed aloud"
+        page: 63
+    names: [Zeus who gathers the clouds, the father of men and gods, Son of Iapetus]
+
+  - id: wd6
+    work: works-and-days
+    passage: "60–68"
+    volume: hesiod-hymns
+    pages: [63]
+    topics: [myth]
+    story: pandora
+    says: >-
+      He bade Hephaestus mix earth with water, put in it the voice and
+      strength of human kind and fashion a lovely maiden-shape, like the
+      immortal goddesses in face; Athene to teach her needlework and weaving;
+      Aphrodite to shed grace upon her head, and cruel longing and cares; and
+      Hermes, the Slayer of Argus, to put in her a shameless mind and a
+      deceitful nature.
+    quotes:
+      - text: "And he bade famous Hephaestus make haste and mix earth with water and to put in it the voice and strength of human kind, and fashion a sweet, lovely maiden-shape, like to the immortal goddesses in face"
+        page: 63
+      - text: "And he charged Hermes the guide, the Slayer of Argus, to put in her a shameless mind and a deceitful nature"
+        page: 63
+    names: [Hephaestus, Athene, Aphrodite, Hermes]
+    note: "\"He\" is \"the father of men and gods\" of the sentence before (59)."
+
+  - id: wd7
+    work: works-and-days
+    passage: "69–82"
+    volume: hesiod-hymns
+    pages: [63, 65]
+    topics: [myth, names]
+    story: pandora
+    says: >-
+      They obeyed the lord Zeus the son of Cronos. The Lame God moulded clay
+      in the likeness of a modest maid, as the son of Cronos purposed; Athene
+      girded and clothed her; the Graces, Persuasion and the Hours adorned
+      her; the Slayer of Argus contrived in her lies and a deceitful nature at
+      the will of loud thundering Zeus, and the Herald of the gods put speech
+      in her. The woman was called Pandora, because all who dwelt on Olympus
+      gave each a gift, a plague to men.
+    quotes:
+      - text: "And they obeyed the lord Zeus the son of Cronos. Forthwith the famous Lame God moulded clay in the likeness of a modest maid, as the son oi Cronos purposed"
+        page: 63
+      - text: "will of loud thundering Zeus, and the Herald of the gods put speech in her"
+        page: 65
+      - text: "Pandora.! because all they"
+        page: 65
+      - text: "gave each a gift, a plague to men who eat"
+        page: 65
+    names: [the lord Zeus the son of Cronos, the son of Cronos, loud thundering Zeus, Lame God, Athene, Pandora]
+    note: >-
+      The stored text reads "son oi Cronos" on scan page 63. On scan page 65
+      the sentence that gives the name is badly recognised ("(And_he called
+      this woman | / “<Pandora.! because all they “who dwelt_on—Olympus"):
+      read the page image before quoting it. The editor's footnote 1 there
+      glosses Pandora as "The All-endowed" (edition-notes).
+
+  - id: wd8
+    work: works-and-days
+    passage: "83–89"
+    volume: hesiod-hymns
+    pages: [65]
+    topics: [myth, names]
+    story: pandora
+    says: >-
+      When he had finished the snare, the Father sent the Argus-Slayer, the
+      messenger of the gods, to take it to Epimetheus as a gift. Epimetheus
+      did not think of what Prometheus had told him: never to take a gift of
+      Olympian Zeus, but to send it back, for fear it might prove harmful to
+      men. He took the gift, and understood afterwards, when the evil thing
+      was already his.
+    quotes:
+      - text: "the Father sent elorious Argus-Slayer, the"
+        page: 65
+      - text: "swift messenger of the gods, to take it to Epimetheus as a gift"
+        page: 65
+      - text: "bidding him never take a gift of Olympian Zeus, but to send it back for fear it might prove to be something harmful to men"
+        page: 65
+    names: [the Father, Olympian Zeus, Argus-Slayer, Epimetheus, Prometheus]
+    note: "The stored text reads \"elorious\" for \"glorious\"."
+
+  - id: wd9
+    work: works-and-days
+    passage: "90–99"
+    volume: hesiod-hymns
+    pages: [65]
+    topics: [myth, names]
+    story: pandora
+    says: >-
+      Before this the tribes of men lived on earth free from ills, hard toil
+      and sicknesses. But the woman took off the great lid of the jar with her
+      hands and scattered all these, and caused sorrow and mischief to men.
+      Only Hope remained within, under the rim of the jar, and did not fly
+      out, for the lid stopped her, by the will of Aegis-holding Zeus who
+      gathers the clouds.
+    quotes:
+      - text: "with her hands and scattered all these and her thought caused sorrow"
+        page: 65
+      - text: "Only Hope remained there in an unbreakable home within under the rim of the great jar, and did not fly out at the door"
+        page: 65
+      - text: "for ere that, the lid of the jar stopped her, by the will of Aegis-holding Zeus who gathers the clouds"
+        page: 65
+    names: [Aegis-holding Zeus who gathers the clouds, Hope]
+    note: >-
+      The Greek page prints the line with the will of Zeus (99) in square
+      brackets, as its stored text shows (scan page 64); the page image was
+      not looked at.
+
+  - id: wd10
+    work: works-and-days
+    passage: "100–105"
+    volume: hesiod-hymns
+    pages: [65]
+    topics: [myth, other]
+    story: pandora
+    says: >-
+      The other countless plagues wander among men. Diseases come upon men by
+      day and by night, bringing mischief silently, for wise Zeus took away
+      speech from them. So there is no way to escape the will of Zeus.
+    quotes:
+      - text: "bringing mischief to mortals silently ; for wise Zeus took away speech from them. So is there no way to escape the will of Zeus"
+        page: 65
+    names: [wise Zeus, Zeus]
+
+  - id: wd11
+    work: works-and-days
+    passage: "134–139"
+    volume: hesiod-hymns
+    pages: [69]
+    topics: [myth]
+    story: ages-of-man
+    says: >-
+      The men of this generation could not keep from wronging one another, and
+      they would not serve the immortals or sacrifice on the altars of the
+      gods. Then Zeus the son of Cronos was angry and put them away, because
+      they would not give honour to the gods who live on Olympus.
+    quotes:
+      - text: "Then Zeus the son of Cronos"
+        page: 69
+      - text: "was angry and put them away, because they would"
+        page: 69
+      - text: "not give honour to the blessed gods who live on"
+        page: 69
+    names: [Zeus the son of Cronos]
+    note: >-
+      The generation is the second, "of silver", made by "they who dwell on
+      Olympus" (127–129, scan page 67). One sentence, quoted in three parts
+      because stray signs of the recognition stand at the line starts.
+
+  - id: wd12
+    work: works-and-days
+    passage: "143–145"
+    volume: hesiod-hymns
+    pages: [69]
+    topics: [myth, names]
+    story: ages-of-man
+    says: >-
+      Zeus the Father made a third generation of mortal men, a brazen race,
+      sprung from ash-trees.
+    quotes:
+      - text: "Zeus the Father made a"
+        page: 69
+      - text: "third generation of mortal men, a brazen race, sprung"
+        page: 69
+      - text: "from ash-trees"
+        page: 69
+    names: [Zeus the Father]
+    note: "One sentence, quoted in three parts because of stray signs of the recognition."
+
+  - id: wd13
+    work: works-and-days
+    passage: "156–160"
+    volume: hesiod-hymns
+    pages: [69, 71]
+    topics: [myth]
+    story: ages-of-man
+    says: >-
+      Zeus the son of Cronos made yet another generation, the fourth, nobler
+      and more righteous: a god-like race of hero-men, who are called
+      demi-gods, the race before our own.
+    quotes:
+      - text: "Zeus the son of Cronos made yet another, the fourth, upon the fruitful earth, which was nobler and more"
+        page: 69
+      - text: "righteous, a god-like race of hero-men who are called"
+        page: 71
+      - text: "demi-gods, the race before our own"
+        page: 71
+    names: [Zeus the son of Cronos]
+
+  - id: wd14
+    work: works-and-days
+    passage: "167–173"
+    volume: hesiod-hymns
+    pages: [71]
+    topics: [myth, names]
+    story: ages-of-man
+    says: >-
+      To the others of the hero-men father Zeus the son of Cronos gave a
+      living and an abode apart from men, and made them dwell at the ends of
+      the earth. They live untouched by sorrow in the islands of the blessed
+      along the shore of Ocean.
+    quotes:
+      - text: "But to the others father Zeus"
+        page: 71
+      - text: "the son of Cronos gave a living and an abode apart"
+        page: 71
+      - text: "from men, and made them dwell at the ends ot"
+        page: 71
+      - text: "islands of the blessed along the shore of deep"
+        page: 71
+    names: [father Zeus the son of Cronos]
+    note: >-
+      "The others" are those of the hero-men whom war did not destroy at Thebe
+      and Troy (161–166). The stored text reads "ends ot" for "ends of";
+      stray signs cut the sentence. The page goes on with lines the edition
+      numbers 169 and 169a–169d (Cronos rules over them, "for the father of
+      men and gods released him from his bonds"; "far-seeing Zeus made yet
+      another generation, the fifth"): 169a–169d have no address and are not
+      harvested; see `search`.
+
+  - id: wd15
+    work: works-and-days
+    passage: "180–181"
+    volume: hesiod-hymns
+    pages: [73]
+    topics: [myth]
+    story: ages-of-man
+    says: >-
+      Zeus will destroy this race of mortal men also, when they come to have
+      grey hair on the temples at their birth.
+    quotes:
+      - text: "And Zeus will destroy this race of mortal men also when they come to have grey hair on the temples at their birth"
+        page: 73
+    names: [Zeus]
+    note: "\"This race\" is the present one, \"a race of iron\" (176, scan page 71)."
+
+  - id: wd16
+    work: works-and-days
+    passage: "225–229"
+    volume: hesiod-hymns
+    pages: [75, 77]
+    topics: [domains, names]
+    says: >-
+      Where men give straight judgements to strangers and to the men of the
+      land and do not go aside from what is just, the city flourishes; Peace
+      is abroad in their land, and all-seeing Zeus never decrees cruel war
+      against them.
+    quotes:
+      - text: "But they who give straight judgements to strangers and to the men of the land, and go not aside from what is just, their city flourishes, and the people"
+        page: 75
+      - text: "prosper in it: Peace, the nurse of children, is abroad in their land, and all-seeing Zeus never decrees cruel war against them"
+        page: 77
+    names: [all-seeing Zeus, Peace]
+
+  - id: wd17
+    work: works-and-days
+    passage: "238–247"
+    volume: hesiod-hymns
+    pages: [77]
+    topics: [domains, names]
+    says: >-
+      For those who practise violence and cruel deeds far-seeing Zeus, the son
+      of Cronos, ordains a punishment. Often a whole city suffers for one bad
+      man: the son of Cronos lays famine and plague upon the people, so that
+      the men perish, the women bear no children and the houses become few,
+      through the contriving of Olympian Zeus. At another time the son of
+      Cronos destroys their army or their walls, or their ships on the sea.
+    quotes:
+      - text: "But for those who practise violence and cruel deeds far-seeing Zeus, the son of Cronos, ordains a punishment"
+        page: 77
+      - text: "the son of Cronos lays great trouble upon the people, famine and plague together"
+        page: 77
+      - text: "through the contriving of Olympian Zeus. And again, at another time, the son of Cronos either destroys their wide army, or their walls, or else makes an end of their ships on the sea"
+        page: 77
+    names: ["far-seeing Zeus, the son of Cronos", the son of Cronos, Olympian Zeus]
+
+  - id: wd18
+    work: works-and-days
+    passage: "252–255"
+    volume: hesiod-hymns
+    pages: [77]
+    topics: [other]
+    says: >-
+      Upon the earth Zeus has thrice ten thousand spirits, watchers of mortal
+      men, who keep watch on judgements and deeds of wrong as they roam,
+      clothed in mist, all over the earth.
+    quotes:
+      - text: "For upon the bounteous earth Zeus has thrice ten thousand spirits, watchers of mortal men, and these keep watch on judgements and deeds of wrong as they roam, clothed in mist, all over the earth"
+        page: 77
+    names: [Zeus]
+
+  - id: wd19
+    work: works-and-days
+    passage: "256–262"
+    volume: hesiod-hymns
+    pages: [79]
+    topics: [children, domains]
+    says: >-
+      Justice is a virgin, the daughter of Zeus, honoured among the gods who
+      dwell on Olympus. Whenever anyone hurts her with lying slander, she sits
+      beside her father, Zeus the son of Cronos, and tells him of men's wicked
+      heart, until the people pay for the folly of their princes who give
+      crooked sentence.
+    quotes:
+      - text: "there is virgin Justice, the daughter of Zeus, who is honoured and reverenced among the gods who"
+        page: 79
+      - text: "with lying slander, she sits beside her father, Zeus the son of Cronos, and tells him of men’s wicked heart, until the people pay for the mad folly of their princes"
+        page: 79
+    names: [Zeus, Zeus the son of Cronos, Justice]
+
+  - id: wd20
+    work: works-and-days
+    passage: "267–269"
+    volume: hesiod-hymns
+    pages: [79]
+    topics: [domains]
+    says: >-
+      The eye of Zeus, seeing all and understanding all, beholds these things
+      too, if he will, and does not fail to mark what sort of justice the city
+      keeps within it.
+    quotes:
+      - text: "The eye of Zeus, seeing all and understanding all, beholds these things too, if so he will, and fails not to mark what sort of justice is this that the city keeps within it"
+        page: 79
+    names: [Zeus]
+
+  - id: wd21
+    work: works-and-days
+    passage: "276–281"
+    volume: hesiod-hymns
+    pages: [79, 81]
+    topics: [domains]
+    says: >-
+      The son of Cronos has ordained this law for men: fishes, beasts and
+      winged fowls devour one another, for right is not in them; but to
+      mankind he gave right. To whoever knows the right and is ready to speak
+      it, far-seeing Zeus gives prosperity.
+    quotes:
+      - text: "For the son of Cronos has ordained this law for men, that fishes and beasts and winged fowls should devour one another, for right is not in them; but to mankind he gave right which"
+        page: 79
+      - text: "and is ready to speak it, far-seeing Zeus gives him"
+        page: 81
+      - text: "prosperity ; but whoever deliberately lies in his"
+        page: 81
+    names: [the son of Cronos, far-seeing Zeus]
+
+  - id: wd22
+    work: works-and-days
+    passage: "327–334"
+    volume: hesiod-hymns
+    pages: [83]
+    topics: [domains]
+    says: >-
+      With the man who does wrong to a suppliant or a guest, who goes up to
+      his brother's bed and lies with his wife, who offends against fatherless
+      children, or who abuses his old father with harsh words, Zeus himself is
+      angry, and at the last he lays on him a heavy requital for his evil
+      doing.
+    quotes:
+      - text: "Alike with him who does wrong to a suppliant or a guest"
+        page: 83
+      - text: "truly Zeus himself is angry, and at the last lays on him a heavy requittal for his evil doing"
+        page: 83
+    names: [Zeus]
+
+  - id: wd23
+    work: works-and-days
+    passage: "414–416"
+    volume: hesiod-hymns
+    pages: [89]
+    topics: [domains, names]
+    says: >-
+      When the heat of the sun abates, almighty Zeus sends the autumn rains.
+    quotes:
+      - text: "When the piercing power and sultry heat of the sun abate, and almighty Zeus sends the autumn rains"
+        page: 89
+    names: [almighty Zeus]
+
+  - id: wd24
+    work: works-and-days
+    passage: "465–469"
+    volume: hesiod-hymns
+    pages: [93]
+    topics: [worship, names]
+    says: >-
+      When first beginning to plough, with the end of the plough-tail in hand,
+      the farmer is to pray to Zeus of the Earth and to pure Demeter to make
+      Demeter's holy grain sound and heavy.
+    quotes:
+      - text: "Pray to Zeus of the Earth and to pure Demeter to make Demeter’s holy grain sound and heavy, when first you begin: ploughing, when you hold in your hand the end of the plough-tail"
+        page: 93
+    names: [Zeus of the Earth, Demeter]
+    note: "The stored text has a stray colon after \"begin\"; the quote keeps it."
+
+  - id: wd25
+    work: works-and-days
+    passage: "473–474"
+    volume: hesiod-hymns
+    pages: [95]
+    topics: [names, domains]
+    says: >-
+      The corn-ears will bow to the ground with fullness if the Olympian
+      himself gives a good result at the last.
+    quotes:
+      - text: "ground with fullness if the Olympian himself gives a"
+        page: 95
+      - text: "good result at the last"
+        page: 95
+    names: [the Olympian]
+    note: >-
+      "The Olympian" stands alone here, without the name Zeus; the name map
+      of the source reads it as Zeus. Stray signs of the recognition cut the
+      sentence; the line before reads "corn-ears wall bow" for "will bow".
+
+  - id: wd26
+    work: works-and-days
+    passage: "483–490"
+    volume: hesiod-hymns
+    pages: [95]
+    topics: [domains, names]
+    says: >-
+      The will of Zeus who holds the aegis is different at different times,
+      and it is hard for mortal men to tell it. A man who ploughs late may
+      still do as well as the early plougher if, when the cuckoo first calls,
+      Zeus sends rain on the third day and does not cease until it rises
+      neither above an ox's hoof nor falls short of it.
+    quotes:
+      - text: "Yet the will of Zeus who holds the aegis is different at different times ; and it is hard for mortal men to tell it"
+        page: 95
+      - text: "if Zeus should send rain on the third day and not cease until"
+        page: 95
+    names: [Zeus who holds the aegis, Zeus]
+
+  - id: wd27
+    work: works-and-days
+    passage: "564–567"
+    volume: hesiod-hymns
+    pages: [101]
+    topics: [other]
+    says: >-
+      When Zeus has finished sixty wintry days after the solstice, the star
+      Arcturus rises at dusk.
+    quotes:
+      - text: "When Zeus has finished sixty wintry days after the solstice, then the star Arcturus"
+        page: 101
+    names: [Zeus]
+
+  - id: wd28
+    work: works-and-days
+    passage: "633–638"
+    volume: hesiod-hymns
+    pages: [105, 107]
+    topics: [other]
+    says: >-
+      The father of the poet and of Perses used to sail on shipboard because
+      he lacked a sufficient livelihood. He left Aeolian Cyme and fled, not
+      from riches, but from wretched poverty, which Zeus lays upon men.
+    quotes:
+      - text: "even as your father and mine, foolish Perses, used to sail on"
+        page: 105
+      - text: "he left Aeolian Cyme and fled, not from riches and substance, but from wretched"
+        page: 105
+      - text: "poverty which Zeus lays upon men"
+        page: 107
+    names: [Zeus]
+
+  - id: wd29
+    work: works-and-days
+    passage: "667–669"
+    volume: hesiod-hymns
+    pages: [109]
+    topics: [domains, names]
+    says: >-
+      In the sailing season the sea will not destroy the sailors, unless
+      Poseidon the Earth-Shaker be set upon it, or Zeus, the king of the
+      deathless gods, wish to slay them; for the issues of good and evil alike
+      are with them.
+    quotes:
+      - text: "Poseidon the Earth-Shaker be set upon it, or Zeus,"
+        page: 109
+      - text: "the king of the deathless gods, wish to slay them"
+        page: 109
+      - text: "for the issues of good and evil alike are with them"
+        page: 109
+    names: ["Zeus, the king of the deathless gods", Poseidon the Earth-Shaker]
+    note: >-
+      One sentence, quoted in three parts because of stray signs of the
+      recognition. Its opening ("Then you will not wreck your ship, nor will
+      the sea destroy the sailors, unless", 665–666) stands on scan page 107.
+
+  - id: wd30
+    work: works-and-days
+    passage: "724–726"
+    volume: hesiod-hymns
+    pages: [113]
+    topics: [worship]
+    says: >-
+      One must never pour a libation of wine to Zeus after dawn with unwashed
+      hands, nor to the other gods; otherwise they do not hear the prayers but
+      spit them back.
+    quotes:
+      - text: "Never pour a libation of sparkling wine to Zeus after dawn with unwashen hands, nor to others of the deathless gods ; else they do not hear your prayers but spit them back"
+        page: 113
+    names: [Zeus]
+
+  - id: wd31
+    work: works-and-days
+    passage: "765–769"
+    volume: hesiod-hymns
+    pages: [115]
+    topics: [other, names]
+    says: >-
+      The days come from Zeus, and a man should mark them and tell his slaves
+      of them: "these are days which come from Zeus the all-wise".
+    quotes:
+      - text: "Mark the days which come from Zeus, duly telling your slaves of them"
+        page: 115
+      - text: "For these are days which come from Zeus the all-wise, when men discern aright"
+        page: 115
+    names: [Zeus, Zeus the all-wise]
+    note: "The list of the days of the month follows (770–828); it names no day as a day of Zeus."
+
+silent:
+  - topic: festivals
+    how: >-
+      Both poems read whole: no festival of Zeus is named and none is dated.
+      The Works and Days speaks only of "a festival of the gods" in general
+      (scan page 113), and its list of days (765–828) gives no day to Zeus
+      beyond saying that the days come from him.
+  - topic: appearance
+    how: >-
+      Both poems read whole: nothing says how Zeus looks. The passages give
+      only what he holds (thunder, lightning, the thunderbolt), "his strong
+      hand", "the divine feet of the king", and the head from which he gives
+      birth to Tritogeneia.
