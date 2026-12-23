@@ -1,0 +1,632 @@
+{
+  "format": 1,
+  "source": "odyssey",
+  "languages": [
+    "en"
+  ],
+  "taggedOnly": true,
+  "note": "A. T. Murray's Loeb translation (1919) prints the Greek names: Zeus, Poseidon, Demeter, Athene, Apollo, Artemis, Ares, Aphrodite, Hephaestus, Hermes, Dionysus, Hades. Hera is \"Here\" in this translation (\"Hera\" once), which is also the adverb at the start of a sentence. Only pages tagged en are searched (taggedOnly): the Greek pages of odyssey-2 were recognised as noise and carry the tag und, and so does the index of proper names at the end of volume 2. Compound by-names are printed with a hyphen (\"earth-shaker\") and recorded with a space. The scan of odyssey-1 lacks printed pp. 309 and 310, so the English of book 9, lines 76 to 104, cannot be searched.",
+  "volumes": [
+    {
+      "id": "odyssey-1",
+      "content": "notes",
+      "pages": [
+        1,
+        24
+      ],
+      "note": "Title pages, introduction, bibliography."
+    },
+    {
+      "id": "odyssey-1",
+      "content": "text",
+      "pages": [
+        25,
+        487
+      ],
+      "note": "Books 1 to 12: the translation on the odd scan pages, with Murray's footnotes; the Greek on the even pages is not searched. The scan lacks printed pp. 309 and 310: the English of book 9, lines 76 to 104, is missing."
+    },
+    {
+      "id": "odyssey-1",
+      "content": "notes",
+      "pages": [
+        488,
+        496
+      ],
+      "note": "Publisher's lists."
+    },
+    {
+      "id": "odyssey-2",
+      "content": "notes",
+      "pages": [
+        1,
+        12
+      ],
+      "note": "Title pages."
+    },
+    {
+      "id": "odyssey-2",
+      "content": "text",
+      "pages": [
+        13,
+        455
+      ],
+      "note": "Books 13 to 24. The Greek pages of this volume were recognised as noise and are tagged und; they are not searched."
+    },
+    {
+      "id": "odyssey-2",
+      "content": "notes",
+      "pages": [
+        456,
+        472
+      ],
+      "note": "Index of proper names (scan pp. 457 to 466), tagged und and therefore not searched; publisher's lists."
+    }
+  ],
+  "gods": {
+    "greek/zeus": {
+      "forms": [
+        {
+          "form": "Zeus"
+        },
+        {
+          "form": "Zeus born",
+          "kind": "epithet",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "An epithet of a hero, not an act of the god; flagged so that the reader can pass over it. Always Odysseus."
+        },
+        {
+          "form": "fostered of Zeus",
+          "kind": "epithet",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "An epithet of a hero, not an act of the god; flagged so that the reader can pass over it. Said of kings (Menelaus and others)."
+        },
+        {
+          "form": "dear to Zeus",
+          "kind": "epithet",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "An epithet of a hero, not an act of the god; flagged so that the reader can pass over it. Once, of Achilles (book 24)."
+        },
+        {
+          "form": "son of Cronos",
+          "kind": "epithet",
+          "note": "Always Zeus."
+        },
+        {
+          "form": "counselling Cronos",
+          "kind": "epithet",
+          "note": "\"The son of crooked-counselling Cronos\" (book 21), cut after \"crooked-\" by a line end: Zeus."
+        },
+        {
+          "form": "Olympian",
+          "kind": "epithet",
+          "note": "\"The Olympian\" and the address \"Olympian\" are Zeus; also \"Olympian Zeus\"."
+        },
+        {
+          "form": "cloud gatherer",
+          "kind": "epithet",
+          "note": "After the name (\"Zeus, the cloud-gatherer\")."
+        },
+        {
+          "form": "father of gods and men",
+          "kind": "epithet",
+          "note": "Stands in place of the name."
+        },
+        {
+          "form": "god of the dark clouds",
+          "kind": "epithet",
+          "note": "Zeus, after \"son of Cronos\" and in Poseidon's address (book 13)."
+        },
+        {
+          "form": "lord of Here",
+          "kind": "epithet",
+          "note": "\"The loud-thundering lord of Here\": Zeus."
+        },
+        {
+          "form": "Father of us all",
+          "kind": "epithet",
+          "note": "Athene's address to Zeus."
+        }
+      ],
+      "known": [
+        {
+          "volume": "odyssey-1",
+          "page": 31,
+          "how": "The index of proper names (odyssey-2, scan pp. 457 to 466; read on the page images), Ἀθηναίη: \"pleads for Odysseus, i. 58 ff.\" She speaks to Zeus (\"Father of us all, thou son of Cronos\", \"Olympian\") and \"Zeus, the cloud-gatherer\" answers. The page was found by its running head (book and lines), not by a name."
+        },
+        {
+          "volume": "odyssey-2",
+          "page": 23,
+          "how": "The index of proper names (odyssey-2, scan pp. 457 to 466; read on the page images), Ποσειδάων: \"works vengeance on the ship of the Phaeacians, xiii. 128-164\". Poseidon first asks \"the purpose of Zeus\": \"Father Zeus …\". The page was found by its running head (book and lines), not by a name."
+        }
+      ],
+      "sample": {
+        "seed": 7,
+        "drawn": 5,
+        "confirmed": 5
+      }
+    },
+    "greek/hera": {
+      "forms": [
+        {
+          "form": "Here",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "Murray prints \"Here\" for the goddess in this translation (seven times, three of them in \"lord of Here\" for Zeus); the same word with a capital also opens sentences as the adverb (ten times)."
+        },
+        {
+          "form": "Hera",
+          "note": "Once (book 4: \"Hera saved him\")."
+        }
+      ],
+      "known": [
+        {
+          "volume": "odyssey-1",
+          "page": 451,
+          "how": "The index of proper names (odyssey-2, scan pp. 457 to 466; read on the page images), Ἥρη: xi. 604 (Hebe, daughter \"of great Zeus and of Here, of the golden sandals\"). The page was found by its running head (book and lines), not by a name."
+        },
+        {
+          "volume": "odyssey-1",
+          "page": 459,
+          "how": "The index of proper names (odyssey-2, scan pp. 457 to 466; read on the page images), Ἥρη: xii. 72 (the Argo: \"had not Here sent her through\"). The page was found by its running head (book and lines), not by a name."
+        },
+        {
+          "volume": "odyssey-2",
+          "page": 291,
+          "how": "The index of proper names (odyssey-2, scan pp. 457 to 466; read on the page images), Ἥρη: xx. 70 (the daughters of Pandareus: \"Here gave them beauty and wisdom\"). The page was found by its running head (book and lines), not by a name."
+        }
+      ],
+      "sample": {
+        "seed": 0,
+        "drawn": 18,
+        "confirmed": 8,
+        "note": "All 18 hits were read, not a draw. Eight name the goddess: \"Hera\" once (iv. 513) and \"Here\" seven times; these are exactly the seven places of the index (iv. 513; viii. 465; xi. 604; xii. 72; xv. 112, 180; xx. 70). The other ten \"Here\" are the adverb at the start of a sentence; the form stays flagged ambiguous."
+      }
+    },
+    "greek/poseidon": {
+      "forms": [
+        {
+          "form": "Poseidon"
+        },
+        {
+          "form": "earth shaker",
+          "kind": "epithet",
+          "case": "initial",
+          "note": "Stands alone often; written with a small or a capital letter."
+        },
+        {
+          "form": "earth enfolder",
+          "kind": "epithet",
+          "case": "initial",
+          "note": "Address and by-name."
+        },
+        {
+          "form": "Enfolder and Shaker of the earth",
+          "kind": "epithet",
+          "note": "Book 11, once."
+        },
+        {
+          "form": "Shaker of the Earth",
+          "kind": "epithet",
+          "note": "Book 13, once more."
+        },
+        {
+          "form": "dark haired god",
+          "kind": "epithet",
+          "note": "Poseidon in the prayer of Polyphemus (book 9)."
+        },
+        {
+          "form": "dark haired Earth shaker",
+          "kind": "epithet",
+          "note": "Book 3."
+        }
+      ],
+      "known": [
+        {
+          "volume": "odyssey-1",
+          "page": 215,
+          "how": "The index of proper names (odyssey-2, scan pp. 457 to 466; read on the page images), Ποσειδάων: \"wrecks the raft of Odysseus, v. 291 ff.\"; \"his return, v. 282\". He is only \"the glorious Earth-shaker\" on this page. The page was found by its running head (book and lines), not by a name."
+        },
+        {
+          "volume": "odyssey-2",
+          "page": 23,
+          "how": "The index of proper names (odyssey-2, scan pp. 457 to 466; read on the page images), Ποσειδάων: \"works vengeance on the ship of the Phaeacians, xiii. 128-164\". Here \"the Shaker of the Earth\". The page was found by its running head (book and lines), not by a name."
+        },
+        {
+          "volume": "odyssey-1",
+          "page": 31,
+          "how": "The index of proper names (odyssey-2, scan pp. 457 to 466; read on the page images), Ποσειδάων: \"his wrath against Odysseus, i. 20, 68 ff.\" The page was found by its running head (book and lines), not by a name."
+        }
+      ]
+    },
+    "greek/demeter": {
+      "forms": [
+        {
+          "form": "Demeter",
+          "note": "Once (book 5)."
+        }
+      ],
+      "known": [
+        {
+          "volume": "odyssey-1",
+          "page": 203,
+          "how": "The index of proper names (odyssey-2, scan pp. 457 to 466; read on the page images), Δημήτηρ: v. 125, the only place the index gives (Calypso's speech: Demeter and Iasion). The page was found by its running head (book and lines), not by a name."
+        }
+      ],
+      "sample": {
+        "seed": 0,
+        "drawn": 1,
+        "confirmed": 1,
+        "note": "The one hit was read; the index says it lists every occurrence and gives one place."
+      }
+    },
+    "greek/athena": {
+      "forms": [
+        {
+          "form": "Athene"
+        },
+        {
+          "form": "Pallas Athene",
+          "note": "\"Pallas\" never stands without \"Athene\"; recorded as one form so that the pair counts once."
+        },
+        {
+          "form": "Tritogeneia",
+          "kind": "epithet",
+          "note": "Book 3, once; Murray's footnote explains the name."
+        },
+        {
+          "form": "unwearied one",
+          "kind": "epithet",
+          "note": "Address to Athene, after \"child of Zeus who bears the aegis\"."
+        },
+        {
+          "form": "flashing eyed one",
+          "kind": "epithet",
+          "note": "Athene."
+        },
+        {
+          "form": "flashing eyed goddess",
+          "kind": "epithet",
+          "note": "Athene (book 3)."
+        },
+        {
+          "form": "flashing eyed maiden",
+          "kind": "epithet",
+          "note": "Athene (book 24)."
+        },
+        {
+          "form": "flashing eyed daughter",
+          "kind": "epithet",
+          "note": "\"The flashing-eyed daughter of the mighty sire\" (book 24)."
+        },
+        {
+          "form": "child of Zeus who bears the aegis",
+          "kind": "epithet",
+          "note": "The address to Athene."
+        },
+        {
+          "form": "child of aegisbearing Zeus",
+          "kind": "epithet",
+          "note": "The same address (book 6): \"child of aegis-bearing Zeus\", the compound cut at a line end."
+        },
+        {
+          "form": "daughter of great Zeus",
+          "kind": "epithet",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "Athene in book 6; the phrase could be said of another daughter."
+        },
+        {
+          "form": "daughter of Zeus",
+          "kind": "epithet",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "Athene most often; also Helen (book 4), the Muse, Aphrodite, Artemis and others."
+        },
+        {
+          "form": "daughters of Zeus",
+          "kind": "epithet",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "Nymphs, Prayers and other daughters; rarely with Athene."
+        }
+      ],
+      "ocr": {
+        "thené": "Athene"
+      },
+      "known": [
+        {
+          "volume": "odyssey-1",
+          "page": 31,
+          "how": "The index of proper names (odyssey-2, scan pp. 457 to 466; read on the page images), Ἀθηναίη: \"pleads for Odysseus, i. 58 ff.\" The page was found by its running head (book and lines), not by a name."
+        },
+        {
+          "volume": "odyssey-2",
+          "page": 223,
+          "how": "The index of proper names (odyssey-2, scan pp. 457 to 466; read on the page images), Ἀθηναίη: \"beautifies Penelope, xviii. 190 ff.\" The page was found by its running head (book and lines), not by a name."
+        }
+      ],
+      "sample": {
+        "seed": 7,
+        "drawn": 5,
+        "confirmed": 5
+      }
+    },
+    "greek/apollo": {
+      "forms": [
+        {
+          "form": "Apollo"
+        },
+        {
+          "form": "Phoebus Apollo",
+          "note": "\"Phoebus\" never stands alone here."
+        },
+        {
+          "form": "archer god",
+          "kind": "epithet",
+          "note": "\"Apollo, the archer god\"; also in a footnote."
+        },
+        {
+          "form": "famed archer",
+          "kind": "epithet",
+          "note": "\"The famed archer Apollo\", \"Apollo, the famed archer\"."
+        },
+        {
+          "form": "silver bow",
+          "kind": "epithet",
+          "note": "\"Apollo, of the silver bow\"; once without the name next to it (book 7)."
+        }
+      ],
+      "known": [
+        {
+          "volume": "odyssey-1",
+          "page": 287,
+          "how": "The index of proper names (odyssey-2, scan pp. 457 to 466; read on the page images), Ἀπόλλων: viii. 79 (the response of Phoebus Apollo at Pytho). The page was found by its running head (book and lines), not by a name."
+        },
+        {
+          "volume": "odyssey-1",
+          "page": 305,
+          "how": "The index of proper names (odyssey-2, scan pp. 457 to 466; read on the page images), Ἀπόλλων: viii. 323 (\"the lord Apollo, the archer god\" comes to the house of Hephaestus). The page was found by its running head (book and lines), not by a name."
+        },
+        {
+          "volume": "odyssey-2",
+          "page": 117,
+          "how": "The index of proper names (odyssey-2, scan pp. 457 to 466; read on the page images), Ἀπόλλων: xv. 410 (\"Apollo, of the silver bow, comes with Artemis\"). The page was found by its running head (book and lines), not by a name."
+        }
+      ]
+    },
+    "greek/artemis": {
+      "forms": [
+        {
+          "form": "Artemis"
+        },
+        {
+          "form": "keen sighted archer",
+          "kind": "epithet",
+          "note": "\"The keen-sighted archer goddess\" (book 11, the mother of Odysseus): Artemis, not named there."
+        }
+      ],
+      "known": [
+        {
+          "volume": "odyssey-1",
+          "page": 421,
+          "how": "The index of proper names (odyssey-2, scan pp. 457 to 466; read on the page images), Ἄρτεμις: xi. 172 (Odysseus asks his mother whether \"the archer, Artemis\" slew her). The page was found by its running head (book and lines), not by a name."
+        },
+        {
+          "volume": "odyssey-2",
+          "page": 291,
+          "how": "The index of proper names (odyssey-2, scan pp. 457 to 466; read on the page images), Ἄρτεμις: xx. 60, 61, 71 (Penelope's prayer to Artemis). The page was found by its running head (book and lines), not by a name."
+        },
+        {
+          "volume": "odyssey-2",
+          "page": 121,
+          "how": "The index of proper names (odyssey-2, scan pp. 457 to 466; read on the page images), Ἄρτεμις: xv. 478 (\"Artemis, the archer, smote the woman\"). The page was found by its running head (book and lines), not by a name."
+        }
+      ]
+    },
+    "greek/ares": {
+      "forms": [
+        {
+          "form": "Ares"
+        },
+        {
+          "form": "dear to Ares",
+          "kind": "epithet",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "An epithet of a hero, not an act of the god; flagged so that the reader can pass over it. Menelaus (book 15)."
+        }
+      ],
+      "known": [
+        {
+          "volume": "odyssey-1",
+          "page": 301,
+          "how": "The index of proper names (odyssey-2, scan pp. 457 to 466; read on the page images), Ἄρης: viii. 267, 276 (the song \"of the love of Ares and Aphrodite\"). The page was found by its running head (book and lines), not by a name."
+        },
+        {
+          "volume": "odyssey-1",
+          "page": 305,
+          "how": "The index of proper names (odyssey-2, scan pp. 457 to 466; read on the page images), Ἄρης: viii. 309 (Hephaestus calls the gods). The page was found by its running head (book and lines), not by a name."
+        },
+        {
+          "volume": "odyssey-1",
+          "page": 447,
+          "how": "The index of proper names (odyssey-2, scan pp. 457 to 466; read on the page images), Ἄρης: xi. 537 (\"Ares rages confusedly\"). The page was found by its running head (book and lines), not by a name."
+        }
+      ]
+    },
+    "greek/aphrodite": {
+      "forms": [
+        {
+          "form": "Aphrodite"
+        },
+        {
+          "form": "Cytherea",
+          "kind": "epithet",
+          "note": "Twice (books 8 and 18)."
+        }
+      ],
+      "known": [
+        {
+          "volume": "odyssey-1",
+          "page": 301,
+          "how": "The index of proper names (odyssey-2, scan pp. 457 to 466; read on the page images), Ἀφροδίτη: viii. 267. The page was found by its running head (book and lines), not by a name."
+        },
+        {
+          "volume": "odyssey-1",
+          "page": 309,
+          "how": "The index of proper names (odyssey-2, scan pp. 457 to 466; read on the page images), Ἀφροδίτη: viii. 362 (she \"went to Cyprus, to Paphos\"); the name is cut at the line end (\"Aphro-\" / \"dite\") and found joined. The page was found by its running head (book and lines), not by a name."
+        },
+        {
+          "volume": "odyssey-2",
+          "page": 291,
+          "how": "The index of proper names (odyssey-2, scan pp. 457 to 466; read on the page images), Ἀφροδίτη: xx. 68, 73 (she tends the daughters of Pandareus). The page was found by its running head (book and lines), not by a name."
+        }
+      ]
+    },
+    "greek/hephaestus": {
+      "forms": [
+        {
+          "form": "Hephaestus"
+        },
+        {
+          "form": "god of the two strong arms",
+          "kind": "epithet",
+          "note": "\"The famous god of the two strong arms\" (book 8); Murray's footnote: others render \"lame in both limbs\"."
+        }
+      ],
+      "known": [
+        {
+          "volume": "odyssey-1",
+          "page": 301,
+          "how": "The index of proper names (odyssey-2, scan pp. 457 to 466; read on the page images), Ἥφαιστος: viii. 268, 270, 272. The page was found by its running head (book and lines), not by a name."
+        },
+        {
+          "volume": "odyssey-1",
+          "page": 305,
+          "how": "The index of proper names (odyssey-2, scan pp. 457 to 466; read on the page images), Ἥφαιστος: viii. 327, 330. The page was found by its running head (book and lines), not by a name."
+        },
+        {
+          "volume": "odyssey-1",
+          "page": 263,
+          "how": "The index of proper names (odyssey-2, scan pp. 457 to 466; read on the page images), Ἥφαιστος: vii. 92 (the dogs \"which Hephaestus had fashioned\"). The page was found by its running head (book and lines), not by a name."
+        }
+      ]
+    },
+    "greek/hermes": {
+      "forms": [
+        {
+          "form": "Hermes"
+        },
+        {
+          "form": "Argeiphontes",
+          "kind": "epithet",
+          "note": "Stands alone (\"the messenger, Argeiphontes\", \"the strong Argeiphontes\")."
+        }
+      ],
+      "known": [
+        {
+          "volume": "odyssey-1",
+          "page": 197,
+          "how": "The index of proper names (odyssey-2, scan pp. 457 to 466; read on the page images), Ἑρμείας: v. 28, 29 (Zeus sends Hermes); Ἀργεϊφόντης: v. 43, 49. The page was found by its running head (book and lines), not by a name."
+        },
+        {
+          "volume": "odyssey-1",
+          "page": 387,
+          "how": "The index of proper names (odyssey-2, scan pp. 457 to 466; read on the page images), Ἑρμείας: x. 277 (\"Hermes, of the golden wand\" meets Odysseus). The page was found by its running head (book and lines), not by a name."
+        },
+        {
+          "volume": "odyssey-1",
+          "page": 305,
+          "how": "The index of proper names (odyssey-2, scan pp. 457 to 466; read on the page images), Ἑρμείας: viii. 323 (\"the helper Hermes came\"). The page was found by its running head (book and lines), not by a name."
+        }
+      ]
+    },
+    "greek/dionysus": {
+      "forms": [
+        {
+          "form": "Dionysus",
+          "note": "Twice (books 11 and 24)."
+        }
+      ],
+      "known": [
+        {
+          "volume": "odyssey-1",
+          "page": 431,
+          "how": "The index of proper names (odyssey-2, scan pp. 457 to 466; read on the page images), Διόνυσος: xi. 325 (Ariadne: \"the witness of Dionysus\"). The page was found by its running head (book and lines), not by a name."
+        }
+      ],
+      "sample": {
+        "seed": 0,
+        "drawn": 2,
+        "confirmed": 2,
+        "note": "Both hits were read; they are the two places of the index (xi. 325; xxiv. 74, the golden urn, \"the gift of Dionysus\")."
+      }
+    },
+    "greek/hades": {
+      "forms": [
+        {
+          "form": "Hades",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The god, and more often his realm named through him: \"the house of Hades\", \"to Hades\", \"in Hades\"."
+        }
+      ],
+      "known": [
+        {
+          "volume": "odyssey-1",
+          "page": 403,
+          "how": "The index of proper names (odyssey-2, scan pp. 457 to 466; read on the page images), Ἀΐδης: x. 491, 502, 512 (Circe sends Odysseus \"to the house of Hades and dread Persephone\"). The page was found by its running head (book and lines), not by a name."
+        },
+        {
+          "volume": "odyssey-1",
+          "page": 411,
+          "how": "The index of proper names (odyssey-2, scan pp. 457 to 466; read on the page images), Ἀΐδης: xi. 47 (prayer \"to mighty Hades and dread Persephone\"). The page was found by its running head (book and lines), not by a name."
+        }
+      ],
+      "sample": {
+        "seed": 7,
+        "drawn": 5,
+        "confirmed": 5,
+        "note": "Drawn from the 36 hits, all of which are flagged. Four are \"the house of Hades\" and one \"the hound of Hades\": the god named as the owner, the place meant. Two more hits were read at the known passages, where Hades is prayed to with Persephone. The form stays flagged ambiguous."
+      }
+    },
+    "greek/hestia": {
+      "absent": true,
+      "searched": [
+        "Hest",
+        "Histi",
+        "Vest"
+      ],
+      "note": "No word beginning so stands on the English pages. The hearth is sworn by as a thing: \"the hearth of noble Odysseus\" (four times), with a small letter."
+    }
+  },
+  "probes": [
+    {
+      "volume": "odyssey-1",
+      "page": 31,
+      "result": "Read in full (book 1, 44 to 69: Athene before Zeus). Every mention marked: Athene, \"Father of us all\", \"son of Cronos\", \"Olympian\", Zeus ×2, \"cloud-gatherer\", Poseidon, \"earth-enfolder\". No miss."
+    },
+    {
+      "volume": "odyssey-1",
+      "page": 305,
+      "result": "Read in full (book 8, 304 to 330: Hephaestus calls the gods). Every named mention marked: Zeus, Aphrodite, Ares, Poseidon and \"earth-enfolder\" (cut over two lines), Hermes, Apollo and \"archer god\", Hephaestus ×2. \"Daughter of Zeus\" here is Aphrodite and carries the ambiguous flag under Athene, as recorded. Not searched: \"her father\" (Zeus)."
+    },
+    {
+      "volume": "odyssey-2",
+      "page": 291,
+      "result": "Read in full (book 20, 52 to 79: Penelope's prayer). Every mention marked: Artemis ×3, Aphrodite ×2, Here (flagged), Athene, Zeus ×2. \"Daughter of Zeus\" is Artemis here (flagged under Athene). Not searched: \"the fair goddess\" (Athene, named on the page before)."
+    }
+  ]
+}

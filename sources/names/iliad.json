@@ -1,0 +1,888 @@
+{
+  "format": 1,
+  "source": "iliad",
+  "languages": [
+    "en"
+  ],
+  "note": "A. T. Murray's Loeb translation (1924-25) prints the Greek names: Zeus, Hera, Poseidon, Demeter, Athene, Apollo, Artemis, Ares, Aphrodite, Hephaestus, Hermes, Dionysus, Hades; no Roman names. Only the English pages are searched; the facing Greek pages (tagged grc) are not. Compound epithets are written with a hyphen (\"Zeus-born\", \"cloud-gatherer\") and recorded here with a space. Epithets of heroes that hold a god's name (\"Zeus-born\", \"dear to Ares\") are recorded and flagged ambiguous. The index of proper names at the end of volume 2 has Greek headwords and is badly recognised; its English glosses are searched as notes.",
+  "volumes": [
+    {
+      "id": "iliad-1",
+      "content": "notes",
+      "pages": [
+        1,
+        28
+      ],
+      "note": "Title pages, contents, introduction, bibliography."
+    },
+    {
+      "id": "iliad-1",
+      "content": "text",
+      "pages": [
+        29,
+        605
+      ],
+      "note": "Books 1 to 12: the translation on the odd scan pages, with Murray's few footnotes; the Greek on the even pages is not searched."
+    },
+    {
+      "id": "iliad-1",
+      "content": "notes",
+      "pages": [
+        606,
+        620
+      ],
+      "note": "Publisher's lists."
+    },
+    {
+      "id": "iliad-2",
+      "content": "notes",
+      "pages": [
+        0,
+        10
+      ],
+      "note": "Title pages, contents."
+    },
+    {
+      "id": "iliad-2",
+      "content": "text",
+      "pages": [
+        11,
+        633
+      ],
+      "note": "Books 13 to 24."
+    },
+    {
+      "id": "iliad-2",
+      "content": "notes",
+      "pages": [
+        634,
+        667
+      ],
+      "note": "Index of proper names (scan pp. 635 to 654; Greek headwords, English glosses, badly recognised), publisher's lists."
+    }
+  ],
+  "gods": {
+    "greek/zeus": {
+      "forms": [
+        {
+          "form": "Zeus"
+        },
+        {
+          "form": "Zeusborn",
+          "kind": "epithet",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "\"Zeus-born\" cut at a line end (book 9, of Odysseus): an epithet of a hero."
+        },
+        {
+          "form": "Zeus born",
+          "kind": "epithet",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "An epithet of a hero or a people, not an act of the god; flagged so that the reader can pass over it. Said of Odysseus, Aias, Patroclus, Eurypylus."
+        },
+        {
+          "form": "Zeus begotten",
+          "kind": "epithet",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "An epithet of a hero or a people, not an act of the god; flagged so that the reader can pass over it. Said of Achilles (book 21)."
+        },
+        {
+          "form": "Zeus nurtured",
+          "kind": "epithet",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "An epithet of a hero or a people, not an act of the god; flagged so that the reader can pass over it."
+        },
+        {
+          "form": "nurtured of Zeus",
+          "kind": "epithet",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "An epithet of a hero or a people, not an act of the god; flagged so that the reader can pass over it. Said of kings (Menelaus, Agamemnon, Achilles)."
+        },
+        {
+          "form": "fostered of Zeus",
+          "kind": "epithet",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "An epithet of a hero or a people, not an act of the god; flagged so that the reader can pass over it. Said of kings and warriors."
+        },
+        {
+          "form": "dear to Zeus",
+          "kind": "epithet",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "An epithet of a hero or a people, not an act of the god; flagged so that the reader can pass over it. Said of Hector, Achilles, the heralds."
+        },
+        {
+          "form": "peer of Zeus",
+          "kind": "epithet",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "An epithet of a hero or a people, not an act of the god; flagged so that the reader can pass over it. \"The peer of Zeus in counsel\": Odysseus, Priam."
+        },
+        {
+          "form": "Zeus of the nether world",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "Hades, not Zeus (book 9, the curse of Amyntor); listed under both gods."
+        },
+        {
+          "form": "son of Cronos",
+          "kind": "epithet",
+          "note": "Always Zeus in the singular; Poseidon is never so called here."
+        },
+        {
+          "form": "son of crooked counselling Cronos",
+          "kind": "epithet",
+          "note": "Zeus."
+        },
+        {
+          "form": "Cronos",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The father of Zeus, Poseidon, Hades and Hera. Recorded here because \"Cronos' son\" (Zeus, book 2, once) cannot be written as a form; the other hits outside \"son of Cronos\" are Cronos himself (\"begotten of Cronos\", \"below with Cronos\") or \"daughter of great Cronos\" (Hera)."
+        },
+        {
+          "form": "sons of Cronos",
+          "kind": "epithet",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "Zeus and Poseidon together (book 13, once); listed under both gods."
+        },
+        {
+          "form": "Olympian",
+          "kind": "epithet",
+          "note": "\"The Olympian\" alone is Zeus; also \"Olympian Zeus\", \"O Olympian god\". Once an adjective of another: \"an Olympian messenger\" (Iris, book 24)."
+        },
+        {
+          "form": "cloud gatherer",
+          "kind": "epithet",
+          "note": "Stands alone several times (\"spake to her the cloud-gatherer\")."
+        },
+        {
+          "form": "father of men and gods",
+          "kind": "epithet",
+          "note": "Stands in place of the name."
+        },
+        {
+          "form": "father of gods and men",
+          "kind": "epithet",
+          "note": "Once (book 20); missed by the first search, found by the probe of iliad-2 scan p. 385."
+        },
+        {
+          "form": "the Father",
+          "kind": "epithet",
+          "note": "With a capital and the article it is Zeus (\"the Father lifted on high his golden scales\")."
+        },
+        {
+          "form": "lord of the dark clouds",
+          "kind": "epithet",
+          "note": "Zeus."
+        },
+        {
+          "form": "lord of the dark cloud",
+          "kind": "epithet",
+          "note": "Zeus (once)."
+        },
+        {
+          "form": "lord of the lightning",
+          "kind": "epithet",
+          "note": "Zeus."
+        },
+        {
+          "form": "lord of the bright lightning",
+          "kind": "epithet",
+          "note": "Zeus."
+        },
+        {
+          "form": "lord of Hera",
+          "kind": "epithet",
+          "note": "\"The loud-thundering lord of Hera\": Zeus, in oaths and wishes."
+        }
+      ],
+      "known": [
+        {
+          "volume": "iliad-1",
+          "page": 67,
+          "how": "The index of proper names (iliad-2, scan pp. 635 to 654; read on the page images, the stored text of the index is badly recognised), Ζεύς: \"Thetis' prayer to him, i. 503 ff.\" The page was found by its running head (book and lines), not by a name."
+        },
+        {
+          "volume": "iliad-1",
+          "page": 69,
+          "how": "The index of proper names (iliad-2, scan pp. 635 to 654; read on the page images, the stored text of the index is badly recognised), Ζεύς: \"he nods assent, i. 528\". Here he is \"the son of Cronos\" and \"Zeus\". The page was found by its running head (book and lines), not by a name."
+        },
+        {
+          "volume": "iliad-2",
+          "page": 481,
+          "how": "The index of proper names (iliad-2, scan pp. 635 to 654; read on the page images, the stored text of the index is badly recognised), Ζεύς: \"weighs the fates of Hector and Achilles, xxii. 209 ff.\" Here he is only \"the Father\". The page was found by its running head (book and lines), not by a name."
+        }
+      ]
+    },
+    "greek/hera": {
+      "forms": [
+        {
+          "form": "Hera",
+          "note": "Also inside \"the loud-thundering lord of Hera\" (Zeus)."
+        },
+        {
+          "form": "daughter of great Cronos",
+          "kind": "epithet",
+          "note": "Hera, usually next to her name."
+        }
+      ],
+      "known": [
+        {
+          "volume": "iliad-2",
+          "page": 89,
+          "how": "The index of proper names (iliad-2, scan pp. 635 to 654; read on the page images, the stored text of the index is badly recognised), Ἥρη: \"beguiles Zeus, xiv. 153 ff.\" The page was found by its running head (book and lines), not by a name."
+        },
+        {
+          "volume": "iliad-1",
+          "page": 273,
+          "how": "The index of proper names (iliad-2, scan pp. 635 to 654; read on the page images, the stored text of the index is badly recognised), Ἥρη: \"with Athene enters the battle, v. 711 ff.\" The page was found by its running head (book and lines), not by a name."
+        },
+        {
+          "volume": "iliad-1",
+          "page": 391,
+          "how": "The index of proper names (iliad-2, scan pp. 635 to 654; read on the page images, the stored text of the index is badly recognised), Ἥρη: \"attempts to do so a second time but is forced to desist, viii. 350 ff.\" The page was found by its running head (book and lines), not by a name."
+        }
+      ]
+    },
+    "greek/poseidon": {
+      "forms": [
+        {
+          "form": "Poseidon"
+        },
+        {
+          "form": "Shaker of Earth",
+          "kind": "epithet",
+          "note": "Stands alone often (\"the Shaker of Earth\")."
+        },
+        {
+          "form": "Shaker",
+          "kind": "epithet",
+          "note": "The same by-name cut by a line end or damaged (\"Shaker of Karth\"); with a capital it is always Poseidon."
+        },
+        {
+          "form": "Enfolder of Earth",
+          "kind": "epithet",
+          "note": "\"The Enfolder of Earth\", book 13."
+        },
+        {
+          "form": "Earth Enfolder",
+          "kind": "epithet",
+          "note": "Address by Iris, book 15."
+        },
+        {
+          "form": "Enfolder",
+          "kind": "epithet",
+          "case": "initial",
+          "note": "\"The Enfolder and Shaker of Earth\"; with a capital always Poseidon."
+        },
+        {
+          "form": "dark haired god",
+          "kind": "epithet",
+          "note": "Poseidon (books 13, 15, 20)."
+        },
+        {
+          "form": "god that holdeth the earth",
+          "kind": "epithet",
+          "note": "Book 9: \"the god that holdeth the earth and shaketh it\"."
+        },
+        {
+          "form": "sons of Cronos",
+          "kind": "epithet",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "Zeus and Poseidon together (book 13, once); listed under both gods."
+        }
+      ],
+      "ocr": {
+        "Poscidon": "Poseidon"
+      },
+      "known": [
+        {
+          "volume": "iliad-2",
+          "page": 129,
+          "how": "The index of proper names (iliad-2, scan pp. 635 to 654; read on the page images, the stored text of the index is badly recognised), Ζεύς: \"through Iris bids Poseidon desist, xv. 174 ff.\" Iris addresses him \"O Earth-Enfolder, thou dark-haired god\". The page was found by its running head (book and lines), not by a name."
+        },
+        {
+          "volume": "iliad-2",
+          "page": 405,
+          "how": "The index of proper names (iliad-2, scan pp. 635 to 654; read on the page images, the stored text of the index is badly recognised), Αἰνείας: \"saved again by Poseidon, xx. 325\". The page was found by its running head (book and lines), not by a name."
+        },
+        {
+          "volume": "iliad-1",
+          "page": 59,
+          "how": "The index of proper names (iliad-2, scan pp. 635 to 654; read on the page images, the stored text of the index is badly recognised), Ποσειδάων: i. 400 (the gods who would have bound Zeus). The page was found by its running head (book and lines), not by a name."
+        }
+      ]
+    },
+    "greek/demeter": {
+      "forms": [
+        {
+          "form": "Demeter",
+          "note": "Twice \"the grain of Demeter\" (bread)."
+        }
+      ],
+      "known": [
+        {
+          "volume": "iliad-1",
+          "page": 257,
+          "how": "The index of proper names (iliad-2, scan pp. 635 to 654; read on the page images, the stored text of the index is badly recognised), Δημήτηρ: v. 500 (the winnowing simile). The page was found by its running head (book and lines), not by a name."
+        },
+        {
+          "volume": "iliad-2",
+          "page": 101,
+          "how": "The index of proper names (iliad-2, scan pp. 635 to 654; read on the page images, the stored text of the index is badly recognised), Δημήτηρ: xiv. 326 (Zeus's list of loves). The page was found by its running head (book and lines), not by a name."
+        },
+        {
+          "volume": "iliad-1",
+          "page": 129,
+          "how": "The index of proper names (iliad-2, scan pp. 635 to 654; read on the page images, the stored text of the index is badly recognised), Δημήτηρ: ii. 696 (the sanctuary at Pyrasus). The page was found by its running head (book and lines), not by a name."
+        }
+      ],
+      "sample": {
+        "seed": 0,
+        "drawn": 5,
+        "confirmed": 5,
+        "note": "All five hits were read, not a draw; they are the five places the index lists (ii. 696, v. 500, xiii. 322, xiv. 326, xxi. 76). Two are \"the grain of Demeter\"."
+      }
+    },
+    "greek/athena": {
+      "forms": [
+        {
+          "form": "Athene"
+        },
+        {
+          "form": "Pallas Athene",
+          "note": "\"Pallas\" never stands without \"Athene\" (29 times, four of them cut by a line end); recorded as one form so that the pair counts once."
+        },
+        {
+          "form": "Athena",
+          "note": "Three times: once in book 2, once in a footnote, once in the index."
+        },
+        {
+          "form": "Tritogeneia",
+          "kind": "epithet",
+          "note": "Athene (books 4 and 8; twice in all)."
+        },
+        {
+          "form": "unwearied one",
+          "kind": "epithet",
+          "note": "Address to Athene, after \"child of Zeus that beareth the aegis\"."
+        },
+        {
+          "form": "driver of the spoil",
+          "kind": "epithet",
+          "note": "Athene's by-name, mostly after her name."
+        },
+        {
+          "form": "flashing eyed maiden",
+          "kind": "epithet",
+          "note": "Athene (book 24)."
+        },
+        {
+          "form": "flashing eyed darling",
+          "kind": "epithet",
+          "note": "Athene of herself, quoting Zeus (book 8)."
+        },
+        {
+          "form": "child of Zeus that beareth the aegis",
+          "kind": "epithet",
+          "note": "The address to Athene."
+        },
+        {
+          "form": "daughter of Zeus that beareth the aegis",
+          "kind": "epithet",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "Athene; once Helen (book 3)."
+        },
+        {
+          "form": "daughter of great Zeus",
+          "kind": "epithet",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "Athene in the hits read; the phrase could be said of another daughter."
+        },
+        {
+          "form": "daughter of Zeus",
+          "kind": "epithet",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "Athene most often; also Aphrodite (books 3, 5, 23), Artemis, Ate (book 19) and a mortal's mother (book 20)."
+        }
+      ],
+      "ocr": {
+        "Tritogencia": "Tritogeneia",
+        "Alhene": "Athene"
+      },
+      "known": [
+        {
+          "volume": "iliad-1",
+          "page": 43,
+          "how": "The index of proper names (iliad-2, scan pp. 635 to 654; read on the page images, the stored text of the index is badly recognised), Ἀθηναίη: \"restrains Achilles, as he is about to slay Agamemnon, i. 194 ff.\" The page was found by its running head (book and lines), not by a name."
+        },
+        {
+          "volume": "iliad-1",
+          "page": 89,
+          "how": "The index of proper names (iliad-2, scan pp. 635 to 654; read on the page images, the stored text of the index is badly recognised), Ἀθηναίη: \"incites Odysseus to check the Greeks, as they rush for their ships, ii. 167 ff.\" The page was found by its running head (book and lines), not by a name."
+        },
+        {
+          "volume": "iliad-1",
+          "page": 281,
+          "how": "The index of proper names (iliad-2, scan pp. 635 to 654; read on the page images, the stored text of the index is badly recognised), Ἀθηναίη: \"mounts the car of Diomedes, v. 837\". The page was found by its running head (book and lines), not by a name."
+        }
+      ]
+    },
+    "greek/apollo": {
+      "forms": [
+        {
+          "form": "Apollo"
+        },
+        {
+          "form": "Phoebus Apollo",
+          "note": "Recorded as one form so that the pair counts once."
+        },
+        {
+          "form": "Phoebus",
+          "note": "\"Phoebus Apollo\" and alone."
+        },
+        {
+          "form": "son of Leto",
+          "kind": "epithet",
+          "note": "Apollo (books 1 and 16)."
+        },
+        {
+          "form": "Sminthian",
+          "kind": "epithet",
+          "note": "The address of Chryses, book 1; Murray's footnote explains the word."
+        },
+        {
+          "form": "smiteth afar",
+          "kind": "epithet",
+          "note": "\"Apollo, that smiteth afar\", \"the god that smiteth afar\"."
+        },
+        {
+          "form": "smitest afar",
+          "kind": "epithet",
+          "note": "Address."
+        },
+        {
+          "form": "worketh afar",
+          "kind": "epithet",
+          "note": "\"The god that worketh afar\", \"him that worketh afar\"."
+        },
+        {
+          "form": "workest afar",
+          "kind": "epithet",
+          "note": "Address."
+        },
+        {
+          "form": "silver bow",
+          "kind": "epithet",
+          "note": "\"Thou of the silver bow\", \"lord of the silver bow\", \"Apollo of the silver bow\"; twice the bow itself in his hands."
+        },
+        {
+          "form": "Archer god",
+          "kind": "epithet",
+          "note": "Murray's footnote on book 1."
+        },
+        {
+          "form": "Archer Phoebus Apollo",
+          "kind": "epithet",
+          "note": "Book 9, once. \"The Archer\" alone is not recorded: it would also match \"the Archer-goddess\" (Artemis) on the same pages."
+        },
+        {
+          "form": "O archer",
+          "kind": "epithet",
+          "note": "\"O archer Phoebus\" (books 15 and 20)."
+        }
+      ],
+      "ocr": {
+        "Phocbus": "Phoebus",
+        "Phocbus Apollo": "Phoebus Apollo",
+        "Phoebus Apollv": "Phoebus Apollo"
+      },
+      "known": [
+        {
+          "volume": "iliad-1",
+          "page": 247,
+          "how": "The index of proper names (iliad-2, scan pp. 635 to 654; read on the page images, the stored text of the index is badly recognised), Ἀπόλλων: \"saves Aeneas, v. 344\". The page was found by its running head (book and lines), not by a name."
+        },
+        {
+          "volume": "iliad-2",
+          "page": 413,
+          "how": "The index of proper names (iliad-2, scan pp. 635 to 654; read on the page images, the stored text of the index is badly recognised), Ἀπόλλων: \"saves Hector, xx. 443 f.\" The page was found by its running head (book and lines), not by a name."
+        },
+        {
+          "volume": "iliad-2",
+          "page": 617,
+          "how": "The index of proper names (iliad-2, scan pp. 635 to 654; read on the page images, the stored text of the index is badly recognised), Ἄρτεμις: xxiv. 606 (Niobe's children: \"the sons Apollo slew with shafts from his silver bow\"). The page was found by its running head (book and lines), not by a name."
+        }
+      ]
+    },
+    "greek/artemis": {
+      "forms": [
+        {
+          "form": "Artemis"
+        },
+        {
+          "form": "Archer goddess",
+          "kind": "epithet",
+          "note": "Artemis in the tale of Meleager (book 9); her name stands a few lines before."
+        },
+        {
+          "form": "archer queen",
+          "kind": "epithet",
+          "note": "Artemis, chidden by Hera (book 21)."
+        },
+        {
+          "form": "huntress",
+          "kind": "epithet",
+          "case": "initial",
+          "note": "\"The huntress of the golden arrows\", \"the fair-crowned huntress of the echoing chase\": Artemis."
+        },
+        {
+          "form": "queen of the wild beasts",
+          "kind": "epithet",
+          "note": "Artemis (book 21)."
+        }
+      ],
+      "known": [
+        {
+          "volume": "iliad-1",
+          "page": 225,
+          "how": "The index of proper names (iliad-2, scan pp. 635 to 654; read on the page images, the stored text of the index is badly recognised), Ἄρτεμις: v. 51, 53 (Scamandrius the hunter). The page was found by its running head (book and lines), not by a name."
+        },
+        {
+          "volume": "iliad-2",
+          "page": 617,
+          "how": "The index of proper names (iliad-2, scan pp. 635 to 654; read on the page images, the stored text of the index is badly recognised), Ἄρτεμις: xxiv. 606 (Niobe's children). The page was found by its running head (book and lines), not by a name."
+        },
+        {
+          "volume": "iliad-1",
+          "page": 447,
+          "how": "The index of proper names (iliad-2, scan pp. 635 to 654; read on the page images, the stored text of the index is badly recognised), Ἄρτεμις: ix. 533 (the boar of Calydon); she is also \"the Archer-goddess\" here. The page was found by its running head (book and lines), not by a name."
+        }
+      ]
+    },
+    "greek/ares": {
+      "forms": [
+        {
+          "form": "Ares",
+          "note": "The god; now and then his name stands for battle (\"the turmoil of Ares\", \"waken Ares\"). The hero epithets are separate forms."
+        },
+        {
+          "form": "dear to Ares",
+          "kind": "epithet",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "An epithet of a hero or a people, not an act of the god; flagged so that the reader can pass over it. Mostly Menelaus."
+        },
+        {
+          "form": "scion of Ares",
+          "kind": "epithet",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "An epithet of a hero or a people, not an act of the god; flagged so that the reader can pass over it."
+        },
+        {
+          "form": "peer of Ares",
+          "kind": "epithet",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "An epithet of a hero or a people, not an act of the god; flagged so that the reader can pass over it."
+        },
+        {
+          "form": "peers of Ares",
+          "kind": "epithet",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "An epithet of a hero or a people, not an act of the god; flagged so that the reader can pass over it."
+        },
+        {
+          "form": "peer of swift Ares",
+          "kind": "epithet",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "An epithet of a hero or a people, not an act of the god; flagged so that the reader can pass over it. Meriones."
+        },
+        {
+          "form": "peer of Enyalius",
+          "kind": "epithet",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "An epithet of a hero or a people, not an act of the god; flagged so that the reader can pass over it. Meriones."
+        },
+        {
+          "form": "squires of Ares",
+          "kind": "epithet",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "An epithet of a hero or a people, not an act of the god; flagged so that the reader can pass over it. The Danaans, the two Aiantes."
+        },
+        {
+          "form": "Enyalius",
+          "kind": "epithet",
+          "note": "The war god under his other name: \"peer of Enyalius\", \"son of Enyalius\", \"dread Enyalius\"."
+        }
+      ],
+      "known": [
+        {
+          "volume": "iliad-1",
+          "page": 283,
+          "how": "The index of proper names (iliad-2, scan pp. 635 to 654; read on the page images, the stored text of the index is badly recognised), Διομήδης: \"wounds Ares, v. 855 ff.\" The page was found by its running head (book and lines), not by a name."
+        },
+        {
+          "volume": "iliad-1",
+          "page": 249,
+          "how": "The index of proper names (iliad-2, scan pp. 635 to 654; read on the page images, the stored text of the index is badly recognised), Ἐφιάλτης: v. 385 (Otus and Ephialtes bind Ares; Dione's speech). The page was found by its running head (book and lines), not by a name."
+        }
+      ],
+      "sample": {
+        "seed": 7,
+        "drawn": 5,
+        "confirmed": 5,
+        "note": "Drawn before \"peer of swift Ares\" and \"peer of Enyalius\" were made forms of their own: all five name the war god, two of them inside these epithets of Meriones, which are now flagged."
+      }
+    },
+    "greek/aphrodite": {
+      "forms": [
+        {
+          "form": "Aphrodite"
+        },
+        {
+          "form": "Cypris",
+          "kind": "epithet",
+          "note": "Aphrodite, five times in book 5."
+        },
+        {
+          "form": "Aphro",
+          "flags": [
+            "ocr"
+          ],
+          "note": "\"Aphro-\" at a line end with stray signs after the hyphen (iliad-1 scan p. 249), so the two halves are not joined; found by the probe."
+        }
+      ],
+      "known": [
+        {
+          "volume": "iliad-1",
+          "page": 245,
+          "how": "The index of proper names (iliad-2, scan pp. 635 to 654; read on the page images, the stored text of the index is badly recognised), Διομήδης: \"wounds Aphrodite, v. 330 ff.\"; Κύπρις: v. 330. She is \"Cypris\" here. The page was found by its running head (book and lines), not by a name."
+        },
+        {
+          "volume": "iliad-1",
+          "page": 171,
+          "how": "The index of proper names (iliad-2, scan pp. 635 to 654; read on the page images, the stored text of the index is badly recognised), Ἀφροδίτη: iii. 374 (Aphrodite saves Alexander from Menelaus and snatches him away). The page was found by its running head (book and lines), not by a name."
+        },
+        {
+          "volume": "iliad-2",
+          "page": 91,
+          "how": "The index of proper names (iliad-2, scan pp. 635 to 654; read on the page images, the stored text of the index is badly recognised), Ἀφροδίτη: xiv. 188, 193 (Hera calls Aphrodite and Aphrodite answers). The page was found by its running head (book and lines), not by a name."
+        }
+      ]
+    },
+    "greek/hephaestus": {
+      "forms": [
+        {
+          "form": "Hephaestus",
+          "note": "Once \"the flame of Hephaestus\" (fire, book 2)."
+        },
+        {
+          "form": "god of the two strong arms",
+          "kind": "epithet",
+          "note": "\"The famed god of the two strong arms\": stands alone in book 18."
+        },
+        {
+          "form": "crook foot god",
+          "kind": "epithet",
+          "note": "Books 18 and 20."
+        },
+        {
+          "form": "famed craftsman",
+          "kind": "epithet",
+          "note": "Follows the name."
+        }
+      ],
+      "known": [
+        {
+          "volume": "iliad-1",
+          "page": 73,
+          "how": "The index of proper names (iliad-2, scan pp. 635 to 654; read on the page images, the stored text of the index is badly recognised), Ἥφαιστος: i. 571. The page was found by its running head (book and lines), not by a name."
+        },
+        {
+          "volume": "iliad-2",
+          "page": 333,
+          "how": "The index of proper names (iliad-2, scan pp. 635 to 654; read on the page images, the stored text of the index is badly recognised), Ἥφαιστος: \"fashions armour for Achilles, xviii. 462 ff.\" Here also \"the famous god of the two strong arms\". The page was found by its running head (book and lines), not by a name."
+        },
+        {
+          "volume": "iliad-2",
+          "page": 443,
+          "how": "The index of proper names (iliad-2, scan pp. 635 to 654; read on the page images, the stored text of the index is badly recognised), Ἥφαιστος: \"saves Achilles from being overwhelmed by the River, xxi. 331 ff.\" The page was found by its running head (book and lines), not by a name."
+        }
+      ]
+    },
+    "greek/hermes": {
+      "forms": [
+        {
+          "form": "Hermes"
+        },
+        {
+          "form": "Argeiphontes",
+          "kind": "epithet",
+          "note": "Stands alone (\"the messenger Argeiphontes\", \"the strong Argeiphontes\")."
+        }
+      ],
+      "ocr": {
+        "Argefphontes": "Argeiphontes"
+      },
+      "known": [
+        {
+          "volume": "iliad-1",
+          "page": 249,
+          "how": "The index of proper names (iliad-2, scan pp. 635 to 654; read on the page images, the stored text of the index is badly recognised), Ἑρμείας: v. 390 (he steals Ares out of the jar). The page was found by its running head (book and lines), not by a name."
+        },
+        {
+          "volume": "iliad-2",
+          "page": 189,
+          "how": "The index of proper names (iliad-2, scan pp. 635 to 654; read on the page images, the stored text of the index is badly recognised), Ἑρμείας: xvi. 185 (\"Hermes the helper, and she gave him a goodly son\"). The page was found by its running head (book and lines), not by a name."
+        }
+      ],
+      "sample": {
+        "seed": 7,
+        "drawn": 5,
+        "confirmed": 5
+      }
+    },
+    "greek/dionysus": {
+      "forms": [
+        {
+          "form": "Dionysus"
+        }
+      ],
+      "known": [
+        {
+          "volume": "iliad-1",
+          "page": 297,
+          "how": "The index of proper names (iliad-2, scan pp. 635 to 654; read on the page images, the stored text of the index is badly recognised), Διώνυσος: vi. 132, 135 (Lycurgus and the nurses of Dionysus). The page was found by its running head (book and lines), not by a name."
+        },
+        {
+          "volume": "iliad-2",
+          "page": 101,
+          "how": "The index of proper names (iliad-2, scan pp. 635 to 654; read on the page images, the stored text of the index is badly recognised), Διώνυσος: xiv. 325 (Semele bare Dionysus). The page was found by its running head (book and lines), not by a name."
+        }
+      ],
+      "sample": {
+        "seed": 0,
+        "drawn": 3,
+        "confirmed": 3,
+        "note": "All three hits were read; they are the three places the index lists."
+      }
+    },
+    "greek/hades": {
+      "forms": [
+        {
+          "form": "Hades",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The god, and far more often his realm named through him: \"the house of Hades\", \"the gates of Hades\", \"to Hades\", \"in Hades\"."
+        },
+        {
+          "form": "Aidoneus",
+          "note": "Twice (books 5 and 20)."
+        },
+        {
+          "form": "Zeus of the nether world",
+          "kind": "epithet",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "Hades (book 9, the curse of Amyntor); listed under both gods."
+        }
+      ],
+      "known": [
+        {
+          "volume": "iliad-1",
+          "page": 249,
+          "how": "The index of proper names (iliad-2, scan pp. 635 to 654; read on the page images, the stored text of the index is badly recognised), Ἀΐδης: v. 395 (Hades wounded by the son of Amphitryon). The page was found by its running head (book and lines), not by a name."
+        },
+        {
+          "volume": "iliad-2",
+          "page": 131,
+          "how": "The index of proper names (iliad-2, scan pp. 635 to 654; read on the page images, the stored text of the index is badly recognised), Ἀΐδης: xv. 188, 191 (the three sons of Cronos share the world). The page was found by its running head (book and lines), not by a name."
+        },
+        {
+          "volume": "iliad-1",
+          "page": 235,
+          "how": "The index of proper names (iliad-2, scan pp. 635 to 654; read on the page images, the stored text of the index is badly recognised), Ἀϊδωνεύς: v. 190. The page was found by its running head (book and lines), not by a name."
+        }
+      ],
+      "sample": {
+        "seed": 0,
+        "drawn": 49,
+        "confirmed": 49,
+        "note": "All 46 lines with \"Hades\" were read as a list. The god as a person is plain in about ten (the arrow of Heracles, the lot of the three brothers, \"calling upon Hades and dread Persephone\", \"Hades, I ween, is not to be soothed\", \"the hound of loathed Hades\", \"Hades of the goodly steeds\", \"Hades the Warder\"); the rest are \"the house of Hades\", \"the gates of Hades\", \"to Hades\", \"in Hades\". All stay flagged ambiguous. Both \"Aidoneus\" and the one \"Zeus of the nether world\" were read."
+      }
+    },
+    "greek/hestia": {
+      "absent": true,
+      "searched": [
+        "Hest",
+        "Histi",
+        "Vest"
+      ],
+      "otherWords": [
+        {
+          "word": "Histiaea",
+          "note": "A town of Euboea in the Catalogue of Ships (book 2)."
+        }
+      ],
+      "note": "No word beginning so stands in the two volumes; the index of proper names has no entry Ἑστίη (read on the page image of iliad-2 scan p. 642, where it would stand). \"hearth\" occurs only in \"hearthless\" (book 9) and in a footnote on the word for watch-fires."
+    }
+  },
+  "probes": [
+    {
+      "volume": "iliad-1",
+      "page": 73,
+      "result": "Read in full (book 1, 565 to 592: Hephaestus speaks). All named mentions marked: Hera ×2, Zeus ×2, Hephaestus, \"famed craftsman\", \"the Olympian\" ×3, \"lord of the lightning\". Not searched: \"the father\" (small letter, of Zeus, named on the same line)."
+    },
+    {
+      "volume": "iliad-1",
+      "page": 249,
+      "result": "Read in full (book 5, 369 to 396: Dione's speech). Marked: Aphrodite, Ares ×3, Hermes, Hera, Hades, Zeus. Missed at first: \"Aphro->«/\" + \"dite\" (the name cut at a line end, with stray signs); the half was added as a recognition form."
+    },
+    {
+      "volume": "iliad-2",
+      "page": 385,
+      "result": "Read in full (book 20, 46 to 72: the gods go to battle). Marked: Ares, \"peer of Ares\", Athene ×2, Poseidon ×3, \"Shaker of Earth\", Aidoneus, Phoebus Apollo, Enyalius, Hera, \"huntress\", Artemis, \"smiteth afar\". Missed at first: \"the father of gods and men\" (Zeus, not named on the page; only \"father of men and gods\" had been recorded); added. \"Olympians\" (all the gods) is rightly not marked."
+    }
+  ]
+}

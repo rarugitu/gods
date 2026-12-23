@@ -1,0 +1,522 @@
+{
+  "format": 1,
+  "source": "apollodorus",
+  "languages": [
+    "en"
+  ],
+  "note": "J. G. Frazer's Loeb translation (1921) prints the Greek names: Zeus, Hera, Poseidon, Demeter, Athena, Apollo, Artemis, Ares, Aphrodite, Hephaestus, Hermes, Dionysus, Hestia; the god of the dead is Pluto, and Hades is mostly his realm. The hero is Hercules. By-names are rare in this prose. Frazer's footnotes fill half of most pages and continue under the Greek on the even pages (tagged mixed, searched); they add Roman names in brackets (\"Vulcan (Hephaestus)\") and many titles of books. The Greek pages (grc) are not searched. The index at the end of volume 2 is in English and is searched as notes.",
+  "volumes": [
+    {
+      "id": "apollodorus-1",
+      "content": "notes",
+      "pages": [
+        1,
+        64
+      ],
+      "note": "Title pages, Frazer's introduction (scan pp. 13 to 47) and his summary of the Library (scan pp. 49 to 62)."
+    },
+    {
+      "id": "apollodorus-1",
+      "content": "text",
+      "pages": [
+        65,
+        469
+      ],
+      "note": "The Library, book I to book III, chapter 9: the translation on the odd scan pages, the Greek on the even ones. Frazer's long footnotes stand under the translation and run on under the Greek; an even page with a few lines of Greek and a long English note is tagged mixed and is searched. So a hit in this range is either Apollodorus's text (upper part of an odd page) or Frazer's note (lower part of an odd page, and every hit on an even page): the page ranges cannot tell them apart."
+    },
+    {
+      "id": "apollodorus-1",
+      "content": "notes",
+      "pages": [
+        470,
+        474
+      ],
+      "note": "Printer's line and end leaves."
+    },
+    {
+      "id": "apollodorus-2",
+      "content": "notes",
+      "pages": [
+        1,
+        12
+      ],
+      "note": "Title pages and contents."
+    },
+    {
+      "id": "apollodorus-2",
+      "content": "text",
+      "pages": [
+        13,
+        319
+      ],
+      "note": "The Library, book III from chapter 10, and the Epitome (from scan p. 141): translation on the odd pages, Greek on the even ones, with Frazer's footnotes on both, as in volume 1."
+    },
+    {
+      "id": "apollodorus-2",
+      "content": "notes",
+      "pages": [
+        320,
+        564
+      ],
+      "note": "Frazer's appendix of thirteen essays (scan pp. 321 to 467), the index (scan pp. 469 to 558; most of its pages are tagged und and are searched) and the end leaves."
+    }
+  ],
+  "gods": {
+    "greek/zeus": {
+      "forms": [
+        {
+          "form": "Zeus"
+        },
+        {
+          "form": "Jupiter",
+          "note": "Only in Frazer's notes, where he retells Latin writers. \"Jupiter (Zeus) begat Hercules\"; also in the title of Lucian's \"Jupiter Tragoedus\". \"The mighty Jove\" stands once in the appendix and is not recorded: the tolerant search takes every \"love\" for it."
+        }
+      ],
+      "known": [
+        {
+          "volume": "apollodorus-1",
+          "page": 71,
+          "how": "Frazer's summary of the Library (volume 1, scan pp. 49 to 62), located by the running head of the page: \"The children of Cronus and Rhea, the birth of Zeus, i. 5-7\" (running head I. i. 4-7). Rhea \"was big with Zeus, and brought him forth in a cave of Dicte\"."
+        },
+        {
+          "volume": "apollodorus-1",
+          "page": 75,
+          "how": "Summary: \"Zeus conquers the Titans and divides the kingdom with his brothers, ii. 1\". \"To Zeus was allotted the dominion of the sky\"."
+        },
+        {
+          "volume": "apollodorus-2",
+          "page": 185,
+          "how": "Summary: the apple of Strife \"awarded by Paris to Aphrodite\" (Epitome iii. 2). \"Zeus commanded Hermes to lead them to Alexander on Ida\"."
+        }
+      ]
+    },
+    "greek/hera": {
+      "forms": [
+        {
+          "form": "Hera",
+          "note": "\"Here\" with a capital is only the adverb (\"Here Apollodorus departs from...\")."
+        },
+        {
+          "form": "Juno",
+          "note": "Only in Frazer's notes, where he retells Latin writers. \"Hera (Juno)\", \"Juno Lucina\"."
+        }
+      ],
+      "known": [
+        {
+          "volume": "apollodorus-1",
+          "page": 71,
+          "how": "Summary: \"The children of Cronus and Rhea, i. 5-7\". Cronus swallowed \"Demeter and Hera\"."
+        },
+        {
+          "volume": "apollodorus-1",
+          "page": 79,
+          "how": "Summary: \"Children of Zeus by Hera, Themis, Dione..., iii. 1\" (running head I. ii. 6-iii. 1)."
+        },
+        {
+          "volume": "apollodorus-2",
+          "page": 185,
+          "how": "Summary: the judgment of Paris (Epitome iii. 2). \"Hera said that if she were preferred to all women, she would give him the kingdom over all men\"."
+        }
+      ]
+    },
+    "greek/poseidon": {
+      "forms": [
+        {
+          "form": "Poseidon",
+          "note": "Frazer's notes also say \"the sea-god\"; that is said of Nereus, Proteus and Palaemon too and is not recorded."
+        },
+        {
+          "form": "Poseidontwin",
+          "flags": [
+            "ocr"
+          ],
+          "note": "\"Poseidon twin sons\" with the space lost (volume 1, scan p. 201)."
+        },
+        {
+          "form": "Neptune",
+          "note": "Only in Frazer's notes, where he retells Latin writers. \"Poseidon (Neptune)\"."
+        },
+        {
+          "form": "oseidon",
+          "flags": [
+            "ocr"
+          ],
+          "note": "\"Poseidon\" with the first letter lost, once in the index (volume 2, scan p. 476)."
+        }
+      ],
+      "known": [
+        {
+          "volume": "apollodorus-1",
+          "page": 71,
+          "how": "Summary: \"The children of Cronus and Rhea, i. 5-7\". \"After them Pluto and Poseidon\"."
+        },
+        {
+          "volume": "apollodorus-1",
+          "page": 99,
+          "how": "Summary: \"Children of Poseidon and Amphitrite, iv. 6\" (running head I. iv. 5-v. 1). \"Poseidon wedded Amphitrite\"."
+        },
+        {
+          "volume": "apollodorus-2",
+          "page": 91,
+          "how": "Summary: \"Contest between Athena and Poseidon\" for Attica (III. xiv. 1)."
+        }
+      ]
+    },
+    "greek/demeter": {
+      "forms": [
+        {
+          "form": "Demeter"
+        }
+      ],
+      "known": [
+        {
+          "volume": "apollodorus-1",
+          "page": 99,
+          "how": "Summary: \"Pluto carries off Persephone. Demeter comes to Eleusis, v\". \"Demeter went about seeking her all over the earth\"."
+        },
+        {
+          "volume": "apollodorus-1",
+          "page": 103,
+          "how": "Summary: the same chapter (I. v), \"Persephone remains with Pluto\"."
+        },
+        {
+          "volume": "apollodorus-1",
+          "page": 71,
+          "how": "Summary: \"The children of Cronus and Rhea, i. 5-7\". \"Hestia he swallowed, then Demeter and Hera\"."
+        }
+      ]
+    },
+    "greek/athena": {
+      "forms": [
+        {
+          "form": "Athena"
+        },
+        {
+          "form": "Pallas Athena",
+          "note": "Once, in a note."
+        },
+        {
+          "form": "Pallas",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "Athena in Frazer's notes (\"the antique image of Pallas\", \"The Baths of Pallas\", \"Pallas (Athena)\"). In Apollodorus's text Pallas is a son of Crius, a giant flayed by Athena, a daughter of Triton, a son of Lycaon and a son of Pandion (all five in the index)."
+        },
+        {
+          "form": "Minerva",
+          "note": "Only in Frazer's notes, where he retells Latin writers. \"Minerva (Athena)\"."
+        }
+      ],
+      "known": [
+        {
+          "volume": "apollodorus-1",
+          "page": 89,
+          "how": "Summary: \"The birth of Athena, iii. 6\" (running head I. iii. 6-iv. 1). \"Athena, fully armed, leaped up from the top of his head\"."
+        },
+        {
+          "volume": "apollodorus-2",
+          "page": 91,
+          "how": "Summary: \"Contest between Athena and Poseidon\" (III. xiv. 1)."
+        },
+        {
+          "volume": "apollodorus-2",
+          "page": 185,
+          "how": "Summary: the judgment of Paris (Epitome iii. 2). \"Athena promised victory in war\"."
+        }
+      ]
+    },
+    "greek/apollo": {
+      "forms": [
+        {
+          "form": "Apollo"
+        },
+        {
+          "form": "Phoebus",
+          "note": "Once, in a note that retells an inscription of Epidaurus: \"Phoebus of the golden bow\"."
+        }
+      ],
+      "known": [
+        {
+          "volume": "apollodorus-1",
+          "page": 89,
+          "how": "Summary: \"Latona, the birth of Artemis and Apollo. Apollo slays the Python, iv. 1\"."
+        },
+        {
+          "volume": "apollodorus-1",
+          "page": 91,
+          "how": "Summary: the same chapter (running head I. iv. 1)."
+        },
+        {
+          "volume": "apollodorus-2",
+          "page": 17,
+          "how": "Summary: \"Hermes, son of Maia, his youthful exploits\" (III. x. 2): he steals the kine of Apollo."
+        }
+      ]
+    },
+    "greek/artemis": {
+      "forms": [
+        {
+          "form": "Artemis"
+        },
+        {
+          "form": "Diana",
+          "note": "Only in Frazer's notes, where he retells Latin writers. Callimachus's \"Hymn to Diana\"; \"the priesthood of Diana\" at Nemi."
+        }
+      ],
+      "known": [
+        {
+          "volume": "apollodorus-1",
+          "page": 89,
+          "how": "Summary: \"the birth of Artemis and Apollo, iv. 1\"."
+        },
+        {
+          "volume": "apollodorus-1",
+          "page": 97,
+          "how": "Summary: \"Artemis slays Orion, iv. 3-5\". Orion was killed \"for challenging Artemis to a match at quoits\" or \"shot by Artemis\". The page was read in full."
+        },
+        {
+          "volume": "apollodorus-2",
+          "page": 203,
+          "how": "Summary: Iphigenia to be sacrificed to \"Artemis at Aulis and transported by the goddess\" (Epitome iii. 21-22). \"Artemis carried her off to the Taurians\"."
+        }
+      ]
+    },
+    "greek/ares": {
+      "forms": [
+        {
+          "form": "Ares"
+        },
+        {
+          "form": "Mars",
+          "note": "Only in Frazer's notes, where he retells Latin writers. \"Mars (Ares)\"."
+        }
+      ],
+      "known": [
+        {
+          "volume": "apollodorus-1",
+          "page": 381,
+          "how": "Summary: Cadmus kills \"the dragon of Ares\" (III. iv. 1). \"The spring of Ares\", guarded by a dragon \"which some said was the offspring of Ares\"."
+        },
+        {
+          "volume": "apollodorus-2",
+          "page": 93,
+          "how": "Summary: \"trial and acquittal of Ares at the Areopagus\" (III. xiv. 2). \"Ares was tried in the Areopagus before the twelve gods\"."
+        },
+        {
+          "volume": "apollodorus-1",
+          "page": 97,
+          "how": "Read in full (probe): Aphrodite \"had bedded with Ares\"."
+        }
+      ]
+    },
+    "greek/aphrodite": {
+      "forms": [
+        {
+          "form": "Aphrodite"
+        }
+      ],
+      "known": [
+        {
+          "volume": "apollodorus-2",
+          "page": 99,
+          "how": "Summary: \"Adonis, son of Cinyras, loved by Aphrodite\" (III. xiv. 4). \"The wrath of Aphrodite\"; \"Aphrodite hid [him] in a chest\"."
+        },
+        {
+          "volume": "apollodorus-2",
+          "page": 185,
+          "how": "Summary: the apple \"awarded by Paris to Aphrodite\" (Epitome iii. 2). \"He decided in favour of Aphrodite\". The page was read in full."
+        },
+        {
+          "volume": "apollodorus-1",
+          "page": 97,
+          "how": "Read in full (probe): \"Aphrodite caused Dawn to be perpetually in love\"."
+        }
+      ]
+    },
+    "greek/hephaestus": {
+      "forms": [
+        {
+          "form": "Hephaestus"
+        },
+        {
+          "form": "Vulcan",
+          "note": "Only in Frazer's notes, where he retells Latin writers. \"Vulcan (Hephaestus)\"."
+        }
+      ],
+      "known": [
+        {
+          "volume": "apollodorus-1",
+          "page": 87,
+          "how": "Summary: \"Hephaestus, iii. 5\" (running head I. iii. 5-6). \"Hephaestus fell on Lemnos and was lamed of his legs\"."
+        },
+        {
+          "volume": "apollodorus-2",
+          "page": 101,
+          "how": "Summary: \"Erichthonius, son of Hephaestus by Atthis or Athena\" (III. xiv. 6)."
+        },
+        {
+          "volume": "apollodorus-1",
+          "page": 97,
+          "how": "Read in full (probe): \"the smithy of Hephaestus\"."
+        }
+      ]
+    },
+    "greek/hermes": {
+      "forms": [
+        {
+          "form": "Hermes"
+        },
+        {
+          "form": "Argiphontes",
+          "kind": "epithet",
+          "note": "Library II. i. 3: Hermes killed Argus, \"whence he was called Argiphontes\"; also in the index."
+        },
+        {
+          "form": "Mercury",
+          "note": "Once, in a note: \"Hermes (Mercury)\"."
+        }
+      ],
+      "known": [
+        {
+          "volume": "apollodorus-2",
+          "page": 17,
+          "how": "Summary: \"Hermes, son of Maia, his youthful exploits\" (III. x. 2)."
+        },
+        {
+          "volume": "apollodorus-1",
+          "page": 199,
+          "how": "Read in context (II. i. 3): \"Zeus ordered Hermes to steal the cow\"; he killed Argus, \"whence he was called Argiphontes\"."
+        },
+        {
+          "volume": "apollodorus-2",
+          "page": 185,
+          "how": "Summary: the judgment of Paris (Epitome iii. 2). \"Zeus commanded Hermes to lead them to Alexander\"."
+        }
+      ]
+    },
+    "greek/dionysus": {
+      "forms": [
+        {
+          "form": "Dionysus"
+        },
+        {
+          "form": "Dionysos",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "Three times in Frazer's notes: the god in a French book title and in a quotation; once a place in Attica \"still appropriately named Dionysos\"."
+        },
+        {
+          "form": "Bacchus",
+          "note": "Once, in a note: \"the caves sacred to Bacchus\"."
+        }
+      ],
+      "known": [
+        {
+          "volume": "apollodorus-1",
+          "page": 387,
+          "how": "Summary: \"birth and upbringing of Dionysus\" (III. iv. 3). Zeus turns Dionysus into a kid and Hermes brings him to the nymphs."
+        },
+        {
+          "volume": "apollodorus-1",
+          "page": 391,
+          "how": "Summary: \"The travels of Dionysus\" (III. v. 1). \"Dionysus discovered the vine\"."
+        },
+        {
+          "volume": "apollodorus-2",
+          "page": 149,
+          "how": "Summary: Theseus \"flying with Ariadne resigns her to Dionysus in Naxos\" (Epitome i. 9; running head Epitome i. 9-11). \"There Dionysus fell in love with Ariadne and carried her off\"."
+        }
+      ]
+    },
+    "greek/hades": {
+      "forms": [
+        {
+          "form": "Pluto",
+          "note": "Frazer's name for the god in the translation: \"Pluto fell in love with Persephone\", \"to Pluto the dominion in Hades\"."
+        },
+        {
+          "form": "Hades",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "Mostly the realm (\"in Hades\", \"down to Hades\"). The god in some places: \"Hercules fought with Hades\", \"the kine of Hades\", \"the helmet of Hades\", \"he also wounded Hades\", \"Hades accused the doctor to Zeus\", \"sacrificing to Hades, and Persephone\"."
+        },
+        {
+          "form": "Aidoneus",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "Once, in a note: a rationalistic version \"converted Hades into a king of the Molossians or Thesprotians, named Aidoneus\"."
+        },
+        {
+          "form": "Dis",
+          "note": "Once, in a note: \"when gloomy Dis carried her off\"."
+        }
+      ],
+      "known": [
+        {
+          "volume": "apollodorus-1",
+          "page": 99,
+          "how": "Summary: \"Pluto carries off Persephone, v\". \"Pluto fell in love with Persephone and with the help of Zeus carried her off secretly\"."
+        },
+        {
+          "volume": "apollodorus-1",
+          "page": 75,
+          "how": "Summary: Zeus \"divides the kingdom with his brothers, ii. 1\". \"On Pluto they bestowed a helmet\"; \"to Pluto the dominion in Hades\"."
+        },
+        {
+          "volume": "apollodorus-1",
+          "page": 71,
+          "how": "Summary: \"The children of Cronus and Rhea, i. 5-7\". \"After them Pluto and Poseidon\"."
+        },
+        {
+          "volume": "apollodorus-1",
+          "page": 317,
+          "how": "Read in context: at Pylus Hercules \"also wounded Hades, who was siding with the Pylians\". The 46 lines with \"Hades\" in the two text ranges were all read: about a dozen name the god (volume 1 scan pp. 111, 159, 223, 281, 301, 303, 317, 399; volume 2 scan pp. 31, 165, 313), the others the place."
+        }
+      ]
+    },
+    "greek/hestia": {
+      "forms": [
+        {
+          "form": "Hestia",
+          "note": "Once in the text (Library I. i. 5: \"His first-born Hestia he swallowed\") and once in the index. \"Hestiaea\" is a city."
+        },
+        {
+          "form": "Vesta",
+          "note": "Twice in one note: \"the temple of Vesta at Rome\"."
+        }
+      ],
+      "known": [
+        {
+          "volume": "apollodorus-1",
+          "page": 71,
+          "how": "Summary: \"The children of Cronus and Rhea, i. 5-7\"; the index (volume 2, scan p. 509) has \"Hestia, first-born of Cronus\". \"His first-born Hestia he swallowed\". This is the only place in Apollodorus's text."
+        }
+      ]
+    }
+  },
+  "probes": [
+    {
+      "volume": "apollodorus-1",
+      "page": 71,
+      "result": "Library I. i. 4-7 with Frazer's note. Read in full: Hestia, Demeter, Hera, Pluto, Poseidon and Zeus (three times, twice in the note) were all marked. \"The supreme god\" in the note is not a name. Nothing missed."
+    },
+    {
+      "volume": "apollodorus-1",
+      "page": 97,
+      "result": "Library I. iv. 3-5 with notes. Read in full: Hephaestus (twice), Poseidon, Aphrodite, Ares and Artemis (three times) were all marked. Nothing missed."
+    },
+    {
+      "volume": "apollodorus-2",
+      "page": 185,
+      "result": "Epitome iii. 2-3 with notes. Read in full: Hera, Athena, Aphrodite (once cut at the line end), Zeus, Hermes and Apollo (\"the throne of Apollo at Amyclae\", in the note) were all marked. Nothing missed."
+    },
+    {
+      "volume": "apollodorus-2",
+      "page": 18,
+      "result": "A page tagged mixed: three lines of Greek and Frazer's note. The English part was read in full: Hermes (twice) and Apollo were marked. Nothing missed."
+    }
+  ]
+}

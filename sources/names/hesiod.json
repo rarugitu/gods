@@ -1,0 +1,616 @@
+{
+  "format": 1,
+  "source": "hesiod",
+  "languages": [
+    "en"
+  ],
+  "taggedOnly": true,
+  "note": "H. G. Evelyn-White's Loeb translation (1914) prints the Greek names: Zeus, Hera, Poseidon, Demeter, Athene and Athena (both spellings), Apollo, Artemis, Ares, Aphrodite, Hephaestus, Hermes, Dionysus, Hades, Hestia. By-names are printed with capitals and hyphens (\"Earth-Shaker\", \"the Lame God\", \"Argus-Slayer\") and recorded with spaces. Only pages tagged en are searched (taggedOnly): the Greek pages of this scan were recognised as noise and carry the tag und, and so does the index. The volume also serves the source homeric-hymns; this map covers scan pp. 1 to 340. The Theogony and the Works and Days are text; the other poems and fragments printed under Hesiod's name are listed as notes (see the volume entries).",
+  "volumes": [
+    {
+      "id": "hesiod-hymns",
+      "content": "notes",
+      "pages": [
+        1,
+        57
+      ],
+      "note": "Title pages, preface, contents, the translator's introduction (to Hesiod, the Hymns and the rest of the volume) and the bibliography. The same pages are listed in the map of homeric-hymns."
+    },
+    {
+      "id": "hesiod-hymns",
+      "content": "text",
+      "pages": [
+        58,
+        121
+      ],
+      "note": "Works and Days: the translation on the odd scan pages with Evelyn-White's footnotes; the facing Greek pages are tagged und and not searched."
+    },
+    {
+      "id": "hesiod-hymns",
+      "content": "notes",
+      "pages": [
+        122,
+        133
+      ],
+      "note": "Not the Theogony or the Works and Days: fragments of other poems printed under Hesiod's name (Astronomy, Precepts of Chiron, Great Works, Idaean Dactyls), mostly quotations from ancient writers about them. docs/SOURCES.md names only the two poems, so these pages are kept apart as notes."
+    },
+    {
+      "id": "hesiod-hymns",
+      "content": "text",
+      "pages": [
+        134,
+        211
+      ],
+      "note": "Theogony. Its last lines stand at the top of scan p. 211, under the running head of the Catalogues of Women, whose first fragment follows on the same page."
+    },
+    {
+      "id": "hesiod-hymns",
+      "content": "notes",
+      "pages": [
+        212,
+        340
+      ],
+      "note": "Not the Theogony or the Works and Days: Catalogues of Women and Eoiae, Shield of Heracles, Marriage of Ceyx, Great Eoiae, Melampodia, Aegimius and fragments. Ancient poetry and testimonies under Hesiod's name, kept apart as notes because docs/SOURCES.md names only the two poems. Scan pp. 341 to 692 (the Homeric Hymns and the rest) are not searched for this source."
+    }
+  ],
+  "gods": {
+    "greek/zeus": {
+      "forms": [
+        {
+          "form": "Zeus"
+        },
+        {
+          "form": "son of Cronos",
+          "kind": "epithet",
+          "case": "any",
+          "note": "Zeus in every place read (\"Zeus the son of Cronos\", \"the almighty son of Cronos\"). Cronos himself is a person of the Theogony and is not recorded."
+        },
+        {
+          "form": "Olympian",
+          "kind": "epithet",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "\"The Olympian\" alone is Zeus (Works and Days; a fragment), and so are \"Olympian Zeus\" and \"the Olympian Lightener\". Not Zeus: \"the Olympian Muses\" (Theogony, scan p. 139) and \"the Olympian deities\" in the introduction."
+        },
+        {
+          "form": "father of men and gods",
+          "kind": "epithet",
+          "note": "Stands in place of the name."
+        },
+        {
+          "form": "father of gods and men",
+          "kind": "epithet",
+          "note": "The same phrase in the other order."
+        },
+        {
+          "form": "father of men and of gods",
+          "kind": "epithet",
+          "note": "A fragment of the Catalogues."
+        },
+        {
+          "form": "the Father",
+          "kind": "epithet",
+          "note": "\"The Father sent glorious Argus-Slayer\" (Works and Days); also \"Zeus the Father\"."
+        },
+        {
+          "form": "aegis holder",
+          "kind": "epithet",
+          "note": "\"Zeus the aegis-holder\"."
+        },
+        {
+          "form": "loud thunderer",
+          "kind": "epithet",
+          "note": "\"Zeus the loud-thunderer\"; once without the name on the line (Theogony, of Styx)."
+        },
+        {
+          "form": "son oi Cronos",
+          "kind": "epithet",
+          "flags": [
+            "ocr"
+          ],
+          "note": "\"Son of Cronos\" as recognised on scan p. 63. Found by the probe of that page."
+        },
+        {
+          "form": "king of gods and men",
+          "kind": "epithet",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "Zeus on scan p. 203 (Hera \"was joined in love with the king of gods and men\"); on scan p. 201 it is the son whom Metis was destined to bear."
+        }
+      ],
+      "known": [
+        {
+          "volume": "hesiod-hymns",
+          "page": 169,
+          "how": "Index of the volume (scan pp. 655 to 682, tagged und and not searched; printed page + 56 = scan page), under Zeus: \"s. of Rhea and Cronos, 113\". The page lists the children of Rhea and Cronos and ends with \"wise Zeus, father of gods and men\"."
+        },
+        {
+          "volume": "hesiod-hymns",
+          "page": 175,
+          "how": "Index under Zeus: \"befooled by Prometheus at Mecone, 119\". Prometheus divides the ox, \"trying to befool the mind of Zeus\"."
+        },
+        {
+          "volume": "hesiod-hymns",
+          "page": 63,
+          "how": "Index under Zeus: \"hides fire, 7\". The page names Zeus and calls him \"the father of men and gods\" and \"the son of Cronos\"."
+        }
+      ]
+    },
+    "greek/hera": {
+      "forms": [
+        {
+          "form": "Hera"
+        },
+        {
+          "form": "Juno",
+          "note": "Twice, in a fragment of the Catalogues given from Latin writers (Probus, Servius): the daughters of Proetus."
+        }
+      ],
+      "known": [
+        {
+          "volume": "hesiod-hymns",
+          "page": 169,
+          "how": "Index under Hera (read on the page image of scan p. 667): \"dau. of Rhea and Cronos, 113\". \"Gold-shod Hera\" among the children of Rhea."
+        },
+        {
+          "volume": "hesiod-hymns",
+          "page": 203,
+          "how": "Index under Hera: \"w. of Zeus, quarrels with Zeus, bears Hephaestus, 147\"."
+        },
+        {
+          "volume": "hesiod-hymns",
+          "page": 159,
+          "how": "Index under Hera: \"sets the Nemean lion against Heracles, 103\". \"The Nemean lion, which Hera, the good wife of Zeus, brought up\"."
+        }
+      ]
+    },
+    "greek/poseidon": {
+      "forms": [
+        {
+          "form": "Poseidon"
+        },
+        {
+          "form": "Earth Shaker",
+          "kind": "epithet",
+          "note": "Stands alone several times (\"the loud-crashing Earth-Shaker\")."
+        },
+        {
+          "form": "Earth holder",
+          "kind": "epithet",
+          "case": "initial",
+          "note": "\"Poseidon the earth-holder\", \"the Earth-holder and Earth-Shaker\"."
+        },
+        {
+          "form": "EKarth Shaker",
+          "kind": "epithet",
+          "flags": [
+            "ocr"
+          ],
+          "note": "\"Earth-Shaker\" as recognised on scan p. 195."
+        },
+        {
+          "form": "EarthShaker",
+          "kind": "epithet",
+          "note": "\"Earth-/Shaker\" cut at a line end (scan p. 205); the matcher joins the two halves into one word."
+        }
+      ],
+      "known": [
+        {
+          "volume": "hesiod-hymns",
+          "page": 169,
+          "how": "Index under Earth-shaker (Poseidon): \"s. of Rhea and Cronos, 113\". The page has only the by-name: \"the loud-crashing Earth-Shaker\"."
+        },
+        {
+          "volume": "hesiod-hymns",
+          "page": 109,
+          "how": "Index under Earth-shaker (Poseidon): 53. \"Poseidon the Earth-Shaker\"."
+        },
+        {
+          "volume": "hesiod-hymns",
+          "page": 135,
+          "how": "Index under Earth-shaker (Poseidon): 79. The Muses praise \"Poseidon the earth-holder who shakes the earth\"."
+        }
+      ]
+    },
+    "greek/demeter": {
+      "forms": [
+        {
+          "form": "Demeter",
+          "note": "Also \"Demeter's grain\", \"Demeter's holy grain\" in the Works and Days."
+        }
+      ],
+      "known": [
+        {
+          "volume": "hesiod-hymns",
+          "page": 201,
+          "how": "Index under Demeter: \"wedded to Zeus, 145\". Zeus \"came to the bed of all-nourishing Demeter\"."
+        },
+        {
+          "volume": "hesiod-hymns",
+          "page": 87,
+          "how": "Index under Demeter: 31. \"Demeter's fruits\"."
+        },
+        {
+          "volume": "hesiod-hymns",
+          "page": 61,
+          "how": "Index under Demeter: 5."
+        }
+      ]
+    },
+    "greek/athena": {
+      "forms": [
+        {
+          "form": "Athene"
+        },
+        {
+          "form": "Athena",
+          "note": "Both spellings are printed."
+        },
+        {
+          "form": "Pallas Athene",
+          "note": "\"Pallas\" alone is not recorded: alone it is a Titan's son in the Theogony (twice) and a son of Lycaon in a fragment, never the goddess."
+        },
+        {
+          "form": "Pallas Athena"
+        },
+        {
+          "form": "Tritogeneia",
+          "kind": "epithet",
+          "note": "Athene (Theogony, Shield); a footnote explains the name."
+        },
+        {
+          "form": "bright eyed goddess",
+          "kind": "epithet",
+          "note": "Athene in the Shield."
+        },
+        {
+          "form": "bright eyed daughter",
+          "kind": "epithet",
+          "note": "\"The bright-eyed daughter of a mighty father\" (Theogony, the making of the woman)."
+        }
+      ],
+      "known": [
+        {
+          "volume": "hesiod-hymns",
+          "page": 63,
+          "how": "Index under Athena: \"decks Pandora, 7\". Athene teaches, girds and clothes the maiden; \"Pallas Athene bedecked her form\"."
+        },
+        {
+          "volume": "hesiod-hymns",
+          "page": 177,
+          "how": "Index under Athena: \"decks Pandora, 121\"."
+        },
+        {
+          "volume": "hesiod-hymns",
+          "page": 203,
+          "how": "Index under Athena: \"born of Metis through head of Zeus, 147\". The page has Tritogeneia, Pallas Athene and Athena."
+        }
+      ]
+    },
+    "greek/apollo": {
+      "forms": [
+        {
+          "form": "Apollo"
+        },
+        {
+          "form": "Phoebus Apollo"
+        },
+        {
+          "form": "Phoebus",
+          "note": "Alone in fragments (\"unshorn Phoebus\", \"the anger of Phoebus\")."
+        },
+        {
+          "form": "son of Leto",
+          "kind": "epithet",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "Once, in a fragment of the Catalogues (scan p. 269): the one whom Zeus smites with the thunderbolt, \"arousing the anger of Phoebus\"; so not plainly Apollo himself."
+        },
+        {
+          "form": "son of Zeus and Leto",
+          "kind": "epithet",
+          "note": "In the pages listed as notes, twice: he plays the lyre among the gods (Shield of Heracles) and is father of Asclepius by Arsinoe (a fragment of the Catalogues)."
+        }
+      ],
+      "known": [
+        {
+          "volume": "hesiod-hymns",
+          "page": 115,
+          "how": "Index under Apollo: \"born on a seventh day, 59\". \"The seventh — on which Leto bare Apollo\"."
+        },
+        {
+          "volume": "hesiod-hymns",
+          "page": 135,
+          "how": "Index under Apollo: 79. \"Phoebus Apollo\" in the Muses' song."
+        },
+        {
+          "volume": "hesiod-hymns",
+          "page": 201,
+          "how": "Index under Apollo: \"s. of Zeus and Leto, 145\"."
+        },
+        {
+          "volume": "hesiod-hymns",
+          "page": 141,
+          "how": "Index under Apollo: \"patron of minstrels, 85\". \"Far-shooting Apollo\"."
+        }
+      ]
+    },
+    "greek/artemis": {
+      "forms": [
+        {
+          "form": "Artemis"
+        }
+      ],
+      "known": [
+        {
+          "volume": "hesiod-hymns",
+          "page": 135,
+          "how": "Index under Artemis: 79. \"Artemis who delights in arrows\"."
+        },
+        {
+          "volume": "hesiod-hymns",
+          "page": 201,
+          "how": "Index under Artemis: \"dau. of Zeus and Leto, 145\". These are the only two places in the two poems; the six other hits are in the pages listed as notes."
+        }
+      ]
+    },
+    "greek/ares": {
+      "forms": [
+        {
+          "form": "Ares"
+        },
+        {
+          "form": "Lord of War",
+          "kind": "epithet",
+          "note": "Shield of Heracles (notes), once: Cycnus is \"the son of the Lord of War\"."
+        }
+      ],
+      "known": [
+        {
+          "volume": "hesiod-hymns",
+          "page": 69,
+          "how": "Index under Ares: 13. \"The lamentable works of Ares\" (the bronze race)."
+        },
+        {
+          "volume": "hesiod-hymns",
+          "page": 203,
+          "how": "Index under Ares: \"s. of Zeus and Hera, 147\"."
+        },
+        {
+          "volume": "hesiod-hymns",
+          "page": 205,
+          "how": "Index under Ares: 149. Cytherea bears Panic, Fear and Harmonia to Ares."
+        }
+      ]
+    },
+    "greek/aphrodite": {
+      "forms": [
+        {
+          "form": "Aphrodite"
+        },
+        {
+          "form": "Cytherea",
+          "kind": "epithet",
+          "note": "Explained in the Theogony itself (\"Cytherea because she reached Cythera\")."
+        },
+        {
+          "form": "Cyprogenes",
+          "kind": "epithet",
+          "note": "Theogony, once (\"Cyprogenes because she was born in billowy Cyprus\")."
+        },
+        {
+          "form": "foam born goddess",
+          "kind": "epithet",
+          "note": "Theogony, once, in the passage that explains her names."
+        }
+      ],
+      "known": [
+        {
+          "volume": "hesiod-hymns",
+          "page": 63,
+          "how": "Index under Aphrodite: 7. \"Golden Aphro-/dite\", cut at the line end and found."
+        },
+        {
+          "volume": "hesiod-hymns",
+          "page": 149,
+          "how": "Index under Aphrodite: \"derivation of her name, 93\". Aphrodite, the foam-born goddess, Cytherea, Cyprogenes."
+        },
+        {
+          "volume": "hesiod-hymns",
+          "page": 135,
+          "how": "Index under Aphrodite: 79."
+        }
+      ]
+    },
+    "greek/hephaestus": {
+      "forms": [
+        {
+          "form": "Hephaestus"
+        },
+        {
+          "form": "Lame God",
+          "kind": "epithet",
+          "note": "\"The famous Lame God\" (Works and Days): stands alone."
+        },
+        {
+          "form": "Limping God",
+          "kind": "epithet",
+          "note": "\"The very famous Limping God\" (Theogony): stands alone."
+        },
+        {
+          "form": "Lame One",
+          "kind": "epithet",
+          "note": "\"The famous Lame One\" (Theogony, fragments, Shield)."
+        }
+      ],
+      "known": [
+        {
+          "volume": "hesiod-hymns",
+          "page": 63,
+          "how": "Index under Hephaestus (read on the page image of scan p. 667): \"forms Pandora, 7\". \"Famous Hephaestus\", then \"the famous Lame God\"."
+        },
+        {
+          "volume": "hesiod-hymns",
+          "page": 177,
+          "how": "Index under Hephaestus: \"forms Pandora, 121\". The page has only the by-name \"the very famous Limping God\"."
+        },
+        {
+          "volume": "hesiod-hymns",
+          "page": 203,
+          "how": "Index under Hephaestus: \"s. of Hera, 147\"."
+        },
+        {
+          "volume": "hesiod-hymns",
+          "page": 205,
+          "how": "Index under Hephaestus: \"weds Aeglaea, 149\". \"Hephaestus, the famous Lame One\"."
+        }
+      ]
+    },
+    "greek/hermes": {
+      "forms": [
+        {
+          "form": "Hermes"
+        },
+        {
+          "form": "Slayer of Argus",
+          "kind": "epithet",
+          "note": "After \"Hermes the guide\" and after \"the Guide\"."
+        },
+        {
+          "form": "Argus Slayer",
+          "kind": "epithet",
+          "note": "\"The Father sent glorious Argus-Slayer\" (Works and Days)."
+        },
+        {
+          "form": "the Guide",
+          "kind": "epithet",
+          "note": "\"The Guide, the Slayer of Argus\" (Works and Days)."
+        },
+        {
+          "form": "Herald of the gods",
+          "kind": "epithet",
+          "note": "Works and Days, the making of Pandora: stands alone."
+        }
+      ],
+      "known": [
+        {
+          "volume": "hesiod-hymns",
+          "page": 63,
+          "how": "Index under Hermes (read on the page image of scan p. 668): 7. \"Hermes the guide, the Slayer of Argus\"."
+        },
+        {
+          "volume": "hesiod-hymns",
+          "page": 205,
+          "how": "Index under Maia: \"bears Hermes to Zeus, 149\"."
+        },
+        {
+          "volume": "hesiod-hymns",
+          "page": 167,
+          "how": "Read in context: Hecate \"is good in the byre with Hermes to increase the stock\". The index gives \"god of cattle (with Hecate), 179\", which does not fit printed p. 111 where the passage stands."
+        }
+      ]
+    },
+    "greek/dionysus": {
+      "forms": [
+        {
+          "form": "Dionysus"
+        }
+      ],
+      "known": [
+        {
+          "volume": "hesiod-hymns",
+          "page": 105,
+          "how": "Index under Dionysus: 49. \"The gifts of joyful Dionysus\"."
+        },
+        {
+          "volume": "hesiod-hymns",
+          "page": 205,
+          "how": "Index under Dionysus: \"s. of Zeus and Semele, 149; weds Ariadne, 149\". With these two pages all three hits in the two poems have been read."
+        }
+      ]
+    },
+    "greek/hades": {
+      "forms": [
+        {
+          "form": "Hades",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The god (\"strong Hades, pitiless in heart\", \"Hades trembled\") and his realm (\"went down into Hades\", \"the house of Hades\")."
+        },
+        {
+          "form": "Aidoneus",
+          "note": "Theogony, once (he carries off Persephone). \"Aidés\" in the Works and Days is Aidos, shame, and \"Pluto\" in the Theogony is a daughter of Ocean: neither is recorded."
+        }
+      ],
+      "known": [
+        {
+          "volume": "hesiod-hymns",
+          "page": 169,
+          "how": "Index under Hades (Pluto, Aidoneus): \"s. of Rhea and Cronos, 113\". \"Strong Hades, pitiless in heart, who dwells under the earth\"."
+        },
+        {
+          "volume": "hesiod-hymns",
+          "page": 191,
+          "how": "Index under Hades: \"home of —, 135\". \"The echoing halls of the god of the lower-world, strong Hades\"."
+        },
+        {
+          "volume": "hesiod-hymns",
+          "page": 197,
+          "how": "Index under Hades: 141. \"Hades trembled where he rules over the dead\"."
+        },
+        {
+          "volume": "hesiod-hymns",
+          "page": 201,
+          "how": "Read in context: \"Persephone whom Aidoneus carried off from her mother\". All 7 hits in the two poems have been read: the god on scan pp. 169, 191 (twice), 197 and 201; \"the hound of Hades\" (159) and \"the dank house of chill Hades\" (69) name him as owner of the place."
+        }
+      ]
+    },
+    "greek/hestia": {
+      "forms": [
+        {
+          "form": "Hestia",
+          "note": "Once in the poem (Theogony, the children of Rhea and Cronos, with a footnote: \"the goddess of the hearth (the Roman Vesta)\") and once in the introduction. \"Hestop\" and \"Hestod\" are the recognition's reading of HESIOD in small capitals."
+        },
+        {
+          "form": "Hestza",
+          "flags": [
+            "ocr"
+          ],
+          "note": "\"Hestia\" in italics as recognised in the introduction (scan p. 43)."
+        },
+        {
+          "form": "Vesta",
+          "note": "Only in the footnote to the Theogony."
+        }
+      ],
+      "known": [
+        {
+          "volume": "hesiod-hymns",
+          "page": 169,
+          "how": "Index under Hestia (read on the page image of scan p. 668): \"dau. of Rhea and Cronos, 113\". The only place in the two poems; the footnote adds \"the goddess of the hearth (the Roman Vesta)\"."
+        }
+      ]
+    }
+  },
+  "probes": [
+    {
+      "volume": "hesiod-hymns",
+      "page": 63,
+      "result": "Works and Days, the making of the woman. Read in full: Zeus (also \"the father of men and gods\"), Hephaestus and \"the famous Lame God\", Athene, Aphrodite (cut at the line end), Hermes with \"the Slayer of Argus\" and \"the Guide\" were all marked. Missed: \"the son oi Cronos\" (recognition of \"of\"); added as an ocr form."
+    },
+    {
+      "volume": "hesiod-hymns",
+      "page": 169,
+      "result": "Theogony, the children of Rhea and Cronos. Read in full: Hestia, Demeter, Hera, Hades, the Earth-Shaker, Zeus (four times, twice with \"father of gods and men\"), \"the son of Cronos\" and Vesta in the footnote were all marked. Nothing missed."
+    },
+    {
+      "volume": "hesiod-hymns",
+      "page": 201,
+      "result": "Theogony, the marriages of Zeus. Read in full: Zeus (five times), Tritogeneia, Demeter, Aidoneus, Apollo and Artemis were all marked. \"King of gods and men\" on this page is the son Metis was to bear; the form was added later as ambiguous because of scan p. 203."
+    }
+  ]
+}
