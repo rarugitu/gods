@@ -1,0 +1,588 @@
+{
+  "format": 1,
+  "source": "heimskringla",
+  "languages": [
+    "en"
+  ],
+  "note": "Laing spells: Odin, Thor, Frigg, Freya, Frey or Freyr, Niord, Baldor, Heimdal, Skada, Loke or Lokke, Braga, Hael or Haele. The listed work is the Ynglinga Saga (volume 1, scan pp. 240 to 285); it is the only part marked \"text\". There the gods are chiefs and priests from Asaland: Odin, his wife Frigg, Niord, Frey and Freya act; Thor, Baldor and Heimdal are named once each as temple priests; Skada is Niord's wife; Loke and Hael stand only in Thiodolf's verses and Laing's footnotes on them. Tyr, Idun and the god Brage are not named in the saga. Everything else is marked \"notes\", though only part of it is the editor speaking: Laing's Preliminary Dissertation (its chapter II is on the religion of the Northmen), Snorri's own preface, the fifteen later sagas of the Heimskringla in volumes 1 to 3 (gods as idols, toasts, in scaldic verses and in Laing's footnotes), and Laing's closing notes in volume 3. The publisher's lists at the ends of volumes 1 and 3 are outside the ranges and are not searched. Many men are called Thor-something; a name cut after \"Thor-\" or \"Hel-\" at the end of a line gives a hit flagged line-break that is not the god. Laing uses \"Odinism\" for the religion; the word is not recorded. The margin titles of the chapters are stored out of place, so a hit can stand in a title line next to an unrelated line of text.",
+  "volumes": [
+    {
+      "id": "heimskringla-1",
+      "content": "notes",
+      "pages": [
+        1,
+        239
+      ],
+      "note": "Title, Laing's preface, contents, Preliminary Dissertation (printed pp. 1 to 187), Memoir of Snorro Sturleson, and Snorri's own preface (scan pp. 235 to 239)."
+    },
+    {
+      "id": "heimskringla-1",
+      "content": "text",
+      "pages": [
+        240,
+        285
+      ],
+      "note": "Saga I, the Ynglinga Saga, with Laing's footnotes on the same pages. The listed part of the work."
+    },
+    {
+      "id": "heimskringla-1",
+      "content": "notes",
+      "pages": [
+        286,
+        521
+      ],
+      "note": "Sagas II to VI (Halfdan the Black to Olaf Tryggvesson): Snorri's work in Laing's translation, but outside the listed Ynglinga Saga. Scan pp. 522 to 534 (printer's line, publisher's list, library slips) are left out."
+    },
+    {
+      "id": "heimskringla-2",
+      "content": "notes",
+      "pages": [
+        1,
+        410
+      ],
+      "note": "Sagas VII and VIII (Olaf the Saint, Magnus the Good): outside the listed Ynglinga Saga."
+    },
+    {
+      "id": "heimskringla-3",
+      "content": "notes",
+      "pages": [
+        1,
+        405
+      ],
+      "note": "Sagas IX to XVI and Laing's closing notes (printed pp. 353 to 393; they discuss Odin and Woden at length): outside the listed Ynglinga Saga. Scan pp. 406 to 450 (the publisher's catalogue) are left out."
+    }
+  ],
+  "gods": {
+    "norse/odin": {
+      "forms": [
+        {
+          "form": "Odin"
+        },
+        {
+          "form": "Odins",
+          "note": "Laing's plural, \"different Odins\", \"one of the Odins\", in the Dissertation."
+        },
+        {
+          "form": "Wodin",
+          "note": "In Laing's Dissertation and notes: \"Odin or Wodin\"."
+        },
+        {
+          "form": "Woden",
+          "note": "In Laing's Dissertation and closing notes, for the god of the Anglo-Saxons."
+        },
+        {
+          "form": "lord of the mounds",
+          "kind": "epithet",
+          "note": "The Ynglinga Saga: \"he was called the ghost' sovereign, and lord of the mounds\". \"ghost' sovereign\" cannot be recorded: the search does not match across the apostrophe and the space."
+        },
+        {
+          "form": "great Asa",
+          "kind": "epithet",
+          "note": "A verse in volume 1: \"Invokes once more great Asa's name\"; Laing's footnote: \"The name of Odin\". Plain \"Asa\" is not recorded: it is mostly a woman's name (Queen Asa) or \"the people of Asa\"; in the verse \"To Asa's son Queen Skada bore Saeming\" it is not explained."
+        },
+        {
+          "form": "Ividur",
+          "kind": "epithet",
+          "note": "Laing's footnote in the Ynglinga Saga: the giant \"whom Odin visited under the assumed name of Ividur\"."
+        },
+        {
+          "form": "Horva",
+          "kind": "epithet",
+          "note": "Laing's footnote in the Ynglinga Saga: \"Horva, a sea-king, whose name is given also to Odin by the scalds\"; the verse has \"Horva's horse\" for the gallows.",
+          "flags": [
+            "ambiguous"
+          ]
+        },
+        {
+          "form": "Hare",
+          "kind": "epithet",
+          "note": "Laing's footnotes: \"Hare was one of Odin's names — the striker\" (volume 2), \"a name of Thor or Odin\" (volume 3); in the verses it is an address to axemen.",
+          "flags": [
+            "ambiguous"
+          ]
+        }
+      ],
+      "ocr": {
+        "Odiii": "Odin",
+        "odin": "Odin",
+        "odins": "Odin"
+      },
+      "known": [
+        {
+          "volume": "heimskringla-1",
+          "page": 242,
+          "how": "The margin title of the chapter, found by reading the Ynglinga Saga in order (the list of contents gives the saga at printed p. 216 = scan p. 240, not its chapters): \"Of Odin's brothers\". Chapters III and IV."
+        },
+        {
+          "volume": "heimskringla-1",
+          "page": 245,
+          "how": "The margin title of the chapter, found by reading the Ynglinga Saga in order (the list of contents gives the saga at printed p. 216 = scan p. 240, not its chapters): \"Of Odin's accomplishments\". Chapter VI, with the start of chapter VII, \"Of Odin's feats\"."
+        },
+        {
+          "volume": "heimskringla-1",
+          "page": 248,
+          "how": "The margin title of the chapter, found by reading the Ynglinga Saga in order (the list of contents gives the saga at printed p. 216 = scan p. 240, not its chapters): \"Of Odin's death\". Chapter X: \"Odin died in his bed in Sweden\"."
+        }
+      ],
+      "sample": {
+        "seed": 7,
+        "drawn": 6,
+        "confirmed": 6,
+        "note": "Three of the six are Laing's adjective use: \"the Odin mythology\", \"the Odin religion\", \"Odin worshippers\"."
+      }
+    },
+    "norse/thor": {
+      "forms": [
+        {
+          "form": "Thor",
+          "note": "The god in the Ynglinga Saga (twice, and once in a footnote), in the Dissertation and as the idol of the later sagas. Men of this name are recorded as phrases below. One false hit is left: \"of Thor- ' Grim the Good\" (volume 2, scan p. 326), a piece of the margin title \"Of Thorgils\"."
+        },
+        {
+          "form": "Jiolner",
+          "kind": "epithet",
+          "note": "Laing's footnote in Halfdan the Black's Saga: \"The feast of Jiolner, one of the names of Thor\"."
+        },
+        {
+          "form": "Thor Haklang",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "Not the god: a berserk, son of King Kiotve (Harald Haarfager's Saga)."
+        },
+        {
+          "form": "Thor Haldang",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "Not the god: the same man, stored so once."
+        },
+        {
+          "form": "Steigar Thor",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "Not the god: \"Steigar-Thor\", Thorer of Steig, in a verse of volume 3."
+        },
+        {
+          "form": "Thor's reindeer coat",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "Not the god: Thorer Hund in Sigvat's verses on Stiklestad (volume 2, scan pp. 341 and 342); Laing's footnote: \"Thor or Thorer's name was Hund\"."
+        },
+        {
+          "form": "Thor's shoulders",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "Not the god: Thorer Hund, the same verses."
+        },
+        {
+          "form": "Thor is not right bold",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "Not the god: Thorer Hund, the same verses."
+        },
+        {
+          "form": "Thor or Thorer",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "Not the god: Laing's footnote on Thorer Hund."
+        },
+        {
+          "form": "Earl Thor",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "Not the god: \"Earl Thor-finn\", cut at the end of a line or page where the search cannot join the halves (volume 2, scan pp. 144 and 407)."
+        },
+        {
+          "form": "sons of Thor",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "Not the god: \"the sons of Thor-fin Hausakliffer\", cut at the end of a line next to a margin word (volume 1, scan p. 413)."
+        }
+      ],
+      "known": [
+        {
+          "volume": "heimskringla-1",
+          "page": 244,
+          "how": "The margin title of the chapter, found by reading the Ynglinga Saga in order (the list of contents gives the saga at printed p. 216 = scan p. 240, not its chapters): \"Odin divides his kingdom: also concerning Gefion\". Chapter V, read in full: \"Thor in Thrudvong\"."
+        },
+        {
+          "volume": "heimskringla-1",
+          "page": 247,
+          "how": "The margin title of the chapter, found by reading the Ynglinga Saga in order (the list of contents gives the saga at printed p. 216 = scan p. 240, not its chapters): \"Of Odin's feats\". The end of chapter VII, read in full: \"from Thor's name comes Thorer, also Thorarinn\"."
+        }
+      ],
+      "sample": {
+        "seed": 0,
+        "drawn": 70,
+        "confirmed": 31,
+        "note": "All 70 hits were read. 31 name the god (three in the Ynglinga Saga pages, the others in Laing's Dissertation and notes and in the later sagas, where Thor is an idol or a toast). Twelve are men (Thor Haklang, Thorer Hund, Steigar-Thor, Earl Thorfinn and others): eleven are flagged ambiguous, one counts as sure and is named in the note of the form. 27 are pieces of names cut after \"Thor-\" at the end of a line, flagged line-break."
+      }
+    },
+    "norse/frigg": {
+      "forms": [
+        {
+          "form": "Frigg",
+          "note": "The Ynglinga Saga: Odin's wife. One hit."
+        },
+        {
+          "form": "Frigga",
+          "note": "Laing's Dissertation."
+        },
+        {
+          "form": "Friggia",
+          "note": "Laing's Dissertation."
+        },
+        {
+          "form": "Fryggia",
+          "note": "Laing's Dissertation and closing notes."
+        }
+      ],
+      "known": [
+        {
+          "volume": "heimskringla-1",
+          "page": 242,
+          "how": "The margin title of the chapter, found by reading the Ynglinga Saga in order (the list of contents gives the saga at printed p. 216 = scan p. 240, not its chapters): \"Of Odin's brothers\". Chapter III: the brothers \"took his wife Frigg to themselves\"."
+        }
+      ],
+      "sample": {
+        "seed": 0,
+        "drawn": 8,
+        "confirmed": 8,
+        "note": "All eight hits were read: one in the Ynglinga Saga, seven in Laing's Dissertation and closing notes (Frigga, Friggia, Fryggia)."
+      }
+    },
+    "norse/freyja": {
+      "forms": [
+        {
+          "form": "Freya",
+          "note": "\"Freyar Sound\" is a place and is not recorded."
+        }
+      ],
+      "known": [
+        {
+          "volume": "heimskringla-1",
+          "page": 250,
+          "how": "The margin title of the chapter, found by reading the Ynglinga Saga in order (the list of contents gives the saga at printed p. 216 = scan p. 240, not its chapters): \"Of Freya and her daughters\". Chapter XIII: \"Freya alone remained of the gods\"."
+        },
+        {
+          "volume": "heimskringla-1",
+          "page": 243,
+          "how": "The margin title of the chapter, found by reading the Ynglinga Saga in order (the list of contents gives the saga at printed p. 216 = scan p. 240, not its chapters): \"Of Odin's war with the people of Vanaland\". The end of chapter IV: \"Niord's daughter Freya was priestess of the sacrifices\"."
+        }
+      ]
+    },
+    "norse/freyr": {
+      "forms": [
+        {
+          "form": "Frey"
+        },
+        {
+          "form": "Freyr"
+        },
+        {
+          "form": "god of this world",
+          "kind": "epithet",
+          "note": "The Ynglinga Saga: the Swedes \"called him the god of this world\". The only place where the phrase stands."
+        },
+        {
+          "form": "Yngve Frey",
+          "kind": "epithet",
+          "note": "The Ynglinga Saga: \"Fiolner, Yngve Frey's son\"; also in a verse of volume 1."
+        },
+        {
+          "form": "Ingvifrey",
+          "kind": "epithet",
+          "note": "Snorri's preface: \"Fiolner, a son of Ingvifrey\"."
+        },
+        {
+          "form": "Yngve",
+          "kind": "epithet",
+          "note": "The Ynglinga Saga: \"Freyr was called by another name, Yngve\". Most hits are King Yngve, son of Alric, or \"the Yngve race\".",
+          "flags": [
+            "ambiguous"
+          ]
+        },
+        {
+          "form": "Ingve",
+          "kind": "epithet",
+          "note": "In Thiodolf's verses of the Ynglinga Saga: \"Ingve's mound\", \"Ingve's race\"; also the same King Yngve, and Laing's footnote on the Ingaevones.",
+          "flags": [
+            "ambiguous"
+          ]
+        }
+      ],
+      "ocr": {
+        "Freyn": "Frey"
+      },
+      "known": [
+        {
+          "volume": "heimskringla-1",
+          "page": 249,
+          "how": "The margin title of the chapter, found by reading the Ynglinga Saga in order (the list of contents gives the saga at printed p. 216 = scan p. 240, not its chapters): \"Freyr's death\". Chapter XII: \"Freyr took the kingdom after Niort\"."
+        },
+        {
+          "volume": "heimskringla-1",
+          "page": 242,
+          "how": "The margin title of the chapter, found by reading the Ynglinga Saga in order (the list of contents gives the saga at printed p. 216 = scan p. 240, not its chapters): \"Of Odin's war with the people of Vanaland\". Chapter IV: \"Niord the Rich, and his son Frey\"."
+        },
+        {
+          "volume": "heimskringla-1",
+          "page": 250,
+          "how": "The margin title of the chapter, found by reading the Ynglinga Saga in order (the list of contents gives the saga at printed p. 216 = scan p. 240, not its chapters): \"Of Freya and her daughters\". Chapters XIII and XIV: the Swedes learn that Freyr is dead; \"Fiolner, Yngve Frey's son\"."
+        }
+      ]
+    },
+    "norse/loki": {
+      "forms": [
+        {
+          "form": "Loke"
+        },
+        {
+          "form": "Lokke",
+          "note": "Laing's footnote in the Ynglinga Saga: \"Lokke (the evil principle) was brother of Bileister\"."
+        },
+        {
+          "form": "Lok",
+          "note": "Laing's footnote in volume 1: \"one of the children of Lok\"."
+        },
+        {
+          "form": "Noke",
+          "note": "Laing's footnote in the Ynglinga Saga: \"Noke's or Loke's (the evil principle) daughter was Hael\"."
+        },
+        {
+          "form": "Nokke",
+          "flags": [
+            "unsure"
+          ],
+          "note": "Laing's Dissertation: \"the evil one in the Odin mythology, Nokke, keeps his ground … as Old Nick\". Laing seems to mean Loke (compare \"Noke's or Loke's\"), but does not say so here."
+        },
+        {
+          "form": "Utgaard Loke",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "Not the god: \"the giant Utgaard Loke\" in Laing's Dissertation."
+        }
+      ],
+      "ocr": {
+        "Lokkef": "Lokke"
+      },
+      "sample": {
+        "seed": 0,
+        "drawn": 13,
+        "confirmed": 11,
+        "note": "All thirteen hits were read. Eleven name Loke. In the Ynglinga Saga: \"Loke's daughter\" in a verse with Laing's footnote \"Noke's or Loke's\" (scan p. 255), \"Lokke\" in a verse with its footnote (scan p. 282). Elsewhere only in footnotes and kennings: \"children of Lok\", \"Loke's game is war\", \"Narve was the son of Loke\", \"one of Loke's daughters\". One hit is \"Nokke\" (unsure), one the giant Utgaard Loke. No known passage: no title names him."
+      }
+    },
+    "norse/baldr": {
+      "forms": [
+        {
+          "form": "Baldor",
+          "note": "One hit, in the Ynglinga Saga: \"Baldor in Breidablik\"."
+        }
+      ],
+      "known": [
+        {
+          "volume": "heimskringla-1",
+          "page": 244,
+          "how": "The margin title of the chapter, found by reading the Ynglinga Saga in order (the list of contents gives the saga at printed p. 216 = scan p. 240, not its chapters): \"Odin divides his kingdom: also concerning Gefion\". Chapter V, read in full: \"Niord dwelt in Noatun, Frey in Upsal, Heimdal in Himinberg, Thor in Thrudvong, Baldor in Breidablik\"."
+        }
+      ],
+      "sample": {
+        "seed": 0,
+        "drawn": 1,
+        "confirmed": 1,
+        "note": "The only hit; no Balder, Baldur or Baldr in the three volumes."
+      }
+    },
+    "norse/tyr": {
+      "forms": [
+        {
+          "form": "Tyr",
+          "flags": [
+            "unsure"
+          ],
+          "note": "One hit in the three volumes, in a verse of the Saga of Harald Greyskin (volume 1, scan p. 386): Harald \"lit the fire which burnt to death the son of Tyr\". A kenning for Earl Sigurd; Laing gives no note. Not in the Ynglinga Saga."
+        }
+      ],
+      "sample": {
+        "seed": 0,
+        "drawn": 1,
+        "confirmed": 1,
+        "note": "The only hit was read; that the kenning names the god is not said in the book, so the form stays flagged unsure. No known passage."
+      }
+    },
+    "norse/heimdall": {
+      "forms": [
+        {
+          "form": "Heimdal"
+        }
+      ],
+      "known": [
+        {
+          "volume": "heimskringla-1",
+          "page": 244,
+          "how": "The margin title of the chapter, found by reading the Ynglinga Saga in order (the list of contents gives the saga at printed p. 216 = scan p. 240, not its chapters): \"Odin divides his kingdom: also concerning Gefion\". Chapter V, read in full: \"Heimdal in Himinberg\"."
+        }
+      ],
+      "sample": {
+        "seed": 0,
+        "drawn": 4,
+        "confirmed": 4,
+        "note": "All four hits were read: the Ynglinga Saga once; a verse and Laing's footnote in volume 1 (scan p. 382): \"Heimdal's teeth\" for gold."
+      }
+    },
+    "norse/njord": {
+      "forms": [
+        {
+          "form": "Niord"
+        },
+        {
+          "form": "Niort",
+          "note": "\"Freyr took the kingdom after Niort\": one hit."
+        }
+      ],
+      "known": [
+        {
+          "volume": "heimskringla-1",
+          "page": 247,
+          "how": "The margin title of the chapter, found by reading the Ynglinga Saga in order (the list of contents gives the saga at printed p. 216 = scan p. 240, not its chapters): \"Of Niord's marriage\". Chapter IX: \"Niord took a wife called Skada\"."
+        },
+        {
+          "volume": "heimskringla-1",
+          "page": 248,
+          "how": "The margin title of the chapter, found by reading the Ynglinga Saga in order (the list of contents gives the saga at printed p. 216 = scan p. 240, not its chapters): \"Of Niord\". Chapter XI: \"Niord of Noatun was then the sole sovereign of the Swedes\"."
+        },
+        {
+          "volume": "heimskringla-1",
+          "page": 242,
+          "how": "The margin title of the chapter, found by reading the Ynglinga Saga in order (the list of contents gives the saga at printed p. 216 = scan p. 240, not its chapters): \"Of Odin's war with the people of Vanaland\". Chapter IV: the Vanaland people send \"Niord the Rich, and his son Frey\"."
+        }
+      ]
+    },
+    "norse/idun": {
+      "absent": true,
+      "searched": [
+        "Idun",
+        "Ydun",
+        "Ithun",
+        "Idhun"
+      ],
+      "note": "No form of the name in the three volumes. The Ynglinga Saga was read in full for the chapters on the gods (scan pp. 240 to 250) and does not name her."
+    },
+    "norse/bragi": {
+      "forms": [
+        {
+          "form": "Braga",
+          "note": "The god in a verse of Hakon the Good's Saga (\"To Hermod and to Braga then said Odin\") and in Laing's footnotes (\"Braga, the god of poets\"). Not in the Ynglinga Saga."
+        },
+        {
+          "form": "Braga bowl",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The Ynglinga Saga: \"the full bowl, which was called the Braga-bowl\", over which an heir made his vows. The text does not connect it with the god."
+        },
+        {
+          "form": "Brage the Old",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "Not the god: the skald, \"Brage the Old sings thus of it\" (the Ynglinga Saga)."
+        }
+      ],
+      "sample": {
+        "seed": 0,
+        "drawn": 7,
+        "confirmed": 5,
+        "note": "All seven hits were read. Five name the god (two in the verse, three in Laing's footnotes); one is the Braga-bowl and one the skald Brage the Old, both in the Ynglinga Saga and flagged ambiguous. No known passage: no title or list names him."
+      }
+    },
+    "norse/hel": {
+      "forms": [
+        {
+          "form": "Hael",
+          "note": "Laing's footnote in the Ynglinga Saga: \"Loke's daughter was Hael, who received in the under world those who\" had not fallen in battle."
+        },
+        {
+          "form": "Haele",
+          "note": "Thiodolf's verse in the Ynglinga Saga (\"Grim Haele, clutched his soul away\") and Laing's footnote."
+        },
+        {
+          "form": "Loke's daughter",
+          "kind": "epithet",
+          "note": "Thiodolf's verse in the Ynglinga Saga; Laing's footnote names her Hael."
+        },
+        {
+          "form": "Hel",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "Volume 2: King Magnus's battle-axe \"called Hel\", with Laing's footnote \"Hel — Death; the goddess of Death\"; volume 3, a verse: \"To Hel, death goddess\"."
+        },
+        {
+          "form": "Eric Hael",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "Not the goddess: a man in volume 3 (scan p. 255)."
+        }
+      ],
+      "ocr": {
+        "Hsele": "Haele"
+      },
+      "sample": {
+        "seed": 0,
+        "drawn": 12,
+        "confirmed": 7,
+        "note": "All twelve hits were read. Seven name the goddess: in the Ynglinga Saga \"Loke's daughter\" and \"Hael\" (both on scan p. 255), \"Haele\" (twice, scan p. 282) and \"Hsele\" (scan p. 283), all in Thiodolf's verses and Laing's footnotes; in volume 2 the footnote \"Hel — Death; the goddess of Death\"; in volume 3 the verse \"To Hel, death goddess\". Two are King Magnus's axe named Hel. One is the man Eric Hael. Two, flagged line-break, are pieces of \"Hel-singialand\" and \"Hel-singland\". No known passage: no title names her."
+      }
+    },
+    "norse/skadi": {
+      "forms": [
+        {
+          "form": "Skada",
+          "note": "The Ynglinga Saga: Niord's wife, afterwards Odin's."
+        },
+        {
+          "form": "Skade",
+          "flags": [
+            "unsure"
+          ],
+          "note": "One hit, a verse in volume 3 (scan p. 94): \"Skade's eagle eyes the king's ill luck espies\", sung by a witch-wife in a dream; Laing gives no note."
+        }
+      ],
+      "known": [
+        {
+          "volume": "heimskringla-1",
+          "page": 247,
+          "how": "The margin title of the chapter, found by reading the Ynglinga Saga in order (the list of contents gives the saga at printed p. 216 = scan p. 240, not its chapters): \"Of Niord's marriage\". Chapter IX: \"Niord took a wife called Skada\", and Eyvind's verse \"Queen Skada\"."
+        }
+      ]
+    }
+  },
+  "probes": [
+    {
+      "volume": "heimskringla-1",
+      "page": 241,
+      "result": "Scan pp. 241 to 250 (chapters II to XIV of the Ynglinga Saga, all that it tells of the gods) were read in full and compared with the marks. Found: every Odin, Frigg, Niord, Frey, Freyr, Freya, Thor, Baldor, Heimdal, Skada, \"Yngve\", \"Yngve Frey\", \"Niort\", \"Freyn\" (a recognition error for Frey). Missed at first: \"lord of the mounds\" (Odin) and \"the god of this world\" (Freyr), both added; \"odin\" and \"odins\" in three margin titles, added as recognition errors. Known and not found: \"0dm\" for Odin (scan p. 242; the search does not read a digit as a letter) and \"the ghost' sovereign\" (Odin, scan p. 246). Not recorded: \"Asa's son\" in Eyvind's verse (scan p. 247), next to \"To Odin bore\"."
+    },
+    {
+      "volume": "heimskringla-1",
+      "page": 255,
+      "result": "Read the verse and the footnotes (chapter XX of the Ynglinga Saga). \"Loke's daughter\", \"Loke\", \"Hael\", \"Odin\" and \"Ingve\" are marked. Missed at first: \"Noke\" (Laing's other name for Loke); added. Not searched: \"the fell-one\", \"this goddess\" (Hael)."
+    },
+    {
+      "volume": "heimskringla-1",
+      "page": 112,
+      "result": "A page of Laing's Dissertation on the temple at Upsal, with Adam of Bremen's Latin. Odin, Woden, Thor and Friggia are marked. Not recorded: Adam's Latin \"Fricco\", which Laing renders \"Friggia\". \"King Ingve\" here is a Swedish king, flagged ambiguous."
+    }
+  ]
+}
