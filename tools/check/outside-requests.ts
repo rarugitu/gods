@@ -15,7 +15,8 @@
 // which name an address without loading it.
 //
 // For JavaScript the check reads the text of the script and knows the usual
-// ways to load something. A script could still build an address at run time;
+// ways to load something. An event handler (`onerror="…"`) and a
+// `javascript:` address are read as scripts too. A script could still build an address at run time;
 // the browser test `tests/browser/outside-requests.spec.ts` covers that side
 // by watching what the browser really requests.
 
@@ -30,7 +31,13 @@ import {
   listFiles,
 } from "./files.ts";
 import type { Problem } from "./files.ts";
-import { parseMetaRefresh, parseSrcset, scanCss, scanHtml } from "./html.ts";
+import {
+  decodeCharacterReferences,
+  parseMetaRefresh,
+  parseSrcset,
+  scanCss,
+  scanHtml,
+} from "./html.ts";
 
 /** A finding inside one file: an address and why the browser would load it. */
 export interface Finding {
@@ -169,6 +176,15 @@ export function findInScript(source: string, site: string): Finding[] {
   return findings;
 }
 
+/** A `javascript:` address as the browser runs it: its percent-escapes read. */
+function percentDecoded(value: string): string {
+  try {
+    return decodeURIComponent(value);
+  } catch {
+    return value;
+  }
+}
+
 /** Every full address in a JSON text such as an import map. */
 function findInJson(source: string, site: string, what: string): Finding[] {
   const findings: Finding[] = [];
@@ -183,6 +199,20 @@ function findInJson(source: string, site: string, what: string): Finding[] {
 /** The outside addresses an HTML (or SVG) file would make the browser load. */
 export function findInHtml(source: string, site: string): Finding[] {
   const findings: Finding[] = [];
+
+  // An SVG file opened on its own loads the stylesheet its prolog names.
+  for (const match of source.matchAll(
+    /<\?xml-stylesheet\b[^>]*?\bhref\s*=\s*(?:"([^"]*)"|'([^']*)')/gi,
+  )) {
+    const url = decodeCharacterReferences(match[1] ?? match[2] ?? "");
+    if (isOutside(url, site)) {
+      findings.push({
+        url,
+        line: source.slice(0, match.index).split("\n").length,
+        message: "<?xml-stylesheet?> loads it",
+      });
+    }
+  }
 
   for (const element of scanHtml(source)) {
     const { name, attributes, line } = element;
@@ -245,6 +275,23 @@ export function findInHtml(source: string, site: string): Finding[] {
       );
     }
 
+    // An event handler (`onerror`, `onload`) and a `javascript:` address are
+    // scripts, wherever they stand.
+    for (const [attribute, value] of attributes) {
+      const address = /^\s*javascript:/i.test(value);
+      if (!attribute.startsWith("on") && !address) continue;
+      for (const finding of findInScript(
+        address ? percentDecoded(value) : value,
+        site,
+      )) {
+        findings.push({
+          ...finding,
+          line,
+          message: `in <${name} ${attribute}>: ${finding.message}`,
+        });
+      }
+    }
+
     const style = attributes.get("style");
     if (style !== undefined) {
       for (const finding of findInCss(style, site))
@@ -269,11 +316,10 @@ export function findInHtml(source: string, site: string): Finding[] {
         )) {
           findings.push({ ...finding, line });
         }
-      } else if (
-        type === "" ||
-        type === "module" ||
-        type.endsWith("javascript")
-      ) {
+      } else {
+        // Whatever type the element claims: older names of JavaScript
+        // (`text/ecmascript`, `text/jscript`) still run, and in a block of
+        // data the patterns of a script find nothing.
         for (const finding of findInScript(element.text, site)) {
           findings.push({ ...finding, line: line + (finding.line ?? 1) - 1 });
         }

@@ -348,10 +348,17 @@ export function searchableTexts(
   return texts;
 }
 
-/** Looks for texts of the content in every file of a built site. */
+const holdsHiddenText = (needle: Needle): string =>
+  `holds a text of ${needle.key} that must not be public (${needle.kind}): ${JSON.stringify(needle.text)}`;
+
+/**
+ * Looks for texts in every file of a built site: texts of the content, or,
+ * with a `message` of its own, any other text the build must not hold.
+ */
 export function findTexts(
   directory: string,
   needles: readonly Needle[],
+  message: (needle: Needle) => string = holdsHiddenText,
 ): BuiltProblem[] {
   const problems: BuiltProblem[] = [];
   const unique = new Map<string, Needle>();
@@ -366,10 +373,7 @@ export function findTexts(
     ];
     for (const needle of unique.values()) {
       if (texts.some((text) => holdsText(text, needle.text))) {
-        problems.push({
-          file,
-          message: `holds a text of ${needle.key} that must not be public (${needle.kind}): ${JSON.stringify(needle.text)}`,
-        });
+        problems.push({ file, message: message(needle) });
       }
     }
   }
@@ -475,6 +479,12 @@ export interface PublicCheckOptions extends OtherFiles {
    * is not looked for.
    */
   readonly interfaceTexts: readonly string[];
+  /**
+   * Texts that only the "coming soon" site prints: its title, its
+   * description and its notice, in every language. After the release no
+   * file of the build may hold one.
+   */
+  readonly comingSoonTexts: readonly string[];
 }
 
 export interface PublicCheckResult {
@@ -517,7 +527,8 @@ export function checkComingSoon(
  * language, and no other page; the images of public pages and no other; and
  * no sentence, quote or image text of a file that is not public. Names and
  * titles of such files are not looked for: a public page may print the name
- * of a god who has no public page yet, as plain words.
+ * of a god who has no public page yet, as plain words. And no file still
+ * says that the site is to come.
  */
 export function checkReleased(
   directory: string,
@@ -541,11 +552,22 @@ export function checkReleased(
       .filter((needle) => needle.kind !== "internal")
       .map((needle) => needle.text),
   ]);
+  const comingSoon = options.comingSoonTexts.map((text): Needle => ({
+    text: normaliseForSearch(text),
+    key: "",
+    kind: "label",
+  }));
   return {
     problems: [
       ...checkFileSet(directory, expected, options),
       ...checkNoDraftMarks(directory),
       ...findTexts(directory, needles),
+      ...findTexts(
+        directory,
+        comingSoon,
+        (needle) =>
+          `still says that the site is to come, after the release: ${JSON.stringify(needle.text)}`,
+      ),
     ],
     needles: new Set(needles.map((needle) => needle.text)).size,
     dropped,

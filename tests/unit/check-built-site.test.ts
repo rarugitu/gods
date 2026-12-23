@@ -33,6 +33,11 @@ const model = loadContent(
 const OPTIONS: PublicCheckOptions = {
   publicFiles: ["scripts/language-redirect.js"],
   interfaceTexts: ["Numina", "Page not found", "English", "Polski"],
+  comingSoonTexts: [
+    "Numina – coming soon",
+    "Numina: gods that do not exist. Coming soon.",
+    "The site is being built.",
+  ],
 };
 
 const temporary: string[] = [];
@@ -526,6 +531,33 @@ test("after the release a sentence, a quote or an alt text of a file that is not
     );
     assert.match(problems[0] ?? "", expected);
   }
+});
+
+test('after the release a page that still says "coming soon" fails', () => {
+  const directory = releasedSite({
+    // The description of the bare address, in an attribute.
+    "index.html": page(
+      "Numina",
+      '<meta name="description" content="Numina: gods that do not exist. Coming soon.">',
+    ),
+    "pl/index.html": page("<h1>Numina</h1><p>The site is being built.</p>"),
+  });
+  assert.deepEqual(
+    messages(checkReleased(directory, model, OPTIONS).problems),
+    [
+      'index.html: still says that the site is to come, after the release: "Numina: gods that do not exist. Coming soon."',
+      'pl/index.html: still says that the site is to come, after the release: "The site is being built."',
+    ],
+  );
+  // Before the release these are the words of the site.
+  const before = site({
+    ...COMING_SOON,
+    "en/index.html": page("<h1>Numina</h1><p>The site is being built.</p>"),
+  });
+  assert.deepEqual(
+    messages(checkComingSoon(before, model, OPTIONS).problems),
+    [],
+  );
 });
 
 test("after the release a draft banner or a noindex fails", () => {

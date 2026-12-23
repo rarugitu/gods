@@ -123,6 +123,7 @@ function decode(value: string): string | undefined {
 export function checkLinks(options: LinkCheckOptions): LinkCheckResult {
   const { directory, base } = options;
   const origin = new URL(options.site).origin;
+  const host = new URL(options.site).host;
   const baseDir = baseDirectory(base);
   const files = listFiles(directory);
   const fileSet = new Set(files);
@@ -170,8 +171,9 @@ export function checkLinks(options: LinkCheckOptions): LinkCheckResult {
     }
     // Only web addresses lead to files: `mailto:`, `tel:`, `data:` do not.
     if (target.protocol !== "http:" && target.protocol !== "https:") return;
-    // Another site. The check does not follow it.
-    if (target.origin !== origin) return;
+    // Another site. The check does not follow it. The site's own host over
+    // `http:` is still the site: such a link is checked like any other.
+    if (target.host !== host) return;
 
     // The host serves 404.html for every missing address, at any depth, so an
     // address relative to the page would lead somewhere else each time.

@@ -75,6 +75,15 @@ test("every way of loading from another server fails", () => {
     {
       "alternate-stylesheet.html": ["https://styles.example.net/dark.css"],
       "base.html": ["https://elsewhere.example.net/"],
+      "character-references.html": [
+        "https://cdn.example.net/hidden.js",
+        "//images.example.net/hidden.png",
+      ],
+      "comment.html": [
+        "https://cdn.example.net/after-a-comment.js",
+        "https://cdn.example.net/after-another.js",
+      ],
+      "event-handler.html": ["https://stats.example.net/error"],
       "fonts.css": [
         "https://fonts.example.net/serif.css",
         "https://fonts.example.net/serif.woff2",
@@ -93,6 +102,7 @@ test("every way of loading from another server fails", () => {
         "https://fonts.example.net/serif.css",
         "https://images.example.net/paper.png",
       ],
+      "javascript-url.html": ["https://api.example.net/from-a-frame"],
       "loader.js": [
         "https://cdn.example.net/module.js",
         "https://stats.example.net/beacon",
@@ -106,12 +116,18 @@ test("every way of loading from another server fails", () => {
         "https://media.example.net/thing.swf",
       ],
       "meta-refresh.html": ["https://elsewhere.example.net/"],
+      "minified.css": [
+        "https://fonts.example.net/minified.css",
+        "https://images.example.net/after-a-string.png",
+        "https://images.example.net/escaped.png",
+      ],
       "module.mjs": ["https://cdn.example.net/thing.js"],
       "picture.svg": ["https://images.example.net/inside-svg.png"],
       "ping.html": ["https://stats.example.net/click"],
       "plain-http.html": ["http://example.org/gods/app.js"],
       "preconnect.html": ["https://fonts.example.net"],
       "protocol-relative.html": ["//cdn.example.net/library.js"],
+      "script-type.html": ["https://api.example.net/old-type"],
       "script.html": ["https://cdn.example.net/library.js"],
       "srcdoc.html": ["https://images.example.net/inside-a-frame.png"],
       "stylesheet.html": ["https://fonts.example.net/css?family=Serif"],
@@ -155,6 +171,48 @@ test("a hyperlink is allowed, the same address as a resource is not", () => {
   assert.equal(
     findInHtml(`<a href="/gods/" ping="${address}">x</a>`, SITE).length,
     1,
+  );
+});
+
+test("an address hidden from a quick reading is still found", () => {
+  const hidden: readonly string[] = [
+    // An event handler and a `javascript:` address are scripts.
+    `<body onload="new Image().src = 'https://stats.example.net/p.gif'">`,
+    `<a href="javascript:fetch('https://api.example.net/x')">x</a>`,
+    // Character references a browser reads: named, and numeric without ";".
+    `<img src="&sol;&sol;images.example.net/a.png">`,
+    `<img src="h&Tab;ttps&colon;&bsol;&bsol;images.example.net/a.png">`,
+    `<img src="&#x2f&#x2f;images.example.net/a.png">`,
+    // A comment ends where a browser ends it.
+    `<!---><img src="https://images.example.net/a.png"><!-- -->`,
+    // The stylesheet of an SVG file that is opened on its own.
+    `<?xml-stylesheet type="text/css" href="https://styles.example.net/a.css"?><svg xmlns="http://www.w3.org/2000/svg"/>`,
+    // Any inline script is read, whatever type it claims.
+    `<script type="text/jscript">fetch("https://api.example.net/x")</script>`,
+  ];
+  for (const source of hidden) {
+    assert.equal(findInHtml(source, SITE).length, 1, source);
+  }
+  for (const css of [
+    `@import"https://fonts.example.net/a.css";`,
+    `a{background:u\\72l(https://images.example.net/a.png)}`,
+    `a{background:url("https\\3a //images.example.net/a.png")}`,
+    `a{background:url("\\2f\\2fimages.example.net/a.png")}`,
+    `a{content:"/*";background:url(https://images.example.net/a.png);quotes:"*/"}`,
+  ]) {
+    assert.equal(findInCss(css, SITE).length, 1, css);
+  }
+  // The same on the site's own addresses is no finding.
+  assert.deepEqual(
+    findInHtml(
+      `<body onload="fetch('/gods/a.json')"><img src="&sol;gods&sol;a.png"><!----><a href="javascript:void(0)">x</a>`,
+      SITE,
+    ),
+    [],
+  );
+  assert.deepEqual(
+    findInCss(`@import"./a.css";a{background:url("\\2fgods/a.png")}`, SITE),
+    [],
   );
 });
 

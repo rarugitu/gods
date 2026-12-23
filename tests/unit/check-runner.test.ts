@@ -162,6 +162,8 @@ test("the repository's list of steps is valid and holds every kind of check", ()
     "lint",
     "types",
     "unit",
+    "sources",
+    "content",
     "build",
     "links",
     "outside-requests",
@@ -171,6 +173,12 @@ test("the repository's list of steps is valid and holds every kind of check", ()
   ]) {
     assert.ok(names.includes(name), `the step "${name}" is missing`);
   }
+  // The checks of the repository's own books and pages run on what is in
+  // the repository: their unit tests alone would prove them on fixtures only.
+  const commandOf = (name: string): string =>
+    STEPS.find((step) => step.name === name)?.command ?? "";
+  assert.match(commandOf("sources"), /^node tools\/sources\/verify\.ts\b/);
+  assert.equal(commandOf("content"), "node tools/content/check.ts");
   // The checks of the built site come after the build and depend on it.
   for (const name of ["links", "outside-requests", "public-build", "browser"]) {
     const step = STEPS.find((item) => item.name === name);

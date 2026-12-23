@@ -9,6 +9,8 @@
 //
 //   unreleased   public build, released: false   the "coming soon" site alone
 //   released     public build, released: true    approved pages only
+//   intro-only   public build, released: true, of the fixture with an
+//                approved introduction to a pantheon that has no public page
 //   draft        draft build of the fixture with one stale approval laid
 //                over it: every page, the banner exactly on the drafts
 //
@@ -56,6 +58,7 @@ import { publicCheckOptions } from "./public-build.ts";
 
 export const FIXTURE = "tests/fixtures/site-content";
 export const STALE_OVERLAY = "tests/fixtures/site-content-stale";
+export const INTRO_OVERLAY = "tests/fixtures/site-content-intro-only";
 /** Where the builds of this check go. The browser tests open `draft`. */
 export const OUT = "dist-check";
 
@@ -242,6 +245,30 @@ const NEVER_LINKED = [
   "#count-stone",
   "testia-lamp",
   "umbra-shade",
+];
+
+/**
+ * The fixture with the introduction of tests/fixtures/site-content-intro-only
+ * laid over it: the Mockish pantheon then has a public introduction and no
+ * public page. Its page shows the introduction and nothing of the list.
+ */
+const INTRO_ONLY_PAGES = [
+  ...RELEASED_PAGES,
+  ...inLanguages(["mockish/"]),
+].sort();
+const INTRO_ONLY_SHOWS: readonly (readonly [string, string])[] = [
+  [
+    "en/mockish/index.html",
+    "An approved introduction to a pantheon none of whose pages is ready.",
+  ],
+  ["pl/mockish/index.html", "Zatwierdzony wstęp do panteonu"],
+];
+/** The heading of the list and the words the draft preview has for an empty one. */
+const EMPTY_LIST_WORDS = [
+  "Mockish gods",
+  "Bogowie atrapowi",
+  "Not filled in yet",
+  "Jeszcze nieuzupełnione",
 ];
 
 // ---------------------------------------------------------------------------
@@ -554,6 +581,54 @@ function main(): number {
             ]
           : []),
       ],
+    );
+    findings.group(
+      "its links are whole and it loads nothing from outside",
+      linksAndRequests(directory),
+    );
+  }
+
+  // (b2) After the release, a pantheon whose introduction alone is public.
+  console.log(
+    "\nPublic build, released: true, of a pantheon with an introduction and no public page",
+  );
+  const introRoot = fixtureCopy("intro-only", (root) => {
+    cpSync(INTRO_OVERLAY, root, { recursive: true });
+  });
+  const introOnly = build("intro-only", {
+    released: "true",
+    contentRoot: introRoot,
+  });
+  findings.group("it builds", built(introOnly));
+  if (introOnly.status === 0) {
+    const directory = introOnly.directory;
+    const introModel = loadContent(introRoot);
+    findings.group("the pantheon has its page, with the introduction", [
+      ...sameList("page", filesOf(directory).pages, INTRO_ONLY_PAGES),
+      ...INTRO_ONLY_SHOWS.filter(([file, words]) => {
+        const path = join(directory, file);
+        return (
+          !existsSync(path) ||
+          !searchableTexts(file, readFileSync(path, "utf8")).some((text) =>
+            charactersOf(text).includes(words),
+          )
+        );
+      }).map(
+        ([file, words]) =>
+          `${directory}/${file} lacks ${JSON.stringify(words)}`,
+      ),
+    ]);
+    findings.group(
+      "a public page has no empty list, and no words of the draft preview for one",
+      filesWith(directory, EMPTY_LIST_WORDS),
+    );
+    findings.group(
+      "the generic rules hold",
+      builtProblems(
+        directory,
+        checkReleased(directory, introModel, publicCheckOptions(introModel))
+          .problems,
+      ),
     );
     findings.group(
       "its links are whole and it loads nothing from outside",

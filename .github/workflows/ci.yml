@@ -13,6 +13,12 @@ on:
 permissions:
   contents: read
 
+# Runs for one branch go one after another, so that on `main` the newest
+# commit is always the last one deployed.
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: false
+
 env:
   ASTRO_TELEMETRY_DISABLED: "1"
 

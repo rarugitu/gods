@@ -58,6 +58,13 @@ test("a fragment that names no id of the target page fails", () => {
   );
 });
 
+test("a link to the site's own host over http: is checked like any other", () => {
+  assert.deepEqual(found("plain-http"), [
+    "index.html: http://example.org/gods/pl/",
+    "index.html: http://example.org/gods/en/#family",
+  ]);
+});
+
 test("an internal link without the address prefix fails", () => {
   assert.deepEqual(found("outside-base"), [
     "index.html: /en/",

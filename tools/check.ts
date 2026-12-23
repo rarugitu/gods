@@ -17,6 +17,10 @@ export const STEPS: readonly Step[] = [
   { name: "lint", command: "npm run --silent lint" },
   { name: "types", command: "npm run --silent typecheck" },
   { name: "unit", command: "npm run --silent test:unit" },
+  // The repository's own books and pages: the stored text is as it was
+  // fetched, and the content passes the format check and the content rules.
+  { name: "sources", command: "node tools/sources/verify.ts" },
+  { name: "content", command: "node tools/content/check.ts" },
   { name: "build", command: "npm run --silent build" },
   { name: "links", command: "node tools/check/links.ts dist", needs: "build" },
   {

@@ -52,6 +52,24 @@ test("scanHtml decodes character references in attribute values", () => {
   assert.equal(element?.attributes.get("href"), "/a/?x=1&y=2#życie");
   assert.equal(element?.attributes.get("title"), '"q" ż &unknown;');
   assert.equal(decodeCharacterReferences("&lt;&gt;&apos;"), "<>'");
+  // The references a browser reads in an address: the named ones of ASCII
+  // characters, and numeric ones without the closing ";".
+  assert.equal(
+    decodeCharacterReferences("https&colon;&sol;&sol;a&period;example&bsol;b"),
+    "https://a.example\\b",
+  );
+  assert.equal(decodeCharacterReferences("a&Tab;b&NewLine;c"), "a\tb\nc");
+  assert.equal(decodeCharacterReferences("&#47&#x2F/&#58;x"), "///:x");
+});
+
+test("scanHtml ends a comment where a browser ends it", () => {
+  const elements = scanHtml(
+    `<!--><a href="/one/"><!---><a href="/two/"><!-- x --!><a href="/three/"><!-- <a href="/commented/"> --><!----><a href="/four/">`,
+  );
+  assert.deepEqual(
+    elements.map((element) => element.attributes.get("href")),
+    ["/one/", "/two/", "/three/", "/four/"],
+  );
 });
 
 test("scanHtml keeps the first of two attributes with one name, and survives a cut-off tag", () => {
@@ -95,6 +113,22 @@ test("scanCss finds url(), @import and image-set() and skips comments", () => {
       "url() c.png",
       "url() d.png",
       "url() f.png",
+    ],
+  );
+});
+
+test("scanCss reads minified imports, escapes and strings as a browser does", () => {
+  const css = `@import"a.css";.x{background:u\\72l(b.png)}.y{background:url("c\\2e png")}.z{content:"/*";background:url(d.png);quotes:"*/"}.w{content:'it\\'s /* still a string';background:url(e.png)}/* url(commented.png) */`;
+  assert.deepEqual(
+    scanCss(css)
+      .map((reference) => `${reference.kind} ${reference.url}`)
+      .sort(),
+    [
+      "@import a.css",
+      "url() b.png",
+      "url() c.png",
+      "url() d.png",
+      "url() e.png",
     ],
   );
 });

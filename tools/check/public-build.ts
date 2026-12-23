@@ -13,7 +13,8 @@
 //                     any file of the build
 //   released: true    the pages of the files that are approved in every
 //                     language, in every language, and no other page; no
-//                     sentence, quote or image of any other file
+//                     sentence, quote or image of any other file; and no
+//                     file that still says "coming soon"
 //
 // In both states: no draft banner, no mark of the draft preview, and no
 // "noindex" besides the "not found" page.
@@ -52,12 +53,21 @@ export function publicCheckOptions(
   repository: string = process.cwd(),
 ): PublicCheckOptions {
   const publicDir = join(repository, "public");
+  const texts = model.languages.map((language) =>
+    loadInterfaceTexts(language.code, repository),
+  );
   return {
     publicFiles: existsSync(publicDir) ? listFiles(publicDir) : [],
+    // The tagline is not among them: the bare address prints it in any state.
+    comingSoonTexts: texts.flatMap(({ comingSoon }) => [
+      comingSoon.title,
+      comingSoon.description,
+      comingSoon.status,
+    ]),
     interfaceTexts: [
-      ...model.languages.flatMap((language) => [
+      ...model.languages.flatMap((language, index) => [
         language.name,
-        ...leaves(loadInterfaceTexts(language.code, repository)),
+        ...leaves(texts[index]),
       ]),
       ...leaves([
         model.pantheons.map((item) => [item.name, item.mythology, item.gods]),

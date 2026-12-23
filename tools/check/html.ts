@@ -26,19 +26,66 @@ const TEXT_ELEMENTS: readonly string[] = [
   "title",
 ];
 
+// The named references of every ASCII character, and of the no-break space.
+// All of them matter: an address is another server's by its ":" and "/", and
+// a browser reads `&colon;&sol;&sol;` as it reads `://`.
 const NAMED_REFERENCES: Readonly<Record<string, string>> = {
-  amp: "&",
-  lt: "<",
-  gt: ">",
+  Tab: "\t",
+  NewLine: "\n",
+  excl: "!",
   quot: '"',
+  QUOT: '"',
+  num: "#",
+  dollar: "$",
+  percnt: "%",
+  amp: "&",
+  AMP: "&",
   apos: "'",
+  lpar: "(",
+  rpar: ")",
+  ast: "*",
+  midast: "*",
+  plus: "+",
+  comma: ",",
+  period: ".",
+  sol: "/",
+  colon: ":",
+  semi: ";",
+  lt: "<",
+  LT: "<",
+  equals: "=",
+  gt: ">",
+  GT: ">",
+  quest: "?",
+  commat: "@",
+  lsqb: "[",
+  lbrack: "[",
+  bsol: "\\",
+  rsqb: "]",
+  rbrack: "]",
+  Hat: "^",
+  lowbar: "_",
+  UnderBar: "_",
+  grave: "`",
+  DiacriticalGrave: "`",
+  fjlig: "fj",
+  lcub: "{",
+  lbrace: "{",
+  verbar: "|",
+  vert: "|",
+  VerticalLine: "|",
+  rcub: "}",
+  rbrace: "}",
   nbsp: "\u00a0",
 };
 
-/** Decodes the character references of an attribute value. */
+/**
+ * Decodes the character references of an attribute value. A numeric
+ * reference counts without its closing ";" too, as it does in a browser.
+ */
 export function decodeCharacterReferences(value: string): string {
   return value.replace(
-    /&(?:#[xX]([0-9a-fA-F]+)|#([0-9]+)|([a-zA-Z]+));/g,
+    /&(?:#[xX]([0-9a-fA-F]+);?|#([0-9]+);?|([a-zA-Z][a-zA-Z0-9]*);)/g,
     (whole, hex?: string, decimal?: string, name?: string) => {
       if (name !== undefined) return NAMED_REFERENCES[name] ?? whole;
       const code =
@@ -53,6 +100,21 @@ const WHITESPACE = /[\t\n\f\r ]/;
 
 function isWhitespace(char: string | undefined): boolean {
   return char !== undefined && WHITESPACE.test(char);
+}
+
+/**
+ * Where the comment that opens before `from` ends, as a browser reads it:
+ * at "-->" or "--!>", and at once for the empty comments `<!-->` and `<!--->`.
+ * A check that read on to a later "-->" would miss the tags in between.
+ */
+function commentEnd(source: string, from: number): number {
+  if (source.startsWith(">", from)) return from + 1;
+  if (source.startsWith("->", from)) return from + 2;
+  const plain = source.indexOf("-->", from);
+  const bang = source.indexOf("--!>", from);
+  if (plain === -1 && bang === -1) return source.length;
+  if (bang === -1 || (plain !== -1 && plain < bang)) return plain + 3;
+  return bang + 4;
 }
 
 /** Lists the start tags of an HTML document in document order. */
@@ -76,8 +138,7 @@ export function scanHtml(source: string): HtmlElement[] {
     if (open === -1) break;
 
     if (source.startsWith("<!--", open)) {
-      const close = source.indexOf("-->", open + 4);
-      position = close === -1 ? source.length : close + 3;
+      position = commentEnd(source, open + 4);
       continue;
     }
     const next = source[open + 1];
@@ -216,12 +277,61 @@ export interface CssReference {
   readonly kind: "url()" | "@import" | "image-set()";
 }
 
+/**
+ * A stylesheet without its comments. A string is kept whole: `"/*"` opens no
+ * comment, so nothing after it is hidden from the check.
+ */
+function withoutCssComments(source: string): string {
+  let out = "";
+  let position = 0;
+  while (position < source.length) {
+    const char = source[position];
+    if (char === '"' || char === "'") {
+      // To the closing quote; a line break ends a string that is not closed.
+      let end = position + 1;
+      while (
+        end < source.length &&
+        source[end] !== char &&
+        source[end] !== "\n"
+      ) {
+        end += source[end] === "\\" ? 2 : 1;
+      }
+      out += source.slice(position, end + 1);
+      position = end + 1;
+    } else if (source.startsWith("/*", position)) {
+      const close = source.indexOf("*/", position + 2);
+      out += " ";
+      position = close === -1 ? source.length : close + 2;
+    } else {
+      out += char;
+      position += 1;
+    }
+  }
+  return out;
+}
+
+/**
+ * Reads the escapes of a stylesheet: `\3a ` is ":" and `u\72l(` is `url(`
+ * to a browser, so they are to the checks.
+ */
+function decodeCssEscapes(css: string): string {
+  return css.replace(
+    /\\(?:([0-9a-fA-F]{1,6})[\t\n\f\r ]?|\r?\n|([^\n\r\f]))/g,
+    (_whole, hex?: string, char?: string) => {
+      if (hex === undefined) return char ?? "";
+      const code = parseInt(hex, 16);
+      return code > 0 && code <= 0x10ffff ? String.fromCodePoint(code) : "";
+    },
+  );
+}
+
 /** The addresses a stylesheet (or a `style` attribute) names. */
 export function scanCss(source: string): CssReference[] {
-  const css = source.replace(/\/\*[\s\S]*?\*\//g, " ");
+  const css = decodeCssEscapes(withoutCssComments(source));
   const references: CssReference[] = [];
 
-  for (const match of css.matchAll(/@import\s+(?:"([^"]*)"|'([^']*)')/gi)) {
+  // No space is needed before the string: minified styles write `@import"…"`.
+  for (const match of css.matchAll(/@import\s*(?:"([^"]*)"|'([^']*)')/gi)) {
     references.push({ url: match[1] ?? match[2] ?? "", kind: "@import" });
   }
   for (const match of css.matchAll(
