@@ -44,9 +44,7 @@ claims:
       fingerprint: sha256:a05e2eab2039f874
   - id: g3
     text:
-      en:
-        In the *Iliad*, Zeus takes the aegis, wraps Mount Ida in clouds, thunders
-        and shakes it.
+      en: In the *Iliad*, Zeus takes the aegis, thunders and shakes it.
     cites:
       - source: iliad
         passage: "17.593–596"
@@ -57,6 +55,13 @@ claims:
               the son of Cronos took his tasselled aegis, all gleaming bright, and
               enfolded Ida with clouds, and lightened and thundered mightily,
               and shook the aegis
+          - text: giving victory to the Trojans, but the Achaeans he drave in rout
+      - source: iliad
+        passage: "17.626–627"
+        volume: iliad-2
+        pages: [287]
+        quotes:
+          - text: how that Zeus was giving to the Trojans victory to turn the tide of battle
     check:
       verdict: partly
       note: "Iliad 17.593–596 says: “the son of Cronos took his tasselled aegis, all gleaming bright, and enfolded Ida with clouds, and lightened and thundered mightily, and shook the aegis”. Not carried: (1) “shakes it” reads as if he shook Mount Ida; the passage says that he shook the aegis. (2) The cited lines print “the son of Cronos” and “Ida”, not “Zeus” and “Mount”; Zeus is not named anywhere on the cited scan page. The taking of the aegis, the clouds and the thunder are carried."
