@@ -1,0 +1,783 @@
+{
+  "format": 1,
+  "pageMarks": {
+    "en": [
+      "p.",
+      "pp."
+    ],
+    "pl": [
+      "s.",
+      "s."
+    ]
+  },
+  "entryMarks": {
+    "en": "s.v.",
+    "pl": "hasło"
+  },
+  "originalNotes": {
+    "grc": {
+      "en": "Greek text",
+      "pl": "tekst grecki"
+    },
+    "la": {
+      "en": "Latin text",
+      "pl": "tekst łaciński"
+    },
+    "non": {
+      "en": "Old Norse text",
+      "pl": "tekst staronordyjski"
+    }
+  },
+  "volumeNames": {
+    "wiersze": {
+      "en": "Wiersze (test)",
+      "pl": "Wiersze (próba)"
+    },
+    "dwujezyczne": {
+      "en": "Dwujęzyczne (test)",
+      "pl": "Dwujęzyczne (próba)"
+    },
+    "strony": {
+      "en": "Strony (test)",
+      "pl": "Strony (próba)"
+    },
+    "slownik": {
+      "en": "Dictionary (test)",
+      "pl": "Słownik (próba)"
+    },
+    "tylko-w-planie": {
+      "en": "Planned only (test)",
+      "pl": "Tylko w planie (próba)"
+    }
+  },
+  "schemes": [
+    {
+      "source": "hesiod",
+      "status": "provisional",
+      "cited": "Work and line of the Greek text: Theogony 453–506.",
+      "numbering": "The lines of the Greek original, printed in the margin of the Greek page. The English prose faces it.",
+      "basis": "SOURCES.md; whole-book text of hesiodhomerichym00hesi_0 read on 2026-12-23 (archive.org/stream): Greek pages carry line numbers at line ends (765, 769 …), the facing English pages carry none; the running head of an English page is the name of the work.",
+      "original": "grc",
+      "works": [
+        {
+          "id": "theogony",
+          "names": {
+            "en": "Theogony",
+            "pl": "Teogonia"
+          },
+          "levels": [
+            {
+              "name": "line"
+            }
+          ]
+        },
+        {
+          "id": "works-and-days",
+          "names": {
+            "en": "Works and Days",
+            "pl": "Prace i dni"
+          },
+          "levels": [
+            {
+              "name": "line"
+            }
+          ]
+        }
+      ],
+      "example": "theogony 453–506",
+      "toConfirm": [
+        "That the margin numbers of the Greek pages are recognised well enough to give each page its first line; if not, set them from page images in overrides.json.",
+        "That each English page holds the same lines as the Greek page it faces (ten samples against page images).",
+        "The volume also holds the Shield of Heracles, fragments and the Homerica, which the row of SOURCES.md does not name: they have no work id here and cannot be cited until the owner adds them."
+      ]
+    },
+    {
+      "source": "iliada",
+      "status": "confirmed",
+      "cited": "Book and line of the translation: Iliada 1.22–47 (księga 1, wiersze 22–47).",
+      "numbering": "Dmochowski's own count of his Polish lines, which is not the count of the Greek. The running head of a page gives the number of lines that stand before it (\"w. 566\": the page opens with line 567); the first page of a book has no such head and opens with line 1. The lines themselves carry no numbers, so a line is found by counting down from the head. The notes of volume 3 cite the poem the same way (\"w. 651\").",
+      "basis": "Stored text of iliada-1 and iliada-2 and page images, 2026-12-23 (PASSAGES.md, sample check).",
+      "works": [
+        {
+          "id": "iliada",
+          "names": {
+            "en": "Iliada",
+            "pl": "Iliada"
+          },
+          "levels": [
+            {
+              "name": "book",
+              "max": 24
+            },
+            {
+              "name": "line"
+            }
+          ]
+        }
+      ],
+      "example": "1.22–47"
+    },
+    {
+      "source": "odyseja",
+      "status": "confirmed",
+      "cited": "Book (pieśń) and printed page: Odyseja, pieśń 11, s. 284.",
+      "numbering": "The printed page numbers of the 1873 printing. The book prints no line numbers, and Siemieński's rhymed lines do not follow the Greek line for line (book 1 fills about 530 printed lines), so no line address exists that a reader could find.",
+      "basis": "Stored text of odyseja and page images, 2026-12-23 (PASSAGES.md, sample check).",
+      "works": [
+        {
+          "id": "odyseja",
+          "names": {
+            "en": "Odyseja",
+            "pl": "Odyseja"
+          },
+          "levels": [
+            {
+              "name": "book",
+              "max": 24,
+              "label": {
+                "en": "book",
+                "pl": "pieśń"
+              }
+            },
+            {
+              "name": "page",
+              "type": "page"
+            }
+          ]
+        }
+      ],
+      "example": "11 p. 284"
+    },
+    {
+      "source": "apollodorus",
+      "status": "provisional",
+      "cited": "Book, chapter and section: The Library 1.6.1; for the Epitome, chapter and section: Epitome 1.5.",
+      "numbering": "The books, chapters and sections of the Greek text, as Frazer prints them. The running head of an English page gives them (\"THE LIBRARY, I. vi. 1-2\"); addresses write all three in arabic.",
+      "basis": "SOURCES.md; whole-book text of apollodoruslibra01apol read on 2026-12-23 (archive.org/stream). Volume 2 was not read.",
+      "original": "grc",
+      "works": [
+        {
+          "id": "library",
+          "names": {
+            "en": "The Library",
+            "pl": "Biblioteka"
+          },
+          "levels": [
+            {
+              "name": "book",
+              "max": 3
+            },
+            {
+              "name": "chapter"
+            },
+            {
+              "name": "section"
+            }
+          ]
+        },
+        {
+          "id": "epitome",
+          "names": {
+            "en": "Epitome",
+            "pl": "Epitome"
+          },
+          "levels": [
+            {
+              "name": "chapter"
+            },
+            {
+              "name": "section"
+            }
+          ]
+        }
+      ],
+      "example": "library 1.6.1–3",
+      "toConfirm": [
+        "Where book 3 ends and the Epitome begins (volume 2), and how its running heads read.",
+        "Whether section numbers stand in the margin or inside the lines of the English text, and whether they are recognised.",
+        "Frazer's notes fill much of each page: they are cited as edition-notes by printed page.",
+        "Ten samples against page images."
+      ]
+    },
+    {
+      "source": "metamorphoses",
+      "status": "provisional",
+      "cited": "Book and line of the Latin text: Metamorphoses 1.1–7.",
+      "numbering": "The lines of the Latin original, printed in the margin of the Latin page. The running head of an English page names only the book, so the lines of a page come from the Latin page it faces.",
+      "basis": "SOURCES.md; whole-book text of metamorphoses01oviduoft (running heads \"METAMORPHOSES BOOK I\" to \"BOOK VIII\" found) read on 2026-12-23 (archive.org/stream).",
+      "original": "la",
+      "works": [
+        {
+          "id": "metamorphoses",
+          "names": {
+            "en": "Metamorphoses",
+            "pl": "Metamorfozy"
+          },
+          "levels": [
+            {
+              "name": "book",
+              "max": 15
+            },
+            {
+              "name": "line"
+            }
+          ]
+        }
+      ],
+      "example": "1.1–7",
+      "toConfirm": [
+        "That the margin numbers of the Latin pages are recognised well enough to give each page its first line.",
+        "That each English page holds the lines of the Latin page it faces.",
+        "Ten samples against page images."
+      ]
+    },
+    {
+      "source": "przemiany",
+      "status": "confirmed",
+      "cited": "Book and line of the translation: Przemiany 1.105–112 (księga 1, wiersze 105–112).",
+      "numbering": "Kiciński's own count of his Polish lines, printed at the end of every fifth line of the Polish (right-hand) page. The Latin stands on the left-hand page with its own line numbers; the two counts drift apart and meet again, so a Polish line number is not a Latin one. The printed numbering has breaks, on the Latin pages above all: here and there it steps back, so that a few numbers stand for two lines each, or jumps ahead, so that a few numbers stand for no line. The index of the volume records each break (\"breaks\"), and an address always means the number as printed. The notes after each book cite page and Polish line (\"Str. 43 w. 594\"). The Latin pages are cited as originals: \"przemiany 1.76–88\".",
+      "basis": "Stored text of przemiany-1, -2, -3 and page images, 2026-12-23 (PASSAGES.md, sample check).",
+      "original": "la",
+      "works": [
+        {
+          "id": "przemiany",
+          "names": {
+            "en": "Przemiany",
+            "pl": "Przemiany"
+          },
+          "levels": [
+            {
+              "name": "book",
+              "max": 15
+            },
+            {
+              "name": "line"
+            }
+          ]
+        }
+      ],
+      "example": "1.105–112"
+    },
+    {
+      "source": "poetic-edda",
+      "status": "provisional",
+      "cited": "Poem and stanza, in Bellows's spelling and numbering: Voluspo 45.",
+      "numbering": "Bellows's stanza numbers, printed before each stanza (\"1. Hearing I ask …\"). They differ from the numbers of other editions. Two pieces are prose and are cited by printed page.",
+      "basis": "SOURCES.md; whole-book text of poeticedda00edda read on 2026-12-23 (archive.org/stream): the table of contents (35 pieces) and the numbered stanzas of Voluspo.",
+      "works": [
+        {
+          "id": "voluspo",
+          "names": {
+            "en": "Voluspo",
+            "pl": "Voluspo"
+          },
+          "levels": [
+            {
+              "name": "stanza"
+            }
+          ]
+        },
+        {
+          "id": "hovamol",
+          "names": {
+            "en": "Hovamol",
+            "pl": "Hovamol"
+          },
+          "levels": [
+            {
+              "name": "stanza"
+            }
+          ]
+        },
+        {
+          "id": "vafthruthnismol",
+          "names": {
+            "en": "Vafthruthnismol",
+            "pl": "Vafthruthnismol"
+          },
+          "levels": [
+            {
+              "name": "stanza"
+            }
+          ]
+        },
+        {
+          "id": "grimnismol",
+          "names": {
+            "en": "Grimnismol",
+            "pl": "Grimnismol"
+          },
+          "levels": [
+            {
+              "name": "stanza"
+            }
+          ]
+        },
+        {
+          "id": "skirnismol",
+          "names": {
+            "en": "Skirnismol",
+            "pl": "Skirnismol"
+          },
+          "levels": [
+            {
+              "name": "stanza"
+            }
+          ]
+        },
+        {
+          "id": "harbarthsljoth",
+          "names": {
+            "en": "Harbarthsljoth",
+            "pl": "Harbarthsljoth"
+          },
+          "levels": [
+            {
+              "name": "stanza"
+            }
+          ]
+        },
+        {
+          "id": "hymiskvitha",
+          "names": {
+            "en": "Hymiskvitha",
+            "pl": "Hymiskvitha"
+          },
+          "levels": [
+            {
+              "name": "stanza"
+            }
+          ]
+        },
+        {
+          "id": "lokasenna",
+          "names": {
+            "en": "Lokasenna",
+            "pl": "Lokasenna"
+          },
+          "levels": [
+            {
+              "name": "stanza"
+            }
+          ]
+        },
+        {
+          "id": "thrymskvitha",
+          "names": {
+            "en": "Thrymskvitha",
+            "pl": "Thrymskvitha"
+          },
+          "levels": [
+            {
+              "name": "stanza"
+            }
+          ]
+        },
+        {
+          "id": "alvissmol",
+          "names": {
+            "en": "Alvissmol",
+            "pl": "Alvissmol"
+          },
+          "levels": [
+            {
+              "name": "stanza"
+            }
+          ]
+        },
+        {
+          "id": "baldrs-draumar",
+          "names": {
+            "en": "Baldrs Draumar",
+            "pl": "Baldrs Draumar"
+          },
+          "levels": [
+            {
+              "name": "stanza"
+            }
+          ]
+        },
+        {
+          "id": "rigsthula",
+          "names": {
+            "en": "Rigsthula",
+            "pl": "Rigsthula"
+          },
+          "levels": [
+            {
+              "name": "stanza"
+            }
+          ]
+        },
+        {
+          "id": "hyndluljoth",
+          "names": {
+            "en": "Hyndluljoth",
+            "pl": "Hyndluljoth"
+          },
+          "levels": [
+            {
+              "name": "stanza"
+            }
+          ]
+        },
+        {
+          "id": "svipdagsmol",
+          "names": {
+            "en": "Svipdagsmol",
+            "pl": "Svipdagsmol"
+          },
+          "levels": [
+            {
+              "name": "stanza"
+            }
+          ]
+        },
+        {
+          "id": "volundarkvitha",
+          "names": {
+            "en": "Völundarkvitha",
+            "pl": "Völundarkvitha"
+          },
+          "levels": [
+            {
+              "name": "stanza"
+            }
+          ]
+        },
+        {
+          "id": "helgakvitha-hjorvarthssonar",
+          "names": {
+            "en": "Helgakvitha Hjorvarthssonar",
+            "pl": "Helgakvitha Hjorvarthssonar"
+          },
+          "levels": [
+            {
+              "name": "stanza"
+            }
+          ]
+        },
+        {
+          "id": "helgakvitha-hundingsbana-i",
+          "names": {
+            "en": "Helgakvitha Hundingsbana I",
+            "pl": "Helgakvitha Hundingsbana I"
+          },
+          "levels": [
+            {
+              "name": "stanza"
+            }
+          ]
+        },
+        {
+          "id": "helgakvitha-hundingsbana-ii",
+          "names": {
+            "en": "Helgakvitha Hundingsbana II",
+            "pl": "Helgakvitha Hundingsbana II"
+          },
+          "levels": [
+            {
+              "name": "stanza"
+            }
+          ]
+        },
+        {
+          "id": "fra-dautha-sinfjotla",
+          "names": {
+            "en": "Fra Dautha Sinfjotla",
+            "pl": "Fra Dautha Sinfjotla"
+          },
+          "levels": [
+            {
+              "name": "page",
+              "type": "page"
+            }
+          ],
+          "note": "A prose piece: cited by printed page."
+        },
+        {
+          "id": "gripisspo",
+          "names": {
+            "en": "Gripisspo",
+            "pl": "Gripisspo"
+          },
+          "levels": [
+            {
+              "name": "stanza"
+            }
+          ]
+        },
+        {
+          "id": "reginsmol",
+          "names": {
+            "en": "Reginsmol",
+            "pl": "Reginsmol"
+          },
+          "levels": [
+            {
+              "name": "stanza"
+            }
+          ]
+        },
+        {
+          "id": "fafnismol",
+          "names": {
+            "en": "Fafnismol",
+            "pl": "Fafnismol"
+          },
+          "levels": [
+            {
+              "name": "stanza"
+            }
+          ]
+        },
+        {
+          "id": "sigrdrifumol",
+          "names": {
+            "en": "Sigrdrifumol",
+            "pl": "Sigrdrifumol"
+          },
+          "levels": [
+            {
+              "name": "stanza"
+            }
+          ]
+        },
+        {
+          "id": "brot-af-sigurtharkvithu",
+          "names": {
+            "en": "Brot af Sigurtharkvithu",
+            "pl": "Brot af Sigurtharkvithu"
+          },
+          "levels": [
+            {
+              "name": "stanza"
+            }
+          ]
+        },
+        {
+          "id": "guthrunarkvitha-i",
+          "names": {
+            "en": "Guthrunarkvitha I",
+            "pl": "Guthrunarkvitha I"
+          },
+          "levels": [
+            {
+              "name": "stanza"
+            }
+          ]
+        },
+        {
+          "id": "sigurtharkvitha-en-skamma",
+          "names": {
+            "en": "Sigurtharkvitha en Skamma",
+            "pl": "Sigurtharkvitha en Skamma"
+          },
+          "levels": [
+            {
+              "name": "stanza"
+            }
+          ]
+        },
+        {
+          "id": "helreith-brynhildar",
+          "names": {
+            "en": "Helreith Brynhildar",
+            "pl": "Helreith Brynhildar"
+          },
+          "levels": [
+            {
+              "name": "stanza"
+            }
+          ]
+        },
+        {
+          "id": "drap-niflunga",
+          "names": {
+            "en": "Drap Niflunga",
+            "pl": "Drap Niflunga"
+          },
+          "levels": [
+            {
+              "name": "page",
+              "type": "page"
+            }
+          ],
+          "note": "A prose piece: cited by printed page."
+        },
+        {
+          "id": "guthrunarkvitha-ii-en-forna",
+          "names": {
+            "en": "Guthrunarkvitha II, en Forna",
+            "pl": "Guthrunarkvitha II, en Forna"
+          },
+          "levels": [
+            {
+              "name": "stanza"
+            }
+          ]
+        },
+        {
+          "id": "guthrunarkvitha-iii",
+          "names": {
+            "en": "Guthrunarkvitha III",
+            "pl": "Guthrunarkvitha III"
+          },
+          "levels": [
+            {
+              "name": "stanza"
+            }
+          ]
+        },
+        {
+          "id": "oddrunargratr",
+          "names": {
+            "en": "Oddrunargratr",
+            "pl": "Oddrunargratr"
+          },
+          "levels": [
+            {
+              "name": "stanza"
+            }
+          ]
+        },
+        {
+          "id": "atlakvitha-en-gronlenzka",
+          "names": {
+            "en": "Atlakvitha en Grönlenzka",
+            "pl": "Atlakvitha en Grönlenzka"
+          },
+          "levels": [
+            {
+              "name": "stanza"
+            }
+          ]
+        },
+        {
+          "id": "atlamol-en-gronlenzku",
+          "names": {
+            "en": "Atlamol en Grönlenzku",
+            "pl": "Atlamol en Grönlenzku"
+          },
+          "levels": [
+            {
+              "name": "stanza"
+            }
+          ]
+        },
+        {
+          "id": "guthrunarhvot",
+          "names": {
+            "en": "Guthrunarhvot",
+            "pl": "Guthrunarhvot"
+          },
+          "levels": [
+            {
+              "name": "stanza"
+            }
+          ]
+        },
+        {
+          "id": "hamthesmol",
+          "names": {
+            "en": "Hamthesmol",
+            "pl": "Hamthesmol"
+          },
+          "levels": [
+            {
+              "name": "stanza"
+            }
+          ]
+        }
+      ],
+      "example": "voluspo 45–46",
+      "toConfirm": [
+        "That stanza numbers can be told from the numbers of the footnotes, which also open lines (\"1. A few editors …\").",
+        "The Polish names of the poems are Bellows's spellings for now; the content guide decides the Polish forms.",
+        "Prose links inside the poems carry no stanza number: cite the stanza before them, or the printed page as edition-notes.",
+        "Ten samples against page images."
+      ]
+    },
+    {
+      "source": "heimskringla",
+      "status": "provisional",
+      "cited": "Saga and chapter: Ynglinga Saga 4.",
+      "numbering": "Laing's chapters, numbered in roman numerals; addresses write them in arabic.",
+      "basis": "SOURCES.md; whole-book text of heimskringlaorch00snor read on 2026-12-23 (archive.org/stream): the Ynglinga Saga is \"Saga I\" of volume 1.",
+      "namesWork": true,
+      "works": [
+        {
+          "id": "ynglinga-saga",
+          "names": {
+            "en": "Ynglinga Saga",
+            "pl": "Saga o Ynglingach"
+          },
+          "levels": [
+            {
+              "name": "chapter"
+            }
+          ]
+        }
+      ],
+      "example": "ynglinga-saga 4",
+      "toConfirm": [
+        "Where the chapter numbers stand on the page (margin or heading) and whether they are recognised.",
+        "SOURCES.md names only the Ynglinga Saga; other sagas of the three volumes need a work id before they can be cited.",
+        "Ten samples against page images."
+      ]
+    },
+    {
+      "source": "edition-notes",
+      "status": "confirmed",
+      "cited": "Volume and printed page: iliada-3 p. 159. A part without printed page numbers is cited by its name in the index: iliada-1 preface.",
+      "numbering": "The printed page numbers of the volume, arabic or roman (roman in lower case). The index of a volume says which pages are introductions, arguments, notes and essays; only those can be cited as edition-notes.",
+      "basis": "Stored text of the eight Polona volumes and page images, 2026-12-23 (PASSAGES.md, sample check). For volumes that are not indexed yet the form is the same; their parts are named when they are indexed.",
+      "worksFrom": "volumes",
+      "parts": true,
+      "works": [],
+      "example": "wiersze p. 3"
+    },
+    {
+      "source": "smith",
+      "status": "provisional",
+      "cited": "The headword of the entry: s.v. Zeus.",
+      "numbering": "The headwords as the dictionary prints them (in capitals: \"ZEUS\"), written with a capital first letter. Upper and lower case do not count.",
+      "basis": "SOURCES.md; whole-book text of the three volumes read on 2026-12-23 (archive.org/stream): entries open with the headword in capitals (\"ZEUS (Zeus), the greatest of the Olympian …\") and the running head repeats it.",
+      "works": [
+        {
+          "id": "dictionary",
+          "names": {
+            "en": "Dictionary of Greek and Roman Biography and Mythology",
+            "pl": "Dictionary of Greek and Roman Biography and Mythology"
+          },
+          "levels": [
+            {
+              "name": "entry",
+              "type": "entry"
+            }
+          ]
+        }
+      ],
+      "example": "Zeus",
+      "toConfirm": [
+        "Several persons share one headword and are numbered inside it (\"1.\", \"2.\"): decide whether the number becomes part of the address.",
+        "The three volumes have about 3,700 pages in two columns: index the entries that are cited (\"partial\": true), not every entry.",
+        "Ten samples against page images."
+      ]
+    },
+    {
+      "source": "originals",
+      "status": "provisional",
+      "cited": "The source whose original text is meant, then the passage in that source's scheme: originals \"iliad 1.1–7\" is the Greek of Iliad 1.1–7 as the Loeb volume prints it.",
+      "numbering": "The numbers printed with the original text in the listed volume. For the Loeb volumes these are the numbers of the translation's address; for Przemiany the Latin page has its own line count.",
+      "basis": "README.md of the library: the originals are the Greek and Latin pages of the listed two-language volumes. Confirmed for the Latin pages of przemiany-1, -2, -3 (PASSAGES.md); provisional for the Loeb volumes.",
+      "delegates": "sources",
+      "works": [],
+      "example": "przemiany 1.76–88",
+      "toConfirm": [
+        "The Loeb volumes, when they are indexed (\"side\": \"original\" in their indexes).",
+        "Greek pages whose recognition gave no Greek letters can still be indexed by counting lines, but quotes from them must be read from the page image."
+      ]
+    }
+  ]
+}

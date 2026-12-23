@@ -1,0 +1,121 @@
+{
+  "format": 1,
+  "volumes": [
+    {
+      "id": "wiersze",
+      "sources": [
+        "iliada"
+      ],
+      "label": "wiersze (test fixture, not a real book)",
+      "printing": "1900",
+      "languages": [
+        "pl"
+      ],
+      "origin": {
+        "provider": "polona",
+        "id": "fixture-wiersze",
+        "scanUrl": "https://example.org/wiersze",
+        "textFormat": "alto",
+        "fetched": [],
+        "record": {
+          "title": "wiersze"
+        }
+      },
+      "fetchedOn": "2026-12-23",
+      "pageCount": 16,
+      "pagesWithText": 13,
+      "pagesWithPrintedNumber": 11,
+      "printedNumberBreaks": [],
+      "pagesByLanguage": {
+        "und": 3,
+        "pl": 13
+      },
+      "pagesReordered": 0,
+      "removed": [],
+      "files": {
+        "text.txt": {
+          "sha256": "4398cbf7e18848fbe1c6de11c9444e2b5b80be97dc032e7b0b4ece5654dc33ea",
+          "bytes": 4629
+        }
+      }
+    },
+    {
+      "id": "dwujezyczne",
+      "sources": [
+        "przemiany",
+        "metamorphoses"
+      ],
+      "label": "dwujezyczne (test fixture, not a real book)",
+      "printing": "1900",
+      "languages": [
+        "la",
+        "pl"
+      ],
+      "origin": {
+        "provider": "polona",
+        "id": "fixture-dwujezyczne",
+        "scanUrl": "https://example.org/dwujezyczne",
+        "textFormat": "alto",
+        "fetched": [],
+        "record": {
+          "title": "dwujezyczne"
+        }
+      },
+      "fetchedOn": "2026-12-23",
+      "pageCount": 16,
+      "pagesWithText": 16,
+      "pagesWithPrintedNumber": 0,
+      "printedNumberBreaks": [],
+      "pagesByLanguage": {
+        "pl": 10,
+        "la": 6
+      },
+      "pagesReordered": 0,
+      "removed": [],
+      "files": {
+        "text.txt": {
+          "sha256": "89bf9981f5296bd398092f95a60ec9537484709eb623790dc680170aafd043ee",
+          "bytes": 7386
+        }
+      }
+    },
+    {
+      "id": "strony",
+      "sources": [
+        "odyseja"
+      ],
+      "label": "strony (test fixture, not a real book)",
+      "printing": "1900",
+      "languages": [
+        "pl"
+      ],
+      "origin": {
+        "provider": "polona",
+        "id": "fixture-strony",
+        "scanUrl": "https://example.org/strony",
+        "textFormat": "alto",
+        "fetched": [],
+        "record": {
+          "title": "strony"
+        }
+      },
+      "fetchedOn": "2026-12-23",
+      "pageCount": 10,
+      "pagesWithText": 8,
+      "pagesWithPrintedNumber": 8,
+      "printedNumberBreaks": [],
+      "pagesByLanguage": {
+        "pl": 8,
+        "und": 2
+      },
+      "pagesReordered": 0,
+      "removed": [],
+      "files": {
+        "text.txt": {
+          "sha256": "6804b8321b4a0ee19cc033f578e789861114d2ea07d6b39b4e71980bad1fcbe8",
+          "bytes": 2375
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "format": 1,
+  "volume": "strony",
+  "text": {
+    "sha256": "6804b8321b4a0ee19cc033f578e789861114d2ea07d6b39b4e71980bad1fcbe8",
+    "pages": 10
+  },
+  "pageCount": 10,
+  "printed": [
+    {
+      "from": 2,
+      "to": 9,
+      "first": 4,
+      "style": "arabic"
+    }
+  ],
+  "people": {
+    "drugi": "B. Drugi"
+  },
+  "parts": [
+    {
+      "id": "title",
+      "kind": "other",
+      "title": "Karta tytułowa",
+      "pages": [0, 0]
+    },
+    {
+      "id": "argument-1",
+      "kind": "notes",
+      "title": "Treść pieśni 1",
+      "pages": [2, 2],
+      "role": "argument",
+      "about": [1]
+    },
+    {
+      "id": "book-1",
+      "kind": "text",
+      "title": "Pieśń 1",
+      "pages": [3, 5],
+      "source": "odyseja",
+      "division": [1],
+      "side": "translation",
+      "translator": "drugi",
+      "spans": [
+        [3, 5, 5],
+        [4, 6, 6],
+        [5, 7, 7]
+      ]
+    },
+    {
+      "id": "argument-2",
+      "kind": "notes",
+      "title": "Treść pieśni 2",
+      "pages": [7, 7],
+      "role": "argument",
+      "about": [2]
+    },
+    {
+      "id": "book-2",
+      "kind": "text",
+      "title": "Pieśń 2",
+      "pages": [8, 9],
+      "source": "odyseja",
+      "division": [2],
+      "side": "translation",
+      "translator": "drugi",
+      "spans": [
+        [8, 10, 10],
+        [9, 11, 11]
+      ]
+    }
+  ]
+}
