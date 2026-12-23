@@ -1,0 +1,53 @@
+---
+// The source notes of a page: every citation of every statement, numbered in
+// the order of the page, each with a link back to its statement.
+import Citation from "./Citation.astro";
+import Quote from "./Quote.astro";
+import { textsFor } from "../lib/i18n-texts.ts";
+import type { Language } from "../lib/site.ts";
+import type { NoteView } from "../lib/views.ts";
+
+interface Props {
+  notes: readonly NoteView[];
+  language: Language;
+}
+
+const { notes, language } = Astro.props;
+const texts = textsFor(language);
+---
+
+{notes.length > 0 && (
+  <section class="notes" aria-labelledby="notes_title">
+    <h2 id="notes_title">{texts.notes.title}</h2>
+    <ol>
+      {notes.map((note) => (
+        <li id={note.id}>
+          <span class="note-citations">
+            {note.citations.map((citation, index) => (
+              <Fragment>
+                {index > 0 ? "; " : ""}
+                <Citation segments={citation} />
+              </Fragment>
+            ))}
+            {note.ourTranslation && (
+              <span class="our-translation">
+                {" "}
+                ({texts.notes.ourTranslation})
+              </span>
+            )}
+          </span>
+          <a
+            class="note-back"
+            href={`#${note.markId}`}
+            aria-label={`${texts.notes.back}: ${texts.notes.note} ${note.number}`}
+          >
+            ↑
+          </a>
+          {note.quotes.map((quote) => (
+            <Quote quote={quote} language={language} />
+          ))}
+        </li>
+      ))}
+    </ol>
+  </section>
+)}

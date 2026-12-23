@@ -1,0 +1,54 @@
+---
+// The glossary of a language: its entries in alphabetical order. The id of
+// an entry is the fragment of its address (`/<lang>/glossary/#<id>`).
+import Claims from "../Claims.astro";
+import Content from "./Content.astro";
+import Name from "../Name.astro";
+import { viewOptions } from "../../lib/content.ts";
+import { textsFor } from "../../lib/i18n-texts.ts";
+import type { SitePage } from "../../lib/pages.ts";
+import { languageOf } from "../../lib/site.ts";
+import { glossaryView } from "../../lib/views.ts";
+
+interface Props {
+  page: Extract<SitePage, { kind: "glossary" }>;
+}
+
+const { page } = Astro.props;
+const language = languageOf(page.lang);
+const texts = textsFor(language);
+const view = glossaryView(page.entries, viewOptions(page.lang));
+---
+
+<Content
+  page={page}
+  title={texts.glossary.title}
+  drafts={view.drafts}
+  notes={view.notes}
+>
+  <h1>{texts.glossary.title}</h1>
+  {view.entries.map((entry) => (
+    <section class="entry" id={entry.id} aria-labelledby={`entry_${entry.id}`}>
+      <h2 id={`entry_${entry.id}`}>
+        {entry.term}
+        {entry.draft !== null && (
+          <span class="draft-mark"> {texts.draft.label}</span>
+        )}
+      </h2>
+      <p class="muted">{[entry.kind, ...entry.pantheons].join(", ")}</p>
+      {(entry.original !== null || entry.otherNames.length > 0) && (
+        <ul class="name-list">
+          {[
+            ...(entry.original === null ? [] : [entry.original]),
+            ...entry.otherNames,
+          ].map((name) => (
+            <li>
+              <Name name={name} language={language} />
+            </li>
+          ))}
+        </ul>
+      )}
+      <Claims claims={entry.claims} language={language} />
+    </section>
+  ))}
+</Content>

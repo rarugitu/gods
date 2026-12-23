@@ -1,0 +1,27 @@
+# The kinds of relation between gods. The order of this file is the display
+# order.
+#
+# label    the heading over the relatives of this kind
+# inverse  the same relation seen from the other side; the two entries name
+#          each other, and a kind may be its own inverse
+parent:
+  label: { en: Parents, pl: Rodzice }
+  inverse: child
+child:
+  label: { en: Children, pl: Dzieci }
+  inverse: parent
+sibling:
+  label: { en: Siblings, pl: Rodzeństwo }
+  inverse: sibling
+consort:
+  label: { en: Consorts, pl: Małżonkowie }
+  inverse: consort
+member:
+  label: { en: Members, pl: Skład grupy }
+  inverse: member-of
+member-of:
+  label: { en: Member of, pl: Należy do }
+  inverse: member
+counterpart:
+  label: { en: Counterparts, pl: Odpowiedniki }
+  inverse: counterpart

@@ -1,0 +1,33 @@
+---
+// The start page of a language before the release: "coming soon". It is
+// made of interface texts only and prints nothing of the content.
+import Base from "../../layouts/Base.astro";
+import { textsFor } from "../../lib/i18n-texts.ts";
+import { languages, localizedPath } from "../../lib/site.ts";
+import type { Language } from "../../lib/site.ts";
+
+interface Props {
+  language: Language;
+}
+
+const { language } = Astro.props;
+const texts = textsFor(language);
+const versions = languages.map((other) => ({
+  language: other,
+  path: localizedPath(other, "/"),
+}));
+---
+
+<Base
+  language={language}
+  title={texts.comingSoon.title}
+  description={texts.comingSoon.description}
+  path={localizedPath(language, "/")}
+  versions={versions}
+>
+  <div class="notice">
+    <h1>{texts.siteName}</h1>
+    <p class="lead">{texts.comingSoon.tagline}</p>
+    <p class="muted">{texts.comingSoon.status}</p>
+  </div>
+</Base>

@@ -1,0 +1,84 @@
+# Invented test page: a group.
+id: sample-sisters
+pantheon: testian
+type: group
+
+name:
+  en: Sample Sisters
+  pl: Siostry Próbki
+
+relatives:
+  - id: prima
+    kind: member
+    name: { en: Prima, pl: Prima }
+    cites:
+      - source: testament
+        work: trials
+        passage: "2"
+        volume: testament-1
+        pages: [2]
+        quotes:
+          - text: Prima, Secunda and Tertia were their names.
+    check:
+      verdict: supported
+      date: 2026-12-23
+      fingerprint: sha256:1ab660d2a636e059
+  - id: secunda
+    kind: member
+    name: { en: Secunda, pl: Secunda }
+    cites:
+      - source: testament
+        work: trials
+        passage: "2"
+        volume: testament-1
+        pages: [2]
+        quotes:
+          - text: Prima, Secunda and Tertia were their names.
+    check:
+      verdict: supported
+      date: 2026-12-23
+      fingerprint: sha256:dd473c3b099ff1a6
+  - id: tertia
+    kind: member
+    name: { en: Tertia, pl: Tertia }
+    cites:
+      - source: testament
+        work: trials
+        passage: "2"
+        volume: testament-1
+        pages: [2]
+        quotes:
+          - text: Prima, Secunda and Tertia were their names.
+    check:
+      verdict: supported
+      date: 2026-12-23
+      fingerprint: sha256:029082ba0f4a85e7
+
+summary:
+  - id: s1
+    text:
+      en: The Sample Sisters are three, and they sing when a trial passes.
+      pl: Siostry Próbki są trzy i śpiewają, gdy próba się powiedzie.
+    cites:
+      - source: testament
+        work: trials
+        passage: "2"
+        volume: testament-1
+        pages: [2]
+        quotes:
+          - text: The Sample Sisters, three in number, sang when a trial passed
+    check:
+      verdict: supported
+      date: 2026-12-23
+      fingerprint: sha256:22848d65b66e754f
+
+notKnown:
+  [original, otherNames, domains, symbols, myths, variants, image, rites]
+
+approvals:
+  en:
+    date: 2026-12-23
+    fingerprint: sha256:cf43839e23d77e0a11ea4fd56a69c5b23e81d02bd09ec8ae55248366bdda6ba2
+  pl:
+    date: 2026-12-23
+    fingerprint: sha256:6f25ddc5c4e1c78653d84a15adf8244ae85cbe718d45f10df217dda72cca4a1a

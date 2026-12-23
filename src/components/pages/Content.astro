@@ -1,0 +1,39 @@
+---
+// The frame of every content page: the layout, the styles of content pages,
+// the draft banner and the source notes.
+import "../../styles/content.css";
+
+import DraftBanner from "../DraftBanner.astro";
+import Notes from "../Notes.astro";
+import Base from "../../layouts/Base.astro";
+import { versions } from "../../lib/content.ts";
+import { textsFor } from "../../lib/i18n-texts.ts";
+import { languageOf } from "../../lib/site.ts";
+import type { SitePage } from "../../lib/pages.ts";
+import type { DraftNotice, NoteView } from "../../lib/views.ts";
+
+interface Props {
+  page: SitePage;
+  /** The heading of the page; the document title adds the name of the site. */
+  title: string;
+  drafts?: readonly DraftNotice[];
+  notes?: readonly NoteView[];
+}
+
+const { page, title, drafts = [], notes = [] } = Astro.props;
+const language = languageOf(page.lang);
+const texts = textsFor(language);
+---
+
+<Base
+  language={language}
+  title={title === texts.siteName ? title : `${title} – ${texts.siteName}`}
+  path={page.path}
+  versions={versions(page)}
+>
+  <article class="page">
+    <DraftBanner drafts={drafts} language={language} />
+    <slot />
+    <Notes notes={notes} language={language} />
+  </article>
+</Base>

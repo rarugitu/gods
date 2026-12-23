@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <title>Clean</title>
+    <link rel="stylesheet" href="/gods/site.css">
+    <link rel="stylesheet" href="https://example.org/gods/site.css">
+    <link rel="canonical" href="https://example.org/gods/">
+    <link rel="alternate" hreflang="pl" href="https://example.org/gods/pl/">
+    <link rel="license" href="https://creativecommons.org/publicdomain/zero/1.0/">
+    <link rel="icon" href="data:,">
+    <script src="/gods/app.js" data-source="https://archive.org/details/some-book"></script>
+    <script type="application/ld+json">{ "@context": "https://schema.org", "url": "https://example.org/gods/" }</script>
+    <!-- <script src="https://cdn.example.net/commented-out.js"></script> -->
+    <style>
+      /* @import "https://fonts.example.net/commented-out.css"; */
+      body { background: url("data:image/gif;base64,R0lGODlhAQABAAAAACw="); }
+      a::after { content: "/* in a string, this opens no comment"; }
+    </style>
+  </head>
+  <body>
+    <main id="main">
+      <p>
+        The site links to the scans of its sources:
+        <a href="https://archive.org/details/some-book">a scan at the Internet Archive</a>,
+        <a href="//polona.pl/preview/some-id" rel="external">a scan at Polona</a>.
+      </p>
+      <p>An address in the text is only text: https://cdn.example.net/library.js</p>
+      <img src="img/a.png" srcset="img/a.png 1x, /gods/img/a@2x.png 2x" alt="">
+      <img src="data:image/gif;base64,R0lGODlhAQABAAAAACw=" alt="">
+      <button type="button" onclick="fetch('/gods/search-index.json')">A handler that loads from the site</button>
+      <form action="/gods/search/"><button formaction="search/">Search</button></form>
+      <blockquote cite="https://archive.org/details/some-book">A quote names its source.</blockquote>
+      <svg width="10" height="10"><a href="https://archive.org/"><rect width="10" height="10" /></a><use href="#shape" /></svg>
+    </main>
+  </body>
+</html>

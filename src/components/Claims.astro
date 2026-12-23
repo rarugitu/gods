@@ -1,0 +1,45 @@
+---
+// The sentences of one list of claims as a paragraph, or as the items of a
+// list, each with the mark of its source note; then the quotes they show.
+import Inline from "./Inline.astro";
+import NoteMark from "./NoteMark.astro";
+import Quote from "./Quote.astro";
+import type { Language } from "../lib/site.ts";
+import type { ClaimsView } from "../lib/views.ts";
+
+interface Props {
+  claims: ClaimsView;
+  language: Language;
+  /** True to print the sentences as the items of a list. */
+  list?: boolean;
+  class?: string;
+}
+
+const { claims, language, list = false, class: className } = Astro.props;
+---
+
+{list ? (
+  <ul class={className}>
+    {claims.sentences.map((sentence) => (
+      <li data-claim={sentence.id}>
+        <Inline nodes={sentence.nodes} />
+        <NoteMark note={sentence.note} language={language} />
+      </li>
+    ))}
+  </ul>
+) : (
+  <p class={className}>
+    {claims.sentences.map((sentence, index) => (
+      <Fragment>
+        {index > 0 ? " " : ""}
+        <span data-claim={sentence.id}>
+          <Inline nodes={sentence.nodes} />
+          <NoteMark note={sentence.note} language={language} />
+        </span>
+      </Fragment>
+    ))}
+  </p>
+)}
+{claims.quotes.map((quote) => (
+  <Quote quote={quote} language={language} />
+))}

@@ -1,0 +1,66 @@
+{
+  "format": 1,
+  "volume": "wiersze",
+  "people": {
+    "drugi": "B. Drugi",
+    "pierwszy": "A. Pierwszy"
+  },
+  "parts": [
+    {
+      "id": "title",
+      "kind": "other",
+      "title": "Karta tytułowa",
+      "pages": [
+        1,
+        1
+      ],
+      "head": "WIERSZE"
+    },
+    {
+      "id": "preface",
+      "kind": "notes",
+      "role": "preface",
+      "title": "Przedmowa",
+      "pages": [
+        2,
+        2
+      ],
+      "head": "PRZEDMOWA",
+      "by": "pierwszy"
+    }
+  ],
+  "text": {
+    "source": "iliada",
+    "pages": [
+      3,
+      15
+    ],
+    "books": [
+      1,
+      2
+    ],
+    "bookTitle": "Księga {n}",
+    "separator": "prose-after-gap",
+    "numbers": "running-head",
+    "runningHead": "lines-before",
+    "translators": [
+      {
+        "books": [
+          1,
+          1
+        ],
+        "by": "pierwszy"
+      },
+      {
+        "books": [
+          2,
+          2
+        ],
+        "by": "drugi"
+      }
+    ],
+    "argument": {
+      "title": "Treść księgi {n}"
+    }
+  }
+}

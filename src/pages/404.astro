@@ -1,0 +1,51 @@
+---
+// The "not found" page. The host serves this one file for every missing
+// address, whatever its language, so it speaks every language of the site.
+import Base from "../layouts/Base.astro";
+import { textsFor } from "../lib/i18n-texts.ts";
+import {
+  defaultLanguage,
+  href,
+  languages,
+  localizedPath,
+} from "../lib/site.ts";
+
+const texts = textsFor(defaultLanguage);
+const others = languages.filter(
+  (language) => language.code !== defaultLanguage.code,
+);
+---
+
+<Base
+  language={defaultLanguage}
+  title={`${texts.notFound.title} – ${texts.siteName}`}
+  indexed={false}
+>
+  <div class="notice">
+    <h1>{texts.notFound.title}</h1>
+    <p class="lead">{texts.notFound.text}</p>
+    <p>
+      <a class="notice-link" href={href(localizedPath(defaultLanguage, "/"))}>
+        {texts.notFound.home}
+      </a>
+    </p>
+    {others.map((language) => {
+      const other = textsFor(language);
+      return (
+        <section lang={language.code} class="notice">
+          <h2>{other.notFound.title}</h2>
+          <p>{other.notFound.text}</p>
+          <p>
+            <a
+              class="notice-link"
+              href={href(localizedPath(language, "/"))}
+              hreflang={language.code}
+            >
+              {other.notFound.home}
+            </a>
+          </p>
+        </section>
+      );
+    })}
+  </div>
+</Base>

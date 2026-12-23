@@ -1,0 +1,984 @@
+{
+  "format": 1,
+  "source": "juengere-edda",
+  "languages": [
+    "de"
+  ],
+  "note": "German in Fraktur, and the recognition is poor: capital F is stored as S (\"Srigg\", \"Srey\", \"Sreyja\"), capital O often as D (\"Ddin\"), capital I as J (\"Jdun\"), capital N as V, Y, W or more (\"Vjoͤrd\", \"Yijörd\"), capital H as g, G or Z (\"geimdall\", \"Gel\", \"Zel\"), capital L as C, K or E and k as f, l, ß or P (\"Lofi\", \"Coki\", \"Kofi\", \"Loli\", \"Eofi\", \"Loßi\"), ö also as o with a small e above (\"Njoͤrd\"). Every such spelling that was found is listed as a recognition error and its hits were read; others may remain, above all in the verses and the small-print footnotes. Initials at the start of a chapter are often lost (\"eimdall heißt einer\"; the chapter on Bragi, scan p. 81, begins \"rs' beißt ein Afe\"). Genitives are listed as they occur (Odins, Thors, Balders, Baldrs). Compound words (Odinsnamen, Odinswolf, Thorsdrapa, Helweg, Helbewohner, Heimdallspruch) are not recorded; they stand on pages that the names find, except in the lists of the Dichtersprache. The Dichtersprache quotes some four hundred skaldic stanzas in which the gods stand in kennings; the translators' footnotes resolve them (\"Widrir = Odin\", \"Jörds Sohn: Thor\"). Recorded are the by-names of one word that the text or a footnote explains; kennings of several words (\"Sifs Vertrauter\", \"Thruds Vater\", \"Nannas Mann\") are not, except where a chapter names them: they are found through the chapters \"Wie umschreibt man …?\" (scan pp. 143 to 151 and 168) and through the footnotes, which mostly give the plain name. A god's name is also used for \"god\" or \"warrior\" in kennings (\"Gold-Tyr\", \"Kampf-Njörde\", \"Gaut der Schwerter\"); see the notes on the forms. Not recorded: Hoch, Ebenhoch and Dritt, the three who answer Gylfi (Odin in three persons; some 55 hits); Gangleri (Gylfi's assumed name); the twelve names of Allvater in the list on scan p. 58 other than Widrir; Jörd (the Earth, Thor's mother), which the recognition sometimes cannot tell from Njörd.",
+  "volumes": [
+    {
+      "id": "juengere-edda",
+      "content": "notes",
+      "pages": [
+        0,
+        55
+      ],
+      "note": "Covers, title pages and the introduction by Neckel (printed pp. 3 to 48)."
+    },
+    {
+      "id": "juengere-edda",
+      "content": "text",
+      "pages": [
+        56,
+        342
+      ],
+      "note": "Gylfis Betörung (scan pp. 56 to 123), Die Dichtersprache (124 to 281) and the Strophenverzeichnis (282 to 342), with the translators' footnotes on the same pages. Printed pp. 246 and 247 are stored twice (scan pp. 253 and 254, again 255 and 256); hits there count twice."
+    },
+    {
+      "id": "juengere-edda",
+      "content": "notes",
+      "pages": [
+        343,
+        367
+      ],
+      "note": "Der grammatische Traktat (not by Snorri), the list of skalds and the contents. The publisher's lists after it (scan pp. 368 to 373) are left out."
+    }
+  ],
+  "gods": {
+    "norse/odin": {
+      "forms": [
+        {
+          "form": "Odin"
+        },
+        {
+          "form": "Odins"
+        },
+        {
+          "form": "Wodan",
+          "note": "In the introduction and the translators' footnotes."
+        },
+        {
+          "form": "Wodans"
+        },
+        {
+          "stem": "Allvater",
+          "endings": [
+            "",
+            "s"
+          ],
+          "kind": "epithet",
+          "note": "Gylfis Betörung: \"Odin heißt Allvater, denn er ist der Vater aller Götter\"."
+        },
+        {
+          "form": "Alls vater",
+          "kind": "epithet",
+          "note": "\"Allvater\" cut at the line end, the hyphen stored as s (scan pp. 64 and 84).",
+          "flags": [
+            "ocr"
+          ]
+        },
+        {
+          "form": "Walvater",
+          "kind": "epithet",
+          "note": "Gylfis Betörung: \"Er heißt auch Walvater\"."
+        },
+        {
+          "stem": "Siegvater",
+          "endings": [
+            "",
+            "s"
+          ],
+          "kind": "epithet",
+          "note": "In verse (scan p. 133, among the examples of names for Odin)."
+        },
+        {
+          "form": "Heervater",
+          "kind": "epithet",
+          "note": "In verse (scan p. 134, among the examples of names for Odin)."
+        },
+        {
+          "stem": "Rabengott",
+          "endings": [
+            "",
+            "es"
+          ],
+          "kind": "epithet",
+          "note": "Gylfis Betörung: \"Darum nennt man ihn den Rabengott\"."
+        },
+        {
+          "form": "Bölwerk",
+          "kind": "epithet",
+          "note": "The name Odin takes with Baugi (scan pp. 129 and 130): \"nannte sich bei ihm Bölwerk\". On scan pp. 259 and 358 Bölwerk is a skald, Arnor's son: two false hits."
+        },
+        {
+          "stem": "Widrir",
+          "endings": [
+            "",
+            "s"
+          ],
+          "kind": "epithet",
+          "note": "Footnotes: \"Widrir = Odin\", \"Widrir: Beiname Odins\"; also in the list of the names of Allvater (scan p. 58)."
+        },
+        {
+          "stem": "Widur",
+          "endings": [
+            "",
+            "s"
+          ],
+          "kind": "epithet",
+          "note": "Footnotes: \"Widur = Odin\", \"Widur ist ein Name Odins\"."
+        },
+        {
+          "stem": "Ygg",
+          "endings": [
+            "",
+            "s"
+          ],
+          "kind": "epithet",
+          "note": "Footnotes: \"Ygg (Odin)\", \"Yggs (Odins) Sturm = Kampf\"."
+        },
+        {
+          "stem": "Gaut",
+          "endings": [
+            "",
+            "s"
+          ],
+          "kind": "epithet",
+          "note": "Scan p. 274: \"von Odins Namen Gaut\"; footnotes: \"Gaut = Odins\", \"Deren Gaut (Odin): Jarl Skule\" (there the name stands for a warrior)."
+        },
+        {
+          "form": "Walgaut",
+          "kind": "epithet",
+          "note": "Footnote: \"Walgaut und Har sind Namen Odins\"."
+        },
+        {
+          "stem": "Hergaut",
+          "endings": [
+            "",
+            "s"
+          ],
+          "kind": "epithet",
+          "note": "Footnote: \"Hergauts (Odins) Lieb\"."
+        },
+        {
+          "stem": "Har",
+          "endings": [
+            "",
+            "s"
+          ],
+          "kind": "epithet",
+          "note": "Footnotes: \"Walgaut und Har sind Namen Odins\", \"Hars (Odins) Sturm = Kampf\". On scan p. 69 Har is a dwarf in the list from the Völuspa: one false hit."
+        },
+        {
+          "stem": "Hoar",
+          "endings": [
+            "",
+            "s"
+          ],
+          "kind": "epithet",
+          "note": "Footnote (scan p. 217): \"Beiname Odins\"."
+        },
+        {
+          "form": "Hangi",
+          "kind": "epithet",
+          "note": "Footnote: \"Hangi = Odin\"."
+        },
+        {
+          "form": "Wafud",
+          "kind": "epithet",
+          "note": "Footnote (scan p. 191): \"Wafud (der Wanderer): Odin\". On scan p. 75 Wafud is the father of Windswal: one false hit.",
+          "flags": [
+            "ambiguous"
+          ]
+        },
+        {
+          "form": "Thridi",
+          "kind": "epithet",
+          "note": "Footnote: \"Thridi ist ein Name Odins\"."
+        },
+        {
+          "form": "Thund",
+          "kind": "epithet",
+          "note": "Footnote: \"Thund — Odin\"."
+        },
+        {
+          "stem": "Sigtyr",
+          "endings": [
+            "",
+            "s"
+          ],
+          "kind": "epithet",
+          "note": "Footnote: \"Original: Sigtyr, Beiname Odins\"."
+        },
+        {
+          "form": "Rampftyr",
+          "kind": "epithet",
+          "note": "The translators' \"Kampftyr\" for Sigtyr (scan p. 133), as stored.",
+          "flags": [
+            "ocr"
+          ]
+        },
+        {
+          "form": "Hangatyrs",
+          "kind": "epithet",
+          "note": "In verse; the footnote on the same stanza (scan p. 132): \"des Gottes der Gehenkten: Odins\"."
+        },
+        {
+          "form": "Sarmatyrs",
+          "kind": "epithet",
+          "note": "\"Farmatyrs\" as stored; footnote: \"Des Schiffladungsgottes d. h. Odins\".",
+          "flags": [
+            "ocr"
+          ]
+        },
+        {
+          "form": "Sroptatyr",
+          "kind": "epithet",
+          "note": "\"Hroptatyr\" as stored; footnote: \"Odin\".",
+          "flags": [
+            "ocr"
+          ]
+        },
+        {
+          "stem": "Hropt",
+          "endings": [
+            "",
+            "s"
+          ],
+          "kind": "epithet",
+          "note": "In verse; footnote: \"Odin\"."
+        },
+        {
+          "form": "Hertyrs",
+          "kind": "epithet",
+          "note": "In verse; footnote: \"Des Gottes der Kriegerscharen: Odins\"."
+        },
+        {
+          "form": "Rögnirs",
+          "kind": "epithet",
+          "note": "In verse; footnote: \"D. h. Odins\"."
+        },
+        {
+          "form": "Grimnirs",
+          "kind": "epithet",
+          "note": "In verse; footnote: \"D. h. Odins\"."
+        },
+        {
+          "form": "Swafnirs",
+          "kind": "epithet",
+          "note": "In verse; footnote: \"von Swafnirs (Odins) Saal\"."
+        },
+        {
+          "form": "Hrimnirs",
+          "kind": "epithet",
+          "note": "In verse (scan p. 144); footnote: \"Hrimnirs (d. h. Odins) Hornströme: der Skaldenmet\" (stored \"Arimnirs\")."
+        },
+        {
+          "form": "Swäfnir",
+          "kind": "epithet",
+          "note": "Footnote (scan p. 77), among the names of Odin: \"Swäfnir (Schwabengott)\"."
+        },
+        {
+          "form": "Baleygs",
+          "kind": "epithet",
+          "note": "In verse; footnote: \"des Glanzäugigen: Odins\"."
+        }
+      ],
+      "ocr": {
+        "Ddin": "Odin",
+        "Bdin": "Odin",
+        "Ddins": "Odins",
+        "Bdins": "Odins",
+        "Obdins": "Odins",
+        "Dbdins": "Odins",
+        "Ödins": "Odins",
+        "Odine": "Odins",
+        "Ddine": "Odins",
+        "Alivater": "Allvater",
+        "Allvster": "Allvater",
+        "Allvsters": "Allvaters",
+        "Allosters": "Allvaters",
+        "Bölwerf": "Bölwerk",
+        "Boͤlwerk": "Bölwerk",
+        "Nggs": "Yggs",
+        "Ngg": "Ygg",
+        "Jangatyrs": "Hangatyrs",
+        "Sarmatyrst": "Sarmatyrs",
+        "Sropts": "Hropts",
+        "Bölwer": "Bölwerk",
+        "Dalgaut": "Walgaut",
+        "HUars": "Hars",
+        "Bauts": "Gauts",
+        "Wisrir": "Widrir",
+        "Arimnirs": "Hrimnirs",
+        "Thridis": "Thridi"
+      },
+      "known": [
+        {
+          "volume": "juengere-edda",
+          "page": 76,
+          "how": "Gylfis Betörung goes through the gods one chapter each (chapters 20 to 35, scan pp. 76 to 84); the pages were read in full. Chapter 20: \"Der vornehmste und älteste der Asen ist Odin\"; his names Allvater and Walvater."
+        },
+        {
+          "volume": "juengere-edda",
+          "page": 131,
+          "how": "Die Dichtersprache, chapter 2, the examples of names for Odin (scan pp. 131 to 143): \"So sagt Arnor der Jarlenskalde, Odin heiße Allvater\"."
+        }
+      ],
+      "sample": {
+        "seed": 7,
+        "drawn": 6,
+        "confirmed": 6
+      }
+    },
+    "norse/thor": {
+      "forms": [
+        {
+          "form": "Thor"
+        },
+        {
+          "form": "Thors"
+        },
+        {
+          "form": "AfensThor",
+          "kind": "epithet",
+          "note": "\"Asen-Thor\" as stored (scan pp. 77 and 123): \"Thor, der auch Asen-Thor oder Wagen-Thor heißt\". Where the hyphen is kept, \"Asen-Thor\" and \"Wagen-Thor\" are found as Thor.",
+          "flags": [
+            "ocr"
+          ]
+        }
+      ],
+      "ocr": {
+        "Chor": "Thor",
+        "Tbor": "Thor"
+      },
+      "known": [
+        {
+          "volume": "juengere-edda",
+          "page": 77,
+          "how": "Gylfis Betörung goes through the gods one chapter each (chapters 20 to 35, scan pp. 76 to 84); the pages were read in full. Chapter 21: \"An ihrer Spitze steht Thor, der auch Asen-Thor oder Wagen-Thor heißt\"."
+        },
+        {
+          "volume": "juengere-edda",
+          "page": 143,
+          "how": "The chapter opens with the question \"Wie umschreibt man Thor?\"; the chapters were found by a search for the question, not for the name."
+        }
+      ],
+      "sample": {
+        "seed": 7,
+        "drawn": 6,
+        "confirmed": 6
+      }
+    },
+    "norse/frigg": {
+      "forms": [
+        {
+          "form": "Srigg",
+          "flags": [
+            "ocr"
+          ],
+          "note": "The book prints \"Frigg\" (seen in the page image of scan p. 168); the stored text has \"Srigg\" every time."
+        },
+        {
+          "form": "Sriggs",
+          "flags": [
+            "ocr"
+          ],
+          "note": "The book prints \"Friggs\"."
+        }
+      ],
+      "ocr": {
+        "Stiggs": "Sriggs"
+      },
+      "known": [
+        {
+          "volume": "juengere-edda",
+          "page": 76,
+          "how": "Gylfis Betörung goes through the gods one chapter each (chapters 20 to 35, scan pp. 76 to 84); the pages were read in full. Chapter 20: \"Frigg jedoch ist seine Frau\"."
+        },
+        {
+          "volume": "juengere-edda",
+          "page": 168,
+          "how": "The chapter opens with the question \"Wie umschreibt man Frigg?\"; the chapters were found by a search for the question, not for the name."
+        }
+      ],
+      "sample": {
+        "seed": 7,
+        "drawn": 5,
+        "confirmed": 5
+      }
+    },
+    "norse/freyja": {
+      "forms": [
+        {
+          "form": "Freyja"
+        },
+        {
+          "form": "Freyjas"
+        },
+        {
+          "stem": "Mardöll",
+          "endings": [
+            "",
+            "s"
+          ],
+          "kind": "epithet",
+          "note": "Gylfis Betörung: \"so heißt sie Mardöll und Hörn, Gefn, Syr\"; footnote: \"Mardöll = Freyja\"."
+        },
+        {
+          "stem": "Gefn",
+          "endings": [
+            "",
+            "s"
+          ],
+          "kind": "epithet",
+          "note": "Scan p. 191: \"Hier heißt sie Gefn und Wanenbraut\". In kennings the name stands for another woman (\"Berg-Gefn\": a giantess; \"Gefn des Ales\": Idun).",
+          "flags": [
+            "ambiguous"
+          ]
+        },
+        {
+          "form": "Syr",
+          "kind": "epithet",
+          "note": "Gylfis Betörung (scan p. 87). On scan p. 240 the footnote reads it as \"goddess\" in a kenning for a giantess.",
+          "flags": [
+            "ambiguous"
+          ]
+        },
+        {
+          "form": "Wanenbraut",
+          "kind": "epithet",
+          "note": "Scan p. 191: \"Hier heißt sie Gefn und Wanenbraut\"."
+        },
+        {
+          "form": "Wanengöttin",
+          "kind": "epithet",
+          "note": "The chapter on Freyja (scan p. 168): \"man nennt sie Wanengöttin, Wanendis\"."
+        },
+        {
+          "form": "Woanendis",
+          "kind": "epithet",
+          "note": "\"Wanendis\" as stored (scan p. 168).",
+          "flags": [
+            "ocr"
+          ]
+        }
+      ],
+      "ocr": {
+        "Sreyja": "Freyja",
+        "Sreyjas": "Freyjas",
+        "Srepja": "Freyja",
+        "Sreyia": "Freyja",
+        "Steyja": "Freyja",
+        "Steyia": "Freyja",
+        "Mardoͤll": "Mardöll",
+        "Mardoͤlls": "Mardölls",
+        "Marddll": "Mardöll",
+        "Mardsll": "Mardöll"
+      },
+      "known": [
+        {
+          "volume": "juengere-edda",
+          "page": 80,
+          "how": "Gylfis Betörung goes through the gods one chapter each (chapters 20 to 35, scan pp. 76 to 84); the pages were read in full. Chapter 24: Njörd's two children; \"Freyja ist die berühmteste der Asinnen\"."
+        },
+        {
+          "volume": "juengere-edda",
+          "page": 168,
+          "how": "The chapter opens with the question \"Wie umschreibt man Freyja?\"; the chapters were found by a search for the question, not for the name."
+        }
+      ],
+      "sample": {
+        "seed": 7,
+        "drawn": 5,
+        "confirmed": 5
+      }
+    },
+    "norse/freyr": {
+      "forms": [
+        {
+          "form": "Frey"
+        },
+        {
+          "form": "Freys"
+        },
+        {
+          "form": "Freyr"
+        }
+      ],
+      "ocr": {
+        "Srey": "Frey",
+        "Sreys": "Freys",
+        "Sreyr": "Freyr",
+        "Sreyrs": "Freyr",
+        "Srepr": "Freyr",
+        "Srepy": "Frey",
+        "Freyꝰ": "Freyr"
+      },
+      "known": [
+        {
+          "volume": "juengere-edda",
+          "page": 80,
+          "how": "Gylfis Betörung goes through the gods one chapter each (chapters 20 to 35, scan pp. 76 to 84); the pages were read in full. Chapter 24: \"Frey ist der berühmteste der Asen\"."
+        },
+        {
+          "volume": "juengere-edda",
+          "page": 148,
+          "how": "The chapter opens with the question \"Wie umschreibt man Frey?\"; the chapters were found by a search for the question, not for the name."
+        }
+      ],
+      "sample": {
+        "seed": 7,
+        "drawn": 5,
+        "confirmed": 5
+      }
+    },
+    "norse/loki": {
+      "forms": [
+        {
+          "form": "Loki",
+          "note": "On scan pp. 101 to 109 (Thor's journey to Utgard) most hits of \"Loki\" and of its misreadings name the giant Utgard-Loki: the two halves are cut apart by a line end, a colon or another sign (\"Utgard⸗Loki\", \"Utgard:Lofi\", \"Utgard- Kofi\"), so that only part of them is flagged. Loki himself is there on scan pp. 98, 99, 102, 103 and 107."
+        },
+        {
+          "form": "Lokis"
+        },
+        {
+          "form": "Lok",
+          "note": "In verse (scan p. 76): \"Von Sinnen bist du, Lok\"."
+        },
+        {
+          "form": "Lopt",
+          "kind": "epithet",
+          "note": "Gylfis Betörung: \"Er heißt Loki oder Lopt\"; footnote: \"Lopt ist ein andrer Name für Loki\"."
+        },
+        {
+          "form": "Coki",
+          "flags": [
+            "ambiguous",
+            "ocr"
+          ],
+          "note": "\"Loki\" as stored. Thirteen hits are \"Utgard⸗Coki\", the giant Utgard-Loki (scan pp. 102 to 108); seven are Loki (scan pp. 111, 125, 126, 188, 193)."
+        },
+        {
+          "form": "Kofi",
+          "flags": [
+            "ambiguous",
+            "ocr"
+          ],
+          "note": "\"Loki\" as stored. Five hits are Utgard-Loki (scan pp. 102 to 105), four are Loki (scan pp. 116, 171, 172, 192)."
+        },
+        {
+          "form": "Utgard Lofi",
+          "flags": [
+            "ambiguous",
+            "ocr"
+          ],
+          "note": "Not the god: the giant Utgard-Loki."
+        },
+        {
+          "form": "gard Lofi",
+          "flags": [
+            "ambiguous",
+            "ocr"
+          ],
+          "note": "Not the god: \"Ut-gard-Lofi\" cut at the line end."
+        },
+        {
+          "form": "CLokis",
+          "flags": [
+            "ambiguous",
+            "ocr"
+          ],
+          "note": "Not the god: \"Utgard⸗CLokis Halle\" in the introduction."
+        }
+      ],
+      "ocr": {
+        "Lofi": "Loki",
+        "Lofis": "Lokis",
+        "Cokis": "Lokis",
+        "Loli": "Loki",
+        "Lolis": "Lokis",
+        "Koli": "Loki",
+        "Kolis": "Lokis",
+        "LKoli": "Loki",
+        "Eofi": "Loki",
+        "Eofis": "Lokis",
+        "Eoli": "Loki",
+        "Loßi": "Loki",
+        "LoPi": "Loki",
+        "ofi": "Loki",
+        "Lois": "Lokis"
+      },
+      "known": [
+        {
+          "volume": "juengere-edda",
+          "page": 83,
+          "how": "Gylfis Betörung goes through the gods one chapter each (chapters 20 to 35, scan pp. 76 to 84); the pages were read in full. Chapters 33 and 34: \"Er heißt Loki oder Lopt\"; his children."
+        },
+        {
+          "volume": "juengere-edda",
+          "page": 150,
+          "how": "The chapter opens with the question \"Wie umschreibt man Loki?\"; the chapters were found by a search for the question, not for the name."
+        }
+      ],
+      "sample": {
+        "seed": 7,
+        "drawn": 6,
+        "confirmed": 6,
+        "note": "The sample did not fall on the Utgard pages (scan pp. 101 to 109), where the name mostly belongs to the giant; see the note on the form."
+      }
+    },
+    "norse/baldr": {
+      "forms": [
+        {
+          "form": "Baldr",
+          "note": "Once in a kenning for a warrior (scan p. 132, stored \"Baldr\" in the verse and \"Baldt\" in its footnote: \"Baldr (Gott): Krieger\")."
+        },
+        {
+          "form": "Baldrs"
+        },
+        {
+          "form": "Balder"
+        },
+        {
+          "form": "Balders"
+        }
+      ],
+      "ocr": {
+        "Baldre": "Baldrs"
+      },
+      "known": [
+        {
+          "volume": "juengere-edda",
+          "page": 78,
+          "how": "Gylfis Betörung goes through the gods one chapter each (chapters 20 to 35, scan pp. 76 to 84); the pages were read in full. Chapter 22: \"Ein zweiter Sohn Odins ist Baldr\"."
+        },
+        {
+          "volume": "juengere-edda",
+          "page": 147,
+          "how": "The chapter opens with the question \"Wie umschreibt man Balder?\"; the chapters were found by a search for the question, not for the name."
+        }
+      ],
+      "sample": {
+        "seed": 7,
+        "drawn": 5,
+        "confirmed": 5
+      }
+    },
+    "norse/tyr": {
+      "forms": [
+        {
+          "form": "Tyr",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The god on scan pp. 80, 81, 84, 86, 119, 124, 131 (once), 149 and 185. Elsewhere the word means \"god\" in a kenning: for Odin (\"Sieg-Tyr\", \"Gehenkten-Tyr\", \"Lasten-Tyr\", scan p. 131), for a giant or a prince (\"Tyr der Berg-Gefn-Burgen\", \"Kraft-Tyr\", \"Gold-Tyr\", \"Hild-Tyr\"; scan pp. 157, 169, 294, 315, 318). On scan p. 54 it is the name of the rune."
+        },
+        {
+          "form": "Tyrs",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "One hit (scan p. 157), in a kenning: the footnote reads \"Tyr = Gott des Kampfes\"."
+        }
+      ],
+      "ocr": {
+        "Tpr": "Tyr"
+      },
+      "known": [
+        {
+          "volume": "juengere-edda",
+          "page": 80,
+          "how": "Gylfis Betörung goes through the gods one chapter each (chapters 20 to 35, scan pp. 76 to 84); the pages were read in full. Chapter 25: \"Es gibt noch einen Asen namens Tyr\" (it runs on to scan p. 81)."
+        },
+        {
+          "volume": "juengere-edda",
+          "page": 149,
+          "how": "The chapter opens with the question \"Wie umschreibt man Tyr?\"; the chapters were found by a search for the question, not for the name."
+        }
+      ],
+      "sample": {
+        "seed": 0,
+        "drawn": 25,
+        "confirmed": 11,
+        "note": "All 25 hits were read. Eleven name the god (scan pp. 80, 81, 84, 86 three times, 119, 124, 131 once, 149, 185). Thirteen are the word in kennings for Odin, a giant or a prince (scan pp. 131 four times, 157, 169, 294, 315, 318, two each); one is the name of the rune (scan p. 54)."
+      }
+    },
+    "norse/heimdall": {
+      "forms": [
+        {
+          "form": "Heimdall"
+        },
+        {
+          "form": "Heimdalls"
+        },
+        {
+          "form": "HallinfPidi",
+          "kind": "epithet",
+          "note": "\"Hallinskidi\" as stored (scan p. 81): \"Er heißt auch Hallinskidi und Gullintanni\".",
+          "flags": [
+            "ocr"
+          ]
+        },
+        {
+          "form": "Gullintanni",
+          "kind": "epithet",
+          "note": "Scan p. 81, as Hallinskidi."
+        },
+        {
+          "form": "Windlee",
+          "kind": "epithet",
+          "note": "The chapter on Heimdall (scan p. 149): \"er heißt auch Windlee\"; the page image shows the same spelling."
+        }
+      ],
+      "ocr": {
+        "geimdall": "Heimdall",
+        "eimdall": "Heimdall",
+        "Sgeimdall": "Heimdall",
+        "SHeimdalls": "Heimdalls"
+      },
+      "known": [
+        {
+          "volume": "juengere-edda",
+          "page": 81,
+          "how": "Gylfis Betörung goes through the gods one chapter each (chapters 20 to 35, scan pp. 76 to 84); the pages were read in full. Chapter 27: \"Heimdall heißt einer, auch der weiße Ase genannt\" (the initial is lost: \"eimdall\")."
+        },
+        {
+          "volume": "juengere-edda",
+          "page": 149,
+          "how": "The chapter opens with the question \"Wie umschreibt man Heimdall?\"; the chapters were found by a search for the question, not for the name."
+        }
+      ],
+      "sample": {
+        "seed": 7,
+        "drawn": 5,
+        "confirmed": 5
+      }
+    },
+    "norse/njord": {
+      "forms": [
+        {
+          "form": "Njörd",
+          "note": "Once the singular stands for \"god\" in a kenning for a prince (scan p. 294, stored \"Njoͤrd (Bott)\")."
+        },
+        {
+          "form": "Njoͤrde",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "Not the god: the plural in kennings for warriors; footnote: \"Die Njörde (Götter) des Kampfes sind die Krieger\"."
+        },
+        {
+          "form": "Njoͤrden",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "Not the god: the plural in a kenning for warriors (scan p. 319)."
+        }
+      ],
+      "ocr": {
+        "Njoͤrd": "Njörd",
+        "Njoͤrds": "Njörd",
+        "Njôrd": "Njörd",
+        "Vjoͤrd": "Njörd",
+        "Vjoͤrds": "Njörd",
+        "VNjoͤrd": "Njörd",
+        "TIjörd": "Njörd",
+        "Yijörd": "Njörd",
+        "Wijörd": "Njörd",
+        "Wjörd": "Njörd",
+        "Yljörd": "Njörd",
+        "YIiörd": "Njörd",
+        "Ujoͤrde": "Njoͤrde",
+        "Vjörde": "Njoͤrde"
+      },
+      "known": [
+        {
+          "volume": "juengere-edda",
+          "page": 78,
+          "how": "Gylfis Betörung goes through the gods one chapter each (chapters 20 to 35, scan pp. 76 to 84); the pages were read in full. Chapter 23: \"Der dritte Ase ist der, den man Njörd nennt\" (it runs on to scan p. 79)."
+        },
+        {
+          "volume": "juengere-edda",
+          "page": 147,
+          "how": "The chapter opens with the question \"Wie umschreibt man Njörd?\"; the chapters were found by a search for the question, not for the name."
+        }
+      ],
+      "sample": {
+        "seed": 7,
+        "drawn": 5,
+        "confirmed": 4,
+        "note": "One of the five (scan p. 294) is the name used for \"god\" in a kenning."
+      }
+    },
+    "norse/idun": {
+      "forms": [
+        {
+          "form": "Idun"
+        },
+        {
+          "form": "Iduns"
+        }
+      ],
+      "ocr": {
+        "Jdun": "Idun",
+        "Jduns": "Iduns"
+      },
+      "known": [
+        {
+          "volume": "juengere-edda",
+          "page": 81,
+          "how": "Gylfis Betörung goes through the gods one chapter each (chapters 20 to 35, scan pp. 76 to 84); the pages were read in full. Chapter 26: \"Bragis Frau ist Idun. Sie verwahrt in ihrer Truhe die Äpfel\"."
+        },
+        {
+          "volume": "juengere-edda",
+          "page": 168,
+          "how": "The chapter opens with the question \"Wie umschreibt man Idun?\"; the chapters were found by a search for the question, not for the name."
+        }
+      ],
+      "sample": {
+        "seed": 7,
+        "drawn": 5,
+        "confirmed": 5
+      }
+    },
+    "norse/bragi": {
+      "forms": [
+        {
+          "form": "Bragi",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The god and the skald Bragi the Old (\"So dichtete Bragi\", \"der Skalde Bragi\"), whom the Dichtersprache quotes often; twice a king (scan pp. 270 and 274). The god: in the introduction scan pp. 19, 24, 32 to 34; in the text scan pp. 81, 94, 124, 127, 129, 130, 134, 149, 151, 157 and 185."
+        },
+        {
+          "form": "Bragis",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The god on scan pp. 81 and 168 (\"Bragis Frau\"); on scan p. 186 the skald."
+        },
+        {
+          "form": "Bdragi",
+          "flags": [
+            "ambiguous",
+            "ocr"
+          ],
+          "note": "Not the god: the skald (scan p. 143, \"So dichtete der Skalde Bragi\")."
+        }
+      ],
+      "known": [
+        {
+          "volume": "juengere-edda",
+          "page": 81,
+          "how": "Gylfis Betörung goes through the gods one chapter each (chapters 20 to 35, scan pp. 76 to 84); the pages were read in full. Chapter 26: \"Bragi heißt ein Ase\" in the page image; the stored text has lost the name (\"rs' beißt ein Afe\"), and the page is found through \"Bragis Frau ist Idun\"."
+        },
+        {
+          "volume": "juengere-edda",
+          "page": 149,
+          "how": "The chapter opens with the question \"Wie umschreibt man Bragi?\"; the chapters were found by a search for the question, not for the name."
+        }
+      ],
+      "sample": {
+        "seed": 0,
+        "drawn": 57,
+        "confirmed": 24,
+        "note": "All 57 hits were read in their lines. 24 name the god (nine in the introduction, scan pp. 19, 24, 32 to 34; fifteen in the text, scan pp. 81, 94, 124, 127, 129, 130, 134, 149, 151, 157, 168 and 185); 31 name the skald Bragi the Old; two name a king (scan pp. 270 and 274)."
+      }
+    },
+    "norse/hel": {
+      "forms": [
+        {
+          "stem": "Hel",
+          "endings": [
+            "",
+            "s"
+          ],
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The goddess and her realm; the footnote on scan p. 112 says so: \"Der Name Hel bezeichnet einerseits die Unterweltsgöttin, anderseits …\". The compounds (Helweg, Helgatter, Helbewohner, Nebelhel) are not recorded."
+        }
+      ],
+      "ocr": {
+        "Hei": "Hel",
+        "Gel": "Hel",
+        "Zel": "Hel",
+        "gel": "Hel",
+        "Sel": "Hel",
+        "del": "Hel"
+      },
+      "known": [
+        {
+          "volume": "juengere-edda",
+          "page": 84,
+          "how": "Gylfis Betörung goes through the gods one chapter each (chapters 20 to 35, scan pp. 76 to 84); the pages were read in full. Chapter 34: Loki's three children; \"Die Hel warf Odin ins Nebelheim und gab ihr Gewalt über neun Welten\" (the chapter begins on scan p. 83, where the name is stored \"Hei\")."
+        }
+      ],
+      "sample": {
+        "seed": 0,
+        "drawn": 33,
+        "confirmed": 14,
+        "note": "All 33 hits were read. Fourteen are the goddess (scan pp. 83, 84, 112 twice, 114 twice, 115, 150, 160 twice, 228, 267, 316 twice). Thirteen are her realm or cannot be decided (\"zur Hel\", \"aus der Hel\", \"zu Hel reiten\"). Six are false, brought by the listed misreadings and the tolerant search: \"gei-\", \"Zei-\", \"ge- I\", \"Sei'rn\", \"gel'ndem\", and \"Hels-mes\" for \"Helmes\" (scan pp. 51, 69, 154, 222, 223, 164)."
+      }
+    },
+    "norse/skadi": {
+      "forms": [
+        {
+          "form": "Skadi"
+        },
+        {
+          "form": "Schneefhuhdis",
+          "kind": "epithet",
+          "note": "\"Schneeschuhdis\" as stored (scan p. 79): \"Sie heißt Schneeschuhgottheit oder Schneeschuhdis\".",
+          "flags": [
+            "ocr"
+          ]
+        },
+        {
+          "form": "Schneefhuhgottheit",
+          "kind": "epithet",
+          "note": "\"Schneeschuhgottheit\" as stored (scan p. 79).",
+          "flags": [
+            "ocr"
+          ]
+        }
+      ],
+      "ocr": {
+        "SPadi": "Skadi",
+        "Sfadi": "Skadi",
+        "Stadi": "Skadi",
+        "Stabi": "Skadi"
+      },
+      "known": [
+        {
+          "volume": "juengere-edda",
+          "page": 79,
+          "how": "Gylfis Betörung goes through the gods one chapter each (chapters 20 to 35, scan pp. 76 to 84); the pages were read in full. Chapter 23: \"Zur Frau hat Njörd die Skadi, eine Tochter des Riesen Thjazi\"."
+        }
+      ],
+      "sample": {
+        "seed": 7,
+        "drawn": 5,
+        "confirmed": 5
+      }
+    }
+  },
+  "probes": [
+    {
+      "volume": "juengere-edda",
+      "page": 76,
+      "result": "Scan pp. 76 to 84 (Gylfis Betörung, chapters 20 to 35) were read in full and compared with the marks. Found: all fourteen gods, with the misread forms (Srigg, Srey, Sreyja, Vjoͤrd, TIjörd, Yijörd, SPadi, geimdall, eimdall, Hei, Ddin, AfensThor). Missed at first and now listed: \"ofi\" (Loki without its initial, scan p. 83) and \"Alls / vater\" (Allvater cut at the line end, scan p. 84). Missed and not listable: the first word of the chapter on Bragi (scan p. 81, stored \"rs'\"; the page image has \"Bragi heißt ein Ase\" with a large initial). Not searched: \"der weiße Ase\", \"Götterwart\" (Heimdall); \"Gehängtengott\", \"Lastengott\" (Odin); the compounds Odinsnamen, Heimdallspruch, Baldrsbrä."
+    },
+    {
+      "volume": "juengere-edda",
+      "page": 111,
+      "result": "Read in full (the death of Baldr). All marked: Baldr or Balder thirteen times, Srigg four times, Loki five times (LoPi, Coki, Lofi twice, Lokis). The probe showed that \"Coki\" is not always Utgard-Loki; the note on the form was corrected."
+    },
+    {
+      "volume": "juengere-edda",
+      "page": 147,
+      "result": "Scan pp. 147 to 150 and 168 (the chapters \"Wie umschreibt man …?\") were read in full. Found: every name in the questions and the answers, with Njôrd, Srepy, Stabi, Eofis, Loßi, Jduns, Woanendis. Missed at first and now listed: \"del\" for Hel (scan p. 150: Loki, father of \"der Hel\"). Not searched: the kennings of several words that these chapters list (\"Nannas Mann\", \"Sohn der neun Mütter\", \"Wanengott\" for both Njörd and Frey, \"der Einhändige Ase\", \"Sifs Mann\"), and \"Jeimdallfpruc\" (Heimdallspruch)."
+    },
+    {
+      "volume": "juengere-edda",
+      "page": 171,
+      "result": "Read in full (stanzas of the Haustlöng with footnotes). Found: Loki ten times in six spellings (Lofi, Lois, Kolis, Loki, Loli, Kofi), Lopt, Thors, Balders, Idun, Jdun, Stadi. Missed and left out: \"Soli\" and \"£oli\" for Loki in two footnotes (and \"£oli'n\" on scan p. 173); listed as recognition errors they brought four false hits (\"Soll\", \"oll\") through the tolerant search, and both pages are found through the other spellings. Not searched: \"Skigöttin\" (Skadi), \"Wolfs Vater\" and \"Thors Vertrauter\" (Loki), which the footnotes resolve with the name."
+    },
+    {
+      "volume": "juengere-edda",
+      "page": 168,
+      "result": "The page images of scan pp. 81, 149 and 168 were compared with the stored text. The book prints Frigg, Freyja, Freyrs, Frey, Njörds, Idun, Iduns, Lokis, Loki, Heimdall, Hallinskidi, Wanendis and Windlee where the stored text has Srigg, Freyja, Sreyrs, Srey, Vjoͤrds, Jdun, Jduns, Eofis, Loßi, Heimdall, HallinfPidi, Woanendis and Windlee. No other page image was looked at; the printed forms given for the other recognition errors follow from the same letter confusions."
+    }
+  ]
+}

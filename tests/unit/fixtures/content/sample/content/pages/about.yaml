@@ -1,0 +1,18 @@
+# Invented test page.
+id: about
+place: page
+subject: site
+title:
+  en: About this fixture
+  pl: O tej próbce
+body:
+  - type: paragraph
+    claims:
+      - id: a1
+        text:
+          en: Every sentence here is invented for the tests; see [[https://example.org/fixtures|the fixture notes]].
+          pl: Każde zdanie zostało tu zmyślone na potrzeby testów; zobacz [[https://example.org/fixtures|uwagi o próbkach]].
+      - id: a2
+        text:
+          en: A page that is planned but not written, such as [[page:privacy|the privacy note]], shows as plain words.
+          pl: Strona zaplanowana, lecz jeszcze nienapisana, jak [[page:privacy|nota o prywatności]], jest zwykłym tekstem.

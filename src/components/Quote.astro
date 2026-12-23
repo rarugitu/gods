@@ -1,0 +1,28 @@
+---
+// A quote that the page prints, with the passage it is from. Our own
+// translation is marked as ours.
+import Citation from "./Citation.astro";
+import { textsFor } from "../lib/i18n-texts.ts";
+import type { Language } from "../lib/site.ts";
+import type { QuoteView } from "../lib/views.ts";
+
+interface Props {
+  quote: QuoteView;
+  language: Language;
+}
+
+const { quote, language } = Astro.props;
+const texts = textsFor(language);
+---
+
+<figure class="quote">
+  <blockquote>
+    <p>{quote.text}</p>
+  </blockquote>
+  <figcaption>
+    <Citation segments={quote.citation} />
+    {quote.ours && (
+      <span class="our-translation"> ({texts.notes.ourTranslation})</span>
+    )}
+  </figcaption>
+</figure>

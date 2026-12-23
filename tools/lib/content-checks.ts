@@ -1,0 +1,772 @@
+// The format checks of one content file against the data files and the other
+// content files: languages of every text, inline marks, ids, citations,
+// references, and the rules of each kind of file (docs/CONTENT-FORMAT.md).
+// The shape of the file was checked before (content-yaml.ts).
+
+import {
+  formatTarget,
+  markInPlainText,
+  parseInline,
+  parseTarget,
+} from "./content-inline.ts";
+import type { RefTarget } from "./content-inline.ts";
+import {
+  DATA_FILES,
+  IMAGES_DIR,
+  YAML_EXTENSION,
+  templateFieldFilled,
+  templateFieldNames,
+} from "./content-model.ts";
+import type {
+  ContentModel,
+  Pantheon,
+  PendingRef,
+  SourceInfo,
+  SourceLabels,
+} from "./content-model.ts";
+import type {
+  Approval,
+  Check,
+  Citation,
+  ContentDoc,
+  Flag,
+  GlossaryApproval,
+  LoadedGlossaryEntry,
+  LoadedGodPage,
+  LoadedImage,
+  LoadedPlainPage,
+  PathSegment,
+} from "./content-schema.ts";
+import { citables, citeLists, pathText, textSites } from "./content-walk.ts";
+import { isRealDate, listOf } from "./content-yaml.ts";
+import type { AddProblem, YamlSource } from "./content-yaml.ts";
+
+// ---------------------------------------------------------------------------
+// The checks of one content file
+
+export interface Lookup {
+  languageCodes: string[];
+  /** Tags a name or foreign words may carry: the foreign languages and the languages of the site. */
+  tags: string[];
+  pantheonIds: string[];
+  domainIds: string[];
+  relationIds: string[];
+  glossaryKindIds: string[];
+  licenceIds: string[];
+  sectionIds: string[];
+  sources: Map<string, SourceInfo>;
+  sourceLabels: Map<string, SourceLabels>;
+  volumes: Set<string> | null;
+  pantheons: Map<string, Pantheon>;
+}
+
+export interface FileContext {
+  model: ContentModel;
+  lookup: Lookup;
+  doc: ContentDoc;
+  source: YamlSource;
+  add: AddProblem;
+  /** The pantheon a short reference `[[id|words]]` belongs to; null when the file has none. */
+  homePantheon: string | null;
+}
+
+function checkTarget(
+  context: FileContext,
+  path: readonly PathSegment[],
+  target: RefTarget,
+  words: string,
+): void {
+  const { model, lookup, add, source } = context;
+  let key: string;
+  let exists: boolean;
+  switch (target.kind) {
+    case "external":
+      return;
+    case "page": {
+      const pantheon = target.pantheon ?? context.homePantheon;
+      if (pantheon === null) {
+        add(
+          "reference",
+          path,
+          `the reference "${target.id}" names no pantheon, and this file belongs to none: write <pantheon>/${target.id}`,
+        );
+        return;
+      }
+      if (!lookup.pantheonIds.includes(pantheon)) {
+        add(
+          "reference",
+          path,
+          `unknown pantheon "${pantheon}" in the reference "${formatTarget(target)}" (known: ${listOf(lookup.pantheonIds)})`,
+        );
+        return;
+      }
+      key = `${pantheon}/${target.id}`;
+      exists = model.gods.has(key);
+      break;
+    }
+    case "glossary":
+      key = `glossary:${target.id}`;
+      exists = model.glossary.has(target.id);
+      break;
+    case "plain":
+      key = `page:${target.id}`;
+      exists = model.plainPages.has(target.id);
+      break;
+  }
+  if (!exists && !model.unreadable.includes(key)) {
+    const pending: PendingRef = {
+      file: source.file,
+      path: pathText(path),
+      target: key,
+      text: words,
+    };
+    const position = source.locate(path);
+    if (position !== undefined) pending.line = position.line;
+    model.pending.push(pending);
+  }
+}
+
+function checkTag(
+  context: FileContext,
+  path: readonly PathSegment[],
+  tag: string,
+): void {
+  if (!context.lookup.tags.includes(tag)) {
+    context.add(
+      "language",
+      path,
+      `unknown language tag "${tag}" (known: ${listOf(context.lookup.tags)}; new tags are added in ${DATA_FILES.foreignLanguages})`,
+    );
+  }
+}
+
+function checkSentence(
+  context: FileContext,
+  path: readonly PathSegment[],
+  text: string,
+): void {
+  const parsed = parseInline(text);
+  for (const issue of parsed.issues) {
+    context.add(
+      "inline",
+      path,
+      `${issue.message} (at character ${issue.offset + 1})`,
+    );
+  }
+  for (const node of parsed.nodes) {
+    if (node.type === "ref") checkTarget(context, path, node.target, node.text);
+    else if (node.type === "foreign") checkTag(context, path, node.lang);
+  }
+}
+
+/**
+ * Checks the languages of every text of a file and returns the languages in
+ * which the file is complete. A file holds every text of a language or none
+ * of them, so that a page is never half translated.
+ */
+export function checkTexts(context: FileContext): string[] {
+  const { lookup, add, doc } = context;
+  const sites = textSites(doc);
+  const first = new Map<string, PathSegment[]>();
+  for (const site of sites) {
+    if (typeof site.value === "string") {
+      const mark = markInPlainText(site.value);
+      if (mark !== null) add("inline", site.path, mark);
+      continue;
+    }
+    for (const [code, text] of Object.entries(site.value)) {
+      const path = [...site.path, code];
+      if (!lookup.languageCodes.includes(code)) {
+        add(
+          "language",
+          path,
+          `unknown language "${code}" (${DATA_FILES.languages} has: ${listOf(lookup.languageCodes)})`,
+        );
+        continue;
+      }
+      if (!first.has(code)) first.set(code, path);
+      if (site.rich) {
+        checkSentence(context, path, text);
+      } else {
+        const mark = markInPlainText(text);
+        if (mark !== null) add("inline", path, mark);
+      }
+    }
+  }
+  const complete: string[] = [];
+  for (const code of lookup.languageCodes) {
+    const firstPath = first.get(code);
+    if (firstPath === undefined) continue;
+    let missing = 0;
+    for (const site of sites) {
+      if (typeof site.value === "string" || site.value[code] !== undefined)
+        continue;
+      missing++;
+      add(
+        "language",
+        site.path,
+        `no text in "${code}", though the file has "${code}" texts (the first is ${pathText(firstPath)}); a file holds every text of a language, or none`,
+      );
+    }
+    if (missing === 0) complete.push(code);
+  }
+  if (first.size === 0)
+    add("language", [], "the file has no text in any language of the site");
+  return complete;
+}
+
+function checkCitation(
+  context: FileContext,
+  path: readonly PathSegment[],
+  cite: Citation,
+): void {
+  const { lookup, add } = context;
+  if (!lookup.sources.has(cite.source)) {
+    add(
+      "source",
+      [...path, "source"],
+      `unknown source id "${cite.source}" (known: ${listOf(lookup.sources.keys())})`,
+    );
+  } else {
+    const labels = lookup.sourceLabels.get(cite.source);
+    if (labels === undefined) {
+      add(
+        "source",
+        [...path, "source"],
+        `source "${cite.source}" has no entry in ${DATA_FILES.sources}, which says how its citations are printed`,
+      );
+    } else if (
+      cite.work !== undefined &&
+      !Object.hasOwn(labels.works, cite.work)
+    ) {
+      add(
+        "source",
+        [...path, "work"],
+        `unknown work "${cite.work}" of source "${cite.source}" (${DATA_FILES.sources} has: ${listOf(Object.keys(labels.works))})`,
+      );
+    } else if (
+      cite.work === undefined &&
+      labels.title === undefined &&
+      Object.keys(labels.works).length > 0
+    ) {
+      add(
+        "source",
+        path,
+        `source "${cite.source}" holds several works: name one with "work" (${listOf(Object.keys(labels.works))})`,
+      );
+    }
+  }
+  if (lookup.volumes !== null && !lookup.volumes.has(cite.volume)) {
+    add(
+      "citation",
+      [...path, "volume"],
+      `unknown volume "${cite.volume}" (the source library has: ${listOf(lookup.volumes)})`,
+    );
+  }
+  cite.pages.forEach((page, i) => {
+    const previous = cite.pages[i - 1];
+    if (previous !== undefined && page <= previous) {
+      add(
+        "citation",
+        [...path, "pages", i],
+        `scan page ${page} follows ${previous}: pages are listed once each, in rising order`,
+      );
+    }
+  });
+  (cite.quotes ?? []).forEach((quote, i) => {
+    const quotePath = [...path, "quotes", i];
+    if (quote.page !== undefined && !cite.pages.includes(quote.page)) {
+      add(
+        "citation",
+        [...quotePath, "page"],
+        `scan page ${quote.page} is not among the pages of the citation (${cite.pages.join(", ")})`,
+      );
+    }
+    for (const [code, shown] of Object.entries(quote.shown ?? {})) {
+      if (!lookup.languageCodes.includes(code)) {
+        add(
+          "language",
+          [...quotePath, "shown", code],
+          `unknown language "${code}" (${DATA_FILES.languages} has: ${listOf(lookup.languageCodes)})`,
+        );
+      }
+      if (shown.ours === true && shown.text === undefined) {
+        add(
+          "citation",
+          [...quotePath, "shown", code],
+          'a quote in our own translation ("ours: true") needs its "text"',
+        );
+      }
+    }
+  });
+}
+
+function checkVerdict(
+  context: FileContext,
+  path: readonly PathSegment[],
+  check: Check | undefined,
+): void {
+  if (check === undefined) return;
+  if (!isRealDate(check.date)) {
+    context.add(
+      "shape",
+      [...path, "date"],
+      `"${check.date}" is not a date of the calendar`,
+    );
+  }
+  if (check.verdict !== "supported" && check.note === undefined) {
+    context.add(
+      "rule",
+      path,
+      `the verdict "${check.verdict}" needs a "note" that says what is not supported`,
+    );
+  }
+}
+
+function checkFlags(
+  context: FileContext,
+  path: readonly PathSegment[],
+  flags: Flag[] | undefined,
+): void {
+  (flags ?? []).forEach((flag, i) => {
+    if (!isRealDate(flag.date)) {
+      context.add(
+        "shape",
+        [...path, i, "date"],
+        `"${flag.date}" is not a date of the calendar`,
+      );
+    }
+    if (
+      flag.lang !== undefined &&
+      !context.lookup.languageCodes.includes(flag.lang)
+    ) {
+      context.add(
+        "language",
+        [...path, i, "lang"],
+        `unknown language "${flag.lang}" (${DATA_FILES.languages} has: ${listOf(context.lookup.languageCodes)})`,
+      );
+    }
+  });
+}
+
+/** Citations, verdicts and flags of everything in the file that carries them; the ids of the file. */
+export function checkCitables(
+  context: FileContext,
+  citationsNeeded: boolean,
+): void {
+  const { add, doc } = context;
+  const ids = new Map<string, string>();
+  const claimId = (id: string, path: readonly PathSegment[]): void => {
+    const earlier = ids.get(id);
+    if (earlier !== undefined) {
+      add(
+        "id",
+        [...path, "id"],
+        `the id "${id}" is already used at ${earlier}; ids are unique in a file`,
+      );
+    } else {
+      ids.set(id, pathText(path));
+    }
+  };
+  if (doc.fileType === "god-page") {
+    (doc.myths ?? []).forEach((myth, i) => {
+      claimId(myth.id, ["myths", i]);
+    });
+    (doc.variants ?? []).forEach((variant, i) => {
+      claimId(variant.id, ["variants", i]);
+    });
+  }
+  for (const citable of citables(doc)) {
+    const item = citable.item;
+    if (citable.kind !== "name" && citable.kind !== "domain") {
+      claimId(citable.item.id, citable.path);
+    }
+    if (citable.kind === "name") {
+      checkTag(context, [...citable.path, "lang"], citable.item.lang);
+      const mark = markInPlainText(citable.item.text);
+      if (mark !== null) add("inline", [...citable.path, "text"], mark);
+    } else {
+      checkVerdict(context, [...citable.path, "check"], citable.item.check);
+      checkFlags(context, [...citable.path, "flags"], citable.item.flags);
+    }
+    if (citable.kind === "claim") {
+      const claim = citable.item;
+      if (claim.cites !== undefined && claim.exempt !== undefined) {
+        add(
+          "rule",
+          citable.path,
+          'the claim has both "cites" and "exempt"; a sentence about mythology is cited, any other is exempt',
+        );
+      } else if (
+        citationsNeeded &&
+        claim.cites === undefined &&
+        claim.exempt === undefined
+      ) {
+        add(
+          "rule",
+          citable.path,
+          'the claim has no citation: give "cites" with at least one citation, or "exempt" with the reason the sentence says nothing about mythology',
+        );
+      }
+    }
+    (item.cites ?? []).forEach((cite, i) => {
+      checkCitation(context, [...citable.path, "cites", i], cite);
+    });
+  }
+  for (const list of citeLists(doc)) {
+    if (list.owner !== null) continue;
+    list.cites.forEach((cite, i) => {
+      checkCitation(context, [...list.path, i], cite);
+    });
+  }
+}
+
+export function checkApprovals(
+  context: FileContext,
+  complete: readonly string[],
+): void {
+  const { add, doc, lookup, model } = context;
+  const approvals: Record<string, Approval | GlossaryApproval> =
+    doc.approvals ?? {};
+  for (const [code, approval] of Object.entries(approvals)) {
+    const path = ["approvals", code];
+    if (!lookup.languageCodes.includes(code)) {
+      add(
+        "language",
+        path,
+        `unknown language "${code}" (${DATA_FILES.languages} has: ${listOf(lookup.languageCodes)})`,
+      );
+      continue;
+    }
+    if (!isRealDate(approval.date)) {
+      add(
+        "shape",
+        [...path, "date"],
+        `"${approval.date}" is not a date of the calendar`,
+      );
+    }
+    if (!complete.includes(code)) {
+      add(
+        "approval",
+        path,
+        `approved in "${code}", but the file does not hold every text in "${code}"`,
+      );
+    }
+    if (
+      "with" in approval &&
+      !model.gods.has(approval.with) &&
+      !model.unreadable.includes(approval.with)
+    ) {
+      add(
+        "reference",
+        [...path, "with"],
+        `no page "${approval.with}": an entry is approved with the page that first needs it`,
+      );
+    }
+  }
+}
+
+export function checkFileName(context: FileContext, expectedId: string): void {
+  if (context.doc.id !== expectedId) {
+    context.add(
+      "id",
+      ["id"],
+      `the id is "${context.doc.id}", but the file is named "${expectedId}${YAML_EXTENSION}"; the two must agree`,
+    );
+  }
+}
+
+export function checkGodPage(
+  context: FileContext,
+  page: LoadedGodPage,
+  pantheonOfPath: string,
+): void {
+  const { add, lookup, model } = context;
+  if (page.pantheon !== pantheonOfPath) {
+    add(
+      "id",
+      ["pantheon"],
+      `the pantheon is "${page.pantheon}", but the file is in the folder "${pantheonOfPath}"; the two must agree`,
+    );
+  }
+  const domainsSeen = new Set<string>();
+  (page.domains ?? []).forEach((entry, i) => {
+    if (!lookup.domainIds.includes(entry.domain)) {
+      add(
+        "reference",
+        ["domains", i, "domain"],
+        `unknown domain "${entry.domain}" (${DATA_FILES.domains} has: ${listOf(lookup.domainIds)})`,
+      );
+    }
+    if (domainsSeen.has(entry.domain)) {
+      add(
+        "id",
+        ["domains", i, "domain"],
+        `the domain "${entry.domain}" is listed twice`,
+      );
+    }
+    domainsSeen.add(entry.domain);
+  });
+  const variantIds = (page.variants ?? []).map((variant) => variant.id);
+  (page.relatives ?? []).forEach((relative, i) => {
+    const path = ["relatives", i];
+    if (!lookup.relationIds.includes(relative.kind)) {
+      add(
+        "reference",
+        [...path, "kind"],
+        `unknown kind of relation "${relative.kind}" (${DATA_FILES.relations} has: ${listOf(lookup.relationIds)})`,
+      );
+    }
+    if (
+      relative.variant !== undefined &&
+      !variantIds.includes(relative.variant)
+    ) {
+      add(
+        "reference",
+        [...path, "variant"],
+        `no variant "${relative.variant}" in this file (variants: ${listOf(variantIds)})`,
+      );
+    }
+    if (relative.ref === undefined) return;
+    const target = parseTarget(relative.ref);
+    if (typeof target === "string") {
+      add("reference", [...path, "ref"], target);
+      return;
+    }
+    if (target.kind !== "page" && target.kind !== "glossary") {
+      add(
+        "reference",
+        [...path, "ref"],
+        `a relative is a god or group page ("<pantheon>/<id>" or "<id>") or a glossary entry ("glossary:<id>"), not "${relative.ref}"`,
+      );
+      return;
+    }
+    const words = Object.values(relative.name).join(" / ");
+    checkTarget(context, [...path, "ref"], target, words);
+    const named =
+      target.kind === "page"
+        ? model.gods.get(`${target.pantheon ?? page.pantheon}/${target.id}`)
+            ?.name
+        : model.glossary.get(target.id)?.term;
+    if (named === undefined) return;
+    for (const [code, name] of Object.entries(relative.name)) {
+      const theirs = named[code];
+      if (theirs !== undefined && theirs !== name) {
+        add(
+          "reference",
+          [...path, "name", code],
+          `the relative is named "${name}", but "${relative.ref}" has the name "${theirs}" in "${code}"; the two must agree`,
+        );
+      }
+    }
+  });
+  const targets = new Set<string>();
+  // A relative that belongs to a variant is part of that other version.
+  const ofVariant = new Map<string, string>();
+  for (const citable of citables(page)) {
+    if (citable.kind === "name" || citable.kind === "domain") continue;
+    if (citable.where.startsWith("variant:")) continue;
+    if (citable.kind === "relative" && citable.item.variant !== undefined) {
+      ofVariant.set(citable.item.id, citable.item.variant);
+      continue;
+    }
+    targets.add(citable.item.id);
+  }
+  for (const myth of page.myths ?? []) targets.add(myth.id);
+  (page.variants ?? []).forEach((variant, i) => {
+    const other = ofVariant.get(variant.of);
+    if (other !== undefined) {
+      add(
+        "reference",
+        ["variants", i, "of"],
+        `"${variant.of}" is a relative of the variant "${other}", not of the main version: "of" names what the main version says`,
+      );
+    } else if (!targets.has(variant.of)) {
+      add(
+        "reference",
+        ["variants", i, "of"],
+        `"${variant.of}" is not the id of a claim, myth, symbol or relative of the main version in this file`,
+      );
+    }
+  });
+  const sectionsSeen = new Set<string>();
+  (page.sections ?? []).forEach((section, i) => {
+    if (!lookup.sectionIds.includes(section.kind)) {
+      add(
+        "reference",
+        ["sections", i, "kind"],
+        `unknown kind of section "${section.kind}" (${DATA_FILES.sections} has: ${listOf(lookup.sectionIds)})`,
+      );
+    }
+    if (sectionsSeen.has(section.kind)) {
+      add(
+        "id",
+        ["sections", i, "kind"],
+        `the section "${section.kind}" appears twice`,
+      );
+    }
+    sectionsSeen.add(section.kind);
+  });
+  const template = templateFieldNames(model, page);
+  (page.notKnown ?? []).forEach((field, i) => {
+    if (!template.includes(field)) {
+      add(
+        "reference",
+        ["notKnown", i],
+        `"${field}" is not a part of the page template (parts: ${listOf(template)})`,
+      );
+    } else if (templateFieldFilled(page, field)) {
+      add(
+        "rule",
+        ["notKnown", i],
+        `"${field}" is marked as not known from the sources, but the file fills it; it is one or the other`,
+      );
+    }
+    if ((page.notKnown ?? []).indexOf(field) !== i) {
+      add("id", ["notKnown", i], `"${field}" is listed twice`);
+    }
+  });
+  if (
+    page.image !== undefined &&
+    !model.images.has(page.image) &&
+    !model.unreadable.includes(`image:${page.image}`)
+  ) {
+    add(
+      "reference",
+      ["image"],
+      `no image record "${page.image}" (${IMAGES_DIR}/ has: ${listOf(model.images.keys())})`,
+    );
+  }
+  checkFlags(context, ["flags"], page.flags);
+}
+
+export function checkGlossaryEntry(
+  context: FileContext,
+  entry: LoadedGlossaryEntry,
+): void {
+  const { add, lookup } = context;
+  if (!lookup.glossaryKindIds.includes(entry.kind)) {
+    add(
+      "reference",
+      ["kind"],
+      `unknown kind "${entry.kind}" (${DATA_FILES.glossaryKinds} has: ${listOf(lookup.glossaryKindIds)})`,
+    );
+  }
+  (entry.pantheons ?? []).forEach((pantheon, i) => {
+    if (!lookup.pantheonIds.includes(pantheon)) {
+      add(
+        "reference",
+        ["pantheons", i],
+        `unknown pantheon "${pantheon}" (known: ${listOf(lookup.pantheonIds)})`,
+      );
+    }
+  });
+  checkFlags(context, ["flags"], entry.flags);
+}
+
+export function checkImage(context: FileContext, image: LoadedImage): void {
+  const { add, lookup } = context;
+  if (!lookup.licenceIds.includes(image.licence)) {
+    add(
+      "reference",
+      ["licence"],
+      `unknown licence "${image.licence}" (${DATA_FILES.licences} has: ${listOf(lookup.licenceIds)})`,
+    );
+  }
+  if (image.fileSha256 === null) {
+    add(
+      "file",
+      ["file"],
+      `the image file "${image.file}" is not next to its record`,
+    );
+  }
+  if (image.aiGenerated) {
+    if (image.ai === undefined) {
+      add(
+        "rule",
+        ["aiGenerated"],
+        'an AI-generated image needs "ai" with the tool, the date and the prompt',
+      );
+    }
+  } else {
+    if (image.ai !== undefined) {
+      add(
+        "rule",
+        ["ai"],
+        '"ai" describes an AI-generated image, but "aiGenerated" is false',
+      );
+    }
+    if (image.origin === undefined) {
+      add("rule", [], 'missing "origin": the address the image was taken from');
+    }
+    if (image.institution === undefined) {
+      add(
+        "rule",
+        [],
+        'missing "institution": the museum or library that holds the work',
+      );
+    }
+  }
+  if (image.ai !== undefined && !isRealDate(image.ai.date)) {
+    add(
+      "shape",
+      ["ai", "date"],
+      `"${image.ai.date}" is not a date of the calendar`,
+    );
+  }
+  checkFlags(context, ["flags"], image.flags);
+}
+
+export function checkPlainPage(
+  context: FileContext,
+  page: LoadedPlainPage,
+): void {
+  const { add, lookup } = context;
+  if (page.place === "pantheon") {
+    if (page.pantheon === undefined) {
+      add(
+        "rule",
+        ["place"],
+        'a page with "place: pantheon" names its "pantheon"',
+      );
+    } else if (!lookup.pantheonIds.includes(page.pantheon)) {
+      add(
+        "reference",
+        ["pantheon"],
+        `unknown pantheon "${page.pantheon}" (known: ${listOf(lookup.pantheonIds)})`,
+      );
+    }
+    if (page.subject !== "mythology") {
+      add(
+        "rule",
+        ["subject"],
+        `the introduction to a mythology is about mythology: a page with "place: pantheon" has "subject: mythology", so that every sentence of it is cited or carries a reason`,
+      );
+    }
+  } else if (page.pantheon !== undefined) {
+    add(
+      "rule",
+      ["pantheon"],
+      `"pantheon" belongs to a page with "place: pantheon", not "place: ${page.place}"`,
+    );
+  }
+  page.body.forEach((block, i) => {
+    const path = ["body", i];
+    if (block.type === "heading") {
+      if (block.text === undefined)
+        add("rule", path, 'a heading needs its "text"');
+      if (block.claims !== undefined)
+        add("rule", [...path, "claims"], 'a heading has "text", not "claims"');
+    } else {
+      if (block.claims === undefined)
+        add("rule", path, `a ${block.type} needs its "claims"`);
+      if (block.text !== undefined)
+        add(
+          "rule",
+          [...path, "text"],
+          `a ${block.type} has "claims", not "text"`,
+        );
+    }
+  });
+  checkFlags(context, ["flags"], page.flags);
+}

@@ -1,0 +1,53 @@
+# Invented test page for the content rules. Mockus is not a god of any
+# mythology, and the book cited here does not exist. He has names of his own
+# and is tied by a relation to two gods of another pantheon: testian/testia,
+# who has a page, and testian/absentus, who has none.
+id: mockus
+pantheon: mockish
+type: god
+
+name:
+  en: Mockus
+  pl: Mokus
+otherNames:
+  - text: Moccus
+    lang: la
+
+relatives:
+  - id: rel-testia
+    kind: counterpart
+    name: { en: Testia, pl: Testia }
+    ref: testian/testia
+    cites:
+      - source: handbook
+        passage: { en: entry "Testus", pl: hasło „Testus” }
+        volume: handbook-1
+        pages: [0]
+        quotes:
+          - text: The Mockish people called him by the same name.
+  - id: rel-absentus
+    kind: counterpart
+    name: { en: Absentus, pl: Absentus }
+    ref: testian/absentus
+    cites:
+      - source: handbook
+        passage: { en: entry "Testus", pl: hasło „Testus” }
+        volume: handbook-1
+        pages: [0]
+        quotes:
+          - text: The Mockish people called him by the same name.
+
+summary:
+  - id: s1
+    text:
+      en: Mockus is a god of the Mockish people, whom a handbook sets beside [[testian/testia|Testia]].
+      pl: Mokus jest bogiem ludu atrap, którego opracowanie zestawia z [[testian/testia|Testią]].
+    cites:
+      - source: handbook
+        passage: { en: entry "Testus", pl: hasło „Testus” }
+        volume: handbook-1
+        pages: [0]
+        quotes:
+          - text: The Mockish people called him by the same name.
+
+notKnown: [original, domains, symbols, myths, variants, image]

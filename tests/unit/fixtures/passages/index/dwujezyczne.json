@@ -1,0 +1,98 @@
+{
+  "format": 1,
+  "volume": "dwujezyczne",
+  "text": {
+    "sha256": "89bf9981f5296bd398092f95a60ec9537484709eb623790dc680170aafd043ee",
+    "pages": 16
+  },
+  "pageCount": 16,
+  "printed": [],
+  "people": {
+    "pierwszy": "A. Pierwszy"
+  },
+  "parts": [
+    {
+      "id": "title",
+      "kind": "other",
+      "title": "Karta tytułowa",
+      "pages": [0, 0]
+    },
+    {
+      "id": "book-1",
+      "kind": "text",
+      "title": "Księga 1",
+      "pages": [1, 8],
+      "source": "przemiany",
+      "division": [1],
+      "side": "translation",
+      "translator": "pierwszy",
+      "spans": [
+        [2, 1, 10],
+        [4, 11, 20],
+        [6, 21, 30],
+        [8, 31, 45]
+      ]
+    },
+    {
+      "id": "book-1-original",
+      "kind": "text",
+      "title": "Księga 1",
+      "pages": [1, 8],
+      "source": "przemiany",
+      "division": [1],
+      "side": "original",
+      "spans": [
+        [1, 1, 10],
+        [3, 11, 20],
+        [5, 31, 40],
+        [7, 41, 55]
+      ],
+      "breaks": [
+        [5, 10]
+      ]
+    },
+    {
+      "id": "notes-1",
+      "kind": "notes",
+      "title": "Przypisy do księgi 1",
+      "pages": [9, 10],
+      "role": "notes",
+      "about": [1]
+    },
+    {
+      "id": "book-2",
+      "kind": "text",
+      "title": "Księga 2",
+      "pages": [11, 14],
+      "source": "przemiany",
+      "division": [2],
+      "side": "translation",
+      "translator": "pierwszy",
+      "spans": [
+        [12, 1, 10],
+        [14, 11, 16]
+      ]
+    },
+    {
+      "id": "book-2-original",
+      "kind": "text",
+      "title": "Księga 2",
+      "pages": [11, 14],
+      "source": "przemiany",
+      "division": [2],
+      "side": "original",
+      "spans": [
+        [11, 1, 10],
+        [13, 11, 16]
+      ]
+    },
+    {
+      "id": "notes-2",
+      "kind": "notes",
+      "title": "Przypisy do księgi 2",
+      "pages": [15, 15],
+      "role": "notes",
+      "about": [2]
+    }
+  ]
+}

@@ -1,0 +1,171 @@
+// The pages of the site: which addresses a build has, in which languages,
+// and what each one shows. Every route asks this list for its pages, the
+// language switch asks it for the other versions of a page, and nothing is
+// built that is not in it.
+//
+// Pure: a content model and the state of the build go in, a list comes out.
+
+import {
+  GLOSSARY_SEGMENT,
+  introductionOf,
+  pagesOfPantheon,
+  pathOf,
+} from "../../tools/lib/content.ts";
+import type {
+  ContentModel,
+  LoadedGlossaryEntry,
+  LoadedGodPage,
+  LoadedPlainPage,
+  Pantheon,
+} from "../../tools/lib/content.ts";
+import type { SiteState } from "../../tools/lib/site.ts";
+import { visibility } from "./visibility.ts";
+
+interface PageBase {
+  /** The language code of the page. */
+  readonly lang: string;
+  /** The site path, without the address prefix: `/en/greek/zeus/`. */
+  readonly path: string;
+  /** What the versions of one page share: the path after the language. */
+  readonly slug: string;
+}
+
+export type SitePage =
+  /** The start page of a language; `doc` is the home page of the content when it may be shown. */
+  | (PageBase & { kind: "home"; doc: LoadedPlainPage | null })
+  /** A pantheon: its introduction when it may be shown, and its pages. */
+  | (PageBase & {
+      kind: "pantheon";
+      pantheon: Pantheon;
+      intro: LoadedPlainPage | null;
+      pages: LoadedGodPage[];
+    })
+  | (PageBase & { kind: "god"; doc: LoadedGodPage })
+  | (PageBase & { kind: "glossary"; entries: LoadedGlossaryEntry[] })
+  | (PageBase & { kind: "plain"; doc: LoadedPlainPage })
+  /** The table of every file and its state. Draft build only. */
+  | (PageBase & { kind: "status" });
+
+/**
+ * First part of the address of the draft preview's own pages. It is not a
+ * language code (too long to be one), so it clashes with no page.
+ */
+export const PREVIEW_SEGMENT = "preview";
+
+function inLanguage(lang: string, slug: string): PageBase {
+  return { lang, path: `/${lang}${slug}`, slug };
+}
+
+/**
+ * Every page a build has besides the bare address and "not found". Before
+ * the release the public build has none: its start pages are the "coming
+ * soon" page, which is not content.
+ */
+export function sitePages(model: ContentModel, state: SiteState): SitePage[] {
+  if (state === "coming-soon") return [];
+  const isVisible = visibility(model, state);
+  const pages: SitePage[] = [];
+
+  for (const { code: lang } of model.languages) {
+    const home = [...model.plainPages.values()].find(
+      (page) => page.place === "home" && isVisible(page, lang),
+    );
+    pages.push({ kind: "home", ...inLanguage(lang, "/"), doc: home ?? null });
+
+    for (const pantheon of [...model.pantheons].sort(
+      (a, b) => a.order - b.order,
+    )) {
+      const candidate = introductionOf(model, pantheon.id);
+      const intro =
+        candidate !== undefined && isVisible(candidate, lang)
+          ? candidate
+          : null;
+      const gods = pagesOfPantheon(model, pantheon.id, lang).filter((page) =>
+        isVisible(page, lang),
+      );
+      // The public site has no empty lists. The preview shows every
+      // pantheon, so that an empty one is seen to be empty.
+      if (state === "draft" || intro !== null || gods.length > 0) {
+        pages.push({
+          kind: "pantheon",
+          ...inLanguage(lang, `/${pantheon.id}/`),
+          pantheon,
+          intro,
+          pages: gods,
+        });
+      }
+      for (const doc of gods) {
+        pages.push({
+          kind: "god",
+          ...inLanguage(lang, `/${pantheon.id}/${doc.id}/`),
+          doc,
+        });
+      }
+    }
+
+    const collator = new Intl.Collator(lang);
+    const entries = [...model.glossary.values()]
+      .filter((entry) => isVisible(entry, lang))
+      .sort((a, b) =>
+        collator.compare(a.term[lang] ?? a.id, b.term[lang] ?? b.id),
+      );
+    if (entries.length > 0) {
+      pages.push({
+        kind: "glossary",
+        ...inLanguage(lang, `/${GLOSSARY_SEGMENT}/`),
+        entries,
+      });
+    }
+
+    for (const doc of model.plainPages.values()) {
+      if (doc.place === "page" && isVisible(doc, lang)) {
+        pages.push({ kind: "plain", ...inLanguage(lang, `/${doc.id}/`), doc });
+      }
+    }
+  }
+
+  if (state === "draft") {
+    for (const { code: lang } of model.languages) {
+      pages.push({
+        kind: "status",
+        lang,
+        path: `/${PREVIEW_SEGMENT}/${lang}/`,
+        slug: `/${PREVIEW_SEGMENT}/*/`,
+      });
+    }
+  }
+
+  // The addresses are the loader's (`pathOf`), and no two pages share one.
+  const seen = new Set<string>();
+  for (const page of pages) {
+    if ("doc" in page && page.doc !== null && page.kind !== "home") {
+      const expected = pathOf(page.doc, page.lang);
+      if (expected !== page.path) {
+        throw new Error(
+          `${page.doc.key} would be built at ${page.path}, but its address is ${String(expected)}`,
+        );
+      }
+    }
+    if (seen.has(page.path)) {
+      throw new Error(`Two pages have the address ${page.path}`);
+    }
+    seen.add(page.path);
+  }
+  return pages;
+}
+
+/** The versions of a page in every language it exists in, in the order of the languages. */
+export function versionsOf(
+  pages: readonly SitePage[],
+  page: SitePage,
+): SitePage[] {
+  return pages.filter((other) => other.slug === page.slug);
+}
+
+/** The page at a site path, if the build has one. */
+export function pageAt(
+  pages: readonly SitePage[],
+  path: string,
+): SitePage | undefined {
+  return pages.find((page) => page.path === path);
+}

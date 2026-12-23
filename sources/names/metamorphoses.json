@@ -1,0 +1,1228 @@
+{
+  "format": 1,
+  "source": "metamorphoses",
+  "languages": [
+    "en"
+  ],
+  "note": "Miller's prose translation (Loeb) gives the gods their Roman names: Jove or Jupiter, Juno or Saturnia, Neptune, Ceres, Minerva or Pallas or Tritonia, Apollo or Phoebus, Diana or Phoebe or Cynthia, Mars or Gradivus, Venus or Cytherea, Vulcan or Mulciber, Mercury or Cyllenius, Vesta, Janus, Saturn; Bacchus and Pluto or Dis. The source covers Roman and Greek gods, and the same printed name serves both: each Greek god points at its Roman counterpart (\"see\"), except Bacchus and Pluto, who have no Roman page and are listed under greek/dionysus and greek/hades. Greek names are rare: \"Hermes\" once in the text (book 4, the parents of Hermaphroditus), \"Athena\" in one footnote, \"Athene\" and \"Zeus\" in the index; they are listed with the Roman god. \"Hades\" is always the underworld, never the god, and is not recorded. The Sun-god (father of Phaethon, the lover of Leucothoe) is \"Phoebus\" or \"the Sun\" or \"Titan\" in the translation, and the index treats him as Apollo; \"Sun\", \"Sol\" and \"Titan\" are not recorded. The Latin stands on the facing pages (tagged la) and is not searched. The few footnotes stand on the pages of the poem and count as text. The index at the end of volume 2 is a full index of names with references by book and line.",
+  "volumes": [
+    {
+      "id": "metamorphoses-1",
+      "content": "notes",
+      "pages": [
+        1,
+        20
+      ],
+      "note": "Title pages, introduction, bibliography."
+    },
+    {
+      "id": "metamorphoses-1",
+      "content": "text",
+      "pages": [
+        21,
+        487
+      ],
+      "note": "Books 1 to 8. The publisher's list after scan p. 487 is outside."
+    },
+    {
+      "id": "metamorphoses-2",
+      "content": "notes",
+      "pages": [
+        1,
+        10
+      ],
+      "note": "Title pages, contents."
+    },
+    {
+      "id": "metamorphoses-2",
+      "content": "text",
+      "pages": [
+        11,
+        437
+      ],
+      "note": "Books 9 to 15."
+    },
+    {
+      "id": "metamorphoses-2",
+      "content": "notes",
+      "pages": [
+        438,
+        510
+      ],
+      "note": "Index of names, with glosses and references by book and line. The publisher's list after it is outside."
+    }
+  ],
+  "gods": {
+    "greek/zeus": {
+      "see": "roman/jupiter"
+    },
+    "greek/hera": {
+      "see": "roman/juno"
+    },
+    "greek/poseidon": {
+      "see": "roman/neptune"
+    },
+    "greek/demeter": {
+      "see": "roman/ceres"
+    },
+    "greek/athena": {
+      "see": "roman/minerva"
+    },
+    "greek/apollo": {
+      "see": "roman/apollo"
+    },
+    "greek/artemis": {
+      "see": "roman/diana"
+    },
+    "greek/ares": {
+      "see": "roman/mars"
+    },
+    "greek/aphrodite": {
+      "see": "roman/venus"
+    },
+    "greek/hephaestus": {
+      "see": "roman/vulcan"
+    },
+    "greek/hermes": {
+      "see": "roman/mercury"
+    },
+    "greek/dionysus": {
+      "forms": [
+        {
+          "form": "Bacchus",
+          "note": "Sometimes for wine (\"paid his wine to Bacchus\")."
+        },
+        {
+          "form": "Bacchic",
+          "note": "The adjective: \"a Bacchic festival\", \"Bacchic cries\"."
+        },
+        {
+          "form": "Liber",
+          "note": "\"Liber, son of Semele\"; the index: \"an old Italian god … afterwards identified with the Greek Bacchus\"."
+        },
+        {
+          "form": "Lyaeus",
+          "kind": "epithet",
+          "note": "Book 4, the list of his names; books 8 and 11. The index: \"an epithet of Bacchus\"."
+        },
+        {
+          "form": "Lenaeus",
+          "kind": "epithet",
+          "note": "Book 4, the list of his names; book 11: \"Lenaeus, father!\"."
+        },
+        {
+          "form": "Bromius",
+          "kind": "epithet",
+          "note": "Book 4, the list of his names."
+        },
+        {
+          "form": "Nyseus",
+          "kind": "epithet",
+          "note": "Book 4, the list of his names."
+        },
+        {
+          "form": "Thyoneus",
+          "kind": "epithet",
+          "note": "Book 4, the list of his names."
+        },
+        {
+          "form": "Nyctelius",
+          "kind": "epithet",
+          "note": "Book 4, the list of his names."
+        },
+        {
+          "form": "Eleleus",
+          "kind": "epithet",
+          "note": "Book 4, the list of his names: \"father Eleleus\"."
+        },
+        {
+          "form": "Euhan",
+          "kind": "epithet",
+          "note": "Book 4, the list of his names."
+        },
+        {
+          "form": "son of Semele",
+          "kind": "epithet",
+          "note": "\"Liber, son of Semele\" (book 3), \"O son of Semele\" (book 9)."
+        },
+        {
+          "form": "twice born",
+          "kind": "epithet",
+          "note": "Book 4: \"son of the thunderbolt, twice born, child of two mothers\"."
+        },
+        {
+          "form": "lacchus",
+          "kind": "epithet",
+          "flags": [
+            "ocr"
+          ],
+          "note": "\"Iacchus\", in the list of his names in book 4; the stored text has a small l for the capital I."
+        }
+      ],
+      "ocr": {
+        "Bacchns": "Bacchus",
+        "Ilacchus": "Bacchus",
+        "Iacchds": "lacchus",
+        "Nycteliue": "Nyctelius"
+      },
+      "known": [
+        {
+          "volume": "metamorphoses-1",
+          "page": 181,
+          "how": "The index of names (volume 2, scan pp. 441 to 510), under Bacchus: \"his worship enthusiastically received at Thebes, III. 528; opposed by Pentheus\"; Tiresias foretells the coming of \"Liber, son of Semele\"."
+        },
+        {
+          "volume": "metamorphoses-1",
+          "page": 199,
+          "how": "The index of names (volume 2, scan pp. 441 to 510), \"Lyaeus … an epithet of Bacchus, IV. 11\" and \"Lenaeus … IV. 14\": the list of his names."
+        },
+        {
+          "volume": "metamorphoses-1",
+          "page": 445,
+          "how": "The index of names (volume 2, scan pp. 441 to 510), \"Lyaeus … VIII. 274\": the offerings of Oeneus; the translation has \"Bacchus\" there."
+        }
+      ],
+      "sample": {
+        "seed": 7,
+        "drawn": 5,
+        "confirmed": 5
+      }
+    },
+    "greek/hades": {
+      "forms": [
+        {
+          "form": "Pluto",
+          "note": "In the translation of book 5 and in the index. \"Hades\" in these volumes is always the underworld and is not recorded."
+        },
+        {
+          "form": "Dis",
+          "note": "The name in the Latin and most often in the translation; the index: \"a name for Pluto\"."
+        },
+        {
+          "form": "Orcus",
+          "kind": "epithet",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "Book 14: \"grim Orcus' possessions\". The index: \"the underworld, abode of the dead; also a name for Pluto\"."
+        },
+        {
+          "form": "infernal king",
+          "kind": "epithet",
+          "note": "Book 2: the earthquake \"strikes terror into the infernal king and his consort\"."
+        },
+        {
+          "form": "king of the silent land",
+          "kind": "epithet",
+          "note": "Book 5."
+        },
+        {
+          "form": "tyrant of the underworld",
+          "kind": "epithet",
+          "note": "Book 5: Proserpina is \"consort of the tyrant of the underworld\"."
+        },
+        {
+          "form": "king of the lower world",
+          "kind": "epithet",
+          "note": "Book 5: he leaves his realm to see whether Sicily holds firm."
+        },
+        {
+          "form": "lord of the shades",
+          "kind": "epithet",
+          "note": "Book 10: Orpheus comes \"to Persephone and him who rules those unlovely realms, lord of the shades\"."
+        },
+        {
+          "form": "king of the sliades",
+          "kind": "epithet",
+          "flags": [
+            "ocr"
+          ],
+          "note": "\"King of the shades\", book 7 (Medea's prayer); stored with \"sliades\"."
+        },
+        {
+          "form": "Jove's brother",
+          "kind": "epithet",
+          "note": "Book 5, Ceres to Jupiter of the robber of her daughter."
+        },
+        {
+          "form": "son of Saturn",
+          "kind": "epithet",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "Pluto in book 5: \"no longer could the son of Saturn hold his wrath\". Elsewhere Jupiter or Picus."
+        }
+      ],
+      "known": [
+        {
+          "volume": "metamorphoses-1",
+          "page": 229,
+          "how": "The index of names (volume 2, scan pp. 441 to 510), \"Dis, a name for Pluto … king of the underworld, IV. 438, 444\": the palace \"of black Dis\"."
+        },
+        {
+          "volume": "metamorphoses-1",
+          "page": 283,
+          "how": "The index of names (volume 2, scan pp. 441 to 510), \"Dis … V. 356\": \"the king of the silent land\", \"the king of the lower world\" leaves his realm."
+        },
+        {
+          "volume": "metamorphoses-2",
+          "page": 75,
+          "how": "The index of names (volume 2, scan pp. 441 to 510), \"Dis … X. 16\": Orpheus before \"Persephone and him who rules those unlovely realms, lord of the shades\" (missed at first, form added)."
+        }
+      ],
+      "sample": {
+        "seed": 7,
+        "drawn": 5,
+        "confirmed": 5
+      }
+    },
+    "greek/hestia": {
+      "see": "roman/vesta"
+    },
+    "roman/jupiter": {
+      "forms": [
+        {
+          "form": "Jove",
+          "tolerant": false,
+          "note": "By far the commoner name in the poem. Now and then for the sky (the index: \"his name is used by metonymy for the heavens and the upper air\")."
+        },
+        {
+          "form": "Jupiter"
+        },
+        {
+          "form": "Zeus",
+          "note": "The Greek name, once, in the index (under Ammon)."
+        },
+        {
+          "form": "Ammon",
+          "kind": "epithet",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "\"Ammon\", \"Libyan Ammon\": the ram-horned god whom the index identifies with Zeus and Jupiter. In book 5 Ammon is also a friend of Perseus."
+        },
+        {
+          "form": "Thunderer",
+          "kind": "epithet",
+          "note": "\"The mighty Thunderer\", \"the great Thunderer's wife\", \"Panomphaean Thunderer\"."
+        },
+        {
+          "form": "Almighty Father",
+          "kind": "epithet",
+          "note": "Four times."
+        },
+        {
+          "form": "omnipotent Father",
+          "kind": "epithet",
+          "note": "Book 14."
+        },
+        {
+          "form": "Father",
+          "kind": "epithet",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "With a capital, alone: \"thus the Father spoke\" (book 15) is Jupiter; \"Father Priam\" is not. \"Father Jove\" is found as Jove."
+        },
+        {
+          "form": "Saturn's son",
+          "kind": "epithet",
+          "note": "Book 1: \"Saturn's son from his high throne saw this\"."
+        },
+        {
+          "form": "son of Saturn",
+          "kind": "epithet",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "Jupiter in book 8 (Baucis and Philemon); in book 5 it is Pluto, in book 14 \"Picus, the son of Saturn\"."
+        },
+        {
+          "form": "ruler of the heavenly ones",
+          "kind": "epithet",
+          "note": "Book 1, before he sends Mercury against Argus."
+        },
+        {
+          "form": "father and ruler of the gods",
+          "kind": "epithet",
+          "note": "Book 2, Europa."
+        },
+        {
+          "form": "ruler of Olympus",
+          "kind": "epithet",
+          "note": "Book 9: \"the ruler of Olympus, Juno\" (he married his sister)."
+        },
+        {
+          "form": "ruler of the gods",
+          "kind": "epithet",
+          "note": "Book 13: \"O most high ruler of the gods\"."
+        },
+        {
+          "form": "king of the gods",
+          "kind": "epithet",
+          "note": "Books 10 and 12."
+        },
+        {
+          "form": "father of the gods",
+          "kind": "epithet",
+          "note": "Book 14."
+        },
+        {
+          "form": "father of gods and men",
+          "kind": "epithet",
+          "note": "Book 14, Mars to Jupiter."
+        }
+      ],
+      "ocr": {
+        "Jupite": "Jupiter",
+        "Jnpiter": "Jupiter",
+        "luppiter": "Jupiter",
+        "Ahnighty Father": "Almighty Father"
+      },
+      "known": [
+        {
+          "volume": "metamorphoses-1",
+          "page": 37,
+          "how": "The index of names (volume 2, scan pp. 441 to 510), under Iuppiter: \"leaves heaven to investigate the sins of men, I. 212 ff.\"; Jove tells the council of Lycaon."
+        },
+        {
+          "volume": "metamorphoses-1",
+          "page": 101,
+          "how": "The index of names (volume 2, scan pp. 441 to 510), under Iuppiter: \"hurls thunderbolt at Phaethon and stops universal conflagration, II. 304\"; he is \"the Almighty Father\" here."
+        },
+        {
+          "volume": "metamorphoses-1",
+          "page": 139,
+          "how": "The index of names (volume 2, scan pp. 441 to 510), under Iuppiter: \"Europa, Minos, II. 846 ff.\"; he is \"the father and ruler of the gods\" and Jove."
+        }
+      ],
+      "sample": {
+        "seed": 7,
+        "drawn": 5,
+        "confirmed": 5,
+        "note": "The 255 hits of the tolerant search for \"Jove\" are all the common word \"love\" (the search reads J and l as one letter); they are flagged ocr-fuzzy and none is the god."
+      }
+    },
+    "roman/juno": {
+      "forms": [
+        {
+          "form": "Juno"
+        },
+        {
+          "form": "Avernal Juno",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "Not Juno: Proserpina, in whose forest the golden bough grows (book 14). Recorded so that the hit is flagged."
+        },
+        {
+          "form": "Juno of the Lower World",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "Not Juno: the index gloss of \"Iuno Averna\", Proserpina. Recorded so that the hit is flagged."
+        },
+        {
+          "form": "Saturnia",
+          "kind": "epithet",
+          "note": "\"Daughter of Saturn\": Juno, often, as the index says."
+        },
+        {
+          "form": "daughter of Saturn",
+          "kind": "epithet",
+          "note": "Book 3, Juno of herself; also the index gloss of Saturnia."
+        },
+        {
+          "form": "queen of heaven",
+          "kind": "epithet",
+          "note": "Books 2, 3 and 6."
+        },
+        {
+          "form": "wife of Jove",
+          "kind": "epithet",
+          "note": "\"The sister and the wife of Jove\" (book 3), \"the cruel wife of Jove\" (book 9)."
+        },
+        {
+          "form": "consort of mighty Jove",
+          "kind": "epithet",
+          "note": "Book 6."
+        },
+        {
+          "form": "Thunderer's wife",
+          "kind": "epithet",
+          "note": "Book 2: \"the great Thunderer's wife\"."
+        }
+      ],
+      "known": [
+        {
+          "volume": "metamorphoses-1",
+          "page": 65,
+          "how": "The index of names (volume 2, scan pp. 441 to 510), \"Saturnia, an epithet of Juno as the daughter of Saturn, I. 612, 616\": she asks for the heifer Io."
+        },
+        {
+          "volume": "metamorphoses-1",
+          "page": 163,
+          "how": "The index of names (volume 2, scan pp. 441 to 510), \"Saturnia … III. 271\": Juno against Semele, \"queen of heaven, the sister and the wife of Jove\"."
+        },
+        {
+          "volume": "metamorphoses-1",
+          "page": 229,
+          "how": "The index of names (volume 2, scan pp. 441 to 510), \"Saturnia … IV. 448\": Juno goes down to the underworld."
+        }
+      ],
+      "sample": {
+        "seed": 7,
+        "drawn": 5,
+        "confirmed": 5
+      }
+    },
+    "roman/neptune": {
+      "forms": [
+        {
+          "form": "Neptune"
+        },
+        {
+          "form": "Neptunus",
+          "note": "The Latin headword of the index."
+        },
+        {
+          "form": "sea god",
+          "kind": "epithet",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "\"His sea-god brother\" (book 1) and \"the sea-god\" of books 11 and 12 are Neptune; other sea-gods are called so too (Glaucus in book 13: \"I am a sea-god\")."
+        },
+        {
+          "form": "god of the sea",
+          "kind": "epithet",
+          "note": "Books 8 and 12."
+        },
+        {
+          "form": "god of the ocean",
+          "kind": "epithet",
+          "note": "Book 2, the crow's tale."
+        },
+        {
+          "form": "god of ocean",
+          "kind": "epithet",
+          "note": "Book 6: Neptune in the web of Minerva."
+        },
+        {
+          "form": "god of the deep ocean",
+          "kind": "epithet",
+          "note": "Book 12: Caenis."
+        },
+        {
+          "form": "god of waters",
+          "kind": "epithet",
+          "note": "Book 4: \"O Neptune, god of waters\"."
+        },
+        {
+          "form": "king of the waters",
+          "kind": "epithet",
+          "note": "Book 10: Hippomenes of his forefather."
+        },
+        {
+          "form": "father of the swollen sea",
+          "kind": "epithet",
+          "note": "Book 11: \"the trident-bearing father of the swollen sea\" builds the walls of Troy."
+        },
+        {
+          "form": "lord of the Ocean",
+          "kind": "epithet",
+          "note": "Book 4: he ravished Medusa."
+        },
+        {
+          "form": "god of the trident",
+          "kind": "epithet",
+          "note": "Book 8."
+        },
+        {
+          "form": "monarch of the seas",
+          "kind": "epithet",
+          "note": "Book 10."
+        }
+      ],
+      "known": [
+        {
+          "volume": "metamorphoses-1",
+          "page": 43,
+          "how": "The index of names (volume 2, scan pp. 441 to 510), under Neptunus: \"he helps produce the flood, I. 275\"."
+        },
+        {
+          "volume": "metamorphoses-1",
+          "page": 237,
+          "how": "The index of names (volume 2, scan pp. 441 to 510), under Neptunus: \"changes Ino and Melicerta into sea-divinities, IV. 539 ff.\"."
+        },
+        {
+          "volume": "metamorphoses-1",
+          "page": 313,
+          "how": "The index of names (volume 2, scan pp. 441 to 510), under Neptunus: \"disputes with other gods his claim to Athens, VI. 75\"; in the web of Pallas he is \"the god of ocean\" (missed at first, form added)."
+        }
+      ]
+    },
+    "roman/ceres": {
+      "forms": [
+        {
+          "form": "Ceres",
+          "note": "Also for grain and bread: \"the gifts of Ceres\", \"Ceres' bounty\"."
+        },
+        {
+          "form": "Deo",
+          "kind": "epithet",
+          "note": "\"Deo's daughter\" (Proserpina, book 6), \"the oak of Deo\" with the footnote \"i.e. Ceres\" (book 8); the index: \"Deo, a name of Ceres\"."
+        },
+        {
+          "form": "goddess of fertility",
+          "kind": "epithet",
+          "note": "Book 5: she yokes her dragons."
+        }
+      ],
+      "ocr": {
+        "Cere": "Ceres"
+      },
+      "known": [
+        {
+          "volume": "metamorphoses-1",
+          "page": 283,
+          "how": "The index of names (volume 2, scan pp. 441 to 510), under Ceres: \"goddess of agriculture, V. 341 ff.\"; the song of Calliope begins \"Ceres was the first to turn the glebe\"."
+        },
+        {
+          "volume": "metamorphoses-1",
+          "page": 481,
+          "how": "The index of names (volume 2, scan pp. 441 to 510), under Ceres: \"sends Famine to torment Erysichthon\" (book 8)."
+        }
+      ],
+      "sample": {
+        "seed": 7,
+        "drawn": 5,
+        "confirmed": 5
+      }
+    },
+    "roman/minerva": {
+      "forms": [
+        {
+          "form": "Minerva"
+        },
+        {
+          "form": "Pallas",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The goddess in 32 of 40 hits. Not the goddess: the Athenian prince Pallas, whose sons come to Aegina with Cephalus (book 7; scan pp. 397 and 409 of volume 1, three hits), and in the index the same prince and the Titan Pallas, father of Aurora (five hits: under Aurora, Butes, Clytos and twice under the two headwords Pallas)."
+        },
+        {
+          "form": "Tritonia",
+          "kind": "epithet",
+          "note": "The index: \"an epithet of Minerva\". Once with the footnote \"Athena\"."
+        },
+        {
+          "form": "Tritonis",
+          "kind": "epithet",
+          "note": "Only in the index: \"Tritonis = Tritonia\"."
+        },
+        {
+          "form": "Athena",
+          "note": "The Greek name, once, in a footnote to \"Tritonia\" (book 5)."
+        },
+        {
+          "form": "Athene",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The Greek name, in the index (\"the Greek goddess Athene\"); a second hit in the index is \"Athens\" misread."
+        },
+        {
+          "form": "Jove's daughter",
+          "kind": "epithet",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "Minerva both times in the poem (the punishment of Medusa, book 4; the contest with Arachne, book 6); the words could name other daughters."
+        },
+        {
+          "form": "warrior goddess",
+          "kind": "epithet",
+          "note": "Book 2: Minerva and Aglauros."
+        },
+        {
+          "form": "warlike maiden goddess",
+          "kind": "epithet",
+          "note": "Book 2: she comes to the cave of Envy."
+        },
+        {
+          "form": "warlike maid",
+          "kind": "epithet",
+          "note": "Book 4: Perseus builds her an altar."
+        },
+        {
+          "form": "virgin goddess",
+          "kind": "epithet",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "Minerva in book 2 (the crow's tale); in book 12 the same words are Diana."
+        }
+      ],
+      "ocr": {
+        "Miuerva": "Minerva",
+        "Pallis": "Pallas",
+        "Tritouis": "Tritonis"
+      },
+      "known": [
+        {
+          "volume": "metamorphoses-1",
+          "page": 445,
+          "how": "The index of names (volume 2, scan pp. 441 to 510), under Minerva: \"her locks are golden, II. 749; VIII. 275\"; Oeneus pays \"her own flowing oil to golden-haired Minerva\"."
+        },
+        {
+          "volume": "metamorphoses-1",
+          "page": 133,
+          "how": "The index of names (volume 2, scan pp. 441 to 510), under Minerva: \"sends the hag Envy to torment Aglauros, II. 752\"; also \"the warrior goddess\" here."
+        },
+        {
+          "volume": "metamorphoses-1",
+          "page": 135,
+          "how": "The index of names (volume 2, scan pp. 441 to 510), \"Tritonia, an epithet of Minerva … II. 783\": she speaks to Envy."
+        }
+      ],
+      "sample": {
+        "seed": 0,
+        "drawn": 40,
+        "confirmed": 32,
+        "note": "All 40 hits of \"Pallas\" were read: 32 are the goddess, 8 are the Athenian prince or the Titan of that name (see the note of the form), so the form is flagged. A drawn sample of the sure hits (seed 7, five hits: Tritonia twice, Minerva, and two index lines) was all the goddess."
+      }
+    },
+    "roman/apollo": {
+      "forms": [
+        {
+          "form": "Apollo"
+        },
+        {
+          "form": "Phoebus",
+          "note": "Apollo, and \"especially as the Sun-god\" (the index): in books 1, 2 and 4 Phoebus is the Sun, the father of Phaethon; sometimes the sun itself."
+        },
+        {
+          "form": "Delian",
+          "kind": "epithet",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "\"The Delian\", \"the Delian god\" are Apollo; \"the Delian goddess\" is Diana (books 1 and 5)."
+        },
+        {
+          "form": "Delius",
+          "kind": "epithet",
+          "note": "Only in the index: \"an epithet of Apollo\"."
+        },
+        {
+          "form": "Delphic god",
+          "kind": "epithet",
+          "note": "Book 2."
+        },
+        {
+          "form": "Paean",
+          "kind": "epithet",
+          "note": "Book 1; the index lists it among his epithets. Once it is the hymn (\"Paean was done\")."
+        },
+        {
+          "form": "Sminthean",
+          "kind": "epithet",
+          "note": "Book 12: \"Sminthean Apollo\"."
+        },
+        {
+          "form": "Smintheus",
+          "kind": "epithet",
+          "note": "Only in the index."
+        },
+        {
+          "form": "son of Latona",
+          "kind": "epithet",
+          "note": "Book 6: Marsyas."
+        },
+        {
+          "form": "Latona's son",
+          "kind": "epithet",
+          "note": "Books 8 and 11."
+        },
+        {
+          "form": "archer god",
+          "kind": "epithet",
+          "note": "Book 6: the children of Niobe."
+        },
+        {
+          "form": "god of the glittering bow",
+          "kind": "epithet",
+          "note": "Book 1: he kills the Python."
+        },
+        {
+          "form": "lord of Delphi",
+          "kind": "epithet",
+          "note": "Book 2: Coronis."
+        },
+        {
+          "form": "Clarian god",
+          "kind": "epithet",
+          "note": "Book 11: Ceyx plans to consult him."
+        }
+      ],
+      "ocr": {
+        "Uelian": "Delian",
+        "PHOEBUs": "Phoebus",
+        "Dulius": "Delius"
+      },
+      "known": [
+        {
+          "volume": "metamorphoses-1",
+          "page": 55,
+          "how": "The index of names (volume 2, scan pp. 441 to 510), under Apollo: \"his loves were Daphne, I. 452 ff.\"."
+        },
+        {
+          "volume": "metamorphoses-1",
+          "page": 335,
+          "how": "The index of names (volume 2, scan pp. 441 to 510), under Apollo: \"Latoiis, VI. 384\"; Marsyas, conquered by \"the son of Latona\"."
+        },
+        {
+          "volume": "metamorphoses-1",
+          "page": 53,
+          "how": "The index of names (volume 2, scan pp. 441 to 510), under Apollo: \"kills the Python … I. 441 ff.\"; he is only \"the god of the glittering bow\" here (missed at first, form added)."
+        }
+      ],
+      "sample": {
+        "seed": 7,
+        "drawn": 5,
+        "confirmed": 5
+      }
+    },
+    "roman/diana": {
+      "forms": [
+        {
+          "form": "Diana"
+        },
+        {
+          "form": "Phoebe",
+          "kind": "epithet",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "\"A name for Diana\" (the index): \"the virgin Phoebe\", \"Phoebe's warriors\"; also the moon."
+        },
+        {
+          "form": "Cynthia",
+          "kind": "epithet",
+          "note": "The index: \"an epithet of Diana from Cynthus\"."
+        },
+        {
+          "form": "Delia",
+          "kind": "epithet",
+          "note": "Only in the index: \"an epithet of Diana from Delos\"."
+        },
+        {
+          "form": "Delian goddess",
+          "kind": "epithet",
+          "note": "Books 1 and 5."
+        },
+        {
+          "form": "Trivia",
+          "kind": "epithet",
+          "note": "Only in the index: \"an epithet of Diana because she was worshipped where three roads meet\"."
+        },
+        {
+          "form": "Dictynna",
+          "kind": "epithet",
+          "note": "Only in the index: \"goddess of the net\"."
+        },
+        {
+          "form": "goddess of the nets",
+          "kind": "epithet",
+          "note": "Book 5, Arethusa's prayer."
+        },
+        {
+          "form": "Latonia",
+          "kind": "epithet",
+          "note": "Only in the index, among her epithets."
+        },
+        {
+          "form": "Latona's daughter",
+          "kind": "epithet",
+          "note": "Books 1 and 8."
+        },
+        {
+          "form": "goddess of the wild woods",
+          "kind": "epithet",
+          "note": "Book 3, Actaeon."
+        },
+        {
+          "form": "virgin goddess",
+          "kind": "epithet",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "Diana in book 12 (the sacrifice at Aulis); in book 2 the same words are Minerva."
+        },
+        {
+          "form": "Hecate",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The goddess of enchantments invoked by Medea and Circe; the index says she is \"often identified with Diana and Luna\". Whether a hit says anything of Diana is to be read in context."
+        },
+        {
+          "form": "Luna",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The moon-goddess; the index calls her \"the heavenly manifestation of Diana on earth\"."
+        }
+      ],
+      "ocr": {
+        "Diaua": "Diana",
+        "Latouia": "Latonia"
+      },
+      "known": [
+        {
+          "volume": "metamorphoses-1",
+          "page": 157,
+          "how": "The index of names (volume 2, scan pp. 441 to 510), under Diana: \"goddess of the hunt, III. 163\", \"changes Actaeon into a stag\"; the bath of Diana."
+        },
+        {
+          "volume": "metamorphoses-1",
+          "page": 111,
+          "how": "The index of names (volume 2, scan pp. 441 to 510), under Diana: \"expels Callisto from her train, II. 441 ff.\"."
+        },
+        {
+          "volume": "metamorphoses-1",
+          "page": 415,
+          "how": "The index of names (volume 2, scan pp. 441 to 510), \"Cynthia, an epithet of Diana … VII. 755\": the hound that Cynthia gave."
+        }
+      ],
+      "sample": {
+        "seed": 7,
+        "drawn": 5,
+        "confirmed": 5
+      }
+    },
+    "roman/mars": {
+      "forms": [
+        {
+          "form": "Mars",
+          "note": "The god, also in \"the field of Mars\" and \"the hill of Mars\". The index notes that the Latin often uses the name for war; the translation mostly writes \"war\" or \"battle\" there."
+        },
+        {
+          "form": "Gradivus",
+          "kind": "epithet",
+          "note": "The index: \"an epithet of Mars\"."
+        },
+        {
+          "form": "Mavors",
+          "kind": "epithet",
+          "note": "Only in the index: \"an old name for Mars\"."
+        }
+      ],
+      "known": [
+        {
+          "volume": "metamorphoses-1",
+          "page": 211,
+          "how": "The index of names (volume 2, scan pp. 441 to 510), under Mars: \"his amour with Venus discovered by Phoebus and revealed to Vulcan, IV. 171 ff.\"."
+        },
+        {
+          "volume": "metamorphoses-1",
+          "page": 147,
+          "how": "The index of names (volume 2, scan pp. 441 to 510), under Mars: \"his sacred serpent slain by Cadmus, III. 32 ff.\"."
+        },
+        {
+          "volume": "metamorphoses-1",
+          "page": 339,
+          "how": "The index of names (volume 2, scan pp. 441 to 510), \"Gradivus, an epithet of Mars, VI. 427\": Tereus traces his descent from Gradivus."
+        }
+      ]
+    },
+    "roman/venus": {
+      "forms": [
+        {
+          "form": "Venus",
+          "note": "Sometimes for love itself."
+        },
+        {
+          "form": "Cytherea",
+          "kind": "epithet",
+          "note": "The index: \"an epithet of Venus\"."
+        },
+        {
+          "form": "goddess of Cythera",
+          "kind": "epithet",
+          "note": "Book 4, twice."
+        },
+        {
+          "form": "goddess of Cvthera",
+          "kind": "epithet",
+          "flags": [
+            "ocr"
+          ],
+          "note": "\"Goddess of Cythera\", book 15, Jupiter to Venus; stored with v for y."
+        },
+        {
+          "form": "Idalian",
+          "kind": "epithet",
+          "note": "Book 14: \"the Idalian goddess who detests the hard of heart\", with the footnote \"i.e. Cyprian, an epithet of Venus\"."
+        },
+        {
+          "form": "Erycina",
+          "kind": "epithet",
+          "note": "Book 5: \"Venus Erycina\"; the index: \"an epithet of Venus from Eryx\"."
+        },
+        {
+          "form": "Cyprian",
+          "kind": "epithet",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "A footnote in book 14: \"i.e. Cyprian, an epithet of Venus\". Elsewhere \"the Cyprian land\" and the name of a hound."
+        }
+      ],
+      "ocr": {
+        "Veuus": "Venus",
+        "Veuns": "Venus",
+        "Venui": "Venus"
+      },
+      "known": [
+        {
+          "volume": "metamorphoses-1",
+          "page": 283,
+          "how": "The index of names (volume 2, scan pp. 441 to 510), \"Erycina, an epithet of Venus … V. 363\": \"Venus Erycina\" sees Dis."
+        },
+        {
+          "volume": "metamorphoses-1",
+          "page": 211,
+          "how": "The index of names (volume 2, scan pp. 441 to 510), under Mars: \"his amour with Venus … IV. 171 ff.\"; she is also \"the goddess of Cythera\" here."
+        },
+        {
+          "volume": "metamorphoses-2",
+          "page": 93,
+          "how": "The index of names (volume 2, scan pp. 441 to 510), under Venus: \"changes Pygmalion's ivory statue into a living maid, X. 270 ff.\"."
+        }
+      ],
+      "sample": {
+        "seed": 7,
+        "drawn": 5,
+        "confirmed": 5
+      }
+    },
+    "roman/vulcan": {
+      "forms": [
+        {
+          "form": "Vulcan",
+          "note": "Once or twice for fire (book 9: \"nor shall he feel Vulcan's power\")."
+        },
+        {
+          "form": "Mulciber",
+          "kind": "epithet",
+          "note": "The index: \"a name for Vulcan\"; by metonymy for fire in books 9 and 14."
+        },
+        {
+          "form": "Lemnian",
+          "kind": "epithet",
+          "note": "\"Vulcan, the Lemnian\" (book 4), \"the son of the Lemnian\" (book 2)."
+        },
+        {
+          "form": "Lemnius",
+          "kind": "epithet",
+          "note": "Only in the index: \"Lemnius, Vulcan\"."
+        },
+        {
+          "form": "Juno's son",
+          "kind": "epithet",
+          "note": "Book 4: \"Vulcan, Juno's son\"."
+        }
+      ],
+      "known": [
+        {
+          "volume": "metamorphoses-1",
+          "page": 211,
+          "how": "The index of names (volume 2, scan pp. 441 to 510), \"Lemnius, Vulcan, IV. 185\": \"Vulcan, the Lemnian\" and the net."
+        },
+        {
+          "volume": "metamorphoses-1",
+          "page": 81,
+          "how": "The index of names (volume 2, scan pp. 441 to 510), \"Mulciber, a name for Vulcan … II. 5\": the doors of the Sun's palace."
+        },
+        {
+          "volume": "metamorphoses-1",
+          "page": 87,
+          "how": "The index of names (volume 2, scan pp. 441 to 510), under Vulcan: \"very skilful in working in metals, II. 5, 106\"; the chariot, \"the work of Vulcan\"."
+        }
+      ]
+    },
+    "roman/mercury": {
+      "forms": [
+        {
+          "form": "Mercury"
+        },
+        {
+          "form": "Hermes",
+          "note": "The Greek name, once in the poem: the son \"of Hermes and of the goddess of Cythera\" (book 4)."
+        },
+        {
+          "form": "Cyllenius",
+          "kind": "epithet",
+          "note": "Books 13 and 14; the index: \"called … Cyllenius, from his birthplace\"."
+        },
+        {
+          "form": "Atlantiades",
+          "kind": "epithet",
+          "note": "Only in the index: \"a descendant of Atlas\"."
+        },
+        {
+          "form": "grandson of Atlas",
+          "kind": "epithet",
+          "note": "Book 2: \"grandson of Atlas and Pleione\". Not found by the search: \"Atlas' grandson\" in books 1 and 8 (scan pp. 71 and 469 of volume 1); a form cannot hold an apostrophe followed by a space."
+        },
+        {
+          "form": "son of Maia",
+          "kind": "epithet",
+          "note": "Book 11."
+        },
+        {
+          "form": "Maia's son",
+          "kind": "epithet",
+          "note": "Book 2: Battus."
+        },
+        {
+          "form": "god of the caduceus",
+          "kind": "epithet",
+          "note": "Book 2: he flies over Athens."
+        }
+      ],
+      "ocr": {
+        "Cjllenius": "Cyllenius",
+        "CylleniuR": "Cyllenius",
+        "Mercuriua": "Mercury"
+      },
+      "known": [
+        {
+          "volume": "metamorphoses-1",
+          "page": 69,
+          "how": "The index of names (volume 2, scan pp. 441 to 510), under Mercurius: \"kills Argus at the request of Jupiter, I. 670 ff.\"."
+        },
+        {
+          "volume": "metamorphoses-1",
+          "page": 129,
+          "how": "The index of names (volume 2, scan pp. 441 to 510), under Mercurius: \"changes Battus into a touch-stone, II. 706 ff.\"; also \"Maia's son\" here."
+        },
+        {
+          "volume": "metamorphoses-2",
+          "page": 249,
+          "how": "The index of names (volume 2, scan pp. 441 to 510), under Mercurius: \"called … Cyllenius … XIII. 146\"; Ulysses names his forefather."
+        }
+      ]
+    },
+    "roman/vesta": {
+      "forms": [
+        {
+          "form": "Vesta",
+          "note": "Only in book 15, and in the index."
+        }
+      ],
+      "known": [
+        {
+          "volume": "metamorphoses-2",
+          "page": 427,
+          "how": "The index of names (volume 2, scan pp. 441 to 510), under Vesta: \"called Trojan because her worship and her sacred fire were brought from Troy to Rome, XV. 731\"."
+        },
+        {
+          "volume": "metamorphoses-2",
+          "page": 437,
+          "how": "The index of names (volume 2, scan pp. 441 to 510), under Vesta: \"held as especially sacred among Caesar's household gods, XV. 864, 865\"; the closing prayer."
+        }
+      ],
+      "sample": {
+        "seed": 0,
+        "drawn": 7,
+        "confirmed": 7,
+        "note": "All seven hits were read: four in book 15 (\"O Trojan Vesta\", \"let not Vesta's fires\", twice in the closing prayer) and three in the index."
+      }
+    },
+    "roman/janus": {
+      "forms": [
+        {
+          "form": "Janus",
+          "note": "Only in book 14, and in the index."
+        }
+      ],
+      "known": [
+        {
+          "volume": "metamorphoses-2",
+          "page": 333,
+          "how": "The index of names (volume 2, scan pp. 441 to 510), \"Canens, daughter of Janus and Venilia … XIV. 333 ff.\" and \"Venilia, wife of Janus … XIV. 334\"; the index has no entry for Janus himself."
+        }
+      ],
+      "sample": {
+        "seed": 0,
+        "drawn": 6,
+        "confirmed": 6,
+        "note": "All six hits were read: four in book 14 (\"two-headed Janus\", Canens his daughter, \"Janus' fane\", \"the pass of Janus\") and the two index lines."
+      }
+    },
+    "roman/saturn": {
+      "forms": [
+        {
+          "form": "Saturn",
+          "note": "Also in \"Saturn's son\" and \"son of Saturn\" (Jupiter, Pluto, Picus) and \"daughter of Saturn\" (Juno)."
+        },
+        {
+          "form": "Saturnian",
+          "note": "The adjective: \"Saturnian Juno\", \"Saturnian Jove\"."
+        },
+        {
+          "form": "Saturnus",
+          "note": "The Latin headword of the index."
+        }
+      ],
+      "known": [
+        {
+          "volume": "metamorphoses-1",
+          "page": 31,
+          "how": "The index of names (volume 2, scan pp. 441 to 510), under Saturnus: \"dethroned by his three sons … and sent to Tartara, I. 113\"."
+        },
+        {
+          "volume": "metamorphoses-2",
+          "page": 49,
+          "how": "The index of names (volume 2, scan pp. 441 to 510), under Saturnus: \"his wife was Ops, his sister, IX. 498\"."
+        }
+      ]
+    }
+  },
+  "probes": [
+    {
+      "volume": "metamorphoses-1",
+      "page": 53,
+      "result": "Looked up from the index (Apollo kills the Python, 1.441). Missed at first: \"the god of the glittering bow\"; no name stands on the page. Added."
+    },
+    {
+      "volume": "metamorphoses-1",
+      "page": 199,
+      "result": "Read in full (book 4, the names of Bacchus). All found once the list was recorded: Bromius, Lyaeus, Nyseus, Thyoneus, Lenaeus, Nyctelius, Eleleus, Iacchus (stored as \"lacchus\"), Euhan, Liber, \"twice born\". Not recorded: \"son of the thunderbolt\", \"child of two mothers\"."
+    },
+    {
+      "volume": "metamorphoses-1",
+      "page": 211,
+      "result": "Read in full (book 4, Mars and Venus). All named mentions found, also \"Juno's son\", \"the Lemnian\", \"the goddess of Cythera\". The Sun, who betrays them, is \"the Sun\" and \"this god\" here, not Phoebus: not searched. One false hit: \"love\", read as Jove by the tolerant search."
+    },
+    {
+      "volume": "metamorphoses-1",
+      "page": 285,
+      "result": "Read to the wounding of Dis (book 5, Venus to Cupid). Named mentions found: Jove, Pallas, Diana, Ceres, Venus, Dis. Not searched: \"that god to whom the final lot of the triple kingdom fell\" (Dis), \"the very king that rules the deities of the sea\" (Neptune). Four false hits of \"love\"."
+    },
+    {
+      "volume": "metamorphoses-1",
+      "page": 289,
+      "result": "Looked up from the index (the wanderings of Ceres, 5.438 ff.). Not found: the goddess is not named on the page, only \"the affrighted mother\" and \"the goddess\"; she is named on the pages before and after."
+    },
+    {
+      "volume": "metamorphoses-2",
+      "page": 75,
+      "result": "Looked up from the index (Dis, 10.16). Missed at first: \"lord of the shades\"; added, with \"king of the lower world\", \"king of the shades\" and \"Jove's brother\" from a search for like phrases. The page prints \"Persephone\" for Proserpina."
+    }
+  ]
+}

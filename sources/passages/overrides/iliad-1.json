@@ -1,0 +1,117 @@
+{
+  "format": 1,
+  "volume": "iliad-1",
+  "overrides": [
+    {
+      "printed": {
+        "from": 15,
+        "to": 28,
+        "first": 5,
+        "style": "roman"
+      },
+      "reason": "The front matter is numbered in small roman numerals at the foot of the page: scan page 15 prints v, 17 vii, 20 x, 28 xviii. The recognised text has none of them, so the labels of the scan library were not confirmed by the pages.",
+      "seen": "page images of scan pages 15, 17, 20 and 28, width 600, foot of the page, looked at on 2026-12-23"
+    },
+    {
+      "printed": {
+        "from": 12,
+        "to": 12,
+        "first": 2,
+        "style": "arabic"
+      },
+      "reason": "The page prints 2 at its foot. It is the back of the leaf with pages 1 and 2 (the Greek of book 1, lines 1-14), which is bound before the contents, so its number does not follow from the pages around it.",
+      "seen": "page image of scan page 12, width 600, foot of the page, looked at on 2026-12-23"
+    },
+    {
+      "page": 31,
+      "data": {
+        "book-1": {
+          "first": 15
+        }
+      },
+      "reason": "Confirms what the build read only once (first line 15): the running head of the page reads \"THE ILIAD, I. 15-40\". The first page of the book (scan page 29) has no head; the Greek of lines 1-14 is on scan page 12.",
+      "seen": "whole page image of scan page 31, width 600, looked at on 2026-12-23"
+    },
+    {
+      "page": 171,
+      "data": {
+        "book-3": {
+          "last": 392
+        }
+      },
+      "reason": "Confirms what the build read only once (last line 392): the running head of the page reads \"THE ILIAD, III. 367-392\".",
+      "seen": "whole page image of scan page 171, width 600, looked at on 2026-12-23"
+    },
+    {
+      "page": 173,
+      "data": {
+        "book-3": {
+          "first": 393,
+          "last": 418
+        }
+      },
+      "reason": "The running head of the page reads \"THE ILIAD, III. 393-418\"; a pencil stroke beside it kept the recognition from reading it.",
+      "seen": "page image of scan page 173, width 600, top of the page, looked at on 2026-12-23"
+    },
+    {
+      "page": 287,
+      "data": {
+        "book-5": {
+          "last": 909
+        }
+      },
+      "reason": "Confirms what the build read only once (last line 909): the running head of the page reads \"THE ILIAD, V. 895-909\".",
+      "seen": "page image of scan page 287, width 600, top of the page, looked at on 2026-12-23"
+    },
+    {
+      "page": 291,
+      "data": {
+        "book-6": {
+          "first": 21
+        }
+      },
+      "reason": "Confirms what the build read only once (first line 21): the running head of the page reads \"THE ILIAD, VI. 21-50\".",
+      "seen": "page image of scan page 291, width 600, top of the page, looked at on 2026-12-23"
+    },
+    {
+      "page": 331,
+      "data": {
+        "book-7": {
+          "first": 22
+        }
+      },
+      "reason": "Confirms what the build read only once (first line 22): the running head of the page reads \"THE ILIAD, VII. 22-47\".",
+      "seen": "page image of scan page 331, width 600, top of the page, looked at on 2026-12-23"
+    },
+    {
+      "page": 411,
+      "data": {
+        "book-9": {
+          "first": 22
+        }
+      },
+      "reason": "Confirms what the build read only once (first line 22): the running head of the page reads \"THE ILIAD, IX. 22-47\".",
+      "seen": "page image of scan page 411, width 600, top of the page, looked at on 2026-12-23"
+    },
+    {
+      "page": 465,
+      "data": {
+        "book-10": {
+          "first": 22
+        }
+      },
+      "reason": "Confirms what the build read only once (first line 22): the running head of the page reads \"THE ILIAD, X. 22-49\".",
+      "seen": "page image of scan page 465, width 600, top of the page, looked at on 2026-12-23"
+    },
+    {
+      "page": 569,
+      "data": {
+        "book-11": {
+          "last": 848
+        }
+      },
+      "reason": "Confirms what the build read only once (last line 848): the running head of the page reads \"THE ILIAD, XI. 830-848\".",
+      "seen": "page image of scan page 569, width 600, top of the page, looked at on 2026-12-23"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+// The content of this build, read once, and the pages made from it. The
+// build stops here when the content may not be built (site-content.ts).
+
+import { textsFor } from "./i18n-texts.ts";
+import { pageAt, sitePages, versionsOf } from "./pages.ts";
+import type { SitePage } from "./pages.ts";
+import { loadSiteContent } from "./site-content.ts";
+import { build, languageOf } from "./site.ts";
+import type { Language } from "./site.ts";
+import { shownImages, visibility } from "./visibility.ts";
+import type { ViewOptions } from "./views.ts";
+
+export const model = loadSiteContent(build);
+export const isVisible = visibility(model, build.state);
+/** Every content page of this build, in every language. */
+export const pages = sitePages(model, build.state);
+/** The images this build shows. No other image file is in the build. */
+export const images = shownImages(model, isVisible);
+
+/** What the view of a page needs to know of this build. */
+export function viewOptions(lang: string): ViewOptions {
+  return {
+    model,
+    state: build.state,
+    lang,
+    translatedBy: textsFor(languageOf(lang)).notes.translatedBy,
+  };
+}
+
+export interface PageVersion {
+  readonly language: Language;
+  /** Site path of the page in that language. */
+  readonly path: string;
+}
+
+/** The languages a page exists in, each with its address, for the language switch. */
+export function versions(page: SitePage): PageVersion[] {
+  return versionsOf(pages, page).map((other) => ({
+    language: languageOf(other.lang),
+    path: other.path,
+  }));
+}
+
+/** The pages of one kind, as `getStaticPaths` entries of a route. */
+export function pagesOfKind<K extends SitePage["kind"]>(
+  kind: K,
+): Extract<SitePage, { kind: K }>[] {
+  return pages.filter(
+    (page): page is Extract<SitePage, { kind: K }> => page.kind === kind,
+  );
+}
+
+/** The page of one kind in one language, if this build has it. */
+export function pageOfKind<K extends SitePage["kind"]>(
+  kind: K,
+  lang: string,
+): Extract<SitePage, { kind: K }> | undefined {
+  return pagesOfKind(kind).find((page) => page.lang === lang);
+}
+
+export { pageAt };

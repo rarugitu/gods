@@ -1,0 +1,26 @@
+---
+// The mark in the text that leads to the source note of a statement.
+import { textsFor } from "../lib/i18n-texts.ts";
+import type { Language } from "../lib/site.ts";
+import type { NoteView } from "../lib/views.ts";
+
+interface Props {
+  note: NoteView | null;
+  language: Language;
+}
+
+const { note, language } = Astro.props;
+const texts = textsFor(language);
+---
+
+{note !== null && (
+  <sup class="note-mark">
+    <a
+      id={note.markId}
+      href={`#${note.id}`}
+      aria-label={`${texts.notes.note} ${note.number}`}
+    >
+      [{note.number}]
+    </a>
+  </sup>
+)}

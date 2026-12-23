@@ -1,0 +1,50 @@
+{
+  "format": 1,
+  "source": "alpha",
+  "languages": ["pl"],
+  "note": "Test fixture: a made-up Polish book that gives Greek gods Greek names and, in its notes, Roman ones.",
+  "volumes": [
+    { "id": "alpha-1", "content": "notes", "pages": [0, 1], "note": "Preface." },
+    { "id": "alpha-1", "content": "text", "pages": [2, 3] },
+    { "id": "alpha-2", "content": "text", "pages": [0, 1] },
+    { "id": "alpha-2", "content": "notes", "pages": [2, 2] }
+  ],
+  "gods": {
+    "greek/zeus": {
+      "forms": [
+        { "stem": "Zews", "endings": ["", "a", "ie"] },
+        { "form": "Jowisz", "note": "The Roman name, in the preface and the notes." },
+        { "form": "Kronion", "kind": "epithet", "note": "Son of Kronos." },
+        { "form": "ojciec bogów", "kind": "epithet", "note": "Father of the gods." }
+      ],
+      "ocr": { "Zcws": "Zews" },
+      "known": [{ "volume": "alpha-1", "page": 2, "how": "First page of the poem." }],
+      "sample": { "seed": 1, "drawn": 5, "confirmed": 5 }
+    },
+    "greek/hera": {
+      "forms": [
+        { "stem": "Her", "endings": ["a", "y"] },
+        { "form": "Juno", "note": "The Roman name, in the notes." }
+      ],
+      "ocr": { "Hcry": "Hery" },
+      "known": [{ "volume": "alpha-1", "page": 2, "how": "First page of the poem." }]
+    },
+    "greek/athena": {
+      "forms": [
+        { "form": "Atene" },
+        { "form": "Ateny", "flags": ["ambiguous"], "note": "Also the city." },
+        { "stem": "Minerw", "endings": ["a", "y"] },
+        { "form": "Pallada" },
+        { "form": "sowiooka", "kind": "epithet", "case": "initial", "note": "Owl-eyed." }
+      ],
+      "sample": { "seed": 1, "drawn": 5, "confirmed": 5 }
+    },
+    "greek/hestia": {
+      "absent": true,
+      "searched": ["Hest", "West"],
+      "otherWords": [{ "word": "Westchnął", "note": "The verb \"sighed\"." }],
+      "note": "No name of the goddess is printed."
+    }
+  },
+  "probes": [{ "volume": "alpha-1", "page": 2, "result": "Read in full; all found." }]
+}

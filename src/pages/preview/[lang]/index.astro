@@ -1,0 +1,90 @@
+---
+// The table of the draft preview: every content file with its state in each
+// language. Built by the draft build only (the list of pages has no such
+// page otherwise).
+import Content from "../../../components/pages/Content.astro";
+import { model, pageAt, pages, pagesOfKind } from "../../../lib/content.ts";
+import { textsFor } from "../../../lib/i18n-texts.ts";
+import type { SitePage } from "../../../lib/pages.ts";
+import { build, href, languageOf, languages } from "../../../lib/site.ts";
+import { statusRows } from "../../../lib/views.ts";
+import { allDocs, pathOf } from "../../../../tools/lib/content.ts";
+
+export function getStaticPaths() {
+  return pagesOfKind("status").map((page) => ({
+    params: { lang: page.lang },
+    props: { page },
+  }));
+}
+
+interface Props {
+  page: Extract<SitePage, { kind: "status" }>;
+}
+
+const { page } = Astro.props;
+const language = languageOf(page.lang);
+const texts = textsFor(language);
+const rows = statusRows(model, page.lang, allDocs(model), (doc) => {
+  // The page of a file in this language, when the preview has it. An entry
+  // of the glossary is a place in the glossary's page.
+  const path = pathOf(doc, page.lang);
+  if (path === null) return null;
+  return pageAt(pages, path.replace(/#.*$/, "")) === undefined ? null : path;
+});
+const stateText = (state: (typeof rows)[number]["states"][number]["state"]) =>
+  state === "approved" ? texts.status.approved : texts.draft.states[state];
+---
+
+<Content page={page} title={texts.status.title}>
+  <h1>{texts.status.title}</h1>
+  <p>{texts.status.lead}</p>
+  <p>
+    <strong>
+      {build.released ? texts.status.released : texts.status.notReleased}
+    </strong>
+  </p>
+  <div
+    class="table-scroll"
+    role="region"
+    aria-labelledby="status_caption"
+    tabindex="0"
+  >
+    <table class="status-table">
+      <caption id="status_caption">{texts.status.title}</caption>
+      <thead>
+        <tr>
+          <th scope="col">{texts.status.file}</th>
+          <th scope="col">{texts.status.kind}</th>
+          {languages.map((other) => (
+            <th scope="col" lang={other.code}>
+              {other.name}
+            </th>
+          ))}
+          <th scope="col">{texts.status.ready}</th>
+        </tr>
+      </thead>
+      <tbody>
+        {rows.map((row) => (
+          <tr data-file={row.key} data-ready={row.ready ? "yes" : "no"}>
+            <th scope="row">
+              {row.path !== null ? (
+                <a href={href(row.path)}>{row.title}</a>
+              ) : (
+                row.title
+              )}
+              <br />
+              <code>{row.key}</code>
+            </th>
+            <td>{texts.status.kinds[row.fileType]}</td>
+            {row.states.map((item) => (
+              <td data-lang={item.lang} data-state={item.state}>
+                {stateText(item.state)}
+              </td>
+            ))}
+            <td>{row.ready ? texts.status.yes : texts.status.no}</td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+</Content>

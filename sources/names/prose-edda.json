@@ -1,0 +1,731 @@
+{
+  "format": 1,
+  "source": "prose-edda",
+  "languages": [
+    "en"
+  ],
+  "note": "Anderson spells the names in a modern Norwegian way: Odin, Thor, Frigg, Freyja, Frey, Loke, Balder, Tyr, Heimdal, Njord, Idun, Brage, Hel, Skade. The Foreword makes the gods kings from Troy and gives older forms (Tror, Vodin, Frigida). By-names are recorded where the text, a footnote or the vocabulary explains them and they stand outside the lists of Odin's names. Not recorded: the names of Odin that occur only in the two lists of the Fooling of Gylfe (scan pp. 62 and 89), in Anderson's note on them (scan pp. 252 to 255), in the vocabulary and in the index (Atrid, Baleyg, Fjolner, Grim, Herjan, Hnikar, Ygg and some sixty more); those pages are found through \"Odin\" and \"Alfather\". Not recorded either: Har, Jafnhar and Thride, the three kings who answer Ganglere on almost every page of the Fooling of Gylfe (Anderson's note: \"Har being Odin\"); \"Ganglere\", which the vocabulary calls a name of Odin but which is King Gylfe in the story; \"Grimner\", which stands almost only in the citation \"Grimner's Lay\"; \"Hloride\" and \"Vingthor\", names of Thor in the vocabulary but descendants of Tror in the Foreword; \"Odinic\" (Anderson's adjective for the religion). Compound names are printed with a hyphen (Asa-Thor, Oku-Thor, Utgard-Loke) and are recorded as two words; cut at the end of a line they are stored as one word, recorded too. The recognition often reads \"h\" as \"li\" (\"Tlior\") and the vocabulary prints its headwords in small capitals (\"BoLVERK\", \"ViNGNER\"), which the search finds only by the tolerant way or not at all.",
+  "volumes": [
+    {
+      "id": "prose-edda",
+      "content": "notes",
+      "pages": [
+        1,
+        40
+      ],
+      "note": "Title pages, Anderson's preface, contents and introduction."
+    },
+    {
+      "id": "prose-edda",
+      "content": "text",
+      "pages": [
+        41,
+        227
+      ],
+      "note": "Foreword, The Fooling of Gylfe, Brage's Talk and the extracts from the Poetical Diction, with their afterwords. Anderson's short footnotes stand on these pages."
+    },
+    {
+      "id": "prose-edda",
+      "content": "notes",
+      "pages": [
+        228,
+        318
+      ],
+      "note": "Anderson's notes (with his translation of the chapters of the Heimskringla on the historical Odin), vocabulary and index."
+    }
+  ],
+  "gods": {
+    "norse/odin": {
+      "forms": [
+        {
+          "form": "Odin"
+        },
+        {
+          "form": "Vodin",
+          "note": "The Foreword: \"Vodin, whom we call Odin\"."
+        },
+        {
+          "form": "Wodan",
+          "note": "In Anderson's notes: the Anglo-Saxon and Old High German name."
+        },
+        {
+          "form": "Gwodan",
+          "note": "In Anderson's notes, from Paulus Diaconus."
+        },
+        {
+          "form": "Alfather",
+          "kind": "epithet",
+          "note": "\"Odin is called Alfather, for he is the father of all the gods\"; the vocabulary: \"A name of Odin\"."
+        },
+        {
+          "form": "Valfather",
+          "kind": "epithet",
+          "note": "\"he is also called Valfather\"; \"Valfather Odin\" in the preface."
+        },
+        {
+          "form": "Bolverk",
+          "kind": "epithet",
+          "note": "Brage's Talk: \"Odin called himself Bolverk\"."
+        },
+        {
+          "form": "Sigtyr",
+          "kind": "epithet",
+          "note": "The Poetical Diction: \"we speak of Odin as Sigtyr, Hangatyr or Farmatyr\"."
+        },
+        {
+          "form": "Hangatyr",
+          "kind": "epithet",
+          "note": "As Sigtyr."
+        },
+        {
+          "form": "Farmatyr",
+          "kind": "epithet",
+          "note": "As Sigtyr."
+        },
+        {
+          "form": "Reidartyr",
+          "kind": "epithet",
+          "note": "The Poetical Diction: \"In the same manner he is called Reidartyr\"."
+        },
+        {
+          "form": "Rafnagud",
+          "kind": "epithet",
+          "note": "\"hence he is called Rafnagud (raven-god)\"."
+        },
+        {
+          "form": "Gangrad",
+          "kind": "epithet",
+          "note": "\"when Vafthrudner, the giant, was asked by Gangrad\"; the vocabulary: \"A name of Odin\"."
+        },
+        {
+          "form": "Svolne",
+          "kind": "epithet",
+          "note": "A verse of the Thorsdrapa, \"Svolne's widow\", with Anderson's footnote \"Odin's\"; the vocabulary: \"A name of Odin\"."
+        },
+        {
+          "form": "Svidr",
+          "kind": "epithet",
+          "note": "Anderson's footnote on Svithjod: \"Odin's name, Svidr\"."
+        }
+      ],
+      "ocr": {
+        "Valpather": "Valfather"
+      },
+      "known": [
+        {
+          "volume": "prose-edda",
+          "page": 88,
+          "how": "Anderson's index (scan pp. 299 to 310) lists printed p. 80 under \"Odin\"; printed page + 8 = scan page. Chapter VIII, The Asas: \"Odin is called Alfather … he is also called Valfather\"."
+        },
+        {
+          "volume": "prose-edda",
+          "page": 170,
+          "how": "Anderson's index (scan pp. 299 to 310) lists printed p. 162 under \"Odin\"; printed page + 8 = scan page. Brage's Talk, the mead of poetry: \"Odin called himself Bolverk\"."
+        },
+        {
+          "volume": "prose-edda",
+          "page": 117,
+          "how": "The list of contents (scan p. 20): \"Chapter XIII. Odin's Horse and Frey's Ship, 109\"; printed page + 8 = scan page. First page of the chapter, with the title."
+        }
+      ],
+      "sample": {
+        "seed": 7,
+        "drawn": 5,
+        "confirmed": 5
+      }
+    },
+    "norse/thor": {
+      "forms": [
+        {
+          "form": "Thor"
+        },
+        {
+          "form": "Asa Thor",
+          "kind": "epithet",
+          "note": "Printed \"Asa-Thor\"; the vocabulary: \"A common name for Thor\"."
+        },
+        {
+          "form": "Oku Thor",
+          "kind": "epithet",
+          "note": "Printed \"Oku-Thor\": \"He is called Asa-Thor, or Oku-Thor\"."
+        },
+        {
+          "form": "AsaThor",
+          "kind": "epithet",
+          "note": "\"Asa-Thor\" cut at the end of a line."
+        },
+        {
+          "form": "OkuThor",
+          "kind": "epithet",
+          "note": "\"Oku-Thor\" cut at the end of a line."
+        },
+        {
+          "form": "Ukko Thor",
+          "kind": "epithet",
+          "note": "Printed \"Ukko-Thor\", in Anderson's notes and vocabulary, as the origin of Oku-Thor."
+        },
+        {
+          "form": "Tror",
+          "note": "The Foreword: \"Tror, him we call Thor\"."
+        },
+        {
+          "form": "Vingner",
+          "kind": "epithet",
+          "note": "\"Vingner's Mjolner\" in the verse on the world after Ragnarok; the vocabulary: \"A name of Thor\". The Foreword has a \"Vingener (Vingner)\" who is a descendant of Tror; that spelling is not recorded."
+        },
+        {
+          "form": "Eindride",
+          "kind": "epithet",
+          "note": "A verse of the Thorsdrapa, \"In Eindride's blood\", with Anderson's footnote; the vocabulary: \"A name of Thor\"."
+        },
+        {
+          "form": "Jord's son",
+          "kind": "epithet",
+          "note": "A verse of the Thorsdrapa; Anderson's footnote: \"Jord's (= earth's) son = Thor\"."
+        },
+        {
+          "form": "Meile's brother",
+          "kind": "epithet",
+          "note": "A verse of Thjodolf's song on Thor and Hrungner; Anderson's footnote: \"Thor\"."
+        },
+        {
+          "form": "Uller's step father",
+          "kind": "epithet",
+          "note": "Printed \"Uller's step-father\", the same song; Anderson's footnote: \"Thor\"."
+        },
+        {
+          "form": "Balder's brother",
+          "kind": "epithet",
+          "note": "The same song: \"Balder's brother did not tremble\"; Anderson's footnote: \"Thor\". The only place where the phrase stands."
+        },
+        {
+          "form": "terrifier",
+          "kind": "epithet",
+          "note": "Stored \"the giant- terrifier's journey\" (giant-terrifier), the same song; Anderson's footnote: \"Thor's\". The word stands nowhere else."
+        },
+        {
+          "form": "Sont of Hlodyn",
+          "kind": "epithet",
+          "note": "The stored text for \"Son of Hlodyn\" (the footnote mark was read as a letter); Anderson's footnote: \"Thor\"; the vocabulary: \"Hlodyn. Thor's mother\".",
+          "flags": [
+            "ocr"
+          ]
+        }
+      ],
+      "ocr": {
+        "Thoi": "Thor",
+        "Thors": "Thor",
+        "Tlior": "Thor",
+        "JThor": "Thor"
+      },
+      "known": [
+        {
+          "volume": "prose-edda",
+          "page": 121,
+          "how": "The list of contents (scan p. 20): \"Chapter XIV. Thor's Adventures, 113\"; printed page + 8 = scan page. First page of the chapter."
+        },
+        {
+          "volume": "prose-edda",
+          "page": 91,
+          "how": "Anderson's index (scan pp. 299 to 310) lists printed p. 83 under \"Thor\"; printed page + 8 = scan page. Chapter VIII: \"Thor has two goats\"; he is also \"Oku-Thor\" here."
+        },
+        {
+          "volume": "prose-edda",
+          "page": 182,
+          "how": "The list of contents (scan p. 21): \"Thor and Hrungner, 169\"; Thjodolf's song at the end of the tale (printed p. 174), where Thor is named by kennings that Anderson's footnotes explain."
+        }
+      ],
+      "sample": {
+        "seed": 7,
+        "drawn": 5,
+        "confirmed": 5
+      }
+    },
+    "norse/frigg": {
+      "forms": [
+        {
+          "form": "Frigg"
+        },
+        {
+          "form": "Frigida",
+          "note": "The Foreword: \"His wife hight Frigida, whom we call Frigg\"."
+        },
+        {
+          "form": "Hlin",
+          "kind": "epithet",
+          "note": "The verse \"Then comes to Hlin another woe, when Odin goes with the wolf to fight\"; the vocabulary: \"One of the attendants of Frigg; Frigg herself is sometimes\" so called. In the list of the goddesses Hlin is the attendant.",
+          "flags": [
+            "ambiguous"
+          ]
+        }
+      ],
+      "known": [
+        {
+          "volume": "prose-edda",
+          "page": 105,
+          "how": "Anderson's index (scan pp. 299 to 310) lists printed p. 97 under \"Frigg\"; printed page + 8 = scan page. Chapter X, The Goddesses: \"Frigg is the first\"."
+        },
+        {
+          "volume": "prose-edda",
+          "page": 139,
+          "how": "Anderson's index (scan pp. 299 to 310) lists printed p. 131 under \"Frigg\"; printed page + 8 = scan page. Chapter XV, The Death of Balder: Frigg takes an oath from all things."
+        },
+        {
+          "volume": "prose-edda",
+          "page": 88,
+          "how": "Anderson's index (scan pp. 299 to 310) lists printed p. 80 under \"Frigg\"; printed page + 8 = scan page. Chapter VIII: \"Frigg is his wife, and she knows the fate of men\"."
+        }
+      ]
+    },
+    "norse/freyja": {
+      "forms": [
+        {
+          "form": "Freyja"
+        },
+        {
+          "form": "Vanadis",
+          "kind": "epithet",
+          "note": "\"she is called Vanadis\"; the vocabulary: \"a name of Freyja\"."
+        },
+        {
+          "form": "Mardol",
+          "kind": "epithet",
+          "note": "\"She is called Mardol, Horn, Gefn, and Syr\". \"Horn\" and \"Syr\" are not recorded: \"Horn\" is mostly the common word."
+        },
+        {
+          "form": "Gefn",
+          "kind": "epithet",
+          "note": "As Mardol."
+        }
+      ],
+      "ocr": {
+        "Frejja": "Freyja",
+        "Frevja": "Freyja",
+        "Frej": "Freyja"
+      },
+      "known": [
+        {
+          "volume": "prose-edda",
+          "page": 105,
+          "how": "Anderson's index (scan pp. 299 to 310) lists printed p. 97 under \"Frevja [Freyja]\"; printed page + 8 = scan page. Chapter X: \"The sixth is Freyja\", with her other names."
+        },
+        {
+          "volume": "prose-edda",
+          "page": 94,
+          "how": "Anderson's index (scan pp. 299 to 310) lists printed p. 86 under \"Frevja [Freyja]\"; printed page + 8 = scan page. Chapter VIII: \"Freyja is the most famous of the goddesses\"."
+        },
+        {
+          "volume": "prose-edda",
+          "page": 118,
+          "how": "Anderson's index (scan pp. 299 to 310) lists printed p. 110 under \"Frevja [Freyja]\"; printed page + 8 = scan page. Chapter XIII: the builder asks for Freyja as his reward."
+        }
+      ]
+    },
+    "norse/freyr": {
+      "forms": [
+        {
+          "form": "Frey"
+        },
+        {
+          "form": "Yngve Frey",
+          "kind": "epithet",
+          "note": "Printed \"Yngve-Frey\", in a verse."
+        },
+        {
+          "form": "Yngve",
+          "kind": "epithet",
+          "note": "In Anderson's notes, from the Heimskringla: \"Frey was called by another name, Yngve\". In the Foreword Yngve is a son of Odin, king in Sweden.",
+          "flags": [
+            "ambiguous"
+          ]
+        },
+        {
+          "form": "Bele's bright slayer",
+          "kind": "epithet",
+          "note": "A verse of the Vala's Prophecy; Anderson's footnote: \"Frey\"."
+        }
+      ],
+      "ocr": {
+        "Fray": "Frey"
+      },
+      "known": [
+        {
+          "volume": "prose-edda",
+          "page": 109,
+          "how": "The list of contents (scan p. 20): \"Chapter XI. The Giantess Gerd and Skirner's Journey, 101\"; printed page + 8 = scan page. First page of the chapter: Frey in Hlidskjalf."
+        },
+        {
+          "volume": "prose-edda",
+          "page": 94,
+          "how": "Anderson's index (scan pp. 299 to 310) lists printed p. 86 under \"Frey\"; printed page + 8 = scan page. Chapter VIII: \"Frey is the most famous of the asas\"."
+        },
+        {
+          "volume": "prose-edda",
+          "page": 151,
+          "how": "Anderson's index (scan pp. 299 to 310) lists printed p. 143 under \"Frey\"; printed page + 8 = scan page. Chapter XVI, Ragnarok: Frey falls before Surt."
+        }
+      ]
+    },
+    "norse/loki": {
+      "forms": [
+        {
+          "form": "Loke"
+        },
+        {
+          "form": "Lopt",
+          "kind": "epithet",
+          "note": "\"Loke, or Lopt\"; the vocabulary: \"Another name for Loke\"."
+        },
+        {
+          "form": "Asa Loke",
+          "kind": "epithet",
+          "note": "Printed \"Asa-Loke\": \"Odin himself said to Asa-Loke\"."
+        },
+        {
+          "form": "Utgard Loke",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "Not the god: the giant Utgard-Loke whom Thor visits. Recorded so that these hits are flagged instead of counting as plain \"Loke\"."
+        },
+        {
+          "form": "UtgardLoke",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "\"Utgard-Loke\" cut at the end of a line: the giant, not the god."
+        },
+        {
+          "form": "Byleist's brother",
+          "kind": "epithet",
+          "note": "A verse of the Vala's Prophecy; Anderson's footnote: \"Loke\"."
+        },
+        {
+          "form": "Farbaute's son",
+          "kind": "epithet",
+          "note": "A verse of Thjodolf's song on Idun; the prose says of Loke: \"His father is the giant Farbaute\"."
+        },
+        {
+          "form": "husband of Sigyn",
+          "kind": "epithet",
+          "note": "The same song; the prose says of Loke: \"His wife hight Sigyn\"."
+        }
+      ],
+      "ocr": {
+        "Lore": "Loke"
+      },
+      "known": [
+        {
+          "volume": "prose-edda",
+          "page": 99,
+          "how": "The list of contents (scan p. 20): \"Chapter IX. Loke and his Offspring, 91\"; printed page + 8 = scan page. First page of the chapter: \"His name is Loke, or Lopt\"."
+        },
+        {
+          "volume": "prose-edda",
+          "page": 197,
+          "how": "The list of contents (scan p. 21): \"Loke's Wager with the Dwarfs, 189\" (stored as \"Lore's\"); printed page + 8 = scan page. The heading is stored as \"LORE'S\" too."
+        },
+        {
+          "volume": "prose-edda",
+          "page": 163,
+          "how": "Anderson's index (scan pp. 299 to 310) lists printed p. 155 under \"Loke\"; printed page + 8 = scan page. Brage's Talk, Idun and her apples: Odin, Loke and Honer on a journey."
+        }
+      ],
+      "sample": {
+        "seed": 7,
+        "drawn": 5,
+        "confirmed": 5
+      }
+    },
+    "norse/baldr": {
+      "forms": [
+        {
+          "form": "Balder"
+        }
+      ],
+      "ocr": {
+        "Raider": "Balder"
+      },
+      "known": [
+        {
+          "volume": "prose-edda",
+          "page": 139,
+          "how": "The list of contents (scan p. 20): \"Chapter XV. The Death of Balder, 131\"; printed page + 8 = scan page. First page of the chapter."
+        },
+        {
+          "volume": "prose-edda",
+          "page": 91,
+          "how": "Anderson's index (scan pp. 299 to 310) lists printed p. 83 under \"Balder\"; printed page + 8 = scan page. Chapter VIII: \"Odin's second son is Balder\"."
+        },
+        {
+          "volume": "prose-edda",
+          "page": 143,
+          "how": "Anderson's index (scan pp. 299 to 310) lists printed p. 135 under \"Balder\"; printed page + 8 = scan page. Chapter XV: Hermod rides to Hel to find Balder."
+        }
+      ]
+    },
+    "norse/tyr": {
+      "forms": [
+        {
+          "form": "Tyr"
+        }
+      ],
+      "known": [
+        {
+          "volume": "prose-edda",
+          "page": 95,
+          "how": "Anderson's index (scan pp. 299 to 310) lists printed p. 87 under \"Tyr\"; printed page + 8 = scan page. Chapter VIII: \"There is yet an asa, whose name is Tyr\"."
+        },
+        {
+          "volume": "prose-edda",
+          "page": 100,
+          "how": "Anderson's index (scan pp. 299 to 310) lists printed p. 92 under \"Tyr\"; printed page + 8 = scan page. Chapter IX: only Tyr dares to feed the wolf."
+        },
+        {
+          "volume": "prose-edda",
+          "page": 151,
+          "how": "Anderson's index (scan pp. 299 to 310) lists printed p. 143 under \"Tyr\"; printed page + 8 = scan page. Chapter XVI: Tyr and the dog Garm kill each other."
+        }
+      ]
+    },
+    "norse/heimdall": {
+      "forms": [
+        {
+          "form": "Heimdal"
+        },
+        {
+          "form": "Hallinskide",
+          "kind": "epithet",
+          "note": "\"He hight also Hallinskide and Gullintanne\"."
+        },
+        {
+          "form": "Gullintanne",
+          "kind": "epithet",
+          "note": "As Hallinskide."
+        },
+        {
+          "form": "white asa",
+          "kind": "epithet",
+          "note": "Printed \"the white-asa\": \"He is also called the white-asa\"."
+        },
+        {
+          "form": "ward of the gods",
+          "kind": "epithet",
+          "note": "\"He is the ward of the gods\", and in the verse that follows."
+        }
+      ],
+      "known": [
+        {
+          "volume": "prose-edda",
+          "page": 96,
+          "how": "Anderson's index (scan pp. 299 to 310) lists printed p. 88 under \"Heimdal\"; printed page + 8 = scan page. Chapter VIII: \"Heimdal is the name of one. He is also called the white-asa\"."
+        },
+        {
+          "volume": "prose-edda",
+          "page": 150,
+          "how": "Anderson's index (scan pp. 299 to 310) lists printed p. 142 under \"Heimdal\"; printed page + 8 = scan page. Chapter XVI: Heimdal blows the Gjallar-horn; the name is cut at the end of a line."
+        },
+        {
+          "volume": "prose-edda",
+          "page": 151,
+          "how": "Anderson's index (scan pp. 299 to 310) lists printed p. 143 under \"Heimdal\"; printed page + 8 = scan page. Chapter XVI: \"Loke fights with Heimdal, and they kill each other\"."
+        }
+      ]
+    },
+    "norse/njord": {
+      "forms": [
+        {
+          "form": "Njord"
+        }
+      ],
+      "known": [
+        {
+          "volume": "prose-edda",
+          "page": 166,
+          "how": "The list of contents (scan p. 21): \"Chapter III. How Njord got Skade to Wife, 158\"; printed page + 8 = scan page. The chapter of Brage's Talk."
+        },
+        {
+          "volume": "prose-edda",
+          "page": 92,
+          "how": "Anderson's index (scan pp. 299 to 310) lists printed p. 84 under \"Njord\"; printed page + 8 = scan page. Chapter VIII: \"The third asa is he who is called Njord\"."
+        },
+        {
+          "volume": "prose-edda",
+          "page": 93,
+          "how": "Anderson's index (scan pp. 299 to 310) lists printed p. 85 under \"Njord\"; printed page + 8 = scan page. Chapter VIII: Njord and Skade, and \"Njord, in Noatun, afterward begat two children\"."
+        }
+      ]
+    },
+    "norse/idun": {
+      "forms": [
+        {
+          "form": "Idun"
+        }
+      ],
+      "ocr": {
+        "Iditn": "Idun"
+      },
+      "known": [
+        {
+          "volume": "prose-edda",
+          "page": 163,
+          "how": "The list of contents (scan p. 21): \"Chapter II. Idun and her Apples, 155\" (stored as \"Iditn\"); printed page + 8 = scan page. First page of the chapter."
+        },
+        {
+          "volume": "prose-edda",
+          "page": 192,
+          "how": "The list of contents (scan p. 21): \"Idun, 184\", in the extracts from the Poetical Diction; printed page + 8 = scan page. \"How shall Idun be named?\""
+        },
+        {
+          "volume": "prose-edda",
+          "page": 95,
+          "how": "Anderson's index (scan pp. 299 to 310) lists printed p. 87 under \"Idun\"; printed page + 8 = scan page. Chapter VIII: \"His wife is Idun. She keeps in a box those apples\"."
+        }
+      ]
+    },
+    "norse/bragi": {
+      "forms": [
+        {
+          "form": "Brage",
+          "note": "The god, also in the title \"Brage's Talk\" and its running head. One hit is the skald: \"Brage, the old skald\" (scan p. 58)."
+        },
+        {
+          "form": "Brage the Old",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "Not the god: the skald Brage the Old, whose verses are quoted."
+        },
+        {
+          "form": "Brage the old",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "Not the god: the skald, in Anderson's notes (\"Brage the old sings thus of it\")."
+        },
+        {
+          "form": "Br age",
+          "flags": [
+            "ocr"
+          ],
+          "note": "\"Br age is the name of another of the asas\" (scan p. 95)."
+        },
+        {
+          "form": "skald Brage",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "Not the god: \"Thus sang the skald Brage\", verses of Brage the Old."
+        }
+      ],
+      "ocr": {
+        "BEAGE": "Brage",
+        "BKAGE": "Brage",
+        "BRAGe": "Brage",
+        "brage": "Brage"
+      },
+      "known": [
+        {
+          "volume": "prose-edda",
+          "page": 95,
+          "how": "Anderson's index (scan pp. 299 to 310) lists printed p. 87 under \"Brage\"; printed page + 8 = scan page. Chapter VIII: \"Brage is the name of another of the asas\" (stored as \"Br age\", found by the tolerant search)."
+        },
+        {
+          "volume": "prose-edda",
+          "page": 161,
+          "how": "Anderson's index (scan pp. 299 to 310) lists printed p. 153 under \"Brage\"; printed page + 8 = scan page. Brage's Talk, chapter I: the asas in their seats at the feast for Æger."
+        },
+        {
+          "volume": "prose-edda",
+          "page": 170,
+          "how": "Anderson's index (scan pp. 299 to 310) lists printed p. 162 under \"Brage\"; printed page + 8 = scan page. Brage's Talk: \"Answered Brage\", on the mead of poetry."
+        }
+      ]
+    },
+    "norse/hel": {
+      "forms": [
+        {
+          "form": "Hel",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The goddess and her realm (\"go to Hel\")."
+        }
+      ],
+      "known": [
+        {
+          "volume": "prose-edda",
+          "page": 99,
+          "how": "Anderson's index (scan pp. 299 to 310) lists printed p. 91 under \"Hel\"; printed page + 8 = scan page. Chapter IX: the three children of Loke, \"the third, Hel\"."
+        },
+        {
+          "volume": "prose-edda",
+          "page": 100,
+          "how": "Anderson's index (scan pp. 299 to 310) lists printed p. 92 under \"Hel\"; printed page + 8 = scan page. Chapter IX: \"Hel he cast into Niflheim\" (stored as \"Nillheim\")."
+        },
+        {
+          "volume": "prose-edda",
+          "page": 143,
+          "how": "Anderson's index (scan pp. 299 to 310) lists printed p. 135 under \"Hel\"; printed page + 8 = scan page. Chapter XV: Hermod \"asked Hel whether Balder might ride home with him\"."
+        }
+      ],
+      "sample": {
+        "seed": 0,
+        "drawn": 38,
+        "confirmed": 17,
+        "note": "All 38 hits were read, not a draw. Seventeen name the goddess as a person (\"the third, Hel\", \"Hel replied\", \"Let Hel keep what she has\", \"Hel's hall\", Anderson's notes and vocabulary). The others are \"the way to Hel\", \"from Hel\", \"go to Hel\", \"gate of Hel\", where the realm and the goddess are not told apart, and one index line. The form stays flagged ambiguous."
+      }
+    },
+    "norse/skadi": {
+      "forms": [
+        {
+          "form": "Skade"
+        }
+      ],
+      "known": [
+        {
+          "volume": "prose-edda",
+          "page": 166,
+          "how": "The list of contents (scan p. 21): \"Chapter III. How Njord got Skade to Wife, 158\"; printed page + 8 = scan page."
+        },
+        {
+          "volume": "prose-edda",
+          "page": 92,
+          "how": "Anderson's index (scan pp. 299 to 310) lists printed p. 84 under \"Skade\"; printed page + 8 = scan page. Chapter VIII: \"Njord took to wife Skade, a daughter of the giant Thjasse\"."
+        },
+        {
+          "volume": "prose-edda",
+          "page": 93,
+          "how": "Anderson's index (scan pp. 299 to 310) lists printed p. 85 under \"Skade\"; printed page + 8 = scan page. Chapter VIII: Skade's verse and her life in Thrymheim."
+        }
+      ]
+    }
+  },
+  "probes": [
+    {
+      "volume": "prose-edda",
+      "page": 95,
+      "result": "Read in full with scan p. 96 (chapter VIII: Tyr, Brage, Idun, Heimdal). All names marked; \"Br age\" is found by the tolerant search. Missed at first: \"the white-asa\" and \"the ward of the gods\" (Heimdal); both forms were added."
+    },
+    {
+      "volume": "prose-edda",
+      "page": 150,
+      "result": "Read in full with scan p. 151 (chapter XVI, Ragnarok). All mentions marked: \"Heim-/dal\" across the line end, \"Thoi'\" as a listed recognition error."
+    },
+    {
+      "volume": "prose-edda",
+      "page": 152,
+      "result": "Read in full with scan p. 153 (the verses of the Vala's Prophecy on Ragnarok, with footnotes). Missed at first: \"Byleist's brother\" (Loke), \"Bele's bright slayer\" (Frey), \"Sont of Hlodyn\" (Thor) and the footnote \"JThor\"; all added. Not searched: \"Frigg's beloved\" and \"his father\" (Odin, named four lines above; found as a mention of Frigg), \"Odin's son\" (Vidar), \"the warder of Midgard\" (Thor)."
+    },
+    {
+      "volume": "prose-edda",
+      "page": 182,
+      "result": "Read in full with scan p. 183 (Thjodolf's song on Thor and Hrungner, with footnotes). Missed at first: \"the giant-terrifier's\", \"Meile's brother\", \"Uller's step-father\", \"Balder's brother\" (all Thor by the footnotes); added. \".lord's son\" (Jord's son) is found by the tolerant search. Not searched, no footnote names the god: \"its divine master\", \"the valiant friend of the hammer\", \"the giant-crusher\", \"the slayer of Dele's evil race\" (footnote: Thor)."
+    },
+    {
+      "volume": "prose-edda",
+      "page": 193,
+      "result": "Read in full with scan pp. 194 and 195 (Thjodolf's song on Idun; Æger's feast). Missed at first: \"Farbaute's son\" and \"the husband of Sigyn\" (Loke); added. Not searched: \"the wolf's father\", \"Odin's friend\", \"Odin's companion\", \"the friend of Honer\", \"Brisingamen's thief\", \"Idun's decoying thrall\" (all Loke, who is named on both pages), \"the sorrow-healing maid\", \"that good joy-increasing maid\" (Idun, named next to them), \"the fair lord of the earth\" (not explained)."
+    }
+  ]
+}

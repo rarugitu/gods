@@ -1,0 +1,54 @@
+# Invented test page: the same id as testian/testus, in another pantheon.
+id: testus
+pantheon: mockish
+type: god
+
+name:
+  en: Testus
+  pl: Testus
+
+relatives:
+  - id: rel-testian
+    kind: counterpart
+    name: { en: Testus, pl: Testus }
+    ref: testian/testus
+    cites:
+      - source: handbook
+        passage: { en: entry "Testus", pl: hasło „Testus” }
+        volume: handbook-1
+        pages: [0]
+        quotes:
+          - text: The Mockish people called him by the same name.
+    check:
+      verdict: supported
+      date: 2026-12-23
+      fingerprint: sha256:fc35abc2637c624e
+
+summary:
+  - id: s1
+    text:
+      en: The Mockish people call the god of the Testians by the same name, Testus.
+      pl: Lud atrap nazywa boga Testyjczyków tym samym imieniem, Testus.
+    cites:
+      - source: handbook
+        passage: { en: entry "Testus", pl: hasło „Testus” }
+        volume: handbook-1
+        pages: [0]
+        quotes:
+          - text: The Mockish people called him by the same name.
+    check:
+      verdict: supported
+      date: 2026-12-23
+      fingerprint: sha256:12c9a2cfcce5760c
+  - id: s2
+    text:
+      en: For his stories see [[testian/testus|the Testian Testus]].
+      pl: Jego historie opisuje strona [[testian/testus|Testusa testyjskiego]].
+    exempt: Navigation to the page that tells the stories.
+
+notKnown: [original, otherNames, domains, symbols, myths, variants, image]
+
+approvals:
+  en:
+    date: 2026-12-23
+    fingerprint: sha256:a8f59dc2813adc2d4b8cf24c659e1f54dd5a5ddc09604de25d9d5053ec772816

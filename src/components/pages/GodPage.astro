@@ -1,0 +1,241 @@
+---
+// A god page or a group page, rendered plainly: every part of the page
+// template in order, each statement with the mark of its source note.
+// The design of this page is task 3.2; nothing here is designed.
+import Claims from "../Claims.astro";
+import Content from "./Content.astro";
+import Name from "../Name.astro";
+import NoteMark from "../NoteMark.astro";
+import Part from "../Part.astro";
+import { viewOptions } from "../../lib/content.ts";
+import { textsFor } from "../../lib/i18n-texts.ts";
+import type { SitePage } from "../../lib/pages.ts";
+import { build, href, languageOf } from "../../lib/site.ts";
+import { godView } from "../../lib/views.ts";
+
+interface Props {
+  page: Extract<SitePage, { kind: "god" }>;
+}
+
+const { page } = Astro.props;
+const language = languageOf(page.lang);
+const texts = textsFor(language);
+const view = godView(page.doc, viewOptions(page.lang));
+// A part that is neither filled nor marked is shown in the preview only.
+const shown = (part: { state: string }): boolean =>
+  part.state !== "missing" || build.state === "draft";
+---
+
+<Content page={page} title={view.name} drafts={view.drafts} notes={view.notes}>
+  <header>
+    <h1>{view.name}</h1>
+    {view.group && <p class="muted">{texts.page.group}</p>}
+  </header>
+
+  <Claims claims={view.summary} language={language} class="lead" />
+
+  {shown(view.image) && (
+    <section aria-labelledby="part_image">
+      <h2 id="part_image">{texts.page.image}</h2>
+      <Part state={view.image.state} language={language}>
+        {view.image.state === "filled" && (
+          <figure class="image">
+            <img src={href(view.image.value.src)} alt={view.image.value.alt} />
+            <figcaption>
+              <p>
+                <span class="image-title">{view.image.value.title}</span>
+                {`, ${view.image.value.creator}, ${view.image.value.date}`}
+              </p>
+              <p>{view.image.value.credit}</p>
+              {view.image.value.aiGenerated && (
+                <p>
+                  <strong class="ai-label">{texts.image.aiGenerated}</strong>
+                  <NoteMark note={view.image.value.note} language={language} />
+                </p>
+              )}
+              <p>
+                {`${texts.image.licence}: `}
+                {view.image.value.licence.url !== null ? (
+                  <a href={view.image.value.licence.url}>
+                    {view.image.value.licence.label}
+                  </a>
+                ) : (
+                  view.image.value.licence.label
+                )}
+              </p>
+              {view.image.value.origin !== null && (
+                <p>
+                  <a href={view.image.value.origin}>{texts.image.origin}</a>
+                </p>
+              )}
+            </figcaption>
+          </figure>
+        )}
+      </Part>
+    </section>
+  )}
+
+  <dl class="facts">
+    <dt>{texts.page.pantheon}</dt>
+    <dd>
+      {view.pantheon.path !== null ? (
+        <a href={href(view.pantheon.path)}>{view.pantheon.name}</a>
+      ) : (
+        view.pantheon.name
+      )}
+    </dd>
+    {shown(view.original) && (
+      <Fragment>
+        <dt>{texts.page.original}</dt>
+        <dd>
+          <Part state={view.original.state} language={language}>
+            {view.original.state === "filled" && (
+              <Name name={view.original.value} language={language} />
+            )}
+          </Part>
+        </dd>
+      </Fragment>
+    )}
+    {shown(view.otherNames) && (
+      <Fragment>
+        <dt>{texts.page.otherNames}</dt>
+        <dd>
+          <Part state={view.otherNames.state} language={language}>
+            {view.otherNames.state === "filled" && (
+              <ul class="name-list">
+                {view.otherNames.value.map((name) => (
+                  <li>
+                    <Name name={name} language={language} />
+                  </li>
+                ))}
+              </ul>
+            )}
+          </Part>
+        </dd>
+      </Fragment>
+    )}
+    {shown(view.domains) && (
+      <Fragment>
+        <dt>{texts.page.domains}</dt>
+        <dd>
+          <Part state={view.domains.state} language={language}>
+            {view.domains.state === "filled" && (
+              <ul class="name-list">
+                {view.domains.value.map((item) => (
+                  <li>
+                    {item.label}
+                    <NoteMark note={item.note} language={language} />
+                  </li>
+                ))}
+              </ul>
+            )}
+          </Part>
+        </dd>
+      </Fragment>
+    )}
+    {shown(view.symbols) && (
+      <Fragment>
+        <dt>{texts.page.symbols}</dt>
+        <dd>
+          <Part state={view.symbols.state} language={language}>
+            {view.symbols.state === "filled" && (
+              <ul class="name-list">
+                {view.symbols.value.map((item) => (
+                  <li>
+                    {item.label}
+                    <NoteMark note={item.note} language={language} />
+                  </li>
+                ))}
+              </ul>
+            )}
+          </Part>
+        </dd>
+      </Fragment>
+    )}
+  </dl>
+
+  {shown(view.relatives) && (
+    <section aria-labelledby="part_relatives">
+      <h2 id="part_relatives">{texts.page.relatives}</h2>
+      <Part state={view.relatives.state} language={language}>
+        {view.relatives.state === "filled" && (
+          <dl class="facts">
+            {view.relatives.value.map((group) => (
+              <Fragment>
+                <dt>{group.label}</dt>
+                <dd>
+                  <ul class="name-list">
+                    {group.relatives.map((relative) => (
+                      <li data-relative={relative.id}>
+                        {relative.link !== null ? (
+                          <a href={href(relative.link)}>{relative.name}</a>
+                        ) : (
+                          relative.name
+                        )}
+                        <NoteMark note={relative.note} language={language} />
+                        {relative.variant !== null && (
+                          <span class="muted">
+                            {" ("}
+                            <a href={`#variant_${relative.variant.id}`}>
+                              {texts.page.otherVersion}
+                            </a>
+                            {")"}
+                          </span>
+                        )}
+                      </li>
+                    ))}
+                  </ul>
+                </dd>
+              </Fragment>
+            ))}
+          </dl>
+        )}
+      </Part>
+    </section>
+  )}
+
+  {shown(view.myths) && (
+    <section aria-labelledby="part_myths">
+      <h2 id="part_myths">{texts.page.myths}</h2>
+      <Part state={view.myths.state} language={language}>
+        {view.myths.state === "filled" &&
+          view.myths.value.map((myth) => (
+            <Fragment>
+              <h3>{myth.title}</h3>
+              <Claims claims={myth.claims} language={language} />
+            </Fragment>
+          ))}
+      </Part>
+    </section>
+  )}
+
+  {shown(view.variants) && (
+    <section aria-labelledby="part_variants">
+      <h2 id="part_variants">{texts.page.variants}</h2>
+      <Part state={view.variants.state} language={language}>
+        {view.variants.state === "filled" &&
+          view.variants.value.map((variant) => (
+            <Fragment>
+              <h3 id={`variant_${variant.id}`}>
+                {variant.title ?? texts.page.variant}
+              </h3>
+              <Claims claims={variant.claims} language={language} />
+            </Fragment>
+          ))}
+      </Part>
+    </section>
+  )}
+
+  {view.sections
+    .filter((section) => shown(section.part))
+    .map((section) => (
+      <section aria-labelledby={`section_${section.kind}`}>
+        <h2 id={`section_${section.kind}`}>{section.title}</h2>
+        <Part state={section.part.state} language={language}>
+          {section.part.state === "filled" && (
+            <Claims claims={section.part.value} language={language} />
+          )}
+        </Part>
+      </section>
+    ))}
+</Content>

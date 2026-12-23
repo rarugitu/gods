@@ -1,0 +1,32 @@
+# Invented test page.
+id: home
+place: home
+subject: site
+title:
+  en: The sample gods
+  pl: Bogowie prób
+body:
+  - type: paragraph
+    claims:
+      - id: p1
+        text:
+          en: This site is a test fixture about gods that do not exist.
+          pl: Ta strona to próbka testowa o bogach, którzy nie istnieją.
+      - id: p2
+        text:
+          en: Start with [[testian/testus|Testus]] or read [[page:about|about the site]].
+          pl: Zacznij od [[testian/testus|Testusa]] albo przeczytaj [[page:about|o stronie]].
+  - type: heading
+    text:
+      en: What is here
+      pl: Co tu jest
+  - type: list
+    claims:
+      - id: l1
+        text:
+          en: Pages about invented gods.
+          pl: Strony o zmyślonych bogach.
+      - id: l2
+        text:
+          en: A glossary with one entry.
+          pl: Słownik z jednym hasłem.

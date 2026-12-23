@@ -1,0 +1,31 @@
+---
+// A sentence with its marks: links, words in another language, titles of
+// works. The marks were read and the references resolved by the loader
+// (`resolveInline`); this only prints them. Astro escapes every text.
+import type { ResolvedNode } from "../../tools/lib/content.ts";
+import { href } from "../lib/site.ts";
+
+interface Props {
+  nodes: readonly ResolvedNode[];
+}
+
+const { nodes } = Astro.props;
+---
+
+{nodes.map((node) =>
+  node.type === "link" ? (
+    <a
+      href={
+        node.link.kind === "external" ? node.link.href : href(node.link.href)
+      }
+    >
+      {node.text}
+    </a>
+  ) : node.type === "foreign" ? (
+    <i lang={node.lang}>{node.text}</i>
+  ) : node.type === "em" ? (
+    <cite>{node.text}</cite>
+  ) : (
+    node.text
+  ),
+)}

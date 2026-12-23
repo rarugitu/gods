@@ -1,0 +1,358 @@
+{
+  "format": 1,
+  "source": "livy",
+  "languages": [
+    "en"
+  ],
+  "note": "Livy, book 1, in Foster's translation (Loeb, volume 1). The stored volume also holds book 2 (scan pp. 257 to 479), which is not part of this source and is left out, and an index of names for both books (scan pp. 483 to 487), which is left out as well because half of its entries point into book 2 (Ceres, Mercury and Saturn are in the index for book 2 only); the index was used by hand as a pointer to known passages. The translation keeps the Latin names of the gods. The gods are named mostly in cult: temples, priests, vows and prayers. \"Heaven\" with a capital is the translator's word for the gods at large and names no god.",
+  "volumes": [
+    {
+      "id": "livy-1",
+      "content": "notes",
+      "pages": [
+        1,
+        40
+      ],
+      "note": "Title pages, the translator's preface, the introduction and the list of manuscripts."
+    },
+    {
+      "id": "livy-1",
+      "content": "text",
+      "pages": [
+        41,
+        187
+      ],
+      "note": "Livy's preface and book 1 to chapter 42. The Latin is on the even pages, the translation with its footnotes on the odd ones."
+    },
+    {
+      "id": "livy-1",
+      "content": "text",
+      "pages": [
+        189,
+        249
+      ],
+      "note": "Book 1 from chapter 42 to the end. The Latin page 188 is tagged as mixed and is left out."
+    },
+    {
+      "id": "livy-1",
+      "content": "notes",
+      "pages": [
+        250,
+        255
+      ],
+      "note": "The ancient summary (periocha) of book 1."
+    }
+  ],
+  "gods": {
+    "roman/jupiter": {
+      "forms": [
+        {
+          "form": "Jupiter",
+          "note": "Often with a title of worship, which is not recorded apart: Jupiter Feretrius, Jupiter Elicius, \"Jupiter the Stayer\" (Stator), Jupiter Optimus Maximus, \"Father Jupiter\"."
+        },
+        {
+          "form": "Jupiter Indiges",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "Not the god: the name under which the dead Aeneas is worshipped by the Numicus (chapter 2)."
+        },
+        {
+          "form": "king of gods and men",
+          "kind": "epithet",
+          "note": "Chapter 53: a temple of Jupiter \"worthy of the king of gods and men\"."
+        }
+      ],
+      "ocr": {
+        "JupiterElicius": "Jupiter"
+      },
+      "known": [
+        {
+          "volume": "livy-1",
+          "page": 81,
+          "how": "The index of names at the end of the volume (scan pp. 483 to 487; Latin headwords, the numbers are the printed pages of the Latin text, and the translation faces it), \"Iuppiter … Feretrius, 40\": Romulus vows the temple of Jupiter Feretrius."
+        },
+        {
+          "volume": "livy-1",
+          "page": 85,
+          "how": "The index of names at the end of the volume (scan pp. 483 to 487; Latin headwords, the numbers are the printed pages of the Latin text, and the translation faces it), \"Iuppiter, 44\" and \"Stator, 44\": the prayer of Romulus to Jupiter the Stayer."
+        },
+        {
+          "volume": "livy-1",
+          "page": 113,
+          "how": "The index of names at the end of the volume (scan pp. 483 to 487; Latin headwords, the numbers are the printed pages of the Latin text, and the translation faces it), \"Elicius, 72\": Numa's altar to Jupiter Elicius."
+        }
+      ],
+      "sample": {
+        "seed": 7,
+        "drawn": 5,
+        "confirmed": 5
+      }
+    },
+    "roman/juno": {
+      "forms": [
+        {
+          "form": "Juno",
+          "note": "Not in Livy's book 1. The one hit is in the introduction: the temple of Juno at Patavium. The index of names has no entry for her."
+        }
+      ],
+      "sample": {
+        "seed": 0,
+        "drawn": 1,
+        "confirmed": 1,
+        "note": "The only hit was read; it is in the introduction (scan p. 14), not in the work. A search of the translation of book 1 for Juno, Iuno and Hera found nothing."
+      }
+    },
+    "roman/neptune": {
+      "forms": [
+        {
+          "form": "Neptune",
+          "note": "Once: Romulus holds games \"in honour of the equestrian Neptune, which he called Consualia\" (chapter 9)."
+        },
+        {
+          "form": "Neptunus",
+          "note": "The footnote to the same place: \"the later identification of the god with Neptunus Equester\" (the god there is Consus)."
+        }
+      ],
+      "known": [
+        {
+          "volume": "livy-1",
+          "page": 75,
+          "how": "The index of names at the end of the volume (scan pp. 483 to 487; Latin headwords, the numbers are the printed pages of the Latin text, and the translation faces it), \"Neptunus, 34\"."
+        }
+      ],
+      "sample": {
+        "seed": 0,
+        "drawn": 2,
+        "confirmed": 2,
+        "note": "Both hits were read; they are on the same page."
+      }
+    },
+    "roman/ceres": {
+      "absent": true,
+      "searched": [
+        "Ceres",
+        "Demet"
+      ],
+      "otherWords": [],
+      "note": "Not named in book 1 or in the pages before and after it. The index of names has \"Ceres, 354\", a page of book 2, which is outside this source."
+    },
+    "roman/minerva": {
+      "absent": true,
+      "searched": [
+        "Minerv",
+        "Pallas",
+        "Athen"
+      ],
+      "otherWords": [],
+      "note": "Not named. \"Pallantium\" and \"Pallanteum\" (chapter 5) are the hill and the Arcadian city. The index of names has no entry for her."
+    },
+    "roman/apollo": {
+      "forms": [
+        {
+          "form": "Apollo",
+          "note": "Once: the staff that Brutus carries to Delphi \"as a gift to Apollo\" (chapter 56). The oracle is otherwise \"Delphi\", \"the oracle\" and \"the Pythian utterance\", which are not recorded."
+        }
+      ],
+      "known": [
+        {
+          "volume": "livy-1",
+          "page": 237,
+          "how": "The index of names at the end of the volume (scan pp. 483 to 487; Latin headwords, the numbers are the printed pages of the Latin text, and the translation faces it), \"Apollo, 196\"."
+        }
+      ],
+      "sample": {
+        "seed": 0,
+        "drawn": 1,
+        "confirmed": 1,
+        "note": "The only hit was read."
+      }
+    },
+    "roman/diana": {
+      "forms": [
+        {
+          "form": "Diana",
+          "note": "The temple of Diana at Ephesus and the shrine that Servius builds on the Aventine (chapter 45); her shrine on the Vicus Cyprius (chapter 48)."
+        }
+      ],
+      "known": [
+        {
+          "volume": "livy-1",
+          "page": 197,
+          "how": "The index of names at the end of the volume (scan pp. 483 to 487; Latin headwords, the numbers are the printed pages of the Latin text, and the translation faces it), \"Diana Ephesia, 156, 158\"."
+        },
+        {
+          "volume": "livy-1",
+          "page": 199,
+          "how": "The index of names at the end of the volume (scan pp. 483 to 487; Latin headwords, the numbers are the printed pages of the Latin text, and the translation faces it), \"Diana Ephesia, 156, 158\": the heifer sacrificed to Diana."
+        }
+      ],
+      "sample": {
+        "seed": 7,
+        "drawn": 5,
+        "confirmed": 5
+      }
+    },
+    "roman/mars": {
+      "forms": [
+        {
+          "form": "Mars",
+          "note": "The father of Romulus and Remus; his flamen; \"Mars Gradivus\" and his Salii. Where the Latin says Mars for battle (\"aequato Marte\", \"Marte incerto\"; the index of names lists these pages) the translation does not print the name."
+        },
+        {
+          "form": "Gradivus",
+          "kind": "epithet",
+          "note": "Only after the name: \"Mars Gradivus\" (chapter 20 and a footnote)."
+        }
+      ],
+      "known": [
+        {
+          "volume": "livy-1",
+          "page": 57,
+          "how": "The index of names at the end of the volume (scan pp. 483 to 487; Latin headwords, the numbers are the printed pages of the Latin text, and the translation faces it), \"Mars, 16\": the Vestal names Mars as the father."
+        },
+        {
+          "volume": "livy-1",
+          "page": 111,
+          "how": "The index of names at the end of the volume (scan pp. 483 to 487; Latin headwords, the numbers are the printed pages of the Latin text, and the translation faces it), \"Mars, 70\" and \"Gradivus, 70\": the flamen of Mars and the Salii."
+        }
+      ],
+      "sample": {
+        "seed": 0,
+        "drawn": 8,
+        "confirmed": 8,
+        "note": "All eight hits were read. Mars six times: Livy's preface, chapter 4, chapter 20 twice, a footnote and the summary. Gradivus twice, each time after the name."
+      }
+    },
+    "roman/venus": {
+      "forms": [
+        {
+          "form": "Venus",
+          "note": "Once: Aeneas, \"son of Anchises and Venus\" (chapter 1)."
+        }
+      ],
+      "known": [
+        {
+          "volume": "livy-1",
+          "page": 51,
+          "how": "The index of names at the end of the volume (scan pp. 483 to 487; Latin headwords, the numbers are the printed pages of the Latin text, and the translation faces it), \"Venus, 10\"."
+        }
+      ],
+      "sample": {
+        "seed": 0,
+        "drawn": 1,
+        "confirmed": 1,
+        "note": "The only hit was read."
+      }
+    },
+    "roman/vulcan": {
+      "forms": [
+        {
+          "form": "Vulcan",
+          "note": "Once: the captured arms burnt \"in fulfilment of a vow to Vulcan\" (chapter 37)."
+        }
+      ],
+      "known": [
+        {
+          "volume": "livy-1",
+          "page": 175,
+          "how": "The index of names at the end of the volume (scan pp. 483 to 487; Latin headwords, the numbers are the printed pages of the Latin text, and the translation faces it), \"Volcanus, 134\"."
+        }
+      ],
+      "sample": {
+        "seed": 0,
+        "drawn": 1,
+        "confirmed": 1,
+        "note": "The only hit was read."
+      }
+    },
+    "roman/mercury": {
+      "absent": true,
+      "searched": [
+        "Mercur",
+        "Hermes"
+      ],
+      "otherWords": [
+        {
+          "word": "Hermes",
+          "note": "In a footnote of the introduction: the name of a journal."
+        }
+      ],
+      "note": "Not named. The index of names has only \"Mercuri, aedes\", on pages of book 2, which is outside this source."
+    },
+    "roman/vesta": {
+      "forms": [
+        {
+          "form": "Vesta",
+          "note": "Once: Numa \"designated virgins for Vesta's service\" (chapter 20). \"Vestal\" (Rhea Silvia, the Vestal Virgins) is another word and is not matched."
+        }
+      ],
+      "known": [
+        {
+          "volume": "livy-1",
+          "page": 111,
+          "how": "The index of names at the end of the volume (scan pp. 483 to 487; Latin headwords, the numbers are the printed pages of the Latin text, and the translation faces it), \"Vesta, 70\"."
+        }
+      ],
+      "sample": {
+        "seed": 0,
+        "drawn": 1,
+        "confirmed": 1,
+        "note": "The only hit was read."
+      }
+    },
+    "roman/janus": {
+      "forms": [
+        {
+          "form": "Janus",
+          "note": "The temple of Janus built by Numa (chapter 19); \"Janus Quirinus\" in the declaration of war (chapter 32)."
+        }
+      ],
+      "known": [
+        {
+          "volume": "livy-1",
+          "page": 107,
+          "how": "The index of names at the end of the volume (scan pp. 483 to 487; Latin headwords, the numbers are the printed pages of the Latin text, and the translation faces it), \"Ianus, 66\": the temple at the bottom of the Argiletum."
+        },
+        {
+          "volume": "livy-1",
+          "page": 157,
+          "how": "The index of names at the end of the volume (scan pp. 483 to 487; Latin headwords, the numbers are the printed pages of the Latin text, and the translation faces it), \"Ianus, 116\": \"Hear, Jupiter, and thou, Janus Quirinus\"."
+        }
+      ],
+      "sample": {
+        "seed": 0,
+        "drawn": 4,
+        "confirmed": 4,
+        "note": "All four hits were read: two in book 1, one in the summary, one in the introduction."
+      }
+    },
+    "roman/saturn": {
+      "absent": true,
+      "searched": [
+        "Saturn",
+        "Cronos",
+        "Kronos"
+      ],
+      "otherWords": [],
+      "note": "Not named. The index of names has \"Saturnus, 284\" and \"Saturnalia, 284\", a page of book 2, which is outside this source."
+    }
+  },
+  "probes": [
+    {
+      "volume": "livy-1",
+      "page": 111,
+      "result": "Read in full (chapter 20, Numa's priesthoods). All found: Jupiter, Mars twice, Gradivus, Vesta. Quirinus is not one of the gods of the list."
+    },
+    {
+      "volume": "livy-1",
+      "page": 157,
+      "result": "Read in full (chapter 32, the fetial's declaration of war). All found: Jupiter twice, Janus. Not searched: \"all heavenly gods, and ye, gods of earth, and ye of the lower world\"."
+    },
+    {
+      "volume": "livy-1",
+      "page": 129,
+      "result": "Looked up from the index (\"Mars, 88\"). Not found, and rightly: the Latin has \"aequato Marte\" for an even fight and the translation prints no name. The same on scan p. 161 (\"Mars, 120\", \"Marte incerto\")."
+    }
+  ]
+}

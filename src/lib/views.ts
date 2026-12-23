@@ -1,0 +1,729 @@
+// What a page shows, worked out from the content before any template runs:
+// the sentences with their links resolved, the source notes numbered in the
+// order of the page, the quotes with their citations, and what keeps the
+// page off the public site.
+//
+// The templates only print these values. So the rules that matter are here
+// and can be tested without a build (tests/unit/site-views.test.ts):
+//
+//   - every reference goes through the loader's `resolveInline` or
+//     `resolveRef` with the visibility of the build, so a page that may not
+//     be shown is never linked to: its name stays plain text;
+//   - every citation of every statement is in a numbered note;
+//   - a released build never prints a file that is not ready (`showable`).
+
+import {
+  citationParts,
+  citationTitles,
+  formatCitation,
+  resolveInline,
+  resolveRef,
+  restsOnOurTranslation,
+  shownQuotes,
+  templateStatus,
+} from "../../tools/lib/content.ts";
+import type {
+  Citation,
+  CitationParts,
+  Claim,
+  ContentDoc,
+  ContentModel,
+  LoadedGlossaryEntry,
+  LoadedGodPage,
+  LoadedImage,
+  LoadedPlainPage,
+  NameForm,
+  ResolvedNode,
+} from "../../tools/lib/content.ts";
+import type { SiteState } from "../../tools/lib/site.ts";
+import { imageOf, isReady, shortfalls, visibility } from "./visibility.ts";
+import type { Shortfall, Visibility } from "./visibility.ts";
+
+// ---------------------------------------------------------------------------
+// Citations, notes, quotes
+
+/** A piece of a printed citation; `title` marks the title of a work. */
+export interface CitationSegment {
+  readonly text: string;
+  readonly title: boolean;
+}
+
+/**
+ * A citation in pieces, so that a template can mark the titles of works. It
+ * is the loader's `formatCitation` read back: a test proves that the pieces,
+ * with `*` around the titles, are that function's line, whatever the parts.
+ * The name of a part of a book is no title of a work and stays plain text.
+ */
+export function citationSegments(
+  parts: CitationParts,
+  words: { translatedBy: string },
+): CitationSegment[] {
+  const line = formatCitation(parts, words);
+  const titles = citationTitles(parts)
+    .filter((title) => title.marked)
+    .map((title) => title.text);
+  const segments: CitationSegment[] = [];
+  let rest = line;
+  for (const title of titles) {
+    const marked = `*${title}*`;
+    const at = rest.indexOf(marked);
+    if (at < 0) {
+      throw new Error(
+        `The citation "${line}" does not hold the title "${title}" as expected`,
+      );
+    }
+    if (at > 0) segments.push({ text: rest.slice(0, at), title: false });
+    segments.push({ text: title, title: true });
+    rest = rest.slice(at + marked.length);
+  }
+  if (rest !== "") segments.push({ text: rest, title: false });
+  return segments;
+}
+
+/** A quote that the page prints, with the passage it is from. */
+export interface QuoteView {
+  readonly text: string;
+  /** True for our own translation, which the page marks as ours. */
+  readonly ours: boolean;
+  readonly citation: readonly CitationSegment[];
+}
+
+/** A numbered note: the citations of one statement. */
+export interface NoteView {
+  readonly number: number;
+  /** The id of the note in the page. */
+  readonly id: string;
+  /** The id of the mark in the text that leads to the note. */
+  readonly markId: string;
+  readonly citations: readonly (readonly CitationSegment[])[];
+  /** True when the statement rests only on sources we translate ourselves. */
+  readonly ourTranslation: boolean;
+  /** Shown quotes of a statement that is not a sentence (a domain, a symbol, a relative, a name). */
+  readonly quotes: readonly QuoteView[];
+}
+
+export interface SentenceView {
+  /** The id of the claim in its file. */
+  readonly id: string;
+  readonly nodes: readonly ResolvedNode[];
+  readonly note: NoteView | null;
+}
+
+/** The sentences of one list of claims, and the quotes they show. */
+export interface ClaimsView {
+  readonly sentences: readonly SentenceView[];
+  readonly quotes: readonly QuoteView[];
+}
+
+/** A file on a page that is not ready for the public site, and why. */
+export interface DraftNotice {
+  readonly key: string;
+  /** The name of the file in the language of the page. */
+  readonly title: string;
+  readonly shortfalls: readonly Shortfall[];
+}
+
+export interface ViewOptions {
+  readonly model: ContentModel;
+  readonly state: SiteState;
+  readonly lang: string;
+  /** The word for "translated by" in the language of the page. */
+  readonly translatedBy: string;
+}
+
+/** Works through one page: resolves references and numbers the notes. */
+class PageBuilder {
+  readonly model: ContentModel;
+  readonly state: SiteState;
+  readonly lang: string;
+  readonly isVisible: Visibility;
+  readonly notes: NoteView[] = [];
+  readonly drafts: DraftNotice[] = [];
+  private readonly words: { translatedBy: string };
+
+  constructor(options: ViewOptions) {
+    this.model = options.model;
+    this.state = options.state;
+    this.lang = options.lang;
+    this.words = { translatedBy: options.translatedBy };
+    this.isVisible = visibility(options.model, options.state);
+  }
+
+  /**
+   * Every file a page prints passes here. A build may print only what it may
+   * show; the draft build then records what keeps the file off the public
+   * site, for the banner.
+   */
+  showable(doc: ContentDoc, title: string): void {
+    const lacking = shortfalls(this.model, doc);
+    if (this.state !== "draft") {
+      if (this.state !== "released" || !isReady(this.model, doc)) {
+        throw new Error(
+          `${doc.key} is not ready for the public site, and the ${this.state} build would print it`,
+        );
+      }
+      return;
+    }
+    if (lacking.length > 0) {
+      this.drafts.push({ key: doc.key, title, shortfalls: lacking });
+    }
+  }
+
+  private citation(cite: Citation): CitationSegment[] {
+    return citationSegments(
+      citationParts(this.model, cite, this.lang),
+      this.words,
+    );
+  }
+
+  private quotesOf(cites: readonly Citation[] | undefined): QuoteView[] {
+    const quotes: QuoteView[] = [];
+    for (const cite of cites ?? []) {
+      for (const quote of shownQuotes(cite, this.lang)) {
+        quotes.push({ ...quote, citation: this.citation(cite) });
+      }
+    }
+    return quotes;
+  }
+
+  /** The note of a statement; null when it has no citation. */
+  note(
+    cites: readonly Citation[] | undefined,
+    withQuotes: boolean,
+  ): NoteView | null {
+    if (cites === undefined || cites.length === 0) return null;
+    const number = this.notes.length + 1;
+    const note: NoteView = {
+      number,
+      // With a "_", so that no id of the content (a glossary entry is the
+      // fragment of its address) can be the same.
+      id: `note_${number}`,
+      markId: `note_mark_${number}`,
+      citations: cites.map((cite) => this.citation(cite)),
+      ourTranslation: restsOnOurTranslation(this.model, cites),
+      quotes: withQuotes ? this.quotesOf(cites) : [],
+    };
+    this.notes.push(note);
+    return note;
+  }
+
+  inline(text: string, pantheon: string | null): ResolvedNode[] {
+    return resolveInline(this.model, text, {
+      lang: this.lang,
+      pantheon,
+      isVisible: this.isVisible,
+    });
+  }
+
+  /** The site path a reference leads to; null when its words stay plain. */
+  link(target: string, pantheon: string | null): string | null {
+    const link = resolveRef(this.model, target, {
+      lang: this.lang,
+      pantheon,
+      isVisible: this.isVisible,
+    });
+    return link === null ? null : link.href;
+  }
+
+  claims(claims: readonly Claim[], pantheon: string | null): ClaimsView {
+    const sentences: SentenceView[] = [];
+    const quotes: QuoteView[] = [];
+    for (const claim of claims) {
+      sentences.push({
+        id: claim.id,
+        nodes: this.inline(this.text(claim.text), pantheon),
+        note: this.note(claim.cites, false),
+      });
+      quotes.push(...this.quotesOf(claim.cites));
+    }
+    return { sentences, quotes };
+  }
+
+  /** A text in the language of the page. The format check has made sure it is there. */
+  text(value: Readonly<Record<string, string>> | string): string {
+    const text = typeof value === "string" ? value : value[this.lang];
+    if (text === undefined) {
+      throw new Error(`A text has no "${this.lang}" version`);
+    }
+    return text;
+  }
+
+  name(form: NameForm): NameView {
+    const label =
+      this.model.foreignLanguages.find((item) => item.id === form.lang)?.label[
+        this.lang
+      ] ?? this.model.languages.find((item) => item.code === form.lang)?.name;
+    return {
+      text: form.text,
+      lang: form.lang,
+      ...(label === undefined ? {} : { language: label }),
+      note: this.note(form.cites, true),
+    };
+  }
+}
+
+// ---------------------------------------------------------------------------
+// God page and group page
+
+/** A part of the page template: filled, marked as not known from the sources, or still missing. */
+export type Part<T> =
+  | { readonly state: "filled"; readonly value: T }
+  | { readonly state: "not-known" }
+  | { readonly state: "missing" };
+
+export interface NameView {
+  readonly text: string;
+  /** The language tag of the form, for the `lang` attribute. */
+  readonly lang: string;
+  /** The name of that language in the language of the page, when the data has it. */
+  readonly language?: string;
+  readonly note: NoteView | null;
+}
+
+export interface LabelledView {
+  readonly id: string;
+  readonly label: string;
+  readonly note: NoteView | null;
+}
+
+export interface RelativeView {
+  readonly id: string;
+  readonly name: string;
+  /** The site path of the relative's page or entry; null for a plain name. */
+  readonly link: string | null;
+  /** The variant this relation belongs to; null for the main version. */
+  readonly variant: {
+    readonly id: string;
+    readonly title: string | null;
+  } | null;
+  readonly note: NoteView | null;
+}
+
+export interface RelativeGroupView {
+  readonly kind: string;
+  readonly label: string;
+  readonly relatives: readonly RelativeView[];
+}
+
+export interface TitledClaimsView {
+  readonly id: string;
+  readonly title: string | null;
+  readonly claims: ClaimsView;
+}
+
+export interface SectionView {
+  readonly kind: string;
+  readonly title: string;
+  readonly part: Part<ClaimsView>;
+}
+
+export interface ImageView {
+  /** The site path of the image file. */
+  readonly src: string;
+  readonly alt: string;
+  readonly title: string;
+  readonly creator: string;
+  readonly date: string;
+  readonly credit: string;
+  readonly institution: string | null;
+  /** The page of the holding institution; null for an AI-generated image. */
+  readonly origin: string | null;
+  readonly licence: { readonly label: string; readonly url: string | null };
+  readonly aiGenerated: boolean;
+  /** The passages an AI-generated image was made from. */
+  readonly note: NoteView | null;
+}
+
+export interface GodView {
+  readonly name: string;
+  readonly group: boolean;
+  readonly pantheon: { readonly name: string; readonly path: string | null };
+  readonly original: Part<NameView>;
+  readonly otherNames: Part<readonly NameView[]>;
+  readonly domains: Part<readonly LabelledView[]>;
+  readonly symbols: Part<readonly LabelledView[]>;
+  readonly relatives: Part<readonly RelativeGroupView[]>;
+  readonly summary: ClaimsView;
+  readonly myths: Part<readonly TitledClaimsView[]>;
+  readonly variants: Part<readonly TitledClaimsView[]>;
+  readonly sections: readonly SectionView[];
+  readonly image: Part<ImageView>;
+  readonly notes: readonly NoteView[];
+  readonly drafts: readonly DraftNotice[];
+}
+
+/** The site path of an image file. Image files have one address for every language. */
+export function imagePath(image: LoadedImage): string {
+  return `/images/${image.file}`;
+}
+
+function imageView(builder: PageBuilder, image: LoadedImage): ImageView {
+  const licence = builder.model.licences.find(
+    (item) => item.id === image.licence,
+  );
+  return {
+    src: imagePath(image),
+    alt: builder.text(image.alt),
+    title: builder.text(image.title),
+    creator: builder.text(image.creator),
+    date: builder.text(image.date),
+    credit: builder.text(image.credit),
+    institution:
+      image.institution === undefined ? null : builder.text(image.institution),
+    origin: image.origin ?? null,
+    licence: {
+      label:
+        licence === undefined ? image.licence : builder.text(licence.label),
+      url: licence?.url ?? null,
+    },
+    aiGenerated: image.aiGenerated,
+    note: builder.note(image.ai?.cites, true),
+  };
+}
+
+export function godView(doc: LoadedGodPage, options: ViewOptions): GodView {
+  const builder = new PageBuilder(options);
+  const { model, lang } = options;
+  const name = builder.text(doc.name);
+  // The page prints its image too, so the image must be showable with it;
+  // `shortfalls` of the page already lists what the image lacks.
+  builder.showable(doc, name);
+
+  const status = new Map(
+    templateStatus(model, doc).map((item) => [item.field, item.state]),
+  );
+  const part = <T>(field: string, value: () => T): Part<T> => {
+    const state = status.get(field) ?? "filled";
+    return state === "filled" ? { state, value: value() } : { state };
+  };
+
+  const pantheon = model.pantheons.find((item) => item.id === doc.pantheon);
+  const variantTitle = (id: string): string | null => {
+    const title = (doc.variants ?? []).find((item) => item.id === id)?.title;
+    return title === undefined ? null : builder.text(title);
+  };
+
+  // In the order of the page, which is the order of the notes.
+  const summary = builder.claims(doc.summary, doc.pantheon);
+
+  const record = imageOf(model, doc);
+  const image: Part<ImageView> =
+    record === undefined
+      ? { state: status.get("image") === "not-known" ? "not-known" : "missing" }
+      : { state: "filled", value: imageView(builder, record) };
+
+  const original = part("original", () =>
+    builder.name(doc.original as NameForm),
+  );
+  const otherNames = part("otherNames", () =>
+    (doc.otherNames ?? []).map((form) => builder.name(form)),
+  );
+  const domains = part("domains", () =>
+    (doc.domains ?? []).map((entry) => {
+      const domain = model.domains.find((item) => item.id === entry.domain);
+      return {
+        id: entry.domain,
+        label: domain === undefined ? entry.domain : builder.text(domain.label),
+        note: builder.note(entry.cites, true),
+      };
+    }),
+  );
+  const symbols = part("symbols", () =>
+    (doc.symbols ?? []).map((entry) => ({
+      id: entry.id,
+      label: builder.text(entry.name),
+      note: builder.note(entry.cites, true),
+    })),
+  );
+  const relatives = part("relatives", () => {
+    const groups: {
+      kind: string;
+      label: string;
+      relatives: RelativeView[];
+    }[] = [];
+    for (const kind of model.relations) {
+      const members = (doc.relatives ?? []).filter(
+        (entry) => entry.kind === kind.id,
+      );
+      if (members.length === 0) continue;
+      groups.push({
+        kind: kind.id,
+        label: builder.text(kind.label),
+        relatives: members.map((entry) => ({
+          id: entry.id,
+          name: builder.text(entry.name),
+          link:
+            entry.ref === undefined
+              ? null
+              : builder.link(entry.ref, doc.pantheon),
+          variant:
+            entry.variant === undefined
+              ? null
+              : { id: entry.variant, title: variantTitle(entry.variant) },
+          note: builder.note(entry.cites, true),
+        })),
+      });
+    }
+    return groups;
+  });
+  const myths = part("myths", () =>
+    (doc.myths ?? []).map((myth) => ({
+      id: myth.id,
+      title: builder.text(myth.title),
+      claims: builder.claims(myth.claims, doc.pantheon),
+    })),
+  );
+  const variants = part("variants", () =>
+    (doc.variants ?? []).map((variant) => ({
+      id: variant.id,
+      title: variantTitle(variant.id),
+      claims: builder.claims(variant.claims, doc.pantheon),
+    })),
+  );
+
+  // The sections of the pantheon's template first, then any other the page has.
+  const kinds = [
+    ...(pantheon?.sections ?? []),
+    ...(doc.sections ?? [])
+      .map((section) => section.kind)
+      .filter((kind) => !(pantheon?.sections ?? []).includes(kind)),
+  ];
+  const sections = kinds.map((kind): SectionView => {
+    const title = model.sectionKinds.find((item) => item.id === kind)?.title;
+    return {
+      kind,
+      title: title === undefined ? kind : builder.text(title),
+      part: part(kind, () =>
+        builder.claims(
+          (doc.sections ?? []).find((section) => section.kind === kind)
+            ?.claims ?? [],
+          doc.pantheon,
+        ),
+      ),
+    };
+  });
+
+  return {
+    name,
+    group: doc.type === "group",
+    pantheon: {
+      name:
+        pantheon === undefined
+          ? doc.pantheon
+          : builder.text(pantheon.mythology),
+      path: `/${lang}/${doc.pantheon}/`,
+    },
+    original,
+    otherNames,
+    domains,
+    symbols,
+    relatives,
+    summary,
+    myths,
+    variants,
+    sections,
+    image,
+    notes: builder.notes,
+    drafts: builder.drafts,
+  };
+}
+
+// ---------------------------------------------------------------------------
+// Plain pages
+
+export type BlockView =
+  | { readonly type: "heading"; readonly text: string }
+  | { readonly type: "paragraph"; readonly claims: ClaimsView }
+  | { readonly type: "list"; readonly claims: ClaimsView };
+
+export interface PlainView {
+  readonly title: string;
+  readonly blocks: readonly BlockView[];
+  readonly notes: readonly NoteView[];
+  readonly drafts: readonly DraftNotice[];
+}
+
+function blocksOf(builder: PageBuilder, doc: LoadedPlainPage): BlockView[] {
+  const pantheon = doc.pantheon ?? null;
+  return doc.body.map((block): BlockView => {
+    if (block.type === "heading") {
+      return { type: "heading", text: builder.text(block.text ?? {}) };
+    }
+    return {
+      type: block.type,
+      claims: builder.claims(block.claims ?? [], pantheon),
+    };
+  });
+}
+
+/** A plain page, or the page that introduces a pantheon, or the home page of the content. */
+export function plainView(
+  doc: LoadedPlainPage | null,
+  options: ViewOptions,
+): PlainView | null {
+  if (doc === null) return null;
+  const builder = new PageBuilder(options);
+  const title = builder.text(doc.title);
+  builder.showable(doc, title);
+  return {
+    title,
+    blocks: blocksOf(builder, doc),
+    notes: builder.notes,
+    drafts: builder.drafts,
+  };
+}
+
+// ---------------------------------------------------------------------------
+// Lists
+
+export interface ListedPage {
+  readonly name: string;
+  readonly path: string;
+  readonly group: boolean;
+  /** True when the page is not ready for the public site (draft build only). */
+  readonly draft: boolean;
+}
+
+/** The pages of a list, each with its address. */
+export function listedPages(
+  pages: readonly LoadedGodPage[],
+  options: ViewOptions,
+): ListedPage[] {
+  const builder = new PageBuilder(options);
+  return pages.map((doc) => {
+    const name = builder.text(doc.name);
+    builder.showable(doc, name);
+    return {
+      name,
+      path: `/${options.lang}/${doc.pantheon}/${doc.id}/`,
+      group: doc.type === "group",
+      draft: !isReady(options.model, doc),
+    };
+  });
+}
+
+// ---------------------------------------------------------------------------
+// Glossary
+
+export interface GlossaryEntryView {
+  /** The id of the entry: the fragment of its address. */
+  readonly id: string;
+  readonly term: string;
+  /** The kind of thing it is, in the language of the page. */
+  readonly kind: string;
+  readonly original: NameView | null;
+  readonly otherNames: readonly NameView[];
+  /** The pantheons whose stories mention it, by name. */
+  readonly pantheons: readonly string[];
+  readonly claims: ClaimsView;
+  /** What keeps the entry off the public site; null when it is ready. */
+  readonly draft: DraftNotice | null;
+}
+
+/**
+ * Ids the layout uses in every page. An entry's id is the fragment of its
+ * address, so it must not be one of them. The other ids of the templates
+ * hold a "_", which an id of the content never does.
+ */
+export const RESERVED_IDS: readonly string[] = ["main"];
+
+export interface GlossaryView {
+  readonly entries: readonly GlossaryEntryView[];
+  readonly notes: readonly NoteView[];
+  readonly drafts: readonly DraftNotice[];
+}
+
+export function glossaryView(
+  entries: readonly LoadedGlossaryEntry[],
+  options: ViewOptions,
+): GlossaryView {
+  const builder = new PageBuilder(options);
+  const { model } = options;
+  const views = entries.map((doc): GlossaryEntryView => {
+    if (RESERVED_IDS.includes(doc.id)) {
+      throw new Error(
+        `${doc.sourceFile}: the page uses the id "${doc.id}" itself; give the entry another id`,
+      );
+    }
+    const term = builder.text(doc.term);
+    builder.showable(doc, term);
+    const kind = model.glossaryKinds.find((item) => item.id === doc.kind);
+    return {
+      id: doc.id,
+      term,
+      kind: kind === undefined ? doc.kind : builder.text(kind.label),
+      original: doc.original === undefined ? null : builder.name(doc.original),
+      otherNames: (doc.otherNames ?? []).map((form) => builder.name(form)),
+      pantheons: (doc.pantheons ?? []).map((id) => {
+        const pantheon = model.pantheons.find((item) => item.id === id);
+        return pantheon === undefined ? id : builder.text(pantheon.name);
+      }),
+      // An entry belongs to no pantheon: its references name theirs.
+      claims: builder.claims(doc.claims, null),
+      draft: builder.drafts.find((notice) => notice.key === doc.key) ?? null,
+    };
+  });
+  return { entries: views, notes: builder.notes, drafts: builder.drafts };
+}
+
+// ---------------------------------------------------------------------------
+// The table of the draft preview
+
+export type FileState = "approved" | Shortfall["state"];
+
+export interface StatusRow {
+  readonly key: string;
+  readonly fileType: ContentDoc["fileType"];
+  /** The name of the file in the language of the table, or in the first language it has. */
+  readonly title: string;
+  /** The page of the file in the language of the table, when the preview has one. */
+  readonly path: string | null;
+  /** The state in each language of the site, in their order. */
+  readonly states: readonly {
+    readonly lang: string;
+    readonly state: FileState;
+  }[];
+  /** True when the file is on the public site after the release. */
+  readonly ready: boolean;
+}
+
+function titleOf(model: ContentModel, doc: ContentDoc, lang: string): string {
+  const value =
+    doc.fileType === "god-page"
+      ? doc.name
+      : doc.fileType === "glossary"
+        ? doc.term
+        : doc.title;
+  if (typeof value === "string") return value;
+  const first = model.languages.find(({ code }) => value[code] !== undefined);
+  return (
+    value[lang] ??
+    (first === undefined ? doc.id : (value[first.code] ?? doc.id))
+  );
+}
+
+/**
+ * Every content file with its state in each language, for the table of the
+ * draft preview. `pathOf` gives the page of a file in the preview.
+ */
+export function statusRows(
+  model: ContentModel,
+  lang: string,
+  docs: readonly ContentDoc[],
+  pathOf: (doc: ContentDoc) => string | null,
+): StatusRow[] {
+  return docs.map((doc) => {
+    const lacking = shortfalls(model, doc).filter((item) => !item.image);
+    return {
+      key: doc.key,
+      fileType: doc.fileType,
+      title: titleOf(model, doc, lang),
+      path: pathOf(doc),
+      states: model.languages.map(({ code }) => ({
+        lang: code,
+        state: lacking.find((item) => item.lang === code)?.state ?? "approved",
+      })),
+      ready: isReady(model, doc),
+    };
+  });
+}

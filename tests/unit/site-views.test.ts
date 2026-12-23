@@ -1,0 +1,447 @@
+// What a page shows (src/lib/views.ts), on the fixture site of
+// tests/fixtures/: links and plain names, notes, quotes, and the refusal to
+// print a file that is not ready.
+import assert from "node:assert/strict";
+import { join } from "node:path";
+import { test } from "node:test";
+
+import {
+  RESERVED_IDS,
+  citationSegments,
+  glossaryView,
+  godView,
+  listedPages,
+  plainView,
+  statusRows,
+} from "../../src/lib/views.ts";
+import type { GodView, ViewOptions } from "../../src/lib/views.ts";
+import {
+  ID_PATTERN,
+  allDocs,
+  citationParts,
+  citeLists,
+  formatCitation,
+  loadContent,
+  pathOf,
+} from "../../tools/lib/content.ts";
+import type { LoadedGodPage, ResolvedNode } from "../../tools/lib/content.ts";
+import type { SiteState } from "../../tools/lib/site.ts";
+
+const model = loadContent(
+  join(process.cwd(), "tests", "fixtures", "site-content"),
+);
+
+const options = (state: SiteState, lang: string): ViewOptions => ({
+  model,
+  state,
+  lang,
+  translatedBy: lang === "pl" ? "przeł." : "trans.",
+});
+
+function god(key: string): LoadedGodPage {
+  const page = model.gods.get(key);
+  assert.ok(page !== undefined, key);
+  return page;
+}
+
+/** The sentence with the given id, as text with its links in `<…>`. */
+function sentence(view: GodView, id: string): string {
+  const all = [
+    ...view.summary.sentences,
+    ...(view.myths.state === "filled"
+      ? view.myths.value.flatMap((myth) => myth.claims.sentences)
+      : []),
+    ...(view.variants.state === "filled"
+      ? view.variants.value.flatMap((variant) => variant.claims.sentences)
+      : []),
+  ];
+  const found = all.find((item) => item.id === id);
+  assert.ok(found !== undefined, id);
+  return found.nodes
+    .map((node: ResolvedNode) =>
+      node.type === "link" ? `<${node.text}|${node.link.href}>` : node.text,
+    )
+    .join("");
+}
+
+test("a citation in pieces is the loader's line, with its titles marked", () => {
+  let seen = 0;
+  for (const doc of allDocs(model)) {
+    for (const list of citeLists(doc)) {
+      for (const cite of list.cites) {
+        for (const lang of ["en", "pl"]) {
+          const parts = citationParts(model, cite, lang);
+          const words = { translatedBy: lang === "pl" ? "przeł." : "trans." };
+          const segments = citationSegments(parts, words);
+          assert.equal(
+            segments
+              .map((item) => (item.title ? `*${item.text}*` : item.text))
+              .join(""),
+            formatCitation(parts, words),
+          );
+          assert.ok(segments.some((item) => item.title));
+          seen += 1;
+        }
+      }
+    }
+  }
+  assert.ok(seen > 50);
+  // A source with a title of its own: the work is a part of that book, and
+  // only the title of the book is marked.
+  assert.deepEqual(
+    citationSegments(
+      {
+        source: "x",
+        rank: 1,
+        group: "A",
+        author: "Author",
+        title: "Collected",
+        work: "Part",
+        passage: "3",
+        translator: "T.",
+        ourTranslation: false,
+      },
+      { translatedBy: "trans." },
+    ),
+    [
+      { text: "Author, ", title: false },
+      { text: "Collected", title: true },
+      { text: ", Part 3, trans. T.", title: false },
+    ],
+  );
+  // A source without one: the work stands alone and is marked. A passage in
+  // words follows after a comma.
+  assert.deepEqual(
+    citationSegments(
+      {
+        source: "x",
+        rank: 1,
+        group: "A",
+        author: "Author",
+        work: "Work",
+        passage: "book 3, p. 9",
+        ourTranslation: false,
+      },
+      { translatedBy: "trans." },
+    ),
+    [
+      { text: "Author, ", title: false },
+      { text: "Work", title: true },
+      { text: ", book 3, p. 9", title: false },
+    ],
+  );
+});
+
+test("the released site links only to what is public; other names stay plain", () => {
+  const view = godView(god("testian/testus"), options("released", "en"));
+  // The glossary entry is public: a link. Testia is a draft: plain.
+  assert.equal(
+    sentence(view, "s2"),
+    "He keeps the lamp on the <Mock Mountain|/en/glossary/#mock-mountain>, and his sister Testia counts the trials.",
+  );
+  // Approved in English only.
+  assert.equal(
+    sentence(view, "s4"),
+    "The Mockish people knew him too: see the Mockish Testus.",
+  );
+  // An entry that is not approved, and a page that does not exist.
+  assert.match(sentence(view, "m1"), /kept in the Spark Jar\.$/);
+  assert.equal(
+    sentence(view, "v2"),
+    "The same handbook makes Nulla his mother.",
+  );
+
+  assert.ok(view.relatives.state === "filled");
+  const relatives = view.relatives.value.flatMap((group) => group.relatives);
+  assert.deepEqual(
+    relatives.map((relative) => [relative.id, relative.name, relative.link]),
+    [
+      ["rel-protos", "Protos", null],
+      ["rel-nulla", "Nulla", null],
+      ["rel-testia", "Testia", null],
+      ["rel-mockish", "Testus", null],
+    ],
+  );
+  assert.deepEqual(view.drafts, []);
+});
+
+test("the draft build links to every page that is written in the language", () => {
+  const english = godView(god("testian/testus"), options("draft", "en"));
+  assert.equal(
+    sentence(english, "s2"),
+    "He keeps the lamp on the <Mock Mountain|/en/glossary/#mock-mountain>, and his sister <Testia|/en/testian/testia/> counts the trials.",
+  );
+  assert.match(
+    sentence(english, "s4"),
+    /<the Mockish Testus\|\/en\/mockish\/testus\/>/,
+  );
+  assert.match(
+    sentence(english, "m1"),
+    /<Spark Jar\|\/en\/glossary\/#spark-jar>/,
+  );
+  // Nulla has no page in any build.
+  assert.equal(
+    sentence(english, "v2"),
+    "The same handbook makes Nulla his mother.",
+  );
+  // Testia is not written in Polish: plain there, even in the preview.
+  const polish = godView(god("testian/testus"), options("draft", "pl"));
+  assert.match(sentence(polish, "s2"), /a jego siostra Testia liczy próby\.$/);
+  assert.ok(polish.relatives.state === "filled");
+  assert.equal(
+    polish.relatives.value
+      .flatMap((group) => group.relatives)
+      .find((relative) => relative.id === "rel-testia")?.link,
+    null,
+  );
+  // Every link of a view is an address of the loader.
+  assert.equal(pathOf(god("testian/testia"), "en"), "/en/testian/testia/");
+});
+
+test("every cited statement has one numbered note, in the order of the page", () => {
+  const view = godView(god("testian/testus"), options("released", "en"));
+  assert.deepEqual(
+    view.notes.map((note) => note.number),
+    Array.from({ length: 16 }, (_unused, index) => index + 1),
+  );
+  // Ids of notes hold a "_": no id of the content can be the same.
+  for (const note of view.notes) {
+    assert.doesNotMatch(note.id, ID_PATTERN);
+    assert.doesNotMatch(note.markId, ID_PATTERN);
+  }
+  for (const id of RESERVED_IDS) assert.match(id, ID_PATTERN);
+  // The summary comes first; a sentence without a citation has no note.
+  assert.deepEqual(
+    view.summary.sentences.map((item) => item.note?.number ?? null),
+    [1, 2, 3, null],
+  );
+  // The first sentence rests on two passages; both are in its note.
+  assert.deepEqual(
+    view.notes[0]?.citations.map((citation) =>
+      citation.map((item) => item.text).join(""),
+    ),
+    [
+      "Testor, The Trials 1, trans. Translator",
+      "Ballada o próbach, stanza 1, trans. Tłumacz",
+    ],
+  );
+  // Only the statement that rests on our own translation alone says so.
+  assert.deepEqual(
+    view.notes.filter((note) => note.ourTranslation).map((note) => note.number),
+    [3],
+  );
+  // Names, domains, symbols and relatives are cited too.
+  assert.ok(view.otherNames.state === "filled");
+  assert.deepEqual(
+    view.otherNames.value.map((name) => [
+      name.text,
+      name.lang,
+      name.note?.number,
+    ]),
+    [
+      ["Testos", "en", undefined],
+      ["Probus", "la", 4],
+    ],
+  );
+  assert.ok(view.original.state === "filled");
+  assert.deepEqual(
+    [
+      view.original.value.text,
+      view.original.value.lang,
+      view.original.value.language,
+    ],
+    ["Τέστος", "grc", "Ancient Greek"],
+  );
+});
+
+test("a page shows the quotes of its language, ours marked as ours", () => {
+  const english = godView(god("testian/testus"), options("released", "en"));
+  assert.deepEqual(
+    english.summary.quotes.map((quote) => [quote.text, quote.ours]),
+    [
+      [
+        "Testus was the first of the sample gods, and he kept the lamp of trials upon the Mock Mountain.",
+        false,
+      ],
+      ["Testus keeps the lamp on the feigned mountain.", true],
+    ],
+  );
+  const polish = godView(god("testian/testus"), options("released", "pl"));
+  assert.deepEqual(
+    polish.summary.quotes.map((quote) => [
+      quote.text,
+      quote.ours,
+      quote.citation.map((item) => item.text).join(""),
+    ]),
+    [
+      [
+        "Testus był pierwszym z bogów prób i strzegł lampy prób na Górze Atrap.",
+        true,
+        "Testor, Próby 1, przeł. Translator",
+      ],
+      [
+        "[Testus], pierwszy z bogów prób, strzegł lampy",
+        false,
+        "Ballada o próbach, strofa 1, przeł. Tłumacz",
+      ],
+      ["Testus strzeże lampy na zmyślonej górze.", true, "Fragmenta ficta 1"],
+    ],
+  );
+  // A quote that is evidence only is on no page.
+  assert.ok(english.myths.state === "filled");
+  assert.deepEqual(
+    english.myths.value.flatMap((myth) => myth.claims.quotes),
+    [],
+  );
+});
+
+test("the parts of the template are filled, not known, or missing", () => {
+  const view = godView(god("mockish/testus"), options("draft", "en"));
+  assert.equal(view.original.state, "not-known");
+  assert.equal(view.myths.state, "not-known");
+  assert.equal(view.image.state, "not-known");
+  assert.equal(view.relatives.state, "filled");
+  const group = godView(
+    god("testian/sample-sisters"),
+    options("released", "pl"),
+  );
+  assert.equal(group.group, true);
+  assert.equal(group.name, "Siostry Próbki");
+  assert.deepEqual(
+    group.sections.map((section) => [
+      section.kind,
+      section.title,
+      section.part.state,
+    ]),
+    [["rites", "Obrzędy", "not-known"]],
+  );
+  const image = godView(god("testian/testus"), options("released", "en")).image;
+  assert.ok(image.state === "filled");
+  assert.equal(image.value.src, "/images/testus-statue.png");
+  assert.equal(image.value.aiGenerated, false);
+  assert.equal(image.value.licence.label, "Public domain");
+  const ai = godView(god("testian/testia"), options("draft", "en")).image;
+  assert.ok(ai.state === "filled");
+  assert.equal(ai.value.aiGenerated, true);
+  assert.equal(ai.value.origin, null);
+  assert.ok(ai.value.note !== null);
+});
+
+test("a public build refuses to print a file that is not ready", () => {
+  for (const key of ["testian/testia", "mockish/testus", "mockish/umbra"]) {
+    assert.throws(
+      () => godView(god(key), options("released", "en")),
+      new RegExp(`${key} is not ready for the public site`),
+    );
+    assert.throws(
+      () => listedPages([god(key)], options("released", "en")),
+      /is not ready for the public site/,
+    );
+  }
+  // Before the release it refuses everything, ready or not.
+  assert.throws(
+    () => godView(god("testian/testus"), options("coming-soon", "en")),
+    /the coming-soon build would print it/,
+  );
+  assert.throws(
+    () => glossaryView([...model.glossary.values()], options("released", "en")),
+    /glossary:(count-stone|spark-jar) is not ready/,
+  );
+  const method = model.plainPages.get("method");
+  assert.ok(method !== undefined);
+  assert.throws(
+    () => plainView(method, options("released", "pl")),
+    /page:method is not ready/,
+  );
+});
+
+test("the draft build says what each file on a page lacks", () => {
+  assert.deepEqual(
+    godView(god("testian/testus"), options("draft", "en")).drafts,
+    [],
+  );
+  const umbra = godView(god("mockish/umbra"), options("draft", "pl"));
+  assert.deepEqual(
+    umbra.drafts.map((notice) => [
+      notice.title,
+      notice.shortfalls.map(
+        (item) => `${item.image ? "image " : ""}${item.lang}:${item.state}`,
+      ),
+    ]),
+    [["Umbra", ["image en:unapproved", "image pl:unapproved"]]],
+  );
+  const glossary = glossaryView(
+    [...model.glossary.values()],
+    options("draft", "en"),
+  );
+  assert.deepEqual(
+    glossary.entries.map((entry) => [entry.id, entry.draft !== null]),
+    [
+      ["count-stone", true],
+      ["mock-mountain", false],
+      ["spark-jar", true],
+    ],
+  );
+  assert.deepEqual(
+    glossary.drafts.map((notice) => notice.title),
+    ["Count Stone", "Spark Jar"],
+  );
+  assert.deepEqual(
+    listedPages(
+      [god("testian/testus"), god("testian/testia")],
+      options("draft", "en"),
+    ).map((item) => [item.name, item.path, item.draft]),
+    [
+      ["Testus", "/en/testian/testus/", false],
+      ["Testia", "/en/testian/testia/", true],
+    ],
+  );
+});
+
+test("the table of drafts has every file with its state in each language", () => {
+  const rows = statusRows(model, "pl", allDocs(model), (doc) =>
+    pathOf(doc, "pl"),
+  );
+  assert.equal(rows.length, 16);
+  const row = (key: string) => {
+    const found = rows.find((item) => item.key === key);
+    assert.ok(found !== undefined, key);
+    return [
+      found.title,
+      found.states.map((item) => `${item.lang}:${item.state}`).join(" "),
+      found.ready,
+    ];
+  };
+  assert.deepEqual(row("testian/testus"), [
+    "Testus",
+    "en:approved pl:approved",
+    true,
+  ]);
+  // Not written in Polish: named by its English name.
+  assert.deepEqual(row("testian/testia"), [
+    "Testia",
+    "en:unapproved pl:unwritten",
+    false,
+  ]);
+  assert.deepEqual(row("mockish/testus"), [
+    "Testus",
+    "en:approved pl:unapproved",
+    false,
+  ]);
+  // The states are the file's own; its image keeps it back.
+  assert.deepEqual(row("mockish/umbra"), [
+    "Umbra",
+    "en:approved pl:approved",
+    false,
+  ]);
+  assert.deepEqual(row("glossary:count-stone"), [
+    "Kamień Rachuby",
+    "en:approved pl:unapproved",
+    false,
+  ]);
+  assert.deepEqual(row("image:testus-statue"), [
+    "Testus z laską",
+    "en:approved pl:approved",
+    true,
+  ]);
+});

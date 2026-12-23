@@ -1,0 +1,20 @@
+---
+// A name form in its own language: the words carry their language tag, and
+// the name of that language follows where the data has it.
+import NoteMark from "./NoteMark.astro";
+import type { Language } from "../lib/site.ts";
+import type { NameView } from "../lib/views.ts";
+
+interface Props {
+  name: NameView;
+  language: Language;
+}
+
+const { name, language } = Astro.props;
+---
+
+<span class="name-form">
+  <span lang={name.lang}>{name.text}</span>
+  {name.language !== undefined && <span class="muted"> ({name.language})</span>}
+  <NoteMark note={name.note} language={language} />
+</span>

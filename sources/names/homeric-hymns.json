@@ -1,0 +1,654 @@
+{
+  "format": 1,
+  "source": "homeric-hymns",
+  "languages": [
+    "en"
+  ],
+  "taggedOnly": true,
+  "note": "H. G. Evelyn-White's Loeb translation (1914) prints the Greek names: Zeus, Hera, Poseidon, Demeter (also Deo), Athena and Athene, Apollo, Artemis, Ares, Aphrodite, Hephaestus, Hermes, Dionysus, Hades (also Aidoneus), Hestia. By-names that stand in for a name are printed with capitals (\"the Son of Cronos\", \"the Far-Shooter\", \"the Slayer of Argus\", \"the Host of Many\") and recorded with spaces. Only pages tagged en are searched (taggedOnly): the Greek pages of this scan were recognised as noise and carry the tag und, and so does the index. The volume also serves the source hesiod; this map covers the introduction and scan pp. 341 to 692, of which pp. 341 to 521 are the Hymns.",
+  "volumes": [
+    {
+      "id": "hesiod-hymns",
+      "content": "notes",
+      "pages": [
+        1,
+        57
+      ],
+      "note": "Title pages, preface, contents, the translator's introduction (its part on the Homeric Hymns stands on scan pp. 42 to 47) and the bibliography. The same pages are listed in the map of hesiod."
+    },
+    {
+      "id": "hesiod-hymns",
+      "content": "text",
+      "pages": [
+        341,
+        521
+      ],
+      "note": "The thirty-three Homeric Hymns: the translation on the odd scan pages (343 to 519) with Evelyn-White's footnotes; the facing Greek pages are tagged und and not searched. The running head gives the number and the title of the hymn (\"II.—TO DEMETER, 17-41\"); a page often carries the end of one hymn and the start of the next."
+    },
+    {
+      "id": "hesiod-hymns",
+      "content": "notes",
+      "pages": [
+        522,
+        692
+      ],
+      "note": "Not the Hymns: Homer's Epigrams, the fragments of the Epic Cycle, the Homerica, the Contest of Homer and Hesiod, then the index (scan pp. 655 to 682, tagged und and so not searched) and the publisher's lists. Scan pp. 58 to 340 (Hesiod) belong to the map of hesiod and are not searched for this source."
+    }
+  ],
+  "gods": {
+    "greek/zeus": {
+      "forms": [
+        {
+          "form": "Zeus"
+        },
+        {
+          "form": "Son of Cronos",
+          "kind": "epithet",
+          "flags": [
+            "ambiguous"
+          ],
+          "case": "any",
+          "note": "Zeus in most places (\"her father, the Son of Cronos\", \"Zeus, the Son of Cronos\"). In the Hymn to Demeter it is also Hades: \"the Son of Cronos, He who has many names\" and \"that Son of Cronos, of many names, who is Ruler of Many and Host of Many\" (both scan p. 347). Both places are marked here as doubtful hits; under Hades only the second wording (\"that Son of Cronos\") is recorded."
+        },
+        {
+          "form": "dark clouded Son of Cronos",
+          "kind": "epithet",
+          "note": "Always Zeus."
+        },
+        {
+          "form": "the Father",
+          "kind": "epithet",
+          "note": "\"The Father of men and gods\", \"the Father gives him nectar\", \"the Father sent forth an eagle\", \"Zeus the Father\"."
+        },
+        {
+          "form": "loud thunderer",
+          "kind": "epithet",
+          "note": "\"All-seeing Zeus the loud-thunderer\"; once \"the loud-thunderer calls you\" with the name on the line before (Hymn to Demeter)."
+        }
+      ],
+      "known": [
+        {
+          "volume": "hesiod-hymns",
+          "page": 505,
+          "how": "Heading on the page: hymn XXIII \"To the Son of Cronos, Most High\" (also in the list of contents, scan p. 16). It begins \"I will sing of Zeus\" and ends \"all-seeing Son of Cronos\"."
+        },
+        {
+          "volume": "hesiod-hymns",
+          "page": 493,
+          "how": "Heading: hymn XII \"To Hera\"; she is \"the sister and the wife of loud-thundering Zeus\"."
+        },
+        {
+          "volume": "hesiod-hymns",
+          "page": 351,
+          "how": "Index of the volume (scan pp. 655 to 682, tagged und and not searched; printed page + 56 = scan page), under Hades: \"carries off Persephone, 295\". Helios tells Demeter that \"cloud-gathering Zeus\" gave her daughter to Hades."
+        }
+      ]
+    },
+    "greek/hera": {
+      "forms": [
+        {
+          "form": "Hera",
+          "note": "\"Here\" with a capital is only the adverb in this translation."
+        }
+      ],
+      "known": [
+        {
+          "volume": "hesiod-hymns",
+          "page": 493,
+          "how": "Heading: hymn XII \"To Hera\". \"I sing of golden-throned Hera whom Rhea bare\"."
+        },
+        {
+          "volume": "hesiod-hymns",
+          "page": 403,
+          "how": "Index under Hera (read on the page image of scan p. 667): \"gives Typhaon to the she-dragon of Pytho to nurse, 345 ff.\" The page (printed 347) has Hera's anger at the birth of Athena."
+        },
+        {
+          "volume": "hesiod-hymns",
+          "page": 465,
+          "how": "Index under Hera: 409. \"Hera, his sister and his wife\"."
+        }
+      ]
+    },
+    "greek/poseidon": {
+      "forms": [
+        {
+          "form": "Poseidon"
+        },
+        {
+          "form": "Shaker of the Earth",
+          "kind": "epithet",
+          "note": "Hymn XXII to Poseidon."
+        },
+        {
+          "form": "Holder of the Earth",
+          "kind": "epithet",
+          "note": "Hymn to Hermes (the grove at Onchestus, without the name) and Hymn XXII."
+        }
+      ],
+      "known": [
+        {
+          "volume": "hesiod-hymns",
+          "page": 505,
+          "how": "Heading: hymn XXII \"To Poseidon\" (also in the list of contents, scan p. 16). The name and the by-names \"Shaker of the Earth\", \"Holder of the Earth\"."
+        },
+        {
+          "volume": "hesiod-hymns",
+          "page": 465,
+          "how": "Index under Poseidon: \"woos Hestia, 409\". \"Poseidon and Apollo sought to wed\" her."
+        },
+        {
+          "volume": "hesiod-hymns",
+          "page": 485,
+          "how": "Index under Poseidon: 429. The pirates guess at the god: \"Zeus or Apollo who has the silver bow, or Poseidon\"."
+        }
+      ]
+    },
+    "greek/demeter": {
+      "forms": [
+        {
+          "form": "Demeter",
+          "note": "\"Demo\" in the Hymn to Demeter is a daughter of Celeus and is not recorded."
+        },
+        {
+          "form": "Deo",
+          "note": "\"Queenly Deo\", \"the great queen Deo\", \"queen Deo\": Demeter in her own hymn."
+        }
+      ],
+      "known": [
+        {
+          "volume": "hesiod-hymns",
+          "page": 345,
+          "how": "Heading and running head: hymn II \"To Demeter\"."
+        },
+        {
+          "volume": "hesiod-hymns",
+          "page": 493,
+          "how": "Heading: hymn XIII \"To Demeter\". \"I begin to sing of rich-haired Demeter\"."
+        },
+        {
+          "volume": "hesiod-hymns",
+          "page": 349,
+          "how": "Read in context: \"queenly Deo wandered over the earth\" and Hecate's address \"Queenly Demeter\" (running head \"To Demeter, 42-71\")."
+        }
+      ]
+    },
+    "greek/athena": {
+      "forms": [
+        {
+          "form": "Athena"
+        },
+        {
+          "form": "Athene",
+          "note": "Both spellings are printed."
+        },
+        {
+          "form": "Pallas Athene"
+        },
+        {
+          "form": "Pallas",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "Athena once, among Persephone's companions (\"Pallas who rouses battles\", scan p. 375). In the Hymn to Hermes \"the lord Pallas, Megamedes' son\" is the father of Selene (scan p. 427); in the notes also \"Palladium\" is another word and is not matched."
+        },
+        {
+          "form": "Tritogeneia",
+          "kind": "epithet",
+          "note": "Hymn XXVIII to Athena."
+        },
+        {
+          "form": "bright eyed goddess",
+          "kind": "epithet",
+          "note": "Hymn XXVIII to Athena."
+        },
+        {
+          "form": "daughter of Zeus who holds the aegis",
+          "kind": "epithet",
+          "note": "With \"bright-eyed Athene\" in the Hymn to Aphrodite; alone in the farewell of Hymn XXVIII."
+        }
+      ],
+      "known": [
+        {
+          "volume": "hesiod-hymns",
+          "page": 493,
+          "how": "Heading: hymn XI \"To Athena\". It opens \"Of Pallas Athene, guardian of the city\"."
+        },
+        {
+          "volume": "hesiod-hymns",
+          "page": 509,
+          "how": "Heading: hymn XXVIII \"To Athena\" (also in the list of contents, scan p. 16). \"I begin to sing of Pallas Athene\"."
+        },
+        {
+          "volume": "hesiod-hymns",
+          "page": 403,
+          "how": "Index under Athena: \"birth of —, 347\". Zeus \"bare all-glorious Athena in his head\"."
+        }
+      ]
+    },
+    "greek/apollo": {
+      "forms": [
+        {
+          "form": "Apollo"
+        },
+        {
+          "form": "Phoebus Apollo"
+        },
+        {
+          "form": "Phoebus"
+        },
+        {
+          "form": "Far Shooter",
+          "kind": "epithet",
+          "case": "any",
+          "note": "Stands alone (\"the Far-shooter\", \"the Far-Shooter\")."
+        },
+        {
+          "form": "FarShooter",
+          "kind": "epithet",
+          "case": "any",
+          "note": "\"Far-/Shooter\" cut at a line end; the matcher joins the halves into one word."
+        },
+        {
+          "form": "Far Worker",
+          "kind": "epithet",
+          "case": "any",
+          "note": "In address: \"O Far-worker\", \"Far-Worker\" (Hymn to Hermes)."
+        },
+        {
+          "form": "Son of Leto",
+          "kind": "epithet",
+          "case": "any",
+          "note": "Stands alone many times in the Hymn to Hermes."
+        },
+        {
+          "form": "Son of Zeus and Leto",
+          "kind": "epithet",
+          "case": "any",
+          "note": "In the farewell of the Hymn to Apollo and in the Hymn to Hermes, where it stands alone."
+        },
+        {
+          "form": "God of the Silver Bow",
+          "kind": "epithet",
+          "case": "any",
+          "note": "Alone in the Hymn to Hermes; elsewhere after the name."
+        },
+        {
+          "form": "son of Zeus",
+          "kind": "epithet",
+          "flags": [
+            "ambiguous"
+          ],
+          "case": "any",
+          "note": "Apollo in his own hymn (\"the lord, the son of Zeus, killed\", \"I am the son of Zeus; Apollo is my name\"). In the Hymn to Hermes it is Hermes, and elsewhere Heracles and others. Recorded under Apollo and Hermes."
+        },
+        {
+          "form": "Apolle",
+          "flags": [
+            "ocr"
+          ],
+          "note": "\"Apollo\" as recognised on scan p. 441."
+        },
+        {
+          "form": "APOLEO",
+          "flags": [
+            "ocr"
+          ],
+          "note": "\"APOLLO\" in the running head of scan p. 407 as recognised."
+        }
+      ],
+      "known": [
+        {
+          "volume": "hesiod-hymns",
+          "page": 383,
+          "how": "Running head: hymn III \"To Delian Apollo, 19-48\"; the page addresses Phoebus."
+        },
+        {
+          "volume": "hesiod-hymns",
+          "page": 503,
+          "how": "Heading: hymn XXI \"To Apollo\" (also in the list of contents, scan p. 16)."
+        },
+        {
+          "volume": "hesiod-hymns",
+          "page": 437,
+          "how": "Running head \"To Hermes, 223-253\"; index under Apollo: \"seeks cattle stolen by Hermes\". The page was read in full: Apollo, the Far-Shooter, the Son of Leto."
+        }
+      ]
+    },
+    "greek/artemis": {
+      "forms": [
+        {
+          "form": "Artemis"
+        },
+        {
+          "form": "huntress",
+          "kind": "epithet",
+          "note": "\"Artemis, the huntress\", \"huntress Artemis\"; alone in Hymn XXVII (\"this huntress who delights in arrows\")."
+        },
+        {
+          "form": "far shooting goddess",
+          "kind": "epithet",
+          "note": "Hymn IX to Artemis: \"the far-shooting goddess who delights in arrows\"."
+        }
+      ],
+      "known": [
+        {
+          "volume": "hesiod-hymns",
+          "page": 491,
+          "how": "Heading: hymn IX \"To Artemis\". \"Muse, sing of Artemis, sister of the Far-shooter\"."
+        },
+        {
+          "volume": "hesiod-hymns",
+          "page": 509,
+          "how": "Heading: hymn XXVII \"To Artemis\" (also in the list of contents, scan p. 16)."
+        },
+        {
+          "volume": "hesiod-hymns",
+          "page": 463,
+          "how": "Index under Artemis: \"unsubdued by Aphrodite, 407\". \"Artemis, the huntress with shafts of gold\"."
+        }
+      ]
+    },
+    "greek/ares": {
+      "forms": [
+        {
+          "form": "Ares"
+        },
+        {
+          "form": "Args",
+          "flags": [
+            "ocr"
+          ],
+          "note": "\"Ares\" in small capitals, the first word of hymn VIII (scan p. 489), as recognised."
+        }
+      ],
+      "known": [
+        {
+          "volume": "hesiod-hymns",
+          "page": 489,
+          "how": "Heading: hymn VIII \"To Ares\". The first word of the hymn, \"Ares\" in small capitals, is stored as \"Args\"; it is recorded as an ocr form."
+        },
+        {
+          "volume": "hesiod-hymns",
+          "page": 395,
+          "how": "Index under Ares: 339. Among the dancing gods \"sport Ares and the keen-eyed Slayer of Argus\"."
+        },
+        {
+          "volume": "hesiod-hymns",
+          "page": 463,
+          "how": "Index under Ares: 407. Athene has no pleasure in the deeds of Aphrodite but in \"the work of Ares\"."
+        }
+      ]
+    },
+    "greek/aphrodite": {
+      "forms": [
+        {
+          "form": "Aphrodite",
+          "note": "\"Golden Aphrodite the Cyprian\" opens Hymn V; \"Cyprian\" never stands alone for her (\"the Cyprian Lays\", \"the Cyprian histories\" are the lost epic) and is not recorded."
+        },
+        {
+          "form": "Cytherea",
+          "kind": "epithet",
+          "note": "\"Rich-crowned Cytherea\" (Hymns V and VI); \"Cytherea, born in Cyprus\" opens Hymn X."
+        },
+        {
+          "form": "daughter of Zeus",
+          "kind": "epithet",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "\"Aphrodite the daughter of Zeus\" twice, and once alone (\"the daughter of Zeus stood before him\", Hymn V). Also said of Athena (\"the daughter of Zeus who holds the aegis\") and of the Muse Calliope."
+        },
+        {
+          "form": "APHRODITEH",
+          "flags": [
+            "ocr"
+          ],
+          "note": "\"APHRODITE\" in the running head of scan p. 463 as recognised."
+        }
+      ],
+      "known": [
+        {
+          "volume": "hesiod-hymns",
+          "page": 463,
+          "how": "Heading: hymn V \"To Aphrodite\". \"Golden Aphrodite the Cyprian\", \"rich-crowned Cytherea\"."
+        },
+        {
+          "volume": "hesiod-hymns",
+          "page": 483,
+          "how": "Heading: hymn VI \"To Aphrodite\"."
+        },
+        {
+          "volume": "hesiod-hymns",
+          "page": 491,
+          "how": "Heading: hymn X \"To Aphrodite\". It opens \"Of Cytherea, born in Cyprus, I will sing\"; the page has only the by-name and the headings."
+        }
+      ]
+    },
+    "greek/hephaestus": {
+      "forms": [
+        {
+          "form": "Hephaestus"
+        }
+      ],
+      "known": [
+        {
+          "volume": "hesiod-hymns",
+          "page": 503,
+          "how": "Heading: hymn XX \"To Hephaestus\" (also in the list of contents, scan p. 16). \"Hephaestus famed for inventions\"."
+        },
+        {
+          "volume": "hesiod-hymns",
+          "page": 403,
+          "how": "Index under Hephaestus (read on the page image of scan p. 667): \"cast into the sea by Hera, 347\". Hera: \"my son Hephaestus whom I bare was weakly\"."
+        }
+      ]
+    },
+    "greek/hermes": {
+      "forms": [
+        {
+          "form": "Hermes"
+        },
+        {
+          "form": "Slayer of Argus",
+          "kind": "epithet",
+          "case": "any",
+          "note": "Stands alone many times."
+        },
+        {
+          "form": "Son of Maia",
+          "kind": "epithet",
+          "case": "any",
+          "note": "Stands alone many times in the Hymn to Hermes."
+        },
+        {
+          "form": "Son of Zeus and Maia",
+          "kind": "epithet",
+          "case": "any",
+          "note": "In the farewells of the hymns to Hermes and in the narrative of Hymn IV."
+        },
+        {
+          "form": "Cyllenian",
+          "kind": "epithet",
+          "note": "\"The Cyllenian\", \"Cyllenian Hermes\"; on scan p. 441 the name after it was lost in recognition (\"Cyllenian Eis\")."
+        },
+        {
+          "form": "the Guide",
+          "kind": "epithet",
+          "note": "\"Hermes the immortal Guide\", \"the Guide, the slayer of Argus\" (Hymn V)."
+        },
+        {
+          "form": "son of Zeus",
+          "kind": "epithet",
+          "flags": [
+            "ambiguous"
+          ],
+          "case": "any",
+          "note": "Hermes in his own hymn (\"the luck-bringing son of Zeus laughed\", \"the strong Son of Zeus drove the cattle\"). In the Hymn to Apollo it is Apollo, and elsewhere Heracles and others. Recorded under Apollo and Hermes."
+        }
+      ],
+      "known": [
+        {
+          "volume": "hesiod-hymns",
+          "page": 419,
+          "how": "Heading: hymn IV \"To Hermes\". \"Muse, sing of Hermes, the son of Zeus and Maia\"."
+        },
+        {
+          "volume": "hesiod-hymns",
+          "page": 497,
+          "how": "Heading: hymn XVIII \"To Hermes\" (also in the list of contents, scan p. 16). \"Cyllenian Hermes, the Slayer of Argus\"."
+        },
+        {
+          "volume": "hesiod-hymns",
+          "page": 511,
+          "how": "Index under Hestia (read on the page image of scan p. 668): \"associated with Hermes, 455\". In hymn XXIX he is addressed only by by-names: \"Slayer of Argus, Son of Zeus and Maia\"."
+        }
+      ]
+    },
+    "greek/dionysus": {
+      "forms": [
+        {
+          "form": "Dionysus"
+        },
+        {
+          "form": "Insewn",
+          "kind": "epithet",
+          "note": "Hymn I, three times, in address; a footnote explains the title."
+        }
+      ],
+      "known": [
+        {
+          "volume": "hesiod-hymns",
+          "page": 343,
+          "how": "Heading: hymn I \"To Dionysus\". The fragment addresses him as \"Insewn\"."
+        },
+        {
+          "volume": "hesiod-hymns",
+          "page": 485,
+          "how": "Heading: hymn VII \"To Dionysus\". \"I will tell of Dionysus, the son of glorious Semele\"."
+        },
+        {
+          "volume": "hesiod-hymns",
+          "page": 507,
+          "how": "Heading: hymn XXVI \"To Dionysus\" (also in the list of contents, scan p. 16)."
+        }
+      ]
+    },
+    "greek/hades": {
+      "forms": [
+        {
+          "form": "Hades",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The god and his realm."
+        },
+        {
+          "form": "Aidoneus",
+          "note": "Hymn to Demeter."
+        },
+        {
+          "form": "Host of Many",
+          "kind": "epithet",
+          "note": "Hymn to Demeter; a footnote explains that the Greeks avoided his name."
+        },
+        {
+          "form": "Ruler of Many",
+          "kind": "epithet",
+          "note": "Hymn to Demeter."
+        },
+        {
+          "form": "that Son of Cronos",
+          "kind": "epithet",
+          "note": "Hymn to Demeter, scan p. 347: \"So he, that Son of Cronos, of many names, who is Ruler of Many and Host of Many\". Hades is called \"the Son of Cronos, He who has many names\" a second time on the same page; that place cannot be told from Zeus's by-name by its wording and is marked only under Zeus (as a doubtful hit), next to \"Host of Many\" which marks Hades on the line before."
+        },
+        {
+          "form": "Pluto",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "Hades in the footnote on scan p. 347 (\"The Greeks feared to name Pluto directly\"); in the Hymn to Demeter itself Pluto is one of the maidens playing with Persephone (scan p. 375)."
+        }
+      ],
+      "known": [
+        {
+          "volume": "hesiod-hymns",
+          "page": 351,
+          "how": "Index of the volume (scan pp. 655 to 682, tagged und and not searched; printed page + 56 = scan page), under Hades (Pluto, Aidoneus): \"carries off Persephone, 295\". \"Hades seized her\"; \"Aidoneus, the Ruler of Many\"."
+        },
+        {
+          "volume": "hesiod-hymns",
+          "page": 369,
+          "how": "Index under Hades: 313. Hermes is sent \"so that having won over Hades with soft words\" he might lead Persephone out; \"he found the lord Hades in his house\"."
+        },
+        {
+          "volume": "hesiod-hymns",
+          "page": 371,
+          "how": "Index under Hades: 315. \"Dark-haired Hades, ruler over the departed\"; \"Aidoneus, ruler over the dead\"."
+        },
+        {
+          "volume": "hesiod-hymns",
+          "page": 347,
+          "how": "Read in full: \"the lord, Host of Many\", \"the Son of Cronos, He who has many names\", \"that Son of Cronos, of many names, who is Ruler of Many and Host of Many\"; the footnote names Pluto. All 12 hits of Hades (10) and Pluto (2) in the Hymns were read: the god in the Hymn to Demeter (scan pp. 351 twice, 369 twice, 371, and \"loathly Hades\" on 373, which may be the place) and in the Hymn to Hermes (461, \"messenger to Hades\"); the place in the footnote on 439 (twice) and \"the house of Hades\" on 473; Pluto the god on 347 and Pluto the maiden on 375."
+        }
+      ]
+    },
+    "greek/hestia": {
+      "forms": [
+        {
+          "form": "Hestia"
+        },
+        {
+          "form": "Hestza",
+          "flags": [
+            "ocr"
+          ],
+          "note": "\"Hestia\" in italics as recognised in the introduction (scan p. 43)."
+        },
+        {
+          "form": "Daughter of Cronos",
+          "kind": "epithet",
+          "note": "The farewell of Hymn XXIX to Hestia (scan p. 513): \"Hail, Daughter of Cronos, and you also, Hermes\"."
+        }
+      ],
+      "known": [
+        {
+          "volume": "hesiod-hymns",
+          "page": 505,
+          "how": "Heading: hymn XXIV \"To Hestia\" (also in the list of contents, scan p. 16). \"Hestia, you who tend the holy house of the lord Apollo\"."
+        },
+        {
+          "volume": "hesiod-hymns",
+          "page": 511,
+          "how": "Heading: hymn XXIX \"To Hestia\" (also in the list of contents)."
+        },
+        {
+          "volume": "hesiod-hymns",
+          "page": 463,
+          "how": "Index under Hestia (read on the page image of scan p. 668): \"unsubdued by Aphrodite, 407 and n.\" \"The pure maiden Hestia\"; the footnote names her again. Her story runs on to scan p. 465, where she is not named."
+        }
+      ]
+    }
+  },
+  "probes": [
+    {
+      "volume": "hesiod-hymns",
+      "page": 505,
+      "result": "Hymns XXII to XXIV (To Poseidon, To the Son of Cronos, To Hestia). Read in full: Poseidon with \"Shaker of the Earth\" and \"Holder of the Earth\", Zeus with \"Son of Cronos\", Hestia, Apollo and \"the Far-shooter\" were all marked. Nothing missed."
+    },
+    {
+      "volume": "hesiod-hymns",
+      "page": 437,
+      "result": "Hymn to Hermes, lines 223-253. Read in full: Apollo, \"the Son of Zeus\" (Apollo here; a doubtful hit under Apollo and Hermes), \"the Son of Zeus and Maia\", Hermes, \"the Far-Shooter\", \"the Son of Leto\" twice, Zeus and \"the son of Cronos\" were all marked. Nothing missed."
+    },
+    {
+      "volume": "hesiod-hymns",
+      "page": 465,
+      "result": "Hymn to Aphrodite, lines 24-52. Read in full: Poseidon, Apollo, Zeus (also \"Zeus the Father\"), Aphrodite and Hera were all marked. The first paragraph is about Hestia, who is named only on the page before; no form could mark it."
+    },
+    {
+      "volume": "hesiod-hymns",
+      "page": 347,
+      "result": "Hymn to Demeter, lines 17-41. Read in full. Hades is never named: \"Host of Many\" (three times with the footnote), \"Ruler of Many\", and twice \"Son of Cronos\", which is Zeus's by-name everywhere else. Found by this reading: the form was made doubtful under Zeus, and \"that Son of Cronos\" was added under Hades. Zeus (as Persephone's father, twice \"the Son of Cronos\") and Pluto in the footnote were marked."
+    }
+  ]
+}

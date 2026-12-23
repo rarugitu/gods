@@ -1,0 +1,506 @@
+# How citations name each source of docs/SOURCES.md, in every language of
+# the site.
+#
+# PROPOSALS. The forms follow section 11 of docs/CONTENT-GUIDE.md (citation
+# style), which is a draft until the owner approves it at gate G2. The number
+# before each note is the row of the source in the guide's table and in
+# SOURCES.md.
+#
+# <source id>:
+#   author:      { <language>: … }   the author as a citation names them
+#   title:       { <language>: … }   the title, for a source that is one work
+#   works:                           the works of a source that holds several
+#     <work id>:
+#       title:   { <language>: … }
+#   translator:  …                   the translator's name as citations give it
+#
+# A citation prints: author, title, work and passage, then the translator.
+# The title of a work is set in italics. A work under a title of the source
+# (a poem of the Poetic Edda, a part of the Prose Edda) is a part of that
+# book and is printed plain.
+#
+# Works. The work ids are those of the passage schemes
+# (sources/passages/schemes.json), which are the truth for addresses: a
+# source whose scheme holds one work has a title here and is cited without
+# "work"; a source with several has them under the scheme's work ids.
+# tests/unit/review-data.test.ts compares the two files and names every
+# difference that is left, with its reason.
+#
+# Translators. An entry holds one name for the whole source and every
+# language. So it cannot name the translator of one part (Jakubowski for
+# Eneida 10–12, Brodziński for two poems of Lelewel's Edda of 1828, the
+# translators of the verses in the German Edda), and it cannot mark the
+# language of a translation, which the guide proposes ("(ang.)" on Polish
+# pages, "(Polish)" on English ones). Both need an extension of this format:
+# see the open points of the guide. A source in our own translation (group C)
+# has no translator: the site adds "(our translation)".
+
+# 1. Scheme confirmed (sources/passages/checks/hesiod.md).
+hesiod:
+  author: { en: Hesiod, pl: Hezjod }
+  works:
+    theogony:
+      title: { en: Theogony, pl: Teogonia }
+    works-and-days:
+      title: { en: Works and Days, pl: Prace i dni }
+  translator: Evelyn-White
+
+# 2. Scheme confirmed (checks/iliad.md).
+iliad:
+  author: { en: Homer, pl: Homer }
+  title: { en: Iliad, pl: Iliada }
+  translator: Murray
+
+# 3. Scheme confirmed on both volumes (sources/PASSAGES.md, sample check).
+# The lines are Dmochowski's own count, not the Greek one.
+iliada:
+  author: { en: Homer, pl: Homer }
+  title: { en: Iliada, pl: Iliada }
+  translator: Dmochowski
+
+# 4. Scheme confirmed (checks/odyssey.md).
+odyssey:
+  author: { en: Homer, pl: Homer }
+  title: { en: Odyssey, pl: Odyseja }
+  translator: Murray
+
+# 5. Scheme confirmed: book and printed page (sources/PASSAGES.md).
+odyseja:
+  author: { en: Homer, pl: Homer }
+  title: { en: Odyseja, pl: Odyseja }
+  translator: Siemieński
+
+# 6. Scheme confirmed (checks/homeric-hymns.md): the number of the hymn and
+# the line, "2.1–16". The collection is named, as the volume's running head
+# names it ("THE HOMERIC HYMNS"). Draft 0.1 of the guide cited one hymn in
+# the singular with its god, "Homeric Hymn 2 (to Demeter) 1–16"; an entry
+# cannot hold the 33 names. See the open points of the guide.
+homeric-hymns:
+  title: { en: Homeric Hymns, pl: Hymny homeryckie }
+  translator: Evelyn-White
+
+# 7. Scheme confirmed on both volumes (checks/apollodorus.md). The Epitome
+# follows book 3 in volume 2 under its own title. Its Polish name is a
+# proposal.
+apollodorus:
+  author: { en: Apollodorus, pl: Apollodoros }
+  works:
+    library:
+      title: { en: The Library, pl: Biblioteka }
+    epitome:
+      title: { en: Epitome, pl: Epitome }
+  translator: Frazer
+
+# 8. Scheme confirmed (checks/aeneid.md).
+aeneid:
+  author: { en: Virgil, pl: Wergiliusz }
+  title: { en: Aeneid, pl: Eneida }
+  translator: Fairclough
+
+# 9. Scheme confirmed (sources/PASSAGES.md, sample check). Books 10–12 are
+# by Jakubowski; the passage index records the translator of each book, and
+# an entry holds one name (see the note on translators above).
+eneida:
+  author: { en: Virgil, pl: Wergiliusz }
+  title: { en: Eneida, pl: Eneida }
+  translator: Dmochowski
+
+# 10. Scheme confirmed (checks/fasti.md).
+fasti:
+  author: { en: Ovid, pl: Owidiusz }
+  title: { en: Fasti, pl: Fasti }
+  translator: Frazer
+
+# 11. Scheme confirmed (checks/metamorphoses.md).
+metamorphoses:
+  author: { en: Ovid, pl: Owidiusz }
+  title: { en: Metamorphoses, pl: Metamorfozy }
+  translator: Miller
+
+# 12. Scheme confirmed (sources/PASSAGES.md, sample check). The lines are
+# Kiciński's own count, not the Latin one.
+przemiany:
+  author: { en: Ovid, pl: Owidiusz }
+  title: { en: Przemiany, pl: Przemiany }
+  translator: Kiciński
+
+# 13. Scheme confirmed (checks/livy.md). The preface is a work of its own in
+# the passage schemes.
+livy:
+  author: { en: Livy, pl: Liwiusz }
+  works:
+    history:
+      title: { en: History of Rome, pl: Dzieje Rzymu }
+    preface:
+      title: { en: "History of Rome, Preface", pl: "Dzieje Rzymu, przedmowa" }
+  translator: Foster
+
+# 14. Scheme confirmed (checks/plutarch.md). The comparison that follows
+# each pair of Lives is a work of its own there. The Polish names of the two
+# comparisons are the check's own, not taken from a Polish edition.
+plutarch:
+  author: { en: Plutarch, pl: Plutarch }
+  works:
+    romulus:
+      title: { en: Romulus, pl: Romulus }
+    numa:
+      title: { en: Numa, pl: Numa }
+    theseus-romulus:
+      title:
+        en: Comparison of Theseus and Romulus
+        pl: Porównanie Tezeusza z Romulusem
+    lycurgus-numa:
+      title:
+        en: Comparison of Lycurgus and Numa
+        pl: Porównanie Likurga z Numą
+  translator: Perrin
+
+# 15. Scheme confirmed (checks/poetic-edda.md). The poems are named as
+# Bellows prints them, in both languages: Polish names are an open point of
+# the guide. Two pieces are prose and are cited by printed page.
+poetic-edda:
+  title: { en: Poetic Edda, pl: Edda poetycka }
+  works:
+    voluspo:
+      title: { en: Voluspo, pl: Voluspo }
+    hovamol:
+      title: { en: Hovamol, pl: Hovamol }
+    vafthruthnismol:
+      title: { en: Vafthruthnismol, pl: Vafthruthnismol }
+    grimnismol:
+      title: { en: Grimnismol, pl: Grimnismol }
+    skirnismol:
+      title: { en: Skirnismol, pl: Skirnismol }
+    harbarthsljoth:
+      title: { en: Harbarthsljoth, pl: Harbarthsljoth }
+    hymiskvitha:
+      title: { en: Hymiskvitha, pl: Hymiskvitha }
+    lokasenna:
+      title: { en: Lokasenna, pl: Lokasenna }
+    thrymskvitha:
+      title: { en: Thrymskvitha, pl: Thrymskvitha }
+    alvissmol:
+      title: { en: Alvissmol, pl: Alvissmol }
+    baldrs-draumar:
+      title: { en: Baldrs Draumar, pl: Baldrs Draumar }
+    rigsthula:
+      title: { en: Rigsthula, pl: Rigsthula }
+    hyndluljoth:
+      title: { en: Hyndluljoth, pl: Hyndluljoth }
+    svipdagsmol:
+      title: { en: Svipdagsmol, pl: Svipdagsmol }
+    volundarkvitha:
+      title: { en: Völundarkvitha, pl: Völundarkvitha }
+    helgakvitha-hjorvarthssonar:
+      title:
+        en: Helgakvitha Hjorvarthssonar
+        pl: Helgakvitha Hjorvarthssonar
+    helgakvitha-hundingsbana-i:
+      title: { en: Helgakvitha Hundingsbana I, pl: Helgakvitha Hundingsbana I }
+    helgakvitha-hundingsbana-ii:
+      title:
+        en: Helgakvitha Hundingsbana II
+        pl: Helgakvitha Hundingsbana II
+    fra-dautha-sinfjotla:
+      title: { en: Fra Dautha Sinfjotla, pl: Fra Dautha Sinfjotla }
+    gripisspo:
+      title: { en: Gripisspo, pl: Gripisspo }
+    reginsmol:
+      title: { en: Reginsmol, pl: Reginsmol }
+    fafnismol:
+      title: { en: Fafnismol, pl: Fafnismol }
+    sigrdrifumol:
+      title: { en: Sigrdrifumol, pl: Sigrdrifumol }
+    brot-af-sigurtharkvithu:
+      title: { en: Brot af Sigurtharkvithu, pl: Brot af Sigurtharkvithu }
+    guthrunarkvitha-i:
+      title: { en: Guthrunarkvitha I, pl: Guthrunarkvitha I }
+    sigurtharkvitha-en-skamma:
+      title: { en: Sigurtharkvitha en Skamma, pl: Sigurtharkvitha en Skamma }
+    helreith-brynhildar:
+      title: { en: Helreith Brynhildar, pl: Helreith Brynhildar }
+    drap-niflunga:
+      title: { en: Drap Niflunga, pl: Drap Niflunga }
+    guthrunarkvitha-ii-en-forna:
+      title:
+        en: "Guthrunarkvitha II, en Forna"
+        pl: "Guthrunarkvitha II, en Forna"
+    guthrunarkvitha-iii:
+      title: { en: Guthrunarkvitha III, pl: Guthrunarkvitha III }
+    oddrunargratr:
+      title: { en: Oddrunargratr, pl: Oddrunargratr }
+    atlakvitha-en-gronlenzka:
+      title: { en: Atlakvitha en Grönlenzka, pl: Atlakvitha en Grönlenzka }
+    atlamol-en-gronlenzku:
+      title: { en: Atlamol en Grönlenzku, pl: Atlamol en Grönlenzku }
+    guthrunarhvot:
+      title: { en: Guthrunarhvot, pl: Guthrunarhvot }
+    hamthesmol:
+      title: { en: Hamthesmol, pl: Hamthesmol }
+  translator: Bellows
+
+# 16. Scheme confirmed for all six parts (checks/prose-edda.md): Anderson's
+# paragraph numbers, or the printed page where a part has none. The parts are
+# named as Anderson prints them; Polish names are an open point of the guide.
+prose-edda:
+  author: { en: Snorri Sturluson, pl: Snorri Sturluson }
+  title: { en: Prose Edda, pl: Edda prozaiczna }
+  works:
+    foreword:
+      title: { en: Foreword, pl: Przedmowa (Foreword) }
+    gylfe:
+      title: { en: The Fooling of Gylfe, pl: The Fooling of Gylfe }
+    afterword-gylfe:
+      title:
+        en: Afterword to the Fooling of Gylfe
+        pl: Afterword to the Fooling of Gylfe
+    brage:
+      title: { en: "Brage's Talk", pl: "Brage's Talk" }
+    afterword-brage:
+      title:
+        en: "Afterword to Brage's Talk"
+        pl: "Afterword to Brage's Talk"
+    poetical-diction:
+      title:
+        en: Extracts from the Poetical Diction
+        pl: Extracts from the Poetical Diction
+  translator: Anderson
+
+# 17. Scheme confirmed from the page images (checks/edda-lelewel.md): the
+# edition and the printed page. Each edition is a work, so the year stands
+# with the title. In the edition of 1828 poems V and VI are verse
+# translations by Kazimierz Brodziński, as their headings say; an entry
+# holds one name (see the note on translators above).
+edda-lelewel:
+  works:
+    ed-1807:
+      title: { en: Edda (1807), pl: Edda (1807) }
+    ed-1828:
+      title: { en: Edda (1828), pl: Edda (1828) }
+  translator: Lelewel
+
+# 18. Scheme confirmed (checks/saxo.md): book and printed page.
+saxo:
+  author: { en: Saxo Grammaticus, pl: Saxo Gramatyk }
+  title: { en: Danish History, pl: Gesta Danorum }
+  translator: Elton
+
+# 19. Scheme confirmed for the Ynglinga Saga, the one saga SOURCES.md names
+# (checks/heimskringla.md). The other fifteen sagas have no work id.
+heimskringla:
+  author: { en: Snorri Sturluson, pl: Snorri Sturluson }
+  title: { en: Heimskringla, pl: Heimskringla }
+  works:
+    ynglinga-saga:
+      title: { en: Ynglinga Saga, pl: Saga o Ynglingach }
+  translator: Laing
+
+# 20. Scheme confirmed: the volume and the printed page, or a part of the
+# volume's index (sources/PASSAGES.md). Draft 0.1 of the guide named the
+# editor first ("Evelyn-White, note on Hesiod, Theogony 454, p. N"). An entry
+# holds one author for the whole source, so the notes are named here by the
+# volume they stand in, as the passage schemes address them. See the open
+# points of the guide.
+edition-notes:
+  works:
+    hesiod-hymns:
+      title:
+        en: "Hesiod, the Homeric Hymns and Homerica (Evelyn-White)"
+        pl: "Hezjod, Hymny homeryckie i Homerica (Evelyn-White)"
+    iliad-1:
+      title: { en: "Iliad (Murray), vol. 1", pl: "Iliada (Murray), t. 1" }
+    iliad-2:
+      title: { en: "Iliad (Murray), vol. 2", pl: "Iliada (Murray), t. 2" }
+    iliada-1:
+      title:
+        en: "Iliada (Dmochowski), vol. 1"
+        pl: "Iliada (Dmochowski), t. 1"
+    iliada-2:
+      title:
+        en: "Iliada (Dmochowski), vol. 2"
+        pl: "Iliada (Dmochowski), t. 2"
+    iliada-3:
+      title:
+        en: "Iliada (Dmochowski), vol. 3"
+        pl: "Iliada (Dmochowski), t. 3"
+    odyssey-1:
+      title: { en: "Odyssey (Murray), vol. 1", pl: "Odyseja (Murray), t. 1" }
+    odyssey-2:
+      title: { en: "Odyssey (Murray), vol. 2", pl: "Odyseja (Murray), t. 2" }
+    odyseja:
+      title: { en: Odyseja (Siemieński), pl: Odyseja (Siemieński) }
+    apollodorus-1:
+      title:
+        en: "Apollodorus, The Library (Frazer), vol. 1"
+        pl: "Apollodoros, Biblioteka (Frazer), t. 1"
+    apollodorus-2:
+      title:
+        en: "Apollodorus, The Library (Frazer), vol. 2"
+        pl: "Apollodoros, Biblioteka (Frazer), t. 2"
+    aeneid-1:
+      title:
+        en: "Virgil (Fairclough), vol. 1"
+        pl: "Wergiliusz (Fairclough), t. 1"
+    aeneid-2:
+      title:
+        en: "Virgil (Fairclough), vol. 2"
+        pl: "Wergiliusz (Fairclough), t. 2"
+    eneida:
+      title:
+        en: Eneida (Dmochowski and Jakubowski)
+        pl: Eneida (Dmochowski i Jakubowski)
+    fasti-1:
+      title: { en: "Fasti (Frazer), vol. 1", pl: "Fasti (Frazer), t. 1" }
+    metamorphoses-1:
+      title:
+        en: "Metamorphoses (Miller), vol. 1"
+        pl: "Metamorfozy (Miller), t. 1"
+    metamorphoses-2:
+      title:
+        en: "Metamorphoses (Miller), vol. 2"
+        pl: "Metamorfozy (Miller), t. 2"
+    przemiany-1:
+      title:
+        en: "Przemiany (Kiciński), vol. 1"
+        pl: "Przemiany (Kiciński), t. 1"
+    przemiany-2:
+      title:
+        en: "Przemiany (Kiciński), vol. 2"
+        pl: "Przemiany (Kiciński), t. 2"
+    przemiany-3:
+      title:
+        en: "Przemiany (Kiciński), vol. 3"
+        pl: "Przemiany (Kiciński), t. 3"
+    livy-1:
+      title: { en: "Livy (Foster), vol. 1", pl: "Liwiusz (Foster), t. 1" }
+    plutarch-1:
+      title:
+        en: "Plutarch's Lives (Perrin), vol. 1"
+        pl: "Plutarch, Żywoty (Perrin), t. 1"
+    poetic-edda:
+      title: { en: The Poetic Edda (Bellows), pl: Edda poetycka (Bellows) }
+    prose-edda:
+      title: { en: The Younger Edda (Anderson), pl: Edda młodsza (Anderson) }
+    edda-lelewel-1807:
+      title: { en: "Edda (Lelewel, 1807)", pl: "Edda (Lelewel, 1807)" }
+    edda-lelewel-1828:
+      title: { en: "Edda (Lelewel, 1828)", pl: "Edda (Lelewel, 1828)" }
+    saxo:
+      title: { en: Saxo Grammaticus (Elton), pl: Saxo Grammaticus (Elton) }
+    heimskringla-1:
+      title:
+        en: "Heimskringla (Laing), vol. 1"
+        pl: "Heimskringla (Laing), t. 1"
+    heimskringla-2:
+      title:
+        en: "Heimskringla (Laing), vol. 2"
+        pl: "Heimskringla (Laing), t. 2"
+    heimskringla-3:
+      title:
+        en: "Heimskringla (Laing), vol. 3"
+        pl: "Heimskringla (Laing), t. 3"
+    smith-1:
+      title: { en: "Smith's Dictionary, vol. 1", pl: "Słownik Smitha, t. 1" }
+    smith-2:
+      title: { en: "Smith's Dictionary, vol. 2", pl: "Słownik Smitha, t. 2" }
+    smith-3:
+      title: { en: "Smith's Dictionary, vol. 3", pl: "Słownik Smitha, t. 3" }
+    bulfinch:
+      title:
+        en: The Age of Fable (Bulfinch)
+        pl: The Age of Fable (Bulfinch)
+    hyginus:
+      title: { en: Hygini Fabulae (Schmidt), pl: Hygini Fabulae (Schmidt) }
+    juengere-edda:
+      title:
+        en: Die jüngere Edda (Neckel and Niedner)
+        pl: Die jüngere Edda (Neckel i Niedner)
+
+# 21. Scheme confirmed (checks/smith.md): the headword. The full title, as
+# the title pages print it, in both languages. Draft 0.1 of the guide had the
+# short "Smith's Dictionary" in English: an open point of the guide.
+smith:
+  author: { en: Smith, pl: Smith }
+  title:
+    en: Dictionary of Greek and Roman Biography and Mythology
+    pl: Dictionary of Greek and Roman Biography and Mythology
+
+# 22. Scheme confirmed (checks/bulfinch.md): chapter and printed page.
+bulfinch:
+  author: { en: Bulfinch, pl: Bulfinch }
+  title: { en: The Age of Fable, pl: The Age of Fable }
+
+# 23. The scheme is PROVISIONAL (confirmed for the Latin pages of Przemiany
+# only). An original is cited as the translated work; its works here are the
+# works of the sources that print their original text. The author ("Hesiod,
+# Theogony …") and the note "Greek text" cannot be held by an entry: see the
+# open points of the guide.
+originals:
+  works:
+    theogony:
+      title: { en: Theogony, pl: Teogonia }
+    works-and-days:
+      title: { en: Works and Days, pl: Prace i dni }
+    iliad:
+      title: { en: Iliad, pl: Iliada }
+    odyssey:
+      title: { en: Odyssey, pl: Odyseja }
+    homeric-hymns:
+      title: { en: Homeric Hymns, pl: Hymny homeryckie }
+    library:
+      title: { en: The Library, pl: Biblioteka }
+    epitome:
+      title: { en: Epitome, pl: Epitome }
+    aeneid:
+      title: { en: Aeneid, pl: Eneida }
+    fasti:
+      title: { en: Fasti, pl: Fasti }
+    metamorphoses:
+      title: { en: Metamorphoses, pl: Metamorfozy }
+    przemiany:
+      title: { en: Przemiany, pl: Przemiany }
+    history:
+      title: { en: History of Rome, pl: Dzieje Rzymu }
+    preface:
+      title: { en: "History of Rome, Preface", pl: "Dzieje Rzymu, przedmowa" }
+    romulus:
+      title: { en: Romulus, pl: Romulus }
+    numa:
+      title: { en: Numa, pl: Numa }
+    theseus-romulus:
+      title:
+        en: Comparison of Theseus and Romulus
+        pl: Porównanie Tezeusza z Romulusem
+    lycurgus-numa:
+      title:
+        en: Comparison of Lycurgus and Numa
+        pl: Porównanie Likurga z Numą
+
+# 24. Scheme confirmed (checks/hyginus.md): the number of the fable and the
+# printed page of Schmidt's edition, because he prints the fables in an order
+# of his own. The genealogies that open the book carry no number and are a
+# work of their own, cited by printed page.
+hyginus:
+  author: { en: Hyginus, pl: Hyginus }
+  works:
+    fabulae:
+      title: { en: Fabulae, pl: Fabulae }
+    genealogies:
+      title:
+        en: "Fabulae, the opening genealogies"
+        pl: "Fabulae, genealogie otwierające"
+
+# 25. Scheme confirmed (checks/juengere-edda.md): part and chapter. The
+# parts have the titles the book prints, in German, in both languages of the
+# site: "Gylfis Betörung" (scan page 56) and "Die Dichtersprache" (scan page
+# 124). The stored text of the volume has no Old Norse title for them. The
+# ids of the works stay "gylfaginning" and "skaldskaparmal": they are the
+# addresses.
+juengere-edda:
+  author: { en: Snorri Sturluson, pl: Snorri Sturluson }
+  title: { en: Die jüngere Edda, pl: Die jüngere Edda }
+  works:
+    gylfaginning:
+      title: { en: Gylfis Betörung, pl: Gylfis Betörung }
+    skaldskaparmal:
+      title: { en: Die Dichtersprache, pl: Die Dichtersprache }

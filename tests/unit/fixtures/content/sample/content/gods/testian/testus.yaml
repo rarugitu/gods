@@ -1,0 +1,321 @@
+# Invented test page. Testus is not a god of any mythology, and the books
+# cited here do not exist.
+id: testus
+pantheon: testian
+type: god
+
+name:
+  en: Testus
+  pl: Testus
+original:
+  text: Τέστος
+  lang: grc
+otherNames:
+  - text: Testos
+    lang: en
+  - text: Probus
+    lang: la
+    cites:
+      - source: ballad
+        passage: { en: stanza 1, pl: strofa 1 }
+        volume: ballad-1
+        pages: [0]
+
+domains:
+  - domain: trials
+    cites:
+      - source: testament
+        work: trials
+        passage: "1"
+        volume: testament-1
+        pages: [1]
+        quotes:
+          - text: Testus was the first of the sample gods
+    check:
+      verdict: supported
+      date: 2026-12-23
+      fingerprint: sha256:c9532fabb4211dbf
+  - domain: lamps
+    cites:
+      - source: testament
+        work: trials
+        passage: "1"
+        volume: testament-1
+        pages: [1]
+        quotes:
+          - text: he kept the lamp of trials upon the Mock Mountain
+    check:
+      verdict: supported
+      date: 2026-12-23
+      fingerprint: sha256:dacf0bf5a237e250
+
+symbols:
+  - id: staff
+    name: { en: checkered staff, pl: laska w kratę }
+    cites:
+      - source: testament
+        work: trials
+        passage: "2"
+        volume: testament-1
+        pages: [2]
+        quotes:
+          - text: In his hand Testus bore a checkered staff.
+    check:
+      verdict: supported
+      date: 2026-12-23
+      fingerprint: sha256:071a918ad3e55e3a
+
+relatives:
+  - id: rel-testia
+    kind: sibling
+    name: { en: Testia, pl: Testia }
+    ref: testia
+    cites:
+      - source: testament
+        work: trials
+        passage: "1"
+        volume: testament-1
+        pages: [1]
+        quotes:
+          - text: Testia his sister counted the trials
+    check:
+      verdict: supported
+      date: 2026-12-23
+      fingerprint: sha256:89b57532d526cdbe
+  - id: rel-protos
+    kind: parent
+    name: { en: Protos, pl: Protos }
+    cites:
+      - source: testament
+        work: trials
+        passage: "1"
+        volume: testament-1
+        pages: [1]
+        quotes:
+          - text: Protos begat them both before the first trial was run.
+    check:
+      verdict: supported
+      date: 2026-12-23
+      fingerprint: sha256:3070caafc326518a
+  - id: rel-nulla
+    kind: parent
+    name: { en: Nulla, pl: Nulla }
+    ref: nulla
+    variant: mother-nulla
+    cites:
+      - source: handbook
+        passage: { en: entry "Testus", pl: hasło „Testus” }
+        volume: handbook-1
+        pages: [0]
+        quotes:
+          - text: Others make Nulla his mother.
+    check:
+      verdict: supported
+      date: 2026-12-23
+      fingerprint: sha256:a7187dd5e8d9dccc
+  - id: rel-mockish
+    kind: counterpart
+    name: { en: Testus, pl: Testus }
+    ref: mockish/testus
+    cites:
+      - source: handbook
+        passage: { en: entry "Testus", pl: hasło „Testus” }
+        volume: handbook-1
+        pages: [0]
+        quotes:
+          - text: The Mockish people called him by the same name.
+    check:
+      verdict: supported
+      date: 2026-12-23
+      fingerprint: sha256:9fba1d9544dfe0fb
+
+summary:
+  - id: s1
+    text:
+      en: Testus is the first of the sample gods and the keeper of the lamp of trials.
+      pl: Testus jest pierwszym z bogów prób i strażnikiem lampy prób.
+    cites:
+      - source: testament
+        work: trials
+        passage: "1"
+        volume: testament-1
+        pages: [1]
+        quotes:
+          - text: >-
+              Testus was the first of the sample gods, and he kept
+              the lamp of trials upon the Mock Mountain.
+            shown:
+              en: {}
+              pl:
+                text: Testus był pierwszym z bogów prób i strzegł lampy prób na Górze Atrap.
+                ours: true
+      - source: ballad
+        passage: { en: stanza 1, pl: strofa 1 }
+        volume: ballad-1
+        pages: [0]
+        quotes:
+          - text: Probus, pierwszy z bogow prob, strzegł lampy
+            shown:
+              pl:
+                text: "[Testus], pierwszy z bogów prób, strzegł lampy"
+    check:
+      verdict: supported
+      date: 2026-12-23
+      fingerprint: sha256:1d994e1ba804639f
+  - id: s2
+    text:
+      en: He keeps the lamp on the [[glossary:mock-mountain|Mock Mountain]], and his sister [[testia|Testia]] counts the trials.
+      pl: Strzeże lampy na [[glossary:mock-mountain|Górze Atrap]], a jego siostra [[testia|Testia]] liczy próby.
+    cites:
+      - source: testament
+        work: trials
+        passage: "1"
+        volume: testament-1
+        pages: [1]
+        quotes:
+          - text: Testia his sister counted the trials, and none was lost.
+    check:
+      verdict: partly
+      note: The passage says that she counted the trials, not that she still does.
+      date: 2026-12-23
+      fingerprint: sha256:9f74222bd7892ef0
+    flags:
+      - note: Is the present tense acceptable here?
+        by: checker
+        date: 2026-12-23
+        status: resolved
+        answer: Yes, summaries are written in the present tense.
+  - id: s3
+    text:
+      en: A Latin fragment calls the lamp {{la|lucerna}}.
+      pl: Łaciński fragment nazywa lampę {{la|lucerna}}.
+    cites:
+      - source: fragmenta
+        passage: "1"
+        volume: fragmenta-1
+        pages: [0]
+        quotes:
+          - text: Testus lucernam custodit in monte ficto.
+            shown:
+              en:
+                text: Testus keeps the lamp on the feigned mountain.
+                ours: true
+              pl:
+                text: Testus strzeże lampy na zmyślonej górze.
+                ours: true
+    check:
+      verdict: supported
+      date: 2026-12-23
+      fingerprint: sha256:b13e6da3a4be6364
+  - id: s4
+    text:
+      en: "The Mockish people knew him too: see [[mockish/testus|the Mockish Testus]]."
+      pl: "Znał go także lud atrap: zobacz [[mockish/testus|Testusa atrapowego]]."
+    exempt: Navigation. The pairing itself is cited under the relatives.
+
+myths:
+  - id: relighting
+    title: { en: The relighting of the lamp, pl: Ponowne zapalenie lampy }
+    claims:
+      - id: m1
+        text:
+          en: When the lamp went out, Testus lit it again from a green spark.
+          pl: Gdy lampa zgasła, Testus zapalił ją ponownie od zielonej iskry.
+        cites:
+          - source: testament
+            work: lamps
+            passage: "1–2"
+            volume: testament-1
+            pages: [3]
+            quotes:
+              - text: When the lamp went out, Testus lit it again from a green spark,
+                page: 3
+        check:
+          verdict: supported
+          date: 2026-12-23
+          fingerprint: sha256:d30b7915c19ce0e1
+      - id: m2
+        text:
+          en: Then the trials began anew, as *The Lamps* tells.
+          pl: Wtedy próby zaczęły się na nowo, jak opowiadają *Lampy*.
+        cites:
+          - source: testament
+            work: lamps
+            passage: "2"
+            volume: testament-1
+            pages: [3]
+            quotes:
+              - text: and the trials began anew.
+        check:
+          verdict: supported
+          date: 2026-12-23
+          fingerprint: sha256:ee419e08483cb3c3
+
+variants:
+  - id: keeper-testia
+    of: s1
+    title: { en: Testia as the keeper, pl: Testia jako strażniczka }
+    claims:
+      - id: v1
+        text:
+          en: A later handbook says that the lamp was kept by [[testia|Testia]], not by Testus.
+          pl: Późniejsze opracowanie podaje, że lampy strzegła [[testia|Testia]], a nie Testus.
+        cites:
+          - source: handbook
+            passage: { en: entry "Testus", pl: hasło „Testus” }
+            volume: handbook-1
+            pages: [0]
+            quotes:
+              - text: Some say that the lamp was kept not by Testus but by Testia.
+        check:
+          verdict: supported
+          date: 2026-12-23
+          fingerprint: sha256:c7ef13ff0b98af4b
+  - id: mother-nulla
+    of: rel-protos
+    claims:
+      - id: v2
+        text:
+          en: The same handbook makes [[nulla|Nulla]] his mother.
+          pl: To samo opracowanie czyni jego matką [[nulla|Nullę]].
+        cites:
+          - source: handbook
+            passage: { en: entry "Testus", pl: hasło „Testus” }
+            volume: handbook-1
+            pages: [0]
+            quotes:
+              - text: Others make Nulla his mother.
+        check:
+          verdict: supported
+          date: 2026-12-23
+          fingerprint: sha256:ef304370a02e16dd
+
+sections:
+  - kind: rites
+    claims:
+      - id: r1
+        text:
+          en: On the first day of every week the Testians cleaned the lamp.
+          pl: Pierwszego dnia każdego tygodnia Testyjczycy czyścili lampę.
+        cites:
+          - source: testament
+            work: lamps
+            passage: "3"
+            volume: testament-1
+            pages: [3]
+            quotes:
+              - text: On the first day of every week the Testians cleaned the lamp.
+        check:
+          verdict: supported
+          date: 2026-12-23
+          fingerprint: sha256:ed0256d030881fb7
+
+image: testus-statue
+
+approvals:
+  en:
+    date: 2026-12-23
+    fingerprint: sha256:3a04afbb1db02ffc058d8bba219be604e823ee12bf6409672d6a6f5eb9dd49aa
+  pl:
+    date: 2026-12-23
+    fingerprint: sha256:d63437273007549f3199c38cf6fd5df6aef24e94789f38911b57ad0da865f987

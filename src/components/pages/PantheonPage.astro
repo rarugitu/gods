@@ -1,0 +1,50 @@
+---
+// A pantheon: its introduction when it may be shown, and the list of its
+// pages. The public site has no empty list: a pantheon whose introduction
+// alone is public shows the introduction. The draft preview points an empty
+// list out.
+import Blocks from "../Blocks.astro";
+import Content from "./Content.astro";
+import { viewOptions } from "../../lib/content.ts";
+import { textsFor } from "../../lib/i18n-texts.ts";
+import type { SitePage } from "../../lib/pages.ts";
+import { build, href, languageOf } from "../../lib/site.ts";
+import { listedPages, plainView } from "../../lib/views.ts";
+
+interface Props {
+  page: Extract<SitePage, { kind: "pantheon" }>;
+}
+
+const { page } = Astro.props;
+const language = languageOf(page.lang);
+const texts = textsFor(language);
+const options = viewOptions(page.lang);
+const intro = plainView(page.intro, options);
+const list = listedPages(page.pages, options);
+const title = page.pantheon.mythology[page.lang] ?? page.pantheon.id;
+---
+
+<Content page={page} title={title} drafts={intro?.drafts} notes={intro?.notes}>
+  <h1>{title}</h1>
+  {intro !== null && <Blocks blocks={intro.blocks} language={language} />}
+  {(list.length > 0 || build.state === "draft") && (
+    <h2>{page.pantheon.gods[page.lang]}</h2>
+  )}
+  {list.length > 0 ? (
+    <ul class="link-list">
+      {list.map((item) => (
+        <li>
+          <a href={href(item.path)}>{item.name}</a>
+          {item.group && <span class="muted"> ({texts.page.group})</span>}
+          {item.draft && <span class="draft-mark"> {texts.draft.label}</span>}
+        </li>
+      ))}
+    </ul>
+  ) : (
+    build.state === "draft" && (
+      <p class="draft-mark" data-missing-part>
+        {texts.page.missing}
+      </p>
+    )
+  )}
+</Content>

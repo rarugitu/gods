@@ -1,0 +1,56 @@
+---
+// The bare address. Without scripts it lists the languages. With scripts, a
+// small script of the site's own sends the browser to its preferred language,
+// or to the default language when none fits. The script gets the addresses
+// from its `data-` attributes, so it holds no address and no language itself.
+import Base from "../layouts/Base.astro";
+import { textsFor } from "../lib/i18n-texts.ts";
+import {
+  build,
+  defaultLanguage,
+  href,
+  languages,
+  localizedPath,
+} from "../lib/site.ts";
+
+const texts = textsFor(defaultLanguage);
+// Only the site before its release says that it is still to come.
+const description =
+  build.state === "coming-soon"
+    ? texts.comingSoon.description
+    : texts.comingSoon.tagline;
+const addresses = Object.fromEntries(
+  languages.map((language) => [
+    language.code,
+    href(localizedPath(language, "/")),
+  ]),
+);
+---
+
+<Base
+  language={defaultLanguage}
+  title={texts.siteName}
+  description={description}
+  path="/"
+>
+  <script
+    is:inline
+    slot="head"
+    src={href("/scripts/language-redirect.js")}
+    data-languages={JSON.stringify(addresses)}
+    data-default={defaultLanguage.code}
+  ></script>
+  <div class="notice">
+    <h1>{texts.siteName}</h1>
+    <ul class="language-list">
+      {languages.map((language) => (
+        <li lang={language.code}>
+          <a href={href(localizedPath(language, "/"))} hreflang={language.code}>
+            {language.name}
+          </a>
+          <p class="muted">{textsFor(language).comingSoon.tagline}</p>
+        </li>
+      ))}
+    </ul>
+  </div>
+</Base>

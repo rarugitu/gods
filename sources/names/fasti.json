@@ -1,0 +1,698 @@
+{
+  "format": 1,
+  "source": "fasti",
+  "languages": [
+    "en"
+  ],
+  "note": "Frazer's translation of 1929, volume 1 (text and translation of the six books). The Latin stands on the even scan pages and the translation on the odd ones; the critical notes at the foot of the Latin pages are in Latin and English, and on nine pages they make the page count as mixed, so those nine Latin pages are cut out. Frazer keeps the Latin names of the gods and the English names of the months (January, March, June), so a god's name is never a month here; he often adds the Latin by-name in brackets, as in \"Marching God (Gradivus)\". The running heads of the translation pages (in capitals, such as \"THE TEMPLE OF VESTA\") are matched too; they served as pointers for the check, and each such page was then read for the name in its own lines. The volume has no index of names (the commentary and the indices are in volumes 2 to 5, which are not stored).",
+  "volumes": [
+    {
+      "id": "fasti-1",
+      "content": "notes",
+      "pages": [
+        1,
+        38
+      ],
+      "note": "Title pages, the preface (on the poem and its manuscripts) and the contents."
+    },
+    {
+      "id": "fasti-1",
+      "content": "text",
+      "pages": [
+        39,
+        85
+      ],
+      "note": "Books 1 to 6. The Latin pages 86, 104, 200, 306, 356, 364, 386 and 394, which are tagged as mixed, are left out; the translation is on the odd pages."
+    },
+    {
+      "id": "fasti-1",
+      "content": "text",
+      "pages": [
+        87,
+        103
+      ]
+    },
+    {
+      "id": "fasti-1",
+      "content": "text",
+      "pages": [
+        105,
+        199
+      ]
+    },
+    {
+      "id": "fasti-1",
+      "content": "text",
+      "pages": [
+        201,
+        305
+      ]
+    },
+    {
+      "id": "fasti-1",
+      "content": "text",
+      "pages": [
+        307,
+        355
+      ]
+    },
+    {
+      "id": "fasti-1",
+      "content": "text",
+      "pages": [
+        357,
+        363
+      ]
+    },
+    {
+      "id": "fasti-1",
+      "content": "text",
+      "pages": [
+        365,
+        385
+      ]
+    },
+    {
+      "id": "fasti-1",
+      "content": "text",
+      "pages": [
+        387,
+        393
+      ]
+    },
+    {
+      "id": "fasti-1",
+      "content": "text",
+      "pages": [
+        395,
+        395
+      ]
+    }
+  ],
+  "gods": {
+    "roman/jupiter": {
+      "forms": [
+        {
+          "form": "Jupiter"
+        },
+        {
+          "form": "Jove",
+          "tolerant": false
+        },
+        {
+          "form": "Stygian Jove",
+          "kind": "epithet",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "Not Jupiter: the king of the dead, whose palace Mercury has often seen (book 5, the Lemuria)."
+        },
+        {
+          "form": "Thunderer",
+          "kind": "epithet",
+          "note": "\"The Thunderer's fane upon the Capitol\"; Juno is \"the consort of the Thunderer\"."
+        },
+        {
+          "form": "Elicius",
+          "kind": "epithet",
+          "note": "Book 3: Numa draws Jupiter from the sky, \"whence later generations to this day celebrate thee by the name of Elicius\"."
+        },
+        {
+          "form": "Vedjovis",
+          "flags": [
+            "unsure"
+          ],
+          "note": "Book 3, the Nones of March: Ovid explains the name as \"the little Jupiter\" and says the image is the young Jove; whether Vedjovis is Jupiter or a god of his own the page leaves as a question."
+        },
+        {
+          "form": "father of the gods",
+          "kind": "epithet",
+          "note": "Book 3: he scatters red lightnings before Numa."
+        },
+        {
+          "form": "father of the high gods",
+          "kind": "epithet",
+          "note": "Book 3: Numa's prayer, \"King and father of the high gods\"."
+        },
+        {
+          "form": "king of heaven",
+          "kind": "epithet",
+          "note": "Book 4: Ceres to Jupiter, \"while thou art sceptered king of heaven\"."
+        },
+        {
+          "form": "supreme god",
+          "kind": "epithet",
+          "note": "Book 2: Juturna shuns \"that union with the supreme god\"."
+        },
+        {
+          "form": "Zeus",
+          "note": "Only in a critical note of book 5: \"given by Jupiter (Zeus) at Dodona\"."
+        }
+      ],
+      "known": [
+        {
+          "volume": "fasti-1",
+          "page": 361,
+          "how": "The running head of the translation page, \"ALTAR OF BAKER JUPITER\"; Jupiter three times in the lines."
+        },
+        {
+          "volume": "fasti-1",
+          "page": 393,
+          "how": "The running head of the translation page, \"TEMPLE OF JUPITER STATOR\"; \"the temple of Jupiter Stator\" in the lines."
+        },
+        {
+          "volume": "fasti-1",
+          "page": 257,
+          "how": "The running head of the translation page, \"CERES AND JUPITER\"; in the lines he is Jove, \"the Thunderer\" and \"king of heaven\"."
+        }
+      ],
+      "sample": {
+        "seed": 7,
+        "drawn": 5,
+        "confirmed": 5,
+        "note": "The 45 hits of the tolerant search for \"Jove\" are the common word \"love\" or readings in the critical notes; none of those read is the god."
+      }
+    },
+    "roman/juno": {
+      "forms": [
+        {
+          "form": "Juno"
+        },
+        {
+          "form": "Saturn's daughter",
+          "kind": "epithet",
+          "note": "Book 2: \"Saturn's daughter frets\" at Callisto in the sky."
+        },
+        {
+          "form": "Saturn's envious daughter",
+          "kind": "epithet",
+          "note": "Book 1: she takes the bars from the gate against the Sabines."
+        },
+        {
+          "form": "daughter of Saturn",
+          "kind": "epithet",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "Juno in book 5 (Flora and the birth of Mars) and book 6 (Ino); but \"the virgin daughter of Saturn\" in book 6 (the altar of Baker Jupiter) is Vesta."
+        },
+        {
+          "form": "consort of the Thunderer",
+          "kind": "epithet",
+          "note": "Book 6: Juno of herself."
+        },
+        {
+          "form": "Lucina",
+          "kind": "epithet",
+          "note": "The goddess of birth; in book 6 Juno says \"and I be called Lucina\"."
+        },
+        {
+          "form": "Moneta",
+          "kind": "epithet",
+          "note": "\"Juno Moneta\" (book 6) and \"high Moneta\" (book 1)."
+        },
+        {
+          "form": "Sospita",
+          "kind": "epithet",
+          "note": "\"Saviour (Sospita) Juno\", book 2, and the preface."
+        }
+      ],
+      "ocr": {
+        "Sospzta": "Sospita"
+      },
+      "known": [
+        {
+          "volume": "fasti-1",
+          "page": 95,
+          "how": "The running head of the translation page, \"SAVIOUR JUNO\"; in the lines \"Saviour (Sospita) Juno\"."
+        },
+        {
+          "volume": "fasti-1",
+          "page": 341,
+          "how": "The running head of the translation page, \"JUNE AND JUNO\"; Juno speaks and is named."
+        },
+        {
+          "volume": "fasti-1",
+          "page": 349,
+          "how": "The running head of the translation page, \"THE TEMPLE OF JUNO MONETA\"; \"the temple of Juno Moneta\" in the lines."
+        }
+      ]
+    },
+    "roman/neptune": {
+      "forms": [
+        {
+          "form": "Neptune",
+          "note": "Once in the poem: the Pleiads Alcyone and Celaeno lay with Neptune (book 4)."
+        },
+        {
+          "form": "Neptunian",
+          "kind": "epithet",
+          "note": "\"Neptunian Pergamum\", book 1: Troy, whose walls he built."
+        },
+        {
+          "form": "god of the sea",
+          "kind": "epithet",
+          "note": "Book 5: at the table of Hyrieus \"the god of the sea received the first cup\"; he is \"Jupiter, and his brother who reigns in the deep sea\" there and is not named."
+        }
+      ],
+      "sample": {
+        "seed": 0,
+        "drawn": 3,
+        "confirmed": 3,
+        "note": "There are only three hits and all were read: \"Neptune\" (book 4, the Pleiads), \"Neptunian Pergamum\" (book 1) and \"the god of the sea\" (book 5, Hyrieus)."
+      }
+    },
+    "roman/ceres": {
+      "forms": [
+        {
+          "form": "Ceres"
+        },
+        {
+          "form": "Corn goddess",
+          "kind": "epithet",
+          "note": "Book 6: the besieged Romans throw down \"the gifts of the Corn-goddess\", the loaves."
+        }
+      ],
+      "known": [
+        {
+          "volume": "fasti-1",
+          "page": 243,
+          "how": "The running head of the translation page, \"THE GAMES OF CERES\"."
+        },
+        {
+          "volume": "fasti-1",
+          "page": 249,
+          "how": "The running head of the translation page, \"THE WANDERINGS OF CERES\"; \"Ceres was startled by the loud lament\"."
+        },
+        {
+          "volume": "fasti-1",
+          "page": 255,
+          "how": "The running head of the translation page, \"CERES AND TRIPTOLEMUS\"."
+        }
+      ]
+    },
+    "roman/minerva": {
+      "forms": [
+        {
+          "form": "Minerva"
+        },
+        {
+          "form": "Pallas",
+          "note": "Always the goddess in this book (\"Pallas' bird\", \"the image of Pallas\")."
+        },
+        {
+          "form": "Tritonia",
+          "kind": "epithet",
+          "note": "Book 6: she explains the Lesser Quinquatrus."
+        },
+        {
+          "form": "Capta",
+          "kind": "epithet",
+          "note": "\"Minerva Capta\", her small shrine on the Caelian (book 3)."
+        },
+        {
+          "form": "warlike goddess",
+          "kind": "epithet",
+          "note": "Book 3: the Quinquatrus, \"the warlike goddess delights in drawn swords\"."
+        }
+      ],
+      "known": [
+        {
+          "volume": "fasti-1",
+          "page": 199,
+          "how": "The running head of the translation page, \"MARS AND MINERVA\"; \"the armed goddess Minerva\"."
+        },
+        {
+          "volume": "fasti-1",
+          "page": 207,
+          "how": "The running head of the translation page, \"FESTIVAL OF MINERVA\"; \"because Minerva was born on that day\"."
+        },
+        {
+          "volume": "fasti-1",
+          "page": 209,
+          "how": "The running head of the translation page, \"MINERVA CAPTA\"; Pallas five times, \"Minerva Capta\"."
+        }
+      ]
+    },
+    "roman/apollo": {
+      "forms": [
+        {
+          "form": "Phoebus",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "About one hit in three is only the sun in the sky (\"Phoebus had already unyoked his spent steeds\", \"when Phoebus shall have repeated his rising\"); the rest is the god of the oracle, the lyre and the raven."
+        },
+        {
+          "form": "Apollo",
+          "note": "Once: \"Apollo's laurel\" (book 6)."
+        },
+        {
+          "form": "Clarian god",
+          "kind": "epithet",
+          "note": "Book 1, the dedication: the poem trembles \"as if sent to the Clarian god to read\"."
+        },
+        {
+          "form": "Delphic god",
+          "kind": "epithet",
+          "note": "Book 3: the oracle about the dearth (Phrixus and Helle)."
+        },
+        {
+          "form": "Paean",
+          "kind": "epithet",
+          "note": "Book 4: \"Paean was consulted\" about the Great Mother."
+        },
+        {
+          "form": "Smintheus",
+          "kind": "epithet",
+          "note": "Book 6: \"Smintheus was consulted\" about the Palladium."
+        },
+        {
+          "form": "god of prophecy",
+          "kind": "epithet",
+          "note": "Book 2: Phoebus of himself, to the raven."
+        }
+      ],
+      "sample": {
+        "seed": 0,
+        "drawn": 28,
+        "confirmed": 20,
+        "note": "All 28 hits were read. \"Phoebus\" is the god in 14 of its 22 hits and only the sun in 8 (scan pp. 51, 81, 177, 265, 287, 313, 333, 351); the six other forms are the god each time."
+      }
+    },
+    "roman/diana": {
+      "forms": [
+        {
+          "form": "Diana"
+        },
+        {
+          "form": "Cynthia",
+          "kind": "epithet",
+          "note": "Book 2: she listens to Arion \"as if the notes had been struck by her brother\"; Callisto's vow."
+        },
+        {
+          "form": "Phoebe",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "Diana the huntress in book 2 (Callisto) and book 5 (\"Phoebe's altar\"); the moon in book 6; in book 5 also a mortal, the daughter of Leucippus whom the Twins carried away."
+        },
+        {
+          "form": "Delian goddess",
+          "kind": "epithet",
+          "note": "Book 5: she takes Orion as her companion."
+        },
+        {
+          "form": "Hecate",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "Once, book 1: \"Hecate's faces turned in three directions\" at the crossroads. The page does not call her Diana; another page speaks of \"the triple Diana\"."
+        }
+      ],
+      "sample": {
+        "seed": 7,
+        "drawn": 5,
+        "confirmed": 5,
+        "note": "The six flagged hits were read as well: \"Phoebe\" is Diana on scan pp. 101 and 307, the moon on p. 353 and a mortal twice on p. 333; \"Hecate\" on p. 49 stands for the goddess of the crossroads."
+      }
+    },
+    "roman/mars": {
+      "forms": [
+        {
+          "form": "Mars",
+          "note": "Also in \"the Field of Mars\" and \"the month of Mars\"."
+        },
+        {
+          "form": "Mavors"
+        },
+        {
+          "form": "Gradivus",
+          "kind": "epithet",
+          "note": "Always in brackets after its translation: \"Marching God (Gradivus)\"."
+        },
+        {
+          "form": "Marching God",
+          "kind": "epithet",
+          "note": "Frazer's translation of Gradivus."
+        },
+        {
+          "form": "Avenger",
+          "kind": "epithet",
+          "note": "Book 5: the temple of Mars the Avenger in the forum of Augustus."
+        },
+        {
+          "form": "god of war",
+          "kind": "epithet",
+          "note": "Book 3: Mars of himself."
+        },
+        {
+          "form": "god of arms",
+          "kind": "epithet",
+          "note": "Book 5: he surveys his temple."
+        },
+        {
+          "form": "lord of arms",
+          "kind": "epithet",
+          "note": "Book 2: \"the father, lord of arms\" asks Jupiter for Romulus."
+        }
+      ],
+      "known": [
+        {
+          "volume": "fasti-1",
+          "page": 157,
+          "how": "The running head of the translation page, \"MARCH THE MONTH OF MARS\"; Mars four times in the lines."
+        },
+        {
+          "volume": "fasti-1",
+          "page": 323,
+          "how": "The running head of the translation page, \"TEMPLE OF MARS THE AVENGER\"; Mars, \"the Avenger\", \"the Marching God\", \"the god of arms\"."
+        },
+        {
+          "volume": "fasti-1",
+          "page": 149,
+          "how": "The running head of the translation page, \"THE COMING OF MARS\"; in the lines only \"Thou Marching God (Gradivus)\"."
+        }
+      ],
+      "sample": {
+        "seed": 7,
+        "drawn": 5,
+        "confirmed": 5,
+        "note": "One of the five is a running head."
+      }
+    },
+    "roman/venus": {
+      "forms": [
+        {
+          "form": "Venus"
+        },
+        {
+          "form": "Cytherea",
+          "kind": "epithet",
+          "note": "Book 4: she bids the day go faster."
+        },
+        {
+          "form": "Mother of the Twin Loves",
+          "kind": "epithet",
+          "note": "Book 4, the opening prayer."
+        },
+        {
+          "form": "Idalian",
+          "kind": "epithet",
+          "note": "Book 1: the dove \"is often burned upon Idalian hearths\"; the goddess is not named on the page."
+        }
+      ],
+      "known": [
+        {
+          "volume": "fasti-1",
+          "page": 223,
+          "how": "The running head of the translation page, \"APRIL NAMED AFTER VENUS\"."
+        },
+        {
+          "volume": "fasti-1",
+          "page": 225,
+          "how": "The running head of the translation page, \"THE WORSHIP OF VENUS\"."
+        },
+        {
+          "volume": "fasti-1",
+          "page": 227,
+          "how": "The running head of the translation page, \"VENUS CHANGER OF THE HEART\"."
+        }
+      ]
+    },
+    "roman/vulcan": {
+      "forms": [
+        {
+          "form": "Vulcan"
+        },
+        {
+          "form": "Mulciber"
+        }
+      ],
+      "sample": {
+        "seed": 0,
+        "drawn": 6,
+        "confirmed": 6,
+        "note": "There are only six hits and all were read: Vulcan in books 3 (twice), 5 (the Tubilustria) and 6 (the father of Servius Tullius), Mulciber in books 1 (the father of Cacus) and 6."
+      }
+    },
+    "roman/mercury": {
+      "forms": [
+        {
+          "form": "Mercury"
+        },
+        {
+          "form": "Herald God",
+          "kind": "epithet",
+          "note": "Book 4: he is sent to the underworld for Proserpine."
+        },
+        {
+          "form": "Bearer of the Herald's Staff",
+          "kind": "epithet",
+          "note": "Book 5: \"the Bearer of the Herald's Staff (Caducifer) was come\"."
+        },
+        {
+          "form": "Son of the Pleiad",
+          "kind": "epithet",
+          "note": "Book 5: the poet calls on him to explain the Lemuria."
+        },
+        {
+          "form": "grandson of Atlas",
+          "kind": "epithet",
+          "note": "Book 5, the Ides of May: \"thou famed grandson of Atlas\"."
+        },
+        {
+          "form": "wing footed god",
+          "kind": "epithet",
+          "note": "Book 5: Evander brings the rites \"of the wing-footed god\"."
+        }
+      ],
+      "known": [
+        {
+          "volume": "fasti-1",
+          "page": 331,
+          "how": "The running head of the translation page, \"TEMPLE AND WATER OF MERCURY\"; \"a water of Mercury near the Capene Gate\", \"thou famed grandson of Atlas\"."
+        }
+      ],
+      "sample": {
+        "seed": 0,
+        "drawn": 10,
+        "confirmed": 10,
+        "note": "All ten hits were read."
+      }
+    },
+    "roman/vesta": {
+      "forms": [
+        {
+          "form": "Vesta",
+          "note": "The goddess, her fire and her temple; \"Vestal\" is another word and is not matched."
+        },
+        {
+          "form": "Guardian of Fire",
+          "kind": "epithet",
+          "note": "Book 6: \"the goddess, Guardian of Fire, was received in her temple\"."
+        },
+        {
+          "form": "mistress of hearths",
+          "kind": "epithet",
+          "note": "Book 6: the baker honours \"the hearth and the mistress of hearths\"."
+        },
+        {
+          "form": "daughter of Saturn",
+          "kind": "epithet",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "Vesta once: \"the virgin daughter of Saturn assented to her brother's command\" (book 6). Elsewhere Juno."
+        }
+      ],
+      "known": [
+        {
+          "volume": "fasti-1",
+          "page": 283,
+          "how": "The running head of the translation page, \"VESTA ON THE PALATINE\"; \"O Vesta, take thy day!\"."
+        },
+        {
+          "volume": "fasti-1",
+          "page": 355,
+          "how": "The running head of the translation page, \"THE TEMPLE OF VESTA\"."
+        },
+        {
+          "volume": "fasti-1",
+          "page": 387,
+          "how": "The running head of the translation page, \"VESTA'S TEMPLE CLEANSED\"."
+        }
+      ]
+    },
+    "roman/janus": {
+      "forms": [
+        {
+          "form": "Janus"
+        },
+        {
+          "form": "Patulcius",
+          "kind": "epithet",
+          "note": "Book 1: \"on his sacrificial lips I'm now Patulcius and now Clusius called\"."
+        },
+        {
+          "form": "Clusius",
+          "kind": "epithet",
+          "note": "See Patulcius."
+        }
+      ],
+      "known": [
+        {
+          "volume": "fasti-1",
+          "page": 47,
+          "how": "The running head of the translation page, \"THE NATURE OF JANUS\"; in the lines: \"sacred Janus, in his two-headed shape\"."
+        },
+        {
+          "volume": "fasti-1",
+          "page": 57,
+          "how": "The running head of the translation page, \"THE GATES OF JANUS SHUT\"; in the lines: Janus of his gate."
+        }
+      ]
+    },
+    "roman/saturn": {
+      "forms": [
+        {
+          "form": "Saturn",
+          "note": "\"Saturnia\" and \"Saturnian\" are the land and its people here and are not recorded."
+        },
+        {
+          "form": "sickle bearing god",
+          "kind": "epithet",
+          "note": "Book 1: \"in a ship the sickle-bearing god came to the Tuscan river\"."
+        }
+      ],
+      "sample": {
+        "seed": 7,
+        "drawn": 5,
+        "confirmed": 5,
+        "note": "Two of the five are the father named in a by-name of his daughters (\"Saturn's daughter\" for Juno, \"the virgin daughter of Saturn\" for Vesta); the search counts such a hit for Saturn too."
+      }
+    }
+  },
+  "probes": [
+    {
+      "volume": "fasti-1",
+      "page": 55,
+      "result": "Read in full (running head \"THE REIGN OF JANUS\"). Janus speaks in the first person and is not named in the lines; the search finds the page for him only by the running head. Saturn and Jupiter found. Missed at first: \"the sickle-bearing god\" (Saturn); added. Not searched: \"the stranger god\" (Saturn here, Caesar on another page)."
+    },
+    {
+      "volume": "fasti-1",
+      "page": 259,
+      "result": "Read in full (book 4, the end of the tale of Ceres; the Ides of April). Jupiter and Ceres found. Missed at first: \"the Herald God\" (Mercury); added. Not searched: \"another owns the waters\" (Neptune). One false hit: \"love\"."
+    },
+    {
+      "volume": "fasti-1",
+      "page": 319,
+      "result": "Read in full (book 5, Hyrieus and Orion). Jupiter and Mercury found. Neptune is \"his brother who reigns in the deep sea\" and then \"the god of the sea\"; the second was missed at first and added, the first is not searched."
+    },
+    {
+      "volume": "fasti-1",
+      "page": 385,
+      "result": "Read in full (running head \"MINERVA AND THE FLUTE\"). Minerva speaks in the first person and is not named in the lines; the page is found for her only by the running head. Phoebus (the god, with Marsyas) found."
+    }
+  ]
+}

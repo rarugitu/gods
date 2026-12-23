@@ -1,0 +1,26 @@
+# Invented test page.
+id: about
+place: page
+subject: site
+title:
+  en: About this fixture
+  pl: O tej próbce
+body:
+  - type: paragraph
+    claims:
+      - id: a1
+        text:
+          en: Every sentence here is invented for the tests; see [[https://example.org/fixtures|the fixture notes]].
+          pl: Każde zdanie zostało tu zmyślone na potrzeby testów; zobacz [[https://example.org/fixtures|uwagi o próbkach]].
+      - id: a2
+        text:
+          en: A page that is planned but not written, such as [[page:privacy|the privacy note]], shows as plain words.
+          pl: Strona zaplanowana, lecz jeszcze nienapisana, jak [[page:privacy|nota o prywatności]], jest zwykłym tekstem.
+
+approvals:
+  en:
+    date: 2026-12-23
+    fingerprint: sha256:39466690d83e1d8d0aefde54d410a9e40e114711f2e6da3480073d883db5ad8e
+  pl:
+    date: 2026-12-23
+    fingerprint: sha256:24590078cde3f4f7b2647e86dd5bf45173c8d3708519126568cbab0e81a09fe7

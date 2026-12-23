@@ -1,0 +1,8 @@
+@import "https://fonts.example.net/serif.css";
+@font-face {
+  font-family: "Borrowed";
+  src: url(https://fonts.example.net/serif.woff2) format("woff2");
+}
+.hero {
+  background-image: image-set("https://images.example.net/hero.png" 1x);
+}

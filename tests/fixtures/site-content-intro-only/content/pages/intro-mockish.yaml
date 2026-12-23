@@ -1,0 +1,26 @@
+# Invented test page: the introduction to a pantheon none of whose pages is
+# public. It is approved in every language, so after the release the
+# pantheon has a public page that is this introduction alone.
+id: intro-mockish
+place: pantheon
+pantheon: mockish
+subject: mythology
+title:
+  en: Mockish mythology
+  pl: Mitologia atrapowa
+body:
+  - type: paragraph
+    claims:
+      - id: i1
+        text:
+          en: An approved introduction to a pantheon none of whose pages is ready.
+          pl: Zatwierdzony wstęp do panteonu, w którym żadna strona nie jest gotowa.
+        exempt: A sentence about the fixture itself.
+
+approvals:
+  en:
+    date: 2026-12-23
+    fingerprint: sha256:50427db42602afb3b823a9ced7479aa6f3b8cf39b5498f6c667ab33c5b9258e7
+  pl:
+    date: 2026-12-23
+    fingerprint: sha256:ea5b0554320e43bf6c2410bd4ebfa8a1734aaf17eaa0165e48c22b23f3cd4a8e

@@ -1,0 +1,56 @@
+// `npm run check`: every check of the repository, in order. The same command
+// runs locally and on GitHub.
+//
+//   node tools/check.ts                  run every step, then print a summary
+//   node tools/check.ts --only lint      run one step (may be repeated)
+//   node tools/check.ts --list           print the steps and their commands
+//
+// To add a check, add one line to STEPS. A step passes when its command exits
+// with 0. `needs` names the earlier step (or steps) whose output the step
+// reads; when one of them fails, the step is skipped and counts as not passed.
+
+import { main } from "./check/runner.ts";
+import type { Step } from "./check/runner.ts";
+
+export const STEPS: readonly Step[] = [
+  { name: "format", command: "npm run --silent format:check" },
+  { name: "lint", command: "npm run --silent lint" },
+  { name: "types", command: "npm run --silent typecheck" },
+  { name: "unit", command: "npm run --silent test:unit" },
+  // The repository's own books and pages: the stored text is as it was
+  // fetched and every listed scan is there, the name map and the passage
+  // indexes still agree with that text, and the content passes the format
+  // check and the content rules.
+  { name: "sources", command: "node tools/sources/verify.ts --complete" },
+  { name: "names", command: "node tools/sources/names.ts verify" },
+  {
+    name: "passages",
+    command: "node tools/sources/passages.ts verify --complete",
+  },
+  { name: "content", command: "node tools/content/check.ts" },
+  { name: "build", command: "npm run --silent build" },
+  { name: "links", command: "node tools/check/links.ts dist", needs: "build" },
+  {
+    name: "outside-requests",
+    command: "node tools/check/outside-requests.ts dist",
+    needs: "build",
+  },
+  // `dist/` holds what the release switch allows, and nothing else.
+  {
+    name: "public-build",
+    command: "node tools/check/public-build.ts dist",
+    needs: "build",
+  },
+  // Both states of the public build and the draft preview, on a fixture
+  // site built into dist-check/. The browser tests open its draft build.
+  { name: "release-switch", command: "node tools/check/release-switch.ts" },
+  {
+    name: "browser",
+    command: "npm run --silent test:browser",
+    needs: ["build", "release-switch"],
+  },
+];
+
+if (import.meta.main) {
+  process.exitCode = main(STEPS, process.argv.slice(2));
+}
