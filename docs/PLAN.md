@@ -67,7 +67,7 @@ These rules go into `CLAUDE.md` (task 0.1), which every session loads on its own
 | Area | Choice | Basis |
 |---|---|---|
 | Site generator | Astro, current stable version, with TypeScript | PRD: static site, "e.g. Astro" |
-| Hosting | GitHub Pages at `rarugitu.github.io/gods`, deployed by GitHub Actions from `main` | PRD |
+| Hosting | GitHub Pages at the custom domain `numina.pieszy.dev`, deployed by GitHub Actions from `main` | PRD |
 | Content | One structured text file per page, holding both languages; every sentence carries its citations | Claude |
 | Styles | Plain CSS with shared design values (colours, type, spacing); no CSS framework | Claude |
 | Scripts in the browser | Small plain scripts for search, filters and language choice; no interface framework | Claude |
@@ -119,7 +119,7 @@ Size: S is part of a session, M is one session, L is several sessions. Status: t
 | ID | Task | Done when | Size | Status |
 |---|---|---|---|---|
 | 0.1 | **Rules file.** `CLAUDE.md` with the rules of section 2, the commands, the layout, and pointers to the PRD, the sources and this plan | A fresh session can state the rules and find the next task unaided | S | done |
-| 0.2 | **Project skeleton.** Astro project, strict TypeScript, formatter, linter, one `check` command. The `/gods` address prefix is one setting. `/en/` and `/pl/` each have a "coming soon" page | The site builds, both pages open, installed versions are recorded | M | done |
+| 0.2 | **Project skeleton.** Astro project, strict TypeScript, formatter, linter, one `check` command. The address prefix is one setting (`/` since the site moved to its own domain; `/gods` before). `/en/` and `/pl/` each have a "coming soon" page | The site builds, both pages open, installed versions are recorded | M | done |
 | 0.3 | **Checks on GitHub and deployment.** Every push runs `check`; a passing `main` is deployed to GitHub Pages | A failing check blocks the pull request (tried once on purpose); after the merge the "coming soon" page is live at its address | S | doing |
 | 0.4 | **Test harness.** Unit tests, browser tests, an accessibility test, a link check and a "no outside requests" check, all inside `check` | Each kind has one real test that passes, and fails when the thing it guards is broken | M | done |
 

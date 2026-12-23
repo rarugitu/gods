@@ -60,8 +60,8 @@ test("absoluteUrl joins origin, prefix and path", () => {
 
 test("the repository's site.config.json is valid and not released", () => {
   const config = loadSiteConfig();
-  assert.equal(config.site, "https://rarugitu.github.io");
-  assert.equal(config.base, "/gods");
+  assert.equal(config.site, "https://numina.pieszy.dev");
+  assert.equal(config.base, "/");
   assert.equal(config.released, false);
 });
 

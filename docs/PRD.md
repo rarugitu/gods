@@ -135,7 +135,7 @@ Sources may be in any language. Those not in English or Polish are translated by
 ## 10. Technical and quality requirements
 
 - Static site (e.g. Astro); content stored as files in this repository. The text of the listed books is stored there too, so that every quote can be checked against it.
-- Hosted on GitHub Pages at `rarugitu.github.io/gods`. A custom domain may be added later. No backend or database.
+- Hosted on GitHub Pages at the custom domain `numina.pieszy.dev`. No backend or database.
 - Visual style: museum-like and light. Calm light pages, serif headings, artworks as the centrepiece, and one accent colour per pantheon.
 - Search, filters, compare and quizzes run in the browser.
 - Addresses start with the language (`/en/…`, `/pl/…`). The bare address opens the browser's language, or English if neither fits. *(assumed)*

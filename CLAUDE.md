@@ -79,7 +79,7 @@ tests/               tests for the site and for the tools
 
 - **Tools and tests are TypeScript run directly by Node.js** (`node tools/x.ts`): only syntax that can be stripped (no enums, namespaces or parameter properties), ES modules, relative imports with the `.ts` ending, `import type` for types.
 - **Unit tests** use Node's own test runner and live in `tests/unit/`. They never use the network. **Browser tests** use Playwright and live in `tests/browser/`.
-- **The address prefix** (`/gods`) and the release switch are in `site.config.json`. Templates build every internal address with `href()` from `src/lib/site.ts`.
+- **The site's address, its address prefix** (`/`: the site has its own domain) **and the release switch** are in `site.config.json`. Templates build every internal address with `href()` from `src/lib/site.ts`.
 - **Pantheons, languages, domains and kinds of relation are data** in `content/data/`. Code never names a pantheon or a language.
 - **The site reads content through the loader** in `tools/lib/content.ts`, the same code the checks use.
 - **Stored book text is never edited by hand.** `sources/library/` is written by `tools/sources/fetch.ts` only.
