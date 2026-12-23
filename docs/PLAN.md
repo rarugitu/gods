@@ -1,10 +1,10 @@
 # Build plan: Numina, built by AI agents
 
-Status: draft 0.2, 2026-12-23
+Status: draft 0.3, 2026-12-23
 
 This plan says how AI coding agents build the site described in [`PRD.md`](PRD.md), and what the owner does along the way. Phase 1 is planned in detail; phases 2 and 3 are outlined. The plan contains no code.
 
-Everything here is Claude's proposal. Choices that belong to the owner are collected in section 12, each with a recommendation. Until they are answered, the plan follows the recommendation.
+Everything here is Claude's proposal, except the owner's decisions, which are recorded in section 12.
 
 ## 1. The approach in short
 
@@ -32,12 +32,20 @@ The work is cut into tasks (section 6). A task is sized for one agent session. T
 
 1. Read the rules file, the task, and the files the task names.
 2. Say in a few lines how the task will be done. If the task is unclear or conflicts with the PRD, stop and ask the owner.
-3. Do the work in small commits.
+3. Do the work in small commits on the milestone's branch.
 4. Run all checks (section 8). They must pass.
 5. For code, a fresh agent reviews the change, and its findings are fixed.
 6. Update the task's status in section 6.
-7. Push. The checks on GitHub must pass too.
+7. Push the branch. The checks on GitHub must pass too.
 8. Report: what changed, what was verified and how, what was assumed, what comes next.
+
+### Branches and pull requests
+
+- Each milestone has its own branch, cut from `main`.
+- When a milestone is ready for its gate, the lead opens one pull request for it, set to squash merge with the branch deleted on merge. The owner merges it. There are no other pull requests.
+- A branch is brought up to date with `main` before its pull request.
+- M5 is long, so each pantheon gets its own branch and pull request. *(assumed)*
+- The site is deployed only from `main`.
 
 ### Rules agents must not break
 
@@ -48,7 +56,7 @@ The work is cut into tasks (section 6). A task is sized for one agent session. T
 - **Honest checks.** A failing check is fixed at its cause. Checks are not weakened, skipped or deleted to get a pass.
 - **No outside requests.** A page loads nothing from other servers: no trackers, analytics, outside fonts or script hosts.
 - **Named dependencies.** Every new tool or library is named in the task report with its licence.
-- **Git.** Commits use the repository's identity and carry no session links. Work goes straight to `main` for now (section 12, decision 7). Pull requests only when the owner asks.
+- **Git.** Commits use the repository's identity and carry no session links. Work stays on the milestone's branch, and nothing is pushed to `main` directly. One pull request per milestone, and no others unless the owner asks.
 - **Blocked network.** When the sandbox blocks a host, the agent gives the owner one allow command and waits.
 - **Stop and ask** when a source seems to fail the copyright rule, when a claim that seems essential cannot be supported, or when a task needs something outside its scope.
 
@@ -91,12 +99,14 @@ tests/               tests for the site and for the tools
 | # | Milestone | Result | Owner gate |
 |---|---|---|---|
 | M0 | Groundwork | Rules file; a "coming soon" page in two languages is live; checks and deployment run | G1: the site address works |
-| M1 | Source library | The listed books are in the repository as text and can be cited by passage | – |
+| M1 | Source library | The listed books are in the repository as text and can be cited by passage | Merge only |
 | M2 | Content model and checks | Page format, content checks, content guide, review sheets | G2: the content guide |
 | M3 | Pilot | Zeus is approved in both languages, then Jupiter and Odin | G3: the design. G4: each page in each language |
 | M4 | Site features | Everything in phase 1 of the PRD besides the god pages | G5: the About and privacy texts |
 | M5 | Content at scale | The other 39 gods, the glossary, the introductions | G4 again for each page |
 | M6 | Phase 1 release | The full audit passes and the 42 pages go public together | G6: sign-off |
+
+Every milestone ends with one pull request, which the owner merges. A gate names what the owner checks before merging.
 
 M0 and M1 can run side by side. M4 and M5 run side by side once M3 is done.
 
@@ -110,7 +120,7 @@ Size: S is part of a session, M is one session, L is several sessions. Status: t
 |---|---|---|---|---|
 | 0.1 | **Rules file.** `CLAUDE.md` with the rules of section 2, the commands, the layout, and pointers to the PRD, the sources and this plan | A fresh session can state the rules and find the next task unaided | S | todo |
 | 0.2 | **Project skeleton.** Astro project, strict TypeScript, formatter, linter, one `check` command. The `/gods` address prefix is one setting. `/en/` and `/pl/` each have a "coming soon" page | The site builds, both pages open, installed versions are recorded | M | todo |
-| 0.3 | **Checks on GitHub and deployment.** Every push runs `check`; a passing `main` is deployed to GitHub Pages | The "coming soon" page is live at its address; a failing check stops deployment (tried once on purpose) | S | todo |
+| 0.3 | **Checks on GitHub and deployment.** Every push runs `check`; a passing `main` is deployed to GitHub Pages | A failing check blocks the pull request (tried once on purpose); after the merge the "coming soon" page is live at its address | S | todo |
 | 0.4 | **Test harness.** Unit tests, browser tests, an accessibility test, a link check and a "no outside requests" check, all inside `check` | Each kind has one real test that passes, and fails when the thing it guards is broken | M | todo |
 
 ### M1 Source library
@@ -162,7 +172,7 @@ Lelewel's *Edda* has no recognised text at the library. Its passages are read fr
 
 ### M5 Content at scale
 
-Each batch runs the chain of section 7 for its pages. Glossary entries are drafted with the page that first needs them and reviewed on the same sheet. Greek comes first because Roman pages link to Greek ones.
+Each batch runs the chain of section 7 for its pages. Glossary entries are drafted with the page that first needs them and reviewed on the same sheet. Greek comes first because Roman pages link to Greek ones. Each pantheon is one branch and one pull request.
 
 | Batch | Pages | Status |
 |---|---|---|
@@ -231,14 +241,15 @@ Added by this plan:
 
 **Setup, each when its task comes up:**
 
-- **Token.** Add the "Workflows: Read and write" permission. Without it GitHub rejects the deployment file (task 0.3).
+- **Token.** Add two permissions: "Workflows: Read and write", without which GitHub rejects the deployment file (task 0.3), and "Pull requests: Read and write", so that agents can open the milestone pull requests.
 - **GitHub Pages.** In the repository settings, set Pages to deploy from GitHub Actions (task 0.3).
+- **Merging.** In the repository settings, allow squash merging and switch on automatic deletion of merged branches.
 - **Sandbox network.** Node.js is not installed in the sandbox yet, and these hosts are blocked today: the npm registry (task 0.2), Wikimedia Commons and museum sites (task 3.4), perhaps the Internet Archive's download hosts (task 1.2). The agent gives the exact command when a block appears.
 - **Optional.** Publish one sandbox port to open the draft preview in a browser. Before the release this is the only way to browse the whole site; the design gate also comes with screenshots.
 
 **Decisions:** section 12.
 
-**Approvals:** the content guide and the design, once each; every page in each language; the About and privacy texts; the release.
+**Approvals:** the content guide and the design, once each; every page in each language; the About and privacy texts; the release. Each milestone also ends with one pull request to merge.
 
 **Effort.** Reviewing 42 pages in two languages is the largest part of the owner's time. The pilot measures the time per page before the rest is scheduled.
 
@@ -253,6 +264,7 @@ Added by this plan:
 | An agent weakens a check to get a pass | Forbidden by the rules; the reviewer looks for it; each check has its own tests |
 | The owner's review becomes the bottleneck | Rounds of four or five pages; flagged claims first; the pace is confirmed after the pilot |
 | Approved text changes unnoticed | The fingerprint in the approval record |
+| Branches drift apart while milestones run side by side | Each branch is cut from `main` and brought up to date before its pull request; M5 is split by pantheon |
 | The release is the first time the full site is public | Deployment is proven from the first day with the "coming soon" page; the full draft build is tested on every push; the audit comes before the switch |
 | The sandbox blocks a host, or the token lacks a permission | Listed in section 9; the agent stops with the exact command |
 | Many agent runs: about six per page, about 250 for phase 1 before corrections | One page at a time in the pilot; then rounds of four or five pages with up to three agents at once |
@@ -265,15 +277,17 @@ Added by this plan:
 
 Both reuse the page format. They are planned in detail after the release.
 
-## 12. Decisions for the owner
+## 12. The owner's decisions
 
-| # | Decision | Status |
+All decided on 2026-12-23.
+
+| # | Decision | Answer |
 |---|---|---|
-| 1 | **Going public** | Decided 2026-12-23: all 42 pages go public at once. Until then the public address shows a "coming soon" page |
-| 2 | **Review format** | Decided 2026-12-23: review sheets in the repository; doubtful claims are put as questions in the session |
-| 3 | **Pace** | Decided 2026-12-23: four or five pages per review round, up to three agents at once |
-| 4 | **Gods without a page yet** | Decided 2026-12-23: plain name without a link; the link appears when the page exists |
-| 5 | **Source texts in the public repository.** Store the text of the listed books in the repository, or keep it outside? | Open. Recommended: store it. The books are public domain, and anyone can then repeat the checks |
-| 6 | **Pilot gods.** Zeus first, then Jupiter and Odin? | Open. Recommended: yes. Zeus has the richest sources and tests variants, sensitive myths and the "Jowisz" rule |
-| 7 | **Git during the build.** Straight to `main` as now, or a pull request per task? | Open. Recommended: straight to `main`. Nothing is public before the release |
-| 8 | **Glossary approval.** With the page that first needs the entry, or in separate rounds? | Open. Recommended: with the page |
+| 1 | Going public | All 42 pages go public at once. Until then the public address shows a "coming soon" page |
+| 2 | Review format | Review sheets in the repository; doubtful claims are put as questions in the session |
+| 3 | Pace | Four or five pages per review round, up to three agents at once |
+| 4 | Gods without a page yet | Plain name without a link; the link appears when the page exists |
+| 5 | Text of the listed books | Stored in the repository |
+| 6 | Pilot god | Zeus, then Jupiter and Odin |
+| 7 | Git during the build | One branch and one pull request per milestone; the owner merges at each gate |
+| 8 | Glossary approval | With the page that first needs the entry |
