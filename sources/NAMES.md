@@ -11,11 +11,11 @@ The map records what a book prints, not what a god is usually called. Dmochowski
 
 ## State today
 
-Five sources are filled and verified: `iliada`, `odyseja`, `eneida`, `przemiany` (eight volumes from Polona) and `poetic-edda` (one volume from the Internet Archive, done as the worked example of the procedure below).
+State on 2026-12-23. All 22 sources that have stored text of their own are filled, one map file each: `hesiod`, `iliad`, `iliada`, `odyssey`, `odyseja`, `homeric-hymns`, `apollodorus`, `aeneid`, `eneida`, `fasti`, `metamorphoses`, `przemiany`, `livy`, `plutarch`, `poetic-edda`, `prose-edda`, `saxo`, `heimskringla`, `smith`, `bulfinch`, `hyginus`, `juengere-edda`. `node tools/sources/names.ts verify` passes for the whole map, without `--filled`; it prints warnings where a sample was not confirmed in full or a known passage is found only by hits that need reading.
 
-Fourteen sources have volumes in the library and no map yet: `hesiod`, `iliad`, `odyssey`, `homeric-hymns`, `apollodorus`, `aeneid`, `fasti`, `metamorphoses`, `livy`, `plutarch`, `prose-edda`, `saxo`, `heimskringla`, `smith`. `names.ts verify` lists them as "to do". Sources whose volumes are not stored (`hyginus`, `juengere-edda`, `bulfinch` today) show as `not-in-library` in `names.ts coverage`. Three sources have no volumes of their own: `edda-lelewel` (the scan has no recognised text), `edition-notes` and `originals` (they are parts of the volumes of other sources: the notes and the facing original pages).
+Three sources have no map: `edda-lelewel` (the scans have no recognised text), `edition-notes` and `originals` (they are parts of the volumes of other sources: the notes and the facing original pages). The notes are searched all the same, as the `notes` pages of each source's own map; the original pages are not.
 
-The last section of this file is the verification record.
+Every map file carries its own verification (known passages, samples, probes), and `names.ts report <source>` prints it as a table. The last section of this file holds the written record of the five sources that were filled first.
 
 ## Finding the passages of a god
 
@@ -53,7 +53,7 @@ Flags of a hit:
 | `unsure` | It is not certain that the form names this god. | yes |
 | `ocr-fuzzy` | Found by the tolerant search: the stored word differs from the form by letters that recognition confuses. | yes |
 | `line-break` | The hit stands next to a line-end hyphen that joins it to more letters, and the joined word is not a recorded form. | yes |
-| `broken-word` | A stray sign (`!`, `1`, <code>&#124;</code>) joins the hit to more letters. | yes |
+| `broken-word` | A stray sign (`!`, `1`, <code>&#124;</code>) joins the hit to more letters, or an apostrophe does and what follows is not a genitive *s*: `APOLLO'NIUS`, the headword of another entry of a dictionary, is not Apollo; `Thor's` is Thor. | yes |
 | `ocr` | A recognition error that the map lists, read in context when it was recorded. | no |
 | `shared` | The form is listed under another god of the same source (see "One name for two gods"). | no |
 
@@ -214,7 +214,7 @@ When a new volume is in the library, `verify` fails until the map lists it. Work
 
 ## Known limits
 
-Shortcomings of the tools that were met while the maps of the 23 sources were filled. They are not repaired; a map works around them as said here.
+Shortcomings of the tools that were met while the maps of the 22 sources were filled. They are not repaired; a map works around them as said here.
 
 1. **A compound cut at a line end becomes one word.** The matcher takes every hyphen at the end of a line for a break inside a word, so "War-" / "god" is read as "Wargod" and "Earth-" / "Shaker" as "EarthShaker", and the phrase form `Earth Shaker` does not match there. The maps list the joined word as a form of its own.
 2. **A piece of a longer name at a line end is a hit.** "Apollo-" / "dorus", "Hera-" / "clids" and the many names that begin "Thor-" are found as Apollo, Hera and Thor, because the joined word is no recorded form. These hits carry `line-break` and must be read.
@@ -231,9 +231,9 @@ Shortcomings of the tools that were met while the maps of the 23 sources were fi
 
 ## Verification record
 
-For each filled source: what was checked, and the table that `names.ts report <source>` prints. "Hits" are counted over all stored volumes of the source, text and notes together. "Known" passages were located through the book's own pointers (index, arguments, list of contents) and then checked against the search. A "sample" is a seeded draw of hits read in context; "seed 0" marks the cases where all hits were read instead of a draw.
+For the five sources that were filled first (`iliada`, `odyseja`, `eneida`, `przemiany`, `poetic-edda`): what was checked, and the table that `names.ts report <source>` prints. For the other seventeen the same table comes from the command, and what a later reader should know stands in the notes of the map file. "Hits" are counted over all stored volumes of the source, text and notes together. "Known" passages were located through the book's own pointers (index, arguments, list of contents) and then checked against the search. A "sample" is a seeded draw of hits read in context; "seed 0" marks the cases where all hits were read instead of a draw.
 
-What is **not** verified, for all five sources:
+What is **not** verified, for these five sources:
 
 - The hits found only by the tolerant search (`ocr-fuzzy`, `line-break`, `broken-word`) were all read for *Odyseja*, *Eneida*, *Przemiany* and the *Poetic Edda*; the false ones are named below. For the *Iliada* the `ocr-fuzzy` hits were read and were true. The hits of `ambiguous` forms were not all sorted into god and not-god; they stay flagged, so the Harvester reads them.
 - By-names and describing phrases are complete only as far as the probes and the targeted searches went (see "Limits").

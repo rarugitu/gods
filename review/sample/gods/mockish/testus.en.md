@@ -48,7 +48,7 @@ This sheet is for the owner's review of the **English** text: every statement wi
 
 <strong>Counterparts: Testus<sup>→ testian/testus</sup></strong>
 
-- Mock, *Handbook of Invented Gods* entry "Testus"<br>source `handbook` · rank 3 · group B · volume `handbook-1` · [scan page 0](https://archive.org/details/handbook00mock/page/n0/mode/1up) (printed 1)
+- Mock, *Handbook of Invented Gods*, entry "Testus"<br>source `handbook` · rank 3 · group B · volume `handbook-1` · [scan page 0](https://archive.org/details/handbook00mock/page/n0/mode/1up) (printed 1)
 
   > The Mockish people called him by the same name.
 
@@ -64,7 +64,7 @@ This sheet is for the owner's review of the **English** text: every statement wi
 
 <strong>The Mockish people call the god of the Testians by the same name, Testus.</strong>
 
-- Mock, *Handbook of Invented Gods* entry "Testus"<br>source `handbook` · rank 3 · group B · volume `handbook-1` · [scan page 0](https://archive.org/details/handbook00mock/page/n0/mode/1up) (printed 1)
+- Mock, *Handbook of Invented Gods*, entry "Testus"<br>source `handbook` · rank 3 · group B · volume `handbook-1` · [scan page 0](https://archive.org/details/handbook00mock/page/n0/mode/1up) (printed 1)
 
   > The Mockish people called him by the same name.
 

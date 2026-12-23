@@ -559,23 +559,63 @@ export function citationParts(
   return parts;
 }
 
+/** A title that a citation prints. */
+export interface CitationTitle {
+  text: string;
+  /**
+   * True for the title of a work, which is set off (in italics). False for
+   * the name of a part of a book that has a title of its own: a poem of a
+   * collection, a part of a treatise. It is printed plain.
+   */
+  marked: boolean;
+}
+
 /**
- * A citation as one line of text with `*` around titles: author, title,
- * work and passage, then the translator after the word the caller gives for
- * "translated by" in the language of the page.
+ * The titles of a citation, in the order they are printed: the title of the
+ * source, then the work cited. The work is set off when it stands alone (a
+ * source that holds several works and has no title of its own); under a
+ * title of the source it is a part of that book and is printed plain.
+ */
+export function citationTitles(parts: CitationParts): CitationTitle[] {
+  const titles: CitationTitle[] = [];
+  if (parts.title !== undefined) {
+    titles.push({ text: parts.title, marked: true });
+  }
+  if (parts.work !== undefined) {
+    titles.push({ text: parts.work, marked: parts.title === undefined });
+  }
+  return titles;
+}
+
+/** A passage that opens with a number follows its title after a space. */
+const OPENS_WITH_NUMBER = /^\p{Nd}/u;
+
+/**
+ * A citation as one line of text with `*` around the titles of works:
+ * author, title, work and passage, then the translator after the word the
+ * caller gives for "translated by" in the language of the page.
+ *
+ * A passage that opens with a number follows the title after a space
+ * ("*Theogony* 453–506"); one that opens with a word follows after a comma
+ * ("*Odyseja*, pieśń 11, s. 284"). The passage is printed as it is given.
  */
 export function formatCitation(
   parts: CitationParts,
   words: { translatedBy: string },
 ): string {
-  const titles = [parts.title, parts.work]
-    .filter((title) => title !== undefined)
-    .map((title) => `*${title}*`);
+  const titles = citationTitles(parts).map((title) =>
+    title.marked ? `*${title.text}*` : title.text,
+  );
   const last = titles.pop();
-  const located =
-    last === undefined ? parts.passage : `${last} ${parts.passage}`;
+  let located = parts.passage;
+  if (last !== undefined) {
+    if (parts.passage === "") located = last;
+    else if (OPENS_WITH_NUMBER.test(parts.passage)) {
+      located = `${last} ${parts.passage}`;
+    } else located = `${last}, ${parts.passage}`;
+  }
   const head = [parts.author, ...titles, located].filter(
-    (part) => part !== undefined,
+    (part) => part !== undefined && part !== "",
   );
   const tail =
     parts.translator === undefined

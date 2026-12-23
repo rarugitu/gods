@@ -29,39 +29,39 @@ tools/
 
 Profiles, overrides and indexes are **one file per volume**, and every mode is a module of its own, so that several people can index different volumes at the same time without editing the same file. The files that are shared are `schemes.json`, `passages-modes/registry.ts` and this document; see [Working side by side](#working-side-by-side).
 
-State on 2026-12-23: all 25 sources have a scheme, 5 of them confirmed against page images and 20 provisional. The eight Polona volumes are indexed. The Internet Archive volumes arrived in the library while this was being built and are **not indexed yet**; the procedure for them is in [Indexing a new volume](#indexing-a-new-volume).
+State on 2026-12-23: all 25 sources have a scheme, 24 of them confirmed against page images and one, `originals`, provisional. All 36 volumes have a page index: 34 are built from the stored text, and the two scans of Lelewel's *Edda*, which have no recognised text, are indexed by hand. `node tools/sources/passages.ts verify --complete` passes. The Polish printings are described in this file; the check of every other source, with its sample table and what the volume showed, is in `passages/checks/<source>.md`.
 
 ## Schemes
 
-One row per source. "Status" is `confirmed` when ten sample citations were checked against page images, and `provisional` when the scheme rests on `SOURCES.md` and on text that was read but not checked page by page. `schemes.json` says for each provisional scheme what was read (`basis`) and what must be confirmed before it counts (`toConfirm`).
+One row per source. "Status" is `confirmed` when sample citations were checked against page images (ten for a source with text of its own), and `provisional` when the scheme rests on `SOURCES.md` and on text that was read but not checked page by page. `schemes.json` says for a provisional scheme what was read (`basis`) and what must be confirmed before it counts (`toConfirm`). The last column says where the sample check is written down.
 
-| Source | Cited by | Example | Status |
-| --- | --- | --- | --- |
-| `hesiod` | work and line of the Greek text | `theogony 453–506` | provisional |
-| `iliad` | book and line of the Greek text | `1.1–7` | provisional |
-| `iliada` | book and line of Dmochowski's Polish | `1.22–47` | confirmed |
-| `odyssey` | book and line of the Greek text | `1.1–7` | provisional |
-| `odyseja` | book (pieśń) and printed page | `11 p. 284` | confirmed |
-| `homeric-hymns` | number of the hymn and line | `2.1–3` | provisional |
-| `apollodorus` | book, chapter, section; the Epitome by chapter, section | `library 1.6.1–3`, `epitome 5.1` | provisional |
-| `aeneid` | book and line of the Latin text | `1.1–7` | provisional |
-| `eneida` | book and line of the Polish | `1.90–94` | confirmed |
-| `fasti` | book and line of the Latin text | `1.1–7` | provisional |
-| `metamorphoses` | book and line of the Latin text | `1.1–7` | provisional |
-| `przemiany` | book and line of Kiciński's Polish | `1.105–112` | confirmed |
-| `livy` | book, chapter, section; the preface by section | `history 1.4.2` | provisional |
-| `plutarch` | life, chapter, section | `romulus 2.3–6` | provisional |
-| `poetic-edda` | poem and stanza, in Bellows's numbering | `voluspo 45–46` | provisional |
-| `prose-edda` | part and Anderson's paragraph number | `gylfe 20–22` | provisional |
-| `edda-lelewel` | edition and printed page | `1828 p. 45` | provisional |
-| `saxo` | book and printed page | `2 p. 54` | provisional |
-| `heimskringla` | saga and chapter | `ynglinga-saga 4` | provisional |
-| `edition-notes` | volume and printed page, or volume and part | `iliada-3 p. 159`, `iliada-1 preface` | confirmed |
-| `smith` | headword of the entry | `Zeus` | provisional |
-| `bulfinch` | chapter and printed page | `3 p. 40` | provisional |
-| `originals` | the source, then the passage in that source's scheme | `przemiany 1.76–88` | provisional (confirmed for the Latin pages of Przemiany) |
-| `hyginus` | number of the fable | `2` | provisional |
-| `juengere-edda` | part and chapter | `gylfaginning 26` | provisional |
+| Source | Cited by | Example | Status | Sample check |
+| --- | --- | --- | --- | --- |
+| `hesiod` | work and line of the Greek text | `theogony 453–506` | confirmed | `checks/hesiod.md` |
+| `iliad` | book and line of the Greek text | `1.1–7` | confirmed | `checks/iliad.md` |
+| `iliada` | book and line of Dmochowski's Polish | `1.22–47` | confirmed | below |
+| `odyssey` | book and line of the Greek text | `1.1–7` | confirmed | `checks/odyssey.md` |
+| `odyseja` | book (pieśń) and printed page | `11 p. 284` | confirmed | below |
+| `homeric-hymns` | number of the hymn and line | `2.1–3` | confirmed | `checks/homeric-hymns.md` |
+| `apollodorus` | book, chapter, section; the Epitome by chapter, section | `library 1.6.1–3`, `epitome 2.3` | confirmed | `checks/apollodorus.md` |
+| `aeneid` | book and line of the Latin text | `1.1–7` | confirmed | `checks/aeneid.md` |
+| `eneida` | book and line of the Polish | `1.90–94` | confirmed | below |
+| `fasti` | book and line of the Latin text | `1.1–7` | confirmed | `checks/fasti.md` |
+| `metamorphoses` | book and line of the Latin text | `1.1–7` | confirmed | `checks/metamorphoses.md` |
+| `przemiany` | book and line of Kiciński's Polish | `1.105–112` | confirmed | below |
+| `livy` | book, chapter, section; the preface by section | `history 1.4.2`, `preface 6` | confirmed | `checks/livy.md` |
+| `plutarch` | life, chapter, section; a comparison by its own chapters | `romulus 2.3–6`, `theseus-romulus 4.1` | confirmed | `checks/plutarch.md` |
+| `poetic-edda` | poem and stanza, in Bellows's numbering; two prose pieces by printed page | `voluspo 45–46`, `drap-niflunga p. 448` | confirmed | `checks/poetic-edda.md` |
+| `prose-edda` | part and Anderson's paragraph number; parts without numbers by printed page | `gylfe 20–22`, `poetical-diction p. 175` | confirmed | `checks/prose-edda.md` |
+| `edda-lelewel` | edition and printed page | `ed-1828 p. 45` | confirmed | `checks/edda-lelewel.md` |
+| `saxo` | book and printed page | `2 p. 54` | confirmed | `checks/saxo.md` |
+| `heimskringla` | saga and chapter; the Ynglinga Saga only | `ynglinga-saga 4` | confirmed | `checks/heimskringla.md` |
+| `edition-notes` | volume and printed page, or volume and part | `iliada-3 p. 159`, `iliada-1 preface` | confirmed | below, and in the check file of each source |
+| `smith` | headword of the entry | `Zeus` | confirmed | `checks/smith.md` |
+| `bulfinch` | chapter and printed page | `3 p. 40` | confirmed | `checks/bulfinch.md` |
+| `originals` | the source, then the passage in that source's scheme | `przemiany 1.76–88` | provisional (confirmed for the Latin pages of Przemiany) | below |
+| `hyginus` | number of the fable and printed page; the opening genealogies by printed page | `fabulae 139 p. 17`, `genealogies p. 11` | confirmed | `checks/hyginus.md` |
+| `juengere-edda` | part and chapter | `gylfaginning 26` | confirmed | `checks/juengere-edda.md` |
 
 `node tools/sources/passages.ts schemes` prints the same list from the data, with the English and Polish display form of each example.
 
@@ -219,15 +219,40 @@ A mode is one way a volume can be laid out or numbered. `node tools/sources/pass
 
 | Kind | Key in the block | Registered | What it does |
 | --- | --- | --- | --- |
-| layout | `layout` | `books` | turns the block into parts of the index |
-| separator | `separator` | `prose-after-gap`, `prose`, `notes-head` | finds where the books start |
-| numbering | `numbers` | `running-head`, `margin`, `printed-page` | gives the pages of a book their numbers |
+| layout | `layout` | `books`, `dictionary-heads`, `headed-pieces`, `latin-loeb-prose`, `loeb-verse`, `norse-pieces` | turns the block into parts of the index |
+| separator | `separator` | `heading-top`, `latin-half-title`, `notes-head`, `prose`, `prose-after-gap` | finds where the books start |
+| numbering | `numbers` | `latin-facing`, `latin-head-range`, `margin`, `norse-margin-chapters`, `norse-opening`, `norse-printed-page`, `printed-page`, `running-head` | gives the pages of a book their numbers |
 | running head | `runningHead` | `first-line`, `lines-before` | says what the number in a head means |
 
-The layout **`books`** is for a work in numbered books that follow one another. Its keys: `pages` (first and last scan page of the books), `books` (first and last book number), `bookTitle`, `separator`, `numbers`, `translators` (who translated which books), and optionally `sides` (the language tag of each side where the original faces the translation; pages are told apart by the `lang` of their markers and by their alternation), `argument` and `notes` (titles of the parts before and after each book). It fails when it does not find exactly the books the profile states; it never guesses a book that is not there.
+One line for each; the opening comment of the module (`tools/lib/passages-modes/<kind>-<name>.ts`) is its documentation, with its keys and what its overrides mean.
 
-- Separators. `prose-after-gap`: a half title and one page of prose, the argument (Iliada, Odyseja, Eneida). `prose`: prose pages without a half title. `notes-head`: pages of notes with a word in their running head, given as `notesHead` (Przemiany: `PRZYPISY`).
-- Numbering. `running-head`: a line number in the head of each page; `runningHead` names the reader that says what it means, `first-line` or `lines-before`. `margin`: a number at the end of every fifth line (`marginEvery` for another step). `printed-page`: no line numbers; the address ends in the printed page.
+Layouts:
+
+- **`books`**: a work in numbered books that follow one another (Iliada, Odyseja, Eneida, Przemiany; with the Latin numbering modes also the Loeb Virgil and Ovid and Frazer's Fasti). A separator finds the books, a numbering mode numbers their pages. Its keys: `pages` (first and last scan page of the books), `books` (first and last book number), `bookTitle`, `separator`, `numbers`, `translators` (who translated which books), and optionally `sides` (the language tag of each side where the original faces the translation), `argument` and `notes` (titles of the parts before and after each book). It fails when it does not find exactly the books the profile states; it never guesses a book that is not there.
+- **`loeb-verse`**: a Loeb volume of verse with the English prose facing the original (Iliad, Odyssey, Hesiod, the Homeric Hymns). The profile names every division with its pages; a translation page is given the lines of the original page it faces.
+- **`latin-loeb-prose`**: a Loeb volume of prose cited by chapter and section (Livy, Plutarch). The running head of a translation page names the chapters and sections of the opening.
+- **`norse-pieces`**: a row of pieces that the profile names one by one (the poems of the Poetic Edda, the parts of the Younger Edda, the books of Saxo, the sagas of the Heimskringla). Nothing is searched for; a numbering mode numbers each piece.
+- **`headed-pieces`**: short numbered pieces, each under a heading of a roman numeral and a title, not always in the order of their numbers (Schmidt's Hyginus). The address is the number of the piece and the printed page.
+- **`dictionary-heads`**: a dictionary in two columns, each under a running head (Smith). The index maps headwords to the scan pages the entry stands on.
+
+Separators:
+
+- `prose-after-gap`: a half title and one page of prose, the argument (Iliada, Odyseja, Eneida).
+- `prose`: prose pages without a half title.
+- `notes-head`: pages of notes with a word in their running head, given as `notesHead` (Przemiany: `PRZYPISY`).
+- `heading-top`: every division opens on a page of its own under a heading of a word and a roman numeral, "CHAPTER XIV." (Bulfinch).
+- `latin-half-title`: every division after the first opens behind a half title, "FASTORUM LIBER SECUNDUS" (the Fasti).
+
+Numbering:
+
+- `running-head`: a line number in the head of each page; `runningHead` names the reader that says what it means: `first-line` (the number is the first line of the page) or `lines-before` (it counts the lines before the page: the Iliada of 1800).
+- `margin`: a number at the end of every fifth line (`marginEvery` for another step).
+- `printed-page`: no line numbers; the address ends in the printed page.
+- `latin-facing`: Latin verse numbered at every fifth line, with the English prose facing it (the Loeb Virgil and Ovid); the translation page takes the lines of the page it faces.
+- `latin-head-range`: Latin verse whose running head names the lines of the page (Frazer's Fasti).
+- `norse-opening`: a number opens each stanza or paragraph, and the units are numbered on from 1 (Bellows's Poetic Edda, Anderson's Younger Edda).
+- `norse-margin-chapters`: chapters marked in the outer margin by the word "Chapter" and a roman numeral (Laing's Heimskringla).
+- `norse-printed-page`: as `printed-page`, and an override can say that a page of the piece holds notes only.
 
 How to write a new one is in [Adding a mode](#adding-a-mode).
 
@@ -258,7 +283,7 @@ A page that is `read` or `counted` is exact as far as the stored text can tell. 
 
 Each must give `reason`, what the page shows, and `seen`, which page image was looked at and when. **An override is written only after looking at the page image**, never from the stored text alone and never from memory of the work. The build fails on an override that it did not use, so a correction cannot outlive its cause.
 
-Fourteen overrides are in force, all seen on 2026-12-23:
+Fourteen overrides are in force in the Polona volumes, all seen on 2026-12-23. The overrides of the other volumes are in their `overrides/<volume>.json` files, each with its reason and the page image that was looked at (334 entries in 23 files on 2026-12-23), and the check file of the source says what they are for.
 
 | Volume | Scan page | Override | Why |
 | --- | --- | --- | --- |
@@ -282,7 +307,7 @@ Found while indexing, and confirmed on page images.
 
 ## Sample check
 
-The "done when" of this task: for each source, ten sample citations lead to the right page, checked against the page image.
+The "done when" of this task: for each source, ten sample citations lead to the right page, checked against the page image. This section holds the tables of the Polish printings (`iliada`, `odyseja`, `eneida`, `przemiany`) and of the two derived sources as far as the Polona volumes go. The tables of every other source are in `passages/checks/<source>.md`, with the seed, the day and what the volume showed.
 
 Method: `node tools/sources/passages.ts sample <source>` with the default seed 20261223 and ten samples; the image of each resolved scan page was fetched from Polona and looked at; the verdict is "right" when the cited line or page is on that image where the index says. For a line, the sample names the line of stored text that the address should be and its place on the page; that line was found at that place on the image, and where the page prints a number near it, the number agreed. All 40 samples were right. Later fixes to the build changed four indexes (`iliada-1`, `iliada-2`, `eneida`, `przemiany-1`) on pages that were not sampled; the draw was repeated after the last build and gives the same 40 lines, with the same page and the same place on the page for each.
 
@@ -457,15 +482,13 @@ The shared helpers (`passages-pages.ts`, `passages-fit.ts`, `line-fit.ts`) and t
 
 ### What the build can and cannot do today
 
-The registered modes are one layout (`books`), three ways of numbering (`running-head` with one number, `margin`, `printed-page`) and three ways of telling books apart. That covers the Polish editions. The Internet Archive volumes need more, and **none of it is written yet**. What was seen in their stored text on 2026-12-23, without checking page images:
+State on 2026-12-23. Every stored volume is indexed, with the modes listed under [Modes](#modes). What is still open:
 
-- **Loeb volumes with verse** (`iliad`, `odyssey`, `hesiod-hymns`, `aeneid`, `fasti`, `metamorphoses`): the original on left-hand pages (`lang=grc` or `la`) with line numbers at line ends, the English prose on right-hand pages. The original side is close to what `margin` with `sides` does today. The English side cannot be counted, because it is prose. Its range comes either from the running head where it prints one ("THE ILIAD, I. 146-172") or from the page it faces (Metamorphoses prints only "METAMORPHOSES BOOK I"). This needs a new way of numbering that reads a **range** from the head, with roman book numbers, and a rule that a translation page takes the range of the original page beside it. Greek text is often recognised badly; count lines, do not read them. Notes at the foot of both pages must be cut off: they are not text of the work.
-- **Loeb volumes with prose** (`apollodorus`, `livy`, `plutarch`): the head of the English page gives book, chapter and sections ("THE LIBRARY, I. vu. 2--4", "BOOK I. iv. 9-v. 5"). Roman numerals are misread ("vu" for "vii"), so a chain of heads must be fitted the way line numbers are, and a head can span two chapters. The last level of a span is then a section, and one section can run over two pages: `verify` already allows the last unit of a page to open the next. Frazer's notes fill half of many pages of Apollodorus.
-- **Stanzas and numbered paragraphs** (`poetic-edda`, `prose-edda`): the number opens the stanza or paragraph ("15. Then said Ganglere"). Foot-notes open with a number too and must be told apart, by position on the page and by sequence. The one head looked at reads "Poetic Edda" and names no poem.
-- **Chapters** (`heimskringla`, `bulfinch`, `juengere-edda`, `hyginus`): a heading opens each unit. The recognition of `hyginus` (a Google scan) and of `juengere-edda` (Fraktur) is poor; a hand index may be the honest answer for both.
-- **Printed pages** (`saxo`): `printed-page` works once the nine books are found; the one head looked at ("SAXO GRAMMATICUS", misread) names no book.
-- **Dictionary** (`smith`): entries open with the headword in capitals. With about 3,700 pages in two columns, index the entries that are cited, as a hand index with `"partial": true`.
+- **`originals` is provisional.** The Latin pages of Przemiany are confirmed. The original pages of the Loeb volumes are in the indexes (`"side": "original"`); `schemes.json` still lists them as to confirm for this source. Where the recognition gave no Greek letters (`hesiod-hymns`, `odyssey-2`), the pages are indexed by counting lines, and a quote from them must be read from the page image.
+- **An address of `originals` opens with the source** (`hesiod theogony 453–506`), while a content file names a work of `originals` and then the passage. The content check tries the passage as written and then with the work in front of it, which gives a valid address only where the work id is also the source id (`przemiany`, `iliad`, `odyssey`, `aeneid`, `fasti`, `metamorphoses`, `homeric-hymns`). For the originals of `hesiod`, `apollodorus`, `livy` and `plutarch` that is not an address, so their passages cannot be checked from a content file yet.
+- **Pieces without a work id cannot be cited:** the other poems and fragments of the Hesiod volume, the fifteen sagas of the Heimskringla after the Ynglinga Saga and Snorri's preface, the Strophenverzeichnis and the grammatical treatise of the German Edda. Their pages are in the indexes as parts of kind `other`.
+- **Breaks that the index cannot explain.** `odyssey-1` lacks a leaf (printed pages 309–310), and the index records the jump like a break in the printed numbering. The Latin numbering of Przemiany has breaks; a break that hides behind misread numbers on both sides would not be found.
+- **Display forms.** `formatAddress` gives each address in words for English and Polish. The site does not print them yet: it prints the stored address (`docs/CONTENT-GUIDE.md`, sections 11 and 17).
+- **Hand indexes** (`edda-lelewel-1807`, `edda-lelewel-1828`) are not rebuilt by `verify`; it checks them against the rules of every index only.
 
-Each of these is a mode to write ([Adding a mode](#adding-a-mode)), with tests, before it is used on a real volume. Where a volume resists, write a [hand index](#hand-indexes-and-dictionaries).
-
-Until a volume is indexed, citations into it cannot be checked. The tooling says exactly that, and nothing should read it as a pass.
+A new kind of volume needs a mode ([Adding a mode](#adding-a-mode)), with tests, before it is used on a real volume. Where a volume resists, write a [hand index](#hand-indexes-and-dictionaries).

@@ -35,7 +35,7 @@ const options = (state: SiteState, lang: string): ViewOptions => ({
   model,
   state,
   lang,
-  translatedBy: lang === "pl" ? "tłum." : "trans.",
+  translatedBy: lang === "pl" ? "przeł." : "trans.",
 });
 
 function god(key: string): LoadedGodPage {
@@ -71,7 +71,7 @@ test("a citation in pieces is the loader's line, with its titles marked", () => 
       for (const cite of list.cites) {
         for (const lang of ["en", "pl"]) {
           const parts = citationParts(model, cite, lang);
-          const words = { translatedBy: lang === "pl" ? "tłum." : "trans." };
+          const words = { translatedBy: lang === "pl" ? "przeł." : "trans." };
           const segments = citationSegments(parts, words);
           assert.equal(
             segments
@@ -86,7 +86,8 @@ test("a citation in pieces is the loader's line, with its titles marked", () => 
     }
   }
   assert.ok(seen > 50);
-  // A source with a title and a work has both marked.
+  // A source with a title of its own: the work is a part of that book, and
+  // only the title of the book is marked.
   assert.deepEqual(
     citationSegments(
       {
@@ -105,9 +106,28 @@ test("a citation in pieces is the loader's line, with its titles marked", () => 
     [
       { text: "Author, ", title: false },
       { text: "Collected", title: true },
-      { text: ", ", title: false },
-      { text: "Part", title: true },
-      { text: " 3, trans. T.", title: false },
+      { text: ", Part 3, trans. T.", title: false },
+    ],
+  );
+  // A source without one: the work stands alone and is marked. A passage in
+  // words follows after a comma.
+  assert.deepEqual(
+    citationSegments(
+      {
+        source: "x",
+        rank: 1,
+        group: "A",
+        author: "Author",
+        work: "Work",
+        passage: "book 3, p. 9",
+        ourTranslation: false,
+      },
+      { translatedBy: "trans." },
+    ),
+    [
+      { text: "Author, ", title: false },
+      { text: "Work", title: true },
+      { text: ", book 3, p. 9", title: false },
     ],
   );
 });
@@ -202,7 +222,7 @@ test("every cited statement has one numbered note, in the order of the page", ()
     ),
     [
       "Testor, The Trials 1, trans. Translator",
-      "Ballada o próbach stanza 1, trans. Tłumacz",
+      "Ballada o próbach, stanza 1, trans. Tłumacz",
     ],
   );
   // Only the statement that rests on our own translation alone says so.
@@ -257,12 +277,12 @@ test("a page shows the quotes of its language, ours marked as ours", () => {
       [
         "Testus był pierwszym z bogów prób i strzegł lampy prób na Górze Atrap.",
         true,
-        "Testor, Próby 1, tłum. Translator",
+        "Testor, Próby 1, przeł. Translator",
       ],
       [
         "[Testus], pierwszy z bogów prób, strzegł lampy",
         false,
-        "Ballada o próbach strofa 1, tłum. Tłumacz",
+        "Ballada o próbach, strofa 1, przeł. Tłumacz",
       ],
       ["Testus strzeże lampy na zmyślonej górze.", true, "Fragmenta ficta 1"],
     ],

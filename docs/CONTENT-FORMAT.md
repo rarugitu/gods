@@ -142,13 +142,21 @@ testament: # a source id of SOURCES.md
       title: { en: The Trials, pl: Próby }
     lamps:
       title: { en: The Lamps, pl: Lampy }
-  translator: Translator # optional; printed after "trans." / "tłum."
+  translator: Translator # optional; printed after "trans." / "przeł."
 handbook:
   author: { en: Mock, pl: Mock }
   title: { en: Handbook of Invented Gods, pl: Handbook of Invented Gods } # for a source that is one work
 ```
 
-A citation is printed as *author, title, work passage, translator*, each part where the entry has it: "Testor, *The Trials* 1, trans. Translator". The word for "translated by" is an interface text of the site. A source needs its entry before the first page cites it. An entry needs at least one of `author`, `title` and `works`.
+A citation is printed as *author, title, work, passage, translator*, each part where the entry has it: "Testor, *The Trials* 1, trans. Translator". The rules of the line (`formatCitation`):
+
+- The title of a work is set off, in italics on the site. A work of a source that has a `title` of its own is a part of that book (a poem of a collection) and is printed plain after the title: "*Collected*, Part 3".
+- The passage is printed as it is stored. One that opens with a number follows the title after a space ("*The Trials* 1"); any other follows after a comma ("*Ballada o próbach*, stanza 1").
+- The translator follows the word for "translated by", which is an interface text of the site (`notes.translatedBy`: "trans.", „przeł.”).
+
+A source needs its entry before the first page cites it. An entry needs at least one of `author`, `title` and `works`. For the listed sources the work ids are those of the passage schemes (`sources/passages/schemes.json`); a test compares the two files (`tests/unit/review-data.test.ts`).
+
+**What an entry cannot say.** It holds one `translator` for the whole source and every language, and nothing about the language of the translation. So a citation cannot name the translator of one part of a source (books 10–12 of the *Eneida*), mark a translation as English or Polish, or name the editor of one volume among the editors' notes. The content guide proposes all three (`CONTENT-GUIDE.md`, sections 11 and 17); each needs an extension of this file's format and is not built.
 
 ## 5. Texts, sentences and citations
 
@@ -235,7 +243,7 @@ A single `[` or `]` is a plain character, which the square brackets of quotes re
 cites:
   - source: testament # a source id of SOURCES.md
     work: trials # a work of that source, from data/sources.yaml; needed when the source holds several
-    passage: "1–2" # where in the work: lines, chapter and section, stanza, entry
+    passage: "1–2" # where in the work, as an address of the source's scheme (below)
     volume: testament-1 # the volume of the source library (sources/library/)
     pages: [1] # scan page indexes in that volume, from 0, rising
     quotes: # optional
@@ -256,9 +264,14 @@ What is stored and what is derived:
 |---|---|
 | The source and its rank | `source`, looked up in `SOURCES.md` |
 | Author, title of the work, translator | `data/sources.yaml`, by `source` and `work`, in the language of the page |
-| The passage | `passage` |
+| The passage | `passage`, printed as it is stored |
 | The scan page, for the review sheet and the quote check | `volume` and `pages` |
-| "our translation" | A claim all of whose sources are in a group with `ourTranslation: true` (`data/source-groups.yaml`) |
+| "our translation" after the note of a statement | A statement all of whose sources are in a group with `ourTranslation: true` (`data/source-groups.yaml`): `restsOnOurTranslation` |
+| "our translation" after a shown quote | `ours: true` on what the language shows of the quote |
+
+**The passage is an address.** Every listed source has an address scheme (`sources/PASSAGES.md`), and `passage` is written in the scheme's canonical form: `"453–506"`, `"1.6.1–3"`, `"11 p. 284"`, `Zeus`. For a source with several works the work stands in `work` and not in the passage. The content check reads the passage of the default language, looks it up in the passage index as it is written and then with the work in front of it, and compares the scan pages it finds with `pages`. An address in the canonical form is the same in every language, so it is written once, as plain text; the per-language form is for a source without a scheme, as in the fixtures. The site prints the passage as it is stored. The passage tool also knows a display form in words for each language ("book 11, p. 284", „pieśń 11, s. 284”); the site does not print it yet (`CONTENT-GUIDE.md`, section 17).
+
+The site marks "our translation" once per statement, as the PRD words it. The review sheet marks every citation of a group with `ourTranslation`, and lists a statement that rests only on such sources under "Needs your attention".
 
 **Quotes** do two jobs:
 
@@ -587,8 +600,9 @@ The canonical JSON has its keys in code-point order and no white space; its stri
 | approved | An approval is recorded for the language and its fingerprint matches the text and, in the default language, the evidence | `isApproved`, `approvalState` |
 | stale | An approval is recorded, but the text has changed since, or in the default language the evidence of a citation has | `approvalState`, `approvalSubject` |
 | publishable | The file is approved in the language, and so is the image a god or group page shows | `isPublishable` |
+| ready | The file is publishable in **every** language of the site | `isReady` in `src/lib/visibility.ts` |
 
-The public build links only to what is publishable (`publicVisibility`); a reference to anything else shows its plain words.
+**The public site shows a file only when it is ready.** The PRD says that a page is ready when both languages are approved, so a page approved in one language stays off the public site in every language, and the language switch never leads to a text nobody approved. The loader answers per language (`isPublishable`, `publicVisibility`); the site asks it of every language (`isReady`, `visibility`), and a reference to a file that is not ready shows its plain words.
 
 An approval can be recorded only for a language in which the file holds every text. A glossary entry's approval also names the page it was approved with (`with`).
 

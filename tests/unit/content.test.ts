@@ -25,6 +25,7 @@ import {
   checkState,
   citables,
   citationParts,
+  citationTitles,
   ContentError,
   docByKey,
   fingerprint,
@@ -49,6 +50,7 @@ import {
   variantTargets,
 } from "../../tools/lib/content.ts";
 import type {
+  CitationParts,
   ContentDoc,
   ContentModel,
   LoadedGodPage,
@@ -807,9 +809,9 @@ test("a citation is printed from the sources list and the data files", () => {
   assert.ok(ballad);
   assert.equal(
     formatCitation(citationParts(sample, ballad, "pl"), {
-      translatedBy: "tłum.",
+      translatedBy: "przeł.",
     }),
-    "*Ballada o próbach* strofa 1, tłum. Tłumacz",
+    "*Ballada o próbach*, strofa 1, przeł. Tłumacz",
   );
   const handbook = testus.variants?.[0]?.claims[0]?.cites?.[0];
   assert.ok(handbook);
@@ -817,7 +819,74 @@ test("a citation is printed from the sources list and the data files", () => {
     formatCitation(citationParts(sample, handbook, "en"), {
       translatedBy: "trans.",
     }),
-    'Mock, *Handbook of Invented Gods* entry "Testus"',
+    'Mock, *Handbook of Invented Gods*, entry "Testus"',
+  );
+});
+
+test("a citation joins title and passage by what the passage opens with", () => {
+  const base: CitationParts = {
+    source: "x",
+    rank: 1,
+    group: "A",
+    passage: "453–506",
+    ourTranslation: false,
+  };
+  const words = { translatedBy: "trans." };
+  // A passage that opens with a number follows the title after a space.
+  assert.equal(
+    formatCitation(
+      { ...base, author: "Author", work: "Work", translator: "T." },
+      words,
+    ),
+    "Author, *Work* 453–506, trans. T.",
+  );
+  // A passage that opens with a word follows after a comma.
+  assert.equal(
+    formatCitation(
+      { ...base, author: "Author", title: "Book", passage: "pieśń 11, s. 284" },
+      words,
+    ),
+    "Author, *Book*, pieśń 11, s. 284",
+  );
+  assert.equal(
+    formatCitation({ ...base, title: "Book", passage: "p. 45" }, words),
+    "*Book*, p. 45",
+  );
+  // The work of a source that has a title of its own is a part of that
+  // book: it is printed plain, after the title of the book.
+  assert.deepEqual(citationTitles({ ...base, title: "Book", work: "Part" }), [
+    { text: "Book", marked: true },
+    { text: "Part", marked: false },
+  ]);
+  assert.equal(
+    formatCitation(
+      { ...base, title: "Book", work: "Part", passage: "45–46" },
+      words,
+    ),
+    "*Book*, Part 45–46",
+  );
+  assert.equal(
+    formatCitation(
+      { ...base, title: "Book", work: "Part", passage: "p. 448" },
+      words,
+    ),
+    "*Book*, Part, p. 448",
+  );
+  // The work of a source without one stands alone and is set off.
+  assert.deepEqual(citationTitles({ ...base, work: "Work" }), [
+    { text: "Work", marked: true },
+  ]);
+  // No title at all: the passage alone. No passage: the title alone.
+  assert.equal(
+    formatCitation({ ...base, author: "Author" }, words),
+    "Author, 453–506",
+  );
+  assert.equal(
+    formatCitation(
+      { ...base, title: "Book", passage: "", translator: "T." },
+      words,
+    ),
+    "*Book*, trans. T.",
   );
 });
 
@@ -1922,7 +1991,7 @@ test("a fourth pantheon and a third language are added with data files and conte
     formatCitation(citationParts(model, cite, "de"), {
       translatedBy: "übers. von",
     }),
-    "Mock, *Handbook of Invented Gods* Eintrag „Testus“",
+    "Mock, *Handbook of Invented Gods*, Eintrag „Testus“",
   );
 
   // The pages of the sample are simply not written in the new language yet.

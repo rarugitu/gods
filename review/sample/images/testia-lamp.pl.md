@@ -33,7 +33,7 @@ Each citation of the page once, as the English and the Polish page print it.
 
 | English | Polish |
 |---|---|
-| Testor, *The Trials* 1, trans. Translator | Testor, *Próby* 1, tłum. Translator |
+| Testor, *The Trials* 1, trans. Translator | Testor, *Próby* 1, przeł. Translator |
 
 ## <a id="sec-image"></a>Image
 

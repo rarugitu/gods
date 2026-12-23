@@ -4,6 +4,10 @@
 // content/data/sources.yaml. The passage tools name the same works in
 // sources/passages/schemes.json. This test keeps the two in step: every
 // difference is either gone or named in KNOWN below, with its reason.
+//
+// It also keeps the content guide in step with the code: the citation table
+// of docs/CONTENT-GUIDE.md (section 11) shows, for the example address of
+// every scheme, the line that the site prints.
 // It reads files of the repository only; no network.
 
 import assert from "node:assert/strict";
@@ -12,10 +16,19 @@ import { join } from "node:path";
 import { test } from "node:test";
 import { fileURLToPath } from "node:url";
 
-import { loadContent } from "../../tools/lib/content.ts";
+import { parse } from "yaml";
+
+import {
+  citationParts,
+  formatCitation,
+  loadContent,
+  restsOnOurTranslation,
+} from "../../tools/lib/content.ts";
+import type { Citation } from "../../tools/lib/content.ts";
 
 const REPOSITORY = fileURLToPath(new URL("../../", import.meta.url));
 const SCHEMES = join(REPOSITORY, "sources/passages/schemes.json");
+const GUIDE = join(REPOSITORY, "docs/CONTENT-GUIDE.md");
 
 interface Names {
   en: string;
@@ -28,7 +41,8 @@ interface Scheme {
   namesWork?: boolean;
   worksFrom?: string;
   delegates?: string;
-  works: { id: string; names: Names }[];
+  example: string;
+  works?: { id: string; names: Names }[];
 }
 
 interface SchemesFile {
@@ -37,19 +51,13 @@ interface SchemesFile {
 }
 
 /**
- * Where content/data/sources.yaml knowingly differs from schemes.json. The
- * forms of the content guide (docs/CONTENT-GUIDE.md, section 11) are kept
- * until the owner settles them at gate G2.
+ * Where content/data/sources.yaml knowingly differs from schemes.json, each
+ * with its reason. A difference that is settled leaves this list; the test
+ * fails for an entry that is no longer a difference.
  */
 const KNOWN: Record<string, string> = {
-  "homeric-hymns":
-    'title: the guide cites one hymn, "Homeric Hymn 2"; the schemes name the collection "Homeric Hymns"',
-  smith:
-    'title: the guide\'s English form is the short "Dictionary"; the schemes give the full title in both languages',
-  "edda-lelewel":
-    'works: the schemes tell the editions apart as works "1807" and "1828", which are not valid keys of a content file; the guide\'s form has one title',
   "juengere-edda/gylfaginning":
-    'title: the guide names the part "Gylfis Betörung"; the schemes name it "Gylfaginning"',
+    'title: the book prints the German title of the part, "Gylfis Betörung" (sources/passages/checks/juengere-edda.md), and so do the guide and sources.yaml; the schemes name it "Gylfaginning"',
 };
 
 const model = loadContent(REPOSITORY);
@@ -126,13 +134,14 @@ test(
         const translated = Object.fromEntries(
           file.schemes
             .filter((other) => other.original !== undefined)
-            .flatMap((other) => other.works)
+            .flatMap((other) => other.works ?? [])
             .map((work) => [work.id, work.names]),
         );
         assert.deepEqual(works, translated, scheme.source);
         continue;
       }
-      const only = scheme.works.length === 1 ? scheme.works[0] : undefined;
+      const schemeWorks = scheme.works ?? [];
+      const only = schemeWorks.length === 1 ? schemeWorks[0] : undefined;
       if (only !== undefined && scheme.namesWork !== true) {
         // One work: the entry has a title and no works.
         assert.deepEqual(works, {}, scheme.source);
@@ -150,17 +159,17 @@ test(
       if (known(scheme.source)) {
         assert.notDeepEqual(
           Object.keys(works),
-          scheme.works.map((work) => work.id),
+          schemeWorks.map((work) => work.id),
           `${scheme.source}: no longer differs; remove it from KNOWN`,
         );
         continue;
       }
       assert.deepEqual(
         Object.keys(works),
-        scheme.works.map((work) => work.id),
+        schemeWorks.map((work) => work.id),
         `${scheme.source}: the same works, in the same order`,
       );
-      for (const work of scheme.works) {
+      for (const work of schemeWorks) {
         const key = `${scheme.source}/${work.id}`;
         if (known(key)) {
           assert.notDeepEqual(
@@ -178,5 +187,189 @@ test(
       [],
       "every known difference is still a difference",
     );
+  },
+);
+
+/**
+ * What the site prints for the example address of each scheme: English, then
+ * Polish. A statement with this one citation is printed so in the notes of a
+ * page. The guide's table of citations (section 11) repeats these lines.
+ *
+ * Several lines are not the form the guide proposes: the site prints the
+ * stored address as it stands, so a printed page keeps the English "p." on a
+ * Polish page and a book or a chapter has no word before it. The passage
+ * tool already gives the proposed form (`formatAddress`); the guide lists
+ * the difference among its open points. When the site prints that form, the
+ * lines here and in the guide change together.
+ */
+const PRINTED: Record<string, [string, string]> = {
+  hesiod: [
+    "Hesiod, *Theogony* 453–506, trans. Evelyn-White",
+    "Hezjod, *Teogonia* 453–506, przeł. Evelyn-White",
+  ],
+  iliad: [
+    "Homer, *Iliad* 1.1–7, trans. Murray",
+    "Homer, *Iliada* 1.1–7, przeł. Murray",
+  ],
+  iliada: [
+    "Homer, *Iliada* 1.22–47, trans. Dmochowski",
+    "Homer, *Iliada* 1.22–47, przeł. Dmochowski",
+  ],
+  odyssey: [
+    "Homer, *Odyssey* 1.1–7, trans. Murray",
+    "Homer, *Odyseja* 1.1–7, przeł. Murray",
+  ],
+  odyseja: [
+    "Homer, *Odyseja* 11 p. 284, trans. Siemieński",
+    "Homer, *Odyseja* 11 p. 284, przeł. Siemieński",
+  ],
+  "homeric-hymns": [
+    "*Homeric Hymns* 2.1–3, trans. Evelyn-White",
+    "*Hymny homeryckie* 2.1–3, przeł. Evelyn-White",
+  ],
+  apollodorus: [
+    "Apollodorus, *The Library* 1.6.1–3, trans. Frazer",
+    "Apollodoros, *Biblioteka* 1.6.1–3, przeł. Frazer",
+  ],
+  aeneid: [
+    "Virgil, *Aeneid* 1.1–7, trans. Fairclough",
+    "Wergiliusz, *Eneida* 1.1–7, przeł. Fairclough",
+  ],
+  eneida: [
+    "Virgil, *Eneida* 1.90–94, trans. Dmochowski",
+    "Wergiliusz, *Eneida* 1.90–94, przeł. Dmochowski",
+  ],
+  fasti: [
+    "Ovid, *Fasti* 1.1–7, trans. Frazer",
+    "Owidiusz, *Fasti* 1.1–7, przeł. Frazer",
+  ],
+  metamorphoses: [
+    "Ovid, *Metamorphoses* 1.1–7, trans. Miller",
+    "Owidiusz, *Metamorfozy* 1.1–7, przeł. Miller",
+  ],
+  przemiany: [
+    "Ovid, *Przemiany* 1.105–112, trans. Kiciński",
+    "Owidiusz, *Przemiany* 1.105–112, przeł. Kiciński",
+  ],
+  livy: [
+    "Livy, *History of Rome* 1.4.2, trans. Foster",
+    "Liwiusz, *Dzieje Rzymu* 1.4.2, przeł. Foster",
+  ],
+  plutarch: [
+    "Plutarch, *Romulus* 2.3–6, trans. Perrin",
+    "Plutarch, *Romulus* 2.3–6, przeł. Perrin",
+  ],
+  "poetic-edda": [
+    "*Poetic Edda*, Voluspo 45–46, trans. Bellows",
+    "*Edda poetycka*, Voluspo 45–46, przeł. Bellows",
+  ],
+  "prose-edda": [
+    "Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 20–22, trans. Anderson",
+    "Snorri Sturluson, *Edda prozaiczna*, The Fooling of Gylfe 20–22, przeł. Anderson",
+  ],
+  "edda-lelewel": [
+    "*Edda (1828)*, p. 45, trans. Lelewel",
+    "*Edda (1828)*, p. 45, przeł. Lelewel",
+  ],
+  saxo: [
+    "Saxo Grammaticus, *Danish History* 2 p. 54, trans. Elton",
+    "Saxo Gramatyk, *Gesta Danorum* 2 p. 54, przeł. Elton",
+  ],
+  heimskringla: [
+    "Snorri Sturluson, *Heimskringla*, Ynglinga Saga 4, trans. Laing",
+    "Snorri Sturluson, *Heimskringla*, Saga o Ynglingach 4, przeł. Laing",
+  ],
+  "edition-notes": [
+    "*Iliada (Dmochowski), vol. 3*, p. 159",
+    "*Iliada (Dmochowski), t. 3*, p. 159",
+  ],
+  smith: [
+    "Smith, *Dictionary of Greek and Roman Biography and Mythology*, Zeus",
+    "Smith, *Dictionary of Greek and Roman Biography and Mythology*, Zeus",
+  ],
+  bulfinch: [
+    "Bulfinch, *The Age of Fable* 3 p. 40",
+    "Bulfinch, *The Age of Fable* 3 p. 40",
+  ],
+  originals: [
+    "*Przemiany* 1.76–88 (our translation)",
+    "*Przemiany* 1.76–88 (przekład własny)",
+  ],
+  hyginus: [
+    "Hyginus, *Fabulae* 139 p. 17 (our translation)",
+    "Hyginus, *Fabulae* 139 p. 17 (przekład własny)",
+  ],
+  "juengere-edda": [
+    "Snorri Sturluson, *Die jüngere Edda*, Gylfis Betörung 26 (our translation)",
+    "Snorri Sturluson, *Die jüngere Edda*, Gylfis Betörung 26 (przekład własny)",
+  ],
+};
+
+/** The words a page prints around a citation, from the site's interface texts. */
+function wordsOf(lang: string): { translatedBy: string; ours: string } {
+  const texts = parse(
+    readFileSync(join(REPOSITORY, "src/i18n", `${lang}.yaml`), "utf8"),
+  ) as { notes: { translatedBy: string; ourTranslation: string } };
+  return {
+    translatedBy: texts.notes.translatedBy,
+    ours: texts.notes.ourTranslation,
+  };
+}
+
+/** The citation that a content file holds for an address of a scheme. */
+function citationOf(scheme: Scheme, address: string): Citation {
+  const named =
+    scheme.delegates === "sources" ||
+    scheme.worksFrom === "volumes" ||
+    scheme.namesWork === true ||
+    (scheme.works ?? []).length > 1;
+  const at = address.indexOf(" ");
+  const place = { volume: "any", pages: [0] };
+  return named && at > 0
+    ? {
+        source: scheme.source,
+        work: address.slice(0, at),
+        passage: address.slice(at + 1),
+        ...place,
+      }
+    : { source: scheme.source, passage: address, ...place };
+}
+
+test(
+  "the guide's table of citations shows what the site prints for each scheme's example",
+  {
+    skip: existsSync(SCHEMES)
+      ? false
+      : "sources/passages/schemes.json is not there",
+  },
+  () => {
+    const file = JSON.parse(readFileSync(SCHEMES, "utf8")) as SchemesFile;
+    const guide = readFileSync(GUIDE, "utf8");
+    assert.deepEqual(
+      Object.keys(PRINTED).sort(),
+      file.schemes.map((scheme) => scheme.source).sort(),
+      "one printed line per scheme",
+    );
+    for (const scheme of file.schemes) {
+      const cite = citationOf(scheme, scheme.example);
+      const expected = PRINTED[scheme.source];
+      assert.ok(expected);
+      for (const [index, lang] of ["en", "pl"].entries()) {
+        const words = wordsOf(lang);
+        const line = formatCitation(citationParts(model, cite, lang), words);
+        const printed = restsOnOurTranslation(model, [cite])
+          ? `${line} (${words.ours})`
+          : line;
+        assert.equal(printed, expected[index], `${scheme.source}, ${lang}`);
+        assert.ok(
+          guide.includes(`\`${scheme.example}\``),
+          `docs/CONTENT-GUIDE.md, section 11, gives the example address of ${scheme.source}: ${scheme.example}`,
+        );
+        assert.ok(
+          guide.includes(printed),
+          `docs/CONTENT-GUIDE.md, section 11, shows what the site prints for ${scheme.source} in "${lang}": ${printed}`,
+        );
+      }
+    }
   },
 );

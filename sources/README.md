@@ -8,7 +8,12 @@ The listed printings of [`docs/SOURCES.md`](../docs/SOURCES.md) as text, page by
 sources/
   README.md            this file: the format and its rules
   FETCH-METHOD.md      how the text is fetched, the trials, and what the fetch found
+  NAMES.md             the name map: how each source names each god, and how to search by it
+  PASSAGES.md          passage addresses: the scheme of each source and the page indexes
   fetch-plan.json      which scan of "Where to read" is which volume
+  names/               the name map: gods.json and one file per source
+  passages/            schemes.json, and per volume a profile, overrides and a page index;
+                       checks/<source>.md records the check of a scheme against page images
   library/
     volumes.json       the manifest: one entry per stored volume
     <volume>/text.txt      the text of the volume, one marker per scan page
@@ -167,6 +172,9 @@ All tools are TypeScript run directly by Node 24, with no dependencies.
 | `node tools/sources/verify.ts` | Verifies checksums, the manifest, the plan and `SOURCES.md` against each other. `--complete` also fails while any scan is neither stored nor recorded as having no text |
 | `node tools/sources/page-image.ts <volume> <page> <file.jpg>` | Downloads the image of one scan page, to compare it with the text. `--width <pixels>` sets the size |
 | `node tools/sources/sample-pages.ts <volume>` | Draws five scan pages at random (seeded, so the draw can be repeated) for a check against the images. `--count <n>` and `--seed <n>` change the draw |
+| `node tools/sources/find.ts <pantheon>/<id>` | Finds the places where the sources name a god, through the name map. See [`NAMES.md`](NAMES.md) |
+| `node tools/sources/names.ts verify` | Checks the name map against the stored text; the other commands of `names.ts` fill and inspect it. See [`NAMES.md`](NAMES.md) |
+| `node tools/sources/passages.ts resolve <source> "<address>"` | Gives the scan pages of a passage; `schemes`, `modes`, `page`, `check`, `sample`, `build` and `verify` are the other commands. See [`PASSAGES.md`](PASSAGES.md) |
 | `node --test "tests/unit/*.test.ts"` | The unit tests |
 
 For code, `tools/lib/library.ts` is the reader: `listVolumes()`, `loadVolume(id)` → `{ meta, pages: [{ index, printed, lang, text }] }`, `findQuote(…)`, `verifyChecksums()`. `tools/lib/sources.ts` reads `SOURCES.md`: `loadSources()`, `sourceById(id)`, `rankOf(id)`, `scansOf(id)`.

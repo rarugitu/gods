@@ -56,7 +56,7 @@ Each citation of the page once, as the English and the Polish page print it.
 
 | English | Polish |
 |---|---|
-| Mock, *Handbook of Invented Gods* entry "Testus" | Mock, *Handbook of Invented Gods* hasło „Testus” |
+| Mock, *Handbook of Invented Gods*, entry "Testus" | Mock, *Handbook of Invented Gods*, hasło „Testus” |
 
 ## <a id="approval"></a>Approval
 

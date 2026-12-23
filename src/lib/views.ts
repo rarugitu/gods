@@ -14,6 +14,7 @@
 
 import {
   citationParts,
+  citationTitles,
   formatCitation,
   resolveInline,
   resolveRef,
@@ -48,18 +49,19 @@ export interface CitationSegment {
 }
 
 /**
- * A citation in pieces, so that a template can mark the titles. It is the
- * loader's `formatCitation` read back: a test proves that the pieces, with
- * `*` around the titles, are that function's line, whatever the parts.
+ * A citation in pieces, so that a template can mark the titles of works. It
+ * is the loader's `formatCitation` read back: a test proves that the pieces,
+ * with `*` around the titles, are that function's line, whatever the parts.
+ * The name of a part of a book is no title of a work and stays plain text.
  */
 export function citationSegments(
   parts: CitationParts,
   words: { translatedBy: string },
 ): CitationSegment[] {
   const line = formatCitation(parts, words);
-  const titles = [parts.title, parts.work].filter(
-    (title): title is string => title !== undefined,
-  );
+  const titles = citationTitles(parts)
+    .filter((title) => title.marked)
+    .map((title) => title.text);
   const segments: CitationSegment[] = [];
   let rest = line;
   for (const title of titles) {

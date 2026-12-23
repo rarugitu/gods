@@ -56,7 +56,7 @@ Name forms that carry a citation:
 
 <strong>Other spelling: Probus (`la`, Latin)</strong>
 
-- *Ballada o próbach* stanza 1, trans. Tłumacz<br>source `ballad` · rank 2 · group A · volume `ballad-1` · [scan page 0](https://polona.pl/item-view/00000000-0000-4000-8000-000000000001?page=0) (printed 1)
+- *Ballada o próbach*, stanza 1, trans. Tłumacz<br>source `ballad` · rank 2 · group A · volume `ballad-1` · [scan page 0](https://polona.pl/item-view/00000000-0000-4000-8000-000000000001?page=0) (printed 1)
 
   ⚠️ No passage is quoted for this citation.
 
@@ -138,7 +138,7 @@ Name forms that carry a citation:
 
 Belongs to the variant [`mother-nulla`](#var-mother-nulla), not to the main version.
 
-- Mock, *Handbook of Invented Gods* entry "Testus"<br>source `handbook` · rank 3 · group B · volume `handbook-1` · [scan page 0](https://archive.org/details/handbook00mock/page/n0/mode/1up) (printed 1)
+- Mock, *Handbook of Invented Gods*, entry "Testus"<br>source `handbook` · rank 3 · group B · volume `handbook-1` · [scan page 0](https://archive.org/details/handbook00mock/page/n0/mode/1up) (printed 1)
 
   > Others make Nulla his mother.
 
@@ -150,7 +150,7 @@ Belongs to the variant [`mother-nulla`](#var-mother-nulla), not to the main vers
 
 <strong>Counterparts: Testus<sup>→ mockish/testus</sup></strong>
 
-- Mock, *Handbook of Invented Gods* entry "Testus"<br>source `handbook` · rank 3 · group B · volume `handbook-1` · [scan page 0](https://archive.org/details/handbook00mock/page/n0/mode/1up) (printed 1)
+- Mock, *Handbook of Invented Gods*, entry "Testus"<br>source `handbook` · rank 3 · group B · volume `handbook-1` · [scan page 0](https://archive.org/details/handbook00mock/page/n0/mode/1up) (printed 1)
 
   > The Mockish people called him by the same name.
 
@@ -174,7 +174,7 @@ Belongs to the variant [`mother-nulla`](#var-mother-nulla), not to the main vers
 
   **Shown on the English page** as it stands (also shown on the Polish page: see that sheet).
 
-- *Ballada o próbach* stanza 1, trans. Tłumacz<br>source `ballad` · rank 2 · group A · volume `ballad-1` · [scan page 0](https://polona.pl/item-view/00000000-0000-4000-8000-000000000001?page=0) (printed 1)
+- *Ballada o próbach*, stanza 1, trans. Tłumacz<br>source `ballad` · rank 2 · group A · volume `ballad-1` · [scan page 0](https://polona.pl/item-view/00000000-0000-4000-8000-000000000001?page=0) (printed 1)
 
   > Probus, pierwszy z bogow prob, strzegł lampy
 
@@ -264,7 +264,7 @@ Main version: rank 1 (`testament`). This variant: rank 3 (`handbook`). ✅ The m
 
 <strong>A later handbook says that the lamp was kept by <ins>Testia</ins><sup>→ testian/testia</sup>, not by Testus.</strong>
 
-- Mock, *Handbook of Invented Gods* entry "Testus"<br>source `handbook` · rank 3 · group B · volume `handbook-1` · [scan page 0](https://archive.org/details/handbook00mock/page/n0/mode/1up) (printed 1)
+- Mock, *Handbook of Invented Gods*, entry "Testus"<br>source `handbook` · rank 3 · group B · volume `handbook-1` · [scan page 0](https://archive.org/details/handbook00mock/page/n0/mode/1up) (printed 1)
 
   > Some say that the lamp was kept not by Testus but by Testia.
 
@@ -284,7 +284,7 @@ Relatives that belong to this variant: [`rel-nulla`](#st-rel-nulla).
 
 <strong>The same handbook makes Nulla<sup>→ testian/nulla, no page yet</sup> his mother.</strong>
 
-- Mock, *Handbook of Invented Gods* entry "Testus"<br>source `handbook` · rank 3 · group B · volume `handbook-1` · [scan page 0](https://archive.org/details/handbook00mock/page/n0/mode/1up) (printed 1)
+- Mock, *Handbook of Invented Gods*, entry "Testus"<br>source `handbook` · rank 3 · group B · volume `handbook-1` · [scan page 0](https://archive.org/details/handbook00mock/page/n0/mode/1up) (printed 1)
 
   > Others make Nulla his mother.
 
