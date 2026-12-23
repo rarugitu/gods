@@ -1,0 +1,29 @@
+# Invented test page: the introduction to a pantheon. Its sentences are about
+# mythology, so each one is cited.
+id: intro-testian
+place: pantheon
+pantheon: testian
+subject: mythology
+title:
+  en: Testian mythology
+  pl: Mitologia testyjska
+body:
+  - type: paragraph
+    claims:
+      - id: i1
+        text:
+          en: The Testians told of sample gods, the first of whom was [[testus|Testus]].
+          pl: Testyjczycy opowiadali o bogach prób, z których pierwszym był [[testus|Testus]].
+        cites:
+          - source: testament
+            work: trials
+            passage: "1"
+            volume: testament-1
+            pages: [1]
+            quotes:
+              - text: Testus was the first of the sample gods
+      - id: i2
+        text:
+          en: The pages below tell their stories.
+          pl: Poniższe strony opowiadają ich historie.
+        exempt: Navigation.

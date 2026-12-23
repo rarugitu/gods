@@ -1,0 +1,29 @@
+# The pantheons of the site. Adding one takes an entry here and its pages
+# under content/gods/<id>/; no code changes.
+#
+# name       short label, an adjective
+# mythology  the name of the mythology
+# gods       the name of its gods as a group
+# order      position in lists; lower comes first
+# accent     the name of the pantheon's accent colour among the design values
+# sections   kinds of section (sections.yaml) that belong to the page
+#            template of this pantheon, besides the fixed parts
+greek:
+  name: { en: Greek, pl: grecki }
+  mythology: { en: Greek mythology, pl: Mitologia grecka }
+  gods: { en: Greek gods, pl: Bogowie greccy }
+  order: 1
+  accent: accent-greek
+roman:
+  name: { en: Roman, pl: rzymski }
+  mythology: { en: Roman mythology, pl: Mitologia rzymska }
+  gods: { en: Roman gods, pl: Bogowie rzymscy }
+  order: 2
+  accent: accent-roman
+  sections: [worship, festivals]
+norse:
+  name: { en: Norse, pl: nordycki }
+  mythology: { en: Norse mythology, pl: Mitologia nordycka }
+  gods: { en: Norse gods, pl: Bogowie nordyccy }
+  order: 3
+  accent: accent-norse

@@ -1,0 +1,59 @@
+# Invented test page: a group.
+id: sample-sisters
+pantheon: testian
+type: group
+
+name:
+  en: Sample Sisters
+  pl: Siostry Próbki
+
+relatives:
+  - id: prima
+    kind: member
+    name: { en: Prima, pl: Prima }
+    cites:
+      - source: testament
+        work: trials
+        passage: "2"
+        volume: testament-1
+        pages: [2]
+        quotes:
+          - text: Prima, Secunda and Tertia were their names.
+  - id: secunda
+    kind: member
+    name: { en: Secunda, pl: Secunda }
+    cites:
+      - source: testament
+        work: trials
+        passage: "2"
+        volume: testament-1
+        pages: [2]
+        quotes:
+          - text: Prima, Secunda and Tertia were their names.
+  - id: tertia
+    kind: member
+    name: { en: Tertia, pl: Tertia }
+    cites:
+      - source: testament
+        work: trials
+        passage: "2"
+        volume: testament-1
+        pages: [2]
+        quotes:
+          - text: Prima, Secunda and Tertia were their names.
+
+summary:
+  - id: s1
+    text:
+      en: The Sample Sisters are three, and they sing when a trial passes.
+      pl: Siostry Próbki są trzy i śpiewają, gdy próba się powiedzie.
+    cites:
+      - source: testament
+        work: trials
+        passage: "2"
+        volume: testament-1
+        pages: [2]
+        quotes:
+          - text: The Sample Sisters, three in number, sang when a trial passed
+
+notKnown: [original, otherNames, domains, symbols, myths, variants, image, rites]

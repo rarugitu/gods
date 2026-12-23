@@ -1,0 +1,21 @@
+parent:
+  label: { en: Parents, pl: Rodzice, de: Eltern }
+  inverse: child
+child:
+  label: { en: Children, pl: Dzieci, de: Kinder }
+  inverse: parent
+sibling:
+  label: { en: Siblings, pl: Rodzeństwo, de: Geschwister }
+  inverse: sibling
+member:
+  label: { en: Members, pl: Skład grupy, de: Mitglieder }
+  inverse: member-of
+member-of:
+  label: { en: Member of, pl: Należy do, de: Gehört zu }
+  inverse: member
+counterpart:
+  label: { en: Counterparts, pl: Odpowiedniki, de: Entsprechungen }
+  inverse: counterpart
+rival:
+  label: { en: Rivals, pl: Rywale, de: Rivalen }
+  inverse: rival

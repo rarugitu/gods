@@ -1,0 +1,48 @@
+# Invented test page in a fourth pantheon and in three languages.
+id: fixtus
+pantheon: fixturian
+type: god
+
+name:
+  en: Fixtus
+  pl: Fikstus
+  de: Fixtus
+
+domains:
+  - domain: fixtures
+    cites:
+      - source: handbook
+        passage: { en: entry "Testus", pl: hasło „Testus”, de: Eintrag „Testus“ }
+        volume: handbook-1
+        pages: [0]
+
+relatives:
+  - id: rel-testus
+    kind: rival
+    name: { en: Testus, pl: Testus, de: Testus }
+    ref: testian/testus
+    cites:
+      - source: handbook
+        passage: { en: entry "Testus", pl: hasło „Testus”, de: Eintrag „Testus“ }
+        volume: handbook-1
+        pages: [0]
+
+summary:
+  - id: s1
+    text:
+      en: Fixtus is the rival of [[testian/testus|Testus]].
+      pl: Fikstus jest rywalem [[testian/testus|Testusa]].
+      de: Fixtus ist der Rivale des [[testian/testus|Testus]].
+    cites:
+      - source: handbook
+        passage: { en: entry "Testus", pl: hasło „Testus”, de: Eintrag „Testus“ }
+        volume: handbook-1
+        pages: [0]
+        quotes:
+          - text: A god of the Testians.
+            shown:
+              de:
+                text: Ein Gott der Testier.
+                ours: true
+
+notKnown: [original, otherNames, symbols, myths, variants, image]

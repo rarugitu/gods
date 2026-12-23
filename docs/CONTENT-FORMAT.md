@@ -1,0 +1,625 @@
+# Content format
+
+How the content of the site is stored: one YAML file per page, holding every language of that page, with a citation on every sentence about mythology.
+
+This file describes the format. How pages are *written* (lengths, tone, names, citation style) is in [`CONTENT-GUIDE.md`](CONTENT-GUIDE.md). The rules behind both are in [`PRD.md`](PRD.md), section 7.
+
+**The examples here are invented.** Testus, Testia, the Mock Mountain and the books that describe them exist in no mythology and no library. They are the fixtures of the tests (`tests/unit/fixtures/content/sample/`), where each example can be read in full.
+
+## 1. Aims
+
+- **Data, not code.** Pantheons, languages, domains, kinds of relation and every other list are data files. A fourth pantheon or a third language takes data files and content, and no change to the code (section 12).
+- **One sentence per item.** Every sentence has its own id, its text in each language and its citations. Review sheets, the pre-check and the translation all work sentence by sentence.
+- **Readable changes.** A change to one sentence is a change to a few lines of one file, which reads well on GitHub.
+- **Strict.** An unknown key, a missing text, a reference that leads nowhere: each is an error with the file, the line and what was expected.
+- **Approved text cannot change unnoticed.** An approval stores a fingerprint of what the reader sees (section 10).
+
+## 2. Files, ids and addresses
+
+```
+content/
+  data/                       the lists (section 4)
+  gods/<pantheon>/<id>.yaml   god and group pages (section 6)
+  glossary/<id>.yaml          glossary entries (section 7)
+  images/<id>.yaml            image records, each with its image file next to it (section 8)
+  pages/<id>.yaml             plain pages (section 9)
+```
+
+An **id** is lower-case letters and digits in words joined by single hyphens, starting with a letter: `zeus`, `mock-mountain`, `s1`. Ids are the same in every language and are never translated.
+
+Every file states its own `id`, and it must be the file's name. A god page also states its `pantheon`, which must be its folder. So a copied file cannot keep the wrong identity unnoticed.
+
+| File | Key | Address of the page |
+|---|---|---|
+| `content/gods/greek/apollo.yaml` | `greek/apollo` | `/<lang>/greek/apollo/` |
+| `content/gods/roman/apollo.yaml` | `roman/apollo` | `/<lang>/roman/apollo/` |
+| `content/glossary/mock-mountain.yaml` | `glossary:mock-mountain` | `/<lang>/glossary/#mock-mountain` |
+| `content/images/testus-statue.yaml` | `image:testus-statue` | none |
+| `content/pages/about.yaml` | `page:about` | by its `place` (section 9) |
+
+The **key** names a file among all content. The pantheon is part of a god's key, so the two Apollos do not clash. Addresses start with the language code and are otherwise the same in every language, so the language switch stays on the same page. The site puts its address prefix (`/gods`) in front.
+
+Three things follow, and the format check enforces them: no pantheon may have the id `glossary`; no plain page with its own address may have the id of a pantheon or `glossary`; file names are ids followed by `.yaml`.
+
+## 3. Writing the YAML
+
+- YAML 1.2. `no`, `yes` and `on` are ordinary words, and a date such as `2026-12-23` is text.
+- Put a text in quotes when it starts with `[`, `{`, `*`, `"`, `'` or `&`, when it holds `: ` or ` #`, and when it is only digits (`passage: "453"`). A sentence that starts with a reference is the usual case: `en: "[[testia|Testia]] counts the trials."`
+- Anchors and aliases (`&name`, `*name`) are not used.
+- A key appears once in a map. Unknown keys are errors.
+- An empty list is an error: leave the key out when there is nothing to list.
+- Every text is stored in Unicode form NFC, without white space at its ends. The loader brings texts into that form, so trailing spaces never matter.
+- Comments (`# …`) are welcome. Nothing reads them.
+
+## 4. Data files
+
+All in `content/data/`. Every label is given in **every** language of `languages.yaml`; a missing one is an error. Except where an `order` is named, the order of a file is the display order.
+
+### `languages.yaml`: the languages of the site
+
+```yaml
+en:
+  name: English # the language's own name for itself
+  default: true # exactly one: the language pages are drafted in, and the fallback of the bare address
+pl:
+  name: Polski
+```
+
+The keys are BCP 47 codes. They are the first part of every address and the keys of every text.
+
+### `pantheons.yaml`
+
+```yaml
+roman:
+  name: { en: Roman, pl: rzymski } # short label, an adjective
+  mythology: { en: Roman mythology, pl: Mitologia rzymska }
+  gods: { en: Roman gods, pl: Bogowie rzymscy }
+  order: 2 # position in lists; lower comes first; no two alike
+  accent: accent-roman # the name of the accent colour among the design values
+  sections: [worship, festivals] # optional: kinds of section that belong to this pantheon's page template
+```
+
+The key is the pantheon's id: the folder of its pages and the second part of their addresses.
+
+### `domains.yaml`, `glossary-kinds.yaml`, `foreign-languages.yaml`
+
+```yaml
+sky:
+  label: { en: Sky, pl: Niebo }
+```
+
+- `domains.yaml`: what a god can be the god of, for the page and the filters. Kept short; a domain is added when a page needs it.
+- `glossary-kinds.yaml`: `being`, `person`, `place`, `object`.
+- `foreign-languages.yaml`: language tags for names and words that are in no language of the site (`grc`, `la`, `non`). The key is a BCP 47 tag; a script can be part of it (`grc-Latn`). The site marks such words with the tag in the HTML. The codes of `languages.yaml` are valid tags too.
+
+### `relations.yaml`: kinds of relation
+
+```yaml
+parent:
+  label: { en: Parents, pl: Rodzice } # the heading over relatives of this kind
+  inverse: child # the same relation seen from the other side
+child:
+  label: { en: Children, pl: Dzieci }
+  inverse: parent
+sibling:
+  label: { en: Siblings, pl: Rodzeństwo }
+  inverse: sibling # a kind may be its own inverse
+```
+
+Two kinds that are each other's inverse must name each other.
+
+### `licences.yaml`, `sections.yaml`
+
+```yaml
+# licences.yaml: what an image's licence may be
+cc0:
+  label: { en: CC0 1.0, pl: CC0 1.0 }
+  url: https://creativecommons.org/publicdomain/zero/1.0/ # optional
+
+# sections.yaml: kinds of section besides summary, myths and variants
+worship:
+  title: { en: Worship, pl: Kult }
+```
+
+### `source-groups.yaml` and `sources.yaml`: how citations are printed
+
+[`SOURCES.md`](SOURCES.md) stays the one list of sources: their ids, their order and their groups are read from it. These two files add only what a page needs to *print* a citation in each language.
+
+```yaml
+# source-groups.yaml: one entry per group of SOURCES.md
+C:
+  label: { en: "Works in other languages, in our own translation", pl: "…" }
+  ourTranslation: true # we translate these sources ourselves
+```
+
+```yaml
+# sources.yaml: one entry per source that is cited
+testament: # a source id of SOURCES.md
+  author: { en: Testor, pl: Testor } # optional
+  works: # for a source that holds several works
+    trials:
+      title: { en: The Trials, pl: Próby }
+    lamps:
+      title: { en: The Lamps, pl: Lampy }
+  translator: Translator # optional; printed after "trans." / "tłum."
+handbook:
+  author: { en: Mock, pl: Mock }
+  title: { en: Handbook of Invented Gods, pl: Handbook of Invented Gods } # for a source that is one work
+```
+
+A citation is printed as *author, title, work passage, translator*, each part where the entry has it: "Testor, *The Trials* 1, trans. Translator". The word for "translated by" is an interface text of the site. A source needs its entry before the first page cites it. An entry needs at least one of `author`, `title` and `works`.
+
+## 5. Texts, sentences and citations
+
+### Texts in every language
+
+A text that readers see is a map from language code to text:
+
+```yaml
+name:
+  en: Testus
+  pl: Testus
+```
+
+**A file holds every text of a language, or none of them.** A page drafted in English has only `en` texts and passes the format check; it is reported as "not written in pl yet". Once one `pl` text is there, every text of the file needs its `pl`. A half-translated page is an error.
+
+A few texts are often the same in every language (the address of a passage, a creator's name). They may be written once, as plain text, or per language:
+
+```yaml
+passage: "1–2"
+passage: { en: stanza 1, pl: strofa 1 }
+```
+
+### Claims
+
+The text of a page is a list of **claims**. A claim is one sentence:
+
+```yaml
+- id: s2 # stable; unique in the file; never reused for another sentence
+  text: # one line per language
+    en: He keeps the lamp on the [[glossary:mock-mountain|Mock Mountain]], and his sister [[testia|Testia]] counts the trials.
+    pl: Strzeże lampy na [[glossary:mock-mountain|Górze Atrap]], a jego siostra [[testia|Testia]] liczy próby.
+  cites: # at least one citation …
+    - source: testament
+      work: trials
+      passage: "1"
+      volume: testament-1
+      pages: [1]
+      quotes:
+        - text: Testia his sister counted the trials, and none was lost.
+  check: { … } # the pre-check's verdict (section 10)
+  flags: [ … ] # doubts for the owner (section 10)
+```
+
+A sentence that says nothing about mythology (it only points to another page, say) carries the reason instead of citations:
+
+```yaml
+- id: s4
+  text:
+    en: "The Mockish people knew him too: see [[mockish/testus|the Mockish Testus]]."
+    pl: "Znał go także lud atrap: zobacz [[mockish/testus|Testusa atrapowego]]."
+  exempt: Navigation. The pairing itself is cited under the relatives.
+```
+
+A claim has `cites` or `exempt`, never both and never neither. (On a plain page about the site itself, neither is needed: section 9.)
+
+### Inline marks
+
+A sentence may hold four marks. They do not nest.
+
+| Mark | Meaning | Shown as |
+|---|---|---|
+| `[[target\|words]]` | A reference to a page, an entry or an outside address | A link with these words when the target exists, is written in the reader's language and may be shown; the plain words otherwise |
+| `{{tag\|words}}` | Words in another language, with their tag | The words, marked with the language in the HTML |
+| `*words*` | The title of a work | Emphasis |
+| `\[` `\]` `\{` `\}` `\*` `\|` `\\` | A plain character | The character |
+
+Targets:
+
+| Target | Points to |
+|---|---|
+| `greek/zeus` | The god or group page `content/gods/greek/zeus.yaml` |
+| `zeus` | The same, in the pantheon of the file the sentence is in. Only in a god or group page and in the introduction of a pantheon |
+| `glossary:typhon` | A glossary entry |
+| `page:about` | A plain page |
+| `https://…` | An outside address |
+
+**The words are always given**, because they are what the reader sees: the name in the right case (`[[testus|Testusa]]`), or other words entirely. So a page **may name a god who has no page yet**: `[[nulla|Nulla]]` shows "Nulla" as plain text today and becomes a link on the day `nulla.yaml` exists, with no change to this file. The format check lists such references as notes ("does not exist yet"), not as problems; a mistyped id shows up in that list. The pantheon of a target must exist.
+
+A single `[` or `]` is a plain character, which the square brackets of quotes rely on. Names, titles, labels and alt texts are plain: marks in them are errors.
+
+### Citations
+
+```yaml
+cites:
+  - source: testament # a source id of SOURCES.md
+    work: trials # a work of that source, from data/sources.yaml; needed when the source holds several
+    passage: "1–2" # where in the work: lines, chapter and section, stanza, entry
+    volume: testament-1 # the volume of the source library (sources/library/)
+    pages: [1] # scan page indexes in that volume, from 0, rising
+    quotes: # optional
+      - text: >- # word for word, as the STORED text of the volume has it
+          Testus was the first of the sample gods, and he kept
+          the lamp of trials upon the Mock Mountain.
+        page: 1 # optional: the one scan page it is on, when the citation names several
+        shown: # optional: the languages whose pages show this quote
+          en: {} # as it stands
+          pl: # in other words:
+            text: Testus był pierwszym z bogów prób i strzegł lampy prób na Górze Atrap.
+            ours: true # our own translation; the page marks it as ours
+```
+
+What is stored and what is derived:
+
+| Part of "Testor, *The Trials* 1–2, trans. Translator" | Comes from |
+|---|---|
+| The source and its rank | `source`, looked up in `SOURCES.md` |
+| Author, title of the work, translator | `data/sources.yaml`, by `source` and `work`, in the language of the page |
+| The passage | `passage` |
+| The scan page, for the review sheet and the quote check | `volume` and `pages` |
+| "our translation" | A claim all of whose sources are in a group with `ourTranslation: true` (`data/source-groups.yaml`) |
+
+**Quotes** do two jobs:
+
+1. **Evidence.** `text` is the passage the claim rests on, word for word as the *stored* text of the volume has it, recognition errors included. The quote check finds it in the library; the review sheet shows it next to the claim. Line breaks and runs of spaces in it do not matter. A quote without `shown` is evidence only and never appears on the site.
+2. **Shown quotes.** `shown` names the languages whose pages print the quote, and in which words:
+
+| Case | Written as |
+|---|---|
+| The page prints the words of the edition, in the edition's language | `shown: { en: {} }`. Give `text` when the printed words differ from the stored ones: a recognition error corrected against the page image, which wins |
+| A Polish page prints a listed Polish translation of 1800–1873 | The citation's `text` is **as printed** (the quote check compares it with the library). `shown.pl.text` is the same passage **in modern spelling, with changed names in square brackets**: this is what the page prints |
+| A page prints our own translation, because no listed translation in its language exists | `shown.<lang>: { text: …, ours: true }` |
+
+```yaml
+- source: ballad # a listed Polish printing
+  passage: { en: stanza 1, pl: strofa 1 }
+  volume: ballad-1
+  pages: [0]
+  quotes:
+    - text: Probus, pierwszy z bogow prob, strzegł lampy # as printed
+      shown:
+        pl:
+          text: "[Testus], pierwszy z bogów prób, strzegł lampy" # as shown
+```
+
+A quote is plain text: inline marks are not read in it. A quote that runs over a page break is cited as two quotes.
+
+## 6. God page and group page
+
+`content/gods/<pantheon>/<id>.yaml`. A group (the Sample Sisters) is the same file with `type: group`; its members are relatives of a kind such as `member`.
+
+```yaml
+id: testus # the file's name
+pantheon: testian # the file's folder; an id of data/pantheons.yaml
+type: god # god | group
+
+name: # the one main name per language
+  en: Testus
+  pl: Testus
+original: # the name in its own language and script
+  text: Τέστος
+  lang: grc # a tag of data/foreign-languages.yaml or a language of the site
+otherNames: # other spellings, each with the language it is in
+  - text: Probus
+    lang: la
+    cites: [ … ] # optional for name forms
+
+domains:
+  - domain: trials # an id of data/domains.yaml; each once
+    cites: [ … ] # needed
+    check: { … }
+
+symbols:
+  - id: staff
+    name: { en: checkered staff, pl: laska w kratę }
+    cites: [ … ]
+
+relatives:
+  - id: rel-testia
+    kind: sibling # an id of data/relations.yaml
+    name: { en: Testia, pl: Testia } # as the page prints it, in each language
+    ref: testia # optional: the relative's page or glossary entry, whether it exists yet or not
+    cites: [ … ]
+  - id: rel-protos
+    kind: parent
+    name: { en: Protos, pl: Protos } # no ref: a plain name
+    cites: [ … ]
+  - id: rel-nulla
+    kind: parent
+    name: { en: Nulla, pl: Nulla }
+    ref: nulla # no page yet: plain text until there is one
+    variant: mother-nulla # this relation belongs to that variant, not to the main version
+    cites: [ … ]
+
+summary: # claims (section 5); at least one
+  - id: s1
+    text: { … }
+    cites: [ … ]
+
+myths: # the main myths, each a titled list of claims
+  - id: relighting
+    title: { en: The relighting of the lamp, pl: Ponowne zapalenie lampy }
+    claims:
+      - id: m1
+        text: { … }
+        cites: [ … ]
+
+variants: # versions that differ from the main one
+  - id: keeper-testia
+    of: s1 # the id of the claim, myth, symbol or relative of the main version it differs from
+    title: { en: Testia as the keeper, pl: Testia jako strażniczka } # optional
+    claims:
+      - id: v1
+        text: { … }
+        cites: [ … ]
+
+sections: # optional further sections; kinds from data/sections.yaml, each once
+  - kind: rites
+    claims: [ … ]
+
+notKnown: [symbols, variants] # template parts the listed sources say nothing about
+
+image: testus-statue # the id of an image record
+
+flags: [ … ] # doubts about the page as a whole (section 10)
+approvals: { … } # section 10
+```
+
+Rules the format check enforces:
+
+- **Ids.** The ids of claims, myths, variants, symbols and relatives share one space in the file and are unique in it. A statement is addressed as *file key* + *id* (`testian/testus` `s1`); a domain as `domain:<id>`.
+- **Relatives.** `name` is always given, so the page reads the same before and after the relative gets a page. When `ref` leads to a file that exists, the name must be that file's main name in each language. `ref` is a god or group page or a glossary entry.
+- **Variants.** `of` names something of the main version: not a variant, not a claim inside one. "The main version cites the highest-ranked source" is then a comparison of two sets of citations: those of what `of` names (for a myth, all its claims) and those of the variant's own claims and of the relatives marked with it. The loader gives both sets (`variantTargets`, `variantStatements`, `bestRank`).
+- **Family trees** (phase 2) read `relatives`: the entries without `variant` are the main line, those with one are the other versions, each with its source.
+- **The page template** is: `original`, `otherNames`, `domains`, `symbols`, `relatives`, `myths`, `variants`, `image`, and the `sections` its pantheon lists in `pantheons.yaml`. `name` and `summary` are always needed. A part is either filled or listed in `notKnown`, never both; a part that is neither is *missing* and the page is not done (`templateStatus`). The site prints "not known from the sources" for a part listed in `notKnown`.
+- A Roman page with one line that points to the Greek page is a claim with a reference, cited or `exempt` as the content guide says.
+
+## 7. Glossary entry
+
+`content/glossary/<id>.yaml`: a being, a person, a place or an object that the stories mention and that has no page.
+
+```yaml
+id: mock-mountain
+kind: place # an id of data/glossary-kinds.yaml
+term:
+  en: Mock Mountain
+  pl: Góra Atrap
+original: { text: …, lang: … } # optional, as on a god page
+otherNames: # optional
+  - text: mons fictus
+    lang: la
+pantheons: [testian] # optional: the pantheons whose stories mention it
+
+claims: # short; each cited
+  - id: g1
+    text:
+      en: The Mock Mountain is where [[testian/testus|Testus]] keeps the lamp of trials.
+      pl: Góra Atrap to miejsce, w którym [[testian/testus|Testus]] strzeże lampy prób.
+    cites: [ … ]
+
+approvals:
+  en:
+    date: 2026-12-23
+    fingerprint: sha256:5c1f… # section 10
+    with: testian/testus # the page it was approved with: the page that first needed it
+```
+
+A glossary entry belongs to no pantheon, so a reference in it always names the pantheon (`[[testian/testus|…]]`).
+
+## 8. Image record
+
+`content/images/<id>.yaml`, with the image file in the same folder. An image file without a record is an error, and so is a record without its file.
+
+```yaml
+id: testus-statue
+file: testus-statue.png # an id and .jpg, .jpeg, .png, .webp, .avif or .svg
+title: # of the work
+  en: Testus with his staff
+  pl: Testus z laską
+creator: Fixture Workshop # plain, or per language
+date: { en: about 1650, pl: ok. 1650 }
+origin: https://museum.example/objects/1 # the page of the holding institution the image was taken from
+licence: public-domain # an id of data/licences.yaml
+institution: Example Museum of Fixtures # the museum or library that holds the work
+credit: Example Museum of Fixtures, object 1 # the credit line, following the institution's record
+alt: # what the image shows, for readers who do not see it
+  en: A marble figure of a bearded god who holds a checkered staff.
+  pl: Marmurowa figura brodatego boga, który trzyma laskę w kratę.
+aiGenerated: false
+approvals: { … } # section 10
+```
+
+An AI-generated image has `aiGenerated: true`, and the site then labels it visibly in every language. It records how it was made instead of where it came from, and may cite the passages that describe what it shows:
+
+```yaml
+aiGenerated: true
+ai:
+  tool: Fixture Painter 1
+  date: 2026-12-23
+  prompt: A woman counting beside a lamp, in the style of an engraving.
+  cites: [ … ] # optional: the attributes shown, as the sources describe them
+```
+
+`origin` and `institution` are needed unless the image is AI-generated; `ai` is needed when it is, and an error when it is not.
+
+## 9. Plain page
+
+`content/pages/<id>.yaml`: home, about, privacy, the introduction to each mythology, "not found".
+
+```yaml
+id: intro-testian
+place: pantheon # where the page sits (below)
+pantheon: testian # with place: pantheon only
+subject: mythology # site | mythology
+title:
+  en: Testian mythology
+  pl: Mitologia testyjska
+body: # blocks, in order
+  - type: heading
+    text: { en: The sample gods, pl: Bogowie prób }
+  - type: paragraph # its sentences
+    claims:
+      - id: i1
+        text:
+          en: The Testians told of sample gods, the first of whom was [[testus|Testus]].
+          pl: Testyjczycy opowiadali o bogach prób, z których pierwszym był [[testus|Testus]].
+        cites: [ … ]
+  - type: list # its items, one claim each
+    claims: [ … ]
+approvals: { … }
+```
+
+| `place` | Address | How many |
+|---|---|---|
+| `home` | `/<lang>/` | one |
+| `pantheon` | `/<lang>/<pantheon>/`: the introduction to that mythology | one per pantheon |
+| `page` | `/<lang>/<id>/` | any |
+| `not-found` | none: the page shown for an address that does not exist | one |
+
+**`subject` decides whether citations are needed.** It is a field, not a list in the code:
+
+- `subject: site`: the page is about the site itself (about, privacy, home, "not found"). Its sentences need neither `cites` nor `exempt`.
+- `subject: mythology`: every sentence is a claim like any other, with `cites` or `exempt`. The introductions to the mythologies are of this kind.
+
+The sentences of a plain page are claims too, each with its id, so that they are translated and reviewed one by one.
+
+## 10. Verdicts, flags, approvals
+
+### The pre-check's verdict
+
+Everything that carries citations (a claim, a domain, a symbol, a relative) may carry the verdict of the pre-check:
+
+```yaml
+check:
+  verdict: partly # supported | partly | not-supported
+  note: The passage says that she counted the trials, not that she still does. # needed unless "supported"
+  date: 2026-12-23
+  fingerprint: sha256:3f0c2a9d51b7e846 # of what was checked
+```
+
+The `fingerprint` ties the verdict to what the checker compared: the statement in the default language, its citations (source, work, passage, volume, pages) and its quoted passages. It is `sha256:` and the first 16 hex digits of a sha256, and is printed by
+
+```
+node tools/content/validate.ts --check-fingerprint <file key> <ref>
+```
+
+When the sentence, a citation or a quoted passage changes afterwards, the stored fingerprint no longer matches and the verdict is **stale** (`checkState`). A translation, a flag or what pages show of a quote does not make it stale.
+
+### Flags
+
+A flag is a doubt put to the owner. It may stand on a statement or on the file as a whole.
+
+```yaml
+flags:
+  - note: Is the present tense acceptable here? # in words for the owner
+    by: checker # optional: the role that raised it
+    lang: pl # optional: the language whose text it is about
+    date: 2026-12-23
+    status: resolved # open | resolved
+    answer: Yes, summaries are written in the present tense. # optional: what the owner decided
+```
+
+### Approvals and fingerprints
+
+Only the owner approves. An approval is recorded per file and language:
+
+```yaml
+approvals:
+  en:
+    date: 2026-12-23
+    fingerprint: sha256:9d4be0f1… # sha256: and 64 hex digits
+```
+
+```
+node tools/content/validate.ts --fingerprint <file key> <language>
+```
+
+**What is fingerprinted.** `fingerprint(file, language)` is `sha256:` followed by the sha256, in hex, of a canonical JSON text that holds everything a reader of that language sees of that one file:
+
+| File | Covered |
+|---|---|
+| God or group page | id, pantheon, type; the main name in the language; the original form and the other spellings with their tags; domains; symbols and relatives (ids, kind, name in the language, `ref`, `variant`); every claim of the summary, the myths, the variants and the sections (id, sentence in the language); the titles in the language; variant ids and `of`; `notKnown`; the id of the image; and **every citation** of all of these |
+| Glossary entry | id, kind, term in the language, original form, other spellings, pantheons, the claims and their citations |
+| Image record | id, file name, **the sha256 of the image file**, title, creator, date, origin, licence, institution, credit and alt text in the language, `aiGenerated`, the AI tool and the citations of an AI image |
+| Plain page | id, place, pantheon, subject, title, every block and claim in the language, and their citations |
+
+Of a citation it covers: source, work, the passage in the language, and the quotes that the language shows, in the words it shows them, with their `ours` mark.
+
+**Not covered:** the texts of other languages; `check`; `flags`; `approvals`; the reason in `exempt`; the place of a passage in the library (`volume`, `pages`, a quote's `page`); quotes the language does not show; and the stored words of a quote for which the language shows words of its own.
+
+The canonical JSON has its keys in code-point order and no white space; its strings are in NFC without white space at their ends; lists keep their order; a part that is left out counts as empty. So the order of keys, the indentation and the quoting of the YAML never matter, and any change to a visible text in that language does. The JSON names its language and the version of these rules (`FINGERPRINT_VERSION`), so a change to the rules is a deliberate act that makes every approval stale. A test changes every value of a sample page in turn and proves that exactly the values listed above change the fingerprint.
+
+**One file, one fingerprint.** A fingerprint never reaches into another file. A page's fingerprint covers *which* image it shows; the image's alt text and credit are covered by the image record's own approvals; a glossary entry has its own. What follows:
+
+| State | Means | Function |
+|---|---|---|
+| approved | An approval is recorded for the language and its fingerprint matches the text | `isApproved`, `approvalState` |
+| stale | An approval is recorded, but the text has changed since | `approvalState` |
+| publishable | The file is approved in the language, and so is the image a god or group page shows | `isPublishable` |
+
+The public build links only to what is publishable (`publicVisibility`); a reference to anything else shows its plain words.
+
+An approval can be recorded only for a language in which the file holds every text. A glossary entry's approval also names the page it was approved with (`with`).
+
+## 11. The format check
+
+```
+node tools/content/validate.ts              check content/
+node tools/content/validate.ts --complete   also fail while any file lacks a language
+node tools/content/validate.ts --status     also list every file with its languages and approvals
+node tools/content/validate.ts --root <dir> another project root (a folder with content/ and docs/SOURCES.md)
+```
+
+It prints one line per problem and exits with 1 when there is any:
+
+```
+content/gods/testian/testus.yaml:27 domains[0].cites[0].source: unknown source id "testamant" (known: testament, ballad, handbook, fragmenta)
+content/gods/testian/testus.yaml:6 colour: unknown key "colour"; the keys allowed here are: id, pantheon, type, name, …
+content/gods/testian/testus.yaml:113 summary[0].text: no text in "pl", though the file has "pl" texts (the first is name.pl); a file holds every text of a language, or none
+```
+
+The file, the line where it is known, the path inside the file, what is wrong and what was expected.
+
+**What it checks:** the YAML; the shape of every file and unknown keys; ids and file names; that every text has the languages of its file and no unknown language; inline marks; that pantheons, domains, kinds of relation, kinds of section, glossary kinds, licences, language tags, images and the page a glossary entry was approved with exist; that every source id is in `SOURCES.md` and has its entry in `data/sources.yaml`; that every volume is in the source library; that a claim has citations or a reason; the rules of sections 6 to 10 marked as enforced.
+
+When a data file has a problem, the content files are not checked until it is corrected: they would fail by the hundred for the same cause. A file that fails the shape check is reported once; references to it from other files are not reported again.
+
+**What it leaves to the content checks** (`PLAN.md`, section 8), which are built on the same loader: that quotes are found word for word in the library on the cited pages; that the volume serves the cited source; that the main version cites the highest-ranked source; that approvals and verdicts match the text; that every page is written and approved in every language; that every part of the template is filled or marked; that an image record is complete in every language.
+
+Two lists are notes, not problems: files that are not written in every language yet, and references to pages that do not exist yet.
+
+## 12. Adding a pantheon or a language
+
+**A pantheon:** add its entry to `data/pantheons.yaml` (names in every language, `order`, `accent`), add its accent colour to the design values, and put its pages in `content/gods/<id>/`. An introduction is a plain page with `place: pantheon`.
+
+**A language:** add it to `data/languages.yaml`, add its label to every entry of the other data files, and give the site its interface texts (`src/i18n/<code>.yaml`). Existing pages are then "not written in it yet" and their approvals in the other languages stay valid; each page is translated by adding its texts in the new language.
+
+Neither takes a change to the code. A test does both on the sample content (`tests/unit/content.test.ts`: `extended/` laid over `sample/`), and another fails if the code under `tools/lib/content*.ts` names a pantheon, a domain, a kind of relation or a language of the site.
+
+## 13. For code
+
+The site and every tool read content through `tools/lib/content.ts`, which has no side effects when imported and takes the project root as an argument.
+
+```ts
+import { loadContent, assertNoProblems } from "./tools/lib/content.ts";
+
+const model = loadContent(); // or loadContent(root), or loadContent({ root, volumes })
+assertNoProblems(model); // throws a ContentError that lists every problem
+```
+
+`loadContent` never throws for a fault in the content: every fault is in `model.problems`. A file that fails the shape check is left out of the model and named in `model.unreadable`. The code is split by job: `content.ts` (the loader, and everything re-exported), `content-schema.ts` (shapes and types), `content-yaml.ts` (YAML, places, messages), `content-data.ts` (data files), `content-checks.ts` (the checks of one file), `content-model.ts` (the questions below), `content-inline.ts` (inline marks), `content-walk.ts` (walking over a file), `content-fingerprint.ts` (fingerprints).
+
+| Need | Use |
+|---|---|
+| The lists | `model.languages`, `defaultLanguage`, `pantheons`, `domains`, `relations`, `glossaryKinds`, `foreignLanguages`, `licences`, `sectionKinds`, `sourceGroups`, `sourceLabels`, `sources` |
+| The files | `model.gods` (by `<pantheon>/<id>`), `glossary`, `images`, `plainPages` (by id); `docByKey`, `allDocs`, `pagesOfPantheon`, `introductionOf` |
+| Languages of a file | `languagesOf`, `missingLanguages` |
+| Addresses and links | `pathOf`, `resolveInline`, `resolveRef`, `parseInline`, `inlineToPlain` |
+| Approvals | `fingerprint`, `approvalState`, `isApproved`, `isPublishable`, `publicVisibility` |
+| Statements and citations | `citables`, `claimLists`, `citeLists`, `citableText`, `citationParts`, `formatCitation`, `shownQuotes`, `shownQuotesOf`, `restsOnOurTranslation` |
+| Ranks and variants | `rankOf`, `bestRank`, `variantTargets`, `variantStatements` |
+| Verdicts | `checkFingerprint`, `checkState` |
+| The page template | `templateStatus` |
+| Problems | `model.problems`, `formatProblem`, `model.pending` |
+
+The shapes are zod schemas with their TypeScript types in `tools/lib/content-schema.ts`.
