@@ -1,0 +1,172 @@
+# PRD: Numina, a mythology gods website
+
+Status: draft 0.4, 2026-12-23
+
+Items marked *(assumed)* were chosen by Claude without an answer from the owner. Everything else is the owner's decision.
+
+## 1. Summary
+
+Numina is a free website where curious adults learn about the gods of Greek, Roman and Norse mythology, in English and Polish. Every statement about mythology is tied to a passage in a public-domain book.
+
+The name is Latin for "divine powers" (the plural of *numen*).
+
+These three pantheons are the starting set. More may follow.
+
+## 2. Goals and success
+
+Success means content quality:
+
+- Every published page cites its sources at passage level.
+- Every page is approved by the owner in both languages.
+- Every image has a recorded origin and licence.
+- The automated checks in section 10 pass on every build. *(assumed)*
+
+There are no traffic targets.
+
+**Non-goals:** user accounts, payments, ads, user-generated content, analytics *(assumed)*, and scholarship newer than the listed books.
+
+## 3. Audience
+
+Curious adults browsing out of interest. Plain language with some depth, no assumed knowledge.
+
+The site is not adults-only (18+): all text and images must suit a general audience.
+
+## 4. Content scope
+
+- **Pantheons:** Greek, Roman and Norse. "Nordic" is read as Norse (Odin, Thor); Finnish and Sami gods are left for later. *(assumed)*
+- **Own pages:** individual gods, Titans included, and groups of gods with one page per group (Muses, Fates, Norns).
+- **Glossary entries:** giants, monsters, heroes, mortals, places and objects that the stories mention.
+- **Roman pages:** the Roman side only: Roman name, worship, festivals, and stories found only in Roman sources. A myth shared with a Greek god gets one line and a link to the Greek page.
+- **Thin material:** a god with too little in the sources for a page of their own is covered on a group page. *(assumed)*
+
+## 5. Features
+
+| Feature | Requirement | Phase |
+|---|---|---|
+| God or group page | Name with original form and other spellings, pantheon, domains, symbols, relatives, summary, main myths, variants, citations, image | 1 |
+| Languages | English and Polish versions of every page; the language switch stays on the same page | 1 |
+| Search and filter | By name, other spellings, pantheon and domain, plus page text *(assumed)*; works with and without diacritics | 1 |
+| Sources page | Every source in ranked order, with author, translator, year and public-domain basis | 1 |
+| Glossary | Short cited entries for the beings, places and objects that have no page | 1 |
+| About page | Explains how texts and images are made, including that texts are drafted by AI and reviewed by the owner | 1 |
+| Other pages | Home, an introduction to each mythology, privacy note *(assumed)* | 1 |
+| Error reports | A link on every page to report an error as a GitHub issue *(assumed)* | 1 |
+| Family trees | One per pantheon. The tree follows the highest-ranked source; other versions appear as dashed links with their source named | 2 |
+| Compare | The reader picks any two or three gods and sees their cited facts side by side. The site suggests only pairings that a listed source itself makes (e.g. Zeus and Jupiter) | 2 |
+| Quizzes | Questions drawn from page content, naming the source where versions differ *(assumed)*; no account, no stored personal data | 3 |
+
+## 6. Phases
+
+1. **Core:** the 42 gods listed below, with pages, images, search and filter, and the other phase 1 pages.
+2. **Connections:** family trees and compare.
+3. **Depth:** quizzes, and growth to about 100 gods and groups, including minor gods, Titans and Vanir.
+
+**Phase 1 gods** (14 per pantheon):
+
+- **Greek:** Zeus, Hera, Poseidon, Demeter, Athena, Apollo, Artemis, Ares, Aphrodite, Hephaestus, Hermes, Dionysus, Hades, Hestia.
+- **Roman:** Jupiter, Juno, Neptune, Ceres, Minerva, Apollo, Diana, Mars, Venus, Vulcan, Mercury, Vesta, Janus, Saturn.
+- **Norse:** Odin, Thor, Frigg, Freyja, Freyr, Loki, Baldr, Tyr, Heimdall, Njord, Idun, Bragi, Hel, Skadi.
+
+A phase is finished when every page in it meets the definition of done in section 7 and its features pass the checks in section 10. *(assumed)*
+
+## 7. Content rules
+
+- **Listed books only.** Every statement about mythology or about a source, background included, is tied to a book in [`SOURCES.md`](SOURCES.md). Anything else is left out, so the site reflects knowledge up to about 1930. Pages about the site itself (About, privacy note) are exempt. *(exemption assumed)*
+- **Citations.** Passage level: the work, the passage and the translation used, e.g. "Hesiod, *Theogony* 453–506, trans. Evelyn-White".
+- **Quotes.** Pages may carry short word-for-word quotes. English pages quote the listed English edition. Polish pages quote a listed Polish translation where one exists; otherwise our own translation, marked as ours.
+- **Old Polish quotes.** The listed Polish translations were printed between 1800 and 1873. Their quotes appear in modern spelling and with the gods' modern names. Where a translator gave a Greek god a Roman name (the *Iliada* of 1800 prints "Jowisz" for Zeus), the quote carries the Greek name in square brackets, so the reader sees that a word was changed. *(brackets assumed)* The Sources page explains this.
+- **Variants.** Where sources disagree, the highest-ranked source gives the main version. The others follow as alternatives, each cited.
+- **Sensitive content.** Violent and sexual myths are stated plainly and briefly, without graphic detail.
+- **Names.** Each god has one main name per language and a list of other spellings (e.g. Odin, Óðinn, Woden). Names are modern: Polish pages use the forms common in modern Polish. The owner settles doubtful cases. *(last sentence assumed)*
+- **Greek and Roman gods are kept apart.** Many older books call Greek gods by Roman names (Jupiter or Jowisz for Zeus). A page uses the god's own name whatever the book prints: a myth that belongs on a Greek page (section 4) names the Greek god. The citation still points to the passage. *(assumed)*
+
+### Workflow
+
+1. **Draft.** AI drafts the English page from the text of the listed sources, not from what the model remembers.
+2. **Pre-check.** A second, independent AI pass checks each claim against its quoted source passage and flags doubts.
+3. **Review.** Each claim arrives with the quoted passage it rests on, plus any flags. The owner checks the claims and approves the page.
+4. **Polish.** The Polish page is translated from the approved English page. Its review covers language and name forms only.
+5. **Publish.** A page goes live when both languages are approved. Approval is recorded per page and language in the content files. *(both assumed)*
+
+The owner is the only person who approves pages, in both languages.
+
+**Definition of done** for a page *(assumed)*:
+
+- Every field of the page template is filled, or marked as not known from the sources.
+- Every claim has a citation.
+- The image has its origin and licence recorded.
+- Both languages are approved.
+- The checks in section 10 pass.
+
+## 8. Source policy
+
+A source qualifies only if it is public domain in **both the EU and the US**:
+
+- **EU:** every author, translator and other contributor whose text is used died in or before the year *current year − 71* (1955 for 2026).
+- **US:** the edition was published in or before the year *current year − 96* (1930 for 2026).
+
+Both limits move forward each 1 January, and the list is re-checked then. *(re-check assumed)*
+
+**Expired copyright only.** The site must be able to use every source without a licence, a permission or an agreement. So:
+
+- A book under a free licence does not qualify.
+- An edition qualifies only as a whole. If any part of it is still protected (a later introduction, notes or a revision), we use an earlier clean edition or leave the work out. *(assumed)*
+- A later edition or an online copy of a listed text is a different source, and usually fails: it carries an editor's changes, notes under a licence, or reserved rights. We work from scans of the listed printings.
+
+Sources may be in any language. Those not in English or Polish are translated by us and rank below every English and Polish source. A claim that rests only on such a source is marked "our translation" in its citation. *(marking assumed)*
+
+**Authority.** [`SOURCES.md`](SOURCES.md) lists the sources in ranked order: a source that appears earlier outranks every source that appears later. The order decides which version of a myth is the main one, what the family trees show and which source is cited first. Claude set the current order, and the owner may change it by moving rows:
+
+1. Ancient and medieval works in published English or Polish translations.
+2. Later reference books and retellings in English or Polish, including the introductions and notes of the listed editions. These supply background.
+3. Works in any other language, original texts included, which we translate ourselves.
+
+## 9. Images
+
+- Public-domain art first (paintings, sculpture, engravings).
+- The photograph or scan must itself be public domain or CC0.
+- Nudity as found in museum art is allowed when it is not sexual. No sexual acts and no graphic violence, in historical art or AI images.
+- AI images only where no suitable art exists, visibly labelled as AI-generated in both languages. They show only attributes described in the listed sources. *(second sentence assumed)*
+- Each image records title, creator, date, origin URL and licence, plus alt text in English and Polish. Credits follow the record of the museum or library that holds the work. *(second sentence assumed)*
+
+## 10. Technical and quality requirements
+
+- Static site (e.g. Astro); content stored as files in this repository.
+- Hosted on GitHub Pages at `rarugitu.github.io/gods`. A custom domain may be added later. No backend or database.
+- Visual style: museum-like and light. Calm light pages, serif headings, artworks as the centrepiece, and one accent colour per pantheon.
+- Search, filters, compare and quizzes run in the browser.
+- Addresses start with the language (`/en/…`, `/pl/…`). The bare address opens the browser's language, or English if neither fits. *(assumed)*
+- Mobile-friendly and accessible (target: WCAG 2.2 AA), with a text version of the family tree. *(assumed)*
+- No tracking cookies and no analytics. *(assumed)*
+- Adding a pantheon or a language takes content only, with no change to the code. *(assumed)*
+
+**Automated checks on every build** *(assumed)*:
+
+- Every page exists in both languages.
+- Every citation points to a source in `SOURCES.md`.
+- Every image has an origin, a licence and alt text in both languages.
+- No internal link is broken.
+
+## 11. Licences
+
+- **Site texts:** CC0.
+- **Code:** MIT (the licence already in the repository).
+- **AI images:** CC0. *(assumed)*
+
+## 12. Risks
+
+| Risk | Mitigation |
+|---|---|
+| AI drafts invent or blend myths | Draft from source text; review each claim against its quoted passage |
+| Review load: 84 page versions in phase 1 and about 200 at full scope, plus quiz questions and tree data | Phased delivery; AI pre-check; Polish review limited to language |
+| Background from books older than about 1930 may be out of date | Keep background short; prefer what the ancient texts themselves say |
+| The owner cannot check our own translations from other languages | Rank them last and mark them in citations |
+| Old translations give Greek gods Roman names (Jupiter or Jowisz for Zeus) | Pages use the god's own name; quotes show a changed name in brackets; each god has a list of spellings |
+| Polish quotes come from printings of 1800 to 1873 | Modernise spelling and names; the library scans have searchable text |
+| Roman-only material is thin for some gods | Accept shorter Roman pages |
+| Few public-domain Polish translations | Polish pages are translated from English |
+| Later printings of listed editions add text by people who do not qualify | Use only the printing named in `SOURCES.md` |
+
+## 13. Open questions
+
+None. The sources in `SOURCES.md` were checked on 2026-12-23: dates, and a scan of each edition. Nothing blocks the build.
