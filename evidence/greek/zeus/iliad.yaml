@@ -1,0 +1,3346 @@
+god: greek/zeus
+source: iliad
+harvested: 2026-12-23
+
+search:
+  - how: "node tools/sources/find.ts greek/zeus --source iliad: 742 hits (659 sure, 83 to read): 737 on the pages of the translation (iliad-1 399, iliad-2 338) and 5 in the editor's matter (introduction of iliad-1, index of iliad-2), which was not harvested"
+  - how: "Every one of the 737 hits of the translation was read book by book in a window of at least five lines (the line of the hit and two lines either side). The 83 flagged hits were decided there: the hero epithets (Zeus-born, nurtured, fostered, dear to, peer of Zeus) are not statements about the god; 'Zeus of the nether world' (9.457) is kept with a note; 'Cronos' son' (2.350), 'Cronos' (4.59, 8.479, 14.203, 14.274, 15.187, 15.225) and 'sons of Cronos' (13.345) are kept where they bear on Zeus"
+  - how: "Read as whole pages (lines as in the heads of the English pages): 1.383–434, 1.488–611; 2.1–47, 2.314–340; 4.1–100; 5.369–451, 5.867–909; 8.1–77, 8.348–507; 14.149–369; 15.1–288; 16.211–262, 16.424–480, 16.643–697; 19.76–151; 20.1–45; 21.489–513; 22.184–208; 24.1–156, 24.289–342. Read in the greater part of the page: 2.102–128, 2.286–313, 2.341–366, 3.257–311, 7.431–482, 9.496–521, 11.182–209, 12.191–217, 13.342–366, 17.181–232, 17.416–471, 18.348–374, 18.428–456, 22.158–183, 22.209–235, 24.505–556, 24.610–634"
+  - how: "A search of the English pages for forms the name map does not hold ('lord of fair-haired', 'husband of', 'eus' without its first letter, 'highest of', 'Dodona', 'Idaean', 'Thunderer') found two more places: 1.9 ('The son of Leto and eus', the Z lost in recognition) and 10.5 ('the lord of fair-haired Hera'). Both are entered"
+  - how: "Each address was placed with the Greek page facing the translation: the first and the last line of every passage were looked up in the stored Greek text by counting the verses of the page (the margin numbers are cut off in iliad-1). The Greek of 19.97–124 (iliad-2, scan page 354) is recognised as noise; there the lines were set by the sense of the English and the lines before and after"
+# partial: every hit was read, but most of them only in a five-line window, not with the whole page.
+coverage: partial
+unread: >-
+  No hit was left unread, but only the pages and parts of pages listed
+  under `search` were read whole. For the other hits (most of the 737:
+  formulas, epithets of heroes, oaths, prayers and short mentions in
+  the battle books) only the line of the hit and two lines either side
+  were read, in every book 1 to 24; book 23 and book 10 were read in
+  this way only. The 252 English pages without a hit were not read,
+  except those inside the ranges listed. So a statement about Zeus in
+  which he is meant only by "he", "the god" or "the father", outside
+  the scenes read whole, may be missing; and a passage kept from a
+  window says so in its note where the lines around it matter. The
+  five hits in the editor's introduction and index, and Murray's
+  footnotes, were not harvested (rule 6).
+
+passages:
+  - id: b1-5
+    passage: "1.5"
+    volume: iliad-1
+    pages: [29]
+    topics: [other]
+    says: >-
+      The poet says that in the deaths of the Achaeans that followed the
+      wrath of Achilles the will of Zeus was being fulfilled.
+    quotes:
+      - text: "thus the will of Zeus was being brought to fulfilment"
+        page: 29
+    names: [Zeus]
+  - id: b1-9
+    passage: "1.9"
+    volume: iliad-1
+    pages: [29]
+    topics: [children]
+    says: >-
+      The god who set Agamemnon and Achilles at strife (Apollo, as the
+      following lines show) is called the son of Leto and Zeus.
+    quotes:
+      - text: "The son of Leto and eus"
+        page: 29
+    names: [Zeus]
+    note: >-
+      The stored text has lost the first letter of the name at the line
+      start ("eus" for "Zeus"), so the name search does not list this
+      place; the quote is copied as stored. 1.21 on the next page has
+      "the son of Zeus, Apollo" (damaged around it).
+  - id: b1-63
+    passage: "1.63"
+    volume: iliad-1
+    pages: [33]
+    topics: [domains]
+    says: >-
+      Achilles says that a dream, too, comes from Zeus.
+    quotes:
+      - text: "for a dream too is from Zeus"
+        page: 33
+    names: [Zeus]
+  - id: b1-175
+    passage: "1.175"
+    volume: iliad-1
+    pages: [43]
+    topics: [names]
+    says: >-
+      Agamemnon says that Zeus above all will do him honour, and calls
+      him "the lord of counsel".
+    quotes:
+      - text: "above all Zeus, the lord of counsel"
+        page: 43
+    names: [Zeus, "the lord of counsel"]
+  - id: b1-202
+    passage: "1.202"
+    volume: iliad-1
+    pages: [45]
+    topics: [names, symbols, children]
+    says: >-
+      Achilles addresses Athene as daughter of Zeus "who beareth the
+      aegis".
+    quotes:
+      - text: "daughter of Zeus, who beareth the aegis"
+        page: 45
+    names: [Zeus, "Zeus, who beareth the aegis"]
+    note: "Athene is named in the narrative of the same page (1.221: \"the word of Athene\")."
+  - id: b1-238
+    passage: "1.238–239"
+    volume: iliad-1
+    pages: [47]
+    topics: [domains]
+    says: >-
+      Achilles says that the Achaeans who give judgment guard the dooms
+      by ordinance of Zeus.
+    quotes:
+      - text: "even they that guard the dooms by ordinance of Zeus"
+        page: 47
+    names: [Zeus]
+  - id: b1-279
+    passage: "1.279"
+    volume: iliad-1
+    pages: [51]
+    topics: [domains]
+    says: >-
+      Nestor says that a sceptred king is one to whom Zeus gives glory.
+    quotes:
+      - text: "a sceptred king to whom Zeus giveth glory"
+        page: 51
+    names: [Zeus]
+  - id: b1-334
+    passage: "1.334"
+    volume: iliad-1
+    pages: [55]
+    topics: [other]
+    says: >-
+      Achilles greets the heralds as messengers of Zeus and of men.
+    quotes:
+      - text: "heralds, messengers of Zeus and men"
+        page: 55
+    names: [Zeus]
+  - id: b1-353
+    passage: "1.353–354"
+    volume: iliad-1
+    pages: [55]
+    topics: [names]
+    says: >-
+      Achilles calls Zeus "the Olympian" and "Zeus that thundereth on
+      high", who ought to have given him honour.
+    quotes:
+      - text: "surely ought the Olympian to have given into rny hands, even Zeus that thundereth on high"
+        page: 55
+    names: ["the Olympian", "Zeus that thundereth on high"]
+    note: "The stored text reads \"rny\" for \"my\" (a recognition error)."
+  - id: b1-396
+    passage: "1.396–406"
+    volume: iliad-1
+    pages: [59]
+    topics: [myth, names]
+    story: binding-of-zeus
+    says: >-
+      Achilles recalls what Thetis used to tell: the other Olympians,
+      Hera, Poseidon and Pallas Athene, wished to put Zeus in bonds;
+      Thetis alone warded this off by calling to Olympus the
+      hundred-handed one, whom the gods call Briareus and men Aegaeon,
+      who is mightier than his father. He sat down beside Zeus, and the
+      gods were afraid and did not bind Zeus. Zeus is called "the son of
+      Cronos, lord of the dark clouds".
+    quotes:
+      - text: "the son of Cronos, lord of the dark clouds"
+        page: 59
+      - text: "to put him in bonds, even Hera and Poseidon and Pallas Athene"
+        page: 59
+      - text: "hundred hands, whom the gods call Briareus, but all men Aegaeon; for he is mightier than his father"
+        page: 59
+      - text: "the blessed gods were seized with fear of him, and bound not Zeus"
+        page: 59
+    names: [Zeus, "the son of Cronos", "lord of the dark clouds"]
+    note: >-
+      The stored text has "the other Olymplans" and "thou camiest"
+      (recognition errors) in the sentences between the quotes; a
+      quote "didst loose him from his bonds" stands on the page too.
+      Murray's footnote to "his father" ("His father was Poseidon.")
+      is an editor's note, not harvested here.
+  - id: b1-419
+    passage: "1.419"
+    volume: iliad-1
+    pages: [61]
+    topics: [names]
+    says: >-
+      Thetis calls him "Zeus who hurleth the thunderbolt".
+    quotes:
+      - text: "Zeus who hurleth the thunderbolt"
+        page: 61
+    names: ["Zeus who hurleth the thunderbolt"]
+  - id: b1-423
+    passage: "1.423–427"
+    volume: iliad-1
+    pages: [61]
+    topics: [myth, other]
+    story: promise-to-thetis
+    says: >-
+      Thetis says that Zeus went the day before to Oceanus, to the
+      blameless Ethiopians for a feast, with all the gods, and will
+      return to Olympus on the twelfth day; then she will go to the
+      house of Zeus with its threshold of bronze and clasp his knees.
+    quotes:
+      - text: "for Zeus went yesterday to Oceanus, to the blameless Ethiopians for a feast, and all the gods followed with him"
+        page: 61
+      - text: "the house of Zeus with threshold of bronze"
+        page: 61
+    names: [Zeus]
+  - id: b1-493
+    passage: "1.493–499"
+    volume: iliad-1
+    pages: [67]
+    topics: [myth, names]
+    story: promise-to-thetis
+    says: >-
+      On the twelfth morning the gods return to Olympus, Zeus leading.
+      Thetis rises from the sea and finds the son of Cronos sitting
+      apart from the rest on the topmost peak of Olympus. He is called
+      the one "whose voice is borne afar".
+    quotes:
+      - text: "then unto Olympus fared the gods that are for ever, all in one company, and Zeus led the way"
+        page: 67
+      - text: "sat apart from the rest upon the topmost peak of many-ridged Olympus"
+        page: 67
+    names: [Zeus, "the son of Cronos"]
+    note: >-
+      The by-name stands as "the son of Cronos, whose vpice is borne
+      afar" in the stored text ("vpice" for "voice", a recognition
+      error); it is recorded from a clean passage at 5.265–267.
+  - id: b1-500
+    passage: "1.500–510"
+    volume: iliad-1
+    pages: [67]
+    topics: [myth, parents, names]
+    story: promise-to-thetis
+    says: >-
+      Thetis sits before Zeus, holds his knees with her left hand and
+      his chin with her right, and prays to "king Zeus, son of Cronos":
+      if she ever helped him among the immortals by word or deed, let
+      him honour her son Achilles and give might to the Trojans until
+      the Achaeans honour him. She addresses him as "Father Zeus" and
+      "Olympian Zeus, lord of counsel".
+    quotes:
+      - text: "she spake in prayer to king Zeus, son of Cronos"
+        page: 67
+      - text: "Father Zeus, if ever amid the immortals"
+        page: 67
+      - text: "Olympian Zeus, lord of counsel; for thus long do thou give might to the Trojans, even until the Achaeans do honour to my son"
+        page: 67
+    names: ["king Zeus, son of Cronos", "Father Zeus", "Olympian Zeus, lord of counsel"]
+  - id: b1-511
+    passage: "1.511–527"
+    volume: iliad-1
+    pages: [67, 69]
+    topics: [myth, names, consorts]
+    story: promise-to-thetis
+    says: >-
+      Zeus "the cloud-gatherer" sits long in silence. Thetis asks again
+      for a promise or a refusal. Troubled, he says this will set him
+      at strife with Hera, who already upbraids him among the gods for
+      helping the Trojans; he tells Thetis to go so that Hera does not
+      notice, and promises to bring it to pass. He will bow his head:
+      that is his surest token among the immortals, and what he bows
+      his head to is not recalled, false or unfulfilled.
+    quotes:
+      - text: "howbeit Zeus, the cloud-gatherer, spake no word to her, but sat long time in silence"
+        page: 67
+      - text: "Even now is she wont ever to upbraid me among the immortal gods, and to declare that I give aid to the Trojans in battle"
+        page: 69
+      - text: "no word of mine may be recalled, nor is false, nor unfulfilled, whereto I bow my head"
+        page: 69
+    names: ["Zeus, the cloud-gatherer", Zeus]
+  - id: b1-528
+    passage: "1.528–530"
+    volume: iliad-1
+    pages: [69]
+    topics: [myth, appearance]
+    story: promise-to-thetis
+    says: >-
+      The son of Cronos bows his dark brow in assent; the ambrosial
+      locks wave from his immortal head, and he makes great Olympus
+      quake.
+    quotes:
+      - text: "The son of Cronos spake, and bowed his dark brow in assent, and the ambrosial locks waved from the king's immortal head ; and he made great Olympus to quake."
+        page: 69
+    names: ["The son of Cronos"]
+  - id: b1-533
+    passage: "1.533–535"
+    volume: iliad-1
+    pages: [69]
+    topics: [other]
+    says: >-
+      When Zeus goes to his palace all the gods rise from their seats
+      before their father; none dares to stay seated at his coming. He
+      sits down on his throne.
+    quotes:
+      - text: "All the gods together rose from their seats before the face of their father"
+        page: 69
+    names: [Zeus]
+  - id: b1-536
+    passage: "1.536–550"
+    volume: iliad-1
+    pages: [69, 71]
+    topics: [myth, consorts, names]
+    story: promise-to-thetis
+    says: >-
+      Hera has seen Thetis with him and reproaches Zeus for taking
+      counsel apart from her and judging in secret. "The father of men
+      and gods" answers that she shall not know all his words, though
+      she is his wife; what is fitting for her to hear no god or man
+      shall know before her, but she is not to ask about what he plans
+      apart from the gods.
+    quotes:
+      - text: "Then made answer to her the father of men and gods"
+        page: 71
+      - text: "Hera, think not that thou shalt know all my words : hard will they prove for thee, my wife though thou art"
+        page: 71
+    names: [Zeus, "the father of men and gods"]
+  - id: b1-551
+    passage: "1.551–569"
+    volume: iliad-1
+    pages: [71, 73]
+    topics: [myth]
+    story: promise-to-thetis
+    says: >-
+      Hera says she fears Thetis has beguiled him into honouring
+      Achilles and bringing death to many Achaeans. Zeus answers that
+      she can accomplish nothing and will only be further from his
+      heart; he orders her to sit in silence, lest all the gods of
+      Olympus fail to protect her when he lays his irresistible hands
+      on her. Hera is afraid and sits down in silence.
+    quotes:
+      - text: "lest all the gods that are in Olympus avail thee not against my drawing near, whenso I put forth upon thee my irresistible hands"
+        page: 73
+      - text: "ox-eyed, queenly Hera was seized with fear, and sate her down in silence"
+        page: 73
+    names: [Zeus, "son of Cronos"]
+  - id: b1-571
+    passage: "1.571–583"
+    volume: iliad-1
+    pages: [73]
+    topics: [children, names, other]
+    says: >-
+      Hephaestus, speaking for his mother Hera, calls Zeus "our dear
+      father" and advises her to please him: the Olympian, "the lord of
+      the lightning", could dash the gods from their seats, for he is
+      by far the mightiest.
+    quotes:
+      - text: "to do pleasure to our dear father Zeus"
+        page: 73
+      - text: "What and if the Olympian, the lord of the lightning, be minded to dash us from our seats ! for he is mightiest far."
+        page: 73
+    names: [Zeus, "the Olympian", "the lord of the lightning"]
+  - id: b1-590
+    passage: "1.590–594"
+    volume: iliad-1
+    pages: [73, 75]
+    topics: [myth]
+    story: fall-of-hephaestus
+    says: >-
+      Hephaestus tells Hera that once before, when he wanted to save
+      her, Zeus caught him by the foot and hurled him from the heavenly
+      threshold; he fell the whole day and at sunset landed in Lemnos
+      with little life in him, where the Sintians tended him.
+    quotes:
+      - text: "hurled me from the heavenly threshold ; the whole day long was I borne headlong, and at set of sun I fell in Lemnos"
+        page: 73
+      - text: "There did the Sintian folk make haste to tend me for my fall."
+        page: 75
+    names: ["the Olympian"]
+    note: >-
+      The words before the first quote are damaged in the stored text
+      ("he ught me by the foot" for "caught"). Compare 18.395–397
+      (scan page 327), where Hephaestus says he had "fallen afar
+      through the will of my shameless mother, that was fain to hide
+      me away by reason of my lameness"; Zeus is not named there.
+  - id: b1-609
+    passage: "1.609–611"
+    volume: iliad-1
+    pages: [75]
+    topics: [consorts, names]
+    says: >-
+      At night Zeus, "the Olympian, lord of the lightning", goes to his
+      couch and sleeps, and Hera of the golden throne lies beside him.
+    quotes:
+      - text: "Zeus, the Olympian, lord of the lightning, went to his couch"
+        page: 75
+      - text: "There went he up and slept, and beside him lay Hera of the golden throne."
+        page: 75
+    names: ["Zeus, the Olympian, lord of the lightning"]
+  - id: b2-1
+    passage: "2.1–15"
+    volume: iliad-1
+    pages: [77]
+    topics: [myth]
+    story: dream-of-agamemnon
+    says: >-
+      While the other gods and men sleep, Zeus lies awake, pondering
+      how to honour Achilles and lay many low beside the Achaean ships.
+      He decides to send Agamemnon a baneful Dream and charges it to
+      tell him to arm the Achaeans, since now he may take Troy: the
+      immortals are no longer divided, Hera having bent the minds of
+      all.
+    quotes:
+      - text: "Zeus was not holden of sweet sleep, for he was pondering in his heart how he might do honour to Achilles and lay many low beside the ships of the Achaeans"
+        page: 77
+      - text: "to send to Agamemnon, son of Atreus, a baneful dream"
+        page: 77
+    names: [Zeus]
+  - id: b2-26
+    passage: "2.26–40"
+    volume: iliad-1
+    pages: [79]
+    topics: [myth]
+    story: dream-of-agamemnon
+    says: >-
+      The Dream, in the likeness of Nestor, tells Agamemnon it is a
+      messenger from Zeus, who cares for him and pities him, and
+      repeats the message. Agamemnon believes he will take Priam's city
+      that day; the poet calls him a fool, for he did not know what
+      Zeus purposed, who was yet to bring woes on Trojans and Danaans
+      alike.
+    quotes:
+      - text: "I am a messenger to thee from Zeus, who, far away though he be, hath exceeding care for thee and pity"
+        page: 79
+      - text: "fool that he was! seeing he knew not what deeds Zeus was purposing"
+        page: 79
+    names: [Zeus]
+  - id: b2-93
+    passage: "2.93–94"
+    volume: iliad-1
+    pages: [83]
+    topics: [other]
+    says: >-
+      As the Achaeans gather, Rumour, the messenger of Zeus, blazes
+      among them and urges them on.
+    quotes:
+      - text: "blazed forth Rumour, messenger of Zeus, urging them to go"
+        page: 83
+    names: [Zeus]
+  - id: b2-100
+    passage: "2.100–108"
+    volume: iliad-1
+    pages: [83, 85]
+    topics: [myth, parents, other]
+    story: sceptre-of-agamemnon
+    says: >-
+      The sceptre Agamemnon holds was made by Hephaestus, who gave it
+      to king Zeus, son of Cronos; Zeus gave it to the messenger
+      Argeiphontes, and Hermes gave it to Pelops, from whom it passed
+      to Atreus, Thyestes and Agamemnon.
+    quotes:
+      - text: "Hephaestus gave it to king Zeus, son of Cronos, and Zeus gave it to the messenger Argeiphontes; and Hermes, the lord, gave it to Pelops, driver of horses"
+        page: 85
+    names: ["king Zeus, son of Cronos", Zeus]
+  - id: b2-111
+    passage: "2.111–118"
+    volume: iliad-1
+    pages: [85]
+    topics: [names, other]
+    says: >-
+      Agamemnon (testing the army) says that great Zeus, son of Cronos,
+      has ensnared him in blindness of heart: he once promised with a
+      nod that Agamemnon would sack Ilios, and now has planned a cruel
+      deceit. Zeus is "supreme in might"; he has laid low the heads of
+      many cities and will lay low more, for his power is above all.
+    quotes:
+      - text: "great Zeus, son of Cronos, hath ensnared me in grievous blindness of heart, cruel god!"
+        page: 85
+      - text: "Zeus, supreme in might, who hath laid low the heads of many cities, yea, and shall yet lay low, for his power is above all"
+        page: 85
+    names: ["great Zeus, son of Cronos", "Zeus, supreme in might"]
+  - id: b2-146
+    passage: "2.146"
+    volume: iliad-1
+    pages: [87]
+    topics: [domains]
+    says: >-
+      In a simile the East Wind or the South Wind rushes on the sea
+      from the clouds of father Zeus.
+    quotes:
+      - text: "rushing upon them from the clouds of father Zeus"
+        page: 87
+    names: ["father Zeus"]
+  - id: b2-196
+    passage: "2.196–197"
+    volume: iliad-1
+    pages: [91]
+    topics: [domains, names]
+    says: >-
+      Odysseus says that the honour of kings is from Zeus, and that
+      Zeus, "god of counsel", loves them.
+    quotes:
+      - text: "for their honour is from Zeus, and Zeus, god of counsel, loveth them"
+        page: 91
+    names: [Zeus, "Zeus, god of counsel"]
+  - id: b2-205
+    passage: "2.204–206"
+    volume: iliad-1
+    pages: [91]
+    topics: [domains, names, parents]
+    says: >-
+      Odysseus says there should be one king, to whom "the son of
+      crooked-counselling Cronos" has given the sceptre and judgments.
+    quotes:
+      - text: "one king, to whom the son of crooked-counselling Cronos hath vouchsafed the sceptre and judgments"
+        page: 91
+    names: ["the son of crooked-counselling Cronos"]
+  - id: b2-308
+    passage: "2.308–320"
+    volume: iliad-1
+    pages: [99, 101]
+    topics: [myth]
+    story: portent-at-aulis
+    says: >-
+      Odysseus recalls the portent at Aulis: at the sacrifice a
+      blood-red serpent, which the Olympian himself had sent to the
+      light, came from beneath the altar, climbed a plane-tree and ate
+      eight sparrow nestlings and their mother; then the god who had
+      shown it made it disappear: the son of crooked-counselling
+      Cronos turned it to stone.
+    quotes:
+      - text: "a serpent, blood-red on the back, terrible, whom the Olympian himself had sent forth to the light"
+        page: 99
+      - text: "for the son of crooked-counselling Cronos turned him to stone"
+        page: 101
+    names: ["the Olympian", "the son of crooked-counselling Cronos"]
+  - id: b2-323
+    passage: "2.323–329"
+    volume: iliad-1
+    pages: [101]
+    topics: [myth, names]
+    story: portent-at-aulis
+    says: >-
+      Calchas explained it: "Zeus the counsellor" had shown the
+      Achaeans a great sign; as the serpent ate nine birds, they would
+      fight nine years and take the city in the tenth.
+    quotes:
+      - text: "us hath Zeus the counsellor shewed this great sign, late in coming, late in fulfilment"
+        page: 101
+      - text: "so shall we war there for so many years, but in the tenth shall we take the broad-wayed city"
+        page: 101
+    names: ["Zeus the counsellor"]
+  - id: b2-350
+    passage: "2.350–353"
+    volume: iliad-1
+    pages: [103]
+    topics: [symbols, other]
+    says: >-
+      Nestor declares that Cronos' son, supreme in might, gave his
+      promise with a nod on the day the Argives boarded their ships
+      for Troy: he sent lightning on their right, showing signs of
+      good.
+    quotes:
+      - text: "Cronos' son, supreme in might, gave promise with his nod"
+        page: 103
+      - text: "for he lightened on our right and shewed forth signs of good"
+        page: 103
+    names: ["Cronos' son, supreme in might", "Zeus that beareth the aegis"]
+  - id: b2-402
+    passage: "2.402–420"
+    volume: iliad-1
+    pages: [107]
+    topics: [worship, names]
+    says: >-
+      Agamemnon sacrifices a fat bull of five years to the son of
+      Cronos and prays to "Zeus, most glorious, most great, lord of the
+      dark clouds, that dwellest in the heaven" that the sun may not
+      set before he has overthrown Priam's palace. The son of Cronos
+      accepts the sacrifice but does not yet grant the prayer, and
+      increases the toil.
+    quotes:
+      - text: "slew a fat bull of five years to the son of Cronos, supreme in might"
+        page: 107
+      - text: "Zeus, most glorious, most great, lord of the dark clouds, that dwellest in the heaven"
+        page: 107
+      - text: "but not as yet would the son of Cronos grant him fulfilment ; nay, he accepted the sacrifice, but toil he made to wax unceasingly"
+        page: 107
+    names: ["the son of Cronos, supreme in might", "Zeus, most glorious, most great, lord of the dark clouds"]
+  - id: b2-478
+    passage: "2.477–479"
+    volume: iliad-1
+    pages: [113]
+    topics: [appearance]
+    says: >-
+      Agamemnon is described as like Zeus that hurls the thunderbolt in
+      eyes and head, like Ares in waist and like Poseidon in breast.
+    quotes:
+      - text: "his eyes and head like unto Zeus that hurleth the thunderbolt, his waist like unto Ares, and his breast unto Poseidon"
+        page: 113
+    names: ["Zeus that hurleth the thunderbolt"]
+    note: "A comparison: the passage describes Agamemnon, and only by that way the eyes and head of Zeus as kingly."
+  - id: b2-491
+    passage: "2.491–492"
+    volume: iliad-1
+    pages: [113]
+    topics: [children]
+    says: >-
+      The Muses of Olympus are daughters of Zeus that bears the aegis.
+    quotes:
+      - text: "the Muses of Olympus, daughters of Zeus that beareth the aegis"
+        page: 113
+    names: ["Zeus that beareth the aegis"]
+    note: "So again at 2.598 (\"the Muses ... the daughters of Zeus that beareth the aegis\")."
+  - id: b2-547
+    passage: "2.547–548"
+    volume: iliad-1
+    pages: [117]
+    topics: [children]
+    says: >-
+      Athene, daughter of Zeus, fostered Erechtheus, whom the earth had
+      borne.
+    quotes:
+      - text: "Athene, daughter of Zeus, fostered, when the earth, the giver of grain, had borne him"
+        page: 117
+    names: [Zeus]
+  - id: b2-668
+    passage: "2.668–670"
+    volume: iliad-1
+    pages: [127]
+    topics: [domains]
+    says: >-
+      The people of Tlepolemus on Rhodes were loved by Zeus, who is
+      king among gods and men, and the son of Cronos poured wondrous
+      wealth on them.
+    quotes:
+      - text: "were loved of Zeus that is king among gods and men; and upon them was wondrous wealth poured by the son of Cronos"
+        page: 127
+    names: [Zeus, "the son of Cronos"]
+  - id: b2-741
+    passage: "2.741"
+    volume: iliad-1
+    pages: [131]
+    topics: [children]
+    says: >-
+      Peirithous, father of Polypoetes, was begotten by immortal Zeus.
+    quotes:
+      - text: "son of Peirithous, whom immortal Zeus begat"
+        page: 131
+    names: ["immortal Zeus"]
+    note: "The mother of Peirithous is not named here; see 14.317–318."
+  - id: b2-781
+    passage: "2.781–783"
+    volume: iliad-1
+    pages: [135]
+    topics: [myth]
+    story: typhoeus
+    says: >-
+      In a simile the earth groans as it does beneath Zeus that hurls
+      the thunderbolt, when in his wrath he scourges the land about
+      Typhoeus in the country of the Arimi, where men say Typhoeus has
+      his couch.
+    quotes:
+      - text: "as beneath Zeus that hurleth the thunderbolt in his wrath, when he scourgeth the land about Typhoeus in the country of the Arimi, where men say is the couch of Typhoeus"
+        page: 135
+    names: ["Zeus that hurleth the thunderbolt"]
+  - id: b2-786
+    passage: "2.786–787"
+    volume: iliad-1
+    pages: [135]
+    topics: [other]
+    says: >-
+      Iris comes to the Trojans as a messenger from Zeus that bears the
+      aegis.
+    quotes:
+      - text: "as a messenger from Zeus that beareth the aegis, wind-footed, swift Iris"
+        page: 135
+    names: ["Zeus that beareth the aegis"]
+  - id: b3-103
+    passage: "3.103–107"
+    volume: iliad-1
+    pages: [151]
+    topics: [worship]
+    says: >-
+      For the oath before the duel Menelaus asks the Trojans to bring a
+      white ram and a black ewe for Earth and Sun, and says the
+      Achaeans will bring another lamb for Zeus; Priam is to swear,
+      lest anyone do violence to "the oaths of Zeus".
+    quotes:
+      - text: "a white ram and a black ewe, for Earth and Sun, and for Zeus we will bring another"
+        page: 151
+      - text: "lest any by presumptuous act should do violence to the oaths of Zeus"
+        page: 151
+    names: [Zeus]
+  - id: b3-276
+    passage: "3.276–280"
+    volume: iliad-1
+    pages: [163]
+    topics: [worship, names, domains]
+    says: >-
+      Agamemnon, swearing the oath, prays first to "Father Zeus, that
+      rulest from Ida, most glorious, most great", then to the Sun, the
+      rivers, the earth and those who punish false oaths in the world
+      below, to be witnesses and to watch over the oaths.
+    quotes:
+      - text: "Father Zeus, that rulest from Ida, most glorious, most great, and thou Sun, that beholdest all things and hearest all things"
+        page: 163
+      - text: "be ye witnesses, and watch over the oaths of faith"
+        page: 163
+    names: ["Father Zeus, that rulest from Ida, most glorious, most great"]
+  - id: b3-298
+    passage: "3.298–302"
+    volume: iliad-1
+    pages: [165]
+    topics: [worship]
+    says: >-
+      Pouring wine, Achaeans and Trojans pray to "Zeus, most glorious,
+      most great" and the other gods that the brains of those who first
+      break the oaths may be poured out like the wine. The son of
+      Cronos does not yet grant them fulfilment.
+    quotes:
+      - text: "Zeus, most glorious, most great, and ye other immortal gods, which host soever of the twain shall be first to work harm in defiance of the oaths"
+        page: 165
+      - text: "but not yet was the son of Cronos to vouchsafe them fulfilment"
+        page: 165
+    names: ["Zeus, most glorious, most great", "the son of Cronos"]
+  - id: b3-351
+    passage: "3.351"
+    volume: iliad-1
+    pages: [169]
+    topics: [names]
+    says: >-
+      Menelaus, praying before his cast, addresses father Zeus as
+      "Zeus, our king".
+    quotes:
+      - text: "Zeus, our king, grant that I may avenge me on him that was first to do me wrong"
+        page: 169
+    names: ["father Zeus", "Zeus, our king"]
+  - id: b3-374
+    passage: "3.374"
+    volume: iliad-1
+    pages: [171]
+    topics: [children]
+    says: >-
+      Aphrodite is called daughter of Zeus.
+    quotes:
+      - text: "had not Aphrodite, daughter of Zeus, been quick to see"
+        page: 171
+    names: [Zeus]
+  - id: b3-426
+    passage: "3.426"
+    volume: iliad-1
+    pages: [175]
+    topics: [children]
+    says: >-
+      Helen is called the daughter of Zeus that bears the aegis.
+    quotes:
+      - text: "Thereon Helen sate her down, the daughter of Zeus that beareth the aegis"
+        page: 175
+    names: ["Zeus that beareth the aegis"]
+    note: "Also \"Helen, sprung from Zeus\" at 3.199 and 3.418. Her mother is not named in these places."
+  - id: b4-1
+    passage: "4.1–19"
+    volume: iliad-1
+    pages: [179]
+    topics: [myth]
+    story: bargain-over-troy
+    says: >-
+      The gods sit in assembly beside Zeus on the golden floor while
+      Hebe pours nectar, looking at Troy. The son of Cronos provokes
+      Hera with mocking words: Menelaus has two goddesses for helpers,
+      Hera and Athene, who only sit and watch, while Aphrodite has just
+      saved Alexander. He asks whether the gods shall rouse war again
+      or set friendship between the hosts, so that Priam's city may
+      stand and Menelaus take Helen back.
+    quotes:
+      - text: "Now the gods, seated by the side of Zeus, were holding assembly on the golden floor, and in their midst the queenly Hebe poured them nectar"
+        page: 179
+      - text: "the son of Cronos made essay to provoke Hera with mocking words"
+        page: 179
+    names: [Zeus, "the son of Cronos"]
+  - id: b4-30
+    passage: "4.30–49"
+    volume: iliad-1
+    pages: [181, 183]
+    topics: [myth, worship]
+    story: bargain-over-troy
+    says: >-
+      Hera protests. Zeus, angered, asks what harm Priam and his sons
+      have done her, that she rages to destroy Ilios; she might heal
+      her anger by eating Priam and the Trojans raw. He lets her have
+      her way, on one condition: when he wishes to destroy a city of
+      men dear to her, she is not to hinder him. Of all cities under
+      the sun Ilios was most honoured in his heart, for his altar there
+      never lacked the feast, the drink-offering and the savour of
+      burnt-offering.
+    quotes:
+      - text: "to devour Priam raw and the sons of Priam and all the Trojans besides, then perchance mightest thou heal thine anger"
+        page: 181
+      - text: "of these sacred Ilios was most honoured of my heart, and Priam and the people of Priam"
+        page: 181
+      - text: "For never at any time was mine altar in lack of the equal feast, the drink-offering, and the savour of burnt-offering"
+        page: 183
+    names: ["Zeus, the cloud-gatherer"]
+  - id: b4-50
+    passage: "4.50–67"
+    volume: iliad-1
+    pages: [183]
+    topics: [myth, siblings, consorts, parents, domains]
+    story: bargain-over-troy
+    says: >-
+      Hera offers her three dearest cities, Argos, Sparta and Mycenae,
+      for him to lay waste when he will; she could not prevent it, for
+      he is far the mightier. But she too is a god, of the same stock
+      as he: crooked-counselling Cronos begat her as the most honoured
+      of his daughters, being the eldest and being called the wife of
+      Zeus, who is king among all the immortals. She asks him to send
+      Athene to make the Trojans break the oaths.
+    quotes:
+      - text: "for I also am a god, and my birth is from the stock whence is thine own, and crooked-counselling Cronos begat me as the most honoured of his daughters"
+        page: 183
+      - text: "for that I am eldest, and am called thy wife, whilst thou art king among all the immortals"
+        page: 183
+    names: [Cronos]
+  - id: b4-68
+    passage: "4.68–72"
+    volume: iliad-1
+    pages: [183]
+    topics: [myth]
+    story: bargain-over-troy
+    says: >-
+      The father of men and gods agrees and at once tells Athene to go
+      to the armies and contrive that the Trojans be first to break
+      their oaths and harm the Achaeans.
+    quotes:
+      - text: "So said she, and the father of men and gods failed not to hearken ; forthwith he spake to Athene"
+        page: 183
+    names: ["the father of men and gods"]
+  - id: b4-75
+    passage: "4.75–77"
+    volume: iliad-1
+    pages: [185]
+    topics: [domains]
+    says: >-
+      In a simile the son of crooked-counselling Cronos sends a
+      gleaming star as a portent for seamen or for a host of warriors.
+    quotes:
+      - text: "as the son of crooked-counselling Cronos sendeth a star to be a portent for seamen or for a wide host of warriors"
+        page: 185
+    names: ["the son of crooked-counselling Cronos"]
+  - id: b4-84
+    passage: "4.84"
+    volume: iliad-1
+    pages: [185]
+    topics: [domains]
+    says: >-
+      Soldiers of both armies call Zeus the one who is for men the
+      dispenser of battle.
+    quotes:
+      - text: "Zeus, who is for men the dispenser of battle"
+        page: 185
+    names: [Zeus]
+  - id: b4-160
+    passage: "4.160–168"
+    volume: iliad-1
+    pages: [191]
+    topics: [domains, symbols, names]
+    says: >-
+      Agamemnon says of the broken oaths that even if the Olympian does
+      not fulfil them at once, he fulfils them late, and men pay a
+      heavy price; Zeus, son of Cronos, "throned on high, that dwelleth
+      in the heaven", will himself shake his dark aegis over the
+      Trojans in wrath for the deceit.
+    quotes:
+      - text: "the Olympian vouchsafeth not fulfilment, yet late and at length doth he fulfil them"
+        page: 191
+      - text: "Zeus, son of Cronos, throned on high, that dwelleth in the heaven, shall himself shake over them all his dark aegis in wrath for this deceit"
+        page: 191
+    names: ["the Olympian", "Zeus, son of Cronos, throned on high, that dwelleth in the heaven"]
+    note: "The stored text has \"evenif\" for \"even if\" just before the first quote."
+  - id: b4-235
+    passage: "4.235"
+    volume: iliad-1
+    pages: [197]
+    topics: [domains]
+    says: >-
+      Agamemnon tells the Argives that father Zeus will be no helper of
+      lies.
+    quotes:
+      - text: "for father Zeus will be no helper of lies"
+        page: 197
+    names: ["father Zeus"]
+  - id: b5-265
+    passage: "5.265–267"
+    volume: iliad-1
+    pages: [241]
+    topics: [myth, names]
+    story: ganymedes
+    says: >-
+      Diomedes says the horses of Aeneas are of the stock that Zeus,
+      "whose voice is borne afar", gave to Tros as recompense for his
+      son Ganymedes, the best of all horses.
+    quotes:
+      - text: "Zeus, whose voice is borne afar, gave to Tros recompense for his son Ganymedes"
+        page: 241
+    names: ["Zeus, whose voice is borne afar"]
+    note: "What happened to Ganymedes is not said here; see 20.231–235."
+  - id: b5-370
+    passage: "5.370–371"
+    volume: iliad-1
+    pages: [249]
+    topics: [children]
+    says: >-
+      The wounded Aphrodite, who is called daughter of Zeus in this
+      book (5.312, 5.348), throws herself on the knees of her mother
+      Dione.
+    quotes:
+      - text: "herself upon the knees of her mother Dione"
+        page: 249
+    names: [Dione]
+    note: >-
+      The name of Zeus does not stand in these two lines; "the daughter
+      of Zeus, Aphrodite" is at 5.312 (scan page 243) and Zeus calls
+      her "my child" at 5.428. The line ends of the stored page carry
+      stray marks.
+  - id: b5-392
+    passage: "5.392–402"
+    volume: iliad-1
+    pages: [249, 251]
+    topics: [children, other]
+    says: >-
+      Dione tells how "the mighty son of Amphitryon" wounded Hera in
+      the right breast with an arrow, and how "this same man, the son
+      of Zeus that beareth the aegis" shot Hades in Pylos among the
+      dead; Hades went in pain to the house of Zeus on Olympus, where
+      Paeeon healed him.
+    quotes:
+      - text: "when the mighty son of Amphitryon smote her on the right breast with a three-barbed arrow"
+        page: 249
+      - text: "same man, the son of Zeus that beareth the aegis"
+        page: 249
+      - text: "But he went to the house of Zeus and to high Olympus with grief at heart"
+        page: 251
+    names: ["Zeus that beareth the aegis", Zeus]
+    note: >-
+      The man is not named in the passage; it calls the same man son
+      of Amphitryon and son of Zeus. Heracles is named as son of Zeus
+      at 14.265–266 and 14.323–324.
+  - id: b5-418
+    passage: "5.418–430"
+    volume: iliad-1
+    pages: [251, 253]
+    topics: [myth, children]
+    story: wounding-of-aphrodite
+    says: >-
+      Athene and Hera try to anger Zeus with mockery of the wounded
+      Aphrodite (Cypris). The father of men and gods smiles, calls
+      golden Aphrodite and tells her, "my child", that works of war are
+      not given to her: she is to follow the works of marriage, and
+      war shall be the business of Ares and Athene.
+    quotes:
+      - text: "sought to anger Zeus, son of Cronos, with mocking words"
+        page: 251
+      - text: "Not unto thee, my child, are given works of war ; nay, follow thou after the lovely works of marriage, and all these things shall be the business of swift Ares and Athene."
+        page: 253
+    names: ["Zeus, son of Cronos", "Father Zeus", "the father of men and gods"]
+  - id: b5-522
+    passage: "5.522–524"
+    volume: iliad-1
+    pages: [259]
+    topics: [domains]
+    says: >-
+      In a simile the son of Cronos sets mists motionless on the
+      mountain-tops in still weather, while the winds sleep.
+    quotes:
+      - text: "like mists that in still weather the son of Cronos setteth on the mountain-tops moveless"
+        page: 259
+    names: ["the son of Cronos"]
+  - id: b5-631
+    passage: "5.631–639"
+    volume: iliad-1
+    pages: [267]
+    topics: [children]
+    says: >-
+      Sarpedon and Tlepolemus, son of Heracles, are called the son and
+      the grandson of Zeus the cloud-gatherer. Tlepolemus says those
+      lie who call Sarpedon sprung from Zeus, since he is far inferior
+      to the men sprung from Zeus in former days, such as his father
+      Heracles.
+    quotes:
+      - text: "the son and grandson of Zeus the cloud-gatherer"
+        page: 267
+      - text: "those warriors that were sprung from Zeus in the days of men of old. Of other sort, men say, was mighty Heracles, my father"
+        page: 267
+    names: ["Zeus the cloud-gatherer", "Zeus that beareth the aegis"]
+    note: "The narrative itself calls Sarpedon \"son of Zeus\" (5.683, scan page 271). His mother is named at 6.198–199."
+  - id: b5-692
+    passage: "5.692–693"
+    volume: iliad-1
+    pages: [271]
+    topics: [symbols]
+    says: >-
+      Sarpedon's comrades set him beneath a beautiful oak of Zeus that
+      bears the aegis.
+    quotes:
+      - text: "made godlike Sarpedon to sit beneath a beauteous oak of Zeus that beareth the aegis"
+        page: 271
+    names: ["Zeus that beareth the aegis"]
+  - id: b5-733
+    passage: "5.733–742"
+    volume: iliad-1
+    pages: [275]
+    topics: [symbols, children]
+    says: >-
+      Athene, daughter of Zeus that bears the aegis, lets her robe fall
+      on her father's floor, puts on the tunic of Zeus the
+      cloud-gatherer and arms herself. About her shoulders she throws
+      the tasselled aegis, fraught with terror: Rout is set around it
+      as a crown, and in it are Strife, Valour, Onset and the head of
+      the Gorgon, "a portent of Zeus that beareth the aegis".
+    quotes:
+      - text: "put on her the tunic of Zeus, the cloud-gatherer, and arrayed her in armour for tearful war"
+        page: 275
+      - text: "therein is the head of the dread monster, the Gorgon, dread and awful, a portent of Zeus that beareth the aegis"
+        page: 275
+    names: ["Zeus that beareth the aegis", "Zeus, the cloud-gatherer"]
+    note: "The passage does not say in so many words whose the aegis is that Athene puts on. The same lines stand at 8.384–387 (robe and tunic)."
+  - id: b5-753
+    passage: "5.753–766"
+    volume: iliad-1
+    pages: [275, 277]
+    topics: [myth, names]
+    story: wounding-of-ares
+    says: >-
+      Hera and Athene find the son of Cronos sitting apart from the
+      other gods on the topmost peak of Olympus. Hera asks "Zeus most
+      high, the son of Cronos" whether he is not indignant at Ares and
+      whether he will be angry if she drives Ares out of the battle.
+      Zeus the cloud-gatherer tells her to rouse Athene against him.
+    quotes:
+      - text: "they found the son of Cronos as he sat apart from the other gods on the topmost peak of many-ridged Olympus"
+        page: 275
+      - text: "made question of Zeus most high, the son of Cronos"
+        page: 275
+      - text: "rouse against him Athene, driver of the spoil"
+        page: 277
+    names: ["the son of Cronos", "Zeus most high, the son of Cronos", "Father Zeus", "Zeus, the cloud-gatherer"]
+  - id: b5-868
+    passage: "5.868–887"
+    volume: iliad-1
+    pages: [285]
+    topics: [myth, children, domains]
+    story: wounding-of-ares
+    says: >-
+      The wounded Ares sits down beside Zeus, shows his blood and
+      complains: all the gods are at strife with Zeus because he is the
+      father of the "mad and baneful maid" (Athene, who set Diomedes
+      on); all the other gods of Olympus obey him and are subject to
+      him, but her he does not check, since she is his own child.
+    quotes:
+      - text: "for thou art father to that mad and baneful maid, whose mind is ever set on deeds of lawlessness"
+        page: 285
+      - text: "For all the other gods that are in Olympus are obedient unto thee, and subject to thee, each one of us"
+        page: 285
+      - text: "for that this pestilent maiden is thine own child"
+        page: 285
+    names: ["Zeus, son of Cronos", "Father Zeus"]
+    note: "The maid is not named in the speech. Diomedes speaks with Athene, \"daughter of Zeus that beareth the aegis\", about fighting the gods just before (5.815–834, scan page 281); the wounding itself (scan page 283) was not read."
+  - id: b5-888
+    passage: "5.888–906"
+    volume: iliad-1
+    pages: [285, 287]
+    topics: [myth, children, consorts]
+    story: wounding-of-ares
+    says: >-
+      Zeus answers angrily that Ares is to him the most hateful of the
+      gods of Olympus, for he loves strife, and has the unyielding
+      spirit of his mother Hera, whom Zeus can scarcely control with
+      words. Yet he will not let him suffer, for Ares is his offspring
+      and Hera bore him to Zeus; born of another god he would long
+      since have been "lower than the sons of heaven". He has Paeeon
+      heal him, and Ares sits down beside Zeus.
+    quotes:
+      - text: "Most hateful to me art thou of all gods that hold Olympus, for ever is strife dear to thee and wars and fightings"
+        page: 285
+      - text: "spirit of thy mother, even of Hera; her can I scarce control by my words"
+        page: 285
+      - text: "for thou art mine offspring, and it was to me that thy mother bare thee"
+        page: 287
+    names: ["Zeus, the cloud-gatherer", "Zeus, son of Cronos"]
+    note: "Murray has a footnote to \"lower than the sons of heaven\" on scan page 287 (not harvested)."
+  - id: b6-138
+    passage: "6.138–140"
+    volume: iliad-1
+    pages: [299]
+    topics: [myth]
+    story: lycurgus
+    says: >-
+      Diomedes tells of Lycurgus, who struck with an ox-goad and drove
+      Dionysus in terror into the sea, where Thetis received him: the
+      gods grew angry with Lycurgus, and the son of Cronos made him
+      blind; he did not live long, being hated by all the gods.
+    quotes:
+      - text: "against Lycurgus did the gods that live at ease wax wroth, and the son of Cronos made him blind"
+        page: 299
+    names: ["the son of Cronos"]
+    note: "What Lycurgus did stands just before, at 6.130–137 (scan pages 297 and 299): \"smitten with an ox-goad by man-slaying Lycurgus. But Dionysus fled, and plunged beneath the wave of the sea, and Thetis received him\". Whom he struck stands on scan page 297 and was not read."
+  - id: b6-198
+    passage: "6.198–199"
+    volume: iliad-1
+    pages: [303]
+    topics: [consorts, children]
+    says: >-
+      Glaucus tells that Zeus the counsellor lay with Laodameia,
+      daughter of Bellerophon, and she bore Sarpedon.
+    quotes:
+      - text: "With Laodameia lay Zeus the counsellor, and she bare godlike Sarpedon"
+        page: 303
+    names: ["Zeus the counsellor"]
+  - id: b6-234
+    passage: "6.234–236"
+    volume: iliad-1
+    pages: [305]
+    topics: [other]
+    says: >-
+      Zeus, son of Cronos, takes away the wits of Glaucus, who
+      exchanges golden armour for the bronze armour of Diomedes.
+    quotes:
+      - text: "from Glaucus did Zeus, son of Cronos, take away his wits, seeing he made exchange of armour with Diomedes"
+        page: 305
+    names: ["Zeus, son of Cronos"]
+  - id: b6-266
+    passage: "6.266–268"
+    volume: iliad-1
+    pages: [307]
+    topics: [worship]
+    says: >-
+      Hector refuses to pour a libation of wine to Zeus with unwashed
+      hands: a man befouled with blood and filth may not pray to the
+      son of Cronos, lord of the dark clouds.
+    quotes:
+      - text: "with hands unwashen I have awe to pour libation of flaming wine to Zeus"
+        page: 307
+      - text: "that a man should make prayer to the son of Cronos, lord of the dark clouds, all befouled with blood and filth"
+        page: 307
+    names: [Zeus, "the son of Cronos, lord of the dark clouds"]
+  - id: b6-419
+    passage: "6.419–420"
+    volume: iliad-1
+    pages: [319]
+    topics: [children]
+    says: >-
+      The nymphs of the mountain, who planted elms about the barrow of
+      Eetion (the speaker's father, slain by Achilles), are daughters
+      of Zeus that bears the aegis.
+    quotes:
+      - text: "elm-trees planted by nymphs of the mountain, daughters of Zeus that beareth the aegis"
+        page: 319
+    names: ["Zeus that beareth the aegis"]
+    note: "The lines before, on the same page, read: \"He slew Eétion ... and heaped over him a barrow\"."
+  - id: b7-23
+    passage: "7.23"
+    volume: iliad-1
+    pages: [331]
+    topics: [children]
+    says: >-
+      Apollo is called son of Zeus, and he addresses Athene as daughter
+      of great Zeus.
+    quotes:
+      - text: "the king Apollo, son of Zeus"
+        page: 331
+    names: [Zeus, "great Zeus"]
+  - id: b7-58
+    passage: "7.58–61"
+    volume: iliad-1
+    pages: [333]
+    topics: [symbols]
+    says: >-
+      Athene and Apollo, in the likeness of vultures, sit on the lofty
+      oak of father Zeus that bears the aegis.
+    quotes:
+      - text: "in the likeness of vultures sate them upon the lofty oak of father Zeus that beareth the aegis"
+        page: 333
+    names: ["father Zeus that beareth the aegis"]
+  - id: b7-411
+    passage: "7.411"
+    volume: iliad-1
+    pages: [359]
+    topics: [names, consorts, domains]
+    says: >-
+      Agamemnon calls Zeus, "the loud-thundering lord of Hera", to
+      witness the oaths.
+    quotes:
+      - text: "But to our oaths let Zeus be witness, the loud-thundering lord of Hera."
+        page: 359
+    names: ["Zeus", "the loud-thundering lord of Hera"]
+  - id: b7-443
+    passage: "7.443–463"
+    volume: iliad-1
+    pages: [361, 363]
+    topics: [myth]
+    story: wall-of-the-achaeans
+    says: >-
+      The gods, sitting beside Zeus the lord of the lightning, marvel
+      at the wall of the Achaeans. Poseidon complains to Father Zeus
+      that they built it without hecatombs to the gods and that its
+      fame will make men forget the wall he and Apollo built for
+      Laomedon. Zeus the cloud-gatherer, troubled, answers that
+      Poseidon's fame will reach as far as the dawn, and tells him to
+      break the wall and sweep it into the sea once the Achaeans have
+      sailed home.
+    quotes:
+      - text: "the gods, as they sat by the side of Zeus, the lord of the lightning, marvelled at the great work of the brazen-coated Achaeans"
+        page: 361
+      - text: "then do thou burst apart the wall and sweep it all into the sea, and cover the great beach again with sand"
+        page: 363
+    names: ["Zeus, the lord of the lightning", "Father Zeus", "Zeus, the cloud-gatherer"]
+    note: "A note on the facing Greek page says lines 443–464 were rejected by ancient critics (reported in checks/iliad.md; an editor's note, not harvested)."
+  - id: b7-478
+    passage: "7.478–481"
+    volume: iliad-1
+    pages: [363]
+    topics: [symbols, worship]
+    says: >-
+      All night Zeus the counsellor devises evil for the feasting
+      armies, thundering terribly; pale fear seizes them, they pour
+      wine on the ground, and none dares drink before making a
+      drink-offering to the son of Cronos, supreme in might.
+    quotes:
+      - text: "all night long Zeus, the counsellor, devised them evil, thundering in terrible wise"
+        page: 363
+      - text: "neither durst any man drink until he had made a drink-offering to the son of Cronos, supreme in might"
+        page: 363
+    names: ["Zeus, the counsellor", "the son of Cronos, supreme in might"]
+  - id: b8-1
+    passage: "8.1–17"
+    volume: iliad-1
+    pages: [365]
+    topics: [myth]
+    story: zeus-forbids-the-gods
+    says: >-
+      At dawn Zeus that hurls the thunderbolt gathers the gods on the
+      topmost peak of Olympus and forbids every god and goddess to
+      thwart his word. Whoever goes to help Trojans or Danaans shall
+      come back to Olympus smitten, or he will hurl him into murky
+      Tartarus, the deepest gulf beneath the earth, with gates of iron
+      and a threshold of bronze, as far beneath Hades as heaven is
+      above earth; then they will know how far he is the mightiest of
+      all gods.
+    quotes:
+      - text: "Zeus that hurleth the thunderbolt made a gathering of the gods upon the topmost peak of many-ridged Olympus"
+        page: 365
+      - text: "hurl him into murky Tartarus, far, far away, where is the deepest gulf beneath the earth, the gates whereof are of iron and the threshold of bronze, as far beneath Hades as heaven is above earth"
+        page: 365
+      - text: "then shall ye know how far the mightiest am I of all gods"
+        page: 365
+    names: ["Zeus that hurleth the thunderbolt"]
+  - id: b8-18
+    passage: "8.18–27"
+    volume: iliad-1
+    pages: [365, 367]
+    topics: [myth, names]
+    story: zeus-forbids-the-gods
+    says: >-
+      He challenges the gods to a trial: if they fastened a chain of
+      gold from heaven and all the gods and goddesses took hold, they
+      could not drag "Zeus the counsellor most high" from heaven to
+      earth; but he, if he wished, would draw them up with earth and
+      sea as well, bind the rope about a peak of Olympus and leave all
+      hanging in space. By so much is he above gods and men.
+    quotes:
+      - text: "Make ye fast from heaven a chain of gold, and lay ye hold thereof, all ye gods and all goddesses ; yet could ye not drag to earth from out of heaven Zeus the counsellor most high"
+        page: 365
+      - text: "then with earth itself should I draw you and with sea withal"
+        page: 367
+      - text: "By so much am I above gods and above men."
+        page: 367
+    names: ["Zeus the counsellor most high"]
+  - id: b8-28
+    passage: "8.28–40"
+    volume: iliad-1
+    pages: [367]
+    topics: [myth, children, names]
+    story: zeus-forbids-the-gods
+    says: >-
+      The gods are silent. Athene answers, "Father of us all, thou son
+      of Cronos, high above all lords": they know his might and will
+      keep from battle, but will give the Argives counsel. Zeus the
+      cloud-gatherer smiles and calls her "Tritogeneia, dear child": he
+      did not speak in full earnest and means to be kind to her.
+    quotes:
+      - text: "Father of us all, thou son of Cronos, high above all lords, well know we of ourselves that thy might is unyielding"
+        page: 367
+      - text: "Be of good cheer, Tritogeneia, dear child. In no wise do I speak with full purpose of heart, but am minded to be kindly to thee."
+        page: 367
+    names: ["Father of us all, thou son of Cronos, high above all lords", "Zeus the cloud-gatherer"]
+  - id: b8-41
+    passage: "8.41–52"
+    volume: iliad-1
+    pages: [367, 369]
+    topics: [myth, appearance, worship, symbols]
+    story: zeus-forbids-the-gods
+    says: >-
+      Zeus harnesses his bronze-hooved horses with golden manes,
+      clothes himself in gold, takes his golden whip and drives between
+      earth and heaven to Ida, to Gargarus, where he has his demesne
+      and his fragrant altar. There the father of men and gods looses
+      the horses, hides them in mist and sits among the peaks exulting
+      in his glory, looking on Troy and the Achaean ships.
+    quotes:
+      - text: "his bronze-hooved horses, swift of flight, with flowing manes of gold ; and with gold he clad himself about his body, and grasped the well-wrought whip of gold"
+        page: 367
+      - text: "even to Gargarus, where is his demesne and his fragrant altar"
+        page: 367
+      - text: "himself sat amid the mountain peaks exulting in his glory, looking upon the city of the Trojans and the ships of the Achaeans"
+        page: 369
+    names: ["the father of men and gods"]
+  - id: b8-68
+    passage: "8.68–77"
+    volume: iliad-1
+    pages: [369]
+    topics: [myth, symbols, names]
+    story: scales-of-zeus
+    says: >-
+      At noon "the Father" lifts his golden scales and sets in them two
+      fates of death, one for the Trojans and one for the Achaeans; he
+      raises the balance by the middle, and the Achaeans' day of doom
+      sinks. Then he thunders from Ida and sends a blazing flash among
+      the Achaeans, and fear seizes them.
+    quotes:
+      - text: "then verily the Father lifted on high his golden scales, and set therein two fates of grievous death"
+        page: 369
+      - text: "and down sank the day of doom of the Achaeans"
+        page: 369
+      - text: "Then himself he thundered aloud from Ida, and sent a blazing flash amid the host of the Achaeans"
+        page: 369
+    names: ["the Father"]
+  - id: b8-132
+    passage: "8.132–136"
+    volume: iliad-1
+    pages: [375]
+    topics: [myth, symbols]
+    story: zeus-forbids-the-gods
+    says: >-
+      When Diomedes drives against Hector, the father of men and gods
+      thunders and hurls his white lightning-bolt to earth before
+      Diomedes' horses; a flame of burning sulphur rises and the horses
+      cower.
+    quotes:
+      - text: "He thundered terribly and let fly his white lightning-bolt, and down before the horses of Diomedes he hurled it to earth; and a terrible flame arose of burning sulphur"
+        page: 375
+    names: ["the father of men and gods"]
+    note: "Just after, Nestor says that no man can thwart the purpose of Zeus, \"for in sooth he is mightier far\" (8.143–144); and Zeus the counsellor thunders thrice from Ida as a sign to the Trojans (8.170–171, scan page 377)."
+  - id: b8-201
+    passage: "8.201–211"
+    volume: iliad-1
+    pages: [379]
+    topics: [myth]
+    story: zeus-forbids-the-gods
+    says: >-
+      Hera tells Poseidon that if the gods who help the Danaans chose
+      to drive the Trojans back and to hold off Zeus, he would sit
+      alone and vexed on Ida. Poseidon refuses to be at strife with
+      Zeus, son of Cronos, for he is mightier far.
+    quotes:
+      - text: "to withhold Zeus whose voice is borne afar, then, in vexation of spirit, would he sit alone there upon Ida"
+        page: 379
+      - text: "It is not I that were fain to see us all at strife with Zeus, son of Cronos, for he verily is mightier far."
+        page: 379
+    names: ["Zeus whose voice is borne afar", "Zeus, son of Cronos"]
+    note: "Only the lines around the two hits of this speech were read, not the whole page."
+  - id: b8-245
+    passage: "8.245–252"
+    volume: iliad-1
+    pages: [383]
+    topics: [symbols, worship, names]
+    says: >-
+      Agamemnon prays and weeps; the Father pities him and grants that
+      his people shall not perish. He sends an eagle, "surest of omens
+      among winged birds", holding a fawn in its talons, which it drops
+      beside the altar of Zeus where the Achaeans used to sacrifice to
+      "Zeus from whom all omens come". Seeing the bird is from Zeus,
+      they attack again.
+    quotes:
+      - text: "Forthwith he sent an eagle, surest of omens among winged birds, holding in his talons a fawn, the young of a swift hind"
+        page: 383
+      - text: "Beside the fair altar of Zeus he let fall the fawn, even where the Achaeans were wont to offer sacrifice to Zeus from whom all omens come"
+        page: 383
+    names: ["the Father", Zeus, "Zeus from whom all omens come"]
+  - id: b8-360
+    passage: "8.360–373"
+    volume: iliad-1
+    pages: [391]
+    topics: [myth, children]
+    story: zeus-forbids-the-gods
+    says: >-
+      Athene complains to Hera that her own father rages with evil
+      mind and thwarts her purposes, forgetting how often she saved
+      his son when he was worn out by the tasks of Eurystheus: he would
+      cry to heaven, and Zeus would send her from heaven to help him,
+      as when he was sent to the house of Hades to fetch the hound of
+      Hades from Erebus. Now Zeus hates her and has fulfilled the
+      counsels of Thetis, who kissed his knees and clasped his chin;
+      yet the day will come when he calls her his "flashing-eyed
+      darling" again.
+    quotes:
+      - text: "mine own father rageth with evil mind, cruel that he is, ever froward, a thwarter of my purposes"
+        page: 391
+      - text: "from heaven would Zeus send me forth to succour him"
+        page: 391
+      - text: "Verily the day shall come when he shall again call me his flashing-eyed darling."
+        page: 391
+    names: [Zeus]
+    note: "The son who laboured for Eurystheus is not named in the passage. The words \"his son when he was fordone by reason of Eurystheus' tasks\" stand on the page."
+  - id: b8-397
+    passage: "8.397–408"
+    volume: iliad-1
+    pages: [393, 395]
+    topics: [myth, symbols]
+    story: zeus-forbids-the-gods
+    says: >-
+      Father Zeus sees Hera and Athene driving out from Olympus, is
+      angry and sends golden-winged Iris to turn them back: he will
+      maim their horses, hurl them from the car and break the chariot,
+      and for ten years they shall not heal of the wounds of the
+      thunderbolt, so that Athene may know what it is to fight her own
+      father. With Hera he is less angry, since she always thwarts
+      what he decrees.
+    quotes:
+      - text: "But when father Zeus saw them from Ida he waxed wondrous wroth, and sent forth golden-winged Iris to bear a message"
+        page: 393
+      - text: "nor in the space of ten circling years shall they heal them of the wounds wherewith the thunderbolt shall smite them"
+        page: 395
+      - text: "seeing she is ever wont to thwart me in whatsoe'er I have decreed"
+        page: 395
+    names: ["father Zeus"]
+  - id: b8-426
+    passage: "8.426–431"
+    volume: iliad-1
+    pages: [397]
+    topics: [myth]
+    story: zeus-forbids-the-gods
+    says: >-
+      After Iris has given the message, Hera tells Athene she will no
+      longer have them wage war against Zeus for the sake of mortals;
+      let him judge between Trojans and Danaans as he sees fit. They
+      turn back.
+    quotes:
+      - text: "I verily will no more suffer that we twain seek to wage war against Zeus for mortals' sake"
+        page: 397
+    names: [Zeus]
+  - id: b8-438
+    passage: "8.438–443"
+    volume: iliad-1
+    pages: [397]
+    topics: [myth, appearance]
+    story: zeus-forbids-the-gods
+    says: >-
+      Father Zeus drives from Ida to Olympus. Poseidon unyokes his
+      horses and sets the car on a stand; Zeus sits on his throne of
+      gold, and great Olympus quakes beneath his feet.
+    quotes:
+      - text: "Zeus, whose voice is borne afar, himself sat upon his throne of gold, and beneath his feet great Olympus quaked"
+        page: 397
+    names: ["father Zeus", "Zeus, whose voice is borne afar"]
+  - id: b8-444
+    passage: "8.444–456"
+    volume: iliad-1
+    pages: [397, 399]
+    topics: [myth]
+    story: zeus-forbids-the-gods
+    says: >-
+      Athene and Hera sit apart and silent. Zeus taunts them: with his
+      might and irresistible hands all the gods of Olympus could not
+      turn him; had they been struck by the thunderbolt they would not
+      have come back to Olympus on their car.
+    quotes:
+      - text: "seeing I have such might and hands irresistible, all the gods that are in Olympus could not turn me"
+        page: 397
+      - text: "not upon your car, once ye were smitten by the thunderbolt, would ye have fared back to Olympus"
+        page: 399
+    names: [Zeus]
+  - id: b8-469
+    passage: "8.469–483"
+    volume: iliad-1
+    pages: [399, 401]
+    topics: [myth, parents]
+    story: zeus-forbids-the-gods
+    says: >-
+      Zeus the cloud-gatherer foretells to Hera that at dawn "the most
+      mighty son of Cronos" will make worse havoc of the Argives:
+      Hector will not stop until Achilles rises beside his ships, on
+      the day they fight at the sterns about the fallen Patroclus, for
+      so it is ordained. He does not care for her anger, not even if
+      she went to the nethermost bounds of earth and sea, where Iapetus
+      and Cronos abide with no joy of sun or breeze, deep Tartarus
+      round about them.
+    quotes:
+      - text: "for dread Hector shall not refrain him from battle until the swift-footed son of Peleus be uprisen beside his ships"
+        page: 399
+      - text: "the nethermost bounds of earth and sea, where abide Iapetus and Cronos, and have"
+        page: 399
+      - text: "joy neither in the rays of Helios Hyperion nor in any breeze, but deep Tartarus is round about them"
+        page: 401
+    names: ["Zeus the cloud-gatherer", "the most mighty son of Cronos", Cronos]
+  - id: b9-457
+    passage: "9.456–457"
+    volume: iliad-1
+    pages: [441]
+    topics: [names]
+    says: >-
+      Phoenix says that the gods fulfilled his father's curse on him,
+      "even Zeus of the nether world and dread Persephone".
+    quotes:
+      - text: "the gods fulfilled his curse, even Zeus of the nether world and dread Persephone"
+        page: 441
+    names: ["Zeus of the nether world"]
+    note: >-
+      A god of the world below, named beside Persephone. The name map
+      of this source (sources/names/iliad.json) reads the form as
+      Hades, not Zeus, and lists it under both gods; the passage itself
+      says no more than the words quoted.
+  - id: b9-502
+    passage: "9.502–512"
+    volume: iliad-1
+    pages: [445]
+    topics: [children, other]
+    says: >-
+      Phoenix says that Prayers are the daughters of great Zeus,
+      halting, wrinkled and with eyes askance, who follow after Sin
+      and heal the hurt. They bless the man who reveres them; if a man
+      refuses them, they go and pray to Zeus, son of Cronos, that Ate
+      may follow him so that he falls and pays.
+    quotes:
+      - text: "Prayers are the daughters of great Zeus, halting"
+        page: 445
+      - text: "then they go their way and make prayer to Zeus, son of Cronos, that Ate"
+        page: 445
+    names: ["great Zeus", "Zeus, son of Cronos"]
+    note: >-
+      Murray's footnote marks (on "askance" and "Ate") stand in the
+      stored text inside these sentences; his footnotes on the page
+      were not harvested. "Sin" and "Ate" are both printed in this
+      passage.
+  - id: b9-533
+    passage: "9.533–538"
+    volume: iliad-1
+    pages: [447]
+    topics: [children]
+    says: >-
+      Artemis, to whom alone Oeneus gave no first-fruits, is called
+      the daughter of great Zeus and "the Archer-goddess, the child of
+      Zeus".
+    quotes:
+      - text: "had Artemis of the golden throne sent a plague in wrath"
+        page: 447
+      - text: "it was to the daughter of great Zeus alone that he offered not"
+        page: 447
+      - text: "the Archer-goddess, the child of Zeus, waxed wroth"
+        page: 447
+    names: ["great Zeus", Zeus]
+  - id: b10-5
+    passage: "10.5–8"
+    volume: iliad-1
+    pages: [463]
+    topics: [domains, names, consorts]
+    says: >-
+      In a simile "the lord of fair-haired Hera" sends lightning when
+      he makes ready a great rain, hail or snow, or war.
+    quotes:
+      - text: "Even as when the lord of fair-haired Hera lighteneth, what time he maketh ready either a mighty rain unspeakable or hail or snow"
+        page: 463
+    names: ["the lord of fair-haired Hera"]
+    note: "This form is not in the name map, so the name search does not list the place. Murray has a footnote on \"the wide mouth of bitter war\"."
+  - id: b11-3
+    passage: "11.3–4"
+    volume: iliad-1
+    pages: [507]
+    topics: [other]
+    says: >-
+      At dawn Zeus sends Strife to the ships of the Achaeans, bearing
+      in her hands a portent of war.
+    quotes:
+      - text: "Zeus sent forth Strife unto the swift ships of the Achaeans, dread Strife, bearing in her hands a portent of war"
+        page: 507
+    names: [Zeus]
+  - id: b11-27
+    passage: "11.27–28"
+    volume: iliad-1
+    pages: [509]
+    topics: [domains]
+    says: >-
+      The serpents of cyanus on the corselet that the son of Atreus
+      puts on are compared to rainbows
+      that the son of Cronos has set in the clouds as a portent for
+      mortal men.
+    quotes:
+      - text: "like rainbows that the son of Cronos hath set in the clouds, a portent for mortal men"
+        page: 509
+    names: ["the son of Cronos"]
+    note: "A rainbow that Zeus stretches from heaven as a portent of war or storm is in a simile at 17.547–550 too (scan page 281)."
+  - id: b11-52
+    passage: "11.52–55"
+    volume: iliad-1
+    pages: [511]
+    topics: [other]
+    says: >-
+      Before the battle the son of Cronos rouses an evil din and sends
+      down from heaven dew-drops dank with blood, because he is about
+      to send many men to Hades.
+    quotes:
+      - text: "the son of Cronos roused an evil din, and down from on high"
+        page: 511
+      - text: "he sent dew-drops dank with blood, for that he was about to send forth to Hades"
+        page: 511
+    names: ["the son of Cronos"]
+    note: "The stored text has \"from out. of heaven\" (a stray full stop) between the two quotes."
+  - id: b11-78
+    passage: "11.75–83"
+    volume: iliad-1
+    pages: [513]
+    topics: [other]
+    says: >-
+      The other gods stay in their palaces on Olympus, and all blame
+      the son of Cronos, lord of the dark clouds, for willing glory to
+      the Trojans. The father does not heed them; he sits apart from
+      the others exulting in his glory, looking on the city of the
+      Trojans and the ships.
+    quotes:
+      - text: "all were blaming the son of Cronos, lord of the dark clouds, for that he willed to give glory to the Trojans"
+        page: 513
+      - text: "aloof from the others he sat apart exulting in his glory"
+        page: 513
+    names: ["the son of Cronos, lord of the dark clouds", "the father"]
+  - id: b11-182
+    passage: "11.182–194"
+    volume: iliad-1
+    pages: [521]
+    topics: [myth, symbols]
+    story: zeus-on-ida
+    says: >-
+      The father of men and gods comes down from heaven and sits on
+      the peaks of Ida, holding the thunderbolt in his hands. He sends
+      golden-winged Iris to Hector: Hector is to hold back while
+      Agamemnon rages; once Agamemnon is wounded, Zeus will give
+      Hector strength to slay until he reaches the ships and the sun
+      sets.
+    quotes:
+      - text: "the father of men and gods came down from heaven, and sate him down on the peaks of many-fountained Ida ; and in his hands he held the thunderbolt"
+        page: 521
+      - text: "And he sent forth golden-winged Iris to bear his message"
+        page: 521
+    names: ["the father of men and gods", "Zeus the father"]
+  - id: b11-727
+    passage: "11.727–729"
+    volume: iliad-1
+    pages: [561]
+    topics: [worship]
+    says: >-
+      Nestor recalls that at the river Alpheius the Pylians sacrificed
+      victims to Zeus, supreme in might, a bull to Alpheius, a bull to
+      Poseidon and a heifer to Athene.
+    quotes:
+      - text: "There we sacrificed goodly victims to Zeus, supreme in might, and a bull to Alpheius, and a bull to Poseidon"
+        page: 561
+    names: ["Zeus, supreme in might"]
+  - id: b11-772
+    passage: "11.772–775"
+    volume: iliad-1
+    pages: [563]
+    topics: [worship]
+    says: >-
+      Nestor recalls finding old Peleus burning the fat thighs of a
+      bull to Zeus that hurls the thunderbolt in the enclosure of the
+      court, with a golden cup in his hand for the libation.
+    quotes:
+      - text: "was burning the fat thighs of a bull to Zeus that hurleth the thunderbolt, in the enclosure of the court"
+        page: 563
+    names: ["Zeus that hurleth the thunderbolt"]
+  - id: b12-25
+    passage: "12.25–26"
+    volume: iliad-1
+    pages: [573]
+    topics: [myth, domains]
+    story: wall-of-the-achaeans
+    says: >-
+      The poet tells how, after Troy was sacked and the Argives had
+      gone home, Poseidon and Apollo swept away the wall of the
+      Achaeans: Apollo turned the rivers of Ida against it for nine
+      days, and Zeus rained continually so that the wall would sooner
+      be swept into the sea.
+    quotes:
+      - text: "and Zeus rained ever continually, that the"
+        page: 573
+      - text: "sooner he might whelm the wall in the salt sea"
+        page: 573
+    names: [Zeus]
+    note: "The stored text has stray marks at the line starts of this page, so the sentence is quoted in two parts. The account begins at 12.10 (scan page 571) and is given the address of its lines on Zeus only."
+  - id: b12-164
+    passage: "12.164–165"
+    volume: iliad-1
+    pages: [583]
+    topics: [other]
+    says: >-
+      The Trojan Asius, his attack failing, cries to Father Zeus that
+      he too is then utterly a lover of lies. The poet adds that the
+      words did not move the mind of Zeus, who meant to give the glory
+      to Hector.
+    quotes:
+      - text: "Father Zeus, of a surety thou too then art utterly a lover of lies!"
+        page: 583
+      - text: "with these words he moved not the mind of Zeus, for it was to Hector that Zeus willed to vouchsafe glory"
+        page: 583
+    names: ["Father Zeus", Zeus]
+    note: >-
+      The speaker is named at the foot of the page before (scan page
+      581: "Then verily Asius, son of ..."). A like reproach by
+      Menelaus at 3.365 (scan page 169): "Father Zeus, than thou is no
+      other god more [b]aleful"; the stored text has lost the first
+      letter of the last word.
+  - id: b12-200
+    passage: "12.200–209"
+    volume: iliad-1
+    pages: [585]
+    topics: [symbols, other]
+    says: >-
+      As the Trojans are about to cross the trench, an eagle of lofty
+      flight passes on their left carrying a blood-red snake, alive,
+      which bites it on the breast; the eagle drops it among them.
+      The Trojans shudder at the snake, "a portent of Zeus that
+      beareth the aegis".
+    quotes:
+      - text: "an eagle of lofty flight, skirting the host on the left, and in its talons it bore a blood-red, monstrous snake"
+        page: 585
+      - text: "the writhing snake lying in the midst of them, a portent of Zeus that beareth the aegis"
+        page: 585
+    names: ["Zeus that beareth the aegis"]
+  - id: b12-235
+    passage: "12.235–243"
+    volume: iliad-1
+    pages: [587]
+    topics: [domains, names]
+    says: >-
+      Hector rebukes Polydamas for bidding him forget the counsels of
+      "loud-thundering Zeus", who promised him with a nod, and obey
+      birds instead: they should obey the counsel of great Zeus, who
+      is king over all mortals and immortals.
+    quotes:
+      - text: "me forget the counsels of loud-thundering Zeus, that himself promised me and bowed his head thereto"
+        page: 587
+      - text: "let us be obedient to the counsel of great Zeus, that is king over all mortals and immortals"
+        page: 587
+    names: ["loud-thundering Zeus", "great Zeus"]
+  - id: b12-278
+    passage: "12.278–286"
+    volume: iliad-1
+    pages: [591]
+    topics: [domains]
+    says: >-
+      In a simile snow falls thick on a winter day, when Zeus the
+      counsellor sets himself to snow, showing men "these arrows of
+      his", and the storm of Zeus drives it on.
+    quotes:
+      - text: "when Zeus, the counsellor,"
+        page: 591
+      - text: "bestirreth him to snow, shewing forth to men these arrows of his"
+        page: 591
+    names: ["Zeus, the counsellor"]
+    note: "Quoted in two parts because of stray marks at the line starts of the stored page."
+  - id: b12-292
+    passage: "12.290–293"
+    volume: iliad-1
+    pages: [591]
+    topics: [children]
+    says: >-
+      The Trojans would not have broken the gates had not Zeus the
+      counsellor roused his own son Sarpedon against the Argives.
+    quotes:
+      - text: "had not Zeus the counsellor roused his own"
+        page: 591
+      - text: "son, Sarpedon, against the Argives, as a lion against"
+        page: 591
+    names: ["Zeus the counsellor"]
+    note: "Quoted in two parts because of stray marks at the line starts. At 12.402–403 (scan page 599) \"Zeus warded off the fates from his own son\"."
+  - id: b13-1
+    passage: "13.1–9"
+    volume: iliad-2
+    pages: [13]
+    topics: [myth]
+    story: zeus-on-ida
+    says: >-
+      Having brought the Trojans and Hector to the ships, Zeus leaves
+      them to their toil and turns his bright eyes away, to the lands
+      of the Thracians, the Mysians, the Hippemolgi and the Abii; he
+      no longer looks at Troy, not thinking that any immortal will go
+      to help Trojans or Danaans.
+    quotes:
+      - text: "but himself turned away his bright eyes, and looked afar, upon the land of the Thracian horsemen"
+        page: 13
+      - text: "To Troy he no longer in any wise turned his bright eyes"
+        page: 13
+    names: [Zeus]
+  - id: b13-154
+    passage: "13.154"
+    volume: iliad-2
+    pages: [25]
+    topics: [names]
+    says: >-
+      Hector calls Zeus "the highest of gods ... the loud-thundering
+      lord of Hera".
+    quotes:
+      - text: "if verily the highest of gods hath urged me on, the loud-thundering lord of Hera"
+        page: 25
+    names: ["the highest of gods", "the loud-thundering lord of Hera"]
+  - id: b13-242
+    passage: "13.242–244"
+    volume: iliad-2
+    pages: [31]
+    topics: [symbols]
+    says: >-
+      In a simile the son of Cronos seizes the lightning in his hand
+      and brandishes it from gleaming Olympus as a sign to mortals.
+    quotes:
+      - text: "like the lightning that the son of Cronos seizeth in his hand and brandisheth from gleaming Olympus, showing forth a sign to mortals"
+        page: 31
+    names: ["the son of Cronos"]
+  - id: b13-345
+    passage: "13.345–357"
+    volume: iliad-2
+    pages: [39]
+    topics: [siblings, parents, myth]
+    story: zeus-on-ida
+    says: >-
+      The two mighty sons of Cronos are divided in purpose. Zeus wants
+      victory for the Trojans and Hector, to give glory to Achilles and
+      to Thetis, but does not mean the Achaean host to perish utterly.
+      Poseidon, angry with Zeus, urges on the Argives in secret. Both
+      are of one stock and one parentage, but Zeus is the elder born
+      and the wiser; therefore Poseidon avoids helping openly.
+    quotes:
+      - text: "Thus were the two mighty sons of Cronos, divided in purpose, fashioning grievous woes for mortal warriors"
+        page: 39
+      - text: "Both the twain verily were of one stock and of one parentage, but Zeus was the elder born and the wiser"
+        page: 39
+    names: [Zeus, "sons of Cronos"]
+    note: "Zeus is the elder of the two brothers here and at 15.166. Compare 4.58–61 and 18.365–366, where Hera calls herself \"eldest\" among the daughters of Cronos and among goddesses."
+  - id: b13-449
+    passage: "13.449–453"
+    volume: iliad-2
+    pages: [47]
+    topics: [children]
+    says: >-
+      Idomeneus declares his descent from Zeus: Zeus first begat Minos
+      to be a watcher over Crete, and Minos begat Deucalion (the father
+      of Idomeneus, in the lines that follow).
+    quotes:
+      - text: "For Zeus at the first begat Minos to be a watcher over Crete, and Minos again got him a son, even the peerless Deucalion"
+        page: 47
+    names: [Zeus]
+    note: "Only the lines around the hit were read; that Deucalion begat the speaker follows on the page and was not copied. The mother of Minos: 14.321–322."
+  - id: b13-624
+    passage: "13.624–625"
+    volume: iliad-2
+    pages: [59]
+    topics: [names, domains]
+    says: >-
+      Menelaus tells the Trojans, who carried off his wife, that they
+      did not fear the wrath of "Zeus, that thundereth aloud, the god
+      of hospitality", who will some day destroy their city.
+    quotes:
+      - text: "wrath of Zeus, that thundereth aloud, the god of hospitality, who shall some day destroy your high city"
+        page: 59
+    names: ["Zeus, that thundereth aloud, the god of hospitality"]
+  - id: b13-631
+    passage: "13.631–632"
+    volume: iliad-2
+    pages: [59]
+    topics: [other]
+    says: >-
+      Menelaus says to Father Zeus that men call him above all others,
+      men and gods, in wisdom.
+    quotes:
+      - text: "sooth men say that in wisdom thou art above all others, both men and gods"
+        page: 59
+    names: ["Father Zeus"]
+  - id: b14-153
+    passage: "14.153–165"
+    volume: iliad-2
+    pages: [89]
+    topics: [myth, siblings, consorts]
+    story: deception-of-zeus
+    says: >-
+      Hera, from Olympus, sees Poseidon helping the Achaeans, "her own
+      brother and her lord's withal", and sees Zeus sitting on the
+      topmost peak of Ida, hateful to her. She plans to beguile the
+      mind of Zeus: to adorn herself and go to Ida, so that he may
+      desire to lie with her and she may shed sleep on his eyelids and
+      his cunning mind.
+    quotes:
+      - text: "her own brother and her lord's withal"
+        page: 89
+      - text: "Zeus she marked seated on the topmost peak of many-fountained Ida, and hateful was he to her heart"
+        page: 89
+      - text: "how she might beguile the mind of Zeus that beareth the aegis"
+        page: 89
+    names: [Zeus, "Zeus that beareth the aegis"]
+    note: "\"Him\" in the first sentence is the Shaker of Earth of the lines before (Poseidon by name at 14.357)."
+  - id: b14-200
+    passage: "14.200–204"
+    volume: iliad-2
+    pages: [91]
+    topics: [myth, parents]
+    story: overthrow-of-cronos
+    says: >-
+      Hera says (in a feigned errand) that Oceanus and Tethys nursed
+      her in their halls, having taken her from Rhea, at the time when
+      Zeus thrust Cronos down to dwell beneath the earth and the sea.
+    quotes:
+      - text: "when they had taken me from Rhea, what time Zeus, whose voice is borne afar, thrust Cronos down to dwell beneath earth and the unresting sea"
+        page: 91
+    names: ["Zeus, whose voice is borne afar", Cronos, Rhea]
+    note: "Rhea is named here as the one from whom Hera was taken; the passage does not call her the mother of Zeus. See 15.187–188."
+  - id: b14-212
+    passage: "14.212–213"
+    volume: iliad-2
+    pages: [93]
+    topics: [consorts, names]
+    says: >-
+      Aphrodite cannot refuse Hera, because Hera sleeps in the arms of
+      mightiest Zeus.
+    quotes:
+      - text: "for thou sleepest in the arms of mightiest Zeus"
+        page: 93
+    names: ["mightiest Zeus"]
+  - id: b14-249
+    passage: "14.249–262"
+    volume: iliad-2
+    pages: [95, 97]
+    topics: [myth, children]
+    story: heracles-driven-to-cos
+    says: >-
+      Sleep refuses at first to lull Zeus: once before, when the son of
+      Zeus sailed from Ilios after sacking the city of the Trojans,
+      Sleep beguiled the mind of Zeus while Hera roused the winds and
+      carried his son away to Cos. Zeus awoke in anger, flung the gods
+      about his palace, sought Sleep above all and would have hurled
+      him from heaven into the deep, had Night not saved him; Zeus
+      held back, in awe of doing what would displease Night.
+    quotes:
+      - text: "I, verily, beguiled the mind of Zeus, that beareth the aegis, being shed in sweetness round about him, and thou didst devise evil in thy heart against his son"
+        page: 95
+      - text: "But Zeus, when he awakened, was wroth, and flung the gods hither and thither about his palace"
+        page: 95
+      - text: "and Zeus refrained him, albeit he was wroth, for he had awe lest he do aught displeasing to swift Night"
+        page: 97
+    names: ["Zeus, son of Cronos", "Zeus, that beareth the aegis", Zeus]
+    note: >-
+      The son is named in Hera's answer (14.265–266, scan page 97):
+      "even as he waxed wroth for the sake of Heracles, his own son".
+      Murray's footnote on scan page 95 points to 15.18 ff. and 1.590
+      ff. (an editor's note, not harvested). Zeus recalls the same
+      event at 15.24–30.
+  - id: b14-271
+    passage: "14.271–279"
+    volume: iliad-2
+    pages: [97]
+    topics: [parents, other]
+    says: >-
+      Sleep makes Hera swear by the water of Styx, with the gods who
+      are below with Cronos as witnesses; she swears and names all the
+      gods below Tartarus, who are called Titans.
+    quotes:
+      - text: "even the gods that are below with Cronos"
+        page: 97
+      - text: "invoked by name all the gods below Tartarus, that are called Titans"
+        page: 97
+    names: [Cronos]
+    note: "Zeus is not named in these lines; the passage is kept for what it says of Cronos, his father."
+  - id: b14-292
+    passage: "14.292–296"
+    volume: iliad-2
+    pages: [99]
+    topics: [myth, consorts]
+    story: deception-of-zeus
+    says: >-
+      Hera comes to Gargarus, the peak of Ida, and Zeus the
+      cloud-gatherer sees her; love encompasses his heart as when they
+      first went to bed together, their parents knowing nothing of it.
+    quotes:
+      - text: "then love encompassed his wise heart about, even as when at the first they had gone to the couch and had dalliance together in love, their dear parents knowing naught thereof"
+        page: 99
+    names: ["Zeus, the cloud-gatherer"]
+  - id: b14-313
+    passage: "14.313–328"
+    volume: iliad-2
+    pages: [101]
+    topics: [myth, consorts]
+    story: deception-of-zeus
+    says: >-
+      Zeus tells Hera that her errand can wait and asks her to lie with
+      him: never did desire for goddess or mortal woman so overmaster
+      him, and he lists those he loved (the wife of Ixion, Danae, the
+      daughter of Phoenix, Semele, Alcmene, Demeter, Leto), ending
+      with Hera herself, whom he says he never loved as now.
+    quotes:
+      - text: "for never yet did desire for goddess or mortal woman so shed itself about me and overmaster the heart within my breast"
+        page: 101
+      - text: "nay, nor yet of thine own self, as now I love thee, and sweet desire layeth hold of me"
+        page: 101
+    names: ["Zeus, the cloud-gatherer"]
+    note: "The speech opens on scan page 99 (\"Then in answer spake to her Zeus, the cloud-gatherer\", 14.312). The single loves are entered one by one below."
+  - id: b14-317
+    passage: "14.317–318"
+    volume: iliad-2
+    pages: [101]
+    topics: [consorts, children]
+    says: >-
+      Zeus loved the wife of Ixion, who bore Peirithous.
+    quotes:
+      - text: "when I was seized with love of the wife of Ixion, who bare Peirithous, the peer of the gods in counsel"
+        page: 101
+    names: [Zeus]
+    note: "She is not named. That Peirithous is the son of Zeus is said at 2.741."
+  - id: b14-319
+    passage: "14.319–320"
+    volume: iliad-2
+    pages: [101]
+    topics: [consorts, children]
+    says: >-
+      Zeus loved Danae, daughter of Acrisius, who bore Perseus.
+    quotes:
+      - text: "nor of Danaé of the fair ankles, daughter of Acrisius, who bare Perseus, pre-eminent above all warriors"
+        page: 101
+    names: [Zeus]
+  - id: b14-321
+    passage: "14.321–322"
+    volume: iliad-2
+    pages: [101]
+    topics: [consorts, children]
+    says: >-
+      Zeus loved the daughter of Phoenix, who bore him Minos and
+      Rhadamanthys.
+    quotes:
+      - text: "nor of the daughter of far-famed Phoenix, that bare me Minos and godlike Rhadamanthys"
+        page: 101
+    names: [Zeus]
+    note: "She is not named in the passage."
+  - id: b14-323
+    passage: "14.323–325"
+    volume: iliad-2
+    pages: [101]
+    topics: [consorts, children]
+    says: >-
+      Zeus loved Semele, and Alcmene in Thebes; Alcmene bore Heracles
+      and Semele bore Dionysus.
+    quotes:
+      - text: "nor of Semele, nor of Alemene in Thebes, and she brought forth Heracles, her son stout of heart, and Semele bare Dionysus, the joy of mortals"
+        page: 101
+    names: [Zeus]
+    note: "The stored text reads \"Alemene\" for \"Alcmene\" (a recognition error, made at 19.99 too; the name stands clean in \"Alcmene's bearing\" at 19.119)."
+  - id: b14-326
+    passage: "14.326–327"
+    volume: iliad-2
+    pages: [101]
+    topics: [consorts]
+    says: >-
+      Zeus loved Demeter, the fair-tressed queen, and glorious Leto.
+    quotes:
+      - text: "nor of Demeter, the fair-tressed queen; nor of glorious Leto"
+        page: 101
+    names: [Zeus]
+    note: "No children of these two are named here. Apollo as son of Leto and Zeus: 1.9."
+  - id: b14-330
+    passage: "14.330–345"
+    volume: iliad-2
+    pages: [101, 103]
+    topics: [myth, children]
+    story: deception-of-zeus
+    says: >-
+      Hera pretends shame at lying on the peaks of Ida in plain view
+      and proposes his chamber, which "thy dear son Hephaestus" built
+      for him. Zeus answers that no god or man will see: he will wrap
+      her in a cloud of gold through which not even Helios could see.
+    quotes:
+      - text: "thou hast a chamber, that thy dear son Hephaestus fashioned for thee, and fitted strong doors upon the door-posts"
+        page: 101
+      - text: "with such a cloud shall I enfold thee withal, a cloud of gold"
+        page: 103
+    names: ["son of Cronos", "Zeus, the cloud-gatherer"]
+  - id: b14-346
+    passage: "14.346–360"
+    volume: iliad-2
+    pages: [103]
+    topics: [myth, consorts]
+    story: deception-of-zeus
+    says: >-
+      The son of Cronos clasps his wife in his arms; beneath them the
+      earth makes fresh grass, lotus, crocus and hyacinth grow, and
+      they lie wrapped in a golden cloud from which dew falls. So "the
+      Father" sleeps on topmost Gargarus, overcome by sleep and love.
+      Sleep runs to tell Poseidon to help the Danaans while Zeus
+      sleeps.
+    quotes:
+      - text: "Therewith the son of Cronos clasped his wife in his arms, and beneath them the divine earth made fresh-sprung grass to grow, and dewy lotus, and crocus, and hyacinth"
+        page: 103
+      - text: "Thus in quiet slept the Father on topmost Gargarus, by sleep and love overmastered, and clasped in his arms his wife"
+        page: 103
+      - text: "while yet Zeus sleepeth ; for over him have I shed soft slumber, and Hera hath beguiled him to couch with her in love"
+        page: 103
+    names: ["the son of Cronos", "the Father", Zeus]
+  - id: b14-414
+    passage: "14.414–417"
+    volume: iliad-2
+    pages: [107]
+    topics: [symbols]
+    says: >-
+      In a simile an oak falls uprooted beneath the blast of father
+      Zeus, with a reek of brimstone; whoever stands near loses
+      courage, for the bolt of great Zeus is dread.
+    quotes:
+      - text: "as when beneath the blast of father Zeus an oak falleth uprooted, and a dread reek of brimstone ariseth therefrom"
+        page: 107
+      - text: "for dread is the bolt of great Zeus"
+        page: 107
+    names: ["father Zeus", "great Zeus"]
+  - id: b14-434
+    passage: "14.433–434"
+    volume: iliad-2
+    pages: [109]
+    topics: [children]
+    says: >-
+      The river Xanthus was begotten by immortal Zeus.
+    quotes:
+      - text: "even eddying Xanthus, that immortal Zeus begat"
+        page: 109
+    names: ["immortal Zeus"]
+  - id: b15-4
+    passage: "15.4–13"
+    volume: iliad-2
+    pages: [117]
+    topics: [myth]
+    story: deception-of-zeus
+    says: >-
+      Zeus awakes on the peaks of Ida beside Hera, springs up and sees
+      the Trojans in rout, Poseidon among the Argives and Hector lying
+      on the plain vomiting blood. The father of men and gods pities
+      Hector and turns on Hera with a dread glance.
+    quotes:
+      - text: "and Zeus awoke on the peaks of Ida beside Hera of the golden throne"
+        page: 117
+      - text: "At sight of him the father of men and gods had pity, and with a dread glance from beneath his brows he spake to Hera"
+        page: 117
+    names: [Zeus, "the father of men and gods"]
+  - id: b15-14
+    passage: "15.14–24"
+    volume: iliad-2
+    pages: [117, 119]
+    topics: [myth, consorts]
+    story: punishment-of-hera
+    says: >-
+      Zeus blames Hera's wiles and threatens to scourge her with
+      stripes. He reminds her how he once hung her from on high, with
+      two anvils hanging from her feet and an unbreakable band of gold
+      about her wrists; she hung in the air among the clouds, and the
+      gods, though indignant, could not come near to free her: whomever
+      he caught he hurled from the threshold down to the earth.
+    quotes:
+      - text: "I shall scourge thee with stripes"
+        page: 117
+      - text: "Dost thou not remember when thou wast hung from on high, and from thy feet I suspended two anvils, and about thy wrists cast a band of gold that might not be broken?"
+        page: 117
+      - text: "hurl from the threshold until he reached the earth, his strength all spent"
+        page: 119
+    names: [Zeus]
+    note: "The stored text has \"I wouldseize\" before the third quote (two words run together)."
+  - id: b15-24
+    passage: "15.24–33"
+    volume: iliad-2
+    pages: [119]
+    topics: [myth, children]
+    story: heracles-driven-to-cos
+    says: >-
+      Even so his heart was not eased of its pain for Heracles, whom
+      Hera, in league with the North Wind, had sent over the sea and
+      carried off to Cos; Zeus saved him from there and brought him
+      back to Argos after he had laboured much. He reminds her of this
+      so that she may cease her beguilings and see whether the couch on
+      which she beguiled him helps her.
+    quotes:
+      - text: "didst bear him away unto well-peopled Cos"
+        page: 119
+      - text: "brought again to horse-pasturing Argos, albeit after he had laboured sore"
+        page: 119
+    names: [Zeus]
+    note: >-
+      The name stands damaged in the stored text ("godlike Heraeles"
+      for "Heracles"; "from thenee" for "thence"). This is the event
+      Sleep tells at 14.249–262; the passage gives it as the cause of
+      Hera's punishment (15.18–24).
+  - id: b15-34
+    passage: "15.34–46"
+    volume: iliad-2
+    pages: [119]
+    topics: [myth, consorts, names]
+    story: deception-of-zeus
+    says: >-
+      Hera shudders and swears by Earth, Heaven, the water of Styx,
+      his own sacred head and their marriage couch that Poseidon does
+      not harm the Trojans by her will. She addresses Zeus as "lord of
+      the dark cloud".
+    quotes:
+      - text: "and thine own sacred head, and the couch of us twain, couch of our wedded love"
+        page: 119
+      - text: "O lord of the dark cloud, mayest lead him"
+        page: 119
+    names: ["lord of the dark cloud"]
+  - id: b15-47
+    passage: "15.47–77"
+    volume: iliad-2
+    pages: [121, 123]
+    topics: [myth, children]
+    story: plan-of-zeus
+    says: >-
+      The father of men and gods smiles and sends Hera to call Iris and
+      Apollo: Iris shall bid Poseidon leave the war, Apollo shall
+      revive Hector. He foretells what will follow: the Achaeans will
+      flee to the ships of Achilles, who will send out Patroclus;
+      Hector will kill Patroclus, after Patroclus has killed many,
+      among them "my son, goodly Sarpedon"; Achilles will kill Hector;
+      then Zeus will drive the Trojans back from the ships until the
+      Achaeans take Ilios through the counsels of Athene. Until the
+      desire of Achilles is fulfilled he lets no god help the Danaans,
+      as he promised with a nod when Thetis clasped his knees.
+    quotes:
+      - text: "howbeit him shall glorious Hector slay with the spear before the face of Ilios, after himself hath slain many other youths, and among them withal my son, goodly Sarpedon"
+        page: 121
+      - text: "until the Achaeans shall take steep Ilios through the counsels of Athene"
+        page: 121
+      - text: "on the day when the goddess Thetis clasped my knees, beseeching me to do honour to Achilles, sacker of cities"
+        page: 123
+    names: ["the father of men and gods"]
+  - id: b15-104
+    passage: "15.104–109"
+    volume: iliad-2
+    pages: [125]
+    topics: [other]
+    says: >-
+      Hera tells the gods on Olympus that they are fools to be angry
+      with Zeus and to wish to thwart him: he sits apart and does not
+      heed them, for he holds that among the immortal gods he is
+      plainly supreme in might and strength.
+    quotes:
+      - text: "but he sitteth apart and recketh not, neither giveth heed thereto; for he deemeth that among the immortal gods he is manifestly supreme in might and strength"
+        page: 125
+    names: [Zeus]
+    note: "Just before (15.90–91, scan page 123) Themis calls the son of Cronos Hera's \"own husband\"."
+  - id: b15-113
+    passage: "15.113–141"
+    volume: iliad-2
+    pages: [125, 127]
+    topics: [myth]
+    story: plan-of-zeus
+    says: >-
+      Ares, hearing that his son Ascalaphus is dead, means to go and
+      avenge him even if he is struck by the bolt of Zeus. Athene
+      disarms him and warns that Zeus would leave Trojans and Achaeans,
+      come to Olympus and lay hands on each of the gods in turn, guilty
+      or not.
+    quotes:
+      - text: "even though it be my fate to be smitten with the bolt of Zeus, and to lie low in blood and dust amid the dead"
+        page: 125
+      - text: "will hie him to Olympus to set us all in tumult, and will lay hands upon each in turn, the guilty alike and him in whom is no guilt"
+        page: 127
+    names: [Zeus, "Olympian Zeus"]
+  - id: b15-152
+    passage: "15.152–156"
+    volume: iliad-2
+    pages: [127, 129]
+    topics: [appearance, consorts]
+    says: >-
+      Iris and Apollo find Zeus, whose voice is borne afar, seated on
+      topmost Gargarus on Ida, with a fragrant cloud wreathed about
+      him; he is not angry, since they have quickly obeyed the words
+      of "his dear wife".
+    quotes:
+      - text: "found Zeus, whose voice is borne afar, seated on topmost Gargarus ; and about him a fragrant cloud was wreathed"
+        page: 127
+      - text: "dear wife"
+        page: 129
+    names: ["Zeus, whose voice is borne afar", "Zeus, the cloud-gatherer"]
+  - id: b15-158
+    passage: "15.158–167"
+    volume: iliad-2
+    pages: [129]
+    topics: [myth, siblings]
+    story: division-of-the-world
+    says: >-
+      Zeus sends Iris to order Poseidon out of the battle, to the gods
+      or into the sea. If he disobeys, let him consider that he will
+      not withstand Zeus, who declares himself far better in might and
+      the elder born, and whom even the other gods dread.
+    quotes:
+      - text: "for I avow me to be better far than he in might, and the elder born"
+        page: 129
+      - text: "the peer of me of whom even the other gods are adread"
+        page: 129
+    names: [Zeus]
+  - id: b15-187
+    passage: "15.187–193"
+    volume: iliad-2
+    pages: [131]
+    topics: [myth, parents, siblings, domains]
+    story: division-of-the-world
+    says: >-
+      Poseidon answers that they are three brothers, begotten of
+      Cronos and born of Rhea: Zeus, himself and Hades, lord of the
+      dead below. All things were divided in three and each received
+      his domain: when the lots were shaken, Poseidon won the grey
+      sea, Hades the murky darkness, and Zeus the broad heaven amid
+      the air and the clouds; the earth and high Olympus remain common
+      to all.
+    quotes:
+      - text: "For three brethren are we, begotten of Cronos, and born of Rhea,—Zeus, and myself, and the third is Hades, that is lord of the dead below"
+        page: 131
+      - text: "when the lots were shaken, won for my portion the grey sea to be my habitation for ever, and Hades won the murky darkness, while Zeus won the broad heaven amid the air and the clouds"
+        page: 131
+      - text: "but the earth and high Olympus remain yet common to us all"
+        page: 131
+    names: [Zeus, Cronos, Rhea]
+  - id: b15-194
+    passage: "15.194–199"
+    volume: iliad-2
+    pages: [131]
+    topics: [myth, children]
+    story: division-of-the-world
+    says: >-
+      So Poseidon will not walk after the will of Zeus: let Zeus stay
+      in his third portion and not try to frighten him; he had better
+      threaten his own daughters and sons, whom he himself begat and
+      who must listen to him.
+    quotes:
+      - text: "nay in quiet let him abide in his third portion, how strong soever he be"
+        page: 131
+      - text: "His daughters and his sons were it better for him to threaten with blustering words, even them that himself begat"
+        page: 131
+    names: [Zeus]
+  - id: b15-200
+    passage: "15.200–217"
+    volume: iliad-2
+    pages: [131, 133]
+    topics: [myth]
+    story: division-of-the-world
+    says: >-
+      Iris reminds Poseidon that the Erinyes always side with the
+      elder-born. Poseidon yields for the present, though it grieves
+      him to be upbraided by one of equal share; but he threatens
+      lasting wrath if Zeus, against him, Athene, Hera, Hermes and
+      Hephaestus, should spare Ilios.
+    quotes:
+      - text: "Thou knowest how the Erinyes ever follow to aid the elder-born."
+        page: 131
+      - text: "Howbeit for this present will I yield, despite mine indignation"
+        page: 133
+    names: [Zeus]
+  - id: b15-220
+    passage: "15.220–236"
+    volume: iliad-2
+    pages: [133, 135]
+    topics: [myth, symbols, children]
+    story: plan-of-zeus
+    says: >-
+      Zeus the cloud-gatherer tells Apollo that Poseidon has gone into
+      the sea, avoiding their wrath; otherwise even the gods below with
+      Cronos would have heard of their strife, and it would not have
+      been settled without sweat. Apollo is to take the tasselled
+      aegis and shake it over the Achaeans to frighten them, and to
+      rouse Hector. Apollo obeys "his father's bidding".
+    quotes:
+      - text: "else verily had others too heard of our strife, even the gods that are in the world below with Cronos"
+        page: 133
+      - text: "But do thou take in thine hands the tasselled aegis, and shake it fiercely over the Achaean warriors to affright them withal"
+        page: 133
+      - text: "nor was Apollo disobedient to his father's bidding"
+        page: 135
+    names: ["Zeus, the cloud-gatherer", Cronos]
+  - id: b15-307
+    passage: "15.307–310"
+    volume: iliad-2
+    pages: [139]
+    topics: [symbols]
+    says: >-
+      Apollo leads the Trojans bearing the aegis, fringed, awful and
+      gleaming, which the smith Hephaestus gave to Zeus to bear for
+      putting warriors to rout.
+    quotes:
+      - text: "bearing the fell aegis, girt with shaggy fringe, awful, gleaming bright, that the smith Hephaestus gave to Zeus to bear for the putting to rout of warriors"
+        page: 139
+    names: [Zeus]
+  - id: b15-372
+    passage: "15.372–378"
+    volume: iliad-2
+    pages: [145]
+    topics: [worship, symbols]
+    says: >-
+      Nestor prays to father Zeus, the "Olympian god", reminding him
+      of thigh-pieces of bull or ram burned to him in Argos with a
+      prayer for return, which he promised with a nod; Zeus the
+      counsellor thunders aloud on hearing the prayer.
+    quotes:
+      - text: "burned to thee fat thigh-pieces of bull or of ram with the prayer that he might return, and thou didst promise and nod thy head thereto"
+        page: 145
+      - text: "Zeus the counsellor thundered aloud, hearing the prayer of the aged son of Neleus"
+        page: 145
+    names: ["father Zeus", "Olympian god", "Zeus the counsellor"]
+  - id: b15-461
+    passage: "15.461–465"
+    volume: iliad-2
+    pages: [151]
+    topics: [other]
+    says: >-
+      Zeus, who guards Hector, breaks the string of Teucer's bow as he
+      draws it against Hector.
+    quotes:
+      - text: "For Zeus brake the well-twisted string upon the goodly bow, even as he was drawing it against Hector"
+        page: 151
+    names: [Zeus]
+  - id: b15-592
+    passage: "15.592–602"
+    volume: iliad-2
+    pages: [161]
+    topics: [myth]
+    story: plan-of-zeus
+    says: >-
+      The Trojans rush on the ships, fulfilling the behests of Zeus,
+      who rouses might in them and weakens the Argives, meaning to
+      fulfil the prayer of Thetis. Zeus the counsellor is waiting to
+      see the glare of a burning ship; from then on he is to ordain a
+      driving-back of the Trojans.
+    quotes:
+      - text: "were fulfilling the behests of Zeus, who ever roused great might in them, but made the hearts of the Argives to melt"
+        page: 161
+      - text: "for this was Zeus the counsellor waiting, that his eyes might behold the glare of a burning ship"
+        page: 161
+    names: [Zeus, "Zeus the counsellor"]
+    note: "The stored text has \"Sven for this\" for \"Even for this\"."
+  - id: b15-694
+    passage: "15.694–695"
+    volume: iliad-2
+    pages: [169]
+    topics: [other]
+    says: >-
+      As Hector makes for a ship, Zeus thrusts him on from behind with
+      his mighty hand.
+    quotes:
+      - text: "from behind Zeus thrust him on with exceeding mighty hand"
+        page: 169
+    names: [Zeus]
+  - id: b16-225
+    passage: "16.225–227"
+    volume: iliad-2
+    pages: [191]
+    topics: [worship]
+    says: >-
+      Achilles keeps a cup from which no other man drinks and from
+      which he pours drink-offerings to no god but father Zeus.
+    quotes:
+      - text: "he wont to pour drink offerings to any other of the gods save only to father Zeus"
+        page: 191
+    names: ["father Zeus"]
+  - id: b16-233
+    passage: "16.233–235"
+    volume: iliad-2
+    pages: [191]
+    topics: [worship, names]
+    says: >-
+      Achilles, pouring wine in the court, prays to "Zeus, thou king,
+      Dodonaean, Pelasgian", who dwells afar and rules over wintry
+      Dodona, where the Selli dwell about him, his interpreters, men
+      with unwashed feet who sleep on the ground.
+    quotes:
+      - text: "Zeus, thou king, Dodonaean, Pelasgian, thou that dwellest afar, ruling over wintry Dodona,—and about thee dwell the Selli, thine interpreters, men with unwashen feet that couch on the ground"
+        page: 191
+    names: ["Zeus, thou king, Dodonaean, Pelasgian", "Zeus, that hurleth the thunderbolt"]
+    note: "Murray has a footnote on the Selli at the foot of scan page 191 (an editor's note, not harvested)."
+  - id: b16-249
+    passage: "16.249–252"
+    volume: iliad-2
+    pages: [193]
+    topics: [other]
+    says: >-
+      Zeus the counsellor hears the prayer of Achilles; "the Father"
+      grants a part and denies a part: that Patroclus should drive the
+      battle from the ships he grants, that he should return safe he
+      denies.
+    quotes:
+      - text: "Zeus, the counsellor, heard him, and a part the Father granted him, and a part denied"
+        page: 193
+    names: ["Zeus, the counsellor", "the Father"]
+  - id: b16-297
+    passage: "16.297–298"
+    volume: iliad-2
+    pages: [197]
+    topics: [names, domains]
+    says: >-
+      In a simile "Zeus, that gathereth the lightnings" moves a dense
+      cloud away from the crest of a great mountain.
+    quotes:
+      - text: "Zeus, that gathereth the lightnings, moveth a dense cloud away"
+        page: 197
+    names: ["Zeus, that gathereth the lightnings"]
+  - id: b16-384
+    passage: "16.384–388"
+    volume: iliad-2
+    pages: [203]
+    topics: [domains]
+    says: >-
+      In a simile Zeus pours down rain most violently at harvest-time
+      when he is angry with men who give crooked judgments by violence
+      in the place of gathering.
+    quotes:
+      - text: "whenso in anger he waxeth wroth against men that by violence give crooked judgments in the place of gathering"
+        page: 203
+    names: [Zeus]
+    note: "The stored text has \"when Zeus pourecth forth rain most violently\" just before the quote (\"pourecth\" for \"poureth\"). Only the lines around the hit were read; the simile goes on."
+  - id: b16-431
+    passage: "16.431–438"
+    volume: iliad-2
+    pages: [207]
+    topics: [myth, siblings, consorts, children]
+    story: death-of-sarpedon
+    says: >-
+      As Sarpedon and Patroclus rush at each other, the son of
+      crooked-counselling Cronos pities them and says to Hera, "his
+      sister and his wife", that it is fated that Sarpedon, the dearest
+      of men to him, be slain by Patroclus; he is in two minds whether
+      to snatch him up alive and set him down in Lycia or to let him
+      be slain now.
+    quotes:
+      - text: "the son of crooked-counselling Cronos took pity when he saw them, and spake to Hera, his sister and his wife"
+        page: 207
+      - text: "for that it is fated that Sarpedon, dearest of men to me, be slain by Patroclus, son of Menoetius"
+        page: 207
+      - text: "whether I shall snatch him up while yet he liveth and set him afar from the tearful war in the rich land of Lycia"
+        page: 207
+    names: ["the son of crooked-counselling Cronos"]
+  - id: b16-439
+    passage: "16.439–457"
+    volume: iliad-2
+    pages: [207, 209]
+    topics: [myth]
+    story: death-of-sarpedon
+    says: >-
+      Hera answers that he may do as he will, but the other gods will
+      not all approve of saving a mortal long since doomed by fate; if
+      he sends Sarpedon home alive, other gods will want to save their
+      own sons, many of whom fight round Troy. Let him be slain by
+      Patroclus, and then let Zeus send Death and Sleep to carry him to
+      Lycia for burial by his kin.
+    quotes:
+      - text: "A man that is mortal, doomed long since by fate, art thou minded to deliver again from dolorous death ?"
+        page: 207
+      - text: "then send thou Death and sweet Sleep to bear him away until they come to the land of wide Lycia"
+        page: 209
+    names: ["son of Cronos"]
+  - id: b16-458
+    passage: "16.458–461"
+    volume: iliad-2
+    pages: [209]
+    topics: [myth, children]
+    story: death-of-sarpedon
+    says: >-
+      The father of men and gods obeys her; but he sheds bloody
+      rain-drops on the earth in honour of his dear son, whom
+      Patroclus is about to slay.
+    quotes:
+      - text: "the father of men and gods failed not to hearken. Howbeit he shed bloody rain-drops on the earth, shewing honour to his dear son"
+        page: 209
+    names: ["the father of men and gods"]
+  - id: b16-604
+    passage: "16.604–605"
+    volume: iliad-2
+    pages: [219]
+    topics: [worship, names]
+    says: >-
+      The Trojan Laogonus, son of Onetor, was priest of Idaean Zeus
+      and was honoured by the people like a god.
+    quotes:
+      - text: "one that was priest of Idacan Zeus, and was honoured of the folk even as a god"
+        page: 219
+    names: ["Idaean Zeus"]
+    note: "The stored text reads \"Idacan\" for \"Idaean\" (a recognition error); at 24.290–291 Murray prints \"the god of Ida\"."
+  - id: b16-644
+    passage: "16.644–658"
+    volume: iliad-2
+    pages: [223]
+    topics: [myth, symbols]
+    story: plan-of-zeus
+    says: >-
+      Zeus does not turn his bright eyes from the fight over
+      Sarpedon's body, pondering whether Hector should kill Patroclus
+      there or Patroclus should first drive the Trojans back and kill
+      many more. He chooses the second and rouses rout in Hector, who
+      flees, knowing "the turning of the sacred scales of Zeus".
+    quotes:
+      - text: "Nor did Zeus anywise turn his bright eyes from the fierce conflict, but ever looked down upon them, and debated in heart, pondering much about the slaying of Patroclus"
+        page: 223
+      - text: "for he knew the turning of the sacred scales of Zeus"
+        page: 223
+    names: [Zeus]
+  - id: b16-666
+    passage: "16.666–683"
+    volume: iliad-2
+    pages: [223, 225]
+    topics: [myth, children]
+    story: death-of-sarpedon
+    says: >-
+      Zeus the cloud-gatherer tells Apollo to take Sarpedon out of the
+      fight, cleanse him of blood, bathe him in the river, anoint him
+      with ambrosia, clothe him in immortal raiment and give him to
+      the twin brothers Sleep and Death to carry to Lycia, where his
+      kin will bury him. Apollo obeys his father's bidding and does
+      so.
+    quotes:
+      - text: "Up now, dear Phoebus, go cleanse from Sarpedon the dark blood"
+        page: 223
+      - text: "even to the twin brethren, Sleep and Death, who shall set him speedily in the rich land of wide Lycia"
+        page: 225
+      - text: "nor was Apollo disobedient to his father's bidding, but went down from the hills of Ida"
+        page: 225
+    names: ["Zeus, the cloud-gatherer"]
+  - id: b16-688
+    passage: "16.688–691"
+    volume: iliad-2
+    pages: [225]
+    topics: [other]
+    says: >-
+      The poet says the intent of Zeus is always stronger than that of
+      men: he drives even a valiant man in rout and robs him of
+      victory easily, and again rouses men to fight; it was he who put
+      fury into Patroclus.
+    quotes:
+      - text: "But ever is the intent of Zeus stronger than that of men, for he driveth even a valiant man in rout, and robbeth him of victory full easily"
+        page: 225
+    names: [Zeus]
+  - id: b17-198
+    passage: "17.198–210"
+    volume: iliad-2
+    pages: [255, 257]
+    topics: [myth, appearance]
+    story: plan-of-zeus
+    says: >-
+      Zeus the cloud-gatherer sees Hector putting on the armour of
+      Achilles, shakes his head and says to himself that death is near
+      Hector, who has killed Achilles' comrade and stripped him; yet
+      for now he will give him great might, in recompense for this,
+      that Andromache will never receive the armour from him returning
+      from battle. The son of Cronos bows his dark brows to it and
+      makes the armour fit Hector's body.
+    quotes:
+      - text: "But when Zeus, the cloud-gatherer, beheld him from afar as he harnessed him in the battle-gear of the godlike son of Peleus, he shook his head"
+        page: 255
+      - text: "The son of Cronos spake and bowed thereto with his dark brows, and upon Hector's body he made the armour to fit"
+        page: 257
+    names: ["Zeus, the cloud-gatherer", "The son of Cronos"]
+  - id: b17-441
+    passage: "17.441–456"
+    volume: iliad-2
+    pages: [273, 275]
+    topics: [myth]
+    story: horses-of-achilles
+    says: >-
+      The son of Cronos sees the horses of Achilles weeping for their
+      charioteer and pities them. He shakes his head and asks why the
+      gods gave them, ageless and immortal, to the mortal king Peleus,
+      to share the sorrows of men, for nothing that breathes and moves
+      on earth is more miserable than man. He will not let Hector
+      mount their car, and breathes strength into them to carry
+      Automedon safely to the ships.
+    quotes:
+      - text: "the son of Cronos had sight of them and was touched with pity, and he shook his head"
+        page: 273
+      - text: "wherefore gave we you to king Peleus, to a mortal, while ye are ageless and immortal?"
+        page: 273
+      - text: "there is naught, I ween, more miserable than man among all things that breathe and move upon earth"
+        page: 275
+    names: ["the son of Cronos"]
+  - id: b17-593
+    passage: "17.593–596"
+    volume: iliad-2
+    pages: [285]
+    topics: [symbols, myth]
+    story: plan-of-zeus
+    says: >-
+      The son of Cronos takes his tasselled aegis, gleaming bright,
+      wraps Ida in clouds, sends lightning and mighty thunder and
+      shakes the aegis, giving victory to the Trojans.
+    quotes:
+      - text: "the son of Cronos took his tasselled aegis, all gleaming bright, and enfolded Ida with clouds, and lightened and thundered mightily, and shook the aegis"
+        page: 285
+    names: ["the son of Cronos"]
+  - id: b17-645
+    passage: "17.645–650"
+    volume: iliad-2
+    pages: [289]
+    topics: [other]
+    says: >-
+      Aias prays to Father Zeus to deliver the Achaeans from the
+      darkness and make a clear sky; the Father pities him as he
+      weeps, scatters the darkness and drives away the mist, and the
+      sun shines.
+    quotes:
+      - text: "the Father had pity on him as he wept, and forthwith scattered the darkness and drave away the mist"
+        page: 289
+    names: ["Father Zeus", "the Father"]
+  - id: b18-117
+    passage: "18.117–119"
+    volume: iliad-2
+    pages: [307]
+    topics: [other]
+    says: >-
+      Achilles says that not even Heracles escaped death, though he
+      was most dear to Zeus, son of Cronos, the king; fate and the
+      wrath of Hera overcame him.
+    quotes:
+      - text: "For not even the mighty Heracles escaped death, albeit he was most dear to Zeus, son of Cronos, the king, but fate overcame him, and the dread wrath of Hera"
+        page: 307
+    names: ["Zeus, son of Cronos, the king"]
+  - id: b18-184
+    passage: "18.184–186"
+    volume: iliad-2
+    pages: [311]
+    topics: [consorts, names]
+    says: >-
+      Iris tells Achilles that Hera, "the glorious wife of Zeus", sent
+      her, and that the son of Cronos, throned on high, knows nothing
+      of it.
+    quotes:
+      - text: "Hera sent me forth, the glorious wife of Zeus; and the son of Cronos, throned on high, knoweth naught hereof"
+        page: 311
+    names: [Zeus, "the son of Cronos, throned on high"]
+  - id: b18-356
+    passage: "18.356–367"
+    volume: iliad-2
+    pages: [325]
+    topics: [siblings, consorts, domains]
+    says: >-
+      Zeus says to Hera, "his sister and his wife", that she has had
+      her way and roused Achilles; the Achaeans must be her own
+      children. Hera answers that she, the highest of goddesses, being
+      the eldest and called his wife, while he is king among all the
+      immortals, was bound to devise evil for the Trojans.
+    quotes:
+      - text: "but Zeus spake unto Hera, his sister and his wife"
+        page: 325
+      - text: "for that I am eldest and am called thy wife, and thou art king among all the immortals"
+        page: 325
+    names: [Zeus, "son of Cronos"]
+  - id: b18-429
+    passage: "18.429–434"
+    volume: iliad-2
+    pages: [331]
+    topics: [myth]
+    story: marriage-of-thetis
+    says: >-
+      Thetis tells Hephaestus that Zeus, son of Cronos, has given her
+      sorrows beyond all other goddesses: of all the daughters of the
+      sea he subdued her alone to a mortal, Peleus son of Aeacus, and
+      she endured a mortal's bed much against her will.
+    quotes:
+      - text: "Of all the daughters of the sea he subdued me alone to a mortal, even to Peleus, son of Aeacus, and I endured the bed of a mortal albeit sore against my will"
+        page: 331
+    names: ["Zeus, son of Cronos"]
+  - id: b19-91
+    passage: "19.91–94"
+    volume: iliad-2
+    pages: [353]
+    topics: [children]
+    says: >-
+      Agamemnon says that Ate, who blinds all, is the eldest daughter
+      of Zeus; her feet are delicate, for she walks not on the ground
+      but over the heads of men, bringing them to harm.
+    quotes:
+      - text: "daughter of Zeus is Ate that blindeth all—a power fraught with bane"
+        page: 353
+    names: [Zeus]
+    note: >-
+      "Eldest" stands at the end of the line before ("Eldest daughter
+      of Zeus is Ate"). Just before (19.86–87) Agamemnon blames "Zeus
+      and Fate and Erinys"; the stored text reads "Tate and Hrinys".
+  - id: b19-95
+    passage: "19.95–99"
+    volume: iliad-2
+    pages: [353, 355]
+    topics: [myth, consorts, children]
+    story: birth-of-heracles
+    says: >-
+      Once Ate blinded even Zeus, though men call him the greatest
+      among men and gods: Hera beguiled him on the day when Alcmene
+      was to give birth to Heracles in Thebe.
+    quotes:
+      - text: "she blinded Zeus, albeit men say that he is the greatest among men and gods"
+        page: 353
+      - text: "to bring forth the mighty Heracles"
+        page: 355
+    names: [Zeus]
+    note: "The stored text of scan page 355 reads \"Alemene in fair-crowned Thebe\" here (\"Alemene\" for \"Alcmene\"); \"Alcmene's bearing\" stands clean lower on the page (19.119)."
+  - id: b19-100
+    passage: "19.100–113"
+    volume: iliad-2
+    pages: [355]
+    topics: [myth]
+    story: birth-of-heracles
+    says: >-
+      Zeus boasted among all the gods that on that day Eileithyia
+      would bring to light a man who would be lord of all who dwell
+      around, one of the men of his blood. Hera said he would not keep
+      his word and made him swear that the man who that day fell
+      between a woman's feet, of the blood of his stock, would be lord
+      of all around. Zeus did not see her craft and swore a great
+      oath.
+    quotes:
+      - text: "This day shall Eileithyia, the goddess of childbirth, bring to the light a man that shall be the lord of all them that dwell round about, even one of the race of those men who are of me by blood."
+        page: 355
+      - text: "howbeit Zeus in no wise marked her craftiness, but sware a great oath, and therewithal was blinded sore"
+        page: 355
+    names: [Zeus, Olympian]
+  - id: b19-114
+    passage: "19.114–124"
+    volume: iliad-2
+    pages: [355]
+    topics: [myth, names]
+    story: birth-of-heracles
+    says: >-
+      Hera went to Argos, to the wife of Sthenelus, son of Perseus,
+      who was seven months with child; she brought that child to birth
+      before its time, stayed Alcmene's bearing and held back the
+      Eileithyiae. Then she told Zeus, "Father Zeus, lord of the
+      bright lightning", that a man was born who would be lord over
+      the Argives: Eurystheus, son of Sthenelus, son of Perseus, of
+      Zeus's own lineage.
+    quotes:
+      - text: "This child Hera brought forth to the light even before the full tale of the months, but stayed Alcmene's bearing, and held back the Eileithyiae"
+        page: 355
+      - text: "Father Zeus, lord of the bright lightning, a word will I speak for thy heeding"
+        page: 355
+      - text: "even Eurystheus, son of Sthenelus, the son of Perseus, of thine own lineage"
+        page: 355
+    names: ["Zeus, son of Cronos", "Father Zeus, lord of the bright lightning"]
+  - id: b19-125
+    passage: "19.125–133"
+    volume: iliad-2
+    pages: [357]
+    topics: [myth, children]
+    story: birth-of-heracles
+    says: >-
+      Pain struck Zeus to the heart. He seized Ate by her head, swore
+      that she should never again come to Olympus and the starry
+      heaven, whirled her in his hand and flung her from heaven, and
+      she came to the fields of men. He groaned at the thought of her
+      whenever he saw his dear son toiling at the tasks of Eurystheus.
+    quotes:
+      - text: "forthwith he seized Ate by her bright-tressed head, wroth in his soul, and sware a mighty oath that never again unto Olympus and the starry heaven should Ate come"
+        page: 357
+      - text: "whirling her in his hand flung her from the starry heaven"
+        page: 357
+      - text: "whenso he beheld his dear son in unseemly travail beneath Eurystheus' tasks"
+        page: 357
+    names: []
+    note: "Zeus is not named in these lines; \"him\" and \"he\" continue the story of 19.95–124, where Hera has just spoken to Zeus."
+  - id: b19-197
+    passage: "19.196–197"
+    volume: iliad-2
+    pages: [361]
+    topics: [worship]
+    says: >-
+      For the oath of Agamemnon the herald Talthybius is to make ready
+      a boar to sacrifice to Zeus and to the Sun.
+    quotes:
+      - text: "a boar in the midst of the wide camp of the Achaeans, to sacrifice to Zeus and to the Sun"
+        page: 361
+    names: [Zeus]
+  - id: b19-258
+    passage: "19.258–260"
+    volume: iliad-2
+    pages: [365]
+    topics: [names, domains]
+    says: >-
+      Agamemnon swears, calling to witness first Zeus, "highest and
+      best of gods", then Earth, Sun and the Erinyes.
+    quotes:
+      - text: "Be Zeus my witness first, highest and best of gods, and Earth and Sun, and the Erinyes"
+        page: 365
+    names: [Zeus, "highest and best of gods"]
+  - id: b19-340
+    passage: "19.340–354"
+    volume: iliad-2
+    pages: [373]
+    topics: [myth, children]
+    story: athene-feeds-achilles
+    says: >-
+      The son of Cronos sees Achilles and the elders mourning and
+      pities them. He tells Athene, "My child", that she is forsaking
+      her own warrior, who sits fasting, and sends her to shed nectar
+      and ambrosia into his breast so that hunger may not come on him;
+      she does so.
+    quotes:
+      - text: "Cronos had sight of them, and was touched with pity ; and forthwith he spake winged words unto Athene"
+        page: 373
+      - text: "Nay go, shed thou into his breast nectar and pleasant ambrosia, that hunger-pangs come not upon him."
+        page: 373
+    names: ["the son of Cronos"]
+    note: "The words \"the son of\" stand at the foot of scan page 371; whom he sees was not read there."
+  - id: b20-4
+    passage: "20.4–12"
+    volume: iliad-2
+    pages: [381]
+    topics: [myth, other]
+    story: battle-of-the-gods
+    says: >-
+      Zeus bids Themis summon the gods to assembly; all come to the
+      house of Zeus, even the rivers (save Oceanus) and the nymphs, and
+      sit in the polished colonnades that Hephaestus built for father
+      Zeus.
+    quotes:
+      - text: "But Zeus bade Themis summon the gods to the place of gathering from the brow of many-ridged Olympus"
+        page: 381
+      - text: "the polished colonnades which for father Zeus Hephaestus had builded with cunning skill"
+        page: 381
+    names: [Zeus, "father Zeus"]
+  - id: b20-13
+    passage: "20.13–31"
+    volume: iliad-2
+    pages: [381, 383]
+    topics: [myth, names]
+    story: battle-of-the-gods
+    says: >-
+      Poseidon asks the "lord of the bright lightning" why he has
+      called the gods. Zeus the cloud-gatherer answers that he cares
+      for the men, though they die; he himself will stay sitting in a
+      fold of Olympus and gaze and make glad his heart, but the other
+      gods are to go among Trojans and Achaeans and help either side
+      as each wishes, for he fears Achilles, fighting alone, may lay
+      waste the wall beyond what is ordained. So the son of Cronos
+      rouses war.
+    quotes:
+      - text: "thou lord of the bright lightning, hast thou called the gods to the place of gathering?"
+        page: 381
+      - text: "I have regard unto them, even though they die. Yet verily, for myself will I abide here sitting in a fold of Olympus, wherefrom I will gaze and make glad my heart"
+        page: 383
+      - text: "bear aid to this side or that, even as the mind of each may be"
+        page: 383
+    names: ["lord of the bright lightning", "Zeus, the cloud-gatherer", "the son of Cronos"]
+  - id: b20-56
+    passage: "20.56–58"
+    volume: iliad-2
+    pages: [385]
+    topics: [myth, symbols, names]
+    story: battle-of-the-gods
+    says: >-
+      As the gods clash, "the father of gods and men" thunders
+      terribly from on high, and Poseidon makes the earth quake from
+      beneath.
+    quotes:
+      - text: "Then terribly thundered the father of gods and men from on high ; and from beneath did Poseidon cause the vast earth to quake"
+        page: 385
+    names: ["the father of gods and men"]
+  - id: b20-215
+    passage: "20.215–218"
+    volume: iliad-2
+    pages: [397]
+    topics: [children]
+    says: >-
+      Aeneas gives his lineage: at the first Zeus the cloud-gatherer
+      begat Dardanus, who founded Dardania when Ilios was not yet
+      built.
+    quotes:
+      - text: "at the first Zeus, the cloud-gatherer, begat Dardanus, and he founded Dardania"
+        page: 397
+    names: ["Zeus, the cloud-gatherer"]
+    note: "The mother of Dardanus is not named; 20.304–305 says he was born of a mortal woman."
+  - id: b20-231
+    passage: "20.231–235"
+    volume: iliad-2
+    pages: [397, 399]
+    topics: [myth]
+    story: ganymedes
+    says: >-
+      Tros had three sons, Ilus, Assaracus and Ganymedes, who was born
+      the fairest of mortal men; therefore the gods caught him up on
+      high to be cupbearer to Zeus because of his beauty, to dwell with
+      the immortals.
+    quotes:
+      - text: "from Tros again three peerless sons were born, Ilus, and Assaracus, and godlike Ganymedes that was born the fairest of mortal men"
+        page: 397
+      - text: "wherefore the gods caught him up on high to be cupbearer to Zeus by reason of his beauty, that he might dwell with the immortals"
+        page: 399
+    names: [Zeus]
+    note: "Here \"the gods\" take Ganymedes up; at 5.265–267 Zeus gives Tros horses as recompense for him."
+  - id: b20-301
+    passage: "20.301–306"
+    volume: iliad-2
+    pages: [403]
+    topics: [children, other]
+    says: >-
+      Poseidon proposes to save Aeneas, lest the son of Cronos be
+      angry if Achilles kills him: Aeneas is fated to escape so that
+      the race of Dardanus may not perish, of Dardanus whom the son of
+      Cronos loved above all the children born to him from mortal
+      women; for the son of Cronos has now come to hate the race of
+      Priam.
+    quotes:
+      - text: "of Dardanus whom the son of Cronos loved above all the children born to him from mortal women"
+        page: 403
+      - text: "For at length hath the son of Cronos come to hate the race of Priam"
+        page: 403
+    names: ["the son of Cronos"]
+  - id: b21-187
+    passage: "21.187–199"
+    volume: iliad-2
+    pages: [433]
+    topics: [children, symbols, other]
+    says: >-
+      Achilles, over the slain Asteropaeus (son of Pelegon, whom the
+      river Axius begat), says
+      he is of the lineage of great Zeus: his father is Peleus, son of
+      Aeacus, and Aeacus was begotten of Zeus. As Zeus is mightier
+      than rivers, so is his seed; no one may fight with Zeus the son
+      of Cronos. Not even king Achelous vies with him, nor Ocean, from
+      whom all rivers and every sea flow; even he fears the lightning
+      of great Zeus and his thunder when it crashes from heaven.
+    quotes:
+      - text: "even Peleus, son of Aeacus; and Aeacus was begotten of Zeus"
+        page: 433
+      - text: "but it may not be that one should fight with Zeus the son of Cronos"
+        page: 433
+      - text: "howbeit even he hath fear of the lightning of great Zeus, and his dread thunder, whenso it crasheth from heaven"
+        page: 433
+    names: ["great Zeus", "Zeus the son of Cronos"]
+    note: "Asteropaeus' descent stands at 21.140–143 and 21.157–160 (scan pages 429 and 431). The speech opens at 21.184 (\"Hard is it to strive with the children of the mighty son of Cronos\", scan page 431). The mother of Aeacus is not named."
+  - id: b21-388
+    passage: "21.388–390"
+    volume: iliad-2
+    pages: [447]
+    topics: [myth]
+    story: battle-of-the-gods
+    says: >-
+      When the gods clash with a great din, Zeus hears it where he
+      sits on Olympus, and his heart laughs aloud for joy as he sees
+      the gods joining in strife.
+    quotes:
+      - text: "And Zeus heard it where he sat upon Olympus, and the heart within him laughed aloud in joy, as he beheld the gods joining in strife"
+        page: 447
+    names: [Zeus]
+  - id: b21-400
+    passage: "21.400–401"
+    volume: iliad-2
+    pages: [447]
+    topics: [symbols]
+    says: >-
+      Ares strikes the tasselled aegis worn by Athene, the awful aegis
+      against which not even the lightning of Zeus can prevail.
+    quotes:
+      - text: "the awful aegis against which not even the lightning of Zeus can prevail"
+        page: 447
+    names: [Zeus]
+    note: "That it is Athene who wears it follows from the lines around (\"her tasselled aegis\"); she is not named in the quoted words."
+  - id: b21-442
+    passage: "21.442–445"
+    volume: iliad-2
+    pages: [451]
+    topics: [myth]
+    story: laomedon
+    says: >-
+      Poseidon reminds Apollo of what the two of them alone of the
+      gods endured at Ilios, when at the bidding of Zeus they came and
+      served Laomedon for a year at a fixed wage.
+    quotes:
+      - text: "time we came at the bidding of Zeus and served the lordly Laomedon for a year's space at a fixed wage"
+        page: 451
+    names: [Zeus]
+    note: "Only the lines around the hit were read; the speaker says he is \"the elder-born\" and addresses Apollo, who is named as silent after the speech (21.461–462, scan page 453). The story goes on after the quote."
+  - id: b21-479
+    passage: "21.479–484"
+    volume: iliad-2
+    pages: [453]
+    topics: [consorts, other]
+    says: >-
+      Hera, "the revered wife of Zeus", chides the archer goddess: Zeus
+      made her a lion against women and granted her to slay whichever
+      of them she will.
+    quotes:
+      - text: "the revered wife of Zeus waxed wroth, and chid the archer queen with words of reviling"
+        page: 453
+      - text: "since it was against women that Zeus made thee a lion, and granted thee to slay whomsoever of them thou wilt"
+        page: 453
+    names: [Zeus]
+    note: "Hera is named in Artemis' complaint (21.512–513); the \"archer queen\" is Artemis (21.496)."
+  - id: b21-498
+    passage: "21.498–499"
+    volume: iliad-2
+    pages: [455]
+    topics: [consorts]
+    says: >-
+      The messenger god tells Leto he will not fight her: it is a hard
+      thing to bandy blows with the wives of Zeus the cloud-gatherer.
+    quotes:
+      - text: "a hard thing were it to bandy blows with the wives of Zeus, the cloud-gatherer"
+        page: 455
+    names: ["Zeus, the cloud-gatherer"]
+    note: >-
+      The stored text of the line before is badly damaged ("the
+      messenger Avrgefnhorton: " Leto, it is not I that will anywisis:
+      ἐστὸν wih chee"); the speaker's name must be read from the page
+      image. Leto is addressed by name.
+  - id: b21-505
+    passage: "21.505–513"
+    volume: iliad-2
+    pages: [455]
+    topics: [myth, children, consorts]
+    story: battle-of-the-gods
+    says: >-
+      Artemis, beaten by Hera, comes to Olympus, to the house of Zeus
+      with its threshold of bronze, and sits weeping on her father's
+      knees. Her father, the son of Cronos, clasps her and asks,
+      laughing gently, who has treated her so; she answers, "Thy wife
+      it was that buffeted me, father, even white-armed Hera".
+    quotes:
+      - text: "but the maiden came to Olympus, to the house of Zeus with threshold of bronze, and sat down weeping upon her father's knees"
+        page: 455
+      - text: "and her father, the son of Cronos, clasped her to him, and asked of her, laughing gently"
+        page: 455
+      - text: "Thy wife it was that buffeted me, father, even white-armed Hera"
+        page: 455
+    names: [Zeus, "the son of Cronos"]
+    note: "The maiden is Artemis (\"even so fled Artemis weeping\", 21.496, same page); Leto picks up \"her daughter's bow\" (21.504)."
+  - id: b22-166
+    passage: "22.166–176"
+    volume: iliad-2
+    pages: [477]
+    topics: [myth, worship]
+    story: death-of-hector
+    says: >-
+      All the gods watch Achilles chase Hector round the city. The
+      father of men and gods speaks first: his heart sorrows for
+      Hector, who burned for him many thighs of oxen on the crests of
+      Ida and on the citadel; he asks the gods to consider whether to
+      save him or let him be slain by Achilles.
+    quotes:
+      - text: "and my heart hath sorrow for Hector, who hath burned for me many thighs of oxen on the crests of many-ridged Ida, and at other times on the topmost citadel"
+        page: 477
+      - text: "take counsel whether we shall save him from death, or now at length shall slay him"
+        page: 477
+    names: ["the father of men and gods"]
+  - id: b22-177
+    passage: "22.177–187"
+    volume: iliad-2
+    pages: [477, 479]
+    topics: [myth, names]
+    story: death-of-hector
+    says: >-
+      Athene answers, "O Father, Lord of the bright lightning and of
+      the dark cloud": would he deliver from death a mortal long since
+      doomed by fate? The other gods will not all approve. Zeus the
+      cloud-gatherer replies that he did not speak in full earnest and
+      lets her do as she pleases; she darts down from Olympus.
+    quotes:
+      - text: "O Father, Lord of the bright lightning and of the dark cloud, what a word hast thou said !"
+        page: 477
+      - text: "Do as thy pleasure is and hold thee back no more."
+        page: 479
+    names: ["Father, Lord of the bright lightning and of the dark cloud", "Zeus, the cloud-gatherer"]
+    note: "The stored text has \"Tritogencia\" for \"Tritogeneia\" in his reply (scan page 477)."
+  - id: b22-209
+    passage: "22.209–213"
+    volume: iliad-2
+    pages: [481]
+    topics: [myth, symbols]
+    story: scales-of-zeus
+    says: >-
+      The Father lifts his golden scales and sets in them two fates of
+      death, one for Achilles and one for Hector; he raises the
+      balance by the middle, and Hector's day of doom sinks and
+      departs to Hades; and Apollo leaves Hector.
+    quotes:
+      - text: "the Father lifted on high his golden scales, and set therein two fates of grievous death, one for Achilles, and one for horse-taming Hector"
+        page: 481
+      - text: "and down sank the day of doom of Hector, and departed unto Hades"
+        page: 481
+    names: ["the Father"]
+    note: "The sentence opens at the foot of scan page 479 (22.208, \"But when for the fourth time ...\", not read). Murray has a footnote at \"Hades\"."
+  - id: b24-64
+    passage: "24.64–76"
+    volume: iliad-2
+    pages: [577, 579]
+    topics: [myth, worship]
+    story: ransom-of-hector
+    says: >-
+      In the quarrel of the gods over Hector's body Zeus the
+      cloud-gatherer tells Hera that the honour of Achilles and Hector
+      shall not be the same; yet Hector was dearest to the gods of all
+      mortals in Ilios, and to Zeus at least, for his altar never
+      lacked the feast, the drink-offering and the savour of
+      burnt-offering. He will not have the body stolen, and asks that
+      Thetis be called, so that Achilles may accept gifts from Priam
+      and give Hector back.
+    quotes:
+      - text: "howbeit Hector too was dearest to the gods of all mortals that are in Ilios. So was he to me at least, for nowise failed he of acceptable gifts"
+        page: 577
+      - text: "to the end that Achilles may accept gifts from Priam, and give Hector back"
+        page: 579
+    names: ["Zeus, the cloud-gatherer"]
+  - id: b24-88
+    passage: "24.88–100"
+    volume: iliad-2
+    pages: [579]
+    topics: [myth, names]
+    story: ransom-of-hector
+    says: >-
+      Iris summons Thetis in the name of "Zeus, whose counsels are
+      everlasting". They find the son of Cronos, whose voice is borne
+      afar, with all the other gods sitting around him; Thetis sits
+      down beside father Zeus, and Athene gives place.
+    quotes:
+      - text: "Zeus, whose counsels are everlasting, calleth thee"
+        page: 579
+      - text: "Then she sate her down beside father Zeus, and Athene gave place."
+        page: 579
+    names: ["Zeus, whose counsels are everlasting", "the son of Cronos, whose voice is borne afar", "father Zeus"]
+  - id: b24-103
+    passage: "24.103–119"
+    volume: iliad-2
+    pages: [581]
+    topics: [myth]
+    story: ransom-of-hector
+    says: >-
+      The father of men and gods tells Thetis that for nine days the
+      immortals have been at strife over Hector's corpse; some would
+      have Hermes steal it, but he grants this honour to Achilles. She
+      is to tell her son that the gods are angry with him, and Zeus
+      above all, for keeping Hector at the ships; and Zeus will send
+      Iris to Priam to bid him ransom his son.
+    quotes:
+      - text: "Say unto him that the gods are angered with him, and that I above all immortals am filled with wrath"
+        page: 581
+      - text: "to bid him go to the ships of the Achaeans to ransom his dear son"
+        page: 581
+    names: ["the father of men and gods"]
+    note: "The stored text has \"I will send forth [ris\" for \"Iris\". Murray has a footnote on \"honour\" on this page."
+  - id: b24-143
+    passage: "24.143–152"
+    volume: iliad-2
+    pages: [583]
+    topics: [myth]
+    story: ransom-of-hector
+    says: >-
+      The son of Cronos sends Iris to Ilios to tell Priam to go to the
+      Achaean ships with gifts for Achilles and ransom his son, alone
+      but for an old herald to drive the waggon.
+    quotes:
+      - text: "but the son of Cronos sent forth Iris to sacred Ilios"
+        page: 583
+      - text: "alone let him go, neither let any man beside of the Trojans go with him"
+        page: 583
+    names: ["the son of Cronos"]
+    note: "The message goes on (24.152–158): a god will guide Priam; the stored text prints the guide's name as \"Argefphontes\"."
+  - id: b24-290
+    passage: "24.290–298"
+    volume: iliad-2
+    pages: [595]
+    topics: [worship, symbols, names]
+    says: >-
+      Hecabe tells Priam to pray to the son of Cronos, lord of the
+      dark clouds, "the god of Ida, that looketh down upon all the land
+      of Troy", and ask him for a bird of omen, the swift messenger
+      that is dearest to him of birds and mightiest in strength, to
+      appear on the right; if Zeus does not grant his own messenger,
+      Priam should not go.
+    quotes:
+      - text: "make thou prayer unto the son of Cronos, lord of the dark clouds, the god of Ida, that looketh down upon all the land of Troy"
+        page: 595
+      - text: "a bird of omen, even the swift messenger that to himself is dearest of birds and is mightiest in strength"
+        page: 595
+    names: ["the son of Cronos, lord of the dark clouds, the god of Ida", "Zeus whose voice is borne afar"]
+    note: "On the page before (24.287, scan page 593) she hands him the cup: \"pour libation to father Zeus\"."
+  - id: b24-302
+    passage: "24.302–321"
+    volume: iliad-2
+    pages: [595, 597]
+    topics: [worship, symbols, names]
+    says: >-
+      Priam washes his hands, stands in the middle of the court, pours
+      wine looking to heaven and prays to "Father Zeus, that rulest
+      from Ida, most glorious, most great" for a welcome from Achilles
+      and for the bird of omen. "Zeus the Counsellor" hears him and
+      sends an eagle, the surest omen among birds, the dusky eagle,
+      the hunter, which men also call the black eagle; it appears on
+      the right over the city, and all are glad.
+    quotes:
+      - text: "Father Zeus, that rulest from Ida, most glorious, most great, grant that I may come unto Achilles' hut as one to be welcomed and to be pitied"
+        page: 595
+      - text: "Forthwith he sent an eagle, surest of omen among winged birds, the dusky eagle, even the hunter, that men call also the black eagle"
+        page: 597
+      - text: "and he appeared to them on the right, darting across the city"
+        page: 597
+    names: ["Father Zeus, that rulest from Ida, most glorious, most great", "Zeus the Counsellor"]
+  - id: b24-331
+    passage: "24.331–338"
+    volume: iliad-2
+    pages: [597]
+    topics: [myth, children]
+    story: ransom-of-hector
+    says: >-
+      Zeus, whose voice is borne afar, sees Priam and the herald on
+      the plain, pities the old man and tells Hermes, "his dear son",
+      to guide Priam to the ships so that no Danaan sees him before he
+      reaches Achilles.
+    quotes:
+      - text: "but as he saw the old man he had pity, and forthwith spake to Hermes, his dear son"
+        page: 597
+      - text: "up, go and guide Priam unto the hollow ships of the Achaeans in such wise that no man may see him"
+        page: 597
+    names: ["Zeus, whose voice is borne afar"]
+  - id: b24-527
+    passage: "24.527–533"
+    volume: iliad-2
+    pages: [611, 613]
+    topics: [domains, other]
+    says: >-
+      Achilles tells Priam that two urns stand on the floor of Zeus,
+      holding the gifts he gives, one of ills and one of blessings.
+      The man to whom Zeus that hurls the thunderbolt gives a mixed
+      lot meets now evil, now good; the man to whom he gives only of
+      the baneful he makes reviled, and madness drives him over the
+      earth, honoured by neither gods nor mortals.
+    quotes:
+      - text: "two urns are set upon the floor of Zeus of gifts that he giveth, the one of ills, the other of blessings"
+        page: 611
+      - text: "him he maketh to be reviled of man, and direful madness"
+        page: 613
+    names: [Zeus, "Zeus, that hurleth the thunderbolt"]
+    note: "Murray has footnotes at \"blessings\" (scan page 611) and \"madness\" (scan page 613); the stored text carries their marks. The stored text reads \"Jor two urns\" for \"For\"."
+  - id: b24-610
+    passage: "24.610–612"
+    volume: iliad-2
+    pages: [619]
+    topics: [myth]
+    story: niobe
+    says: >-
+      Achilles tells of Niobe: her slain children lay nine days in
+      their blood with no one to bury them, for the son of Cronos
+      turned the people to stones; on the tenth day the gods of heaven
+      buried them.
+    quotes:
+      - text: "nor was there any to bury them, for the son of Cronos turned the folk to"
+        page: 619
+      - text: "howbeit on the tenth day the gods of heaven buried them"
+        page: 619
+    names: ["the son of Cronos"]
+    note: "Quoted in two parts around a footnote mark in the stored text (\"stones ;!\"). The killing of Niobe's children by Apollo and Artemis stands before, at 24.602–609 (scan page 617)."
+
+silent:
+  - topic: birth
+    how: "No hit and no scene read tells of the birth or childhood of Zeus. The poem says only who begat and bore him (15.187–188) and that Hera was nursed by Oceanus and Tethys when Zeus thrust Cronos down (14.200–204)."
+  - topic: festivals
+    how: "No hit names a festival of Zeus or a date. Sacrifices, libations, altars, a priest and the oracle-interpreters of Dodona are under `worship`."
+  - topic: variant
+    how: "No two passages read give answers about Zeus that cannot both be true. Two places to compare are named in notes: the fall of Hephaestus (1.590–594, thrown by Zeus; 18.395–397, fallen by the will of his mother) and Ganymedes (5.265–267 and 20.231–235)."
