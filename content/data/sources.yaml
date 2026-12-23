@@ -490,13 +490,12 @@ hyginus:
         en: "Fabulae, the opening genealogies"
         pl: "Fabulae, genealogie otwierające"
 
-# 25. Scheme confirmed (checks/juengere-edda.md): part and chapter. The book
-# prints German titles for its parts, "Gylfis Betörung" and "Die
-# Dichtersprache"; the passage schemes name them "Gylfaginning" and
-# "Skáldskaparmál". The first part has the printed title here, as in the
-# guide, and the data test lists the difference. The second still has the
-# scheme's name: it changes to "Die Dichtersprache" together with the names
-# in schemes.json.
+# 25. Scheme confirmed (checks/juengere-edda.md): part and chapter. The
+# parts have the titles the book prints, in German, in both languages of the
+# site: "Gylfis Betörung" (scan page 56) and "Die Dichtersprache" (scan page
+# 124). The stored text of the volume has no Old Norse title for them. The
+# ids of the works stay "gylfaginning" and "skaldskaparmal": they are the
+# addresses.
 juengere-edda:
   author: { en: Snorri Sturluson, pl: Snorri Sturluson }
   title: { en: Die jüngere Edda, pl: Die jüngere Edda }
@@ -504,4 +503,4 @@ juengere-edda:
     gylfaginning:
       title: { en: Gylfis Betörung, pl: Gylfis Betörung }
     skaldskaparmal:
-      title: { en: Skáldskaparmál, pl: Skáldskaparmál }
+      title: { en: Die Dichtersprache, pl: Die Dichtersprache }

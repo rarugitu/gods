@@ -14,7 +14,8 @@ sources/
     profiles/<volume>.json     the shape of one indexed volume (written by hand)
     overrides/<volume>.json    its corrections, each justified by a page image (written by hand)
     index/<volume>.json        the page index of a volume (built by the script, never edited)
-    checks/<source>.md         the sample check of a source (new checks go here)
+    hand-indexes.json          the seals of the indexes written by hand (written by `seal`)
+    checks/<source>.md         the sample check of a source; a confirmed scheme must have one
 tools/
   lib/passages.ts              addresses, indexes, resolving, checking a citation
   lib/passages-build.ts        the core of the build; verifying the indexes; sample draws
@@ -29,7 +30,7 @@ tools/
 
 Profiles, overrides and indexes are **one file per volume**, and every mode is a module of its own, so that several people can index different volumes at the same time without editing the same file. The files that are shared are `schemes.json`, `passages-modes/registry.ts` and this document; see [Working side by side](#working-side-by-side).
 
-State on 2026-12-23: all 25 sources have a scheme, 24 of them confirmed against page images and one, `originals`, provisional. All 36 volumes have a page index: 34 are built from the stored text, and the two scans of Lelewel's *Edda*, which have no recognised text, are indexed by hand. `node tools/sources/passages.ts verify --complete` passes. The Polish printings are described in this file; the check of every other source, with its sample table and what the volume showed, is in `passages/checks/<source>.md`.
+State on 2026-12-23: all 25 sources have a scheme, 24 of them confirmed against page images and one, `originals`, provisional. All 36 volumes have a page index: 34 are built from the stored text, and the two scans of Lelewel's *Edda*, which have no recognised text, are indexed by hand. `node tools/sources/passages.ts verify --complete` passes. The Polish printings are described in this file; the sample table of every confirmed source is in `passages/checks/<source>.md`, for the other sources with what the volume showed.
 
 ## Schemes
 
@@ -86,7 +87,9 @@ locator  = level *( "." level )            numbers without leading zeros, from 1
 - A **work** is named when the source has several (`theogony 453`), or when the scheme says it is always named (`ynglinga-saga 4`). The ids are in `schemes.json`.
 - A **range** is written with an en dash, never a hyphen. The end names only the levels that change: `1.22–47`, `1.605–2.5`, `library 1.6.1–3`. The end must come after the start.
 - A **list** is joined by a semicolon and a space: `1.22; 2.5–9`.
-- A **printed page** is arabic or lower-case roman: `11 p. 284`, `iliada-3 p. iv–vi`.
+- A **printed page** is arabic or lower-case roman: `11 p. 284`, `iliada-3 p. iv–vi`. A text that is cited by its arabic page numbers has no roman page: `odyseja 11 p. xiv` is a valid address that is found nowhere.
+- A **number** has at most 6 digits. A longer one cannot be read back exactly, and no book has such a line.
+- A **headword** has one form: a capital first letter in every word and the rest in lower case, as the indexes write it (`Zeus`, `Acca Laurentia`). `ZEUS` and `zeus` are refused, so a headword is compared letter for letter and `canonicalAddress` never changes it. The work is not named before it.
 - `edition-notes` opens with the **volume** id, then `p. <printed page>` or the id of a part of that volume's index (`iliada-1 preface`, `iliada-2 argument-13`). A part is used where the pages carry no printed number.
 - `originals` opens with the **source** whose original text is meant; the rest is an address of that source.
 - Levels have a top where the scheme knows one (`iliada 25.1` is refused: 24 books).
@@ -116,7 +119,7 @@ The display forms come from `formatAddress(source, address, "en" | "pl")`: `Ilia
 ```
 
 - `pageCount` is one more than the highest scan page index of the volume, so every scan page is below it. It is **not** the number of pages that are stored: see [Scan pages that are not stored](#scan-pages-that-are-not-stored).
-- `text` is the checksum of the stored text the index was built from, and its `pages`, which is the same number as `pageCount`. An index whose checksum is not the one in `library/volumes.json` is stale: `loadIndex` refuses it, so no check can lean on it. `"text": null` marks an index written by hand for a volume whose text gives nothing to build from; it is checked for consistency only.
+- `text` is the checksum of the stored text the index was built from, and its `pages`, which is the same number as `pageCount`. An index whose checksum is not the one in `library/volumes.json` is stale: `loadIndex` refuses it, so no check can lean on it. `"text": null` marks an index written by hand, which only a volume without recognised text may have. It cannot be rebuilt, so it is sealed instead: see [Hand indexes and dictionaries](#hand-indexes-and-dictionaries).
 - `printed` gives the printed page number of scan pages, in runs: scan page `from` carries number `first`, and so on up to `to`. Pages outside every run have no printed number. See [Printed page numbers](#printed-page-numbers).
 - `parts` lists what the volume holds, in page order. `pages` is the first and last scan page.
   - `kind: "text"` is text of a listed work. `source` and `division` (the levels above the last one: `[4]` is book 4; with `work` where the source has several) say which. `side` is `translation` or `original` in a volume that prints both. `translator` is a key of `people` and is recorded **per part**, because one volume can have two translators (Eneida: books 1–9 Dmochowski, 10–12 Jakubowski).
@@ -124,9 +127,9 @@ The display forms come from `formatAddress(source, address, "en" | "pl")`: `Ilia
   - `kind: "other"` is title pages, lists of subscribers, mottoes: not citable.
 - `spans` of a text part: `[scan page, first, last]`, the first and last number of the last address level on that page. For a line scheme these are lines; for a page scheme (`odyseja`) the printed page, twice. In a two-language volume the spans of a part skip every other page.
 - `counted` lists pages whose numbers were not read on the page but follow by counting from a neighbour that was read, with every line accounted for.
-- `estimated` lists pages whose numbers are a spread between two pages that were read, because the lines counted between them do not add up (the recognition lost lines). `maxError` is the most lines such a page can be off. `checkCitation` accepts a citation of an estimated page that is at most `maxError` lines from the index, and says that it is an estimate.
-- `breaks` records where the **printed** numbering itself breaks: `[scan page, step]`. A negative step means the numbers step back at that page (some numbers stand for two lines each); a positive one means they jump ahead (some numbers stand for no line). `resolve` gives both pages for a doubled number and says so.
-- `entries` (dictionaries): headword to scan pages. `partial: true` means that only some entries are listed, so a headword that is missing cannot be called wrong.
+- `estimated` lists pages whose numbers are a spread between two pages that were read, because the lines counted between them do not add up (the recognition lost lines). `maxError` is the most lines such a page can be off. `checkCitation` accepts a citation of an estimated page that is at most `maxError` lines from the index, and says that it is an estimate (`approximate`).
+- `breaks` records where the **printed** numbering itself breaks: `[scan page, step]`. A negative step means the numbers step back at that page (some numbers stand for two lines each); a positive one means they jump ahead (some numbers stand for no line). `resolve` gives both pages for a doubled number and says so, and `checkCitation` marks a citation that runs across a break as `approximate`, with the break in words.
+- `entries` (dictionaries): headword to scan pages. `partial: true` means that only some entries are listed, so a headword that is missing cannot be called wrong: `checkCitation` answers `unlisted`. The headwords are written as an address writes them; `verify` refuses any other form.
 
 Part ids made by the build: `book-<n>`, `book-<n>-original`, `argument-<n>`, `notes-<n>`. All others come from the profile.
 
@@ -148,23 +151,25 @@ node tools/sources/passages.ts schemes
 node tools/sources/passages.ts modes
 node tools/sources/passages.ts build <volume>… | --all   [--dry-run] [--root <folder>]
 node tools/sources/passages.ts verify [--complete]
+node tools/sources/passages.ts seal <volume>…
 node tools/sources/passages.ts resolve <source> "<address>"
 node tools/sources/passages.ts page <volume> <scan page>
-node tools/sources/passages.ts check <source> "<address>" <volume> <scan page>
+node tools/sources/passages.ts check <source> "<address>" <volume> <scan page>…
 node tools/sources/passages.ts sample <source> [--seed 20261223] [--count 10] [--volumes a,b]
 ```
 
-Exit status 0 means yes (built, in order, found, citation right); 1 means a finding (problems, not found, mismatch, cannot be checked); 2 means the command was not understood.
+Exit status 0 means yes (built, in order, found, citation right); 1 means a finding (problems, not found, mismatch, cannot be checked); 2 means the command was not understood. An option or an argument that the command does not know is not understood: `verify --complet` exits with 2 and checks nothing, instead of running without the completeness check.
 
 - `modes` lists the registered modes, the names a profile can use.
 - `build` writes the index of each named volume and prints the build report: every override used, every number that was read but not used, every stretch that is counted or estimated, every break. `--dry-run` prints the report and writes nothing. Read the report; it is the list of places worth a look at the page.
-- `verify` checks the schemes (every example parses and reads back, provisional schemes say what to confirm), rebuilds every index in memory and compares it with the stored file byte for byte, checks every index against itself (pages exist, parts do not overlap, lines run on from page to page except at recorded breaks, books fit the scheme), and reports overrides that the build did not use. It lists stored volumes without an index; with `--complete` that is a failure too.
+- `verify` checks the schemes (every example parses and reads back, provisional schemes say what to confirm), rebuilds every index in memory and compares it with the stored file byte for byte, checks every index against itself (pages exist, parts do not overlap, lines run on from page to page except at recorded breaks, books fit the scheme), and reports overrides that the build did not use. For an index written by hand it compares the file with its seal. For every scheme that is `confirmed` it reads the sample check `checks/<source>.md` and fails when the file is missing, has no table of samples, or has a sample with another verdict than "right"; it names the schemes confirmed on fewer than ten samples. It lists stored volumes without an index; with `--complete` that is a failure too.
+- `seal` records the checksum of an index written by hand in `hand-indexes.json`: see [Hand indexes and dictionaries](#hand-indexes-and-dictionaries).
 - `resolve iliada "1.567"` gives volume, scan page, printed page, what the page holds and the translator.
 - `page eneida 424` gives what a scan page holds: `eneida 12.437–462, W. Jakubowski`.
-- `check iliada 1.567 iliada-1 45` answers `mismatch: iliada 1.567 sits on scan page 46 (printed 25) of iliada-1, not on scan page 45, which holds iliada 1.541–566`. For a volume without an index the answer is `unchecked: cannot be checked: volume iliad-1 is not indexed`.
+- `check iliada 1.567 iliada-1 45` answers `mismatch: iliada 1.567 sits on scan page 46 (printed 25) of iliada-1, not on scan page 45, which holds iliada 1.541–566`. For a volume without an index the answer is `unchecked: cannot be checked: volume iliad-1 is not indexed`. Name every scan page of the citation (`check przemiany "1.1–7; 2.12" przemiany-1 54 132`): every passage of a list must exist and sit on one of them, and the answer is given page by page. An answer that opens `ok: ok, but` is not exact; what follows says why.
 - `sample` draws citations for the check against page images. The draw depends only on the seed and the indexes, spreads over the books, and prints for each sample the line of stored text that should be found on the image.
 
-The unit tests are `tests/unit/passages.test.ts`, `tests/unit/passages-build.test.ts` and `tests/unit/passages-modes.test.ts`; they run on made-up volumes in `tests/unit/fixtures/passages/` and on pages written out in the tests, and need no network. The fixture holds built indexes too, and a test fails when they are not what the build gives. After a change to the build that is meant to change them, rebuild them with `node tools/sources/passages.ts build --all --root tests/unit/fixtures/passages` and read the difference before keeping it.
+The unit tests are `tests/unit/passages.test.ts`, `tests/unit/passages-build.test.ts`, `tests/unit/passages-seal.test.ts` and `tests/unit/passages-modes.test.ts`; they run on made-up volumes in `tests/unit/fixtures/passages/` and on pages written out in the tests, and need no network. The fixture holds built indexes too, and a test fails when they are not what the build gives. After a change to the build that is meant to change them, rebuild them with `node tools/sources/passages.ts build --all --root tests/unit/fixtures/passages` and read the difference before keeping it.
 
 ### From code
 
@@ -176,10 +181,33 @@ tryParseAddress("iliada", "1.22-47");               // { ok: false, message: "�
 formatAddress("odyseja", address, "pl");            // "Odyseja, pieśń 11, s. 284"
 resolve("iliada", "1.567");                         // { status: "found" | "not-found" | "not-indexed", items, notIndexed, message }
 addressesOnPage("eneida", 424);                     // { printed, parts, addresses: [{ source, address, translator, approximate }] } or null
-checkCitation({ source, passage, volume, page });   // { status: "ok" | "mismatch" | "invalid" | "unchecked", message, approximate?, places? }
+checkCitation({ source, passage, volume, page, pages });
+// { status: "ok" | "mismatch" | "invalid" | "unchecked" | "unlisted", message, approximate?, doubts?, places? }
 ```
 
-`unchecked` is not a pass. It means the tooling cannot say: the volume has no index, or a partial index does not list the entry. A check that needs certainty must treat it as open.
+What `checkCitation` holds a citation to. `pages` is every scan page the citation names (default: `page` alone).
+
+- Every passage of a list must exist in the cited volume and sit on at least one of the cited pages. One passage on the page does not carry the others: `iliad "1.1–7; 1.9999"` is a mismatch that names `1.9999`.
+- Both ends of a range must be passages the index holds: `1.600–9999` is a mismatch that says where book 1 ends in the index. A passage that runs over two pages is right with either page, or with both.
+- The cited page must hold the passage (`page`), as before.
+
+Only `ok` without `approximate` is a pass. The other answers:
+
+| Answer | Meaning | In the content check |
+|---|---|---|
+| `ok` with `approximate` | The index puts the passage there but cannot be exact; `doubts` says why: the numbers of the page are an estimate, the printed numbering breaks inside the passage, the index places a section without seeing its number, or an end of a range may lie in a volume that is not indexed | note `passage-approximate` |
+| `mismatch` | The index disagrees; the message says what is wrong and where the passage is | error `passage-address` |
+| `invalid` | Not a valid address of the source | warning `passage-form` |
+| `unchecked` | Nothing can be said **by the state of the index**: the volume has no index, or the source no scheme. Not a fault, and not a pass | note `passage-unchecked` |
+| `unlisted` | A headword that an index of only some entries does not list, and that the stored text of the cited page does not show at the start of a line either. It may be right or misspelt; only the page image can tell | warning `passage-not-indexed` |
+
+When the stored text of the cited page does show the headword at the start of a line, in capitals as the dictionary prints it, an unlisted headword is `ok` with `approximate`.
+
+`checkCitation` throws a `PassagesError` when the check itself cannot be made: an index that is stale or cannot be read, a hand index without its seal. That is never "cannot be checked". The content check (`tools/lib/content-rules-passages.ts`) reports it as the error `passage-check-failed`, in a draft and at the release, and `tools/content/check.ts` fails when the checker of a root that has a passage index cannot be loaded at all.
+
+A citation of an original text names the work, not the source (`source: originals`, `work: theogony`, `passage: "453–506"`). The content check builds the address from the work: `hesiod theogony 453–506`; for a source of one work, `aeneid 1.1–7` (`originalAddress`). No two sources that print an original share a work id, so nothing is guessed; a work that is no work of such a source is reported as `passage-form`.
+
+The codes and their severities are in `RULES` of `tools/lib/content-rules-core.ts`.
 
 ## How an index is built
 
@@ -307,7 +335,7 @@ Found while indexing, and confirmed on page images.
 
 ## Sample check
 
-The "done when" of this task: for each source, ten sample citations lead to the right page, checked against the page image. This section holds the tables of the Polish printings (`iliada`, `odyseja`, `eneida`, `przemiany`) and of the two derived sources as far as the Polona volumes go. The tables of every other source are in `passages/checks/<source>.md`, with the seed, the day and what the volume showed.
+The "done when" of this task: for each source, ten sample citations lead to the right page, checked against the page image. This section holds the tables of the Polish printings (`iliada`, `odyseja`, `eneida`, `przemiany`) and of the two derived sources as far as the Polona volumes go. The tables of every other source are in `passages/checks/<source>.md`, with the seed, the day and what the volume showed. The tables below are also on file there (`checks/iliada.md`, `odyseja.md`, `eneida.md`, `przemiany.md`, `edition-notes.md`), row for row, because `verify` reads the sample check of every confirmed scheme from that folder.
 
 Method: `node tools/sources/passages.ts sample <source>` with the default seed 20261223 and ten samples; the image of each resolved scan page was fetched from Polona and looked at; the verdict is "right" when the cited line or page is on that image where the index says. For a line, the sample names the line of stored text that the address should be and its place on the page; that line was found at that place on the image, and where the page prints a number near it, the number agreed. All 40 samples were right. Later fixes to the build changed four indexes (`iliada-1`, `iliada-2`, `eneida`, `przemiany-1`) on pages that were not sampled; the draw was repeated after the last build and gives the same 40 lines, with the same page and the same place on the page for each.
 
@@ -402,7 +430,7 @@ For a volume that has just been fetched into the library. Work on one volume at 
 5. **Build without writing**: `node tools/sources/passages.ts build <volume> --dry-run`. A failure says what the text did not match. Read the whole report.
 6. **Look at the page behind every doubt.** Each break, each estimated stretch with a large error, each firm-looking number that was not used. If the page shows that the build is wrong, add an override to `overrides/<volume>.json` with `reason` and `seen`. If the same fault shows on many pages, the mode needs a fix and a test, not twenty overrides.
 7. **Build, then verify**: `build <volume>`, then `verify`. `verify` reports a fault in one volume's files as a problem of that volume and still checks the others.
-8. **Sample check.** `sample <source> --seed 20261223`; fetch and look at the image of each sample; if one is wrong, fix the index or the mode, never the sample, and draw again with the same seed. Write the table to `checks/<source>.md` with the columns of the tables above (address, volume, scan page, printed, verdict, note), the seed, the day, and what the volume showed that the next person should know. The scheme can be set to `confirmed` when ten are right and its `toConfirm` list is empty.
+8. **Sample check.** `sample <source> --seed 20261223`; fetch and look at the image of each sample; if one is wrong, fix the index or the mode, never the sample, and draw again with the same seed. Write the table to `checks/<source>.md` under the heading `## Samples`, with the columns of the tables above (address, volume, scan page, printed, verdict, note), the seed, the day, and what the volume showed that the next person should know. The scheme can be set to `confirmed` when ten are right and its `toConfirm` list is empty. `verify` reads the table: a confirmed scheme without the file, without the table, or with a verdict other than "right" is a failure. It does not insist on ten rows, because a source can have fewer places to sample; it names the schemes with fewer.
 9. Check a few pages the other way round with `page <volume> <scan page>`.
 
 ### Adding a mode
@@ -444,7 +472,17 @@ A change to a registered mode changes every volume that uses it. `verify` shows 
 
 ### Hand indexes and dictionaries
 
-Where the stored text gives nothing to build from (no recognised text, or recognition too poor to trust), the index is written by hand from page images: `index/<volume>.json` with `"text": null`, and **no profile** for the volume. `verify` does not rebuild it; it checks it against the rules of every index and lists it as written by hand. Nothing else guards it, so every entry must be right when it is written, and `checks/<source>.md` must say which page images stand behind it.
+Where a volume has no recognised text (the fetch plan lists it with `"text": "none"`), the index is written by hand from page images: `index/<volume>.json` with `"text": null`, and **no profile** for the volume. Only such a volume may have one. A volume with stored text is indexed by a profile and the build, however poor the recognition: a hand index for it is refused by `verify` and by `loadIndex`, because nothing could build it again and any edit would pass.
+
+`verify` cannot rebuild a hand index. What stands in for the rebuild is the **seal**: `passages/hand-indexes.json` holds the SHA-256 of each hand index as it was when someone vouched for it.
+
+```
+node tools/sources/passages.ts seal edda-lelewel-1807 edda-lelewel-1828
+```
+
+- `seal` checks the index against the rules of every index and refuses one with faults, a built index, and a volume that has recognised text. Then it records the checksum.
+- `verify` compares every hand index with its seal. An index that was edited afterwards, or was never sealed, is a failure, and `loadIndex` refuses it, so no check can lean on it. A seal without a hand index is a failure too.
+- Seal only what you have checked against the page images, and say in `checks/<source>.md` which images stand behind it. The seal shows in review that the file changed; it cannot show that the change is right.
 
 ```json
 {
@@ -462,12 +500,12 @@ Where the stored text gives nothing to build from (no recognised text, or recogn
 }
 ```
 
-(The numbers in this example are made up; they show the form.)
+(The example is made up and shows the form. The real `smith-1` has stored text, so its index is built.)
 
-- `pageCount` is one more than the highest scan page index of the stored volume (see [Scan pages that are not stored](#scan-pages-that-are-not-stored)); `verify` says so if it is anything else. If the volume has no stored text, it is one more than the highest page index of the scan.
+- `pageCount` is one more than the highest page index of the scan (see [Scan pages that are not stored](#scan-pages-that-are-not-stored)). The volume has no stored pages to compare it with, so it is one of the things the page images must show.
 - `printed` lists only runs that were seen on page images.
 - A part of text cited by line, section or page has `spans`, as in a built index; list only the pages that were looked at. Pages that are not listed cannot be resolved, which is the honest state.
-- A dictionary part has `entries`: the headword as the scheme writes it, and every scan page the entry stands on. `"partial": true` says that only some entries are listed: a citation of a headword that is missing is then answered "cannot be checked", not "wrong". Without `partial`, a missing headword is a mismatch, so leave it out only when every entry of the pages is listed.
+- A dictionary part has `entries`: the headword as the scheme writes it, and every scan page the entry stands on. `"partial": true` says that only some entries are listed: a citation of a headword that is missing is then answered `unlisted` (a warning of the content check: look at the page image), not "wrong". Without `partial`, a missing headword is a mismatch, so leave it out only when every entry of the pages is listed.
 - A dictionary whose text is good enough can instead get a layout that reads the headwords from the text; the index then has `text` set and is rebuilt like any other.
 
 ### Working side by side

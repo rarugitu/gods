@@ -55,10 +55,7 @@ interface SchemesFile {
  * with its reason. A difference that is settled leaves this list; the test
  * fails for an entry that is no longer a difference.
  */
-const KNOWN: Record<string, string> = {
-  "juengere-edda/gylfaginning":
-    'title: the book prints the German title of the part, "Gylfis Betörung" (sources/passages/checks/juengere-edda.md), and so do the guide and sources.yaml; the schemes name it "Gylfaginning"',
-};
+const KNOWN: Record<string, string> = {};
 
 const model = loadContent(REPOSITORY);
 

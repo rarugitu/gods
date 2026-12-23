@@ -53,7 +53,9 @@ const VOLUMES = [
   { id: "wiersze", sources: ["iliada"] },
   { id: "dwujezyczne", sources: ["przemiany", "metamorphoses"] },
   { id: "strony", sources: ["odyseja"] },
-  { id: "slownik", sources: ["smith"] },
+  // The one volume without recognised text: only it may have an index
+  // written by hand.
+  { id: "slownik", sources: ["smith"], text: "none" as const },
   { id: "tylko-w-planie", sources: ["iliada"] },
 ];
 const optionsAt = (root: string): PassagesOptions => ({
@@ -900,10 +902,16 @@ test("verify fails when an index names pages that do not exist", () => {
   entries.entries = { ...entries.entries, Ares: [25] };
   writeFileSync(path, JSON.stringify(index));
   const result = verifyPassages(options);
-  assert.equal(result.problems.length, 1);
+  // Two problems: the fault itself, and that the file was edited after it
+  // was sealed (tests/unit/passages-seal.test.ts).
+  assert.equal(result.problems.length, 2);
   assert.match(
-    result.problems[0] ?? "",
+    result.problems.join("\n"),
     /the entry "Ares" names scan page 25, which is outside the part/,
+  );
+  assert.match(
+    result.problems.join("\n"),
+    /slownik\.json: the index written by hand is not the file that was sealed/,
   );
   assert.deepEqual(result.byHand, []);
 });

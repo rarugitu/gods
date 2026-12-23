@@ -21,8 +21,14 @@
 // not what the build gives now. The method is described for people in
 // sources/PASSAGES.md.
 
-import { existsSync, readFileSync, readdirSync } from "node:fs";
-import { join } from "node:path";
+import {
+  existsSync,
+  mkdirSync,
+  readFileSync,
+  readdirSync,
+  writeFileSync,
+} from "node:fs";
+import { dirname, join } from "node:path";
 
 import { TEXT_NAME, listVolumes, loadVolume, stableJson } from "./library.ts";
 import type { LibraryOptions, Page, Volume } from "./library.ts";
@@ -31,7 +37,6 @@ import type { BuildContext } from "./passages-modes/types.ts";
 import {
   headOfPageHas,
   pageAt,
-  pageBound,
   pageFacts,
   pagesByIndex,
   verseLines,
@@ -42,17 +47,26 @@ import {
   INDEX_FORMAT,
   PASSAGES_ROOT,
   PassagesError,
+  SEALS_FORMAT,
+  SEALS_NAME,
   canonicalAddress,
+  clearPassagesCache,
+  compareText,
   formatAddress,
   fromRoman,
+  handIndexFault,
   indexPath,
+  isHeadword,
   knownVolumes,
   loadIndex,
   loadSchemes,
+  loadSeals,
   parseAddress,
   parseIndex,
   printedOf,
   resolve,
+  sealOf,
+  sealsPath,
 } from "./passages.ts";
 import type {
   IndexPart,
@@ -878,7 +892,7 @@ export function buildIndex(
     (a, b) =>
       a.pages[0] - b.pages[0] ||
       a.pages[1] - b.pages[1] ||
-      a.id.localeCompare(b.id),
+      compareText(a.id, b.id),
   );
   const index: VolumeIndex = {
     ...draft,
@@ -987,6 +1001,11 @@ export function checkIndex(
       say(`${at}: the scheme of "${scheme.source}" names no original language`);
     }
     for (const [headword, pages] of Object.entries(part.entries ?? {})) {
+      if (!isHeadword(headword)) {
+        say(
+          `${at}: the entry "${headword}" is not written as an address writes a headword: a capital first letter in every word, the rest in lower case ("Acca Laurentia")`,
+        );
+      }
       for (const page of pages) {
         if (!inside(page))
           say(
@@ -1129,8 +1148,13 @@ export interface VerifyResult {
   notIndexed: string[];
   /** Volumes whose index was rebuilt and found unchanged. */
   verified: string[];
-  /** Volumes whose index was written by hand and has no faults. */
+  /** Volumes whose index was written by hand, is sealed and has no faults. */
   byHand: string[];
+  /**
+   * The confirmed schemes and the samples their check file records as
+   * right: `checks/<source>.md`.
+   */
+  sampleChecks: { source: string; right: number }[];
 }
 
 export interface VerifyOptions extends PassagesOptions {
@@ -1213,10 +1237,184 @@ export function checkSchemes(options?: VerifyOptions): string[] {
   return problems;
 }
 
+export const CHECKS_FOLDER = "checks";
+
+/**
+ * Reads the samples of a check file (`checks/<source>.md`): the rows of the
+ * table under the heading "## Samples", by their "Verdict" column. Throws a
+ * `PassagesError` when the file has no such table.
+ */
+export function readSampleCheck(
+  text: string,
+  file: string,
+): { right: number; other: string[] } {
+  const lines = text.split("\n");
+  const start = lines.findIndex((line) => line.trim() === "## Samples");
+  if (start < 0) {
+    throw new PassagesError(
+      `${file}: no "## Samples" section with the table of the checked samples`,
+    );
+  }
+  let end = lines.findIndex((line, i) => i > start && /^## /.test(line));
+  if (end < 0) end = lines.length;
+  // A cell can hold an escaped bar ("\|").
+  const cells = (line: string): string[] =>
+    line
+      .trim()
+      .replace(/^\|/, "")
+      .replace(/\|$/, "")
+      .split(/(?<!\\)\|/)
+      .map((cell) => cell.trim());
+  let verdictAt = -1;
+  let right = 0;
+  const other: string[] = [];
+  for (const line of lines.slice(start + 1, end)) {
+    if (!line.trim().startsWith("|")) {
+      // A table ends at the first line that is not a row.
+      if (verdictAt >= 0 && line.trim() !== "") break;
+      continue;
+    }
+    const row = cells(line);
+    if (verdictAt < 0) {
+      verdictAt = row.indexOf("Verdict");
+      if (verdictAt < 0) {
+        throw new PassagesError(
+          `${file}: the table under "## Samples" has no "Verdict" column`,
+        );
+      }
+      continue;
+    }
+    if (row.every((cell) => /^:?-+:?$/.test(cell))) continue;
+    const verdict = row[verdictAt] ?? "";
+    if (verdict === "right") right++;
+    else other.push(`${row[0] ?? "?"}: "${verdict}"`);
+  }
+  if (verdictAt < 0) {
+    throw new PassagesError(
+      `${file}: the "## Samples" section has no table of the checked samples`,
+    );
+  }
+  return { right, other };
+}
+
+/**
+ * A scheme is `confirmed` by a sample check against page images, and the
+ * check is on file: `checks/<source>.md`, with its table of samples, each
+ * with the verdict "right". Without that file anybody could write
+ * "confirmed" into the schemes.
+ */
+export function checkSampleChecks(options?: PassagesOptions): {
+  problems: string[];
+  sampleChecks: { source: string; right: number }[];
+} {
+  const problems: string[] = [];
+  const sampleChecks: { source: string; right: number }[] = [];
+  const folder = join(options?.root ?? PASSAGES_ROOT, CHECKS_FOLDER);
+  for (const scheme of loadSchemes(options).schemes) {
+    if (scheme.status !== "confirmed") continue;
+    const name = `${CHECKS_FOLDER}/${scheme.source}.md`;
+    const path = join(folder, `${scheme.source}.md`);
+    if (!existsSync(path)) {
+      problems.push(
+        `schemes: "${scheme.source}" is "confirmed", but there is no sample check ${name}: a scheme is confirmed by samples checked against page images, and the check is kept on file`,
+      );
+      continue;
+    }
+    try {
+      const { right, other } = readSampleCheck(
+        readFileSync(path, "utf8"),
+        name,
+      );
+      if (other.length > 0) {
+        problems.push(
+          `${name}: "${scheme.source}" is "confirmed", but ${other.length} sample${other.length === 1 ? " has" : "s have"} another verdict than "right" (${other.join("; ")})`,
+        );
+      } else if (right === 0) {
+        problems.push(
+          `${name}: "${scheme.source}" is "confirmed", but the table of samples is empty`,
+        );
+      } else {
+        sampleChecks.push({ source: scheme.source, right });
+      }
+    } catch (error) {
+      if (!(error instanceof PassagesError)) throw error;
+      problems.push(error.message);
+    }
+  }
+  return { problems, sampleChecks };
+}
+
+/**
+ * Seals the index of a volume that was written by hand: records the
+ * checksum of the file in `hand-indexes.json`, so that `verify` and every
+ * reader of the index notice a later edit. A seal is a person's word that
+ * the index, as it is now, was checked against the page images; the command
+ * is run for that reason and for no other.
+ */
+export function sealHandIndex(
+  volumeId: string,
+  options?: PassagesOptions,
+): "new" | "changed" | "unchanged" {
+  const path = indexPath(volumeId, options);
+  if (!existsSync(path)) {
+    throw new PassagesError(`${volumeId}: no index is stored (${path})`);
+  }
+  const file = readFileSync(path, "utf8");
+  const index = parseIndex(readJson(path), path);
+  if (index.volume !== volumeId) {
+    throw new PassagesError(
+      `${path}: the index is of volume "${index.volume}"`,
+    );
+  }
+  if (index.text !== null) {
+    throw new PassagesError(
+      `${volumeId}: the index was built from the stored text and is verified by building it again; only an index written by hand ("text": null) is sealed`,
+    );
+  }
+  const planned = knownVolumes(options).find((v) => v.id === volumeId);
+  if (
+    planned?.text !== "none" ||
+    listVolumes(libraryOptions(options)).some((v) => v.id === volumeId)
+  ) {
+    throw new PassagesError(
+      `${volumeId}: an index is written by hand only for a volume that the fetch plan lists with "text": "none"${planned === undefined ? "; this volume is not in the fetch plan" : "; this volume has recognised text, so its index is built from a profile"}`,
+    );
+  }
+  const seals = { ...loadSeals(options) };
+  const before = seals[volumeId];
+  const sum = sealOf(file);
+  if (before !== sum) {
+    seals[volumeId] = sum;
+    // An index with faults is not sealed.
+    const faults = checkIndex(index, options);
+    if (faults.length > 0) {
+      throw new PassagesError(
+        `${volumeId}: the index has faults and was not sealed: ${faults.join("; ")}`,
+      );
+    }
+    const sealed = Object.fromEntries(
+      Object.keys(seals)
+        .sort(compareText)
+        .map((id) => [id, seals[id] ?? ""]),
+    );
+    const target = sealsPath(options);
+    mkdirSync(dirname(target), { recursive: true });
+    writeFileSync(target, stableJson({ format: SEALS_FORMAT, sealed }));
+    clearPassagesCache();
+  }
+  return before === undefined
+    ? "new"
+    : before === sum
+      ? "unchanged"
+      : "changed";
+}
+
 /**
  * Verifies the schemes and every page index: each index is built again from
  * the stored text and must come out exactly as stored; no index may refer to
- * pages that do not exist or to an unknown source.
+ * pages that do not exist or to an unknown source. An index that cannot be
+ * built again, because it was written by hand for a volume without
+ * recognised text, must be the file that was sealed.
  */
 export function verifyPassages(options?: VerifyOptions): VerifyResult {
   const result: VerifyResult = {
@@ -1224,6 +1422,7 @@ export function verifyPassages(options?: VerifyOptions): VerifyResult {
     notIndexed: [],
     verified: [],
     byHand: [],
+    sampleChecks: [],
   };
   const guard = (what: string, run: () => void): void => {
     try {
@@ -1239,6 +1438,9 @@ export function verifyPassages(options?: VerifyOptions): VerifyResult {
   };
   guard("schemes", () => {
     result.problems.push(...checkSchemes(options));
+    const checks = checkSampleChecks(options);
+    result.problems.push(...checks.problems);
+    result.sampleChecks = checks.sampleChecks;
   });
   // Each volume has its own files, and a fault in one of them is a problem
   // of that volume only.
@@ -1260,8 +1462,9 @@ export function verifyPassages(options?: VerifyOptions): VerifyResult {
   }
   for (const meta of stored) {
     if (!profiled.has(meta.id)) {
-      // Without a profile the volume has no index, or one written by hand,
-      // which is checked below.
+      // Without a profile the volume has no index. If an index file is
+      // there all the same, it is refused below: a volume with stored text
+      // cannot have an index written by hand.
       if (!existsSync(indexPath(meta.id, options)))
         result.notIndexed.push(meta.id);
       continue;
@@ -1294,17 +1497,24 @@ export function verifyPassages(options?: VerifyOptions): VerifyResult {
     });
   }
   // Indexes that were not rebuilt above: written by hand for a volume
-  // without recognised text, or left over.
+  // without recognised text, or left over. Nothing can build such an index
+  // again, so two things stand in for the rebuild: only a volume that the
+  // fetch plan lists without recognised text may have one, and the file
+  // must be the one that was sealed.
   const folder = join(options?.root ?? PASSAGES_ROOT, INDEX_FOLDER);
   const files = existsSync(folder)
     ? readdirSync(folder)
         .filter((f) => f.endsWith(".json"))
         .sort()
     : [];
+  const byHand = new Set<string>();
   for (const file of files) {
     const id = file.slice(0, -".json".length);
     if (profiled.has(id) && stored.some((v) => v.id === id)) continue;
+    byHand.add(id);
     guard(id, () => {
+      const before = result.problems.length;
+      const text = readFileSync(join(folder, file), "utf8");
       const index = parseIndex(readJson(join(folder, file)), file);
       if (index.volume !== id)
         result.problems.push(
@@ -1315,19 +1525,32 @@ export function verifyPassages(options?: VerifyOptions): VerifyResult {
           `${file}: the index says it was built from a text, but the volume has no profile or is not in the library`,
         );
       }
+      const planned = plan.find((v) => v.id === id);
       if (stored.some((v) => v.id === id)) {
-        const bound = pageBound(loadVolume(id, libraryOptions(options)).pages);
-        if (bound !== index.pageCount) {
-          result.problems.push(
-            `${file}: "pageCount" is ${index.pageCount}, but the last scan page of the stored volume is ${bound - 1}, so it must be ${bound}`,
-          );
-        }
+        result.problems.push(
+          `${file}: the volume has stored text and no profile. An index is written by hand only for a volume without recognised text; this one needs a profile (profiles/${id}.json), and its index is built from the stored text`,
+        );
+      } else if (planned?.text !== "none") {
+        result.problems.push(
+          `${file}: an index is written by hand only for a volume that the fetch plan lists with "text": "none"; ${planned === undefined ? `"${id}" is not in the fetch plan` : `"${id}" is planned with recognised text: fetch it, give it a profile and build its index`}`,
+        );
+      } else if (index.text === null) {
+        const fault = handIndexFault(id, text, options);
+        if (fault !== null) result.problems.push(`${file}: ${fault}`);
       }
-      const faults = checkIndex(index, options);
-      result.problems.push(...faults);
-      if (faults.length === 0) result.byHand.push(id);
+      result.problems.push(...checkIndex(index, options));
+      if (result.problems.length === before) result.byHand.push(id);
     });
   }
+  guard(SEALS_NAME, () => {
+    for (const id of Object.keys(loadSeals(options))) {
+      if (!byHand.has(id)) {
+        result.problems.push(
+          `${SEALS_NAME}: "${id}" is sealed, but it has no index written by hand: remove the entry`,
+        );
+      }
+    }
+  });
   return result;
 }
 

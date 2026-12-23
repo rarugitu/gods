@@ -20,7 +20,7 @@ import type {
   Quote,
 } from "./content-schema.ts";
 import { citeLists, localise } from "./content-walk.ts";
-import { collector, excerpt } from "./content-rules-core.ts";
+import { collector, excerpt, passageRule } from "./content-rules-core.ts";
 import type { AddFinding, Finding, RuleInput } from "./content-rules-core.ts";
 import type { LibraryAccess, VolumeInfo } from "./content-rules-library.ts";
 import { allDocs } from "./content-model.ts";
@@ -617,29 +617,20 @@ function checkCitation(
     if (passage !== undefined) {
       const said = new Set<string>();
       for (const page of cite.pages) {
-        const query =
-          cite.work === undefined
-            ? { source: cite.source, passage, volume: cite.volume, page }
-            : {
-                source: cite.source,
-                work: cite.work,
-                passage,
-                volume: cite.volume,
-                page,
-              };
+        const query = {
+          source: cite.source,
+          ...(cite.work === undefined ? {} : { work: cite.work }),
+          passage,
+          volume: cite.volume,
+          page,
+          pages: cite.pages,
+        };
         const answer = input.passages(query);
-        if (answer.status === "ok" || said.has(answer.message)) continue;
+        // Only a plain "ok" is a pass. Every other answer is said, once.
+        const code = passageRule(answer);
+        if (code === null || said.has(answer.message)) continue;
         said.add(answer.message);
-        add(
-          answer.status === "mismatch"
-            ? "passage-address"
-            : answer.status === "invalid"
-              ? "passage-form"
-              : "passage-unchecked",
-          doc,
-          [...path, "passage"],
-          answer.message,
-        );
+        add(code, doc, [...path, "passage"], answer.message);
       }
     }
   }

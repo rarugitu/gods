@@ -192,7 +192,26 @@ export const RULES = {
   "passage-unchecked": {
     draft: "note",
     release: "note",
-    about: "the address of a citation cannot be checked: no index covers it",
+    about:
+      "the address of a citation cannot be checked, by the state of the index and not by a fault: its volume has no page index, or its source has no address scheme",
+  },
+  "passage-check-failed": {
+    draft: "error",
+    release: "error",
+    about:
+      "the check of an address against the passage index itself failed: the index is stale, unsealed or unreadable, or the check broke. Nothing is known about the citation until that is repaired",
+  },
+  "passage-approximate": {
+    draft: "note",
+    release: "note",
+    about:
+      "the passage index puts the passage on the cited scan page, but cannot be exact: the numbers of the page are an estimate, the printed numbering breaks there, or the index does not see the passage itself. To be read on the page",
+  },
+  "passage-not-indexed": {
+    draft: "warning",
+    release: "warning",
+    about:
+      "a dictionary headword that the index, which lists only some entries, does not hold, and that the stored text of the cited page does not show: it may be misspelt, and must be confirmed on the page image",
   },
   "exempt-listed": {
     draft: "note",
@@ -368,19 +387,51 @@ export interface PassageQuery {
   /** The passage, in the language pages are drafted in. */
   passage: string;
   volume: string;
-  /** One cited scan page. */
+  /** One cited scan page: the one the question is about. */
   page: number;
+  /**
+   * Every scan page the citation names, `page` among them: each item of a
+   * list of passages must sit on one of them.
+   */
+  pages: readonly number[];
 }
 
 export interface PassageAnswer {
   /**
-   * `ok`: the passage sits on that page. `mismatch`: it sits elsewhere.
-   * `invalid`: the passage is not an address the index can read.
-   * `unchecked`: no index covers the volume or the passage.
+   * - `ok`: the passage sits on that page. With `approximate`, the index
+   *   cannot be exact, and the message says why.
+   * - `mismatch`: it sits elsewhere, or part of it does not exist.
+   * - `invalid`: the passage is not an address the index can read.
+   * - `unchecked`: by the state of the index nothing can be said: the
+   *   volume has no page index, or the source no address scheme.
+   * - `unlisted`: a dictionary headword that an index of only some entries
+   *   does not hold.
+   * - `failed`: the check itself failed (a stale or unreadable index, an
+   *   error in the comparison). This is not "unchecked": it is a fault.
    */
-  status: "ok" | "mismatch" | "invalid" | "unchecked";
-  /** In words; printed with every status but `ok`. */
+  status: "ok" | "mismatch" | "invalid" | "unchecked" | "unlisted" | "failed";
+  /** With `ok`: the answer is weaker than it looks; it is reported. */
+  approximate?: boolean;
+  /** In words; printed with every answer but a plain `ok`. */
   message: string;
+}
+
+/** The finding each answer of the passage index becomes; null for a plain `ok`. */
+export function passageRule(answer: PassageAnswer): RuleCode | null {
+  switch (answer.status) {
+    case "ok":
+      return answer.approximate === true ? "passage-approximate" : null;
+    case "mismatch":
+      return "passage-address";
+    case "invalid":
+      return "passage-form";
+    case "unchecked":
+      return "passage-unchecked";
+    case "unlisted":
+      return "passage-not-indexed";
+    case "failed":
+      return "passage-check-failed";
+  }
 }
 
 /** Checks the address of a citation against the passage index. */

@@ -947,6 +947,63 @@ const CASES: Case[] = [
       }),
     }),
   },
+  {
+    name: "a citation whose check against the passage index itself failed",
+    code: "passage-check-failed",
+    file: MOUNTAIN,
+    severity: "error",
+    message:
+      /^the check against the passage index failed, so nothing is known about this address: the index is stale$/,
+    path: "claims[0].cites[0].passage",
+    options: () => ({ passages: () => ({ status: "ok", message: "ok" }) }),
+    failOptions: () => ({
+      passages: () => ({
+        status: "failed",
+        message:
+          "the check against the passage index failed, so nothing is known about this address: the index is stale",
+      }),
+    }),
+  },
+  {
+    name: "a passage that the index puts on the cited page only roughly",
+    code: "passage-approximate",
+    file: TESTUS,
+    severity: "note",
+    message:
+      /^the passage index puts the passage on scan page 3 of "testament-1", but cannot be exact: the line numbers of scan page 3 are an estimate$/,
+    path: "myths[0].claims[1].cites[0].passage",
+    at: 'passage: "2"\n            volume',
+    options: () => ({ passages: () => ({ status: "ok", message: "ok" }) }),
+    failOptions: () => ({
+      passages: (query) =>
+        query.work === "lamps" && query.passage === "2" && query.page === 3
+          ? {
+              status: "ok",
+              approximate: true,
+              message: `the passage index puts the passage on scan page ${query.page} of "${query.volume}", but cannot be exact: the line numbers of scan page 3 are an estimate`,
+            }
+          : { status: "ok", message: "ok" },
+    }),
+  },
+  {
+    name: "a headword that the index of some entries does not list",
+    code: "passage-not-indexed",
+    file: MOCKISH_TESTUS,
+    severity: "warning",
+    message:
+      /^cannot be checked: the index of handbook-1 lists only some entries, and "entry "Testus"" is not among them$/,
+    path: "relatives[0].cites[0].passage",
+    options: () => ({ passages: () => ({ status: "ok", message: "ok" }) }),
+    failOptions: () => ({
+      passages: (query) =>
+        query.source === "handbook"
+          ? {
+              status: "unlisted",
+              message: `cannot be checked: the index of ${query.volume} lists only some entries, and "${query.passage}" is not among them`,
+            }
+          : { status: "ok", message: "ok" },
+    }),
+  },
 
   // --- 4. Every sentence about mythology has a citation -------------------
   {

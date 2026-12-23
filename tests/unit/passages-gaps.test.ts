@@ -62,7 +62,8 @@ function optionsAt(root: string): PassagesOptions {
       { id: "wiersze", sources: ["iliada"] },
       { id: "dwujezyczne", sources: ["przemiany", "metamorphoses"] },
       { id: "strony", sources: ["odyseja"] },
-      { id: "slownik", sources: ["smith"] },
+      // Without recognised text: the one volume with an index written by hand.
+      { id: "slownik", sources: ["smith"], text: "none" },
       { id: "tylko-w-planie", sources: ["iliada"] },
     ],
   };
@@ -276,7 +277,12 @@ test("verify, resolve and the check of a citation go by the scan page index", ()
   assert.equal(expectedText({ ...first, page: 4 }, volume, index), "");
 });
 
-test("an index written by hand counts scan pages the same way", () => {
+test("a stored volume is not indexed by hand, whatever the index counts", () => {
+  // Before hand indexes were kept to volumes without recognised text, one
+  // could stand for a stored volume, and "verify" compared its "pageCount"
+  // with the stored pages. Now the build is the only way to index a stored
+  // volume: the hand index is refused with the right count as with the
+  // wrong one (tests/unit/passages-seal.test.ts).
   const { root, options } = fixtureWithGaps();
   rmSync(join(root, "profiles", "wiersze.json"));
   const hand = (pageCount: number): void => {
@@ -305,13 +311,18 @@ test("an index written by hand counts scan pages the same way", () => {
     clearPassagesCache();
   };
   // Fifteen pages are stored; the last of them is scan page 16.
-  hand(15);
-  assert.match(
-    verifyPassages(options).problems.join("\n"),
-    /wiersze\.json: "pageCount" is 15, but the last scan page of the stored volume is 16, so it must be 17/,
-  );
-  hand(17);
-  const result = verifyPassages(options);
-  assert.deepEqual(result.problems, []);
-  assert.deepEqual(result.byHand, ["slownik", "wiersze"]);
+  for (const pageCount of [15, 17]) {
+    hand(pageCount);
+    const result = verifyPassages(options);
+    assert.equal(result.problems.length, 1, String(pageCount));
+    assert.match(
+      result.problems[0] ?? "",
+      /^wiersze\.json: the volume has stored text and no profile\. An index is written by hand only for a volume without recognised text/,
+    );
+    assert.deepEqual(result.byHand, ["slownik"]);
+    assert.throws(
+      () => loadIndex("wiersze", options),
+      /marked as written by hand \("text": null\), but the volume has recognised text/,
+    );
+  }
 });

@@ -23,7 +23,9 @@
 //                       system clock
 //
 // Exit code: 1 when there is any error, 2 for a mistake in the arguments,
-// 0 otherwise. Warnings and notes never fail the check.
+// 0 otherwise. Warnings and notes never fail the check. A root that has a
+// passage index (sources/passages/) whose checker cannot be loaded fails
+// too: the addresses of its citations were not checked.
 //
 // The codes of the findings and what they mean: `RULES` in
 // tools/lib/content-rules-core.ts.
@@ -140,21 +142,34 @@ export function printFindings(
   }
 }
 
+/** Makes the checker of the passage index of a root. */
+export type BridgeLoader = (
+  root: string,
+  library: LibraryAccess,
+) => Promise<PassageChecker>;
+
+const loadBridge: BridgeLoader = async (root, library) => {
+  const bridge = await import("../lib/content-rules-passages.ts");
+  return bridge.passageCheckerFromRoot(root, library);
+};
+
 /**
  * The passage index of a root, when it has one. The bridge is loaded only
- * then, so that a root without an index needs nothing of it.
+ * then, so that a root without an index needs nothing of it. A root that
+ * has an index whose checker cannot be made has a `failure`: the addresses
+ * were not checked, and that is not a pass.
  */
 async function passagesOf(
   root: string,
   library: LibraryAccess,
-): Promise<{ checker?: PassageChecker; remark?: string }> {
+  load: BridgeLoader,
+): Promise<{ checker?: PassageChecker; failure?: string }> {
   if (!existsSync(join(root, "sources", "passages", "schemes.json"))) return {};
   try {
-    const bridge = await import("../lib/content-rules-passages.ts");
-    return { checker: bridge.passageCheckerFromRoot(root, library) };
+    return { checker: await load(root, library) };
   } catch (error) {
     return {
-      remark: `the passage index could not be loaded, so the addresses of citations were not checked (${error instanceof Error ? error.message : String(error)})`,
+      failure: `the passage index could not be loaded, so the addresses of citations were not checked (${error instanceof Error ? error.message : String(error)})`,
     };
   }
 }
@@ -164,6 +179,7 @@ export async function main(
   argv: readonly string[],
   out: (line: string) => void = console.log,
   err: (line: string) => void = console.error,
+  bridge: BridgeLoader = loadBridge,
 ): Promise<number> {
   let args: Arguments;
   try {
@@ -194,7 +210,7 @@ export async function main(
   const model = loadContent(
     volumes.length === 0 ? { root: args.root } : { root: args.root, volumes },
   );
-  const passages = await passagesOf(args.root, library);
+  const passages = await passagesOf(args.root, library, bridge);
   const options: RuleOptions = { mode: args.mode, library, root: args.root };
   if (passages.checker !== undefined) options.passages = passages.checker;
   if (args.today !== null) options.today = args.today;
@@ -212,19 +228,18 @@ export async function main(
           count,
           findings,
           ...(rows === null ? {} : { status: rows }),
-          ...(passages.remark === undefined
+          ...(passages.failure === undefined
             ? {}
-            : { remarks: [passages.remark] }),
+            : { failures: [passages.failure] }),
         },
         null,
         2,
       ),
     );
-    return count.error > 0 ? 1 : 0;
+    return count.error > 0 || passages.failure !== undefined ? 1 : 0;
   }
 
   printFindings(findings, out);
-  if (passages.remark !== undefined) out(`note: ${passages.remark}`);
   if (volumes.length === 0 && files > 0) {
     out(
       "note: no source library found under this root: every cited volume is unknown",
@@ -239,7 +254,8 @@ export async function main(
     if (count[severity] > 0) out(`${PLURAL[severity]}: ${count[severity]}`);
   }
   const summary = `content check (${args.mode} mode): ${files} file${files === 1 ? "" : "s"}, ${SEVERITIES.map((severity) => `${count[severity]} ${count[severity] === 1 ? severity : PLURAL[severity]}`).join(", ")}`;
-  if (count.error > 0) {
+  if (passages.failure !== undefined) err(`error: ${passages.failure}`);
+  if (count.error > 0 || passages.failure !== undefined) {
     err(`${summary}: FAILED`);
     return 1;
   }

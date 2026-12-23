@@ -269,7 +269,18 @@ What is stored and what is derived:
 | "our translation" after the note of a statement | A statement all of whose sources are in a group with `ourTranslation: true` (`data/source-groups.yaml`): `restsOnOurTranslation` |
 | "our translation" after a shown quote | `ours: true` on what the language shows of the quote |
 
-**The passage is an address.** Every listed source has an address scheme (`sources/PASSAGES.md`), and `passage` is written in the scheme's canonical form: `"453–506"`, `"1.6.1–3"`, `"11 p. 284"`, `Zeus`. For a source with several works the work stands in `work` and not in the passage. The content check reads the passage of the default language, looks it up in the passage index as it is written and then with the work in front of it, and compares the scan pages it finds with `pages`. An address in the canonical form is the same in every language, so it is written once, as plain text; the per-language form is for a source without a scheme, as in the fixtures. The site prints the passage as it is stored. The passage tool also knows a display form in words for each language ("book 11, p. 284", „pieśń 11, s. 284”); the site does not print it yet (`CONTENT-GUIDE.md`, section 17).
+**The passage is an address.** Every listed source has an address scheme (`sources/PASSAGES.md`), and `passage` is written in the scheme's canonical form: `"453–506"`, `"1.6.1–3"`, `"11 p. 284"`, `Zeus`. For a source with several works the work stands in `work` and not in the passage. The content check reads the passage of the default language, looks it up in the passage index as it is written and then with the work in front of it, and compares the scan pages it finds with `pages`. Every passage of a list must exist and sit on one of the cited pages, and both ends of a range must be passages the index holds. The original text of a work is cited as the translated work (`source: originals`, `work: theogony`, `passage: "453–506"`): the check finds the source that prints that work with its original and looks up `hesiod theogony 453–506`. An address in the canonical form is the same in every language, so it is written once, as plain text; the per-language form is for a source without a scheme, as in the fixtures. The site prints the passage as it is stored. The passage tool also knows a display form in words for each language ("book 11, p. 284", „pieśń 11, s. 284”); the site does not print it yet (`CONTENT-GUIDE.md`, section 17).
+
+What the check reports about a passage (`RULES` in `tools/lib/content-rules-core.ts` has every code):
+
+| Code | When | Severity |
+|---|---|---|
+| `passage-address` | The index puts the passage on another page or in another volume, or does not hold it | error, in a draft too |
+| `passage-form` | The passage is not an address of the source's scheme | warning |
+| `passage-not-indexed` | A dictionary headword that the index, which lists only some entries, does not have: look at the page image | warning |
+| `passage-approximate` | The index agrees but cannot be exact: an estimated page, a break in the printed numbering, a section it places without seeing | note |
+| `passage-unchecked` | Nothing can be said by the state of the index: the volume is not indexed, or the source has no scheme | note |
+| `passage-check-failed` | The check itself failed: the index is stale, cannot be read, or was written by hand and changed after it was sealed. Nothing is known about the address, so it is never a pass | error, in a draft too |
 
 The site marks "our translation" once per statement, as the PRD words it. The review sheet marks every citation of a group with `ourTranslation`, and lists a statement that rests only on such sources under "Needs your attention".
 

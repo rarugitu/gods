@@ -694,6 +694,63 @@ test("the sample passes in draft mode, with its findings file by file", async ()
   ]);
 });
 
+test("a passage index whose checker cannot be loaded fails the check", async () => {
+  // The root has a passage index, so its addresses are to be checked. If
+  // the checker cannot be made, they were not, and that is not a pass.
+  const root = mkdtempSync(join(tmpdir(), "content-check-test-"));
+  temporary.push(root);
+  cpSync(SAMPLE, root, { recursive: true });
+  mkdirSync(join(root, "sources", "passages"), { recursive: true });
+  writeFileSync(join(root, "sources", "passages", "schemes.json"), "{}");
+  const run = async (...more: string[]) => {
+    const out: string[] = [];
+    const err: string[] = [];
+    const code = await main(
+      ["--root", root, "--today", TODAY, ...more],
+      (line) => out.push(line),
+      (line) => err.push(line),
+      () => Promise.reject(new Error("the bridge is broken")),
+    );
+    return { code, out, err };
+  };
+  const text = await run();
+  assert.equal(text.code, 1);
+  assert.deepEqual(text.err, [
+    "error: the passage index could not be loaded, so the addresses of citations were not checked (the bridge is broken)",
+    "content check (draft mode): 11 files, 0 errors, 1 warning, 11 notes: FAILED",
+  ]);
+  const json = await run("--json");
+  assert.equal(json.code, 1);
+  assert.deepEqual(
+    (JSON.parse(json.out.join("\n")) as { failures: string[] }).failures,
+    [
+      "the passage index could not be loaded, so the addresses of citations were not checked (the bridge is broken)",
+    ],
+  );
+});
+
+test("a passage index that cannot be read fails every citation it was asked about", async () => {
+  // The real bridge on a root whose schemes file is not one: each address
+  // is an error of its own, in draft mode as well.
+  const root = mkdtempSync(join(tmpdir(), "content-check-test-"));
+  temporary.push(root);
+  cpSync(SAMPLE, root, { recursive: true });
+  mkdirSync(join(root, "sources", "passages"), { recursive: true });
+  writeFileSync(join(root, "sources", "passages", "schemes.json"), "{}");
+  const result = await run("--root", root, "--today", TODAY);
+  assert.equal(result.code, 1);
+  const failed = result.out.filter((line) =>
+    line.endsWith("[passage-check-failed]"),
+  );
+  assert.ok(failed.length > 0);
+  for (const line of failed) {
+    assert.match(
+      line,
+      /^ {2}error .*: the check against the passage index failed, so nothing is known about this address: .*schemes\.json: expected an object with "format": 1 \[passage-check-failed\]$/,
+    );
+  }
+});
+
 test("the sample fails in release mode: files are unwritten and unapproved", async () => {
   const result = await run("--root", SAMPLE, "--release", "--today", TODAY);
   assert.equal(result.code, 1);

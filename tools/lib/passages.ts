@@ -13,7 +13,13 @@ import { existsSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import { fileURLToPath } from "node:url";
 
-import { TEXT_NAME, VOLUME_ID_PATTERN, listVolumes } from "./library.ts";
+import {
+  TEXT_NAME,
+  VOLUME_ID_PATTERN,
+  listVolumes,
+  loadVolume,
+  sha256,
+} from "./library.ts";
 import { loadPlan, planVolumes } from "./plan.ts";
 
 export const PASSAGES_ROOT: string = fileURLToPath(
@@ -21,6 +27,9 @@ export const PASSAGES_ROOT: string = fileURLToPath(
 );
 export const SCHEMES_NAME = "schemes.json";
 export const INDEX_FOLDER = "index";
+/** The record of the indexes written by hand: volume → checksum of its file. */
+export const SEALS_NAME = "hand-indexes.json";
+export const SEALS_FORMAT = 1;
 export const SCHEMES_FORMAT = 1;
 export const INDEX_FORMAT = 1;
 
@@ -54,6 +63,11 @@ export interface PassagesOptions {
 export interface VolumeRef {
   id: string;
   sources: readonly string[];
+  /**
+   * Whether the scan has recognised text, as the fetch plan says. Only a
+   * volume with `none` can have an index written by hand.
+   */
+  text?: "recognised" | "none";
 }
 
 function rootOf(options: PassagesOptions | undefined): string {
@@ -463,6 +477,7 @@ export function knownVolumes(options?: PassagesOptions): readonly VolumeRef[] {
     planCache.volumes = planVolumes(loadPlan()).map((v) => ({
       id: v.id,
       sources: v.sources,
+      text: v.text,
     }));
   }
   return planCache.volumes;
@@ -472,6 +487,7 @@ export function knownVolumes(options?: PassagesOptions): readonly VolumeRef[] {
 export function clearPassagesCache(): void {
   schemesCache.clear();
   indexCache.clear();
+  sealsCache.clear();
   planCache.volumes = null;
 }
 
@@ -527,10 +543,40 @@ function fail(sourceId: string, text: string, reason: string): never {
   );
 }
 
+/**
+ * No number of an address has more digits than this. A longer one is a
+ * slip of the hand, and past sixteen digits it could not even be read back
+ * as it was written.
+ */
+export const MAX_DIGITS = 6;
+
+/**
+ * True for a headword in the one form an address and an index write it in:
+ * every word (between spaces and hyphens) opens with a capital letter and
+ * goes on in lower case: "Zeus", "Acca Laurentia". "ZEUS" and "zeus" are
+ * other spellings of that headword and are refused, so that a headword is
+ * compared letter for letter.
+ */
+export function isHeadword(text: string): boolean {
+  return /^\p{Lu}[\p{Ll}\p{M}'’.]*(?:[ -]\p{Lu}[\p{Ll}\p{M}'’.]*)*$/u.test(
+    text,
+  );
+}
+
 function pageValue(text: string): LevelValue | null {
-  if (/^[1-9][0-9]*$/.test(text)) return Number(text);
+  if (/^[1-9][0-9]*$/.test(text)) {
+    return text.length > MAX_DIGITS ? null : Number(text);
+  }
   if (text === text.toLowerCase() && fromRoman(text) !== null) return text;
   return null;
+}
+
+/**
+ * Order of two texts by their code units: the same on every machine,
+ * whatever its locale.
+ */
+export function compareText(a: string, b: string): number {
+  return a < b ? -1 : a > b ? 1 : 0;
 }
 
 /** Order of two values of one level; throws if they cannot be compared. */
@@ -539,7 +585,7 @@ function compareValues(a: LevelValue, b: LevelValue): number {
   if (typeof a === "string" && typeof b === "string") {
     const [ra, rb] = [fromRoman(a), fromRoman(b)];
     if (ra !== null && rb !== null) return ra - rb;
-    return a.localeCompare(b);
+    return compareText(a, b);
   }
   throw new PassagesError(
     "an arabic and a roman page number cannot be compared",
@@ -567,6 +613,9 @@ export function compareLevels(
 function numberValue(token: string, level: LevelDef): number | string {
   if (!/^(?:0|[1-9][0-9]*)$/.test(token)) {
     return `"${token}" is not a whole number without leading zeros`;
+  }
+  if (token.length > MAX_DIGITS) {
+    return `"${token}" is too long for a ${level.name}: a number of an address has at most ${MAX_DIGITS} digits`;
   }
   const value = Number(token);
   const min = level.min ?? 1;
@@ -601,13 +650,21 @@ function parseLocator(
   const levels = work.levels;
   const last = levels[levels.length - 1];
   if (last === undefined) return "the work has no levels";
-  if (text.includes("-") && !SLUG.test(text) && last.type !== "entry") {
+  // "26-30" has the form of a part id, and is still a range with a hyphen.
+  if (
+    text.includes("-") &&
+    (!SLUG.test(text) || /^[0-9.]+-[0-9.]+$/.test(text)) &&
+    last.type !== "entry"
+  ) {
     return `a range is written with an en dash (${RANGE_SIGN}), not a hyphen`;
   }
 
   if (last.type === "entry") {
     if (!/^\p{L}[\p{L}\p{M}'’. -]*$/u.test(text) || text !== text.trim()) {
       return "a headword is made of letters, spaces, hyphens, apostrophes and full stops";
+    }
+    if (!isHeadword(text)) {
+      return `a headword is written with a capital first letter in every word and the rest in lower case ("Zeus", "Acca Laurentia"), as the index writes it${text.includes(" ") && text.split(" ")[0] === work.id ? `; the work ("${work.id}") is not named in the address` : ""}`;
     }
     return { start: [text], end: null };
   }
@@ -1220,11 +1277,84 @@ export function indexPath(volumeId: string, options?: PassagesOptions): string {
 }
 
 const indexCache = new Map<string, VolumeIndex | null>();
+const sealsCache = new Map<string, Record<string, string>>();
+
+export function sealsPath(options?: PassagesOptions): string {
+  return join(rootOf(options), SEALS_NAME);
+}
+
+/**
+ * The seals of the indexes written by hand: volume → checksum of the index
+ * file as it was when a person last vouched for it (`passages.ts seal`).
+ * Empty when the folder has no record.
+ */
+export function loadSeals(options?: PassagesOptions): Record<string, string> {
+  const path = sealsPath(options);
+  const cached = sealsCache.get(path);
+  if (cached !== undefined) return cached;
+  let seals: Record<string, string> = {};
+  if (existsSync(path)) {
+    const value = readJson(path);
+    if (
+      !isRecord(value) ||
+      value["format"] !== SEALS_FORMAT ||
+      !stringMap(value["sealed"]) ||
+      !Object.entries(value["sealed"]).every(
+        ([id, sum]) => VOLUME_ID_PATTERN.test(id) && /^[0-9a-f]{64}$/.test(sum),
+      )
+    ) {
+      throw new PassagesError(
+        `${path}: expected {"format": ${SEALS_FORMAT}, "sealed": {volume: sha256 of its index file}}`,
+      );
+    }
+    seals = value["sealed"];
+  }
+  sealsCache.set(path, seals);
+  return seals;
+}
+
+/** The checksum a seal records: of the index file, byte for byte. */
+export function sealOf(indexFile: string): string {
+  return sha256(indexFile);
+}
+
+/**
+ * Why an index marked as written by hand (`"text": null`) cannot be relied
+ * on, or null if it can: the volume must be one without recognised text, and
+ * the file must be the one that was sealed.
+ */
+export function handIndexFault(
+  volumeId: string,
+  indexFile: string,
+  options?: PassagesOptions,
+): string | null {
+  const library =
+    options?.libraryRoot === undefined
+      ? undefined
+      : { root: options.libraryRoot };
+  const planned = knownVolumes(options).find((v) => v.id === volumeId);
+  if (
+    planned?.text === "recognised" ||
+    listVolumes(library).some((v) => v.id === volumeId)
+  ) {
+    return `the index is marked as written by hand ("text": null), but the volume has recognised text: an index is written by hand only for a volume that the fetch plan lists with "text": "none"; this one needs a profile and an index built from its stored text`;
+  }
+  const seal = loadSeals(options)[volumeId];
+  const command = `node tools/sources/passages.ts seal ${volumeId}`;
+  if (seal === undefined) {
+    return `the index is written by hand and has no seal in ${SEALS_NAME}: after checking it against the page images, record it with "${command}"`;
+  }
+  if (seal !== sealOf(indexFile)) {
+    return `the index written by hand is not the file that was sealed in ${SEALS_NAME}: it was edited afterwards. If the edit was made from the page images, record it with "${command}"; if not, restore the file`;
+  }
+  return null;
+}
 
 /**
  * Reads the page index of a volume; null if the volume has none. Throws if
  * the index was built from another text than the one in the library (it is
- * stale: build it again).
+ * stale: build it again), or if it is written by hand and is not the file
+ * that was sealed.
  */
 export function loadIndex(
   volumeId: string,
@@ -1236,7 +1366,17 @@ export function loadIndex(
   if (cached !== undefined) return cached;
   let index: VolumeIndex | null = null;
   if (VOLUME_ID_PATTERN.test(volumeId) && existsSync(path)) {
-    index = parseIndex(readJson(path), path);
+    let file: string;
+    let value: unknown;
+    try {
+      file = readFileSync(path, "utf8");
+      value = JSON.parse(file);
+    } catch (error) {
+      throw new PassagesError(
+        `${path}: cannot be read as JSON (${String(error)})`,
+      );
+    }
+    index = parseIndex(value, path);
     if (index.volume !== volumeId) {
       throw new PassagesError(
         `${path}: the index is of volume "${index.volume}"`,
@@ -1248,7 +1388,6 @@ export function loadIndex(
         : { root: options.libraryRoot };
     const stored = listVolumes(library).find((v) => v.id === volumeId);
     const sha = stored?.files[TEXT_NAME]?.sha256;
-    // An index written by hand ("text": null) does not depend on the text.
     if (
       stored !== undefined &&
       index.text !== null &&
@@ -1257,6 +1396,12 @@ export function loadIndex(
       throw new PassagesError(
         `${path}: the index is stale: it was not built from the ${TEXT_NAME} that is in the library now (run "node tools/sources/passages.ts build ${volumeId}")`,
       );
+    }
+    // An index written by hand ("text": null) does not depend on a text, so
+    // nothing can rebuild it: it is held to its seal instead.
+    if (index.text === null) {
+      const fault = handIndexFault(volumeId, file, options);
+      if (fault !== null) throw new PassagesError(`${path}: ${fault}`);
     }
   }
   indexCache.set(key, index);
@@ -1403,9 +1548,11 @@ function placesInVolume(
       ...(translator === undefined ? {} : { translator }),
     });
     if (work.levels[0]?.type === "entry") {
-      const wanted = String(item.start[0] ?? "").toLowerCase();
+      // Letter for letter: an address and an index write a headword in one
+      // form (`isHeadword`), so another spelling is another headword.
+      const wanted = String(item.start[0] ?? "");
       for (const [headword, pages] of Object.entries(part.entries ?? {})) {
-        if (headword.toLowerCase() !== wanted) continue;
+        if (headword !== wanted) continue;
         for (const page of pages) places.push(place(page, headword, false));
       }
       continue;
@@ -1413,6 +1560,11 @@ function placesInVolume(
     const depth = work.levels.length - (part.division?.length ?? 0);
     const start = item.start;
     const end = item.end ?? item.start;
+    // The spans of a text part are numbers. A roman page number ("p. xiv")
+    // is none of them: the part has no such page.
+    if (![...start, ...end].every((value) => typeof value === "number")) {
+      continue;
+    }
     for (const span of part.spans ?? []) {
       const range = levelsOfSpan(part, span, depth);
       const page = span[0];
@@ -1580,12 +1732,27 @@ function lookupOf(address: Address, options?: PassagesOptions): Lookup {
   };
 }
 
+/** A resolution, and what the breaks in the printed numbering mean for it. */
+interface Detailed {
+  resolution: Resolution;
+  breaks: string[];
+}
+
 function resolveAddress(
   address: Address,
   onlyVolume: string | null,
   widen: boolean,
   options?: PassagesOptions,
 ): Resolution {
+  return resolveDetailed(address, onlyVolume, widen, options).resolution;
+}
+
+function resolveDetailed(
+  address: Address,
+  onlyVolume: string | null,
+  widen: boolean,
+  options?: PassagesOptions,
+): Detailed {
   const top = schemeOf(address.source, options);
   const { scheme, side, volumes } = lookupOf(address, options);
   const notIndexed = new Set<string>();
@@ -1639,9 +1806,12 @@ function resolveAddress(
           : `not found: the indexed volumes of ${scheme.source} (${volumes.join(", ") || "none"}) do not hold ${what}`;
     }
   }
-  if (breaks.length > 0)
-    message = `${message}; ${[...new Set(breaks)].join("; ")}`;
-  return { status, items, notIndexed: missingVolumes, message };
+  const notes = [...new Set(breaks)];
+  if (notes.length > 0) message = `${message}; ${notes.join("; ")}`;
+  return {
+    resolution: { status, items, notIndexed: missingVolumes, message },
+    breaks: notes,
+  };
 }
 
 /**
@@ -1796,32 +1966,56 @@ export interface Citation {
   passage: string;
   /** The volume the citation points to. */
   volume: string;
-  /** The scan page the citation points to. */
+  /** The scan page the question is about. */
   page: number;
+  /**
+   * Every scan page the citation names, when it names several; `page` is
+   * one of them. Default: `page` alone. Each item of a list of passages must
+   * sit on at least one of these pages.
+   */
+  pages?: readonly number[];
 }
 
 export interface CitationCheck {
   /**
-   * `ok`: the passage sits on that page. `mismatch`: it does not; the message
-   * says where it is. `invalid`: the passage is not a valid address of the
-   * source. `unchecked`: the volume has no page index.
+   * - `ok`: the passage sits on that page, every item of a list sits on one
+   *   of the cited pages, and both ends of every range exist. With
+   *   `approximate` the answer is weaker than it looks.
+   * - `mismatch`: it does not; the message says what is wrong and where the
+   *   passage is, if it is anywhere.
+   * - `invalid`: the passage is not a valid address of the source.
+   * - `unchecked`: the volume has no page index, so nothing can be said.
+   * - `unlisted`: a dictionary headword that an index of only some entries
+   *   does not list, and that the stored text of the page does not show
+   *   either: it may be right or misspelt, and only the page can tell.
+   *
+   * Only `ok` without `approximate` is a pass.
    */
-  status: "ok" | "mismatch" | "invalid" | "unchecked";
+  status: "ok" | "mismatch" | "invalid" | "unchecked" | "unlisted";
   message: string;
-  /** With `ok`: the page's range is an estimate, so the check is weaker. */
+  /** With `ok`: the index cannot be exact here; `doubts` says why. */
   approximate?: boolean;
+  /**
+   * With `approximate`: each doubt in words (the numbers of the page are an
+   * estimate, the printed numbering breaks, the index does not see the
+   * passage itself).
+   */
+  doubts?: string[];
   /** With `mismatch`: where the passage is, if it was found. */
   places?: Place[];
 }
 
 function describePlaces(places: Place[]): string {
-  const byVolume = new Map<string, Place[]>();
+  // A page that two parts share (one ends on it, the next begins) is one page.
+  const byVolume = new Map<string, Map<number, Place>>();
   for (const place of places) {
-    byVolume.set(place.volume, [...(byVolume.get(place.volume) ?? []), place]);
+    const pages = byVolume.get(place.volume) ?? new Map<number, Place>();
+    if (!pages.has(place.page)) pages.set(place.page, place);
+    byVolume.set(place.volume, pages);
   }
   return [...byVolume]
     .map(([volume, list]) => {
-      const pages = list.map(
+      const pages = [...list.values()].map(
         (p) =>
           `${p.page}${p.printed === null ? "" : ` (printed ${p.printed})`}`,
       );
@@ -1830,21 +2024,210 @@ function describePlaces(places: Place[]): string {
     .join(" and ");
 }
 
+interface PartOfWork {
+  index: VolumeIndex;
+  part: IndexPart;
+  /** The levels of the address below the part's division. */
+  depth: number;
+}
+
+/**
+ * The text parts of the indexed volumes that belong to the division of a
+ * passage (its book, where the parts are books): the parts `placesInVolume`
+ * looks into for it.
+ */
+function partsOfDivision(
+  lookup: Lookup,
+  item: AddressItem,
+  point: readonly LevelValue[],
+  options?: PassagesOptions,
+): PartOfWork[] {
+  const { scheme, side } = lookup;
+  const work = workOfItem(worksOf(scheme, options), item, scheme.source);
+  const wantedWork = scheme.works.length === 1 ? undefined : work.id;
+  const found: PartOfWork[] = [];
+  for (const volume of lookup.volumes) {
+    const index = loadIndex(volume, options);
+    if (index === null) continue;
+    for (const part of index.parts) {
+      if (part.kind !== "text" || part.source !== scheme.source) continue;
+      if ((part.side ?? "translation") !== side) continue;
+      if (part.work !== wantedWork) continue;
+      const division = part.division ?? [];
+      if (division.some((value, i) => point[i] !== value)) continue;
+      found.push({ index, part, depth: work.levels.length - division.length });
+    }
+  }
+  return found;
+}
+
+/**
+ * Where the index ends the division of a passage, in words: the last
+ * passage it holds of that book, poem or work. Null if it holds none.
+ */
+function endOfDivision(
+  lookup: Lookup,
+  item: AddressItem,
+  point: readonly LevelValue[],
+  options?: PassagesOptions,
+): string | null {
+  const { scheme } = lookup;
+  const work = workOfItem(worksOf(scheme, options), item, scheme.source);
+  let last: { to: number[]; page: number; found: PartOfWork } | null = null;
+  for (const found of partsOfDivision(lookup, item, point, options)) {
+    for (const span of found.part.spans ?? []) {
+      const range = levelsOfSpan(found.part, span, found.depth);
+      const page = span[0];
+      if (range === null || page === undefined) continue;
+      if (last === null || compareLevels(range[1], last.to) > 0) {
+        last = { to: range[1], page, found };
+      }
+    }
+  }
+  if (last === null) return null;
+  const division = last.found.part.division ?? [];
+  const level = work.levels[division.length - 1];
+  const what =
+    level === undefined
+      ? nameIn(work.names, "en")
+      : `${level.name} ${division.join(".")}`;
+  return `in the index, ${what} ends at ${holdsText(scheme, last.found.part, last.to, last.to, options)} (scan page ${last.page} of ${last.found.index.volume})`;
+}
+
+/**
+ * The doubt about a passage that the index places but does not see. A page
+ * is indexed by its first and last passage. Where a passage has two levels
+ * below the part (chapter and section) and a page runs from one chapter into
+ * the next, the index does not know where the first chapter ends: section 99
+ * of it lies "inside" the page as well as section 3. The passage is seen if
+ * some page starts or ends with that section of that chapter, or a later
+ * one. Null if it is seen, or if the index does not place it at all.
+ */
+function unseenDoubt(
+  lookup: Lookup,
+  item: AddressItem,
+  point: readonly LevelValue[],
+  text: string,
+  options?: PassagesOptions,
+): string | null {
+  const { scheme } = lookup;
+  const work = workOfItem(worksOf(scheme, options), item, scheme.source);
+  const lastLevel = work.levels[work.levels.length - 1];
+  const upperLevel = work.levels[work.levels.length - 2];
+  if (lastLevel?.type !== "number" || upperLevel === undefined) return null;
+  if (!point.every((value) => typeof value === "number")) return null;
+  const numbers = point as readonly number[];
+  const wanted = numbers[numbers.length - 1] ?? 0;
+  const order = (a: readonly number[], b: readonly number[]): number =>
+    compareLevels([...a], [...b]);
+  let seen: number | null = null;
+  let inside: { page: number; volume: string; holds: string } | null = null;
+  let known = false;
+  for (const { index, part, depth } of partsOfDivision(
+    lookup,
+    item,
+    point,
+    options,
+  )) {
+    if (depth < 2) return null;
+    const rest = numbers.slice(numbers.length - depth);
+    const upper = rest.slice(0, -1);
+    for (const span of part.spans ?? []) {
+      const page = span[0];
+      if (span.length !== 1 + 2 * depth || page === undefined) continue;
+      const from = span.slice(1, 1 + depth);
+      const to = span.slice(1 + depth);
+      for (const end of [from, to]) {
+        if (order(end.slice(0, -1), upper) !== 0) continue;
+        const number = end[end.length - 1] ?? 0;
+        if (seen === null || number > seen) seen = number;
+      }
+      if (order(from, rest) <= 0 && order(rest, to) <= 0) {
+        inside ??= {
+          page,
+          volume: index.volume,
+          holds: holdsText(
+            scheme,
+            part,
+            [...numbers.slice(0, -depth), ...from],
+            [...numbers.slice(0, -depth), ...to],
+            options,
+          ),
+        };
+        // The first section of a chapter that the page reaches is there.
+        if (depth === 2 && wanted === (lastLevel.min ?? 1)) known = true;
+      }
+    }
+  }
+  if (inside === null || known || (seen !== null && seen >= wanted)) {
+    return null;
+  }
+  const upperText = numbers.slice(0, -1).join(".");
+  return `the index cannot tell whether ${text} exists: it lies inside the range of scan page ${inside.page} of ${inside.volume} (${inside.holds}), but ${seen === null ? `the index has seen no ${lastLevel.name} of ${upperLevel.name} ${upperText}` : `the last ${lastLevel.name} of ${upperLevel.name} ${upperText} that the index has seen is ${seen}`}; confirm it on the page`;
+}
+
+/**
+ * True if the stored text of a scan page shows a headword as a dictionary
+ * prints it: in capitals at the start of a line (the opening of the entry,
+ * or the running head of a column), with or without the marks of the stress
+ * ("DEME'TER"). False also when the volume has no stored text.
+ */
+function pageShowsHeadword(
+  volume: string,
+  page: number,
+  headword: string,
+  options?: PassagesOptions,
+): boolean {
+  const library =
+    options?.libraryRoot === undefined
+      ? undefined
+      : { root: options.libraryRoot };
+  if (!listVolumes(library).some((v) => v.id === volume)) return false;
+  const stored = loadVolume(volume, library).pages.find(
+    (p) => p.index === page,
+  );
+  if (stored === undefined) return false;
+  const capitals = [...headword.toUpperCase()]
+    .map((sign) =>
+      sign === " " || sign === "-"
+        ? "[ -]"
+        : /\p{L}/u.test(sign)
+          ? `${sign}['’]?`
+          : sign.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"),
+    )
+    .join("");
+  const opens = new RegExp(`^[^\\p{L}]{0,6}${capitals}(?![\\p{L}'’])`, "u");
+  return stored.text.split("\n").some((line) => opens.test(line.trim()));
+}
+
 /**
  * Checks that a cited passage sits on the cited scan page of the cited
  * volume. A citation whose volume has no index yet cannot be checked, and
  * the answer says so.
+ *
+ * What `ok` takes:
+ * - the page holds part of the passage;
+ * - every item of a list of passages exists in the volume and sits on at
+ *   least one of the cited pages (`pages`; by default the one page);
+ * - both ends of every range exist: "1.600–9999" is not a passage of a book
+ *   of 611 lines.
+ * Where the index cannot be exact, the answer is `ok` with `approximate`
+ * and the doubts in words; it is never a plain `ok`.
  */
 export function checkCitation(
   citation: Citation,
   options?: PassagesOptions,
 ): CitationCheck {
   const { source, passage, volume, page } = citation;
+  const cited = [...new Set([page, ...(citation.pages ?? [])])].sort(
+    (a, b) => a - b,
+  );
   const parsed = tryParseAddress(source, passage, options);
   if (!parsed.ok) return { status: "invalid", message: parsed.message };
   const address = parsed.address;
   const top = schemeOf(source, options);
-  const { scheme, volumes } = lookupOf(address, options);
+  const lookup = lookupOf(address, options);
+  const { scheme, volumes } = lookup;
   const serving =
     top.worksFrom === "volumes"
       ? address.items.map((i) => i.work ?? "")
@@ -1877,55 +2260,175 @@ export function checkCitation(
       message: `${volume} has no scan page ${page} (it has pages 0 to ${index.pageCount - 1})`,
     };
   }
-  const here = resolveAddress(address, volume, true, options);
-  const places = here.items.flatMap((i) => i.places);
-  const hit = places.find((p) => p.page === page);
-  if (hit !== undefined) {
-    const exact = resolveAddress(address, volume, false, options)
-      .items.flatMap((i) => i.places)
-      .some((p) => p.page === page);
-    if (!hit.approximate && exact) return { status: "ok", message: "ok" };
-    return {
-      status: "ok",
-      message: `ok, but the line numbers of scan page ${page} of ${volume} are an estimate: look at the page`,
-      approximate: true,
-    };
-  }
-  const info = addressesOnPage(volume, page, options);
-  const holds =
-    info?.addresses
-      .map((a) => `${a.source} ${a.address}`)
-      .join(LIST_SEPARATOR) ?? "";
-  const pageHolds =
-    holds === "" ? "which holds no indexed text" : `which holds ${holds}`;
-  if (places.length > 0) {
+
+  // Each item is looked up by itself, so that one item that is found does
+  // not stand in for another that is not.
+  const several = address.items.length > 1;
+  const via = address.via === undefined ? "" : `${address.via} `;
+  const alone = (item: AddressItem): Address => ({ ...address, items: [item] });
+  const textOf = (item: AddressItem): string =>
+    `${via}${itemText(scheme, item, options)}`;
+  /** How a message names an item: the whole passage, when it is the only one. */
+  const nameOf = (item: AddressItem): string =>
+    several
+      ? `${source} ${textOf(item)} (of "${passage}")`
+      : `${source} ${passage}`;
+  const pageHolds = (): string => {
+    const holds =
+      addressesOnPage(volume, page, options)
+        ?.addresses.map((a) => `${a.source} ${a.address}`)
+        .join(LIST_SEPARATOR) ?? "";
+    return holds === ""
+      ? "which holds no indexed text"
+      : `which holds ${holds}`;
+  };
+  const doubts: string[] = [];
+  const doubt = (text: string): void => {
+    if (!doubts.includes(text)) doubts.push(text);
+  };
+
+  const found: { item: AddressItem; places: Place[] }[] = [];
+  for (const item of address.items) {
+    const here = resolveDetailed(alone(item), volume, true, options);
+    const places = here.resolution.items.flatMap((i) => i.places);
+    for (const note of here.breaks) doubt(note);
+    if (places.length > 0) {
+      found.push({ item, places });
+      continue;
+    }
+    const everywhere = resolveAddress(alone(item), null, false, options);
+    const elsewhere = everywhere.items.flatMap((i) => i.places);
+    if (elsewhere.length > 0) {
+      return {
+        status: "mismatch",
+        message: `${nameOf(item)} sits on ${describePlaces(elsewhere)}, not in ${volume}`,
+        places: elsewhere,
+      };
+    }
+    const part = index.parts.find(
+      (p) =>
+        p.kind === "text" && p.source === scheme.source && p.partial === true,
+    );
+    if (part !== undefined) {
+      // The index lists only some entries, so it cannot call a headword
+      // wrong. The stored text of the page can still bear it out.
+      const headword = String(item.start[0] ?? "");
+      if (pageShowsHeadword(volume, page, headword, options)) {
+        doubt(
+          `the index of ${volume} lists only some entries, and "${headword}" is not among them: the stored text of scan page ${page} has a line that opens with that headword, which is one reading and not the index`,
+        );
+        found.push({
+          item,
+          places: [
+            {
+              volume,
+              page,
+              printed: printedOf(index, page),
+              part: part.id,
+              holds: headword,
+              approximate: false,
+            },
+          ],
+        });
+        continue;
+      }
+      return {
+        status: "unlisted",
+        message: `cannot be checked: the index of ${volume} lists only some entries, and "${headword}" is not among them; no line of the stored text of scan page ${page} opens with that headword either. Confirm the spelling of the headword and the page on the page image`,
+      };
+    }
     return {
       status: "mismatch",
-      message: `${source} ${passage} sits on ${describePlaces(places)}, not on scan page ${page}, ${pageHolds}`,
+      message: `${nameOf(item)} was not found in ${volume}: ${everywhere.status === "not-found" ? everywhere.message : `the index of ${volume} holds no such passage`}; scan page ${page} is a page ${pageHolds()}`,
+    };
+  }
+
+  // Both ends of a range must be passages: the index knows the last number
+  // of a book, and "1.600–9999" does not end inside it.
+  for (const { item } of found) {
+    if (item.part !== undefined) continue;
+    const ends: [string, LevelValue[]][] =
+      item.end === null
+        ? [["passage", item.start]]
+        : [
+            ["start", item.start],
+            ["end", item.end],
+          ];
+    for (const [which, point] of ends) {
+      const single: AddressItem = { work: item.work, start: point, end: null };
+      const text = textOf(single);
+      if (item.end !== null) {
+        const wide = resolveDetailed(alone(single), null, true, options);
+        const places = wide.resolution.items.flatMap((i) => i.places);
+        if (places.length === 0) {
+          const open = wide.resolution.notIndexed;
+          if (open.length > 0) {
+            doubt(
+              `the ${which} of the range, ${text}, could not be looked up: it is in no indexed volume, and ${open.join(", ")} ${open.length === 1 ? "has" : "have"} no page index`,
+            );
+            continue;
+          }
+          const last =
+            top.worksFrom === "volumes"
+              ? null
+              : endOfDivision(lookup, single, point, options);
+          const why = [
+            ...(top.worksFrom === "volumes" &&
+            wide.resolution.status === "not-found"
+              ? [wide.resolution.message]
+              : []),
+            ...(last === null ? [] : [last]),
+            ...wide.breaks,
+          ];
+          return {
+            status: "mismatch",
+            message: `${nameOf(item)}: the range ${which === "start" ? "starts" : "ends"} at ${text}, which the index does not hold${why.length === 0 ? "" : `: ${why.join("; ")}`}`,
+          };
+        }
+        const exact = resolveAddress(alone(single), null, false, options);
+        if (exact.items.every((i) => i.places.length === 0)) {
+          doubt(
+            `the ${which} of the range, ${text}, is not in the index itself: it is within the margin of error of ${describePlaces(places)}, whose numbers are an estimate`,
+          );
+        }
+      }
+      if (top.worksFrom !== "volumes") {
+        const unseen = unseenDoubt(lookup, single, point, text, options);
+        if (unseen !== null) doubt(unseen);
+      }
+    }
+  }
+
+  const all = found.flatMap((f) => f.places);
+  const hits = all.filter((p) => p.page === page);
+  if (hits.length === 0) {
+    return {
+      status: "mismatch",
+      message: `${source} ${passage} sits on ${describePlaces(all)}, not on scan page ${page}, ${pageHolds()}`,
+      places: all,
+    };
+  }
+  for (const { item, places } of found) {
+    if (places.some((p) => cited.includes(p.page))) continue;
+    return {
+      status: "mismatch",
+      message: `${nameOf(item)} sits on ${describePlaces(places)}, not on the cited scan page${cited.length === 1 ? "" : "s"} ${cited.join(", ")}`,
       places,
     };
   }
-  const everywhere = resolveAddress(address, null, false, options);
-  const elsewhere = everywhere.items.flatMap((i) => i.places);
-  if (elsewhere.length > 0) {
-    return {
-      status: "mismatch",
-      message: `${source} ${passage} sits on ${describePlaces(elsewhere)}, not in ${volume}`,
-      places: elsewhere,
-    };
+
+  // A hit on a page whose numbers are an estimate, or one that only the
+  // margin of error of such a page allows.
+  if (hits.some((p) => p.approximate)) {
+    doubts.unshift(
+      `the line numbers of scan page ${page} of ${volume} are an estimate: look at the page`,
+    );
   }
-  const entryPartial = index.parts.some(
-    (p) =>
-      p.kind === "text" && p.source === scheme.source && p.partial === true,
-  );
-  if (entryPartial) {
-    return {
-      status: "unchecked",
-      message: `cannot be checked: the index of ${volume} lists only some entries, and "${passage}" is not among them`,
-    };
-  }
+  if (doubts.length === 0) return { status: "ok", message: "ok" };
   return {
-    status: "mismatch",
-    message: `${source} ${passage} was not found in ${volume}: ${everywhere.status === "not-found" ? everywhere.message : `the index of ${volume} holds no such passage`}; scan page ${page} is a page ${pageHolds}`,
+    status: "ok",
+    message: `ok, but ${doubts.join("; ")}`,
+    approximate: true,
+    doubts,
   };
 }
