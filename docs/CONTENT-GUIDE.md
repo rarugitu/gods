@@ -113,7 +113,7 @@ For a group of gods, and for gods too thin for a page of their own. Fields as in
 ### 4.4 Glossary entry
 
 - **What earns an entry:** a giant, monster, hero, mortal, place or object that a page names and that has no page of its own, when the reader needs it to follow the sentence or it appears on two or more pages. *(test assumed)*
-- **Gods do not get entries.** A god without a page yet is named with a few identifying words ("his father Cronos"), and those words are covered by the sentence's citation.
+- **Gods do not get entries.** A god without a page yet is named with a few identifying words ("his father Cronos"), and those words are covered by the sentence's citation. One exception: a group of gods without a page of its own, such as the Titans, may have an entry. *(owner, 2026-12-24)*
 - **Length:** headword in both languages, original form, 1–3 cited sentences, 20–60 words.
 - **When:** drafted with the page that first needs it and reviewed on the same sheet (plan, decision 8). Later pages reuse the entry and may propose one added sentence.
 

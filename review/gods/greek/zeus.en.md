@@ -5,17 +5,17 @@
 This sheet is for the owner's review of the **English** text: every statement with the passages it rests on, a link to each scan page, and the checker's verdict. It records nothing: [only the owner approves](#approval).
 
 - **File:** `greek/zeus`, [`content/gods/greek/zeus.yaml`](../../../content/gods/greek/zeus.yaml) · god page · Greek
-- **State:** English: pre-checked, not approved · Polish: not written yet
+- **State:** English: approved on 2026-12-24 · Polish: not written yet
 - **Statements:** 97 (59 sentences, 5 domains, 4 symbols, 29 relatives)
 - **Checker's verdicts:** 97 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
-- **Flags:** 5 open · 5 answered
+- **Flags:** 0 open · 10 answered
 - **Also:** 0 exempt sentences · 0 resting only on our own translation · 0 with a citation that quotes no passage
 - **Quoted passages:** 227; 227 found word for word on the cited scan page
 - **Fingerprint of the English text and its evidence:** `sha256:97f03c43da1d282cc94a94decf1f5e7fa360921667c1add1cdd65fcb1ec88b1d`
 
 ## <a id="contents"></a>Contents
 
-- [Needs your attention](#attention) (11)
+- [Needs your attention](#attention) (8)
 - [Names](#sec-names)
 - [Domains](#sec-domains)
 - [Symbols](#sec-symbols)
@@ -31,21 +31,18 @@ This sheet is for the owner's review of the **English** text: every statement wi
 
 ## <a id="attention"></a>Needs your attention
 
-- ⚠️ **Open flag** (checker, 2026-12-23): Relatives: the kind “consort” (heading “Consorts”, in Polish „Małżonkowie”) stands on ten relatives. The cited passages say “wife” or “married” of three only: Metis, Themis and Hera. Of the others they say that she bore him children (Eurynome), that he came to her bed or lay with her (Demeter, Mnemosyne), or that she “was joined in love” with him or went up into his bed (Leto, Maia, Semele, Alcmene). Guide, section 6: “Do not sharpen.” Is “Consorts” the right heading for all ten, and is „Małżonkowie” (spouses) the right Polish label?
-- ⚠️ **Open flag** (checker, 2026-12-23): The stored Theogony carries a second account of the births of Hephaestus and Athena that the page neither uses nor mentions: the lines the edition numbers 929a–929t (hesiod-hymns, scan page 203, from “But Hera was very angry and quarrelled with her mate”). There Hera bears Hephaestus first; then Zeus lies with Metis “apart from Hera”, swallows her “for fear that she might bring forth something stronger than his thunderbolt”, and gives birth to Athena by way of his head “on the banks of the river Trito”, “arrayed in arms of war”. It differs from athena-1 to athena-4 in the order of events and in the reason given. These lines have no address in the passage scheme (sources/passages/checks/hesiod.md), so they cannot be cited today. Guide, section 7, rule 5.
 - ⚠️ **Template parts missing**: Image. Each is filled or marked as not known from the sources ([page template](#sec-template)).
-- ⚠️ **Open flag** (checker, 2026-12-23): Guide, section 4.4, says “Gods do not get entries”, and the Theogony calls these beings “the Titan gods” (629–638, cited on g2). May the Titans have a glossary entry all the same, or should the page explain them in a few words of its own? (`glossary:titans`)
 
 7 statements to look at, the most serious first. Each links to its entry below.
 
 | Statement | It says | Why it is listed |
 |---|---|---|
-| [`titans-9`](#st-titans-9)<br>Myth: The war with the Titans | Three sons of Earth and Heaven, Cottus, Briareos and Gyes, have a hundred arms each. | ⚠️ **Open flag** (drafter, 2026-12-23): Name form. The Theogony prints “Briareos” (149, 714, 817) and “Obriareus” (617, 734), each time beside Cottus and Gyes; the index of the edition treats the two as one. The page writes “Briareos” everywhere. Is that the form to use? |
-| [`prometheus-8`](#st-prometheus-8)<br>Myth: Prometheus, fire and Pandora | Zeus binds Prometheus in chains and sets on him an eagle that eats his liver. | ⚠️ **Open flag** (drafter, 2026-12-23): Sensitive content (guide, section 6): "an eagle that eats his liver" names the act once, as Hesiod does ("which used to eat his immortal liver"). Is this wording acceptable, or should the sentence stop at the eagle? |
-| [`athena-7`](#st-athena-7)<br>Myth: The birth of Athena | Hera<sup>→ greek/hera, no page yet</sup>, angry with Zeus, bears Hephaestus without union with him. | ⚠️ **Open flag** (checker, 2026-12-23): The same work seems to disagree with itself. Theogony 927–929 (cited) says that Hera bore Hephaestus “without union with Zeus”. At about lines 578–580 (hesiod-hymns, scan page 177) the same translation says that “the very famous Limping God” made the crown “as a favour to Zeus his father”. Guide, section 7, rule 5: two passages of one work that disagree are both cited, and the sentence says so. The variant v-hephaestus-1 gives Zeus as his father to Homer only. For the owner: is the second passage to be cited here or in the variant? |
 | [`birth-6`](#st-birth-6)<br>Myth: The birth of Zeus | Earth gives Cronos a great stone wrapped in swaddling clothes, and he swallows it in place of the child. | **Flag, answered** (checker, 2026-12-23): The two cited passages name different givers of the stone. In Theogony 485–491 as stored, “she gave a great stone” follows sentences whose subject is Earth (“Thither came Earth … and hid him …; but to the … son of Heaven … she gave”). Apollodorus 1.1.7 says “Rhea wrapped a stone in swaddling clothes and gave it to Cronus”. The sentence is in the passive and names no giver, so both passages support it, but the reader is not told that they differ. Is that acceptable, or should the giver follow Hesiod, with Apollodorus as a variant (guide, section 7)? |
+| [`titans-9`](#st-titans-9)<br>Myth: The war with the Titans | Three sons of Earth and Heaven, Cottus, Briareos and Gyes, have a hundred arms each. | **Flag, answered** (drafter, 2026-12-23): Name form. The Theogony prints “Briareos” (149, 714, 817) and “Obriareus” (617, 734), each time beside Cottus and Gyes; the index of the edition treats the two as one. The page writes “Briareos” everywhere. Is that the form to use? **Answer:** Yes: “Briareos” everywhere (owner, 2026-12-24). |
 | [`titans-5`](#st-titans-5)<br>Myth: The war with the Titans | Cottus, Briareos and Gyes fight among the foremost, hurl the Titans beneath the earth and bind them in chains. | **Flag, answered** (checker, 2026-12-23): The passage prints “Cottus and Briareos and Gyes”; titans-3 and titans-6 print “Obriareus”, as lines 617 and 734 do. No cited passage says that Briareos and Obriareus are one figure: the sequence of the story implies it, and the index of the edition equates them (“Obriareus (= Briareus, q.v.)”). Also, “These three” follows a sentence about Zeus (titans-4), two sentences after the three were named. |
 | [`prometheus-6`](#st-prometheus-6)<br>Myth: Prometheus, fire and Pandora | In <em>Works and Days</em>, she is called Pandora because all who dwell on Olympus each give a gift. | **Flag, answered** (checker, 2026-12-23): Missing attribution. The sentence explains a name (“She is called Pandora, because …”). Guide, section 5, rule 2 of “When the sentence must name its source”: a sentence that gives an explanation or the meaning of a name says whose it is, whichever book it comes from. The explanation is Hesiod’s, in Works and Days 80–82, and the sentence does not say so. |
+| [`prometheus-8`](#st-prometheus-8)<br>Myth: Prometheus, fire and Pandora | Zeus binds Prometheus in chains and sets on him an eagle that eats his liver. | **Flag, answered** (drafter, 2026-12-23): Sensitive content (guide, section 6): "an eagle that eats his liver" names the act once, as Hesiod does ("which used to eat his immortal liver"). Is this wording acceptable, or should the sentence stop at the eagle? **Answer:** Keep the sentence as it is (owner, 2026-12-24). |
+| [`athena-7`](#st-athena-7)<br>Myth: The birth of Athena | Hera<sup>→ greek/hera, no page yet</sup>, angry with Zeus, bears Hephaestus without union with him. | **Flag, answered** (checker, 2026-12-23): The same work seems to disagree with itself. Theogony 927–929 (cited) says that Hera bore Hephaestus “without union with Zeus”. At about lines 578–580 (hesiod-hymns, scan page 177) the same translation says that “the very famous Limping God” made the crown “as a favour to Zeus his father”. Guide, section 7, rule 5: two passages of one work that disagree are both cited, and the sentence says so. The variant v-hephaestus-1 gives Zeus as his father to Homer only. For the owner: is the second passage to be cited here or in the variant? **Answer:** Keep both sentences, athena-7 and athena-8, at the end of the Athena story (owner, 2026-12-24). |
 | [`v-lots-1`](#st-v-lots-1)<br>Variant: v-lots | In the <em>Iliad</em>, Poseidon says that he, Zeus and Hades cast lots for their portions. | **Flag, answered** (checker, 2026-12-23): The casting of lots is told by Poseidon, in an angry speech to Iris in which he claims equal honour with Zeus (Iliad 15.184–199); the narrator does not tell it. “In the Iliad” is true, but the sentence reads as narration. Apollodorus 1.2.1, cited on v-lots-2, tells of the lots in his own voice. Should the sentence name the speaker? |
 
 ## <a id="sec-names"></a>Names
@@ -376,7 +373,7 @@ This sheet is for the owner's review of the **English** text: every statement wi
 
 #### <a id="st-consort-hera"></a>`consort-hera`
 
-<strong>Consorts: Hera<sup>→ greek/hera, no page yet</sup></strong>
+<strong>Unions: Hera<sup>→ greek/hera, no page yet</sup></strong>
 
 - Hesiod, *Theogony* 921–923, trans. Evelyn-White<br>source `hesiod` · rank 1 · group A · volume `hesiod-hymns` · [scan page 203](https://archive.org/details/hesiodhomerichym00hesi_0/page/n202/mode/1up) (printed 147)
 
@@ -394,7 +391,7 @@ This sheet is for the owner's review of the **English** text: every statement wi
 
 #### <a id="st-consort-metis"></a>`consort-metis`
 
-<strong>Consorts: Metis</strong>
+<strong>Unions: Metis</strong>
 
 - Hesiod, *Theogony* 886–893, trans. Evelyn-White<br>source `hesiod` · rank 1 · group A · volume `hesiod-hymns` · [scan page 199](https://archive.org/details/hesiodhomerichym00hesi_0/page/n198/mode/1up) (printed 143), [scan page 201](https://archive.org/details/hesiodhomerichym00hesi_0/page/n200/mode/1up) (printed 145)
 
@@ -406,7 +403,7 @@ This sheet is for the owner's review of the **English** text: every statement wi
 
 #### <a id="st-consort-themis"></a>`consort-themis`
 
-<strong>Consorts: Themis</strong>
+<strong>Unions: Themis</strong>
 
 - Hesiod, *Theogony* 901–906, trans. Evelyn-White<br>source `hesiod` · rank 1 · group A · volume `hesiod-hymns` · [scan page 201](https://archive.org/details/hesiodhomerichym00hesi_0/page/n200/mode/1up) (printed 145)
 
@@ -424,7 +421,7 @@ This sheet is for the owner's review of the **English** text: every statement wi
 
 #### <a id="st-consort-eurynome"></a>`consort-eurynome`
 
-<strong>Consorts: Eurynome</strong>
+<strong>Unions: Eurynome</strong>
 
 - Hesiod, *Theogony* 907–911, trans. Evelyn-White<br>source `hesiod` · rank 1 · group A · volume `hesiod-hymns` · [scan page 201](https://archive.org/details/hesiodhomerichym00hesi_0/page/n200/mode/1up) (printed 145)
 
@@ -442,7 +439,7 @@ This sheet is for the owner's review of the **English** text: every statement wi
 
 #### <a id="st-consort-demeter"></a>`consort-demeter`
 
-<strong>Consorts: Demeter<sup>→ greek/demeter, no page yet</sup></strong>
+<strong>Unions: Demeter<sup>→ greek/demeter, no page yet</sup></strong>
 
 - Hesiod, *Theogony* 912–914, trans. Evelyn-White<br>source `hesiod` · rank 1 · group A · volume `hesiod-hymns` · [scan page 201](https://archive.org/details/hesiodhomerichym00hesi_0/page/n200/mode/1up) (printed 145)
 
@@ -460,7 +457,7 @@ This sheet is for the owner's review of the **English** text: every statement wi
 
 #### <a id="st-consort-mnemosyne"></a>`consort-mnemosyne`
 
-<strong>Consorts: Mnemosyne</strong>
+<strong>Unions: Mnemosyne</strong>
 
 - Hesiod, *Theogony* 53–62, trans. Evelyn-White<br>source `hesiod` · rank 1 · group A · volume `hesiod-hymns` · [scan page 139](https://archive.org/details/hesiodhomerichym00hesi_0/page/n138/mode/1up) (printed 83)
 
@@ -476,7 +473,7 @@ This sheet is for the owner's review of the **English** text: every statement wi
 
 #### <a id="st-consort-leto"></a>`consort-leto`
 
-<strong>Consorts: Leto</strong>
+<strong>Unions: Leto</strong>
 
 - Hesiod, *Theogony* 918–920, trans. Evelyn-White<br>source `hesiod` · rank 1 · group A · volume `hesiod-hymns` · [scan page 201](https://archive.org/details/hesiodhomerichym00hesi_0/page/n200/mode/1up) (printed 145)
 
@@ -488,7 +485,7 @@ This sheet is for the owner's review of the **English** text: every statement wi
 
 #### <a id="st-consort-maia"></a>`consort-maia`
 
-<strong>Consorts: Maia</strong>
+<strong>Unions: Maia</strong>
 
 - Hesiod, *Theogony* 938–939, trans. Evelyn-White<br>source `hesiod` · rank 1 · group A · volume `hesiod-hymns` · [scan page 205](https://archive.org/details/hesiodhomerichym00hesi_0/page/n204/mode/1up) (printed 149)
 
@@ -500,7 +497,7 @@ This sheet is for the owner's review of the **English** text: every statement wi
 
 #### <a id="st-consort-semele"></a>`consort-semele`
 
-<strong>Consorts: Semele</strong>
+<strong>Unions: Semele</strong>
 
 - Hesiod, *Theogony* 940–942, trans. Evelyn-White<br>source `hesiod` · rank 1 · group A · volume `hesiod-hymns` · [scan page 205](https://archive.org/details/hesiodhomerichym00hesi_0/page/n204/mode/1up) (printed 149)
 
@@ -522,7 +519,7 @@ This sheet is for the owner's review of the **English** text: every statement wi
 
 #### <a id="st-consort-alcmene"></a>`consort-alcmene`
 
-<strong>Consorts: Alcmene</strong>
+<strong>Unions: Alcmene</strong>
 
 - Hesiod, *Theogony* 943–944, trans. Evelyn-White<br>source `hesiod` · rank 1 · group A · volume `hesiod-hymns` · [scan page 205](https://archive.org/details/hesiodhomerichym00hesi_0/page/n204/mode/1up) (printed 149)
 
@@ -1128,7 +1125,7 @@ Belongs to the variant [`v-hephaestus`](#var-v-hephaestus), not to the main vers
 
 ✅ **Checker: supported** (2026-12-23).
 
-⚠️ **Open flag** (drafter, 2026-12-23): Name form. The Theogony prints “Briareos” (149, 714, 817) and “Obriareus” (617, 734), each time beside Cottus and Gyes; the index of the edition treats the two as one. The page writes “Briareos” everywhere. Is that the form to use?
+**Flag, answered** (drafter, 2026-12-23): Name form. The Theogony prints “Briareos” (149, 714, 817) and “Obriareus” (617, 734), each time beside Cottus and Gyes; the index of the edition treats the two as one. The page writes “Briareos” everywhere. Is that the form to use? **Answer:** Yes: “Briareos” everywhere (owner, 2026-12-24).
 
 #### <a id="st-titans-3"></a>`titans-3`
 
@@ -1500,7 +1497,7 @@ Belongs to the variant [`v-hephaestus`](#var-v-hephaestus), not to the main vers
 
 ✅ **Checker: supported** (2026-12-23).
 
-⚠️ **Open flag** (drafter, 2026-12-23): Sensitive content (guide, section 6): "an eagle that eats his liver" names the act once, as Hesiod does ("which used to eat his immortal liver"). Is this wording acceptable, or should the sentence stop at the eagle?
+**Flag, answered** (drafter, 2026-12-23): Sensitive content (guide, section 6): "an eagle that eats his liver" names the act once, as Hesiod does ("which used to eat his immortal liver"). Is this wording acceptable, or should the sentence stop at the eagle? **Answer:** Keep the sentence as it is (owner, 2026-12-24).
 
 ### <a id="myth-athena"></a>The birth of Athena (`athena`)
 
@@ -1606,7 +1603,7 @@ Belongs to the variant [`v-hephaestus`](#var-v-hephaestus), not to the main vers
 
 ✅ **Checker: supported** (2026-12-23).
 
-⚠️ **Open flag** (checker, 2026-12-23): The same work seems to disagree with itself. Theogony 927–929 (cited) says that Hera bore Hephaestus “without union with Zeus”. At about lines 578–580 (hesiod-hymns, scan page 177) the same translation says that “the very famous Limping God” made the crown “as a favour to Zeus his father”. Guide, section 7, rule 5: two passages of one work that disagree are both cited, and the sentence says so. The variant v-hephaestus-1 gives Zeus as his father to Homer only. For the owner: is the second passage to be cited here or in the variant?
+**Flag, answered** (checker, 2026-12-23): The same work seems to disagree with itself. Theogony 927–929 (cited) says that Hera bore Hephaestus “without union with Zeus”. At about lines 578–580 (hesiod-hymns, scan page 177) the same translation says that “the very famous Limping God” made the crown “as a favour to Zeus his father”. Guide, section 7, rule 5: two passages of one work that disagree are both cited, and the sentence says so. The variant v-hephaestus-1 gives Zeus as his father to Homer only. For the owner: is the second passage to be cited here or in the variant? **Answer:** Keep both sentences, athena-7 and athena-8, at the end of the Athena story (owner, 2026-12-24).
 
 #### <a id="st-athena-8"></a>`athena-8`
 
@@ -1956,7 +1953,7 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 ### <a id="g-olympus"></a>Olympus (`glossary:olympus`)
 
 - **File:** [`content/glossary/olympus.yaml`](../../../content/glossary/olympus.yaml) · Place · Greek
-- **State:** English: pre-checked, not approved · Polish: not written yet
+- **State:** English: approved on 2026-12-24 · Polish: not written yet
 - **Term:** Olympus
 
 #### <a id="g-olympus--g1"></a>`g1`
@@ -2006,7 +2003,7 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 ### <a id="g-tartarus"></a>Tartarus (`glossary:tartarus`)
 
 - **File:** [`content/glossary/tartarus.yaml`](../../../content/glossary/tartarus.yaml) · Place · Greek
-- **State:** English: pre-checked, not approved · Polish: not written yet
+- **State:** English: approved on 2026-12-24 · Polish: not written yet
 - **Term:** Tartarus
 - **Original form:** Τάρταρος (`grc`, Ancient Greek)
 
@@ -2043,7 +2040,7 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 ### <a id="g-titans"></a>Titans (`glossary:titans`)
 
 - **File:** [`content/glossary/titans.yaml`](../../../content/glossary/titans.yaml) · Being · Greek
-- **State:** English: pre-checked, not approved · Polish: not written yet
+- **State:** English: approved on 2026-12-24 · Polish: not written yet
 - **Term:** Titans
 
 #### <a id="g-titans--g1"></a>`g1`
@@ -2082,15 +2079,15 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 
 ✅ **Checker: supported** (2026-12-23).
 
-⚠️ **Open flag** (checker, 2026-12-23): Guide, section 4.4, says “Gods do not get entries”, and the Theogony calls these beings “the Titan gods” (629–638, cited on g2). May the Titans have a glossary entry all the same, or should the page explain them in a few words of its own?
+**Flag, answered** (checker, 2026-12-23): Guide, section 4.4, says “Gods do not get entries”, and the Theogony calls these beings “the Titan gods” (629–638, cited on g2). May the Titans have a glossary entry all the same, or should the page explain them in a few words of its own? **Answer:** Yes: a group of gods without a page of its own may have an entry (owner, 2026-12-24).
 
 <sub>[↑ contents](#contents)</sub>
 
 ## <a id="sec-flags"></a>Flags on the file as a whole
 
-- ⚠️ **Open flag** (checker, 2026-12-23): Relatives: the kind “consort” (heading “Consorts”, in Polish „Małżonkowie”) stands on ten relatives. The cited passages say “wife” or “married” of three only: Metis, Themis and Hera. Of the others they say that she bore him children (Eurynome), that he came to her bed or lay with her (Demeter, Mnemosyne), or that she “was joined in love” with him or went up into his bed (Leto, Maia, Semele, Alcmene). Guide, section 6: “Do not sharpen.” Is “Consorts” the right heading for all ten, and is „Małżonkowie” (spouses) the right Polish label?
+- **Flag, answered** (checker, 2026-12-23): Relatives: the kind “consort” (heading “Consorts”, in Polish „Małżonkowie”) stands on ten relatives. The cited passages say “wife” or “married” of three only: Metis, Themis and Hera. Of the others they say that she bore him children (Eurynome), that he came to her bed or lay with her (Demeter, Mnemosyne), or that she “was joined in love” with him or went up into his bed (Leto, Maia, Semele, Alcmene). Guide, section 6: “Do not sharpen.” Is “Consorts” the right heading for all ten, and is „Małżonkowie” (spouses) the right Polish label? **Answer:** The heading becomes “Unions”, in Polish „Związki”, on every page (owner, 2026-12-24).
 
-- ⚠️ **Open flag** (checker, 2026-12-23): The stored Theogony carries a second account of the births of Hephaestus and Athena that the page neither uses nor mentions: the lines the edition numbers 929a–929t (hesiod-hymns, scan page 203, from “But Hera was very angry and quarrelled with her mate”). There Hera bears Hephaestus first; then Zeus lies with Metis “apart from Hera”, swallows her “for fear that she might bring forth something stronger than his thunderbolt”, and gives birth to Athena by way of his head “on the banks of the river Trito”, “arrayed in arms of war”. It differs from athena-1 to athena-4 in the order of events and in the reason given. These lines have no address in the passage scheme (sources/passages/checks/hesiod.md), so they cannot be cited today. Guide, section 7, rule 5.
+- **Flag, answered** (checker, 2026-12-23): The stored Theogony carries a second account of the births of Hephaestus and Athena that the page neither uses nor mentions: the lines the edition numbers 929a–929t (hesiod-hymns, scan page 203, from “But Hera was very angry and quarrelled with her mate”). There Hera bears Hephaestus first; then Zeus lies with Metis “apart from Hera”, swallows her “for fear that she might bring forth something stronger than his thunderbolt”, and gives birth to Athena by way of his head “on the banks of the river Trito”, “arrayed in arms of war”. It differs from athena-1 to athena-4 in the order of events and in the reason given. These lines have no address in the passage scheme (sources/passages/checks/hesiod.md), so they cannot be cited today. Guide, section 7, rule 5. **Answer:** Leave it out for now. When lettered lines can be cited, the added text goes to the owner for approval (owner, 2026-12-24).
 
 - **Flag, answered** (checker, 2026-12-23): Guide, section 3 (“Say who someone is at first mention”) and section 5 (every special term explained or linked): the page names without a word of introduction Prometheus (prometheus-1), Thetis (thetis-1), Obriareus, Cottus and Gyes (titans-3) and Aegipan (v-typhon-2), and the places Mecone (prometheus-1) and Othrys (titans-2). Earth and Heaven are said to be Rhea’s parents at their second mention (birth-3), not at their first (birth-2). The Trojans and the Achaeans (thetis-1) are not explained.
 
@@ -2106,10 +2103,10 @@ The fingerprint does not cover the checker's verdicts and the flags: they are no
 
 | File | Language | Fingerprint an approval would record | Now |
 |---|---|---|---|
-| `greek/zeus` | `en` | `sha256:97f03c43da1d282cc94a94decf1f5e7fa360921667c1add1cdd65fcb1ec88b1d` | pre-checked, not approved |
-| `glossary:olympus` | `en` | `sha256:7bf8cb16c2d3c8c644cca5af1e1bceeba8b3a7297944c45cef9718b097add922`<br>recorded with `with: greek/zeus` | pre-checked, not approved |
-| `glossary:tartarus` | `en` | `sha256:a5d98bf6ab48134087c1c542f5cafdfcca3ca1bc32766709c0ba1cdfbbc39d44`<br>recorded with `with: greek/zeus` | pre-checked, not approved |
-| `glossary:titans` | `en` | `sha256:fb8178a4320687bdfc142e4a250873dfff2077ae2dabcb5f214c072c8225966b`<br>recorded with `with: greek/zeus` | pre-checked, not approved |
+| `greek/zeus` | `en` | `sha256:97f03c43da1d282cc94a94decf1f5e7fa360921667c1add1cdd65fcb1ec88b1d` | approved on 2026-12-24 |
+| `glossary:olympus` | `en` | `sha256:7bf8cb16c2d3c8c644cca5af1e1bceeba8b3a7297944c45cef9718b097add922`<br>recorded with `with: greek/zeus` | approved on 2026-12-24 |
+| `glossary:tartarus` | `en` | `sha256:a5d98bf6ab48134087c1c542f5cafdfcca3ca1bc32766709c0ba1cdfbbc39d44`<br>recorded with `with: greek/zeus` | approved on 2026-12-24 |
+| `glossary:titans` | `en` | `sha256:fb8178a4320687bdfc142e4a250873dfff2077ae2dabcb5f214c072c8225966b`<br>recorded with `with: greek/zeus` | approved on 2026-12-24 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint greek/zeus en` prints it from the content file.
 

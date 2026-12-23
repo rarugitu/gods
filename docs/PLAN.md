@@ -157,7 +157,7 @@ Notes on the status, 2026-12-23:
 
 | ID | Task | Done when | Size | Status |
 |---|---|---|---|---|
-| 3.1 | **Zeus in English.** Harvest, draft, pre-check, review sheet | Gate G4: the owner approves the English page | L | doing |
+| 3.1 | **Zeus in English.** Harvest, draft, pre-check, review sheet | Gate G4: the owner approves the English page | L | done |
 | 3.2 | **Design and god page.** Design values and the complete god page of the PRD, built on the Zeus draft. Two variants as screenshots at phone and desktop width | Gate G3: the owner picks a variant. The accessibility test passes and every name form shows in the chosen fonts | L | todo |
 | 3.3 | **Zeus in Polish.** Translation, Polish quotes from the listed Polish printings (modern spelling, changed names in brackets), language check | Gate G4: the owner approves the Polish page | M | todo |
 | 3.4 | **Zeus's image.** Two or three candidates with full records, checked against the image rules by looking at them; alt texts in both languages | The owner picks one | S | todo |

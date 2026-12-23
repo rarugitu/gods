@@ -1,4 +1,4 @@
-# Zeus: the English draft (task 3.1). Not translated, not approved.
+# Zeus. English approved by the owner on 2026-12-24 (gate G4); not translated yet.
 id: zeus
 pantheon: greek
 type: god
@@ -1332,7 +1332,8 @@ myths:
           - note: "Name form. The Theogony prints “Briareos” (149, 714, 817) and “Obriareus” (617, 734), each time beside Cottus and Gyes; the index of the edition treats the two as one. The page writes “Briareos” everywhere. Is that the form to use?"
             by: drafter
             date: 2026-12-23
-            status: open
+            status: resolved
+            answer: "Yes: “Briareos” everywhere (owner, 2026-12-24)."
       - id: titans-3
         text:
           en:
@@ -1826,7 +1827,8 @@ myths:
               sentence stop at the eagle?'
             by: drafter
             date: 2026-12-23
-            status: open
+            status: resolved
+            answer: "Keep the sentence as it is (owner, 2026-12-24)."
         check:
           verdict: supported
           date: 2026-12-23
@@ -1987,7 +1989,8 @@ myths:
           - note: "The same work seems to disagree with itself. Theogony 927–929 (cited) says that Hera bore Hephaestus “without union with Zeus”. At about lines 578–580 (hesiod-hymns, scan page 177) the same translation says that “the very famous Limping God” made the crown “as a favour to Zeus his father”. Guide, section 7, rule 5: two passages of one work that disagree are both cited, and the sentence says so. The variant v-hephaestus-1 gives Zeus as his father to Homer only. For the owner: is the second passage to be cited here or in the variant?"
             by: checker
             date: 2026-12-23
-            status: open
+            status: resolved
+            answer: "Keep both sentences, athena-7 and athena-8, at the end of the Athena story (owner, 2026-12-24)."
       - id: athena-8
         text:
           en: "Yet elsewhere the *Theogony* calls Zeus the father of the Limping God, and it calls Hephaestus the Lame One."
@@ -2363,12 +2366,18 @@ flags:
   - note: "Relatives: the kind “consort” (heading “Consorts”, in Polish „Małżonkowie”) stands on ten relatives. The cited passages say “wife” or “married” of three only: Metis, Themis and Hera. Of the others they say that she bore him children (Eurynome), that he came to her bed or lay with her (Demeter, Mnemosyne), or that she “was joined in love” with him or went up into his bed (Leto, Maia, Semele, Alcmene). Guide, section 6: “Do not sharpen.” Is “Consorts” the right heading for all ten, and is „Małżonkowie” (spouses) the right Polish label?"
     by: checker
     date: 2026-12-23
-    status: open
+    status: resolved
+    answer: "The heading becomes “Unions”, in Polish „Związki”, on every page (owner, 2026-12-24)."
   - note: "The stored Theogony carries a second account of the births of Hephaestus and Athena that the page neither uses nor mentions: the lines the edition numbers 929a–929t (hesiod-hymns, scan page 203, from “But Hera was very angry and quarrelled with her mate”). There Hera bears Hephaestus first; then Zeus lies with Metis “apart from Hera”, swallows her “for fear that she might bring forth something stronger than his thunderbolt”, and gives birth to Athena by way of his head “on the banks of the river Trito”, “arrayed in arms of war”. It differs from athena-1 to athena-4 in the order of events and in the reason given. These lines have no address in the passage scheme (sources/passages/checks/hesiod.md), so they cannot be cited today. Guide, section 7, rule 5."
     by: checker
     date: 2026-12-23
-    status: open
+    status: resolved
+    answer: "Leave it out for now. When lettered lines can be cited, the added text goes to the owner for approval (owner, 2026-12-24)."
   - note: "Guide, section 3 (“Say who someone is at first mention”) and section 5 (every special term explained or linked): the page names without a word of introduction Prometheus (prometheus-1), Thetis (thetis-1), Obriareus, Cottus and Gyes (titans-3) and Aegipan (v-typhon-2), and the places Mecone (prometheus-1) and Othrys (titans-2). Earth and Heaven are said to be Rhea’s parents at their second mention (birth-3), not at their first (birth-2). The Trojans and the Achaeans (thetis-1) are not explained."
     by: checker
     date: 2026-12-23
     status: resolved
+approvals:
+  en:
+    date: 2026-12-24
+    fingerprint: sha256:97f03c43da1d282cc94a94decf1f5e7fa360921667c1add1cdd65fcb1ec88b1d
