@@ -311,7 +311,7 @@ A page that is `read` or `counted` is exact as far as the stored text can tell. 
 
 Each must give `reason`, what the page shows, and `seen`, which page image was looked at and when. **An override is written only after looking at the page image**, never from the stored text alone and never from memory of the work. The build fails on an override that it did not use, so a correction cannot outlive its cause.
 
-Fourteen overrides are in force in the Polona volumes, all seen on 2026-12-23. The overrides of the other volumes are in their `overrides/<volume>.json` files, each with its reason and the page image that was looked at (334 entries in 23 files on 2026-12-23), and the check file of the source says what they are for.
+Fourteen overrides are in force in the Polona volumes, all seen on 2026-12-23. The overrides of the other volumes are in their `overrides/<volume>.json` files, each with its reason and the page image that was looked at (346 entries on 2026-12-23), and the check file of the source says what they are for.
 
 | Volume | Scan page | Override | Why |
 | --- | --- | --- | --- |

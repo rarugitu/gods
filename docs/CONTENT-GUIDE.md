@@ -34,8 +34,8 @@ What the checks of the library found. The files named are in `sources/`; `checks
 
 | Edition | What to know | Written down in |
 |---|---|---|
-| `metamorphoses-1`, `metamorphoses-2`, `plutarch-1` | The scans are later reprints than `SOURCES.md` names: 1951, 1958, 1959. The owner's decision is pending (section 17) | `FETCH-METHOD.md`, "Printing statements on the title pages" |
-| `bulfinch` | No year on the title page; 1855 is the year of the copyright entry. Decision pending | the same |
+| `plutarch-1` | The scan is a reprint of 1959, later than `SOURCES.md` names, and its text differs from the printing of 1914 in at least one place. By the owner's decision (section 17, point 29) it is not quoted until it is replaced or the owner decides. The two *Metamorphoses* volumes were replaced by printings of 1929 on 2026-12-23 | `FETCH-METHOD.md`, "Printing statements on the title pages" |
+| `bulfinch` | Replaced on 2026-12-23 by a scan whose title page is dated 1855 | the same |
 | `odyssey-1` | A leaf is missing, printed pages 309–310: no English of 9.76–104, no Greek of 9.105–131 | `checks/odyssey.md` |
 | `hesiod-hymns`, `odyssey-2` | The Greek was recognised as noise. It can be read on the page image only, and no file can hold it as a checked quote yet (section 17) | `FETCH-METHOD.md`, "What the recognised text is like"; `checks/hesiod.md`, `checks/odyssey.md` |
 | `apollodorus` | Frazer's notes fill much of nearly every page. They are cited as `edition-notes` by printed page, never as Apollodorus, and they use Roman names | `checks/apollodorus.md`; `names/apollodorus.json` |
