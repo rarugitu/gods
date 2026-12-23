@@ -56,6 +56,7 @@ Read these before you work:
 | `node tools/content/validate.ts` | The format check of the content files |
 | `node tools/content/check.ts` | The content checks (`--release` for the release rules, `--status` for a table of pages) |
 | `node tools/content/review-sheet.ts <page>` | Writes the review sheet for the owner |
+| `node tools/evidence/check.ts` | The check of the evidence files: format, quotes, passage addresses (`<pantheon>/<god>` or a path to limit it; `--index <pantheon>/<god>` writes the overview `index.md`, with `--check` verifies it) |
 
 In the sandbox the browser tests use Debian's Chromium: `PW_CHROMIUM_PATH=/usr/bin/chromium`. On GitHub they use Playwright's own browser.
 

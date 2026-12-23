@@ -28,6 +28,10 @@ export const STEPS: readonly Step[] = [
     command: "node tools/sources/passages.ts verify --complete",
   },
   { name: "content", command: "node tools/content/check.ts" },
+  // The evidence the pages are written from (evidence/README.md): its
+  // format, its quotes against the stored text, its addresses against the
+  // passage indexes.
+  { name: "evidence", command: "node tools/evidence/check.ts" },
   { name: "build", command: "npm run --silent build" },
   { name: "links", command: "node tools/check/links.ts dist", needs: "build" },
   {

@@ -1,0 +1,80 @@
+god: testian/testus
+source: testament
+harvested: 2026-12-23
+
+search:
+  - how: "The four pages of the volume were read whole."
+coverage: full
+unread: ""
+
+passages:
+  - id: t1
+    work: trials
+    passage: "1–2"
+    volume: testament-1
+    pages: [1]
+    topics: [domains, symbols]
+    says: >-
+      Testus is the first of the sample gods and keeps the lamp of trials
+      on the Mock Mountain.
+    quotes:
+      - text: "he kept the lamp of trials upon the Mock Mountain"
+        page: 1
+    names: [Testus]
+    note: ""
+
+  - id: t2
+    work: trials
+    passage: "3–4"
+    volume: testament-1
+    pages: [1]
+    topics: [siblings, parents]
+    says: Testia is his sister, and Protos begat them both.
+    quotes:
+      - text: "Testia his sister counted the trials"
+        page: 1
+      - text: "Protos begat them both"
+        page: 1
+    names: [Testia, Protos]
+
+  - id: t3
+    work: trials
+    passage: "5"
+    volume: testament-1
+    pages: [2]
+    topics: [symbols, appearance]
+    says: Testus carries a checkered staff in his hand.
+    quotes:
+      - text: "In his hand Testus bore a checkered staff."
+        page: 2
+
+  - id: t4
+    work: lamps
+    passage: "1–2"
+    volume: testament-1
+    pages: [3]
+    topics: [myth]
+    story: relighting-of-the-lamp
+    says: >-
+      When the lamp goes out, Testus lights it again from a green spark,
+      and the trials begin anew.
+    quotes:
+      - text: "Testus lit it again from a green spark"
+        page: 3
+
+  - id: t5
+    work: lamps
+    passage: "3"
+    volume: testament-1
+    pages: [3]
+    topics: [worship, festivals]
+    says: The Testians clean the lamp on the first day of every week.
+    quotes:
+      - text: "On the first day of every week the Testians cleaned the lamp."
+        page: 3
+
+silent:
+  - topic: birth
+    how: "No page tells of the birth or the childhood of Testus."
+  - topic: consorts
+    how: "No page names a consort."

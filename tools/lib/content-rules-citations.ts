@@ -424,14 +424,32 @@ function checkShown(
 // ---------------------------------------------------------------------------
 // One citation
 
-function checkQuote(
-  add: AddFinding,
-  doc: ContentDoc,
-  path: readonly PathSegment[],
-  cite: Citation,
-  quote: Quote,
+/** What `locateQuote` found: the page of the quote, and what is to be said. */
+export interface QuoteVerdict {
+  /** The scan page the quote was accepted on; null when it was not accepted. */
+  page: Page | null;
+  /** What is reported. Left out for a quote found whole on a cited page. */
+  finding?: {
+    code:
+      | "quote-not-found"
+      | "quote-wrong-page"
+      | "quote-split"
+      | "quote-split-pages";
+    message: string;
+  };
+}
+
+/**
+ * Looks for a quote on the cited scan pages of a stored volume, with
+ * `findQuote` and its normalisation and nothing looser. The quote check of
+ * the content rules and the check of the evidence files (evidence-library.ts)
+ * both ask here, so that a quote is held to one rule wherever it is written.
+ */
+export function locateQuote(
   volume: Volume,
-): Page | null {
+  cite: Pick<Citation, "volume" | "pages">,
+  quote: Pick<Quote, "text" | "page">,
+): QuoteVerdict {
   const cited = quote.page !== undefined ? [quote.page] : cite.pages;
   const citedText =
     quote.page !== undefined
@@ -441,34 +459,40 @@ function checkQuote(
   let whole;
   let split: [number, number][];
   try {
+    // The cited pages first, in the order of the volume: a quote that
+    // stands where it is cited needs no search of the whole volume, and the
+    // answer is the one that search would give.
+    for (const page of volume.pages) {
+      if (!cited.includes(page.index)) continue;
+      if (findQuote(volume, quote.text, { page: page.index }).length > 0)
+        return { page };
+    }
     whole = findQuote(volume, quote.text);
     split = whole.length > 0 ? [] : splitMatches(volume, quote.text);
   } catch (error) {
-    add(
-      "quote-not-found",
-      doc,
-      path,
-      `the quote ${words} cannot be searched for: ${error instanceof Error ? error.message : String(error)}`,
-    );
-    return null;
+    return {
+      page: null,
+      finding: {
+        code: "quote-not-found",
+        message: `the quote ${words} cannot be searched for: ${error instanceof Error ? error.message : String(error)}`,
+      },
+    };
   }
   const pageOf = (index: number): Page | null =>
     volume.pages.find((page) => page.index === index) ?? null;
 
-  const hit = whole.find((match) => cited.includes(match.pages[0] ?? -1));
-  if (hit !== undefined) return pageOf(hit.pages[0] ?? -1);
   if (whole.length > 0) {
     const places = whole
       .map((match) => pageOf(match.pages[0] ?? -1))
       .filter((page) => page !== null)
       .map(pageLabel);
-    add(
-      "quote-wrong-page",
-      doc,
-      path,
-      `the quote ${words} is not on ${citedText} of "${cite.volume}" as cited; it is found on ${places.join(" and on ")}`,
-    );
-    return null;
+    return {
+      page: null,
+      finding: {
+        code: "quote-wrong-page",
+        message: `the quote ${words} is not on ${citedText} of "${cite.volume}" as cited; it is found on ${places.join(" and on ")}`,
+      },
+    };
   }
   if (split.length > 0) {
     const accepted = split.find(
@@ -477,29 +501,44 @@ function checkQuote(
         pages.every((page) => cite.pages.includes(page)),
     );
     if (accepted !== undefined) {
-      add(
-        "quote-split",
-        doc,
-        path,
-        `the quote ${words} was found across the page break between scan pages ${accepted.join(" and ")} of "${cite.volume}", which the citation both names: accepted, but weaker evidence, because the two parts were found on two pages and not as one run of words; cite it as two quotes where that is possible`,
-      );
-      return pageOf(accepted[0]);
+      return {
+        page: pageOf(accepted[0]),
+        finding: {
+          code: "quote-split",
+          message: `the quote ${words} was found across the page break between scan pages ${accepted.join(" and ")} of "${cite.volume}", which the citation both names: accepted, but weaker evidence, because the two parts were found on two pages and not as one run of words; cite it as two quotes where that is possible`,
+        },
+      };
     }
-    add(
-      "quote-split-pages",
-      doc,
-      path,
-      `the quote ${words} runs over the page break between scan pages ${(split[0] ?? []).join(" and ")} of "${cite.volume}", but ${quote.page !== undefined ? `the quote names scan page ${quote.page} alone` : `the citation names ${citedText}`}: name both pages in the citation, or cite it as two quotes`,
-    );
-    return null;
+    return {
+      page: null,
+      finding: {
+        code: "quote-split-pages",
+        message: `the quote ${words} runs over the page break between scan pages ${(split[0] ?? []).join(" and ")} of "${cite.volume}", but ${quote.page !== undefined ? `the quote names scan page ${quote.page} alone` : `the citation names ${citedText}`}: name both pages in the citation, or cite it as two quotes`,
+      },
+    };
   }
-  add(
-    "quote-not-found",
-    doc,
-    path,
-    `the quote ${words} is not in the stored text of "${cite.volume}" (cited: ${citedText}); ${nearestHint(volume, quote.text, cited)}`,
-  );
-  return null;
+  return {
+    page: null,
+    finding: {
+      code: "quote-not-found",
+      message: `the quote ${words} is not in the stored text of "${cite.volume}" (cited: ${citedText}); ${nearestHint(volume, quote.text, cited)}`,
+    },
+  };
+}
+
+function checkQuote(
+  add: AddFinding,
+  doc: ContentDoc,
+  path: readonly PathSegment[],
+  cite: Citation,
+  quote: Quote,
+  volume: Volume,
+): Page | null {
+  const verdict = locateQuote(volume, cite, quote);
+  if (verdict.finding !== undefined) {
+    add(verdict.finding.code, doc, path, verdict.finding.message);
+  }
+  return verdict.page;
 }
 
 function checkCitation(

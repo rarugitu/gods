@@ -1,0 +1,31 @@
+god: testian/testus
+source: przemiany
+harvested: 2026-12-23
+
+search:
+  - how: "Book 1 of the volume was read whole, the Latin beside the Polish."
+coverage: full
+
+passages:
+  - id: p1
+    passage: "1.1–10"
+    volume: dwujezyczne
+    pages: [2]
+    original: { passage: "1.1–10", pages: [1] }
+    topics: [other]
+    says: The first ten lines of the book stand here, each one whole.
+    quotes:
+      - text: "Wiersz księgi 1 numer 3 stoi tutaj cały"
+        page: 2
+
+  - id: p2
+    passage: "1.8–12"
+    volume: dwujezyczne
+    pages: [2, 4]
+    topics: [other]
+    says: The lines run on over the page.
+    quotes:
+      - text: "Wiersz księgi 1 numer 9 stoi tutaj cały"
+        page: 2
+      - text: "Wiersz księgi 1 numer 12 stoi tutaj cały"
+        page: 4
