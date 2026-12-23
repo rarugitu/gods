@@ -42,9 +42,13 @@ export interface BuildContext {
   /** The volume id. */
   volume: string;
   /**
-   * All scan pages of the volume, in order; `pages[i].index === i`. Each has
-   * `index`, `printed` (the label of the scan library, not checked), `lang`
-   * and `text`.
+   * The scan pages of the volume by their index: `pages[i].index === i`,
+   * from 0 to the last scan page. The build fills in the indexes that the
+   * library does not store (the scans of the Internet Archive start at leaf
+   * 1 and leave leaves out) with pages without text (`printed` null, `lang`
+   * "und"), so a mode may take `pages[n]` for scan page `n` and never needs
+   * to know which leaves are stored. Each page has `index`, `printed` (the
+   * label of the scan library, not checked), `lang` and `text`.
    */
   pages: readonly Page[];
   /**

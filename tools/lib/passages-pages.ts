@@ -9,6 +9,59 @@ import type { Page } from "./library.ts";
 export type PageClass = "E" | "S" | "V" | "P";
 
 // ---------------------------------------------------------------------------
+// Scan pages by their index
+//
+// A page is known by its scan page index (`Page.index`), never by its place
+// in the list of stored pages. The two differ: the index is the leaf number
+// of the scan, the scans of the Internet Archive start at leaf 1, and leaves
+// that the scan record leaves out are not stored, so the indexes of a volume
+// can start above 0 and have gaps.
+
+/** A leaf that is not stored: a page without text. */
+function missingPage(index: number): Page {
+  return { index, printed: null, lang: "und", text: "" };
+}
+
+/**
+ * The pages of a volume as a list in which place and index are the same:
+ * `result[i].index === i`, from 0 to the highest index. Indexes that are
+ * not stored (before the first page, and leaves that were left out) are
+ * filled with pages without text. `stored` must be in rising order of
+ * index, as the library keeps it.
+ */
+export function pagesByIndex(stored: readonly Page[]): Page[] {
+  const pages: Page[] = [];
+  for (const page of stored) {
+    if (!Number.isInteger(page.index) || page.index < pages.length) {
+      throw new Error(
+        `scan page ${page.index} is out of order: the stored pages must rise by index`,
+      );
+    }
+    while (pages.length < page.index) pages.push(missingPage(pages.length));
+    pages.push(page);
+  }
+  return pages;
+}
+
+/**
+ * One more than the highest scan page index of a volume: what an index
+ * records as `pageCount`. Every scan page index is below it.
+ */
+export function pageBound(stored: readonly Page[]): number {
+  return (stored[stored.length - 1]?.index ?? -1) + 1;
+}
+
+/** The stored page with a scan page index, or null if it is not stored. */
+export function pageAt(stored: readonly Page[], index: number): Page | null {
+  // The usual case first: no gaps before it, or a start at 0 or 1.
+  for (const guess of [index, index - 1]) {
+    const page = stored[guess];
+    if (page?.index === index) return page;
+  }
+  return stored.find((page) => page.index === index) ?? null;
+}
+
+// ---------------------------------------------------------------------------
 // What a page looks like
 
 /** A line that reads as running text: at least three words of small letters. */

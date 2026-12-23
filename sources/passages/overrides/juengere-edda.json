@@ -1,0 +1,46 @@
+{
+  "format": 1,
+  "volume": "juengere-edda",
+  "overrides": [
+    {
+      "printed": {
+        "from": 255,
+        "to": 255,
+        "first": 246,
+        "style": "arabic"
+      },
+      "reason": "Scan pages 253 and 254 are a broken scan of printed pages 246 and 247; scan pages 255 and 256 hold the same two pages again, readable. The number at the foot of scan page 255 was recognised as 240.",
+      "seen": "page-image juengere-edda 253 and 255, width 420, 2026-12-23: the same page twice (stanzas 313 to 316), the first smeared, both with 246 at the foot."
+    },
+    {
+      "page": 78,
+      "firstLine": 22,
+      "reason": "The number of chapter 22 was recognised as 223.",
+      "seen": "page-image juengere-edda 78, width 520, 2026-12-23: printed page 71; the number 22 stands above \"Da sagte Gangleri: Ich möchte noch nach mehr Asen fragen\", and 23 below it on the same page."
+    },
+    {
+      "page": 148,
+      "firstLine": 7,
+      "reason": "The number of chapter 6 on scan page 147 was recognised at the end of the line before it (\"gegeben. 6\"), so it was not read; chapter 7 is the first that opens on scan page 148.",
+      "seen": "page-image juengere-edda 147, width 520, 2026-12-23: printed page 140 holds the numbers 5 (\"Wie umschreibt man Balder?\") and 6 (\"Wie umschreibt man Njörd?\"); the stored text of scan page 148 has 7 above \"Wie umschreibt man Frey?\"."
+    },
+    {
+      "page": 176,
+      "firstLine": 24,
+      "reason": "The number of chapter 24 was recognised with a stray letter (\"i 24\").",
+      "seen": "page-image juengere-edda 176, width 520, 2026-12-23: printed page 169; the number 24 stands above \"Wie umschreibt man die Erde (Jörd)?\", between stanzas 116 and 117."
+    },
+    {
+      "page": 204,
+      "firstLine": 43,
+      "reason": "The first line of chapter 43 is short (a question, then a new line), so the number above it was taken for the number of a stanza.",
+      "seen": "page-image juengere-edda 204, width 520, 2026-12-23: printed page 197; the number 43 stands above \"Warum nennt man das Gold Krake's Saat?\", below stanza 161."
+    },
+    {
+      "page": 274,
+      "firstLine": 65,
+      "reason": "The number of chapter 65 was not recognised at all.",
+      "seen": "page-image juengere-edda 274, width 520, 2026-12-23: printed page 265; the number 65 stands above \"Ein Skalde heißt Grepp\", below stanza 388."
+    }
+  ]
+}

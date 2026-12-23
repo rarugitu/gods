@@ -1,0 +1,55 @@
+{
+  "format": 1,
+  "volume": "fasti-1",
+  "people": {
+    "frazer": "James George Frazer"
+  },
+  "parts": [
+    {
+      "id": "title",
+      "kind": "other",
+      "title": "Half title, title page, dedication",
+      "pages": [7, 11]
+    },
+    {
+      "id": "preface",
+      "kind": "notes",
+      "role": "introduction",
+      "title": "Preface",
+      "pages": [13, 35],
+      "by": "frazer",
+      "head": "PREFACE"
+    },
+    {
+      "id": "contents",
+      "kind": "other",
+      "title": "Contents of the five volumes",
+      "pages": [37, 37]
+    },
+    {
+      "id": "half-title",
+      "kind": "other",
+      "title": "Half title: Fastorum liber primus",
+      "pages": [39, 39]
+    }
+  ],
+  "text": {
+    "source": "fasti",
+    "pages": [40, 395],
+    "books": [1, 6],
+    "bookTitle": "Book {n}",
+    "separator": "latin-half-title",
+    "numbers": "latin-head-range",
+    "facingError": 1,
+    "sides": {
+      "translation": "en",
+      "original": "la"
+    },
+    "translators": [
+      {
+        "books": [1, 6],
+        "by": "frazer"
+      }
+    ]
+  }
+}

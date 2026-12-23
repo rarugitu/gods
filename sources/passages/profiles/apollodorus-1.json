@@ -1,0 +1,175 @@
+{
+  "format": 1,
+  "volume": "apollodorus-1",
+  "people": {
+    "frazer": "Sir James George Frazer"
+  },
+  "parts": [
+    {
+      "id": "series-title",
+      "kind": "other",
+      "title": "The Loeb Classical Library (series title)",
+      "pages": [
+        5,
+        5
+      ],
+      "head": "LOEB"
+    },
+    {
+      "id": "title",
+      "kind": "other",
+      "title": "Title page",
+      "pages": [
+        7,
+        7
+      ],
+      "head": "APOLLODORUS"
+    },
+    {
+      "id": "dedication",
+      "kind": "other",
+      "title": "Dedication",
+      "pages": [
+        9,
+        9
+      ]
+    },
+    {
+      "id": "errata",
+      "kind": "notes",
+      "role": "errata",
+      "title": "Errata of both volumes",
+      "pages": [
+        12,
+        12
+      ],
+      "head": "ERRATA",
+      "by": "frazer"
+    },
+    {
+      "id": "introduction",
+      "kind": "notes",
+      "role": "introduction",
+      "title": "Introduction",
+      "pages": [
+        13,
+        47
+      ],
+      "head": "INTRODUCTION",
+      "by": "frazer"
+    },
+    {
+      "id": "summary",
+      "kind": "notes",
+      "role": "summary",
+      "title": "Summary (of the Library and the Epitome, with book, chapter and section)",
+      "pages": [
+        49,
+        62
+      ],
+      "head": "SUMMARY",
+      "by": "frazer"
+    },
+    {
+      "id": "symbols",
+      "kind": "notes",
+      "role": "sigla",
+      "title": "Symbols employed in the critical notes",
+      "pages": [
+        63,
+        63
+      ],
+      "head": "SYMBOLS"
+    },
+    {
+      "id": "half-title",
+      "kind": "other",
+      "title": "Apollodorus, The Library (half title)",
+      "pages": [
+        65,
+        65
+      ]
+    },
+    {
+      "id": "notes",
+      "kind": "notes",
+      "role": "notes",
+      "title": "Frazer's notes at the foot of the pages of text (books 1 to 3, chapter 9)",
+      "pages": [
+        66,
+        469
+      ],
+      "by": "frazer"
+    },
+    {
+      "id": "imprint",
+      "kind": "other",
+      "title": "Printer's imprint",
+      "pages": [
+        470,
+        470
+      ],
+      "head": "PRINTED"
+    }
+  ],
+  "text": {
+    "source": "apollodorus",
+    "layout": "latin-loeb-prose",
+    "translator": "frazer",
+    "facingError": 1,
+    "divisions": [
+      {
+        "id": "book-1",
+        "title": "The Library, book 1, chapters 1 to 8 (to section 5)",
+        "work": "library",
+        "division": [
+          1
+        ],
+        "pages": [
+          67,
+          135
+        ],
+        "head": "LIBRARY\\W*?\\s+(?:\\S+?[.,:;]\\s*|\\S+\\s+)"
+      },
+      {
+        "id": "book-1-b",
+        "title": "The Library, book 1, chapters 8 (from section 5) and 9",
+        "work": "library",
+        "division": [
+          1
+        ],
+        "pages": [
+          139,
+          191
+        ],
+        "head": "LIBRARY\\W*?\\s+(?:\\S+?[.,:;]\\s*|\\S+\\s+)"
+      },
+      {
+        "id": "book-2",
+        "title": "The Library, book 2",
+        "work": "library",
+        "division": [
+          2
+        ],
+        "pages": [
+          195,
+          359
+        ],
+        "head": "LIBRARY\\W*?\\s+(?:\\S+?[.,:;]\\s*|\\S+\\s+)"
+      },
+      {
+        "id": "book-3",
+        "title": "The Library, book 3, chapters 1 to 9",
+        "work": "library",
+        "division": [
+          3
+        ],
+        "pages": [
+          363,
+          469
+        ],
+        "head": "LIBRARY\\W*?\\s+(?:\\S+?[.,:;]\\s*|\\S+\\s+)"
+      }
+    ]
+  }
+}

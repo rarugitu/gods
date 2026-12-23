@@ -1,0 +1,124 @@
+{
+  "format": 1,
+  "volume": "apollodorus-2",
+  "people": {
+    "frazer": "Sir James George Frazer"
+  },
+  "parts": [
+    {
+      "id": "series-title",
+      "kind": "other",
+      "title": "The Loeb Classical Library (series title)",
+      "pages": [
+        7,
+        7
+      ],
+      "head": "LOEB"
+    },
+    {
+      "id": "title",
+      "kind": "other",
+      "title": "Title page",
+      "pages": [
+        9,
+        9
+      ],
+      "head": "APOLLODORUS"
+    },
+    {
+      "id": "contents",
+      "kind": "notes",
+      "role": "contents",
+      "title": "Contents",
+      "pages": [
+        11,
+        11
+      ],
+      "head": "CONTENTS"
+    },
+    {
+      "id": "half-title",
+      "kind": "other",
+      "title": "Apollodorus, The Library (half title)",
+      "pages": [
+        13,
+        13
+      ],
+      "head": "APOLLODORUS"
+    },
+    {
+      "id": "notes",
+      "kind": "notes",
+      "role": "notes",
+      "title": "Frazer's notes at the foot of the pages of text (book 3 from chapter 10, and the Epitome)",
+      "pages": [
+        14,
+        319
+      ],
+      "by": "frazer"
+    },
+    {
+      "id": "appendix",
+      "kind": "notes",
+      "role": "appendix",
+      "title": "Appendix: thirteen essays by Frazer (I. Putting Children on the Fire … XIII. Ulysses and Polyphemus)",
+      "pages": [
+        321,
+        467
+      ],
+      "head": "APPENDIX",
+      "by": "frazer"
+    },
+    {
+      "id": "index",
+      "kind": "notes",
+      "role": "index",
+      "title": "Index",
+      "pages": [
+        469,
+        558
+      ],
+      "head": "INDEX"
+    },
+    {
+      "id": "imprint",
+      "kind": "other",
+      "title": "Printer's imprint",
+      "pages": [
+        559,
+        559
+      ]
+    }
+  ],
+  "text": {
+    "source": "apollodorus",
+    "layout": "latin-loeb-prose",
+    "translator": "frazer",
+    "facingError": 1,
+    "divisions": [
+      {
+        "id": "book-3",
+        "title": "The Library, book 3, chapters 10 to 16",
+        "work": "library",
+        "division": [
+          3
+        ],
+        "pages": [
+          15,
+          137
+        ],
+        "head": "LIBRARY\\W*?\\s+(?:\\S+?[.,:;]\\s*|\\S+\\s+)"
+      },
+      {
+        "id": "epitome",
+        "title": "Epitome",
+        "work": "epitome",
+        "pages": [
+          141,
+          319
+        ],
+        "head": "EPITOME\\w?[,.;:]?\\s+"
+      }
+    ]
+  }
+}

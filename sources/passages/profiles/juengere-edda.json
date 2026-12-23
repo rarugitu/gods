@@ -1,0 +1,114 @@
+{
+  "format": 1,
+  "volume": "juengere-edda",
+  "people": {
+    "neckel": "Gustav Neckel",
+    "niedner": "Felix Niedner",
+    "both": "Gustav Neckel and Felix Niedner"
+  },
+  "parts": [
+    {
+      "id": "title",
+      "kind": "other",
+      "title": "Title pages and motto",
+      "pages": [
+        5,
+        8
+      ]
+    },
+    {
+      "id": "einleitung",
+      "kind": "notes",
+      "role": "introduction",
+      "title": "Einleitung",
+      "pages": [
+        10,
+        55
+      ],
+      "head": "Einleitung",
+      "by": "neckel"
+    },
+    {
+      "id": "strophenverzeichnis",
+      "kind": "other",
+      "title": "Strophenverzeichnis (Háttatal), with notes at the foot of the pages",
+      "pages": [
+        282,
+        342
+      ]
+    },
+    {
+      "id": "grammatischer-traktat",
+      "kind": "other",
+      "title": "Der grammatische Traktat, with notes at the foot of the pages",
+      "pages": [
+        343,
+        357
+      ]
+    },
+    {
+      "id": "skaldenverzeichnis",
+      "kind": "notes",
+      "role": "index",
+      "title": "Skaldenverzeichnis",
+      "pages": [
+        358,
+        366
+      ],
+      "by": "both"
+    },
+    {
+      "id": "inhalt",
+      "kind": "other",
+      "title": "Inhalt",
+      "pages": [
+        367,
+        367
+      ]
+    },
+    {
+      "id": "anzeigen",
+      "kind": "other",
+      "title": "Publisher's advertisements",
+      "pages": [
+        368,
+        369
+      ]
+    }
+  ],
+  "text": {
+    "source": "juengere-edda",
+    "layout": "norse-pieces",
+    "translator": "both",
+    "numbers": "norse-opening",
+    "openingBare": 38,
+    "footnotes": {
+      "title": "{title}: Anmerkungen am Fuß der Seiten",
+      "by": "both"
+    },
+    "pieces": [
+      {
+        "id": "gylfaginning",
+        "work": "gylfaginning",
+        "title": "Gylfis Betörung",
+        "pages": [
+          56,
+          123
+        ],
+        "head": "Gylfis",
+        "text": 56
+      },
+      {
+        "id": "skaldskaparmal",
+        "work": "skaldskaparmal",
+        "title": "Die Dichtersprache",
+        "pages": [
+          124,
+          281
+        ],
+        "head": "Dichter",
+        "text": 124
+      }
+    ]
+  }
+}

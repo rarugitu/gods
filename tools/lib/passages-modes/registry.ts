@@ -12,9 +12,21 @@ import { PassagesError } from "../passages.ts";
 import { firstLineHead } from "./head-first-line.ts";
 import { linesBeforeHead } from "./head-lines-before.ts";
 import { booksLayout } from "./layout-books.ts";
+import { dictionaryHeadsLayout } from "./layout-dictionary-heads.ts";
+import { headedPiecesLayout } from "./layout-headed-pieces.ts";
+import { latinLoebProseLayout } from "./layout-latin-loeb-prose.ts";
+import { loebVerseLayout } from "./layout-loeb-verse.ts";
+import { norsePiecesLayout } from "./layout-norse-pieces.ts";
+import { latinFacingNumbering } from "./numbering-latin-facing.ts";
+import { latinHeadRangeNumbering } from "./numbering-latin-head-range.ts";
 import { marginNumbering } from "./numbering-margin.ts";
+import { norseMarginChaptersNumbering } from "./numbering-norse-margin-chapters.ts";
+import { norseOpeningNumbering } from "./numbering-norse-opening.ts";
+import { norsePrintedPageNumbering } from "./numbering-norse-printed-page.ts";
 import { printedPageNumbering } from "./numbering-printed-page.ts";
 import { runningHeadNumbering } from "./numbering-running-head.ts";
+import { headingTopSeparator } from "./separator-heading-top.ts";
+import { latinHalfTitleSeparator } from "./separator-latin-half-title.ts";
 import { notesHeadSeparator } from "./separator-notes-head.ts";
 import { proseAfterGapSeparator } from "./separator-prose-after-gap.ts";
 import { proseSeparator } from "./separator-prose.ts";
@@ -28,16 +40,28 @@ import type {
 
 const LAYOUTS: readonly Layout[] = [
   booksLayout, // "books": numbered books, a separator and a numbering mode
+  dictionaryHeadsLayout, // "dictionary-heads": entries under column heads
+  headedPiecesLayout, // "headed-pieces": numbered pieces under headings
+  latinLoebProseLayout, // "latin-loeb-prose": chapter and section in heads
+  norsePiecesLayout, // "norse-pieces": pieces that the profile names
+  loebVerseLayout, // "loeb-verse": original and prose translation face to face
 ];
 
 const SEPARATORS: readonly Separator[] = [
+  headingTopSeparator, // "heading-top": a word and a numeral open a page
+  latinHalfTitleSeparator, // "latin-half-title": a half title before a book
   notesHeadSeparator, // "notes-head": notes with a word in their head
   proseAfterGapSeparator, // "prose-after-gap": half title, one prose page
   proseSeparator, // "prose": pages of prose
 ];
 
 const NUMBERING: readonly NumberingMode[] = [
+  latinFacingNumbering, // "latin-facing": Latin verse, translation facing
+  latinHeadRangeNumbering, // "latin-head-range": lines named in the head
   marginNumbering, // "margin": a number at the end of every fifth line
+  norseMarginChaptersNumbering, // "norse-margin-chapters": marks in the margin
+  norseOpeningNumbering, // "norse-opening": a number opens each unit
+  norsePrintedPageNumbering, // "norse-printed-page": pages, notes left out
   printedPageNumbering, // "printed-page": the printed page is the address
   runningHeadNumbering, // "running-head": one line number in the head
 ];

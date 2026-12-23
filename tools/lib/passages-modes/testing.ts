@@ -3,7 +3,7 @@
 // tests/unit/passages-modes.test.ts for how it is used.
 
 import type { Page } from "../library.ts";
-import { pageFacts } from "../passages-pages.ts";
+import { pageFacts, pagesByIndex } from "../passages-pages.ts";
 import type { PageClass, PageFacts } from "../passages-pages.ts";
 import { MODES } from "./registry.ts";
 import type { BuildContext, Modes } from "./types.ts";
@@ -28,14 +28,17 @@ export interface TestContext extends BuildContext {
 }
 
 /**
- * A context over the given pages; `pages[i].index` must be `i`. The printed
+ * A context over the given pages. As in the real build, scan page indexes
+ * that are not given are pages without text, so `context.pages[i].index`
+ * is `i` whatever was passed in. The printed
  * number of a page is its label, taken as it is (the real build checks the
  * labels against the heads of the pages first).
  */
 export function testContext(
-  pages: readonly Page[],
+  given: readonly Page[],
   options: TestContextOptions = {},
 ): TestContext {
+  const pages = pagesByIndex(given);
   const facts = new Map<number, PageFacts>();
   for (const page of pages) {
     const fact = pageFacts(page);

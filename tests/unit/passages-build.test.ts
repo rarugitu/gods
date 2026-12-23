@@ -39,6 +39,7 @@ import {
   verseLines,
 } from "../../tools/lib/passages-build.ts";
 import type { FitPage, Override } from "../../tools/lib/passages-build.ts";
+import { MODES } from "../../tools/lib/passages-modes/registry.ts";
 import {
   PassagesError,
   clearPassagesCache,
@@ -676,12 +677,53 @@ test("overrides and profiles: the files are checked when read", () => {
 });
 
 test("modes: a profile names registered modes, and each mode checks its own options", () => {
-  assert.deepEqual(registeredModes(), {
+  // The registry grows as volumes are indexed, so it is not compared with a
+  // fixed list. The modes of the Polish editions must be there, and every
+  // entry must be what a profile can name and the build can call.
+  const registered = registeredModes();
+  const core: Record<string, string[]> = {
     layout: ["books"],
     separator: ["notes-head", "prose", "prose-after-gap"],
     numbers: ["margin", "printed-page", "running-head"],
     runningHead: ["first-line", "lines-before"],
-  });
+  };
+  assert.deepEqual(Object.keys(registered).sort(), Object.keys(core).sort());
+  const lookups = {
+    layout: MODES.layout,
+    separator: MODES.separator,
+    numbers: MODES.numbering,
+    runningHead: MODES.head,
+  };
+  for (const [kind, lookup] of Object.entries(lookups)) {
+    const names = registered[kind] ?? [];
+    for (const name of core[kind] ?? []) {
+      assert.ok(names.includes(name), `${kind} "${name}" is registered`);
+    }
+    assert.deepEqual(names, [...new Set(names)].sort(), `${kind}: sorted`);
+    for (const name of names) {
+      assert.match(name, /^[a-z][a-z0-9]*(-[a-z0-9]+)*$/, `${kind} "${name}"`);
+      // The name a profile writes is the name the module gives itself.
+      const mode: Record<string, unknown> = { ...lookup(name, "test") };
+      assert.equal(mode["name"], name);
+      if (kind === "runningHead") {
+        assert.equal(typeof mode["firstNumbers"], "function", name);
+      } else {
+        assert.equal(typeof mode["read"], "function", name);
+      }
+      if (kind === "separator" || kind === "numbers") {
+        const keys = mode["keys"];
+        assert.ok(
+          Array.isArray(keys) && keys.every((k) => typeof k === "string"),
+          `${kind} "${name}" lists its option keys`,
+        );
+      }
+    }
+  }
+  // A name that is not registered: the message lists those that are.
+  const unknown = (key: string): RegExp =>
+    new RegExp(
+      `x\\.json: unknown "${key}" "no-such-mode" \\(registered: ${(registered[key] ?? []).join(", ")}\\)`,
+    );
   const text = {
     source: "iliada",
     pages: [1, 2],
@@ -698,18 +740,17 @@ test("modes: a profile names registered modes, and each mode checks its own opti
     );
   read(text);
   read({ ...text, marginEvery: 10 });
-  // A mode that is not registered: the message lists those that are.
   assert.throws(
-    () => read({ ...text, numbers: "stanzas" }),
-    /x\.json: unknown "numbers" "stanzas" \(registered: margin, printed-page, running-head\)/,
+    () => read({ ...text, numbers: "no-such-mode" }),
+    unknown("numbers"),
   );
   assert.throws(
-    () => read({ ...text, separator: "chapters" }),
-    /unknown "separator" "chapters"/,
+    () => read({ ...text, separator: "no-such-mode" }),
+    unknown("separator"),
   );
   assert.throws(
-    () => read({ ...text, layout: "dictionary" }),
-    /unknown "layout" "dictionary" \(registered: books\)/,
+    () => read({ ...text, layout: "no-such-mode" }),
+    unknown("layout"),
   );
   // The options of a mode are checked by the mode.
   assert.throws(
@@ -717,8 +758,9 @@ test("modes: a profile names registered modes, and each mode checks its own opti
     /"running-head" numbers need "runningHead"/,
   );
   assert.throws(
-    () => read({ ...text, numbers: "running-head", runningHead: "range" }),
-    /unknown "runningHead" "range" \(registered: first-line, lines-before\)/,
+    () =>
+      read({ ...text, numbers: "running-head", runningHead: "no-such-mode" }),
+    unknown("runningHead"),
   );
   assert.throws(
     () => read({ ...text, marginEvery: 0 }),

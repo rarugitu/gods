@@ -28,7 +28,14 @@ import { TEXT_NAME, listVolumes, loadVolume, stableJson } from "./library.ts";
 import type { LibraryOptions, Page, Volume } from "./library.ts";
 import { DEFAULT_LAYOUT, MODES } from "./passages-modes/registry.ts";
 import type { BuildContext } from "./passages-modes/types.ts";
-import { headOfPageHas, pageFacts, verseLines } from "./passages-pages.ts";
+import {
+  headOfPageHas,
+  pageAt,
+  pageBound,
+  pageFacts,
+  pagesByIndex,
+  verseLines,
+} from "./passages-pages.ts";
 import type { PageClass, PageFacts } from "./passages-pages.ts";
 import {
   INDEX_FOLDER,
@@ -59,7 +66,14 @@ import type {
 export { fitLines } from "./passages-fit.ts";
 export type { FitPage, FitResult, FittedPage } from "./passages-fit.ts";
 export { registeredModes } from "./passages-modes/registry.ts";
-export { headHas, pageFacts, verseLines } from "./passages-pages.ts";
+export {
+  headHas,
+  pageAt,
+  pageBound,
+  pageFacts,
+  pagesByIndex,
+  verseLines,
+} from "./passages-pages.ts";
 export type { PageClass, PageFacts, VerseLine } from "./passages-pages.ts";
 
 export const PROFILES_FOLDER = "profiles";
@@ -701,13 +715,15 @@ export function buildIndex(
   const report: string[] = [];
   const mine = overrides.filter((o) => o.volume === id);
   const used = new Set<Override>();
-  const pageCount = volume.pages.length;
-  const lastPage = volume.pages[pageCount - 1]?.index ?? -1;
-  if (lastPage !== pageCount - 1) {
-    throw new PassagesError(
-      `${id}: the scan pages are not numbered 0 to ${pageCount - 1} without gaps`,
-    );
+  // From here on a page is found by its scan page index. Leaves that are
+  // not stored (see `pagesByIndex`) are pages without text.
+  let pages: Page[];
+  try {
+    pages = pagesByIndex(volume.pages);
+  } catch (error) {
+    throw new PassagesError(`${id}: ${(error as Error).message}`);
   }
+  const pageCount = pages.length;
   for (const override of mine) {
     const pages =
       override.printed !== undefined
@@ -721,7 +737,7 @@ export function buildIndex(
   }
 
   const facts = new Map<number, PageFacts>();
-  for (const page of volume.pages) {
+  for (const page of pages) {
     const fact = pageFacts(page);
     const forced = mine.find(
       (o) => o.page === page.index && o.class !== undefined,
@@ -736,7 +752,7 @@ export function buildIndex(
     facts.set(page.index, fact);
   }
 
-  const printed = derivePrinted(volume.pages, mine, used);
+  const printed = derivePrinted(pages, mine, used);
   for (const note of printed.notes) report.push(`printed numbers: ${note}`);
   const draft: VolumeIndex = {
     format: INDEX_FORMAT,
@@ -789,7 +805,7 @@ export function buildIndex(
 
   const context: BuildContext = {
     volume: id,
-    pages: volume.pages,
+    pages,
     facts,
     printed(page) {
       const run = draft.printed.find((r) => page >= r.from && page <= r.to);
@@ -1299,11 +1315,13 @@ export function verifyPassages(options?: VerifyOptions): VerifyResult {
           `${file}: the index says it was built from a text, but the volume has no profile or is not in the library`,
         );
       }
-      const held = stored.find((v) => v.id === id);
-      if (held !== undefined && held.pageCount !== index.pageCount) {
-        result.problems.push(
-          `${file}: the index counts ${index.pageCount} scan pages, the stored volume has ${held.pageCount}`,
-        );
+      if (stored.some((v) => v.id === id)) {
+        const bound = pageBound(loadVolume(id, libraryOptions(options)).pages);
+        if (bound !== index.pageCount) {
+          result.problems.push(
+            `${file}: "pageCount" is ${index.pageCount}, but the last scan page of the stored volume is ${bound - 1}, so it must be ${bound}`,
+          );
+        }
       }
       const faults = checkIndex(index, options);
       result.problems.push(...faults);
@@ -1487,8 +1505,8 @@ export function expectedText(
   volume: Volume,
   index: VolumeIndex,
 ): string {
-  const page = volume.pages[sample.page];
-  if (page === undefined) return "";
+  const page = pageAt(volume.pages, sample.page);
+  if (page === null) return "";
   const facts = pageFacts(page);
   const part = index.parts.find((p) => p.id === sample.part);
   const span = part?.spans?.find((s) => s[0] === sample.page);

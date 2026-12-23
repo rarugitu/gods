@@ -115,7 +115,8 @@ The display forms come from `formatAddress(source, address, "en" | "pl")`: `Ilia
 }
 ```
 
-- `text` is the checksum and page count of the stored text the index was built from. An index whose checksum is not the one in `library/volumes.json` is stale: `loadIndex` refuses it, so no check can lean on it. `"text": null` marks an index written by hand for a volume whose text gives nothing to build from; it is checked for consistency only.
+- `pageCount` is one more than the highest scan page index of the volume, so every scan page is below it. It is **not** the number of pages that are stored: see [Scan pages that are not stored](#scan-pages-that-are-not-stored).
+- `text` is the checksum of the stored text the index was built from, and its `pages`, which is the same number as `pageCount`. An index whose checksum is not the one in `library/volumes.json` is stale: `loadIndex` refuses it, so no check can lean on it. `"text": null` marks an index written by hand for a volume whose text gives nothing to build from; it is checked for consistency only.
 - `printed` gives the printed page number of scan pages, in runs: scan page `from` carries number `first`, and so on up to `to`. Pages outside every run have no printed number. See [Printed page numbers](#printed-page-numbers).
 - `parts` lists what the volume holds, in page order. `pages` is the first and last scan page.
   - `kind: "text"` is text of a listed work. `source` and `division` (the levels above the last one: `[4]` is book 4; with `work` where the source has several) say which. `side` is `translation` or `original` in a volume that prints both. `translator` is a key of `people` and is recorded **per part**, because one volume can have two translators (Eneida: books 1–9 Dmochowski, 10–12 Jakubowski).
@@ -128,6 +129,17 @@ The display forms come from `formatAddress(source, address, "en" | "pl")`: `Ilia
 - `entries` (dictionaries): headword to scan pages. `partial: true` means that only some entries are listed, so a headword that is missing cannot be called wrong.
 
 Part ids made by the build: `book-<n>`, `book-<n>-original`, `argument-<n>`, `notes-<n>`. All others come from the profile.
+
+### Scan pages that are not stored
+
+A scan page is known by its **index**: the number in the page marker of `text.txt`, which is the number of the page image (see `sources/README.md` and `sources/FETCH-METHOD.md`). It is never the place of the page in the file. For the Polona volumes the two happen to agree, because their pages are numbered from 0 without gaps. For most of the other volumes they do not: the index is the leaf number of the scan, 24 volumes start at leaf 1, and leaves that the scan record leaves out are not stored, so `heimskringla-1` goes from 43 to 48 and holds 514 pages whose last index is 534.
+
+The build, `verify`, `sample`, `resolve`, `page` and `check` all go by the index. An index that is not stored, before the first page or in a gap, counts as **a page without text**: it has no printed number and holds no address, and it belongs to the part whose pages enclose it, so `page heimskringla-1 45` names the part and nothing else, and is not an error. Only a page above the last index does not exist. A mode gets the pages with those filled in (`context.pages[n]` is scan page `n`). So:
+
+- `pageCount` of `heimskringla-1` is 535, the manifest's `pageCount` (pages stored) is 514. Do not compare the two.
+- In a profile, an override or a hand index, write the scan page index: the number in the page marker, which is also the number the page image is fetched by. Never count pages in `text.txt`.
+- A part may run across a gap. A run of printed numbers never does: it ends at the last stored page before the gap and a new one starts after it (`heimskringla-1`: scan pages 17–43 carry 1–27, and 48 carries 28).
+- The "page opens" column of `sample` shows the stored text of the page with that index. For an index that is not stored it is empty.
 
 ## Commands
 
@@ -427,7 +439,7 @@ Where the stored text gives nothing to build from (no recognised text, or recogn
 
 (The numbers in this example are made up; they show the form.)
 
-- `pageCount` is the number of scan pages of the stored volume, or of the scan if the volume has no stored text.
+- `pageCount` is one more than the highest scan page index of the stored volume (see [Scan pages that are not stored](#scan-pages-that-are-not-stored)); `verify` says so if it is anything else. If the volume has no stored text, it is one more than the highest page index of the scan.
 - `printed` lists only runs that were seen on page images.
 - A part of text cited by line, section or page has `spans`, as in a built index; list only the pages that were looked at. Pages that are not listed cannot be resolved, which is the honest state.
 - A dictionary part has `entries`: the headword as the scheme writes it, and every scan page the entry stands on. `"partial": true` says that only some entries are listed: a citation of a headword that is missing is then answered "cannot be checked", not "wrong". Without `partial`, a missing headword is a mismatch, so leave it out only when every entry of the pages is listed.
@@ -438,7 +450,7 @@ Where the stored text gives nothing to build from (no recognised text, or recogn
 Three kinds of file are shared by everyone who indexes, and need care:
 
 - `passages-modes/registry.ts`: add your lines in alphabetical order and touch no others.
-- `schemes.json`: do not edit it while others are indexing. Write what must change (status, `basis`, `toConfirm`, a work that is missing) at the top of your `checks/<source>.md`, and the coordinator applies it. Work ids and names are also read by `content/data/sources.yaml`.
+- `schemes.json`: edit only the entries of the sources you are indexing, and only the lines that change (status, `basis`, `toConfirm`, example, a work that is missing): a small edit in place, never a rewrite or a reformat of the file, so that the entries of others stay as they are. Say what you changed, and why, at the top of your `checks/<source>.md`. Do not change the id or the name of a work that is already there without asking whoever coordinates: they are also read by `content/data/sources.yaml`, and a test compares the two. Anything outside your own entries (the grammar, `volumeNames`, another source) goes to the coordinator.
 - This document: the description of a mode lives in its module, the check of a source in `checks/<source>.md`. Neither needs an edit here.
 
 The shared helpers (`passages-pages.ts`, `passages-fit.ts`, `line-fit.ts`) and the registered modes are used by volumes that are already checked. If one of them does not do what your volume needs, write your own beside it rather than changing it.

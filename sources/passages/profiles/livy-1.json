@@ -1,0 +1,99 @@
+{
+  "format": 1,
+  "volume": "livy-1",
+  "people": {
+    "foster": "B. O. Foster"
+  },
+  "parts": [
+    {
+      "id": "title",
+      "kind": "other",
+      "title": "Half title, title page, contents",
+      "pages": [5, 9]
+    },
+    {
+      "id": "translators-preface",
+      "kind": "notes",
+      "role": "preface",
+      "title": "Translator's Preface",
+      "pages": [11, 12],
+      "by": "foster",
+      "head": "PREFACE"
+    },
+    {
+      "id": "introduction",
+      "kind": "notes",
+      "role": "introduction",
+      "title": "Introduction",
+      "pages": [13, 39],
+      "by": "foster",
+      "head": "INTRODUCTION"
+    },
+    {
+      "id": "manuscripts",
+      "kind": "notes",
+      "role": "sigla",
+      "title": "The Manuscripts",
+      "pages": [40, 40],
+      "by": "foster"
+    },
+    {
+      "id": "half-title",
+      "kind": "other",
+      "title": "Half title: Livy, From the Founding of the City, Book I",
+      "pages": [41, 41]
+    },
+    {
+      "id": "summary-1",
+      "kind": "notes",
+      "role": "summary",
+      "title": "Libri I Periocha / Summary of Book I",
+      "pages": [250, 255],
+      "about": [1]
+    },
+    {
+      "id": "book-2",
+      "kind": "other",
+      "title": "Book II, Latin and English, and its summary (not a listed source)",
+      "pages": [257, 479]
+    },
+    {
+      "id": "index",
+      "kind": "notes",
+      "role": "index",
+      "title": "Index of Names",
+      "pages": [481, 487],
+      "head": "INDEX OF NAMES"
+    },
+    {
+      "id": "publishers-list",
+      "kind": "other",
+      "title": "Printer's imprint; The Loeb Classical Library: list of volumes",
+      "pages": [488, 502]
+    }
+  ],
+  "text": {
+    "source": "livy",
+    "layout": "latin-loeb-prose",
+    "translator": "foster",
+    "facingError": 0,
+    "divisions": [
+      {
+        "id": "preface",
+        "title": "Praefatio / Preface",
+        "work": "preface",
+        "levels": 1,
+        "pages": [43, 49]
+      },
+      {
+        "id": "book-1",
+        "title": "Liber I / Book I",
+        "work": "history",
+        "division": [1],
+        "chapters": 60,
+        "pages": [49, 249],
+        "head": "^\\W*BOOK [I1l]\\b[.,]?"
+      }
+    ]
+  }
+}
