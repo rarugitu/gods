@@ -1,0 +1,1799 @@
+# Zeus: the English draft (task 3.1). Not translated, not checked, not approved.
+id: zeus
+pantheon: greek
+type: god
+name:
+  en: Zeus
+original:
+  text: Ζεύς
+  lang: grc
+otherNames:
+  - text: Jupiter
+    lang: en
+  - text: Jove
+    lang: en
+  - text: Jowisz
+    lang: pl
+  - text: Zews
+    lang: pl
+domains:
+  - domain: sky
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "71–74"
+        volume: hesiod-hymns
+        pages: [139]
+        quotes:
+          - text:
+              And he was reigning in heaven, himself holding the lightning and glowing
+              thunderbolt, when he had overcome by might his father Cronos
+      - source: iliad
+        passage: "15.187–193"
+        volume: iliad-2
+        pages: [131]
+        quotes:
+          - text:
+              when the lots were shaken, won for my portion the grey sea to be my
+              habitation for ever, and Hades won the murky darkness, while Zeus
+              won the broad heaven amid the air and the clouds
+  - domain: thunder
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "706–709"
+        volume: hesiod-hymns
+        pages: [187]
+        quotes:
+          - text:
+              thunder and lightning and the lurid thunderbolt, which are the shafts of
+              great Zeus
+  - domain: kingship
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "881–885"
+        volume: hesiod-hymns
+        pages: [199]
+        quotes:
+          - text:
+              the Titans, they pressed far-seeing Olympian Zeus to reign and to rule
+              over them, by Earth’s prompting. So he divided their dignities
+              amongst them
+      - source: hesiod
+        work: theogony
+        passage: "94–96"
+        volume: hesiod-hymns
+        pages: [141]
+        quotes:
+          - text:
+              For it is through the Muses and far-shooting Apollo that there are singers
+              and harpers upon the earth; but princes are of Zeus
+  - domain: justice
+    cites:
+      - source: hesiod
+        work: works-and-days
+        passage: "238–247"
+        volume: hesiod-hymns
+        pages: [77]
+        quotes:
+          - text:
+              But for those who practise violence and cruel deeds far-seeing Zeus, the
+              son of Cronos, ordains a punishment
+  - domain: hospitality
+    cites:
+      - source: hesiod
+        work: works-and-days
+        passage: "327–334"
+        volume: hesiod-hymns
+        pages: [83]
+        quotes:
+          - text: Alike with him who does wrong to a suppliant or a guest
+          - text:
+              truly Zeus himself is angry, and at the last lays on him a heavy requittal
+              for his evil doing
+      - source: iliad
+        passage: "13.624–625"
+        volume: iliad-2
+        pages: [59]
+        quotes:
+          - text:
+              wrath of Zeus, that thundereth aloud, the god of hospitality, who shall
+              some day destroy your high city
+symbols:
+  - id: thunderbolt
+    name: { en: thunderbolt }
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "853–858"
+        volume: hesiod-hymns
+        pages: [197]
+        quotes:
+          - text:
+              So when Zeus had raised up his might and seized his arms, thunder and
+              lightning and lurid thunderbolt, he leaped from Olympus and struck
+              him, and burned all the marvellous heads of the monster about him
+  - id: aegis
+    name: { en: aegis }
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "11–13"
+        volume: hesiod-hymns
+        pages: [135]
+        quotes:
+          - text: praising Zeus the aegis-holder and
+      - source: iliad
+        passage: "15.307–310"
+        volume: iliad-2
+        pages: [139]
+        quotes:
+          - text:
+              bearing the fell aegis, girt with shaggy fringe, awful, gleaming bright,
+              that the smith Hephaestus gave to Zeus to bear for the putting to
+              rout of warriors
+  - id: eagle
+    name: { en: eagle }
+    cites:
+      - source: iliad
+        passage: "24.290–298"
+        volume: iliad-2
+        pages: [595]
+        quotes:
+          - text:
+              make thou prayer unto the son of Cronos, lord of the dark clouds, the god
+              of Ida, that looketh down upon all the land of Troy
+          - text:
+              a bird of omen, even the swift messenger that to himself is dearest of
+              birds and is mightiest in strength
+      - source: iliad
+        passage: "24.302–321"
+        volume: iliad-2
+        pages: [595, 597]
+        quotes:
+          - text: So spake he in prayer, and Zeus the Counsellor
+            page: 595
+          - text:
+              Forthwith he sent an eagle, surest of omen among winged birds, the dusky
+              eagle, even the hunter, that men call also the black eagle
+            page: 597
+  - id: oak
+    name: { en: oak }
+    cites:
+      - source: iliad
+        passage: "5.692–693"
+        volume: iliad-1
+        pages: [271]
+        quotes:
+          - text:
+              made godlike Sarpedon to sit beneath a beauteous oak of Zeus that beareth
+              the aegis
+      - source: odyssey
+        passage: "19.296–299"
+        volume: odyssey-2
+        pages: [263]
+        quotes:
+          - text:
+              had gone to Dodona to hear the will of Zeus from the high-crested oak of
+              the god
+relatives:
+  - id: parent-cronos
+    kind: parent
+    name: { en: Cronos }
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "453–458"
+        volume: hesiod-hymns
+        pages: [169]
+        quotes:
+          - text: But Rhea was subject in love to Cronos and bare
+          - text:
+              and wise Zeus, father of gods and men, by whose thunder the wide earth is
+              shaken
+  - id: parent-rhea
+    kind: parent
+    name: { en: Rhea }
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "453–458"
+        volume: hesiod-hymns
+        pages: [169]
+        quotes:
+          - text: But Rhea was subject in love to Cronos and bare
+          - text:
+              and wise Zeus, father of gods and men, by whose thunder the wide earth is
+              shaken
+  - id: sibling-hestia
+    kind: sibling
+    name: { en: Hestia }
+    ref: hestia
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "453–458"
+        volume: hesiod-hymns
+        pages: [169]
+        quotes:
+          - text: But Rhea was subject in love to Cronos and bare
+          - text: splendid children, Hestia
+          - text:
+              and wise Zeus, father of gods and men, by whose thunder the wide earth is
+              shaken
+  - id: sibling-demeter
+    kind: sibling
+    name: { en: Demeter }
+    ref: demeter
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "453–458"
+        volume: hesiod-hymns
+        pages: [169]
+        quotes:
+          - text: But Rhea was subject in love to Cronos and bare
+          - text: Demeter, and gold-shod
+          - text:
+              and wise Zeus, father of gods and men, by whose thunder the wide earth is
+              shaken
+  - id: sibling-hera
+    kind: sibling
+    name: { en: Hera }
+    ref: hera
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "453–458"
+        volume: hesiod-hymns
+        pages: [169]
+        quotes:
+          - text: But Rhea was subject in love to Cronos and bare
+          - text:
+              Hera and strong Hades, pitiless in heart, who dwells under the earth, and
+              the loud-crashing Earth-Shaker
+          - text:
+              and wise Zeus, father of gods and men, by whose thunder the wide earth is
+              shaken
+  - id: sibling-hades
+    kind: sibling
+    name: { en: Hades }
+    ref: hades
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "453–458"
+        volume: hesiod-hymns
+        pages: [169]
+        quotes:
+          - text: But Rhea was subject in love to Cronos and bare
+          - text:
+              Hera and strong Hades, pitiless in heart, who dwells under the earth, and
+              the loud-crashing Earth-Shaker
+          - text:
+              and wise Zeus, father of gods and men, by whose thunder the wide earth is
+              shaken
+  - id: sibling-poseidon
+    kind: sibling
+    name: { en: Poseidon }
+    ref: poseidon
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "453–458"
+        volume: hesiod-hymns
+        pages: [169]
+        quotes:
+          - text: But Rhea was subject in love to Cronos and bare
+          - text:
+              Hera and strong Hades, pitiless in heart, who dwells under the earth, and
+              the loud-crashing Earth-Shaker
+          - text:
+              and wise Zeus, father of gods and men, by whose thunder the wide earth is
+              shaken
+      - source: hesiod
+        work: works-and-days
+        passage: "667–669"
+        volume: hesiod-hymns
+        pages: [109]
+        quotes:
+          - text: Poseidon the Earth-Shaker be set upon it, or Zeus,
+  - id: consort-hera
+    kind: consort
+    name: { en: Hera }
+    ref: hera
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "921–923"
+        volume: hesiod-hymns
+        pages: [203]
+        quotes:
+          - text:
+              "Lastly, he made Hera his blooming wife: and she was joined in love with
+              the king of gods and men, and brought forth Hebe and Ares and
+              Hileithyia"
+      - source: iliad
+        passage: "18.356–367"
+        volume: iliad-2
+        pages: [325]
+        quotes:
+          - text: but Zeus spake unto Hera, his sister and his wife
+  - id: consort-metis
+    kind: consort
+    name: { en: Metis }
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "886–893"
+        volume: hesiod-hymns
+        pages: [199, 201]
+        quotes:
+          - text:
+              Now Zeus, king of the gods, made; Metis his wife first, and she was wisest
+              among gods and mortal men
+            page: 199
+  - id: consort-themis
+    kind: consort
+    name: { en: Themis }
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "901–906"
+        volume: hesiod-hymns
+        pages: [201]
+        quotes:
+          - text:
+              Next he married bright Themis who bare the Horae (Hours), and Eunomia
+              (Order), Diké (Justice), and blooming Eirene (Peace), who mind the
+              works of mortal men
+      - source: hesiod
+        work: theogony
+        passage: "886–893"
+        volume: hesiod-hymns
+        pages: [199, 201]
+        quotes:
+          - text:
+              Now Zeus, king of the gods, made; Metis his wife first, and she was wisest
+              among gods and mortal men
+            page: 199
+  - id: consort-eurynome
+    kind: consort
+    name: { en: Eurynome }
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "907–911"
+        volume: hesiod-hymns
+        pages: [201]
+        quotes:
+          - text:
+              And Eurynome, the daughter of Ocean, beautiful in form, bare him three
+              fair-cheeked Charites (Graces), Aglaea, and Euphrosyne, and
+      - source: hesiod
+        work: theogony
+        passage: "886–893"
+        volume: hesiod-hymns
+        pages: [199, 201]
+        quotes:
+          - text:
+              Now Zeus, king of the gods, made; Metis his wife first, and she was wisest
+              among gods and mortal men
+            page: 199
+  - id: consort-demeter
+    kind: consort
+    name: { en: Demeter }
+    ref: demeter
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "912–914"
+        volume: hesiod-hymns
+        pages: [201]
+        quotes:
+          - text:
+              Also he came to the bed of all-nourishing Demeter, and she bare
+              white-armed Persephone whom Aidoneus carried off from her mother;
+              but wise Zeus gave her to him
+      - source: odyssey
+        passage: "11.217–218"
+        volume: odyssey-1
+        pages: [423]
+        quotes:
+          - text: in no wise does Persephone, the daughter of Zeus, deceive thee
+  - id: consort-mnemosyne
+    kind: consort
+    name: { en: Mnemosyne }
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "53–62"
+        volume: hesiod-hymns
+        pages: [139]
+        quotes:
+          - text:
+              Them in Pieria did Mnemosyne (Memory), who reigns over the hills of
+              Eleuther, bear of union with the father, the son of Cronos
+          - text:
+              For nine nights did wise Zeus lie with her, entering her holy bed remote
+              from the immortals
+  - id: consort-leto
+    kind: consort
+    name: { en: Leto }
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "918–920"
+        volume: hesiod-hymns
+        pages: [201]
+        quotes:
+          - text:
+              And Leto was joined in love with Zeus who holds the aegis, and bare Apollo
+              and Artemis delighting in arrows, children lovely above all the
+              sons of Heaven
+  - id: consort-maia
+    kind: consort
+    name: { en: Maia }
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "938–939"
+        volume: hesiod-hymns
+        pages: [205]
+        quotes:
+          - text:
+              And Maia, the daughter of Atlas, bare to Zeus glorious Hermes, the herald
+              of the deathless gods, for she went up into his holy bed
+  - id: consort-semele
+    kind: consort
+    name: { en: Semele }
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "940–942"
+        volume: hesiod-hymns
+        pages: [205]
+        quotes:
+          - text:
+              And Semele, daughter of Cadmus was joined with him in love and bare him a
+              splendid son, joyous
+          - text: Dionysus,—a mortal woman an immortal son. And now they both are gods
+      - source: homeric-hymns
+        passage: "7.55–57"
+        volume: hesiod-hymns
+        pages: [489]
+        quotes:
+          - text:
+              I am loud-crying Dionysus whom Cadmus’ daughter Semele bare of union with
+              Zeus.
+  - id: consort-alcmene
+    kind: consort
+    name: { en: Alcmene }
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "943–944"
+        volume: hesiod-hymns
+        pages: [205]
+        quotes:
+          - text:
+              And Alemena was joined in love with Zeus who drives the clouds and bare
+              mighty Heracles
+  - id: child-athena
+    kind: child
+    name: { en: Athena }
+    ref: athena
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "11–13"
+        volume: hesiod-hymns
+        pages: [135]
+        quotes:
+          - text:
+              queenly Hera of Argos who walks on golden sandals and the daughter of Zeus
+              the aegis-holder bright-eyed Athene
+  - id: child-apollo
+    kind: child
+    name: { en: Apollo }
+    ref: apollo
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "918–920"
+        volume: hesiod-hymns
+        pages: [201]
+        quotes:
+          - text:
+              And Leto was joined in love with Zeus who holds the aegis, and bare Apollo
+              and Artemis delighting in arrows, children lovely above all the
+              sons of Heaven
+  - id: child-artemis
+    kind: child
+    name: { en: Artemis }
+    ref: artemis
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "918–920"
+        volume: hesiod-hymns
+        pages: [201]
+        quotes:
+          - text:
+              And Leto was joined in love with Zeus who holds the aegis, and bare Apollo
+              and Artemis delighting in arrows, children lovely above all the
+              sons of Heaven
+  - id: child-ares
+    kind: child
+    name: { en: Ares }
+    ref: ares
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "921–923"
+        volume: hesiod-hymns
+        pages: [203]
+        quotes:
+          - text:
+              "Lastly, he made Hera his blooming wife: and she was joined in love with
+              the king of gods and men, and brought forth Hebe and Ares and
+              Hileithyia"
+      - source: apollodorus
+        work: library
+        passage: "1.3.1"
+        volume: apollodorus-1
+        pages: [79]
+        quotes:
+          - text: Now Zeus wedded Hera and begat Hebe, Ilithyia, and Ares
+  - id: child-hermes
+    kind: child
+    name: { en: Hermes }
+    ref: hermes
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "938–939"
+        volume: hesiod-hymns
+        pages: [205]
+        quotes:
+          - text:
+              And Maia, the daughter of Atlas, bare to Zeus glorious Hermes, the herald
+              of the deathless gods, for she went up into his holy bed
+  - id: child-dionysus
+    kind: child
+    name: { en: Dionysus }
+    ref: dionysus
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "940–942"
+        volume: hesiod-hymns
+        pages: [205]
+        quotes:
+          - text:
+              And Semele, daughter of Cadmus was joined with him in love and bare him a
+              splendid son, joyous
+          - text: Dionysus,—a mortal woman an immortal son. And now they both are gods
+      - source: homeric-hymns
+        passage: "7.55–57"
+        volume: hesiod-hymns
+        pages: [489]
+        quotes:
+          - text:
+              I am loud-crying Dionysus whom Cadmus’ daughter Semele bare of union with
+              Zeus.
+  - id: child-hephaestus
+    kind: child
+    name: { en: Hephaestus }
+    ref: hephaestus
+    variant: v-hephaestus
+    cites:
+      - source: iliad
+        passage: "14.330–345"
+        volume: iliad-2
+        pages: [101, 103]
+        quotes:
+          - text: Most dread son of Cronos, what a word hast thou said
+            page: 101
+          - text:
+              thou hast a chamber, that thy dear son Hephaestus fashioned for thee, and
+              fitted strong doors upon the door-posts
+            page: 101
+      - source: apollodorus
+        work: library
+        passage: "1.3.5"
+        volume: apollodorus-1
+        pages: [85, 87]
+        quotes:
+          - text: Hera gave birth to Hephaestus without intercourse with the other sex
+            page: 85
+          - text: but according to Homer he was
+            page: 85
+          - text: one of her children by Zeus
+            page: 87
+  - id: child-persephone
+    kind: child
+    name: { en: Persephone }
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "912–914"
+        volume: hesiod-hymns
+        pages: [201]
+        quotes:
+          - text:
+              Also he came to the bed of all-nourishing Demeter, and she bare
+              white-armed Persephone whom Aidoneus carried off from her mother;
+              but wise Zeus gave her to him
+      - source: odyssey
+        passage: "11.217–218"
+        volume: odyssey-1
+        pages: [423]
+        quotes:
+          - text: in no wise does Persephone, the daughter of Zeus, deceive thee
+  - id: child-heracles
+    kind: child
+    name: { en: Heracles }
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "943–944"
+        volume: hesiod-hymns
+        pages: [205]
+        quotes:
+          - text:
+              And Alemena was joined in love with Zeus who drives the clouds and bare
+              mighty Heracles
+  - id: child-hebe
+    kind: child
+    name: { en: Hebe }
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "921–923"
+        volume: hesiod-hymns
+        pages: [203]
+        quotes:
+          - text:
+              "Lastly, he made Hera his blooming wife: and she was joined in love with
+              the king of gods and men, and brought forth Hebe and Ares and
+              Hileithyia"
+      - source: hesiod
+        work: theogony
+        passage: "950–953"
+        volume: hesiod-hymns
+        pages: [205]
+        quotes:
+          - text:
+              made Hebe the child of great Zeus and gold-shod Hera his shy wife in snowy
+              Olympus
+  - id: child-eileithyia
+    kind: child
+    name: { en: Eileithyia }
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "921–923"
+        volume: hesiod-hymns
+        pages: [203]
+        quotes:
+          - text:
+              "Lastly, he made Hera his blooming wife: and she was joined in love with
+              the king of gods and men, and brought forth Hebe and Ares and
+              Hileithyia"
+      - source: apollodorus
+        work: library
+        passage: "1.3.1"
+        volume: apollodorus-1
+        pages: [79]
+        quotes:
+          - text: Now Zeus wedded Hera and begat Hebe, Ilithyia, and Ares
+  - id: counterpart-jupiter
+    kind: counterpart
+    name: { en: Jupiter }
+    ref: roman/jupiter
+    cites:
+      - source: smith
+        passage: Zeus
+        volume: smith-3
+        pages: [1335]
+        quotes:
+          - text:
+              were recognised not only by the Greeks, but were adopted also by the
+              Romans, who, in particular, identified their Jupiter with the
+              Greek Zeus.
+summary:
+  - id: s1
+    text:
+      en: Zeus is the king of the gods and the greatest among them.
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "886–893"
+        volume: hesiod-hymns
+        pages: [199, 201]
+        quotes:
+          - text:
+              Now Zeus, king of the gods, made; Metis his wife first, and she was wisest
+              among gods and mortal men
+            page: 199
+      - source: homeric-hymns
+        passage: "23.1–4"
+        volume: hesiod-hymns
+        pages: [505]
+        quotes:
+          - text:
+              Zeus, chiefest among the gods and greatest, all-seeing, the lord of all,
+              the fulfiller who whispers words of wisdom to Themis as she sits
+              leaning towards him.
+            shown:
+              en: {}
+  - id: s2
+    text:
+      en:
+        He is a son of Cronos and Rhea, and Hesiod calls him the father of gods and
+        men.
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "453–458"
+        volume: hesiod-hymns
+        pages: [169]
+        quotes:
+          - text: But Rhea was subject in love to Cronos and bare
+          - text:
+              and wise Zeus, father of gods and men, by whose thunder the wide earth is
+              shaken
+  - id: s3
+    text:
+      en: His sister [[hera|Hera]] is his wife.
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "921–923"
+        volume: hesiod-hymns
+        pages: [203]
+        quotes:
+          - text:
+              "Lastly, he made Hera his blooming wife: and she was joined in love with
+              the king of gods and men, and brought forth Hebe and Ares and
+              Hileithyia"
+      - source: iliad
+        passage: "18.356–367"
+        volume: iliad-2
+        pages: [325]
+        quotes:
+          - text: but Zeus spake unto Hera, his sister and his wife
+  - id: s4
+    text:
+      en: He reigns in the sky and holds the lightning and the thunderbolt.
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "71–74"
+        volume: hesiod-hymns
+        pages: [139]
+        quotes:
+          - text:
+              And he was reigning in heaven, himself holding the lightning and glowing
+              thunderbolt, when he had overcome by might his father Cronos
+            shown:
+              en: {}
+      - source: iliad
+        passage: "15.187–193"
+        volume: iliad-2
+        pages: [131]
+        quotes:
+          - text:
+              when the lots were shaken, won for my portion the grey sea to be my
+              habitation for ever, and Hades won the murky darkness, while Zeus
+              won the broad heaven amid the air and the clouds
+  - id: s5
+    text:
+      en: He overcomes his father Cronos by might and drives the Titans from heaven.
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "71–74"
+        volume: hesiod-hymns
+        pages: [139]
+        quotes:
+          - text:
+              And he was reigning in heaven, himself holding the lightning and glowing
+              thunderbolt, when he had overcome by might his father Cronos
+      - source: hesiod
+        work: theogony
+        passage: "820–835"
+        volume: hesiod-hymns
+        pages: [195]
+        quotes:
+          - text:
+              But when Zeus had driven the Titans from heaven, huge Earth bare her
+              youngest child Typhoeus of the love of Tartarus, by the aid of
+              golden Aphrodite
+myths:
+  - id: birth
+    title:
+      en: The birth of Zeus
+    claims:
+      - id: birth-1
+        text:
+          en: Cronos swallows each of his children as it is born.
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: "459–467"
+            volume: hesiod-hymns
+            pages: [169]
+            quotes:
+              - text: These great Cronos swallowed as each came forth from the womb to his
+              - text: "watched and swallowed down his children: and unceasing grief seized Rhea"
+      - id: birth-2
+        text:
+          en:
+            He has learned from Earth and Heaven that his own son is destined to
+            overcome him.
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: "459–467"
+            volume: hesiod-hymns
+            pages: [169]
+            quotes:
+              - text: These great Cronos swallowed as each came forth from the womb to his
+              - text:
+                  For he learned from Earth and starry Heaven that he was destined to be
+                  overcome by his own son, strong though he was, through the
+                  contriving of great Zeus
+      - id: birth-3
+        text:
+          en:
+            When Rhea is about to bear Zeus, she asks her parents, Earth and Heaven, for
+            a plan to hide the birth.
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: "468–473"
+            volume: hesiod-hymns
+            pages: [169]
+            quotes:
+              - text:
+                  But when she was about to bear Zeus, the father of gods and men, then she
+                  besought her own dear parents, Earth and starry Heaven, to
+                  devise some plan with her that the birth of her dear child
+                  might be concealed
+          - source: hesiod
+            work: theogony
+            passage: "459–467"
+            volume: hesiod-hymns
+            pages: [169]
+            quotes:
+              - text: "watched and swallowed down his children: and unceasing grief seized Rhea"
+      - id: birth-4
+        text:
+          en:
+            They send her to Lyctus in Crete when she is ready to bear Zeus, the
+            youngest of her children.
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: "474–480"
+            volume: hesiod-hymns
+            pages: [171]
+            quotes:
+              - text:
+                  So they sent her to Lyctus, to the rich land of Crete, when she was ready
+                  to bear great Zeus, the youngest of her children.
+              - text: Him did vast Earth receive from Rhea in wide Crete
+      - id: birth-5
+        text:
+          en: Earth receives the child from Rhea and hides him in a cave on Mount Aegeum.
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: "474–480"
+            volume: hesiod-hymns
+            pages: [171]
+            quotes:
+              - text: Him did vast Earth receive from Rhea in wide Crete
+          - source: hesiod
+            work: theogony
+            passage: "481–484"
+            volume: hesiod-hymns
+            pages: [171]
+            quotes:
+              - text: Thither came Earth
+              - text: him swiftly through the black night to Lyctus first
+              - text:
+                  and took him in her arms and hid him in a remote cave beneath the secret
+                  places of the holy earth on thick-wooded Mount Aegeum
+      - id: birth-6
+        text:
+          en:
+            Cronos is given a great stone wrapped in swaddling clothes and swallows it
+            in place of the child.
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: "485–491"
+            volume: hesiod-hymns
+            pages: [171]
+            quotes:
+              - text:
+                  but to the mightily ruling son of Heaven, the earlier king of the gods,
+                  she gave a great stone wrapped in swaddling clothes
+              - text: Then he took it in his hands and thrust it down into his belly
+          - source: apollodorus
+            work: library
+            passage: "1.1.7"
+            volume: apollodorus-1
+            pages: [71, 73]
+            quotes:
+              - text:
+                  But Rhea wrapped a stone in swaddling clothes and gave it to Cronus to
+                  swallow, as if it were the new-born child.
+                page: 73
+      - id: birth-7
+        text:
+          en:
+            Later Cronos brings his children up again, and the stone he swallowed last
+            comes up first.
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: "492–496"
+            volume: hesiod-hymns
+            pages: [171]
+            quotes:
+              - text: After that, the strength and glorious limbs of the
+              - text: great Cronos the wily
+              - text:
+                  suggestions of Earth, and brought up again his offspring, vanquished by
+                  the arts and might of his own son
+          - source: hesiod
+            work: theogony
+            passage: "497–500"
+            volume: hesiod-hymns
+            pages: [171]
+            quotes:
+              - text:
+                  and he vomited up first the stone which he had swallowed last. And Zeus
+                  set it fast in the wide-pathed earth at goodly Pytho under the
+                  glens of Parnassus, to be a sign thenceforth and a marvel to
+                  mortal men
+      - id: birth-8
+        text:
+          en: Zeus sets the stone at Pytho, under Parnassus, as a sign for mortal men.
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: "497–500"
+            volume: hesiod-hymns
+            pages: [171]
+            quotes:
+              - text:
+                  and he vomited up first the stone which he had swallowed last. And Zeus
+                  set it fast in the wide-pathed earth at goodly Pytho under the
+                  glens of Parnassus, to be a sign thenceforth and a marvel to
+                  mortal men
+  - id: titans
+    title:
+      en: The war with the Titans
+    claims:
+      - id: titans-1
+        text:
+          en:
+            Zeus frees his father's brothers, the sons of Heaven, from their bonds, and
+            they give him thunder, the thunderbolt and lightning.
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: "501–506"
+            volume: hesiod-hymns
+            pages: [173]
+            quotes:
+              - text: bonds the brothers of his father, sons of Heaven
+              - text:
+                  "and gave him thunder and the glowing thunderbolt and lightning: for
+                  before that, huge Earth had"
+          - source: apollodorus
+            work: library
+            passage: "1.2.1"
+            volume: apollodorus-1
+            pages: [73, 75]
+            quotes:
+              - text:
+                  So he slew their gaoleress Campe, and loosed their bonds. And the Cyclopes
+                  then gave Zeus thunder and lightning and a thunderbolt
+                page: 75
+      - id: titans-2
+        text:
+          en:
+            For ten full years the Titans, the former gods, fight from Othrys against
+            the gods born of Rhea and Cronos, who fight from
+            [[glossary:olympus|Olympus]].
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: "629–638"
+            volume: hesiod-hymns
+            pages: [181]
+            quotes:
+              - text:
+                  For the Titan gods and as many as sprang from Cronos had long been
+                  fighting together in stubborn war
+              - text:
+                  Titans from high Othrys, but the gods, givers of good, whom rich-haired
+                  Rhea bare in union with Cronos, from Olympus
+              - text: fighting continually with one another at that time for ten full years
+          - source: hesiod
+            work: theogony
+            passage: "423–428"
+            volume: hesiod-hymns
+            pages: [167]
+            quotes:
+              - text:
+                  no wrong nor took anything away of all that was her portion among the
+                  former Titan gods
+      - id: titans-3
+        text:
+          en:
+            On Earth's advice, Zeus and the other children of Rhea bring Obriareus,
+            Cottus and Gyes out of their bonds and up to the light.
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: "617–628"
+            volume: hesiod-hymns
+            pages: [181]
+            quotes:
+              - text: with Obriareus and Cottus and Gyes, he bound them in cruel bonds
+              - text:
+                  But the son of Cronos and the other deathless gods whom rich-haired Rhea
+                  bare from union with Cronos, brought them up again to the
+                  light at Earth’s advising
+          - source: hesiod
+            work: theogony
+            passage: "664–670"
+            volume: hesiod-hymns
+            pages: [183]
+            quotes:
+              - text:
+                  all that were born of Cronos together with those dread, mighty ones of
+                  overwhelming strength whom Zeus brought up to the light from
+                  Erebus beneath the earth
+      - id: titans-4
+        text:
+          en:
+            Zeus then holds back his might no longer and comes from heaven and Olympus
+            hurling his lightning.
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: "687–699"
+            volume: hesiod-hymns
+            pages: [185, 187]
+            quotes:
+              - text:
+                  Then Zeus no longer held back his might; but straight his heart was filled
+                  with fury and he showed forth all his strength. From Heaven
+                  and from Olympus he came forthwith, hurling his lightning
+                page: 185
+      - id: titans-5
+        text:
+          en:
+            These three fight among the foremost, hurl the Titans beneath the earth and
+            bind them in chains.
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: "711–721"
+            volume: hesiod-hymns
+            pages: [187]
+            quotes:
+              - text:
+                  And amongst the foremost Cottus and Briareos and Gyes insatiate for war
+                  raised fierce fighting
+              - text:
+                  overshadowed the Titans with their missiles, and hurled them beneath the
+                  wide-pathed earth, and bound them in bitter chains when they
+                  had conquered them by their strength
+      - id: titans-6
+        text:
+          en: By the counsel of Zeus the Titan gods stay hidden in
+            [[glossary:tartarus|Tartarus]], and the three live there as his
+            trusty warders.
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: "729–735"
+            volume: hesiod-hymns
+            pages: [189]
+            quotes:
+              - text:
+                  There by the counsel of Zeus who drives the clouds the Titan gods are
+                  hidden under misty gloom
+              - text:
+                  There Gyes and Cottus and great-souled Obriareus live, trusty warders of
+                  Zeus who holds the aegis
+          - source: apollodorus
+            work: library
+            passage: "1.2.1"
+            volume: apollodorus-1
+            pages: [73, 75]
+            quotes:
+              - text:
+                  Armed with these weapons the gods overcame the Titans, shut them up in
+                  Tartarus, and appointed the Hundred-handers their guards
+                page: 75
+      - id: titans-7
+        text:
+          en:
+            When the war is over, the gods urge Zeus to reign over them, and he divides
+            their honours among them.
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: "881–885"
+            volume: hesiod-hymns
+            pages: [199]
+            quotes:
+              - text: But when the blessed gods had finished their toil
+              - text:
+                  the Titans, they pressed far-seeing Olympian Zeus to reign and to rule
+                  over them, by Earth’s prompting. So he divided their dignities
+                  amongst them
+  - id: typhoeus
+    title:
+      en: The fight with Typhoeus
+    claims:
+      - id: typhoeus-1
+        text:
+          en:
+            After Zeus has driven the Titans from heaven, Earth bears her youngest
+            child, Typhoeus.
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: "820–835"
+            volume: hesiod-hymns
+            pages: [195]
+            quotes:
+              - text:
+                  But when Zeus had driven the Titans from heaven, huge Earth bare her
+                  youngest child Typhoeus of the love of Tartarus, by the aid of
+                  golden Aphrodite
+      - id: typhoeus-2
+        text:
+          en: A hundred snake heads grow from his shoulders.
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: "820–835"
+            volume: hesiod-hymns
+            pages: [195]
+            quotes:
+              - text:
+                  But when Zeus had driven the Titans from heaven, huge Earth bare her
+                  youngest child Typhoeus of the love of Tartarus, by the aid of
+                  golden Aphrodite
+              - text:
+                  shoulders grew an hundred heads of a snake, a fearful dragon, with dark,
+                  flickering tongues
+      - id: typhoeus-3
+        text:
+          en:
+            Typhoeus would have come to reign over mortals and immortals if Zeus had not
+            been quick to perceive it.
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: "836–843"
+            volume: hesiod-hymns
+            pages: [195, 197]
+            quotes:
+              - text:
+                  would have come to reign over mortals and immortals, had not the father of
+                  men and gods been quick to perceive it. But he thundered hard
+                  and mightily
+                page: 195
+      - id: typhoeus-4
+        text:
+          en:
+            Zeus seizes his arms, thunder, lightning and the thunderbolt, leaps from
+            Olympus and strikes him.
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: "853–858"
+            volume: hesiod-hymns
+            pages: [197]
+            quotes:
+              - text:
+                  So when Zeus had raised up his might and seized his arms, thunder and
+                  lightning and lurid thunderbolt, he leaped from Olympus and
+                  struck him, and burned all the marvellous heads of the monster
+                  about him
+      - id: typhoeus-5
+        text:
+          en: Typhoeus is conquered and hurled down, and Zeus casts him into Tartarus.
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: "853–858"
+            volume: hesiod-hymns
+            pages: [197]
+            quotes:
+              - text:
+                  But when Zeus had conquered him and lashed him with strokes, Typhoeus was
+                  hurled down, a maimed wreck
+          - source: hesiod
+            work: theogony
+            passage: "859–868"
+            volume: hesiod-hymns
+            pages: [197, 199]
+            quotes:
+              - text: And in the bitterness of his anger Zeus cast him into wide Tartarus
+                page: 199
+  - id: prometheus
+    title:
+      en: Prometheus, fire and Pandora
+    claims:
+      - id: prometheus-1
+        text:
+          en:
+            At Mecone, Prometheus cuts up a great ox and sets out the portions to trick
+            Zeus.
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: "535–541"
+            volume: hesiod-hymns
+            pages: [175]
+            quotes:
+              - text:
+                  when the gods and mortal men were divided at Mecone, even then Prometheus
+                  was forward to cut up a great ox and set portions before them,
+                  trying to befool the mind of Zeus
+      - id: prometheus-2
+        text:
+          en: For Zeus he sets out the white bones, covered with shining fat.
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: "535–541"
+            volume: hesiod-hymns
+            pages: [175]
+            quotes:
+              - text:
+                  Zeus he put the white bones dressed up with cunning art and covered with
+                  shining fat
+      - id: prometheus-3
+        text:
+          en: Zeus sees the trick and from that time keeps fire from mortal men.
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: "542–552"
+            volume: hesiod-hymns
+            pages: [175]
+            quotes:
+              - text:
+                  But Zeus, whose wisdom is everlasting, saw and failed not to perceive the
+                  trick, and in his heart he thought mischief against mortal men
+                  which also was to be fulfilled
+          - source: hesiod
+            work: theogony
+            passage: "558–564"
+            volume: hesiod-hymns
+            pages: [175, 177]
+            quotes:
+              - text:
+                  and from that time he was always mindful of the trick, and would not give
+                  the power of unweatying fire to the Melian
+                page: 177
+              - text: race of mortal men who live on the earth
+                page: 177
+      - id: prometheus-4
+        text:
+          en: Prometheus steals fire for men in a hollow fennel stalk.
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: "565–569"
+            volume: hesiod-hymns
+            pages: [177]
+            quotes:
+              - text:
+                  But the noble son of Iapetus outwitted him and stole the far-seen gleam of
+                  unwearying fire in a hollow fennel stalk
+          - source: apollodorus
+            work: library
+            passage: "1.7.1"
+            volume: apollodorus-1
+            pages: [115, 117]
+            quotes:
+              - text:
+                  Prometheus moulded men out of water and earth® and gave them aiso fire,
+                  which, unknown to Zeus, he had hidden in a stalk of fennel
+                page: 115
+      - id: prometheus-5
+        text:
+          en:
+            As the price of fire, Zeus has [[hephaestus|Hephaestus]] shape a maiden out
+            of earth.
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: "570–572"
+            volume: hesiod-hymns
+            pages: [177]
+            quotes:
+              - text:
+                  Forthwith he made an evil thing for men as the price of fire; for the very
+                  famous Limping God formed of earth the likeness of a shy
+                  maiden as the son of Cronos willed
+          - source: hesiod
+            work: works-and-days
+            passage: "60–68"
+            volume: hesiod-hymns
+            pages: [63]
+            quotes:
+              - text:
+                  And he bade famous Hephaestus make haste and mix earth with water and to
+                  put in it the voice and strength of human kind, and fashion a
+                  sweet, lovely maiden-shape, like to the immortal goddesses in
+                  face
+      - id: prometheus-6
+        text:
+          en: She is called Pandora, because all who dwell on Olympus each give a gift.
+        cites:
+          - source: hesiod
+            work: works-and-days
+            passage: "69–82"
+            volume: hesiod-hymns
+            pages: [63, 65]
+            quotes:
+              - text: Pandora.! because all they
+                page: 65
+              - text: who dwelt_on—Olympus
+                page: 65
+              - text: gave each a gift, a plague to men who eat
+                page: 65
+      - id: prometheus-7
+        text:
+          en:
+            The woman takes the lid off a great jar and scatters what it holds, to the
+            sorrow of men; only Hope stays inside.
+        cites:
+          - source: hesiod
+            work: works-and-days
+            passage: "90–99"
+            volume: hesiod-hymns
+            pages: [65]
+            quotes:
+              - text: But the woman took
+              - text:
+                  off the great lid of the jar? with her hands and scattered all these and
+                  her thought caused sorrow
+              - text: and mischief to men
+              - text:
+                  Only Hope remained there in an unbreakable home within under the rim of
+                  the great jar, and did not fly out at the door
+      - id: prometheus-8
+        text:
+          en:
+            Zeus binds Prometheus in chains and sets on him an eagle that eats his
+            liver.
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: "521–525"
+            volume: hesiod-hymns
+            pages: [173]
+            quotes:
+              - text:
+                  Prometheus he bound with inextricable bonds, cruel chains, and drove a
+                  shaft through his middle, and set on him a long-winged eagle,
+                  which used to eat
+              - text: his immortal liver; but by night the liver grew as
+          - source: hesiod
+            work: theogony
+            passage: "613–616"
+            volume: hesiod-hymns
+            pages: [179, 181]
+            quotes:
+              - text: So it is not possible to deceive or go beyond the will of Zeus
+                page: 179
+              - text: Prometheus, escaped his heavy anger
+                page: 181
+              - text: strong bands confined him, although he knew many a wile
+                page: 181
+        flags:
+          - note:
+              'Sensitive content (guide, section 6): "an eagle that eats his liver"
+              names the act once, as Hesiod does ("which used to eat his
+              immortal liver"). Is this wording acceptable, or should the
+              sentence stop at the eagle?'
+            by: drafter
+            date: 2026-12-23
+            status: open
+  - id: athena
+    title:
+      en: The birth of Athena
+    claims:
+      - id: athena-1
+        text:
+          en: Zeus makes Metis, the wisest among gods and mortal men, his first wife.
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: "886–893"
+            volume: hesiod-hymns
+            pages: [199, 201]
+            quotes:
+              - text:
+                  Now Zeus, king of the gods, made; Metis his wife first, and she was wisest
+                  among gods and mortal men
+                page: 199
+      - id: athena-2
+        text:
+          en:
+            When she is about to bear [[athena|Athena]], Zeus deceives her with words
+            and puts her in his own belly.
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: "886–893"
+            volume: hesiod-hymns
+            pages: [199, 201]
+            quotes:
+              - text:
+                  But when she was about to bring forth the goddess bright-eyed Athene; Zeus
+                  craftily deceived her with cunning words and put her in his
+                  own belly, as Earth and starry Heaven advised
+                page: 199
+      - id: athena-3
+        text:
+          en:
+            Earth and Heaven advise this, so that no other god shall be king in place of
+            Zeus.
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: "886–893"
+            volume: hesiod-hymns
+            pages: [199, 201]
+            quotes:
+              - text:
+                  But when she was about to bring forth the goddess bright-eyed Athene; Zeus
+                  craftily deceived her with cunning words and put her in his
+                  own belly, as Earth and starry Heaven advised
+                page: 199
+              - text:
+                  to the end that no other should hold royal sway over the eternal gods in
+                  place of Zeus
+                page: 201
+      - id: athena-4
+        text:
+          en:
+            After a daughter, Metis is destined to bear a son who will be king of gods
+            and men.
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: "894–900"
+            volume: hesiod-hymns
+            pages: [201]
+            quotes:
+              - text:
+                  for very wise children were destined to be born of her, first the maiden
+                  bright-eyed Tritogeneia, equal to her father in strength and
+                  in wise understanding
+              - text:
+                  but afterwards she was to bear a son of overbearing spirit, king of gods
+                  and men
+      - id: athena-5
+        text:
+          en: Zeus himself gives birth to Athena from his own head.
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: "924–926"
+            volume: hesiod-hymns
+            pages: [203]
+            quotes:
+              - text: But Zeus himself gave birth from his own head to bright-eyed Tritogeneia
+          - source: homeric-hymns
+            passage: "28.4–16"
+            volume: hesiod-hymns
+            pages: [511]
+            quotes:
+              - text:
+                  But Athena sprang quickly from the immortal head and stood before Zeus who
+                  holds the aegis, shaking a sharp spear
+      - id: athena-6
+        text:
+          en:
+            In the *Homeric Hymns*, she springs from his head in arms of gold, shaking a
+            sharp spear.
+        cites:
+          - source: homeric-hymns
+            passage: "28.4–16"
+            volume: hesiod-hymns
+            pages: [511]
+            quotes:
+              - text:
+                  From his awful head wise Zeus himself bare her arrayed in warlike arms of
+                  flashing gold, and awe seized all the gods as they gazed.
+              - text:
+                  But Athena sprang quickly from the immortal head and stood before Zeus who
+                  holds the aegis, shaking a sharp spear
+      - id: athena-7
+        text:
+          en: "[[hera|Hera]], angry with Zeus, bears Hephaestus without union with him."
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: "927–929"
+            volume: hesiod-hymns
+            pages: [203]
+            quotes:
+              - text:
+                  But Hera without union with Zeus—for she was very angry and quarrelled
+                  with her mate—bare famous Hephaestus, who is skilled in crafts
+                  more than all the sons of Heaven
+  - id: thetis
+    title:
+      en: The promise to Thetis
+    claims:
+      - id: thetis-1
+        text:
+          en:
+            In the *Iliad*, Thetis asks Zeus to give might to the Trojans until the
+            Achaeans honour her son.
+        cites:
+          - source: iliad
+            passage: "1.500–510"
+            volume: iliad-1
+            pages: [67]
+            quotes:
+              - text: she spake in prayer to king Zeus, son of Cronos
+              - text:
+                  Olympian Zeus, lord of counsel; for thus long do thou give might to the
+                  Trojans, even until the Achaeans do honour to my son
+          - source: iliad
+            passage: "1.493–499"
+            volume: iliad-1
+            pages: [67]
+            quotes:
+              - text: And Thetis forgat not the behest of her son
+      - id: thetis-2
+        text:
+          en:
+            Zeus sits a long time in silence, then says that Hera already blames him for
+            helping the Trojans.
+        cites:
+          - source: iliad
+            passage: "1.511–527"
+            volume: iliad-1
+            pages: [67, 69]
+            quotes:
+              - text:
+                  howbeit Zeus, the cloud-gatherer, spake no word to her, but sat long time
+                  in silence
+                page: 67
+              - text: to engage in strife with Hera
+                page: 69
+              - text:
+                  Even now is she wont ever to upbraid me among the immortal gods, and to
+                  declare that I give aid to the Trojans in battle
+                page: 69
+      - id: thetis-3
+        text:
+          en: He says that no word of his can be recalled once he bows his head to it.
+        cites:
+          - source: iliad
+            passage: "1.511–527"
+            volume: iliad-1
+            pages: [67, 69]
+            quotes:
+              - text:
+                  no word of mine may be recalled, nor is false, nor unfulfilled, whereto I
+                  bow my head
+                page: 69
+      - id: thetis-4
+        text:
+          en: He bows his head in assent, and great Olympus quakes.
+        cites:
+          - source: iliad
+            passage: "1.528–530"
+            volume: iliad-1
+            pages: [69]
+            quotes:
+              - text:
+                  The son of Cronos spake, and bowed his dark brow in assent, and the
+                  ambrosial locks waved from the king's immortal head ; and he
+                  made great Olympus to quake.
+                shown:
+                  en:
+                    text:
+                      The son of Cronos spake, and bowed his dark brow in assent, and the
+                      ambrosial locks waved from the king’s immortal head; and
+                      he made great Olympus to quake.
+      - id: thetis-5
+        text:
+          en:
+            Zeus wills victory for the Trojans, to give glory to Thetis and her son
+            Achilles.
+        cites:
+          - source: iliad
+            passage: "13.345–357"
+            volume: iliad-2
+            pages: [39]
+            quotes:
+              - text:
+                  Zeus would have victory for the Trojans and Hector, so giving glory to
+                  Achilles, swift of foot ; yet was he in no wise minded that
+                  the Achaean host should perish utterly before the face of
+                  Ilios, but was fain only to give glory to Thetis and to her
+                  son
+variants:
+  - id: v-birthplace
+    of: birth-5
+    claims:
+      - id: v-birthplace-1
+        text:
+          en: In Apollodorus, Rhea bears Zeus in a cave of Dicte in Crete.
+        cites:
+          - source: apollodorus
+            work: library
+            passage: "1.1.6"
+            volume: apollodorus-1
+            pages: [71]
+            quotes:
+              - text:
+                  Rhea repaired to Crete, when she was big with Zeus, and brought him forth
+                  in a cave of Dicte
+  - id: v-birth-order
+    of: birth-4
+    claims:
+      - id: v-birth-order-1
+        text:
+          en: In the *Iliad*, Zeus is the elder brother of [[poseidon|Poseidon]].
+        cites:
+          - source: iliad
+            passage: "13.345–357"
+            volume: iliad-2
+            pages: [39]
+            quotes:
+              - text:
+                  Thus were the two mighty sons of Cronos, divided in purpose, fashioning
+                  grievous woes for mortal warriors
+              - text: But Poseidon went among the Argives and urged them on
+              - text:
+                  Both the twain verily were of one stock and of one parentage, but Zeus was
+                  the elder born and the wiser
+  - id: v-hephaestus
+    of: athena-7
+    claims:
+      - id: v-hephaestus-1
+        text:
+          en: In Homer, Hephaestus is a son of Zeus and Hera.
+        cites:
+          - source: iliad
+            passage: "14.330–345"
+            volume: iliad-2
+            pages: [101, 103]
+            quotes:
+              - text: Most dread son of Cronos, what a word hast thou said
+                page: 101
+              - text:
+                  thou hast a chamber, that thy dear son Hephaestus fashioned for thee, and
+                  fitted strong doors upon the door-posts
+                page: 101
+          - source: apollodorus
+            work: library
+            passage: "1.3.5"
+            volume: apollodorus-1
+            pages: [85, 87]
+            quotes:
+              - text: Hera gave birth to Hephaestus without intercourse with the other sex
+                page: 85
+              - text: but according to Homer he was
+                page: 85
+              - text: one of her children by Zeus
+                page: 87
+  - id: v-lots
+    of: titans-7
+    claims:
+      - id: v-lots-1
+        text:
+          en:
+            In the *Iliad*, the three sons of Cronos and Rhea cast lots for their
+            realms.
+        cites:
+          - source: iliad
+            passage: "15.187–193"
+            volume: iliad-2
+            pages: [131]
+            quotes:
+              - text:
+                  For three brethren are we, begotten of Cronos, and born of Rhea,—Zeus, and
+                  myself, and the third is Hades, that is lord of the dead below
+              - text:
+                  when the lots were shaken, won for my portion the grey sea to be my
+                  habitation for ever, and Hades won the murky darkness, while
+                  Zeus won the broad heaven amid the air and the clouds
+      - id: v-lots-2
+        text:
+          en:
+            Zeus wins the sky, Poseidon the sea and [[hades|Hades]] the murky darkness;
+            the earth and Olympus stay common to all.
+        cites:
+          - source: iliad
+            passage: "15.187–193"
+            volume: iliad-2
+            pages: [131]
+            quotes:
+              - text:
+                  when the lots were shaken, won for my portion the grey sea to be my
+                  habitation for ever, and Hades won the murky darkness, while
+                  Zeus won the broad heaven amid the air and the clouds
+              - text: but the earth and high Olympus remain yet common to us all
+          - source: apollodorus
+            work: library
+            passage: "1.2.1"
+            volume: apollodorus-1
+            pages: [75]
+            quotes:
+              - text:
+                  they themselves cast lots for the sovereignty, and to Zeus was allotted
+                  the dominion of the sky, to Poseidon the dominion of the sea,
+                  and to Pluto the dominion in Hades.
+  - id: v-typhon
+    of: typhoeus
+    claims:
+      - id: v-typhon-1
+        text:
+          en:
+            Apollodorus calls the monster Typhon and says that he grips Zeus in his
+            coils and cuts the sinews of his hands and feet.
+        cites:
+          - source: apollodorus
+            work: library
+            passage: "1.6.3"
+            volume: apollodorus-1
+            pages: [111, 113]
+            quotes:
+              - text: had intercourse with Tartarus and brought forth Typhon in Cilicia
+                page: 111
+              - text:
+                  Zeus pelted Typhon at a distance with thunderbolts, and at close quarters
+                  struck him down with an adamantine sickle
+                page: 113
+              - text:
+                  But Typhon twined about him and gripped him in his coils, and wresting the
+                  sickle from him severed the sinews of his hands and feet
+                page: 113
+      - id: v-typhon-2
+        text:
+          en:
+            "[[hermes|Hermes]] and Aegipan steal the sinews back, and Zeus at last casts
+            Mount Etna on him."
+        cites:
+          - source: apollodorus
+            work: library
+            passage: "1.6.3"
+            volume: apollodorus-1
+            pages: [113, 115]
+            quotes:
+              - text: But Hermes and Aegipan stole the sinews
+                page: 113
+              - text: and fitted them unobserved to Zeus
+                page: 115
+              - text:
+                  started to flee through the Sicilian sea, Zeus cast Mount Etna in Sicily
+                  upon him
+                page: 115
