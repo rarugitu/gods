@@ -3,7 +3,17 @@ import { createServer } from "node:http";
 import type { Server } from "node:http";
 import { after, before, test } from "node:test";
 
-import { BlockedHostError, HttpError, USER_AGENT, politeGet } from "../../tools/lib/http.ts";
+import { existsSync, mkdtempSync, readFileSync, readdirSync, rmSync } from "node:fs";
+import { tmpdir } from "node:os";
+import { join } from "node:path";
+
+import {
+  BlockedHostError,
+  HttpError,
+  USER_AGENT,
+  politeDownload,
+  politeGet,
+} from "../../tools/lib/http.ts";
 
 // A server on this machine stands in for the scan libraries: the tests need
 // no network.
@@ -11,6 +21,10 @@ let server: Server;
 let base = "";
 const seen: { url: string; agent: string }[] = [];
 let failures = 0;
+let cuts = 0;
+// 3 MB that differ from byte to byte, so a lost or doubled piece shows.
+const BIG = Buffer.alloc(3 * 1024 * 1024);
+for (let i = 0; i < BIG.length; i++) BIG[i] = (i * 31 + (i >> 8)) & 0xff;
 
 before(async () => {
   server = createServer((request, response) => {
@@ -27,6 +41,18 @@ before(async () => {
         .end("Approval required for dn790003.ca.archive.org:443.\n\nReview and respond with:\n");
     } else if (url === "/forbidden") {
       response.writeHead(403).end("no");
+    } else if (url === "/big") {
+      response.writeHead(200, { "content-type": "text/xml", "content-length": BIG.length });
+      response.end(BIG);
+    } else if (url === "/cut") {
+      // Twice the connection drops after a third of the file.
+      cuts++;
+      response.writeHead(200, { "content-length": BIG.length });
+      if (cuts < 3) {
+        response.write(BIG.subarray(0, BIG.length / 3), () => response.destroy());
+      } else {
+        response.end(BIG);
+      }
     } else if (url === "/flaky") {
       failures++;
       if (failures < 3) response.writeHead(503).end("busy");
@@ -91,4 +117,30 @@ test("requests are spaced out", async () => {
   await politeGet(`${base}/ok`, { pauseMs: 150 });
   await politeGet(`${base}/ok`, { pauseMs: 150 });
   assert.ok(Date.now() - started >= 150, "the second request waits for the pause");
+});
+
+test("a large file is written to disk as it arrives", async () => {
+  const folder = mkdtempSync(join(tmpdir(), "numina-http-test-"));
+  try {
+    const path = join(folder, "big.xml");
+    const result = await politeDownload(`${base}/big`, path, quick);
+    assert.equal(result.bytes, BIG.length);
+    assert.equal(result.contentType, "text/xml");
+    assert.ok(readFileSync(path).equals(BIG));
+    assert.equal(seen.at(-1)?.agent, USER_AGENT);
+    // A download that breaks off is tried again, and leaves no part behind.
+    const lines: string[] = [];
+    const again = join(folder, "cut.bin");
+    await politeDownload(`${base}/cut`, again, { ...quick, log: (l) => lines.push(l) });
+    assert.ok(readFileSync(again).equals(BIG));
+    assert.equal(lines.filter((l) => l.includes("trying again")).length, 2);
+    assert.deepEqual(readdirSync(folder).sort(), ["big.xml", "cut.bin"]);
+    // A refusal or a block writes no file.
+    await assert.rejects(politeDownload(`${base}/missing`, join(folder, "none"), quick), /HTTP 404/);
+    await assert.rejects(politeDownload(`${base}/moved`, join(folder, "none"), quick), BlockedHostError);
+    assert.equal(existsSync(join(folder, "none")), false);
+    assert.equal(existsSync(join(folder, "none.part")), false);
+  } finally {
+    rmSync(folder, { recursive: true, force: true });
+  }
 });

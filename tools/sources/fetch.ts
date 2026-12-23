@@ -4,6 +4,14 @@
 //   node tools/sources/fetch.ts --all            fetch every volume of the plan
 //   node tools/sources/fetch.ts --list           show the plan and what is stored
 //   … --force                                    fetch again even if stored
+//   … --cache=<folder>                           keep the downloaded files there
+//
+// The files of an Internet Archive item are large (the text of one volume of
+// Smith's Dictionary is 125 MB). They are written to disk as they arrive and
+// read from there page by page. Without --cache they go to a temporary folder
+// that is removed when the volume is stored; with --cache they are kept, and
+// a file that is already there is not downloaded again. The folder must be
+// outside the repository: raw downloads are never stored in it.
 //
 // Which scan is which volume is set in sources/fetch-plan.json. A volume
 // that is in the library with matching checksums is skipped unless --force
@@ -12,9 +20,21 @@
 // Exit status: 0 every named volume is stored (or has no text by plan),
 // 1 a volume could not be fetched, 2 wrong usage.
 
-import { mkdirSync, readdirSync, rmSync, writeFileSync } from "node:fs";
-import { join } from "node:path";
+import {
+  existsSync,
+  mkdirSync,
+  mkdtempSync,
+  readFileSync,
+  readdirSync,
+  rmSync,
+  statSync,
+  writeFileSync,
+} from "node:fs";
+import { tmpdir } from "node:os";
+import { join, relative, resolve } from "node:path";
+import { fileURLToPath } from "node:url";
 
+import { readDjvuXmlFile } from "../lib/djvuxml.ts";
 import { describeError, isExpectedError } from "../lib/errors.ts";
 import {
   ARCHIVE,
@@ -23,14 +43,17 @@ import {
   archiveFiles,
   archivePageNumbers,
   archivePages,
+  archivePrintedNumbers,
   assembleVolume,
+  parseScandata,
   polonaImages,
   polonaPageList,
   polonaPages,
   polonaRecord,
 } from "../lib/fetchers.ts";
 import type { AssembledVolume } from "../lib/fetchers.ts";
-import { BlockedHostError, politeGet } from "../lib/http.ts";
+import { BlockedHostError, politeDownload, politeGet } from "../lib/http.ts";
+import { detectLanguageByLines } from "../lib/lang.ts";
 import {
   IMAGES_NAME,
   LIBRARY_ROOT,
@@ -101,36 +124,107 @@ async function fetchPolona(plan: PlanVolume, today: string): Promise<AssembledVo
   );
 }
 
-async function fetchArchive(plan: PlanVolume, today: string): Promise<AssembledVolume> {
-  const id = plan.originId;
-  const metadata = await politeGet(ARCHIVE.metadata(id), { log });
-  const files = archiveFiles(parseJson(metadata.body, metadata.url));
-  const fetched = [metadata.url];
-  const djvu = await politeGet(ARCHIVE.file(id, files.djvuXml), {
-    log,
-    timeoutMs: 900_000,
-  });
-  fetched.push(djvu.url);
-  let numbers = new Map<number, string>();
-  if (files.pageNumbers !== null) {
-    const answer = await politeGet(ARCHIVE.file(id, files.pageNumbers), { log });
-    fetched.push(answer.url);
-    numbers = archivePageNumbers(parseJson(answer.body, answer.url));
+const REPOSITORY_ROOT = fileURLToPath(new URL("../../", import.meta.url));
+
+/**
+ * Fetches one file of an Internet Archive item into `folder`, unless it is
+ * there already. Returns the path of the file and the address it came from.
+ */
+async function archiveFile(
+  folder: string,
+  localName: string,
+  url: string,
+): Promise<{ path: string; url: string }> {
+  const path = join(folder, localName);
+  if (existsSync(path)) {
+    log(`  kept ${url} (${statSync(path).size} bytes, downloaded earlier)`);
+  } else {
+    await politeDownload(url, path, { log });
   }
-  const rawPages = archivePages(djvu.body.toString("utf8"), numbers);
-  return assembleVolume(
-    plan,
-    rawPages,
-    {
-      provider: "archive.org",
-      id,
-      scanUrl: plan.scanUrl,
-      textFormat: "djvu-xml",
-      fetched,
-      record: files.record,
-    },
-    today,
-  );
+  return { path, url };
+}
+
+async function fetchArchive(
+  plan: PlanVolume,
+  today: string,
+  cache: string | null,
+): Promise<AssembledVolume> {
+  const id = plan.originId;
+  const folder =
+    cache === null
+      ? mkdtempSync(join(tmpdir(), "numina-source-fetch-"))
+      : join(cache, id);
+  mkdirSync(folder, { recursive: true });
+  try {
+    const metadata = await archiveFile(folder, "metadata.json", ARCHIVE.metadata(id));
+    const files = archiveFiles(
+      parseJson(readFileSync(metadata.path), metadata.url),
+    );
+    const fetched = [metadata.url];
+    const scandataFile = await archiveFile(
+      folder,
+      "scandata.xml",
+      ARCHIVE.file(id, files.scandata),
+    );
+    fetched.push(scandataFile.url);
+    const scandata = parseScandata(readFileSync(scandataFile.path, "utf8"));
+    let pageNumbers = null;
+    if (files.pageNumbers !== null) {
+      const answer = await archiveFile(
+        folder,
+        "page_numbers.json",
+        ARCHIVE.file(id, files.pageNumbers),
+      );
+      fetched.push(answer.url);
+      pageNumbers = archivePageNumbers(
+        parseJson(readFileSync(answer.path), answer.url),
+      );
+    }
+    const djvu = await archiveFile(folder, "djvu.xml", ARCHIVE.file(id, files.djvuXml));
+    fetched.push(djvu.url);
+    const printed = archivePrintedNumbers(scandata, pageNumbers);
+    const rawPages = archivePages(readDjvuXmlFile(djvu.path), scandata, printed.numbers);
+    const leftOut = scandata.leaves.filter((l) => !l.access);
+    // The leaf the scan's own record calls the title page ("Title" in newer
+    // records, "Title Page" in older ones). It is the scanning operator's
+    // mark and can be wrong: sources/FETCH-METHOD.md lists the leaves on
+    // which the title pages were seen.
+    const titles = scandata.leaves.filter(
+      (l) => l.access && (l.pageType === "Title" || l.pageType === "Title Page"),
+    );
+    return assembleVolume(
+      plan,
+      rawPages,
+      {
+        provider: "archive.org",
+        id,
+        scanUrl: plan.scanUrl,
+        textFormat: "djvu-xml",
+        fetched,
+        record: {
+          ...files.record,
+          leaves: String(scandata.leaves.length),
+          titleLeafInScanRecord:
+            titles.length === 0 ? "not marked" : titles.map((l) => l.leaf).join(", "),
+          leavesLeftOut:
+            leftOut.length === 0
+              ? "none"
+              : leftOut.map((l) => `${l.leaf} (${l.pageType || "no kind given"})`).join(", "),
+          printedNumbers:
+            `scandata.xml ${printed.fromScandata}` +
+            (printed.asRoman === 0
+              ? ""
+              : ` (${printed.asRoman} of them written as roman numerals, as page_numbers.json reads them)`) +
+            `, page_numbers.json ${printed.fromPageNumbers}`,
+        },
+      },
+      today,
+      {},
+      detectLanguageByLines,
+    );
+  } finally {
+    if (cache === null) rmSync(folder, { recursive: true, force: true });
+  }
 }
 
 function store(volume: AssembledVolume, order: readonly string[]): void {
@@ -186,7 +280,16 @@ function printList(volumes: readonly PlanVolume[]): void {
 }
 
 async function main(argv: string[]): Promise<number> {
-  const flags = new Set(argv.filter((a) => a.startsWith("--")));
+  const cacheOption = argv.find((a) => a.startsWith("--cache="));
+  const cache =
+    cacheOption === undefined ? null : resolve(cacheOption.slice("--cache=".length));
+  if (cache !== null && !relative(REPOSITORY_ROOT, cache).startsWith("..")) {
+    console.error("--cache must name a folder outside the repository");
+    return 2;
+  }
+  const flags = new Set(
+    argv.filter((a) => a.startsWith("--") && a !== cacheOption),
+  );
   const names = argv.filter((a) => !a.startsWith("--"));
   for (const flag of flags) {
     if (!["--all", "--force", "--list"].includes(flag)) {
@@ -213,7 +316,7 @@ async function main(argv: string[]): Promise<number> {
   }
   if (flags.has("--all") === names.length > 0) {
     console.error(
-      "usage: node tools/sources/fetch.ts <volume-id>… | --all [--force] | --list",
+      "usage: node tools/sources/fetch.ts <volume-id>… | --all [--force] [--cache=<folder>] | --list",
     );
     return 2;
   }
@@ -237,7 +340,7 @@ async function main(argv: string[]): Promise<number> {
       const assembled =
         volume.provider === "polona"
           ? await fetchPolona(volume, today)
-          : await fetchArchive(volume, today);
+          : await fetchArchive(volume, today, cache);
       store(assembled, order);
       const meta = assembled.meta;
       if (meta.printedNumberBreaks.length > 0) {

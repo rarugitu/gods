@@ -5,7 +5,7 @@
 // with small fixtures.
 
 import { altoToText } from "./alto.ts";
-import { parseDjvuXml } from "./djvuxml.ts";
+import type { DjvuPage } from "./djvuxml.ts";
 import { detectLanguage } from "./lang.ts";
 import {
   TEXT_NAME,
@@ -18,6 +18,7 @@ import type { Page, VolumeMeta, VolumeOrigin } from "./library.ts";
 import { removeNotices } from "./notices.ts";
 import type { PlanVolume } from "./plan.ts";
 import { cleanPageText } from "./text.ts";
+import { walkXml } from "./xml.ts";
 
 export class FetchError extends Error {
   constructor(message: string) {
@@ -174,19 +175,45 @@ export function polonaRecord(details: unknown): Record<string, string> {
 
 // ---------------------------------------------------------------------------
 // Internet Archive
+//
+// How the files of an item relate was settled on the real files of the 26
+// listed items (sources/FETCH-METHOD.md):
+//
+// - `scandata.xml` lists every leaf (camera shot) of the scan with its leaf
+//   number, its kind, the printed page number the scanning operator's
+//   assertions give it, and whether it is part of the book as the Archive
+//   shows it (`addToAccessFormats`). Colour cards and deleted shots are not.
+// - `_djvu.xml` holds one page for each leaf that is part of the book, in
+//   order, and names each page by its leaf number.
+// - A page image is addressed by leaf number (`…/page/leaf<N>.jpg`). The
+//   Archive's reader counts differently: `…/page/n<K>` is the K-th leaf that
+//   is part of the book, from 0, which is the position of the page in our
+//   text file.
 
 export const ARCHIVE = {
   metadata: (id: string): string => `https://archive.org/metadata/${id}`,
+  /** `name` may be a path into an archive: "scandata.zip/scandata.xml". */
   file: (id: string, name: string): string =>
-    `https://archive.org/download/${id}/${encodeURIComponent(name)}`,
-  /** The image of one leaf, scaled to a width in pixels. */
+    `https://archive.org/download/${id}/${name.split("/").map(encodeURIComponent).join("/")}`,
+  /**
+   * The image of one leaf. The server scales by powers of two: it answers
+   * with the smallest such size that is at least `width` pixels wide.
+   */
   image: (id: string, leaf: number, width: number): string =>
     `https://archive.org/download/${id}/page/leaf${leaf}_w${width}.jpg`,
+  /** The Archive's reader, opened at the page at `position` in the text file. */
+  reader: (id: string, position: number): string =>
+    `https://archive.org/details/${id}/page/n${position}/mode/1up`,
 };
 
 export interface ArchiveFiles {
   djvuXml: string;
-  /** Printed page numbers per leaf; not every item has the file. */
+  /**
+   * The scan's own record of its leaves: `<item>_scandata.xml`, or
+   * `scandata.zip/scandata.xml` for items scanned before about 2010.
+   */
+  scandata: string;
+  /** Printed page numbers per leaf, worked out from the recognised text. */
   pageNumbers: string | null;
   record: Record<string, string>;
 }
@@ -206,6 +233,15 @@ export function archiveFiles(metadata: unknown): ArchiveFiles {
       `archive.org metadata: expected one *_djvu.xml file, found ${djvuXml.length}`,
     );
   }
+  let scandata = names.find((n) => n.endsWith("_scandata.xml"));
+  if (scandata === undefined && names.includes("scandata.zip")) {
+    scandata = "scandata.zip/scandata.xml";
+  }
+  if (scandata === undefined) {
+    throw new FetchError(
+      "archive.org metadata: the item has no scandata file, so its pages cannot be matched to leaves",
+    );
+  }
   const record: Record<string, string> = {};
   const item = isRecord(metadata["metadata"]) ? metadata["metadata"] : {};
   for (const key of ["title", "creator", "publisher", "date", "volume", "imagecount", "ocr"]) {
@@ -213,14 +249,88 @@ export function archiveFiles(metadata: unknown): ArchiveFiles {
     const joined = Array.isArray(value) ? value.join("; ") : text(value);
     if (joined !== "") record[key] = joined;
   }
-  return { djvuXml: first, pageNumbers: pageNumbers[0] ?? null, record };
+  return { djvuXml: first, scandata, pageNumbers: pageNumbers[0] ?? null, record };
+}
+
+export interface ScandataLeaf {
+  /** The leaf number: the address of the page image. */
+  leaf: number;
+  /** "Normal", "Title", "Cover", "Color Card", "Delete", …; "" if not given. */
+  pageType: string;
+  /** False for leaves that are no part of the book as the Archive shows it. */
+  access: boolean;
+  /** The printed page number the scan records for the leaf, or null. */
+  pageNumber: string | null;
+}
+
+export interface Scandata {
+  /** `leafCount` of the file, or null if it gives none. */
+  leafCount: number | null;
+  leaves: ScandataLeaf[];
+}
+
+/** Reads `scandata.xml`: the leaves of a scan, in order. */
+export function parseScandata(xml: string): Scandata {
+  const leaves: ScandataLeaf[] = [];
+  let leafCount: number | null = null;
+  let current: ScandataLeaf | null = null;
+  const path: string[] = [];
+  walkXml(xml, {
+    tag(tag) {
+      if (tag.kind === "open") {
+        path.push(tag.name);
+        if (tag.name === "page" && tag.attributes["leafNum"] !== undefined) {
+          const leaf = tag.attributes["leafNum"];
+          if (!/^[0-9]+$/.test(leaf)) {
+            throw new FetchError(`archive.org scandata: bad leaf number "${leaf}"`);
+          }
+          current = { leaf: Number(leaf), pageType: "", access: true, pageNumber: null };
+        }
+      } else if (tag.kind === "close") {
+        path.pop();
+        if (tag.name === "page" && current !== null) {
+          const last = leaves.at(-1);
+          if (last !== undefined && current.leaf <= last.leaf) {
+            throw new FetchError(
+              `archive.org scandata: leaf ${current.leaf} follows leaf ${last.leaf}`,
+            );
+          }
+          leaves.push(current);
+          current = null;
+        }
+      }
+    },
+    text(content) {
+      const name = path.at(-1);
+      const parent = path.at(-2);
+      const value = content.trim();
+      if (current !== null && parent === "page") {
+        if (name === "pageType") current.pageType = value;
+        else if (name === "addToAccessFormats") current.access = value !== "false";
+        else if (name === "pageNumber") current.pageNumber = printedNumber(value);
+      } else if (name === "leafCount" && parent === "bookData" && /^[0-9]+$/.test(value)) {
+        leafCount = Number(value);
+      }
+    },
+  });
+  if (leaves.length === 0) {
+    throw new FetchError("archive.org scandata: the file lists no leaves");
+  }
+  return { leafCount, leaves };
+}
+
+export interface ArchivePageNumbers {
+  /** Leaf → printed number. */
+  numbers: Map<number, string>;
+  /** How sure the Archive is of the whole list, 0 to 100; null if not said. */
+  confidence: number | null;
 }
 
 /**
  * Reads `<item>_page_numbers.json`: the printed page number of each leaf, as
- * the Internet Archive worked it out. Returns leaf → printed number.
+ * the Internet Archive worked it out from the recognised text.
  */
-export function archivePageNumbers(json: unknown): Map<number, string> {
+export function archivePageNumbers(json: unknown): ArchivePageNumbers {
   if (!isRecord(json) || !Array.isArray(json["pages"])) {
     throw new FetchError('archive.org page numbers: no "pages" list');
   }
@@ -234,29 +344,188 @@ export function archivePageNumbers(json: unknown): Map<number, string> {
     const printed = printedNumber(typeof value === "number" ? String(value) : value);
     if (printed !== null) numbers.set(page["leafNum"], printed);
   }
-  return numbers;
+  const confidence = json["confidence"];
+  return {
+    numbers,
+    confidence: typeof confidence === "number" ? confidence : null,
+  };
 }
 
-/** Builds the pages of an Internet Archive volume from its DjVu XML. */
+export interface ArchivePrinted {
+  /** Leaf → printed number. */
+  numbers: Map<number, string>;
+  /** How many of the numbers come from each of the two files. */
+  fromScandata: number;
+  fromPageNumbers: number;
+  /** How many numbers of `scandata.xml` were written as roman numerals. */
+  asRoman: number;
+}
+
+const ROMAN_VALUES: readonly (readonly [number, string])[] = [
+  [1000, "M"],
+  [900, "CM"],
+  [500, "D"],
+  [400, "CD"],
+  [100, "C"],
+  [90, "XC"],
+  [50, "L"],
+  [40, "XL"],
+  [10, "X"],
+  [9, "IX"],
+  [5, "V"],
+  [4, "IV"],
+  [1, "I"],
+];
+
+/** A whole number from 1 to 3999 as a roman numeral in capitals. */
+export function toRoman(value: number): string {
+  if (!Number.isInteger(value) || value < 1 || value > 3999) {
+    throw new Error(`no roman numeral for ${value}`);
+  }
+  let rest = value;
+  let out = "";
+  for (const [amount, letters] of ROMAN_VALUES) {
+    while (rest >= amount) {
+      out += letters;
+      rest -= amount;
+    }
+  }
+  return out;
+}
+
+/** The value of a roman numeral, or null if the text is not a regular one. */
+export function fromRoman(text: string): number | null {
+  if (!/^[IVXLCDM]{1,15}$/i.test(text)) return null;
+  const upper = text.toUpperCase();
+  const single: Record<string, number> = { I: 1, V: 5, X: 10, L: 50, C: 100, D: 500, M: 1000 };
+  let value = 0;
+  for (let i = 0; i < upper.length; i++) {
+    const here = single[upper.charAt(i)] ?? 0;
+    const next = single[upper.charAt(i + 1)] ?? 0;
+    value += here < next ? -here : here;
+  }
+  return value >= 1 && value <= 3999 && toRoman(value) === upper ? value : null;
+}
+
+/** Fewest pages read as roman numerals for a run to be written in them. */
+export const MIN_ROMAN_READINGS = 3;
+
+/**
+ * The printed page number of each leaf, from the two files that record one:
+ *
+ * 1. `scandata.xml`: the numbers that follow from what the scanning operator
+ *    asserted ("leaf 41 is page 1"). The Archive's reader shows these.
+ * 2. `_page_numbers.json`, for leaves the first file gives no number: worked
+ *    out by the Archive from the recognised text.
+ *
+ * Where both give a number they nearly always agree (FETCH-METHOD.md has the
+ * counts); some items have numbers in only one of the two. Neither is our
+ * reading of the page: both continue a run of numbers over pages on which no
+ * number is printed.
+ *
+ * One correction is made. An operator may have typed the pages of an
+ * introduction as 1, 2, 3 … although they are printed i, ii, iii … (seen on
+ * `apollodoruslibra01apol`); the main text then starts again at 1 and every
+ * number of the introduction would stand in the volume twice. So a run of
+ * numbers of `scandata.xml` that rise by one from leaf to leaf is written in
+ * roman numerals if `_page_numbers.json` read a roman numeral of the same
+ * value on at least `MIN_ROMAN_READINGS` of its leaves and the same arabic
+ * number on none. The numerals are in capitals, as that file writes them;
+ * the page may print them in small letters.
+ */
+export function archivePrintedNumbers(
+  scandata: Scandata,
+  pageNumbers: ArchivePageNumbers | null,
+): ArchivePrinted {
+  const numbers = new Map<number, string>();
+  let fromScandata = 0;
+  let fromPageNumbers = 0;
+  for (const leaf of scandata.leaves) {
+    if (leaf.pageNumber !== null) {
+      numbers.set(leaf.leaf, leaf.pageNumber);
+      fromScandata++;
+    } else {
+      const other = pageNumbers?.numbers.get(leaf.leaf);
+      if (other !== undefined) {
+        numbers.set(leaf.leaf, other);
+        fromPageNumbers++;
+      }
+    }
+  }
+  let asRoman = 0;
+  if (pageNumbers !== null) {
+    for (const run of arabicRuns(scandata)) {
+      let roman = 0;
+      let arabic = 0;
+      for (const { leaf, value } of run) {
+        const other = pageNumbers.numbers.get(leaf);
+        if (other === undefined) continue;
+        if (other === String(value)) arabic++;
+        else if (fromRoman(other) === value) roman++;
+      }
+      if (roman < MIN_ROMAN_READINGS || arabic > 0) continue;
+      for (const { leaf, value } of run) {
+        numbers.set(leaf, toRoman(value));
+        asRoman++;
+      }
+    }
+  }
+  return { numbers, fromScandata, fromPageNumbers, asRoman };
+}
+
+/** Runs of leaves whose numbers in `scandata.xml` rise by one from leaf to leaf. */
+function arabicRuns(scandata: Scandata): { leaf: number; value: number }[][] {
+  const runs: { leaf: number; value: number }[][] = [];
+  let run: { leaf: number; value: number }[] = [];
+  for (const leaf of scandata.leaves) {
+    const value =
+      leaf.pageNumber !== null && /^[1-9]\d{0,3}$/.test(leaf.pageNumber)
+        ? Number(leaf.pageNumber)
+        : null;
+    const last = run.at(-1);
+    if (value !== null && last !== undefined && value === last.value + 1) {
+      run.push({ leaf: leaf.leaf, value });
+      continue;
+    }
+    if (run.length > 0) runs.push(run);
+    run = value === null ? [] : [{ leaf: leaf.leaf, value }];
+  }
+  if (run.length > 0) runs.push(run);
+  return runs;
+}
+
+/**
+ * Builds the pages of an Internet Archive volume from the pages of the DjVu
+ * XML. The scan page index is the leaf number. It is checked twice: the DjVu
+ * XML must hold exactly one page for each leaf that is part of the book, in
+ * order, and the number in each page's name must be that leaf's number. If
+ * either fails, no page could be trusted to be the leaf it is stored as, and
+ * the volume is not built.
+ */
 export function archivePages(
-  djvuXml: string,
-  pageNumbers: ReadonlyMap<number, string>,
+  djvuPages: readonly DjvuPage[],
+  scandata: Scandata,
+  printed: ReadonlyMap<number, string>,
 ): RawPage[] {
-  const pages = parseDjvuXml(djvuXml);
-  if (pages.length === 0) {
+  if (djvuPages.length === 0) {
     throw new FetchError("archive.org: the DjVu XML holds no pages");
   }
-  let previous = -1;
-  return pages.map((page) => {
-    if (page.leaf <= previous) {
+  const leaves = scandata.leaves.filter((l) => l.access);
+  if (djvuPages.length !== leaves.length) {
+    throw new FetchError(
+      `archive.org: the DjVu XML has ${djvuPages.length} pages, but the scan has ${leaves.length} leaves that are part of the book (${scandata.leaves.length} leaves in all)`,
+    );
+  }
+  return djvuPages.map((page, i) => {
+    const leaf = leaves[i]?.leaf ?? -1;
+    if (page.leaf !== leaf) {
       throw new FetchError(
-        `archive.org: leaf ${page.leaf} follows leaf ${previous} in the DjVu XML`,
+        `archive.org: page ${i} of the DjVu XML is "${page.name}", but leaf ${leaf} of the scan stands at that place`,
       );
     }
-    previous = page.leaf;
     return {
-      index: page.leaf,
-      printed: pageNumbers.get(page.leaf) ?? null,
+      index: leaf,
+      printed: printed.get(leaf) ?? null,
       text: cleanPageText(page.text),
     };
   });
@@ -271,10 +540,17 @@ export interface AssembledVolume {
   files: Record<string, string>;
 }
 
+/** Gives a page its language tag from its text and the volume's languages. */
+export type LanguageRule = (text: string, candidates: readonly string[]) => string;
+
 /**
  * Removes digitiser notices, tags each page with its language, and builds
  * the text file and the manifest entry. The result depends only on the
  * arguments, so fetching the same scan twice gives the same files.
+ *
+ * `languageRule` is the rule for the page tags: `detectLanguage` (the page as
+ * a whole; the default, used for Polona) or `detectLanguageByLines` (used
+ * for the Internet Archive). See tools/lib/lang.ts.
  */
 export function assembleVolume(
   plan: PlanVolume,
@@ -282,6 +558,7 @@ export function assembleVolume(
   origin: VolumeOrigin,
   fetchedOn: string,
   extraFiles: Record<string, string> = {},
+  languageRule: LanguageRule = detectLanguage,
 ): AssembledVolume {
   const withoutLanguage: Page[] = rawPages.map((p) => ({
     index: p.index,
@@ -292,7 +569,7 @@ export function assembleVolume(
   const { pages: cleaned, removed } = removeNotices(withoutLanguage);
   const pages = cleaned.map((p) => ({
     ...p,
-    lang: detectLanguage(p.text, plan.languages),
+    lang: languageRule(p.text, plan.languages),
   }));
   const files: Record<string, string> = {
     [TEXT_NAME]: serialisePages(pages),

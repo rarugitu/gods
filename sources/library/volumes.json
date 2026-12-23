@@ -2,6 +2,168 @@
   "format": 1,
   "volumes": [
     {
+      "id": "hesiod-hymns",
+      "sources": [
+        "hesiod",
+        "homeric-hymns"
+      ],
+      "label": "Hesiod and the Homeric Hymns",
+      "printing": "1914",
+      "languages": [
+        "en",
+        "grc"
+      ],
+      "origin": {
+        "provider": "archive.org",
+        "id": "hesiodhomerichym00hesi_0",
+        "scanUrl": "https://archive.org/details/hesiodhomerichym00hesi_0",
+        "textFormat": "djvu-xml",
+        "fetched": [
+          "https://archive.org/metadata/hesiodhomerichym00hesi_0",
+          "https://archive.org/download/hesiodhomerichym00hesi_0/hesiodhomerichym00hesi_0_scandata.xml",
+          "https://archive.org/download/hesiodhomerichym00hesi_0/hesiodhomerichym00hesi_0_page_numbers.json",
+          "https://archive.org/download/hesiodhomerichym00hesi_0/hesiodhomerichym00hesi_0_djvu.xml"
+        ],
+        "record": {
+          "title": "Hesiod, the Homeric hymns, and Homerica; with an English translation by Hugh G. Evelyn-White",
+          "creator": "Hesiod; Evelyn-White, Hugh G. (Hugh Gerard), 1884-1924; Homer Carmina minora",
+          "publisher": "London Heinemann",
+          "date": "1914",
+          "imagecount": "694",
+          "ocr": "tesseract 5.0.0-1-g862e",
+          "leaves": "694",
+          "titleLeafInScanRecord": "11",
+          "leavesLeftOut": "0 (Color Card), 693 (Color Card)",
+          "printedNumbers": "scandata.xml 625, page_numbers.json 37"
+        }
+      },
+      "fetchedOn": "2026-12-23",
+      "pageCount": 692,
+      "pagesWithText": 683,
+      "pagesWithPrintedNumber": 662,
+      "printedNumberBreaks": [],
+      "pagesByLanguage": {
+        "en": 334,
+        "und": 358
+      },
+      "pagesReordered": 0,
+      "removed": [],
+      "files": {
+        "text.txt": {
+          "sha256": "b65312bac735df3f330681d7f85ed8277e57b856ebd386d869447f47e36b949c",
+          "bytes": 995237
+        }
+      }
+    },
+    {
+      "id": "iliad-1",
+      "sources": [
+        "iliad"
+      ],
+      "label": "Iliad, vol. 1",
+      "printing": "1928 reprint",
+      "languages": [
+        "en",
+        "grc"
+      ],
+      "origin": {
+        "provider": "archive.org",
+        "id": "iliadmurray01homeuoft",
+        "scanUrl": "https://archive.org/details/iliadmurray01homeuoft",
+        "textFormat": "djvu-xml",
+        "fetched": [
+          "https://archive.org/metadata/iliadmurray01homeuoft",
+          "https://archive.org/download/iliadmurray01homeuoft/scandata.zip/scandata.xml",
+          "https://archive.org/download/iliadmurray01homeuoft/iliadmurray01homeuoft_page_numbers.json",
+          "https://archive.org/download/iliadmurray01homeuoft/iliadmurray01homeuoft_djvu.xml"
+        ],
+        "record": {
+          "title": "The Iliad",
+          "creator": "Homer; Murray, A. T. (Augustus Taber), 1866-1940",
+          "publisher": "London Heinemann",
+          "date": "1925",
+          "volume": "1",
+          "imagecount": "624",
+          "ocr": "tesseract 5.1.0-1-ge935",
+          "leaves": "624",
+          "titleLeafInScanRecord": "9",
+          "leavesLeftOut": "622 (Color Card), 623 (Color Card), 624 (White Card), 625 (White Card)",
+          "printedNumbers": "scandata.xml 600, page_numbers.json 0"
+        }
+      },
+      "fetchedOn": "2026-12-23",
+      "pageCount": 620,
+      "pagesWithText": 606,
+      "pagesWithPrintedNumber": 600,
+      "printedNumberBreaks": [607],
+      "pagesByLanguage": {
+        "en": 301,
+        "grc": 289,
+        "und": 30
+      },
+      "pagesReordered": 0,
+      "removed": [],
+      "files": {
+        "text.txt": {
+          "sha256": "8333160417eae97223f542c699cf566725554cb36a94fd4cb1908aaca30dc79c",
+          "bytes": 1270688
+        }
+      }
+    },
+    {
+      "id": "iliad-2",
+      "sources": [
+        "iliad"
+      ],
+      "label": "Iliad, vol. 2",
+      "printing": "1947 reprint of the 1925 text",
+      "languages": [
+        "en",
+        "grc"
+      ],
+      "origin": {
+        "provider": "archive.org",
+        "id": "in.ernet.dli.2015.57762",
+        "scanUrl": "https://archive.org/details/in.ernet.dli.2015.57762",
+        "textFormat": "djvu-xml",
+        "fetched": [
+          "https://archive.org/metadata/in.ernet.dli.2015.57762",
+          "https://archive.org/download/in.ernet.dli.2015.57762/2015.57762.Homer-The-Iliad-Vol-2_scandata.xml",
+          "https://archive.org/download/in.ernet.dli.2015.57762/2015.57762.Homer-The-Iliad-Vol-2_page_numbers.json",
+          "https://archive.org/download/in.ernet.dli.2015.57762/2015.57762.Homer-The-Iliad-Vol-2_djvu.xml"
+        ],
+        "record": {
+          "title": "Homer The Iliad Vol 2",
+          "creator": "Murray, A. T.",
+          "date": "1925",
+          "ocr": "tesseract 5.0.0-1-g862e",
+          "leaves": "668",
+          "titleLeafInScanRecord": "5",
+          "leavesLeftOut": "none",
+          "printedNumbers": "scandata.xml 640, page_numbers.json 17"
+        }
+      },
+      "fetchedOn": "2026-12-23",
+      "pageCount": 668,
+      "pagesWithText": 662,
+      "pagesWithPrintedNumber": 657,
+      "printedNumberBreaks": [],
+      "pagesByLanguage": {
+        "en": 311,
+        "grc": 310,
+        "mixed": 7,
+        "und": 40
+      },
+      "pagesReordered": 0,
+      "removed": [],
+      "files": {
+        "text.txt": {
+          "sha256": "97bc0d2698d5d69c81f7849d16d16a056cb0cf963ad2effb80f937e7a96bd2be",
+          "bytes": 1416173
+        }
+      }
+    },
+    {
       "id": "iliada-1",
       "sources": [
         "iliada"
@@ -155,6 +317,122 @@
       }
     },
     {
+      "id": "odyssey-1",
+      "sources": [
+        "odyssey"
+      ],
+      "label": "Odyssey, vol. 1",
+      "printing": "1919",
+      "languages": [
+        "en",
+        "grc"
+      ],
+      "origin": {
+        "provider": "archive.org",
+        "id": "odyssey01home",
+        "scanUrl": "https://archive.org/details/odyssey01home",
+        "textFormat": "djvu-xml",
+        "fetched": [
+          "https://archive.org/metadata/odyssey01home",
+          "https://archive.org/download/odyssey01home/odyssey01home_scandata.xml",
+          "https://archive.org/download/odyssey01home/odyssey01home_page_numbers.json",
+          "https://archive.org/download/odyssey01home/odyssey01home_djvu.xml"
+        ],
+        "record": {
+          "title": "The Odyssey",
+          "creator": "Homer; Murray, A. T. (Augustus Taber), 1866-1940, translator",
+          "publisher": "London, W. Heinemann; New York, G.P. Putnam's Sons",
+          "date": "1919",
+          "volume": "v.1",
+          "imagecount": "498",
+          "ocr": "tesseract 5.1.0-1-ge935",
+          "leaves": "498",
+          "titleLeafInScanRecord": "24",
+          "leavesLeftOut": "0 (Color Card), 11 (Tissue), 12 (Tissue), 497 (Color Card)",
+          "printedNumbers": "scandata.xml 156, page_numbers.json 306"
+        }
+      },
+      "fetchedOn": "2026-12-23",
+      "pageCount": 494,
+      "pagesWithText": 487,
+      "pagesWithPrintedNumber": 462,
+      "printedNumberBreaks": [333],
+      "pagesByLanguage": {
+        "en": 240,
+        "grc": 231,
+        "und": 23
+      },
+      "pagesReordered": 0,
+      "removed": [
+        {
+          "rule": "internet-archive-notice",
+          "pages": [5],
+          "lines": 3,
+          "characters": 87
+        }
+      ],
+      "files": {
+        "text.txt": {
+          "sha256": "dec9a7c8e932cb41b814cf242f0f245609db2922e4421d406d0e0849290e0d22",
+          "bytes": 1031698
+        }
+      }
+    },
+    {
+      "id": "odyssey-2",
+      "sources": [
+        "odyssey"
+      ],
+      "label": "Odyssey, vol. 2",
+      "printing": "1919",
+      "languages": [
+        "en",
+        "grc"
+      ],
+      "origin": {
+        "provider": "archive.org",
+        "id": "homerodyssey0002atmu_k0t7",
+        "scanUrl": "https://archive.org/details/homerodyssey0002atmu_k0t7",
+        "textFormat": "djvu-xml",
+        "fetched": [
+          "https://archive.org/metadata/homerodyssey0002atmu_k0t7",
+          "https://archive.org/download/homerodyssey0002atmu_k0t7/homerodyssey0002atmu_k0t7_scandata.xml",
+          "https://archive.org/download/homerodyssey0002atmu_k0t7/homerodyssey0002atmu_k0t7_page_numbers.json",
+          "https://archive.org/download/homerodyssey0002atmu_k0t7/homerodyssey0002atmu_k0t7_djvu.xml"
+        ],
+        "record": {
+          "title": "Homer the Odyssey",
+          "creator": "A. T. Murray",
+          "publisher": "William Heinemann",
+          "date": "1919",
+          "volume": "2",
+          "imagecount": "474",
+          "ocr": "tesseract 5.3.0-6-g76ae",
+          "leaves": "474",
+          "titleLeafInScanRecord": "9",
+          "leavesLeftOut": "0 (Color Card), 473 (Color Card)",
+          "printedNumbers": "scandata.xml 458, page_numbers.json 0"
+        }
+      },
+      "fetchedOn": "2026-12-23",
+      "pageCount": 472,
+      "pagesWithText": 461,
+      "pagesWithPrintedNumber": 458,
+      "printedNumberBreaks": [],
+      "pagesByLanguage": {
+        "en": 222,
+        "und": 250
+      },
+      "pagesReordered": 0,
+      "removed": [],
+      "files": {
+        "text.txt": {
+          "sha256": "0f26ddfa84af9ffbcd82304959526df47463680a22135c436a7433b1b1278c0c",
+          "bytes": 753774
+        }
+      }
+    },
+    {
       "id": "odyseja",
       "sources": [
         "odyseja"
@@ -206,6 +484,236 @@
       }
     },
     {
+      "id": "apollodorus-1",
+      "sources": [
+        "apollodorus"
+      ],
+      "label": "Apollodorus, vol. 1",
+      "printing": "1921",
+      "languages": [
+        "en",
+        "grc"
+      ],
+      "origin": {
+        "provider": "archive.org",
+        "id": "apollodoruslibra01apol",
+        "scanUrl": "https://archive.org/details/apollodoruslibra01apol",
+        "textFormat": "djvu-xml",
+        "fetched": [
+          "https://archive.org/metadata/apollodoruslibra01apol",
+          "https://archive.org/download/apollodoruslibra01apol/apollodoruslibra01apol_scandata.xml",
+          "https://archive.org/download/apollodoruslibra01apol/apollodoruslibra01apol_page_numbers.json",
+          "https://archive.org/download/apollodoruslibra01apol/apollodoruslibra01apol_djvu.xml"
+        ],
+        "record": {
+          "title": "Apollodorus : The library",
+          "creator": "Apollodorus, of Athens; Frazer, James George, Sir, 1854-1941; Frye, Northrop. Marginalia",
+          "publisher": "London : W. Heinemann ; New York : G.P. Putnam's sons",
+          "date": "1921",
+          "volume": "1",
+          "imagecount": "474",
+          "ocr": "tesseract 5.1.0-1-ge935",
+          "leaves": "476",
+          "titleLeafInScanRecord": "7",
+          "leavesLeftOut": "0 (Color Card), 136 (Delete), 137 (Delete), 475 (Color Card)",
+          "printedNumbers": "scandata.xml 463 (60 of them written as roman numerals, as page_numbers.json reads them), page_numbers.json 0"
+        }
+      },
+      "fetchedOn": "2026-12-23",
+      "pageCount": 472,
+      "pagesWithText": 461,
+      "pagesWithPrintedNumber": 463,
+      "printedNumberBreaks": [],
+      "pagesByLanguage": {
+        "en": 248,
+        "grc": 96,
+        "mixed": 102,
+        "und": 26
+      },
+      "pagesReordered": 0,
+      "removed": [],
+      "files": {
+        "text.txt": {
+          "sha256": "065d00fdbefda8f2cc049190c72d9147cda8b475649271bb601e3f347d54fadd",
+          "bytes": 992516
+        }
+      }
+    },
+    {
+      "id": "apollodorus-2",
+      "sources": [
+        "apollodorus"
+      ],
+      "label": "Apollodorus, vol. 2",
+      "printing": "1921",
+      "languages": [
+        "en",
+        "grc"
+      ],
+      "origin": {
+        "provider": "archive.org",
+        "id": "apollodoruslibra02apol",
+        "scanUrl": "https://archive.org/details/apollodoruslibra02apol",
+        "textFormat": "djvu-xml",
+        "fetched": [
+          "https://archive.org/metadata/apollodoruslibra02apol",
+          "https://archive.org/download/apollodoruslibra02apol/apollodoruslibra02apol_scandata.xml",
+          "https://archive.org/download/apollodoruslibra02apol/apollodoruslibra02apol_page_numbers.json",
+          "https://archive.org/download/apollodoruslibra02apol/apollodoruslibra02apol_djvu.xml"
+        ],
+        "record": {
+          "title": "Apollodorus : The library",
+          "creator": "Apollodorus, of Athens; Frazer, James George, Sir, 1854-1941; Frye, Northrop. Marginalia",
+          "publisher": "London : W. Heinemann ; New York : G.P. Putnam's sons",
+          "date": "1921",
+          "volume": "2",
+          "imagecount": "566",
+          "ocr": "tesseract 5.1.0-1-ge935",
+          "leaves": "566",
+          "titleLeafInScanRecord": "9",
+          "leavesLeftOut": "0 (Color Card), 565 (Color Card)",
+          "printedNumbers": "scandata.xml 552, page_numbers.json 0"
+        }
+      },
+      "fetchedOn": "2026-12-23",
+      "pageCount": 564,
+      "pagesWithText": 552,
+      "pagesWithPrintedNumber": 552,
+      "printedNumberBreaks": [13],
+      "pagesByLanguage": {
+        "en": 305,
+        "grc": 39,
+        "mixed": 114,
+        "und": 106
+      },
+      "pagesReordered": 0,
+      "removed": [],
+      "files": {
+        "text.txt": {
+          "sha256": "c9fc34c539b6d9c74a0d166b771a4e622b9ed4dbd30e0f738f0ac36cdc8a4a44",
+          "bytes": 1346651
+        }
+      }
+    },
+    {
+      "id": "aeneid-1",
+      "sources": [
+        "aeneid"
+      ],
+      "label": "Aeneid, vol. 1",
+      "printing": "1930 reprint of 1916",
+      "languages": [
+        "en",
+        "la"
+      ],
+      "origin": {
+        "provider": "archive.org",
+        "id": "virgilwithenglis01virg",
+        "scanUrl": "https://archive.org/details/virgilwithenglis01virg",
+        "textFormat": "djvu-xml",
+        "fetched": [
+          "https://archive.org/metadata/virgilwithenglis01virg",
+          "https://archive.org/download/virgilwithenglis01virg/virgilwithenglis01virg_scandata.xml",
+          "https://archive.org/download/virgilwithenglis01virg/virgilwithenglis01virg_page_numbers.json",
+          "https://archive.org/download/virgilwithenglis01virg/virgilwithenglis01virg_djvu.xml"
+        ],
+        "record": {
+          "title": "Virgil",
+          "creator": "Virgil; Fairclough, H. Rushton (Henry Rushton), b. 1862",
+          "publisher": "London : Heinemann ; New York : G.P. Putnam's sons",
+          "date": "1930",
+          "volume": "1",
+          "imagecount": "612",
+          "leaves": "618",
+          "titleLeafInScanRecord": "13",
+          "leavesLeftOut": "0 (Delete), 11 (Tissue), 12 (Tissue), 106 (Delete), 107 (Delete), 611 (Delete), 612 (Delete), 613 (Delete), 614 (Color Card), 615 (Color Card), 616 (White Card), 617 (White Card)",
+          "printedNumbers": "scandata.xml 576, page_numbers.json 0"
+        }
+      },
+      "fetchedOn": "2026-12-23",
+      "pageCount": 606,
+      "pagesWithText": 596,
+      "pagesWithPrintedNumber": 576,
+      "printedNumberBreaks": [599],
+      "pagesByLanguage": {
+        "en": 290,
+        "la": 279,
+        "mixed": 7,
+        "und": 30
+      },
+      "pagesReordered": 0,
+      "removed": [],
+      "files": {
+        "text.txt": {
+          "sha256": "870d55ca187085a1284a9fac926f41db54c18998e46b667f61e5834a63ab544f",
+          "bytes": 923108
+        }
+      }
+    },
+    {
+      "id": "aeneid-2",
+      "sources": [
+        "aeneid"
+      ],
+      "label": "Aeneid, vol. 2",
+      "printing": "1930 reprint of 1918",
+      "languages": [
+        "en",
+        "la"
+      ],
+      "origin": {
+        "provider": "archive.org",
+        "id": "virgil0002hrus",
+        "scanUrl": "https://archive.org/details/virgil0002hrus",
+        "textFormat": "djvu-xml",
+        "fetched": [
+          "https://archive.org/metadata/virgil0002hrus",
+          "https://archive.org/download/virgil0002hrus/virgil0002hrus_scandata.xml",
+          "https://archive.org/download/virgil0002hrus/virgil0002hrus_page_numbers.json",
+          "https://archive.org/download/virgil0002hrus/virgil0002hrus_djvu.xml"
+        ],
+        "record": {
+          "title": "Virgil",
+          "creator": "H. Rushton Fairclough",
+          "publisher": "William Heinemann",
+          "date": "1918",
+          "volume": "2",
+          "imagecount": "576",
+          "ocr": "tesseract 5.3.0-6-g76ae",
+          "leaves": "576",
+          "titleLeafInScanRecord": "7",
+          "leavesLeftOut": "0 (Color Card), 575 (Color Card)",
+          "printedNumbers": "scandata.xml 561, page_numbers.json 0"
+        }
+      },
+      "fetchedOn": "2026-12-23",
+      "pageCount": 574,
+      "pagesWithText": 566,
+      "pagesWithPrintedNumber": 561,
+      "printedNumberBreaks": [565],
+      "pagesByLanguage": {
+        "en": 262,
+        "la": 245,
+        "mixed": 11,
+        "und": 56
+      },
+      "pagesReordered": 0,
+      "removed": [
+        {
+          "rule": "internet-archive-notice",
+          "pages": [10],
+          "lines": 3,
+          "characters": 85
+        }
+      ],
+      "files": {
+        "text.txt": {
+          "sha256": "98d0caa761f60dfcf3feeb1b447b7e6f00b78a227dc5b674fa8f8db8ba6c4414",
+          "bytes": 948869
+        }
+      }
+    },
+    {
       "id": "eneida",
       "sources": [
         "eneida"
@@ -253,6 +761,171 @@
         "text.txt": {
           "sha256": "ad8b1ef362fdc0b4432555c5f68688d1328d0bfef6a88b3e22dbb88c659f3884",
           "bytes": 567488
+        }
+      }
+    },
+    {
+      "id": "fasti-1",
+      "sources": [
+        "fasti"
+      ],
+      "label": "Fasti, vol. 1, text and translation",
+      "printing": "1929",
+      "languages": [
+        "en",
+        "la"
+      ],
+      "origin": {
+        "provider": "archive.org",
+        "id": "fastiofovid0001jame",
+        "scanUrl": "https://archive.org/details/fastiofovid0001jame",
+        "textFormat": "djvu-xml",
+        "fetched": [
+          "https://archive.org/metadata/fastiofovid0001jame",
+          "https://archive.org/download/fastiofovid0001jame/fastiofovid0001jame_scandata.xml",
+          "https://archive.org/download/fastiofovid0001jame/fastiofovid0001jame_page_numbers.json",
+          "https://archive.org/download/fastiofovid0001jame/fastiofovid0001jame_djvu.xml"
+        ],
+        "record": {
+          "title": "The Fasti of Ovid",
+          "creator": "James George Frazer",
+          "date": "1929",
+          "volume": "1",
+          "imagecount": "404",
+          "ocr": "tesseract 5.3.0-1-gd3a4",
+          "leaves": "404",
+          "titleLeafInScanRecord": "15",
+          "leavesLeftOut": "0 (Color Card), 403 (Color Card)",
+          "printedNumbers": "scandata.xml 363, page_numbers.json 12"
+        }
+      },
+      "fetchedOn": "2026-12-23",
+      "pageCount": 402,
+      "pagesWithText": 389,
+      "pagesWithPrintedNumber": 375,
+      "printedNumberBreaks": [],
+      "pagesByLanguage": {
+        "en": 195,
+        "la": 165,
+        "mixed": 9,
+        "und": 33
+      },
+      "pagesReordered": 0,
+      "removed": [],
+      "files": {
+        "text.txt": {
+          "sha256": "180c3e5295ca6c86543365a5fb9965a4909f410488269500170f0c5fc1e1ffe4",
+          "bytes": 779678
+        }
+      }
+    },
+    {
+      "id": "metamorphoses-1",
+      "sources": [
+        "metamorphoses"
+      ],
+      "label": "Metamorphoses, vol. 1",
+      "printing": "Second edition, 1921",
+      "languages": [
+        "en",
+        "la"
+      ],
+      "origin": {
+        "provider": "archive.org",
+        "id": "metamorphoses01oviduoft",
+        "scanUrl": "https://archive.org/details/metamorphoses01oviduoft",
+        "textFormat": "djvu-xml",
+        "fetched": [
+          "https://archive.org/metadata/metamorphoses01oviduoft",
+          "https://archive.org/download/metamorphoses01oviduoft/metamorphoses01oviduoft_scandata.xml",
+          "https://archive.org/download/metamorphoses01oviduoft/metamorphoses01oviduoft_page_numbers.json",
+          "https://archive.org/download/metamorphoses01oviduoft/metamorphoses01oviduoft_djvu.xml"
+        ],
+        "record": {
+          "title": "Metamorphoses",
+          "creator": "Ovid, 43 B.C.-17 or 18 A.D; Frye, Northrop; Miller, Frank Justus",
+          "publisher": "London : Heinemann",
+          "date": "1921",
+          "volume": "1",
+          "imagecount": "506",
+          "leaves": "508",
+          "titleLeafInScanRecord": "7",
+          "leavesLeftOut": "0 (Delete), 503 (Delete), 504 (Color Card), 505 (Color Card), 506 (White Card), 507 (White Card)",
+          "printedNumbers": "scandata.xml 465, page_numbers.json 0"
+        }
+      },
+      "fetchedOn": "2026-12-23",
+      "pageCount": 502,
+      "pagesWithText": 488,
+      "pagesWithPrintedNumber": 465,
+      "printedNumberBreaks": [],
+      "pagesByLanguage": {
+        "en": 233,
+        "la": 226,
+        "mixed": 5,
+        "und": 38
+      },
+      "pagesReordered": 0,
+      "removed": [],
+      "files": {
+        "text.txt": {
+          "sha256": "f3ea4de53d4b46b2ff7d38d9d4b471548f1e30165eccfc7a62b87f9c1084100d",
+          "bytes": 741126
+        }
+      }
+    },
+    {
+      "id": "metamorphoses-2",
+      "sources": [
+        "metamorphoses"
+      ],
+      "label": "Metamorphoses, vol. 2",
+      "printing": "1939 reprint of the 1916 text",
+      "languages": [
+        "en",
+        "la"
+      ],
+      "origin": {
+        "provider": "archive.org",
+        "id": "metamorphoseswit02oviduoft",
+        "scanUrl": "https://archive.org/details/metamorphoseswit02oviduoft",
+        "textFormat": "djvu-xml",
+        "fetched": [
+          "https://archive.org/metadata/metamorphoseswit02oviduoft",
+          "https://archive.org/download/metamorphoseswit02oviduoft/metamorphoseswit02oviduoft_scandata.xml",
+          "https://archive.org/download/metamorphoseswit02oviduoft/metamorphoseswit02oviduoft_page_numbers.json",
+          "https://archive.org/download/metamorphoseswit02oviduoft/metamorphoseswit02oviduoft_djvu.xml"
+        ],
+        "record": {
+          "title": "Metamorphoses. With an English translation by Frank Justus Miller",
+          "creator": "Ovid, 43 B.C.-17 or 18 A.D; Miller, Frank Justus",
+          "publisher": "London Heinemann",
+          "date": "1916",
+          "volume": "2",
+          "imagecount": "528",
+          "leaves": "530",
+          "titleLeafInScanRecord": "7",
+          "leavesLeftOut": "0 (Delete), 525 (Delete), 526 (Color Card), 527 (Color Card), 528 (White Card), 529 (White Card)",
+          "printedNumbers": "scandata.xml 506, page_numbers.json 1"
+        }
+      },
+      "fetchedOn": "2026-12-23",
+      "pageCount": 524,
+      "pagesWithText": 506,
+      "pagesWithPrintedNumber": 507,
+      "printedNumberBreaks": [511],
+      "pagesByLanguage": {
+        "en": 273,
+        "la": 207,
+        "mixed": 7,
+        "und": 37
+      },
+      "pagesReordered": 0,
+      "removed": [],
+      "files": {
+        "text.txt": {
+          "sha256": "5c18d5d9dfa8e72fddc548a1bc28e38e2060b417b1c14a883c7064ce2877c543",
+          "bytes": 856215
         }
       }
     },
@@ -413,6 +1086,809 @@
         "text.txt": {
           "sha256": "e73e080f4e70e24fae1785dc540bb5e3211683c3b6555ccd5c92702268a16bcc",
           "bytes": 526562
+        }
+      }
+    },
+    {
+      "id": "livy-1",
+      "sources": [
+        "livy"
+      ],
+      "label": "Livy, vol. 1",
+      "printing": "1967 reprint of the 1919 text",
+      "languages": [
+        "en",
+        "la"
+      ],
+      "origin": {
+        "provider": "archive.org",
+        "id": "livy01livy",
+        "scanUrl": "https://archive.org/details/livy01livy",
+        "textFormat": "djvu-xml",
+        "fetched": [
+          "https://archive.org/metadata/livy01livy",
+          "https://archive.org/download/livy01livy/livy01livy_scandata.xml",
+          "https://archive.org/download/livy01livy/livy01livy_page_numbers.json",
+          "https://archive.org/download/livy01livy/livy01livy_djvu.xml"
+        ],
+        "record": {
+          "title": "Livy",
+          "creator": "Livy; Obsequens, Julius; Schlesinger, Alfred Cary, 1900-",
+          "publisher": "London : W. Heinemann; Cambridge, Mass., Harvard University Press",
+          "date": "[1919-67]",
+          "volume": "1",
+          "imagecount": "506",
+          "leaves": "508",
+          "titleLeafInScanRecord": "7",
+          "leavesLeftOut": "0 (Delete), 503 (Delete), 504 (Color Card), 505 (Color Card), 506 (White Card), 507 (White Card)",
+          "printedNumbers": "scandata.xml 446, page_numbers.json 13"
+        }
+      },
+      "fetchedOn": "2026-12-23",
+      "pageCount": 502,
+      "pagesWithText": 491,
+      "pagesWithPrintedNumber": 459,
+      "printedNumberBreaks": [],
+      "pagesByLanguage": {
+        "en": 248,
+        "la": 217,
+        "mixed": 7,
+        "und": 30
+      },
+      "pagesReordered": 0,
+      "removed": [],
+      "files": {
+        "text.txt": {
+          "sha256": "d9e4a343f0f71c50f0897875ee5d47007f63f392b921c01dc9d3b55dd9ac76ba",
+          "bytes": 766077
+        }
+      }
+    },
+    {
+      "id": "plutarch-1",
+      "sources": [
+        "plutarch"
+      ],
+      "label": "Plutarch, vol. 1",
+      "printing": "Preface dated 1914; printing year not stated",
+      "languages": [
+        "en",
+        "grc"
+      ],
+      "origin": {
+        "provider": "archive.org",
+        "id": "plutarchslives01plutuoft",
+        "scanUrl": "https://archive.org/details/plutarchslives01plutuoft",
+        "textFormat": "djvu-xml",
+        "fetched": [
+          "https://archive.org/metadata/plutarchslives01plutuoft",
+          "https://archive.org/download/plutarchslives01plutuoft/scandata.zip/scandata.xml",
+          "https://archive.org/download/plutarchslives01plutuoft/plutarchslives01plutuoft_page_numbers.json",
+          "https://archive.org/download/plutarchslives01plutuoft/plutarchslives01plutuoft_djvu.xml"
+        ],
+        "record": {
+          "title": "Plutarch's Lives",
+          "creator": "Plutarch; Perrin, Bernadotte",
+          "publisher": "London : W. Heinemann ; New York : The Macmillan Co.",
+          "date": "1914-1926",
+          "volume": "1",
+          "imagecount": "624",
+          "ocr": "tesseract 5.0.0-1-g862e",
+          "leaves": "624",
+          "titleLeafInScanRecord": "7",
+          "leavesLeftOut": "622 (Color Card), 623 (Color Card), 624 (White Card), 625 (White Card)",
+          "printedNumbers": "scandata.xml 601, page_numbers.json 15"
+        }
+      },
+      "fetchedOn": "2026-12-23",
+      "pageCount": 620,
+      "pagesWithText": 613,
+      "pagesWithPrintedNumber": 616,
+      "printedNumberBreaks": [609, 617],
+      "pagesByLanguage": {
+        "en": 293,
+        "grc": 282,
+        "mixed": 1,
+        "und": 44
+      },
+      "pagesReordered": 0,
+      "removed": [],
+      "files": {
+        "text.txt": {
+          "sha256": "535994937bf80f9b3d990492d3dbfdd4b3a8ef85fbab6f8cdaae62312dbac50f",
+          "bytes": 1241152
+        }
+      }
+    },
+    {
+      "id": "poetic-edda",
+      "sources": [
+        "poetic-edda"
+      ],
+      "label": "Poetic Edda",
+      "printing": "1923",
+      "languages": [
+        "en"
+      ],
+      "origin": {
+        "provider": "archive.org",
+        "id": "poeticedda00edda",
+        "scanUrl": "https://archive.org/details/poeticedda00edda",
+        "textFormat": "djvu-xml",
+        "fetched": [
+          "https://archive.org/metadata/poeticedda00edda",
+          "https://archive.org/download/poeticedda00edda/poeticedda00edda_scandata.xml",
+          "https://archive.org/download/poeticedda00edda/poeticedda00edda_page_numbers.json",
+          "https://archive.org/download/poeticedda00edda/poeticedda00edda_djvu.xml"
+        ],
+        "record": {
+          "title": "The poetic Edda",
+          "creator": "Edda Sæmundar",
+          "publisher": "New York : The American-Scandinavian foundation; [etc., etc.]",
+          "date": "1923",
+          "imagecount": "638",
+          "ocr": "ABBYY FineReader 11.0 (Extended OCR)",
+          "leaves": "638",
+          "titleLeafInScanRecord": "13",
+          "leavesLeftOut": "0 (Color Card), 637 (Color Card)",
+          "printedNumbers": "scandata.xml 595, page_numbers.json 0"
+        }
+      },
+      "fetchedOn": "2026-12-23",
+      "pageCount": 636,
+      "pagesWithText": 622,
+      "pagesWithPrintedNumber": 595,
+      "printedNumberBreaks": [294],
+      "pagesByLanguage": {
+        "en": 612,
+        "und": 24
+      },
+      "pagesReordered": 0,
+      "removed": [
+        {
+          "rule": "internet-archive-notice",
+          "pages": [7],
+          "lines": 4,
+          "characters": 144
+        }
+      ],
+      "files": {
+        "text.txt": {
+          "sha256": "e32a64106fc0bb5e02d946dec4cf117f265c137a395c5bdee40fc81f2cc4780c",
+          "bytes": 916271
+        }
+      }
+    },
+    {
+      "id": "prose-edda",
+      "sources": [
+        "prose-edda"
+      ],
+      "label": "Prose Edda",
+      "printing": "1880",
+      "languages": [
+        "en"
+      ],
+      "origin": {
+        "provider": "archive.org",
+        "id": "youngereddaalsoc00snoruoft",
+        "scanUrl": "https://archive.org/details/youngereddaalsoc00snoruoft",
+        "textFormat": "djvu-xml",
+        "fetched": [
+          "https://archive.org/metadata/youngereddaalsoc00snoruoft",
+          "https://archive.org/download/youngereddaalsoc00snoruoft/scandata.zip/scandata.xml",
+          "https://archive.org/download/youngereddaalsoc00snoruoft/youngereddaalsoc00snoruoft_page_numbers.json",
+          "https://archive.org/download/youngereddaalsoc00snoruoft/youngereddaalsoc00snoruoft_djvu.xml"
+        ],
+        "record": {
+          "title": "The Younger Edda : also called Snorre's Edda, or the Prose Edda. An English version of the foreword ; The fooling of Gylfe, the afterword ; Brage's talk, the afterword to Brage's talk, and the important passages in the Poetical diction (Skáldskaparmál)",
+          "creator": "Snorri Sturluson, 1179?-1241; Anderson, Rasmus Björn, 1846-1936",
+          "publisher": "Chicago : S. C. Griggs",
+          "date": "1880, c1879",
+          "imagecount": "322",
+          "leaves": "322",
+          "titleLeafInScanRecord": "9",
+          "leavesLeftOut": "320 (Color Card), 321 (Color Card), 322 (White Card), 323 (White Card)",
+          "printedNumbers": "scandata.xml 300, page_numbers.json 0"
+        }
+      },
+      "fetchedOn": "2026-12-23",
+      "pageCount": 318,
+      "pagesWithText": 303,
+      "pagesWithPrintedNumber": 300,
+      "printedNumberBreaks": [],
+      "pagesByLanguage": {
+        "en": 299,
+        "und": 19
+      },
+      "pagesReordered": 0,
+      "removed": [],
+      "files": {
+        "text.txt": {
+          "sha256": "c17746463405148541696f0c8cfb8eca2b2f9b0d8869caa0cec71b62695448ce",
+          "bytes": 390566
+        }
+      }
+    },
+    {
+      "id": "saxo",
+      "sources": [
+        "saxo"
+      ],
+      "label": "Saxo",
+      "printing": "1894",
+      "languages": [
+        "en"
+      ],
+      "origin": {
+        "provider": "archive.org",
+        "id": "firstninebooksof00saxouoft",
+        "scanUrl": "https://archive.org/details/firstninebooksof00saxouoft",
+        "textFormat": "djvu-xml",
+        "fetched": [
+          "https://archive.org/metadata/firstninebooksof00saxouoft",
+          "https://archive.org/download/firstninebooksof00saxouoft/scandata.zip/scandata.xml",
+          "https://archive.org/download/firstninebooksof00saxouoft/firstninebooksof00saxouoft_page_numbers.json",
+          "https://archive.org/download/firstninebooksof00saxouoft/firstninebooksof00saxouoft_djvu.xml"
+        ],
+        "record": {
+          "title": "The first nine books of the Danish history of Saxo Grammaticus",
+          "creator": "Saxo, Grammaticus, d. ca. 1204; Elton, Oliver, 1861-1945; Powell, F. York (Frederick York), 1850-1904",
+          "publisher": "London : Nutt",
+          "date": "1894",
+          "imagecount": "582",
+          "leaves": "582",
+          "titleLeafInScanRecord": "7, 11",
+          "leavesLeftOut": "580 (Color Card), 581 (Color Card), 582 (White Card), 583 (White Card)",
+          "printedNumbers": "scandata.xml 556, page_numbers.json 0"
+        }
+      },
+      "fetchedOn": "2026-12-23",
+      "pageCount": 578,
+      "pagesWithText": 566,
+      "pagesWithPrintedNumber": 556,
+      "printedNumberBreaks": [],
+      "pagesByLanguage": {
+        "en": 566,
+        "und": 12
+      },
+      "pagesReordered": 0,
+      "removed": [],
+      "files": {
+        "text.txt": {
+          "sha256": "1c8bb415d90dd827e0e774534d840142e7b2d0edbe5c0a821828dbf72d6b94c9",
+          "bytes": 1213215
+        }
+      }
+    },
+    {
+      "id": "heimskringla-1",
+      "sources": [
+        "heimskringla"
+      ],
+      "label": "Heimskringla, vol. 1",
+      "printing": "1844",
+      "languages": [
+        "en"
+      ],
+      "origin": {
+        "provider": "archive.org",
+        "id": "heimskringlaorch00snor",
+        "scanUrl": "https://archive.org/details/heimskringlaorch00snor",
+        "textFormat": "djvu-xml",
+        "fetched": [
+          "https://archive.org/metadata/heimskringlaorch00snor",
+          "https://archive.org/download/heimskringlaorch00snor/heimskringlaorch00snor_scandata.xml",
+          "https://archive.org/download/heimskringlaorch00snor/heimskringlaorch00snor_page_numbers.json",
+          "https://archive.org/download/heimskringlaorch00snor/heimskringlaorch00snor_djvu.xml"
+        ],
+        "record": {
+          "title": "The Heimskringla : or, Chronicle of the kings of Norway",
+          "creator": "Snorri Sturluson, 1179?-1241; Laing, Samuel, 1780-1868",
+          "publisher": "London : Longman, Brown, Green and Longman",
+          "date": "1844",
+          "imagecount": "516",
+          "ocr": "ABBYY FineReader 8.0",
+          "leaves": "536",
+          "titleLeafInScanRecord": "9",
+          "leavesLeftOut": "0 (Color Card), 44 (Delete), 45 (Delete), 46 (Delete), 47 (Delete), 54 (Delete), 55 (Delete), 98 (Delete), 99 (Delete), 298 (Delete), 299 (Delete), 302 (Delete), 303 (Delete), 312 (Delete), 313 (Delete), 394 (Delete), 395 (Delete), 426 (Delete), 427 (Delete), 514 (Delete), 515 (Delete), 535 (Color Card)",
+          "printedNumbers": "scandata.xml 484, page_numbers.json 0"
+        }
+      },
+      "fetchedOn": "2026-12-23",
+      "pageCount": 514,
+      "pagesWithText": 501,
+      "pagesWithPrintedNumber": 484,
+      "printedNumberBreaks": [],
+      "pagesByLanguage": {
+        "en": 497,
+        "und": 17
+      },
+      "pagesReordered": 0,
+      "removed": [],
+      "files": {
+        "text.txt": {
+          "sha256": "72a330211bfb9e20f35dd862eb7d4b352c28b43b347a81552b213de8cb72539f",
+          "bytes": 971709
+        }
+      }
+    },
+    {
+      "id": "heimskringla-2",
+      "sources": [
+        "heimskringla"
+      ],
+      "label": "Heimskringla, vol. 2",
+      "printing": "1844",
+      "languages": [
+        "en"
+      ],
+      "origin": {
+        "provider": "archive.org",
+        "id": "heimskringlaorch02snor",
+        "scanUrl": "https://archive.org/details/heimskringlaorch02snor",
+        "textFormat": "djvu-xml",
+        "fetched": [
+          "https://archive.org/metadata/heimskringlaorch02snor",
+          "https://archive.org/download/heimskringlaorch02snor/heimskringlaorch02snor_scandata.xml",
+          "https://archive.org/download/heimskringlaorch02snor/heimskringlaorch02snor_page_numbers.json",
+          "https://archive.org/download/heimskringlaorch02snor/heimskringlaorch02snor_djvu.xml"
+        ],
+        "record": {
+          "title": "The Heimskringla : or, Chronicle of the kings of Norway",
+          "creator": "Snorri Sturluson, 1179?-1241; Laing, Samuel, 1780-1868",
+          "publisher": "London : Longman, Brown, Green and Longman",
+          "date": "1844",
+          "volume": "2",
+          "imagecount": "416",
+          "leaves": "418",
+          "titleLeafInScanRecord": "5",
+          "leavesLeftOut": "0 (Color Card), 124 (Delete), 125 (Delete), 415 (Color Card), 417 (Color Card)",
+          "printedNumbers": "scandata.xml 398, page_numbers.json 0"
+        }
+      },
+      "fetchedOn": "2026-12-23",
+      "pageCount": 413,
+      "pagesWithText": 409,
+      "pagesWithPrintedNumber": 398,
+      "printedNumberBreaks": [],
+      "pagesByLanguage": {
+        "en": 406,
+        "und": 7
+      },
+      "pagesReordered": 0,
+      "removed": [],
+      "files": {
+        "text.txt": {
+          "sha256": "f65cd0264915f7bd2c60f7e6c1fb5fcf4bc398e094fdac22593bf2abc8871309",
+          "bytes": 760930
+        }
+      }
+    },
+    {
+      "id": "heimskringla-3",
+      "sources": [
+        "heimskringla"
+      ],
+      "label": "Heimskringla, vol. 3",
+      "printing": "1844",
+      "languages": [
+        "en"
+      ],
+      "origin": {
+        "provider": "archive.org",
+        "id": "heimskringlaorch03snor",
+        "scanUrl": "https://archive.org/details/heimskringlaorch03snor",
+        "textFormat": "djvu-xml",
+        "fetched": [
+          "https://archive.org/metadata/heimskringlaorch03snor",
+          "https://archive.org/download/heimskringlaorch03snor/heimskringlaorch03snor_scandata.xml",
+          "https://archive.org/download/heimskringlaorch03snor/heimskringlaorch03snor_page_numbers.json",
+          "https://archive.org/download/heimskringlaorch03snor/heimskringlaorch03snor_djvu.xml"
+        ],
+        "record": {
+          "title": "The Heimskringla : or, Chronicle of the kings of Norway",
+          "creator": "Snorri Sturluson, 1179?-1241; Laing, Samuel, 1780-1868",
+          "publisher": "London : Longman, Brown, Green and Longman",
+          "date": "1844",
+          "volume": "3",
+          "imagecount": "452",
+          "leaves": "454",
+          "titleLeafInScanRecord": "9",
+          "leavesLeftOut": "0 (Delete), 451 (Delete), 452 (Color Card), 453 (Color Card)",
+          "printedNumbers": "scandata.xml 423, page_numbers.json 0"
+        }
+      },
+      "fetchedOn": "2026-12-23",
+      "pageCount": 450,
+      "pagesWithText": 430,
+      "pagesWithPrintedNumber": 423,
+      "printedNumberBreaks": [410],
+      "pagesByLanguage": {
+        "en": 426,
+        "und": 24
+      },
+      "pagesReordered": 0,
+      "removed": [
+        {
+          "rule": "internet-archive-notice",
+          "pages": [7],
+          "lines": 4,
+          "characters": 140
+        }
+      ],
+      "files": {
+        "text.txt": {
+          "sha256": "29b8cf129fdb5abf3982773370e22b4aae395388ed68d9dcb2e59c2cd42311fa",
+          "bytes": 913878
+        }
+      }
+    },
+    {
+      "id": "smith-1",
+      "sources": [
+        "smith"
+      ],
+      "label": "Smith's Dictionary, vol. 1",
+      "printing": "1870 printing",
+      "languages": [
+        "en"
+      ],
+      "origin": {
+        "provider": "archive.org",
+        "id": "dictionaryofgre01smituoft",
+        "scanUrl": "https://archive.org/details/dictionaryofgre01smituoft",
+        "textFormat": "djvu-xml",
+        "fetched": [
+          "https://archive.org/metadata/dictionaryofgre01smituoft",
+          "https://archive.org/download/dictionaryofgre01smituoft/scandata.zip/scandata.xml",
+          "https://archive.org/download/dictionaryofgre01smituoft/dictionaryofgre01smituoft_page_numbers.json",
+          "https://archive.org/download/dictionaryofgre01smituoft/dictionaryofgre01smituoft_djvu.xml"
+        ],
+        "record": {
+          "title": "Dictionary of Greek and Roman biography and mythology",
+          "creator": "Smith, William, Sir, 1813-1893",
+          "publisher": "Boston, Little",
+          "date": "1870",
+          "volume": "1",
+          "imagecount": "1124",
+          "ocr": "ABBYY FineReader 8.0",
+          "leaves": "1124",
+          "titleLeafInScanRecord": "9",
+          "leavesLeftOut": "1122 (Color Card), 1123 (Color Card), 1124 (White Card), 1125 (White Card)",
+          "printedNumbers": "scandata.xml 1102, page_numbers.json 0"
+        }
+      },
+      "fetchedOn": "2026-12-23",
+      "pageCount": 1120,
+      "pagesWithText": 1110,
+      "pagesWithPrintedNumber": 1102,
+      "printedNumberBreaks": [],
+      "pagesByLanguage": {
+        "en": 1108,
+        "und": 12
+      },
+      "pagesReordered": 0,
+      "removed": [
+        {
+          "rule": "internet-archive-notice",
+          "pages": [8],
+          "lines": 4,
+          "characters": 143
+        }
+      ],
+      "files": {
+        "text.txt": {
+          "sha256": "2841ba7dec6c327c616062dfaa28abee266528eb26a722db955866f46bea4688",
+          "bytes": 7371149
+        }
+      }
+    },
+    {
+      "id": "smith-2",
+      "sources": [
+        "smith"
+      ],
+      "label": "Smith's Dictionary, vol. 2",
+      "printing": "1870 printing",
+      "languages": [
+        "en"
+      ],
+      "origin": {
+        "provider": "archive.org",
+        "id": "dictionaryofgree02smituoft",
+        "scanUrl": "https://archive.org/details/dictionaryofgree02smituoft",
+        "textFormat": "djvu-xml",
+        "fetched": [
+          "https://archive.org/metadata/dictionaryofgree02smituoft",
+          "https://archive.org/download/dictionaryofgree02smituoft/scandata.zip/scandata.xml",
+          "https://archive.org/download/dictionaryofgree02smituoft/dictionaryofgree02smituoft_page_numbers.json",
+          "https://archive.org/download/dictionaryofgree02smituoft/dictionaryofgree02smituoft_djvu.xml"
+        ],
+        "record": {
+          "title": "Dictionary of Greek and Roman biography and mythology",
+          "creator": "Smith, William, Sir, 1813-1893",
+          "publisher": "Boston, Little",
+          "date": "1870",
+          "volume": "2",
+          "imagecount": "1244",
+          "ocr": "ABBYY FineReader 8.0",
+          "leaves": "1244",
+          "titleLeafInScanRecord": "9",
+          "leavesLeftOut": "1242 (Color Card), 1243 (Color Card), 1244 (White Card), 1245 (White Card)",
+          "printedNumbers": "scandata.xml 1200, page_numbers.json 19"
+        }
+      },
+      "fetchedOn": "2026-12-23",
+      "pageCount": 1240,
+      "pagesWithText": 1230,
+      "pagesWithPrintedNumber": 1219,
+      "printedNumberBreaks": [],
+      "pagesByLanguage": {
+        "en": 1226,
+        "und": 14
+      },
+      "pagesReordered": 0,
+      "removed": [
+        {
+          "rule": "internet-archive-notice",
+          "pages": [8],
+          "lines": 4,
+          "characters": 144
+        }
+      ],
+      "files": {
+        "text.txt": {
+          "sha256": "a3ad6e0a9e2bc14f100b96484347819bb34157ef74741a19faae65e73250f256",
+          "bytes": 8290143
+        }
+      }
+    },
+    {
+      "id": "smith-3",
+      "sources": [
+        "smith"
+      ],
+      "label": "Smith's Dictionary, vol. 3",
+      "printing": "1870 printing",
+      "languages": [
+        "en"
+      ],
+      "origin": {
+        "provider": "archive.org",
+        "id": "dictionaryofgree03smituoft",
+        "scanUrl": "https://archive.org/details/dictionaryofgree03smituoft",
+        "textFormat": "djvu-xml",
+        "fetched": [
+          "https://archive.org/metadata/dictionaryofgree03smituoft",
+          "https://archive.org/download/dictionaryofgree03smituoft/scandata.zip/scandata.xml",
+          "https://archive.org/download/dictionaryofgree03smituoft/dictionaryofgree03smituoft_page_numbers.json",
+          "https://archive.org/download/dictionaryofgree03smituoft/dictionaryofgree03smituoft_djvu.xml"
+        ],
+        "record": {
+          "title": "Dictionary of Greek and Roman biography and mythology",
+          "creator": "Smith, William, Sir, 1813-1893",
+          "publisher": "Boston, Little",
+          "date": "1870",
+          "volume": "3",
+          "imagecount": "1430",
+          "ocr": "ABBYY FineReader 8.0",
+          "leaves": "1430",
+          "titleLeafInScanRecord": "9",
+          "leavesLeftOut": "1428 (Color Card), 1429 (Color Card), 1430 (White Card), 1431 (White Card)",
+          "printedNumbers": "scandata.xml 1407, page_numbers.json 1"
+        }
+      },
+      "fetchedOn": "2026-12-23",
+      "pageCount": 1426,
+      "pagesWithText": 1416,
+      "pagesWithPrintedNumber": 1408,
+      "printedNumberBreaks": [],
+      "pagesByLanguage": {
+        "en": 1413,
+        "und": 13
+      },
+      "pagesReordered": 0,
+      "removed": [
+        {
+          "rule": "internet-archive-notice",
+          "pages": [6],
+          "lines": 4,
+          "characters": 144
+        }
+      ],
+      "files": {
+        "text.txt": {
+          "sha256": "efbce7ec390939f94fe3fbe71f06a475d8618e1d34af9ccb3c91f9ca023b42ca",
+          "bytes": 9274288
+        }
+      }
+    },
+    {
+      "id": "bulfinch",
+      "sources": [
+        "bulfinch"
+      ],
+      "label": "The Age of Fable",
+      "printing": "1855, third edition",
+      "languages": [
+        "en"
+      ],
+      "origin": {
+        "provider": "archive.org",
+        "id": "ageoffableorstor00bulf_0",
+        "scanUrl": "https://archive.org/details/ageoffableorstor00bulf_0",
+        "textFormat": "djvu-xml",
+        "fetched": [
+          "https://archive.org/metadata/ageoffableorstor00bulf_0",
+          "https://archive.org/download/ageoffableorstor00bulf_0/ageoffableorstor00bulf_0_scandata.xml",
+          "https://archive.org/download/ageoffableorstor00bulf_0/ageoffableorstor00bulf_0_page_numbers.json",
+          "https://archive.org/download/ageoffableorstor00bulf_0/ageoffableorstor00bulf_0_djvu.xml"
+        ],
+        "record": {
+          "title": "The age of fable, or, Stories of gods and heroes",
+          "creator": "Bulfinch, Thomas, 1796-1867",
+          "publisher": "Boston : Published by Bazin & Ellsworth; [Boston] : Stereotyped at the Boston Stereotype Foundry",
+          "date": "1855",
+          "imagecount": "506",
+          "ocr": "ABBYY FineReader 11.0",
+          "leaves": "510",
+          "titleLeafInScanRecord": "9",
+          "leavesLeftOut": "0 (Color Card), 174 (Delete), 175 (Delete), 330 (Delete), 331 (Delete), 509 (Color Card)",
+          "printedNumbers": "scandata.xml 486, page_numbers.json 0"
+        }
+      },
+      "fetchedOn": "2026-12-23",
+      "pageCount": 504,
+      "pagesWithText": 494,
+      "pagesWithPrintedNumber": 486,
+      "printedNumberBreaks": [],
+      "pagesByLanguage": {
+        "en": 487,
+        "und": 17
+      },
+      "pagesReordered": 0,
+      "removed": [
+        {
+          "rule": "internet-archive-notice",
+          "pages": [5],
+          "lines": 3,
+          "characters": 95
+        }
+      ],
+      "files": {
+        "text.txt": {
+          "sha256": "74b32f056865817a47c79e04ee5e2e1471447706c8d426b33ed54fa80c1a9a1a",
+          "bytes": 777187
+        }
+      }
+    },
+    {
+      "id": "hyginus",
+      "sources": [
+        "hyginus"
+      ],
+      "label": "Hyginus",
+      "printing": "1872",
+      "languages": [
+        "la"
+      ],
+      "origin": {
+        "provider": "archive.org",
+        "id": "hyginifabulaeed01hygigoog",
+        "scanUrl": "https://archive.org/details/hyginifabulaeed01hygigoog",
+        "textFormat": "djvu-xml",
+        "fetched": [
+          "https://archive.org/metadata/hyginifabulaeed01hygigoog",
+          "https://archive.org/download/hyginifabulaeed01hygigoog/hyginifabulaeed01hygigoog_scandata.xml",
+          "https://archive.org/download/hyginifabulaeed01hygigoog/hyginifabulaeed01hygigoog_page_numbers.json",
+          "https://archive.org/download/hyginifabulaeed01hygigoog/hyginifabulaeed01hygigoog_djvu.xml"
+        ],
+        "record": {
+          "title": "Hygini Fabulae, edidit Mauricius Schmidt",
+          "creator": "Hyginus; Schmidt, Moritz, 1823-1888. ed",
+          "publisher": "Jenae, apud Hermannum Dufft",
+          "date": "1872",
+          "imagecount": "235",
+          "leaves": "235",
+          "titleLeafInScanRecord": "7",
+          "leavesLeftOut": "none",
+          "printedNumbers": "scandata.xml 214, page_numbers.json 0"
+        }
+      },
+      "fetchedOn": "2026-12-23",
+      "pageCount": 235,
+      "pagesWithText": 229,
+      "pagesWithPrintedNumber": 214,
+      "printedNumberBreaks": [],
+      "pagesByLanguage": {
+        "la": 225,
+        "und": 10
+      },
+      "pagesReordered": 0,
+      "removed": [
+        {
+          "rule": "google-notice-page",
+          "pages": [1, 2],
+          "lines": 61,
+          "characters": 6509
+        }
+      ],
+      "files": {
+        "text.txt": {
+          "sha256": "a2f65f59c51f4ccdd86f0d7a68e492c54d90ab147c48ae1b645e04a35ad172c5",
+          "bytes": 485454
+        }
+      }
+    },
+    {
+      "id": "juengere-edda",
+      "sources": [
+        "juengere-edda"
+      ],
+      "label": "Die jüngere Edda",
+      "printing": "1925",
+      "languages": [
+        "de"
+      ],
+      "origin": {
+        "provider": "archive.org",
+        "id": "diejungereeddamitdemsogeneckel",
+        "scanUrl": "https://archive.org/details/diejungereeddamitdemsogeneckel",
+        "textFormat": "djvu-xml",
+        "fetched": [
+          "https://archive.org/metadata/diejungereeddamitdemsogeneckel",
+          "https://archive.org/download/diejungereeddamitdemsogeneckel/diejungereeddamitdemsogeneckel_scandata.xml",
+          "https://archive.org/download/diejungereeddamitdemsogeneckel/diejungereeddamitdemsogeneckel_page_numbers.json",
+          "https://archive.org/download/diejungereeddamitdemsogeneckel/diejungereeddamitdemsogeneckel_djvu.xml"
+        ],
+        "record": {
+          "title": "Die jüngere Edda mit dem sogenannten ersten grammatischen Traktat. Übertragen von Gustav Neckel und Felix Niedner",
+          "creator": "Neckel, Gustav, 1878-1940; Niedner, Felix, 1859-1934",
+          "publisher": "Jena : Eugen Diederichs Verlag",
+          "date": "1925",
+          "imagecount": "374",
+          "ocr": "tesseract 5.0.0-beta-20210815",
+          "leaves": "374",
+          "titleLeafInScanRecord": "6",
+          "leavesLeftOut": "none",
+          "printedNumbers": "scandata.xml 356, page_numbers.json 0"
+        }
+      },
+      "fetchedOn": "2026-12-23",
+      "pageCount": 374,
+      "pagesWithText": 369,
+      "pagesWithPrintedNumber": 356,
+      "printedNumberBreaks": [256],
+      "pagesByLanguage": {
+        "de": 367,
+        "und": 7
+      },
+      "pagesReordered": 0,
+      "removed": [
+        {
+          "rule": "google-library-stamp",
+          "pages": [1, 2, 3, 4, 6, 9, 370, 371],
+          "lines": 14,
+          "characters": 351
+        },
+        {
+          "rule": "digitized-by-line",
+          "pages": [2, 371],
+          "lines": 2,
+          "characters": 39
+        },
+        {
+          "rule": "google-logo-line",
+          "pages": [7, 8, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 123, 124, 125, 126, 127, 128, 129, 130, 131, 132, 133, 134, 135, 136, 137, 138, 139, 140, 141, 142, 143, 144, 145, 146, 147, 148, 149, 150, 151, 152, 153, 154, 155, 156, 157, 158, 159, 160, 161, 162, 163, 164, 165, 166, 167, 168, 169, 170, 171, 172, 173, 174, 175, 176, 177, 178, 179, 180, 181, 182, 183, 184, 185, 186, 187, 188, 189, 190, 191, 192, 193, 194, 195, 196, 197, 198, 199, 200, 201, 202, 203, 204, 205, 206, 207, 208, 209, 210, 211, 212, 213, 214, 215, 216, 217, 218, 219, 220, 221, 222, 223, 224, 225, 226, 227, 228, 229, 230, 231, 232, 233, 234, 235, 236, 237, 238, 239, 240, 241, 242, 243, 244, 245, 246, 247, 248, 249, 250, 251, 252, 253, 254, 255, 256, 257, 258, 259, 260, 261, 262, 263, 264, 265, 266, 267, 268, 269, 270, 271, 272, 273, 274, 275, 276, 277, 278, 279, 280, 281, 282, 283, 284, 285, 286, 287, 288, 289, 290, 291, 292, 293, 294, 295, 296, 297, 298, 299, 300, 301, 302, 303, 304, 305, 306, 307, 308, 309, 310, 311, 312, 313, 314, 315, 316, 317, 318, 319, 320, 321, 322, 323, 324, 325, 326, 327, 328, 329, 330, 331, 332, 333, 334, 335, 336, 337, 338, 339, 340, 341, 342, 343, 344, 345, 346, 347, 348, 349, 350, 351, 352, 353, 354, 355, 356, 357, 358, 359, 360, 361, 362, 363, 364, 365, 366, 367, 368, 369],
+          "lines": 362,
+          "characters": 2173
+        }
+      ],
+      "files": {
+        "text.txt": {
+          "sha256": "d9db15d31412c238438ef56a06e71a8b5f0931a9f48df65d1bacf868f83f7cd5",
+          "bytes": 646070
         }
       }
     }

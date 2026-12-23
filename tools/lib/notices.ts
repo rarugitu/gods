@@ -3,7 +3,10 @@
 // are no part of the book. Every removal is recorded in the manifest.
 //
 // The rules are listed for people in sources/README.md. Add a rule only for
-// text that a digitiser added; never for text of the book.
+// text that a digitiser added; never for text of the book. Each pattern was
+// written from lines of the listed scans (the unit tests quote them). A
+// notice that the recognition misread beyond these patterns is left in the
+// text: a rule loose enough to catch it could catch words of the book.
 
 import type { Page, Removal } from "./library.ts";
 
@@ -22,18 +25,24 @@ function countLines(text: string): number {
   return text === "" ? 0 : text.split("\n").filter((l) => l !== "").length;
 }
 
-function dropLines(text: string, drop: (line: string) => boolean): RuleResult {
+/** Drops the lines `drop` names. `isLast`: the last line of the page with text. */
+function dropLines(
+  text: string,
+  drop: (line: string, isLast: boolean) => boolean,
+): RuleResult {
+  const all = text.split("\n");
+  const last = all.findLastIndex((l) => l !== "");
   const kept: string[] = [];
   let lines = 0;
   let characters = 0;
-  for (const line of text.split("\n")) {
-    if (line !== "" && drop(line)) {
+  all.forEach((line, index) => {
+    if (line !== "" && drop(line, index === last)) {
       lines++;
       characters += line.length;
     } else {
       kept.push(line);
     }
-  }
+  });
   return { text: kept.join("\n"), lines, characters };
 }
 
@@ -64,17 +73,19 @@ const RULES: readonly Rule[] = [
   {
     // The leaf the Internet Archive inserts: "Digitized by the Internet
     // Archive in 2019 with funding from … https://archive.org/details/…".
-    // Removed from its first line to the line with the address.
+    // Removed from its first line to the line with the address. The first
+    // line may open with a stray mark ("᾿ Digitized by …"), and the address
+    // is read with a comma or a space in places ("www.archive,org/details/").
     name: "internet-archive-notice",
     apply(page) {
       const lines = page.text.split("\n");
       const start = lines.findIndex((l) =>
-        /^Digiti[sz]ed\s+by\s+the\s+Internet\s+Archive\b/i.test(l),
+        /^[^\p{L}\p{N}]{0,3}Digiti[sz]ed\s+by\s+the\s+Internet\s+Archive\b/iu.test(l),
       );
       if (start < 0) return { text: page.text, lines: 0, characters: 0 };
       let end = -1;
       for (let i = start; i < Math.min(lines.length, start + 10); i++) {
-        if (/archive\.org\/details\//i.test(lines[i] ?? "")) {
+        if (/archive\s?[.,]\s?org\s?\/\s?details\s?\//i.test(lines[i] ?? "")) {
           end = i;
           break;
         }
@@ -90,6 +101,35 @@ const RULES: readonly Rule[] = [
     },
   },
   {
+    // The stamp on the pages of a Google scan that came through a library's
+    // own copy: "Digitized by Google" and "Original from UNIVERSITY OF
+    // MICHIGAN", recognised as one, two or three lines.
+    //  - A line that names Google and ends with the library's name.
+    //  - A line that holds only "Original from".
+    //  - A line that holds only the library's name, if the page also has one
+    //    of the other parts of the stamp. Alone it could be a line of a title
+    //    page.
+    name: "google-library-stamp",
+    apply(page) {
+      const library = /^\W*UNIVERSITY OF MICHIGAN\W*$/;
+      const withGoogle =
+        /^.{0,25}\bG[Oo0][\w: ]{0,4}gle\b\W{0,3}UNIVERSITY OF MICHIGAN\W*$/;
+      const originalFrom = /^\W*Original from\W*$/;
+      const digitizedBy = /^\W*Digiti[sz]ed\s+by\s+\S+(?:\s+\S+)?\W*$/i;
+      const lines = page.text.split("\n");
+      const stamped = lines.some(
+        (l) => withGoogle.test(l) || originalFrom.test(l) || digitizedBy.test(l),
+      );
+      return dropLines(
+        page.text,
+        (line) =>
+          withGoogle.test(line) ||
+          originalFrom.test(line) ||
+          (stamped && library.test(line)),
+      );
+    },
+  },
+  {
     // The stamp at the foot of the pages of Google and Microsoft scans:
     // "Digitized by Google" (the logo is often misread, e.g. "VjOOQIC"),
     // "Digitized by Microsoft ®". A whole line of at most two more words.
@@ -101,10 +141,17 @@ const RULES: readonly Rule[] = [
     },
   },
   {
-    // The Google logo alone on a line.
+    // The Google logo alone on a line. As the last line of a page (the stamp
+    // stands at the foot) also in the forms it was misread in: "Go gle",
+    // "Gongle", "Gogle".
     name: "google-logo-line",
     apply(page) {
-      return dropLines(page.text, (line) => /^\W*Google\W*$/.test(line));
+      return dropLines(
+        page.text,
+        (line, isLast) =>
+          /^\W*Google\W*$/.test(line) ||
+          (isLast && /^\W*Go(?:o| |n)?gle\W*$/.test(line)),
+      );
     },
   },
 ];

@@ -4,16 +4,21 @@ import { test } from "node:test";
 import { fileURLToPath } from "node:url";
 
 import { altoToText, readingOrder } from "../../tools/lib/alto.ts";
-import { parseDjvuXml } from "../../tools/lib/djvuxml.ts";
+import { parseDjvuXml, readDjvuXmlFile } from "../../tools/lib/djvuxml.ts";
 import {
+  ARCHIVE,
   FetchError,
   archiveFiles,
   archivePageNumbers,
   archivePages,
+  archivePrintedNumbers,
   assembleVolume,
+  fromRoman,
+  parseScandata,
   polonaImages,
   polonaPageList,
   polonaPages,
+  toRoman,
 } from "../../tools/lib/fetchers.ts";
 import type { RawPage } from "../../tools/lib/fetchers.ts";
 import { parsePages, sha256 } from "../../tools/lib/library.ts";
@@ -22,6 +27,7 @@ import { NOTICE_RULES, removeNotices } from "../../tools/lib/notices.ts";
 import { checkPlan, loadPlan, parsePlan, planVolumes } from "../../tools/lib/plan.ts";
 import type { PlanVolume } from "../../tools/lib/plan.ts";
 import { loadSourcesFile } from "../../tools/lib/sources.ts";
+import { cleanPageText } from "../../tools/lib/text.ts";
 import { decodeEntities } from "../../tools/lib/xml.ts";
 import { ZipError, readZip } from "../../tools/lib/zip.ts";
 
@@ -121,19 +127,61 @@ test("Polona: pages are built from ALTO and checked against the page list", () =
 });
 
 // --- DjVu XML (Internet Archive) -------------------------------------------
+//
+// The files under fixtures/ia/ are excerpts of the real files of three listed
+// items, fetched on 2026-12-23: the XML head and foot of each file with the
+// elements of a few leaves, nothing else changed.
+//   odyssey01home               leaves 0, 10–13, 24, 26, 27
+//   poeticedda00edda            leaves 0, 1, 7, 8, 41, 637
+//   youngereddaalsoc00snoruoft  leaves 1, 9, 11, 318, 320 (scandata from scandata.zip)
+
+function iaFixture(item: string, name: string): string {
+  return fixture(`ia/${item}/${name}`).toString("utf8");
+}
+
+function iaPath(item: string, name: string): string {
+  return fileURLToPath(new URL(`./fixtures/ia/${item}/${name}`, import.meta.url));
+}
 
 test("DjVu XML: pages by leaf number, lines and paragraphs", () => {
-  const pages = parseDjvuXml(fixture("sample_djvu.xml").toString("utf8"));
+  const pages = parseDjvuXml(iaFixture("poeticedda00edda", "djvu.xml"));
   assert.deepEqual(
     pages.map((p) => [p.leaf, p.name]),
     [
-      [0, "demo00demo_0000.djvu"],
-      [1, "demo00demo_0001.djvu"],
-      [3, "demo00demo_0003.djvu"],
+      [1, "poeticedda00edda_0001.djvu"],
+      [7, "poeticedda00edda_0007.djvu"],
+      [8, "poeticedda00edda_0008.djvu"],
+      [41, "poeticedda00edda_0041.djvu"],
     ],
   );
+  // A leaf without recognised text is a page without text.
   assert.equal(pages[0]?.text, "");
-  assert.equal(pages[2]?.text, "THE POETIC EDDA\n\nHearing I ask from the holy ra¬\nces, & Heimdall's sons");
+  // Words carry their own trailing space in the file; cleaning puts it right.
+  assert.equal(
+    cleanPageText(pages[2]?.text ?? ""),
+    [
+      "This series of Scandinavian Classics is published",
+      "by The American -Scandinavian Foundation in the",
+      "belief that greater familiarity with the chief literary",
+      "monuments of the North will help Americans to a",
+      "better understanding of Scandinavians, and thus serve",
+      "to stimulate their sympathetic cooperation to good ends",
+    ].join("\n"),
+  );
+  // Paragraphs are parted by an empty line; a word broken at a line end
+  // keeps the recognition's sign.
+  const first = cleanPageText(pages[3]?.text ?? "");
+  assert.ok(first.startsWith("VOLUSPO\n\nThe Wise-Woman s Prophecy\n\nIntroductory Note\n\nAt the beginning of the collection in the Codex Regius stands\nthe Voluspo,"));
+  assert.match(first, /On the whole, how¬\never, and allowing/);
+});
+
+test("DjVu XML: a file read from disk in pieces gives the same pages", () => {
+  for (const item of ["odyssey01home", "poeticedda00edda", "youngereddaalsoc00snoruoft"]) {
+    assert.deepEqual(
+      readDjvuXmlFile(iaPath(item, "djvu.xml")),
+      parseDjvuXml(iaFixture(item, "djvu.xml")),
+    );
+  }
 });
 
 test("DjVu XML: damaged files are reported", () => {
@@ -142,7 +190,7 @@ test("DjVu XML: damaged files are reported", () => {
   assert.throws(() => parseDjvuXml('<OBJECT><PARAM name="PAGE" value="a_0001.djvu"/>'), /ends inside a page/);
 });
 
-test("Internet Archive: files to fetch, page numbers, pages", () => {
+test("Internet Archive: the files to fetch", () => {
   const files = archiveFiles({
     metadata: { title: "The demo book", date: "1900", language: ["eng", "grc"], imagecount: "4" },
     files: [
@@ -154,27 +202,195 @@ test("Internet Archive: files to fetch, page numbers, pages", () => {
   });
   assert.equal(files.djvuXml, "demo00demo_djvu.xml");
   assert.equal(files.pageNumbers, "demo00demo_page_numbers.json");
+  assert.equal(files.scandata, "demo00demo_scandata.xml");
   assert.deepEqual(files.record, { title: "The demo book", date: "1900", imagecount: "4" });
+  // Items scanned before about 2010 keep the leaf list inside scandata.zip.
+  const old = archiveFiles({ files: [{ name: "a_djvu.xml" }, { name: "scandata.zip" }] });
+  assert.equal(old.scandata, "scandata.zip/scandata.xml");
+  assert.equal(old.pageNumbers, null);
+  assert.equal(
+    ARCHIVE.file("youngereddaalsoc00snoruoft", old.scandata),
+    "https://archive.org/download/youngereddaalsoc00snoruoft/scandata.zip/scandata.xml",
+  );
+  assert.equal(
+    ARCHIVE.file("in.ernet.dli.2015.57762", "2015.57762.Homer-The-Iliad-Vol-2_djvu.xml"),
+    "https://archive.org/download/in.ernet.dli.2015.57762/2015.57762.Homer-The-Iliad-Vol-2_djvu.xml",
+  );
   assert.throws(() => archiveFiles({ files: [{ name: "a.pdf" }] }), /expected one \*_djvu\.xml file, found 0/);
-  assert.equal(archiveFiles({ files: [{ name: "a_djvu.xml" }] }).pageNumbers, null);
+  assert.throws(() => archiveFiles({ files: [{ name: "a_djvu.xml" }] }), /no scandata file/);
+});
 
-  const numbers = archivePageNumbers(JSON.parse(fixture("sample_page_numbers.json").toString("utf8")));
-  assert.deepEqual([...numbers], [
-    [2, "ii"],
-    [3, "1"],
+test("Internet Archive: the leaves of a scan", () => {
+  const scandata = parseScandata(iaFixture("odyssey01home", "scandata.xml"));
+  assert.equal(scandata.leafCount, 498);
+  assert.deepEqual(
+    scandata.leaves.map((l) => [l.leaf, l.pageType, l.access, l.pageNumber]),
+    [
+      [0, "Color Card", false, null],
+      [10, "Normal", true, null],
+      [11, "Tissue", false, null],
+      [12, "Tissue", false, null],
+      [13, "Normal", true, null],
+      [24, "Title", true, null],
+      [26, "Normal", true, "2"],
+      [27, "Normal", true, null],
+    ],
+  );
+  // The older form of the file: a namespace, leaves counted from 1, and an
+  // empty pageNumber element where the leaf has no number.
+  const old = parseScandata(iaFixture("youngereddaalsoc00snoruoft", "scandata.xml"));
+  assert.equal(old.leafCount, 322);
+  assert.deepEqual(
+    old.leaves.map((l) => [l.leaf, l.pageType, l.access, l.pageNumber]),
+    [
+      [1, "Cover", true, null],
+      [9, "Title Page", true, null],
+      [11, "Normal", true, "3"],
+      [318, "Cover", true, null],
+      [320, "Color Card", false, null],
+    ],
+  );
+  assert.throws(() => parseScandata("<book><pageData></pageData></book>"), /lists no leaves/);
+  assert.throws(
+    () => parseScandata('<book><pageData><page leafNum="2"></page><page leafNum="1"></page></pageData></book>'),
+    /leaf 1 follows leaf 2/,
+  );
+});
+
+test("Internet Archive: printed page numbers come from scandata first", () => {
+  const scandata = parseScandata(iaFixture("odyssey01home", "scandata.xml"));
+  const pageNumbers = archivePageNumbers(JSON.parse(iaFixture("odyssey01home", "page_numbers.json")));
+  assert.equal(pageNumbers.confidence, 96);
+  // Leaf 26 (page 2) has its number in scandata only, leaf 27 in this file only.
+  assert.deepEqual([...pageNumbers.numbers], [[27, "3"]]);
+  const printed = archivePrintedNumbers(scandata, pageNumbers);
+  assert.deepEqual([...printed.numbers], [
+    [26, "2"],
+    [27, "3"],
   ]);
+  assert.deepEqual([printed.fromScandata, printed.fromPageNumbers, printed.asRoman], [1, 1, 0]);
+  assert.deepEqual([...archivePrintedNumbers(scandata, null).numbers], [[26, "2"]]);
+  // Where the two files disagree, the scan's own record is taken.
+  const other = archivePrintedNumbers(scandata, { numbers: new Map([[26, "II"]]), confidence: 50 });
+  assert.equal(other.numbers.get(26), "2");
+  // The Poetic Edda has its numbers in scandata only.
+  const edda = archivePageNumbers(JSON.parse(iaFixture("poeticedda00edda", "page_numbers.json")));
+  assert.equal(edda.confidence, 0);
+  assert.equal(edda.numbers.size, 0);
   assert.throws(() => archivePageNumbers({ pages: [{ pageNumber: "1" }] }), /no "leafNum"/);
+});
 
-  const pages = archivePages(fixture("sample_djvu.xml").toString("utf8"), numbers);
+test("Internet Archive: an introduction typed as 1, 2, 3 gets its roman numerals back", () => {
+  // The numbers of apollodoruslibra01apol, leaves 17 to 22 and 63 to 68: the
+  // scan's record counts the introduction 13, 14, 15 …, the recognition read
+  // XV, XVI … on its pages; the main text starts again at 1.
+  const leaf = (n: number, pageNumber: string | null) => ({
+    leaf: n,
+    pageType: "Normal",
+    access: true,
+    pageNumber,
+  });
+  const scandata = {
+    leafCount: 12,
+    leaves: [
+      leaf(17, "13"),
+      leaf(18, "14"),
+      leaf(19, "15"),
+      leaf(20, "16"),
+      leaf(21, "17"),
+      leaf(22, "18"),
+      leaf(63, "59"),
+      leaf(64, "60"),
+      leaf(65, "1"),
+      leaf(66, "2"),
+      leaf(67, "3"),
+      leaf(68, "4"),
+    ],
+  };
+  const read = new Map([
+    [19, "XV"],
+    [20, "XVI"],
+    [21, "XVII"],
+    [22, "XVIII"],
+    [66, "2"],
+    [67, "3"],
+    [68, "4"],
+  ]);
+  const printed = archivePrintedNumbers(scandata, { numbers: read, confidence: 97 });
+  assert.deepEqual(
+    [...printed.numbers.values()],
+    ["XIII", "XIV", "XV", "XVI", "XVII", "XVIII", "59", "60", "1", "2", "3", "4"],
+  );
+  // 59 and 60 are a run of their own here (the leaves between were left out
+  // of this excerpt) with no reading: they stay as the record has them.
+  assert.equal(printed.asRoman, 6);
+  assert.deepEqual([printed.fromScandata, printed.fromPageNumbers], [12, 0]);
+  // Two readings are not enough, and one arabic reading in the run forbids it.
+  const two = archivePrintedNumbers(scandata, {
+    numbers: new Map([
+      [19, "XV"],
+      [20, "XVI"],
+    ]),
+    confidence: 97,
+  });
+  assert.equal(two.asRoman, 0);
+  assert.equal(two.numbers.get(19), "15");
+  const mixed = archivePrintedNumbers(scandata, {
+    numbers: new Map([...read, [18, "14"]]),
+    confidence: 97,
+  });
+  assert.equal(mixed.asRoman, 0);
+  // Without the second file nothing is changed.
+  assert.equal(archivePrintedNumbers(scandata, null).asRoman, 0);
+});
+
+test("roman numerals are written and read", () => {
+  assert.equal(toRoman(1), "I");
+  assert.equal(toRoman(34), "XXXIV");
+  assert.equal(toRoman(59), "LIX");
+  assert.equal(toRoman(1947), "MCMXLVII");
+  assert.throws(() => toRoman(0), /no roman numeral/);
+  assert.equal(fromRoman("XXXIV"), 34);
+  assert.equal(fromRoman("xlv"), 45);
+  assert.equal(fromRoman("MCMLVIII"), 1958);
+  // Not regular numerals, and not numerals at all.
+  assert.equal(fromRoman("IIII"), null);
+  assert.equal(fromRoman("VX"), null);
+  assert.equal(fromRoman("34"), null);
+  assert.equal(fromRoman(""), null);
+});
+
+test("Internet Archive: pages are matched to leaves, and the match is checked", () => {
+  const scandata = parseScandata(iaFixture("odyssey01home", "scandata.xml"));
+  const djvu = parseDjvuXml(iaFixture("odyssey01home", "djvu.xml"));
+  const printed = archivePrintedNumbers(scandata, archivePageNumbers(JSON.parse(iaFixture("odyssey01home", "page_numbers.json"))));
+  const pages = archivePages(djvu, scandata, printed.numbers);
+  // Leaves 0, 11 and 12 (a colour card and two tissue leaves) are no part of
+  // the book: they have no page, and the indexes jump over them.
   assert.deepEqual(
     pages.map((p) => [p.index, p.printed]),
     [
-      [0, null],
-      [1, null],
-      [3, "1"],
+      [10, null],
+      [13, null],
+      [24, null],
+      [26, "2"],
+      [27, "3"],
     ],
   );
-  assert.throws(() => archivePages("<DjVuXML></DjVuXML>", numbers), /holds no pages/);
+  assert.ok(pages[1]?.text.startsWith("HOMER\n\nTHE ODYSSEY\n\nWITH AN ENGLISH TRANSLATION BY\nA. T. MURRAY"));
+  assert.match(pages[3]?.text ?? "", /Ἄνδρα μοι ἔννεπε, μοῦσα, πολύτροπον, ὃς μάλα πολλὰ/);
+  assert.match(pages[4]?.text ?? "", /^THE ODYSSEY\n\nBOOK I\n/);
+  // A text file with a page too few or too many is not built into a volume.
+  assert.throws(() => archivePages(djvu.slice(1), scandata, printed.numbers), /the DjVu XML has 4 pages, but the scan has 5 leaves that are part of the book \(8 leaves in all\)/);
+  // Nor is one whose pages are not the leaves that stand at their places.
+  const shifted = djvu.map((p, i) => (i === 2 ? { ...p, leaf: 25, name: "odyssey01home_0025.djvu" } : p));
+  assert.throws(() => archivePages(shifted, scandata, printed.numbers), /page 2 of the DjVu XML is "odyssey01home_0025\.djvu", but leaf 24 of the scan stands at that place/);
+  assert.throws(() => archivePages([], scandata, printed.numbers), /holds no pages/);
+});
+
+test("Internet Archive: addresses of page images and of the reader", () => {
+  assert.equal(ARCHIVE.image("poeticedda00edda", 41, 1000), "https://archive.org/download/poeticedda00edda/page/leaf41_w1000.jpg");
+  assert.equal(ARCHIVE.reader("poeticedda00edda", 40), "https://archive.org/details/poeticedda00edda/page/n40/mode/1up");
 });
 
 // --- digitiser notices -----------------------------------------------------
@@ -183,10 +399,14 @@ function pagesOf(texts: string[]): { index: number; printed: null; lang: string;
   return texts.map((text, index) => ({ index, printed: null, lang: "und", text }));
 }
 
+// The notice lines in these tests are quoted from the recognised text of the
+// listed scans (item and leaf in the comments), as fetched on 2026-12-23.
+
 test("notices: the Internet Archive leaf is removed and recorded", () => {
   const { pages, removed } = removeNotices(
     pagesOf([
       "Division\nSection",
+      // poeticedda00edda, leaf 7
       "Digitized by the Internet Archive\nin 2019 with funding from\nPrinceton Theological Seminary Library\n\nhttps://archive.org/details/poeticeddaOOedda",
       "THE POETIC EDDA",
     ]),
@@ -197,9 +417,30 @@ test("notices: the Internet Archive leaf is removed and recorded", () => {
   ]);
 });
 
+test("notices: the Internet Archive leaf as the recognition misreads it", () => {
+  const { pages, removed } = removeNotices(
+    pagesOf([
+      // dictionaryofgre01smituoft, leaf 8: a comma in the address
+      "Digitized by the Internet Archive\n\nin 2008 with funding from\n\nIVIicrosoft Corporation\n\nhttp://www.archive,org/details/dictionaryofgre01smituoft",
+      // odyssey01home, leaf 5: a stray mark before, stray characters after
+      "᾿ Digitized by the Internet Archive\nin 2014\n\nhttps://archive.org/details/odyssey01 home\n\nfr lyase tn ? ,",
+      // heimskringlaorch03snor, leaf 7
+      "Digitized by the Internet Archive\nin 2011 with funding from\nBrigham Young University\n\nhttp://www.archive.org/details/heimsl<ringlaorch03snor",
+      // virgil0002hrus, leaf 10
+      "Digitized by the Internet Archive\nin 2024\n\nhttps://archive.org/details/virgilO002hrus",
+    ]),
+  );
+  // What the recognition made of marks on the leaf is no notice and stays.
+  assert.deepEqual(pages.map((p) => p.text), ["", "fr lyase tn ? ,", "", ""]);
+  assert.deepEqual(removed.map((r) => [r.rule, r.pages, r.lines]), [
+    ["internet-archive-notice", [0, 1, 2, 3], 14],
+  ]);
+});
+
 test("notices: Google's front pages and page stamps are removed", () => {
+  // hyginifabulaeed01hygigoog, leaf 1 (shortened)
   const boilerplate =
-    "Google\n\nThis is a digitai copy of a book that was prcscrvod for gcncrations on library shclvcs bcforc it was carcfully scannod by Google as pan of a project\nGoogle is proud to partner with libraries\nAbout Google Book Search";
+    "Google\n\nThis is a digitai copy of a book that was prcscrvod for gcncrations on library shclvcs bcforc it was carcfully scannod by Google as pan of a project\nGoogle is proud to partner with libraries to digitize public domain materials and make them widely accessible.\nAbout Google Book Search";
   const { pages, removed } = removeNotices(
     pagesOf([
       "Google",
@@ -227,11 +468,55 @@ test("notices: Google's front pages and page stamps are removed", () => {
   assert.equal(pages.length, 5, "pages are emptied, never dropped");
 });
 
+test("notices: the stamp of a Google scan from a library's copy", () => {
+  // diejungereeddamitdemsogeneckel: leaves 2, 3, 4, 9, 371, 6, 20 (foot), 243, 15
+  const { pages, removed } = removeNotices(
+    pagesOf([
+      "Digitized by Go: gle\n\nOriginal from\n\nUNIVERSITY OF MICHIGAN",
+      "Original from\n\nBigitized by Google UNIVERSITY OF MICHIGAN",
+      "Original from\n\nDu Google UNIVERSITY OF MICHIGAN",
+      "Original from\n\nDigitized by Google UNIVERSITY OF MICHIGAN",
+      "Pe\n* »\n\nDigitized by Google\n\nOriginal from\n\nUNIVERSITY OF MICHIGAN",
+      "| n\nF Original fro\ngti by GOc gle UNIVERSITY OF MICHIGAN",
+      "das phantafievolle Lehrgefpräd in „Bylfis Betörung“. Der\n14\n\nGoogle",
+      "von Poefie.\n\nGo gle",
+      "Strophe willen unwefentlich geändert werden mußte.\n8\n\n„Gongle",
+    ]),
+  );
+  assert.deepEqual(pages.map((p) => p.text), [
+    "",
+    "",
+    "",
+    "",
+    "Pe\n* »",
+    // A part of the stamp that was misread beyond the patterns stays.
+    "| n\nF Original fro",
+    "das phantafievolle Lehrgefpräd in „Bylfis Betörung“. Der\n14",
+    "von Poefie.",
+    "Strophe willen unwefentlich geändert werden mußte.\n8",
+  ]);
+  assert.deepEqual(
+    removed.map((r) => [r.rule, r.pages, r.lines]),
+    [
+      ["google-library-stamp", [0, 1, 2, 3, 4, 5], 11],
+      ["digitized-by-line", [0, 4], 2],
+      ["google-logo-line", [6, 7, 8], 3],
+    ],
+  );
+});
+
 test("notices: text of the book is left alone", () => {
   const texts = [
     "The manuscript was digitized by the monks of the abbey, so the story goes.",
     "Digitized by the Internet Archive", // no address line: not the notice
     "He searched, as one might say today, with Google and found nothing.",
+    // The name of a library alone is not a stamp: it could be a title page.
+    "STUDIES\n\nUNIVERSITY OF MICHIGAN\n\nANN ARBOR",
+    // Words like the misread logo, but not as the last line of the page.
+    "Gogle\nwas the name he gave",
+    "the text differs in the original from\nwhich it was copied",
+    // hyginifabulaeed01hygigoog, leaf 71: a name in a list
+    "Aegle\nHesperie",
   ];
   const many = [...texts, ...Array.from({ length: 40 }, () => "plain text of the book")];
   const { pages, removed } = removeNotices(pagesOf(many));
@@ -243,6 +528,7 @@ test("notices: text of the book is left alone", () => {
   assert.deepEqual(NOTICE_RULES, [
     "google-notice-page",
     "internet-archive-notice",
+    "google-library-stamp",
     "digitized-by-line",
     "google-logo-line",
   ]);

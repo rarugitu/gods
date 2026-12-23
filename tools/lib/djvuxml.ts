@@ -9,13 +9,25 @@
 //   </PARAGRAPH></REGION></PAGECOLUMN></HIDDENTEXT>
 //   </OBJECT>
 //
-// The number at the end of the PAGE value is the leaf number: the position
-// of the page image in the scan, from 0.
+// The file holds one OBJECT for every leaf of the scan that is part of the
+// book as the Internet Archive shows it. Leaves that are not (colour cards,
+// tissue leaves, shots the scanning operator deleted) have none, at the ends
+// of a scan and sometimes in the middle. The number at the end of the PAGE
+// value is the leaf number: in all 26 listed items it equals the leaf number
+// of `scandata.xml`, also where leaves are left out in the middle
+// (`odyssey01home` goes from 0010 to 0013). `archivePages` in fetchers.ts
+// checks this for every page of every volume it builds.
+//
+// A WORD often ends with a space inside the element (`<WORD …>the </WORD>`);
+// the spacing is put right when the page text is cleaned.
+
+import { closeSync, openSync, readSync } from "node:fs";
+import { StringDecoder } from "node:string_decoder";
 
 import { walkXml } from "./xml.ts";
 
 export interface DjvuPage {
-  /** Leaf number, from the PAGE parameter. */
+  /** The number at the end of the PAGE parameter: the leaf number. */
   leaf: number;
   /** The PAGE parameter, e.g. "poeticedda00edda_0005.djvu". */
   name: string;
@@ -110,5 +122,50 @@ export function parseDjvuXml(xml: string): DjvuPage[] {
     },
   });
   if (state.page !== null) throw new DjvuXmlError("the file ends inside a page");
+  return pages;
+}
+
+const OBJECT_END = "</OBJECT>";
+
+/**
+ * Reads a DjVu XML file from disk page by page, so that a file of 100 MB or
+ * more is never held in memory as one string. Gives the same pages as
+ * `parseDjvuXml` on the whole content.
+ */
+export function readDjvuXmlFile(path: string): DjvuPage[] {
+  const pages: DjvuPage[] = [];
+  const decoder = new StringDecoder("utf8");
+  const chunk = Buffer.alloc(1 << 20);
+  const file = openSync(path, "r");
+  let pending = "";
+  const drain = (): void => {
+    let from = 0;
+    for (;;) {
+      const end = pending.indexOf(OBJECT_END, from);
+      if (end < 0) break;
+      const start = pending.indexOf("<OBJECT", from);
+      if (start < 0 || start > end) {
+        throw new DjvuXmlError("an OBJECT ends that did not begin");
+      }
+      pages.push(...parseDjvuXml(pending.slice(start, end + OBJECT_END.length)));
+      from = end + OBJECT_END.length;
+    }
+    pending = pending.slice(from);
+  };
+  try {
+    for (;;) {
+      const read = readSync(file, chunk, 0, chunk.length, null);
+      if (read === 0) break;
+      pending += decoder.write(chunk.subarray(0, read));
+      drain();
+    }
+    pending += decoder.end();
+    drain();
+  } finally {
+    closeSync(file);
+  }
+  if (pending.includes("<OBJECT")) {
+    throw new DjvuXmlError("the file ends inside a page");
+  }
   return pages;
 }

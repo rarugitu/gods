@@ -7,7 +7,7 @@ The listed printings of [`docs/SOURCES.md`](../docs/SOURCES.md) as text, page by
 ```
 sources/
   README.md            this file: the format and its rules
-  FETCH-METHOD.md      how the text is fetched, and the trial that proved it
+  FETCH-METHOD.md      how the text is fetched, the trials, and what the fetch found
   fetch-plan.json      which scan of "Where to read" is which volume
   library/
     volumes.json       the manifest: one entry per stored volume
@@ -37,8 +37,10 @@ nie miłości własnej słuchaczów, na czem zyskiwał ich
 ```
 
 - `␌` stands for the form feed character (U+000C). Every marker line starts with it, and no line of page text can hold it, so a marker cannot be mistaken for text. `grep -c $'^\f' text.txt` counts the pages.
-- `page` is the **scan page index**, counted from 0: the leaf number of an Internet Archive scan, the page index of a Polona scan. Indexes rise through the file. Pages without text are kept, with a marker and no text.
-- `printed` is the page number printed on the page, as the scan library records it. It is written as a JSON string and left out when the library records none. It comes from the library's page list, not from our reading of the page, and such lists have errors: in the trial book ten of 577 numbers are wrong (`FETCH-METHOD.md`). Treat it as a help for finding a page, not as proof. The manifest lists the places where the numbers stop running on (`printedNumberBreaks`); look at the page image there. The scan page index is the reliable address.
+- `page` is the **scan page index**: the page index of a Polona scan, counted from 0, or the leaf number of an Internet Archive scan. Indexes rise through the file. Pages without text are kept, with a marker and no text.
+- **Internet Archive volumes: the index is not the position in the file.** The scan record leaves out colour cards, tissue leaves and rejected shots; they have no marker, and their numbers are passed over. Most volumes start at page 1, and some jump inside the book (`heimskringla-1` goes from 43 to 48). Always take the index from the marker; never count markers. The image of a page is asked for by this index. The manifest lists the leaves that were left out.
+- `printed` is the page number printed on the page, as the scan library records it. It is written as a JSON string and left out when the library records none. It comes from the library's page list, not from our reading of the page, and such lists have errors: in the Polona trial book ten of 577 numbers are wrong (`FETCH-METHOD.md`). Treat it as a help for finding a page, not as proof. The manifest lists the places where the numbers stop running on (`printedNumberBreaks`); look at the page image there. The scan page index is the reliable address.
+- For an Internet Archive volume the number comes from the scan record (`scandata.xml`), and from `page_numbers.json` where the scan record has none. Three things to know: a number can stand twice in a volume (a publisher's list at the back starts again at 1); roman numerals are small letters in some volumes and capitals in others, whatever the page prints, so compare them without regard to case; and front-matter pages often carry no number although the page prints one. `FETCH-METHOD.md`, "Printed numbers", has the details.
 - `lang` is the language tag of the page (below).
 - After the marker comes the text of the page: one line per printed line, as recognised.
 
@@ -64,9 +66,12 @@ Only notices that the digitiser added. Each removal is recorded in the manifest 
 | Rule | Removes |
 |---|---|
 | `google-notice-page` | The whole text of Google's front pages ("This is a digital copy of a book that was preserved for generations…", in any language): a page within 15 pages of either end of the scan that names Google three times or more |
-| `internet-archive-notice` | The leaf the Internet Archive inserts: from "Digitized by the Internet Archive" to the line with the `archive.org/details/` address |
+| `internet-archive-notice` | The leaf the Internet Archive inserts: from the line that starts "Digitized by the Internet Archive" to the line with the `archive.org/details/` address, at most ten lines |
+| `google-library-stamp` | The stamp on the pages of a Google scan of a library's copy: a line that names Google and ends with "UNIVERSITY OF MICHIGAN"; a line that holds only "Original from"; a line that holds only "UNIVERSITY OF MICHIGAN", if the page has another part of the stamp |
 | `digitized-by-line` | A line that holds only "Digitized by" and one or two more words (the stamp at the foot of Google and Microsoft scans) |
-| `google-logo-line` | A line that holds only the word "Google" |
+| `google-logo-line` | A line that holds only the word "Google"; as the last line of a page also "Go gle", "Gongle" and "Gogle", as the logo was misread |
+
+Each rule matches whole lines by an exact pattern taken from the listed scans, and the unit tests quote those lines. A notice that the recognition misread beyond the patterns stays in the text. What was removed from which volume is in `FETCH-METHOD.md`.
 
 A page whose text is removed stays in the file, with its marker and no text.
 
@@ -80,17 +85,32 @@ Two-language editions print the original on one page and the translation on the 
 | `mixed` | Two of the volume's languages on one page |
 | `und` | Not determined: too little text, or no language of the volume was recognised |
 
-The tag is a statistical guess about the page, made by `detectLanguage` in `tools/lib/lang.ts` from the languages the plan names for the volume:
+The tag is a statistical guess about the page, made from the languages the plan names for the volume. Two rules exist in `tools/lib/lang.ts`. In a volume with one language they give the same result: a page with fewer than 40 letters is `und`, every other page has the volume's language, title pages and indexes included.
+
+**The page rule** (`detectLanguage`) tagged the eight Polona volumes:
 
 1. Fewer than 40 letters: `und`.
 2. A volume with one language: that language. No statistics are used.
 3. If Greek is a language of the volume: Greek letters are at least half of all letters → `grc`; at least a quarter → `mixed`.
 4. Otherwise each other language of the volume counts as present when enough of the page's words are among its most frequent short words (English 12 %, German 10 %, Polish 8 %, Latin 6 %, Old Norse 10 %). One language present: that tag. Two: `mixed`. None: `und`.
 
-The limits were set from text of the listed books (see `FETCH-METHOD.md`). Two things follow from the rule:
+**The line rule** (`detectLanguageByLines`) tags the 26 Internet Archive volumes. It was written because the page rule mistook Latin pages with English notes for English pages (`FETCH-METHOD.md`).
 
-- In a volume with one language, every page with text has that tag, title pages and indexes included.
-- In two-language volumes, pages of names and numbers (indexes, contents) come out as `und`. So do Greek pages of scans whose recognition did not read Greek and produced Latin-letter noise. The English pages are still told apart from them, which is what the tag is for.
+1. Fewer than 40 letters: `und`. A volume with one language: that language.
+2. Each line gets a language or none. Greek: at least half of the line's letters are Greek letters. Otherwise the words of the line are signs: a frequent short word of a language; where English stands against Latin, also a word with a "w" or an English ending, or a word with a Latin ending. The line has the language with the most signs, if there are at least two and more than for any other language.
+3. A language is present on the page if its lines hold at least 15 % of the page's letters. None present: `und`.
+4. The page **opens** with the language of at least two of its first three lines that have a language (lines with fewer than 12 letters are passed over). In these editions the main text stands at the top and the notes below it.
+5. Two languages present: the opening language, if its lines hold at least 60 % of the letters; otherwise `mixed`.
+6. One language present: `mixed` if the page opens with another language; otherwise that language, if its lines hold at least half of the letters; otherwise `und`.
+
+What the tags mean in a two-language volume:
+
+- `en`: translation, introduction or English notes. Latin critical notes below a translation do not change the tag.
+- `grc`, `la`: the original, with or without critical notes and a few English notes.
+- `mixed`: the original with a long English note below it (216 pages of the two Apollodorus volumes), or commentary in both languages.
+- `und`: too little text; pages of names and numbers (indexes, contents); and Greek pages of scans whose recognition did not read Greek and produced Latin-letter noise. That is every Greek page of `hesiod-hymns` and `odyssey-2`: their Greek cannot be quoted from the stored text.
+
+Inside the facing parts of the 14 two-language volumes no page of the original is tagged `en`, and every translation page with at least 40 letters is `en`, except seven pages where the recognition made noise of a blank page or a plate. The measurement is in `FETCH-METHOD.md`, "Language tags". Outside the facing parts (introductions, indexes) the tags were only sampled.
 
 ## Finding a quote
 
@@ -120,14 +140,14 @@ Limits to know:
 | `origin.provider`, `origin.id`, `origin.scanUrl` | `archive.org` or `polona`; the item identifier or object UUID; the scan as `SOURCES.md` links it |
 | `origin.textFormat` | What the text was built from: `alto` (Polona) or `djvu-xml` (Internet Archive) |
 | `origin.fetched` | Every address that was fetched to build the volume |
-| `origin.record` | Title, imprint and similar fields as the library's own record gives them |
+| `origin.record` | Title, imprint and similar fields as the library's own record gives them. The record's `date` is the library's cataloguing, not the printing: see the title pages in `FETCH-METHOD.md`. For an Internet Archive volume also: `leaves` (photographs in the scan), `leavesLeftOut` (leaf numbers that are not pages of the readable book, with their kind), `titleLeafInScanRecord` (the leaf the scan's operator marked as the title page; wrong for two volumes), `printedNumbers` (how many printed numbers came from which list), `ocr` (the recognition program, where the record names it) |
 | `fetchedOn` | The day (UTC) this text was first fetched. A later fetch that brings the same text keeps the date |
 | `pageCount`, `pagesWithText`, `pagesWithPrintedNumber`, `pagesByLanguage`, `pagesReordered` | Counts over the pages of `text.txt` |
-| `printedNumberBreaks` | Scan pages whose printed number does not continue the numbers before it |
+| `printedNumberBreaks` | Scan pages whose printed number does not continue the numbers before it. A number that only passes over left-out leaves is no break |
 | `removed` | The digitiser notices that were removed |
 | `files` | Each stored file of the volume with its `sha256` and size in bytes |
 
-`images.json` (Polona only) lists, per scan page, the ID of the page image and the address pattern to fetch it with. Internet Archive images are addressed by leaf number and need no file (this address is not yet tested: see `FETCH-METHOD.md`).
+`images.json` (Polona only) lists, per scan page, the ID of the page image and the address pattern to fetch it with. Internet Archive images are addressed by leaf number, which is the scan page index, and need no file: `https://archive.org/download/<item>/page/leaf<index>_w<width>.jpg`. The Archive's reader opens at a page by its **position** in the file, counted from 0, which differs from the index when leaves were left out (`ARCHIVE.reader` in `tools/lib/fetchers.ts`).
 
 ## Tools
 
@@ -136,10 +156,10 @@ All tools are TypeScript run directly by Node 24, with no dependencies.
 | Command | Does |
 |---|---|
 | `node tools/sources/list.ts` | Prints every source with its rank. `--scans` adds the scans; `--check <id>…` exits 1 if an ID is unknown |
-| `node tools/sources/fetch.ts <volume>…` | Fetches volumes into the library. `--all` fetches every volume of the plan; `--force` fetches again; `--list` shows the plan and what is stored |
+| `node tools/sources/fetch.ts <volume>…` | Fetches volumes into the library. `--all` fetches every volume of the plan that is not stored; `--force` fetches again; `--list` shows the plan and what is stored; `--cache=<folder>` keeps the downloaded files of Internet Archive items in a folder outside the repository and reads them from there the next time |
 | `node tools/sources/verify.ts` | Verifies checksums, the manifest, the plan and `SOURCES.md` against each other. `--complete` also fails while any scan is neither stored nor recorded as having no text |
-| `node tools/sources/page-image.ts <volume> <page> <file.jpg>` | Downloads the image of one scan page, to compare it with the text |
-| `node tools/sources/sample-pages.ts <volume>` | Draws five scan pages at random (seeded, so the draw can be repeated) for a check against the images |
+| `node tools/sources/page-image.ts <volume> <page> <file.jpg>` | Downloads the image of one scan page, to compare it with the text. `--width <pixels>` sets the size |
+| `node tools/sources/sample-pages.ts <volume>` | Draws five scan pages at random (seeded, so the draw can be repeated) for a check against the images. `--count <n>` and `--seed <n>` change the draw |
 | `node --test "tests/unit/*.test.ts"` | The unit tests |
 
 For code, `tools/lib/library.ts` is the reader: `listVolumes()`, `loadVolume(id)` → `{ meta, pages: [{ index, printed, lang, text }] }`, `findQuote(…)`, `verifyChecksums()`. `tools/lib/sources.ts` reads `SOURCES.md`: `loadSources()`, `sourceById(id)`, `rankOf(id)`, `scansOf(id)`.
@@ -149,4 +169,17 @@ For code, `tools/lib/library.ts` is the reader: `listVolumes()`, `loadVolume(id)
 - Never edit `text.txt` by hand: `verify.ts` fails on any change. If the text of a scan is wrong, the page image wins for the quote in question; the stored text stays as recognised.
 - A new or changed scan is first a change to `SOURCES.md` (a protected file: the owner decides). Then the plan follows, then `fetch.ts`.
 - Fetching the same scan twice gives the same files, byte for byte, as long as the scan library serves the same recognition.
+- Fetch again by naming the volumes (`fetch.ts <volume>… --force`). `--all --force` fetches every stored volume again; do not use it.
 - If the sandbox blocks a host, `fetch.ts` stops for that volume and names the host. The tools do not work around a block.
+
+## Known defects of the scans
+
+Found when the library was built; details and evidence in `FETCH-METHOD.md`.
+
+- `odyssey-1`: printed pages 309 and 310 are not in the scan (the English of *Odyssey* 9.76–104 and the Greek of 9.105–131).
+- `juengere-edda`: printed pages 246 and 247 are in the scan twice (scan pages 253–254 and 255–256). A quote from them can be found on two scan pages.
+- `iliad-1`: the leaf with printed pages 1 and 2 stands before the contents (scan page 12 is page 2).
+- `metamorphoses-1`, `metamorphoses-2`, `plutarch-1`: the scan is a later reprint than `SOURCES.md` states (1951, 1958, 1959). The manifest's `printing` repeats `SOURCES.md`, not the title page.
+- `hesiod-hymns`, `odyssey-2`: the Greek pages have no usable text.
+- The three *Heimskringla* volumes: chapter titles are printed in the margin and stand in the text out of place or cut.
+- Smith's *Dictionary*: the running head of the right column stands in the middle of the page text, between the two columns.
