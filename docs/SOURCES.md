@@ -22,33 +22,33 @@ Inside group A, for each pantheon:
 
 ## Ranked list
 
-| # | Group | Work | Language | Translator or editor (died) | Published | Covers |
-|---|---|---|---|---|---|---|
-| 1 | A | Hesiod, *Theogony* and *Works and Days* | English | H. G. Evelyn-White (1924) | 1914 | Greek |
-| 2 | A | Homer, *Iliad* | English | A. T. Murray (1940) | 1924–25 | Greek |
-| 3 | A | Homer, *Iliada* | Polish | F. K. Dmochowski (1808) | 1800–01 | Greek |
-| 4 | A | Homer, *Odyssey* | English | A. T. Murray (1940) | 1919 | Greek |
-| 5 | A | Homer, *Odyseja* | Polish | L. Siemieński (1877) | 1873 | Greek |
-| 6 | A | *Homeric Hymns* | English | H. G. Evelyn-White (1924) | 1914 | Greek |
-| 7 | A | Apollodorus, *The Library* | English | J. G. Frazer (1941) | 1921 | Greek |
-| 8 | A | Virgil, *Aeneid* | English | H. R. Fairclough (1938) | 1916–18 | Roman |
-| 9 | A | Virgil, *Eneida* | Polish | F. K. Dmochowski (1808), W. Jakubowski (1826) | 1809 | Roman |
-| 10 | A | Ovid, *Fasti* | English | J. G. Frazer (1941) | 1929 | Roman |
-| 11 | A | Ovid, *Metamorphoses* | English | F. J. Miller (1938) | 1916 | Roman, Greek |
-| 12 | A | Ovid, *Przemiany* | Polish | B. Kiciński (1844) | 1825–26 | Roman, Greek |
-| 13 | A | Livy, *History of Rome*, book 1 | English | B. O. Foster (1938) | 1919 | Roman |
-| 14 | A | Plutarch, *Lives*: Romulus and Numa | English | B. Perrin (1920) | 1914 | Roman |
-| 15 | A | *Poetic Edda* | English | H. A. Bellows (1939) | 1923 | Norse |
-| 16 | A | Snorri Sturluson, *Prose Edda* (in part) | English | R. B. Anderson (1936) | 1880 | Norse |
-| 17 | A | *Edda* (selections) | Polish | J. Lelewel (1861) | 1807, revised 1828 | Norse |
-| 18 | A | Saxo Grammaticus, *Danish History*, books 1–9 | English | O. Elton (1945) | 1894 | Norse |
-| 19 | A | Snorri Sturluson, *Heimskringla* (*Ynglinga Saga*) | English | S. Laing (1868) | 1844 | Norse |
-| 20 | B | Introductions and notes in the editions above | English, Polish | as above | as above | all |
-| 21 | B | W. Smith (ed.), *Dictionary of Greek and Roman Biography and Mythology* | English | W. Smith (1893) and contributors | 1844–49 | Greek, Roman |
-| 22 | B | T. Bulfinch, *The Age of Fable* | English | T. Bulfinch (1867) | 1855 | Greek, Roman, Norse |
-| 23 | C | Original texts of the works above | Greek, Latin, Old Norse | any edition that qualifies | – | all |
-| 24 | C | Hyginus, *Fabulae* | Latin | M. Schmidt (1888) | 1872 | Greek, Roman |
-| 25 | C | Snorri Sturluson, *Die jüngere Edda* | German | G. Neckel (1940), F. Niedner (1934) | 1925 | Norse |
+| # | ID | Group | Work | Language | Translator or editor (died) | Published | Covers |
+|---|---|---|---|---|---|---|---|
+| 1 | `hesiod` | A | Hesiod, *Theogony* and *Works and Days* | English | H. G. Evelyn-White (1924) | 1914 | Greek |
+| 2 | `iliad` | A | Homer, *Iliad* | English | A. T. Murray (1940) | 1924–25 | Greek |
+| 3 | `iliada` | A | Homer, *Iliada* | Polish | F. K. Dmochowski (1808) | 1800–01 | Greek |
+| 4 | `odyssey` | A | Homer, *Odyssey* | English | A. T. Murray (1940) | 1919 | Greek |
+| 5 | `odyseja` | A | Homer, *Odyseja* | Polish | L. Siemieński (1877) | 1873 | Greek |
+| 6 | `homeric-hymns` | A | *Homeric Hymns* | English | H. G. Evelyn-White (1924) | 1914 | Greek |
+| 7 | `apollodorus` | A | Apollodorus, *The Library* | English | J. G. Frazer (1941) | 1921 | Greek |
+| 8 | `aeneid` | A | Virgil, *Aeneid* | English | H. R. Fairclough (1938) | 1916–18 | Roman |
+| 9 | `eneida` | A | Virgil, *Eneida* | Polish | F. K. Dmochowski (1808), W. Jakubowski (1826) | 1809 | Roman |
+| 10 | `fasti` | A | Ovid, *Fasti* | English | J. G. Frazer (1941) | 1929 | Roman |
+| 11 | `metamorphoses` | A | Ovid, *Metamorphoses* | English | F. J. Miller (1938) | 1916 | Roman, Greek |
+| 12 | `przemiany` | A | Ovid, *Przemiany* | Polish | B. Kiciński (1844) | 1825–26 | Roman, Greek |
+| 13 | `livy` | A | Livy, *History of Rome*, book 1 | English | B. O. Foster (1938) | 1919 | Roman |
+| 14 | `plutarch` | A | Plutarch, *Lives*: Romulus and Numa | English | B. Perrin (1920) | 1914 | Roman |
+| 15 | `poetic-edda` | A | *Poetic Edda* | English | H. A. Bellows (1939) | 1923 | Norse |
+| 16 | `prose-edda` | A | Snorri Sturluson, *Prose Edda* (in part) | English | R. B. Anderson (1936) | 1880 | Norse |
+| 17 | `edda-lelewel` | A | *Edda* (selections) | Polish | J. Lelewel (1861) | 1807, revised 1828 | Norse |
+| 18 | `saxo` | A | Saxo Grammaticus, *Danish History*, books 1–9 | English | O. Elton (1945) | 1894 | Norse |
+| 19 | `heimskringla` | A | Snorri Sturluson, *Heimskringla* (*Ynglinga Saga*) | English | S. Laing (1868) | 1844 | Norse |
+| 20 | `edition-notes` | B | Introductions and notes in the editions above | English, Polish | as above | as above | all |
+| 21 | `smith` | B | W. Smith (ed.), *Dictionary of Greek and Roman Biography and Mythology* | English | W. Smith (1893) and contributors | 1844–49 | Greek, Roman |
+| 22 | `bulfinch` | B | T. Bulfinch, *The Age of Fable* | English | T. Bulfinch (1867) | 1855 | Greek, Roman, Norse |
+| 23 | `originals` | C | Original texts of the works above | Greek, Latin, Old Norse | any edition that qualifies | – | all |
+| 24 | `hyginus` | C | Hyginus, *Fabulae* | Latin | M. Schmidt (1888) | 1872 | Greek, Roman |
+| 25 | `juengere-edda` | C | Snorri Sturluson, *Die jüngere Edda* | German | G. Neckel (1940), F. Niedner (1934) | 1925 | Norse |
 
 ## Notes on editions
 

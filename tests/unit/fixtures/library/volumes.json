@@ -1,0 +1,47 @@
+{
+  "format": 1,
+  "volumes": [
+    {
+      "id": "demo",
+      "sources": [
+        "hesiod"
+      ],
+      "label": "Demo volume (test fixture, not a real book)",
+      "printing": "1900",
+      "languages": [
+        "en",
+        "grc"
+      ],
+      "origin": {
+        "provider": "archive.org",
+        "id": "demo00demo",
+        "scanUrl": "https://archive.org/details/demo00demo",
+        "textFormat": "djvu-xml",
+        "fetched": [
+          "https://archive.org/download/demo00demo/demo00demo_djvu.xml"
+        ],
+        "record": {
+          "title": "The demo book"
+        }
+      },
+      "fetchedOn": "2026-12-23",
+      "pageCount": 7,
+      "pagesWithText": 6,
+      "pagesWithPrintedNumber": 5,
+      "printedNumberBreaks": [],
+      "pagesByLanguage": {
+        "en": 2,
+        "grc": 2,
+        "und": 3
+      },
+      "pagesReordered": 0,
+      "removed": [],
+      "files": {
+        "text.txt": {
+          "sha256": "73a5e6aa9eb9aa19b89c2e4cc6eeb1b14c9e428af61f964ca94657786efeb89d",
+          "bytes": 1528
+        }
+      }
+    }
+  ]
+}

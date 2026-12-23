@@ -1,0 +1,56 @@
+{
+  "format": 1,
+  "volumes": [
+    {
+      "id": "odyseja",
+      "sources": [
+        "odyseja"
+      ],
+      "label": "Odyseja",
+      "printing": "1873",
+      "languages": [
+        "pl"
+      ],
+      "origin": {
+        "provider": "polona",
+        "id": "062eb9ac-f91c-4482-8b56-dec602eee69b",
+        "scanUrl": "https://polona.pl/preview/062eb9ac-f91c-4482-8b56-dec602eee69b",
+        "textFormat": "alto",
+        "fetched": [
+          "https://polona.pl/api/library-object-query/digital-objects/062eb9ac-f91c-4482-8b56-dec602eee69b/contents",
+          "https://polona.pl/api/library-object-query/digital-objects/062eb9ac-f91c-4482-8b56-dec602eee69b/front-office-details",
+          "https://polona.pl/api/search-service/download/library-objects/062eb9ac-f91c-4482-8b56-dec602eee69b/ocr_alto"
+        ],
+        "record": {
+          "title": "Odysseja",
+          "creator": "Homerus (8..-7.. p.n.e.)",
+          "contributor": "Siemieński, Lucjan (1807-1877). Tłumaczenie",
+          "imprint": "Kraków : Drukarnia Leona Paszkowskiego, 1873.",
+          "rights": "Domena Publiczna. Wolno zwielokrotniać, zmieniać i rozpowszechniać oraz wykonywać utwór, nawet w celach komercyjnych, bez konieczności pytania o zgodę. Wykorzystując utwór należy pamiętać o poszanowaniu autorskich praw osobistych Twórcy.",
+          "holder": "Pedagogiczna Biblioteka Wojewódzka im. KEN w Warszawie"
+        }
+      },
+      "fetchedOn": "2026-12-23",
+      "pageCount": 600,
+      "pagesWithText": 580,
+      "pagesWithPrintedNumber": 577,
+      "printedNumberBreaks": [83, 580],
+      "pagesByLanguage": {
+        "pl": 547,
+        "und": 53
+      },
+      "pagesReordered": 87,
+      "removed": [],
+      "files": {
+        "images.json": {
+          "sha256": "aa51a91ce315c4f67eba7103c2c9fe5c24cda4d43f45b7c14ae2d7f9a805b742",
+          "bytes": 26519
+        },
+        "text.txt": {
+          "sha256": "9eb1a1ba869845116ffc551b354e4d1544803764923f1ddc75d225e4a4fd63b6",
+          "bytes": 721356
+        }
+      }
+    }
+  ]
+}

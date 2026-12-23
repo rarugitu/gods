@@ -1,0 +1,132 @@
+// Text rules of the source library:
+//
+// 1. `cleanPageText` — what is done to recognised text before it is stored.
+// 2. `normaliseForSearch` and `findInNormalised` — how a quote is compared
+//    with stored text.
+//
+// Both are documented for people in sources/README.md. Change them together.
+
+/** The sign stored for a line-break hyphen that the recognition marked as such. */
+export const SOFT_BREAK = "¬";
+
+/**
+ * Stands in the normalised text for a hyphen at the end of a line. Whether
+ * such a hyphen belongs to the word ("well-\nknown") or only breaks it
+ * ("some-\nthing") cannot be known, so the search accepts both.
+ */
+export const OPTIONAL_HYPHEN = "\u0001";
+
+/**
+ * Prepares the recognised text of one scan page for storing.
+ *
+ * - Unicode NFC; line ends become `\n`.
+ * - A soft hyphen (U+00AD) becomes the visible sign `¬`.
+ * - Tabs and no-break spaces become spaces; other control characters (form
+ *   feed included) and the byte-order mark are dropped.
+ * - Spaces at the ends of lines are dropped, and so are empty lines at the
+ *   start and the end of the page. Runs of spaces inside a line become one.
+ *
+ * Letters, diacritics and punctuation are never changed.
+ */
+export function cleanPageText(raw: string): string {
+  const text = raw
+    .normalize("NFC")
+    .replace(/\r\n?/g, "\n")
+    .replace(/[\u2028\u2029\u0085]/g, "\n")
+    .replace(/\u00ad/g, SOFT_BREAK)
+    .replace(/[\t\u00a0\u2000-\u200a\u202f\u205f\u3000]/g, " ")
+    // eslint-disable-next-line no-control-regex
+    .replace(/[\u0000-\u0009\u000b-\u001f\u007f-\u009f\ufeff\u200b]/g, "");
+  const lines = text.split("\n").map((l) => l.replace(/ +/g, " ").trim());
+  while (lines.length > 0 && lines[0] === "") lines.shift();
+  while (lines.length > 0 && lines[lines.length - 1] === "") lines.pop();
+  return lines.join("\n");
+}
+
+const LIGATURES: ReadonlyArray<readonly [RegExp, string]> = [
+  [/\ufb00/g, "ff"],
+  [/\ufb01/g, "fi"],
+  [/\ufb02/g, "fl"],
+  [/\ufb03/g, "ffi"],
+  [/\ufb04/g, "ffl"],
+  [/[\ufb05\ufb06]/g, "st"],
+  // Long s is a form of the letter s, not another letter.
+  [/\u017f/g, "s"],
+];
+
+/**
+ * The form in which a quote and a page are compared.
+ *
+ * - Unicode NFC.
+ * - Ligature signs are written out (ﬁ → fi), long s becomes s.
+ * - Every kind of single quote mark, apostrophe and prime becomes `'`; every
+ *   kind of double quote mark becomes `"`, and so do `''` and `,,`.
+ * - Every kind of dash and hyphen becomes `-`.
+ * - A hyphen, `¬` or soft hyphen that ends a line, between two letters,
+ *   becomes an optional hyphen: it matches a hyphen or nothing. Any other soft
+ *   hyphen is dropped.
+ * - Each run of white space (line breaks included) becomes one space; white
+ *   space next to a punctuation mark or at either end is dropped. So spacing
+ *   only counts between two words.
+ *
+ * Nothing else is touched: letters, diacritics, capitals, digits and
+ * punctuation marks must agree exactly.
+ */
+export function normaliseForSearch(input: string): string {
+  let text = input.normalize("NFC");
+  for (const [pattern, replacement] of LIGATURES) {
+    text = text.replace(pattern, replacement);
+  }
+  text = text
+    .replace(/[\u2018\u2019\u201a\u201b\u2032\u2035`\u00b4\u02bc]/g, "'")
+    .replace(/[\u201c\u201d\u201e\u201f\u00ab\u00bb\u2033\u2036]/g, '"')
+    .replace(/''|,,/g, '"')
+    // Line-break hyphens first, so that a dash at a line end stays a dash.
+    .replace(
+      /(?<=\p{L})[-\u2010\u2011\u00ac\u00ad][^\S\n]*\n\s*(?=\p{L})/gu,
+      OPTIONAL_HYPHEN,
+    )
+    .replace(/\u00ad/g, "")
+    .replace(/[\u2010-\u2015\u2212\u2e3a\u2e3b]/g, "-")
+    .replace(/\s+/gu, " ")
+    .trim();
+  // White space counts only between two word characters.
+  text = text.replace(/ (?![\p{L}\p{N}])|(?<![\p{L}\p{N}]) /gu, "");
+  return text;
+}
+
+function escapeForRegExp(ch: string): string {
+  // Only syntax characters may be escaped in a pattern with the "u" flag.
+  return /[\\^$.*+?()[\]{}|/]/.test(ch) ? `\\${ch}` : ch;
+}
+
+/**
+ * Builds the pattern that finds a normalised quote in normalised page text.
+ * The page text may hold optional hyphens (see `OPTIONAL_HYPHEN`): each one
+ * matches a hyphen of the quote or nothing at all.
+ */
+export function quotePattern(normalisedQuote: string): RegExp {
+  const optional = `${OPTIONAL_HYPHEN}?`;
+  const parts: string[] = [];
+  for (const ch of normalisedQuote) {
+    if (ch === OPTIONAL_HYPHEN) {
+      // A line-break hyphen inside the quote itself: hyphen or nothing.
+      parts.push(`[-${OPTIONAL_HYPHEN}]?`);
+    } else if (ch === "-") {
+      parts.push(`[-${OPTIONAL_HYPHEN}]`);
+    } else {
+      parts.push(escapeForRegExp(ch));
+    }
+  }
+  return new RegExp(parts.join(optional), "u");
+}
+
+/** Position of the first match of the quote in normalised text, or -1. */
+export function findInNormalised(
+  normalisedText: string,
+  normalisedQuote: string,
+): number {
+  if (normalisedQuote === "") return -1;
+  const match = quotePattern(normalisedQuote).exec(normalisedText);
+  return match === null ? -1 : match.index;
+}
