@@ -8,7 +8,9 @@ search:
   - how: "The 9 hits to read in the poems: 'Olympian' is Zeus in seven places (Works and Days 87, 245, 474; Theogony 390, 529, 884) and the Muses in one (Theogony 52, 'the Olympian Muses'); 'king of gods and men' is Zeus at Theogony 923 and, at Theogony 897, the son whom Metis was destined to bear"
   - how: "107 hits stand outside the two poems: 14 in the translator's introduction (scan pages 24–49) and 93 in the other pieces printed under Hesiod's name (Astronomy, Catalogues of Women, Shield of Heracles, Great Eoiae, Melampodia and fragments, scan pages 123–337). They were read in the context the search prints and are not harvested: the introduction belongs to edition-notes, and the other pieces have no address scheme (sources/passages/checks/hesiod.md)"
   - how: "Two places of the poems that name Zeus carry no whole line number in this edition and have no address, so they are not harvested: Theogony 929a–929t (scan pages 203 and 205: a second account of the quarrel of Hera and Zeus, the swallowing of Metis and the birth of Athene) and Works and Days 169a–169d (scan page 71: the father of men and gods released Cronos from his bonds; far-seeing Zeus made the fifth generation of men)"
-  - how: "Line numbers: the English page takes the lines of the Greek page it faces, and the tool places an address on the page only. Within a page the lines were set by the numbers the Greek page prints at every fifth line, read in the stored text of the Greek pages where the recognition kept them, and by the order of the sentences. No page image was looked at"
+  - how: "Supplement of 2026-12-23, after the draft and its check: added th8a, th9a–th9e, th44a, th45a, th47a, th48a, th74a and wd10a (lines that do not name Zeus but bear on his story: the children of Earth and Heaven, the name Titans, the three hundred-armed sons, the birth of Aphrodite, Hephaestus as the Lame One, the reign of Cronos); widened th29 and th55; added to the notes the nearest line that names Zeus. For th74a the Greek of Theogony 571, 579 and 945 was read on the page images of scan pages 176 and 204"
+  - how: "Looked for and not found in the two poems: a bird called Zeus's own (the only eagle is the one he sets on Prometheus, Theogony 521–525; Pegasus, a horse, carries his thunder, 284–286); a common name for Cottus, Briareos and Gyes; a line that says Obriareus and Briareos are one; a line that names Cronos or any other figure a Titan; a father or mother of Aphrodite"
+  - how: "Line numbers: the English page takes the lines of the Greek page it faces, and the tool places an address on the page only. Within a page the lines were set by the numbers the Greek page prints at every fifth line, read in the stored text of the Greek pages where the recognition kept them, and by the order of the sentences. No page image was looked at in the first harvest"
 coverage: full
 unread: ""
 
@@ -121,7 +123,9 @@ passages:
     note: >-
       Zeus is not named in these lines: "he" is "their father", to whom the
       Muses go up in the sentence before; the Muses are daughters of Zeus at
-      53–62 and 75–79.
+      53–62 and 75–79. The nearest lines that name him: just after, "nine
+      daughters begotten by great Zeus" (75–76, same scan page, th7); before,
+      "For nine nights did wise Zeus lie with her" (56, th5).
 
   - id: th7
     work: theogony
@@ -155,6 +159,40 @@ passages:
         page: 141
     names: [Zeus, Muses, Apollo]
 
+  - id: th8a
+    work: theogony
+    passage: "133–138"
+    volume: hesiod-hymns
+    pages: [145]
+    topics: [other]
+    says: >-
+      Earth lay with Heaven and bore Oceanus, Coeus, Crius, Hyperion, Iapetus,
+      Theia, Rhea, Themis, Mnemosyne, Phoebe and Tethys. After them Cronos was
+      born, the youngest and most terrible of her children, and he hated his
+      father.
+    quotes:
+      - text: "Heaven and bare deep-swirling Oceanus"
+        page: 145
+      - text: "Grius and Hyperion and Tapetus, Theia and Rhea,"
+        page: 145
+      - text: "Themis and Mnemosyne"
+        page: 145
+      - text: "and lovely Tethys. After them was born Cronos"
+        page: 145
+      - text: "the wily, youngest and most terrible of her children, and he hated his lusty sire"
+        page: 145
+    names: [Earth, Heaven, Oceanus, Coeus, Crius, Hyperion, Iapetus, Theia, Rhea, Themis, Mnemosyne, Phoebe, Tethys, Cronos]
+    note: >-
+      Zeus is not named. Kept because these are the children of Earth and
+      Heaven whom the story of Zeus meets later (Cronos and Rhea his parents,
+      453–458; Themis and Mnemosyne his consorts, 901–917). The lines do not
+      use the name Titans: that name is given at 207–210 (th9e). The stored
+      text is damaged here: "But afterwards she she la ay with" before the
+      first quote, "Ce Coeus_and" for Coeus, "Grius" for Crius, "Tapetus" for
+      Iapetus, "and_gold-crowned Phoebe". The stored text of the Greek page
+      (scan page 144) supports Coeus, Crius and Iapetus; the page image was
+      not looked at.
+
   - id: th9
     work: theogony
     passage: "139–141"
@@ -171,6 +209,161 @@ passages:
         page: 145
     names: [Zeus, Cyclopes, Brontes, Steropes, Arges]
     note: "\"She\" is Earth, who \"lay with Heaven\" in the sentence before (133)."
+
+  - id: th9a
+    work: theogony
+    passage: "147–152"
+    volume: hesiod-hymns
+    pages: [145]
+    topics: [other]
+    says: >-
+      Three other sons were born of Earth and Heaven, great and doughty beyond
+      telling: Cottus, Briareos and Gyes. A hundred arms sprang from their
+      shoulders, and each had fifty heads.
+    quotes:
+      - text: "And again, three other sons were born of Earth and Heaven, great and doughty beyond telling,"
+        page: 145
+      - text: "Briareos and Gyes, presumptuous children. From their shoulders sprang an hundred arms, not to be approached, and each had fifty heads"
+        page: 145
+    names: [Cottus, Briareos, Gyes, Earth, Heaven]
+    note: >-
+      Zeus is not named. The three are named here "Cottus and Briareos and
+      Gyes" (the stored text reads "Cottus_and Briareos", so the second quote
+      opens after "Cottus"). The poem gives the three no common name; it says
+      only that a hundred arms sprang from their shoulders (here and at
+      671–673).
+
+  - id: th9b
+    work: theogony
+    passage: "154–159"
+    volume: hesiod-hymns
+    pages: [147]
+    topics: [other]
+    says: >-
+      Of all the children born of Earth and Heaven these were the most
+      terrible, and their own father hated them from the first. He used to
+      hide them all away in a secret place of Earth as soon as each was born
+      and would not let them come up into the light; and Heaven rejoiced in
+      his evil doing.
+    quotes:
+      - text: "born of Earth and Heaven, these were the most"
+        page: 147
+      - text: "terrible, and they were hated by their own father"
+        page: 147
+      - text: "from the first. And he used to hide them all away"
+        page: 147
+      - text: "in a secret place of Earth so soon as each was born, and would not suffer them to come up into the light : and Heaven rejoiced in his evil doing"
+        page: 147
+    names: [Earth, Heaven]
+    note: >-
+      Zeus is not named. "These" follows the three hundred-armed sons
+      (147–153), and the sentence then says "them all"; the lines do not make
+      plainer which children are hidden. One sentence, quoted in parts because
+      stray signs of the recognition stand at the line starts.
+
+  - id: th9c
+    work: theogony
+    passage: "178–182"
+    volume: hesiod-hymns
+    pages: [149]
+    topics: [other]
+    says: >-
+      The son, from his ambush, stretched out his left hand, took the great
+      sickle in his right, cut off his own father's members and cast them away
+      behind him.
+    quotes:
+      - text: "Then the son from his ambush stretched"
+        page: 149
+      - text: "long sickle with jagged teeth, and swiftly lopped off his own father’s members and cast them away to fall behind him"
+        page: 149
+    names: []
+    note: >-
+      Zeus is not named, and no one is named in these lines. "The son" is
+      Cronos, whom Earth "set and hid … in an ambush" with a sickle (173–175,
+      scan page 147); the father is Heaven, who comes in the sentence before
+      (176–177). Kept because 188–200 (th9d) and 207–210 (th9e) rest on this
+      deed, and because Rhea later seeks retribution on Cronos "for his own
+      father" (468–473, th23).
+
+  - id: th9d
+    work: theogony
+    passage: "188–202"
+    volume: hesiod-hymns
+    pages: [149, 151]
+    topics: [variant]
+    says: >-
+      When he had cut off the members with flint and cast them from the land
+      into the sea, they were swept over the sea a long time; a white foam
+      spread around them from the immortal flesh, and in it a maiden grew.
+      She came first near Cythera and then to Cyprus, and came forth a
+      goddess. Gods and men call her Aphrodite, and the foam-born goddess and
+      Cytherea, because she grew amid the foam; Cytherea because she reached
+      Cythera; Cyprogenes because she was born in Cyprus; and Philommedes
+      because she sprang from the members. Eros went with her, and Desire
+      followed her at her birth.
+    quotes:
+      - text: "And so soon as he had cut off the members with flint and cast them from the land into the surging sea, they were swept away over the main a long time"
+        page: 149
+      - text: "and a white foam spread around them from the immortal flesh, and in it there grew"
+        page: 149
+      - text: "First she drew near holy Cythera, and from there, afterwards, she came to sea-girt Cyprus, and came forth an awful and lovely goddess"
+        page: 149
+      - text: "gods and men call Aphrodite, and the foam-born goddess and rich-crowned Cytherea, because she grew amid the foam"
+        page: 149
+      - text: "she sprang from the members"
+        page: 151
+      - text: "Eros, and comely Desire followed her at her birth at"
+        page: 151
+    names: [Aphrodite, Cytherea, Cyprogenes, Philommedes, Eros, Desire]
+    note: >-
+      Zeus is not named, and the passage gives Aphrodite neither father nor
+      mother: she grows in the foam around the members that "the son"
+      (Cronos) cut from his father Heaven (178–182, th9c). It disagrees with
+      the passages of other sources that call Aphrodite the daughter of Zeus:
+      Iliad 3.374 and 5.312 ("daughter of Zeus"; 5.370–371 gives her mother
+      as Dione) and Odyssey 8.306–320, in the evidence files of those
+      sources. In the Theogony Dione is named among those of whom the Muses
+      sing (17) and among the daughters of Ocean and Tethys (353), never with
+      Aphrodite or with Zeus; the list of the consorts and children of Zeus
+      (886–944) does not name Aphrodite among them (within it "Cytherea"
+      bears children to Ares, 934–937). The stored text reads "amaiden" for
+      "a maiden". The Greek page (scan page 148, stored text) prints line 196
+      in square brackets, with a footnote of the editor that it may belong to
+      another recension (edition-notes). The birth and the names are lines
+      188–200. The clause "because she sprang from the members" (200) runs
+      over the page break, and the index places scan page 151 at 201, so the
+      address goes on to 202 (Eros and Desire) to cover both pages.
+
+  - id: th9e
+    work: theogony
+    passage: "207–210"
+    volume: hesiod-hymns
+    pages: [151]
+    topics: [other]
+    says: >-
+      Heaven used to call these sons, whom he had begotten himself, Titans
+      (Strainers) in reproach: he said that they had strained and done
+      presumptuously a fearful deed, and that vengeance for it would come
+      afterwards.
+    quotes:
+      - text: "But these sons whom he begot himself great"
+        page: 151
+      - text: "to call Titans (Strainers) in reproach, for he said that they strained and did presumptuously"
+        page: 151
+      - text: "a fearful deed, and that vengeance for it would come afterwards"
+        page: 151
+    names: [Titans, Heaven]
+    note: >-
+      Zeus is not named. The stored text reads "great / Neavemr need to call
+      Titans" for "great Heaven used to call Titans"; the stored text of the
+      Greek page (scan page 150) has Οὐρανός in the line. The lines do not
+      list who "these sons" are: the children of Earth and Heaven are listed
+      at 133–138 (th8a), and the "fearful deed" is told at 178–182 (th9c).
+      Elsewhere the poem speaks of "the former Titan gods" (424, th19), calls
+      Cronos "the earlier king of the gods" (486, th26), sets "the Titan
+      gods" against "as many as sprang from Cronos" in the war (630, th46)
+      and has "the Titans under Tartarus who live with Cronos" (851, th58).
+      No line of the poem calls Cronos, or any other figure by name, a Titan.
 
   - id: th10
     work: theogony
@@ -474,6 +667,9 @@ passages:
       - text: "and took him in her arms and hid him in a remote cave beneath the secret places of the holy earth on thick-wooded Mount Aegeum"
         page: 171
     names: [Earth]
+    note: >-
+      "Him" is the child of the sentence before: "when she was ready to bear
+      great Zeus" (478–479, th24).
 
   - id: th26
     work: theogony
@@ -499,6 +695,8 @@ passages:
     note: >-
       Neither Cronos nor Zeus is named in these lines. "She" follows a
       sentence whose subject is Earth; the passage does not say "Rhea" here.
+      The nearest lines that name Zeus: before, "ready to bear great Zeus"
+      (478–479, th24); after, "And Zeus set it fast" (498, th28).
 
   - id: th27
     work: theogony
@@ -522,7 +720,9 @@ passages:
     note: >-
       The stored text is damaged after the first quote: "| prince Rieredsed
       quickly" for "prince increased quickly", and a stray quote mark stands
-      before "was beguiled".
+      before "was beguiled". "The prince" and "his own son" are not named in
+      these lines; the nearest lines that name Zeus are 478–479 before ("ready
+      to bear great Zeus", th24) and 498 after ("And Zeus set it fast", th28).
 
   - id: th28
     work: theogony
@@ -543,17 +743,22 @@ passages:
 
   - id: th29
     work: theogony
-    passage: "501–506"
+    passage: "498–506"
     volume: hesiod-hymns
-    pages: [173]
+    pages: [171, 173]
     topics: [myth, symbols, domains]
     story: birth-of-zeus
     says: >-
-      He set free from their bonds the brothers of his father, sons of Heaven,
-      whom "his father in his foolishness had bound". In gratitude they gave
-      him thunder, the glowing thunderbolt and lightning, which Earth had
-      hidden before. Trusting in them he rules over mortals and immortals.
+      Zeus set the stone fast in the earth at Pytho. And he set free from
+      their deadly bonds the brothers of his father, sons of Heaven, whom "his
+      father in his foolishness had bound". In gratitude they gave him
+      thunder, the glowing thunderbolt and lightning, which Earth had hidden
+      before. Trusting in them he rules over mortals and immortals.
     quotes:
+      - text: "And Zeus set it fast in the wide-pathed earth at goodly Pytho"
+        page: 171
+      - text: "And he set free from their deadly"
+        page: 171
       - text: "bonds the brothers of his father, sons of Heaven"
         page: 173
       - text: "whom his father in his foolishness had bound"
@@ -564,13 +769,19 @@ passages:
         page: 173
       - text: "mortals and immortals"
         page: 173
-    names: [sons of Heaven, Earth]
+    names: [Zeus, sons of Heaven, Earth]
     note: >-
-      "He" is Zeus, named in the sentence before (497–500). The sentence opens
-      at the foot of scan page 171 ("And he set free from their deadly"), which
-      the address does not cover. The brothers are not named here; 139–141
-      says the Cyclopes gave Zeus the thunder. Stray signs of the recognition
-      cut the quotes.
+      The freeing is lines 501–506. The address opens at 498 for two reasons:
+      the English sentence opens at the foot of scan page 171 ("And he set
+      free from their deadly"), and the index places lines up to 500 on that
+      page and 501–506 on scan page 173; and the sentence before it (498–500,
+      also in th28) is the one that names Zeus, the "he" of the freeing. The
+      second and third quotes are one run of words over the page break. The
+      brothers are not named here, and the passage does not say which sons of
+      Heaven they are: 139–141 (th9) says the Cyclopes gave Zeus the thunder;
+      617–626 (th44a, th45a) tells separately how Obriareus, Cottus and Gyes
+      were bound by their father and brought up. Stray signs of the
+      recognition cut the quotes of scan page 173.
 
   - id: th30
     work: theogony
@@ -727,7 +938,9 @@ passages:
       - text: "upon earth burn white bones to the deathless gods upon fragrant altars"
         page: 175
     names: []
-    note: "\"He\" is Zeus of the sentence before (550–552)."
+    note: >-
+      "He" is Zeus of the sentence before (550–552). The next line names him
+      again: "But Zeus who drives the clouds was greatly vexed" (558, th38).
 
   - id: th38
     work: theogony
@@ -783,7 +996,14 @@ passages:
       - text: "Forthwith he made an evil thing for men as the price of fire; for the very famous Limping God formed of earth the likeness of a shy maiden as the son of Cronos willed"
         page: 177
     names: [the son of Cronos, Limping God]
-    note: "The Theogony does not give the maiden a name, and it does not name the Limping God in this passage."
+    note: >-
+      "He" and "the son of Cronos" are Zeus. The nearest lines that name him:
+      before, "Zeus who thunders on high was stung in spirit" (568, th39);
+      after, "as a favour to Zeus his father" (580, th41). The Theogony does
+      not give the maiden a name, and it does not name the Limping God in
+      this passage: the name Hephaestus stands beside the by-name at 945
+      (th74a). The Greek prints Ἀμφιγυήεις at 571 (page image of scan page
+      176).
 
   - id: th41
     work: theogony
@@ -803,7 +1023,9 @@ passages:
       The passage calls Zeus the father of the Limping God. It disagrees with
       927–929 of the same poem, where Hera bears Hephaestus "without union
       with Zeus". The Limping God is not named here; at 945 the poem prints
-      "Hephaestus, the famous Lame One". "She" is Pallas Athene (573–577).
+      "Hephaestus, the famous Lame One". "She" is Pallas Athene (573–577). The
+      Greek prints Ἀμφιγυήεις at 579 and "Ἥφαιστος, ἀγακλυτὸς ἀμφιγυήεις" at
+      945 (page images of scan pages 176 and 204); see th74a.
 
   - id: th42
     work: theogony
@@ -826,7 +1048,9 @@ passages:
     names: []
     note: >-
       No one is named in these lines; "he" continues from the lines before
-      (570–584). The stored text reads "tobe" for "to be".
+      (570–584). The stored text reads "tobe" for "to be". The nearest lines
+      that name Zeus: before, "as a favour to Zeus his father" (580, th41);
+      after, "Zeus who thunders on high made women" (600–601, th43).
 
   - id: th43
     work: theogony
@@ -869,6 +1093,38 @@ passages:
         page: 181
     names: [Zeus, Prometheus]
 
+  - id: th44a
+    work: theogony
+    passage: "617–623"
+    volume: hesiod-hymns
+    pages: [181]
+    topics: [myth]
+    story: titanomachy
+    says: >-
+      When first their father was vexed in his heart with Obriareus, Cottus
+      and Gyes, he bound them in cruel bonds, because he was jealous of their
+      manhood, comeliness and great size, and he made them live beneath the
+      earth, at the end of the earth, in anguish for a long time.
+    quotes:
+      - text: "But when first their father was vexed in his heart"
+        page: 181
+      - text: "with Obriareus and Cottus and Gyes, he bound them in cruel bonds, because he was jealous of their exceeding manhood and comeliness and great size"
+        page: 181
+      - text: "and he made them live beneath the wide-pathed earth, where they were afflicted, being set to dwell under the ground, at the end of the earth"
+        page: 181
+    names: [Obriareus, Cottus, Gyes]
+    note: >-
+      Zeus is not named in these lines, and "their father" is not named
+      either: the three are sons of Earth and Heaven at 147–152 (th9a), and
+      Heaven hides his children at 154–159 (th9b). How the three are printed:
+      "Obriareus and Cottus and Gyes" here; "Cottus and Briareos and Gyes" at
+      149 and 714; "Gyes and Cottus and great-souled Obriareus" at 734;
+      "Cottus and Gyes; but Briareos" at 817. So the poem prints Obriareus
+      twice and Briareos three times, each time beside Cottus and Gyes; no
+      line says in words that the two forms name one figure. The stored text
+      of the Greek pages shows the same two forms (scan pages 144 and 180);
+      the page images were not looked at for this.
+
   - id: th45
     work: theogony
     passage: "617–628"
@@ -889,6 +1145,34 @@ passages:
       - text: "how that with these they would gain victory and a glorious cause to vaunt themselves"
         page: 181
     names: [the son of Cronos, Rhea, Cronos, Earth, Obriareus, Cottus, Gyes]
+    note: >-
+      The narrow entries for the two halves are th44a (617–623, the binding)
+      and th45a (624–628, the bringing up); the note of th44a gives the forms
+      of the three names. These lines print "the son of Cronos"; the name Zeus
+      stands at 669 (th49).
+
+  - id: th45a
+    work: theogony
+    passage: "624–628"
+    volume: hesiod-hymns
+    pages: [181]
+    topics: [myth]
+    story: titanomachy
+    says: >-
+      The son of Cronos and the other gods whom Rhea bore to Cronos brought
+      them up again to the light at Earth's advising; for she told the gods
+      that with these they would gain victory.
+    quotes:
+      - text: "But the son of Cronos and the other deathless gods whom rich-haired Rhea bare from union with Cronos, brought them up again to the light at Earth’s advising"
+        page: 181
+      - text: "how that with these they would gain victory and a glorious cause to vaunt themselves"
+        page: 181
+    names: [the son of Cronos, Rhea, Cronos, Earth]
+    note: >-
+      "Them" are Obriareus, Cottus and Gyes of the sentence before (617–623,
+      th44a). These lines print "the son of Cronos", not Zeus; the name
+      stands at 669, "whom Zeus brought up to the light from Erebus beneath
+      the earth" (664–670, th49).
 
   - id: th46
     work: theogony
@@ -931,6 +1215,33 @@ passages:
       - text: "But do you show your great might and unconquerable strength, and face the Titans in bitter strife"
         page: 183
     names: [the father of men and gods, Titans, Cronos]
+    note: >-
+      The speaker is not named Zeus in these lines. The nearest lines that
+      name Zeus: before, "the will of Zeus" (613, th44); after, "whom Zeus
+      brought up to the light from Erebus" (669, th49). "Those three" are
+      Obriareus, Cottus and Gyes of 617–618. The words on their bondage
+      (651–653) are th47a.
+
+  - id: th47a
+    work: theogony
+    passage: "651–653"
+    volume: hesiod-hymns
+    pages: [183]
+    topics: [myth]
+    story: titanomachy
+    says: >-
+      He tells them to remember the gods' friendly kindness, and from what
+      sufferings they have come back to the light, from their cruel bondage
+      under misty gloom, through the gods' counsels.
+    quotes:
+      - text: "for remember our friendly kindness, and from what sufferings you are come back to the light from your cruel bondage under misty gloom through our counsels"
+        page: 183
+    names: []
+    note: >-
+      The speaker is "the father of men and gods" (643, scan page 181); he
+      speaks to the "bright children of Earth and Heaven" (644), the three of
+      617–623. No one is named in these three lines; the nearest line that
+      names Zeus is 669 (th49).
 
   - id: th48
     work: theogony
@@ -953,6 +1264,29 @@ passages:
       - text: "we will aid your power in dreadful strife and will fight against the Titans in hard battle"
         page: 183
     names: [son of Cronos, Cottus, Titans]
+    note: >-
+      The name Zeus does not stand in the speech; the nearest line that names
+      him is 669 (th49). The words on the bonds (658–660) are th48a.
+
+  - id: th48a
+    work: theogony
+    passage: "658–660"
+    volume: hesiod-hymns
+    pages: [183]
+    topics: [myth, names]
+    story: titanomachy
+    says: >-
+      Cottus says to him that through his devising they have come back again
+      from the murky gloom and from their merciless bonds; he calls him "lord,
+      son of Cronos".
+    quotes:
+      - text: "And through your devising we are come back again from the murky gloom and from our merciless bonds, enjoying what we looked not for, O lord, son of Cronos"
+        page: 183
+    names: [son of Cronos]
+    note: >-
+      The speaker is "blameless Cottus" (654), answering the father of men
+      and gods; "we" are the three of 617–623. The name Zeus does not stand
+      in the speech; the nearest line that names him is 669 (th49).
 
   - id: th49
     work: theogony
@@ -970,6 +1304,9 @@ passages:
       - text: "all that were born of Cronos together with those dread, mighty ones of overwhelming strength whom Zeus brought up to the light from Erebus beneath the earth"
         page: 183
     names: [Zeus, Cronos, Titan gods, Erebus]
+    note: >-
+      "Those dread, mighty ones" are the three of 617–618 (Obriareus, Cottus
+      and Gyes); they are not named in these lines.
 
   - id: th50
     work: theogony
@@ -1071,18 +1408,28 @@ passages:
 
   - id: th55
     work: theogony
-    passage: "815–817"
+    passage: "815–819"
     volume: hesiod-hymns
     pages: [195]
     topics: [names, myth]
     story: titanomachy
     says: >-
       The allies of loud-crashing Zeus, Cottus and Gyes, have their dwelling
-      upon Ocean's foundations.
+      upon Ocean's foundations; but Briareos, being goodly, the Earth-Shaker
+      made his son-in-law, giving him his daughter to wed.
     quotes:
-      - text: "But the glorious allies of loud-crashing Zeus have their dwelling upon Ocean's foundations, even Cottus and Gyes"
+      - text: "But the glorious allies of loud-crashing Zeus have their dwelling upon Ocean's foundations, even Cottus and Gyes; but Briareos, being goodly, the deep-roaring"
         page: 195
-    names: [loud-crashing Zeus, Cottus, Gyes]
+      - text: "his son-in-law, giving him"
+        page: 195
+      - text: "his daughter to wed"
+        page: 195
+    names: [loud-crashing Zeus, Cottus, Gyes, Briareos, Earth-Shaker]
+    note: >-
+      The third of the three is printed "Briareos" here (see the note of
+      th44a for the forms). The stored text is damaged: "EKarth-Shaker" for
+      Earth-Shaker, and the name of the daughter is lost ("giving him proper?
+      his daughter"); read the page image before using the daughter's name.
 
   - id: th56
     work: theogony
@@ -1122,6 +1469,10 @@ passages:
       - text: "reeled beneath the divine feet of the king as he arose and earth groaned thereat"
         page: 197
     names: [the father of men and gods, the king]
+    note: >-
+      The name Zeus does not stand in these lines. The nearest lines that name
+      him: before, "But when Zeus had driven the Titans from heaven" (820,
+      th56); after, "So when Zeus had raised up his might" (853, th59).
 
   - id: th58
     work: theogony
@@ -1141,7 +1492,10 @@ passages:
       - text: "Hades trembled where he rules over the dead below, and the Titans under Tartarus who live with Cronos, because of the unending clamour and the fearful strife"
         page: 197
     names: [Hades, Titans, Cronos, Tartarus]
-    note: "Zeus is not named in these lines; he is one of \"the two of them\"."
+    note: >-
+      Zeus is not named in these lines; he is one of "the two of them". The
+      nearest line that names him is the next one: "So when Zeus had raised up
+      his might and seized his arms" (853, th59); before, 820 (th56).
 
   - id: th59
     work: theogony
@@ -1442,6 +1796,38 @@ passages:
       facing it prints Ἀλκμήνη (as far as its stored text shows). The page
       image was not looked at.
 
+  - id: th74a
+    work: theogony
+    passage: "945–946"
+    volume: hesiod-hymns
+    pages: [205]
+    topics: [other]
+    says: >-
+      Hephaestus, "the famous Lame One", made Aglaea, the youngest of the
+      Graces, his wife.
+    quotes:
+      - text: "And Hephaestus, the famous Lame One, made Aglaea, youngest of the Graces, his buxom wife"
+        page: 205
+    names: [Hephaestus, the famous Lame One, Aglaea, Graces]
+    original:
+      passage: "945"
+      pages: [204]
+    note: >-
+      Zeus is not named. Kept because this is the one line of the Theogony
+      that puts the name Hephaestus beside the by-name: with it "the very
+      famous Limping God" who forms the maiden (571) and makes the crown "as
+      a favour to Zeus his father" (579–580, th41) can be read as Hephaestus,
+      whom Hera bears "without union with Zeus" at 927–929 (th71). The entry
+      itself disagrees with nothing; it serves the disagreement of 578–580
+      with 927–929. The
+      translation prints "Limping God" at 571 and 579 and "Lame One" here;
+      the Greek prints the same word in all three places: Ἀμφιγυήεις at 571
+      and 579, "Ἥφαιστος, ἀγακλυτὸς ἀμφιγυήεις" at 945 (read on the page
+      images of scan pages 176 and 204, 2026-12-23). The Works and Days ties
+      the two as well: Zeus bids "famous Hephaestus" make the maiden (60,
+      wd6) and "the famous Lame God" moulds her (70, wd7). Aglaea is one of
+      the three Charites whom Eurynome bears to Zeus (907–911, th65).
+
   - id: th75
     work: theogony
     passage: "947–949"
@@ -1591,7 +1977,11 @@ passages:
       - text: "And he charged Hermes the guide, the Slayer of Argus, to put in her a shameless mind and a deceitful nature"
         page: 63
     names: [Hephaestus, Athene, Aphrodite, Hermes]
-    note: "\"He\" is \"the father of men and gods\" of the sentence before (59)."
+    note: >-
+      "He" is "the father of men and gods" of the sentence before (59). The
+      nearest lines that name Zeus: before, "Zeus who gathers the clouds said
+      to him in anger" (53, wd5); after, "And they obeyed the lord Zeus the
+      son of Cronos" (69, wd7).
 
   - id: wd7
     work: works-and-days
@@ -1691,6 +2081,27 @@ passages:
       - text: "bringing mischief to mortals silently ; for wise Zeus took away speech from them. So is there no way to escape the will of Zeus"
         page: 65
     names: [wise Zeus, Zeus]
+
+  - id: wd10a
+    work: works-and-days
+    passage: "109–111"
+    volume: hesiod-hymns
+    pages: [67]
+    topics: [other]
+    says: >-
+      The first race of mortal men, made by the gods who dwell on Olympus,
+      lived in the time of Cronos, when he was reigning in heaven.
+    quotes:
+      - text: "First of all the deathless gods who dwell on"
+        page: 67
+      - text: "lived in the time of Cronos when he was reigning in heaven"
+        page: 67
+    names: [Cronos]
+    note: >-
+      Zeus is not named. Kept as a line on the time before Zeus: Cronos
+      "reigning in heaven". The stored text is damaged between the quotes
+      ("Olympus made a sa race of mortal men who" for "a golden race"); the
+      race is "the golden race" at 129 (same scan page).
 
   - id: wd11
     work: works-and-days
@@ -1877,6 +2288,10 @@ passages:
       - text: "with lying slander, she sits beside her father, Zeus the son of Cronos, and tells him of men’s wicked heart, until the people pay for the mad folly of their princes"
         page: 79
     names: [Zeus, Zeus the son of Cronos, Justice]
+    note: >-
+      The relation stands in the first line (256). The Theogony has "Diké
+      (Justice)" among the daughters whom Themis bears to Zeus (901–906,
+      th64). For Zeus himself giving right to men see 276–281 (wd21).
 
   - id: wd20
     work: works-and-days
