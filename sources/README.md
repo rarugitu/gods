@@ -194,7 +194,9 @@ Found when the library was built; details and evidence in `FETCH-METHOD.md`.
 - `odyssey-1`: printed pages 309 and 310 are not in the scan (the English of *Odyssey* 9.76–104 and the Greek of 9.105–131).
 - `juengere-edda`: printed pages 246 and 247 are in the scan twice (scan pages 253–254 and 255–256). A quote from them can be found on two scan pages.
 - `iliad-1`: the leaf with printed pages 1 and 2 stands before the contents (scan page 12 is page 2).
-- `metamorphoses-1`, `metamorphoses-2`, `plutarch-1`: the scan is a later reprint than `SOURCES.md` states (1951, 1958, 1959). The manifest's `printing` repeats `SOURCES.md`, not the title page.
+- `plutarch-1`: the scan is a later reprint than `SOURCES.md` states (1959). The manifest's `printing` repeats `SOURCES.md`, not the title page. (`metamorphoses-1` and `metamorphoses-2` were such scans, of 1951 and 1958, until 2026-12-23; they are now the 1929 printings that `SOURCES.md` names.)
+- `metamorphoses-1`, `metamorphoses-2`: the blank backs at the ends of the books (scan pages 78, 142, 196, 256, 306, 360, 424 of volume 1; 72, 128, 188, 236, 308, 372, 438 of volume 2) hold lines of noise, read from the print that shows through the paper. In volume 2 a reader's pencilled glosses stand between the Latin lines of scan pages 310 and 312.
+- `bulfinch`: the notice of the Internet Archive on scan page 4 was misread by the recognition and is not removed (four lines); scan page 501 holds noise from a pasted slip. Both pages are outside the work. (Until 2026-12-23 the scan was a third edition without a year on its title page; it is now the edition of 1855.)
 - `hesiod-hymns`, `odyssey-2`: the Greek pages have no usable text.
 - The three *Heimskringla* volumes: chapter titles are printed in the margin and stand in the text out of place or cut.
 - Smith's *Dictionary*: the running head of the right column stands in the middle of the page text, between the two columns.

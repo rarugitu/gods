@@ -82,7 +82,7 @@ Scans opened on 2026-12-23. "Printing" is what the title page of that scan says.
 | 8 | *Aeneid* | [vol. 1](https://archive.org/details/virgilwithenglis01virg), [vol. 2](https://archive.org/details/virgil0002hrus) | 1930 reprints of 1916 and 1918 |
 | 9 | *Eneida* | [Polona](https://polona.pl/preview/cee76fec-c93a-45f2-9acd-32f41f3bab19) | 1809 |
 | 10 | *Fasti* | [vol. 1, text and translation](https://archive.org/details/fastiofovid0001jame) | 1929 |
-| 11 | *Metamorphoses* | [vol. 1](https://archive.org/details/metamorphoses01oviduoft), [vol. 2](https://archive.org/details/metamorphoseswit02oviduoft) | Second edition, 1921; 1939 reprint of the 1916 text |
+| 11 | *Metamorphoses* | [vol. 1](https://archive.org/details/ovidmetamorphose0000fran_c8d7), [vol. 2](https://archive.org/details/ovidmetamorphose0000fran_s4p5) | 1929 reprint of the second edition of 1921; 1929 reprint of the 1916 text |
 | 12 | *Przemiany* | Polona: [books 1–5](https://polona.pl/preview/fc4b7fed-751d-40d6-9929-72f4461191d7), [books 6–10](https://polona.pl/preview/d3bf3de8-09e1-4c7c-ab02-4e81c6c62c5b), [books 11–15](https://polona.pl/preview/26bd5a2f-ff61-41c9-9c38-b4dbf823df28) | 1825, 1826, 1826 |
 | 13 | Livy | [vol. 1](https://archive.org/details/livy01livy) | 1967 reprint of the 1919 text |
 | 14 | Plutarch | [vol. 1](https://archive.org/details/plutarchslives01plutuoft) | Preface dated 1914; printing year not stated |
@@ -92,7 +92,7 @@ Scans opened on 2026-12-23. "Printing" is what the title page of that scan says.
 | 18 | Saxo | [Internet Archive](https://archive.org/details/firstninebooksof00saxouoft) | 1894 |
 | 19 | *Heimskringla* | [vol. 1](https://archive.org/details/heimskringlaorch00snor), [vol. 2](https://archive.org/details/heimskringlaorch02snor), [vol. 3](https://archive.org/details/heimskringlaorch03snor) | 1844 |
 | 21 | Smith's *Dictionary* | [vol. 1](https://archive.org/details/dictionaryofgre01smituoft), [vol. 2](https://archive.org/details/dictionaryofgree02smituoft), [vol. 3](https://archive.org/details/dictionaryofgree03smituoft) | 1870 printing |
-| 22 | *The Age of Fable* | [Internet Archive](https://archive.org/details/ageoffableorstor00bulf_0) | 1855, third edition |
+| 22 | *The Age of Fable* | [Internet Archive](https://archive.org/details/ageoffableorstor00bulfiala) | 1855 |
 | 24 | Hyginus | [Internet Archive](https://archive.org/details/hyginifabulaeed01hygigoog) | 1872 |
 | 25 | *Die jüngere Edda* | [Internet Archive](https://archive.org/details/diejungereeddamitdemsogeneckel) | 1925 |
 
