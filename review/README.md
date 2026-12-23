@@ -1,0 +1,185 @@
+# Review sheets
+
+A review sheet is a page file turned into a Markdown document that the owner
+reads on GitHub to approve the page. The sheets here are written by
+`tools/content/review-sheet.ts`. They are generated: do not edit one by hand,
+the next run overwrites it.
+
+A sheet is a report. The tool writes to no content file and records no
+approval. **Only the owner approves** (see [Approval](#approval)).
+
+## The two kinds of sheet
+
+**Claim review**, in the default language (English). The owner checks every
+statement against the quoted passages.
+
+- At the top: the state of the page in each language, the counts (statements,
+  verdicts, flags, exempt sentences, quotes found) and the fingerprint of the
+  text.
+- Then **Needs your attention**: everything that is not plainly in order,
+  the most serious first, each with a link to its entry. That is every claim
+  the checker did not find supported, every stale verdict, every flag, every
+  quote that is not on the cited scan page, every claim that rests only on our
+  own translation, every citation without a quoted passage and every exempt
+  sentence.
+- Then the page in the order of the page template: names, domains, symbols,
+  relatives, summary, main myths, variants, the pantheon's sections, the state
+  of the template, the image and the glossary entries that the page is the
+  first to need.
+- For each statement: its id, the sentence as the reader will see it, each
+  citation as the site prints it, the rank and group of the source, the quoted
+  passage word for word, a link to the scan page, the result of looking the
+  quote up in the stored text of the scan again, and the checker's verdict.
+- At the end: how the page is approved, with the fingerprint an approval would
+  record, and a legend.
+
+**Language review**, in every other language (Polish). The owner checks
+language and name forms only; the claims were approved in English.
+
+- At the top: whether the English text is approved (it must be, first), the
+  number of sentences and of missing texts, and the notes of the language
+  check.
+- Name forms and titles in both languages, then every sentence in a table with
+  the English text on the left and the translation on the right. A missing
+  translation is shown as a gap.
+- The citations as both pages print them, the quotes the page shows (the
+  stored form beside the shown form, the differing words in bold; our own
+  translations marked) and the image's texts in both languages.
+
+A sheet is written in English, whatever language it reviews.
+
+## Files
+
+The sheets mirror the content folder:
+
+| Content file | Sheet |
+|---|---|
+| `content/gods/<pantheon>/<id>.yaml` | `gods/<pantheon>/<id>.<lang>.md` |
+| `content/pages/<id>.yaml` | `pages/<id>.<lang>.md` |
+| `content/glossary/<id>.yaml` | `glossary/<id>.<lang>.md`, only when no page's sheet carries the entry |
+| `content/images/<id>.yaml` | `images/<id>.<lang>.md`, only when no page shows the image |
+
+A glossary entry is reviewed on the sheet of the page that first needs it: the
+page named in the entry's approval, or else the first page that links to it and
+is not yet approved. An image is reviewed on the sheet of the page that shows
+it. Each keeps a file and a fingerprint of its own; the page's sheet lists them
+all in its approval table.
+
+## Making the sheets
+
+```
+node tools/content/review-sheet.ts <file key>… [options]
+node tools/content/review-sheet.ts --all [options]
+```
+
+A file key is `<pantheon>/<id>` for a god or group page, `page:<id>`,
+`glossary:<id>` or `image:<id>`.
+
+| Option | Meaning |
+|---|---|
+| `--all` | Every god and group page and every plain page, and the glossary entries and images that no page's sheet carries |
+| `--lang <code>` | Only this language; may be given more than once. Default: every language the file is written in |
+| `--with-missing` | Also a sheet in a language the file is not written in yet; it shows every missing text as a gap |
+| `--root <dir>` | The project root (the folder that holds `content/`, `docs/SOURCES.md` and `sources/`). Default: the working directory |
+| `--out <dir>` | Where the sheets go. Default: `<root>/review` |
+| `--notice <text>` | A note for the top of every sheet |
+| `--check` | Write nothing; exit with 1 when a sheet on disk is not what this run would write |
+
+The same content gives the same sheet, byte for byte: a sheet holds no time of
+writing, only the dates that the content files hold. Exit codes: 0 done, 1 an
+unknown file key or language, unreadable content, or (with `--check`) a sheet
+out of date, 2 wrong usage.
+
+A file that fails the format check still gets a sheet. The problems stand
+first on it, and the command prints a note.
+
+## The sample
+
+`sample/` holds the sheets of the artificial test content in
+`tests/unit/fixtures/content/sample`. Its gods (Testus, Testia) and its books
+are invented: they exist in no mythology and no library, and the scan links on
+those sheets lead nowhere. Every sample sheet says so at its top. The sample
+shows what a sheet looks like on GitHub:
+
+- [`sample/gods/testian/testus.en.md`](sample/gods/testian/testus.en.md): a claim review
+- [`sample/gods/testian/testus.pl.md`](sample/gods/testian/testus.pl.md): a language review
+- [`sample/gods/testian/testia.pl.md`](sample/gods/testian/testia.pl.md): a page that is not translated yet
+
+It is written by this command, run from the repository root:
+
+```
+node tools/content/review-sheet.ts --all --with-missing --root tests/unit/fixtures/content/sample --out review/sample --notice "Artificial sample. Testus, Testia and the books quoted here are invented for the tests: they exist in no mythology and no library, and the links to scans lead nowhere."
+```
+
+A unit test (`tests/unit/review.test.ts`) fails when the sample is not what the
+tool writes today.
+
+## Approval
+
+Only the owner approves. No tool and no agent may record an approval that the
+owner did not give, and this tool cannot record one at all.
+
+1. The owner reads the sheet on GitHub. Doubtful claims also come to the owner
+   as questions in the session (PLAN, section 7); the rest is approved from the
+   sheet.
+2. The owner approves in plain words in the session, for example: "I approve
+   the English page of X."
+3. The session then records, in the content file, the date of the approval and
+   the fingerprint that the sheet shows in its approval table. A page's sheet
+   lists the page, the glossary entries it carries and its image; each gets
+   its own record.
+
+The fingerprint is computed from what a reader of the page sees in that
+language: the names, the sentences, the citations and the quotes the page shows
+(`docs/CONTENT-FORMAT.md`, section 10). So the approval belongs to that text and
+to no other. If a word of it changes afterwards, the fingerprint no longer
+matches, the approval counts as stale and the build fails until the owner
+approves again.
+
+The fingerprint does not cover what the reader does not see: a stored passage
+that the page does not show, and the scan page of a citation. A change there
+leaves the approval as it is. It makes the checker's verdict stale, and the
+sheet lists a stale verdict under "Needs your attention".
+
+To see the fingerprint of a file as it stands now:
+
+```
+node tools/content/validate.ts --fingerprint <file key> <lang>
+```
+
+English is approved first, claim by claim. Polish is approved afterwards, for
+language and name forms, from the sheet with both languages side by side.
+
+## Scan links
+
+Each cited scan page is a link that opens the scan at that page
+(`tools/lib/scan-links.ts`). Both address patterns were tried against the live
+readers on 2026-12-23, in a headless browser:
+
+- **Polona:** `https://polona.pl/item-view/<object>?page=<n>` opens the reader
+  at the scan page with index `n`, counted from 0. That is the page index of
+  the source library. Tried on the volume `odyseja` with `n` = 0, 1, 57, 60 and
+  599, and on `iliada-1` with `n` = 24: each time the reader requested exactly
+  the page image that the scan's page list gives for that index. For `n` = 57
+  the reader showed "Skan 58 z 600" and the same page as the stored text of
+  scan page 57. The address `https://polona.pl/preview/<object>?page=<n>` also
+  moves to the page, but opens the overview and not the reader, so the sheets
+  use `item-view`. No fallback is needed.
+- **Internet Archive:** `https://archive.org/details/<item>/page/n<k>/mode/1up`
+  opens the reader at the `k`-th leaf that is part of the book, counted from 0.
+  This is not the leaf number, which is the page index of the source library:
+  a scan may begin with a colour card that the reader leaves out. `k` is the
+  position of the page in the volume's stored text. Tried on the volume
+  `poetic-edda`: its page with index 21 is at position 20, and `n20` opened the
+  page whose text the library stores under index 21. The link therefore needs
+  the volume's list of pages; the tool reads it from the library when the
+  sheet is made.
+
+When a link cannot be made exactly (a volume that is not in the library, a page
+the volume does not hold), the sheet says so and gives the link to the scan as
+a whole, or no link. It never makes up an address.
+
+Volumes are read from `sources/library` at the time a sheet is made. A scan
+without recognised text is not in the library; the tool then takes its address
+from `sources/fetch-plan.json`, and a quote from such a scan is marked as
+placed from the page image, not checked against a text.
