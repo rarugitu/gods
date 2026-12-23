@@ -52,7 +52,7 @@ export function loadSiteContent(settings: BuildSettings): ContentModel {
     if (stale.length > 0) {
       const lines = stale.map(
         (item) =>
-          `${item.sourceFile}: the text in "${item.lang}" has changed since its approval`,
+          `${item.sourceFile}: the text in "${item.lang}", or the evidence of its citations, has changed since its approval`,
       );
       throw new ContentError(
         `The public build stops: ${stale.length} approval${stale.length === 1 ? " no longer matches" : "s no longer match"} the text. ` +

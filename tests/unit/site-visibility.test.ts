@@ -281,7 +281,7 @@ test("a stale approval is found, and stops the public build only", () => {
     assert.throws(() => loadSiteContent(settings(state, root)), {
       name: "ContentError",
       message:
-        /The public build stops: 1 approval no longer matches the text\.[^]*content\/gods\/testian\/sample-sisters\.yaml: the text in "en" has changed since its approval/,
+        /The public build stops: 1 approval no longer matches the text\.[^]*content\/gods\/testian\/sample-sisters\.yaml: the text in "en", or the evidence of its citations, has changed since its approval/,
     });
   }
   // The preview shows the page, with its banner.
