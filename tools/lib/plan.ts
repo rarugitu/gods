@@ -72,9 +72,14 @@ function stringList(value: unknown): value is string[] {
 }
 
 /** Checks the shape of a parsed plan. `file` is used in error messages. */
-export function parsePlan(value: unknown, file: string = "fetch-plan.json"): Plan {
+export function parsePlan(
+  value: unknown,
+  file: string = "fetch-plan.json",
+): Plan {
   if (!isRecord(value) || value["format"] !== PLAN_FORMAT) {
-    throw new PlanError(`${file}: expected an object with "format": ${PLAN_FORMAT}`);
+    throw new PlanError(
+      `${file}: expected an object with "format": ${PLAN_FORMAT}`,
+    );
   }
   const rows = value["rows"];
   if (!Array.isArray(rows)) {
@@ -111,7 +116,10 @@ export function parsePlan(value: unknown, file: string = "fetch-plan.json"): Pla
           throw new PlanError(`${where} (${id}): "${key}" is missing`);
         }
       }
-      if (volume["provider"] !== "archive.org" && volume["provider"] !== "polona") {
+      if (
+        volume["provider"] !== "archive.org" &&
+        volume["provider"] !== "polona"
+      ) {
         throw new PlanError(
           `${where} (${id}): "provider" must be "archive.org" or "polona"`,
         );
@@ -155,7 +163,10 @@ export function loadPlan(path: string = PLAN_PATH): Plan {
   } catch (error) {
     throw new PlanError(`${path}: cannot be read as JSON (${String(error)})`);
   }
-  return parsePlan(parsed, path === PLAN_PATH ? "sources/fetch-plan.json" : path);
+  return parsePlan(
+    parsed,
+    path === PLAN_PATH ? "sources/fetch-plan.json" : path,
+  );
 }
 
 /** Every volume of the plan, in order, with the sources of its row. */
@@ -198,7 +209,9 @@ export function checkPlan(plan: Plan, sources: SourcesFile): string[] {
     }
     const at = `plan row "${planned.row}" (SOURCES.md line ${listed.line})`;
     if (planned.row !== listed.ranks.join(", ")) {
-      problems.push(`${at}: the table's "#" cell is "${listed.ranks.join(", ")}"`);
+      problems.push(
+        `${at}: the table's "#" cell is "${listed.ranks.join(", ")}"`,
+      );
       continue;
     }
     if (planned.sources.join(",") !== listed.sourceIds.join(",")) {
@@ -229,7 +242,10 @@ export function checkPlan(plan: Plan, sources: SourcesFile): string[] {
           `${at}: volume "${volume.id}" points to ${volume.scanUrl}, the table links ${scan.url}`,
         );
       }
-      if (!planned.printing.includes(volume.printing) && !samePrinting(volume.printing, planned.printing)) {
+      if (
+        !planned.printing.includes(volume.printing) &&
+        !samePrinting(volume.printing, planned.printing)
+      ) {
         problems.push(
           `${at}: volume "${volume.id}" has printing "${volume.printing}", which is not part of the row's "${planned.printing}"`,
         );

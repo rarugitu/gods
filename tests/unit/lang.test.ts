@@ -32,11 +32,15 @@ const GREEK_NOISE =
   "Modoas Ieepinbev aovdjow Kretovaat dedte, A évvérrete, ohétepov TaTép vpvetovoar bvTe Sta Bpotol avdpes ows apatot Te haTot Te, pyntot T appntot te Aros peyddoto Exnte. péa pev yap Spider, péa dé Bpirdovta yaderres";
 
 test("the tag sets are consistent", () => {
-  for (const lang of DETECTABLE_LANGUAGES) assert.ok(LANGUAGE_TAGS.includes(lang));
+  for (const lang of DETECTABLE_LANGUAGES)
+    assert.ok(LANGUAGE_TAGS.includes(lang));
   assert.ok(LANGUAGE_TAGS.includes("und"));
   assert.ok(LANGUAGE_TAGS.includes("mixed"));
   assert.throws(() => detectLanguage(ENGLISH, []), /at least one candidate/);
-  assert.throws(() => detectLanguage(ENGLISH, ["en", "xx"]), /cannot be detected/);
+  assert.throws(
+    () => detectLanguage(ENGLISH, ["en", "xx"]),
+    /cannot be detected/,
+  );
 });
 
 test("Greek and English pages of a two-language volume are told apart", () => {
@@ -72,7 +76,10 @@ test("Polish, Latin, German and Old Norse are told apart", () => {
 
 test("a page with two languages is mixed", () => {
   assert.equal(detectLanguage(`${ENGLISH}\n${LATIN}`, ["en", "la"]), "mixed");
-  assert.equal(detectLanguage(`${GREEK}\n${ENGLISH}\n${ENGLISH}`, ["en", "grc"]), "mixed");
+  assert.equal(
+    detectLanguage(`${GREEK}\n${ENGLISH}\n${ENGLISH}`, ["en", "grc"]),
+    "mixed",
+  );
   assert.equal(detectLanguage(`${POLISH}\n${LATIN}`, ["pl", "la"]), "mixed");
 });
 
@@ -82,14 +89,23 @@ test("too little text, or no known language, is undetermined", () => {
   assert.equal(detectLanguage("THE POETIC EDDA 1923", ["en"]), "und");
   // An index of names in a two-language volume.
   assert.equal(
-    detectLanguage("Aegis, 5, 12\nAphrodite, 93, 101, 407\nApollo, 15, 79\nArtemis, 79, 435\nAthena, 13, 103", ["en", "grc"]),
+    detectLanguage(
+      "Aegis, 5, 12\nAphrodite, 93, 101, 407\nApollo, 15, 79\nArtemis, 79, 435\nAthena, 13, 103",
+      ["en", "grc"],
+    ),
     "und",
   );
 });
 
 test("a volume with one language needs no statistics", () => {
   assert.equal(detectLanguage(POLISH, ["pl"]), "pl");
-  assert.equal(detectLanguage("PIEŚŃ DWUDZIESTA TRZECIA. Odrąbał pniak oliwny spodem od korzenia.", ["pl"]), "pl");
+  assert.equal(
+    detectLanguage(
+      "PIEŚŃ DWUDZIESTA TRZECIA. Odrąbał pniak oliwny spodem od korzenia.",
+      ["pl"],
+    ),
+    "pl",
+  );
   // Greek words do not change the tag of a volume that is not Greek.
   assert.equal(detectLanguage(`${ENGLISH} ${GREEK}`, ["en"]), "en");
 });
@@ -105,7 +121,7 @@ const VIRGIL_LATIN = [
   "multa gemens casuque animum concussus amici :",
   "*' o nimium caelo et pelago confise sereno, 870",
   "",
-  "nudus in ignota, Palinure^ iacebis harena.\"",
+  'nudus in ignota, Palinure^ iacebis harena."',
 ];
 const VIRGIL_NOTE = [
   "*'^ According to Servius and Prohus,it is due to Varius and",
@@ -120,7 +136,7 @@ const VIRGIL_LATIN_LONG = [
   "obstipuit simul ipse, simul percussus Achates",
   "sensit et ipse ratem nocturnis rexit in undis,",
   "multa gemens casuque animum concussus amici :",
-  "nudus in ignota, Palinure^ iacebis harena.\"",
+  'nudus in ignota, Palinure^ iacebis harena."',
   "^^* cuncti FMR, Servius. lectis P^R, known to Servius.",
 ];
 const VIRGIL_ENGLISH = [
@@ -207,7 +223,7 @@ const ODYSSEY_NOISE = [
   "HOMER",
   "axpotatov Sé map ovdov évaTtabéos weyapoto",
   "Av 000s és. Aavpny, cavides S Eyov eb apapviar.",
-  "tiv & \"Oduceds dpalerOar avaryer Stov tbpopBov",
+  'tiv & "Oduceds dpalerOar avaryer Stov tbpopBov',
   "tois & ’Ayérews peTéerTrev, Eros TaVTETaL TLPAVTKOY",
   "Kat eltrot Naotat, Bon 8 @KicTa yévorTo;",
   "TO KE TAY’ OUTOS avip vov baTaTa ToEdTCaLTO.",
@@ -228,28 +244,64 @@ const page = (...parts: string[][]): string => parts.flat().join("\n");
 
 test("a line gets the language most of its words show", () => {
   const la = ["en", "la"];
-  assert.equal(lineLanguage("multa gemens casuque animum concussus amici :", la), "la");
-  assert.equal(lineLanguage("qualis in Eurotae ripis aut per iuga Cynthi", la), "la");
-  assert.equal(lineLanguage("swans scream among the clamorous pools. “Nay,", la), "en");
+  assert.equal(
+    lineLanguage("multa gemens casuque animum concussus amici :", la),
+    "la",
+  );
+  assert.equal(
+    lineLanguage("qualis in Eurotae ripis aut per iuga Cynthi", la),
+    "la",
+  );
+  assert.equal(
+    lineLanguage("swans scream among the clamorous pools. “Nay,", la),
+    "en",
+  );
   // Latin names in an English line do not make it Latin.
-  assert.equal(lineLanguage("Tucca that the hook closes with this verse, Virgil himself having", la), "en");
-  assert.equal(lineLanguage("Thapsus, and the Tempe of Helorus, and where Eryx lies", la), "en");
+  assert.equal(
+    lineLanguage(
+      "Tucca that the hook closes with this verse, Virgil himself having",
+      la,
+    ),
+    "en",
+  );
+  assert.equal(
+    lineLanguage("Thapsus, and the Tempe of Helorus, and where Eryx lies", la),
+    "en",
+  );
   // A critical note to the Latin text is Latin.
-  assert.equal(lineLanguage("313. quaerentur Dm?: quaeruntur J/m?: querentur (ike queruntur A,", la), "la");
+  assert.equal(
+    lineLanguage(
+      "313. quaerentur Dm?: quaeruntur J/m?: querentur (ike queruntur A,",
+      la,
+    ),
+    "la",
+  );
   // A heading, a number, a word alone: nothing.
   assert.equal(lineLanguage("VIRGIL", la), null);
   assert.equal(lineLanguage("870", la), null);
   assert.equal(lineLanguage("", la), null);
   const grc = ["en", "grc"];
-  assert.equal(lineLanguage("14 στερον δὲ ἐπινοεῖ δουρείου ἵππου κατασκευὴν", grc), "grc");
+  assert.equal(
+    lineLanguage("14 στερον δὲ ἐπινοεῖ δουρείου ἵππου κατασκευὴν", grc),
+    "grc",
+  );
   // An English line that quotes two Greek words stays English.
   assert.equal(
-    lineLanguage("have been told in the Little Iliad (Hesychius, s.v. Διομήδειος", grc),
+    lineLanguage(
+      "have been told in the Little Iliad (Hesychius, s.v. Διομήδειος",
+      grc,
+    ),
     "en",
   );
   // Greek read as Latin letters is nothing, also with a "w" in it.
-  assert.equal(lineLanguage("GXW aye’, duty TevYE eveiKw OwpnyOjvat", grc), null);
-  assert.equal(lineLanguage("axpotatov Sé map ovdov évaTtabéos weyapoto", grc), null);
+  assert.equal(
+    lineLanguage("GXW aye’, duty TevYE eveiKw OwpnyOjvat", grc),
+    null,
+  );
+  assert.equal(
+    lineLanguage("axpotatov Sé map ovdov évaTtabéos weyapoto", grc),
+    null,
+  );
 });
 
 test("line shares are counted in letters", () => {
@@ -257,21 +309,36 @@ test("line shares are counted in letters", () => {
   assert.ok(shares.letters > 250);
   assert.ok((shares.share["la"] ?? 0) > 0.4);
   assert.ok((shares.share["en"] ?? 0) > 0.3);
-  assert.deepEqual(lineShares("12\n\n870", ["en", "la"]), { letters: 0, share: {} });
+  assert.deepEqual(lineShares("12\n\n870", ["en", "la"]), {
+    letters: 0,
+    share: {},
+  });
 });
 
 test("the opening language is that of the first lines that have one", () => {
-  assert.equal(openingLanguage(page(VIRGIL_LATIN, VIRGIL_NOTE), ["en", "la"]), "la");
+  assert.equal(
+    openingLanguage(page(VIRGIL_LATIN, VIRGIL_NOTE), ["en", "la"]),
+    "la",
+  );
   assert.equal(openingLanguage(page(FASTI_ENGLISH), ["en", "la"]), "en");
-  assert.equal(openingLanguage(page(APOLLODORUS_GREEK, APOLLODORUS_NOTE), ["en", "grc"]), "grc");
+  assert.equal(
+    openingLanguage(page(APOLLODORUS_GREEK, APOLLODORUS_NOTE), ["en", "grc"]),
+    "grc",
+  );
   // Greek read as Latin letters has no language, so the note opens the page.
-  assert.equal(openingLanguage(page(ODYSSEY_NOISE, ODYSSEY_NOTE), ["en", "grc"]), "en");
+  assert.equal(
+    openingLanguage(page(ODYSSEY_NOISE, ODYSSEY_NOTE), ["en", "grc"]),
+    "en",
+  );
   assert.equal(openingLanguage("VIRGIL\n\n504", ["en", "la"]), null);
 });
 
 test("by lines: Latin and English pages of a two-language volume", () => {
   const candidates = ["en", "la"];
-  assert.equal(detectLanguageByLines(page(VIRGIL_LATIN_LONG), candidates), "la");
+  assert.equal(
+    detectLanguageByLines(page(VIRGIL_LATIN_LONG), candidates),
+    "la",
+  );
   assert.equal(detectLanguageByLines(page(VIRGIL_ENGLISH), candidates), "en");
   // The page rule calls this short Latin page with an English note English;
   // by lines it is not.
@@ -280,12 +347,17 @@ test("by lines: Latin and English pages of a two-language volume", () => {
   assert.equal(detectLanguageByLines(short, candidates), "mixed");
   // A Latin page with one note in English below it stays Latin.
   assert.equal(
-    detectLanguageByLines(page(VIRGIL_LATIN_LONG, VIRGIL_LATIN, VIRGIL_NOTE.slice(0, 1)), candidates),
+    detectLanguageByLines(
+      page(VIRGIL_LATIN_LONG, VIRGIL_LATIN, VIRGIL_NOTE.slice(0, 1)),
+      candidates,
+    ),
     "la",
   );
   // A translation page with critical notes in Latin below it is English,
   // although the notes are a real part of the page.
-  assert.ok((lineShares(page(FASTI_ENGLISH), candidates).share["la"] ?? 0) >= 0.15);
+  assert.ok(
+    (lineShares(page(FASTI_ENGLISH), candidates).share["la"] ?? 0) >= 0.15,
+  );
   assert.equal(detectLanguageByLines(page(FASTI_ENGLISH), candidates), "en");
 });
 
@@ -297,14 +369,23 @@ test("by lines: a page that opens with Greek is never English", () => {
   assert.ok((shares.share["en"] ?? 0) > 0.8);
   assert.equal(detectLanguageByLines(text, candidates), "mixed");
   // The same note without the Greek lines above it is English.
-  assert.equal(detectLanguageByLines(page(["THE LIBRARY"], APOLLODORUS_NOTE), candidates), "en");
-  assert.equal(detectLanguageByLines(page(APOLLODORUS_GREEK), candidates), "grc");
+  assert.equal(
+    detectLanguageByLines(page(["THE LIBRARY"], APOLLODORUS_NOTE), candidates),
+    "en",
+  );
+  assert.equal(
+    detectLanguageByLines(page(APOLLODORUS_GREEK), candidates),
+    "grc",
+  );
 });
 
 test("by lines: Greek read as Latin letters stays undetermined", () => {
   const candidates = ["en", "grc"];
   assert.equal(detectLanguageByLines(page(ODYSSEY_NOISE), candidates), "und");
-  assert.equal(detectLanguageByLines(page(ODYSSEY_NOISE, ODYSSEY_NOTE), candidates), "und");
+  assert.equal(
+    detectLanguageByLines(page(ODYSSEY_NOISE, ODYSSEY_NOTE), candidates),
+    "und",
+  );
 });
 
 test("by lines: short pages, single-language volumes, wrong candidates", () => {
@@ -312,5 +393,8 @@ test("by lines: short pages, single-language volumes, wrong candidates", () => {
   assert.equal(detectLanguageByLines("", ["en"]), "und");
   assert.equal(detectLanguageByLines(page(VIRGIL_LATIN_LONG), ["en"]), "en");
   assert.throws(() => detectLanguageByLines("x", []), /at least one candidate/);
-  assert.throws(() => detectLanguageByLines("x", ["en", "xx"]), /cannot be detected/);
+  assert.throws(
+    () => detectLanguageByLines("x", ["en", "xx"]),
+    /cannot be detected/,
+  );
 });

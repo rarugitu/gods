@@ -229,8 +229,8 @@ export function lineLanguage(
     const greek = line.match(/\p{Script=Greek}/gu)?.length ?? 0;
     if (greek * 2 >= letters && greek >= 4) return "grc";
   }
-  const words = (line.toLowerCase().match(/[\p{Script=Latin}]+/gu) ?? []).map((w) =>
-    w.normalize("NFC"),
+  const words = (line.toLowerCase().match(/[\p{Script=Latin}]+/gu) ?? []).map(
+    (w) => w.normalize("NFC"),
   );
   const signs = new Map<string, number>();
   const count = (lang: string): void => {
@@ -276,7 +276,10 @@ export interface LineShares {
   share: Record<string, number>;
 }
 
-export function lineShares(text: string, candidates: readonly string[]): LineShares {
+export function lineShares(
+  text: string,
+  candidates: readonly string[],
+): LineShares {
   let letters = 0;
   const byLanguage: Record<string, number> = {};
   for (const line of text.split("\n")) {
@@ -359,12 +362,16 @@ export function detectLanguageByLines(
   }
   const only = candidates[0];
   if (only === undefined) {
-    throw new Error("detectLanguageByLines needs at least one candidate language");
+    throw new Error(
+      "detectLanguageByLines needs at least one candidate language",
+    );
   }
   const shares = lineShares(text, candidates);
   if (shares.letters < MIN_LETTERS) return "und";
   if (candidates.length === 1) return only;
-  const present = Object.entries(shares.share).filter(([, s]) => s >= PRESENT_SHARE);
+  const present = Object.entries(shares.share).filter(
+    ([, s]) => s >= PRESENT_SHARE,
+  );
   const main = present[0];
   if (main === undefined) return "und";
   const opening = openingLanguage(text, candidates);

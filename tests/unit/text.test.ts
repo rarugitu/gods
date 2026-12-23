@@ -9,14 +9,19 @@ import {
 } from "../../tools/lib/text.ts";
 
 function found(text: string, quote: string): boolean {
-  return findInNormalised(normaliseForSearch(text), normaliseForSearch(quote)) >= 0;
+  return (
+    findInNormalised(normaliseForSearch(text), normaliseForSearch(quote)) >= 0
+  );
 }
 
 test("cleanPageText: line ends, NFC, controls, spaces", () => {
   assert.equal(cleanPageText("a\r\nb\rc"), "a\nb\nc");
   // "e" + combining acute becomes one letter; the letter itself is kept.
   assert.equal(cleanPageText("te\u0301j"), "t\u00e9j");
-  assert.equal(cleanPageText("\ufeff\n\n  one \t two\u00a0three  \n\n\nfour\f\n \n"), "one two three\n\n\nfour");
+  assert.equal(
+    cleanPageText("\ufeff\n\n  one \t two\u00a0three  \n\n\nfour\f\n \n"),
+    "one two three\n\n\nfour",
+  );
   assert.equal(cleanPageText("pochodzą\u00ad\ncych"), "pochodzą¬\ncych");
   assert.equal(cleanPageText(" \n \n"), "");
 });
@@ -27,22 +32,43 @@ test("cleanPageText never changes letters, diacritics or punctuation", () => {
 });
 
 test("normaliseForSearch: white space only counts between words", () => {
-  assert.equal(normaliseForSearch("  The  gods\n\nof   the\tnorth "), "The gods of the north");
-  assert.equal(normaliseForSearch("interes. — Tą , a nie"), "interes.-Tą,a nie");
-  assert.equal(normaliseForSearch("ich Homerowi ?— Tradycya"), normaliseForSearch("ich Homerowi? — Tradycya"));
+  assert.equal(
+    normaliseForSearch("  The  gods\n\nof   the\tnorth "),
+    "The gods of the north",
+  );
+  assert.equal(
+    normaliseForSearch("interes. — Tą , a nie"),
+    "interes.-Tą,a nie",
+  );
+  assert.equal(
+    normaliseForSearch("ich Homerowi ?— Tradycya"),
+    normaliseForSearch("ich Homerowi? — Tradycya"),
+  );
 });
 
 test("normaliseForSearch: quote marks, dashes, ligatures", () => {
-  assert.equal(normaliseForSearch("“the lord of the aegis,” he said"), '"the lord of the aegis,"he said');
-  assert.equal(normaliseForSearch("»Biada mi!« ,,tak'' ‘x’ l’été"), '"Biada mi!""tak"\'x\'l\'été');
+  assert.equal(
+    normaliseForSearch("“the lord of the aegis,” he said"),
+    '"the lord of the aegis,"he said',
+  );
+  assert.equal(
+    normaliseForSearch("»Biada mi!« ,,tak'' ‘x’ l’été"),
+    '"Biada mi!""tak"\'x\'l\'été',
+  );
   assert.equal(normaliseForSearch("a – b — c ‐ d − e"), "a-b-c-d-e");
-  assert.equal(normaliseForSearch("ﬁre and ﬂood, oﬃce, wiſe"), "fire and flood,office,wise");
+  assert.equal(
+    normaliseForSearch("ﬁre and ﬂood, oﬃce, wiſe"),
+    "fire and flood,office,wise",
+  );
 });
 
 test("normaliseForSearch: a hyphen at a line end becomes optional", () => {
   assert.equal(normaliseForSearch("al-\nmighty"), `al${OPTIONAL_HYPHEN}mighty`);
   assert.equal(normaliseForSearch("san¬\ndals"), `san${OPTIONAL_HYPHEN}dals`);
-  assert.equal(normaliseForSearch("san\u00ad \n  dals"), `san${OPTIONAL_HYPHEN}dals`);
+  assert.equal(
+    normaliseForSearch("san\u00ad \n  dals"),
+    `san${OPTIONAL_HYPHEN}dals`,
+  );
   // A dash at a line end is not a word break.
   assert.equal(normaliseForSearch("gone —\nand"), "gone-and");
   assert.equal(normaliseForSearch("gone—\nand"), "gone-and");
@@ -72,17 +98,24 @@ test("a quote is found across line breaks and line-break hyphens", () => {
 test("letters, diacritics, capitals and words must agree exactly", () => {
   const page = "Atena Zewsa córa; ta bowiem go chciała\nZmienić do niepoznania";
   assert.ok(found(page, "Zewsa córa; ta bowiem go chciała Zmienić"));
-  assert.ok(!found(page, "Zewsa cora"), "a missing diacritic is a different letter");
+  assert.ok(
+    !found(page, "Zewsa cora"),
+    "a missing diacritic is a different letter",
+  );
   assert.ok(!found(page, "zewsa córa"), "capitals count");
   assert.ok(!found(page, "Zewsa córa ta bowiem"), "punctuation counts");
-  assert.ok(!found(page, "Zewsa córa; bowiem"), "a left-out word is not a match");
+  assert.ok(
+    !found(page, "Zewsa córa; bowiem"),
+    "a left-out word is not a match",
+  );
   assert.ok(!found(page, "Zeusa córa"));
   assert.ok(found("Óðinn ok Þórr", "Óðinn ok Þórr"));
   assert.ok(!found("Óðinn ok Þórr", "Odinn ok Thorr"));
 });
 
 test("a quote starts and ends with whole words", () => {
-  const page = "the immortal gods, who are un-\nknown to mortal men; 12 gods of the well-known hill";
+  const page =
+    "the immortal gods, who are un-\nknown to mortal men; 12 gods of the well-known hill";
   assert.ok(found(page, "the immortal gods"));
   assert.ok(found(page, "mortal men"));
   // The same letters inside a longer word say something else.
@@ -101,7 +134,10 @@ test("a quote starts and ends with whole words", () => {
   assert.ok(found("«Biada mi!»", "Biada mi!"));
   // Letters with their marks are words in every script.
   assert.ok(!found("καὶ βωμὸν ἐρισθενέος", "ωμὸν ἐρισθενέος"));
-  assert.ok(!found("a\u0308b cd", "b cd"), "a combining mark belongs to its letter");
+  assert.ok(
+    !found("a\u0308b cd", "b cd"),
+    "a combining mark belongs to its letter",
+  );
 });
 
 test("the mark for an optional hyphen cannot be written into a quote", () => {
@@ -109,8 +145,14 @@ test("the mark for an optional hyphen cannot be written into a quote", () => {
   assert.ok(!found("the immortal gods", `${OPTIONAL_HYPHEN}mortal gods`));
   assert.ok(!found("the immortal gods", `the immortal god${OPTIONAL_HYPHEN}`));
   // Handed to the pattern directly, it still opens no way round whole words.
-  assert.equal(findInNormalised("the immortal gods", `${OPTIONAL_HYPHEN}mortal gods`), -1);
-  assert.equal(findInNormalised(`im${OPTIONAL_HYPHEN}mortal gods`, "mortal gods"), -1);
+  assert.equal(
+    findInNormalised("the immortal gods", `${OPTIONAL_HYPHEN}mortal gods`),
+    -1,
+  );
+  assert.equal(
+    findInNormalised(`im${OPTIONAL_HYPHEN}mortal gods`, "mortal gods"),
+    -1,
+  );
 });
 
 test("a quote that is a pattern character is matched literally", () => {

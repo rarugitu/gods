@@ -25,7 +25,8 @@ interface Block {
 
 /** Part of the smaller block's height that the two blocks share. */
 function verticalOverlap(a: Block, b: Block): number {
-  const shared = Math.min(a.top + a.height, b.top + b.height) - Math.max(a.top, b.top);
+  const shared =
+    Math.min(a.top + a.height, b.top + b.height) - Math.max(a.top, b.top);
   const smaller = Math.min(a.height, b.height);
   return smaller <= 0 ? 0 : shared / smaller;
 }
@@ -73,12 +74,18 @@ export function readingOrder<T extends Block>(blocks: readonly T[]): T[] {
     Math.abs(centre(a) - centre(b)) < Math.min(a.height, b.height) / 2;
   const byCentre = blocks
     .map((block, position) => ({ block, position }))
-    .sort((a, b) => centre(a.block) - centre(b.block) || a.position - b.position);
+    .sort(
+      (a, b) => centre(a.block) - centre(b.block) || a.position - b.position,
+    );
   const rows: { block: T; position: number }[][] = [];
   for (const item of byCentre) {
     const row = rows[rows.length - 1];
     const first = row?.[0];
-    if (row !== undefined && first !== undefined && sameLine(first.block, item.block)) {
+    if (
+      row !== undefined &&
+      first !== undefined &&
+      sameLine(first.block, item.block)
+    ) {
       row.push(item);
     } else {
       rows.push([item]);
@@ -158,7 +165,8 @@ export function altoToText(xml: string): AltoPage {
           state.line = null;
         }
       } else if (state.line !== null && tag.kind !== "close") {
-        if (tag.name === "String") state.line.push(tag.attributes["CONTENT"] ?? "");
+        if (tag.name === "String")
+          state.line.push(tag.attributes["CONTENT"] ?? "");
         else if (tag.name === "SP") state.line.push(" ");
         else if (tag.name === "HYP") state.line.push(SOFT_BREAK);
       }

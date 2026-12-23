@@ -60,7 +60,11 @@ const ATTRIBUTE_PATTERN = /([A-Za-z_][\w:.-]*)\s*=\s*(?:"([^"]*)"|'([^']*)')/g;
 export function walkXml(xml: string, handler: XmlHandler): void {
   const pattern = new RegExp(TAG_SOURCE, "g");
   let last = 0;
-  for (let match = pattern.exec(xml); match !== null; match = pattern.exec(xml)) {
+  for (
+    let match = pattern.exec(xml);
+    match !== null;
+    match = pattern.exec(xml)
+  ) {
     const index = match.index;
     if (handler.text !== undefined && index > last) {
       const between = xml.slice(last, index);
@@ -70,7 +74,11 @@ export function walkXml(xml: string, handler: XmlHandler): void {
     const inner = match[1] ?? "";
     if (inner.startsWith("?") || inner.startsWith("!")) continue;
     if (inner.startsWith("/")) {
-      handler.tag({ kind: "close", name: inner.slice(1).trim(), attributes: {} });
+      handler.tag({
+        kind: "close",
+        name: inner.slice(1).trim(),
+        attributes: {},
+      });
       continue;
     }
     const empty = inner.endsWith("/");
@@ -86,6 +94,10 @@ export function walkXml(xml: string, handler: XmlHandler): void {
         attributes[key] = decodeEntities(attribute[2] ?? attribute[3] ?? "");
       }
     }
-    handler.tag({ kind: empty ? "empty" : "open", name: nameMatch[0], attributes });
+    handler.tag({
+      kind: empty ? "empty" : "open",
+      name: nameMatch[0],
+      attributes,
+    });
   }
 }

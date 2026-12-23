@@ -74,9 +74,14 @@ const USAGE =
 
 class UsageError extends Error {}
 
-function wholeNumber(text: string | undefined, name: string, fallback: number): number {
+function wholeNumber(
+  text: string | undefined,
+  name: string,
+  fallback: number,
+): number {
   if (text === undefined) return fallback;
-  if (!/^[0-9]+$/.test(text)) throw new UsageError(`${name} needs a whole number`);
+  if (!/^[0-9]+$/.test(text))
+    throw new UsageError(`${name} needs a whole number`);
   return Number(text);
 }
 
@@ -96,7 +101,8 @@ function runVerify(filledOnly: boolean): number {
   const result = verifyNameMap();
   const byStatus = new Map<string, Map<CoverageStatus, number>>();
   for (const row of result.coverage) {
-    const counts = byStatus.get(row.source) ?? new Map<CoverageStatus, number>();
+    const counts =
+      byStatus.get(row.source) ?? new Map<CoverageStatus, number>();
     counts.set(row.status, (counts.get(row.status) ?? 0) + 1);
     byStatus.set(row.source, counts);
   }
@@ -110,7 +116,9 @@ function runVerify(filledOnly: boolean): number {
   for (const todo of result.pending) console.error(`to do: ${todo}`);
   for (const error of faults) console.error(`error: ${error}`);
   if (result.errors.length === 0) {
-    console.log(`The name map verifies (${result.warnings.length} warning(s)).`);
+    console.log(
+      `The name map verifies (${result.warnings.length} warning(s)).`,
+    );
     return 0;
   }
   console.log(
@@ -133,7 +141,9 @@ function sourcesOrAll(ids: string[]): string[] {
       throw new NamesError([`unknown source ID "${id}"`]);
     }
     if (!map.sources.has(id)) {
-      throw new NamesError([`source "${id}" has no map file in sources/names/`]);
+      throw new NamesError([
+        `source "${id}" has no map file in sources/names/`,
+      ]);
     }
   }
   return ids.length > 0 ? ids : [...map.sources.keys()];
@@ -183,7 +193,8 @@ function runCoverage(json: boolean): number {
   }
   const bySource = new Map<string, Map<CoverageStatus, string[]>>();
   for (const row of rows) {
-    const statuses = bySource.get(row.source) ?? new Map<CoverageStatus, string[]>();
+    const statuses =
+      bySource.get(row.source) ?? new Map<CoverageStatus, string[]>();
     statuses.set(row.status, [...(statuses.get(row.status) ?? []), row.god]);
     bySource.set(row.source, statuses);
   }
@@ -217,11 +228,15 @@ function runCandidates(
     min: wholeNumber(options.min, "--min", 2),
     unmappedOnly: options.unmapped === true,
     anyCase: options["any-case"] === true,
-    ...(options.grep === undefined ? {} : { pattern: new RegExp(options.grep, "u") }),
+    ...(options.grep === undefined
+      ? {}
+      : { pattern: new RegExp(options.grep, "u") }),
     ...langsOption(options.lang),
   });
   const limit = wholeNumber(options.limit, "--limit", groups.length);
-  console.log("# stem: occurrences (not at the start of a line) — forms, the mapped ones with their god");
+  console.log(
+    "# stem: occurrences (not at the start of a line) — forms, the mapped ones with their god",
+  );
   for (const group of groups.slice(0, limit)) {
     const words = group.words
       .map(
@@ -252,7 +267,9 @@ function runGrep(
   try {
     regexp = new RegExp(pattern, options["ignore-case"] === true ? "ui" : "u");
   } catch (error) {
-    throw new UsageError(`the pattern is not a regular expression: ${String(error)}`);
+    throw new UsageError(
+      `the pattern is not a regular expression: ${String(error)}`,
+    );
   }
   const joined = options.joined === true;
   const matches = grepSource(source, regexp, {
@@ -264,7 +281,8 @@ function runGrep(
   console.log(`${matches.length} ${joined ? "place(s)" : "line(s)"}`);
   for (const match of matches.slice(0, limit)) {
     const where = `${match.volume} p. ${match.page} l. ${match.line}`;
-    if (match.text.includes("\n")) console.log(`${where}\n${indent(match.text)}`);
+    if (match.text.includes("\n"))
+      console.log(`${where}\n${indent(match.text)}`);
     else console.log(`${where}: ${match.text}`);
   }
   return matches.length > 0 ? 0 : 1;
@@ -296,7 +314,9 @@ function runSample(
     `${god} in ${source}: ${hits.length} of ${of} ${options.doubtful === true ? "hits to read" : "sure hits"}, seed ${seed}`,
   );
   for (const hit of hits) {
-    console.log(`\n${place(hit)}  ${hit.matched.replace(/\s+/g, " ")}  [${hit.form}${hit.flags.length > 0 ? `; ${hit.flags.join(", ")}` : ""}]`);
+    console.log(
+      `\n${place(hit)}  ${hit.matched.replace(/\s+/g, " ")}  [${hit.form}${hit.flags.length > 0 ? `; ${hit.flags.join(", ")}` : ""}]`,
+    );
     console.log(indent(hit.context));
   }
   return 0;
@@ -308,7 +328,8 @@ function runPage(
   options: { source?: string; exact?: boolean; lang?: string },
 ): number {
   const page = wholeNumber(pageText, "page", -1);
-  if (page < 0) throw new UsageError("page <volume> <page> needs a scan page index");
+  if (page < 0)
+    throw new UsageError("page <volume> <page> needs a scan page index");
   const find = {
     ...(options.source === undefined ? {} : { sources: [options.source] }),
     ocr: options.exact !== true,
@@ -330,9 +351,13 @@ function cell(text: string): string {
 
 function runReport(source: string): number {
   sourcesOrAll([source]);
-  const sourceMap = loadNameMap({ mapSources: [source] }).sources.get(source) as SourceMap;
+  const sourceMap = loadNameMap({ mapSources: [source] }).sources.get(
+    source,
+  ) as SourceMap;
   const rows = stats(source);
-  console.log("| God | Forms (hits) | Hits: sure / to read | Verification | Notes |");
+  console.log(
+    "| God | Forms (hits) | Hits: sure / to read | Verification | Notes |",
+  );
   console.log("|---|---|---|---|---|");
   for (const row of rows) {
     const entry: GodEntry = sourceMap.gods[row.god] ?? {};
@@ -364,7 +389,10 @@ function runReport(source: string): number {
         `sample (seed ${entry.sample.seed}): ${entry.sample.confirmed} of ${entry.sample.drawn} confirmed${entry.sample.note === undefined ? "" : ` — ${entry.sample.note}`}`,
       );
     }
-    const hits = row.status === "absent" || row.status === "todo" ? "–" : `${row.sure} / ${row.doubtful}`;
+    const hits =
+      row.status === "absent" || row.status === "todo"
+        ? "–"
+        : `${row.sure} / ${row.doubtful}`;
     console.log(
       `| ${row.god} | ${cell(forms)} | ${hits} | ${cell(checks.join("; ") || "–")} | ${cell(entry.note ?? "")} |`,
     );
@@ -407,7 +435,9 @@ function runInit(source: string, lang: string | undefined): number {
     gods,
   };
   writeFileSync(path, stableJson(file));
-  console.log(`wrote sources/names/${source}.json: ${Object.keys(gods).length} gods to do`);
+  console.log(
+    `wrote sources/names/${source}.json: ${Object.keys(gods).length} gods to do`,
+  );
   return 0;
 }
 
@@ -437,24 +467,37 @@ function main(argv: string[]): number {
   });
   const [command, first, second] = positionals;
   const need = (value: string | undefined, what: string): string => {
-    if (value === undefined) throw new UsageError(`${command ?? ""} needs ${what}`);
+    if (value === undefined)
+      throw new UsageError(`${command ?? ""} needs ${what}`);
     return value;
   };
   switch (command) {
     case "verify":
       return runVerify(values.filled === true);
     case "stats":
-      return runStats(positionals.slice(1), values.forms === true, values.json === true);
+      return runStats(
+        positionals.slice(1),
+        values.forms === true,
+        values.json === true,
+      );
     case "coverage":
       return runCoverage(values.json === true);
     case "candidates":
       return runCandidates(need(first, "a source ID"), values);
     case "grep":
-      return runGrep(need(first, "a source ID"), need(second, "a pattern"), values);
+      return runGrep(
+        need(first, "a source ID"),
+        need(second, "a pattern"),
+        values,
+      );
     case "near":
       return runNear(need(first, "a source ID"), values.lang);
     case "sample":
-      return runSample(need(first, "a god key"), need(second, "a source ID"), values);
+      return runSample(
+        need(first, "a god key"),
+        need(second, "a source ID"),
+        values,
+      );
     case "page":
       return runPage(need(first, "a volume ID"), second, values);
     case "report":
@@ -462,14 +505,21 @@ function main(argv: string[]): number {
     case "init":
       return runInit(need(first, "a source ID"), values.lang);
     default:
-      throw new UsageError(command === undefined ? "no command given" : `unknown command "${command}"`);
+      throw new UsageError(
+        command === undefined
+          ? "no command given"
+          : `unknown command "${command}"`,
+      );
   }
 }
 
 try {
   process.exitCode = main(process.argv.slice(2));
 } catch (error) {
-  if (error instanceof UsageError || (error instanceof TypeError && "code" in error)) {
+  if (
+    error instanceof UsageError ||
+    (error instanceof TypeError && "code" in error)
+  ) {
     console.error(error.message);
     console.error(USAGE);
     process.exitCode = 2;

@@ -39,7 +39,8 @@ const USAGE =
 class UsageError extends Error {}
 
 function wholeNumber(text: string, name: string): number {
-  if (!/^[0-9]+$/.test(text)) throw new UsageError(`${name} needs a whole number`);
+  if (!/^[0-9]+$/.test(text))
+    throw new UsageError(`${name} needs a whole number`);
   return Number(text);
 }
 
@@ -56,7 +57,10 @@ function printHit(hit: NameHit): void {
   console.log(
     `${hit.source} ${hit.volume} p. ${hit.page}${printed} l. ${hit.line}: ${form}${recorded} [${tags.join(", ")}]`,
   );
-  if (hit.note !== null && hit.flags.some((f) => f === "ambiguous" || f === "unsure")) {
+  if (
+    hit.note !== null &&
+    hit.flags.some((f) => f === "ambiguous" || f === "unsure")
+  ) {
     console.log(`    note: ${hit.note}`);
   }
   for (const line of hit.context.split("\n")) console.log(`    ${line}`);
@@ -83,7 +87,11 @@ function main(argv: string[]): number {
   if (god === undefined || positionals.length !== 1) {
     throw new UsageError("give one god, e.g. greek/zeus");
   }
-  if (values.only !== undefined && values.only !== "sure" && values.only !== "check") {
+  if (
+    values.only !== undefined &&
+    values.only !== "sure" &&
+    values.only !== "check"
+  ) {
     throw new UsageError('--only takes "sure" or "check"');
   }
   if (values.page !== undefined && values.volume?.length !== 1) {
@@ -91,17 +99,22 @@ function main(argv: string[]): number {
   }
   const options: FindOptions = {
     ocr: values.exact !== true,
-    contextLines: values.context === undefined ? 1 : wholeNumber(values.context, "--context"),
+    contextLines:
+      values.context === undefined
+        ? 1
+        : wholeNumber(values.context, "--context"),
   };
   if (values.source !== undefined) options.sources = values.source;
   if (values.volume !== undefined) options.volumes = values.volume;
-  if (values.page !== undefined) options.page = wholeNumber(values.page, "--page");
+  if (values.page !== undefined)
+    options.page = wholeNumber(values.page, "--page");
   if (values.lang !== undefined) {
     options.langs = values.lang === "all" ? "all" : values.lang.split(",");
   }
 
   let hits = findGod(god, options);
-  if (values.content !== undefined) hits = hits.filter((h) => h.content === values.content);
+  if (values.content !== undefined)
+    hits = hits.filter((h) => h.content === values.content);
   if (values.only !== undefined) {
     hits = hits.filter((h) => isDoubtful(h) === (values.only === "check"));
   }
@@ -115,14 +128,21 @@ function main(argv: string[]): number {
   );
   const sure = hits.filter((h) => !isDoubtful(h));
   const check = hits.filter((h) => isDoubtful(h));
-  console.log(`${god}: ${hits.length} hits (${sure.length} sure, ${check.length} to read)`);
+  console.log(
+    `${god}: ${hits.length} hits (${sure.length} sure, ${check.length} to read)`,
+  );
   for (const sourceMap of map.sources.values()) {
-    if (options.sources !== undefined && !options.sources.includes(sourceMap.source)) continue;
+    if (
+      options.sources !== undefined &&
+      !options.sources.includes(sourceMap.source)
+    )
+      continue;
     const entry = sourceMap.gods[god];
     const own = hits.filter((h) => h.source === sourceMap.source);
     let state = `${own.length} hits`;
     if (entry === undefined) state = "does not cover this god";
-    else if (entry.absent === true) state = "recorded as absent from this source";
+    else if (entry.absent === true)
+      state = "recorded as absent from this source";
     else if (entry.todo === true) state = "not searched yet (to do)";
     else if (entry.see !== undefined) {
       state += ` (forms shared with ${entry.see}: the same name serves both gods here)`;
@@ -142,7 +162,10 @@ function main(argv: string[]): number {
 try {
   process.exitCode = main(process.argv.slice(2));
 } catch (error) {
-  if (error instanceof UsageError || (error instanceof TypeError && "code" in error)) {
+  if (
+    error instanceof UsageError ||
+    (error instanceof TypeError && "code" in error)
+  ) {
     console.error(error.message);
     console.error(USAGE);
     process.exitCode = 2;

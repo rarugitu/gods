@@ -101,7 +101,10 @@ test("rankOf gives the rank and rejects an unknown ID", () => {
   assert.equal(rankOf("hesiod"), 1);
   assert.equal(rankOf("poetic-edda"), 15);
   assert.equal(rankOf("juengere-edda"), 25);
-  assert.ok(rankOf("iliad") < rankOf("iliada"), "English Iliad outranks the Polish one");
+  assert.ok(
+    rankOf("iliad") < rankOf("iliada"),
+    "English Iliad outranks the Polish one",
+  );
   assert.throws(() => rankOf("zeus"), /unknown source ID "zeus"/);
   assert.equal(sourceById("zeus"), undefined);
 });
@@ -170,10 +173,19 @@ test("a duplicate ID fails with both line numbers", () => {
 });
 
 test("a badly formed ID fails", () => {
-  failsWith(GOOD.replace("`beta-2`", "`Beta_2`"), /fixture\.md:8: badly formed ID/);
-  failsWith(GOOD.replace("`beta-2`", "beta-2"), /fixture\.md:8: badly formed ID/);
+  failsWith(
+    GOOD.replace("`beta-2`", "`Beta_2`"),
+    /fixture\.md:8: badly formed ID/,
+  );
+  failsWith(
+    GOOD.replace("`beta-2`", "beta-2"),
+    /fixture\.md:8: badly formed ID/,
+  );
   failsWith(GOOD.replace("`beta-2`", "``"), /fixture\.md:8: badly formed ID/);
-  failsWith(GOOD.replace("`beta-2`", "`beta--2`"), /fixture\.md:8: badly formed ID/);
+  failsWith(
+    GOOD.replace("`beta-2`", "`beta--2`"),
+    /fixture\.md:8: badly formed ID/,
+  );
 });
 
 test("a malformed row fails with its line number", () => {
@@ -199,7 +211,10 @@ test("ranks must run 1, 2, 3 in row order", () => {
     GOOD.replace("| 3 | `gamma`", "| 4 | `gamma`"),
     /fixture\.md:9: the "#" cell is "4", expected 3/,
   );
-  failsWith(GOOD.replace("| 2 | `beta-2`", "| two | `beta-2`"), /fixture\.md:8/);
+  failsWith(
+    GOOD.replace("| 2 | `beta-2`", "| two | `beta-2`"),
+    /fixture\.md:8/,
+  );
 });
 
 test("a missing ID column or table fails", () => {
@@ -207,7 +222,10 @@ test("a missing ID column or table fails", () => {
     GOOD.replace("| # | ID | Group |", "| # | Key | Group |"),
     /fixture\.md:5: the table has no "ID" column/,
   );
-  failsWith(GOOD.replace("## Ranked list", "## Ranking"), /heading "## Ranked list" not found/);
+  failsWith(
+    GOOD.replace("## Ranked list", "## Ranking"),
+    /heading "## Ranked list" not found/,
+  );
   failsWith(
     GOOD.replace("|---|---|---|---|---|---|---|---|\n", ""),
     /fixture\.md:6: malformed delimiter row/,
@@ -215,24 +233,41 @@ test("a missing ID column or table fails", () => {
 });
 
 test('"Where to read" rejects unknown ranks, unknown hosts and repeats', () => {
-  failsWith(GOOD.replace("| 1, 3 | First", "| 1, 9 | First"), /fixture\.md:17: rank 9 is not in the ranked list/);
-  failsWith(GOOD.replace("| 2 | Second | Polona", "| 3 | Second | Polona"), /fixture\.md:18: rank 3 already has a row on line 17/);
   failsWith(
-    GOOD.replace("https://archive.org/details/first00work", "https://example.org/book"),
+    GOOD.replace("| 1, 3 | First", "| 1, 9 | First"),
+    /fixture\.md:17: rank 9 is not in the ranked list/,
+  );
+  failsWith(
+    GOOD.replace("| 2 | Second | Polona", "| 3 | Second | Polona"),
+    /fixture\.md:18: rank 3 already has a row on line 17/,
+  );
+  failsWith(
+    GOOD.replace(
+      "https://archive.org/details/first00work",
+      "https://example.org/book",
+    ),
     /fixture\.md:17: scan link "https:\/\/example\.org\/book" is not/,
   );
   failsWith(
-    GOOD.replace("1dc46930-dec0-4b7d-a5a2-723744a654e0", "062eb9ac-f91c-4482-8b56-dec602eee69b"),
+    GOOD.replace(
+      "1dc46930-dec0-4b7d-a5a2-723744a654e0",
+      "062eb9ac-f91c-4482-8b56-dec602eee69b",
+    ),
     /fixture\.md:18: scan .* is already listed on line 18/,
   );
   failsWith(
-    GOOD.replace("[Internet Archive](https://archive.org/details/first00work)", "none"),
+    GOOD.replace(
+      "[Internet Archive](https://archive.org/details/first00work)",
+      "none",
+    ),
     /fixture\.md:17: the "Scan" cell has no link/,
   );
 });
 
 test("list.ts prints every rank and fails on an unknown ID", () => {
-  const tool = fileURLToPath(new URL("../../tools/sources/list.ts", import.meta.url));
+  const tool = fileURLToPath(
+    new URL("../../tools/sources/list.ts", import.meta.url),
+  );
   const list = spawnSync(process.execPath, [tool], { encoding: "utf8" });
   assert.equal(list.status, 0, list.stderr);
   const lines = list.stdout.trim().split("\n");
@@ -240,9 +275,13 @@ test("list.ts prints every rank and fails on an unknown ID", () => {
   EXPECTED_IDS.forEach((id, i) => {
     assert.match(lines[i] ?? "", new RegExp(`^ ?${i + 1}  ${id} `));
   });
-  const good = spawnSync(process.execPath, [tool, "--check", "hesiod", "saxo"], {
-    encoding: "utf8",
-  });
+  const good = spawnSync(
+    process.execPath,
+    [tool, "--check", "hesiod", "saxo"],
+    {
+      encoding: "utf8",
+    },
+  );
   assert.equal(good.status, 0, good.stderr);
   assert.match(good.stdout, /saxo: rank 18/);
   const bad = spawnSync(process.execPath, [tool, "--check", "hesiod", "zeus"], {

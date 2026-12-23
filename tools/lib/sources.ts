@@ -84,7 +84,11 @@ interface Table {
 /** Splits one Markdown table row into trimmed cells. `\|` is a literal bar. */
 function splitRow(text: string, line: number, file: string): string[] {
   const trimmed = text.trim();
-  if (!trimmed.startsWith("|") || !trimmed.endsWith("|") || trimmed.length < 2) {
+  if (
+    !trimmed.startsWith("|") ||
+    !trimmed.endsWith("|") ||
+    trimmed.length < 2
+  ) {
     throw new SourcesError(
       `${file}:${line}: malformed table row: it must start and end with "|"`,
     );
@@ -268,9 +272,8 @@ function parseScanLinks(markdown: string, at: string): ScanLink[] {
   for (const match of markdown.matchAll(pattern)) {
     const label = match[1] ?? "";
     const url = match[2] ?? "";
-    const archiveId = /^https:\/\/archive\.org\/details\/([A-Za-z0-9._-]+)$/.exec(
-      url,
-    )?.[1];
+    const archiveId =
+      /^https:\/\/archive\.org\/details\/([A-Za-z0-9._-]+)$/.exec(url)?.[1];
     const polonaId =
       /^https:\/\/polona\.pl\/preview\/([0-9a-f]{8}(?:-[0-9a-f]{4}){3}-[0-9a-f]{12})$/.exec(
         url,

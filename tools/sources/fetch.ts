@@ -91,7 +91,10 @@ function parseJson(body: Buffer, url: string): unknown {
   }
 }
 
-async function fetchPolona(plan: PlanVolume, today: string): Promise<AssembledVolume> {
+async function fetchPolona(
+  plan: PlanVolume,
+  today: string,
+): Promise<AssembledVolume> {
   const id = plan.originId;
   const contents = await politeGet(POLONA.contents(id), { log });
   const list = polonaPageList(parseJson(contents.body, contents.url));
@@ -164,7 +167,11 @@ async function fetchArchive(
       : join(cache, id);
   mkdirSync(folder, { recursive: true });
   try {
-    const metadata = await archiveFile(folder, "metadata.json", ARCHIVE.metadata(id));
+    const metadata = await archiveFile(
+      folder,
+      "metadata.json",
+      ARCHIVE.metadata(id),
+    );
     const files = archiveFiles(
       parseJson(readFileSync(metadata.path), metadata.url),
     );
@@ -188,17 +195,26 @@ async function fetchArchive(
         parseJson(readFileSync(answer.path), answer.url),
       );
     }
-    const djvu = await archiveFile(folder, "djvu.xml", ARCHIVE.file(id, files.djvuXml));
+    const djvu = await archiveFile(
+      folder,
+      "djvu.xml",
+      ARCHIVE.file(id, files.djvuXml),
+    );
     fetched.push(djvu.url);
     const printed = archivePrintedNumbers(scandata, pageNumbers);
-    const rawPages = archivePages(readDjvuXmlFile(djvu.path), scandata, printed.numbers);
+    const rawPages = archivePages(
+      readDjvuXmlFile(djvu.path),
+      scandata,
+      printed.numbers,
+    );
     const leftOut = scandata.leaves.filter((l) => !l.access);
     // The leaf the scan's own record calls the title page ("Title" in newer
     // records, "Title Page" in older ones). It is the scanning operator's
     // mark and can be wrong: sources/FETCH-METHOD.md lists the leaves on
     // which the title pages were seen.
     const titles = scandata.leaves.filter(
-      (l) => l.access && (l.pageType === "Title" || l.pageType === "Title Page"),
+      (l) =>
+        l.access && (l.pageType === "Title" || l.pageType === "Title Page"),
     );
     return assembleVolume(
       plan,
@@ -213,11 +229,15 @@ async function fetchArchive(
           ...files.record,
           leaves: String(scandata.leaves.length),
           titleLeafInScanRecord:
-            titles.length === 0 ? "not marked" : titles.map((l) => l.leaf).join(", "),
+            titles.length === 0
+              ? "not marked"
+              : titles.map((l) => l.leaf).join(", "),
           leavesLeftOut:
             leftOut.length === 0
               ? "none"
-              : leftOut.map((l) => `${l.leaf} (${l.pageType || "no kind given"})`).join(", "),
+              : leftOut
+                  .map((l) => `${l.leaf} (${l.pageType || "no kind given"})`)
+                  .join(", "),
           printedNumbers:
             `scandata.xml ${printed.fromScandata}` +
             (printed.asRoman === 0
@@ -248,7 +268,8 @@ function store(volume: AssembledVolume, order: readonly string[]): void {
       : volume.meta;
   mkdirSync(folder, { recursive: true });
   for (const name of readdirSync(folder)) {
-    if (!(name in volume.files)) rmSync(join(folder, name), { recursive: true });
+    if (!(name in volume.files))
+      rmSync(join(folder, name), { recursive: true });
   }
   for (const [name, content] of Object.entries(volume.files)) {
     writeFileSync(join(folder, name), content, "utf8");
@@ -290,7 +311,9 @@ function printList(volumes: readonly PlanVolume[]): void {
 async function main(argv: string[]): Promise<number> {
   const cacheOption = argv.find((a) => a.startsWith("--cache="));
   const cache =
-    cacheOption === undefined ? null : resolve(cacheOption.slice("--cache=".length));
+    cacheOption === undefined
+      ? null
+      : resolve(cacheOption.slice("--cache=".length));
   // Outside: the way from the repository to the folder starts by going up.
   const toCache = cache === null ? "" : relative(REPOSITORY_ROOT, cache);
   const outside =
@@ -312,7 +335,9 @@ async function main(argv: string[]): Promise<number> {
   const plan = loadPlan();
   const problems = checkPlan(plan, loadSourcesFile());
   if (problems.length > 0) {
-    console.error("sources/fetch-plan.json does not agree with docs/SOURCES.md:");
+    console.error(
+      "sources/fetch-plan.json does not agree with docs/SOURCES.md:",
+    );
     for (const problem of problems) console.error(`  ${problem}`);
     return 1;
   }
@@ -332,14 +357,18 @@ async function main(argv: string[]): Promise<number> {
     );
     return 2;
   }
-  const chosen = flags.has("--all") ? all : all.filter((v) => names.includes(v.id));
+  const chosen = flags.has("--all")
+    ? all
+    : all.filter((v) => names.includes(v.id));
   const order = all.map((v) => v.id);
   const today = new Date().toISOString().slice(0, 10);
   const failed: string[] = [];
   const blockedHosts = new Set<string>();
   for (const volume of chosen) {
     if (volume.text === "none") {
-      console.log(`${volume.id}: no recognised text, nothing to fetch (${volume.reason ?? ""})`);
+      console.log(
+        `${volume.id}: no recognised text, nothing to fetch (${volume.reason ?? ""})`,
+      );
       continue;
     }
     if (!flags.has("--force") && isStored(volume.id)) {

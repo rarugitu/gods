@@ -81,7 +81,11 @@ export function polonaPageList(contents: unknown): PolonaPageInfo[] {
   }
   const groups: unknown[] = contents["pages"];
   const group = groups[0];
-  if (groups.length !== 1 || !isRecord(group) || !Array.isArray(group["content"])) {
+  if (
+    groups.length !== 1 ||
+    !isRecord(group) ||
+    !Array.isArray(group["content"])
+  ) {
     throw new FetchError(
       `Polona contents: expected one group of pages, found ${groups.length}`,
     );
@@ -103,7 +107,8 @@ export function polonaPageList(contents: unknown): PolonaPageInfo[] {
     return {
       fileName: text(item["fileName"]),
       printed:
-        printedNumber(label["description"]) ?? printedNumber(label["pageNumber"]),
+        printedNumber(label["description"]) ??
+        printedNumber(label["pageNumber"]),
       imageId,
       hasAlto: streams.some(
         (s) => isRecord(s) && s["streamRole"] === "OCR_ALTO",
@@ -245,12 +250,25 @@ export function archiveFiles(metadata: unknown): ArchiveFiles {
   }
   const record: Record<string, string> = {};
   const item = isRecord(metadata["metadata"]) ? metadata["metadata"] : {};
-  for (const key of ["title", "creator", "publisher", "date", "volume", "imagecount", "ocr"]) {
+  for (const key of [
+    "title",
+    "creator",
+    "publisher",
+    "date",
+    "volume",
+    "imagecount",
+    "ocr",
+  ]) {
     const value: unknown = item[key];
     const joined = Array.isArray(value) ? value.join("; ") : text(value);
     if (joined !== "") record[key] = joined;
   }
-  return { djvuXml: first, scandata, pageNumbers: pageNumbers[0] ?? null, record };
+  return {
+    djvuXml: first,
+    scandata,
+    pageNumbers: pageNumbers[0] ?? null,
+    record,
+  };
 }
 
 export interface ScandataLeaf {
@@ -283,9 +301,16 @@ export function parseScandata(xml: string): Scandata {
         if (tag.name === "page" && tag.attributes["leafNum"] !== undefined) {
           const leaf = tag.attributes["leafNum"];
           if (!/^[0-9]+$/.test(leaf)) {
-            throw new FetchError(`archive.org scandata: bad leaf number "${leaf}"`);
+            throw new FetchError(
+              `archive.org scandata: bad leaf number "${leaf}"`,
+            );
           }
-          current = { leaf: Number(leaf), pageType: "", access: true, pageNumber: null };
+          current = {
+            leaf: Number(leaf),
+            pageType: "",
+            access: true,
+            pageNumber: null,
+          };
         }
       } else if (tag.kind === "close") {
         path.pop();
@@ -307,9 +332,15 @@ export function parseScandata(xml: string): Scandata {
       const value = content.trim();
       if (current !== null && parent === "page") {
         if (name === "pageType") current.pageType = value;
-        else if (name === "addToAccessFormats") current.access = value !== "false";
-        else if (name === "pageNumber") current.pageNumber = printedNumber(value);
-      } else if (name === "leafCount" && parent === "bookData" && /^[0-9]+$/.test(value)) {
+        else if (name === "addToAccessFormats")
+          current.access = value !== "false";
+        else if (name === "pageNumber")
+          current.pageNumber = printedNumber(value);
+      } else if (
+        name === "leafCount" &&
+        parent === "bookData" &&
+        /^[0-9]+$/.test(value)
+      ) {
         leafCount = Number(value);
       }
     },
@@ -342,7 +373,9 @@ export function archivePageNumbers(json: unknown): ArchivePageNumbers {
       throw new FetchError('archive.org page numbers: a page has no "leafNum"');
     }
     const value: unknown = page["pageNumber"];
-    const printed = printedNumber(typeof value === "number" ? String(value) : value);
+    const printed = printedNumber(
+      typeof value === "number" ? String(value) : value,
+    );
     if (printed !== null) numbers.set(page["leafNum"], printed);
   }
   const confidence = json["confidence"];
@@ -398,7 +431,15 @@ export function toRoman(value: number): string {
 export function fromRoman(text: string): number | null {
   if (!/^[IVXLCDM]{1,15}$/i.test(text)) return null;
   const upper = text.toUpperCase();
-  const single: Record<string, number> = { I: 1, V: 5, X: 10, L: 50, C: 100, D: 500, M: 1000 };
+  const single: Record<string, number> = {
+    I: 1,
+    V: 5,
+    X: 10,
+    L: 50,
+    C: 100,
+    D: 500,
+    M: 1000,
+  };
   let value = 0;
   for (let i = 0; i < upper.length; i++) {
     const here = single[upper.charAt(i)] ?? 0;
@@ -542,7 +583,10 @@ export interface AssembledVolume {
 }
 
 /** Gives a page its language tag from its text and the volume's languages. */
-export type LanguageRule = (text: string, candidates: readonly string[]) => string;
+export type LanguageRule = (
+  text: string,
+  candidates: readonly string[],
+) => string;
 
 /**
  * Removes digitiser notices, tags each page with its language, and builds

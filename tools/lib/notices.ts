@@ -18,7 +18,10 @@ interface RuleResult {
 
 interface Rule {
   name: string;
-  apply(page: Page, position: { fromStart: number; fromEnd: number }): RuleResult;
+  apply(
+    page: Page,
+    position: { fromStart: number; fromEnd: number },
+  ): RuleResult;
 }
 
 function countLines(text: string): number {
@@ -80,7 +83,9 @@ const RULES: readonly Rule[] = [
     apply(page) {
       const lines = page.text.split("\n");
       const start = lines.findIndex((l) =>
-        /^[^\p{L}\p{N}]{0,3}Digiti[sz]ed\s+by\s+the\s+Internet\s+Archive\b/iu.test(l),
+        /^[^\p{L}\p{N}]{0,3}Digiti[sz]ed\s+by\s+the\s+Internet\s+Archive\b/iu.test(
+          l,
+        ),
       );
       if (start < 0) return { text: page.text, lines: 0, characters: 0 };
       let end = -1;
@@ -118,7 +123,8 @@ const RULES: readonly Rule[] = [
       const digitizedBy = /^\W*Digiti[sz]ed\s+by\s+\S+(?:\s+\S+)?\W*$/i;
       const lines = page.text.split("\n");
       const stamped = lines.some(
-        (l) => withGoogle.test(l) || originalFrom.test(l) || digitizedBy.test(l),
+        (l) =>
+          withGoogle.test(l) || originalFrom.test(l) || digitizedBy.test(l),
       );
       return dropLines(
         page.text,

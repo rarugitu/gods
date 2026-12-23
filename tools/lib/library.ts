@@ -109,7 +109,9 @@ export function serialisePages(pages: readonly Page[]): string {
 export function parsePages(content: string, file: string = TEXT_NAME): Page[] {
   if (content === "") return [];
   if (content.includes("\r")) {
-    throw new LibraryError(`${file}: carriage return found; lines end with \\n`);
+    throw new LibraryError(
+      `${file}: carriage return found; lines end with \\n`,
+    );
   }
   if (!content.endsWith("\n")) {
     throw new LibraryError(`${file}: the last line has no line break`);

@@ -24,7 +24,9 @@ function pageImageUrl(meta: VolumeMeta, index: number, width: number): string {
   ) as { imageUrl: string; pages: (string | null)[] };
   const id = images.pages[index];
   if (id === undefined || id === null) {
-    throw new Error(`${meta.id}: ${IMAGES_NAME} has no image for page ${index}`);
+    throw new Error(
+      `${meta.id}: ${IMAGES_NAME} has no image for page ${index}`,
+    );
   }
   return images.imageUrl.replace("{id}", id).replace("{width}", String(width));
 }
@@ -32,7 +34,10 @@ function pageImageUrl(meta: VolumeMeta, index: number, width: number): string {
 async function main(argv: string[]): Promise<number> {
   const widthAt = argv.indexOf("--width");
   const width = widthAt >= 0 ? Number(argv[widthAt + 1]) : 1400;
-  const rest = widthAt >= 0 ? argv.filter((_, i) => i !== widthAt && i !== widthAt + 1) : argv;
+  const rest =
+    widthAt >= 0
+      ? argv.filter((_, i) => i !== widthAt && i !== widthAt + 1)
+      : argv;
   const [volumeId, pageText, output] = rest;
   if (
     volumeId === undefined ||

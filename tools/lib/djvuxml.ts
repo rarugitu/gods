@@ -62,7 +62,8 @@ export function parseDjvuXml(xml: string): DjvuPage[] {
       switch (tag.name) {
         case "OBJECT":
           if (tag.kind === "open") {
-            if (state.page !== null) throw new DjvuXmlError("OBJECT inside OBJECT");
+            if (state.page !== null)
+              throw new DjvuXmlError("OBJECT inside OBJECT");
             state.page = { name: null, paragraphs: [] };
           } else if (tag.kind === "close" && state.page !== null) {
             closeParagraph();
@@ -121,7 +122,8 @@ export function parseDjvuXml(xml: string): DjvuPage[] {
       if (state.word !== null) state.word += text;
     },
   });
-  if (state.page !== null) throw new DjvuXmlError("the file ends inside a page");
+  if (state.page !== null)
+    throw new DjvuXmlError("the file ends inside a page");
   return pages;
 }
 
@@ -147,7 +149,9 @@ export function readDjvuXmlFile(path: string): DjvuPage[] {
       if (start < 0 || start > end) {
         throw new DjvuXmlError("an OBJECT ends that did not begin");
       }
-      pages.push(...parseDjvuXml(pending.slice(start, end + OBJECT_END.length)));
+      pages.push(
+        ...parseDjvuXml(pending.slice(start, end + OBJECT_END.length)),
+      );
       from = end + OBJECT_END.length;
     }
     pending = pending.slice(from);

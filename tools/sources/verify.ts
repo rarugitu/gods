@@ -45,7 +45,10 @@ function sameList(a: readonly string[], b: readonly string[]): boolean {
   return a.length === b.length && a.every((value, i) => value === b[i]);
 }
 
-function checkVolume(meta: VolumeMeta, planned: PlanVolume | undefined): string[] {
+function checkVolume(
+  meta: VolumeMeta,
+  planned: PlanVolume | undefined,
+): string[] {
   const problems: string[] = [];
   const at = `volume "${meta.id}"`;
   if (planned === undefined) {
@@ -90,7 +93,9 @@ function checkStoredRecord(meta: VolumeMeta, planned: PlanVolume): string[] {
     // A text that cannot be read is reported by the checksums.
   }
   const imagesPath = join(LIBRARY_ROOT, meta.id, IMAGES_NAME);
-  const images = existsSync(imagesPath) ? readFileSync(imagesPath, "utf8") : null;
+  const images = existsSync(imagesPath)
+    ? readFileSync(imagesPath, "utf8")
+    : null;
   return checkRecord(meta, planned, pages, images);
 }
 
@@ -155,7 +160,9 @@ function strayFiles(volumes: readonly VolumeMeta[]): string[] {
     if (name === MANIFEST_NAME || name.startsWith(".")) continue;
     const meta = volumes.find((v) => v.id === name);
     if (meta === undefined || !statSync(path).isDirectory()) {
-      problems.push(`sources/library/${name} is not recorded in ${MANIFEST_NAME}`);
+      problems.push(
+        `sources/library/${name} is not recorded in ${MANIFEST_NAME}`,
+      );
       continue;
     }
     for (const file of readdirSync(path)) {
@@ -201,7 +208,8 @@ function main(argv: string[]): number {
       }
       const inPlan = planned.find((v) => v.id === meta.id);
       problems.push(...checkVolume(meta, inPlan));
-      if (inPlan !== undefined) problems.push(...checkStoredRecord(meta, inPlan));
+      if (inPlan !== undefined)
+        problems.push(...checkStoredRecord(meta, inPlan));
     }
     const misplaced = firstOutOfOrder(
       volumes.map((v) => v.id),
@@ -228,7 +236,9 @@ function main(argv: string[]): number {
     }
   }
   const stored = new Set(volumes.map((v) => v.id));
-  const pending = planned.filter((v) => v.text === "recognised" && !stored.has(v.id));
+  const pending = planned.filter(
+    (v) => v.text === "recognised" && !stored.has(v.id),
+  );
   const withoutText = planned.filter((v) => v.text === "none");
   for (const volume of pending) {
     const line = `scan not in the library: ${volume.id} (${volume.scanUrl})`;
