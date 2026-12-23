@@ -252,7 +252,11 @@ class PageBuilder {
     const label =
       this.model.foreignLanguages.find((item) => item.id === form.lang)?.label[
         this.lang
-      ] ?? this.model.languages.find((item) => item.code === form.lang)?.name;
+      ] ??
+      // A language of the site: "Polish" on an English page, not "Polski".
+      (this.model.languages.some((item) => item.code === form.lang)
+        ? new Intl.DisplayNames([this.lang], { type: "language" }).of(form.lang)
+        : undefined);
     return {
       text: form.text,
       lang: form.lang,
@@ -337,7 +341,11 @@ export interface ImageView {
 export interface GodView {
   readonly name: string;
   readonly group: boolean;
-  readonly pantheon: { readonly name: string; readonly path: string | null };
+  readonly pantheon: {
+    readonly id: string;
+    readonly name: string;
+    readonly path: string | null;
+  };
   readonly original: Part<NameView>;
   readonly otherNames: Part<readonly NameView[]>;
   readonly domains: Part<readonly LabelledView[]>;
@@ -404,19 +412,16 @@ export function godView(doc: LoadedGodPage, options: ViewOptions): GodView {
   };
 
   // In the order of the page, which is the order of the notes.
-  const summary = builder.claims(doc.summary, doc.pantheon);
-
   const record = imageOf(model, doc);
   const image: Part<ImageView> =
     record === undefined
       ? { state: status.get("image") === "not-known" ? "not-known" : "missing" }
       : { state: "filled", value: imageView(builder, record) };
 
+  const summary = builder.claims(doc.summary, doc.pantheon);
+
   const original = part("original", () =>
     builder.name(doc.original as NameForm),
-  );
-  const otherNames = part("otherNames", () =>
-    (doc.otherNames ?? []).map((form) => builder.name(form)),
   );
   const domains = part("domains", () =>
     (doc.domains ?? []).map((entry) => {
@@ -434,6 +439,9 @@ export function godView(doc: LoadedGodPage, options: ViewOptions): GodView {
       label: builder.text(entry.name),
       note: builder.note(entry.cites, true),
     })),
+  );
+  const otherNames = part("otherNames", () =>
+    (doc.otherNames ?? []).map((form) => builder.name(form)),
   );
   const relatives = part("relatives", () => {
     const groups: {
@@ -507,6 +515,7 @@ export function godView(doc: LoadedGodPage, options: ViewOptions): GodView {
     name,
     group: doc.type === "group",
     pantheon: {
+      id: doc.pantheon,
       name:
         pantheon === undefined
           ? doc.pantheon

@@ -249,9 +249,9 @@ test.describe("a god page", () => {
     page,
   }) => {
     await expect(page.locator("p.lead")).toHaveText(
-      "Testus is the first of the sample gods and the keeper of the lamp of trials.[1] " +
-        "He keeps the lamp on the Mock Mountain, and his sister Testia counts the trials.[2] " +
-        "A Latin fragment calls the lamp lucerna.[3] " +
+      "Testus is the first of the sample gods and the keeper of the lamp of trials.1 " +
+        "He keeps the lamp on the Mock Mountain, and his sister Testia counts the trials.2 " +
+        "A Latin fragment calls the lamp lucerna.3 " +
         "The Mockish people knew him too: see the Mockish Testus.",
     );
   });

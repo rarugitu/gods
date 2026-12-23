@@ -8,13 +8,17 @@ import type { NameView } from "../lib/views.ts";
 interface Props {
   name: NameView;
   language: Language;
+  /** False when the name of its language is said elsewhere. */
+  showLanguage?: boolean;
 }
 
-const { name, language } = Astro.props;
+const { name, language, showLanguage = true } = Astro.props;
 ---
 
 <span class="name-form">
   <span lang={name.lang}>{name.text}</span>
-  {name.language !== undefined && <span class="muted"> ({name.language})</span>}
+  {showLanguage && name.language !== undefined && (
+    <span class="muted"> ({name.language})</span>
+  )}
   <NoteMark note={name.note} language={language} />
 </span>

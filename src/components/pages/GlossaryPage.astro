@@ -31,8 +31,9 @@ const view = glossaryView(page.entries, viewOptions(page.lang));
     <section class="entry" id={entry.id} aria-labelledby={`entry_${entry.id}`}>
       <h2 id={`entry_${entry.id}`}>
         {entry.term}
+        {entry.draft !== null && " "}
         {entry.draft !== null && (
-          <span class="draft-mark"> {texts.draft.label}</span>
+          <span class="draft-mark">{texts.draft.label}</span>
         )}
       </h2>
       <p class="muted">{[entry.kind, ...entry.pantheons].join(", ")}</p>

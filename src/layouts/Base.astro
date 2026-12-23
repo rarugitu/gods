@@ -9,10 +9,12 @@
 //
 // In the draft build every page tells search engines to leave it out, and
 // the header links to the table of drafts.
-import "../styles/global.css";
+import "../styles/base.css";
+import "@design/index.css";
 
 import { pageOfKind } from "../lib/content.ts";
 import type { PageVersion } from "../lib/content.ts";
+import { resolveDesign } from "../lib/design.ts";
 import { textsFor } from "../lib/i18n-texts.ts";
 import { absoluteUrl, build, href, localizedPath } from "../lib/site.ts";
 import type { Language } from "../lib/site.ts";
@@ -27,6 +29,8 @@ interface Props {
   versions?: readonly PageVersion[];
   /** False for pages that search engines should leave out. */
   indexed?: boolean;
+  /** The name of the page's accent colour among the design values. */
+  accent?: string;
 }
 
 const {
@@ -36,15 +40,17 @@ const {
   path,
   versions,
   indexed = true,
+  accent,
 } = Astro.props;
 const texts = textsFor(language);
 const draft = build.state === "draft";
+const design = resolveDesign(draft, process.env) ?? undefined;
 const status = pageOfKind("status", language.code);
 const isStart = path === localizedPath(language, "/");
 ---
 
 <!doctype html>
-<html lang={language.code}>
+<html lang={language.code} data-design={design} data-accent={accent}>
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />

@@ -1,0 +1,66 @@
+---
+// The artwork of a page with its label: title, creator and date, then the
+// credit, the licence and where the image is from. While no image is chosen
+// the draft preview shows a plain grey field that says so; a public build
+// never does.
+import NoteMark from "./NoteMark.astro";
+import { textsFor } from "../lib/i18n-texts.ts";
+import { build, href } from "../lib/site.ts";
+import type { Language } from "../lib/site.ts";
+import type { ImageView, Part } from "../lib/views.ts";
+
+interface Props {
+  image: Part<ImageView>;
+  language: Language;
+}
+
+const { image, language } = Astro.props;
+const texts = textsFor(language);
+---
+
+{image.state === "filled" ? (
+  <figure class="image">
+    <img src={href(image.value.src)} alt={image.value.alt} />
+    <figcaption>
+      <p>
+        <span class="image-title">{image.value.title}</span>
+        {`, ${image.value.creator}, ${image.value.date}`}
+      </p>
+      <p>{image.value.credit}</p>
+      {image.value.aiGenerated && (
+        <p>
+          <strong class="ai-label">{texts.image.aiGenerated}</strong>
+          <NoteMark note={image.value.note} language={language} />
+        </p>
+      )}
+      <p>
+        {`${texts.image.licence}: `}
+        {image.value.licence.url !== null ? (
+          <a href={image.value.licence.url}>{image.value.licence.label}</a>
+        ) : (
+          image.value.licence.label
+        )}
+      </p>
+      {image.value.origin !== null && (
+        <p>
+          <a href={image.value.origin}>{texts.image.origin}</a>
+        </p>
+      )}
+    </figcaption>
+  </figure>
+) : image.state === "not-known" ? (
+  <p class="not-known">
+    {texts.page.image}: {texts.page.notKnown}
+  </p>
+) : (
+  build.state === "draft" && (
+    <figure class="image" data-missing-part>
+      <div class="placeholder">
+        <p>{texts.draft.placeholder}</p>
+      </div>
+      <figcaption>
+        <p>{texts.draft.placeholderCaption}</p>
+      </figcaption>
+    </figure>
+  )
+)}

@@ -1,0 +1,5 @@
+/*
+ * The shared styles, in a layer: whatever a design says wins over them,
+ * however specific their selectors are.
+ */
+@import "./global.css" layer(base);

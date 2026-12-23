@@ -1,0 +1,22 @@
+---
+// The quotes of one part of a page, together, so that a design can place
+// them as one block.
+import Quote from "./Quote.astro";
+import type { Language } from "../lib/site.ts";
+import type { QuoteView } from "../lib/views.ts";
+
+interface Props {
+  quotes: readonly QuoteView[];
+  language: Language;
+}
+
+const { quotes, language } = Astro.props;
+---
+
+{quotes.length > 0 && (
+  <div class="quotes">
+    {quotes.map((quote) => (
+      <Quote quote={quote} language={language} />
+    ))}
+  </div>
+)}

@@ -8,6 +8,7 @@ import {
   loadSiteConfig,
   resolveBuild,
 } from "./tools/lib/site.ts";
+import { resolveDesign } from "./src/lib/design.ts";
 
 // The address and its prefix are set in site.config.json and nowhere else.
 const siteConfig = loadSiteConfig();
@@ -20,6 +21,10 @@ const DRAFT_ENV =
     env: process.env,
     dev: false,
   }).mode === "draft";
+
+// The styles behind "@design/": one of the two proposed designs in a draft
+// build, none in a public build (src/lib/design.ts).
+const design = resolveDesign(DRAFT_ENV, process.env) ?? "none";
 
 /**
  * Says in the log which site is being built, and names every override taken
@@ -110,5 +115,10 @@ export default defineConfig({
     inlineStylesheets: "never",
   },
   devToolbar: { enabled: false },
+  vite: {
+    resolve: {
+      alias: { "@design": join(import.meta.dirname, "src", "designs", design) },
+    },
+  },
   integrations: [buildNotice(), contentInDev()],
 });

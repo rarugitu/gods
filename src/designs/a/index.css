@@ -1,0 +1,365 @@
+/*
+ * Design A, "Catalogue": the page of a printed exhibition catalogue. One old
+ * style serif for everything, a centred title page, the artwork as a plate,
+ * and one column of text whose headings hang in the margin.
+ */
+@import "./fonts.css";
+@import "../../styles/accents.css";
+
+:root {
+  --color-page: #fcfcfb;
+  --color-surface: #f0f1ef;
+  --color-text: #1b1b1a;
+  --color-text-muted: #55564f;
+  --color-line: #85867f;
+  --color-hair: #d3d4cf;
+  --color-link: var(--accent);
+  --color-link-hover: var(--color-text);
+  --color-focus: var(--accent);
+
+  --font-heading: "EB Garamond", Georgia, "Times New Roman", serif;
+  --font-body: var(--font-heading);
+  --text-small: 1rem;
+  --text-body: 1.1875rem;
+  --text-story: 1.4375rem;
+  --text-lead: 1.375rem;
+  --text-part: 2rem;
+  --text-title: clamp(4.75rem, 3rem + 8vw, 8rem);
+  --line-body: 1.5;
+  --line-heading: 1.12;
+
+  /* The text column, and the margin its headings hang in. */
+  --measure: 37rem;
+  --margin: 11.5rem;
+  --page-width: 66rem;
+}
+
+@media (min-width: 48rem) {
+  :root {
+    --text-body: 1.25rem;
+    --text-lead: 1.5625rem;
+    --text-part: 2.375rem;
+  }
+}
+
+/* The frame. */
+.site-header {
+  border-color: var(--color-hair);
+  font-size: var(--text-small);
+}
+
+.site-name {
+  font-size: 1.5rem;
+}
+
+.draft-link a,
+.language-switch a[aria-current] {
+  font-weight: 500;
+}
+
+.site-main {
+  padding-block: var(--space-4) var(--space-6);
+}
+
+.page h2 {
+  margin-top: 0;
+  font-size: var(--text-part);
+}
+
+.page h3 {
+  font-size: var(--text-story);
+  font-weight: 500;
+}
+
+/* A long title, "Greek mythology", needs a smaller size than a name. */
+.page:not(.god) h1,
+.notice h1 {
+  font-size: clamp(3rem, 2.25rem + 3vw, 4.5rem);
+}
+
+.page > h2 {
+  margin-top: var(--space-4);
+}
+
+.note-mark a {
+  color: var(--accent);
+}
+
+/* The god page. */
+.page.god {
+  gap: var(--space-6);
+  max-width: none;
+}
+
+.god .draft-banner {
+  margin-bottom: calc(var(--space-4) - var(--space-6));
+}
+
+.god-opening {
+  gap: var(--space-5);
+  justify-items: center;
+}
+
+.god-head {
+  text-align: center;
+}
+
+.god-pantheon {
+  font-size: 1.25rem;
+  font-style: italic;
+}
+
+.god-pantheon a {
+  display: inline-block;
+  padding-block: 0.25rem;
+}
+
+.god h1 {
+  font-size: var(--text-title);
+  line-height: 1;
+  letter-spacing: -0.015em;
+}
+
+.god-original {
+  margin-top: var(--space-2);
+}
+
+.god-original [lang] {
+  font-size: 2rem;
+  line-height: 1.3;
+  color: var(--accent);
+}
+
+.god-original .muted {
+  font-style: italic;
+}
+
+/* The plate: the artwork at the size of a page, its label under it. */
+.god .image {
+  display: grid;
+  justify-items: center;
+  gap: var(--space-3);
+  width: 100%;
+}
+
+.god .image img {
+  max-height: 40rem;
+}
+
+.god .placeholder {
+  max-width: 31rem;
+}
+
+.god .image figcaption {
+  max-width: 34rem;
+  text-align: center;
+  line-height: 1.4;
+}
+
+.image-title {
+  font-style: italic;
+}
+
+.god .lead {
+  max-width: var(--measure);
+  line-height: 1.42;
+}
+
+.god .lead::first-letter {
+  float: left;
+  margin: 0.06em 0.05em 0 0;
+  font-size: 3.35em;
+  line-height: 0.78;
+  color: var(--accent);
+}
+
+/* Quotes: italic, set off by space and by a short rule. */
+.quotes {
+  gap: var(--space-4) var(--space-5);
+}
+
+.quote {
+  gap: var(--space-2);
+  padding: var(--space-3) 0 0;
+  border: 0;
+  position: relative;
+}
+
+.story .quote {
+  margin-top: var(--space-2);
+}
+
+.quote::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 3rem;
+  border-top: 1px solid var(--accent);
+}
+
+.quote blockquote {
+  font-size: 1.0625em;
+  font-style: italic;
+  line-height: 1.42;
+}
+
+.quote figcaption {
+  line-height: 1.4;
+}
+
+/* Facts: rows of a ruled table, their values run on as in an entry. */
+.god-facts {
+  gap: var(--space-5);
+}
+
+.god .facts {
+  gap: 0;
+  border-top: 1px solid var(--color-text);
+}
+
+.fact {
+  display: grid;
+  gap: 0 var(--space-4);
+  padding-block: 0.6rem;
+  border-bottom: 1px solid var(--color-hair);
+}
+
+.god .facts dt {
+  font-weight: 400;
+  font-style: italic;
+  color: var(--color-text-muted);
+}
+
+.fact-list li {
+  display: inline;
+}
+
+.fact-list li:not(:last-child)::after {
+  content: ", ";
+}
+
+.fact-list .note-mark a {
+  padding-inline: 0.12em;
+}
+
+/* Beside a name that is a link the mark needs the full size of a target. It
+   reaches over the comma that follows, which takes no click. */
+.fact-list a + .note-mark a {
+  margin-right: -1.05em;
+  padding-right: 1.2em;
+}
+
+.god-part,
+.god-relatives,
+.notes {
+  gap: var(--space-4);
+}
+
+.god-part,
+.notes {
+  padding-top: var(--space-4);
+  border-top: 1px solid var(--color-text);
+}
+
+.stories {
+  gap: var(--space-5);
+}
+
+.story,
+.prose {
+  gap: var(--space-3);
+}
+
+.variant {
+  gap: var(--space-2);
+}
+
+.variant h3 {
+  font-size: 1.25rem;
+}
+
+.variant + .variant {
+  padding-top: var(--space-3);
+  border-top: 1px solid var(--color-hair);
+}
+
+.notes {
+  font-size: 0.9375rem;
+}
+
+.notes ol {
+  padding-left: 1.75rem;
+  line-height: 1.4;
+}
+
+.notes li {
+  break-inside: avoid;
+}
+
+.notes li::marker {
+  color: var(--accent);
+  font-variant-numeric: lining-nums tabular-nums;
+}
+
+@media (min-width: 40rem) {
+  .notes {
+    font-size: var(--text-small);
+  }
+
+  .notes ol {
+    padding-left: 2.25rem;
+    columns: 21rem 2;
+    column-gap: var(--space-5);
+  }
+
+  .fact {
+    grid-template-columns: var(--margin) minmax(0, 1fr);
+    align-items: baseline;
+  }
+}
+
+@media (min-width: 60rem) {
+  .god > .quotes {
+    grid-template-columns: repeat(auto-fit, minmax(20rem, 1fr));
+  }
+
+  .god > .quotes,
+  .god-facts,
+  .god-part,
+  .god .notes {
+    width: 100%;
+    max-width: calc(var(--margin) + var(--space-5) + var(--measure));
+    margin-inline: auto;
+  }
+
+  .fact,
+  .story {
+    column-gap: var(--space-5);
+  }
+
+  .story {
+    grid-template-columns: var(--margin) minmax(0, 1fr);
+    /* The heading's first line stands level with the first line of the text. */
+    align-items: baseline;
+  }
+
+  .god-part > .prose,
+  .variants {
+    margin-left: calc(var(--margin) + var(--space-5));
+  }
+}
+
+@media print {
+  :root {
+    --text-title: 4rem;
+    --text-body: 11pt;
+    --text-small: 9pt;
+    --text-lead: 13pt;
+  }
+
+  .god .placeholder,
+  .god .image img {
+    max-height: 14cm;
+  }
+}

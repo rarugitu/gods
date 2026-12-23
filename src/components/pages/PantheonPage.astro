@@ -24,7 +24,13 @@ const list = listedPages(page.pages, options);
 const title = page.pantheon.mythology[page.lang] ?? page.pantheon.id;
 ---
 
-<Content page={page} title={title} drafts={intro?.drafts} notes={intro?.notes}>
+<Content
+  page={page}
+  title={title}
+  drafts={intro?.drafts}
+  notes={intro?.notes}
+  pantheon={page.pantheon.id}
+>
   <h1>{title}</h1>
   {intro !== null && <Blocks blocks={intro.blocks} language={language} />}
   {(list.length > 0 || build.state === "draft") && (
@@ -36,7 +42,8 @@ const title = page.pantheon.mythology[page.lang] ?? page.pantheon.id;
         <li>
           <a href={href(item.path)}>{item.name}</a>
           {item.group && <span class="muted"> ({texts.page.group})</span>}
-          {item.draft && <span class="draft-mark"> {texts.draft.label}</span>}
+          {item.draft && " "}
+          {item.draft && <span class="draft-mark">{texts.draft.label}</span>}
         </li>
       ))}
     </ul>

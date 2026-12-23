@@ -230,7 +230,7 @@ test("every cited statement has one numbered note, in the order of the page", ()
     view.notes.filter((note) => note.ourTranslation).map((note) => note.number),
     [3],
   );
-  // Names, domains, symbols and relatives are cited too.
+  // Domains, symbols, names and relatives are cited too, in this order.
   assert.ok(view.otherNames.state === "filled");
   assert.deepEqual(
     view.otherNames.value.map((name) => [
@@ -240,7 +240,7 @@ test("every cited statement has one numbered note, in the order of the page", ()
     ]),
     [
       ["Testos", "en", undefined],
-      ["Probus", "la", 4],
+      ["Probus", "la", 7],
     ],
   );
   assert.ok(view.original.state === "filled");

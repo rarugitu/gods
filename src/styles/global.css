@@ -199,3 +199,17 @@ main:focus {
   min-height: var(--target-min);
   font-weight: 600;
 }
+
+/* Paper needs no navigation. */
+@media print {
+  .skip-link,
+  .language-switch,
+  .draft-link {
+    display: none;
+  }
+
+  .site-main {
+    max-width: none;
+    padding: 0;
+  }
+}

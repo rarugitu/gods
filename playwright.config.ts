@@ -5,11 +5,16 @@
 //   preview    tests/browser/preview/*.spec.ts   the draft build of the
 //                                                fixture site in
 //                                                `dist-check/draft/`
+//   design-a, design-b   tests/browser/design/*.spec.ts   the draft build of
+//                                                the repository's own pages
+//                                                in each proposed design, in
+//                                                `dist-design/`
 //
-// Build first: `npm run build` and `node tools/check/release-switch.ts`, or
-// run everything with `npm run check`.
+// Build first: `npm run build`, `node tools/check/release-switch.ts` and
+// `npm run build:designs`, or run everything with `npm run check`.
 import { defineConfig, devices } from "@playwright/test";
 
+import { DESIGNS } from "./src/lib/design.ts";
 import { baseDirectory, loadSiteConfig } from "./tools/lib/site.ts";
 
 const PORT = 4321;
@@ -17,9 +22,17 @@ const PREVIEW_PORT = 4322;
 /** The draft build of the fixture site, made by tools/check/release-switch.ts. */
 const PREVIEW_DIRECTORY = "dist-check/draft";
 
+/** The proposed designs, each built by `npm run build:designs`. */
+const DESIGN_SITES = DESIGNS.map((design, index) => ({
+  name: `design-${design}`,
+  port: 4323 + index,
+  directory: `dist-design/${design}`,
+}));
+
 const base = baseDirectory(loadSiteConfig().base);
 const siteRoot = `http://127.0.0.1:${PORT}${base}`;
 const previewRoot = `http://127.0.0.1:${PREVIEW_PORT}${base}`;
+const rootAt = (port: number) => `http://127.0.0.1:${port}${base}`;
 
 // On GitHub the tests use the browser that Playwright installs. Where that
 // download is not possible, PW_CHROMIUM_PATH names an installed Chromium.
@@ -55,7 +68,7 @@ export default defineConfig({
   projects: [
     {
       name: "chromium",
-      testIgnore: "preview/**",
+      testIgnore: ["preview/**", "design/**"],
       // Tests open pages by paths relative to the site's root: `en/`, not `/en/`.
       use: { ...browser, baseURL: siteRoot },
     },
@@ -64,9 +77,18 @@ export default defineConfig({
       testMatch: "preview/**/*.spec.ts",
       use: { ...browser, baseURL: previewRoot },
     },
+    ...DESIGN_SITES.map(({ name, port }) => ({
+      name,
+      testMatch: "design/**/*.spec.ts",
+      use: { ...browser, baseURL: rootAt(port) },
+    })),
   ],
   webServer: [
     { ...server(PORT), url: siteRoot },
     { ...server(PREVIEW_PORT, PREVIEW_DIRECTORY), url: previewRoot },
+    ...DESIGN_SITES.map(({ port, directory }) => ({
+      ...server(port, directory),
+      url: rootAt(port),
+    })),
   ],
 });

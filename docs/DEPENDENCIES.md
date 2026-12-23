@@ -2,9 +2,9 @@
 
 Every tool and library the project uses, with the version installed and its licence. The rule is in [`CLAUDE.md`](../CLAUDE.md): a new dependency is named here, with its licence, in the same change that adds it.
 
-Last updated: 2026-12-23 (task 0.2). The versions are the ones `package-lock.json` pins; licences are read from each package's own `package.json`.
+Last updated: 2026-12-24 (task 3.2: the fonts). The versions are the ones `package-lock.json` pins; licences are read from each package's own `package.json`.
 
-Nothing in these tables is sent to a visitor's browser, except the pages, styles and small scripts that Astro builds from this repository. The built site loads nothing from other servers.
+Nothing in these tables is sent to a visitor's browser, except the pages, styles, fonts and small scripts that Astro builds from this repository. The built site loads nothing from other servers.
 
 ## Libraries used by the site and the tools
 
@@ -13,6 +13,18 @@ Nothing in these tables is sent to a visitor's browser, except the pages, styles
 | [`astro`](https://astro.build) | 7.5.3 | MIT | The site generator: builds the static pages in `dist/` from `src/`, and serves them locally (`dev`, `preview`) |
 | [`yaml`](https://eemeli.org/yaml/) | 2.9.1 | ISC | Reads the YAML files: the list of languages, the interface texts, the content files |
 | [`zod`](https://zod.dev) | 4.6.7 | MIT | Checks that data read from files has the expected shape, and says what is wrong when it does not |
+
+## Fonts
+
+Stored in `src/fonts/` with the licence of each family beside its files; not installed as packages. Origin, versions and changes: [`src/fonts/README.md`](../src/fonts/README.md). Until the owner has picked a design (gate G3), only the draft build uses them.
+
+| Font | Version | Licence | What it is for |
+|---|---|---|---|
+| [EB Garamond](https://github.com/octaviopardo/EBGaramond12) | Fontsource 5.3.1 | OFL-1.1 | Design A: everything |
+| [Noto Serif Display](https://github.com/notofonts/latin-greek-cyrillic) | Fontsource 5.3.1 | OFL-1.1 | Design B: headings and quotes |
+| [Source Sans 3](https://github.com/adobe-fonts/source-sans) | Fontsource 5.3.2 | OFL-1.1, reserved name "Source" | Design B: text |
+
+`subset-font` 2.10.0 (BSD-3-Clause) was run once to cut two of them down. It is not a dependency.
 
 ## Tools for development and checks
 
