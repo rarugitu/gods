@@ -13,7 +13,8 @@
 # data:sources-page (section 10 there). The site shows the page only then.
 #
 # In a text: *title* for the title of a work, {{tag|words}} for words in
-# another language, {diedLimit} and {publishedLimit} for the two limits.
+# another language, {diedLimit} and {publishedLimit} for the two limits. In
+# Polish a no-break space stands between a value and "r.".
 
 writtenIn: en
 
@@ -51,16 +52,16 @@ intro:
     text:
       - en: >-
           Everything we use from them is in the public domain in both the
-          European Union and the United States. For the EU this means that
-          everyone whose text we use died in {diedLimit} or earlier; for the US,
-          that the edition was published in {publishedLimit} or earlier. Each
+          European Union and the United States. We keep to these limits: for the
+          EU, everyone whose text we use died in {diedLimit} or earlier; for the
+          US, the edition was published in {publishedLimit} or earlier. Each
           entry says how its own edition meets these conditions.
         pl: >-
           Wszystko, co z nich bierzemy, należy do domeny publicznej zarówno
-          w Unii Europejskiej, jak i w Stanach Zjednoczonych. W Unii oznacza to,
-          że każda osoba, z której tekstu korzystamy, zmarła najpóźniej
-          w {diedLimit} r., a w USA – że wydanie ukazało się najpóźniej
-          w {publishedLimit} r. Przy każdej pozycji podajemy, jak jej wydanie
+          w Unii Europejskiej, jak i w Stanach Zjednoczonych. Trzymamy się tych
+          granic: w Unii każda osoba, z której tekstu korzystamy, zmarła
+          najpóźniej w {diedLimit} r., a w USA wydanie ukazało się najpóźniej
+          w {publishedLimit} r. Przy każdej pozycji podajemy, jak jej wydanie
           spełnia te warunki.
 
 notes:
@@ -126,8 +127,8 @@ basis:
       EU: nobody whose text we use died after {died} (limit: {diedLimit}). US:
       published no later than {published} (limit: {publishedLimit}).
     pl: >-
-      UE: wszyscy, z których tekstu korzystamy, zmarli najpóźniej w {died} r.
-      (granica: {diedLimit}). USA: wydano najpóźniej w {published} r. (granica:
+      UE: wszyscy, z których tekstu korzystamy, zmarli najpóźniej w {died} r.
+      (granica: {diedLimit}). USA: wydano najpóźniej w {published} r. (granica:
       {publishedLimit}).
   # Sources whose row does not say all of it.
   own:
@@ -153,7 +154,7 @@ basis:
         1849 (limit: {publishedLimit}).
       pl: >-
         UE: W. Smith zmarł w 1893 r. Pozostali autorzy pisali przed 1850 r.,
-        więc żaden nie mógł umrzeć po {diedLimit} r. USA: wydano najpóźniej
+        więc żaden nie mógł umrzeć po {diedLimit} r. USA: wydano najpóźniej
         w 1849 r. (granica: {publishedLimit}).
     originals:
       en: We use only editions that pass the same rule.
