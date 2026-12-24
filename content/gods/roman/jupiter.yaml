@@ -1152,14 +1152,15 @@ myths:
           fingerprint: sha256:180073afd1adfbc4
       - id: shield-7
         text:
-          en: At sunrise he thunders three times, and a shield falls from the sky.
+          en: "At sunrise he thunders three times, and the promised pledge falls from the sky: a shield."
         cites:
           - source: fasti
-            passage: 3.367–374
+            passage: 3.365–374
             volume: fasti-1
             pages:
               - 177
             quotes:
+              - text: The time has come to receive the promised boon; fulfil thy promise, Jupiter.
               - text: the sun had already lifted his full orb above the
               - text: Thrice did the god thunder from a cloudless sky, thrice did he hurl his bolts.
                 shown:
@@ -1169,7 +1170,7 @@ myths:
         check:
           verdict: supported
           date: 2026-12-24
-          fingerprint: sha256:b79d6d254f92296d
+          fingerprint: sha256:97f0ed6b6479c9f3
   - id: shared
     title:
       en: Shared myths
@@ -1232,11 +1233,12 @@ myths:
             is told on the page of [[greek/zeus|Zeus]].
         cites:
           - source: fasti
-            passage: 3.841–842
+            passage: 3.837–842
             volume: fasti-1
             pages:
               - 209
             quotes:
+              - text: the small shrine of Minerva Capta
               - text:
                   she is said to have leaped forth motherless with her shield from the crown of her father’s
                   head
@@ -1249,10 +1251,9 @@ myths:
               - text: is said to have wielded the thunderbolts of Jupiter, her father
               - text: the Romans easily identified her with the Greek Athena
         check:
-          verdict: partly
-          note: "The cited lines of Ovid say “she is said to have leaped forth motherless … from the crown of her father’s head” and do not say who “she” is: Minerva is named four lines earlier, at 3.837 (“the small shrine of Minerva Capta”), outside the citation. Smith names Minerva and her father Jupiter, but does not mention the birth from the head."
+          verdict: supported
           date: 2026-12-24
-          fingerprint: sha256:3d01c33430922074
+          fingerprint: sha256:304f461f44ba998e
         flags:
           - note: "Guide, section 5, rule 4 (“the source itself reports hearsay: keep the hedge and name the source”): Ovid says that Minerva “is said to have leaped forth”, and says it in a question about the meaning of her name Capta. “Ovid tells how” makes a plain story of it."
             by: checker
@@ -1266,7 +1267,7 @@ variants:
     claims:
       - id: v-ides-1
         text:
-          en: "Ovid himself names two offerings: the ewe-lamb for every month, and a ram for January."
+          en: "Ovid names two offerings: the ewe-lamb for every month, and a ram for January."
         cites:
           - source: fasti
             passage: 1.55–61
@@ -1299,7 +1300,7 @@ variants:
         check:
           verdict: supported
           date: 2026-12-24
-          fingerprint: sha256:9edd1075e66f5061
+          fingerprint: sha256:34f6c334ce128397
         flags:
           - note: "“Ovid himself” is unclear: the sentence this differs from (festivals-1) does not name Ovid. Guide, section 7, rule 5: when two passages of the same work disagree, both are cited and the sentence says so. The reader should learn that Ovid names a ewe-lamb for the Ides of every month in one place and a gelded ram for the Ides of January in another."
             by: checker
