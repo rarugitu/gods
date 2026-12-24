@@ -3,6 +3,7 @@ pantheon: norse
 type: god
 name:
   en: Skadi
+  pl: Skadi
 original:
   text: Skaði
   lang: non
@@ -46,6 +47,7 @@ symbols:
   - id: skis
     name:
       en: skis
+      pl: narty
     cites:
       - source: prose-edda
         work: gylfe
@@ -62,6 +64,7 @@ symbols:
   - id: bow
     name:
       en: bow
+      pl: łuk
     cites:
       - source: prose-edda
         work: gylfe
@@ -80,6 +83,7 @@ relatives:
     kind: parent
     name:
       en: Thjazi
+      pl: Thjazi
     cites:
       - source: poetic-edda
         work: hyndluljoth
@@ -105,6 +109,7 @@ relatives:
     kind: consort
     name:
       en: Njord
+      pl: Njord
     ref: njord
     cites:
       - source: poetic-edda
@@ -131,6 +136,7 @@ relatives:
     kind: consort
     name:
       en: Odin
+      pl: Odyn
     ref: odin
     variant: v-odin
     cites:
@@ -152,6 +158,7 @@ relatives:
     kind: child
     name:
       en: Saeming
+      pl: Saeming
     variant: v-odin
     cites:
       - source: heimskringla
@@ -173,6 +180,7 @@ summary:
   - id: s1
     text:
       en: Skadi is the daughter of the giant Thjazi and the wife of the god [[njord|Njord]].
+      pl: "Skadi jest córką olbrzyma Thjaziego i żoną boga [[njord|Njorda]]."
     cites:
       - source: poetic-edda
         work: hyndluljoth
@@ -197,6 +205,7 @@ summary:
   - id: s2
     text:
       en: She is called the ski-goddess, and she hunts wild animals with her bow.
+      pl: "Zwana boginią nart, poluje z łukiem na dzikie zwierzęta."
     cites:
       - source: prose-edda
         work: gylfe
@@ -213,6 +222,7 @@ summary:
   - id: s3
     text:
       en: When the gods have killed her father, they let her choose a husband among them as amends.
+      pl: "W zadośćuczynieniu za zabicie ojca bogowie pozwalają Skadi wybrać sobie spośród nich męża."
     cites:
       - source: prose-edda
         work: brage
@@ -235,6 +245,7 @@ summary:
   - id: s4
     text:
       en: She goes back from Njord's home by the sea to live in the mountains, as her father did.
+      pl: "Z domu Njorda nad morzem wraca w góry, by mieszkać tam jak dawniej jej ojciec."
     cites:
       - source: prose-edda
         work: gylfe
@@ -255,6 +266,7 @@ summary:
   - id: s5
     text:
       en: After the gods have bound [[loki|Loki]], she fastens a poisonous snake above his face.
+      pl: "Gdy bogowie związali [[loki|Lokiego]], Skadi zawiesza nad jego twarzą jadowitego węża."
     cites:
       - source: poetic-edda
         work: lokasenna
@@ -282,10 +294,12 @@ myths:
   - id: amends
     title:
       en: Amends for her father
+      pl: Zadośćuczynienie za ojca
     claims:
       - id: amends-1
         text:
           en: The gods have killed the giant Thjazi, Skadi's father, who had carried off the goddess [[idun|Idun]].
+          pl: "Bogowie zabili olbrzyma Thjaziego, ojca Skadi, który porwał boginię [[idun|Idun]]."
         cites:
           - source: prose-edda
             work: brage
@@ -317,6 +331,7 @@ myths:
       - id: amends-2
         text:
           en: She puts on her helmet, her coat of mail and all her war gear, and goes to [[glossary:asgard|Asgard]] to avenge him.
+          pl: "Skadi wkłada hełm, kolczugę i cały swój rynsztunek bojowy i udaje się do [[glossary:asgard|Asgardu]], by pomścić ojca."
         cites:
           - source: prose-edda
             work: brage
@@ -333,6 +348,7 @@ myths:
       - id: amends-3
         text:
           en: "The gods offer her amends: she may choose a husband among them, but she may see only their feet."
+          pl: "Bogowie proponują jej zadośćuczynienie: może wybrać spośród nich męża, ale wolno jej zobaczyć tylko ich stopy."
         cites:
           - source: prose-edda
             work: brage
@@ -349,6 +365,7 @@ myths:
       - id: amends-4
         text:
           en: She chooses a wonderfully beautiful pair and speaks of the god [[baldr|Baldr]], but the feet are those of [[njord|Njord]].
+          pl: "Skadi wybiera niezwykle piękną parę stóp i mówi o bogu [[baldr|Baldurze]], ale są to stopy [[njord|Njorda]]."
         cites:
           - source: prose-edda
             work: brage
@@ -362,6 +379,9 @@ myths:
                 shown:
                   en:
                     text: This one I choose! On Balder there are few blemishes.
+                  pl:
+                    text: Tego wybieram! Baldur ma niewiele skaz.
+                    ours: true
               - text: But it was Njord, from Noatun.
         check:
           verdict: supported
@@ -376,6 +396,7 @@ myths:
       - id: amends-5
         text:
           en: The gods must also make her laugh, which she believes they cannot do.
+          pl: "Bogowie muszą ją też rozśmieszyć, a ona uważa, że tego nie potrafią."
         cites:
           - source: prose-edda
             work: brage
@@ -393,6 +414,7 @@ myths:
       - id: amends-6
         text:
           en: "[[loki|Loki]] ties himself to a goat's beard with a string, and the two pull each other about and shriek."
+          pl: "[[loki|Loki]] przywiązuje się sznurkiem do brody kozła, a potem obaj ciągną się nawzajem to w jedną, to w drugą stronę i wrzeszczą."
         cites:
           - source: prose-edda
             work: brage
@@ -409,6 +431,7 @@ myths:
       - id: amends-7
         text:
           en: Then he lets himself fall on Skadi's knees, and she laughs.
+          pl: "Następnie Loki pozwala sobie upaść i ląduje na kolanach Skadi, a ona się śmieje."
         cites:
           - source: prose-edda
             work: brage
@@ -425,6 +448,7 @@ myths:
       - id: amends-8
         text:
           en: In the *Poetic Edda*, [[thor|Thor]] boasts that he killed Thjazi and threw his eyes up into the sky.
+          pl: "W *Eddzie poetyckiej* [[thor|Thor]] przechwala się, że zabił Thjaziego i cisnął jego oczy w niebo."
         cites:
           - source: poetic-edda
             work: harbarthsljoth
@@ -449,10 +473,12 @@ myths:
   - id: marriage
     title:
       en: The mountains and the sea
+      pl: Góry i morze
     claims:
       - id: marriage-1
         text:
           en: Skadi wishes to live where her father lived, at Thrymheim in the mountains.
+          pl: "Skadi chce mieszkać tam, gdzie mieszkał jej ojciec, w Thrymheimie w górach."
         cites:
           - source: prose-edda
             work: gylfe
@@ -469,6 +495,7 @@ myths:
       - id: marriage-2
         text:
           en: Njord, however, prefers to be near the sea.
+          pl: "Njord woli jednak być blisko morza."
         cites:
           - source: prose-edda
             work: gylfe
@@ -485,6 +512,7 @@ myths:
       - id: marriage-3
         text:
           en: They agree to spend nine nights at Thrymheim and then some nights at Noatun, Njord's home.
+          pl: "Umawiają się, że spędzą dziewięć nocy w Thrymheimie, a potem kilka nocy w Noatun, w domu Njorda."
         cites:
           - source: prose-edda
             work: gylfe
@@ -507,6 +535,7 @@ myths:
       - id: marriage-4
         text:
           en: Back at Noatun, Njord sings that he is weary of the mountains and that the howling of the wolves sounded ill.
+          pl: "Po powrocie do Noatun Njord śpiewa, że znużyły go góry i że wycie wilków źle brzmiało."
         cites:
           - source: prose-edda
             work: gylfe
@@ -523,6 +552,12 @@ myths:
                       The howl of the wolves
                       Methought sounded ill
                       To the song of the swans.
+                  pl:
+                    text: |-
+                      Wycie wilków
+                      Brzmiało mi źle
+                      Przy śpiewie łabędzi.
+                    ours: true
         check:
           verdict: supported
           date: 2026-12-24
@@ -530,6 +565,7 @@ myths:
       - id: marriage-5
         text:
           en: Skadi sings that she could not sleep by the sea because the seabirds screamed.
+          pl: "Skadi śpiewa, że nad morzem nie mogła spać, bo morskie ptaki krzyczały."
         cites:
           - source: prose-edda
             work: gylfe
@@ -546,6 +582,12 @@ myths:
                       Sleep I could not
                       On my sea-strand couch,
                       For the scream of the sea-fowl.
+                  pl:
+                    text: |-
+                      Nie mogłam spać
+                      Na posłaniu nad brzegiem morza,
+                      Bo krzyczały morskie ptaki.
+                    ours: true
         check:
           verdict: supported
           date: 2026-12-24
@@ -553,6 +595,7 @@ myths:
       - id: marriage-6
         text:
           en: She goes up into the mountains and lives at Thrymheim, in her father's old home.
+          pl: "Odchodzi w góry i mieszka w Thrymheimie, w dawnym domu swojego ojca."
         cites:
           - source: poetic-edda
             work: grimnismol
@@ -581,6 +624,7 @@ myths:
       - id: marriage-7
         text:
           en: She often goes on skis with her bow and shoots wild animals, and she is called the ski-goddess.
+          pl: "Często wyrusza na nartach z łukiem i strzela do dzikich zwierząt, a nazywa się ją boginią nart."
         cites:
           - source: prose-edda
             work: gylfe
@@ -597,10 +641,12 @@ myths:
   - id: loki
     title:
       en: Skadi and Loki
+      pl: Skadi i Loki
     claims:
       - id: loki-1
         text:
           en: Skadi and Njord are among the guests at the feast of the sea god Aegir, where [[loki|Loki]] insults the gods.
+          pl: "Skadi i Njord są wśród gości na uczcie Aegira, boga morza, na której [[loki|Loki]] obraża bogów."
         cites:
           - source: poetic-edda
             work: lokasenna
@@ -630,6 +676,7 @@ myths:
       - id: loki-2
         text:
           en: Skadi tells him that he will not be free for long, for the gods will bind him on the rocks.
+          pl: "Skadi mówi Lokiemu, że nie pozostanie długo na wolności, bo bogowie zwiążą go na skałach."
         cites:
           - source: poetic-edda
             work: lokasenna
@@ -646,6 +693,7 @@ myths:
       - id: loki-3
         text:
           en: Loki answers that he was first and last at the deadly fight in which her father Thjazi was caught.
+          pl: "Loki odpowiada, że był pierwszy i ostatni w śmiertelnej walce, w której schwytano jej ojca, Thjaziego."
         cites:
           - source: poetic-edda
             work: lokasenna
@@ -670,6 +718,7 @@ myths:
       - id: loki-4
         text:
           en: If that is so, says Skadi, cold counsel for him will always come from her home and her fields.
+          pl: "Jeśli tak było, mówi Skadi, to z jej domu i pól zawsze będzie przychodzić do niego zimna rada."
         cites:
           - source: poetic-edda
             work: lokasenna
@@ -686,6 +735,7 @@ myths:
       - id: loki-5
         text:
           en: After the gods have bound Loki, she fastens a poisonous snake above him, so that the poison drips on his face.
+          pl: "Gdy bogowie związali Lokiego, Skadi zawiesza nad nim jadowitego węża, tak że jad kapie Lokiemu na twarz."
         cites:
           - source: poetic-edda
             work: lokasenna
@@ -714,10 +764,12 @@ variants:
     of: amends-8
     title:
       en: Odin and the eyes
+      pl: Odyn i oczy
     claims:
       - id: v-eyes-1
         text:
           en: In the *Prose Edda*, it is [[odin|Odin]] who throws Thjazi's eyes into the sky, and he makes two stars of them.
+          pl: "W *Eddzie prozaicznej* to [[odin|Odyn]] ciska oczy Thjaziego w niebo i robi z nich dwie gwiazdy."
         cites:
           - source: prose-edda
             work: brage
@@ -739,10 +791,12 @@ variants:
     of: marriage-6
     title:
       en: The wife of Odin
+      pl: Żona Odyna
     claims:
       - id: v-odin-1
         text:
           en: In the *Heimskringla*, Skadi will not live with Njord and later marries Odin, who rules in Sweden.
+          pl: "W *Heimskringli* Skadi nie chce mieszkać z Njordem i później wychodzi za Odyna, który rządzi w Szwecji."
         cites:
           - source: heimskringla
             work: ynglinga-saga
@@ -761,6 +815,7 @@ variants:
       - id: v-odin-2
         text:
           en: They have many sons, one of whom is called Saeming.
+          pl: "Mają wielu synów, a jeden z nich nosi imię Saeming."
         cites:
           - source: heimskringla
             work: ynglinga-saga
@@ -782,6 +837,12 @@ variants:
             date: 2026-12-24
             status: resolved
             answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
+flags:
+  - note: "Names and words new with this page. Recommended: Thjazi (Thjaziego), like Loki; Saeming (Saeminga); Thrymheim (Thrymheimu, „w Thrymheimie”), like Jotunheim; „bogini nart” for the ski-goddess; „zadośćuczynienie” for the amends."
+    by: translator
+    lang: pl
+    date: 2026-12-25
+    status: open
 checked:
   en:
     date: 2026-12-24

@@ -3,6 +3,7 @@ pantheon: norse
 type: god
 name:
   en: Njord
+  pl: Njord
 original:
   text: Njǫrðr
   lang: non
@@ -70,6 +71,7 @@ relatives:
     kind: consort
     name:
       en: Njord's sister
+      pl: siostra Njorda
     cites:
       - source: poetic-edda
         work: lokasenna
@@ -96,6 +98,7 @@ relatives:
     kind: consort
     name:
       en: Skadi
+      pl: Skadi
     ref: skadi
     cites:
       - source: poetic-edda
@@ -122,6 +125,7 @@ relatives:
     kind: child
     name:
       en: Freyr
+      pl: Frejr
     ref: freyr
     cites:
       - source: poetic-edda
@@ -149,6 +153,7 @@ relatives:
     kind: child
     name:
       en: Freyja
+      pl: Freja
     ref: freyja
     cites:
       - source: poetic-edda
@@ -177,6 +182,7 @@ summary:
   - id: s1
     text:
       en: Njord is the god who rules the course of the wind and calms the fury of the sea.
+      pl: "Njord to bóg, który kieruje biegiem wiatru i uspokaja wzburzone morze."
     cites:
       - source: prose-edda
         work: gylfe
@@ -194,6 +200,7 @@ summary:
   - id: s2
     text:
       en: He comes from the [[glossary:aesir-and-vanir|Vanir]], who give him to the other gods as a hostage.
+      pl: "Wywodzi się z [[glossary:aesir-and-vanir|Wanów]], którzy oddają go innym bogom jako zakładnika."
     cites:
       - source: poetic-edda
         work: vafthruthnismol
@@ -221,6 +228,7 @@ summary:
   - id: s3
     text:
       en: He is the father of [[freyr|Freyr]] and [[freyja|Freyja]].
+      pl: "Jest ojcem [[freyr|Frejra]] i [[freyja|Frei]]."
     cites:
       - source: poetic-edda
         work: grimnismol
@@ -245,6 +253,7 @@ summary:
   - id: s4
     text:
       en: He prefers to live near the sea, but his wife [[skadi|Skadi]] goes back to her father's home in the mountains.
+      pl: "Njord woli mieszkać nad morzem, ale jego żona [[skadi|Skadi]] wraca w góry, do domu swojego ojca."
     cites:
       - source: prose-edda
         work: gylfe
@@ -265,6 +274,7 @@ summary:
   - id: s5
     text:
       en: The *Heimskringla* tells of him as a ruler of the Swedes after the death of [[odin|Odin]].
+      pl: "*Heimskringla* opowiada o nim jako o władcy Szwedów po śmierci [[odin|Odyna]]."
     cites:
       - source: heimskringla
         work: ynglinga-saga
@@ -283,10 +293,12 @@ myths:
   - id: hostage
     title:
       en: The war and the hostages
+      pl: Wojna i zakładnicy
     claims:
       - id: war-1
         text:
           en: The first war in the world is between the gods and the [[glossary:aesir-and-vanir|Vanir]].
+          pl: "Pierwszą wojnę na świecie toczą bogowie z [[glossary:aesir-and-vanir|Wanami]]."
         cites:
           - source: poetic-edda
             work: voluspo
@@ -309,6 +321,7 @@ myths:
       - id: war-2
         text:
           en: The wall around the gods is broken, and they hold a council on whether to pay tribute.
+          pl: "Mur wokół bogów zostaje przełamany, a oni naradzają się, czy płacić daninę."
         cites:
           - source: poetic-edda
             work: voluspo
@@ -326,6 +339,7 @@ myths:
       - id: war-3
         text:
           en: In the *Prose Edda*, the two sides make peace, and both spit into a jar as a sign of it.
+          pl: "W *Eddzie prozaicznej* obie strony zawierają pokój i na znak tego plują do dzbana."
         cites:
           - source: prose-edda
             work: brage
@@ -343,6 +357,7 @@ myths:
       - id: war-4
         text:
           en: From this the gods shape Kvasir, a man so wise that he can answer every question.
+          pl: "Z tej śliny bogowie tworzą Kwasira, człowieka tak mądrego, że potrafi odpowiedzieć na każde pytanie."
         cites:
           - source: prose-edda
             work: brage
@@ -365,6 +380,7 @@ myths:
       - id: war-5
         text:
           en: "The Vanir give the gods a hostage: Njord, who has grown up in Vanaheim, the home of the Vanir."
+          pl: "Wanowie oddają bogom jako zakładnika Njorda, który wychował się w Wanaheimie, siedzibie Wanów."
         cites:
           - source: poetic-edda
             work: vafthruthnismol
@@ -398,6 +414,7 @@ myths:
       - id: war-6
         text:
           en: In return the Vanir receive the god Honir.
+          pl: "W zamian Wanowie otrzymują boga Honira."
         cites:
           - source: prose-edda
             work: gylfe
@@ -416,6 +433,7 @@ myths:
       - id: war-7
         text:
           en: In the *Poetic Edda*, the giant Vafthrudnir says that Njord will go home to the Vanir when the world ends.
+          pl: "W *Eddzie poetyckiej* olbrzym Wafthrudnir mówi, że gdy nadejdzie koniec świata, Njord wróci do domu, do Wanów."
         cites:
           - source: poetic-edda
             work: vafthruthnismol
@@ -471,10 +489,12 @@ myths:
   - id: noatun
     title:
       en: The lord of Noatun
+      pl: Pan Noatun
     claims:
       - id: noatun-1
         text:
           en: Njord lives in Noatun, which is in heaven.
+          pl: "Njord mieszka w niebie, w Noatun."
         cites:
           - source: poetic-edda
             work: grimnismol
@@ -499,6 +519,7 @@ myths:
       - id: noatun-2
         text:
           en: One poem of the *Poetic Edda* calls him a ruler without sin, who sits there in a high timbered temple.
+          pl: "Jedna z pieśni *Eddy poetyckiej* nazywa go władcą bez grzechu, który zasiada tam w wysokiej świątyni z drewna."
         cites:
           - source: poetic-edda
             work: grimnismol
@@ -515,6 +536,7 @@ myths:
       - id: noatun-3
         text:
           en: Bellows, the translator of the *Poetic Edda*, explains the name Noatun as "Ships'-Haven".
+          pl: "Bellows, tłumacz *Eddy poetyckiej*, objaśnia nazwę Noatun jako „przystań statków”."
         cites:
           - source: edition-notes
             work: poetic-edda
@@ -537,6 +559,7 @@ myths:
       - id: noatun-4
         text:
           en: Njord rules the course of the wind, and he calms the fury of the sea and of fire.
+          pl: "Njord kieruje biegiem wiatru oraz uspokaja wzburzone morze i szalejący ogień."
         cites:
           - source: prose-edda
             work: gylfe
@@ -554,6 +577,7 @@ myths:
       - id: noatun-5
         text:
           en: The *Prose Edda* says that seafarers and fishermen call on him.
+          pl: "*Edda prozaiczna* mówi, że wzywają go żeglarze i rybacy."
         cites:
           - source: prose-edda
             work: gylfe
@@ -571,6 +595,7 @@ myths:
       - id: noatun-6
         text:
           en: He is so rich that he can give land and wealth to those who ask him for them.
+          pl: "Njord jest tak bogaty, że może dać ziemię i majątek tym, którzy go o to proszą."
         cites:
           - source: prose-edda
             work: gylfe
@@ -588,6 +613,7 @@ myths:
       - id: noatun-7
         text:
           en: His wife [[skadi|Skadi]] sings that she could not sleep by the sea because the seabirds screamed.
+          pl: "Żona Njorda, [[skadi|Skadi]], śpiewa, że nad morzem nie mogła spać, bo morskie ptaki krzyczały."
         cites:
           - source: prose-edda
             work: gylfe
@@ -608,10 +634,12 @@ myths:
   - id: children
     title:
       en: The father of Freyr and Freyja
+      pl: Ojciec Frejra i Frei
     claims:
       - id: kin-1
         text:
           en: When [[loki|Loki]] insults [[freyja|Freyja]] in the hall of the sea god Aegir, her father Njord defends her.
+          pl: "Gdy [[loki|Loki]] obraża [[freyja|Freję]] we dworze Aegira, boga morza, w jej obronie staje ojciec, Njord."
         cites:
           - source: poetic-edda
             work: lokasenna
@@ -643,6 +671,7 @@ myths:
       - id: kin-2
         text:
           en: He says that he has a son whom no one hates and who is the foremost of the gods.
+          pl: "Njord mówi, że ma syna, do którego nikt nie żywi nienawiści i który jest pierwszy wśród bogów."
         cites:
           - source: poetic-edda
             work: lokasenna
@@ -658,6 +687,11 @@ myths:
                     text: |-
                       The son did I have whom no man hates,
                       And foremost of gods is found.
+                  pl:
+                    text: |-
+                      Miałem syna, do którego nikt nie żywi nienawiści,
+                      A między bogami jest on pierwszy.
+                    ours: true
         check:
           verdict: supported
           date: 2026-12-24
@@ -665,6 +699,7 @@ myths:
       - id: kin-loki
         text:
           en: In the *Poetic Edda*, [[loki|Loki]] says that Njord had [[freyr|Freyr]] with his own sister.
+          pl: "W *Eddzie poetyckiej* [[loki|Loki]] mówi, że [[freyr|Frejr]] jest synem Njorda i jego własnej siostry."
         cites:
           - source: poetic-edda
             work: lokasenna
@@ -690,6 +725,7 @@ myths:
       - id: v-noatun-1
         text:
           en: In the *Prose Edda*, Njord has Freyr and Freyja in Noatun, after he has come to the gods as a hostage.
+          pl: "W *Eddzie prozaicznej* Frejr i Freja przychodzą na świat w Noatun, gdy ich ojciec Njord jest już u bogów jako zakładnik."
         cites:
           - source: prose-edda
             work: gylfe
@@ -718,10 +754,12 @@ myths:
   - id: king
     title:
       en: A king of the Swedes
+      pl: Król Szwedów
     claims:
       - id: king-1
         text:
           en: In the *Heimskringla*, a chronicle of kings, Njord and Freyr are men of the Vanir, sent as hostages to the people of [[odin|Odin]].
+          pl: "W *Heimskringli*, kronice królów, Njord i Frejr należą do Wanów i zostają wysłani jako zakładnicy do ludu [[odin|Odyna]]."
         cites:
           - source: heimskringla
             work: ynglinga-saga
@@ -739,6 +777,7 @@ myths:
       - id: king-2
         text:
           en: Odin makes them priests of the sacrifices, and his people come to hold them as gods.
+          pl: "Odyn czyni ich kapłanami składającymi ofiary, a jego lud z czasem uznaje obu za bogów."
         cites:
           - source: heimskringla
             work: ynglinga-saga
@@ -755,6 +794,7 @@ myths:
       - id: king-3
         text:
           en: After Odin's death, Njord is the only ruler of the Swedes.
+          pl: "Po śmierci Odyna Njord jest jedynym władcą Szwedów."
         cites:
           - source: heimskringla
             work: ynglinga-saga
@@ -772,6 +812,7 @@ myths:
       - id: king-4
         text:
           en: There are peace, plenty and good years, and the Swedes believe that he rules over the growth of the seasons.
+          pl: "Panuje pokój i dostatek, lata są urodzajne, a Szwedzi wierzą, że to Njord włada urodzajem."
         cites:
           - source: heimskringla
             work: ynglinga-saga
@@ -789,6 +830,7 @@ myths:
       - id: king-5
         text:
           en: He dies of sickness, and before his death he has himself marked for Odin with the point of a spear.
+          pl: "Njord umiera z choroby, a przed śmiercią każe się naznaczyć dla Odyna ostrzem włóczni."
         cites:
           - source: heimskringla
             work: ynglinga-saga
@@ -805,6 +847,7 @@ myths:
       - id: king-6
         text:
           en: The Swedes burn his body, and all weep over his grave mound.
+          pl: "Szwedzi palą ciało Njorda i wszyscy płaczą nad jego kurhanem."
         cites:
           - source: heimskringla
             work: ynglinga-saga
@@ -824,10 +867,12 @@ variants:
     of: war-4
     title:
       en: Kvasir among the Vanir
+      pl: Kwasir wśród Wanów
     claims:
       - id: v-kvasir-1
         text:
           en: In the *Heimskringla*, Kvasir is the wisest man of the Vanir, whom they send to [[odin|Odin]]'s people when peace is made.
+          pl: "W *Heimskringli* Kwasir jest najmądrzejszym z Wanów, a ci wysyłają go do ludu [[odin|Odyna]], gdy zostaje zawarty pokój."
         cites:
           - source: heimskringla
             work: ynglinga-saga
@@ -847,10 +892,12 @@ variants:
     of: v-noatun-1
     title:
       en: Born among the Vanir
+      pl: Narodziny wśród Wanów
     claims:
       - id: v-vanir-1
         text:
           en: The *Heimskringla*, a chronicle of kings, says that Njord married his own sister among the Vanir, and that Freyr and Freyja are their children.
+          pl: "Według *Heimskringli*, kroniki królów, Njord ożenił się wśród Wanów z własną siostrą, a Frejr i Freja są ich dziećmi."
         cites:
           - source: heimskringla
             work: ynglinga-saga
@@ -872,6 +919,17 @@ variants:
           fingerprint: sha256:57215f28954ed62a
 notKnown:
   - symbols
+flags:
+  - note: "The quote of kin-2: Lelewel's Edda of 1828 has the stanza (Lokasenna 35, page 60, scan page 33: „To mi było pociechą, gdy byłem długo, zakładnikiem bogów, że miałem syna, bez zarzutu u ludzi, u Asów pierwszego.”), but the page does not cite it. Recommended: keep our own translation; a new citation would make the English approval stale, and the page already shows Lelewel in war-7."
+    by: translator
+    lang: pl
+    date: 2026-12-25
+    status: open
+  - note: "Names new with this page. Recommended: Kwasir (Kwasira), Honir (Honira), Wanaheim (Wanaheimu, „w Wanaheimie”), like Jotunheim."
+    by: translator
+    lang: pl
+    date: 2026-12-25
+    status: open
 checked:
   en:
     date: 2026-12-24
