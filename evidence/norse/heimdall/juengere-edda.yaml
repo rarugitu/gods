@@ -1,0 +1,190 @@
+god: norse/heimdall
+source: juengere-edda
+harvested: 2026-12-24
+
+search:
+  - how: "node tools/sources/find.ts norse/heimdall --source juengere-edda --content text: 21 hits (21 sure), all read in context"
+  - how: "This file holds only what confirms, corrects or adds to prose-edda, the same work in English, whose file has the full account; a topic without a passage here is not silent for that reason"
+  - how: "Read whole, for five gods at once: Gylfis Betörung 1 to 4, 15 to 17, 22 to 34, 40, 41 and 49 to 53 (scan pages 56–59, 69–73, 78–87, 93, 94, 110–122) and Die Dichtersprache 1, 5 to 16, 22, 33 and 34 (scan pages 124–131, 147–151, 168–173, 184–186); the other chapters by their hits, with the lines around them"
+  - how: "The recognised Fraktur has many errors (long s as 'f', F as 'S', K as 'B', 'R' or 'P', G as 'B'). Quotes keep them as stored; the forms in `names` are the harvester's reading"
+  - how: "Excluded, never quoted or used: the stanzas translated by Felix Genzmer, here the two verses of chapter 27 and the verse of the horn in chapter 51. Hits in the Strophenverzeichnis (from scan page 282) have no address"
+coverage: full
+unread: ""
+
+passages:
+  # Gylfis Betörung. Hoch, Ebenhoch and Dritt answer Gangleri (King Gylfi).
+  - id: gy27a
+    work: gylfaginning
+    passage: "27"
+    volume: juengere-edda
+    pages: [81]
+    topics: [names, parents, birth, appearance, symbols]
+    says: >-
+      Heimdall is also called the white As, great and holy. Nine girls, all
+      sisters, bore him as their son. He is also called Hallinskidi and
+      Gullintanni, for his teeth were of gold. His stallion is Gulltopp.
+    quotes:
+      - text: "Ihn gebaren als Sohn neun Mädchen"
+        page: 81
+      - text: "feine Zähne waren naͤmlich von Bold"
+        page: 81
+    names: [Heimdall, Hallinskidi, Gullintanni, Gulltopp]
+    note: "Confirms prose-edda gylfe 27 (g27a)."
+
+  - id: gy27b
+    work: gylfaginning
+    passage: "27"
+    volume: juengere-edda
+    pages: [81, 82]
+    topics: [domains, symbols]
+    says: >-
+      He lives at Himmelsburg by the Bifröst, for he is the watchman of the
+      gods and guards the bridge at the end of heaven against the mountain
+      giants. He needs less sleep than a bird, sees a hundred miles by
+      night as by day, and hears the grass grow and the wool on the sheep.
+      The sound of his trumpet Gjallarhorn is heard in the farthest worlds.
+    quotes:
+      - text: "Er bedarf weniger Schlaf als ein Dogel"
+        page: 82
+      - text: "fein Blafen bis in die fernften Welten"
+        page: 82
+    names: [Himmelsburg, Bifröst, Gjallarhorn]
+    note: "Confirms prose-edda gylfe 27 (g27b). Anderson's sentence that 'the head is called Heimdal's sword' is not in this chapter; see sk8a. 'Himmelsburg' translates the name Himinbjorg."
+
+  - id: gy49
+    work: gylfaginning
+    passage: "49"
+    volume: juengere-edda
+    pages: [113]
+    topics: [myth, symbols]
+    story: death-of-baldr
+    says: >-
+      Heimdall rode the stallion Gulltopp to Baldr's funeral.
+    quotes:
+      - text: "dall ritt den Hengſt Gulltopp"
+        page: 113
+    names: [Heimdall, Gulltopp]
+    note: "Confirms prose-edda gylfe 51 (g51). The quote begins inside the name 'Heim-dall', broken over the line."
+
+  - id: gy51
+    work: gylfaginning
+    passage: "51"
+    volume: juengere-edda
+    pages: [118, 119]
+    topics: [myth, symbols]
+    story: ragnarok
+    says: >-
+      At Ragnarök Heimdall stands up and blows the Gjallarhorn with might.
+      With it he wakes the gods, and they hold a council. Later Loki and
+      Heimdall fight, and each kills the other.
+    quotes:
+      - text: "fteht Heimdall auf und bläft mächtig in das Gjallarhorn"
+        page: 118
+      - text: "es tötet jeder den andern"
+        page: 119
+    names: [Heimdall, Gjallarhorn, Loki]
+    note: "Confirms prose-edda gylfe 56 (g56a, g56b)."
+
+  # Die Dichtersprache
+  - id: sk2
+    work: skaldskaparmal
+    passage: "2"
+    volume: juengere-edda
+    pages: [136]
+    topics: [myth, symbols]
+    story: death-of-baldr
+    says: >-
+      In a verse of the poet Ulf, son of Uggi, Heimdall rides proudly on his
+      stallion to the pyre that the gods built for Odin's dead son.
+    quotes:
+      - text: "Hin ritt ftolz auf den Hengfte Heimdall zu des gefall’nen"
+        page: 136
+    names: [Heimdall]
+    note: "Not in prose-edda: Anderson's Extracts leave this verse out. Stanza 19, translated by Felix Niedner. Odin is named only by a circumlocution, and Balder only in the footnote."
+
+  - id: sk8a
+    work: skaldskaparmal
+    passage: "8"
+    volume: juengere-edda
+    pages: [149]
+    topics: [names, parents, birth, domains, symbols]
+    says: >-
+      In the language of poetry Heimdall is called the son of the nine
+      mothers, the watchman of the gods, the white As, Loki's enemy and the
+      seeker of Freyja's necklace. He owns Gulltopp and is also called
+      Windlee. He is a son of Odin too.
+    quotes:
+      - text: "Sohn der neun Mütter oder den Wächter der Götter"
+        page: 149
+      - text: "Er ift auch ein Sohn Odins."
+        page: 149
+    names: [Heimdall, Loki, Freyja, Gulltopp, Windlee, Odin]
+    note: "Not in prose-edda: Anderson's Extracts leave this chapter out. The only passage of the two books that names his father. It does not say how the nine mothers and Odin belong together."
+
+  - id: sk8b
+    work: skaldskaparmal
+    passage: "8"
+    volume: juengere-edda
+    pages: [149]
+    topics: [symbols, other]
+    says: >-
+      In poetry 'Heimdall's head' means a sword. It is told that he was
+      hewn in two with a man's head; the Heimdall poem tells of this.
+      Since then a head is called Heimdall's fate.
+    quotes:
+      - text: "„Heimdalls Haupt“ ift ein Schwert; man erzählt, er fei mit einem Manneshaupt entzweigehauen worden."
+        page: 149
+    names: [Heimdall]
+    note: "Not in prose-edda; Anderson's 'The head is called Heimdal's sword' (gylfe 27) says it the other way round. The book quotes no more of the poem than two lines in chapter 27. It does not explain how this death fits the one at Ragnarök (gy51)."
+
+  - id: sk8c
+    work: skaldskaparmal
+    passage: "8"
+    volume: juengere-edda
+    pages: [149]
+    topics: [myth, appearance]
+    story: heimdall-and-loki
+    says: >-
+      Heimdall went to the Waga skerry and the Singa stone when he
+      contended with Loki for the necklace of the Brisings. Ulf Uggason
+      told the story at length in his Hausdrapa, where both were in the
+      shape of seals.
+    quotes:
+      - text: "als er den Aandel mit Loßi hatte um das Brifingenhalsband"
+        page: 149
+      - text: "daß fie (Heimdall und Loki) in Seehundsgeftalt waren"
+        page: 149
+    names: [Heimdall, Loki]
+    note: "Not in prose-edda: Anderson's Extracts leave this chapter out. The story is only mentioned; who won is not said."
+
+  - id: sk16
+    work: skaldskaparmal
+    passage: "16"
+    volume: juengere-edda
+    pages: [151]
+    topics: [myth, parents, birth, domains]
+    story: heimdall-and-loki
+    says: >-
+      Loki is called the stubborn enemy of Heimdall. A verse of Ulf, son of
+      Uggi, tells how the guardian of the gods' bridge went to the Singa
+      stone with Loki, and calls him the son of eight mothers and one. The
+      text adds that Heimdall is here named the son of nine mothers.
+    quotes:
+      - text: "den bartnädigen Seind SHeimdalls"
+        page: 151
+      - text: "Hier wird erwähnt, daß Heimdall der Sohn von neun Muͤt⸗ tern ift"
+        page: 151
+    names: [Heimdall, Loki]
+    note: "Not in prose-edda: Anderson's Extracts leave this chapter out. Stanza 64, translated by Felix Niedner. The verse names neither god: Loki is 'Farbauti's son', and that the guardian is Heimdall is said by the sentence after it and by the footnotes."
+
+silent:
+  - topic: siblings
+    how: "None is named as his."
+  - topic: consorts
+    how: "None is named."
+  - topic: children
+    how: "None is named."
+  - topic: worship
+    how: "He is called holy (gylfaginning 27), but no sacrifice, prayer or temple is told of."
+  - topic: festivals
+    how: "No feast or date is named."

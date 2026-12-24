@@ -1,0 +1,270 @@
+god: norse/tyr
+source: poetic-edda
+harvested: 2026-12-24
+
+search:
+  - how: >-
+      node tools/sources/find.ts norse/tyr --source poetic-edda --content text:
+      23 hits (23 sure), all read in context. 14 of them stand in Bellows's
+      footnotes; his words are in edition-notes.yaml.
+  - how: >-
+      Scan pages 41–67 (Voluspo), 121–150 (the end of the Vafthruthnismol,
+      Grimnismol, the beginning of the Skirnismol), 178–226 (Hymiskvitha,
+      Lokasenna, Thrymskvitha, the beginning of the Alvissmol) and 235–274
+      (Baldrs Draumar, Rigsthula, Hyndluljoth) were read whole, so that places
+      where Tyr is only "the youth" or "thy son" were seen too.
+  - how: >-
+      The other poems were searched by name, not read. "Tyr" at the end of
+      by-names of Othin (Veratyr, Farmatyr, Hroptatyr) is not the god.
+  - how: >-
+      What the poems do not tell: no stanza says that Tyr is Othin's son, and
+      none names his foe or his end at Ragnarok. The fight with the hound Garm
+      stands in Bellows's footnote only (edition-notes be-p140). Voluspo 44, 49
+      and 58 have Garm howling, without Tyr.
+coverage: full
+unread: ""
+
+passages:
+  - id: hy4
+    work: hymiskvitha
+    passage: "4–6"
+    volume: poetic-edda
+    pages: [180, 181]
+    topics: [parents, myth, variant]
+    story: thor-and-hymir
+    says: >-
+      The gods cannot find a kettle large enough for the feast. Tyr gives
+      Hlorrithi helpful counsel: east of Elivagar, at the end of heaven, lives
+      the wise Hymir, and Tyr's fierce father owns a kettle a mile deep. Thor
+      asks whether they can win it. Tyr answers that they can, if they are
+      cunning.
+    quotes:
+      - text: "There dwells to the east of Elivagar Hymir the wise at the end of heaven; A kettle my father fierce doth own, A mighty vessel a mile in depth."
+        page: 180
+      - text: "Aye, friend, we can, if cunning we are."
+        page: 181
+    names: ["Tyr", "Hymir", "Hlorrithi", "Thor", "Elivagar"]
+    note: >-
+      Speaker of both quotes: Tyr, to Thor ("did Tyr speak forth", stanza 4,
+      which stands in broken half-lines in the stored text). "My father" is
+      Hymir: stanza 11 says to Hymir "Here has thy son to thine hall now come".
+      Variant: the Prose Edda calls Tyr a son of Odin (juengere-edda,
+      Skaldskaparmal, scan page 149: "Odins Sohn"). Bellows finds the line hard
+      to explain; Finnur Jonsson changed "father" to "grandfather"
+      (edition-notes be-p141). The names of the speakers in stanza 6 are added
+      by the editors (footnote).
+
+  - id: hy8
+    work: hymiskvitha
+    passage: "7–9"
+    volume: poetic-edda
+    pages: [181, 182]
+    topics: [parents, myth]
+    story: thor-and-hymir
+    says: >-
+      The two go from Asgarth to Egil's home and on to Hymir's hall. There the
+      youth finds his grandmother, whom he greatly loathes: she has nine hundred
+      heads. Another woman, fair with gold and bright-browed, brings beer to her
+      son. She calls him a kinsman of giants and will hide the two heroes under
+      the kettle, for her mate is often grim to guests.
+    quotes:
+      - text: "The youth found his grandam, that greatly he loathed,"
+        page: 181
+      - text: "And full nine hundred heads she had ;"
+        page: 182
+      - text: "And the bright-browed one brought beer to her son."
+        page: 182
+      - text: "Kinsman of giants, beneath the kettle Will I set ye both, ye heroes bold ;"
+        page: 182
+    names: ["Asgarth", "Egil", "Hymir"]
+    note: >-
+      Narrative stanzas; stanza 9 is spoken by the mother. The stanzas print
+      no "Tyr": the youth is the one of the two travellers whose father Hymir
+      is (stanzas 5 and 11), and the footnote says so. The mother has no name.
+
+  - id: hy11
+    work: hymiskvitha
+    passage: "10–11"
+    volume: poetic-edda
+    pages: [182]
+    topics: [parents, myth]
+    story: thor-and-hymir
+    says: >-
+      Hymir comes home late from the hunt, icicles in his beard. The woman
+      greets him: his son, for whom they have waited, has come to his hall, and
+      with him the foeman of Hroth, the friend of mankind, called Veur.
+    quotes:
+      - text: "Here has thy son to thine hall now come; (For him have we waited, his way was long;)"
+        page: 182
+    names: ["Hymir", "Veur", "Hroth"]
+    note: >-
+      Speaker: Hymir's mate, to Hymir. The son is Tyr by stanza 5; the one who
+      comes with him is Thor. The line in brackets is commonly held to be
+      spurious (footnote).
+
+  - id: hy12
+    work: hymiskvitha
+    passage: "12–16"
+    volume: poetic-edda
+    pages: [183]
+    topics: [myth]
+    story: thor-and-hymir
+    says: >-
+      The two sit hidden behind a beam under the gable. At the giant's glance
+      the beam breaks and eight kettles fall; only one stays whole. The two come
+      forth. Hymir has three steers cooked, and for the next evening the three
+      of them must live on what they hunt.
+    quotes:
+      - text: "See where under the gable they sit! Behind the beam do they hide themselves."
+        page: 183
+      - text: "Forth came they then, and his foes he sought,"
+        page: 183
+    names: ["Hymir", "Hlorrithi"]
+    note: >-
+      Tyr is only one of "they" here. In the fishing (stanzas 17–28) he has no
+      part.
+
+  - id: hy34
+    work: hymiskvitha
+    passage: "34–35"
+    volume: poetic-edda
+    pages: [188]
+    topics: [myth]
+    story: thor-and-hymir
+    says: >-
+      Hymir gives them the kettle if they can bring it out of the house. Tyr
+      tries twice to move it, and twice it stands fast. Then the father of Mothi
+      lifts it onto his head.
+    quotes:
+      - text: "Tyr then twice to move it tried, But before him the kettle twice stood fast."
+        page: 188
+    names: ["Tyr", "Mothi"]
+    note: >-
+      The father of Mothi is Thor (footnote). Tyr is not named again in the
+      poem; the journey home (stanzas 36–40) speaks of "they".
+
+  - id: lo1
+    work: lokasenna
+    passage: "1"
+    volume: poetic-edda
+    pages: [191, 192, 193]
+    topics: [myth, appearance]
+    story: binding-of-fenrir
+    says: >-
+      Tyr is among the guests at Ægir's feast. He has only one hand; the wolf
+      Fenrir bit off the other when the gods bound him.
+    quotes:
+      - text: "Tyr, who had but one hand, was there; the wolf Fenrir had bitten off his other hand when they had bound him."
+        page: 192
+    names: ["Tyr", "Fenrir", "Ægir"]
+    note: >-
+      Prose of the compiler, not a stanza; the passage index gives it to the
+      stanza next to it. It does not say that Tyr laid the hand in the wolf's
+      mouth as a pledge: that is in the Prose Edda and in Bellows's note
+      (edition-notes be-p140).
+
+  - id: lo37
+    work: lokasenna
+    passage: "37"
+    volume: poetic-edda
+    pages: [203, 204]
+    topics: [myth]
+    story: lokis-insults
+    says: >-
+      Tyr takes Freyr's part against Loki: Freyr is the best of the brave heroes
+      in the home of the gods, harms neither maids nor wives and frees the
+      bound.
+    quotes:
+      - text: "Of the heroes brave is Freyr the best Here in the home of the gods ;"
+        page: 203
+    names: ["Tyr", "Freyr"]
+    note: >-
+      Speaker: Tyr, after Loki has mocked Njorth, Freyr's father.
+
+  - id: lo38
+    work: lokasenna
+    passage: "38–39"
+    volume: poetic-edda
+    pages: [204]
+    topics: [myth, appearance]
+    story: binding-of-fenrir
+    says: >-
+      Loki tells Tyr that he could never make friendship between two men, and
+      recalls how Fenrir tore off his right hand. Tyr answers that he lacks his
+      hand, but Loki lacks Hrothvitnir; both feel the loss, and the wolf fares
+      ill, who must wait in fetters for the fall of the gods.
+    quotes:
+      - text: "for between two men Friendship thou ne’er couldst fashion; Fain would I tell how Fenrir once Thy right hand rent from thee."
+        page: 204
+      - text: "My hand do I lack, but Hrothvitnir thou, And the loss brings longing to both ; Ill fares the wolf who shall ever await In fetters the fall of the gods."
+        page: 204
+    names: ["Tyr", "Fenrir", "Hrothvitnir"]
+    note: >-
+      Speakers: Loki to Tyr (stanza 38), Tyr to Loki (39). Told in the quarrel
+      at Ægir's feast (lokis-insults). Hrothvitnir is Fenrir, Loki's son
+      (footnote; Loki is "the wolf's father" in stanza 10). In stanza 41 Freyr
+      adds that the wolf lies at the mouth of the river until the gods go to
+      destruction. The third line of stanza 39 has a metrical error in the
+      manuscript; the emendations all have much the same meaning (footnote).
+
+  - id: lo40
+    work: lokasenna
+    passage: "40"
+    volume: poetic-edda
+    pages: [204]
+    topics: [consorts, children, myth]
+    story: lokis-insults
+    says: >-
+      Loki boasts that Tyr's wife had a son with him, and that Tyr never got a
+      penny or any amends for the wrong.
+    quotes:
+      - text: "Be silent, Tyr! for a son with me Thy wife once chanced to win;"
+        page: 204
+      - text: "Not a penny, methinks, wast thou paid for the wrong,"
+        page: 204
+    names: ["Tyr"]
+    note: >-
+      Speaker: Loki, to Tyr, as an insult; Tyr does not answer it. Neither the
+      wife nor the son has a name, and nothing else is known of them (footnote,
+      edition-notes be-p163). The son is Loki's, not Tyr's: the topic children
+      stands here only for that.
+
+  - id: si6
+    work: sigrdrifumol
+    passage: "6"
+    volume: poetic-edda
+    pages: [433]
+    topics: [worship, domains]
+    says: >-
+      Whoever longs to win shall learn winning-runes, write them on the hilt and
+      the blade of the sword, and call twice on Tyr.
+    quotes:
+      - text: "Winning-runes learn, if thou longest to win, And the runes on thy sword-hilt write ; Some on the furrow, and some on the flat, And twice shalt thou call on Tyr."
+        page: 433
+    names: ["Tyr"]
+    note: >-
+      Speaker: the Valkyrie Sigrdrifa, to Sigurth. The only stanza that has
+      someone call on Tyr. It does not say outright that he is the god of
+      battle; that, and that "tyr" is also the name of the rune T, is in the
+      footnote (edition-notes be-p391).
+
+silent:
+  - topic: names
+    how: >-
+      No stanza gives a by-name of Tyr or a meaning of his name.
+  - topic: symbols
+    how: >-
+      No hit gives him an animal, a plant or an object. The sword with the
+      runes in sigrdrifumol 6 is the warrior's.
+  - topic: siblings
+    how: >-
+      No hit and no page read names a brother or sister.
+  - topic: birth
+    how: >-
+      No hit and no page read tells of his birth or childhood.
+  - topic: festivals
+    how: >-
+      No hit names a feast of Tyr.
+  - topic: other
+    how: >-
+      Nothing left over that is not under another topic.

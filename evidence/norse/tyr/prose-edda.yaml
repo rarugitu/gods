@@ -1,0 +1,225 @@
+god: norse/tyr
+source: prose-edda
+harvested: 2026-12-24
+
+search:
+  - how: "node tools/sources/find.ts norse/tyr --source prose-edda --content text: 13 hits (13 sure), all read in context"
+  - how: "Read whole, for five gods at once: The Fooling of Gylfe 15 to 35, 41 to 43 (beginning) and 50 to 59 (scan pages 80–104, 115–117, 139–158), its Afterword, Brage's Talk with its Afterword (161–176) and the Extracts from the Poetical Diction to scan page 222; the other pages by their hits"
+  - how: "Every passage kept here was compared with the same passage of juengere-edda; the result opens each note. Where the two differ, `says` states only what both carry"
+  - how: "Passed over: Tyr as one of three examples in the lesson on kennings (173), where Sigtyr, Hangatyr, Farmatyr and Reidartyr are names of Odin and not of Tyr"
+  - how: "Anderson's own pages (preface, introduction, notes, vocabulary, index) and his footnotes are not harvested here; they belong to edition-notes"
+coverage: full
+unread: ""
+
+passages:
+  # The Fooling of Gylfe. Har, Jafnhar and Thride answer Ganglere (King Gylfe).
+  - id: g25a
+    work: gylfe
+    passage: "25"
+    volume: prose-edda
+    pages: [95]
+    topics: [names, domains, worship]
+    says: >-
+      Tyr is an asa, very daring and stout-hearted. He has power over
+      victory in battle, and warriors should call on him. Of a man who is
+      braver than others people say that he is Tyr-strong, and of one who
+      is especially wise that he is Tyr-learned.
+    quotes:
+      - text: "There is yet an asa, whose name is Tyr. He is very daring and stout-hearted. He sways victory in war, wherefore warriors should call on him."
+        page: 95
+      - text: "he who surpasses others in bravery, and never yields, is Tyr-strong"
+        page: 95
+      - text: "it is said of anyone who is specially intelligent, that he is Tyr-learned"
+        page: 95
+    names: [Tyr, Tyr-strong, Tyr-learned]
+    note: "Cross-check: juengere-edda gylfaginning 25 (scan pages 80, 81) agrees except: he 'sways victory' (Anderson), he decides 'vielfach' (in many cases) over victory (German); and 'never yields' (Anderson), 'nichts fürchtet' (fears nothing) in the German. `says` leaves both shades open. The call of the warriors is the only trace of worship in this book."
+
+  - id: g25b
+    work: gylfe
+    passage: "25"
+    volume: prose-edda
+    pages: [95]
+    topics: [myth, appearance]
+    story: binding-of-fenrir
+    says: >-
+      A proof of Tyr's daring is what happened when the asas got the wolf
+      Fenrer to let himself be bound with the chain Gleipner. The wolf did
+      not believe that they would set him free again until Tyr's hand was
+      laid in his mouth as a pledge. He bit the hand off at the wrist, the
+      place called the wolf's joint. Since then Tyr is one-handed.
+    quotes:
+      - text: "he would not believe that they would loose him again until Tyr put his hand in his mouth as a pledge"
+        page: 95
+      - text: "he bit Tyr's hand off at the place of the wolf's joint"
+        page: 95
+      - text: "From that time Tyr is one-handed"
+        page: 95
+    names: [Tyr, Fenrer, Fenris-wolf, Gleipner]
+    note: "Cross-check: juengere-edda gylfaginning 25 (scan page 81) agrees except on two points. (1) Disagrees outright: 'he is now called a peacemaker among men' (Anderson); the German says that he does NOT count as a peacemaker ('gilt nicht als Friedensstifter unter den Menschen'). Do not use Anderson's reading. (2) The wolf bites when the asas 'would not loose' him (Anderson); the stored German has 'als die Asen ihn losmachen wollten' (when they wanted to set him free), without a 'nicht', against its own chapter 34, where the wolf stays bound. `says` leaves the moment out; it is told in g35c. The full story is gylfe 35."
+
+  - id: g35a
+    work: gylfe
+    passage: "35"
+    volume: prose-edda
+    pages: [100, 101]
+    topics: [myth]
+    story: binding-of-fenrir
+    says: >-
+      The asas brought up the wolf at home, and only Tyr had the courage to
+      go to him and feed him. The wolf grew every day, and all prophecies
+      said that he would do them harm. So they made a strong fetter,
+      Lading, and asked him to try his strength on it. He broke it at the
+      first push. A second and stronger one, Drome, he broke too, because
+      he wished to become famous. From this come the sayings 'to get loose
+      out of Lading' and 'to dash out of Drome'.
+    quotes:
+      - text: "The wolf was fostered by the asas at home, and Tyr was the only one who had the courage to go to him and give him food."
+        page: 100
+      - text: "as soon as he spurned against it the fetter burst asunder, and he was free from Lading"
+        page: 101
+      - text: "Thus he broke loose out of Drome."
+        page: 101
+    names: [Tyr, Lading, Drome]
+    note: "Cross-check: juengere-edda gylfaginning 34 (scan pages 84, 85) agrees except: Drome is 'by one-half stronger' (Anderson), 'doppelt so stark' (twice as strong) in the German; `says` has only 'stronger'. The wolf is the Fenris-wolf, Loke's child (gylfe 34, scan page 99)."
+
+  - id: g35b
+    work: gylfe
+    passage: "35"
+    volume: prose-edda
+    pages: [102]
+    topics: [myth]
+    story: binding-of-fenrir
+    says: >-
+      The asas began to fear that they could not bind the wolf. Alfather
+      sent Skirner, Frey's messenger, to some dwarfs in Svartalfaheim, who
+      made the fetter Gleipner out of six things: the footfall of cats, the
+      beard of a woman, the roots of the mountain, the sinews of the bear,
+      the breath of the fish and the spittle of the birds. It was smooth
+      and soft as a silken string.
+    quotes:
+      - text: "So Alfather sent the youth, who is called Skirner, and is Frey's messenger, to some dwarfs in"
+        page: 102
+      - text: "of the footfall of cats, of the beard of woman, of the roots of the mountain, of the sinews of the bear, of the breath of the fish, and of the spittle of the birds"
+        page: 102
+      - text: "It was smooth and soft as a silken string."
+        page: 102
+    names: [Alfather, Skirner, Frey, Gleipner]
+    note: "Cross-check: juengere-edda gylfaginning 34 (scan page 85) agrees. Tyr is not named in this step. Har adds that a woman has no beard, a cat's step no sound and a mountain no roots."
+
+  - id: g35c
+    work: gylfe
+    passage: "35"
+    volume: prose-edda
+    pages: [102, 103]
+    topics: [myth]
+    story: binding-of-fenrir
+    says: >-
+      On the island Lyngve in the lake Amsvartner the asas showed the wolf
+      the silken band and asked him to break it. He suspected a trick. They
+      promised to set him free if he could not break it. So as not to be
+      called a coward he agreed, if one of them laid a hand in his mouth as
+      a pledge that there was no deceit. The asas looked at one another,
+      and nobody would, until Tyr held out his right hand and laid it in
+      the wolf's mouth.
+    quotes:
+      - text: "if it is made with craft and guile, then, little though it may look, that band will never come on my feet"
+        page: 103
+      - text: "let some one of you lay his hand in my mouth as a pledge that this is done without deceit"
+        page: 103
+      - text: "no one would offer his hand, before Tyr held out his right hand and laid it in the wolf's mouth"
+        page: 103
+    names: [Tyr, Amsvartner, Lyngve]
+    note: "Cross-check: juengere-edda gylfaginning 34 (scan pages 85, 86) agrees except on two side remarks: 'you have nothing to fear from the gods' (Anderson), but 'you cannot frighten the gods' in the German ('so kannst du auch den Göttern keine Furcht einjagen'); and what the wolf fears if he stays bound, a sentence that the German translator's footnote calls unclear. `says` leaves both out. The first two quotes are the wolf's words."
+
+  - id: g35d
+    work: gylfe
+    passage: "35"
+    volume: prose-edda
+    pages: [103, 104]
+    topics: [myth]
+    story: binding-of-fenrir
+    says: >-
+      The more the wolf strained, the tighter the band grew. All laughed
+      except Tyr, who lost his hand. The asas fastened the fetter to a rock
+      deep in the earth and set a sword upright in the wolf's mouth. The
+      slaver that runs from it is the river Von. There he will lie until
+      Ragnarok. The gods did not kill him, though he is to be Odin's death,
+      because they would not stain their holy places with his blood.
+    quotes:
+      - text: "They all laughed except Tyr; he lost his hand."
+        page: 103
+      - text: "There he will lie until Ragnarok."
+        page: 104
+      - text: "So great respect have the gods for their holiness and peace-stead, that they would not stain them with the blood of the wolf"
+        page: 104
+    names: [Tyr, Gelgja, Gjol, Tvite, Von, Odin, Loke]
+    note: "Cross-check: juengere-edda gylfaginning 34 (scan pages 86, 87) agrees. The German gives the river as 'Wan (Hoffnung)', that is Hope. This passage does not say which hand was lost; it is the right one by g35c."
+
+  - id: g56
+    work: gylfe
+    passage: "56"
+    volume: prose-edda
+    pages: [151]
+    topics: [myth]
+    story: ragnarok
+    says: >-
+      At Ragnarok the dog Garm, who was bound before the Gnipa-cave, gets
+      loose. He fights with Tyr, and they kill each other.
+    quotes:
+      - text: "Even the dog Garm, that was bound before the Gnipacave, gets loose. He is the greatest plague. He contends with Tyr, and they kill each other."
+        page: 151
+    names: [Tyr, Garm, Gnipa-cave]
+    note: "Cross-check: juengere-edda gylfaginning 51 (scan pages 118, 119) agrees. Tyr's foe is the dog Garm, not the wolf who bit off his hand: the Fenris-wolf swallows Odin and is killed by Vidar (same page)."
+
+  # Brage's Talk
+  - id: b1
+    work: brage
+    passage: "1"
+    volume: prose-edda
+    pages: [161]
+    topics: [other]
+    says: >-
+      Tyr is among the asas who sat as judges in their high-seats at the
+      feast that the asas gave for Æger in Asgard.
+    quotes:
+      - text: "the twelve asas who were appointed judges seated themselves in their highseats"
+        page: 161
+      - text: "Tyr, Heimdal, Brage, Vidar, Vale, Uller, Honer, Forsete, Loke"
+        page: 161
+    names: [Tyr, Æger]
+    note: "Cross-check: juengere-edda skaldskaparmal 1 (scan page 124) agrees on Tyr. The lists differ in one name: see b1 in the file of Bragi."
+
+  # Extracts from the Poetical Diction
+  - id: p187
+    work: poetical-diction
+    passage: "p. 187–188"
+    volume: prose-edda
+    pages: [195, 196]
+    topics: [myth]
+    story: lokis-insults
+    says: >-
+      Tyr went with Odin and other gods to Æger's feast, where Loke
+      quarrelled with all the gods and killed Æger's servant.
+    quotes:
+      - text: "On this journey went Odin, Njord, Frey, Tyr, Brage, Vidar, Loke"
+        page: 195
+      - text: "Then Loke bandied hasty words"
+        page: 196
+    names: [Tyr, Odin, Loke, Æger]
+    note: "Cross-check: juengere-edda skaldskaparmal 33 (scan page 185) agrees. What was said to Tyr is not told here; it is in the Elder Edda."
+
+silent:
+  - topic: symbols
+    how: "No animal, plant or object is called his. The missing hand is under appearance."
+  - topic: parents
+    how: "No passage names a father or a mother. juengere-edda skaldskaparmal 9 calls him Odin's son; Anderson's Extracts leave that chapter out."
+  - topic: siblings
+    how: "None is named."
+  - topic: consorts
+    how: "None is named."
+  - topic: children
+    how: "None is named."
+  - topic: birth
+    how: "Nothing is told of his birth or childhood."
+  - topic: festivals
+    how: "No feast or date is named."

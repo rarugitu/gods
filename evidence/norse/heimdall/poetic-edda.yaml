@@ -1,0 +1,374 @@
+god: norse/heimdall
+source: poetic-edda
+harvested: 2026-12-24
+
+search:
+  - how: >-
+      node tools/sources/find.ts norse/heimdall --source poetic-edda --content
+      text: 69 hits (40 sure, 29 to read), all read in context. Most of the sure
+      hits stand in Bellows's notes; his words are in edition-notes.yaml. The 29
+      hits to read are the name Rig.
+  - how: >-
+      Scan pages 41–67 (Voluspo), 121–150 (the end of the Vafthruthnismol,
+      Grimnismol, the beginning of the Skirnismol), 153–158, 178–226
+      (Hymiskvitha, Lokasenna, Thrymskvitha, the beginning of the Alvissmol) and
+      235–274 (Baldrs Draumar, Rigsthula, Hyndluljoth) were read whole, so that
+      places where he is only "the warder" or "the kinsman of men" were seen
+      too. The other poems were searched by name.
+  - how: >-
+      Whether he is Rig: no stanza of the Rigsthula says it. Only the prose
+      before stanza 1 does (ri0). The stanzas are kept with that doubt in each
+      note.
+  - how: >-
+      What the poems do not tell: his fight with Loki at Ragnarok stands in a
+      footnote only (edition-notes be-p166); voluspo 53–56 has the fights of
+      Othin, Freyr, Vithar and Thor, not his. That Othin is his father, that the
+      horse Golltopp (grimnismol 30) is his, and that he guards the bridge
+      Bifrost stand in footnotes only.
+coverage: full
+unread: ""
+
+passages:
+  - id: vo1
+    work: voluspo
+    passage: "1"
+    volume: poetic-edda
+    pages: [43]
+    topics: [children, names]
+    says: >-
+      The wise-woman asks for a hearing from the holy races, from Heimdall's
+      sons, both high and low.
+    quotes:
+      - text: "Hearing I ask from the holy races, From Heimdall’s sons, both high and low;"
+        page: 43
+    names: ["Heimdall", "Valfather"]
+    note: >-
+      Speaker: a wise-woman, to Othin (Valfather). The stanza does not explain
+      who Heimdall's sons are; Bellows takes them for mankind and calls the
+      phrase uncertain (edition-notes be-p3). "Holy" is missing in one
+      manuscript, Regius (footnote).
+
+  - id: vo27
+    work: voluspo
+    passage: "27"
+    volume: poetic-edda
+    pages: [52]
+    topics: [symbols]
+    says: >-
+      The wise-woman knows that Heimdall's horn is hidden under the high holy
+      tree. A mighty stream pours on it from Valfather's pledge.
+    quotes:
+      - text: "I know of the horn of Heimdall, hidden Under the high-reaching holy tree;"
+        page: 52
+    names: ["Heimdall", "Valfather"]
+    note: >-
+      Speaker: a wise-woman, to Othin. The tree is Yggdrasil and the pledge is
+      Othin's eye (footnote; stanza 29 has "the pledge of Othin"). The horn has
+      no name here; stanza 46 has "Gjallarhorn". The manuscripts have "she
+      knows" for "I know" (footnote).
+
+  - id: vo46
+    work: voluspo
+    passage: "46"
+    volume: poetic-edda
+    pages: [60]
+    topics: [myth, symbols]
+    story: ragnarok
+    says: >-
+      Fate is heard in the note of the Gjallarhorn. Heimdall blows loud, the
+      horn is aloft, and all who are on Hel-roads quake in fear.
+    quotes:
+      - text: "Fast move the sons of Mim, and fate Is heard in the note of the Gjallarhorn; Loud blows Heimdall, the horn is aloft, In fear quake all who on Hel-roads are."
+        page: 60
+    names: ["Heimdall", "Gjallarhorn", "Mim"]
+    note: >-
+      Speaker: a wise-woman, to Othin. That the horn calls the gods to battle is
+      said in the footnote, not in the stanza. The line on the Hel-roads is
+      missing in Regius and is taken from the Hauksbok (footnote).
+
+  - id: gr13
+    work: grimnismol
+    passage: "13"
+    volume: poetic-edda
+    pages: [130]
+    topics: [domains, other]
+    says: >-
+      Himinbjorg is the eighth of the homes. There Heimdall, it is said, holds
+      sway over men; in his well-built house the warder of heaven gladly drinks
+      the good mead.
+    quotes:
+      - text: "Himinbjorg is the eighth, and Hcimdall there O’er men holds sway, it is said ; In his well-built house does the warder of heaven The good mead gladly drink."
+        page: 130
+    names: ["Heimdall", "Himinbjorg", "warder of heaven"]
+    note: >-
+      Speaker: Othin, disguised as Grimnir, in the hall of Geirröth. "Hcimdall"
+      is a recognition error. The line "O'er men holds sway, it is said" is in
+      bad shape in the manuscripts and more or less conjectural in the editions
+      (footnote, edition-notes be-p90; "a very doubtful line", be-p203): not
+      safe alone for "ruler of men".
+
+  - id: sk28
+    work: skirnismol
+    passage: "28"
+    volume: poetic-edda
+    pages: [155, 156]
+    topics: [names, domains]
+    says: >-
+      Skirnir threatens Gerth that she shall become more famed than the watchman
+      of the gods.
+    quotes:
+      - text: "More famed shalt thou grow than the watchman of the gods!"
+        page: 156
+    names: ["the watchman of the gods"]
+    note: >-
+      Speaker: Skirnir, in his curse on Gerth. The stanza does not name
+      Heimdall; the footnote does ("Watchman of the gods: Heimdall"), and
+      lokasenna 48 calls him "warder of heaven".
+
+  - id: lo47
+    work: lokasenna
+    passage: "47–48"
+    volume: poetic-edda
+    pages: [206, 207]
+    topics: [myth, domains, appearance]
+    story: lokis-insults
+    says: >-
+      Heimdall tells Loki that he is drunk and should stop: too much drink makes
+      men heedless of their tongues. Loki answers that an evil fate was set for
+      Heimdall long ago: he must ever stand with a stiff back and watch as
+      warder of heaven.
+    quotes:
+      - text: "Drunk art thou, Loki, and mad are thy deeds, Why, Loki, leavst thou this not?"
+        page: 206
+      - text: "Be silent, Heimdall! in days long since Was an evil fate for thee fixed; With back held stiff must thou ever stand, As warder of heaven to watch."
+        page: 207
+    names: ["Heimdall", "Loki", "warder of heaven"]
+    note: >-
+      Speakers: Heimdall to Loki (47); Loki to Heimdall (48). He is not in the
+      list of guests in the prose before stanza 1. From stanza 44 on the
+      manuscript does not name the speakers (footnote); Loki's answer does.
+
+  - id: th14
+    work: thrymskvitha
+    passage: "13–15"
+    volume: poetic-edda
+    pages: [218]
+    topics: [myth, appearance, domains]
+    story: theft-of-thors-hammer
+    says: >-
+      The gods and goddesses hold council on how to win back Hlorrithi's hammer.
+      Heimdall, whitest of the gods, who knows the future well like the Wanes,
+      speaks: they shall dress Thor in the bridal veil and the necklace of the
+      Brisings, with keys at his side, a woman's dress to the knees, gems on
+      his breast and a pretty cap.
+    quotes:
+      - text: "Then Heimdall spake, whitest of the gods, Like the Wanes he knew the future well : “Bind we on Thor the bridal veil, Let him bear the mighty"
+        page: 218
+      - text: "Keys around him let there rattle, And down to his knees hang woman’s dress; With gems full broad upon his breast, And a pretty cap to crown his head."
+        page: 218
+    names: ["Heimdall", "Hlorrithi", "Thor", "Wanes"]
+    note: >-
+      Narrative stanza, then Heimdall's speech to the gods. The plan is his;
+      Loki only presses Thor to accept it (stanza 17). "Like the Wanes" compares
+      him with them; it does not make him one. The stored text has "B risings’".
+
+  - id: hn37
+    work: hyndluljoth
+    passage: "37–38"
+    volume: poetic-edda
+    pages: [269]
+    topics: [birth, parents]
+    says: >-
+      In the bygone days one of the race of the gods was born, great in might.
+      Nine giant women bore him at the world's edge: Gjolp, Greip, Eistla,
+      Eyrgjafa, Ulfrun, Angeyja, Imth, Atla and Jarnsaxa.
+    quotes:
+      - text: "One there was born in the bygone days, Of the race of the gods, and great was his might ; Nine giant women, at the world’s edge, Once bore the man so mighty in arms."
+        page: 269
+      - text: "Gjolp there bore him, Greip there bore him, Eistla bore him, and Eyrgjafa, Ulfrun bore him, and Angeyja, Imth and Atla, and Jarnsaxa."
+        page: 269
+    names: ["Gjolp", "Greip", "Eistla", "Eyrgjafa", "Ulfrun", "Angeyja", "Imth", "Atla", "Jarnsaxa"]
+    note: >-
+      Speaker: Hyndla, a giantess, to Freyja; from the part that Bellows calls a
+      fragment of "The Short Voluspo". The stanzas do not name the child. That
+      he is Heimdall is in the footnotes (edition-notes be-p229); the Prose Edda
+      gives Heimdall nine mothers, all sisters. This poem calls them giant women
+      and does not say that they are sisters, nor who the father is.
+
+  - id: hn39
+    work: hyndluljoth
+    passage: "39–40"
+    volume: poetic-edda
+    pages: [270]
+    topics: [birth, names, variant]
+    says: >-
+      He was made strong with the strength of earth, with the ice-cold sea and
+      the blood of swine. One was born, the best of all, made strong with the
+      strength of earth; the proudest is called the kinsman of men, of all the
+      rulers throughout the world.
+    quotes:
+      - text: "Strong was he made with the strength of earth, With the ice-cold sea, and the blood of swine."
+        page: 270
+      - text: "One there was born, the best of all, And strong was he made with the strength of earth ; The proudest is called the kinsman of men Of the rulers all throughout the world."
+        page: 270
+    names: ["the kinsman of men"]
+    note: >-
+      Speaker: Hyndla, to Freyja. No name is printed; the footnotes refer both
+      stanzas to Heimdall (edition-notes be-p230). Doubtful text: stanza 39 may
+      be taken from another poem (Guthrunarkvitha II 22), and in the manuscript
+      stanza 40 stands after stanza 44, so that it is Bellows's order that joins
+      it to the nine mothers. Variant: the manuscript's order against the
+      printed one.
+
+  - id: ri0
+    work: rigsthula
+    passage: "1"
+    volume: poetic-edda
+    pages: [243]
+    topics: [names, myth, variant]
+    story: rig-and-the-three-classes
+    says: >-
+      Old stories tell that one of the gods, whose name was Heimdall, went along
+      a seashore, came to a dwelling and called himself Rig. The poem that
+      follows is told after these stories.
+    quotes:
+      - text: "They tell in old stories that one of the gods, whose name was Heimdall, went on his way along a certain seashore, and came to a dwelling, where he called himself Rig."
+        page: 243
+    names: ["Heimdall", "Rig"]
+    note: >-
+      Prose of the manuscript's annotator before stanza 1, not a stanza; the
+      only place that says that Rig is Heimdall. Variant: Bellows thinks that
+      the annotator, writing about 1300 or later, was wrong and that Rig is
+      Othin (edition-notes be-p203).
+
+  - id: ri1
+    work: rigsthula
+    passage: "1–13"
+    volume: poetic-edda
+    pages: [243, 244, 245, 246, 247]
+    topics: [myth, names, children]
+    story: rig-and-the-three-classes
+    says: >-
+      The god, aged and wise, mighty and strong, goes striding as Rig by green
+      ways. He comes to the hut of the hoary Ai and Edda, eats their coarse
+      bread, and lies three nights in the bed between them. Nine months later
+      Edda bears a son, dark-haired Thræll. From him and Thir comes the race of
+      thralls.
+    quotes:
+      - text: "Men say there went by ways so green Of old the god, the aged and wise, Mighty and strong did Rig go striding."
+        page: 243
+      - text: "Soon in the bed himself did he lay, And on either side the others were."
+        page: 244
+      - text: "And so nine months were soon passed by."
+        page: 245
+      - text: "And thence has risen the race of thralls."
+        page: 247
+    names: ["Rig", "Ai", "Edda", "Thræll", "Thir"]
+    note: >-
+      Narrative stanzas. They call Rig "the god" and never name Heimdall: that
+      is only in the prose before them (ri0). The poem hints that Rig is the
+      father; it says it outright only of Jarl (ri36). Several lines are lost
+      (footnotes).
+
+  - id: ri14
+    work: rigsthula
+    passage: "14–25"
+    volume: poetic-edda
+    pages: [247, 248, 249, 250]
+    topics: [myth, children]
+    story: rig-and-the-three-classes
+    says: >-
+      Rig goes on to the hall of Afi and Amma, who weave and work wood. He
+      stays three nights again, and after nine months Amma bears Karl, ruddy and
+      bright-eyed, who tames oxen, builds and ploughs. From him and Snör come
+      the yeomen.
+    quotes:
+      - text: "Forward went Rig, his road was straight, To a hall he came, and a door there hung;"
+        page: 247
+      - text: "A son bore Amma, with water they sprinkled him, Karl they named him;"
+        page: 248
+      - text: "And thence has risen the yeomen’s race."
+        page: 250
+    names: ["Rig", "Afi", "Amma", "Karl", "Snör"]
+    note: >-
+      Narrative stanzas; Heimdall is not named (see ri0). Stanzas 17, 18 and 20
+      are partly filled in by the editors after the parallel stanzas
+      (footnotes).
+
+  - id: ri26
+    work: rigsthula
+    passage: "26–35"
+    volume: poetic-edda
+    pages: [250, 251, 252]
+    topics: [myth, children]
+    story: rig-and-the-three-classes
+    says: >-
+      In a third hall Fathir and Mothir set white bread, meat, birds and wine
+      before Rig. He stays three nights, and after nine months Mothir bears
+      Jarl, blond and bright-cheeked, with eyes grim as a snake's, who grows up
+      with bow, lance, horse, hounds and sword.
+    quotes:
+      - text: "Thence went Rig, his road was straight, A hall he saw, the doors faced south;"
+        page: 250
+      - text: "A son had Mothir, in silk they wrapped him, With water they sprinkled him, Jarl he was; Blond was his hair, and bright his cheeks, Grim as a snake’s were his glowing eyes."
+        page: 252
+    names: ["Rig", "Fathir", "Mothir", "Jarl"]
+    note: >-
+      Narrative stanzas; Heimdall is not named (see ri0). In the first line of
+      stanza 34 the poem calls the child Mothir's.
+
+  - id: ri36
+    work: rigsthula
+    passage: "36"
+    volume: poetic-edda
+    pages: [252, 253]
+    topics: [myth, children, names]
+    story: rig-and-the-three-classes
+    says: >-
+      Rig comes striding from the grove, teaches Jarl runes, calls him by his
+      own name, claims him as his son and bids him hold his wide heritage, the
+      ancient homes.
+    quotes:
+      - text: "Rig came striding, and runes he taught him; By his name he called him, as son he claimed him,"
+        page: 252
+      - text: "And bade him hold his heritage wide, His heritage wide, the ancient homes."
+        page: 253
+    names: ["Rig", "Jarl"]
+    note: >-
+      Narrative stanza; Heimdall is not named (see ri0). The gift of runes is
+      one of Bellows's reasons for taking Rig for Othin (edition-notes be-p203).
+
+  - id: ri46
+    work: rigsthula
+    passage: "44–46"
+    volume: poetic-edda
+    pages: [254, 255]
+    topics: [myth, names, children]
+    story: rig-and-the-three-classes
+    says: >-
+      Jarl's youngest son, Kon the Young, learns runes. He shares them with
+      Rig-Jarl, is craftier and wiser than he, and wins the right to be called
+      Rig himself and to know runes.
+    quotes:
+      - text: "With Rig-Jarl soon the runes he shared, More crafty he was, and greater his wisdom ; The right he sought, and soon he won it, Rig to be called, and runes to know."
+        page: 255
+    names: ["Kon", "Rig-Jarl", "Rig"]
+    note: >-
+      Here Rig is a title that passes to men, no longer the god. The manuscript
+      breaks off soon after (stanza 49), so the end of the poem is lost.
+
+silent:
+  - topic: siblings
+    how: >-
+      No hit and no page read names a brother or sister.
+  - topic: consorts
+    how: >-
+      No hit names a wife. The women of the Rigsthula are the wives of their
+      hosts, and the poem calls the guest Rig, not Heimdall.
+  - topic: worship
+    how: >-
+      No hit and no page read speaks of a sacrifice, a temple or a prayer to
+      Heimdall.
+  - topic: festivals
+    how: >-
+      No hit names a feast of Heimdall.

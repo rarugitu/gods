@@ -1,0 +1,136 @@
+god: norse/idun
+source: poetic-edda
+harvested: 2026-12-24
+
+search:
+  - how: >-
+      node tools/sources/find.ts norse/idun --source poetic-edda --content text:
+      13 hits (13 sure), all read in context. Only four stand in the poem and
+      its prose, all in the Lokasenna; the other nine are Bellows's footnotes
+      (edition-notes.yaml).
+  - how: >-
+      Scan pages 41–67, 121–150, 153–158, 178–226 and 235–274 (Voluspo,
+      Grimnismol, most of the Skirnismol, Hymiskvitha to Thrymskvitha, Baldrs
+      Draumar, Rigsthula, Hyndluljoth) were read whole. The other poems were
+      searched by name.
+  - how: >-
+      What the poems do not tell: no stanza gives Ithun apples, and none tells
+      of the theft by Thjazi. Skirnismol 19–20 has "Eleven apples, all of gold",
+      which Skirnir offers to Gerth, without a word of Ithun; harbarthsljoth 19
+      and lokasenna 50 speak of Thjazi's death without her. Only the footnotes
+      join these places to her (edition-notes be-p113, be-p128). They are not
+      kept here.
+coverage: full
+unread: ""
+
+passages:
+  - id: lo1
+    work: lokasenna
+    passage: "1"
+    volume: poetic-edda
+    pages: [191, 192, 193]
+    topics: [consorts, myth]
+    story: lokis-insults
+    says: >-
+      Bragi comes to Ægir's feast with Ithun, his wife.
+    quotes:
+      - text: "Bragi with Ithun, his wife."
+        page: 192
+    names: ["Ithun", "Bragi", "Ægir"]
+    note: >-
+      Prose of the compiler, not a stanza; the passage index gives it to the
+      stanza next to it.
+
+  - id: lo16
+    work: lokasenna
+    passage: "16"
+    volume: poetic-edda
+    pages: [197]
+    topics: [myth]
+    story: lokis-insults
+    says: >-
+      When Bragi threatens Loki, Ithun asks him to weigh Loki's kinship, since
+      he was chosen as a wish-son, and not to speak words of spite to Loki in
+      Ægir's hall.
+    quotes:
+      - text: "Well, prithee, Bragi, his kinship weigh, Since chosen as wish-son he was ; And speak not to Loki such words of spite Here within Ægir’s hall."
+        page: 197
+    names: ["Ithun", "Bragi", "Loki"]
+    note: >-
+      Speaker: Ithun, to Bragi. A wish-son is an adopted son, Othin's by the
+      footnote. The stanza does not call Bragi her husband; the prose before
+      stanza 1 does.
+
+  - id: lo17
+    work: lokasenna
+    passage: "17"
+    volume: poetic-edda
+    pages: [197, 198]
+    topics: [myth, siblings, appearance]
+    story: lokis-insults
+    says: >-
+      Loki bids Ithun be silent and calls her the most lustful of women in love,
+      since she wound her washed-bright arms about her brother's slayer.
+    quotes:
+      - text: "Be silent, Ithun! thou art, I say,"
+        page: 197
+      - text: "Of women most lustful in love, Since thou thy washed-bright arms didst wind About thy brother’s slayer."
+        page: 198
+    names: ["Ithun"]
+    note: >-
+      Speaker: Loki, to Ithun, as an insult. The stanza names neither the
+      brother nor his slayer, and nobody knows who they were (footnote,
+      edition-notes be-p157). It does not say that the slayer is Bragi. She
+      neither denies nor explains it (stanza 18).
+
+  - id: lo18
+    work: lokasenna
+    passage: "18"
+    volume: poetic-edda
+    pages: [198]
+    topics: [myth]
+    story: lokis-insults
+    says: >-
+      Ithun answers that she speaks no spiteful words to Loki in Ægir's hall.
+      She calms Bragi, who is hot with beer, for she does not want the two to
+      fight.
+    quotes:
+      - text: "To Loki I speak not with spiteful words Here within Ægir’s hall; And Bragi I calm, who is hot with beer, For I wish not that fierce they should fight."
+        page: 198
+    names: ["Ithun", "Loki", "Bragi"]
+    note: >-
+      Speaker: Ithun. Her last words in the poems.
+
+silent:
+  - topic: names
+    how: >-
+      No stanza gives a by-name of Ithun or a meaning of her name.
+  - topic: domains
+    how: >-
+      No stanza says what she is goddess of; "goddess of youth" stands in
+      footnotes only (scan pages 142 and 192).
+  - topic: symbols
+    how: >-
+      No stanza gives her the apples or anything else. "Apples" was searched:
+      only skirnismol 19–20, where they belong to Freyr's wooing.
+  - topic: parents
+    how: >-
+      No hit and no page read names her father or mother.
+  - topic: children
+    how: >-
+      No hit and no page read names a child.
+  - topic: birth
+    how: >-
+      No hit and no page read tells of her birth or childhood.
+  - topic: worship
+    how: >-
+      No hit speaks of a sacrifice, a temple or a prayer to her.
+  - topic: festivals
+    how: >-
+      No hit names a feast of hers.
+  - topic: variant
+    how: >-
+      The four places do not disagree with one another.
+  - topic: other
+    how: >-
+      Nothing left over that is not under another topic.

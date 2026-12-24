@@ -1,0 +1,195 @@
+god: norse/idun
+source: juengere-edda
+harvested: 2026-12-24
+
+search:
+  - how: "node tools/sources/find.ts norse/idun --source juengere-edda --content text: 21 hits (21 sure), all read in context"
+  - how: "This file holds only what confirms, corrects or adds to prose-edda, the same work in English, whose file has the full account; a topic without a passage here is not silent for that reason"
+  - how: "Read whole, for five gods at once: Gylfis Betörung 1 to 4, 15 to 17, 22 to 34, 40, 41 and 49 to 53 (scan pages 56–59, 69–73, 78–87, 93, 94, 110–122) and Die Dichtersprache 1, 5 to 16, 22, 33 and 34 (scan pages 124–131, 147–151, 168–173, 184–186); the other chapters by their hits, with the lines around them"
+  - how: "The recognised Fraktur has many errors (long s as 'f', F as 'S', K as 'B', 'R' or 'P', G as 'B', I as 'J'). Quotes keep them as stored; the forms in `names` are the harvester's reading"
+  - how: "Excluded, never quoted or used: the stanzas translated by Felix Genzmer. The stanzas of chapter 22 are Felix Niedner's and may be used. Hits in the Strophenverzeichnis (from scan page 282) have no address"
+coverage: full
+unread: ""
+
+passages:
+  # Gylfis Betörung. Hoch, Ebenhoch and Dritt answer Gangleri (King Gylfi).
+  - id: gy26
+    work: gylfaginning
+    passage: "26"
+    volume: juengere-edda
+    pages: [81]
+    topics: [consorts, symbols, domains]
+    says: >-
+      Idun is Bragi's wife. In her chest she keeps the apples that the gods
+      will eat when they grow old. Then they all become young again and
+      stay so until Ragnarök.
+    quotes:
+      - text: "Sie verwahrt in ihrer Truhe die Äpfel, welche die Götter verzehren werden, wenn fie altern"
+        page: 81
+      - text: "dann werden fie alle wieder jung und bleiben es bis zum"
+        page: 81
+    names: [Bragi, Idun]
+    note: "Confirms prose-edda gylfe 26 (g26a, g26b)."
+
+  # Die Dichtersprache. Bragi tells the story to Ägir.
+  - id: sk1a
+    work: skaldskaparmal
+    passage: "1"
+    volume: juengere-edda
+    pages: [124, 125]
+    topics: [myth]
+    story: theft-of-idun
+    says: >-
+      Odin, Loki and Hönir wanted to cook an ox in a 'Seydir', but it stayed
+      raw through the doing of an eagle in the oak. Loki struck him with a
+      pole and was dragged along. The eagle let him go only for the promise
+      to bring Idun and her apples out of Asgard.
+    quotes:
+      - text: "endlich verfpreche, Idun mit ihren Üpfeln aus Asgard heraus⸗ zuſchaffen"
+        page: 125
+    names: [Idun, Asgard, Loki, Odin, Hönir]
+    note: "Confirms prose-edda brage 2 (b2a), and corrects it on one point: the ox is not boiled in a broth but done in a 'Seydir', where meat was cooked between hot stones (translator's footnote, scan page 124)."
+
+  - id: sk1b
+    work: skaldskaparmal
+    passage: "1"
+    volume: juengere-edda
+    pages: [125, 126]
+    topics: [myth]
+    story: theft-of-idun
+    says: >-
+      Loki lured Idun before the gates of Asgard and into a wood with talk
+      of apples that she would like, and had her bring her own to compare.
+      The giant Thjazi came as an eagle and flew off with her to
+      Thrymheim. The Aesir soon grew gray and old. Loki was threatened with
+      death or torture and offered to look for Idun in the land of the
+      giants, if Freyja would lend him her falcon-guise.
+    quotes:
+      - text: "ihre Üpfel mitzunehmen, um fie mit jenen zu ver- gleichen"
+        page: 125
+      - text: "Den Afen befam Iduns Verſchwinden ſchlecht"
+        page: 125
+    names: [Loki, Idun, Thjazi, Thrymheim, Freyja]
+    note: "Confirms prose-edda brage 2 (b2b, b2c)."
+
+  - id: sk1c
+    work: skaldskaparmal
+    passage: "1"
+    volume: juengere-edda
+    pages: [126]
+    topics: [myth]
+    story: theft-of-idun
+    says: >-
+      Loki found Idun alone, for Thjazi had rowed out to sea. He changed her
+      into the shape of a nut and flew away with her in his claws. Thjazi
+      followed as an eagle with a loud rushing. The falcon dropped inside
+      the wall of Asgard, the Aesir set shavings on fire, the eagle's
+      feathers caught fire, and the Aesir killed Thjazi within their gate.
+    quotes:
+      - text: "nahm fie zwifchen die Rlauen und flog aus Leibeskraͤften davon"
+        page: 126
+      - text: "den Riefen Thjazi innerhalb des Afentors, ein Totfchlag, der weitberühmt geworben ift"
+        page: 126
+    names: [Loki, Idun, Thjazi, Asgard]
+    note: "Confirms prose-edda brage 2 (b2d, b2e). Here too nothing is said of how Idun got her own shape back or the gods their youth."
+
+  - id: sk10
+    work: skaldskaparmal
+    passage: "10"
+    volume: juengere-edda
+    pages: [149]
+    topics: [consorts]
+    says: >-
+      In the language of poetry Bragi is called Idun's husband.
+    quotes:
+      - text: "Man nennt ihn Jduns Mann"
+        page: 149
+    names: [Idun, Bragi]
+    note: "Not in prose-edda: Anderson's Extracts leave this chapter out. 'Ihn' is Bragi. It confirms the marriage of gylfaginning 26 (gy26)."
+
+  - id: sk16
+    work: skaldskaparmal
+    passage: "16"
+    volume: juengere-edda
+    pages: [150, 151]
+    topics: [myth, symbols]
+    story: theft-of-idun
+    says: >-
+      Among the names for Loki in poetry is thief of Idun's apples.
+    quotes:
+      - text: "Üpfel der Jdun, des Sleipnir Verwandten"
+        page: 151
+    names: [Idun, Loki]
+    note: "Not in prose-edda: Anderson's Extracts leave this chapter out. The word 'Dieb' (thief) stands on scan page 150, before a list of what he stole that runs over the page break."
+
+  - id: sk22a
+    work: skaldskaparmal
+    passage: "22"
+    volume: juengere-edda
+    pages: [168]
+    topics: [names, consorts, symbols, domains]
+    says: >-
+      Idun is called Bragi's wife and keeper of the apples, which are
+      themselves called the remedy of the Aesir against age. She is also
+      the booty of the giant Thjazi, who carried her off from Asgard.
+    quotes:
+      - text: "Srau, Derwahrerin der Apfel, welche ihrerfeits „der Afen Altersgift” heißen"
+        page: 168
+    names: [Bragi, Idun, Thjazi]
+    note: "Confirms prose-edda poetical-diction p. 184 (p184). 'Altersgift' is literally the 'age-poison' of the Aesir; Anderson has 'the medicine to bar old age'."
+
+  - id: sk22b
+    work: skaldskaparmal
+    passage: "22"
+    volume: juengere-edda
+    pages: [171, 172]
+    topics: [myth, domains]
+    story: theft-of-idun
+    says: >-
+      In Thjodolf's Haustlöng the giant demands the maid through whose means
+      the gods never grow old, and Loki brings her. The giants are glad when
+      Idun has come to their land from the south. The gods, gray and aged,
+      go to council.
+    quotes:
+      - text: "Um die Maid, durch der’n Mittel Maͤcht' Walballs* nie altern."
+        page: 171
+      - text: "Ja geſchritten war Jdun.? Eilte grau, gealtert"
+        page: 172
+    names: [Idun, Loki]
+    note: "Confirms prose-edda poetical-diction p. 186 (p186a). Stanzas 100 and 101, translated by Felix Niedner. The marks '*' and '?' in the quotes are footnote signs of the print. That the maid is Idun, owner of the apples, is said by the footnote."
+
+  - id: sk22c
+    work: skaldskaparmal
+    passage: "22"
+    volume: juengere-edda
+    pages: [172, 173]
+    topics: [myth]
+    story: theft-of-idun
+    says: >-
+      The gods bind Loki and threaten him in anger if he does not bring the
+      splendid maid back to them. He flies out in the shape of a hawk, the
+      giant pursues him as an eagle, and the fire of the gods consumes the
+      giant.
+    quotes:
+      - text: "Bis all’ fah’n: Gefn Ales! Unheils Schmied? gebunden"
+        page: 172
+      - text: "Schäfte-Späne brannten"
+        page: 173
+    names: [Idun, Loki]
+    note: "Corrects prose-edda poetical-diction p. 186–187 (p186b): not Thor alone but the gods together threaten Loki ('Voll Zorn los sie poltern'). Stanzas 102 to 104, translated by Felix Niedner. The verses do not name Idun or Loki; the footnotes explain the circumlocutions."
+
+silent:
+  - topic: parents
+    how: "None is named."
+  - topic: siblings
+    how: "None is named."
+  - topic: children
+    how: "None is named."
+  - topic: birth
+    how: "Nothing is told of it."
+  - topic: worship
+    how: "No temple, sacrifice or prayer is hers."
+  - topic: festivals
+    how: "No feast of people in her honour is named."
+  - topic: appearance
+    how: "Nothing is told of her looks."

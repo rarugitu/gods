@@ -1,0 +1,431 @@
+god: norse/hel
+source: poetic-edda
+harvested: 2026-12-24
+
+search:
+  - how: >-
+      node tools/sources/find.ts norse/hel --source poetic-edda --content text:
+      33 hits (all to read, the goddess and her realm have one name), all read
+      in context. Bellows's footnotes among them are in edition-notes.yaml.
+  - how: >-
+      The words "hell", "Niflhel", "Hel-way", "gate of death" and "the dead"
+      were searched in the whole volume, because the name map has only "Hel".
+      Bellows prints "hell" in small letters where he means the place.
+  - how: >-
+      Scan pages 41–67, 121–150, 153–158, 178–226 and 235–274 (Voluspo,
+      Grimnismol, most of the Skirnismol, Hymiskvitha to Thrymskvitha, Baldrs
+      Draumar, Rigsthula, Hyndluljoth) were read whole; the other poems by their
+      hits.
+  - how: >-
+      The place and the goddess: most passages mean the place or leave it open,
+      and each note says which. Only three can be read of a person: grimnismol
+      31 ("lives Hel"), fafnismol 21 ("Hel shall have thee") and atlamol 51
+      ("Hel has the half"). No poem lets her act or speak.
+  - how: >-
+      What the poems do not tell: that Hel is a daughter of Loki, that Othin
+      sent her to Niflheim, how she looks, her hall and servants, or Hermoth's
+      ride to win Baldr back. Hyndluljoth 42 names the wolf and, without a name,
+      another monster as Loki's offspring, but not her. Hermoth is named in
+      hyndluljoth 2 without the ride.
+  - how: >-
+      Left out as mere phrases for "kill" or "die": harbarthsljoth 27, reginsmol
+      1, fafnismol 10, 34 and 39, helreith-brynhildar 8, atlamol 38, 41, 45, 52
+      and 91. Left out too: guthrunarhvot 20, where Guthrun reminds the dead
+      Sigurth that he would come to her from hell. All have "hell" as a place.
+coverage: full
+unread: ""
+
+passages:
+  - id: vo38
+    work: voluspo
+    passage: "38–39"
+    volume: poetic-edda
+    pages: [57]
+    topics: [other]
+    says: >-
+      The wise-woman saw a hall far from the sun on Nastrond, its doors to the
+      north. Venom drops through the smoke-vent, and serpents wind around the
+      walls. Treacherous men, murderers and those who seduce the wives of men
+      wade through wild rivers there; Nithhogg sucks the blood of the slain, and
+      the wolf tears men.
+    quotes:
+      - text: "A hall I saw, far from the sun, On Nastrond it stands, and the doors face north; Venom drops through the smoke-vent down, For around the walls do serpents wind."
+        page: 57
+      - text: "I saw there wading through rivers wild Treacherous men and murderers too,"
+        page: 57
+    names: ["Nastrond", "Nithhogg"]
+    note: >-
+      The place: a hall of punishment for the dead. Neither stanza prints Hel;
+      only the footnote says that Nastrond is the land of the dead ruled by the
+      goddess Hel (edition-notes be-p17). Speaker: a wise-woman, to Othin.
+      Stanza 39 is almost certainly corrupt, and its third line presumably added
+      (footnote).
+
+  - id: vo43
+    work: voluspo
+    passage: "43–44"
+    volume: poetic-edda
+    pages: [59]
+    topics: [myth, other]
+    story: ragnarok
+    says: >-
+      While Gollinkambi wakes the heroes in Othin's hall, another cock, the
+      rust-red bird at the bars of Hel, crows beneath the earth. Garm howls loud
+      before Gnipahellir.
+    quotes:
+      - text: "And beneath the earth does another crow, The rust-red bird at the bars of Hel."
+        page: 59
+      - text: "Now Garm howls loud before Gnipahellir,"
+        page: 59
+    names: ["Hel", "Garm", "Gnipahellir", "Gollinkambi"]
+    note: >-
+      The place, beneath the earth, with bars. That Garm guards the gates of
+      Hel's kingdom, and that Gnipahellir is the way into the world of the dead,
+      is in the footnote only (edition-notes be-p19). Speaker: a wise-woman, to
+      Othin.
+
+  - id: vo46
+    work: voluspo
+    passage: "46"
+    volume: poetic-edda
+    pages: [60]
+    topics: [myth]
+    story: ragnarok
+    says: >-
+      When Heimdall blows his horn, all who are on Hel-roads quake in fear.
+    quotes:
+      - text: "In fear quake all who on Hel-roads are."
+        page: 60
+    names: ["Hel-roads", "Heimdall"]
+    note: >-
+      The place: the roads of the dead. The line is missing in Regius and is
+      taken from the Hauksbok (footnote).
+
+  - id: vo51
+    work: voluspo
+    passage: "51"
+    volume: poetic-edda
+    pages: [62]
+    topics: [myth, variant]
+    story: ragnarok
+    says: >-
+      From the north a ship sails over the sea with the people of Hel, and Loki
+      stands at the helm.
+    quotes:
+      - text: "O’er the sea from the north there sails a ship With the people of Hel, at the helm stands Loki ;"
+        page: 62
+    names: ["Hel", "Loki"]
+    note: >-
+      The people of the goddess or of the place; the line leaves it open. Do not
+      rest a statement on it: "people of Hel" is the editor's change, and both
+      manuscripts have "people of Muspell"; "north" is a guess for "east"
+      (edition-notes be-p22). Variant: the printed text against the manuscripts.
+
+  - id: vo52
+    work: voluspo
+    passage: "52"
+    volume: poetic-edda
+    pages: [62]
+    topics: [myth]
+    story: ragnarok
+    says: >-
+      When Surt comes from the south, the crags break, the dead throng Hel-way
+      and heaven is cloven.
+    quotes:
+      - text: "The dead throng Hel-way, and heaven is cloven."
+        page: 62
+    names: ["Hel-way", "Surt"]
+    note: >-
+      The place: the way of the dead.
+
+  - id: va43
+    work: vafthruthnismol
+    passage: "43"
+    volume: poetic-edda
+    pages: [120]
+    topics: [names, other]
+    says: >-
+      The giant Vafthruthnir has come to nine worlds, to Niflhel beneath, the
+      home where dead men dwell.
+    quotes:
+      - text: "To nine worlds came I, to Niflhel beneath, The home where dead men dwell."
+        page: 120
+    names: ["Niflhel"]
+    note: >-
+      The place. Speaker: the giant Vafthruthnir, to Othin. The stanza does not
+      name a ruler. Niflhel is "Dark-Hell" (footnote).
+
+  - id: gr28
+    work: grimnismol
+    passage: "28"
+    volume: poetic-edda
+    pages: [135]
+    topics: [other]
+    says: >-
+      Gjol, Leipt and other rivers go among men and from there fall to Hel.
+    quotes:
+      - text: "Gjol and Leipt, that go among men, And hence they fall to Hel."
+        page: 135
+    names: ["Hel", "Gjol", "Leipt"]
+    note: >-
+      The place. Speaker: Othin, disguised as Grimnir. The whole list of rivers
+      may be an addition (footnote).
+
+  - id: gr31
+    work: grimnismol
+    passage: "31"
+    volume: poetic-edda
+    pages: [137]
+    topics: [other]
+    says: >-
+      Three roots run three ways under the ash Yggdrasil: beneath the first
+      lives Hel, beneath the second the frost-giants, beneath the last are the
+      lands of men.
+    quotes:
+      - text: "’Neath the first lives Hel, ’neath the second the frost-giants, ’Neath the last are the lands of men."
+        page: 137
+    names: ["Hel", "Yggdrasil"]
+    note: >-
+      The goddess, by the word "lives": the plainest place in the poems for Hel
+      as a person, with a dwelling under a root of the tree. Speaker: Othin,
+      disguised as Grimnir.
+
+  - id: sk27
+    work: skirnismol
+    passage: "27"
+    volume: poetic-edda
+    pages: [155]
+    topics: [myth]
+    story: freyr-and-gerd
+    says: >-
+      Skirnir threatens Gerth that she shall sit for ever on the eagle's hill
+      and gaze on the gates of Hel.
+    quotes:
+      - text: "On the eagle’s hill shalt thou ever sit, And gaze on the gates of Hel ;"
+        page: 155
+    names: ["Hel"]
+    note: >-
+      The place, with gates. Speaker: Skirnir, in his curse on Gerth. The line
+      is emended; the manuscripts' line may be rendered "And look and hanker for
+      hell" (footnote, edition-notes be-p115).
+
+  - id: sk35
+    work: skirnismol
+    passage: "35"
+    volume: poetic-edda
+    pages: [158]
+    topics: [myth]
+    story: freyr-and-gerd
+    says: >-
+      The giant Hrimgrimnir shall have Gerth in the depth by the doors of Hel.
+    quotes:
+      - text: "Hrimgrimnir is he, the giant who shall have thee In the depth by the doors of Hel;"
+        page: 158
+    names: ["Hel", "Hrimgrimnir"]
+    note: >-
+      The place, in the depth, with doors. Speaker: Skirnir, in his curse on
+      Gerth.
+
+  - id: lo63
+    work: lokasenna
+    passage: "63"
+    volume: poetic-edda
+    pages: [211, 212]
+    topics: [myth]
+    story: lokis-insults
+    says: >-
+      Thor threatens Loki that the slayer of Hrungnir shall send him to hell,
+      down to the gate of death.
+    quotes:
+      - text: "The slayer of Hrungnir shall send thee to hell, And down to the gate of death."
+        page: 212
+    names: ["Hrungnir"]
+    note: >-
+      The place, below, with a gate. Speaker: Thor, to Loki. Hrungnir's slayer
+      is the hammer (footnote).
+
+  - id: al14
+    work: alvissmol
+    passage: "14"
+    volume: poetic-edda
+    pages: [228]
+    topics: [other]
+    says: >-
+      Those in the house of hell have a word of their own for the moon, as men,
+      gods, giants, dwarfs and elves have theirs: they call it "The Wheel".
+    quotes:
+      - text: "‘The Wheel’ in the house of hell;"
+        page: 228
+    names: []
+    note: >-
+      The place, counted like one of the worlds. Speaker: the dwarf Alvis, to
+      Thor. The same in stanzas 18, 20, 26, 28, 32 and 34 for the cloud, the
+      wind, fire, the wood, grain and ale. That the dead are meant is probable,
+      not certain (footnotes, edition-notes be-p187).
+
+  - id: bd2
+    work: baldrs-draumar
+    passage: "2–3"
+    volume: poetic-edda
+    pages: [236]
+    topics: [myth, other]
+    story: death-of-baldr
+    says: >-
+      After Baldr's evil dreams Othin rides Sleipnir down to deep Niflhel. A
+      hound that comes from hell, bloody on its breast, meets him and howls at
+      him from afar. The earth resounds until he reaches the high house of Hel.
+    quotes:
+      - text: "Thence rode he down to Niflhel deep, And the hound he met that came from hell."
+        page: 236
+      - text: "Bloody he was on his breast before, At the father of magic he howled from afar; Forward rode Othin, the earth resounded Till the house so high of Hel he reached."
+        page: 236
+    names: ["Hel", "Niflhel", "Othin", "Sleipnir"]
+    note: >-
+      Niflhel and hell are the place; "the house so high of Hel" can be read of
+      the goddess, whose house it is, but she does not appear. The hound has no
+      name; the footnote calls it Garm.
+
+  - id: bd6
+    work: baldrs-draumar
+    passage: "4–7"
+    volume: poetic-edda
+    pages: [236, 237, 238]
+    topics: [myth, other]
+    story: death-of-baldr
+    says: >-
+      By the eastern door Othin raises a wise-woman from her grave. He bids her
+      speak of hell and asks for whom the benches are bright with rings and the
+      platforms decked with gold. She answers that the mead is brewed here for
+      Baldr; a shield lies over it.
+    quotes:
+      - text: "Speak thou of hell, for of heaven I know : For whom are the benches bright with rings, And the platforms gay bedecked with gold?"
+        page: 237
+      - text: "Here for Baldr the mead is brewed, The shining drink, and a shield lies o’er it;"
+        page: 237
+    names: ["Baldr", "Vegtam", "Othin"]
+    note: >-
+      The place: a hall made ready for a guest. Speakers: Othin, who calls
+      himself Vegtam, and the wise-woman. She is not Hel. The text of Othin's
+      last two lines is somewhat uncertain (footnote).
+
+  - id: sv8
+    work: svipdagsmol
+    passage: "8"
+    volume: poetic-edda
+    pages: [276, 277]
+    topics: [other]
+    says: >-
+      Groa's charm for her son: if threatening streams bring danger of death,
+      Horn and Ruth shall turn to Hel and the waters fail before him.
+    quotes:
+      - text: "Yet to Hel shall turn both Horn and Ruth, And before thee the waters shall fail."
+        page: 277
+    names: ["Hel", "Horn", "Ruth"]
+    note: >-
+      The place, to which rivers run, as in grimnismol 28. Speaker: the dead
+      Groa, to Svipdag. A late poem.
+
+  - id: sv41
+    work: svipdagsmol
+    passage: "41"
+    volume: poetic-edda
+    pages: [285]
+    topics: [other]
+    says: >-
+      Svipdag asks what weapon can send the cock Vithofnir to the house of Hel
+      below.
+    quotes:
+      - text: "What weapon can send Vithofnir to seek The house of Hel below?"
+        page: 285
+    names: ["Hel", "Vithofnir"]
+    note: >-
+      The place, below; "house of Hel" can also be read of the goddess. Speaker:
+      Svipdag, to Fjolsvith. The answer has "the doors of death" (stanza 42). A
+      late poem.
+
+  - id: fa21
+    work: fafnismol
+    passage: "21"
+    volume: poetic-edda
+    pages: [419]
+    topics: [domains]
+    says: >-
+      Sigurth tells the dying Fafnir that he fights with death, lying where Hel
+      shall have him.
+    quotes:
+      - text: "And, Fafnir, thou with death dost fight, Lying where Hel shall have thee."
+        page: 419
+    names: ["Hel", "Fafnir"]
+    note: >-
+      The goddess, or death as a person: Hel is the one who takes the dead.
+      Speaker: Sigurth, to Fafnir.
+
+  - id: at51
+    work: atlamol-en-gronlenzku
+    passage: "51"
+    volume: poetic-edda
+    pages: [560]
+    topics: [domains]
+    says: >-
+      Atli says that of five brothers Hel now has the half, and two lie smitten.
+    quotes:
+      - text: "Now Hel has the half, and two smitten lie here ;"
+        page: 560
+    names: ["Hel"]
+    note: >-
+      The goddess or the place; the line leaves it open. Speaker: Atli, to
+      Guthrun. In stanza 91 Guthrun tells Atli that quarrels brought the brothers
+      to battle and that half of them went to hell: here men who fell fighting
+      come to Hel, against the tradition in edition-notes be-p196 and la-p231.
+
+  - id: hb1
+    work: helreith-brynhildar
+    passage: "1"
+    volume: poetic-edda
+    pages: [484, 485]
+    topics: [other]
+    says: >-
+      Brynhild was burned on a wagon covered with a rich cloth. It is told that
+      she went in the wagon on Hel-way and passed a house where a giantess lived,
+      who would not let her go by.
+    quotes:
+      - text: "Thus it is told, that Brynhild went in the wagon on Hel-way, and passed by a house where dwelt a certain giantess."
+        page: 485
+      - text: "Thou shalt not further forward fare, My dwelling ribbed with rocks across;"
+        page: 485
+    names: ["Hel-way", "Brynhild"]
+    note: >-
+      The place: the way of the dead. The first quote is prose of the compiler,
+      the second is spoken by the giantess, who is not called Hel. In the last
+      stanza (14) Brynhild says that she and Sigurth shall live together.
+
+silent:
+  - topic: symbols
+    how: >-
+      No stanza gives the goddess an animal, a plant or an object. The hound and
+      the cock belong to the place.
+  - topic: parents
+    how: >-
+      No stanza names her father or mother; Loki and Angrbotha stand in
+      footnotes only (scan pages 57, 186, 236 and 271).
+  - topic: siblings
+    how: >-
+      No stanza calls the wolf or the serpent her brother.
+  - topic: consorts
+    how: >-
+      No hit names a husband or lover.
+  - topic: children
+    how: >-
+      No hit names a child.
+  - topic: birth
+    how: >-
+      No hit and no page read tells of her birth or childhood.
+  - topic: worship
+    how: >-
+      No hit speaks of a sacrifice, a temple or a prayer to her.
+  - topic: festivals
+    how: >-
+      No hit names a feast of hers.
+  - topic: appearance
+    how: >-
+      No hit describes how she looks.

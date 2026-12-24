@@ -1,0 +1,204 @@
+god: norse/bragi
+source: poetic-edda
+harvested: 2026-12-24
+
+search:
+  - how: >-
+      node tools/sources/find.ts norse/bragi --source poetic-edda --content
+      text: 27 hits (all to read, the name is ambiguous), all read in context.
+      Bellows's footnotes among them are in edition-notes.yaml.
+  - how: >-
+      Not the god: Bragi the son of Hogni and brother of Sigrun
+      (helgakvitha-hundingsbana-ii, prose before stanza 17 and stanza 18, scan
+      pages 360–361), a man who falls at Frekastein; and Bragalund, a place
+      (stanza 8 of the same poem, scan page 356). The poet Bragi Boddason is
+      named in a footnote only (scan page 142).
+  - how: >-
+      Scan pages 41–67, 121–150, 153–158, 178–226 and 235–274 (Voluspo,
+      Grimnismol, most of the Skirnismol, Hymiskvitha to Thrymskvitha, Baldrs
+      Draumar, Rigsthula, Hyndluljoth) were read whole, the other poems searched
+      by name.
+  - how: >-
+      What the poems do not tell: whose son he is, any deed of his, a part in
+      Valhall or at Ragnarok. "God of poetry" is the footnotes' word; the poems
+      have only "Bragi of skalds".
+coverage: full
+unread: ""
+
+passages:
+  - id: gr44
+    work: grimnismol
+    passage: "44"
+    volume: poetic-edda
+    pages: [142]
+    topics: [domains, other]
+    says: >-
+      In a list of the best of each kind, Bragi is the best of skalds, as Othin
+      is the greatest of the gods and Bilrost the best of bridges.
+    quotes:
+      - text: "Bilrost of bridges, Bragi of skalds, Hobrok of hawks, and Garm of hounds."
+        page: 142
+      - text: "Of all the gods is Othin the greatest,"
+        page: 142
+    names: ["Bragi", "Othin", "Bilrost"]
+    note: >-
+      Speaker: Othin, disguised as Grimnir, in the hall of Geirröth. "Best"
+      carries over from the lines before ("Skithblathnir best of boats"). The
+      stanza does not call Bragi a god and would also fit a human poet; the
+      footnote takes him for the god and mentions the skald Bragi Boddason
+      (edition-notes be-p102). Bellows holds the stanza for almost certainly
+      interpolated.
+
+  - id: lo1
+    work: lokasenna
+    passage: "1"
+    volume: poetic-edda
+    pages: [191, 192, 193]
+    topics: [consorts, myth]
+    story: lokis-insults
+    says: >-
+      Bragi is a guest at Ægir's feast with Ithun, his wife.
+    quotes:
+      - text: "Bragi with Ithun, his wife."
+        page: 192
+    names: ["Bragi", "Ithun", "Ægir"]
+    note: >-
+      Prose of the compiler, not a stanza; the passage index gives it to the
+      stanza next to it.
+
+  - id: lo8
+    work: lokasenna
+    passage: "8"
+    volume: poetic-edda
+    pages: [195]
+    topics: [myth]
+    story: lokis-insults
+    says: >-
+      When Loki comes back and asks for a seat, Bragi is the first to answer:
+      the gods will never again make a place for him, for they know well whom
+      they want at their feasts.
+    quotes:
+      - text: "A place and a seat will the gods prepare No more in their midst for thee; For the gods know well what men they wish To find at their mighty feasts."
+        page: 195
+    names: ["Bragi"]
+    note: >-
+      Speaker: Bragi, to Loki. Loki turns past him to Othin, who has a seat
+      found (stanzas 9–10).
+
+  - id: lo11
+    work: lokasenna
+    passage: "11–12"
+    volume: poetic-edda
+    pages: [196]
+    topics: [myth]
+    story: lokis-insults
+    says: >-
+      Loki greets all gods and goddesses save the one god who sits yonder on the
+      bench, Bragi. Bragi offers a horse, a sword and a ring from his hoard, so
+      that Loki may not stir up hatred among the gods.
+    quotes:
+      - text: "Save for the god who yonder sits, Bragi there on the bench."
+        page: 196
+      - text: "A horse and a sword from my hoard will I give, And a ring gives Bragi to boot, That hatred thou makst not among the gods;"
+        page: 196
+    names: ["Bragi", "Loki"]
+    note: >-
+      Speakers: Loki to the gods (11); Bragi to Loki (12). Here Loki calls Bragi
+      a god: the one place in the poems that does so outright.
+
+  - id: lo13
+    work: lokasenna
+    passage: "13–15"
+    volume: poetic-edda
+    pages: [196, 197]
+    topics: [myth, names]
+    story: lokis-insults
+    says: >-
+      Loki says that Bragi will never be rich in horses and rings, and calls him
+      the least brave in battle of all gods and elves there. Bragi answers that,
+      were he outside and not in Ægir's hall, he would carry Loki's head away in
+      his hands. Loki mocks him as "adorner of benches", bold only in his seat,
+      and bids him go out and fight.
+    quotes:
+      - text: "Of the gods and elves here together met Least brave in battle art thou,"
+        page: 196
+      - text: "Thine head would I bear in mine hands away, And pay thee the price of thy lies."
+        page: 197
+      - text: "In thy seat art thou bold, not so are thy deeds, Bragi, adorner of benches!"
+        page: 197
+    names: ["Bragi", "Loki", "adorner of benches"]
+    note: >-
+      Speakers: Loki (13), Bragi (14), Loki (15). Why Loki calls him a coward is
+      not clear (edition-notes be-p155). The line "And shyest thou art of the
+      shot" is held for spurious by some, and the last line of stanza 14 is
+      obscure (footnotes).
+
+  - id: lo16
+    work: lokasenna
+    passage: "16–18"
+    volume: poetic-edda
+    pages: [197, 198]
+    topics: [myth]
+    story: lokis-insults
+    says: >-
+      Ithun asks Bragi to weigh Loki's kinship and to speak no words of spite.
+      After Loki has insulted her too, she says that she calms Bragi, who is hot
+      with beer, so that the two do not fight.
+    quotes:
+      - text: "Well, prithee, Bragi, his kinship weigh,"
+        page: 197
+      - text: "And Bragi I calm, who is hot with beer, For I wish not that fierce they should fight."
+        page: 198
+    names: ["Bragi", "Ithun", "Loki"]
+    note: >-
+      Speaker of both quotes: Ithun. Bragi says no more in the poem. Loki's
+      charge against Ithun, her brother's slayer (stanza 17), does not name
+      Bragi.
+
+  - id: si16
+    work: sigrdrifumol
+    passage: "15–16"
+    volume: poetic-edda
+    pages: [436, 437]
+    topics: [other]
+    says: >-
+      Among the many things on which runes are to be written is Bragi's tongue.
+    quotes:
+      - text: "On the paws of the bear, and on Bragi’s tongue,"
+        page: 436
+    names: ["Bragi"]
+    note: >-
+      Speaker: the Valkyrie Sigrdrifa, to Sigurth. Stanza 15 lists the shield
+      before the shining goddess, Arvak, Alsvith and Sleipnir. Stanza 16
+      does not say who Bragi is; the footnote has "the god of poetry".
+
+silent:
+  - topic: symbols
+    how: >-
+      No hit gives him an animal, a plant or an object; the horse, sword and
+      ring of lokasenna 12 are gifts that he offers.
+  - topic: parents
+    how: >-
+      No hit and no page read names his father or mother.
+  - topic: siblings
+    how: >-
+      No hit names a brother or sister of the god. Dag and Sigrun belong to
+      Bragi the son of Hogni.
+  - topic: children
+    how: >-
+      No hit and no page read names a child.
+  - topic: birth
+    how: >-
+      No hit and no page read tells of his birth or childhood.
+  - topic: worship
+    how: >-
+      No hit speaks of a sacrifice, a temple or a prayer to him.
+  - topic: festivals
+    how: >-
+      No hit names a feast of his.
+  - topic: appearance
+    how: >-
+      No hit describes how he looks. The long beard is not in the poems.
+  - topic: variant
+    how: >-
+      The places do not disagree with one another.

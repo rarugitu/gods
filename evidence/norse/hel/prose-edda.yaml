@@ -1,0 +1,253 @@
+god: norse/hel
+source: prose-edda
+harvested: 2026-12-24
+
+search:
+  - how: "node tools/sources/find.ts norse/hel --source prose-edda --content text: 21 hits (0 sure, 21 to read), all read in context. The name means the goddess and the place of the dead; each note says which"
+  - how: "Read whole, for five gods at once: The Fooling of Gylfe 15 to 35, 41 to 43 (beginning) and 50 to 59 (scan pages 80–104, 115–117, 139–158), its Afterword, Brage's Talk with its Afterword (161–176) and the Extracts from the Poetical Diction to scan page 222; the other pages by their hits"
+  - how: "Every passage kept here was compared with the same passage of juengere-edda; the result opens each note. Where the two differ, `says` states only what both carry"
+  - how: "Passed over: Nastrand and Hvergelmer, where perjurers, murderers and the dead are tormented (gylfe 57, scan pages 155, 156). The book calls neither of them Hel and does not name the goddess there"
+  - how: "Anderson's own pages (preface, introduction, notes, vocabulary, index) and his footnotes are not harvested here; they belong to edition-notes"
+coverage: full
+unread: ""
+
+passages:
+  # The Fooling of Gylfe. Har, Jafnhar and Thride answer Ganglere (King Gylfe).
+  - id: g3
+    work: gylfe
+    passage: "3"
+    volume: prose-edda
+    pages: [62, 63]
+    topics: [domains]
+    says: >-
+      The wicked go to Hel after death, and from there to Niflhel, down in
+      the ninth world. The good live with Alfather in Gimle.
+    quotes:
+      - text: "go to Hel, and from her to Niflhel, that is, down into the ninth world"
+        page: 63
+    names: [Hel, Niflhel, Alfather, Gimle]
+    note: "Cross-check: juengere-edda gylfaginning 3 (scan page 58) agrees. Hel is the place here, though Anderson writes 'from her'. The book does not square this with gylfe 34 (g34b), where those who die of sickness or old age come to Hel, without a word of wickedness."
+
+  - id: g4
+    work: gylfe
+    passage: "4"
+    volume: prose-edda
+    pages: [64]
+    topics: [domains]
+    says: >-
+      Long before the earth was made there was Niflheim, with the well
+      Hvergelmer in its midst. Of the rivers that flow from it, Gjoll runs
+      nearest to the gate of Hel.
+    quotes:
+      - text: "Leipt and Gjoll, the last of which is nearest the gate of Hel"
+        page: 64
+    names: [Hvergelmer, Gjoll, Hel]
+    note: "Cross-check: juengere-edda gylfaginning 4 (scan page 59) agrees. Hel is the place. The stored text prints Niflheim as 'Niilheim'."
+
+  - id: g34a
+    work: gylfe
+    passage: "34"
+    volume: prose-edda
+    pages: [99, 100]
+    topics: [parents, siblings, birth, myth]
+    story: children-of-loki
+    says: >-
+      Hel is a child of Loke and the giantess Angerboda. Her brothers are
+      the Fenris-wolf and the Midgard-serpent, Jormungand. The three grew
+      up in Jotunheim. The gods learned from prophecies that much harm
+      would come from them, and Alfather had them brought to him.
+    quotes:
+      - text: "A giantess in Jotunheim, hight Angerboda. With her he begat three children."
+        page: 99
+      - text: "Jormungand, that is, the Midgard- serpent, and the third, Hel"
+        page: 99
+      - text: "Alfather sent some of the gods to take the children and bring them to him"
+        page: 100
+    names: [Loke, Angerboda, Fenris-wolf, Jormungand, Midgard-serpent, Hel, Alfather]
+    note: "Cross-check: juengere-edda gylfaginning 34 (scan pages 83, 84) agrees. The goddess. 'He' in the first quote is Loke."
+
+  - id: g34b
+    work: gylfe
+    passage: "34"
+    volume: prose-edda
+    pages: [100]
+    topics: [domains, myth]
+    story: children-of-loki
+    says: >-
+      Alfather cast Hel down into Niflheim and gave her power over nine
+      worlds. She gives a dwelling to all who are sent to her: those who
+      die of sickness or old age.
+    quotes:
+      - text: "gave her power over nine worlds"
+        page: 100
+      - text: "she should appoint abodes to them that are sent to her, namely, those who die from sickness or old age"
+        page: 100
+    names: [Hel, Alfather]
+    note: "Cross-check: juengere-edda gylfaginning 34 (scan page 84) agrees; it names Odin as the one who cast her down. The goddess. The stored text prints Niflheim as 'Nillheim'. Anderson's footnote doubts the 'nine worlds' and proposes 'the ninth world': for edition-notes."
+
+  - id: g34c
+    work: gylfe
+    passage: "34"
+    volume: prose-edda
+    pages: [100]
+    topics: [domains, other]
+    says: >-
+      Hel has a great dwelling there, with very high walls and huge gates.
+      Her hall is called Eljudner. Her table service is called hunger and
+      her knife starvation. Her manservant is Ganglate, her maid Ganglot.
+      The threshold, the bed and the hangings have names of misfortune too.
+    quotes:
+      - text: "She has there a great mansion, and the walls around it are of strange height, and the gates are huge."
+        page: 100
+      - text: "Her table hight famine ; her knife, starva- tion. Her man-servant's name is Ganglate"
+        page: 100
+      - text: "her bed, care"
+        page: 100
+    names: [Eljudner, Ganglate, Ganglot]
+    note: "Cross-check: juengere-edda gylfaginning 34 (scan page 84) agrees except on the furniture. Table (Anderson), dish ('Schüssel') in the German. Threshold 'stumbling-block', 'Fallende Gefahr' (falling danger). Bed 'care', stored German text 'Sarg' (coffin), which may be a misreading; the page image was not looked at. Hangings of the bed 'gleaming bale', 'Blinkendes Unheil' as a wall hanging. Safe in both: hunger, the knife starvation, the two servants, the gleaming harm of the hangings. The goddess's house."
+
+  - id: g34d
+    work: gylfe
+    passage: "34"
+    volume: prose-edda
+    pages: [100]
+    topics: [appearance]
+    says: >-
+      Hel is half blue and half the colour of flesh, and so she is easily
+      known. Her look is grim.
+    quotes:
+      - text: "One-half of her is blue, and the other half is of the hue of flesh ; hence she is easily known."
+        page: 100
+      - text: "Her looks are very stern and grim."
+        page: 100
+    names: [Hel]
+    note: "Cross-check: juengere-edda gylfaginning 34 (scan page 84) agrees; for the last sentence it has 'sie blickt finster zu Boden' (she looks grimly at the ground). The goddess. Neither says which half is blue, or that a half of her is dead or rotten."
+
+  - id: g50
+    work: gylfe
+    passage: "50"
+    volume: prose-edda
+    pages: [141]
+    topics: [myth]
+    story: death-of-baldr
+    says: >-
+      After Balder's death Frigg asked who would ride the way to Hel, find
+      Balder and offer Hel a ransom to let him go home to Asgard. Hermod
+      took on the ride and set out on Odin's horse Sleipner.
+    quotes:
+      - text: "riding the way to Hel and trying to find Balder, and offering Hel a ransom if she would allow Balder to return home again to Asgard"
+        page: 141
+    names: [Balder, Frigg, Hel, Hermod, Sleipner, Asgard]
+    note: "Cross-check: juengere-edda gylfaginning 49 (scan page 112) agrees except on who Hermod is: 'the Nimble, Odin's swain' (Anderson), 'der Kühne' (the Bold) in the German. Both senses in one sentence: the way to Hel is the place, the ransom is offered to the goddess ('she')."
+
+  - id: g52a
+    work: gylfe
+    passage: "52"
+    volume: prose-edda
+    pages: [143]
+    topics: [myth, domains]
+    story: death-of-baldr
+    says: >-
+      Hermod rode nine nights through deep, dark valleys to the river
+      Gjoll and its bridge, which is covered with gold. The maiden Modgud
+      guards it. She said that five bands of dead men had ridden over it
+      the day before, and that he did not have the colour of the dead.
+      Balder had passed; the way to Hel leads down and to the north.
+    quotes:
+      - text: "he rode nine nights through deep and dark valleys"
+        page: 143
+      - text: "you do not have the hue of dead men. Why do you ride the way to Hel?"
+        page: 143
+      - text: "But downward and northward lies the way to Hel."
+        page: 143
+    names: [Hermod, Modgud, Balder, Hel]
+    note: "Cross-check: juengere-edda gylfaginning 49 (scan pages 113, 114) agrees; the maiden is 'Modgund' there. The bridge 'does not shake less under you alone' (Anderson), 'dröhnt' (booms) in the German. Hel is the place. Anderson calls the river 'Gjallar-river'; it is Gjoll of gylfe 4 (g4)."
+
+  - id: g52b
+    work: gylfe
+    passage: "52"
+    volume: prose-edda
+    pages: [143, 144]
+    topics: [myth, domains]
+    story: death-of-baldr
+    says: >-
+      Hermod's horse leaped over Hel's gate without touching it. In the
+      hall he saw his brother Balder in the high seat and stayed the night.
+      In the morning he asked Hel to let Balder ride home with him. She
+      said that it should be tried whether Balder was so much loved: if all
+      things, living and dead, wept for him, he should go back to the asas;
+      if anything refused, he should stay with Hel.
+    quotes:
+      - text: "the horse leaped over the gate with so much force that he never touched it"
+        page: 143
+      - text: "In the morning he asked Hel whether Balder might ride home with him"
+        page: 143
+      - text: "If all things, said she, both quick and dead, will weep for him, then he shall go back to the asas"
+        page: 144
+    names: [Hermod, Balder, Hel]
+    note: "Cross-check: juengere-edda gylfaginning 49 (scan page 114) agrees. The gate is that of the place; the one who sets the condition is the goddess. The only words of hers in this book. Balder sends gifts back with Hermod and stays."
+
+  - id: g53
+    work: gylfe
+    passage: "53"
+    volume: prose-edda
+    pages: [144]
+    topics: [myth, domains]
+    story: death-of-baldr
+    says: >-
+      The asas asked the whole world to weep Balder out of Hel. All things
+      wept but a giantess in a cave, Thok. In her verse she says that Hel
+      shall keep what she has. So Balder stayed with Hel.
+    quotes:
+      - text: "praying that Balder might be wept out of Hel's power"
+        page: 144
+      - text: "Let Hel keep what she has!"
+        page: 144
+    names: [Balder, Hel, Thok]
+    note: "Cross-check: juengere-edda gylfaginning 49 (scan pages 114, 115) agrees; it has 'aus der Hel' (out of the place) where Anderson has 'out of Hel's power'. For the verse not possible: the German one is excluded. The goddess in the verse. That Balder stays is said by gylfe 54 (he was not 'loosed from Hel') and gylfe 58."
+
+  - id: g55
+    work: gylfe
+    passage: "55"
+    volume: prose-edda
+    pages: [150]
+    topics: [myth]
+    story: ragnarok
+    says: >-
+      At Ragnarok those who belong to Hel come with Loke to the plain of
+      Vigrid.
+    quotes:
+      - text: "all the friends of Hel"
+        page: 150
+    names: [Loke, Hel, Vigrid]
+    note: "Cross-check: juengere-edda gylfaginning 51 (scan page 118) agrees except: 'friends of Hel' (Anderson), 'alle Helbewohner' (all who live in Hel) in the German; `says` fits both. Hel herself is not said to come, and nothing is told of her end."
+
+  - id: g58
+    work: gylfe
+    passage: "58"
+    volume: prose-edda
+    pages: [156]
+    topics: [myth]
+    story: ragnarok
+    says: >-
+      When the earth has risen again from the sea after Ragnarok, Balder
+      and Hoder come from Hel.
+    quotes:
+      - text: "Then come Balder and Hoder from Hel."
+        page: 156
+    names: [Balder, Hoder, Hel]
+    note: "Cross-check: juengere-edda gylfaginning 53 (scan pages 121, 122) agrees. Hel is the place."
+
+silent:
+  - topic: names
+    how: "No by-name is given and the name is not explained."
+  - topic: symbols
+    how: "No animal, plant or object is called her sign. The names of her table, knife and bed are under domains."
+  - topic: consorts
+    how: "None is named."
+  - topic: children
+    how: "None is named."
+  - topic: worship
+    how: "No temple, sacrifice or prayer is hers."
+  - topic: festivals
+    how: "No feast or date is named."

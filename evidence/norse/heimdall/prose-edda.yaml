@@ -1,0 +1,204 @@
+god: norse/heimdall
+source: prose-edda
+harvested: 2026-12-24
+
+search:
+  - how: "node tools/sources/find.ts norse/heimdall --source prose-edda --content text: 14 hits (14 sure), all read in context"
+  - how: "Read whole, for five gods at once: The Fooling of Gylfe 15 to 35, 41 to 43 (beginning) and 50 to 59 (scan pages 80–104, 115–117, 139–158), its Afterword, Brage's Talk with its Afterword (161–176) and the Extracts from the Poetical Diction to scan page 222; the other pages by their hits"
+  - how: "Every passage kept here was compared with the same passage of juengere-edda; the result opens each note. Where the two differ, `says` states only what both carry"
+  - how: "Anderson's own pages (preface, introduction, notes, vocabulary, index) and his footnotes are not harvested here; they belong to edition-notes"
+coverage: full
+unread: ""
+
+passages:
+  # The Fooling of Gylfe. Har, Jafnhar and Thride answer Ganglere (King Gylfe).
+  - id: g15a
+    work: gylfe
+    passage: "15"
+    volume: prose-edda
+    pages: [80]
+    topics: [other]
+    says: >-
+      Mimer, the owner of the well of wisdom under the ash Ygdrasil, drinks
+      from the well with the Gjallar-horn.
+    quotes:
+      - text: "He is full of wisdom, for he drinks from the well with the Gjallar-horn."
+        page: 80
+    names: [Mimer, Gjallar-horn]
+    note: "Cross-check: juengere-edda gylfaginning 15 (scan page 70) agrees. Heimdal is not named here. The book gives the horn the same name as his trumpet (g27b) and does not say how the two belong together."
+
+  - id: g15b
+    work: gylfe
+    passage: "15"
+    volume: prose-edda
+    pages: [81]
+    topics: [symbols]
+    says: >-
+      Gulltop is among the horses of the gods, who ride every day over
+      Bifrost to their doomstead at the fountain of Urd.
+    quotes:
+      - text: "The asas ride hither every day over Bifrost, which is also called Asa-bridge."
+        page: 81
+      - text: "the tenth Gulltop"
+        page: 81
+    names: [Gulltop, Bifrost]
+    note: "Cross-check: juengere-edda gylfaginning 15 (scan page 70) agrees. The rider is not named here; that Gulltop is Heimdal's horse is in g27a and g51."
+
+  - id: g17
+    work: gylfe
+    passage: "17"
+    volume: prose-edda
+    pages: [85]
+    topics: [domains]
+    says: >-
+      The dwelling Himinbjorg stands at the end of heaven, where the bridge
+      Bifrost meets heaven.
+    quotes:
+      - text: "there is a dwelling, by name Himinbjorg, which stands at the end of heaven, where the Bifrost-bridge is united with heaven"
+        page: 85
+    names: [Himinbjorg, Bifrost-bridge]
+    note: "Cross-check: juengere-edda gylfaginning 17 (scan pages 73, 74) agrees ('Himmelsburg'). The dweller is not named here; he is in g27a."
+
+  - id: g27a
+    work: gylfe
+    passage: "27"
+    volume: prose-edda
+    pages: [96]
+    topics: [names, parents, birth, appearance, symbols, domains]
+    says: >-
+      Heimdal is also called the white asa. He is great and holy, and was
+      born of nine maidens who were all sisters. He is also called
+      Hallinskide and Gullintanne, for his teeth were of gold. His horse is
+      Gulltop. He lives at Himinbjorg, near Bifrost.
+    quotes:
+      - text: "He is great and holy; born of nine maidens, all of whom were sisters."
+        page: 96
+      - text: "He hight also Hallinskide and Gullintanne, for his teeth were of gold."
+        page: 96
+      - text: "He dwells in a place called Himin- bjorg, near Bifrost."
+        page: 96
+    names: [Heimdal, white-asa, Hallinskide, Gullintanne, Gulltop, Himinbjorg]
+    note: "Cross-check: juengere-edda gylfaginning 27 (scan page 81) agrees. The golden teeth explain only the name Gullintanne. The nine maidens are not named, nor is it said how nine could bear one son; no father is named here (juengere-edda skaldskaparmal 8 calls him Odin's son)."
+
+  - id: g27b
+    work: gylfe
+    passage: "27"
+    volume: prose-edda
+    pages: [96]
+    topics: [domains, symbols]
+    says: >-
+      Heimdal is the watchman of the gods. He sits at the end of heaven and
+      guards the bridge against the mountain-giants. He needs less sleep
+      than a bird and sees a hundred miles, by night as well as by day. He
+      hears the grass grow on the earth and the wool on the sheep. His
+      trumpet Gjallarhorn can be heard in all the worlds.
+    quotes:
+      - text: "He is the ward of the gods, and sits at the end of heaven, guarding the bridge against the mountain-giants."
+        page: 96
+      - text: "He needs less sleep than a bird; sees an hundred miles around him, and as well by night as by day."
+        page: 96
+      - text: "He hears the grass grow and the wool on the backs of the sheep"
+        page: 96
+      - text: "He has a trumpet called the Gjallarhorn, and when he blows it it can be heard in all the worlds."
+        page: 96
+    names: [Heimdal, Gjallarhorn, Bifrost]
+    note: "Cross-check: juengere-edda gylfaginning 27 (scan pages 81, 82) agrees; the horn is heard 'bis in die fernsten Welten' (to the farthest worlds). Not kept: Anderson's next sentence, 'The head is called Heimdal's sword', which the German chapter does not have and which juengere-edda skaldskaparmal 8 turns round (a sword is called Heimdall's head)."
+
+  - id: g27c
+    work: gylfe
+    passage: "27"
+    volume: prose-edda
+    pages: [97]
+    topics: [domains, parents, birth]
+    says: >-
+      Two verses. In the first Heimdal rules over his halls at Himinbjorg,
+      and there the watchman of the gods gladly drinks the good mead. In
+      the second, from Heimdal's Song, he himself says that he is the son
+      of nine maidens, who are sisters.
+    quotes:
+      - text: "There drinks the ward of the gods In his delightful dwelling Glad the good mead."
+        page: 97
+      - text: "Son I am of maidens nine, Bom I am of sisters nine."
+        page: 97
+    names: [Heimdal, Himinbjorg]
+    note: "Cross-check: not possible, the German verses are excluded. The first is a stanza of Grimner's Lay, which poetic-edda has in Bellows's translation. The second is all that this book quotes of Heimdal's Song. 'Bom' is a misreading of 'Born' in the stored text."
+
+  - id: g51
+    work: gylfe
+    passage: "51"
+    volume: prose-edda
+    pages: [142]
+    topics: [myth, symbols]
+    story: death-of-baldr
+    says: >-
+      Heimdal rode his horse Gulltop to the funeral of Balder.
+    quotes:
+      - text: "Heimdal rode his steed Gulltop, and Freyja drove her cats."
+        page: 142
+    names: [Heimdal, Gulltop, Freyja]
+    note: "Cross-check: juengere-edda gylfaginning 49 (scan page 113) agrees."
+
+  - id: g56a
+    work: gylfe
+    passage: "56"
+    volume: prose-edda
+    pages: [150, 151]
+    topics: [myth, symbols]
+    story: ragnarok
+    says: >-
+      At Ragnarok, when the enemies of the gods have come to the plain of
+      Vigrid, Heimdal stands up, blows the Gjallar-horn with all his might
+      and wakes all the gods, who then hold council.
+    quotes:
+      - text: "blows with all his might in the Gjallar-horn and awakens all the gods, who there- upon hold counsel"
+        page: 150
+      - text: "Loud blows Heimdal His uplifted horn."
+        page: 151
+    names: [Heimdal, Gjallar-horn, Vigrid]
+    note: "Cross-check: juengere-edda gylfaginning 51 (scan page 118) agrees on the prose. For the second quote, from the Vala's Prophecy, not possible: the German verse is excluded."
+
+  - id: g56b
+    work: gylfe
+    passage: "56"
+    volume: prose-edda
+    pages: [151]
+    topics: [myth]
+    story: ragnarok
+    says: >-
+      In the last battle Loke fights with Heimdal, and each kills the
+      other.
+    quotes:
+      - text: "Loke fights with Heimdal, and they kill each other."
+        page: 151
+    names: [Loke, Heimdal]
+    note: "Cross-check: juengere-edda gylfaginning 51 (scan page 119) agrees. Their earlier contest over the necklace is not in Anderson: juengere-edda skaldskaparmal 8 and 16."
+
+  # Brage's Talk
+  - id: b1
+    work: brage
+    passage: "1"
+    volume: prose-edda
+    pages: [161]
+    topics: [other]
+    says: >-
+      Heimdal is among the asas who sat as judges in their high-seats at
+      the feast for Æger in Asgard.
+    quotes:
+      - text: "the twelve asas who were appointed judges seated themselves in their highseats"
+        page: 161
+      - text: "Tyr, Heimdal, Brage, Vidar, Vale, Uller, Honer, Forsete, Loke"
+        page: 161
+    names: [Heimdal, Æger]
+    note: "Cross-check: juengere-edda skaldskaparmal 1 (scan page 124) agrees on Heimdall. He is not among the guests of the later feast at Æger's (p. 187)."
+
+silent:
+  - topic: siblings
+    how: "None is named as his."
+  - topic: consorts
+    how: "None is named."
+  - topic: children
+    how: "None is named."
+  - topic: worship
+    how: "He is called holy (gylfe 27), but no sacrifice, prayer or temple is told of."
+  - topic: festivals
+    how: "No feast or date is named."

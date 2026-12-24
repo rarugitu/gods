@@ -1,0 +1,56 @@
+god: norse/bragi
+source: heimskringla
+harvested: 2026-12-24
+
+search:
+  - how: "node tools/sources/find.ts norse/bragi --source heimskringla --content text: 2 hits (0 sure, 2 to read), both read in context. Brage the Old (heimskringla-1, scan page 244) is the skald and not the god; the Braga-bowl (274) is kept below, though the text does not connect it with the god"
+  - how: "The Ynglinga Saga was read whole (heimskringla-1, scan pages 240–285); the rest of the three volumes is covered by the finder, which names no other passage"
+coverage: full
+unread: ""
+
+passages:
+  - id: y40
+    work: ynglinga-saga
+    passage: "40"
+    volume: heimskringla-1
+    pages: [274]
+    topics: [other]
+    says: >-
+      At the feast at which an heir took over the heritage of a king or
+      earl, he sat on the footstool before the high seat until the full
+      bowl, called the Braga-bowl, was brought in. Then he stood up, took
+      it, made solemn vows and emptied it. After that he took his father's
+      high seat.
+    quotes:
+      - text: "until the full bowl, which was called the Braga-bowl, was brought in"
+        page: 274
+      - text: "Then he should stand up, take the braga-bowl, make solemn vows to be afterwards fulfilled, and thereupon empty the bowl."
+        page: 274
+    names: [Braga-bowl]
+    note: "The text does not name the god and does not explain the word. Do not write that the bowl was drunk to Bragi on the strength of this passage."
+
+silent:
+  - topic: names
+    how: "The god is not named in this work; see the search."
+  - topic: domains
+    how: "The god is not named in this work."
+  - topic: symbols
+    how: "The god is not named in this work."
+  - topic: parents
+    how: "The god is not named in this work."
+  - topic: siblings
+    how: "The god is not named in this work."
+  - topic: consorts
+    how: "The god is not named in this work."
+  - topic: children
+    how: "The god is not named in this work."
+  - topic: birth
+    how: "The god is not named in this work."
+  - topic: myth
+    how: "The god is not named in this work."
+  - topic: worship
+    how: "The god is not named in this work. The Braga-bowl is under other, because the text does not connect it with him."
+  - topic: festivals
+    how: "The god is not named in this work."
+  - topic: appearance
+    how: "The god is not named in this work."

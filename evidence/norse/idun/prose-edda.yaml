@@ -1,0 +1,272 @@
+god: norse/idun
+source: prose-edda
+harvested: 2026-12-24
+
+search:
+  - how: "node tools/sources/find.ts norse/idun --source prose-edda --content text: 19 hits (19 sure), all read in context"
+  - how: "Read whole, for five gods at once: The Fooling of Gylfe 15 to 35, 41 to 43 (beginning) and 50 to 59 (scan pages 80–104, 115–117, 139–158), its Afterword, Brage's Talk with its Afterword (161–176) and the Extracts from the Poetical Diction to scan page 222; the other pages by their hits"
+  - how: "Every passage kept here was compared with the same passage of juengere-edda; the result opens each note. Where the two differ, `says` states only what both carry"
+  - how: "Looked for on purpose: what becomes of Idun after the theft. Nothing is told but that she is a guest at Æger's feast (p. 187)"
+  - how: "Anderson's own pages (preface, introduction, notes, vocabulary, index) and his footnotes are not harvested here; they belong to edition-notes"
+coverage: full
+unread: ""
+
+passages:
+  # The Fooling of Gylfe. Har, Jafnhar and Thride answer Ganglere (King Gylfe).
+  - id: g26a
+    work: gylfe
+    passage: "26"
+    volume: prose-edda
+    pages: [95, 96]
+    topics: [consorts, symbols, domains]
+    says: >-
+      Idun is the wife of Brage. In a box she keeps the apples that the
+      gods eat when they grow old. Then they become young again, and so it
+      will be until Ragnarok.
+    quotes:
+      - text: "His wife is Idun. She keeps in a box those"
+        page: 95
+      - text: "of whicli the gods eat when they grow old, and then they become young again, and so it will be until Ragnarok"
+        page: 96
+    names: [Idun, Brage, Ragnarok]
+    note: "Cross-check: juengere-edda gylfaginning 26 (scan page 81) agrees ('Truhe', a chest, for the box). 'His' is Brage's. The two quotes are one sentence over the page break; the word 'apples' stands between them. No colour of the apples is given; they are not called golden."
+
+  - id: g26b
+    work: gylfe
+    passage: "26"
+    volume: prose-edda
+    pages: [96]
+    topics: [myth]
+    story: theft-of-idun
+    says: >-
+      Ganglere remarks that much depends for the gods on Idun's care of the
+      apples. Har laughs and says that it nearly went wrong once; he might
+      tell of it later.
+    quotes:
+      - text: "Of great importance to the gods it must be, it seems to me, that Idun preserves these apples with care and honesty."
+        page: 96
+      - text: "They ran a great risk on one occasion"
+        page: 96
+    names: [Idun]
+    note: "Cross-check: juengere-edda gylfaginning 26 (scan page 81) agrees. Har does not come back to it; the story is told by Brage in brage 2."
+
+  # Brage's Talk
+  - id: b1
+    work: brage
+    passage: "1"
+    volume: prose-edda
+    pages: [161]
+    topics: [other]
+    says: >-
+      Idun is among the goddesses at the feast that the asas gave for Æger
+      in Asgard.
+    quotes:
+      - text: "Frigg, Freyja, Gefjun, Idun, Gerd, Sigyn, Fulla, Nanna"
+        page: 161
+    names: [Idun, Æger]
+    note: "Cross-check: juengere-edda skaldskaparmal 1 (scan page 124) agrees."
+
+  - id: b2a
+    work: brage
+    passage: "2"
+    volume: prose-edda
+    pages: [163, 164]
+    topics: [myth]
+    story: theft-of-idun
+    says: >-
+      Odin, Loke and Honer were on a journey and wanted to cook an ox, but
+      it would not get done. An eagle in the oak above them said that this
+      was his doing; it would be done if they gave him his fill. He took
+      both thighs and both shoulders. Loke struck him with a pole. The pole
+      stuck to the eagle and Loke's hands to the pole, and the eagle
+      dragged him over stones and trees. He would not let him go until Loke
+      pledged himself to bring Idun and her apples out of Asgard.
+    quotes:
+      - text: "If you will give me my fill of the ox, then the broth will be boiled."
+        page: 163
+      - text: "Loke shall never get free unless he will pledge himself to bring Idun and her apples out of Asgard"
+        page: 164
+    names: [Odin, Loke, Honer, Idun, Asgard]
+    note: "Cross-check: juengere-edda skaldskaparmal 1 (scan pages 124, 125) agrees except: Anderson has the ox boiled in a broth, the German has it done in a 'Seydir', a pit of hot stones by its footnote. `says` has only 'cook'. Speaker of the first quote: the eagle, who is the giant Thjasse (b2b). Brage tells the story to Æger."
+
+  - id: b2b
+    work: brage
+    passage: "2"
+    volume: prose-edda
+    pages: [164]
+    topics: [myth]
+    story: theft-of-idun
+    says: >-
+      At the time agreed on, Loke lured Idun out of Asgard into a forest.
+      He said that he had found apples there that she would like, and asked
+      her to bring her own to compare them. Then the giant Thjasse came in
+      the shape of an eagle, seized Idun and flew with her to his home in
+      Thrymheim.
+    quotes:
+      - text: "Loke coaxed Idun out of Asgard into a forest, saying that he had found apples that she would think very nice"
+        page: 164
+      - text: "he requested her to take with her her own apples in order to compare them"
+        page: 164
+      - text: "Then came the giant Thjasse in the guise of an eagle, seized Idun and flew away with her to his home in Thrymheim."
+        page: 164
+    names: [Loke, Idun, Asgard, Thjasse, Thrymheim]
+    note: "Cross-check: juengere-edda skaldskaparmal 1 (scan page 125) agrees."
+
+  - id: b2c
+    work: brage
+    passage: "2"
+    volume: prose-edda
+    pages: [164, 165]
+    topics: [myth]
+    story: theft-of-idun
+    says: >-
+      Without Idun the asas grew gray and old. They met in council and
+      found that she had last been seen leaving Asgard with Loke. He was
+      threatened with death or torture. In his fear he promised to look for
+      her in Jotunheim if Freyja lent him her falcon-guise.
+    quotes:
+      - text: "The asas were ill at ease on account of the disappearance of Idun, — they became gray- haired and old."
+        page: 164
+      - text: "The last that had been seen of her was that she had gone out of Asgard in company with Loke."
+        page: 164
+      - text: "promised to bring Idun back from Jotunheim if Freyja would lend him the falcon-guise that she had"
+        page: 165
+    names: [Idun, Loke, Jotunheim, Freyja]
+    note: "Cross-check: juengere-edda skaldskaparmal 1 (scan pages 125, 126) agrees except a shade: he promises to bring her back (Anderson), to look for her ('suchen') in the German. `says` has the weaker word."
+
+  - id: b2d
+    work: brage
+    passage: "2"
+    volume: prose-edda
+    pages: [165]
+    topics: [myth]
+    story: theft-of-idun
+    says: >-
+      Loke flew north to Jotunheim. Thjasse had rowed out to sea, and Idun
+      was at home alone. Loke turned her into the shape of a nut, took her
+      in his claws and flew off as fast as he could. When Thjasse missed
+      Idun he took his eagle-guise and flew after them.
+    quotes:
+      - text: "The giant had rowed out to sea, and Idun was at home alone."
+        page: 165
+      - text: "Loke turned her into the likeness of a nut, held her in his claws and flew with all his might."
+        page: 165
+    names: [Loke, Jotunheim, Thjasse, Idun]
+    note: "Cross-check: juengere-edda skaldskaparmal 1 (scan page 126) agrees except: the eagle is 'gaining on the latter with his eagle wings' (Anderson), flies 'laut rauschend, wie die Adler tun' (with a loud rushing) in the German. `says` leaves both out."
+
+  - id: b2e
+    work: brage
+    passage: "2"
+    volume: prose-edda
+    pages: [165]
+    topics: [myth]
+    story: theft-of-idun
+    says: >-
+      The asas saw the falcon with the nut and the eagle behind him, and
+      carried wood shavings to the wall of Asgard. The falcon dropped down
+      inside the wall, and they lit the shavings. The eagle could not stop,
+      his feathers caught fire, and the asas killed Thjasse within the
+      gates. This slaying is very famous.
+    quotes:
+      - text: "caught fire in his feathers, so that he could not fly any farther"
+        page: 165
+      - text: "slew the giant Thjasse within the gates of Asgard, and that slaughter is most famous"
+        page: 165
+    names: [Asgard, Thjasse]
+    note: "Cross-check: juengere-edda skaldskaparmal 1 (scan page 126) agrees. The story ends here for Idun: that she gets her own shape back and that the gods grow young again is not told. The rest is about Skade."
+
+  # Extracts from the Poetical Diction
+  - id: p184
+    work: poetical-diction
+    passage: "p. 184"
+    volume: prose-edda
+    pages: [192]
+    topics: [names, consorts, symbols, domains]
+    says: >-
+      In the language of poetry Idun is called the wife of Brage and the
+      keeper of the apples, and the apples are called the medicine of the
+      asas against old age. She is also called the booty of the giant
+      Thjasse, because he carried her off from the asas.
+    quotes:
+      - text: "She is called the wife of Brage, the keeper of the apples ; but the apples are called the medicine to bar old age"
+        page: 192
+      - text: "She is also called the booty of the giant Thjasse"
+        page: 192
+    names: [Idun, Brage, Thjasse]
+    note: "Cross-check: juengere-edda skaldskaparmal 22 (scan page 168) agrees; its phrase for the apples is 'der Asen Altersgift'."
+
+  - id: p186a
+    work: poetical-diction
+    passage: "p. 186"
+    volume: prose-edda
+    pages: [194]
+    topics: [myth, symbols, domains]
+    story: theft-of-idun
+    says: >-
+      Thjodolf's poem Haustlong tells the same story. The giant demands the
+      maid who keeps the apples of the asas' youth, and Loke brings her to
+      him. The giants are glad when Idun has come to them from the south.
+      The gods grow old and gray and ugly.
+    quotes:
+      - text: "Who the asas' youth-preserving apples keeps"
+        page: 194
+      - text: "Since from the south Idun had come to the giants."
+        page: 194
+      - text: "Grew old and gray, — Ugly-looking were the gods."
+        page: 194
+    names: [Idun, Loke]
+    note: "Cross-check: juengere-edda skaldskaparmal 22, stanzas 100 and 101 (scan pages 171, 172, translated by Niedner), agrees in substance except: 'the sorrow-healing maid' (Anderson) is the maid through whose means the gods never grow old in the German, without a word for sorrow or for the apples in the verse itself. Brisingamen's thief is Loke."
+
+  - id: p186b
+    work: poetical-diction
+    passage: "p. 186–187"
+    volume: prose-edda
+    pages: [194, 195]
+    topics: [myth]
+    story: theft-of-idun
+    says: >-
+      The gods find Loke and bind him. He is threatened unless he brings
+      back the maid who gladdens the gods. He flies off in the shape of a
+      falcon, the giant follows on eagle's wings, the gods light shavings,
+      and the giant is burned.
+    quotes:
+      - text: "Unless back you lead. With your tricks, that Good joy-increasing maid."
+        page: 194
+      - text: "They shaved off kindlings — And the giant was scorched."
+        page: 195
+    names: [Loke, Idun]
+    note: "Cross-check: juengere-edda skaldskaparmal 22, stanzas 102 to 104 (scan pages 172, 173, translated by Niedner), agrees except on who threatens: 'Spake Thor' (Anderson); in the German the assembled gods, without a name. `says` leaves the speaker open. The maid is Idun."
+
+  - id: p187
+    work: poetical-diction
+    passage: "p. 187–188"
+    volume: prose-edda
+    pages: [195, 196]
+    topics: [myth]
+    story: lokis-insults
+    says: >-
+      Idun is among the goddesses who went to Æger's feast, where Loke
+      quarrelled with all the gods.
+    quotes:
+      - text: "also the asynjes, Frigg, Freyja, Ge^un, Skade, Idun, Sif"
+        page: 195
+      - text: "Then Loke bandied hasty words"
+        page: 196
+    names: [Idun, Æger, Loke]
+    note: "Cross-check: juengere-edda skaldskaparmal 33 (scan page 185) agrees. What was said to Idun is not told here; it is in the Elder Edda. This feast is told of after the theft and is the last that is heard of her in this book."
+
+silent:
+  - topic: parents
+    how: "None is named."
+  - topic: siblings
+    how: "None is named."
+  - topic: children
+    how: "None is named."
+  - topic: birth
+    how: "Nothing is told of it."
+  - topic: worship
+    how: "No temple, sacrifice or prayer is hers."
+  - topic: festivals
+    how: "No feast of people in her honour is named."
+  - topic: appearance
+    how: "Nothing is told of her looks. The poem's 'maid' and 'joy-increasing' describe no feature."
