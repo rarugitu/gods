@@ -83,7 +83,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 <strong>Domain: Farming</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Mars<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 975](https://archive.org/details/dictionaryofgree02smituoft/page/n974/mode/1up) (printed 961), [scan page 976](https://archive.org/details/dictionaryofgree02smituoft/page/n975/mode/1up) (printed 962)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Mars<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 975](https://archive.org/details/dictionaryofgree02smituoft/page/n974/mode/1up) (printed 961), [scan page 976](https://archive.org/details/dictionaryofgree02smituoft/page/n975/mode/1up) (printed 962)
 
   > sacrifices were offered to him for the prosperity of the fields and flocks
 
@@ -109,7 +109,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 153.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Mars<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 975](https://archive.org/details/dictionaryofgree02smituoft/page/n974/mode/1up) (printed 961)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Mars<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 975](https://archive.org/details/dictionaryofgree02smituoft/page/n974/mode/1up) (printed 961)
 
   > a lance was honoured at Rome as well as at Praeneste as the symbol of Mars
 
@@ -169,7 +169,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 163.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Mars<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 976](https://archive.org/details/dictionaryofgree02smituoft/page/n975/mode/1up) (printed 962)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Mars<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 976](https://archive.org/details/dictionaryofgree02smituoft/page/n975/mode/1up) (printed 962)
 
   > The wolf also was sacred to Mars
 
@@ -187,7 +187,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 155.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Romulus<br>source `smith` · rank 20 · group B · volume `smith-3` · [scan page 671](https://archive.org/details/dictionaryofgree03smituoft/page/n670/mode/1up) (printed 659)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Romulus<br>source `smith` · rank 20 · group B · volume `smith-3` · [scan page 671](https://archive.org/details/dictionaryofgree03smituoft/page/n670/mode/1up) (printed 659)
 
   > the woodpecker, a bird sacred to Mars, brought it to them
 
@@ -337,7 +337,7 @@ Belongs to the variant [`v-father`](#var-v-father), not to the main version.
 
 <strong>Counterparts: Ares<sup>→ greek/ares</sup></strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Mars<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 975](https://archive.org/details/dictionaryofgree02smituoft/page/n974/mode/1up) (printed 961)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Mars<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 975](https://archive.org/details/dictionaryofgree02smituoft/page/n974/mode/1up) (printed 961)
 
   > early period identified by the Romans with the Greek Ares
 
@@ -401,7 +401,7 @@ Belongs to the variant [`v-father`](#var-v-father), not to the main version.
 
 <strong>According to Smith's <em>Dictionary</em>, only <ins>Jupiter</ins><sup>→ roman/jupiter</sup> was honoured more at Rome, and Mars also protected farming.</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Mars<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 975](https://archive.org/details/dictionaryofgree02smituoft/page/n974/mode/1up) (printed 961), [scan page 976](https://archive.org/details/dictionaryofgree02smituoft/page/n975/mode/1up) (printed 962)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Mars<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 975](https://archive.org/details/dictionaryofgree02smituoft/page/n974/mode/1up) (printed 961), [scan page 976](https://archive.org/details/dictionaryofgree02smituoft/page/n975/mode/1up) (printed 962)
 
   > Next to Jupiter, Mars enjoyed the liighest honours at Rome
 
@@ -667,7 +667,7 @@ Belongs to the variant [`v-father`](#var-v-father), not to the main version.
 
   > One shall there be whom thou shalt bear up to the azure blue of heaven.
 
-- Ovid, *Przemiany* 14\.825, trans. Kiciński<br>source `przemiany` · rank 12 · group A · volume `przemiany-3` · [scan page 280](https://polona.pl/item-view/26bd5a2f-ff61-41c9-9c38-b4dbf823df28?page=280) (printed 269)
+- Ovid, *Przemiany*, book 14, line 825, trans. Kiciński (Polish)<br>source `przemiany` · rank 12 · group A · volume `przemiany-3` · [scan page 280](https://polona.pl/item-view/26bd5a2f-ff61-41c9-9c38-b4dbf823df28?page=280) (printed 269)
 
   > Przyrzekłeś iż mój Romul będzie w niebo wzięty.
 
@@ -899,7 +899,7 @@ Main version: rank 10 (`fasti`). This variant: rank 13 (`livy`). ✅ The main ve
 
   ✅ Found word for word on scan page 325.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Augustus<br>source `smith` · rank 20 · group B · volume `smith-1` · [scan page 442](https://archive.org/details/dictionaryofgre01smituoft/page/n441/mode/1up) (printed 424)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Augustus<br>source `smith` · rank 20 · group B · volume `smith-1` · [scan page 442](https://archive.org/details/dictionaryofgre01smituoft/page/n441/mode/1up) (printed 424)
 
   > AUGUSTUS, the first emperor of the Roman empire
 

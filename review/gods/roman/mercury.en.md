@@ -90,7 +90,7 @@ Name forms that carry a citation:
 
   ✅ Found word for word on scan page 331.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Mercurius<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 1060](https://archive.org/details/dictionaryofgree02smituoft/page/n1059/mode/1up) (printed 1046)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Mercurius<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 1060](https://archive.org/details/dictionaryofgree02smituoft/page/n1059/mode/1up) (printed 1046)
 
   > a Roman divinity of commerce and gain
 
@@ -208,7 +208,7 @@ Name forms that carry a citation:
 
 <strong>Symbol: purse</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Mercurius<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 1060](https://archive.org/details/dictionaryofgree02smituoft/page/n1059/mode/1up) (printed 1046)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Mercurius<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 1060](https://archive.org/details/dictionaryofgree02smituoft/page/n1059/mode/1up) (printed 1046)
 
   > This statue had a purse in its hand, to indicate his functions
 
@@ -284,7 +284,7 @@ Name forms that carry a citation:
 
 <strong>Counterparts: Hermes<sup>→ greek/hermes</sup></strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Mercurius<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 1060](https://archive.org/details/dictionaryofgree02smituoft/page/n1059/mode/1up) (printed 1046)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Mercurius<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 1060](https://archive.org/details/dictionaryofgree02smituoft/page/n1059/mode/1up) (printed 1046)
 
   > The Romans of later times identified Mercurius, the patron of merchants and tradespeople, with the Greek Hermes
 
@@ -314,7 +314,7 @@ Name forms that carry a citation:
 
   ✅ Found word for word on scan page 331.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Mercurius<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 1060](https://archive.org/details/dictionaryofgree02smituoft/page/n1059/mode/1up) (printed 1046)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Mercurius<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 1060](https://archive.org/details/dictionaryofgree02smituoft/page/n1059/mode/1up) (printed 1046)
 
   > a Roman divinity of commerce and gain
 
@@ -360,7 +360,7 @@ Name forms that carry a citation:
 
 <strong>According to Smith's <em>Dictionary</em>, the Romans of later times identified him with the Greek <ins>Hermes</ins><sup>→ greek/hermes</sup>, though the two are hardly alike.</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Mercurius<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 1060](https://archive.org/details/dictionaryofgree02smituoft/page/n1059/mode/1up) (printed 1046)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Mercurius<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 1060](https://archive.org/details/dictionaryofgree02smituoft/page/n1059/mode/1up) (printed 1046)
 
   > The Romans of later times identified Mercurius, the patron of merchants and tradespeople, with the Greek Hermes
 
@@ -632,7 +632,7 @@ Name forms that carry a citation:
 
   ✅ Found word for word on scan page 131.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Larunda<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 737](https://archive.org/details/dictionaryofgree02smituoft/page/n736/mode/1up) (printed 723)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Larunda<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 737](https://archive.org/details/dictionaryofgree02smituoft/page/n736/mode/1up) (printed 723)
 
   > Mer-cury fell in love with her
 
@@ -736,7 +736,7 @@ Name forms that carry a citation:
 
   ✅ Found word for word on scan page 129.
 
-- Ovid, *Przemiany* 2\.701–703, trans. Kiciński<br>source `przemiany` · rank 12 · group A · volume `przemiany-1` · [scan page 178](https://polona.pl/item-view/fc4b7fed-751d-40d6-9929-72f4461191d7?page=178) (printed 127)
+- Ovid, *Przemiany*, book 2, lines 701–703, trans. Kiciński (Polish)<br>source `przemiany` · rank 12 · group A · volume `przemiany-1` · [scan page 178](https://polona.pl/item-view/fc4b7fed-751d-40d6-9929-72f4461191d7?page=178) (printed 127)
 
   > Przyjął dar stary Battus i rzekł w tej osnowie
 
@@ -892,7 +892,7 @@ Main version: rank 10 (`fasti`). This variant: rank 10 (`fasti`). Both rest on t
 
 <strong>According to Smith's <em>Dictionary</em>, a temple was built to Mercury in Rome as early as 495 BC.</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Mercurius<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 1060](https://archive.org/details/dictionaryofgree02smituoft/page/n1059/mode/1up) (printed 1046)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Mercurius<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 1060](https://archive.org/details/dictionaryofgree02smituoft/page/n1059/mode/1up) (printed 1046)
 
   > temple was built to him as early as b. c. 495
 

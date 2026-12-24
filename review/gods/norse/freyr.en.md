@@ -163,7 +163,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 142.
 
-- Snorri Sturluson, *Prose Edda*, Extracts from the Poetical Diction, p. 190–191, trans. Anderson<br>source `prose-edda` · rank 15 · group A · volume `prose-edda` · [scan page 198](https://archive.org/details/youngereddaalsoc00snoruoft/page/n197/mode/1up) (printed 190), [scan page 199](https://archive.org/details/youngereddaalsoc00snoruoft/page/n198/mode/1up) (printed 191)
+- Snorri Sturluson, *Prose Edda*, Extracts from the Poetical Diction, pp. 190–191, trans. Anderson<br>source `prose-edda` · rank 15 · group A · volume `prose-edda` · [scan page 198](https://archive.org/details/youngereddaalsoc00snoruoft/page/n197/mode/1up) (printed 190), [scan page 199](https://archive.org/details/youngereddaalsoc00snoruoft/page/n198/mode/1up) (printed 191)
 
   > That was now a boar, and its bristles were of gold.
 
@@ -793,7 +793,7 @@ This sheet is the record of the check of the **English** text: every statement w
   > Often to me has a month seemed less\
   > Than now half a night of desire.
 
-- *Edda (1828)*, p. 39, trans. Brodziński<br>source `edda-lelewel` · rank 16 · group A · volume `edda-lelewel-1828` · [scan page 22](https://polona.pl/item-view/c0714438-e2d5-4ea5-9245-1a9cfd27cf70?page=22)
+- *Edda (1828)*, p. 39, trans. Brodziński (Polish)<br>source `edda-lelewel` · rank 16 · group A · volume `edda-lelewel-1828` · [scan page 22](https://polona.pl/item-view/c0714438-e2d5-4ea5-9245-1a9cfd27cf70?page=22)
 
   ⚠️ volume "edda-lelewel-1828" has no recognised text: it is read from the page images
 
@@ -957,7 +957,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 <strong>In a wager with <ins>Loki</ins><sup>→ norse/loki</sup>, the dwarf Brokk gives Freyr a boar that runs faster than any horse, through the air and over the sea.</strong>
 
-- Snorri Sturluson, *Prose Edda*, Extracts from the Poetical Diction, p. 189–191, trans. Anderson<br>source `prose-edda` · rank 15 · group A · volume `prose-edda` · [scan page 197](https://archive.org/details/youngereddaalsoc00snoruoft/page/n196/mode/1up) (printed 189), [scan page 198](https://archive.org/details/youngereddaalsoc00snoruoft/page/n197/mode/1up) (printed 190), [scan page 199](https://archive.org/details/youngereddaalsoc00snoruoft/page/n198/mode/1up) (printed 191)
+- Snorri Sturluson, *Prose Edda*, Extracts from the Poetical Diction, pp. 189–191, trans. Anderson<br>source `prose-edda` · rank 15 · group A · volume `prose-edda` · [scan page 197](https://archive.org/details/youngereddaalsoc00snoruoft/page/n196/mode/1up) (printed 189), [scan page 198](https://archive.org/details/youngereddaalsoc00snoruoft/page/n197/mode/1up) (printed 190), [scan page 199](https://archive.org/details/youngereddaalsoc00snoruoft/page/n198/mode/1up) (printed 191)
 
   > Thereupon Loke wagered his head with the dwarf
 
@@ -979,7 +979,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 <strong>Its golden bristles shine so brightly that it is never dark around it.</strong>
 
-- Snorri Sturluson, *Prose Edda*, Extracts from the Poetical Diction, p. 190–191, trans. Anderson<br>source `prose-edda` · rank 15 · group A · volume `prose-edda` · [scan page 198](https://archive.org/details/youngereddaalsoc00snoruoft/page/n197/mode/1up) (printed 190), [scan page 199](https://archive.org/details/youngereddaalsoc00snoruoft/page/n198/mode/1up) (printed 191)
+- Snorri Sturluson, *Prose Edda*, Extracts from the Poetical Diction, pp. 190–191, trans. Anderson<br>source `prose-edda` · rank 15 · group A · volume `prose-edda` · [scan page 198](https://archive.org/details/youngereddaalsoc00snoruoft/page/n197/mode/1up) (printed 190), [scan page 199](https://archive.org/details/youngereddaalsoc00snoruoft/page/n198/mode/1up) (printed 191)
 
   > That was now a boar, and its bristles were of gold.
 
@@ -1225,7 +1225,7 @@ Main version: rank 14 (`poetic-edda`). This variant: rank 18 (`heimskringla`). �
 
 <strong>Saxo's <em>Danish History</em> says that King Hadding sacrificed to Freyr to make his peace with the gods.</strong>
 
-- Saxo Grammaticus, *Danish History* 1 p. 36–37, trans. Elton<br>source `saxo` · rank 17 · group A · volume `saxo` · [scan page 172](https://archive.org/details/firstninebooksof00saxouoft/page/n171/mode/1up) (printed 36), [scan page 173](https://archive.org/details/firstninebooksof00saxouoft/page/n172/mode/1up) (printed 37)
+- Saxo Grammaticus, *Danish History*, book 1, pp. 36–37, trans. Elton<br>source `saxo` · rank 17 · group A · volume `saxo` · [scan page 172](https://archive.org/details/firstninebooksof00saxouoft/page/n171/mode/1up) (printed 36), [scan page 173](https://archive.org/details/firstninebooksof00saxouoft/page/n172/mode/1up) (printed 37)
 
   > For, in order to appease the deities, he sacrificed dusky victims to the god Frey.
 
@@ -1245,7 +1245,7 @@ Main version: rank 14 (`poetic-edda`). This variant: rank 18 (`heimskringla`). �
 
 <strong>He repeated this as a yearly feast, which the Swedes called Fröblod, the sacrifice or feast of Freyr.</strong>
 
-- Saxo Grammaticus, *Danish History* 1 p. 36–37, trans. Elton<br>source `saxo` · rank 17 · group A · volume `saxo` · [scan page 172](https://archive.org/details/firstninebooksof00saxouoft/page/n171/mode/1up) (printed 36), [scan page 173](https://archive.org/details/firstninebooksof00saxouoft/page/n172/mode/1up) (printed 37)
+- Saxo Grammaticus, *Danish History*, book 1, pp. 36–37, trans. Elton<br>source `saxo` · rank 17 · group A · volume `saxo` · [scan page 172](https://archive.org/details/firstninebooksof00saxouoft/page/n171/mode/1up) (printed 36), [scan page 173](https://archive.org/details/firstninebooksof00saxouoft/page/n172/mode/1up) (printed 37)
 
   > This manner of propitiation by sacrifice he repeated as an
 
@@ -1267,7 +1267,7 @@ Main version: rank 14 (`poetic-edda`). This variant: rank 18 (`heimskringla`). �
 
 <strong>Saxo also writes that Freyr lived near Uppsala and that he began the offering of human beings to the gods.</strong>
 
-- Saxo Grammaticus, *Danish History* 3 p. 90, trans. Elton<br>source `saxo` · rank 17 · group A · volume `saxo` · [scan page 226](https://archive.org/details/firstninebooksof00saxouoft/page/n225/mode/1up) (printed 90)
+- Saxo Grammaticus, *Danish History*, book 3, p. 90, trans. Elton<br>source `saxo` · rank 17 · group A · volume `saxo` · [scan page 226](https://archive.org/details/firstninebooksof00saxouoft/page/n225/mode/1up) (printed 90)
 
   > Also Frey, the
 

@@ -150,42 +150,42 @@ Each citation of the page once, as the English and the Polish page print it.
 
 | English | Polish |
 |---|---|
-| *Poetic Edda*, Sigrdrifumol 6, trans. Bellows | *Edda poetycka*, Sigrdrifumol 6, przeł. Bellows |
-| Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 25, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, The Fooling of Gylfe 25, przeł. Anderson |
-| *The Poetic Edda (Bellows)*, p. 140 | *Edda poetycka (Bellows)*, p. 140 |
-| *Poetic Edda*, Lokasenna 1, trans. Bellows | *Edda poetycka*, Lokasenna 1, przeł. Bellows |
-| *Poetic Edda*, Hymiskvitha 4–11, trans. Bellows | *Edda poetycka*, Hymiskvitha 4–11, przeł. Bellows |
-| *Poetic Edda*, Hymiskvitha 8–9, trans. Bellows | *Edda poetycka*, Hymiskvitha 8–9, przeł. Bellows |
-| *The Poetic Edda (Bellows)*, p. 141–142 | *Edda poetycka (Bellows)*, p. 141–142 |
+| *Poetic Edda*, Sigrdrifumol 6, trans. Bellows | *Edda poetycka*, Sigrdrifumol 6, przeł. Bellows (ang.) |
+| Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 25, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, The Fooling of Gylfe 25, przeł. Anderson (ang.) |
+| *The Poetic Edda (Bellows)*, p. 140 | *Edda poetycka (Bellows)*, s. 140 |
+| *Poetic Edda*, Lokasenna 1, trans. Bellows | *Edda poetycka*, Lokasenna 1, przeł. Bellows (ang.) |
+| *Poetic Edda*, Hymiskvitha 4–11, trans. Bellows | *Edda poetycka*, Hymiskvitha 4–11, przeł. Bellows (ang.) |
+| *Poetic Edda*, Hymiskvitha 8–9, trans. Bellows | *Edda poetycka*, Hymiskvitha 8–9, przeł. Bellows (ang.) |
+| *The Poetic Edda (Bellows)*, pp. 141–142 | *Edda poetycka (Bellows)*, s. 141–142 |
 | Snorri Sturluson, *Die jüngere Edda*, Die Dichtersprache 9 (our translation) | Snorri Sturluson, *Die jüngere Edda*, Die Dichtersprache 9 (przekład własny) |
-| Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 35, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, The Fooling of Gylfe 35, przeł. Anderson |
-| Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 56, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, The Fooling of Gylfe 56, przeł. Anderson |
-| *The Younger Edda (Anderson)*, p. 286 | *Edda młodsza (Anderson)*, p. 286 |
-| *Poetic Edda*, Sigrdrifumol 4–6, trans. Bellows | *Edda poetycka*, Sigrdrifumol 4–6, przeł. Bellows |
-| *The Poetic Edda (Bellows)*, p. 391 | *Edda poetycka (Bellows)*, p. 391 |
-| Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 34–35, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, The Fooling of Gylfe 34–35, przeł. Anderson |
-| Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 20, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, The Fooling of Gylfe 20, przeł. Anderson |
-| *Edda (1828)*, p. 117, trans. Lelewel | *Edda (1828)*, p. 117, przeł. Lelewel |
-| *Poetic Edda*, Hymiskvitha 2–5, trans. Bellows | *Edda poetycka*, Hymiskvitha 2–5, przeł. Bellows |
-| *Poetic Edda*, Hymiskvitha 7–8, trans. Bellows | *Edda poetycka*, Hymiskvitha 7–8, przeł. Bellows |
-| *The Poetic Edda (Bellows)*, p. 143 | *Edda poetycka (Bellows)*, p. 143 |
-| *Poetic Edda*, Hymiskvitha 33–35, trans. Bellows | *Edda poetycka*, Hymiskvitha 33–35, przeł. Bellows |
-| *The Poetic Edda (Bellows)*, p. 148 | *Edda poetycka (Bellows)*, p. 148 |
-| *The Poetic Edda (Bellows)*, p. 151–152 | *Edda poetycka (Bellows)*, p. 151–152 |
-| *Poetic Edda*, Lokasenna 37, trans. Bellows | *Edda poetycka*, Lokasenna 37, przeł. Bellows |
-| *Poetic Edda*, Lokasenna 38, trans. Bellows | *Edda poetycka*, Lokasenna 38, przeł. Bellows |
-| *Poetic Edda*, Lokasenna 39, trans. Bellows | *Edda poetycka*, Lokasenna 39, przeł. Bellows |
-| *The Poetic Edda (Bellows)*, p. 164 | *Edda poetycka (Bellows)*, p. 164 |
-| *Edda (1828)*, p. 61, trans. Lelewel | *Edda (1828)*, p. 61, przeł. Lelewel |
-| *Poetic Edda*, Lokasenna 40, trans. Bellows | *Edda poetycka*, Lokasenna 40, przeł. Bellows |
-| Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 55–56, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, The Fooling of Gylfe 55–56, przeł. Anderson |
-| *The Poetic Edda (Bellows)*, p. 141 | *Edda poetycka (Bellows)*, p. 141 |
+| Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 35, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, The Fooling of Gylfe 35, przeł. Anderson (ang.) |
+| Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 56, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, The Fooling of Gylfe 56, przeł. Anderson (ang.) |
+| *Prose Edda (Anderson)*, p. 286 | *Edda prozaiczna (Anderson)*, s. 286 |
+| *Poetic Edda*, Sigrdrifumol 4–6, trans. Bellows | *Edda poetycka*, Sigrdrifumol 4–6, przeł. Bellows (ang.) |
+| *The Poetic Edda (Bellows)*, p. 391 | *Edda poetycka (Bellows)*, s. 391 |
+| Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 34–35, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, The Fooling of Gylfe 34–35, przeł. Anderson (ang.) |
+| Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 20, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, The Fooling of Gylfe 20, przeł. Anderson (ang.) |
+| *Edda (1828)*, p. 117, trans. Lelewel (Polish) | *Edda (1828)*, s. 117, przeł. Lelewel |
+| *Poetic Edda*, Hymiskvitha 2–5, trans. Bellows | *Edda poetycka*, Hymiskvitha 2–5, przeł. Bellows (ang.) |
+| *Poetic Edda*, Hymiskvitha 7–8, trans. Bellows | *Edda poetycka*, Hymiskvitha 7–8, przeł. Bellows (ang.) |
+| *The Poetic Edda (Bellows)*, p. 143 | *Edda poetycka (Bellows)*, s. 143 |
+| *Poetic Edda*, Hymiskvitha 33–35, trans. Bellows | *Edda poetycka*, Hymiskvitha 33–35, przeł. Bellows (ang.) |
+| *The Poetic Edda (Bellows)*, p. 148 | *Edda poetycka (Bellows)*, s. 148 |
+| *The Poetic Edda (Bellows)*, pp. 151–152 | *Edda poetycka (Bellows)*, s. 151–152 |
+| *Poetic Edda*, Lokasenna 37, trans. Bellows | *Edda poetycka*, Lokasenna 37, przeł. Bellows (ang.) |
+| *Poetic Edda*, Lokasenna 38, trans. Bellows | *Edda poetycka*, Lokasenna 38, przeł. Bellows (ang.) |
+| *Poetic Edda*, Lokasenna 39, trans. Bellows | *Edda poetycka*, Lokasenna 39, przeł. Bellows (ang.) |
+| *The Poetic Edda (Bellows)*, p. 164 | *Edda poetycka (Bellows)*, s. 164 |
+| *Edda (1828)*, p. 61, trans. Lelewel (Polish) | *Edda (1828)*, s. 61, przeł. Lelewel |
+| *Poetic Edda*, Lokasenna 40, trans. Bellows | *Edda poetycka*, Lokasenna 40, przeł. Bellows (ang.) |
+| Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 55–56, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, The Fooling of Gylfe 55–56, przeł. Anderson (ang.) |
+| *The Poetic Edda (Bellows)*, p. 141 | *Edda poetycka (Bellows)*, s. 141 |
 
 ## <a id="sec-quotes"></a>Quotes shown on the Polish page
 
 #### <a id="quote-1"></a>Quote 1, on [`wolf-7`](#st-wolf-7)
 
-*Edda (1828)*, p. 117, przeł. Lelewel<br>source `edda-lelewel` · rank 16 · group A · volume `edda-lelewel-1828` · [scan page 61](https://polona.pl/item-view/c0714438-e2d5-4ea5-9245-1a9cfd27cf70?page=61)
+*Edda (1828)*, s. 117, przeł. Lelewel<br>source `edda-lelewel` · rank 16 · group A · volume `edda-lelewel-1828` · [scan page 61](https://polona.pl/item-view/c0714438-e2d5-4ea5-9245-1a9cfd27cf70?page=61)
 
 Shown **in other words than the library's text has**: modern spelling, a changed name in square brackets, or a recognition error corrected against the page image. The words that differ are bold.
 
@@ -198,7 +198,7 @@ Shown **in other words than the library's text has**: modern spelling, a changed
 
 #### <a id="quote-2"></a>Quote 2, on [`quarrel-5`](#st-quarrel-5)
 
-*Edda (1828)*, p. 61, przeł. Lelewel<br>source `edda-lelewel` · rank 16 · group A · volume `edda-lelewel-1828` · [scan page 33](https://polona.pl/item-view/c0714438-e2d5-4ea5-9245-1a9cfd27cf70?page=33)
+*Edda (1828)*, s. 61, przeł. Lelewel<br>source `edda-lelewel` · rank 16 · group A · volume `edda-lelewel-1828` · [scan page 33](https://polona.pl/item-view/c0714438-e2d5-4ea5-9245-1a9cfd27cf70?page=33)
 
 Shown **in other words than the library's text has**: modern spelling, a changed name in square brackets, or a recognition error corrected against the page image. The words that differ are bold.
 

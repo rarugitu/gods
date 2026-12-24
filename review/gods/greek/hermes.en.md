@@ -82,7 +82,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 597.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Hermes<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 426](https://archive.org/details/dictionaryofgree02smituoft/page/n425/mode/1up) (printed 412)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Hermes<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 426](https://archive.org/details/dictionaryofgree02smituoft/page/n425/mode/1up) (printed 412)
 
   > as the god of roads, who protected travellers, and punished those who refused to assist travellers who had mistaken their way.
 
@@ -108,7 +108,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 457.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Hermes<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 426](https://archive.org/details/dictionaryofgree02smituoft/page/n425/mode/1up) (printed 412)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Hermes<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 426](https://archive.org/details/dictionaryofgree02smituoft/page/n425/mode/1up) (printed 412)
 
   > he was the promoter of social intercourse and of commerce among men
 
@@ -148,7 +148,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 269.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Hermes<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 426](https://archive.org/details/dictionaryofgree02smituoft/page/n425/mode/1up) (printed 412)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Hermes<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 426](https://archive.org/details/dictionaryofgree02smituoft/page/n425/mode/1up) (printed 412)
 
   > both in words and actions, and even fraud, perjury, and the inclination to steal ; but acts of this kind were committed by Hermes always with a certain skill, dexterity, and even gracefulness.
 
@@ -198,7 +198,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 421.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Hermes<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 427](https://archive.org/details/dictionaryofgree02smituoft/page/n426/mode/1up) (printed 413)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Hermes<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 427](https://archive.org/details/dictionaryofgree02smituoft/page/n426/mode/1up) (printed 413)
 
   > Among the things sacred to him we may mention the palm tree, the tortoise, the number four, and several kinds of fish
 
@@ -214,7 +214,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 <strong>Symbol: travelling hat</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Hermes<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 427](https://archive.org/details/dictionaryofgree02smituoft/page/n426/mode/1up) (printed 413)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Hermes<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 427](https://archive.org/details/dictionaryofgree02smituoft/page/n426/mode/1up) (printed 413)
 
   > The principal attributes of Hermes are : 1. A travelling hat, with a broad brim
 
@@ -356,7 +356,7 @@ Belongs to the variant [`v-pan`](#var-v-pan), not to the main version.
 
 <strong>Counterparts: Mercury<sup>→ roman/mercury</sup></strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Hermes<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 427](https://archive.org/details/dictionaryofgree02smituoft/page/n426/mode/1up) (printed 413)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Hermes<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 427](https://archive.org/details/dictionaryofgree02smituoft/page/n426/mode/1up) (printed 413)
 
   > The Romans identified him with Mercury.
 
@@ -1202,7 +1202,7 @@ Belongs to the variant [`v-pan`](#var-v-pan), not to the main version.
 
   ✅ Found word for word on scan page 607.
 
-- Homer, *Iliada* 24\.461–462, trans. Dmochowski<br>source `iliada` · rank 3 · group A · volume `iliada-2` · [scan page 345](https://polona.pl/item-view/422bd1c0-8a38-41fc-9d24-1e76de63daf8?page=345) (printed 338)
+- Homer, *Iliada*, book 24, lines 461–462, trans. Dmochowski (Polish)<br>source `iliada` · rank 3 · group A · volume `iliada-2` · [scan page 345](https://polona.pl/item-view/422bd1c0-8a38-41fc-9d24-1e76de63daf8?page=345) (printed 338)
 
   > Jam Merkury: przyszedłem z rozkazu Jowisza, Abym ci w twoiey drodze był za towarzysza
 
@@ -1394,7 +1394,7 @@ Belongs to the variant [`v-pan`](#var-v-pan), not to the main version.
 
   ✅ Found word for word on scan page 427.
 
-- Homer, *Odyseja* 24 p. 555, trans. Siemieński<br>source `odyseja` · rank 5 · group A · volume `odyseja` · [scan page 568](https://polona.pl/item-view/062eb9ac-f91c-4482-8b56-dec602eee69b?page=568) (printed 555)
+- Homer, *Odyseja*, book 24, p. 555, trans. Siemieński (Polish)<br>source `odyseja` · rank 5 · group A · volume `odyseja` · [scan page 568](https://polona.pl/item-view/062eb9ac-f91c-4482-8b56-dec602eee69b?page=568) (printed 555)
 
   > Miał on lśniącą złotem W reku laskę: niech dotknie nią śmiertelnych ludzi Kogo chce snem umorzy, albo ze snu zbudzi.
 
@@ -1645,7 +1645,7 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 
 <strong>Smith's <em>Dictionary</em> holds that this magic staff and a herald's staff were later united into one.</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Hermes<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 427](https://archive.org/details/dictionaryofgree02smituoft/page/n426/mode/1up) (printed 413)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Hermes<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 427](https://archive.org/details/dictionaryofgree02smituoft/page/n426/mode/1up) (printed 413)
 
   > it is frequently mentioned in the Homeric poems as the magic staff by means of which he closes and opens the eyes of mortals
 
@@ -1665,7 +1665,7 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 
 <strong>It says that later artists changed the white ribbons around the herald's staff into two serpents.</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Hermes<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 427](https://archive.org/details/dictionaryofgree02smituoft/page/n426/mode/1up) (printed 413)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Hermes<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 427](https://archive.org/details/dictionaryofgree02smituoft/page/n426/mode/1up) (printed 413)
 
   > The white ribbons with which the herald's staff was originally surrounded were changed by later artists into two serpents
 

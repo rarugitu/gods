@@ -147,38 +147,38 @@ Each citation of the page once, as the English and the Polish page print it.
 
 | English | Polish |
 |---|---|
-| Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 34, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, The Fooling of Gylfe 34, przeł. Anderson |
-| *The Poetic Edda (Bellows)*, p. 196 | *Edda poetycka (Bellows)*, p. 196 |
-| *Die jüngere Edda (Neckel and Niedner)*, p. 105 | *Die jüngere Edda (Neckel i Niedner)*, p. 105 |
-| *The Younger Edda (Anderson)*, p. 281 | *Edda młodsza (Anderson)*, p. 281 |
-| Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 20, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, The Fooling of Gylfe 20, przeł. Anderson |
-| Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 52–53, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, The Fooling of Gylfe 52–53, przeł. Anderson |
-| Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 4, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, The Fooling of Gylfe 4, przeł. Anderson |
-| *The Younger Edda (Anderson)*, p. 92 | *Edda młodsza (Anderson)*, p. 92 |
-| *Edda (1828)*, p. 116, trans. Lelewel | *Edda (1828)*, p. 116, przeł. Lelewel |
-| Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 52, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, The Fooling of Gylfe 52, przeł. Anderson |
-| *The Younger Edda (Anderson)*, p. 279 | *Edda młodsza (Anderson)*, p. 279 |
-| *Poetic Edda*, Grimnismol 31, trans. Bellows | *Edda poetycka*, Grimnismol 31, przeł. Bellows |
-| *Poetic Edda*, Baldrs Draumar 2–3, trans. Bellows | *Edda poetycka*, Baldrs Draumar 2–3, przeł. Bellows |
-| Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 51–52, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, The Fooling of Gylfe 51–52, przeł. Anderson |
-| *Poetic Edda*, Voluspo 43, trans. Bellows | *Edda poetycka*, Voluspo 43, przeł. Bellows |
-| *The Poetic Edda (Bellows)*, p. 19 | *Edda poetycka (Bellows)*, p. 19 |
-| Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 55, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, The Fooling of Gylfe 55, przeł. Anderson |
-| *The Younger Edda (Anderson)*, p. 286 | *Edda młodsza (Anderson)*, p. 286 |
-| Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 50, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, The Fooling of Gylfe 50, przeł. Anderson |
-| Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 58, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, The Fooling of Gylfe 58, przeł. Anderson |
-| Snorri Sturluson, *Heimskringla*, Ynglinga Saga 20, trans. Laing | Snorri Sturluson, *Heimskringla*, Saga o Ynglingach 20, przeł. Laing |
-| *Heimskringla (Laing), vol. 1*, p. 231 | *Heimskringla (Laing), t. 1*, p. 231 |
-| Snorri Sturluson, *Heimskringla*, Ynglinga Saga 51, trans. Laing | Snorri Sturluson, *Heimskringla*, Saga o Ynglingach 51, przeł. Laing |
-| Saxo Grammaticus, *Danish History* 3 p. 93, trans. Elton | Saxo Gramatyk, *Gesta Danorum* 3 p. 93, przeł. Elton |
-| *Saxo Grammaticus (Elton)*, p. 93 | *Saxo Grammaticus (Elton)*, p. 93 |
-| Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 3, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, The Fooling of Gylfe 3, przeł. Anderson |
+| Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 34, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, The Fooling of Gylfe 34, przeł. Anderson (ang.) |
+| *The Poetic Edda (Bellows)*, p. 196 | *Edda poetycka (Bellows)*, s. 196 |
+| *Die jüngere Edda (Neckel and Niedner)*, p. 105 | *Die jüngere Edda (Neckel i Niedner)*, s. 105 |
+| *Prose Edda (Anderson)*, p. 281 | *Edda prozaiczna (Anderson)*, s. 281 |
+| Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 20, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, The Fooling of Gylfe 20, przeł. Anderson (ang.) |
+| Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 52–53, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, The Fooling of Gylfe 52–53, przeł. Anderson (ang.) |
+| Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 4, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, The Fooling of Gylfe 4, przeł. Anderson (ang.) |
+| *Prose Edda (Anderson)*, p. 92 | *Edda prozaiczna (Anderson)*, s. 92 |
+| *Edda (1828)*, p. 116, trans. Lelewel (Polish) | *Edda (1828)*, s. 116, przeł. Lelewel |
+| Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 52, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, The Fooling of Gylfe 52, przeł. Anderson (ang.) |
+| *Prose Edda (Anderson)*, p. 279 | *Edda prozaiczna (Anderson)*, s. 279 |
+| *Poetic Edda*, Grimnismol 31, trans. Bellows | *Edda poetycka*, Grimnismol 31, przeł. Bellows (ang.) |
+| *Poetic Edda*, Baldrs Draumar 2–3, trans. Bellows | *Edda poetycka*, Baldrs Draumar 2–3, przeł. Bellows (ang.) |
+| Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 51–52, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, The Fooling of Gylfe 51–52, przeł. Anderson (ang.) |
+| *Poetic Edda*, Voluspo 43, trans. Bellows | *Edda poetycka*, Voluspo 43, przeł. Bellows (ang.) |
+| *The Poetic Edda (Bellows)*, p. 19 | *Edda poetycka (Bellows)*, s. 19 |
+| Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 55, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, The Fooling of Gylfe 55, przeł. Anderson (ang.) |
+| *Prose Edda (Anderson)*, p. 286 | *Edda prozaiczna (Anderson)*, s. 286 |
+| Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 50, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, The Fooling of Gylfe 50, przeł. Anderson (ang.) |
+| Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 58, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, The Fooling of Gylfe 58, przeł. Anderson (ang.) |
+| Snorri Sturluson, *Heimskringla*, Ynglinga Saga 20, trans. Laing | Snorri Sturluson, *Heimskringla*, Saga o Ynglingach 20, przeł. Laing (ang.) |
+| *Heimskringla (Laing), vol. 1*, p. 231 | *Heimskringla (Laing), t. 1*, s. 231 |
+| Snorri Sturluson, *Heimskringla*, Ynglinga Saga 51, trans. Laing | Snorri Sturluson, *Heimskringla*, Saga o Ynglingach 51, przeł. Laing (ang.) |
+| Saxo Grammaticus, *Danish History*, book 3, p. 93, trans. Elton | Saxo Gramatyk, *Gesta Danorum*, ks. 3, s. 93, przeł. Elton (ang.) |
+| *Saxo Grammaticus (Elton)*, p. 93 | *Saxo Gramatyk (Elton)*, s. 93 |
+| Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 3, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, The Fooling of Gylfe 3, przeł. Anderson (ang.) |
 
 ## <a id="sec-quotes"></a>Quotes shown on the Polish page
 
 #### <a id="quote-1"></a>Quote 1, on [`hall-5`](#st-hall-5)
 
-*Edda (1828)*, p. 116, przeł. Lelewel<br>source `edda-lelewel` · rank 16 · group A · volume `edda-lelewel-1828` · [scan page 61](https://polona.pl/item-view/c0714438-e2d5-4ea5-9245-1a9cfd27cf70?page=61)
+*Edda (1828)*, s. 116, przeł. Lelewel<br>source `edda-lelewel` · rank 16 · group A · volume `edda-lelewel-1828` · [scan page 61](https://polona.pl/item-view/c0714438-e2d5-4ea5-9245-1a9cfd27cf70?page=61)
 
 Shown **in other words than the library's text has**: modern spelling, a changed name in square brackets, or a recognition error corrected against the page image. The words that differ are bold.
 
@@ -191,7 +191,7 @@ Shown **in other words than the library's text has**: modern spelling, a changed
 
 #### <a id="quote-2"></a>Quote 2, on [`baldr-5`](#st-baldr-5)
 
-Snorri Sturluson, *Edda prozaiczna*, The Fooling of Gylfe 52–53, przeł. Anderson<br>source `prose-edda` · rank 15 · group A · volume `prose-edda` · [scan page 144](https://archive.org/details/youngereddaalsoc00snoruoft/page/n143/mode/1up) (printed 136)
+Snorri Sturluson, *Edda prozaiczna*, The Fooling of Gylfe 52–53, przeł. Anderson (ang.)<br>source `prose-edda` · rank 15 · group A · volume `prose-edda` · [scan page 144](https://archive.org/details/youngereddaalsoc00snoruoft/page/n143/mode/1up) (printed 136)
 
 **Our own translation**, marked as ours on the page. The passage as the library has it:
 

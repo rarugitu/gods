@@ -305,7 +305,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 #### <a id="st-s5"></a>`s5`
 
-<strong>He stays with Hel<sup>→ norse/hel, no page yet</sup>, the goddess of the dead, until after <ins>Ragnarok</ins><sup>→ glossary:ragnarok</sup>, the end of the world.</strong>
+<strong>He stays with <ins>Hel</ins><sup>→ norse/hel</sup>, the goddess of the dead, until after <ins>Ragnarok</ins><sup>→ glossary:ragnarok</sup>, the end of the world.</strong>
 
 - Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 53–54, trans. Anderson<br>source `prose-edda` · rank 15 · group A · volume `prose-edda` · [scan page 144](https://archive.org/details/youngereddaalsoc00snoruoft/page/n143/mode/1up) (printed 136), [scan page 145](https://archive.org/details/youngereddaalsoc00snoruoft/page/n144/mode/1up) (printed 137)
 
@@ -333,7 +333,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 236.
 
-- *The Younger Edda (Anderson)*, p. 286<br>source `edition-notes` · rank 19 · group B · volume `prose-edda` · [scan page 294](https://archive.org/details/youngereddaalsoc00snoruoft/page/n293/mode/1up) (printed 286)
+- *Prose Edda (Anderson)*, p. 286<br>source `edition-notes` · rank 19 · group B · volume `prose-edda` · [scan page 294](https://archive.org/details/youngereddaalsoc00snoruoft/page/n293/mode/1up) (printed 286)
 
   > Ragnarok. The last day; the dissolution of the gods and the world
 
@@ -366,7 +366,7 @@ This sheet is the record of the check of the **English** text: every statement w
   > And the far-famed ones the truth would find,\
   > Why baleful dreams to Baldr had come.
 
-- *Edda (1828)*, p. 49, trans. Lelewel<br>source `edda-lelewel` · rank 16 · group A · volume `edda-lelewel-1828` · [scan page 27](https://polona.pl/item-view/c0714438-e2d5-4ea5-9245-1a9cfd27cf70?page=27)
+- *Edda (1828)*, p. 49, trans. Lelewel (Polish)<br>source `edda-lelewel` · rank 16 · group A · volume `edda-lelewel-1828` · [scan page 27](https://polona.pl/item-view/c0714438-e2d5-4ea5-9245-1a9cfd27cf70?page=27)
 
   ⚠️ volume "edda-lelewel-1828" has no recognised text: it is read from the page images
 
@@ -673,7 +673,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 123.
 
-- *Edda (1828)*, p. 25, trans. Lelewel<br>source `edda-lelewel` · rank 16 · group A · volume `edda-lelewel-1828` · [scan page 15](https://polona.pl/item-view/c0714438-e2d5-4ea5-9245-1a9cfd27cf70?page=15)
+- *Edda (1828)*, p. 25, trans. Lelewel (Polish)<br>source `edda-lelewel` · rank 16 · group A · volume `edda-lelewel-1828` · [scan page 15](https://polona.pl/item-view/c0714438-e2d5-4ea5-9245-1a9cfd27cf70?page=15)
 
   ⚠️ volume "edda-lelewel-1828" has no recognised text: it is read from the page images
 
@@ -873,7 +873,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 64.
 
-- *The Younger Edda (Anderson)*, p. 286<br>source `edition-notes` · rank 19 · group B · volume `prose-edda` · [scan page 294](https://archive.org/details/youngereddaalsoc00snoruoft/page/n293/mode/1up) (printed 286)
+- *Prose Edda (Anderson)*, p. 286<br>source `edition-notes` · rank 19 · group B · volume `prose-edda` · [scan page 294](https://archive.org/details/youngereddaalsoc00snoruoft/page/n293/mode/1up) (printed 286)
 
   > Ragnarok. The last day; the dissolution of the gods and the world
 
@@ -931,13 +931,13 @@ This sheet is the record of the check of the **English** text: every statement w
 
 <strong>Saxo's <em>Danish History</em> tells of Baldr, a son of Odin, and holds that such gods are gods in name only.</strong>
 
-- Saxo Grammaticus, *Danish History* 3 p. 84, trans. Elton<br>source `saxo` · rank 17 · group A · volume `saxo` · [scan page 220](https://archive.org/details/firstninebooksof00saxouoft/page/n219/mode/1up) (printed 84)
+- Saxo Grammaticus, *Danish History*, book 3, p. 84, trans. Elton<br>source `saxo` · rank 17 · group A · volume `saxo` · [scan page 220](https://archive.org/details/firstninebooksof00saxouoft/page/n219/mode/1up) (printed 84)
 
   > Now it befell that Balder the son of Odin
 
   ✅ Found word for word on scan page 220.
 
-- Saxo Grammaticus, *Danish History* 3 p. 88–89, trans. Elton<br>source `saxo` · rank 17 · group A · volume `saxo` · [scan page 224](https://archive.org/details/firstninebooksof00saxouoft/page/n223/mode/1up) (printed 88), [scan page 225](https://archive.org/details/firstninebooksof00saxouoft/page/n224/mode/1up) (printed 89)
+- Saxo Grammaticus, *Danish History*, book 3, pp. 88–89, trans. Elton<br>source `saxo` · rank 17 · group A · volume `saxo` · [scan page 224](https://archive.org/details/firstninebooksof00saxouoft/page/n223/mode/1up) (printed 88), [scan page 225](https://archive.org/details/firstninebooksof00saxouoft/page/n224/mode/1up) (printed 89)
 
   > for Odin and Thor and the holy array of the gods fought for Balder.
 
@@ -953,7 +953,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 <strong>Baldr falls in love with Nanna, but she loves Hother, a young man brought up by her father, King Gewar.</strong>
 
-- Saxo Grammaticus, *Danish History* 3 p. 83–84, trans. Elton<br>source `saxo` · rank 17 · group A · volume `saxo` · [scan page 219](https://archive.org/details/firstninebooksof00saxouoft/page/n218/mode/1up) (printed 83), [scan page 220](https://archive.org/details/firstninebooksof00saxouoft/page/n219/mode/1up) (printed 84)
+- Saxo Grammaticus, *Danish History*, book 3, pp. 83–84, trans. Elton<br>source `saxo` · rank 17 · group A · volume `saxo` · [scan page 219](https://archive.org/details/firstninebooksof00saxouoft/page/n218/mode/1up) (printed 83), [scan page 220](https://archive.org/details/firstninebooksof00saxouoft/page/n219/mode/1up) (printed 84)
 
   > his son Hother passed the length of his boyhood under the tutelage of King Gewar.
 
@@ -973,7 +973,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 <strong>She refuses Baldr, saying that a god cannot marry a mortal.</strong>
 
-- Saxo Grammaticus, *Danish History* 3 p. 87, trans. Elton<br>source `saxo` · rank 17 · group A · volume `saxo` · [scan page 223](https://archive.org/details/firstninebooksof00saxouoft/page/n222/mode/1up) (printed 87)
+- Saxo Grammaticus, *Danish History*, book 3, p. 87, trans. Elton<br>source `saxo` · rank 17 · group A · volume `saxo` · [scan page 223](https://archive.org/details/firstninebooksof00saxouoft/page/n222/mode/1up) (printed 87)
 
   > Balder entered the country of Gewar armed, in order to sue for Nanna.
 
@@ -989,7 +989,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 <strong>In a sea battle Odin, Thor and other gods fight for Baldr, until Hother cuts through the handle of Thor's club.</strong>
 
-- Saxo Grammaticus, *Danish History* 3 p. 88, trans. Elton<br>source `saxo` · rank 17 · group A · volume `saxo` · [scan page 224](https://archive.org/details/firstninebooksof00saxouoft/page/n223/mode/1up) (printed 88)
+- Saxo Grammaticus, *Danish History*, book 3, p. 88, trans. Elton<br>source `saxo` · rank 17 · group A · volume `saxo` · [scan page 224](https://archive.org/details/firstninebooksof00saxouoft/page/n223/mode/1up) (printed 88)
 
   > a naval battle was fought with Balder.
 
@@ -1013,7 +1013,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 <strong>The gods flee, and Hother takes Nanna to Sweden as his queen.</strong>
 
-- Saxo Grammaticus, *Danish History* 3 p. 88–89, trans. Elton<br>source `saxo` · rank 17 · group A · volume `saxo` · [scan page 224](https://archive.org/details/firstninebooksof00saxouoft/page/n223/mode/1up) (printed 88), [scan page 225](https://archive.org/details/firstninebooksof00saxouoft/page/n224/mode/1up) (printed 89)
+- Saxo Grammaticus, *Danish History*, book 3, pp. 88–89, trans. Elton<br>source `saxo` · rank 17 · group A · volume `saxo` · [scan page 224](https://archive.org/details/firstninebooksof00saxouoft/page/n223/mode/1up) (printed 88), [scan page 225](https://archive.org/details/firstninebooksof00saxouoft/page/n224/mode/1up) (printed 89)
 
   > And the gods, when they had lost this weapon, fled incontinently.
 
@@ -1037,13 +1037,13 @@ This sheet is the record of the check of the **English** text: every statement w
 
 <strong>Baldr defeats Hother in later battles, but at last Hother meets him and stabs him in the side.</strong>
 
-- Saxo Grammaticus, *Danish History* 3 p. 91, trans. Elton<br>source `saxo` · rank 17 · group A · volume `saxo` · [scan page 227](https://archive.org/details/firstninebooksof00saxouoft/page/n226/mode/1up) (printed 91)
+- Saxo Grammaticus, *Danish History*, book 3, p. 91, trans. Elton<br>source `saxo` · rank 17 · group A · volume `saxo` · [scan page 227](https://archive.org/details/firstninebooksof00saxouoft/page/n226/mode/1up) (printed 91)
 
   > the misfortunes wherewith Balder had twice victoriously stricken him.
 
   ✅ Found word for word on scan page 227.
 
-- Saxo Grammaticus, *Danish History* 3 p. 92–93, trans. Elton<br>source `saxo` · rank 17 · group A · volume `saxo` · [scan page 228](https://archive.org/details/firstninebooksof00saxouoft/page/n227/mode/1up) (printed 92), [scan page 229](https://archive.org/details/firstninebooksof00saxouoft/page/n228/mode/1up) (printed 93)
+- Saxo Grammaticus, *Danish History*, book 3, pp. 92–93, trans. Elton<br>source `saxo` · rank 17 · group A · volume `saxo` · [scan page 228](https://archive.org/details/firstninebooksof00saxouoft/page/n227/mode/1up) (printed 92), [scan page 229](https://archive.org/details/firstninebooksof00saxouoft/page/n228/mode/1up) (printed 93)
 
   > Balder mustered the Danes to arms and met Hother in the field.
 
@@ -1059,7 +1059,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 <strong>Three days later Baldr dies of the wound, and his army buries him in a mound.</strong>
 
-- Saxo Grammaticus, *Danish History* 3 p. 93, trans. Elton<br>source `saxo` · rank 17 · group A · volume `saxo` · [scan page 229](https://archive.org/details/firstninebooksof00saxouoft/page/n228/mode/1up) (printed 93)
+- Saxo Grammaticus, *Danish History*, book 3, p. 93, trans. Elton<br>source `saxo` · rank 17 · group A · volume `saxo` · [scan page 229](https://archive.org/details/firstninebooksof00saxouoft/page/n228/mode/1up) (printed 93)
 
   > when three days had passed, Balder perished from the excessive torture of his wound ; and his body was given a royal funeral, the army causing it to be buried in a barrow which they had made.
 
@@ -1121,7 +1121,7 @@ Main version: rank 14 (`poetic-edda`). This variant: rank 17 (`saxo`). ✅ The m
 
 <strong>In Saxo's <em>Danish History</em>, Baldr is avenged by Boe, Odin's son by Rinda, who kills his slayer, Hother, in battle.</strong>
 
-- Saxo Grammaticus, *Danish History* 3 p. 99–100, trans. Elton<br>source `saxo` · rank 17 · group A · volume `saxo` · [scan page 235](https://archive.org/details/firstninebooksof00saxouoft/page/n234/mode/1up) (printed 99), [scan page 236](https://archive.org/details/firstninebooksof00saxouoft/page/n235/mode/1up) (printed 100)
+- Saxo Grammaticus, *Danish History*, book 3, pp. 99–100, trans. Elton<br>source `saxo` · rank 17 · group A · volume `saxo` · [scan page 235](https://archive.org/details/firstninebooksof00saxouoft/page/n234/mode/1up) (printed 99), [scan page 236](https://archive.org/details/firstninebooksof00saxouoft/page/n235/mode/1up) (printed 100)
 
   > Then finding that Boe, his son by Rinda, was enamoured of the hardships of war, he called him, and bade him bear in mind the slaying of his brother
 
@@ -1216,7 +1216,7 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 
   ✅ Found word for word on scan page 151.
 
-- *The Younger Edda (Anderson)*, p. 286<br>source `edition-notes` · rank 19 · group B · volume `prose-edda` · [scan page 294](https://archive.org/details/youngereddaalsoc00snoruoft/page/n293/mode/1up) (printed 286)
+- *Prose Edda (Anderson)*, p. 286<br>source `edition-notes` · rank 19 · group B · volume `prose-edda` · [scan page 294](https://archive.org/details/youngereddaalsoc00snoruoft/page/n293/mode/1up) (printed 286)
 
   > Ragnarok. The last day; the dissolution of the gods and the world
 

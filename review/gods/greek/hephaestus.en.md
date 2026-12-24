@@ -62,7 +62,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 443.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Hephaestus<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 398](https://archive.org/details/dictionaryofgree02smituoft/page/n397/mode/1up) (printed 384)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Hephaestus<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 398](https://archive.org/details/dictionaryofgree02smituoft/page/n397/mode/1up) (printed 384)
 
   > Hephaestus is the god of fire
 
@@ -106,7 +106,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 333.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Hephaestus<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 398](https://archive.org/details/dictionaryofgree02smituoft/page/n397/mode/1up) (printed 384)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Hephaestus<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 398](https://archive.org/details/dictionaryofgree02smituoft/page/n397/mode/1up) (printed 384)
 
   > is characterised by his hammer or some other instrument, his oval cap
 
@@ -170,7 +170,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 333.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Hephaestus<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 398](https://archive.org/details/dictionaryofgree02smituoft/page/n397/mode/1up) (printed 384)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Hephaestus<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 398](https://archive.org/details/dictionaryofgree02smituoft/page/n397/mode/1up) (printed 384)
 
   > twenty bellows, which worked spontaneously at his bidding
 
@@ -182,7 +182,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 <strong>Symbol: oval cap</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Hephaestus<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 398](https://archive.org/details/dictionaryofgree02smituoft/page/n397/mode/1up) (printed 384)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Hephaestus<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 398](https://archive.org/details/dictionaryofgree02smituoft/page/n397/mode/1up) (printed 384)
 
   > is characterised by his hammer or some other instrument, his oval cap
 
@@ -290,7 +290,7 @@ Belongs to the variant [`v-wife`](#var-v-wife), not to the main version.
 
   ✅ Found word for word on scan page 305.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Hephaestus<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 398](https://archive.org/details/dictionaryofgree02smituoft/page/n397/mode/1up) (printed 384)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Hephaestus<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 398](https://archive.org/details/dictionaryofgree02smituoft/page/n397/mode/1up) (printed 384)
 
   > The wife of Hephaestus also lived in his palace : in the Iliad she is called a Charis, in the Odyssey Aphrodite
 
@@ -308,7 +308,7 @@ Belongs to the variant [`v-wife`](#var-v-wife), not to the main version.
 
   ✅ Found word for word on scan page 101.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Erichthonius<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 62](https://archive.org/details/dictionaryofgree02smituoft/page/n61/mode/1up) (printed 48)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Erichthonius<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 62](https://archive.org/details/dictionaryofgree02smituoft/page/n61/mode/1up) (printed 48)
 
   > The story of Erichthonius is related thus: When Hephaestus wished to embrace Athena, and the goddess repulsed him, he became by Ge or by Atthis, the daughter of Cranaus, the father of a son
 
@@ -334,7 +334,7 @@ Belongs to the variant [`v-wife`](#var-v-wife), not to the main version.
 
 <strong>Counterparts: Vulcan<sup>→ roman/vulcan</sup></strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Hephaestus<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 399](https://archive.org/details/dictionaryofgree02smituoft/page/n398/mode/1up) (printed 385)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Hephaestus<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 399](https://archive.org/details/dictionaryofgree02smituoft/page/n398/mode/1up) (printed 385)
 
   > The Romans, when speaking of the Greek Hephaestus, call him Vulcaniis, although Vulcanus was an original Italian divinity
 
@@ -368,7 +368,7 @@ Belongs to the variant [`v-wife`](#var-v-wife), not to the main version.
 
 <strong>According to Smith's <em>Dictionary</em>, he is the god of fire, especially of the fire of volcanic lands and of the arts.</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Hephaestus<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 398](https://archive.org/details/dictionaryofgree02smituoft/page/n397/mode/1up) (printed 384)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Hephaestus<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 398](https://archive.org/details/dictionaryofgree02smituoft/page/n397/mode/1up) (printed 384)
 
   > Hephaestus is the god of fire, especially in so far as it manifests itself as a power of physical nature in volcanic districts, and in so far as it is the indispensable means in arts and manufactures
 
@@ -566,7 +566,7 @@ Belongs to the variant [`v-wife`](#var-v-wife), not to the main version.
 
 <strong>Smith's <em>Dictionary</em> reports accounts in which he punishes his mother with a golden chair and releases her only when <ins>Dionysus</ins><sup>→ greek/dionysus</sup> persuades him.</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Hephaestus<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 398](https://archive.org/details/dictionaryofgree02smituoft/page/n397/mode/1up) (printed 384)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Hephaestus<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 398](https://archive.org/details/dictionaryofgree02smituoft/page/n397/mode/1up) (printed 384)
 
   > It was, according to some accounts, during this period that he made the golden chair by which he punished his mother for her want of affection, and from which he would not release her, till he was prevailed upon by Dionysus
 
@@ -658,7 +658,7 @@ Belongs to the variant [`v-wife`](#var-v-wife), not to the main version.
 
   ✅ Found word for word on scan page 75.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Hephaestus<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 398](https://archive.org/details/dictionaryofgree02smituoft/page/n397/mode/1up) (printed 384)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Hephaestus<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 398](https://archive.org/details/dictionaryofgree02smituoft/page/n397/mode/1up) (printed 384)
 
   > the island of Lemnos
 
@@ -792,7 +792,7 @@ Belongs to the variant [`v-wife`](#var-v-wife), not to the main version.
 
   ✅ Found word for word on scan page 345.
 
-- Homer, *Iliada* 18\.467–470, trans. Dmochowski<br>source `iliada` · rank 3 · group A · volume `iliada-2` · [scan page 188](https://polona.pl/item-view/422bd1c0-8a38-41fc-9d24-1e76de63daf8?page=188) (printed 181)
+- Homer, *Iliada*, book 18, lines 467–470, trans. Dmochowski (Polish)<br>source `iliada` · rank 3 · group A · volume `iliada-2` · [scan page 188](https://polona.pl/item-view/422bd1c0-8a38-41fc-9d24-1e76de63daf8?page=188) (printed 181)
 
   > Obym tak mógł zatrzymać srogą śmierć w zapędzie, Kiedy go niezbłagany wyrok ścigać będzie ; Jak mu wyrobię zbroię, która, nakształt cudu, Ełyszczyć sie będzie w oczach zdziwionego ludu.
 
@@ -1016,7 +1016,7 @@ Belongs to the variant [`v-wife`](#var-v-wife), not to the main version.
 
   ✅ Found word for word on scan page 301.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Hephaestus<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 398](https://archive.org/details/dictionaryofgree02smituoft/page/n397/mode/1up) (printed 384)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Hephaestus<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 398](https://archive.org/details/dictionaryofgree02smituoft/page/n397/mode/1up) (printed 384)
 
   > The wife of Hephaestus also lived in his palace : in the Iliad she is called a Charis, in the Odyssey Aphrodite
 
@@ -1038,7 +1038,7 @@ Belongs to the variant [`v-wife`](#var-v-wife), not to the main version.
 
   ✅ Found word for word on scan page 301.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Helios<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 389](https://archive.org/details/dictionaryofgree02smituoft/page/n388/mode/1up) (printed 375)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Helios<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 389](https://archive.org/details/dictionaryofgree02smituoft/page/n388/mode/1up) (printed 375)
 
   > that is, the sun, or the god of the sun
 
@@ -1168,7 +1168,7 @@ Belongs to the variant [`v-wife`](#var-v-wife), not to the main version.
 
   **Shown on the English page** as it stands.
 
-- Homer, *Odyseja* 8 p. 214, trans. Siemieński<br>source `odyseja` · rank 5 · group A · volume `odyseja` · [scan page 227](https://polona.pl/item-view/062eb9ac-f91c-4482-8b56-dec602eee69b?page=227) (printed 214)
+- Homer, *Odyseja*, book 8, p. 214, trans. Siemieński (Polish)<br>source `odyseja` · rank 5 · group A · volume `odyseja` · [scan page 227](https://polona.pl/item-view/062eb9ac-f91c-4482-8b56-dec602eee69b?page=227) (printed 214)
 
   > Złapał sztuką, choć chromy. Masz cudzołożniku!
 
@@ -1226,7 +1226,7 @@ Belongs to the variant [`v-wife`](#var-v-wife), not to the main version.
 
 <strong>According to Smith's <em>Dictionary</em>, the two gods had temples and festivals in common at Athens.</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Hephaestus<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 398](https://archive.org/details/dictionaryofgree02smituoft/page/n397/mode/1up) (printed 384)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Hephaestus<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 398](https://archive.org/details/dictionaryofgree02smituoft/page/n397/mode/1up) (printed 384)
 
   > Hephaestus is among the male what Athena is among the female deities
 
@@ -1406,7 +1406,7 @@ Relatives that belong to this variant: [`consort-charis`](#st-consort-charis), [
 
   ✅ Found word for word on scan page 305.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Hephaestus<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 398](https://archive.org/details/dictionaryofgree02smituoft/page/n397/mode/1up) (printed 384)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Hephaestus<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 398](https://archive.org/details/dictionaryofgree02smituoft/page/n397/mode/1up) (printed 384)
 
   > The wife of Hephaestus also lived in his palace : in the Iliad she is called a Charis, in the Odyssey Aphrodite
 

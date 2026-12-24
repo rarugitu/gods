@@ -55,7 +55,7 @@ Name forms that carry a citation:
 
 <strong>Other spelling: Vulcanus (`la`, Latin)</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Vulcanus<br>source `smith` · rank 20 · group B · volume `smith-3` · [scan page 1297](https://archive.org/details/dictionaryofgree03smituoft/page/n1296/mode/1up) (printed 1285)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Vulcanus<br>source `smith` · rank 20 · group B · volume `smith-3` · [scan page 1297](https://archive.org/details/dictionaryofgree03smituoft/page/n1296/mode/1up) (printed 1285)
 
   > NUS, the Roman god of fire
 
@@ -89,7 +89,7 @@ Name forms that carry a citation:
 
   ✅ Found word for word on scan page 101.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Vulcanus<br>source `smith` · rank 20 · group B · volume `smith-3` · [scan page 1297](https://archive.org/details/dictionaryofgree03smituoft/page/n1296/mode/1up) (printed 1285)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Vulcanus<br>source `smith` · rank 20 · group B · volume `smith-3` · [scan page 1297](https://archive.org/details/dictionaryofgree03smituoft/page/n1296/mode/1up) (printed 1285)
 
   > the Roman god of fire
 
@@ -281,7 +281,7 @@ Name forms that carry a citation:
 
 <strong>Counterparts: Hephaestus<sup>→ greek/hephaestus</sup></strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Vulcanus<br>source `smith` · rank 20 · group B · volume `smith-3` · [scan page 1297](https://archive.org/details/dictionaryofgree03smituoft/page/n1296/mode/1up) (printed 1285)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Vulcanus<br>source `smith` · rank 20 · group B · volume `smith-3` · [scan page 1297](https://archive.org/details/dictionaryofgree03smituoft/page/n1296/mode/1up) (printed 1285)
 
   > related of the Greek Hephaestus to their own Vulcan, the two divinities having in the course of time been completely identified
 
@@ -317,7 +317,7 @@ Name forms that carry a citation:
 
   ✅ Found word for word on scan page 510.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Vulcanus<br>source `smith` · rank 20 · group B · volume `smith-3` · [scan page 1297](https://archive.org/details/dictionaryofgree03smituoft/page/n1296/mode/1up) (printed 1285)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Vulcanus<br>source `smith` · rank 20 · group B · volume `smith-3` · [scan page 1297](https://archive.org/details/dictionaryofgree03smituoft/page/n1296/mode/1up) (printed 1285)
 
   > the Roman god of fire
 
@@ -357,7 +357,7 @@ Name forms that carry a citation:
 
 <strong>According to Smith's <em>Dictionary</em>, Roman poets tell of him all the stories of the Greek <ins>Hephaestus</ins><sup>→ greek/hephaestus</sup>.</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Vulcanus<br>source `smith` · rank 20 · group B · volume `smith-3` · [scan page 1297](https://archive.org/details/dictionaryofgree03smituoft/page/n1296/mode/1up) (printed 1285)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Vulcanus<br>source `smith` · rank 20 · group B · volume `smith-3` · [scan page 1297](https://archive.org/details/dictionaryofgree03smituoft/page/n1296/mode/1up) (printed 1285)
 
   > The Roman poets transfer all the stories which are related of the Greek Hephaestus to their own Vulcan
 
@@ -493,7 +493,7 @@ Name forms that carry a citation:
 
   **Shown on the English page** as it stands.
 
-- Virgil, *Eneida* 8\.453, trans. Dmochowski<br>source `eneida` · rank 9 · group A · volume `eneida` · [scan page 286](https://polona.pl/item-view/cee76fec-c93a-45f2-9acd-32f41f3bab19?page=286) (printed 251)
+- Virgil, *Eneida*, book 8, line 453, trans. Dmochowski (Polish)<br>source `eneida` · rank 9 · group A · volume `eneida` · [scan page 286](https://polona.pl/item-view/cee76fec-c93a-45f2-9acd-32f41f3bab19?page=286) (printed 251)
 
   > Dzielnemu mężu, zbroią trzeba się przysłużyć.
 
@@ -619,7 +619,7 @@ Name forms that carry a citation:
 
 <strong>Smith's <em>Dictionary</em> tells of a woman who sits by the hearth when a spark falls into her lap, and so she becomes a mother.</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Caeculus<br>source `smith` · rank 20 · group B · volume `smith-1` · [scan page 549](https://archive.org/details/dictionaryofgre01smituoft/page/n548/mode/1up) (printed 531)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Caeculus<br>source `smith` · rank 20 · group B · volume `smith-1` · [scan page 549](https://archive.org/details/dictionaryofgre01smituoft/page/n548/mode/1up) (printed 531)
 
   > while she was sitting by the fire of the hearth, a spark fell into her lap, whereby
 
@@ -635,7 +635,7 @@ Name forms that carry a citation:
 
 <strong>She abandons her son Caeculus, and girls find him lying beside a fire.</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Caeculus<br>source `smith` · rank 20 · group B · volume `smith-1` · [scan page 549](https://archive.org/details/dictionaryofgre01smituoft/page/n548/mode/1up) (printed 531)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Caeculus<br>source `smith` · rank 20 · group B · volume `smith-1` · [scan page 549](https://archive.org/details/dictionaryofgre01smituoft/page/n548/mode/1up) (printed 531)
 
   > whom she exposed near the temple of Jupiter. Here the infant was found, lying by the side of a fire, by maidens
 
@@ -661,7 +661,7 @@ Name forms that carry a citation:
 
   ✅ Found word for word on scan page 63.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Caeculus<br>source `smith` · rank 20 · group B · volume `smith-1` · [scan page 549](https://archive.org/details/dictionaryofgre01smituoft/page/n548/mode/1up) (printed 531)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Caeculus<br>source `smith` · rank 20 · group B · volume `smith-1` · [scan page 549](https://archive.org/details/dictionaryofgre01smituoft/page/n548/mode/1up) (printed 531)
 
   > built the town of Prae-neste
 
@@ -677,7 +677,7 @@ Name forms that carry a citation:
 
 <strong>They do not believe him until he prays to Vulcan and a bright flame surrounds the whole crowd.</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Caeculus<br>source `smith` · rank 20 · group B · volume `smith-1` · [scan page 549](https://archive.org/details/dictionaryofgre01smituoft/page/n548/mode/1up) (printed 531)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Caeculus<br>source `smith` · rank 20 · group B · volume `smith-1` · [scan page 549](https://archive.org/details/dictionaryofgre01smituoft/page/n548/mode/1up) (printed 531)
 
   > when the people disbelieved his assertions, he prayed Vulcan to send a sign, whereupon the whole assembly was surrounded by a bright flame
 
@@ -779,7 +779,7 @@ Main version: rank 19 (`edition-notes`). This variant: rank 23 (`hyginus`). ✅ 
 
 <strong>According to Smith's <em>Dictionary</em>, a temple of Vulcan is said to have stood in Rome as early as the time of King <ins>Romulus</ins><sup>→ glossary:romulus</sup>.</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Vulcanus<br>source `smith` · rank 20 · group B · volume `smith-3` · [scan page 1297](https://archive.org/details/dictionaryofgree03smituoft/page/n1296/mode/1up) (printed 1285)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Vulcanus<br>source `smith` · rank 20 · group B · volume `smith-3` · [scan page 1297](https://archive.org/details/dictionaryofgree03smituoft/page/n1296/mode/1up) (printed 1285)
 
   > a temple is said to have been erected to him close by the comitiura as early as the time of Romulus and Tatius
 
@@ -817,7 +817,7 @@ Main version: rank 19 (`edition-notes`). This variant: rank 23 (`hyginus`). ✅ 
 
 <strong>According to Smith, Vulcan's great festival, the Vulcanalia, was celebrated on 23 August.</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Vulcanus<br>source `smith` · rank 20 · group B · volume `smith-3` · [scan page 1297](https://archive.org/details/dictionaryofgree03smituoft/page/n1296/mode/1up) (printed 1285)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Vulcanus<br>source `smith` · rank 20 · group B · volume `smith-3` · [scan page 1297](https://archive.org/details/dictionaryofgree03smituoft/page/n1296/mode/1up) (printed 1285)
 
   > his great festival was called Vulcanalia, and was celebrated on the 23d of August
 

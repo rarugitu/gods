@@ -67,7 +67,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 285.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Jupiter<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 673](https://archive.org/details/dictionaryofgree02smituoft/page/n672/mode/1up) (printed 659)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Jupiter<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 673](https://archive.org/details/dictionaryofgree02smituoft/page/n672/mode/1up) (printed 659)
 
   > As Jupiter was the lord of heaven, the Romans attributed to him power over all the changes in
 
@@ -93,7 +93,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 177.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Jupiter<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 673](https://archive.org/details/dictionaryofgree02smituoft/page/n672/mode/1up) (printed 659)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Jupiter<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 673](https://archive.org/details/dictionaryofgree02smituoft/page/n672/mode/1up) (printed 659)
 
   > the thunderbolt, which was ever at his command
 
@@ -127,7 +127,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 <strong>Domain: Justice</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Jupiter<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 674](https://archive.org/details/dictionaryofgree02smituoft/page/n673/mode/1up) (printed 660)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Jupiter<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 674](https://archive.org/details/dictionaryofgree02smituoft/page/n673/mode/1up) (printed 660)
 
   > Jupiter was considered as the guardian of law, and as the protector of justice and virtue : he maintained the sanctity of an oath
 
@@ -145,7 +145,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 317.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Hospitalis<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 544](https://archive.org/details/dictionaryofgree02smituoft/page/n543/mode/1up) (printed 530)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Hospitalis<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 544](https://archive.org/details/dictionaryofgree02smituoft/page/n543/mode/1up) (printed 530)
 
   > great protector of hospitality was Jupiter, at Rome called Jupiter hospitalis
 
@@ -167,7 +167,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 53.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Jupiter<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 673](https://archive.org/details/dictionaryofgree02smituoft/page/n672/mode/1up) (printed 659)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Jupiter<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 673](https://archive.org/details/dictionaryofgree02smituoft/page/n672/mode/1up) (printed 659)
 
   > the thunderbolt, which was ever at his command
 
@@ -215,7 +215,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 <strong>Symbol: sceptre</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Jupiter<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 673](https://archive.org/details/dictionaryofgree02smituoft/page/n672/mode/1up) (printed 659)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Jupiter<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 673](https://archive.org/details/dictionaryofgree02smituoft/page/n672/mode/1up) (printed 659)
 
   > the sacred symbols of Jupiter, viz. the sceptre and flint stone
 
@@ -227,7 +227,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 <strong>Symbol: flint stone</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Jupiter<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 673](https://archive.org/details/dictionaryofgree02smituoft/page/n672/mode/1up) (printed 659)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Jupiter<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 673](https://archive.org/details/dictionaryofgree02smituoft/page/n672/mode/1up) (printed 659)
 
   > As the pebble or flint stone was regarded as the symbol of lightning, Jupiter was frequently represented with such a stone in his hand instead of a thunderbolt
 
@@ -253,7 +253,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 369.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Saturnius<br>source `smith` · rank 20 · group B · volume `smith-3` · [scan page 738](https://archive.org/details/dictionaryofgree03smituoft/page/n737/mode/1up) (printed 726)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Saturnius<br>source `smith` · rank 20 · group B · volume `smith-3` · [scan page 738](https://archive.org/details/dictionaryofgree03smituoft/page/n737/mode/1up) (printed 726)
 
   > that is, a son of Saturnus, and accordingly used as a surname of Jupiter and Neptune
 
@@ -279,7 +279,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 500.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Rhea<br>source `smith` · rank 20 · group B · volume `smith-3` · [scan page 661](https://archive.org/details/dictionaryofgree03smituoft/page/n660/mode/1up) (printed 649)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Rhea<br>source `smith` · rank 20 · group B · volume `smith-3` · [scan page 661](https://archive.org/details/dictionaryofgree03smituoft/page/n660/mode/1up) (printed 649)
 
   > they had from the earliest times worshipped Jupiter and his mother Ops, the wife of Saturn
 
@@ -521,7 +521,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 301.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Minerva<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 1104](https://archive.org/details/dictionaryofgree02smituoft/page/n1103/mode/1up) (printed 1090)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Minerva<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 1104](https://archive.org/details/dictionaryofgree02smituoft/page/n1103/mode/1up) (printed 1090)
 
   > is said to have wielded the thunderbolts of Jupiter, her father
 
@@ -669,7 +669,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 <strong>Counterparts: Zeus<sup>→ greek/zeus</sup></strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Jupiter<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 674](https://archive.org/details/dictionaryofgree02smituoft/page/n673/mode/1up) (printed 660)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Jupiter<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 674](https://archive.org/details/dictionaryofgree02smituoft/page/n673/mode/1up) (printed 660)
 
   > When the Romans became acquainted with the religion of the Greeks, they naturally identified Jupiter with Zeus
 
@@ -729,7 +729,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 <strong>According to Smith's <em>Dictionary</em>, the Romans believed that he decided the course of human affairs.</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Jupiter<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 673](https://archive.org/details/dictionaryofgree02smituoft/page/n672/mode/1up) (printed 659)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Jupiter<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 673](https://archive.org/details/dictionaryofgree02smituoft/page/n672/mode/1up) (printed 659)
 
   > Jupiter, according to the belief of the Romans, determined the course of all earthly and human affairs
 
@@ -815,7 +815,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   > For these I set neither bounds nor periods of empire; dominion without end have I bestowed.
 
-- Virgil, *Eneida* 1\.286–287, trans. Dmochowski<br>source `eneida` · rank 9 · group A · volume `eneida` · [scan page 47](https://polona.pl/item-view/cee76fec-c93a-45f2-9acd-32f41f3bab19?page=47) (printed 12)
+- Virgil, *Eneida*, book 1, lines 286–287, trans. Dmochowski (Polish)<br>source `eneida` · rank 9 · group A · volume `eneida` · [scan page 47](https://polona.pl/item-view/cee76fec-c93a-45f2-9acd-32f41f3bab19?page=47) (printed 12)
 
   > Tym ia ni granic pańftwa, ni czasu nie kładę.
 
@@ -1191,7 +1191,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 209.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Minerva<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 1104](https://archive.org/details/dictionaryofgree02smituoft/page/n1103/mode/1up) (printed 1090)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Minerva<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 1104](https://archive.org/details/dictionaryofgree02smituoft/page/n1103/mode/1up) (printed 1090)
 
   > is said to have wielded the thunderbolts of Jupiter, her father
 
@@ -1253,7 +1253,7 @@ Main version: rank 10 (`fasti`). This variant: rank 10 (`fasti`). Both rest on t
 
 <strong>Smith's <em>Dictionary</em> names rams for every month.</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Jupiter<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 673](https://archive.org/details/dictionaryofgree02smituoft/page/n672/mode/1up) (printed 659), [scan page 674](https://archive.org/details/dictionaryofgree02smituoft/page/n673/mode/1up) (printed 660)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Jupiter<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 673](https://archive.org/details/dictionaryofgree02smituoft/page/n672/mode/1up) (printed 659), [scan page 674](https://archive.org/details/dictionaryofgree02smituoft/page/n673/mode/1up) (printed 660)
 
   > rams were sacrificed to Jupiter on the
 
@@ -1311,7 +1311,7 @@ Main version: rank 10 (`fasti`). This variant: rank 10 (`fasti`). Both rest on t
 
 <strong>According to Smith's <em>Dictionary</em>, Juno and Minerva shared it.</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Penates<br>source `smith` · rank 20 · group B · volume `smith-3` · [scan page 195](https://archive.org/details/dictionaryofgree03smituoft/page/n194/mode/1up) (printed 183)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Penates<br>source `smith` · rank 20 · group B · volume `smith-3` · [scan page 195](https://archive.org/details/dictionaryofgree03smituoft/page/n194/mode/1up) (printed 183)
 
   > Jupiter, Juno, and Minerva, to whom Tarquinius built a common temple on the Capitol
 
@@ -1377,7 +1377,7 @@ Main version: rank 10 (`fasti`). This variant: rank 10 (`fasti`). Both rest on t
 
   ✅ Found word for word on scan page 279.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Mezentius<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 1087](https://archive.org/details/dictionaryofgree02smituoft/page/n1086/mode/1up) (printed 1073)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Mezentius<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 1087](https://archive.org/details/dictionaryofgree02smituoft/page/n1086/mode/1up) (printed 1073)
 
   > on the twenty-third of April, when the new wine was tasted, and a libation made in front of the temple of Venus, and a sacrifice offered to Jupiter
 
@@ -1391,7 +1391,7 @@ Main version: rank 10 (`fasti`). This variant: rank 10 (`fasti`). Both rest on t
 
 <strong>According to Smith's <em>Dictionary</em>, Rome and the Latin towns honoured him every year with the <em>feriae Latinae</em><sup>la</sup>, the Latin festival.</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Latialis<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 739](https://archive.org/details/dictionaryofgree02smituoft/page/n738/mode/1up) (printed 725)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Latialis<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 739](https://archive.org/details/dictionaryofgree02smituoft/page/n738/mode/1up) (printed 725)
 
   > The Latin towns and Rome celebrated to him every year the feriae Latinae, on the Alban mount
 

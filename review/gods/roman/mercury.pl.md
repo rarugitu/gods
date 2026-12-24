@@ -144,61 +144,61 @@ Each citation of the page once, as the English and the Polish page print it.
 
 | English | Polish |
 |---|---|
-| *Metamorphoses (Miller), vol. 2*, p. 470 | *Metamorfozy (Miller), t. 2*, p. 470 |
-| Ovid, *Fasti* 5\.671–673, trans. Frazer | Owidiusz, *Fasti* 5\.671–673, przeł. Frazer |
-| Smith, *Dictionary of Greek and Roman Biography and Mythology*, Mercurius | Smith, *Dictionary of Greek and Roman Biography and Mythology*, Mercurius |
-| Virgil, *Aeneid* 4\.222–226, trans. Fairclough | Wergiliusz, *Eneida* 4\.222–226, przeł. Fairclough |
-| Ovid, *Metamorphoses* 2\.685–692, trans. Miller | Owidiusz, *Metamorfozy* 2\.685–692, przeł. Miller |
-| Virgil, *Aeneid* 4\.222–243, trans. Fairclough | Wergiliusz, *Eneida* 4\.222–243, przeł. Fairclough |
-| Ovid, *Metamorphoses* 1\.670–672, trans. Miller | Owidiusz, *Metamorfozy* 1\.670–672, przeł. Miller |
-| Virgil, *Aeneid* 4\.220–223, trans. Fairclough | Wergiliusz, *Eneida* 4\.220–223, przeł. Fairclough |
-| Virgil, *Aeneid* 8\.138–139, trans. Fairclough | Wergiliusz, *Eneida* 8\.138–139, przeł. Fairclough |
-| Ovid, *Metamorphoses* 11\.303–313, trans. Miller | Owidiusz, *Metamorfozy* 11\.303–313, przeł. Miller |
-| Virgil, *Aeneid* 4\.220–237, trans. Fairclough | Wergiliusz, *Eneida* 4\.220–237, przeł. Fairclough |
-| Virgil, *Aeneid* 4\.356–359, trans. Fairclough | Wergiliusz, *Eneida* 4\.356–359, przeł. Fairclough |
-| Virgil, *Aeneid* 4\.211–225, trans. Fairclough | Wergiliusz, *Eneida* 4\.211–225, przeł. Fairclough |
-| Virgil, *Aeneid* 1\.298–303, trans. Fairclough | Wergiliusz, *Eneida* 1\.298–303, przeł. Fairclough |
-| Virgil, *Aeneid* 4\.206–237, trans. Fairclough | Wergiliusz, *Eneida* 4\.206–237, przeł. Fairclough |
-| Virgil, *Aeneid* 4\.222–241, trans. Fairclough | Wergiliusz, *Eneida* 4\.222–241, przeł. Fairclough |
-| Virgil, *Aeneid* 4\.242–243, trans. Fairclough | Wergiliusz, *Eneida* 4\.242–243, przeł. Fairclough |
-| Virgil, *Aeneid* 4\.259–276, trans. Fairclough | Wergiliusz, *Eneida* 4\.259–276, przeł. Fairclough |
-| Virgil, *Aeneid* 4\.234, trans. Fairclough | Wergiliusz, *Eneida* 4\.234, przeł. Fairclough |
-| Virgil, *Aeneid* 4\.279–289, trans. Fairclough | Wergiliusz, *Eneida* 4\.279–289, przeł. Fairclough |
-| Virgil, *Aeneid* 4\.554–562, trans. Fairclough | Wergiliusz, *Eneida* 4\.554–562, przeł. Fairclough |
-| Virgil, *Aeneid* 4\.571–583, trans. Fairclough | Wergiliusz, *Eneida* 4\.571–583, przeł. Fairclough |
-| Ovid, *Fasti* 2\.585–597, trans. Frazer | Owidiusz, *Fasti* 2\.585–597, przeł. Frazer |
-| Ovid, *Fasti* 2\.605–606, trans. Frazer | Owidiusz, *Fasti* 2\.605–606, przeł. Frazer |
-| Ovid, *Fasti* 2\.599–606, trans. Frazer | Owidiusz, *Fasti* 2\.599–606, przeł. Frazer |
-| Ovid, *Fasti* 2\.607–611, trans. Frazer | Owidiusz, *Fasti* 2\.607–611, przeł. Frazer |
-| Ovid, *Fasti* 2\.608–613, trans. Frazer | Owidiusz, *Fasti* 2\.608–613, przeł. Frazer |
-| Smith, *Dictionary of Greek and Roman Biography and Mythology*, Larunda | Smith, *Dictionary of Greek and Roman Biography and Mythology*, Larunda |
-| Ovid, *Fasti* 2\.613–614, trans. Frazer | Owidiusz, *Fasti* 2\.613–614, przeł. Frazer |
-| Ovid, *Fasti* 2\.615–616, trans. Frazer | Owidiusz, *Fasti* 2\.615–616, przeł. Frazer |
-| Ovid, *Metamorphoses* 2\.677–692, trans. Miller | Owidiusz, *Metamorfozy* 2\.677–692, przeł. Miller |
-| Ovid, *Metamorphoses* 2\.687–695, trans. Miller | Owidiusz, *Metamorfozy* 2\.687–695, przeł. Miller |
-| Ovid, *Metamorphoses* 2\.695–697, trans. Miller | Owidiusz, *Metamorfozy* 2\.695–697, przeł. Miller |
-| Ovid, *Przemiany* 2\.701–703, trans. Kiciński | Owidiusz, *Przemiany* 2\.701–703, przeł. Kiciński |
-| Ovid, *Metamorphoses* 2\.697–704, trans. Miller | Owidiusz, *Metamorfozy* 2\.697–704, przeł. Miller |
-| Ovid, *Metamorphoses* 2\.702–706, trans. Miller | Owidiusz, *Metamorfozy* 2\.702–706, przeł. Miller |
-| Ovid, *Metamorphoses* 1\.625, trans. Miller | Owidiusz, *Metamorfozy* 1\.625, przeł. Miller |
-| Ovid, *Metamorphoses* 1\.713–721, trans. Miller | Owidiusz, *Metamorfozy* 1\.713–721, przeł. Miller |
-| Ovid, *Fasti* 5\.55, trans. Frazer | Owidiusz, *Fasti* 5\.55, przeł. Frazer |
-| Ovid, *Fasti* 5\.73–74, trans. Frazer | Owidiusz, *Fasti* 5\.73–74, przeł. Frazer |
-| Ovid, *Fasti* 5\.79–88, trans. Frazer | Owidiusz, *Fasti* 5\.79–88, przeł. Frazer |
-| Ovid, *Fasti* 5\.103–110, trans. Frazer | Owidiusz, *Fasti* 5\.103–110, przeł. Frazer |
-| Ovid, *Fasti* 5\.673–680, trans. Frazer | Owidiusz, *Fasti* 5\.673–680, przeł. Frazer |
-| Livy, *History of Rome* 1\.26.1–2, trans. Foster | Liwiusz, *Dzieje Rzymu* 1\.26.1–2, przeł. Foster |
-| Ovid, *Fasti* 5\.681–692, trans. Frazer | Owidiusz, *Fasti* 5\.681–692, przeł. Frazer |
-| Ovid, *Fasti* 5\.1, trans. Frazer | Owidiusz, *Fasti* 5\.1, przeł. Frazer |
-| Ovid, *Fasti* 1\.56–61, trans. Frazer | Owidiusz, *Fasti* 1\.56–61, przeł. Frazer |
-| Ovid, *Fasti* 5\.669–673, trans. Frazer | Owidiusz, *Fasti* 5\.669–673, przeł. Frazer |
-| Ovid, *Fasti* 5\.103–104, trans. Frazer | Owidiusz, *Fasti* 5\.103–104, przeł. Frazer |
+| *Metamorphoses (Miller), vol. 2*, p. 470 | *Metamorfozy (Miller), t. 2*, s. 470 |
+| Ovid, *Fasti* 5\.671–673, trans. Frazer | Owidiusz, *Fasti* 5\.671–673, przeł. Frazer (ang.) |
+| Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Mercurius | Smith, *Dictionary of Greek and Roman Biography and Mythology*, hasło Mercurius |
+| Virgil, *Aeneid* 4\.222–226, trans. Fairclough | Wergiliusz, *Eneida* 4\.222–226, przeł. Fairclough (ang.) |
+| Ovid, *Metamorphoses* 2\.685–692, trans. Miller | Owidiusz, *Metamorfozy* 2\.685–692, przeł. Miller (ang.) |
+| Virgil, *Aeneid* 4\.222–243, trans. Fairclough | Wergiliusz, *Eneida* 4\.222–243, przeł. Fairclough (ang.) |
+| Ovid, *Metamorphoses* 1\.670–672, trans. Miller | Owidiusz, *Metamorfozy* 1\.670–672, przeł. Miller (ang.) |
+| Virgil, *Aeneid* 4\.220–223, trans. Fairclough | Wergiliusz, *Eneida* 4\.220–223, przeł. Fairclough (ang.) |
+| Virgil, *Aeneid* 8\.138–139, trans. Fairclough | Wergiliusz, *Eneida* 8\.138–139, przeł. Fairclough (ang.) |
+| Ovid, *Metamorphoses* 11\.303–313, trans. Miller | Owidiusz, *Metamorfozy* 11\.303–313, przeł. Miller (ang.) |
+| Virgil, *Aeneid* 4\.220–237, trans. Fairclough | Wergiliusz, *Eneida* 4\.220–237, przeł. Fairclough (ang.) |
+| Virgil, *Aeneid* 4\.356–359, trans. Fairclough | Wergiliusz, *Eneida* 4\.356–359, przeł. Fairclough (ang.) |
+| Virgil, *Aeneid* 4\.211–225, trans. Fairclough | Wergiliusz, *Eneida* 4\.211–225, przeł. Fairclough (ang.) |
+| Virgil, *Aeneid* 1\.298–303, trans. Fairclough | Wergiliusz, *Eneida* 1\.298–303, przeł. Fairclough (ang.) |
+| Virgil, *Aeneid* 4\.206–237, trans. Fairclough | Wergiliusz, *Eneida* 4\.206–237, przeł. Fairclough (ang.) |
+| Virgil, *Aeneid* 4\.222–241, trans. Fairclough | Wergiliusz, *Eneida* 4\.222–241, przeł. Fairclough (ang.) |
+| Virgil, *Aeneid* 4\.242–243, trans. Fairclough | Wergiliusz, *Eneida* 4\.242–243, przeł. Fairclough (ang.) |
+| Virgil, *Aeneid* 4\.259–276, trans. Fairclough | Wergiliusz, *Eneida* 4\.259–276, przeł. Fairclough (ang.) |
+| Virgil, *Aeneid* 4\.234, trans. Fairclough | Wergiliusz, *Eneida* 4\.234, przeł. Fairclough (ang.) |
+| Virgil, *Aeneid* 4\.279–289, trans. Fairclough | Wergiliusz, *Eneida* 4\.279–289, przeł. Fairclough (ang.) |
+| Virgil, *Aeneid* 4\.554–562, trans. Fairclough | Wergiliusz, *Eneida* 4\.554–562, przeł. Fairclough (ang.) |
+| Virgil, *Aeneid* 4\.571–583, trans. Fairclough | Wergiliusz, *Eneida* 4\.571–583, przeł. Fairclough (ang.) |
+| Ovid, *Fasti* 2\.585–597, trans. Frazer | Owidiusz, *Fasti* 2\.585–597, przeł. Frazer (ang.) |
+| Ovid, *Fasti* 2\.605–606, trans. Frazer | Owidiusz, *Fasti* 2\.605–606, przeł. Frazer (ang.) |
+| Ovid, *Fasti* 2\.599–606, trans. Frazer | Owidiusz, *Fasti* 2\.599–606, przeł. Frazer (ang.) |
+| Ovid, *Fasti* 2\.607–611, trans. Frazer | Owidiusz, *Fasti* 2\.607–611, przeł. Frazer (ang.) |
+| Ovid, *Fasti* 2\.608–613, trans. Frazer | Owidiusz, *Fasti* 2\.608–613, przeł. Frazer (ang.) |
+| Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Larunda | Smith, *Dictionary of Greek and Roman Biography and Mythology*, hasło Larunda |
+| Ovid, *Fasti* 2\.613–614, trans. Frazer | Owidiusz, *Fasti* 2\.613–614, przeł. Frazer (ang.) |
+| Ovid, *Fasti* 2\.615–616, trans. Frazer | Owidiusz, *Fasti* 2\.615–616, przeł. Frazer (ang.) |
+| Ovid, *Metamorphoses* 2\.677–692, trans. Miller | Owidiusz, *Metamorfozy* 2\.677–692, przeł. Miller (ang.) |
+| Ovid, *Metamorphoses* 2\.687–695, trans. Miller | Owidiusz, *Metamorfozy* 2\.687–695, przeł. Miller (ang.) |
+| Ovid, *Metamorphoses* 2\.695–697, trans. Miller | Owidiusz, *Metamorfozy* 2\.695–697, przeł. Miller (ang.) |
+| Ovid, *Przemiany*, book 2, lines 701–703, trans. Kiciński (Polish) | Owidiusz, *Przemiany*, ks. 2, w. 701–703, przeł. Kiciński |
+| Ovid, *Metamorphoses* 2\.697–704, trans. Miller | Owidiusz, *Metamorfozy* 2\.697–704, przeł. Miller (ang.) |
+| Ovid, *Metamorphoses* 2\.702–706, trans. Miller | Owidiusz, *Metamorfozy* 2\.702–706, przeł. Miller (ang.) |
+| Ovid, *Metamorphoses* 1\.625, trans. Miller | Owidiusz, *Metamorfozy* 1\.625, przeł. Miller (ang.) |
+| Ovid, *Metamorphoses* 1\.713–721, trans. Miller | Owidiusz, *Metamorfozy* 1\.713–721, przeł. Miller (ang.) |
+| Ovid, *Fasti* 5\.55, trans. Frazer | Owidiusz, *Fasti* 5\.55, przeł. Frazer (ang.) |
+| Ovid, *Fasti* 5\.73–74, trans. Frazer | Owidiusz, *Fasti* 5\.73–74, przeł. Frazer (ang.) |
+| Ovid, *Fasti* 5\.79–88, trans. Frazer | Owidiusz, *Fasti* 5\.79–88, przeł. Frazer (ang.) |
+| Ovid, *Fasti* 5\.103–110, trans. Frazer | Owidiusz, *Fasti* 5\.103–110, przeł. Frazer (ang.) |
+| Ovid, *Fasti* 5\.673–680, trans. Frazer | Owidiusz, *Fasti* 5\.673–680, przeł. Frazer (ang.) |
+| Livy, *History of Rome* 1\.26.1–2, trans. Foster | Liwiusz, *Dzieje Rzymu* 1\.26.1–2, przeł. Foster (ang.) |
+| Ovid, *Fasti* 5\.681–692, trans. Frazer | Owidiusz, *Fasti* 5\.681–692, przeł. Frazer (ang.) |
+| Ovid, *Fasti* 5\.1, trans. Frazer | Owidiusz, *Fasti* 5\.1, przeł. Frazer (ang.) |
+| Ovid, *Fasti* 1\.56–61, trans. Frazer | Owidiusz, *Fasti* 1\.56–61, przeł. Frazer (ang.) |
+| Ovid, *Fasti* 5\.669–673, trans. Frazer | Owidiusz, *Fasti* 5\.669–673, przeł. Frazer (ang.) |
+| Ovid, *Fasti* 5\.103–104, trans. Frazer | Owidiusz, *Fasti* 5\.103–104, przeł. Frazer (ang.) |
 
 ## <a id="sec-quotes"></a>Quotes shown on the Polish page
 
 #### <a id="quote-1"></a>Quote 1, on [`battus-3`](#st-battus-3)
 
-Owidiusz, *Przemiany* 2\.701–703, przeł. Kiciński<br>source `przemiany` · rank 12 · group A · volume `przemiany-1` · [scan page 178](https://polona.pl/item-view/fc4b7fed-751d-40d6-9929-72f4461191d7?page=178) (printed 127)
+Owidiusz, *Przemiany*, ks. 2, w. 701–703, przeł. Kiciński<br>source `przemiany` · rank 12 · group A · volume `przemiany-1` · [scan page 178](https://polona.pl/item-view/fc4b7fed-751d-40d6-9929-72f4461191d7?page=178) (printed 127)
 
 Shown **in other words than the library's text has**: modern spelling, a changed name in square brackets, or a recognition error corrected against the page image. The words that differ are bold.
 

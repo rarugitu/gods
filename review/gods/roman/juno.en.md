@@ -88,7 +88,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 169.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Juno<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 673](https://archive.org/details/dictionaryofgree02smituoft/page/n672/mode/1up) (printed 659)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Juno<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 673](https://archive.org/details/dictionaryofgree02smituoft/page/n672/mode/1up) (printed 659)
 
   > Women in childbed invoked Juno Lucina to help them
 
@@ -374,7 +374,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 <strong>Counterparts: Hera<sup>→ greek/hera</sup></strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Juno<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 672](https://archive.org/details/dictionaryofgree02smituoft/page/n671/mode/1up) (printed 658)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Juno<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 672](https://archive.org/details/dictionaryofgree02smituoft/page/n671/mode/1up) (printed 658)
 
   > The Romans identified at an early time their Juno with Hera
 
@@ -428,7 +428,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 <strong>According to Smith's <em>Dictionary</em>, she accompanied every woman from birth to the end of her life.</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Juno<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 672](https://archive.org/details/dictionaryofgree02smituoft/page/n671/mode/1up) (printed 658)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Juno<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 672](https://archive.org/details/dictionaryofgree02smituoft/page/n671/mode/1up) (printed 658)
 
   > main feature of her character is
 
@@ -552,7 +552,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 277.
 
-- Virgil, *Eneida* 1\.49–50, trans. Dmochowski<br>source `eneida` · rank 9 · group A · volume `eneida` · [scan page 38](https://polona.pl/item-view/cee76fec-c93a-45f2-9acd-32f41f3bab19?page=38) (printed XXV)
+- Virgil, *Eneida*, book 1, lines 49–50, trans. Dmochowski (Polish)<br>source `eneida` · rank 9 · group A · volume `eneida` · [scan page 38](https://polona.pl/item-view/cee76fec-c93a-45f2-9acd-32f41f3bab19?page=38) (printed XXV)
 
   > Ja, bogów pani, siostra Jowisza i żona, Z jednym ludem lat tyle wałczę niezemszczona !
 
@@ -1018,7 +1018,7 @@ Main version: rank 10 (`fasti`). This variant: rank 10 (`fasti`). Both rest on t
 
 <strong>According to Smith's <em>Dictionary</em>, women in childbirth called on her as Juno Lucina.</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Juno<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 673](https://archive.org/details/dictionaryofgree02smituoft/page/n672/mode/1up) (printed 659)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Juno<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 673](https://archive.org/details/dictionaryofgree02smituoft/page/n672/mode/1up) (printed 659)
 
   > Women in childbed invoked Juno Lucina to help them
 
@@ -1036,7 +1036,7 @@ Main version: rank 10 (`fasti`). This variant: rank 10 (`fasti`). Both rest on t
 
   ✅ Found word for word on scan page 349.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Juno<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 672](https://archive.org/details/dictionaryofgree02smituoft/page/n671/mode/1up) (printed 658)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Juno<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 672](https://archive.org/details/dictionaryofgree02smituoft/page/n671/mode/1up) (printed 658)
 
   > Moneta she had a temple on the Capitoline hill, which contained the mint
 
@@ -1110,7 +1110,7 @@ Main version: rank 10 (`fasti`). This variant: rank 10 (`fasti`). Both rest on t
 
   **Shown on the English page** as it stands (also shown on the Polish page: see that sheet).
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Juno<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 672](https://archive.org/details/dictionaryofgree02smituoft/page/n671/mode/1up) (printed 658)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Juno<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 672](https://archive.org/details/dictionaryofgree02smituoft/page/n671/mode/1up) (printed 658)
 
   > took place on the 1 st of March
 
@@ -1122,7 +1122,7 @@ Main version: rank 10 (`fasti`). This variant: rank 10 (`fasti`). Both rest on t
 
 <strong>Smith calls the women's festival of that day the Matronalia.</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Juno<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 672](https://archive.org/details/dictionaryofgree02smituoft/page/n671/mode/1up) (printed 658)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Juno<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 672](https://archive.org/details/dictionaryofgree02smituoft/page/n671/mode/1up) (printed 658)
 
   > celebrated by all the women
 

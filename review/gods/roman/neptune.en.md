@@ -55,7 +55,7 @@ Name forms that carry a citation:
 
 <strong>Other spelling: Saturnius (`la`, Latin)</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Saturnius<br>source `smith` · rank 20 · group B · volume `smith-3` · [scan page 738](https://archive.org/details/dictionaryofgree03smituoft/page/n737/mode/1up) (printed 726)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Saturnius<br>source `smith` · rank 20 · group B · volume `smith-3` · [scan page 738](https://archive.org/details/dictionaryofgree03smituoft/page/n737/mode/1up) (printed 726)
 
   > that is, a son of Saturnus, and accordingly used as a surname of Jupiter and Neptune
 
@@ -79,7 +79,7 @@ Name forms that carry a citation:
 
   ✅ Found word for word on scan page 277.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Neptunus<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 1173](https://archive.org/details/dictionaryofgree02smituoft/page/n1172/mode/1up) (printed 1159)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Neptunus<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 1173](https://archive.org/details/dictionaryofgree02smituoft/page/n1172/mode/1up) (printed 1159)
 
   > the chief marine divinity of the Romans
 
@@ -97,7 +97,7 @@ Name forms that carry a citation:
 
   ✅ Found word for word on scan page 75.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Equester<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 56](https://archive.org/details/dictionaryofgree02smituoft/page/n55/mode/1up) (printed 42)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Equester<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 56](https://archive.org/details/dictionaryofgree02smituoft/page/n55/mode/1up) (printed 42)
 
   > surname of several divinities, such as Poseidon (Neptune), who had created the horse, and in whose honour horse-races were held
 
@@ -275,7 +275,7 @@ Name forms that carry a citation:
 
 Belongs to the variant [`v-salacia`](#var-v-salacia), not to the main version.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Salacia<br>source `smith` · rank 20 · group B · volume `smith-3` · [scan page 705](https://archive.org/details/dictionaryofgree03smituoft/page/n704/mode/1up) (printed 693)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Salacia<br>source `smith` · rank 20 · group B · volume `smith-3` · [scan page 705](https://archive.org/details/dictionaryofgree03smituoft/page/n704/mode/1up) (printed 693)
 
   > the female divinity of the sea among the Romans, and the wife of Neptune
 
@@ -323,7 +323,7 @@ Belongs to the variant [`v-salacia`](#var-v-salacia), not to the main version.
 
 <strong>Counterparts: Poseidon<sup>→ greek/poseidon</sup></strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Neptunus<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 1173](https://archive.org/details/dictionaryofgree02smituoft/page/n1172/mode/1up) (printed 1159)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Neptunus<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 1173](https://archive.org/details/dictionaryofgree02smituoft/page/n1172/mode/1up) (printed 1159)
 
   > In the Roman poets Neptunus is, completely identified with the Greek Poseidon
 
@@ -349,7 +349,7 @@ Belongs to the variant [`v-salacia`](#var-v-salacia), not to the main version.
 
   ✅ Found word for word on scan page 525.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Neptunus<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 1173](https://archive.org/details/dictionaryofgree02smituoft/page/n1172/mode/1up) (printed 1159)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Neptunus<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 1173](https://archive.org/details/dictionaryofgree02smituoft/page/n1172/mode/1up) (printed 1159)
 
   > the chief marine divinity of the Romans
 
@@ -389,7 +389,7 @@ Belongs to the variant [`v-salacia`](#var-v-salacia), not to the main version.
 
 <strong>According to Smith's <em>Dictionary</em>, the early Romans had little to do with the sea, and the Roman poets identify him completely with <ins>Poseidon</ins><sup>→ greek/poseidon</sup>.</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Neptunus<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 1173](https://archive.org/details/dictionaryofgree02smituoft/page/n1172/mode/1up) (printed 1159)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Neptunus<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 1173](https://archive.org/details/dictionaryofgree02smituoft/page/n1172/mode/1up) (printed 1159)
 
   > As the early Romans were not a maritime people, and had not much to do with the sea
 
@@ -503,7 +503,7 @@ Belongs to the variant [`v-salacia`](#var-v-salacia), not to the main version.
 
   ✅ Found word for word on scan page 277.
 
-- Virgil, *Eneida* 1\.145–146, trans. Dmochowski<br>source `eneida` · rank 9 · group A · volume `eneida` · [scan page 42](https://polona.pl/item-view/cee76fec-c93a-45f2-9acd-32f41f3bab19?page=42) (printed XXIX)
+- Virgil, *Eneida*, book 1, lines 145–146, trans. Dmochowski (Polish)<br>source `eneida` · rank 9 · group A · volume `eneida` · [scan page 42](https://polona.pl/item-view/cee76fec-c93a-45f2-9acd-32f41f3bab19?page=42) (printed XXIX)
 
   > Nie iemu pańfiwo morza, i tróyzęb wspaniały
 
@@ -615,7 +615,7 @@ Belongs to the variant [`v-salacia`](#var-v-salacia), not to the main version.
 
   ✅ Found word for word on scan page 529.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Palinurus<br>source `smith` · rank 20 · group B · volume `smith-3` · [scan page 106](https://archive.org/details/dictionaryofgree03smituoft/page/n105/mode/1up) (printed 94)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Palinurus<br>source `smith` · rank 20 · group B · volume `smith-3` · [scan page 106](https://archive.org/details/dictionaryofgree03smituoft/page/n105/mode/1up) (printed 94)
 
   > and helmsman of Aeneas
 
@@ -721,7 +721,7 @@ Belongs to the variant [`v-salacia`](#var-v-salacia), not to the main version.
 
   ✅ Found word for word on scan page 75.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Equester<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 56](https://archive.org/details/dictionaryofgree02smituoft/page/n55/mode/1up) (printed 42)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Equester<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 56](https://archive.org/details/dictionaryofgree02smituoft/page/n55/mode/1up) (printed 42)
 
   > surname of several divinities, such as Poseidon (Neptune), who had created the horse
 
@@ -859,7 +859,7 @@ Relatives that belong to this variant: [`consort-salacia`](#st-consort-salacia).
 
 <strong>According to Smith's <em>Dictionary</em>, the wife of Neptune is Salacia, the goddess of the sea among the Romans.</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Salacia<br>source `smith` · rank 20 · group B · volume `smith-3` · [scan page 705](https://archive.org/details/dictionaryofgree03smituoft/page/n704/mode/1up) (printed 693)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Salacia<br>source `smith` · rank 20 · group B · volume `smith-3` · [scan page 705](https://archive.org/details/dictionaryofgree03smituoft/page/n704/mode/1up) (printed 693)
 
   > the female divinity of the sea among the Romans, and the wife of Neptune
 
@@ -881,7 +881,7 @@ Relatives that belong to this variant: [`consort-salacia`](#st-consort-salacia).
 
   ✅ Found word for word on scan page 69.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Neptunus<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 1173](https://archive.org/details/dictionaryofgree02smituoft/page/n1172/mode/1up) (printed 1159)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Neptunus<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 1173](https://archive.org/details/dictionaryofgree02smituoft/page/n1172/mode/1up) (printed 1159)
 
   > His temple stood in the Campus Martins
 
@@ -893,7 +893,7 @@ Relatives that belong to this variant: [`consort-salacia`](#st-consort-salacia).
 
 <strong>Smith adds that a Roman commander who sailed out with a fleet first offered him a sacrifice, which was thrown into the sea.</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Neptunus<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 1173](https://archive.org/details/dictionaryofgree02smituoft/page/n1172/mode/1up) (printed 1159)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Neptunus<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 1173](https://archive.org/details/dictionaryofgree02smituoft/page/n1172/mode/1up) (printed 1159)
 
   > When a Roman commander sailed out with a fleet, he first offered up a sacrifice to Neptunus, which was thrown into the sea
 
@@ -911,7 +911,7 @@ Relatives that belong to this variant: [`consort-salacia`](#st-consort-salacia).
 
 <strong>Smith writes that the day of Neptune's festival is not certain, but seems to have been 23 July.</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Neptunus<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 1173](https://archive.org/details/dictionaryofgree02smituoft/page/n1172/mode/1up) (printed 1159)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Neptunus<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 1173](https://archive.org/details/dictionaryofgree02smituoft/page/n1172/mode/1up) (printed 1159)
 
   > know with any certainty Avhat day in the year was set apart as the festival of Neptunus, though it seems to have been the 23rd of July
 
@@ -923,7 +923,7 @@ Relatives that belong to this variant: [`consort-salacia`](#st-consort-salacia).
 
 <strong>Smith adds that people made huts from the branches of trees, and probably feasted and drank in them.</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Neptunus<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 1173](https://archive.org/details/dictionaryofgree02smituoft/page/n1172/mode/1up) (printed 1159)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Neptunus<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 1173](https://archive.org/details/dictionaryofgree02smituoft/page/n1172/mode/1up) (printed 1159)
 
   > the people formed tents
 

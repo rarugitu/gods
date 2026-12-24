@@ -82,7 +82,7 @@ Notes of the language check on names, labels and the file:
 |---|---|---|
 | <a id="st-s1"></a>`s1` | Freyr rules over rain, sunshine and the fruits of the earth. | Frejr włada deszczem, blaskiem słońca i płodami ziemi. |
 | <a id="st-s2"></a>`s2` | The <em>Prose Edda</em> says that it is good to call on him for harvests and peace. | <em>Edda prozaiczna</em> mówi, że dobrze jest prosić go o plony i pokój. |
-| <a id="st-s3"></a>`s3` | He is the son of <ins>Njord</ins><sup>→ norse/njord</sup> and the brother of <ins>Freyja</ins><sup>→ norse/freyja</sup>. | Frejr jest synem Njorda<sup>→ norse/njord, not in Polish yet</sup> i bratem <ins>Frei</ins><sup>→ norse/freyja</sup>. |
+| <a id="st-s3"></a>`s3` | He is the son of <ins>Njord</ins><sup>→ norse/njord</sup> and the brother of <ins>Freyja</ins><sup>→ norse/freyja</sup>. | Frejr jest synem <ins>Njorda</ins><sup>→ norse/njord</sup> i bratem <ins>Frei</ins><sup>→ norse/freyja</sup>. |
 | <a id="st-s4"></a>`s4` | To win Gerd, a giant's daughter, he gives away his sword, which fights by itself. | Aby zdobyć Gerd, córkę olbrzyma, oddaje swój miecz, który sam walczy. |
 | <a id="st-s5"></a>`s5` | At <ins>Ragnarok</ins><sup>→ glossary:ragnarok</sup>, the end of the world, he falls in battle because he no longer has that sword. | W czasie <ins>Ragnarok</ins><sup>→ glossary:ragnarok</sup>, końca świata, Frejr ginie w bitwie, bo nie ma już tego miecza. |
 
@@ -91,7 +91,7 @@ Notes of the language check on names, labels and the file:
 |   | English | Polish |
 |---|---|---|
 | <a id="st-kin-1"></a>`kin-1` | Freyr, the son of Njord, belongs to the <ins>Vanir</ins><sup>→ glossary:aesir-and-vanir</sup>. | Frejr, syn Njorda, należy do <ins>Wanów</ins><sup>→ glossary:aesir-and-vanir</sup>. |
-| <a id="st-kin-loki"></a>`kin-loki` | In the <em>Poetic Edda</em>, <ins>Loki</ins><sup>→ norse/loki</sup> says that <ins>Njord</ins><sup>→ norse/njord</sup> had Freyr with his own sister. | W <em>Eddzie poetyckiej</em> Loki<sup>→ norse/loki, not in Polish yet</sup> mówi, że Frejr jest synem Njorda<sup>→ norse/njord, not in Polish yet</sup> i jego własnej siostry. |
+| <a id="st-kin-loki"></a>`kin-loki` | In the <em>Poetic Edda</em>, <ins>Loki</ins><sup>→ norse/loki</sup> says that <ins>Njord</ins><sup>→ norse/njord</sup> had Freyr with his own sister. | W <em>Eddzie poetyckiej</em> <ins>Loki</ins><sup>→ norse/loki</sup> mówi, że Frejr jest synem <ins>Njorda</ins><sup>→ norse/njord</sup> i jego własnej siostry. |
 | <a id="st-v-noatun-1"></a>`v-noatun-1` | In the <em>Prose Edda</em>, Njord has Freyr and Freyja in Noatun, after he has come to the gods as a hostage. | W <em>Eddzie prozaicznej</em> Frejr i Freja przychodzą na świat w Noatun, gdy ich ojciec Njord jest już u bogów jako zakładnik. |
 | <a id="st-kin-4"></a>`kin-4` | In ancient times the gods give Freyr a "tooth-gift": Alfheim, the home of the elves. | W pradawnych czasach bogowie dają Frejrowi „dar za ząb”: Alfheim, siedzibę elfów. |
 | <a id="st-kin-5"></a>`kin-5` | Bellows, the translator of the <em>Poetic Edda</em>, explains a tooth-gift as a present to a child that cuts its first tooth. | Bellows, tłumacz <em>Eddy poetyckiej</em>, objaśnia dar za ząb jako podarunek dla dziecka, któremu wyrzyna się pierwszy ząb. |
@@ -126,7 +126,7 @@ Notes of the language check on names, labels and the file:
 |   | English | Polish |
 |---|---|---|
 | <a id="st-sword-1"></a>`sword-1` | Without his sword, Freyr fights the giant Beli and kills him with a stag's antler. | Bez swojego miecza Frejr walczy z olbrzymem Belim i zabija go rogiem jelenia. |
-| <a id="st-sword-2"></a>`sword-2` | <ins>Loki</ins><sup>→ norse/loki</sup> mocks him: he sold his sword for Gerd, and in the last battle he will wait without a weapon. | Loki<sup>→ norse/loki, not in Polish yet</sup> drwi z Frejra, że sprzedał miecz za Gerd i że w ostatniej bitwie będzie czekał bez broni. |
+| <a id="st-sword-2"></a>`sword-2` | <ins>Loki</ins><sup>→ norse/loki</sup> mocks him: he sold his sword for Gerd, and in the last battle he will wait without a weapon. | <ins>Loki</ins><sup>→ norse/loki</sup> drwi z Frejra, że sprzedał miecz za Gerd i że w ostatniej bitwie będzie czekał bez broni. |
 | <a id="st-sword-3"></a>`sword-3` | At <ins>Ragnarok</ins><sup>→ glossary:ragnarok</sup>, Freyr goes out against Surt, the ruler of the world of fire. | W czasie <ins>Ragnarok</ins><sup>→ glossary:ragnarok</sup> Frejr wyrusza przeciw Surtowi, władcy świata ognia. |
 | <a id="st-sword-4"></a>`sword-4` | They exchange heavy blows, and Freyr falls. | Obaj zadają sobie ciężkie ciosy i Frejr pada. |
 | <a id="st-sword-5"></a>`sword-5` | He dies because he does not have the good sword that he gave to Skirnir. | Ginie, ponieważ nie ma tego dobrego miecza, który oddał Skirnirowi. |
@@ -137,7 +137,7 @@ Notes of the language check on names, labels and the file:
 |---|---|---|
 | <a id="st-treasures-1"></a>`treasures-1` | The dwarfs called Ivaldi's sons make the ship <ins>Skidbladnir</ins><sup>→ glossary:skidbladnir</sup> for Freyr. | Karły zwane synami Iwaldiego budują dla Frejra statek <ins>Skidbladnir</ins><sup>→ glossary:skidbladnir</sup>. |
 | <a id="st-treasures-2"></a>`treasures-2` | It holds all the gods with their weapons, yet Freyr can fold it up and carry it in his pocket. | Mieszczą się na nim wszyscy bogowie z bronią, a jednak Frejr może złożyć statek i nosić go w kieszeni. |
-| <a id="st-treasures-3"></a>`treasures-3` | In a wager with <ins>Loki</ins><sup>→ norse/loki</sup>, the dwarf Brokk gives Freyr a boar that runs faster than any horse, through the air and over the sea. | W ramach zakładu z Lokim<sup>→ norse/loki, not in Polish yet</sup> karzeł Brokk daje Frejrowi dzika, który pędzi w powietrzu i po morzu szybciej niż każdy koń. |
+| <a id="st-treasures-3"></a>`treasures-3` | In a wager with <ins>Loki</ins><sup>→ norse/loki</sup>, the dwarf Brokk gives Freyr a boar that runs faster than any horse, through the air and over the sea. | W ramach zakładu z <ins>Lokim</ins><sup>→ norse/loki</sup> karzeł Brokk daje Frejrowi dzika, który pędzi w powietrzu i po morzu szybciej niż każdy koń. |
 | <a id="st-treasures-4"></a>`treasures-4` | Its golden bristles shine so brightly that it is never dark around it. | Jego złota szczecina świeci tak jasno, że wokół dzika nigdy nie jest ciemno. |
 | <a id="st-treasures-5"></a>`treasures-5` | Freyr comes to the funeral of <ins>Baldr</ins><sup>→ norse/baldr</sup> in a chariot drawn by the boar Gullinbursti. | Na pogrzeb <ins>Baldura</ins><sup>→ norse/baldr</sup> Frejr przyjeżdża rydwanem zaprzężonym w dzika Gullinburstiego. |
 
@@ -163,7 +163,7 @@ Notes of the language check on names, labels and the file:
 
 |   | English | Polish |
 |---|---|---|
-| <a id="st-v-skirnir-1"></a>`v-skirnir-1` | Bellows, the translator of the <em>Poetic Edda</em>, notes that in both manuscripts of the poem Njord's wife <ins>Skadi</ins><sup>→ norse/skadi</sup> speaks to Skirnir. | Bellows, tłumacz <em>Eddy poetyckiej</em>, odnotowuje, że w obu rękopisach tej pieśni do Skirnira mówi żona Njorda, Skadi<sup>→ norse/skadi, not in Polish yet</sup>. |
+| <a id="st-v-skirnir-1"></a>`v-skirnir-1` | Bellows, the translator of the <em>Poetic Edda</em>, notes that in both manuscripts of the poem Njord's wife <ins>Skadi</ins><sup>→ norse/skadi</sup> speaks to Skirnir. | Bellows, tłumacz <em>Eddy poetyckiej</em>, odnotowuje, że w obu rękopisach tej pieśni do Skirnira mówi żona Njorda, <ins>Skadi</ins><sup>→ norse/skadi</sup>. |
 | <a id="st-v-skirnir-2"></a>`v-skirnir-2` | There she calls Freyr "our son"; the printed translation gives the words to Njord, who says "my son". | Skadi nazywa tam Frejra „naszym synem”; drukowany przekład przypisuje te słowa Njordowi, który mówi „mój syn”. |
 
 ### Variant: The ship of Odin
@@ -188,58 +188,58 @@ Each citation of the page once, as the English and the Polish page print it.
 
 | English | Polish |
 |---|---|
-| Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 24, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, The Fooling of Gylfe 24, przeł. Anderson |
-| Snorri Sturluson, *Heimskringla*, Ynglinga Saga 13, trans. Laing | Snorri Sturluson, *Heimskringla*, Saga o Ynglingach 13, przeł. Laing |
-| *Poetic Edda*, Grimnismol 43, trans. Bellows | *Edda poetycka*, Grimnismol 43, przeł. Bellows |
-| Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 44, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, The Fooling of Gylfe 44, przeł. Anderson |
-| Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 51, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, The Fooling of Gylfe 51, przeł. Anderson |
-| Snorri Sturluson, *Prose Edda*, Extracts from the Poetical Diction, p. 190–191, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, Extracts from the Poetical Diction, p. 190–191, przeł. Anderson |
-| *Poetic Edda*, Skirnismol 9, trans. Bellows | *Edda poetycka*, Skirnismol 9, przeł. Bellows |
-| Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 38, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, The Fooling of Gylfe 38, przeł. Anderson |
-| *Poetic Edda*, Lokasenna 36, trans. Bellows | *Edda poetycka*, Lokasenna 36, przeł. Bellows |
-| Snorri Sturluson, *Heimskringla*, Ynglinga Saga 4, trans. Laing | Snorri Sturluson, *Heimskringla*, Saga o Ynglingach 4, przeł. Laing |
-| *The Poetic Edda (Bellows)*, p. 163 | *Edda poetycka (Bellows)*, p. 163 |
-| *The Poetic Edda (Bellows)*, p. 22 | *Edda poetycka (Bellows)*, p. 22 |
-| *Poetic Edda*, Hyndluljoth 32, trans. Bellows | *Edda poetycka*, Hyndluljoth 32, przeł. Bellows |
-| Snorri Sturluson, *Heimskringla*, Ynglinga Saga 12, trans. Laing | Snorri Sturluson, *Heimskringla*, Saga o Ynglingach 12, przeł. Laing |
-| *Poetic Edda*, Lokasenna 42, trans. Bellows | *Edda poetycka*, Lokasenna 42, przeł. Bellows |
-| Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 55–56, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, The Fooling of Gylfe 55–56, przeł. Anderson |
-| *Poetic Edda*, Skirnismol 38–40, trans. Bellows | *Edda poetycka*, Skirnismol 38–40, przeł. Bellows |
-| Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 23–24, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, The Fooling of Gylfe 23–24, przeł. Anderson |
-| *Poetic Edda*, Grimnismol 5, trans. Bellows | *Edda poetycka*, Grimnismol 5, przeł. Bellows |
-| *The Poetic Edda (Bellows)*, p. 88 | *Edda poetycka (Bellows)*, p. 88 |
-| *Poetic Edda*, Skirnismol 1, trans. Bellows | *Edda poetycka*, Skirnismol 1, przeł. Bellows |
-| Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 9, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, The Fooling of Gylfe 9, przeł. Anderson |
-| *Poetic Edda*, Skirnismol 1–6, trans. Bellows | *Edda poetycka*, Skirnismol 1–6, przeł. Bellows |
-| *The Poetic Edda (Bellows)*, p. 179 | *Edda poetycka (Bellows)*, p. 179 |
-| *Poetic Edda*, Skirnismol 6–7, trans. Bellows | *Edda poetycka*, Skirnismol 6–7, przeł. Bellows |
-| *Poetic Edda*, Skirnismol 8–9, trans. Bellows | *Edda poetycka*, Skirnismol 8–9, przeł. Bellows |
-| *Poetic Edda*, Skirnismol 10, trans. Bellows | *Edda poetycka*, Skirnismol 10, przeł. Bellows |
-| *Poetic Edda*, Skirnismol 19–21, trans. Bellows | *Edda poetycka*, Skirnismol 19–21, przeł. Bellows |
-| *The Poetic Edda (Bellows)*, p. 114 | *Edda poetycka (Bellows)*, p. 114 |
-| *Poetic Edda*, Skirnismol 20–22, trans. Bellows | *Edda poetycka*, Skirnismol 20–22, przeł. Bellows |
-| *Poetic Edda*, Skirnismol 23–25, trans. Bellows | *Edda poetycka*, Skirnismol 23–25, przeł. Bellows |
-| *Poetic Edda*, Skirnismol 24–26, trans. Bellows | *Edda poetycka*, Skirnismol 24–26, przeł. Bellows |
-| *The Poetic Edda (Bellows)*, p. 115 | *Edda poetycka (Bellows)*, p. 115 |
-| *Poetic Edda*, Skirnismol 30–31, trans. Bellows | *Edda poetycka*, Skirnismol 30–31, przeł. Bellows |
-| *Poetic Edda*, Skirnismol 42–43, trans. Bellows | *Edda poetycka*, Skirnismol 42–43, przeł. Bellows |
-| *Edda (1828)*, p. 39, trans. Brodziński | *Edda (1828)*, p. 39, przeł. Brodziński |
-| *Poetic Edda*, Lokasenna 41–42, trans. Bellows | *Edda poetycka*, Lokasenna 41–42, przeł. Bellows |
-| *The Poetic Edda (Bellows)*, p. 165 | *Edda poetycka (Bellows)*, p. 165 |
-| *Poetic Edda*, Voluspo 53, trans. Bellows | *Edda poetycka*, Voluspo 53, przeł. Bellows |
-| Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 56, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, The Fooling of Gylfe 56, przeł. Anderson |
-| Snorri Sturluson, *Prose Edda*, Extracts from the Poetical Diction, p. 189–191, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, Extracts from the Poetical Diction, p. 189–191, przeł. Anderson |
-| *The Poetic Edda (Bellows)*, p. 108 | *Edda poetycka (Bellows)*, p. 108 |
-| Snorri Sturluson, *Heimskringla*, Ynglinga Saga 7, trans. Laing | Snorri Sturluson, *Heimskringla*, Saga o Ynglingach 7, przeł. Laing |
-| Saxo Grammaticus, *Danish History* 1 p. 36–37, trans. Elton | Saxo Gramatyk, *Gesta Danorum* 1 p. 36–37, przeł. Elton |
-| Saxo Grammaticus, *Danish History* 3 p. 90, trans. Elton | Saxo Gramatyk, *Gesta Danorum* 3 p. 90, przeł. Elton |
-| *The Poetic Edda (Bellows)*, p. 284 | *Edda poetycka (Bellows)*, p. 284 |
+| Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 24, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, The Fooling of Gylfe 24, przeł. Anderson (ang.) |
+| Snorri Sturluson, *Heimskringla*, Ynglinga Saga 13, trans. Laing | Snorri Sturluson, *Heimskringla*, Saga o Ynglingach 13, przeł. Laing (ang.) |
+| *Poetic Edda*, Grimnismol 43, trans. Bellows | *Edda poetycka*, Grimnismol 43, przeł. Bellows (ang.) |
+| Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 44, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, The Fooling of Gylfe 44, przeł. Anderson (ang.) |
+| Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 51, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, The Fooling of Gylfe 51, przeł. Anderson (ang.) |
+| Snorri Sturluson, *Prose Edda*, Extracts from the Poetical Diction, pp. 190–191, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, Extracts from the Poetical Diction, s. 190–191, przeł. Anderson (ang.) |
+| *Poetic Edda*, Skirnismol 9, trans. Bellows | *Edda poetycka*, Skirnismol 9, przeł. Bellows (ang.) |
+| Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 38, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, The Fooling of Gylfe 38, przeł. Anderson (ang.) |
+| *Poetic Edda*, Lokasenna 36, trans. Bellows | *Edda poetycka*, Lokasenna 36, przeł. Bellows (ang.) |
+| Snorri Sturluson, *Heimskringla*, Ynglinga Saga 4, trans. Laing | Snorri Sturluson, *Heimskringla*, Saga o Ynglingach 4, przeł. Laing (ang.) |
+| *The Poetic Edda (Bellows)*, p. 163 | *Edda poetycka (Bellows)*, s. 163 |
+| *The Poetic Edda (Bellows)*, p. 22 | *Edda poetycka (Bellows)*, s. 22 |
+| *Poetic Edda*, Hyndluljoth 32, trans. Bellows | *Edda poetycka*, Hyndluljoth 32, przeł. Bellows (ang.) |
+| Snorri Sturluson, *Heimskringla*, Ynglinga Saga 12, trans. Laing | Snorri Sturluson, *Heimskringla*, Saga o Ynglingach 12, przeł. Laing (ang.) |
+| *Poetic Edda*, Lokasenna 42, trans. Bellows | *Edda poetycka*, Lokasenna 42, przeł. Bellows (ang.) |
+| Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 55–56, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, The Fooling of Gylfe 55–56, przeł. Anderson (ang.) |
+| *Poetic Edda*, Skirnismol 38–40, trans. Bellows | *Edda poetycka*, Skirnismol 38–40, przeł. Bellows (ang.) |
+| Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 23–24, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, The Fooling of Gylfe 23–24, przeł. Anderson (ang.) |
+| *Poetic Edda*, Grimnismol 5, trans. Bellows | *Edda poetycka*, Grimnismol 5, przeł. Bellows (ang.) |
+| *The Poetic Edda (Bellows)*, p. 88 | *Edda poetycka (Bellows)*, s. 88 |
+| *Poetic Edda*, Skirnismol 1, trans. Bellows | *Edda poetycka*, Skirnismol 1, przeł. Bellows (ang.) |
+| Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 9, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, The Fooling of Gylfe 9, przeł. Anderson (ang.) |
+| *Poetic Edda*, Skirnismol 1–6, trans. Bellows | *Edda poetycka*, Skirnismol 1–6, przeł. Bellows (ang.) |
+| *The Poetic Edda (Bellows)*, p. 179 | *Edda poetycka (Bellows)*, s. 179 |
+| *Poetic Edda*, Skirnismol 6–7, trans. Bellows | *Edda poetycka*, Skirnismol 6–7, przeł. Bellows (ang.) |
+| *Poetic Edda*, Skirnismol 8–9, trans. Bellows | *Edda poetycka*, Skirnismol 8–9, przeł. Bellows (ang.) |
+| *Poetic Edda*, Skirnismol 10, trans. Bellows | *Edda poetycka*, Skirnismol 10, przeł. Bellows (ang.) |
+| *Poetic Edda*, Skirnismol 19–21, trans. Bellows | *Edda poetycka*, Skirnismol 19–21, przeł. Bellows (ang.) |
+| *The Poetic Edda (Bellows)*, p. 114 | *Edda poetycka (Bellows)*, s. 114 |
+| *Poetic Edda*, Skirnismol 20–22, trans. Bellows | *Edda poetycka*, Skirnismol 20–22, przeł. Bellows (ang.) |
+| *Poetic Edda*, Skirnismol 23–25, trans. Bellows | *Edda poetycka*, Skirnismol 23–25, przeł. Bellows (ang.) |
+| *Poetic Edda*, Skirnismol 24–26, trans. Bellows | *Edda poetycka*, Skirnismol 24–26, przeł. Bellows (ang.) |
+| *The Poetic Edda (Bellows)*, p. 115 | *Edda poetycka (Bellows)*, s. 115 |
+| *Poetic Edda*, Skirnismol 30–31, trans. Bellows | *Edda poetycka*, Skirnismol 30–31, przeł. Bellows (ang.) |
+| *Poetic Edda*, Skirnismol 42–43, trans. Bellows | *Edda poetycka*, Skirnismol 42–43, przeł. Bellows (ang.) |
+| *Edda (1828)*, p. 39, trans. Brodziński (Polish) | *Edda (1828)*, s. 39, przeł. Brodziński |
+| *Poetic Edda*, Lokasenna 41–42, trans. Bellows | *Edda poetycka*, Lokasenna 41–42, przeł. Bellows (ang.) |
+| *The Poetic Edda (Bellows)*, p. 165 | *Edda poetycka (Bellows)*, s. 165 |
+| *Poetic Edda*, Voluspo 53, trans. Bellows | *Edda poetycka*, Voluspo 53, przeł. Bellows (ang.) |
+| Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 56, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, The Fooling of Gylfe 56, przeł. Anderson (ang.) |
+| Snorri Sturluson, *Prose Edda*, Extracts from the Poetical Diction, pp. 189–191, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, Extracts from the Poetical Diction, s. 189–191, przeł. Anderson (ang.) |
+| *The Poetic Edda (Bellows)*, p. 108 | *Edda poetycka (Bellows)*, s. 108 |
+| Snorri Sturluson, *Heimskringla*, Ynglinga Saga 7, trans. Laing | Snorri Sturluson, *Heimskringla*, Saga o Ynglingach 7, przeł. Laing (ang.) |
+| Saxo Grammaticus, *Danish History*, book 1, pp. 36–37, trans. Elton | Saxo Gramatyk, *Gesta Danorum*, ks. 1, s. 36–37, przeł. Elton (ang.) |
+| Saxo Grammaticus, *Danish History*, book 3, p. 90, trans. Elton | Saxo Gramatyk, *Gesta Danorum*, ks. 3, s. 90, przeł. Elton (ang.) |
+| *The Poetic Edda (Bellows)*, p. 284 | *Edda poetycka (Bellows)*, s. 284 |
 
 ## <a id="sec-quotes"></a>Quotes shown on the Polish page
 
 #### <a id="quote-1"></a>Quote 1, on [`gerd-2`](#st-gerd-2)
 
-*Edda poetycka*, Skirnismol 1–6, przeł. Bellows<br>source `poetic-edda` · rank 14 · group A · volume `poetic-edda` · [scan page 147](https://archive.org/details/poeticedda00edda/page/n146/mode/1up) (printed 107), [scan page 149](https://archive.org/details/poeticedda00edda/page/n148/mode/1up) (printed 109)
+*Edda poetycka*, Skirnismol 1–6, przeł. Bellows (ang.)<br>source `poetic-edda` · rank 14 · group A · volume `poetic-edda` · [scan page 147](https://archive.org/details/poeticedda00edda/page/n146/mode/1up) (printed 107), [scan page 149](https://archive.org/details/poeticedda00edda/page/n148/mode/1up) (printed 109)
 
 **Our own translation**, marked as ours on the page. The passage as the library has it:
 
@@ -254,7 +254,7 @@ Shown on the Polish page:
 
 #### <a id="quote-2"></a>Quote 2, on [`errand-7`](#st-errand-7)
 
-*Edda (1828)*, p. 39, przeł. Brodziński<br>source `edda-lelewel` · rank 16 · group A · volume `edda-lelewel-1828` · [scan page 22](https://polona.pl/item-view/c0714438-e2d5-4ea5-9245-1a9cfd27cf70?page=22)
+*Edda (1828)*, s. 39, przeł. Brodziński<br>source `edda-lelewel` · rank 16 · group A · volume `edda-lelewel-1828` · [scan page 22](https://polona.pl/item-view/c0714438-e2d5-4ea5-9245-1a9cfd27cf70?page=22)
 
 Shown **in other words than the library's text has**: modern spelling, a changed name in square brackets, or a recognition error corrected against the page image. The words that differ are bold.
 

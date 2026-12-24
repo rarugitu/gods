@@ -59,7 +59,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 <strong>Domain: Marriage</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Hera<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 399](https://archive.org/details/dictionaryofgree02smituoft/page/n398/mode/1up) (printed 385)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Hera<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 399](https://archive.org/details/dictionaryofgree02smituoft/page/n398/mode/1up) (printed 385)
 
   > Hera was the only really married goddess among the Olympians
 
@@ -69,7 +69,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 399.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Zygia<br>source `smith` · rank 20 · group B · volume `smith-3` · [scan page 1347](https://archive.org/details/dictionaryofgree03smituoft/page/n1346/mode/1up) (printed 1335)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Zygia<br>source `smith` · rank 20 · group B · volume `smith-3` · [scan page 1347](https://archive.org/details/dictionaryofgree03smituoft/page/n1346/mode/1up) (printed 1335)
 
   > surnames of Hera and Zeus, describing them as presiding over marriage
 
@@ -81,7 +81,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 <strong>Domain: Childbirth</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Hera<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 399](https://archive.org/details/dictionaryofgree02smituoft/page/n398/mode/1up) (printed 385)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Hera<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 399](https://archive.org/details/dictionaryofgree02smituoft/page/n398/mode/1up) (printed 385)
 
   > Hera was the only really married goddess among the Olympians
 
@@ -101,7 +101,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 <strong>Symbol: peacock</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Hera<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 400](https://archive.org/details/dictionaryofgree02smituoft/page/n399/mode/1up) (printed 386)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Hera<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 400](https://archive.org/details/dictionaryofgree02smituoft/page/n399/mode/1up) (printed 386)
 
   > We still possess several representations of Hera.
 
@@ -111,7 +111,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 400.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Argus<br>source `smith` · rank 20 · group B · volume `smith-1` · [scan page 300](https://archive.org/details/dictionaryofgre01smituoft/page/n299/mode/1up) (printed 282)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Argus<br>source `smith` · rank 20 · group B · volume `smith-1` · [scan page 300](https://archive.org/details/dictionaryofgre01smituoft/page/n299/mode/1up) (printed 282)
 
   > Hera transplanted his eyes to the tail of the peacock, her favourite bird.
 
@@ -123,7 +123,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 <strong>Symbol: diadem</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Hera<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 400](https://archive.org/details/dictionaryofgree02smituoft/page/n399/mode/1up) (printed 386)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Hera<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 400](https://archive.org/details/dictionaryofgree02smituoft/page/n399/mode/1up) (printed 386)
 
   > We still possess several representations of Hera.
 
@@ -139,7 +139,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 <strong>Symbol: veil</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Hera<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 400](https://archive.org/details/dictionaryofgree02smituoft/page/n399/mode/1up) (printed 386)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Hera<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 400](https://archive.org/details/dictionaryofgree02smituoft/page/n399/mode/1up) (printed 386)
 
   > We still possess several representations of Hera.
 
@@ -155,7 +155,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 <strong>Symbol: sceptre</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Hera<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 400](https://archive.org/details/dictionaryofgree02smituoft/page/n399/mode/1up) (printed 386)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Hera<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 400](https://archive.org/details/dictionaryofgree02smituoft/page/n399/mode/1up) (printed 386)
 
   > We still possess several representations of Hera.
 
@@ -171,7 +171,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 <strong>Symbol: cuckoo</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Polycleitus<br>source `smith` · rank 20 · group B · volume `smith-3` · [scan page 469](https://archive.org/details/dictionaryofgree03smituoft/page/n468/mode/1up) (printed 457)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Polycleitus<br>source `smith` · rank 20 · group B · volume `smith-3` · [scan page 469](https://archive.org/details/dictionaryofgree03smituoft/page/n468/mode/1up) (printed 457)
 
   > a sceptre, surmounted by a cuckoo, a bird sacred to Hera
 
@@ -411,7 +411,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 <strong>Counterparts: Juno<sup>→ roman/juno</sup></strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Hera<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 400](https://archive.org/details/dictionaryofgree02smituoft/page/n399/mode/1up) (printed 386)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Hera<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 400](https://archive.org/details/dictionaryofgree02smituoft/page/n399/mode/1up) (printed 386)
 
   > identified their goddess Juno with the Greek Hera
 
@@ -469,7 +469,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 <strong>According to Smith's <em>Dictionary</em>, she is the goddess of marriage and of the birth of children.</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Hera<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 399](https://archive.org/details/dictionaryofgree02smituoft/page/n398/mode/1up) (printed 385)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Hera<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 399](https://archive.org/details/dictionaryofgree02smituoft/page/n398/mode/1up) (printed 385)
 
   > Hera was the only really married goddess among the Olympians
 
@@ -835,7 +835,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 <strong>According to Smith's <em>Dictionary</em>, Hera moves the eyes of Argus to the tail of the peacock, her favourite bird.</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Argus<br>source `smith` · rank 20 · group B · volume `smith-1` · [scan page 300](https://archive.org/details/dictionaryofgre01smituoft/page/n299/mode/1up) (printed 282)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Argus<br>source `smith` · rank 20 · group B · volume `smith-1` · [scan page 300](https://archive.org/details/dictionaryofgre01smituoft/page/n299/mode/1up) (printed 282)
 
   > Hermes accomplished the task, according to some accounts, by stoning Argus to death
 
@@ -1159,7 +1159,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 183.
 
-- Homer, *Iliada* 4\.50–52, trans. Dmochowski<br>source `iliada` · rank 3 · group A · volume `iliada-1` · [scan page 110](https://polona.pl/item-view/1dc46930-dec0-4b7d-a5a2-723744a654e0?page=110) (printed 89)
+- Homer, *Iliada*, book 4, lines 50–52, trans. Dmochowski (Polish)<br>source `iliada` · rank 3 · group A · volume `iliada-1` · [scan page 110](https://polona.pl/item-view/1dc46930-dec0-4b7d-a5a2-723744a654e0?page=110) (printed 89)
 
   > We trzech sob! cm nay więcey miastach podobała, W Argach, w Spareie. w Mic«nach, co wielkością' słyną; Ale gdy gniew twóy ściągną, niechay marnie zginą.
 

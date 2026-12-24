@@ -150,57 +150,57 @@ Each citation of the page once, as the English and the Polish page print it.
 
 | English | Polish |
 |---|---|
-| Ovid, *Metamorphoses* 1\.452–455, trans. Miller | Owidiusz, *Metamorfozy* 1\.452–455, przeł. Miller |
-| Virgil, *Aeneid* 6\.9–12, trans. Fairclough | Wergiliusz, *Eneida* 6\.9–12, przeł. Fairclough |
-| *Metamorphoses (Miller), vol. 2*, p. 438 | *Metamorfozy (Miller), t. 2*, p. 438 |
-| Ovid, *Metamorphoses* 1\.490–522, trans. Miller | Owidiusz, *Metamorfozy* 1\.490–522, przeł. Miller |
-| Virgil, *Aeneid* 12\.391–394, trans. Fairclough | Wergiliusz, *Eneida* 12\.391–394, przeł. Fairclough |
-| Ovid, *Metamorphoses* 1\.553–559, trans. Miller | Owidiusz, *Metamorfozy* 1\.553–559, przeł. Miller |
-| Virgil, *Aeneid* 8\.704–705, trans. Fairclough | Wergiliusz, *Eneida* 8\.704–705, przeł. Fairclough |
-| Ovid, *Fasti* 2\.247–251, trans. Frazer | Owidiusz, *Fasti* 2\.247–251, przeł. Frazer |
-| Ovid, *Metamorphoses* 1\.490–517, trans. Miller | Owidiusz, *Metamorfozy* 1\.490–517, przeł. Miller |
-| Ovid, *Metamorphoses* 6\.204–215, trans. Miller | Owidiusz, *Metamorfozy* 6\.204–215, przeł. Miller |
-| Ovid, *Fasti* 1\.291, trans. Frazer | Owidiusz, *Fasti* 1\.291, przeł. Frazer |
-| Ovid, *Metamorphoses* 15\.638–639, trans. Miller | Owidiusz, *Metamorfozy* 15\.638–639, przeł. Miller |
-| *Metamorphoses (Miller), vol. 2*, p. 434 | *Metamorfozy (Miller), t. 2*, p. 434 |
-| Smith, *Dictionary of Greek and Roman Biography and Mythology*, Apollo | Smith, *Dictionary of Greek and Roman Biography and Mythology*, Apollo |
-| Ovid, *Metamorphoses* 1\.452–474, trans. Miller | Owidiusz, *Metamorfozy* 1\.452–474, przeł. Miller |
-| Ovid, *Metamorphoses* 1\.490–504, trans. Miller | Owidiusz, *Metamorfozy* 1\.490–504, przeł. Miller |
-| Ovid, *Metamorphoses* 1\.543–547, trans. Miller | Owidiusz, *Metamorfozy* 1\.543–547, przeł. Miller |
-| Ovid, *Metamorphoses* 1\.548–552, trans. Miller | Owidiusz, *Metamorfozy* 1\.548–552, przeł. Miller |
-| Ovid, *Przemiany* 1\.568–570, trans. Kiciński | Owidiusz, *Przemiany* 1\.568–570, przeł. Kiciński |
-| Ovid, *Metamorphoses* 1\.553–561, trans. Miller | Owidiusz, *Metamorfozy* 1\.553–561, przeł. Miller |
-| Ovid, *Metamorphoses* 14\.104–121, trans. Miller | Owidiusz, *Metamorfozy* 14\.104–121, przeł. Miller |
-| *Metamorphoses (Miller), vol. 2*, p. 491 | *Metamorfozy (Miller), t. 2*, p. 491 |
-| Ovid, *Metamorphoses* 14\.120–136, trans. Miller | Owidiusz, *Metamorfozy* 14\.120–136, przeł. Miller |
-| Ovid, *Metamorphoses* 14\.136–139, trans. Miller | Owidiusz, *Metamorfozy* 14\.136–139, przeł. Miller |
-| Ovid, *Metamorphoses* 14\.140–142, trans. Miller | Owidiusz, *Metamorfozy* 14\.140–142, przeł. Miller |
-| Ovid, *Metamorphoses* 14\.143–146, trans. Miller | Owidiusz, *Metamorfozy* 14\.143–146, przeł. Miller |
-| Ovid, *Metamorphoses* 14\.147–153, trans. Miller | Owidiusz, *Metamorfozy* 14\.147–153, przeł. Miller |
-| Ovid, *Metamorphoses* 15\.626–637, trans. Miller | Owidiusz, *Metamorfozy* 15\.626–637, przeł. Miller |
-| Ovid, *Metamorphoses* 15\.637–640, trans. Miller | Owidiusz, *Metamorfozy* 15\.637–640, przeł. Miller |
-| Ovid, *Metamorphoses* 15\.641–645, trans. Miller | Owidiusz, *Metamorfozy* 15\.641–645, przeł. Miller |
-| *Metamorphoses (Miller), vol. 2*, p. 454 | *Metamorfozy (Miller), t. 2*, p. 454 |
-| Ovid, *Metamorphoses* 15\.645–664, trans. Miller | Owidiusz, *Metamorfozy* 15\.645–664, przeł. Miller |
-| Ovid, *Metamorphoses* 15\.669–693, trans. Miller | Owidiusz, *Metamorfozy* 15\.669–693, przeł. Miller |
-| Ovid, *Metamorphoses* 15\.624–627, trans. Miller | Owidiusz, *Metamorfozy* 15\.624–627, przeł. Miller |
-| Ovid, *Metamorphoses* 15\.736–744, trans. Miller | Owidiusz, *Metamorfozy* 15\.736–744, przeł. Miller |
-| Ovid, *Metamorphoses* 2\.596–608, trans. Miller | Owidiusz, *Metamorfozy* 2\.596–608, przeł. Miller |
-| Smith, *Dictionary of Greek and Roman Biography and Mythology*, Daphne | Smith, *Dictionary of Greek and Roman Biography and Mythology*, Daphne |
-| Smith, *Dictionary of Greek and Roman Biography and Mythology*, Gaea | Smith, *Dictionary of Greek and Roman Biography and Mythology*, Gaea |
-| Virgil, *Aeneid* 8\.606–625, trans. Fairclough | Wergiliusz, *Eneida* 8\.606–625, przeł. Fairclough |
-| Virgil, *Aeneid* 8\.675–681, trans. Fairclough | Wergiliusz, *Eneida* 8\.675–681, przeł. Fairclough |
-| Virgil, *Aeneid* 8\.704–706, trans. Fairclough | Wergiliusz, *Eneida* 8\.704–706, przeł. Fairclough |
-| Virgil, *Aeneid* 8\.729, trans. Fairclough | Wergiliusz, *Eneida* 8\.729, przeł. Fairclough |
-| Smith, *Dictionary of Greek and Roman Biography and Mythology*, Augustus | Smith, *Dictionary of Greek and Roman Biography and Mythology*, Augustus |
-| Smith, *Dictionary of Greek and Roman Biography and Mythology*, Palatinus | Smith, *Dictionary of Greek and Roman Biography and Mythology*, Palatinus |
-| Virgil, *Aeneid* 6\.51–70, trans. Fairclough | Wergiliusz, *Eneida* 6\.51–70, przeł. Fairclough |
+| Ovid, *Metamorphoses* 1\.452–455, trans. Miller | Owidiusz, *Metamorfozy* 1\.452–455, przeł. Miller (ang.) |
+| Virgil, *Aeneid* 6\.9–12, trans. Fairclough | Wergiliusz, *Eneida* 6\.9–12, przeł. Fairclough (ang.) |
+| *Metamorphoses (Miller), vol. 2*, p. 438 | *Metamorfozy (Miller), t. 2*, s. 438 |
+| Ovid, *Metamorphoses* 1\.490–522, trans. Miller | Owidiusz, *Metamorfozy* 1\.490–522, przeł. Miller (ang.) |
+| Virgil, *Aeneid* 12\.391–394, trans. Fairclough | Wergiliusz, *Eneida* 12\.391–394, przeł. Fairclough (ang.) |
+| Ovid, *Metamorphoses* 1\.553–559, trans. Miller | Owidiusz, *Metamorfozy* 1\.553–559, przeł. Miller (ang.) |
+| Virgil, *Aeneid* 8\.704–705, trans. Fairclough | Wergiliusz, *Eneida* 8\.704–705, przeł. Fairclough (ang.) |
+| Ovid, *Fasti* 2\.247–251, trans. Frazer | Owidiusz, *Fasti* 2\.247–251, przeł. Frazer (ang.) |
+| Ovid, *Metamorphoses* 1\.490–517, trans. Miller | Owidiusz, *Metamorfozy* 1\.490–517, przeł. Miller (ang.) |
+| Ovid, *Metamorphoses* 6\.204–215, trans. Miller | Owidiusz, *Metamorfozy* 6\.204–215, przeł. Miller (ang.) |
+| Ovid, *Fasti* 1\.291, trans. Frazer | Owidiusz, *Fasti* 1\.291, przeł. Frazer (ang.) |
+| Ovid, *Metamorphoses* 15\.638–639, trans. Miller | Owidiusz, *Metamorfozy* 15\.638–639, przeł. Miller (ang.) |
+| *Metamorphoses (Miller), vol. 2*, p. 434 | *Metamorfozy (Miller), t. 2*, s. 434 |
+| Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Apollo | Smith, *Dictionary of Greek and Roman Biography and Mythology*, hasło Apollo |
+| Ovid, *Metamorphoses* 1\.452–474, trans. Miller | Owidiusz, *Metamorfozy* 1\.452–474, przeł. Miller (ang.) |
+| Ovid, *Metamorphoses* 1\.490–504, trans. Miller | Owidiusz, *Metamorfozy* 1\.490–504, przeł. Miller (ang.) |
+| Ovid, *Metamorphoses* 1\.543–547, trans. Miller | Owidiusz, *Metamorfozy* 1\.543–547, przeł. Miller (ang.) |
+| Ovid, *Metamorphoses* 1\.548–552, trans. Miller | Owidiusz, *Metamorfozy* 1\.548–552, przeł. Miller (ang.) |
+| Ovid, *Przemiany*, book 1, lines 568–570, trans. Kiciński (Polish) | Owidiusz, *Przemiany*, ks. 1, w. 568–570, przeł. Kiciński |
+| Ovid, *Metamorphoses* 1\.553–561, trans. Miller | Owidiusz, *Metamorfozy* 1\.553–561, przeł. Miller (ang.) |
+| Ovid, *Metamorphoses* 14\.104–121, trans. Miller | Owidiusz, *Metamorfozy* 14\.104–121, przeł. Miller (ang.) |
+| *Metamorphoses (Miller), vol. 2*, p. 491 | *Metamorfozy (Miller), t. 2*, s. 491 |
+| Ovid, *Metamorphoses* 14\.120–136, trans. Miller | Owidiusz, *Metamorfozy* 14\.120–136, przeł. Miller (ang.) |
+| Ovid, *Metamorphoses* 14\.136–139, trans. Miller | Owidiusz, *Metamorfozy* 14\.136–139, przeł. Miller (ang.) |
+| Ovid, *Metamorphoses* 14\.140–142, trans. Miller | Owidiusz, *Metamorfozy* 14\.140–142, przeł. Miller (ang.) |
+| Ovid, *Metamorphoses* 14\.143–146, trans. Miller | Owidiusz, *Metamorfozy* 14\.143–146, przeł. Miller (ang.) |
+| Ovid, *Metamorphoses* 14\.147–153, trans. Miller | Owidiusz, *Metamorfozy* 14\.147–153, przeł. Miller (ang.) |
+| Ovid, *Metamorphoses* 15\.626–637, trans. Miller | Owidiusz, *Metamorfozy* 15\.626–637, przeł. Miller (ang.) |
+| Ovid, *Metamorphoses* 15\.637–640, trans. Miller | Owidiusz, *Metamorfozy* 15\.637–640, przeł. Miller (ang.) |
+| Ovid, *Metamorphoses* 15\.641–645, trans. Miller | Owidiusz, *Metamorfozy* 15\.641–645, przeł. Miller (ang.) |
+| *Metamorphoses (Miller), vol. 2*, p. 454 | *Metamorfozy (Miller), t. 2*, s. 454 |
+| Ovid, *Metamorphoses* 15\.645–664, trans. Miller | Owidiusz, *Metamorfozy* 15\.645–664, przeł. Miller (ang.) |
+| Ovid, *Metamorphoses* 15\.669–693, trans. Miller | Owidiusz, *Metamorfozy* 15\.669–693, przeł. Miller (ang.) |
+| Ovid, *Metamorphoses* 15\.624–627, trans. Miller | Owidiusz, *Metamorfozy* 15\.624–627, przeł. Miller (ang.) |
+| Ovid, *Metamorphoses* 15\.736–744, trans. Miller | Owidiusz, *Metamorfozy* 15\.736–744, przeł. Miller (ang.) |
+| Ovid, *Metamorphoses* 2\.596–608, trans. Miller | Owidiusz, *Metamorfozy* 2\.596–608, przeł. Miller (ang.) |
+| Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Daphne | Smith, *Dictionary of Greek and Roman Biography and Mythology*, hasło Daphne |
+| Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Gaea | Smith, *Dictionary of Greek and Roman Biography and Mythology*, hasło Gaea |
+| Virgil, *Aeneid* 8\.606–625, trans. Fairclough | Wergiliusz, *Eneida* 8\.606–625, przeł. Fairclough (ang.) |
+| Virgil, *Aeneid* 8\.675–681, trans. Fairclough | Wergiliusz, *Eneida* 8\.675–681, przeł. Fairclough (ang.) |
+| Virgil, *Aeneid* 8\.704–706, trans. Fairclough | Wergiliusz, *Eneida* 8\.704–706, przeł. Fairclough (ang.) |
+| Virgil, *Aeneid* 8\.729, trans. Fairclough | Wergiliusz, *Eneida* 8\.729, przeł. Fairclough (ang.) |
+| Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Augustus | Smith, *Dictionary of Greek and Roman Biography and Mythology*, hasło Augustus |
+| Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Palatinus | Smith, *Dictionary of Greek and Roman Biography and Mythology*, hasło Palatinus |
+| Virgil, *Aeneid* 6\.51–70, trans. Fairclough | Wergiliusz, *Eneida* 6\.51–70, przeł. Fairclough (ang.) |
 
 ## <a id="sec-quotes"></a>Quotes shown on the Polish page
 
 #### <a id="quote-1"></a>Quote 1, on [`daphne-6`](#st-daphne-6)
 
-Owidiusz, *Przemiany* 1\.568–570, przeł. Kiciński<br>source `przemiany` · rank 12 · group A · volume `przemiany-1` · [scan page 92](https://polona.pl/item-view/fc4b7fed-751d-40d6-9929-72f4461191d7?page=92) (printed 41)
+Owidiusz, *Przemiany*, ks. 1, w. 568–570, przeł. Kiciński<br>source `przemiany` · rank 12 · group A · volume `przemiany-1` · [scan page 92](https://polona.pl/item-view/fc4b7fed-751d-40d6-9929-72f4461191d7?page=92) (printed 41)
 
 Shown **in other words than the library's text has**: modern spelling, a changed name in square brackets, or a recognition error corrected against the page image. The words that differ are bold.
 

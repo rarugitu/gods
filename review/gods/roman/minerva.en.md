@@ -68,7 +68,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 209.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Minerva<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 1104](https://archive.org/details/dictionaryofgree02smituoft/page/n1103/mode/1up) (printed 1090)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Minerva<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 1104](https://archive.org/details/dictionaryofgree02smituoft/page/n1103/mode/1up) (printed 1090)
 
   > wor-shipped as the patroness of all the arts and trades
 
@@ -138,7 +138,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 385.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Minerva<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 1104](https://archive.org/details/dictionaryofgree02smituoft/page/n1103/mode/1up) (printed 1090)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Minerva<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 1104](https://archive.org/details/dictionaryofgree02smituoft/page/n1103/mode/1up) (printed 1090)
 
   > Minerva was further believed to be the inventor of musical instruments, especially wind instruments
 
@@ -232,7 +232,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 209.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Minerva<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 1104](https://archive.org/details/dictionaryofgree02smituoft/page/n1103/mode/1up) (printed 1090)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Minerva<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 1104](https://archive.org/details/dictionaryofgree02smituoft/page/n1103/mode/1up) (printed 1090)
 
   > Hence she was represented with a helmet, shield, and a coat of mail
 
@@ -254,7 +254,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 315.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Minerva<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 1104](https://archive.org/details/dictionaryofgree02smituoft/page/n1103/mode/1up) (printed 1090)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Minerva<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 1104](https://archive.org/details/dictionaryofgree02smituoft/page/n1103/mode/1up) (printed 1090)
 
   > Hence she was represented with a helmet, shield, and a coat of mail
 
@@ -292,7 +292,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 301.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Minerva<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 1104](https://archive.org/details/dictionaryofgree02smituoft/page/n1103/mode/1up) (printed 1090)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Minerva<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 1104](https://archive.org/details/dictionaryofgree02smituoft/page/n1103/mode/1up) (printed 1090)
 
   > is said to have wielded the thunderbolts of Jupiter, her father
 
@@ -304,7 +304,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 <strong>Counterparts: Athena<sup>→ greek/athena</sup></strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Minerva<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 1104](https://archive.org/details/dictionaryofgree02smituoft/page/n1103/mode/1up) (printed 1090)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Minerva<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 1104](https://archive.org/details/dictionaryofgree02smituoft/page/n1103/mode/1up) (printed 1090)
 
   > the Romans easily identified her with the Greek Athena
 
@@ -380,7 +380,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 <strong>According to Smith's <em>Dictionary</em>, she gave women skill in spinning and weaving, and guided men in the dangers of war.</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Minerva<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 1104](https://archive.org/details/dictionaryofgree02smituoft/page/n1103/mode/1up) (printed 1090)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Minerva<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 1104](https://archive.org/details/dictionaryofgree02smituoft/page/n1103/mode/1up) (printed 1090)
 
   > Minerva, however, was the patroness, not only of females, on whom she conferred skill in sewing, spinning, weaving, &amp;c., but she also guided men in the dangers of war
 
@@ -552,7 +552,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   > Still from this she ever spins a thread; and now, as a spider, she exercises her old-time weaver-art.
 
-- Ovid, *Przemiany* 6\.147–148, trans. Kiciński<br>source `przemiany` · rank 12 · group A · volume `przemiany-2` · [scan page 20](https://polona.pl/item-view/d3bf3de8-09e1-4c7c-ab02-4e81c6c62c5b?page=20) (printed 13)
+- Ovid, *Przemiany*, book 6, lines 147–148, trans. Kiciński (Polish)<br>source `przemiany` · rank 12 · group A · volume `przemiany-2` · [scan page 20](https://polona.pl/item-view/d3bf3de8-09e1-4c7c-ab02-4e81c6c62c5b?page=20) (printed 13)
 
   > Żołądek ma największy, nić snuje z żołądka, Nie jestto już Arachne, lecz jeszcze jest prządka.
 
@@ -820,7 +820,7 @@ Main version: rank 10 (`fasti`). This variant: rank 20 (`smith`). ✅ The main v
 
 <strong>Smith's <em>Dictionary</em> says that the festival was so called because it began on 19 March, the fifth day after the Ides of the month.</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Minerva<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 1104](https://archive.org/details/dictionaryofgree02smituoft/page/n1103/mode/1up) (printed 1090)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Minerva<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 1104](https://archive.org/details/dictionaryofgree02smituoft/page/n1103/mode/1up) (printed 1090)
 
   > from the 19th to the 23d of March, and was called Quinquatrus, because it began on the fifth day after the ides of the month
 
@@ -838,7 +838,7 @@ Main version: rank 10 (`fasti`). This variant: rank 20 (`smith`). ✅ The main v
 
 <strong>According to Smith's <em>Dictionary</em>, she shared the temple on the Capitol, a hill in Rome, with Jupiter and <ins>Juno</ins><sup>→ roman/juno</sup>.</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Minerva<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 1104](https://archive.org/details/dictionaryofgree02smituoft/page/n1103/mode/1up) (printed 1090)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Minerva<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 1104](https://archive.org/details/dictionaryofgree02smituoft/page/n1103/mode/1up) (printed 1090)
 
   > Minerva was the third. in the number of the Capitoline divinities
 
@@ -848,13 +848,13 @@ Main version: rank 10 (`fasti`). This variant: rank 20 (`smith`). ✅ The main v
 
   ✅ Found word for word on scan page 1104.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Juno<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 672](https://archive.org/details/dictionaryofgree02smituoft/page/n671/mode/1up) (printed 658)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Juno<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 672](https://archive.org/details/dictionaryofgree02smituoft/page/n671/mode/1up) (printed 658)
 
   > a temple on the Capitoline hill
 
   ✅ Found word for word on scan page 672.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Penates<br>source `smith` · rank 20 · group B · volume `smith-3` · [scan page 195](https://archive.org/details/dictionaryofgree03smituoft/page/n194/mode/1up) (printed 183)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Penates<br>source `smith` · rank 20 · group B · volume `smith-3` · [scan page 195](https://archive.org/details/dictionaryofgree03smituoft/page/n194/mode/1up) (printed 183)
 
   > Jupiter, Juno, and Minerva, to whom Tarquinius built a common temple on the Capitol
 
@@ -876,7 +876,7 @@ Main version: rank 10 (`fasti`). This variant: rank 20 (`smith`). ✅ The main v
 
   ✅ Found word for word on scan page 209.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Minerva<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 1104](https://archive.org/details/dictionaryofgree02smituoft/page/n1103/mode/1up) (printed 1090)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Minerva<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 1104](https://archive.org/details/dictionaryofgree02smituoft/page/n1103/mode/1up) (printed 1090)
 
   > she had a chapel at the foot of the Caelian hill, where she bore the surname of Capta
 

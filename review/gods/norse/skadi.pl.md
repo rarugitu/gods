@@ -128,28 +128,28 @@ Each citation of the page once, as the English and the Polish page print it.
 
 | English | Polish |
 |---|---|
-| Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 23, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, The Fooling of Gylfe 23, przeł. Anderson |
-| *Poetic Edda*, Hyndluljoth 32, trans. Bellows | *Edda poetycka*, Hyndluljoth 32, przeł. Bellows |
-| *Poetic Edda*, Lokasenna 1, trans. Bellows | *Edda poetycka*, Lokasenna 1, przeł. Bellows |
-| Snorri Sturluson, *Heimskringla*, Ynglinga Saga 9, trans. Laing | Snorri Sturluson, *Heimskringla*, Saga o Ynglingach 9, przeł. Laing |
-| Snorri Sturluson, *Prose Edda*, Brage's Talk 2, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, Brage's Talk 2, przeł. Anderson |
-| *Poetic Edda*, Lokasenna 65, trans. Bellows | *Edda poetycka*, Lokasenna 65, przeł. Bellows |
-| Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 54, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, The Fooling of Gylfe 54, przeł. Anderson |
-| *The Poetic Edda (Bellows)*, p. 128 | *Edda poetycka (Bellows)*, p. 128 |
-| *Poetic Edda*, Harbarthsljoth 19, trans. Bellows | *Edda poetycka*, Harbarthsljoth 19, przeł. Bellows |
-| *Poetic Edda*, Grimnismol 11, trans. Bellows | *Edda poetycka*, Grimnismol 11, przeł. Bellows |
-| *The Poetic Edda (Bellows)*, p. 151–152 | *Edda poetycka (Bellows)*, p. 151–152 |
-| *Poetic Edda*, Lokasenna 49, trans. Bellows | *Edda poetycka*, Lokasenna 49, przeł. Bellows |
-| *Poetic Edda*, Lokasenna 50, trans. Bellows | *Edda poetycka*, Lokasenna 50, przeł. Bellows |
-| *The Poetic Edda (Bellows)*, p. 167 | *Edda poetycka (Bellows)*, p. 167 |
-| *Poetic Edda*, Lokasenna 51, trans. Bellows | *Edda poetycka*, Lokasenna 51, przeł. Bellows |
-| Snorri Sturluson, *Heimskringla*, Ynglinga Saga 8–9, trans. Laing | Snorri Sturluson, *Heimskringla*, Saga o Ynglingach 8–9, przeł. Laing |
+| Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 23, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, The Fooling of Gylfe 23, przeł. Anderson (ang.) |
+| *Poetic Edda*, Hyndluljoth 32, trans. Bellows | *Edda poetycka*, Hyndluljoth 32, przeł. Bellows (ang.) |
+| *Poetic Edda*, Lokasenna 1, trans. Bellows | *Edda poetycka*, Lokasenna 1, przeł. Bellows (ang.) |
+| Snorri Sturluson, *Heimskringla*, Ynglinga Saga 9, trans. Laing | Snorri Sturluson, *Heimskringla*, Saga o Ynglingach 9, przeł. Laing (ang.) |
+| Snorri Sturluson, *Prose Edda*, Brage's Talk 2, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, Brage's Talk 2, przeł. Anderson (ang.) |
+| *Poetic Edda*, Lokasenna 65, trans. Bellows | *Edda poetycka*, Lokasenna 65, przeł. Bellows (ang.) |
+| Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 54, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, The Fooling of Gylfe 54, przeł. Anderson (ang.) |
+| *The Poetic Edda (Bellows)*, p. 128 | *Edda poetycka (Bellows)*, s. 128 |
+| *Poetic Edda*, Harbarthsljoth 19, trans. Bellows | *Edda poetycka*, Harbarthsljoth 19, przeł. Bellows (ang.) |
+| *Poetic Edda*, Grimnismol 11, trans. Bellows | *Edda poetycka*, Grimnismol 11, przeł. Bellows (ang.) |
+| *The Poetic Edda (Bellows)*, pp. 151–152 | *Edda poetycka (Bellows)*, s. 151–152 |
+| *Poetic Edda*, Lokasenna 49, trans. Bellows | *Edda poetycka*, Lokasenna 49, przeł. Bellows (ang.) |
+| *Poetic Edda*, Lokasenna 50, trans. Bellows | *Edda poetycka*, Lokasenna 50, przeł. Bellows (ang.) |
+| *The Poetic Edda (Bellows)*, p. 167 | *Edda poetycka (Bellows)*, s. 167 |
+| *Poetic Edda*, Lokasenna 51, trans. Bellows | *Edda poetycka*, Lokasenna 51, przeł. Bellows (ang.) |
+| Snorri Sturluson, *Heimskringla*, Ynglinga Saga 8–9, trans. Laing | Snorri Sturluson, *Heimskringla*, Saga o Ynglingach 8–9, przeł. Laing (ang.) |
 
 ## <a id="sec-quotes"></a>Quotes shown on the Polish page
 
 #### <a id="quote-1"></a>Quote 1, on [`amends-4`](#st-amends-4)
 
-Snorri Sturluson, *Edda prozaiczna*, Brage's Talk 2, przeł. Anderson<br>source `prose-edda` · rank 15 · group A · volume `prose-edda` · [scan page 166](https://archive.org/details/youngereddaalsoc00snoruoft/page/n165/mode/1up) (printed 158)
+Snorri Sturluson, *Edda prozaiczna*, Brage's Talk 2, przeł. Anderson (ang.)<br>source `prose-edda` · rank 15 · group A · volume `prose-edda` · [scan page 166](https://archive.org/details/youngereddaalsoc00snoruoft/page/n165/mode/1up) (printed 158)
 
 **Our own translation**, marked as ours on the page. The passage as the library has it:
 
@@ -163,7 +163,7 @@ Shown on the Polish page:
 
 #### <a id="quote-2"></a>Quote 2, on [`marriage-4`](#st-marriage-4)
 
-Snorri Sturluson, *Edda prozaiczna*, The Fooling of Gylfe 23, przeł. Anderson<br>source `prose-edda` · rank 15 · group A · volume `prose-edda` · [scan page 93](https://archive.org/details/youngereddaalsoc00snoruoft/page/n92/mode/1up) (printed 85)
+Snorri Sturluson, *Edda prozaiczna*, The Fooling of Gylfe 23, przeł. Anderson (ang.)<br>source `prose-edda` · rank 15 · group A · volume `prose-edda` · [scan page 93](https://archive.org/details/youngereddaalsoc00snoruoft/page/n92/mode/1up) (printed 85)
 
 **Our own translation**, marked as ours on the page. The passage as the library has it:
 
@@ -179,7 +179,7 @@ Shown on the Polish page:
 
 #### <a id="quote-3"></a>Quote 3, on [`marriage-5`](#st-marriage-5)
 
-Snorri Sturluson, *Edda prozaiczna*, The Fooling of Gylfe 23, przeł. Anderson<br>source `prose-edda` · rank 15 · group A · volume `prose-edda` · [scan page 93](https://archive.org/details/youngereddaalsoc00snoruoft/page/n92/mode/1up) (printed 85)
+Snorri Sturluson, *Edda prozaiczna*, The Fooling of Gylfe 23, przeł. Anderson (ang.)<br>source `prose-edda` · rank 15 · group A · volume `prose-edda` · [scan page 93](https://archive.org/details/youngereddaalsoc00snoruoft/page/n92/mode/1up) (printed 85)
 
 **Our own translation**, marked as ours on the page. The passage as the library has it:
 

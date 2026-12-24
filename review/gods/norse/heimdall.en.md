@@ -159,7 +159,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 <strong>Parents: Odin<sup>→ norse/odin</sup></strong>
 
-- *The Poetic Edda (Bellows)*, p. 166–167<br>source `edition-notes` · rank 19 · group B · volume `poetic-edda` · [scan page 206](https://archive.org/details/poeticedda00edda/page/n205/mode/1up) (printed 166), [scan page 207](https://archive.org/details/poeticedda00edda/page/n206/mode/1up) (printed 167)
+- *The Poetic Edda (Bellows)*, pp. 166–167<br>source `edition-notes` · rank 19 · group B · volume `poetic-edda` · [scan page 206](https://archive.org/details/poeticedda00edda/page/n205/mode/1up) (printed 166), [scan page 207](https://archive.org/details/poeticedda00edda/page/n206/mode/1up) (printed 167)
 
   > Heimdall: besides being the watchman of the gods
 
@@ -255,7 +255,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 150.
 
-- *The Younger Edda (Anderson)*, p. 286<br>source `edition-notes` · rank 19 · group B · volume `prose-edda` · [scan page 294](https://archive.org/details/youngereddaalsoc00snoruoft/page/n293/mode/1up) (printed 286)
+- *Prose Edda (Anderson)*, p. 286<br>source `edition-notes` · rank 19 · group B · volume `prose-edda` · [scan page 294](https://archive.org/details/youngereddaalsoc00snoruoft/page/n293/mode/1up) (printed 286)
 
   > Ragnarok. The last day; the dissolution of the gods and the world
 
@@ -335,7 +335,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   **Shown on the English page** as it stands.
 
-- *Edda (1828)*, p. 115, trans. Lelewel<br>source `edda-lelewel` · rank 16 · group A · volume `edda-lelewel-1828` · [scan page 60](https://polona.pl/item-view/c0714438-e2d5-4ea5-9245-1a9cfd27cf70?page=60)
+- *Edda (1828)*, p. 115, trans. Lelewel (Polish)<br>source `edda-lelewel` · rank 16 · group A · volume `edda-lelewel-1828` · [scan page 60](https://polona.pl/item-view/c0714438-e2d5-4ea5-9245-1a9cfd27cf70?page=60)
 
   ⚠️ volume "edda-lelewel-1828" has no recognised text: it is read from the page images
 
@@ -485,7 +485,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 <strong>Bellows also calls Heimdall a son of <ins>Odin</ins><sup>→ norse/odin</sup>, and so does the German edition of the <em>Prose Edda</em>.</strong>
 
-- *The Poetic Edda (Bellows)*, p. 166–167<br>source `edition-notes` · rank 19 · group B · volume `poetic-edda` · [scan page 206](https://archive.org/details/poeticedda00edda/page/n205/mode/1up) (printed 166), [scan page 207](https://archive.org/details/poeticedda00edda/page/n206/mode/1up) (printed 167)
+- *The Poetic Edda (Bellows)*, pp. 166–167<br>source `edition-notes` · rank 19 · group B · volume `poetic-edda` · [scan page 206](https://archive.org/details/poeticedda00edda/page/n205/mode/1up) (printed 166), [scan page 207](https://archive.org/details/poeticedda00edda/page/n206/mode/1up) (printed 167)
 
   > Heimdall: besides being the watchman of the gods
 
@@ -768,7 +768,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 150.
 
-- *Edda (1828)*, p. 16, trans. Lelewel<br>source `edda-lelewel` · rank 16 · group A · volume `edda-lelewel-1828` · [scan page 11](https://polona.pl/item-view/c0714438-e2d5-4ea5-9245-1a9cfd27cf70?page=11)
+- *Edda (1828)*, p. 16, trans. Lelewel (Polish)<br>source `edda-lelewel` · rank 16 · group A · volume `edda-lelewel-1828` · [scan page 11](https://polona.pl/item-view/c0714438-e2d5-4ea5-9245-1a9cfd27cf70?page=11)
 
   ⚠️ volume "edda-lelewel-1828" has no recognised text: it is read from the page images
 
@@ -1217,7 +1217,7 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 
   ✅ Found word for word on scan page 150.
 
-- *The Younger Edda (Anderson)*, p. 286<br>source `edition-notes` · rank 19 · group B · volume `prose-edda` · [scan page 294](https://archive.org/details/youngereddaalsoc00snoruoft/page/n293/mode/1up) (printed 286)
+- *Prose Edda (Anderson)*, p. 286<br>source `edition-notes` · rank 19 · group B · volume `prose-edda` · [scan page 294](https://archive.org/details/youngereddaalsoc00snoruoft/page/n293/mode/1up) (printed 286)
 
   > Ragnarok. The last day; the dissolution of the gods and the world
 

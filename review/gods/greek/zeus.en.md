@@ -221,7 +221,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 271.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Zeus<br>source `smith` · rank 20 · group B · volume `smith-3` · [scan page 1335](https://archive.org/details/dictionaryofgree03smituoft/page/n1334/mode/1up) (printed 1323)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Zeus<br>source `smith` · rank 20 · group B · volume `smith-3` · [scan page 1335](https://archive.org/details/dictionaryofgree03smituoft/page/n1334/mode/1up) (printed 1323)
 
   > At Dodona Zeus was mainly a prophetic god, and the oaktree was sacred to him
 
@@ -717,7 +717,7 @@ Belongs to the variant [`v-hephaestus`](#var-v-hephaestus), not to the main vers
 
 <strong>Counterparts: Jupiter<sup>→ roman/jupiter</sup></strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Zeus<br>source `smith` · rank 20 · group B · volume `smith-3` · [scan page 1335](https://archive.org/details/dictionaryofgree03smituoft/page/n1334/mode/1up) (printed 1323)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Zeus<br>source `smith` · rank 20 · group B · volume `smith-3` · [scan page 1335](https://archive.org/details/dictionaryofgree03smituoft/page/n1334/mode/1up) (printed 1323)
 
   > were recognised not only by the Greeks, but were adopted also by the Romans, who, in particular, identified their Jupiter with the Greek Zeus.
 
@@ -2068,7 +2068,7 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 
 <strong>According to Smith's <em>Dictionary</em>, the Homeric poems place the gods on Mount Olympus in Thessaly.</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Zeus<br>source `smith` · rank 20 · group B · volume `smith-3` · [scan page 1334](https://archive.org/details/dictionaryofgree03smituoft/page/n1333/mode/1up) (printed 1322)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Zeus<br>source `smith` · rank 20 · group B · volume `smith-3` · [scan page 1334](https://archive.org/details/dictionaryofgree03smituoft/page/n1333/mode/1up) (printed 1322)
 
   > According to the Homeric account Zeus, like the other Olympian gods, dwelt on Mount Olympus in Thessaly, which was believed to penetrate with its lofty summit into heaven itself
 

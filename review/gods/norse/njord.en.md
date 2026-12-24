@@ -446,7 +446,7 @@ This sheet is the record of the check of the **English** text: every statement w
   > At the fall of the world shall he fare once more\
   > Home to the Wanes so wise.
 
-- *Edda (1828)*, p. 23–24, trans. Lelewel<br>source `edda-lelewel` · rank 16 · group A · volume `edda-lelewel-1828` · [scan page 14](https://polona.pl/item-view/c0714438-e2d5-4ea5-9245-1a9cfd27cf70?page=14), [scan page 15](https://polona.pl/item-view/c0714438-e2d5-4ea5-9245-1a9cfd27cf70?page=15)
+- *Edda (1828)*, pp. 23–24, trans. Lelewel (Polish)<br>source `edda-lelewel` · rank 16 · group A · volume `edda-lelewel-1828` · [scan page 14](https://polona.pl/item-view/c0714438-e2d5-4ea5-9245-1a9cfd27cf70?page=14), [scan page 15](https://polona.pl/item-view/c0714438-e2d5-4ea5-9245-1a9cfd27cf70?page=15)
 
   ⚠️ volume "edda-lelewel-1828" has no recognised text: it is read from the page images
 

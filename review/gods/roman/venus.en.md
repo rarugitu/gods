@@ -80,7 +80,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 223.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Venus<br>source `smith` · rank 20 · group B · volume `smith-3` · [scan page 1251](https://archive.org/details/dictionaryofgree03smituoft/page/n1250/mode/1up) (printed 1239)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Venus<br>source `smith` · rank 20 · group B · volume `smith-3` · [scan page 1251](https://archive.org/details/dictionaryofgree03smituoft/page/n1250/mode/1up) (printed 1239)
 
   > VENUS, the goddess of love among the Ro-mans
 
@@ -396,7 +396,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 <strong>Counterparts: Aphrodite<sup>→ greek/aphrodite</sup></strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Venus<br>source `smith` · rank 20 · group B · volume `smith-3` · [scan page 1251](https://archive.org/details/dictionaryofgree03smituoft/page/n1250/mode/1up) (printed 1239)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Venus<br>source `smith` · rank 20 · group B · volume `smith-3` · [scan page 1251](https://archive.org/details/dictionaryofgree03smituoft/page/n1250/mode/1up) (printed 1239)
 
   > her identification with the Greek Aphrodite
 
@@ -436,7 +436,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 223.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Venus<br>source `smith` · rank 20 · group B · volume `smith-3` · [scan page 1251](https://archive.org/details/dictionaryofgree03smituoft/page/n1250/mode/1up) (printed 1239)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Venus<br>source `smith` · rank 20 · group B · volume `smith-3` · [scan page 1251](https://archive.org/details/dictionaryofgree03smituoft/page/n1250/mode/1up) (printed 1239)
 
   > VENUS, the goddess of love among the Ro-mans
 
@@ -594,7 +594,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   > <strong>\[T\]hrice</strong> did the flame burn brightly and leap high in air.
 
-- Ovid, *Przemiany* 10\.281–284, trans. Kiciński<br>source `przemiany` · rank 12 · group A · volume `przemiany-2` · [scan page 334](https://polona.pl/item-view/d3bf3de8-09e1-4c7c-ab02-4e81c6c62c5b?page=334) (printed 327)
+- Ovid, *Przemiany*, book 10, lines 281–284, trans. Kiciński (Polish)<br>source `przemiany` · rank 12 · group A · volume `przemiany-2` · [scan page 334](https://polona.pl/item-view/d3bf3de8-09e1-4c7c-ab02-4e81c6c62c5b?page=334) (printed 327)
 
   > Trzykroć błysła płomieniem życzliwa Bogini.
 
@@ -980,7 +980,7 @@ Main version: rank 10 (`fasti`). This variant: rank 20 (`smith`). ✅ The main v
 
 <strong>Smith's <em>Dictionary</em> says that the Vinalia was linked with Venus only because its name was misunderstood.</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Venus<br>source `smith` · rank 20 · group B · volume `smith-3` · [scan page 1251](https://archive.org/details/dictionaryofgree03smituoft/page/n1250/mode/1up) (printed 1239)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Venus<br>source `smith` · rank 20 · group B · volume `smith-3` · [scan page 1251](https://archive.org/details/dictionaryofgree03smituoft/page/n1250/mode/1up) (printed 1239)
 
   > were connected with this goddess only by a misinterpretation of the name
 
@@ -1116,7 +1116,7 @@ Main version: rank 10 (`fasti`). This variant: rank 20 (`smith`). ✅ The main v
 
   ✅ Found word for word on scan page 277.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Venus<br>source `smith` · rank 20 · group B · volume `smith-3` · [scan page 1251](https://archive.org/details/dictionaryofgree03smituoft/page/n1250/mode/1up) (printed 1239)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Venus<br>source `smith` · rank 20 · group B · volume `smith-3` · [scan page 1251](https://archive.org/details/dictionaryofgree03smituoft/page/n1250/mode/1up) (printed 1239)
 
   > led courtesans to regard the 23d of April as a holiday of their own
 

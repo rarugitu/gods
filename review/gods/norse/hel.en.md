@@ -183,7 +183,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 99.
 
-- *The Younger Edda (Anderson)*, p. 281<br>source `edition-notes` · rank 19 · group B · volume `prose-edda` · [scan page 289](https://archive.org/details/youngereddaalsoc00snoruoft/page/n288/mode/1up) (printed 281)
+- *Prose Edda (Anderson)*, p. 281<br>source `edition-notes` · rank 19 · group B · volume `prose-edda` · [scan page 289](https://archive.org/details/youngereddaalsoc00snoruoft/page/n288/mode/1up) (printed 281)
 
   > The goddess of death; daughter of Loke.
 
@@ -427,7 +427,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 <strong>Anderson, the translator of the <em>Prose Edda</em>, explains that both names mean sloth.</strong>
 
-- *The Younger Edda (Anderson)*, p. 92<br>source `edition-notes` · rank 19 · group B · volume `prose-edda` · [scan page 100](https://archive.org/details/youngereddaalsoc00snoruoft/page/n99/mode/1up) (printed 92)
+- *Prose Edda (Anderson)*, p. 92<br>source `edition-notes` · rank 19 · group B · volume `prose-edda` · [scan page 100](https://archive.org/details/youngereddaalsoc00snoruoft/page/n99/mode/1up) (printed 92)
 
   > these words mean sloth.
 
@@ -457,7 +457,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   > One-half of her is blue, and the other half is of the hue of flesh; hence she is easily known. Her looks are very stern and grim.
 
-- *Edda (1828)*, p. 116, trans. Lelewel<br>source `edda-lelewel` · rank 16 · group A · volume `edda-lelewel-1828` · [scan page 61](https://polona.pl/item-view/c0714438-e2d5-4ea5-9245-1a9cfd27cf70?page=61)
+- *Edda (1828)*, p. 116, trans. Lelewel (Polish)<br>source `edda-lelewel` · rank 16 · group A · volume `edda-lelewel-1828` · [scan page 61](https://polona.pl/item-view/c0714438-e2d5-4ea5-9245-1a9cfd27cf70?page=61)
 
   ⚠️ volume "edda-lelewel-1828" has no recognised text: it is read from the page images
 
@@ -513,7 +513,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 143.
 
-- *The Younger Edda (Anderson)*, p. 279<br>source `edition-notes` · rank 19 · group B · volume `prose-edda` · [scan page 287](https://archive.org/details/youngereddaalsoc00snoruoft/page/n286/mode/1up) (printed 279)
+- *Prose Edda (Anderson)*, p. 279<br>source `edition-notes` · rank 19 · group B · volume `prose-edda` · [scan page 287](https://archive.org/details/youngereddaalsoc00snoruoft/page/n286/mode/1up) (printed 279)
 
   > Gjallar-bridge. The bridge across the river Gjol, near Helheim.
 
@@ -707,7 +707,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 150.
 
-- *The Younger Edda (Anderson)*, p. 286<br>source `edition-notes` · rank 19 · group B · volume `prose-edda` · [scan page 294](https://archive.org/details/youngereddaalsoc00snoruoft/page/n293/mode/1up) (printed 286)
+- *Prose Edda (Anderson)*, p. 286<br>source `edition-notes` · rank 19 · group B · volume `prose-edda` · [scan page 294](https://archive.org/details/youngereddaalsoc00snoruoft/page/n293/mode/1up) (printed 286)
 
   > Ragnarok. The last day; the dissolution of the gods and the world
 
@@ -807,7 +807,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 <strong>In Saxo's <em>Danish History</em>, Proserpine appears to the wounded Baldr in a vision and promises him her embrace.</strong>
 
-- Saxo Grammaticus, *Danish History* 3 p. 93, trans. Elton<br>source `saxo` · rank 17 · group A · volume `saxo` · [scan page 229](https://archive.org/details/firstninebooksof00saxouoft/page/n228/mode/1up) (printed 93)
+- Saxo Grammaticus, *Danish History*, book 3, p. 93, trans. Elton<br>source `saxo` · rank 17 · group A · volume `saxo` · [scan page 229](https://archive.org/details/firstninebooksof00saxouoft/page/n228/mode/1up) (printed 93)
 
   > meeting Balder plunged his sword into his side, and laid him low half-dead.
 
@@ -835,7 +835,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 <strong>Three days later Baldr dies of his wound.</strong>
 
-- Saxo Grammaticus, *Danish History* 3 p. 93, trans. Elton<br>source `saxo` · rank 17 · group A · volume `saxo` · [scan page 229](https://archive.org/details/firstninebooksof00saxouoft/page/n228/mode/1up) (printed 93)
+- Saxo Grammaticus, *Danish History*, book 3, p. 93, trans. Elton<br>source `saxo` · rank 17 · group A · volume `saxo` · [scan page 229](https://archive.org/details/firstninebooksof00saxouoft/page/n228/mode/1up) (printed 93)
 
   > The boding of the dream was not idle ; for when three days had passed, Balder perished from the excessive torture of his wound
 

@@ -75,11 +75,11 @@ Notes of the language check on names, labels and the file:
 
 |   | English | Polish |
 |---|---|---|
-| <a id="st-s1"></a>`s1` | Baldr, the son of <ins>Odin</ins><sup>→ norse/odin</sup> and <ins>Frigg</ins><sup>→ norse/frigg</sup>, is the best of the gods, and light shines from him. | Baldur, syn <ins>Odyna</ins><sup>→ norse/odin</sup> i Frigg<sup>→ norse/frigg, not in Polish yet</sup>, jest najlepszym z bogów i bije od niego światło. |
+| <a id="st-s1"></a>`s1` | Baldr, the son of <ins>Odin</ins><sup>→ norse/odin</sup> and <ins>Frigg</ins><sup>→ norse/frigg</sup>, is the best of the gods, and light shines from him. | Baldur, syn <ins>Odyna</ins><sup>→ norse/odin</sup> i <ins>Frigg</ins><sup>→ norse/frigg</sup>, jest najlepszym z bogów i bije od niego światło. |
 | <a id="st-s2"></a>`s2` | His home, Breidablik, is in heaven, and nothing unclean can enter it. | Jego dom, Breidablik, znajduje się w niebie i nic nieczystego nie ma do niego wstępu. |
 | <a id="st-s3"></a>`s3` | When he dreams that his life is in danger, Frigg makes almost everything swear not to hurt him. | Gdy Baldurowi śni się, że jego życie jest zagrożone, Frigg każe niemal wszystkiemu przysiąc, że go nie skrzywdzi. |
-| <a id="st-s4"></a>`s4` | But the mistletoe has not sworn, and through <ins>Loki</ins><sup>→ norse/loki</sup>'s trick the blind god Hod kills Baldr with it. | Jemioła jednak nie złożyła przysięgi i przez podstęp Lokiego<sup>→ norse/loki, not in Polish yet</sup> niewidomy bóg Hod zabija nią Baldura. |
-| <a id="st-s5"></a>`s5` | He stays with Hel<sup>→ norse/hel, no page yet</sup>, the goddess of the dead, until after <ins>Ragnarok</ins><sup>→ glossary:ragnarok</sup>, the end of the world. | Baldur pozostaje u Hel<sup>→ norse/hel, no page yet</sup>, bogini zmarłych, dopóki nie minie <ins>Ragnarok</ins><sup>→ glossary:ragnarok</sup>, koniec świata. |
+| <a id="st-s4"></a>`s4` | But the mistletoe has not sworn, and through <ins>Loki</ins><sup>→ norse/loki</sup>'s trick the blind god Hod kills Baldr with it. | Jemioła jednak nie złożyła przysięgi i przez podstęp <ins>Lokiego</ins><sup>→ norse/loki</sup> niewidomy bóg Hod zabija nią Baldura. |
+| <a id="st-s5"></a>`s5` | He stays with <ins>Hel</ins><sup>→ norse/hel</sup>, the goddess of the dead, until after <ins>Ragnarok</ins><sup>→ glossary:ragnarok</sup>, the end of the world. | Baldur pozostaje u <ins>Hel</ins><sup>→ norse/hel</sup>, bogini zmarłych, dopóki nie minie <ins>Ragnarok</ins><sup>→ glossary:ragnarok</sup>, koniec świata. |
 
 ### Myth: The evil dreams
 
@@ -112,7 +112,7 @@ Notes of the language check on names, labels and the file:
 | <a id="st-funeral-2"></a>`funeral-2` | They send for the giantess Hyrrokkin, who comes riding on a wolf, with serpents for reins. | Posyłają po olbrzymkę Hyrrokkin, która przyjeżdża na wilku, a za wodze służą jej węże. |
 | <a id="st-funeral-3"></a>`funeral-3` | She launches the ship with one push, so hard that fire springs from the rollers and the earth shakes. | Olbrzymka jednym pchnięciem spycha statek na wodę, tak mocno, że z podłożonych wałków tryska ogień, a ziemia drży. |
 | <a id="st-funeral-4"></a>`funeral-4` | Baldr's wife, Nanna, dies of grief and is laid on the pyre too. | Żona Baldura, Nanna, umiera z żalu i także zostaje złożona na stosie. |
-| <a id="st-funeral-5"></a>`funeral-5` | <ins>Thor</ins><sup>→ norse/thor</sup> blesses the pyre with his hammer, <ins>Mjolnir</ins><sup>→ glossary:mjolnir</sup>. | Thor<sup>→ norse/thor, not in Polish yet</sup> uświęca stos swoim młotem, <ins>Mjolnirem</ins><sup>→ glossary:mjolnir</sup>. |
+| <a id="st-funeral-5"></a>`funeral-5` | <ins>Thor</ins><sup>→ norse/thor</sup> blesses the pyre with his hammer, <ins>Mjolnir</ins><sup>→ glossary:mjolnir</sup>. | <ins>Thor</ins><sup>→ norse/thor</sup> uświęca stos swoim młotem, <ins>Mjolnirem</ins><sup>→ glossary:mjolnir</sup>. |
 | <a id="st-funeral-6"></a>`funeral-6` | Odin lays his gold ring, <ins>Draupnir</ins><sup>→ glossary:draupnir</sup>, on it, and Baldr's horse is led there as well. | Odyn kładzie na stosie swój złoty pierścień, <ins>Draupnir</ins><sup>→ glossary:draupnir</sup>, a do stosu zostaje przyprowadzony także koń Baldura. |
 | <a id="st-funeral-7"></a>`funeral-7` | In the <em>Poetic Edda</em>, a giant says that no man can tell what Odin said in Baldr's ear before the fire. | W <em>Eddzie poetyckiej</em> pewien olbrzym mówi, że żaden człowiek nie umie powiedzieć, co Odyn mówił Baldurowi do ucha, zanim zapłonął stos. |
 
@@ -169,59 +169,59 @@ Each citation of the page once, as the English and the Polish page print it.
 
 | English | Polish |
 |---|---|
-| Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 51, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, The Fooling of Gylfe 51, przeł. Anderson |
-| Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 22, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, The Fooling of Gylfe 22, przeł. Anderson |
-| *Poetic Edda*, Voluspo 32, trans. Bellows | *Edda poetycka*, Voluspo 32, przeł. Bellows |
-| *Poetic Edda*, Lokasenna 27, trans. Bellows | *Edda poetycka*, Lokasenna 27, przeł. Bellows |
-| *The Poetic Edda (Bellows)*, p. 14 | *Edda poetycka (Bellows)*, p. 14 |
+| Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 51, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, The Fooling of Gylfe 51, przeł. Anderson (ang.) |
+| Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 22, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, The Fooling of Gylfe 22, przeł. Anderson (ang.) |
+| *Poetic Edda*, Voluspo 32, trans. Bellows | *Edda poetycka*, Voluspo 32, przeł. Bellows (ang.) |
+| *Poetic Edda*, Lokasenna 27, trans. Bellows | *Edda poetycka*, Lokasenna 27, przeł. Bellows (ang.) |
+| *The Poetic Edda (Bellows)*, p. 14 | *Edda poetycka (Bellows)*, s. 14 |
 | Snorri Sturluson, *Die jüngere Edda*, Die Dichtersprache 19 (our translation) | Snorri Sturluson, *Die jüngere Edda*, Die Dichtersprache 19 (przekład własny) |
-| *Poetic Edda*, Harbarthsljoth 9, trans. Bellows | *Edda poetycka*, Harbarthsljoth 9, przeł. Bellows |
-| *The Poetic Edda (Bellows)*, p. 25 | *Edda poetycka (Bellows)*, p. 25 |
+| *Poetic Edda*, Harbarthsljoth 9, trans. Bellows | *Edda poetycka*, Harbarthsljoth 9, przeł. Bellows (ang.) |
+| *The Poetic Edda (Bellows)*, p. 25 | *Edda poetycka (Bellows)*, s. 25 |
 | Snorri Sturluson, *Die jüngere Edda*, Die Dichtersprache 13 (our translation) | Snorri Sturluson, *Die jüngere Edda*, Die Dichtersprache 13 (przekład własny) |
-| Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 52, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, The Fooling of Gylfe 52, przeł. Anderson |
-| *Poetic Edda*, Hyndluljoth 30, trans. Bellows | *Edda poetycka*, Hyndluljoth 30, przeł. Bellows |
-| Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 32, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, The Fooling of Gylfe 32, przeł. Anderson |
-| *Poetic Edda*, Grimnismol 12, trans. Bellows | *Edda poetycka*, Grimnismol 12, przeł. Bellows |
-| Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 50, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, The Fooling of Gylfe 50, przeł. Anderson |
-| Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 28, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, The Fooling of Gylfe 28, przeł. Anderson |
-| Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 53–54, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, The Fooling of Gylfe 53–54, przeł. Anderson |
-| Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 58, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, The Fooling of Gylfe 58, przeł. Anderson |
-| *The Poetic Edda (Bellows)*, p. 196 | *Edda poetycka (Bellows)*, p. 196 |
-| *The Younger Edda (Anderson)*, p. 286 | *Edda młodsza (Anderson)*, p. 286 |
-| *Poetic Edda*, Baldrs Draumar 1, trans. Bellows | *Edda poetycka*, Baldrs Draumar 1, przeł. Bellows |
-| *Edda (1828)*, p. 49, trans. Lelewel | *Edda (1828)*, p. 49, przeł. Lelewel |
-| *Poetic Edda*, Baldrs Draumar 2–4, trans. Bellows | *Edda poetycka*, Baldrs Draumar 2–4, przeł. Bellows |
-| *Poetic Edda*, Baldrs Draumar 6, trans. Bellows | *Edda poetycka*, Baldrs Draumar 6, przeł. Bellows |
-| *Poetic Edda*, Baldrs Draumar 7, trans. Bellows | *Edda poetycka*, Baldrs Draumar 7, przeł. Bellows |
-| *Poetic Edda*, Baldrs Draumar 8–11, trans. Bellows | *Edda poetycka*, Baldrs Draumar 8–11, przeł. Bellows |
-| *Poetic Edda*, Vafthruthnismol 54–55, trans. Bellows | *Edda poetycka*, Vafthruthnismol 54–55, przeł. Bellows |
-| *Edda (1828)*, p. 25, trans. Lelewel | *Edda (1828)*, p. 25, przeł. Lelewel |
-| *The Poetic Edda (Bellows)*, p. 83 | *Edda poetycka (Bellows)*, p. 83 |
-| Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 53, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, The Fooling of Gylfe 53, przeł. Anderson |
-| *Poetic Edda*, Baldrs Draumar 11, trans. Bellows | *Edda poetycka*, Baldrs Draumar 11, przeł. Bellows |
-| *Poetic Edda*, Baldrs Draumar 9, trans. Bellows | *Edda poetycka*, Baldrs Draumar 9, przeł. Bellows |
-| *Poetic Edda*, Voluspo 57–59, trans. Bellows | *Edda poetycka*, Voluspo 57–59, przeł. Bellows |
-| *Poetic Edda*, Voluspo 62, trans. Bellows | *Edda poetycka*, Voluspo 62, przeł. Bellows |
-| Saxo Grammaticus, *Danish History* 3 p. 84, trans. Elton | Saxo Gramatyk, *Gesta Danorum* 3 p. 84, przeł. Elton |
-| Saxo Grammaticus, *Danish History* 3 p. 88–89, trans. Elton | Saxo Gramatyk, *Gesta Danorum* 3 p. 88–89, przeł. Elton |
-| Saxo Grammaticus, *Danish History* 3 p. 83–84, trans. Elton | Saxo Gramatyk, *Gesta Danorum* 3 p. 83–84, przeł. Elton |
-| Saxo Grammaticus, *Danish History* 3 p. 87, trans. Elton | Saxo Gramatyk, *Gesta Danorum* 3 p. 87, przeł. Elton |
-| Saxo Grammaticus, *Danish History* 3 p. 88, trans. Elton | Saxo Gramatyk, *Gesta Danorum* 3 p. 88, przeł. Elton |
-| Saxo Grammaticus, *Danish History* 3 p. 91, trans. Elton | Saxo Gramatyk, *Gesta Danorum* 3 p. 91, przeł. Elton |
-| Saxo Grammaticus, *Danish History* 3 p. 92–93, trans. Elton | Saxo Gramatyk, *Gesta Danorum* 3 p. 92–93, przeł. Elton |
-| Saxo Grammaticus, *Danish History* 3 p. 93, trans. Elton | Saxo Gramatyk, *Gesta Danorum* 3 p. 93, przeł. Elton |
-| Snorri Sturluson, *Heimskringla*, Ynglinga Saga 2, trans. Laing | Snorri Sturluson, *Heimskringla*, Saga o Ynglingach 2, przeł. Laing |
-| Snorri Sturluson, *Heimskringla*, Ynglinga Saga 5, trans. Laing | Snorri Sturluson, *Heimskringla*, Saga o Ynglingach 5, przeł. Laing |
-| Saxo Grammaticus, *Danish History* 3 p. 99–100, trans. Elton | Saxo Gramatyk, *Gesta Danorum* 3 p. 99–100, przeł. Elton |
-| Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 55–56, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, The Fooling of Gylfe 55–56, przeł. Anderson |
-| Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 56, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, The Fooling of Gylfe 56, przeł. Anderson |
-| *Poetic Edda*, Voluspo 59–60, trans. Bellows | *Edda poetycka*, Voluspo 59–60, przeł. Bellows |
+| Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 52, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, The Fooling of Gylfe 52, przeł. Anderson (ang.) |
+| *Poetic Edda*, Hyndluljoth 30, trans. Bellows | *Edda poetycka*, Hyndluljoth 30, przeł. Bellows (ang.) |
+| Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 32, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, The Fooling of Gylfe 32, przeł. Anderson (ang.) |
+| *Poetic Edda*, Grimnismol 12, trans. Bellows | *Edda poetycka*, Grimnismol 12, przeł. Bellows (ang.) |
+| Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 50, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, The Fooling of Gylfe 50, przeł. Anderson (ang.) |
+| Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 28, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, The Fooling of Gylfe 28, przeł. Anderson (ang.) |
+| Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 53–54, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, The Fooling of Gylfe 53–54, przeł. Anderson (ang.) |
+| Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 58, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, The Fooling of Gylfe 58, przeł. Anderson (ang.) |
+| *The Poetic Edda (Bellows)*, p. 196 | *Edda poetycka (Bellows)*, s. 196 |
+| *Prose Edda (Anderson)*, p. 286 | *Edda prozaiczna (Anderson)*, s. 286 |
+| *Poetic Edda*, Baldrs Draumar 1, trans. Bellows | *Edda poetycka*, Baldrs Draumar 1, przeł. Bellows (ang.) |
+| *Edda (1828)*, p. 49, trans. Lelewel (Polish) | *Edda (1828)*, s. 49, przeł. Lelewel |
+| *Poetic Edda*, Baldrs Draumar 2–4, trans. Bellows | *Edda poetycka*, Baldrs Draumar 2–4, przeł. Bellows (ang.) |
+| *Poetic Edda*, Baldrs Draumar 6, trans. Bellows | *Edda poetycka*, Baldrs Draumar 6, przeł. Bellows (ang.) |
+| *Poetic Edda*, Baldrs Draumar 7, trans. Bellows | *Edda poetycka*, Baldrs Draumar 7, przeł. Bellows (ang.) |
+| *Poetic Edda*, Baldrs Draumar 8–11, trans. Bellows | *Edda poetycka*, Baldrs Draumar 8–11, przeł. Bellows (ang.) |
+| *Poetic Edda*, Vafthruthnismol 54–55, trans. Bellows | *Edda poetycka*, Vafthruthnismol 54–55, przeł. Bellows (ang.) |
+| *Edda (1828)*, p. 25, trans. Lelewel (Polish) | *Edda (1828)*, s. 25, przeł. Lelewel |
+| *The Poetic Edda (Bellows)*, p. 83 | *Edda poetycka (Bellows)*, s. 83 |
+| Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 53, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, The Fooling of Gylfe 53, przeł. Anderson (ang.) |
+| *Poetic Edda*, Baldrs Draumar 11, trans. Bellows | *Edda poetycka*, Baldrs Draumar 11, przeł. Bellows (ang.) |
+| *Poetic Edda*, Baldrs Draumar 9, trans. Bellows | *Edda poetycka*, Baldrs Draumar 9, przeł. Bellows (ang.) |
+| *Poetic Edda*, Voluspo 57–59, trans. Bellows | *Edda poetycka*, Voluspo 57–59, przeł. Bellows (ang.) |
+| *Poetic Edda*, Voluspo 62, trans. Bellows | *Edda poetycka*, Voluspo 62, przeł. Bellows (ang.) |
+| Saxo Grammaticus, *Danish History*, book 3, p. 84, trans. Elton | Saxo Gramatyk, *Gesta Danorum*, ks. 3, s. 84, przeł. Elton (ang.) |
+| Saxo Grammaticus, *Danish History*, book 3, pp. 88–89, trans. Elton | Saxo Gramatyk, *Gesta Danorum*, ks. 3, s. 88–89, przeł. Elton (ang.) |
+| Saxo Grammaticus, *Danish History*, book 3, pp. 83–84, trans. Elton | Saxo Gramatyk, *Gesta Danorum*, ks. 3, s. 83–84, przeł. Elton (ang.) |
+| Saxo Grammaticus, *Danish History*, book 3, p. 87, trans. Elton | Saxo Gramatyk, *Gesta Danorum*, ks. 3, s. 87, przeł. Elton (ang.) |
+| Saxo Grammaticus, *Danish History*, book 3, p. 88, trans. Elton | Saxo Gramatyk, *Gesta Danorum*, ks. 3, s. 88, przeł. Elton (ang.) |
+| Saxo Grammaticus, *Danish History*, book 3, p. 91, trans. Elton | Saxo Gramatyk, *Gesta Danorum*, ks. 3, s. 91, przeł. Elton (ang.) |
+| Saxo Grammaticus, *Danish History*, book 3, pp. 92–93, trans. Elton | Saxo Gramatyk, *Gesta Danorum*, ks. 3, s. 92–93, przeł. Elton (ang.) |
+| Saxo Grammaticus, *Danish History*, book 3, p. 93, trans. Elton | Saxo Gramatyk, *Gesta Danorum*, ks. 3, s. 93, przeł. Elton (ang.) |
+| Snorri Sturluson, *Heimskringla*, Ynglinga Saga 2, trans. Laing | Snorri Sturluson, *Heimskringla*, Saga o Ynglingach 2, przeł. Laing (ang.) |
+| Snorri Sturluson, *Heimskringla*, Ynglinga Saga 5, trans. Laing | Snorri Sturluson, *Heimskringla*, Saga o Ynglingach 5, przeł. Laing (ang.) |
+| Saxo Grammaticus, *Danish History*, book 3, pp. 99–100, trans. Elton | Saxo Gramatyk, *Gesta Danorum*, ks. 3, s. 99–100, przeł. Elton (ang.) |
+| Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 55–56, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, The Fooling of Gylfe 55–56, przeł. Anderson (ang.) |
+| Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 56, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, The Fooling of Gylfe 56, przeł. Anderson (ang.) |
+| *Poetic Edda*, Voluspo 59–60, trans. Bellows | *Edda poetycka*, Voluspo 59–60, przeł. Bellows (ang.) |
 
 ## <a id="sec-quotes"></a>Quotes shown on the Polish page
 
 #### <a id="quote-1"></a>Quote 1, on [`dreams-1`](#st-dreams-1)
 
-*Edda (1828)*, p. 49, przeł. Lelewel<br>source `edda-lelewel` · rank 16 · group A · volume `edda-lelewel-1828` · [scan page 27](https://polona.pl/item-view/c0714438-e2d5-4ea5-9245-1a9cfd27cf70?page=27)
+*Edda (1828)*, s. 49, przeł. Lelewel<br>source `edda-lelewel` · rank 16 · group A · volume `edda-lelewel-1828` · [scan page 27](https://polona.pl/item-view/c0714438-e2d5-4ea5-9245-1a9cfd27cf70?page=27)
 
 Shown **in other words than the library's text has**: modern spelling, a changed name in square brackets, or a recognition error corrected against the page image. The words that differ are bold.
 
@@ -234,7 +234,7 @@ Shown **in other words than the library's text has**: modern spelling, a changed
 
 #### <a id="quote-2"></a>Quote 2, on [`funeral-7`](#st-funeral-7)
 
-*Edda poetycka*, Vafthruthnismol 54–55, przeł. Bellows<br>source `poetic-edda` · rank 14 · group A · volume `poetic-edda` · [scan page 123](https://archive.org/details/poeticedda00edda/page/n122/mode/1up) (printed 83)
+*Edda poetycka*, Vafthruthnismol 54–55, przeł. Bellows (ang.)<br>source `poetic-edda` · rank 14 · group A · volume `poetic-edda` · [scan page 123](https://archive.org/details/poeticedda00edda/page/n122/mode/1up) (printed 83)
 
 **Our own translation**, marked as ours on the page. The passage as the library has it:
 
@@ -280,7 +280,7 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 |   | English | Polish |
 |---|---|---|
 | <a id="g-ragnarok--g1"></a>`g1` | Ragnarok is the end of the world, when the gods go out to battle against the wolf <ins>Fenrir</ins><sup>→ glossary:fenrir</sup> and the giants. | Ragnarok to koniec świata, gdy bogowie wyruszają do bitwy z wilkiem <ins>Fenrirem</ins><sup>→ glossary:fenrir</sup> i olbrzymami. |
-| <a id="g-ragnarok--g2"></a>`g2` | <ins>Odin</ins><sup>→ norse/odin</sup> and <ins>Thor</ins><sup>→ norse/thor</sup> fall, and fire burns up the whole world. | <ins>Odyn</ins><sup>→ norse/odin</sup> i Thor<sup>→ norse/thor, not in Polish yet</sup> giną, a ogień spala cały świat. |
+| <a id="g-ragnarok--g2"></a>`g2` | <ins>Odin</ins><sup>→ norse/odin</sup> and <ins>Thor</ins><sup>→ norse/thor</sup> fall, and fire burns up the whole world. | <ins>Odyn</ins><sup>→ norse/odin</sup> i <ins>Thor</ins><sup>→ norse/thor</sup> giną, a ogień spala cały świat. |
 | <a id="g-ragnarok--g3"></a>`g3` | Afterwards a green earth rises again from the sea, and some of the gods live on. | Potem zielona ziemia znów wynurza się z morza, a niektórzy bogowie żyją nadal. |
 
 ## <a id="approval"></a>Approval

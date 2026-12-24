@@ -135,7 +135,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 573.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Poseidon<br>source `smith` · rank 20 · group B · volume `smith-3` · [scan page 518](https://archive.org/details/dictionaryofgree03smituoft/page/n517/mode/1up) (printed 506)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Poseidon<br>source `smith` · rank 20 · group B · volume `smith-3` · [scan page 518](https://archive.org/details/dictionaryofgree03smituoft/page/n517/mode/1up) (printed 506)
 
   > The symbol of Poseidon's power was the trident
 
@@ -157,7 +157,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 15.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Hippocampe<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 494](https://archive.org/details/dictionaryofgree02smituoft/page/n493/mode/1up) (printed 480)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Hippocampe<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 494](https://archive.org/details/dictionaryofgree02smituoft/page/n493/mode/1up) (printed 480)
 
   > The horse appears even in the Homeric poems as the symbol of Poseidon
 
@@ -179,7 +179,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 411.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Poseidon<br>source `smith` · rank 20 · group B · volume `smith-3` · [scan page 519](https://archive.org/details/dictionaryofgree03smituoft/page/n518/mode/1up) (printed 507)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Poseidon<br>source `smith` · rank 20 · group B · volume `smith-3` · [scan page 519](https://archive.org/details/dictionaryofgree03smituoft/page/n518/mode/1up) (printed 507)
 
   > The sacrifices offered to him generally consisted of black and white bulls
 
@@ -191,7 +191,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 <strong>Symbol: dolphin</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Poseidon<br>source `smith` · rank 20 · group B · volume `smith-3` · [scan page 519](https://archive.org/details/dictionaryofgree03smituoft/page/n518/mode/1up) (printed 507)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Poseidon<br>source `smith` · rank 20 · group B · volume `smith-3` · [scan page 519](https://archive.org/details/dictionaryofgree03smituoft/page/n518/mode/1up) (printed 507)
 
   > In works of art, Poseidon may be easily recognised by his attributes, the dolphin, the horse, or the trident
 
@@ -669,7 +669,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 <strong>Counterparts: Neptune<sup>→ roman/neptune</sup></strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Poseidon<br>source `smith` · rank 20 · group B · volume `smith-3` · [scan page 519](https://archive.org/details/dictionaryofgree03smituoft/page/n518/mode/1up) (printed 507)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Poseidon<br>source `smith` · rank 20 · group B · volume `smith-3` · [scan page 519](https://archive.org/details/dictionaryofgree03smituoft/page/n518/mode/1up) (printed 507)
 
   > the Romans identified Poseidon with their own Neptunus
 
@@ -1327,7 +1327,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 15.
 
-- Homer, *Iliada* 13\.27–29, trans. Dmochowski<br>source `iliada` · rank 3 · group A · volume `iliada-2` · [scan page 11](https://polona.pl/item-view/422bd1c0-8a38-41fc-9d24-1e76de63daf8?page=11) (printed 4)
+- Homer, *Iliada*, book 13, lines 27–29, trans. Dmochowski (Polish)<br>source `iliada` · rank 3 · group A · volume `iliada-2` · [scan page 11](https://polona.pl/item-view/422bd1c0-8a38-41fc-9d24-1e76de63daf8?page=11) (printed 4)
 
   > Mieszkance wody króla swoiego poftrzegły,\
   > Płąsaiąc wieloryby, z otchłani wybiegły,\
@@ -1579,7 +1579,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 219.
 
-- Homer, *Odyseja* 5 p. 158, trans. Siemieński<br>source `odyseja` · rank 5 · group A · volume `odyseja` · [scan page 169](https://polona.pl/item-view/062eb9ac-f91c-4482-8b56-dec602eee69b?page=169) (printed 158)
+- Homer, *Odyseja*, book 5, p. 158, trans. Siemieński (Polish)<br>source `odyseja` · rank 5 · group A · volume `odyseja` · [scan page 169](https://polona.pl/item-view/062eb9ac-f91c-4482-8b56-dec602eee69b?page=169) (printed 158)
 
   > Rzekł, i bałwany wzruszył; chmur zgromadził nawał,\
   > Trójzębem rozkaz wiatrom, jakie są, wydawał,\
@@ -1748,7 +1748,7 @@ Main version: rank 1 (`hesiod`). This variant: rank 20 (`smith`). ✅ The main v
 
 <strong>Smith's <em>Dictionary</em> also reports that Rhea hides the new-born Poseidon among lambs and gives Cronos a foal to devour.</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Poseidon<br>source `smith` · rank 20 · group B · volume `smith-3` · [scan page 517](https://archive.org/details/dictionaryofgree03smituoft/page/n516/mode/1up) (printed 505)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Poseidon<br>source `smith` · rank 20 · group B · volume `smith-3` · [scan page 517](https://archive.org/details/dictionaryofgree03smituoft/page/n516/mode/1up) (printed 505)
 
   > Like his brothers and sisters, he was, after his birth, swallowed by his father Cronos, but thrown up again
 
@@ -1770,7 +1770,7 @@ Main version: rank 7 (`apollodorus`). This variant: rank 20 (`smith`). ✅ The m
 
 <strong>According to Smith's <em>Dictionary</em>, the common tradition is that in the contest with Athena Poseidon creates the horse.</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Poseidon<br>source `smith` · rank 20 · group B · volume `smith-3` · [scan page 518](https://archive.org/details/dictionaryofgree03smituoft/page/n517/mode/1up) (printed 506)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Poseidon<br>source `smith` · rank 20 · group B · volume `smith-3` · [scan page 518](https://archive.org/details/dictionaryofgree03smituoft/page/n517/mode/1up) (printed 506)
 
   > The common tradition about Poseidon creating the horse is as follows
 
@@ -2181,7 +2181,7 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 
 <strong>Smith's <em>Dictionary</em> explains the trident as a spear with three points and the symbol of the power of <ins>Poseidon</ins><sup>→ greek/poseidon</sup>.</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Poseidon<br>source `smith` · rank 20 · group B · volume `smith-3` · [scan page 518](https://archive.org/details/dictionaryofgree03smituoft/page/n517/mode/1up) (printed 506)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Poseidon<br>source `smith` · rank 20 · group B · volume `smith-3` · [scan page 518](https://archive.org/details/dictionaryofgree03smituoft/page/n517/mode/1up) (printed 506)
 
   > The symbol of Poseidon's power was the trident
 
