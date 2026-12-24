@@ -9,7 +9,9 @@
 //
 // The rule for what is public is worked out here from the loader alone
 // (`isPublishable` in every language), not taken from the code of the site,
-// so that the check and the site do not share a mistake.
+// so that the check and the site do not share a mistake. The files of an image
+// are the exception: the site and the check both take their names and their
+// making from tools/lib/images.ts, and the check makes them anew.
 
 import { createHash } from "node:crypto";
 import { readFileSync } from "node:fs";
@@ -121,10 +123,12 @@ export async function releasedFiles(
       );
     }),
   );
-  return {
-    pages: [...pages].sort(),
-    images: new Map(images.flat().sort(([a], [b]) => (a < b ? -1 : 1))),
-  };
+  const files = images.flat().sort(([a], [b]) => (a < b ? -1 : 1));
+  const byName = new Map(files);
+  if (byName.size !== files.length) {
+    throw new Error("two images of the content give files of the same name");
+  }
+  return { pages: [...pages].sort(), images: byName };
 }
 
 /** The files of the site that are no page and no image of the content. */

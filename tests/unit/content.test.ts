@@ -9,6 +9,7 @@ import {
   mkdtempSync,
   readFileSync,
   readdirSync,
+  renameSync,
   rmSync,
   writeFileSync,
 } from "node:fs";
@@ -1764,6 +1765,24 @@ test("image records are checked", () => {
   rmSync(join(root, "content/images/testus-statue.png"));
   assert.deepEqual(lines(loadContent(root)), [
     'content/images/testus-statue.yaml:3 file: the image file "testus-statue.png" is not next to its record',
+  ]);
+
+  // Two files that differ in the ending only would share their versions.
+  const renamed = copyOfSample();
+  renameSync(
+    join(renamed, "content/images/testus-statue.png"),
+    join(renamed, "content/images/other.png"),
+  );
+  const record = join(renamed, "content/images/testus-statue.yaml");
+  writeFileSync(
+    record,
+    swap(
+      "file: testus-statue.png\n",
+      "file: other.png\n",
+    )(readFileSync(record, "utf8")),
+  );
+  assert.deepEqual(lines(loadContent(renamed)), [
+    'content/images/testus-statue.yaml:3 file: the image file "other.png" must have the id as its name: "testus-statue" and the ending',
   ]);
 
   const origin = broken(

@@ -2,6 +2,7 @@
 // which names, and that a version is the whole picture in its own colours
 // with nothing else in the file.
 import assert from "node:assert/strict";
+import { createHash } from "node:crypto";
 import {
   mkdtempSync,
   readFileSync,
@@ -96,18 +97,17 @@ test("an image is served in the widths below its own, and never larger", () => {
   assert.deepEqual(widths(1200), [480, 960, 1200]);
   assert.deepEqual(widths(960), [480, 960]);
   assert.deepEqual(widths(500), [480, 500]);
+  assert.deepEqual(widths(480), [480]);
+  assert.deepEqual(widths(300), [300]);
   assert.deepEqual(servedFiles("testus-statue.jpeg", 700), [
     { name: "testus-statue.480.webp", width: 480, made: true },
     { name: "testus-statue.700.webp", width: 700, made: true },
   ]);
 });
 
-test("an SVG and a small image are served as they are", async () => {
+test("an SVG is served as it is", async () => {
   assert.deepEqual(servedFiles("a.svg", 5000), [
     { name: "a.svg", width: 5000, made: false },
-  ]);
-  assert.deepEqual(servedFiles("a.png", 480), [
-    { name: "a.png", width: 480, made: false },
   ]);
   const model = loadContent(FIXTURE);
   const lamp = model.images.get("testia-lamp");
@@ -192,12 +192,28 @@ test("the same file gives the same bytes, made anew or from the cache", async ()
   assert.deepEqual(await servedBytes(STATUE, file), fresh);
   assert.deepEqual(await cachedBytes(STATUE, file, cache), fresh);
   assert.equal(readdirSync(cache).length, 1);
-  // The second time the bytes come from the cache.
+  // The second time the bytes come from the cache: it is asked first, and an
+  // entry that carries its own digest is taken at its word.
   const [entry = ""] = readdirSync(cache);
-  writeFileSync(join(cache, entry), "from the cache");
-  assert.equal(
-    (await cachedBytes(STATUE, file, cache)).toString(),
-    "from the cache",
+  const path = join(cache, entry);
+  const other = Buffer.from("from the cache");
+  const digest = createHash("sha256").update(other).digest();
+  writeFileSync(path, Buffer.concat([digest, other]));
+  assert.deepEqual(await cachedBytes(STATUE, file, cache), other);
+  // A damaged entry is made again, and the cache is whole afterwards.
+  for (const damaged of ["", "short", Buffer.concat([digest, fresh])]) {
+    writeFileSync(path, damaged);
+    assert.deepEqual(await cachedBytes(STATUE, file, cache), fresh);
+    assert.ok(readFileSync(path).subarray(32).equals(fresh));
+  }
+});
+
+test("a picture too tall for the format is named, with the width", async () => {
+  const source = join(directory, "tall.png");
+  await picture(500, 17000).png().toFile(source);
+  await assert.rejects(
+    makeVersion(source, 500),
+    /tall\.png: the image cannot be made 500 px wide: /,
   );
 });
 
@@ -221,6 +237,6 @@ test("a file that is no image is named", async () => {
   writeFileSync(source, "not an image");
   await assert.rejects(
     makeVersion(source, 480),
-    /broken\.jpg: the image cannot be read: /,
+    /broken\.jpg: the image cannot be made 480 px wide: /,
   );
 });

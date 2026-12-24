@@ -731,6 +731,15 @@ export function checkImage(context: FileContext, image: LoadedImage): void {
       `unknown licence "${image.licence}" (${DATA_FILES.licences} has: ${listOf(lookup.licenceIds)})`,
     );
   }
+  // The build names its versions after the file: two records whose files
+  // differ in the ending only would get each other's picture.
+  if (image.file.slice(0, image.file.lastIndexOf(".")) !== image.id) {
+    add(
+      "rule",
+      ["file"],
+      `the image file "${image.file}" must have the id as its name: "${image.id}" and the ending`,
+    );
+  }
   if (image.fileSha256 === null) {
     add(
       "file",

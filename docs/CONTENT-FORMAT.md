@@ -485,7 +485,7 @@ A glossary entry belongs to no pantheon, so a reference in it always names the p
 
 ```yaml
 id: testus-statue
-file: testus-statue.png # an id and .jpg, .jpeg, .png, .webp, .avif or .svg
+file: testus-statue.png # the id and .jpg, .jpeg, .png, .webp, .avif or .svg
 title: # of the work
   en: Testus with his staff
   pl: Testus z laską
@@ -518,10 +518,10 @@ ai:
 | Stored image | What the site serves |
 |---|---|
 | wider than 1600 pixels | `<id>.480.webp`, `<id>.960.webp`, `<id>.1600.webp` |
-| 481 to 1600 pixels wide | the widths of that list below its own, and its own width: `testus-statue.png` of 1000 pixels gives `testus-statue.480.webp`, `testus-statue.960.webp`, `testus-statue.1000.webp` |
-| up to 480 pixels wide, or an SVG | the stored file, as it is |
+| up to 1600 pixels wide | the widths of that list below its own, and its own width: `testus-statue.png` of 1000 pixels gives `testus-statue.480.webp`, `testus-statue.960.webp`, `testus-statue.1000.webp` |
+| an SVG | the stored file, as it is |
 
-`<id>` is the name of the stored file without its ending. A version is the whole picture: nothing is cut, sharpened or enlarged. Its colours are converted to sRGB by the profile of the file, and everything else in the file (EXIF, texts, the profile) is left out. A file that is served as it is keeps what is in it.
+`<id>` is the id of the record, which is also the name of the stored file (the format check holds them together). A version is the whole picture: nothing is cut, sharpened or enlarged. Its colours are converted to sRGB by the profile of the file, and everything else in the file (EXIF, texts, the profile) is left out. An SVG keeps what is in it.
 
 `origin` and `institution` are needed unless the image is AI-generated; `ai` is needed when it is, and an error when it is not.
 
