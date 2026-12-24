@@ -24,9 +24,13 @@ claims:
         pages: [82]
         quotes:
           - text: "Does fire burn over Bifrost ? Har answered : The red which you see in the rainbow is burning fire."
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:3d8d1c51cf3bb633
   - id: g2
     text:
-      en: "[[norse/heimdall|Heimdall]] guards it against the giants."
+      en: "[[norse/heimdall|Heimdall]] guards it against the mountain giants."
     cites:
       - source: prose-edda
         work: gylfe
@@ -36,6 +40,11 @@ claims:
         quotes:
           - text: Heimdal is the name of one.
           - text: near Bifrost. He is the ward of the gods, and sits at the end of heaven, guarding the bridge against the mountain-giants.
+    check:
+      verdict: partly
+      note: 'The lines say "the mountain-giants", not the giants in general.'
+      date: 2026-12-24
+      fingerprint: sha256:c44d06f704a875c9
   - id: g3
     text:
       en: At [[glossary:ragnarok|Ragnarok]] it breaks to pieces when Surt, the ruler of the world of fire, and his followers ride over it.
@@ -44,10 +53,14 @@ claims:
         work: gylfe
         passage: "55"
         volume: prose-edda
-        pages: [150]
+        pages: [148, 150]
         quotes:
+          - text: "RAGNAROK. 55. Then said Ganglere: What tidings are to be told of"
+            page: 148
           - text: Surt rides first
+            page: 150
           - text: As they ride over Bifrost it breaks to pieces
+            page: 150
       - source: edition-notes
         work: poetic-edda
         passage: p. 73
@@ -56,3 +69,8 @@ claims:
         quotes:
           - text: "Surt: the ruler of the fire-world"
           - text: comes to attack the gods in the last battle
+    check:
+      verdict: partly
+      note: "The breaking of the bridge and Surt are carried, but neither the quotes nor the cited scan pages name Ragnarok. The name stands at the opening of chapter 55, on scan page 148."
+      date: 2026-12-24
+      fingerprint: sha256:a26ad5db939abff7

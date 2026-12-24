@@ -24,6 +24,10 @@ claims:
         quotes:
           - text: Heimdal is the name of one.
           - text: He has a trumpet called the Gjallarhorn, and when he blows it it can be heard in all the worlds.
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:8649f6a3cd133813
   - id: g2
     text:
       en: At [[glossary:ragnarok|Ragnarok]] he blows it with all his might and wakes the gods.
@@ -42,9 +46,13 @@ claims:
         pages: [294]
         quotes:
           - text: Ragnarok. The last day; the dissolution of the gods and the world
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:91c9b19900c717e9
   - id: g3
     text:
-      en: The *Prose Edda* also says that [[glossary:mimir|Mimir]] drinks from his well with the Gjallarhorn.
+      en: "The *Prose Edda* also says that [[glossary:mimir|Mimir]] drinks from his well with Gjallarhorn."
     cites:
       - source: prose-edda
         work: gylfe
@@ -53,3 +61,14 @@ claims:
         pages: [80]
         quotes:
           - text: The owner of the well hight Mimer. He is full of wisdom, for he drinks from the well with the Gjallar-horn.
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:d197d424f8222e7c
+    flags:
+      - note: 'The entry and the page of Heimdall use the name without an article; here it has one. Recommended: "The *Prose Edda* also says that [[glossary:mimir|Mimir]] drinks from his well with Gjallarhorn."'
+        by: checker
+        lang: en
+        date: 2026-12-24
+        status: resolved
+        answer: "Done as recommended (standing rule of the owner, 2026-12-24)."

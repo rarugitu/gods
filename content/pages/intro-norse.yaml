@@ -15,6 +15,14 @@ flags:
     date: 2026-12-24
     status: resolved
     answer: "The *Prose Edda* version alone, with the book named; the page of Odin tells both (standing rule of the owner, 2026-12-24)."
+  - note: >-
+      The heading "The gods and their two families" says more than its sentences: they call the Aesir a race and the
+      Vanir "another people", at war with the gods. Recommended: "The Aesir and the Vanir".
+    by: checker
+    lang: en
+    date: 2026-12-24
+    status: resolved
+    answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
 body:
   - type: heading
     text:
@@ -41,9 +49,13 @@ body:
             pages: [25]
             quotes:
               - text: "all the rest of extant Old Norse poetry, and these we group together as the Poetic Edda."
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:c0668b2c459106e3
       - id: begin-2
         text:
-          en: In the *Prose Edda*, a handbook for poets, [[odin|Odin]] and his brothers Vili and Ve kill the giant Ymir.
+          en: "In the *Prose Edda*, [[odin|Odin]] and his brothers Vili and Ve kill the giant Ymir."
         cites:
           - source: prose-edda
             work: gylfe
@@ -53,14 +65,17 @@ body:
             quotes:
               - text: "they had three sons, — the one hight Odin, the other Vile, and the third Ve."
               - text: "The sons of Bor slew the giant Ymer"
-          - source: edition-notes
-            work: poetic-edda
-            passage: p. xiii
-            volume: poetic-edda
-            pages: [23]
-            quotes:
-              - text: "This work, clearly a handbook for poets"
-              - text: "well known as the Prose Edda"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:bb09d5081a3b7f84
+        flags:
+          - note: '"a handbook for poets" is the judgement of Bellows, who is not named (guide, section 2, rule 5, and section 5). Recommended: leave the words out here, "In the *Prose Edda*, [[odin|Odin]] and his brothers Vili and Ve kill the giant Ymir.", and say it with his name in the last section, before books-2: "Bellows calls the *Prose Edda* a handbook for poets."'
+            by: checker
+            lang: en
+            date: 2026-12-24
+            status: resolved
+            answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
       - id: begin-3
         text:
           en: They make the earth from his body and the sky from his skull.
@@ -82,6 +97,10 @@ body:
               - text: "What was done then by the sons of Bor"
               - text: "They took the body of Ymer, carried it into the midst of Ginungagap and made of him the earth."
               - text: "They took his skull and made thereof the sky"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:2c970bb65948957c
       - id: begin-4
         text:
           en: From his eyebrows they build Midgard, a stronghold around the earth against the giants.
@@ -106,6 +125,10 @@ body:
                 page: 69
               - text: "against the attack of restless giants they built a burg within the sea and around the earth. For this purpose they used the giant Ymer's eyebrows, and they called the burg Midgard."
                 page: 70
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:1e7ddb90b156fa44
       - id: begin-5
         text:
           en: In the same book, the brothers find two trees by the sea and make of them the man Ask and the woman Embla.
@@ -125,6 +148,10 @@ body:
             quotes:
               - text: "As Bor's sons went along the sea-strand, they found two trees. These trees they took up and made men of them."
               - text: "the man they called Ask, and the woman Embla."
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:747896398675b239
       - id: begin-6
         text:
           en: All people descend from these two.
@@ -136,6 +163,10 @@ body:
             pages: [72]
             quotes:
               - text: "the man they called Ask, and the woman Embla. From them all mankind is descended"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:20ba7b2411dd30da
   - type: heading
     text:
       en: The worlds and the ash Yggdrasil
@@ -143,7 +174,7 @@ body:
     claims:
       - id: worlds-1
         text:
-          en: A wise-woman in the *Poetic Edda* speaks of nine worlds in a tree, the ash [[glossary:yggdrasil|Yggdrasil]].
+          en: "A wise-woman in the *Poetic Edda* speaks of nine worlds in a tree."
         cites:
           - source: poetic-edda
             work: voluspo
@@ -159,10 +190,20 @@ body:
             pages: [43]
             quotes:
               - text: "In stanza 1 the Volva, or wise-woman, called upon by Othin, answers him"
-              - text: "The tree : the world-ash Yggdrasil"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:bc8f004b38c3bcbb
+        flags:
+          - note: 'That the tree is the ash Yggdrasil is the explanation of Bellows, who is named only in the next sentence and for something else; the pages of Odin and Heimdall name the editor for it. Recommended: "A wise-woman in the *Poetic Edda* speaks of nine worlds in a tree.", and in worlds-2 "Bellows, the translator, explains the tree as the ash [[glossary:yggdrasil|Yggdrasil]] and names worlds of gods, elves, people, giants, fire and the dead."'
+            by: checker
+            lang: en
+            date: 2026-12-24
+            status: resolved
+            answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
       - id: worlds-2
         text:
-          en: Bellows, the translator of the poems, names among them the worlds of gods, elves, people, giants, fire and the dead.
+          en: "Bellows, the translator, explains the tree as the ash [[glossary:yggdrasil|Yggdrasil]] and names worlds of gods, elves, people, giants, fire and the dead."
         cites:
           - source: edition-notes
             work: poetic-edda
@@ -170,9 +211,14 @@ body:
             volume: poetic-edda
             pages: [43]
             quotes:
+              - text: "The tree : the world-ash Yggdrasil"
               - text: "Nine worlds : the worlds of the gods (Asgarth), of the Wanes (Vanaheim, cf. stanza 21 and note), of the elves"
               - text: "of men (Mithgarth), of the giants (Jotunheim), of fire"
               - text: "of the dead (Niflheim)"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:abcb9a3c74bbc14a
       - id: worlds-3
         text:
           en: The branches of the ash spread over the whole world and reach above heaven.
@@ -185,6 +231,10 @@ body:
             quotes:
               - text: "by the ash Ygdrasil."
               - text: "This ash is the best and greatest of all trees ; its branches spread over all the world, and reach up above heaven."
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:2672aa66b0a83df0
       - id: worlds-4
         text:
           en: The gods live in [[glossary:asgard|Asgard]], their stronghold in the middle of the world.
@@ -197,6 +247,10 @@ body:
             quotes:
               - text: "in the middle of the world a burg, which is called Asgard"
               - text: "There dwelt the gods and their race"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:e5b8b4d470fbbdfe
       - id: worlds-5
         text:
           en: They have made a bridge from earth to heaven, the rainbow [[glossary:bifrost|Bifrost]].
@@ -209,6 +263,10 @@ body:
             quotes:
               - text: "the gods made a bridge from earth to heaven, which is called Bifrost ?"
               - text: "It may be that you call it the rainbow."
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:592c42e3898655ac
       - id: worlds-6
         text:
           en: "[[heimdall|Heimdall]], their watchman, guards it against the giants."
@@ -221,9 +279,21 @@ body:
             quotes:
               - text: "Heimdal is the name of one."
               - text: "near Bifrost. He is the ward of the gods, and sits at the end of heaven, guarding the bridge against the mountain-giants."
+          - source: edition-notes
+            work: poetic-edda
+            passage: "p. 90"
+            volume: poetic-edda
+            pages: [130]
+            quotes:
+              - text: "keeps watch against the coming of the giants."
+        check:
+          verdict: partly
+          note: 'The lines say "the mountain-giants", not the giants in general. The note of Bellows on Grimnismol 13 (printed page 90, scan page 130) has "the giants" and is not cited here.'
+          date: 2026-12-24
+          fingerprint: sha256:382266c60fd1d796
   - type: heading
     text:
-      en: The gods and their two families
+      en: The Aesir and the Vanir
   - type: paragraph
     claims:
       - id: gods-1
@@ -239,6 +309,10 @@ body:
               - text: "Odin seated himself there in the high-seat"
               - text: "His wife hight Frigg, and she was the daughter of Fjorgvin, and from their offspring are de- scended the race that we call asas, who inhab- ited Asgard"
               - text: "all that race are known to be gods."
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:828662f9c3a76a5b
       - id: gods-2
         text:
           en: Odin's son [[thor|Thor]] is the strongest of all gods and men.
@@ -258,6 +332,10 @@ body:
             quotes:
               - text: "Thor is the foremost of them."
               - text: "He is the strongest of all gods and men"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:b18c2a03c6375a97
       - id: gods-3
         text:
           en: "[[baldr|Baldr]], the son of Odin and Frigg, is the best of the gods."
@@ -276,6 +354,10 @@ body:
             pages: [54]
             quotes:
               - text: "The death of Baldr, the son of Othin and Frigg"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:d9ea909a79702683
       - id: gods-4
         text:
           en: "[[tyr|Tyr]] has power over victory in war."
@@ -288,6 +370,10 @@ body:
             quotes:
               - text: "There is yet an asa, whose name is Tyr."
               - text: "He sways victory in war, wherefore warriors should call on him."
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:2b12fdc29de7e732
       - id: gods-5
         text:
           en: "[[idun|Idun]], the wife of [[bragi|Bragi]], the god of poetry, keeps the apples that make ageing gods young again."
@@ -310,6 +396,10 @@ body:
             quotes:
               - text: "Bragi: the god of poetry."
               - text: "His wife is Ithun, goddess of youth."
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:96a6eb07ab8e7ea9
   - type: paragraph
     claims:
       - id: vanir-1
@@ -335,6 +425,10 @@ body:
             pages: [168]
             quotes:
               - text: "the gods had a war with the people that are called vans."
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:b6f0f52c88008c0a
       - id: vanir-2
         text:
           en: The Vanir give the gods [[njord|Njord]], who calms the sea, as a hostage.
@@ -356,6 +450,10 @@ body:
               - text: "he who is called Njord."
               - text: "He rules the course of the wind and checks the fury of the sea and of fire."
               - text: "gave him as a hostage to the gods"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:d4a779d64b6508df
       - id: vanir-3
         text:
           en: His children are [[freyr|Freyr]], who rules over rain and sunshine, and [[freyja|Freyja]], the most famous of the goddesses.
@@ -374,9 +472,13 @@ body:
                 page: 94
               - text: "Freyja is the most famous of the goddesses."
                 page: 94
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:a3b709698ed24807
       - id: vanir-4
         text:
-          en: His wife [[skadi|Skadi]], a giant's daughter, hunts in the mountains on skis.
+          en: "Njord's wife [[skadi|Skadi]], a giant's daughter, hunts in the mountains on skis."
         cites:
           - source: prose-edda
             work: gylfe
@@ -388,6 +490,17 @@ body:
                 page: 92
               - text: "Then went Skade up on the mountain, and -dwelt in Thrymheim. She often goes on skees (snow-shoes), with her bow, and shoots wild beasts."
                 page: 93
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:1f006756c1e0ba04
+        flags:
+          - note: '"His wife" can be the wife of Freyr, who is named just before. Recommended: "Njord''s wife [[skadi|Skadi]], a giant''s daughter, hunts in the mountains on skis."'
+            by: checker
+            lang: en
+            date: 2026-12-24
+            status: resolved
+            answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
   - type: heading
     text:
       en: Loki, the giants and the dead
@@ -406,6 +519,10 @@ body:
               - text: "There is yet one who is numbered among the asas"
               - text: "His name is Loke, or Lopt."
               - text: "His father is the giant Farbaute"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:12001e02c783ae06
       - id: loki-2
         text:
           en: With the giantess Angrboda he has three children, the wolf [[glossary:fenrir|Fenrir]], the [[glossary:midgard-serpent|Midgard serpent]] and [[hel|Hel]].
@@ -425,6 +542,10 @@ body:
             quotes:
               - text: "Loke had yet more children."
               - text: "A giantess in Jotunheim, hight Angerboda. With her he be- gat three children. The first was the Fenris-wolf ; the second, Jormungand, that is, the Midgard- serpent, and the third, Hel."
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:cb4d63b97eb599b6
       - id: loki-3
         text:
           en: The gods know prophecies that great misfortune will come from these three.
@@ -437,6 +558,10 @@ body:
             quotes:
               - text: "The first was the Fenris-wolf ; the second, Jormungand, that is, the Midgard- serpent, and the third, Hel. When the gods knew that these three children"
               - text: "were aware of the prophecies that much woe and misfortune would thence come to"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:9f759ec6182a398e
       - id: loki-4
         text:
           en: Odin throws the serpent into the sea around all lands.
@@ -455,6 +580,10 @@ body:
             pages: [100]
             quotes:
               - text: "Alfather sent some of the gods to take the children and bring them to him. When they came to him he threw the ser- pent into the deep sea which surrounds all lands."
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:51d9fd2a0c288c0c
       - id: loki-5
         text:
           en: The gods bind Fenrir, who bites off Tyr's hand.
@@ -473,6 +602,10 @@ body:
             pages: [95]
             quotes:
               - text: "when the asas induced the wolf Fenrer to let himself be bound"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:244b55e276e5393b
       - id: loki-6
         text:
           en: Loki causes the death of Baldr, and he too lies bound until [[glossary:ragnarok|Ragnarok]], the end of the world.
@@ -496,6 +629,10 @@ body:
                 page: 147
               - text: "over the earth and burns up all the world"
                 page: 151
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:21fbad11cf0947ca
   - type: paragraph
     claims:
       - id: dead-1
@@ -518,6 +655,10 @@ body:
               - text: "Alfather sent some of the gods to take the children"
               - text: "Hel he cast into Nillheim"
               - text: "she should appoint abodes to them that are sent to her, namely, those who die from sickness or old age."
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:4478b0cb751f04c1
       - id: dead-2
         text:
           en: For his own hall, [[glossary:valhalla|Valhalla]], he chooses men who have fallen in battle.
@@ -530,6 +671,10 @@ body:
             quotes:
               - text: "Stands Valhall stretching wide; And there does Othin each day choose The men who have fallen in fight."
               - text: "Easy is it to know for him who to Othin Comes and beholds the hall"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:19bf6e787ea317a8
       - id: dead-3
         text:
           en: The [[glossary:valkyries|Valkyries]], whom he sends to every battle, choose who is to die.
@@ -541,6 +686,10 @@ body:
             pages: [108]
             quotes:
               - text: "These are called valkyries. Odin sends them to all battles, where they choose those who are to be slain"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:74f16365a28d0b85
   - type: heading
     text:
       en: Ragnarok and the new earth
@@ -564,6 +713,10 @@ body:
                 page: 150
               - text: "The asas and the einherjes arm themselves and speed forth to the battle-field."
                 page: 150
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:41593fdfb0185352
       - id: end-2
         text:
           en: Heimdall wakes the gods with his horn, [[glossary:gjallarhorn|Gjallarhorn]].
@@ -575,6 +728,10 @@ body:
             pages: [150]
             quotes:
               - text: "Heim- dal stands up, blows with all his might in the Gjallar-horn and awakens all the gods"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:d021ea68fb244677
       - id: end-3
         text:
           en: The wolf swallows Odin, but Odin's son Vidar kills it.
@@ -598,6 +755,10 @@ body:
                 page: 151
               - text: "Thus the wolf perishes."
                 page: 151
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:ff6b2f2a49c6db35
       - id: end-4
         text:
           en: Thor kills the Midgard serpent, walks nine steps and falls dead from its venom.
@@ -616,6 +777,10 @@ body:
             pages: [151]
             quotes:
               - text: "Thor gets great renown by slaying the Midgard- serpent, but retreats only nine paces when he falls to the earth dead, poisoned by the venom that the serpent blows on him."
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:bc0f8d619a57cd2f
       - id: end-5
         text:
           en: Then the giant Surt burns up the whole world.
@@ -635,6 +800,10 @@ body:
             pages: [61]
             quotes:
               - text: "Surt is the giant who rules the fire-world"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:b0811a8f677a23c1
       - id: end-6
         text:
           en: Afterwards the earth rises again from the sea, all green.
@@ -666,6 +835,10 @@ body:
             quotes:
               - text: "Widzisz jak ziemia na nowo się z morza podnosi."
                 fromImage: true
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:ac501fa1ff3fffd1
       - id: end-7
         text:
           en: Some gods live on, and Baldr comes back from the realm of Hel.
@@ -688,6 +861,10 @@ body:
             quotes:
               - text: "Vidar and Vale live."
               - text: "Then come Balder and Hoder from Hel."
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:bb9f47e3b9a8b15f
   - type: heading
     text:
       en: The books that tell it
@@ -705,9 +882,25 @@ body:
             quotes:
               - text: "it is altogether likely that most of the poems dealing with the Norse gods antedate the year 1000."
               - text: "the collection of thirty-four poems which we now know as the Poetic or Elder Edda"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:8eb971272c763fb6
+      - id: books-1b
+        text:
+          en: "Bellows calls the *Prose Edda* a handbook for poets."
+        cites:
+          - source: edition-notes
+            work: poetic-edda
+            passage: p. xiii
+            volume: poetic-edda
+            pages: [23]
+            quotes:
+              - text: "This work, clearly a handbook for poets"
+              - text: "well known as the Prose Edda"
       - id: books-2
         text:
-          en: Anderson, the translator of the *Prose Edda*, credits its most important part to Snorri Sturluson, an Icelander who died in 1241.
+          en: "Anderson, its translator, credits the most important part to Snorri Sturluson, an Icelander who died in 1241."
         cites:
           - source: edition-notes
             work: prose-edda
@@ -726,9 +919,13 @@ body:
             pages: [34]
             quotes:
               - text: "The most im- portant portion is written, or perhaps better, com- piled, by Snorre Sturleson"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:4e89d259375c66b7
       - id: books-3
         text:
-          en: Snorri's *Heimskringla* is a history of the kings of Norway.
+          en: "Snorri's *Heimskringla*, says Anderson, is a history of the kings of Norway."
         cites:
           - source: edition-notes
             work: prose-edda
@@ -738,6 +935,17 @@ body:
             quotes:
               - text: "Snorre was Iceland's most distinguished skald and sagaman."
               - text: "His Heimskringla, embracing an elaborate history of the kings of Norway"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:d63d15da537bbf86
+        flags:
+          - note: 'The sentence rests on Anderson alone, who is not named (guide, section 5, rule 3). Recommended: "Snorri''s *Heimskringla*, says Anderson, is a history of the kings of Norway."'
+            by: checker
+            lang: en
+            date: 2026-12-24
+            status: resolved
+            answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
       - id: books-4
         text:
           en: There Odin is a chief in Asia, who comes north and teaches others magic arts.
@@ -763,6 +971,10 @@ body:
                 page: 245
               - text: "him all the others learned their magic arts"
                 page: 245
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:d8440a2f57b95287
       - id: books-5
         text:
           en: After his death, first Njord and then Freyr rule the Swedes.
@@ -779,6 +991,10 @@ body:
                 page: 248
               - text: "Freyr took the kingdom after Niort, and was called"
                 page: 249
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:74d285108a3b94dd
       - id: books-6
         text:
           en: Saxo, a historian of the Middle Ages, calls Thor and Odin in his *Danish History* men skilled in sorcery who claimed to be gods.
@@ -797,3 +1013,7 @@ body:
             pages: [17]
             quotes:
               - text: "one of the notable historians of the Middle Ages"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:d42d9961fc4ccacf

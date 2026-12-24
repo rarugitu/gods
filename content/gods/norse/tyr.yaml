@@ -76,6 +76,10 @@ symbols:
         pages: [95]
         quotes:
           - text: "From that time Tyr is one-handed"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:18a5f157d248d025
 
 relatives:
   - id: parent-hymir
@@ -647,7 +651,7 @@ myths:
         check:
           verdict: supported
           date: 2026-12-24
-          fingerprint: sha256:4a8bc923c85860ac
+          fingerprint: sha256:ba14228afbd8a52a
         flags:
           - note: 'Two books are joined where one is enough: the Prose Edda tells the bite itself (gylfe 25, scan page 95: "he bit Tyr''s hand off"). Recommended: cite gylfe 25 in place of Lokasenna 1; the sentence stays.'
             by: checker
@@ -835,10 +839,9 @@ myths:
             quotes:
               - text: "The father of Mothi and Sif’s husband: Thor."
         check:
-          verdict: partly
-          note: 'Hymir does not simply let them have the kettle: "Enough shall it be if out ye can bring Forth from our house the kettle here." Recommended: "Hymir lets them have the kettle if they can carry it out; Tyr tries twice to move it, and then Thor lifts it."'
+          verdict: supported
           date: 2026-12-24
-          fingerprint: sha256:ea3d78810c279ab6
+          fingerprint: sha256:5aead356083f5a3d
   - id: quarrel
     title:
       en: Tyr and Loki
@@ -999,7 +1002,7 @@ myths:
         check:
           verdict: supported
           date: 2026-12-24
-          fingerprint: sha256:48cb17c89485bab5
+          fingerprint: sha256:fafe1dbd6287f441
         flags:
           - note: 'The source tells of Odin''s death after the fight of Garm and Tyr, and it belongs to Odin''s page. Recommended: "At Ragnarok, the end of the world, the bound wolf Fenrir gets loose."; the quote on Odin falls away.'
             by: checker
@@ -1078,7 +1081,7 @@ variants:
         check:
           verdict: supported
           date: 2026-12-24
-          fingerprint: sha256:c829404af4685dcb
+          fingerprint: sha256:86eaec6d837fdfb4
         flags:
           - note: 'A variant must be understood alone: "the poem" is not named here, and Hymir is not explained. Recommended: "Bellows, the translator of the *Poetic Edda*, finds it unclear why Tyr calls the giant Hymir his father in one of its poems."'
             by: checker

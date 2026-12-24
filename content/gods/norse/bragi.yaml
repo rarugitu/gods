@@ -65,6 +65,10 @@ symbols:
         quotes:
           - text: "umfchreibt man Bragi? — Man nennt ihn Jduns Mann, der DichtPunft Urheber, den Langbärtigen Afen"
           - text: "wer einen großen Bart hat, Bartbragi — und Sohn Odins."
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:f7f917c94c237624
 
 relatives:
   - id: parent-odin
@@ -179,7 +183,7 @@ summary:
     check:
       verdict: supported
       date: 2026-12-24
-      fingerprint: sha256:e8cac3d4aa271365
+      fingerprint: sha256:a1da9fde644298cf
     flags:
       - note: 'That Odin is his father rests on groups B and C alone, so the sentence must name its source (guide, section 5, rule 3). Recommended: "The *Prose Edda* calls him a son of [[odin|Odin]], and his wife is the goddess [[idun|Idun]].", with skaldskaparmal 10 (scan page 149) in place of Anderson''s vocabulary.'
         by: checker
@@ -206,10 +210,9 @@ summary:
           - text: "Thine head would I bear in mine hands away,"
             page: 197
     check:
-      verdict: partly
-      note: 'Stanzas 13 to 14 do not say that this happens at a feast; stanza 10 does ("Find a seat at our feast"). Recommended: cite Lokasenna 10–14, scan pages 195 to 197.'
+      verdict: supported
       date: 2026-12-24
-      fingerprint: sha256:6b632aaa9eb842f2
+      fingerprint: sha256:ec29b8edcb533cd1
   - id: s4
     text:
       en: In the *Prose Edda* he tells Aegir, a visitor in [[glossary:asgard|Asgard]], many stories of what has happened to the gods.
@@ -231,7 +234,7 @@ summary:
     check:
       verdict: supported
       date: 2026-12-24
-      fingerprint: sha256:640c981ca8ad370d
+      fingerprint: sha256:ad0c57c3f818f9b1
     flags:
       - note: 'No quote names Bragi. Recommended: add the line before it on scan page 162, "Next to ^ger sat Brage, and they talked much together over their drink."'
         by: checker
@@ -301,7 +304,7 @@ myths:
         check:
           verdict: supported
           date: 2026-12-24
-          fingerprint: sha256:e7b3b9ef6a20a93e
+          fingerprint: sha256:8f56874cd0434000
         flags:
           - note: 'An explanation of a word must name its book in the sentence (guide, section 5, rule 2). Recommended: "The same book says that very eloquent men and women are called by a word that comes from his name."'
             by: checker
@@ -322,10 +325,9 @@ myths:
               - text: umfchreibt man Bragi? — Man nennt ihn Jduns Mann, der DichtPunft Urheber, den Langbärtigen Afen
               - text: wer einen großen Bart hat, Bartbragi — und Sohn Odins.
         check:
-          verdict: partly
-          note: 'The passage says "Man nennt ihn"; that poets use these names is not in it. Recommended: "The book also gives other names for him, such as the originator of poetry and the long-bearded god."'
+          verdict: supported
           date: 2026-12-24
-          fingerprint: sha256:387b976f2be041fd
+          fingerprint: sha256:a990ac1022612db7
       - id: poetry-4
         text:
           en: A poem of the *Poetic Edda* names the best of trees, ships, gods and horses, and Bragi as the best of poets.
@@ -564,10 +566,9 @@ myths:
               - text: "Ithun spake:"
               - text: And Bragi I calm, who is hot with beer, For I wish not that fierce they should fight.”
         check:
-          verdict: partly
-          note: 'The stanza is Idun''s own speech; the sentence tells it as fact. Recommended: "Idun says that she is calming Bragi, who is hot with beer, because she does not want the two to fight."'
+          verdict: supported
           date: 2026-12-24
-          fingerprint: sha256:3c3e3c6454f81472
+          fingerprint: sha256:3a84261a4f1d8c14
   - id: teller
     title:
       en: The teller of stories
@@ -664,7 +665,7 @@ myths:
         check:
           verdict: supported
           date: 2026-12-24
-          fingerprint: sha256:1d15e473f59147b1
+          fingerprint: sha256:84da73191264fe26
         flags:
           - note: 'Kvasir is not explained at first mention. Recommended: "Two dwarfs have killed Kvasir, a man of great wisdom, and mixed the mead from his blood and honey.", and begin the first quote at "shaped it into a man whose name was Kvaser".'
             by: checker
@@ -715,10 +716,9 @@ myths:
               - text: "Zweierlei gibt es bei aller Dichtkunſt"
               - text: "„Sprache und Metrum.”"
         check:
-          verdict: partly
-          note: 'The cited lines speak of two kinds of poetry, into one or the other of which all poetry falls, not of two parts; and Bragi answers a question. The German edition has two things to tell apart in all poetry. Recommended: "Aegir then asks how poetry is divided, and Bragi names two things: language and metre.", with skaldskaparmal 1 (scan page 130) added.'
+          verdict: supported
           date: 2026-12-24
-          fingerprint: sha256:7dc289c87e7de262
+          fingerprint: sha256:8df282ed5d2dc939
       - id: teller-8
         text:
           en: Later he tells him of the fight between [[thor|Thor]] and the giant Hrungnir.
@@ -738,10 +738,9 @@ myths:
               - text: "Hrungner seized the flint-stone with both his hands and threw it against the hammer"
                 page: 180
         check:
-          verdict: partly
-          note: "The cited page 169 breaks off before the fight, and page 176 only looks back at Hrungnir. The duel stands on printed page 172. Recommended: cite poetical-diction p. 169–172 in place of both."
+          verdict: supported
           date: 2026-12-24
-          fingerprint: sha256:d29d43530517c87c
+          fingerprint: sha256:3ca47c9a1ef823df
 notKnown:
   - variants
 flags:

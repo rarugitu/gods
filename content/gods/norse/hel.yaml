@@ -32,6 +32,10 @@ domains:
         pages: [236]
         quotes:
           - text: dwelling of Hel, goddess of the dead.
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:9eec74fd827572bd
   - domain: underworld
     cites:
       - source: edition-notes
@@ -41,6 +45,10 @@ domains:
         pages: [112]
         quotes:
           - text: Der Name Hel bezeichnet einerfeits die Unterweltsgättin, anderfeits die Unterwelt
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:b819d221009fd342
 relatives:
   - id: parent-loki
     kind: parent
@@ -56,6 +64,10 @@ relatives:
         quotes:
           - text: Loke had yet more children.
           - text: With her he be- gat three children. The first was the Fenris-wolf ; the second, Jormungand, that is, the Midgard- serpent, and the third, Hel.
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:3825847b4bdb0938
   - id: parent-angrboda
     kind: parent
     name:
@@ -68,6 +80,10 @@ relatives:
         pages: [99]
         quotes:
           - text: A giantess in Jotunheim, hight Angerboda. With her he be- gat three children. The first was the Fenris-wolf ; the second, Jormungand, that is, the Midgard- serpent, and the third, Hel.
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:193d1df0c97b123e
   - id: sibling-fenrir
     kind: sibling
     name:
@@ -81,6 +97,10 @@ relatives:
         pages: [99]
         quotes:
           - text: The first was the Fenris-wolf ; the second, Jormungand, that is, the Midgard- serpent, and the third, Hel.
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:d43dae87ea10f750
   - id: sibling-midgard-serpent
     kind: sibling
     name:
@@ -94,6 +114,10 @@ relatives:
         pages: [99]
         quotes:
           - text: The first was the Fenris-wolf ; the second, Jormungand, that is, the Midgard- serpent, and the third, Hel.
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:58f7722f931cb56f
 summary:
   - id: s1
     text:
@@ -114,6 +138,10 @@ summary:
         pages: [236]
         quotes:
           - text: dwelling of Hel, goddess of the dead.
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:54cbc17f133136b1
   - id: s2
     text:
       en: She is a daughter of [[loki|Loki]] and the giantess Angrboda.
@@ -133,6 +161,10 @@ summary:
         pages: [289]
         quotes:
           - text: The goddess of death; daughter of Loke.
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:9a5901b885c9268a
   - id: s3
     text:
       en: "[[odin|Odin]] casts her into Niflheim, where she gives homes to those who die of sickness or old age."
@@ -153,18 +185,14 @@ summary:
           - text: Alfather sent some of the gods to take the children
           - text: Hel he cast into Nillheim
           - text: she should appoint abodes to them that are sent to her, namely, those who die from sickness or old age.
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:99838fe0d0a117ec
   - id: s4
     text:
-      en: The world of the dead, where she rules, is called Hel too.
+      en: "The underworld is called Hel too, as Neckel, the translator of the German edition of the *Prose Edda*, explains."
     cites:
-      - source: edition-notes
-        work: poetic-edda
-        passage: p. 196
-        volume: poetic-edda
-        pages: [236]
-        quotes:
-          - text: "Hel: offspring of Loki and the giantess Angrbotha"
-          - text: She ruled the world of the unhappy dead
       - source: edition-notes
         work: juengere-edda
         passage: p. 105
@@ -172,9 +200,20 @@ summary:
         pages: [112]
         quotes:
           - text: Der Name Hel bezeichnet einerfeits die Unterweltsgättin, anderfeits die Unterwelt
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:7bd83d8a9661fa57
+    flags:
+      - note: 'The sentence rests on two editors only and says what a name means, so it has to name its source (guide, section 5, rules 2 and 3). Recommended: "The underworld is called Hel too, as Neckel, the translator of the German edition of the *Prose Edda*, explains.", with the note of Neckel alone; and "the German edition of the *Prose Edda*" in realm-1 as well, as other pages say.'
+        by: checker
+        lang: en
+        date: 2026-12-24
+        status: resolved
+        answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
   - id: s5
     text:
-      en: She will let the dead [[baldr|Baldr]] go if all things weep for him; one giantess refuses, and he must stay.
+      en: "She will let the dead god [[baldr|Baldr]] go if all things weep for him; one giantess refuses, and he must stay."
     cites:
       - source: prose-edda
         work: gylfe
@@ -192,6 +231,17 @@ summary:
             page: 144
           - text: Let Hel keep what she has!
             page: 144
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:625c639f0667d2bf
+    flags:
+      - note: 'Nobody has said who Baldr is. Recommended: "She will let the dead god [[baldr|Baldr]] go if all things weep for him; one giantess refuses, and he must stay." The cited lines carry it: he "shall go back to the asas".'
+        by: checker
+        lang: en
+        date: 2026-12-24
+        status: resolved
+        answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
 myths:
   - id: origin
     title:
@@ -209,6 +259,10 @@ myths:
             quotes:
               - text: Loke had yet more children.
               - text: A giantess in Jotunheim, hight Angerboda. With her he be- gat three children. The first was the Fenris-wolf ; the second, Jormungand, that is, the Midgard- serpent, and the third, Hel.
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:e24c485e3b7393d4
       - id: origin-2
         text:
           en: The gods know prophecies that great misfortune will come to them from these three.
@@ -221,6 +275,10 @@ myths:
             quotes:
               - text: When the gods knew that these three children
               - text: were aware of the prophecies that much woe and misfortune would thence come to
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:6c6a56e2b8ba923f
       - id: origin-3
         text:
           en: Odin has the children brought to him.
@@ -239,6 +297,10 @@ myths:
             pages: [100]
             quotes:
               - text: Alfather sent some of the gods to take the children and bring them to him.
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:9c59233fd950de09
       - id: origin-4
         text:
           en: He casts Hel into Niflheim, a world that is older than the earth.
@@ -258,6 +320,10 @@ myths:
             quotes:
               - text: Alfather sent some of the gods to take the children
               - text: Hel he cast into Nillheim
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:a8529d9580a3e812
       - id: origin-5
         text:
           en: He gives her power over nine worlds.
@@ -270,6 +336,10 @@ myths:
             quotes:
               - text: Alfather sent some of the gods to take the children
               - text: Hel he cast into Nillheim, and gave her power over nine worlds
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:5f0469aea628cc09
       - id: origin-6
         text:
           en: She is to give homes to all who are sent to her, those who die of sickness or old age.
@@ -282,6 +352,10 @@ myths:
             quotes:
               - text: Hel he cast into Nillheim
               - text: she should appoint abodes to them that are sent to her, namely, those who die from sickness or old age.
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:dc0772b05e8c7820
   - id: hall
     title:
       en: Her hall and her looks
@@ -298,6 +372,10 @@ myths:
             quotes:
               - text: Hel he cast into Nillheim
               - text: She has there a great mansion, and the walls around it are of strange height, and the gates are huge.
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:1931e458571179f5
       - id: hall-2
         text:
           en: Her hall is called Eljudnir, and her knife is called Starvation.
@@ -310,6 +388,10 @@ myths:
             quotes:
               - text: Hel he cast into Nillheim
               - text: Eljudner is the name of her hall. Her table hight famine ; her knife, starva- tion.
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:3310dde104865c3d
       - id: hall-3
         text:
           en: Her servants, a man and a maid, are Ganglati and Ganglot.
@@ -322,6 +404,10 @@ myths:
             quotes:
               - text: Hel he cast into Nillheim
               - text: Her man-servant's name is Ganglate ; her maid-servant's, Ganglot.
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:090a9831be3a0580
       - id: hall-4
         text:
           en: Anderson, the translator of the *Prose Edda*, explains that both names mean sloth.
@@ -334,6 +420,10 @@ myths:
             quotes:
               - text: these words mean sloth.
               - text: Her man-servant's name is Ganglate ; her maid-servant's, Ganglot.
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:ad615eddf45bcdfb
       - id: hall-5
         text:
           en: One half of Hel is blue and the other half has the colour of flesh, so she is easy to recognise.
@@ -357,6 +447,10 @@ myths:
             quotes:
               - text: Ciało jéj w połowie granatowego, w połowie ludzkiego koloru, wejrzenie przerażające.
                 fromImage: true
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:cbb4df116c9db97d
       - id: hall-6
         text:
           en: She has a grim look.
@@ -369,13 +463,17 @@ myths:
             quotes:
               - text: Hel he cast into Nillheim
               - text: Her looks are very stern and grim.
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:a490a11e2aa66be8
   - id: realm
     title:
       en: The world of the dead
     claims:
       - id: realm-1
         text:
-          en: Neckel, the translator of the German *Prose Edda*, explains that the name Hel means both the goddess and the underworld.
+          en: "Neckel, the translator of the German edition of the *Prose Edda*, explains that the name Hel means both the goddess and the underworld."
         cites:
           - source: edition-notes
             work: juengere-edda
@@ -384,6 +482,10 @@ myths:
             pages: [112]
             quotes:
               - text: Der Name Hel bezeichnet einerfeits die Unterweltsgättin, anderfeits die Unterwelt
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:fbad295f7d556615
       - id: realm-2
         text:
           en: On the way to this underworld, a bridge covered with shining gold leads over the river Gjoll.
@@ -403,9 +505,13 @@ myths:
             pages: [287]
             quotes:
               - text: Gjallar-bridge. The bridge across the river Gjol, near Helheim.
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:f0da852b9f9dada4
       - id: realm-3
         text:
-          en: The maiden Modgud guards the bridge, and she says that the way to Hel leads down and to the north.
+          en: "The maiden Modgud guards the bridge, and she says that the way there leads down and to the north."
         cites:
           - source: prose-edda
             work: gylfe
@@ -415,6 +521,17 @@ myths:
             quotes:
               - text: Modgud is the name of the may who guards the bridge.
               - text: "adding: But downward and northward lies the way to Hel."
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:e1e685813233a7cc
+        flags:
+          - note: '"the way to Hel" can be the goddess or the place. Recommended: "The maiden Modgud guards the bridge, and she says that the way there leads down and to the north."'
+            by: checker
+            lang: en
+            date: 2026-12-24
+            status: resolved
+            answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
       - id: realm-4
         text:
           en: In the *Poetic Edda*, Hel lives beneath one of the three roots of the ash [[glossary:yggdrasil|Yggdrasil]].
@@ -426,9 +543,13 @@ myths:
             pages: [137]
             quotes:
               - text: Three roots there are that three ways run ’Neath the ash-tree Yggdrasil; ’Neath the first lives Hel
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:a6e64ee8f9723fae
       - id: realm-5
         text:
-          en: When Odin rides to her house in that book, a hound from her world howls at him.
+          en: "In the same book, Odin rides to her house and meets a hound that howls at him."
         cites:
           - source: poetic-edda
             work: baldrs-draumar
@@ -439,6 +560,11 @@ myths:
               - text: Then Othin rose, the enchanter old
               - text: And the hound he met that came from hell.
               - text: At the father of magic he howled from afar; Forward rode Othin, the earth resounded Till the house so high of Hel he reached.
+        check:
+          verdict: partly
+          note: 'The poem says that the hound "came from hell", with a small letter, and does not say that this is the world of the goddess. The house, the ride and the howling are carried.'
+          date: 2026-12-24
+          fingerprint: sha256:80e227d740581629
   - id: baldr-in-hel
     title:
       en: Baldr in her hall
@@ -459,6 +585,10 @@ myths:
                 page: 143
               - text: Thereupon Hermod proceeded to the hall and alighted from his steed. He went in, and saw there sitting on the foremost seat his brother Balder.
                 page: 143
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:88b6fe7da423c049
       - id: baldr-2
         text:
           en: His brother Hermod comes and asks Hel to let Baldr ride home with him.
@@ -470,6 +600,10 @@ myths:
             pages: [143]
             quotes:
               - text: saw there sitting on the foremost seat his brother Balder. He tarried there over night. In the morning he asked Hel whether Balder might ride home with him
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:16d755e667867dac
       - id: baldr-3
         text:
           en: Hel answers that it must be tried whether Baldr is loved as much as people say.
@@ -484,6 +618,10 @@ myths:
                 page: 143
               - text: much beloved as was said.
                 page: 144
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:3e9db4cc4c08f498
       - id: baldr-4
         text:
           en: He may go if all things, living and dead, weep for him; if anything refuses, he must stay with her.
@@ -498,6 +636,10 @@ myths:
                 page: 143
               - text: If all things, said she, both quick and dead, will weep for him, then he shall go back to the asas, but if anything re- fuses to shed tears, then he shall remain with Hel.
                 page: 144
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:b1c14bdd07a151db
       - id: baldr-5
         text:
           en: All things weep, but the giantess Thok refuses, and so Baldr has to stay with Hel.
@@ -514,13 +656,17 @@ myths:
               - text: Let Hel keep what she has!
                 shown:
                   en: {}
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:3d835b58fc8d0625
   - id: last-battle
     title:
       en: Hel at Ragnarok
     claims:
       - id: end-1
         text:
-          en: In the *Poetic Edda*, a rust-red cock crows beneath the earth, at the bars of Hel.
+          en: "In the *Poetic Edda*, a rust-red cock crows beneath the earth, at the bars of the realm of Hel."
         cites:
           - source: poetic-edda
             work: voluspo
@@ -537,9 +683,20 @@ myths:
             quotes:
               - text: "Gollinkambi (“Gold-Comb”) : the cock who wakes the gods and heroes"
               - text: "The rust-red bird: the name of this bird, who wakes the people of Hel’s domain, is nowhere stated."
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:6454fcdf9e7ec3a2
+        flags:
+          - note: '"at the bars of Hel" can be the goddess or the place; the cited note speaks of "the people of Hel''s domain". Recommended: "In the *Poetic Edda*, a rust-red cock crows beneath the earth, at the bars of the realm of Hel."'
+            by: checker
+            lang: en
+            date: 2026-12-24
+            status: resolved
+            answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
       - id: end-2
         text:
-          en: At [[glossary:ragnarok|Ragnarok]], the end of the world, all who belong to Hel come to the battlefield with Loki.
+          en: "At [[glossary:ragnarok|Ragnarok]], the end of the world, all the friends of Hel come to the battlefield with Loki."
         cites:
           - source: prose-edda
             work: gylfe
@@ -557,9 +714,14 @@ myths:
             pages: [294]
             quotes:
               - text: Ragnarok. The last day; the dissolution of the gods and the world
+        check:
+          verdict: partly
+          note: 'The lines say "all the friends of Hel", not "all who belong to Hel"; the sentence also leaves open whether the goddess or the place is meant.'
+          date: 2026-12-24
+          fingerprint: sha256:23bf6d92b851fd8c
       - id: end-3
         text:
-          en: Later the earth rises again from the sea, and Baldr comes back from Hel with Hod, the blind god who killed him.
+          en: "Later the earth rises again from the sea, and Baldr comes back from the realm of Hel with Hod, the blind god who killed him."
         cites:
           - source: prose-edda
             work: gylfe
@@ -577,6 +739,17 @@ myths:
             quotes:
               - text: The earth rises again from the sea, and is green and fair.
               - text: Then come Balder and Hoder from Hel.
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:6959459ee9fe5027
+        flags:
+          - note: '"from Hel" can be the goddess or the place. Recommended, in the words of the page of Odin: "Later the earth rises again from the sea, and Baldr comes back from the realm of Hel with Hod, the blind god who killed him."'
+            by: checker
+            lang: en
+            date: 2026-12-24
+            status: resolved
+            answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
   - id: kings
     title:
       en: In the Heimskringla and in Saxo
@@ -595,6 +768,10 @@ myths:
                 page: 254
               - text: but that he died in his bed.
                 page: 255
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:8bae117324d30bb6
       - id: kings-2
         text:
           en: The poet Thiodolf says that Loki's daughter snatches him away because she wants a husband of his race.
@@ -614,6 +791,10 @@ myths:
             pages: [255]
             quotes:
               - text: Noke's or Loke's (the evil principle) daughter was Hael
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:fa087c07e0aaed2d
       - id: kings-3
         text:
           en: Of King Eystein, who is knocked overboard at sea, Thiodolf says that grim Hel seizes his soul.
@@ -627,6 +808,10 @@ myths:
               - text: the boom of the other ship struck the king and threw him overboard, which proved his death.
               - text: King Eystein sat upon the poop
               - text: Of Lokkef, Tempest's brother's girl, Grim Haele, clutched his soul away
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:bc126c70048a521b
       - id: kings-4
         text:
           en: In Saxo's *Danish History*, Proserpine appears to the wounded Baldr in a vision and promises him her embrace.
@@ -637,7 +822,12 @@ myths:
             pages: [229]
             quotes:
               - text: meeting Balder plunged his sword into his side, and laid him low half-dead.
-              - text: was seen to stand by him in a vision, and to promise that on the morrow he should have her embrace.
+              - text: Proserpine1 was seen to stand by him in a vision, and to promise that on the morrow he should have her embrace.
+        check:
+          verdict: partly
+          note: "The quotes do not name Proserpine: the stored quote begins after her name, which stands in the same line on the page."
+          date: 2026-12-24
+          fingerprint: sha256:19f352e3a1131c8f
       - id: kings-5
         text:
           en: Elton, the translator of Saxo, explains that Proserpine is Hel.
@@ -649,6 +839,10 @@ myths:
             pages: [229]
             quotes:
               - text: Proserpine] i.e., Hela. We have, as often, kept the Latin name.
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:c3d3ae818648b213
       - id: kings-6
         text:
           en: Three days later Baldr dies of his wound.
@@ -659,6 +853,10 @@ myths:
             pages: [229]
             quotes:
               - text: The boding of the dream was not idle ; for when three days had passed, Balder perished from the excessive torture of his wound
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:3b040cdf2bd80f1c
 variants:
   - id: v-dead
     of: origin-6
@@ -667,7 +865,7 @@ variants:
     claims:
       - id: v-dead-1
         text:
-          en: Another chapter of the *Prose Edda* says that the wicked go to Hel, and from there down to Niflhel, the ninth world.
+          en: "Another chapter of the *Prose Edda* says that the wicked go to the realm of Hel, and from there down to Niflhel, the ninth world."
         cites:
           - source: prose-edda
             work: gylfe
@@ -679,6 +877,17 @@ variants:
                 page: 62
               - text: on the other hand, go to Hel, and from her to Niflhel, that is, down into the ninth world.
                 page: 63
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:ac9a077dfc255414
+        flags:
+          - note: '"to Hel" can be the goddess or the place, and Anderson ("from her") and the German ("von da", from there) differ here. Recommended, so that both carry it: "Another chapter of the *Prose Edda* says that the wicked go to the realm of Hel, and from there down to Niflhel, the ninth world."'
+            by: checker
+            lang: en
+            date: 2026-12-24
+            status: resolved
+            answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
       - id: v-dead-2
         text:
           en: "Bellows, the translator of the *Poetic Edda*, names two traditions: her dead have led evil lives, or they have not died in battle."
@@ -692,5 +901,9 @@ variants:
               - text: "Hel: offspring of Loki and the giantess Angrbotha"
               - text: She ruled the world of the unhappy dead, either those who had led evil lives or
               - text: to another tradition, those who had not died in battle.
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:195875096e05284b
 notKnown:
   - symbols
