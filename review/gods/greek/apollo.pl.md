@@ -305,6 +305,8 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 |---|---|---|
 | Term | Asclepius | Asklepios |
 
+The same in every language: Aesculapius (`en`, English); Eskulap (`pl`, Polski).
+
 |   | English | Polish |
 |---|---|---|
 | <a id="g-asclepius--g1"></a>`g1` | Asclepius, a son of <ins>Apollo</ins><sup>→ greek/apollo</sup>, is a healer of sicknesses. | Asklepios, syn <ins>Apollina</ins><sup>→ greek/apollo</sup>, to uzdrowiciel, który leczy choroby. |
@@ -353,7 +355,7 @@ This review covers language and name forms only, so this fingerprint does not co
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
 | `greek/apollo` | `pl` | `sha256:7437fa9ad2d8e738b649bfd0161f76017ac6e2555cb73e77a062190e772f646f` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
-| `glossary:asclepius` | `pl` | `sha256:1051561507bb5b0e4293e98a1c1c22c657261bd5027673875cac74169b6c4005`<br>recorded with `with: greek/apollo` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
+| `glossary:asclepius` | `pl` | `sha256:cb85175d90f1b3adec1839d352519f9191521b67c582b4e5532013f8062f8a82`<br>recorded with `with: greek/apollo` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 | `glossary:delos` | `pl` | `sha256:c6c0efe33adbd1e7f5f69fe5f1f15e1f96bcc4de192e46018d1e8979b561734c`<br>recorded with `with: greek/apollo` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 | `glossary:delphi` | `pl` | `sha256:2a135310c1b5ed723f4dd2903cb43f359553d89f35418c2d5595a0082cc61476`<br>recorded with `with: greek/apollo` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 | `image:apollo-fragment-cleveland` | `pl` | `sha256:e662b69a24b33361d8de0ef7f0245012ed2825aab532e5abac43c2d48171ed43` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |

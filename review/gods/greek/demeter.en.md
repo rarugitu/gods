@@ -408,7 +408,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 #### <a id="st-counterpart-ceres"></a>`counterpart-ceres`
 
-<strong>Counterparts: Ceres<sup>→ roman/ceres, no page yet</sup></strong>
+<strong>Counterparts: Ceres<sup>→ roman/ceres</sup></strong>
 
 - Smith, *Dictionary of Greek and Roman Biography and Mythology*, Demeter<br>source `smith` · rank 20 · group B · volume `smith-1` · [scan page 979](https://archive.org/details/dictionaryofgre01smituoft/page/n978/mode/1up) (printed 961)
 

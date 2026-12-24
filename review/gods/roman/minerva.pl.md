@@ -11,7 +11,7 @@ This sheet is the record of the language check of the **Polish** text. That chec
 - **Sentences:** 28 · **texts without a Polish form:** 0
 - **Notes of the language check:** 0 open · 3 answered
 - **Quotes shown on the Polish page:** 2
-- **Fingerprint of the Polish text:** `sha256:1ee9fcaa290f1433c22c85a00913d1a87fd5d5d01a8fa2737f2ccf45d8c3bfdf`
+- **Fingerprint of the Polish text:** `sha256:bb008be6a6da7aa045fb8986da82ccaa601c287eb09099273cd398be1c554212`
 
 ## <a id="contents"></a>Contents
 
@@ -107,7 +107,7 @@ Notes of the language check on names, labels and the file:
 |   | English | Polish |
 |---|---|---|
 | <a id="st-shared-1"></a>`shared-1` | Ovid writes that she is said to have leaped from her father's head; it is told on the page of <ins>Athena</ins><sup>→ greek/athena</sup>. | Owidiusz pisze, że Minerwa podobno wyskoczyła z głowy swego ojca; można o tym przeczytać na stronie <ins>Ateny</ins><sup>→ greek/athena</sup>. |
-| <a id="st-shared-2"></a>`shared-2` | On her web, Minerva's olive tree wins her dispute with Neptune over the naming of a land; it is told on the page of <ins>Athena</ins><sup>→ greek/athena</sup>. | Na tkaninie Minerwy jej drzewo oliwne wygrywa spór z Neptunem o nazwę pewnej krainy; można o tym przeczytać na stronie <ins>Ateny</ins><sup>→ greek/athena</sup>. |
+| <a id="st-shared-2"></a>`shared-2` | On her web, Minerva's olive tree wins her dispute with <ins>Neptune</ins><sup>→ roman/neptune</sup> over the naming of a land; it is told on the page of <ins>Athena</ins><sup>→ greek/athena</sup>. | Na tkaninie Minerwy jej drzewo oliwne wygrywa spór z <ins>Neptunem</ins><sup>→ roman/neptune</sup> o nazwę pewnej krainy; można o tym przeczytać na stronie <ins>Ateny</ins><sup>→ greek/athena</sup>. |
 | <a id="st-shared-3"></a>`shared-3` | In Ovid, a crow tells how Minerva hides the child Erichthonius in a box; his birth is told on the page of <ins>Athena</ins><sup>→ greek/athena</sup>. | U Owidiusza wrona opowiada, jak Minerwa ukrywa w skrzyni dziecko, Erichtoniosa; o jego narodzinach można przeczytać na stronie <ins>Ateny</ins><sup>→ greek/athena</sup>. |
 
 ### Variant: The name of the Quinquatrus
@@ -240,7 +240,7 @@ This review covers language and name forms only, so this fingerprint does not co
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `roman/minerva` | `pl` | `sha256:1ee9fcaa290f1433c22c85a00913d1a87fd5d5d01a8fa2737f2ccf45d8c3bfdf` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
+| `roman/minerva` | `pl` | `sha256:bb008be6a6da7aa045fb8986da82ccaa601c287eb09099273cd398be1c554212` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 | `image:minerva-statuette-met` | `pl` | `sha256:53a492eb51d93727776fd621f5c9ec0f09805e5e0b3bbdb0b011937a3f7c8fe6` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint roman/minerva pl` prints it from the content file.

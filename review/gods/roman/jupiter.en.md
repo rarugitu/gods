@@ -7,12 +7,12 @@ This sheet is the record of the check of the **English** text: every statement w
 - **File:** `roman/jupiter`, [`content/gods/roman/jupiter.yaml`](../../../content/gods/roman/jupiter.yaml) · god page · Roman
 - **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
 - **Check of this very text:** ✅ a checker read this very text on 2026-12-24
-- **Statements:** 63 (33 sentences, 5 domains, 5 symbols, 20 relatives)
-- **Checker's verdicts:** 63 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
+- **Statements:** 64 (33 sentences, 5 domains, 5 symbols, 21 relatives)
+- **Checker's verdicts:** 64 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
 - **Flags:** 0 open · 12 answered
 - **Also:** 0 exempt sentences · 0 resting only on our own translation · 0 with a citation that quotes no passage
-- **Quoted passages:** 174; 174 found word for word on the cited scan page
-- **Fingerprint of the English text and its evidence:** `sha256:08b3bc07ad0a58fc22d0e50f3bfdc20e7efdf13926823f71e2deb094a8b9697b`
+- **Quoted passages:** 176; 176 found word for word on the cited scan page
+- **Fingerprint of the English text and its evidence:** `sha256:6b722c2d2c308ce90bc31e41a6dfd2803fd29aabf9c2d5dded7f878b70fce40f`
 
 ## <a id="contents"></a>Contents
 
@@ -42,7 +42,7 @@ This sheet is the record of the check of the **English** text: every statement w
 | [`parent-ops`](#st-parent-ops)<br>Relatives | Parents: Ops | **Flag, answered** (checker, 2026-12-24): The two passages name different mothers. Ovid (Fasti 4.201–203, the higher-ranked source) calls her Rhea; only Smith says “Jupiter and his mother Ops, the wife of Saturn”. The same article of Smith says that the worship of the mother of the gods brought to Rome was “quite foreign” and “either maintained itself as distinct from the worship of Ops, or became united with it”. Elsewhere Ovid names Ops as the mother of Juno, Ceres and Vesta by Saturn (Fasti 6.285–286). Is Ops the name to show, and should the passage about Rhea stand under it? (Checker, second check: closed because the next flag asks the same question about the passages cited now.)<br>**Flag, answered** (drafter, 2026-12-24): The passage that calls the mother Rhea (Fasti 4.201–203) no longer stands here; the sentence shared-1 still cites it. The index of the Metamorphoses, cited instead, disagrees with itself: Ops on p. 490, but “the son of Saturn and Rhea” on p. 464. Is Ops the name to show? Recommended: yes, because Smith names her as the mother in Roman worship. (Checker adds: Ovid is the higher-ranked source, and by the guide, section 7, rule 1, the main version follows the highest rank. Against that, Ovid himself names Ops as the mother of Juno, Ceres and Vesta by Saturn, Fasti 6.285–286.) **Answer:** Ops is the name to show (owner, 2026-12-24). |
 | [`shield-4`](#st-shield-4)<br>Myth: Numa and the shield from heaven | The god tells the king to cut off a head, and Numa offers an onion. | **Flag, answered** (checker, 2026-12-24): The story leaves out what the king asks for. In Fasti 3.333–336 Numa begs the god for a sure way to atone for thunderbolts, and the god answers in riddles; in 3.341 he adds “A man’s”, and Numa offers hair. Without the request, the reader cannot tell why Jupiter speaks of cutting off a head, or that the onion and the fish are offered in place of a human life. |
 | [`shared-2`](#st-shared-2)<br>Myth: Shared myths | Ovid tells how Saturn, dethroned by Jupiter, stirs up the <ins>Titans</ins><sup>→ glossary:titans</sup>; their war is told on the page of <ins>Zeus</ins><sup>→ greek/zeus</sup>. | **Flag, answered** (checker, 2026-12-24): Is this only a shared myth? The war is told in the Theogony, but Ovid goes on with a story of his own (Fasti 3.799–808): Briareus is about to burn the entrails of a bull and so conquer the gods, and at Jupiter’s command a kite snatches them away and is set among the stars. The page of Zeus does not tell this, and there Briareos fights on the side of Zeus. Guide, section 8, rules 2 and 3: a different version belongs on the page of Zeus as a variant, a story found only in Roman sources on this page. Is the one line enough? **Answer:** The one sentence is enough (owner, 2026-12-24). |
-| [`shared-3`](#st-shared-3)<br>Myth: Shared myths | Ovid writes that Minerva<sup>→ roman/minerva, no page yet</sup> is said to have leaped from the head of her father, Jupiter; it is told on the page of <ins>Zeus</ins><sup>→ greek/zeus</sup>. | **Flag, answered** (checker, 2026-12-24): Guide, section 5, rule 4 (“the source itself reports hearsay: keep the hedge and name the source”): Ovid says that Minerva “is said to have leaped forth”, and says it in a question about the meaning of her name Capta. “Ovid tells how” makes a plain story of it. |
+| [`shared-3`](#st-shared-3)<br>Myth: Shared myths | Ovid writes that <ins>Minerva</ins><sup>→ roman/minerva</sup> is said to have leaped from the head of her father, Jupiter; it is told on the page of <ins>Zeus</ins><sup>→ greek/zeus</sup>. | **Flag, answered** (checker, 2026-12-24): Guide, section 5, rule 4 (“the source itself reports hearsay: keep the hedge and name the source”): Ovid says that Minerva “is said to have leaped forth”, and says it in a question about the meaning of her name Capta. “Ovid tells how” makes a plain story of it. |
 | [`v-ides-1`](#st-v-ides-1)<br>Variant: The offering on the Ides | Ovid names two offerings: the ewe-lamb for every month, and a ram for January. | **Flag, answered** (checker, 2026-12-24): “Ovid himself” is unclear: the sentence this differs from (festivals-1) does not name Ovid. Guide, section 7, rule 5: when two passages of the same work disagree, both are cited and the sentence says so. The reader should learn that Ovid names a ewe-lamb for the Ides of every month in one place and a gelded ram for the Ides of January in another. |
 | [`festivals-2`](#st-festivals-2)<br>Festivals | The Vinalia, the feast of new wine on 23 April, belonged to Jupiter and Venus. | **Flag, answered** (checker, 2026-12-24): The sentence is supported but tells half of the passage. Just before the cited lines Ovid asks: “Why then do they call the Vinalia a festival of Venus? And why does that day belong to Jupiter?” (Fasti 4.877–878), and Smith mentions a libation at the temple of Venus on the same day. Should the sentence say that the day was a festival of Venus too? |
 | [`festivals-3`](#st-festivals-3)<br>Festivals | According to Smith's <em>Dictionary</em>, Rome and the Latin towns honoured him every year with the <em>feriae Latinae</em><sup>la</sup>, the Latin festival. | **Flag, answered** (checker, 2026-12-24): Guide, section 5: a foreign word is given with its meaning at first use. “Feriae Latinae” stands without one. |
@@ -245,7 +245,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 #### <a id="st-parent-saturn"></a>`parent-saturn`
 
-<strong>Parents: Saturn<sup>→ roman/saturn, no page yet</sup></strong>
+<strong>Parents: Saturn<sup>→ roman/saturn</sup></strong>
 
 - Virgil, *Aeneid* 12\.829–830, trans. Fairclough<br>source `aeneid` · rank 8 · group A · volume `aeneid-2` · [scan page 369](https://archive.org/details/virgil0002hrus/page/n368/mode/1up) (printed 357)
 
@@ -293,7 +293,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 #### <a id="st-sibling-vesta"></a>`sibling-vesta`
 
-<strong>Siblings: Vesta<sup>→ roman/vesta, no page yet</sup></strong>
+<strong>Siblings: Vesta<sup>→ roman/vesta</sup></strong>
 
 - Ovid, *Fasti* 6\.379–384, trans. Frazer<br>source `fasti` · rank 10 · group A · volume `fasti-1` · [scan page 363](https://archive.org/details/fastiofovid0001jame/page/n362/mode/1up) (printed 325)
 
@@ -309,7 +309,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 #### <a id="st-sibling-ceres"></a>`sibling-ceres`
 
-<strong>Siblings: Ceres<sup>→ roman/ceres, no page yet</sup></strong>
+<strong>Siblings: Ceres<sup>→ roman/ceres</sup></strong>
 
 - Ovid, *Metamorphoses* 5\.564–565, trans. Miller<br>source `metamorphoses` · rank 11 · group A · volume `metamorphoses-1` · [scan page 297](https://archive.org/details/ovidmetamorphose0000fran_c8d7/page/n296/mode/1up) (printed 277)
 
@@ -335,7 +335,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 #### <a id="st-sibling-juno"></a>`sibling-juno`
 
-<strong>Siblings: Juno<sup>→ roman/juno, no page yet</sup></strong>
+<strong>Siblings: Juno<sup>→ roman/juno</sup></strong>
 
 - Virgil, *Aeneid* 1\.46–48, trans. Fairclough<br>source `aeneid` · rank 8 · group A · volume `aeneid-1` · [scan page 271](https://archive.org/details/virgilwithenglis01virg/page/n266/mode/1up) (printed 245)
 
@@ -351,7 +351,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 #### <a id="st-sibling-neptune"></a>`sibling-neptune`
 
-<strong>Siblings: Neptune<sup>→ roman/neptune, no page yet</sup></strong>
+<strong>Siblings: Neptune<sup>→ roman/neptune</sup></strong>
 
 - Ovid, *Metamorphoses* 1\.274–275, trans. Miller<br>source `metamorphoses` · rank 11 · group A · volume `metamorphoses-1` · [scan page 41](https://archive.org/details/ovidmetamorphose0000fran_c8d7/page/n40/mode/1up) (printed 21)
 
@@ -393,7 +393,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 #### <a id="st-consort-juno"></a>`consort-juno`
 
-<strong>Unions: Juno<sup>→ roman/juno, no page yet</sup></strong>
+<strong>Unions: Juno<sup>→ roman/juno</sup></strong>
 
 - Virgil, *Aeneid* 1\.46–48, trans. Fairclough<br>source `aeneid` · rank 8 · group A · volume `aeneid-1` · [scan page 271](https://archive.org/details/virgilwithenglis01virg/page/n266/mode/1up) (printed 245)
 
@@ -409,7 +409,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 #### <a id="st-consort-ceres"></a>`consort-ceres`
 
-<strong>Unions: Ceres<sup>→ roman/ceres, no page yet</sup></strong>
+<strong>Unions: Ceres<sup>→ roman/ceres</sup></strong>
 
 - Ovid, *Fasti* 4\.585–588, trans. Frazer<br>source `fasti` · rank 10 · group A · volume `fasti-1` · [scan page 257](https://archive.org/details/fastiofovid0001jame/page/n256/mode/1up) (printed 219)
 
@@ -471,7 +471,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 #### <a id="st-child-venus"></a>`child-venus`
 
-<strong>Children: Venus<sup>→ roman/venus, no page yet</sup></strong>
+<strong>Children: Venus<sup>→ roman/venus</sup></strong>
 
 - Virgil, *Aeneid* 1\.223–256, trans. Fairclough<br>source `aeneid` · rank 8 · group A · volume `aeneid-1` · [scan page 283](https://archive.org/details/virgilwithenglis01virg/page/n278/mode/1up) (printed 257), [scan page 285](https://archive.org/details/virgilwithenglis01virg/page/n280/mode/1up) (printed 259)
 
@@ -491,7 +491,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 #### <a id="st-child-mercury"></a>`child-mercury`
 
-<strong>Children: Mercury<sup>→ roman/mercury, no page yet</sup></strong>
+<strong>Children: Mercury<sup>→ roman/mercury</sup></strong>
 
 - Virgil, *Aeneid* 4\.222–223, trans. Fairclough<br>source `aeneid` · rank 8 · group A · volume `aeneid-1` · [scan page 437](https://archive.org/details/virgilwithenglis01virg/page/n432/mode/1up) (printed 411)
 
@@ -513,7 +513,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 #### <a id="st-child-minerva"></a>`child-minerva`
 
-<strong>Children: Minerva<sup>→ roman/minerva, no page yet</sup></strong>
+<strong>Children: Minerva<sup>→ roman/minerva</sup></strong>
 
 - Ovid, *Fasti* 5\.231–232, trans. Frazer<br>source `fasti` · rank 10 · group A · volume `fasti-1` · [scan page 301](https://archive.org/details/fastiofovid0001jame/page/n300/mode/1up) (printed 263)
 
@@ -531,7 +531,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 #### <a id="st-child-apollo"></a>`child-apollo`
 
-<strong>Children: Apollo<sup>→ roman/apollo, no page yet</sup></strong>
+<strong>Children: Apollo<sup>→ roman/apollo</sup></strong>
 
 - Ovid, *Metamorphoses* 1\.517, trans. Miller<br>source `metamorphoses` · rank 11 · group A · volume `metamorphoses-1` · [scan page 59](https://archive.org/details/ovidmetamorphose0000fran_c8d7/page/n58/mode/1up) (printed 39)
 
@@ -557,7 +557,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 #### <a id="st-child-diana"></a>`child-diana`
 
-<strong>Children: Diana<sup>→ roman/diana, no page yet</sup></strong>
+<strong>Children: Diana<sup>→ roman/diana</sup></strong>
 
 - *Metamorphoses (Miller), vol. 2*, p. 464<br>source `edition-notes` · rank 19 · group B · volume `metamorphoses-2` · [scan page 474](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n473/mode/1up) (printed 464)
 
@@ -570,6 +570,22 @@ This sheet is the record of the check of the **English** text: every statement w
   ✅ Found word for word on scan page 474.
 
   > Latona, Apollo and Diana
+
+  ✅ Found word for word on scan page 474.
+
+✅ **Checker: supported** (2026-12-24).
+
+#### <a id="st-child-vulcan"></a>`child-vulcan`
+
+<strong>Children: Vulcan<sup>→ roman/vulcan</sup></strong>
+
+- *Metamorphoses (Miller), vol. 2*, p. 464<br>source `edition-notes` · rank 19 · group B · volume `metamorphoses-2` · [scan page 474](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n473/mode/1up) (printed 464)
+
+  > luppiter, the son of Saturn and Rhea (see Saturnius)
+
+  ✅ Found word for word on scan page 474.
+
+  > wife, who is also his sister, is Juno, and his sons by her are Vulcan and Mars
 
   ✅ Found word for word on scan page 474.
 
@@ -689,7 +705,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 #### <a id="st-s2"></a>`s2`
 
-<strong>He is a son of Saturn<sup>→ roman/saturn, no page yet</sup>, and Juno<sup>→ roman/juno, no page yet</sup> is both his sister and wife.</strong>
+<strong>He is a son of <ins>Saturn</ins><sup>→ roman/saturn</sup>, and <ins>Juno</ins><sup>→ roman/juno</sup> is both his sister and wife.</strong>
 
 - Virgil, *Aeneid* 1\.46–48, trans. Fairclough<br>source `aeneid` · rank 8 · group A · volume `aeneid-1` · [scan page 271](https://archive.org/details/virgilwithenglis01virg/page/n266/mode/1up) (printed 245)
 
@@ -755,7 +771,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 #### <a id="st-empire-1"></a>`empire-1`
 
-<strong>In Virgil's <em>Aeneid</em>, Venus<sup>→ roman/venus, no page yet</sup> reminds her father Jupiter of a promise: the Romans will arise from the people of fallen Troy.</strong>
+<strong>In Virgil's <em>Aeneid</em>, <ins>Venus</ins><sup>→ roman/venus</sup> reminds her father Jupiter of a promise: the Romans will arise from the people of fallen <ins>Troy</ins><sup>→ glossary:troy</sup>.</strong>
 
 - Virgil, *Aeneid* 1\.223–239, trans. Fairclough<br>source `aeneid` · rank 8 · group A · volume `aeneid-1` · [scan page 283](https://archive.org/details/virgilwithenglis01virg/page/n278/mode/1up) (printed 257)
 
@@ -893,7 +909,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 #### <a id="st-stayer-2"></a>`stayer-2`
 
-<strong>Romulus, the city's founder, begs Jupiter to stop the flight and vows a temple to him as the Stayer.</strong>
+<strong><ins>Romulus</ins><sup>→ glossary:romulus</sup>, the city's founder, begs Jupiter to stop the flight and vows a temple to him as the Stayer.</strong>
 
 - Livy, *History of Rome* 1\.12.4–6, trans. Foster<br>source `livy` · rank 13 · group A · volume `livy-1` · [scan page 85](https://archive.org/details/livy01livy/page/n84/mode/1up) (printed 45)
 
@@ -1163,7 +1179,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 #### <a id="st-shared-3"></a>`shared-3`
 
-<strong>Ovid writes that Minerva<sup>→ roman/minerva, no page yet</sup> is said to have leaped from the head of her father, Jupiter; it is told on the page of <ins>Zeus</ins><sup>→ greek/zeus</sup>.</strong>
+<strong>Ovid writes that <ins>Minerva</ins><sup>→ roman/minerva</sup> is said to have leaped from the head of her father, Jupiter; it is told on the page of <ins>Zeus</ins><sup>→ greek/zeus</sup>.</strong>
 
 - Ovid, *Fasti* 3\.837–842, trans. Frazer<br>source `fasti` · rank 10 · group A · volume `fasti-1` · [scan page 209](https://archive.org/details/fastiofovid0001jame/page/n208/mode/1up) (printed 171)
 
@@ -1434,6 +1450,8 @@ The image has a record and an approval of its own.
 
 Entries this page links to that are reviewed on another sheet:
 
+- [`glossary:troy`](../greek/hera.en.md#g-troy) Troy: approved by the checks on 2026-12-24
+- [`glossary:romulus`](mars.en.md#g-romulus) Romulus: approved by the checks on 2026-12-24
 - [`glossary:titans`](../greek/zeus.en.md#g-titans) Titans: approved by the owner on 2026-12-24
 
 <sub>[↑ contents](#contents)</sub>
@@ -1462,7 +1480,7 @@ The fingerprint does not cover the checker's verdicts and the flags: they are no
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `roman/jupiter` | `en` | `sha256:08b3bc07ad0a58fc22d0e50f3bfdc20e7efdf13926823f71e2deb094a8b9697b` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
+| `roman/jupiter` | `en` | `sha256:6b722c2d2c308ce90bc31e41a6dfd2803fd29aabf9c2d5dded7f878b70fce40f` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 | `image:jupiter-statuette-met` | `en` | `sha256:bb89d3b7567f0e36d3723bb4d9c2f3a306ed1f1c2107c8a9e2e1cac1741f41fd` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint roman/jupiter en` prints it from the content file.

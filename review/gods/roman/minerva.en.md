@@ -12,7 +12,7 @@ This sheet is the record of the check of the **English** text: every statement w
 - **Flags:** 0 open · 5 answered
 - **Also:** 0 exempt sentences · 0 resting only on our own translation · 0 with a citation that quotes no passage
 - **Quoted passages:** 123; 123 found word for word on the cited scan page
-- **Fingerprint of the English text and its evidence:** `sha256:75d9af91e37d5b76e9a9e0220c3bcf6d5c1fe1c3e3ecff7682d9647b32d77ebc`
+- **Fingerprint of the English text and its evidence:** `sha256:25134627145df844cca82ae4e2c6f4141d3a8f0dc1673865f2a20c1b1a810159`
 
 ## <a id="contents"></a>Contents
 
@@ -748,7 +748,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 #### <a id="st-shared-2"></a>`shared-2`
 
-<strong>On her web, Minerva's olive tree wins her dispute with Neptune over the naming of a land; it is told on the page of <ins>Athena</ins><sup>→ greek/athena</sup>.</strong>
+<strong>On her web, Minerva's olive tree wins her dispute with <ins>Neptune</ins><sup>→ roman/neptune</sup> over the naming of a land; it is told on the page of <ins>Athena</ins><sup>→ greek/athena</sup>.</strong>
 
 - Ovid, *Metamorphoses* 6\.70–82, trans. Miller<br>source `metamorphoses` · rank 11 · group A · volume `metamorphoses-1` · [scan page 313](https://archive.org/details/ovidmetamorphose0000fran_c8d7/page/n312/mode/1up) (printed 293), [scan page 315](https://archive.org/details/ovidmetamorphose0000fran_c8d7/page/n314/mode/1up) (printed 295)
 
@@ -1029,7 +1029,7 @@ The fingerprint does not cover the checker's verdicts and the flags: they are no
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `roman/minerva` | `en` | `sha256:75d9af91e37d5b76e9a9e0220c3bcf6d5c1fe1c3e3ecff7682d9647b32d77ebc` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
+| `roman/minerva` | `en` | `sha256:25134627145df844cca82ae4e2c6f4141d3a8f0dc1673865f2a20c1b1a810159` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 | `image:minerva-statuette-met` | `en` | `sha256:8b240435e7d4d51d8cf09ae96a65074aedd75b0f412fd8fbc0f247bdc3b941e5` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint roman/minerva en` prints it from the content file.

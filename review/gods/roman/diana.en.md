@@ -12,7 +12,7 @@ This sheet is the record of the check of the **English** text: every statement w
 - **Flags:** 0 open · 2 answered
 - **Also:** 0 exempt sentences · 0 resting only on our own translation · 0 with a citation that quotes no passage
 - **Quoted passages:** 128; 128 found word for word on the cited scan page
-- **Fingerprint of the English text and its evidence:** `sha256:685ebf29febef5cff44cd96bfa5236fa98e4dcb012c57423ede5fac13aa6166d`
+- **Fingerprint of the English text and its evidence:** `sha256:05180de1dac85fdb89122235bbe225d8210bd81b748b251ca098c8a12710b8ed`
 
 ## <a id="contents"></a>Contents
 
@@ -28,6 +28,7 @@ This sheet is the record of the check of the **English** text: every statement w
 - [Festivals](#sec-section-festivals)
 - [Page template](#sec-template)
 - [Image](#sec-image)
+- [Glossary entries](#sec-glossary)
 - [Approval](#approval)
 - [Legend](#legend)
 
@@ -434,7 +435,7 @@ Name forms that carry a citation:
 
 #### <a id="st-grove-3"></a>`grove-3`
 
-<strong>The healer Aesculapius, Apollo's son, gave him back his life.</strong>
+<strong>The healer <ins>Aesculapius</ins><sup>→ glossary:asclepius</sup>, Apollo's son, gave him back his life.</strong>
 
 - Virgil, *Aeneid* 7\.765–773, trans. Fairclough<br>source `aeneid` · rank 8 · group A · volume `aeneid-2` · [scan page 69](https://archive.org/details/virgil0002hrus/page/n68/mode/1up) (printed 57)
 
@@ -824,7 +825,7 @@ Name forms that carry a citation:
 
 ### <a id="var-v-virbius"></a>Variant `v-virbius`: Who revived Virbius
 
-Differs from [`grove-3`](#st-grove-3) (Myth: Egeria and Virbius): The healer Aesculapius, Apollo's son, gave him back his life.
+Differs from [`grove-3`](#st-grove-3) (Myth: Egeria and Virbius): The healer <ins>Aesculapius</ins><sup>→ glossary:asclepius</sup>, Apollo's son, gave him back his life.
 
 Main version: rank 8 (`aeneid`). This variant: rank 20 (`smith`). ✅ The main version has the higher-ranked source.
 
@@ -1035,6 +1036,14 @@ The image has a record and an approval of its own.
 
 <sub>[↑ contents](#contents)</sub>
 
+## <a id="sec-glossary"></a>Glossary entries
+
+Entries this page links to that are reviewed on another sheet:
+
+- [`glossary:asclepius`](../greek/apollo.en.md#g-asclepius) Asclepius: approved by the checks on 2026-12-24
+
+<sub>[↑ contents](#contents)</sub>
+
 ## <a id="approval"></a>Approval
 
 **The owner does not review each page.** By the owner's decision of 2026-12-24 a text or an image counts as approved once a separate checker has read it as it is, has found every statement supported and has stamped it, and all checks pass. An approval says who gave it: `by: checks` or `by: owner`. This sheet records nothing. It is the readable record of what was checked.
@@ -1047,7 +1056,7 @@ The fingerprint does not cover the checker's verdicts and the flags: they are no
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `roman/diana` | `en` | `sha256:685ebf29febef5cff44cd96bfa5236fa98e4dcb012c57423ede5fac13aa6166d` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
+| `roman/diana` | `en` | `sha256:05180de1dac85fdb89122235bbe225d8210bd81b748b251ca098c8a12710b8ed` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 | `image:diana-cameo-cleveland` | `en` | `sha256:12dc7e6eabc2c5d4c87a5d1256bcf4667dd66a01ac17ed91782c6d2380aea8c4` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint roman/diana en` prints it from the content file.

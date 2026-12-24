@@ -11,7 +11,7 @@ This sheet is the record of the language check of the **Polish** text. That chec
 - **Sentences:** 28 · **texts without a Polish form:** 0
 - **Notes of the language check:** 0 open · 2 answered
 - **Quotes shown on the Polish page:** 2
-- **Fingerprint of the Polish text:** `sha256:f8dd8dd6c679bf607332d4382b8cbc0757181f4bfe11db2c2f3e8c483e3a80a7`
+- **Fingerprint of the Polish text:** `sha256:0c0a121c01714cbcf029c205d25c6606e556bbb08b187670a2cc15ccede9369e`
 
 ## <a id="contents"></a>Contents
 
@@ -116,7 +116,7 @@ Notes of the language check on names, labels and the file:
 
 |   | English | Polish |
 |---|---|---|
-| <a id="st-shared-1"></a>`shared-1` | Ovid tells how Vulcan, the husband of <ins>Venus</ins><sup>→ roman/venus</sup>, catches her and Mars in a net; it is told on the page of <ins>Ares</ins><sup>→ greek/ares</sup>. | Owidiusz opowiada, jak Wulkan, mąż <ins>Wenus</ins><sup>→ roman/venus</sup>, chwyta ją i Marsa w sieć; można o tym przeczytać na stronie <ins>Aresa</ins><sup>→ greek/ares</sup>. |
+| <a id="st-shared-1"></a>`shared-1` | Ovid tells how <ins>Vulcan</ins><sup>→ roman/vulcan</sup>, the husband of <ins>Venus</ins><sup>→ roman/venus</sup>, catches her and Mars in a net; it is told on the page of <ins>Ares</ins><sup>→ greek/ares</sup>. | Owidiusz opowiada, jak <ins>Wulkan</ins><sup>→ roman/vulcan</sup>, mąż <ins>Wenus</ins><sup>→ roman/venus</sup>, chwyta ją i Marsa w sieć; można o tym przeczytać na stronie <ins>Aresa</ins><sup>→ greek/ares</sup>. |
 | <a id="st-shared-2"></a>`shared-2` | Ovid also tells how the hero <ins>Cadmus</ins><sup>→ glossary:cadmus</sup> meets the serpent of Mars; it is told on the page of <ins>Ares</ins><sup>→ greek/ares</sup>. | Owidiusz opowiada też, jak heros <ins>Kadmos</ins><sup>→ glossary:cadmus</sup> spotyka węża Marsa; można o tym przeczytać na stronie <ins>Aresa</ins><sup>→ greek/ares</sup>. |
 
 ### Variant: Jupiter as the father
@@ -281,7 +281,7 @@ This review covers language and name forms only, so this fingerprint does not co
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `roman/mars` | `pl` | `sha256:f8dd8dd6c679bf607332d4382b8cbc0757181f4bfe11db2c2f3e8c483e3a80a7` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
+| `roman/mars` | `pl` | `sha256:0c0a121c01714cbcf029c205d25c6606e556bbb08b187670a2cc15ccede9369e` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 | `glossary:romulus` | `pl` | `sha256:267582986670877321e49b09401e7dc85b272e8713ada67a0cf41b8152938472`<br>recorded with `with: roman/mars` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 | `image:mars-relief-cleveland` | `pl` | `sha256:bce8b96d8ead8ba2aa91ae101fbbd112d03e75512df32c6097f7388c49e1647f` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 

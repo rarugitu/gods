@@ -12,7 +12,7 @@ This sheet is the record of the check of the **English** text: every statement w
 - **Flags:** 0 open · 7 answered
 - **Also:** 0 exempt sentences · 0 resting only on our own translation · 0 with a citation that quotes no passage
 - **Quoted passages:** 150; 150 found word for word on the cited scan page
-- **Fingerprint of the English text and its evidence:** `sha256:99e419c5dacd891a433768cd971c64d4a393b04b5cd1bba7b395527ea4803290`
+- **Fingerprint of the English text and its evidence:** `sha256:f3d28d4a8abd074b0f2c174a509eead18f2c462cc3461347dffc99660d26b6c2`
 
 ## <a id="contents"></a>Contents
 
@@ -264,7 +264,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 #### <a id="st-consort-vulcan"></a>`consort-vulcan`
 
-<strong>Unions: Vulcan<sup>→ roman/vulcan, no page yet</sup></strong>
+<strong>Unions: Vulcan<sup>→ roman/vulcan</sup></strong>
 
 - Virgil, *Aeneid* 8\.370–377, trans. Fairclough<br>source `aeneid` · rank 8 · group A · volume `aeneid-2` · [scan page 97](https://archive.org/details/virgil0002hrus/page/n96/mode/1up) (printed 85), [scan page 99](https://archive.org/details/virgil0002hrus/page/n98/mode/1up) (printed 87)
 
@@ -772,7 +772,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 #### <a id="st-aeneas-1"></a>`aeneas-1`
 
-<strong>In Virgil's <em>Aeneid</em>, Venus asks her husband Vulcan<sup>→ roman/vulcan, no page yet</sup> to forge arms for Aeneas, who is at war in Italy.</strong>
+<strong>In Virgil's <em>Aeneid</em>, Venus asks her husband <ins>Vulcan</ins><sup>→ roman/vulcan</sup> to forge arms for Aeneas, who is at war in Italy.</strong>
 
 - Virgil, *Aeneid* 8\.370–386, trans. Fairclough<br>source `aeneid` · rank 8 · group A · volume `aeneid-2` · [scan page 97](https://archive.org/details/virgil0002hrus/page/n96/mode/1up) (printed 85), [scan page 99](https://archive.org/details/virgil0002hrus/page/n98/mode/1up) (printed 87)
 
@@ -920,7 +920,7 @@ Main version: rank 8 (`aeneid`). This variant: rank 8 (`aeneid`). Both rest on t
 
 #### <a id="st-v-sea-1"></a>`v-sea-1`
 
-<strong>In the <em>Aeneid</em>, Aeneas calls Venus Dione's daughter, but Neptune says that she drew her birth from the sea.</strong>
+<strong>In the <em>Aeneid</em>, Aeneas calls Venus Dione's daughter, but <ins>Neptune</ins><sup>→ roman/neptune</sup> says that she drew her birth from the sea.</strong>
 
 - Virgil, *Aeneid* 3\.18–20, trans. Fairclough<br>source `aeneid` · rank 8 · group A · volume `aeneid-1` · [scan page 375](https://archive.org/details/virgilwithenglis01virg/page/n370/mode/1up) (printed 349)
 
@@ -1191,7 +1191,7 @@ The fingerprint does not cover the checker's verdicts and the flags: they are no
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `roman/venus` | `en` | `sha256:99e419c5dacd891a433768cd971c64d4a393b04b5cd1bba7b395527ea4803290` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
+| `roman/venus` | `en` | `sha256:f3d28d4a8abd074b0f2c174a509eead18f2c462cc3461347dffc99660d26b6c2` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 | `image:venus-antefix-met` | `en` | `sha256:406ef752a76d01c89df0e116654502694e87c992cc2ba7ff48fa8bde67348815` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint roman/venus en` prints it from the content file.

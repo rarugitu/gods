@@ -348,7 +348,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 #### <a id="st-child-vulcan"></a>`child-vulcan`
 
-<strong>Children: Vulcan<sup>→ roman/vulcan, no page yet</sup></strong>
+<strong>Children: Vulcan<sup>→ roman/vulcan</sup></strong>
 
 - Ovid, *Metamorphoses* 4\.173–174, trans. Miller<br>source `metamorphoses` · rank 11 · group A · volume `metamorphoses-1` · [scan page 211](https://archive.org/details/ovidmetamorphose0000fran_c8d7/page/n210/mode/1up) (printed 191)
 

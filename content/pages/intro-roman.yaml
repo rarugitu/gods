@@ -1,0 +1,951 @@
+# The introduction to Roman mythology. It runs from the gods to the founding of Rome and its worship.
+id: intro-roman
+place: pantheon
+pantheon: roman
+subject: mythology
+title:
+  en: Roman mythology
+  pl: "Mitologia rzymska"
+flags:
+  - note: >-
+      Which order do the sections take? The content guide names the books first. Recommended: as on the approved
+      Greek introduction, begin with the gods and put the books last; the text names its book wherever a story
+      starts.
+    by: drafter
+    date: 2026-12-24
+    status: resolved
+    answer: The books stand last, as on the Greek page. (standing rule of the owner, 2026-12-24)
+  - note: >-
+      May the page say that Virgil, Ovid and Livy all wrote in the time of Augustus? No single passage read for it
+      says so of the three. Recommended: say it of each on its own ground: Bulfinch for Virgil, the preface of
+      Frazer's edition for Ovid, and Livy's own words on the closing of the temple of Janus.
+    by: drafter
+    date: 2026-12-24
+    status: resolved
+    answer: Each poet and Livy on his own passage. (standing rule of the owner, 2026-12-24)
+  - note: >-
+      How is the conception of Romulus and Remus worded (rome-1)? The page of Mars says "rapes", by a settled flag.
+      Recommended: the same word here, once and without detail.
+    by: drafter
+    date: 2026-12-24
+    status: resolved
+    answer: The same word as on the page of Mars. (standing rule of the owner, 2026-12-24)
+  - note: "A newcomer cannot find the way from Aeneas to Romulus: no sentence says that they are related, and rome-4 speaks of new city walls before anyone founds a city. Recommended: (1) a new first sentence under “Romulus and Remus”: “In the *Fasti*, Romulus is a descendant of Aeneas through many generations.” (Fasti 4.23–60, fasti-1, scan pages 219 and 221, and Fasti 2.475–476, scan page 123), with the link to Romulus; rome-1 then begins “Mars rapes Silvia”; (2) a new sentence before rome-4: “Later the twins wish to found a city.” (Livy 1.6.3, livy-1, scan page 65); (3) to make room, leave out worship-6, which the page of Jupiter tells in full. With the other changes the page then has 598 words."
+    by: checker
+    date: 2026-12-24
+    status: resolved
+    answer: "The two sentences are added (rome-7, rome-8), rome-1 begins “Mars rapes Silvia”, and worship-6 is left out. (standing rule of the owner, 2026-12-24)"
+  - note: "Bulfinch's *Age of Fable* in worship-8: the English title, or a Polish one? Recommended: the English title, as on the Sources page; the site names no Polish edition of the book."
+    by: checker
+    lang: pl
+    date: 2026-12-24
+    status: resolved
+    answer: "The English title stands, as recommended (standing rule of the owner, 2026-12-24)."
+  - note: "“Golden ages” in latium-3: „złote wieki” or „złoty wiek”? Recommended: „złoty wiek”, the fixed Polish term, as on the page of Saturn. The names Latynus and Lawinium are the usual Polish forms, and „edytor” for the editor of a printing follows the guide (section 12)."
+    by: checker
+    lang: pl
+    date: 2026-12-24
+    status: resolved
+    answer: "„Złoty wiek”, Latynus, Lawinium and „edytor”, as recommended (standing rule of the owner, 2026-12-24)."
+body:
+  - type: heading
+    text:
+      en: The gods of Rome
+      pl: "Bogowie Rzymu"
+  - type: paragraph
+    claims:
+      - id: gods-1
+        text:
+          en: The Romans, says Smith's *Dictionary*, identified their [[jupiter|Jupiter]] with the Greek [[greek/zeus|Zeus]].
+          pl: "Rzymianie, jak mówi *Słownik* Smitha, utożsamili swojego [[jupiter|Jowisza]] z greckim [[greek/zeus|Zeusem]]."
+        cites:
+          - source: smith
+            passage: Zeus
+            volume: smith-3
+            pages: [1335]
+            quotes:
+              - text: "were adopted also by the Romans, who, in particular, identified their Jupiter with the Greek Zeus"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:fb6e38569a917094
+      - id: gods-2
+        text:
+          en: Their poets, it adds, moved all the stories of the Greek [[greek/hephaestus|Hephaestus]] to their own [[vulcan|Vulcan]].
+          pl: "*Słownik* dodaje, że rzymscy poeci przenieśli wszystkie historie greckiego [[greek/hephaestus|Hefajstosa]] na własnego boga, [[vulcan|Wulkana]]."
+        cites:
+          - source: smith
+            passage: Vulcanus
+            volume: smith-3
+            pages: [1297]
+            quotes:
+              - text: "The Roman poets transfer all the stories which are related of the Greek Hephaestus to their own Vulcan"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:7523ed6498f52c03
+      - id: gods-3
+        text:
+          en: Yet Smith finds little likeness between [[mercury|Mercury]], the patron of merchants, and the Greek [[greek/hermes|Hermes]].
+          pl: "Smith widzi jednak niewielkie podobieństwo między [[mercury|Merkurym]], opiekunem kupców, a greckim [[greek/hermes|Hermesem]]."
+        cites:
+          - source: smith
+            passage: Mercurius
+            volume: smith-2
+            pages: [1060]
+            quotes:
+              - text: "the patron of merchants and tradespeople"
+              - text: "The resemblance between Mercurius and Hermes is indeed very slight"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:f021640221ffd94d
+      - id: gods-4
+        text:
+          en: Smith also says that the Romans came to know [[apollo|Apollo]] through the Greeks.
+          pl: "Smith mówi też, że Rzymianie poznali [[apollo|Apollina]] dzięki Grekom."
+        cites:
+          - source: smith
+            passage: Apollo
+            volume: smith-1
+            pages: [250]
+            quotes:
+              - text: "acquainted with this divinity through the Greeks"
+              - text: "In the religion of the early Romans there is no trace of the worship of Apollo"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:8b057afb9c234a5c
+      - id: gods-5
+        text:
+          en: "[[janus|Janus]] has two heads, and Ovid says in his poem *Fasti* that Greece has no god like him."
+          pl: "[[janus|Janus]] ma dwie głowy, a Owidiusz mówi w poemacie *Fasti*, że Grecja takiego boga nie ma."
+        cites:
+          - source: fasti
+            passage: 1.65–66
+            volume: fasti-1
+            pages: [45]
+            quotes:
+              - text: "Two- headed Janus, opener of the softly gliding year"
+          - source: fasti
+            passage: 1.89–90
+            volume: fasti-1
+            pages: [45]
+            quotes:
+              - text: "But what god am I to say thou art, Janus of double shape ? for Greece hath no divinity like thee."
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:d4867a6750fa339c
+  - type: paragraph
+    claims:
+      - id: family-1
+        text:
+          en: In Virgil's poem *Aeneid*, [[juno|Juno]], the queen of the gods, is both sister and wife of Jupiter.
+          pl: "W poemacie Wergiliusza *Eneida* [[juno|Junona]], królowa bogów, jest zarazem siostrą i żoną Jowisza."
+        cites:
+          - source: aeneid
+            passage: 1.46–48
+            volume: aeneid-1
+            pages: [271]
+            quotes:
+              - text: "Yet I, who move as queen of gods, sister at once and wife of Jove"
+              - text: "still worship Juno's godhead"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:b232247f2a9ea918
+      - id: family-2
+        text:
+          en: It makes [[neptune|Neptune]], the lord of the sea, a son of [[saturn|Saturn]].
+          pl: "*Eneida* nazywa [[neptune|Neptuna]], pana morza, synem [[saturn|Saturna]]."
+        cites:
+          - source: aeneid
+            passage: 5.779–800
+            volume: aeneid-1
+            pages: [525]
+            quotes:
+              - text: "speaks thus to Neptune"
+              - text: "Then Saturn's son, lord of the deep sea, spake"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:73e498f3e7510145
+      - id: family-3
+        text:
+          en: The *Fasti* reports that Juno, [[ceres|Ceres]] and [[vesta|Vesta]] are daughters of Saturn and Ops.
+          pl: "*Fasti* podają, że Junona, [[ceres|Ceres]] i [[vesta|Westa]] są córkami Saturna i Ops."
+        cites:
+          - source: fasti
+            passage: 6.285–286
+            volume: fasti-1
+            pages: [357]
+            quotes:
+              - text: "They say that"
+              - text: "Juno and Ceres were born of Ops by Saturn’s seed"
+              - text: "third daughter was Vesta"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:306b338d4ca79656
+      - id: family-4
+        text:
+          en: "[[minerva|Minerva]] is born to Jupiter without a mother."
+          pl: "[[minerva|Minerwa]] rodzi się Jowiszowi bez matki."
+        cites:
+          - source: fasti
+            passage: 5.231–232
+            volume: fasti-1
+            pages: [301]
+            quotes:
+              - text: "Holy Juno grieved that Jupiter had not needed her services when Minerva was born without a mother"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:ccc44922462d4362
+      - id: family-5
+        text:
+          en: The goddess Latona bears him the twins Apollo and [[diana|Diana]].
+          pl: "Bogini Latona rodzi Jowiszowi bliźnięta, Apollina i [[diana|Dianę]]."
+        cites:
+          - source: metamorphoses
+            passage: 6.204–215
+            volume: metamorphoses-1
+            pages: [323]
+            quotes:
+              - text: "The goddess was angry, and on the top of Cynthus she thus addressed Apollo and Diana: “Lo, I, your mother"
+              - text: "To this story of her wrongs Latona would have added prayers"
+          - source: edition-notes
+            work: metamorphoses-2
+            passage: p. 451
+            volume: metamorphoses-2
+            pages: [461]
+            quotes:
+              - text: "Diana, daughter of Jupiter and Latona, twin sister of Apollo"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:7d9e8a0b1a7e4b94
+      - id: family-6
+        text:
+          en: In Ovid's *Metamorphoses*, [[venus|Venus]] is the wife of Vulcan, Juno's son.
+          pl: "W *Metamorfozach* Owidiusza [[venus|Wenus]] jest żoną Wulkana, syna Junony."
+        cites:
+          - source: metamorphoses
+            passage: 4.171–174
+            volume: metamorphoses-1
+            pages: [211]
+            quotes:
+              - text: "see the shame of Mars and Venus"
+              - text: "to the goddess' husband, Vulcan, Juno's son"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:501651eaf5d157c7
+  - type: heading
+    text:
+      en: Saturn and Janus in Latium
+      pl: "Saturn i Janus w Lacjum"
+  - type: paragraph
+    claims:
+      - id: latium-1
+        text:
+          en: In the *Aeneid*, Saturn loses his realm and flees from Jupiter's weapons to Latium, a country in Italy.
+          pl: "W *Eneidzie* Saturn traci swoje królestwo i ucieka przed bronią Jowisza do Lacjum, krainy w Italii."
+        cites:
+          - source: aeneid
+            passage: 8.319–323
+            volume: aeneid-2
+            pages: [95]
+            quotes:
+              - text: "came Saturn, fleeing from the weapons of Jove and exiled from his lost realm"
+              - text: "chose that the land be called Latium, since in these borders he had found a safe hiding-place"
+          - source: edition-notes
+            work: metamorphoses-2
+            passage: p. 465
+            volume: metamorphoses-2
+            pages: [475]
+            quotes:
+              - text: "Latium, a country in Central Italy"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:bbdc4db3ed99a3a4
+      - id: latium-2
+        text:
+          en: He gathers a people scattered over the mountains and gives them laws.
+          pl: "Gromadzi lud rozproszony po górach i nadaje mu prawa."
+        cites:
+          - source: aeneid
+            passage: 8.319–323
+            volume: aeneid-2
+            pages: [95]
+            quotes:
+              - text: "came Saturn"
+              - text: "He gathered together the unruly race, scattered over mountain heights, and gave them laws"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:6666fd7fbd821b0b
+      - id: latium-3
+        text:
+          en: Under his rule come the golden ages that people tell of.
+          pl: "Pod rządami Saturna nastaje złoty wiek, o którym ludzie opowiadają."
+        cites:
+          - source: aeneid
+            passage: 8.319–325
+            volume: aeneid-2
+            pages: [95]
+            quotes:
+              - text: "came Saturn"
+              - text: "Under his reign were the golden ages men tell of"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:84b127150d0501dd
+      - id: latium-4
+        text:
+          en: In the *Fasti*, Janus says that he remembers how the land received Saturn.
+          pl: "W *Fasti* Janus mówi, że pamięta, jak ta kraina przyjęła Saturna."
+        cites:
+          - source: fasti
+            passage: 1.233–238
+            volume: fasti-1
+            pages: [55]
+            quotes:
+              - text: "I remember how Saturn was received in this land"
+          - source: fasti
+            passage: 1.89–100
+            volume: fasti-1
+            pages: [45]
+            quotes:
+              - text: "Janus of double shape"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:aa8142a19cb20457
+      - id: latium-5
+        text:
+          en: Where Rome now is, he says, a green forest stood, and his castle was the hill Janiculum.
+          pl: "Tam, gdzie dziś jest Rzym, mówi Janus, rósł zielony las, a zamkiem boga było wzgórze Janikulum."
+        cites:
+          - source: fasti
+            passage: 1.241–248
+            volume: fasti-1
+            pages: [55]
+            quotes:
+              - text: "Here, where now is Rome, green"
+              - text: "forest stood unfelled"
+              - text: "My castle was the hill which common folk call by my name, and which this present age doth dub"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:801daf75bac66eb1
+  - type: heading
+    text:
+      en: From Troy to Latium
+      pl: "Z Troi do Lacjum"
+  - type: paragraph
+    claims:
+      - id: troy-1
+        text:
+          en: The Trojan [[glossary:aeneas|Aeneas]] is the son of Venus and Anchises.
+          pl: "Trojanin [[glossary:aeneas|Eneasz]] jest synem Wenus i Anchizesa."
+        cites:
+          - source: aeneid
+            passage: 1.617–618
+            volume: aeneid-1
+            pages: [311]
+            quotes:
+              - text: "Art thou that Aeneas, whom gracious Venus btire to Dardanian Anchises"
+          - source: livy
+            work: history
+            passage: 1.1.7–8
+            volume: livy-1
+            pages: [51]
+            quotes:
+              - text: "was told that the people were Trojans and their leader Aeneas, son of Anchises and Venus"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:1d15a26421e71848
+      - id: troy-2
+        text:
+          en: As [[glossary:troy|Troy]] falls, the dead Trojan Hector tells him in a dream to take its household gods with him.
+          pl: "Gdy [[glossary:troy|Troja]] upada, zmarły Trojanin Hektor mówi Eneaszowi we śnie, by zabrał ze sobą domowych bogów miasta."
+        cites:
+          - source: aeneid
+            passage: 2.1–2
+            volume: aeneid-1
+            pages: [321]
+            quotes:
+              - text: "father Aeneas thus began"
+          - source: aeneid
+            passage: 2.268–297
+            volume: aeneid-1
+            pages: [339, 341]
+            quotes:
+              - text: "there seemed to stand Hector"
+                page: 339
+              - text: "Troy falls from her lofty height"
+                page: 341
+              - text: "Troy commits to thee her holy things and household gods ; take them to share thy fortunes"
+                page: 341
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:0af72aaf7babb05e
+        flags:
+          - note: "Hector is not explained at his first mention. Recommended: “the dead Trojan Hector”; the cited lines call him the “surest hope of the Trojans”. One word more."
+            by: checker
+            date: 2026-12-24
+            status: resolved
+            answer: "“The dead Trojan Hector”, as recommended. (standing rule of the owner, 2026-12-24)"
+      - id: troy-3
+        text:
+          en: Juno, who hates the Trojans, drives them over the seas for many years, far from Latium.
+          pl: "Junona, która nienawidzi Trojan, przez wiele lat pędzi ich po morzach, z dala od Lacjum."
+        cites:
+          - source: aeneid
+            passage: 1.15–32
+            volume: aeneid-1
+            pages: [269]
+            quotes:
+              - text: "Juno loved above all other lands"
+              - text: "her hatred of the race"
+              - text: "she tossed on the wide main the Trojan remnant"
+              - text: "kept them far from Latium ; and many a year they wandered"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:2ab19438bc98a128
+      - id: troy-4
+        text:
+          en: Venus complains to her father Jupiter, who promises the Romans an empire without end.
+          pl: "Wenus skarży się swojemu ojcu Jowiszowi, a on obiecuje Rzymianom imperium bez końca."
+        cites:
+          - source: aeneid
+            passage: 1.227–279
+            volume: aeneid-1
+            pages: [283, 285, 287]
+            quotes:
+              - text: "Venus, saddened and her bright eyes brimming with tears, spake to him"
+                page: 283
+              - text: "gently kissed his daughter's lips"
+                page: 285
+              - text: "call the people Romans after his own name"
+                page: 287
+              - text: "dominion without end have I bestowed"
+                page: 287
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:83bf0773cb1eec72
+      - id: troy-5
+        text:
+          en: In Livy's history of Rome, Aeneas marries the daughter of King Latinus and names a new town, Lavinium, after her.
+          pl: "W dziejach Rzymu, które napisał Liwiusz, Eneasz poślubia córkę króla Latynusa i od jej imienia nazywa nowe miasto Lawinium."
+        cites:
+          - source: livy
+            work: history
+            passage: 1.1.5–11
+            volume: livy-1
+            pages: [49, 51]
+            quotes:
+              - text: "King Latinus"
+                page: 49
+              - text: "giving his daughter in marriage to Aeneas"
+                page: 51
+              - text: "They founded a town, which Aeneas named Lavinium, after his wife."
+                page: 51
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:0b6c100420657554
+  - type: heading
+    text:
+      en: Romulus and Remus
+      pl: "Romulus i Remus"
+  - type: paragraph
+    claims:
+      - id: rome-7
+        text:
+          en: In the *Fasti*, [[glossary:romulus|Romulus]] is a descendant of Aeneas through many generations.
+          pl: "W *Fasti* [[glossary:romulus|Romulus]] jest potomkiem Eneasza, a dzieli ich wiele pokoleń."
+        cites:
+          - source: fasti
+            passage: 2.475–476
+            volume: fasti-1
+            pages: [123]
+            quotes:
+              - text: "the third is dedicated to Quirinus. He who owns this name was Romulus before"
+          - source: fasti
+            passage: 4.23–60
+            volume: fasti-1
+            pages: [219, 221]
+            quotes:
+              - text: "descent from her through many generations"
+                page: 219
+              - text: "Of them was born Aeneas"
+                page: 219
+              - text: "gave birth to thee, Quirinus, and thy twin brother Remus"
+                page: 221
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:f695b07c57d8ccf7
+      - id: rome-1
+        text:
+          en: "[[mars|Mars]] rapes Silvia, a priestess of Vesta, while she sleeps."
+          pl: "[[mars|Mars]] gwałci Sylwię, kapłankę Westy, gdy ta śpi."
+        cites:
+          - source: fasti
+            passage: 3.11–24
+            volume: fasti-1
+            pages: [153]
+            quotes:
+              - text: "Silvia the Vestal"
+              - text: "Mars saw her; the sight inspired him with desire, and his desire was followed by possession"
+              - text: "Sleep left her"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:fb61eecada7021a8
+      - id: rome-2
+        text:
+          en: She bears twins, Romulus and Remus, and her uncle, the king, orders them to be drowned.
+          pl: "Sylwia rodzi bliźnięta, Romulusa i Remusa, a jej stryj, król, każe je utopić."
+        cites:
+          - source: fasti
+            passage: 2.383–386
+            volume: fasti-1
+            pages: [115]
+            quotes:
+              - text: "Silvia, a Vestal, had given birth to heavenly babes, what time her uncle sat upon the throne"
+              - text: "He ordered the infant boys to be carried away and drowned in the river"
+          - source: fasti
+            passage: 3.41–50
+            volume: fasti-1
+            pages: [155]
+            quotes:
+              - text: "Remus was growing, and growing, too, was Quirinus"
+              - text: "he ordered the twins to be sunk in the river"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:4a678f9c792634f4
+        flags:
+          - note: "“A king” leaves a newcomer asking which king, and why. The cited lines say that he is her uncle. Recommended: “She bears twins, Romulus and Remus, and her uncle, the king, orders them to be drowned.” Two words more."
+            by: checker
+            date: 2026-12-24
+            status: resolved
+            answer: "“Her uncle, the king”, as recommended. (standing rule of the owner, 2026-12-24)"
+      - id: rome-3
+        text:
+          en: Livy tells the story that a she-wolf finds them and gives them milk.
+          pl: "Liwiusz przytacza opowieść, według której bliźnięta znajduje wilczyca i karmi je swoim mlekiem."
+        cites:
+          - source: livy
+            work: history
+            passage: 1.4.6–7
+            volume: livy-1
+            pages: [59]
+            quotes:
+              - text: "The story persists that when the floating basket in which the children had been exposed"
+              - text: "a she-wolf, coming down out of the surround- ing hills"
+              - text: "gave them suck so gently"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:536effee735844bf
+      - id: rome-8
+        text:
+          en: Later the twins wish to found a city.
+          pl: "Później bliźniacy chcą założyć miasto."
+        cites:
+          - source: livy
+            work: history
+            passage: 1.6.3
+            volume: livy-1
+            pages: [65]
+            quotes:
+              - text: "Romulus and Remus were seized with the desire to found a city"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:0a6e0cfd25b7be1d
+      - id: rome-4
+        text:
+          en: In the commoner story, Livy says, Remus leaps over the new city walls in mockery, and Romulus kills him.
+          pl: "W bardziej rozpowszechnionej opowieści, mówi Liwiusz, Remus dla drwiny przeskakuje nowe mury miasta, a Romulus go zabija."
+        cites:
+          - source: livy
+            work: history
+            passage: 1.7.2
+            volume: livy-1
+            pages: [65]
+            quotes:
+              - text: "The commoner story is that Remus leaped over the new walls in mockery of his brother, whereupon Romulus in great anger slew him"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:2b835335591f397b
+        flags:
+          - note: "Since rome-8 came in between, “he says” no longer clearly means Livy: the sentence before it speaks of the twins. Recommended: “In the commoner story, Livy says, Remus leaps over the new city walls in mockery, and Romulus kills him.” The number of words stays the same."
+            by: checker
+            date: 2026-12-24
+            status: resolved
+            answer: "Livy is named, as recommended (standing rule of the owner, 2026-12-24)."
+      - id: rome-5
+        text:
+          en: Romulus then rules alone, and the city is named Rome after him.
+          pl: "Potem Romulus rządzi sam, a miasto otrzymuje od jego imienia nazwę Rzym."
+        cites:
+          - source: aeneid
+            passage: 1.276–277
+            volume: aeneid-1
+            pages: [287]
+            quotes:
+              - text: "Romulus, proud in the tawny hide of the she-wolf"
+              - text: "call the people Romans after his own name"
+          - source: livy
+            work: history
+            passage: 1.7.3
+            volume: livy-1
+            pages: [65]
+            quotes:
+              - text: "Thus Romulus acquired sole power, and the city, thus founded, was called by its founder's name."
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:2a512a18b57e023f
+      - id: rome-6
+        text:
+          en: Later, in the *Fasti*, he rises to the stars with his father's horses and becomes the god Quirinus.
+          pl: "Później, w *Fasti*, Romulus na koniach swojego ojca wznosi się do gwiazd i staje się bogiem Kwirynusem."
+        cites:
+          - source: fasti
+            passage: 2.475–496
+            volume: fasti-1
+            pages: [123]
+            quotes:
+              - text: "the third is dedicated to Quirinus. He who owns this name was Romulus before"
+              - text: "the father, lord of arms"
+              - text: "the king upon his father’s steeds soared to the stars"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:8696ae69566525ef
+  - type: heading
+    text:
+      en: Priests, temples and festivals
+      pl: "Kapłani, świątynie i święta"
+  - type: paragraph
+    claims:
+      - id: worship-1
+        text:
+          en: Livy says that King Numa built the temple of Janus as a sign of peace and war.
+          pl: "Liwiusz mówi, że król Numa zbudował świątynię Janusa jako znak pokoju i wojny."
+        cites:
+          - source: livy
+            work: history
+            passage: 1.18.9–1.19.2
+            volume: livy-1
+            pages: [107]
+            quotes:
+              - text: "Numa was declared king"
+              - text: "built the temple of Janus at the bottom of the Argiletum, as an index of peace and war"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:1f9b968fcbd3682f
+      - id: worship-2
+        text:
+          en: Open, it meant that Rome was at war; closed, that all the peoples around were at peace.
+          pl: "Otwarta oznaczała, że Rzym prowadzi wojnę, zamknięta – że wszystkie okoliczne ludy żyją w pokoju."
+        cites:
+          - source: livy
+            work: history
+            passage: 1.19.2
+            volume: livy-1
+            pages: [107]
+            quotes:
+              - text: "that when open it might signify that the nation was in arms, when closed that all the peoples round about were pacified"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:580ef40f8ecfc0c9
+      - id: worship-3
+        text:
+          en: Numa gave Jupiter, Mars and Quirinus each a priest called a {{la|flamen}}.
+          pl: "Numa wyznaczył Jowiszowi, Marsowi i Kwirynusowi po jednym kapłanie, zwanym po łacinie {{la|flamen}}."
+        cites:
+          - source: livy
+            work: history
+            passage: 1.20.1–2
+            volume: livy-1
+            pages: [111]
+            quotes:
+              - text: "more kings like Romulus than like Numa"
+              - text: "appointed a flamen for Jupiter, as his perpetual priest"
+              - text: "To him he added two other flamens, one for Mars, the other for Quirinus"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:2e71c03cdc134db0
+      - id: worship-4
+        text:
+          en: He also chose virgins to serve Vesta, the [[glossary:vestal-virgins|Vestal Virgins]].
+          pl: "Wybrał też dziewice do służby Weście, czyli [[glossary:vestal-virgins|westalki]]."
+        cites:
+          - source: livy
+            work: history
+            passage: 1.20.1–3
+            volume: livy-1
+            pages: [111]
+            quotes:
+              - text: "more kings like Romulus than like Numa"
+              - text: "In like manner he designated virgins for Vesta's service"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:b13c7bb5ff6ba84c
+      - id: worship-5
+        text:
+          en: According to Ovid, Vesta guards the [[glossary:palladium|Palladium]], an image of Minerva believed to have come from the sky to Troy.
+          pl: "Według Owidiusza Westa strzeże [[glossary:palladium|Palladium]], wizerunku Minerwy, który, jak wierzono, spadł z nieba w Troi."
+        cites:
+          - source: fasti
+            passage: 6.421–436
+            volume: fasti-1
+            pages: [367]
+            quotes:
+              - text: "a celestial image of armed Minerva is believed to have leaped down on the hills of the Ilian city"
+              - text: "is now at Rome: Vesta guards it"
+          - source: smith
+            passage: Metellus
+            volume: smith-2
+            pages: [1070]
+            quotes:
+              - text: "he rescued the Palladium when the temple of Vesta was on fire"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:e9b13951b009a7d2
+  - type: paragraph
+    claims:
+      - id: worship-7
+        text:
+          en: On the Capitol, a hill in Rome, Jupiter, Juno and Minerva shared a temple, says Smith.
+          pl: "Na Kapitolu, wzgórzu w Rzymie, Jowisz, Junona i Minerwa mieli, jak mówi Smith, wspólną świątynię."
+        cites:
+          - source: smith
+            passage: Minerva
+            volume: smith-2
+            pages: [1104]
+            quotes:
+              - text: "Minerva was the third. in the number of the Capitoline divinities"
+              - text: "united the three divinities in one common temple"
+          - source: smith
+            passage: Juno
+            volume: smith-2
+            pages: [672]
+            quotes:
+              - text: "a temple on the Capitoline hill"
+          - source: smith
+            passage: Penates
+            volume: smith-3
+            pages: [195]
+            quotes:
+              - text: "Jupiter, Juno, and Minerva, to whom Tarquinius built a common temple on the Capitol"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:ef2337cc7b199b60
+      - id: worship-8
+        text:
+          en: Each winter, says Bulfinch's *Age of Fable*, the Saturnalia recalled Saturn's reign, and friends gave one another presents.
+          pl: "Każdej zimy, mówi Bulfinch w książce {{en|The Age of Fable}}, Saturnalia przypominały o panowaniu Saturna, a przyjaciele dawali sobie podarunki."
+        cites:
+          - source: bulfinch
+            passage: 1 p. 21
+            volume: bulfinch
+            pages: [33]
+            quotes:
+              - text: "In memory of his beneficent dominion, the feast of Sat- urnalia was held every year in the winter season"
+              - text: "friends made presents to one another"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:073e0a625f05bc9a
+        flags:
+          - note: "Bulfinch is named here for the first time, and nothing says who or what that is. Recommended: name his book, as with Smith’s *Dictionary*: “Each winter, says Bulfinch’s *Age of Fable*, the Saturnalia recalled Saturn’s reign, and friends gave one another presents.” Three words more."
+            by: checker
+            date: 2026-12-24
+            status: resolved
+            answer: "The sentence names the book, as recommended. (standing rule of the owner, 2026-12-24)"
+  - type: heading
+    text:
+      en: The books that tell it
+      pl: "Książki, które o tym opowiadają"
+  - type: paragraph
+    claims:
+      - id: books-1
+        text:
+          en: Virgil's *Aeneid* follows Aeneas to Italy.
+          pl: "*Eneida* Wergiliusza opowiada o drodze Eneasza do Italii."
+        cites:
+          - source: aeneid
+            passage: 1.1–7
+            volume: aeneid-1
+            pages: [267]
+            quotes:
+              - text: "Arms I sing and the man who first from the coasts of Troy, exiled by fate, came to Italy and Lavinian shores"
+                shown:
+                  en:
+                    text: "Arms I sing and the man who first from the coasts of Troy, exiled by fate, came to Italy and Lavinian shores"
+          - source: aeneid
+            passage: 1.378–380
+            volume: aeneid-1
+            pages: [293]
+            quotes:
+              - text: "I am Aeneas the good"
+              - text: "Italy I seek, my country"
+          - source: eneida
+            passage: 1.1–2
+            volume: eneida
+            pages: [36]
+            quotes:
+              - text: "J^Aon i męża opiewam , co losy wiecznemi Uszedłszy z Troi* przybył do Italskiey ziemi"
+                shown:
+                  pl:
+                    text: |-
+                      Broń i męża opiewam, co losy wiecznemi
+                      Uszedłszy z Troi, przybył do Italskiej ziemi
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:6f4e051bc941c8c4
+        flags:
+          - note: "Which Polish words open the *Eneida* here? Dmochowski's printing has the passage (eneida 1.1–2, volume eneida, scan page 36), read on the page image: „Broń i męża opiéwam, co losy wiecznemi / Uszedłszy z Troi, przybył do Italskiéy ziemi:”. In modern spelling: „Broń i męża opiewam, co losy wiecznemi / Uszedłszy z Troi, przybył do Italskiej ziemi”. The page does not cite it, and a new citation makes the English approval stale; so our own translation stands for now. Recommended: cite eneida 1.1–2 at this sentence and show Dmochowski's two lines, as the guide prefers (section 9); then check, stamp and approve the English again."
+            by: translator
+            lang: pl
+            date: 2026-12-24
+            status: resolved
+            answer: "Eneida 1.1–2 is cited and Dmochowski's two lines are shown; our own translation is taken out (standing rule of the owner, 2026-12-24)."
+      - id: books-2
+        text:
+          en: Bulfinch counts Virgil among the great poets of the reign of Augustus, the Roman emperor.
+          pl: "Bulfinch zalicza Wergiliusza do wielkich poetów z czasów panowania rzymskiego cesarza Augusta."
+        cites:
+          - source: bulfinch
+            passage: 35 p. 409
+            volume: bulfinch
+            pages: [421]
+            quotes:
+              - text: "Virgil, called also by his surname Maro"
+              - text: "was one of the great poets who made the reign of the"
+              - text: "emperor, Augustus, so celebrated, under the name of the Augustan age"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:c189606cfdcb575e
+      - id: books-3
+        text:
+          en: Frazer, who edited the *Fasti*, places Ovid in the same age.
+          pl: "Frazer, edytor *Fasti*, umieszcza Owidiusza w tej samej epoce."
+        cites:
+          - source: edition-notes
+            work: fasti-1
+            passage: p. vii
+            volume: fasti-1
+            pages: [13]
+            quotes:
+              - text: "of Ovid, a poetical treatise on the Roman calendar"
+              - text: "the front rank of the poets who adorned the Augustan age"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:689296126877dda3
+      - id: books-4
+        text:
+          en: The *Fasti* goes through the Roman calendar and its holy rites.
+          pl: "*Fasti* omawiają po kolei rzymski kalendarz i jego święte obrzędy."
+        cites:
+          - source: fasti
+            passage: 1.1–8
+            volume: fasti-1
+            pages: [41]
+            quotes:
+              - text: "THE order of the calendar throughout the Latin year"
+              - text: "Here shalt thou read afresh of holy rites unearthed from annals old"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:6370d2a5791a2b66
+      - id: books-5
+        text:
+          en: The *Metamorphoses* tells of bodies changed into new forms.
+          pl: "*Metamorfozy* opowiadają o ciałach, które przybrały nowe kształty."
+        cites:
+          - source: metamorphoses
+            passage: 1.1–4
+            volume: metamorphoses-1
+            pages: [23]
+            quotes:
+              - text: "mind is bent to tell of bodies changed into new forms"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:cce4ab4fe1848d6c
+      - id: books-6
+        text:
+          en: Livy writes that his own generation saw the temple of Janus closed, after Augustus had brought peace.
+          pl: "Liwiusz pisze, że jego własne pokolenie widziało świątynię Janusa zamkniętą, gdy August zaprowadził pokój."
+        cites:
+          - source: livy
+            work: history
+            passage: 1.19.2–3
+            volume: livy-1
+            pages: [107]
+            quotes:
+              - text: "built the temple of Janus"
+              - text: "the second time, which the gods permitted our own generation to witness, was after the battle of Actium, when the emperor Caesar Augustus had brought about peace on land and"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:524a4558432f4697
+      - id: books-7
+        text:
+          en: The legends from before the founding of the city he will neither affirm nor refute.
+          pl: "Legend sprzed założenia miasta Liwiusz nie zamierza ani potwierdzać, ani obalać."
+        cites:
+          - source: livy
+            work: preface
+            passage: "6"
+            volume: livy-1
+            pages: [45]
+            quotes:
+              - text: "Such traditions as belong to the time before the city was founded"
+              - text: "are rather adorned with poetic legends than based upon trustworthy historical proofs, I purpose neither to affirm nor to refute"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:4c6ffec8e0261ed0
+checked:
+  en:
+    date: 2026-12-24
+    fingerprint: sha256:0b4049026fda043ce704c096cd9d3e17c71b9e322b46c6ae45d292f3e7ca51a6
+  pl:
+    date: 2026-12-24
+    fingerprint: sha256:77d0897f6a585e6b87ece54323544ecc505fc67c3a57b3a56cffd59141e36a3e
+    of: sha256:21e23525581d0a04aade531ddde930384ef70176b7730d736d8ccacb62cdc609
+approvals:
+  en:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:0b4049026fda043ce704c096cd9d3e17c71b9e322b46c6ae45d292f3e7ca51a6
+  pl:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:77d0897f6a585e6b87ece54323544ecc505fc67c3a57b3a56cffd59141e36a3e

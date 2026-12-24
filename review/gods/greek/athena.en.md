@@ -307,7 +307,7 @@ Belongs to the variant [`v-father`](#var-v-father), not to the main version.
 
 #### <a id="st-counterpart-minerva"></a>`counterpart-minerva`
 
-<strong>Counterparts: Minerva<sup>→ roman/minerva, no page yet</sup></strong>
+<strong>Counterparts: Minerva<sup>→ roman/minerva</sup></strong>
 
 - Smith, *Dictionary of Greek and Roman Biography and Mythology*, Minerva<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 1104](https://archive.org/details/dictionaryofgree02smituoft/page/n1103/mode/1up) (printed 1090)
 
