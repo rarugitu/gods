@@ -1,3 +1,4 @@
+# Freyr. Approved by the checks in both languages, 2026-12-24.
 id: freyr
 pantheon: norse
 type: god
@@ -826,7 +827,7 @@ myths:
       - id: errand-4
         text:
           en: She does not give way, and he threatens her with a curse, which his magic staff will bring upon her if she refuses Freyr.
-          pl: Gerd nie ustępuje, a Skirnir grozi, że jeśli odrzuci ona Frejra, jego magiczna laska sprowadzi na nią klątwę.
+          pl: Gerd nie ustępuje, a Skirnir grozi jej klątwą, którą sprowadzi na nią jego magiczna laska, jeśli odrzuci ona Frejra.
         cites:
           - source: poetic-edda
             work: skirnismol
@@ -1125,7 +1126,7 @@ myths:
       - id: treasures-3
         text:
           en: In a wager with [[loki|Loki]], the dwarf Brokk gives Freyr a boar that runs faster than any horse, through the air and over the sea.
-          pl: W ramach zakładu z [[loki|Lokim]] karzeł Brokk daje Frejrowi dzika, który pędzi przez powietrze i morze szybciej niż każdy koń.
+          pl: W ramach zakładu z [[loki|Lokim]] karzeł Brokk daje Frejrowi dzika, który pędzi w powietrzu i po morzu szybciej niż każdy koń.
         cites:
           - source: prose-edda
             work: poetical-diction
@@ -1540,7 +1541,7 @@ sections:
       - id: w4
         text:
           en: Henry Adams Bellows, translator of the *Poetic Edda*, names a boar sacred to Freyr as part of the rites of Yule, the new year feast.
-          pl: Henry Adams Bellows, tłumacz *Eddy poetyckiej*, wymienia dzika poświęconego Frejrowi jako część obrzędów Yule, święta nowego roku.
+          pl: Henry Adams Bellows, tłumacz *Eddy poetyckiej*, wymienia dzika poświęconego Frejrowi jako część obrzędów Jul, święta nowego roku.
         cites:
           - source: edition-notes
             work: poetic-edda
@@ -1555,12 +1556,39 @@ sections:
           verdict: supported
           date: 2026-12-24
           fingerprint: sha256:46e4cb188f584bfb
+flags:
+  - note: "The feast of Yule: „Yule” or „Jul”? Recommended: „Jul”, not declined; it is the current Polish name, and „Yule” is the English one."
+    by: checker
+    lang: pl
+    date: 2026-12-24
+    status: resolved
+    answer: "„Jul”, as recommended (standing rule of the owner, 2026-12-24)."
+  - note: "Wordings to keep the same on the pages that follow. Recommended: „dar za ząb” for the tooth-gift, „magiczna laska” for the magic staff, „urodzajne lata” for good seasons; the sentences on the birth of Freyr and Freyja stand in the same words here, on the page of Freyja and on the page of Njord."
+    by: checker
+    lang: pl
+    date: 2026-12-24
+    status: resolved
+    answer: "As recommended (standing rule of the owner, 2026-12-24)."
+  - note: "Names new with this page. Recommended: Skirnir (Skirnira), Gymir (Gymira), Beli (Beliego), Surt (Surta), Brokk (Brokka), Gullinbursti (Gullinburstiego), Hadding (Haddinga), Jotunheim (Jotunheimu), Uppsala (Uppsali); Gerd, Barri, Noatun and Fröblod not declined."
+    by: checker
+    lang: pl
+    date: 2026-12-24
+    status: resolved
+    answer: "As recommended (standing rule of the owner, 2026-12-24)."
 checked:
   en:
     date: 2026-12-24
     fingerprint: sha256:2298d3f771411575a00800ebb6e38cc9219878a5ab05164ff65e0c4b0b9d744e
+  pl:
+    date: 2026-12-24
+    fingerprint: sha256:94840b68efb22bbef8e2d36877ef9cbb44f1b1e5e0d3e5c8af63e9dbc0aa6f0d
+    of: sha256:9f64255e3be2e852ef6941039764c0e25ddc20983a35f8a7d3a2e6dd9fca47f9
 approvals:
   en:
     by: checks
     date: 2026-12-24
     fingerprint: sha256:2298d3f771411575a00800ebb6e38cc9219878a5ab05164ff65e0c4b0b9d744e
+  pl:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:94840b68efb22bbef8e2d36877ef9cbb44f1b1e5e0d3e5c8af63e9dbc0aa6f0d

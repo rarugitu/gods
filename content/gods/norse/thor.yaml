@@ -4,6 +4,7 @@ pantheon: norse
 type: god
 name:
   en: Thor
+  pl: Thor
 original:
   text: Þórr
   lang: non
@@ -87,6 +88,7 @@ symbols:
   - id: symbol-mjolnir
     name:
       en: Mjolnir
+      pl: Mjolnir
     ref: glossary:mjolnir
     cites:
       - source: poetic-edda
@@ -114,6 +116,7 @@ symbols:
   - id: goats
     name:
       en: two goats
+      pl: dwa kozły
     cites:
       - source: prose-edda
         work: gylfe
@@ -130,6 +133,7 @@ symbols:
   - id: chariot
     name:
       en: chariot
+      pl: rydwan
     cites:
       - source: prose-edda
         work: gylfe
@@ -147,6 +151,7 @@ symbols:
   - id: belt
     name:
       en: belt of strength
+      pl: pas siły
     cites:
       - source: prose-edda
         work: gylfe
@@ -164,6 +169,7 @@ symbols:
   - id: gloves
     name:
       en: iron gloves
+      pl: żelazne rękawice
     cites:
       - source: prose-edda
         work: gylfe
@@ -183,6 +189,7 @@ relatives:
     kind: parent
     name:
       en: Odin
+      pl: Odyn
     ref: odin
     cites:
       - source: poetic-edda
@@ -201,6 +208,7 @@ relatives:
     kind: parent
     name:
       en: Jord
+      pl: Jord
     cites:
       - source: poetic-edda
         work: thrymskvitha
@@ -230,6 +238,7 @@ relatives:
     kind: sibling
     name:
       en: Baldr
+      pl: Baldur
     ref: baldr
     cites:
       - source: poetic-edda
@@ -256,6 +265,7 @@ relatives:
     kind: sibling
     name:
       en: Meili
+      pl: Meili
     cites:
       - source: poetic-edda
         work: harbarthsljoth
@@ -273,6 +283,7 @@ relatives:
     kind: consort
     name:
       en: Sif
+      pl: Sif
     cites:
       - source: poetic-edda
         work: lokasenna
@@ -294,6 +305,7 @@ relatives:
     kind: consort
     name:
       en: Jarnsaxa
+      pl: Jarnsaxa
     cites:
       - source: prose-edda
         work: poetical-diction
@@ -311,6 +323,7 @@ relatives:
     kind: child
     name:
       en: Magni
+      pl: Magni
     cites:
       - source: poetic-edda
         work: harbarthsljoth
@@ -328,6 +341,7 @@ relatives:
     kind: child
     name:
       en: Modi
+      pl: Modi
     cites:
       - source: poetic-edda
         work: hymiskvitha
@@ -353,6 +367,7 @@ relatives:
     kind: child
     name:
       en: Thrud
+      pl: Thrud
     cites:
       - source: prose-edda
         work: poetical-diction
@@ -382,6 +397,7 @@ summary:
   - id: s1
     text:
       en: Thor is the strongest of all gods and men, and one of his treasures is the hammer [[glossary:mjolnir|Mjolnir]].
+      pl: Thor jest najsilniejszy ze wszystkich bogów i ludzi, a jednym z jego skarbów jest młot [[glossary:mjolnir|Mjolnir]].
     cites:
       - source: prose-edda
         work: gylfe
@@ -406,6 +422,7 @@ summary:
   - id: s2
     text:
       en: He is the son of [[odin|Odin]] and of Jord, the Earth.
+      pl: Jest synem [[odin|Odyna]] i Jord, czyli Ziemi.
     cites:
       - source: poetic-edda
         work: harbarthsljoth
@@ -430,6 +447,7 @@ summary:
   - id: s3
     text:
       en: His wife is Sif, and Magni and Modi are his sons.
+      pl: Żoną Thora jest Sif, a jego synami są Magni i Modi.
     cites:
       - source: poetic-edda
         work: lokasenna
@@ -458,6 +476,7 @@ summary:
   - id: s4
     text:
       en: He kills giants, and says that otherwise no people would be left in Midgard, where humans live.
+      pl: Zabija olbrzymów i mówi, że w przeciwnym razie w Midgardzie, gdzie mieszkają ludzie, nie zostałby ani jeden człowiek.
     cites:
       - source: poetic-edda
         work: harbarthsljoth
@@ -476,6 +495,7 @@ summary:
   - id: s5
     text:
       en: Dressed as a bride, he wins back his stolen hammer.
+      pl: W stroju panny młodej odzyskuje swój skradziony młot.
     cites:
       - source: poetic-edda
         work: thrymskvitha
@@ -504,6 +524,7 @@ summary:
   - id: s6
     text:
       en: At [[glossary:ragnarok|Ragnarok]], the end of the world, he kills the [[glossary:midgard-serpent|Midgard serpent]] and dies of its venom.
+      pl: W czasie [[glossary:ragnarok|Ragnarok]], końca świata, zabija [[glossary:midgard-serpent|węża Midgardu]] i umiera od jego jadu.
     cites:
       - source: prose-edda
         work: gylfe
@@ -530,10 +551,12 @@ myths:
   - id: theft
     title:
       en: The theft of the hammer
+      pl: Kradzież młota
     claims:
       - id: theft-1
         text:
           en: Thor wakes and finds that his hammer has been stolen.
+          pl: Thor budzi się i odkrywa, że skradziono mu młot.
         cites:
           - source: poetic-edda
             work: thrymskvitha
@@ -562,6 +585,7 @@ myths:
       - id: theft-2
         text:
           en: "[[loki|Loki]] flies to the land of the giants in the feather-dress of the goddess [[freyja|Freyja]]."
+          pl: "[[loki|Loki]] leci do krainy olbrzymów w szacie z piór, która należy do bogini [[freyja|Frei]]."
         cites:
           - source: poetic-edda
             work: thrymskvitha
@@ -580,6 +604,7 @@ myths:
       - id: theft-3
         text:
           en: Thrym, the king of the giants, has hidden the hammer in the earth and will return it only for Freyja as his wife.
+          pl: Thrym, król olbrzymów, ukrył młot w ziemi i odda go tylko wtedy, gdy dostanie Freję za żonę.
         cites:
           - source: poetic-edda
             work: thrymskvitha
@@ -602,6 +627,7 @@ myths:
       - id: theft-4
         text:
           en: When Freyja angrily refuses, the god [[heimdall|Heimdall]] advises dressing Thor as the bride.
+          pl: Gdy Freja gniewnie odmawia, bóg [[heimdall|Heimdall]] radzi przebrać Thora za pannę młodą.
         cites:
           - source: poetic-edda
             work: thrymskvitha
@@ -626,6 +652,7 @@ myths:
       - id: theft-5
         text:
           en: Thor fears that the gods will call him unmanly, but Loki warns that without the hammer the giants will live in [[glossary:asgard|Asgard]].
+          pl: Thor boi się, że bogowie nazwą go niemęskim, ale Loki ostrzega, że jeśli zabraknie młota, w [[glossary:asgard|Asgardzie]] zamieszkają olbrzymi.
         cites:
           - source: poetic-edda
             work: thrymskvitha
@@ -648,6 +675,7 @@ myths:
       - id: theft-6
         text:
           en: At the feast Thor eats an ox and eight salmon, and Thrym says that he never saw a bride eat so much.
+          pl: Na uczcie Thor zjada wołu i osiem łososi, a Thrym mówi, że nigdy nie widział, by panna młoda tyle jadła.
         cites:
           - source: poetic-edda
             work: thrymskvitha
@@ -673,6 +701,12 @@ myths:
             quotes:
               - text: „Kiedyż, rzekł, tyle jadły dziewice! Gdzie narzeczone, z boskiego rodu, Tyle przy ślubie, wypiły miodu?“
                 fromImage: true
+                shown:
+                  pl:
+                    text: |-
+                      Kiedyż, rzekł, tyle jadły dziewice!
+                      Gdzie narzeczone, z boskiego rodu,
+                      Tyle przy ślubie, wypiły miodu?
         check:
           verdict: supported
           date: 2026-12-24
@@ -680,6 +714,7 @@ myths:
       - id: theft-7
         text:
           en: Loki, who has come as the bride's maid, answers that Freyja has eaten nothing for eight nights out of longing.
+          pl: Loki, który przybył jako służąca panny młodej, odpowiada, że Freja z tęsknoty nic nie jadła przez osiem nocy.
         cites:
           - source: poetic-edda
             work: thrymskvitha
@@ -704,6 +739,7 @@ myths:
       - id: theft-8
         text:
           en: When Thrym has the hammer brought in to hallow the bride, Thor kills him and all his people.
+          pl: Gdy Thrym każe wnieść młot, by uświęcić nim pannę młodą, Thor zabija Thryma i cały jego lud.
         cites:
           - source: poetic-edda
             work: thrymskvitha
@@ -738,10 +774,12 @@ myths:
   - id: kettle
     title:
       en: The kettle and the serpent
+      pl: Kocioł i wąż
     claims:
       - id: kettle-1
         text:
           en: The giant Aegir has to give the gods a feast, and he asks Thor to bring a kettle for the ale.
+          pl: Olbrzym Aegir musi urządzić bogom ucztę i prosi Thora, by przyniósł kocioł na piwo.
         cites:
           - source: poetic-edda
             work: hymiskvitha
@@ -772,6 +810,7 @@ myths:
       - id: kettle-2
         text:
           en: The god [[tyr|Tyr]] says that his father, the giant Hymir, has a kettle a mile deep.
+          pl: Bóg [[tyr|Tyr]] mówi, że jego ojciec, olbrzym Hymir, ma kocioł głęboki na milę.
         cites:
           - source: poetic-edda
             work: hymiskvitha
@@ -797,6 +836,7 @@ myths:
       - id: kettle-3
         text:
           en: Thor and Tyr go to Hymir's hall, and Thor rows out to sea with the giant.
+          pl: Thor i Tyr udają się do dworu Hymira, a Thor wypływa z olbrzymem na morze łodzią wiosłową.
         cites:
           - source: poetic-edda
             work: hymiskvitha
@@ -829,6 +869,7 @@ myths:
       - id: kettle-4
         text:
           en: Thor puts the head of an ox on his hook, and the Midgard serpent, which surrounds the whole earth, takes the bait.
+          pl: Thor nabija na hak głowę wołu, a wąż Midgardu, który otacza całą ziemię, chwyta przynętę.
         cites:
           - source: poetic-edda
             work: hymiskvitha
@@ -864,6 +905,7 @@ myths:
       - id: kettle-5
         text:
           en: Thor pulls it up to the boat and strikes its head with his hammer, but it sinks back into the sea.
+          pl: Thor podciąga węża do łodzi i uderza go młotem w głowę, ale wąż znów pogrąża się w morzu.
         cites:
           - source: poetic-edda
             work: hymiskvitha
@@ -889,6 +931,9 @@ myths:
             quotes:
               - text: Trzeszczały skały, wyła dzicz; stara się ziemia skurczyła
                 fromImage: true
+                shown:
+                  pl:
+                    text: Trzeszczały skały, wyła dzicz; stara się ziemia skurczyła
         check:
           verdict: supported
           date: 2026-12-24
@@ -896,6 +941,7 @@ myths:
       - id: kettle-6
         text:
           en: Hymir lets his guests have the kettle if they can carry it out, and Thor lifts it onto his head.
+          pl: Hymir pozwala gościom zabrać kocioł, jeśli zdołają go wynieść, a Thor unosi go i wkłada sobie na głowę.
         cites:
           - source: poetic-edda
             work: hymiskvitha
@@ -922,6 +968,7 @@ myths:
       - id: kettle-7
         text:
           en: Hymir comes after them with a throng of giants, and Thor kills the giants with Mjolnir.
+          pl: Hymir z tłumem olbrzymów rusza za gośćmi, a Thor zabija olbrzymów Mjolnirem.
         cites:
           - source: poetic-edda
             work: hymiskvitha
@@ -948,6 +995,7 @@ myths:
       - id: kettle-8
         text:
           en: Then he brings the kettle to the gods.
+          pl: Potem Thor przynosi kocioł bogom.
         cites:
           - source: poetic-edda
             work: hymiskvitha
@@ -967,10 +1015,12 @@ myths:
   - id: utgard
     title:
       en: The illusions of Utgard-Loki
+      pl: Iluzje Utgard-Lokiego
     claims:
       - id: utgard-1
         text:
           en: Thor, Loki and Thor's servants Thjalfi and Roskva travel east into Jotunheim, the land of the giants.
+          pl: Thor, Loki oraz słudzy Thora, Thjalfi i Roskwa, wędrują na wschód do Jotunheimu, krainy olbrzymów.
         cites:
           - source: prose-edda
             work: gylfe
@@ -998,6 +1048,7 @@ myths:
       - id: utgard-2
         text:
           en: They spend a night in a large hall, which turns out to be the glove of a huge man, Skrymir.
+          pl: Spędzają noc w wielkim dworze, który okazuje się rękawicą ogromnego człowieka, Skrymira.
         cites:
           - source: prose-edda
             work: gylfe
@@ -1022,6 +1073,7 @@ myths:
       - id: utgard-3
         text:
           en: Three times Thor strikes at the sleeping Skrymir with his hammer, but each time Skrymir wakes and talks of something falling on his head.
+          pl: Thor trzykrotnie wymierza młotem cios śpiącemu Skrymirowi, ale ten za każdym razem budzi się i mówi o czymś, co spadło mu na głowę.
         cites:
           - source: prose-edda
             work: gylfe
@@ -1054,6 +1106,7 @@ myths:
       - id: utgard-4
         text:
           en: They come to the stronghold of King Utgard-Loki, who is not the god Loki, and must show what they can do.
+          pl: Wędrowcy docierają do warowni króla Utgard-Lokiego, który nie jest bogiem Lokim, i muszą pokazać, co potrafią.
         cites:
           - source: prose-edda
             work: gylfe
@@ -1078,6 +1131,7 @@ myths:
       - id: utgard-5
         text:
           en: Thor cannot empty a drinking horn, lifts only one paw of a cat, and is brought to one knee by an old woman, Elli.
+          pl: Thor nie potrafi opróżnić rogu do picia i podnosi kotu tylko jedną łapę, a stara kobieta, Elli, zmusza go, by ukląkł na jedno kolano.
         cites:
           - source: prose-edda
             work: gylfe
@@ -1105,6 +1159,7 @@ myths:
       - id: utgard-6
         text:
           en: The next day Utgard-Loki reveals that he himself was Skrymir, and that he deceived Thor with illusions.
+          pl: Następnego dnia Utgard-Loki wyjawia, że to on był Skrymirem i że zwiódł Thora iluzjami.
         cites:
           - source: prose-edda
             work: gylfe
@@ -1127,6 +1182,7 @@ myths:
       - id: utgard-7
         text:
           en: One end of the drinking horn stood in the sea, the cat was the Midgard serpent, and Elli was old age.
+          pl: Jeden koniec rogu do picia tkwił w morzu, kot był wężem Midgardu, a Elli – starością.
         cites:
           - source: prose-edda
             work: gylfe
@@ -1149,6 +1205,7 @@ myths:
       - id: utgard-8
         text:
           en: Thor raises his hammer to strike, but the king and his stronghold have vanished.
+          pl: Thor wznosi młot do ciosu, ale król zniknął razem ze swoją warownią.
         cites:
           - source: prose-edda
             work: gylfe
@@ -1166,10 +1223,12 @@ myths:
   - id: duel
     title:
       en: The duel with Hrungnir
+      pl: Pojedynek z Hrungnirem
     claims:
       - id: duel-1
         text:
           en: The giant Hrungnir gets drunk among the gods and boasts that he will kill all of them except Freyja and Sif.
+          pl: Olbrzym Hrungnir upija się wśród bogów i przechwala się, że zabije ich wszystkich z wyjątkiem Frei i Sif.
         cites:
           - source: prose-edda
             work: poetical-diction
@@ -1189,6 +1248,7 @@ myths:
       - id: duel-2
         text:
           en: When the gods name Thor, he is there at once, and Hrungnir challenges him to a duel.
+          pl: Gdy bogowie wymawiają imię Thora, ten natychmiast się zjawia, a Hrungnir wyzywa go na pojedynek.
         cites:
           - source: prose-edda
             work: poetical-diction
@@ -1213,6 +1273,7 @@ myths:
       - id: duel-3
         text:
           en: Hrungnir's head, heart and shield are of stone.
+          pl: Hrungnir ma głowę, serce i tarczę z kamienia.
         cites:
           - source: poetic-edda
             work: harbarthsljoth
@@ -1238,6 +1299,7 @@ myths:
       - id: duel-4
         text:
           en: Thjalfi tells the giant that Thor will attack from below, and so the giant stands on his shield.
+          pl: Thjalfi mówi olbrzymowi, że Thor zaatakuje od dołu, więc olbrzym staje na swojej tarczy.
         cites:
           - source: prose-edda
             work: poetical-diction
@@ -1255,6 +1317,7 @@ myths:
       - id: duel-5
         text:
           en: Amid lightning and loud crashes Thor hurls his hammer, and Hrungnir throws his stone weapon against it.
+          pl: Wśród błyskawic i głośnego huku Thor ciska młotem, a Hrungnir rzuca w młot swoją kamienną bronią.
         cites:
           - source: prose-edda
             work: poetical-diction
@@ -1272,6 +1335,7 @@ myths:
       - id: duel-6
         text:
           en: The weapon breaks, and one piece strikes Thor's head and stays stuck in it.
+          pl: Broń olbrzyma pęka, a jeden z odłamków trafia Thora w głowę i w niej pozostaje.
         cites:
           - source: prose-edda
             work: poetical-diction
@@ -1294,6 +1358,7 @@ myths:
       - id: duel-7
         text:
           en: The hammer kills Hrungnir, but the giant's foot comes to lie on Thor's neck.
+          pl: Młot zabija Hrungnira, ale stopa olbrzyma opada na szyję Thora.
         cites:
           - source: poetic-edda
             work: harbarthsljoth
@@ -1320,6 +1385,7 @@ myths:
       - id: duel-8
         text:
           en: None of the gods can move it until Magni, Thor's son by the giantess Jarnsaxa, comes and throws it off.
+          pl: Żaden z bogów nie potrafi jej ruszyć; dopiero Magni, syn Thora i olbrzymki Jarnsaxy, przychodzi i ją zrzuca.
         cites:
           - source: prose-edda
             work: poetical-diction
@@ -1338,10 +1404,12 @@ myths:
   - id: last-battle
     title:
       en: The last battle
+      pl: Ostatnia bitwa
     claims:
       - id: end-1
         text:
           en: At Ragnarok Thor fights the Midgard serpent.
+          pl: W czasie Ragnarok Thor walczy z wężem Midgardu.
         cites:
           - source: poetic-edda
             work: voluspo
@@ -1373,6 +1441,7 @@ myths:
       - id: end-2
         text:
           en: He kills it, but he walks only nine steps before he falls dead from its venom.
+          pl: Zabija węża, ale robi tylko dziewięć kroków i pada martwy od jego jadu.
         cites:
           - source: poetic-edda
             work: voluspo
@@ -1397,6 +1466,7 @@ myths:
       - id: end-3
         text:
           en: When the earth has risen again from the sea, his sons Magni and Modi have Mjolnir.
+          pl: Po tym, jak ziemia znów wynurza się z morza, Mjolnir mają synowie Thora, Magni i Modi.
         cites:
           - source: poetic-edda
             work: vafthruthnismol
@@ -1424,10 +1494,12 @@ variants:
     of: kettle-5
     title:
       en: The cut fishing line
+      pl: Przecięty sznur wędki
     claims:
       - id: v-line-1
         text:
           en: In the *Prose Edda*, Hymir takes fright and cuts the line at the moment when Thor lifts his hammer.
+          pl: W *Eddzie prozaicznej* Hymir wpada w strach i przecina sznur wędki w chwili, gdy Thor unosi młot.
         cites:
           - source: prose-edda
             work: gylfe
@@ -1445,6 +1517,7 @@ variants:
       - id: v-line-2
         text:
           en: Thor throws the hammer after the serpent, but the teller of the story thinks that it still lives in the ocean.
+          pl: Thor rzuca za wężem młot, ale narrator tej opowieści sądzi, że wąż nadal żyje w oceanie.
         cites:
           - source: prose-edda
             work: gylfe
@@ -1463,10 +1536,12 @@ variants:
     of: end-1
     title:
       en: The wolf as his last enemy
+      pl: Wilk jako ostatni wróg
     claims:
       - id: v-enemy-1
         text:
           en: "The poems of the *Poetic Edda* disagree: in one of them, Loki says that Thor will fight the wolf that swallows Odin."
+          pl: "Pieśni *Eddy poetyckiej* nie są zgodne: w jednej z nich Loki mówi, że Thor będzie walczył z wilkiem, który połknie Odyna."
         cites:
           - source: poetic-edda
             work: voluspo
@@ -1500,10 +1575,12 @@ variants:
     of: symbol-mjolnir
     title:
       en: A club instead of the hammer
+      pl: Maczuga zamiast młota
     claims:
       - id: v-club-1
         text:
           en: In Saxo's *Danish History*, Thor fights for [[baldr|Baldr]] with a club in a battle at sea.
+          pl: W *Gesta Danorum* Saxo Gramatyka po stronie [[baldr|Baldura]] walczy w bitwie morskiej Thor, uzbrojony w maczugę.
         cites:
           - source: saxo
             passage: 3 p. 88
@@ -1521,6 +1598,7 @@ variants:
       - id: v-club-2
         text:
           en: When Baldr's enemy Hother cuts the club off at the handle, the gods flee.
+          pl: Gdy Hother, wróg Baldura, przerąbuje trzonek maczugi, bogowie uciekają.
         cites:
           - source: saxo
             passage: 3 p. 88
@@ -1539,6 +1617,7 @@ sections:
       - id: worship-1
         text:
           en: Saxo's *Danish History* says that people in Norway, Sweden and Denmark worshipped Thor and prayed to him.
+          pl: "*Gesta Danorum* Saxo Gramatyka podają, że ludzie w Norwegii, Szwecji i Danii czcili Thora i modlili się do niego."
         cites:
           - source: saxo
             passage: 6 p. 225
@@ -1556,6 +1635,7 @@ sections:
       - id: worship-2
         text:
           en: Saxo himself calls Thor a man skilled in sorcery who claimed to be a god.
+          pl: Sam Saxo nazywa Thora człowiekiem biegłym w czarach, który podawał się za boga.
         cites:
           - source: saxo
             passage: 6 p. 225
@@ -1572,6 +1652,7 @@ sections:
       - id: worship-3
         text:
           en: He adds that a day of the week, Thors-day, was named after Thor.
+          pl: Dodaje, że od imienia Thora nazwano dzień tygodnia, {{en|Thors-day}}, czyli „dzień Thora”.
         cites:
           - source: saxo
             passage: 6 p. 225

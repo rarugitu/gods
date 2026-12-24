@@ -1,3 +1,4 @@
+# Freyja. Approved by the checks in both languages, 2026-12-24.
 id: freyja
 pantheon: norse
 type: god
@@ -481,7 +482,7 @@ myths:
       - id: kin-4
         text:
           en: When Loki says that every god and elf at a feast has been Freyja's lover, she calls his tongue false.
-          pl: Gdy Loki mówi, że każdy bóg i elf na uczcie był kochankiem Frei, bogini odpowiada, że ma on kłamliwy język.
+          pl: Gdy Loki mówi, że każdy bóg i elf obecny na uczcie był kochankiem Frei, bogini odpowiada, że ma on kłamliwy język.
         cites:
           - source: poetic-edda
             work: lokasenna
@@ -708,7 +709,7 @@ myths:
       - id: ottar-3
         text:
           en: Freyja wakes the giantess Hyndla in her cave, to ride with her to [[glossary:valhalla|Valhalla]].
-          pl: Freja budzi w jaskini olbrzymkę Hyndlę, by razem z nią pojechać do [[glossary:valhalla|Walhalli]].
+          pl: Freja budzi olbrzymkę Hyndlę w jej jaskini, by razem z nią pojechać do [[glossary:valhalla|Walhalli]].
         cites:
           - source: poetic-edda
             work: hyndluljoth
@@ -1002,7 +1003,7 @@ myths:
       - id: necklace-7
         text:
           en: In the German edition of that book, [[heimdall|Heimdall]] and Loki contend for the necklace in the shape of seals.
-          pl: W niemieckim wydaniu tej księgi [[heimdall|Heimdall]] i Loki walczą o naszyjnik pod postacią fok.
+          pl: W niemieckim wydaniu tej księgi [[heimdall|Heimdall]] i Loki pod postacią fok walczą o naszyjnik.
         cites:
           - source: juengere-edda
             work: skaldskaparmal
@@ -1224,7 +1225,7 @@ myths:
       - id: priestess-4
         text:
           en: She becomes so famous that all women of rank are called by her name, from which comes the title "Frue".
-          pl: Staje się tak sławna, że jej imieniem nazywa się wszystkie dostojne kobiety; stąd pochodzi tytuł „Frue”.
+          pl: Staje się tak sławna, że jej imieniem nazywa się wszystkie kobiety wysokiego stanu; stąd pochodzi tytuł „Frue”.
         cites:
           - source: heimskringla
             work: ynglinga-saga
@@ -1330,12 +1331,33 @@ variants:
             date: 2026-12-24
             status: resolved
             answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
+flags:
+  - note: "“Women of rank” in priestess-4: „dostojne kobiety” or „kobiety wysokiego stanu”? Recommended: „kobiety wysokiego stanu”; „dostojne” speaks of bearing, not of rank."
+    by: checker
+    lang: pl
+    date: 2026-12-24
+    status: resolved
+    answer: "„Kobiety wysokiego stanu”, as recommended (standing rule of the owner, 2026-12-24)."
+  - note: "Names new with this page. Recommended: Od (Oda), never first in a sentence, because „od” is also a Polish word; Ottar (Ottara), Angantyr (Angantyra), Hyndla (Hyndli), Thrym (Thryma), Harbard (Harbarda), Folkwang (Folkwangu); Hnoss, Gerseme, Sessrumnir, Mardol, Horn, Gefn and Syr not declined."
+    by: checker
+    lang: pl
+    date: 2026-12-24
+    status: resolved
+    answer: "As recommended (standing rule of the owner, 2026-12-24)."
 checked:
   en:
     date: 2026-12-24
     fingerprint: sha256:6d5f1c991acd6bede2b4d692ce62fa9779bf50983942b28cdb93e3334684e0b3
+  pl:
+    date: 2026-12-24
+    fingerprint: sha256:d39832c7d44254f97d68097da6b289be5d8e196ee6c6eb3a4afd110b4568f8da
+    of: sha256:46529a94bc4f3663946355eb75b44808990b7c195942b70f89ba47a464a778bd
 approvals:
   en:
     by: checks
     date: 2026-12-24
     fingerprint: sha256:6d5f1c991acd6bede2b4d692ce62fa9779bf50983942b28cdb93e3334684e0b3
+  pl:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:d39832c7d44254f97d68097da6b289be5d8e196ee6c6eb3a4afd110b4568f8da
