@@ -262,7 +262,7 @@ const PRINTED: Record<string, [string, string]> = {
   ],
   saxo: [
     "Saxo Grammaticus, *Danish History*, book~2, p.~54, trans. Elton",
-    "Saxo Gramatyk, *Gesta Danorum*, księga~2, s.~54, przeł. Elton",
+    "Saxo Gramatyk, *Gesta Danorum*, ks.~2, s.~54, przeł. Elton",
   ],
   heimskringla: [
     "Snorri Sturluson, *Heimskringla*, Ynglinga Saga 4, trans. Laing",

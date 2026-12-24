@@ -359,7 +359,7 @@ The table gives the example address of each scheme and the line the site prints 
 | 14 | `poetic-edda` | `voluspo 45–46` | Poem, stanza in Bellows's numbering | *Poetic Edda*, Voluspo 45–46, trans. Bellows | *Edda poetycka*, Voluspo 45–46, przeł. Bellows |
 | 15 | `prose-edda` | `gylfe 20–22` | Part, Anderson's paragraph | Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 20–22, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, The Fooling of Gylfe 20–22, przeł. Anderson |
 | 16 | `edda-lelewel` | `ed-1828 p. 45` | Edition, printed page | *Edda (1828)*, p. 45, trans. Brodziński | *Edda (1828)*, s. 45, przeł. Brodziński |
-| 17 | `saxo` | `2 p. 54` | Book, printed page | Saxo Grammaticus, *Danish History*, book 2, p. 54, trans. Elton | Saxo Gramatyk, *Gesta Danorum*, księga 2, s. 54, przeł. Elton |
+| 17 | `saxo` | `2 p. 54` | Book, printed page | Saxo Grammaticus, *Danish History*, book 2, p. 54, trans. Elton | Saxo Gramatyk, *Gesta Danorum*, ks. 2, s. 54, przeł. Elton |
 | 18 | `heimskringla` | `ynglinga-saga 4` | Saga, chapter | Snorri Sturluson, *Heimskringla*, Ynglinga Saga 4, trans. Laing | Snorri Sturluson, *Heimskringla*, Saga o Ynglingach 4, przeł. Laing |
 | 19 | `edition-notes` | `iliada-3 p. 159` | Volume, printed page | *Iliada (Dmochowski), vol. 3*, p. 159 | *Iliada (Dmochowski), t. 3*, s. 159 |
 | 20 | `smith` | `Zeus` | Headword | Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Zeus | Smith, *Dictionary of Greek and Roman Biography and Mythology*, hasło Zeus |

@@ -90,7 +90,7 @@ test("a book, a chapter or a fable before a page", () => {
   ]);
   assert.deepEqual(printed("saxo", undefined, "2 p. 54"), [
     "book~2, p.~54",
-    "księga~2, s.~54",
+    "ks.~2, s.~54",
   ]);
   assert.deepEqual(printed("bulfinch", undefined, "3 p. 40"), [
     "ch.~3, p.~40",
