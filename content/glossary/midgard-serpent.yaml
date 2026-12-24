@@ -22,6 +22,10 @@ claims:
         quotes:
           - text: Loke had yet more children. A giantess in Jotunheim, hight Angerboda. With her he be- gat three children.
           - text: the second, Jormungand, that is, the Midgard- serpent
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:1702349a52f8e2c0
   - id: g2
     text:
       en: It lies in the sea around the whole earth and bites its own tail.
@@ -34,6 +38,10 @@ claims:
           - 100
         quotes:
           - text: There waxed the serpent so that he lies in the midst of the ocean, surrounds all the earth, and bites his own tail.
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:837323f1ff7f6825
   - id: g3
     text:
       en: At the end of the world it is killed by [[norse/thor|Thor]], who dies of its venom.
@@ -47,3 +55,17 @@ claims:
         quotes:
           - text: Thor gets great renown by slaying the Midgard- serpent, but retreats only nine paces when he falls to the earth dead, poisoned by the venom that the serpent blows on him.
           - text: over the earth and burns up all the world
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:27fe4d817f6f470d
+checked:
+  en:
+    date: 2026-12-24
+    fingerprint: sha256:c17ebb89dd084e884e392e354ee23983b48df0346fe60393f0d6d5704099a909
+approvals:
+  en:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:c17ebb89dd084e884e392e354ee23983b48df0346fe60393f0d6d5704099a909
+    with: norse/loki

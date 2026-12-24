@@ -21,6 +21,10 @@ domains:
         quotes:
           - text: Freyja is the most famous of the goddesses.
           - text: She is fond of love ditties, and it is good to call on her in love affairs.
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:c1a2b1aa5f364353
   - domain: dead
     cites:
       - source: poetic-edda
@@ -44,6 +48,10 @@ domains:
         quotes:
           - text: Freyja is the most famous of the goddesses.
           - text: when she rides to the battle, one half of the slain belong to her, and the other half to Odin.
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:9cd240bc67a363fd
 symbols:
   - id: symbol-brisingamen
     name:
@@ -67,6 +75,10 @@ symbols:
           - 87
         quotes:
           - text: Sie war die Befigerin des Brifingamen und heißt auch Wanen⸗Dis.
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:4e3e628c5eb55d5f
   - id: feather-dress
     name:
       en: feather dress
@@ -88,6 +100,10 @@ symbols:
           - 165
         quotes:
           - text: if Freyja would lend him the falcon-guise that she had
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:e20fb17b4c52cb07
   - id: cats
     name:
       en: two cats
@@ -101,6 +117,10 @@ symbols:
         quotes:
           - text: Freyja is the most famous of the goddesses.
           - text: When she goes abroad, she drives in a car drawn by two cats.
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:7e2f5f83c68feb14
 relatives:
   - id: parent-njord
     kind: parent
@@ -125,6 +145,10 @@ relatives:
         quotes:
           - text: Njord, in Noatun, afterward begat two
           - text: a son, by name Fray, and a daughter, by name Freyja.
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:789deba562848f95
   - id: parent-sister
     kind: parent
     name:
@@ -150,6 +174,10 @@ relatives:
             page: 202
           - text: having had two children by his sister before he came among the gods.
             page: 203
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:b4b2ab365a2723aa
   - id: sibling-freyr
     kind: sibling
     name:
@@ -173,6 +201,10 @@ relatives:
           - 131
         quotes:
           - text: Freyja, the sister of Freyr, is the fairest of the goddesses
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:85b234dc9758d7b1
   - id: consort-od
     kind: consort
     name:
@@ -202,6 +234,10 @@ relatives:
           - 52
         quotes:
           - text: "Oth’s bride : Freyja"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:bc3dd17e66f8a3dc
   - id: child-hnoss
     kind: child
     name:
@@ -216,6 +252,10 @@ relatives:
         quotes:
           - text: The sixth is Freyja, who is ranked with Frigg. She is wedded to the man whose name is Oder
           - text: their daughter's name is Hnos
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:4a0f371053ed3ab3
   - id: child-gerseme
     kind: child
     name:
@@ -231,6 +271,10 @@ relatives:
         quotes:
           - text: Freya alone remained of the gods
           - text: Her husband was called Oder, and her daughters Hnoss and Gerseme.
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:bef2c8bbf0f039ed
 summary:
   - id: s1
     text:
@@ -244,6 +288,10 @@ summary:
           - 94
         quotes:
           - text: Freyja is the most famous of the goddesses.
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:4637442756869d75
   - id: s2
     text:
       en: It says that it is good to call on her in matters of love.
@@ -257,6 +305,10 @@ summary:
         quotes:
           - text: Freyja is the most famous of the goddesses.
           - text: She is fond of love ditties, and it is good to call on her in love affairs.
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:f13999de8dcb99dd
   - id: s3
     text:
       en: She is the daughter of [[njord|Njord]] and the sister of [[freyr|Freyr]].
@@ -278,6 +330,10 @@ summary:
         quotes:
           - text: Njord, in Noatun, afterward begat two
           - text: a son, by name Fray, and a daughter, by name Freyja.
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:a28942c437a5fd58
   - id: s4
     text:
       en: Her husband Od has gone far away, and she weeps tears of red gold for him.
@@ -291,9 +347,13 @@ summary:
         quotes:
           - text: The sixth is Freyja, who is ranked with Frigg. She is wedded to the man whose name is Oder
           - text: Oder went far away. Freyja weeps for him, but her tears are red gold.
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:3b841d248eca32ba
   - id: s5
     text:
-      en: She owns the necklace [[glossary:brisingamen|Brisingamen]], and half of those who fall in battle belong to her.
+      en: She owns the necklace [[glossary:brisingamen|Brisingamen]], and half of the slain belong to her when she rides to battle.
     cites:
       - source: prose-edda
         work: gylfe
@@ -313,6 +373,11 @@ summary:
         quotes:
           - text: She is called Mardol, Horn, Gefn, and Syr. She has the neck- lace Brising
           - text: Freyja has many names
+    check:
+      verdict: partly
+      note: "The condition is missing. The cited lines give her half of the slain when she rides to the battle, not half of all who fall. The necklace is supported."
+      date: 2026-12-24
+      fingerprint: sha256:2ff137378b8e8ade
 myths:
   - id: kin
     title:
@@ -320,7 +385,7 @@ myths:
     claims:
       - id: kin-1
         text:
-          en: The editor's notes to the *Poetic Edda* name Njord and his children Freyr and Freyja as the chief of the [[glossary:aesir-and-vanir|Vanir]].
+          en: Bellows, the translator of the *Poetic Edda*, names Njord and his children Freyr and Freyja as chief among the [[glossary:aesir-and-vanir|Vanir]].
         cites:
           - source: edition-notes
             work: poetic-edda
@@ -330,6 +395,16 @@ myths:
               - 50
             quotes:
               - text: Chief among the Wanes were Njorth and his children, Freyr and Freyja
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:295204f38a869c11
+        flags:
+          - note: 'The editor is not named, and "as the chief of the Vanir" does not fit three persons. Recommended: "Bellows, the translator of the *Poetic Edda*, names Njord and his children Freyr and Freyja as chief among the [[glossary:aesir-and-vanir|Vanir]]."'
+            by: checker
+            date: 2026-12-24
+            status: resolved
+            answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
       - id: kin-loki
         text:
           en: In the *Poetic Edda*, [[loki|Loki]] says that [[njord|Njord]] had [[freyr|Freyr]] with his own sister.
@@ -351,27 +426,41 @@ myths:
               - 203
             quotes:
               - text: "The son: Freyr."
-      - id: kin-saga
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:0d6c2883415934e8
+      - id: v-noatun-1
         text:
-          en: The *Heimskringla*, a chronicle of kings, says that he married her among the Vanir, and that Freyr and Freyja are their children.
+          en: In the *Prose Edda*, Njord has Freyr and Freyja in Noatun, after he has come to the gods as a hostage.
         cites:
-          - source: heimskringla
-            work: ynglinga-saga
-            passage: "4"
-            volume: heimskringla-1
+          - source: prose-edda
+            work: gylfe
+            passage: 23–24
+            volume: prose-edda
             pages:
-              - 242
-              - 243
+              - 92
+              - 93
             quotes:
-              - text: CHRONICLE OF THE
-                page: 242
-              - text: KINGS OF NORWAY.
-                page: 243
-              - text: While Niord was with the Vanaland people he had taken his own sister in marriage, for that was allowed by their law; and their children were Freyn and Freya.
-                page: 243
+              - text: gave him as a hostage to the gods
+                page: 92
+              - text: Njord, in Noatun, afterward begat two
+                page: 93
+              - text: a son, by name Fray, and a daughter, by name Freyja.
+                page: 93
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:44947bc462debfa8
+        flags:
+          - note: 'The main version is not the one of the higher rank (guide, section 7, rule 1). On when and where Freyr and Freyja are born, the Prose Edda (row 15) outranks the Heimskringla (row 18), but kin-saga stands in the main text and this sentence in the variants. Loki''s words in the Poetic Edda do not touch the point. Recommended: change places. This sentence goes into the story after kin-loki, unchanged; the variant, "Born among the Vanir", of this sentence, reads: "The *Heimskringla*, a chronicle of kings, says that Njord married his own sister among the Vanir, and that Freyr and Freyja are their children."; v-noatun-2 is left out.'
+            by: checker
+            date: 2026-12-24
+            status: resolved
+            answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
       - id: kin-4
         text:
-          en: When Loki says that every god and elf at a feast has been her lover, she calls his tongue false.
+          en: When Loki says that every god and elf at a feast has been Freyja's lover, she calls his tongue false.
         cites:
           - source: poetic-edda
             work: lokasenna
@@ -395,6 +484,16 @@ myths:
               - 191
             quotes:
               - text: To this feast came Othin and Frigg, his wife.
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:b3e34d9db9568f31
+        flags:
+          - note: '"Her" and "she" have no name in the sentence, and the woman named last before it is Njord''s sister. Recommended: "When Loki says that every god and elf at a feast has been Freyja''s lover, she calls his tongue false."'
+            by: checker
+            date: 2026-12-24
+            status: resolved
+            answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
   - id: od
     title:
       en: Freyja and Od
@@ -411,6 +510,10 @@ myths:
               - 105
             quotes:
               - text: The sixth is Freyja, who is ranked with Frigg. She is wedded to the man whose name is Oder
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:f509838325cb5335
       - id: od-2
         text:
           en: Their daughter Hnoss is so fair that all fair and precious things are named after her.
@@ -424,6 +527,10 @@ myths:
             quotes:
               - text: The sixth is Freyja, who is ranked with Frigg. She is wedded to the man whose name is Oder
               - text: their daughter's name is Hnos, and she is so fair that all things fair and precious are called, from her name, Hnos.
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:892c5e10a3268539
       - id: od-3
         text:
           en: Od goes far away, and Freyja weeps for him; her tears are red gold.
@@ -437,9 +544,13 @@ myths:
             quotes:
               - text: The sixth is Freyja, who is ranked with Frigg. She is wedded to the man whose name is Oder
               - text: Oder went far away. Freyja weeps for him, but her tears are red gold.
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:b0fe4a3f36d3f272
       - id: od-4
         text:
-          en: She comes to many peoples in search of him, and changes her name among them.
+          en: She travels in search of him, and changes her name as she goes.
         cites:
           - source: prose-edda
             work: gylfe
@@ -450,6 +561,16 @@ myths:
             quotes:
               - text: Freyja has many names, and the reason therefor is that she changed her name among the various nations to
               - text: she came in search of Oder.
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:e49ad6e45777f6e0
+        flags:
+          - note: 'Anderson and the German edition disagree (guide, section 2, rule 7): Anderson has "among the various nations", the German "durch unbekannte Lande", through unknown lands (Gylfis Betörung 35, scan page 87). Recommended, carried by both: "She travels in search of him, and changes her name as she goes."'
+            by: checker
+            date: 2026-12-24
+            status: resolved
+            answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
       - id: od-5
         text:
           en: So she is also called Mardol, Horn, Gefn and Syr.
@@ -463,6 +584,10 @@ myths:
             quotes:
               - text: Freyja has many names
               - text: She is called Mardol, Horn, Gefn, and Syr.
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:0d9bd0e6a4495851
       - id: od-6
         text:
           en: The *Prose Edda* adds that "Freyja's tears" is a name for gold.
@@ -476,13 +601,17 @@ myths:
             quotes:
               - text: How shall gold be named ?
               - text: Freyja's tears
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:f3962c260cd46236
   - id: ottar
     title:
       en: Freyja and Ottar
     claims:
       - id: ottar-1
         text:
-          en: Young Ottar has bet with Angantyr, as the editor's notes explain, on which of them has the nobler ancestors.
+          en: Young Ottar, as Bellows explains, has bet with Angantyr on which of them has the nobler ancestors.
         cites:
           - source: poetic-edda
             work: hyndluljoth
@@ -500,21 +629,38 @@ myths:
               - 258
             quotes:
               - text: Ottar has made a wager of his entire inheritance with Angantyr regarding the relative loftiness of their ancestry
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:2cbdce738136b53c
+        flags:
+          - note: 'The editor is not named. Recommended: "Young Ottar, as Bellows explains, has bet with Angantyr on which of them has the nobler ancestors."'
+            by: checker
+            date: 2026-12-24
+            status: resolved
+            answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
       - id: ottar-2
         text:
-          en: He has built Freyja a shrine of stones, and he has always trusted in the goddesses.
+          en: Freyja says that he has built her a shrine of stones, and that he has always trusted in the goddesses.
         cites:
           - source: poetic-edda
             work: hyndluljoth
-            passage: "10"
+            passage: 7–10
             volume: poetic-edda
             pages:
+              - 260
               - 261
             quotes:
+              - text: "Frey j a spake: 7. “Wild dreams, methinks, are thine when thou sayest My lover is with me on the way of the slain"
+                page: 260
               - text: For me a shrine
+                page: 261
               - text: of stones he made
+                page: 261
               - text: In the goddesses ever
+                page: 261
               - text: did Ottar trust.
+                page: 261
           - source: edition-notes
             work: poetic-edda
             passage: p. 218
@@ -524,6 +670,11 @@ myths:
             quotes:
               - text: by rich offerings
               - text: has induced Freyja to assist him
+        check:
+          verdict: partly
+          note: "Only Freyja says this, in her speech to Hyndla, to whom she also denies that the boar is Ottar. The sentence tells it as fact."
+          date: 2026-12-24
+          fingerprint: sha256:4a2a446f14874db1
       - id: ottar-3
         text:
           en: Freyja wakes the giantess Hyndla in her cave, to ride with her to [[glossary:valhalla|Valhalla]].
@@ -544,9 +695,13 @@ myths:
               - 258
             quotes:
               - text: Freyja, having turned Ottar for purposes of disguise into a boar, calls on the giantess Hyndla
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:fe8c7b14e1a931bf
       - id: ottar-4
         text:
-          en: She herself rides a boar, which the notes explain is Ottar in disguise.
+          en: Freyja herself rides a boar, which Bellows explains is Ottar in disguise.
         cites:
           - source: poetic-edda
             work: hyndluljoth
@@ -568,6 +723,16 @@ myths:
                 page: 258
               - text: The boar on which Freyja rides (“my worthy steed”) is, of course, Ottar.
                 page: 259
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:361d1f3ea0c6f5ec
+        flags:
+          - note: '"She herself" can be Hyndla, who is named last. Recommended: "Freyja herself rides a boar, which Bellows explains is Ottar in disguise."'
+            by: checker
+            date: 2026-12-24
+            status: resolved
+            answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
       - id: ottar-5
         text:
           en: At Freyja's wish, Hyndla names Ottar's forefathers and his kin.
@@ -587,6 +752,10 @@ myths:
                 page: 262
               - text: And all are thy kinsmen, Ottar, thou fool!
                 page: 263
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:77bac3904900abf3
       - id: ottar-6
         text:
           en: Freyja then asks for a beer of memory, so that he can repeat every word on the third morning.
@@ -603,9 +772,13 @@ myths:
                 page: 271
               - text: The third morn hence he may hold in mind, When their races Ottar and Angantyr tell.
                 page: 272
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:ae90760707cec649
       - id: ottar-7
         text:
-          en: Hyndla gives way only when Freyja surrounds her with flames, and she wishes the drink full of poison.
+          en: When Freyja surrounds her with flames, Hyndla gives way, but she wishes the drink full of poison.
         cites:
           - source: poetic-edda
             work: hyndluljoth
@@ -621,6 +794,16 @@ myths:
                 page: 272
               - text: Flames I see burning, the earth is on fire, And each for his life the price must lose; Bring then to Ottar the draught of beer, Of venom full for an evil fate.
                 page: 273
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:b0134b381a799e86
+        flags:
+          - note: 'The second "she" can be Freyja. Recommended: "When Freyja surrounds her with flames, Hyndla gives way, but she wishes the drink full of poison."'
+            by: checker
+            date: 2026-12-24
+            status: resolved
+            answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
       - id: ottar-8
         text:
           en: Freyja answers that the curse will do no harm and that Ottar will have a good drink.
@@ -634,6 +817,10 @@ myths:
             quotes:
               - text: "Freyja spake : 51. “Thine evil words shall work no ill"
               - text: A drink full fair shall Ottar find, If of all the gods the favor I get.
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:436e5cbbb5a73e6d
   - id: necklace
     title:
       en: The necklace of the Brisings
@@ -659,6 +846,10 @@ myths:
               - 199
             quotes:
               - text: the Brisings’ necklace, which appears in the Thrymskvitha as Freyja’s
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:d034a5318d12475d
       - id: necklace-2
         text:
           en: When the hammer of [[thor|Thor]] is stolen, she lends Loki her feather dress to look for it.
@@ -688,6 +879,10 @@ myths:
               - 215
             quotes:
               - text: this flying equipment of Freyja’s
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:eb66c3d71bf4d4ca
       - id: necklace-3
         text:
           en: The giant Thrym will give the hammer back only if he wins Freyja as his wife.
@@ -700,6 +895,10 @@ myths:
               - 217
             quotes:
               - text: Thrym, king of the giants, keeps thy hammer, And back again shall no man bring it If Freyja he wins not to be his wife.
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:bd039738dd97ab5c
       - id: necklace-4
         text:
           en: Told to put on a bridal veil, she snorts with anger; the home of the gods shakes, and the necklace bursts.
@@ -713,6 +912,10 @@ myths:
             quotes:
               - text: Bind on, Freyja, the bridal veil
               - text: Wrathful was Freyja, and fiercely she snorted, And the dwelling great of the gods was shaken, And burst was the mighty Brisings’ necklace
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:c60dfda4d8a488b0
       - id: necklace-5
         text:
           en: So Thor goes to the giants dressed as the bride, and he wears the necklace.
@@ -727,6 +930,10 @@ myths:
               - text: Then bound they on Thor the bridal veil, And next the mighty Brisings’ necklace.
               - text: We two shall haste to the giants’ home.
               - text: And Othin’s son sought Jotunheim.
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:fa3af5a2a6e4b6bd
       - id: necklace-6
         text:
           en: A song in the *Prose Edda* calls Loki the thief of Brisingamen.
@@ -740,6 +947,10 @@ myths:
             quotes:
               - text: Brisingamen's thief Afterward brought Idun To the gard of the giant.
               - text: You shall, cunning Loke
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:f6061e111c46e65f
       - id: necklace-7
         text:
           en: In the German edition of that book, [[heimdall|Heimdall]] and Loki contend for the necklace in the shape of seals.
@@ -753,6 +964,10 @@ myths:
             quotes:
               - text: als er den Aandel mit Loßi hatte um das Brifingenhalsband
               - text: daß fie (Heimdall und Loki) in Seehundsgeftalt waren
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:2bee6a7cf2adccaa
   - id: slain
     title:
       en: Half of the slain
@@ -778,6 +993,10 @@ myths:
             quotes:
               - text: Freyja is the most famous of the goddesses.
               - text: She has in heaven a dwelling which is called Folkvang
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:9d81f52e26b533e7
       - id: slain-2
         text:
           en: One poem of the *Poetic Edda* says that she decides there who shall have seats in the hall.
@@ -794,6 +1013,10 @@ myths:
                 page: 130
               - text: Who shall have seats in the hall
                 page: 131
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:79c6ceba6bffb513
       - id: slain-3
         text:
           en: Each day she chooses half of the dead, and [[odin|Odin]] has the other half.
@@ -829,6 +1052,10 @@ myths:
                 shown:
                   pl:
                     text: Połowę ginących co dzień ona wybiera, połowę Odyn.
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:b4de2b791a171354
       - id: slain-4
         text:
           en: The *Prose Edda* says that half of the slain are hers when she rides to battle.
@@ -842,6 +1069,10 @@ myths:
             quotes:
               - text: Freyja is the most famous of the goddesses.
               - text: when she rides to the battle, one half of the slain belong to her, and the other half to Odin.
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:63eea6d5cbefb5ba
       - id: slain-5
         text:
           en: Her hall, Sessrumnir, is large and beautiful.
@@ -855,6 +1086,10 @@ myths:
             quotes:
               - text: Freyja is the most famous of the goddesses.
               - text: Her hall is Sesrymner, and it is large and beau- tiful.
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:131446e12d36c214
       - id: slain-6
         text:
           en: Two cats draw her chariot when she travels.
@@ -868,13 +1103,17 @@ myths:
             quotes:
               - text: Freyja is the most famous of the goddesses.
               - text: When she goes abroad, she drives in a car drawn by two cats.
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:1bb6ebf5a559e87a
   - id: priestess
     title:
       en: Freyja in the Heimskringla
     claims:
       - id: priestess-1
         text:
-          en: In the *Heimskringla*, Freyja is a priestess of the sacrifices among the people of Odin.
+          en: In the *Heimskringla*, a chronicle of kings, Freyja is a priestess of the sacrifices among the people of Odin.
         cites:
           - source: heimskringla
             work: ynglinga-saga
@@ -885,6 +1124,10 @@ myths:
             quotes:
               - text: Odin placed Niord and Frey as priests of the sacrifices, and they became deities of the Asaland people.
               - text: daughter Freya was priestess of the sacrifices
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:e6066b8662a65cbb
       - id: priestess-2
         text:
           en: She is the first to teach them the magic of the Vanir.
@@ -897,6 +1140,10 @@ myths:
               - 243
             quotes:
               - text: daughter Freya was priestess of the sacrifices, and first taught the Asaland people the magic art, as it was in use and fashion among the Vanaland people.
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:0ae8795401612e81
       - id: priestess-3
         text:
           en: She alone is left of the gods in the end, and she continues the sacrifices.
@@ -910,6 +1157,10 @@ myths:
             quotes:
               - text: Freya alone remained of the gods
               - text: Freya continued the blood- sacrifices.
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:48f0b5038736aa56
       - id: priestess-4
         text:
           en: She becomes so famous that all women of rank are called by her name, from which comes the title "Frue".
@@ -922,48 +1173,34 @@ myths:
               - 250
             quotes:
               - text: Freya alone remained of the gods, and she became on this account so celebrated that all women of dis- tinction were called by her name, whence they now have the title Frue
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:c0b0e3d920f57020
 variants:
-  - id: v-noatun
-    of: kin
+  - id: v-vanir
+    of: v-noatun-1
     title:
-      en: Born in Noatun
+      en: Born among the Vanir
     claims:
-      - id: v-noatun-1
+      - id: v-vanir-1
         text:
-          en: In the *Prose Edda*, Njord has Freyr and Freyja in Noatun, after he has come to the gods as a hostage.
+          en: The *Heimskringla*, a chronicle of kings, says that Njord married his own sister among the Vanir, and that Freyr and Freyja are their children.
         cites:
-          - source: prose-edda
-            work: gylfe
-            passage: 23–24
-            volume: prose-edda
+          - source: heimskringla
+            work: ynglinga-saga
+            passage: "4"
+            volume: heimskringla-1
             pages:
-              - 92
-              - 93
+              - 242
+              - 243
             quotes:
-              - text: gave him as a hostage to the gods
-                page: 92
-              - text: Njord, in Noatun, afterward begat two
-                page: 93
-              - text: a son, by name Fray, and a daughter, by name Freyja.
-                page: 93
-      - id: v-noatun-2
-        text:
-          en: The book does not name their mother.
-        cites:
-          - source: prose-edda
-            work: gylfe
-            passage: "24"
-            volume: prose-edda
-            pages:
-              - 93
-              - 94
-            quotes:
-              - text: Njord, in Noatun, afterward begat two
-                page: 93
-              - text: a son, by name Fray, and a daughter, by name Freyja. They were fair of face, and
-                page: 93
-              - text: mighty. Frey is the most famous of the asas.
-                page: 94
+              - text: CHRONICLE OF THE
+                page: 242
+              - text: KINGS OF NORWAY.
+                page: 243
+              - text: While Niord was with the Vanaland people he had taken his own sister in marriage, for that was allowed by their law; and their children were Freyn and Freya.
+                page: 243
   - id: v-daughters
     of: od-2
     title:
@@ -982,6 +1219,10 @@ variants:
             quotes:
               - text: Freya alone remained of the gods
               - text: Her husband was called Oder, and her daughters Hnoss and Gerseme.
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:c810b588411b523d
   - id: v-slain
     of: slain-3
     title:
@@ -989,7 +1230,7 @@ variants:
     claims:
       - id: v-slain-1
         text:
-          en: In another poem of the *Poetic Edda*, the ferryman Harbard says that the noble who fall in battle belong to Odin.
+          en: In another poem of the *Poetic Edda*, the ferryman Harbard, who is Odin in disguise, says that Odin has the noble who fall in battle.
         cites:
           - source: poetic-edda
             work: harbarthsljoth
@@ -1007,4 +1248,14 @@ variants:
             pages:
               - 161
             quotes:
-              - text: the ferryman Harbarth
+              - text: being Thor and Othin, the latter appearing in the disguise of the ferryman Harbarth
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:092652b1ab057807
+        flags:
+          - note: 'The reader is not told that the ferryman is Odin himself, though the cited note says so on the same page. Recommended: "In another poem of the *Poetic Edda*, the ferryman Harbard, who is Odin in disguise, says that Odin has the noble who fall in battle."; the quote of the note then runs on to "the latter appearing in the disguise of the ferryman Harbarth".'
+            by: checker
+            date: 2026-12-24
+            status: resolved
+            answer: "Done as recommended (standing rule of the owner, 2026-12-24)."

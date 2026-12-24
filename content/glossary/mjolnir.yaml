@@ -19,6 +19,10 @@ claims:
         quotes:
           - text: Thor has two goats, by name Tangnjost and Tangrisner
           - text: One of them is the hammer Mjolner, which the frost-giants and mountain-giants well know when it is raised ; and this is not to be wondered at, for with it he has split many a skull of their fathers or friends.
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:bfbddfb849541bce
   - id: g2
     text:
       en: It is the work of the dwarf Sindri, and its only fault is a rather short handle.
@@ -40,6 +44,10 @@ claims:
             page: 199
           - text: but it had one fault, which was, that the handle was rather short.
             page: 200
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:4684eb4352fb7c0a
   - id: g3
     text:
       en: However far Thor throws it, it comes back to his hand.
@@ -56,3 +64,17 @@ claims:
             page: 199
           - text: it would never fly so far that it did not return to his hand
             page: 200
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:1dc9a0af799bfa00
+checked:
+  en:
+    date: 2026-12-24
+    fingerprint: sha256:9a1170c5d8f01f1c9a94ca72fe05ecd4cdb4a91917b5e3327d9805ccf635fbba
+approvals:
+  en:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:9a1170c5d8f01f1c9a94ca72fe05ecd4cdb4a91917b5e3327d9805ccf635fbba
+    with: norse/loki

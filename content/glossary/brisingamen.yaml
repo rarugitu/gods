@@ -26,9 +26,13 @@ claims:
           - 199
         quotes:
           - text: the Brisings’ necklace, which appears in the Thrymskvitha as Freyja’s
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:49aebe777cd2d26c
   - id: g2
     text:
-      en: According to the editor's notes to the *Poetic Edda*, the Brisings are the dwarfs who made it.
+      en: According to Bellows, the translator of the *Poetic Edda*, the Brisings are the dwarfs who made it.
     cites:
       - source: edition-notes
         work: poetic-edda
@@ -38,6 +42,16 @@ claims:
           - 217
         quotes:
           - text: a marvelous necklace fashioned by the dwarfs, here called Brisings
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:18195e04eb20eab5
+    flags:
+      - note: 'The editor is not named (guide, section 5, rule 3). Recommended: "According to Bellows, the translator of the *Poetic Edda*, the Brisings are the dwarfs who made it."'
+        by: checker
+        date: 2026-12-24
+        status: resolved
+        answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
   - id: g3
     text:
       en: "[[norse/thor|Thor]] wears it when he goes to the giants dressed as a bride."
@@ -52,3 +66,7 @@ claims:
           - text: Then bound they on Thor the bridal veil, And next the mighty Brisings’ necklace.
           - text: We two shall haste to the giants’ home.
           - text: And Othin’s son sought Jotunheim.
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:a2be7910e6ad8397

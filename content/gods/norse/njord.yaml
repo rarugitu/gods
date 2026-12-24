@@ -359,10 +359,11 @@ myths:
           - note: 'A variant is due (guide, section 7): in the Heimskringla, chapter 4 (scan page 242), Kvasir is not made by the gods but is the wisest man of the Vanir. Recommended: a variant of this sentence, "Kvasir among the Vanir": "In the *Heimskringla*, Kvasir is the wisest man of the Vanir, whom they send to [[odin|Odin]]''s people when peace is made."'
             by: checker
             date: 2026-12-24
-            status: open
+            status: resolved
+            answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
       - id: war-5
         text:
-          en: "The Vanir give the gods a hostage: Njord, who has grown up in their home, Vanaheim."
+          en: "The Vanir give the gods a hostage: Njord, who has grown up in Vanaheim, the home of the Vanir."
         cites:
           - source: poetic-edda
             work: vafthruthnismol
@@ -391,7 +392,8 @@ myths:
           - note: '"Their home" can mean the gods or the Vanir. Recommended: "The Vanir give the gods a hostage: Njord, who has grown up in Vanaheim, the home of the Vanir."'
             by: checker
             date: 2026-12-24
-            status: open
+            status: resolved
+            answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
       - id: war-6
         text:
           en: In return the Vanir receive the god Honir.
@@ -511,7 +513,7 @@ myths:
           fingerprint: sha256:e03512b5281c3c6f
       - id: noatun-3
         text:
-          en: The editor's notes to the poem explain the name Noatun as "Ships'-Haven".
+          en: Bellows, the translator of the *Poetic Edda*, explains the name Noatun as "Ships'-Haven".
         cites:
           - source: edition-notes
             work: poetic-edda
@@ -529,7 +531,8 @@ myths:
           - note: 'The editor is not named (guide, section 5, rule 3; the pages of the Greek gods name Frazer). Recommended: "Bellows, the translator of the *Poetic Edda*, explains the name Noatun as "Ships''-Haven"."'
             by: checker
             date: 2026-12-24
-            status: open
+            status: resolved
+            answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
       - id: noatun-4
         text:
           en: Njord rules the course of the wind, and he calms the fury of the sea and of fire.
@@ -683,35 +686,41 @@ myths:
           verdict: supported
           date: 2026-12-24
           fingerprint: sha256:78bb1bb8789cc291
-      - id: kin-saga
+      - id: v-noatun-1
         text:
-          en: The *Heimskringla*, a chronicle of kings, says that he married her among the Vanir, and that Freyr and Freyja are their children.
+          en: In the *Prose Edda*, Njord has Freyr and Freyja in Noatun, after he has come to the gods as a hostage.
         cites:
-          - source: heimskringla
-            work: ynglinga-saga
-            passage: "4"
-            volume: heimskringla-1
+          - source: prose-edda
+            work: gylfe
+            passage: 23–24
+            volume: prose-edda
             pages:
-              - 242
-              - 243
+              - 92
+              - 93
             quotes:
-              - text: CHRONICLE OF THE
-                page: 242
-              - text: KINGS OF NORWAY.
-                page: 243
-              - text: While Niord was with the Vanaland people he had taken his own sister in marriage, for that was allowed by their law; and their children were Freyn and Freya.
-                page: 243
+              - text: gave him as a hostage to the gods
+                page: 92
+              - text: Njord, in Noatun, afterward begat two
+                page: 93
+              - text: a son, by name Fray, and a daughter, by name Freyja.
+                page: 93
         check:
           verdict: supported
           date: 2026-12-24
-          fingerprint: sha256:004dd397debbc3f6
+          fingerprint: sha256:44947bc462debfa8
+        flags:
+          - note: 'The main version is not the one of the higher rank (guide, section 7, rule 1). On when and where Freyr and Freyja are born, the Prose Edda (row 15) outranks the Heimskringla (row 18), but kin-saga stands in the main text and this sentence in the variants. Loki''s words in the Poetic Edda do not touch the point. Recommended: change places. This sentence goes into the story after kin-loki, unchanged; the variant, "Born among the Vanir", of this sentence, reads: "The *Heimskringla*, a chronicle of kings, says that Njord married his own sister among the Vanir, and that Freyr and Freyja are their children."; v-noatun-2 is left out.'
+            by: checker
+            date: 2026-12-24
+            status: resolved
+            answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
   - id: king
     title:
       en: A king of the Swedes
     claims:
       - id: king-1
         text:
-          en: In the *Heimskringla*, Njord and Freyr are men of the Vanir, sent as hostages to the people of [[odin|Odin]].
+          en: In the *Heimskringla*, a chronicle of kings, Njord and Freyr are men of the Vanir, sent as hostages to the people of [[odin|Odin]].
         cites:
           - source: heimskringla
             work: ynglinga-saga
@@ -810,60 +819,47 @@ myths:
           date: 2026-12-24
           fingerprint: sha256:ea266bfba247c5b9
 variants:
-  - id: v-noatun
-    of: children
+  - id: v-kvasir
+    of: war-4
     title:
-      en: Born in Noatun
+      en: Kvasir among the Vanir
     claims:
-      - id: v-noatun-1
+      - id: v-kvasir-1
         text:
-          en: In the *Prose Edda*, Njord has Freyr and Freyja in Noatun, after he has come to the gods as a hostage.
+          en: In the *Heimskringla*, Kvasir is the wisest man of the Vanir, whom they send to [[odin|Odin]]'s people when peace is made.
         cites:
-          - source: prose-edda
-            work: gylfe
-            passage: 23–24
-            volume: prose-edda
+          - source: heimskringla
+            work: ynglinga-saga
+            passage: "4"
+            volume: heimskringla-1
             pages:
-              - 92
-              - 93
+              - 242
             quotes:
-              - text: gave him as a hostage to the gods
-                page: 92
-              - text: Njord, in Noatun, afterward begat two
-                page: 93
-              - text: a son, by name Fray, and a daughter, by name Freyja.
-                page: 93
-        check:
-          verdict: supported
-          date: 2026-12-24
-          fingerprint: sha256:44947bc462debfa8
-        flags:
-          - note: 'The main version is not the one of the higher rank (guide, section 7, rule 1). On when and where Freyr and Freyja are born, the Prose Edda (row 15) outranks the Heimskringla (row 18), but kin-saga stands in the main text and this sentence in the variants. Loki''s words in the Poetic Edda do not touch the point. Recommended: change places. This sentence goes into the story after kin-loki, unchanged; the variant, "Born among the Vanir", of this sentence, reads: "The *Heimskringla*, a chronicle of kings, says that Njord married his own sister among the Vanir, and that Freyr and Freyja are their children."; v-noatun-2 is left out.'
-            by: checker
-            date: 2026-12-24
-            status: open
-      - id: v-noatun-2
+              - text: Odin went out with a great army against the Yana- land people
+              - text: appointed a meeting for establishing peace, made a truce, and exchanged hostages.
+              - text: on the other side the Yanaland people sent the wisest man in their community, who was called Quaser.
+  - id: v-vanir
+    of: v-noatun-1
+    title:
+      en: Born among the Vanir
+    claims:
+      - id: v-vanir-1
         text:
-          en: The book does not name their mother.
+          en: The *Heimskringla*, a chronicle of kings, says that Njord married his own sister among the Vanir, and that Freyr and Freyja are their children.
         cites:
-          - source: prose-edda
-            work: gylfe
-            passage: "24"
-            volume: prose-edda
+          - source: heimskringla
+            work: ynglinga-saga
+            passage: "4"
+            volume: heimskringla-1
             pages:
-              - 93
-              - 94
+              - 242
+              - 243
             quotes:
-              - text: Njord, in Noatun, afterward begat two
-                page: 93
-              - text: a son, by name Fray, and a daughter, by name Freyja. They were fair of face, and
-                page: 93
-              - text: mighty. Frey is the most famous of the asas.
-                page: 94
-        check:
-          verdict: partly
-          note: 'A statement about the whole book. The cited chapter does not name the mother; that no other place of the book does is not carried, and the same printed volume also holds the Ynglinga Saga, where she is Njord''s sister.'
-          date: 2026-12-24
-          fingerprint: sha256:5155b82884265f61
+              - text: CHRONICLE OF THE
+                page: 242
+              - text: KINGS OF NORWAY.
+                page: 243
+              - text: While Niord was with the Vanaland people he had taken his own sister in marriage, for that was allowed by their law; and their children were Freyn and Freya.
+                page: 243
 notKnown:
   - symbols

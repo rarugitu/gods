@@ -212,6 +212,8 @@ relatives:
       date: 2026-12-24
       fingerprint: sha256:a9adf80561bf7980
 
+image: baldr-etching-rijksmuseum
+
 summary:
   - id: s1
     text:
@@ -264,10 +266,9 @@ summary:
           - text: He inhabits the place in heaven called Breidablik, and there nothing unclean can enter.
             page: 92
     check:
-      verdict: partly
-      note: '"May enter" reads as a ban. The cited line says that nothing unclean "can enter". Recommended: "His home, Breidablik, is in heaven, and nothing unclean can enter it."'
+      verdict: supported
       date: 2026-12-24
-      fingerprint: sha256:207de35bd4d2a5a7
+      fingerprint: sha256:cb1139a72f076ebe
   - id: s3
     text:
       en: When he dreams that his life is in danger, Frigg makes almost everything swear not to hurt him.
@@ -349,10 +350,9 @@ summary:
         quotes:
           - text: Ragnarok. The last day; the dissolution of the gods and the world
     check:
-      verdict: partly
-      note: 'The cited lines do not name Ragnarok, and a sentence of the summary stands alone. Paragraph 58 says only that the earth rises again and that Balder comes from Hel. Recommended: keep the sentence and add the citation edition-notes, prose-edda p. 286, scan page 294, with the quote "Ragnarok. The last day; the dissolution of the gods and the world", as in return-3.'
+      verdict: supported
       date: 2026-12-24
-      fingerprint: sha256:e9d6acc0d84bf6f3
+      fingerprint: sha256:26680703cf7c70b0
 
 myths:
   - id: dreams
@@ -1012,7 +1012,7 @@ myths:
         check:
           verdict: supported
           date: 2026-12-24
-          fingerprint: sha256:804b67f7ac3b6396
+          fingerprint: sha256:d867b9e4fdc73464
       - id: saxo-story-2
         text:
           en: Baldr falls in love with Nanna, but she loves Hother, a young man brought up by her father, King Gewar.
@@ -1031,7 +1031,7 @@ myths:
         check:
           verdict: supported
           date: 2026-12-24
-          fingerprint: sha256:a5e0a72b691fc5d1
+          fingerprint: sha256:11fd0c5790ee9b5b
       - id: saxo-story-3
         text:
           en: She refuses Baldr, saying that a god cannot marry a mortal.
@@ -1046,7 +1046,7 @@ myths:
         check:
           verdict: supported
           date: 2026-12-24
-          fingerprint: sha256:379a723447e2ab99
+          fingerprint: sha256:8072fab80213a3e2
       - id: saxo-story-4
         text:
           en: In a sea battle Odin, Thor and other gods fight for Baldr, until Hother cuts through the handle of Thor's club.
@@ -1063,7 +1063,7 @@ myths:
         check:
           verdict: supported
           date: 2026-12-24
-          fingerprint: sha256:1195a2189cbc2afb
+          fingerprint: sha256:86a11941e5614a10
       - id: saxo-story-5
         text:
           en: The gods flee, and Hother takes Nanna to Sweden as his queen.
@@ -1107,7 +1107,7 @@ myths:
         check:
           verdict: supported
           date: 2026-12-24
-          fingerprint: sha256:52613437e7ab9999
+          fingerprint: sha256:42dc895c1d2c3877
       - id: saxo-story-7
         text:
           en: Three days later Baldr dies of the wound, and his army buries him in a mound.
@@ -1121,7 +1121,7 @@ myths:
         check:
           verdict: supported
           date: 2026-12-24
-          fingerprint: sha256:fc9437773322c57e
+          fingerprint: sha256:93370051faa891ad
 
 variants:
   - id: v-domain
@@ -1180,7 +1180,7 @@ variants:
         check:
           verdict: supported
           date: 2026-12-24
-          fingerprint: sha256:0a0fd9b8a684f38a
+          fingerprint: sha256:658aafc69854bf8c
 
 notKnown: [domains]
 
@@ -1195,3 +1195,12 @@ flags:
     date: 2026-12-24
     status: resolved
     answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
+checked:
+  en:
+    date: 2026-12-24
+    fingerprint: sha256:d2ee435b257c30ac63b756eb72f12e02f7decbff8b9cf2db64c5bbe557416fe5
+approvals:
+  en:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:d2ee435b257c30ac63b756eb72f12e02f7decbff8b9cf2db64c5bbe557416fe5
