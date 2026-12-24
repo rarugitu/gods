@@ -11,6 +11,7 @@ import { gzipSync } from "node:zlib";
 import {
   IMAGE_LIMIT,
   INDEX_LIMIT,
+  ICON_LIMIT,
   LIMITS,
   checkPageSizes,
   drawnCharacters,
@@ -19,6 +20,7 @@ import {
   phoneVersion,
   sizeTable,
 } from "../../tools/check/page-size.ts";
+import type { PageKinds } from "../../tools/check/page-size.ts";
 
 const temporary: string[] = [];
 after(() => {
@@ -26,6 +28,19 @@ after(() => {
     rmSync(directory, { recursive: true, force: true });
   }
 });
+
+/** The pages of a small site, as the content knows them. */
+const KINDS: PageKinds = new Map([
+  ["/en/", "home"],
+  ["/en/about/", "plain"],
+  ["/en/glossary/", "glossary"],
+  ["/en/gods/", "browse"],
+  ["/en/greek/", "pantheon"],
+  ["/en/greek/zeus/", "god"],
+  ["/en/search/", "search"],
+  ["/en/sources/", "sources"],
+  ["/preview/en/", "status"],
+]);
 
 /** Bytes that no packing makes smaller. */
 const bytes = (size: number) => randomBytes(size);
@@ -40,7 +55,11 @@ function check(
     mkdirSync(dirname(join(directory, file)), { recursive: true });
     writeFileSync(join(directory, file), content);
   }
-  const { problems, pages } = checkPageSizes({ directory, base });
+  const { problems, pages } = checkPageSizes({
+    directory,
+    base,
+    kinds: KINDS,
+  });
   return {
     pages,
     problems: problems.map(({ file, message }) => `${file}: ${message}`),
@@ -51,7 +70,7 @@ const page = (head: string, body: string) =>
   `<!doctype html><html lang="en"><head><title>ł</title>${head}</head><body>${body}</body></html>`;
 const GOD = "en/greek/zeus/index.html";
 
-test("the type of a page is told by its place", () => {
+test("the type of a page is the one the content gives it", () => {
   const files = [
     "404.html",
     "index.html",
@@ -66,7 +85,7 @@ test("the type of a page is told by its place", () => {
     "preview/en/index.html",
   ];
   assert.deepEqual(
-    files.map((file) => pageType(file, files)),
+    files.map((file) => pageType(file, KINDS)),
     [
       "start",
       "start",
@@ -81,6 +100,113 @@ test("the type of a page is told by its place", () => {
       null,
     ],
   );
+});
+
+test("a page that the content does not have is unknown, and fails", () => {
+  for (const file of [
+    "en/compare/index.html",
+    "en/tree/greek/deep/index.html",
+    "en/greek/nobody/index.html",
+    "en/greek/zeus/more/index.html",
+    "en/about.html",
+  ]) {
+    assert.equal(pageType(file, KINDS), "unknown", file);
+    const { problems, pages } = check({ [file]: page("", "Zeus") });
+    assert.deepEqual(pages, []);
+    assert.equal(problems.length, 1);
+    assert.match(problems[0] ?? "", /is no page of the content/);
+  }
+});
+
+test("fails on every form of loading that it does not count", () => {
+  const files = {
+    "images/big.webp": bytes(700_000),
+    "big.js": bytes(60_000).toString("base64"),
+    "a.css": "p{color:red}",
+  };
+  const forms: [form: RegExp, head: string, body: string][] = [
+    [
+      /<source srcset>/,
+      "",
+      '<picture><source srcset="/images/big.webp"><img alt=""></picture>',
+    ],
+    [
+      /url\(\) in a style attribute/,
+      "",
+      '<p style="background:url(/images/big.webp)">x</p>',
+    ],
+    [
+      /url\(\) in a <style>/,
+      "<style>p{background:url(/images/big.webp)}</style>",
+      "",
+    ],
+    [/@import in a <style>/, '<style>@import "/a.css";</style>', ""],
+    [
+      /<link rel="preload" as="image">/,
+      '<link rel="preload" as="image" href="/images/big.webp">',
+      "",
+    ],
+    [
+      /<link imagesrcset>/,
+      '<link rel="preload" as="image" imagesrcset="/images/big.webp 1x">',
+      "",
+    ],
+    [
+      /<link rel="modulepreload">/,
+      '<link rel="modulepreload" href="/big.js">',
+      "",
+    ],
+    [/<link rel="prefetch">/, '<link rel="prefetch" href="/big.js">', ""],
+    [/<video src>/, "", '<video src="/images/big.webp"></video>'],
+    [/<video poster>/, "", '<video poster="/images/big.webp"></video>'],
+    [/<iframe src>/, "", '<iframe src="/en/"></iframe>'],
+    [/<object data>/, "", '<object data="/images/big.webp"></object>'],
+    [/<image href>/, "", '<svg><image href="/images/big.webp"/></svg>'],
+    [/<input src>/, "", '<input type="image" src="/images/big.webp">'],
+  ];
+  for (const [form, head, body] of forms) {
+    const { problems } = check({ ...files, [GOD]: page(head, body) });
+    assert.ok(
+      problems.some(
+        (problem) => form.test(problem) && /does not count/.test(problem),
+      ),
+      `${form}: ${problems.join("\n")}`,
+    );
+  }
+});
+
+test("fails on an address in a stylesheet that is not the one of a font", () => {
+  const link = '<link rel="stylesheet" href="/a.css">';
+  const problemsOf = (css: string) =>
+    check({
+      [GOD]: page(link, "x"),
+      "a.css": css,
+      "b.css": "p{color:red}",
+      "f.woff2": bytes(10),
+      "images/big.webp": bytes(700_000),
+    }).problems;
+  const font = "@font-face{font-family:A;src:url(/f.woff2)}";
+  assert.deepEqual(problemsOf(`${font}p{filter:url(#here)}`), []);
+  for (const css of [
+    "p{background:url(/images/big.webp)}",
+    "@media print{p{background:url('/images/big.webp')}}",
+    'p{background:image-set("/images/big.webp" 1x)}',
+    '@import "/b.css";',
+    "@font-face{font-family:A;src:url(/f.woff2),url(/images/big.webp)}",
+  ]) {
+    const problems = problemsOf(font + css);
+    assert.equal(problems.length, 1, css);
+    assert.match(problems[0] ?? "", /does not count/);
+  }
+});
+
+test("counts an icon apart, and knows the links that load nothing", () => {
+  const head =
+    '<link rel="canonical" href="https://example.com/"><link rel="alternate" hreflang="pl" href="/pl/"><link rel="icon" href="/favicon.ico">';
+  const problemsOf = (size: number) =>
+    check({ [GOD]: page(head, "x"), "favicon.ico": bytes(size) }).problems;
+  assert.deepEqual(problemsOf(ICON_LIMIT), []);
+  assert.match(problemsOf(ICON_LIMIT + 1)[0] ?? "", /^favicon\.ico: /);
 });
 
 test("adds up what a first visit loads, text as it is packed", () => {

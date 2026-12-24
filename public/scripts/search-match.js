@@ -133,10 +133,28 @@ function fit(field, word) {
 }
 
 /**
+ * Whether a field holds one of the words, in another ending too: "rzymski"
+ * is a word of "Mitologia rzymska". This puts results in order and finds none.
+ * @param {Field} field
+ * @param {string[]} words
+ */
+function isNear(field, words) {
+  const own = field.folded.split(" ").filter((word) => word.length > 5);
+  return words.some(
+    (word) =>
+      fit(field, word) >= 0 ||
+      own.some((name) => word.startsWith(name.slice(0, -1))),
+  );
+}
+
+/**
  * The entries that hold every word of a query, the best first: a name comes
  * before a fact, a fact before the text, and a whole word before the
  * beginning of one. What is equally good keeps the order of the index. One
  * letter alone is looked for in names only.
+ *
+ * Who names a mythology looks for what belongs to it: a page that belongs to
+ * nothing, such as "About", then comes last, unless its name holds a word.
  * @param {Prepared[]} index
  * @param {string} query
  * @returns {Result[]}
@@ -170,10 +188,20 @@ export function find(index, query) {
       (field) => field.tier < 2 && field.folded === whole,
     );
     if (named !== undefined) score = named.tier - 2;
-    found.push({ entry, fields, score });
+    const apart =
+      entry.about.length === 0 &&
+      !fields.some((field) => field.tier < 2 && isNear(field, words));
+    found.push({ entry, fields, score, apart });
   }
+  const belonging = found.some(({ fields }) =>
+    fields.some((field) => field.beside && isNear(field, words)),
+  );
   return found
-    .sort((a, b) => a.score - b.score)
+    .sort(
+      (a, b) =>
+        (belonging ? Number(a.apart) - Number(b.apart) : 0) ||
+        a.score - b.score,
+    )
     .map(({ entry, fields }) => ({ entry, snippet: snippetOf(fields, words) }));
 }
 

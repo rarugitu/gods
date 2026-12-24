@@ -60,6 +60,15 @@ test("changes no attribute, script, comment or title", () => {
   assert.equal(bound(html), html);
 });
 
+test("changes nothing in <pre> and <code>, however deep", () => {
+  for (const name of ["pre", "code"]) {
+    assert.equal(
+      bound(page(`<${name}>a i <b>b i c</b> w d</${name}> i w domu`)),
+      page(`<${name}>a i <b>b i c</b> w d</${name}> i~w~domu`),
+    );
+  }
+});
+
 test("only a language with such a rule has such words", () => {
   assert.equal(loadInterfaceTexts("en").shortWords, undefined);
   assert.ok((words.get("pl") ?? []).includes("w"));

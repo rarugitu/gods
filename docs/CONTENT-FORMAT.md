@@ -661,6 +661,8 @@ checked:
 
 It says: a fresh checker has read everything a reader of this language sees of this file, as it is now, and stands by it. The Checker of the pre-check gives it in the default language, the agent of the language check in any other.
 
+**What no stamp and no approval covers:** the words of the interface in `src/i18n/*.yaml`. A page prints them around its own text. On the Sources page, for example, the word before the year of a death (`died`) comes from there, so a change to it makes neither the stamp nor the approval of that page stale. A fresh agent reads these words in both languages before the release (`PLAN.md`, task 6.1).
+
 ```
 node tools/content/stamp.ts <file key> <language>
 ```

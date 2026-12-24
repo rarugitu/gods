@@ -183,7 +183,7 @@ Notes on the pilot, 2026-12-24:
 | 4.5 | **Glossary.** Entries, links from pages to entries, an alphabetical page per language | Browser tests pass; every link from a page leads to an entry | M | done |
 | 4.6 | **Plain pages.** Home, About (says that AI drafts, that a separate AI pass checks each statement against its passage, and that the owner did not review each page), privacy note, "not found" page | Gate G5: the texts are approved by the checks in both languages; a fresh agent has compared each sentence about the site with the PRD, this plan and the site | M | done |
 | 4.7 | **Error reports.** A link on every page opens a GitHub issue filled in with the page and language | The link works from a god page in each language | S | done |
-| 4.8 | **Accessibility and speed.** A WCAG 2.2 AA review by checklist, beyond the automated test; a size limit per page, enforced by a check | Checklist done, findings fixed, limit recorded in `docs/DESIGN.md` | M | doing |
+| 4.8 | **Accessibility and speed.** A WCAG 2.2 AA review by checklist, beyond the automated test; a size limit per page, enforced by a check | Checklist done, findings fixed, limit recorded in `docs/DESIGN.md` | M | done |
 
 ### M5 Content at scale
 

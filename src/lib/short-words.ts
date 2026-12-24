@@ -21,8 +21,8 @@ const LANG = /\slang\s*=\s*(?:"([^"]*)"|'([^']*)'|([^\s"'>]+))/i;
 const VOID = new Set(
   "area base br col embed hr img input link meta source track wbr".split(" "),
 );
-/** Elements whose content is no text of the page. */
-const CLOSED = new Set(["script", "style", "title", "textarea"]);
+/** Elements whose content is no running text, with all that is in them. */
+const CLOSED = new Set("script style title textarea pre code".split(" "));
 
 /** The page with the space after every short word made a no-break space. */
 export function bindShortWords(html: string, words: ShortWords): string {
@@ -33,12 +33,12 @@ export function bindShortWords(html: string, words: ShortWords): string {
     ]),
   );
   /** The open elements, each with the language of its text. */
-  const open: { name: string; lang: string }[] = [];
+  const open: { name: string; lang: string; closed: boolean }[] = [];
   return html.replace(PARTS, (part) => {
     const inside = open.at(-1);
     if (!part.startsWith("<")) {
       const pattern = patterns.get(inside?.lang ?? "");
-      return pattern === undefined || CLOSED.has(inside?.name ?? "")
+      return pattern === undefined || inside?.closed === true
         ? part
         : part.replace(pattern, `$1${NO_BREAK_SPACE}`);
     }
@@ -51,7 +51,8 @@ export function bindShortWords(html: string, words: ShortWords): string {
     } else if (!VOID.has(name)) {
       const own = LANG.exec(part);
       const lang = own?.[1] ?? own?.[2] ?? own?.[3] ?? inside?.lang ?? "";
-      open.push({ name, lang });
+      const closed = inside?.closed === true || CLOSED.has(name);
+      open.push({ name, lang, closed });
     }
     return part;
   });

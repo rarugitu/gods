@@ -88,7 +88,7 @@ Styles: `src/styles/lists.css`. Scripts: `public/scripts/`.
 | Menu | `Base.astro` | The list of all gods and the search, beside the site's name. Only when the build has these pages |
 | Card of a god | `GodCards.astro` | The artwork whole on the wall of its pantheon, then name, original form and domains. The name is the link, and the whole card can be clicked. The artwork is silent for a screen reader, because the name follows. An AI image says so here too |
 | List of all gods | `BrowsePage.astro` | One part per pantheon, in its colour. Two filters, pantheon and domain; each choice says how many gods it would show, and one that would show none cannot be chosen |
-| Search | `SearchPage.astro` | Results while typing: name, mythology, and the words where the text matched. Names come first, then other spellings, then the mythology, facts and headings, then the text |
+| Search | `SearchPage.astro` | Results while typing: name, mythology, and the words where the text matched. Names come first, then other spellings, then the mythology, facts and headings, then the text. When a word names a mythology, "roman god", the plain pages come last |
 | Mythologies on the start page | `HomePage.astro` | One panel per pantheon with the names of its gods |
 
 - **Without scripts**, or when a script does not load, the list is whole. In the place of the filters and of the search field stands a sentence that says why they are not there, and the search page has the links to the lists.
@@ -177,10 +177,11 @@ What a first visit loads before the reader scrolls, in kB (1,000 bytes): text pa
 | Start, "coming soon", "not found", bare address | 8 (1.6) | 120 (64) | none |
 | Plain page | 8 (3.3) | 120 (92) | none |
 
-On every page: styles 10 (5.9), scripts 12 (6.1). The index of the search: 160 (11), loaded when a reader first searches. Any one file of an image: 800 (302).
+On every page: styles 10 (5.9), scripts 12 (6.1). The index of the search: 160 (11), loaded when a reader first searches. Any one file of an image: 800 (302); an icon: 10 (1.7).
 
 - **The room** is for 42 gods: about 150 entries in the glossary, and an index of about 125 kB. The numbers in it are estimates from the three pages there are.
 - **What a limit catches:** an artwork served as it is stored, a list whose pictures all load at once, a page that needs the large font files again, a script or a style nobody meant to add.
+- **What it does not know is an error:** a page that the content does not have, and any other way to load a file than those the site uses (`<source>`, `modulepreload`, `url()` outside `@font-face` and so on). Who needs one teaches the check to count it.
 - **Fonts are counted from the letters on the page**, a little too high: the check does not know which of them stand in a heading.
 - **A page over its limit** is made smaller. A limit is raised only with a reason, here and in `LIMITS` of `tools/check/page-size.ts` together.
 

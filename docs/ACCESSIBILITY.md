@@ -71,7 +71,7 @@ WCAG 2.2, levels A and AA, all 55 success criteria. Reviewed on 2026-12-24 (task
 | Criterion | Level | How tested | Result |
 |---|---|---|---|
 | 3.1.1 Language of page | A | axe, tree, test | Passes |
-| 3.1.2 Language of parts | AA | Every `lang` in the tree compared with the words; test | **Failed, fixed:** titles of books in another language than the page had no mark in the notes: "Dictionary of Greek and Roman Biography and Mythology" on Polish pages, "Eneida" on English ones, "Die jüngere Edda" on both. Greek, Latin and Old Norse forms and English quotes on Polish pages were marked before |
+| 3.1.2 Language of parts | AA | Every `lang` in the tree compared with the words; test | **Failed, fixed:** titles of books in another language than the page had no mark in the notes: "Dictionary of Greek and Roman Biography and Mythology" on Polish pages, "Eneida" on English ones, "Die jüngere Edda" on both. Greek, Latin and Old Norse forms and English quotes on Polish pages were marked before. **Known point:** the credit lines of museums stand in English on Polish pages without a mark. They are mostly names, which the criterion exempts; the few words between them are not |
 | 3.2.1 On focus | A | keys | Passes. Nothing happens on focus |
 | 3.2.2 On input | A | keys, test | Passes. A filter changes the list under it, not the page or the focus |
 | 3.2.3 Consistent navigation | AA | Order compared on all pages | Passes |
