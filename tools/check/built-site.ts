@@ -495,6 +495,17 @@ export function searchableTexts(
   return texts;
 }
 
+/**
+ * The name under which browsers ask for the picture of a saved page: of the
+ * link in every head, and of the file. It is no text of the site, but it holds
+ * the word "apple", which a god may have for a symbol.
+ */
+const TOUCH_ICON = "apple-touch-icon";
+
+/** Without that name, and with every other word as it stands. */
+const withoutTouchIcon = (text: string): string =>
+  text.replaceAll(TOUCH_ICON, "touch-icon");
+
 const holdsHiddenText = (needle: Needle): string =>
   `holds a text of ${needle.key} that must not be public (${needle.kind}): ${JSON.stringify(needle.text)}`;
 
@@ -519,10 +530,13 @@ export function findTexts(
   for (const file of listFiles(directory)) {
     // The name of a file can give a text away as well as its content.
     const texts = [
-      normaliseForSearch(file),
+      normaliseForSearch(withoutTouchIcon(file)),
       ...(BUILT_FONT.test(file)
         ? []
-        : searchableTexts(file, readFileSync(join(directory, file), "utf8"))),
+        : searchableTexts(
+            file,
+            withoutTouchIcon(readFileSync(join(directory, file), "utf8")),
+          )),
     ];
     for (const needle of unique.values()) {
       if (texts.some((text) => holdsText(text, needle.text))) {
