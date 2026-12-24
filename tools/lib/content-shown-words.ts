@@ -5,11 +5,13 @@
 //
 // - signs: punctuation, the shape of quote marks, apostrophes and dashes,
 //   note marks, ligatures, the long s, a hyphen at the end of a line;
-// - words left out where the guide's mark for it stands: `[...]`;
-// - a word in square brackets. The reader sees that it was changed. The
-//   caller is told, so that the two words can be listed (`bracketed`);
 // - the spelling changes a language allows (content-spelling.json, the
 //   closed list of the content guide, section 10.1).
+//
+// Words left out where the guide's mark for it stands (`[...]`) and words in
+// square brackets are no difference either. The reader sees that something
+// was changed, but not what: a "not" can go either way. So the caller is
+// told, and the stored words can be listed (`bracketed`).
 //
 // Everything else is a difference. A script cannot tell a recognition error
 // that was put right from a word that was changed, so it does not guess: it
@@ -36,6 +38,8 @@ export interface Spelling {
   smallForCapital: boolean;
   /** Words may be written together or apart, when no letter differs. */
   wordBreaks: boolean;
+  /** Words that are not joined to the next one all the same, in lower case. */
+  keptApart: readonly string[];
 }
 
 interface SpellingFile {
@@ -44,6 +48,7 @@ interface SpellingFile {
     {
       smallForCapital?: number;
       wordBreaks?: number[];
+      keptApart?: string[];
       rules: { row: number; from: string; to: string; capital?: boolean }[];
     }
   >;
@@ -53,6 +58,7 @@ const PLAIN: Spelling = {
   rules: [],
   smallForCapital: false,
   wordBreaks: false,
+  keptApart: [],
 };
 
 let spellings: ReadonlyMap<string, Spelling> | undefined;
@@ -74,6 +80,7 @@ export function spellingOf(lang: string): Spelling {
           })),
           smallForCapital: entry.smallForCapital !== undefined,
           wordBreaks: entry.wordBreaks !== undefined,
+          keptApart: entry.keptApart ?? [],
         },
       ]),
     );
@@ -86,14 +93,14 @@ export function spellingOf(lang: string): Spelling {
 
 interface Word {
   kind: "word";
-  /** As it is written, for messages. */
+  /** As it is written, with a hyphen at its end, for messages. */
   written: string;
   /** Letters, digits and the apostrophes between them. */
   text: string;
-  /** A hyphen or an apostrophe stands inside the word or at its end. */
-  joined: boolean;
   /** A part of the word stands in brackets: `[T]he`. */
   touched: boolean;
+  /** Nothing but space parts it from the next word. */
+  spaced: boolean;
 }
 
 type Piece =
@@ -103,7 +110,8 @@ type Piece =
   /** `[words]`: they stand for other words, or were added. */
   | { kind: "bracket"; written: string; words: number };
 
-const CHARACTER = "\\p{L}\\p{M}\\p{N}";
+/** "&" is a word: it stands for "and". */
+const CHARACTER = "\\p{L}\\p{M}\\p{N}&";
 const PIECES = new RegExp(
   // a pair of brackets that no letter touches ("[Zeus]", "[Zeus]'s") …
   `(?<![${CHARACTER}])\\[([^\\[\\]]*)\\](?![${CHARACTER}])(?:['-][${CHARACTER}]+)?` +
@@ -113,6 +121,10 @@ const PIECES = new RegExp(
 );
 const NOTE_MARKS = /[\u00b9\u00b2\u00b3\u2070-\u2079*†‡§]/gu;
 const HAS_CHARACTER = new RegExp(`[${CHARACTER}]`, "u");
+const SPACE_AND_WORD = new RegExp(`^\\s+[${CHARACTER}]`, "u");
+/** The mark for words left out, with or without space beside it. */
+const OMISSION = /\[\s*(?:\u2026|\.\s*\.\s*\.)\s*\]/gu;
+const GAP = "[...]";
 
 /** The signs of one form: only what the two forms may write differently. */
 function plainSigns(text: string): string {
@@ -125,29 +137,43 @@ function plainSigns(text: string): string {
     .replace(NOTE_MARKS, " ");
 }
 
-function word(written: string): Word {
-  const text = written.replace(/[[\]-]/g, "").replace(/^'+|'+$/g, "");
+function word(written: string, spaced: boolean): Word {
   return {
     kind: "word",
-    written: written.replace(/['-]+$/, ""),
-    text,
-    joined: /['-]/.test(written),
+    written: written.replace(/'+$/, ""),
+    text: written.replace(/[[\]-]/g, "").replace(/^'+|'+$/g, ""),
     touched: /[[\]]/.test(written),
+    spaced,
   };
 }
 
+/** True when a hyphen or an apostrophe stands in the word after so many letters. */
+function hasSeamAt(one: Word, letters: number): boolean {
+  let before = 0;
+  for (const character of one.written.replace(/[[\]]/g, "")) {
+    if (character !== "'" && character !== "-") before += character.length;
+    else if (before === letters) return true;
+  }
+  return false;
+}
+
 function piecesOf(text: string, brackets: boolean): Piece[] {
-  const plain = plainSigns(brackets ? text : text.replace(/[[\]]/g, " "));
-  return [...plain.matchAll(PIECES)].map((match): Piece => {
+  const plain = brackets
+    ? plainSigns(text).replace(OMISSION, ` ${GAP} `)
+    : plainSigns(text.replace(/[[\]]/g, " "));
+  return [...plain.matchAll(PIECES)].flatMap((match): Piece[] => {
+    const written = match[0];
     const inside = match[1];
-    if (inside === undefined) return word(match[0]);
-    if (!HAS_CHARACTER.test(inside)) return { kind: "gap", written: match[0] };
-    return {
-      kind: "bracket",
-      written: match[0],
-      words: inside.split(/\s+/u).filter((part) => HAS_CHARACTER.test(part))
-        .length,
-    };
+    if (inside === undefined) {
+      const rest = plain.slice(match.index + written.length);
+      return [word(written, SPACE_AND_WORD.test(rest))];
+    }
+    if (written === GAP) return [{ kind: "gap", written }];
+    const words = inside
+      .split(/\s+/u)
+      .filter((part) => HAS_CHARACTER.test(part)).length;
+    // Brackets round a sign alone stand for no word, and hide none.
+    return words === 0 ? [] : [{ kind: "bracket", written, words }];
   });
 }
 
@@ -232,7 +258,10 @@ export interface WordDifference {
 
 export interface ShownComparison {
   differences: WordDifference[];
-  /** Words in brackets, each with the stored words it stands for (may be none). */
+  /**
+   * Words in brackets and marks for words left out (`[...]`), each with the
+   * stored words it stands for (may be none).
+   */
   bracketed: { stored: string; shown: string }[];
 }
 
@@ -241,11 +270,13 @@ interface Step {
   stored: number;
   shown: number;
   cost: number;
-  kind: "same" | "bracket" | "different";
+  kind: "same" | "gap" | "bracket" | "different";
 }
 
 /** Less than any real difference: only to choose between equal alignments. */
 const TINY = 0.001;
+/** The letters agree, but they are other words: "now here", "nowhere". */
+const OTHER_BREAK = 0.6;
 
 /**
  * Lays the two forms side by side with the fewest differences, and gives
@@ -273,20 +304,33 @@ export function compareShownWords(
     taken: Pick<Step, "stored" | "shown">,
     storedIsOne: boolean,
   ): Step | null => {
-    const two = first.text + second.text;
     const bare = (text: string): string => text.replaceAll("'", "");
+    const start = bare(first.text);
+    const two = start + bare(second.text);
     const same = storedIsOne
-      ? sameWord(bare(one.text), bare(two), spelling, false)
-      : sameWord(bare(two), bare(one.text), spelling, false);
+      ? sameWord(bare(one.text), two, spelling, false)
+      : sameWord(two, bare(one.text), spelling, false);
     if (!same) return null;
-    // A hyphen or an apostrophe marks the seam on one side at least.
-    const free = spelling.wordBreaks || one.joined || first.joined;
+    // The language lets words be joined and parted, or a hyphen or an
+    // apostrophe marks the seam on one side.
+    const free =
+      (spelling.wordBreaks &&
+        (storedIsOne || !spelling.keptApart.includes(start.toLowerCase()))) ||
+      first.written.endsWith("-") ||
+      hasSeamAt(one, start.length);
     return {
       ...taken,
-      cost: free ? TINY : 0.6,
+      cost: free ? TINY : OTHER_BREAK,
       kind: free ? "same" : "different",
     };
   };
+
+  /** A word cut in two at the end of a line, shown as two words. */
+  const isParted = (a: Word, b: Word): boolean =>
+    !spelling.wordBreaks &&
+    a.written.endsWith("-") &&
+    !b.written.endsWith("-") &&
+    b.spaced;
 
   for (let i = left.length; i >= 0; i--) {
     for (let j = right.length; j >= 0; j--) {
@@ -294,9 +338,9 @@ export function compareShownWords(
       const a = left[i];
       const b = right[j];
       if (b?.kind === "gap") {
-        steps.push({ stored: 0, shown: 1, cost: 0, kind: "same" });
+        steps.push({ stored: 0, shown: 1, cost: 0, kind: "gap" });
         if (a !== undefined)
-          steps.push({ stored: 1, shown: 0, cost: 0, kind: "same" });
+          steps.push({ stored: 1, shown: 0, cost: 0, kind: "gap" });
       } else if (b?.kind === "bracket") {
         for (let n = Math.min(b.words, left.length - i); n >= 0; n--) {
           steps.push({
@@ -309,7 +353,13 @@ export function compareShownWords(
       }
       if (a !== undefined && b?.kind === "word") {
         if (sameWord(a.text, b.text, spelling, b.touched)) {
-          steps.push({ stored: 1, shown: 1, cost: 0, kind: "same" });
+          const parted = isParted(a, b);
+          steps.push({
+            stored: 1,
+            shown: 1,
+            cost: parted ? OTHER_BREAK : 0,
+            kind: parted ? "different" : "same",
+          });
         } else {
           // Words that look alike stand for each other.
           const unlike =
@@ -358,6 +408,8 @@ export function compareShownWords(
   let i = 0;
   let j = 0;
   let from: [number, number] | null = null;
+  /** The first of the stored words that an omission mark stands for. */
+  let gapFrom: number | null = null;
   const close = (): void => {
     if (from === null) return;
     const [i0, j0] = from;
@@ -382,6 +434,16 @@ export function compareShownWords(
     if (step === null) break;
     if (step.kind === "different") from ??= [i, j];
     else close();
+    if (step.kind === "gap") {
+      gapFrom ??= i;
+      if (step.shown === 1) {
+        out.bracketed.push({
+          stored: written(left.slice(gapFrom, i)),
+          shown: GAP,
+        });
+        gapFrom = null;
+      }
+    }
     if (step.kind === "bracket") {
       const pair = {
         stored: written(left.slice(i, i + step.stored)),

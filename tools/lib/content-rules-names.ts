@@ -10,8 +10,10 @@
 //
 // - of a god with a page: the main name in the language of the text, the
 //   other spellings and the original form;
-// - of a god without a page: the name another page prints for that god, and
-//   the forms the name map (sources/names/, content-god-names.ts) records;
+// - of a god without a page, or whose page is not translated yet: the name
+//   another page prints for that god, unless it resembles rather the id of a
+//   god of another pantheon (the page then has the wrong name), and the forms
+//   the name map (sources/names/, content-god-names.ts) records;
 // - in both cases the declined forms, as far as the name map and the words
 //   of references on other pages give them.
 //
@@ -135,7 +137,7 @@ function pageKey(ref: string | undefined, pantheon: string): string | null {
 
 /** The names of every god, by key and language, as pages and the map give them. */
 class NameBook {
-  /** The main name, or what pages print for a god who has no page. */
+  /** The main name, or what pages print for a god who has no page in the language. */
   private readonly main = new Map<string, Set<string>>();
   /** The main name and its declined forms. */
   private readonly forms = new Map<string, Set<string>>();
@@ -151,26 +153,45 @@ class NameBook {
       gods.set(key, { key, pantheon, id });
     };
     for (const god of recorded?.gods ?? []) gods.set(god.key, god);
+    const printed: { key: string; name: Record<string, string> }[] = [];
     for (const page of model.gods.values()) {
       add(page.key);
       for (const [lang, name] of Object.entries(page.name)) {
         addName(this.main, `${page.key}\n${lang}`, name);
       }
-    }
-    for (const page of model.gods.values()) {
       for (const relative of page.relatives ?? []) {
         const key = pageKey(relative.ref, page.pantheon);
         if (key === null) continue;
         add(key);
-        if (model.gods.has(key)) continue;
-        for (const [lang, name] of Object.entries(relative.name)) {
-          addName(this.main, `${key}\n${lang}`, name);
-        }
+        printed.push({ key, name: relative.name });
       }
     }
     this.gods = [...gods.values()];
+    for (const { key, name: names } of printed) {
+      for (const [lang, name] of Object.entries(names)) {
+        // A page that is not translated yet has no name in that language.
+        if (model.gods.get(key)?.name[lang] !== undefined) continue;
+        if (!this.isOfAnother(name, key))
+          addName(this.main, `${key}\n${lang}`, name);
+      }
+    }
     for (const [slot, names] of this.main) this.forms.set(slot, new Set(names));
     this.addDeclined(model, recorded);
+  }
+
+  /**
+   * True when a name printed for one god is rather the name of a god of
+   * another pantheon: it resembles that god's id, and this god's id less. The
+   * mistake must not make the name one of this god's own.
+   */
+  private isOfAnother(name: string, key: string): boolean {
+    const [pantheon = "", id = ""] = key.split("/");
+    const far = unlikeness(name, id);
+    return this.gods.some((god) => {
+      if (god.pantheon === pantheon) return false;
+      const other = unlikeness(name, god.id);
+      return other <= MOST_UNLIKE && other < far;
+    });
   }
 
   private addDeclined(model: ContentModel, recorded: GodNames | null): void {

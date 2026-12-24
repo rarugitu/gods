@@ -289,7 +289,7 @@ What the check reports about a passage (`RULES` in `tools/lib/content-rules-core
 | `passage-unchecked` | Nothing can be said by the state of the index: the volume is not indexed, or the source has no scheme | note |
 | `passage-check-failed` | The check itself failed: the index is stale, cannot be read, or was written by hand and changed after it was sealed. Nothing is known about the address, so it is never a pass | error, in a draft too |
 
-In some volumes the line numbers of a text are an estimate on every page. `passage-approximate` then stands on every passage from it and says nothing about the single one, so the content check and the evidence check print one line per file and volume, with the number of passages. Read those passages on their scan pages. The counts and `--json` hold every note, and a note with any other reason is always printed on its own.
+In some volumes the line numbers of a text are an estimate on every page. `passage-approximate` then stands on every passage from it and says nothing about the single one, so the content check and the evidence check print one line per file and volume, with the number of passages. Read those passages on their scan pages. The counts and `--json` hold every note, and a note with any other reason is always printed on its own: so is a passage that the index puts on a neighbouring page, where only the margin of error allows the cited one.
 
 The site marks "our translation" once per statement, as the PRD words it. The review sheet marks every citation of a group with `ourTranslation`, and lists a statement that rests only on such sources under "Needs your attention".
 
@@ -335,9 +335,9 @@ The page and the review sheet print these lines one under the other. Spaces at t
 | Code | When | Severity |
 |---|---|---|
 | `shown-differs` | A word is another one, is missing or was added. The finding prints both words and the scan page | warning |
-| `shown-bracketed` | A word stands in square brackets: the finding says which stored word it replaces | note |
+| `shown-bracketed` | A word stands in square brackets, or words are left out and marked `[...]`: the finding says which stored words the mark stands for. Read them: a "not" can hide there | note |
 
-No finding: punctuation and typographic marks, note marks of the scan, line breaks and words divided at the end of a line, words left out and marked `[...]`, and the spelling changes of the content guide, section 10.1 (as data in `tools/lib/content-spelling.json`). A corrected recognition error is a finding, because a script cannot tell it from a changed word. The Checker compares the word with the page image and answers the warning in the report of the pre-check. The format has no field for that answer, so the warning stays.
+No finding: punctuation and typographic marks, note marks of the scan, line breaks and words divided at the end of a line, and the spelling changes of the content guide, section 10.1 (as data in `tools/lib/content-spelling.json`). The data is narrower than the list where a change makes another common word (*usnął*, *uznał*; *nie raz*, *nieraz*); such a change is a finding though the list allows it. A corrected recognition error is a finding, because a script cannot tell it from a changed word. The Checker compares the word with the page image and answers the warning in the report of the pre-check. The format has no field for that answer, so the warning stays.
 
 **Text that is never quoted.** A volume may hold words of a translator who is not cleared for use. They are listed in `sources/passages/excluded/` (`sources/PASSAGES.md`, "Text that is never used"): today the stanzas by Genzmer in the German *Jüngere Edda*. A quote taken from one, shown or not, is an error in a draft too (`quote-excluded`), here and in the evidence files; the prose beside it may be quoted.
 

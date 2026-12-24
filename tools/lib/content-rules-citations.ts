@@ -390,15 +390,21 @@ function checkShownWords(
     add("shown-differs", doc, path, differenceMessage(found, where));
   }
   for (const found of compared.bracketed) {
-    add(
-      "shown-bracketed",
-      doc,
-      path,
-      found.stored === ""
-        ? `the page shows "${found.shown}" for no word of the stored text: a word added, and marked as such`
-        : `the page shows "${found.shown}" for "${excerpt(found.stored, 80)}": a word changed, and marked as such`,
-    );
+    add("shown-bracketed", doc, path, bracketedMessage(found));
   }
+}
+
+/** What a mark on the page stands for: a word in brackets, or words left out. */
+function bracketedMessage(found: { stored: string; shown: string }): string {
+  // "[...]" holds no word of its own.
+  if (!/[\p{L}\p{N}]/u.test(found.shown)) {
+    return found.stored === ""
+      ? `the page shows "${found.shown}", but no word of the stored text is left out there`
+      : `the page leaves out "${excerpt(found.stored, 400)}", and marks it "${found.shown}": make sure that the sense stays the same without these words`;
+  }
+  return found.stored === ""
+    ? `the page shows "${found.shown}" for no word of the stored text: a word added, and marked as such`
+    : `the page shows "${found.shown}" for "${excerpt(found.stored, 80)}": a word changed, and marked as such`;
 }
 
 function checkShown(

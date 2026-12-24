@@ -82,6 +82,18 @@ test("only an estimate of the whole volume counts as one", () => {
   const throughout = ask("fasti", "1.1", "fasti-1");
   assert.equal(throughout.approximate, true);
   assert.equal(throughout.wholeVolume, "fasti-1");
+  // The index has the passage on the next page, and only its margin of error
+  // allows this one: a note about this passage, in the same volume.
+  const margin = checker({
+    source: "fasti",
+    passage: "4.203–206",
+    volume: "fasti-1",
+    page: 229,
+    pages: [229],
+  });
+  assert.equal(margin.approximate, true);
+  assert.match(margin.message, /the index itself puts .* on scan page 231/u);
+  assert.equal(margin.wholeVolume, undefined);
   // Two pages of this book are: the note says something about the passage.
   const single = ask("eneida", "3.390", "eneida");
   assert.equal(single.approximate, true);

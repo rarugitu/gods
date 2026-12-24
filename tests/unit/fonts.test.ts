@@ -24,6 +24,8 @@ test("the texts hold the letters this test is about", () => {
   for (const letter of ["Ζ", "ύ", "ᾍ", "ǫ", "ð", "Þ", "ł", "ż", "„"]) {
     assert.ok(wanted.includes(letter), `"${letter}" is in no text`);
   }
+  // No text of today has these; the next one may.
+  for (const letter of ["&", "Q", "X"]) assert.ok(wanted.includes(letter));
   assert.ok(neededLetters().length > 300);
 });
 

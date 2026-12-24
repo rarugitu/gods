@@ -197,7 +197,7 @@ export const RULES = {
     draft: "note",
     release: "note",
     about:
-      "a shown quote has a word in square brackets: which stored word it stands for",
+      "a shown quote has a word in square brackets, or the mark for words left out: which stored words it stands for",
   },
   "passage-address": {
     draft: "error",

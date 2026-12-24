@@ -70,9 +70,20 @@ export function printableText(source: string): string {
   return out.join("\n");
 }
 
-/** Every character of those texts but white space, sorted. */
+/**
+ * Every printable character of ASCII. Any text and any template may need one,
+ * whether a file of today holds it or not. (The one sign beyond them that only
+ * a template writes, the arrow of the notes, is drawn in the browser test of
+ * the whole page, in the family that prints it.)
+ */
+const ASCII = String.fromCharCode(
+  ...Array.from({ length: 94 }, (_, i) => 33 + i),
+);
+
+/** Every character of those texts but white space, and of ASCII, sorted. */
 export function siteCharacters(): string[] {
   const text = [
+    ASCII,
     nameTables(),
     readFileSync("sources/names/gods.json", "utf8"),
     ...globSync("content/**/*.yaml").map((file) =>

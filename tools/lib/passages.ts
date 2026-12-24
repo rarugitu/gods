@@ -2678,9 +2678,24 @@ export function checkCitation(
   }
 
   // A hit on a page whose numbers are an estimate, or one that only the
-  // margin of error of such a page allows.
+  // margin of error of such a page allows: that is a doubt about this
+  // passage, also where every page of the volume is an estimate.
+  const estimated = hits.some((p) => p.approximate);
+  if (estimated) {
+    const itself = resolveAddress(
+      address,
+      volume,
+      false,
+      options,
+    ).items.flatMap((item) => item.places);
+    if (itself.length > 0 && !itself.some((p) => p.page === page)) {
+      doubt(
+        `the index itself puts ${source} ${passage} on ${describePlaces(itself)}, and only the margin of error of the estimate allows scan page ${page}`,
+      );
+    }
+  }
   const others = doubts.length;
-  if (hits.some((p) => p.approximate)) {
+  if (estimated) {
     doubts.unshift(
       `the line numbers of scan page ${page} of ${volume} are an estimate: look at the page`,
     );
