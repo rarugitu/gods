@@ -48,16 +48,28 @@ claims:
       fingerprint: sha256:375b8aabe2952da1
   - id: g3
     text:
-      en: The gods meet there in council every day.
+      en: The gods hold court there every day.
     cites:
-      - source: prose-edda
-        work: gylfe
-        passage: "15"
-        volume: prose-edda
+      - source: poetic-edda
+        work: grimnismol
+        passage: "30"
+        volume: poetic-edda
         pages:
-          - 80
+          - 136
         quotes:
-          - text: by the ash Ygdrasil. There the gods meet in council every day.
+          - text: On these steeds the gods shall go When dooms to give each day they ride To the ash-tree Yggdrasil.
+      - source: juengere-edda
+        work: gylfaginning
+        passage: "15"
+        volume: juengere-edda
+        pages:
+          - 69
+          - 70
+        quotes:
+          - text: Eſche Nggdrafil, da ſollen die Goͤtter jeden Tag Bericht hal⸗
+            page: 69
+          - text: Dort haben die Götter ihre Gerichtsftätte.
+            page: 70
     check:
       verdict: supported
       date: 2026-12-24

@@ -1,4 +1,4 @@
-# Odin. English draft of 2026-12-24, waits for the pre-check.
+# Odin. English draft of 2026-12-24, revised after the first pre-check, waits for the re-check.
 id: odin
 pantheon: norse
 type: god
@@ -629,12 +629,13 @@ summary:
     cites:
       - source: poetic-edda
         work: grimnismol
-        passage: "8"
+        passage: 8–9
         volume: poetic-edda
         pages:
           - 129
         quotes:
           - text: Stands Valhall stretching wide; And there does Othin each day choose The men who have fallen in fight.
+          - text: Easy is it to know for him who to Othin Comes and beholds the hall
       - source: prose-edda
         work: brage
         passage: "3"
@@ -712,22 +713,6 @@ myths:
         text:
           en: Odin and his brothers Vili and Ve, the sons of Bur, kill the giant Ymir.
         cites:
-          - source: poetic-edda
-            work: voluspo
-            passage: "4"
-            volume: poetic-edda
-            pages:
-              - 44
-            quotes:
-              - text: Then Bur’s sons lifted
-          - source: prose-edda
-            work: gylfe
-            passage: "6"
-            volume: prose-edda
-            pages:
-              - 68
-            quotes:
-              - text: This Bor married a woman whose name was Bestla, the daughter of the giant Bolthorn; they had three sons, — the one hight Odin, the other Vile, and the third Ve.
           - source: prose-edda
             work: gylfe
             passage: "7"
@@ -736,6 +721,14 @@ myths:
               - 68
             quotes:
               - text: The sons of Bor slew the giant Ymer
+          - source: prose-edda
+            work: gylfe
+            passage: "6"
+            volume: prose-edda
+            pages:
+              - 68
+            quotes:
+              - text: This Bor married a woman whose name was Bestla, the daughter of the giant Bolthorn; they had three sons, — the one hight Odin, the other Vile, and the third Ve.
         check:
           verdict: supported
           date: 2026-12-24
@@ -835,7 +828,7 @@ myths:
           fingerprint: sha256:8f79df6f4317f3d6
       - id: world-6
         text:
-          en: In the *Poetic Edda*, three gods find Ask and Embla, who have neither soul nor sense.
+          en: In the *Poetic Edda*, three gods find the man Ask and the woman Embla, who have neither soul nor sense.
         cites:
           - source: poetic-edda
             work: voluspo
@@ -848,6 +841,14 @@ myths:
               - text: Ask and Embla,
               - text: Soul they had not,
               - text: sense they had not,
+          - source: prose-edda
+            work: gylfe
+            passage: "9"
+            volume: prose-edda
+            pages:
+              - 72
+            quotes:
+              - text: the man they called Ask, and the woman Embla.
         check:
           verdict: supported
           date: 2026-12-24
@@ -878,27 +879,6 @@ myths:
           verdict: supported
           date: 2026-12-24
           fingerprint: sha256:a30b791c829b9940
-      - id: world-8
-        text:
-          en: All people descend from this man and woman.
-        cites:
-          - source: prose-edda
-            work: gylfe
-            passage: "9"
-            volume: prose-edda
-            pages:
-              - 72
-            quotes:
-              - text: the man they called Ask, and the woman Embla. From them all mankind is descended
-        check:
-          verdict: supported
-          date: 2026-12-24
-          fingerprint: sha256:542bd5168ef814b5
-        flags:
-          - note: 'Two versions may be mixed here (guide, section 7, rule 6). The two sentences before this one give the Poetic Edda''s story, with Odin, Hönir and Lothur. This one comes from the Prose Edda''s story, with Odin and his brothers, which the page gives as a variant ("People from trees"). The passage supports the sentence, but the reader is not told that the source changes. Should the sentence name the Prose Edda or move to the variant?'
-            by: checker
-            date: 2026-12-24
-            status: open
   - id: wisdom
     title:
       en: The search for wisdom
@@ -957,22 +937,6 @@ myths:
           verdict: supported
           date: 2026-12-24
           fingerprint: sha256:8090acc1c469fc2f
-      - id: wisdom-3
-        text:
-          en: He is an offering to himself.
-        cites:
-          - source: poetic-edda
-            work: hovamol
-            passage: "139"
-            volume: poetic-edda
-            pages:
-              - 100
-            quotes:
-              - text: offered I was To Othin, myself to myself
-        check:
-          verdict: supported
-          date: 2026-12-24
-          fingerprint: sha256:8996ccf2369c0429
       - id: wisdom-4
         text:
           en: The editor's notes to the poem name the tree as the ash [[glossary:yggdrasil|Yggdrasil]].
@@ -991,7 +955,7 @@ myths:
           fingerprint: sha256:6109694bac91c331
       - id: wisdom-5
         text:
-          en: With a shriek he takes up the runes, fateful signs, and falls back.
+          en: With a shriek he takes up the runes and falls back.
         cites:
           - source: poetic-edda
             work: hovamol
@@ -1001,14 +965,6 @@ myths:
               - 101
             quotes:
               - text: I took up the runes, shrieking I took them, And forthwith back I fell.
-          - source: poetic-edda
-            work: hovamol
-            passage: "143"
-            volume: poetic-edda
-            pages:
-              - 101
-            quotes:
-              - text: Runes shalt thou find, and fateful signs
           - source: poetic-edda
             work: hovamol
             passage: "139"
@@ -1124,7 +1080,7 @@ myths:
     claims:
       - id: mead-1
         text:
-          en: The giant Suttung owns a mead that makes whoever drinks it a poet and a sage.
+          en: The giant Suttung owns a mead that makes whoever drinks it a poet.
         cites:
           - source: prose-edda
             work: brage
@@ -1168,49 +1124,9 @@ myths:
           verdict: supported
           date: 2026-12-24
           fingerprint: sha256:809007e94473a27d
-      - id: mead-3
-        text:
-          en: Odin, calling himself Bolverk, works a summer for Suttung's brother Baugi and asks for a drink of the mead in payment.
-        cites:
-          - source: prose-edda
-            work: brage
-            passage: "5"
-            volume: prose-edda
-            pages:
-              - 170
-              - 171
-            quotes:
-              - text: the giant Bauge, who was a brother of Suttung.
-                page: 170
-              - text: Odin called himself Bolverk.
-                page: 170
-              - text: in payment therefor a drink of Suttung's mead.
-                page: 171
-              - text: During the summer Bolverk did the work of the nine men for Bauge
-                page: 171
-        check:
-          verdict: supported
-          date: 2026-12-24
-          fingerprint: sha256:0c54b97ba9cab6ac
-      - id: mead-4
-        text:
-          en: Suttung refuses to give even a drop.
-        cites:
-          - source: prose-edda
-            work: brage
-            passage: "5"
-            volume: prose-edda
-            pages:
-              - 171
-            quotes:
-              - text: Suttung stoutly refused to give even a drop of the mead.
-        check:
-          verdict: supported
-          date: 2026-12-24
-          fingerprint: sha256:839e28b50ac8e052
       - id: mead-5
         text:
-          en: Odin turns into a serpent and creeps through a hole bored in the rock.
+          en: Odin turns into a serpent and creeps to her through a hole bored in the rock.
         cites:
           - source: prose-edda
             work: brage
@@ -1225,6 +1141,8 @@ myths:
               - text: requested Bauge to bore a hole through the rock
                 page: 171
               - text: Bolverk changed himself into the likeness of a serpent and crept into the auger-hole.
+                page: 171
+              - text: Bolverk went to where Gunlad was, and shared
                 page: 171
         check:
           verdict: supported
@@ -1306,34 +1224,9 @@ myths:
           verdict: supported
           date: 2026-12-24
           fingerprint: sha256:9b1ede635f85a13c
-      - id: mead-10
-        text:
-          en: In the *Poetic Edda*, Odin says that he would hardly have come home without Gunnlod's help.
-        cites:
-          - source: poetic-edda
-            work: hovamol
-            passage: "108"
-            volume: poetic-edda
-            pages:
-              - 91
-            quotes:
-              - text: Hardly, methinks, would I home have come, And left the giants’ land, Had not Gunnloth helped me, the maiden good
-          - source: poetic-edda
-            work: hovamol
-            passage: "110"
-            volume: poetic-edda
-            pages:
-              - 92
-            quotes:
-              - text: On his ring swore Othin the oath
-              - text: And Gunnloth to grief he left.
-        check:
-          verdict: supported
-          date: 2026-12-24
-          fingerprint: sha256:95e6c55268a2768e
       - id: mead-11
         text:
-          en: He left her in grief.
+          en: In the *Poetic Edda*, he leaves Gunnlod in grief.
         cites:
           - source: poetic-edda
             work: hovamol
@@ -1419,7 +1312,7 @@ myths:
           fingerprint: sha256:649a28ef07571dc8
       - id: hall-4
         text:
-          en: The heroes in his hall fight every day, are healed and then sit together.
+          en: The heroes in his hall fight each other every day, and then all are healed.
         cites:
           - source: poetic-edda
             work: vafthruthnismol
@@ -1463,9 +1356,25 @@ myths:
           verdict: supported
           date: 2026-12-24
           fingerprint: sha256:2c7ec108f6e20b8e
+      - id: hall-7
+        text:
+          en: Two ravens, Hugin and Munin, tell him all that they see and hear.
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "39"
+            volume: prose-edda
+            pages:
+              - 113
+            quotes:
+              - text: Two ravens sit on Odin's skoulders, and bring to kis ears all tkat tkey kear and see. Tkeir names are Hugin and Munin.
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:7d0231eb3a1cdee1
       - id: hall-6
         text:
-          en: Each day the ravens Hugin and Munin fly over the earth, and Odin says that he fears for them.
+          en: Each day Hugin and Munin fly over the earth, and Odin says that he fears for them.
         cites:
           - source: poetic-edda
             work: grimnismol
@@ -1504,26 +1413,18 @@ myths:
           note: '"The ravens" is not carried. Neither Grimnismol 20 nor 53 says what Hugin and Munin are; that they are ravens stands in Gylfe 39, which this sentence does not cite. The daily flight, the fear and the speaker are carried.'
           date: 2026-12-24
           fingerprint: sha256:7e62ffcbe1b8a16c
-      - id: hall-7
-        text:
-          en: They tell him all that they see and hear.
-        cites:
-          - source: prose-edda
-            work: gylfe
-            passage: "39"
-            volume: prose-edda
-            pages:
-              - 113
-            quotes:
-              - text: Two ravens sit on Odin's skoulders, and bring to kis ears all tkat tkey kear and see. Tkeir names are Hugin and Munin.
-        check:
-          verdict: supported
-          date: 2026-12-24
-          fingerprint: sha256:7d0231eb3a1cdee1
       - id: hall-8
         text:
-          en: From the high seat Hlidskjalf in Asgard, he sees the whole world.
+          en: From the high seat Hlidskjalf in Asgard, he looks over all the worlds.
         cites:
+          - source: poetic-edda
+            work: grimnismol
+            passage: "1"
+            volume: poetic-edda
+            pages:
+              - 126
+            quotes:
+              - text: Othin and Frigg sat in Hlithskjolf and looked over all the worlds.
           - source: prose-edda
             work: gylfe
             passage: "9"
@@ -1595,31 +1496,34 @@ myths:
           fingerprint: sha256:edd8142a46dd537b
       - id: baldr-3
         text:
-          en: She tells him that Hod will kill Baldr, and that Odin's son Vali will avenge him.
+          en: She tells him that the blind god Hod will kill Baldr, and that Odin's son Vali will avenge him.
         cites:
           - source: poetic-edda
             work: baldrs-draumar
-            passage: "9"
-            volume: poetic-edda
-            pages:
-              - 238
-            quotes:
-              - text: "The Wise-Woman spake: 9. “Hoth thither bears"
-              - text: of Baldr become,
-          - source: poetic-edda
-            work: baldrs-draumar
-            passage: 10–11
+            passage: 9–11
             volume: poetic-edda
             pages:
               - 238
               - 239
             quotes:
+              - text: "The Wise-Woman spake: 9. “Hoth thither bears"
+                page: 238
+              - text: of Baldr become,
+                page: 238
               - text: Who shall vengeance win for the evil work
                 page: 238
               - text: Rind bears Vali in Vestrsalir, And one night old fights Othin’s son
                 page: 238
               - text: Till the slayer of Baldr he brings to the flames.
                 page: 239
+          - source: prose-edda
+            work: gylfe
+            passage: "28"
+            volume: prose-edda
+            pages:
+              - 97
+            quotes:
+              - text: Hoder higlit one of the asas, who is blind
         check:
           verdict: supported
           date: 2026-12-24
@@ -1631,7 +1535,7 @@ myths:
             status: open
       - id: baldr-4
         text:
-          en: Guided by [[loki|Loki]], the blind god Hod shoots mistletoe at Baldr and kills him.
+          en: Guided by [[loki|Loki]], Hod shoots mistletoe at Baldr and kills him.
         cites:
           - source: poetic-edda
             work: voluspo
@@ -1648,7 +1552,6 @@ myths:
             pages:
               - 140
             quotes:
-              - text: Hoder stood far to one side in the ring of men, because he was blind.
               - text: Hoder took the mistletoe and shot at Balder under the guidance of Loke. The dart pierced him and he fell dead to the ground.
         check:
           verdict: partly
@@ -1671,25 +1574,9 @@ myths:
           verdict: supported
           date: 2026-12-24
           fingerprint: sha256:06829670af5de8a6
-      - id: baldr-6
-        text:
-          en: He lays his gold ring [[glossary:draupnir|Draupnir]] on the funeral pyre.
-        cites:
-          - source: prose-edda
-            work: gylfe
-            passage: "51"
-            volume: prose-edda
-            pages:
-              - 142
-            quotes:
-              - text: Odin laid on the funeral-pile his gold ring, Draupner
-        check:
-          verdict: supported
-          date: 2026-12-24
-          fingerprint: sha256:299e87d4c846288f
       - id: baldr-7
         text:
-          en: "[[hel|Hel]], who keeps the dead, promises to release Baldr if all things weep for him."
+          en: "[[hel|Hel]], who gives homes to those who die of sickness or old age, promises to release Baldr if all things weep for him."
         cites:
           - source: prose-edda
             work: gylfe
@@ -1926,7 +1813,7 @@ myths:
           fingerprint: sha256:8c179e32daa0ca0d
       - id: end-8
         text:
-          en: Baldr and Hod come back from Hel.
+          en: Baldr and Hod come back from the realm of Hel.
         cites:
           - source: poetic-edda
             work: voluspo
@@ -1996,7 +1883,7 @@ variants:
   - id: v-saxo
     of: s1
     title:
-      en: A false god
+      en: Odin in Saxo
     claims:
       - id: v-saxo-1
         text:
@@ -2047,6 +1934,23 @@ variants:
           verdict: supported
           date: 2026-12-24
           fingerprint: sha256:9943dbeeb00010df
+      - id: v-humans-2
+        text:
+          en: All people descend from this pair, Ask and Embla.
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "9"
+            volume: prose-edda
+            pages:
+              - 72
+            quotes:
+              - text: the man they called Ask, and the woman Embla. From them all mankind is descended
+        flags:
+          - note: 'Two versions may be mixed here (guide, section 7, rule 6). The two sentences before this one give the Poetic Edda''s story, with Odin, Hönir and Lothur. This one comes from the Prose Edda''s story, with Odin and his brothers, which the page gives as a variant ("People from trees"). The passage supports the sentence, but the reader is not told that the source changes. Should the sentence name the Prose Edda or move to the variant?'
+            by: checker
+            date: 2026-12-24
+            status: open
   - id: v-avenger
     of: baldr-9
     title:
