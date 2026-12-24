@@ -634,8 +634,16 @@ function searchedTexts(
     texts.push(...(doc.pantheons ?? []).map(mythology));
     texts.push(...(doc.pantheons ?? []).map(adjective));
   } else if (doc.fileType === "plain-page") {
-    texts.push(mythology(doc.pantheon));
-    texts.push(adjective(doc.pantheon), gods(doc.pantheon));
+    texts.push(mythology(doc.pantheon), adjective(doc.pantheon));
+    // The page of a mythology speaks of its gods when one has a page.
+    const hasGods = allDocs(model).some(
+      (other) =>
+        other.fileType === "god-page" &&
+        other.pantheon === doc.pantheon &&
+        pathOf(other, lang) !== null &&
+        isPublic(model, other),
+    );
+    if (hasGods) texts.push(gods(doc.pantheon));
   }
   return new Set(
     texts
