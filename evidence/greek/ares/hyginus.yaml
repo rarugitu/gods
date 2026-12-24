@@ -1,0 +1,274 @@
+god: greek/ares
+source: hyginus
+harvested: 2026-12-24
+
+# Latin compendium in Schmidt's edition: `says` is our own English and keeps
+# the Latin names (Mars is Ares, Venus Aphrodite, Vulcan Hephaestus, Jupiter
+# Zeus). The stored text is badly recognised: quotes are cut around damaged
+# words and line-end hyphens and give the text exactly as stored; `names` have
+# recognition errors undone. The critical apparatus at the foot of the page is
+# the editor's and was not harvested.
+search:
+  - how: "node tools/sources/find.ts greek/ares --source hyginus --content text: 45 hits, all sure; each read in its context"
+  - how: "Second search of scan pages 71–215 for misread or divided forms of Mars and for Ares: no further passage"
+coverage: full
+unread: ""
+
+passages:
+  - id: genealogies
+    work: genealogies
+    passage: "p. 12"
+    volume: hyginus
+    pages: [74]
+    topics: [parents, children]
+    says: >-
+      Mars is the son of Jupiter and Juno. His children by Venus are Harmonia
+      and Formido (Fear).
+    quotes:
+      - text: "ex love et lunone Mars"
+        page: 74
+      - text: "ex Venere et Marte Harmonia et"
+        page: 74
+    names: [Jupiter, Juno, Mars, Venus, Harmonia, Formido]
+    note: "Stored \"love\", \"lunone\" are Iove, Iunone. A printed line number stands between \"Harmonia et\" and \"Formido\"."
+
+  - id: f159
+    work: fabulae
+    passage: "159 p. 15"
+    volume: hyginus
+    pages: [77]
+    topics: [children]
+    says: >-
+      The list of the sons of Mars: Oenomaus by Sterope, Leodoce, Lycus,
+      Diomedes the Thracian, Ascalaphus, Ialmenus, Cycnus and Dryas. Harmonia,
+      by Venus, stands in the list in brackets.
+    quotes:
+      - text: "Lycus, Diomedes Thrax, Ascalaphus lalmenus Cycnus Dryas."
+        page: 77
+    names: [Oenomaus, Sterope, Harmonia, Venus, Leodoce, Lycus, Diomedes, Ascalaphus, Ialmenus, Cycnus, Dryas]
+    note: "\"[Harmonia ex Venere]\" is bracketed by the editor as not belonging to the list of sons; \"Leodoce\" is marked corrupt. Do not use Leodoce."
+
+  - id: f148
+    work: fabulae
+    passage: "148 p. 21–22"
+    volume: hyginus
+    pages: [83, 84]
+    topics: [myth, children]
+    story: ares-and-aphrodite
+    says: >-
+      Vulcan learned that Venus lay with Mars in secret and that he could not
+      withstand the strength of Mars. He made a chain of adamant and set it
+      round the bed to catch Mars by cunning. Mars came to the meeting and
+      fell with Venus into the snare and could not free himself. The Sun
+      reported it to Vulcan, who saw them lying naked and called all the gods
+      together. Shame kept Mars from doing so again. From that union Harmonia
+      was born, to whom Minerva and Vulcan gave a robe dipped in crimes, and
+      so her descendants became wicked. Venus was ever after an enemy to the
+      children of the Sun because he had told.
+    quotes:
+      - text: "Vulcanus cum resciit Venerem cum Marte clam"
+        page: 83
+      - text: "et se virtuti eius obsistere non posse, catenam ex adamante fecit"
+        page: 84
+      - text: "et circa lectam posuit, ut Martem astutia deciperet"
+        page: 84
+      - text: "ex eo Martem id ni faceret pudor terruit ex eo conceptu nata est"
+        page: 84
+    names: [Vulcan, Venus, Mars, Sol, Harmonia, Minerva]
+    note: "Homer has the same story without the birth of Harmonia (Od. 8.266–366). Stored \"lectam\" is lectum; \"id ni faceret\" is uncertain (ne id faceret); the last sentence is damaged (\"ob in di cium fad\", ob indicium)."
+
+  - id: f171
+    work: fabulae
+    passage: "171 p. 27"
+    volume: hyginus
+    pages: [89]
+    topics: [children, variant]
+    says: >-
+      Oeneus and Mars both lay with Althaea, daughter of Thestius, in one
+      night. Meleager was born of them.
+    quotes:
+      - text: "Cum Althaea Thestii filia una nocte concubuerunt Oeneus et"
+        page: 89
+      - text: "Mars; ex quibus cum esset natus Meleager subito in regia"
+        page: 89
+    names: [Althaea, Thestius, Oeneus, Mars, Meleager]
+    note: "Variant: against Meleager as the son of Oeneus alone. In the list of the Argonauts (14 p. 47) Hyginus calls him the son of Oeneus, \"whom some think a son of Mars\"."
+
+  - id: f178
+    work: fabulae
+    passage: "178 p. 34"
+    volume: hyginus
+    pages: [96]
+    topics: [myth, children]
+    story: founding-of-thebes
+    says: >-
+      Cadmus came to the Castalian spring, which a dragon, a son of Mars,
+      guarded. It killed his companions, and Cadmus killed it with a stone.
+      Minerva showed him how to sow its teeth.
+    quotes:
+      - text: "venit, quem draco Martis filius custodiebat."
+        page: 96
+    names: [Cadmus, Castalia, Mars, Minerva]
+    note: ""
+
+  - id: f179
+    work: fabulae
+    passage: "179 p. 35"
+    volume: hyginus
+    pages: [97]
+    topics: [children]
+    says: >-
+      Harmonia, the daughter of Mars and Venus, is the wife of Cadmus.
+    quotes:
+      - text: "Harmonia Martis et"
+        page: 97
+      - text: "Veneris filia"
+        page: 97
+    names: [Cadmus, Harmonia, Mars, Venus]
+    note: ""
+
+  - id: f6
+    work: fabulae
+    passage: "6 p. 40"
+    volume: hyginus
+    pages: [102]
+    topics: [myth]
+    story: cadmus-and-harmonia
+    says: >-
+      Because Cadmus had killed the dragon that guarded the Castalian spring,
+      the anger of Mars destroyed his offspring. He and his wife Harmonia,
+      the daughter of Venus and Mars, went to Illyria and were both changed
+      into serpents.
+    quotes:
+      - text: "filius ira Martis quod draconem"
+        page: 102
+      - text: "dracones sunt conversi."
+        page: 102
+    names: [Cadmus, Mars, Castalia, Harmonia, Venus, Illyria]
+    note: "Stored \"Gadmus\", \"Gastalii\" are Cadmus, Castalii."
+
+  - id: f3
+    work: fabulae
+    passage: "3 p. 39"
+    volume: hyginus
+    pages: [101]
+    topics: [myth, worship]
+    story: phrixus-and-helle
+    says: >-
+      Phrixus put the golden fleece of the ram in the temple of Mars in
+      Colchis. A dragon guarded it, and Jason came to fetch it.
+    quotes:
+      - text: "in tempio Martìs posuit. quam servante dracene lason"
+        page: 101
+    names: [Phrixus, Mars, Jason]
+    note: "Stored \"tempio\", \"dracene lason\" are templo, dracone Iason. Fable 188 p. 120 has the fleece in a grove (lucus) of Mars, fable 22 p. 53 in a sanctuary (fanum)."
+
+  - id: f188
+    work: fabulae
+    passage: "188 p. 120"
+    volume: hyginus
+    pages: [182]
+    topics: [myth, worship]
+    story: phrixus-and-helle
+    says: >-
+      Aeetes kept the fleece of the golden ram hung in the grove of Mars.
+    quotes:
+      - text: "cuius pellem Aeeta in luco"
+        page: 182
+      - text: "Martis habuit positam"
+        page: 182
+    names: [Aeetes, Mars]
+    note: ""
+
+  - id: f30
+    work: fabulae
+    passage: "30 p. 64"
+    volume: hyginus
+    pages: [126]
+    topics: [myth, children]
+    story: labours-of-heracles
+    says: >-
+      Two labours of Hercules touch Mars. The Stymphalian birds, which shot
+      out their feathers as darts, he killed on the island of Mars. From
+      Hippolyte the Amazon, daughter of Mars and queen Otrera, he took the
+      belt.
+    quotes:
+      - text: "in insula Martis quae emissis pennis"
+        page: 126
+      - text: "Hippolyten Amazonam Martis et i Otrerae reginae"
+        page: 126
+    names: [Hercules, Mars, Hippolyte, Otrera]
+    note: "Stored \"et i Otrerae reginae\"."
+
+  - id: f31
+    work: fabulae
+    passage: "31 p. 65"
+    volume: hyginus
+    pages: [127]
+    topics: [myth, children]
+    story: heracles-and-cycnus
+    says: >-
+      Hercules overcame Cygnus, a son of Mars, in arms and killed him. Mars
+      came and wanted to fight him over his son, but Jupiter threw a
+      thunderbolt between them and so parted them.
+    quotes:
+      - text: "occidit quo cum Mars venisset et armis propter filium contendere"
+        page: 127
+      - text: "vellet cum eo, lovis inter eos fulmen misit atque ita eos distraxit"
+        page: 127
+    names: [Hercules, Cygnus, Mars, Jupiter]
+    note: "Stored \"lovis\" is Iovis."
+
+  - id: f112
+    work: fabulae
+    passage: "112 p. 100"
+    volume: hyginus
+    pages: [162]
+    topics: [children]
+    says: >-
+      Penthesilea the Amazon, whom Achilles killed, is a daughter of Mars and
+      Otrera.
+    quotes:
+      - text: "idem cum Penthesilea Amazone, Martis et Otrerae filia"
+        page: 162
+    names: [Achilles, Penthesilea, Mars, Otrera]
+    note: "Otrera is \"the wife of Mars\" in fable 225 p. 133."
+
+  - id: f225
+    work: fabulae
+    passage: "225 p. 133"
+    volume: hyginus
+    pages: [195]
+    topics: [consorts]
+    says: >-
+      The Amazon Otrera, wife of Mars, was the first to build a temple of
+      Diana at Ephesus.
+    quotes:
+      - text: "Amazon Martis coniunx templum Diana e Ephesi prima fecit"
+        page: 195
+    names: [Otrera, Mars, Diana, Ephesus]
+    note: "Stored \"Diana e\" is Dianae."
+
+  - id: f45
+    work: fabulae
+    passage: "45 p. 71"
+    volume: hyginus
+    pages: [133]
+    topics: [children]
+    says: >-
+      Tereus the Thracian is a son of Mars.
+    quotes:
+      - text: "Tereus Martis filius Thrax"
+        page: 133
+    names: [Tereus, Mars]
+    note: "Other children of Mars named in passing: Oenomaus by Asterope (84 p. 83), Nisus of Megara, \"or as others say of Deion\" (198 p. 126), the Amazon Antiope (241 p. 134), Diomedes by Cyrene (250 p. 138)."
+
+silent:
+  - topic: symbols
+    how: "All 45 hits read: no weapon, animal or plant is called his. The fables give him only temples, groves and an island"
+  - topic: festivals
+    how: "All 45 hits read: no feast, no sacrifice of his own"
+  - topic: appearance
+    how: "All 45 hits read: he is not described"
+  - topic: names
+    how: "All 45 hits read: no by-name"

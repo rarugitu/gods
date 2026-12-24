@@ -1,0 +1,110 @@
+god: greek/hephaestus
+source: homeric-hymns
+harvested: 2026-12-24
+
+search:
+  - how: "node tools/sources/find.ts greek/hephaestus --source homeric-hymns --content text: 6 hits (hesiod-hymns), all read in context"
+  - how: "Hymn 20, To Hephaestus, was read whole (scan page 503), and Hera's speech in hymn 3 (scan page 403)"
+  - how: "Lines inside a page were counted on the facing Greek page of the stored text"
+coverage: full
+unread: ""
+
+passages:
+  - id: hy1
+    passage: "3.316–318"
+    volume: hesiod-hymns
+    pages: [403]
+    topics: [myth, parents, birth, appearance, variant]
+    story: hephaestus-cast-from-heaven
+    says: >-
+      Hera says that her son Hephaestus, whom she bore, was weakly among the
+      gods and shrivelled of foot, a shame to her in heaven, and that she
+      took him in her own hands and cast him out, so that he fell in the
+      great sea.
+    quotes:
+      - text: "my son Hephaestus whom I bare was weakly"
+        page: 403
+      - text: "shrivelled of foot, a shame and a disgrace to me in heaven, whom I myself took in my hands and cast out so that he fell in the great sea"
+        page: 403
+    names: [Hephaestus]
+    note: >-
+      Hera speaks to the assembled gods (3.309–311, same page) and names no
+      father. Variant: in Iliad 1.590–594 (iliad-1, scan pages 73, 75)
+      Hephaestus says that he was hurled from the heavenly threshold when he
+      was fain to save his mother, and fell in Lemnos.
+
+  - id: hy2
+    passage: "3.319–321"
+    volume: hesiod-hymns
+    pages: [403]
+    topics: [myth, birth]
+    story: hephaestus-cast-from-heaven
+    says: >-
+      Silver-shod Thetis, daughter of Nereus, took him and cared for him with
+      her sisters. Hera wishes that she had done the gods some other service.
+    quotes:
+      - text: "silver-shod Thetis the daughter of Nereus took and cared for him with her sisters"
+        page: 403
+    names: [Thetis, Nereus]
+    note: "'Him' is Hephaestus ('my son Hephaestus', 3.317, same page). Hera speaks."
+
+  - id: hy3
+    passage: "4.115"
+    volume: hesiod-hymns
+    pages: [429]
+    topics: [domains]
+    says: >-
+      While Hermes makes ready the cows, the strength of glorious Hephaestus
+      begins to kindle the fire.
+    quotes:
+      - text: "while the strength of glorious Hephaestus"
+        page: 429
+      - text: "was beginning to kindle the fire"
+        page: 429
+    names: [glorious Hephaestus]
+    note: "The god's name stands for the force of the fire; he does not appear in the scene."
+
+  - id: hy4
+    passage: "20.1–7"
+    volume: hesiod-hymns
+    pages: [503]
+    topics: [domains, names]
+    says: >-
+      Hephaestus is famed for inventions. With bright-eyed Athene he taught
+      men glorious crafts throughout the world. Before, they lived in caves in
+      the mountains like wild beasts; now that they have learned crafts
+      through Hephaestus, they live a peaceful life in their own houses the
+      whole year round.
+    quotes:
+      - text: "Hephaestus famed for inventions. With bright-eyed Athene he taught men glorious crafts throughout the world"
+        page: 503
+      - text: "men who before used to dwell in caves in the mountains like wild beasts"
+        page: 503
+      - text: "through Hephaestus the famed worker, easily they live a peaceful life in their own houses the whole year round"
+        page: 503
+    names: [Hephaestus, Hephaestus the famed worker, Athene]
+
+  - id: hy5
+    passage: "20.8"
+    volume: hesiod-hymns
+    pages: [503]
+    topics: [worship]
+    says: >-
+      The singer asks Hephaestus to be gracious and to grant success and
+      prosperity.
+    quotes:
+      - text: "Be gracious, Hephaestus, and grant me success"
+        page: 503
+    names: [Hephaestus]
+
+silent:
+  - topic: siblings
+    how: "Hera contrasts him with Athena (3.314–317), but no line calls anyone his brother or sister."
+  - topic: consorts
+    how: "No hit names a wife. Hymn 5, To Aphrodite, was read whole and does not name Hephaestus."
+  - topic: children
+    how: "No hit names one."
+  - topic: symbols
+    how: "No hit gives him an animal, plant, tool or other object."
+  - topic: festivals
+    how: "None named."

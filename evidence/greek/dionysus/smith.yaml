@@ -1,0 +1,958 @@
+god: greek/dionysus
+source: smith
+harvested: 2026-12-24
+
+# Address = headword of the article. The articles used here are signed "L. S."
+# (Leonhard Schmitz) unless the note says otherwise. `note` gives the ancient
+# authors the article names, read from the stored text; numbers in them can
+# be misread. Greek words are noise in the stored text and are left out.
+search:
+  - how: "node tools/sources/find.ts greek/dionysus --source smith --content text: 413 hits (410 sure, 3 to read)"
+  - how: "The article Dionysus (smith-1, scan pages 1064–1067) was read whole. The index of passages lacks some headwords, so articles were also found by searching the stored text of the three volumes for 'surname' and 'epithet' near the name of the god"
+  - how: "Other articles were read whole or in the part that concerns him, and used only where they say something the article Dionysus does not"
+coverage: partial
+unread: >-
+  Most of the hits in articles on heroes, places, artists and writers were
+  seen only as a line in the search; Liber and the worship of Bacchus at Rome
+  belong to the Roman pages and were not harvested. Many by-names have
+  articles that are not in the index of passages, so they cannot be cited and
+  were left out: Acratophorus, Acroreites, Aegobolus, Agrionius, Amphietes,
+  Brisaeus, Bromius, Dendrites, Eubuleus, Iacchus, Intonsus, Isodaetes, Lampter,
+  Laphystius, Lyaeus, Lysius, Melanaegis, Melpomenus, Mesateus, Methymnaeus,
+  Nysaeus, Omadius, Psilas, Taurocephalus, Thyoneus. So have Pentheus, Hyades
+  and Coresus.
+
+passages:
+  - id: dionysus-1
+    passage: "Dionysus"
+    volume: smith-1
+    pages: [1064]
+    topics: [domains, names, appearance]
+    says: >-
+      Dionysus is the youthful, beautiful, but effeminate god of wine. Greeks and
+      Romans also call him Bacchus, the noisy or riotous god; this was at first
+      only a by-name and does not occur before the time after Herodotus.
+    quotes:
+      - text: "beautiful, but effeminate god of wine"
+        page: 1064
+      - text: "the noisy or riotous god, which was"
+        page: 1064
+      - text: "does not occur till after the time of Herodotus"
+        page: 1064
+    names: [Dionysus, Bacchus]
+    note: ""
+
+  - id: dionysus-2
+    passage: "Dionysus"
+    volume: smith-1
+    pages: [1064]
+    topics: [parents, variant]
+    says: >-
+      In the common tradition he is the son of Zeus and Semele, daughter of Cadmus
+      of Thebes. Others name as his mother Demeter, Io, Dione, Arge, Persephone or
+      Iris, or make him a son of Ammon and Amaltheia, of Lethe or of Indus.
+    quotes:
+      - text: "son of Zeus and Semele, the daughter of Cadmus of Thebes"
+        page: 1064
+      - text: "son of Zeus by Demeter, lo, Dione, or Arge"
+        page: 1064
+    names: [Zeus, Semele, Cadmus, Demeter, Io, Dione, Arge, Persephone, Iris, Ammon, Amaltheia, Lethe, Indus]
+    note: "Variant inside the article: many mothers. Stored \"lo\" is Io, \"Amnion\" Ammon. Refs: Hom. Hymn. vi. 56; Eurip. Bacch. init.; Apollod. iii. 4. § 3; Diod. iii. 62, 67, 74, iv. 4; Schol. ad Pind. Pyth. iii. 177; Philostr. Vit. Apollon. ii. 9."
+
+  - id: dionysus-3
+    passage: "Dionysus"
+    volume: smith-1
+    pages: [1064]
+    topics: [birth, variant]
+    says: >-
+      In the common tradition he was born at Thebes, but India, Libya, Crete,
+      Dracanum in Samos, Naxos, Elis, Eleutherae and Teos are named too. Ancient
+      writers therefore thought that there had been several gods called Dionysus:
+      Cicero counts five, Diodorus three.
+    quotes:
+      - text: "in the common tradition is Thebes, while in others we find India, Libya, Crete"
+        page: 1064
+      - text: "distinguishes five Dionysi"
+        page: 1064
+    names: [Thebes, India, Libya, Crete, Dracanum, Naxos, Elis, Eleutherae, Teos, Cicero, Diodorus]
+    note: "Variant inside the article: many birthplaces. Refs: Hom. Hymn. xxv. 8; Diod. iii. 63, &c., v. 75; Theocrit. xxvi. 33; Cic. de Nat. Deor. iii. 23."
+
+  - id: dionysus-4
+    passage: "Dionysus"
+    volume: smith-1
+    pages: [1064]
+    topics: [birth, myth]
+    story: birth-of-dionysus
+    says: >-
+      Hera, jealous of Semele, came to her in the shape of a friend or an old
+      woman and persuaded her to ask Zeus to appear to her as he came to Hera. He
+      came with thunder and lightning. Semele was caught by the fire and gave
+      birth too early. Zeus, or as others say Hermes, saved the child from the
+      flames, and it was sewn up in the thigh of Zeus until it was ripe.
+    quotes:
+      - text: "persuaded her to request Zeus to appear to her in the same glory and majesty"
+        page: 1064
+      - text: "it was sewed up in the thigh of Zeus, and thus came to maturity"
+        page: 1064
+    names: [Semele, Zeus, Hera, Hermes]
+    note: "Stored \"lleni\" is Hera. Refs: Apollon. Rhod. iv. 1137; Eurip. Bacch. 295; Diod. iv. 5; Ov. Met. iv. 11."
+
+  - id: dionysus-5
+    passage: "Dionysus"
+    volume: smith-1
+    pages: [1064]
+    topics: [birth, myth]
+    story: birth-of-dionysus
+    says: >-
+      Zeus gave the child to Hermes, who took it to Ino and Athamas at Orchomenos
+      and had them bring it up as a girl. Hera drove Ino and Athamas mad. To save
+      his son Zeus changed him into a ram and carried him to the nymphs of Mount
+      Nysa, who brought him up in a cave. Zeus rewarded them by placing them
+      among the stars as the Hyades.
+    quotes:
+      - text: "persuaded them to bring him up as a girl"
+        page: 1064
+      - text: "changed him into a ram, and carried him to the nymphs of mount Nysa, who brought him up in a cave"
+        page: 1064
+    names: [Zeus, Hermes, Ino, Athamas, Orchomenos, Hera, Nysa, Hyades]
+    note: "Others say that Hermes got him from Persephone or Rhea (stored text is unclear about the order). Ref: Hygin. Fab. 182."
+
+  - id: dionysus-6
+    passage: "Dionysus"
+    volume: smith-1
+    pages: [1064, 1065]
+    topics: [birth, myth, variant]
+    story: birth-of-dionysus
+    says: >-
+      At Brasiae in Laconia the story was that Cadmus put Semele and her child
+      into a chest and threw it into the sea. It was washed up at Brasiae. Semele
+      was found dead and was buried; Ino, who happened to be there, brought up the
+      child. So the plain was called the garden of Dionysus.
+    quotes:
+      - text: "he put her and her child into a chest"
+        page: 1064
+      - text: "called the garden of Dionysus"
+        page: 1065
+    names: [Brasiae, Laconia, Cadmus, Semele, Zeus, Ino]
+    note: "Variant: against the birth from the thigh of Zeus (smith/dionysus-4). Ref: Paus. iii. 24. § 3."
+
+  - id: dionysus-7
+    passage: "Dionysus"
+    volume: smith-1
+    pages: [1065]
+    topics: [birth, other]
+    says: >-
+      Many are named as his nurses and teachers: the nymphs of Nysa, the Muses, the
+      nymphs Philia, Coronis and Cleis on Naxos, Mystis who taught him the
+      mysteries, Hippa on Mount Tmolus, and Macris, daughter of Aristaeus, who fed
+      him with honey. Mountains called Nysa were found in many lands where he was
+      worshipped.
+    quotes:
+      - text: "is said to have instructed him in the mysteries"
+        page: 1065
+      - text: "the daughter of Aristaeus, received him from the hands of"
+        page: 1065
+      - text: "believed to have introduced the cultivation of the vine"
+        page: 1065
+    names: [Nysa, Muses, Philia, Coronis, Cleis, Naxos, Mystis, Hippa, Tmolus, Macris, Aristaeus, Hermes]
+    note: "Refs: Diod. iii. 69, iv. 52; Nonn. Dionys. xiii. 140; Orph. Hymn. xlvii. 4; Apollon. Rhod. iv. 1131."
+
+  - id: dionysus-8
+    passage: "Dionysus"
+    volume: smith-1
+    pages: [1065]
+    topics: [myth, symbols]
+    story: wanderings-of-dionysus
+    says: >-
+      When he had grown up, Hera drove him mad too, and he wandered through many
+      lands. On the way to the oracle of Dodona an ass carried him across a lake.
+      He set the two asses he had met among the stars, and asses were sacred to him
+      ever after.
+    quotes:
+      - text: "Hera threw him also into a state of madness, in which he wandered about through many countries of the earth"
+        page: 1065
+      - text: "asses henceforth remained sacred to Dionysus"
+        page: 1065
+    names: [Hera, Dodona, Dionysus]
+    note: "Ref: Hygin. Poet. Astr. ii. 23."
+
+  - id: dionysus-9
+    passage: "Dionysus"
+    volume: smith-1
+    pages: [1065]
+    topics: [myth]
+    story: wanderings-of-dionysus
+    says: >-
+      He went first through Egypt, where king Proteus received him, then through
+      Syria, where he flayed Damascus alive for opposing the vine, and through all
+      Asia. The most famous part of his wanderings is the campaign to India. With
+      Pans, Satyrs and Bacchic women he defeated his enemies, taught the Indians
+      to grow the vine and to worship the gods, founded cities and gave laws.
+    quotes:
+      - text: "where he flayed Damascus alive, for opposing the introduction of the vine"
+        page: 1065
+      - text: "conquered his enemies, taught the Indians the cultivation of the vine"
+        page: 1065
+    names: [Egypt, Proteus, Syria, Damascus, Asia, India, Pan, Satyrs]
+    note: "It lasted three years or, some say, 52. Refs: Diod. iii. 63, iv. 3; Eurip. Bacch. 13; Strab. xi. p. 505, xv. p. 687."
+
+  - id: dionysus-10
+    passage: "Dionysus"
+    volume: smith-1
+    pages: [1065]
+    topics: [myth, worship]
+    story: wanderings-of-dionysus
+    says: >-
+      In Phrygia the goddess Cybele, or Rhea, purified him and taught him the
+      mysteries.
+    quotes:
+      - text: "Cybele or Rhea, who purified him and taught him the mysteries"
+        page: 1065
+    names: [Phrygia, Cybele, Rhea]
+    note: "Ref: Apollod. iii. 5. § 1, who puts it before the journey to India."
+
+  - id: dionysus-11
+    passage: "Dionysus"
+    volume: smith-1
+    pages: [1065]
+    topics: [myth]
+    story: lycurgus
+    says: >-
+      Lycurgus, king of the Edones in Thrace, received him badly, and he leaped
+      into the sea to Thetis. Later he thanked her with a golden urn, a gift of
+      Hephaestus. Lycurgus took the Bacchic women and Satyrs prisoner. The land
+      stopped bearing fruit, and Lycurgus went mad and killed his own son, whom he
+      took for a vine. Dionysus said that the land would stay barren until he was
+      dead, and had him torn apart by horses.
+    quotes:
+      - text: "leaped into the sea to seek refuge with Thetis"
+        page: 1065
+      - text: "Lycurgus became mad and killed his own son, whom he mistook for a vine"
+        page: 1065
+      - text: "Dionysus had him torn to pieces by horses"
+        page: 1065
+    names: [Thrace, Lycurgus, Edones, Thetis, Hephaestus, Satyrs, Dionysus]
+    note: "Others say that he cut off his own legs. Refs: Il. vi. 135, &c.; Od. xxiv. 74; Serv. ad Aen. iii. 14."
+
+  - id: dionysus-12
+    passage: "Dionysus"
+    volume: smith-1
+    pages: [1065]
+    topics: [myth, worship]
+    story: pentheus
+    says: >-
+      At Thebes he made the women leave their houses and celebrate Bacchic
+      festivals on Mount Cithaeron or Parnassus. King Pentheus tried to stop it and
+      went to the mountains. His own mother Agave, in her Bacchic fury, took him for
+      an animal and tore him to pieces.
+    quotes:
+      - text: "compelled the women to quit their houses, and to celebrate Bacchic festivals on mount Cithaeron"
+        page: 1065
+      - text: "his own mother. Agave, in her Bacchic fury, mistook him for an animal, and tore him to pieces"
+        page: 1065
+    names: [Thebes, Cithaeron, Parnassus, Pentheus, Agave]
+    note: "Refs: Theocrit. Id. xxvi.; Eurip. Bacch. 1142; Ov. Met. iii. 714, &c."
+
+  - id: dionysus-13
+    passage: "Dionysus"
+    volume: smith-1
+    pages: [1065]
+    topics: [myth, worship]
+    story: dionysus-at-argos
+    says: >-
+      At Argos too he was not accepted, and he made the women so mad that they
+      killed and ate their own babies. Others say that he came from the islands
+      with a host of women and was beaten by Perseus. Later they were reconciled,
+      and the Argives took up his worship. In the temple of Dionysus Cresius he was
+      believed to have buried Ariadne, his beloved, who was from Crete.
+    quotes:
+      - text: "killed their own babes and devoured their flesh"
+        page: 1065
+      - text: "conquered by Perseus, who slew many of the women"
+        page: 1065
+      - text: "the god was believed to have buried on that spot Ariadne, his beloved, who was a Cretan"
+        page: 1065
+    names: [Argos, Perseus, Dionysus Cresius, Ariadne]
+    note: "Variant: in other stories he makes Ariadne immortal (smith/ariadne). Refs: Apollod. iii. 5. § 2; Paus. ii. 20. § 3, 22. § 1, 23. § 7."
+
+  - id: dionysus-14
+    passage: "Dionysus"
+    volume: smith-1
+    pages: [1065, 1066]
+    topics: [myth, symbols]
+    story: dionysus-and-the-pirates
+    says: >-
+      He hired a ship of Tyrrhenian pirates from Icaria to Naxos, but they sailed
+      for Asia to sell him. He changed the mast and oars into serpents and himself
+      into a lion, and filled the ship with ivy and the sound of flutes. The sailors
+      went mad, leaped into the sea and became dolphins.
+    quotes:
+      - text: "belonged to Tyrrhenian pirates"
+        page: 1065
+      - text: "filled the vessel with ivy and the sound of flutes"
+        page: 1066
+      - text: "leaped into the sea, where they were metamorphosed into dolphins"
+        page: 1066
+    names: [Tyrrhenians, Icaria, Naxos, Asia]
+    note: "Refs: Apollod. iii. 5. § 3; Hom. Hymn. vi. 44; Ov. Met. iii. 582, &c."
+
+  - id: dionysus-15
+    passage: "Dionysus"
+    volume: smith-1
+    pages: [1066]
+    topics: [myth]
+    story: semele-brought-from-hades
+    says: >-
+      When his divine nature was known all over the world, he led his mother out of
+      Hades, called her Thyone and rose with her to Olympus. The Troezenians showed
+      the place in the temple of Artemis Soteira, the Argives at the Alcyonian lake.
+    quotes:
+      - text: "he led his mother out of Hades, called her Thyone, and rose with her into Olympus"
+        page: 1066
+    names: [Hades, Thyone, Olympus, Artemis Soteira, Alcyonian lake]
+    note: "Refs: Apollod. iii. 5. § 3; Paus. ii. 31. § 2, 37. § 5."
+
+  - id: dionysus-16
+    passage: "Dionysus"
+    volume: smith-1
+    pages: [1066]
+    topics: [myth]
+    story: zagreus
+    says: >-
+      A mystical story says that the Titans cut up his body and threw it into a
+      cauldron, and that Rhea or Demeter restored him.
+    quotes:
+      - text: "Dionysus was cut up and thrown into a cauldron by the Titans, and that he was restored and cured by Rhea or Demeter"
+        page: 1066
+    names: [Dionysus, Titans, Rhea, Demeter]
+    note: "Refs: Paus. viii. 37. § 3; Diod. iii. 62; Phurnut. N. D. 28."
+
+  - id: dionysus-17
+    passage: "Dionysus"
+    volume: smith-1
+    pages: [1066]
+    topics: [domains, other]
+    says: >-
+      In Homer he is not one of the great gods, only the god who teaches men to make
+      wine. In general he is the overflowing, intoxicating power of nature that
+      carries a man out of his usual quiet life. He is the god of wine, who invented
+      the growing of the vine and teaches it, gives joy and drives away grief.
+    quotes:
+      - text: "the productive, overflowing and intoxicating power of nature, which carries man away from his usual quiet and sober mode of living"
+        page: 1066
+      - text: "the god of wine, the inventor and teacher of its cultivation, the giver of joy, and the disperser of grief and sorrow"
+        page: 1066
+    names: [Dionysus]
+    note: "The power of nature is Smith's reading. Refs: Il. vi. 132, &c.; Od. xviii. 406, xi. 325; Eurip. Bacch. 772."
+
+  - id: dionysus-18
+    passage: "Dionysus"
+    volume: smith-1
+    pages: [1066]
+    topics: [domains, worship]
+    says: >-
+      As god of wine he reveals the future and heals. He was said to have as great a
+      share in the Delphic oracle as Apollo and had an oracle in Thrace. At his
+      oracle of Amphicleia in Phocis he showed the sick their cure in dreams.
+    quotes:
+      - text: "he had as great a share in the Delphic oracle as Apollo"
+        page: 1066
+      - text: "he cured diseases by revealing the remedies to the sufferers in their dreams"
+        page: 1066
+    names: [Delphi, Apollo, Thrace, Amphicleia, Phocis]
+    note: "Refs: Eurip. Bacch. 300; Paus. ix. 30. § 5, x. 33. § 5."
+
+  - id: dionysus-19
+    passage: "Dionysus"
+    volume: smith-1
+    pages: [1066]
+    topics: [domains]
+    says: >-
+      He protects the vine and trees in general, and so stands close to Demeter. He
+      also furthers civilisation and gives laws, and loves peace. Because the Greek
+      drama grew out of the choruses at his festivals, he is the god of tragedy and
+      protector of theatres.
+    quotes:
+      - text: "the protector of trees in general"
+        page: 1066
+      - text: "a law-giver, and a lover of peace"
+        page: 1066
+      - text: "regarded as the god of tragic art, and as the protector of theatres"
+        page: 1066
+    names: [Demeter]
+    note: "Refs: Paus. i. 31. § 2, vii. 21. § 2; Eurip. Bacch. 420; Diod. iv. 4."
+
+  - id: dionysus-20
+    passage: "Dionysus"
+    volume: smith-1
+    pages: [1066]
+    topics: [worship, other]
+    says: >-
+      His wild worship seems to have been set up first in Thrace and to have spread
+      south to Helicon and Parnassus, to Thebes, Naxos and all Greece, Sicily and
+      Italy. Some writers derived it from Egypt.
+    quotes:
+      - text: "seems to have been first established in"
+        page: 1066
+      - text: "though some writers derived it from"
+        page: 1066
+    names: [Thrace, Helicon, Parnassus, Thebes, Naxos, Sicily, Italy, Egypt]
+    note: "Opinion of the author of about 1844 (\"seems\"); stored \"Thmce\". Refs: Paus. i. 2. § 4; Diod. i. 97."
+
+  - id: dionysus-21
+    passage: "Dionysus"
+    volume: smith-1
+    pages: [1066]
+    topics: [symbols, worship, appearance]
+    says: >-
+      In the earliest times the Charites were his companions, and at Olympia he had
+      an altar in common with them. Later Bacchic women go with him: Lenae, Maenads,
+      Thyiades, Mimallones, Clodones and Bassarae. Works of art show them raging, with
+      heads thrown back and loose hair, holding thyrsus staffs wound with ivy and
+      topped with pine cones, cymbals, swords or serpents. Sileni, Pans, Satyrs and
+      centaurs are his constant companions too.
+    quotes:
+      - text: "at Olympia he and the Charites had"
+        page: 1066
+      - text: "thyrsus-staffs (entwined with ivy, and headed with pine-cones), cymbals, swords, or serpents"
+        page: 1066
+    names: [Charites, Olympia, Lenae, Maenades, Thyiades, Mimallones, Clodones, Bassarae, Sileni, Pan, Satyrs]
+    note: "Refs: Pind. Ol. xiii. 20; Plut. Quaest. Gr. 36; Paus. v. 14; Strab. x. p. 468; Diod. iv. 4."
+
+  - id: dionysus-22
+    passage: "Dionysus"
+    volume: smith-1
+    pages: [1067]
+    topics: [worship]
+    says: >-
+      In the earliest times human sacrifices to him are also mentioned. Later a
+      symbolic whipping took their place, or animals, as at Potniae. The usual
+      sacrifice was a ram.
+    quotes:
+      - text: "this barbarous custom was softened down into a symbolic scourging, or animals were substituted for men, as at Potniae"
+        page: 1067
+      - text: "The animal most commonly sacrificed to Dionysus was a ram."
+        page: 1067
+    names: [Potniae, Dionysus]
+    note: "Refs: Paus. vii. 21. § 1, viii. 23. § 1, ix. 8. § 1; Porphyr. de Abstin. ii. 55; Virg. Georg. ii. 380, 395."
+
+  - id: dionysus-23
+    passage: "Dionysus"
+    volume: smith-1
+    pages: [1067]
+    topics: [symbols]
+    says: >-
+      Sacred to him were the vine, ivy, laurel and asphodel, and the dolphin,
+      serpent, tiger, lynx, panther and ass. He hated the sight of an owl.
+    quotes:
+      - text: "the vine, ivy, laurel, and asphodel ; the dolphin, serpent, tiger, lynx, panther, and ass ; but he hated the sight of an owl"
+        page: 1067
+    names: []
+    note: "Refs: Paus. viii. 39. § 4; Theocrit. xxvi. 4; Plut. Sympos. iii. 5; Hygin. Poet. Astr. ii. 23; Philostr. Imag. ii. 17."
+
+  - id: dionysus-24
+    passage: "Dionysus"
+    volume: smith-1
+    pages: [1067]
+    topics: [appearance]
+    says: >-
+      The oldest images were mere herms or only his head. Later art has four forms:
+      an infant given by Hermes to his nurses or played with by satyrs; a bearded,
+      dignified god in long robes, the so-called Indian Bacchus; the soft, beautiful
+      youth with a wreath of vine or ivy, brought to perfection by Praxiteles, who
+      leans on his companions or rides a panther, ass, tiger or lion; and a god with
+      the horns of a ram or a bull, mostly on coins.
+    quotes:
+      - text: "As a manly god with a beard, commonly called the Indian Bacchus"
+        page: 1067
+      - text: "wreath of vine or ivy, leans somewhat on one"
+        page: 1067
+      - text: "Bacchus with horns, either those of a ram or of a bull"
+        page: 1067
+    names: [Hermes, Bacchus, Praxiteles]
+    note: "Refs: Paus. ix. 12. § 3; Eustath. ad Hom. p. 1964."
+
+  - id: aesymnetes
+    passage: "Aesymnetes"
+    volume: smith-1
+    pages: [67]
+    topics: [names, worship, festivals]
+    says: >-
+      At Aroe in Achaia he was worshipped as Aesymnetes, the Lord or Ruler. An old
+      image of him in a chest, a work of Hephaestus that Zeus had given to Dardanus,
+      came from Troy to Eurypylus, who went mad when he opened it. He was cured at
+      Aroe, and with his coming the people stopped sacrificing a youth and a maiden
+      every year to Artemis Triclaria. They founded a festival of Dionysus; in one
+      night of it a priest carried the chest outside the town, and the children went
+      to the river Meilichius with garlands of corn-ears, washed, put on garlands of ivy
+      and went back to the sanctuary.
+    quotes:
+      - text: "which signifies the Lord, or Ruler, and under which he was worshipped at Aroe in Achaia"
+        page: 67
+      - text: "stopped the sacrifice, and instituted a festival of Dionysus Aesymnetes"
+        page: 67
+    names: [Aesymnetes, Dionysus, Aroe, Achaia, Hephaestus, Zeus, Dardanus, Troy, Eurypylus, Artemis Triclaria]
+    note: "Ref: Paus. vii. 19 and 20. At Patrae too he had a temple as Aesymnetes (Paus. vii. 21. § 12)."
+
+  - id: antheus
+    passage: "Antheus"
+    volume: smith-1
+    pages: [202]
+    topics: [names]
+    says: >-
+      Antheus, the blooming, is a by-name of Dionysus.
+    quotes:
+      - text: "the blooming, a surname of Dionysus"
+        page: 202
+    names: [Antheus, Dionysus, Anthius]
+    note: "Ref: Paus. vii. 21. § 2. The article thinks Anthius, his by-name at Athens, probably the same."
+
+  - id: bassareus
+    passage: "Bassareus"
+    volume: smith-1
+    pages: [488]
+    topics: [names, appearance]
+    says: >-
+      Bassareus is a by-name from the long robe that he and the Maenads wore in
+      Thrace; from it the Maenads too are called Bassarae. The robe was probably
+      first made of fox skins.
+    quotes:
+      - text: "robe which the god himself and the Maenads used to wear in Thrace"
+        page: 488
+      - text: "originally made of fox-skins"
+        page: 488
+    names: [Bassareus, Dionysus, Maenads, Thrace]
+    note: "Refs: Hor. Carm. i. 18. 11; Macrob. Sat. i. 18; Hesych."
+
+  - id: cresius
+    passage: "Cresius"
+    volume: smith-1
+    pages: [908]
+    topics: [names, worship]
+    says: >-
+      Cresius is his by-name at Argos, where he had a temple in which Ariadne was
+      said to be buried.
+    quotes:
+      - text: "surname of Dionysus at Argos, where he had a temple in which Ariadne was said to be buried"
+        page: 908
+    names: [Cresius, Dionysus, Argos, Ariadne]
+    note: "Ref: Paus. ii. 23. § 7."
+
+  - id: eleuthereus
+    passage: "Eleuthereus"
+    volume: smith-2
+    pages: [23]
+    topics: [names]
+    says: >-
+      Eleuthereus is a by-name either from Eleuther or from the Boeotian town of
+      Eleutherae; it can also be read as the deliverer who frees man from care and
+      sorrow.
+    quotes:
+      - text: "describes Dionysus as the deliverer of man from care and sorrow"
+        page: 23
+    names: [Eleuthereus, Dionysus, Eleuther, Eleutherae]
+    note: "Refs: Paus. i. 20. § 2, 38. § 8. Eleuther was said to have set up the first statue of the god (article Eleuther, same page; Hygin. Fab. 225)."
+
+  - id: lenaeus
+    passage: "Lenaeus"
+    volume: smith-2
+    pages: [742]
+    topics: [names]
+    says: >-
+      Lenaeus is his by-name from the wine-press or the vintage.
+    quotes:
+      - text: "the wine-press or the vintage"
+        page: 742
+    names: [Lenaeus, Dionysus]
+    note: "Refs: Hesych.; Virg. Georg. ii. 4, 529."
+
+  - id: phleon
+    passage: "Phleon"
+    volume: smith-3
+    pages: [349]
+    topics: [names, domains]
+    says: >-
+      Phleon, the giver of plenty, names him as the one who makes plants and trees
+      fertile.
+    quotes:
+      - text: "the giver of plenty, is a surname of Dionysus, describing the god as promoting the fertility of plants and trees"
+        page: 349
+    names: [Phleon, Dionysus, Phlyus]
+    note: "Ref: Aelian, V. H. iii. 41."
+
+  - id: taurus
+    passage: "Taurus"
+    volume: smith-3
+    pages: [996]
+    topics: [names, appearance]
+    says: >-
+      Taurus, the bull, is a by-name of Dionysus.
+    quotes:
+      - text: "surname of Dionysus. (Eurip. Bacch. 918"
+        page: 996
+    names: [Taurus, Dionysus]
+    note: "Refs: Eurip. Bacch. 918; Athen. xi. p. 476; Plut. Quaest. Graec. 36."
+
+  - id: hyes
+    passage: "Hyes"
+    volume: smith-2
+    pages: [547, 548]
+    topics: [names]
+    says: >-
+      Hyes, the moist or fertilising god, is a by-name of Zeus as the sender of rain
+      and also of Dionysus, or rather of the Phrygian Sabazius, who was identified
+      now with Dionysus, now with Zeus.
+    quotes:
+      - text: "the moist or fertilising god"
+        page: 547
+      - text: "also a surname of Dionysus, or rather of the Phrygian Sabazius"
+        page: 548
+    names: [Hyes, Zeus, Dionysus, Sabazius]
+    note: "Refs: Hesych.; Strab. p. 471."
+
+  - id: limnaea
+    passage: "Limnaea"
+    volume: smith-2
+    pages: [801]
+    topics: [names, worship]
+    says: >-
+      Limnaea, Limnetes and Limnegenes, living in or born from a lake or marsh, are
+      by-names of several gods with temples near a lake, among them Dionysus at
+      Athens.
+    quotes:
+      - text: "Instances are, Dionysus at Athens"
+        page: 801
+    names: [Limnaea, Limnetes, Limnegenes, Dionysus, Athens]
+    note: "Refs: Thuc. ii. 15; Aristoph. Ran. 216; Athen. x. p. 437, xi. p. 465."
+
+  - id: sabazius
+    passage: "Sabazius"
+    volume: smith-3
+    pages: [696]
+    topics: [names, worship, festivals, variant]
+    says: >-
+      Sabazius is a Phrygian god, usually a son of Rhea or Cybele. Later he was
+      identified with the mystic Dionysus, who is therefore sometimes called Dionysus
+      Sabazius, and was held to be a son of Zeus and Persephone whom the Titans tore
+      into seven pieces. His festivals, the Sabazia, came to Greece, but in the time
+      of Demosthenes it was not respectable to take part in them.
+    quotes:
+      - text: "identified with the mystic Dionysus, who hence is sometimes called Dionysus Sabazius"
+        page: 696
+      - text: "it was not thought reputable to take part in them"
+        page: 696
+    names: [Sabazius, Rhea, Cybele, Dionysus, Zeus, Persephone, Titans, Demosthenes]
+    note: "Variant: against the son of Zeus and Semele (smith/dionysus-2). Refs: Aristoph. Av. 873; Orph. Hymn. 47; Cic. de Nat. Deor. iii. 23."
+
+  - id: zagreus
+    passage: "Zagreus"
+    volume: smith-3
+    pages: [1321]
+    topics: [names, birth, parents, myth, variant]
+    story: zagreus
+    says: >-
+      Zagreus is a by-name of the mystic Dionysus. Zeus, in the form of a dragon, is
+      said to have begotten him by Persephone before Pluto carried her off. The Titans
+      tore him apart, though he fought bravely and took many shapes, and Athena
+      brought his heart to Zeus.
+    quotes:
+      - text: "previously to her being carried off by"
+        page: 1321
+      - text: "torn to pieces by the Titans, though he defended himself bravely, and assumed various forms ; and Athena carried his heart to Zeus"
+        page: 1321
+    names: [Zagreus, Dionysus, Zeus, Persephone, Pluto, Titans, Athena]
+    note: "Variant: against the son of Semele (smith/dionysus-4). Stored \"Persephojie\", \"Phito\". Refs: Callim. Fragm. 171; Orph. Hymn. 29; Ov. Met. vi. 114; Tzetz. ad Lycoph. 355."
+
+  - id: orpheus-1
+    passage: "Orpheus"
+    volume: smith-3
+    pages: [74]
+    topics: [worship]
+    says: >-
+      The followers of Orpheus worshipped Dionysus Zagreus, a god of the lower world
+      close to Demeter and Cora, and hoped through him for the cleansing and
+      immortality of the soul. They did not give themselves to wild pleasure like the
+      popular Bacchic rites but aimed at a pure, strict life. After the sacred meal of
+      raw flesh from the ox of Dionysus they ate no more meat, and they wore white
+      linen.
+    quotes:
+      - text: "the Chthonian deity, Dionysus Zagreus, closely connected with Demeter and Cora"
+        page: 74
+      - text: "did not indulge in"
+        page: 74
+      - text: "They wore white linen garments, like Oriental and Egyptian priests"
+        page: 74
+    names: [Orpheus, Dionysus Zagreus, Demeter, Cora]
+    note: "Quoted in the article from another modern author; not signed L. S. on the pages read. Ref: Herod. ii. 81."
+
+  - id: orpheus-2
+    passage: "Orpheus"
+    volume: smith-3
+    pages: [72]
+    topics: [myth]
+    story: orpheus-and-the-bassarids
+    says: >-
+      In a lost play of Aeschylus, Orpheus did not honour Dionysus but held the sun,
+      whom he called Apollo, to be the greatest god. Every night he climbed Mount
+      Pangaeum to see the sun first. Dionysus in anger sent the Bassaridae, who tore
+      him to pieces; the Muses gathered and buried his limbs.
+    quotes:
+      - text: "Orpheus did not honour Dionysus, but believed the sun to be the greatest of the gods, whom also he called Apollo"
+        page: 72
+      - text: "Dionysus being enraged sent upon him the Bassaridae"
+        page: 72
+    names: [Aeschylus, Orpheus, Dionysus, Apollo, Pangaeum, Bassaridae, Muses, Leibethra]
+    note: "From Eratosthenes c. 24, who quotes the Bassarides. The article doubts how much of it is Aeschylus. Not signed L. S. on the pages read."
+
+  - id: ariadne
+    passage: "Ariadne"
+    volume: smith-1
+    pages: [301]
+    topics: [consorts, children, myth, variant]
+    story: theseus-and-ariadne
+    says: >-
+      In the Odyssey Artemis kills Ariadne on Dia (Naxos), on the word of Dionysus.
+      Others say that Dionysus forced Theseus to leave her, or that Theseus deserted
+      her. Then Dionysus, amazed at her beauty, saved her, made her his wife and an
+      immortal, and set the crown he gave her at the wedding among the stars. By him
+      she was the mother of Oenopion, Thoas, Staphylus, Latromis, Euanthes and
+      Tauropolis.
+    quotes:
+      - text: "she was killed there by Artemis"
+        page: 301
+      - text: "in amazement at her beauty made her his wife"
+        page: 301
+      - text: "placed the crown which he gave her at his marriage with her, among the stars"
+        page: 301
+    names: [Ariadne, Theseus, Artemis, Dionysus, Dia, Naxos, Oenopion, Thoas, Staphylus, Latromis, Euanthes, Tauropolis]
+    note: "Variant: against the burial of Ariadne at Argos (smith/dionysus-13) and the sons of Theseus. Refs: Od. xi. 324; Diod. iv. 61, v. 51; Paus. i. 20. § 2; Hesiod. Theog. 949; Ov. Met. viii. 175; Schol. ad Apollon. Rhod. iii. 996."
+
+  - id: icarius
+    passage: "Icarius"
+    volume: smith-2
+    pages: [572]
+    topics: [myth, festivals]
+    story: icarius-and-erigone
+    says: >-
+      Icarius of Athens received Dionysus kindly, and the god taught him to grow the
+      vine and gave him bags of wine. Shepherds who got drunk thought they were
+      poisoned and killed him. His daughter Erigone, led to the body by the dog Maera,
+      hanged herself. The god punished Athens with a plague or a madness in which the
+      maidens hanged themselves. The oracle ordered that Erigone be appeased, and a
+      festival was founded for her with offerings of fruit. The custom of dancing on an
+      oiled leather bag at the festivals of Dionysus was also traced to Icarius.
+    quotes:
+      - text: "teaching him the cultivation of the vine, and giving him bags filled with wine"
+        page: 572
+      - text: "dancing on a leather bag filled with air and smeared with oil, at the festivals of Dionysus, was likewise traced to Icarius"
+        page: 572
+    names: [Icarius, Athens, Dionysus, Erigone, Maera]
+    note: "The Greek name of the festival is noise in the stored text. Ref: Hygin. Poet. Astr. ii. 4. In Ovid the god seduces Erigone (article Erigone, smith-2, scan page 63)."
+
+  - id: alcathoe
+    passage: "Alcathoe"
+    volume: smith-1
+    pages: [115]
+    topics: [myth, worship]
+    story: daughters-of-minyas
+    says: >-
+      When the worship of Dionysus came to Boeotia, the daughters of Minyas, Alcathoe
+      and her sisters, stayed at home at their usual work while the other women roamed
+      the mountains. The god changed them into bats and their work into vines.
+    quotes:
+      - text: "alone remained at home, devoting themselves to their usual occupations"
+        page: 115
+      - text: "Dionysus punished them by changing them into bats, and their work into vines"
+        page: 115
+    names: [Alcathoe, Minyas, Leucippe, Arsippe, Boeotia, Dionysus]
+    note: "Ref: Ov. Met. iv. 1–40, 390–415. The article says that Plutarch, Aelian and others tell it differently; that part was not read."
+
+  - id: proetus
+    passage: "Proetus"
+    volume: smith-3
+    pages: [555]
+    topics: [myth, variant]
+    story: daughters-of-proetus
+    says: >-
+      Some say that Dionysus drove the daughters of Proetus mad because they despised
+      his worship, others that Hera did it because they thought themselves more
+      beautiful than she or had stolen gold from her statue. Melampus offered to cure
+      them.
+    quotes:
+      - text: "because they had despised his worship"
+        page: 555
+    names: [Dionysus, Proetus, Hera, Melampus]
+    note: "Variant inside the article: Dionysus or Hera. Refs: Apollod. ii. 2; Diod. iv. 68; Serv. ad Virg. Ecl. vi. 48."
+
+  - id: midas
+    passage: "Midas"
+    volume: smith-2
+    pages: [1098]
+    topics: [myth]
+    story: midas
+    says: >-
+      On the march of Dionysus from Thrace to Phrygia the drunk Seilenus strayed into
+      the rose gardens of Midas. The king entertained him for ten days and led him back
+      to Dionysus, who let him choose a favour. Midas wished that all he touched should
+      turn to gold. When his food did too, he begged the god to take the gift back, and
+      Dionysus told him to bathe in the source of the Pactolus.
+    quotes:
+      - text: "back to his divine pupil, Dionysus"
+        page: 1098
+      - text: "ordered him to bathe in the source of Pactolus near Mount Tmolus"
+        page: 1098
+    names: [Dionysus, Thrace, Phrygia, Seilenus, Midas, Pactolus, Tmolus]
+    note: "Stored \"hiiu\" is him. Refs: Ov. Met. xi. 90, &c.; Hygin. Fab. 191; Virg. Eclog. vi. 13."
+
+  - id: silenus
+    passage: "Silenus"
+    volume: smith-3
+    pages: [834]
+    topics: [other]
+    says: >-
+      Silenus is inseparable from Dionysus and is said to have brought him up and
+      taught him. He is a jolly old man, bald, with a snub nose, fat and round like the
+      wine bag he always carries, mostly drunk, and rides on an ass. Yet he is also a
+      prophet and a sage.
+    quotes:
+      - text: "from whom he is inseparable, and whom he is said to have brought up and instructed"
+        page: 834
+      - text: "fat and round like his wine bag"
+        page: 834
+    names: [Silenus, Dionysus]
+    note: "Refs: Diod. iv. 14; Orph. Hymn. 53. 1; Ov. Fast. i. 399, iii. 749."
+
+  - id: satyrus
+    passage: "Satyrus"
+    volume: smith-3
+    pages: [739]
+    topics: [other]
+    says: >-
+      The Satyrs belong to the train of Dionysus. They have bristly hair, a round nose
+      turned up a little, pointed ears, small horns and a little tail like a horse's or
+      a goat's, and love wine and every pleasure of the senses.
+    quotes:
+      - text: "inseparably connected with the worship of Dionysus"
+        page: 739
+    names: [Satyrs, Dionysus]
+    note: "Refs: Apollod. iii. 5. § 1; Strab. x. p. 468."
+
+  - id: semele
+    passage: "Semele"
+    volume: smith-3
+    pages: [788]
+    topics: [parents, worship]
+    says: >-
+      A statue of Semele and her tomb were shown at Thebes.
+    quotes:
+      - text: "A statue of her and her tomb were shown at Thebes."
+        page: 788
+    names: [Semele, Thebes]
+    note: "Ref: Paus. ix. 12. § 3, 16. § 4."
+
+  - id: thyia
+    passage: "Thyia"
+    volume: smith-3
+    pages: [1128]
+    topics: [worship, festivals]
+    says: >-
+      Thyia was said to have been the first to sacrifice to Dionysus and to hold
+      orgies in his honour. So the women of Attica, who went to Mount Parnassus every
+      year to celebrate the Dionysiac orgies with the Delphian Thyiades, were called
+      Thyades or Thyiades.
+    quotes:
+      - text: "the Attic women, who every year went to Mount Parnassus to celebrate the Dionysiac orgies with the Delphian Thyiades"
+        page: 1128
+    names: [Thyia, Castalius, Dionysus, Parnassus, Thyiades]
+    note: "Ref: Paus. x. 6. § 2, x. 4. § 2, 22. § 5."
+
+  - id: pegasus
+    passage: "Pegasus"
+    volume: smith-3
+    pages: [177]
+    topics: [worship]
+    says: >-
+      Pegasus, a priest of Eleutherae, was believed to have brought the worship of
+      Dionysus to Athens.
+    quotes:
+      - text: "believed to have introduced the worship of Dionysus at Athens"
+        page: 177
+    names: [Pegasus, Eleutherae, Dionysus, Athens]
+    note: "Ref: Paus. i. 2. § 4. The seer Melampus was held to have established the worship in Greece (article Melampus, smith-2, scan page 1026; Herod. ii. 49)."
+
+  - id: amphictyon
+    passage: "Amphictyon"
+    volume: smith-1
+    pages: [167]
+    topics: [worship]
+    says: >-
+      Amphictyon was believed to have been the first to mix wine with water, and to
+      have set up two altars, to Dionysus Orthos and to the nymphs.
+    quotes:
+      - text: "the custom of mixing wine with water, and to have dedicated two altars to Dionysus Orthos and the nymphs"
+        page: 167
+    names: [Amphictyon, Dionysus Orthos]
+    note: "Ref: Eustath. ad Hom. p. 1815."
+
+  - id: aura
+    passage: "Aura"
+    volume: smith-1
+    pages: [453]
+    topics: [consorts, children]
+    says: >-
+      Aura, a companion of Artemis, fled from Dionysus until Aphrodite at his request
+      made her love him. She bore him twins, went mad, tore one of them apart and threw
+      herself into the sea.
+    quotes:
+      - text: "beloved by Dionysus, but fled from him, until Aphrodite, at the request of Dionysus, inspired her with love for the god"
+        page: 453
+    names: [Aura, Artemis, Dionysus, Aphrodite]
+    note: "Ref: Nonnus, Dionys."
+
+  - id: priapus
+    passage: "Priapus"
+    volume: smith-3
+    pages: [534]
+    topics: [children]
+    says: >-
+      Priapus is a son of Dionysus and Aphrodite, who left him for Adonis while he was
+      in India. Others call him a son of Dionysus and a Naiad or Chione.
+    quotes:
+      - text: "Priapus was a son of Dionysus and a Naiad or Chione"
+        page: 534
+    names: [Priapus, Dionysus, Aphrodite, Adonis, India, Chione]
+    note: "Refs: Paus. ix. 31. § 2; Diod. iv. 6; Strab. xiii. p. 587."
+
+  - id: telephus
+    passage: "Telephus"
+    volume: smith-3
+    pages: [1002]
+    topics: [myth]
+    story: telephus
+    says: >-
+      When the Greeks landed in Mysia, Dionysus helped them: he made Telephus stumble
+      over a vine, and so Achilles wounded him.
+    quotes:
+      - text: "caused Telephus to stumble over a vine, in consequence of which he was wounded by Achilles"
+        page: 1002
+    names: [Dionysus, Telephus, Achilles, Mysia]
+    note: "Refs: Pind. Isthm. viii. 109; Dict. Cret. ii. 3."
+
+  - id: praxiteles
+    passage: "Praxiteles"
+    volume: smith-3
+    pages: [533]
+    topics: [appearance]
+    says: >-
+      A bronze statue by Praxiteles at Elis showed Dionysus as a charming youth, clad in
+      ivy, girt with a faun's skin, with the lyre and the thyrsus. A famous group in
+      bronze showed him with Intoxication and a Satyr.
+    quotes:
+      - text: "the god as a charming youth, clad with ivy, girt with a Faun's skin, carrying the lyre and the thyrsus"
+        page: 533
+    names: [Praxiteles, Elis, Dionysus]
+    note: "Signed P. S., not L. S. Refs: Paus. vi. 26. § 1; Callistratus, Ecphr. 8; Plin. H. N. xxxiv. 8. s. 19. § 10. Stored \"Faun's skin\" may be a misprint for fawn's."
+
+silent:
+  - topic: siblings
+    how: "The article Dionysus read whole and the other hits seen as lines: no brother or sister is named as such"

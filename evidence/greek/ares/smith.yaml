@@ -1,0 +1,627 @@
+god: greek/ares
+source: smith
+harvested: 2026-12-24
+
+# Address = headword of the article. The articles used here are signed "L. S."
+# (Leonhard Schmitz) unless the note says otherwise. `note` gives the ancient
+# authors the article names, read from the stored text; numbers in them can
+# be misread. Greek words are noise in the stored text and are left out.
+search:
+  - how: "node tools/sources/find.ts greek/ares --source smith --content text: 162 hits (159 sure, 3 to read: twice \"Arestor\", once the giant Mimas killed by Ares)"
+  - how: "The article Ares (smith-1, scan page 294) was read whole. The index of passages lacks some headwords, so articles were also found by searching the stored text of the three volumes for 'surname' and 'epithet' near the name of the god"
+  - how: "Other articles were read whole or in the part that concerns him, and used only where they say something the article Ares does not"
+coverage: partial
+unread: >-
+  Most of the hits in articles on heroes, places, artists and writers were
+  seen only as a line in the search; Mars belongs to roman/mars and was not
+  read. The articles Aphneius (giver of plenty), Gynaecothoenas (feasted by
+  women, at Tegea), Halirrhothius and Aloeidae speak of the god but are not in
+  the index of passages, so they cannot be cited and were left out.
+
+passages:
+  - id: ares-1
+    passage: "Ares"
+    volume: smith-1
+    pages: [294]
+    topics: [domains, parents]
+    says: >-
+      Ares is the god of war and one of the great Olympian gods of the Greeks.
+      He is the son of Zeus and Hera.
+    quotes:
+      - text: "the god of war and one of the great Olympian gods of the Greeks"
+        page: 294
+      - text: "represented as the son of Zeus and Hera"
+        page: 294
+    names: [Ares, Zeus, Hera]
+    note: "Refs: Hom. Il. v. 893, &c.; Hes. Theog. 921; Apollod. i. 3. § 1."
+
+  - id: ares-2
+    passage: "Ares"
+    volume: smith-1
+    pages: [294]
+    topics: [birth, variant]
+    says: >-
+      A later tradition says that Hera conceived Ares by touching a certain
+      flower.
+    quotes:
+      - text: "conceived Ares by touching a certain flower"
+        page: 294
+    names: [Hera, Ares]
+    note: "Variant: against the son of Zeus and Hera (smith/ares-1). Smith thinks it an imitation of the story of the birth of Hephaestus. Ref: Ov. Fast. v. 255, &c., where the god is Mars."
+
+  - id: ares-3
+    passage: "Ares"
+    volume: smith-1
+    pages: [294]
+    topics: [domains, siblings, other]
+    says: >-
+      Athena stands for thoughtfulness and wisdom in war and protects men and
+      their homes. Ares is bold force and strength: not so much the god of war
+      as of its tumult, confusion and horrors. His sister Eris calls war forth,
+      Zeus directs its course, but Ares loves war for its own sake and delights
+      in the din of battle, the slaughter of men and the destruction of towns.
+      He helps now one side and now the other, as he pleases.
+    quotes:
+      - text: "nothing but the personification of bold force and strength, and not so much the god of war as of its tumult, confusion, and horrors"
+        page: 294
+      - text: "His sister Eris calls forth war, Zeus directs its course, but Ares loves war for its own sake"
+        page: 294
+      - text: "sometimes assists the one and sometimes the other side"
+        page: 294
+    names: [Athena, Ares, Eris, Zeus]
+    note: "The comparison is Smith's judgement. Ref for the changing sides: Il. v. 889."
+
+  - id: ares-4
+    passage: "Ares"
+    volume: smith-1
+    pages: [294]
+    topics: [domains]
+    says: >-
+      His destructive hand was believed to be at work in plagues and epidemics
+      too.
+    quotes:
+      - text: "believed to be active in the ravages made by plagues and epidemics"
+        page: 294
+    names: [Ares]
+    note: "Ref: Soph. Oed. Tyr. 185."
+
+  - id: ares-5
+    passage: "Ares"
+    volume: smith-1
+    pages: [294]
+    topics: [other]
+    says: >-
+      For his savage character he is hated by the other gods and by his own
+      parents. In the Iliad the personified terrors of war surround him; in the
+      Odyssey his character is somewhat milder. When he meets higher powers he
+      is usually beaten.
+    quotes:
+      - text: "In the Iliad, he appears surrounded by the personifications of all the fearful phenomena and effects of war"
+        page: 294
+      - text: "when he comes in contact with higher powers, he is usually conquered"
+        page: 294
+    names: [Ares]
+    note: "Refs: Il. v. 889–909, iv. 440, &c., xv. 119, &c."
+
+  - id: ares-6
+    passage: "Ares"
+    volume: smith-1
+    pages: [294]
+    topics: [myth]
+    story: wounding-of-ares
+    says: >-
+      Diomedes, helped by Athena, wounded him, and as he fell he roared like
+      nine or ten thousand warriors together.
+    quotes:
+      - text: "He was wounded by Diomedes, who was assisted by Athena, and in his fall he roared like nine or ten thousand other warriors together"
+        page: 294
+    names: [Diomedes, Athena, Ares]
+    note: "Ref: Il. v. 855, &c."
+
+  - id: ares-7
+    passage: "Ares"
+    volume: smith-1
+    pages: [294]
+    topics: [myth, appearance]
+    story: battle-of-the-gods
+    says: >-
+      When the gods fought among themselves in the Trojan war, Athena threw
+      Ares to the ground with a mighty stone. Stretched on the earth his huge
+      body covered seven plethra.
+    quotes:
+      - text: "opposed Ares, and threw him on the ground by hurling at him a mighty stone"
+        page: 294
+      - text: "huge body covered the space of seven plethra"
+        page: 294
+    names: [Athena, Ares]
+    note: "Refs: Il. xx. 69, xxi. 403, &c."
+
+  - id: ares-8
+    passage: "Ares"
+    volume: smith-1
+    pages: [294]
+    topics: [myth]
+    story: sons-of-aloeus
+    says: >-
+      The gigantic Aloadae overcame him, chained him and kept him a prisoner
+      for thirteen months, until Hermes freed him.
+    quotes:
+      - text: "had kept him a prisoner for thirteen months, until he was delivered by Hermes"
+        page: 294
+    names: [Aloadae, Ares, Hermes]
+    note: "Ref: Il. v. 385, &c."
+
+  - id: ares-9
+    passage: "Ares"
+    volume: smith-1
+    pages: [294]
+    topics: [myth]
+    story: typhoeus
+    says: >-
+      When Typhon fought Zeus, Ares had to flee to Egypt with the other gods and
+      changed himself into a fish.
+    quotes:
+      - text: "In the contest of Typhon against Zeus, Ares was obliged, together with the other gods, to flee to"
+        page: 294
+      - text: "himself into a fish"
+        page: 294
+    names: [Typhon, Zeus, Ares, Egypt]
+    note: "Ref: Antonin. Lib. 28."
+
+  - id: ares-10
+    passage: "Ares"
+    volume: smith-1
+    pages: [294]
+    topics: [myth]
+    story: heracles-and-cycnus
+    says: >-
+      Heracles too beat him, when they fought over his son Cycnus, and he had
+      to go back to Olympus.
+    quotes:
+      - text: "also conquered by Heracles, with whom he fought on account of his son Cycnus, and obliged to return to Olympus"
+        page: 294
+    names: [Heracles, Cycnus, Olympus]
+    note: "Ref: Hesiod, Scut. Herc. 461."
+
+  - id: ares-11
+    passage: "Ares"
+    volume: smith-1
+    pages: [294]
+    topics: [consorts, appearance]
+    says: >-
+      Fierce and gigantic, but handsome, he loved Aphrodite and was loved by
+      her. He spoke for her with Zeus and lent her his war chariot.
+    quotes:
+      - text: "handsome god loved and was beloved by Aphrodite"
+        page: 294
+      - text: "he interfered on her behalf with Zeus"
+        page: 294
+      - text: "lent her his war-chariot"
+        page: 294
+    names: [Aphrodite, Zeus]
+    note: "Refs: Il. v. 883 (Zeus), v. 363 (the chariot). For the love story the article points to Aphrodite."
+
+  - id: ares-12
+    passage: "Ares"
+    volume: smith-1
+    pages: [294]
+    topics: [myth]
+    story: adonis
+    says: >-
+      When Aphrodite loved Adonis, Ares in his jealousy changed himself into a
+      bear and killed his rival.
+    quotes:
+      - text: "When Aphrodite loved Adonis, Ares in his jealousy metamorphosed himself into a bear"
+        page: 294
+    names: [Aphrodite, Adonis, Ares]
+    note: "Stored \"bear\". The article Adonis (smith/adonis-1) has a boar and adds that others name Apollo; so \"bear\" is probably a misprint. Use the boar."
+
+  - id: ares-13
+    passage: "Ares"
+    volume: smith-1
+    pages: [294]
+    topics: [myth]
+    story: trial-of-ares
+    says: >-
+      In a late tradition Ares killed Halirrhotius, a son of Poseidon, who was
+      about to violate Alcippe, the daughter of Ares. Poseidon accused him on
+      the Areiopagus before the assembled Olympian gods. Ares was acquitted, and
+      the place was believed to have its name from this.
+    quotes:
+      - text: "Poseidon, when he was on the point of violating Alcippe, the daughter of Ares"
+        page: 294
+      - text: "Ares was acquitted, and this event was believed to have given rise to the name Areiopagus"
+        page: 294
+    names: [Ares, Halirrhotius, Poseidon, Alcippe, Areiopagus]
+    note: "No ancient author is named here; the article Alcippe names Paus. i. 21. § 7 and Apollod. iii. 14. § 2."
+
+  - id: ares-14
+    passage: "Ares"
+    volume: smith-1
+    pages: [294]
+    topics: [worship]
+    says: >-
+      The Thracian tribes were warlike, and so the god was believed to live in
+      Thrace. Thrace and Scythia were the chief seats of his worship. In
+      Scythia he was worshipped in the form of a sword, to which horses, cattle
+      and men were sacrificed.
+    quotes:
+      - text: "here and in Scythia were the principal seats of his worship"
+        page: 294
+      - text: "shipped in the form of a sword, to which not only horses and other cattle, but men also were sacrificed"
+        page: 294
+    names: [Thrace, Scythia]
+    note: "Refs: Hom. Od. viii. 361; Ov. Ars Am. ii. 585; Statius, Theb. vii. 42; Herod. iv. 59, 62."
+
+  - id: ares-15
+    passage: "Ares"
+    volume: smith-1
+    pages: [294]
+    topics: [worship, names]
+    says: >-
+      In Colchis he had a sacred grove, where the golden fleece hung on an oak.
+      From there the Dioscuri were believed to have brought to Laconia the
+      ancient statue of Ares in the temple of Ares Thareitas, on the road from
+      Sparta to Therapnae.
+    quotes:
+      - text: "golden fleece was suspended on an oak-tree in a grove sacred to him"
+        page: 294
+      - text: "in the temple of Ares Thareitas, on the road from Sparta to Therapnae"
+        page: 294
+    names: [Colchis, Dioscuri, Ares Thareitas, Sparta, Therapnae]
+    note: "Stored \"Thareitas\"; the article Thero has Thereitas (smith/thero). Refs: Apollod. i. 9. § 16; Paus. iii. 19. § 7."
+
+  - id: ares-16
+    passage: "Ares"
+    volume: smith-1
+    pages: [294]
+    topics: [worship]
+    says: >-
+      An island near the coast of Colchis, where the Stymphalian birds were
+      believed to live, was sacred to him and was called the island of Ares.
+    quotes:
+      - text: "which is called the island of Ares, Aretias"
+        page: 294
+    names: [Colchis, Stymphalian birds, Ares, Aretias]
+    note: "Refs: Steph. Byz.; Apollon. Rhod. ii. 1047; Plin. H. N. vi. 12; Pomp. Mela, ii. 7. § 15."
+
+  - id: ares-17
+    passage: "Ares"
+    volume: smith-1
+    pages: [294]
+    topics: [worship, appearance]
+    says: >-
+      In Greece itself his worship was not very common. At Athens he had a
+      temple with a statue made by Alcamenes. He was also worshipped at and near
+      Tegea, at Olympia and near Thebes.
+    quotes:
+      - text: "In Greece itself the worship of Ares was not very general."
+        page: 294
+      - text: "At Athens he had a temple containing a statue made by Alcamenes"
+        page: 294
+    names: [Athens, Alcamenes, Tegea, Olympia, Thebes]
+    note: "Refs: Paus. i. 8. § 5, viii. 44. § 6, 48. § 3, v. 15. § 4; Apollod. iii. 4. § 1."
+
+  - id: ares-18
+    passage: "Ares"
+    volume: smith-1
+    pages: [294]
+    topics: [festivals, worship]
+    says: >-
+      At Geronthrae in Laconia he had a temple with a grove. Every year a
+      festival was held there, and during it no woman was allowed to come near
+      the temple.
+    quotes:
+      - text: "an annual festival was celebrated, during which no woman was allowed to approach the temple"
+        page: 294
+    names: [Geronthrae, Laconia]
+    note: "Ref: Paus. iii. 22. § 5."
+
+  - id: ares-19
+    passage: "Ares"
+    volume: smith-1
+    pages: [294]
+    topics: [worship, appearance]
+    says: >-
+      At Sparta an ancient statue showed the god in chains, to say that the
+      warlike spirit and victory should never leave the city. Human sacrifices
+      were offered to him at Sparta.
+    quotes:
+      - text: "representing the god in chains, to indicate that the martial spirit and victory were never to leave the city of Sparta"
+        page: 294
+      - text: "At Sparta human sacrifices were offered to Ares."
+        page: 294
+    names: [Sparta, Ares]
+    note: "Refs: Paus. iii. 15. § 5; Apollod. Fragm. p. 1056, ed. Heyne. The article Enyalius calls the statue in fetters that of Enyalius."
+
+  - id: ares-20
+    passage: "Ares"
+    volume: smith-1
+    pages: [294]
+    topics: [worship]
+    says: >-
+      His temples usually stood outside the towns, probably to suggest that he
+      was to keep enemies from coming near.
+    quotes:
+      - text: "The temples of this god were usually built outside the towns"
+        page: 294
+    names: [Ares]
+    note: "The reason is Smith's guess (\"probably\")."
+
+  - id: ares-21
+    passage: "Ares"
+    volume: smith-1
+    pages: [294]
+    topics: [appearance, other]
+    says: >-
+      No picture or statue of Ares is heard of before Alcamenes, who seems to
+      have created the ideal of him. Few Greek works with the god survive; he
+      appears mostly on coins, reliefs and gems.
+    quotes:
+      - text: "Alcamenes, who appears to have created the ideal of Ares"
+        page: 294
+      - text: "appears principally on coins, reliefs, and gems"
+        page: 294
+    names: [Alcamenes, Ares]
+    note: "Smith's judgement of about 1844. He also thinks that the worship came to Greece from Thrace. The statues in chains and at Therapnae are called ancient (smith/ares-15, ares-19), which sits badly with this sentence."
+
+  - id: enyalius
+    passage: "Enyalius"
+    volume: smith-2
+    pages: [35]
+    topics: [names, worship]
+    says: >-
+      Enyalius, the warlike, is in the Iliad a by-name of Ares or a name used in
+      place of Ares. Later the two were told apart as two gods of war, and
+      Enyalius was held to be a son of Ares and Enyo, or of Cronos and Rhea.
+      The youths of Sparta sacrificed young dogs to Ares under this name.
+    quotes:
+      - text: "either as an epithet of Ares, or as a proper name instead of Ares"
+        page: 35
+      - text: "The youths of Sparta sacrificed young dogs to Ares under the name of Enyalius"
+        page: 35
+    names: [Enyalius, Ares, Enyo, Cronos, Rhea, Sparta]
+    note: "Refs: Il. xvii. 211 and others; Aristoph. Pax 457; Dionys. A. R. iii. 48; Paus. iii. 14. § 9. Near the temple of Hipposthenes at Sparta stood the ancient fettered statue of Enyalius (Paus. iii. 15. § 5)."
+
+  - id: thero
+    passage: "Thero"
+    volume: smith-3
+    pages: [1110]
+    topics: [names, birth, worship]
+    says: >-
+      Thero was the nurse of Ares, and from her he was believed to have the
+      by-name Thereitas. Pausanias thinks that it came from the fierceness of
+      the god.
+    quotes:
+      - text: "The nurse of Ares, from whom he was believed to have received the surname of Thereitas"
+        page: 1110
+      - text: "this name arose from the fierceness of the god"
+        page: 1110
+    names: [Thero, Ares, Thereitas, Pausanias]
+    note: "Ref: Paus. iii. 19. § 8."
+
+  - id: enyo
+    passage: "Enyo"
+    volume: smith-2
+    pages: [35]
+    topics: [other, worship]
+    says: >-
+      Enyo is the goddess of war who delights in bloodshed and the destruction
+      of towns and goes with Ares in battle. Her statue, made by the sons of
+      Praxiteles, stood in the temple of Ares at Athens.
+    quotes:
+      - text: "accompanies Mars in battles"
+        page: 35
+      - text: "stood in the temple of Ares at Athens"
+        page: 35
+    names: [Enyo, Mars, Praxiteles, Ares, Athens]
+    note: "The article prints Mars for Ares. Refs: Il. v. 333, 592; Paus. i. 8. § 5."
+
+  - id: areia
+    passage: "Areia"
+    volume: smith-1
+    pages: [293]
+    topics: [worship]
+    says: >-
+      In the temple of Ares at Athens stood the statues of Athena Areia, Ares,
+      Aphrodite and Enyo.
+    quotes:
+      - text: "those of Ares, Aphrodite, and Enyo, stood in the temple of Ares at Athens"
+        page: 293
+    names: [Athena Areia, Ares, Aphrodite, Enyo, Athens]
+    note: "Ref: Paus. i. 8. § 4."
+
+  - id: eris
+    passage: "Eris"
+    volume: smith-2
+    pages: [63]
+    topics: [siblings]
+    says: >-
+      Eris, who calls forth war and discord, is the friend and sister of Ares
+      and delights with him in the tumult of war. After the other gods have left
+      the battlefield she stays and rejoices.
+    quotes:
+      - text: "friend and sister of Ares, and with him she delights in the tumult of war"
+        page: 63
+    names: [Eris, Ares]
+    note: "Refs: Il. iv. 441, 445, v. 518, xx. 48, xi. 3, &c. In Hesiod Eris is a daughter of Night (Theog. 225), so not a sister of Ares."
+
+  - id: phobus
+    passage: "Phobus"
+    volume: smith-3
+    pages: [350]
+    topics: [children]
+    says: >-
+      Phobus, fear, is a son of Ares and Cythereia (Aphrodite) and a brother of
+      Deimos, and one of the usual companions of Ares.
+    quotes:
+      - text: "is described as a son of Ares and Cythereia, a brother of Deimos, and is one of the ordinary companions of Ares"
+        page: 350
+    names: [Phobus, Ares, Cythereia, Deimos]
+    note: "Refs: Il. xi. 37, xiii. 299, xv. 119; Hes. Theog. 934."
+
+  - id: harmonia
+    passage: "Harmonia"
+    volume: smith-2
+    pages: [364]
+    topics: [children, variant]
+    says: >-
+      Harmonia is a daughter of Ares and Aphrodite, or according to others of
+      Zeus and Electra. Zeus gave her to Cadmus as his wife, and all the gods
+      came to the marriage.
+    quotes:
+      - text: "a daughter of Ares and Aphrodite, or, according to others, of Zeus and Electra"
+        page: 364
+    names: [Harmonia, Ares, Aphrodite, Zeus, Electra, Cadmus]
+    note: "Variant inside the article: Zeus and Electra, in the Samothracian story. Refs: Apollod. iii. 4. § 2; Diod. iv. 48, v. 49."
+
+  - id: alcippe
+    passage: "Alcippe"
+    volume: smith-1
+    pages: [121]
+    topics: [children, consorts, myth]
+    story: trial-of-ares
+    says: >-
+      Alcippe is a daughter of Ares and Agraulos, the daughter of Cecrops. Ares
+      surprised Halirrhothius, a son of Poseidon, as he was about to violate
+      her, and killed him; for this Poseidon bore him a grudge.
+    quotes:
+      - text: "Ares and Agraulos, the daughter of Cecrops"
+        page: 121
+      - text: "was surprised by Ares, and killed, for which Poseidon bore a grudge against Ares"
+        page: 121
+    names: [Alcippe, Ares, Agraulos, Cecrops, Halirrhothius, Poseidon]
+    note: "Refs: Paus. i. 21. § 7; Apollod. iii. 14. § 2."
+
+  - id: cadmus
+    passage: "Cadmus"
+    volume: smith-1
+    pages: [542]
+    topics: [myth, children]
+    story: founding-of-thebes
+    says: >-
+      The well of Ares near the place where Thebes was founded was guarded by a
+      dragon, a son of Ares. It killed the men whom Cadmus had sent for water.
+      Cadmus killed the dragon and sowed its teeth, and armed men grew up. As a
+      punishment he had to serve for some time, one year or eight. Then he got
+      Harmonia as his wife.
+    quotes:
+      - text: "This well was guarded by a dragon, a son of Ares, who killed the men sent by Cadmus."
+        page: 542
+      - text: "obliged to serve for a certain period of time, some say one year, others eight years"
+        page: 542
+    names: [Ares, Cadmus, Athena, Thebes, Harmonia]
+    note: "The article does not say whom Cadmus served. The mother of the dragon is Tilphusa, an Erinnys, in the article Tilphusa (smith-3, scan page 1141)."
+
+  - id: cycnus
+    passage: "Cycnus"
+    volume: smith-1
+    pages: [928]
+    topics: [children, myth]
+    story: heracles-and-cycnus
+    says: >-
+      Two sons of Ares have the name Cycnus, and they are often confused. The
+      son of Pelopia challenged Heracles to single combat at Itone and was
+      killed. The son of Pyrene was also killed by Heracles, and Ares changed
+      him into a swan at his death.
+    quotes:
+      - text: "A son of Ares and Pelopia, challenged Heracles to single combat at Itone, and was killed in the contest."
+        page: 928
+      - text: "death he was changed by his father Ares into a swan"
+        page: 928
+    names: [Cycnus, Ares, Pelopia, Heracles, Itone, Pyrene]
+    note: "Refs: Apollod. ii. 7. § 7, ii. 5; Hesiod, Scut. Herc. 345; Eustath. ad Hom. p. 254."
+
+  - id: hippolyte
+    passage: "Hippolyte"
+    volume: smith-2
+    pages: [504]
+    topics: [children, consorts]
+    says: >-
+      Hippolyte, queen of the Amazons, is a daughter of Ares and Otrera. As a
+      sign of her rank she wore a girdle given to her by her father; Heracles
+      came to fetch it and killed her.
+    quotes:
+      - text: "of Ares and Otrera, was queen of the Amazons"
+        page: 504
+    names: [Hippolyte, Ares, Otrera, Amazons, Heracles]
+    note: "Ref: Hygin. Fab. 30. Penthesileia is another daughter of Ares and Otrera (article Penthesileia, smith-3, scan page 196)."
+
+  - id: amazones
+    passage: "Amazones"
+    volume: smith-1
+    pages: [156]
+    topics: [worship]
+    says: >-
+      The chief gods whom the Amazons worshipped were Ares and Artemis
+      Tauropolos.
+    quotes:
+      - text: "worshipped were Ares and Artemis Tauropolos"
+        page: 156
+    names: [Amazons, Ares, Artemis Tauropolos]
+    note: ""
+
+  - id: tritaea
+    passage: "Tritaea"
+    volume: smith-3
+    pages: [1188]
+    topics: [consorts, children, worship]
+    says: >-
+      Tritaea, a priestess of Athena, bore Ares Melanippus, who gave her name to
+      a town in Achaia. Sacrifices were offered there to Ares and Tritaea in the
+      temple of Athena.
+    quotes:
+      - text: "by whom Ares became the father of Melanippus"
+        page: 1188
+      - text: "there to Ares and Tritaea in the temple of Athena"
+        page: 1188
+    names: [Tritaea, Triton, Athena, Ares, Melanippus, Achaia]
+    note: "Ref: Paus. vii. 22. § 5, &c."
+
+  - id: telesilla
+    passage: "Telesilla"
+    volume: smith-3
+    pages: [1003]
+    topics: [worship]
+    says: >-
+      At Argos Ares was worshipped as a patron god of women, in memory of the
+      poetess Telesilla, who with a band of women helped to beat the Spartans.
+    quotes:
+      - text: "Ares was worshipped in that city as a patron deity of women"
+        page: 1003
+    names: [Telesilla, Ares, Argos]
+    note: "Signed P. S., not L. S. Ref: Lucian, Amor. 30. The women's festival named after it is not said to be a festival of Ares."
+
+  - id: sisyphus
+    passage: "Sisyphus"
+    volume: smith-3
+    pages: [855]
+    topics: [myth]
+    story: sisyphus
+    says: >-
+      Zeus sent Death to Sisyphus, but Sisyphus put Death in chains, and no one
+      died any more until Ares set Death free.
+    quotes:
+      - text: "Death into chains, so that no man died until Ares delivered Death"
+        page: 855
+    names: [Zeus, Sisyphus, Ares]
+    note: "Ref: Eustath. ad Hom. pp. 631, 1702."
+
+  - id: poseidon
+    passage: "Poseidon"
+    volume: smith-3
+    pages: [518]
+    topics: [myth]
+    story: ares-and-aphrodite
+    says: >-
+      When Hephaestus had caught Ares in the wonderful net, he set him free at
+      the request of Poseidon.
+    quotes:
+      - text: "Ares had been caught in the wonderful net by Hephaestus, the latter set him free at the request of Poseidon"
+        page: 518
+    names: [Ares, Hephaestus, Poseidon]
+    note: "Ref: Od. viii. 344, &c."
+
+silent:
+  - topic: symbols
+    how: "The article Ares read whole and the other hits seen as lines: no animal, plant or sign is called sacred to him; only the sword in Scythia and the grove, the fleece and the island of Colchis"

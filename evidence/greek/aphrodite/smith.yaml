@@ -1,0 +1,821 @@
+god: greek/aphrodite
+source: smith
+harvested: 2026-12-24
+
+# Address = headword of the article. The articles used here are signed "L. S."
+# (Leonhard Schmitz) unless the note says otherwise. `note` gives the ancient
+# authors the article names, read from the stored text; numbers in them can
+# be misread. Greek words are noise in the stored text and are left out.
+search:
+  - how: "node tools/sources/find.ts greek/aphrodite --source smith --content text: 312 hits (311 sure, 1 to read)"
+  - how: "The article Aphrodite (smith-1, scan pages 246–247) was read whole. The index of passages lacks some headwords, so articles were also found by searching the stored text of the three volumes for 'surname' and 'epithet' near the name of the goddess"
+  - how: "Other articles were read whole or in the part that concerns her, and used only where they say something the article Aphrodite does not"
+coverage: partial
+unread: >-
+  Most of the hits in articles on heroes, places, artists and writers were
+  seen only as a line in the search; Venus and her Roman by-names (Barbata,
+  Calva, Cloacina, Genitrix, Libentina and others) belong to roman/venus and
+  were not harvested. The articles Anadyomene, Ambologera, Amathusia,
+  Aphacitis, Apotrophia, Cnidia, Genetyllis, Migonitis, Morpho, Anchises and
+  Cinyras speak of the goddess but are not in the index of passages, so they
+  cannot be cited and were left out.
+
+passages:
+  - id: aphrodite-1
+    passage: "Aphrodite"
+    volume: smith-1
+    pages: [246]
+    topics: [domains]
+    says: >-
+      Aphrodite is one of the great Olympian deities, the goddess of love and
+      beauty. She stirs love in the hearts of gods and men and by this power
+      rules over all living things.
+    quotes:
+      - text: "the goddess of love and beauty"
+        page: 246
+      - text: "excited this passion in the hearts of gods and men, and by this power ruled over all the living creation"
+        page: 246
+    names: [Aphrodite]
+    note: "Refs: Hom. Hymn. in Ven.; Lucret. 15, &c."
+
+  - id: aphrodite-2
+    passage: "Aphrodite"
+    volume: smith-1
+    pages: [246]
+    topics: [birth, parents]
+    says: >-
+      Some traditions say that she sprang from the foam of the sea, which had
+      gathered round the cut-off parts of Uranus after Kronos threw them into
+      the sea.
+    quotes:
+      - text: "sprung from the foam"
+        page: 246
+      - text: "gathered around the mutilated parts of Uranus, that had been thrown into the sea by Kronos"
+        page: 246
+    names: [Uranus, Kronos]
+    note: "Ref: Hesiod. Theog. 190."
+
+  - id: aphrodite-3
+    passage: "Aphrodite"
+    volume: smith-1
+    pages: [246]
+    topics: [parents, variant]
+    says: >-
+      In Homer she is the daughter of Zeus and Dione. Later traditions call her
+      a daughter of Kronos and Euonyme, or of Uranus and Hemera.
+    quotes:
+      - text: "Aphrodite is the daughter of Zeus and Dione"
+        page: 246
+      - text: "Uranus and Hemera"
+        page: 246
+    names: [Zeus, Dione, Kronos, Euonyme, Uranus, Hemera]
+    note: "Variant: against the birth from the foam (smith/aphrodite-2). Stored \"Euonynie\" is Euonyme. Refs: Il. v. 370, &c., xx. 105; Cic. De Nat. Deor. iii. 23; Natal. Com. iv. 13."
+
+  - id: aphrodite-4
+    passage: "Aphrodite"
+    volume: smith-1
+    pages: [246]
+    topics: [birth, worship]
+    says: >-
+      After rising from the foam she first came near the island of Cythera and
+      then went to Cyprus. As she walked on the shore flowers sprang up under
+      her feet. Eros and Himeros went with her to the assembly of the gods, and
+      each of them wished to have her as his wife.
+    quotes:
+      - text: "first approached the island of Cythera, and thence went to Cyprus"
+        page: 246
+      - text: "flowers sprang up under her feet, and Eros and Himeros accompanied her to the assembly of the other great gods"
+        page: 246
+    names: [Cythera, Cyprus, Eros, Himeros]
+    note: "Ref: Hesiod and the Homeric hymn on Aphrodite."
+
+  - id: aphrodite-5
+    passage: "Aphrodite"
+    volume: smith-1
+    pages: [246]
+    topics: [myth]
+    story: typhoeus
+    says: >-
+      When Typhon fought the gods, Aphrodite changed herself into a fish.
+    quotes:
+      - text: "Typhon with the gods. Aphrodite metamorphosed herself into a fish"
+        page: 246
+    names: [Typhon, Aphrodite]
+    note: "Smith links the fish with her as a power of generation. Refs: Ov. Met. v. 318, &c.; Hygin. Poet. Astr. 30."
+
+  - id: aphrodite-6
+    passage: "Aphrodite"
+    volume: smith-1
+    pages: [246]
+    topics: [domains]
+    says: >-
+      She surpassed all other goddesses in beauty and grace, and could give
+      beauty and irresistible charm to others. Marriages are called her work by
+      Zeus. Later writers give her some power over the sea.
+    quotes:
+      - text: "the power of granting beauty and invincible charms to others"
+        page: 246
+      - text: "Marriages are called by Zeus her work"
+        page: 246
+      - text: "some influence upon the sea"
+        page: 246
+    names: [Zeus]
+    note: "Refs: Il. v. 429; Od. xx. 74; Virg. Aen. viii. 800; Ov. Heroid. xv. 213; Paus. ii. 34. § 11."
+
+  - id: aphrodite-7
+    passage: "Aphrodite"
+    volume: smith-1
+    pages: [246]
+    topics: [other]
+    says: >-
+      Her attendants and companions are Peitho, the Horae and the Charites.
+    quotes:
+      - text: "the attendants and companions of Aphrodite"
+        page: 246
+    names: [Peitho, Horae, Charites]
+    note: "Ref: Pind. Nem. viii. 1, &c."
+
+  - id: aphrodite-8
+    passage: "Aphrodite"
+    volume: smith-1
+    pages: [246]
+    topics: [myth]
+    story: wounding-of-aphrodite
+    says: >-
+      In the Trojan war she stood on the side of the Trojans. When she tried to
+      save Aeneas, Diomedes pursued her and wounded her in the hand. Iris drove
+      her to Olympus in the chariot of Ares, and she complained to her mother
+      Dione, but Hera and Athena laughed at her.
+    quotes:
+      - text: "she was pursued by Diomedes, who wounded her in her hand"
+        page: 246
+      - text: "was carried by Iris in the chariot of Ares"
+        page: 246
+    names: [Aeneas, Diomedes, Iris, Ares, Dione, Hera, Athena]
+    note: "Ref: Il. v. 311, &c."
+
+  - id: aphrodite-9
+    passage: "Aphrodite"
+    volume: smith-1
+    pages: [246]
+    topics: [myth]
+    story: ransom-of-hector
+    says: >-
+      She protected the body of Hector and anointed it with ambrosia.
+    quotes:
+      - text: "protected the body of Hector, and anointed it with ambrosia"
+        page: 246
+    names: [Hector]
+    note: "Ref: Il. xxiii. 185."
+
+  - id: aphrodite-10
+    passage: "Aphrodite"
+    volume: smith-1
+    pages: [246]
+    topics: [consorts]
+    says: >-
+      In the most common accounts Hephaestus is her husband. She was unfaithful
+      to him with Ares, and the Odyssey tells how the husband caught them. In
+      the Iliad, however, the wife of Hephaestus is Charis.
+    quotes:
+      - text: "Aphrodite was married to Hephaestus"
+        page: 246
+      - text: "faithlessness to Hephaestus in her amour with Ares"
+        page: 246
+    names: [Hephaestus, Charis, Ares]
+    note: "Refs: Od. viii. 266, &c., 270; Il. xviii. 383 (stored \"viii. 383\")."
+
+  - id: aphrodite-11
+    passage: "Aphrodite"
+    volume: smith-1
+    pages: [246]
+    topics: [children]
+    says: >-
+      By Ares she had Phobos, Deimos and Harmonia, and in later traditions Eros
+      and Anteros. By Dionysus she had Priapus, by Hermes Hermaphroditus, by
+      Poseidon Rhodes and Herophilus, and by the mortal Anchises Aeneas and
+      Lyrus.
+    quotes:
+      - text: "and, according to later traditions, of Eros and Anteros also"
+        page: 246
+      - text: "by Poseidon she had two children, Rhodes and Herophilus"
+        page: 246
+      - text: "she became the mother of Aeneas and Lyrus"
+        page: 246
+    names: [Ares, Phobos, Deimos, Harmonia, Eros, Anteros, Dionysus, Priapus, Hermes, Hermaphroditus, Poseidon, Rhodes, Herophilus, Anchises, Aeneas, Lyrus]
+    note: "Stored \"Deiraos\" is Deimos. Hesychius also calls her the mother of Bacchus. Refs: Hesiod. Theog. 934, Scut. Herc. 195; Schol. ad Apollon. Rhod. i. 933, iii. 26; Ov. Met. iv. 289; Diod. iv. 6; Schol. ad Pind. Pyth. viii. 24."
+
+  - id: aphrodite-12
+    passage: "Aphrodite"
+    volume: smith-1
+    pages: [246]
+    topics: [myth]
+    story: aphrodite-and-anchises
+    says: >-
+      Because she so often made gods fall in love with mortals, Zeus made her
+      pay for the sport and gave her in turn a love for a mortal man, Anchises.
+    quotes:
+      - text: "Zeus at last resolved to make her pay for her wanton sport by inspiring her too with love for a mortal man"
+        page: 246
+    names: [Zeus, Anchises]
+    note: ""
+
+  - id: aphrodite-13
+    passage: "Aphrodite"
+    volume: smith-1
+    pages: [246]
+    topics: [symbols]
+    says: >-
+      She had a magic girdle that awoke love and desire for whoever wore it;
+      Hera borrowed it when she wished to stir the love of Zeus. The arrow is
+      sometimes named as her sign too.
+    quotes:
+      - text: "Aphrodite possessed a magic girdle which had the power of inspiring love and desire for those who wore it"
+        page: 246
+      - text: "The arrow is also sometimes mentioned as one of her attributes."
+        page: 246
+    names: [Aphrodite, Hera, Zeus]
+    note: "Refs: Il. xiv. 214, &c.; Pind. Pyth. iv. 380; Theocrit. xi. 16."
+
+  - id: aphrodite-14
+    passage: "Aphrodite"
+    volume: smith-1
+    pages: [246, 247]
+    topics: [symbols]
+    says: >-
+      Sacred to her are the myrtle, rose, apple and poppy. The birds that draw
+      her chariot or carry her messages are the sparrow, the dove, the swan, the
+      swallow and the iynx. The tortoise belongs to her as Urania, the ram as
+      Pandemos.
+    quotes:
+      - text: "the myrtle, rose, apple, poppy, and others, were sacred to her"
+        page: 246
+      - text: "the sparrow, the dove, the swan, the swallow, and a bird called iynx"
+        page: 247
+      - text: "Aphrodite Pandemos the ram was sacred to her"
+        page: 247
+    names: [Aphrodite Urania, Aphrodite Pandemos]
+    note: "Refs: Ov. Fast. iv. 15, 143; Bion, Idyll. i. 64; Paus. ii. 10. § 4; Sappho, in Ven. 10; Athen. ix. p. 395; Aelian, Hist. An. x. 34. The tortoise as a sign of modesty is Smith's explanation."
+
+  - id: aphrodite-15
+    passage: "Aphrodite"
+    volume: smith-1
+    pages: [247]
+    topics: [symbols, appearance]
+    says: >-
+      As the victorious goddess she had the arms of Ares: a helmet, a shield, a
+      sword or a lance, and a figure of Victory in one hand. She was shown in
+      arms in the temples of Cythera, Sparta and Corinth.
+    quotes:
+      - text: "she had the attributes of Ares, a helmet, a shield, a sword"
+        page: 247
+      - text: "victorious goddess in arms, as she was represented in the temples of Cythera, Sparta, and Corinth"
+        page: 247
+    names: [Ares, Cythera, Sparta, Corinth]
+    note: "Refs: Paus. iii. 23. § 1, ii. 5. § 1, iii. 15. § 10."
+
+  - id: aphrodite-16
+    passage: "Aphrodite"
+    volume: smith-1
+    pages: [247]
+    topics: [symbols]
+    says: >-
+      The planet Venus and the month of April were sacred to her.
+    quotes:
+      - text: "The planet Venus and the spring-month of April were likewise sacred to her."
+        page: 247
+    names: [Venus]
+    note: "Refs: Cic. de Nat. Deor. iii. 20; Ov. Fast. iv. 90. Both authors are Roman."
+
+  - id: aphrodite-17
+    passage: "Aphrodite"
+    volume: smith-1
+    pages: [247]
+    topics: [worship]
+    says: >-
+      The chief places of her worship were Cyprus and Cythera. At Cnidus in
+      Caria she had three temples, one with the famous statue by Praxiteles.
+      Mount Ida near Troy was an old place of her worship. Others were Cos,
+      Abydos, Athens, Thespiae, Megara, Sparta, Sicyon, Corinth and Eryx in
+      Sicily.
+    quotes:
+      - text: "The principal places of her worship in Greece were the islands of Cyprus and Cythera."
+        page: 247
+      - text: "Cnidus in Caria she had three temples, one of which contained her renowned statue by Praxiteles"
+        page: 247
+    names: [Cyprus, Cythera, Cnidus, Praxiteles, Ida, Cos, Abydos, Athens, Thespiae, Megara, Sparta, Sicyon, Corinth, Eryx]
+    note: ""
+
+  - id: aphrodite-18
+    passage: "Aphrodite"
+    volume: smith-1
+    pages: [247]
+    topics: [worship]
+    says: >-
+      Mostly incense and garlands of flowers were offered to her, in some places
+      also animals such as pigs, goats, young cows and hares. In some places, as
+      at Corinth, many women belonged to her and served her as prostitutes.
+    quotes:
+      - text: "consisted mostly of incense and garlands of flowers"
+        page: 247
+      - text: "animals, such as pigs, goats, young cows, hares, and others, were sacrificed to her"
+        page: 247
+      - text: "at Corinth, great numbers of females belonged to her"
+        page: 247
+    names: [Corinth]
+    note: "Refs: Virg. Aen. i. 416; Tacit. Hist. ii. 3."
+
+  - id: aphrodite-19
+    passage: "Aphrodite"
+    volume: smith-1
+    pages: [247]
+    topics: [worship, other]
+    says: >-
+      Smith holds that her worship came from the East, from Syria to Cyprus,
+      Cythera and other islands and then over all Greece, and that she was at
+      first the same as Astarte, but that what the Greeks made of her is wholly
+      Greek.
+    quotes:
+      - text: "Aphrodite appears to have been originally identical with Astarte"
+        page: 247
+      - text: "It is said to have been brought into Syria from Assyria."
+        page: 247
+    names: [Syria, Cyprus, Cythera, Assyria, Astarte, Adonis]
+    note: "Opinion of the author of about 1844; only the last quote is an ancient report (Paus. i. 14. § 6)."
+
+  - id: aphrodite-20
+    passage: "Aphrodite"
+    volume: smith-1
+    pages: [247]
+    topics: [appearance]
+    says: >-
+      Her most famous images were those of Cos and Cnidus. She is shown standing
+      naked, bathing, half naked, dressed in a tunic, or in arms as the
+      victorious goddess.
+    quotes:
+      - text: "The most celebrated representations of her were those of Cos and Cnidus."
+        page: 247
+    names: [Cos, Cnidus]
+    note: ""
+
+  - id: cypria
+    passage: "Cypria"
+    volume: smith-1
+    pages: [930]
+    topics: [names, birth]
+    says: >-
+      Cypria, Cypris, Cyprigeneia and Cyprogenes are by-names of Aphrodite, who
+      was born on Cyprus, one of the chief seats of her worship.
+    quotes:
+      - text: "surnames of Aphrodite, who was"
+        page: 930
+      - text: "in the island of Cyprus, which was also one of the principal seats of her worship"
+        page: 930
+    names: [Cypria, Cypris, Cyprigeneia, Cyprogenes, Aphrodite, Cyprus]
+    note: "Stored \"l)orn\" is born. Refs: Il. v. 458; Pind. Ol. i. 120, xi. 125, Pyth. iv. 383."
+
+  - id: cythera
+    passage: "Cythera"
+    volume: smith-1
+    pages: [943]
+    topics: [names, worship]
+    says: >-
+      Cythera, Cythereia and Cytherias are by-names of Aphrodite, from the town
+      of Cythera in Crete or from the island of Cythera, where she was said to
+      have landed first and had a famous temple.
+    quotes:
+      - text: "surname of Aphrodite, derived from the town of Cythera in Crete, or from the island of Cythera"
+        page: 943
+      - text: "she had a celebrated temple"
+        page: 943
+    names: [Cythera, Cythereia, Cytherias, Aphrodite, Crete]
+    note: "Refs: Od. viii. 288; Herod. i. 105; Paus. iii. 23. § 1."
+
+  - id: paphia
+    passage: "Paphia"
+    volume: smith-3
+    pages: [127]
+    topics: [names, worship]
+    says: >-
+      She is called Paphia from her famous temple at Paphos in Cyprus.
+    quotes:
+      - text: "derived from the celebrated temple of the goddess at Paphos in Cyprus"
+        page: 127
+    names: [Paphia, Aphrodite, Paphos, Cyprus]
+    note: "Refs: Tac. Hist. ii. 2; Hom. Hymn. in Ven. 59; Apollod. iii. 14. § 2; Strab. xiv. p. 683."
+
+  - id: urania
+    passage: "Urania"
+    volume: smith-3
+    pages: [1296]
+    topics: [names, worship, parents]
+    says: >-
+      Urania, the heavenly, is a by-name that sets her apart from Aphrodite
+      Pandemos. Plato makes this Aphrodite a daughter of Uranus without a
+      mother. No wine was used in the libations to her.
+    quotes:
+      - text: "from Aphrodite Pandemos. Plato represents her as a daughter of Uranus, begotten without a mother"
+        page: 1296
+      - text: "Wine was not used in the libations offered to her."
+        page: 1296
+    names: [Urania, Aphrodite, Pandemos, Plato, Uranus]
+    note: "Refs: Plat. Sympos. p. 180; Xenoph. Sympos. 8. § 9; Schol. ad Soph. Oed. Col. 101; Herod. i. 105."
+
+  - id: pandemos
+    passage: "Pandemos"
+    volume: smith-3
+    pages: [123]
+    topics: [names, worship, festivals, appearance]
+    says: >-
+      Pandemos, common to all the people, has two senses. One is the goddess of
+      low sensual pleasure, in contrast to Urania; Scopas showed her at Elis
+      riding on a ram. The other is the goddess who unites all the people of a
+      country: so she was worshipped at Athens with Peitho, and Theseus was said
+      to have founded the worship when he joined the townships into one city;
+      others say that Solon built the sanctuary. She had a festival, and white
+      goats were sacrificed to her.
+    quotes:
+      - text: "Elis by Scopas riding on a ram"
+        page: 123
+      - text: "Aphrodite uniting all the inhabitants of a country into one social or political body"
+        page: 123
+      - text: "white goats"
+        page: 123
+    names: [Pandemos, Aphrodite, Urania, Elis, Scopas, Athens, Peitho, Theseus, Solon]
+    note: "Also at Megalopolis and Thebes. Refs: Plat. Sympos. p. 180; Paus. vi. 25. § 2, i. 22. § 3, viii. 32. § 1, ix. 16. § 2; Athen. xiv. p. 659 (the festival); Lucian, Dial. Meret. 7."
+
+  - id: areia
+    passage: "Areia"
+    volume: smith-1
+    pages: [293]
+    topics: [names, appearance, worship]
+    says: >-
+      She is called Areia, the warlike, where she is shown in full armour like
+      Ares, as at Sparta.
+    quotes:
+      - text: "surname of Aphrodite, when represented in full armour like Ares, as was the case at Sparta"
+        page: 293
+    names: [Areia, Aphrodite, Ares, Sparta]
+    note: "Ref: Paus. iii. 17. § 5."
+
+  - id: apaturia
+    passage: "Apaturia"
+    volume: smith-1
+    pages: [238]
+    topics: [names, worship, myth]
+    story: aphrodite-and-the-giants
+    says: >-
+      At Phanagoria and other places in the Taurian Chersonesus she was called
+      Apaturia, the deceitful. Giants attacked her and she called Heracles to
+      help. He hid with her in a cave, and as the giants came to her one by one
+      she gave them up to Heracles to be killed.
+    quotes:
+      - text: "Aphrodite was attacked by giants, and called Heracles to her assistance"
+        page: 238
+      - text: "she surrendered them to Heracles to kill them"
+        page: 238
+    names: [Apaturia, Aphrodite, Phanagoria, Taurian Chersonesus, Heracles]
+    note: "Ref: Strab. xi. p. 495."
+
+  - id: colias
+    passage: "Colias"
+    volume: smith-1
+    pages: [831]
+    topics: [names, worship]
+    says: >-
+      As Colias she had a statue on the promontory of Colias in Attica.
+    quotes:
+      - text: "surname of Aphrodite, who had a statue on the Attic promontory of Colias"
+        page: 831
+    names: [Colias, Aphrodite, Attica]
+    note: "Refs: Paus. i. 1. § 4; Herod. viii. 96; Strabo ix. p. 398 (a sanctuary near Anaphlystus)."
+
+  - id: erycina
+    passage: "Erycina"
+    volume: smith-2
+    pages: [65]
+    topics: [names, worship, children]
+    says: >-
+      Erycina is her by-name from Mount Eryx in Sicily, where she had a famous
+      temple. It was said to have been built by Eryx, a son of Aphrodite and the
+      Sicilian king Butes. There was a temple of Aphrodite Erycina at Psophis in
+      Arcadia too.
+    quotes:
+      - text: "derived from mount Eryx, in Sicily, where she had a famous temple"
+        page: 65
+      - text: "Eryx, a son of Aphrodite and the Sicilian king Butes"
+        page: 65
+    names: [Erycina, Aphrodite, Eryx, Sicily, Butes, Psophis, Arcadia]
+    note: "Refs: Diod. iv. 83; Paus. viii. 24. § 3. Virgil makes Aeneas build the temple. The rest of the article, on Rome, is for roman/venus."
+
+  - id: melaenis
+    passage: "Melaenis"
+    volume: smith-2
+    pages: [1026]
+    topics: [names, worship]
+    says: >-
+      At Corinth she was worshipped as Melaenis, the dark one.
+    quotes:
+      - text: "surname of Aphrodite, under which she was worshipped at Corinth"
+        page: 1026
+    names: [Melaenis, Aphrodite, Corinth]
+    note: "Ref: Paus. ii. 2. § 4."
+
+  - id: peitho
+    passage: "Peitho"
+    volume: smith-3
+    pages: [187]
+    topics: [names, worship]
+    says: >-
+      Peitho, Persuasion, is a goddess of her own and also a by-name of
+      Aphrodite. At Athens the statues of Peitho and Aphrodite Pandemos stood
+      close together, and at Megara a statue of Peitho stood in the temple of
+      Aphrodite.
+    quotes:
+      - text: "At Athens the statues of Peitho and Aphrodite Pandemos stood closely together"
+        page: 187
+    names: [Peitho, Aphrodite, Pandemos, Athens, Megara]
+    note: "Refs: Paus. i. 22. § 3, i. 43. § 6."
+
+  - id: dione
+    passage: "Dione"
+    volume: smith-1
+    pages: [1050]
+    topics: [parents]
+    says: >-
+      Dione, a Titaness, was loved by Zeus and became the mother of Aphrodite.
+      When Diomedes had wounded Aphrodite, Dione received her on Olympus and
+      foretold punishment for Diomedes.
+    quotes:
+      - text: "She was beloved by Zeus, by whom she became the mother of Aphrodite."
+        page: 1050
+      - text: "Dione received her daughter in Olympus"
+        page: 1050
+    names: [Dione, Zeus, Aphrodite, Diomedes, Olympus]
+    note: "Refs: Apollod. i. 3; Il. v. 370, &c., 405."
+
+  - id: eros
+    passage: "Eros"
+    volume: smith-2
+    pages: [64]
+    topics: [children, variant]
+    says: >-
+      The parents of Eros are told in many ways. He is a son of Aphrodite, or of
+      Hermes by Artemis or Aphrodite, or of Ares by Aphrodite, or of Zeus by his
+      own daughter Aphrodite, and others name other parents. In general he is
+      described as a son of Aphrodite.
+    quotes:
+      - text: "He is generally described as a son of Aphrodite"
+        page: 64
+    names: [Eros, Aphrodite, Hermes, Artemis, Ares, Zeus]
+    note: "Variant: against Hesiod's Eros, who comes into being after Chaos and goes with Aphrodite (same article; smith/aphrodite-4). Refs: Cic. de Nat. Deor. iii. 23; Theocrit. xiii. 2; Virg. Cir. 134."
+
+  - id: priapus
+    passage: "Priapus"
+    volume: smith-3
+    pages: [534]
+    topics: [children, consorts]
+    says: >-
+      Priapus is a son of Dionysus and Aphrodite. While Dionysus was in India
+      she was unfaithful to him and lived with Adonis. On his return she met him
+      but soon left him and went to Lampsacus to bear the child. Hera, displeased
+      with her, touched her and by magic made the child extremely ugly.
+    quotes:
+      - text: "during his expedition to India, she became faithless to him, and lived with Adonis"
+        page: 534
+      - text: "Hera, dissatisfied with her conduct, touched her"
+        page: 534
+    names: [Priapus, Dionysus, Aphrodite, Adonis, Lampsacus, Hera]
+    note: "Variants in the article: a son of Dionysus and a Naiad or Chione, of Adonis and Aphrodite, of Hermes, or of Pan or a Satyr. Refs: Paus. ix. 31. § 2; Diod. iv. 6; Schol. ad Apollon. Rhod. i. 932."
+
+  - id: hermaphroditus
+    passage: "Hermaphroditus"
+    volume: smith-2
+    pages: [422]
+    topics: [children]
+    says: >-
+      Hermaphroditus, son of Hermes and Aphrodite, has the names of both in his
+      own. He had the beauty of both parents and was brought up by the nymphs of
+      Mount Ida.
+    quotes:
+      - text: "he was a son of Hermes and Aphrodite"
+        page: 422
+      - text: "inherited the beauty of both his parents"
+        page: 422
+    names: [Hermaphroditus, Hermes, Aphrodite, Ida]
+    note: "Ref: Ov. Met. iv. 285, &c."
+
+  - id: adonis-1
+    passage: "Adonis"
+    volume: smith-1
+    pages: [38]
+    topics: [myth]
+    story: adonis
+    says: >-
+      Smyrna neglected the worship of Aphrodite and was punished with a love for
+      her own father. She fled from him, and the gods changed her into a tree,
+      from which after nine months Adonis was born. Aphrodite hid the beautiful
+      child in a chest and gave it to Persephone, who would not give it back.
+      Zeus decided that Adonis should have four months of the year to himself,
+      four with Persephone and four with Aphrodite; he gave his own four to
+      Aphrodite too. Later a boar killed him in the hunt.
+    quotes:
+      - text: "concealed it in a chest which she entrusted to Persephone"
+        page: 38
+      - text: "during four months he should belong to Persephone, and during the remaining four to Aphrodite"
+        page: 38
+      - text: "Adonis died of a wound which he received from a boar during the chase"
+        page: 38
+    names: [Smyrna, Aphrodite, Adonis, Persephone, Zeus]
+    note: "From Panyasis in Apollod. iii. 14. § 4. Hesiod makes Adonis a son of Phoenix and Alphesiboea, Apollodorus of Cinyras."
+
+  - id: adonis-2
+    passage: "Adonis"
+    volume: smith-1
+    pages: [38]
+    topics: [myth, variant]
+    story: adonis
+    says: >-
+      She warned him against wild beasts. Some say that Ares, or Apollo, took the
+      form of the boar. When she heard that he was wounded she ran to him and
+      sprinkled nectar into his blood, and flowers sprang from it. He had to go
+      down to the lower world, but was allowed to spend six months of every year
+      with her above.
+    quotes:
+      - text: "sprinkled nectar into his blood, from which immediately flowers sprang up"
+        page: 38
+      - text: "allowed to spend six months out of every year with his beloved Aphrodite"
+        page: 38
+    names: [Adonis, Ares, Apollo, Aphrodite]
+    note: "Variant: against the division into three parts of four months (smith/adonis-1). Stored: \"Venus loved him\". Refs: Serv. ad Virg. Ecl. x. 18; Ptolem. Hephaest. i.; Ov. Met. x. 300, &c.; Orph. hymn. 55. 10. The flower is not named."
+
+  - id: adonis-3
+    passage: "Adonis"
+    volume: smith-1
+    pages: [38]
+    topics: [worship, other]
+    says: >-
+      The worship of Adonis came from Asia, more exactly from the Phoenicians,
+      and spread round nearly the whole Mediterranean. Smith sees in him the
+      death of nature in winter and its return in spring.
+    quotes:
+      - text: "Adonis appears to have reference to the death of nature in winter and its revival in spring"
+        page: 38
+    names: [Adonis, Aphrodite]
+    note: "The meaning is Smith's opinion. Ref for the origin: Lucian, de dea Syr. c. 6."
+
+  - id: aegeus
+    passage: "Aegeus"
+    volume: smith-1
+    pages: [43]
+    topics: [worship]
+    says: >-
+      Aegeus had no children and believed that Aphrodite was angry with him. To
+      win her favour he brought her worship to Athens.
+    quotes:
+      - text: "to conciliate her introduced her worship at Athens"
+        page: 43
+    names: [Aegeus, Aphrodite, Athens]
+    note: "Ref: Paus. i. 14. § 6. The Athmonians named the old king Porphyrion as the one who brought it to Attica (article Porphyrion, smith-3, scan page 510)."
+
+  - id: atalante
+    passage: "Atalante"
+    volume: smith-1
+    pages: [409]
+    topics: [myth]
+    story: atalanta
+    says: >-
+      Aphrodite gave Meilanion three golden apples. He dropped them one after
+      the other in the foot-race, Atalante stopped to pick them up, and so he won
+      her as his wife.
+    quotes:
+      - text: "Aphrodite had given him three golden apples"
+        page: 409
+    names: [Aphrodite, Meilanion, Atalante]
+    note: "In Hyginus (185 p. 117) the suitor is Hippomenes and Aphrodite takes revenge for his ingratitude."
+
+  - id: butes
+    passage: "Butes"
+    volume: smith-1
+    pages: [537]
+    topics: [myth, children]
+    story: voyage-of-the-argo
+    says: >-
+      When the Argonauts passed the Sirens only Butes leaped into the sea.
+      Aphrodite saved him and carried him to Lilybaeum.
+    quotes:
+      - text: "carried him to Lilybaeum"
+        page: 537
+    names: [Butes, Sirens, Aphrodite, Lilybaeum]
+    note: "Ref: Hygin. Fab. 14."
+
+  - id: paris
+    passage: "Paris"
+    volume: smith-3
+    pages: [134]
+    topics: [myth]
+    story: judgement-of-paris
+    says: >-
+      Eris, not invited to the wedding of Peleus and Thetis, threw in a golden
+      apple with the words "to the fairest". Hera, Aphrodite and Athena each
+      wanted it. Zeus had Hermes lead them to Paris on Mount Gargarus, a part of
+      Ida. Hera promised him the rule of Asia and riches, Athena glory in war,
+      Aphrodite the fairest of women, Helen, as his wife. Paris gave Aphrodite the
+      apple, and under her protection he carried off Helen.
+    quotes:
+      - text: "a golden apple among the guests, with the inscription"
+        page: 134
+      - text: "Aphrodite the fairest of women, Helen, in marriage"
+        page: 134
+      - text: "Paris declared Aphrodite to be the fairest and deserving of the golden apple"
+        page: 134
+    names: [Eris, Peleus, Thetis, Hera, Aphrodite, Athena, Zeus, Hermes, Gargarus, Ida, Paris, Helen]
+    note: "Refs: Tzetz. ad Lyc. 93; Serv. ad Aen. i. 27 (the apple); Eurip. Iphig. Aul. 1302; Il. xxiv. 25, 29; Hygin. Fab. 92; Lucian, Dial. Deor. 20."
+
+  - id: phaon
+    passage: "Phaon"
+    volume: smith-3
+    pages: [250]
+    topics: [myth]
+    story: phaon
+    says: >-
+      Phaon was an old and ugly boatman at Mytilene. He once ferried Aphrodite
+      over the sea and took no payment, and she gave him youth and beauty.
+    quotes:
+      - text: "the goddess gave him youth and beauty"
+        page: 250
+    names: [Phaon, Mytilene, Aphrodite, Sappho]
+    note: "Refs: Aelian, V. H. xii. 18; Palaeph. 49; Lucian, Dial. Mort. 9."
+
+  - id: pygmalion
+    passage: "Pygmalion"
+    volume: smith-3
+    pages: [618]
+    topics: [myth]
+    story: pygmalion
+    says: >-
+      Pygmalion, king of Cyprus, fell in love with the ivory image of a maiden
+      which he had made, and prayed to Aphrodite to breathe life into it. She
+      granted it, and he married the maiden, who bore him Paphus.
+    quotes:
+      - text: "fallen in love with the ivory image of a maiden which he himself had made, and therefore to have prayed to Aphrodite to breathe life into it"
+        page: 618
+    names: [Pygmalion, Cyprus, Aphrodite, Paphus]
+    note: "Ref: Ov. Met. x. 243, &c."
+
+  - id: glaucus
+    passage: "Glaucus"
+    volume: smith-2
+    pages: [288]
+    topics: [myth]
+    story: glaucus-of-potniae
+    says: >-
+      Glaucus of Potniae despised the power of Aphrodite and did not let his
+      mares breed, so that they should be stronger in the race. This made
+      Aphrodite, or the gods in general, angry. At the funeral games of Pelias
+      his horses took fright and upset the chariot; others say that they went
+      mad and tore him to pieces.
+    quotes:
+      - text: "despised the power of Aphrodite, and did not allow his mares to breed"
+        page: 288
+    names: [Glaucus, Potniae, Aphrodite]
+    note: "Others say that he fed the mares on human flesh. Refs: Paus. iii. 18. § 9, v. 17. § 4; Apollod. i. 9. § 28; Hygin. Fab. 250, 273."
+
+  - id: praxiteles
+    passage: "Praxiteles"
+    volume: smith-3
+    pages: [531, 532]
+    topics: [appearance, worship]
+    says: >-
+      The most famous work of Praxiteles was his marble Aphrodite at Cnidus. He
+      had made two, one draped and one not; the people of Cos bought the draped
+      one, the Cnidians the other, which was held to be the most beautiful of
+      all statues of the goddess. She held some drapery that fell over a vase
+      beside her, and she smiled gently. It was later taken to Constantinople and
+      perished there in a fire.
+    quotes:
+      - text: "the artist made two statues of Aphrodite, of which the one was draped, the other not"
+        page: 531
+      - text: "right hand held some drapery which fell over a vase standing by her; the face wore a gentle smile"
+        page: 532
+    names: [Praxiteles, Aphrodite, Cnidus, Cos, Constantinople]
+    note: "Signed P. S., not L. S. Refs: Plin. H. N. xxxvi. 5. s. 4. § 5; Lucian, Amor. 13, 14; Zonar. xiv. 2."
+
+  - id: alcamenes
+    passage: "Alcamenes"
+    volume: smith-1
+    pages: [115]
+    topics: [appearance]
+    says: >-
+      The most famous work of Alcamenes was a statue of Aphrodite, called after
+      the place where it stood. Phidias was said to have put the last touches to
+      it; the breasts, cheeks and hands were most admired.
+    quotes:
+      - text: "The most beautiful and renowned of the works of Alcamenes was a statue of Venus"
+        page: 115
+    names: [Alcamenes, Venus, Phidias]
+    note: "The article prints Venus; the Greek title, noise in the stored text, names Aphrodite. Signed C. P. M., not L. S. Refs: Lucian, Imagines 4, 6; Paus. i. 19. § 2; Plin. H. N. xxxvi. 5. s. 4."
+
+silent:
+  - topic: siblings
+    how: "The article Aphrodite read whole and the other hits seen as lines: no brother or sister is named"

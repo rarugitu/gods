@@ -1,0 +1,108 @@
+god: greek/dionysus
+source: hesiod
+harvested: 2026-12-24
+
+search:
+  - how: "node tools/sources/find.ts greek/dionysus --source hesiod --content text: 3 hits, all read in context"
+  - how: "Both poems read whole in the English (Theogony, hesiod-hymns, odd scan pages 135–211; Works and Days, 59–121), once for Ares, Aphrodite, Hephaestus and Dionysus together"
+  - how: "The other pieces printed under Hesiod's name (Catalogues of Women, Shield of Heracles and the rest, scan pages 122–133 and 210–339) have no address scheme and were neither read nor harvested; the introduction and the index belong to edition-notes"
+  - how: "Line numbers: read off the Greek on the page images of scan pages 204 and 206; in the Works and Days set by the order of the sentences within the page"
+coverage: full
+unread: ""
+
+passages:
+  - id: th1
+    work: theogony
+    passage: "940–942"
+    volume: hesiod-hymns
+    pages: [205]
+    topics: [parents, birth, names]
+    says: >-
+      Semele, daughter of Cadmus, joined in love with Zeus, bears him a splendid
+      son, "joyous Dionysus": a mortal woman an immortal son. Now both are gods.
+    quotes:
+      - text: "And Semele, daughter of Cadmus was joined with him in love and bare him a splendid son, joyous"
+        page: 205
+      - text: "Dionysus,—a mortal woman an immortal son. And now they both are gods"
+        page: 205
+    names: [Semele, Cadmus, joyous Dionysus]
+    note: >-
+      "Him" is Zeus, named in the sentence before (938: "And Maia, the daughter
+      of Atlas, bare to Zeus glorious Hermes", same page). A stray mark stands
+      before "Dionysus" in the stored text, hence two quotes.
+
+  - id: th2
+    work: theogony
+    passage: "947–949"
+    volume: hesiod-hymns
+    pages: [205]
+    topics: [consorts, appearance]
+    says: >-
+      "Golden-haired Dionysus" makes brown-haired Ariadne, the daughter of
+      Minos, his wife, and the son of Cronos makes her deathless and unageing
+      for him.
+    quotes:
+      - text: "And golden-haired Dionysus made brown-haired"
+        page: 205
+      - text: "Ariadne, the daughter of Minos, his buxom wife: and the son of Cronos made her deathless and unageing for him"
+        page: 205
+    names: [golden-haired Dionysus, Ariadne, Minos, the son of Cronos]
+    note: >-
+      The son of Cronos is Zeus. The lines do not mention Theseus or Naxos.
+
+  - id: th3
+    work: theogony
+    passage: "975–978"
+    volume: hesiod-hymns
+    pages: [207]
+    topics: [parents]
+    says: >-
+      The family of his mother: Harmonia, the daughter of golden Aphrodite,
+      bears to Cadmus Ino, Semele, Agave, Autonoë and Polydorus in Thebe.
+    quotes:
+      - text: "And Harmonia, the daughter of golden Aphrodite, bare to Cadmus Ino and Semele and fair-cheeked Agave and Autonoé"
+        page: 207
+      - text: "and Polydorus also in rich-crowned Thebe"
+        page: 207
+    names: [Harmonia, golden Aphrodite, Cadmus, Ino, Semele, Agave, Autonoé, Polydorus, Thebe]
+    note: >-
+      The lines do not name Dionysus; Semele is his mother (940–942, scan page
+      205). Harmonia is a daughter of Ares and Aphrodite (933–937, same page as
+      th1).
+
+  - id: wd1
+    work: works-and-days
+    passage: "609–614"
+    volume: hesiod-hymns
+    pages: [105]
+    topics: [domains, names]
+    says: >-
+      When Orion and Sirius are in mid-heaven and Dawn sees Arcturus, the
+      grapes are to be cut and brought home, shown to the sun for ten days and
+      nights, covered for five, and on the sixth day "the gifts of joyful
+      Dionysus" are drawn off into vessels.
+    quotes:
+      - text: "on the sixth day draw off into vessels the gifts of joyful Dionysus"
+        page: 105
+      - text: "the grape-clusters, Perses, and bring them home"
+        page: 105
+    names: [joyful Dionysus]
+    note: >-
+      The gifts of Dionysus are the wine made of the grapes. The poem does not
+      call him god of wine in so many words.
+
+silent:
+  - topic: symbols
+    how: "Neither poem gives him an attribute; the grapes and the wine are \"the gifts of Dionysus\" (wd1)."
+  - topic: siblings
+    how: "No passage speaks of a brother or sister of his as such."
+  - topic: children
+    how: "Nothing in the two poems."
+  - topic: myth
+    how: "The union of Zeus and Semele and the marriage with Ariadne are stated, not told."
+  - topic: worship
+    how: "Nothing in the two poems."
+  - topic: festivals
+    how: "Nothing in the two poems."
+  - topic: variant
+    how: "The two poems do not disagree with each other about him."

@@ -1,0 +1,72 @@
+god: greek/dionysus
+source: odyssey
+harvested: 2026-12-24
+
+search:
+  - how: "node tools/sources/find.ts greek/dionysus --source odyssey --content text: 2 hits (odyssey-1 and odyssey-2), both read in context"
+  - how: "The English pages of both volumes were also searched for Bacch-, Maenad, Semele, Cadmus and Ariadne: nothing more on the god"
+  - how: "Lines inside a page were counted on the facing Greek page of the stored text"
+coverage: full
+unread: ""
+
+passages:
+  - id: od1
+    passage: "11.321–325"
+    volume: odyssey-1
+    pages: [431]
+    topics: [myth, variant]
+    story: theseus-and-ariadne
+    says: >-
+      Theseus wished to bring Ariadne, daughter of Minos, from Crete to
+      Athens, but had no joy of her: before that Artemis slew her in sea-girt
+      Dia because of the witness of Dionysus.
+    quotes:
+      - text: "he had no joy of her, for ere that Artemis slew her in sea-girt Dia because of the"
+        page: 431
+      - text: "witness of Dionysus"
+        page: 431
+    names: [Dionysus, Ariadne, Theseus, Minos, Artemis]
+    note: >-
+      Odysseus speaks of the women he saw in the house of Hades. What Dionysus
+      bore witness to is not said. Variant: in Theogony 947–949 (hesiod-hymns,
+      scan page 205) Dionysus makes Ariadne his wife, and the son of Cronos
+      makes her deathless and unageing for him.
+
+  - id: od2
+    passage: "24.73–77"
+    volume: odyssey-2
+    pages: [419]
+    topics: [other]
+    says: >-
+      The golden urn that holds the bones of Achilles and Patroclus was given
+      by the mother of Achilles, who said that it was the gift of Dionysus and
+      the handiwork of Hephaestus.
+    quotes:
+      - text: "Thy mother had given a two-handled, golden urn, and said that it was the gift of Dionysus, and the handiwork of famed Hephaestus."
+        page: 419
+    names: [Dionysus, Hephaestus, Achilles]
+    note: "The spirit of Agamemnon speaks to the spirit of Achilles. When and why Dionysus gave the urn is not said."
+
+silent:
+  - topic: names
+    how: "Both hits print the bare name."
+  - topic: domains
+    how: "Neither hit says what he is god of; neither connects him with wine."
+  - topic: symbols
+    how: "Neither hit names one."
+  - topic: parents
+    how: "Neither hit names them."
+  - topic: siblings
+    how: "Neither hit names one."
+  - topic: consorts
+    how: "Ariadne is not called his wife or beloved (11.321–325)."
+  - topic: children
+    how: "Neither hit names one."
+  - topic: birth
+    how: "Neither hit tells of it."
+  - topic: worship
+    how: "Neither hit names a rite or temple."
+  - topic: festivals
+    how: "None named."
+  - topic: appearance
+    how: "Neither hit describes him."

@@ -1,0 +1,358 @@
+god: greek/aphrodite
+source: apollodorus
+harvested: 2026-12-24
+
+search:
+  - how: "node tools/sources/find.ts greek/aphrodite --source apollodorus --content text: 37 hits; every hit that stands in Apollodorus's own text in Frazer's English (the upper part of the odd scan pages: apollodorus-1, 67–469; apollodorus-2, 15–319) was read in context. The rest stand in Frazer's footnotes or on the Greek pages; the footnotes are not harvested here"
+  - how: "The English was cut free of the footnotes by line length and read once for Ares, Aphrodite, Hephaestus and Dionysus together: every page with one of the four names or with a word of their stories (Eros, Love, Harmonia, Adonis, Cinyras, Anchises, Aeneas, golden apples, Cyprus, Paphos, Cythera, Eryx, Lemnos and others), 143 of the 354 pages. The other pages were only searched"
+  - how: "Sections were placed from the range in the head of each English page and by the margin of the Greek page; looked at as images: apollodorus-1, 96, 124, 126, 128, 164, 396; apollodorus-2, 96, 148, 172, 218"
+coverage: full
+unread: ""
+
+passages:
+  - id: a1
+    work: library
+    passage: "1.3.1"
+    volume: apollodorus-1
+    pages: [79, 81]
+    topics: [parents, variant]
+    says: >-
+      Among the daughters whom Zeus has by women other than Hera is Aphrodite,
+      by Dione.
+    quotes:
+      - text: "but he had intercourse with many women, both mortals and immortals"
+        page: 79
+      - text: "by Dione he had"
+        page: 79
+      - text: "Aphrodite ;1 by Eurynome, daughter of Ocean"
+        page: 81
+    names: [Zeus, Dione, Aphrodite]
+    note: >-
+      Disagrees with Hesiod, Theogony 188–200, where she grows in the foam
+      around the severed members of Heaven. Apollodorus tells of that deed too
+      (1.1.4, scan page 69: Cronus "cut off his father's genitals and threw them
+      into the sea"), but from it he has only the Furies born, and he does not
+      name Aphrodite there. Dione is one of the Titanides at 1.1.3 (scan page
+      69).
+
+  - id: a2
+    work: library
+    passage: "1.3.3"
+    volume: apollodorus-1
+    pages: [83]
+    topics: [myth, consorts]
+    story: hyacinthus
+    says: >-
+      Clio had twitted Aphrodite with her love of Adonis; in consequence of the
+      goddess's wrath Clio falls in love with Pierus, son of Magnes, and bears
+      him Hyacinth.
+    quotes:
+      - text: "Clio fell in love with Pierus, son of Magnes, in consequence of the wrath of Aphrodite, whom she had twitted with her love of Adonis"
+        page: 83
+    names: [Clio, Pierus, Magnes, Aphrodite, Adonis, Hyacinth]
+
+  - id: a3
+    work: library
+    passage: "1.4.4"
+    volume: apollodorus-1
+    pages: [97]
+    topics: [myth, domains]
+    story: orion
+    says: >-
+      Dawn falls in love with Orion and carries him off, for Aphrodite makes her
+      be perpetually in love because she had bedded with Ares.
+    quotes:
+      - text: "for Aphrodite caused Dawn to be perpetually in love, because she had bedded with Ares"
+        page: 97
+    names: [Aphrodite, Dawn, Ares, Orion]
+    note: >-
+      "She" who had bedded with Ares is Dawn. The passage gives no more of
+      Aphrodite's own tie to Ares; see a7 (Harmonia).
+
+  - id: a4
+    work: library
+    passage: "1.9.17"
+    volume: apollodorus-1
+    pages: [165]
+    topics: [myth, worship]
+    story: lemnian-women
+    says: >-
+      The women of Lemnos do not honour Aphrodite, and she visits them with a
+      noisome smell. Their husbands take captive women from Thrace instead; the
+      Lemnian women murder their fathers and husbands, and only Hypsipyle saves
+      her father Thoas.
+    quotes:
+      - text: "The Lemnian women did not honour Aphrodite, and she visited them with a noisome smell"
+        page: 165
+      - text: "the Lemnian women murdered their fathers and husbands, but Hypsipyle alone saved her father Thoas by hiding him"
+        page: 165
+    names: [Lemnian women, Aphrodite, Hypsipyle, Thoas]
+
+  - id: a5
+    work: library
+    passage: "1.9.25"
+    volume: apollodorus-1
+    pages: [181]
+    topics: [myth]
+    story: voyage-of-the-argo
+    says: >-
+      As the Argonauts pass the Sirens, Butes alone swims off to them, but
+      Aphrodite carries him away and settles him in Lilybaeum.
+    quotes:
+      - text: "Butes alone swam off to the Sirens, but Aphrodite carried him away and settled him in"
+        page: 181
+    names: [Butes, Sirens, Aphrodite, Lilybaeum]
+
+  - id: a7
+    work: library
+    passage: "3.4.2"
+    volume: apollodorus-1
+    pages: [383]
+    topics: [consorts, children, myth]
+    story: cadmus-and-harmonia
+    says: >-
+      Zeus gives Cadmus to wife Harmonia, daughter of Aphrodite and Ares; all
+      the gods celebrate the marriage with hymns in the Cadmea.
+    quotes:
+      - text: "Zeus gave him to wife Harmonia, daughter of Aphrodite and Ares. And all the gods quitted the sky, and feasting in the Cadmea celebrated the marriage with hymns"
+        page: 383
+    names: [Zeus, Cadmus, Harmonia, Aphrodite, Ares]
+    note: >-
+      Semele, the mother of Dionysus, is a daughter of this marriage (same
+      page).
+
+  - id: a8
+    work: library
+    passage: "3.9.2"
+    volume: apollodorus-1
+    pages: [467]
+    topics: [myth, symbols]
+    story: atalanta
+    says: >-
+      Melanion runs against Atalanta for her hand, bringing golden apples from
+      Aphrodite. He throws them down; she picks them up, is beaten in the race,
+      and he marries her.
+    quotes:
+      - text: "Melanion came to run for love of her, bringing golden apples from Aphrodite"
+        page: 467
+    names: [Melanion, Atalanta, Aphrodite]
+    note: >-
+      Euripides, says Apollodorus, names the husband Hippomenes (scan page 469).
+
+  - id: a9
+    work: library
+    passage: "3.12.2"
+    volume: apollodorus-2
+    pages: [49]
+    topics: [consorts, children, myth]
+    story: aphrodite-and-anchises
+    says: >-
+      Aphrodite meets Anchises, son of Capys, "in love's dalliance" and bears
+      him Aeneas and Lyrus, who died childless.
+    quotes:
+      - text: "Anchises, whom Aphrodite met in love’s dalliance, and to whom she bore Aeneas"
+        page: 49
+    names: [Anchises, Capys, Aphrodite, Aeneas, Lyrus]
+    note: >-
+      Hesiod, Theogony 1008–1010, names only Aeneas.
+
+  - id: a10
+    work: library
+    passage: "3.14.3"
+    volume: apollodorus-2
+    pages: [95, 97]
+    topics: [myth, worship]
+    story: adonis
+    says: >-
+      Cinyras comes to Cyprus with some people, founds Paphos and begets
+      Oxyporus and Adonis and three daughters, Orsedice, Laogore and Braesia,
+      who "by reason of the wrath of Aphrodite" live with foreigners and die in
+      Egypt.
+    quotes:
+      - text: "These by reason of the wrath of Aphrodite cohabited with foreigners, and ended their life in Egypt"
+        page: 97
+      - text: "founded Paphos"
+        page: 97
+    names: [Cinyras, Cyprus, Paphos, Adonis, Orsedice, Laogore, Braesia, Aphrodite]
+    note: >-
+      The passage does not say why she was angry, nor that Paphos was sacred to
+      her.
+
+  - id: a11
+    work: library
+    passage: "3.14.4"
+    volume: apollodorus-2
+    pages: [97]
+    topics: [myth, variant]
+    story: adonis
+    says: >-
+      Adonis, while still a boy, is killed in hunting by a boar through the
+      anger of Artemis. Apollodorus makes him a son of Cinyras; Hesiod, he says,
+      makes him a son of Phoenix and Alphesiboea, and Panyasis a son of Thias,
+      king of Assyria.
+    quotes:
+      - text: "And Adonis, while still a boy, was wounded and killed in hunting by a boar through the anger of Artemis"
+        page: 97
+      - text: "Hesiod, however, affirms that he was a son of Phoenix and Alphesiboea"
+        page: 97
+    names: [Adonis, Artemis, Hesiod, Phoenix, Alphesiboea, Panyasis]
+    note: >-
+      The lines do not name Aphrodite. Three fathers of Adonis stand side by
+      side in the passage. The words of Hesiod that are meant are not in the two
+      poems that the source hesiod covers.
+
+  - id: a12
+    work: library
+    passage: "3.14.4"
+    volume: apollodorus-2
+    pages: [99]
+    topics: [myth]
+    story: adonis
+    says: >-
+      In the account of Panyasis, Smyrna, daughter of Thias, does not honour
+      Aphrodite, whose wrath makes her love her own father; she shares his bed
+      unknown for twelve nights. When he finds out and pursues her with a sword,
+      the gods turn her into the myrrh tree, and ten months later the tree
+      bursts and Adonis is born.
+    quotes:
+      - text: "In consequence of the wrath of Aphrodite, for she did not honour the goddess, this Smyrna conceived a passion for her father"
+        page: 99
+      - text: "Ten months afterwards the tree burst and Adonis, as he is called, was born"
+        page: 99
+    names: [Smyrna, Thias, Aphrodite, Adonis]
+    note: >-
+      "Panyasis says" stands on scan page 97. The birth is that of Adonis, not
+      of the goddess.
+
+  - id: a13
+    work: library
+    passage: "3.14.4"
+    volume: apollodorus-2
+    pages: [99]
+    topics: [myth, consorts]
+    story: adonis
+    says: >-
+      For the sake of his beauty Aphrodite hides the infant Adonis in a chest,
+      unknown to the gods, and entrusts him to Persephone, who will not give him
+      back.
+    quotes:
+      - text: "for the sake of his beauty, while he was still an infant, Aphrodite hid in a chest unknown to the gods and entrusted to Persephone"
+        page: 99
+      - text: "But when Persephone beheld him, she would not give him back"
+        page: 99
+    names: [Adonis, Aphrodite, Persephone]
+
+  - id: a14
+    work: library
+    passage: "3.14.4"
+    volume: apollodorus-2
+    pages: [99, 101]
+    topics: [myth, consorts]
+    story: adonis
+    says: >-
+      The case is tried before Zeus, who divides the year into three parts:
+      Adonis is to stay by himself for one, with Persephone for one, and with
+      Aphrodite for the third. Adonis gives his own share to Aphrodite too.
+      Afterwards he is gored in hunting and killed by a boar.
+    quotes:
+      - text: "the god ordained that Adonis should stay by himself for one part of the year, with Persephone for one part, and with Aphrodite for the remainder"
+        page: 99
+      - text: "However Adonis made over to Aphrodite his own share in addition ; but afterwards in hunting he was gored and killed by a boar"
+        page: 101
+    names: [Zeus, Adonis, Persephone, Aphrodite]
+
+  - id: a15
+    work: library
+    passage: "3.14.6"
+    volume: apollodorus-2
+    pages: [101]
+    topics: [consorts, myth, variant]
+    story: birth-of-erichthonius
+    says: >-
+      Hephaestus, "being forsaken by Aphrodite", falls in love with Athena.
+    quotes:
+      - text: "But he, being forsaken by Aphrodite, fell in love with Athena"
+        page: 101
+    names: [Aphrodite, Athena, Hephaestus]
+    note: >-
+      "He" is Hephaestus, named in the sentence before. The only place in
+      Apollodorus that joins the two; it does not say that they were married. In
+      Hesiod the wife of Hephaestus is Aglaea, a Grace (Theogony 945–946).
+
+  - id: a16
+    work: epitome
+    passage: "3.2"
+    volume: apollodorus-2
+    pages: [185]
+    topics: [myth]
+    story: judgement-of-paris
+    says: >-
+      Strife throws an apple as a prize of beauty for Hera, Athena and
+      Aphrodite; at the command of Zeus Hermes leads them to Alexander on Ida to
+      be judged by him.
+    quotes:
+      - text: "Strife threw an apple as a prize of beauty to be contended for by Hera, Athena, and Aphrodite"
+        page: 185
+    names: [Strife, Hera, Athena, Aphrodite, Zeus, Hermes, Alexander, Ida]
+    note: >-
+      Alexander is the son of Priam whom other books call Paris; this passage
+      prints only "Alexander".
+
+  - id: a17
+    work: epitome
+    passage: "3.2"
+    volume: apollodorus-2
+    pages: [185]
+    topics: [myth, domains]
+    story: judgement-of-paris
+    says: >-
+      Hera promises Alexander the kingdom over all men, Athena victory in war,
+      and Aphrodite the hand of Helen; he decides in favour of Aphrodite and
+      sails to Sparta.
+    quotes:
+      - text: "Athena promised victory in war, and Aphrodite the hand of Helen. And he decided in favour of Aphrodite"
+        page: 185
+    names: [Hera, Athena, Aphrodite, Helen, Alexander, Sparta]
+
+  - id: a18
+    work: epitome
+    passage: "4.1"
+    volume: apollodorus-2
+    pages: [219]
+    topics: [myth]
+    story: duel-of-paris-and-menelaus
+    says: >-
+      Alexander fights a single combat with Menelaus; when he gets the worst of
+      it, Aphrodite carries him off.
+    quotes:
+      - text: "when Alexander got the worst of it, Aphrodite carried him off"
+        page: 219
+    names: [Alexander, Menelaus, Aphrodite]
+
+  - id: a19
+    work: epitome
+    passage: "4.2"
+    volume: apollodorus-2
+    pages: [219]
+    topics: [myth]
+    story: wounding-of-aphrodite
+    says: >-
+      Diomedes wounds Aphrodite when she comes to the help of Aeneas.
+    quotes:
+      - text: "wounded Aphrodite when she came to the help of Aeneas"
+        page: 219
+    names: [Diomedes, Aphrodite, Aeneas]
+
+silent:
+  - topic: names
+    how: "No by-name is given to her."
+  - topic: siblings
+    how: "The other children of Zeus are listed at 1.3.1, but no passage speaks of a brother or sister of hers as such."
+  - topic: birth
+    how: "Her birth is not told; only her parents are named (1.3.1)."
+  - topic: festivals
+    how: "Nothing."
+  - topic: appearance
+    how: "Nothing; the prize of beauty is awarded to her (Epitome 3.2), but she is not described."
+  - topic: other
+    how: "Eros is not named in the English text, as her son or otherwise. Eryx, whom Hercules wrestles in Sicily, is \"a son of Poseidon\" (2.5.10, scan page 283) without a mother named."

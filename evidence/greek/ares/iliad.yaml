@@ -1,0 +1,600 @@
+god: greek/ares
+source: iliad
+harvested: 2026-12-24
+
+search:
+  - how: "node tools/sources/find.ts greek/ares --source iliad --content text --count: 160 hits (97 sure, 63 to read), each read with the lines around it. The 63 flagged ones are epithets of heroes and peoples (dear to Ares, scion, peer or squires of Ares, peer of Enyalius); none tells of the god"
+  - how: "The scenes in which Ares acts or is spoken of were read whole: 5.21–48, 5.342–396, 5.424–476, 5.506–532, 5.590–615, 5.701–710, 5.757–784, 5.812–909, 13.287–318, 13.502–529, 15.102–155, 17.207–232, 18.502–526, 20.21–72, 21.381–433"
+  - how: "Where the name only stands for war or death in battle, two examples were kept (24.260, 24.498) and one of the epithets of heroes (13.295); the others were left out"
+  - how: "A search of the English pages for 'War-god', 'god of war', 'Terror', 'Rout', 'Enyo', 'Thrace' and 'Ascalaphus' found one more statement, 18.309, where the translation prints 'the god of war'"
+  - how: "Pages without a hit and outside these scenes were only searched, not read"
+  - how: "The first and last line of most passages were looked up in the stored Greek of the facing page by counting its verses"
+# full: every hit was read in context; pages without a hit were only searched.
+coverage: full
+unread: ""
+
+passages:
+  - id: b2-478
+    passage: "2.478–479"
+    volume: iliad-1
+    pages: [113]
+    topics: [appearance]
+    says: >-
+      Agamemnon at the head of the army has a waist like that of Ares and a
+      breast like that of Poseidon.
+    quotes:
+      - text: "his waist like unto Ares, and his breast unto Poseidon"
+        page: 113
+    names: [Ares]
+  - id: b2-511
+    passage: "2.511–516"
+    volume: iliad-1
+    pages: [115]
+    topics: [children, consorts]
+    says: >-
+      Ascalaphus and Ialmenus, leaders of the men of Aspledon and Orchomenus,
+      are sons of Ares. Astyoche conceived them in the palace of Actor, son of
+      Azeus, when Ares lay with her in secret in her upper chamber.
+    quotes:
+      - text: "sons of Ares, whom, in the palace of Actor, son of Azeus, Astyoche, the honoured maiden, conceived of mighty Ares"
+        page: 115
+      - text: "for he lay with her in secret"
+        page: 115
+    names: [Ares, mighty Ares, Ascalaphus, Astyoche]
+    note: "The second son is Ialmenus; his name is broken at a line end in the stored text ('Ial-' / 'menus'). Both are called sons of Ares again at 9.82 (scan page 415)."
+  - id: b4-439
+    passage: "4.439–445"
+    volume: iliad-1
+    pages: [211]
+    topics: [siblings, myth, domains]
+    story: trojan-war
+    says: >-
+      Ares urges on the Trojans and Athene the Greeks, with Terror, Rout and
+      Discord. Discord is the sister and comrade of man-slaying Ares: small at
+      first, she then reaches heaven with her head while she walks on earth.
+    quotes:
+      - text: "These were urged on by Ares, and the Greeks by flashing-eyed Athene, and Terror, and Rout, and Discord that rageth incessantly, sister and comrade of man-slaying Ares"
+        page: 211
+    names: [Ares, "man-slaying Ares", Terror, Rout, Discord]
+  - id: b5-29
+    passage: "5.29–37"
+    volume: iliad-1
+    pages: [223]
+    topics: [myth, names]
+    story: wounding-of-ares
+    says: >-
+      Athene takes furious Ares by the hand, calls him bane of mortals and
+      blood-stained stormer of walls, and proposes that they both leave the
+      battle and avoid the wrath of Zeus. She leads him out and seats him on
+      the bank of the Scamander, and the Danaans turn the Trojans to flight.
+    quotes:
+      - text: "Ares, Ares, thou bane of mortals, thou blood-stained stormer of walls"
+        page: 223
+      - text: "So spake she, and led furious Ares forth from the battle"
+        page: 223
+    names: [Ares, furious Ares, bane of mortals, blood-stained stormer of walls]
+    note: "Apollo uses the same words to him at 5.455 (scan page 255)."
+  - id: b5-288
+    passage: "5.288–289"
+    volume: iliad-1
+    pages: [243]
+    topics: [names, domains]
+    says: >-
+      Diomedes says that one of two foes shall fall and glut with his blood
+      Ares, the warrior with a tough shield of hide.
+    quotes:
+      - text: "glutted with his blood Ares, the warrior with tough shield of hide"
+        page: 243
+    names: [Ares, "the warrior with tough shield of hide"]
+    note: "Diomedes speaks to Aeneas and Pandarus. The same phrase stands at 20.78 (scan page 387) and 22.267 (scan page 485)."
+  - id: b5-355
+    passage: "5.355–367"
+    volume: iliad-1
+    pages: [247]
+    topics: [myth, siblings, symbols]
+    story: wounding-of-aphrodite
+    says: >-
+      The wounded goddess finds Ares sitting at the left of the battle, his
+      spear leaning on a cloud and his two swift horses beside him. She calls
+      him dear brother and begs for the horses; he gives them, with their
+      frontlets of gold, and she drives with Iris to Olympus.
+    quotes:
+      - text: "furious Ares abiding on the left of the battle, and upon a cloud was his spear leaning, and at hand were his swift horses twain"
+        page: 247
+      - text: "Dear brother, save me, and give me thy horses, that I may get me to Olympus"
+        page: 247
+      - text: "Ares gave her his horses with frontlets of gold"
+        page: 247
+    names: [Ares, furious Ares]
+    note: "The goddess is Aphrodite, 'Cypris' at 5.330 (scan page 245) and 'fair Aphrodite' at 5.370 (scan page 249)."
+  - id: b5-385
+    passage: "5.385–391"
+    volume: iliad-1
+    pages: [249]
+    topics: [myth, names]
+    story: sons-of-aloeus
+    says: >-
+      Otus and Ephialtes, the sons of Aloeus, once bound Ares and kept him in
+      a brazen jar for thirteen months. He would have perished there, had not
+      their stepmother told Hermes, who stole him out, already worn down by
+      his bonds.
+    quotes:
+      - text: "So suffered Ares, when Otus and mighty Ephialtes, the sons of Aloeus, bound him in cruel bonds, and in a brazen jar he lay bound for thirteen months"
+        page: 249
+      - text: "then would Ares, insatiate of war, have perished"
+        page: 249
+      - text: "he stole forth Ares, that was now sore distressed"
+        page: 249
+    names: [Ares, insatiate of war]
+    note: "Dione tells this to her wounded daughter Aphrodite. The stepmother is Eëriboea; the stored text misreads her name ('EHériboea')."
+  - id: b5-428
+    passage: "5.428–430"
+    volume: iliad-1
+    pages: [253]
+    topics: [domains]
+    says: >-
+      Zeus tells Aphrodite that works of war are not hers; they shall be the
+      business of swift Ares and Athene.
+    quotes:
+      - text: "all these things shall be the business of swift Ares and Athene"
+        page: 253
+    names: [swift Ares]
+    note: "'These things' are the 'works of war' of the same speech."
+  - id: b5-454
+    passage: "5.454–470"
+    volume: iliad-1
+    pages: [255]
+    topics: [myth]
+    story: wounding-of-ares
+    says: >-
+      Phoebus Apollo asks Ares to drive Diomedes out of the battle, since he
+      has wounded Cypris and rushed upon Apollo himself. Ares goes among the
+      Trojans in the likeness of Acamas, leader of the Thracians, and rouses
+      the sons of Priam to save Aeneas.
+    quotes:
+      - text: "wilt thou not now enter into the battle and withdraw this man therefrom, this son of Tydeus"
+        page: 255
+      - text: "baneful Ares entered amid the Trojans’ ranks and urged them on, in the likeness of swift Acamas, leader of the Thracians"
+        page: 255
+    names: [Ares, furious Ares, baneful Ares]
+  - id: b5-506
+    passage: "5.506–511"
+    volume: iliad-1
+    pages: [259]
+    topics: [myth]
+    story: wounding-of-ares
+    says: >-
+      Ares covers the battle with a veil of night to help the Trojans, as
+      Apollo had bidden him when Athene had left the field.
+    quotes:
+      - text: "about the battle furious Ares drew a veil of night to aid the Trojans, ranging everywhere"
+        page: 259
+    names: [furious Ares]
+  - id: b5-592
+    passage: "5.592–606"
+    volume: iliad-1
+    pages: [265]
+    topics: [myth, symbols]
+    story: wounding-of-ares
+    says: >-
+      Ares and the queen Enyo lead the Trojans. He wields a monstrous spear and
+      goes now before Hector, now behind him. Diomedes sees him at Hector's
+      side in the likeness of a mortal and tells the Greeks to give ground.
+    quotes:
+      - text: "Ares led them and the queen Enyo"
+        page: 265
+      - text: "Ares wielded in his hands a monstrous spear, and ranged now in front of Hector and now behind him"
+        page: 265
+      - text: "Ares is by his side in the likeness of a mortal man"
+        page: 265
+    names: [Ares, Enyo]
+  - id: b5-703
+    passage: "5.703–710"
+    volume: iliad-1
+    pages: [273]
+    topics: [myth, names]
+    story: wounding-of-ares
+    says: >-
+      Hector and brazen Ares kill Teuthras, Orestes, Trechus, Oenomaus,
+      Helenus and Oresbius, while the Greeks fall back before them.
+    quotes:
+      - text: "Who then was first to be slain and who last by Hector, Priam’s son, and brazen Ares?"
+        page: 273
+    names: [brazen Ares]
+  - id: b5-757
+    passage: "5.757–766"
+    volume: iliad-1
+    pages: [277]
+    topics: [myth]
+    story: wounding-of-ares
+    says: >-
+      Hera complains to Zeus that Ares has recklessly destroyed many Achaeans;
+      Cypris and Apollo have set on this madman who regards no law. She asks
+      leave to drive him from the battle. Zeus tells her to send Athene, who
+      has always been the one to bring him pain.
+    quotes:
+      - text: "having set on this madman that regardeth not any law"
+        page: 277
+      - text: "rouse against him Athene, driver of the spoil, who has ever been wont above others to bring sore pain upon him"
+        page: 277
+    names: [Ares]
+  - id: b5-829
+    passage: "5.829–834"
+    volume: iliad-1
+    pages: [281]
+    topics: [myth, names]
+    story: wounding-of-ares
+    says: >-
+      Athene bids Diomedes strike Ares without awe. She calls him a full-wrought
+      bane and a renegade: he had told her and Hera that he would fight the
+      Trojans and help the Argives, and now he sides with the Trojans.
+    quotes:
+      - text: "neither have thou awe of furious Ares that raveth here, a full-wrought bane, a renegade"
+        page: 281
+      - text: "made as though he would fight against the Trojans but give aid to the Argives; yet now he consorteth with the Trojans"
+        page: 281
+    names: [Ares, furious Ares, renegade]
+    note: "Zeus too calls him 'thou renegade' (5.889, scan page 285)."
+  - id: b5-842
+    passage: "5.842–863"
+    volume: iliad-1
+    pages: [283]
+    topics: [myth, names]
+    story: wounding-of-ares
+    says: >-
+      Ares is stripping the armour of Periphas, whom he has killed. Athene
+      hides from him under the cap of Hades. He throws his spear at Diomedes,
+      but she turns it aside; then she drives the spear of Diomedes into his
+      lower belly. Ares bellows as loud as nine or ten thousand warriors, and
+      both armies tremble.
+    quotes:
+      - text: "Him was blood-stained Ares stripping"
+        page: 283
+      - text: "drave at Ares with his spear of bronze, and Pallas Athene sped it mightily against his nethermost belly, where he was girded with his taslets"
+        page: 283
+      - text: "Then brazen Ares bellowed loud as nine thousand warriors or ten thousand cry in battle"
+        page: 283
+    names: [Ares, mighty Ares, blood-stained Ares, brazen Ares, "bane of mortals", insatiate of war]
+  - id: b5-864
+    passage: "5.864–887"
+    volume: iliad-1
+    pages: [283, 285]
+    topics: [myth, appearance]
+    story: wounding-of-ares
+    says: >-
+      Ares goes up to heaven amid the clouds, like a black darkness. He sits
+      down by Zeus, shows the immortal blood flowing from the wound and
+      complains, wailing, that Athene set Diomedes on him and that only his
+      swift feet saved him from lying among the dead.
+    quotes:
+      - text: "Even as a black darkness appeareth from the clouds when after heat a blustering wind ariseth"
+        page: 283
+      - text: "brazen Ares appear, as he fared amid the clouds unto broad heaven"
+        page: 285
+      - text: "shewed the immortal blood flowing from the wound"
+        page: 285
+      - text: "Howbeit my swift feet bare me away"
+        page: 285
+    names: [brazen Ares]
+  - id: b5-888
+    passage: "5.888–898"
+    volume: iliad-1
+    pages: [285, 287]
+    topics: [parents, myth, domains]
+    story: wounding-of-ares
+    says: >-
+      Zeus answers Ares angrily: of all the gods on Olympus he is the most
+      hateful to him, for strife, wars and fightings are always dear to him.
+      He has the unbearable spirit of his mother Hera. Yet Zeus will not leave
+      him in pain, since he is his own offspring; born of any other god, he
+      would long have been cast lower than the sons of heaven.
+    quotes:
+      - text: "Most hateful to me art thou of all gods that hold Olympus, for ever is strife dear to thee and wars and fightings"
+        page: 285
+      - text: "Thou hast the unbearable, unyielding spirit of thy mother, even of Hera"
+        page: 285
+      - text: "for thou art mine offspring, and it was to me that thy mother bare thee"
+        page: 287
+    names: [renegade, Hera, Zeus]
+    note: "Zeus speaks to Ares, who is named at 5.867 (scan page 285) and 5.904 (scan page 287)."
+  - id: b5-899
+    passage: "5.899–909"
+    volume: iliad-1
+    pages: [287]
+    topics: [myth]
+    story: wounding-of-ares
+    says: >-
+      Zeus has Paeëon heal Ares, which goes as fast as fig juice curdles milk.
+      Hebe bathes and clothes him, and he sits down by Zeus, exulting in his
+      glory. Hera and Athene return, having stopped his man-slaying.
+    quotes:
+      - text: "even so swiftly healed he furious Ares. And Hebe bathed him, and clad him in beautiful raiment"
+        page: 287
+      - text: "when they had made Ares, the bane of mortals, to cease from his man-slaying"
+        page: 287
+    names: [Ares, furious Ares, "bane of mortals"]
+    note: "The healer is printed 'Paeéon' here."
+  - id: b6-203
+    passage: "6.203–204"
+    volume: iliad-1
+    pages: [303]
+    topics: [other]
+    says: >-
+      Ares, insatiate of battle, killed Isander, son of Bellerophon, as he
+      fought against the Solymi.
+    quotes:
+      - text: "Isander his son was slain by Ares, insatiate of battle, as he fought against the glorious Solymi"
+        page: 303
+    names: [Ares, insatiate of battle]
+    note: "Glaucus tells the story of his family to Diomedes. 'His' is Bellerophon's (named at 6.196, same page). The words may mean no more than death in battle."
+  - id: b7-146
+    passage: "7.146–147"
+    volume: iliad-1
+    pages: [339]
+    topics: [other]
+    says: >-
+      Brazen Ares had given a suit of armour to Areithous, the mace-man;
+      Lycurgus took it from him when he had killed him.
+    quotes:
+      - text: "Lycurgus despoiled him of the armour that brazen Ares had given him"
+        page: 339
+    names: [brazen Ares]
+    note: "Nestor tells it. 'Him' is king Areithous (7.137–138, same page). This Lycurgus is a warrior of Nestor's tale; the lines do not connect him with the Lycurgus who attacked Dionysus (6.130)."
+  - id: b7-208
+    passage: "7.208–210"
+    volume: iliad-1
+    pages: [343]
+    topics: [appearance]
+    says: >-
+      Aias goes out to fight as huge Ares goes into battle among warriors whom
+      Zeus has brought together.
+    quotes:
+      - text: "as huge Ares goeth forth when he enters into battle amid warriors"
+        page: 343
+    names: [huge Ares]
+  - id: b8-348
+    passage: "8.348–349"
+    volume: iliad-1
+    pages: [391]
+    topics: [appearance]
+    says: >-
+      Hector's eyes in battle are like the eyes of the Gorgon or of Ares.
+    quotes:
+      - text: "his eyes were as the eyes of the Gorgon or of Ares, bane of mortals"
+        page: 391
+    names: [Ares, bane of mortals]
+  - id: b13-295
+    passage: "13.295–303"
+    volume: iliad-2
+    pages: [35]
+    topics: [children, other]
+    says: >-
+      Meriones, "the peer of swift Ares", and Idomeneus go to battle like Ares
+      and Rout, his son, who puts even the staunchest warrior to flight. The
+      two gods go out from Thrace against the Ephyri or the Phlegyes, and give
+      glory to one side only.
+    quotes:
+      - text: "Ares, the bane of mortals, goeth forth to war, and with him followeth Rout, his son, valiant alike and fearless"
+        page: 35
+      - text: "these twain arm themselves and go forth from Thrace to join the Ephyri or the great-hearted Phlegyes"
+        page: 35
+      - text: "they hearken not to both sides, but give glory to one or the other"
+        page: 35
+    names: [Ares, swift Ares, "the bane of mortals", Rout]
+    note: "At 4.440 (scan page 211) and 15.119 (scan page 125) Rout stands beside Terror; Terror is not called a son of Ares in this poem."
+  - id: b13-518
+    passage: "13.518–525"
+    volume: iliad-2
+    pages: [51]
+    topics: [children, names, myth]
+    story: plan-of-zeus
+    says: >-
+      Deiphobus kills Ascalaphus, son of Enyalius, with his spear. Loud-voiced
+      Ares does not know that his son has fallen: by the will of Zeus he sits
+      on the peak of Olympus under golden clouds, with the other gods who are
+      kept from the war.
+    quotes:
+      - text: "smote with his spear Ascalaphus, son of Enyalius"
+        page: 51
+      - text: "loud-voiced dread Ares wist not at all that his son had fallen in the mighty conflict"
+        page: 51
+      - text: "sat on the topmost peak of Olympus beneath the golden clouds, constrained by the will of Zeus"
+        page: 51
+    names: [Ares, Enyalius, Ascalaphus]
+    note: "The lines use both names, Enyalius and Ares, for the father of Ascalaphus."
+  - id: b13-567
+    passage: "13.567–569"
+    volume: iliad-2
+    pages: [55]
+    topics: [domains]
+    says: >-
+      A wound between the private parts and the navel is where Ares is most
+      cruel to mortals.
+    quotes:
+      - text: "where most of all Ares is cruel to wretched mortals"
+        page: 55
+    names: [Ares]
+  - id: b15-110
+    passage: "15.110–120"
+    volume: iliad-2
+    pages: [125]
+    topics: [myth, children]
+    story: plan-of-zeus
+    says: >-
+      Hera tells the gods that Ascalaphus, dearest of men to Ares, is dead.
+      Ares strikes his thighs, wails, and wants to avenge his son at the ships
+      even if the bolt of Zeus strikes him down. He bids Terror and Rout yoke
+      his horses and puts on his gleaming armour.
+    quotes:
+      - text: "seeing that his son, dearest of men to him, hath perished in battle, even Ascalaphus, whom mighty Ares declareth to be his own"
+        page: 125
+      - text: "if I go to the ships of the Achacans and avenge the slaying of my son, even though it be my fate to be smitten with the bolt of Zeus"
+        page: 125
+      - text: "So spake he and bade Terror and Rout yoke his horses, and himself did on his gleaming armour"
+        page: 125
+    names: [Ares, mighty Ares, Ascalaphus, Terror, Rout]
+    note: "'Achacans' is the stored reading of 'Achaeans'."
+  - id: b15-121
+    passage: "15.121–142"
+    volume: iliad-2
+    pages: [125, 127]
+    topics: [myth, symbols]
+    story: plan-of-zeus
+    says: >-
+      Athene, afraid for all the gods, takes the helmet from the head of Ares,
+      the shield from his shoulders and the bronze spear from his hand. She
+      calls him a madman, warns him of the anger of Zeus and seats him on his
+      throne again.
+    quotes:
+      - text: "taken the helm from the head of Ares and the shield from his shoulders"
+        page: 125
+      - text: "Thou madman, distraught of wit, thou art beside thyself!"
+        page: 125
+      - text: "made furious Ares to sit down upon his throne"
+        page: 127
+    names: [Ares, furious Ares]
+  - id: b17-210
+    passage: "17.210–212"
+    volume: iliad-2
+    pages: [257]
+    topics: [names, domains]
+    says: >-
+      As Hector puts on the armour of Achilles, Ares, the dread Enyalius,
+      enters into him, and his limbs are filled with valour and might.
+    quotes:
+      - text: "there entered into him Ares, the dread Enyalius, and his limbs were filled within with valour and with might"
+        page: 257
+    names: [Ares, the dread Enyalius]
+    note: "'Him' is Hector ('upon Hector’s body he made the armour to fit', same lines)."
+  - id: b18-309
+    passage: "18.309"
+    volume: iliad-2
+    pages: [321]
+    original:
+      passage: "18.309"
+      pages: [320]
+    topics: [domains]
+    says: >-
+      Hector says that the god of war is alike to all and slays the one who
+      would slay.
+    quotes:
+      - text: "Alike to all is the god of war, and lo, he slayeth him that would slay"
+        page: 321
+    names: [the god of war]
+    note: "The English does not print the god's name. The Greek of the facing page has Enyalius, damaged in the stored text; 17.210–211 prints 'Ares, the dread Enyalius'."
+  - id: b18-516
+    passage: "18.516–519"
+    volume: iliad-2
+    pages: [337]
+    topics: [appearance]
+    says: >-
+      On the shield of Achilles Ares and Pallas Athene lead out an army. Both
+      are of gold, in golden clothes, fair and tall in their armour, and the
+      people at their feet are smaller.
+    quotes:
+      - text: "led of Ares and Pallas Athene, both fashioned in gold, and of gold was the raiment wherewith they were clad"
+        page: 337
+      - text: "Goodly were they and tall in their harness, as beseemeth gods"
+        page: 337
+    names: [Ares]
+    note: "A picture on the shield that Hephaestus makes, not a scene of the war at Troy."
+  - id: b20-38
+    passage: "20.38–40"
+    volume: iliad-2
+    pages: [383]
+    topics: [myth, appearance]
+    story: battle-of-the-gods
+    says: >-
+      When Zeus lets the gods join the war, Ares of the flashing helm goes to
+      the Trojans, with Phoebus, Artemis, Leto, Xanthus and Aphrodite.
+    quotes:
+      - text: "unto the Trojans went Ares, of the flashing helm"
+        page: 383
+    names: ["Ares, of the flashing helm"]
+  - id: b20-51
+    passage: "20.51–53"
+    volume: iliad-2
+    pages: [385]
+    topics: [myth, appearance]
+    story: battle-of-the-gods
+    says: >-
+      Against Athene Ares shouts, dread as a dark whirlwind, urging on the
+      Trojans now from the citadel, now by the shore of Simois.
+    quotes:
+      - text: "over against her shouted Ares, dread as a dark whirlwind, calling with shrill tones to the Trojans from the topmost citadel"
+        page: 385
+    names: [Ares]
+  - id: b20-69
+    passage: "20.69"
+    volume: iliad-2
+    pages: [385]
+    topics: [myth, names]
+    story: battle-of-the-gods
+    says: >-
+      When the gods are matched against one another, Athene stands against
+      Enyalius.
+    quotes:
+      - text: "against Enyalius the goddess, flashing-eyed Athene"
+        page: 385
+    names: [Enyalius]
+  - id: b21-391
+    passage: "21.391–414"
+    volume: iliad-2
+    pages: [447, 449]
+    topics: [myth, names]
+    story: battle-of-the-gods
+    says: >-
+      Ares, piercer of shields, begins the fight of the gods. He reproaches
+      Athene for the wound that Diomedes gave him and strikes her aegis with
+      his spear. She hits him on the neck with a great stone; he falls and
+      covers seven roods. She laughs that she is mightier, and that his mother
+      is angry because he left the Achaeans to help the Trojans.
+    quotes:
+      - text: "Ares, piercer of shields, began the fray, and first leapt upon Athene, brazen spear in hand"
+        page: 447
+      - text: "she smote furious Ares on the neck, and loosed his limbs. Over seven roods he stretched in"
+        page: 447
+      - text: "his fall, and befouled his hair with dust, and about him his armour clanged"
+        page: 449
+      - text: "for that thou hast deserted’ the Achaeans and bearest aid to the overweening Trojans"
+        page: 449
+    names: [Ares, "piercer of shields", blood-stained Ares, furious Ares]
+    note: "The apostrophe after 'deserted' is a stray sign of the stored text."
+  - id: b21-415
+    passage: "21.415–426"
+    volume: iliad-2
+    pages: [449]
+    topics: [myth]
+    story: battle-of-the-gods
+    says: >-
+      Aphrodite takes the moaning Ares by the hand to lead him away. Sent by
+      Hera, Athene strikes her on the breast, and both lie on the ground.
+    quotes:
+      - text: "Aphrodite, took by the hand, and sought to lead away, as he uttered many a moan"
+        page: 449
+      - text: "So the twain lay upon the bounteous earth"
+        page: 449
+    names: [Ares, "the bane of mortals"]
+    note: "The poem gives Aphrodite no other tie to Ares than 'dear brother' (5.359, scan page 247) and this help."
+  - id: b24-260
+    passage: "24.260"
+    volume: iliad-2
+    pages: [591]
+    topics: [domains]
+    says: >-
+      Priam says that Ares has slain all his best sons.
+    quotes:
+      - text: "all them hath Ares slain"
+        page: 591
+    names: [Ares]
+    note: "An example of the name standing for death in war: Hector, one of these sons, was killed by Achilles. The same at 24.498 (scan page 609): 'furious Ares hath loosed the knees'."
+
+silent:
+  - topic: birth
+    how: "Zeus and Hera are his parents (5.888–898); no hit tells of his birth or childhood."
+  - topic: worship
+    how: "No hit names a temple, a priest, a sacrifice or a prayer to him; armies and heroes only bear his name in epithets."
+  - topic: festivals
+    how: "No hit names a festival."
+  - topic: variant
+    how: "No two passages read disagree about Ares."

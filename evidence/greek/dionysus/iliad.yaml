@@ -1,0 +1,80 @@
+god: greek/dionysus
+source: iliad
+harvested: 2026-12-24
+
+search:
+  - how: "node tools/sources/find.ts greek/dionysus --source iliad --content text --count: 3 hits, all read with their whole page. They are the three places that the index of the edition lists"
+  - how: "A search of the English pages for 'Bacch', 'Maenad', 'wine-god', 'Semele', 'Lycurgus' and 'Ariadne' found no further statement about Dionysus. Ariadne is named at 18.592 (scan page 343) with Daedalus, without him"
+  - how: "Pages without a hit were only searched, not read"
+# full: every hit was read in context; pages without a hit were only searched.
+coverage: full
+unread: ""
+
+passages:
+  - id: b6-130
+    passage: "6.130–137"
+    volume: iliad-1
+    pages: [297, 299]
+    topics: [myth, names, symbols]
+    story: lycurgus
+    says: >-
+      Lycurgus, son of Dryas, drove the nursing mothers of mad Dionysus down
+      over the sacred mount of Nysa. Struck with an ox-goad, they dropped their
+      wands. Dionysus fled in terror and plunged into the sea, where Thetis took
+      him into her bosom.
+    quotes:
+      - text: "he that on a time drave down over the sacred mount of Nysa the nursing mothers of mad Dionysus"
+        page: 297
+      - text: "let fall to the ground their wands, smitten with an ox-goad by man-slaying Lycurgus"
+        page: 299
+      - text: "But Dionysus fled, and plunged beneath the wave of the sea, and Thetis received him in her bosom, filled with dread"
+        page: 299
+    names: [Dionysus, mad Dionysus]
+    note: "Diomedes tells it to Glaucus as a warning not to fight the gods. The wands are carried by the nurses, not by the god."
+  - id: b6-138
+    passage: "6.138–140"
+    volume: iliad-1
+    pages: [299]
+    topics: [myth]
+    story: lycurgus
+    says: >-
+      The gods grew angry with Lycurgus. The son of Cronos made him blind, and he
+      did not live long, hated by all the immortals.
+    quotes:
+      - text: "the son of Cronos made him blind; and he lived not for long, seeing that he was hated of all the immortal gods"
+        page: 299
+    names: []
+    note: "The son of Cronos is Zeus. Dionysus himself does not punish Lycurgus here."
+  - id: b14-323
+    passage: "14.323–325"
+    volume: iliad-2
+    pages: [101]
+    topics: [parents, names, domains]
+    says: >-
+      Zeus counts Semele among the women he has loved; she bore Dionysus, the
+      joy of mortals.
+    quotes:
+      - text: "nor of Semele, nor of Alemene in Thebes"
+        page: 101
+      - text: "Semele bare Dionysus, the joy of mortals"
+        page: 101
+    names: [Dionysus, the joy of mortals, Semele]
+    note: "Zeus speaks to Hera. The lines name Thebes with Alcmene ('Alemene' in the stored text). A footnote of the edition says that lines 317–327 were rejected by Aristophanes and Aristarchus (Greek page, scan page 100)."
+
+silent:
+  - topic: birth
+    how: "Semele bore him to Zeus (14.323–325) and he has nurses (6.132); no hit tells how he was born."
+  - topic: siblings
+    how: "No hit calls anyone his brother or sister."
+  - topic: consorts
+    how: "No hit names one; Ariadne stands at 18.592 without him."
+  - topic: children
+    how: "No hit names a child of Dionysus."
+  - topic: worship
+    how: "No hit names a rite, a temple or a sacrifice; the nurses with their wands are the only followers."
+  - topic: festivals
+    how: "No hit names a festival."
+  - topic: appearance
+    how: "No hit describes his looks; he is only called mad."
+  - topic: variant
+    how: "The two places do not disagree with each other."

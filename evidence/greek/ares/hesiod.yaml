@@ -1,0 +1,100 @@
+god: greek/ares
+source: hesiod
+harvested: 2026-12-24
+
+search:
+  - how: "node tools/sources/find.ts greek/ares --source hesiod --content text: 4 hits, all read in context"
+  - how: "Both poems read whole in the English (Theogony, hesiod-hymns, odd scan pages 135–211; Works and Days, 59–121), once for Ares, Aphrodite, Hephaestus and Dionysus together"
+  - how: "The other pieces printed under Hesiod's name (Catalogues of Women, Shield of Heracles and the rest, scan pages 122–133 and 210–339) have no address scheme and were neither read nor harvested; the introduction and the index belong to edition-notes"
+  - how: "Line numbers: read off the Greek on the page images of scan pages 202, 204 and 206; in the Works and Days set by the order of the sentences within the page"
+coverage: full
+unread: ""
+
+passages:
+  - id: th1
+    work: theogony
+    passage: "921–923"
+    volume: hesiod-hymns
+    pages: [203]
+    topics: [parents, siblings]
+    says: >-
+      Zeus makes Hera his wife last of all; joined in love with the king of gods
+      and men, she brings forth Hebe, Ares and Hileithyia.
+    quotes:
+      - text: "Lastly, he made Hera his blooming wife: and she was joined in love with the king of gods and men, and brought forth Hebe and Ares and Hileithyia"
+        page: 203
+    names: [Hera, the king of gods and men, Hebe, Ares, Hileithyia]
+    note: >-
+      "He" is Zeus: "Leto was joined in love with Zeus who holds the aegis"
+      stands in the sentence before (918–920, scan page 201), and "But Zeus
+      himself" in the one after.
+
+  - id: th2
+    work: theogony
+    passage: "927–929"
+    volume: hesiod-hymns
+    pages: [203]
+    topics: [siblings]
+    says: >-
+      Hera, the mother of Ares, also bears Hephaestus, without union with Zeus.
+    quotes:
+      - text: "But Hera without union with Zeus—for she was very angry and quarrelled with her mate—bare famous Hephaestus"
+        page: 203
+    names: [Hera, Zeus, Hephaestus]
+    note: >-
+      The lines do not name Ares; Hera bears him a few lines before (922, same
+      page). By this account Hephaestus is his brother by the mother only.
+
+  - id: th3
+    work: theogony
+    passage: "933–937"
+    volume: hesiod-hymns
+    pages: [205]
+    topics: [consorts, children, domains, names]
+    says: >-
+      Cytherea bears to Ares, "the shield-piercer", Panic and Fear, terrible
+      gods who with the help of Ares, "sacker of towns", drive the close ranks
+      of men in disorder in war; and Harmonia, whom Cadmus made his wife.
+    quotes:
+      - text: "Also Cytherea bare to Ares the shield-piercer Panic and Fear, terrible gods who drive in disorder the close ranks of men in numbing war, with the help of Ares, sacker of towns; and Harmonia whom high-spirited Cadmus made his wife"
+        page: 205
+    names: [Cytherea, Ares the shield-piercer, "Ares, sacker of towns", Panic, Fear, Harmonia, Cadmus]
+    note: >-
+      Cytherea is Aphrodite: the poem explains the name at 195–198 (scan page
+      149). The passage does not call her his wife.
+
+  - id: wd1
+    work: works-and-days
+    passage: "143–146"
+    volume: hesiod-hymns
+    pages: [69]
+    topics: [domains]
+    says: >-
+      The third generation of men, the brazen race that Zeus made, was terrible
+      and strong; they loved "the lamentable works of Ares" and deeds of
+      violence.
+    quotes:
+      - text: "the lamentable works of Ares and deeds of violence"
+        page: 69
+      - text: "third generation of mortal men, a brazen race"
+        page: 69
+    names: [Ares, Zeus the Father]
+    note: >-
+      The works of Ares are war and fighting: the race "were destroyed by their
+      own hands" (152, same page).
+
+silent:
+  - topic: symbols
+    how: "Neither poem gives him an animal, a plant or an object; \"shield-piercer\" is the nearest."
+  - topic: birth
+    how: "Only the parents are named; nothing on birth or childhood."
+  - topic: myth
+    how: "Ares acts in no story of the two poems."
+  - topic: worship
+    how: "Nothing in the two poems."
+  - topic: festivals
+    how: "Nothing in the two poems."
+  - topic: appearance
+    how: "Nothing in the two poems."
+  - topic: variant
+    how: "The two poems do not disagree with each other about him."

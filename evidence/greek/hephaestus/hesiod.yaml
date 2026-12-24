@@ -1,0 +1,220 @@
+god: greek/hephaestus
+source: hesiod
+harvested: 2026-12-24
+
+search:
+  - how: "node tools/sources/find.ts greek/hephaestus --source hesiod --content text: 9 hits, all read in context"
+  - how: "Both poems read whole in the English (Theogony, hesiod-hymns, odd scan pages 135–211; Works and Days, 59–121), once for Ares, Aphrodite, Hephaestus and Dionysus together"
+  - how: "The other pieces printed under Hesiod's name (Catalogues of Women, Shield of Heracles and the rest, scan pages 122–133 and 210–339) have no address scheme and were neither read nor harvested; the introduction and the index belong to edition-notes"
+  - how: "Line numbers: read off the Greek on the page images of scan pages 202 and 204; elsewhere set by the order of the sentences within the page"
+coverage: full
+unread: ""
+
+passages:
+  - id: th1
+    work: theogony
+    passage: "570–572"
+    volume: hesiod-hymns
+    pages: [177]
+    topics: [myth, names]
+    story: pandora
+    says: >-
+      As the price of the fire that Prometheus stole, Zeus makes an evil thing
+      for men: "the very famous Limping God" forms of earth the likeness of a
+      shy maiden, as the son of Cronos willed.
+    quotes:
+      - text: "Forthwith he made an evil thing for men as the price of fire; for the very famous Limping God formed of earth the likeness of a shy maiden as the son of Cronos willed"
+        page: 177
+    names: [the very famous Limping God, the son of Cronos]
+    note: >-
+      The lines print only the by-name. "Hephaestus, the famous Lame One" stands
+      at 945 (scan page 205), and the Works and Days, 60–71, tell the same of
+      "famous Hephaestus" and "the famous Lame God". The maiden has no name in
+      the Theogony; the Works and Days, 80–82, call her Pandora.
+
+  - id: th2
+    work: theogony
+    passage: "578–584"
+    volume: hesiod-hymns
+    pages: [177]
+    topics: [myth, domains, parents, variant]
+    story: pandora
+    says: >-
+      Athene puts on the maiden's head a crown of gold which the Limping God
+      made with his own hands "as a favour to Zeus his father". On it was much
+      curious work: he put on it most of the creatures that land and sea rear
+      up, like living beings with voices.
+    quotes:
+      - text: "a crown of gold which the very famous Limping God made himself and worked with his own hands as a favour to Zeus his father"
+        page: 177
+      - text: "for of the many creatures which the land and sea rear up, he put most upon it, wonderful things, like living beings with voices"
+        page: 177
+    names: [the very famous Limping God, Zeus]
+    note: >-
+      "Zeus his father" disagrees with 927–929 and 929a–929d of the same poem
+      (scan page 203), where Hera bears Hephaestus without union with Zeus.
+      "She" who puts on the crown is Pallas Athene (576, same page).
+
+  - id: th3
+    work: theogony
+    passage: "861–867"
+    volume: hesiod-hymns
+    pages: [197, 199]
+    topics: [domains]
+    says: >-
+      In a comparison: the earth scorched by Typhoeus melts like tin in
+      crucibles, or like iron, the hardest of all things, softened by glowing
+      fire in mountain glens, which "melts in the divine earth through the
+      strength of Hephaestus".
+    quotes:
+      - text: "or as iron, which is hardest of all things"
+        page: 197
+      - text: "melts in the divine earth through the strength of Hephaestus"
+        page: 199
+    names: [Hephaestus]
+    note: >-
+      The strength of Hephaestus is the fire that melts the iron. The editor's
+      footnote on scan page 199 calls him "The fire god"; that is not Hesiod's.
+
+  - id: th4
+    work: theogony
+    passage: "907–911"
+    volume: hesiod-hymns
+    pages: [201]
+    topics: [other]
+    says: >-
+      The parents of his wife: Eurynome, the daughter of Ocean, bears to Zeus
+      the three Charites (Graces), Aglaea, Euphrosyne and Thaleia.
+    quotes:
+      - text: "And Eurynome, the daughter of Ocean, beautiful in form, bare him three fair-cheeked Charites (Graces), Aglaea, and Euphrosyne"
+        page: 201
+    names: [Eurynome, Ocean, Charites, Graces, Aglaea, Euphrosyne, Thaleia]
+    note: >-
+      The lines do not name Hephaestus; he marries Aglaea at 945–946 (scan page
+      205). "Him" is Zeus, "wise Zeus" in the sentence before.
+
+  - id: th5
+    work: theogony
+    passage: "927–929"
+    volume: hesiod-hymns
+    pages: [203]
+    topics: [parents, birth, domains, myth, variant]
+    story: birth-of-hephaestus
+    says: >-
+      Hera, without union with Zeus, for she was very angry and quarrelled with
+      her mate, bears "famous Hephaestus", who is skilled in crafts more than
+      all the sons of Heaven.
+    quotes:
+      - text: "But Hera without union with Zeus—for she was very angry and quarrelled with her mate—bare famous Hephaestus, who is skilled in crafts more than all the sons of Heaven"
+        page: 203
+    names: [Hera, Zeus, famous Hephaestus]
+    note: >-
+      He is born just after Zeus has given birth to Athena from his own head
+      (924–926, same page). Disagrees with 579–580 of the same poem ("Zeus his
+      father", scan page 177); Apollodorus, Library 1.3.5, reports that
+      according to Homer he was a child of Hera by Zeus.
+
+  - id: th6
+    work: theogony
+    passage: "929a–929d"
+    volume: hesiod-hymns
+    pages: [203]
+    topics: [parents, birth, domains, myth]
+    story: birth-of-hephaestus
+    says: >-
+      A second account: Hera is very angry and quarrels with her mate, and
+      because of this strife bears without union with Zeus a glorious son,
+      Hephaestus, who excels all the sons of Heaven in crafts.
+    quotes:
+      - text: "And because of this strife she bare without union with Zeus who holds the aegis a glorious son, Hephaestus, who excelled all the sons of Heaven in crafts"
+        page: 203
+    names: [Hera, Zeus who holds the aegis, Hephaestus]
+    note: >-
+      The same as 927–929 in other words, printed by the editor as lines
+      929a–929t. The lines were counted on the Greek of scan page 202 (929a is
+      printed there).
+
+  - id: th7
+    work: theogony
+    passage: "921–923"
+    volume: hesiod-hymns
+    pages: [203]
+    topics: [siblings]
+    says: >-
+      Hera, the mother of Hephaestus, brings forth to the king of gods and men
+      Hebe, Ares and Hileithyia.
+    quotes:
+      - text: "and brought forth Hebe and Ares and Hileithyia"
+        page: 203
+    names: [Hera, the king of gods and men, Hebe, Ares, Hileithyia]
+    note: >-
+      The lines do not name Hephaestus; Hera bears him at 927 (same page). By
+      that account the three are his brother and sisters by the mother.
+
+  - id: th8
+    work: theogony
+    passage: "945–946"
+    volume: hesiod-hymns
+    pages: [205]
+    topics: [consorts, names, variant]
+    says: >-
+      Hephaestus, "the famous Lame One", makes Aglaea, the youngest of the
+      Graces, his wife.
+    quotes:
+      - text: "And Hephaestus, the famous Lame One, made Aglaea, youngest of the Graces, his buxom wife"
+        page: 205
+    names: ["Hephaestus, the famous Lame One", Aglaea, Graces]
+    note: >-
+      Differs from Apollodorus, Library 3.14.6, where Hephaestus is "forsaken by
+      Aphrodite". The two poems do not join him with Aphrodite; she bears
+      children to Ares (933–937, same page).
+
+  - id: wd1
+    work: works-and-days
+    passage: "59–63"
+    volume: hesiod-hymns
+    pages: [63]
+    topics: [myth]
+    story: pandora
+    says: >-
+      Zeus laughs aloud and bids "famous Hephaestus" make haste to mix earth
+      with water, put in it the voice and strength of human kind, and fashion a
+      sweet, lovely maiden-shape, like the immortal goddesses in face.
+    quotes:
+      - text: "And he bade famous Hephaestus make haste and mix earth with water and to put in it the voice and strength of human kind, and fashion a sweet, lovely maiden-shape, like to the immortal goddesses in face"
+        page: 63
+    names: [the father of men and gods, famous Hephaestus]
+    note: >-
+      "He" is Zeus, "the father of men and gods", angry because Prometheus had
+      stolen fire.
+
+  - id: wd2
+    work: works-and-days
+    passage: "69–71"
+    volume: hesiod-hymns
+    pages: [63]
+    topics: [myth, names]
+    story: pandora
+    says: >-
+      The gods obey Zeus, and at once "the famous Lame God" moulds clay in the
+      likeness of a modest maid.
+    quotes:
+      - text: "Forthwith the famous Lame God moulded clay in the likeness of a modest maid"
+        page: 63
+    names: [the famous Lame God, "the lord Zeus the son of Cronos"]
+    note: >-
+      The by-name stands alone; ten lines before, Zeus gave this order to
+      "famous Hephaestus" (60, same page). In 80–82 (scan page 65) the woman is
+      called Pandora.
+
+silent:
+  - topic: symbols
+    how: "Neither poem gives him a tool, an animal or a plant."
+  - topic: children
+    how: "Nothing in the two poems."
+  - topic: worship
+    how: "Nothing in the two poems."
+  - topic: festivals
+    how: "Nothing in the two poems."
+  - topic: appearance
+    how: "Nothing beyond the by-names Lame God, Limping God and Lame One; the poems do not say how he became lame."

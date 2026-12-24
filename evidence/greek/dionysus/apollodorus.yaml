@@ -1,0 +1,544 @@
+god: greek/dionysus
+source: apollodorus
+harvested: 2026-12-24
+
+search:
+  - how: "node tools/sources/find.ts greek/dionysus --source apollodorus --content text: 72 hits (3 flagged); every hit that stands in Apollodorus's own text in Frazer's English (the upper part of the odd scan pages: apollodorus-1, 67–469; apollodorus-2, 15–319) was read in context. The rest, the three flagged ones among them, stand in Frazer's footnotes or on the Greek pages; the footnotes are not harvested here"
+  - how: "Library 3.4.2–3.5.3, the birth and the travels of Dionysus, was read whole (apollodorus-1, scan pages 383–399)"
+  - how: "The English was cut free of the footnotes by line length and read once for Ares, Aphrodite, Hephaestus and Dionysus together: every page with one of the four names or with a word of their stories (Semele, Ariadne, Naxos, vine, wine, Bacchic, satyr, Silenus, Maenad, mad, frenzy, Lycurgus, Pentheus, Icarius, Staphylus, Oenopion, Thoas and others), 143 of the 354 pages. The other pages were only searched"
+  - how: "Sections were placed from the range in the head of each English page and by the margin of the Greek page; looked at as images: apollodorus-1, 96, 124, 126, 128, 164, 396; apollodorus-2, 96, 148, 172, 218"
+coverage: full
+unread: ""
+
+passages:
+  - id: a1
+    work: library
+    passage: "1.3.2"
+    volume: apollodorus-1
+    pages: [83]
+    topics: [worship]
+    says: >-
+      Orpheus invents the mysteries of Dionysus; torn in pieces by the Maenads,
+      he is buried in Pieria.
+    quotes:
+      - text: "Orpheus also invented the mysteries of Dionysus"
+        page: 83
+      - text: "having been torn in pieces by the Maenads"
+        page: 83
+    names: [Orpheus, Dionysus, Maenads, Pieria]
+
+  - id: a2
+    work: library
+    passage: "1.6.2"
+    volume: apollodorus-1
+    pages: [109]
+    topics: [myth, symbols]
+    story: gigantomachy
+    says: >-
+      In the battle with the giants Dionysus kills Eurytus with a thyrsus.
+    quotes:
+      - text: "Eurytus was killed by Dionysus with a thyrsus"
+        page: 109
+    names: [Eurytus, Dionysus]
+
+  - id: a3
+    work: library
+    passage: "1.8.1"
+    volume: apollodorus-1
+    pages: [127, 129]
+    topics: [domains, symbols]
+    says: >-
+      Oeneus, king of Calydon, is the first who receives a vine-plant from
+      Dionysus.
+    quotes:
+      - text: "Reigning over Calydon, Oeneus was the"
+        page: 127
+      - text: "first who received a vine-plant from Dionysus"
+        page: 129
+    names: [Oeneus, Calydon, Dionysus]
+    note: >-
+      In Attica it is Icarius who receives a branch of a vine from him (3.14.7,
+      apollodorus-2, scan page 109).
+
+  - id: a4
+    work: library
+    passage: "1.8.1"
+    volume: apollodorus-1
+    pages: [129]
+    topics: [consorts, children, variant]
+    says: >-
+      Deianira, daughter of Oeneus and Althaea, is said to have been begotten on
+      Althaea by Dionysus.
+    quotes:
+      - text: "who is said to have been begotten on Althaea by Dionysus"
+        page: 129
+    names: [Deianira, Althaea, Oeneus, Dionysus]
+    note: >-
+      Two fathers in the same passage; elsewhere she is "daughter of Oeneus"
+      (2.7.5, scan page 323).
+
+  - id: a5
+    work: library
+    passage: "1.9.12"
+    volume: apollodorus-1
+    pages: [157]
+    topics: [myth, variant]
+    story: daughters-of-proetus
+    says: >-
+      When Dionysus drove the women of Argos mad, Melampus healed them on
+      condition of receiving part of the kingdom.
+    quotes:
+      - text: "but when Dionysus drove the women of Argos mad, he healed them on condition of receiving part of the kingdom"
+        page: 157
+    names: [Dionysus, Argos, Melampus]
+    note: >-
+      "He" who heals is Melampus. Compare 2.2.2 (a7), where it is the daughters
+      of Proetus who go mad, and 3.5.2 (a18), where the women of Argos devour
+      their infants and no healer is named.
+
+  - id: a6
+    work: library
+    passage: "1.9.16"
+    volume: apollodorus-1
+    pages: [163]
+    topics: [children]
+    says: >-
+      Phanus and Staphylus, sons of Dionysus, sail in the Argo.
+    quotes:
+      - text: "Phanus and Staphylus, sons of Dionysus"
+        page: 163
+    names: [Phanus, Staphylus, Dionysus]
+    note: >-
+      The mother is not named. Epitome 1.9 names a Staphylus among the sons of
+      Dionysus by Ariadne, but no Phanus.
+
+  - id: a7
+    work: library
+    passage: "2.2.2"
+    volume: apollodorus-1
+    pages: [213]
+    topics: [myth, worship, variant]
+    story: daughters-of-proetus
+    says: >-
+      The daughters of Proetus, Lysippe, Iphinoe and Iphianassa, go mad and roam
+      over the Argive land: according to Hesiod because they would not accept
+      the rites of Dionysus, according to Acusilaus because they disparaged the
+      wooden image of Hera.
+    quotes:
+      - text: "according to Hesiod, because they would not accept the rites of Dionysus, but according to Acusilaus, because they disparaged the wooden image of Hera"
+        page: 213
+    names: [Proetus, Lysippe, Iphinoe, Iphianassa, Hesiod, Dionysus, Acusilaus, Hera]
+    note: >-
+      The passage itself gives two causes. The words of Hesiod that are meant
+      are not in the two poems that the source hesiod covers.
+
+  - id: a8
+    work: library
+    passage: "3.4.3"
+    volume: apollodorus-1
+    pages: [383, 385]
+    topics: [parents, myth, birth]
+    story: birth-of-dionysus
+    says: >-
+      Zeus loves Semele, daughter of Cadmus, and beds with her unknown to Hera.
+      He has agreed to do whatever she asks, and she, deceived by Hera, asks him
+      to come to her as he came when he was wooing Hera.
+    quotes:
+      - text: "Zeus loved Semele and bedded with her unknown to"
+        page: 383
+      - text: "deceived by Hera she asked that he would come to her as he came when he was wooing Hera"
+        page: 385
+    names: [Zeus, Semele, Hera]
+    note: >-
+      Semele is a daughter of Cadmus and Harmonia (3.4.2, scan page 383).
+
+  - id: a9
+    work: library
+    passage: "3.4.3"
+    volume: apollodorus-1
+    pages: [385]
+    topics: [myth, birth]
+    story: birth-of-dionysus
+    says: >-
+      Zeus comes to her bridal chamber in a chariot, with lightnings and
+      thunderings, and launches a thunderbolt. Semele expires of fright; Zeus
+      snatches the sixth-month abortive child from the fire and sews it in his
+      thigh.
+    quotes:
+      - text: "Zeus came to her bridal chamber in a chariot, with lightnings and thunderings, and launched a thunderbolt"
+        page: 385
+      - text: "But Semele expired of fright, and Zeus, snatching the sixth-month abortive child"
+        page: 385
+      - text: "from the fire, sewed it in his thigh"
+        page: 385
+    names: [Zeus, Semele]
+
+  - id: a10
+    work: library
+    passage: "3.4.3"
+    volume: apollodorus-1
+    pages: [385]
+    topics: [myth]
+    story: birth-of-dionysus
+    says: >-
+      The other daughters of Cadmus spread a report that Semele had bedded with
+      a mortal man and falsely accused Zeus, and had been blasted by thunder for
+      it.
+    quotes:
+      - text: "spread a report that Semele had bedded with a mortal man, and had falsely accused Zeus"
+        page: 385
+    names: [Cadmus, Semele, Zeus]
+    note: >-
+      A slander, by the passage's own words. The other daughters are Autonoe,
+      Ino and Agave (scan page 383).
+
+  - id: a11
+    work: library
+    passage: "3.4.3"
+    volume: apollodorus-1
+    pages: [385]
+    topics: [birth, myth, parents]
+    story: birth-of-dionysus
+    says: >-
+      At the proper time Zeus undoes the stitches and gives birth to Dionysus,
+      and entrusts him to Hermes.
+    quotes:
+      - text: "But at the proper time Zeus undid the stitches and gave birth to Dionysus, and entrusted him to Hermes"
+        page: 385
+    names: [Zeus, Dionysus, Hermes]
+
+  - id: a12
+    work: library
+    passage: "3.4.3"
+    volume: apollodorus-1
+    pages: [385, 387]
+    topics: [birth, myth]
+    story: birth-of-dionysus
+    says: >-
+      Hermes brings him to Ino and Athamas and persuades them to rear him as a
+      girl. Hera indignantly drives them mad: Athamas kills his elder son
+      Learchus, and Ino throws Melicertes into a boiling cauldron and springs
+      into the deep with the dead child.
+    quotes:
+      - text: "And he conveyed him to Ino and Athamas, and persuaded them to rear him as a girl"
+        page: 385
+      - text: "But Hera indignantly drove them mad"
+        page: 385
+    names: [Ino, Athamas, Hera, Learchus, Melicertes]
+    note: >-
+      "He" is Hermes and "him" Dionysus, named in the sentence before. At 1.9.2
+      (scan page 143) Athamas goes mad "through the wrath of Hera", with no
+      word of Dionysus.
+
+  - id: a13
+    work: library
+    passage: "3.4.3"
+    volume: apollodorus-1
+    pages: [387]
+    topics: [birth, myth]
+    story: birth-of-dionysus
+    says: >-
+      Zeus eludes the wrath of Hera by turning Dionysus into a kid, and Hermes
+      brings him to the nymphs who dwell at Nysa in Asia, whom Zeus afterwards
+      changes into stars and names the Hyades.
+    quotes:
+      - text: "But Zeus eluded the wrath of Hera by turning Dionysus into a kid"
+        page: 387
+      - text: "brought him to the nymphs who dwelt at Nysa in Asia, whom Zeus afterwards changed into stars and named them the Hyades"
+        page: 387
+    names: [Zeus, Hera, Dionysus, Hermes, Nysa, Hyades]
+
+  - id: a14
+    work: library
+    passage: "3.5.1"
+    volume: apollodorus-1
+    pages: [391, 393]
+    topics: [domains, symbols, myth]
+    story: wanderings-of-dionysus
+    says: >-
+      Dionysus discovers the vine. Driven mad by Hera he roams about Egypt and
+      Syria and is first received by Proteus, king of Egypt.
+    quotes:
+      - text: "Dionysus discovered the vine"
+        page: 391
+      - text: "driven mad by Hera"
+        page: 391
+      - text: "At first he was received by Proteus, king of Egypt"
+        page: 393
+    names: [Dionysus, Hera, Egypt, Syria, Proteus]
+
+  - id: a15
+    work: library
+    passage: "3.5.1"
+    volume: apollodorus-1
+    pages: [393]
+    topics: [myth, worship]
+    story: wanderings-of-dionysus
+    says: >-
+      At Cybela in Phrygia Rhea purifies him; he learns the rites of initiation,
+      receives from her the costume and hastens through Thrace against the
+      Indians.
+    quotes:
+      - text: "after he had been purified by Rhea and learned the rites of initiation, he received from her the costume and hastened through Thrace against the Indians"
+        page: 393
+    names: [Cybela, Phrygia, Rhea, Thrace, Indians]
+    note: >-
+      "He" is Dionysus, named on scan page 391. The costume is not described.
+
+  - id: a16
+    work: library
+    passage: "3.5.1"
+    volume: apollodorus-1
+    pages: [393]
+    topics: [myth]
+    story: lycurgus
+    says: >-
+      Lycurgus, son of Dryas, king of the Edonians by the river Strymon, is the
+      first who insults and expels him. Dionysus takes refuge in the sea with
+      Thetis; the Bacchanals and the multitude of Satyrs that attended him are
+      taken prisoners.
+    quotes:
+      - text: "he was the first who insulted and expelled him"
+        page: 393
+      - text: "Dionysus took refuge in the sea with Thetis, daughter of Nereus, and the Bacchanals were taken prisoners together with the multitude of Satyrs that attended him"
+        page: 393
+    names: [Lycurgus, Dryas, Edonians, Strymon, Dionysus, Thetis, Nereus, Bacchanals, Satyrs]
+
+  - id: a17
+    work: library
+    passage: "3.5.1"
+    volume: apollodorus-1
+    pages: [393, 395, 397]
+    topics: [myth, variant]
+    story: lycurgus
+    says: >-
+      The Bacchanals are suddenly released, and Dionysus drives Lycurgus mad: he
+      kills his son Dryas with an axe, thinking that he is lopping a branch of a
+      vine. The land stays barren, and the god declares that it will bear fruit
+      if Lycurgus is put to death. The Edonians bind him on Mount Pangaeum, and
+      by the will of Dionysus he dies, destroyed by horses.
+    quotes:
+      - text: "And in his madness he struck his son Dryas dead with an axe, imagining that he was lopping a branch of a vine"
+        page: 393
+      - text: "it would bear fruit if Lycurgus were put to death"
+        page: 395
+      - text: "by the will of Dionysus he died, destroyed by horses"
+        page: 397
+    names: [Bacchanals, Dionysus, Lycurgus, Dryas, Edonians, Mount Pangaeum]
+    note: >-
+      Differs from the Iliad (6.130–140; see evidence/greek/zeus/iliad.yaml,
+      b6 entries), where Lycurgus is struck blind by the son of Cronos and does
+      not live long. "The god" who declares it stands without a name on scan
+      page 395.
+
+  - id: a18
+    work: library
+    passage: "3.5.2"
+    volume: apollodorus-1
+    pages: [397]
+    topics: [myth, worship]
+    story: pentheus
+    says: >-
+      Having traversed Thrace and the whole of India and set up pillars there,
+      Dionysus comes to Thebes and forces the women to leave their houses and
+      rave in Bacchic frenzy on Cithaeron.
+    quotes:
+      - text: "he came to Thebes, and forced the women to abandon their houses and rave in Bacchic frenzy on Cithaeron"
+        page: 397
+      - text: "Having traversed Thrace and the whole of India and set up pillars there"
+        page: 397
+    names: [Thrace, India, Thebes, Cithaeron]
+    note: >-
+      "He" is Dionysus, named in the sentence before. In the Greek the words on
+      India and the pillars stand in square brackets (scan page 396): the editor
+      doubts them.
+
+  - id: a19
+    work: library
+    passage: "3.5.2"
+    volume: apollodorus-1
+    pages: [397]
+    topics: [myth]
+    story: pentheus
+    says: >-
+      Pentheus, son of Agave and Echion and king after Cadmus, tries to put a
+      stop to it. He goes to Cithaeron to spy on the Bacchanals, and his mother
+      Agave, in a fit of madness, tears him limb from limb, taking him for a
+      wild beast.
+    quotes:
+      - text: "And coming to Cithaeron to spy on the Bacchanals, he was torn limb from limb by his mother Agave in a fit of madness; for she thought he was a wild beast"
+        page: 397
+    names: [Pentheus, Agave, Echion, Cadmus, Cithaeron, Bacchanals]
+    note: >-
+      Agave is a sister of Semele (3.4.2, scan page 383), so Pentheus is a
+      cousin of Dionysus; the passage does not say so.
+
+  - id: a20
+    work: library
+    passage: "3.5.2"
+    volume: apollodorus-1
+    pages: [397]
+    topics: [myth, worship]
+    story: wanderings-of-dionysus
+    says: >-
+      Having shown the Thebans that he is a god, Dionysus comes to Argos. Because
+      they do not honour him he drives the women mad, and on the mountains they
+      devour the flesh of the infants at their breasts.
+    quotes:
+      - text: "And having shown the Thebans that he was a god, Dionysus came to Argos, and there again, because they did not honour him, he drove the women mad"
+        page: 397
+      - text: "they on the mountains devoured the flesh of the infants whom they carried at their breasts"
+        page: 397
+    names: [Thebans, Dionysus, Argos]
+    note: >-
+      Compare 1.9.12 (a5), where Melampus heals the women of Argos.
+
+  - id: a21
+    work: library
+    passage: "3.5.3"
+    volume: apollodorus-1
+    pages: [397]
+    topics: [myth]
+    story: dionysus-and-the-pirates
+    says: >-
+      Wishing to cross from Icaria to Naxos, Dionysus hires a pirate ship of
+      Tyrrhenians. They take him on board but sail past Naxos and make for Asia,
+      intending to sell him.
+    quotes:
+      - text: "wishing to be ferried across from Icaria to Naxos he hired a pirate ship of Tyrrhenians"
+        page: 397
+      - text: "they sailed past Naxos and made for Asia, intending to sell him"
+        page: 397
+    names: [Icaria, Naxos, Tyrrhenians, Asia]
+    note: >-
+      "He" is Dionysus, named in the sentence before.
+
+  - id: a22
+    work: library
+    passage: "3.5.3"
+    volume: apollodorus-1
+    pages: [397, 399]
+    topics: [myth, symbols]
+    story: dionysus-and-the-pirates
+    says: >-
+      He turns the mast and oars into snakes and fills the vessel with ivy and
+      the sound of flutes. The pirates go mad, leap into the sea and are turned
+      into dolphins. Thus men perceive that he is a god and honour him.
+    quotes:
+      - text: "he turned the mast and oars into snakes, and filled the vessel with ivy and the sound of flutes"
+        page: 397
+      - text: "And the pirates went mad, and leaped into the sea, and were turned"
+        page: 397
+      - text: "Thus men perceived that he was a god and honoured him"
+        page: 399
+    names: []
+    note: >-
+      "He" is Dionysus, named above on scan page 397.
+
+  - id: a23
+    work: library
+    passage: "3.5.3"
+    volume: apollodorus-1
+    pages: [399]
+    topics: [myth, parents]
+    story: semele-brought-from-hades
+    says: >-
+      Dionysus brings his mother up from Hades, names her Thyone, and ascends
+      with her to heaven.
+    quotes:
+      - text: "and having brought up his mother from Hades and named her Thyone, he ascended up with her to heaven"
+        page: 399
+    names: [Hades, Thyone]
+    note: >-
+      His mother is Semele (3.4.3). Hesiod, Theogony 942, says of the two "now
+      they both are gods".
+
+  - id: a24
+    work: library
+    passage: "3.14.7"
+    volume: apollodorus-2
+    pages: [107, 109]
+    topics: [myth, domains, worship]
+    story: icarius-and-erigone
+    says: >-
+      In the reign of Pandion Demeter and Dionysus come to Attica. Dionysus is
+      welcomed by Icarius, who receives from him a branch of a vine and learns
+      the process of making wine.
+    quotes:
+      - text: "in whose time Demeter and Dionysus came to Attica"
+        page: 107
+      - text: "Dionysus by Icarius, who received from him a branch of a vine and learned the process of making wine"
+        page: 109
+    names: [Pandion, Demeter, Dionysus, Attica, Icarius]
+
+  - id: a25
+    work: library
+    passage: "3.14.7"
+    volume: apollodorus-2
+    pages: [109]
+    topics: [myth]
+    story: icarius-and-erigone
+    says: >-
+      Icarius takes the god's gift to some shepherds, who drink it copiously
+      without water, imagine that they are bewitched and kill him. The dog Maera
+      shows his daughter Erigone the body, and she hangs herself.
+    quotes:
+      - text: "having tasted the beverage and quaffed it copiously without water for the pleasure of it, imagined that they were bewitched and killed him"
+        page: 109
+      - text: "she bewailed her father and hanged herself"
+        page: 109
+    names: [Icarius, Erigone, Maera]
+    note: >-
+      The passage calls the wine "the god's boons"; the god is Dionysus.
+
+  - id: a26
+    work: epitome
+    passage: "1.9"
+    volume: apollodorus-2
+    pages: [149]
+    topics: [consorts, children, myth, variant]
+    story: theseus-and-ariadne
+    says: >-
+      Theseus arrives by night with Ariadne at Naxos. There Dionysus falls in
+      love with Ariadne, carries her off and brings her to Lemnos, and begets
+      Thoas, Staphylus, Oenopion and Peparethus.
+    quotes:
+      - text: "There Dionysus fell in love with Ariadne and carried her off"
+        page: 149
+      - text: "having brought her to Lemnos he enjoyed her, and begat Thoas, Staphylus, Oenopion, and Peparethus"
+        page: 149
+    names: [Naxos, Dionysus, Ariadne, Lemnos, Thoas, Staphylus, Oenopion, Peparethus]
+    note: >-
+      Here the god takes her from Theseus, who grieves for her (1.10, same
+      page). Hesiod, Theogony 947–949, says that Dionysus made her his wife and
+      that the son of Cronos made her deathless; neither stands here. The Thoas
+      who is father of Hypsipyle on Lemnos (Library 1.9.17) is given no father.
+
+  - id: a27
+    work: epitome
+    passage: "3.10"
+    volume: apollodorus-2
+    pages: [191, 193]
+    topics: [domains]
+    says: >-
+      Elais, Spermo and Oeno, the daughters of Anius, son of Apollo, are called
+      the Wine-growers: Dionysus granted them the power of producing oil, corn
+      and wine from the earth.
+    quotes:
+      - text: "Dionysus granted them the power of producing oil, corn, and wine from the earth"
+        page: 193
+      - text: "The daughters of Anius, the son of Apollo"
+        page: 191
+    names: [Anius, Apollo, Elais, Spermo, Oeno, the Wine-growers, Dionysus]
+
+silent:
+  - topic: siblings
+    how: "The other children of Zeus are listed elsewhere, but no passage speaks of a brother or sister of his as such."
+  - topic: festivals
+    how: "Nothing."
+  - topic: appearance
+    how: "He is reared as a girl and turned into a kid (3.4.3), and Rhea gives him \"the costume\" (3.5.1); how he looks is not said."
+  - topic: names
+    how: "No by-name is given to him; at 3.5.3 it is his mother who gets the new name Thyone."
+  - topic: other
+    how: "Zagreus or a birth from Persephone was searched for and not found in the text."

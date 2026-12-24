@@ -1,0 +1,283 @@
+god: greek/hephaestus
+source: odyssey
+harvested: 2026-12-24
+
+search:
+  - how: "node tools/sources/find.ts greek/hephaestus --source odyssey --content text: 21 hits (odyssey-1 and odyssey-2), all read in context"
+  - how: "The song of Demodocus, 8.266–366, was read whole (odyssey-1, scan pages 301–309)"
+  - how: "Lines inside a page were counted on the facing Greek page of the stored text"
+coverage: full
+unread: ""
+
+passages:
+  # ------------------------------------------------ Works and craft
+  - id: od1
+    passage: "4.613–619"
+    volume: odyssey-1
+    pages: [175, 177]
+    topics: [domains, other]
+    says: >-
+      Menelaus gives Telemachus the fairest treasure of his house: a mixing
+      bowl all of silver, its rims gilded with gold, the work of Hephaestus.
+      He had it from Phaedimus, king of the Sidonians.
+    quotes:
+      - text: "All of silver it is, and with gold are the rims thereof gilded, the work of Hephaestus"
+        page: 175
+    names: [Hephaestus, Menelaus, Phaedimus]
+    note: "Menelaus speaks. The same words stand at 15.113–119 (odyssey-2, scan page 95)."
+
+  - id: od2
+    passage: "6.232–235"
+    volume: odyssey-1
+    pages: [247]
+    topics: [domains]
+    says: >-
+      A comparison: a cunning workman, whom Hephaestus and Pallas Athene have
+      taught all manner of craft, overlays silver with gold.
+    quotes:
+      - text: "a cunning workman whom Hephaestus and Pallas Athene have taught all manner of craft"
+        page: 247
+    names: [Hephaestus, Pallas Athene]
+    note: "The comparison is repeated at 23.159–162 (odyssey-2, scan page 397)."
+
+  - id: od3
+    passage: "7.91–94"
+    volume: odyssey-1
+    pages: [263]
+    topics: [domains, other]
+    says: >-
+      On either side of the door of Alcinous stand gold and silver dogs, which
+      Hephaestus made to guard the palace; they are immortal and ageless.
+    quotes:
+      - text: "which Hephaestus had fashioned with"
+        page: 263
+      - text: "immortal were they and ageless all their days"
+        page: 263
+    names: [Hephaestus, Alcinous]
+
+  # ------------------------------------------------ The song of Demodocus
+  - id: od4
+    passage: "8.266–270"
+    volume: odyssey-1
+    pages: [301]
+    topics: [myth]
+    story: ares-and-aphrodite
+    says: >-
+      The minstrel sings how Ares and Aphrodite first lay together in secret
+      in the house of Hephaestus, and how Ares shamed the bed of the lord
+      Hephaestus.
+    quotes:
+      - text: "how first they lay together in the house of Hephaestus secretly; and Ares gave her many gifts, and shamed the bed of the lord Hephaestus"
+        page: 301
+    names: [Hephaestus, Ares, Aphrodite]
+    note: "The minstrel is Demodocus (8.262, same page), singing to the Phaeacians and Odysseus."
+
+  - id: od5
+    passage: "8.270–275"
+    volume: odyssey-1
+    pages: [301]
+    topics: [myth, symbols]
+    story: ares-and-aphrodite
+    says: >-
+      Helius, who saw the two, brings Hephaestus the news. Hephaestus goes to
+      his smithy, sets the great anvil on the anvil block and forges bonds
+      which cannot be broken or loosed.
+    quotes:
+      - text: "even Helius, who had marked them as they lay"
+        page: 301
+      - text: "he went his way to his smithy"
+        page: 301
+      - text: "set on the anvil block the great anvil and forged bonds which might not be broken or loosed"
+        page: 301
+    names: [Hephaestus, Helius]
+
+  - id: od6
+    passage: "8.276–284"
+    volume: odyssey-1
+    pages: [301, 303]
+    topics: [myth, other]
+    story: ares-and-aphrodite
+    says: >-
+      He spreads the bonds about the bed-posts and hangs them from the
+      roof-beams, fine as spiders' webs, so that not even a god could see
+      them. Then he makes as though he would go to Lemnos, in his eyes the
+      dearest of all lands.
+    quotes:
+      - text: "fine as spiders’ webs, so that no one even of the blessed gods could see them"
+        page: 303
+      - text: "he made as though he would go to Lemnos, that well-built citadel, which is in his eyes far the dearest of all lands"
+        page: 303
+    names: [Lemnos]
+    note: "'He' is Hephaestus ('when Hephaestus heard the grievous tale', 8.272, scan page 301). Lemnos is his favourite land; the lines name no cult there."
+
+  - id: od7
+    passage: "8.293–299"
+    volume: odyssey-1
+    pages: [303]
+    topics: [myth]
+    story: ares-and-aphrodite
+    says: >-
+      Ares says that Hephaestus has gone to Lemnos to visit the Sintians of
+      savage speech. When the two lie down, the cunning bonds of the wise
+      Hephaestus cling about them, and they cannot stir.
+    quotes:
+      - text: "Hephaestus is no longer here in the land, but has now gone, I ween, to Lemnos, to visit the Sintians of savage speech"
+        page: 303
+      - text: "the cunning bonds of the wise Hephaestus, nor could they in any wise stir their limbs"
+        page: 303
+    names: [Hephaestus, wise Hephaestus, Sintians]
+
+  - id: od8
+    passage: "8.300–305"
+    volume: odyssey-1
+    pages: [303, 305]
+    topics: [myth, names]
+    story: ares-and-aphrodite
+    says: >-
+      Before he reaches Lemnos the famous god of the two strong arms turns
+      back, for Helius has kept watch for him. He stands at the gateway in
+      fierce anger, cries out terribly and calls all the gods.
+    quotes:
+      - text: "near to them came the famous god of"
+        page: 303
+      - text: "for Helius had kept watch for him and had brought him word"
+        page: 303
+      - text: "fierce anger seized him. And terribly he cried out and called to all the gods"
+        page: 305
+    names: [the famous god of the two strong arms, Helius]
+    note: "The by-name is Hephaestus: at 8.349 (scan page 307) it answers Poseidon, who has addressed Hephaestus. A footnote on scan page 303 says that others render it 'lame in both limbs' (edition-notes)."
+
+  - id: od9
+    passage: "8.306–312"
+    volume: odyssey-1
+    pages: [305]
+    topics: [myth, appearance, birth, parents, variant]
+    story: ares-and-aphrodite
+    says: >-
+      Hephaestus calls father Zeus and the other gods to look: Aphrodite
+      scorns him because he is lame and loves Ares, who is comely, whereas he
+      was born misshapen. For this he blames only his two parents and wishes
+      they had never begotten him.
+    quotes:
+      - text: "whereas I was born misshapen. Yet for this is none other to blame but my two parents—would they had never begotten me!"
+        page: 305
+    names: [Father Zeus, Aphrodite, Ares]
+    note: >-
+      Hephaestus speaks. The parents are not named; "Father Zeus" is how he
+      addresses Zeus. Variant: he speaks of two parents who begot him, while
+      in Theogony 924–929 (hesiod-hymns, scan page 203) Hera bears him without
+      union with Zeus.
+
+  - id: od10
+    passage: "8.313–320"
+    volume: odyssey-1
+    pages: [305]
+    topics: [myth, consorts, variant]
+    story: ares-and-aphrodite
+    says: >-
+      The two have gone up into his bed. The snare shall hold them until
+      Aphrodite's father pays back all the gifts of wooing that Hephaestus
+      gave him for her; his daughter is fair but does not bridle her passion.
+    quotes:
+      - text: "where these two have gone up into my bed"
+        page: 305
+      - text: "the snare and the bonds shall hold them until her father pays back to me all the gifts of wooing that I gave him for the sake of his shameless girl"
+        page: 305
+    names: []
+    note: >-
+      Hephaestus speaks; "her" is Aphrodite, "daughter of Zeus" (8.308, same
+      page). The word "wife" is not used: the marriage lies in "my bed" and
+      "the gifts of wooing". Variant: in Iliad 18.382–383 (iliad-2, scan page
+      327) he has wedded Charis, and in Theogony 945–946 (hesiod-hymns, scan
+      page 205) Aglaea, youngest of the Graces.
+
+  - id: od11
+    passage: "8.321–332"
+    volume: odyssey-1
+    pages: [305, 307]
+    topics: [myth, appearance]
+    story: ares-and-aphrodite
+    says: >-
+      The gods gather at the house of the brazen floor; the goddesses stay at
+      home for shame. The gods laugh when they see the craft of wise
+      Hephaestus, and say that he, slow and lame, has caught Ares, the
+      swiftest of the gods, by craft.
+    quotes:
+      - text: "So he spoke and the gods gathered to the house of the brazen floor"
+        page: 305
+      - text: "unquenchable laughter arose among the blessed gods as they saw the craft of wise Hephaestus"
+        page: 305
+      - text: "Lame though he is, he has caught him by craft"
+        page: 307
+    names: [wise Hephaestus, Hephaestus, Ares]
+
+  - id: od12
+    passage: "8.344–358"
+    volume: odyssey-1
+    pages: [307]
+    topics: [myth, names]
+    story: ares-and-aphrodite
+    says: >-
+      Poseidon begs Hephaestus, the famous craftsman, to set Ares free and
+      promises payment. Hephaestus fears that Ares will avoid both the debt
+      and the bonds. When Poseidon offers to pay himself, he says that he
+      cannot refuse.
+    quotes:
+      - text: "ever besought Hephaestus, the famous craftsman, to set Ares free"
+        page: 307
+      - text: "Then the famous god of the two strong arms answered him: “It may not be that I should say thee nay"
+        page: 307
+    names: ["Hephaestus, the famous craftsman", famous god of the two strong arms, Poseidon, Ares]
+
+  - id: od13
+    passage: "8.359–361"
+    volume: odyssey-1
+    pages: [309]
+    topics: [myth]
+    story: ares-and-aphrodite
+    says: >-
+      Mighty Hephaestus loosens the bonds, and the two spring up and leave.
+    quotes:
+      - text: "So saying the mighty Hephaestus loosed the bonds"
+        page: 309
+    names: [mighty Hephaestus]
+
+  # ------------------------------------------------ The burial of Achilles
+  - id: od14
+    passage: "24.71–72"
+    volume: odyssey-2
+    pages: [419]
+    topics: [domains]
+    says: >-
+      The flame of Hephaestus makes an end of the body of Achilles on the
+      pyre.
+    quotes:
+      - text: "when the flame of Hephaestus had made an end of thee"
+        page: 419
+    names: [Hephaestus, Achilles]
+    note: "The spirit of Agamemnon speaks to the spirit of Achilles."
+
+  - id: od15
+    passage: "24.73–77"
+    volume: odyssey-2
+    pages: [419]
+    topics: [domains, other]
+    says: >-
+      The bones of Achilles lie in a two-handled golden urn, given by his
+      mother, who said that it was the gift of Dionysus and the handiwork of
+      famed Hephaestus.
+    quotes:
+      - text: "Thy mother had given a two-handled, golden urn, and said that it was the gift of Dionysus, and the handiwork of famed Hephaestus."
+        page: 419
+    names: [famed Hephaestus, Dionysus, Achilles]
+    note: "The spirit of Agamemnon speaks to the spirit of Achilles."
+
+silent:
+  - topic: siblings
+    how: "No hit names one."
+  - topic: children
+    how: "No hit names one."
+  - topic: worship
+    how: "Lemnos is the land he loves best (8.283–284), but no temple, altar or sacrifice is named."
+  - topic: festivals
+    how: "None named."

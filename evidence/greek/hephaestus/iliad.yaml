@@ -1,0 +1,545 @@
+god: greek/hephaestus
+source: iliad
+harvested: 2026-12-24
+
+search:
+  - how: "node tools/sources/find.ts greek/hephaestus --source iliad --content text --count: 56 hits, all read in context, most with their whole page"
+  - how: "The scenes in which Hephaestus acts were read whole: 1.565–611, 5.1–48, 18.348–617, 21.298–406"
+  - how: "Where the name only stands for fire, one example was kept (2.426); the others are 9.468, 17.88 and 23.33"
+  - how: "A search of the English pages for 'crook-foot', 'craftsman', 'two strong arms', 'smith', 'Lemnos', 'Sintian', 'Charis', 'lame', 'limp' and 'gift of the god' found one more by-name, 21.331 ('Crook-foot'), and later mentions of the armour of Achilles as the gift of the god (scan pages 431 and 461), which were not kept"
+  - how: "Pages without a hit and outside these scenes were only searched, not read"
+  - how: "The first and last line of most passages were looked up in the stored Greek of the facing page by counting its verses"
+# full: every hit was read in context; pages without a hit were only searched.
+coverage: full
+unread: ""
+
+passages:
+  - id: b1-571
+    passage: "1.571–589"
+    volume: iliad-1
+    pages: [73]
+    topics: [myth, parents, names, variant]
+    story: promise-to-thetis
+    says: >-
+      When Zeus and Hera quarrel, Hephaestus, the famed craftsman, speaks first,
+      to please his dear mother Hera. He advises her to give way to "our dear
+      father Zeus", who is far the mightiest, puts the cup in her hand and says
+      that he could not help her if she were beaten.
+    quotes:
+      - text: "Hephaestus, the famed craftsman, was first to speak, doing pleasure to his dear mother"
+        page: 73
+      - text: "to do pleasure to our dear father Zeus"
+        page: 73
+      - text: "I shall in no wise be able to succour thee for all my sorrow"
+        page: 73
+    names: [Hephaestus, the famed craftsman, Hera, Zeus]
+    note: "Hera is named as the mother in the same sentence (1.572). That Zeus is his father rests on his own words 'our dear father Zeus' (1.578); Zeus is also called 'the father of men and gods' (1.544, scan page 71). Disagrees with Hesiod, Theogony 927–929, where Hera bears Hephaestus without union with Zeus."
+  - id: b1-590
+    passage: "1.590–594"
+    volume: iliad-1
+    pages: [73, 75]
+    topics: [myth, variant]
+    story: hephaestus-cast-from-heaven
+    says: >-
+      Hephaestus tells his mother that once, when he wanted to save her, Zeus
+      caught him by the foot and hurled him from the threshold of heaven. He
+      fell the whole day and came down at sunset in Lemnos with little life in
+      him; there the Sintian folk tended him.
+    quotes:
+      - text: "me by the foot and hurled me from the heavenly threshold"
+        page: 73
+      - text: "the whole day long was I borne headlong, and at set of sun I fell in Lemnos, and"
+        page: 73
+      - text: "There did the Sintian folk make haste to tend me for my fall"
+        page: 75
+    names: []
+    note: "The speaker is Hephaestus (1.571, scan page 73); 'he' is 'the Olympian', Zeus (1.589). The first letters of three lines are lost in the stored text ('ught me by the foot' for 'caught me'). Disagrees with 18.394–399, where he falls through the will of his mother and is saved by Thetis and Eurynome."
+  - id: b1-595
+    passage: "1.595–600"
+    volume: iliad-1
+    pages: [75]
+    topics: [myth, appearance]
+    story: promise-to-thetis
+    says: >-
+      Hera smiles and takes the cup from her son. He pours nectar for all the
+      gods, and unquenchable laughter rises among them as they see Hephaestus
+      puffing through the palace.
+    quotes:
+      - text: "he poured wine for all the other gods from left to right, drawing forth sweet nectar from the bowl"
+        page: 75
+      - text: "laughter unquenchable arose among the blessed gods, as they saw Hephaestus puffing through the palace"
+        page: 75
+    names: [Hephaestus]
+  - id: b1-606
+    passage: "1.606–608"
+    volume: iliad-1
+    pages: [75]
+    topics: [domains, names]
+    says: >-
+      Each of the gods goes to sleep in the palace that Hephaestus, the god of
+      the two strong arms, built for him with cunning skill.
+    quotes:
+      - text: "for each one a palace had been builded with cunning skill by the famed Hephaestus, the god of the two strong arms"
+        page: 75
+    names: [the famed Hephaestus, the god of the two strong arms]
+  - id: b2-100
+    passage: "2.100–108"
+    volume: iliad-1
+    pages: [83, 85]
+    topics: [myth, domains]
+    story: sceptre-of-agamemnon
+    says: >-
+      Hephaestus made the sceptre of Agamemnon and gave it to Zeus; from him it
+      came through Hermes, Pelops, Atreus and Thyestes to Agamemnon.
+    quotes:
+      - text: "the sceptre which Hephaestus had"
+        page: 83
+      - text: "wrought with toil. Hephaestus gave it to king Zeus, son of Cronos"
+        page: 85
+    names: [Hephaestus]
+  - id: b2-426
+    passage: "2.426"
+    volume: iliad-1
+    pages: [109]
+    topics: [domains]
+    says: >-
+      At a sacrifice the meat is held over "the flame of Hephaestus".
+    quotes:
+      - text: "held them over the flame of Hephaestus"
+        page: 109
+    names: [Hephaestus]
+    note: "The god's name stands with fire itself. The same words: 9.468 (scan page 443), 17.88 (scan page 247), 23.33 (scan page 507)."
+  - id: b5-9
+    passage: "5.9–10"
+    volume: iliad-1
+    pages: [221]
+    topics: [worship]
+    says: >-
+      Among the Trojans Dares, a rich and blameless man, is priest of
+      Hephaestus; he has two sons, Phegeus and Idaeus.
+    quotes:
+      - text: "Now there was amid the Trojans one Dares, a rich man and blameless, a priest of Hephaestus"
+        page: 221
+    names: [Hephaestus]
+  - id: b5-20
+    passage: "5.20–24"
+    volume: iliad-1
+    pages: [221, 223]
+    topics: [myth, worship]
+    story: hephaestus-saves-idaeus
+    says: >-
+      Diomedes kills Phegeus. His brother Idaeus would have died too, had not
+      Hephaestus wrapped him in darkness and saved him, so that the old priest
+      should not be wholly broken by grief.
+    quotes:
+      - text: "Idaeus sprang back, and left the beauteous chariot"
+        page: 221
+      - text: "had not Hephaestus guarded him, and saved him, enfolding him in darkness, that his aged priest might not be utterly fordone with grief"
+        page: 223
+    names: [Hephaestus]
+    note: "The priest is Dares (5.9, scan page 221), a Trojan; later the god stands on the side of the Achaeans (15.213–217, 20.33–37)."
+  - id: b8-194
+    passage: "8.194–195"
+    volume: iliad-1
+    pages: [379]
+    topics: [domains]
+    says: >-
+      Hector hopes to take from Diomedes the breastplate that Hephaestus made.
+    quotes:
+      - text: "his breastplate richly - dight, which Hephaestus wrought with toil"
+        page: 379
+    names: [Hephaestus]
+  - id: b14-166
+    passage: "14.166–168"
+    volume: iliad-2
+    pages: [89]
+    topics: [parents, domains]
+    says: >-
+      Hera's chamber was made by her dear son Hephaestus, with strong doors and
+      a secret bolt that no other god could open.
+    quotes:
+      - text: "her chamber, that her dear son Hephaestus had fashioned for her, and had fitted strong doors to the door-posts with a secret bolt, that no other god might open"
+        page: 89
+    names: [Hephaestus]
+    note: "Hera speaks of the chamber again at 14.338–339 (scan page 101), calling him Zeus's son in her words to Zeus: 'thy dear son Hephaestus'."
+  - id: b14-238
+    passage: "14.238–241"
+    volume: iliad-2
+    pages: [95]
+    topics: [parents, myth, names]
+    story: deception-of-zeus
+    says: >-
+      Hera promises Sleep an imperishable golden throne with a footstool, which
+      her own son Hephaestus shall make.
+    quotes:
+      - text: "a fair throne, ever imperishable, wrought of gold, that Hephaestus, mine own son, the god of the two strong arms, shall fashion thee with skill"
+        page: 95
+    names: [Hephaestus, the god of the two strong arms]
+  - id: b14-338
+    passage: "14.338–339"
+    volume: iliad-2
+    pages: [101]
+    topics: [parents, variant]
+    says: >-
+      Hera tells Zeus that he has a chamber which his dear son Hephaestus made
+      for him.
+    quotes:
+      - text: "thou hast a chamber, that thy dear son Hephaestus fashioned for thee"
+        page: 101
+    names: [Hephaestus]
+    note: "Hera speaks to Zeus (14.329–330, same page). Disagrees with Hesiod, Theogony 927–929, where Hera bears Hephaestus without union with Zeus."
+  - id: b15-213
+    passage: "15.213–217"
+    volume: iliad-2
+    pages: [133]
+    topics: [other]
+    says: >-
+      Poseidon counts lord Hephaestus, with himself, Athene, Hera and Hermes,
+      among the gods who want Ilios destroyed.
+    quotes:
+      - text: "in despite of me, and of Athene, driver of the spoil, and of Hera, and Hermes, and lord Hephaestus, he shall spare steep Ilios"
+        page: 133
+    names: [lord Hephaestus]
+    note: "Poseidon ('the Shaker of Karth' in the stored text, 15.218) speaks to Iris; 'he' is Zeus."
+  - id: b15-307
+    passage: "15.307–310"
+    volume: iliad-2
+    pages: [139]
+    topics: [domains, names]
+    says: >-
+      The aegis that Apollo carries before Hector was given to Zeus by the smith
+      Hephaestus, to put warriors to flight.
+    quotes:
+      - text: "the smith Hephaestus gave to Zeus to bear for the putting to rout of warriors"
+        page: 139
+    names: [the smith Hephaestus]
+  - id: b18-142
+    passage: "18.142–147"
+    volume: iliad-2
+    pages: [309]
+    topics: [myth, names]
+    story: making-of-the-arms-of-achilles
+    says: >-
+      Thetis goes to Olympus, to the house of Hephaestus, the famed craftsman,
+      to ask for glorious armour for her son.
+    quotes:
+      - text: "get me to high Olympus to the house of Hephaestus, the famed craftsman, if so be he will give to my son glorious shining armour"
+        page: 309
+    names: [Hephaestus, the famed craftsman]
+  - id: b18-369
+    passage: "18.369–371"
+    volume: iliad-2
+    pages: [325]
+    topics: [myth, names, domains]
+    story: making-of-the-arms-of-achilles
+    says: >-
+      Thetis comes to the house of Hephaestus, imperishable, decked with stars,
+      all of bronze, which the crook-foot god had built himself.
+    quotes:
+      - text: "the house of Hephaestus, imperishable, decked with stars, preeminent among the houses of immortals, wrought all of bronze, that the crook-foot god himself had built him"
+        page: 325
+    names: [Hephaestus, the crook-foot god]
+  - id: b18-372
+    passage: "18.372–380"
+    volume: iliad-2
+    pages: [325, 327]
+    topics: [myth, domains]
+    story: making-of-the-arms-of-achilles
+    says: >-
+      She finds him sweating at his bellows. He is making twenty tripods with
+      golden wheels, which can go of themselves to the gathering of the gods
+      and return to his house at his wish.
+    quotes:
+      - text: "Him she found sweating with toil as he moved to and fro about his bellows in eager haste"
+        page: 325
+      - text: "golden wheels had he set beneath the base of each that of themselves they might enter the gathering of the gods at his wish and again return to his house, a wonder to behold"
+        page: 327
+    names: []
+    note: "'Him' is Hephaestus (18.369–371, scan page 325)."
+  - id: b18-382
+    passage: "18.382–383"
+    volume: iliad-2
+    pages: [327]
+    topics: [consorts, variant]
+    says: >-
+      Fair Charis of the gleaming veil, whom the god of the two strong arms had
+      wedded, comes forward to receive Thetis.
+    quotes:
+      - text: "Charis of the gleaming veil came forward and marked her—fair Charis, whom the famed god of the two strong arms had wedded"
+        page: 327
+    names: [the famed god of the two strong arms, Charis]
+    note: "The god is Hephaestus (18.391, same page). Disagrees with Hesiod, Theogony 945–946, where his wife is Aglaea, youngest of the Graces, and with Odyssey 8.306–320, where he has wooed Aphrodite with gifts and catches her with Ares."
+  - id: b18-394
+    passage: "18.394–399"
+    volume: iliad-2
+    pages: [327]
+    topics: [myth, variant]
+    story: hephaestus-cast-from-heaven
+    says: >-
+      Hephaestus says that Thetis saved him when he had fallen far through the
+      will of his shameless mother, who wanted to hide him because he was lame.
+      Eurynome, daughter of Oceanus, and Thetis took him in.
+    quotes:
+      - text: "she that saved me when pain was come upon me after I had fallen afar through the will of my shameless mother, that was fain to hide me away by reason of my lameness"
+        page: 327
+      - text: "had not Eurynome and Thetis received me into their"
+        page: 327
+    names: [the famous god of the two strong arms, Thetis, Eurynome]
+    note: "The mother is not named here; she is Hera (1.572, 14.166–167, 14.238–239, 21.330). Disagrees with 1.590–594, where Zeus throws him out because he wanted to save his mother and he falls in Lemnos."
+  - id: b18-400
+    passage: "18.400–407"
+    volume: iliad-2
+    pages: [327, 329]
+    topics: [myth, birth, domains]
+    story: hephaestus-cast-from-heaven
+    says: >-
+      For nine years he lived with them in a hollow cave, round which the stream
+      of Oceanus flowed, and forged brooches, arm-bands, rosettes and necklaces.
+      No other god or man knew of it. Now he must repay Thetis for his life.
+    quotes:
+      - text: "With them then for nine years’ space I"
+        page: 327
+      - text: "forged much cunning handiwork, brooches, and spiral arm-bands, and rosettes and necklaces"
+        page: 329
+      - text: "it verily behoveth me to pay unto fair-tressed Thetis the full price for the saving of my life"
+        page: 329
+    names: [Thetis, Eurynome]
+    note: "Hephaestus speaks to his wife Charis (18.391–393, scan page 327). The lines do not say how old he was."
+  - id: b18-410
+    passage: "18.410–417"
+    volume: iliad-2
+    pages: [329]
+    topics: [appearance, symbols]
+    says: >-
+      He rises from the anvil, a huge, panting bulk, limping, with slender legs
+      that move nimbly. He puts his tools in a silver chest, wipes his face,
+      hands, mighty neck and shaggy breast with a sponge, puts on a tunic, takes
+      a stout staff and goes out limping.
+    quotes:
+      - text: "halting the while, but beneath him his slender legs moved nimbly"
+        page: 329
+      - text: "with a sponge wiped he his face and his two hands withal, and his mighty neck and shaggy breast, and put upon him a tunic, and grasped a stout staff, and went forth halting"
+        page: 329
+    names: []
+    note: "'He' is Hephaestus (18.391–393, scan page 327)."
+  - id: b18-417
+    passage: "18.417–421"
+    volume: iliad-2
+    pages: [329]
+    topics: [domains, other]
+    says: >-
+      Handmaids made of gold in the likeness of living girls support him. They
+      have understanding, speech and strength, and know handiwork by the gift
+      of the gods.
+    quotes:
+      - text: "there moved swiftly to support their lord handmaidens wrought of gold in the semblance of living maids"
+        page: 329
+      - text: "In them is understanding in their hearts, and in them speech and strength"
+        page: 329
+    names: []
+    note: "Their lord is Hephaestus. The lines do not say who made them."
+  - id: b18-462
+    passage: "18.462–467"
+    volume: iliad-2
+    pages: [333]
+    topics: [myth]
+    story: making-of-the-arms-of-achilles
+    says: >-
+      He promises Thetis armour that many shall marvel at, and wishes that he
+      could as surely hide Achilles from death.
+    quotes:
+      - text: "Would that I might so surely avail to hide him afar from dolorous death"
+        page: 333
+      - text: "as verily goodly armour shall be his"
+        page: 333
+    names: [the famous god of the two strong arms]
+    note: "'Him' is Achilles, the son for whom Thetis asks (18.457–461, same page)."
+  - id: b18-468
+    passage: "18.468–477"
+    volume: iliad-2
+    pages: [333]
+    topics: [myth, symbols, domains]
+    story: making-of-the-arms-of-achilles
+    says: >-
+      Twenty bellows blow on the melting-vats at his bidding, just as he
+      wishes. He puts bronze, tin, gold and silver on the fire, sets a great
+      anvil on its block and takes a massive hammer and the tongs.
+    quotes:
+      - text: "the bellows, twenty in all, blew upon the melting-vats"
+        page: 333
+      - text: "on the fire he put stubborn bronze and tin and precious gold and silver"
+        page: 333
+      - text: "took in one hand a massive hammer, and in the other took he the tongs"
+        page: 333
+    names: [Hephaestus]
+  - id: b18-478
+    passage: "18.478–489"
+    volume: iliad-2
+    pages: [333, 335]
+    topics: [myth, domains]
+    story: making-of-the-arms-of-achilles
+    says: >-
+      First he makes a great shield of five layers with a threefold bright rim
+      and a silver baldric. On it he makes the earth, the heavens, the sea, the
+      sun, the full moon and the constellations.
+    quotes:
+      - text: "First fashioned he a shield, great and sturdy, adorning it cunningly in every part"
+        page: 333
+      - text: "Therein he wrought the earth, therein the heavens"
+        page: 333
+      - text: "therein the sea, and the unwearied sun, and the moon at the full, and therein all the constellations"
+        page: 335
+    names: []
+    note: "'He' is Hephaestus (18.473, scan page 333)."
+  - id: b18-490
+    passage: "18.490–608"
+    volume: iliad-2
+    pages: [335, 337, 339, 341, 343]
+    topics: [myth, domains]
+    story: making-of-the-arms-of-achilles
+    says: >-
+      He also makes on the shield two cities, one with weddings and a trial and
+      one under siege, a field being ploughed, a king's land at harvest, a
+      vineyard of gold, a herd of cattle, a pasture, and a dancing-floor like
+      the one Daedalus made in Cnosus for Ariadne; round the rim he sets the
+      river Oceanus.
+    quotes:
+      - text: "Therein fashioned he also two cities of mortal men exceeding fair"
+        page: 335
+      - text: "Therein he set also a vineyard heavily laden with clusters, a vineyard fair and wrought of gold"
+        page: 341
+      - text: "the famed god of the two strong arms cunningly wrought a dancing-floor like unto that which in wide Cnosus Daedalus fashioned of old for fair-tressed Ariadne"
+        page: 343
+      - text: "Therein he set also the great might of the river Oceanus, around the uttermost rim"
+        page: 343
+    names: [the famed god of the two strong arms]
+    note: "In the siege Ares and Pallas Athene lead the people of the city (18.516–519, scan page 337)."
+  - id: b18-609
+    passage: "18.609–617"
+    volume: iliad-2
+    pages: [343, 345]
+    topics: [myth]
+    story: making-of-the-arms-of-achilles
+    says: >-
+      Then he makes a corselet brighter than fire, a helmet with a crest of gold
+      and greaves of tin, and lays them before the mother of Achilles, who
+      carries them down from Olympus.
+    quotes:
+      - text: "then wrought he for him a corselet brighter than the blaze of fire"
+        page: 345
+      - text: "when the glorious god of the two strong arms had fashioned all the armour, he took and laid it before the mother of Achilles"
+        page: 345
+    names: [the glorious god of the two strong arms, Hephaestus]
+    note: "Thetis gives the armour to her son at 19.8–11 (scan page 347): 'receive thou from Hephaestus glorious armour'."
+  - id: b20-10
+    passage: "20.10–12"
+    volume: iliad-2
+    pages: [381]
+    topics: [domains]
+    says: >-
+      Hephaestus built the polished colonnades in the house of Zeus where the
+      gods assemble.
+    quotes:
+      - text: "the polished colonnades which for father Zeus Hephaestus had builded with cunning skill"
+        page: 381
+    names: [Hephaestus]
+  - id: b20-33
+    passage: "20.33–37"
+    volume: iliad-2
+    pages: [383]
+    topics: [myth, appearance]
+    story: battle-of-the-gods
+    says: >-
+      When Zeus lets the gods join the war, Hephaestus goes to the ships of the
+      Achaeans with Hera, Athene, Poseidon and Hermes, exulting in his might,
+      limping, his slender legs moving nimbly.
+    quotes:
+      - text: "together with these went Hephaestus, exulting in his might, halting, but beneath him his slender legs moved nimbly"
+        page: 383
+    names: [Hephaestus]
+  - id: b20-73
+    passage: "20.73–74"
+    volume: iliad-2
+    pages: [387]
+    topics: [myth]
+    story: battle-of-the-gods
+    says: >-
+      In the line of the gods the great river that gods call Xanthus and men
+      Scamander stands against Hephaestus.
+    quotes:
+      - text: "against Hephaestus the great, deep-eddying river, that gods call Xanthus, and men Scamander"
+        page: 387
+    names: [Hephaestus]
+  - id: b20-268
+    passage: "20.268–272"
+    volume: iliad-2
+    pages: [401]
+    topics: [names, domains]
+    says: >-
+      The spear of Aeneas does not break through the shield of Achilles: the
+      crook-foot god had welded five layers, two of bronze, two of tin and one
+      of gold.
+    quotes:
+      - text: "five layers had the crook-foot god welded, two of bronze, and two within of tin, and one of gold"
+        page: 401
+    names: [the crook-foot god]
+  - id: b21-328
+    passage: "21.328–341"
+    volume: iliad-2
+    pages: [443]
+    topics: [myth, parents, names]
+    story: battle-of-the-gods
+    says: >-
+      When the river is about to sweep Achilles away, Hera calls on her dear son
+      Hephaestus, "Crook-foot, my child", to burn the trees on the banks of
+      Xanthus and beset him with fire until she calls him off.
+    quotes:
+      - text: "she spake unto Hephaestus, her dear son: ‘ Rouse thee, Crook-foot, my child!"
+        page: 443
+      - text: "along the banks of Xanthus burn up his trees, and beset him about with fire"
+        page: 443
+    names: [Hephaestus, Crook-foot]
+  - id: b21-342
+    passage: "21.342–367"
+    volume: iliad-2
+    pages: [443, 445]
+    topics: [myth, domains]
+    story: battle-of-the-gods
+    says: >-
+      Hephaestus kindles a blazing fire. It burns the dead on the plain, then
+      the trees and plants along the river, and makes the water boil. The river
+      begs him to stop: no god can vie with him.
+    quotes:
+      - text: "Hephaestus made ready wondrous-blazing fire"
+        page: 443
+      - text: "against the River he turned his gleaming flame"
+        page: 443
+      - text: "Hephaestus, there is none of the gods that can vie with thee, nor will I fight thee, ablaze with fire as thou art"
+        page: 445
+    names: [Hephaestus, "Hephaestus of many wiles", wise-hearted Hephaestus]
+  - id: b21-367
+    passage: "21.367–382"
+    volume: iliad-2
+    pages: [445, 447]
+    topics: [myth, parents]
+    story: battle-of-the-gods
+    says: >-
+      The river turns to Hera, asks why her son torments him and swears never to
+      help the Trojans. Hera tells her glorious son to stop, since a god should
+      not be struck so for the sake of mortals, and Hephaestus quenches the fire.
+    quotes:
+      - text: "Hera, wherefore hath thy son beset my stream to afflict it beyond all others?"
+        page: 445
+      - text: "Hephaestus, withhold thee, my glorious son; it is nowise seemly thus to smite an immortal god for mortals’ sake"
+        page: 445
+      - text: "Hephaestus quenched his wondrous-blazing fire"
+        page: 447
+    names: [Hephaestus]
+
+silent:
+  - topic: siblings
+    how: "No hit calls anyone his brother or sister; Ares too is a son of Hera (5.892–893), without the word."
+  - topic: children
+    how: "No hit names a child of Hephaestus."
+  - topic: festivals
+    how: "No hit names a festival."

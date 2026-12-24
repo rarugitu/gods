@@ -1,0 +1,313 @@
+god: greek/dionysus
+source: homeric-hymns
+harvested: 2026-12-24
+
+search:
+  - how: "node tools/sources/find.ts greek/dionysus --source homeric-hymns --content text: 17 hits (hesiod-hymns), all read in context"
+  - how: "Hymns 1, 7 and 26, To Dionysus, were read whole (scan pages 343, 345, 485–489, 507)"
+  - how: "All English pages of the hymns were searched for Bacch-, Maenad, Semele, Thyone, Nysa, ivy, vine and wine. Not kept: 2.386 (Demeter like a Maenad) and Nysa in 2.17, where the god is not named"
+  - how: "Lines inside a page were counted on the facing Greek page (hymn 7.21–59 on the page images of scan pages 486 and 488)"
+coverage: full
+unread: ""
+
+passages:
+  # ------------------------------------------------ Hymn 1 (two fragments)
+  - id: hy1
+    passage: "1.1–6"
+    volume: hesiod-hymns
+    pages: [343]
+    topics: [myth, birth, parents, names, variant]
+    story: birth-of-dionysus
+    says: >-
+      Some say that Semele bore Dionysus to Zeus the thunder-lover at
+      Dracanum, some on a windy island, some in Naxos, others by the river
+      Alpheus; yet others that he was born in Thebes. The hymn says that all
+      these lie. It calls him Heaven-born and Insewn.
+    quotes:
+      - text: "some, in Naxos, O Heaven-born, Insewn"
+        page: 343
+      - text: "others by the deep-eddying river Alpheus that pregnant Semele bare you to Zeus the thunder-lover"
+        page: 343
+      - text: "And others yet, lord, say you were born in Thebes; but all these lie."
+        page: 343
+    names: [Heaven-born, Insewn, Semele, Zeus the thunder-lover]
+    note: >-
+      The title names the god ("TO DIONYSUS"). The stored text prints
+      "Tearus" for the second place; the Greek page has the name of Icarus.
+      Variant inside the source: the hymn rejects these birthplaces and puts
+      the birth at Nysa (1.6–9). Why he is called Insewn is told by an
+      editor's footnote on the page, not by the hymn (edition-notes).
+
+  - id: hy2
+    passage: "1.6–9"
+    volume: hesiod-hymns
+    pages: [343]
+    topics: [myth, birth, parents, variant]
+    story: birth-of-dionysus
+    says: >-
+      The Father of men and gods gave him birth far from men and secretly
+      from white-armed Hera. There is a mountain Nysa, high and richly
+      wooded, far off in Phoenice, near the streams of Aegyptus.
+    quotes:
+      - text: "The Father of men and gods gave you birth remote from men and secretly from white-armed Hera."
+        page: 343
+      - text: "Nysa, a mountain most high and richly grown with woods, far off in Phoenice, near the streams of Aegyptus"
+        page: 343
+    names: [The Father of men and gods, Hera, Nysa]
+    note: >-
+      The fragment breaks off here; that he was born at Nysa is not said
+      outright. Variant: 7.56–57 and 26.1–2 name Semele as the mother who
+      bore him to Zeus.
+
+  - id: hy3
+    passage: "1.10–12"
+    volume: hesiod-hymns
+    pages: [343]
+    topics: [worship]
+    says: >-
+      Men will lay up many offerings for "her" in her shrines, and mortals
+      shall always sacrifice perfect hecatombs to "you" at feasts each three
+      years.
+    quotes:
+      - text: "so shall mortals ever sacrifice perfect hecatombs to you at your feasts each three years"
+        page: 343
+    names: []
+    note: >-
+      A speech whose beginning is lost, spoken by the Son of Cronos (1.13).
+      "You" is the god of the hymn, Dionysus. A footnote on the page takes
+      "her" as Semele (edition-notes).
+
+  - id: hy4
+    passage: "1.17–21"
+    volume: hesiod-hymns
+    pages: [345]
+    topics: [names, worship, parents, domains]
+    says: >-
+      The singers begin and end their song with him. He is called Insewn and
+      Inspirer of frenzied women, and greeted together with his mother
+      Semele, whom men call Thyone.
+    quotes:
+      - text: "Be favourable, O Insewn, Inspirer of frenzied women ! we singers sing of you as we begin and as we end a strain"
+        page: 345
+      - text: "farewell, Dionysus, Insewn, with your other"
+        page: 345
+    names: [Insewn, Inspirer of frenzied women, Dionysus, Thyone]
+    note: "The stored text garbles 'mother Semele whom' into 'other Soncle com'; the Greek page beside it names Semele and Thyone (1.21)."
+
+  # ------------------------------------------------ Hymn 7: the pirates
+  - id: hy5
+    passage: "7.1–6"
+    volume: hesiod-hymns
+    pages: [485]
+    topics: [myth, parents, appearance]
+    story: dionysus-and-the-pirates
+    says: >-
+      Dionysus, son of glorious Semele, appears on a headland by the sea like
+      a youth in the first flush of manhood, with rich dark hair and a purple
+      robe on his strong shoulders.
+    quotes:
+      - text: "Dionysus, the son of glorious Semele"
+        page: 485
+      - text: "seeming like a stripling in the first flush of manhood: his rich, dark hair was waving about him, and on his strong shoulders he wore a purple robe"
+        page: 485
+    names: [Dionysus, Semele]
+
+  - id: hy6
+    passage: "7.6–15"
+    volume: hesiod-hymns
+    pages: [485]
+    topics: [myth, appearance]
+    story: dionysus-and-the-pirates
+    says: >-
+      Tyrsenian pirates seize him and put him on board, taking him for the son
+      of kings. They try to bind him, but the bonds fall from his hands and
+      feet, and he sits with a smile in his dark eyes.
+    quotes:
+      - text: "Tyrsenian"
+        page: 485
+      - text: "seizing him straightway, put him on board their ship exultingly; for they thought him the son of heaven-nurtured kings"
+        page: 485
+      - text: "the bonds would not hold him, and the withes fell far away from his hands and feet: and he sat with a smile in his dark eyes"
+        page: 485
+    names: [Tyrsenian pirates]
+    note: "'Him' is Dionysus (7.1, same page). A footnote says who the Tyrsenians are not (edition-notes)."
+
+  - id: hy7
+    passage: "7.15–31"
+    volume: hesiod-hymns
+    pages: [485, 487]
+    topics: [myth]
+    story: dionysus-and-the-pirates
+    says: >-
+      The helmsman understands that they have taken a god, Zeus or Apollo or
+      Poseidon, and urges them to set him free on the shore. The master mocks
+      him: the captive will tell of his friends, his wealth and his brothers.
+    quotes:
+      - text: "what god is this whom you have taken and bind, strong that he is?"
+        page: 485
+      - text: "let us set him free upon the dark shore at once"
+        page: 487
+      - text: "in the end he will speak out and tell us his friends and all his wealth and his brothers"
+        page: 487
+    names: [Zeus, Apollo, Poseidon]
+
+  - id: hy8
+    passage: "7.32–42"
+    volume: hesiod-hymns
+    pages: [487]
+    topics: [myth, symbols, domains]
+    story: dionysus-and-the-pirates
+    says: >-
+      Under sail, strange things are seen: sweet wine runs through the ship, a
+      vine with many clusters spreads along the top of the sail, dark ivy with
+      flowers and berries twines about the mast, and garlands cover the
+      thole-pins.
+    quotes:
+      - text: "sweet, fragrant wine ran streaming throughout all the black ship"
+        page: 487
+      - text: "all at once a vine spread out both ways along the top of the sail with many clusters hanging down from it, and a dark ivy-plant twined about the mast"
+        page: 487
+    names: []
+
+  - id: hy9
+    passage: "7.42–48"
+    volume: hesiod-hymns
+    pages: [487]
+    topics: [myth, symbols]
+    story: dionysus-and-the-pirates
+    says: >-
+      The pirates at last bid the helmsman put to land. But the god becomes a
+      dreadful lion in the bows, roaring loudly, and creates a shaggy bear
+      amidships.
+    quotes:
+      - text: "But the god changed into a dreadful"
+        page: 487
+      - text: "lion there on the ship, in the bows, and roared loudly: amidships also he showed his wonders and created a shaggy bear which stood up ravening"
+        page: 487
+    names: []
+    note: "'The god' is Dionysus (7.1, scan page 485)."
+
+  - id: hy10
+    passage: "7.48–53"
+    volume: hesiod-hymns
+    pages: [487, 489]
+    topics: [myth]
+    story: dionysus-and-the-pirates
+    says: >-
+      The sailors flee to the stern and crowd about the helmsman. The lion
+      springs on the master and seizes him; the rest leap into the sea and are
+      changed into dolphins.
+    quotes:
+      - text: "suddenly the lion sprang upon the master and seized him"
+        page: 489
+      - text: "they leapt out overboard one and all into the bright sea, escaping from a miserable fate, and were changed into dolphins"
+        page: 489
+    names: []
+
+  - id: hy11
+    passage: "7.53–57"
+    volume: hesiod-hymns
+    pages: [489]
+    topics: [myth, names, parents]
+    story: dionysus-and-the-pirates
+    says: >-
+      Dionysus has mercy on the helmsman and makes him altogether happy. He
+      names himself loud-crying Dionysus, whom Semele, daughter of Cadmus,
+      bore of union with Zeus.
+    quotes:
+      - text: "on the helmsman Dionysus had mercy and held him back and made him altogether happy"
+        page: 489
+      - text: "I am loud-crying Dionysus whom Cadmus’ daughter Semele bare of union with Zeus."
+        page: 489
+    names: [Dionysus, loud-crying Dionysus, Semele, Cadmus, Zeus]
+    note: "Dionysus speaks the second quote. In 7.55 the word by which he addresses the helmsman is damaged ('good . . .')."
+
+  - id: hy12
+    passage: "7.58–59"
+    volume: hesiod-hymns
+    pages: [489]
+    topics: [domains]
+    says: >-
+      Whoever forgets the child of fair-faced Semele can in no way order sweet
+      song.
+    quotes:
+      - text: "Hail, child of fair-faced Semele! He who forgets you can in no wise order sweet song."
+        page: 489
+    names: [child of fair-faced Semele]
+
+  # ------------------------------------------------ Hymn 19, To Pan
+  - id: hy13
+    passage: "19.45–47"
+    volume: hesiod-hymns
+    pages: [501, 503]
+    topics: [names, other]
+    says: >-
+      When Hermes shows his newborn son to the gods, all are glad, and
+      Bacchic Dionysus most of all; they call the boy Pan.
+    quotes:
+      - text: "all the immortals were glad in heart"
+        page: 501
+      - text: "Dionysus in especial; and they called the boy Pan"
+        page: 503
+    names: [Bacchie Dionysus, Pan]
+    note: "The stored text misreads 'Bacchic' as 'Bacchie'."
+
+  # ------------------------------------------------ Hymn 26
+  - id: hy14
+    passage: "26.1–6"
+    volume: hesiod-hymns
+    pages: [507]
+    topics: [myth, birth, parents, names]
+    story: birth-of-dionysus
+    says: >-
+      Ivy-crowned Dionysus, the loud-crying god, is the son of Zeus and
+      Semele. The Nymphs receive him from his father and bring him up in the
+      dells of Nysa, where by his father's will he grows up in a
+      sweet-smelling cave, counted among the immortals.
+    quotes:
+      - text: "ivy-crowned Dionysus, the loud-crying god, splendid son of Zeus and"
+        page: 507
+      - text: "from the lord his father and fostered and nurtured him carefully in the dells of Nysa, where by the will of his father he grew up in a sweet-smelling cave, being reckoned among the immortals"
+        page: 507
+    names: [ivy-crowned Dionysus, loud-crying god, Zeus, Semele, Nymphs, Nysa]
+
+  - id: hy15
+    passage: "26.7–10"
+    volume: hesiod-hymns
+    pages: [507]
+    topics: [myth, symbols, appearance]
+    story: wanderings-of-dionysus
+    says: >-
+      Once grown, he wanders continually through the wooded valleys, thickly
+      wreathed with ivy and laurel. The Nymphs follow him as their leader, and
+      the forest is filled with their outcry.
+    quotes:
+      - text: "then began he to wander continually through the woody coombes, thickly wreathed with ivy and laurel"
+        page: 507
+      - text: "the Nymphs followed in his train with him for their leader; and the boundless forest was filled with their outcry"
+        page: 507
+    names: [Nymphs]
+    note: "'He' is Dionysus (26.1, same page). The lines name no country and no Maenads."
+
+  - id: hy16
+    passage: "26.11–13"
+    volume: hesiod-hymns
+    pages: [507]
+    topics: [names, domains, worship]
+    says: >-
+      The hymn greets Dionysus as god of abundant clusters and asks that the
+      singers may come again rejoicing to this season for many a year.
+    quotes:
+      - text: "hail to you, Dionysus, god of abundant clusters! Grant that we may come again rejoicing to this season"
+        page: 507
+    names: ["Dionysus, god of abundant clusters"]
+
+silent:
+  - topic: siblings
+    how: "No hit names one; in 7.31 the master only guesses at the captive's brothers."
+  - topic: consorts
+    how: "No hit names a wife or beloved; Ariadne is not in the hymns."
+  - topic: children
+    how: "No hit names one."
+  - topic: festivals
+    how: "1.11–12 speaks of feasts each three years and 26.12 of 'this season', but no festival has a name or date."

@@ -1,0 +1,325 @@
+god: greek/aphrodite
+source: hyginus
+harvested: 2026-12-24
+
+# Latin compendium in Schmidt's edition: `says` is our own English and keeps
+# the Latin names (Venus is Aphrodite, Mars Ares, Vulcan Hephaestus, Jupiter
+# Zeus). The stored text is badly recognised: quotes are cut around damaged
+# words and line-end hyphens and give the text exactly as stored; `names` have
+# recognition errors undone. The critical apparatus at the foot of the page is
+# the editor's and was not harvested.
+search:
+  - how: "node tools/sources/find.ts greek/aphrodite --source hyginus --content text: 46 hits, all sure; each read in its context"
+  - how: "Second search of scan pages 71–215 for misread or divided forms (\"Yenus\", \"Yenerem\"), for Aphrodite and for Adonis: no further passage"
+coverage: full
+unread: ""
+
+passages:
+  - id: genealogies
+    work: genealogies
+    passage: "p. 12"
+    volume: hyginus
+    pages: [74]
+    topics: [parents, children]
+    says: >-
+      Venus is the daughter of Jupiter and Dione. Her children by Mars are
+      Harmonia and Formido (Fear).
+    quotes:
+      - text: "Ex Dione et love Venus"
+        page: 74
+      - text: "ex Venere et Marte Harmonia et"
+        page: 74
+    names: [Dione, Jupiter, Venus, Mars, Harmonia, Formido]
+    note: "Stored \"love\" is Iove. A printed line number stands between \"Harmonia et\" and \"Formido\"."
+
+  - id: f197
+    work: fabulae
+    passage: "197 p. 126"
+    volume: hyginus
+    pages: [188]
+    topics: [birth, symbols, worship, variant]
+    says: >-
+      An egg of wonderful size is said to have fallen from heaven into the
+      river Euphrates. Fishes rolled it to the bank, doves sat on it, and when
+      it was warm it hatched Venus, who was afterwards called the Syrian
+      goddess. Because of this the Syrians do not eat fish and doves but count
+      them among the gods.
+    quotes:
+      - text: "In Euphratem flumen de coelo ovum mira magnitudine cecidisse"
+        page: 188
+      - text: "excalfactum exclusisse Yenerem; quae postea dea"
+        page: 188
+      - text: "et ob id Syri pisces non edunt et columbas ex deorum"
+        page: 188
+    names: [Euphrates, Venus, Syria]
+    note: "Variant: against the daughter of Jupiter and Dione in the genealogies (hyginus/genealogies). The goddess of this tale is the Syrian one. Stored \"Yenerem\" is Venerem; the sentence on the fishes and doves is damaged and the editor marks a gap before it."
+
+  - id: f148
+    work: fabulae
+    passage: "148 p. 21–22"
+    volume: hyginus
+    pages: [83, 84]
+    topics: [myth, consorts, children]
+    story: ares-and-aphrodite
+    says: >-
+      Vulcan learned that Venus lay with Mars in secret. He made a chain of
+      adamant and set it round the bed, and Mars fell with Venus into the
+      snare and could not free himself. The Sun reported it to Vulcan, who saw
+      them lying naked and called all the gods together. From that union
+      Harmonia was born. Venus was ever after an enemy to the children of the
+      Sun because he had told.
+    quotes:
+      - text: "Vulcanus cum resciit Venerem cum Marte clam"
+        page: 83
+      - text: "concidit cum Venere in plagas, adeo ut"
+        page: 84
+      - text: "deos omnes convocavit"
+        page: 84
+      - text: "progeniem eius semper fuit"
+        page: 84
+    names: [Vulcan, Venus, Mars, Sol, Harmonia]
+    note: "The last sentence is damaged (\"Soli autem Venus ob in di cium fad progeniem eius semper fuit inimica\": ob indicium, because he told). Fable 40 p. 69 gives another cause for her anger at Pasiphae, the Sun's daughter."
+
+  - id: f92
+    work: fabulae
+    passage: "92 p. 87–88"
+    volume: hyginus
+    pages: [149, 150]
+    topics: [myth]
+    story: judgement-of-paris
+    says: >-
+      At the wedding of Thetis and Peleus Discordia, who had not been invited,
+      threw an apple in at the door for the most beautiful to pick up. Juno,
+      Venus and Minerva each claimed it. Jupiter had Mercury lead them to Mount
+      Ida, to Paris. Venus promised him Helen, the most beautiful of all women,
+      as his wife. Paris preferred her gift to the others and judged Venus the
+      most beautiful. For this Juno and Minerva were enemies of the Trojans.
+      Urged on by Venus, he carried Helen off from Sparta.
+    quotes:
+      - text: "dicit quae esset formosissima attolleret. lune Venus Minerva"
+        page: 149
+      - text: "Yenus autem Helenam Tyndarei filiam formosissimam omnium"
+        page: 150
+      - text: "Veneremque pulcherrimam esse iudicavit"
+        page: 150
+    names: [Jupiter, Thetis, Peleus, Eris, Discordia, Juno, Venus, Minerva, Mercury, Ida, Alexander, Paris, Helen, Tyndareus, Menelaus, Troy]
+    note: "Hyginus says only \"malum\", an apple, not a golden one. Stored \"lune\" is Iuno, \"Yenus\" Venus."
+
+  - id: f94
+    work: fabulae
+    passage: "94 p. 88"
+    volume: hyginus
+    pages: [150]
+    topics: [myth, children]
+    story: anchises-struck-by-lightning
+    says: >-
+      Venus loved Anchises and lay with him, and bore him Aeneas. She forbade
+      him to speak of it among men. Anchises told it over wine among his
+      companions, and Jupiter struck him with a thunderbolt. Some say that he
+      died a natural death.
+    quotes:
+      - text: "Yenus Anchisam Assaraci filium amasse et cum eo concubuisse"
+        page: 150
+      - text: "ex quo procreavit Aeneam eique praecepit, ne id apud"
+        page: 150
+      - text: "ob id a love fulmine est ictus."
+        page: 150
+    names: [Venus, Anchises, Assaracus, Aeneas, Jupiter]
+    note: "Stored \"Yenus\" is Venus, \"love\" Iove. Fable 270 p. 145 counts Anchises among the most beautiful men, \"whom Venus loved\"."
+
+  - id: f58
+    work: fabulae
+    passage: "58 p. 60"
+    volume: hyginus
+    pages: [122]
+    topics: [myth]
+    story: adonis
+    says: >-
+      Smyrna was the daughter of Cinyras, king of the Assyrians. Her mother
+      had set her beauty above that of Venus, and Venus punished the mother by
+      making Smyrna love her own father. Afterwards Venus pitied her and
+      changed her into the tree from which myrrh flows. From it Adonis was
+      born, who avenged his mother's punishment on Venus.
+    quotes:
+      - text: "anteposuerat, Venus matris poenas exequens Smymae infandum"
+        page: 122
+      - text: "Venus postea miserta est et in"
+        page: 122
+      - text: "est Adonis, qui matris poenas a Venere est insecutus."
+        page: 122
+    names: [Smyrna, Cinyras, Venus, Adonis]
+    note: "Stored \"Smymae\" is Smyrnae. Fable 271 p. 146 names Adonis, son of Cinyras and Smyrna, among the most beautiful youths, \"whom Venus loved\"."
+
+  - id: f251
+    work: fabulae
+    passage: "251 p. 139"
+    volume: hyginus
+    pages: [201]
+    topics: [myth]
+    story: adonis
+    says: >-
+      Adonis, son of Cinyras and Smyrna, is in the list of those who by leave
+      of the Fates came back from the lower world: he did so by the will of
+      Venus.
+    quotes:
+      - text: "filius voluntate Venerìs"
+        page: 201
+    names: [Adonis, Cinyras, Smyrna, Venus]
+    note: "Stored \"Ginyrae et Zmyrnae\"."
+
+  - id: f15
+    work: fabulae
+    passage: "15 p. 50"
+    volume: hyginus
+    pages: [112]
+    topics: [myth, worship]
+    story: lemnian-women
+    says: >-
+      For some years the women of Lemnos had made no offerings to Venus. By her
+      anger their husbands took Thracian wives and scorned them. Then, driven by
+      the same Venus, the women of Lemnos killed all the men on the island,
+      except that Hypsipyle hid her father Thoas.
+    quotes:
+      - text: "In insula Lemno mulieres Veneri sacra aliquot annos non"
+        page: 112
+      - text: "cuius ira viri earum Thressas uxores duxerunt"
+        page: 112
+      - text: "Àt Lemniades eiusdem Veneris impulsu coniuratae genus"
+        page: 112
+    names: [Lemnos, Venus, Hypsipyle, Thoas]
+    note: "Told in the source as part of the voyage of the Argonauts, who land on Lemnos next."
+
+  - id: f22
+    work: fabulae
+    passage: "22 p. 53"
+    volume: hyginus
+    pages: [115]
+    topics: [myth]
+    story: voyage-of-the-argo
+    says: >-
+      Juno asked Venus to put love for Jason into Medea.
+    quotes:
+      - text: "petit a Venere ut Medeae amorem ini[i]ceret."
+        page: 115
+    names: [Juno, Venus, Medea, Jason]
+    note: ""
+
+  - id: f14
+    work: fabulae
+    passage: "14 p. 48"
+    volume: hyginus
+    pages: [110]
+    topics: [myth]
+    story: voyage-of-the-argo
+    says: >-
+      Butes, son of Teleon, was overcome by the sweet song of the Sirens and
+      threw himself into the sea to swim to them. Venus saved him, and the
+      waves carried him to Lilybaeum.
+    quotes:
+      - text: "Sirenum et nataturus ad eas in mare se praecipitavit. eum Venus"
+        page: 110
+      - text: "delatum fluctibus Lilybaeo servavit."
+        page: 110
+    names: [Butes, Teleon, Orpheus, Sirens, Venus, Lilybaeum]
+    note: "Eryx is a son of Venus and Butes in fable 260 p. 144, which the editor brackets as taken over from Servius."
+
+  - id: f40
+    work: fabulae
+    passage: "40 p. 69"
+    volume: hyginus
+    pages: [131]
+    topics: [myth, variant]
+    story: minos-and-the-bull
+    says: >-
+      Pasiphae, daughter of the Sun and wife of Minos, had made no offerings
+      to Venus for some years. For this Venus put into her an unspeakable love
+      for a bull.
+    quotes:
+      - text: "quot annos non fecerat. ob id Venus amorem infandunx illi obiecit,"
+        page: 131
+      - text: "ut taurum illa amaret."
+        page: 131
+    names: [Pasiphae, Sol, Minos, Venus]
+    note: "Variant: in other sources the passion is sent by Poseidon because Minos kept back the bull; compare the entries under minos-and-the-bull in evidence/greek/poseidon. Stored \"infandunx\" is infandum."
+
+  - id: f185
+    work: fabulae
+    passage: "185 p. 117"
+    volume: hyginus
+    pages: [179]
+    topics: [myth, symbols]
+    story: atalanta
+    says: >-
+      Hippomenes received from Venus three apples of great beauty and the
+      advice how to use them. He threw them down in the race, and Atalanta
+      stopped to pick them up and lost. He forgot that he had won by the favour
+      of Venus and did not thank her. In her anger, while he sacrificed to
+      Jupiter the Victor on Mount Parnassus, she inflamed him with desire, and
+      he lay with Atalanta in the sanctuary. Jupiter changed them into a lion
+      and a lioness, to whom the gods deny the intercourse of Venus.
+    quotes:
+      - text: "hic enim a Venere mala tria"
+        page: 179
+      - text: "grates ei non egit. irata Venere in monte Parnaso"
+        page: 179
+      - text: "quos luppiter ob id factum in leonem et leam convertit, quibus dii"
+        page: 179
+    names: [Hippomenes, Venus, Atalanta, Jupiter, Parnassus]
+    note: "The apples are only \"of outstanding beauty\" when Venus gives them, but Atalanta stops to admire the gold (\"ammiratur aurum\")."
+
+  - id: f112
+    work: fabulae
+    passage: "112 p. 99"
+    volume: hyginus
+    pages: [161]
+    topics: [myth]
+    story: rescue-of-aeneas
+    says: >-
+      In the list of the duels at Troy, Venus snatched Alexander (Paris) away
+      from Menelaus and saved Aeneas from Diomedes.
+    quotes:
+      - text: "Alexandrum Venus eripuit"
+        page: 161
+      - text: "Diomedes cum Aenea: Aeneam servavit Venus"
+        page: 161
+    names: [Menelaus, Alexander, Venus, Diomedes, Aeneas]
+    note: "In the Iliad Apollo completes the rescue of Aeneas; Hyginus names only Venus."
+
+  - id: f165
+    work: fabulae
+    passage: "165 p. 19"
+    volume: hyginus
+    pages: [81]
+    topics: [myth]
+    story: marsyas
+    says: >-
+      Minerva played the pipes at a banquet of the gods, and Juno and Venus
+      laughed at her because of her puffed cheeks. So she threw the pipes away.
+    quotes:
+      - text: "deorum cantatum venisse. lune et Venus cum eam ìrriderent,"
+        page: 81
+    names: [Minerva, Juno, Venus, Marsyas]
+    note: "Stored \"lune\" is Iuno."
+
+  - id: f271
+    work: fabulae
+    passage: "271 p. 146"
+    volume: hyginus
+    pages: [208]
+    topics: [children]
+    says: >-
+      The most beautiful youths include the son of Mercury and Venus who is
+      called Hermaphroditus.
+    quotes:
+      - text: "Mercurii et Venerìs filius qui hermaphroditus"
+        page: 208
+    names: [Mercury, Venus, Hermaphroditus]
+    note: "Stands under the name Atlantius in the list; the editor suspects the words come from Ovid (Met. 4.368)."
+
+silent:
+  - topic: festivals
+    how: "All 46 hits read: offerings on Lemnos and in Crete are named, no feast"
+  - topic: appearance
+    how: "All 46 hits read: she is judged the most beautiful, but not described"
+  - topic: names
+    how: "All 46 hits read: no by-name except \"the Syrian goddess\" in fable 197"

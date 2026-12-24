@@ -1,0 +1,444 @@
+god: greek/aphrodite
+source: homeric-hymns
+harvested: 2026-12-24
+
+search:
+  - how: "node tools/sources/find.ts greek/aphrodite --source homeric-hymns --content text: 48 hits (hesiod-hymns), all read in context; of the 6 flagged 'daughter of Zeus', 5.8, 29 (scan page 511) and 31.1 are Athena and Calliope"
+  - how: "Hymns 5, 6 and 10, To Aphrodite, were read whole (scan pages 463–485, 491)"
+  - how: "Lines inside a page were counted on the facing Greek page (5.170–198 and 5.286–293 and hymn 6.1–18 on the page images of scan pages 474 and 482)"
+coverage: full
+unread: ""
+
+passages:
+  - id: hy1
+    passage: "2.101–102"
+    volume: hesiod-hymns
+    pages: [353]
+    topics: [domains, names]
+    says: >-
+      Demeter looks like an old woman cut off from childbearing and from the
+      gifts of garland-loving Aphrodite.
+    quotes:
+      - text: "who is cut off from childbearing and the gifts of"
+        page: 353
+      - text: "garland-loving Aphrodite"
+        page: 353
+    names: [garland-loving Aphrodite]
+
+  - id: hy2
+    passage: "3.194–196"
+    volume: hesiod-hymns
+    pages: [395]
+    topics: [parents, other]
+    says: >-
+      Aphrodite, daughter of Zeus, dances among the gods with the Graces, the
+      Seasons, Harmonia and Hebe, holding each other by the wrist.
+    quotes:
+      - text: "rich-tressed Graces and cheerful Seasons dance with Harmonia and Hebe and Aphrodite, daughter of"
+        page: 395
+      - text: "Zeus, holding each other by the wrist"
+        page: 395
+    names: ["Aphrodite, daughter of Zeus", Graces, Seasons, Harmonia, Hebe]
+    note: "The hymn does not say whose daughter Harmonia is."
+
+  # ------------------------------------------------ Hymn 5: her power
+  - id: hy3
+    passage: "5.1–6"
+    volume: hesiod-hymns
+    pages: [463]
+    topics: [domains, names]
+    says: >-
+      Golden Aphrodite the Cyprian stirs up sweet passion in the gods and
+      subdues mortal men, birds and all creatures of land and sea; all love
+      the deeds of rich-crowned Cytherea.
+    quotes:
+      - text: "golden Aphrodite the Cyprian, who stirs up sweet passion in the gods and"
+        page: 463
+      - text: "subdues the tribes of mortal men and birds that fly in air and all the many creatures that the dry land rears, and all that the sea"
+        page: 463
+    names: [golden Aphrodite, the Cyprian, rich-crowned Cytherea]
+
+  - id: hy4
+    passage: "5.7–33"
+    volume: hesiod-hymns
+    pages: [463, 465]
+    topics: [domains]
+    says: >-
+      Three hearts she cannot bend or ensnare: Athene, who delights in war and
+      crafts; Artemis, who loves archery and hunting; and the maiden Hestia,
+      who swore to stay a maiden.
+    quotes:
+      - text: "Yet there are three hearts that she cannot bend nor yet ensnare."
+        page: 463
+      - text: "Nor yet does the pure maiden Hestia love Aphrodite’s works."
+        page: 463
+      - text: "Of these three Aphrodite cannot bend or ensnare the hearts."
+        page: 465
+    names: [Aphrodite, laughter-loving Aphrodite, Athene, Artemis, Hestia]
+
+  - id: hy5
+    passage: "5.34–44"
+    volume: hesiod-hymns
+    pages: [465]
+    topics: [domains]
+    says: >-
+      No one else, god or mortal, has escaped her. She beguiles even the heart
+      of Zeus whenever she pleases and mates him with mortal women, unknown to
+      Hera.
+    quotes:
+      - text: "there is nothing among the blessed gods or among mortal men that has escaped Aphrodite. Even the heart of Zeus, who delights in thunder, is led astray by her"
+        page: 465
+    names: [Aphrodite, Zeus, Hera]
+
+  # ------------------------------------------------ Hymn 5: Anchises
+  - id: hy6
+    passage: "5.45–57"
+    volume: hesiod-hymns
+    pages: [465, 467]
+    topics: [myth, consorts]
+    story: aphrodite-and-anchises
+    says: >-
+      Zeus casts on Aphrodite herself desire for a mortal man, so that she
+      should not boast among the gods that she had mated them with mortals. He
+      gives her desire for Anchises, who tends cattle on Ida and looks like
+      the gods. When she sees him, she loves him.
+    quotes:
+      - text: "But upon Aphrodite herself Zeus cast sweet"
+        page: 465
+      - text: "mockingly among all the gods that she had joined the gods in love with mortal women"
+        page: 465
+      - text: "he put in her heart sweet desire for Anchises who was tending cattle at that time among the steep hills of many-fountained Ida"
+        page: 467
+    names: [Aphrodite, laughter-loving Aphrodite, Zeus, Anchises]
+
+  - id: hy7
+    passage: "5.58–65"
+    volume: hesiod-hymns
+    pages: [467]
+    topics: [myth, worship, appearance]
+    story: aphrodite-and-anchises
+    says: >-
+      She goes to Paphos in Cyprus, to her precinct, altar and sweet-smelling
+      temple. The Graces bathe her with heavenly oil, and she puts on rich
+      clothes and gold.
+    quotes:
+      - text: "She went to Cyprus, to Paphos, where her precinct is and fragrant altar, and passed into her sweet-smelling temple."
+        page: 467
+      - text: "there the Graces bathed her with heavenly oil"
+        page: 467
+    names: [laughter-loving Aphrodite, Graces, Cyprus, Paphos]
+
+  - id: hy8
+    passage: "5.66–74"
+    volume: hesiod-hymns
+    pages: [467]
+    topics: [myth, domains, symbols]
+    story: aphrodite-and-anchises
+    says: >-
+      She comes through the clouds to Ida, mother of wild creatures. Grey
+      wolves, lions, bears and leopards follow her fawning; she is glad and
+      puts desire in them, so that they all mate, two together.
+    quotes:
+      - text: "After her came grey wolves, fawning on her, and grim-eyed lions, and bears, and fleet leopards"
+        page: 467
+      - text: "put desire in their breasts, so that they all mated, two together, about the shadowy coombes"
+        page: 467
+    names: [Ida, Troy]
+    note: "'She' is Aphrodite (5.65, same page). The animals follow her in this scene; the lines do not call them hers."
+
+  - id: hy9
+    passage: "5.75–90"
+    volume: hesiod-hymns
+    pages: [467, 469]
+    topics: [myth, parents, appearance]
+    story: aphrodite-and-anchises
+    says: >-
+      She finds Anchises alone, playing the lyre, and stands before him in the
+      form of a pure maiden, so that he should not be frightened. She wears a
+      robe of gold brighter than fire, brooches, earrings like flowers and
+      necklaces.
+    quotes:
+      - text: "And Aphrodite, the daughter of Zeus stood before him, being like a pure maiden in height and mien"
+        page: 467
+      - text: "clad in a robe out-shining the brightness of fire, a splendid robe of gold"
+        page: 469
+      - text: "she wore twisted brooches and shining earrings in the form of flowers; and round her soft throat were lovely necklaces"
+        page: 469
+    names: ["Aphrodite, the daughter of Zeus", Anchises]
+    note: "The edition prints the lines about the robe and the jewels in another order than their numbers (86, 89, 90, 87, 88)."
+
+  - id: hy10
+    passage: "5.91–106"
+    volume: hesiod-hymns
+    pages: [469]
+    topics: [myth]
+    story: aphrodite-and-anchises
+    says: >-
+      Anchises, seized with love, greets her as one of the goddesses,
+      promises her an altar on a high peak with offerings at all seasons, and
+      asks for honour among the Trojans, strong offspring and a long life.
+    quotes:
+      - text: "I will make you an altar upon a high peak in a far seen place, and will sacrifice rich offerings to you at all seasons."
+        page: 469
+    names: [Anchises, golden Aphrodite]
+    note: "Anchises speaks; golden Aphrodite is one of those he guesses at."
+
+  - id: hy11
+    passage: "5.107–142"
+    volume: hesiod-hymns
+    pages: [469, 471, 473]
+    topics: [myth, parents]
+    story: aphrodite-and-anchises
+    says: >-
+      Aphrodite says that she is a mortal, daughter of Otreus who rules
+      Phrygia, and that Hermes carried her from the dance of Artemis to be the
+      wife of Anchises. She asks him to show her to his parents and to prepare
+      the marriage.
+    quotes:
+      - text: "Thereupon Aphrodite the daughter of Zeus answered him"
+        page: 469
+      - text: "know that I am no goddess"
+        page: 469
+      - text: "he said that I should be called the wedded wife of Anchises, and should bear you goodly children"
+        page: 471
+    names: [Aphrodite the daughter of Zeus, Anchises, Otreus, Slayer of Argus, Artemis]
+    note: "Her story is a disguise: she takes it back at 5.177–179 and 5.286–288."
+
+  - id: hy12
+    passage: "5.143–167"
+    volume: hesiod-hymns
+    pages: [473]
+    topics: [myth, consorts]
+    story: aphrodite-and-anchises
+    says: >-
+      She puts desire in his heart. Anchises says that no god or man shall
+      hold him back, leads her to his bed, spread with skins of bears and
+      lions he had slain, takes off her jewels and lies with her, not clearly
+      knowing what he does.
+    quotes:
+      - text: "the goddess put sweet desire in his heart"
+        page: 473
+      - text: "Then by the will of the gods and destiny he lay with her, a mortal man with an immortal goddess, not clearly knowing what he did."
+        page: 473
+    names: [laughter-loving Aphrodite, Anchises]
+
+  - id: hy13
+    passage: "5.168–190"
+    volume: hesiod-hymns
+    pages: [473, 475]
+    topics: [myth, appearance]
+    story: aphrodite-and-anchises
+    says: >-
+      She pours sleep on Anchises, dresses, and stands by the couch: her head
+      reaches the roof-tree and unearthly beauty shines from her cheeks. She
+      wakes him. He is afraid, hides his face and begs her not to leave him a
+      palsied life among men.
+    quotes:
+      - text: "her head reached to the well-hewn roof-tree"
+        page: 475
+      - text: "cheeks shone unearthly beauty such as belongs to rich-crowned Cytherea"
+        page: 475
+      - text: "leave me not to lead a palsied life among men, but have pity on me; for he who"
+        page: 475
+    names: [Aphrodite, rich-crowned Cytherea, Anchises, son of Dardanus]
+    note: "In the stored text the first line of scan page 475 ('flowery pastures, even then Aphrodite poured soft') stands at the foot of the page."
+
+  - id: hy14
+    passage: "5.191–199"
+    volume: hesiod-hymns
+    pages: [475, 477]
+    topics: [myth, children, parents]
+    story: aphrodite-and-anchises
+    says: >-
+      Aphrodite tells him to have no fear, for he is dear to the gods. He
+      shall have a son who shall reign among the Trojans, and children's
+      children after him. His name shall be Aeneas, because she felt awful
+      grief at having lain in the bed of a mortal.
+    quotes:
+      - text: "you shall have a dear son who shall reign among the Trojans, and children’s children after him, springing up continually. His name shall be Aeneas"
+        page: 475
+      - text: "I felt awful grief in that I laid me in the bed of a"
+        page: 477
+    names: [Aphrodite the daughter of Zeus, Anchises, Aeneas]
+    note: "Aphrodite speaks. A footnote explains the play on the name in Greek (edition-notes)."
+
+  - id: hy15
+    passage: "5.200–246"
+    volume: hesiod-hymns
+    pages: [477, 479]
+    topics: [myth]
+    story: aphrodite-and-anchises
+    says: >-
+      She says that the men of his race are the most like the gods, and tells
+      of Ganymedes, whom Zeus carried off, and of Tithonus, for whom Eos asked
+      deathless life but forgot to ask youth. She would not have Anchises live
+      so; as it is, old age will soon enshroud him.
+    quotes:
+      - text: "yet are those of your race always the most like to gods of all mortal men in beauty and in stature"
+        page: 477
+      - text: "I would not have you be deathless among the deathless gods and live continually after such sort."
+        page: 479
+    names: [Zeus, Ganymedes, Eos, Tithonus, Tros]
+    note: "Aphrodite speaks to Anchises."
+
+  - id: hy16
+    passage: "5.247–255"
+    volume: hesiod-hymns
+    pages: [479]
+    topics: [myth, children, domains]
+    story: aphrodite-and-anchises
+    says: >-
+      She will have great shame among the gods because of him. Until now they
+      feared the wiles by which she mated them all with mortal women; now she
+      has lost this power, for she has conceived a child by a mortal man.
+    quotes:
+      - text: "And now because of you I shall have great shame among the deathless gods henceforth, continually."
+        page: 479
+      - text: "I mated all the immortals with mortal women, making them all subject to my will"
+        page: 479
+      - text: "who have gotten a child beneath my girdle, mating with a mortal man"
+        page: 479
+    names: []
+    note: "Aphrodite speaks to Anchises (5.191–192, scan page 475)."
+
+  - id: hy17
+    passage: "5.256–280"
+    volume: hesiod-hymns
+    pages: [481]
+    topics: [myth, children]
+    story: aphrodite-and-anchises
+    says: >-
+      The mountain Nymphs shall bring up the child and show him to his father
+      when he reaches boyhood; she herself will come towards the fifth year
+      and bring him her son. Anchises is then to take him to windy Ilion.
+    quotes:
+      - text: "the deep-breasted mountain Nymphs who inhabit this great and holy mountain shall bring him up"
+        page: 481
+      - text: "I will come here again towards the fifth year and bring you my son"
+        page: 481
+    names: [Nymphs, Ilion]
+    note: "Aphrodite speaks. The hymn gives both visits, by the goddesses and by herself, one after the other (5.274–277)."
+
+  - id: hy18
+    passage: "5.281–291"
+    volume: hesiod-hymns
+    pages: [481, 483]
+    topics: [myth]
+    story: aphrodite-and-anchises
+    says: >-
+      If anyone asks, he is to say that the mother is one of the Nymphs. If he
+      boasts that he lay with Aphrodite, Zeus will smite him with a
+      thunderbolt. With that she soars up to heaven.
+    quotes:
+      - text: "say he is the offspring of one of the flower-like Nymphs who inhabit this forest-clad hill"
+        page: 481
+      - text: "Aphrodite, Zeus will smite you in his anger with a smoking thunderbolt"
+        page: 483
+      - text: "When the goddess had so spoken, she soared up to windy heaven."
+        page: 483
+    names: [Aphrodite, Zeus, Nymphs]
+    note: "The hymn does not say whether Anchises kept the secret."
+
+  - id: hy19
+    passage: "5.292"
+    volume: hesiod-hymns
+    pages: [483]
+    topics: [worship, names]
+    says: >-
+      The hymn hails her as queen of well-builded Cyprus.
+    quotes:
+      - text: "Hail, goddess, queen of well-builded Cyprus"
+        page: 483
+    names: [queen of well-builded Cyprus]
+
+  # ------------------------------------------------ Hymn 6
+  - id: hy20
+    passage: "6.1–5"
+    volume: hesiod-hymns
+    pages: [483]
+    topics: [myth, birth, domains, names]
+    story: birth-of-aphrodite
+    says: >-
+      Stately Aphrodite, gold-crowned and beautiful, rules the walled cities
+      of all sea-set Cyprus. There the breath of the west wind wafted her over
+      the waves of the sea in soft foam.
+    quotes:
+      - text: "stately Aphrodite, gold-crowned and beautiful, whose dominion is the walled cities of all sea-set Cyprus"
+        page: 483
+      - text: "the moist breath of the western wind wafted her over the waves of the loud-moaning sea in soft foam"
+        page: 483
+    names: [Aphrodite, Cyprus]
+    note: "The hymn tells of her coming over the sea and does not say that she was born of the foam, nor name a parent; Theogony 188–202 (scan page 149) tells of the birth."
+
+  - id: hy21
+    passage: "6.5–13"
+    volume: hesiod-hymns
+    pages: [483]
+    topics: [myth, appearance]
+    story: birth-of-aphrodite
+    says: >-
+      The gold-filleted Hours welcome her joyously, clothe her in heavenly
+      garments and put a crown of gold on her head, ornaments of orichalc and
+      gold in her pierced ears and golden necklaces on her neck and breasts.
+    quotes:
+      - text: "there the gold-filleted Hours welcomed her joyously. They clothed her with heavenly garments: on her head they put a fine, well-wrought crown of gold"
+        page: 483
+      - text: "adorned her with golden necklaces over her soft neck and snow-white breasts"
+        page: 483
+    names: [Hours]
+
+  - id: hy22
+    passage: "6.14–18"
+    volume: hesiod-hymns
+    pages: [483]
+    topics: [myth, appearance, names]
+    story: birth-of-aphrodite
+    says: >-
+      The Hours bring her to the gods, who welcome her with their hands. Each
+      of them prays that he might lead her home as his wife, so amazed are
+      they at the beauty of violet-crowned Cytherea.
+    quotes:
+      - text: "they brought her to the gods, who welcomed her when they saw her, giving her their hands. Each one of them prayed that he might lead her home to be his wedded wife"
+        page: 483
+      - text: "the beauty of violet-crowned Cytherea"
+        page: 483
+    names: [violet-crowned Cytherea]
+
+  - id: hy23
+    passage: "6.19–20"
+    volume: hesiod-hymns
+    pages: [485]
+    topics: [worship, appearance]
+    says: >-
+      The singer hails the sweetly-winning, coy-eyed goddess and asks her for
+      victory in this contest.
+    quotes:
+      - text: "Hail, sweetly-winning, coy-eyed goddess! Grant that I may gain the victory in this contest"
+        page: 485
+    names: [coy-eyed goddess]
+
+  # ------------------------------------------------ Hymn 10
+  - id: hy24
+    passage: "10.1–5"
+    volume: hesiod-hymns
+    pages: [491]
+    topics: [birth, domains, appearance, names, worship]
+    says: >-
+      Cytherea, born in Cyprus, gives kindly gifts to men; smiles are ever on
+      her lovely face. The singer hails her as queen of well-built Salamis and
+      sea-girt Cyprus.
+    quotes:
+      - text: "Cytherea, born in Cyprus, I will sing. She"
+        page: 491
+      - text: "gives kindly gifts to men: smiles are ever on her lovely face"
+        page: 491
+      - text: "Hail, goddess, queen of well-built Salamis and sea-girt Cyprus"
+        page: 491
+    names: [Cytherea, queen of well-built Salamis and sea-girt Cyprus]
+    note: "The title of the hymn is 'TO APHRODITE'."
+
+silent:
+  - topic: siblings
+    how: "No hit names one as such."
+  - topic: festivals
+    how: "None named; 6.19–20 speaks only of 'this contest'."
