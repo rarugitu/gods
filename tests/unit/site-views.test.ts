@@ -21,6 +21,7 @@ import {
   allDocs,
   citationParts,
   citeLists,
+  fingerprint,
   formatCitation,
   loadContent,
   pathOf,
@@ -475,8 +476,8 @@ test("a symbol with an entry leads to it, a symbol without one is plain", () => 
   const symbols = (testus.symbols ?? []).map((symbol, index) =>
     index === 0 ? { ...symbol, ref: "glossary:mock-mountain" } : symbol,
   );
-  const linksOf = (doc: typeof testus) => {
-    const view = godView(doc, options("draft", "en"));
+  const linksOf = (doc: typeof testus, given = options("draft", "en")) => {
+    const view = godView(doc, given);
     assert.ok(view.symbols.state === "filled");
     return view.symbols.value.map((symbol) => symbol.link);
   };
@@ -485,4 +486,28 @@ test("a symbol with an entry leads to it, a symbol without one is plain", () => 
     linksOf({ ...testus, symbols })[0],
     "/en/glossary/#mock-mountain",
   );
+  // The released site links to the entry only when the entry is public.
+  const linked = { ...testus, symbols };
+  const inRelease = (entry: object): string | null | undefined => {
+    const doc = {
+      ...linked,
+      approvals: Object.fromEntries(
+        ["en", "pl"].map((lang) => [
+          lang,
+          { date: "2026-12-23", fingerprint: fingerprint(linked, lang) },
+        ]),
+      ),
+    };
+    const mountain = model.glossary.get("mock-mountain");
+    assert.ok(mountain !== undefined);
+    const glossary = new Map(model.glossary);
+    glossary.set("mock-mountain", { ...mountain, ...entry });
+    const gods = new Map(model.gods).set("testian/testus", doc);
+    return linksOf(doc, {
+      ...options("released", "en"),
+      model: { ...model, glossary, gods },
+    })[0];
+  };
+  assert.equal(inRelease({}), "/en/glossary/#mock-mountain");
+  assert.equal(inRelease({ approvals: {} }), null);
 });

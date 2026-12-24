@@ -1745,11 +1745,21 @@ function placesInVolume(
         ];
         high = [...to.slice(0, lastAt), (to[lastAt] ?? 0) + part.maxError];
       }
+      const runs = letteredOn(part, page);
+      // A page that opens with "6.15c" has the number 6.15 in its span, but
+      // nothing of a range that ends at 6.15b.
+      const opensAfter = runs.some(
+        ([first]) =>
+          compareLevels(low, wholeEnd) === 0 &&
+          compareLevels(wholeEnd, end) < 0 &&
+          compareLevels(first, end) > 0,
+      );
       const onPage =
         (holdsWhole &&
+          !opensAfter &&
           compareLevels(low, wholeEnd) <= 0 &&
           compareLevels(wholeStart, high) <= 0) ||
-        letteredOn(part, page).some(
+        runs.some(
           ([first, last]) =>
             compareLevels(first, end) <= 0 && compareLevels(start, last) <= 0,
         );

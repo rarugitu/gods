@@ -3,7 +3,14 @@
 // in the content check and in the evidence check.
 
 import assert from "node:assert/strict";
-import { cpSync, mkdirSync, mkdtempSync, rmSync, writeFileSync } from "node:fs";
+import {
+  cpSync,
+  mkdirSync,
+  mkdtempSync,
+  readFileSync,
+  rmSync,
+  writeFileSync,
+} from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { after, test } from "node:test";
@@ -131,6 +138,22 @@ test("a list that cannot be relied on lets no quote of its volume pass", () => {
   assert.ok(evidenceFindings(root).length > 1);
 });
 
+test("a list that is missing although the profile asks for it lets no quote pass", () => {
+  const root = sampleRoot();
+  const profiles = join(root, "sources", "passages", "profiles");
+  mkdirSync(profiles, { recursive: true });
+  const profile = (excluded: object): void =>
+    writeFileSync(
+      join(profiles, "testament-1.json"),
+      JSON.stringify({ format: 1, volume: "testament-1", ...excluded }),
+    );
+  profile({});
+  assert.deepEqual(contentFindings(root), []);
+  profile({ excluded: true });
+  assert.match(contentFindings(root)[0] ?? "", /testament-1\.json is missing/);
+  assert.match(evidenceFindings(root)[0] ?? "", /testament-1\.json is missing/);
+});
+
 test("words that also stand outside the place are not taken from it", () => {
   const root = sampleRoot(FILE);
   const check = excludedCheckerFromRoot(root);
@@ -216,6 +239,18 @@ test("the stored lists: every place is found, and the verification covers them",
   const files = [...loadExcluded(PASSAGES).values()];
   assert.ok(files.length > 0);
   for (const file of files) {
+    // The check file counts the places, so one that is dropped is noticed.
+    const checks = readFileSync(
+      join(PASSAGES, "checks", `${file.volume}.md`),
+      "utf8",
+    );
+    for (const sure of SURENESS) {
+      const count = file.places.filter((place) => place.sure === sure).length;
+      assert.ok(
+        checks.includes(`| \`${sure}\` | ${count} |`),
+        `${file.volume}: ${count} places are "${sure}"`,
+      );
+    }
     const placed = placeExcluded(file, loadVolume(file.volume));
     assert.equal(placed.length, file.places.length);
     // A stretch that runs on for most of a page is a wrong last word.
@@ -247,6 +282,24 @@ test("the stored lists: every place is found, and the verification covers them",
     problems.some((line) => /^excluded text: .*is not on the page/.test(line)),
     problems.join("\n"),
   );
+  // A list that no profile asks for could be lost without a word.
+  assert.ok(
+    problems.some((line) => /does not say "excluded": true/.test(line)),
+    problems.join("\n"),
+  );
+
+  // The verification reports a list that is gone.
+  const lost = mkdtempSync(join(tmpdir(), "excluded-test-"));
+  temporary.push(lost);
+  cpSync(PASSAGES, lost, { recursive: true });
+  rmSync(join(lost, "excluded", `${file.volume}.json`));
+  assert.deepEqual(
+    verifyPassages({
+      root: lost,
+      libraryRoot: join(REPOSITORY, "sources", "library"),
+    }).problems.map((line) => line.replace(/ is missing.*/, "")),
+    [`excluded text: excluded/${file.volume}.json`],
+  );
 });
 
 test("the German Prose Edda: stanzas are refused, the prose beside them is not", () => {
@@ -264,6 +317,13 @@ test("the German Prose Edda: stanzas are refused, the prose beside them is not",
   // The night stanza of the Alwissmal, and the prose that introduces it.
   assert.ok(refused(265, "Nacht heißt fie bei den Menfchen"));
   assert.ok(!refused(265, "Diefe drei Männer haben aber auch folgende"));
+  // The words of the two tits, over a page break and without a footnote; an
+  // anonymous stanza; the prose around them.
+  assert.ok(refused(194, "Befudelt mit Blut"));
+  assert.ok(refused(195, "Den, der ihm traut"));
+  assert.ok(refused(186, "Mit güldnem Laube"));
+  assert.ok(!refused(194, "vernahm, was die Meifen fagten"));
+  assert.ok(!refused(195, "Da ging Sigurd zu Regin und erfchlug ihn"));
   // A stanza of a skald, translated by Niedner: stanza 12 on p. 127.
   assert.ok(!refused(134, "ein Stirnband"));
   // Every degree of sureness is in use.

@@ -102,13 +102,7 @@ function translatorsOfSpan(
       names.push(main);
     }
     names.push(part.translator);
-    const beyond = compare(span.end, part.span.end);
-    if (
-      beyond < 0 ||
-      (beyond === 0 && span.end.length >= part.span.end.length)
-    ) {
-      return names;
-    }
+    if (compare(span.end, part.span.end) <= 0) return names;
     from = after(part.span);
   }
   names.push(main);

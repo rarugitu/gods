@@ -234,6 +234,9 @@ test("a range can cross from numbers to letters and back", () => {
   assert.deepEqual(pages("poem", "29r–31"), [2]);
   assert.deepEqual(pages("poem", "29t–51"), [2, 3]);
   assert.deepEqual(pages("prose", "6.15b–16"), [6, 7, 8]);
+  // 6.15b alone runs on to page 7; a range that ends before it does not.
+  assert.deepEqual(pages("prose", "6.15–15a"), [5, 6]);
+  assert.deepEqual(pages("prose", "6.15–15b"), [5, 6, 7]);
 });
 
 test("a page says which lettered lines open and close it", () => {

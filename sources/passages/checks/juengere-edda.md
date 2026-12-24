@@ -62,12 +62,12 @@ The owner decided on 2026-12-23 that the stanzas translated by Felix Genzmer are
 | --- | --- | --- |
 | `named` | 15 | Named on page 357: the stanza on page 49; stanzas 13–16, 58, 59 and 73–75 of part 2; stanzas 100–102 of part 3 (the Strophenverzeichnis). The note says "übersetzt und erläutert", so the explanations under them are listed as well |
 | `marked` | 45 | A note at the foot of the page gives the place in Thule 1 or 2: most stanzas of Gylfis Betörung; stanzas 7, 11, 20, 62, 72, 159, 310 and 370 of part 2 and the stanza on the names of the night (page 256) |
-| `likely` | 18 | Stanzas of Eddic poems without such a note: the Wöluspa stanzas of pages 52, 59–62, 112 and 113 and others that the text or the run of stanzas shows to be Eddic; stanza 9 of part 2 (Haraldslied; its note only says "compare") |
-| `open` | 9 | Verse of Gylfis Betörung of which the volume does not say where else it stands: the two lines on page 51, Njörd and Skadi (72), the Heimdallspruch (75), Gna (81–82), Thökk (107–108) |
+| `likely` | 21 | Stanzas of Eddic poems without such a note: the Wöluspa stanzas of pages 52, 59–62, 112 and 113 and others that the text or the run of stanzas shows to be Eddic; stanza 9 of part 2 (Haraldslied; its note only says "compare"); stanzas 151 and 152 (pages 187–188), the words of the two tits, which belong to the Sigurd poems of the Edda |
+| `open` | 10 | Verse of which the volume does not say where else it stands. In Gylfis Betörung: the two lines on page 51, Njörd and Skadi (72), the Heimdallspruch (75), Gna (81–82), Thökk (107–108). In part 2: stanza 142, on Glasir (179), which the text gives to no poet |
 
 A stanza over a page break is two places, and so is a stanza whose explanation stands apart.
 
-What the list rests on, and what it does not: Thule 1 and 2 are not in the library, so `likely` and `open` could not be compared with them. The page images of scan pages 59, 63, 77, 82, 88, 92, 114, 121 and 135 were looked at for notes that the recognised text might have lost; there were none beside those listed.
+What the list rests on, and what it does not: Thule 1 and 2 are not in the library, so `likely` and `open` could not be compared with them. The page images of scan pages 59, 63, 77, 82, 88, 92, 114, 121 and 135 were looked at for notes that the recognised text might have lost, and those of 186, 194 and 195 when a second reader added stanzas 142, 151 and 152; there were none beside those listed.
 
 Looked at and left usable: all prose, also on the same pages; the stanzas of skalds without a reference to Thule (Niedner); the lines of the Bjarkilied (pages 201–202, "Unsere Verdeutschung"); Bragi's Waldgespräch and the lists of horses, which page 357 gives to Neckel; the verse in the story of Rolf Krake; places where a note only points to Thule for the story.
 

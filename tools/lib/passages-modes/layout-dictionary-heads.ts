@@ -13,7 +13,8 @@
 // stress marked by an apostrophe: "ABDE'RUS (…), a son of Hermes".
 //
 // The recognition misreads capitals often ("ACIIMET" for ACHMET), so one
-// reading of a headword is not trusted. An entry goes into the index if
+// reading of a headword is not trusted; only a stressed I read as a small
+// letter ("CAPITOLl'NUS") is put right. An entry goes into the index if
 //   - the profile asks for it ("entries") and a line opens with exactly
 //     that headword on a page where the heads around allow it by the
 //     alphabet, or
@@ -33,7 +34,8 @@
 // have entries under one headword), every page next to those whose head
 // names it, and the page after one whose last entry it is (by the head, or
 // by the lines where the head is misread), if that page starts with text
-// that belongs to no entry opening on it.
+// that belongs to no entry opening on it. An opening whose capitals cannot
+// be read ("CLExMENS") names no entry, but it ends the one before it.
 //
 // Keys of the "text" block:
 //   work       the work of the source's scheme, where it has several
@@ -84,6 +86,29 @@ export function headWord(line: string): string | null {
 }
 
 /**
+ * A stressed I among capitals is often read as a small letter: "CAPITOLl'NUS"
+ * for CAPITOLI'NUS, "ANTrOCHIS" for ANTI'OCHIS.
+ */
+function withCapitalI(line: string): string {
+  return line.replace(/(?<=\p{Lu}{2})[li1r]['’]?(?=\p{Lu}{2})/gu, "I'");
+}
+
+/** "CLExMENS, a": a line that opens an entry whose headword is not readable. */
+export function opensUnread(line: string): boolean {
+  return (
+    !isShort(line.trim()) &&
+    /^[*"'“‘ ]{0,2}\p{Lu}['’]?\p{Lu}[\p{Lu}'’]+[^\p{Lu}\s'’,.()[\]{}-]{1,2}\p{Lu}[\p{L}'’]*(?:[,.](?!\])| ?[([{])/u.test(
+      line,
+    )
+  );
+}
+
+/** Too short for an opening; the shortest are cross-references. */
+function isShort(whole: string): boolean {
+  return whole.length < 25 && !whole.includes("[");
+}
+
+/**
  * The headword a line opens with, in capitals with single spaces and
  * without the stress marks ("ACCA LAURENTIA"), or null if the line does not
  * open an entry. After the headword stands a bracket, a comma, a full stop
@@ -97,12 +122,13 @@ export function openingWord(line: string): string | null {
   // [Demeter.]".
   const whole = line.trim();
   if (HEAD.test(whole)) return null;
-  if (whole.length < 25 && !whole.includes("[")) return null;
+  if (isShort(whole)) return null;
   const found =
-    /^[*"'“‘ ]{0,2}(\p{Lu}['’]?\p{Lu}[\p{Lu}'’]*(?: \p{Lu}[\p{Lu}'’]+)*)(?=[^\p{L}'’])/u.exec(
-      line,
+    /^[*"'“‘ ]{0,2}(\p{Lu}['’]?\p{Lu}[\p{Lu}'’]*(?: \p{Lu}[\p{Lu}'’]+)*)(?=[^\p{L}'’])(.{2})/u.exec(
+      withCapitalI(line),
     );
-  if (found?.[1] === undefined) return null;
+  // The end of a cross-reference broken over two lines: "CANUS.] He was".
+  if (found?.[1] === undefined || /^.?\]/.test(found[2] ?? "")) return null;
   const word = found[1].replace(/['’]/g, "");
   // Roman numerals and abbreviations are not headwords.
   if (word.replace(/ /g, "").length < 3) return null;
@@ -127,7 +153,9 @@ function agreed(opening: string, head: string): string | null {
  * second form. "ARCH i'BIUS" is a broken word and not the headword "Arch".
  */
 export function endsHeadword(line: string, word: string): boolean {
-  const rest = line.replace(/['’‘]/g, "").replace(/^[*" “]*/, "");
+  const rest = withCapitalI(line)
+    .replace(/['’‘]/g, "")
+    .replace(/^[*" “]*/, "");
   return (
     rest.startsWith(word) &&
     /^(?:[,.]| ?[([{]| (?:or|and) \p{Lu})/u.test(rest.slice(word.length))
@@ -282,7 +310,7 @@ function readOptions(raw: Raw, at: string): Options {
 interface Opening {
   page: number;
   line: number;
-  /** Capitals with single spaces: "ACCA LAURENTIA". */
+  /** Capitals with single spaces: "ACCA LAURENTIA"; empty if unread. */
   word: string;
 }
 
@@ -408,6 +436,7 @@ export const dictionaryHeadsLayout: Layout = {
             if (found.some((opening) => opening.line === line)) return;
             const word = openingWord(text);
             if (word !== null) found.push({ page, line, word });
+            else if (opensUnread(text)) found.push({ page, line, word: "" });
           });
           found.sort((a, b) => a.line - b.line);
           openings.set(page, found);
@@ -553,7 +582,7 @@ export const dictionaryHeadsLayout: Layout = {
           // it: the last entry of the page before runs on.
           const lines = context.facts.get(page)?.lines ?? [];
           const first = openings.get(page)?.[0]?.line ?? lines.length;
-          return lines.slice(0, first).filter(isTextLine).length >= 2;
+          return lines.slice(0, first).some(isTextLine);
         };
         const entries: Record<string, number[]> = {};
         for (const [filedAs, entry] of taken) {

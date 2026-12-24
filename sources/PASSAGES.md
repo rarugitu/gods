@@ -234,10 +234,10 @@ A volume can be free to use and still hold words that are not: those of a transl
 - `page` is the scan page; a stretch over a page break is two places. `from` and `to` are its first and last words **as the stored text has them**, recognition errors included. `from` stands once on the page; `to` is its first occurrence after that. `verify` fails when one is not found, so a place cannot stop guarding its text unnoticed.
 - `sure` says how sure it is that the place belongs to the list: `named` (the book names it), `marked` (the book gives a rule, and a note at the place says that it applies), `likely` (the rule applies by all signs, without such a note), `open` (it cannot be told from the volume). **All four are refused**, and the message says which it is. To free a place, take it out of the list, with the reason in the check file of the source.
 - A quote is refused when every place where its words stand on the cited pages touches an excluded stretch, if only by a word; of a quote over a page break, when either half does. A name that stands in the prose of the page as well is not taken from the stanza. Everything else on the page stays usable.
-- A list that cannot be read, or has a place that is not found, lets no quote of its volume pass.
+- A volume with such a list says so in its profile (`"excluded": true`). A list that is missing although the profile asks for it, that cannot be read, or that has a place that is not found, lets no quote of the volume pass, and `verify` fails; it also fails for a list that no profile asks for.
 - The check sees quotes. A statement that rests on an excluded stretch without quoting it, or a passage of the evidence that only retells it, is for the reader of the review sheet to see.
 
-The one list so far is `juengere-edda`: 87 places, described in `checks/juengere-edda.md`.
+The one list so far is `juengere-edda`: 91 places, described in `checks/juengere-edda.md`.
 
 ## How an index is built
 
@@ -268,6 +268,7 @@ The build reads the stored text of a volume page by page. What it needs to be to
 
 - `volume` must be the name of the file.
 - `people`: the names behind the keys this profile uses in `translators` and `by`. Each profile lists its own; the same key must mean the same person in every profile.
+- `excluded`: `true` for a volume that holds text which is never used ([Text that is never used](#text-that-is-never-used)); left out otherwise.
 - `parts`: the parts a person has to name, with their scan pages: title pages, prefaces, essays, glossaries. Each can give a `head`, a word of its heading; the build fails unless that word stands at the top of the part's first page, so a profile cannot drift from the text unnoticed.
 - `text`: one block, or a list of blocks, each for text of one listed work (`source`). A volume without such text has none (`iliada-3`). A block names its `layout`; without one it is `books`. Every other key belongs to the layout and to the modes it uses, and a key that none of them knows is refused.
 

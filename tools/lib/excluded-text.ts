@@ -112,26 +112,49 @@ export function parseExcluded(value: unknown, file: string): ExcludedFile {
   };
 }
 
+/**
+ * True when the profile of a volume says `"excluded": true`: the volume must
+ * have a list, or the loss of the file would free every word it guards.
+ */
+export function needsList(passagesRoot: string, volume: string): boolean {
+  const name = `profiles/${volume}.json`;
+  const path = join(passagesRoot, name);
+  if (!existsSync(path)) return false;
+  const profile = readJson(path, name);
+  return isRecord(profile) && profile["excluded"] !== undefined;
+}
+
+/** The fault of a volume whose profile asks for a list that is not there. */
+export function missingList(
+  passagesRoot: string,
+  volume: string,
+): string | null {
+  const path = join(passagesRoot, EXCLUDED_FOLDER, `${volume}.json`);
+  if (existsSync(path) || !needsList(passagesRoot, volume)) return null;
+  return `${EXCLUDED_FOLDER}/${volume}.json is missing: the profile of "${volume}" says that some of its text is never used`;
+}
+
+function readJson(path: string, label: string): unknown {
+  try {
+    return JSON.parse(readFileSync(path, "utf8")) as unknown;
+  } catch (error) {
+    throw new ExcludedTextError(
+      `${label}: not JSON: ${error instanceof Error ? error.message : String(error)}`,
+    );
+  }
+}
+
 /** The files of a passages folder, by volume. No folder: no excluded text. */
 export function loadExcluded(
   passagesRoot: string,
 ): ReadonlyMap<string, ExcludedFile> {
   const folder = join(passagesRoot, EXCLUDED_FOLDER);
   const files = new Map<string, ExcludedFile>();
-  if (!existsSync(folder)) return files;
-  for (const name of readdirSync(folder).sort()) {
+  for (const name of existsSync(folder) ? readdirSync(folder).sort() : []) {
     const label = `${EXCLUDED_FOLDER}/${name}`;
     if (!name.endsWith(".json"))
       throw new ExcludedTextError(`${label}: not a <volume>.json file`);
-    let value: unknown;
-    try {
-      value = JSON.parse(readFileSync(join(folder, name), "utf8"));
-    } catch (error) {
-      throw new ExcludedTextError(
-        `${label}: not JSON: ${error instanceof Error ? error.message : String(error)}`,
-      );
-    }
-    const file = parseExcluded(value, label);
+    const file = parseExcluded(readJson(join(folder, name), label), label);
     if (name !== `${file.volume}.json`)
       throw new ExcludedTextError(
         `${label}: it is about the volume "${file.volume}"; the file is named after its volume`,
@@ -212,13 +235,21 @@ const DOUBT: Record<Sureness, string> = {
 export function excludedCheckerFromRoot(root: string): ExcludedChecker {
   let files: ReadonlyMap<string, ExcludedFile> | null = null;
   const placed = new Map<string, PlacedStretch[]>();
+  const passages = join(root, "sources", "passages");
+  const free = new Set<string>();
   return (volume, pages, quote) => {
     let file: ExcludedFile | undefined;
     let stretches: PlacedStretch[] | undefined;
     try {
-      files ??= loadExcluded(join(root, "sources", "passages"));
-      file = files.get(volume.meta.id);
-      if (file === undefined) return null;
+      const { id } = volume.meta;
+      files ??= loadExcluded(passages);
+      file = files.get(id);
+      if (file === undefined) {
+        const missing = free.has(id) ? null : missingList(passages, id);
+        if (missing !== null) throw new ExcludedTextError(missing);
+        free.add(id);
+        return null;
+      }
       stretches = placed.get(file.volume) ?? placeExcluded(file, volume);
       placed.set(file.volume, stretches);
     } catch (error) {

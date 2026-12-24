@@ -33,6 +33,8 @@ import { dirname, join } from "node:path";
 import {
   ExcludedTextError,
   loadExcluded,
+  missingList,
+  needsList,
   placeExcluded,
 } from "./excluded-text.ts";
 import { TEXT_NAME, listVolumes, loadVolume, stableJson } from "./library.ts";
@@ -293,6 +295,9 @@ export function parseVolumeProfile(
   }
   if (!Array.isArray(value["parts"])) {
     throw new PassagesError(`${file}: "parts" must be a list`);
+  }
+  if (value["excluded"] !== undefined && value["excluded"] !== true) {
+    throw new PassagesError(`${file}: "excluded" can only be true`);
   }
   const text = value["text"];
   const blocks: unknown[] =
@@ -1591,6 +1596,10 @@ export function verifyPassages(options?: VerifyOptions): VerifyResult {
   guard("excluded text", () => {
     const root = options?.root ?? PASSAGES_ROOT;
     for (const file of loadExcluded(root).values()) {
+      if (!needsList(root, file.volume))
+        result.problems.push(
+          `excluded text: "${file.volume}" has a list, but its profile does not say "excluded": true, so the loss of the list would go unnoticed`,
+        );
       const placed = placeExcluded(
         file,
         loadVolume(file.volume, libraryOptions(options)),
@@ -1628,6 +1637,8 @@ export function verifyPassages(options?: VerifyOptions): VerifyResult {
     guard(meta.id, () => {
       const profile = loadVolumeProfile(meta.id, options);
       if (profile === null) return;
+      const missing = missingList(options?.root ?? PASSAGES_ROOT, meta.id);
+      if (missing !== null) result.problems.push(`excluded text: ${missing}`);
       const built = buildIndex(
         loadVolume(meta.id, libraryOptions(options)),
         profile,
