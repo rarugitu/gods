@@ -63,7 +63,7 @@ test("says when nothing is found, and offers the lists", async ({ page }) => {
   );
   await expect(
     page
-      .getByRole("navigation", { name: "Wszystko na listach" })
+      .getByRole("navigation", { name: "Przeglądaj listy" })
       .getByRole("link", { name: "Wszyscy bogowie" }),
   ).toBeVisible();
   // An emptied field is no search.

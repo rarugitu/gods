@@ -31,7 +31,7 @@ test("a missing address gets the not-found page", async ({ page, baseURL }) => {
   // One link per language leads to that language's start page.
   const links = page.getByRole("main").getByRole("link");
   await expect(links).toHaveCount(languages.length);
-  await page.getByRole("link", { name: "Przejdź do strony startowej" }).click();
+  await page.getByRole("link", { name: "Przejdź do strony głównej" }).click();
   await expect(page).toHaveURL(new URL(startPage("pl"), baseURL).href);
 });
 
@@ -50,6 +50,6 @@ test("a missing address deep in the site still finds its styles and links", asyn
   expect(response?.status()).toBe(404);
   expect(notFound).toEqual([address]);
 
-  await page.getByRole("link", { name: "Go to the start page" }).click();
+  await page.getByRole("link", { name: "Go to the home page" }).click();
   await expect(page).toHaveURL(new URL(startPage("en"), baseURL).href);
 });
