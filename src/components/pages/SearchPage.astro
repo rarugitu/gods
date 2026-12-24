@@ -52,6 +52,7 @@ const lists = [
       data-search
       data-index={href(indexPath(page.lang))}
       data-root={href("/")}
+      data-short-words={texts.shortWords?.join(" ")}
       hidden
     >
       <label for="search_words">{texts.search.label}</label>

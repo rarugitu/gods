@@ -5,6 +5,8 @@
 //   form[data-search]      hidden until this script runs
 //     data-index           the address of the index
 //     data-root            the address of the site, before every path of it
+//     data-short-words     the words of the language that no line ends with,
+//                          with spaces between them; absent when it has none
 //   [data-status]          says what goes on, in the words of its `data-`
 //                          attributes: loading, failed, count, none
 //   [data-results]         the list the results are put into
@@ -12,7 +14,7 @@
 //   [data-lists]           the lists to use instead, hidden by results
 //   [data-without]         words for a page whose script does not run
 import { followAddress, readAddress, writeAddress } from "./address.js";
-import { find, prepare } from "./search-match.js";
+import { bindShortWords, find, prepare } from "./search-match.js";
 
 const NAME = "q";
 /** How long to wait for the next letter before searching, in milliseconds. */
@@ -29,6 +31,8 @@ function start(form) {
   const template = document.querySelector("template[data-result]");
   const lists = document.querySelector("[data-lists]");
   const root = form.dataset.root.replace(/\/$/, "");
+  const shortWords = form.dataset.shortWords?.split(" ") ?? [];
+  const bound = (text) => bindShortWords([text], shortWords)[0];
 
   let loading;
   const load = () => {
@@ -54,27 +58,34 @@ function start(form) {
     const element = template.content.cloneNode(true);
     const link = element.querySelector("a");
     link.href = root + entry.path;
-    link.textContent = entry.name;
+    link.textContent = bound(entry.name);
     const about = element.querySelector("[data-about]");
-    if (entry.about.length > 0) about.textContent = entry.about.join(" · ");
-    else about.remove();
+    if (entry.about.length > 0) {
+      about.textContent = bound(entry.about.join(" · "));
+    } else about.remove();
     const place = element.querySelector("[data-snippet]");
     if (snippet === null) {
       place.remove();
       return element;
     }
     const label = place.querySelector("[data-label]");
-    if (snippet.label !== "") label.textContent = `${snippet.label}: `;
-    else label.remove();
+    if (snippet.label !== "") {
+      label.textContent = bound(`${snippet.label}: `);
+    } else label.remove();
     const words = document.createElement("span");
     if (snippet.lang !== "") words.lang = snippet.lang;
-    for (const piece of snippet.pieces) {
+    // Words in another language than the page's have rules of their own.
+    const texts = bindShortWords(
+      snippet.pieces.map((piece) => piece.text),
+      snippet.lang === "" ? shortWords : [],
+    );
+    snippet.pieces.forEach((piece, index) => {
       if (piece.match) {
         const mark = document.createElement("mark");
-        mark.textContent = piece.text;
+        mark.textContent = texts[index];
         words.append(mark);
-      } else words.append(piece.text);
-    }
+      } else words.append(texts[index]);
+    });
     place.append(words);
     return element;
   };

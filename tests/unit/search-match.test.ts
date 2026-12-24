@@ -4,6 +4,7 @@ import assert from "node:assert/strict";
 import { test } from "node:test";
 
 import {
+  bindShortWords,
   find,
   fold,
   prepare,
@@ -370,4 +371,22 @@ test("a heading that happens to hold a word does not beat the page about the myt
   assert.equal(first("mock god"), "Mock mythology");
   // A domain is what a page is about: it beats both.
   assert.deepEqual(order("mock shade", ...entries).slice(0, 1), ["Testus"]);
+});
+
+test("a short word of an excerpt keeps to the next word, in whichever piece that stands", () => {
+  const bound = (texts: string[], words: string[]) =>
+    bindShortWords(texts, words).map((text) => text.replaceAll("\u00a0", "~"));
+  assert.deepEqual(
+    bound(
+      ["… mieszka w ", "Asgardzie", " z żoną i", " synem …"],
+      ["i", "w", "z"],
+    ),
+    ["… mieszka w~", "Asgardzie", " z~żoną i", "~synem …"],
+  );
+  // Two in a row, a capital, and a letter inside or at the end of a word.
+  assert.deepEqual(bound(["W nocy i w dzień, lew i ryż "], ["i", "w", "z"]), [
+    "W~nocy i~w~dzień, lew i~ryż ",
+  ]);
+  // A language without such words stays as it is.
+  assert.deepEqual(bound(["Zeus, i w "], []), ["Zeus, i w "]);
 });
