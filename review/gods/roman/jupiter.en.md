@@ -11,11 +11,11 @@ This sheet is for the owner's review of the **English** text: every statement wi
 - **Flags:** 4 open · 8 answered
 - **Also:** 0 exempt sentences · 0 resting only on our own translation · 0 with a citation that quotes no passage
 - **Quoted passages:** 174; 174 found word for word on the cited scan page
-- **Fingerprint of the English text and its evidence:** `sha256:97e39d01cfe5f1f94438f8c2bca71e78f5915c14ba0a98fb32255ad2d98a601f`
+- **Fingerprint of the English text and its evidence:** `sha256:08b3bc07ad0a58fc22d0e50f3bfdc20e7efdf13926823f71e2deb094a8b9697b`
 
 ## <a id="contents"></a>Contents
 
-- [Needs your attention](#attention) (10)
+- [Needs your attention](#attention) (9)
 - [Names](#sec-names)
 - [Domains](#sec-domains)
 - [Symbols](#sec-symbols)
@@ -26,6 +26,7 @@ This sheet is for the owner's review of the **English** text: every statement wi
 - [Worship](#sec-section-worship)
 - [Festivals](#sec-section-festivals)
 - [Page template](#sec-template)
+- [Image](#sec-image)
 - [Glossary entries](#sec-glossary)
 - [Flags on the file as a whole](#sec-flags)
 - [Approval](#approval)
@@ -35,7 +36,6 @@ This sheet is for the owner's review of the **English** text: every statement wi
 
 - ⚠️ **Open flag** (checker, 2026-12-24): Mars is missing among the children, and the page does not say why. The sources disagree: in Ovid Juno bears him without Jupiter (Fasti 5.229–258), while the index of the Metamorphoses (p. 464) and Hyginus (p. 12) make him a son of Jupiter and Juno. Mars will have a page of his own. Guide, section 7: the main version follows the highest rank, and an alternative about children is the first to be told as a variant. Leave him out, or add the disagreement as a variant?
 - ⚠️ **Open flag** (checker, 2026-12-24): Length. Guide, section 4.2: worship and festivals together have two to six sentences. With the new sentence on Juno and Minerva (worship-4) there are seven. Is that acceptable?
-- ⚠️ **Template parts missing**: Image. Each is filled or marked as not known from the sources ([page template](#sec-template)).
 
 7 statements to look at, the most serious first. Each links to its entry below.
 
@@ -1400,9 +1400,33 @@ Every part of the page template is filled, or marked as not known from the sourc
 | Relatives | filled |
 | Main myths | filled |
 | Variants | filled |
-| Image | ⚠️ **missing**: neither filled nor marked as not known |
+| Image | filled |
 | Worship | filled |
 | Festivals | filled |
+
+<sub>[↑ contents](#contents)</sub>
+
+## <a id="sec-image"></a>Image
+
+The image has a record and an approval of its own.
+
+- **Record:** `image:jupiter-statuette-met`, [`content/images/jupiter-statuette-met.yaml`](../../../content/images/jupiter-statuette-met.yaml)
+- **State:** English: written, not approved · Polish: written, not approved
+
+<img src="../../../content/images/jupiter-statuette-met.jpg" alt="Small figure in green bronze: a bearded, bare-chested man sits with a cloak over his legs and left shoulder, his left arm raised. Bronze statuette of Jupiter Capitolinus." width="360">
+
+| Field | Value |
+|---|---|
+| Title | Bronze statuette of Jupiter Capitolinus |
+| Creator | Roman |
+| Date | 1st–2nd century AD |
+| Origin | [https://www.metmuseum.org/art/collection/search/250566](https://www.metmuseum.org/art/collection/search/250566) |
+| Institution | Metropolitan Museum of Art, New York |
+| Licence | CC0 1.0 (`cc0`), [licence text](https://creativecommons.org/publicdomain/zero/1.0/) |
+| Credit | Metropolitan Museum of Art, New York, Rogers Fund, 1917, 17.230.32 |
+| Alt text | Small figure in green bronze: a bearded, bare-chested man sits with a cloak over his legs and left shoulder, his left arm raised. Bronze statuette of Jupiter Capitolinus. |
+| AI-generated | no |
+| Image file | [`jupiter-statuette-met.jpg`](../../../content/images/jupiter-statuette-met.jpg), sha256 `f4cd116bb367a13e2b4c35008c483b6592e9093fbc74c06dec4f7b74c763def6` |
 
 <sub>[↑ contents](#contents)</sub>
 
@@ -1436,7 +1460,8 @@ The fingerprint does not cover the checker's verdicts and the flags: they are no
 
 | File | Language | Fingerprint an approval would record | Now |
 |---|---|---|---|
-| `roman/jupiter` | `en` | `sha256:97e39d01cfe5f1f94438f8c2bca71e78f5915c14ba0a98fb32255ad2d98a601f` | pre-checked, not approved |
+| `roman/jupiter` | `en` | `sha256:08b3bc07ad0a58fc22d0e50f3bfdc20e7efdf13926823f71e2deb094a8b9697b` | pre-checked, not approved |
+| `image:jupiter-statuette-met` | `en` | `sha256:e5583e861dcbd60ff079172afad05044f1f0662da1028981ab39051828119a0c` | written, not approved |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint roman/jupiter en` prints it from the content file.
 
