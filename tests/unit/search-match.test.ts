@@ -291,3 +291,23 @@ test("a name beside its mythology finds the god, not the page about the mytholog
   assert.equal(order("mock mythology", ...entries)[0], "Mock mythology");
   assert.equal(order("mythology mock", ...entries)[0], "Mock mythology");
 });
+
+test("a heading that happens to hold a word does not beat the page about the mythology", () => {
+  const about = ["Mock mythology"];
+  const entries = [
+    entry("Testus", {
+      about,
+      facts: [["Domains", "Shade"]],
+      text: [["The birth of Testus", "Testus is a god."]],
+    }),
+    entry("Mock mythology", {
+      text: [["", "A god has a birth, and some gods love the shade."]],
+    }),
+    entry("Umbra", { about, text: [["The shade", "Umbra is a god."]] }),
+  ];
+  const first = (query: string) => order(query, ...entries)[0];
+  assert.equal(first("mock mythology birth"), "Mock mythology");
+  assert.equal(first("mock god"), "Mock mythology");
+  // A domain is what a page is about: it beats both.
+  assert.deepEqual(order("mock shade", ...entries).slice(0, 1), ["Testus"]);
+});
