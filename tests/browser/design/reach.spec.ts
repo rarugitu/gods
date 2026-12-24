@@ -8,9 +8,17 @@ import { languages } from "../site.ts";
 
 const GODS = ["greek/zeus/", "roman/jupiter/", "norse/odin/"];
 const PATHS = languages.flatMap(({ code }) =>
-  ["", "gods/", "greek/", ...GODS, "glossary/", "sources/", "search/"].map(
-    (path) => `${code}/${path}`,
-  ),
+  [
+    "",
+    "gods/",
+    "greek/",
+    ...GODS,
+    // Has the narrowest name, Hel, in its list of relatives.
+    "norse/loki/",
+    "glossary/",
+    "sources/",
+    "search/",
+  ].map((path) => `${code}/${path}`),
 );
 const GOD_PATHS = languages.flatMap(({ code }) =>
   GODS.map((path) => `${code}/${path}`),
