@@ -60,6 +60,7 @@ test("an entry has the names, the facts and the texts of its page", () => {
   assert.ok(testus !== undefined);
   assert.equal(testus.name, "Testus");
   assert.deepEqual(testus.about, ["Testian mythology"]);
+  assert.deepEqual(testus.kin, ["Testian", "Testian gods"]);
   assert.deepEqual(testus.names, [
     ["Original form", "Τέστος", "grc"],
     ["Other spellings", "Testos", "en"],
