@@ -2917,7 +2917,9 @@ test("on the page of Zeus: the planted errors are found, and nothing else", () =
   const root = mkdtempSync(join(tmpdir(), "content-rules-test-"));
   temporary.push(root);
   const file = "content/gods/greek/zeus.yaml";
-  for (const part of ["content/data", "docs/SOURCES.md", file]) {
+  // With the images: the page may name one.
+  const parts = ["content/data", "content/images", "docs/SOURCES.md", file];
+  for (const part of parts) {
     cpSync(join(REPOSITORY, part), join(root, part), { recursive: true });
   }
   const library = libraryFromRoot(REPOSITORY);

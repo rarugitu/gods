@@ -391,7 +391,7 @@ export interface GodView {
 
 /**
  * True for a name with a word of more than six letters. Set in the largest
- * size such a word is wider than a phone, so the designs give it a size that
+ * size such a word is wider than a phone, so the styles give it a size that
  * follows the room there is (`.long-name`).
  */
 export function isLongName(name: string): boolean {

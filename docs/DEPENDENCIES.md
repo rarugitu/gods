@@ -16,15 +16,14 @@ Nothing in these tables is sent to a visitor's browser, except the pages, styles
 
 ## Fonts
 
-Stored in `src/fonts/` with the licence of each family beside its files; not installed as packages. Origin, versions and changes: [`src/fonts/README.md`](../src/fonts/README.md). Until the owner has picked a design (gate G3), only the draft build uses them.
+Stored in `src/fonts/` with the licence of each family beside its files; not installed as packages. Origin, versions and changes: [`src/fonts/README.md`](../src/fonts/README.md).
 
 | Font | Version | Licence | What it is for |
 |---|---|---|---|
-| [EB Garamond](https://github.com/octaviopardo/EBGaramond12) | Fontsource 5.3.1 | OFL-1.1 | Design A: everything |
-| [Noto Serif Display](https://github.com/notofonts/latin-greek-cyrillic) | Fontsource 5.3.1 | OFL-1.1 | Design B: headings and quotes |
-| [Source Sans 3](https://github.com/adobe-fonts/source-sans) | Fontsource 5.3.2 | OFL-1.1, reserved name "Source" | Design B: text |
+| [Noto Serif Display](https://github.com/notofonts/latin-greek-cyrillic) | Fontsource 5.3.1 | OFL-1.1 | Headings and quotes |
+| [Source Sans 3](https://github.com/adobe-fonts/source-sans) | Fontsource 5.3.2 | OFL-1.1, reserved name "Source" | Text |
 
-`subset-font` 2.10.0 (BSD-3-Clause) was run once to cut two of them down. It is not a dependency.
+`subset-font` 2.10.0 (BSD-3-Clause) was run once to cut Noto Serif Display down. It is not a dependency.
 
 ## Tools for development and checks
 

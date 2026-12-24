@@ -1,7 +1,7 @@
-// The god page in each of the two proposed designs, on the page of Zeus as
-// it is in the repository: accessibility at the width of a phone and of a
-// desktop, no sideways scrolling, a visible focus, and the site's own fonts
-// for every letter.
+// The design on the god page, on the page of Zeus as it is in the
+// repository: accessibility at the width of a phone and of a desktop, no
+// sideways scrolling, a visible focus, and the site's own fonts for every
+// letter. Nothing here depends on whether that page has its artwork yet.
 import { readFileSync } from "node:fs";
 
 import { expect, test } from "@playwright/test";
@@ -14,6 +14,7 @@ import {
   siteCharacters,
 } from "../../site-characters.ts";
 import { expectNoViolations, expectPageFrame } from "../a11y.ts";
+import { fontsUsed } from "../fonts.ts";
 
 const PAGE = "en/greek/zeus/";
 const WIDTHS = [
@@ -28,13 +29,13 @@ async function open(page: Page, width: number, height = 800): Promise<void> {
   await page.evaluate(() => document.fonts.ready);
 }
 
-test("wears the design it was built with", async ({ page }, info) => {
+test("wears the design: its values, its styles and its accent", async ({
+  page,
+}) => {
   await open(page, 1280);
-  const design = info.project.name.replace("design-", "");
-  await expect(page.locator("html")).toHaveAttribute("data-design", design);
-  // Its styles are there too, not only its name.
+  // The values (tokens.css).
   const width = /--page-width: ([^;]+);/.exec(
-    readFileSync(`src/designs/${design}/index.css`, "utf8"),
+    readFileSync("src/styles/tokens.css", "utf8"),
   )?.[1];
   expect(width).toBeDefined();
   expect(
@@ -44,6 +45,21 @@ test("wears the design it was built with", async ({ page }, info) => {
         getComputedStyle(element).getPropertyValue("--page-width"),
       ),
   ).toBe(width);
+  // The styles (design.css): name and artwork stand on the painted wall.
+  const [wall, painted] = await page
+    .locator(".god-opening")
+    .evaluate((element) => {
+      const probe = document.createElement("div");
+      probe.style.backgroundColor = "var(--color-wall)";
+      document.body.append(probe);
+      const colours = [probe, element].map(
+        (item) => getComputedStyle(item).backgroundColor,
+      );
+      probe.remove();
+      return colours;
+    });
+  expect(wall).not.toBe("rgba(0, 0, 0, 0)");
+  expect(painted).toBe(wall);
   // The accent of the pantheon has reached the page.
   const accent = await page
     .locator("html")
@@ -83,8 +99,8 @@ for (const width of [320, 390, 768, 1280]) {
   });
 }
 
-// The page of Zeus has a short name, no artwork and no section of its own.
-// The next tests put into it what the pages of other gods will hold.
+// The page of Zeus has a short name and no section of its own. The next
+// tests put into it what the pages of other gods will hold.
 
 for (const width of [320, 390, 960, 1280]) {
   test(`has room for the name of every god at ${width} px`, async ({
@@ -211,7 +227,8 @@ test("holds an artwork with its label, and a section of the pantheon", async ({
     const prose = document.querySelector(".story .prose");
     const part = document.querySelector(".god-part");
     if (image === null || prose === null || part === null) return null;
-    // A statue: three times as high as it is wide.
+    // In the place of the page's own artwork, or of the grey field, a
+    // statue: three times as high as it is wide.
     const drawing =
       '<svg xmlns="http://www.w3.org/2000/svg" width="900" height="2700"/>';
     image.innerHTML = `<img alt="A statue." src="data:image/svg+xml,${encodeURIComponent(drawing)}">
@@ -239,12 +256,36 @@ test("holds an artwork with its label, and a section of the pantheon", async ({
   expect(found?.height).toBeGreaterThan(300);
   expect(found?.height).toBeLessThanOrEqual(640);
   expect(found?.shape).toBeCloseTo(3, 1);
-  // About 80 characters to a line (docs/DESIGN.md, section 4).
+  // About 80 characters to a line (docs/DESIGN.md, section 3).
   expect(found?.line).toBeLessThanOrEqual(38 * 16);
   for (const height of found?.links ?? []) {
     expect(height).toBeGreaterThanOrEqual(24);
   }
 });
+
+for (const { name, width, height } of WIDTHS) {
+  test(`holds the grey field of a missing artwork at ${name} width`, async ({
+    page,
+  }) => {
+    await open(page, width, height);
+    // As Figure.astro writes it, whether or not the page has its artwork.
+    const field = await page.locator("figure.image").evaluate((image) => {
+      image.innerHTML = `<div class="placeholder"><p>The artwork is chosen later.</p></div>
+        <figcaption><p>Here the title and the licence will stand.</p></figcaption>`;
+      const box = image.querySelector(".placeholder")?.getBoundingClientRect();
+      const root = document.documentElement;
+      return {
+        width: box?.width ?? 0,
+        shape: (box?.width ?? 0) / (box?.height ?? 1),
+        beyond: root.scrollWidth - root.clientWidth,
+      };
+    });
+    expect(field.width).toBeGreaterThan(250);
+    expect(field.shape).toBeCloseTo(4 / 5, 2);
+    expect(field.beyond).toBe(0);
+    await expectNoViolations(page);
+  });
+}
 
 test("shows where the focus is on every link", async ({ page }) => {
   // The skip link slides in; here it is simply there.
@@ -277,33 +318,6 @@ test("shows where the focus is on every link", async ({ page }) => {
   }
   expect(faults).toEqual([]);
 });
-
-/**
- * The fonts a browser really used for the text in the elements, by name. It
- * answers for the text near an element only, so every element is asked.
- */
-async function fontsUsed(page: Page, selector: string) {
-  const session = await page.context().newCDPSession(page);
-  await session.send("DOM.enable");
-  await session.send("CSS.enable");
-  const { root } = await session.send("DOM.getDocument");
-  const { nodeIds } = await session.send("DOM.querySelectorAll", {
-    nodeId: root.nodeId,
-    selector,
-  });
-  const own = new Set<string>();
-  const foreign = new Set<string>();
-  for (const nodeId of nodeIds) {
-    const { fonts } = await session.send("CSS.getPlatformFontsForNode", {
-      nodeId,
-    });
-    for (const font of fonts) {
-      (font.isCustomFont ? own : foreign).add(font.familyName);
-    }
-  }
-  await session.detach();
-  return { own: [...own], foreign: [...foreign] };
-}
 
 test("draws the whole page in its own fonts", async ({ page }) => {
   await open(page, 1280);

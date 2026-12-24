@@ -1,12 +1,10 @@
-// The colours of the designs: every pantheon has an accent, and every pair
-// of colours that stand on each other has the contrast WCAG 2.2 AA asks for
-// (4.5:1 for text, 3:1 for the focus ring), whatever the accent. And the one
-// setting that says which design a build wears.
+// The colours of the design: every pantheon has an accent, and every pair of
+// colours that stand on each other has the contrast WCAG 2.2 AA asks for
+// (4.5:1 for text, 3:1 for the focus ring), whatever the accent.
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { test } from "node:test";
 
-import { DESIGNS, resolveDesign } from "../../src/lib/design.ts";
 import { loadContent } from "../../tools/lib/content.ts";
 
 type Colour = readonly [number, number, number];
@@ -58,52 +56,34 @@ test("every pantheon's accent has a value and a rule", () => {
   }
 });
 
-for (const design of DESIGNS) {
-  test(`design ${design}: text, links and focus stand out on every surface`, () => {
-    const sheet = readFileSync(`src/designs/${design}/index.css`, "utf8");
-    const page = hex(sheet, "--color-page");
-    const surface = hex(sheet, "--color-surface");
-    const share = /--color-wall: color-mix\(in srgb, var\(--accent\) (\d+)%/
+test("text, links and focus stand out on every surface", () => {
+  const sheet = readFileSync("src/styles/tokens.css", "utf8");
+  const page = hex(sheet, "--color-page");
+  const surface = hex(sheet, "--color-surface");
+  const share = Number(
+    /--color-wall: color-mix\(in srgb, var\(--accent\) (\d+)%, #ffffff\)/
       .exec(sheet)
-      ?.at(1);
-    // A wall that is mixed in another way must not go unchecked.
-    assert.equal(share !== undefined, /--color-wall:/.test(sheet));
-    assert.ok(accentNames.length >= 2);
-    for (const name of accentNames) {
-      const accent = hex(accentSheet, name);
-      const grounds = [page, surface];
-      if (share !== undefined) {
-        const part = Number(share) / 100;
-        const wall = accent.map((c) => c * part + 255 * (1 - part));
-        grounds.push(wall as unknown as Colour);
-      }
-      for (const ground of grounds) {
-        for (const text of [
-          accent,
-          hex(sheet, "--color-text"),
-          hex(sheet, "--color-text-muted"),
-        ]) {
-          const found = contrast(text, ground);
-          assert.ok(
-            found >= 4.5,
-            `${name}: ${text.join()} on ${ground.join()} is ${found.toFixed(2)}:1`,
-          );
-        }
+      ?.at(1),
+  );
+  // A wall that is mixed in another way must not go unchecked.
+  assert.ok(share > 0, "the mix of --color-wall cannot be read");
+  assert.ok(accentNames.length >= 2);
+  for (const name of accentNames) {
+    const accent = hex(accentSheet, name);
+    const part = share / 100;
+    const wall = accent.map((c) => c * part + 255 * (1 - part));
+    for (const ground of [page, surface, wall as unknown as Colour]) {
+      for (const text of [
+        accent,
+        hex(sheet, "--color-text"),
+        hex(sheet, "--color-text-muted"),
+      ]) {
+        const found = contrast(text, ground);
+        assert.ok(
+          found >= 4.5,
+          `${name}: ${text.join()} on ${ground.join()} is ${found.toFixed(2)}:1`,
+        );
       }
     }
-  });
-}
-
-test("a draft build wears the first design unless told otherwise", () => {
-  assert.equal(resolveDesign(true, {}), "a");
-  assert.equal(resolveDesign(true, { NUMINA_DESIGN: "b" }), "b");
-  assert.throws(
-    () => resolveDesign(true, { NUMINA_DESIGN: "c" }),
-    /NUMINA_DESIGN must be one of a, b: got "c"/,
-  );
-});
-
-test("a public build has no design, whatever the environment says", () => {
-  assert.equal(resolveDesign(false, {}), null);
-  assert.equal(resolveDesign(false, { NUMINA_DESIGN: "b" }), null);
+  }
 });

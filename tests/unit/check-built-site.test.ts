@@ -1,7 +1,13 @@
 // The rules for what a built site may hold (tools/check/built-site.ts), on
 // small built sites made here and on the fixture content of tests/fixtures/.
 import assert from "node:assert/strict";
-import { mkdirSync, mkdtempSync, rmSync, writeFileSync } from "node:fs";
+import {
+  copyFileSync,
+  mkdirSync,
+  mkdtempSync,
+  rmSync,
+  writeFileSync,
+} from "node:fs";
 import { tmpdir } from "node:os";
 import { dirname, join } from "node:path";
 import { after, test } from "node:test";
@@ -11,6 +17,7 @@ import {
   checkFileSet,
   checkNoDraftMarks,
   checkReleased,
+  digestOf,
   draftMarksOf,
   fileOfPath,
   findTexts,
@@ -30,8 +37,11 @@ import { allDocs, docByKey, loadContent } from "../../tools/lib/content.ts";
 const model = loadContent(
   join(process.cwd(), "tests", "fixtures", "site-content"),
 );
+/** One of the site's own fonts. */
+const FONT = "src/fonts/source-sans-3/latin-normal.woff2";
 const OPTIONS: PublicCheckOptions = {
   publicFiles: ["scripts/language-redirect.js"],
+  fontDigests: [digestOf(FONT)],
   interfaceTexts: ["Numina", "Page not found", "English", "Polski"],
   comingSoonTexts: [
     "Numina – coming soon",
@@ -573,6 +583,65 @@ test("after the release a draft banner or a noindex fails", () => {
       "en/testian/testus/index.html: carries the draft banner",
       'en/testian/testus/index.html: tells search engines to leave it out ("noindex"), which only the draft preview and the "not found" page do',
     ],
+  );
+});
+
+test("before and after the release the build may hold the site's own fonts, and no other", () => {
+  const states = [
+    { check: checkComingSoon, make: () => site(COMING_SOON) },
+    { check: checkReleased, make: () => releasedSite() },
+  ];
+  for (const { check, make } of states) {
+    const directory = make();
+    // Under the name the build gives it.
+    copyFileSync(FONT, join(directory, "_astro/latin-normal.Bo_j9asI.woff2"));
+    assert.deepEqual(messages(check(directory, model, OPTIONS).problems), []);
+
+    // Another font, or anything else that calls itself one.
+    for (const [file, content] of [
+      ["_astro/other.abc123.woff2", "wOF2"],
+      ["_astro/notes.abc123.woff2", "Umbra is the Mockish god of shade."],
+    ] as const) {
+      writeFileSync(join(directory, file), content);
+      assert.deepEqual(messages(check(directory, model, OPTIONS).problems), [
+        `${file}: this file must not be in the build: it is none of the site's own fonts (src/fonts/)`,
+      ]);
+      rmSync(join(directory, file));
+    }
+
+    // The right font in a place or a format the build does not use.
+    mkdirSync(join(directory, "_astro/deep"));
+    mkdirSync(join(directory, "fonts"));
+    const elsewhere = [
+      "_astro/deep/a.woff2",
+      "_astro/a.woff",
+      "_astro/a.ttf",
+      "a.woff2",
+      "fonts/a.woff2",
+    ];
+    for (const file of elsewhere) copyFileSync(FONT, join(directory, file));
+    const problems = messages(check(directory, model, OPTIONS).problems);
+    for (const file of elsewhere) {
+      assert.ok(
+        problems.some((problem) =>
+          problem.startsWith(`${file}: this file must not be in the build`),
+        ),
+        file,
+      );
+    }
+  }
+});
+
+test("a font that is named after a god who is not public fails", () => {
+  const directory = site(COMING_SOON);
+  copyFileSync(FONT, join(directory, "_astro/Umbra.abc123.woff2"));
+  const problems = messages(
+    checkComingSoon(directory, model, OPTIONS).problems,
+  );
+  assert.equal(problems.length, 1, problems.join(" | "));
+  assert.match(
+    problems[0] ?? "",
+    /^_astro\/Umbra\.abc123\.woff2: holds a text of mockish\/umbra/,
   );
 });
 

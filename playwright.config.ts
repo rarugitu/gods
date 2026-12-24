@@ -5,34 +5,29 @@
 //   preview    tests/browser/preview/*.spec.ts   the draft build of the
 //                                                fixture site in
 //                                                `dist-check/draft/`
-//   design-a, design-b   tests/browser/design/*.spec.ts   the draft build of
-//                                                the repository's own pages
-//                                                in each proposed design, in
-//                                                `dist-design/`
+//   design     tests/browser/design/*.spec.ts    the draft build of the
+//                                                repository's own pages in
+//                                                `dist-draft/`
 //
 // Build first: `npm run build`, `node tools/check/release-switch.ts` and
-// `npm run build:designs`, or run everything with `npm run check`.
+// `npm run build:draft`, or run everything with `npm run check`.
 import { defineConfig, devices } from "@playwright/test";
 
-import { DESIGNS } from "./src/lib/design.ts";
 import { baseDirectory, loadSiteConfig } from "./tools/lib/site.ts";
 
 const PORT = 4321;
 const PREVIEW_PORT = 4322;
+const DESIGN_PORT = 4323;
 /** The draft build of the fixture site, made by tools/check/release-switch.ts. */
 const PREVIEW_DIRECTORY = "dist-check/draft";
 
-/** The proposed designs, each built by `npm run build:designs`. */
-const DESIGN_SITES = DESIGNS.map((design, index) => ({
-  name: `design-${design}`,
-  port: 4323 + index,
-  directory: `dist-design/${design}`,
-}));
+/** The draft build of the repository's own pages: `npm run build:draft`. */
+const DESIGN_DIRECTORY = "dist-draft";
 
 const base = baseDirectory(loadSiteConfig().base);
 const siteRoot = `http://127.0.0.1:${PORT}${base}`;
 const previewRoot = `http://127.0.0.1:${PREVIEW_PORT}${base}`;
-const rootAt = (port: number) => `http://127.0.0.1:${port}${base}`;
+const designRoot = `http://127.0.0.1:${DESIGN_PORT}${base}`;
 
 // On GitHub the tests use the browser that Playwright installs. Where that
 // download is not possible, PW_CHROMIUM_PATH names an installed Chromium.
@@ -45,7 +40,7 @@ const browser = {
 // `--ignore-lock`: a plain server in the foreground that ends with the
 // tests. Without it Astro starts a background server when an AI agent runs
 // the command, and the tests would find no server process. It also lets the
-// two servers run side by side.
+// servers run side by side.
 const server = (port: number, directory?: string) => ({
   command:
     `npx astro preview --ignore-lock --host 127.0.0.1 --port ${port}` +
@@ -77,18 +72,15 @@ export default defineConfig({
       testMatch: "preview/**/*.spec.ts",
       use: { ...browser, baseURL: previewRoot },
     },
-    ...DESIGN_SITES.map(({ name, port }) => ({
-      name,
+    {
+      name: "design",
       testMatch: "design/**/*.spec.ts",
-      use: { ...browser, baseURL: rootAt(port) },
-    })),
+      use: { ...browser, baseURL: designRoot },
+    },
   ],
   webServer: [
     { ...server(PORT), url: siteRoot },
     { ...server(PREVIEW_PORT, PREVIEW_DIRECTORY), url: previewRoot },
-    ...DESIGN_SITES.map(({ port, directory }) => ({
-      ...server(port, directory),
-      url: rootAt(port),
-    })),
+    { ...server(DESIGN_PORT, DESIGN_DIRECTORY), url: designRoot },
   ],
 });

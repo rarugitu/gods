@@ -16,8 +16,9 @@
 //                     sentence, quote or image of any other file; and no
 //                     file that still says "coming soon"
 //
-// In both states: no draft banner, no mark of the draft preview, and no
-// "noindex" besides the "not found" page.
+// In both states: no file besides these but the stylesheets, the site's own
+// fonts and the files of public/; no draft banner, no mark of the draft
+// preview, and no "noindex" besides the "not found" page.
 //
 // The same rules are proven on a fixture site in every state by
 // tools/check/release-switch.ts.
@@ -32,6 +33,7 @@ import { loadSiteConfig } from "../lib/site.ts";
 import {
   checkComingSoon,
   checkReleased,
+  digestOf,
   formatBuiltProblem,
 } from "./built-site.ts";
 import type { PublicCheckOptions, PublicCheckResult } from "./built-site.ts";
@@ -44,20 +46,24 @@ function leaves(value: unknown): string[] {
 }
 
 /**
- * What the check needs to know besides the content: the files of `public/`
- * and the texts the site prints whatever the content is (its interface
- * texts and the labels of the data files).
+ * What the check needs to know besides the content: the files of `public/`,
+ * the site's own fonts, and the texts the site prints whatever the content
+ * is (its interface texts and the labels of the data files).
  */
 export function publicCheckOptions(
   model: ContentModel,
   repository: string = process.cwd(),
 ): PublicCheckOptions {
   const publicDir = join(repository, "public");
+  const fontDir = join(repository, "src", "fonts");
   const texts = model.languages.map((language) =>
     loadInterfaceTexts(language.code, repository),
   );
   return {
     publicFiles: existsSync(publicDir) ? listFiles(publicDir) : [],
+    fontDigests: listFiles(fontDir)
+      .filter((file) => file.endsWith(".woff2"))
+      .map((file) => digestOf(join(fontDir, file))),
     // The tagline is not among them: the bare address prints it in any state.
     comingSoonTexts: texts.flatMap(({ comingSoon }) => [
       comingSoon.title,

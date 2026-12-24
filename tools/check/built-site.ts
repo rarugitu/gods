@@ -11,6 +11,7 @@
 // (`isPublishable` in every language), not taken from the code of the site,
 // so that the check and the site do not share a mistake.
 
+import { createHash } from "node:crypto";
 import { readFileSync } from "node:fs";
 import { join } from "node:path";
 
@@ -108,15 +109,25 @@ export function releasedFiles(model: ContentModel): ExpectedFiles {
 export interface OtherFiles {
   /** The files of `public/`, which every build copies as they are. */
   readonly publicFiles: readonly string[];
+  /** The digests (`digestOf`) of the site's own font files, in `src/fonts/`. */
+  readonly fontDigests: readonly string[];
 }
 
 /** The stylesheets the build writes. They hold no text of the content. */
-const BUILT_ASSET = /^_astro\/[^/]+\.css$/;
+const BUILT_STYLES = /^_astro\/[^/]+\.css$/;
+/** The fonts the stylesheets load. The build copies them byte for byte. */
+const BUILT_FONT = /^_astro\/[^/]+\.woff2$/;
+
+/** The SHA-256 of a file: two files with the same one are the same file. */
+export function digestOf(path: string): string {
+  return createHash("sha256").update(readFileSync(path)).digest("hex");
+}
 
 /**
  * Compares the files of a built site with what it may hold. Every HTML file
  * must be expected and every expected one present; every other file must be
- * a stylesheet of the build, a file of `public/` or an expected image.
+ * a stylesheet of the build, a copy of one of the site's own fonts, a file
+ * of `public/` or an expected image.
  */
 export function checkFileSet(
   directory: string,
@@ -133,15 +144,23 @@ export function checkFileSet(
       if (!pages.has(file)) {
         problems.push({ file, message: "this page must not be in the build" });
       }
+    } else if (BUILT_FONT.test(file)) {
+      if (!others.fontDigests.includes(digestOf(join(directory, file)))) {
+        problems.push({
+          file,
+          message:
+            "this file must not be in the build: it is none of the site's own fonts (src/fonts/)",
+        });
+      }
     } else if (
       !images.has(file) &&
-      !BUILT_ASSET.test(file) &&
+      !BUILT_STYLES.test(file) &&
       !others.publicFiles.includes(file)
     ) {
       problems.push({
         file,
         message:
-          "this file must not be in the build: it is no page, no stylesheet of the build, no file of public/ and no image of a public page",
+          "this file must not be in the build: it is no page, no stylesheet or font of the build, no file of public/ and no image of a public page",
       });
     }
   }
@@ -354,6 +373,10 @@ const holdsHiddenText = (needle: Needle): string =>
 /**
  * Looks for texts in every file of a built site: texts of the content, or,
  * with a `message` of its own, any other text the build must not hold.
+ *
+ * Of a font only the name is searched. `checkFileSet` proves that its bytes
+ * are those of a font of the repository, and they are packed: a short name
+ * such as "Hel" found in them would be chance, not a text.
  */
 export function findTexts(
   directory: string,
@@ -369,7 +392,9 @@ export function findTexts(
     // The name of a file can give a text away as well as its content.
     const texts = [
       normaliseForSearch(file),
-      ...searchableTexts(file, readFileSync(join(directory, file), "utf8")),
+      ...(BUILT_FONT.test(file)
+        ? []
+        : searchableTexts(file, readFileSync(join(directory, file), "utf8"))),
     ];
     for (const needle of unique.values()) {
       if (texts.some((text) => holdsText(text, needle.text))) {
@@ -499,8 +524,8 @@ export interface PublicCheckResult {
 /**
  * Before the release: the build is the "coming soon" site alone. Its pages
  * are the start pages, the bare address and "not found"; no other file is
- * there but stylesheets and the files of `public/`; and no text of any
- * content file stands in any file.
+ * there but stylesheets, the site's own fonts and the files of `public/`;
+ * and no text of any content file stands in any file.
  */
 export function checkComingSoon(
   directory: string,

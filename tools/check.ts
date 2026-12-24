@@ -48,13 +48,13 @@ export const STEPS: readonly Step[] = [
   // Both states of the public build and the draft preview, on a fixture
   // site built into dist-check/. The browser tests open its draft build.
   { name: "release-switch", command: "node tools/check/release-switch.ts" },
-  // The draft of the repository's own pages in each proposed design, for the
-  // browser tests, until the owner has picked one (docs/DESIGN.md).
-  { name: "designs", command: "npm run --silent build:designs" },
+  // The draft of the repository's own pages, for the browser tests of the
+  // design (docs/DESIGN.md).
+  { name: "draft", command: "npm run --silent build:draft" },
   {
     name: "browser",
     command: "npm run --silent test:browser",
-    needs: ["build", "release-switch", "designs"],
+    needs: ["build", "release-switch", "draft"],
   },
 ];
 

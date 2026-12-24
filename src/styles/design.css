@@ -1,49 +1,15 @@
 /*
- * Design B, "Gallery": a room of a museum. The artwork hangs on a wall in
- * the colour of the pantheon with the god's name beside it, and the rest of
- * the page is set as wall panels, side by side. Large sharp serif headings
- * over a plain sans serif text.
+ * The look of the site, "Gallery" (docs/DESIGN.md): a room of a museum. The
+ * artwork hangs on a wall in the colour of the pantheon with the god's name
+ * beside it, and the rest of the page is set as wall panels, side by side.
+ * Large sharp serif headings over a plain sans serif text.
+ *
+ * These rules are in no layer, so they win over the structure of the pages
+ * (global.css and content.css, in the layer "base"), however specific the
+ * selectors there are. The values are in tokens.css.
  */
 @import "./fonts.css";
-@import "../../styles/accents.css";
-
-:root {
-  --color-page: #ffffff;
-  --color-surface: #f1f2f3;
-  --color-text: #16181b;
-  --color-text-muted: #4b5056;
-  --color-line: #82878d;
-  --color-hair: #d2d6da;
-  --color-link: var(--accent);
-  --color-link-hover: var(--color-text);
-  --color-focus: var(--accent);
-  /* The painted wall: the accent, thinned with white. */
-  --color-wall: color-mix(in srgb, var(--accent) 17%, #ffffff);
-
-  --font-heading: "Noto Serif Display", Georgia, "Times New Roman", serif;
-  --font-body: "Source Sans 3", system-ui, "Segoe UI", Arial, sans-serif;
-  --text-small: 0.9375rem;
-  --text-note: 0.875rem;
-  --text-body: 1.0625rem;
-  --text-story: 1.5rem;
-  --text-lead: 1.1875rem;
-  --text-part: 2.25rem;
-  --text-title: clamp(4.5rem, 2.5rem + 9vw, 9rem);
-  --line-body: 1.55;
-  --line-heading: 1.12;
-
-  --measure: 38rem;
-  --page-width: 76rem;
-}
-
-@media (min-width: 60rem) {
-  :root {
-    --text-body: 1.125rem;
-    --text-lead: 1.3125rem;
-    --text-story: 1.75rem;
-    --text-part: 3rem;
-  }
-}
+@import "./accents.css";
 
 /* The frame. */
 .site-header {
@@ -361,15 +327,6 @@
 }
 
 @media print {
-  :root {
-    --text-title: 4rem;
-    --text-body: 10pt;
-    --text-lead: 12pt;
-    --text-part: 1.75rem;
-    --text-story: 1.25rem;
-    --text-note: 8pt;
-  }
-
   .god-opening {
     background: none;
     box-shadow: none;

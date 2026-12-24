@@ -12,7 +12,6 @@
     "dev": "NUMINA_BUILD=draft ASTRO_TELEMETRY_DISABLED=1 astro dev",
     "build": "NUMINA_BUILD=public ASTRO_TELEMETRY_DISABLED=1 astro build",
     "build:draft": "NUMINA_BUILD=draft ASTRO_TELEMETRY_DISABLED=1 astro build",
-    "build:designs": "NUMINA_BUILD=draft NUMINA_DESIGN=a ASTRO_TELEMETRY_DISABLED=1 astro build --outDir dist-design/a && NUMINA_BUILD=draft NUMINA_DESIGN=b ASTRO_TELEMETRY_DISABLED=1 astro build --outDir dist-design/b",
     "preview": "ASTRO_TELEMETRY_DISABLED=1 astro preview",
     "preview:draft": "NUMINA_BUILD=draft ASTRO_TELEMETRY_DISABLED=1 astro preview",
     "format": "prettier --write .",

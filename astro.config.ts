@@ -8,7 +8,6 @@ import {
   loadSiteConfig,
   resolveBuild,
 } from "./tools/lib/site.ts";
-import { resolveDesign } from "./src/lib/design.ts";
 
 // The address and its prefix are set in site.config.json and nowhere else.
 const siteConfig = loadSiteConfig();
@@ -42,35 +41,6 @@ function buildNotice(): AstroIntegration {
         for (const override of settings.overrides) {
           logger.warn(`override in force: ${override}`);
         }
-      },
-    },
-  };
-}
-
-/**
- * The styles behind "@design/": one of the two proposed designs in a draft
- * build and the preview, none in a public build (src/lib/design.ts).
- */
-function designStyles(): AstroIntegration {
-  return {
-    name: "numina-design",
-    hooks: {
-      "astro:config:setup": ({ command, updateConfig }) => {
-        const { state } = resolveBuild({
-          released: siteConfig.released,
-          env: process.env,
-          dev: command === "dev",
-        });
-        const design = resolveDesign(state === "draft", process.env) ?? "none";
-        updateConfig({
-          vite: {
-            resolve: {
-              alias: {
-                "@design": join(import.meta.dirname, "src", "designs", design),
-              },
-            },
-          },
-        });
       },
     },
   };
@@ -140,5 +110,5 @@ export default defineConfig({
     inlineStylesheets: "never",
   },
   devToolbar: { enabled: false },
-  integrations: [buildNotice(), designStyles(), contentInDev()],
+  integrations: [buildNotice(), contentInDev()],
 });
