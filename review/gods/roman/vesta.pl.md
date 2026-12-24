@@ -11,7 +11,7 @@ This sheet is the record of the language check of the **Polish** text. That chec
 - **Sentences:** 31 · **texts without a Polish form:** 0
 - **Notes of the language check:** 0 open · 1 answered
 - **Quotes shown on the Polish page:** 1
-- **Fingerprint of the Polish text:** `sha256:61d7d86b6786da8d170641c861312985f60f0f2146a0f356c8601c85e9bfe192`
+- **Fingerprint of the Polish text:** `sha256:751f8f9cb403493a3dad2b9f90d1bc243ef6a6435d25e8736219e1092f81c947`
 
 ## <a id="contents"></a>Contents
 
@@ -187,19 +187,19 @@ Shown on the Polish page:
 
 ## <a id="sec-image"></a>Image
 
-- **Record:** `image:vesta-etching-met`, [`content/images/vesta-etching-met.yaml`](../../../content/images/vesta-etching-met.yaml)
+- **Record:** `image:vesta-engraving-rijksmuseum`, [`content/images/vesta-engraving-rijksmuseum.yaml`](../../../content/images/vesta-engraving-rijksmuseum.yaml)
 - **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
 
-<img src="../../../content/images/vesta-etching-met.jpg" alt="Akwaforta: okrągła świątynia z kolumnami we wnętrzu nakrytym kopułą, z urn unosi się dym. Wymyślona świątynia starożytna w stylu tych, które wznoszono ku czci bogini Westy." width="360">
+<img src="../../../content/images/vesta-engraving-rijksmuseum.jpg" alt="Miedzioryt na karcie albumu: popiersie kobiety o falujących włosach, w udrapowanej tunice, na okrągłej podstawie, na tle kamiennego muru. Popiersie bogini Westy." width="360">
 
 |   | English | Polish |
 |---|---|---|
-| Title | Imaginary ancient temple designed in the style of those built in honor of the Goddess Vesta | Wymyślona świątynia starożytna w stylu tych, które wznoszono ku czci bogini Westy |
-| Creator | Giovanni Battista Piranesi | Giovanni Battista Piranesi |
-| Date | about 1750 | ok. 1750 |
-| Institution | Metropolitan Museum of Art, New York | Metropolitan Museum of Art, Nowy Jork |
-| Credit | Metropolitan Museum of Art, New York, Harris Brisbane Dick Fund, 1937, 37.45.3(11) | Metropolitan Museum of Art, New York, Harris Brisbane Dick Fund, 1937, 37.45.3(11) |
-| Alt text | Etching: a round, columned temple inside a domed hall, smoke rising from urns. Imaginary ancient temple designed in the style of those built in honor of the Goddess Vesta. | Akwaforta: okrągła świątynia z kolumnami we wnętrzu nakrytym kopułą, z urn unosi się dym. Wymyślona świątynia starożytna w stylu tych, które wznoszono ku czci bogini Westy. |
+| Title | Bust of the Goddess Vesta | Popiersie bogini Westy |
+| Creator | Hubert Quellinus | Hubert Quellinus |
+| Date | 1646–1670 | 1646–1670 |
+| Institution | Rijksmuseum, Amsterdam | Rijksmuseum, Amsterdam |
+| Credit | Rijksmuseum, Amsterdam, on loan from the Rijksacademie van Beeldende Kunsten, RP-P-2016-591-36-1 | Rijksmuseum, Amsterdam, on loan from the Rijksacademie van Beeldende Kunsten, RP-P-2016-591-36-1 |
+| Alt text | Engraving on an album page: a bust of a woman with wavy hair in a draped tunic, on a round base before a stone wall. Bust of the Goddess Vesta. | Miedzioryt na karcie albumu: popiersie kobiety o falujących włosach, w udrapowanej tunice, na okrągłej podstawie, na tle kamiennego muru. Popiersie bogini Westy. |
 
 ## <a id="sec-glossary"></a>Glossary entries
 
@@ -247,10 +247,10 @@ This review covers language and name forms only, so this fingerprint does not co
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `roman/vesta` | `pl` | `sha256:61d7d86b6786da8d170641c861312985f60f0f2146a0f356c8601c85e9bfe192` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
+| `roman/vesta` | `pl` | `sha256:751f8f9cb403493a3dad2b9f90d1bc243ef6a6435d25e8736219e1092f81c947` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 | `glossary:palladium` | `pl` | `sha256:63e14255dd196e84e981e09905d021c9ea10433ce0e0fa685df4cda13e974a5c`<br>recorded with `with: roman/vesta` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 | `glossary:vestal-virgins` | `pl` | `sha256:aaeeaf60112e372491c9a0944b634f5f24ea60af285dd1ad9615ba8e3d30e463`<br>recorded with `with: roman/vesta` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
-| `image:vesta-etching-met` | `pl` | `sha256:986ebbb2df10ad4ddc3d0dd70acc814702f2f0368e896e6ba6628a8223c1243b` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
+| `image:vesta-engraving-rijksmuseum` | `pl` | `sha256:ecb7d127bf71a94723c1800a25dd845e28c7def2742a477fe6f8cf154c080540` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint roman/vesta pl` prints it from the content file.
 

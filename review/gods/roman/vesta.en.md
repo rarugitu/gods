@@ -12,7 +12,7 @@ This sheet is the record of the check of the **English** text: every statement w
 - **Flags:** 0 open · 4 answered
 - **Also:** 0 exempt sentences · 0 resting only on our own translation · 0 with a citation that quotes no passage
 - **Quoted passages:** 102; 102 found word for word on the cited scan page
-- **Fingerprint of the English text and its evidence:** `sha256:e0826d9036347d7c18cc5db74ff212013744b6015281065efd1b42b788b9971a`
+- **Fingerprint of the English text and its evidence:** `sha256:5b5701f3874b623b49a958e9a4e30b3d1560726765b412bc547985dbfa22a5c6`
 
 ## <a id="contents"></a>Contents
 
@@ -860,23 +860,23 @@ Every part of the page template is filled, or marked as not known from the sourc
 
 The image has a record and an approval of its own.
 
-- **Record:** `image:vesta-etching-met`, [`content/images/vesta-etching-met.yaml`](../../../content/images/vesta-etching-met.yaml)
+- **Record:** `image:vesta-engraving-rijksmuseum`, [`content/images/vesta-engraving-rijksmuseum.yaml`](../../../content/images/vesta-engraving-rijksmuseum.yaml)
 - **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
 
-<img src="../../../content/images/vesta-etching-met.jpg" alt="Etching: a round, columned temple inside a domed hall, smoke rising from urns. Imaginary ancient temple designed in the style of those built in honor of the Goddess Vesta." width="360">
+<img src="../../../content/images/vesta-engraving-rijksmuseum.jpg" alt="Engraving on an album page: a bust of a woman with wavy hair in a draped tunic, on a round base before a stone wall. Bust of the Goddess Vesta." width="360">
 
 | Field | Value |
 |---|---|
-| Title | Imaginary ancient temple designed in the style of those built in honor of the Goddess Vesta |
-| Creator | Giovanni Battista Piranesi |
-| Date | about 1750 |
-| Origin | [https://www.metmuseum.org/art/collection/search/365466](https://www.metmuseum.org/art/collection/search/365466) |
-| Institution | Metropolitan Museum of Art, New York |
-| Licence | CC0 1.0 (`cc0`), [licence text](https://creativecommons.org/publicdomain/zero/1.0/) |
-| Credit | Metropolitan Museum of Art, New York, Harris Brisbane Dick Fund, 1937, 37.45.3(11) |
-| Alt text | Etching: a round, columned temple inside a domed hall, smoke rising from urns. Imaginary ancient temple designed in the style of those built in honor of the Goddess Vesta. |
+| Title | Bust of the Goddess Vesta |
+| Creator | Hubert Quellinus |
+| Date | 1646–1670 |
+| Origin | [https://www.rijksmuseum.nl/en/collection/object/Buste-van-de-godin-Vesta--0b6da5e1d259d5df1f40fb9f8efe5b87](https://www.rijksmuseum.nl/en/collection/object/Buste-van-de-godin-Vesta--0b6da5e1d259d5df1f40fb9f8efe5b87) |
+| Institution | Rijksmuseum, Amsterdam |
+| Licence | Public domain (`public-domain`) |
+| Credit | Rijksmuseum, Amsterdam, on loan from the Rijksacademie van Beeldende Kunsten, RP-P-2016-591-36-1 |
+| Alt text | Engraving on an album page: a bust of a woman with wavy hair in a draped tunic, on a round base before a stone wall. Bust of the Goddess Vesta. |
 | AI-generated | no |
-| Image file | [`vesta-etching-met.jpg`](../../../content/images/vesta-etching-met.jpg), sha256 `0bdd5e84aa4262b83b94e234c8dd1214ccfd769cb81d1c40c8b927d58c36cbfb` |
+| Image file | [`vesta-engraving-rijksmuseum.jpg`](../../../content/images/vesta-engraving-rijksmuseum.jpg), sha256 `4df55049e3c99852bcfb3cd62ccb9bed9aa69714dc5ca6aa29f1a916c05b6142` |
 
 <sub>[↑ contents](#contents)</sub>
 
@@ -1076,10 +1076,10 @@ The fingerprint does not cover the checker's verdicts and the flags: they are no
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `roman/vesta` | `en` | `sha256:e0826d9036347d7c18cc5db74ff212013744b6015281065efd1b42b788b9971a` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
+| `roman/vesta` | `en` | `sha256:5b5701f3874b623b49a958e9a4e30b3d1560726765b412bc547985dbfa22a5c6` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 | `glossary:palladium` | `en` | `sha256:854c03bbaa366b2679c2a81b66a552212bb7415248ea1baafd097101993eec5f`<br>recorded with `with: roman/vesta` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 | `glossary:vestal-virgins` | `en` | `sha256:91f49b573f7d616fcc957861fabd4d4005671e1cc4aa74e0a9381df94b177d4d`<br>recorded with `with: roman/vesta` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
-| `image:vesta-etching-met` | `en` | `sha256:8499effdb68ad2135a39413a452880a5c39bbe31ad9a4f4327f2d2f9b6a7e0e0` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
+| `image:vesta-engraving-rijksmuseum` | `en` | `sha256:6c23ee50e2b92b72819bf3dca1ae9f4cc4f86398206028ae60c97eacd1114966` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint roman/vesta en` prints it from the content file.
 
