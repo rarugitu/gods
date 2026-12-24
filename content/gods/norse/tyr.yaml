@@ -1,0 +1,887 @@
+# Tyr. English draft, 2026-12-24.
+id: tyr
+pantheon: norse
+type: god
+name:
+  en: Tyr
+original:
+  text: Týr
+  lang: non
+otherNames:
+  - text: Tew
+    lang: en
+domains:
+  - domain: war
+    cites:
+      - source: poetic-edda
+        work: sigrdrifumol
+        passage: "6"
+        volume: poetic-edda
+        pages:
+          - 433
+        quotes:
+          - text: Winning-runes learn, if thou longest to win, And the runes on thy sword-hilt write ; Some on the furrow, and some on the flat, And twice shalt thou call on Tyr.
+      - source: prose-edda
+        work: gylfe
+        passage: "25"
+        volume: prose-edda
+        pages:
+          - 95
+        quotes:
+          - text: There is yet an asa, whose name is Tyr. He is very daring and stout-hearted.
+          - text: He sways victory in war, wherefore warriors should call on him.
+      - source: edition-notes
+        work: poetic-edda
+        passage: p. 140
+        volume: poetic-edda
+        pages:
+          - 180
+        quotes:
+          - text: "Tyr: the god of battle"
+  - domain: courage
+    cites:
+      - source: prose-edda
+        work: gylfe
+        passage: "25"
+        volume: prose-edda
+        pages:
+          - 95
+        quotes:
+          - text: There is yet an asa, whose name is Tyr. He is very daring and stout-hearted.
+          - text: he who surpasses others in bravery, and never yields, is Tyr-strong.
+symbols:
+  - id: rune-tyr
+    name:
+      en: the rune called tyr
+    cites:
+      - source: edition-notes
+        work: poetic-edda
+        passage: p. 391
+        volume: poetic-edda
+        pages:
+          - 433
+        quotes:
+          - text: "Tyr: the sword-god"
+          - text: “tyr” is also the name of a rune which became “T.”
+relatives:
+  - id: parent-hymir
+    kind: parent
+    name:
+      en: Hymir
+    cites:
+      - source: poetic-edda
+        work: hymiskvitha
+        passage: 4–11
+        volume: poetic-edda
+        pages:
+          - 180
+          - 181
+          - 182
+        quotes:
+          - text: did Tyr speak forth
+            page: 180
+          - text: Hymir the wise at the end of heaven; A kettle my father fierce doth own
+            page: 180
+          - text: The giant harsh, from his hunting came;
+            page: 182
+          - text: “Hail to thee, Hymir!
+            page: 182
+          - text: Here has thy son to thine hall now come;
+            page: 182
+  - id: parent-mother
+    kind: parent
+    name:
+      en: Hymir's wife
+    cites:
+      - source: poetic-edda
+        work: hymiskvitha
+        passage: 8–9
+        volume: poetic-edda
+        pages:
+          - 181
+          - 182
+        quotes:
+          - text: The youth found his grandam
+            page: 181
+          - text: And the bright-browed one brought beer to her son.
+            page: 182
+          - text: For many a time my dear-loved mate To guests is wrathful
+            page: 182
+      - source: edition-notes
+        work: poetic-edda
+        passage: p. 141–142
+        volume: poetic-edda
+        pages:
+          - 181
+          - 182
+        quotes:
+          - text: "The youth: Tyr"
+            page: 181
+          - text: who is Hymir’s wife and Tyr’s mother.
+            page: 182
+  - id: parent-odin
+    kind: parent
+    name:
+      en: Odin
+    ref: odin
+    variant: v-odin
+    cites:
+      - source: juengere-edda
+        work: skaldskaparmal
+        passage: "9"
+        volume: juengere-edda
+        pages:
+          - 149
+        quotes:
+          - text: umfchreibt man Tyr? — Man nennt ihn den
+          - text: händigen Afen, des Wolfes Pflegevater, Bott der Kämpfe, Odins Sohn
+summary:
+  - id: s1
+    text:
+      en: Tyr is a daring and stout-hearted god who has power over victory in war.
+    cites:
+      - source: prose-edda
+        work: gylfe
+        passage: "25"
+        volume: prose-edda
+        pages:
+          - 95
+        quotes:
+          - text: There is yet an asa, whose name is Tyr. He is very daring and stout-hearted.
+          - text: He sways victory in war, wherefore warriors should call on him.
+  - id: s2
+    text:
+      en: When the gods bind the wolf [[glossary:fenrir|Fenrir]], Tyr lays his right hand in its mouth as a pledge and loses the hand.
+    cites:
+      - source: poetic-edda
+        work: lokasenna
+        passage: "1"
+        volume: poetic-edda
+        pages:
+          - 192
+        quotes:
+          - text: Tyr, who had but one hand, was there; the wolf Fenrir had bitten off his other hand when they had bound him.
+      - source: prose-edda
+        work: gylfe
+        passage: "35"
+        volume: prose-edda
+        pages:
+          - 103
+        quotes:
+          - text: let some one of you lay his hand in my mouth as a pledge that this is done with- out deceit
+          - text: no one would offer his hand, before Tyr held out his right hand and laid it in the wolf's mouth
+          - text: They all laughed except Tyr; he lost his hand.
+  - id: s3
+    text:
+      en: In the *Poetic Edda* his father is the giant Hymir, but the *Prose Edda* calls him a son of [[odin|Odin]].
+    cites:
+      - source: poetic-edda
+        work: hymiskvitha
+        passage: 4–11
+        volume: poetic-edda
+        pages:
+          - 180
+          - 181
+          - 182
+        quotes:
+          - text: did Tyr speak forth
+            page: 180
+          - text: Hymir the wise at the end of heaven; A kettle my father fierce doth own
+            page: 180
+          - text: The giant harsh, from his hunting came;
+            page: 182
+          - text: “Hail to thee, Hymir!
+            page: 182
+          - text: Here has thy son to thine hall now come;
+            page: 182
+      - source: juengere-edda
+        work: skaldskaparmal
+        passage: "9"
+        volume: juengere-edda
+        pages:
+          - 149
+        quotes:
+          - text: umfchreibt man Tyr? — Man nennt ihn den
+          - text: händigen Afen, des Wolfes Pflegevater, Bott der Kämpfe, Odins Sohn
+  - id: s4
+    text:
+      en: At [[glossary:ragnarok|Ragnarok]], the end of the world, he fights the dog Garm, and they kill each other.
+    cites:
+      - source: prose-edda
+        work: gylfe
+        passage: "56"
+        volume: prose-edda
+        pages:
+          - 151
+        quotes:
+          - text: Even the dog Garm, that was bound before the Gnipa- cave, gets loose.
+          - text: He contends with Tyr, and they kill each other.
+      - source: edition-notes
+        work: prose-edda
+        passage: p. 286
+        volume: prose-edda
+        pages:
+          - 294
+        quotes:
+          - text: Ragnarok. The last day; the dissolution of the gods and the world
+myths:
+  - id: battle
+    title:
+      en: The god of battle
+    claims:
+      - id: battle-1
+        text:
+          en: The *Prose Edda* calls Tyr very daring and stout-hearted.
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "25"
+            volume: prose-edda
+            pages:
+              - 95
+            quotes:
+              - text: There is yet an asa, whose name is Tyr. He is very daring and stout-hearted.
+      - id: battle-2
+        text:
+          en: He has power over victory in war, and so warriors should call on him.
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "25"
+            volume: prose-edda
+            pages:
+              - 95
+            quotes:
+              - text: There is yet an asa, whose name is Tyr. He is very daring and stout-hearted.
+              - text: He sways victory in war, wherefore warriors should call on him.
+      - id: battle-3
+        text:
+          en: The same book says that a man braver than others is called "Tyr-strong", and a very clever one "Tyr-learned".
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "25"
+            volume: prose-edda
+            pages:
+              - 95
+            quotes:
+              - text: he who surpasses others in bravery, and never yields, is Tyr-strong.
+              - text: it is said of anyone who is specially intelligent, that he is Tyr-learned.
+      - id: battle-4
+        text:
+          en: In the *Poetic Edda*, the [[glossary:valkyries|Valkyrie]] Sigrdrifa tells the warrior Sigurd to write [[glossary:runes|runes]] of victory on his sword and to call twice on Tyr.
+        cites:
+          - source: poetic-edda
+            work: sigrdrifumol
+            passage: 4–6
+            volume: poetic-edda
+            pages:
+              - 432
+              - 433
+            quotes:
+              - text: Her name was Sigrdrifa, and she was a Valkyrie.
+                page: 432
+              - text: Sigurth answered and asked her to teach him wisdom
+                page: 433
+              - text: Winning-runes learn, if thou longest to win, And the runes on thy sword-hilt write ; Some on the furrow, and some on the flat, And twice shalt thou call on Tyr.
+                page: 433
+          - source: edition-notes
+            work: poetic-edda
+            passage: p. 391
+            volume: poetic-edda
+            pages:
+              - 433
+            quotes:
+              - text: "Tree of battle: warrior."
+      - id: battle-5
+        text:
+          en: Bellows, the translator of the *Poetic Edda*, calls Tyr the sword-god and notes that "tyr" is also the name of a rune.
+        cites:
+          - source: edition-notes
+            work: poetic-edda
+            passage: p. 391
+            volume: poetic-edda
+            pages:
+              - 433
+            quotes:
+              - text: "Tyr: the sword-god"
+              - text: “tyr” is also the name of a rune which became “T.”
+  - id: wolf
+    title:
+      en: The wolf among the gods
+    claims:
+      - id: wolf-1
+        text:
+          en: The gods bring up the wolf Fenrir, a child of [[loki|Loki]], in their own home.
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: 34–35
+            volume: prose-edda
+            pages:
+              - 99
+              - 100
+            quotes:
+              - text: Loke had yet more children.
+                page: 99
+              - text: The first was the Fenris-wolf ;
+                page: 99
+              - text: The wolf was fostered by the asas at home
+                page: 100
+      - id: wolf-2
+        text:
+          en: Only Tyr has the courage to go to the wolf and give him food.
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "35"
+            volume: prose-edda
+            pages:
+              - 100
+            quotes:
+              - text: Tyr was the only one who had the courage to go to him and give him food.
+      - id: wolf-3
+        text:
+          en: The wolf grows every day, and all prophecies say that he will bring the gods harm.
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "35"
+            volume: prose-edda
+            pages:
+              - 100
+              - 101
+            quotes:
+              - text: The wolf was fostered by the asas at home
+                page: 100
+              - text: every day, and all proph- ecies declared that he was predestined to become fatal to them
+                page: 101
+      - id: wolf-4
+        text:
+          en: So the gods make a very strong fetter and ask him to try his strength on it.
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "35"
+            volume: prose-edda
+            pages:
+              - 100
+              - 101
+            quotes:
+              - text: When the gods
+                page: 100
+              - text: they resolved to make a very strong fetter, which they called Lading. They brought it to the wolf, and bade him try his strength on the fetter.
+                page: 101
+      - id: wolf-5
+        text:
+          en: He breaks it, and then he breaks a second fetter, which is stronger still.
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "35"
+            volume: prose-edda
+            pages:
+              - 101
+            quotes:
+              - text: But as soon as he spurned against it the fetter burst asunder, and he was free from Lading. Then the asas made another fetter, by one-half stronger, and this they called Drome.
+              - text: Thus he broke loose out of Drome.
+      - id: wolf-6
+        text:
+          en: Then [[odin|Odin]] sends Skirnir, the messenger of [[freyr|Freyr]], to some dwarfs, who make the fetter Gleipnir.
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "20"
+            volume: prose-edda
+            pages:
+              - 88
+            quotes:
+              - text: Odin is called Alfather, for he is the father of all the gods
+          - source: prose-edda
+            work: gylfe
+            passage: "35"
+            volume: prose-edda
+            pages:
+              - 102
+            quotes:
+              - text: So Alfather sent the youth, who is called Skirner, and is Frey's messenger, to some dwarfs in
+              - text: and had them make the fetter which is called Gleipner.
+      - id: wolf-7
+        text:
+          en: It is made of six things, among them the footfall of cats, the beard of a woman and the roots of a mountain.
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "35"
+            volume: prose-edda
+            pages:
+              - 102
+            quotes:
+              - text: "the fetter which is called Gleipner. It was made of six things:"
+              - text: of the footfall of cats, of the beard of woman, of the roots of the mountain, of the sinews of the bear, of the breath of the fish, and of the spittle of the birds.
+                shown:
+                  en:
+                    text: "[O]f the footfall of cats, of the beard of woman, of the roots of the mountain, of the sinews of the bear, of the breath of the fish, and of the spittle of the birds."
+          - source: edda-lelewel
+            work: ed-1828
+            passage: p. 117
+            volume: edda-lelewel-1828
+            pages:
+              - 61
+            quotes:
+              - text: Skręcony z dźwięku stąpania kociego, z brody niewieściéj, z korzenia skały, ze ścięgna niedźwiedziego, tchu rybiego i ptasiego wymiotu
+                fromImage: true
+      - id: wolf-8
+        text:
+          en: Gleipnir is as smooth and soft as a silken string.
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "35"
+            volume: prose-edda
+            pages:
+              - 102
+            quotes:
+              - text: the fetter which is called Gleipner.
+              - text: It was smooth and soft as a silken string.
+  - id: hand
+    title:
+      en: The hand in the wolf's mouth
+    claims:
+      - id: hand-1
+        text:
+          en: The gods take the wolf to an island in a lake and ask him to break the silken band.
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "35"
+            volume: prose-edda
+            pages:
+              - 102
+            quotes:
+              - text: Then they went out into the lake called Amsvartner, to the holm (rocky island) called Lyngve, and called the wolf to go with them. They showed him the silken band and bade him break it
+      - id: hand-2
+        text:
+          en: The wolf suspects a trick, although the gods promise to set him free if he cannot break it.
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "35"
+            volume: prose-edda
+            pages:
+              - 103
+            quotes:
+              - text: But if it is made with craft and guile, then, little though it may look, that band will never come on my feet.
+              - text: even if you are unable to break this band
+              - text: we will im- mediately loose you again.
+      - id: hand-3
+        text:
+          en: So that no one can call him a coward, he agrees, if one of them lays a hand in his mouth as a pledge.
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "35"
+            volume: prose-edda
+            pages:
+              - 103
+            quotes:
+              - text: in order that you may not accuse me of cowardice, let some one of you lay his hand in my mouth as a pledge that this is done with- out deceit.
+      - id: hand-4
+        text:
+          en: The gods look at one another, and no one offers a hand until Tyr lays his right hand in the wolf's mouth.
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "35"
+            volume: prose-edda
+            pages:
+              - 103
+            quotes:
+              - text: The one asa looked at the other
+              - text: no one would offer his hand, before Tyr held out his right hand and laid it in the wolf's mouth.
+      - id: hand-5
+        text:
+          en: The more the wolf strains against the band, the tighter it becomes.
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "35"
+            volume: prose-edda
+            pages:
+              - 103
+            quotes:
+              - text: But when the wolf now began to spurn against it the band grew stiffer, and the more he strained the tighter it got.
+      - id: hand-6
+        text:
+          en: All the gods laugh except Tyr, whose hand the wolf bites off.
+        cites:
+          - source: poetic-edda
+            work: lokasenna
+            passage: "1"
+            volume: poetic-edda
+            pages:
+              - 192
+            quotes:
+              - text: Tyr, who had but one hand, was there; the wolf Fenrir had bitten off his other hand when they had bound him.
+          - source: prose-edda
+            work: gylfe
+            passage: "35"
+            volume: prose-edda
+            pages:
+              - 103
+            quotes:
+              - text: They all laughed except Tyr; he lost his hand.
+      - id: hand-7
+        text:
+          en: The gods fasten the fetter to a rock deep in the earth, and there the wolf must lie until Ragnarok.
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "35"
+            volume: prose-edda
+            pages:
+              - 103
+              - 104
+            quotes:
+              - text: When the asas saw that the
+                page: 103
+              - text: drew it through a large rock which is called Gjol, and fastened this rock deep down in the earth.
+                page: 104
+              - text: There he will lie until Ragna- rok.
+                page: 104
+      - id: hand-8
+        text:
+          en: They do not kill him, because they do not want to stain their holy places with his blood.
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "35"
+            volume: prose-edda
+            pages:
+              - 104
+            quotes:
+              - text: why did not the asas kill the wolf
+              - text: So great respect have the gods for their holiness and peace-stead, that they would not stain them with the blood of the wolf
+  - id: kin
+    title:
+      en: The son of Hymir
+    claims:
+      - id: kin-1
+        text:
+          en: In one poem of the *Poetic Edda*, Tyr is a son of the giant Hymir.
+        cites:
+          - source: poetic-edda
+            work: hymiskvitha
+            passage: 4–11
+            volume: poetic-edda
+            pages:
+              - 180
+              - 181
+              - 182
+            quotes:
+              - text: did Tyr speak forth
+                page: 180
+              - text: Hymir the wise at the end of heaven; A kettle my father fierce doth own
+                page: 180
+              - text: The giant harsh, from his hunting came;
+                page: 182
+              - text: “Hail to thee, Hymir!
+                page: 182
+              - text: Here has thy son to thine hall now come;
+                page: 182
+      - id: kin-2
+        text:
+          en: When the gods need a kettle for a feast, he tells [[thor|Thor]] that his father has one a mile deep.
+        cites:
+          - source: poetic-edda
+            work: hymiskvitha
+            passage: 2–5
+            volume: poetic-edda
+            pages:
+              - 180
+            quotes:
+              - text: “For the gods a feast shalt thou forthwith get.”
+              - text: "He bade Sif’s mate the kettle bring:"
+              - text: did Tyr speak forth
+              - text: A kettle my father fierce doth own, A mighty vessel a mile in depth.”
+          - source: edition-notes
+            work: poetic-edda
+            passage: p. 140
+            volume: poetic-edda
+            pages:
+              - 180
+            quotes:
+              - text: "Hlorrithi: Thor."
+      - id: kin-3
+        text:
+          en: In Hymir's hall Tyr finds his grandmother, who has nine hundred heads, and his mother, who brings him beer.
+        cites:
+          - source: poetic-edda
+            work: hymiskvitha
+            passage: 7–8
+            volume: poetic-edda
+            pages:
+              - 181
+              - 182
+            quotes:
+              - text: Then they sped to the hall where Hymir dwelt.
+                page: 181
+              - text: The youth found his grandam, that greatly he loathed,
+                page: 181
+              - text: And full nine hundred heads she had ;
+                page: 182
+              - text: And the bright-browed one brought beer to her son.
+                page: 182
+          - source: edition-notes
+            work: poetic-edda
+            passage: p. 141–142
+            volume: poetic-edda
+            pages:
+              - 181
+              - 182
+            quotes:
+              - text: "The youth: Tyr, whose extraordinary grandmother is"
+                page: 181
+              - text: who is Hymir’s wife and Tyr’s mother.
+                page: 182
+      - id: kin-4
+        text:
+          en: She offers to hide him and Thor under a kettle, because her husband is often grim to guests.
+        cites:
+          - source: poetic-edda
+            work: hymiskvitha
+            passage: 8–9
+            volume: poetic-edda
+            pages:
+              - 182
+            quotes:
+              - text: And the bright-browed one brought beer to her son.
+              - text: beneath the kettle Will I set ye both, ye heroes bold ; For many a time my dear-loved mate To guests is wrathful and grim of mind.”
+          - source: edition-notes
+            work: poetic-edda
+            passage: p. 143
+            volume: poetic-edda
+            pages:
+              - 183
+            quotes:
+              - text: the one under which Thor and Tyr are hiding
+      - id: kin-5
+        text:
+          en: When Hymir lets them have the kettle, Tyr tries twice to move it, but it is Thor who lifts it.
+        cites:
+          - source: poetic-edda
+            work: hymiskvitha
+            passage: 33–35
+            volume: poetic-edda
+            pages:
+              - 188
+            quotes:
+              - text: "Hymir spake:"
+              - text: “Enough shall it be if out ye can bring Forth from our house the kettle here.” Tyr then twice to move it tried, But before him the kettle twice stood fast.
+              - text: Up on his head Sif’s husband raised it
+          - source: edition-notes
+            work: poetic-edda
+            passage: p. 148
+            volume: poetic-edda
+            pages:
+              - 188
+            quotes:
+              - text: "The father of Mothi and Sif’s husband: Thor."
+  - id: quarrel
+    title:
+      en: Tyr and Loki
+    claims:
+      - id: quarrel-1
+        text:
+          en: Tyr is among the guests at the feast of the sea god Aegir, where [[loki|Loki]] insults the gods.
+        cites:
+          - source: poetic-edda
+            work: lokasenna
+            passage: "1"
+            volume: poetic-edda
+            pages:
+              - 192
+            quotes:
+              - text: Tyr, who had but one hand, was there
+              - text: Loki was there
+          - source: edition-notes
+            work: poetic-edda
+            passage: p. 151–152
+            volume: poetic-edda
+            pages:
+              - 191
+              - 192
+            quotes:
+              - text: Loki’s taunts to the assembled gods and goddesses
+                page: 191
+              - text: "Ægir: the sea-god"
+                page: 192
+      - id: quarrel-2
+        text:
+          en: There Tyr praises [[freyr|Freyr]] as the best of the brave heroes in the home of the gods.
+        cites:
+          - source: poetic-edda
+            work: lokasenna
+            passage: "37"
+            volume: poetic-edda
+            pages:
+              - 203
+            quotes:
+              - text: "Tyr spake: 37. “Of the heroes brave is Freyr the best Here in the home of the gods ;"
+      - id: quarrel-3
+        text:
+          en: Loki answers that Tyr could never make friendship between two men, and reminds him of his lost hand.
+        cites:
+          - source: poetic-edda
+            work: lokasenna
+            passage: "38"
+            volume: poetic-edda
+            pages:
+              - 204
+            quotes:
+              - text: "Loki spake: 38. “Be silent, Tyr! for between two men Friendship thou ne’er couldst fashion; Fain would I tell how Fenrir once Thy right hand rent from thee.”"
+      - id: quarrel-4
+        text:
+          en: "Tyr says that both of them feel a loss: he misses his hand, and Loki misses the wolf."
+        cites:
+          - source: poetic-edda
+            work: lokasenna
+            passage: "39"
+            volume: poetic-edda
+            pages:
+              - 204
+            quotes:
+              - text: "Tyr spake : 39. “My hand do I lack, but Hrothvitnir thou, And the loss brings longing to both ;"
+          - source: edition-notes
+            work: poetic-edda
+            passage: p. 164
+            volume: poetic-edda
+            pages:
+              - 204
+            quotes:
+              - text: "Fenrir: the wolf, Loki’s son"
+              - text: "Hrothvitnir (“The Mighty Wolf”) : Fenrir"
+      - id: quarrel-5
+        text:
+          en: The wolf fares ill too, he adds, for he must wait in fetters for the fall of the gods.
+        cites:
+          - source: poetic-edda
+            work: lokasenna
+            passage: "39"
+            volume: poetic-edda
+            pages:
+              - 204
+            quotes:
+              - text: "Tyr spake : 39. “My hand do I lack"
+              - text: Ill fares the wolf who shall ever await In fetters the fall of the gods.”
+                shown:
+                  en:
+                    text: |-
+                      Ill fares the wolf who shall ever await
+                      In fetters the fall of the gods.
+          - source: edda-lelewel
+            work: ed-1828
+            passage: p. 61
+            volume: edda-lelewel-1828
+            pages:
+              - 33
+            quotes:
+              - text: źle jest wilkowi, gdy musi w więzach, czekać władzców przyćmienia.
+                fromImage: true
+      - id: quarrel-6
+        text:
+          en: Loki then boasts that Tyr's wife had a son by him.
+        cites:
+          - source: poetic-edda
+            work: lokasenna
+            passage: "40"
+            volume: poetic-edda
+            pages:
+              - 204
+            quotes:
+              - text: "Loki spake : 40. “Be silent, Tyr! for a son with me Thy wife once chanced to win;"
+  - id: last-battle
+    title:
+      en: The last battle
+    claims:
+      - id: end-1
+        text:
+          en: At Ragnarok, the end of the world, Fenrir gets loose and swallows Odin.
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: 55–56
+            volume: prose-edda
+            pages:
+              - 149
+              - 151
+            quotes:
+              - text: The Fenris-wolf gets loose.
+                page: 149
+              - text: The wolf swallows Odin, and thus causes his death
+                page: 151
+              - text: over the earth and burns up all the world.
+                page: 151
+      - id: end-2
+        text:
+          en: The dog Garm, who was bound at the Gnipa cave, gets loose too.
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "56"
+            volume: prose-edda
+            pages:
+              - 151
+            quotes:
+              - text: Even the dog Garm, that was bound before the Gnipa- cave, gets loose.
+              - text: He contends with Tyr, and they kill each other.
+      - id: end-3
+        text:
+          en: He fights with Tyr, and they kill each other.
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "56"
+            volume: prose-edda
+            pages:
+              - 151
+            quotes:
+              - text: Even the dog Garm, that was bound before the Gnipa- cave, gets loose.
+              - text: He contends with Tyr, and they kill each other.
+variants:
+  - id: v-odin
+    of: parent-hymir
+    title:
+      en: A son of Odin
+    claims:
+      - id: v-odin-1
+        text:
+          en: The *Prose Edda* calls Tyr a son of [[odin|Odin]].
+        cites:
+          - source: juengere-edda
+            work: skaldskaparmal
+            passage: "9"
+            volume: juengere-edda
+            pages:
+              - 149
+            quotes:
+              - text: umfchreibt man Tyr? — Man nennt ihn den
+              - text: händigen Afen, des Wolfes Pflegevater, Bott der Kämpfe, Odins Sohn
+      - id: v-odin-2
+        text:
+          en: Bellows, the translator of the *Poetic Edda*, finds it unclear why Tyr calls Hymir his father in the poem.
+        cites:
+          - source: edition-notes
+            work: poetic-edda
+            passage: p. 141
+            volume: poetic-edda
+            pages:
+              - 181
+            quotes:
+              - text: It is not clear why Tyr, who is elsewhere spoken of as a son of Othin, should here call Hymir his father.
+flags:
+  - note: 'Symbols. The only things the listed books tie to Tyr are a rune of the same name (Bellows, p. 391) and, with "probably", the "broad arrow of Tew" (Elton, Saxo p. 80). May the rune stand as his symbol? Recommended: yes, as Bellows names it in his note on the god, beside the runes on the sword; Elton''s guess stays out.'
+    by: drafter
+    date: 2026-12-24
+    status: resolved
+    answer: "Yes: the poem names the rune after him, and the sentence says so (standing rule of the owner, 2026-12-24)."

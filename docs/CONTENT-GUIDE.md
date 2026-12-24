@@ -493,6 +493,19 @@ Settled with the pages of Odin and Baldr (translator and language checker, 2026-
 | Sigtun | Sigtuna (Sigtuny) | "w Sigtunie" |
 | Hel, goddess and realm | Hel | "u Hel", "od Hel", "do Hel"; "kraina Hel" where the place must be clear |
 | hall of Hel | dwór | "we dworze" |
+| Skirnir, Gymir | Skirnir (Skirnira), Gymir (Gymira) | |
+| Beli, Gullinbursti | Beli (Beliego), Gullinbursti (Gullinburstiego) | Like Loki |
+| Surt, Brokk, Hadding, Fiolner | Surt (Surta), Brokk (Brokka), Hadding (Haddinga), Fiolner (Fiolnera) | |
+| Ottar, Angantyr, Thrym, Harbard | Ottar (Ottara), Angantyr (Angantyra), Thrym (Thryma), Harbard (Harbarda) | |
+| Od | Od (Oda) | Also a Polish word: never at the start of a sentence |
+| Hyndla | Hyndla (Hyndli) | |
+| Gerd, Hnoss, Gerseme; Mardol, Horn, Gefn, Syr | the same | Women's names, not declined |
+| Jotunheim, Alfheim, Folkvang | Jotunheim (Jotunheimu), Alfheim (Alfheimu), Folkwang (Folkwangu) | „w Jotunheimie” |
+| Uppsala | Uppsala (Uppsali) | „w Uppsali” |
+| Noatun, Barri, Sessrumnir | the same | Not declined: „w Noatun”, „w lesie Barri” |
+| Yule; Fröblod | Jul; Fröblod | Not declined |
+| tooth-gift; magic staff | dar za ząb; magiczna laska | |
+| good seasons; women of rank | urodzajne lata; kobiety wysokiego stanu | |
 
 The rule behind it: *v* becomes *w*, and Old Norse marks are left out. A name that is not declined does not stand right before another name, or before a verb that could seem to belong to it.
 

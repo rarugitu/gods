@@ -1,0 +1,573 @@
+# Bragi. English draft, 2026-12-24.
+id: bragi
+pantheon: norse
+type: god
+name:
+  en: Bragi
+original:
+  text: Bragi
+  lang: non
+otherNames:
+  - text: Brage
+    lang: en
+  - text: Braga
+    lang: en
+domains:
+  - domain: poetry
+    cites:
+      - source: prose-edda
+        work: gylfe
+        passage: "26"
+        volume: prose-edda
+        pages:
+          - 95
+        quotes:
+          - text: age is the name of another of the asas.
+          - text: He is a master-skald
+      - source: edition-notes
+        work: poetic-edda
+        passage: p. 102
+        volume: poetic-edda
+        pages:
+          - 142
+        quotes:
+          - text: "Bragi: the god of poetry."
+  - domain: eloquence
+    cites:
+      - source: prose-edda
+        work: gylfe
+        passage: "26"
+        volume: prose-edda
+        pages:
+          - 95
+        quotes:
+          - text: age is the name of another of the asas.
+          - text: He is famous for his wisdom, eloquence and flow- ing speech.
+          - text: such men or women as distinguish themselves by their elo- quence are called brag-men
+relatives:
+  - id: parent-odin
+    kind: parent
+    name:
+      en: Odin
+    ref: odin
+    cites:
+      - source: edition-notes
+        work: prose-edda
+        passage: p. 276
+        volume: prose-edda
+        pages:
+          - 284
+        quotes:
+          - text: a son of Odin; the best of skalds.
+      - source: juengere-edda
+        work: skaldskaparmal
+        passage: "10"
+        volume: juengere-edda
+        pages:
+          - 149
+        quotes:
+          - text: umfchreibt man Bragi? — Man nennt ihn Jduns Mann, der DichtPunft Urheber, den Langbärtigen Afen
+          - text: wer einen großen Bart hat, Bartbragi — und Sohn Odins.
+  - id: consort-idun
+    kind: consort
+    name:
+      en: Idun
+    ref: idun
+    cites:
+      - source: poetic-edda
+        work: lokasenna
+        passage: "1"
+        volume: poetic-edda
+        pages:
+          - 192
+        quotes:
+          - text: Bragi with Ithun, his wife.
+      - source: prose-edda
+        work: gylfe
+        passage: "26"
+        volume: prose-edda
+        pages:
+          - 95
+        quotes:
+          - text: age is the name of another of the asas.
+          - text: His wife is Idun.
+summary:
+  - id: s1
+    text:
+      en: Bragi is the god of poetry, famous for his wisdom and his eloquence.
+    cites:
+      - source: prose-edda
+        work: gylfe
+        passage: "26"
+        volume: prose-edda
+        pages:
+          - 95
+        quotes:
+          - text: age is the name of another of the asas.
+          - text: He is famous for his wisdom, eloquence and flow- ing speech.
+          - text: He is a master-skald
+      - source: edition-notes
+        work: poetic-edda
+        passage: p. 102
+        volume: poetic-edda
+        pages:
+          - 142
+        quotes:
+          - text: "Bragi: the god of poetry."
+  - id: s2
+    text:
+      en: He is a son of [[odin|Odin]] and the husband of the goddess [[idun|Idun]].
+    cites:
+      - source: poetic-edda
+        work: lokasenna
+        passage: "1"
+        volume: poetic-edda
+        pages:
+          - 192
+        quotes:
+          - text: Bragi with Ithun, his wife.
+      - source: edition-notes
+        work: poetic-edda
+        passage: p. 102
+        volume: poetic-edda
+        pages:
+          - 142
+        quotes:
+          - text: His wife is Ithun, goddess of youth.
+      - source: edition-notes
+        work: prose-edda
+        passage: p. 276
+        volume: prose-edda
+        pages:
+          - 284
+        quotes:
+          - text: a son of Odin; the best of skalds.
+  - id: s3
+    text:
+      en: At a feast he quarrels with [[loki|Loki]], who calls him the least brave in battle of all the gods and elves there.
+    cites:
+      - source: poetic-edda
+        work: lokasenna
+        passage: 13–14
+        volume: poetic-edda
+        pages:
+          - 196
+        quotes:
+          - text: "Loki spake: 13. “In horses and rings thou shalt never be rich, Bragi, but both shalt thou lack; Of the gods and elves here together met Least brave in battle art thou,"
+  - id: s4
+    text:
+      en: In the *Prose Edda* he tells Aegir, a visitor in [[glossary:asgard|Asgard]], many stories of what has happened to the gods.
+    cites:
+      - source: prose-edda
+        work: brage
+        passage: "1"
+        volume: prose-edda
+        pages:
+          - 161
+          - 162
+        quotes:
+          - text: He made a journey to Asgard.
+            page: 161
+          - text: of many things that had happened to the asas.
+            page: 162
+  - id: s5
+    text:
+      en: He also tells him where poetry comes from.
+    cites:
+      - source: prose-edda
+        work: brage
+        passage: "3"
+        volume: prose-edda
+        pages:
+          - 168
+        quotes:
+          - text: Whence originated the art that is called skald ship? Made answer Brage
+myths:
+  - id: poetry
+    title:
+      en: The god of poetry
+    claims:
+      - id: poetry-1
+        text:
+          en: The *Prose Edda* says that Bragi is famous for his wisdom, his eloquence and his flowing speech.
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "26"
+            volume: prose-edda
+            pages:
+              - 95
+            quotes:
+              - text: age is the name of another of the asas.
+              - text: He is famous for his wisdom, eloquence and flow- ing speech.
+      - id: poetry-2
+        text:
+          en: Men and women who are especially eloquent are called by a word that comes from his name.
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "26"
+            volume: prose-edda
+            pages:
+              - 95
+            quotes:
+              - text: age is the name of another of the asas.
+              - text: such men or women as distinguish themselves by their elo- quence are called brag-men
+          - source: juengere-edda
+            work: gylfaginning
+            passage: "26"
+            volume: juengere-edda
+            pages:
+              - 81
+            quotes:
+              - text: nach feinem Namen nennt man
+              - text: der an Wortgewandtheit andern überlegen
+      - id: poetry-3
+        text:
+          en: The book also gives names that poets use for him, such as the originator of poetry and the long-bearded god.
+        cites:
+          - source: juengere-edda
+            work: skaldskaparmal
+            passage: "10"
+            volume: juengere-edda
+            pages:
+              - 149
+            quotes:
+              - text: umfchreibt man Bragi? — Man nennt ihn Jduns Mann, der DichtPunft Urheber, den Langbärtigen Afen
+              - text: wer einen großen Bart hat, Bartbragi — und Sohn Odins.
+      - id: poetry-4
+        text:
+          en: A poem of the *Poetic Edda* names the best of trees, ships, gods and horses, and Bragi as the best of poets.
+        cites:
+          - source: poetic-edda
+            work: grimnismol
+            passage: "44"
+            volume: poetic-edda
+            pages:
+              - 142
+            quotes:
+              - text: The best of trees must Yggdrasil be, Skithblathnir best of boats; Of all the gods is Othin the greatest, And Sleipnir the best of steeds; Bilrost of bridges, Bragi of skalds,
+          - source: edition-notes
+            work: poetic-edda
+            passage: p. 102
+            volume: poetic-edda
+            pages:
+              - 142
+            quotes:
+              - text: the oldest recorded skaldic poet
+      - id: poetry-5
+        text:
+          en: Bellows, the translator of the *Poetic Edda*, takes this Bragi for the god.
+        cites:
+          - source: edition-notes
+            work: poetic-edda
+            passage: p. 102
+            volume: poetic-edda
+            pages:
+              - 142
+            quotes:
+              - text: "Bragi: the god of poetry. He is one of the later figures among the gods"
+      - id: poetry-6
+        text:
+          en: He adds that the god was perhaps once a man, the Norwegian poet Bragi Boddason.
+        cites:
+          - source: edition-notes
+            work: poetic-edda
+            passage: p. 102
+            volume: poetic-edda
+            pages:
+              - 142
+            quotes:
+              - text: Perhaps the Norwegian skald Bragi Boddason, the oldest recorded skaldic poet, had been traditionally apotheosized as early as the tenth century.
+  - id: quarrel
+    title:
+      en: Bragi and Loki
+    claims:
+      - id: quarrel-1
+        text:
+          en: Bragi and his wife Idun are among the guests at the feast of the sea god Aegir, where Loki insults the gods.
+        cites:
+          - source: poetic-edda
+            work: lokasenna
+            passage: "1"
+            volume: poetic-edda
+            pages:
+              - 192
+            quotes:
+              - text: Bragi with Ithun, his wife.
+              - text: Loki was there
+          - source: edition-notes
+            work: poetic-edda
+            passage: p. 151–152
+            volume: poetic-edda
+            pages:
+              - 191
+              - 192
+            quotes:
+              - text: Loki’s taunts to the assembled gods and goddesses
+                page: 191
+              - text: "Ægir: the sea-god"
+                page: 192
+      - id: quarrel-2
+        text:
+          en: When Loki asks for a seat, Bragi says that the gods will never again make a place for him.
+        cites:
+          - source: poetic-edda
+            work: lokasenna
+            passage: 7–8
+            volume: poetic-edda
+            pages:
+              - 194
+              - 195
+            quotes:
+              - text: "Loki spake:"
+                page: 194
+              - text: At your feast a place and a seat prepare me,
+                page: 195
+              - text: "Bragi spake: 8. “A place and a seat will the gods prepare No more in their midst for thee;"
+                page: 195
+      - id: quarrel-3
+        text:
+          en: But Odin has a seat found for Loki, who greets all the gods except Bragi.
+        cites:
+          - source: poetic-edda
+            work: lokasenna
+            passage: 10–11
+            volume: poetic-edda
+            pages:
+              - 195
+              - 196
+            quotes:
+              - text: "Othin spake: 10. “Stand forth then, Vithar, and let the wolf’s father Find a seat at our feast ;"
+                page: 195
+              - text: Then Vithar arose and poured drink for Loki
+                page: 196
+              - text: 11. ‘‘Hail to you, gods! ye goddesses, hail! Hail to the holy throng! Save for the god who yonder sits, Bragi there on the bench.”
+                page: 196
+      - id: quarrel-4
+        text:
+          en: Bragi offers him a horse, a sword and a ring, so that he will not stir up hatred among the gods.
+        cites:
+          - source: poetic-edda
+            work: lokasenna
+            passage: "12"
+            volume: poetic-edda
+            pages:
+              - 196
+            quotes:
+              - text: "Bragi spake :"
+              - text: “A horse and a sword from my hoard will I give, And a ring gives Bragi to boot, That hatred thou makst not among the gods;
+                shown:
+                  en:
+                    text: |-
+                      A horse and a sword from my hoard will I give,
+                      And a ring gives Bragi to boot,
+                      That hatred thou makst not among the gods;
+          - source: edda-lelewel
+            work: ed-1828
+            passage: p. 58
+            volume: edda-lelewel-1828
+            pages:
+              - 32
+            quotes:
+              - text: Konia i pałasz, dam tobie, i zaspokoję pierścieniem Braga, byleś Asom zniewag nie czynił, nie oburzał na siebie bogów.
+                fromImage: true
+      - id: quarrel-5
+        text:
+          en: Loki answers that Bragi is the least brave in battle of all the gods and elves there.
+        cites:
+          - source: poetic-edda
+            work: lokasenna
+            passage: "13"
+            volume: poetic-edda
+            pages:
+              - 196
+            quotes:
+              - text: "Loki spake: 13. “In horses and rings thou shalt never be rich, Bragi, but both shalt thou lack; Of the gods and elves here together met Least brave in battle art thou,"
+      - id: quarrel-6
+        text:
+          en: Bragi says that outside Aegir's hall he would carry off Loki's head in his hands.
+        cites:
+          - source: poetic-edda
+            work: lokasenna
+            passage: "14"
+            volume: poetic-edda
+            pages:
+              - 196
+              - 197
+            quotes:
+              - text: "Bragi spake: 14. “Now were I without as I am within,"
+                page: 196
+              - text: And here in Ægir’s hall, Thine head would I bear in mine hands away,
+                page: 197
+      - id: quarrel-7
+        text:
+          en: Loki calls him an "adorner of benches", bold only in his seat, and tells him to go out and fight.
+        cites:
+          - source: poetic-edda
+            work: lokasenna
+            passage: "15"
+            volume: poetic-edda
+            pages:
+              - 197
+            quotes:
+              - text: "Loki spake:"
+              - text: “In thy seat art thou bold, not so are thy deeds, Bragi, adorner of benches!
+                shown:
+                  en:
+                    text: |-
+                      In thy seat art thou bold, not so are thy deeds,
+                      Bragi, adorner of benches!
+              - text: Go out and fight if angered thou feelest,
+      - id: quarrel-8
+        text:
+          en: Idun calms Bragi, who is hot with beer, because she does not want the two to fight.
+        cites:
+          - source: poetic-edda
+            work: lokasenna
+            passage: "18"
+            volume: poetic-edda
+            pages:
+              - 198
+            quotes:
+              - text: "Ithun spake:"
+              - text: And Bragi I calm, who is hot with beer, For I wish not that fierce they should fight.”
+  - id: teller
+    title:
+      en: The teller of stories
+    claims:
+      - id: teller-1
+        text:
+          en: In the *Prose Edda*, Aegir is a man skilled in magic who visits the gods in Asgard, and Bragi sits next to him.
+        cites:
+          - source: prose-edda
+            work: brage
+            passage: "1"
+            volume: prose-edda
+            pages:
+              - 161
+              - 162
+            quotes:
+              - text: was well skilled in the black art. He made a journey to Asgard.
+                page: 161
+              - text: Next to ^ger sat Brage, and they talked much together over their drink.
+                page: 162
+      - id: teller-2
+        text:
+          en: They drink and talk together, and Bragi tells him of many things that have happened to the gods.
+        cites:
+          - source: prose-edda
+            work: brage
+            passage: "1"
+            volume: prose-edda
+            pages:
+              - 162
+            quotes:
+              - text: Next to ^ger sat Brage, and they talked much together over their drink.
+              - text: of many things that had happened to the asas.
+      - id: teller-3
+        text:
+          en: His first story is the one of Idun, whom a giant carries off.
+        cites:
+          - source: prose-edda
+            work: brage
+            passage: "2"
+            volume: prose-edda
+            pages:
+              - 163
+              - 164
+            quotes:
+              - text: Brage began his tale by telling how three asas, Odin, Loke and Honer, went on a journey
+                page: 163
+              - text: the giant Thjasse in the guise of an eagle, seized Idun and flew away with her
+                page: 164
+      - id: teller-4
+        text:
+          en: When Aegir asks where poetry comes from, Bragi tells him of a mead that turns those who drink it into poets and sages.
+        cites:
+          - source: prose-edda
+            work: brage
+            passage: "3"
+            volume: prose-edda
+            pages:
+              - 168
+            quotes:
+              - text: Whence originated the art that is called skald ship? Made answer Brage
+              - text: whoever drinks from it becomes a skald and sage.
+      - id: teller-5
+        text:
+          en: Two dwarfs have killed the wise Kvasir and mixed the mead from his blood and honey.
+        cites:
+          - source: prose-edda
+            work: brage
+            passage: "3"
+            volume: prose-edda
+            pages:
+              - 168
+            quotes:
+              - text: whose name was Kvaser, and who was so wise that no one could ask him any question that he could not answer.
+              - text: Once he came to the home of the dwarfs Fjalar and Galar.
+              - text: slew him and let his blood run into two jars
+              - text: They mixed honey with the blood, and thus was produced such mead
+      - id: teller-6
+        text:
+          en: Bragi also tells how Odin won this mead and gave it to the gods and to people who can make verses.
+        cites:
+          - source: prose-edda
+            work: brage
+            passage: "5"
+            volume: prose-edda
+            pages:
+              - 170
+              - 172
+            quotes:
+              - text: how came the asas by Suttung's mead ? Answered Brage
+                page: 170
+              - text: he had all the mead.
+                page: 172
+              - text: But Suttung's mead Odin gave to the asas and to those men who are able to make verses.
+                page: 172
+      - id: teller-7
+        text:
+          en: "Then he teaches Aegir the art of poetry, which has two parts: language and metre."
+        cites:
+          - source: prose-edda
+            work: brage
+            passage: "6"
+            volume: prose-edda
+            pages:
+              - 172
+            quotes:
+              - text: "how many kinds of poetry are there? Answered Brage: There are two kinds"
+              - text: "Brage answers : Diction and meter."
+      - id: teller-8
+        text:
+          en: Later he tells him of the fight between [[thor|Thor]] and the giant Hrungnir.
+        cites:
+          - source: prose-edda
+            work: poetical-diction
+            passage: p. 169
+            volume: prose-edda
+            pages:
+              - 177
+            quotes:
+              - text: THOR AND HRUNGNER.
+              - text: Thor had gone eastward to crush trolls.
+              - text: came to the giant whose name is Hrungner.
+          - source: prose-edda
+            work: poetical-diction
+            passage: p. 176
+            volume: prose-edda
+            pages:
+              - 184
+            quotes:
+              - text: Much of a man, it seems to me, was that Hrungner. Has Thor accomplished any other great deeds in his intercourse with trolls (giants)? Then answered Brage
+notKnown:
+  - symbols
+  - variants
+flags:
+  - note: 'Other versions. The listed books tell nothing of Bragi in two ways; only two editors count the twelve gods differently (Bellows, p. 228, with Bragi; Anderson, p. 260, without him). Is it right that the page prints "Not known from the sources" there? Recommended: yes; how editors count is not a version of a story.'
+    by: drafter
+    date: 2026-12-24
+    status: resolved
+    answer: "Yes: a count by two editors is no other version of a story (standing rule of the owner, 2026-12-24)."

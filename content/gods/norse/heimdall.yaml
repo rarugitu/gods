@@ -1,0 +1,823 @@
+# Heimdall. English draft, 2026-12-24.
+id: heimdall
+pantheon: norse
+type: god
+name:
+  en: Heimdall
+original:
+  text: Heimdallr
+  lang: non
+otherNames:
+  - text: Heimdal
+    lang: en
+  - text: Hallinskidi
+    lang: en
+  - text: Gullintanni
+    lang: en
+domains:
+  - domain: watch
+    cites:
+      - source: poetic-edda
+        work: lokasenna
+        passage: "48"
+        volume: poetic-edda
+        pages: [207]
+        quotes:
+          - text: "“Be silent, Heimdall! in days long since Was an evil fate for thee fixed; With back held stiff must thou ever stand, As warder of heaven to watch.”"
+      - source: prose-edda
+        work: gylfe
+        passage: "27"
+        volume: prose-edda
+        pages: [96]
+        quotes:
+          - text: Heimdal is the name of one.
+          - text: He is the ward of the gods, and sits at the end of heaven, guarding the bridge against the mountain-giants.
+symbols:
+  - id: symbol-gjallarhorn
+    name:
+      en: Gjallarhorn
+    ref: glossary:gjallarhorn
+    cites:
+      - source: poetic-edda
+        work: voluspo
+        passage: "46"
+        volume: poetic-edda
+        pages: [60]
+        quotes:
+          - text: Is heard in the note of the Gjallarhorn; Loud blows Heimdall, the horn is aloft
+      - source: prose-edda
+        work: gylfe
+        passage: "27"
+        volume: prose-edda
+        pages: [96]
+        quotes:
+          - text: Heimdal is the name of one.
+          - text: He has a trumpet called the Gjallarhorn
+  - id: gulltopp
+    name:
+      en: the horse Gulltopp
+    cites:
+      - source: prose-edda
+        work: gylfe
+        passage: "27"
+        volume: prose-edda
+        pages: [96]
+        quotes:
+          - text: Heimdal is the name of one.
+          - text: His horse hight Gulltop
+  - id: golden-teeth
+    name:
+      en: golden teeth
+    cites:
+      - source: prose-edda
+        work: gylfe
+        passage: "27"
+        volume: prose-edda
+        pages: [96]
+        quotes:
+          - text: Heimdal is the name of one.
+          - text: his teeth were of gold
+relatives:
+  - id: parent-nine-mothers
+    kind: parent
+    name:
+      en: nine mothers, all sisters
+    cites:
+      - source: prose-edda
+        work: gylfe
+        passage: "27"
+        volume: prose-edda
+        pages: [96]
+        quotes:
+          - text: Heimdal is the name of one.
+          - text: born of nine maidens, all of whom were sisters.
+  - id: parent-odin
+    kind: parent
+    name:
+      en: Odin
+    ref: odin
+    cites:
+      - source: edition-notes
+        work: poetic-edda
+        passage: p. 166–167
+        volume: poetic-edda
+        pages: [206, 207]
+        quotes:
+          - text: "Heimdall: besides being the watchman of the gods"
+            page: 206
+          - text: He was a son of Othin, born of nine sisters
+            page: 207
+      - source: juengere-edda
+        work: skaldskaparmal
+        passage: "8"
+        volume: juengere-edda
+        pages: [149]
+        quotes:
+          - text: ie umfchreibt man Heimdall?
+          - text: Er ift auch ein Sohn Odins.
+summary:
+  - id: s1
+    text:
+      en: Heimdall is the watchman of the gods.
+    cites:
+      - source: poetic-edda
+        work: lokasenna
+        passage: "48"
+        volume: poetic-edda
+        pages: [207]
+        quotes:
+          - text: "“Be silent, Heimdall! in days long since Was an evil fate for thee fixed; With back held stiff must thou ever stand, As warder of heaven to watch.”"
+      - source: prose-edda
+        work: gylfe
+        passage: "27"
+        volume: prose-edda
+        pages: [96]
+        quotes:
+          - text: Heimdal is the name of one.
+          - text: He is the ward of the gods
+  - id: s2
+    text:
+      en: At the end of heaven he guards [[glossary:bifrost|Bifrost]], the rainbow bridge, against the giants.
+    cites:
+      - source: prose-edda
+        work: gylfe
+        passage: "27"
+        volume: prose-edda
+        pages: [96]
+        quotes:
+          - text: Heimdal is the name of one.
+          - text: He dwells in a place called Himin- bjorg, near Bifrost. He is the ward of the gods, and sits at the end of heaven, guarding the bridge against the mountain-giants.
+      - source: edition-notes
+        work: poetic-edda
+        passage: p. 90
+        volume: poetic-edda
+        pages: [130]
+        quotes:
+          - text: the bridge Bifrost (the rainbow)
+  - id: s3
+    text:
+      en: He has nine mothers, who are all sisters.
+    cites:
+      - source: prose-edda
+        work: gylfe
+        passage: "27"
+        volume: prose-edda
+        pages: [96]
+        quotes:
+          - text: Heimdal is the name of one.
+          - text: born of nine maidens, all of whom were sisters.
+  - id: s4
+    text:
+      en: At [[glossary:ragnarok|Ragnarok]], the end of the world, he wakes all the gods with his horn, [[glossary:gjallarhorn|Gjallarhorn]].
+    cites:
+      - source: prose-edda
+        work: gylfe
+        passage: "56"
+        volume: prose-edda
+        pages: [150]
+        quotes:
+          - text: Heim- dal stands up, blows with all his might in the Gjallar-horn and awakens all the gods
+      - source: edition-notes
+        work: prose-edda
+        passage: p. 286
+        volume: prose-edda
+        pages: [294]
+        quotes:
+          - text: Ragnarok. The last day; the dissolution of the gods and the world
+  - id: s5
+    text:
+      en: In the last battle he fights the god [[loki|Loki]], and the two kill each other.
+    cites:
+      - source: prose-edda
+        work: gylfe
+        passage: "56"
+        volume: prose-edda
+        pages: [151]
+        quotes:
+          - text: Loke fights with Heimdal, and they kill each other.
+myths:
+  - id: watchman
+    title:
+      en: The watchman of the gods
+    claims:
+      - id: watch-1
+        text:
+          en: Heimdall's home, Himinbjorg, stands at the end of heaven, where the bridge Bifrost meets it.
+        cites:
+          - source: poetic-edda
+            work: grimnismol
+            passage: "13"
+            volume: poetic-edda
+            pages: [130]
+            quotes:
+              - text: Himinbjorg is the eighth, and Hcimdall there
+              - text: In his well-built house
+          - source: prose-edda
+            work: gylfe
+            passage: "17"
+            volume: prose-edda
+            pages: [85]
+            quotes:
+              - text: there is a dwelling, by name Himinbjorg, which stands at the end of heaven, where the Bifrost-bridge is united with heaven.
+      - id: watch-2
+        text:
+          en: There, in his well-built house, he gladly drinks good mead.
+        cites:
+          - source: poetic-edda
+            work: grimnismol
+            passage: "13"
+            volume: poetic-edda
+            pages: [130]
+            quotes:
+              - text: Himinbjorg is the eighth, and Hcimdall there
+              - text: In his well-built house does the warder of heaven The good mead gladly drink.
+      - id: watch-3
+        text:
+          en: He needs less sleep than a bird.
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "27"
+            volume: prose-edda
+            pages: [96]
+            quotes:
+              - text: Heimdal is the name of one.
+              - text: He needs less sleep than a bird; sees an hundred miles around him, and as well by night as by day.
+                shown:
+                  en: {}
+          - source: edda-lelewel
+            work: ed-1828
+            passage: p. 115
+            volume: edda-lelewel-1828
+            pages: [60]
+            quotes:
+              - text: Mniéj śpi od ptaka; równie jak w dzień tak i w nocy na wszystkie strony o sto mil widzi
+                fromImage: true
+      - id: watch-4
+        text:
+          en: He sees for a hundred miles around him, by night as well as by day.
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "27"
+            volume: prose-edda
+            pages: [96]
+            quotes:
+              - text: Heimdal is the name of one.
+              - text: sees an hundred miles around him, and as well by night as by day.
+      - id: watch-5
+        text:
+          en: He hears the grass grow, and the wool on the backs of the sheep.
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "27"
+            volume: prose-edda
+            pages: [96]
+            quotes:
+              - text: Heimdal is the name of one.
+              - text: He hears the grass grow and the wool on the backs of the sheep
+      - id: watch-6
+        text:
+          en: His teeth are of gold, and so he is also called Gullintanni.
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "27"
+            volume: prose-edda
+            pages: [96]
+            quotes:
+              - text: Heimdal is the name of one.
+              - text: He hight also Hallinskide and Gullintanne, for his teeth were of gold.
+      - id: watch-7
+        text:
+          en: He rides his horse, Gulltopp, to the funeral of [[baldr|Baldr]].
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "51"
+            volume: prose-edda
+            pages: [142]
+            quotes:
+              - text: Balder's corpse was borne out on the ship
+              - text: Heimdal rode his steed Gulltop
+  - id: birth
+    title:
+      en: The nine mothers
+    claims:
+      - id: birth-1
+        text:
+          en: In the *Prose Edda*, Heimdall is born of nine maidens, who are all sisters.
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "27"
+            volume: prose-edda
+            pages: [96]
+            quotes:
+              - text: Heimdal is the name of one.
+              - text: born of nine maidens, all of whom were sisters.
+      - id: birth-2
+        text:
+          en: The *Poetic Edda* tells of one of the race of the gods, great in might, whom nine giant women bore at the world's edge.
+        cites:
+          - source: poetic-edda
+            work: hyndluljoth
+            passage: "37"
+            volume: poetic-edda
+            pages: [269]
+            quotes:
+              - text: One there was born in the bygone days, Of the race of the gods, and great was his might ; Nine giant women, at the world’s edge, Once bore the man so mighty in arms.
+      - id: birth-3
+        text:
+          en: It names them Gjolp, Greip, Eistla, Eyrgjafa, Ulfrun, Angeyja, Imth, Atla and Jarnsaxa.
+        cites:
+          - source: poetic-edda
+            work: hyndluljoth
+            passage: "38"
+            volume: poetic-edda
+            pages: [269]
+            quotes:
+              - text: Gjolp there bore him, Greip there bore him, Eistla bore him, and Eyrgjafa, Ulfrun bore him, and Angeyja, Imth and Atla, and Jarnsaxa.
+      - id: birth-4
+        text:
+          en: Bellows, the translator of the *Poetic Edda*, explains that these nine are the mothers of Heimdall.
+        cites:
+          - source: edition-notes
+            work: poetic-edda
+            passage: p. 229
+            volume: poetic-edda
+            pages: [269]
+            quotes:
+              - text: The names of his nine giantess mothers
+              - text: The names of Heimdall’s mothers may be rendered “Yelper,” “Griper,”
+      - id: birth-5
+        text:
+          en: Bellows also calls Heimdall a son of [[odin|Odin]], and so does the German edition of the *Prose Edda*.
+        cites:
+          - source: edition-notes
+            work: poetic-edda
+            passage: p. 166–167
+            volume: poetic-edda
+            pages: [206, 207]
+            quotes:
+              - text: "Heimdall: besides being the watchman of the gods"
+                page: 206
+              - text: He was a son of Othin, born of nine sisters
+                page: 207
+          - source: juengere-edda
+            work: skaldskaparmal
+            passage: "8"
+            volume: juengere-edda
+            pages: [149]
+            quotes:
+              - text: ie umfchreibt man Heimdall?
+              - text: Er ift auch ein Sohn Odins.
+  - id: hammer
+    title:
+      en: The plan for Thor's hammer
+    claims:
+      - id: hammer-1
+        text:
+          en: The giant Thrym keeps the hammer of [[thor|Thor]], and the gods hold council on how to win it.
+        cites:
+          - source: poetic-edda
+            work: thrymskvitha
+            passage: 10–13
+            volume: poetic-edda
+            pages: [217, 218]
+            quotes:
+              - text: Thrym, king of the giants, keeps thy hammer
+                page: 217
+              - text: Then were the gods together met, And the goddesses came and council held, And the far-famed ones a plan would find, How they might Hlorrithi’s hammer win.
+                page: 218
+          - source: edition-notes
+            work: poetic-edda
+            passage: p. 176
+            volume: poetic-edda
+            pages: [216]
+            quotes:
+              - text: "Hlorrithi: Thor."
+      - id: hammer-2
+        text:
+          en: Heimdall advises them to dress Thor as a bride.
+        cites:
+          - source: poetic-edda
+            work: thrymskvitha
+            passage: 14–15
+            volume: poetic-edda
+            pages: [218]
+            quotes:
+              - text: Then Heimdall spake, whitest of the gods
+              - text: “Bind we on Thor the bridal veil
+              - text: And down to his knees hang woman’s dress
+      - id: hammer-3
+        text:
+          en: The poem calls him the whitest of the gods and says that he knows the future well.
+        cites:
+          - source: poetic-edda
+            work: thrymskvitha
+            passage: "14"
+            volume: poetic-edda
+            pages: [218]
+            quotes:
+              - text: "Then Heimdall spake, whitest of the gods, Like the Wanes he knew the future well :"
+      - id: hammer-4
+        text:
+          en: To Bellows, the words "whitest of the gods" suggest that he is the god of light as well as the watchman.
+        cites:
+          - source: edition-notes
+            work: poetic-edda
+            passage: p. 178
+            volume: poetic-edda
+            pages: [218]
+            quotes:
+              - text: "Heimdall : the phrase “whitest of the gods” suggests that Heimdall was the god of light as well as being the watchman."
+  - id: enemies
+    title:
+      en: Heimdall and Loki
+    claims:
+      - id: enemies-1
+        text:
+          en: The German edition of the *Prose Edda* names Loki as the stubborn enemy of Heimdall.
+        cites:
+          - source: juengere-edda
+            work: skaldskaparmal
+            passage: "16"
+            volume: juengere-edda
+            pages: [150, 151]
+            quotes:
+              - text: ie umfchreibt man Loki?
+                page: 150
+              - text: den bartnädigen Seind SHeimdalls
+                page: 151
+      - id: enemies-2
+        text:
+          en: In the same book, the two contend in the shape of seals for [[glossary:brisingamen|Brisingamen]], the necklace of [[freyja|Freyja]].
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "36"
+            volume: prose-edda
+            pages: [105]
+            quotes:
+              - text: Freyja has many names
+              - text: She has the neck- lace Brising
+          - source: juengere-edda
+            work: skaldskaparmal
+            passage: "8"
+            volume: juengere-edda
+            pages: [149]
+            quotes:
+              - text: als er den Aandel mit Loßi hatte um das Brifingenhalsband
+              - text: daß fie (Heimdall und Loki) in Seehundsgeftalt waren
+      - id: enemies-3
+        text:
+          en: The book only mentions the story and does not say who wins.
+        cites:
+          - source: juengere-edda
+            work: skaldskaparmal
+            passage: "8"
+            volume: juengere-edda
+            pages: [149]
+            quotes:
+              - text: als er den Aandel mit Loßi hatte um das Brifingenhalsband
+              - text: jene Befchichte ausführlich, und dort ift davon die Rede, daß fie (Heimdall und Loki) in Seehundsgeftalt waren
+      - id: enemies-4
+        text:
+          en: When Loki insults the gods in the hall of the sea god Aegir, Heimdall tells him that he is drunk and should stop.
+        cites:
+          - source: poetic-edda
+            work: lokasenna
+            passage: 46–47
+            volume: poetic-edda
+            pages: [206]
+            quotes:
+              - text: "Loki spake: 46. “Be silent, Byggvir!"
+              - text: "Heimdall spake: 47. “Drunk art thou, Loki, and mad are thy deeds, Why, Loki, leavst thou this not?"
+          - source: poetic-edda
+            work: lokasenna
+            passage: "27"
+            volume: poetic-edda
+            pages: [201]
+            quotes:
+              - text: Here within Ægir’s hall
+          - source: edition-notes
+            work: poetic-edda
+            passage: p. 152
+            volume: poetic-edda
+            pages: [192]
+            quotes:
+              - text: "Ægir: the sea-god"
+      - id: enemies-5
+        text:
+          en: "Loki answers that an evil fate was fixed for Heimdall long ago: he must always stand on watch with a stiff back."
+        cites:
+          - source: poetic-edda
+            work: lokasenna
+            passage: "48"
+            volume: poetic-edda
+            pages: [207]
+            quotes:
+              - text: "Loki spake: 48. “Be silent, Heimdall! in days long since Was an evil fate for thee fixed; With back held stiff must thou ever stand, As warder of heaven to watch.”"
+  - id: horn
+    title:
+      en: The horn and the last battle
+    claims:
+      - id: horn-1
+        text:
+          en: The sound of Heimdall's horn can be heard in all the worlds.
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "27"
+            volume: prose-edda
+            pages: [96]
+            quotes:
+              - text: Heimdal is the name of one.
+              - text: He has a trumpet called the Gjallarhorn, and when he blows it it can be heard in all the worlds.
+      - id: horn-2
+        text:
+          en: In the *Poetic Edda*, a wise-woman tells Odin that the horn is hidden under the high, holy tree.
+        cites:
+          - source: poetic-edda
+            work: voluspo
+            passage: "27"
+            volume: poetic-edda
+            pages: [52]
+            quotes:
+              - text: I know of the horn of Heimdall, hidden Under the high-reaching holy tree
+          - source: edition-notes
+            work: poetic-edda
+            passage: p. 3
+            volume: poetic-edda
+            pages: [43]
+            quotes:
+              - text: In stanza 1 the Volva, or wise-woman, called upon by Othin, answers him and demands a hearing.
+      - id: horn-3
+        text:
+          en: Bellows explains that this tree is [[glossary:yggdrasil|Yggdrasil]], and that the horn lies there until the last battle.
+        cites:
+          - source: edition-notes
+            work: poetic-edda
+            passage: p. 12
+            volume: poetic-edda
+            pages: [52]
+            quotes:
+              - text: with which Heimdall, watchman of the gods, will summon them to the last battle. Till that time the horn is buried under Yggdrasil.
+      - id: horn-4
+        text:
+          en: At Ragnarok, when the enemies of the gods come to the plain Vigrid, Heimdall stands up and blows it with all his might.
+        cites:
+          - source: poetic-edda
+            work: voluspo
+            passage: "46"
+            volume: poetic-edda
+            pages: [60]
+            quotes:
+              - text: Fast move the sons of Mim, and fate Is heard in the note of the Gjallarhorn;
+              - text: Loud blows Heimdall, the horn is aloft, In fear quake all who on Hel-roads are.
+                shown:
+                  en:
+                    text: |-
+                      Loud blows Heimdall, the horn is aloft,
+                      In fear quake all who on Hel-roads are.
+          - source: prose-edda
+            work: gylfe
+            passage: 55–56
+            volume: prose-edda
+            pages: [150]
+            quotes:
+              - text: Thither repair also the Fenris-wolf and the Midgard- serpent. To this place have also come Loke and Hrym, and with him all the frost-giants.
+              - text: The plain Vigrid is one hundred
+              - text: While these things are happening, Heim- dal stands up, blows with all his might in the Gjallar-horn
+          - source: edda-lelewel
+            work: ed-1828
+            passage: p. 16
+            volume: edda-lelewel-1828
+            pages: [11]
+            quotes:
+              - text: Najgłośniéjszym rogiem (Giallarhorn) trąbi wysoko w powietrze Heimdall
+                fromImage: true
+      - id: horn-5
+        text:
+          en: He wakes all the gods, and they hold council.
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "56"
+            volume: prose-edda
+            pages: [150]
+            quotes:
+              - text: Heim- dal stands up, blows with all his might in the Gjallar-horn and awakens all the gods, who there- upon hold counsel.
+      - id: horn-6
+        text:
+          en: In the battle Heimdall fights Loki, and they kill each other.
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "56"
+            volume: prose-edda
+            pages: [151]
+            quotes:
+              - text: Loke fights with Heimdal, and they kill each other.
+  - id: rig
+    title:
+      en: Rig and the three houses
+    claims:
+      - id: rig-1
+        text:
+          en: A poem of the *Poetic Edda* tells of a wise and mighty god who goes about under the name Rig.
+        cites:
+          - source: poetic-edda
+            work: rigsthula
+            passage: "1"
+            volume: poetic-edda
+            pages: [243]
+            quotes:
+              - text: Men say there went by ways so green Of old the god, the aged and wise, Mighty and strong did Rig go striding.
+      - id: rig-2
+        text:
+          en: Only the prose before the poem says that he is Heimdall.
+        cites:
+          - source: poetic-edda
+            work: rigsthula
+            passage: "1"
+            volume: poetic-edda
+            pages: [243]
+            quotes:
+              - text: They tell in old stories that one of the gods, whose name was Heimdall, went on his way along a certain seashore, and came to a dwelling, where he called himself Rig. According to these stories is the following poem
+          - source: edition-notes
+            work: poetic-edda
+            passage: p. 202
+            volume: poetic-edda
+            pages: [242]
+            quotes:
+              - text: annotator identifies Rig with Heimdall, but there is nothing in the poem itself, and very little anywhere else, to warrant this
+      - id: rig-3
+        text:
+          en: Rig visits three houses, one after another, and stays three nights in each.
+        cites:
+          - source: poetic-edda
+            work: rigsthula
+            passage: 2–6
+            volume: poetic-edda
+            pages: [244, 245]
+            quotes:
+              - text: He came to a dwelling, a door on its posts
+                page: 244
+              - text: Rig knew well wise words to speak
+                page: 244
+              - text: Thus was he there for three nights long
+                page: 245
+          - source: poetic-edda
+            work: rigsthula
+            passage: 14–20
+            volume: poetic-edda
+            pages: [247, 248]
+            quotes:
+              - text: Forward went Rig, his road was straight, To a hall he came, and a door there hung
+                page: 247
+              - text: Thus was he there for three nights long
+                page: 248
+          - source: poetic-edda
+            work: rigsthula
+            passage: 26–33
+            volume: poetic-edda
+            pages: [250, 252]
+            quotes:
+              - text: Thence went Rig, his road was straight, A hall he saw, the doors faced south
+                page: 250
+              - text: Thus was he there for three nights long
+                page: 252
+      - id: rig-4
+        text:
+          en: "Nine months after each visit a son is born in the house: first Thræll, then Karl, then Jarl."
+        cites:
+          - source: poetic-edda
+            work: rigsthula
+            passage: 6–7
+            volume: poetic-edda
+            pages: [245]
+            quotes:
+              - text: And so nine months were soon passed by.
+              - text: A son bore Edda
+              - text: Thræll they named him
+          - source: poetic-edda
+            work: rigsthula
+            passage: 20–21
+            volume: poetic-edda
+            pages: [248]
+            quotes:
+              - text: And so nine months were soon passed by.
+              - text: A son bore Amma, with water they sprinkled him, Karl they named him
+          - source: poetic-edda
+            work: rigsthula
+            passage: 33–34
+            volume: poetic-edda
+            pages: [252]
+            quotes:
+              - text: And so nine months were soon passed by.
+              - text: A son had Mothir, in silk they wrapped him, With water they sprinkled him, Jarl he was
+      - id: rig-5
+        text:
+          en: From Thræll comes the race of slaves, and from Karl the race of free farmers.
+        cites:
+          - source: poetic-edda
+            work: rigsthula
+            passage: 11–13
+            volume: poetic-edda
+            pages: [246, 247]
+            quotes:
+              - text: Thræll and Thir
+                page: 246
+              - text: And thence has risen the race of thralls.
+                page: 247
+          - source: poetic-edda
+            work: rigsthula
+            passage: 22–25
+            volume: poetic-edda
+            pages: [249, 250]
+            quotes:
+              - text: Home did they bring the bride for Karl
+                page: 249
+              - text: And thence has risen the yeomen’s race.
+                page: 250
+      - id: rig-6
+        text:
+          en: Jarl grows up with bows, horses, hounds and swords.
+        cites:
+          - source: poetic-edda
+            work: rigsthula
+            passage: "35"
+            volume: poetic-edda
+            pages: [252]
+            quotes:
+              - text: To grow in the house did Jarl begin, Shields he brandished, and bow-strings wound, Bows he shot, and shafts he fashioned, Arrows he loosened, and lances wielded, Horses he rode, and hounds unleashed, Swords he handled, and sounds he swam.
+      - id: rig-7
+        text:
+          en: Rig teaches Jarl [[glossary:runes|runes]] and claims him as his son.
+        cites:
+          - source: poetic-edda
+            work: rigsthula
+            passage: 35–36
+            volume: poetic-edda
+            pages: [252]
+            quotes:
+              - text: To grow in the house did Jarl begin
+              - text: Rig came striding, and runes he taught him; By his name he called him, as son he claimed him
+      - id: rig-8
+        text:
+          en: Bellows thinks it probable that Rig is Odin, and not Heimdall.
+        cites:
+          - source: edition-notes
+            work: poetic-edda
+            passage: p. 203
+            volume: poetic-edda
+            pages: [243]
+            quotes:
+              - text: It seems probable that the annotator was wrong, and that Rig is Othin, and not Heimdall.
+variants:
+  - id: v-death
+    of: horn-6
+    title:
+      en: Another death
+    claims:
+      - id: v-death-1
+        text:
+          en: The German edition of the *Prose Edda* also reports a tale in which Heimdall is killed with a man's head.
+        cites:
+          - source: juengere-edda
+            work: skaldskaparmal
+            passage: "8"
+            volume: juengere-edda
+            pages: [149]
+            quotes:
+              - text: „Heimdalls Haupt“ ift ein Schwert; man erzählt, er fei mit einem Manneshaupt entzweigehauen worden.
+  - id: v-domain
+    of: watch-1
+    title:
+      en: Himinbjorg on earth
+    claims:
+      - id: v-domain-1
+        text:
+          en: In the *Heimskringla*, a chronicle of kings, Odin, a chief from Asia, settles at Sigtun and gives Heimdall the domain of Himinberg.
+        cites:
+          - source: heimskringla
+            work: ynglinga-saga
+            passage: "2"
+            volume: heimskringla-1
+            pages: [241]
+            quotes:
+              - text: The country east of the Tanaquisl in Asia was
+              - text: In that city was a chief
+              - text: called Odin, and it was a great place for sacrifice.
+          - source: heimskringla
+            work: ynglinga-saga
+            passage: "5"
+            volume: heimskringla-1
+            pages: [244]
+            quotes:
+              - text: Odin took up his residence at the Mselare lake, at the place now called Sigtun.
+              - text: To the temple gods he gave also domains.
+              - text: Heimdal in Himinberg

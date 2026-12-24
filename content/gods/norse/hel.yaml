@@ -1,0 +1,696 @@
+# Hel. English draft, 2026-12-24.
+id: hel
+pantheon: norse
+type: god
+name:
+  en: Hel
+original:
+  text: Hel
+  lang: non
+otherNames:
+  - text: Hela
+    lang: en
+  - text: Hael
+    lang: en
+  - text: Haele
+    lang: en
+domains:
+  - domain: dead
+    cites:
+      - source: prose-edda
+        work: gylfe
+        passage: "34"
+        volume: prose-edda
+        pages: [100]
+        quotes:
+          - text: Hel he cast into Nillheim
+          - text: she should appoint abodes to them that are sent to her, namely, those who die from sickness or old age.
+      - source: edition-notes
+        work: poetic-edda
+        passage: p. 196
+        volume: poetic-edda
+        pages: [236]
+        quotes:
+          - text: dwelling of Hel, goddess of the dead.
+  - domain: underworld
+    cites:
+      - source: edition-notes
+        work: juengere-edda
+        passage: p. 105
+        volume: juengere-edda
+        pages: [112]
+        quotes:
+          - text: Der Name Hel bezeichnet einerfeits die Unterweltsgättin, anderfeits die Unterwelt
+relatives:
+  - id: parent-loki
+    kind: parent
+    name:
+      en: Loki
+    ref: loki
+    cites:
+      - source: prose-edda
+        work: gylfe
+        passage: "34"
+        volume: prose-edda
+        pages: [99]
+        quotes:
+          - text: Loke had yet more children.
+          - text: With her he be- gat three children. The first was the Fenris-wolf ; the second, Jormungand, that is, the Midgard- serpent, and the third, Hel.
+  - id: parent-angrboda
+    kind: parent
+    name:
+      en: Angrboda
+    cites:
+      - source: prose-edda
+        work: gylfe
+        passage: "34"
+        volume: prose-edda
+        pages: [99]
+        quotes:
+          - text: A giantess in Jotunheim, hight Angerboda. With her he be- gat three children. The first was the Fenris-wolf ; the second, Jormungand, that is, the Midgard- serpent, and the third, Hel.
+  - id: sibling-fenrir
+    kind: sibling
+    name:
+      en: Fenrir
+    ref: glossary:fenrir
+    cites:
+      - source: prose-edda
+        work: gylfe
+        passage: "34"
+        volume: prose-edda
+        pages: [99]
+        quotes:
+          - text: The first was the Fenris-wolf ; the second, Jormungand, that is, the Midgard- serpent, and the third, Hel.
+  - id: sibling-midgard-serpent
+    kind: sibling
+    name:
+      en: Midgard serpent
+    ref: glossary:midgard-serpent
+    cites:
+      - source: prose-edda
+        work: gylfe
+        passage: "34"
+        volume: prose-edda
+        pages: [99]
+        quotes:
+          - text: The first was the Fenris-wolf ; the second, Jormungand, that is, the Midgard- serpent, and the third, Hel.
+summary:
+  - id: s1
+    text:
+      en: Hel is the goddess of the dead.
+    cites:
+      - source: prose-edda
+        work: gylfe
+        passage: "34"
+        volume: prose-edda
+        pages: [100]
+        quotes:
+          - text: Hel he cast into Nillheim
+          - text: she should appoint abodes to them that are sent to her, namely, those who die from sickness or old age.
+      - source: edition-notes
+        work: poetic-edda
+        passage: p. 196
+        volume: poetic-edda
+        pages: [236]
+        quotes:
+          - text: dwelling of Hel, goddess of the dead.
+  - id: s2
+    text:
+      en: She is a daughter of [[loki|Loki]] and the giantess Angrboda.
+    cites:
+      - source: prose-edda
+        work: gylfe
+        passage: "34"
+        volume: prose-edda
+        pages: [99]
+        quotes:
+          - text: Loke had yet more children.
+          - text: A giantess in Jotunheim, hight Angerboda. With her he be- gat three children. The first was the Fenris-wolf ; the second, Jormungand, that is, the Midgard- serpent, and the third, Hel.
+      - source: edition-notes
+        work: prose-edda
+        passage: p. 281
+        volume: prose-edda
+        pages: [289]
+        quotes:
+          - text: The goddess of death; daughter of Loke.
+  - id: s3
+    text:
+      en: "[[odin|Odin]] casts her into Niflheim, where she gives homes to those who die of sickness or old age."
+    cites:
+      - source: prose-edda
+        work: gylfe
+        passage: "20"
+        volume: prose-edda
+        pages: [88]
+        quotes:
+          - text: Odin is called Alfather, for he is the father of
+      - source: prose-edda
+        work: gylfe
+        passage: "34"
+        volume: prose-edda
+        pages: [100]
+        quotes:
+          - text: Alfather sent some of the gods to take the children
+          - text: Hel he cast into Nillheim
+          - text: she should appoint abodes to them that are sent to her, namely, those who die from sickness or old age.
+  - id: s4
+    text:
+      en: The world of the dead, where she rules, is called Hel too.
+    cites:
+      - source: edition-notes
+        work: poetic-edda
+        passage: p. 196
+        volume: poetic-edda
+        pages: [236]
+        quotes:
+          - text: "Hel: offspring of Loki and the giantess Angrbotha"
+          - text: She ruled the world of the unhappy dead
+      - source: edition-notes
+        work: juengere-edda
+        passage: p. 105
+        volume: juengere-edda
+        pages: [112]
+        quotes:
+          - text: Der Name Hel bezeichnet einerfeits die Unterweltsgättin, anderfeits die Unterwelt
+  - id: s5
+    text:
+      en: She will let the dead [[baldr|Baldr]] go if all things weep for him; one giantess refuses, and he must stay.
+    cites:
+      - source: prose-edda
+        work: gylfe
+        passage: 52–53
+        volume: prose-edda
+        pages: [143, 144]
+        quotes:
+          - text: But Hel replied that it should now be tried whether Balder was so
+            page: 143
+          - text: If all things, said she, both quick and dead, will weep for him, then he shall go back to the asas
+            page: 144
+          - text: if anything re- fuses to shed tears, then he shall remain with Hel.
+            page: 144
+          - text: giantess (gygr= ogress) whose name was Thok. They requested her to weep Balder from Hel; but she answered
+            page: 144
+          - text: Let Hel keep what she has!
+            page: 144
+myths:
+  - id: origin
+    title:
+      en: Loki's daughter
+    claims:
+      - id: origin-1
+        text:
+          en: Hel is the third child of Loki and Angrboda, after the wolf [[glossary:fenrir|Fenrir]] and the [[glossary:midgard-serpent|Midgard serpent]].
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "34"
+            volume: prose-edda
+            pages: [99]
+            quotes:
+              - text: Loke had yet more children.
+              - text: A giantess in Jotunheim, hight Angerboda. With her he be- gat three children. The first was the Fenris-wolf ; the second, Jormungand, that is, the Midgard- serpent, and the third, Hel.
+      - id: origin-2
+        text:
+          en: The gods know prophecies that great misfortune will come to them from these three.
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "34"
+            volume: prose-edda
+            pages: [99]
+            quotes:
+              - text: When the gods knew that these three children
+              - text: were aware of the prophecies that much woe and misfortune would thence come to
+      - id: origin-3
+        text:
+          en: Odin has the children brought to him.
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "20"
+            volume: prose-edda
+            pages: [88]
+            quotes:
+              - text: Odin is called Alfather, for he is the father of
+          - source: prose-edda
+            work: gylfe
+            passage: "34"
+            volume: prose-edda
+            pages: [100]
+            quotes:
+              - text: Alfather sent some of the gods to take the children and bring them to him.
+      - id: origin-4
+        text:
+          en: He casts Hel into Niflheim, a world that is older than the earth.
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "4"
+            volume: prose-edda
+            pages: [64]
+            quotes:
+              - text: Many ages before the earth was made, Niilheim had existed
+          - source: prose-edda
+            work: gylfe
+            passage: "34"
+            volume: prose-edda
+            pages: [100]
+            quotes:
+              - text: Alfather sent some of the gods to take the children
+              - text: Hel he cast into Nillheim
+      - id: origin-5
+        text:
+          en: He gives her power over nine worlds.
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "34"
+            volume: prose-edda
+            pages: [100]
+            quotes:
+              - text: Alfather sent some of the gods to take the children
+              - text: Hel he cast into Nillheim, and gave her power over nine worlds
+      - id: origin-6
+        text:
+          en: She is to give homes to all who are sent to her, those who die of sickness or old age.
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "34"
+            volume: prose-edda
+            pages: [100]
+            quotes:
+              - text: Hel he cast into Nillheim
+              - text: she should appoint abodes to them that are sent to her, namely, those who die from sickness or old age.
+  - id: hall
+    title:
+      en: Her hall and her looks
+    claims:
+      - id: hall-1
+        text:
+          en: In Niflheim Hel has a great dwelling with huge gates.
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "34"
+            volume: prose-edda
+            pages: [100]
+            quotes:
+              - text: Hel he cast into Nillheim
+              - text: She has there a great mansion, and the walls around it are of strange height, and the gates are huge.
+      - id: hall-2
+        text:
+          en: Her hall is called Eljudnir, and her knife is called Starvation.
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "34"
+            volume: prose-edda
+            pages: [100]
+            quotes:
+              - text: Hel he cast into Nillheim
+              - text: Eljudner is the name of her hall. Her table hight famine ; her knife, starva- tion.
+      - id: hall-3
+        text:
+          en: Her servants, a man and a maid, are Ganglati and Ganglot.
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "34"
+            volume: prose-edda
+            pages: [100]
+            quotes:
+              - text: Hel he cast into Nillheim
+              - text: Her man-servant's name is Ganglate ; her maid-servant's, Ganglot.
+      - id: hall-4
+        text:
+          en: Anderson, the translator of the *Prose Edda*, explains that both names mean sloth.
+        cites:
+          - source: edition-notes
+            work: prose-edda
+            passage: p. 92
+            volume: prose-edda
+            pages: [100]
+            quotes:
+              - text: these words mean sloth.
+              - text: Her man-servant's name is Ganglate ; her maid-servant's, Ganglot.
+      - id: hall-5
+        text:
+          en: One half of Hel is blue and the other half has the colour of flesh, so she is easy to recognise.
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "34"
+            volume: prose-edda
+            pages: [100]
+            quotes:
+              - text: Hel he cast into Nillheim
+              - text: One-half of her is blue, and the other half is of the hue of flesh ; hence she is easily known. Her looks are very stern and grim.
+                shown:
+                  en:
+                    text: One-half of her is blue, and the other half is of the hue of flesh; hence she is easily known. Her looks are very stern and grim.
+          - source: edda-lelewel
+            work: ed-1828
+            passage: p. 116
+            volume: edda-lelewel-1828
+            pages: [61]
+            quotes:
+              - text: Ciało jéj w połowie granatowego, w połowie ludzkiego koloru, wejrzenie przerażające.
+                fromImage: true
+      - id: hall-6
+        text:
+          en: She has a grim look.
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "34"
+            volume: prose-edda
+            pages: [100]
+            quotes:
+              - text: Hel he cast into Nillheim
+              - text: Her looks are very stern and grim.
+  - id: realm
+    title:
+      en: The world of the dead
+    claims:
+      - id: realm-1
+        text:
+          en: Neckel, the translator of the German *Prose Edda*, explains that the name Hel means both the goddess and the underworld.
+        cites:
+          - source: edition-notes
+            work: juengere-edda
+            passage: p. 105
+            volume: juengere-edda
+            pages: [112]
+            quotes:
+              - text: Der Name Hel bezeichnet einerfeits die Unterweltsgättin, anderfeits die Unterwelt
+      - id: realm-2
+        text:
+          en: On the way to this underworld, a bridge covered with shining gold leads over the river Gjoll.
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "52"
+            volume: prose-edda
+            pages: [143]
+            quotes:
+              - text: which is thatched with shining gold. Modgud is the name of the may who guards the bridge.
+              - text: Why do you ride the way to Hel?
+          - source: edition-notes
+            work: prose-edda
+            passage: p. 279
+            volume: prose-edda
+            pages: [287]
+            quotes:
+              - text: Gjallar-bridge. The bridge across the river Gjol, near Helheim.
+      - id: realm-3
+        text:
+          en: The maiden Modgud guards the bridge, and she says that the way to Hel leads down and to the north.
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "52"
+            volume: prose-edda
+            pages: [143]
+            quotes:
+              - text: Modgud is the name of the may who guards the bridge.
+              - text: "adding: But downward and northward lies the way to Hel."
+      - id: realm-4
+        text:
+          en: In the *Poetic Edda*, Hel lives beneath one of the three roots of the ash [[glossary:yggdrasil|Yggdrasil]].
+        cites:
+          - source: poetic-edda
+            work: grimnismol
+            passage: "31"
+            volume: poetic-edda
+            pages: [137]
+            quotes:
+              - text: Three roots there are that three ways run ’Neath the ash-tree Yggdrasil; ’Neath the first lives Hel
+      - id: realm-5
+        text:
+          en: When Odin rides to her house in that book, a hound from her world howls at him.
+        cites:
+          - source: poetic-edda
+            work: baldrs-draumar
+            passage: 2–3
+            volume: poetic-edda
+            pages: [236]
+            quotes:
+              - text: Then Othin rose, the enchanter old
+              - text: And the hound he met that came from hell.
+              - text: At the father of magic he howled from afar; Forward rode Othin, the earth resounded Till the house so high of Hel he reached.
+  - id: baldr-in-hel
+    title:
+      en: Baldr in her hall
+    claims:
+      - id: baldr-1
+        text:
+          en: After his death Baldr sits in the foremost seat in Hel's hall.
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: 51–52
+            volume: prose-edda
+            pages: [142, 143]
+            quotes:
+              - text: Balder's corpse was borne out on the ship
+                page: 142
+              - text: Then Hermod rode on till he came to Hel's gate.
+                page: 143
+              - text: Thereupon Hermod proceeded to the hall and alighted from his steed. He went in, and saw there sitting on the foremost seat his brother Balder.
+                page: 143
+      - id: baldr-2
+        text:
+          en: His brother Hermod comes and asks Hel to let Baldr ride home with him.
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "52"
+            volume: prose-edda
+            pages: [143]
+            quotes:
+              - text: saw there sitting on the foremost seat his brother Balder. He tarried there over night. In the morning he asked Hel whether Balder might ride home with him
+      - id: baldr-3
+        text:
+          en: Hel answers that it must be tried whether Baldr is loved as much as people say.
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "52"
+            volume: prose-edda
+            pages: [143, 144]
+            quotes:
+              - text: But Hel replied that it should now be tried whether Balder was so
+                page: 143
+              - text: much beloved as was said.
+                page: 144
+      - id: baldr-4
+        text:
+          en: He may go if all things, living and dead, weep for him; if anything refuses, he must stay with her.
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "52"
+            volume: prose-edda
+            pages: [143, 144]
+            quotes:
+              - text: But Hel replied that it should now be tried whether Balder was so
+                page: 143
+              - text: If all things, said she, both quick and dead, will weep for him, then he shall go back to the asas, but if anything re- fuses to shed tears, then he shall remain with Hel.
+                page: 144
+      - id: baldr-5
+        text:
+          en: All things weep, but the giantess Thok refuses, and so Baldr has to stay with Hel.
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: 52–53
+            volume: prose-edda
+            pages: [144]
+            quotes:
+              - text: if anything re- fuses to shed tears, then he shall remain with Hel.
+              - text: All things did so, — men and beasts, the earth, stones, trees and all metals
+              - text: giantess (gygr= ogress) whose name was Thok. They requested her to weep Balder from Hel; but she answered
+              - text: Let Hel keep what she has!
+                shown:
+                  en: {}
+  - id: last-battle
+    title:
+      en: Hel at Ragnarok
+    claims:
+      - id: end-1
+        text:
+          en: In the *Poetic Edda*, a rust-red cock crows beneath the earth, at the bars of Hel.
+        cites:
+          - source: poetic-edda
+            work: voluspo
+            passage: "43"
+            volume: poetic-edda
+            pages: [59]
+            quotes:
+              - text: And beneath the earth does another crow, The rust-red bird at the bars of Hel.
+          - source: edition-notes
+            work: poetic-edda
+            passage: p. 19
+            volume: poetic-edda
+            pages: [59]
+            quotes:
+              - text: "Gollinkambi (“Gold-Comb”) : the cock who wakes the gods and heroes"
+              - text: "The rust-red bird: the name of this bird, who wakes the people of Hel’s domain, is nowhere stated."
+      - id: end-2
+        text:
+          en: At [[glossary:ragnarok|Ragnarok]], the end of the world, all who belong to Hel come to the battlefield with Loki.
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "55"
+            volume: prose-edda
+            pages: [150]
+            quotes:
+              - text: The sons of Muspel direct their course to the phxin which is called Vigrid.
+              - text: To this place have also come Loke and Hrym
+              - text: Loke's company ai'e all the friends of Hel.
+          - source: edition-notes
+            work: prose-edda
+            passage: p. 286
+            volume: prose-edda
+            pages: [294]
+            quotes:
+              - text: Ragnarok. The last day; the dissolution of the gods and the world
+      - id: end-3
+        text:
+          en: Later the earth rises again from the sea, and Baldr comes back from Hel with Hod, the blind god who killed him.
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "50"
+            volume: prose-edda
+            pages: [140]
+            quotes:
+              - text: Hoder took the mistletoe and shot at Balder under the guidance of Loke. The dart pierced him and he fell dead to the ground.
+              - text: because he was blind.
+          - source: prose-edda
+            work: gylfe
+            passage: "58"
+            volume: prose-edda
+            pages: [156]
+            quotes:
+              - text: The earth rises again from the sea, and is green and fair.
+              - text: Then come Balder and Hoder from Hel.
+  - id: kings
+    title:
+      en: In the Heimskringla and in Saxo
+    claims:
+      - id: kings-1
+        text:
+          en: In the *Heimskringla*, a chronicle of kings, King Dyggve dies in his bed.
+        cites:
+          - source: heimskringla
+            work: ynglinga-saga
+            passage: "20"
+            volume: heimskringla-1
+            pages: [254, 255]
+            quotes:
+              - text: Dyggve was the name of his son, who succeeded him in ruling the land
+                page: 254
+              - text: but that he died in his bed.
+                page: 255
+      - id: kings-2
+        text:
+          en: The poet Thiodolf says that Loki's daughter snatches him away because she wants a husband of his race.
+        cites:
+          - source: heimskringla
+            work: ynglinga-saga
+            passage: "20"
+            volume: heimskringla-1
+            pages: [255]
+            quotes:
+              - text: For Loke's daughter* in her house Of Ingve's race would have a spouse ; Therefore the fell-one snatched away Brave Dyggve from the light of day.
+              - text: Each of their race was called Yngva
+          - source: edition-notes
+            work: heimskringla-1
+            passage: p. 231
+            volume: heimskringla-1
+            pages: [255]
+            quotes:
+              - text: Noke's or Loke's (the evil principle) daughter was Hael
+      - id: kings-3
+        text:
+          en: Of King Eystein, who is knocked overboard at sea, Thiodolf says that grim Hel seizes his soul.
+        cites:
+          - source: heimskringla
+            work: ynglinga-saga
+            passage: "51"
+            volume: heimskringla-1
+            pages: [282]
+            quotes:
+              - text: the boom of the other ship struck the king and threw him overboard, which proved his death.
+              - text: King Eystein sat upon the poop
+              - text: Of Lokkef, Tempest's brother's girl, Grim Haele, clutched his soul away
+      - id: kings-4
+        text:
+          en: In Saxo's *Danish History*, Proserpine appears to the wounded Baldr in a vision and promises him her embrace.
+        cites:
+          - source: saxo
+            passage: 3 p. 93
+            volume: saxo
+            pages: [229]
+            quotes:
+              - text: meeting Balder plunged his sword into his side, and laid him low half-dead.
+              - text: was seen to stand by him in a vision, and to promise that on the morrow he should have her embrace.
+      - id: kings-5
+        text:
+          en: Elton, the translator of Saxo, explains that Proserpine is Hel.
+        cites:
+          - source: edition-notes
+            work: saxo
+            passage: p. 93
+            volume: saxo
+            pages: [229]
+            quotes:
+              - text: Proserpine] i.e., Hela. We have, as often, kept the Latin name.
+      - id: kings-6
+        text:
+          en: Three days later Baldr dies of his wound.
+        cites:
+          - source: saxo
+            passage: 3 p. 93
+            volume: saxo
+            pages: [229]
+            quotes:
+              - text: The boding of the dream was not idle ; for when three days had passed, Balder perished from the excessive torture of his wound
+variants:
+  - id: v-dead
+    of: origin-6
+    title:
+      en: Who comes to Hel
+    claims:
+      - id: v-dead-1
+        text:
+          en: Another chapter of the *Prose Edda* says that the wicked go to Hel, and from there down to Niflhel, the ninth world.
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "3"
+            volume: prose-edda
+            pages: [62, 63]
+            quotes:
+              - text: The wicked,
+                page: 62
+              - text: on the other hand, go to Hel, and from her to Niflhel, that is, down into the ninth world.
+                page: 63
+      - id: v-dead-2
+        text:
+          en: "Bellows, the translator of the *Poetic Edda*, names two traditions: her dead have led evil lives, or they have not died in battle."
+        cites:
+          - source: edition-notes
+            work: poetic-edda
+            passage: p. 196
+            volume: poetic-edda
+            pages: [236]
+            quotes:
+              - text: "Hel: offspring of Loki and the giantess Angrbotha"
+              - text: She ruled the world of the unhappy dead, either those who had led evil lives or
+              - text: to another tradition, those who had not died in battle.
+notKnown:
+  - symbols
