@@ -11,7 +11,7 @@ An overview in three parts: the sources that were harvested; what they have on e
 | 8 | `aeneid` | [aeneid.yaml](aeneid.yaml) | 2026-12-24 | full | 12 | 19 | `symbols`, `parents`, `consorts`, `birth`, `festivals` |
 | 10 | `fasti` | [fasti.yaml](fasti.yaml) | 2026-12-24 | full | 10 | 21 | `parents`, `siblings`, `birth`, `festivals` |
 | 11 | `metamorphoses` | [metamorphoses.yaml](metamorphoses.yaml) | 2026-12-24 | full | 7 | 7 | `domains`, `symbols`, `parents`, `birth`, `worship`, `festivals` |
-| 21 | `smith` | [smith.yaml](smith.yaml) | 2026-12-24 | partial | 20 | 36 | `parents`, `siblings`, `birth` |
+| 21 | `smith` | [smith.yaml](smith.yaml) | 2026-12-24 | partial | 22 | 38 | `parents`, `siblings`, `birth` |
 | 24 | `hyginus` | [hyginus.yaml](hyginus.yaml) | 2026-12-24 | partial | 7 | 12 | `names`, `symbols`, `festivals`, `appearance` |
 
 Not read, where the coverage is partial:
@@ -167,6 +167,8 @@ Silent:
 
 ### `festivals`
 
+- `smith#saturnus-12` `Saturnus`: The Romans solemnized a festival in honour of Saturn. For the festival the article only refers to the entry Saturnalia of another dictionary.
+- `smith#martialis-1` `Martialis`: The last two books of Martial's epigrams describe a great variety of small objects, chiefly articles of food or clothing. Such things were usually…
 - `smith#hostilius-1` `Hostilius`: In the war with the Sabines king Tullus Hostilius was hard pressed. He vowed a yearly festival to Saturn and Ops. After his victory he kept the vow…
 - `smith#augurinus-1` `Augurinus`: In 497 B.C., when M. Minucius Augurinus was consul, the temple of Saturn was dedicated and the Saturnalia were instituted.
 

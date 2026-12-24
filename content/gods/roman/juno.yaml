@@ -1,0 +1,1060 @@
+# Juno. English draft, not yet checked. The image is still missing (Image scout).
+id: juno
+pantheon: roman
+type: god
+name:
+  en: Juno
+original:
+  text: Iuno
+  lang: la
+otherNames:
+  - text: Juno
+    lang: pl
+domains:
+  - domain: marriage
+    cites:
+      - source: aeneid
+        passage: "4.59"
+        volume: aeneid-1
+        pages: [427]
+        quotes:
+          - text: "before all to Juno, guardian of wedlock bonds"
+      - source: metamorphoses
+        passage: 6.428–429
+        volume: metamorphoses-1
+        pages: [339]
+        quotes:
+          - text: "But neither Juno, bridal goddess, nor Hymen, nor the Graces were present at that wedding"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:f7218834b6c8618d
+  - domain: childbirth
+    cites:
+      - source: fasti
+        passage: 3.247–256
+        volume: fasti-1
+        pages: [169]
+        quotes:
+          - text: "very day by the Latin matrons in honour of Juno"
+          - text: "Thou dost hear the prayer of women in travail"
+      - source: smith
+        passage: Juno
+        volume: smith-2
+        pages: [673]
+        quotes:
+          - text: "Women in childbed invoked Juno Lucina to help them"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:165d67be086967b3
+  - domain: kingship
+    cites:
+      - source: aeneid
+        passage: 1.46–48
+        volume: aeneid-1
+        pages: [271]
+        quotes:
+          - text: "Yet I, who move as queen of gods, sister at once and wife of Jove"
+          - text: "will any still worship Juno's godhead"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:e58da2c09aee2cf2
+symbols:
+  - id: peacock
+    name: { en: peacock }
+    cites:
+      - source: metamorphoses
+        passage: 2.518–533
+        volume: metamorphoses-1
+        pages: [117]
+        quotes:
+          - text: "hesitate to insult Juno and should fear my wrath"
+          - text: "Saturnia, mounting her swift chariot, was borne back through the yielding air"
+          - text: "peacocks but lately decked with the slain Argus’ eyes"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:1ddeadba790daba5
+  - id: sceptre
+    name: { en: sceptre }
+    cites:
+      - source: fasti
+        passage: 6.37–38
+        volume: fasti-1
+        pages: [341]
+        quotes:
+          - text: "Why did they put a golden sceptre in my right hand?"
+      - source: fasti
+        passage: "6.65"
+        volume: fasti-1
+        pages: [343]
+        quotes:
+          - text: "So Juno ended"
+      - source: metamorphoses
+        passage: 3.263–266
+        volume: metamorphoses-1
+        pages: [163]
+        quotes:
+          - text: "if I am duly called most mighty Juno, must I attack if I am fit to wield in my hand the jewelled sceptre"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:ddc1e4719d1b30db
+  - id: chariot
+    name: { en: chariot }
+    cites:
+      - source: aeneid
+        passage: 1.15–17
+        volume: aeneid-1
+        pages: [269]
+        quotes:
+          - text: "Juno loved above all other lands"
+          - text: "Here was her armour, here her chariot"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:c15f2a29e5577bc5
+relatives:
+  - id: parent-saturn
+    kind: parent
+    name: { en: Saturn }
+    ref: saturn
+    cites:
+      - source: aeneid
+        passage: 12.829–841
+        volume: aeneid-2
+        pages: [369]
+        quotes:
+          - text: "True sister of Jove art thou, and Saturn’s other child"
+          - text: "Juno assented thereto"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:07fda0d5a33f3311
+  - id: parent-ops
+    kind: parent
+    name: { en: Ops }
+    cites:
+      - source: fasti
+        passage: 6.285–286
+        volume: fasti-1
+        pages: [357]
+        quotes:
+          - text: "They say that Juno and Ceres were born of Ops by Saturn’s seed"
+      - source: edition-notes
+        work: metamorphoses-2
+        passage: p. 490
+        volume: metamorphoses-2
+        pages: [500]
+        quotes:
+          - text: "his wife was Ops, his sister"
+          - text: "also Juno, Ceres, and Vesta"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:500150f912195581
+  - id: sibling-jupiter
+    kind: sibling
+    name: { en: Jupiter }
+    ref: jupiter
+    cites:
+      - source: aeneid
+        passage: 1.46–48
+        volume: aeneid-1
+        pages: [271]
+        quotes:
+          - text: "Yet I, who move as queen of gods, sister at once and wife of Jove"
+          - text: "will any still worship Juno's godhead"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:267ce199a0ade326
+  - id: sibling-neptune
+    kind: sibling
+    name: { en: Neptune }
+    ref: neptune
+    cites:
+      - source: aeneid
+        passage: 1.125–130
+        volume: aeneid-1
+        pages: [277]
+        quotes:
+          - text: "Meanwhile Neptune saw the sea in a turmoil of wild uproar"
+          - text: "nor did Juno's wiles and wrath escape her brother"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:9a29e50437c18efa
+  - id: sibling-pluto
+    kind: sibling
+    name: { en: Pluto }
+    cites:
+      - source: edition-notes
+        work: metamorphoses-2
+        passage: p. 490
+        volume: metamorphoses-2
+        pages: [500]
+        quotes:
+          - text: "he was dethroned by his three sons (Jupiter, Neptune, and Pluto"
+          - text: "his children by her were the three sons"
+          - text: "also Juno, Ceres, and Vesta"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:ddb9fa059919dcde
+  - id: sibling-ceres
+    kind: sibling
+    name: { en: Ceres }
+    ref: ceres
+    cites:
+      - source: fasti
+        passage: 6.285–286
+        volume: fasti-1
+        pages: [357]
+        quotes:
+          - text: "Juno and Ceres were born of Ops by Saturn’s seed; the"
+          - text: "third daughter was Vesta"
+      - source: edition-notes
+        work: metamorphoses-2
+        passage: p. 490
+        volume: metamorphoses-2
+        pages: [500]
+        quotes:
+          - text: "also Juno, Ceres, and Vesta"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:1b463044b6f27873
+  - id: sibling-vesta
+    kind: sibling
+    name: { en: Vesta }
+    ref: vesta
+    cites:
+      - source: fasti
+        passage: 6.285–286
+        volume: fasti-1
+        pages: [357]
+        quotes:
+          - text: "Juno and Ceres were born of Ops by Saturn’s seed; the"
+          - text: "third daughter was Vesta"
+      - source: edition-notes
+        work: metamorphoses-2
+        passage: p. 490
+        volume: metamorphoses-2
+        pages: [500]
+        quotes:
+          - text: "also Juno, Ceres, and Vesta"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:a56076b9566af6c0
+  - id: consort-jupiter
+    kind: consort
+    name: { en: Jupiter }
+    ref: jupiter
+    cites:
+      - source: aeneid
+        passage: 1.46–48
+        volume: aeneid-1
+        pages: [271]
+        quotes:
+          - text: "Yet I, who move as queen of gods, sister at once and wife of Jove"
+          - text: "will any still worship Juno's godhead"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:5d4a6000957137d2
+  - id: child-mars
+    kind: child
+    name: { en: Mars }
+    ref: mars
+    cites:
+      - source: fasti
+        passage: 5.255–258
+        volume: fasti-1
+        pages: [303]
+        quotes:
+          - text: "touched Juno, and she conceived when it touched her bosom"
+          - text: "her wish was granted, and Mars was born"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:8117642cf812e233
+  - id: child-vulcan
+    kind: child
+    name: { en: Vulcan }
+    ref: vulcan
+    cites:
+      - source: metamorphoses
+        passage: 4.173–174
+        volume: metamorphoses-1
+        pages: [211]
+        quotes:
+          - text: "Vulcan, Juno's son"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:c252dce0025c2219
+  - id: child-hebe
+    kind: child
+    name: { en: Hebe }
+    cites:
+      - source: metamorphoses
+        passage: 9.400–401
+        volume: metamorphoses-2
+        pages: [41]
+        quotes:
+          - text: "Hebe, Juno’s daughter"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:fcff5fad671706da
+  - id: counterpart-hera
+    kind: counterpart
+    name: { en: Hera }
+    ref: greek/hera
+    cites:
+      - source: smith
+        passage: Juno
+        volume: smith-2
+        pages: [672]
+        quotes:
+          - text: "The Romans identified at an early time their Juno with Hera"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:49974de778d17c1c
+
+image: juno-statuette-met
+summary:
+  - id: s1
+    text:
+      en: Juno is the queen of the gods, and both sister and wife of [[jupiter|Jupiter]].
+    cites:
+      - source: aeneid
+        passage: 1.46–48
+        volume: aeneid-1
+        pages: [271]
+        quotes:
+          - text: "Yet I, who move as queen of gods, sister at once and wife of Jove"
+          - text: "will any still worship Juno's godhead"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:8fc27bd7550eba75
+  - id: s2
+    text:
+      en: She is a daughter of [[saturn|Saturn]] and the guardian of the bonds of marriage.
+    cites:
+      - source: aeneid
+        passage: "4.59"
+        volume: aeneid-1
+        pages: [427]
+        quotes:
+          - text: "before all to Juno, guardian of wedlock bonds"
+      - source: aeneid
+        passage: 12.829–841
+        volume: aeneid-2
+        pages: [369]
+        quotes:
+          - text: "True sister of Jove art thou, and Saturn’s other child"
+          - text: "Juno assented thereto"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:d0898c4766acff34
+  - id: s3
+    text:
+      en: According to Smith's *Dictionary*, she accompanied every woman from birth to the end of her life.
+    cites:
+      - source: smith
+        passage: Juno
+        volume: smith-2
+        pages: [672]
+        quotes:
+          - text: "main feature of her character is"
+          - text: "accompanied every individual woman through life, from the moment of her birth to the end of her life"
+          - text: "Juno, as the queen of heaven, bore the surname of Regina"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:8d4fb62ab89d3161
+myths:
+  - id: trojans
+    title:
+      en: Juno against the Trojans
+    claims:
+      - id: trojans-1
+        text:
+          en: In Virgil's *Aeneid*, Juno is said to love the city of Carthage above all other lands.
+        cites:
+          - source: aeneid
+            passage: 1.12–16
+            volume: aeneid-1
+            pages: [269]
+            quotes:
+              - text: "There was an ancient city, the home of Tyrian settlers, Carthage"
+              - text: "This, 'tis said, Juno loved above all other lands"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:1ea54136234eb47d
+      - id: trojans-2
+        text:
+          en: She has heard that a people of Trojan blood will overthrow it one day.
+        cites:
+          - source: aeneid
+            passage: 1.15–23
+            volume: aeneid-1
+            pages: [269]
+            quotes:
+              - text: "Juno loved above all other lands"
+              - text: "Yet in truth she had heard that a race was"
+              - text: "from Trojan blood, to overthrow some day the Tyrian towers"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:6b1da8d47eab2355
+      - id: trojans-3
+        text:
+          en: So she keeps the survivors of fallen [[glossary:troy|Troy]] far from Latium, a country in Italy.
+        cites:
+          - source: aeneid
+            passage: 1.23–32
+            volume: aeneid-1
+            pages: [269]
+            quotes:
+              - text: "The daughter of Saturn, fearful of this and mindful of the old war which erstwhile she had fought at Troy"
+              - text: "she tossed on the wide main the Trojan remnant, left by the Greeks and pitiless Achilles, and kept them far from Latium"
+          - source: edition-notes
+            work: metamorphoses-2
+            passage: p. 465
+            volume: metamorphoses-2
+            pages: [475]
+            quotes:
+              - text: "Latium, a country in Central Italy"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:81927c0d99749731
+      - id: trojans-4
+        text:
+          en: When their king, [[glossary:aeneas|Aeneas]], sails for Italy, she asks Aeolus, the king of the winds, to sink his ships.
+        cites:
+          - source: aeneid
+            passage: 1.34–38
+            volume: aeneid-1
+            pages: [269]
+            quotes:
+              - text: "turn from Italy the Teucrian king"
+          - source: aeneid
+            passage: 1.46–49
+            volume: aeneid-1
+            pages: [271]
+            quotes:
+              - text: "Yet I, who move as queen of gods, sister at once and wife of Jove, with one people am warring tliese many years."
+                shown:
+                  en:
+                    text: "Yet I, who move as queen of gods, sister at once and wife of Jove, with one people am warring these many years."
+          - source: aeneid
+            passage: 1.52–70
+            volume: aeneid-1
+            pages: [271, 273]
+            quotes:
+              - text: "Aeolus, their king, keeps under his sway and with prison bonds curbs the struggling winds"
+                page: 271
+              - text: "Him Juno now addressed"
+                page: 271
+              - text: "a people hateful to me sails the Tyrrhene sea, carrying into Italy"
+                page: 271
+              - text: "Hurl fury into thy winds, sink and o'erwhehn the ships"
+                page: 273
+          - source: aeneid
+            passage: 1.128–129
+            volume: aeneid-1
+            pages: [277]
+            quotes:
+              - text: "He sees Aeneas' fleet scattered over all the sea"
+          - source: eneida
+            passage: 1.49–50
+            volume: eneida
+            pages: [38]
+            quotes:
+              - text: "Ja, bogów pani, siostra Jowisza i żona, Z jednym ludem lat tyle wałczę niezemszczona !"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:069bc3fb595bcd16
+        flags:
+          - note: "The address of the Polish quote is wrong: on scan page 38 of the Eneida the lines “Ja, bogów pani …” are 1.49–50, not 1.46–47 (the printed numbers 45 and 50 stand in the margin). Recommended: 1.49–50."
+            by: checker
+            date: 2026-12-24
+            status: resolved
+            answer: "1.49–50: the address is corrected (standing rule of the owner, 2026-12-24)."
+      - id: trojans-5
+        text:
+          en: A storm scatters the fleet, until her brother [[neptune|Neptune]] calms the sea.
+        cites:
+          - source: aeneid
+            passage: 1.124–143
+            volume: aeneid-1
+            pages: [277]
+            quotes:
+              - text: "Meanwhile Neptune saw the sea in a turmoil of wild uproar, the storm let loose"
+              - text: "He sees Aeneas' fleet scattered over all the sea"
+              - text: "nor did Juno's wiles and wrath escape her brother"
+              - text: "calms the swollen seas"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:79cbc49ffa31ee4f
+      - id: trojans-6
+        text:
+          en: After the Trojans reach Italy, she calls the monster Allecto from the underworld to sow war.
+        cites:
+          - source: aeneid
+            passage: 7.303–340
+            volume: aeneid-2
+            pages: [37, 39]
+            quotes:
+              - text: "They find shelter in Tiber’s longed-for channel"
+                page: 37
+              - text: "calls baleful Allecto from the home of the Dread Goddesses and the infernal shades"
+                page: 37
+              - text: "Hateful is the monster even to her sire Pluto"
+                page: 37
+              - text: "Juno inflames with these words"
+                page: 39
+              - text: "sow seeds of wicked war"
+                page: 39
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:0792605a4ccd296e
+      - id: trojans-7
+        text:
+          en: When Jupiter forbids her to go further, she gives way; he grants that the Latins keep their name, and she is glad.
+        cites:
+          - source: aeneid
+            passage: 12.791–818
+            volume: aeneid-2
+            pages: [365, 367]
+            quotes:
+              - text: "the king of almighty Olympus accosts Juno"
+                page: 365
+              - text: "farther to attempt I forbid!” Thus Jupiter began"
+                page: 367
+              - text: "yield, and quit the strife in loathing"
+                page: 367
+          - source: aeneid
+            passage: 12.818–842
+            volume: aeneid-2
+            pages: [367, 369]
+            quotes:
+              - text: "command not the native Latins to change their ancient name"
+                page: 367
+              - text: "I grant thy wish"
+                page: 369
+              - text: "as it is, so shall be their name"
+                page: 369
+              - text: "Juno assented thereto, and joyfully changed her purpose"
+                page: 369
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:8b9a7031a595f8c5
+  - id: flower
+    title:
+      en: The flower that gave her Mars
+    claims:
+      - id: flower-1
+        text:
+          en: In Ovid's *Fasti*, the flower goddess Flora tells how Juno grieves that Jupiter became the father of [[minerva|Minerva]] without her.
+        cites:
+          - source: fasti
+            passage: 5.183–195
+            volume: fasti-1
+            pages: [299]
+            quotes:
+              - text: "Come, Mother of Flowers"
+              - text: "now am called Flora"
+          - source: fasti
+            passage: 5.231–232
+            volume: fasti-1
+            pages: [301]
+            quotes:
+              - text: "Holy Juno grieved that Jupiter had not needed her services when Minerva was born without a mother"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:fc20dde5ea2884b9
+        flags:
+          - note: "“Had Minerva without her” can be read as “owned”, and “without her” can mean “in her absence”. Recommended: “In Ovid's *Fasti*, the flower goddess Flora tells how Juno grieves that Jupiter became the father of [[minerva|Minerva]] without her.”"
+            by: checker
+            date: 2026-12-24
+            status: resolved
+            answer: "“Became the father of Minerva without her”, as recommended (standing rule of the owner, 2026-12-24)."
+      - id: flower-2
+        text:
+          en: Juno wants to become a mother without a husband.
+        cites:
+          - source: fasti
+            passage: 5.239–242
+            volume: fasti-1
+            pages: [301, 303]
+            quotes:
+              - text: "If Jupiter has become a father without the use of a wife"
+                page: 301
+              - text: "why should I despair of"
+                page: 301
+              - text: "becoming a mother without a husband"
+                page: 303
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:413601e8f810130a
+      - id: flower-3
+        text:
+          en: She begs Flora for help and promises to keep the helper's name secret.
+        cites:
+          - source: fasti
+            passage: 5.246–250
+            volume: fasti-1
+            pages: [303]
+            quotes:
+              - text: "Thou seemest, nymph,’ said she, ‘to have some power to help me"
+              - text: "the helper’s name will be kept secret"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:28233741b1396548
+        flags:
+          - note: "The first quote (“Thou seemest, nymph”) stands at 5.246, one line before the cited 5.247–250. Recommended: 5.246–250."
+            by: checker
+            date: 2026-12-24
+            status: resolved
+            answer: "5.246–250: the address is widened (standing rule of the owner, 2026-12-24)."
+      - id: flower-4
+        text:
+          en: Flora fears Jupiter's anger, but touches Juno with a flower that makes even a barren heifer a mother.
+        cites:
+          - source: fasti
+            passage: 5.248–256
+            volume: fasti-1
+            pages: [303]
+            quotes:
+              - text: "the anger of great Jupiter filled me with fear"
+              - text: "Touch also with this a barren heifer ; she will be a mother"
+              - text: "the clinging flower and touched Juno"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:dc3a228072ae7e6b
+        flags:
+          - note: "The third quote (“touched Juno”) stands at 5.256, one line after the cited 5.248–255. Recommended: 5.248–256."
+            by: checker
+            date: 2026-12-24
+            status: resolved
+            answer: "5.248–256: the address is widened (standing rule of the owner, 2026-12-24)."
+      - id: flower-5
+        text:
+          en: Juno conceives, goes to Thrace, and [[mars|Mars]] is born.
+        cites:
+          - source: fasti
+            passage: 5.255–258
+            volume: fasti-1
+            pages: [303]
+            quotes:
+              - text: "touched Juno, and she conceived when it touched her bosom"
+              - text: "being with child, she passed to Thrace"
+              - text: "her wish was granted, and Mars was born"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:d99d9572fc85f9a4
+  - id: echo
+    title:
+      en: Echo loses her voice
+    claims:
+      - id: echo-1
+        text:
+          en: In Ovid's *Metamorphoses*, the talkative nymph Echo often keeps Juno in long conversation.
+        cites:
+          - source: metamorphoses
+            passage: 3.356–364
+            volume: metamorphoses-1
+            pages: [169, 171]
+            quotes:
+              - text: "a certain nymph of strange speech beheld him, resounding Echo"
+                page: 169
+              - text: "though talkative, she had no other use of speech than now"
+                page: 169
+              - text: "Juno had made her thus; for often when she might have"
+                page: 169
+              - text: "Echo would cunningly hold the goddess in long talk until the nymphs were fled"
+                page: 171
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:ada8f60136db44ac
+      - id: echo-2
+        text:
+          en: Meanwhile the nymphs whom Juno might have surprised with Jupiter escape.
+        cites:
+          - source: aeneid
+            passage: 1.46–48
+            volume: aeneid-1
+            pages: [271]
+            quotes:
+              - text: "sister at once and wife of Jove"
+              - text: "will any still worship Juno's godhead"
+          - source: metamorphoses
+            passage: 3.362–365
+            volume: metamorphoses-1
+            pages: [169, 171]
+            quotes:
+              - text: "Juno had made her thus; for often when she might have"
+                page: 169
+              - text: "surprised the nymphs in company with her lord upon the mountain-sides"
+                page: 171
+              - text: "until the nymphs were fled"
+                page: 171
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:fafcfe4e3211b6ec
+      - id: echo-3
+        text:
+          en: When Juno sees through the trick, she curtails the power of Echo's tongue.
+        cites:
+          - source: metamorphoses
+            passage: 3.362–367
+            volume: metamorphoses-1
+            pages: [169, 171]
+            quotes:
+              - text: "Juno had made her thus"
+                page: 169
+              - text: "When Saturnia realized this"
+                page: 171
+              - text: "That tongue of thine, by which I have been tricked, shall have its power curtailed"
+                page: 171
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:3e7a914a0aba645a
+      - id: echo-4
+        text:
+          en: From then on Echo can only repeat the last words that she hears.
+        cites:
+          - source: metamorphoses
+            passage: 3.359–369
+            volume: metamorphoses-1
+            pages: [169, 171]
+            quotes:
+              - text: "Up to this time Echo had form"
+                page: 169
+              - text: "only the power out of many words to repeat the last she heard"
+                page: 169
+              - text: "Nevertheless she does repeat the last phrases of a speech"
+                page: 171
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:2c462adc1e309812
+  - id: shared
+    title:
+      en: Shared myths
+    claims:
+      - id: shared-1
+        text:
+          en: Virgil names the judgement of Paris among the causes of Juno's anger; it is told on the page of [[greek/hera|Hera]].
+        cites:
+          - source: aeneid
+            passage: 1.23–28
+            volume: aeneid-1
+            pages: [269]
+            quotes:
+              - text: "The daughter of Saturn, fearful of this"
+              - text: "had the cause of her wrath"
+              - text: "deep in her heart lie stored the judgment of Paris and her slighted"
+          - source: aeneid
+            passage: 1.36–37
+            volume: aeneid-1
+            pages: [269]
+            quotes:
+              - text: "Juno, nursing an undying wound deep in her heart"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:83af0cf3d98bfcef
+        flags:
+          - note: "“Her anger” has nobody to refer to: it is the first sentence of the block. Recommended: “Virgil names the judgement of Paris among the causes of Juno's anger; it is told on the page of [[greek/hera|Hera]].”"
+            by: checker
+            date: 2026-12-24
+            status: resolved
+            answer: "“Juno's anger”, as recommended (standing rule of the owner, 2026-12-24)."
+      - id: shared-2
+        text:
+          en: Ovid tells how Juno has [[glossary:argus|Argus]] guard Io, whom Jupiter has turned into a heifer; it is told on the page of [[greek/hera|Hera]].
+        cites:
+          - source: metamorphoses
+            passage: 1.601–628
+            volume: metamorphoses-1
+            pages: [65, 67]
+            quotes:
+              - text: "Meanwhile Juno chanced to look down upon the midst of Argos"
+                page: 65
+              - text: "had changed the daughter of Inachus into a white heifer"
+                page: 65
+              - text: "until she had given her over to Argus, the son of Arestor, to keep for her"
+                page: 67
+              - text: "he looked at Io"
+                page: 67
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:702af9f3536ce9e5
+      - id: shared-3
+        text:
+          en: Ovid tells how, disguised as an old nurse, she deceives [[glossary:semele|Semele]]; it is told on the page of [[greek/dionysus|Dionysus]].
+        cites:
+          - source: metamorphoses
+            passage: 3.273–288
+            volume: metamorphoses-1
+            pages: [163, 165]
+            quotes:
+              - text: "she came to the home of Semele"
+                page: 163
+              - text: "she feigned herself an old woman"
+                page: 163
+              - text: "became even as Beroé, the Epidaurian nurse of Semele"
+                page: 165
+              - text: "In such wise did Juno instruct the guileless daughter of Cadmus"
+                page: 165
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:e349bc86d20b30c6
+variants:
+  - id: v-mars
+    of: flower-5
+    title:
+      en: The father of Mars
+    claims:
+      - id: v-mars-1
+        text:
+          en: The index of Miller's edition of the *Metamorphoses* names Mars as a son of Jupiter and Juno.
+        cites:
+          - source: edition-notes
+            work: metamorphoses-2
+            passage: p. 464
+            volume: metamorphoses-2
+            pages: [474]
+            quotes:
+              - text: "luppiter, the son of Saturn and Rhea (see Saturnius)"
+              - text: "wife, who is also his sister, is Juno, and his sons by her are Vulcan and Mars"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:8d7a9d678ca55801
+  - id: v-june
+    of: festivals-4
+    title:
+      en: The name of June
+    claims:
+      - id: v-june-1
+        text:
+          en: In Ovid's *Fasti*, Juno's daughter, the wife of Hercules, says that June is the month of the young, in Latin {{la|iuvenes}}.
+        cites:
+          - source: fasti
+            passage: 6.65–88
+            volume: fasti-1
+            pages: [343]
+            quotes:
+              - text: "The wife of Hercules"
+              - text: "June is the month of the young"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:587f086441dd9613
+        flags:
+          - note: "The variant stands by itself on the page, and the reader does not learn who the wife of Hercules is or why Ovid is spoken to. Recommended: “In the same poem, Juno's daughter, the wife of Hercules, says that June is the month of the young, in Latin {{la|iuvenes}}.” (6.65–88 carries it.)"
+            by: checker
+            date: 2026-12-24
+            status: resolved
+            answer: "The sentence names the poem and calls her Juno's daughter, as recommended (standing rule of the owner, 2026-12-24)."
+      - id: v-june-2
+        text:
+          en: The goddess Concord derives the name from the union of two peoples, and Ovid does not decide.
+        cites:
+          - source: fasti
+            passage: 6.91–100
+            volume: fasti-1
+            pages: [343, 345]
+            quotes:
+              - text: "But Concord came"
+                page: 343
+              - text: "their two kingdoms and peoples, had united in one"
+                page: 345
+              - text: "gets its name from their junction"
+                page: 345
+              - text: "the matter is not one to be decided by my judgement"
+                page: 345
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:61adc7e8f6a337ec
+        flags:
+          - note: "“Derives it” is unclear after a sentence that ends on the Latin word: it could mean {{la|iuvenes}}. Recommended: “The goddess Concord derives the name from the union of two peoples, and Ovid does not decide.”"
+            by: checker
+            date: 2026-12-24
+            status: resolved
+            answer: "“Derives the name from the union of two peoples”, as recommended (standing rule of the owner, 2026-12-24)."
+sections:
+  - kind: worship
+    claims:
+      - id: worship-1
+        text:
+          en: According to Smith's *Dictionary*, women in childbirth called on her as Juno Lucina.
+        cites:
+          - source: smith
+            passage: Juno
+            volume: smith-2
+            pages: [673]
+            quotes:
+              - text: "Women in childbed invoked Juno Lucina to help them"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:d91224092f0b0f10
+      - id: worship-2
+        text:
+          en: The same book says that her temple as Juno Moneta, on Rome's Capitoline hill, contained the mint.
+        cites:
+          - source: fasti
+            passage: 6.183–184
+            volume: fasti-1
+            pages: [349]
+            quotes:
+              - text: "the temple of Juno Moneta was founded in fulfilment of thy vow, Camillus, on the summit"
+          - source: smith
+            passage: Juno
+            volume: smith-2
+            pages: [672]
+            quotes:
+              - text: "Moneta she had a temple on the Capitoline hill, which contained the mint"
+              - text: "Juno was further, like Saturn, the guardian of the finances"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:eadc46a557bad1d0
+  - kind: festivals
+    claims:
+      - id: festivals-1
+        text:
+          en: The Calends, the first day of every month, belonged to Juno.
+        cites:
+          - source: fasti
+            passage: 1.55–61
+            volume: fasti-1
+            pages: [43, 45]
+            quotes:
+              - text: "wor-ship of Juno claims Ausonia’s Calends"
+                page: 43
+              - text: "These remarks apply to the whole calendar"
+                page: 45
+          - source: fasti
+            passage: "3.229"
+            volume: fasti-1
+            pages: [167]
+            quotes:
+              - text: "the first day, my Calends"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:b7168a03e9b5735d
+      - id: festivals-2
+        text:
+          en: In Ovid's *Fasti*, Mars says that Latin matrons founded a temple of Juno on 1 March.
+        cites:
+          - source: fasti
+            passage: 3.169–172
+            volume: fasti-1
+            pages: [163]
+            quotes:
+              - text: "tell me, thou Marching God"
+              - text: "thus did Mars answer me"
+          - source: fasti
+            passage: "3.229"
+            volume: fasti-1
+            pages: [167]
+            quotes:
+              - text: "the first day, my Calends"
+          - source: fasti
+            passage: 3.245–252
+            volume: fasti-1
+            pages: [169]
+            quotes:
+              - text: "a temple was founded, if I remember"
+              - text: "very day by the Latin matrons in honour of Juno"
+              - text: "My mother loves brides"
+                shown:
+                  en: {}
+          - source: smith
+            passage: Juno
+            volume: smith-2
+            pages: [672]
+            quotes:
+              - text: "took place on the 1 st of March"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:41f4d46e6570290a
+      - id: festivals-3
+        text:
+          en: Smith calls the women's festival of that day the Matronalia.
+        cites:
+          - source: smith
+            passage: Juno
+            volume: smith-2
+            pages: [672]
+            quotes:
+              - text: "celebrated by all the women"
+              - text: "was called Matronalia"
+              - text: "took place on the 1 st of March"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:ffcb92442f3a1e47
+      - id: festivals-4
+        text:
+          en: In the *Fasti*, Juno says that June takes its name from hers.
+        cites:
+          - source: fasti
+            passage: "6.26"
+            volume: fasti-1
+            pages: [339]
+            quotes:
+              - text: "know that June takes its name from"
+              - text: "mine. It is something to have married Jupiter and to be Jupiter’s sister"
+          - source: fasti
+            passage: "6.65"
+            volume: fasti-1
+            pages: [343]
+            quotes:
+              - text: "So Juno ended"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:3d25718aad0344ca
+checked:
+  en:
+    date: 2026-12-24
+    fingerprint: sha256:5a2584b2d5bc9b006b26b2216d27e3476fd54b567dbd61ca0d9c3a371f00aa03
+approvals:
+  en:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:5a2584b2d5bc9b006b26b2216d27e3476fd54b567dbd61ca0d9c3a371f00aa03

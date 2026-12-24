@@ -7,6 +7,7 @@ search:
   - how: "Read whole: Saturnus, Ops, Sterculius (Stercutius, Sterquilinus), Lua, Entoria, Saturnius, Saturnia, Consentes Dii, the article on Lactans and Lacturnus"
   - how: "Read in part, around the name: Hostilius (No. 2, the king), Augurinus (II. No. 1), Auruncus, Faunus, Picus, Rhea, Triton, Janus, Demeter (its Roman part), Moneta"
   - how: "Read and left out: coins with his head, Lacturnus (Hartung's opinion that it is a surname of Saturn: smith-2, scan page 717), Triton (repeats the pediment of the temple), astronomical signs"
+  - how: "Supplement for the page: Martialis, read around the word Saturnalia; the closing part of Saturnus read again"
   - how: "The article Saturnus sends the reader for the Saturnalia to the Dictionary of Antiquities, which is not among the sources"
 coverage: partial
 unread: >-
@@ -221,6 +222,40 @@ passages:
     names: ["Saturn", "Ops"]
     note: >-
       Ref as printed: Macrob. Sat. i. 7, 10.
+
+  - id: saturnus-12
+    passage: "Saturnus"
+    volume: smith-3
+    pages: [738]
+    topics: [festivals]
+    says: >-
+      The Romans solemnized a festival in honour of Saturn. For the festival
+      the article only refers to the entry Saturnalia of another dictionary.
+    quotes:
+      - text: "the festival solemnized by the Romans in honour of Saturn, see Diet, of Antiq. s. v. Salurnalia"
+        page: 738
+    names: ["Saturn"]
+    note: >-
+      The stored text misreads "Dict." and "Saturnalia". The Dictionary of
+      Antiquities is not among the sources.
+
+  - id: martialis-1
+    passage: "Martialis"
+    volume: smith-2
+    pages: [979]
+    topics: [festivals]
+    says: >-
+      The last two books of Martial's epigrams describe a great variety of
+      small objects, chiefly articles of food or clothing. Such things were
+      usually sent as presents among friends during the Saturnalia and on
+      other festive occasions.
+    quotes:
+      - text: "a vast variety of small objects, chiefly articles of food or clothing, such as were usually sent as presents among friends during the Saturnalia, and on other festive occasions"
+        page: 979
+    names: ["Saturnalia"]
+    note: >-
+      The article does not name Saturn; that the Saturnalia are his festival
+      stands in saturnus-12.
 
   - id: hostilius-1
     passage: "Hostilius"

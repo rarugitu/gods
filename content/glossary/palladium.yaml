@@ -1,0 +1,85 @@
+id: palladium
+kind: object
+term:
+  en: Palladium
+pantheons:
+  - greek
+  - roman
+claims:
+  - id: g1
+    text:
+      en: The Palladium was an image that had fallen from heaven and was kept in [[glossary:troy|Troy]].
+    cites:
+      - source: apollodorus
+        work: library
+        passage: "3.12.3"
+        volume: apollodorus-2
+        pages: [51, 55]
+        quotes:
+          - text: "he beheld by day the Palladium, fallen from heaven, lying before his tent"
+            page: 51
+          - text: "and Ilus built a temple for it, and honoured it"
+            page: 55
+      - source: apollodorus
+        work: epitome
+        passage: "5.10"
+        volume: apollodorus-2
+        pages: [237]
+        quotes:
+          - text: "which had fallen from heaven, were stolen from Troy"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:8d5d27dc1565dc1b
+  - id: g2
+    text:
+      en: The captured Trojan Helenus tells the Greeks that the city cannot be taken while it is there.
+    cites:
+      - source: apollodorus
+        work: epitome
+        passage: 5.9–10
+        volume: apollodorus-2
+        pages: [235, 237]
+        quotes:
+          - text: "Helenus left Troy"
+            page: 235
+          - text: "Ulysses waylaid and captured him and brought him to the camp"
+            page: 235
+          - text: "Helenus was forced to tell how Ilium could be"
+            page: 235
+          - text: "if the Palladium"
+            page: 237
+          - text: "for while it was within the walls the city could not be taken"
+            page: 237
+          - text: "On hearing these things the Greeks"
+            page: 237
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:951caffd1c20a9be
+  - id: g3
+    text:
+      en: Ovid calls it an image of armed [[roman/minerva|Minerva]] and says that it is kept in Rome.
+    cites:
+      - source: fasti
+        passage: 6.421–436
+        volume: fasti-1
+        pages: [367]
+        quotes:
+          - text: "a celestial image of armed Minerva is believed to have leaped down on the hills of the Ilian city"
+          - text: "the image of Pallas is in Rome"
+          - text: "is now at Rome: Vesta guards it"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:0db790d0717256cd
+checked:
+  en:
+    date: 2026-12-24
+    fingerprint: sha256:854c03bbaa366b2679c2a81b66a552212bb7415248ea1baafd097101993eec5f
+approvals:
+  en:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:854c03bbaa366b2679c2a81b66a552212bb7415248ea1baafd097101993eec5f
+    with: roman/vesta

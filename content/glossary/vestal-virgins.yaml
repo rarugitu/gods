@@ -1,0 +1,89 @@
+id: vestal-virgins
+kind: person
+term:
+  en: Vestal Virgins
+otherNames:
+  - text: Vestals
+    lang: en
+pantheons:
+  - roman
+claims:
+  - id: g1
+    text:
+      en: The Vestal Virgins, or Vestals, were the priestesses of [[roman/vesta|Vesta]] in Rome, who tended the fire in her temple.
+    cites:
+      - source: metamorphoses
+        passage: 15.730–731
+        volume: metamorphoses-2
+        pages: [427]
+        quotes:
+          - text: "the maids who tend thy fires, O Trojan Vesta"
+      - source: livy
+        work: history
+        passage: "1.20.3"
+        volume: livy-1
+        pages: [111]
+        quotes:
+          - text: "he designated virgins for Vesta's service"
+          - text: "perpetual priestesses of the temple"
+      - source: smith
+        passage: Vesta
+        volume: smith-3
+        pages: [1261]
+        quotes:
+          - text: "a public sanctuary united all the citizens of the state into one large family"
+          - text: "the eternal fire burning on the hearth or altar was her living symbol"
+          - text: "attended to by the Vestals, her virgin priestesses"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:a56187fea42ae123
+    flags:
+      - note: 'The sentence rests on Smith alone and does not name him (guide, section 5, rule 3). Recommended: keep the sentence and cite before him Metamorphoses 15.730-731 (metamorphoses-2, scan page 427), "the maids who tend thy fires, O Trojan Vesta", and Livy 1.20.3, "perpetual priestesses of the temple".'
+        by: checker
+        date: 2026-12-24
+        status: resolved
+        answer: "Both citations are added before Smith (standing rule of the owner, 2026-12-24)."
+  - id: g2
+    text:
+      en: Livy writes that King Numa appointed them and gave them pay from the public treasury.
+    cites:
+      - source: livy
+        work: history
+        passage: 1.20.2–3
+        volume: livy-1
+        pages: [111]
+        quotes:
+          - text: "there would be more kings like Romulus than like Numa"
+          - text: "In like manner he designated virgins for Vesta's service"
+          - text: "he assigned them a stipend from the public treasury"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:574681f615870d69
+  - id: g3
+    text:
+      en: They had to remain virgins.
+    cites:
+      - source: livy
+        work: history
+        passage: "1.20.3"
+        volume: livy-1
+        pages: [111]
+        quotes:
+          - text: "he designated virgins for Vesta's service"
+          - text: "by the rule of virginity and other observances invested them with awe and sanctity"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:ef269137538b2938
+checked:
+  en:
+    date: 2026-12-24
+    fingerprint: sha256:91f49b573f7d616fcc957861fabd4d4005671e1cc4aa74e0a9381df94b177d4d
+approvals:
+  en:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:91f49b573f7d616fcc957861fabd4d4005671e1cc4aa74e0a9381df94b177d4d
+    with: roman/vesta

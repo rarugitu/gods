@@ -1,0 +1,893 @@
+# Saturn. English draft, 2026-12-24.
+id: saturn
+pantheon: roman
+type: god
+name:
+  en: Saturn
+original:
+  text: Saturnus
+  lang: la
+otherNames:
+  - text: Sterculius
+    lang: la
+    cites:
+      - source: smith
+        passage: Sterculius
+        volume: smith-3
+        pages: [919]
+        quotes:
+          - text: "a surname of Saturnus, derived from"
+domains:
+  - domain: farming
+    cites:
+      - source: smith
+        passage: Saturnus
+        volume: smith-3
+        pages: [738, 739]
+        quotes:
+          - text: "to whom was ascribed the introduction of agriculture"
+            page: 738
+          - text: "Saturn and Ops were not only the protectors of agriculture"
+            page: 739
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:e3a11797a31bcb18
+  - domain: fertility
+    cites:
+      - source: smith
+        passage: Saturnus
+        volume: smith-3
+        pages: [739]
+        quotes:
+          - text: "Saturn and Ops were not only the protectors of agriculture, but all vegetation was under their care, as well as every thing which promoted their growth"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:9c43a01faad85082
+symbols:
+  - id: sickle
+    name:
+      en: sickle
+    cites:
+      - source: fasti
+        passage: 1.233–236
+        volume: fasti-1
+        pages: [55]
+        quotes:
+          - text: "In a ship the sickle-bearing god came to the Tuscan river after wandering over the world"
+          - text: "I remember how Saturn was received in this land"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:bf2507db532aba3e
+  - id: pruning-knife
+    name:
+      en: crooked pruning knife
+    cites:
+      - source: smith
+        passage: Saturnus
+        volume: smith-3
+        pages: [738]
+        quotes:
+          - text: "in his hand he held a crooked pruning knife"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:1f2260964931363d
+relatives:
+  - id: parent-heaven
+    kind: parent
+    name:
+      en: Heaven
+    cites:
+      - source: edition-notes
+        work: metamorphoses-2
+        passage: p. 490
+        volume: metamorphoses-2
+        pages: [500]
+        quotes:
+          - text: "Saturnus, son of Heaven and Earth"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:16797e02cdb59b70
+  - id: parent-earth
+    kind: parent
+    name:
+      en: Earth
+    cites:
+      - source: edition-notes
+        work: metamorphoses-2
+        passage: p. 490
+        volume: metamorphoses-2
+        pages: [500]
+        quotes:
+          - text: "Saturnus, son of Heaven and Earth"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:852be7e284f8537f
+  - id: sibling-ops
+    kind: sibling
+    name:
+      en: Ops
+    cites:
+      - source: metamorphoses
+        passage: 9.497–499
+        volume: metamorphoses-2
+        pages: [49]
+        quotes:
+          - text: "so Saturn married Ops, blood-kin of his"
+      - source: edition-notes
+        work: metamorphoses-2
+        passage: p. 490
+        volume: metamorphoses-2
+        pages: [500]
+        quotes:
+          - text: "Saturnus, son of Heaven and Earth"
+          - text: "his wife was Ops, his sister"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:50ad4572e5cbeb3f
+  - id: consort-ops
+    kind: consort
+    name:
+      en: Ops
+    cites:
+      - source: fasti
+        passage: 6.285–286
+        volume: fasti-1
+        pages: [357]
+        quotes:
+          - text: "Juno and Ceres were born of Ops by Saturn’s seed"
+      - source: metamorphoses
+        passage: 9.497–499
+        volume: metamorphoses-2
+        pages: [49]
+        quotes:
+          - text: "so Saturn married Ops, blood-kin of his"
+      - source: smith
+        passage: Saturnus
+        volume: smith-3
+        pages: [738]
+        quotes:
+          - text: "his wife was Ops, the representative of plenty"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:4a65398e3919967d
+  - id: child-jupiter
+    kind: child
+    name:
+      en: Jupiter
+    ref: jupiter
+    cites:
+      - source: aeneid
+        passage: 12.829–830
+        volume: aeneid-2
+        pages: [369]
+        quotes:
+          - text: "True sister of Jove art thou, and Saturn’s other child"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:bec77e607aca4a81
+  - id: child-juno
+    kind: child
+    name:
+      en: Juno
+    ref: juno
+    cites:
+      - source: aeneid
+        passage: 12.829–841
+        volume: aeneid-2
+        pages: [369]
+        quotes:
+          - text: "True sister of Jove art thou, and Saturn’s other child"
+          - text: "Juno"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:8fd30c0eded9198c
+  - id: child-vesta
+    kind: child
+    name:
+      en: Vesta
+    ref: vesta
+    cites:
+      - source: fasti
+        passage: 6.375–384
+        volume: fasti-1
+        pages: [363]
+        quotes:
+          - text: "Only do thou, Vesta, look to it"
+          - text: "the virgin daughter of Saturn assented to her brother’s command"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:8e04b39086661e62
+  - id: child-ceres
+    kind: child
+    name:
+      en: Ceres
+    ref: ceres
+    cites:
+      - source: fasti
+        passage: 6.285–286
+        volume: fasti-1
+        pages: [357]
+        quotes:
+          - text: "Juno and Ceres were born of Ops by Saturn’s seed"
+      - source: edition-notes
+        work: metamorphoses-2
+        passage: p. 490
+        volume: metamorphoses-2
+        pages: [500]
+        quotes:
+          - text: "Saturnus, son of Heaven and Earth"
+          - text: "also Juno, Ceres, and Vesta"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:7f7ddca718c6c46e
+  - id: child-neptune
+    kind: child
+    name:
+      en: Neptune
+    ref: neptune
+    cites:
+      - source: aeneid
+        passage: 5.779–799
+        volume: aeneid-1
+        pages: [525]
+        quotes:
+          - text: "distressed with cares, speaks thus to Neptune"
+          - text: "Then Saturn's son, lord of the deep sea, spake thus"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:c25fd61b53a6c1b1
+  - id: child-pluto
+    kind: child
+    name:
+      en: Pluto
+    cites:
+      - source: edition-notes
+        work: metamorphoses-2
+        passage: p. 490
+        volume: metamorphoses-2
+        pages: [500]
+        quotes:
+          - text: "Saturnus, son of Heaven and Earth"
+          - text: "he was dethroned by his three sons (Jupiter, Neptune, and Pluto"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:6195cc6ba86bb765
+  - id: child-chiron
+    kind: child
+    name:
+      en: Chiron
+    cites:
+      - source: metamorphoses
+        passage: "6.126"
+        volume: metamorphoses-1
+        pages: [317]
+        quotes:
+          - text: "how Saturn in a horse's shape begot the centaur, Chiron"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:ac193b597305916e
+  - id: child-picus
+    kind: child
+    name:
+      en: Picus
+    cites:
+      - source: aeneid
+        passage: 7.48–49
+        volume: aeneid-2
+        pages: [19]
+        quotes:
+          - text: "Faunus’ sire was Picus, and he boasts thee, O Saturn, as his father"
+      - source: metamorphoses
+        passage: 14.320–321
+        volume: metamorphoses-2
+        pages: [333]
+        quotes:
+          - text: "Picus, the son of Saturn, was once the king of the Ausonian country"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:669ce236a0f673dd
+  - id: counterpart-cronos
+    kind: counterpart
+    name:
+      en: Cronos
+    cites:
+      - source: smith
+        passage: Saturnus
+        volume: smith-3
+        pages: [738]
+        quotes:
+          - text: "the ancients themselves invariably identify Saturnus with the Greek Cronos"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:24f7e5cf81f2699e
+image: saturn-engraving-chicago
+summary:
+  - id: s1
+    text:
+      en: According to Smith's *Dictionary*, the Roman god Saturn protected farming and had all plants in his care.
+    cites:
+      - source: smith
+        passage: Saturnus
+        volume: smith-3
+        pages: [738, 739]
+        quotes:
+          - text: "all that the Greeks ascribe to their Demeter is ascribed by the Italians to Saturn"
+            page: 738
+          - text: "Saturn and Ops were not only the protectors of agriculture, but all vegetation was under their care"
+            page: 739
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:e657cec3be1e86f6
+  - id: s2
+    text:
+      en: His son [[jupiter|Jupiter]] drives him from the throne.
+    cites:
+      - source: aeneid
+        passage: 12.829–830
+        volume: aeneid-2
+        pages: [369]
+        quotes:
+          - text: "True sister of Jove art thou, and Saturn’s other child"
+      - source: fasti
+        passage: "3.796"
+        volume: fasti-1
+        pages: [207]
+        quotes:
+          - text: "Saturn had been dethroned by Jupiter"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:af74b696c0560223
+  - id: s3
+    text:
+      en: Saturn then comes to Latium, the land where Rome was built later, and rules there in a golden age.
+    cites:
+      - source: aeneid
+        passage: 8.319–325
+        volume: aeneid-2
+        pages: [95]
+        quotes:
+          - text: "came Saturn, fleeing from the weapons of Jove and exiled from his lost realm"
+          - text: "chose that the land be called Latium"
+          - text: "Under his reign were the golden ages men tell of"
+      - source: fasti
+        passage: 1.235–244
+        volume: fasti-1
+        pages: [55]
+        quotes:
+          - text: "I remember how Saturn was received in this land: he had been driven by Jupiter from the celestial realms"
+          - text: "Here, where now is Rome, green"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:5e9028e72cab71d7
+  - id: s4
+    text:
+      en: Smith writes that the ancients always took him to be the same god as the Greek Cronos, though the two have little in common.
+    cites:
+      - source: smith
+        passage: Saturnus
+        volume: smith-3
+        pages: [738]
+        quotes:
+          - text: "the ancients themselves invariably identify Saturnus with the Greek Cronos"
+          - text: "there is no resemblance whatever between the attributes of the two deities, except that both were regarded as the most ancient divinities in their respective countries"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:0ed4f590fc992aab
+    flags:
+      - note: "Smith's sentence goes on that there is no resemblance between the attributes of the two gods, except that both were held to be the most ancient; the half quoted here gives the reader the opposite idea. Recommended: Smith writes that the ancients always took him to be the same god as the Greek Cronos, though the two have little in common."
+        by: checker
+        date: 2026-12-24
+        status: resolved
+        answer: "The sentence is completed as recommended (standing rule of the owner, 2026-12-24)."
+myths:
+  - id: latium
+    title:
+      en: The king of Latium
+    claims:
+      - id: latium-1
+        text:
+          en: In Virgil's *Aeneid*, King Evander, who founded the citadel of Rome, tells the hero [[glossary:aeneas|Aeneas]] how Saturn fled from the weapons of [[jupiter|Jupiter]].
+        cites:
+          - source: aeneid
+            passage: 8.308–320
+            volume: aeneid-2
+            pages: [93, 95]
+            quotes:
+              - text: "Aeneas marvels as he turns his ready eyes all around"
+                page: 93
+              - text: "Then King Evander, founder of Rome’s citadel"
+                page: 93
+              - text: "came Saturn, fleeing from the weapons of Jove and exiled from his lost realm"
+                page: 95
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:b9bf2cd090148f97
+        flags:
+          - note: "Evander is not explained. Recommended: King Evander, who founded the citadel of Rome, tells the hero Aeneas ... (Aeneid 8.313, already cited)."
+            by: checker
+            date: 2026-12-24
+            status: resolved
+            answer: "Evander is explained as recommended (standing rule of the owner, 2026-12-24)."
+      - id: latium-2
+        text:
+          en: Saturn gathers the wild people who live scattered over the mountains and gives them laws.
+        cites:
+          - source: aeneid
+            passage: 8.319–322
+            volume: aeneid-2
+            pages: [95]
+            quotes:
+              - text: "came Saturn, fleeing from the weapons of Jove"
+              - text: "He gathered together the unruly race, scattered over mountain heights, and gave them laws"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:7a85c6760b2c46be
+      - id: latium-3
+        text:
+          en: He has the land called Latium, because he has found a safe hiding-place there.
+        cites:
+          - source: aeneid
+            passage: 8.319–323
+            volume: aeneid-2
+            pages: [95]
+            quotes:
+              - text: "came Saturn, fleeing from the weapons of Jove"
+              - text: "chose that the land be called Latium, since in these borders he had found a safe hiding-place"
+          - source: fasti
+            passage: 1.235–238
+            volume: fasti-1
+            pages: [55]
+            quotes:
+              - text: "I remember how Saturn was received in this land"
+              - text: "was called Latium from the hiding"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:38e6c6f05dd9cb7b
+      - id: latium-4
+        text:
+          en: Under him the nations live in perfect peace, and people call his reign a golden age.
+        cites:
+          - source: aeneid
+            passage: 8.319–325
+            volume: aeneid-2
+            pages: [95]
+            quotes:
+              - text: "came Saturn, fleeing from the weapons of Jove"
+              - text: "Under his reign were the golden ages men tell of : in such perfect peace he ruled the nations"
+                shown:
+                  en:
+                    text: "Under his reign were the golden ages men tell of: in such perfect peace he ruled the nations"
+          - source: eneida
+            passage: 8.330–336
+            volume: eneida
+            pages: [281, 282]
+            quotes:
+              - text: "Wygnaniec Saturn, nowy kształt ziemi tey nadał"
+                page: 281
+              - text: "Pod tym królem dla łudzi złote były wieki"
+                page: 282
+              - text: "Spokoynych pod skrzydłami oycowskiey opieki"
+                page: 282
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:5169316759a92a53
+      - id: latium-5
+        text:
+          en: Little by little a worse race follows, with a frenzy for war and a passion for gain.
+        cites:
+          - source: aeneid
+            passage: 8.324–327
+            volume: aeneid-2
+            pages: [95]
+            quotes:
+              - text: "till little by little there crept in a race of worse sort and duller hue, the frenzy of war, and the passion for gain"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:047e71427ba0bff5
+      - id: latium-6
+        text:
+          en: In Ovid's *Fasti*, the god [[janus|Janus]] recalls that Saturn came by ship, and that copper coins show a ship for that reason.
+        cites:
+          - source: fasti
+            passage: 1.229–240
+            volume: fasti-1
+            pages: [55]
+            quotes:
+              - text: "why is the figure of a ship stamped on one side of the copper coin"
+              - text: "In a ship the sickle-bearing god came to the Tuscan river"
+              - text: "I remember how Saturn was received in this land"
+              - text: "a pious posterity inscribed a ship on the copper"
+              - text: "money to commemorate the coming of the stranger god"
+          - source: fasti
+            passage: 1.245–248
+            volume: fasti-1
+            pages: [55]
+            quotes:
+              - text: "My castle was the hill which common folk call by my name"
+              - text: "Janiculum"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:179f8df63f83924e
+  - id: bull
+    title:
+      en: The bull and the kite
+    claims:
+      - id: bull-1
+        text:
+          en: Ovid tells how Saturn, angry at the loss of his throne, stirs up the [[glossary:titans|Titans]] to fight.
+        cites:
+          - source: fasti
+            passage: 3.796–798
+            volume: fasti-1
+            pages: [207]
+            quotes:
+              - text: "Saturn had been dethroned by Jupiter"
+              - text: "he stirred up the strong Titans to take arms and sought the help the Fates allowed him"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:87e8a24a8c8f523b
+      - id: bull-2
+        text:
+          en: An oracle says that whoever burns the entrails of a bull whose hinder part is a serpent can conquer the gods.
+        cites:
+          - source: fasti
+            passage: 3.799–804
+            volume: fasti-1
+            pages: [207]
+            quotes:
+              - text: "There was a bull born of its mother Earth, a wondrous monster, the hinder part whereof was a serpent"
+              - text: "There was an oracle that he who should burn the inwards of the bull in the flames would be able to conquer the eternal gods"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:5180bd60a7056f52
+      - id: bull-3
+        text:
+          en: The bull has been killed and its entrails are almost on the fire when Jupiter orders the birds to snatch them away.
+        cites:
+          - source: fasti
+            passage: 3.805–807
+            volume: fasti-1
+            pages: [207]
+            quotes:
+              - text: "sacrificed him with an axe made of adamant, and was just about to put the entrails on the fire"
+              - text: "commanded the birds to snatch them away"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:e7a5c1d5dc836093
+        flags:
+          - note: "The passage names the one who kills the bull: Briareus. The page of Zeus tells that he fights for Zeus, and Ovid does not explain why he stands against Jupiter here. Name him, or tell the deed without the name? Recommended: without the name, since an unexplained name would puzzle the reader."
+            by: drafter
+            date: 2026-12-24
+            status: resolved
+            answer: "Without the name (standing rule of the owner, 2026-12-24)."
+      - id: bull-4
+        text:
+          en: The kite brings them to him and is placed among the stars as a reward.
+        cites:
+          - source: fasti
+            passage: 3.807–808
+            volume: fasti-1
+            pages: [207]
+            quotes:
+              - text: "the kite brought them to him and was promoted to the stars for his services"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:b6aad921e86a6a12
+  - id: care
+    title:
+      en: Care and the name of man
+    claims:
+      - id: care-1
+        text:
+          en: Hyginus tells how {{la|Cura}}, whose name means "care", shapes a figure out of mud and Jupiter gives it breath.
+        cites:
+          - source: hyginus
+            work: fabulae
+            passage: "220 p. 130"
+            volume: hyginus
+            pages: [192]
+            quotes:
+              - text: "Cura cum quendam fluvium transiret, vidit cretosum lutum"
+              - text: "rogat eum Cura ut ei darei spiritum , quod facile ab love impetravit"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:556dac49ff1ec777
+        flags:
+          - note: 'Care comes without a word on who that is, and in English it reads like a misprint. Recommended: Hyginus tells how {{la|Cura}}, whose name means "care", shapes a figure out of mud and Jupiter gives it breath. The next sentences can then keep Care.'
+            by: checker
+            date: 2026-12-24
+            status: resolved
+            answer: "Cura is named and explained as recommended (standing rule of the owner, 2026-12-24)."
+      - id: care-2
+        text:
+          en: Then Care, Jupiter and the Earth quarrel over whose name it should bear, and they make Saturn their judge.
+        cites:
+          - source: hyginus
+            work: fabulae
+            passage: "220 p. 130"
+            volume: hyginus
+            pages: [192]
+            quotes:
+              - text: "dum de nomine Cura et lovis disceptarent, surrexit et Tellus suumque nomen ei imponi debere dicebat"
+              - text: "sumpserunt Satumum iudicem"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:26c67951ecb8471c
+      - id: care-3
+        text:
+          en: Saturn decides that Care shall own it as long as it lives.
+        cites:
+          - source: hyginus
+            work: fabulae
+            passage: "220 p. 130"
+            volume: hyginus
+            pages: [192]
+            quotes:
+              - text: "sumpserunt Satumum iudicem"
+              - text: "quamdiu vixerit, cura eum possideat"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:ebc1b0dbc811b050
+      - id: care-4
+        text:
+          en: Its name shall be {{la|homo}}, "man", because it seems to be made of {{la|humus}}, "earth".
+        cites:
+          - source: hyginus
+            work: fabulae
+            passage: "220 p. 130"
+            volume: hyginus
+            pages: [192]
+            quotes:
+              - text: "sumpserunt Satumum iudicem"
+              - text: "homo vocetur quoniam ex humo videtur esse factus"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:f673268a451847e1
+  - id: shared
+    title:
+      en: Shared myths
+    claims:
+      - id: shared-1
+        text:
+          en: Ovid tells how Saturn swallows his newborn children, and a stone in place of Jupiter; it is told on the page of [[greek/zeus|Zeus]].
+        cites:
+          - source: fasti
+            passage: 4.197–206
+            volume: fasti-1
+            pages: [229, 231]
+            quotes:
+              - text: "Saturn was given this oracle"
+                page: 229
+              - text: "the god devoured his offspring as fast as they were born"
+                page: 229
+              - text: "Then Jove"
+                page: 229
+              - text: "was born."
+                page: 231
+              - text: "A stone concealed in a garment went down his heavenly throat"
+                page: 231
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:6fb47968428c1cea
+variants:
+  - id: v-rhea
+    of: consort-ops
+    title:
+      en: Rhea as the mother of his children
+    claims:
+      - id: v-rhea-1
+        text:
+          en: In one passage of the *Fasti*, Ovid makes Ops the mother of Saturn's daughters; in another, Rhea bears the children he swallows.
+        cites:
+          - source: fasti
+            passage: 4.197–202
+            volume: fasti-1
+            pages: [229]
+            quotes:
+              - text: "Saturn was given this oracle"
+              - text: "the god devoured his offspring as fast as they were born"
+              - text: "Many a time did Rhea grumble, to be so often big with child, yet never be a mother"
+          - source: fasti
+            passage: 6.285–286
+            volume: fasti-1
+            pages: [357]
+            quotes:
+              - text: "Juno and Ceres were born of Ops by Saturn’s seed"
+              - text: "third daughter was Vesta"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:b05b1eaaafb9582f
+  - id: v-land-of-death
+    of: s3
+    title:
+      en: Banished to the land of death
+    claims:
+      - id: v-land-of-death-1
+        text:
+          en: In Ovid's *Metamorphoses*, Saturn is banished to the dark land of death, and Jupiter rules the world.
+        cites:
+          - source: metamorphoses
+            passage: 1.113–114
+            volume: metamorphoses-1
+            pages: [31]
+            quotes:
+              - text: "After Saturn had been banished to the dark land of death, and the world was under the sway of Jove"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:dd7f65c60c43999e
+  - id: v-saturnalia
+    of: festivals-1
+    title:
+      en: The Saturnalia founded in 497 BC
+    claims:
+      - id: v-saturnalia-1
+        text:
+          en: The article on Augurinus in Smith's *Dictionary* says that the Saturnalia were founded in 497 BC, when Saturn's temple was dedicated.
+        cites:
+          - source: smith
+            passage: Augurinus
+            volume: smith-1
+            pages: [437]
+            quotes:
+              - text: "497, in which year the temple of Saturn was dedicated and the Saturnalia instituted"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:44bed85a857f95aa
+        flags:
+          - note: 'A variant is read by itself, and "another article" and "his temple" point to nothing there. Recommended: The article on Augurinus in Smith''s *Dictionary* says that the Saturnalia were founded in 497 BC, when Saturn''s temple was dedicated.'
+            by: checker
+            date: 2026-12-24
+            status: resolved
+            answer: "The sentence is replaced as recommended (standing rule of the owner, 2026-12-24)."
+sections:
+  - kind: worship
+    claims:
+      - id: worship-1
+        text:
+          en: Smith writes that Saturn's temple in Rome stood at the foot of the Capitoline hill and held the public treasury.
+        cites:
+          - source: smith
+            passage: Saturnus
+            volume: smith-3
+            pages: [738, 739]
+            quotes:
+              - text: "formed a settlement on the Capitoline hill"
+                page: 738
+              - text: "At the foot of that hill, on the road leading up the Capitol, there stood in aftertimes the temple of Saturn"
+                page: 738
+              - text: "the temple itself contained the public treasury"
+                page: 739
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:e626915512dea9e2
+      - id: worship-2
+        text:
+          en: According to Smith, his statue was hollow and filled with oil, and it held a crooked pruning knife.
+        cites:
+          - source: smith
+            passage: Saturnus
+            volume: smith-3
+            pages: [738]
+            quotes:
+              - text: "The statue of Saturnus was hollow and filled with oil"
+              - text: "in his hand he held a crooked pruning knife"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:dc23730d0bf4a1a0
+        flags:
+          - note: "This sentence and worship-3 rest on Smith alone and do not name him (guide, section 5, rule 3). Recommended: According to Smith, his statue was hollow ...; and: Smith adds that he shared temples and festivals with his wife Ops ..."
+            by: checker
+            date: 2026-12-24
+            status: resolved
+            answer: "Both sentences name Smith as recommended (standing rule of the owner, 2026-12-24)."
+      - id: worship-3
+        text:
+          en: Smith adds that he shared temples and festivals with his wife Ops, the goddess of plenty.
+        cites:
+          - source: smith
+            passage: Ops
+            volume: smith-3
+            pages: [51]
+            quotes:
+              - text: "OPS, a female Roman divinity of plenty and fertility"
+              - text: "her husband Saturnus, for she had both temples and festivals in common with him"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:6ef81df8d963292f
+  - kind: festivals
+    claims:
+      - id: festivals-2
+        text:
+          en: According to Smith's *Dictionary*, the Saturnalia were the Roman festival of Saturn, when friends usually sent one another small presents.
+        cites:
+          - source: smith
+            passage: Saturnus
+            volume: smith-3
+            pages: [738]
+            quotes:
+              - text: "the festival solemnized by the Romans in honour of Saturn, see Diet, of Antiq. s. v. Salurnalia"
+          - source: smith
+            passage: Martialis
+            volume: smith-2
+            pages: [979]
+            quotes:
+              - text: "a vast variety of small objects, chiefly articles of food or clothing, such as were usually sent as presents among friends during the Saturnalia"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:d2f03eaef5885f15
+      - id: festivals-1
+        text:
+          en: Smith reports a legend that the Saturnalia go back to King Tullus Hostilius, who vowed a yearly festival to Saturn and Ops in a war.
+        cites:
+          - source: smith
+            passage: Hostilius
+            volume: smith-2
+            pages: [544]
+            quotes:
+              - text: "third king of Rome"
+              - text: "According to the legends, his history ran as follows"
+              - text: "he turned himself to war with the Sabines"
+              - text: "festival to Saturn and Ops"
+              - text: "its records were the feasts Saturnalia and Opalia"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:b452edc30adbb63b
+flags:
+  - note: "The Saturnalia are named but never explained, and a reader will look for them here. Recommended: open the festivals with a sentence that says what they were, from Smith, Martialis (smith-2, scan page 979): According to Smith's *Dictionary*, friends sent one another small presents during the Saturnalia, the festival of Saturn. (Smith, Saturnus, has the festival in his honour.)"
+    by: checker
+    date: 2026-12-24
+    status: resolved
+    answer: "Added as festivals-2, which opens the festivals (standing rule of the owner, 2026-12-24)."
+checked:
+  en:
+    date: 2026-12-24
+    fingerprint: sha256:e7a730b62ae32392db6432df7d68bed6874ec9abab58ca4c582d6464b55e2919
+approvals:
+  en:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:e7a730b62ae32392db6432df7d68bed6874ec9abab58ca4c582d6464b55e2919

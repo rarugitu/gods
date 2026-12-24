@@ -1,0 +1,719 @@
+# Janus. English draft, 2026-12-24.
+id: janus
+pantheon: roman
+type: god
+name:
+  en: Janus
+original:
+  text: Ianus
+  lang: la
+otherNames:
+  - text: Patulcius
+    lang: la
+    cites:
+      - source: fasti
+        passage: 1.127–132
+        volume: fasti-1
+        pages: [47, 49]
+        quotes:
+          - text: "Hence Janus is my name"
+            page: 47
+          - text: "on his sacrificial lips I’m now Patulcius and now Clusius called"
+            page: 49
+  - text: Clusius
+    lang: la
+    cites:
+      - source: fasti
+        passage: 1.127–132
+        volume: fasti-1
+        pages: [47, 49]
+        quotes:
+          - text: "Hence Janus is my name"
+            page: 47
+          - text: "on his sacrificial lips I’m now Patulcius and now Clusius called"
+            page: 49
+domains:
+  - domain: beginnings
+    cites:
+      - source: fasti
+        passage: 1.65–66
+        volume: fasti-1
+        pages: [45]
+        quotes:
+          - text: "Janus, opener of the softly gliding year"
+      - source: smith
+        passage: Janus
+        volume: smith-2
+        pages: [565]
+        quotes:
+          - text: "Janus was the god of the beginning of everything"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:0d925ca8ae7ac317
+  - domain: doorways
+    cites:
+      - source: fasti
+        passage: 1.171–174
+        volume: fasti-1
+        pages: [51]
+        quotes:
+          - text: "Why, Janus, while I propitiate other divinities"
+          - text: "through me, who guard the thresholds"
+      - source: smith
+        passage: Janus
+        volume: smith-2
+        pages: [565]
+        quotes:
+          - text: "Janus was regarded as the god of all entrances and gates"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:4566d1567cea21e3
+symbols:
+  - id: key
+    name:
+      en: key
+    cites:
+      - source: fasti
+        passage: 1.95–100
+        volume: fasti-1
+        pages: [47]
+        quotes:
+          - text: "sacred Janus, in his two-headed shape"
+          - text: "He, holding in his right hand his staff and in his left the key"
+      - source: smith
+        passage: Janus
+        volume: smith-2
+        pages: [565]
+        quotes:
+          - text: "In some representations he held in his right hand a staff or sceptre, and in his left a key"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:9da871a1953ffc43
+  - id: staff
+    name:
+      en: staff
+    cites:
+      - source: fasti
+        passage: 1.95–100
+        volume: fasti-1
+        pages: [47]
+        quotes:
+          - text: "sacred Janus, in his two-headed shape"
+          - text: "He, holding in his right hand his staff and in his left the key"
+      - source: smith
+        passage: Janus
+        volume: smith-2
+        pages: [565]
+        quotes:
+          - text: "In some representations he held in his right hand a staff or sceptre, and in his left a key"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:cc6a6d9f65c646bf
+relatives:
+  - id: consort-venilia
+    kind: consort
+    name:
+      en: Venilia
+    cites:
+      - source: metamorphoses
+        passage: 14.332–334
+        volume: metamorphoses-2
+        pages: [333]
+        quotes:
+          - text: "whom once on the Palatine Venilia is said to have borne to two-headed Janus"
+      - source: edition-notes
+        work: metamorphoses-2
+        passage: p. 499
+        volume: metamorphoses-2
+        pages: [509]
+        quotes:
+          - text: "VENILIA, wife of Janus, mother of Canens"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:fc158e6ec186e5f0
+  - id: child-canens
+    kind: child
+    name:
+      en: Canens
+    cites:
+      - source: edition-notes
+        work: metamorphoses-2
+        passage: p. 444
+        volume: metamorphoses-2
+        pages: [454]
+        quotes:
+          - text: "Canens, daughter of Janus and Venilia, and wife of Picus"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:05c499026f736eba
+image: janus-denarius-chicago
+summary:
+  - id: s1
+    text:
+      en: Janus is the two-headed Roman god of beginnings, doors and gates.
+    cites:
+      - source: fasti
+        passage: 1.65–66
+        volume: fasti-1
+        pages: [45]
+        quotes:
+          - text: "Janus, opener of the softly gliding year"
+      - source: fasti
+        passage: 1.95–96
+        volume: fasti-1
+        pages: [47]
+        quotes:
+          - text: "sacred Janus, in his two-headed shape"
+      - source: smith
+        passage: Janus
+        volume: smith-2
+        pages: [565]
+        quotes:
+          - text: "Janus was regarded as the god of all entrances and gates"
+          - text: "Janus was the god of the beginning of everything"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:9d51c13b2ff9f3d3
+  - id: s2
+    text:
+      en: Ovid says that Greece has no god like him.
+    cites:
+      - source: fasti
+        passage: 1.89–90
+        volume: fasti-1
+        pages: [45]
+        quotes:
+          - text: "But what god am I to say thou art, Janus of double shape ? for Greece hath no divinity like thee."
+            shown:
+              en:
+                text: But what god am I to say thou art, Janus of double shape? for Greece hath no divinity like thee.
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:d1efea74f135c116
+  - id: s3
+    text:
+      en: According to Smith's *Dictionary*, his name was spoken in prayers even before that of [[jupiter|Jupiter]].
+    cites:
+      - source: smith
+        passage: Janus
+        volume: smith-2
+        pages: [565]
+        quotes:
+          - text: "in all prayers their names were mentioned first"
+          - text: "the name of Janus being pronounced even before that of Jupiter"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:fa18d9a12835c46f
+  - id: s4
+    text:
+      en: In Ovid's *Fasti*, Janus says that he was once a king and had his castle on a hill named after him, the Janiculum.
+    cites:
+      - source: fasti
+        passage: 1.245–248
+        volume: fasti-1
+        pages: [55]
+        quotes:
+          - text: "My castle was the hill which common folk call by my name"
+          - text: "I reigned in days when earth could bear with gods"
+      - source: fasti
+        passage: 1.257–258
+        volume: fasti-1
+        pages: [55]
+        quotes:
+          - text: "Since there are so many archways, why dost thou stand thus consecrated in one alone"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:ce164169c158f0bf
+myths:
+  - id: two-faces
+    title:
+      en: The god with two faces
+    claims:
+      - id: faces-1
+        text:
+          en: In the *Fasti*, Janus appears to the poet Ovid with a staff and a key in his hands.
+        cites:
+          - source: fasti
+            passage: 1.93–102
+            volume: fasti-1
+            pages: [45, 47]
+            quotes:
+              - text: "While thus I mused, the tablets in my hand"
+                page: 45
+              - text: "sacred Janus, in his two-headed shape, offered his double visage to my wondering eyes"
+                page: 47
+              - text: "He, holding in his right hand his staff and in his left the key"
+                page: 47
+              - text: "laborious singer of the days"
+                page: 47
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:3e60ce3dda62b218
+      - id: faces-2
+        text:
+          en: The god says that the ancients called him Chaos, for he is a being of old.
+        cites:
+          - source: fasti
+            passage: 1.95–104
+            volume: fasti-1
+            pages: [47]
+            quotes:
+              - text: "sacred Janus, in his two-headed shape"
+              - text: "The ancients called me Chaos, for a being from of old am I"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:d3626b9cdd2d8ee4
+      - id: faces-3
+        text:
+          en: When air, fire, water and earth parted, he says, he turned from a shapeless ball into a god.
+        cites:
+          - source: fasti
+            passage: 1.95–112
+            volume: fasti-1
+            pages: [47]
+            quotes:
+              - text: "sacred Janus, in his two-headed shape"
+              - text: "Yon lucid air and the three other bodies, fire, water, earth, were huddled all in one"
+              - text: "the mass parted, dissolved, and went in diverse ways to seek new homes"
+              - text: "’Twas then that I, till that time a mere ball, a shapeless lump, assumed the face and members of a god"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:435df3b04f8eefb5
+      - id: faces-4
+        text:
+          en: As a small trace of that time, his front and back still look the same.
+        cites:
+          - source: fasti
+            passage: 1.95–114
+            volume: fasti-1
+            pages: [47]
+            quotes:
+              - text: "sacred Janus, in his two-headed shape"
+              - text: "And even now, small index of my erst chaotic state, my front and back look just the same"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:aeaf6fe1040f5e8a
+      - id: faces-5
+        text:
+          en: "Janus gives another reason too: as the porter of heaven he sees east and west at once, without turning his neck."
+        cites:
+          - source: fasti
+            passage: 1.115–144
+            volume: fasti-1
+            pages: [47, 49]
+            quotes:
+              - text: "Now hear the other reason for the shape you ask about"
+                page: 47
+              - text: "Hence Janus is my name"
+                page: 47
+              - text: "so I, the porter of the heavenly court, behold at once both East and West"
+                page: 49
+              - text: "lest I should lose time by twisting my neck, I am free to look both ways without budging"
+                page: 49
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:56f129cde48fe7d9
+  - id: gate
+    title:
+      en: The gate and the Sabines
+    claims:
+      - id: gate-1
+        text:
+          en: In the *Fasti*, Janus tells how a bribed keeper leads the Sabines, Rome's enemies, up to the citadel.
+        cites:
+          - source: fasti
+            passage: 1.259–265
+            volume: fasti-1
+            pages: [55, 57]
+            quotes:
+              - text: "he straightway told the warlike deeds of Oebalian Tatius, and how the traitress keeper"
+                page: 55
+              - text: "bribed by armlets, led the silent Sabines the way to the summit of the citadel"
+                page: 57
+              - text: "And now the foe had reached the gate"
+                page: 57
+          - source: fasti
+            passage: 1.287–288
+            volume: fasti-1
+            pages: [57]
+            quotes:
+              - text: "O Janus, let the peace and the ministers of peace endure for aye"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:b1a1060745de296d
+      - id: gate-2
+        text:
+          en: They reach a gate whose bars [[juno|Juno]], the daughter of [[saturn|Saturn]], has removed.
+        cites:
+          - source: fasti
+            passage: 1.265–266
+            volume: fasti-1
+            pages: [57]
+            quotes:
+              - text: "the foe had reached the gate from which Saturn’s envious daughter had removed"
+              - text: "the opposing bars"
+          - source: metamorphoses
+            passage: 14.775–782
+            volume: metamorphoses-2
+            pages: [365, 367]
+            quotes:
+              - text: "Tatius and the Sabine fathers wage their war"
+                page: 365
+              - text: "But Saturnian Juno herself unfastened one of these, opening the gate on noiseless hinges"
+                page: 367
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:8995f7b01a39dc3e
+      - id: gate-3
+        text:
+          en: Janus is afraid to fight so great a goddess and uses a trick instead.
+        cites:
+          - source: fasti
+            passage: 1.265–268
+            volume: fasti-1
+            pages: [57]
+            quotes:
+              - text: "Saturn’s envious daughter"
+              - text: "Fearing to engage in fight with so redoubtable a deity, I slyly had recourse to a device of my own craft"
+          - source: fasti
+            passage: 1.287–288
+            volume: fasti-1
+            pages: [57]
+            quotes:
+              - text: "O Janus, let the peace and the ministers of peace endure for aye"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:b2469b773670cf29
+      - id: gate-4
+        text:
+          en: He puts sulphur into the springs and opens them, and the boiling water bars the way.
+        cites:
+          - source: fasti
+            passage: 1.269–272
+            volume: fasti-1
+            pages: [57]
+            quotes:
+              - text: "I opened the fountains’ mouths and spouted out a sudden gush of water"
+              - text: "I threw sulphur into the water channels, that the boiling"
+              - text: "liquid might bar the way against Tatius"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:d7738b17996ab431
+      - id: gate-5
+        text:
+          en: The Sabines are driven back, and Janus is given an altar with a little shrine.
+        cites:
+          - source: fasti
+            passage: 1.273–276
+            volume: fasti-1
+            pages: [57]
+            quotes:
+              - text: "the Sabines repulsed"
+              - text: "An altar was set up for me, joined to a little shrine"
+          - source: fasti
+            passage: 1.287–288
+            volume: fasti-1
+            pages: [57]
+            quotes:
+              - text: "O Janus, let the peace and the ministers of peace endure for aye"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:aac125a34619d59c
+  - id: carna
+    title:
+      en: Janus and Carna
+    claims:
+      - id: carna-1
+        text:
+          en: Ovid tells how Carna, the goddess of the hinge, got her power.
+        cites:
+          - source: fasti
+            passage: 6.101–104
+            volume: fasti-1
+            pages: [345]
+            quotes:
+              - text: "The first day is given to thee, Carna. She is the goddess of the hinge"
+              - text: "Time has dimmed the tradition which sets forth how she acquired the powers she owns, but you shall learn it from my song"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:8cab93e4ec67ba28
+      - id: carna-2
+        text:
+          en: She was born a nymph named Crane, who sends her suitors ahead to a cave and then hides from them.
+        cites:
+          - source: fasti
+            passage: 6.105–118
+            volume: fasti-1
+            pages: [345]
+            quotes:
+              - text: "There a nymph was born (men of old named her Crane), often wooed in vain by many suitors"
+              - text: "if thou wilt lead to a more retired cave, I’ll follow"
+              - text: "she no sooner reached the bushes than she halted, and hid herself"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:e60ebfa0bff97a41
+      - id: carna-3
+        text:
+          en: She tries this with Janus too, but he sees what goes on behind his back.
+        cites:
+          - source: fasti
+            passage: 6.119–124
+            volume: fasti-1
+            pages: [345, 347]
+            quotes:
+              - text: "Janus had seen her, and the sight had roused his passion"
+                page: 345
+              - text: "The nymph as usual bade him seek a more sequestered cave"
+                page: 345
+              - text: "Janus sees what goes on behind his back"
+                page: 347
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:0bcf3c9d70ff0713
+      - id: carna-4
+        text:
+          en: He catches her under a rock and rapes her.
+        cites:
+          - source: fasti
+            passage: 6.123–128
+            volume: fasti-1
+            pages: [347]
+            quotes:
+              - text: "Janus sees what goes on behind his back"
+              - text: "he caught thee in his embrace as thou didst lurk beneath a rock, and having"
+              - text: "worked his will he said"
+              - text: "the price of thy lost maidenhood"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:9d4464fad63f5d5c
+        flags:
+          - note: "Does “rapes” say more than the passage? Ovid has “occupat amplexu speque potitus ait”, Frazer “having worked his will”. Crane runs from Janus and hides, and he seizes her where she hides. Smith softens it (Cardea). Recommended: keep the plain word, once and without detail (guide, sensitive acts)."
+            by: drafter
+            date: 2026-12-24
+            status: resolved
+            answer: "Keep “rapes”: she hides from him and he takes her against her will (standing rule of the owner, 2026-12-24)."
+      - id: carna-5
+        text:
+          en: In return he gives her power over hinges, and he adds a white thorn that keeps harm from doors.
+        cites:
+          - source: fasti
+            passage: 6.127–130
+            volume: fasti-1
+            pages: [347]
+            quotes:
+              - text: "In return for our dalliance be"
+              - text: "thine the control of hinges; take that for the price of thy"
+              - text: "he gave her a thorn"
+              - text: "white it was"
+              - text: "wherewith she could repel all doleful harm from doors"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:f6e49e25f798e578
+variants:
+  - id: v-nymphs
+    of: gate-4
+    title:
+      en: The nymphs who heat the spring
+    claims:
+      - id: v-nymphs-1
+        text:
+          en: In Ovid's *Metamorphoses*, not Janus but water-nymphs heat the spring that stops the Sabines, because [[venus|Venus]] asks them to.
+        cites:
+          - source: metamorphoses
+            passage: 14.783–799
+            volume: metamorphoses-2
+            pages: [367]
+            quotes:
+              - text: "Venus asked aid of these, nor did the nymphs refuse the goddess her just request"
+              - text: "Now they placed yellow sulphur beneath their living spring and heated the hollow veins with burning pitch"
+              - text: "to the hardy Sabines, was made impassable by the new fountain"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:dc32480f80711718
+sections:
+  - kind: worship
+    claims:
+      - id: worship-1
+        text:
+          en: Livy writes that King Numa built the temple of Janus in Rome as a sign of peace and war.
+        cites:
+          - source: livy
+            work: history
+            passage: 1.19.1–3
+            volume: livy-1
+            pages: [107]
+            quotes:
+              - text: "he had thus obtained the kingship"
+              - text: "to give the new City, founded by force of arms, a new foundation in law"
+              - text: "built the temple of Janus at the bottom of the Argiletum, as an index of peace and war"
+              - text: "Twice since Numa's reign has it been closed"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:d5adb5ce26b4a8a7
+      - id: worship-2
+        text:
+          en: When it was open, the nation was at war; when it was closed, all the peoples around were at peace.
+        cites:
+          - source: livy
+            work: history
+            passage: "1.19.2"
+            volume: livy-1
+            pages: [107]
+            quotes:
+              - text: "built the temple of Janus"
+              - text: "when open it might signify that the nation was in arms, when closed that all the peoples round about were pacified"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:f923d2e6aa831586
+      - id: worship-4
+        text:
+          en: In the *Fasti*, Janus says that his gate stands open in war so that the people who have gone out can return.
+        cites:
+          - source: fasti
+            passage: 1.277–281
+            volume: fasti-1
+            pages: [57]
+            quotes:
+              - text: "open thy gates when men take arms"
+              - text: "stands open wide, that when the people hath gone forth to war, the road for their return may be open too"
+          - source: fasti
+            passage: 1.287–288
+            volume: fasti-1
+            pages: [57]
+            quotes:
+              - text: "O Janus, let the peace and the ministers of peace endure for aye"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:8f1ad45f0b2835c7
+      - id: worship-3
+        text:
+          en: "In the *Fasti*, Janus explains why he is offered incense and wine before the other gods: through him people reach them."
+        cites:
+          - source: fasti
+            passage: 1.171–174
+            volume: fasti-1
+            pages: [51]
+            quotes:
+              - text: "Why, Janus, while I propitiate other divinities, do I bring incense and wine first of all to thee"
+              - text: "through me, who guard the thresholds, you may have access to whatever gods you please"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:000635fe28ff1b75
+  - kind: festivals
+    claims:
+      - id: festivals-1
+        text:
+          en: According to Smith's *Dictionary*, New Year's Day was his principal festival.
+        cites:
+          - source: smith
+            passage: Janus
+            volume: smith-2
+            pages: [565]
+            quotes:
+              - text: "which was the principal festival of the god"
+              - text: "every thing was ominous for the occurrences of the whole year"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:e2a997b370e2c952
+      - id: festivals-2
+        text:
+          en: Ovid writes that people spoke glad words and exchanged good wishes on that day.
+        cites:
+          - source: fasti
+            passage: 1.171–176
+            volume: fasti-1
+            pages: [51]
+            quotes:
+              - text: "Why, Janus, while I propitiate other divinities"
+              - text: "why are glad words spoken on thy Calends"
+              - text: "why do we give and receive good wishes"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:08cd865a38a0aca4
+      - id: festivals-4
+        text:
+          en: Janus tells him that the gifts of dates, figs and honey are meant to make the whole year sweet.
+        cites:
+          - source: fasti
+            passage: 1.183–188
+            volume: fasti-1
+            pages: [51]
+            quotes:
+              - text: "So Janus ended"
+              - text: "What mean the gifts of dates and wrinkled figs"
+              - text: "honey glistering in snow-white jar"
+              - text: "It is for the sake of the omen"
+              - text: "that the whole course of the year may be sweet, like its beginning"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:fad174134bd26c1f
+      - id: festivals-3
+        text:
+          en: Ovid explains that January, the month of Janus, came first because the door, {{la|janua}}, comes first.
+        cites:
+          - source: fasti
+            passage: 2.47–51
+            volume: fasti-1
+            pages: [93]
+            quotes:
+              - text: "the month that follows January"
+              - text: "For the month of Janus came first because the door"
+              - text: "comes first"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:062ff9430809b318
+        flags:
+          - note: "A reader may not know which month is meant. Recommended: name it: Ovid explains that January, the month of Janus, came first because the door, {{la|janua}}, comes first. (The page of the passage has the word January.)"
+            by: checker
+            date: 2026-12-24
+            status: resolved
+            answer: "January is named (standing rule of the owner, 2026-12-24)."
+flags:
+  - note: "Length. Guide, section 4.2: worship and festivals together have two to six sentences. Here there are eight. Is that acceptable?"
+    by: checker
+    date: 2026-12-24
+    status: resolved
+    answer: "It may stand: the session asked the Checker to judge it; each sentence says something of its own, and the page has 458 words (standing rule of the owner, 2026-12-24)."
+checked:
+  en:
+    date: 2026-12-24
+    fingerprint: sha256:115767cfd66af4550e2cd46314c82bfa528fbe4675f828a93d8486f108ffa1cc
+approvals:
+  en:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:115767cfd66af4550e2cd46314c82bfa528fbe4675f828a93d8486f108ffa1cc
