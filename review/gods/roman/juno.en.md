@@ -88,7 +88,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 169.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Juno<br>source `smith` · rank 21 · group B · volume `smith-2` · [scan page 673](https://archive.org/details/dictionaryofgree02smituoft/page/n672/mode/1up) (printed 659)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Juno<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 673](https://archive.org/details/dictionaryofgree02smituoft/page/n672/mode/1up) (printed 659)
 
   > Women in childbed invoked Juno Lucina to help them
 
@@ -206,7 +206,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 357.
 
-- *Metamorphoses (Miller), vol. 2*, p. 490<br>source `edition-notes` · rank 20 · group B · volume `metamorphoses-2` · [scan page 500](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n499/mode/1up) (printed 490)
+- *Metamorphoses (Miller), vol. 2*, p. 490<br>source `edition-notes` · rank 19 · group B · volume `metamorphoses-2` · [scan page 500](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n499/mode/1up) (printed 490)
 
   > his wife was Ops, his sister
 
@@ -254,7 +254,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 <strong>Siblings: Pluto</strong>
 
-- *Metamorphoses (Miller), vol. 2*, p. 490<br>source `edition-notes` · rank 20 · group B · volume `metamorphoses-2` · [scan page 500](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n499/mode/1up) (printed 490)
+- *Metamorphoses (Miller), vol. 2*, p. 490<br>source `edition-notes` · rank 19 · group B · volume `metamorphoses-2` · [scan page 500](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n499/mode/1up) (printed 490)
 
   > he was dethroned by his three sons (Jupiter, Neptune, and Pluto
 
@@ -284,7 +284,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 357.
 
-- *Metamorphoses (Miller), vol. 2*, p. 490<br>source `edition-notes` · rank 20 · group B · volume `metamorphoses-2` · [scan page 500](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n499/mode/1up) (printed 490)
+- *Metamorphoses (Miller), vol. 2*, p. 490<br>source `edition-notes` · rank 19 · group B · volume `metamorphoses-2` · [scan page 500](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n499/mode/1up) (printed 490)
 
   > also Juno, Ceres, and Vesta
 
@@ -306,7 +306,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 357.
 
-- *Metamorphoses (Miller), vol. 2*, p. 490<br>source `edition-notes` · rank 20 · group B · volume `metamorphoses-2` · [scan page 500](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n499/mode/1up) (printed 490)
+- *Metamorphoses (Miller), vol. 2*, p. 490<br>source `edition-notes` · rank 19 · group B · volume `metamorphoses-2` · [scan page 500](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n499/mode/1up) (printed 490)
 
   > also Juno, Ceres, and Vesta
 
@@ -374,7 +374,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 <strong>Counterparts: Hera<sup>→ greek/hera</sup></strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Juno<br>source `smith` · rank 21 · group B · volume `smith-2` · [scan page 672](https://archive.org/details/dictionaryofgree02smituoft/page/n671/mode/1up) (printed 658)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Juno<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 672](https://archive.org/details/dictionaryofgree02smituoft/page/n671/mode/1up) (printed 658)
 
   > The Romans identified at an early time their Juno with Hera
 
@@ -428,7 +428,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 <strong>According to Smith's <em>Dictionary</em>, she accompanied every woman from birth to the end of her life.</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Juno<br>source `smith` · rank 21 · group B · volume `smith-2` · [scan page 672](https://archive.org/details/dictionaryofgree02smituoft/page/n671/mode/1up) (printed 658)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Juno<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 672](https://archive.org/details/dictionaryofgree02smituoft/page/n671/mode/1up) (printed 658)
 
   > main feature of her character is
 
@@ -500,7 +500,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 269.
 
-- *Metamorphoses (Miller), vol. 2*, p. 465<br>source `edition-notes` · rank 20 · group B · volume `metamorphoses-2` · [scan page 475](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n474/mode/1up) (printed 465)
+- *Metamorphoses (Miller), vol. 2*, p. 465<br>source `edition-notes` · rank 19 · group B · volume `metamorphoses-2` · [scan page 475](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n474/mode/1up) (printed 465)
 
   > Latium, a country in Central Italy
 
@@ -940,13 +940,13 @@ This sheet is the record of the check of the **English** text: every statement w
 
 Differs from [`flower-5`](#st-flower-5) (Myth: The flower that gave her Mars): Juno conceives, goes to Thrace, and <ins>Mars</ins><sup>→ roman/mars</sup> is born.
 
-Main version: rank 10 (`fasti`). This variant: rank 20 (`edition-notes`). ✅ The main version has the higher-ranked source.
+Main version: rank 10 (`fasti`). This variant: rank 19 (`edition-notes`). ✅ The main version has the higher-ranked source.
 
 #### <a id="st-v-mars-1"></a>`v-mars-1`
 
 <strong>The index of Miller's edition of the <em>Metamorphoses</em> names Mars as a son of Jupiter and Juno.</strong>
 
-- *Metamorphoses (Miller), vol. 2*, p. 464<br>source `edition-notes` · rank 20 · group B · volume `metamorphoses-2` · [scan page 474](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n473/mode/1up) (printed 464)
+- *Metamorphoses (Miller), vol. 2*, p. 464<br>source `edition-notes` · rank 19 · group B · volume `metamorphoses-2` · [scan page 474](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n473/mode/1up) (printed 464)
 
   > luppiter, the son of Saturn and Rhea (see Saturnius)
 
@@ -1016,7 +1016,7 @@ Main version: rank 10 (`fasti`). This variant: rank 10 (`fasti`). Both rest on t
 
 <strong>According to Smith's <em>Dictionary</em>, women in childbirth called on her as Juno Lucina.</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Juno<br>source `smith` · rank 21 · group B · volume `smith-2` · [scan page 673](https://archive.org/details/dictionaryofgree02smituoft/page/n672/mode/1up) (printed 659)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Juno<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 673](https://archive.org/details/dictionaryofgree02smituoft/page/n672/mode/1up) (printed 659)
 
   > Women in childbed invoked Juno Lucina to help them
 
@@ -1034,7 +1034,7 @@ Main version: rank 10 (`fasti`). This variant: rank 10 (`fasti`). Both rest on t
 
   ✅ Found word for word on scan page 349.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Juno<br>source `smith` · rank 21 · group B · volume `smith-2` · [scan page 672](https://archive.org/details/dictionaryofgree02smituoft/page/n671/mode/1up) (printed 658)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Juno<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 672](https://archive.org/details/dictionaryofgree02smituoft/page/n671/mode/1up) (printed 658)
 
   > Moneta she had a temple on the Capitoline hill, which contained the mint
 
@@ -1108,7 +1108,7 @@ Main version: rank 10 (`fasti`). This variant: rank 10 (`fasti`). Both rest on t
 
   **Shown on the English page** as it stands.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Juno<br>source `smith` · rank 21 · group B · volume `smith-2` · [scan page 672](https://archive.org/details/dictionaryofgree02smituoft/page/n671/mode/1up) (printed 658)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Juno<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 672](https://archive.org/details/dictionaryofgree02smituoft/page/n671/mode/1up) (printed 658)
 
   > took place on the 1 st of March
 
@@ -1120,7 +1120,7 @@ Main version: rank 10 (`fasti`). This variant: rank 10 (`fasti`). Both rest on t
 
 <strong>Smith calls the women's festival of that day the Matronalia.</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Juno<br>source `smith` · rank 21 · group B · volume `smith-2` · [scan page 672](https://archive.org/details/dictionaryofgree02smituoft/page/n671/mode/1up) (printed 658)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Juno<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 672](https://archive.org/details/dictionaryofgree02smituoft/page/n671/mode/1up) (printed 658)
 
   > celebrated by all the women
 

@@ -61,7 +61,7 @@ Name forms that carry a citation:
 
 <strong>Other spelling: Sterculius (`la`, Latin)</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Sterculius<br>source `smith` · rank 21 · group B · volume `smith-3` · [scan page 919](https://archive.org/details/dictionaryofgree03smituoft/page/n918/mode/1up) (printed 907)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Sterculius<br>source `smith` · rank 20 · group B · volume `smith-3` · [scan page 919](https://archive.org/details/dictionaryofgree03smituoft/page/n918/mode/1up) (printed 907)
 
   > a surname of Saturnus, derived from
 
@@ -75,7 +75,7 @@ Name forms that carry a citation:
 
 <strong>Domain: Farming</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Saturnus<br>source `smith` · rank 21 · group B · volume `smith-3` · [scan page 738](https://archive.org/details/dictionaryofgree03smituoft/page/n737/mode/1up) (printed 726), [scan page 739](https://archive.org/details/dictionaryofgree03smituoft/page/n738/mode/1up) (printed 727)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Saturnus<br>source `smith` · rank 20 · group B · volume `smith-3` · [scan page 738](https://archive.org/details/dictionaryofgree03smituoft/page/n737/mode/1up) (printed 726), [scan page 739](https://archive.org/details/dictionaryofgree03smituoft/page/n738/mode/1up) (printed 727)
 
   > to whom was ascribed the introduction of agriculture
 
@@ -91,7 +91,7 @@ Name forms that carry a citation:
 
 <strong>Domain: Fertility</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Saturnus<br>source `smith` · rank 21 · group B · volume `smith-3` · [scan page 739](https://archive.org/details/dictionaryofgree03smituoft/page/n738/mode/1up) (printed 727)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Saturnus<br>source `smith` · rank 20 · group B · volume `smith-3` · [scan page 739](https://archive.org/details/dictionaryofgree03smituoft/page/n738/mode/1up) (printed 727)
 
   > Saturn and Ops were not only the protectors of agriculture, but all vegetation was under their care, as well as every thing which promoted their growth
 
@@ -123,7 +123,7 @@ Name forms that carry a citation:
 
 <strong>Symbol: crooked pruning knife</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Saturnus<br>source `smith` · rank 21 · group B · volume `smith-3` · [scan page 738](https://archive.org/details/dictionaryofgree03smituoft/page/n737/mode/1up) (printed 726)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Saturnus<br>source `smith` · rank 20 · group B · volume `smith-3` · [scan page 738](https://archive.org/details/dictionaryofgree03smituoft/page/n737/mode/1up) (printed 726)
 
   > in his hand he held a crooked pruning knife
 
@@ -139,7 +139,7 @@ Name forms that carry a citation:
 
 <strong>Parents: Heaven</strong>
 
-- *Metamorphoses (Miller), vol. 2*, p. 490<br>source `edition-notes` · rank 20 · group B · volume `metamorphoses-2` · [scan page 500](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n499/mode/1up) (printed 490)
+- *Metamorphoses (Miller), vol. 2*, p. 490<br>source `edition-notes` · rank 19 · group B · volume `metamorphoses-2` · [scan page 500](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n499/mode/1up) (printed 490)
 
   > Saturnus, son of Heaven and Earth
 
@@ -151,7 +151,7 @@ Name forms that carry a citation:
 
 <strong>Parents: Earth</strong>
 
-- *Metamorphoses (Miller), vol. 2*, p. 490<br>source `edition-notes` · rank 20 · group B · volume `metamorphoses-2` · [scan page 500](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n499/mode/1up) (printed 490)
+- *Metamorphoses (Miller), vol. 2*, p. 490<br>source `edition-notes` · rank 19 · group B · volume `metamorphoses-2` · [scan page 500](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n499/mode/1up) (printed 490)
 
   > Saturnus, son of Heaven and Earth
 
@@ -169,7 +169,7 @@ Name forms that carry a citation:
 
   ✅ Found word for word on scan page 49.
 
-- *Metamorphoses (Miller), vol. 2*, p. 490<br>source `edition-notes` · rank 20 · group B · volume `metamorphoses-2` · [scan page 500](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n499/mode/1up) (printed 490)
+- *Metamorphoses (Miller), vol. 2*, p. 490<br>source `edition-notes` · rank 19 · group B · volume `metamorphoses-2` · [scan page 500](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n499/mode/1up) (printed 490)
 
   > Saturnus, son of Heaven and Earth
 
@@ -197,7 +197,7 @@ Name forms that carry a citation:
 
   ✅ Found word for word on scan page 49.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Saturnus<br>source `smith` · rank 21 · group B · volume `smith-3` · [scan page 738](https://archive.org/details/dictionaryofgree03smituoft/page/n737/mode/1up) (printed 726)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Saturnus<br>source `smith` · rank 20 · group B · volume `smith-3` · [scan page 738](https://archive.org/details/dictionaryofgree03smituoft/page/n737/mode/1up) (printed 726)
 
   > his wife was Ops, the representative of plenty
 
@@ -259,7 +259,7 @@ Name forms that carry a citation:
 
   ✅ Found word for word on scan page 357.
 
-- *Metamorphoses (Miller), vol. 2*, p. 490<br>source `edition-notes` · rank 20 · group B · volume `metamorphoses-2` · [scan page 500](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n499/mode/1up) (printed 490)
+- *Metamorphoses (Miller), vol. 2*, p. 490<br>source `edition-notes` · rank 19 · group B · volume `metamorphoses-2` · [scan page 500](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n499/mode/1up) (printed 490)
 
   > Saturnus, son of Heaven and Earth
 
@@ -291,7 +291,7 @@ Name forms that carry a citation:
 
 <strong>Children: Pluto</strong>
 
-- *Metamorphoses (Miller), vol. 2*, p. 490<br>source `edition-notes` · rank 20 · group B · volume `metamorphoses-2` · [scan page 500](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n499/mode/1up) (printed 490)
+- *Metamorphoses (Miller), vol. 2*, p. 490<br>source `edition-notes` · rank 19 · group B · volume `metamorphoses-2` · [scan page 500](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n499/mode/1up) (printed 490)
 
   > Saturnus, son of Heaven and Earth
 
@@ -337,7 +337,7 @@ Name forms that carry a citation:
 
 <strong>Counterparts: Cronos</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Saturnus<br>source `smith` · rank 21 · group B · volume `smith-3` · [scan page 738](https://archive.org/details/dictionaryofgree03smituoft/page/n737/mode/1up) (printed 726)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Saturnus<br>source `smith` · rank 20 · group B · volume `smith-3` · [scan page 738](https://archive.org/details/dictionaryofgree03smituoft/page/n737/mode/1up) (printed 726)
 
   > the ancients themselves invariably identify Saturnus with the Greek Cronos
 
@@ -353,7 +353,7 @@ Name forms that carry a citation:
 
 <strong>According to Smith's <em>Dictionary</em>, the Roman god Saturn protected farming and had all plants in his care.</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Saturnus<br>source `smith` · rank 21 · group B · volume `smith-3` · [scan page 738](https://archive.org/details/dictionaryofgree03smituoft/page/n737/mode/1up) (printed 726), [scan page 739](https://archive.org/details/dictionaryofgree03smituoft/page/n738/mode/1up) (printed 727)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Saturnus<br>source `smith` · rank 20 · group B · volume `smith-3` · [scan page 738](https://archive.org/details/dictionaryofgree03smituoft/page/n737/mode/1up) (printed 726), [scan page 739](https://archive.org/details/dictionaryofgree03smituoft/page/n738/mode/1up) (printed 727)
 
   > all that the Greeks ascribe to their Demeter is ascribed by the Italians to Saturn
 
@@ -417,7 +417,7 @@ Name forms that carry a citation:
 
 <strong>Smith writes that the ancients always took him to be the same god as the Greek Cronos, though the two have little in common.</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Saturnus<br>source `smith` · rank 21 · group B · volume `smith-3` · [scan page 738](https://archive.org/details/dictionaryofgree03smituoft/page/n737/mode/1up) (printed 726)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Saturnus<br>source `smith` · rank 20 · group B · volume `smith-3` · [scan page 738](https://archive.org/details/dictionaryofgree03smituoft/page/n737/mode/1up) (printed 726)
 
   > the ancients themselves invariably identify Saturnus with the Greek Cronos
 
@@ -655,7 +655,7 @@ Name forms that carry a citation:
 
 <strong>Hyginus tells how <em>Cura</em><sup>la</sup>, whose name means "care", shapes a figure out of mud and Jupiter gives it breath.</strong>
 
-- Hyginus, *Fabulae* 220 p. 130 (our translation)<br>source `hyginus` · rank 24 · group C · volume `hyginus` · [scan page 192](https://archive.org/details/hyginifabulaeed01hygigoog/page/n191/mode/1up) (printed 130)
+- Hyginus, *Fabulae* 220 p. 130 (our translation)<br>source `hyginus` · rank 23 · group C · volume `hyginus` · [scan page 192](https://archive.org/details/hyginifabulaeed01hygigoog/page/n191/mode/1up) (printed 130)
 
   > Cura cum quendam fluvium transiret, vidit cretosum lutum
 
@@ -673,7 +673,7 @@ Name forms that carry a citation:
 
 <strong>Then Care, Jupiter and the Earth quarrel over whose name it should bear, and they make Saturn their judge.</strong>
 
-- Hyginus, *Fabulae* 220 p. 130 (our translation)<br>source `hyginus` · rank 24 · group C · volume `hyginus` · [scan page 192](https://archive.org/details/hyginifabulaeed01hygigoog/page/n191/mode/1up) (printed 130)
+- Hyginus, *Fabulae* 220 p. 130 (our translation)<br>source `hyginus` · rank 23 · group C · volume `hyginus` · [scan page 192](https://archive.org/details/hyginifabulaeed01hygigoog/page/n191/mode/1up) (printed 130)
 
   > dum de nomine Cura et lovis disceptarent, surrexit et Tellus suumque nomen ei imponi debere dicebat
 
@@ -689,7 +689,7 @@ Name forms that carry a citation:
 
 <strong>Saturn decides that Care shall own it as long as it lives.</strong>
 
-- Hyginus, *Fabulae* 220 p. 130 (our translation)<br>source `hyginus` · rank 24 · group C · volume `hyginus` · [scan page 192](https://archive.org/details/hyginifabulaeed01hygigoog/page/n191/mode/1up) (printed 130)
+- Hyginus, *Fabulae* 220 p. 130 (our translation)<br>source `hyginus` · rank 23 · group C · volume `hyginus` · [scan page 192](https://archive.org/details/hyginifabulaeed01hygigoog/page/n191/mode/1up) (printed 130)
 
   > sumpserunt Satumum iudicem
 
@@ -705,7 +705,7 @@ Name forms that carry a citation:
 
 <strong>Its name shall be <em>homo</em><sup>la</sup>, "man", because it seems to be made of <em>humus</em><sup>la</sup>, "earth".</strong>
 
-- Hyginus, *Fabulae* 220 p. 130 (our translation)<br>source `hyginus` · rank 24 · group C · volume `hyginus` · [scan page 192](https://archive.org/details/hyginifabulaeed01hygigoog/page/n191/mode/1up) (printed 130)
+- Hyginus, *Fabulae* 220 p. 130 (our translation)<br>source `hyginus` · rank 23 · group C · volume `hyginus` · [scan page 192](https://archive.org/details/hyginifabulaeed01hygigoog/page/n191/mode/1up) (printed 130)
 
   > sumpserunt Satumum iudicem
 
@@ -809,13 +809,13 @@ Main version: rank 8 (`aeneid`). This variant: rank 11 (`metamorphoses`). ✅ Th
 
 Differs from [`festivals-1`](#st-festivals-1) (Festivals): Smith reports a legend that the Saturnalia go back to King Tullus Hostilius, who vowed a yearly festival to Saturn and Ops in a war.
 
-Main version: rank 21 (`smith`). This variant: rank 21 (`smith`). Both rest on the same source.
+Main version: rank 20 (`smith`). This variant: rank 20 (`smith`). Both rest on the same source.
 
 #### <a id="st-v-saturnalia-1"></a>`v-saturnalia-1`
 
 <strong>The article on Augurinus in Smith's <em>Dictionary</em> says that the Saturnalia were founded in 497 BC, when Saturn's temple was dedicated.</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Augurinus<br>source `smith` · rank 21 · group B · volume `smith-1` · [scan page 437](https://archive.org/details/dictionaryofgre01smituoft/page/n436/mode/1up) (printed 419)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Augurinus<br>source `smith` · rank 20 · group B · volume `smith-1` · [scan page 437](https://archive.org/details/dictionaryofgre01smituoft/page/n436/mode/1up) (printed 419)
 
   > 497, in which year the temple of Saturn was dedicated and the Saturnalia instituted
 
@@ -833,7 +833,7 @@ Main version: rank 21 (`smith`). This variant: rank 21 (`smith`). Both rest on t
 
 <strong>Smith writes that Saturn's temple in Rome stood at the foot of the Capitoline hill and held the public treasury.</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Saturnus<br>source `smith` · rank 21 · group B · volume `smith-3` · [scan page 738](https://archive.org/details/dictionaryofgree03smituoft/page/n737/mode/1up) (printed 726), [scan page 739](https://archive.org/details/dictionaryofgree03smituoft/page/n738/mode/1up) (printed 727)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Saturnus<br>source `smith` · rank 20 · group B · volume `smith-3` · [scan page 738](https://archive.org/details/dictionaryofgree03smituoft/page/n737/mode/1up) (printed 726), [scan page 739](https://archive.org/details/dictionaryofgree03smituoft/page/n738/mode/1up) (printed 727)
 
   > formed a settlement on the Capitoline hill
 
@@ -853,7 +853,7 @@ Main version: rank 21 (`smith`). This variant: rank 21 (`smith`). Both rest on t
 
 <strong>According to Smith, his statue was hollow and filled with oil, and it held a crooked pruning knife.</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Saturnus<br>source `smith` · rank 21 · group B · volume `smith-3` · [scan page 738](https://archive.org/details/dictionaryofgree03smituoft/page/n737/mode/1up) (printed 726)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Saturnus<br>source `smith` · rank 20 · group B · volume `smith-3` · [scan page 738](https://archive.org/details/dictionaryofgree03smituoft/page/n737/mode/1up) (printed 726)
 
   > The statue of Saturnus was hollow and filled with oil
 
@@ -871,7 +871,7 @@ Main version: rank 21 (`smith`). This variant: rank 21 (`smith`). Both rest on t
 
 <strong>Smith adds that he shared temples and festivals with his wife Ops, the goddess of plenty.</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Ops<br>source `smith` · rank 21 · group B · volume `smith-3` · [scan page 51](https://archive.org/details/dictionaryofgree03smituoft/page/n50/mode/1up) (printed 39)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Ops<br>source `smith` · rank 20 · group B · volume `smith-3` · [scan page 51](https://archive.org/details/dictionaryofgree03smituoft/page/n50/mode/1up) (printed 39)
 
   > OPS, a female Roman divinity of plenty and fertility
 
@@ -891,13 +891,13 @@ Main version: rank 21 (`smith`). This variant: rank 21 (`smith`). Both rest on t
 
 <strong>According to Smith's <em>Dictionary</em>, the Saturnalia were the Roman festival of Saturn, when friends usually sent one another small presents.</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Saturnus<br>source `smith` · rank 21 · group B · volume `smith-3` · [scan page 738](https://archive.org/details/dictionaryofgree03smituoft/page/n737/mode/1up) (printed 726)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Saturnus<br>source `smith` · rank 20 · group B · volume `smith-3` · [scan page 738](https://archive.org/details/dictionaryofgree03smituoft/page/n737/mode/1up) (printed 726)
 
   > the festival solemnized by the Romans in honour of Saturn, see Diet, of Antiq. s. v. Salurnalia
 
   ✅ Found word for word on scan page 738.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Martialis<br>source `smith` · rank 21 · group B · volume `smith-2` · [scan page 979](https://archive.org/details/dictionaryofgree02smituoft/page/n978/mode/1up) (printed 965)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Martialis<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 979](https://archive.org/details/dictionaryofgree02smituoft/page/n978/mode/1up) (printed 965)
 
   > a vast variety of small objects, chiefly articles of food or clothing, such as were usually sent as presents among friends during the Saturnalia
 
@@ -909,7 +909,7 @@ Main version: rank 21 (`smith`). This variant: rank 21 (`smith`). Both rest on t
 
 <strong>Smith reports a legend that the Saturnalia go back to King Tullus Hostilius, who vowed a yearly festival to Saturn and Ops in a war.</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Hostilius<br>source `smith` · rank 21 · group B · volume `smith-2` · [scan page 544](https://archive.org/details/dictionaryofgree02smituoft/page/n543/mode/1up) (printed 530)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Hostilius<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 544](https://archive.org/details/dictionaryofgree02smituoft/page/n543/mode/1up) (printed 530)
 
   > third king of Rome
 

@@ -12,14 +12,14 @@ An overview in three parts: the sources that were harvested; what they have on e
 | 10 | `fasti` | [fasti.yaml](fasti.yaml) | 2026-12-24 | full | 26 | 59 | `consorts`, `children`, `birth` |
 | 11 | `metamorphoses` | [metamorphoses.yaml](metamorphoses.yaml) | 2026-12-24 | full | 3 | 4 | `parents`, `siblings`, `consorts`, `children`, `birth`, `myth`, `festivals`, `appearance` |
 | 13 | `livy` | [livy.yaml](livy.yaml) | 2026-12-24 | full | 2 | 4 | `domains`, `symbols`, `festivals` |
-| 21 | `smith` | [smith.yaml](smith.yaml) | 2026-12-24 | partial | 17 | 32 | `consorts`, `children`, `birth`, `myth` |
-| 24 | `hyginus` | [hyginus.yaml](hyginus.yaml) | 2026-12-24 | full | 1 | 1 | `names`, `domains`, `symbols`, `consorts`, `children`, `birth`, `myth`, `worship`, `festivals`, `appearance` |
+| 20 | `smith` | [smith.yaml](smith.yaml) | 2026-12-24 | partial | 17 | 32 | `consorts`, `children`, `birth`, `myth` |
+| 23 | `hyginus` | [hyginus.yaml](hyginus.yaml) | 2026-12-24 | full | 1 | 1 | `names`, `domains`, `symbols`, `consorts`, `children`, `birth`, `myth`, `worship`, `festivals`, `appearance` |
 
 Not read, where the coverage is partial:
 
 - `smith`: The hits in articles about persons, and the stories of single Vestals (found by a search for 'Vestal'), were seen only as single lines. The refs in the notes were copied from the articles and were not looked up.
 
-No evidence file here yet, of the sources that cover this pantheon: `eneida`, `przemiany`, `plutarch`, `edition-notes`, `bulfinch`, `originals`.
+No evidence file here yet, of the sources that cover this pantheon: `eneida`, `przemiany`, `edition-notes`, `bulfinch`, `originals`.
 
 No topic is one that every source above is silent on.
 

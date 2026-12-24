@@ -11,15 +11,15 @@ An overview in three parts: the sources that were harvested; what they have on e
 | 8 | `aeneid` | [aeneid.yaml](aeneid.yaml) | 2026-12-24 | full | 30 | 62 | `children`, `birth`, `festivals` |
 | 10 | `fasti` | [fasti.yaml](fasti.yaml) | 2026-12-24 | full | 20 | 43 | `birth` |
 | 11 | `metamorphoses` | [metamorphoses.yaml](metamorphoses.yaml) | 2026-12-24 | full | 25 | 52 | `birth`, `festivals`, `appearance` |
-| 21 | `smith` | [smith.yaml](smith.yaml) | 2026-12-24 | partial | 25 | 51 | `children`, `birth`, `appearance` |
-| 24 | `hyginus` | [hyginus.yaml](hyginus.yaml) | 2026-12-24 | partial | 3 | 6 | `names`, `symbols`, `worship`, `festivals` |
+| 20 | `smith` | [smith.yaml](smith.yaml) | 2026-12-24 | partial | 25 | 51 | `children`, `birth`, `appearance` |
+| 23 | `hyginus` | [hyginus.yaml](hyginus.yaml) | 2026-12-24 | partial | 3 | 6 | `names`, `symbols`, `worship`, `festivals` |
 
 Not read, where the coverage is partial:
 
 - `smith`: The hits in articles about persons, artists and Greek figures were seen only as single lines. The three hits marked to read are the name Julius, not the goddess. The refs in the notes were copied from the articles and were not looked up.
 - `hyginus`: The Greek fables with a hit were not read again here; evidence/greek/hera/hyginus.yaml has them. They were left out on purpose.
 
-No evidence file here yet, of the sources that cover this pantheon: `eneida`, `przemiany`, `livy`, `plutarch`, `edition-notes`, `bulfinch`, `originals`.
+No evidence file here yet, of the sources that cover this pantheon: `eneida`, `przemiany`, `livy`, `edition-notes`, `bulfinch`, `originals`.
 
 No topic is one that every source above is silent on.
 

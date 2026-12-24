@@ -12,13 +12,13 @@ An overview in three parts: the sources that were harvested; what they have on e
 | 10 | `fasti` | [fasti.yaml](fasti.yaml) | 2026-12-24 | full | 26 | 62 | `parents`, `siblings`, `children` |
 | 11 | `metamorphoses` | [metamorphoses.yaml](metamorphoses.yaml) | 2026-12-24 | full | 2 | 5 | `domains`, `parents`, `siblings`, `birth`, `festivals` |
 | 13 | `livy` | [livy.yaml](livy.yaml) | 2026-12-24 | full | 3 | 6 | `parents`, `festivals`, `appearance` |
-| 21 | `smith` | [smith.yaml](smith.yaml) | 2026-12-24 | partial | 25 | 45 | `birth` |
+| 20 | `smith` | [smith.yaml](smith.yaml) | 2026-12-24 | partial | 25 | 45 | `birth` |
 
 Not read, where the coverage is partial:
 
 - `smith`: The hits in articles about persons were seen only in the lines around the name. The refs in the notes were copied from the articles and were not looked up.
 
-No evidence file here yet, of the sources that cover this pantheon: `eneida`, `przemiany`, `plutarch`, `edition-notes`, `bulfinch`, `originals`, `hyginus`.
+No evidence file here yet, of the sources that cover this pantheon: `eneida`, `przemiany`, `edition-notes`, `bulfinch`, `originals`, `hyginus`.
 
 No topic is one that every source above is silent on.
 

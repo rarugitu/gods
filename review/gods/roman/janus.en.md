@@ -91,7 +91,7 @@ Name forms that carry a citation:
 
   ✅ Found word for word on scan page 45.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Janus<br>source `smith` · rank 21 · group B · volume `smith-2` · [scan page 565](https://archive.org/details/dictionaryofgree02smituoft/page/n564/mode/1up) (printed 551)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Janus<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 565](https://archive.org/details/dictionaryofgree02smituoft/page/n564/mode/1up) (printed 551)
 
   > Janus was the god of the beginning of everything
 
@@ -113,7 +113,7 @@ Name forms that carry a citation:
 
   ✅ Found word for word on scan page 51.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Janus<br>source `smith` · rank 21 · group B · volume `smith-2` · [scan page 565](https://archive.org/details/dictionaryofgree02smituoft/page/n564/mode/1up) (printed 551)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Janus<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 565](https://archive.org/details/dictionaryofgree02smituoft/page/n564/mode/1up) (printed 551)
 
   > Janus was regarded as the god of all entrances and gates
 
@@ -139,7 +139,7 @@ Name forms that carry a citation:
 
   ✅ Found word for word on scan page 47.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Janus<br>source `smith` · rank 21 · group B · volume `smith-2` · [scan page 565](https://archive.org/details/dictionaryofgree02smituoft/page/n564/mode/1up) (printed 551)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Janus<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 565](https://archive.org/details/dictionaryofgree02smituoft/page/n564/mode/1up) (printed 551)
 
   > In some representations he held in his right hand a staff or sceptre, and in his left a key
 
@@ -161,7 +161,7 @@ Name forms that carry a citation:
 
   ✅ Found word for word on scan page 47.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Janus<br>source `smith` · rank 21 · group B · volume `smith-2` · [scan page 565](https://archive.org/details/dictionaryofgree02smituoft/page/n564/mode/1up) (printed 551)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Janus<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 565](https://archive.org/details/dictionaryofgree02smituoft/page/n564/mode/1up) (printed 551)
 
   > In some representations he held in his right hand a staff or sceptre, and in his left a key
 
@@ -183,7 +183,7 @@ Name forms that carry a citation:
 
   ✅ Found word for word on scan page 333.
 
-- *Metamorphoses (Miller), vol. 2*, p. 499<br>source `edition-notes` · rank 20 · group B · volume `metamorphoses-2` · [scan page 509](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n508/mode/1up) (printed 499)
+- *Metamorphoses (Miller), vol. 2*, p. 499<br>source `edition-notes` · rank 19 · group B · volume `metamorphoses-2` · [scan page 509](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n508/mode/1up) (printed 499)
 
   > VENILIA, wife of Janus, mother of Canens
 
@@ -195,7 +195,7 @@ Name forms that carry a citation:
 
 <strong>Children: Canens</strong>
 
-- *Metamorphoses (Miller), vol. 2*, p. 444<br>source `edition-notes` · rank 20 · group B · volume `metamorphoses-2` · [scan page 454](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n453/mode/1up) (printed 444)
+- *Metamorphoses (Miller), vol. 2*, p. 444<br>source `edition-notes` · rank 19 · group B · volume `metamorphoses-2` · [scan page 454](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n453/mode/1up) (printed 444)
 
   > Canens, daughter of Janus and Venilia, and wife of Picus
 
@@ -223,7 +223,7 @@ Name forms that carry a citation:
 
   ✅ Found word for word on scan page 47.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Janus<br>source `smith` · rank 21 · group B · volume `smith-2` · [scan page 565](https://archive.org/details/dictionaryofgree02smituoft/page/n564/mode/1up) (printed 551)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Janus<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 565](https://archive.org/details/dictionaryofgree02smituoft/page/n564/mode/1up) (printed 551)
 
   > Janus was regarded as the god of all entrances and gates
 
@@ -255,7 +255,7 @@ Name forms that carry a citation:
 
 <strong>According to Smith's <em>Dictionary</em>, his name was spoken in prayers even before that of <ins>Jupiter</ins><sup>→ roman/jupiter</sup>.</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Janus<br>source `smith` · rank 21 · group B · volume `smith-2` · [scan page 565](https://archive.org/details/dictionaryofgree02smituoft/page/n564/mode/1up) (printed 551)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Janus<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 565](https://archive.org/details/dictionaryofgree02smituoft/page/n564/mode/1up) (printed 551)
 
   > in all prayers their names were mentioned first
 
@@ -749,7 +749,7 @@ Main version: rank 10 (`fasti`). This variant: rank 11 (`metamorphoses`). ✅ Th
 
 <strong>According to Smith's <em>Dictionary</em>, New Year's Day was his principal festival.</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Janus<br>source `smith` · rank 21 · group B · volume `smith-2` · [scan page 565](https://archive.org/details/dictionaryofgree02smituoft/page/n564/mode/1up) (printed 551)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Janus<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 565](https://archive.org/details/dictionaryofgree02smituoft/page/n564/mode/1up) (printed 551)
 
   > which was the principal festival of the god
 

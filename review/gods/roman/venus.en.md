@@ -80,7 +80,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 223.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Venus<br>source `smith` · rank 21 · group B · volume `smith-3` · [scan page 1251](https://archive.org/details/dictionaryofgree03smituoft/page/n1250/mode/1up) (printed 1239)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Venus<br>source `smith` · rank 20 · group B · volume `smith-3` · [scan page 1251](https://archive.org/details/dictionaryofgree03smituoft/page/n1250/mode/1up) (printed 1239)
 
   > VENUS, the goddess of love among the Ro-mans
 
@@ -254,7 +254,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 375.
 
-- *Metamorphoses (Miller), vol. 2*, p. 499<br>source `edition-notes` · rank 20 · group B · volume `metamorphoses-2` · [scan page 509](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n508/mode/1up) (printed 499)
+- *Metamorphoses (Miller), vol. 2*, p. 499<br>source `edition-notes` · rank 19 · group B · volume `metamorphoses-2` · [scan page 509](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n508/mode/1up) (printed 499)
 
   > Venus, daughter of Jupiter and Dione
 
@@ -276,7 +276,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 99.
 
-- *Metamorphoses (Miller), vol. 2*, p. 499<br>source `edition-notes` · rank 20 · group B · volume `metamorphoses-2` · [scan page 509](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n508/mode/1up) (printed 499)
+- *Metamorphoses (Miller), vol. 2*, p. 499<br>source `edition-notes` · rank 19 · group B · volume `metamorphoses-2` · [scan page 509](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n508/mode/1up) (printed 499)
 
   > husband is Vulcan
 
@@ -368,7 +368,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 313.
 
-- *Metamorphoses (Miller), vol. 2*, p. 499<br>source `edition-notes` · rank 20 · group B · volume `metamorphoses-2` · [scan page 509](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n508/mode/1up) (printed 499)
+- *Metamorphoses (Miller), vol. 2*, p. 499<br>source `edition-notes` · rank 19 · group B · volume `metamorphoses-2` · [scan page 509](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n508/mode/1up) (printed 499)
 
   > is the mother of Cupid
 
@@ -380,7 +380,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 <strong>Children: Harmonia</strong>
 
-- *Metamorphoses (Miller), vol. 2*, p. 468<br>source `edition-notes` · rank 20 · group B · volume `metamorphoses-2` · [scan page 478](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n477/mode/1up) (printed 468)
+- *Metamorphoses (Miller), vol. 2*, p. 468<br>source `edition-notes` · rank 19 · group B · volume `metamorphoses-2` · [scan page 478](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n477/mode/1up) (printed 468)
 
   > Mars (and see Mavors), son of Jupiter and Juno, the god of war
 
@@ -396,7 +396,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 <strong>Counterparts: Aphrodite<sup>→ greek/aphrodite</sup></strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Venus<br>source `smith` · rank 21 · group B · volume `smith-3` · [scan page 1251](https://archive.org/details/dictionaryofgree03smituoft/page/n1250/mode/1up) (printed 1239)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Venus<br>source `smith` · rank 20 · group B · volume `smith-3` · [scan page 1251](https://archive.org/details/dictionaryofgree03smituoft/page/n1250/mode/1up) (printed 1239)
 
   > her identification with the Greek Aphrodite
 
@@ -436,7 +436,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 223.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Venus<br>source `smith` · rank 21 · group B · volume `smith-3` · [scan page 1251](https://archive.org/details/dictionaryofgree03smituoft/page/n1250/mode/1up) (printed 1239)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Venus<br>source `smith` · rank 20 · group B · volume `smith-3` · [scan page 1251](https://archive.org/details/dictionaryofgree03smituoft/page/n1250/mode/1up) (printed 1239)
 
   > VENUS, the goddess of love among the Ro-mans
 
@@ -528,7 +528,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 131.
 
-- *Metamorphoses (Miller), vol. 2*, p. 488<br>source `edition-notes` · rank 20 · group B · volume `metamorphoses-2` · [scan page 498](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n497/mode/1up) (printed 488)
+- *Metamorphoses (Miller), vol. 2*, p. 488<br>source `edition-notes` · rank 19 · group B · volume `metamorphoses-2` · [scan page 498](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n497/mode/1up) (printed 488)
 
   > Pygmalion, a Cyprian, who made a beautiful ivory maiden
 
@@ -678,7 +678,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 131.
 
-- *Metamorphoses (Miller), vol. 2*, p. 499<br>source `edition-notes` · rank 20 · group B · volume `metamorphoses-2` · [scan page 509](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n508/mode/1up) (printed 499)
+- *Metamorphoses (Miller), vol. 2*, p. 499<br>source `edition-notes` · rank 19 · group B · volume `metamorphoses-2` · [scan page 509](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n508/mode/1up) (printed 499)
 
   > is the mother of Cupid
 
@@ -972,13 +972,13 @@ Main version: rank 8 (`aeneid`). This variant: rank 8 (`aeneid`). Both rest on t
 
 Differs from [`festivals-2`](#st-festivals-2) (Festivals): At the Vinalia, courtesans brought her incense, myrtle, mint and roses and prayed for beauty.
 
-Main version: rank 10 (`fasti`). This variant: rank 21 (`smith`). ✅ The main version has the higher-ranked source.
+Main version: rank 10 (`fasti`). This variant: rank 20 (`smith`). ✅ The main version has the higher-ranked source.
 
 #### <a id="st-v-vinalia-1"></a>`v-vinalia-1`
 
 <strong>Smith's <em>Dictionary</em> says that the Vinalia was linked with Venus only because its name was misunderstood.</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Venus<br>source `smith` · rank 21 · group B · volume `smith-3` · [scan page 1251](https://archive.org/details/dictionaryofgree03smituoft/page/n1250/mode/1up) (printed 1239)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Venus<br>source `smith` · rank 20 · group B · volume `smith-3` · [scan page 1251](https://archive.org/details/dictionaryofgree03smituoft/page/n1250/mode/1up) (printed 1239)
 
   > were connected with this goddess only by a misinterpretation of the name
 
@@ -1114,7 +1114,7 @@ Main version: rank 10 (`fasti`). This variant: rank 21 (`smith`). ✅ The main v
 
   ✅ Found word for word on scan page 277.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Venus<br>source `smith` · rank 21 · group B · volume `smith-3` · [scan page 1251](https://archive.org/details/dictionaryofgree03smituoft/page/n1250/mode/1up) (printed 1239)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Venus<br>source `smith` · rank 20 · group B · volume `smith-3` · [scan page 1251](https://archive.org/details/dictionaryofgree03smituoft/page/n1250/mode/1up) (printed 1239)
 
   > led courtesans to regard the 23d of April as a holiday of their own
 

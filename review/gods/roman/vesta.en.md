@@ -53,7 +53,7 @@ Name forms that carry a citation:
 
 <strong>Other spelling: Saturnia (`la`, Latin)</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Saturnia<br>source `smith` · rank 21 · group B · volume `smith-3` · [scan page 735](https://archive.org/details/dictionaryofgree03smituoft/page/n734/mode/1up) (printed 723)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Saturnia<br>source `smith` · rank 20 · group B · volume `smith-3` · [scan page 735](https://archive.org/details/dictionaryofgree03smituoft/page/n734/mode/1up) (printed 723)
 
   > that is, a daughter of Saturnus, and accordingly used as a surname of Juno and Vesta
 
@@ -73,7 +73,7 @@ Name forms that carry a citation:
 
   ✅ Found word for word on scan page 359.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Vesta<br>source `smith` · rank 21 · group B · volume `smith-3` · [scan page 1261](https://archive.org/details/dictionaryofgree03smituoft/page/n1260/mode/1up) (printed 1249)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Vesta<br>source `smith` · rank 20 · group B · volume `smith-3` · [scan page 1261](https://archive.org/details/dictionaryofgree03smituoft/page/n1260/mode/1up) (printed 1249)
 
   > VESTA, one of the great Roman divinities
 
@@ -115,7 +115,7 @@ Name forms that carry a citation:
 
   ✅ Found word for word on scan page 357.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Vesta<br>source `smith` · rank 21 · group B · volume `smith-3` · [scan page 1261](https://archive.org/details/dictionaryofgree03smituoft/page/n1260/mode/1up) (printed 1249)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Vesta<br>source `smith` · rank 20 · group B · volume `smith-3` · [scan page 1261](https://archive.org/details/dictionaryofgree03smituoft/page/n1260/mode/1up) (printed 1249)
 
   > the eternal fire burning on the hearth or altar was her living symbol
 
@@ -157,7 +157,7 @@ Name forms that carry a citation:
 
   ✅ Found word for word on scan page 363.
 
-- *Metamorphoses (Miller), vol. 2*, p. 499<br>source `edition-notes` · rank 20 · group B · volume `metamorphoses-2` · [scan page 509](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n508/mode/1up) (printed 499)
+- *Metamorphoses (Miller), vol. 2*, p. 499<br>source `edition-notes` · rank 19 · group B · volume `metamorphoses-2` · [scan page 509](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n508/mode/1up) (printed 499)
 
   > Vesta, daughter of Saturn, goddess of the hearth
 
@@ -179,7 +179,7 @@ Name forms that carry a citation:
 
   ✅ Found word for word on scan page 357.
 
-- *Metamorphoses (Miller), vol. 2*, p. 490<br>source `edition-notes` · rank 20 · group B · volume `metamorphoses-2` · [scan page 500](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n499/mode/1up) (printed 490)
+- *Metamorphoses (Miller), vol. 2*, p. 490<br>source `edition-notes` · rank 19 · group B · volume `metamorphoses-2` · [scan page 500](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n499/mode/1up) (printed 490)
 
   > his wife was Ops, his sister
 
@@ -243,7 +243,7 @@ Name forms that carry a citation:
 
 <strong>Siblings: Neptune<sup>→ roman/neptune, no page yet</sup></strong>
 
-- *Metamorphoses (Miller), vol. 2*, p. 490<br>source `edition-notes` · rank 20 · group B · volume `metamorphoses-2` · [scan page 500](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n499/mode/1up) (printed 490)
+- *Metamorphoses (Miller), vol. 2*, p. 490<br>source `edition-notes` · rank 19 · group B · volume `metamorphoses-2` · [scan page 500](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n499/mode/1up) (printed 490)
 
   > he was dethroned by his three sons (Jupiter, Neptune, and Pluto
 
@@ -259,7 +259,7 @@ Name forms that carry a citation:
 
 <strong>Siblings: Pluto</strong>
 
-- *Metamorphoses (Miller), vol. 2*, p. 490<br>source `edition-notes` · rank 20 · group B · volume `metamorphoses-2` · [scan page 500](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n499/mode/1up) (printed 490)
+- *Metamorphoses (Miller), vol. 2*, p. 490<br>source `edition-notes` · rank 19 · group B · volume `metamorphoses-2` · [scan page 500](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n499/mode/1up) (printed 490)
 
   > he was dethroned by his three sons (Jupiter, Neptune, and Pluto
 
@@ -275,7 +275,7 @@ Name forms that carry a citation:
 
 <strong>Counterparts: Hestia<sup>→ greek/hestia</sup></strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Vesta<br>source `smith` · rank 21 · group B · volume `smith-3` · [scan page 1261](https://archive.org/details/dictionaryofgree03smituoft/page/n1260/mode/1up) (printed 1249)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Vesta<br>source `smith` · rank 20 · group B · volume `smith-3` · [scan page 1261](https://archive.org/details/dictionaryofgree03smituoft/page/n1260/mode/1up) (printed 1249)
 
   > VESTA, one of the great Roman divinities, identical with the Greek Hestia both in name and import
 
@@ -301,7 +301,7 @@ Name forms that carry a citation:
 
   ✅ Found word for word on scan page 355.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Vesta<br>source `smith` · rank 21 · group B · volume `smith-3` · [scan page 1261](https://archive.org/details/dictionaryofgree03smituoft/page/n1260/mode/1up) (printed 1249)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Vesta<br>source `smith` · rank 20 · group B · volume `smith-3` · [scan page 1261](https://archive.org/details/dictionaryofgree03smituoft/page/n1260/mode/1up) (printed 1249)
 
   > VESTA, one of the great Roman divinities
 
@@ -353,7 +353,7 @@ Name forms that carry a citation:
 
 <strong>According to Smith's <em>Dictionary</em>, every common meal at the hearth of an ancient Roman house was an act of worship of Vesta.</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Vesta<br>source `smith` · rank 21 · group B · volume `smith-3` · [scan page 1261](https://archive.org/details/dictionaryofgree03smituoft/page/n1260/mode/1up) (printed 1249)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Vesta<br>source `smith` · rank 20 · group B · volume `smith-3` · [scan page 1261](https://archive.org/details/dictionaryofgree03smituoft/page/n1260/mode/1up) (printed 1249)
 
   > In the ancient Roman house, the hearth was the central part, and around it all the inmates daily assembled for their common meal
 
@@ -675,7 +675,7 @@ Main version: rank 10 (`fasti`). This variant: rank 10 (`fasti`). Both rest on t
 
   > An undying fire is hidden in that temple; but there is no effigy of Vesta nor of the fire.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Vesta<br>source `smith` · rank 21 · group B · volume `smith-3` · [scan page 1261](https://archive.org/details/dictionaryofgree03smituoft/page/n1260/mode/1up) (printed 1249)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Vesta<br>source `smith` · rank 20 · group B · volume `smith-3` · [scan page 1261](https://archive.org/details/dictionaryofgree03smituoft/page/n1260/mode/1up) (printed 1249)
 
   > not represented in her temple by a statue
 
@@ -719,7 +719,7 @@ Main version: rank 10 (`fasti`). This variant: rank 10 (`fasti`). Both rest on t
 
   ✅ Found word for word on scan page 427.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Vesta<br>source `smith` · rank 21 · group B · volume `smith-3` · [scan page 1261](https://archive.org/details/dictionaryofgree03smituoft/page/n1260/mode/1up) (printed 1249)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Vesta<br>source `smith` · rank 20 · group B · volume `smith-3` · [scan page 1261](https://archive.org/details/dictionaryofgree03smituoft/page/n1260/mode/1up) (printed 1249)
 
   > was kept up and attended to by the Vestals, her virgin priestesses
 
@@ -755,7 +755,7 @@ Main version: rank 10 (`fasti`). This variant: rank 10 (`fasti`). Both rest on t
 
   ✅ Found word for word on scan page 341.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Vesta<br>source `smith` · rank 21 · group B · volume `smith-3` · [scan page 1261](https://archive.org/details/dictionaryofgree03smituoft/page/n1260/mode/1up) (printed 1249)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Vesta<br>source `smith` · rank 20 · group B · volume `smith-3` · [scan page 1261](https://archive.org/details/dictionaryofgree03smituoft/page/n1260/mode/1up) (printed 1249)
 
   > Aeneas was believed to have brought the eternal fire of Vesta from Troy
 
@@ -781,7 +781,7 @@ Main version: rank 10 (`fasti`). This variant: rank 10 (`fasti`). Both rest on t
 
   ✅ Found word for word on scan page 367.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Metellus<br>source `smith` · rank 21 · group B · volume `smith-2` · [scan page 1070](https://archive.org/details/dictionaryofgree02smituoft/page/n1069/mode/1up) (printed 1056)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Metellus<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 1070](https://archive.org/details/dictionaryofgree02smituoft/page/n1069/mode/1up) (printed 1056)
 
   > he rescued the Palladium when the temple of Vesta was on fire
 
@@ -797,7 +797,7 @@ Main version: rank 10 (`fasti`). This variant: rank 10 (`fasti`). Both rest on t
 
 <strong>According to Smith's <em>Dictionary</em>, the Vestalia were held for her on 9 June: only women then walked to her temple, and they went barefoot.</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Vesta<br>source `smith` · rank 21 · group B · volume `smith-3` · [scan page 1261](https://archive.org/details/dictionaryofgree03smituoft/page/n1260/mode/1up) (printed 1249)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Vesta<br>source `smith` · rank 20 · group B · volume `smith-3` · [scan page 1261](https://archive.org/details/dictionaryofgree03smituoft/page/n1260/mode/1up) (printed 1249)
 
   > the Vestalia was celebrated in honour of the goddess, on which occasion none but women walked to the temple, and that with bare feet
 
@@ -827,7 +827,7 @@ Main version: rank 10 (`fasti`). This variant: rank 10 (`fasti`). Both rest on t
 
   ✅ Found word for word on scan page 161.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Vesta<br>source `smith` · rank 21 · group B · volume `smith-3` · [scan page 1261](https://archive.org/details/dictionaryofgree03smituoft/page/n1260/mode/1up) (printed 1249)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Vesta<br>source `smith` · rank 20 · group B · volume `smith-3` · [scan page 1261](https://archive.org/details/dictionaryofgree03smituoft/page/n1260/mode/1up) (printed 1249)
 
   > it is stated, that every year, on the 1st of March her sacred fire, and the laurel tree which shaded her hearth, were renewed
 
@@ -991,7 +991,7 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 
   ✅ Found word for word on scan page 111.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Vesta<br>source `smith` · rank 21 · group B · volume `smith-3` · [scan page 1261](https://archive.org/details/dictionaryofgree03smituoft/page/n1260/mode/1up) (printed 1249)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Vesta<br>source `smith` · rank 20 · group B · volume `smith-3` · [scan page 1261](https://archive.org/details/dictionaryofgree03smituoft/page/n1260/mode/1up) (printed 1249)
 
   > a public sanctuary united all the citizens of the state into one large family
 

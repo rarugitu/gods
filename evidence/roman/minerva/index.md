@@ -11,15 +11,15 @@ An overview in three parts: the sources that were harvested; what they have on e
 | 8 | `aeneid` | [aeneid.yaml](aeneid.yaml) | 2026-12-24 | full | 15 | 24 | `parents`, `consorts`, `birth`, `festivals` |
 | 10 | `fasti` | [fasti.yaml](fasti.yaml) | 2026-12-24 | full | 16 | 35 | `siblings`, `consorts`, `children` |
 | 11 | `metamorphoses` | [metamorphoses.yaml](metamorphoses.yaml) | 2026-12-24 | full | 25 | 48 | `consorts`, `children`, `birth` |
-| 21 | `smith` | [smith.yaml](smith.yaml) | 2026-12-24 | partial | 13 | 28 | `siblings`, `consorts`, `children`, `birth` |
-| 24 | `hyginus` | [hyginus.yaml](hyginus.yaml) | 2026-12-24 | partial | 1 | 1 | `names`, `worship`, `festivals` |
+| 20 | `smith` | [smith.yaml](smith.yaml) | 2026-12-24 | partial | 13 | 28 | `siblings`, `consorts`, `children`, `birth` |
+| 23 | `hyginus` | [hyginus.yaml](hyginus.yaml) | 2026-12-24 | partial | 1 | 1 | `names`, `worship`, `festivals` |
 
 Not read, where the coverage is partial:
 
 - `smith`: The hits in articles about persons, artists and Greek figures were seen only as single lines. The refs in the notes were copied from the articles and were not looked up.
 - `hyginus`: The Greek fables with a hit were not read again here; evidence/greek/athena/hyginus.yaml has them. They were left out on purpose.
 
-No evidence file here yet, of the sources that cover this pantheon: `eneida`, `przemiany`, `livy`, `plutarch`, `edition-notes`, `bulfinch`, `originals`.
+No evidence file here yet, of the sources that cover this pantheon: `eneida`, `przemiany`, `livy`, `edition-notes`, `bulfinch`, `originals`.
 
 No topic is one that every source above is silent on.
 

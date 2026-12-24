@@ -11,15 +11,15 @@ An overview in three parts: the sources that were harvested; what they have on e
 | 8 | `aeneid` | [aeneid.yaml](aeneid.yaml) | 2026-12-24 | full | 12 | 19 | `symbols`, `parents`, `consorts`, `birth`, `festivals` |
 | 10 | `fasti` | [fasti.yaml](fasti.yaml) | 2026-12-24 | full | 10 | 21 | `parents`, `siblings`, `birth`, `festivals` |
 | 11 | `metamorphoses` | [metamorphoses.yaml](metamorphoses.yaml) | 2026-12-24 | full | 7 | 7 | `domains`, `symbols`, `parents`, `birth`, `worship`, `festivals` |
-| 21 | `smith` | [smith.yaml](smith.yaml) | 2026-12-24 | partial | 22 | 38 | `parents`, `siblings`, `birth` |
-| 24 | `hyginus` | [hyginus.yaml](hyginus.yaml) | 2026-12-24 | partial | 7 | 12 | `names`, `symbols`, `festivals`, `appearance` |
+| 20 | `smith` | [smith.yaml](smith.yaml) | 2026-12-24 | partial | 22 | 38 | `parents`, `siblings`, `birth` |
+| 23 | `hyginus` | [hyginus.yaml](hyginus.yaml) | 2026-12-24 | partial | 7 | 12 | `names`, `symbols`, `festivals`, `appearance` |
 
 Not read, where the coverage is partial:
 
 - `smith`: The hits in articles about persons and Greek figures (coins, a boast before an emperor) were seen only as single lines. The refs in the notes were copied from the articles and were not looked up.
 - `hyginus`: Fable 150 (the Titans urged by Juno to give the kingship back to Saturn) stands in evidence/roman/jupiter/hyginus.yaml and was not harvested again. The hits in the editor's notes were not read as passages.
 
-No evidence file here yet, of the sources that cover this pantheon: `eneida`, `przemiany`, `livy`, `plutarch`, `edition-notes`, `bulfinch`, `originals`.
+No evidence file here yet, of the sources that cover this pantheon: `eneida`, `przemiany`, `livy`, `edition-notes`, `bulfinch`, `originals`.
 
 No topic is one that every source above is silent on.
 

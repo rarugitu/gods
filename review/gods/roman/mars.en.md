@@ -83,7 +83,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 <strong>Domain: Farming</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Mars<br>source `smith` · rank 21 · group B · volume `smith-2` · [scan page 975](https://archive.org/details/dictionaryofgree02smituoft/page/n974/mode/1up) (printed 961), [scan page 976](https://archive.org/details/dictionaryofgree02smituoft/page/n975/mode/1up) (printed 962)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Mars<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 975](https://archive.org/details/dictionaryofgree02smituoft/page/n974/mode/1up) (printed 961), [scan page 976](https://archive.org/details/dictionaryofgree02smituoft/page/n975/mode/1up) (printed 962)
 
   > sacrifices were offered to him for the prosperity of the fields and flocks
 
@@ -109,7 +109,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 153.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Mars<br>source `smith` · rank 21 · group B · volume `smith-2` · [scan page 975](https://archive.org/details/dictionaryofgree02smituoft/page/n974/mode/1up) (printed 961)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Mars<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 975](https://archive.org/details/dictionaryofgree02smituoft/page/n974/mode/1up) (printed 961)
 
   > a lance was honoured at Rome as well as at Praeneste as the symbol of Mars
 
@@ -169,7 +169,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 163.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Mars<br>source `smith` · rank 21 · group B · volume `smith-2` · [scan page 976](https://archive.org/details/dictionaryofgree02smituoft/page/n975/mode/1up) (printed 962)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Mars<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 976](https://archive.org/details/dictionaryofgree02smituoft/page/n975/mode/1up) (printed 962)
 
   > The wolf also was sacred to Mars
 
@@ -187,7 +187,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 155.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Romulus<br>source `smith` · rank 21 · group B · volume `smith-3` · [scan page 671](https://archive.org/details/dictionaryofgree03smituoft/page/n670/mode/1up) (printed 659)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Romulus<br>source `smith` · rank 20 · group B · volume `smith-3` · [scan page 671](https://archive.org/details/dictionaryofgree03smituoft/page/n670/mode/1up) (printed 659)
 
   > the woodpecker, a bird sacred to Mars, brought it to them
 
@@ -213,7 +213,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 303.
 
-- *Metamorphoses (Miller), vol. 2*, p. 468<br>source `edition-notes` · rank 20 · group B · volume `metamorphoses-2` · [scan page 478](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n477/mode/1up) (printed 468)
+- *Metamorphoses (Miller), vol. 2*, p. 468<br>source `edition-notes` · rank 19 · group B · volume `metamorphoses-2` · [scan page 478](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n477/mode/1up) (printed 468)
 
   > Mars (and see Mavors), son of Jupiter and Juno, the god of war
 
@@ -227,13 +227,13 @@ This sheet is the record of the check of the **English** text: every statement w
 
 Belongs to the variant [`v-father`](#var-v-father), not to the main version.
 
-- *Metamorphoses (Miller), vol. 2*, p. 468<br>source `edition-notes` · rank 20 · group B · volume `metamorphoses-2` · [scan page 478](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n477/mode/1up) (printed 468)
+- *Metamorphoses (Miller), vol. 2*, p. 468<br>source `edition-notes` · rank 19 · group B · volume `metamorphoses-2` · [scan page 478](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n477/mode/1up) (printed 468)
 
   > Mars (and see Mavors), son of Jupiter and Juno, the god of war
 
   ✅ Found word for word on scan page 478.
 
-- Hyginus, *Fabulae, the opening genealogies*, p. 12 (our translation)<br>source `hyginus` · rank 24 · group C · volume `hyginus` · [scan page 74](https://archive.org/details/hyginifabulaeed01hygigoog/page/n73/mode/1up) (printed 12)
+- Hyginus, *Fabulae, the opening genealogies*, p. 12 (our translation)<br>source `hyginus` · rank 23 · group C · volume `hyginus` · [scan page 74](https://archive.org/details/hyginifabulaeed01hygigoog/page/n73/mode/1up) (printed 12)
 
   > ex love et lunone Mars
 
@@ -289,7 +289,7 @@ Belongs to the variant [`v-father`](#var-v-father), not to the main version.
 
   ✅ Found word for word on scan page 221.
 
-- *Metamorphoses (Miller), vol. 2*, p. 468<br>source `edition-notes` · rank 20 · group B · volume `metamorphoses-2` · [scan page 478](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n477/mode/1up) (printed 468)
+- *Metamorphoses (Miller), vol. 2*, p. 468<br>source `edition-notes` · rank 19 · group B · volume `metamorphoses-2` · [scan page 478](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n477/mode/1up) (printed 468)
 
   > father by Ilia of Romulus and Remus
 
@@ -307,7 +307,7 @@ Belongs to the variant [`v-father`](#var-v-father), not to the main version.
 
   ✅ Found word for word on scan page 221.
 
-- *Metamorphoses (Miller), vol. 2*, p. 468<br>source `edition-notes` · rank 20 · group B · volume `metamorphoses-2` · [scan page 478](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n477/mode/1up) (printed 468)
+- *Metamorphoses (Miller), vol. 2*, p. 468<br>source `edition-notes` · rank 19 · group B · volume `metamorphoses-2` · [scan page 478](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n477/mode/1up) (printed 468)
 
   > father by Ilia of Romulus and Remus
 
@@ -319,13 +319,13 @@ Belongs to the variant [`v-father`](#var-v-father), not to the main version.
 
 <strong>Children: Harmonia</strong>
 
-- *Metamorphoses (Miller), vol. 2*, p. 468<br>source `edition-notes` · rank 20 · group B · volume `metamorphoses-2` · [scan page 478](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n477/mode/1up) (printed 468)
+- *Metamorphoses (Miller), vol. 2*, p. 468<br>source `edition-notes` · rank 19 · group B · volume `metamorphoses-2` · [scan page 478](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n477/mode/1up) (printed 468)
 
   > father by Venus of Har-monia, wife of Cadmus
 
   ✅ Found word for word on scan page 478.
 
-- Hyginus, *Fabulae, the opening genealogies*, p. 12 (our translation)<br>source `hyginus` · rank 24 · group C · volume `hyginus` · [scan page 74](https://archive.org/details/hyginifabulaeed01hygigoog/page/n73/mode/1up) (printed 12)
+- Hyginus, *Fabulae, the opening genealogies*, p. 12 (our translation)<br>source `hyginus` · rank 23 · group C · volume `hyginus` · [scan page 74](https://archive.org/details/hyginifabulaeed01hygigoog/page/n73/mode/1up) (printed 12)
 
   > ex Venere et Marte Harmonia et
 
@@ -337,7 +337,7 @@ Belongs to the variant [`v-father`](#var-v-father), not to the main version.
 
 <strong>Counterparts: Ares<sup>→ greek/ares</sup></strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Mars<br>source `smith` · rank 21 · group B · volume `smith-2` · [scan page 975](https://archive.org/details/dictionaryofgree02smituoft/page/n974/mode/1up) (printed 961)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Mars<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 975](https://archive.org/details/dictionaryofgree02smituoft/page/n974/mode/1up) (printed 961)
 
   > early period identified by the Romans with the Greek Ares
 
@@ -401,7 +401,7 @@ Belongs to the variant [`v-father`](#var-v-father), not to the main version.
 
 <strong>According to Smith's <em>Dictionary</em>, only <ins>Jupiter</ins><sup>→ roman/jupiter</sup> was honoured more at Rome, and Mars also protected farming.</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Mars<br>source `smith` · rank 21 · group B · volume `smith-2` · [scan page 975](https://archive.org/details/dictionaryofgree02smituoft/page/n974/mode/1up) (printed 961), [scan page 976](https://archive.org/details/dictionaryofgree02smituoft/page/n975/mode/1up) (printed 962)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Mars<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 975](https://archive.org/details/dictionaryofgree02smituoft/page/n974/mode/1up) (printed 961), [scan page 976](https://archive.org/details/dictionaryofgree02smituoft/page/n975/mode/1up) (printed 962)
 
   > Next to Jupiter, Mars enjoyed the liighest honours at Rome
 
@@ -753,7 +753,7 @@ Belongs to the variant [`v-father`](#var-v-father), not to the main version.
 
   ✅ Found word for word on scan page 147.
 
-- *Metamorphoses (Miller), vol. 2*, p. 468<br>source `edition-notes` · rank 20 · group B · volume `metamorphoses-2` · [scan page 478](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n477/mode/1up) (printed 468)
+- *Metamorphoses (Miller), vol. 2*, p. 468<br>source `edition-notes` · rank 19 · group B · volume `metamorphoses-2` · [scan page 478](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n477/mode/1up) (printed 468)
 
   > serpent slain by Cadmus
 
@@ -769,7 +769,7 @@ Belongs to the variant [`v-father`](#var-v-father), not to the main version.
 
 Differs from [`birth-2`](#st-birth-2) (Myth: The birth of Mars): Flora touches her with a flower from her garden, Juno conceives, and Mars is born, a son without a father.
 
-Main version: rank 10 (`fasti`). This variant: rank 20 (`edition-notes`). ✅ The main version has the higher-ranked source.
+Main version: rank 10 (`fasti`). This variant: rank 19 (`edition-notes`). ✅ The main version has the higher-ranked source.
 
 Relatives that belong to this variant: [`parent-jupiter`](#st-parent-jupiter).
 
@@ -777,7 +777,7 @@ Relatives that belong to this variant: [`parent-jupiter`](#st-parent-jupiter).
 
 <strong>The index of Miller's edition of Ovid's <em>Metamorphoses</em> calls Mars a son of Jupiter and Juno.</strong>
 
-- *Metamorphoses (Miller), vol. 2*, p. 468<br>source `edition-notes` · rank 20 · group B · volume `metamorphoses-2` · [scan page 478](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n477/mode/1up) (printed 468)
+- *Metamorphoses (Miller), vol. 2*, p. 468<br>source `edition-notes` · rank 19 · group B · volume `metamorphoses-2` · [scan page 478](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n477/mode/1up) (printed 468)
 
   > Mars (and see Mavors), son of Jupiter and Juno, the god of war
 
@@ -789,7 +789,7 @@ Relatives that belong to this variant: [`parent-jupiter`](#st-parent-jupiter).
 
 <strong>So do the lists of families of the gods in Hyginus.</strong>
 
-- Hyginus, *Fabulae, the opening genealogies*, p. 12 (our translation)<br>source `hyginus` · rank 24 · group C · volume `hyginus` · [scan page 74](https://archive.org/details/hyginifabulaeed01hygigoog/page/n73/mode/1up) (printed 12)
+- Hyginus, *Fabulae, the opening genealogies*, p. 12 (our translation)<br>source `hyginus` · rank 23 · group C · volume `hyginus` · [scan page 74](https://archive.org/details/hyginifabulaeed01hygigoog/page/n73/mode/1up) (printed 12)
 
   > ex love et lunone Mars
 
@@ -897,7 +897,7 @@ Main version: rank 10 (`fasti`). This variant: rank 13 (`livy`). ✅ The main ve
 
   ✅ Found word for word on scan page 325.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Augustus<br>source `smith` · rank 21 · group B · volume `smith-1` · [scan page 442](https://archive.org/details/dictionaryofgre01smituoft/page/n441/mode/1up) (printed 424)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Augustus<br>source `smith` · rank 20 · group B · volume `smith-1` · [scan page 442](https://archive.org/details/dictionaryofgre01smituoft/page/n441/mode/1up) (printed 424)
 
   > AUGUSTUS, the first emperor of the Roman empire
 
