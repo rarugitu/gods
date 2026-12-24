@@ -1,0 +1,68 @@
+god: roman/janus
+source: metamorphoses
+harvested: 2026-12-24
+
+search:
+  - how: "node tools/sources/find.ts roman/janus --source metamorphoses --content text: 4 hits (4 sure, 0 to read), all in book 14; their pages were read whole"
+  - how: "The Latin side of every opening was searched for Ianus, its cases and Ianigena: nothing more. 14.381 names Canens as Janus' daughter once more; left out"
+  - how: "Pages without a hit were searched only, not read for this file. The editor's footnotes and index were not harvested (rule 6)"
+coverage: full
+unread: ""
+
+passages:
+  - id: b14-332
+    passage: "14.332–338"
+    volume: metamorphoses-2
+    pages: [333, 335]
+    topics: [consorts, children, appearance, names]
+    says: >-
+      Picus, king in Italy, loves one nymph alone. Venilia is said to
+      have borne her on the Palatine to two-headed Janus. Beautiful as
+      she is, her singing is rarer still, and from it she has her
+      name, Canens. She becomes the wife of Picus.
+    quotes:
+      - text: "whom once on the Palatine Venilia is said to have borne to two-headed Janus"
+        page: 333
+      - text: "rarer still her gift of song, whence was her name, Canens"
+        page: 335
+    names: [Venilia, Janus, Palatine, Picus, Canens]
+    note: >-
+      Macareus repeats what a servant of Circe told him. The Latin is
+      "ancipiti ... Iano" (14.334, scan page 332).
+  - id: b14-783
+    passage: "14.783–799"
+    volume: metamorphoses-2
+    pages: [367]
+    topics: [myth, worship]
+    story: janus-and-the-sabines
+    says: >-
+      Juno has opened a gate of Rome to the Sabines. Near the fane of
+      Janus the nymphs of Italy have a cold spring. At the request of
+      Venus they let it flow and heat it with sulphur and burning
+      pitch, so that the pass of Janus, open until then, is closed to
+      the enemy by hot water until the Romans have armed.
+    quotes:
+      - text: "held a spot near Janus' fane, where a cold spring bubbled forth"
+        page: 367
+      - text: "Up to that time the pass of Janus was still open"
+        page: 367
+      - text: "was made impassable by the new fountain, until the Roman soldiery could arm themselves"
+        page: 367
+    names: [Janus, Venus, Ausonian, Sabines, Roman]
+    note: >-
+      The poet speaks. Told of Rome. Here Venus and the nymphs send
+      the water and Janus does nothing; in the Fasti (1.257–276,
+      evidence/roman/janus/fasti.yaml) Janus himself opens the
+      springs.
+
+silent:
+  - topic: domains
+    how: "No hit says what he is god of."
+  - topic: parents
+    how: "No hit names his father or mother."
+  - topic: siblings
+    how: "No hit names a brother or a sister."
+  - topic: birth
+    how: "No hit tells of his birth."
+  - topic: festivals
+    how: "No hit names a feast day."

@@ -1,0 +1,457 @@
+god: roman/ceres
+source: fasti
+harvested: 2026-12-24
+
+search:
+  - how: "node tools/sources/find.ts roman/ceres --source fasti --content text: 30 hits (30 sure); --content notes: 1 hit, not harvested here (the editor's preface). Every hit was read in context"
+  - how: "All six books were read whole in the English (the 178 odd scan pages 41–395), once for eight gods; the pages without a hit gave 4.427–450 (scan page 247) and 4.711–712 (267)"
+  - how: "Every address was set by the Latin of the facing page, its lines counted from the first line that the page index gives. The Latin was not searched for Ceres by itself"
+  - how: "Left out: the places that Ceres passes in Sicily and over the seas (4.467–480, 4.499–502, 4.563–574), the talk in the hut of Celeus (4.519–530 in part), 4.645 (the Latin 'Ceres' for the crop), 6.381 and 6.470 (corn, 'the fruits of Ceres')"
+  - how: "The page heads, the headings with the dates and the critical notes are the editor's; no statement rests on them. The poem stops at the end of June"
+  - how: "Looked for and not found: a temple of Ceres in Rome, her priests, Liber and Libera beside her (3.512 calls Ariadne Libera, without Ceres)"
+coverage: full
+unread: ""
+
+passages:
+  - id: b1-349
+    passage: "1.349–353"
+    volume: fasti-1
+    pages: [61, 63]
+    topics: [worship]
+    says: >-
+      Ceres was the first god to take pleasure in the blood of a sow. It
+      was the punishment of the animal that had rooted up the young corn
+      with its snout.
+    quotes:
+      - text: "The first to joy in blood of greedy sow was Ceres, who avenged her crops by the just slaughter of the guilty beast"
+        page: 61
+      - text: "routed up in the loose furrows by the snout of bristly swine"
+        page: 63
+    names: [Ceres]
+    note: ""
+  - id: b1-657
+    passage: "1.657–674"
+    volume: fasti-1
+    pages: [83]
+    topics: [festivals, worship, domains]
+    says: >-
+      The Day of Sowing has no fixed date; the priests appoint it when
+      the seed is in the ground. The farmers purify the parish and offer
+      cakes. Earth and Ceres, the mothers of the corn, receive spelt and
+      the flesh of a pregnant sow. Ceres gives the corn its force of
+      life and Earth gives it room.
+    quotes:
+      - text: "nowhere did I find the Day of Sowing"
+        page: 83
+      - text: "Propitiate Earth and Ceres, the mothers of the corn, with their own spelt and flesh of teeming sow"
+        page: 83
+      - text: "Ceres and Earth discharge a common function: the one lends to the corn its vital force, the other lends it room"
+        page: 83
+    names: [Ceres, Earth]
+    note: >-
+      Told among the last days of January (between 1.655 and 1.705).
+  - id: b1-675
+    passage: "1.675–694"
+    volume: fasti-1
+    pages: [83, 85]
+    topics: [worship, domains]
+    says: >-
+      The farmers' prayer to the two goddesses: they improved the old
+      days and replaced acorns by better food. They are asked for rich
+      crops, fair weather and rain at the right time, and for
+      protection from birds, ants and mildew.
+    quotes:
+      - text: "ye who reformed the days of old and replaced the acorns of the oak by food more profitable"
+        page: 83
+      - text: "may the two goddesses grant our prayers"
+        page: 85
+    names: []
+    note: >-
+      The two are Ceres and Earth (1.671–674, scan page 83).
+  - id: b1-704
+    passage: "1.704"
+    volume: fasti-1
+    pages: [85]
+    topics: [domains]
+    says: >-
+      Peace is the nurse of Ceres, and Ceres the foster-child of Peace.
+    quotes:
+      - text: "Peace is the nurse of Ceres, and Ceres is the"
+        page: 85
+    names: [Ceres, Peace]
+    note: >-
+      Compare 4.407: "Ceres delights in peace".
+  - id: b2-519
+    passage: "2.519–520"
+    volume: fasti-1
+    pages: [125]
+    topics: [worship]
+    says: >-
+      The ancients sowed and reaped spelt, and offered the first of the
+      cut spelt to Ceres.
+    quotes:
+      - text: "of the cut spelt they offered the first-fruits to Ceres"
+        page: 125
+    names: [Ceres]
+    note: ""
+  - id: b4-393
+    passage: "4.393–404"
+    volume: fasti-1
+    pages: [243, 245]
+    topics: [festivals, domains, myth]
+    story: ceres-gives-corn
+    says: >-
+      The games of Ceres come in April; her gifts explain them. People
+      once lived on green herbs, leaves and acorns. Ceres was the first
+      to call men to better food, and she made bulls bend their necks to
+      the yoke, so that the soil was turned for the first time.
+    quotes:
+      - text: "Next come the games of Ceres"
+        page: 243
+      - text: "Ceres was the first who invited man to better sustenance and exchanged acorns for more useful food"
+        page: 245
+      - text: "the yoke; then for the first time did the upturned soil behold the sun"
+        page: 245
+    names: [Ceres]
+    note: >-
+      No verse numbers the day; the editor's heading says 12 April (read
+      on the page image, since the stored text is damaged there). The
+      next feast is that of the Ides (4.621).
+  - id: b4-407
+    passage: "4.407–416"
+    volume: fasti-1
+    pages: [245]
+    topics: [worship, domains]
+    says: >-
+      Ceres loves peace. She is content with little, if it is pure:
+      spelt, salt, grains of incense, or torches if there is no incense.
+      The ox is not to be sacrificed to her, for it must plough; the
+      lazy sow is.
+    quotes:
+      - text: "Ceres delights in peace"
+        page: 245
+      - text: "Good Ceres is content with little, if that little be but pure"
+        page: 245
+      - text: "plough; sacrifice the lazy sow"
+        page: 245
+    names: [Ceres]
+    note: ""
+  - id: b4-417
+    passage: "4.417–426"
+    volume: fasti-1
+    pages: [245]
+    topics: [myth, worship, appearance, children]
+    story: abduction-of-persephone
+    says: >-
+      The Trinacrian land, with its three capes, is the favourite home of
+      Ceres, and she owns many cities there, among them Henna. Arethusa
+      had invited the mothers of the gods to a feast, and yellow-haired Ceres came too. Her
+      daughter walked barefoot through the meadows with her companions.
+    quotes:
+      - text: "It is the favourite home of Ceres: she owns many cities, among them fertile Henna with its well-tilled soil"
+        page: 245
+      - text: "yellow-haired goddess had also come to the sacred banquet"
+        page: 245
+    names: [Ceres, Arethusa]
+    note: >-
+      The daughter is "the Virgin" here; her name, Persephone, stands at
+      4.452 (scan page 247).
+  - id: b4-427
+    passage: "4.427–454"
+    volume: fasti-1
+    pages: [247]
+    topics: [myth, children]
+    story: abduction-of-persephone
+    says: >-
+      The girls pick flowers in a shady valley. Persephone strays from
+      the others. Her father's brother sees her and carries her off on
+      his dark horses into his own realm, while she calls for her
+      mother. Her companions look for her in vain.
+    quotes:
+      - text: "Persephone herself plucked dainty crocuses and white lilies"
+        page: 247
+      - text: "Her father’s brother saw her, and no sooner did he see her than he swiftly carried her off and bore her on his dusky steeds into his own realm"
+        page: 247
+      - text: "Ho, dearest mother, they are carrying me away"
+        page: 247
+    names: [Persephone, Dis]
+    note: >-
+      The brother is Dis ("a road is opened up for Dis", same page). The
+      page head calls the girl Proserpine; Ovid's text here has
+      "Persephone".
+  - id: b4-455
+    passage: "4.455–466"
+    volume: fasti-1
+    pages: [249]
+    topics: [myth]
+    story: abduction-of-persephone
+    says: >-
+      Ceres has just come to Henna when she hears the cries. Out of her
+      mind with grief, she runs in search of her daughter like a cow
+      robbed of its calf. She finds the girl's footprints, but swine
+      have spoiled the trail.
+    quotes:
+      - text: "Ceres was startled by the loud lament; she had just come to Henna"
+        page: 249
+      - text: "if swine had not foiled the trail she found"
+        page: 249
+    names: [Ceres]
+    note: ""
+  - id: b4-481
+    passage: "4.481–494"
+    volume: fasti-1
+    pages: [251]
+    topics: [myth, worship, symbols]
+    story: abduction-of-persephone
+    says: >-
+      Ceres fills every place with her laments and asks shepherds and
+      farmers whether a girl has passed. When night comes she kindles
+      two pine-trees at Etna to light her way. That is why a torch is
+      given out at her rites to this day.
+    quotes:
+      - text: "Did a girl pass this way"
+        page: 251
+      - text: "There the goddess kindled two pine-trees to serve her as a light ; hence to this day a torch is given out at the rites of Ceres"
+        page: 251
+    names: [Ceres, Persephone]
+    note: ""
+  - id: b4-495
+    passage: "4.495–508"
+    volume: fasti-1
+    pages: [251]
+    topics: [myth, symbols, worship]
+    story: demeter-at-eleusis
+    says: >-
+      Ceres yokes bridled serpents to her car and crosses the sea dry.
+      In Attica she sits down for the first time on a cold stone, which
+      the people still call the Sorrowful, and stays there for many days
+      under the open sky. What is now the Eleusis of Ceres was then the
+      land of old Celeus.
+    quotes:
+      - text: "she yoked the bitted serpents to her car and roamed, unwetted"
+        page: 251
+      - text: "that stone even now the Cecropids call the Sorrowful"
+        page: 251
+      - text: "what now is named the Eleusis of Ceres was then the plot of land of aged Celeus"
+        page: 251
+    names: [Ceres, Celeus]
+    note: ""
+  - id: b4-509
+    passage: "4.509–530"
+    volume: fasti-1
+    pages: [253]
+    topics: [myth, appearance]
+    story: demeter-at-eleusis
+    says: >-
+      Celeus and his little daughter find the goddess, who has taken the
+      shape of an old woman with a cap on her hair. The girl calls her
+      "mother", and Ceres says that her own daughter was taken from her.
+      They weep with her, and she follows the old man to his hut, where
+      his son lies sick.
+    quotes:
+      - text: "She had disguised herself as an old dame"
+        page: 253
+      - text: "My daughter has been taken from me"
+        page: 253
+    names: []
+    note: >-
+      These lines say "the goddess" and "the old man"; Ceres and Celeus
+      are named at 4.507–508 (scan page 251), Ceres again at 4.547.
+  - id: b4-531
+    passage: "4.531–548"
+    volume: fasti-1
+    pages: [253, 255]
+    topics: [myth, worship, symbols]
+    story: demeter-at-eleusis
+    says: >-
+      On the way she picks a poppy and without thinking tastes it, and
+      so breaks her long fast at nightfall. For this reason the
+      initiates eat when the stars appear. In the hut she kisses the
+      dying boy, and colour and strength come back to him. She gives him
+      poppies in warm milk to make him sleep.
+    quotes:
+      - text: "Hence, because she broke her fast at nightfall, the initiates time their meal by the appearance of the stars"
+        page: 253
+      - text: "deigned to put her lips to the child’s lips. His pallor fled"
+        page: 255
+      - text: "Kind Ceres abstained, and gave the child poppies to drink in warm milk to make him sleep"
+        page: 255
+    names: [Ceres, Metanira]
+    note: >-
+      Metanira is the mother (4.539, scan page 255).
+  - id: b4-549
+    passage: "4.549–562"
+    volume: fasti-1
+    pages: [255]
+    topics: [myth, symbols, domains]
+    story: demeter-at-eleusis
+    says: >-
+      At midnight Ceres takes Triptolemus on her lap, speaks three
+      spells and buries him in the live embers of the hearth, to burn
+      away what is human in him. His mother wakes and snatches him from
+      the fire. The goddess says that he will be mortal, but the first
+      to plough, sow and reap. Then she rises in her winged car with the
+      dragons.
+    quotes:
+      - text: "on the hearth she buried the boy’s body in live embers, that the fire might purge away the burden of humanity"
+        page: 255
+      - text: "will indeed be mortal, but he will be the first to plough and sow and reap"
+        page: 255
+      - text: "passed to her dragons, then soared aloft in her"
+        page: 255
+    names: [Triptolemus]
+    note: >-
+      Ceres is named at 4.547 (same page).
+  - id: b4-575
+    passage: "4.575–584"
+    volume: fasti-1
+    pages: [257]
+    topics: [myth, children]
+    story: abduction-of-persephone
+    says: >-
+      Ceres searches the whole world and then the sky. Helice sends her
+      to the Sun, who tells her that her daughter is the wife of
+      Jupiter's brother and rules the third realm.
+    quotes:
+      - text: "reveal to a wretched mother her daughter Persephone"
+        page: 257
+      - text: "she whom thou seekest is wedded to Jove’s brother and rules the third realm"
+        page: 257
+    names: [Ceres, Persephone, Helice, Sun, Jove]
+    note: ""
+  - id: b4-585
+    passage: "4.585–604"
+    volume: fasti-1
+    pages: [257, 259]
+    topics: [myth, consorts, children]
+    story: abduction-of-persephone
+    says: >-
+      Ceres complains to Jupiter, the father of Persephone, that a
+      robber has her daughter, and asks only to have her back. Jupiter
+      answers that his brother is no shameful son-in-law, but that she
+      may return if she has eaten nothing below.
+    quotes:
+      - text: "If thou dost remember by whom I got Persephone, she ought to have half of thy care"
+        page: 257
+      - text: "only let him restore her and repair his former deeds by new"
+        page: 257
+      - text: "if only she has kept her fast"
+        page: 259
+    names: [Persephone, Jupiter, Thunderer]
+    note: >-
+      Ceres speaks in the first two quotes, to "the Thunderer". They make
+      Jupiter the father of Persephone.
+  - id: b4-605
+    passage: "4.605–618"
+    volume: fasti-1
+    pages: [259]
+    topics: [myth, symbols, domains]
+    story: abduction-of-persephone
+    says: >-
+      Persephone has eaten three grains of a pomegranate. Ceres wants to
+      go down to the underworld herself, until Jupiter promises that her
+      daughter will be in heaven for six months. Then she recovers, sets
+      a wreath of corn ears on her hair, and the idle fields bear a rich
+      harvest.
+    quotes:
+      - text: "did break her fast on three grains enclosed in the tough rind of a pomegranate"
+        page: 259
+      - text: "if Jupiter had not promised that Persephone should be in heaven for twice three months"
+        page: 259
+      - text: "set wreaths of corn ears on her hair ; and the laggard fields yielded a plenteous harvest"
+        page: 259
+    names: [Ceres, Persephone, Jupiter]
+    note: >-
+      The messenger is "The Herald God" (same page). The underworld is
+      "the Taenarian vale".
+  - id: b4-619
+    passage: "4.619–620"
+    volume: fasti-1
+    pages: [259]
+    topics: [festivals, worship, symbols]
+    says: >-
+      White is the colour of Ceres. At her festival people wear white
+      robes and no dark wool.
+    quotes:
+      - text: "White is Ceres’ proper colour ; put on white robes at Ceres’ festival ; now no one wears dun-coloured wool"
+        page: 259
+    names: [Ceres]
+    note: >-
+      The festival is "Cerialibus" in the Latin (4.619). Repeated at
+      5.355–358 (scan page 309), where the white is explained by the
+      whitening of the ripe harvest.
+  - id: b4-679
+    passage: "4.679–682"
+    volume: fasti-1
+    pages: [263, 265]
+    topics: [festivals]
+    says: >-
+      Some days after the Ides of April there are horse races in the
+      Circus, and foxes are let loose with burning torches tied to their
+      backs.
+    quotes:
+      - text: "the horses will be in the Circus, each"
+        page: 263
+      - text: "the reason why foxes are let loose with torches tied to their"
+        page: 265
+    names: []
+    note: >-
+      Ceres is not named here; 4.711 places the burning at her festival.
+      By the verses the day is the third after the setting of the
+      Hyades, which falls on the fourth day after the Ides (4.677–680);
+      the editor's heading says 19 April.
+  - id: b4-701
+    passage: "4.701–712"
+    volume: fasti-1
+    pages: [265, 267]
+    topics: [festivals, myth]
+    story: foxes-of-carseoli
+    says: >-
+      At Carseoli a boy once wrapped a vixen that had stolen hens in
+      straw and set fire to her. She escaped and burned the crops. As a
+      punishment of the whole kind a fox is burned at the festival of
+      Ceres.
+    quotes:
+      - text: "The captive brute he wrapped in straw and hay, and set a light to her"
+        page: 265
+      - text: "to punish the species a fox is burned at the festival of Ceres"
+        page: 267
+    names: [Ceres]
+    note: >-
+      An old host of the poet tells it (4.687–691, scan page 265).
+  - id: b5-355
+    passage: "5.355–358"
+    volume: fasti-1
+    pages: [309]
+    topics: [festivals, symbols]
+    says: >-
+      White robes are given out at the festival of Ceres, perhaps
+      because the harvest whitens when the ears are ripe.
+    quotes:
+      - text: "white robes are given out at the festival of Ceres"
+        page: 309
+      - text: "the harvest whitens when the ears are ripe"
+        page: 309
+    names: [Ceres, Flora]
+    note: >-
+      The poet asks Flora whether this is the reason; she nods.
+  - id: b6-285
+    passage: "6.285–288"
+    volume: fasti-1
+    pages: [357]
+    topics: [parents, siblings, children]
+    says: >-
+      Juno, Ceres and Vesta were the daughters of Ops by Saturn. Juno
+      and Ceres married and had children.
+    quotes:
+      - text: "Juno and Ceres were born of Ops by Saturn’s seed"
+        page: 357
+      - text: "both are reported to have had offspring"
+        page: 357
+    names: [Ceres, Juno, Vesta, Ops, Saturn]
+    note: >-
+      The poet gives it as a report: "They say".
+
+silent:
+  - topic: birth
+    how: "Only her parents are given (6.285–286); no line tells of her birth."

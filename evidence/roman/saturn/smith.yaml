@@ -1,0 +1,406 @@
+god: roman/saturn
+source: smith
+harvested: 2026-12-24
+
+search:
+  - how: "node tools/sources/find.ts roman/saturn --source smith --content text --count: 94 hits (18 sure, 76 to read). All 76 lines were looked at: most are the title of Macrobius' Saturnalia in references; the rest are the god"
+  - how: "Read whole: Saturnus, Ops, Sterculius (Stercutius, Sterquilinus), Lua, Entoria, Saturnius, Saturnia, Consentes Dii, the article on Lactans and Lacturnus"
+  - how: "Read in part, around the name: Hostilius (No. 2, the king), Augurinus (II. No. 1), Auruncus, Faunus, Picus, Rhea, Triton, Janus, Demeter (its Roman part), Moneta"
+  - how: "Read and left out: coins with his head, Lacturnus (Hartung's opinion that it is a surname of Saturn: smith-2, scan page 717), Triton (repeats the pediment of the temple), astronomical signs"
+  - how: "The article Saturnus sends the reader for the Saturnalia to the Dictionary of Antiquities, which is not among the sources"
+coverage: partial
+unread: >-
+  The hits in articles about persons and Greek figures (coins, a boast
+  before an emperor) were seen only as single lines. The refs in the notes
+  were copied from the articles and were not looked up.
+
+passages:
+  - id: saturnus-1
+    passage: "Saturnus"
+    volume: smith-3
+    pages: [738]
+    topics: [domains]
+    says: >-
+      Saturn is a mythical king of Italy who was held to have introduced
+      agriculture and the habits of civilised life.
+    quotes:
+      - text: "mythical king of Italy to whom was ascribed the introduction of agriculture and the habits of civilised life in general"
+        page: 738
+    names: ["Saturnus"]
+    note: >-
+      Further on the article calls him a god ("the story related of the
+      god").
+
+  - id: saturnus-2
+    passage: "Saturnus"
+    volume: smith-3
+    pages: [738]
+    topics: [names]
+    says: >-
+      The name is connected with the Latin verb for sowing. From sowing he
+      is rightly called the one who introduced civilisation and social
+      order, for both are inseparable from agriculture.
+    quotes:
+      - text: "connected with the verb sero, sevi, satum"
+        page: 738
+      - text: "deriving his name from sowing, is justly called the introducer of civilisation and social order"
+        page: 738
+    names: ["Saturnus"]
+    note: >-
+      Smith's derivation; he admits that the vowel differs in length ("the
+      different quantity").
+
+  - id: saturnus-3
+    passage: "Saturnus"
+    volume: smith-3
+    pages: [738]
+    topics: [other]
+    says: >-
+      The ancients always identified Saturn with the Greek Cronos. Smith
+      finds no likeness between the attributes of the two, except that each
+      was held to be the oldest divinity of his country. He finds Saturn
+      much more like Demeter.
+    quotes:
+      - text: "the ancients themselves invariably identify Saturnus with the Greek Cronos"
+        page: 738
+      - text: "both were regarded as the most ancient divinities in their respective countries"
+        page: 738
+    names: ["Saturnus", "Cronos", "Demeter"]
+    note: >-
+      The pairing of the two gods. The comparison is Smith's opinion.
+
+  - id: saturnus-4
+    passage: "Saturnus"
+    volume: smith-3
+    pages: [738]
+    topics: [myth]
+    story: saturn-in-latium
+    says: >-
+      In the reign of Janus Saturn came to Italy. Janus received him as a
+      guest, and he made a settlement on the Capitoline hill, which was
+      called the Saturnian hill after him.
+    quotes:
+      - text: "in the reign of Janus he came to Italy, was hospitably received by Janus, and formed a settlement on the Capitoline hill, which was hence called the Saturnian hill"
+        page: 738
+    names: ["Janus", "Saturnian hill"]
+    note: >-
+      "He" is Saturn ("the story related of the god, is that"). Refs as
+      printed: Virg. Aen. viii. 314; Macrob. Sat. i. 10; P. Vict. De Orig.
+      Gent. Rom. 1.
+
+  - id: saturnus-5
+    passage: "Saturnus"
+    volume: smith-3
+    pages: [738]
+    topics: [myth, domains, names]
+    story: saturn-in-latium
+    says: >-
+      Saturn taught the people agriculture, ended their savage way of life
+      and led them to order, peaceful occupations and morality. So the
+      whole country was called Saturnia, the land of plenty.
+    quotes:
+      - text: "then made the people acquainted with agriculture, suppressed their savage mode of life, and led them to order, peaceful occupations, and morality"
+        page: 738
+      - text: "the whole country was called Saturnia or the land of plenty"
+        page: 738
+    names: ["Saturn", "Saturnia"]
+    note: >-
+      Refs as printed: Virg. Aen. viii. 358; Justin. xliii. 1; Macrob. Sat.
+      i. 7; Varro, De Ling. Lat. v. 42; Fest. s.v. Saturnia.
+
+  - id: saturnus-6
+    passage: "Saturnus"
+    volume: smith-3
+    pages: [738]
+    topics: [myth]
+    story: saturn-in-latium
+    says: >-
+      His reign was thought of as the golden age of Italy, above all of the
+      Aborigines, his subjects.
+    quotes:
+      - text: "the golden age of Italy, and more especially of the Aborigines, his subjects"
+        page: 738
+    names: ["Aborigines"]
+    note: >-
+      The sentence begins "His reign is, moreover, conceived"; "his" is
+      Saturn's.
+
+  - id: saturnus-7
+    passage: "Saturnus"
+    volume: smith-3
+    pages: [738]
+    topics: [consorts]
+    says: >-
+      His wife was Ops, the representative of plenty.
+    quotes:
+      - text: "his wife was Ops, the representative of plenty"
+        page: 738
+    names: ["Ops"]
+    note: >-
+      "His" is Saturn's, named earlier in the paragraph.
+
+  - id: saturnus-8
+    passage: "Saturnus"
+    volume: smith-3
+    pages: [738]
+    topics: [myth, names, worship]
+    story: saturn-in-latium
+    says: >-
+      Saturn suddenly disappeared, taken from earth to the abodes of the
+      gods. Janus is said to have set up an altar to him in the forum at
+      once. Latium, it is told, has its name (from lateo) from this
+      disappearance. For the same reason some regarded Saturn as a divinity
+      of the nether world.
+    quotes:
+      - text: "disappeared, being removed from earth to the abodes of the gods, and immediately after Janus is said to have erected an altar to Saturn in the forum"
+        page: 738
+      - text: "from this disappearance of"
+        page: 738
+      - text: "regarded by some as a divinity of the nether world"
+        page: 738
+    names: ["Saturn", "Janus", "Latium"]
+    note: >-
+      The article does not translate lateo. Refs as printed: Macrob. Sat. i.
+      7; Arnob. iv. 24; Ov. Fast. i. 238; Plut. Quaest. Rom. 24.
+
+  - id: saturnus-9
+    passage: "Saturnus"
+    volume: smith-3
+    pages: [738, 739]
+    topics: [worship]
+    says: >-
+      The temple of Saturn stood at the foot of the Capitoline hill, on the
+      road that leads up to the Capitol. It held the public treasury, and
+      many laws were kept in it.
+    quotes:
+      - text: "on the road leading up the Capitol, there stood in aftertimes the temple of Saturn"
+        page: 738
+      - text: "the temple itself contained the public treasury, and many laws also were deposited in it"
+        page: 739
+    names: ["Saturn"]
+    note: >-
+      In the pediment were two figures like Tritons with horns, whose lower
+      parts grew out of the ground (scan page 739). The article on Plancus
+      (smith-3, scan page 395) says that he built the temple of Saturn to
+      please the emperor Augustus. Refs as printed: Dionys. vi. 1; Liv. xli. 27; Macrob. Sat. i. 8; Serv. ad Aen. viii.
+      319.
+
+  - id: saturnus-10
+    passage: "Saturnus"
+    volume: smith-3
+    pages: [738, 739]
+    topics: [appearance, symbols]
+    says: >-
+      The statue of Saturn was hollow and filled with oil, probably to mark
+      the wealth of Latium in olives. In his hand he held a crooked pruning
+      knife, and a woollen band was wound about his feet.
+    quotes:
+      - text: "The statue of Saturnus was hollow and filled with oil"
+        page: 738
+      - text: "in his hand he held a crooked pruning knife, and his feet were"
+        page: 738
+      - text: "with a woollen riband"
+        page: 739
+    names: ["Saturnus"]
+    note: >-
+      The reason for the oil is Smith's opinion ("probably"). Refs as
+      printed: Plin. H. N. xv. 7. 7; Virg. Aen. vii. 179; Arnob. vi. 12;
+      Martial, xi. 6. 1.
+
+  - id: saturnus-11
+    passage: "Saturnus"
+    volume: smith-3
+    pages: [739]
+    topics: [domains]
+    says: >-
+      Saturn and Ops protected agriculture, and all vegetation and
+      everything that made it grow was under their care.
+    quotes:
+      - text: "not only the protectors of agriculture, but all vegetation was under their care, as well as every thing which promoted their growth"
+        page: 739
+    names: ["Saturn", "Ops"]
+    note: >-
+      Ref as printed: Macrob. Sat. i. 7, 10.
+
+  - id: hostilius-1
+    passage: "Hostilius"
+    volume: smith-2
+    pages: [544]
+    topics: [festivals]
+    says: >-
+      In the war with the Sabines king Tullus Hostilius was hard pressed.
+      He vowed a yearly festival to Saturn and Ops. After his victory he
+      kept the vow, and its records were the feasts Saturnalia and Opalia.
+    quotes:
+      - text: "festival to Saturn and Ops"
+        page: 544
+      - text: "its records were the feasts Saturnalia and Opalia"
+        page: 544
+    names: ["Saturn", "Ops", "Saturnalia", "Opalia", "Tullus Hostilius"]
+    note: >-
+      The article tells this as legend. No date of the year is given for
+      the feasts.
+
+  - id: augurinus-1
+    passage: "Augurinus"
+    volume: smith-1
+    pages: [437]
+    topics: [festivals, worship, variant]
+    says: >-
+      In 497 B.C., when M. Minucius Augurinus was consul, the temple of
+      Saturn was dedicated and the Saturnalia were instituted.
+    quotes:
+      - text: "in which year the temple of Saturn was dedicated and the Saturnalia instituted"
+        page: 437
+    names: ["Saturn", "Saturnalia", "M. Minucius Augurinus"]
+    note: >-
+      Variant: against hostilius-1, where the Saturnalia go back to king
+      Tullus Hostilius. The article Auruncus (smith-1, scan page 462) says
+      that by some accounts Post. Cominius Auruncus dedicated the temple in
+      497 by a decree of the senate. Refs as printed: Liv. ii. 21; Dionys.
+      vi. 1.
+
+  - id: ops-1
+    passage: "Ops"
+    volume: smith-3
+    pages: [51]
+    topics: [consorts, worship]
+    says: >-
+      Ops, the goddess of plenty and fertility, was regarded as the wife of
+      Saturn and so as protectress of everything connected with
+      agriculture. She had temples and festivals in common with him.
+    quotes:
+      - text: "OPS, a female Roman divinity of plenty and fertility"
+        page: 51
+      - text: "as the wife of Saturnus"
+        page: 51
+      - text: "she had both temples and festivals in common with him"
+        page: 51
+    names: ["Ops", "Saturnus"]
+    note: >-
+      Her own festivals are the Opalia and Opiconsivia (same article). The
+      article Rhea (smith-3, scan page 661) calls Ops, the wife of Saturn,
+      the mother of Jupiter. Refs as printed: Fest. p. 186; Macrob. Sat. i. 10, 12; Liv. xxxix. 22.
+
+  - id: sterculius-1
+    passage: "Sterculius"
+    volume: smith-3
+    pages: [919]
+    topics: [names, domains]
+    says: >-
+      Sterculius, Stercutius or Sterquilinus is a surname of Saturn. It
+      comes from the word for manure, because he had helped agriculture by
+      teaching the people to use it.
+    quotes:
+      - text: "a surname of Saturnus, derived from"
+        page: 919
+      - text: "he had promoted agriculture by teaching the people the use of manure"
+        page: 919
+    names: ["Sterculius", "Stercutius", "Sterquilinus", "Saturnus"]
+    note: >-
+      Some Romans, the article adds, gave the surname to Picumnus, the son
+      of Faunus. Refs as printed: Macrob. Sat. i. 7; Serv. ad Aen. ix. 4, x.
+      76; Lactant. i. 20; Plin. H. N. xvii. 9.
+
+  - id: lua-1
+    passage: "Lua"
+    volume: smith-2
+    pages: [821]
+    topics: [consorts, other]
+    says: >-
+      Lua, also called Lua mater or Lua Saturni, was an early Italian
+      goddess whose worship was later forgotten. Arms taken from a defeated
+      enemy were sometimes dedicated to her and burnt. She may be the same
+      as Ops, the wife of Saturn.
+    quotes:
+      - text: "LUA, also called Lua mater or Lua Saturni"
+        page: 821
+      - text: "no other than Ops, the wife of Saturn"
+        page: 821
+    names: ["Lua", "Lua Saturni", "Ops", "Saturn"]
+    note: >-
+      That she is Ops is Smith's guess ("It may be"). Refs as printed: Liv.
+      viii. 1, xlv. 33; Gellius, xiii. 22.
+
+  - id: picus-1
+    passage: "Picus"
+    volume: smith-3
+    pages: [377]
+    topics: [children]
+    says: >-
+      Picus, a Latin prophetic divinity, is described as a son of Saturn or
+      of Sterculus. He is the father of Faunus.
+    quotes:
+      - text: "described as a son of Saturnus or Sterculus"
+        page: 377
+      - text: "the father of Faunus"
+        page: 377
+    names: ["Picus", "Saturnus", "Sterculus", "Faunus"]
+    note: >-
+      Refs as printed: Ov. Met. xiv. 320, 338, Fast. iii. 291; Virg. Aen.
+      vii. 48; Serv. ad Aen. x. 76.
+
+  - id: saturnius-1
+    passage: "Saturnius"
+    volume: smith-3
+    pages: [738]
+    topics: [children]
+    says: >-
+      Saturnius means a son of Saturn, and is used as a surname of Jupiter
+      and of Neptune.
+    quotes:
+      - text: "that is, a son of Saturnus, and accordingly used as a surname of Jupiter and Neptune"
+        page: 738
+    names: ["Saturnius", "Saturnus", "Jupiter", "Neptune"]
+    note: >-
+      Refs as printed: Virg. Aen. iv. 372, v. 799.
+
+  - id: saturnia-1
+    passage: "Saturnia"
+    volume: smith-3
+    pages: [735]
+    topics: [children]
+    says: >-
+      Saturnia means a daughter of Saturn, and is used as a surname of Juno
+      and of Vesta.
+    quotes:
+      - text: "that is, a daughter of Saturnus, and accordingly used as a surname of Juno and Vesta"
+        page: 735
+    names: ["Saturnia", "Saturnus", "Juno", "Vesta"]
+    note: >-
+      Refs as printed: Virg. Aen. i. 23, xii. 156; Ov. Fast. i. 265, vi.
+      383.
+
+  - id: entoria-1
+    passage: "Entoria"
+    volume: smith-2
+    pages: [35]
+    topics: [children, myth, worship]
+    story: saturn-and-entoria
+    says: >-
+      Cronos (Saturn) was the guest of a Roman countryman, had four sons by
+      his daughter Entoria, Janus, Hymnus, Faustus and Felix, and taught
+      the father to grow vines and make wine. The neighbours, drunk for the
+      first time, took it for poison and stoned the man, and his grandsons
+      hanged themselves in grief. Long after, during a plague, Lutatius
+      Catulus had a temple built to Cronos on the Tarpeian rock, with an
+      altar with four faces.
+    quotes:
+      - text: "Cronos (Saturn) who was once hospitably received by him"
+        page: 35
+      - text: "the father of four sons, Janus, Hymnus, Faustus, and Felix"
+        page: 35
+      - text: "caused a temple to be erected to Cronos on the Tarpeian rock, and in it an altar with four faces"
+        page: 35
+    names: ["Entoria", "Cronos", "Saturn", "Janus", "Hymnus", "Faustus", "Felix", "Lutatius Catulus"]
+    note: >-
+      The article prints Cronos and only once "(Saturn)". A late Greek
+      tale; ref as printed: Plut. Parall. Gr. et Rom. 9.
+
+silent:
+  - topic: parents
+    how: "Nothing in the articles read; the Greek parents stand under Cronus."
+  - topic: siblings
+    how: "Nothing in the articles read."
+  - topic: birth
+    how: "Nothing in the articles read."

@@ -1,0 +1,61 @@
+god: roman/vesta
+source: livy
+harvested: 2026-12-24
+
+search:
+  - how: "node tools/sources/find.ts roman/vesta --source livy --content text: 1 hit (1 sure), on scan page 111, read in context"
+  - how: "The stored text of the volume was searched for Vesta and Vestal, in Latin too. In book 1 this gave scan page 57 (the Vestal) besides the hit; the footnote on Tarpeia (a Vestal) is the editor's"
+  - how: "Pages read whole in the English: 45, 51, 57, 59, 107, 109, 111, 139, 153, 157. The other pages of book 1 were not read"
+  - how: "The volume also holds book 2, which is not in the list of sources (docs/SOURCES.md, row 13: book 1). Its places on Vestals were not harvested"
+coverage: full
+unread: ""
+
+passages:
+  - id: l1-3-11
+    work: history
+    passage: "1.3.11"
+    volume: livy-1
+    pages: [57]
+    topics: [worship, myth]
+    story: birth-of-romulus-and-remus
+    says: >-
+      Amulius, who had driven out his brother Numitor, made his
+      brother's daughter Rhea Silvia a Vestal. It looked like an honour,
+      but as a virgin for life she could have no children.
+    quotes:
+      - text: "appointed a Vestal under pretence of honouring her, and by consigning her to perpetual virginity, deprived her of the hope of children"
+        page: 57
+    names: ["Rhea Silvia", Vestal, Amulius]
+    note: >-
+      This is at Alba, before Rome was founded. What follows, 1.4.1–3, is
+      in the file of Mars.
+  - id: l1-20-3
+    work: history
+    passage: "1.20.3"
+    volume: livy-1
+    pages: [111]
+    topics: [worship]
+    says: >-
+      King Numa chose virgins for the service of Vesta. This priesthood
+      came from Alba. He gave them pay from the public treasury, so that
+      they could be always in the temple, and made them holy by the rule
+      of virginity and other observances.
+    quotes:
+      - text: "he designated virgins for Vesta's service"
+        page: 111
+      - text: "That they might be perpetual priestesses of the temple, he assigned them a stipend from the public treasury"
+        page: 111
+      - text: "by the rule of virginity and other observances invested them with awe and sanctity"
+        page: 111
+    names: [Vesta]
+    note: >-
+      "He" is Numa (1.19.1–5, scan pages 107, 109). The number of the
+      virgins is not given.
+
+silent:
+  - topic: festivals
+    how: "The one hit names no feast."
+  - topic: domains
+    how: "The one hit does not say what Vesta is goddess of."
+  - topic: symbols
+    how: "The one hit names none, nor the fire."

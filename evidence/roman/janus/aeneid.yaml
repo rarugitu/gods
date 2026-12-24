@@ -1,0 +1,97 @@
+god: roman/janus
+source: aeneid
+harvested: 2026-12-24
+
+search:
+  - how: "node tools/sources/find.ts roman/janus --source aeneid --content text: 8 hits (all sure), all read in context on their whole English pages; four are the poem and were kept, the others stand in the editor's footnotes (1.294, 7.607, 8.358, 9.642) and were not harvested. The poem was searched once for eight gods (Juno, Minerva, Mars, Venus, Vesta, Janus, Saturn, Ceres): each of the 145 English pages with a hit for any of them was read whole"
+  - how: "The Latin pages were searched for Ianus and its cases, also as misread: nothing more"
+  - how: "Left out because the lines do not name him: 1.293–296, the closing of the gates of war in Jupiter's prophecy, which only the footnote ties to the temple of Janus"
+  - how: "Every address was set by the stored Latin of the facing page, its lines counted and compared with the margin numbers"
+coverage: full
+unread: ""
+
+passages:
+  - id: b7-177
+    passage: "7.177–182"
+    volume: aeneid-2
+    pages: [27]
+    topics: [appearance, worship]
+    says: >-
+      In the vestibule of the old palace of Picus, in the city of
+      Latinus, stand cedar images of the forefathers: Italus, Sabinus,
+      aged Saturn and two-faced Janus, with other kings from the
+      beginning.
+    quotes:
+      - text: "aged Saturn, and the likeness of two-faced Janus—all standing in the vestibule"
+        page: 27
+    names: ["two-faced Janus", Saturn]
+    note: >-
+      The house is the shrine and senate-house of the Latins (7.170–176,
+      same page).
+  - id: b7-607
+    passage: "7.607–615"
+    volume: aeneid-2
+    pages: [57]
+    topics: [domains, worship]
+    says: >-
+      The twin gates of War are shut by a hundred bronze bolts and the
+      strength of iron, and Janus their guardian never leaves the
+      threshold. When the Fathers have decided on war, the Consul himself
+      opens them.
+    quotes:
+      - text: "a hundred brazen bolts close them, and the eternal strength of iron, and Janus their guardian never quits the threshold"
+        page: 57
+      - text: "with his own hand unbars the grating portals"
+        page: 57
+    names: [Janus]
+    note: >-
+      The poet speaks of a custom of Latium that Rome still keeps
+      (7.601–603, same page). In the story it is not Janus but the queen
+      of the gods who forces the gates open (7.620–622, scan page 59).
+  - id: b8-355
+    passage: "8.355–358"
+    volume: aeneid-2
+    pages: [97]
+    topics: [myth, names]
+    story: saturn-in-latium
+    says: >-
+      Evander shows Aeneas two old towns with fallen walls on the site of
+      Rome. Father Janus built one fort and Saturn the other; one was
+      called Janiculum, the other Saturnia.
+    quotes:
+      - text: "This fort father Janus built, that Saturn; Janiculum was this called, that Saturnia"
+        page: 97
+    names: ["father Janus", Saturn]
+    note: >-
+      Evander speaks. The lines do not say that the two reigned together.
+  - id: b12-197
+    passage: "12.197–201"
+    volume: aeneid-2
+    pages: [325]
+    topics: [worship, appearance]
+    says: >-
+      Latinus swears to the treaty with Aeneas by Earth, Sea and Stars, by
+      the two children of Latona, by two-faced Janus and by the gods
+      below.
+    quotes:
+      - text: "By these same Powers"
+        page: 325
+      - text: "and two-faced Janus, and the might of gods below"
+        page: 325
+    names: ["two-faced Janus"]
+    note: >-
+      Latinus speaks.
+
+silent:
+  - topic: parents
+    how: "No hit names his father or mother."
+  - topic: siblings
+    how: "No hit names a brother or sister."
+  - topic: consorts
+    how: "No hit names a wife."
+  - topic: children
+    how: "No hit names a child. His image stands among the forefathers of Latinus (7.177–182), without a line of descent."
+  - topic: birth
+    how: "No hit speaks of his birth."
+  - topic: festivals
+    how: "No hit names a feast day of Janus."

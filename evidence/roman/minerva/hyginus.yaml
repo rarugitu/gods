@@ -1,0 +1,39 @@
+god: roman/minerva
+source: hyginus
+harvested: 2026-12-24
+
+search:
+  - how: "node tools/sources/find.ts roman/minerva --source hyginus --content text --count: 46 hits, all sure"
+  - how: "evidence/greek/ has the Greek stories of this source under the counterpart; its list of fables was used to find those with a Roman trait or a telling of their own. Read in the stored text by this harvester: scan pages 71–74, 78, 79, 88, 150, 188, 192, 201 and 202 (fable 252), 205–207, 210, 214 and 215 (of 88, 150, 188, 192, 201, 202, 206, 207, 210, 214 and 215 a part only)"
+  - how: "The whole volume was searched for Saturn, Roma, Latin, Lavin, Capitol, Vestal, Vestae, Palladi, sacerd, festum, templum, Quirin, Romul, Remus, lupa, Ilia and Aenea"
+  - how: "Kept: the genealogies only. The fables with Minerva are Greek stories"
+  - how: "The text is Latin and no translation is listed: every `says` is the harvester's own summary. `names` gives the forms as printed, with the usual recognition errors undone (stored 'lovis', 'love', 'luno' are Iovis, Iove, Iuno); they were not compared with the page images. Quotes are as stored"
+coverage: partial
+unread: >-
+  The Greek fables with a hit were not read again here;
+  evidence/greek/athena/hyginus.yaml has them. They were left out on
+  purpose.
+
+passages:
+  - id: g12-1
+    work: genealogies
+    passage: "p. 12"
+    volume: hyginus
+    pages: [74]
+    topics: [parents, birth]
+    says: >-
+      From the head of Jupiter was born Minerva.
+    quotes:
+      - text: "Ex lovis capite Minerva"
+        page: 74
+    names: ["Iovis", "Minerva"]
+    note: >-
+      No mother is named.
+
+silent:
+  - topic: names
+    how: "No by-name of the goddess is explained in the passages read."
+  - topic: worship
+    how: "No Roman cult of the deity in the search named above; the temples and rites that the fables name are Greek."
+  - topic: festivals
+    how: "No festival in the search named above."

@@ -1,0 +1,171 @@
+god: roman/saturn
+source: hyginus
+harvested: 2026-12-24
+
+search:
+  - how: "node tools/sources/find.ts roman/saturn --source hyginus --content text --count: 17 hits, all sure"
+  - how: "evidence/greek/ has the Greek stories of this source under the counterpart; its list of fables was used to find those with a Roman trait or a telling of their own. Read in the stored text by this harvester: scan pages 71–74, 78, 79, 88, 150, 188, 192, 201 and 202 (fable 252), 205–207, 210, 214 and 215 (of 88, 150, 188, 192, 201, 202, 206, 207, 210, 214 and 215 a part only)"
+  - how: "The whole volume was searched for Saturn, Roma, Latin, Lavin, Capitol, Vestal, Vestae, Palladi, sacerd, festum, templum, Quirin, Romul, Remus, lupa, Ilia and Aenea"
+  - how: "Kept: the genealogies, fables 138, 139 and 220, and the temple of Saturn at Rome in fable 261"
+  - how: "The text is Latin and no translation is listed: every `says` is the harvester's own summary. `names` gives the forms as printed, with the usual recognition errors undone (stored 'lovis', 'love', 'luno' are Iovis, Iove, Iuno); they were not compared with the page images. Quotes are as stored"
+coverage: partial
+unread: >-
+  Fable 150 (the Titans urged by Juno to give the kingship back to
+  Saturn) stands in evidence/roman/jupiter/hyginus.yaml and was not
+  harvested again. The hits in the editor's notes were not read as
+  passages.
+
+passages:
+  - id: g9-1
+    work: genealogies
+    passage: "p. 9–10"
+    volume: hyginus
+    pages: [71, 72]
+    topics: [parents, siblings]
+    says: >-
+      Of Aether and Earth were born Tartarus, Pontus and the Titans;
+      in the list that follows stand Saturn and Ops.
+    quotes:
+      - text: "Ex Aethere et Terra Tartarus Pontus"
+        page: 71
+      - text: "Saturnus Ops"
+        page: 72
+    names: ["Aethere", "Terra", "Titanes", "Saturnus", "Ops"]
+    note: >-
+      The list is damaged and the editor changed its order, so that
+      Saturn and Ops are among the Titans follows from its layout
+      only. By it they are brother and sister.
+
+  - id: g11-1
+    work: genealogies
+    passage: "p. 11"
+    volume: hyginus
+    pages: [73]
+    topics: [children, consorts]
+    says: >-
+      Of Saturn and Ops were born Vesta, Ceres, Juno, Pluto, Neptune
+      and Jupiter.
+    quotes:
+      - text: "Ex Saturno et Ope: Vesta Ceres luno Pluto Neptunus lupiter"
+        page: 73
+    names: ["Saturno", "Ope", "Vesta", "Ceres", "Iuno", "Pluto", "Neptunus", "Iupiter"]
+    note: >-
+      The order proves nothing about age: the editor changed the order
+      of the three brothers (apparatus).
+
+  - id: g11-2
+    work: genealogies
+    passage: "p. 11"
+    volume: hyginus
+    pages: [73]
+    topics: [consorts, children]
+    says: >-
+      Of Saturn and Philyra were born Chiron and Dolops.
+    quotes:
+      - text: "Ex Saturno et Philyra: Chiron Dolops"
+        page: 73
+    names: ["Saturno", "Philyra", "Chiron", "Dolops"]
+    note: ""
+
+  - id: f138-1
+    work: fabulae
+    passage: "138 p. 16"
+    volume: hyginus
+    pages: [78]
+    topics: [myth, consorts, children]
+    story: philyra
+    says: >-
+      While Saturn searched for Jupiter through the lands, he lay in
+      Thrace with Philyra, the daughter of Ocean, changed into a
+      horse. She bore him the centaur Chiron, who is said to have been
+      the first to find the art of healing. When Philyra saw what a
+      strange shape she had borne, she asked Jupiter to change her,
+      and she became a linden tree.
+    quotes:
+      - text: "Oceani filia in equum conversus concubuit"
+        page: 78
+      - text: "philyram hoc est tiliam commutata est"
+        page: 78
+    names: ["Saturnus", "Iovem", "Philyra", "Oceani", "Chironem"]
+    note: >-
+      A Greek story. Philyra is Greek for the linden (tilia), as the
+      last words show. The first quote begins inside the name, which
+      is broken over the line end.
+
+  - id: f139-1
+    work: fabulae
+    passage: "139 p. 17"
+    volume: hyginus
+    pages: [79]
+    topics: [myth, consorts, children]
+    story: birth-of-zeus
+    says: >-
+      Saturn had thrown Orcus down under Tartarus and Neptune under
+      the waves, for he knew that a son of his would take his
+      kingship. When Ops had borne Jupiter and Saturn asked for the
+      child, she showed him a wrapped stone, and he swallowed it. When
+      he noticed, he searched for Jupiter through the lands; but Juno
+      carried Jupiter to Crete.
+    quotes:
+      - text: "Saturnus Orcum sub tartara deiecerat et Neptunum sub undas"
+        page: 79
+      - text: "illa lapidem *involutum ostendit"
+        page: 79
+      - text: "quod cum sensisset, coepit lovem quaerere per terras"
+        page: 79
+    names: ["Saturnus", "Opis", "Iovem", "Iuno", "Orcum", "Neptunum"]
+    note: >-
+      The reason for the deed rests partly on words that the editor
+      supplied. The heading "Curetes" is supplied.
+
+  - id: f220-1
+    work: fabulae
+    passage: "220 p. 130"
+    volume: hyginus
+    pages: [192]
+    topics: [myth]
+    story: cura
+    says: >-
+      Cura (Care) had shaped a figure out of mud, Jupiter had given it
+      breath and Tellus its body, and they disputed over its name.
+      They took Saturn as judge. He said that Cura, who first shaped
+      it, should possess it as long as it lives, and that it should be
+      called homo, since it seems to be made of humus, earth.
+    quotes:
+      - text: "sumpserunt Satumum iudicem"
+        page: 192
+      - text: "homo vocetur quoniam ex humo videtur esse factus"
+        page: 192
+    names: ["Saturnum", "Cura", "Iovis", "Tellus"]
+    note: >-
+      The verdict has a gap where Jupiter and Tellus receive their
+      share. Stored "Satumum" is Saturnum. More in
+      evidence/roman/jupiter/hyginus.yaml.
+
+  - id: f261-1
+    work: fabulae
+    passage: "261 p. 145"
+    volume: hyginus
+    pages: [207]
+    topics: [worship]
+    says: >-
+      The bones of Orestes were brought from Aricia to Rome and buried
+      in front of the temple of Saturn, which stands before the slope
+      that leads up to the Capitol, next to the temple of Concord.
+    quotes:
+      - text: "condita ante templum Saturni, quod est ante clivum capitolinum iuxta Concordiae templum"
+        page: 207
+    names: ["Saturni", "Orestis", "Aricia", "Concordiae"]
+    note: >-
+      The fable stands in square brackets: the editor holds it to be a
+      later addition.
+
+silent:
+  - topic: names
+    how: "No name of the god is explained in the passages read."
+  - topic: symbols
+    how: "Nothing in the passages read."
+  - topic: festivals
+    how: "No festival in the search named above."
+  - topic: appearance
+    how: "Nothing in the passages read."

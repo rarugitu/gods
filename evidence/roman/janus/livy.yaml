@@ -1,0 +1,82 @@
+god: roman/janus
+source: livy
+harvested: 2026-12-24
+
+search:
+  - how: "node tools/sources/find.ts roman/janus --source livy --content text: 2 hits (2 sure), on scan pages 107 and 157, both read in context"
+  - how: "The stored text of the volume was searched for Janus, Ianus and Iane (stored as 'lanum' and 'lane') as well; in book 1 it gave no other place"
+  - how: "Pages read whole in the English: 45, 51, 57, 59, 107, 109, 111, 139, 153, 157. The other pages of book 1 were not read"
+  - how: "The volume also holds book 2, which is not in the list of sources (docs/SOURCES.md, row 13: book 1); it was not harvested"
+coverage: full
+unread: ""
+
+passages:
+  - id: l1-19-2
+    work: history
+    passage: "1.19.2"
+    volume: livy-1
+    pages: [107]
+    topics: [worship, domains]
+    says: >-
+      To make his warlike people gentler, King Numa built the temple of
+      Janus at the bottom of the Argiletum as a sign of peace and war.
+      Open, it meant that the nation was in arms; closed, that all the
+      peoples round about were at peace.
+    quotes:
+      - text: "built the temple of Janus at the bottom of the Argiletum, as an index of peace and war"
+        page: 107
+      - text: "when open it might signify that the nation was in arms, when closed that all the peoples round about were pacified"
+        page: 107
+    names: [Janus]
+    note: >-
+      "He" is Numa, named just before (1.18.10, same page).
+  - id: l1-19-3
+    work: history
+    passage: "1.19.3–4"
+    volume: livy-1
+    pages: [107, 109]
+    topics: [worship]
+    says: >-
+      Numa closed the temple after he had made treaties with all the
+      neighbours. Since his reign it had been closed only twice: when
+      Titus Manlius was consul, after the First Punic War, and after the
+      battle of Actium, when Augustus had made peace on land and sea.
+    quotes:
+      - text: "Numa's reign has it been closed"
+        page: 107
+      - text: "the second time, which the gods permitted our own generation to witness, was after the battle of Actium"
+        page: 107
+      - text: "Numa closed the temple after first securing the"
+        page: 109
+    names: [Numa, "Titus Manlius", Augustus]
+    note: >-
+      "Only twice" up to the time when Livy wrote. The editor's footnote
+      (scan page 109) says that it was written before 25 B.C., when
+      Augustus closed the temple again. The temple is that of Janus
+      (1.19.2).
+  - id: l1-32-10
+    work: history
+    passage: "1.32.9–10"
+    volume: livy-1
+    pages: [157]
+    topics: [worship, names]
+    says: >-
+      When the Roman envoy has asked in vain for what is owed, he calls
+      Jupiter, Janus Quirinus and all the gods of heaven, earth and the
+      lower world to witness that the other people is unjust.
+    quotes:
+      - text: "he declares war thus : \" Hear, Jupiter, and thou, Janus Quirinus, and hear all heavenly gods"
+        page: 157
+    names: ["Janus Quirinus", Jupiter]
+    note: >-
+      The envoy speaks. The page does not explain the name Quirinus. The
+      reading "Janus" is a correction: by the critical note on the facing
+      page (156) the manuscripts have "iuno".
+
+silent:
+  - topic: appearance
+    how: "Neither hit describes him."
+  - topic: festivals
+    how: "Neither hit names a feast."
+  - topic: parents
+    how: "Neither hit names a relative."

@@ -1,0 +1,262 @@
+god: roman/ceres
+source: smith
+harvested: 2026-12-24
+
+search:
+  - how: "node tools/sources/find.ts roman/ceres --source smith --content text --count: 43 hits, all sure. All lines with Ceres were listed with the article they stand in; the articles named here were then read"
+  - how: "The headword Ceres (smith-1, scan page 691) only points to Demeter. The Roman goddess stands in the last part of the article Demeter (smith-1, scan page 979), which was read whole; the Greek part of the article is in evidence/greek/demeter/smith.yaml and was not harvested here"
+  - how: "Read whole: Liber, Ops, Fornax. Read in part, around the name: Gaea (on Tellus), Memmius (No. 1), Damophilus (the modeller), Saturnus, Vacuna"
+  - how: "Read and left out: coins with her head, statues near her temple, persons only named in passing, Vacuna (some identified her with Ceres), Greek stories told with the name Ceres (Lyncus and others)"
+coverage: partial
+unread: >-
+  The hits in articles about persons and Greek figures were seen only as
+  single lines. The refs in the notes were copied from the articles and
+  were not looked up.
+
+passages:
+  - id: ceres-1
+    passage: "Ceres"
+    volume: smith-1
+    pages: [691]
+    topics: [other]
+    says: >-
+      Under the headword Ceres the dictionary refers the reader to Demeter.
+    quotes:
+      - text: "CERES. [Demeter.]"
+        page: 691
+    names: ["Ceres", "Demeter"]
+    note: >-
+      Only a cross-reference. The pairing in words is in demeter-1.
+
+  - id: demeter-1
+    passage: "Demeter"
+    volume: smith-1
+    pages: [979]
+    topics: [names, worship]
+    says: >-
+      The Romans received the worship of Demeter from Sicily and gave her
+      the name Ceres.
+    quotes:
+      - text: "The Romans received the worship of Demeter, to whom they applied the name of Ceres, from Sicily."
+        page: 979
+    names: ["Demeter", "Ceres"]
+    note: >-
+      The pairing of the two goddesses. Ref as printed: Val. Max. i. 1. § 1.
+
+  - id: demeter-2
+    passage: "Demeter"
+    volume: smith-1
+    pages: [979]
+    topics: [worship]
+    says: >-
+      The dictator A. Postumius Albinus vowed the first temple of Ceres at
+      Rome in 496 B.C., to turn away a famine that threatened the city
+      during a war with the Latins.
+    quotes:
+      - text: "The first temple of Ceres at Rome was vowed by the dictator A. Postumius Albinus, in b. c. 496, for the purpose of averting a famine with which Rome was threatened during a war with the Latins."
+        page: 979
+    names: ["Ceres", "A. Postumius Albinus"]
+    note: >-
+      Refs as printed: Dionys. vi. 17, i. 33; Tacit. Ann. ii. 49.
+
+  - id: liber-1
+    passage: "Liber"
+    volume: smith-2
+    pages: [790]
+    topics: [worship, other]
+    says: >-
+      The early Italians worshipped Ceres together with Liber and Libera,
+      who presided over the growing of the vine and the fertility of the
+      fields. The temple that A. Postumius vowed in 496 B.C., near the
+      Circus Flaminius, belonged to all three. Augustus restored it and
+      Tiberius dedicated it.
+    quotes:
+      - text: "worshipped by the early Italians in conjunction with Ceres and Libera"
+        page: 790
+      - text: "A temple of these three divinities was vowed by the dictator, A. Postumius, in b. c. 496, near the Circus Flaminius"
+        page: 790
+    names: ["Ceres", "Liber", "Libera"]
+    note: >-
+      The dictionary disagrees with itself on the place: the article on the
+      modeller Damophilus (smith-1, scan page 955) puts this temple by the
+      Circus Maximus, and says that Sp. Cassius Viscellinus dedicated it in
+      493 B.C. Refs as printed: Tac. Ann. ii. 49; Dionys. vi. 17.
+
+  - id: liber-2
+    passage: "Liber"
+    volume: smith-2
+    pages: [790, 791]
+    topics: [children]
+    says: >-
+      The Romans identified Libera with Cora or Persephone, the daughter of
+      Demeter (Ceres). So Cicero calls Liber and Libera children of Ceres.
+    quotes:
+      - text: "Libera was identified by the Romans with Cora or"
+        page: 790
+      - text: "calls Liber and Libera children of Ceres"
+        page: 791
+    names: ["Libera", "Cora", "Persephone", "Demeter", "Ceres", "Liber"]
+    note: >-
+      Ref as printed: Cic. de Nat. Deor. ii. 24.
+
+  - id: demeter-3
+    passage: "Demeter"
+    volume: smith-1
+    pages: [979]
+    topics: [festivals, worship]
+    says: >-
+      The Romans founded a festival with games in honour of Ceres. They
+      gave the care of her rites to a Greek priestess, usually from Naples
+      or Velia. She was made a Roman citizen, so that the sacrifices for
+      the Roman people might be offered by a citizen.
+    quotes:
+      - text: "they instituted a festival with games in honour of her"
+        page: 979
+      - text: "to a Greek priestess, who was usually taken from Naples or Velia"
+        page: 979
+      - text: "in order that the sacrifices on behalf of the Roman people might be offered up by a Roman citizen"
+        page: 979
+    names: []
+    note: >-
+      "Her" is Ceres, named in the sentence before. The festival is the
+      Cerealia, named there in a reference only; no date is given. Refs as
+      printed: Cic. pro Balb. 24; Festus, s.v. Graeca sacra.
+
+  - id: memmius-1
+    passage: "Memmius"
+    volume: smith-2
+    pages: [1040]
+    topics: [festivals]
+    says: >-
+      C. Memmius Quirinus was the aedile who first held the Cerealia at
+      Rome. The year is not known, but it was before 216 B.C.
+    quotes:
+      - text: "was the aedile who first exhibited the Cerealia"
+        page: 1040
+      - text: "The date of the introduction of the Cerealia at Rome"
+        page: 1040
+    names: ["Cerealia", "C. Memmius Quirinus"]
+    note: >-
+      The article knows him from a coin only (memmius-2). Refs as printed: Dionys. vii. 72; Liv. xxii. 56; Ovid. Fast. iv. 397.
+
+  - id: memmius-2
+    passage: "Memmius"
+    volume: smith-2
+    pages: [1040]
+    topics: [symbols, appearance]
+    says: >-
+      A coin of C. Memmius shows Ceres sitting. A serpent is at her feet;
+      she holds three ears of corn in her right hand and a distaff in her
+      left.
+    quotes:
+      - text: "represents Ceres sitting ; a serpent at her feet ; in her right hand, three ears of corn ; in her left, a distaff"
+        page: 1040
+    names: ["Ceres"]
+    note: >-
+      The description of one coin; the article does not call these her
+      symbols.
+
+  - id: demeter-4
+    passage: "Demeter"
+    volume: smith-1
+    pages: [979]
+    topics: [worship, domains]
+    says: >-
+      In other respects Ceres was seen very much in the same light as
+      Tellus, whose nature was close to hers. Pigs were sacrificed to both
+      at the time of sowing, at harvest and at the burial of the dead.
+    quotes:
+      - text: "Ceres was looked upon very much in the same light as Tellus, whose nature closely resembled that of Ceres"
+        page: 979
+      - text: "Pigs were sacrificed to both divinities, in the seasons of sowing and in harvest time, and also at the burial of the dead."
+        page: 979
+    names: ["Ceres", "Tellus"]
+    note: ""
+
+  - id: demeter-5
+    passage: "Demeter"
+    volume: smith-1
+    pages: [979]
+    topics: [names]
+    says: >-
+      The name Ceres can scarcely be explained from Latin. Servius says that
+      Ceres, Pales and Fortuna were the penates of the Etruscans. Smith
+      guesses that the Romans gave Demeter the name of an older goddess of
+      a like nature, or that Ceres is only another form of Cora.
+    quotes:
+      - text: "Ceres can scarcely be explained from the Latin language"
+        page: 979
+      - text: "that Ceres, Pales, and Fortuna were the penates of the Etruscans"
+        page: 979
+    names: ["Ceres", "Pales", "Fortuna", "Cora"]
+    note: >-
+      Both explanations are Smith's guesses ("it may be"). Ref as printed:
+      Serv. ad Aen. ii. 325.
+
+  - id: demeter-6
+    passage: "Demeter"
+    volume: smith-1
+    pages: [979]
+    topics: [worship, other]
+    says: >-
+      The worship of Ceres soon gained political importance at Rome. The
+      property of traitors was often made over to her temple, and the
+      decrees of the senate were deposited there for the tribunes of the
+      people to inspect. The aediles had the special care of the temple.
+    quotes:
+      - text: "The property of traitors against"
+        page: 979
+      - text: "The decrees of the senate were deposited in her temple for the inspection of the tribunes of the people."
+        page: 979
+      - text: "the aediles had the special superintendence of this temple"
+        page: 979
+    names: ["Ceres"]
+    note: >-
+      From this Smith concludes that Ceres very probably had a special tie
+      with the plebeians. Refs as printed: Dionys. vi. 89, viii. 79; Plin.
+      H. N. xxxiv. 4; Liv. ii. 41, iii. 55, xxxiii. 25.
+
+  - id: ops-1
+    passage: "Ops"
+    volume: smith-3
+    pages: [51]
+    topics: [worship]
+    says: >-
+      In the vicus Jugarius, not far from the temple of Saturn, Ceres and
+      Ops had an altar in common.
+    quotes:
+      - text: "she had an altar in common with Ceres"
+        page: 51
+    names: ["Ceres", "Ops"]
+    note: >-
+      "She" is Ops, whose article this is. Refs as printed: Liv. xxxix. 22;
+      P. Vict. Reg. Urb. viii.
+
+  - id: gaea-1
+    passage: "Gaea"
+    volume: smith-2
+    pages: [210]
+    topics: [festivals]
+    says: >-
+      The festival of Tellus, the Fordicidia, was on the 15th of April,
+      immediately after that of Ceres.
+    quotes:
+      - text: "Her festival was celebrated on the 15th of April, immediately after that of Ceres"
+        page: 210
+    names: ["Ceres", "Tellus", "Fordicidia"]
+    note: >-
+      "Her" is Tellus, named a few lines above. It places the festival of
+      Ceres in the days before the 15th of April; the article gives no day
+      for it.
+
+silent:
+  - topic: parents
+    how: "Nothing in the Roman articles read."
+  - topic: siblings
+    how: "Nothing in the Roman articles read."
+  - topic: birth
+    how: "Nothing in the Roman articles read."
+  - topic: consorts
+    how: "Nothing in the Roman articles read."
+  - topic: myth
+    how: "No Roman story of Ceres in the articles read; the stories told are those of Demeter."

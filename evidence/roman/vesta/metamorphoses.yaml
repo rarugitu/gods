@@ -1,0 +1,77 @@
+god: roman/vesta
+source: metamorphoses
+harvested: 2026-12-24
+
+search:
+  - how: "node tools/sources/find.ts roman/vesta --source metamorphoses --content text: 4 hits (4 sure, 0 to read), all in book 15; their pages were read whole"
+  - how: "The Latin side of every opening was searched for Vesta, the English side for hearth and goddess: nothing more"
+  - how: "Pages without a hit were searched only, not read for this file. The editor's footnotes and index were not harvested (rule 6)"
+coverage: full
+unread: ""
+
+passages:
+  - id: b15-729
+    passage: "15.729–731"
+    volume: metamorphoses-2
+    pages: [427]
+    topics: [worship, symbols, names]
+    says: >-
+      The people of Rome come to the mouth of the Tiber to meet the
+      god of Epidaurus: matrons, fathers, and the maids who tend the
+      fires of Trojan Vesta.
+    quotes:
+      - text: "matrons and fathers and the maids who tend thy fires, O Trojan Vesta"
+        page: 427
+    names: ["Trojan Vesta"]
+    note: >-
+      The poet speaks to the goddess. The god is Aesculapius, brought
+      to Rome as a serpent. Why she is Trojan the lines do not say.
+  - id: b15-777
+    passage: "15.777–778"
+    volume: metamorphoses-2
+    pages: [429]
+    topics: [worship, symbols]
+    says: >-
+      Venus begs the gods to prevent the murder of Caesar, so that the
+      fires of Vesta are not put out by the blood of her high priest.
+    quotes:
+      - text: "prevent this crime and let not Vesta's fires be extinguished by her high-priest’s blood"
+        page: 429
+    names: [Vesta]
+    note: >-
+      Venus speaks. The high priest is Caesar, "her high-priest" also
+      at 15.763 (same page).
+  - id: b15-864
+    passage: "15.864–865"
+    volume: metamorphoses-2
+    pages: [437]
+    topics: [worship]
+    says: >-
+      In his prayer for Augustus the poet calls on Vesta, who has
+      always had a sacred place among the household gods of Caesar, and
+      on Apollo, who is worshipped together with Caesar's Vesta.
+    quotes:
+      - text: "Vesta, who hast ever held a sacred place midst Caesar's household gods"
+        page: 437
+      - text: "thou Apollo, linked in worship with our Caesar's Vesta"
+        page: 437
+    names: [Vesta, Caesar, Apollo, "Caesar's Vesta", Augustus]
+    note: "The poet speaks. Told of Rome."
+
+silent:
+  - topic: parents
+    how: "No hit names her father or mother."
+  - topic: siblings
+    how: "No hit names a brother or a sister."
+  - topic: birth
+    how: "No hit tells of her birth."
+  - topic: consorts
+    how: "No hit speaks of a husband."
+  - topic: children
+    how: "No hit speaks of a child."
+  - topic: myth
+    how: "She does nothing in the poem; she is only named and called upon."
+  - topic: festivals
+    how: "No hit names a feast day."
+  - topic: appearance
+    how: "No hit describes her."

@@ -1,0 +1,34 @@
+god: roman/venus
+source: livy
+harvested: 2026-12-24
+
+search:
+  - how: "node tools/sources/find.ts roman/venus --source livy --content text: 1 hit (1 sure), on scan page 51, read in context"
+  - how: "The stored text of the volume was searched for Venus and Veneris as well; it gave no other place"
+  - how: "Pages read whole in the English: 45, 51, 57, 59, 107, 109, 111, 139, 153, 157. The other pages of book 1 were not read"
+coverage: full
+unread: ""
+
+passages:
+  - id: l1-1-8
+    work: history
+    passage: "1.1.8"
+    volume: livy-1
+    pages: [51]
+    topics: [children, consorts]
+    says: >-
+      Latinus is told that the strangers are Trojans and that their
+      leader is Aeneas, the son of Anchises and Venus.
+    quotes:
+      - text: "leader Aeneas, son of Anchises and Venus"
+        page: 51
+    names: [Venus, Anchises, Aeneas]
+    note: >-
+      Livy reports it as what Latinus heard, in one of two versions of
+      the meeting ("Others maintain", 1.1.7).
+
+silent:
+  - topic: worship
+    how: "The one hit names no temple or rite."
+  - topic: festivals
+    how: "The one hit names no feast."

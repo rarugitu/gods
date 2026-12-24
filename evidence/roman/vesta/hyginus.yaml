@@ -1,0 +1,52 @@
+god: roman/vesta
+source: hyginus
+harvested: 2026-12-24
+
+search:
+  - how: "node tools/sources/find.ts roman/vesta --source hyginus --content text --count: 1 hit, all sure"
+  - how: "evidence/greek/ has the Greek stories of this source under the counterpart; its list of fables was used to find those with a Roman trait or a telling of their own. Read in the stored text by this harvester: scan pages 71–74, 78, 79, 88, 150, 188, 192, 201 and 202 (fable 252), 205–207, 210, 214 and 215 (of 88, 150, 188, 192, 201, 202, 206, 207, 210, 214 and 215 a part only)"
+  - how: "The whole volume was searched for Saturn, Roma, Latin, Lavin, Capitol, Vestal, Vestae, Palladi, sacerd, festum, templum, Quirin, Romul, Remus, lupa, Ilia and Aenea"
+  - how: "Kept: the one hit"
+  - how: "The text is Latin and no translation is listed: every `says` is the harvester's own summary. `names` gives the forms as printed, with the usual recognition errors undone (stored 'lovis', 'love', 'luno' are Iovis, Iove, Iuno); they were not compared with the page images. Quotes are as stored"
+coverage: full
+unread: ""
+
+passages:
+  - id: g11-1
+    work: genealogies
+    passage: "p. 11"
+    volume: hyginus
+    pages: [73]
+    topics: [parents, siblings]
+    says: >-
+      Of Saturn and Ops were born Vesta, Ceres, Juno, Pluto, Neptune
+      and Jupiter.
+    quotes:
+      - text: "Ex Saturno et Ope: Vesta Ceres luno Pluto Neptunus lupiter"
+        page: 73
+    names: ["Saturno", "Ope", "Vesta", "Ceres", "Iuno", "Pluto", "Neptunus", "Iupiter"]
+    note: >-
+      The order proves nothing about age: the editor changed the order
+      of the three brothers (apparatus).
+
+silent:
+  - topic: names
+    how: "The one hit is her name in the genealogies."
+  - topic: domains
+    how: "The one hit is her name in the genealogies."
+  - topic: symbols
+    how: "The one hit is her name in the genealogies."
+  - topic: consorts
+    how: "The one hit is her name in the genealogies."
+  - topic: children
+    how: "The one hit is her name in the genealogies."
+  - topic: birth
+    how: "The one hit is her name in the genealogies."
+  - topic: myth
+    how: "The one hit is her name in the genealogies."
+  - topic: worship
+    how: "The one hit is her name in the genealogies."
+  - topic: festivals
+    how: "The one hit is her name in the genealogies."
+  - topic: appearance
+    how: "The one hit is her name in the genealogies."

@@ -1,0 +1,79 @@
+god: roman/mars
+source: hyginus
+harvested: 2026-12-24
+
+search:
+  - how: "node tools/sources/find.ts roman/mars --source hyginus --content text --count: 45 hits, all sure"
+  - how: "evidence/greek/ has the Greek stories of this source under the counterpart; its list of fables was used to find those with a Roman trait or a telling of their own. Read in the stored text by this harvester: scan pages 71–74, 78, 79, 88, 150, 188, 192, 201 and 202 (fable 252), 205–207, 210, 214 and 215 (of 88, 150, 188, 192, 201, 202, 206, 207, 210, 214 and 215 a part only)"
+  - how: "The whole volume was searched for Saturn, Roma, Latin, Lavin, Capitol, Vestal, Vestae, Palladi, sacerd, festum, templum, Quirin, Romul, Remus, lupa, Ilia and Aenea"
+  - how: "Kept: the genealogies and fable 252, which names Romulus and Remus"
+  - how: "The text is Latin and no translation is listed: every `says` is the harvester's own summary. `names` gives the forms as printed, with the usual recognition errors undone (stored 'lovis', 'love', 'luno' are Iovis, Iove, Iuno); they were not compared with the page images. Quotes are as stored"
+coverage: partial
+unread: >-
+  The Greek fables with a hit were not read again here;
+  evidence/greek/ares/hyginus.yaml has them. They were left out on
+  purpose.
+
+passages:
+  - id: g12-1
+    work: genealogies
+    passage: "p. 12"
+    volume: hyginus
+    pages: [74]
+    topics: [parents]
+    says: >-
+      Of Jupiter and Juno was born Mars.
+    quotes:
+      - text: "ex love et lunone Mars"
+        page: 74
+    names: ["Iove", "Iunone", "Mars"]
+    note: >-
+      In the Fasti (5.229–258) Mars has no father (note in
+      evidence/roman/jupiter/hyginus.yaml).
+
+  - id: g12-2
+    work: genealogies
+    passage: "p. 12"
+    volume: hyginus
+    pages: [74]
+    topics: [consorts, children]
+    says: >-
+      Of Venus and Mars were born Harmonia and Formido (Fear).
+    quotes:
+      - text: "ex Venere et Marte Harmonia et"
+        page: 74
+      - text: "Formido"
+        page: 74
+    names: ["Venere", "Marte", "Harmonia", "Formido"]
+    note: >-
+      The words run over a line that carries a number in the margin.
+
+  - id: f252-1
+    work: fabulae
+    passage: "252 p. 139"
+    volume: hyginus
+    pages: [201]
+    topics: [children, consorts, myth]
+    story: birth-of-romulus-and-remus
+    says: >-
+      In the list of those who were fed on the milk of wild animals
+      stand Romulus and Remus, the sons of Mars and Ilia, fed by a
+      she-wolf.
+    quotes:
+      - text: "Martis et Iliae filii ab lupa"
+        page: 201
+    names: ["Romulus", "Remus", "Martis", "Iliae"]
+    note: >-
+      The names stand just before the quote, misread in the stored
+      text ("Bomulus et Bemus"). The fable is headed "Qui lacte ferino
+      nutriti sunt".
+
+silent:
+  - topic: names
+    how: "No by-name of the god is explained in the passages read."
+  - topic: symbols
+    how: "Nothing in the passages read; the she-wolf of f252-1 is not called his animal."
+  - topic: worship
+    how: "No Roman cult of the deity in the search named above; the temples and rites that the fables name are Greek."
+  - topic: festivals
+    how: "No festival in the search named above."

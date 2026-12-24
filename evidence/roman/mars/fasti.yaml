@@ -1,0 +1,618 @@
+god: roman/mars
+source: fasti
+harvested: 2026-12-24
+
+search:
+  - how: "node tools/sources/find.ts roman/mars --source fasti --content text: 58 hits (58 sure); --content notes: 2 hits, not harvested here (the editor's preface). Every hit was read in context"
+  - how: "All six books were read whole in the English (the 178 odd scan pages 41–395), once for eight gods; the pages without a hit gave 3.201–234 (165–169) and 3.373–398 (177, 179)"
+  - how: "Every address was set by the Latin of the facing page, its lines counted from the first line that the page index gives. The Latin was not searched for Mars by itself"
+  - how: "Left out as bare mentions or repetition: 1.60 ('the frown of Mars'), 1.199 (Quirinus, son of Mars), 1.464 and 6.237 (the Field of Mars), 2.496 (the king rises 'upon his father's steeds'), 3.59 (the progeny of Mars), 4.171–172 (Sterope, one of the Pleiades, is said to have lain with Mars), 5.465–466 (the ghost of Remus asks where his father Mars is). 3.49–54 (a woodpecker, the bird of Mars at 3.37, brings food to the twins, scan page 155) was read and left out as well"
+  - how: "The page heads, the headings with the dates and the critical notes are the editor's; no statement rests on them. The poem stops at the end of June, so feasts of the other six months cannot be in it"
+coverage: full
+unread: ""
+
+passages:
+  - id: b1-39
+    passage: "1.39–40"
+    volume: fasti-1
+    pages: [43]
+    topics: [festivals, children]
+    says: >-
+      In the calendar of Romulus the month of Mars was the first and
+      that of Venus the second. She was the author of the race, and he
+      his father.
+    quotes:
+      - text: "The month of Mars was the first, and that of Venus the second; she was the author of the race, and he his sire"
+        page: 43
+    names: [Mars, Venus]
+    note: >-
+      "His" is Romulus, called Quirinus just before (1.37, same page).
+      The Latin has "ipsius ille pater" (1.40).
+  - id: b2-415
+    passage: "2.413–420"
+    volume: fasti-1
+    pages: [117, 119]
+    topics: [children, myth]
+    story: birth-of-romulus-and-remus
+    says: >-
+      A she-wolf comes to the abandoned twins and suckles them. By their
+      lack of fear one might know that they were the children of Mars.
+    quotes:
+      - text: "You might know they were scions of Mars: fearless, they sucked her dugs"
+        page: 119
+    names: [Mars]
+    note: >-
+      The twins are Romulus and Remus: "one of those babes will yet be
+      Romulus" (2.386, scan page 115). The lines do not call the wolf an
+      animal of Mars.
+  - id: b2-481
+    passage: "2.481–490"
+    volume: fasti-1
+    pages: [123]
+    topics: [myth, children]
+    story: deification-of-romulus
+    says: >-
+      When Mars sees the new walls and the many wars that Romulus has
+      won, he tells Jupiter that Roman power no longer needs his son,
+      and asks him to give the son back to his father. Jupiter had
+      promised to raise one to heaven. Jupiter nods.
+    quotes:
+      - text: "For when the father, lord of arms, saw the new walls and the many wars waged by the hand of Romulus"
+        page: 123
+      - text: "To the sire give back the son"
+        page: 123
+      - text: "Jupiter nodded assent"
+        page: 123
+    names: [Jupiter, Romulus]
+    note: >-
+      Mars is not named on the page: "the father, lord of arms" (Latin
+      2.481: "pater armipotens"). That Mars is the father of Romulus is
+      said at 1.39–40 and 3.71–78. At 2.496 the king rises to the stars
+      "upon his father's steeds".
+  - id: b2-857
+    passage: "2.857–864"
+    volume: fasti-1
+    pages: [147, 149]
+    topics: [festivals, names, symbols]
+    says: >-
+      When two nights of the second month are left, Mars drives the
+      swift horses of his chariot. The day is called Equirria, from the
+      horse races which the god beholds in his own plain. The poet
+      greets him as Gradivus, the Marching God, whose month is at hand.
+    quotes:
+      - text: "Mars urges on the swift steeds yoked to his chariot"
+        page: 147
+      - text: "derived from the races which the god himself"
+        page: 147
+      - text: "beholds in his own plain. Thou Marching God (Gradivus), in thine own right thou comest"
+        page: 149
+    names: [Mars, "Marching God", Gradivus]
+    note: >-
+      The month is February. The verse gives the day only as "two nights
+      ... are left"; the editor's heading says the 27th. A second day of
+      races: 3.517–522.
+  - id: b3-1
+    passage: "3.1–10"
+    volume: fasti-1
+    pages: [153]
+    topics: [festivals, symbols, appearance]
+    says: >-
+      The poet asks warlike Mars to lay down shield and spear and to
+      free his shining hair from the helmet. The month of which he now
+      sings takes its name from Mars. Mars was unarmed too when the
+      Roman priestess won him, so that he gave the city its great seed.
+    quotes:
+      - text: "COME, warlike Mars; lay down thy shield and spear for a brief space, and from thy helmet loose thy glistering locks"
+        page: 153
+      - text: "From thee the month which now I sing doth take its name"
+        page: 153
+      - text: "wast thou unarmed when the Roman priestess captivated thee"
+        page: 153
+    names: [Mars, Minerva, Pallas]
+    note: >-
+      The poet speaks. The month is March. The priestess is Silvia (3.11,
+      same page).
+  - id: b3-11
+    passage: "3.11–24"
+    volume: fasti-1
+    pages: [153]
+    topics: [myth, consorts, children]
+    story: birth-of-romulus-and-remus
+    says: >-
+      Silvia, a Vestal, goes in the morning to fetch water to wash the
+      holy things. She sits down on the bank and falls asleep. Mars sees
+      her, desires her and lies with her, and hides it by his divine
+      power. She wakes pregnant with the founder of Rome.
+    quotes:
+      - text: "went in the morning to fetch water to wash the holy things"
+        page: 153
+      - text: "Mars saw her; the sight inspired him with desire, and his desire was followed by possession, but by his power divine he hid his stolen joys"
+        page: 153
+      - text: "already within her womb there was Rome’s founder"
+        page: 153
+    names: [Mars, Silvia]
+    note: >-
+      She sleeps while it happens; she does not know why she rises weary
+      (3.25). The page calls her Silvia; elsewhere in the poem the
+      mother is Ilia (3.233, 4.54–55).
+  - id: b3-25
+    passage: "3.25–42"
+    volume: fasti-1
+    pages: [153, 155]
+    topics: [symbols, myth]
+    story: birth-of-romulus-and-remus
+    says: >-
+      Silvia tells a dream: two palm-trees sprang from her fillet before
+      the hearth of Ilium. Her uncle raised an axe against them, but a
+      woodpecker, the bird of Mars, and a she-wolf fought for the trees
+      and saved them.
+    quotes:
+      - text: "two palm-trees side by side"
+        page: 155
+      - text: "A woodpecker—the bird of Mars—and a she-wolf fought in defence of the twin trunks, and by their help both of the palms were saved"
+        page: 155
+    names: [Mars]
+    note: >-
+      Silvia speaks. Only the woodpecker is called the bird of Mars
+      (Latin 3.37: "Martia picus avis"); the she-wolf is not.
+  - id: b3-71
+    passage: "3.71–78"
+    volume: fasti-1
+    pages: [157]
+    topics: [children, festivals, names]
+    says: >-
+      Romulus calls Mars the umpire of war, from whose blood he is
+      believed to come, and names the first month of the Roman year
+      after his father. The god is said to have been pleased.
+    quotes:
+      - text: "Umpire of war, from whose blood I am"
+        page: 157
+      - text: "we name the beginning of the Roman year after thee; the first month shall be called by my father’s name"
+        page: 157
+      - text: "been well pleasing to the god"
+        page: 157
+    names: []
+    note: >-
+      Romulus speaks ("the father of the eternal city"). He calls Mars only
+      "umpire of war" (Latin 3.73: "arbiter armorum") and his father;
+      3.59 and 3.79 on the same page print the name.
+  - id: b3-79
+    passage: "3.79–86"
+    volume: fasti-1
+    pages: [157]
+    topics: [worship, domains]
+    says: >-
+      Even before Romulus people here worshipped Mars above all the
+      gods, for they were a warlike folk. As Athens worships Pallas,
+      Crete Diana and Sparta Juno, so Latium was to revere Mars, because
+      he is the patron of the sword.
+    quotes:
+      - text: "And yet the earlier ages had worshipped Mars above all the gods; therein a warlike folk followed their bent"
+        page: 157
+      - text: "Mars was the god to be revered by Latium, for that he is the patron of the sword"
+        page: 157
+    names: [Mars, Pallas, Diana, Vulcan, Juno, Faunus]
+    note: >-
+      Athens is meant by "the sons of Cecrops"; the page does not print
+      the city's name.
+  - id: b3-87
+    passage: "3.87–98"
+    volume: fasti-1
+    pages: [157, 159]
+    topics: [festivals, worship]
+    says: >-
+      Other peoples near Rome also had a month named after Mars, in
+      various places of the year: the third month at Alba, the fifth
+      among the Faliscans, the sixth among the Hernicans, the fourth at
+      Cures. Romulus put it first, in honour of the author of his being.
+    quotes:
+      - text: "you shall find in them also a month named after Mars"
+        page: 157
+      - text: "Romulus assigned the beginning of the year to the author of his being"
+        page: 159
+    names: [Mars]
+    note: >-
+      "In them": in "the foreign calendars". Signs that March once began
+      the year are listed at 3.135–148 (scan page 161).
+  - id: b3-167
+    passage: "3.167–178"
+    volume: fasti-1
+    pages: [163]
+    topics: [festivals, appearance, names]
+    says: >-
+      The poet asks Gradivus why matrons keep his feast, though he is a
+      god for men. Mars answers with his helmet laid aside but his
+      throwing spear in his right hand: he, a god of war, is now called
+      on for the first time to further peace.
+    quotes:
+      - text: "(Gradivus), why matrons keep thy feast, whereas thou art apter to receive service from men"
+        page: 163
+      - text: "laying aside his helmet, though in his right hand he kept his throwing spear"
+        page: 163
+      - text: "promote the pursuits of peace"
+        page: 163
+    names: [Gradivus, Mars, Minerva]
+    note: >-
+      The feast is on the first day of March ("the first day, my
+      Calends", 3.229, scan page 167). The answer runs to 3.258.
+  - id: b3-201
+    passage: "3.201–234"
+    volume: fasti-1
+    pages: [165, 167, 169]
+    topics: [myth, festivals]
+    story: sabine-women
+    says: >-
+      The robbed peoples made war on their daughters' husbands. The
+      wives met in the temple of Juno, and on the advice of the wife of
+      Romulus they stepped with their babies between the two armies. The
+      men laid down their arms. So the matrons keep the first day of
+      March, because they ended that war, or because Ilia was happily
+      made a mother by Mars.
+    quotes:
+      - text: "the ravished wives interposed between their fathers and husbands"
+        page: 167
+      - text: "of celebrating the first day, my Calends, is incumbent on Oebalian mothers"
+        page: 167
+      - text: "or else mothers duly observe the rites on my day, because Ilia was happily made a mother by me"
+        page: 169
+    names: [Juno, Ilia]
+    note: >-
+      Mars speaks (named at 3.171, scan page 163). At 3.187–200 (scan page
+      165) he tells why the women were taken: no neighbour would marry
+      with the Romans, and he told Romulus that arms would give what he
+      sought. The wife of Romulus is "my son's wife", without a name
+      (3.206, scan page 165). "Oebalian" is not explained on the page.
+  - id: b3-245
+    passage: "3.245–252"
+    volume: fasti-1
+    pages: [169]
+    topics: [parents, festivals]
+    says: >-
+      On the same day the Latin matrons founded a temple of Juno on the
+      Esquiline. The best reason for the feast, says Mars, is that his
+      mother loves brides, and so a crowd of mothers fills his temple.
+    quotes:
+      - text: "My mother loves brides; a crowd of mothers throngs my temple"
+        page: 169
+    names: [Juno]
+    note: >-
+      Mars speaks. "My mother" is Juno, named four sentences earlier
+      (3.247); that she bore Mars is told at 5.229–258. The Latin of
+      3.251–252 has "mater amat nuptas : matrum me turba frequentat",
+      which does not print "temple".
+  - id: b3-259
+    passage: "3.259–260"
+    volume: fasti-1
+    pages: [169]
+    topics: [worship, symbols]
+    says: >-
+      The Salii carry the heavenly weapons of Mars and sing of Mamurius.
+    quotes:
+      - text: "why the Salii bear the heavenly weapons of Mars and sing of Mamurius"
+        page: 169
+    names: [Mars, Salii, Mamurius]
+    note: >-
+      A question of the poet; the answer is 3.373–392.
+  - id: b3-373
+    passage: "3.373–392"
+    volume: fasti-1
+    pages: [177, 179]
+    topics: [worship, symbols, myth]
+    story: numa-and-jupiter-elicius
+    says: >-
+      A shield falls from the sky as Jupiter's pledge of empire. Numa
+      calls it ancile, because it is cut away on all sides, and has many
+      like it made, so that no thief can tell the true one. Mamurius
+      makes them, and asks that his name be sung at the end of the song.
+      Numa had named the Salii from their dancing, and given them arms
+      and a song.
+    quotes:
+      - text: "cut away (recisum) on all sides"
+        page: 177
+      - text: "ordered that many shields should be made, wrought after the same pattern, in order to deceive a traitor’s eyes"
+        page: 179
+      - text: "He had already named the Salii from their dancing"
+        page: 179
+      - text: "Hence the priests pay the reward that was promised for the work of old, and they invoke Mamurius"
+        page: 179
+    names: [Salii, Mamurius, Numa]
+    note: >-
+      These lines do not name Mars; 3.259–260 (scan page 169) calls the
+      arms of the Salii "the heavenly weapons of Mars". The stored text
+      has "auczle" for "ancile" (scan page 177). The whole story of Numa
+      and Jupiter begins at 3.285.
+  - id: b3-393
+    passage: "3.393–398"
+    volume: fasti-1
+    pages: [179]
+    topics: [festivals]
+    says: >-
+      A girl should put off her wedding in these days, for weapons
+      excite to battle, and battle does not suit married people. When
+      the weapons are put away the omens will be better. The wife of the
+      Flamen Dialis must keep her hair uncombed on these days too.
+    quotes:
+      - text: "Weapons excite to battle, and battle ill assorts with married folk"
+        page: 179
+      - text: "the holy wife of the Flamen Dialis in his peaked cap must keep her hair"
+        page: 179
+    names: []
+    note: >-
+      The weapons are those of the Salii (3.387–388, same page). Mars is
+      not named in these lines. How many days are meant is not said.
+  - id: b3-517
+    passage: "3.517–522"
+    volume: fasti-1
+    pages: [187, 189]
+    topics: [festivals]
+    says: >-
+      A second time horse races, the Equirria, are held on the grassy
+      plain by the Tiber. If the river has flooded it, they are held on
+      the Caelian hill.
+    quotes:
+      - text: "thou shalt a second time behold horse races"
+        page: 189
+      - text: "if perchance the wave has overflowed and floods the plain, the dusty Caelian hill shall receive the horses"
+        page: 189
+    names: []
+    note: >-
+      Mars is not named here; the first Equirria, 2.857–864, are races
+      which he beholds "in his own plain". The day is given by counting;
+      the editor's heading says 14 March, and the next lines are the
+      Ides (3.523).
+  - id: b3-675
+    passage: "3.675–696"
+    volume: fasti-1
+    pages: [199]
+    topics: [myth]
+    story: mars-and-anna-perenna
+    says: >-
+      Mars, in love with the armed goddess Minerva, asks old Anna
+      Perenna, newly made a goddess, to bring them together. Anna puts
+      him off, then says that Minerva has yielded. The bride led to him
+      with a veiled face is Anna herself. When Mars would kiss her he
+      sees who she is, and is ashamed and angry. For this girls sing
+      ribald songs at her feast.
+    quotes:
+      - text: "fallen in love with the armed goddess Minerva; I burn"
+        page: 199
+      - text: "When he would have kissed her, Mars suddenly perceived Anna ; now shame, now anger moved the god befooled"
+        page: 199
+      - text: "people love to remember how Anna choused the great god"
+        page: 199
+    names: [Mars, Gradivus, "Anna Perenna", Minerva, Venus]
+    note: >-
+      Mars says that Anna is worshipped in his month; her feast is on the
+      Ides of March (3.523, scan page 189).
+  - id: b4-23
+    passage: "4.23–30"
+    volume: fasti-1
+    pages: [217, 219]
+    topics: [children, festivals]
+    says: >-
+      When Romulus set the order of the year, he gave the first month to
+      fierce Mars, because he was the immediate cause of his own birth,
+      and the second to Venus, from whom he came through many
+      generations.
+    quotes:
+      - text: "to fierce Mars, because he was the immediate cause of his"
+        page: 219
+    names: [Mars, Venus]
+    note: >-
+      Romulus is "the Ilian sire" (4.23, scan page 217).
+  - id: b4-53
+    passage: "4.53–60"
+    volume: fasti-1
+    pages: [219, 221]
+    topics: [consorts, children]
+    says: >-
+      Ilia, the daughter of Numitor, pleased Mars and bore Quirinus and
+      his twin brother Remus. Romulus always said that Venus and Mars
+      were his parents, and gave the first months to the gods of his
+      race.
+    quotes:
+      - text: "Ilia found favour in the eyes of Mars and gave birth to thee, Quirinus, and thy twin brother Remus"
+        page: 221
+      - text: "He always averred that his parents were Venus and Mars"
+        page: 221
+    names: [Mars, Ilia, Quirinus, Remus, Venus]
+    note: >-
+      "Quirinus" is Romulus (2.475–476, scan page 123: "He who owns this
+      name was Romulus before"). Venus is a parent as the ancestress: see
+      4.27–40.
+  - id: b4-129
+    passage: "4.129–130"
+    volume: fasti-1
+    pages: [225]
+    topics: [consorts]
+    says: >-
+      Venus, in the calendar as elsewhere, is attached to her dear Mars.
+    quotes:
+      - text: "Lovely Venus deserves the lovely season and is attached, as usual, to her dear Mars"
+        page: 225
+    names: [Venus, Mars]
+    note: >-
+      Said of April, the month of Venus, which follows March (Latin
+      4.130: "utque solet, Marti continuata").
+  - id: b4-827
+    passage: "4.827–832"
+    volume: fasti-1
+    pages: [275]
+    topics: [worship, myth]
+    story: founding-of-rome
+    says: >-
+      As he marks out the walls of the city, Romulus prays to Jupiter,
+      Father Mavors and Mother Vesta to stand by him.
+    quotes:
+      - text: "Mavors, and Mother Vesta, stand by me as I found the city"
+        page: 275
+    names: [Mavors, Jupiter, Vesta]
+    note: >-
+      Romulus speaks ("The king", same page).
+  - id: b5-229
+    passage: "5.229–244"
+    volume: fasti-1
+    pages: [301, 303]
+    topics: [birth, parents, myth]
+    story: birth-of-mars
+    says: >-
+      Flora tells that Mars was born by her help, which Jupiter does not
+      know. Juno was grieved that Jupiter had brought forth Minerva
+      without her, and wanted to become a mother without a husband. On
+      her way to Ocean she stopped at Flora's door.
+    quotes:
+      - text: "Mars, too, was brought to the birth by my contrivance"
+        page: 301
+      - text: "Holy Juno grieved that Jupiter had not needed her services when Minerva was born without a mother"
+        page: 301
+      - text: "becoming a mother without a husband, and of bringing forth without contact with a man"
+        page: 303
+    names: [Mars, Juno, Jupiter, Minerva]
+    note: >-
+      Flora speaks to the poet ("I who now am called Flora", 5.195, scan
+      page 299).
+  - id: b5-245
+    passage: "5.245–260"
+    volume: fasti-1
+    pages: [303]
+    topics: [birth, parents, myth]
+    story: birth-of-mars
+    says: >-
+      Flora fears Jupiter's anger, but Juno begs her and swears by the
+      Styx to keep her name secret. Flora touches Juno with a flower
+      from the fields of Olenus, and Juno conceives. She goes to Thrace
+      and the left shore of the Propontis, and Mars is born. In thanks
+      he gives Flora a place in the city of Romulus.
+    quotes:
+      - text: "touched Juno, and she conceived when it touched her bosom"
+        page: 303
+      - text: "she passed to Thrace and the left shores of the Propontis ; her wish was granted, and Mars was born"
+        page: 303
+      - text: "Do thou also have a place in the city of Romulus"
+        page: 303
+    names: [Juno, Mars, Jupiter]
+    note: >-
+      Flora speaks. Mars has no father in this story.
+  - id: b5-549
+    passage: "5.549–568"
+    volume: fasti-1
+    pages: [323]
+    topics: [worship, names, festivals]
+    says: >-
+      Mars the Avenger comes down from heaven to see his honours and his
+      splendid temple in the forum of Augustus. Arms of conquered lands
+      hang on its doors, and statues of Aeneas, of the Julian ancestors
+      and of Romulus stand on its two sides. The name of Augustus is on
+      its front.
+    quotes:
+      - text: "The Avenger descends himself from heaven to behold his own honours and his splendid temple in the forum of Augustus"
+        page: 323
+      - text: "The god is huge, and so is the structure: no otherwise ought Mars to dwell in his son’s city"
+        page: 323
+      - text: "from it might the Marching God fitly open his fierce campaigns"
+        page: 323
+    names: [Mars, Avenger, "Marching God", Augustus, Aeneas, Romulus]
+    note: >-
+      No verse gives the day. The passage stands between the middle day
+      of the Lemuria (5.493) and the Ides of May (5.599–601); the
+      editor's heading says the 12th.
+  - id: b5-569
+    passage: "5.569–578"
+    volume: fasti-1
+    pages: [323, 325]
+    topics: [worship, names]
+    says: >-
+      Augustus vowed the temple in his youth, when he took up arms
+      against the conspirators to avenge his father, who had been
+      Vesta's priest. He promised Mars a temple and the name of Avenger
+      if he won.
+    quotes:
+      - text: "Augustus had vowed it in his youth at the time when he took up arms in duty’s cause"
+        page: 323
+      - text: "come, Mars, and glut the sword with knavish blood, and grant thy favour to the better cause"
+        page: 325
+      - text: "shalt receive a temple, and shalt be called Avenger"
+        page: 325
+    names: [Mars, Avenger, Augustus, Vesta]
+    note: >-
+      Augustus speaks in the last two quotes. "My father" is not named
+      here; at 3.697–710 Vesta calls Caesar her priest, and his murder is
+      avenged at Philippi.
+  - id: b5-579
+    passage: "5.579–598"
+    volume: fasti-1
+    pages: [325]
+    topics: [worship, names, festivals]
+    says: >-
+      Mars earned the name of Avenger a second time, when Augustus made
+      the Parthians give back the standards they had taken from Crassus.
+      On this day solemn games are held in the Circus, for the stage
+      does not suit a brave god.
+    quotes:
+      - text: "title of Avenger been given to the god, who has earned that title twice over"
+        page: 325
+      - text: "celebrate the solemn games in the Circus: the stage seems little to befit a"
+        page: 325
+    names: [Mars, Avenger, Crassus, Parthians]
+    note: >-
+      The man is "Caesar" on this page; 5.567–569 (scan page 323) names
+      him Augustus.
+  - id: b6-53
+    passage: "6.53–54"
+    volume: fasti-1
+    pages: [341]
+    topics: [children, parents, other]
+    says: >-
+      Juno says that Mavors himself entrusted the walls of Rome to her
+      and told her that she would be mighty in the city of her grandson.
+    quotes:
+      - text: "Mavors himself hath said to me"
+        page: 341
+      - text: "Thou shalt be mighty in the city of thy grandson"
+        page: 341
+    names: [Mavors, Juno]
+    note: >-
+      Juno speaks to the poet. The grandson is Romulus (6.63–64, scan
+      page 343), so Mavors is her son.
+  - id: b6-191
+    passage: "6.191–192"
+    volume: fasti-1
+    pages: [351]
+    topics: [worship, festivals]
+    says: >-
+      On the first day of June there is a festival of Mars. His temple
+      stands beside the Covered Way, outside the walls, and is seen from
+      the Capene Gate.
+    quotes:
+      - text: "The same day is a festival of Mars, whose temple, set beside the Covered Way, is seen afar without the walls from the Capene Gate"
+        page: 351
+    names: [Mars]
+    note: >-
+      "The same day" is the first of June: 6.101 (scan page 345) "The
+      first day is given to thee, Carna", and 6.175–182 "on these
+      Calends" (scan page 349).
+  - id: b6-353
+    passage: "6.351–374"
+    volume: fasti-1
+    pages: [361, 363]
+    topics: [myth]
+    story: baker-jupiter
+    says: >-
+      When the Gauls besiege the Capitol, Mars complains to Jupiter of
+      the plight of his people: old men killed in their halls, the
+      pledges of Vesta carried away, the Romans starving on their own
+      hill. He asks that they may at least fight.
+    quotes:
+      - text: "nobody knows the plight of my people"
+        page: 361
+      - text: "We have seen the pledges of Ilian Vesta removed from their proper seat"
+        page: 363
+      - text: "Let them take arms, and, if they cannot conquer, then let them fall"
+        page: 363
+    names: [Mars, Jupiter, Vesta]
+    note: >-
+      Mars speaks in the quotes. Jupiter's answer: 6.375–394.
+
+silent:
+  - topic: siblings
+    how: "No line calls another god his brother or sister. Minerva, born of Jupiter alone, and Mars, born of Juno alone, stand side by side at 5.229–258, but no kinship is named."

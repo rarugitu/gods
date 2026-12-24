@@ -1,0 +1,129 @@
+god: roman/saturn
+source: metamorphoses
+harvested: 2026-12-24
+
+search:
+  - how: "node tools/sources/find.ts roman/saturn --source metamorphoses --content text: 12 hits (12 sure, 0 to read), all read in context; the pages of the kept passages were read whole"
+  - how: "The Latin side of every opening was searched for Saturnus, Saturnius and Saturnia, the English side for golden age. Saturnius and Saturnia name his children: Jupiter, Dis, Picus and Juno. One clear passage is kept for each; the bare epithets are left out"
+  - how: "The golden age (1.89–112, scan pages 29, 31) was read whole: it does not name Saturn. The golden age at 15.96–103 (scan page 381) does not name him either"
+  - how: "Pages without a hit were searched only, not read for this file. The editor's footnotes and index were not harvested (rule 6)"
+coverage: full
+unread: ""
+
+passages:
+  - id: b1-113
+    passage: "1.113–115"
+    volume: metamorphoses-1
+    pages: [31]
+    topics: [myth]
+    story: ages-of-man
+    says: >-
+      After Saturn had been sent to the dark land of death and the
+      world was under Jove, the silver race came, worse than gold and
+      better than brass.
+    quotes:
+      - text: "After Saturn had been banished to the dark land of death, and the world was under the sway of Jove, the silver race came in"
+        page: 31
+    names: [Saturn, Jove]
+    note: >-
+      The poet speaks. Who sent him away is not said. The golden age
+      told just before (1.89–112) is not called Saturn's in the lines.
+  - id: b3-265
+    passage: "3.265–272"
+    volume: metamorphoses-1
+    pages: [163]
+    topics: [children]
+    says: >-
+      Juno, sister and wife of Jove, calls herself the daughter of
+      Saturn.
+    quotes:
+      - text: "I am no daughter of Saturn if she go not down to the Stygian pool"
+        page: 163
+    names: [Juno, Jove, Saturn]
+    note: >-
+      Juno speaks, in the form of an oath. Jove is "Saturn's son" at
+      1.163 (scan page 33).
+  - id: b5-420
+    passage: "5.420–421"
+    volume: metamorphoses-1
+    pages: [287]
+    topics: [children]
+    says: "Dis, who is carrying off Proserpina, is the son of Saturn."
+    quotes:
+      - text: "No longer could the son of Saturn hold his wrath"
+        page: 287
+    names: [Dis, Saturn]
+    note: >-
+      From the song of the Muse Calliope. That Dis is meant is plain
+      from "cried to Dis", 5.414 (same page).
+  - id: b6-126
+    passage: "6.126"
+    volume: metamorphoses-1
+    pages: [317]
+    topics: [children]
+    says: "In the shape of a horse Saturn begot the centaur Chiron."
+    quotes:
+      - text: "Saturn in a horse's shape begot the centaur, Chiron"
+        page: 317
+    names: [Saturn, Chiron]
+    note: >-
+      A picture in the web of Arachne. The mother is not named here;
+      Chiron is "the half-divine son of Philyra" at 2.676 (scan page
+      127).
+  - id: b9-497
+    passage: "9.497–499"
+    volume: metamorphoses-2
+    pages: [49]
+    topics: [consorts, siblings]
+    says: >-
+      The gods have loved their sisters: Saturn married Ops, his own
+      blood, as Oceanus married Tethys and the ruler of Olympus Juno.
+    quotes:
+      - text: "surely the gods have loved their sisters ; so Saturn married Ops, blood-kin of his"
+        page: 49
+    names: [Saturn, Ops, Oceanus, Tethys, Juno]
+    note: "Byblis speaks to herself, looking for an excuse for her love of her brother."
+  - id: b14-320
+    passage: "14.320–321"
+    volume: metamorphoses-2
+    pages: [333]
+    topics: [children]
+    says: >-
+      Picus, once king of the Ausonian country and fond of war horses,
+      was the son of Saturn.
+    quotes:
+      - text: "Picus, the son of Saturn, was once the king of the Ausonian country"
+        page: 333
+    names: [Picus, Saturn]
+    note: >-
+      A servant of Circe speaks; Macareus repeats it. Circe turns
+      Picus into a bird (14.386–396, scan page 337 and after). Told
+      of Italy.
+  - id: b15-857
+    passage: "15.857–858"
+    volume: metamorphoses-2
+    pages: [435]
+    topics: [children]
+    says: >-
+      As great fathers yield to greater sons, Atreus to Agamemnon,
+      Aegeus to Theseus and Peleus to Achilles, so Saturn is less than
+      Jove.
+    quotes:
+      - text: "Saturn less than Jove"
+        page: 435
+    names: [Saturn, Jove, Atreus, Agamemnon, Aegeus, Theseus, Peleus, Achilles]
+    note: "The poet speaks, in praise of Caesar and Augustus."
+
+silent:
+  - topic: domains
+    how: "No hit says what he is god of."
+  - topic: symbols
+    how: "No hit gives him an animal, a plant or an object."
+  - topic: parents
+    how: "No hit names his father or mother."
+  - topic: birth
+    how: "No hit tells of his birth."
+  - topic: worship
+    how: "No hit speaks of a temple, a sacrifice or a priest."
+  - topic: festivals
+    how: "No hit names a feast day."

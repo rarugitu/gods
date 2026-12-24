@@ -1,0 +1,278 @@
+god: roman/minerva
+source: aeneid
+harvested: 2026-12-24
+
+search:
+  - how: "node tools/sources/find.ts roman/minerva --source aeneid --content text: 70 hits (16 sure, 54 to read), all read in context on their whole English pages. The poem was searched once for eight gods (Juno, Minerva, Mars, Venus, Vesta, Janus, Saturn, Ceres): each of the 145 English pages with a hit for any of them was read whole"
+  - how: "Decided at the flagged hits: 'Pallas' is the goddess at 1.39, 1.479, 2.15, 2.163, 2.615, 3.544, 5.704, 7.154, 8.435 and 11.477; at 8.51–54 he is the forefather of Evander; every other 'Pallas' from book 8 on is the son of Evander"
+  - how: "The other English pages and their facing Latin pages were searched for Minerva, Pallas, Palladium, Tritonia, aegis, olive, goddess and diva; the places that these words pointed to were read in context"
+  - how: "This is a selection for a short Roman page, not every mention. Read and left out: 1.479–482 (a picture of the Trojan women bringing the robe to unfriendly Pallas), 2.31 (the horse as 'maiden Minerva's gift of death'), 2.183–194 (more on the horse as an offering), 2.425 ('the altar of the warrior goddess'), 5.284 ('not unskilled in Minerva's tasks'), 6.840, 9.151, 11.259"
+  - how: "Every address was set by the stored Latin of the facing page, its lines counted and compared with the margin numbers"
+coverage: full
+unread: ""
+
+passages:
+  - id: b1-39
+    passage: "1.39–45"
+    volume: aeneid-1
+    pages: [271]
+    topics: [myth, symbols]
+    story: returns-from-troy
+    says: >-
+      Pallas burned the fleet of the Argives and drowned them for the
+      guilt of one man, Ajax, son of Oileus. With her own hand she hurled
+      Jove's swift flame from the clouds, raised the sea, caught Ajax in a
+      whirlwind and fixed him on a crag.
+    quotes:
+      - text: "Had Pallas power to burn up the Argive fleet and sink the sailors in the deep"
+        page: 271
+      - text: "Her own hand hurled from the clouds Jove's swift flame, scattered their ships, and upheaved the sea in tempest"
+        page: 271
+    names: [Pallas, Ajax]
+    note: >-
+      Juno speaks, to herself. The stored text prints "Aja.v" for Ajax.
+      What his guilt was stands only in the editor's footnote.
+  - id: b2-13
+    passage: "2.13–17"
+    volume: aeneid-1
+    pages: [321]
+    topics: [myth, domains]
+    story: fall-of-troy
+    says: >-
+      Worn out by the war, the Greek chiefs build a horse as big as a
+      mountain by the divine art of Pallas and pretend that it is an
+      offering for their safe return.
+    quotes:
+      - text: "build by Pallas' divine art a horse of mountainous bulk"
+        page: 321
+    names: [Pallas]
+    note: >-
+      Aeneas tells it. At 2.31 (scan page 323) the horse is "maiden
+      Minerva's gift of death".
+  - id: b2-162
+    passage: "2.162–170"
+    volume: aeneid-1
+    pages: [331]
+    topics: [myth, worship]
+    story: palladium
+    says: >-
+      The Greeks always rested their hope on the help of Pallas. But when
+      the son of Tydeus and Ulysses killed the guards of the citadel, tore
+      the Palladium from its shrine and touched the fillets of the maiden
+      goddess with bloody hands, her heart turned from them.
+    quotes:
+      - text: "stayed on the help of Pallas"
+        page: 331
+      - text: "dared to tear the fateful Palladium from its hallowed shrine"
+        page: 331
+      - text: "ventured with bloody hands to touch the fillets of the maiden goddess"
+        page: 331
+    names: [Pallas, Palladium]
+    note: >-
+      Sinon speaks to the Trojans, and he is lying about the horse
+      (2.195–196, scan page 333: "forsworn Sinon").
+  - id: b2-171
+    passage: "2.171–184"
+    volume: aeneid-1
+    pages: [333]
+    topics: [myth, names, appearance]
+    story: palladium
+    says: >-
+      Tritonia gave clear signs. When the image stood in the Greek camp,
+      flames shot from its eyes, sweat ran over it, and three times the
+      goddess herself sprang up from the ground with shield and quivering
+      spear. The horse was set up to atone for the Palladium.
+    quotes:
+      - text: "with no doubtful portents did Tritonia give signs thereof"
+        page: 333
+      - text: "from the upraised eyes there blazed forth flickering flames"
+        page: 333
+      - text: "from the ground with shield and quivering spear"
+        page: 333
+      - text: "they have set up in atonement for the Palladium, for the insulted deity"
+        page: 333
+    names: [Tritonia, Palladium]
+    note: >-
+      Sinon still speaks. She is Pallas at 2.163 (scan page 331). The page
+      calls the horse "this image" here and "this mass of" timbers at
+      2.185.
+  - id: b2-225
+    passage: "2.225–227"
+    volume: aeneid-1
+    pages: [335]
+    topics: [myth, worship, symbols]
+    story: laocoon
+    says: >-
+      After killing Laocoon and his sons, the two serpents glide to the
+      citadel of fierce Tritonia and hide under the feet of the goddess
+      and the circle of her shield.
+    quotes:
+      - text: "seek fierce Tritonia's citadel, there to nestle under the goddess' feet and the circle of her shield"
+        page: 335
+    names: [Tritonia]
+    note: >-
+      The citadel is that of Troy. The death of Laocoon stands at
+      2.199–224 on the same page.
+  - id: b2-403
+    passage: "2.403–406"
+    volume: aeneid-1
+    pages: [347]
+    topics: [myth, worship]
+    story: fall-of-troy
+    says: >-
+      At the fall of Troy Cassandra, Priam's daughter, is dragged by her
+      hair from the temple and shrine of Minerva.
+    quotes:
+      - text: "maiden Cassandra, was being dragged with streaming hair from the temple and shrine of Minerva"
+        page: 347
+    names: [Minerva, Cassandra]
+  - id: b2-615
+    passage: "2.615–616"
+    volume: aeneid-1
+    pages: [361]
+    topics: [myth, appearance, symbols]
+    story: fall-of-troy
+    says: >-
+      As Troy falls, Tritonian Pallas stands on the highest towers,
+      gleaming with storm-cloud and grim Gorgon.
+    quotes:
+      - text: "Now on the highest towers — turn and see — Tritonian Pallas is planted, gleaming with"
+        page: 361
+      - text: "and grim Gorgon"
+        page: 361
+    names: ["Tritonian Pallas"]
+    note: >-
+      Venus speaks to Aeneas. The stored text prints "stonii-cloud" for
+      "storm-cloud" (Latin 2.616: "nimbo").
+  - id: b3-530
+    passage: "3.530–545"
+    volume: aeneid-1
+    pages: [409, 411]
+    topics: [worship, domains]
+    says: >-
+      On first reaching Italy the Trojans see a temple on Minerva's
+      Height. They land and, with veiled heads before the altar, pray to
+      the holy power of Pallas, queen of clashing arms, who first
+      welcomed them.
+    quotes:
+      - text: "a temple is seen on Minerva's Height"
+        page: 409
+      - text: "we pray to the holy power of Pallas, queen of clashing arms, who first welcomed our cheers"
+        page: 411
+    names: [Minerva, Pallas]
+    note: >-
+      Aeneas tells it. The page uses both names for the same goddess.
+  - id: b5-704
+    passage: "5.704–707"
+    volume: aeneid-1
+    pages: [519]
+    topics: [domains]
+    says: >-
+      Tritonian Pallas taught old Nautes above all others and made him
+      famous for deep lore; she gave him answers on what the wrath of the
+      gods meant or what fate demanded.
+    quotes:
+      - text: "aged Nautes, whom, above all, Tritonian Pallas taught, and with deep lore made famous"
+        page: 519
+    names: ["Tritonian Pallas", Nautes]
+  - id: b7-154
+    passage: "7.152–155"
+    volume: aeneid-2
+    pages: [25]
+    topics: [symbols]
+    says: >-
+      Aeneas sends a hundred envoys to the king of the Latins to ask for
+      peace, all shaded by the boughs of Pallas.
+    quotes:
+      - text: "o’er-shaded all by the boughs of Pallas"
+        page: 25
+    names: [Pallas]
+    note: >-
+      The lines do not name the tree. The Latin envoys who ask Aeneas for
+      a truce at 11.100–101 (scan page 253) are "shaded with olive
+      boughs".
+  - id: b7-803
+    passage: "7.803–807"
+    volume: aeneid-2
+    pages: [71]
+    topics: [domains]
+    says: >-
+      Camilla, a warrior maid of the Volscians, never trained her hands to
+      Minerva's distaff or basket of wool, but to battle.
+    quotes:
+      - text: "never having trained her woman’s hands to Minerva’s distaff or basket of wool"
+        page: 71
+    names: [Minerva]
+  - id: b8-408
+    passage: "8.407–413"
+    volume: aeneid-2
+    pages: [101]
+    topics: [domains]
+    says: >-
+      A housewife who must eke out her living with her distaff and
+      Minerva's humble toil rises in the night to wake the fire and works
+      with her maids by lamplight.
+    quotes:
+      - text: "whose task it is to eke out life with her distaff and Minerva’s humble toil"
+        page: 101
+    names: [Minerva]
+    note: >-
+      A simile for Vulcan, who rises early for his smithy.
+  - id: b8-435
+    passage: "8.435–438"
+    volume: aeneid-2
+    pages: [103]
+    topics: [symbols]
+    says: >-
+      In Vulcan's workshop the Cyclopes polish the awful aegis, the armour
+      of wrathful Pallas, with golden scales of serpents, the interwoven
+      snakes and, for the breast of the goddess, the severed head of the
+      Gorgon with rolling eyes.
+    quotes:
+      - text: "burnishing the awful aegis, armour of wrathful Pallas, the interwoven snakes, and the Gorgon’s self on the breast of the goddess"
+        page: 103
+    names: [Pallas]
+  - id: b8-698
+    passage: "8.698–700"
+    volume: aeneid-2
+    pages: [121]
+    topics: [other]
+    says: >-
+      On the shield of Aeneas, in the battle of Actium, the gods of Egypt
+      and barking Anubis hold weapons against Neptune, Venus and Minerva.
+    quotes:
+      - text: "Monstrous gods of every form and barking Anubis wield weapons against Neptune and Venus and against Minerva"
+        page: 121
+    names: [Minerva]
+    note: >-
+      Actium is named at 8.675 (scan page 119), Egypt at 8.688 (same
+      page).
+  - id: b11-477
+    passage: "11.477–485"
+    volume: aeneid-2
+    pages: [279]
+    topics: [worship, domains, names]
+    says: >-
+      With the enemy near, the Latin queen and a great throng of mothers
+      go up with gifts to the temple of Pallas on the heights, fill it
+      with incense and pray to the Tritonian maid, mighty in arms and
+      mistress in war, to break the spear of the Phrygian pirate.
+    quotes:
+      - text: "up to the temple of Pallas and her towered heights, bearing gifts"
+        page: 279
+      - text: "O mighty in arms, mistress in war, Tritonian maid, break with thine hand the spear of the Phrygian pirate"
+        page: 279
+    names: [Pallas, "Tritonian maid"]
+    note: >-
+      The city is that of Latinus (11.469, same page). The pirate is
+      Aeneas, whom the prayer does not name.
+
+silent:
+  - topic: parents
+    how: "No hit names her father or mother. At 1.42 she throws the flame of Jove, without a word on kinship."
+  - topic: birth
+    how: "No hit speaks of her birth."
+  - topic: consorts
+    how: "No hit names a husband; she is 'maiden Minerva' (2.31) and 'the maiden goddess' (2.168)."
+  - topic: festivals
+    how: "No hit names a feast day of Minerva."

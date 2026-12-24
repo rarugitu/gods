@@ -1,0 +1,120 @@
+god: roman/mars
+source: livy
+harvested: 2026-12-24
+
+search:
+  - how: "node tools/sources/find.ts roman/mars --source livy --content text: 7 hits (7 sure) on scan pages 45, 57, 111 and 139; every hit was read in context. The two on page 139 stand in the editor's footnote"
+  - how: "Pages read whole in the English: 45, 51, 57, 59, 107, 109, 111, 139, 153, 157. The stored text of the volume was searched for Mars, Mavors and Gradivus, in Latin (Marti, Martem) too. The other pages of book 1 were not read: a place that means Mars without his name could be missing"
+  - how: "Left out: 1.27.7 (King Tullus vows twelve Salian priests, no god named; the footnote gives them to Quirinus)"
+  - how: "The volume also holds book 2, which is not in the list of sources (docs/SOURCES.md, row 13: book 1). Its places on Mars were not harvested"
+coverage: full
+unread: ""
+
+passages:
+  - id: lp-7
+    work: preface
+    passage: "7"
+    volume: livy-1
+    pages: [45]
+    topics: [children, other]
+    says: >-
+      The Romans call Mars their father and the father of their founder.
+      Livy says that their glory in war is so great that other nations
+      may well accept this. He himself neither affirms nor refutes such
+      legends.
+    quotes:
+      - text: "that their Father and the Father of their Founder was none other than Mars, the nations of the earth may well submit to this also"
+        page: 45
+    names: [Mars]
+    note: >-
+      That he neither affirms nor refutes the stories stands in the lines
+      before (preface 6, same page).
+  - id: l1-4-1
+    work: history
+    passage: "1.4.1–3"
+    volume: livy-1
+    pages: [57, 59]
+    topics: [myth, children, consorts]
+    story: birth-of-romulus-and-remus
+    says: >-
+      The Vestal is ravished and bears twin sons. She names Mars as
+      their father, either because she believes it or because a god made
+      her fault seem less. Neither gods nor men protect her or the
+      children: the king has her chained and put in prison and orders
+      the boys to be thrown into the river.
+    quotes:
+      - text: "having given birth to twin sons, named Mars as the father of her doubtful offspring, whether actually so believing, or because it seemed less wrong if a god"
+        page: 57
+      - text: "were the author of her fault"
+        page: 59
+    names: [Mars]
+    note: >-
+      The Vestal is Rhea Silvia (1.3.11, scan page 57); the king is
+      Amulius. Livy leaves the fatherhood of Mars open; Ovid tells it as
+      a fact (fasti 3.11–24).
+  - id: l1-4-4
+    work: history
+    passage: "1.4.4–7"
+    volume: livy-1
+    pages: [59]
+    topics: [myth]
+    story: birth-of-romulus-and-remus
+    says: >-
+      The basket with the twins is left on dry ground by the falling
+      water. A she-wolf comes and suckles them, and the herdsman
+      Faustulus finds them and takes them to his wife Larentia. Some
+      think that Larentia was called "she-wolf" by the shepherds and
+      that the story comes from this.
+    quotes:
+      - text: "a she-wolf, coming down out of the surrounding hills to slake her thirst, turned her steps towards the cry of the infants"
+        page: 59
+      - text: "this gave rise to this marvellous story"
+        page: 59
+    names: [Faustulus, Larentia]
+    note: >-
+      Mars is not named, and the wolf is not called his.
+  - id: l1-20-2
+    work: history
+    passage: "1.20.2"
+    volume: livy-1
+    pages: [111]
+    topics: [worship]
+    says: >-
+      King Numa appointed a priest (flamen) for Jupiter and added two
+      others, one for Mars and one for Quirinus.
+    quotes:
+      - text: "he added two other flamens, one for Mars, the other for Quirinus"
+        page: 111
+    names: [Mars, Quirinus, Jupiter]
+    note: ""
+  - id: l1-20-4
+    work: history
+    passage: "1.20.4"
+    volume: livy-1
+    pages: [111]
+    topics: [worship, names, symbols]
+    says: >-
+      Numa chose twelve Salii for Mars Gradivus. They wear an
+      embroidered tunic and a bronze breastplate, carry the divine
+      shields called ancilia, and go through the city singing hymns and
+      dancing in triple time.
+    quotes:
+      - text: "He likewise chose twelve Salii for Mars Gradivus"
+        page: 111
+      - text: "of bearing the divine shields which men call"
+        page: 111
+      - text: "chanting their hymns to the triple beat of their solemn dance"
+        page: 111
+    names: ["Mars Gradivus", Salii]
+    note: >-
+      Latin 1.20.4 (scan page 110): "caelestiaque arma, quae ancilia
+      appellantur". Livy does not tell here how the shield fell from the
+      sky; the editor's footnote does.
+
+silent:
+  - topic: festivals
+    how: "No hit and none of the pages read names a feast of Mars."
+  - topic: parents
+    how: "No hit names his parents."
+  - topic: appearance
+    how: "No hit describes him."
