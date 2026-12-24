@@ -667,7 +667,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 #### <a id="st-counterpart-neptune"></a>`counterpart-neptune`
 
-<strong>Counterparts: Neptune<sup>→ roman/neptune, no page yet</sup></strong>
+<strong>Counterparts: Neptune<sup>→ roman/neptune</sup></strong>
 
 - Smith, *Dictionary of Greek and Roman Biography and Mythology*, Poseidon<br>source `smith` · rank 20 · group B · volume `smith-3` · [scan page 519](https://archive.org/details/dictionaryofgree03smituoft/page/n518/mode/1up) (printed 507)
 

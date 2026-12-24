@@ -1,0 +1,951 @@
+# Neptune. Approved by the checks in both languages, 2026-12-24.
+id: neptune
+pantheon: roman
+type: god
+name:
+  en: Neptune
+  pl: Neptun
+original:
+  text: Neptunus
+  lang: la
+otherNames:
+  - text: Saturnius
+    lang: la
+    cites:
+      - source: smith
+        passage: Saturnius
+        volume: smith-3
+        pages: [738]
+        quotes:
+          - text: "that is, a son of Saturnus, and accordingly used as a surname of Jupiter and Neptune"
+domains:
+  - domain: sea
+    cites:
+      - source: aeneid
+        passage: 1.124–139
+        volume: aeneid-1
+        pages: [277]
+        quotes:
+          - text: "Meanwhile Neptune saw the sea in a turmoil of wild uproar"
+          - text: "Not to him, but to me were given by lot the lordshi}) of the sea and the dread trident."
+      - source: smith
+        passage: Neptunus
+        volume: smith-2
+        pages: [1173]
+        quotes:
+          - text: "the chief marine divinity of the Romans"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:81c89ab88d5cec0d
+  - domain: horses
+    cites:
+      - source: livy
+        work: history
+        passage: 1.9.6
+        volume: livy-1
+        pages: [75]
+        quotes:
+          - text: "made ready solemn games in honour of the equestrian Neptune"
+      - source: smith
+        passage: Equester
+        volume: smith-2
+        pages: [56]
+        quotes:
+          - text: "surname of several divinities, such as Poseidon (Neptune), who had created the horse, and in whose honour horse-races were held"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:c5279693a0f2e1f4
+symbols:
+  - id: trident
+    name: { en: trident, pl: trójząb }
+    ref: glossary:trident
+    cites:
+      - source: aeneid
+        passage: 1.124–145
+        volume: aeneid-1
+        pages: [277]
+        quotes:
+          - text: "Meanwhile Neptune saw the sea in a turmoil of wild uproar"
+          - text: "the god himself upheaves them with his trident"
+      - source: edition-notes
+        work: metamorphoses-2
+        passage: p. 474
+        volume: metamorphoses-2
+        pages: [484]
+        quotes:
+          - text: "the symbol of his power is the trident"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:7e80372502303c36
+relatives:
+  - id: parent-saturn
+    kind: parent
+    name: { en: Saturn, pl: Saturn }
+    ref: saturn
+    cites:
+      - source: aeneid
+        passage: 5.779–799
+        volume: aeneid-1
+        pages: [525]
+        quotes:
+          - text: "speaks thus to Neptune"
+          - text: "Then Saturn's son, lord of the deep sea, spake thus"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:b3a97cebc7f430d7
+  - id: parent-ops
+    kind: parent
+    name: { en: Ops, pl: Ops }
+    cites:
+      - source: edition-notes
+        work: metamorphoses-2
+        passage: p. 490
+        volume: metamorphoses-2
+        pages: [500]
+        quotes:
+          - text: "his wife was Ops, his sister"
+          - text: "his children by her were the three sons"
+          - text: "by his three sons (Jupiter, Neptune, and Pluto"
+      - source: hyginus
+        work: genealogies
+        passage: p. 11
+        volume: hyginus
+        pages: [73]
+        quotes:
+          - text: "Ex Saturno et Ope: Vesta Ceres luno Pluto Neptunus lupiter"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:ec29d2492bc75c60
+  - id: sibling-jupiter
+    kind: sibling
+    name: { en: Jupiter, pl: Jowisz }
+    ref: jupiter
+    cites:
+      - source: edition-notes
+        work: metamorphoses-2
+        passage: p. 474
+        volume: metamorphoses-2
+        pages: [484]
+        quotes:
+          - text: "Neptunus, the son of Saturn, brother of Jupiter and Pluto"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:ebe3d4ff7f6d424b
+  - id: sibling-juno
+    kind: sibling
+    name: { en: Juno, pl: Junona }
+    ref: juno
+    cites:
+      - source: aeneid
+        passage: 1.124–130
+        volume: aeneid-1
+        pages: [277]
+        quotes:
+          - text: "Meanwhile Neptune saw the sea in a turmoil of wild uproar"
+          - text: "nor did Juno's wiles and wrath escape her brother"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:a10db78698f34d4f
+  - id: sibling-pluto
+    kind: sibling
+    name: { en: Pluto, pl: Pluton }
+    cites:
+      - source: edition-notes
+        work: metamorphoses-2
+        passage: p. 474
+        volume: metamorphoses-2
+        pages: [484]
+        quotes:
+          - text: "Neptunus, the son of Saturn, brother of Jupiter and Pluto"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:55721bade8e11546
+  - id: sibling-ceres
+    kind: sibling
+    name: { en: Ceres, pl: Ceres }
+    ref: ceres
+    cites:
+      - source: edition-notes
+        work: metamorphoses-2
+        passage: p. 490
+        volume: metamorphoses-2
+        pages: [500]
+        quotes:
+          - text: "by his three sons (Jupiter, Neptune, and Pluto"
+          - text: "his children by her were the three sons"
+          - text: "also Juno, Ceres, and Vesta"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:64eeb9f8375c3874
+  - id: sibling-vesta
+    kind: sibling
+    name: { en: Vesta, pl: Westa }
+    ref: vesta
+    cites:
+      - source: edition-notes
+        work: metamorphoses-2
+        passage: p. 490
+        volume: metamorphoses-2
+        pages: [500]
+        quotes:
+          - text: "by his three sons (Jupiter, Neptune, and Pluto"
+          - text: "his children by her were the three sons"
+          - text: "also Juno, Ceres, and Vesta"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:869ba37afab32ae0
+  - id: consort-amphitrite
+    kind: consort
+    name: { en: Amphitrite, pl: Amfitryta }
+    cites:
+      - source: edition-notes
+        work: metamorphoses-2
+        passage: p. 436
+        volume: metamorphoses-2
+        pages: [446]
+        quotes:
+          - text: "Amphitrite, daughter of Nereus, wife of Neptune, a sea-goddess"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:70d0710d6b2e6ea8
+  - id: consort-salacia
+    kind: consort
+    name: { en: Salacia, pl: Salacja }
+    variant: v-salacia
+    cites:
+      - source: smith
+        passage: Salacia
+        volume: smith-3
+        pages: [705]
+        quotes:
+          - text: "the female divinity of the sea among the Romans, and the wife of Neptune"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:fa1fa807d8776fca
+  - id: child-messapus
+    kind: child
+    name: { en: Messapus, pl: Messapus }
+    cites:
+      - source: aeneid
+        passage: 7.691–692
+        volume: aeneid-2
+        pages: [63]
+        quotes:
+          - text: "Messapus, tamer of horses, the seed of Neptune"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:52c1c8da2e53f8ac
+  - id: child-cygnus
+    kind: child
+    name: { en: Cygnus, pl: Cyknus }
+    cites:
+      - source: metamorphoses
+        passage: 12.72–73
+        volume: metamorphoses-2
+        pages: [195]
+        quotes:
+          - text: "Neptune's son, Cygnus"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:c202d46048820d69
+  - id: child-triton
+    kind: child
+    name: { en: Triton, pl: Tryton }
+    cites:
+      - source: edition-notes
+        work: metamorphoses-2
+        passage: p. 497
+        volume: metamorphoses-2
+        pages: [507]
+        quotes:
+          - text: "Triton, a sea-god, half man, half fish, son of Neptune"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:304b5c41869281dc
+  - id: counterpart-poseidon
+    kind: counterpart
+    name: { en: Poseidon, pl: Posejdon }
+    ref: greek/poseidon
+    cites:
+      - source: smith
+        passage: Neptunus
+        volume: smith-2
+        pages: [1173]
+        quotes:
+          - text: "In the Roman poets Neptunus is, completely identified with the Greek Poseidon"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:b2dd06838c7e1776
+image: neptune-bust-met
+summary:
+  - id: s1
+    text:
+      en: Neptune is the Roman god of the sea and a son of [[saturn|Saturn]].
+      pl: "Neptun jest rzymskim bogiem morza i synem [[saturn|Saturna]]."
+    cites:
+      - source: aeneid
+        passage: 5.779–799
+        volume: aeneid-1
+        pages: [525]
+        quotes:
+          - text: "speaks thus to Neptune"
+          - text: "Then Saturn's son, lord of the deep sea, spake thus"
+      - source: smith
+        passage: Neptunus
+        volume: smith-2
+        pages: [1173]
+        quotes:
+          - text: "the chief marine divinity of the Romans"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:1842e7deee288078
+  - id: s2
+    text:
+      en: The [[glossary:trident|trident]] is the symbol of his power.
+      pl: "[[glossary:trident|Trójząb]] jest symbolem jego potęgi."
+    cites:
+      - source: aeneid
+        passage: 1.138–145
+        volume: aeneid-1
+        pages: [277]
+        quotes:
+          - text: "dread trident"
+          - text: "the god himself upheaves them with his trident"
+      - source: edition-notes
+        work: metamorphoses-2
+        passage: p. 474
+        volume: metamorphoses-2
+        pages: [484]
+        quotes:
+          - text: "Neptunus, the son of Saturn"
+          - text: "the symbol of his power is the trident"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:1ff622d505d2efcf
+    flags:
+      - note: 'The sentence rests on the index alone, which it does not name (guide, section 5, rule 3). Recommended: keep the sentence and cite before the index Aeneid 1.138–145 (aeneid-1, scan page 277), "the dread trident" and "the god himself upheaves them with his trident".'
+        by: checker
+        date: 2026-12-24
+        status: resolved
+        answer: "The two lines of the *Aeneid* are cited before the index; the sentence stays (standing rule of the owner, 2026-12-24)."
+  - id: s3
+    text:
+      en: According to Smith's *Dictionary*, the early Romans had little to do with the sea, and the Roman poets identify him completely with [[greek/poseidon|Poseidon]].
+      pl: "Według *Słownika* Smitha dawni Rzymianie mieli niewiele wspólnego z morzem, a rzymscy poeci całkowicie utożsamiają Neptuna z [[greek/poseidon|Posejdonem]]."
+    cites:
+      - source: smith
+        passage: Neptunus
+        volume: smith-2
+        pages: [1173]
+        quotes:
+          - text: "As the early Romans were not a maritime people, and had not much to do with the sea"
+          - text: "In the Roman poets Neptunus is, completely identified with the Greek Poseidon"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:63ee1fdb5e0cc81d
+myths:
+  - id: storm
+    title:
+      en: The storm is calmed
+      pl: Uciszona burza
+    claims:
+      - id: storm-1
+        text:
+          en: In Virgil's *Aeneid*, [[juno|Juno]] makes Aeolus, the king of the winds, raise a storm against the ships of the hero [[glossary:aeneas|Aeneas]].
+          pl: "W *Eneidzie* Wergiliusza [[juno|Junona]] nakłania Eola, króla wiatrów, by wywołał burzę przeciw okrętom herosa [[glossary:aeneas|Eneasza]]."
+        cites:
+          - source: aeneid
+            passage: 1.52–86
+            volume: aeneid-1
+            pages: [271, 273]
+            quotes:
+              - text: "Aeolus, their king, keeps under his sway and with prison bonds curbs the struggling winds"
+                page: 271
+              - text: "Him Juno now addressed"
+                page: 271
+              - text: "Hurl fury into thy winds, sink and o'erwhehn the ships"
+                page: 273
+              - text: "turning his spear, smote the hollow mount on its side"
+                page: 273
+              - text: "They swoop down upon the sea"
+                page: 273
+          - source: aeneid
+            passage: 1.128–129
+            volume: aeneid-1
+            pages: [277]
+            quotes:
+              - text: "Aeneas' fleet scattered over all the sea"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:0fc22f9b350ba5b9
+      - id: storm-2
+        text:
+          en: Neptune sees the scattered fleet and knows that it is his sister's trick.
+          pl: "Neptun widzi rozproszoną flotę i wie, że to podstęp jego siostry."
+        cites:
+          - source: aeneid
+            passage: 1.124–130
+            volume: aeneid-1
+            pages: [277]
+            quotes:
+              - text: "Meanwhile Neptune saw the sea in a turmoil of wild uproar, the storm let loose"
+              - text: "Aeneas' fleet scattered over all the sea"
+              - text: "nor did Juno's wiles and wrath escape her brother"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:c4c978e0c082e889
+      - id: storm-3
+        text:
+          en: He calls the East and West Winds and scolds them for acting without his command.
+          pl: "Wzywa do siebie Wiatr Wschodni i Wiatr Zachodni i gani je za to, że działają bez jego rozkazu."
+        cites:
+          - source: aeneid
+            passage: 1.124–134
+            volume: aeneid-1
+            pages: [277]
+            quotes:
+              - text: "Meanwhile Neptune saw the sea"
+              - text: "East-wind and West he calls before him"
+              - text: "Do ye now dare, O winds, without command of mine, to mingle earth and sky"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:0eb1d70d44d2b90d
+      - id: storm-4
+        text:
+          en: They must tell their king that the sea was given to Neptune, not to him.
+          pl: "Mają przekazać swojemu królowi, że morze przypadło Neptunowi, a nie Eolowi."
+        cites:
+          - source: aeneid
+            passage: 1.137–141
+            volume: aeneid-1
+            pages: [277]
+            quotes:
+              - text: "Speed your flight and bear this word to your king"
+              - text: "Not to him, but to me were given by lot the lordshi}) of the sea and the dread trident."
+                shown:
+                  en:
+                    text: "Not to him, but to me were given by lot the lordship of the sea and the dread trident."
+              - text: "in that hall let Aeolus lord it"
+          - source: eneida
+            passage: 1.145–146
+            volume: eneida
+            pages: [42]
+            quotes:
+              - text: "Nie iemu pańfiwo morza, i tróyzęb wspaniały"
+                shown:
+                  pl:
+                    text: Nie jemu państwo morza, i trójząb wspaniały
+              - text: "runie losem dany"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:2f5e72b51584686e
+      - id: storm-5
+        text:
+          en: Then he calms the waves, drives off the clouds and brings back the sun.
+          pl: "Potem Neptun uspokaja fale, rozpędza chmury i przywraca słońce."
+        cites:
+          - source: aeneid
+            passage: 1.142–143
+            volume: aeneid-1
+            pages: [277]
+            quotes:
+              - text: "calms the swollen seas, puts to flight the gathered clouds, and brings back the sun"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:10cc9a61e00e3b5c
+      - id: storm-6
+        text:
+          en: With his trident he helps to free ships from the rocks.
+          pl: "Trójzębem pomaga uwolnić okręty ze skał."
+        cites:
+          - source: aeneid
+            passage: 1.144–145
+            volume: aeneid-1
+            pages: [277]
+            quotes:
+              - text: "effort thrust the ships from the sharp rock"
+              - text: "the god himself upheaves them with his trident"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:98c8d9e497abd1a1
+  - id: helmsman
+    title:
+      en: One life for many
+      pl: Jedno życie za wielu
+    claims:
+      - id: helmsman-1
+        text:
+          en: Later in the *Aeneid*, [[venus|Venus]], the mother of Aeneas, asks Neptune to let the remaining Trojans cross the sea safely.
+          pl: "Później w *Eneidzie* [[venus|Wenus]], matka Eneasza, prosi Neptuna, by pozwolił pozostałym Trojanom bezpiecznie przepłynąć morze."
+        cites:
+          - source: aeneid
+            passage: 1.314–325
+            volume: aeneid-1
+            pages: [289]
+            quotes:
+              - text: "came his mother"
+              - text: "Venus' son began"
+          - source: aeneid
+            passage: 5.779–797
+            volume: aeneid-1
+            pages: [525]
+            quotes:
+              - text: "speaks thus to Neptune"
+              - text: "Grant, I pray, that the rem-nant may give their sails safely to thee across the waters"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:97e06ad8ff182c61
+      - id: helmsman-2
+        text:
+          en: He promises that Aeneas will come safely to harbour, but one life will be given for many.
+          pl: "Neptun obiecuje, że Eneasz bezpiecznie dotrze do portu, ale jedno życie zostanie oddane za wielu."
+        cites:
+          - source: aeneid
+            passage: 5.799–815
+            volume: aeneid-1
+            pages: [525, 527]
+            quotes:
+              - text: "Then Saturn's son, lord of the deep sea, spake thus"
+                page: 525
+              - text: "caught Aeneas, as he confronted the brave son of Peleus"
+                page: 527
+              - text: "In safety, as thou prayest, shall he reach the liaven of Avernus"
+                page: 527
+              - text: "one life shall be given for many"
+                page: 527
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:970f5d520aa3c199
+      - id: helmsman-3
+        text:
+          en: At midnight the god Sleep comes in disguise to Palinurus, the helmsman of Aeneas.
+          pl: "O północy bóg Sen przychodzi w przebraniu do Palinura, sternika Eneasza."
+        cites:
+          - source: aeneid
+            passage: 5.835–842
+            volume: aeneid-1
+            pages: [527, 529]
+            quotes:
+              - text: "And now dewy Night had just reached its mid-goal in heaven"
+                page: 527
+              - text: "when Sleep, sliding lightly down from the stars of heaven"
+                page: 529
+              - text: "in semblance of Phorbas"
+                page: 529
+          - source: smith
+            passage: Palinurus
+            volume: smith-3
+            pages: [106]
+            quotes:
+              - text: "and helmsman of Aeneas"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:a165b6555896df68
+      - id: helmsman-4
+        text:
+          en: Palinurus refuses to leave the tiller to him.
+          pl: "Palinur odmawia oddania mu steru."
+        cites:
+          - source: aeneid
+            passage: 5.845–853
+            volume: aeneid-1
+            pages: [529]
+            quotes:
+              - text: "I myself for a space will take thy duty in thy stead"
+              - text: "clinging fast to the tiller, never let loose his hold"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:9ffb5467b7e055e2
+      - id: helmsman-5
+        text:
+          en: So Sleep makes him drowsy and throws him into the sea.
+          pl: "Sen zsyła więc na sternika senność i wrzuca go do morza."
+        cites:
+          - source: aeneid
+            passage: 5.854–860
+            volume: aeneid-1
+            pages: [529]
+            quotes:
+              - text: "despite his efforts relaxes his swimming eyes. Hardly had a sudden slumber begun to unbend his limbs"
+              - text: "Sleep flung him headlong into the clear waters"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:0744a221c15a750a
+      - id: helmsman-6
+        text:
+          en: The fleet sails on unharmed, as Neptune has promised.
+          pl: "Flota płynie dalej bez szwanku, jak obiecał Neptun."
+        cites:
+          - source: aeneid
+            passage: 5.862–863
+            volume: aeneid-1
+            pages: [529]
+            quotes:
+              - text: "the fleet speeds safely on its course over the sea and, trusting in Father Neptune's promise, glides on unafraid"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:94dbb7136fbc2d5e
+  - id: games
+    title:
+      en: The games of Romulus
+      pl: Igrzyska Romulusa
+    claims:
+      - id: games-1
+        text:
+          en: Livy tells that Rome under its first king, [[glossary:romulus|Romulus]], has too few women.
+          pl: "Liwiusz opowiada, że w Rzymie za panowania pierwszego króla, [[glossary:romulus|Romulusa]], jest za mało kobiet."
+        cites:
+          - source: livy
+            work: history
+            passage: 1.7.3
+            volume: livy-1
+            pages: [65]
+            quotes:
+              - text: "Thus Romulus acquired sole power"
+          - source: livy
+            work: history
+            passage: 1.9.1–2
+            volume: livy-1
+            pages: [73]
+            quotes:
+              - text: "owing to the want of women a single generation was likely to see the end of her greatness"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:4c6689b3f9071047
+      - id: games-2
+        text:
+          en: The neighbouring peoples refuse to let their families marry Romans.
+          pl: "Sąsiednie ludy nie pozwalają swoim rodzinom zawierać małżeństw z Rzymianami."
+        cites:
+          - source: livy
+            work: history
+            passage: 1.9.2–5
+            volume: livy-1
+            pages: [73, 75]
+            quotes:
+              - text: "Romulus sent envoys round among all the neighbouring nations"
+                page: 73
+              - text: "an alliance and the privilege of intermarrying"
+                page: 75
+              - text: "Nowhere did the embassy obtain a friendly hearing"
+                page: 75
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:f792ea559a7376ad
+      - id: games-3
+        text:
+          en: Romulus then holds games for the “equestrian Neptune”, the god of horses, and invites the neighbours to watch.
+          pl: "Wtedy Romulus urządza igrzyska ku czci „Neptuna Konnego”, boga koni, i zaprasza sąsiadów, by je oglądali."
+        cites:
+          - source: livy
+            work: history
+            passage: 1.9.6–8
+            volume: livy-1
+            pages: [75]
+            quotes:
+              - text: "Romulus, concealing his resentment, made ready solemn games in honour of the equestrian Neptune, which he called Consualia"
+              - text: "proclaim the spectacle to the surrounding peoples"
+          - source: smith
+            passage: Equester
+            volume: smith-2
+            pages: [56]
+            quotes:
+              - text: "surname of several divinities, such as Poseidon (Neptune), who had created the horse"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:7d372d92dc2b08ef
+      - id: games-4
+        text:
+          en: At a signal, the young Romans seize the unmarried women among the guests and carry them off.
+          pl: "Na dany znak młodzi Rzymianie chwytają niezamężne kobiety spośród gości i je uprowadzają."
+        cites:
+          - source: livy
+            work: history
+            passage: 1.9.10
+            volume: livy-1
+            pages: [77]
+            quotes:
+              - text: "At a given signal the young Romans darted this way and that, to seize and carry off the maidens"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:26be0adb6eacdad5
+      - id: games-5
+        text:
+          en: The women's parents flee, and Romulus tells the women that they will become Roman wives.
+          pl: "Rodzice tych kobiet uciekają, a Romulus mówi porwanym, że zostaną żonami Rzymian."
+        cites:
+          - source: livy
+            work: history
+            passage: 1.9.13–14
+            volume: livy-1
+            pages: [77]
+            quotes:
+              - text: "the parents of the maidens fled sorrowing"
+              - text: "Romulus himself went amongst them and explained"
+              - text: "the daughters should be wedded"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:370bc21bde4f03c0
+      - id: games-6
+        text:
+          en: Livy says that Romulus called the games Consualia; in Ovid's *Fasti*, [[mars|Mars]] says that Romulus gave the feast for another god, Consus.
+          pl: "Według Liwiusza Romulus nazwał te igrzyska Konsualiami; w *Fasti* Owidiusza [[mars|Mars]] mówi, że Romulus urządził święto dla innego boga, Konsusa."
+        cites:
+          - source: fasti
+            passage: 3.171–172
+            volume: fasti-1
+            pages: [163]
+            quotes:
+              - text: "thus did Mars answer me"
+          - source: fasti
+            passage: 3.199–200
+            volume: fasti-1
+            pages: [165]
+            quotes:
+              - text: "Romulus prepared a feast for Consus"
+          - source: livy
+            work: history
+            passage: 1.9.6
+            volume: livy-1
+            pages: [75]
+            quotes:
+              - text: "solemn games in honour of the equestrian Neptune, which he called Consualia"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:4d512180ef29df69
+        flags:
+          - note: "Livy gives the games to the equestrian Neptune, the Fasti (higher in rank) give the feast to Consus. A variant may not cite a source above its main version. Recommended: tell the story after Livy, since only Livy brings Neptune into it, and name Ovid's god inside the story."
+            by: drafter
+            date: 2026-12-24
+            status: resolved
+            answer: "Both books are named in the story itself, as recommended (standing rule of the owner, 2026-12-24)."
+          - note: 'It is not clear how the two halves belong together: "the feast" is not named as the same games, nor Consus as another god than Neptune. Recommended: Livy says that Romulus called the games Consualia; in Ovid''s *Fasti*, [[mars|Mars]] says that Romulus gave the feast for another god, Consus.'
+            by: checker
+            date: 2026-12-24
+            status: resolved
+            answer: "The recommended sentence is taken (standing rule of the owner, 2026-12-24)."
+  - id: shared
+    title:
+      en: Shared myths
+      pl: Wspólne mity
+    claims:
+      - id: shared-1
+        text:
+          en: Ovid mentions Neptune's dispute with [[minerva|Minerva]] over the naming of a land; it is told on the page of [[greek/poseidon|Poseidon]].
+          pl: "Owidiusz wspomina spór Neptuna z [[minerva|Minerwą]] o nazwę pewnej krainy; można o tym przeczytać na stronie [[greek/poseidon|Posejdona]]."
+        cites:
+          - source: metamorphoses
+            passage: 6.70–77
+            volume: metamorphoses-1
+            pages: [313]
+            quotes:
+              - text: "Pallas pictures the hill of Mars on the citadel of Cecrops"
+              - text: "that old dispute over the naming of the land"
+              - text: "There stands the god of ocean, and with his long trident smites the rugged cliff"
+          - source: edition-notes
+            work: metamorphoses-2
+            passage: p. 474
+            volume: metamorphoses-2
+            pages: [484]
+            quotes:
+              - text: "Neptunus, the son of Saturn"
+              - text: "disputes with other gods his claim to Athens"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:e61c6631aed29d60
+      - id: shared-2
+        text:
+          en: Ovid also tells how he builds the walls of [[glossary:troy|Troy]] for a king who then refuses to pay; see the page of [[greek/poseidon|Poseidon]].
+          pl: "Owidiusz opowiada też, jak Neptun buduje mury [[glossary:troy|Troi]] dla króla, który potem odmawia zapłaty; można o tym przeczytać na stronie [[greek/poseidon|Posejdona]]."
+        cites:
+          - source: metamorphoses
+            passage: 11.199–208
+            volume: metamorphoses-2
+            pages: [145]
+            quotes:
+              - text: "together with the trident-bearing father of the swollen sea, put on mortal form and built the walls"
+              - text: "the king repudiated his debt"
+          - source: metamorphoses
+            passage: 12.25–26
+            volume: metamorphoses-2
+            pages: [193]
+            quotes:
+              - text: "Neptune was sparing Troy because he had built its walls"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:5222e76934d8670f
+variants:
+  - id: v-salacia
+    of: consort-amphitrite
+    title:
+      en: The wife of Neptune
+      pl: Żona Neptuna
+    claims:
+      - id: v-salacia-1
+        text:
+          en: According to Smith's *Dictionary*, the wife of Neptune is Salacia, the goddess of the sea among the Romans.
+          pl: "Według *Słownika* Smitha żoną Neptuna jest Salacja, u Rzymian bogini morza."
+        cites:
+          - source: smith
+            passage: Salacia
+            volume: smith-3
+            pages: [705]
+            quotes:
+              - text: "the female divinity of the sea among the Romans, and the wife of Neptune"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:b1e403b9fb05f3d6
+sections:
+  - kind: worship
+    claims:
+      - id: worship-1
+        text:
+          en: According to Smith's *Dictionary*, Neptune's temple in Rome stood in the Campus Martius, the Field of Mars.
+          pl: "Według *Słownika* Smitha świątynia Neptuna w Rzymie stała na Campus Martius, czyli na Polu Marsowym."
+        cites:
+          - source: fasti
+            passage: "1.464"
+            volume: fasti-1
+            pages: [69]
+            quotes:
+              - text: "circles the Field of Mars"
+          - source: smith
+            passage: Neptunus
+            volume: smith-2
+            pages: [1173]
+            quotes:
+              - text: "His temple stood in the Campus Martins"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:37a755cc61ad5137
+      - id: worship-2
+        text:
+          en: Smith adds that a Roman commander who sailed out with a fleet first offered him a sacrifice, which was thrown into the sea.
+          pl: "Smith dodaje, że rzymski dowódca, który wypływał z flotą, najpierw składał Neptunowi ofiarę, którą wrzucano do morza."
+        cites:
+          - source: smith
+            passage: Neptunus
+            volume: smith-2
+            pages: [1173]
+            quotes:
+              - text: "When a Roman commander sailed out with a fleet, he first offered up a sacrifice to Neptunus, which was thrown into the sea"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:c0e4f84f3b524484
+        flags:
+          - note: "The sentence rests on Smith alone and does not name him (guide, section 5, rule 3). Recommended: Smith adds that a Roman commander who sailed out with a fleet first offered him a sacrifice, which was thrown into the sea."
+            by: checker
+            date: 2026-12-24
+            status: resolved
+            answer: "The recommended sentence is taken (standing rule of the owner, 2026-12-24)."
+  - kind: festivals
+    claims:
+      - id: festivals-1
+        text:
+          en: Smith writes that the day of Neptune's festival is not certain, but seems to have been 23 July.
+          pl: "Smith pisze, że dzień święta Neptuna nie jest pewny, ale był to, jak się zdaje, 23 lipca."
+        cites:
+          - source: smith
+            passage: Neptunus
+            volume: smith-2
+            pages: [1173]
+            quotes:
+              - text: "know with any certainty Avhat day in the year was set apart as the festival of Neptunus, though it seems to have been the 23rd of July"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:8cdd0b0e8620c0c9
+      - id: festivals-2
+        text:
+          en: Smith adds that people made huts from the branches of trees, and probably feasted and drank in them.
+          pl: "Smith dodaje, że ludzie budowali wtedy szałasy z gałęzi drzew i prawdopodobnie w nich ucztowali i pili."
+        cites:
+          - source: smith
+            passage: Neptunus
+            volume: smith-2
+            pages: [1173]
+            quotes:
+              - text: "the people formed tents"
+              - text: "branches of trees, in which they probably rejoiced in feasting and drinking"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:6fcb8d2524819117
+        flags:
+          - note: 'The sentence rests on Smith alone and does not name him (guide, section 5, rule 3); "probably" is his word. Recommended: Smith adds that people made huts from the branches of trees, and probably feasted and drank in them.'
+            by: checker
+            date: 2026-12-24
+            status: resolved
+            answer: "The recommended sentence is taken (standing rule of the owner, 2026-12-24)."
+flags:
+  - note: "Polish names that the guide does not list: Eol, Palinur, Salacja, Amfitryta, Messapus, Cyknus, Tryton, Konsus, Konsualia, Neptun Konny (the equestrian Neptune), Campus Martius with Pole Marsowe. Which forms? Recommended: these. Eol and Palinur also stand in Dmochowski’s *Eneida*, Cyknus in the *Przemiany*; Messapus keeps its ending like Pikus and Kwirynus, though the *Eneida* prints „Messap”."
+    by: translator
+    lang: pl
+    date: 2026-12-24
+    status: resolved
+    answer: "These forms are taken; later Roman pages follow them (standing rule of the owner, 2026-12-24)."
+  - note: "Which Polish quote stands beside storm-4? The citation stores line 1.145 of Dmochowski’s *Eneida* whole and only the end of the next half line („Ale mnie losem dany”), which is no sentence. Recommended: only line 1.145, „Nie jemu państwo morza, i trójząb wspaniały”: a whole line that says what the sentence says, though the words “but to me” of the English quote are missing. The other possibility is our own translation of the English quote."
+    by: translator
+    lang: pl
+    date: 2026-12-24
+    status: resolved
+    answer: "Only line 1.145 is shown; the listed printing goes before our own translation (guide, section 9) (standing rule of the owner, 2026-12-24)."
+checked:
+  en:
+    date: 2026-12-24
+    fingerprint: sha256:260a64a1d9661cf0eef3e90fe487a4e004c0dc2000c32dfbf9771901838eda25
+  pl:
+    date: 2026-12-24
+    fingerprint: sha256:f419a677d0500bd4539edcec46b9ff14070c948623aed2dfe8c4fd63ea403a43
+    of: sha256:1de1c3959d0a552ea145506dd6f5d0196f86b79edddb92635a868e09b4001c7c
+approvals:
+  en:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:260a64a1d9661cf0eef3e90fe487a4e004c0dc2000c32dfbf9771901838eda25
+  pl:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:f419a677d0500bd4539edcec46b9ff14070c948623aed2dfe8c4fd63ea403a43

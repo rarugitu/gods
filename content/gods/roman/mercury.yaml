@@ -1,0 +1,976 @@
+# Mercury. Approved by the checks in both languages, 2026-12-24.
+id: mercury
+pantheon: roman
+type: god
+name:
+  en: Mercury
+  pl: Merkury
+original:
+  text: Mercurius
+  lang: la
+otherNames:
+  - text: Cyllenius
+    lang: la
+    cites:
+      - source: edition-notes
+        work: metamorphoses-2
+        passage: p. 470
+        volume: metamorphoses-2
+        pages: [480]
+        quotes:
+          - text: "Mercurius, the son of Jupiter and Maia"
+          - text: "Cyllenius, from his birth-place, Cyllene, a mountain in Arcadia"
+domains:
+  - domain: trade
+    cites:
+      - source: fasti
+        passage: 5.671–673
+        volume: fasti-1
+        pages: [331]
+        quotes:
+          - text: "All who make a business of selling their wares"
+          - text: "give thee incense and beg that thou wouldst grant them gain"
+          - text: "There is a water of Mercury"
+      - source: smith
+        passage: Mercurius
+        volume: smith-2
+        pages: [1060]
+        quotes:
+          - text: "a Roman divinity of commerce and gain"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:e6150948c9c75a06
+  - domain: messages
+    cites:
+      - source: aeneid
+        passage: 4.222–226
+        volume: aeneid-1
+        pages: [437]
+        quotes:
+          - text: "Then thus to Mercury he speaks and gives this charge"
+          - text: "carry down my words through the swift winds"
+      - source: edition-notes
+        work: metamorphoses-2
+        passage: p. 470
+        volume: metamorphoses-2
+        pages: [480]
+        quotes:
+          - text: "Mercurius, the son of Jupiter and Maia"
+          - text: "is the swift messenger of Jupiter and the other gods"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:8f2bf11190aa0fb4
+  - domain: theft
+    cites:
+      - source: metamorphoses
+        passage: 2.685–692
+        volume: metamorphoses-1
+        pages: [129]
+        quotes:
+          - text: "Nobody saw the theft except one old man"
+          - text: "Mercury feared his tattling"
+      - source: edition-notes
+        work: metamorphoses-2
+        passage: p. 470
+        volume: metamorphoses-2
+        pages: [480]
+        quotes:
+          - text: "as god of cunning and theft, he steals the cattle of Apollo"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:30871cb8ec020eea
+  - domain: dead
+    cites:
+      - source: aeneid
+        passage: 4.222–243
+        volume: aeneid-1
+        pages: [437, 439]
+        quotes:
+          - text: "Then thus to Mercury he speaks"
+            page: 437
+          - text: "with this he calls pale ghosts from Orcus and sends others down to gloomy Tartarus"
+            page: 439
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:a071dfa41eba130d
+symbols:
+  - id: wand
+    name: { en: wand, pl: różdżka }
+    cites:
+      - source: aeneid
+        passage: 4.222–243
+        volume: aeneid-1
+        pages: [437, 439]
+        quotes:
+          - text: "Then thus to Mercury he speaks"
+            page: 437
+          - text: "with this he calls pale ghosts from Orcus"
+            page: 439
+      - source: metamorphoses
+        passage: 1.670–672
+        volume: metamorphoses-1
+        pages: [69]
+        quotes:
+          - text: "Without delay Mercury puts on his winged sandals"
+          - text: "sleep-producing wand"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:d5434cf68ebafe97
+  - id: winged-sandals
+    name: { en: winged sandals, pl: skrzydlate sandały }
+    cites:
+      - source: metamorphoses
+        passage: 1.670–672
+        volume: metamorphoses-1
+        pages: [69]
+        quotes:
+          - text: "Without delay Mercury puts on his winged sandals"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:e830577a7b1f3dcc
+  - id: purse
+    name: { en: purse, pl: sakiewka }
+    cites:
+      - source: smith
+        passage: Mercurius
+        volume: smith-2
+        pages: [1060]
+        quotes:
+          - text: "This statue had a purse in its hand, to indicate his functions"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:11d3f5b8470a7169
+relatives:
+  - id: parent-jupiter
+    kind: parent
+    name: { en: Jupiter, pl: Jowisz }
+    ref: jupiter
+    cites:
+      - source: aeneid
+        passage: 4.220–223
+        volume: aeneid-1
+        pages: [437]
+        quotes:
+          - text: "the Almighty gave ear"
+          - text: "Then thus to Mercury he speaks and gives this charge"
+          - text: "Go forth, my son"
+      - source: edition-notes
+        work: metamorphoses-2
+        passage: p. 470
+        volume: metamorphoses-2
+        pages: [480]
+        quotes:
+          - text: "Mercurius, the son of Jupiter and Maia, one of the Pleiades"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:293c878262af85ad
+  - id: parent-maia
+    kind: parent
+    name: { en: Maia, pl: Maja }
+    cites:
+      - source: aeneid
+        passage: 8.138–139
+        volume: aeneid-2
+        pages: [83]
+        quotes:
+          - text: "Your sire is Mercury, whom fair Maia conceived and bore"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:5e06f73accb2ccb9
+  - id: child-autolycus
+    kind: child
+    name: { en: Autolycus, pl: Autolykos }
+    cites:
+      - source: metamorphoses
+        passage: 11.303–313
+        volume: metamorphoses-2
+        pages: [153]
+        quotes:
+          - text: "son of Maia"
+          - text: "a son was born to the wing-footed god, Autolycus"
+      - source: edition-notes
+        work: metamorphoses-2
+        passage: p. 470
+        volume: metamorphoses-2
+        pages: [480]
+        quotes:
+          - text: "Mercurius, the son of Jupiter and Maia"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:4f9d1a84a01adaf1
+  - id: counterpart-hermes
+    kind: counterpart
+    name: { en: Hermes, pl: Hermes }
+    ref: greek/hermes
+    cites:
+      - source: smith
+        passage: Mercurius
+        volume: smith-2
+        pages: [1060]
+        quotes:
+          - text: "The Romans of later times identified Mercurius, the patron of merchants and tradespeople, with the Greek Hermes"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:b4257e1519cd182a
+image: mercury-statuette-met
+summary:
+  - id: s1
+    text:
+      en: Mercury is the Roman god of trade and profit.
+      pl: "Merkury jest rzymskim bogiem handlu i zysku."
+    cites:
+      - source: fasti
+        passage: 5.671–673
+        volume: fasti-1
+        pages: [331]
+        quotes:
+          - text: "All who make a business of selling their wares"
+          - text: "give thee incense and beg that thou wouldst grant them gain"
+          - text: "There is a water of Mercury"
+      - source: smith
+        passage: Mercurius
+        volume: smith-2
+        pages: [1060]
+        quotes:
+          - text: "a Roman divinity of commerce and gain"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:f3acd4684efc5c8a
+  - id: s2
+    text:
+      en: He is a son of [[jupiter|Jupiter]] and the messenger of the gods.
+      pl: "Jest synem [[jupiter|Jowisza]] i posłańcem bogów."
+    cites:
+      - source: aeneid
+        passage: 4.220–237
+        volume: aeneid-1
+        pages: [437]
+        quotes:
+          - text: "Then thus to Mercury he speaks"
+          - text: "Go forth, my son"
+      - source: aeneid
+        passage: 4.356–359
+        volume: aeneid-1
+        pages: [445]
+        quotes:
+          - text: "the messenger of the gods"
+      - source: edition-notes
+        work: metamorphoses-2
+        passage: p. 470
+        volume: metamorphoses-2
+        pages: [480]
+        quotes:
+          - text: "Mercurius, the son of Jupiter and Maia"
+          - text: "is the swift messenger of Jupiter and the other gods"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:960be835a31cc210
+    flags:
+      - note: 'The sentence rests on the index alone, which it does not name (guide, section 5, rule 3). Recommended: keep the sentence and cite before the index Aeneid 4.220–237 (aeneid-1, scan page 437), "Then thus to Mercury he speaks" and "Go forth, my son", and 4.356–359 (scan page 445), "the messenger of the gods".'
+        by: checker
+        date: 2026-12-24
+        status: resolved
+        answer: "The three lines of the *Aeneid* are cited before the index; the sentence stays (standing rule of the owner, 2026-12-24)."
+  - id: s3
+    text:
+      en: According to Smith's *Dictionary*, the Romans of later times identified him with the Greek [[greek/hermes|Hermes]], though the two are hardly alike.
+      pl: "Według *Słownika* Smitha Rzymianie późniejszych czasów utożsamiali go z greckim [[greek/hermes|Hermesem]], choć obaj bogowie prawie nie są do siebie podobni."
+    cites:
+      - source: smith
+        passage: Mercurius
+        volume: smith-2
+        pages: [1060]
+        quotes:
+          - text: "The Romans of later times identified Mercurius, the patron of merchants and tradespeople, with the Greek Hermes"
+          - text: "The resemblance between Mercurius and Hermes is indeed very slight"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:f889d234b9adcc17
+myths:
+  - id: errand
+    title:
+      en: The errand to Aeneas
+      pl: Poselstwo do Eneasza
+    claims:
+      - id: errand-1
+        text:
+          en: In Virgil's *Aeneid*, the hero [[glossary:aeneas|Aeneas]] lingers in Carthage as the lover of its queen, Dido.
+          pl: "W *Eneidzie* Wergiliusza heros [[glossary:aeneas|Eneasz]] przedłuża pobyt w Kartaginie jako kochanek jej królowej, Dydony."
+        cites:
+          - source: aeneid
+            passage: 4.211–225
+            volume: aeneid-1
+            pages: [437]
+            quotes:
+              - text: "welcomed Aeneas into her realm as lord"
+              - text: "the lovers forgetful of their nobler fame"
+              - text: "who now dallies in Tyrian Carthage"
+          - source: aeneid
+            passage: 1.298–303
+            volume: aeneid-1
+            pages: [289]
+            quotes:
+              - text: "Dido, ignorant of fate"
+              - text: "above all, the queen receives a gentle mind"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:769f44f36633b1fc
+        flags:
+          - note: 'The quote "welcomed Aeneas into her realm as lord" is line 4.214, outside the cited 4.215–225. Recommended: 4.211–225.'
+            by: checker
+            date: 2026-12-24
+            status: resolved
+            answer: "The address is 4.211–225 (standing rule of the owner, 2026-12-24)."
+      - id: errand-2
+        text:
+          en: Jupiter sends Mercury to tell him that he must sail, for he is to rule over Italy.
+          pl: "Jowisz posyła Merkurego, by powiedział Eneaszowi, że musi odpłynąć, ponieważ ma rządzić Italią."
+        cites:
+          - source: aeneid
+            passage: 4.206–237
+            volume: aeneid-1
+            pages: [435, 437]
+            quotes:
+              - text: "Almighty Jupiter"
+                page: 435
+              - text: "Then thus to Mercury he speaks and gives this charge"
+                page: 437
+              - text: "he was to rule over Italy"
+                page: 437
+              - text: "Let him set sail"
+                page: 437
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:40a704cce30dfbc1
+      - id: errand-3
+        text:
+          en: Mercury ties on the golden shoes that carry him over sea and land.
+          pl: "Merkury przywiązuje do stóp złote sandały, które niosą go nad morzem i lądem."
+        cites:
+          - source: aeneid
+            passage: 4.222–241
+            volume: aeneid-1
+            pages: [437, 439]
+            quotes:
+              - text: "Then thus to Mercury he speaks"
+                page: 437
+              - text: "first binds on his feet the golden shoes which carry him upborne on wings over seas or land"
+                page: 439
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:54f14bde4abc2a77
+      - id: errand-4
+        text:
+          en: He takes his wand, with which he calls up ghosts and sends others down to [[glossary:tartarus|Tartarus]].
+          pl: "Bierze swoją różdżkę, którą przywołuje duchy, a inne posyła w dół do [[glossary:tartarus|Tartaru]]."
+        cites:
+          - source: aeneid
+            passage: 4.242–243
+            volume: aeneid-1
+            pages: [439]
+            quotes:
+              - text: "his wand"
+              - text: "with this he calls pale ghosts from Orcus and sends others down to gloomy Tartarus"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:fec565812f6e461a
+      - id: errand-5
+        text:
+          en: He finds Aeneas building houses in Carthage and reminds him of the kingdom in Italy that is due to his son.
+          pl: "Zastaje Eneasza przy budowie domów w Kartaginie i przypomina herosowi o królestwie w Italii, które należy się jego synowi."
+        cites:
+          - source: aeneid
+            passage: 4.259–276
+            volume: aeneid-1
+            pages: [439, 441]
+            quotes:
+              - text: "he sees Aeneas founding towers and building new houses"
+                page: 439
+              - text: "the foundations of lofty Carthage"
+                page: 439
+              - text: "have regard for growing Ascanius"
+                page: 441
+              - text: "to whom the kingdom of Italy and the Roman land are due"
+                page: 441
+          - source: aeneid
+            passage: "4.234"
+            volume: aeneid-1
+            pages: [437]
+            quotes:
+              - text: "does he, the father, grudge Ascanius the towers of Rome"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:21944870e6c8d10d
+      - id: errand-6
+        text:
+          en: Aeneas has his ships made ready, and a god who looks just like Mercury urges him on in a dream.
+          pl: "Eneasz każe przygotować okręty, a we śnie ponagla go bóg, który wygląda zupełnie jak Merkury."
+        cites:
+          - source: aeneid
+            passage: 4.279–289
+            volume: aeneid-1
+            pages: [441]
+            quotes:
+              - text: "Aeneas, aghast at the sight, was struck dumb"
+              - text: "make ready the fleet in silence"
+          - source: aeneid
+            passage: 4.554–562
+            volume: aeneid-1
+            pages: [459, 461]
+            quotes:
+              - text: "In his sleep there appeared to him a vision of the god"
+                page: 459
+              - text: "in all points like to Mercury"
+                page: 459
+              - text: "Hearest not the kindly breezes blowing"
+                page: 461
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:dfcf5280b4d5c308
+      - id: errand-7
+        text:
+          en: He wakes in fear and sails at once.
+          pl: "Eneasz budzi się przerażony i natychmiast odpływa."
+        cites:
+          - source: aeneid
+            passage: 4.571–583
+            volume: aeneid-1
+            pages: [461]
+            quotes:
+              - text: "Aeneas, scared by the sudden vision, tears himself from sleep"
+              - text: "they have quitted the shore"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:6551a487f30a2f58
+  - id: lara
+    title:
+      en: Lara and the Lares
+      pl: Lara i Lary
+    claims:
+      - id: lara-1
+        text:
+          en: In Ovid's *Fasti*, Jupiter loves the nymph Juturna and asks other nymphs to stop her when she flees from him.
+          pl: "W *Fasti* Owidiusza Jowisz kocha nimfę Juturnę i prosi inne nimfy, by ją zatrzymały, gdy będzie przed nim uciekać."
+        cites:
+          - source: fasti
+            passage: 2.585–597
+            volume: fasti-1
+            pages: [129, 131]
+            quotes:
+              - text: "Conquered by exceeding love of Juturna, Jupiter submitted"
+                page: 129
+              - text: "The god called together all the nymphs who dwell in Latium"
+                page: 129
+              - text: "When she flees, stop her on the edge of the bank"
+                page: 131
+          - source: fasti
+            passage: 2.605–606
+            volume: fasti-1
+            pages: [131]
+            quotes:
+              - text: "the Naiad Juturna"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:8bb25ad055efb40b
+      - id: lara-2
+        text:
+          en: But the nymph Lara warns Juturna and tells Jupiter's wife, [[juno|Juno]].
+          pl: "Ale nimfa Lara ostrzega Juturnę i mówi o tym żonie Jowisza, [[juno|Junonie]]."
+        cites:
+          - source: fasti
+            passage: 2.599–606
+            volume: fasti-1
+            pages: [131]
+            quotes:
+              - text: "a Naiad nymph, Lara by name"
+              - text: "sister Juturna than"
+              - text: "reported the words of Jupiter. She even visited Juno"
+              - text: "“ Your husband,” quoth she, “is in love with the Naiad Juturna.”"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:2185665ed5bfe11c
+      - id: lara-3
+        text:
+          en: Jupiter tears out her tongue and has Mercury lead her to the land of the dead.
+          pl: "Jowisz wyrywa Larze język i każe Merkuremu zaprowadzić ją do krainy zmarłych."
+        cites:
+          - source: fasti
+            passage: 2.607–611
+            volume: fasti-1
+            pages: [131]
+            quotes:
+              - text: "Jupiter fumed and wrenched from her the tongue"
+              - text: "He also called for Mercury"
+              - text: "Take her to deadland"
+              - text: "The orders of Jupiter were obeyed"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:c9c363ae385fdf41
+      - id: lara-4
+        text:
+          en: On the way, it is said, Mercury falls in love with her, and he wants to use force.
+          pl: "Po drodze, jak opowiadają, Merkury zakochuje się w niej i chce użyć siły."
+        cites:
+          - source: fasti
+            passage: 2.608–613
+            volume: fasti-1
+            pages: [131]
+            quotes:
+              - text: "He also called for Mercury"
+              - text: "then it was, they say, that she won the heart of her divine conductor. He would have used force"
+          - source: smith
+            passage: Larunda
+            volume: smith-2
+            pages: [737]
+            quotes:
+              - text: "Mer-cury fell in love with her"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:4bcdcad685d710df
+        flags:
+          - note: "Ovid (2.613) says that Mercury “would have used force” (vim parat) and that Lara pleads in vain with a look; the next line says that she is with child. No passage says outright that he raped her. Recommended: give the lines as they are, add nothing and soften nothing."
+            by: drafter
+            date: 2026-12-24
+            status: resolved
+            answer: "The story follows the lines and draws no conclusion, as recommended (standing rule of the owner, 2026-12-24)."
+      - id: lara-5
+        text:
+          en: Lara pleads with a look and tries in vain to speak.
+          pl: "Lara błaga spojrzeniem i na próżno próbuje mówić."
+        cites:
+          - source: fasti
+            passage: 2.613–614
+            volume: fasti-1
+            pages: [131]
+            quotes:
+              - text: "for want of words she pleaded with a look, and all in vain she strove to speak with her dumb lips"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:515e0ac6920bf4c4
+      - id: lara-6
+        text:
+          en: She becomes pregnant and bears twins, the Lares, who guard the crossroads and always watch over Rome.
+          pl: "Zachodzi w ciążę i rodzi bliźnięta, Lary, które strzegą rozstajnych dróg i zawsze czuwają nad Rzymem."
+        cites:
+          - source: fasti
+            passage: 2.615–616
+            volume: fasti-1
+            pages: [131]
+            quotes:
+              - text: "She went with child, and bore twins, who guard the cross-roads and ever keep watch in our city: they are the Lares"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:189e2f04d3013853
+        flags:
+          - note: 'Ovid''s line begins "She went with child"; without it, the link between the force and the birth is lost, which softens the story. Recommended: She becomes pregnant and bears twins, the Lares, who guard the crossroads and always watch over Rome.'
+            by: checker
+            date: 2026-12-24
+            status: resolved
+            answer: "The recommended sentence is taken (standing rule of the owner, 2026-12-24)."
+  - id: battus
+    title:
+      en: Battus and the stone
+      pl: Battus i kamień
+    claims:
+      - id: battus-1
+        text:
+          en: In Ovid's *Metamorphoses*, Mercury drives off cattle that [[apollo|Apollo]] was tending and hides them in the woods.
+          pl: "W *Metamorfozach* Owidiusza Merkury uprowadza bydło, którego pilnował [[apollo|Apollo]], i ukrywa je w lesie."
+        cites:
+          - source: metamorphoses
+            passage: 2.677–692
+            volume: metamorphoses-1
+            pages: [127, 129]
+            quotes:
+              - text: "O lord of Delphi"
+                page: 127
+              - text: "the cattle thou wast"
+                page: 129
+              - text: "There Maia's son spied them, and by his native craft droye them into the woods and hid them there"
+                page: 129
+              - text: "Mercury feared his tattling"
+                page: 129
+          - source: edition-notes
+            work: metamorphoses-2
+            passage: p. 470
+            volume: metamorphoses-2
+            pages: [480]
+            quotes:
+              - text: "he steals the cattle of Apollo"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:1310db04f1d92849
+      - id: battus-2
+        text:
+          en: Only an old man, Battus, sees the theft, and Mercury gives him a heifer to deny it.
+          pl: "Kradzież widzi tylko pewien starzec, Battus, a Merkury daje mu jałówkę, by wszystkiemu zaprzeczył."
+        cites:
+          - source: metamorphoses
+            passage: 2.687–695
+            volume: metamorphoses-1
+            pages: [129]
+            quotes:
+              - text: "Nobody saw the theft except one old man well known in that neighbourhood, called Battus by all the countryside"
+              - text: "say that you have not"
+              - text: "he gave him the heifer forth-with"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:7bfae3cd056c0e02
+      - id: battus-3
+        text:
+          en: Battus points to a stone and promises to be as silent as it is.
+          pl: "Battus wskazuje kamień i obiecuje, że będzie milczał tak jak on."
+        cites:
+          - source: metamorphoses
+            passage: 2.695–697
+            volume: metamorphoses-1
+            pages: [129]
+            quotes:
+              - text: "That stone will tell of your thefts sooner than I"
+                shown:
+                  en: {}
+              - text: "he pointed out a stone"
+          - source: przemiany
+            passage: 2.701–703
+            volume: przemiany-1
+            pages: [178]
+            quotes:
+              - text: "Przyjął dar stary Battus i rzekł w tej osnowie"
+              - text: "Bądź spokojny, ten kamień wprzód odemnie powie."
+                shown:
+                  pl:
+                    text: Bądź spokojny, ten kamień wprzód ode mnie powie.
+              - text: "Wskazał kamień."
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:e96992ff4908a00f
+      - id: battus-4
+        text:
+          en: Mercury returns in another shape and offers him a cow and a bull for news of the cattle.
+          pl: "Merkury wraca pod inną postacią i oferuje starcowi krowę i byka za wiadomość o bydle."
+        cites:
+          - source: metamorphoses
+            passage: 2.697–704
+            volume: metamorphoses-1
+            pages: [129]
+            quotes:
+              - text: "came back with changed voice and form"
+              - text: "give you a cow and a bull into the bargain"
+              - text: "Mercury laughed him to scorn"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:9468101f78edd224
+      - id: battus-5
+        text:
+          en: Battus tells him where they are, and Mercury turns him into a hard stone, the touchstone.
+          pl: "Battus mówi, gdzie jest bydło, a Merkury zamienia go w twardy kamień, zwany probierczym."
+        cites:
+          - source: metamorphoses
+            passage: 2.702–706
+            volume: metamorphoses-1
+            pages: [129]
+            quotes:
+              - text: "You'll find them over there at the foot of that mountain"
+              - text: "Mercury laughed him to scorn"
+              - text: "he turned the faithless fellow into a flinty stone, which even to this day is called touch-stone"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:9c2dbd10a0966885
+  - id: shared
+    title:
+      en: Shared myths
+      pl: Wspólne mity
+    claims:
+      - id: shared-1
+        text:
+          en: Ovid tells how Mercury kills the many-eyed [[glossary:argus|Argus]]; it is told on the page of [[greek/hermes|Hermes]].
+          pl: "Owidiusz opowiada, jak Merkury zabija wielookiego [[glossary:argus|Argusa]]; można o tym przeczytać na stronie [[greek/hermes|Hermesa]]."
+        cites:
+          - source: metamorphoses
+            passage: "1.625"
+            volume: metamorphoses-1
+            pages: [67]
+            quotes:
+              - text: "Argus' head was set about with a hundred eyes"
+          - source: metamorphoses
+            passage: 1.713–721
+            volume: metamorphoses-1
+            pages: [73]
+            quotes:
+              - text: "When Mercury was"
+              - text: "sword the nodding head"
+              - text: "Argus, thou liest low"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:fd095e0d86c48581
+variants:
+  - id: v-may
+    of: festivals-2
+    title:
+      en: The name of May
+      pl: Nazwa maja
+    claims:
+      - id: v-may-1
+        text:
+          en: In Ovid's *Fasti*, the Muse Urania derives the name of May from the elders, in Latin {{la|maiores}}.
+          pl: "W *Fasti* Owidiusza Muza Urania wywodzi nazwę maja od starszych, po łacinie {{la|maiores}}."
+        cites:
+          - source: fasti
+            passage: "5.55"
+            volume: fasti-1
+            pages: [289]
+            quotes:
+              - text: "Urania took up the tale"
+          - source: fasti
+            passage: 5.73–74
+            volume: fasti-1
+            pages: [291]
+            quotes:
+              - text: "the elders (mazores) gave their own name to the month of May"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:40fbfe2c0cbb4589
+      - id: v-may-2
+        text:
+          en: The Muse Calliope derives it from Maia, the mother of Mercury, and Ovid does not decide between them.
+          pl: "Muza Kalliope wywodzi ją od Mai, matki Merkurego, a Owidiusz nie rozstrzyga, która z Muz ma rację."
+        cites:
+          - source: fasti
+            passage: 5.79–88
+            volume: fasti-1
+            pages: [291]
+            quotes:
+              - text: "Calliope, her unkempt hair bound up with ivy, thus began"
+              - text: "Of them Maia is said to have surpassed her sisters in beauty"
+          - source: fasti
+            passage: 5.103–110
+            volume: fasti-1
+            pages: [293]
+            quotes:
+              - text: "thou didst bestow thy mother’s name upon the month"
+              - text: "Each side has the same number of votes"
+          - source: edition-notes
+            work: metamorphoses-2
+            passage: p. 470
+            volume: metamorphoses-2
+            pages: [480]
+            quotes:
+              - text: "Mercurius, the son of Jupiter and Maia"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:11a8dc67169ff5c0
+        flags:
+          - note: "Read by itself, the variant does not say who Maia is, though that is its point for this page. Recommended: The Muse Calliope derives it from Maia, the mother of Mercury, and Ovid does not decide between them."
+            by: checker
+            date: 2026-12-24
+            status: resolved
+            answer: "The recommended sentence is taken (standing rule of the owner, 2026-12-24)."
+sections:
+  - kind: worship
+    claims:
+      - id: worship-1
+        text:
+          en: According to Smith's *Dictionary*, a temple was built to Mercury in Rome as early as 495 BC.
+          pl: "Według *Słownika* Smitha świątynię Merkurego zbudowano w Rzymie już w 495 r. p.n.e."
+        cites:
+          - source: smith
+            passage: Mercurius
+            volume: smith-2
+            pages: [1060]
+            quotes:
+              - text: "temple was built to him as early as b. c. 495"
+              - text: "near the Circus Maximus"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:a3403a4496f19b36
+      - id: worship-2
+        text:
+          en: Ovid writes that a merchant drew water of Mercury near Rome's Capene Gate and sprinkled his goods and his own hair.
+          pl: "Owidiusz pisze, że kupiec czerpał wodę Merkurego w pobliżu rzymskiej Bramy Kapeńskiej i skrapiał nią swoje towary i własne włosy."
+        cites:
+          - source: fasti
+            passage: 5.673–680
+            volume: fasti-1
+            pages: [331]
+            quotes:
+              - text: "There is a water of Mercury near the Capene Gate"
+              - text: "Hither comes the merchant"
+              - text: "he sprinkles all the"
+              - text: "goods that soon are to change owners; he sprinkles, too, his own hair"
+          - source: livy
+            work: history
+            passage: 1.26.1–2
+            volume: livy-1
+            pages: [131]
+            quotes:
+              - text: "In the van of the Romans came Horatius"
+              - text: "As he drew near the Porta Capena"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:341ffb0d05cf30a6
+      - id: worship-3
+        text:
+          en: The merchant, Ovid says, prayed to be cleansed of old lies and to enjoy cheating buyers, while Mercury laughed.
+          pl: "Kupiec, jak mówi Owidiusz, modlił się o oczyszczenie z dawnych kłamstw i o radość z oszukiwania kupujących, a Merkury się śmiał."
+        cites:
+          - source: fasti
+            passage: 5.681–692
+            volume: fasti-1
+            pages: [331, 333]
+            quotes:
+              - text: "Wash away the perjuries"
+                page: 331
+              - text: "wash away my glozing words of the past day"
+                page: 331
+              - text: "to it that I enjoy cheating the buyer"
+                page: 333
+              - text: "At such prayers Mercury laughs from on high"
+                page: 333
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:eb2caa782ea6d9b8
+  - kind: festivals
+    claims:
+      - id: festivals-1
+        text:
+          en: Ovid puts his festival on the Ides of May, a set day in the month, when the senate had founded his temple.
+          pl: "Według Owidiusza święto Merkurego przypadało w idy majowe, stały dzień miesiąca: tego dnia senat ufundował niegdyś świątynię tego boga."
+        cites:
+          - source: fasti
+            passage: "5.1"
+            volume: fasti-1
+            pages: [287]
+            quotes:
+              - text: "the name of the month of May"
+          - source: fasti
+            passage: 1.56–61
+            volume: fasti-1
+            pages: [43, 45]
+            quotes:
+              - text: "on the Ides a bigger white ewe-lamb falls to Jupiter"
+                page: 43
+              - text: "These remarks apply to the whole calendar"
+                page: 45
+          - source: fasti
+            passage: 5.669–673
+            volume: fasti-1
+            pages: [331]
+            quotes:
+              - text: "the senate founded for thee on the Ides a temple looking towards the Circus: since then the day has been thy festival"
+              - text: "There is a water of Mercury"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:e42a2c659486685a
+        flags:
+          - note: "Smith (Mercurius) puts the festival on 25 May and cites this very passage of the Fasti, which says the Ides. Recommended: follow the Fasti; Smith's date is a slip and no variant."
+            by: drafter
+            date: 2026-12-24
+            status: resolved
+            answer: "The Ides of May, after Ovid; Smith's date is left out (standing rule of the owner, 2026-12-24)."
+      - id: festivals-2
+        text:
+          en: In the *Fasti*, the Muse Calliope says that Mercury gave the month the name of his mother, Maia.
+          pl: "W *Fasti* Muza Kalliope mówi, że Merkury nadał temu miesiącowi imię swojej matki, Mai."
+        cites:
+          - source: fasti
+            passage: 5.79–88
+            volume: fasti-1
+            pages: [291, 293]
+            quotes:
+              - text: "Calliope, her unkempt hair bound up with ivy, thus began"
+                page: 291
+              - text: "Of them Maia is said to have surpassed her sisters in beauty"
+                page: 291
+              - text: "gave birth to him who speeds through the air on winged foot"
+                page: 293
+          - source: fasti
+            passage: 5.103–104
+            volume: fasti-1
+            pages: [293]
+            quotes:
+              - text: "thou didst bestow thy mother’s name upon the month"
+          - source: edition-notes
+            work: metamorphoses-2
+            passage: p. 470
+            volume: metamorphoses-2
+            pages: [480]
+            quotes:
+              - text: "Mercurius, the son of Jupiter and Maia"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:07c03f1c9c403185
+flags:
+  - note: "The box of relatives states flatly what both books only imply, while the story rightly keeps to the lines. Recommended: leave the Lares out of the relatives; the story of Lara tells the reader all that the books say."
+    by: checker
+    date: 2026-12-24
+    status: resolved
+    answer: "The relative child-lares is taken out; the story of Lara stays (standing rule of the owner, 2026-12-24)."
+  - note: "Polish names that the guide does not list: Dydona, Kartagina, Juturna, Lara, Lary (the Lares), Battus, Urania, Kalliope, Maja. Which forms? Recommended: these. „Lary” has a capital letter here, because the story names two gods; with a small letter it is the usual word for household gods in general."
+    by: translator
+    lang: pl
+    date: 2026-12-24
+    status: resolved
+    answer: "These forms are taken; later Roman pages follow them (standing rule of the owner, 2026-12-24)."
+  - note: "„Muza” or „muza” before the name of a Muse? Recommended: the capital letter, as on the page of the Greek Apollo („Muzy Klio”)."
+    by: checker
+    lang: pl
+    date: 2026-12-24
+    status: resolved
+    answer: "„Muza” with a capital letter, as recommended (standing rule of the owner, 2026-12-24)."
+checked:
+  en:
+    date: 2026-12-24
+    fingerprint: sha256:b5ba5e4f2ccb688113ad60f98d85434c3c35fa7801b1b91814d1f3240e552355
+  pl:
+    date: 2026-12-24
+    fingerprint: sha256:c064db9cc5acd13b956bceb1b7d333e0caf59a5c082d77f8708ab0206bc8eaf1
+    of: sha256:ca7e2d9da4c1f29389ff163617d9fc8cb79c56bb732ba6fbc728c8b157c1c68b
+approvals:
+  en:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:b5ba5e4f2ccb688113ad60f98d85434c3c35fa7801b1b91814d1f3240e552355
+  pl:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:c064db9cc5acd13b956bceb1b7d333e0caf59a5c082d77f8708ab0206bc8eaf1

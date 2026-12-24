@@ -208,7 +208,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 #### <a id="st-counterpart-vesta"></a>`counterpart-vesta`
 
-<strong>Counterparts: Vesta<sup>→ roman/vesta, no page yet</sup></strong>
+<strong>Counterparts: Vesta<sup>→ roman/vesta</sup></strong>
 
 - Smith, *Dictionary of Greek and Roman Biography and Mythology*, Hestia<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 459](https://archive.org/details/dictionaryofgree02smituoft/page/n458/mode/1up) (printed 445)
 

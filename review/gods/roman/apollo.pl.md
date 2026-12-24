@@ -11,7 +11,7 @@ This sheet is the record of the language check of the **Polish** text. That chec
 - **Sentences:** 29 · **texts without a Polish form:** 0
 - **Notes of the language check:** 0 open · 3 answered
 - **Quotes shown on the Polish page:** 1
-- **Fingerprint of the Polish text:** `sha256:8326c6711691d72947fbe19c2f7d6d3fcecddb407f248101641594ec9cc9a0bd`
+- **Fingerprint of the Polish text:** `sha256:80b0adcf8ad1b6667cca2dc02677e5fed4c37d47527591dfe3bb6aa35aad0df1`
 
 ## <a id="contents"></a>Contents
 
@@ -112,7 +112,7 @@ Notes of the language check on names, labels and the file:
 |---|---|---|
 | <a id="st-aesculapius-1"></a>`aesculapius-1` | In the <em>Metamorphoses</em>, the Romans, struck by a plague, ask Apollo's oracle at <ins>Delphi</ins><sup>→ glossary:delphi</sup> for help. | W <em>Metamorfozach</em> Rzymianie, których dotknęła zaraza, proszą o pomoc wyrocznię Apollina w <ins>Delfach</ins><sup>→ glossary:delphi</sup>. |
 | <a id="st-aesculapius-2"></a>`aesculapius-2` | The god answers that they need not him but his son. | Bóg odpowiada, że potrzebują nie jego, lecz jego syna. |
-| <a id="st-aesculapius-3"></a>`aesculapius-3` | So they send a ship to Epidaurus in Greece, the home of his son Aesculapius. | Wysyłają więc okręt do Epidauros w Grecji, gdzie mieszka syn Apollina, Eskulap. |
+| <a id="st-aesculapius-3"></a>`aesculapius-3` | So they send a ship to Epidaurus in Greece, the home of his son <ins>Aesculapius</ins><sup>→ glossary:asclepius</sup>. | Wysyłają więc okręt do Epidauros w Grecji, gdzie mieszka syn Apollina, <ins>Eskulap</ins><sup>→ glossary:asclepius</sup>. |
 | <a id="st-aesculapius-4"></a>`aesculapius-4` | While the elders there disagree, the healing god appears to a Roman in a dream and promises to come as a serpent. | Podczas gdy tamtejsza starszyzna nie może się zgodzić, bóg uzdrowiciel ukazuje się jednemu z Rzymian we śnie i obiecuje przybyć pod postacią węża. |
 | <a id="st-aesculapius-5"></a>`aesculapius-5` | In that shape he goes on board the ship. | W tej postaci wchodzi na pokład okrętu. |
 | <a id="st-aesculapius-6"></a>`aesculapius-6` | On the island in the Tiber, in Rome, he takes his divine form again and ends the plague. | Na wyspie na Tybrze, w Rzymie, znów przybiera boską postać i kładzie kres zarazie. |
@@ -241,7 +241,7 @@ This review covers language and name forms only, so this fingerprint does not co
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `roman/apollo` | `pl` | `sha256:8326c6711691d72947fbe19c2f7d6d3fcecddb407f248101641594ec9cc9a0bd` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
+| `roman/apollo` | `pl` | `sha256:80b0adcf8ad1b6667cca2dc02677e5fed4c37d47527591dfe3bb6aa35aad0df1` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 | `image:apollo-relief-cleveland` | `pl` | `sha256:0a35283ff27befaba8cfb9cf3bcab298110802baab9a94628357eb6064e263cd` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint roman/apollo pl` prints it from the content file.

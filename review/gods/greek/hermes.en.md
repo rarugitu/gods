@@ -354,7 +354,7 @@ Belongs to the variant [`v-pan`](#var-v-pan), not to the main version.
 
 #### <a id="st-counterpart-mercury"></a>`counterpart-mercury`
 
-<strong>Counterparts: Mercury<sup>→ roman/mercury, no page yet</sup></strong>
+<strong>Counterparts: Mercury<sup>→ roman/mercury</sup></strong>
 
 - Smith, *Dictionary of Greek and Roman Biography and Mythology*, Hermes<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 427](https://archive.org/details/dictionaryofgree02smituoft/page/n426/mode/1up) (printed 413)
 

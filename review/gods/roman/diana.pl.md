@@ -11,7 +11,7 @@ This sheet is the record of the language check of the **Polish** text. That chec
 - **Sentences:** 28 · **texts without a Polish form:** 0
 - **Notes of the language check:** 0 open · 3 answered
 - **Quotes shown on the Polish page:** 1
-- **Fingerprint of the Polish text:** `sha256:a2435cb012bfd83d575fdbedca60e8cecd936d97b867a8419f1f62f06abaf8f3`
+- **Fingerprint of the Polish text:** `sha256:f8f9ad46c15dc3fd708642f2852b51f3a2138756171bcf92d167d22b2e51101b`
 
 ## <a id="contents"></a>Contents
 
@@ -85,7 +85,7 @@ Notes of the language check on names, labels and the file:
 |---|---|---|
 | <a id="st-grove-1"></a>`grove-1` | In Ovid's <em>Metamorphoses</em>, the nymph Egeria flees to the woods of Aricia when her husband, King Numa of Rome, dies. | W <em>Metamorfozach</em> Owidiusza nimfa Egeria ucieka do lasów Arycji, gdy umiera jej mąż Numa, król Rzymu. |
 | <a id="st-grove-2"></a>`grove-2` | To comfort her, the hero Hippolytus tells how his frightened horses once dragged him to his death. | By ją pocieszyć, heros Hipolit opowiada, jak kiedyś zginął, wleczony przez własne spłoszone konie. |
-| <a id="st-grove-3"></a>`grove-3` | The healer Aesculapius, Apollo's son, gave him back his life. | Życie przywrócił mu uzdrowiciel Eskulap, syn Apollina. |
+| <a id="st-grove-3"></a>`grove-3` | The healer <ins>Aesculapius</ins><sup>→ glossary:asclepius</sup>, Apollo's son, gave him back his life. | Życie przywrócił mu uzdrowiciel <ins>Eskulap</ins><sup>→ glossary:asclepius</sup>, syn Apollina. |
 | <a id="st-grove-4"></a>`grove-4` | Diana hid him in a cloud, made him look older and brought him to this grove. | Diana ukryła Hipolita w chmurze, nadała mu starszy wygląd i przeniosła go do tego gaju. |
 | <a id="st-grove-5"></a>`grove-5` | She named him Virbius, and he now lives there as one of the lesser gods and her follower. | Nazwała go Wirbiuszem, a on mieszka tam teraz jako jeden z pomniejszych bogów i należy do jej orszaku. |
 | <a id="st-grove-6"></a>`grove-6` | Egeria still weeps until Diana, in pity, turns her body into a cool spring. | Egeria wciąż płacze, aż Diana z litości zamienia ciało nimfy w chłodne źródło. |
@@ -238,7 +238,7 @@ This review covers language and name forms only, so this fingerprint does not co
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `roman/diana` | `pl` | `sha256:a2435cb012bfd83d575fdbedca60e8cecd936d97b867a8419f1f62f06abaf8f3` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
+| `roman/diana` | `pl` | `sha256:f8f9ad46c15dc3fd708642f2852b51f3a2138756171bcf92d167d22b2e51101b` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 | `image:diana-cameo-cleveland` | `pl` | `sha256:e1671147c80629292fc603e6f2c5c72260ab595c28eb2e850eb1d1ed400d887d` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint roman/diana pl` prints it from the content file.

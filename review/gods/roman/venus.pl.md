@@ -11,7 +11,7 @@ This sheet is the record of the language check of the **Polish** text. That chec
 - **Sentences:** 26 · **texts without a Polish form:** 0
 - **Notes of the language check:** 0 open · 1 answered
 - **Quotes shown on the Polish page:** 2
-- **Fingerprint of the Polish text:** `sha256:12d1258a7c7c179bddb74582fa8ce30ba598ce399b9c82475c0b81316b2dfd5d`
+- **Fingerprint of the Polish text:** `sha256:e4d13e16ab0a027a3028c1bbd0fa14c7dcd24624d1eefbf528038e0ed4e908bf`
 
 ## <a id="contents"></a>Contents
 
@@ -108,7 +108,7 @@ Notes of the language check on names, labels and the file:
 
 |   | English | Polish |
 |---|---|---|
-| <a id="st-aeneas-1"></a>`aeneas-1` | In Virgil's <em>Aeneid</em>, Venus asks her husband Vulcan<sup>→ roman/vulcan, no page yet</sup> to forge arms for Aeneas, who is at war in Italy. | W <em>Eneidzie</em> Wergiliusza Wenus prosi swojego męża Wulkana<sup>→ roman/vulcan, no page yet</sup>, by wykuł oręż dla Eneasza, który toczy wojnę w Italii. |
+| <a id="st-aeneas-1"></a>`aeneas-1` | In Virgil's <em>Aeneid</em>, Venus asks her husband <ins>Vulcan</ins><sup>→ roman/vulcan</sup> to forge arms for Aeneas, who is at war in Italy. | W <em>Eneidzie</em> Wergiliusza Wenus prosi swojego męża <ins>Wulkana</ins><sup>→ roman/vulcan</sup>, by wykuł oręż dla Eneasza, który toczy wojnę w Italii. |
 | <a id="st-aeneas-2"></a>`aeneas-2` | She brings him the finished work herself, with a shield that shows the future triumphs of Rome. | Sama przynosi synowi gotowe dzieło wraz z tarczą, która ukazuje przyszłe triumfy Rzymu. |
 | <a id="st-aeneas-3"></a>`aeneas-3` | In the <em>Metamorphoses</em>, she later asks Jupiter to make Aeneas a god, and he consents. | W <em>Metamorfozach</em> prosi później Jowisza, by uczynił Eneasza bogiem, a on się zgadza. |
 | <a id="st-aeneas-4"></a>`aeneas-4` | A river washes away his mortal part, and she touches his lips with ambrosia and nectar. | Rzeka zmywa z Eneasza to, co śmiertelne, a Wenus dotyka jego ust ambrozją i nektarem. |
@@ -124,7 +124,7 @@ Notes of the language check on names, labels and the file:
 
 |   | English | Polish |
 |---|---|---|
-| <a id="st-v-sea-1"></a>`v-sea-1` | In the <em>Aeneid</em>, Aeneas calls Venus Dione's daughter, but Neptune says that she drew her birth from the sea. | W <em>Eneidzie</em> Eneasz nazywa Wenus córką Dione, ale Neptun mówi, że zrodziła się ona z morza. |
+| <a id="st-v-sea-1"></a>`v-sea-1` | In the <em>Aeneid</em>, Aeneas calls Venus Dione's daughter, but <ins>Neptune</ins><sup>→ roman/neptune</sup> says that she drew her birth from the sea. | W <em>Eneidzie</em> Eneasz nazywa Wenus córką Dione, ale <ins>Neptun</ins><sup>→ roman/neptune</sup> mówi, że zrodziła się ona z morza. |
 | <a id="st-v-sea-2"></a>`v-sea-2` | In the <em>Metamorphoses</em>, she says herself that she sprang from the foam of the sea. | W <em>Metamorfozach</em> bogini sama mówi, że powstała z morskiej piany. |
 
 ### Variant: The Vinalia and Venus
@@ -268,7 +268,7 @@ This review covers language and name forms only, so this fingerprint does not co
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `roman/venus` | `pl` | `sha256:12d1258a7c7c179bddb74582fa8ce30ba598ce399b9c82475c0b81316b2dfd5d` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
+| `roman/venus` | `pl` | `sha256:e4d13e16ab0a027a3028c1bbd0fa14c7dcd24624d1eefbf528038e0ed4e908bf` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 | `image:venus-antefix-met` | `pl` | `sha256:79c01d32017a3c0952abd6b35d0f06a913f648ff7736cea42658e64eda1c5e2f` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint roman/venus pl` prints it from the content file.

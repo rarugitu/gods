@@ -12,7 +12,7 @@ This sheet is the record of the check of the **English** text: every statement w
 - **Flags:** 0 open · 4 answered
 - **Also:** 0 exempt sentences · 0 resting only on our own translation · 0 with a citation that quotes no passage
 - **Quoted passages:** 117; 117 found word for word on the cited scan page
-- **Fingerprint of the English text and its evidence:** `sha256:3bf0c140cf2207e1b429abe77ab784984c4e00c3faabf8a5333ba402daed2577`
+- **Fingerprint of the English text and its evidence:** `sha256:6ffdcb43fe23f052b3c30d7ff2dc8e36d960ba5cdecfffb139392e114855b678`
 
 ## <a id="contents"></a>Contents
 
@@ -703,7 +703,7 @@ Name forms that carry a citation:
 
 #### <a id="st-aesculapius-3"></a>`aesculapius-3`
 
-<strong>So they send a ship to Epidaurus in Greece, the home of his son Aesculapius.</strong>
+<strong>So they send a ship to Epidaurus in Greece, the home of his son <ins>Aesculapius</ins><sup>→ glossary:asclepius</sup>.</strong>
 
 - Ovid, *Metamorphoses* 15\.641–645, trans. Miller<br>source `metamorphoses` · rank 11 · group A · volume `metamorphoses-2` · [scan page 421](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n420/mode/1up) (printed 411)
 
@@ -1014,6 +1014,7 @@ Entries this page links to that are reviewed on another sheet:
 
 - [`glossary:aeneas`](../greek/aphrodite.en.md#g-aeneas) Aeneas: approved by the checks on 2026-12-24
 - [`glossary:delphi`](../greek/apollo.en.md#g-delphi) Delphi: approved by the checks on 2026-12-24
+- [`glossary:asclepius`](../greek/apollo.en.md#g-asclepius) Asclepius: approved by the checks on 2026-12-24
 
 <sub>[↑ contents](#contents)</sub>
 
@@ -1029,7 +1030,7 @@ The fingerprint does not cover the checker's verdicts and the flags: they are no
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `roman/apollo` | `en` | `sha256:3bf0c140cf2207e1b429abe77ab784984c4e00c3faabf8a5333ba402daed2577` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
+| `roman/apollo` | `en` | `sha256:6ffdcb43fe23f052b3c30d7ff2dc8e36d960ba5cdecfffb139392e114855b678` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 | `image:apollo-relief-cleveland` | `en` | `sha256:cf8496332cb3ffe6a0ec9e08b843baa133f897559aea6b7d92f7b9f64a4e0963` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint roman/apollo en` prints it from the content file.

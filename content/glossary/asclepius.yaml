@@ -3,8 +3,14 @@ kind: person
 term:
   en: Asclepius
   pl: Asklepios
+otherNames:
+  - text: Aesculapius
+    lang: en
+  - text: Eskulap
+    lang: pl
 pantheons:
   - greek
+  - roman
 claims:
   - id: g1
     text:
@@ -67,19 +73,19 @@ claims:
 checked:
   en:
     date: 2026-12-24
-    fingerprint: sha256:810c8d1df0cc4eeb768909085706dac18508f3cc2bd64007876ee8cb39d837ff
+    fingerprint: sha256:1cfa584bcdba457eab884c8c108433dbd85f5c636be501461e6ddaa47ae13260
   pl:
     date: 2026-12-24
-    fingerprint: sha256:1051561507bb5b0e4293e98a1c1c22c657261bd5027673875cac74169b6c4005
-    of: sha256:f84355f4bb2b6e0b17afcb2c8118c5046c1fabc0c3b96f660907ea372ee20b45
+    fingerprint: sha256:cb85175d90f1b3adec1839d352519f9191521b67c582b4e5532013f8062f8a82
+    of: sha256:9fdb7af2c57eb21c46fe2172570dcd34487d3b10cd7330a213262ce0f7b90d6c
 approvals:
   en:
     by: checks
     date: 2026-12-24
-    fingerprint: sha256:810c8d1df0cc4eeb768909085706dac18508f3cc2bd64007876ee8cb39d837ff
+    fingerprint: sha256:1cfa584bcdba457eab884c8c108433dbd85f5c636be501461e6ddaa47ae13260
     with: greek/apollo
   pl:
     by: checks
     date: 2026-12-24
-    fingerprint: sha256:1051561507bb5b0e4293e98a1c1c22c657261bd5027673875cac74169b6c4005
+    fingerprint: sha256:cb85175d90f1b3adec1839d352519f9191521b67c582b4e5532013f8062f8a82
     with: greek/apollo

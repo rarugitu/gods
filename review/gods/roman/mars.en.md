@@ -12,7 +12,7 @@ This sheet is the record of the check of the **English** text: every statement w
 - **Flags:** 0 open · 5 answered
 - **Also:** 0 exempt sentences · 1 resting only on our own translation · 0 with a citation that quotes no passage
 - **Quoted passages:** 114; 114 found word for word on the cited scan page
-- **Fingerprint of the English text and its evidence:** `sha256:d302a3f5bce6ab0554a460ced43640405bfe62ccc220eaaf2953d5708404a84d`
+- **Fingerprint of the English text and its evidence:** `sha256:eae8729139158089c5457c5846a1b942d062f3f5e15bf0c67e16ba35066414d7`
 
 ## <a id="contents"></a>Contents
 
@@ -40,7 +40,7 @@ This sheet is the record of the check of the **English** text: every statement w
 |---|---|---|
 | [`v-father-2`](#st-v-father-2)<br>Variant: Jupiter as the father | So do the lists of families of the gods in Hyginus. | Rests only on **our own translation** of the source |
 | [`twins-2`](#st-twins-2)<br>Myth: Silvia and the twins | Mars rapes her while she sleeps. | **Flag, answered** (drafter, 2026-12-24): Which word for the act? Ovid says that Mars sees Silvia asleep, and that “his desire was followed by possession” before she wakes (Fasti 3.21–23); Livy says that the Vestal “was ravished” (1.4.2), Smith that Mars “overpowered her”. Another place of Ovid is milder: she “found favour in the eyes of Mars” (Fasti 4.55). Recommended: “rapes”, because she is asleep and cannot consent, and two further sources name force; the act is named once and without detail. **Answer:** “Rapes”, once and without detail (standing rule of the owner, 2026-12-24). |
-| [`shared-1`](#st-shared-1)<br>Myth: Shared myths | Ovid tells how Vulcan, the husband of <ins>Venus</ins><sup>→ roman/venus</sup>, catches her and Mars in a net; it is told on the page of <ins>Ares</ins><sup>→ greek/ares</sup>. | **Flag, answered** (checker, 2026-12-24): Vulcan is not explained, and without him being the husband the story cannot be understood. Recommended: “Ovid tells how Vulcan, the husband of \[\[venus\|Venus\]\], catches her and Mars in a net; it is told on the page of \[\[greek/ares\|Ares\]\].” (4.173 calls Vulcan “the goddess' husband”.) **Answer:** Vulcan is called the husband of Venus, as recommended (standing rule of the owner, 2026-12-24). |
+| [`shared-1`](#st-shared-1)<br>Myth: Shared myths | Ovid tells how <ins>Vulcan</ins><sup>→ roman/vulcan</sup>, the husband of <ins>Venus</ins><sup>→ roman/venus</sup>, catches her and Mars in a net; it is told on the page of <ins>Ares</ins><sup>→ greek/ares</sup>. | **Flag, answered** (checker, 2026-12-24): Vulcan is not explained, and without him being the husband the story cannot be understood. Recommended: “Ovid tells how Vulcan, the husband of \[\[venus\|Venus\]\], catches her and Mars in a net; it is told on the page of \[\[greek/ares\|Ares\]\].” (4.173 calls Vulcan “the goddess' husband”.) **Answer:** Vulcan is called the husband of Venus, as recommended (standing rule of the owner, 2026-12-24). |
 | [`v-doubt-1`](#st-v-doubt-1)<br>Variant: Livy's doubt | Livy writes that the priestess named Mars as the twins' father, either because she believed it or because a god made her fault seem less. | **Flag, answered** (checker, 2026-12-24): On the page this stands in the section of variants, away from the story, and does not say whose father Mars is. Recommended: “Livy writes that the priestess named Mars as the twins' father, either because she believed it or because a god made her fault seem less.” (25 words) **Answer:** The sentence says whose father, as recommended (standing rule of the owner, 2026-12-24). |
 | [`worship-1`](#st-worship-1)<br>Worship | According to Livy, King Numa gave Mars a <em>flamen</em><sup>la</sup>, a priest of his own, and chose twelve other priests, the Salii, for him. | **Flag, answered** (checker, 2026-12-24): The Salii are not explained. Livy lists them under the appointment of priests (1.20.1). Recommended: “According to Livy, King Numa gave Mars a {{la\|flamen}}, a priest of his own, and chose twelve other priests, the Salii, for him.”, citing 1.20.1–4. **Answer:** The Salii are called priests and the citation is 1.20.1–4, as recommended (standing rule of the owner, 2026-12-24). |
 | [`worship-2`](#st-worship-2)<br>Worship | They went through the city with divine shields, singing hymns and dancing. | **Flag, answered** (checker, 2026-12-24): “Sacred shields” is weaker than Livy's “divine shields”. Recommended: “They went through the city with divine shields, singing hymns and dancing.” **Answer:** “Divine shields”, as recommended (standing rule of the owner, 2026-12-24). |
@@ -717,7 +717,7 @@ Belongs to the variant [`v-father`](#var-v-father), not to the main version.
 
 #### <a id="st-shared-1"></a>`shared-1`
 
-<strong>Ovid tells how Vulcan, the husband of <ins>Venus</ins><sup>→ roman/venus</sup>, catches her and Mars in a net; it is told on the page of <ins>Ares</ins><sup>→ greek/ares</sup>.</strong>
+<strong>Ovid tells how <ins>Vulcan</ins><sup>→ roman/vulcan</sup>, the husband of <ins>Venus</ins><sup>→ roman/venus</sup>, catches her and Mars in a net; it is told on the page of <ins>Ares</ins><sup>→ greek/ares</sup>.</strong>
 
 - Ovid, *Metamorphoses* 4\.171–187, trans. Miller<br>source `metamorphoses` · rank 11 · group A · volume `metamorphoses-1` · [scan page 211](https://archive.org/details/ovidmetamorphose0000fran_c8d7/page/n210/mode/1up) (printed 191)
 
@@ -1114,7 +1114,7 @@ The fingerprint does not cover the checker's verdicts and the flags: they are no
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `roman/mars` | `en` | `sha256:d302a3f5bce6ab0554a460ced43640405bfe62ccc220eaaf2953d5708404a84d` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
+| `roman/mars` | `en` | `sha256:eae8729139158089c5457c5846a1b942d062f3f5e15bf0c67e16ba35066414d7` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 | `glossary:romulus` | `en` | `sha256:3c59a0282bc4daff96b70232033db582e3678f053c7fc360e62c51243bdf430c`<br>recorded with `with: roman/mars` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 | `image:mars-relief-cleveland` | `en` | `sha256:816a804b6b11011d282a77bfedcc1335b847e2cfff06c74fa435c8b59534afc2` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 

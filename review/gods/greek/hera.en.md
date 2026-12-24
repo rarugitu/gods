@@ -409,7 +409,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 #### <a id="st-counterpart-juno"></a>`counterpart-juno`
 
-<strong>Counterparts: Juno<sup>→ roman/juno, no page yet</sup></strong>
+<strong>Counterparts: Juno<sup>→ roman/juno</sup></strong>
 
 - Smith, *Dictionary of Greek and Roman Biography and Mythology*, Hera<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 400](https://archive.org/details/dictionaryofgree02smituoft/page/n399/mode/1up) (printed 386)
 
