@@ -1,0 +1,72 @@
+id: asclepius
+kind: person
+term:
+  en: Asclepius
+pantheons:
+  - greek
+claims:
+  - id: g1
+    text:
+      en: "Asclepius, a son of [[greek/apollo|Apollo]], is a healer of sicknesses."
+    cites:
+      - source: homeric-hymns
+        passage: "16.1–4"
+        volume: hesiod-hymns
+        pages: [497]
+        quotes:
+          - text: "Asclepius, son of Apollo and healer of sicknesses."
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:e2e043b96245b1c0
+  - id: g2
+    text:
+      en: "In Apollodorus, he even raises the dead, and [[greek/zeus|Zeus]] kills him with a thunderbolt."
+    cites:
+      - source: apollodorus
+        work: library
+        passage: "3.10.3–4"
+        volume: apollodorus-2
+        pages: [25, 29, 31]
+        quotes:
+          - text: "she bore Aesculapius"
+            page: 25
+          - text: "even raised up the dead"
+            page: 29
+          - text: "But Zeus, fearing that men might acquire the healing art from him and so come to the rescue of each other, smote him with a thunderbolt."
+            page: 31
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:51b8d58c8e3fd9b4
+  - id: g3
+    text:
+      en: "In the *Iliad*, his sons Podaleirius and Machaon, both skilled healers, lead thirty ships in the war against [[glossary:troy|Troy]]."
+    cites:
+      - source: iliad
+        passage: "2.729–733"
+        volume: iliad-1
+        pages: [131]
+        quotes:
+          - text: "led by the two sons of Asclepius, the skilled leeches Podaleirius and Machaon"
+          - text: "ranged thirty hollow ships."
+      - source: iliad
+        passage: "2.484–493"
+        volume: iliad-1
+        pages: [113]
+        quotes:
+          - text: "all them that came beneath Ilios. Now will I tell the captains of the ships"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:ed61c5397ecac21e
+checked:
+  en:
+    date: 2026-12-24
+    fingerprint: sha256:9aae1dff9ff8af1e1b2009e8b289a820119f63913578616e5948357a2f82e84f
+approvals:
+  en:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:9aae1dff9ff8af1e1b2009e8b289a820119f63913578616e5948357a2f82e84f
+    with: greek/apollo

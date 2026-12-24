@@ -1,0 +1,1237 @@
+id: artemis
+pantheon: greek
+type: god
+name:
+  en: Artemis
+original:
+  text: Ἄρτεμις
+  lang: grc
+otherNames:
+  - text: Diana
+    lang: en
+  - text: Dyana
+    lang: pl
+  - text: Artemis
+    lang: pl
+domains:
+  - domain: hunting
+    cites:
+      - source: homeric-hymns
+        passage: "27.1–10"
+        volume: hesiod-hymns
+        pages: [509]
+        quotes:
+          - text: "of Artemis, whose shafts are of gold, who cheers on the hounds, the pure maiden, shooter of stags"
+          - text: "rejoicing in the chase"
+      - source: apollodorus
+        work: library
+        passage: "1.4.1"
+        volume: apollodorus-1
+        pages: [91]
+        quotes:
+          - text: "Now Artemis devoted herself to the chase and remained a maid"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:a0b6022407681178
+  - domain: wild-animals
+    cites:
+      - source: iliad
+        passage: "21.468–478"
+        volume: iliad-2
+        pages: [453]
+        quotes:
+          - text: "the queen of the wild beasts, Artemis of the wild wood"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:8a32a65442e37fbe
+  - domain: archery
+    cites:
+      - source: homeric-hymns
+        passage: "5.16–20"
+        volume: hesiod-hymns
+        pages: [463]
+        quotes:
+          - text: "Artemis, the huntress with shafts of gold; for she loves archery"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:14979efc73e6e5e6
+  - domain: childbirth
+    cites:
+      - source: apollodorus
+        work: library
+        passage: "1.4.1"
+        volume: apollodorus-1
+        pages: [89]
+        quotes:
+          - text: "brought forth first Artemis, by the help of whose midwifery she afterwards gave birth to Apollo."
+      - source: smith
+        passage: "Eileithyia"
+        volume: smith-2
+        pages: [20]
+        quotes:
+          - text: "Artemis was believed to avert evil, and to protect what was young and tender, and sometimes she even assisted women in labour."
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:29a116b955ae4590
+symbols:
+  - id: bow
+    name:
+      en: Bow
+    cites:
+      - source: homeric-hymns
+        passage: "27.1–10"
+        volume: hesiod-hymns
+        pages: [509]
+        quotes:
+          - text: "of Artemis, whose shafts are of gold"
+          - text: "she draws her golden bow, rejoicing in the chase"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:c66c2805801b20ab
+  - id: deer
+    name:
+      en: Deer
+    cites:
+      - source: apollodorus
+        work: library
+        passage: "2.5.3"
+        volume: apollodorus-1
+        pages: [257]
+        quotes:
+          - text: "it had golden horns and was sacred to Artemis"
+      - source: smith
+        passage: "Artemis"
+        volume: smith-1
+        pages: [394]
+        quotes:
+          - text: "Her attributes are the bow, quiver, and arrows, or a spear, stags, and dogs."
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:bb9c54026dd1e658
+  - id: hound
+    name:
+      en: Hound
+    cites:
+      - source: homeric-hymns
+        passage: "27.1–10"
+        volume: hesiod-hymns
+        pages: [509]
+        quotes:
+          - text: "of Artemis, whose shafts are of gold, who cheers on the hounds"
+      - source: smith
+        passage: "Artemis"
+        volume: smith-1
+        pages: [394]
+        quotes:
+          - text: "Her attributes are the bow, quiver, and arrows, or a spear, stags, and dogs."
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:9ec5fba287bbfd39
+relatives:
+  - id: parent-zeus
+    kind: parent
+    name:
+      en: Zeus
+    ref: greek/zeus
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "918–920"
+        volume: hesiod-hymns
+        pages: [201]
+        quotes:
+          - text: "And Leto was joined in love with Zeus who holds the aegis, and bare Apollo and Artemis"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:491b783dd1c8e981
+  - id: parent-leto
+    kind: parent
+    name:
+      en: Leto
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "918–920"
+        volume: hesiod-hymns
+        pages: [201]
+        quotes:
+          - text: "And Leto was joined in love with Zeus who holds the aegis, and bare Apollo and Artemis"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:34c1d24866e36a5c
+  - id: sibling-apollo
+    kind: sibling
+    name:
+      en: Apollo
+    ref: greek/apollo
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "918–920"
+        volume: hesiod-hymns
+        pages: [201]
+        quotes:
+          - text: "And Leto was joined in love with Zeus who holds the aegis, and bare Apollo and Artemis"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:47e9706ab9d6ca40
+  - id: counterpart-diana
+    kind: counterpart
+    name:
+      en: Diana
+    ref: roman/diana
+    cites:
+      - source: smith
+        passage: "Artemis"
+        volume: smith-1
+        pages: [394]
+        quotes:
+          - text: "The Romans iden- tified their goddess Diana with the Greek Artemis"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:6e40e3711f28af12
+image: artemis-statuette-met
+summary:
+  - id: s1
+    text:
+      en: "Artemis is a daughter of [[zeus|Zeus]] and the goddess Leto and the sister of [[apollo|Apollo]]."
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "918–920"
+        volume: hesiod-hymns
+        pages: [201]
+        quotes:
+          - text: "And Leto was joined in love with Zeus who holds the aegis, and bare Apollo and Artemis"
+      - source: homeric-hymns
+        passage: "3.79–84"
+        volume: hesiod-hymns
+        pages: [387]
+        quotes:
+          - text: "sware a great oath, goddess"
+          - text: "And Leto sware the great oath of the gods"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:61533ca5f4184c0c
+  - id: s2
+    text:
+      en: "The *Homeric Hymns* praise her as a pure maiden, an archer and a huntress with golden arrows."
+    cites:
+      - source: homeric-hymns
+        passage: "27.1–10"
+        volume: hesiod-hymns
+        pages: [509]
+        quotes:
+          - text: "of Artemis, whose shafts are of gold, who cheers on the hounds, the pure maiden, shooter of stags, who delights in archery"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:9b4854ac2ed9562f
+  - id: s3
+    text:
+      en: "The *Iliad* calls her the queen of the wild beasts."
+    cites:
+      - source: iliad
+        passage: "21.468–478"
+        volume: iliad-2
+        pages: [453]
+        quotes:
+          - text: "the queen of the wild beasts, Artemis of the wild wood"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:7e11316150662545
+  - id: s4
+    text:
+      en: "There [[hera|Hera]], the wife of Zeus, says that he lets Artemis kill any woman she will."
+    cites:
+      - source: iliad
+        passage: "21.468–488"
+        volume: iliad-2
+        pages: [453]
+        quotes:
+          - text: "Artemis of the wild wood"
+          - text: "Howbeit the revered wife of Zeus waxed wroth, and chid the archer queen"
+          - text: "it was against women that Zeus made thee a lion, and granted thee to slay whomsoever of them thou wilt."
+      - source: iliad
+        passage: "21.511–513"
+        volume: iliad-2
+        pages: [455]
+        quotes:
+          - text: "Thy wife it was that buffeted me, father, even white-armed Hera"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:cdf410095f4b0990
+  - id: s5
+    text:
+      en: "She sends a wild boar against Oeneus, the king of Calydon, because he has left her out of his offerings."
+    cites:
+      - source: iliad
+        passage: "9.529–549"
+        volume: iliad-1
+        pages: [447]
+        quotes:
+          - text: "Artemis of the golden throne"
+          - text: "it was to the daughter of great Zeus alone that he offered not"
+          - text: "waxed wroth and sent against him a fierce wild boar"
+      - source: apollodorus
+        work: library
+        passage: "1.8.1"
+        volume: apollodorus-1
+        pages: [127]
+        quotes:
+          - text: "Reigning over Calydon, Oeneus was the"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:a87f22810d73cebd
+myths:
+  - id: huntress
+    title:
+      en: The maiden huntress
+    claims:
+      - id: huntress-1
+        text:
+          en: "In the *Homeric Hymns*, Leto bears Artemis in Ortygia, but her brother on the island of [[glossary:delos|Delos]]."
+        cites:
+          - source: homeric-hymns
+            passage: "3.14–29"
+            volume: hesiod-hymns
+            pages: [381, 383]
+            quotes:
+              - text: "Rejoice, blessed Leto, for you bare glorious chil- dren, the lord Apollo and Artemis who delights in arrows; her in Ortygia, and him in rocky Delos"
+                page: 381
+              - text: "in that rocky isle, in sea-girt Delos"
+                page: 383
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:8fe9e0776fc9d54a
+      - id: huntress-2
+        text:
+          en: "She grows up together with him."
+        cites:
+          - source: homeric-hymns
+            passage: "9.1–2"
+            volume: hesiod-hymns
+            pages: [491]
+            quotes:
+              - text: "sing of Artemis, sister of the Far-shooter, the virgin who delights in arrows, who was fostered with Apollo."
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:5322870e07d3eb8d
+      - id: huntress-3
+        text:
+          en: "[[aphrodite|Aphrodite]], who rouses passion even in the gods, can never win her for love."
+        cites:
+          - source: homeric-hymns
+            passage: "5.1–20"
+            volume: hesiod-hymns
+            pages: [463]
+            quotes:
+              - text: "who stirs up sweet passion in the gods"
+              - text: "Nor does laughter-loving Aphrodite ever tame in love Artemis"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:73cbee934b28fed6
+      - id: huntress-4
+        text:
+          en: "Artemis loves archery, the lyre, dancing, shady woods and the cities of upright people."
+        cites:
+          - source: homeric-hymns
+            passage: "5.16–20"
+            volume: hesiod-hymns
+            pages: [463]
+            quotes:
+              - text: "Artemis, the huntress with shafts of gold; for she loves archery and the slaying of wild beasts in the mountains, the lyre also and dancing and thrilling cries and shady woods and the cities of upright men."
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:bdd1ca26d846c87d
+      - id: huntress-5
+        text:
+          en: "When she hunts, the mountain tops tremble, the woods echo with the cries of the beasts, and the earth quakes."
+        cites:
+          - source: homeric-hymns
+            passage: "27.1–10"
+            volume: hesiod-hymns
+            pages: [509]
+            quotes:
+              - text: "of Artemis, whose shafts are of gold"
+              - text: "Over the shadowy hills and windy peaks she draws her golden bow, rejoicing in the chase, and sends out grievous shafts."
+                shown:
+                  en: {}
+              - text: "The tops of the high mountains tremble and the tangled wood"
+              - text: "echoes awesomely with the outcry of beasts: earth quakes"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:24f8d0c91d33b222
+      - id: huntress-6
+        text:
+          en: "Afterwards she hangs up her bow in her brother's house at [[glossary:delphi|Delphi]] and leads the dance of the Muses and the Graces, daughters of Zeus."
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: "907–917"
+            volume: hesiod-hymns
+            pages: [201]
+            quotes:
+              - text: "bare him three fair-cheeked Charites (Graces)"
+              - text: "wise Zeus gave her to him."
+              - text: "And again, he loved Mnemosyne with the beautiful hair: and of her the nine gold-crowned Muses were born"
+          - source: homeric-hymns
+            passage: "27.11–20"
+            volume: hesiod-hymns
+            pages: [509]
+            quotes:
+              - text: "goes to the great house of her dear brother Phoebus Apollo, to the rich land of Delphi, there to order the lovely dance of the Muses and Graces. There she hangs up her curved bow and her arrows, and heads and leads the dances"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:67609de735f6acf4
+      - id: huntress-7
+        text:
+          en: "In the *Odyssey*, nymphs play around her as she hunts boars and deer, and Leto is glad at heart."
+        cites:
+          - source: odyssey
+            passage: "6.102–109"
+            volume: odyssey-1
+            pages: [237, 239]
+            quotes:
+              - text: "And even as Artemis, the archer, roves"
+                page: 237
+              - text: "joying in the pursuit of boars and"
+                page: 237
+              - text: "swift deer, and with her sport the wood-nymphs, the daughters of Zeus who bears the aegis, and Leto is glad at heart"
+                page: 239
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:ec3414f6990e2576
+  - id: boar
+    title:
+      en: The boar of Calydon
+    claims:
+      - id: boar-1
+        text:
+          en: "In the *Iliad*, old Phoenix tells the warrior Achilles how King Oeneus of Calydon angers Artemis."
+        cites:
+          - source: iliad
+            passage: "9.432–437"
+            volume: iliad-1
+            pages: [439]
+            quotes:
+              - text: "the old horseman Phoenix"
+              - text: "glorious Achilles, the purpose of returning"
+          - source: iliad
+            passage: "9.524–535"
+            volume: iliad-1
+            pages: [447]
+            quotes:
+              - text: "I will tell it among you that are all my friends."
+              - text: "had Artemis of the golden throne sent a plague in wrath that Oeneus offered not to her"
+          - source: apollodorus
+            work: library
+            passage: "1.8.1"
+            volume: apollodorus-1
+            pages: [127]
+            quotes:
+              - text: "Reigning over Calydon, Oeneus was the"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:15052d79a4cfade0
+      - id: boar-2
+        text:
+          en: "He gives the other gods rich offerings, but her no first fruits of his harvest, whether he forgets it or does not notice."
+        cites:
+          - source: iliad
+            passage: "9.529–549"
+            volume: iliad-1
+            pages: [447]
+            quotes:
+              - text: "Oeneus offered not to her the first-fruits of the harvest in his rich orchard land; whereas the other gods feasted on hecatombs"
+              - text: "whether haply he forgat, or marked it not"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:9cf1b275151f8509
+      - id: boar-3
+        text:
+          en: "So she sends a fierce wild boar, which tears up many tall trees in his orchard."
+        cites:
+          - source: iliad
+            passage: "9.529–549"
+            volume: iliad-1
+            pages: [447]
+            quotes:
+              - text: "Artemis of the golden throne"
+              - text: "sent against him a fierce wild boar, white of tusk, that wrought much evil"
+              - text: "land of Oeneus; many a tall tree did he uproot"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:ef79afcd9a32e42b
+      - id: boar-4
+        text:
+          en: "His son Meleager gathers huntsmen and hounds from many cities and kills it."
+        cites:
+          - source: iliad
+            passage: "9.529–549"
+            volume: iliad-1
+            pages: [447]
+            quotes:
+              - text: "But the boar did Meleager, son of Oeneus, slay, when he had gathered out of many cities huntsmen and hounds"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:f4cbb2a30099b5b2
+      - id: boar-5
+        text:
+          en: "Over its head and hide the goddess then stirs up a fight between the Aetolians, who defend Calydon, and the Curetes, who attack it."
+        cites:
+          - source: iliad
+            passage: "9.529–549"
+            volume: iliad-1
+            pages: [447, 449]
+            quotes:
+              - text: "the Aetolians defending lovely Calydon and the Curetes fain to waste it utterly in war"
+                page: 447
+              - text: "But about his body the goddess brought to pass much clamour and shouting concerning his head and shaggy"
+                page: 447
+              - text: "hide, between the Curetes and the great-souled Aetolians"
+                page: 449
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:4b518a7b7c3f3e5a
+      - id: boar-6
+        text:
+          en: "Meleager, angry with his mother, stays at home until the city burns; then his wife persuades him to save the Aetolians."
+        cites:
+          - source: iliad
+            passage: "9.553–572"
+            volume: iliad-1
+            pages: [449]
+            quotes:
+              - text: "wroth at heart against his dear mother"
+              - text: "abode beside his wedded wife"
+          - source: iliad
+            passage: "9.573–599"
+            volume: iliad-1
+            pages: [451]
+            quotes:
+              - text: "the Curetes were mounting upon the walls and firing the great city. Then verily his fair-girdled wife besought Meleager"
+              - text: "Thus did he ward from the Aetolians the day of evil"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:84be4cb04433c309
+  - id: niobe
+    title:
+      en: Niobe and her children
+    claims:
+      - id: niobe-1
+        text:
+          en: "Niobe, Apollodorus reports, is a daughter of Tantalus and the wife of Amphion."
+        cites:
+          - source: apollodorus
+            work: library
+            passage: "3.5.6"
+            volume: apollodorus-1
+            pages: [407]
+            quotes:
+              - text: "Amphion married Niobe, daughter of Tantalus"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:36769ac424762ede
+      - id: niobe-2
+        text:
+          en: "In the *Iliad*, Achilles tells Priam, the king of [[glossary:troy|Troy]], about her and her six daughters and six sons."
+        cites:
+          - source: iliad
+            passage: "24.596–609"
+            volume: iliad-2
+            pages: [617]
+            quotes:
+              - text: "So spake goodly Achilles, and went back within the hut"
+              - text: "and he spake unto Priam"
+              - text: "fair-haired Niobe bethought her of meat, albeit twelve children perished in her halls, six daughters and six lusty sons"
+          - source: apollodorus
+            work: library
+            passage: "3.12.5"
+            volume: apollodorus-2
+            pages: [57]
+            quotes:
+              - text: "Ilium was captured by Hercules"
+              - text: "Podarces, who was called Priam, came to the throne"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:a306b941010587f3
+      - id: niobe-3
+        text:
+          en: "She sets herself above Leto, who has borne only two children, while she herself has many."
+        cites:
+          - source: iliad
+            passage: "24.602–609"
+            volume: iliad-2
+            pages: [617]
+            quotes:
+              - text: "Niobe had matched her with fair-cheeked Leto, saying that the goddess had borne but twain, while herself was mother to many"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:78d90dbfea856bed
+      - id: niobe-4
+        text:
+          en: "For this, Artemis kills the daughters, and Apollo kills the sons with arrows from his silver bow."
+        cites:
+          - source: iliad
+            passage: "24.602–609"
+            volume: iliad-2
+            pages: [617]
+            quotes:
+              - text: "The sons Apollo slew with shafts from his silver bow, being wroth against Niobe, and the daughters the archer Artemis, for that Niobe had matched her with fair-cheeked Leto"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:b7fc8776ee4c916b
+        flags:
+          - note: "Softened wording (guide, section 6: name the act): the passage says “slew”, the sentence only “shoots”, and that the children die is left to the next sentence. Recommended: “For this, Artemis kills the daughters, and Apollo kills the sons with arrows from his silver bow.”"
+            by: checker
+            date: 2026-12-24
+            status: resolved
+            answer: "Changed as recommended (standing rule of the owner, 2026-12-24)."
+      - id: niobe-5
+        text:
+          en: "For nine days nobody buries them, because Zeus has turned the people to stone."
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: "71–76"
+            volume: hesiod-hymns
+            pages: [139]
+            quotes:
+              - text: "when he had overcome by might his father Cronos"
+              - text: "nine daughters begotten by great Zeus"
+          - source: iliad
+            passage: "24.602–617"
+            volume: iliad-2
+            pages: [617, 619]
+            quotes:
+              - text: "For nine days’ space"
+                page: 617
+              - text: "they lay in their blood, nor was there any to bury them, for the son of Cronos turned the folk to stones"
+                page: 619
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:3d958578a97de36f
+      - id: niobe-6
+        text:
+          en: "On the tenth day the gods bury them."
+        cites:
+          - source: iliad
+            passage: "24.610–617"
+            volume: iliad-2
+            pages: [619]
+            quotes:
+              - text: "howbeit on the tenth day the gods of heaven buried them"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:96dbb4e9bc7711b5
+      - id: niobe-7
+        text:
+          en: "Now, says Achilles, Niobe is a stone on Mount Sipylus and still broods over her sorrows."
+        cites:
+          - source: iliad
+            passage: "24.602–617"
+            volume: iliad-2
+            pages: [617, 619]
+            quotes:
+              - text: "fair-haired Niobe bethought her of meat"
+                page: 617
+              - text: "on the lonely mountains, on Sipylus"
+                page: 619
+              - text: "albeit a stone, she broodeth over her woes sent by the gods."
+                page: 619
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:b8ef49b1fbc29e57
+  - id: hunters
+    title:
+      en: Orion and Actaeon
+    claims:
+      - id: hunters-1
+        text:
+          en: "In the *Odyssey*, the goddess Calypso complains that the gods begrudged Dawn her love for the mortal Orion."
+        cites:
+          - source: odyssey
+            passage: "5.116–124"
+            volume: odyssey-1
+            pages: [203]
+            quotes:
+              - text: "Calypso, the beautiful goddess"
+              - text: "if any takes a mortal as her“dear bed-fellow"
+              - text: "when rosy-fingered Dawn took to herself Orion, ye gods that live at ease begrudged her"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:e7075aee425b2981
+      - id: hunters-2
+        text:
+          en: "In the end, she says, Artemis killed him in Ortygia with her gentle arrows."
+        cites:
+          - source: odyssey
+            passage: "5.116–124"
+            volume: odyssey-1
+            pages: [203]
+            quotes:
+              - text: "till in Ortygia chaste Artemis of the golden threne assailed him with her gentle"
+              - text: "shafts and slew him"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:da7a459954f00eaf
+      - id: hunters-3
+        text:
+          en: "Apollodorus tells of Actaeon, whom the centaur Chiron brings up as a hunter; most say that he sees Artemis bathing."
+        cites:
+          - source: apollodorus
+            work: library
+            passage: "3.4.4"
+            volume: apollodorus-1
+            pages: [389]
+            quotes:
+              - text: "a son Actaeon, who was bred by Chiron to be a hunter"
+              - text: "according to the more general opinion, it was because he saw Artemis bathing."
+          - source: apollodorus
+            work: library
+            passage: "3.10.3"
+            volume: apollodorus-2
+            pages: [27]
+            quotes:
+              - text: "Chiron, the centaur"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:fe5f85cb25fec373
+      - id: hunters-4
+        text:
+          en: "At once she turns him into a deer and drives his fifty dogs mad."
+        cites:
+          - source: apollodorus
+            work: library
+            passage: "3.4.4"
+            volume: apollodorus-1
+            pages: [389]
+            quotes:
+              - text: "he saw Artemis bathing. And they say that the goddess at once transformed him into a deer, and drove mad the fifty dogs in his pack"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:fb4318efda8e4194
+      - id: hunters-5
+        text:
+          en: "They devour him without knowing him and then search for their master, howling."
+        cites:
+          - source: apollodorus
+            work: library
+            passage: "3.4.4"
+            volume: apollodorus-1
+            pages: [389]
+            quotes:
+              - text: "which de- voured him unwittingly. Actaeon being gone, the dogs sought their master howling lamentably"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:562bd5603979b324
+      - id: hunters-6
+        text:
+          en: "Chiron makes an image of Actaeon, and it soothes their grief."
+        cites:
+          - source: apollodorus
+            work: library
+            passage: "3.4.4"
+            volume: apollodorus-1
+            pages: [389]
+            quotes:
+              - text: "they came to the cave of Chiron, who fashioned an image of Actaeon, which soothed their grief."
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:1d810f11059fad13
+  - id: iphigenia
+    title:
+      en: The sacrifice of Iphigenia
+    claims:
+      - id: iphigenia-1
+        text:
+          en: "In Apollodorus, the wind holds the Greek fleet at Aulis on its way to Troy."
+        cites:
+          - source: apollodorus
+            work: epitome
+            passage: "3.18–19"
+            volume: apollodorus-2
+            pages: [199, 201]
+            quotes:
+              - text: "it was in the second year after the rape of Helen that the Greeks"
+                page: 199
+              - text: "having completed their preparations, set out on the expedition"
+                page: 201
+              - text: "they had no leader who could show them the way to Troy"
+                page: 201
+          - source: apollodorus
+            work: epitome
+            passage: "3.21"
+            volume: apollodorus-2
+            pages: [203]
+            quotes:
+              - text: "arrived for the second time at Aulis, the fleet was wind-bound"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:cb52b53b7dfa3217
+      - id: iphigenia-2
+        text:
+          en: "The seer Calchas says that Artemis is angry with King Agamemnon."
+        cites:
+          - source: apollodorus
+            work: epitome
+            passage: "3.20–21"
+            volume: apollodorus-2
+            pages: [203]
+            quotes:
+              - text: "Calchas by means of his own art of divination"
+              - text: "a sacrifice to Artemis; for the goddess was angry with Agamemnon"
+          - source: apollodorus
+            work: epitome
+            passage: "2.16"
+            volume: apollodorus-2
+            pages: [183]
+            quotes:
+              - text: "And Agamemnon reigned over the Mycenaeans"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:629e6c0a2cb32ae8
+      - id: iphigenia-3
+        text:
+          en: "Shooting a deer, he said that Artemis herself could not do it better."
+        cites:
+          - source: apollodorus
+            work: epitome
+            passage: "3.21"
+            volume: apollodorus-2
+            pages: [203]
+            quotes:
+              - text: "the goddess was angry with Agamemnon, both because, on shooting a deer, he had said, “ Artemis herself could not (do it better)"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:a7ee445833150f78
+      - id: iphigenia-8
+        text:
+          en: "His father Atreus did not sacrifice the golden lamb to her."
+        cites:
+          - source: apollodorus
+            work: epitome
+            passage: "3.21"
+            volume: apollodorus-2
+            pages: [203]
+            quotes:
+              - text: "a sacrifice to Artemis; for the goddess was angry with Agamemnon"
+              - text: "because Atreus had not sacrificed to her the golden lamb."
+          - source: apollodorus
+            work: epitome
+            passage: "3.12"
+            volume: apollodorus-2
+            pages: [195]
+            quotes:
+              - text: "Aga- memnon, son of Atreus and Aerope"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:4d5ed3f692a87a9b
+      - id: iphigenia-4
+        text:
+          en: "The ships cannot sail unless the fairest of his daughters is sacrificed to Artemis."
+        cites:
+          - source: apollodorus
+            work: epitome
+            passage: "3.21"
+            volume: apollodorus-2
+            pages: [203]
+            quotes:
+              - text: "they could not sail unless the fairest of Agamemnon’s daughters were presented as a sacrifice to Artemis"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:36efef6086b5267b
+      - id: iphigenia-5
+        text:
+          en: "Agamemnon sends for Iphigenia, saying that he has promised her to Achilles as his wife."
+        cites:
+          - source: apollodorus
+            work: epitome
+            passage: "3.22"
+            volume: apollodorus-2
+            pages: [203]
+            quotes:
+              - text: "asked for Iphigenia, alleging a promise of his to give her to Achilles to wife"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:9f27563304054674
+      - id: iphigenia-6
+        text:
+          en: "At the altar the goddess puts a deer in the girl's place and carries her off to the Taurians, a people of Scythia."
+        cites:
+          - source: apollodorus
+            work: epitome
+            passage: "3.22"
+            volume: apollodorus-2
+            pages: [203, 205]
+            quotes:
+              - text: "when Artemis carried her off to the Taurians"
+                page: 203
+              - text: "substituting a deer for her at the altar"
+                page: 205
+          - source: apollodorus
+            work: epitome
+            passage: "6.26"
+            volume: apollodorus-2
+            pages: [285]
+            quotes:
+              - text: "Now the Taurians are a part of the Scythians"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:41705a1803e838dc
+      - id: iphigenia-7
+        text:
+          en: "There Iphigenia is her priestess, until her brother Orestes comes, is recognised by her and flees with her."
+        cites:
+          - source: apollodorus
+            work: epitome
+            passage: "3.22"
+            volume: apollodorus-2
+            pages: [203, 205]
+            quotes:
+              - text: "asked for Iphigenia"
+                page: 203
+              - text: "and appointed her to be her priestess"
+                page: 205
+          - source: apollodorus
+            work: epitome
+            passage: "6.27"
+            volume: apollodorus-2
+            pages: [285, 287]
+            quotes:
+              - text: "So when Orestes was come with"
+                page: 285
+              - text: "recognized by his sister, who acted as priestess among the Taurians, he fled with her"
+                page: 287
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:ab3ba9548e16f5c5
+  - id: hera
+    title:
+      en: Beaten by Hera
+    claims:
+      - id: hera-1
+        text:
+          en: "In the war of the *Iliad*, Artemis helps the Trojans, and Hera helps their enemies, the Achaeans."
+        cites:
+          - source: iliad
+            passage: "20.23–40"
+            volume: iliad-2
+            pages: [383]
+            quotes:
+              - text: "come among the Trojans and Achaeans, and bear aid to this side or that"
+              - text: "Hera gat her to the gathering of the ships"
+              - text: "unto the Trojans went Ares"
+              - text: "Phoebus, of the unshorn locks, and Artemis, the archer"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:2b6bbb79b5b0ec7e
+      - id: hera-2
+        text:
+          en: "When Apollo will not fight [[poseidon|Poseidon]], Artemis calls him a fool and his bow worthless."
+        cites:
+          - source: iliad
+            passage: "21.461–478"
+            volume: iliad-2
+            pages: [451, 453]
+            quotes:
+              - text: "Then spake unto him lord Apollo"
+                page: 451
+              - text: "Artemis of the wild wood, and spake a word of reviling"
+                page: 453
+              - text: "to Poseidon hast thou utterly yielded the victory"
+                page: 453
+              - text: "Fool, why bearest thou a bow thus worthless as wind?"
+                page: 453
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:860f801f621218ca
+      - id: hera-3
+        text:
+          en: "Angrily Hera tells her that she had better kill deer in the mountains than fight those who are stronger."
+        cites:
+          - source: iliad
+            passage: "21.479–488"
+            volume: iliad-2
+            pages: [453]
+            quotes:
+              - text: "Howbeit the revered wife of Zeus waxed wroth, and chid the archer queen"
+              - text: "better on the mountains to be slaying beasts and wild deer than to fight amain with those mightier than thou."
+          - source: iliad
+            passage: "21.511–513"
+            volume: iliad-2
+            pages: [455]
+            quotes:
+              - text: "Thy wife it was that buffeted me, father, even white-armed Hera"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:872e919c8990f09a
+      - id: hera-4
+        text:
+          en: "With one hand she holds both wrists of Artemis; with the other, smiling, she takes her bow and beats her about the ears with it."
+        cites:
+          - source: iliad
+            passage: "21.489–513"
+            volume: iliad-2
+            pages: [455]
+            quotes:
+              - text: "Therewith she caught both the other’s hands by the wrist with her left hand, and with her right took the bow and its gear from her shoulders, and with these self-same weapons, smiling the while, she beat her about the ears"
+              - text: "even so fled Artemis weeping"
+              - text: "Thy wife it was that buffeted me, father, even white-armed Hera"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:2fe288a3cb5354ba
+      - id: hera-5
+        text:
+          en: "Artemis flees in tears, like a dove from a falcon, and Leto gathers up the bow and the arrows."
+        cites:
+          - source: iliad
+            passage: "21.489–504"
+            volume: iliad-2
+            pages: [455]
+            quotes:
+              - text: "weeping the goddess fled from before her even as a dove that from before a falcon flieth into a hollow rock"
+              - text: "even so fled Artemis weeping, and left her bow and arrows where they lay."
+              - text: "Leto gathered up the curved bow and the arrows"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:7ef5c52644c40b95
+      - id: hera-6
+        text:
+          en: "On [[glossary:olympus|Olympus]] Artemis sits weeping on the knees of Zeus, who laughs gently and asks who has hurt her."
+        cites:
+          - source: iliad
+            passage: "21.496–510"
+            volume: iliad-2
+            pages: [455]
+            quotes:
+              - text: "even so fled Artemis weeping"
+              - text: "the maiden came to Olympus, to the house of Zeus with threshold of bronze, and sat down weeping upon her father’s knees"
+              - text: "asked of her, laughing gently"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:1da1a8b8a317583a
+variants:
+  - id: v-birth
+    of: huntress-1
+    title:
+      en: The birth of Artemis on Delos
+    claims:
+      - id: v-birth-1
+        text:
+          en: "In Apollodorus, Artemis too is born on Delos, before Apollo, and then helps Leto to give birth to him."
+        cites:
+          - source: apollodorus
+            work: library
+            passage: "1.4.1"
+            volume: apollodorus-1
+            pages: [89]
+            quotes:
+              - text: "But Latona for her intrigue with Zeus"
+              - text: "she came to Delos.and brought forth first Artemis, by the help of whose midwifery she afterwards gave birth to Apollo."
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:40356cc8b969ed62
+  - id: v-niobe
+    of: niobe-4
+    title:
+      en: The children of Niobe who survive
+    claims:
+      - id: v-niobe-1
+        text:
+          en: "In Apollodorus, two of the children of Niobe escape the arrows of Artemis and Apollo: a son, Amphion, and a daughter, Chloris."
+        cites:
+          - source: apollodorus
+            work: library
+            passage: "3.5.6"
+            volume: apollodorus-1
+            pages: [409]
+            quotes:
+              - text: "Niobe said that she was more blessed with children than Latona."
+              - text: "Artemis shot down the females in the house, and Apollo killed all the males together"
+              - text: "Of the males Amphion alone was saved, and of the females Chloris the elder"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:46ff5d2b4f16e4e2
+        flags:
+          - note: "Two persons of one name: niobe-1 calls Niobe the wife of Amphion, and here Amphion is one of her children, so a reader takes him for the husband. Recommended: end the sentence with “a son, Amphion, and a daughter, Chloris”; the passage gives both (“Of the males Amphion alone was saved, and of the females Chloris the elder”)."
+            by: checker
+            date: 2026-12-24
+            status: resolved
+            answer: "Changed as recommended (standing rule of the owner, 2026-12-24)."
+  - id: v-orion
+    of: hunters-2
+    title:
+      en: Why Artemis kills Orion
+    claims:
+      - id: v-orion-1
+        text:
+          en: "In Apollodorus, Artemis kills Orion on Delos."
+        cites:
+          - source: apollodorus
+            work: library
+            passage: "1.4.3"
+            volume: apollodorus-1
+            pages: [95]
+            quotes:
+              - text: "And Artemis slew Orion in Delos."
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:72ad212665ecfa40
+      - id: v-orion-2
+        text:
+          en: "Some say he challenged her to a match at quoits, others that he offered violence to a maiden named Opis."
+        cites:
+          - source: apollodorus
+            work: library
+            passage: "1.4.5"
+            volume: apollodorus-1
+            pages: [97]
+            quotes:
+              - text: "But Orion was killed, as some say, for challenging Artemis to a match at quoits, but some say he was shot by Artemis for offering violence to Opis, one of the maidens"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:1427120b1c8a32a4
+  - id: v-actaeon
+    of: hunters-3
+    title:
+      en: Actaeon and Semele
+    claims:
+      - id: v-actaeon-1
+        text:
+          en: "The writer Acusilaus, whom Apollodorus names, says that Actaeon died because Zeus was angry with him for wooing Semele, the mother of [[dionysus|Dionysus]]."
+        cites:
+          - source: apollodorus
+            work: library
+            passage: "3.4.3–4"
+            volume: apollodorus-1
+            pages: [385, 389]
+            quotes:
+              - text: "Zeus, snatching the sixth- month abortive child"
+                page: 385
+              - text: "On the death of Semele"
+                page: 385
+              - text: "gave birth to Dionysus"
+                page: 385
+              - text: "a son Actaeon"
+                page: 389
+              - text: "He perished in that way, according to Acusilaus, because Zeus was angry at him for wooing Semele"
+                page: 389
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:972f0d8a72df413a
+  - id: v-iphigenia
+    of: iphigenia-6
+    title:
+      en: Iphigenia made immortal
+    claims:
+      - id: v-iphigenia-1
+        text:
+          en: "Some, says Apollodorus, tell that Artemis made Iphigenia immortal."
+        cites:
+          - source: apollodorus
+            work: epitome
+            passage: "3.22"
+            volume: apollodorus-2
+            pages: [203, 205]
+            quotes:
+              - text: "asked for Iphigenia"
+                page: 203
+              - text: "but some say that Artemis made her immortal."
+                page: 205
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:2ef4bde87a60c959
+flags:
+  - note: "Where does Artemis belong among the goddesses of childbirth? Hesiod, Homer and the Homeric Hymns do not say it; Apollodorus tells that she helps at the birth of Apollo, and Smith that she was believed to help women in labour “sometimes”. Is the domain “childbirth” right on this footing? Recommended: yes, as the last of her domains."
+    by: drafter
+    date: 2026-12-24
+    status: resolved
+    answer: "Kept, as the last domain (standing rule of the owner, 2026-12-24)."
+  - note: "Sensitive content (guide, section 6): the killing of Niobe's children (niobe-4), the death of Actaeon (hunters-5), the sacrifice of Iphigenia (iphigenia-4) and the violence to Opis (v-orion-2). Keep them? Recommended: yes; each sentence names the act once, in the words of the passage, without detail."
+    by: drafter
+    date: 2026-12-24
+    status: resolved
+    answer: "Kept as they stand (standing rule of the owner, 2026-12-24)."
+  - note: "Ortygia, where the Homeric Hymns let Artemis be born and the Odyssey lets Orion die, has no explanation on the page: the passages do not say what or where it is. Recommended: name it and say no more."
+    by: drafter
+    date: 2026-12-24
+    status: resolved
+    answer: "Named without an explanation (standing rule of the owner, 2026-12-24)."
+  - note: "Other spellings: the table of the guide (section 12) also lists “Artemis” as a Polish form, printed by the Odyseja, beside the Polish main name Artemida; the file leaves it out. Recommended: add it with lang: pl."
+    by: checker
+    lang: pl
+    date: 2026-12-24
+    status: resolved
+    answer: "Added (standing rule of the owner, 2026-12-24)."
+checked:
+  en:
+    date: 2026-12-24
+    fingerprint: sha256:af5bfcd12d907c1a7d52b606108b7669948224b00f9de643d73ba3fca012ff53
+approvals:
+  en:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:af5bfcd12d907c1a7d52b606108b7669948224b00f9de643d73ba3fca012ff53
