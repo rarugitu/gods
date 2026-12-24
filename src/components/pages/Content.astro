@@ -18,6 +18,8 @@ interface Props {
   title: string;
   /** What the document title says besides: two gods can have the same name. */
   about?: string;
+  /** What search engines may show of the page, in plain text. */
+  description?: string;
   drafts?: readonly DraftNotice[];
   notes?: readonly NoteView[];
   /** The pantheon the page belongs to: it gives the page its accent colour. */
@@ -29,6 +31,7 @@ const {
   page,
   title,
   about,
+  description,
   drafts = [],
   notes = [],
   pantheon,
@@ -46,6 +49,7 @@ const accent = model.pantheons.find((item) => item.id === pantheon)?.accent;
     ...(about === undefined ? [] : [about]),
     ...(title === texts.siteName ? [] : [texts.siteName]),
   ].join(" – ")}
+  description={description}
   path={page.path}
   versions={versions(page)}
   accent={accent}

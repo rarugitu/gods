@@ -473,6 +473,8 @@ export interface ImageView {
 
 export interface GodView {
   readonly name: string;
+  /** The first sentence of the summary, without links and marks, for the head of the page. */
+  readonly description: string | undefined;
   /** True when the name needs a smaller size to fit (`isLongName`). */
   readonly longName: boolean;
   readonly group: boolean;
@@ -709,8 +711,11 @@ export function godView(doc: LoadedGodPage, options: ViewOptions): GodView {
     };
   });
 
+  const opening = summary.sentences[0]?.nodes.map((node) => node.text).join("");
+
   return {
     name,
+    description: opening?.replace(/\s+/gu, " ").trim(),
     longName: isLongName(name),
     group: doc.type === "group",
     pantheon: {
