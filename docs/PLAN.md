@@ -120,7 +120,7 @@ Size: S is part of a session, M is one session, L is several sessions. Status: t
 |---|---|---|---|---|
 | 0.1 | **Rules file.** `CLAUDE.md` with the rules of section 2, the commands, the layout, and pointers to the PRD, the sources and this plan | A fresh session can state the rules and find the next task unaided | S | done |
 | 0.2 | **Project skeleton.** Astro project, strict TypeScript, formatter, linter, one `check` command. The address prefix is one setting (`/` since the site moved to its own domain; `/gods` before). `/en/` and `/pl/` each have a "coming soon" page | The site builds, both pages open, installed versions are recorded | M | done |
-| 0.3 | **Checks on GitHub and deployment.** Every push runs `check`; a passing `main` is deployed to GitHub Pages | A failing check blocks the pull request (tried once on purpose); after the merge the "coming soon" page is live at its address | S | doing |
+| 0.3 | **Checks on GitHub and deployment.** Every push runs `check`; a passing `main` is deployed to GitHub Pages | A failing check blocks the pull request (tried once on purpose); after the merge the "coming soon" page is live at its address | S | done |
 | 0.4 | **Test harness.** Unit tests, browser tests, an accessibility test, a link check and a "no outside requests" check, all inside `check` | Each kind has one real test that passes, and fails when the thing it guards is broken | M | done |
 
 ### M1 Source library
@@ -137,7 +137,7 @@ Lelewel's *Edda* has no recognised text at the library. Its passages are read fr
 
 Notes on the status, 2026-12-23:
 
-- **0.3** stays `doing` until its pull request is merged and the "coming soon" page is live at its address.
+- **0.3** is done: the "coming soon" page is live at its address, and on 2026-12-24 a test that failed on purpose blocked pull request 3 (GitHub: `BLOCKED`, required check `ci`).
 - **1.3:** 34 volumes are stored. The title pages of four scans differ from `SOURCES.md`, one scan lacks a leaf, and two editions name further translators; these are listed in `sources/FETCH-METHOD.md` and `sources/passages/checks/` and wait for the owner.
 - **1.4:** 24 of the 25 address schemes are confirmed against page images. The scheme for row 23 (original texts) is provisional: it is confirmed only where an original is indexed beside its translation.
 - **1.5:** every source with stored text has a name map. The original-language pages and Lelewel's *Edda* have none.
