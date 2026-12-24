@@ -653,10 +653,9 @@ summary:
         quotes:
           - text: But Suttung's mead Odin gave to the asas and to those men who are able to make verses.
     check:
-      verdict: partly
-      note: '"His hall" is not carried. Grimnismol 8 says that Valhall stands in Glathsheim and that Othin chooses the fallen there; it does not say whose hall it is. The next stanza does ("who to Othin comes and beholds the hall"), and so does Vafthruthnismol 41 ("in Othin''s hall"). The rest is carried.'
+      verdict: supported
       date: 2026-12-24
-      fingerprint: sha256:0d281dcc94744f14
+      fingerprint: sha256:5f92baa081d0f03d
   - id: s5
     text:
       en: At Ragnarok, the end of the world, the wolf [[glossary:fenrir|Fenrir]] kills him, and his son Vidar avenges him.
@@ -732,7 +731,7 @@ myths:
         check:
           verdict: supported
           date: 2026-12-24
-          fingerprint: sha256:cca7789709a76251
+          fingerprint: sha256:b666f9c50f30a444
       - id: world-2
         text:
           en: They make the earth from his body and the sky from his skull.
@@ -852,12 +851,12 @@ myths:
         check:
           verdict: supported
           date: 2026-12-24
-          fingerprint: sha256:f49a3a88a1c53232
+          fingerprint: sha256:00078bab57d00ead
         flags:
           - note: 'First mention (guide, section 3): "Ask and Embla" are named without saying who they are. The reader learns that they are a man and a woman only two sentences later, in world-8.'
             by: checker
             date: 2026-12-24
-            status: open
+            status: resolved
       - id: world-7
         text:
           en: Odin gives them soul; the other two give them sense, heat and colour.
@@ -974,10 +973,14 @@ myths:
             quotes:
               - text: offered I was To Othin, myself to myself
         check:
-          verdict: partly
-          note: '"Fateful signs" as an explanation of the runes is not carried. Hovamol 143 reads "Runes shalt thou find, and fateful signs": two things joined by "and", and in a stanza about finding runes, not in the story of the tree. The shriek, the taking up of the runes and the fall are carried by stanza 140.'
+          verdict: supported
           date: 2026-12-24
-          fingerprint: sha256:e8c8b7fe0af80ac9
+          fingerprint: sha256:74d8c1afa54965ff
+        flags:
+          - note: 'Special term (guide, section 5): "runes" stands here for the first time and is nowhere explained, neither in the sentence nor by a glossary entry. A listed source has an explanation: Bellows''s note to Voluspo 60 says that the runes "were both magic signs, generally carved on wood, and sung or spoken charms" (poetic-edda, printed page 25, scan page 65). Should the page explain the word, or is it familiar enough?'
+            by: checker
+            date: 2026-12-24
+            status: open
       - id: wisdom-6
         text:
           en: Then he begins to thrive and to gain wisdom.
@@ -1102,12 +1105,12 @@ myths:
         check:
           verdict: supported
           date: 2026-12-24
-          fingerprint: sha256:b9476ab9bdaaa4e2
+          fingerprint: sha256:8d2e4292b84fd475
         flags:
           - note: 'The two translations of the Prose Edda differ. Anderson: whoever drinks the mead "becomes a skald and sage". Neckel and Niedner: "Skalde oder Gelehrter", a poet or a scholar (juengere-edda, scan pages 127-128). The guide (section 2, rule 7) says not to use Anderson''s reading where the two disagree. Should "and a sage" be dropped, or is the difference small enough to keep it?'
             by: checker
             date: 2026-12-24
-            status: open
+            status: resolved
       - id: mead-2
         text:
           en: He hides it and sets his daughter Gunnlod to guard it.
@@ -1147,7 +1150,7 @@ myths:
         check:
           verdict: supported
           date: 2026-12-24
-          fingerprint: sha256:c19ea490830bc717
+          fingerprint: sha256:6449ceb25c542b29
       - id: mead-6
         text:
           en: He shares Gunnlod's bed for three nights, and she promises him three draughts.
@@ -1240,12 +1243,12 @@ myths:
         check:
           verdict: supported
           date: 2026-12-24
-          fingerprint: sha256:26e1f172793b6fd3
+          fingerprint: sha256:147436707f1791da
         flags:
           - note: 'Tense (guide, section 5): a myth is told in the present tense, and this sentence is in the past ("left").'
             by: checker
             date: 2026-12-24
-            status: open
+            status: resolved
   - id: hall
     title:
       en: The lord of Valhalla
@@ -1327,10 +1330,9 @@ myths:
               - text: They fell each other, and fare from the fight All healed full soon to sit.
                 page: 120
         check:
-          verdict: partly
-          note: '"Together" is not carried. Vafthruthnismol 41 in this translation says "All healed full soon to sit", without saying that they sit together. The fighting each day and the healing are carried.'
+          verdict: supported
           date: 2026-12-24
-          fingerprint: sha256:d0e49c101ea235dd
+          fingerprint: sha256:ccb7a0174103931f
       - id: hall-5
         text:
           en: Odin feeds the wolves Geri and Freki but lives on wine alone.
@@ -1371,7 +1373,7 @@ myths:
         check:
           verdict: supported
           date: 2026-12-24
-          fingerprint: sha256:7d0231eb3a1cdee1
+          fingerprint: sha256:338e804d99650346
       - id: hall-6
         text:
           en: Each day Hugin and Munin fly over the earth, and Odin says that he fears for them.
@@ -1409,10 +1411,9 @@ myths:
               - text: Hugin (myśl) i Munin (pamięć) latają codzień po ziemskiéj posadzie. Lękam się o Hugina, że niepowraca, więcéj się trwożę o Munina
                 fromImage: true
         check:
-          verdict: partly
-          note: '"The ravens" is not carried. Neither Grimnismol 20 nor 53 says what Hugin and Munin are; that they are ravens stands in Gylfe 39, which this sentence does not cite. The daily flight, the fear and the speaker are carried.'
+          verdict: supported
           date: 2026-12-24
-          fingerprint: sha256:7e62ffcbe1b8a16c
+          fingerprint: sha256:6e14ef4ce23ccd2f
       - id: hall-8
         text:
           en: From the high seat Hlidskjalf in Asgard, he looks over all the worlds.
@@ -1440,7 +1441,7 @@ myths:
         check:
           verdict: supported
           date: 2026-12-24
-          fingerprint: sha256:00294fd7e5f6d9d7
+          fingerprint: sha256:56212993d4c7216d
   - id: baldr-death
     title:
       en: The death of Baldr
@@ -1527,12 +1528,12 @@ myths:
         check:
           verdict: supported
           date: 2026-12-24
-          fingerprint: sha256:cae3f687505aa724
+          fingerprint: sha256:612effd753506f4e
         flags:
           - note: 'First mention (guide, section 3): Hod is named here without saying who he is. The page explains it one sentence later ("the blind god Hod").'
             by: checker
             date: 2026-12-24
-            status: open
+            status: resolved
       - id: baldr-4
         text:
           en: Guided by [[loki|Loki]], Hod shoots mistletoe at Baldr and kills him.
@@ -1554,10 +1555,9 @@ myths:
             quotes:
               - text: Hoder took the mistletoe and shot at Balder under the guidance of Loke. The dart pierced him and he fell dead to the ground.
         check:
-          verdict: partly
-          note: '"God" is not carried. Gylfe 50 calls Hoder blind and puts him in "the ring of men"; neither it nor Voluspo 33 says that he is a god. Gylfe 28 does ("one of the asas, who is blind"). The rest is carried.'
+          verdict: supported
           date: 2026-12-24
-          fingerprint: sha256:218ff1b23686312f
+          fingerprint: sha256:622c4c0f0922aa97
       - id: baldr-5
         text:
           en: Odin grieves most, because he best understands what the gods have lost.
@@ -1596,10 +1596,9 @@ myths:
             quotes:
               - text: If all things, said she, both quick and dead, will weep for him, then he shall go back to the asas, but if anything refuses to shed tears, then he shall remain with Hel.
         check:
-          verdict: partly
-          note: '"Who keeps the dead" is wider than the passage. Gylfe 34 gives Hel only "those who die from sickness or old age". The promise and its condition are carried by Gylfe 52.'
+          verdict: supported
           date: 2026-12-24
-          fingerprint: sha256:be049f3ebec6f861
+          fingerprint: sha256:1454533940e3ad65
       - id: baldr-8
         text:
           en: The giantess Thok refuses, and he stays with Hel.
@@ -1835,7 +1834,7 @@ myths:
         check:
           verdict: supported
           date: 2026-12-24
-          fingerprint: sha256:e2941c030c6b7a69
+          fingerprint: sha256:ddeeb85e63801234
 variants:
   - id: v-king
     of: s1
@@ -1904,7 +1903,7 @@ variants:
           - note: 'The heading of this variant, "A false god", gives Saxo''s verdict as if it were the page''s own (guide, section 5: no judgement; section 7: a variant is attributed). The sentence itself names Saxo. Should the heading be neutral, for example "Odin in Saxo"?'
             by: checker
             date: 2026-12-24
-            status: open
+            status: resolved
   - id: v-humans
     of: world-6
     title:
@@ -1946,11 +1945,15 @@ variants:
               - 72
             quotes:
               - text: the man they called Ask, and the woman Embla. From them all mankind is descended
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:1550382fe7455fd6
         flags:
           - note: 'Two versions may be mixed here (guide, section 7, rule 6). The two sentences before this one give the Poetic Edda''s story, with Odin, Hönir and Lothur. This one comes from the Prose Edda''s story, with Odin and his brothers, which the page gives as a variant ("People from trees"). The passage supports the sentence, but the reader is not told that the source changes. Should the sentence name the Prose Edda or move to the variant?'
             by: checker
             date: 2026-12-24
-            status: open
+            status: resolved
   - id: v-avenger
     of: baldr-9
     title:
@@ -2016,6 +2019,10 @@ flags:
     date: 2026-12-24
     status: open
   - note: 'Sizes (guide, sections 3 and 4.1). Three stories are longer than the target of 3 to 8 sentences: "The search for wisdom" (9), "The mead of poetry" (11) and "The death of Baldr" (9); none is above 160 words. Seven sentences rest on three or four citations, where the guide says to split: s2, s4, s5, world-1, wisdom-5, hall-6 and end-6 (in hall-6 one of them is only for the Polish quote). Is this acceptable, as these are targets?'
+    by: checker
+    date: 2026-12-24
+    status: resolved
+  - note: "Three or more citations on one sentence, where the guide (section 3) says to split: s2 (3), s4 (3), s5 (4), hall-6 (3, one of them only for the Polish quote) and end-6 (3). Every part of these sentences is carried. Is this acceptable, as it is a target? The lengths of the stories, which an earlier flag named, are now within the targets."
     by: checker
     date: 2026-12-24
     status: open
