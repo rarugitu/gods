@@ -536,6 +536,20 @@ Settled with the pages of Odin and Baldr (translator and language checker, 2026-
 | amends | zadośćuczynienie | |
 | shoes for air and sea | buty, w których można biec w powietrzu i po morzu | |
 | feast of Aegir | uczta Aegira, boga morza | |
+| Garm, Sigurd, Eystein, Thiodolf | Garm (Garma), Sigurd (Sigurda), Eystein (Eysteina), Thiodolf (Thiodolfa) | |
+| Sigrdrifa | Sigrdrifa (Sigrdrify) | |
+| Gulltopp | Gulltopp (Gulltoppa) | „na koniu Gulltoppie” |
+| Rig, Karl, Jarl, Thraell | Rig (Riga), Karl (Karla), Jarl (Jarla), Thraell (Thraella) | „ae” for „æ” |
+| Dyggve, Gylfi | Dyggwe (Dyggwego), Gylfi (Gylfiego) | |
+| Proserpine | Prozerpina (Prozerpiny) | |
+| Gleipnir | the same | Not declined: „pęta Gleipnir” |
+| Gnipa cave | jaskinia Gnipa | The name is not declined |
+| Himinbjorg, Himinberg, Eljudnir, Niflhel, Gjoll | the same | Not declined |
+| Vigrid | Wigrid | Not declined: „równina Wigrid” |
+| Modgud, Gullintanni, Ganglati, Ganglot, Heimdall's nine mothers | the same | Nominative only |
+| Starvation, Hel's knife | Głód (Głodu) | |
+| underworld | świat podziemny | |
+| falcon dress | sokola szata | As „falcon guise” |
 
 The rule behind it: *v* becomes *w*, and Old Norse marks are left out. A name that is not declined does not stand right before another name, or before a verb that could seem to belong to it.
 

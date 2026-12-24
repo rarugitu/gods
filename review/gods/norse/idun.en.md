@@ -5,7 +5,7 @@
 This sheet is the record of the check of the **English** text: every statement with the passages it rests on, a link to each scan page, and the checker's verdict. It records no approval: [how a text is approved](#approval).
 
 - **File:** `norse/idun`, [`content/gods/norse/idun.yaml`](../../../content/gods/norse/idun.yaml) · god page · Norse
-- **State:** English: approved by the checks on 2026-12-24 · Polish: not written yet
+- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
 - **Check of this very text:** ✅ a checker read this very text on 2026-12-24
 - **Statements:** 40 (37 sentences, 1 domain, 1 symbol, 1 relative)
 - **Checker's verdicts:** 40 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
@@ -292,7 +292,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 192.
 
-  **Shown on the English page in these words**; where they differ from the stored text they are bold:
+  **Shown on the English page in these words**; where they differ from the stored text they are bold (also shown on the Polish page: see that sheet):
 
   > <strong>\[T\]he</strong> apples are called the medicine to bar old age
 
@@ -785,6 +785,8 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ❔ **Read from the page image**: the scan has no recognised text, so no script can find these words. To be proofread against the image.
 
+  Not shown on the English page; shown on the Polish page (see that sheet).
+
 ✅ **Checker: supported** (2026-12-24).
 
 <sub>[↑ contents](#contents)</sub>
@@ -811,7 +813,7 @@ Every part of the page template is filled, or marked as not known from the sourc
 The image has a record and an approval of its own.
 
 - **Record:** `image:idun-illustration-california`, [`content/images/idun-illustration-california.yaml`](../../../content/images/idun-illustration-california.yaml)
-- **State:** English: approved by the checks on 2026-12-24 · Polish: written, not approved
+- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
 
 <img src="../../../content/images/idun-illustration-california.jpg" alt="Book illustration: a young woman with long, loose hair holds out an apple to three men, one of them seated with a spiked club. Iduna Giving the Magic Apples." width="360">
 

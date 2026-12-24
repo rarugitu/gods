@@ -1,9 +1,10 @@
-# Idun. English draft, 2026-12-24.
+# Idun. Approved by the checks in both languages, 2026-12-25.
 id: idun
 pantheon: norse
 type: god
 name:
   en: Idun
+  pl: Idun
 original:
   text: Iðunn
   lang: non
@@ -43,6 +44,7 @@ symbols:
   - id: apples
     name:
       en: apples
+      pl: jabłka
     cites:
       - source: prose-edda
         work: gylfe
@@ -73,6 +75,7 @@ relatives:
     kind: consort
     name:
       en: Bragi
+      pl: Bragi
     ref: bragi
     cites:
       - source: poetic-edda
@@ -101,6 +104,7 @@ summary:
   - id: s1
     text:
       en: The goddess Idun is the wife of [[bragi|Bragi]], the god of poetry.
+      pl: Bogini Idun jest żoną [[bragi|Bragiego]], boga poezji.
     cites:
       - source: poetic-edda
         work: lokasenna
@@ -126,6 +130,7 @@ summary:
   - id: s2
     text:
       en: In a box she keeps the apples that the gods eat when they grow old, and then they become young again.
+      pl: W szkatułce przechowuje jabłka, które bogowie jedzą, gdy się starzeją, po czym znów stają się młodzi.
     cites:
       - source: prose-edda
         work: gylfe
@@ -146,6 +151,7 @@ summary:
   - id: s3
     text:
       en: With the help of [[loki|Loki]], the giant Thjazi carries her off in the shape of an eagle, and the gods grow grey and old.
+      pl: Olbrzym Thjazi pod postacią orła porywa Idun z pomocą [[loki|Lokiego]], a bogowie siwieją i starzeją się.
     cites:
       - source: prose-edda
         work: brage
@@ -164,6 +170,7 @@ summary:
   - id: s4
     text:
       en: "Loki flies to Thjazi's home in the shape of a falcon, turns Idun into a nut and brings her back."
+      pl: Loki pod postacią sokoła leci do domu Thjaziego, zamienia Idun w orzech i sprowadza ją z powrotem.
     cites:
       - source: prose-edda
         work: brage
@@ -184,6 +191,7 @@ summary:
   - id: s5
     text:
       en: Thjazi follows them, and the gods kill him in [[glossary:asgard|Asgard]], their stronghold.
+      pl: Thjazi rusza za nimi, a bogowie zabijają go w [[glossary:asgard|Asgardzie]], swojej warowni.
     cites:
       - source: prose-edda
         work: brage
@@ -211,10 +219,12 @@ myths:
   - id: keeper
     title:
       en: The apples of the gods
+      pl: Jabłka bogów
     claims:
       - id: keeper-1
         text:
           en: Idun keeps in a box the apples that the gods eat when they grow old.
+          pl: Idun przechowuje w szkatułce jabłka, które bogowie jedzą, gdy się starzeją.
         cites:
           - source: prose-edda
             work: gylfe
@@ -235,6 +245,7 @@ myths:
       - id: keeper-2
         text:
           en: Then they become young again, and so it will be until [[glossary:ragnarok|Ragnarok]], the end of the world.
+          pl: Potem znów stają się młodzi i tak będzie aż do [[glossary:ragnarok|Ragnarok]], końca świata.
         cites:
           - source: prose-edda
             work: gylfe
@@ -259,6 +270,7 @@ myths:
       - id: keeper-3
         text:
           en: The *Prose Edda* says that the apples are called a medicine against old age.
+          pl: "*Edda prozaiczna* mówi, że jabłka te nazywa się lekarstwem na starość."
         cites:
           - source: prose-edda
             work: poetical-diction
@@ -272,6 +284,9 @@ myths:
                 shown:
                   en:
                     text: "[T]he apples are called the medicine to bar old age"
+                  pl:
+                    text: "[J]abłka nazywa się lekarstwem, które nie dopuszcza starości"
+                    ours: true
         check:
           verdict: supported
           date: 2026-12-24
@@ -279,6 +294,7 @@ myths:
       - id: keeper-4
         text:
           en: In this book King Gylfi, who visits the gods in disguise, says that Idun's care of the apples must matter greatly to them.
+          pl: W tej księdze król Gylfi, który w przebraniu odwiedza bogów, mówi, że opieka Idun nad jabłkami musi być dla nich bardzo ważna.
         cites:
           - source: prose-edda
             work: gylfe
@@ -307,6 +323,7 @@ myths:
       - id: keeper-5
         text:
           en: He is told that the gods once ran a great risk.
+          pl: Słyszy w odpowiedzi, że bogowie narazili się kiedyś na wielkie niebezpieczeństwo.
         cites:
           - source: prose-edda
             work: gylfe
@@ -324,10 +341,12 @@ myths:
   - id: eagle
     title:
       en: Loki and the eagle
+      pl: Loki i orzeł
     claims:
       - id: eagle-1
         text:
           en: On a journey, the gods [[odin|Odin]], [[loki|Loki]] and Honir want to cook an ox, but the meat will not get done.
+          pl: Podczas podróży bogowie [[odin|Odyn]], [[loki|Loki]] i Honir chcą przyrządzić wołu, ale mięso nie daje się ugotować.
         cites:
           - source: prose-edda
             work: brage
@@ -346,6 +365,7 @@ myths:
       - id: eagle-2
         text:
           en: An eagle in the oak above them says that this is his doing, and that the meat will be done if he gets his fill.
+          pl: Orzeł, który siedzi nad nimi na dębie, mówi, że to jego sprawka i że mięso się ugotuje, jeśli on sam będzie mógł najeść się do syta.
         cites:
           - source: prose-edda
             work: brage
@@ -363,6 +383,7 @@ myths:
       - id: eagle-3
         text:
           en: They agree, and the eagle takes both thighs and both shoulders of the ox.
+          pl: Bogowie się zgadzają, a orzeł zabiera oba udźce i obie łopatki wołu.
         cites:
           - source: prose-edda
             work: brage
@@ -381,6 +402,7 @@ myths:
       - id: eagle-4
         text:
           en: Loki is angry and strikes the eagle with a pole.
+          pl: Rozgniewany Loki uderza orła drągiem.
         cites:
           - source: prose-edda
             work: brage
@@ -401,6 +423,7 @@ myths:
       - id: eagle-5
         text:
           en: One end of the pole sticks to the eagle and the other to Loki's hands, and the eagle drags him over stones and trees.
+          pl: Jeden koniec drąga przywiera do orła, a drugi do rąk Lokiego, i orzeł wlecze Lokiego po kamieniach i drzewach.
         cites:
           - source: prose-edda
             work: brage
@@ -418,6 +441,7 @@ myths:
       - id: eagle-6
         text:
           en: The eagle lets him go only when he promises to bring Idun and her apples out of Asgard.
+          pl: Orzeł puszcza Lokiego dopiero wtedy, gdy ten obiecuje wyprowadzić z Asgardu Idun razem z jej jabłkami.
         cites:
           - source: prose-edda
             work: brage
@@ -434,10 +458,12 @@ myths:
   - id: theft
     title:
       en: The theft of Idun
+      pl: Porwanie Idun
     claims:
       - id: theft-1
         text:
           en: "Loki lures Idun out of Asgard into a forest: he says that he has found apples there that she will like."
+          pl: Loki zwabia Idun z Asgardu do lasu, mówiąc, że znalazł tam jabłka, które jej się spodobają.
         cites:
           - source: prose-edda
             work: brage
@@ -454,6 +480,7 @@ myths:
       - id: theft-2
         text:
           en: He asks her to bring her own apples too, to compare them.
+          pl: Prosi ją, by zabrała też własne jabłka i porównała je z tamtymi.
         cites:
           - source: prose-edda
             work: brage
@@ -471,6 +498,7 @@ myths:
       - id: theft-3
         text:
           en: Then the giant Thjazi comes in the shape of an eagle, seizes Idun and flies with her to his home, Thrymheim.
+          pl: Następnie przybywa pod postacią orła olbrzym Thjazi, chwyta Idun i leci z nią do swojego domu, Thrymheimu.
         cites:
           - source: prose-edda
             work: brage
@@ -487,6 +515,7 @@ myths:
       - id: theft-4
         text:
           en: When Idun is gone, the gods grow grey and old.
+          pl: Pod nieobecność Idun bogowie siwieją i starzeją się.
         cites:
           - source: prose-edda
             work: brage
@@ -503,6 +532,7 @@ myths:
       - id: theft-5
         text:
           en: They hold a council and find that she was last seen leaving Asgard with Loki.
+          pl: Zbierają się na naradę i ustalają, że ostatni raz widziano Idun, gdy wychodziła z Asgardu z Lokim.
         cites:
           - source: prose-edda
             work: brage
@@ -519,6 +549,7 @@ myths:
       - id: theft-6
         text:
           en: They threaten Loki with death or torture, and he takes fright.
+          pl: Grożą Lokiemu śmiercią lub torturami, a on wpada w strach.
         cites:
           - source: prose-edda
             work: brage
@@ -539,6 +570,7 @@ myths:
       - id: theft-7
         text:
           en: He promises to look for Idun if the goddess [[freyja|Freyja]] lends him her falcon dress.
+          pl: Obiecuje poszukać Idun, jeśli bogini [[freyja|Freja]] pożyczy mu swoją sokolą szatę.
         cites:
           - source: prose-edda
             work: brage
@@ -571,10 +603,12 @@ myths:
   - id: flight
     title:
       en: The falcon and the nut
+      pl: Sokół i orzech
     claims:
       - id: flight-1
         text:
           en: Loki flies north to Jotunheim, the land of the giants, and finds Idun alone, for Thjazi has rowed out to sea.
+          pl: Loki leci na północ do Jotunheimu, krainy olbrzymów, i zastaje Idun samą, bo Thjazi wypłynął łodzią na morze.
         cites:
           - source: prose-edda
             work: brage
@@ -599,6 +633,7 @@ myths:
       - id: flight-2
         text:
           en: He turns her into a nut, takes her in his claws and flies away as fast as he can.
+          pl: Zamienia ją w orzech, chwyta w szpony i odlatuje tak szybko, jak tylko może.
         cites:
           - source: prose-edda
             work: brage
@@ -615,6 +650,7 @@ myths:
       - id: flight-3
         text:
           en: When Thjazi comes home and misses Idun, he takes the shape of an eagle again and flies after Loki.
+          pl: Gdy Thjazi wraca do domu i nie zastaje Idun, znów przybiera postać orła i leci za Lokim.
         cites:
           - source: prose-edda
             work: brage
@@ -635,6 +671,7 @@ myths:
       - id: flight-4
         text:
           en: The gods see the falcon and the eagle coming, and they carry wood shavings to the wall of Asgard.
+          pl: Bogowie widzą, że nadlatują sokół i orzeł, i przynoszą wióry pod mur Asgardu.
         cites:
           - source: prose-edda
             work: brage
@@ -651,6 +688,7 @@ myths:
       - id: flight-5
         text:
           en: The falcon drops down inside the wall, and the gods set fire to the shavings.
+          pl: Sokół opada na ziemię po wewnętrznej stronie muru, a bogowie podpalają wióry.
         cites:
           - source: prose-edda
             work: brage
@@ -667,6 +705,7 @@ myths:
       - id: flight-6
         text:
           en: The eagle cannot stop, his feathers catch fire, and the gods kill Thjazi inside the gates.
+          pl: Orzeł nie może się zatrzymać, jego pióra zajmują się ogniem, a bogowie zabijają Thjaziego w obrębie bram Asgardu.
         cites:
           - source: prose-edda
             work: brage
@@ -684,6 +723,7 @@ myths:
       - id: flight-8
         text:
           en: Thjazi's daughter, [[skadi|Skadi]], then goes to Asgard to avenge him.
+          pl: Następnie córka Thjaziego, [[skadi|Skadi]], udaje się do Asgardu, by pomścić ojca.
         cites:
           - source: prose-edda
             work: brage
@@ -706,6 +746,7 @@ myths:
       - id: flight-7
         text:
           en: In the *Poetic Edda*, [[thor|Thor]] boasts that he killed Thjazi.
+          pl: W *Eddzie poetyckiej* [[thor|Thor]] przechwala się, że zabił Thjaziego.
         cites:
           - source: poetic-edda
             work: harbarthsljoth
@@ -722,10 +763,12 @@ myths:
   - id: quarrel
     title:
       en: Idun at Aegir's feast
+      pl: Idun na uczcie u Aegira
     claims:
       - id: quarrel-1
         text:
           en: Idun and Bragi are among the guests at the feast of the sea god Aegir, where Loki insults the gods.
+          pl: Idun i Bragi są wśród gości na uczcie Aegira, boga morza, na której Loki obraża bogów.
         cites:
           - source: poetic-edda
             work: lokasenna
@@ -755,6 +798,7 @@ myths:
       - id: quarrel-2
         text:
           en: When Bragi threatens Loki, Idun asks him not to speak words of spite to Loki in Aegir's hall.
+          pl: Gdy Bragi grozi Lokiemu, Idun prosi męża, by we dworze Aegira nie mówił do Lokiego złośliwych słów.
         cites:
           - source: poetic-edda
             work: lokasenna
@@ -779,6 +823,7 @@ myths:
       - id: quarrel-3
         text:
           en: Loki insults her too, and says that she has put her arms around her brother's slayer.
+          pl: Loki obraża także Idun i mówi, że objęła ramionami zabójcę swojego brata.
         cites:
           - source: poetic-edda
             work: lokasenna
@@ -799,6 +844,7 @@ myths:
       - id: quarrel-4
         text:
           en: Bellows, the translator of the *Poetic Edda*, notes that nobody knows who this brother was, or who killed him.
+          pl: Bellows, tłumacz *Eddy poetyckiej*, odnotowuje, że nikt nie wie, kim był ten brat ani kto go zabił.
         cites:
           - source: edition-notes
             work: poetic-edda
@@ -815,6 +861,7 @@ myths:
       - id: quarrel-5
         text:
           en: Idun answers that she speaks no spiteful words to Loki.
+          pl: Idun odpowiada, że nie mówi do Lokiego złośliwych słów.
         cites:
           - source: poetic-edda
             work: lokasenna
@@ -832,6 +879,7 @@ myths:
       - id: quarrel-6
         text:
           en: "She says that she is calming Bragi, who is hot with beer, because she does not want the two to fight."
+          pl: Mówi, że uspokaja Bragiego, rozgrzanego piwem, bo nie chce, by ci dwaj ze sobą walczyli.
         cites:
           - source: poetic-edda
             work: lokasenna
@@ -856,18 +904,36 @@ myths:
             quotes:
               - text: uspakajam Braga, podpiłego, nie chcąc waszéj zatargi.
                 fromImage: true
+                shown:
+                  pl:
+                    text: "[U]spakajam Bragiego, podpiłego, nie chcąc waszej zatargi."
         check:
           verdict: supported
           date: 2026-12-24
           fingerprint: sha256:3625e03e93767d74
 notKnown:
   - variants
+flags:
+  - note: "The quote of quarrel-6: Lelewel prints „Braga”, from his form „Brag”. Shown as „Bragiego”, or as printed? Recommended: „Bragiego”; the modern form of a god’s own name takes no mark (guide, 10.3), as with „Baldura” for „Baldera”. The check warns of the changed name; the page image was compared."
+    by: checker
+    lang: pl
+    date: 2026-12-25
+    status: resolved
+    answer: "„Bragiego”, as recommended (standing rule of the owner, 2026-12-24)."
 checked:
   en:
     date: 2026-12-24
     fingerprint: sha256:3a9c6228cb53b3bf2f86884f40899fce922b03ed8379e638f76ac5fcc4443290
+  pl:
+    date: 2026-12-24
+    fingerprint: sha256:046d1d851263ece3372ed1832623f2ac59141ddae26b07e90e47d68cbe9b0f6c
+    of: sha256:e57049bbf24f1101b82182312f4eaf1bbb5edd39c9576ee6cc8317938675d456
 approvals:
   en:
     by: checks
     date: 2026-12-24
     fingerprint: sha256:3a9c6228cb53b3bf2f86884f40899fce922b03ed8379e638f76ac5fcc4443290
+  pl:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:046d1d851263ece3372ed1832623f2ac59141ddae26b07e90e47d68cbe9b0f6c

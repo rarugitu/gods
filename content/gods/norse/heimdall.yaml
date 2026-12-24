@@ -1,9 +1,10 @@
-# Heimdall. English draft, 2026-12-24.
+# Heimdall. Approved by the checks in both languages, 2026-12-25.
 id: heimdall
 pantheon: norse
 type: god
 name:
   en: Heimdall
+  pl: Heimdall
 original:
   text: Heimdallr
   lang: non
@@ -40,6 +41,7 @@ symbols:
   - id: symbol-gjallarhorn
     name:
       en: Gjallarhorn
+      pl: Gjallarhorn
     ref: glossary:gjallarhorn
     cites:
       - source: poetic-edda
@@ -64,6 +66,7 @@ symbols:
   - id: gulltopp
     name:
       en: the horse Gulltopp
+      pl: koń Gulltopp
     cites:
       - source: prose-edda
         work: gylfe
@@ -80,6 +83,7 @@ symbols:
   - id: golden-teeth
     name:
       en: golden teeth
+      pl: złote zęby
     cites:
       - source: prose-edda
         work: gylfe
@@ -98,6 +102,7 @@ relatives:
     kind: parent
     name:
       en: nine mothers, all sisters
+      pl: dziewięć matek, które są siostrami
     cites:
       - source: prose-edda
         work: gylfe
@@ -115,6 +120,7 @@ relatives:
     kind: parent
     name:
       en: Odin
+      pl: Odyn
     ref: odin
     cites:
       - source: edition-notes
@@ -144,6 +150,7 @@ summary:
   - id: s1
     text:
       en: Heimdall is the watchman of the gods.
+      pl: Heimdall jest strażnikiem bogów.
     cites:
       - source: poetic-edda
         work: lokasenna
@@ -167,6 +174,7 @@ summary:
   - id: s2
     text:
       en: At the end of heaven he guards [[glossary:bifrost|Bifrost]], the rainbow bridge, against the giants.
+      pl: Na krańcu nieba strzeże tęczowego mostu [[glossary:bifrost|Bifrost]] przed olbrzymami.
     cites:
       - source: prose-edda
         work: gylfe
@@ -190,6 +198,7 @@ summary:
   - id: s3
     text:
       en: He has nine mothers, who are all sisters.
+      pl: Ma dziewięć matek, a wszystkie są siostrami.
     cites:
       - source: prose-edda
         work: gylfe
@@ -206,6 +215,7 @@ summary:
   - id: s4
     text:
       en: At [[glossary:ragnarok|Ragnarok]], the end of the world, he wakes all the gods with his horn, [[glossary:gjallarhorn|Gjallarhorn]].
+      pl: W czasie [[glossary:ragnarok|Ragnarok]], końca świata, budzi wszystkich bogów dźwiękiem swojego rogu [[glossary:gjallarhorn|Gjallarhorn]].
     cites:
       - source: prose-edda
         work: gylfe
@@ -228,6 +238,7 @@ summary:
   - id: s5
     text:
       en: In the last battle he fights the god [[loki|Loki]], and the two kill each other.
+      pl: W ostatniej bitwie Heimdall walczy z bogiem [[loki|Lokim]] i obaj zabijają się nawzajem.
     cites:
       - source: prose-edda
         work: gylfe
@@ -244,10 +255,12 @@ myths:
   - id: watchman
     title:
       en: The watchman of the gods
+      pl: Strażnik bogów
     claims:
       - id: watch-1
         text:
           en: Heimdall's home, Himinbjorg, stands at the end of heaven, where the bridge Bifrost meets it.
+          pl: Siedziba Heimdalla, Himinbjorg, stoi na krańcu nieba, tam gdzie z niebem łączy się most Bifrost.
         cites:
           - source: poetic-edda
             work: grimnismol
@@ -271,6 +284,7 @@ myths:
       - id: watch-2
         text:
           en: There, in his well-built house, he gladly drinks good mead.
+          pl: Tam, w swoim dobrze zbudowanym domu, Heimdall chętnie pije dobry miód pitny.
         cites:
           - source: poetic-edda
             work: grimnismol
@@ -287,6 +301,7 @@ myths:
       - id: watch-3
         text:
           en: He needs less sleep than a bird.
+          pl: Potrzebuje mniej snu niż ptak.
         cites:
           - source: prose-edda
             work: gylfe
@@ -306,6 +321,9 @@ myths:
             quotes:
               - text: Mniéj śpi od ptaka; równie jak w dzień tak i w nocy na wszystkie strony o sto mil widzi
                 fromImage: true
+                shown:
+                  pl:
+                    text: Mniej śpi od ptaka; równie jak w dzień tak i w nocy na wszystkie strony o sto mil widzi
         check:
           verdict: supported
           date: 2026-12-24
@@ -313,6 +331,7 @@ myths:
       - id: watch-4
         text:
           en: He sees for a hundred miles around him, by night as well as by day.
+          pl: Widzi na sto mil wokół siebie, w nocy tak samo jak w dzień.
         cites:
           - source: prose-edda
             work: gylfe
@@ -329,6 +348,7 @@ myths:
       - id: watch-5
         text:
           en: He hears the grass grow, and the wool on the backs of the sheep.
+          pl: Słyszy, jak rośnie trawa i wełna na grzbietach owiec.
         cites:
           - source: prose-edda
             work: gylfe
@@ -345,6 +365,7 @@ myths:
       - id: watch-6
         text:
           en: His teeth are of gold, and so he is also called Gullintanni.
+          pl: Ma zęby ze złota, dlatego nazywa się go także Gullintanni.
         cites:
           - source: prose-edda
             work: gylfe
@@ -361,6 +382,7 @@ myths:
       - id: watch-7
         text:
           en: He rides his horse, Gulltopp, to the funeral of [[baldr|Baldr]].
+          pl: Na pogrzeb [[baldr|Baldura]] Heimdall przyjeżdża na swoim koniu Gulltoppie.
         cites:
           - source: prose-edda
             work: gylfe
@@ -377,10 +399,12 @@ myths:
   - id: birth
     title:
       en: The nine mothers
+      pl: Dziewięć matek
     claims:
       - id: birth-1
         text:
           en: In the *Prose Edda*, Heimdall is born of nine maidens, who are all sisters.
+          pl: W *Eddzie prozaicznej* Heimdalla rodzi dziewięć panien, a wszystkie są siostrami.
         cites:
           - source: prose-edda
             work: gylfe
@@ -397,6 +421,7 @@ myths:
       - id: birth-2
         text:
           en: The *Poetic Edda* tells of one of the race of the gods, great in might, whom nine giant women bore at the world's edge.
+          pl: "*Edda poetycka* opowiada o kimś z rodu bogów, kto ma wielką moc i kogo na skraju świata urodziło dziewięć olbrzymek."
         cites:
           - source: poetic-edda
             work: hyndluljoth
@@ -412,6 +437,7 @@ myths:
       - id: birth-3
         text:
           en: It names them Gjolp, Greip, Eistla, Eyrgjafa, Ulfrun, Angeyja, Imth, Atla and Jarnsaxa.
+          pl: "Podaje ich imiona: Gjolp, Greip, Eistla, Eyrgjafa, Ulfrun, Angeyja, Imth, Atla i Jarnsaxa."
         cites:
           - source: poetic-edda
             work: hyndluljoth
@@ -427,6 +453,7 @@ myths:
       - id: birth-4
         text:
           en: "The poem does not name their son; Bellows, the translator of the *Poetic Edda*, explains that he is Heimdall."
+          pl: Pieśń nie podaje imienia ich syna; Bellows, tłumacz *Eddy poetyckiej*, wyjaśnia, że jest nim Heimdall.
         cites:
           - source: poetic-edda
             work: hyndluljoth
@@ -460,6 +487,7 @@ myths:
       - id: birth-5
         text:
           en: Bellows also calls Heimdall a son of [[odin|Odin]], and so does the German edition of the *Prose Edda*.
+          pl: Bellows nazywa też Heimdalla synem [[odin|Odyna]], podobnie jak niemieckie wydanie *Eddy prozaicznej*.
         cites:
           - source: edition-notes
             work: poetic-edda
@@ -486,10 +514,12 @@ myths:
   - id: hammer
     title:
       en: The plan for Thor's hammer
+      pl: Plan odzyskania młota Thora
     claims:
       - id: hammer-1
         text:
           en: The giant Thrym keeps the hammer of [[thor|Thor]], and the gods hold council on how to win it.
+          pl: Olbrzym Thrym trzyma u siebie młot [[thor|Thora]], a bogowie naradzają się, jak go zdobyć.
         cites:
           - source: poetic-edda
             work: thrymskvitha
@@ -515,6 +545,7 @@ myths:
       - id: hammer-2
         text:
           en: Heimdall advises them to dress Thor as a bride.
+          pl: Heimdall radzi przebrać Thora za pannę młodą.
         cites:
           - source: poetic-edda
             work: thrymskvitha
@@ -539,6 +570,7 @@ myths:
       - id: hammer-2b
         text:
           en: "Thor is dressed in this way, and he wins his hammer back."
+          pl: Tak przebrany Thor odzyskuje swój młot.
         cites:
           - source: poetic-edda
             work: thrymskvitha
@@ -562,6 +594,7 @@ myths:
       - id: hammer-3
         text:
           en: "The poem calls Heimdall the whitest of the gods and says that he knows the future well."
+          pl: Pieśń nazywa Heimdalla najbielszym z bogów i mówi, że dobrze zna on przyszłość.
         cites:
           - source: poetic-edda
             work: thrymskvitha
@@ -577,6 +610,7 @@ myths:
       - id: hammer-4
         text:
           en: To Bellows, the words "whitest of the gods" suggest that he is the god of light as well as the watchman.
+          pl: Zdaniem Bellowsa słowa „najbielszy z bogów” sugerują, że Heimdall jest nie tylko strażnikiem, lecz także bogiem światła.
         cites:
           - source: edition-notes
             work: poetic-edda
@@ -592,10 +626,12 @@ myths:
   - id: enemies
     title:
       en: Heimdall and Loki
+      pl: Heimdall i Loki
     claims:
       - id: enemies-1
         text:
           en: The German edition of the *Prose Edda* names Loki as the stubborn enemy of Heimdall.
+          pl: Niemieckie wydanie *Eddy prozaicznej* nazywa Lokiego nieustępliwym wrogiem Heimdalla.
         cites:
           - source: juengere-edda
             work: skaldskaparmal
@@ -614,6 +650,7 @@ myths:
       - id: enemies-2
         text:
           en: In the same book, the two contend in the shape of seals for [[glossary:brisingamen|Brisingamen]], the necklace of [[freyja|Freyja]].
+          pl: W tej samej księdze obaj pod postacią fok walczą o [[glossary:brisingamen|Brisingamen]], naszyjnik [[freyja|Frei]].
         cites:
           - source: prose-edda
             work: gylfe
@@ -638,6 +675,7 @@ myths:
       - id: enemies-4
         text:
           en: "When Loki insults the gods in the hall of the sea god Aegir, Heimdall calls him drunk and asks why he does not stop."
+          pl: Gdy Loki obraża bogów we dworze Aegira, boga morza, Heimdall mówi mu, że jest pijany, i pyta, dlaczego nie przestaje.
         cites:
           - source: poetic-edda
             work: lokasenna
@@ -668,6 +706,7 @@ myths:
       - id: enemies-5
         text:
           en: "Loki answers that an evil fate was fixed for Heimdall long ago: he must always stand on watch with a stiff back."
+          pl: Loki odpowiada, że dawno temu przeznaczono Heimdallowi zły los i że musi on zawsze stać na straży ze sztywnymi plecami.
         cites:
           - source: poetic-edda
             work: lokasenna
@@ -683,10 +722,12 @@ myths:
   - id: horn
     title:
       en: The horn and the last battle
+      pl: Róg i ostatnia bitwa
     claims:
       - id: horn-1
         text:
           en: The sound of Heimdall's horn can be heard in all the worlds.
+          pl: Dźwięk rogu Heimdalla słychać we wszystkich światach.
         cites:
           - source: prose-edda
             work: gylfe
@@ -703,6 +744,7 @@ myths:
       - id: horn-2
         text:
           en: In the *Poetic Edda*, a wise-woman tells Odin that the horn is hidden under the high, holy tree.
+          pl: W *Eddzie poetyckiej* wieszczka mówi Odynowi, że róg jest ukryty pod wysokim, świętym drzewem.
         cites:
           - source: poetic-edda
             work: voluspo
@@ -725,6 +767,7 @@ myths:
       - id: horn-3
         text:
           en: Bellows explains that this tree is [[glossary:yggdrasil|Yggdrasil]], and that the horn lies there until the last battle.
+          pl: Bellows wyjaśnia, że tym drzewem jest [[glossary:yggdrasil|Yggdrasil]] i że róg leży tam aż do ostatniej bitwy.
         cites:
           - source: edition-notes
             work: poetic-edda
@@ -740,6 +783,7 @@ myths:
       - id: horn-4
         text:
           en: At Ragnarok, when the enemies of the gods come to the plain Vigrid, Heimdall stands up and blows it with all his might.
+          pl: W czasie Ragnarok, gdy wrogowie bogów przybywają na równinę Wigrid, Heimdall wstaje i z całych sił dmie w róg.
         cites:
           - source: poetic-edda
             work: voluspo
@@ -776,6 +820,9 @@ myths:
             quotes:
               - text: Najgłośniéjszym rogiem (Giallarhorn) trąbi wysoko w powietrze Heimdall
                 fromImage: true
+                shown:
+                  pl:
+                    text: Najgłośniejszym rogiem (Gjallarhorn) trąbi wysoko w powietrze Heimdall
         check:
           verdict: supported
           date: 2026-12-24
@@ -783,6 +830,7 @@ myths:
       - id: horn-5
         text:
           en: He wakes all the gods, and they hold council.
+          pl: Budzi wszystkich bogów, a oni zbierają się na naradę.
         cites:
           - source: prose-edda
             work: gylfe
@@ -798,6 +846,7 @@ myths:
       - id: horn-6
         text:
           en: In the battle Heimdall fights Loki, and they kill each other.
+          pl: W bitwie Heimdall walczy z Lokim i obaj zabijają się nawzajem.
         cites:
           - source: prose-edda
             work: gylfe
@@ -813,10 +862,12 @@ myths:
   - id: rig
     title:
       en: Rig and the three houses
+      pl: Rig i trzy domy
     claims:
       - id: rig-1
         text:
           en: "A poem of the *Poetic Edda* tells of Rig, a wise and mighty god who goes striding along green ways."
+          pl: Jedna z pieśni *Eddy poetyckiej* opowiada o Rigu, mądrym i potężnym bogu, który kroczy zielonymi drogami.
         cites:
           - source: poetic-edda
             work: rigsthula
@@ -832,6 +883,7 @@ myths:
       - id: rig-2
         text:
           en: Only the prose before the poem says that he is Heimdall.
+          pl: Tylko tekst prozą poprzedzający pieśń mówi, że Rig to Heimdall.
         cites:
           - source: poetic-edda
             work: rigsthula
@@ -854,6 +906,7 @@ myths:
       - id: rig-3
         text:
           en: Rig visits three houses, one after another, and stays three nights in each.
+          pl: Rig odwiedza trzy domy, jeden po drugim, i w każdym zostaje na trzy noce.
         cites:
           - source: poetic-edda
             work: rigsthula
@@ -894,6 +947,7 @@ myths:
       - id: rig-4
         text:
           en: "Nine months after each visit a son is born in the house: first Thræll, then Karl, then Jarl."
+          pl: "W każdym domu dziewięć miesięcy po tych odwiedzinach rodzi się syn: najpierw Thraell, następnie Karl, a potem Jarl."
         cites:
           - source: poetic-edda
             work: rigsthula
@@ -927,6 +981,7 @@ myths:
       - id: rig-5
         text:
           en: From Thræll comes the race of slaves, and from Karl the race of free farmers.
+          pl: Od Thraella pochodzi ród niewolników, a od Karla ród wolnych rolników.
         cites:
           - source: poetic-edda
             work: rigsthula
@@ -955,6 +1010,7 @@ myths:
       - id: rig-6
         text:
           en: Jarl grows up with bows, horses, hounds and swords.
+          pl: Jarl dorasta wśród łuków, koni, psów i mieczy.
         cites:
           - source: poetic-edda
             work: rigsthula
@@ -970,6 +1026,7 @@ myths:
       - id: rig-7
         text:
           en: Rig teaches Jarl [[glossary:runes|runes]] and claims him as his son.
+          pl: Rig uczy Jarla [[glossary:runes|run]] i uznaje go za swojego syna.
         cites:
           - source: poetic-edda
             work: rigsthula
@@ -986,6 +1043,7 @@ myths:
       - id: rig-8
         text:
           en: Bellows thinks it probable that Rig is Odin, and not Heimdall.
+          pl: Bellows uważa za prawdopodobne, że Rig to Odyn, a nie Heimdall.
         cites:
           - source: edition-notes
             work: poetic-edda
@@ -1003,10 +1061,12 @@ variants:
     of: horn-6
     title:
       en: Another death
+      pl: Inna śmierć
     claims:
       - id: v-death-1
         text:
           en: The German edition of the *Prose Edda* also reports a tale in which Heimdall is killed with a man's head.
+          pl: Niemieckie wydanie *Eddy prozaicznej* przytacza też opowieść, w której Heimdall zostaje zabity ludzką głową.
         cites:
           - source: juengere-edda
             work: skaldskaparmal
@@ -1029,6 +1089,7 @@ variants:
       - id: v-death-2
         text:
           en: 'It says that since then a head has been called "Heimdall''s fate".'
+          pl: Mówi, że od tamtej pory głowę nazywa się „losem Heimdalla”.
         cites:
           - source: juengere-edda
             work: skaldskaparmal
@@ -1046,10 +1107,12 @@ variants:
     of: watch-1
     title:
       en: Himinbjorg on earth
+      pl: Himinbjorg na ziemi
     claims:
       - id: v-domain-1
         text:
           en: In the *Heimskringla*, a chronicle of kings, Odin, a chief from Asia, settles at Sigtun and gives Heimdall the domain of Himinberg.
+          pl: W *Heimskringli*, kronice królów, Odyn, wódz z Azji, osiedla się w Sigtunie i daje Heimdallowi posiadłość Himinberg.
         cites:
           - source: heimskringla
             work: ynglinga-saga
@@ -1073,12 +1136,27 @@ variants:
           verdict: supported
           date: 2026-12-24
           fingerprint: sha256:788a1fcbd2f6d16f
+flags:
+  - note: "Names new with this page. Recommended: Gulltopp (Gulltoppa), Rig (Riga), Karl (Karla), Jarl (Jarla), Thraell (Thraella), with „ae” for „æ”; Himinbjorg, Himinberg and Wigrid not declined; Gullintanni and the nine mothers stand only in the nominative."
+    by: checker
+    lang: pl
+    date: 2026-12-25
+    status: resolved
+    answer: "As recommended (standing rule of the owner, 2026-12-24)."
 checked:
   en:
     date: 2026-12-24
     fingerprint: sha256:a86283a05ee7a00943a8af5a254a355cde73a6333391610a94d5d78104748b9f
+  pl:
+    date: 2026-12-24
+    fingerprint: sha256:2d6f64727bf54a5a6ba480bba0af6604a288478fdd4193a56514d6d7b1162e65
+    of: sha256:226a2f7867c9b13b5cbea6aefc575767986eac49a2c65ecbcffeb5ec2c3a9dfb
 approvals:
   en:
     by: checks
     date: 2026-12-24
     fingerprint: sha256:a86283a05ee7a00943a8af5a254a355cde73a6333391610a94d5d78104748b9f
+  pl:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:2d6f64727bf54a5a6ba480bba0af6604a288478fdd4193a56514d6d7b1162e65

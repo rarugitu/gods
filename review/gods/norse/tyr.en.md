@@ -5,7 +5,7 @@
 This sheet is the record of the check of the **English** text: every statement with the passages it rests on, a link to each scan page, and the checker's verdict. It records no approval: [how a text is approved](#approval).
 
 - **File:** `norse/tyr`, [`content/gods/norse/tyr.yaml`](../../../content/gods/norse/tyr.yaml) · god page · Norse
-- **State:** English: approved by the checks on 2026-12-24 · Polish: not written yet
+- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
 - **Check of this very text:** ✅ a checker read this very text on 2026-12-24
 - **Statements:** 47 (41 sentences, 2 domains, 1 symbol, 3 relatives)
 - **Checker's verdicts:** 47 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
@@ -529,6 +529,8 @@ Belongs to the variant [`v-odin`](#var-v-odin), not to the main version.
 
   ❔ **Read from the page image**: the scan has no recognised text, so no script can find these words. To be proofread against the image.
 
+  Not shown on the English page; shown on the Polish page (see that sheet).
+
 ✅ **Checker: supported** (2026-12-24).
 
 #### <a id="st-wolf-8"></a>`wolf-8`
@@ -920,6 +922,8 @@ Belongs to the variant [`v-odin`](#var-v-odin), not to the main version.
 
   ❔ **Read from the page image**: the scan has no recognised text, so no script can find these words. To be proofread against the image.
 
+  Not shown on the English page; shown on the Polish page (see that sheet).
+
 ✅ **Checker: supported** (2026-12-24).
 
 #### <a id="st-quarrel-6"></a>`quarrel-6`
@@ -1052,7 +1056,7 @@ Every part of the page template is filled, or marked as not known from the sourc
 The image has a record and an approval of its own.
 
 - **Record:** `image:tyr-illustration-california`, [`content/images/tyr-illustration-california.yaml`](../../../content/images/tyr-illustration-california.yaml)
-- **State:** English: approved by the checks on 2026-12-24 · Polish: written, not approved
+- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
 
 <img src="../../../content/images/tyr-illustration-california.jpg" alt="Book illustration: a man in a short tunic holds up meat for a huge wolf on its hind legs; a crowned, bearded man watches. Tyr Feeding Fenrir." width="360">
 

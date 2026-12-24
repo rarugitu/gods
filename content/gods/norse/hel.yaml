@@ -1,9 +1,10 @@
-# Hel. English draft, 2026-12-24.
+# Hel. Approved by the checks in both languages, 2026-12-25.
 id: hel
 pantheon: norse
 type: god
 name:
   en: Hel
+  pl: Hel
 original:
   text: Hel
   lang: non
@@ -54,6 +55,7 @@ relatives:
     kind: parent
     name:
       en: Loki
+      pl: Loki
     ref: loki
     cites:
       - source: prose-edda
@@ -72,6 +74,7 @@ relatives:
     kind: parent
     name:
       en: Angrboda
+      pl: Angrboda
     cites:
       - source: prose-edda
         work: gylfe
@@ -88,6 +91,7 @@ relatives:
     kind: sibling
     name:
       en: Fenrir
+      pl: Fenrir
     ref: glossary:fenrir
     cites:
       - source: prose-edda
@@ -105,6 +109,7 @@ relatives:
     kind: sibling
     name:
       en: Midgard serpent
+      pl: wąż Midgardu
     ref: glossary:midgard-serpent
     cites:
       - source: prose-edda
@@ -123,6 +128,7 @@ summary:
   - id: s1
     text:
       en: Hel is the goddess of the dead.
+      pl: Hel jest boginią zmarłych.
     cites:
       - source: prose-edda
         work: gylfe
@@ -146,6 +152,7 @@ summary:
   - id: s2
     text:
       en: She is a daughter of [[loki|Loki]] and the giantess Angrboda.
+      pl: Jest córką [[loki|Lokiego]] i olbrzymki Angrbody.
     cites:
       - source: prose-edda
         work: gylfe
@@ -169,6 +176,7 @@ summary:
   - id: s3
     text:
       en: "[[odin|Odin]] casts her into Niflheim, where she gives homes to those who die of sickness or old age."
+      pl: "[[odin|Odyn]] strąca ją do Niflheimu, gdzie daje ona dom tym, co umierają z choroby lub ze starości."
     cites:
       - source: prose-edda
         work: gylfe
@@ -193,6 +201,7 @@ summary:
   - id: s4
     text:
       en: "The underworld is called Hel too, as Neckel, the translator of the German edition of the *Prose Edda*, explains."
+      pl: Jak wyjaśnia Neckel, tłumacz niemieckiego wydania *Eddy prozaicznej*, nazwę Hel nosi także świat podziemny.
     cites:
       - source: edition-notes
         work: juengere-edda
@@ -215,6 +224,7 @@ summary:
   - id: s5
     text:
       en: "The goddess will let the dead god [[baldr|Baldr]] go if all things weep for him; one giantess refuses, and he must stay."
+      pl: Bogini wypuści zmarłego boga [[baldr|Baldura]], jeśli wszystko po nim zapłacze; jedna olbrzymka odmawia i Baldur musi pozostać.
     cites:
       - source: prose-edda
         work: gylfe
@@ -253,10 +263,12 @@ myths:
   - id: origin
     title:
       en: Loki's daughter
+      pl: Córka Lokiego
     claims:
       - id: origin-1
         text:
           en: Hel is the third child of Loki and Angrboda, after the wolf [[glossary:fenrir|Fenrir]] and the [[glossary:midgard-serpent|Midgard serpent]].
+          pl: Hel jest trzecim dzieckiem Lokiego i Angrbody, po wilku [[glossary:fenrir|Fenrirze]] i [[glossary:midgard-serpent|wężu Midgardu]].
         cites:
           - source: prose-edda
             work: gylfe
@@ -273,6 +285,7 @@ myths:
       - id: origin-2
         text:
           en: The gods know prophecies that great misfortune will come to them from these three.
+          pl: Bogowie znają przepowiednie, według których ta trójka sprowadzi na nich wielkie nieszczęście.
         cites:
           - source: prose-edda
             work: gylfe
@@ -289,6 +302,7 @@ myths:
       - id: origin-3
         text:
           en: Odin has the children brought to him.
+          pl: Odyn każe przyprowadzić do siebie dzieci Lokiego.
         cites:
           - source: prose-edda
             work: gylfe
@@ -311,6 +325,7 @@ myths:
       - id: origin-4
         text:
           en: He casts Hel into Niflheim, a world that is older than the earth.
+          pl: Odyn strąca Hel do Niflheimu, świata starszego niż ziemia.
         cites:
           - source: prose-edda
             work: gylfe
@@ -334,6 +349,7 @@ myths:
       - id: origin-5
         text:
           en: He gives her power over nine worlds.
+          pl: Daje jej władzę nad dziewięcioma światami.
         cites:
           - source: prose-edda
             work: gylfe
@@ -350,6 +366,7 @@ myths:
       - id: origin-6
         text:
           en: She is to give homes to all who are sent to her, those who die of sickness or old age.
+          pl: Hel ma dać dom wszystkim, którzy są do niej posyłani, czyli tym, co umierają z choroby lub ze starości.
         cites:
           - source: prose-edda
             work: gylfe
@@ -366,10 +383,12 @@ myths:
   - id: hall
     title:
       en: Her hall and her looks
+      pl: Dwór i wygląd bogini
     claims:
       - id: hall-1
         text:
           en: In Niflheim Hel has a great dwelling with huge gates.
+          pl: W Niflheimie Hel ma wielką siedzibę z ogromnymi bramami.
         cites:
           - source: prose-edda
             work: gylfe
@@ -386,6 +405,7 @@ myths:
       - id: hall-2
         text:
           en: Her hall is called Eljudnir, and her knife is called Starvation.
+          pl: Jej dwór nazywa się Eljudnir, a jej nóż nosi nazwę Głód.
         cites:
           - source: prose-edda
             work: gylfe
@@ -402,6 +422,7 @@ myths:
       - id: hall-3
         text:
           en: Her servants, a man and a maid, are Ganglati and Ganglot.
+          pl: Sługa Hel ma na imię Ganglati, a służąca Ganglot.
         cites:
           - source: prose-edda
             work: gylfe
@@ -418,6 +439,7 @@ myths:
       - id: hall-4
         text:
           en: Anderson, the translator of the *Prose Edda*, explains that both names mean sloth.
+          pl: Anderson, tłumacz *Eddy prozaicznej*, wyjaśnia, że oba te imiona oznaczają lenistwo.
         cites:
           - source: edition-notes
             work: prose-edda
@@ -434,6 +456,7 @@ myths:
       - id: hall-5
         text:
           en: One half of Hel is blue and the other half has the colour of flesh, so she is easy to recognise.
+          pl: Bogini jest w połowie niebieska, a w połowie ma kolor ludzkiego ciała, dlatego łatwo ją rozpoznać.
         cites:
           - source: prose-edda
             work: gylfe
@@ -454,6 +477,9 @@ myths:
             quotes:
               - text: Ciało jéj w połowie granatowego, w połowie ludzkiego koloru, wejrzenie przerażające.
                 fromImage: true
+                shown:
+                  pl:
+                    text: Ciało jej w połowie granatowego, w połowie ludzkiego koloru, wejrzenie przerażające.
         check:
           verdict: supported
           date: 2026-12-24
@@ -461,6 +487,7 @@ myths:
       - id: hall-6
         text:
           en: She has a grim look.
+          pl: Wygląda posępnie.
         cites:
           - source: prose-edda
             work: gylfe
@@ -477,10 +504,12 @@ myths:
   - id: realm
     title:
       en: The world of the dead
+      pl: Świat zmarłych
     claims:
       - id: realm-1
         text:
           en: "Neckel, the translator of the German edition of the *Prose Edda*, explains that the name Hel means both the goddess and the underworld."
+          pl: Neckel, tłumacz niemieckiego wydania *Eddy prozaicznej*, wyjaśnia, że nazwa Hel oznacza zarówno boginię, jak i świat podziemny.
         cites:
           - source: edition-notes
             work: juengere-edda
@@ -496,6 +525,7 @@ myths:
       - id: realm-2
         text:
           en: On the way to this underworld, a bridge covered with shining gold leads over the river Gjoll.
+          pl: Na drodze do tego świata podziemnego przez rzekę Gjoll prowadzi most pokryty lśniącym złotem.
         cites:
           - source: prose-edda
             work: gylfe
@@ -519,6 +549,7 @@ myths:
       - id: realm-3
         text:
           en: "The maiden Modgud guards the bridge, and she says that the way there leads down and to the north."
+          pl: Mostu strzeże panna Modgud, która mówi, że droga do tego świata wiedzie w dół i na północ.
         cites:
           - source: prose-edda
             work: gylfe
@@ -542,6 +573,7 @@ myths:
       - id: realm-4
         text:
           en: In the *Poetic Edda*, Hel lives beneath one of the three roots of the ash [[glossary:yggdrasil|Yggdrasil]].
+          pl: W *Eddzie poetyckiej* Hel mieszka pod jednym z trzech korzeni jesionu [[glossary:yggdrasil|Yggdrasil]].
         cites:
           - source: poetic-edda
             work: grimnismol
@@ -557,6 +589,7 @@ myths:
       - id: realm-5
         text:
           en: "In the same book, Odin rides to her house and meets a hound that howls at him."
+          pl: W tej samej księdze Odyn jedzie do domu bogini i spotyka psa, który na niego wyje.
         cites:
           - source: poetic-edda
             work: baldrs-draumar
@@ -574,10 +607,12 @@ myths:
   - id: baldr-in-hel
     title:
       en: Baldr in her hall
+      pl: Baldur we dworze bogini
     claims:
       - id: baldr-1
         text:
           en: After his death Baldr sits in the foremost seat in Hel's hall.
+          pl: Po śmierci Baldur siedzi na naczelnym miejscu we dworze Hel.
         cites:
           - source: prose-edda
             work: gylfe
@@ -598,6 +633,7 @@ myths:
       - id: baldr-2
         text:
           en: His brother Hermod comes and asks Hel to let Baldr ride home with him.
+          pl: Jego brat Hermod przybywa tam i prosi Hel, by pozwoliła Baldurowi pojechać z nim do domu.
         cites:
           - source: prose-edda
             work: gylfe
@@ -613,6 +649,7 @@ myths:
       - id: baldr-3
         text:
           en: Hel answers that it must be tried whether Baldr is loved as much as people say.
+          pl: Hel odpowiada, że trzeba sprawdzić, czy Baldur jest tak kochany, jak się mówi.
         cites:
           - source: prose-edda
             work: gylfe
@@ -631,6 +668,7 @@ myths:
       - id: baldr-4
         text:
           en: He may go if all things, living and dead, weep for him; if anything refuses, he must stay with her.
+          pl: Baldur może odejść, jeśli zapłacze po nim wszystko, co żywe i martwe; jeśli cokolwiek odmówi, musi pozostać u Hel.
         cites:
           - source: prose-edda
             work: gylfe
@@ -649,6 +687,7 @@ myths:
       - id: baldr-5
         text:
           en: All things weep, but the giantess Thok refuses, and so Baldr has to stay with Hel.
+          pl: Płacze wszystko, ale olbrzymka Thok odmawia, więc Baldur musi pozostać u Hel.
         cites:
           - source: prose-edda
             work: gylfe
@@ -662,6 +701,9 @@ myths:
               - text: Let Hel keep what she has!
                 shown:
                   en: {}
+                  pl:
+                    text: Niech Hel zatrzyma to, co ma!
+                    ours: true
         check:
           verdict: supported
           date: 2026-12-24
@@ -669,10 +711,12 @@ myths:
   - id: last-battle
     title:
       en: Hel at Ragnarok
+      pl: Hel w czasie Ragnarok
     claims:
       - id: end-1
         text:
           en: "In the *Poetic Edda*, a rust-red cock crows beneath the earth, at the bars of the realm of Hel."
+          pl: W *Eddzie poetyckiej* rdzawoczerwony kogut pieje pod ziemią, przy kratach krainy Hel.
         cites:
           - source: poetic-edda
             work: voluspo
@@ -703,6 +747,7 @@ myths:
       - id: end-2
         text:
           en: "At [[glossary:ragnarok|Ragnarok]], the end of the world, all the friends of Hel come to the battlefield with Loki."
+          pl: W czasie [[glossary:ragnarok|Ragnarok]], końca świata, wszyscy przyjaciele Hel przybywają na pole bitwy razem z Lokim.
         cites:
           - source: prose-edda
             work: gylfe
@@ -727,6 +772,7 @@ myths:
       - id: end-3
         text:
           en: "Later the earth rises again from the sea, and Baldr comes back from the realm of Hel with Hod, the blind god who killed him."
+          pl: Później ziemia znów wynurza się z morza, a Baldur wraca z krainy Hel razem z Hodem, niewidomym bogiem, który go zabił.
         cites:
           - source: prose-edda
             work: gylfe
@@ -758,10 +804,12 @@ myths:
   - id: kings
     title:
       en: In the Heimskringla and in Saxo
+      pl: W Heimskringli i u Saxo Gramatyka
     claims:
       - id: kings-1
         text:
           en: In the *Heimskringla*, a chronicle of kings, King Dyggve dies in his bed.
+          pl: W *Heimskringli*, kronice królów, król Dyggwe umiera we własnym łożu.
         cites:
           - source: heimskringla
             work: ynglinga-saga
@@ -780,6 +828,7 @@ myths:
       - id: kings-2
         text:
           en: The poet Thiodolf says that Loki's daughter snatches him away because she wants a husband of his race.
+          pl: Poeta Thiodolf mówi, że króla porywa córka Lokiego, bo chce mieć męża z rodu Dyggwego.
         cites:
           - source: heimskringla
             work: ynglinga-saga
@@ -803,6 +852,7 @@ myths:
       - id: kings-3
         text:
           en: Of King Eystein, who is knocked overboard at sea, Thiodolf says that grim Hel seizes his soul.
+          pl: O królu Eysteinie, który na morzu zostaje strącony za burtę, Thiodolf mówi, że jego duszę chwyta posępna Hel.
         cites:
           - source: heimskringla
             work: ynglinga-saga
@@ -820,6 +870,7 @@ myths:
       - id: kings-4
         text:
           en: In Saxo's *Danish History*, Proserpine appears to the wounded Baldr in a vision and promises him her embrace.
+          pl: W *Gesta Danorum* Saxo Gramatyka rannemu Baldurowi ukazuje się w wizji Prozerpina i obiecuje, że weźmie go w objęcia.
         cites:
           - source: saxo
             passage: 3 p. 93
@@ -835,6 +886,7 @@ myths:
       - id: kings-5
         text:
           en: Elton, the translator of Saxo, explains that Proserpine is Hel.
+          pl: Elton, tłumacz Saxo Gramatyka, wyjaśnia, że Prozerpina to Hel.
         cites:
           - source: edition-notes
             work: saxo
@@ -850,6 +902,7 @@ myths:
       - id: kings-6
         text:
           en: Three days later Baldr dies of his wound.
+          pl: Trzy dni później Baldur umiera od rany.
         cites:
           - source: saxo
             passage: 3 p. 93
@@ -866,10 +919,12 @@ variants:
     of: origin-6
     title:
       en: Who comes to Hel
+      pl: Kto trafia do krainy Hel
     claims:
       - id: v-dead-1
         text:
           en: "Another chapter of the *Prose Edda* says that the wicked go to the realm of Hel, and from there down to Niflhel, the ninth world."
+          pl: Inny rozdział *Eddy prozaicznej* mówi, że źli ludzie trafiają do krainy Hel, a stamtąd w dół, do dziewiątego świata, Niflhel.
         cites:
           - source: prose-edda
             work: gylfe
@@ -895,6 +950,7 @@ variants:
       - id: v-dead-2
         text:
           en: "Bellows, the translator of the *Poetic Edda*, names two traditions: her dead have led evil lives, or they have not died in battle."
+          pl: Bellows, tłumacz *Eddy poetyckiej*, wymienia dwie tradycje; według jednej zmarli u Hel prowadzili złe życie, a według drugiej nie polegli w bitwie.
         cites:
           - source: edition-notes
             work: poetic-edda
@@ -911,12 +967,33 @@ variants:
           fingerprint: sha256:195875096e05284b
 notKnown:
   - symbols
+flags:
+  - note: "Hel is the goddess and the realm. Recommended: „Hel” alone is the goddess; the realm is „kraina Hel” or „świat podziemny”, except where the sentence speaks of the name itself (s4, realm-1)."
+    by: checker
+    lang: pl
+    date: 2026-12-25
+    status: resolved
+    answer: "As recommended (standing rule of the owner, 2026-12-24)."
+  - note: "Names new with this page. Recommended: „Głód” for the knife Starvation; Dyggwe (Dyggwego), Eystein (Eysteina), Thiodolf (Thiodolfa), Prozerpina (Prozerpiny); Eljudnir, Niflhel, Gjoll and Modgud not declined; Ganglati and Ganglot stand only in the nominative."
+    by: checker
+    lang: pl
+    date: 2026-12-25
+    status: resolved
+    answer: "As recommended (standing rule of the owner, 2026-12-24)."
 checked:
   en:
     date: 2026-12-24
     fingerprint: sha256:c9a07bb0e39d1199923fbbe4045c63786e4722f6eaccca2f8fbda26fdffea0f7
+  pl:
+    date: 2026-12-24
+    fingerprint: sha256:7748f6fa73b5eb5f226bcd5ad0d3cbf491ba036aa4ccecbed5294e73609e444c
+    of: sha256:209d5570b310352cb2cabda5e79424c99d700ebce2766b1407860b7a54edeea8
 approvals:
   en:
     by: checks
     date: 2026-12-24
     fingerprint: sha256:c9a07bb0e39d1199923fbbe4045c63786e4722f6eaccca2f8fbda26fdffea0f7
+  pl:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:7748f6fa73b5eb5f226bcd5ad0d3cbf491ba036aa4ccecbed5294e73609e444c

@@ -5,7 +5,7 @@
 This sheet is the record of the check of the **English** text: every statement with the passages it rests on, a link to each scan page, and the checker's verdict. It records no approval: [how a text is approved](#approval).
 
 - **File:** `norse/heimdall`, [`content/gods/norse/heimdall.yaml`](../../../content/gods/norse/heimdall.yaml) · god page · Norse
-- **State:** English: approved by the checks on 2026-12-24 · Polish: not written yet
+- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
 - **Check of this very text:** ✅ a checker read this very text on 2026-12-24
 - **Statements:** 49 (43 sentences, 1 domain, 3 symbols, 2 relatives)
 - **Checker's verdicts:** 49 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
@@ -342,6 +342,8 @@ This sheet is the record of the check of the **English** text: every statement w
   > Mniéj śpi od ptaka; równie jak w dzień tak i w nocy na wszystkie strony o sto mil widzi
 
   ❔ **Read from the page image**: the scan has no recognised text, so no script can find these words. To be proofread against the image.
+
+  Not shown on the English page; shown on the Polish page (see that sheet).
 
 ✅ **Checker: supported** (2026-12-24).
 
@@ -774,6 +776,8 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ❔ **Read from the page image**: the scan has no recognised text, so no script can find these words. To be proofread against the image.
 
+  Not shown on the English page; shown on the Polish page (see that sheet).
+
 ✅ **Checker: supported** (2026-12-24).
 
 #### <a id="st-horn-5"></a>`horn-5`
@@ -1078,7 +1082,7 @@ Every part of the page template is filled, or marked as not known from the sourc
 The image has a record and an approval of its own.
 
 - **Record:** `image:heimdall-illustration-toronto`, [`content/images/heimdall-illustration-toronto.yaml`](../../../content/images/heimdall-illustration-toronto.yaml)
-- **State:** English: approved by the checks on 2026-12-24 · Polish: written, not approved
+- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
 
 <img src="../../../content/images/heimdall-illustration-toronto.jpg" alt="Book illustration: a rider in a winged helmet, a sword at his side, raises a great horn on a prancing horse, with rays of light behind him. Heimdall." width="360">
 
