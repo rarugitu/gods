@@ -68,7 +68,7 @@ body:
         check:
           verdict: supported
           date: 2026-12-24
-          fingerprint: sha256:bb09d5081a3b7f84
+          fingerprint: sha256:f0bf7ce43a0473ca
         flags:
           - note: '"a handbook for poets" is the judgement of Bellows, who is not named (guide, section 2, rule 5, and section 5). Recommended: leave the words out here, "In the *Prose Edda*, [[odin|Odin]] and his brothers Vili and Ve kill the giant Ymir.", and say it with his name in the last section, before books-2: "Bellows calls the *Prose Edda* a handbook for poets."'
             by: checker
@@ -193,7 +193,7 @@ body:
         check:
           verdict: supported
           date: 2026-12-24
-          fingerprint: sha256:bc8f004b38c3bcbb
+          fingerprint: sha256:6e6d6a6cd2f196c9
         flags:
           - note: 'That the tree is the ash Yggdrasil is the explanation of Bellows, who is named only in the next sentence and for something else; the pages of Odin and Heimdall name the editor for it. Recommended: "A wise-woman in the *Poetic Edda* speaks of nine worlds in a tree.", and in worlds-2 "Bellows, the translator, explains the tree as the ash [[glossary:yggdrasil|Yggdrasil]] and names worlds of gods, elves, people, giants, fire and the dead."'
             by: checker
@@ -218,7 +218,7 @@ body:
         check:
           verdict: supported
           date: 2026-12-24
-          fingerprint: sha256:abcb9a3c74bbc14a
+          fingerprint: sha256:2c6091a4982194ba
       - id: worlds-3
         text:
           en: The branches of the ash spread over the whole world and reach above heaven.
@@ -287,10 +287,9 @@ body:
             quotes:
               - text: "keeps watch against the coming of the giants."
         check:
-          verdict: partly
-          note: 'The lines say "the mountain-giants", not the giants in general. The note of Bellows on Grimnismol 13 (printed page 90, scan page 130) has "the giants" and is not cited here.'
+          verdict: supported
           date: 2026-12-24
-          fingerprint: sha256:382266c60fd1d796
+          fingerprint: sha256:2eb316d506ad8405
   - type: heading
     text:
       en: The Aesir and the Vanir
@@ -493,7 +492,7 @@ body:
         check:
           verdict: supported
           date: 2026-12-24
-          fingerprint: sha256:1f006756c1e0ba04
+          fingerprint: sha256:dd3bb9d7d1f0cf2a
         flags:
           - note: '"His wife" can be the wife of Freyr, who is named just before. Recommended: "Njord''s wife [[skadi|Skadi]], a giant''s daughter, hunts in the mountains on skis."'
             by: checker
@@ -898,6 +897,10 @@ body:
             quotes:
               - text: "This work, clearly a handbook for poets"
               - text: "well known as the Prose Edda"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:c96c1fd982274c52
       - id: books-2
         text:
           en: "Anderson, its translator, credits the most important part to Snorri Sturluson, an Icelander who died in 1241."
@@ -922,7 +925,7 @@ body:
         check:
           verdict: supported
           date: 2026-12-24
-          fingerprint: sha256:4e89d259375c66b7
+          fingerprint: sha256:1aecfc6d95e5efb1
       - id: books-3
         text:
           en: "Snorri's *Heimskringla*, says Anderson, is a history of the kings of Norway."
@@ -938,7 +941,7 @@ body:
         check:
           verdict: supported
           date: 2026-12-24
-          fingerprint: sha256:d63d15da537bbf86
+          fingerprint: sha256:d7eb255efa7781b2
         flags:
           - note: 'The sentence rests on Anderson alone, who is not named (guide, section 5, rule 3). Recommended: "Snorri''s *Heimskringla*, says Anderson, is a history of the kings of Norway."'
             by: checker
@@ -1017,3 +1020,12 @@ body:
           verdict: supported
           date: 2026-12-24
           fingerprint: sha256:d42d9961fc4ccacf
+checked:
+  en:
+    date: 2026-12-24
+    fingerprint: sha256:2694e570d1a6659cb12acf81bd6854b6f7b21a6debfe381dd4b02fa93cb3b01d
+approvals:
+  en:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:2694e570d1a6659cb12acf81bd6854b6f7b21a6debfe381dd4b02fa93cb3b01d

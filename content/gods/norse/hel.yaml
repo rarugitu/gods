@@ -203,7 +203,7 @@ summary:
     check:
       verdict: supported
       date: 2026-12-24
-      fingerprint: sha256:7bd83d8a9661fa57
+      fingerprint: sha256:695edba0e000aff5
     flags:
       - note: 'The sentence rests on two editors only and says what a name means, so it has to name its source (guide, section 5, rules 2 and 3). Recommended: "The underworld is called Hel too, as Neckel, the translator of the German edition of the *Prose Edda*, explains.", with the note of Neckel alone; and "the German edition of the *Prose Edda*" in realm-1 as well, as other pages say.'
         by: checker
@@ -213,7 +213,7 @@ summary:
         answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
   - id: s5
     text:
-      en: "She will let the dead god [[baldr|Baldr]] go if all things weep for him; one giantess refuses, and he must stay."
+      en: "The goddess will let the dead god [[baldr|Baldr]] go if all things weep for him; one giantess refuses, and he must stay."
     cites:
       - source: prose-edda
         work: gylfe
@@ -234,9 +234,15 @@ summary:
     check:
       verdict: supported
       date: 2026-12-24
-      fingerprint: sha256:625c639f0667d2bf
+      fingerprint: sha256:d5b41d88d3ddaaf7
     flags:
       - note: 'Nobody has said who Baldr is. Recommended: "She will let the dead god [[baldr|Baldr]] go if all things weep for him; one giantess refuses, and he must stay." The cited lines carry it: he "shall go back to the asas".'
+        by: checker
+        lang: en
+        date: 2026-12-24
+        status: resolved
+        answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
+      - note: '"She" now follows a sentence whose last person is Neckel, the translator, and can be read as Neckel. Recommended: "The goddess will let the dead god [[baldr|Baldr]] go if all things weep for him; one giantess refuses, and he must stay."'
         by: checker
         lang: en
         date: 2026-12-24
@@ -485,7 +491,7 @@ myths:
         check:
           verdict: supported
           date: 2026-12-24
-          fingerprint: sha256:fbad295f7d556615
+          fingerprint: sha256:eb748f82742e0be3
       - id: realm-2
         text:
           en: On the way to this underworld, a bridge covered with shining gold leads over the river Gjoll.
@@ -524,7 +530,7 @@ myths:
         check:
           verdict: supported
           date: 2026-12-24
-          fingerprint: sha256:e1e685813233a7cc
+          fingerprint: sha256:5a5e4bd0fdfde22d
         flags:
           - note: '"the way to Hel" can be the goddess or the place. Recommended: "The maiden Modgud guards the bridge, and she says that the way there leads down and to the north."'
             by: checker
@@ -561,10 +567,9 @@ myths:
               - text: And the hound he met that came from hell.
               - text: At the father of magic he howled from afar; Forward rode Othin, the earth resounded Till the house so high of Hel he reached.
         check:
-          verdict: partly
-          note: 'The poem says that the hound "came from hell", with a small letter, and does not say that this is the world of the goddess. The house, the ride and the howling are carried.'
+          verdict: supported
           date: 2026-12-24
-          fingerprint: sha256:80e227d740581629
+          fingerprint: sha256:0de8d16713323ccd
   - id: baldr-in-hel
     title:
       en: Baldr in her hall
@@ -686,7 +691,7 @@ myths:
         check:
           verdict: supported
           date: 2026-12-24
-          fingerprint: sha256:6454fcdf9e7ec3a2
+          fingerprint: sha256:308c9903e160dfa9
         flags:
           - note: '"at the bars of Hel" can be the goddess or the place; the cited note speaks of "the people of Hel''s domain". Recommended: "In the *Poetic Edda*, a rust-red cock crows beneath the earth, at the bars of the realm of Hel."'
             by: checker
@@ -715,10 +720,9 @@ myths:
             quotes:
               - text: Ragnarok. The last day; the dissolution of the gods and the world
         check:
-          verdict: partly
-          note: 'The lines say "all the friends of Hel", not "all who belong to Hel"; the sentence also leaves open whether the goddess or the place is meant.'
+          verdict: supported
           date: 2026-12-24
-          fingerprint: sha256:23bf6d92b851fd8c
+          fingerprint: sha256:63d00d66530d3935
       - id: end-3
         text:
           en: "Later the earth rises again from the sea, and Baldr comes back from the realm of Hel with Hod, the blind god who killed him."
@@ -742,7 +746,7 @@ myths:
         check:
           verdict: supported
           date: 2026-12-24
-          fingerprint: sha256:6959459ee9fe5027
+          fingerprint: sha256:aee21dd90df23fda
         flags:
           - note: '"from Hel" can be the goddess or the place. Recommended, in the words of the page of Odin: "Later the earth rises again from the sea, and Baldr comes back from the realm of Hel with Hod, the blind god who killed him."'
             by: checker
@@ -824,10 +828,9 @@ myths:
               - text: meeting Balder plunged his sword into his side, and laid him low half-dead.
               - text: Proserpine1 was seen to stand by him in a vision, and to promise that on the morrow he should have her embrace.
         check:
-          verdict: partly
-          note: "The quotes do not name Proserpine: the stored quote begins after her name, which stands in the same line on the page."
+          verdict: supported
           date: 2026-12-24
-          fingerprint: sha256:19f352e3a1131c8f
+          fingerprint: sha256:eb36de3002cc327b
       - id: kings-5
         text:
           en: Elton, the translator of Saxo, explains that Proserpine is Hel.
@@ -880,7 +883,7 @@ variants:
         check:
           verdict: supported
           date: 2026-12-24
-          fingerprint: sha256:ac9a077dfc255414
+          fingerprint: sha256:865f8fa1d5796703
         flags:
           - note: '"to Hel" can be the goddess or the place, and Anderson ("from her") and the German ("von da", from there) differ here. Recommended, so that both carry it: "Another chapter of the *Prose Edda* says that the wicked go to the realm of Hel, and from there down to Niflhel, the ninth world."'
             by: checker

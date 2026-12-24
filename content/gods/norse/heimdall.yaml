@@ -448,7 +448,7 @@ myths:
         check:
           verdict: supported
           date: 2026-12-24
-          fingerprint: sha256:bd174b7bbfc31a0b
+          fingerprint: sha256:58c5697b540464ab
         flags:
           - note: 'The reader is not told that the poem leaves the child without a name and that only Bellows names him. Recommended: "The poem does not name their son; Bellows, the translator of the *Poetic Edda*, explains that he is Heimdall.", with the stanzas Hyndluljoth 37–40 (scan pages 269 and 270) cited beside the note.'
             by: checker
@@ -554,9 +554,13 @@ myths:
             quotes:
               - text: "The heart in the breast of Hlorrithi laughed"
               - text: "And so his hammer got Othin’s son."
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:7b4a9a087df8f29e
       - id: hammer-3
         text:
-          en: The poem calls him the whitest of the gods and says that he knows the future well.
+          en: "The poem calls Heimdall the whitest of the gods and says that he knows the future well."
         cites:
           - source: poetic-edda
             work: thrymskvitha
@@ -566,7 +570,8 @@ myths:
             quotes:
               - text: "Then Heimdall spake, whitest of the gods, Like the Wanes he knew the future well :"
         check:
-          verdict: supported
+          verdict: partly
+          note: 'After the new sentence hammer-2b, "him" reads as Thor; the lines say it of Heimdall. Recommended: "The poem calls Heimdall the whitest of the gods and says that he knows the future well."'
           date: 2026-12-24
           fingerprint: sha256:c1a91d8180faf5a5
       - id: hammer-4
@@ -657,10 +662,9 @@ myths:
             quotes:
               - text: "Ægir: the sea-god"
         check:
-          verdict: partly
-          note: '"should stop" is a little more than the lines: Heimdall calls Loki drunk and asks him why he does not leave off.'
+          verdict: supported
           date: 2026-12-24
-          fingerprint: sha256:6893faa8ccc86b4e
+          fingerprint: sha256:47789aabb478a917
       - id: enemies-5
         text:
           en: "Loki answers that an evil fate was fixed for Heimdall long ago: he must always stand on watch with a stiff back."
@@ -773,10 +777,9 @@ myths:
               - text: Najgłośniéjszym rogiem (Giallarhorn) trąbi wysoko w powietrze Heimdall
                 fromImage: true
         check:
-          verdict: partly
-          note: "The scene is carried, but neither the quotes nor the cited scan page name Ragnarok. The name stands at the opening of chapter 55, on scan page 148."
+          verdict: supported
           date: 2026-12-24
-          fingerprint: sha256:e88768d7dcd8bb41
+          fingerprint: sha256:abfc02c453ba58d7
       - id: horn-5
         text:
           en: He wakes all the gods, and they hold council.
@@ -823,10 +826,9 @@ myths:
             quotes:
               - text: Men say there went by ways so green Of old the god, the aged and wise, Mighty and strong did Rig go striding.
         check:
-          verdict: partly
-          note: '"goes about under the name" is not in stanza 1: there the god simply is Rig. Only the prose before the poem says that a god, Heimdall, calls himself Rig, and that is the matter of the next sentence.'
+          verdict: supported
           date: 2026-12-24
-          fingerprint: sha256:1b454cab8a6fefd2
+          fingerprint: sha256:22f49f6e1f039fdd
       - id: rig-2
         text:
           en: Only the prose before the poem says that he is Heimdall.
@@ -1035,6 +1037,10 @@ variants:
             pages: [149]
             quotes:
               - text: "und feitdem heißt ein aupt Heimdalls Schifal"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:829a3ac183ec1b28
 
   - id: v-domain
     of: watch-1

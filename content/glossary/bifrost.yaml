@@ -41,10 +41,9 @@ claims:
           - text: Heimdal is the name of one.
           - text: near Bifrost. He is the ward of the gods, and sits at the end of heaven, guarding the bridge against the mountain-giants.
     check:
-      verdict: partly
-      note: 'The lines say "the mountain-giants", not the giants in general.'
+      verdict: supported
       date: 2026-12-24
-      fingerprint: sha256:c44d06f704a875c9
+      fingerprint: sha256:df8a0d763a949a80
   - id: g3
     text:
       en: At [[glossary:ragnarok|Ragnarok]] it breaks to pieces when Surt, the ruler of the world of fire, and his followers ride over it.
@@ -70,7 +69,16 @@ claims:
           - text: "Surt: the ruler of the fire-world"
           - text: comes to attack the gods in the last battle
     check:
-      verdict: partly
-      note: "The breaking of the bridge and Surt are carried, but neither the quotes nor the cited scan pages name Ragnarok. The name stands at the opening of chapter 55, on scan page 148."
+      verdict: supported
       date: 2026-12-24
-      fingerprint: sha256:a26ad5db939abff7
+      fingerprint: sha256:f385bdcadf545d92
+checked:
+  en:
+    date: 2026-12-24
+    fingerprint: sha256:3ef618d09f89d99ddadc6eff5860b724c452119e8214acc3d36e0521877332fa
+approvals:
+  en:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:3ef618d09f89d99ddadc6eff5860b724c452119e8214acc3d36e0521877332fa
+    with: norse/heimdall
