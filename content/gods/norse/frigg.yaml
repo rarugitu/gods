@@ -11,22 +11,20 @@ otherNames:
   - text: Frigga
     lang: en
 domains:
-  - domain: healing
+  - domain: protection
     cites:
-      - source: poetic-edda
-        work: oddrunargratr
-        passage: "8"
-        volume: poetic-edda
-        pages: [514]
+      - source: prose-edda
+        work: gylfe
+        passage: "36"
+        volume: prose-edda
+        pages: [106]
         quotes:
-          - text: So may the holy ones thee help, Frigg and Freyja and favoring gods, As thou hast saved me from sorrow now.
-      - source: edition-notes
-        work: poetic-edda
-        passage: p. 472
-        volume: poetic-edda
-        pages: [514]
-        quotes:
-          - text: Regarding Frigg as a goddess of healing
+          - text: The twelfth is Hlin, who guards those men whom Frigg wants to protect from any danger.
+    check:
+      verdict: partly
+      note: 'The stanza wishes that Frigg and other gods may help Oddrun, as she has helped a woman in childbirth; it does not speak of healing. The note says "Regarding Frigg as a goddess of healing" and points to the note on Svipdagsmol 52, where this is only a "perhaps". Recommended: replace the domain with protection, cited to prose-edda gylfe 36, scan page 106, quote "The twelfth is Hlin, who guards those men whom Frigg wants to protect from any danger."'
+      date: 2026-12-24
+      fingerprint: sha256:1310701af8558859
 symbols:
   - id: falcon-guise
     name:
@@ -39,6 +37,10 @@ symbols:
         pages: [184]
         quotes:
           - text: when he once flew out to amuse himself in Frigg's falcon-guise
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:82d709b7c6d86636
 relatives:
   - id: parent-fjorgvin
     kind: parent
@@ -52,6 +54,10 @@ relatives:
         pages: [73]
         quotes:
           - text: His wife hight Frigg, and she was the daughter of Fjorgvin
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:9af05d23f18d54d1
   - id: consort-odin
     kind: consort
     name:
@@ -65,6 +71,10 @@ relatives:
         pages: [191]
         quotes:
           - text: To this feast came Othin and Frigg, his wife.
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:213a2738074ad0d0
   - id: child-baldr
     kind: child
     name:
@@ -92,6 +102,10 @@ relatives:
         pages: [168]
         quotes:
           - text: Ddins Weib, Balders Mutter
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:f67293367d35de95
 
 summary:
   - id: s1
@@ -119,6 +133,10 @@ summary:
         pages: [54]
         quotes:
           - text: The death of Baldr, the son of Othin and Frigg
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:03ba24e4dc855ee3
   - id: s2
     text:
       en: The *Prose Edda* names her first among the goddesses.
@@ -130,6 +148,10 @@ summary:
         pages: [105]
         quotes:
           - text: "Whicli are the goddesses ? Har answered: Frigg is the first"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:08bd577465b9fde0
   - id: s3
     text:
       en: She knows the fate of all but does not tell it.
@@ -148,6 +170,10 @@ summary:
         pages: [88]
         quotes:
           - text: Frigg is his wife, and she knows the fate of men, although she tells not thereof
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:842b5d52df309c73
   - id: s4
     text:
       en: She makes almost everything swear not to hurt Baldr, but not the mistletoe, and it kills him.
@@ -164,6 +190,10 @@ summary:
             page: 140
           - text: Hoder took the mistletoe and shot at Balder under the guidance of Loke. The dart pierced him and he fell dead to the ground.
             page: 140
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:fba862d514a98727
   - id: s5
     text:
       en: When she and Odin make a wager about a king, he goes to the king in disguise and is tortured.
@@ -187,6 +217,10 @@ summary:
         pages: [145]
         quotes:
           - text: Now am I Othin, Ygg was I once
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:b89637322cac5b43
 
 myths:
   - id: household
@@ -195,7 +229,7 @@ myths:
     claims:
       - id: household-1
         text:
-          en: Frigg's home is the hall Fensalir.
+          en: Frigg's home is Fensalir, a lordly dwelling.
         cites:
           - source: poetic-edda
             work: voluspo
@@ -211,9 +245,14 @@ myths:
             pages: [105]
             quotes:
               - text: Frigg is the first; she possesses the right lordly dwelling which is called Fen- saler.
+        check:
+          verdict: partly
+          note: 'The passages do not call Fensalir a hall: the Prose Edda has a "right lordly dwelling". Recommended: "Frigg''s home is Fensalir, a lordly dwelling."'
+          date: 2026-12-24
+          fingerprint: sha256:152e6d9656710778
       - id: household-2
         text:
-          en: The goddess Fulla carries her chest, looks after her shoes and knows her secrets.
+          en: The goddess Fulla carries Frigg's chest, looks after her shoes and knows her secrets.
         cites:
           - source: prose-edda
             work: gylfe
@@ -224,6 +263,16 @@ myths:
               - text: Whicli are the goddesses ?
               - text: The fifth is Fulla
               - text: she carries Frigg' s chest, takes care of her shoes and knows her secrets.
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:425ddb8b0d26ae47
+        flags:
+          - note: 'After the sentence on Fensalir, "her chest", "her shoes" and "her secrets" can be read as Fulla''s own. Recommended: "The goddess Fulla carries Frigg''s chest, looks after her shoes and knows her secrets."'
+            by: checker
+            date: 2026-12-24
+            status: resolved
+            answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
       - id: household-3
         text:
           en: Another goddess, Hlin, guards the people whom Frigg wants to protect from danger.
@@ -238,20 +287,31 @@ myths:
                 page: 105
               - text: is Hlin, who guards those men whom Frigg wants to protect from any danger.
                 page: 106
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:5e7888ca5cb0f809
       - id: household-4
         text:
-          en: Gna runs Frigg's errands in many worlds, on a horse that goes through the air and over the sea.
+          en: The goddess Gna runs Frigg's errands in various worlds, on a horse that goes through the air and over the sea.
         cites:
           - source: prose-edda
             work: gylfe
             passage: "36"
             volume: prose-edda
-            pages: [106, 107]
+            pages: [105, 106, 107]
             quotes:
+              - text: Whicli are the goddesses ?
+                page: 105
               - text: The fourteenth is Gna, whom Frigg sends on her errands into various worlds. She rides upon a
                 page: 106
               - text: horse called Hofvarpner, tliat runs through the air and over the sea.
                 page: 107
+        check:
+          verdict: partly
+          note: 'The passage says "various worlds", not many, and the sentence does not say who Gna is. Recommended: "The goddess Gna runs Frigg''s errands in various worlds, on a horse that goes through the air and over the sea." with the quote "Whicli are the goddesses ?" from scan page 105 added.'
+          date: 2026-12-24
+          fingerprint: sha256:cfeaddb243a4afaa
       - id: household-5
         text:
           en: In the *Poetic Edda*, Odin asks for Frigg's advice before he goes to match his wisdom with a giant.
@@ -263,6 +323,10 @@ myths:
             pages: [109]
             quotes:
               - text: "Othin spake: 1. “Counsel me, Frigg, for I long to fare, And Vafthruthnir fain would find; In wisdom old with the giant wise Myself would I seek to match."
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:8b01127eb6884c42
       - id: household-6
         text:
           en: She would rather keep him at home, for she knows no giant as strong as this one.
@@ -274,6 +338,10 @@ myths:
             pages: [109]
             quotes:
               - text: "Frigg spake: 2. “Heerfather here at home would I keep, Where the gods together dwell ; Amid all the giants an equal in might To Vafthruthnir know I none."
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:2fd6f370b6c16b41
       - id: household-7
         text:
           en: When he insists, she wishes him a safe journey and a safe return.
@@ -299,6 +367,10 @@ myths:
             quotes:
               - text: Zdrów pojeżdżaj! zdrów powracaj! bądź od bogiń pozdrowion!
                 fromImage: true
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:6b027356176365a3
   - id: mother
     title:
       en: The mother of Baldr
@@ -315,6 +387,10 @@ myths:
             quotes:
               - text: Balder dreamed dreams great and dangerous to his life.
               - text: So Frigg ex- acted an oath from fire, water, iron and all kinds of metal, stones, earth, trees, sicknesses, beasts, birds and creeping things, that they should not hurt Balder.
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:9f7ffcc6ea1af2e2
       - id: mother-2
         text:
           en: "[[loki|Loki]], in the shape of a woman, asks her whether all things have sworn."
@@ -331,6 +407,10 @@ myths:
                 page: 140
               - text: "Then asked the woman : Have all things taken an oath to spare Balder?"
                 page: 140
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:381aa58eb16f643e
       - id: mother-3
         text:
           en: Frigg answers that the mistletoe seemed to her too young.
@@ -342,6 +422,10 @@ myths:
             pages: [140]
             quotes:
               - text: "Frigg answered : West of Valhal there grows a little shrub that is called the mistletoe, that seemed to me too young to exact an oath from."
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:e5a88602acf88096
       - id: mother-4
         text:
           en: Loki gives it to the blind god Hod and guides him, and Hod kills Baldr with it.
@@ -361,6 +445,10 @@ myths:
             pages: [97]
             quotes:
               - text: Hoder higlit one of the asas, who is blind
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:cac521847e22a247
       - id: mother-5
         text:
           en: At her request Hermod, Baldr's brother, rides to [[hel|Hel]], the goddess of the dead, but he cannot bring Baldr back.
@@ -390,6 +478,10 @@ myths:
             pages: [236]
             quotes:
               - text: dwelling of Hel, goddess of the dead.
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:a0363e3b577e0d42
       - id: mother-6
         text:
           en: In the *Poetic Edda*, Loki tells Frigg at a feast that he is to blame for Baldr's absence.
@@ -408,9 +500,13 @@ myths:
             pages: [201]
             quotes:
               - text: "Loki spake: 28. “Thou wilt then, Frigg, that further I tell Of the ill that now I know; Mine is the blame that Baldr no more Thou seest ride home to the hall."
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:874efae81487ed37
       - id: mother-7
         text:
-          en: At [[glossary:ragnarok|Ragnarok]], the end of the world, she suffers a second grief, when the wolf [[glossary:fenrir|Fenrir]] kills Odin.
+          en: At [[glossary:ragnarok|Ragnarok]], the end of the world, the wolf [[glossary:fenrir|Fenrir]] kills Odin, whom the *Poetic Edda* calls the joy of Frigg.
         cites:
           - source: poetic-edda
             work: voluspo
@@ -418,23 +514,32 @@ myths:
             volume: poetic-edda
             pages: [62]
             quotes:
-              - text: Now comes to Hlin yet another hurt, When Othin fares to fight with the wolf
               - text: For there must fall the joy of Frigg.
           - source: prose-edda
             work: gylfe
-            passage: "56"
+            passage: 55–56
             volume: prose-edda
-            pages: [151]
+            pages: [148, 151]
             quotes:
+              - text: "RAGNAROK. 55. Then said Ganglere: What tidings are to be told of"
+                page: 148
               - text: The wolf swallows Odin, and thus causes his death
+                page: 151
               - text: over the earth and burns up all the world.
+                page: 151
           - source: edition-notes
             work: poetic-edda
             passage: p. 22
             volume: poetic-edda
             pages: [62]
             quotes:
-              - text: "Hlin: apparently another name for Frigg, Othin’s wife. After losing her son Baldr, she is fated now to see Othin slain by the wolf Fenrir."
+              - text: she is fated now to see Othin slain by the wolf Fenrir.
+              - text: "The joy of Frigg: Othin."
+        check:
+          verdict: partly
+          note: 'The second grief is told of Hlin, whom the editor takes for Frigg only "apparently", while household-3 of this page calls Hlin another goddess. The stanza says of Frigg herself only that her joy must fall. The cited lines do not name Ragnarok. Recommended: "At [[glossary:ragnarok|Ragnarok]], the end of the world, the wolf [[glossary:fenrir|Fenrir]] kills Odin, whom the *Poetic Edda* calls the joy of Frigg." Citations: voluspo 53 with "For there must fall the joy of Frigg." only; gylfe 55–56 on scan pages 148 and 151, with "RAGNAROK. 55. Then said Ganglere: What tidings are to be told of" (148) and the two present quotes (151); edition-notes poetic-edda p. 22 with "she is fated now to see Othin slain by the wolf Fenrir." and "The joy of Frigg: Othin."'
+          date: 2026-12-24
+          fingerprint: sha256:dee290397e9af928
   - id: wager
     title:
       en: The wager over King Geirrod
@@ -460,6 +565,10 @@ myths:
                 page: 72
               - text: Odin seated himself there in the high-seat
                 page: 73
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:4f922c524c89b486
       - id: wager-2
         text:
           en: Odin points out that his foster-son Geirrod is a king, while hers, Agnar, has children with a giantess in a cave.
@@ -472,6 +581,10 @@ myths:
             quotes:
               - text: "Othin said : “Seest thou Agnar, thy"
               - text: how he begets children with a giantess in the cave? But Geirröth, my fosterling, is a king, and now rules over his land.
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:c63cc5e09a94d06b
       - id: wager-3
         text:
           en: Frigg answers that Geirrod is so mean that he tortures guests when he thinks there are too many.
@@ -484,6 +597,10 @@ myths:
             quotes:
               - text: But Geirröth, my fosterling, is a king
               - text: "Frigg said: “He is so miserly that he tortures his guests if he thinks that too many of them come to him."
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:d8e99fcda490713a
       - id: wager-4
         text:
           en: Odin calls this the greatest of lies, and they make a wager about it.
@@ -495,6 +612,10 @@ myths:
             pages: [126]
             quotes:
               - text: Othin replied that this was the greatest of lies; and they made a wager about this matter.
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:83db26249259e95f
       - id: wager-5
         text:
           en: The king is in truth hospitable, but Frigg sends Fulla to warn him of a magician whom no dog will attack.
@@ -507,6 +628,10 @@ myths:
             quotes:
               - text: Frigg sent her
               - text: Fulla, to Geirröth. She bade the king beware lest a magician who was come thither to his land should bewitch him, and told this sign concerning him, that no dog was so fierce as to leap at him. Now it was a very great slander that King Geirröth was not hospitable
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:88658b3a0e1f3aa3
       - id: wager-6
         text:
           en: Odin comes under the name Grimnir, and the king has him tortured between two fires for eight nights.
@@ -528,6 +653,10 @@ myths:
             pages: [145]
             quotes:
               - text: Now am I Othin, Ygg was I once
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:62c46a6355c87b73
       - id: wager-7
         text:
           en: At last Odin says who he is, and Geirrod stumbles, falls on his own sword and dies.
@@ -546,6 +675,10 @@ myths:
                 page: 146
               - text: The king stumbled and fell forward, and the sword pierced him through, and slew him.
                 page: 146
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:6be9938e9c7eb0a9
   - id: longobards
     title:
       en: The name of the Longobards
@@ -563,6 +696,10 @@ myths:
                 page: 478
               - text: Meanwhile, the land of the Danes
                 page: 479
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:103ed4db1ca9f5de
       - id: longobards-2
         text:
           en: The people decide by lot who must leave the country.
@@ -576,6 +713,10 @@ myths:
                 page: 478
               - text: So the fortunes of all were staked upon the lot and those upon whom it fell were doomed to be banished.
                 page: 479
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:862fd83d15614178
       - id: longobards-3
         text:
           en: Those who go sail as far as Gotland.
@@ -587,6 +728,10 @@ myths:
             quotes:
               - text: those upon whom it fell were doomed to be banished.
               - text: sailing past Moring, they came to anchor at Gotland
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:76e5479d3523c170
       - id: longobards-4
         text:
           en: There, as Saxo reports from the writer Paulus, the goddess Frigg prompts them to call themselves Longobards, or Lombards.
@@ -597,6 +742,10 @@ myths:
             pages: [479]
             quotes:
               - text: they came to anchor at Gotland ; where, according to Paulus,1 they are said to have been prompted by the goddess Frigg to take the name of the Longobardi [Lombards], whose nation they afterwards founded.
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:bc4149f0d224cdcd
       - id: longobards-5
         text:
           en: They march on across a great part of the world and at last find a home in Italy.
@@ -607,13 +756,17 @@ myths:
             pages: [479]
             quotes:
               - text: began to march overland. They crossed and wasted a great portion of the world ; and at last, finding an abode in Italy, changed the ancient name of the nation for their own.
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:53ff01a887260b0b
   - id: golden-image
     title:
       en: The golden image in Saxo
     claims:
       - id: golden-image-1
         text:
-          en: In Saxo's *Danish History*, Frigga is the queen of Odin, who is falsely honoured as a god.
+          en: In Saxo's *Danish History*, Frigg is the queen of Odin, who is falsely honoured as a god.
         cites:
           - source: saxo
             passage: 1 p. 30–31
@@ -624,9 +777,13 @@ myths:
                 page: 166
               - text: But his queen Frigga
                 page: 167
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:88ad0add9f205538
       - id: golden-image-2
         text:
-          en: When the kings of the North have a golden image of Odin made, Frigga has smiths strip off its gold for her own finery.
+          en: When the kings of the North have a golden image of Odin made, Frigg has smiths strip off its gold for her own finery.
         cites:
           - source: saxo
             passage: 1 p. 30–31
@@ -639,6 +796,10 @@ myths:
                 page: 167
               - text: to go forth more beautified, called smiths, and had the gold stripped from the statue.
                 page: 167
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:cdc780e150af4402
       - id: golden-image-3
         text:
           en: Odin hangs the smiths and sets the image on a pedestal, where it speaks when a mortal touches it.
@@ -649,9 +810,13 @@ myths:
             pages: [167]
             quotes:
               - text: Odin hanged them, and mounted the statue upon a pedestal, which by the marvellous skill of his art he made to speak when a mortal touched it.
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:0f0625f6573161f5
       - id: golden-image-4
         text:
-          en: Frigga takes a servant as her lover, and by his device she breaks the image down.
+          en: Frigg takes a servant as her lover, and by his device she breaks the image down.
         cites:
           - source: saxo
             passage: 1 p. 31
@@ -659,6 +824,10 @@ myths:
             pages: [167]
             quotes:
               - text: Frigga preferred the splendour of her own apparel to the divine honours of her husband, and submitted herself to the embraces of one of her servants ; and it was by this man's device she broke down the image
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:9fbd90f61dc74a74
       - id: golden-image-5
         text:
           en: Odin goes into exile in shame and returns after her death.
@@ -674,6 +843,10 @@ myths:
                 page: 167
               - text: The death of Odin's wife revived the ancient splendour of his name, and seemed to wipe out the disgrace upon his deity ; so, returning from exile
                 page: 168
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:c94917738fc64a53
 
 variants:
   - id: v-brothers
@@ -701,6 +874,10 @@ variants:
                 page: 242
               - text: both of them took his wife Frigg to themselves.
                 page: 242
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:4faaf05d3546534e
       - id: v-brothers-2
         text:
           en: Then he comes home and takes her back.
@@ -712,3 +889,14 @@ variants:
             pages: [242]
             quotes:
               - text: both of them took his wife Frigg to themselves. Odin soon after returned home, and took his mfe back.
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:d06818491a2c6b14
+
+flags:
+  - note: "Name in running text. The guide (section 12) allows only the main name there, whatever the book prints. Recommended: write Frigg for Frigga in golden-image-1, golden-image-2 and golden-image-4; the form Frigga stays among the other spellings."
+    by: checker
+    date: 2026-12-24
+    status: resolved
+    answer: "Done as recommended (standing rule of the owner, 2026-12-24)."

@@ -24,6 +24,10 @@ symbols:
         pages: [141]
         quotes:
           - text: Hringhorn was the name of Balder's ship
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:6e5e754375d4c6db
   - id: white-plant
     name:
       en: a white plant
@@ -35,6 +39,10 @@ symbols:
         pages: [91]
         quotes:
           - text: there is a plant so white that it is likened unto Balder's brow, and it is the whitest of all plants.
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:2ff41c6157e8f87a
 relatives:
   - id: parent-odin
     kind: parent
@@ -56,6 +64,10 @@ relatives:
         pages: [91]
         quotes:
           - text: Odin's second son is Balder
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:9d20b1aa6a1335a3
   - id: parent-frigg
     kind: parent
     name:
@@ -83,6 +95,10 @@ relatives:
         pages: [168]
         quotes:
           - text: Ddins Weib, Balders Mutter
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:f8661c0f363500dc
   - id: sibling-thor
     kind: sibling
     name:
@@ -103,6 +119,10 @@ relatives:
         pages: [54]
         quotes:
           - text: I saw for Baldr, the bleeding god, The son of Othin
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:e6c9ebf88e17a647
   - id: sibling-hod
     kind: sibling
     name:
@@ -122,6 +142,10 @@ relatives:
         pages: [150]
         quotes:
           - text: Man nennt ihn den Blinden Aſen, Baldrs Täter, den Miftelzweig:Schügen, Odins Sohn
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:f39f21a0ee6771d7
   - id: sibling-hermod
     kind: sibling
     name:
@@ -135,6 +159,10 @@ relatives:
         quotes:
           - text: Thereupon Hermod proceeded to the hall
           - text: saw there sitting on the foremost seat his brother Balder
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:638f9698458b3c74
   - id: sibling-vali
     kind: sibling
     name:
@@ -147,6 +175,10 @@ relatives:
         pages: [267]
         quotes:
           - text: When Baldr o’er the hill of death was bowed ; And this to avenge was Vali swift, When his brother’s slayer soon he slew.
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:1c0506d851d94512
   - id: consort-nanna
     kind: consort
     name:
@@ -159,6 +191,10 @@ relatives:
         pages: [142]
         quotes:
           - text: Balder's corpse was borne out on the ship ; and when his wife, Nanna, daughter of Nep, saw this
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:9bc40e15136e6c47
   - id: child-forseti
     kind: child
     name:
@@ -171,6 +207,10 @@ relatives:
         pages: [97]
         quotes:
           - text: Forsete is a son of Balder and Nanna
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:a9adf80561bf7980
 
 summary:
   - id: s1
@@ -198,9 +238,13 @@ summary:
         pages: [54]
         quotes:
           - text: The death of Baldr, the son of Othin and Frigg
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:dcf170ae6b7b0ff2
   - id: s2
     text:
-      en: His home, Breidablik, is in heaven, and nothing unclean may enter it.
+      en: His home, Breidablik, is in heaven, and nothing unclean can enter it.
     cites:
       - source: poetic-edda
         work: grimnismol
@@ -219,6 +263,11 @@ summary:
             page: 91
           - text: He inhabits the place in heaven called Breidablik, and there nothing unclean can enter.
             page: 92
+    check:
+      verdict: partly
+      note: '"May enter" reads as a ban. The cited line says that nothing unclean "can enter". Recommended: "His home, Breidablik, is in heaven, and nothing unclean can enter it."'
+      date: 2026-12-24
+      fingerprint: sha256:207de35bd4d2a5a7
   - id: s3
     text:
       en: When he dreams that his life is in danger, Frigg makes almost everything swear not to hurt him.
@@ -235,6 +284,10 @@ summary:
             page: 139
           - text: a little shrub that is called the mistletoe, that seemed to me too young to exact an oath from.
             page: 140
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:3541636b6bf1a28d
   - id: s4
     text:
       en: But the mistletoe has not sworn, and through [[loki|Loki]]'s trick the blind god Hod kills Baldr with it.
@@ -255,6 +308,10 @@ summary:
         pages: [97]
         quotes:
           - text: Hoder higlit one of the asas, who is blind
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:f439bda873f33e1f
   - id: s5
     text:
       en: He stays with [[hel|Hel]], the goddess of the dead, until after [[glossary:ragnarok|Ragnarok]], the end of the world.
@@ -284,6 +341,18 @@ summary:
         pages: [236]
         quotes:
           - text: dwelling of Hel, goddess of the dead.
+      - source: edition-notes
+        work: prose-edda
+        passage: p. 286
+        volume: prose-edda
+        pages: [294]
+        quotes:
+          - text: Ragnarok. The last day; the dissolution of the gods and the world
+    check:
+      verdict: partly
+      note: 'The cited lines do not name Ragnarok, and a sentence of the summary stands alone. Paragraph 58 says only that the earth rises again and that Balder comes from Hel. Recommended: keep the sentence and add the citation edition-notes, prose-edda p. 286, scan page 294, with the quote "Ragnarok. The last day; the dissolution of the gods and the world", as in return-3.'
+      date: 2026-12-24
+      fingerprint: sha256:e9d6acc0d84bf6f3
 
 myths:
   - id: dreams
@@ -317,6 +386,10 @@ myths:
             quotes:
               - text: Nad tym radzili potężni władzcy, za co Baldera, złe sny dręczyły
                 fromImage: true
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:d5080627e2d88f28
       - id: dreams-2
         text:
           en: Odin rides to the house of Hel and wakes a wise-woman from her grave with magic.
@@ -330,6 +403,10 @@ myths:
               - text: Then Othin rose, the enchanter old
               - text: Till the house so high of Hel he reached.
               - text: There, he knew well, was the wise-woman’s grave ; Magic he spoke and mighty charms, Till spell-bound she rose
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:26d1fe87bb84c23a
       - id: dreams-3
         text:
           en: He asks for whom the benches there are bright with rings.
@@ -343,6 +420,10 @@ myths:
               - text: Othin spake
               - text: Speak thou of hell
               - text: For whom are the benches bright with rings, And the platforms gay bedecked with gold?
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:b9ebc98d0aa6470f
       - id: dreams-4
         text:
           en: The wise-woman answers that the mead there is brewed for Baldr.
@@ -354,6 +435,10 @@ myths:
             pages: [237]
             quotes:
               - text: "The Wise-Woman spake: 7. “Here for Baldr the mead is brewed"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:410eb1496c0dbf61
       - id: dreams-5
         text:
           en: She foretells that Hod will kill Baldr and that Vali, another son of Odin, will avenge him.
@@ -374,6 +459,10 @@ myths:
                 page: 238
               - text: Till the slayer of Baldr he brings to the flames.
                 page: 239
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:b24f6571f2e5c799
   - id: mistletoe
     title:
       en: The oaths and the mistletoe
@@ -389,6 +478,10 @@ myths:
             pages: [139]
             quotes:
               - text: When he told these dreams to the asas they took counsel together, and it was decided that they should seek peace for Balder against all kinds of harm.
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:bee4c451f508ffda
       - id: mistletoe-2
         text:
           en: Frigg makes fire, water, metals, stones, trees, sicknesses and animals swear not to hurt him.
@@ -400,6 +493,10 @@ myths:
             pages: [139]
             quotes:
               - text: So Frigg ex- acted an oath from fire, water, iron and all kinds of metal, stones, earth, trees, sicknesses, beasts, birds and creeping things, that they should not hurt Balder.
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:916336e4517f46b2
       - id: mistletoe-3
         text:
           en: Now the gods amuse themselves by shooting and throwing stones at Baldr, for nothing harms him.
@@ -411,6 +508,10 @@ myths:
             pages: [139]
             quotes:
               - text: it became the pastime of Balder and the asas that he should stand up at their meetings while some of them should shoot at him, others should hew at him, while others should throw stones at him ; but no matter what they did, no harm came to him
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:425ee2fac76155ca
       - id: mistletoe-4
         text:
           en: This displeases Loki, and he goes to Frigg in the shape of a woman.
@@ -425,6 +526,10 @@ myths:
                 page: 139
               - text: displeased him very much that Balder was not scathed. So he went to Frigg, in Fensal, having taken on himself the likeness of a woman.
                 page: 140
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:7fe951d251e6a597
       - id: mistletoe-5
         text:
           en: Frigg tells the woman that one little plant, the mistletoe, seemed to her too young to swear.
@@ -436,6 +541,10 @@ myths:
             pages: [140]
             quotes:
               - text: "Then asked the woman : Have all things taken an oath to spare Balder? Frigg answered : West of Valhal there grows a little shrub that is called the mistletoe, that seemed to me too young to exact an oath from."
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:79f6ef50b7b829bc
       - id: mistletoe-6
         text:
           en: Loki pulls up the mistletoe and offers it to Hod, who is blind and stands apart without a weapon.
@@ -448,6 +557,10 @@ myths:
             quotes:
               - text: Loke went and pulled up the mistletoe and proceeded to the meeting. Hoder stood far to one side in the ring of men, because he was blind.
               - text: "Because I do not see where he is, and furthermore I have no weapons. Then said Loke : Do like the others and show honor to Balder; I will show you where he stands ; shoot at him with this wand."
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:68fe2a841ee26ff1
       - id: mistletoe-7
         text:
           en: Guided by Loki, Hod shoots, and Baldr falls dead.
@@ -459,6 +572,10 @@ myths:
             pages: [140]
             quotes:
               - text: Hoder took the mistletoe and shot at Balder under the guidance of Loke. The dart pierced him and he fell dead to the ground.
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:66e89f253a1432c1
       - id: mistletoe-8
         text:
           en: The gods cannot take revenge there, because the place of their meeting is holy.
@@ -473,6 +590,10 @@ myths:
                 page: 140
               - text: being assembled in a holy peace-stead, no one could take vengeance.
                 page: 141
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:27a7353601184b85
   - id: funeral
     title:
       en: The funeral ship
@@ -489,6 +610,10 @@ myths:
             quotes:
               - text: Hringhorn was the name of Balder's ship
               - text: The gods wanted to launch it and make Balder's bale-fire thereon, but they could not move it.
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:977c058546a1aef9
       - id: funeral-2
         text:
           en: They send for the giantess Hyrrokkin, who comes riding on a wolf, with serpents for reins.
@@ -500,6 +625,10 @@ myths:
             pages: [141]
             quotes:
               - text: Then they sent to Jotunheim after the giantess whose name is Hyrrokken. She came riding on a wolf, and had twisted serpents for reins.
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:c9bc5e1e46cf3766
       - id: funeral-3
         text:
           en: She launches the ship with one push, so hard that fire springs from the rollers and the earth shakes.
@@ -511,6 +640,10 @@ myths:
             pages: [142]
             quotes:
               - text: Hyrrokken went to the prow and launched the ship with one single push, but the motion was so violent that fire sprang from the underlaid rollers and all the earth shook.
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:884f2cfa3747a522
       - id: funeral-4
         text:
           en: Baldr's wife, Nanna, dies of grief and is laid on the pyre too.
@@ -522,6 +655,10 @@ myths:
             pages: [142]
             quotes:
               - text: Balder's corpse was borne out on the ship ; and when his wife, Nanna, daughter of Nep, saw this, her heart was broken with grief and she died. She was borne to the funeral-pile and cast on the fire.
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:61b405f9af48510e
       - id: funeral-5
         text:
           en: "[[thor|Thor]] blesses the pyre with his hammer, [[glossary:mjolnir|Mjolnir]]."
@@ -534,6 +671,10 @@ myths:
             quotes:
               - text: Then Thor became wroth, grasped his hammer
               - text: Thor stood by and hal- lowed the pile with Mjolner.
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:b1e0139debaf283d
       - id: funeral-6
         text:
           en: Odin lays his gold ring, [[glossary:draupnir|Draupnir]], on it, and Baldr's horse is led there as well.
@@ -546,6 +687,10 @@ myths:
             quotes:
               - text: Odin laid on the funeral-pile his gold ring, Draupner
               - text: Balder's horse, fully caparisoned, was led to his master's pile.
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:a9279f9e41d07a90
       - id: funeral-7
         text:
           en: In the *Poetic Edda*, a giant says that no man can tell what Odin said in Baldr's ear before the fire.
@@ -578,6 +723,10 @@ myths:
             pages: [123]
             quotes:
               - text: "His son: Baldr."
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:619c3cf5789b12d2
   - id: ride
     title:
       en: Hermod's ride to Hel
@@ -593,6 +742,10 @@ myths:
             pages: [141]
             quotes:
               - text: Frigg spoke and asked who there might be among the asas who desired to win all her love and good will by riding the way to Hel and trying to find Balder, and offering Hel a ran- som if she would allow Balder to return home again to Asgard.
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:6190173735e4c688
       - id: ride-2
         text:
           en: Baldr's brother Hermod takes Odin's horse, [[glossary:sleipnir|Sleipnir]], and rides for nine nights through dark valleys.
@@ -612,6 +765,10 @@ myths:
             quotes:
               - text: But of Hermod it is to be told that he rode nine nights through deep and dark valleys
               - text: saw there sitting on the foremost seat his brother Balder
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:4846ca87001d9d12
       - id: ride-3
         text:
           en: The horse leaps over Hel's gate, and in her hall Hermod finds Baldr in the foremost seat.
@@ -625,6 +782,10 @@ myths:
               - text: Then Hermod rode on till he came to Hel's gate.
               - text: the horse leaped over the gate
               - text: Thereupon Hermod proceeded to the hall and alighted from his steed. He went in, and saw there sitting on the foremost seat his brother Balder.
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:0de3205bba31225e
       - id: ride-4
         text:
           en: Hel will let Baldr go if all things, living and dead, weep for him.
@@ -639,6 +800,10 @@ myths:
                 page: 143
               - text: If all things, said she, both quick and dead, will weep for him, then he shall go back to the asas
                 page: 144
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:14ce7157b8a2b128
       - id: ride-5
         text:
           en: Baldr sends Draupnir back to Odin as a keepsake, and Nanna sends gifts to Frigg.
@@ -650,6 +815,10 @@ myths:
             pages: [144]
             quotes:
               - text: Hermod arose, and Balder accompanied him out of the hall. He took the ring Draupner and sent it as a keepsake to Odin. Nanna sent Frigg a kerchief and other gifts
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:1377519739fddedc
       - id: ride-6
         text:
           en: The gods send messengers over all the world, and people, animals, stones, trees and metals weep for Baldr.
@@ -661,6 +830,10 @@ myths:
             pages: [144]
             quotes:
               - text: Then the asas sent messengers over all the world, praying that Balder might be wept out of Hel's power. All things did so, — men and beasts, the earth, stones, trees and all metals
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:5dbbb174a971042c
       - id: ride-7
         text:
           en: But a giantess named Thok refuses, and so he has to stay with Hel.
@@ -680,6 +853,10 @@ myths:
             quotes:
               - text: giantess (gygr= ogress) whose name was Thok. They requested her to weep Balder from Hel; but she answered
               - text: Let Hel keep what she has!
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:c03063cc7409ca94
       - id: ride-8
         text:
           en: The *Prose Edda* says that people generally believe Thok to be Loki.
@@ -694,6 +871,10 @@ myths:
                 page: 144
               - text: It is generally believed tliat this Thok was Loke
                 page: 145
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:471634002c2a64ca
   - id: return
     title:
       en: Revenge and return
@@ -709,6 +890,10 @@ myths:
             pages: [238]
             quotes:
               - text: Rind bears Vali in Vestrsalir, And one night old fights Othin’s son;
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:59bd3e6251042cc3
       - id: return-2
         text:
           en: He kills Hod and so avenges his brother Baldr.
@@ -728,6 +913,10 @@ myths:
             quotes:
               - text: Hoth thither bears
               - text: of Baldr become,
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:a281d934fa53166b
       - id: return-3
         text:
           en: At Ragnarok the earth sinks into the sea, and afterwards it rises again, green and new.
@@ -747,6 +936,10 @@ myths:
             pages: [294]
             quotes:
               - text: Ragnarok. The last day; the dissolution of the gods and the world
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:10b69862d6487445
       - id: return-4
         text:
           en: Then Baldr and Hod come back from Hel and live together in Odin's hall.
@@ -773,6 +966,10 @@ myths:
             pages: [65]
             quotes:
               - text: "Hropt: another name for Othin. His “battle-hall” is Valhall."
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:232a7cb8a2050e73
       - id: return-5
         text:
           en: In the *Prose Edda*, they sit with the other gods who are left and talk of what happened long ago.
@@ -785,13 +982,17 @@ myths:
             quotes:
               - text: Vidar and Vale live.
               - text: Then come Balder and Hoder from Hel. They all sit together and talk about the things that happened aforetime
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:d4bf5a1dadc2fdbf
   - id: saxo-story
     title:
-      en: Balder and Hother in Saxo
+      en: Baldr and Hother in Saxo
     claims:
       - id: saxo-story-1
         text:
-          en: Saxo's *Danish History* tells of Balder, a son of Odin, and holds that such gods are gods in name only.
+          en: Saxo's *Danish History* tells of Baldr, a son of Odin, and holds that such gods are gods in name only.
         cites:
           - source: saxo
             passage: 3 p. 84
@@ -808,9 +1009,13 @@ myths:
                 page: 224
               - text: We call them gods in a supposititious rather than in a real sense
                 page: 225
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:804b67f7ac3b6396
       - id: saxo-story-2
         text:
-          en: Balder falls in love with Nanna, but she loves Hother, a young man brought up by her father, King Gewar.
+          en: Baldr falls in love with Nanna, but she loves Hother, a young man brought up by her father, King Gewar.
         cites:
           - source: saxo
             passage: 3 p. 83–84
@@ -823,9 +1028,13 @@ myths:
                 page: 219
               - text: Balder the son of Odin was troubled at the sight of Nanna bathing, and was seized with boundless love.
                 page: 220
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:a5e0a72b691fc5d1
       - id: saxo-story-3
         text:
-          en: She refuses Balder, saying that a god cannot marry a mortal.
+          en: She refuses Baldr, saying that a god cannot marry a mortal.
         cites:
           - source: saxo
             passage: 3 p. 87
@@ -834,9 +1043,13 @@ myths:
             quotes:
               - text: Balder entered the country of Gewar armed, in order to sue for Nanna.
               - text: She replied, that a god could not wed with a mortal
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:379a723447e2ab99
       - id: saxo-story-4
         text:
-          en: In a sea battle Odin, Thor and other gods fight for Balder, until Hother cuts through the handle of Thor's club.
+          en: In a sea battle Odin, Thor and other gods fight for Baldr, until Hother cuts through the handle of Thor's club.
         cites:
           - source: saxo
             passage: 3 p. 88
@@ -847,6 +1060,10 @@ myths:
               - text: for Odin and Thor and the holy array of the gods fought for Balder.
               - text: Thor was swinging his club with marvellous might
               - text: Hother, though his line had already fallen back, darted up, hewed off the club at the haft
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:1195a2189cbc2afb
       - id: saxo-story-5
         text:
           en: The gods flee, and Hother takes Nanna to Sweden as his queen.
@@ -864,9 +1081,13 @@ myths:
                 page: 225
               - text: he brought his new queen back to Sweden
                 page: 225
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:eebe2ac264f3c8c4
       - id: saxo-story-6
         text:
-          en: Balder defeats Hother in later battles, but at last Hother meets him and stabs him in the side.
+          en: Baldr defeats Hother in later battles, but at last Hother meets him and stabs him in the side.
         cites:
           - source: saxo
             passage: 3 p. 91
@@ -883,9 +1104,13 @@ myths:
                 page: 228
               - text: meeting Balder plunged his sword into his side, and laid him low half-dead.
                 page: 229
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:52613437e7ab9999
       - id: saxo-story-7
         text:
-          en: Three days later Balder dies of the wound, and his army buries him in a mound.
+          en: Three days later Baldr dies of the wound, and his army buries him in a mound.
         cites:
           - source: saxo
             passage: 3 p. 93
@@ -893,6 +1118,10 @@ myths:
             pages: [229]
             quotes:
               - text: when three days had passed, Balder perished from the excessive torture of his wound ; and his body was given a royal funeral, the army causing it to be buried in a barrow which they had made.
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:fc9437773322c57e
 
 variants:
   - id: v-domain
@@ -922,6 +1151,10 @@ variants:
               - text: Odin took up his residence at the Mselare lake, at the place now called Sigtun.
               - text: To the temple gods he gave also domains.
               - text: Baldor in Breidablik; to all of them he gave good domains.
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:38f35e488fcc9280
   - id: v-boe
     of: return-2
     title:
@@ -929,7 +1162,7 @@ variants:
     claims:
       - id: v-boe-1
         text:
-          en: In Saxo's *Danish History*, Balder is avenged by Boe, Odin's son by Rinda, who kills Hother in battle.
+          en: In Saxo's *Danish History*, Baldr is avenged by Boe, Odin's son by Rinda, who kills his slayer, Hother, in battle.
         cites:
           - source: saxo
             passage: 3 p. 99–100
@@ -944,6 +1177,10 @@ variants:
                 page: 236
               - text: Then he met Boe in battle and was killed
                 page: 236
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:0a0fd9b8a684f38a
 
 notKnown: [domains]
 
@@ -953,3 +1190,8 @@ flags:
     date: 2026-12-24
     status: resolved
     answer: "Yes: nothing is stretched into a domain (standing rule of the owner, 2026-12-24)."
+  - note: 'Name in running text. The guide (section 12) allows only the main name there, whatever the book prints, and the page of Odin writes Baldr for Saxo''s Balder too. Recommended: write Baldr for Balder in the title and the seven sentences of "Balder and Hother in Saxo" and in v-boe-1. In v-boe-1 also say who Hother is: "In Saxo''s *Danish History*, Baldr is avenged by Boe, Odin''s son by Rinda, who kills his slayer, Hother, in battle."'
+    by: checker
+    date: 2026-12-24
+    status: resolved
+    answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
