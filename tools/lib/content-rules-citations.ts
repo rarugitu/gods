@@ -8,9 +8,13 @@
 //   as far as a script can tell, with the stored words;
 // - the address of the passage agrees with the passage index.
 //
+// The words a page shows are compared with the stored ones one by one
+// (content-shown-words.ts).
+//
 // The comparison of quote and page is `findQuote` of the source library, with
 // its documented normalisation (sources/README.md) and nothing looser.
 
+import { editDistance } from "./content-distance.ts";
 import type { ContentModel } from "./content-model.ts";
 import { isOurTranslation } from "./content-model.ts";
 import type {
@@ -24,10 +28,14 @@ import { collector, excerpt, passageRule } from "./content-rules-core.ts";
 import type { AddFinding, Finding, RuleInput } from "./content-rules-core.ts";
 import type { LibraryAccess, VolumeInfo } from "./content-rules-library.ts";
 import { allDocs } from "./content-model.ts";
+import { compareShownWords } from "./content-shown-words.ts";
+import type { WordDifference } from "./content-shown-words.ts";
 import type { ExcludedChecker } from "./excluded-text.ts";
 import { findQuote, findSplitQuote } from "./library.ts";
 import type { Page, Volume } from "./library.ts";
 import { OPTIONAL_HYPHEN, normaliseForSearch, quotePattern } from "./text.ts";
+
+export { editDistance };
 
 // ---------------------------------------------------------------------------
 // Volume and source
@@ -292,23 +300,6 @@ function letters(text: string): string {
   return fold(text.normalize("NFC")).replace(/[^\p{L}\p{N}]/gu, "");
 }
 
-/** The number of single-letter changes that turn one text into the other. */
-export function editDistance(a: string, b: string): number {
-  let previous = Array.from({ length: b.length + 1 }, (_, i) => i);
-  for (let i = 1; i <= a.length; i++) {
-    const current = [i];
-    for (let j = 1; j <= b.length; j++) {
-      const change =
-        (previous[j - 1] ?? 0) + (a.charAt(i - 1) === b.charAt(j - 1) ? 0 : 1);
-      current.push(
-        Math.min(change, (previous[j] ?? 0) + 1, (current[j - 1] ?? 0) + 1),
-      );
-    }
-    previous = current;
-  }
-  return previous[b.length] ?? 0;
-}
-
 /** The longest texts whose letters are compared one by one. */
 const COMPARE_LIMIT = 2000;
 /** The share of the letters of a quote that its shown form may change. */
@@ -318,10 +309,9 @@ const BRACKET_ALLOWANCE = 12;
 
 /**
  * Compares the words a page shows with the stored words they rewrite (a
- * modernised spelling, or a recognition error put right). Only what a
- * script can tell is reported: the number of lines, the number of words,
- * and whether the letters differ by more than spelling could explain.
- * Whether each change is one the content guide allows is left to people.
+ * modernised spelling, or a recognition error put right) as a whole: the
+ * number of lines, the number of words, and whether the letters differ by
+ * more than spelling could explain. `checkShownWords` compares word by word.
  */
 function shownFormFaults(
   stored: string,
@@ -365,10 +355,57 @@ function shownFormFaults(
   return out;
 }
 
+/** One difference of words, for the person who has to answer it. */
+function differenceMessage(found: WordDifference, pages: string): string {
+  const place = found.after === "" ? "at its start" : `after "${found.after}"`;
+  const look = `Look at the page image (${pages})`;
+  switch (found.kind) {
+    case "changed":
+      return `the page shows "${excerpt(found.shown, 80)}" where the stored text has "${excerpt(found.stored, 80)}" (${place}). ${look}: only a recognition error or a spelling the content guide allows may be corrected without a mark; any other changed word stands in square brackets`;
+    case "missing":
+      return `the page leaves out "${excerpt(found.stored, 80)}" (${place}), and nothing marks it. ${look}: words of the book that are left out are marked "[...]"`;
+    case "added":
+      return `the page adds "${excerpt(found.shown, 80)}" (${place}), which the stored text does not have. ${look}: a word that is not in the book stands in square brackets`;
+  }
+}
+
+/**
+ * The words a page shows as the words of the edition, against the stored
+ * ones, word by word. Each difference is a finding with both words: a script
+ * cannot tell a recognition error that was put right from a word that was
+ * changed, so a person answers it on the page image.
+ */
+function checkShownWords(
+  add: AddFinding,
+  doc: ContentDoc,
+  path: readonly PathSegment[],
+  stored: string,
+  shown: string,
+  lang: string,
+  pages: readonly number[],
+): void {
+  const where = `scan page${pages.length === 1 ? "" : "s"} ${pages.join(", ")}`;
+  const compared = compareShownWords(stored, shown, lang);
+  for (const found of compared.differences) {
+    add("shown-differs", doc, path, differenceMessage(found, where));
+  }
+  for (const found of compared.bracketed) {
+    add(
+      "shown-bracketed",
+      doc,
+      path,
+      found.stored === ""
+        ? `the page shows "${found.shown}" for no word of the stored text: a word added, and marked as such`
+        : `the page shows "${found.shown}" for "${excerpt(found.stored, 80)}": a word changed, and marked as such`,
+    );
+  }
+}
+
 function checkShown(
   add: AddFinding,
   doc: ContentDoc,
   path: readonly PathSegment[],
+  cite: Citation,
   quote: Quote,
   volume: VolumeInfo | undefined,
   foundOn: Page | null,
@@ -422,6 +459,19 @@ function checkShown(
     if (shown.text !== undefined && !ours) {
       for (const fault of shownFormFaults(quote.text, shown.text)) {
         add(fault.code, doc, [...shownPath, "text"], fault.message);
+      }
+      // In another language than the edition's it is no wording of the book:
+      // "shown-language" says so, and there is nothing to compare.
+      if (volume === undefined || volume.languages.includes(code)) {
+        checkShownWords(
+          add,
+          doc,
+          [...shownPath, "text"],
+          quote.text,
+          shown.text,
+          code,
+          quote.page === undefined ? cite.pages : [quote.page],
+        );
       }
     }
   }
@@ -576,7 +626,15 @@ function checkCitation(
       `unknown volume "${cite.volume}": it is in neither the fetch plan nor the source library (known: ${known.join(", ") || "none"})`,
     );
     quotes.forEach((quote, i) => {
-      checkShown(add, doc, [...path, "quotes", i], quote, undefined, null);
+      checkShown(
+        add,
+        doc,
+        [...path, "quotes", i],
+        cite,
+        quote,
+        undefined,
+        null,
+      );
     });
     return;
   }
@@ -663,7 +721,7 @@ function checkCitation(
       volume === null || quote.fromImage === true
         ? null
         : checkQuote(add, doc, quotePath, cite, quote, volume, input.excluded);
-    checkShown(add, doc, quotePath, quote, info, foundOn);
+    checkShown(add, doc, quotePath, cite, quote, info, foundOn);
   });
 
   if (input.passages !== null) {
@@ -684,7 +742,13 @@ function checkCitation(
         const code = passageRule(answer);
         if (code === null || said.has(answer.message)) continue;
         said.add(answer.message);
-        add(code, doc, [...path, "passage"], answer.message);
+        add(
+          code,
+          doc,
+          [...path, "passage"],
+          answer.message,
+          answer.wholeVolume,
+        );
       }
     }
   }

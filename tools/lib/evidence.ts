@@ -292,6 +292,8 @@ export interface EvidenceFinding {
   passage?: string;
   /** What is wrong and what was expected. */
   message: string;
+  /** The volume, when the finding holds for all of it (finding-groups.ts). */
+  wholeVolume?: string;
 }
 
 const SEVERITY_ORDER: Record<Severity, number> = {
@@ -350,7 +352,12 @@ export function evidenceFinding(
   code: EvidenceCode,
   file: string,
   message: string,
-  more: { line?: number; path?: string; passage?: string } = {},
+  more: {
+    line?: number;
+    path?: string;
+    passage?: string;
+    wholeVolume?: string;
+  } = {},
 ): EvidenceFinding {
   const out: EvidenceFinding = {
     code,
@@ -361,6 +368,7 @@ export function evidenceFinding(
   };
   if (more.line !== undefined) out.line = more.line;
   if (more.passage !== undefined) out.passage = more.passage;
+  if (more.wholeVolume !== undefined) out.wholeVolume = more.wholeVolume;
   return out;
 }
 
@@ -656,6 +664,8 @@ export type AddEvidenceFinding = (
   code: EvidenceCode,
   path: readonly PathSegment[],
   message: string,
+  /** The volume, when the finding holds for all of it. */
+  wholeVolume?: string,
 ) => void;
 
 /** Collects the findings of one file, each with its line and its passage. */
@@ -664,10 +674,11 @@ export function evidenceCollector(loaded: LoadedEvidence): {
   add: AddEvidenceFinding;
 } {
   const findings: EvidenceFinding[] = [];
-  const add: AddEvidenceFinding = (code, path, message) => {
-    const more: { line?: number; path: string; passage?: string } = {
+  const add: AddEvidenceFinding = (code, path, message, wholeVolume) => {
+    const more: Parameters<typeof evidenceFinding>[3] = {
       path: pathText(path),
     };
+    if (wholeVolume !== undefined) more.wholeVolume = wholeVolume;
     const line = loaded.locate(path);
     if (line !== undefined) more.line = line;
     if (path[0] === "passages" && typeof path[1] === "number") {

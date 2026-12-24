@@ -83,9 +83,24 @@ export function citationSegments(
 /** A quote that the page prints, with the passage it is from. */
 export interface QuoteView {
   readonly text: string;
+  /**
+   * The lines of the quote: several for verse, one for prose. Only the words
+   * a file writes for the page (`shown.<language>.text`) have lines; the line
+   * breaks of a stored passage are those of the scan and mean nothing.
+   */
+  readonly lines: readonly string[];
   /** True for our own translation, which the page marks as ours. */
   readonly ours: boolean;
   readonly citation: readonly CitationSegment[];
+}
+
+/** The lines of a text written for the page; a text of one line stays as it is. */
+export function verseLines(text: string): string[] {
+  const lines = text
+    .split("\n")
+    .map((line) => line.trim())
+    .filter((line) => line !== "");
+  return lines.length > 1 ? lines : [text];
 }
 
 /** A numbered note: the citations of one statement. */
@@ -179,9 +194,19 @@ class PageBuilder {
   private quotesOf(cites: readonly Citation[] | undefined): QuoteView[] {
     const quotes: QuoteView[] = [];
     for (const cite of cites ?? []) {
-      for (const quote of shownQuotes(cite, this.lang)) {
-        quotes.push({ ...quote, citation: this.citation(cite) });
-      }
+      const written = (cite.quotes ?? [])
+        .map((quote) => quote.shown?.[this.lang])
+        .filter((shown) => shown !== undefined);
+      shownQuotes(cite, this.lang).forEach((quote, i) => {
+        quotes.push({
+          ...quote,
+          lines:
+            written[i]?.text === undefined
+              ? [quote.text]
+              : verseLines(quote.text),
+          citation: this.citation(cite),
+        });
+      });
     }
     return quotes;
   }

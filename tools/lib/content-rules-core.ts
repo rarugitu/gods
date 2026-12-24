@@ -13,6 +13,8 @@
 import { existsSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 
+import { godNamesFromRoot } from "./content-god-names.ts";
+import type { GodNames } from "./content-god-names.ts";
 import type { ContentModel } from "./content-model.ts";
 import { excludedCheckerFromRoot } from "./excluded-text.ts";
 import type { ExcludedChecker } from "./excluded-text.ts";
@@ -185,6 +187,18 @@ export const RULES = {
     release: "warning",
     about: "a shown quote differs from the stored quote by more than spelling",
   },
+  "shown-differs": {
+    draft: "warning",
+    release: "warning",
+    about:
+      "a word of a shown quote is another one than in the stored quote, is missing or was added: a recognition error put right, or a changed word; only the page image can tell",
+  },
+  "shown-bracketed": {
+    draft: "note",
+    release: "note",
+    about:
+      "a shown quote has a word in square brackets: which stored word it stands for",
+  },
   "passage-address": {
     draft: "error",
     release: "error",
@@ -346,6 +360,12 @@ export const RULES = {
     about:
       "a name of a god of another pantheon, tied to this one by a relation, stands in running text",
   },
+  "names-unreadable": {
+    draft: "error",
+    release: "error",
+    about:
+      "the name map (sources/names/) cannot be read, so the names of gods without a page were not looked for",
+  },
 } as const satisfies Record<string, RuleDef>;
 
 export type RuleCode = keyof typeof RULES;
@@ -361,6 +381,8 @@ export interface Finding {
   path: string;
   /** What is wrong and what was expected. */
   message: string;
+  /** The volume, when the finding holds for all of it (finding-groups.ts). */
+  wholeVolume?: string;
 }
 
 /** How severe a finding of a rule is; null when the rule does not report in this mode. */
@@ -420,6 +442,11 @@ export interface PassageAnswer {
   status: "ok" | "mismatch" | "invalid" | "unchecked" | "unlisted" | "failed";
   /** With `ok`: the answer is weaker than it looks; it is reported. */
   approximate?: boolean;
+  /**
+   * With `approximate`: the volume, when its line numbers are an estimate on
+   * every page and nothing else is in doubt.
+   */
+  wholeVolume?: string;
   /** In words; printed with every answer but a plain `ok`. */
   message: string;
 }
@@ -456,6 +483,11 @@ export interface RuleOptions {
    * root (sources/passages/excluded/).
    */
   excluded?: ExcludedChecker;
+  /**
+   * The gods and their recorded names. Default: the name map of the root
+   * (sources/names/); null where it has none.
+   */
+  names?: () => GodNames | null;
   /** The project root. Default: the root the model was loaded from. */
   root?: string;
   /**
@@ -478,6 +510,8 @@ export interface RuleInput {
   library: LibraryAccess;
   passages: PassageChecker | null;
   excluded: ExcludedChecker;
+  /** Throws a `NamesError` when the name map cannot be read. */
+  names: () => GodNames | null;
   readImage: (file: string) => Uint8Array | null;
   today: string;
   locate: (file: string, path: readonly PathSegment[]) => number | undefined;
@@ -512,6 +546,7 @@ export function ruleInput(
     library: options.library,
     passages: options.passages ?? null,
     excluded: options.excluded ?? excludedCheckerFromRoot(root),
+    names: options.names ?? (() => godNamesFromRoot(root)),
     readImage:
       options.readImage ??
       ((file) => {
@@ -529,6 +564,8 @@ export type AddFinding = (
   where: ContentDoc | string,
   path: readonly PathSegment[],
   message: string,
+  /** The volume, when the finding holds for all of it. */
+  wholeVolume?: string,
 ) => void;
 
 /**
@@ -541,7 +578,7 @@ export function collector(input: RuleInput): {
   add: AddFinding;
 } {
   const findings: Finding[] = [];
-  const add: AddFinding = (code, where, path, message) => {
+  const add: AddFinding = (code, where, path, message, wholeVolume) => {
     const approved =
       typeof where !== "string" &&
       Object.keys(where.approvals ?? {}).length > 0;
@@ -558,6 +595,7 @@ export function collector(input: RuleInput): {
     const line =
       typeof where === "string" ? undefined : input.locate(file, path);
     if (line !== undefined) finding.line = line;
+    if (wholeVolume !== undefined) finding.wholeVolume = wholeVolume;
     findings.push(finding);
   };
   return { findings, add };

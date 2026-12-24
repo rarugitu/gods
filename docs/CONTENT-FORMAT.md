@@ -289,6 +289,8 @@ What the check reports about a passage (`RULES` in `tools/lib/content-rules-core
 | `passage-unchecked` | Nothing can be said by the state of the index: the volume is not indexed, or the source has no scheme | note |
 | `passage-check-failed` | The check itself failed: the index is stale, cannot be read, or was written by hand and changed after it was sealed. Nothing is known about the address, so it is never a pass | error, in a draft too |
 
+In some volumes the line numbers of a text are an estimate on every page. `passage-approximate` then stands on every passage from it and says nothing about the single one, so the content check and the evidence check print one line per file and volume, with the number of passages. Read those passages on their scan pages. The counts and `--json` hold every note, and a note with any other reason is always printed on its own.
+
 The site marks "our translation" once per statement, as the PRD words it. The review sheet marks every citation of a group with `ourTranslation`, and lists a statement that rests only on such sources under "Needs your attention".
 
 **Quotes** do two jobs:
@@ -315,6 +317,27 @@ The site marks "our translation" once per statement, as the PRD words it. The re
 ```
 
 A quote is plain text: inline marks are not read in it. A quote that runs over a page break is cited as two quotes.
+
+**Verse** keeps its lines where the `text` under `shown.<lang>` has them, in the words of the edition and in our own translation. Write it as a block (`|-`), one line of the poem to a line:
+
+```yaml
+shown:
+  en:
+    text: |-
+      Testus was the first of the sample gods,
+      and he kept the lamp
+```
+
+The page and the review sheet print these lines one under the other. Spaces at the ends of a line and empty lines are dropped. So write prose on one line, or folded (`>-`): a line break in a block is a line break on the page. `shown: { en: {} }` prints the stored `text` as one paragraph, because its line breaks are those of the scan; verse therefore always needs a `text` of its own under `shown`.
+
+**Shown words against stored words.** Where a page shows the words of the edition (no `ours`, in a language of the volume), the content check compares `shown.<lang>.text` with the stored `text`, word by word:
+
+| Code | When | Severity |
+|---|---|---|
+| `shown-differs` | A word is another one, is missing or was added. The finding prints both words and the scan page | warning |
+| `shown-bracketed` | A word stands in square brackets: the finding says which stored word it replaces | note |
+
+No finding: punctuation and typographic marks, note marks of the scan, line breaks and words divided at the end of a line, words left out and marked `[...]`, and the spelling changes of the content guide, section 10.1 (as data in `tools/lib/content-spelling.json`). A corrected recognition error is a finding, because a script cannot tell it from a changed word. The Checker compares the word with the page image and answers the warning in the report of the pre-check. The format has no field for that answer, so the warning stays.
 
 **Text that is never quoted.** A volume may hold words of a translator who is not cleared for use. They are listed in `sources/passages/excluded/` (`sources/PASSAGES.md`, "Text that is never used"): today the stanzas by Genzmer in the German *Jüngere Edda*. A quote taken from one, shown or not, is an error in a draft too (`quote-excluded`), here and in the evidence files; the prose beside it may be quoted.
 
@@ -421,6 +444,7 @@ Rules the format check enforces:
 - **Variants.** `of` names something of the main version: not a variant, not a claim inside one, not a relative marked with a `variant`. "The main version cites the highest-ranked source" is then a comparison of two sets of citations: those of what `of` names (for a myth, all its claims) and those of the variant's own claims and of the relatives marked with it. The loader gives both sets (`variantTargets`, `variantStatements`, `bestRank`).
 - **Family trees** (phase 2) read `relatives`: the entries without `variant` are the main line, those with one are the other versions, each with its source.
 - **The page template** is: `original`, `otherNames`, `domains`, `symbols`, `relatives`, `myths`, `variants`, `image`, and the `sections` its pantheon lists in `pantheons.yaml`. `name` and `summary` are always needed. A part is either filled or listed in `notKnown`, never both; a part that is neither is *missing* and the page is not done (`templateStatus`). The site prints "not known from the sources" for a part listed in `notKnown`.
+- **Names of the other pantheon.** In sentences, titles, and the names of symbols and relatives, a name that belongs only to a god of a pantheon paired with the page's own is a warning (`name-other-pantheon`, from the content check). Two pantheons are paired by the relatives that lead from one to the other. The names come from the pages and from the name map (`sources/names/`), with the inflected forms these give; a form that no data gives is not found. No finding: a name both pantheons share, the page's own names and `otherNames`, a relative of the kind that pairs the two, a reference to that god's page, the title of a work (`*…*`) and a quote.
 - A Roman page with one line that points to the Greek page is a claim with a reference, cited or `exempt` as the content guide says.
 
 ## 7. Glossary entry

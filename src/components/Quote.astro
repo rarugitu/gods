@@ -1,6 +1,7 @@
 ---
 // A quote that the page prints, with the passage it is from. Our own
-// translation is marked as ours.
+// translation is marked as ours. Verse keeps its lines: a `br` parts them, so
+// that they stay apart where no style reaches.
 import Citation from "./Citation.astro";
 import { textsFor } from "../lib/i18n-texts.ts";
 import type { Language } from "../lib/site.ts";
@@ -17,7 +18,18 @@ const texts = textsFor(language);
 
 <figure class="quote">
   <blockquote>
-    <p>{quote.text}</p>
+    {quote.lines.length > 1 ? (
+      <p class="verse">
+        {quote.lines.map((line, index) => (
+          <Fragment>
+            {index > 0 && <br />}
+            <span class="verse-line">{line}</span>
+          </Fragment>
+        ))}
+      </p>
+    ) : (
+      <p>{quote.text}</p>
+    )}
   </blockquote>
   <figcaption>
     <Citation segments={quote.citation} />

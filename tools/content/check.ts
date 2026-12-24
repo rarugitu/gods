@@ -16,6 +16,10 @@
 //       Prints one JSON document instead: mode, findings, counts and, with
 //       --status, the state of every file.
 //
+// Where the line numbers of a whole volume are an estimate, the notes on its
+// passages are printed as one line per file and volume. The counts and --json
+// hold every one of them.
+//
 //   --root <dir>        the project root (the folder that holds content/,
 //                       docs/SOURCES.md and sources/) instead of the working
 //                       directory
@@ -49,6 +53,7 @@ import type {
   RuleOptions,
   Severity,
 } from "../lib/content-rules.ts";
+import { groupWholeVolumes } from "../lib/finding-groups.ts";
 
 interface Arguments {
   root: string;
@@ -128,7 +133,7 @@ export function printFindings(
   out: (line: string) => void,
 ): void {
   let file: string | null = null;
-  for (const finding of findings) {
+  for (const finding of groupWholeVolumes(findings)) {
     if (finding.file !== file) {
       file = finding.file;
       out(file);

@@ -183,6 +183,18 @@
   border-left: var(--focus-width) solid var(--color-line);
 }
 
+/* Verse: each line on a line of its own. What does not fit goes on indented,
+   so that it does not look like the next line. */
+.verse-line {
+  display: block;
+  padding-left: 1.5em;
+  text-indent: -1.5em;
+}
+
+.verse br {
+  display: none;
+}
+
 .quote figcaption,
 .image figcaption {
   font-size: var(--text-small);

@@ -688,9 +688,9 @@ test("the sample passes in draft mode, with its findings file by file", async ()
     '  note: the page template lacks "image": fill each part, or list it in "notKnown" when the listed sources say nothing about it [template-missing]',
   ]);
   assert.deepEqual(result.out.slice(-3), [
-    "warnings: 1",
-    "notes: 11",
-    "content check (draft mode): 11 files, 0 errors, 1 warning, 11 notes: passed",
+    "warnings: 2",
+    "notes: 12",
+    "content check (draft mode): 11 files, 0 errors, 2 warnings, 12 notes: passed",
   ]);
 });
 
@@ -717,7 +717,7 @@ test("a passage index whose checker cannot be loaded fails the check", async () 
   assert.equal(text.code, 1);
   assert.deepEqual(text.err, [
     "error: the passage index could not be loaded, so the addresses of citations were not checked (the bridge is broken)",
-    "content check (draft mode): 11 files, 0 errors, 1 warning, 11 notes: FAILED",
+    "content check (draft mode): 11 files, 0 errors, 2 warnings, 12 notes: FAILED",
   ]);
   const json = await run("--json");
   assert.equal(json.code, 1);
@@ -755,7 +755,7 @@ test("the sample fails in release mode: files are unwritten and unapproved", asy
   const result = await run("--root", SAMPLE, "--release", "--today", TODAY);
   assert.equal(result.code, 1);
   assert.deepEqual(result.err, [
-    "content check (release mode): 11 files, 10 errors, 5 warnings, 9 notes: FAILED",
+    "content check (release mode): 11 files, 10 errors, 6 warnings, 10 notes: FAILED",
   ]);
   assert.ok(result.out.includes("errors: 10"));
   assert.ok(
@@ -785,7 +785,7 @@ test("a root where everything is finished passes in release mode", async () => {
   assert.ok(result.out.includes("3 of 3 files ready for the release"));
   assert.equal(
     result.out[result.out.length - 1],
-    "content check (release mode): 3 files, 0 errors, 1 warning, 12 notes: passed",
+    "content check (release mode): 3 files, 0 errors, 2 warnings, 13 notes: passed",
   );
 });
 
@@ -802,7 +802,7 @@ test("an altered quote fails the check, with the file, the line and the code", a
   const result = await run("--root", root, "--today", TODAY);
   assert.equal(result.code, 1);
   assert.deepEqual(result.err, [
-    "content check (draft mode): 11 files, 1 error, 1 warning, 11 notes: FAILED",
+    "content check (draft mode): 11 files, 1 error, 2 warnings, 12 notes: FAILED",
   ]);
   const at = result.out.indexOf(SISTERS);
   assert.ok(at >= 0);
@@ -866,8 +866,8 @@ test("--json prints one document with the findings, the counts and the status", 
   };
   assert.equal(parsed.mode, "release");
   assert.equal(parsed.files, 11);
-  assert.deepEqual(parsed.count, { error: 10, warning: 5, note: 9 });
-  assert.equal(parsed.findings.length, 24);
+  assert.deepEqual(parsed.count, { error: 10, warning: 6, note: 10 });
+  assert.equal(parsed.findings.length, 26);
   assert.deepEqual(
     parsed.findings.find((finding) => finding.code === "approval-missing"),
     {
@@ -972,7 +972,7 @@ test("the tool runs as a script and sets the exit code", () => {
   assert.equal(passing.status, 0, passing.stderr);
   assert.match(
     passing.stdout,
-    /content check \(draft mode\): 11 files, 0 errors, 1 warning, 11 notes: passed\n$/,
+    /content check \(draft mode\): 11 files, 0 errors, 2 warnings, 12 notes: passed\n$/,
   );
   const failing = spawnSync(
     process.execPath,
@@ -982,7 +982,7 @@ test("the tool runs as a script and sets the exit code", () => {
   assert.equal(failing.status, 1);
   assert.match(
     failing.stderr,
-    /^content check \(release mode\): 11 files, 10 errors, 5 warnings, 9 notes: FAILED\n$/,
+    /^content check \(release mode\): 11 files, 10 errors, 6 warnings, 10 notes: FAILED\n$/,
   );
   const usage = spawnSync(process.execPath, [TOOL, "--frobnicate"], {
     encoding: "utf8",

@@ -728,6 +728,31 @@ test("a quote shown in modern spelling stands beside its stored form, the differ
   assert.match(quotes, /\*Fragmenta ficta\* 1 \(przekład własny\)/u);
 });
 
+test("verse stands line by line on the sheets, as on the page", () => {
+  const root = copyOfSample();
+  edit(root, TESTUS, (text) =>
+    text
+      .replace(
+        `                text: "[Testus], pierwszy z bogów prób, strzegł lampy"\n`,
+        "                text: |-\n                  [Testus], pierwszy z bogów prób,\n                  strzegł lampy\n",
+      )
+      .replace(
+        "                text: Testus keeps the lamp on the feigned mountain.\n",
+        "                text: |-\n                  Testus keeps the lamp\n                  on the feigned mountain.\n",
+      ),
+  );
+  // Our own translation, on the claim sheet.
+  assert.match(
+    sheetOf(root, "testian/testus", "en"),
+    /> Testus keeps the lamp\\\n\s*> on the feigned mountain\./u,
+  );
+  // The words of the edition, beside the stored form.
+  assert.match(
+    section(sheetOf(root, "testian/testus", "pl"), "sec-quotes"),
+    /\| Shown on the Polish page \| .*<strong>prób<\/strong>,<br>strzegł lampy \|/u,
+  );
+});
+
 test("a missing translation is shown as a gap", () => {
   const root = copyOfSample();
   edit(root, TESTUS, (text) =>

@@ -48,6 +48,15 @@ import type {
   Severity,
 } from "../../tools/lib/content-rules.ts";
 
+import {
+  declinedLike,
+  godNamesFromRoot,
+} from "../../tools/lib/content-god-names.ts";
+import type { GodNames } from "../../tools/lib/content-god-names.ts";
+import { compareShownWords } from "../../tools/lib/content-shown-words.ts";
+import { NamesError } from "../../tools/lib/names.ts";
+
+const REPOSITORY = fileURLToPath(new URL("../../", import.meta.url));
 const SAMPLE = fileURLToPath(
   new URL("./fixtures/content/sample", import.meta.url),
 );
@@ -136,6 +145,7 @@ interface RunOptions {
   mode?: Mode;
   library?: LibraryAccess;
   passages?: PassageChecker;
+  names?: () => GodNames | null;
   today?: string;
   sources?: SourceInfo[];
 }
@@ -149,6 +159,7 @@ function run(root: string, options: RunOptions = {}): Finding[] {
     library: options.library ?? libraryFromRoot(root),
     today: options.today ?? TODAY,
     ...(options.passages === undefined ? {} : { passages: options.passages }),
+    ...(options.names === undefined ? {} : { names: options.names }),
   });
 }
 
@@ -263,6 +274,49 @@ const HANDBOOK_CITE = `      - source: handbook
           - text: Others make Nulla his mother.`;
 
 const BALLAD_SHOWN = `text: "[Testus], pierwszy z bogów prób, strzegł lampy"`;
+
+/** Shows the quote of the Sample Sisters in the language of its edition, in these words. */
+function showSisters(opening: string): (text: string) => string {
+  const stored =
+    "          - text: The Sample Sisters, three in number, sang when a trial passed\n";
+  return swap(
+    stored,
+    `${stored}            shown:\n              en:\n                text: ${opening} sang when a trial passed\n`,
+  );
+}
+
+/** A name map that knows two gods of the names overlay who have no page. */
+const RECORDED: GodNames = {
+  gods: [
+    { key: "testian/testus", pantheon: "testian", id: "testus" },
+    { key: "testian/testia", pantheon: "testian", id: "testia" },
+    { key: "testian/fidelia", pantheon: "testian", id: "fidelia" },
+    { key: "mockish/testus", pantheon: "mockish", id: "testus" },
+    { key: "mockish/imitatia", pantheon: "mockish", id: "imitatia" },
+  ],
+  families: [
+    // Listed under one god, because a book prints it for that god too.
+    {
+      gods: ["testian/fidelia", "mockish/imitatia"],
+      languages: ["en"],
+      stem: "Imitatia",
+      endings: [""],
+    },
+    {
+      gods: ["testian/fidelia", "mockish/imitatia"],
+      languages: ["pl"],
+      stem: "Imitacj",
+      endings: ["a", "i", "ę"],
+    },
+    // Near to neither god: whose name it is cannot be told.
+    {
+      gods: ["testian/fidelia", "mockish/imitatia"],
+      languages: ["en"],
+      stem: "Pallor",
+      endings: [""],
+    },
+  ],
+};
 
 const CASES: Case[] = [
   // --- 1. Every page exists in every language -----------------------------
@@ -925,6 +979,34 @@ const CASES: Case[] = [
         ),
       );
     },
+  },
+  {
+    name: "a shown quote with another word than the stored quote",
+    code: "shown-differs",
+    file: SISTERS,
+    severity: "warning",
+    message:
+      /^the page shows "four" where the stored text has "three" \(after "The Sample Sisters"\)\. Look at the page image \(scan page [0-9]+\): only a recognition error/,
+    path: "summary[0].cites[0].quotes[0].shown.en.text",
+    breakIt: (root) => {
+      edit(root, SISTERS, showSisters("The Sample Sisters, four in number,"));
+    },
+    pass: {
+      // Other signs, and words left out where the mark for it stands.
+      change: (root) => {
+        edit(root, SISTERS, showSisters("The Sample Sisters [...] in number;"));
+      },
+    },
+  },
+  {
+    name: "a word in brackets is listed with the word it stands for",
+    code: "shown-bracketed",
+    file: TESTUS,
+    severity: "note",
+    message:
+      /^the page shows "\[Testus\]" for "Probus": a word changed, and marked as such$/,
+    path: "summary[0].cites[1].quotes[0].shown.pl.text",
+    pass: { file: SISTERS },
   },
   {
     name: "a passage that the passage index puts on another page",
@@ -1958,6 +2040,65 @@ const CASES: Case[] = [
       );
     },
   },
+  {
+    name: "the recorded name of a god of the other pantheon who has no page",
+    code: "name-other-pantheon",
+    file: TESTUS,
+    severity: "warning",
+    message: /^"Imitatia" is a name of "mockish\/imitatia"/,
+    path: "relatives[0].name.en",
+    overlay: "names",
+    options: () => ({ names: () => RECORDED }),
+    breakIt: (root) => {
+      edit(root, TESTUS, (text) => {
+        // The first relative has a page, so the name goes to one without.
+        const at = text.indexOf("relatives:");
+        return (
+          text.slice(0, at) +
+          text
+            .slice(at)
+            .replace(
+              "relatives:\n",
+              'relatives:\n  - id: rel-planted\n    kind: parent\n    name: { en: Imitatia, pl: Fidelia }\n    cites:\n      - source: testament\n        work: trials\n        passage: "1"\n        volume: testament-1\n        pages: [1]\n',
+            )
+        );
+      });
+    },
+  },
+  {
+    name: "a declined form that the name map gives",
+    code: "name-other-pantheon",
+    file: TESTUS,
+    severity: "warning",
+    message: /^"Imitację" is a name of "mockish\/imitatia"/,
+    path: "myths[0].title.pl",
+    overlay: "names",
+    options: () => ({ names: () => RECORDED }),
+    breakIt: (root) => {
+      edit(
+        root,
+        TESTUS,
+        swap(
+          "pl: Ponowne zapalenie lampy }",
+          "pl: Ponowne zapalenie lampy przez Imitację }",
+        ),
+      );
+    },
+  },
+  {
+    name: "a name map that cannot be read",
+    code: "names-unreadable",
+    file: "sources/names",
+    severity: "error",
+    message: /^the name map cannot be read, .*: a fault$/,
+    path: "",
+    options: () => ({ names: () => null }),
+    failOptions: () => ({
+      names: () => {
+        throw new NamesError(["a fault"]);
+      },
+    }),
+  },
 ];
 
 function findingsOf(findings: Finding[], code: RuleCode, file: string) {
@@ -2026,7 +2167,9 @@ test("the sample has no errors while it is written", () => {
     findings
       .filter((finding) => finding.severity === "warning")
       .map((finding) => `${finding.file} ${finding.code}`),
-    [`${TESTUS} cites-without-quote`],
+    // "bogow prob" shown as "bogów prób": the scan lost the marks, or the
+    // book has none. The list of allowed spellings does not name it.
+    [`${TESTUS} cites-without-quote`, `${TESTUS} shown-differs`],
   );
 });
 
@@ -2400,6 +2543,307 @@ test("another spelling of the page's own god does not excuse the name of the oth
   assert.equal(found.length, 1);
   assert.equal(found[0]?.path, "summary[0].text.en");
   assert.equal(found[0]?.severity, "warning");
+});
+
+// ---------------------------------------------------------------------------
+// The words of a shown quote
+
+/** The differences as `stored→shown`, in the order of the quote. */
+function differences(stored: string, shown: string, lang = "en"): string[] {
+  return compareShownWords(stored, shown, lang).differences.map(
+    (found) => `${found.stored}→${found.shown}`,
+  );
+}
+
+test("a changed, a missing and an added word are found, with both words", () => {
+  const stored = "he had overcome by might his father";
+  assert.deepEqual(differences(stored, "he had overcome by guile his father"), [
+    "might→guile",
+  ]);
+  assert.deepEqual(differences(stored, "he had overcome his father"), [
+    "by might→",
+  ]);
+  assert.deepEqual(
+    differences(stored, "he had overcome by might his great father"),
+    ["→great"],
+  );
+  assert.deepEqual(differences("he was not angry", "he was angry"), ["not→"]);
+  // One letter is enough, and so is a capital or an apostrophe.
+  assert.deepEqual(differences("the night fell", "the might fell"), [
+    "night→might",
+  ]);
+  assert.deepEqual(differences("the gods", "the Gods"), ["gods→Gods"]);
+  assert.deepEqual(differences("the king's head", "the kings head"), [
+    "king's→kings",
+  ]);
+  // Words in a row are one difference.
+  assert.deepEqual(differences("he came by night", "he went at noon"), [
+    "came by night→went at noon",
+  ]);
+  assert.deepEqual(differences("any one saw", "anyone saw"), [
+    "any one→anyone",
+  ]);
+});
+
+test("signs, line-end hyphens and note marks are no difference of words", () => {
+  for (const [stored, shown] of [
+    ["the king's immortal head ; and he", "the king’s immortal head; and he"],
+    ["loud- thundering cloud-\ngatherer", "loud-thundering cloudgatherer"],
+    ["the heaven- and the earth", "the heaven—and the earth"],
+    ["to quake.¹ He spoke", "to quake. He spoke"],
+    ["one line and\nanother", "one line\nand another"],
+    ["'Tis he", "’Tis he"],
+  ] as const) {
+    assert.deepEqual(differences(stored, shown), [], shown);
+  }
+});
+
+test("the marks of the guide pass, and only for the words they stand for", () => {
+  const stored = "Then Probus, lord of all the lamps, spoke";
+  assert.deepEqual(differences(stored, "Then Probus [...] spoke"), []);
+  assert.deepEqual(differences(stored, "Then Probus ... spoke"), [
+    "lord of all the lamps→",
+  ]);
+  const named = compareShownWords(
+    stored,
+    "[T]hen [Testus], lord of all the lamps, spoke",
+    "en",
+  );
+  assert.deepEqual(named, {
+    differences: [],
+    bracketed: [{ stored: "Probus", shown: "[Testus]" }],
+  });
+  assert.deepEqual(
+    differences("Probus's lamp burned", "[Testus]'s lamp burned"),
+    [],
+  );
+  // A bracket stands for its own word and hides no other.
+  assert.deepEqual(
+    differences(stored, "Then [Testus], lord of all the stars, spoke"),
+    ["lamps→stars"],
+  );
+  // Brackets that the book prints are no change.
+  assert.deepEqual(
+    compareShownWords("he [and] she", "he [and] she", "en").bracketed,
+    [],
+  );
+});
+
+test("the spelling changes of the content guide pass, every example of its table", () => {
+  const guide = readFileSync(join(REPOSITORY, "docs/CONTENT-GUIDE.md"), "utf8");
+  const from = guide.indexOf("### 10.1");
+  const rows = guide
+    .slice(from, guide.indexOf("### 10.2", from))
+    .split("\n")
+    .filter((line) => /^\| [0-9]+ \|/.test(line))
+    .map((line) => line.split("|").map((cell) => cell.trim()));
+  assert.equal(rows.length, 14);
+  const examples = rows.flatMap((row) =>
+    (row[3] ?? "").split(";").flatMap((example) => {
+      const [stored, shown] = example
+        .replace(/\(.*?\)/g, "")
+        .split("→")
+        .map((form) => form.trim());
+      return stored === undefined || shown === undefined
+        ? []
+        : [{ row: row[1], stored, shown }];
+    }),
+  );
+  assert.ok(examples.length >= 35, `only ${examples.length} examples`);
+  assert.deepEqual(
+    examples
+      .filter(
+        ({ stored, shown }) => differences(stored, shown, "pl").length > 0,
+      )
+      .map(({ row, stored }) => `${row} ${stored}`),
+    // A nasal mark at the end of a word may be another ending ("wola",
+    // "wolą"): a person looks at it.
+    ["9 imie"],
+  );
+  // The changes belong to one language, and to one direction.
+  assert.deepEqual(differences("iego", "jego", "en"), ["iego→jego"]);
+  assert.deepEqual(differences("jego", "iego", "pl"), ["jego→iego"]);
+  assert.deepEqual(differences("wola", "wolą", "pl"), ["wola→wolą"]);
+  assert.deepEqual(differences("moc", "noc", "pl"), ["moc→noc"]);
+});
+
+// ---------------------------------------------------------------------------
+// Names of another pantheon, from the name map
+
+test("a name on record belongs to the god it resembles, and to no other", () => {
+  const root = copyOfSample("names");
+  edit(
+    root,
+    TESTUS,
+    swap(
+      "pl: Ponowne zapalenie lampy }",
+      "pl: Ponowne zapalenie lampy }".replace(
+        "Ponowne",
+        "Fidelia, Pallor i ponowne",
+      ),
+    ),
+  );
+  assert.deepEqual(
+    run(root, { names: () => RECORDED }).filter(
+      (finding) => finding.code === "name-other-pantheon",
+    ),
+    [],
+  );
+});
+
+test("the title of a work may hold any name, a sentence may not", () => {
+  const found = (sentence: string): number => {
+    const root = copyOfSample("names");
+    edit(
+      root,
+      SISTERS,
+      swap("gdy próba się powiedzie.", `gdy próba się powiedzie, ${sentence}.`),
+    );
+    return findingsOf(run(root), "name-other-pantheon", SISTERS).length;
+  };
+  assert.equal(found("jak w *Pieśni Mokus*"), 0);
+  assert.equal(found("jak w pieśni Mokus"), 1);
+});
+
+test("a relative of another kind does not pass under the name of the other god", () => {
+  // A god of the other pantheon, given as a parent: the reference is no excuse.
+  const root = copyOfSample("names");
+  const parent = (name: string, ref: string) =>
+    `relatives:\n  - id: rel-planted\n    kind: parent\n    name: ${name}\n    ref: ${ref}\n    cites:\n      - source: testament\n        work: trials\n        passage: "1"\n        volume: testament-1\n        pages: [1]\n`;
+  edit(
+    root,
+    TESTUS,
+    swap("relatives:\n", parent("{ en: Mockus, pl: Mokus }", "mockish/mockus")),
+  );
+  assert.deepEqual(
+    findingsOf(run(root), "name-other-pantheon", TESTUS).map(
+      (finding) => finding.path,
+    ),
+    ["relatives[0].name.en", "relatives[0].name.pl"],
+  );
+});
+
+test("another spelling that both gods have is a name of either", () => {
+  // Both pages list "Lampus". On the page of Testia it is her own; where the
+  // list of a page also holds the other god's main name, it holds what books
+  // print, and is no excuse.
+  const spellings = (...names: string[]) =>
+    `otherNames:\n${names.map((name) => `  - text: ${name}\n    lang: en\n`).join("")}`;
+  const found = (...own: string[]): string[] => {
+    const root = copyOfSample("names");
+    edit(root, MOCKUS, (text) =>
+      text.replace("otherNames:\n", spellings("Lampus")),
+    );
+    edit(
+      root,
+      TESTIA,
+      swap(
+        "name:\n  en: Testia\n",
+        `name:\n  en: Testia\n${spellings(...own)}`,
+      ),
+    );
+    edit(root, TESTIA, swap("otherNames, symbols, myths", "symbols, myths"));
+    edit(
+      root,
+      TESTIA,
+      swap("and counts the trials.", "and counts the trials as Lampus."),
+    );
+    return findingsOf(run(root), "name-other-pantheon", TESTIA).map(
+      (finding) => finding.path,
+    );
+  };
+  assert.deepEqual(found("Lampus"), []);
+  assert.deepEqual(found("Somnia"), ["summary[0].text.en"]);
+  assert.deepEqual(found("Lampus", "Mockus"), ["summary[0].text.en"]);
+});
+
+test("a page's list of what books print is not held against the other god's page", () => {
+  // Testia's list holds the main name of Mockus and "Lampus": the second may
+  // be a name of Mockus as well, so his page may use it.
+  const found = (...listed: string[]): number => {
+    const root = copyOfSample("names");
+    edit(
+      root,
+      TESTIA,
+      swap(
+        "name:\n  en: Testia\n",
+        `name:\n  en: Testia\notherNames:\n${listed.map((name) => `  - text: ${name}\n    lang: en\n`).join("")}`,
+      ),
+    );
+    edit(root, TESTIA, swap("otherNames, symbols, myths", "symbols, myths"));
+    edit(root, MOCKUS, (text) =>
+      text.replace("en: Mockus is a god", "en: Mockus, or Lampus, is a god"),
+    );
+    return findingsOf(run(root), "name-other-pantheon", MOCKUS).length;
+  };
+  assert.equal(found("Mockus", "Lampus"), 0);
+  assert.equal(found("Lampus"), 1);
+});
+
+test("a name declines like a recorded name that is one letter apart", () => {
+  const family = {
+    gods: [],
+    languages: [],
+    stem: "Tews",
+    endings: ["", "a", "owi"],
+  };
+  assert.deepEqual(declinedLike("Teus", family), ["Teus", "Teusa", "Teusowi"]);
+  assert.deepEqual(declinedLike("Other", family), []);
+});
+
+test("the name map of the repository, and a root without one", () => {
+  assert.equal(godNamesFromRoot(SAMPLE), null);
+  const names = godNamesFromRoot(REPOSITORY);
+  assert.ok(names !== null);
+  const forms = names.families
+    .filter((family) => family.languages.includes("pl"))
+    .flatMap((family) => family.endings.map((end) => family.stem + end));
+  assert.ok(forms.includes("Minerwę"));
+  // By-names, doubtful forms and phrases are not taken.
+  assert.ok(!forms.includes("Saturnid") && !forms.includes("Ateny"));
+  assert.ok(!forms.some((form) => form.includes(" ")));
+});
+
+test("on the page of Zeus: the planted errors are found, and nothing else", () => {
+  const root = mkdtempSync(join(tmpdir(), "content-rules-test-"));
+  temporary.push(root);
+  const file = "content/gods/greek/zeus.yaml";
+  for (const part of ["content/data", "docs/SOURCES.md", file]) {
+    cpSync(join(REPOSITORY, part), join(root, part), { recursive: true });
+  }
+  const library = libraryFromRoot(REPOSITORY);
+  const names = () => godNamesFromRoot(REPOSITORY);
+  const found = (): string[] =>
+    run(root, { library, names })
+      .filter(
+        (finding) =>
+          finding.file === file &&
+          ["shown-differs", "name-other-pantheon"].includes(finding.code),
+      )
+      .map((finding) => finding.message.split(" (")[0] ?? "");
+  assert.deepEqual(found(), []);
+  edit(
+    root,
+    file,
+    swap(
+      "en: Zeus himself gives birth to Athena",
+      "en: Zeus himself gives birth to Minerva",
+    ),
+  );
+  edit(root, file, swap("urodzić [[athena|Atenę]]", "urodzić Minerwę"));
+  edit(
+    root,
+    file,
+    swap(
+      "              en: {}\n              pl:\n                text: I królował",
+      "              en:\n                text: And he was reigning in heaven, himself holding the lightning and glowing thunderbolt, when he had overcome by guile his father Cronos\n              pl:\n                text: I królował",
+    ),
+  );
+  assert.deepEqual(found(), [
+    'the page shows "guile" where the stored text has "might"',
+    '"Minerwę" is a name of "roman/minerva", a god of another pantheon than this page',
+    '"Minerva" is a name of "roman/minerva", a god of another pantheon than this page',
+  ]);
 });
 
 test("the name rule never fails the check", () => {

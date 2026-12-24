@@ -320,6 +320,31 @@ test("a page shows the quotes of its language, ours marked as ours", () => {
   );
 });
 
+test("verse keeps its lines, and prose stays one text", () => {
+  const page = structuredClone(god("testian/testus"));
+  const quote = page.summary[0]?.cites?.[0]?.quotes?.[0];
+  assert.ok(quote !== undefined);
+  const linesOf = (lang: string) =>
+    godView(page, options("draft", lang)).summary.quotes[0]?.lines;
+  // Prose, whether the page shows the stored words or words of its own.
+  assert.deepEqual(linesOf("en"), [quote.text]);
+  assert.deepEqual(linesOf("pl"), [quote.shown?.["pl"]?.text]);
+  // Our own translation of verse has lines too.
+  quote.shown = {
+    en: { text: "Testus was the first,\n  and he kept the lamp\n" },
+    pl: { text: "Testus był pierwszy\ni strzegł lampy", ours: true },
+  };
+  assert.deepEqual(linesOf("en"), [
+    "Testus was the first,",
+    "and he kept the lamp",
+  ]);
+  assert.deepEqual(linesOf("pl"), ["Testus był pierwszy", "i strzegł lampy"]);
+  // The line breaks of the scan in a stored passage are no verse.
+  quote.text = "Testus was the first\nof the sample gods";
+  quote.shown = { en: {} };
+  assert.deepEqual(linesOf("en"), [quote.text]);
+});
+
 test("the parts of the template are filled, not known, or missing", () => {
   const view = godView(god("mockish/testus"), options("draft", "en"));
   assert.equal(view.original.state, "not-known");

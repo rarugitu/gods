@@ -120,6 +120,38 @@ for (const width of [320, 390, 960, 1280]) {
   });
 }
 
+for (const width of [320, 1280]) {
+  test(`shows verse line by line, and prose as before, at ${width} px`, async ({
+    page,
+  }) => {
+    await page.setViewportSize({ width, height: 800 });
+    const response = await page.goto("en/norse/odin/");
+    expect(response?.status()).toBe(200);
+    await page.evaluate(() => document.fonts.ready);
+    const verse = page.locator(".quote .verse", { hasText: "windy tree" });
+    const lines = await verse.locator(".verse-line").evaluateAll((elements) =>
+      elements.map((element) => {
+        const box = element.getBoundingClientRect();
+        return { text: element.textContent, top: box.top, bottom: box.bottom };
+      }),
+    );
+    expect(lines.map((line) => line.text)).toEqual([
+      "I ween that I hung on the windy tree,",
+      "Hung there for nights full nine;",
+      "With the spear I was wounded, and offered I was",
+      "To Othin, myself to myself,",
+    ]);
+    // Each line starts where the one before it ends, with no gap between.
+    for (const [index, line] of lines.slice(1).entries()) {
+      expect(line.top).toBeCloseTo(lines[index]?.bottom ?? 0, 0);
+    }
+    // The page of Zeus quotes prose only.
+    await page.goto(PAGE);
+    await expect(page.locator(".quote").first()).toBeVisible();
+    await expect(page.locator(".verse, .quote br")).toHaveCount(0);
+  });
+}
+
 test("breaks a word that is longer than its column", async ({ page }) => {
   await open(page, 320);
   const wide = await page.evaluate(() => {

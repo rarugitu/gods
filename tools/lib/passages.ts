@@ -2195,6 +2195,12 @@ export interface CitationCheck {
    * passage itself).
    */
   doubts?: string[];
+  /**
+   * With `approximate`: the only doubt is that the numbers of the page are an
+   * estimate, and so are those of every page of this text in the volume. The
+   * doubt then says something about the volume and nothing about the passage.
+   */
+  wholeVolume?: true;
   /** With `mismatch`: where the passage is, if it was found. */
   places?: Place[];
 }
@@ -2431,6 +2437,28 @@ function pageShowsHeadword(
 }
 
 /**
+ * True when the numbers of every page of a text in a volume are an estimate:
+ * of all parts that hold the same work on the same side as the part named.
+ */
+function estimatedThroughout(index: VolumeIndex, partId: string): boolean {
+  const own = index.parts.find((part) => part.id === partId);
+  if (own === undefined || own.kind !== "text") return false;
+  return index.parts
+    .filter(
+      (part) =>
+        part.kind === "text" &&
+        part.source === own.source &&
+        (part.side ?? "translation") === (own.side ?? "translation"),
+    )
+    .every((part) =>
+      (part.spans ?? []).every(
+        ([page]) =>
+          page !== undefined && part.estimated?.includes(page) === true,
+      ),
+    );
+}
+
+/**
  * Checks that a cited passage sits on the cited scan page of the cited
  * volume. A citation whose volume has no index yet cannot be checked, and
  * the answer says so.
@@ -2651,16 +2679,20 @@ export function checkCitation(
 
   // A hit on a page whose numbers are an estimate, or one that only the
   // margin of error of such a page allows.
+  const others = doubts.length;
   if (hits.some((p) => p.approximate)) {
     doubts.unshift(
       `the line numbers of scan page ${page} of ${volume} are an estimate: look at the page`,
     );
   }
   if (doubts.length === 0) return { status: "ok", message: "ok" };
+  const wholeVolume =
+    others === 0 && hits.every((p) => estimatedThroughout(index, p.part));
   return {
     status: "ok",
     message: `ok, but ${doubts.join("; ")}`,
     approximate: true,
     doubts,
+    ...(wholeVolume ? { wholeVolume } : {}),
   };
 }

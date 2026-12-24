@@ -342,7 +342,7 @@ function checkAddress(
     const code = addressCode(answer);
     if (code === null || said.has(answer.message)) continue;
     said.add(answer.message);
-    add(code, path, answer.message);
+    add(code, path, answer.message, answer.wholeVolume);
   }
 }
 

@@ -23,7 +23,10 @@
 //                  content/data/, docs/SOURCES.md and sources/) instead of
 //                  the working directory
 //
-// A finding is printed as `file:line severity code: where: message`.
+// A finding is printed as `file:line severity code: where: message`. Where
+// the line numbers of a whole volume are an estimate, the notes on its
+// passages are printed as one line per file and volume; the counts and --json
+// hold every one of them.
 //
 // Exit code: 1 when there is any error or an overview is not up to date,
 // 2 for a mistake in the arguments, 0 otherwise. Warnings and notes never
@@ -64,6 +67,7 @@ import type {
   EvidenceCheck,
   EvidenceContext,
 } from "../lib/evidence-library.ts";
+import { groupWholeVolumes } from "../lib/finding-groups.ts";
 
 interface Arguments {
   root: string;
@@ -217,7 +221,8 @@ async function runIndex(
       continue;
     }
     const check = checkEvidence(args.root, context, [folder]);
-    for (const finding of check.findings) out(formatEvidenceFinding(finding));
+    for (const finding of groupWholeVolumes(check.findings))
+      out(formatEvidenceFinding(finding));
     const file = indexPath(god);
     if (hasErrors(check.findings)) {
       err(
@@ -305,7 +310,8 @@ export async function main(
       );
       return count.error > 0 ? 1 : 0;
     }
-    for (const finding of check.findings) out(formatEvidenceFinding(finding));
+    for (const finding of groupWholeVolumes(check.findings))
+      out(formatEvidenceFinding(finding));
     if (unaddressed) {
       out(
         "note: no passage index found under this root: the addresses of the passages were not checked",
