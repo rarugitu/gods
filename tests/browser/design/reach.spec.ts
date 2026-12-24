@@ -186,6 +186,21 @@ test("a title in another language carries it in the notes", async ({
   await expect(page.locator(".notes [lang=en]")).toHaveCount(0);
 });
 
+test("a citation names its passage in the language of the page", async ({
+  page,
+}) => {
+  const citations = page.locator(".note-citations");
+  await open(page, "pl/greek/zeus/", 1280);
+  const polish = (await citations.allTextContents()).join("\n");
+  expect(polish).toContain("hasło\u00a0Zeus");
+  expect(polish).toMatch(/, s\.\u00a0\d/);
+  expect(polish).not.toMatch(/\bpp?\.\s/);
+  await open(page, "en/greek/zeus/", 1280);
+  const english = (await citations.allTextContents()).join("\n");
+  expect(english).toContain("s.v.\u00a0Zeus");
+  expect(english).toMatch(/, pp?\.\u00a0\d/);
+});
+
 test("the pages of two gods with one name have two titles", async ({
   page,
 }) => {

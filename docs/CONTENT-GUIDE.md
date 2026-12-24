@@ -326,7 +326,8 @@ The stored form is copied with its errors, so the quote check always finds it. T
 **The stored address and the printed citation are two things.**
 
 - **Stored.** A citation in a content file holds `source`, `work` (when the source holds several works), `passage`, `volume` and `pages` (`CONTENT-FORMAT.md`, section 5). The passage is written once, the same for every language, in the canonical form of the source's address scheme ([`sources/PASSAGES.md`](../sources/PASSAGES.md); `node tools/sources/passages.ts schemes`). Where an address below opens with a work id (`theogony 453–506`), the id goes into `work` and the rest into `passage`. The content check looks the address up in the passage index: it fails when the address is not on the cited scan page, and warns when the form is not canonical.
-- **Printed.** The site builds the line; nobody writes it by hand. Author, title and work come from `content/data/sources.yaml` in the language of the page; the passage is printed as stored; the translator follows "trans." or „przeł.”. The title of a work is in italics; a part of a book that has a title of its own (a poem of the *Poetic Edda*) is plain. A passage that opens with a number follows the title after a space, any other after a comma.
+- **Printed.** The site builds the line; nobody writes it by hand. Author, title and work come from `content/data/sources.yaml` in the language of the page; the passage is printed in words where the address alone would not be understood (below); the translator follows "trans." or „przeł.”. The title of a work is in italics; a part of a book that has a title of its own (a poem of the *Poetic Edda*) is plain. A passage that opens with a number follows the title after a space, any other after a comma.
+- **Words for a passage.** A printed page is "p. 284", in Polish „s. 284”, and a range of pages "pp. 45–46", „s. 45–46”. The book, chapter or fable of a source that is cited by page has its word before it ("book 11, p. 284", „pieśń 11, s. 284”), and so has a headword ("s.v. Zeus", „hasło Zeus”). A translator's own line count is given in words ("book 1, lines 22–47", „ks. 1, w. 22–47”), so that it is not taken for the lines of the original. Every other address is in figures. The words are data of the address schemes (`sources/passages/schemes.json`), the same that `passages.ts resolve` prints. A word and its number are never parted at the end of a line.
 
 Rules:
 
@@ -344,32 +345,32 @@ The table gives the example address of each scheme and the line the site prints 
 |---|---|---|---|---|---|
 | 1 | `hesiod` | `theogony 453–506` | Work, line of the Greek | Hesiod, *Theogony* 453–506, trans. Evelyn-White | Hezjod, *Teogonia* 453–506, przeł. Evelyn-White |
 | 2 | `iliad` | `1.1–7` | Book, line of the Greek | Homer, *Iliad* 1.1–7, trans. Murray | Homer, *Iliada* 1.1–7, przeł. Murray |
-| 3 | `iliada` | `1.22–47` | Book, Dmochowski's own line | Homer, *Iliada* 1.22–47, trans. Dmochowski | Homer, *Iliada* 1.22–47, przeł. Dmochowski |
+| 3 | `iliada` | `1.22–47` | Book, Dmochowski's own line | Homer, *Iliada*, book 1, lines 22–47, trans. Dmochowski | Homer, *Iliada*, ks. 1, w. 22–47, przeł. Dmochowski |
 | 4 | `odyssey` | `1.1–7` | Book, line of the Greek | Homer, *Odyssey* 1.1–7, trans. Murray | Homer, *Odyseja* 1.1–7, przeł. Murray |
-| 5 | `odyseja` | `11 p. 284` | Book („pieśń”), printed page | Homer, *Odyseja* 11 p. 284, trans. Siemieński | Homer, *Odyseja* 11 p. 284, przeł. Siemieński |
+| 5 | `odyseja` | `11 p. 284` | Book („pieśń”), printed page | Homer, *Odyseja*, book 11, p. 284, trans. Siemieński | Homer, *Odyseja*, pieśń 11, s. 284, przeł. Siemieński |
 | 6 | `homeric-hymns` | `2.1–3` | Hymn, line | *Homeric Hymns* 2.1–3, trans. Evelyn-White | *Hymny homeryckie* 2.1–3, przeł. Evelyn-White |
 | 7 | `apollodorus` | `library 1.6.1–3` | Book, chapter, section | Apollodorus, *The Library* 1.6.1–3, trans. Frazer | Apollodoros, *Biblioteka* 1.6.1–3, przeł. Frazer |
 | 8 | `aeneid` | `1.1–7` | Book, line of the Latin | Virgil, *Aeneid* 1.1–7, trans. Fairclough | Wergiliusz, *Eneida* 1.1–7, przeł. Fairclough |
-| 9 | `eneida` | `1.90–94` | Book, the translator's own line | Virgil, *Eneida* 1.90–94, trans. Dmochowski | Wergiliusz, *Eneida* 1.90–94, przeł. Dmochowski |
+| 9 | `eneida` | `1.90–94` | Book, the translator's own line | Virgil, *Eneida*, book 1, lines 90–94, trans. Dmochowski | Wergiliusz, *Eneida*, ks. 1, w. 90–94, przeł. Dmochowski |
 | 10 | `fasti` | `1.1–7` | Book, line of the Latin | Ovid, *Fasti* 1.1–7, trans. Frazer | Owidiusz, *Fasti* 1.1–7, przeł. Frazer |
 | 11 | `metamorphoses` | `1.1–7` | Book, line of the Latin | Ovid, *Metamorphoses* 1.1–7, trans. Miller | Owidiusz, *Metamorfozy* 1.1–7, przeł. Miller |
-| 12 | `przemiany` | `1.105–112` | Book, Kiciński's own line | Ovid, *Przemiany* 1.105–112, trans. Kiciński | Owidiusz, *Przemiany* 1.105–112, przeł. Kiciński |
+| 12 | `przemiany` | `1.105–112` | Book, Kiciński's own line | Ovid, *Przemiany*, book 1, lines 105–112, trans. Kiciński | Owidiusz, *Przemiany*, ks. 1, w. 105–112, przeł. Kiciński |
 | 13 | `livy` | `history 1.4.2` | Book, chapter, section | Livy, *History of Rome* 1.4.2, trans. Foster | Liwiusz, *Dzieje Rzymu* 1.4.2, przeł. Foster |
 | 14 | `poetic-edda` | `voluspo 45–46` | Poem, stanza in Bellows's numbering | *Poetic Edda*, Voluspo 45–46, trans. Bellows | *Edda poetycka*, Voluspo 45–46, przeł. Bellows |
 | 15 | `prose-edda` | `gylfe 20–22` | Part, Anderson's paragraph | Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 20–22, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, The Fooling of Gylfe 20–22, przeł. Anderson |
-| 16 | `edda-lelewel` | `ed-1828 p. 45` | Edition, printed page | *Edda (1828)*, p. 45, trans. Brodziński | *Edda (1828)*, p. 45, przeł. Brodziński |
-| 17 | `saxo` | `2 p. 54` | Book, printed page | Saxo Grammaticus, *Danish History* 2 p. 54, trans. Elton | Saxo Gramatyk, *Gesta Danorum* 2 p. 54, przeł. Elton |
+| 16 | `edda-lelewel` | `ed-1828 p. 45` | Edition, printed page | *Edda (1828)*, p. 45, trans. Brodziński | *Edda (1828)*, s. 45, przeł. Brodziński |
+| 17 | `saxo` | `2 p. 54` | Book, printed page | Saxo Grammaticus, *Danish History*, book 2, p. 54, trans. Elton | Saxo Gramatyk, *Gesta Danorum*, księga 2, s. 54, przeł. Elton |
 | 18 | `heimskringla` | `ynglinga-saga 4` | Saga, chapter | Snorri Sturluson, *Heimskringla*, Ynglinga Saga 4, trans. Laing | Snorri Sturluson, *Heimskringla*, Saga o Ynglingach 4, przeł. Laing |
-| 19 | `edition-notes` | `iliada-3 p. 159` | Volume, printed page | *Iliada (Dmochowski), vol. 3*, p. 159 | *Iliada (Dmochowski), t. 3*, p. 159 |
-| 20 | `smith` | `Zeus` | Headword | Smith, *Dictionary of Greek and Roman Biography and Mythology*, Zeus | Smith, *Dictionary of Greek and Roman Biography and Mythology*, Zeus |
-| 21 | `bulfinch` | `3 p. 40` | Chapter, printed page | Bulfinch, *The Age of Fable* 3 p. 40 | Bulfinch, *The Age of Fable* 3 p. 40 |
+| 19 | `edition-notes` | `iliada-3 p. 159` | Volume, printed page | *Iliada (Dmochowski), vol. 3*, p. 159 | *Iliada (Dmochowski), t. 3*, s. 159 |
+| 20 | `smith` | `Zeus` | Headword | Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Zeus | Smith, *Dictionary of Greek and Roman Biography and Mythology*, hasło Zeus |
+| 21 | `bulfinch` | `3 p. 40` | Chapter, printed page | Bulfinch, *The Age of Fable*, ch. 3, p. 40 | Bulfinch, *The Age of Fable*, rozdz. 3, s. 40 |
 | 22 | `originals` | `przemiany 1.76–88` | As the translated work (provisional) | *Przemiany* 1.76–88 (our translation) | *Przemiany* 1.76–88 (przekład własny) |
-| 23 | `hyginus` | `fabulae 139 p. 17` | Fable, printed page | Hyginus, *Fabulae* 139 p. 17 (our translation) | Hyginus, *Fabulae* 139 p. 17 (przekład własny) |
+| 23 | `hyginus` | `fabulae 139 p. 17` | Fable, printed page | Hyginus, *Fabulae*, fab. 139, p. 17 (our translation) | Hyginus, *Fabulae*, fab. 139, s. 17 (przekład własny) |
 | 24 | `juengere-edda` | `gylfaginning 26` | Part, chapter | Snorri Sturluson, *Die jüngere Edda*, Gylfis Betörung 26 (our translation) | Snorri Sturluson, *Die jüngere Edda*, Gylfis Betörung 26 (przekład własny) |
 
 Other addresses of the same schemes: `works-and-days 42–58` (row 1); `epitome 2.3` (row 7); `preface 6` (row 13); the prose pieces by printed page, `drap-niflunga p. 448` (row 14) and `poetical-diction p. 175` (row 15); `ed-1807` (row 16); a named part of a volume, `iliada-1 preface` (row 19); `genealogies p. 11` (row 23); `skaldskaparmal 41` (row 24). In row 18 only the Ynglinga Saga has an address. Smith's volume and page are stored, not shown.
 
-**Where the print is not yet what this guide proposes.** The site prints the stored address as it stands, and `sources.yaml` holds one author and one title for a source. So a printed page keeps the English "p." on a Polish page, a book or a chapter has no word before it, a translator's own line count looks like the original's, and the language of a translation, the author of an original text and Smith's contributors are not printed. The proposals for each are questions 14 to 28 of section 17; until they are settled and built, the table above is what a reader sees.
+**Where the print is not yet what this guide proposes.** `sources.yaml` holds one author and one title for a source, so the language of a translation, the author of an original text and Smith's contributors are not printed (points 18, 20 and 22 of section 17); and our own translation is marked as before points 23 and 24. Until these are built, the table above is what a reader sees.
 
 **Translators by part.** Three sources have more than one translator:
 
@@ -690,8 +691,8 @@ Each is a rule the draft assumed, or a place where the guide and the tools diffe
 
 **Citations: what is printed** (section 11)
 
-14. Print the words the passage tool gives for pages, books, chapters and headwords (`passages.ts resolve`) instead of the stored address: "*Odyseja*, book 11, p. 284" and „*Odyseja*, pieśń 11, s. 284”; "ch. 3, p. 40" and „rozdz. 3, s. 40”; "s.v. Zeus" and „hasło Zeus”? *Recommended: yes.*
-15. The translators' own line counts (rows 3, 9, 12): in words („*Iliada*, ks. 1, w. 22–47”), or in figures as the site prints (*Iliada* 1.22–47)? *Recommended: in words, so that they are not taken for the lines of the original.*
+14. Print the words the passage tool gives for pages, books, chapters and headwords (`passages.ts resolve`) instead of the stored address: "*Odyseja*, book 11, p. 284" and „*Odyseja*, pieśń 11, s. 284”; "ch. 3, p. 40" and „rozdz. 3, s. 40”; "s.v. Zeus" and „hasło Zeus”? *Recommended: yes.* **Settled by the recommended option (standing rule of the owner, 2026-12-24), and built:** the site prints these words.
+15. The translators' own line counts (rows 3, 9, 12): in words („*Iliada*, ks. 1, w. 22–47”), or in figures as the site prints (*Iliada* 1.22–47)? *Recommended: in words, so that they are not taken for the lines of the original.* **Settled by the recommended option (standing rule of the owner, 2026-12-24), and built:** "*Iliada*, book 1, lines 22–47" and „*Iliada*, ks. 1, w. 22–47”.
 16. Chapters of the *Heimskringla* and the German *Edda*: the bare number the site prints ("Ynglinga Saga 4"), as for Livy, or "ch. 4", as draft 0.1 had? *Recommended: the bare number.*
 17. The Homeric Hymns: "*Homeric Hymns* 2.1–3", as the site prints, or "*Homeric Hymn* 2 (to Demeter) 1–3", as draft 0.1 had? *Recommended: as the site prints; naming the god needs a list of the 33 hymns in both languages.*
 18. Smith: the full title, as the data now has it in both languages, or "Smith's *Dictionary*" in English citations? Print the contributor's initials? *Recommended: the full title in citations, the short form in running text; initials when the format can hold them.*

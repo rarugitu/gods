@@ -609,7 +609,12 @@ export function printedCitation(
   const passage = localise(cite.passage, lang);
   try {
     const parts = citationParts(model, cite, lang);
-    const escaped = { ...parts, passage: escapeMarkdown(parts.passage) };
+    const escaped = {
+      ...parts,
+      // Plain spaces: a sheet is searched and compared as text, where a
+      // no-break space is a difference that nobody sees.
+      passage: escapeMarkdown(parts.passage.replaceAll("\u00a0", " ")),
+    };
     if (parts.author !== undefined)
       escaped.author = escapeMarkdown(parts.author);
     if (parts.title !== undefined) escaped.title = escapeMarkdown(parts.title);

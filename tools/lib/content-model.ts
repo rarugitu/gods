@@ -23,6 +23,7 @@ import type {
   Variant,
 } from "./content-schema.ts";
 import { citables, citeLists, localise } from "./content-walk.ts";
+import { printedPassage } from "./content-passages.ts";
 import { translatorsOf } from "./content-translators.ts";
 import type { TranslatorPart } from "./content-translators.ts";
 import { formatProblem } from "./content-yaml.ts";
@@ -496,6 +497,7 @@ export interface CitationParts {
   title?: string;
   /** The title of the work cited, when the source holds several. */
   work?: string;
+  /** The passage in words, in the language asked for ("book 11, p. 284"). */
   passage: string;
   /** The translator of the passage cited; of two, both, joined by a comma. */
   translator?: string;
@@ -549,7 +551,16 @@ export function citationParts(
     source: source.id,
     rank: source.rank,
     group: source.group,
-    passage: localise(cite.passage, lang) ?? "",
+    passage: printedPassage(
+      model.root,
+      {
+        source: source.id,
+        work: cite.work,
+        passage: localise(cite.passage, lang) ?? "",
+        works: Object.keys(labels.works),
+      },
+      lang,
+    ),
     ourTranslation: isOurTranslation(model, cite.source),
   };
   const author = localise(labels.author, lang);
@@ -561,8 +572,8 @@ export function citationParts(
       ? undefined
       : localise(labels.works[cite.work]?.title, lang);
   if (work !== undefined) parts.work = work;
-  // The translator is read from the passage in the default language of the
-  // site: a passage may be written in words of its own for each language.
+  // The translator is read from the stored passage, in the default language
+  // of the site: a passage may be written in words of its own for each language.
   const translators = translatorsOf(
     labels,
     cite.work,
@@ -615,7 +626,7 @@ const OPENS_WITH_NUMBER = /^\p{Nd}/u;
  *
  * A passage that opens with a number follows the title after a space
  * ("*Theogony* 453–506"); one that opens with a word follows after a comma
- * ("*Odyseja*, pieśń 11, s. 284"). The passage is printed as it is given.
+ * ("*Odyseja*, pieśń 11, s. 284"). The words come from `citationParts`.
  */
 export function formatCitation(
   parts: CitationParts,
