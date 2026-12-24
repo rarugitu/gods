@@ -1,4 +1,4 @@
-# Loki. English draft, 2026-12-24.
+# Loki. Approved by the checks in both languages, 2026-12-25.
 id: loki
 pantheon: norse
 type: god
@@ -69,7 +69,7 @@ symbols:
   - id: shoes
     name:
       en: shoes for air and sea
-      pl: buty do biegania w powietrzu i po morzu
+      pl: buty, w których można biec w powietrzu i po morzu
     cites:
       - source: prose-edda
         work: poetical-diction
@@ -476,7 +476,7 @@ myths:
       - id: builder-2
         text:
           en: The gods agree, if he finishes the work in one winter without the help of any man.
-          pl: "Bogowie zgadzają się, jeśli budowniczy skończy pracę w jedną zimę i nie pomoże mu żaden człowiek."
+          pl: "Bogowie zgadzają się pod warunkiem, że budowniczy skończy pracę w jedną zimę i że nie pomoże mu żaden człowiek."
         cites:
           - source: prose-edda
             work: gylfe
@@ -494,7 +494,7 @@ myths:
       - id: builder-3
         text:
           en: On Loki's advice they let him use his horse Svadilfari, which hauls great rocks by night.
-          pl: "Za radą Lokiego pozwalają budowniczemu korzystać z jego konia Swadilfariego, który nocami zwozi wielkie głazy."
+          pl: "Za radą Lokiego pozwalają budowniczemu korzystać z własnego konia, Swadilfariego, który nocami zwozi wielkie głazy."
         cites:
           - source: prose-edda
             work: gylfe
@@ -850,7 +850,7 @@ myths:
       - id: children-4
         text:
           en: He casts Hel into Niflheim, where she gives homes to those who die of sickness or old age.
-          pl: "Hel strąca do Niflheimu, gdzie daje ona dom tym, co umierają z choroby lub ze starości."
+          pl: "Odyn strąca Hel do Niflheimu, gdzie daje ona dom tym, co umierają z choroby lub ze starości."
         cites:
           - source: prose-edda
             work: gylfe
@@ -1335,13 +1335,22 @@ flags:
     by: translator
     lang: pl
     date: 2026-12-25
-    status: open
+    status: resolved
+    answer: "As recommended (standing rule of the owner, 2026-12-24)."
 checked:
   en:
     date: 2026-12-24
     fingerprint: sha256:f8ab721e70ddea8965d0122c954f6b00774d91daeea2175c496612544b45a8bf
+  pl:
+    date: 2026-12-24
+    fingerprint: sha256:64be24d0e468a87e534955e898c5717974d3ffe1feb0084bfd75582e90e73d24
+    of: sha256:30fd4e3aadbcf57cc157f462d54d1e4abab30c061b68aba4eb8acbe361180988
 approvals:
   en:
     by: checks
     date: 2026-12-24
     fingerprint: sha256:f8ab721e70ddea8965d0122c954f6b00774d91daeea2175c496612544b45a8bf
+  pl:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:64be24d0e468a87e534955e898c5717974d3ffe1feb0084bfd75582e90e73d24

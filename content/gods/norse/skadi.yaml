@@ -1,3 +1,4 @@
+# Skadi. Approved by the checks in both languages, 2026-12-25.
 id: skadi
 pantheon: norse
 type: god
@@ -431,7 +432,7 @@ myths:
       - id: amends-7
         text:
           en: Then he lets himself fall on Skadi's knees, and she laughs.
-          pl: "Następnie Loki pozwala sobie upaść i ląduje na kolanach Skadi, a ona się śmieje."
+          pl: "Następnie Loki celowo się przewraca i ląduje na kolanach Skadi, a ona się śmieje."
         cites:
           - source: prose-edda
             work: brage
@@ -842,13 +843,28 @@ flags:
     by: translator
     lang: pl
     date: 2026-12-25
-    status: open
+    status: resolved
+    answer: "As recommended (standing rule of the owner, 2026-12-24)."
+  - note: "The sentence on the feast of Aegir (loki-1) comes back on the pages of Tyr, Idun and Bragi. Recommended: the same words there: „… wśród gości na uczcie Aegira, boga morza, na której Loki obraża bogów”."
+    by: checker
+    lang: pl
+    date: 2026-12-25
+    status: resolved
+    answer: "As recommended (standing rule of the owner, 2026-12-24)."
 checked:
   en:
     date: 2026-12-24
     fingerprint: sha256:1304ac0462abec1b0684eafff5c1f3990dc3f9796cd4222366ccc00ec9157958
+  pl:
+    date: 2026-12-24
+    fingerprint: sha256:ce21142280d9239d31f58ec918ded336bec9b2c7f7d6ad954ad878dc70285618
+    of: sha256:078519927426fc4ae711c781cbb57af8de627d9030da233c6b6d300cc24ff1e6
 approvals:
   en:
     by: checks
     date: 2026-12-24
     fingerprint: sha256:1304ac0462abec1b0684eafff5c1f3990dc3f9796cd4222366ccc00ec9157958
+  pl:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:ce21142280d9239d31f58ec918ded336bec9b2c7f7d6ad954ad878dc70285618

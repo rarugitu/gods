@@ -525,6 +525,17 @@ Settled with the pages of Odin and Baldr (translator and language checker, 2026-
 | followers (of Surt) | drużyna | |
 | Old Norse poems | pieśni staronordyjskie | |
 | has power over victory in war | od (Tyra) zależy zwycięstwo w wojnie | The introduction and Tyr's page |
+| Thjazi, Farbauti, Helblindi, Narfi | Thjazi (Thjaziego), Farbauti (Farbautiego), Helblindi (Helblindiego), Narfi (Narfiego) | Like Loki |
+| Vali, Loki's son | Wali (Walego) | Like Odin's son; never at the start of a sentence |
+| Kvasir, Honir | Kwasir (Kwasira), Honir (Honira) | |
+| Byleist, Saeming | Byleist (Byleista), Saeming (Saeminga) | |
+| Laufey, Sigyn | the same | Women's names, not declined |
+| Vanaheim, Thrymheim | Wanaheim (Wanaheimu), Thrymheim (Thrymheimu) | „w Wanaheimie”, „w Thrymheimie” |
+| lord of Noatun | pan na Noatun | Not „Pan Noatun” |
+| ski-goddess | bogini nart | |
+| amends | zadośćuczynienie | |
+| shoes for air and sea | buty, w których można biec w powietrzu i po morzu | |
+| feast of Aegir | uczta Aegira, boga morza | |
 
 The rule behind it: *v* becomes *w*, and Old Norse marks are left out. A name that is not declined does not stand right before another name, or before a verb that could seem to belong to it.
 

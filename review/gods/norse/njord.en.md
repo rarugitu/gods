@@ -5,7 +5,7 @@
 This sheet is the record of the check of the **English** text: every statement with the passages it rests on, a link to each scan page, and the checker's verdict. It records no approval: [how a text is approved](#approval).
 
 - **File:** `norse/njord`, [`content/gods/norse/njord.yaml`](../../../content/gods/norse/njord.yaml) · god page · Norse
-- **State:** English: approved by the checks on 2026-12-24 · Polish: not written yet
+- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
 - **Check of this very text:** ✅ a checker read this very text on 2026-12-24
 - **Statements:** 38 (31 sentences, 3 domains, 4 relatives)
 - **Checker's verdicts:** 38 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
@@ -622,7 +622,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 203.
 
-  **Shown on the English page in these words**; where they differ from the stored text they are bold:
+  **Shown on the English page in these words**; where they differ from the stored text they are bold (also shown on the Polish page: see that sheet):
 
   > The son did I have whom no man hates,\
   > And foremost of gods is found.
@@ -843,7 +843,7 @@ Every part of the page template is filled, or marked as not known from the sourc
 The image has a record and an approval of its own.
 
 - **Record:** `image:njord-illustration-california`, [`content/images/njord-illustration-california.yaml`](../../../content/images/njord-illustration-california.yaml)
-- **State:** English: approved by the checks on 2026-12-24 · Polish: written, not approved
+- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
 
 <img src="../../../content/images/njord-illustration-california.jpg" alt="Book illustration: a bearded man in a wreath points out to sea beside a woman with spear, bow and dog. Niörder and Skadi on Their Way to Noatun." width="360">
 

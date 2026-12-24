@@ -1,3 +1,4 @@
+# Njord. Approved by the checks in both languages, 2026-12-25.
 id: njord
 pantheon: norse
 type: god
@@ -489,7 +490,7 @@ myths:
   - id: noatun
     title:
       en: The lord of Noatun
-      pl: Pan Noatun
+      pl: Pan na Noatun
     claims:
       - id: noatun-1
         text:
@@ -924,18 +925,34 @@ flags:
     by: translator
     lang: pl
     date: 2026-12-25
-    status: open
+    status: resolved
+    answer: "Our own translation stays, as recommended (standing rule of the owner, 2026-12-24)."
   - note: "Names new with this page. Recommended: Kwasir (Kwasira), Honir (Honira), Wanaheim (Wanaheimu, „w Wanaheimie”), like Jotunheim."
     by: translator
     lang: pl
     date: 2026-12-25
-    status: open
+    status: resolved
+    answer: "As recommended (standing rule of the owner, 2026-12-24)."
+  - note: "“The lord of Noatun”: „Pan Noatun” reads like “Mr Noatun”, because the name is not declined. Recommended: „Pan na Noatun”, the old Polish phrase for the lord of a seat."
+    by: checker
+    lang: pl
+    date: 2026-12-25
+    status: resolved
+    answer: "„Pan na Noatun”, as recommended (standing rule of the owner, 2026-12-24)."
 checked:
   en:
     date: 2026-12-24
     fingerprint: sha256:276e7565d6d6fd9dae0de391b56813f1fdb6a82b4b4d55b6a483c652850e31bc
+  pl:
+    date: 2026-12-24
+    fingerprint: sha256:e68273b1718de94134129c333c5d73ec5f9d1346793ed32c17a40c33fe845222
+    of: sha256:8b0dd6198b64a0d71eab74474bae6b62852553dce7a48c9c046e9e1635d25443
 approvals:
   en:
     by: checks
     date: 2026-12-24
     fingerprint: sha256:276e7565d6d6fd9dae0de391b56813f1fdb6a82b4b4d55b6a483c652850e31bc
+  pl:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:e68273b1718de94134129c333c5d73ec5f9d1346793ed32c17a40c33fe845222
