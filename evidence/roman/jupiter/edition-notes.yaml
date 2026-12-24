@@ -1,0 +1,53 @@
+god: roman/jupiter
+source: edition-notes
+harvested: 2026-12-24
+
+search:
+  - how: >-
+      Only the index of names in the second volume of Miller's Metamorphoses:
+      the articles Iuppiter (printed page 464) and Saturnus (490) were read
+      whole, because the page of Jupiter needed them.
+coverage: partial
+unread: >-
+  The rest of that index (scan pages 441 to 510), and every note to the
+  Aeneid, the Fasti, Livy and Hyginus. Places seen by the Harvesters of those
+  books and not yet harvested: aeneid-1 pp. 243, 287, 337, 463, 515; aeneid-2
+  pp. 17, 57, 119, 203, 347, 355; fasti-1 scan 327; livy-1 scan 55, 80, 81,
+  114, 115; hyginus pp. 11, 12, 17, 130.
+
+passages:
+  - id: me-p464
+    work: metamorphoses-2
+    passage: "p. 464"
+    volume: metamorphoses-2
+    pages: [474]
+    topics: [parents,symbols,consorts,children]
+    says: >-
+      Iuppiter is the son of Saturn and Rhea. His sacred bird is the eagle, which bears his thunderbolts in its talons; his sacred tree is the oak. By Latona he is the father of Apollo and Diana.
+    quotes:
+      - text: "his sacred bird is the eagle, which bears his thunderbolts in its talons"
+        page: 474
+      - text: "his sacred tree is the oak"
+        page: 474
+      - text: "Latona, Apollo and Diana"
+        page: 474
+    names: [Iuppiter]
+    note: >-
+      The recognised text prints “luppiter”. The same index names Ops as the mother on p. 490.
+
+  - id: me-p490
+    work: metamorphoses-2
+    passage: "p. 490"
+    volume: metamorphoses-2
+    pages: [500]
+    topics: [parents,siblings]
+    says: >-
+      Saturnus was dethroned by his three sons, Jupiter, Neptune and Pluto. His wife was Ops, his sister; his children by her were these three, and Juno, Ceres and Vesta.
+    quotes:
+      - text: "his wife was Ops, his sister"
+        page: 500
+      - text: "also Juno, Ceres, and Vesta"
+        page: 500
+    names: [Saturnus,Ops]
+    note: >-
+      On p. 464 the same index calls the mother Rhea.
