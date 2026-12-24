@@ -1,0 +1,331 @@
+god: roman/diana
+source: smith
+harvested: 2026-12-24
+
+search:
+  - how: "node tools/sources/find.ts roman/diana --source smith --content text --count: 80 hits, all sure. All lines with Diana, Dianae or Dianam were listed with the article they stand in; the articles named here were then read"
+  - how: "Read whole: Diana, Aricina, Aegeria (Egeria only refers to it), Virbius, Fascelis, Luna, Vacuna, Camilla"
+  - how: "Read in part, around the name: Artemis (from the sentence on the Romans to the end of the page), Tullius (Servius Tullius, the king), Janus, Lucina, Hippolytus"
+  - how: "Read and left out: Vacuna (some identified her with Diana), Camilla (Virgil's story, which is harvested from the Aeneid), temples and statues of the Greek goddess called Diana (Ephesus, Perga), coins, Greek stories told with the name Diana"
+coverage: partial
+unread: >-
+  The hits in articles about persons, artists and coins were seen only as
+  single lines. The refs in the notes were copied from the articles and
+  were not looked up. No page image was looked at.
+
+passages:
+  - id: diana-1
+    passage: "Diana"
+    volume: smith-1
+    pages: [1018]
+    topics: [other]
+    says: >-
+      Diana was an old Italian goddess whom the Romans wholly identified with
+      the Greek Artemis.
+    quotes:
+      - text: "an original Italian divinity, whom the Romans completely identified with the Greek Artemis"
+        page: 1018
+    names: ["Diana", "Artemis"]
+    note: >-
+      The pairing of the two goddesses. The article Artemis (smith-1, scan
+      page 394) says that the Romans did so fairly early and gave their own
+      goddess all the features of Artemis.
+
+  - id: diana-2
+    passage: "Diana"
+    volume: smith-1
+    pages: [1018]
+    topics: [worship, festivals, domains]
+    says: >-
+      Servius Tullius is said to have dedicated a temple to her on the
+      Aventine on the ides of Sextilis, that is, August. Because she
+      protected the slaves, slaves of both sexes kept that day every year,
+      and it was called the day of the slaves.
+    quotes:
+      - text: "dedicated to her a temple on the Aventine, on the ides of Sextilis"
+        page: 1018
+      - text: "Diana was the protectress of the slaves"
+        page: 1018
+      - text: "was called the day of the slaves"
+        page: 1018
+    names: ["Servius Tullius", "Diana", "Sextilis"]
+    note: >-
+      The article gives the ides, not the number of the day. It knows of no
+      other festival of Diana in early times. Refs as printed: Fest. s. v.
+      servorum dies; Plut. Quaest. Rom. 100; Martial, xii. 67.
+
+  - id: diana-3
+    passage: "Diana"
+    volume: smith-1
+    pages: [1018]
+    topics: [worship]
+    says: >-
+      The temple on the Aventine was founded for the Latins, who met there
+      and sacrificed every year. Plebeians and Latins worshipped Diana as
+      their patron goddess.
+    quotes:
+      - text: "for the benefit of the Latin subjects, who assembled and sacrificed there every year"
+        page: 1018
+      - text: "worshipped by the plebeians and the Latins as their patron divinity"
+        page: 1018
+    names: ["Diana"]
+    note: >-
+      Refs as printed: Dionys. iv. 26; Liv. i. 45; Plut. Quaest. Rom. 4.
+
+  - id: tullius-1
+    passage: "Tullius"
+    volume: smith-3
+    pages: [1197]
+    topics: [worship, domains]
+    says: >-
+      King Servius Tullius joined Rome and the Latin cities in one league. A
+      temple of Diana, or the Moon, was built on the Aventine as the place
+      where the two peoples met for worship. The Sabines shared in it too.
+    quotes:
+      - text: "a temple of Diana or the Moon was built upon the Aventine"
+        page: 1197
+    names: ["Servius Tullius", "Diana"]
+    note: >-
+      The article is that of the sixth king of Rome.
+
+  - id: tullius-2
+    passage: "Tullius"
+    volume: smith-3
+    pages: [1197]
+    topics: [myth, worship]
+    story: cow-of-the-sabine
+    says: >-
+      A Sabine had a cow of great size and beauty. Soothsayers foretold that
+      whoever sacrificed it to Diana on the Aventine would raise his country
+      to rule over the league. He drove it to Rome, but the Roman priest
+      rebuked him for wanting to offer it with unwashed hands. While the
+      Sabine washed in the Tiber, the Roman sacrificed the cow. Its huge
+      horns hung in the entrance of the temple down to late times.
+    quotes:
+      - text: "whoever should sacrifice this cow to Diana on the Aventine, would raise his country to rule over the confederates"
+        page: 1197
+      - text: "While the Sabine went and washed in the Tiber, the Roman sacrificed the cow."
+        page: 1197
+    names: ["Diana", "Aventine", "Tiber"]
+    note: >-
+      Ref as printed: Liv. i. 45.
+
+  - id: diana-4
+    passage: "Diana"
+    volume: smith-1
+    pages: [1018]
+    topics: [names, worship]
+    says: >-
+      Varro says that the worship and the name of Diana came from the
+      Sabines. Smith concludes that Sabines and Latins brought her to Rome
+      when they became plebeians.
+    quotes:
+      - text: "that the worship and name of Diana had come from the Sabines"
+        page: 1018
+    names: ["Varro", "Diana"]
+    note: >-
+      The conclusion is Smith's. Ref as printed: Varro, de L. L. v. 74.
+
+  - id: diana-5
+    passage: "Diana"
+    volume: smith-1
+    pages: [1018]
+    topics: [domains, worship]
+    says: >-
+      Diana loved to live in groves and near wells. She filled people with
+      enthusiasm and madness. She shunned the sight of men so much that no
+      man was let into her temple, and she herself stayed a virgin.
+    quotes:
+      - text: "Diana loved to dwell in groves and in the neighbourhood of wells"
+        page: 1018
+      - text: "no man was allowed to enter her temple, and she herself remained a virgin"
+        page: 1018
+    names: ["Diana"]
+    note: >-
+      Smith likens her to Feronia and Fauna Fatua. Which temple is meant is
+      not said. Refs as printed: Horat. Epist. ii. 1. 454; Plut. Quaest.
+      Rom. 3; Augustin. de Civ. Dei, vii. 16.
+
+  - id: diana-6
+    passage: "Diana"
+    volume: smith-1
+    pages: [1018]
+    topics: [domains]
+    says: >-
+      Diana was the goddess of the moon.
+    quotes:
+      - text: "Diana was the goddess of the moon"
+        page: 1018
+    names: ["Diana"]
+    note: >-
+      Smith gives this as one reason why she was identified with Artemis. The
+      Romans also had a goddess Luna, with a temple of her own on the
+      Aventine that was ascribed to Servius Tullius too (article Luna,
+      smith-2, scan page 853).
+
+  - id: janus-1
+    passage: "Janus"
+    volume: smith-2
+    pages: [564]
+    topics: [names]
+    says: >-
+      The name Janus is only another form of Dianus, and Jana of Diana. Janus
+      and Jana were worshipped as the sun and moon.
+    quotes:
+      - text: "The name Janus is only another form of Dianus, and Jana of Diana"
+        page: 564
+    names: ["Janus", "Dianus", "Jana", "Diana"]
+    note: "Smith's derivation."
+
+  - id: lucina-1
+    passage: "Lucina"
+    volume: smith-2
+    pages: [839]
+    topics: [names, domains]
+    says: >-
+      Lucina, the goddess of light, or rather the one who brings to light and
+      so presides over the birth of children, is used as a surname of both
+      Juno and Diana.
+    quotes:
+      - text: "used as a surname of Juno and Diana"
+        page: 839
+    names: ["Lucina", "Juno", "Diana"]
+    note: >-
+      Refs as printed: Varro, de Ling. Lat. v. 69; Catull. xxxiv. 13; Horat.
+      Carm. Saec. 14; Ov. Fast. ii. 441, vi. 39.
+
+  - id: aricina-1
+    passage: "Aricina"
+    volume: smith-1
+    pages: [303]
+    topics: [names, worship]
+    says: >-
+      Aricina is a surname of Artemis from the town of Aricia in Latium,
+      where she was worshipped. The people there told that Hippolytus, brought
+      back to life by Asclepius, came to Italy, ruled over Aricia and
+      dedicated a grove to the goddess.
+    quotes:
+      - text: "derived from the town of Aricia in Latium, where she was worshipped"
+        page: 303
+      - text: "came to Italy, ruled over Aricia, and dedicated a grove to Artemis"
+        page: 303
+    names: ["Aricina", "Artemis", "Aricia", "Hippolytus", "Asclepius"]
+    note: >-
+      Smith writes Artemis here; the article Virbius calls the goddess of
+      Aricia Diana. Ref as printed: Paus. ii. 27. § 4.
+
+  - id: aricina-2
+    passage: "Aricina"
+    volume: smith-1
+    pages: [303]
+    topics: [worship, myth]
+    story: iphigenia-among-the-taurians
+    says: >-
+      The goddess of Aricia was believed to be the Taurian Artemis. Her
+      statue there was held to be the one that Orestes had brought from
+      Tauris.
+    quotes:
+      - text: "her statue at Aricia was considered to be the same as the one which Orestes had brought with him from Tauris"
+        page: 303
+    names: ["Aricia", "Orestes", "Tauris", "Artemis"]
+    note: >-
+      Refs as printed: Serv. ad Aen. ii. 116; Strab. v. p. 239; Hygin. Fab.
+      261.
+
+  - id: aricina-3
+    passage: "Aricina"
+    volume: smith-1
+    pages: [303]
+    topics: [worship]
+    says: >-
+      The priest at Aricia was always a runaway slave. In the grove stood a
+      tree from which no branch might be broken. If a slave managed to break
+      one, the priest had to fight him. A slave who won took his place, until
+      another defeated him. The priest was called rex Nemorensis.
+    quotes:
+      - text: "was always a run-away slave"
+        page: 303
+      - text: "contained one tree from which it was not allowed to break off a branch"
+        page: 303
+      - text: "the victorious slave became his successor"
+        page: 303
+    names: ["Aricia", "rex Nemorensis"]
+    note: >-
+      The article calls the goddess "the Arician Artemis". The title is
+      damaged in the stored text ("rea: 7iemorensis") and was read by its
+      sense, not on the page image. Refs as printed: Strab. v. p. 239;
+      Sueton. Calig. 35; Ovid, Fast. iii. 260.
+
+  - id: virbius-1
+    passage: "Virbius"
+    volume: smith-3
+    pages: [1275]
+    topics: [myth, names]
+    story: death-of-hippolytus
+    says: >-
+      Virbius was an old mythical king of Aricia and a favourite of Diana,
+      the goddess of Nemi. When he had died she called him back to life and
+      gave him into the care of the nymph Aegeria. The Romans identified him
+      with Hippolytus.
+    quotes:
+      - text: "an ancient mythical king of Aricia"
+        page: 1275
+      - text: "called him to life and intrusted him to the care of the nymph Aegeria"
+        page: 1275
+    names: ["Virbius", "Aricia", "Diana", "Aegeria", "Hippolytus"]
+    note: >-
+      "Dea Nemorensis" in the article; "of Nemi" is our rendering. In the
+      article Hippolytus (smith-2, scan page 504) it is Asclepius who gives
+      him back his life, and Artemis who puts him in the grove as Virbius.
+      Refs as printed: Serv. ad Aen. vii. 761; Ov. Met. xv. 545.
+
+  - id: aegeria-1
+    passage: "Aegeria"
+    volume: smith-1
+    pages: [42, 43]
+    topics: [myth, worship]
+    story: egeria-at-aricia
+    says: >-
+      After the death of king Numa the nymph Aegeria, from whom he had
+      learned the forms of worship, fled to the grove of Aricia. There her
+      laments disturbed the worship of Diana, which Orestes, or as others say
+      Hippolytus, had brought from Tauris.
+    quotes:
+      - text: "one of the Camenae in Roman mythology"
+        page: 42
+      - text: "fled into the shady grove in the vale of Aricia, and there disturbed by her lamentations the worship of Diana"
+        page: 43
+    names: ["Aegeria", "Numa", "Aricia", "Diana", "Orestes", "Hippolytus"]
+    note: >-
+      Smith calls her one of the Camenae; "nymph" is the word of the article
+      Virbius. Virgil, the article adds, makes Hippolytus and Aegeria the
+      parents of Virbius. Refs as printed: Ovid, Met. xv. 431; Virg. Aen.
+      vii. 761.
+
+  - id: fascelis-1
+    passage: "Fascelis"
+    volume: smith-2
+    pages: [151]
+    topics: [names, symbols]
+    says: >-
+      Fascelis is a surname of Diana in Italy. It was believed to come from
+      the bundle of sticks (fascis) in which Orestes had brought her image
+      from Tauris. Smith thinks the true form is Facelis, from fax, torch,
+      because she was generally shown with a torch in her hand.
+    quotes:
+      - text: "a surname of Diana in Italy"
+        page: 151
+      - text: "the goddess was generally represented with a torch in her hand"
+        page: 151
+    names: ["Fascelis", "Facelis", "Facelina", "Diana", "Orestes", "Tauris"]
+    note: >-
+      The article does not translate fax. Refs as printed: Serv. ad Aen. ii.
+      116; Solin. i. 2; Sil. Ital. xiv. 260.
+
+silent:
+  - topic: parents
+    how: "Nothing on the Roman side; the Greek parents stand under Artemis."
+  - topic: siblings
+    how: "Nothing on the Roman side."
+  - topic: birth
+    how: "Nothing on the Roman side."

@@ -1,0 +1,104 @@
+god: roman/diana
+source: livy
+harvested: 2026-12-24
+
+search:
+  - how: "node tools/sources/find.ts roman/diana --source livy --content text: 9 hits (9 sure), on scan pages 197, 199 and 209; every hit was read in context, with the facing Latin (196, 198, 208)"
+  - how: "The stored text of the volume was searched for Aricia, Aventine and grove as well: Aricia is named for its citizen Turnus Herdonius only, and no page of book 1 puts the temple of Diana on the Aventine"
+  - how: "Pages read whole in the English for this goddess: 195, 197, 199, 209. The other pages of book 1 were searched, not read"
+coverage: full
+unread: ""
+
+passages:
+  - id: l1-45-1
+    work: history
+    passage: "1.45.1–3"
+    volume: livy-1
+    pages: [197]
+    topics: [worship]
+    says: >-
+      King Servius Tullius wanted to raise the power of Rome without war
+      and to adorn the city. The temple of Diana at Ephesus was already
+      famous, and was said to have been built by the cities of Asia
+      together. Servius praised this to the Latin nobles until the Latin
+      peoples built a shrine of Diana in Rome together with the Romans.
+      By this they admitted that Rome was the capital.
+    quotes:
+      - text: "the temple of Diana at Ephesus enjoyed great renown"
+        page: 197
+      - text: "a shrine of Diana was built in Rome by the nations of Latium conjointly with the Roman People"
+        page: 197
+      - text: "This was an admission that Rome was the capital"
+        page: 197
+    names: [Diana, Servius]
+    note: >-
+      Livy does not say on which hill the shrine stood.
+  - id: l1-45-3
+    work: history
+    passage: "1.45.3–6"
+    volume: livy-1
+    pages: [199]
+    topics: [worship, myth]
+    story: cow-of-the-sabine
+    says: >-
+      On a farm in the Sabine country a heifer of wonderful size and
+      beauty was born. Soothsayers foretold that the state whose citizen
+      sacrificed her to Diana would hold the empire. The priest of the
+      shrine of Diana had heard of this. The horns of the heifer hung for
+      many generations in the entrance of Diana's temple.
+    quotes:
+      - text: "there was born a heifer of extraordinary size and beauty"
+        page: 199
+      - text: "prophesied that the state whose citizens should sacrifice the animal to Diana would be the seat of empire"
+        page: 199
+      - text: "they were fastened up for many generations in the vestibule of Diana's temple"
+        page: 199
+    names: [Diana]
+    note: ""
+  - id: l1-45-6
+    work: history
+    passage: "1.45.6–7"
+    volume: livy-1
+    pages: [199]
+    topics: [worship, myth]
+    story: cow-of-the-sabine
+    says: >-
+      The Sabine drives the heifer to Rome and leads her to the altar of
+      Diana. The Roman priest remembers the prophecy and asks if he means
+      to sacrifice unwashed; he should first bathe in the Tiber. While
+      the stranger goes down to the river, the Roman sacrifices the
+      heifer himself, to the great joy of the king and the citizens.
+    quotes:
+      - text: "Would you sacrifice, unpurified, to Diana ? Not so ! First bathe in a running stream"
+        page: 199
+      - text: "the Roman offered the heifer to Diana, an act which was exceedingly acceptable to the king and the citizens"
+        page: 199
+    names: [Diana]
+    note: >-
+      The king is Servius Tullius. Neither the Sabine nor the priest has a
+      name.
+  - id: l1-48-6
+    work: history
+    passage: "1.48.6"
+    volume: livy-1
+    pages: [209]
+    topics: [worship]
+    says: >-
+      A shrine of Diana stood until lately at the top of the Vicus
+      Cyprius in Rome. Tullia passed the place when she drove home on the
+      day of her father's murder.
+    quotes:
+      - text: "to the top of the Vicus Cyprius, where the shrine of Diana recently stood"
+        page: 209
+    names: [Diana]
+    note: >-
+      "Recently" is Livy's own time (Latin "nuper"). It is another shrine
+      than that of 1.45; the page says nothing more about it.
+
+silent:
+  - topic: festivals
+    how: "No hit names a feast; the heifer is brought on 'the earliest day which seemed suitable'."
+  - topic: domains
+    how: "No hit says what she is goddess of."
+  - topic: parents
+    how: "No hit names a relative."

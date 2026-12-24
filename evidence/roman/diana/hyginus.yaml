@@ -1,0 +1,99 @@
+god: roman/diana
+source: hyginus
+harvested: 2026-12-24
+
+search:
+  - how: "node tools/sources/find.ts roman/diana --source hyginus --content text --count: 52 hits, all sure"
+  - how: "The Greek stories of this source stand in evidence/greek/artemis/hyginus.yaml; its list of fables was used to find those with a Roman trait. Read in the stored text for this file: scan pages 73, 74, 76, 77 and 201, 206, 207, 212, 214, 215 in part"
+  - how: "All lines with Vulcan-, Mercuri-, Neptun-, Dian- or Apoll- were searched for Rom-, Ital-, Lati-, Aric-, Sicil-, Virb- and Cac-; an earlier search of the whole volume for Roma, Latin, Lavin, Capitol, templum, festum, Romul and Aenea was used too"
+  - how: "Kept: the genealogies, fable 251 (Virbius) and fable 261 (the image of Diana at Aricia)"
+  - how: "The text is Latin and no translation is listed: every `says` is the harvester's own summary. `names` gives the forms as printed, with the usual recognition errors undone (stored 'lovis', 'love', 'luno' are Iovis, Iove, Iuno); they were not compared with the page images. Quotes are as stored"
+coverage: partial
+unread: >-
+  The Greek fables with a hit were not read again here;
+  evidence/greek/artemis/hyginus.yaml has them. They were left out on
+  purpose.
+
+passages:
+  - id: g12-1
+    work: genealogies
+    passage: "p. 12"
+    volume: hyginus
+    pages: [74]
+    topics: [parents, siblings]
+    says: >-
+      Of Jupiter and Latona were born Apollo and Diana.
+    quotes:
+      - text: "ex love et Latona Apollo et Diana"
+        page: 74
+    names: ["Iove", "Latona", "Apollo", "Diana"]
+    note: ""
+
+  - id: f251-1
+    work: fabulae
+    passage: "251 p. 139"
+    volume: hyginus
+    pages: [201]
+    topics: [myth]
+    story: death-of-hippolytus
+    says: >-
+      In the list of those who came back from the lower world by leave
+      of the Fates stands Hippolytus, the son of Theseus, by the will
+      of Diana. Afterwards he was called Virbius.
+    quotes:
+      - text: "Hippolytus Thesei filius voluntate Dianae , qui postea Virbius est appellatus"
+        page: 201
+    names: ["Hippolytus", "Thesei", "Dianae", "Virbius"]
+    note: ""
+
+  - id: f261-1
+    work: fabulae
+    passage: "261 p. 144–145"
+    volume: hyginus
+    pages: [206, 207]
+    topics: [names, symbols, myth]
+    story: iphigenia-among-the-taurians
+    says: >-
+      Orestes killed Thoas and carried off the image of Diana hidden
+      in a bundle of wood, and brought it to Aricia. From this she is
+      called Fascelis, and not only from the torch with which she is
+      painted, for which she is also called Lucifera.
+    quotes:
+      - text: "simulacrum sustulit absconditum fasce lignorum"
+        page: 206
+      - text: "a face cum qua pingitur, propter quod et Lucifera dicitur"
+        page: 207
+    names: ["Orestem", "Thoante", "Fascelis", "Lucifera", "Ariciam", "Dianae"]
+    note: >-
+      The fable stands in square brackets: the editor took it from
+      Servius (ad Aen. ii. 116) as a later addition. The first form of
+      the name is damaged ("ifacelitis"). Fascis is a bundle, fax a
+      torch; Lucifera means the bringer of light.
+
+  - id: f261-2
+    work: fabulae
+    passage: "261 p. 145"
+    volume: hyginus
+    pages: [207]
+    topics: [worship, myth]
+    story: iphigenia-among-the-taurians
+    says: >-
+      Later the Romans disliked the cruelty of the rites at Aricia,
+      although slaves were sacrificed, and Diana was moved to the
+      Spartans. There the custom lived on in the whipping of youths at
+      her altar.
+    quotes:
+      - text: "Bomanis sacrorum crudelitas displiceret, quanquam servi immolarentur"
+        page: 207
+      - text: "ubi sacrìficii consuetudo adolescentum verberibus servabatur"
+        page: 207
+    names: ["Romanis", "Diana", "Laconas"]
+    note: >-
+      Stored "Bomanis" is Romanis. The words "est" and "Diana" beside
+      "translata" are marked by the editor. The fable stands in square
+      brackets, as a later addition. The bones of Orestes at Rome, at
+      its end, are in evidence/roman/saturn/hyginus.yaml.
+
+silent:
+  - topic: festivals
+    how: "No festival in the search named above."

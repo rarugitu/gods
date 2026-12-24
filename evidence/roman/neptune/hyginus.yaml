@@ -1,0 +1,60 @@
+god: roman/neptune
+source: hyginus
+harvested: 2026-12-24
+
+search:
+  - how: "node tools/sources/find.ts roman/neptune --source hyginus --content text --count: 82 hits, all sure"
+  - how: "The Greek stories of this source stand in evidence/greek/poseidon/hyginus.yaml; its list of fables was used to find those with a Roman trait. Read in the stored text for this file: scan pages 73, 74, 76, 77 and 201, 206, 207, 212, 214, 215 in part"
+  - how: "All lines with Vulcan-, Mercuri-, Neptun-, Dian- or Apoll- were searched for Rom-, Ital-, Lati-, Aric-, Sicil-, Virb- and Cac-; an earlier search of the whole volume for Roma, Latin, Lavin, Capitol, templum, festum, Romul and Aenea was used too"
+  - how: "Kept: the genealogies only. The fables with Neptune are Greek stories"
+  - how: "The text is Latin and no translation is listed: every `says` is the harvester's own summary. `names` gives the forms as printed, with the usual recognition errors undone (stored 'lovis', 'love', 'luno' are Iovis, Iove, Iuno); they were not compared with the page images. Quotes are as stored"
+coverage: partial
+unread: >-
+  The Greek fables with a hit were not read again here;
+  evidence/greek/poseidon/hyginus.yaml has them. They were left out on
+  purpose.
+
+passages:
+  - id: g11-1
+    work: genealogies
+    passage: "p. 11"
+    volume: hyginus
+    pages: [73]
+    topics: [parents, siblings]
+    says: >-
+      Of Saturn and Ops were born Vesta, Ceres, Juno, Pluto, Neptune
+      and Jupiter.
+    quotes:
+      - text: "Ex Saturno et Ope: Vesta Ceres luno Pluto Neptunus lupiter"
+        page: 73
+    names: ["Saturno", "Ope", "Vesta", "Ceres", "Iuno", "Pluto", "Neptunus", "Iupiter"]
+    note: >-
+      The order proves nothing about age: the editor changed the order
+      of the three brothers (apparatus).
+
+  - id: g12-1
+    work: genealogies
+    passage: "p. 12"
+    volume: hyginus
+    pages: [74]
+    topics: [consorts, children]
+    says: >-
+      Of Neptune and Amphitrite was born Triton. Of Neptune and Medusa
+      were born Chrysaor and the horse Pegasus.
+    quotes:
+      - text: "ex Neptuno et Àmphitrite Triton"
+        page: 74
+      - text: "Ex Neptuno et Medusa Chrysaor et equus Pegasus"
+        page: 74
+    names: ["Neptuno", "Amphitrite", "Triton", "Medusa", "Chrysaor", "Pegasus"]
+    note: >-
+      In Smith (article Salacia, smith-3, scan page 705) the wife of
+      the Roman god is Salacia.
+
+silent:
+  - topic: names
+    how: "No by-name of the god is explained in the passages read."
+  - topic: worship
+    how: "No Roman cult of the god in the search named above."
+  - topic: festivals
+    how: "No festival in the search named above."

@@ -1,0 +1,508 @@
+god: roman/apollo
+source: aeneid
+harvested: 2026-12-24
+
+search:
+  - how: "node tools/sources/find.ts roman/apollo --source aeneid --content text: 80 hits (all sure), all read in context on their whole English pages; those that stand only in editors' footnotes (the Palatine temple and the games on scan page 537, the rites of Soracte on 301, and others) were not harvested"
+  - how: "The Latin and English pages without a hit were searched by word (Phoeb-, Apoll-, Delius, Latona, Sibyl, tripod, oracle, laurel, Actium, Soracte): this added the lines on the shrine at Leucate (scan page 393), where the name is misread in the English, and the oath by the children of Latona (12.198)"
+  - how: "Left out as adding nothing: 2.114–121 (an oracle in the false tale of Sinon), 2.319 and 2.430 (Panthus, priest of Phoebus, at Troy), 3.395 and 3.434 (Helenus names Apollo in passing), 4.58 (Dido sacrifices to Phoebus among others), 6.662, 10.171, 10.537, 10.875 and 12.516, and the places where Phoebus is only a word for the sun, except 11.913"
+  - how: "Every address was set by the stored Latin of the facing page, its lines counted and compared with the margin numbers"
+coverage: full
+unread: ""
+
+passages:
+  - id: b1-329
+    passage: "1.327–329"
+    volume: aeneid-1
+    pages: [291]
+    topics: [siblings]
+    says: >-
+      Aeneas meets his mother in the shape of a huntress and does not know
+      her. He takes her for a goddess and asks whether she is the sister of
+      Phoebus or a nymph.
+    quotes:
+      - text: "or one of the race of Nymphs"
+        page: 291
+    names: []
+    note: >-
+      Aeneas speaks to Venus. The stored text has "sister of Plioebus", a
+      misreading of Phoebus. The sister is not named.
+  - id: b3-73
+    passage: "3.73–79"
+    volume: aeneid-1
+    pages: [379]
+    topics: [worship, other]
+    says: >-
+      In the middle of the sea lies a holy island. It once wandered round
+      the coasts, until the grateful archer-god bound it fast to Myconos
+      and Gyaros. The Trojans land there and honour Apollo's town.
+    quotes:
+      - text: "bound fast to lofty Myconos and Gyaros"
+        page: 379
+      - text: "we do homage to Apollo's town"
+        page: 379
+    names: ["archer-god", Apollo]
+    note: >-
+      Aeneas speaks. The text does not name the island here; the editor's
+      footnote gives Delos, birthplace of Apollo and Diana.
+  - id: b3-80
+    passage: "3.80–99"
+    volume: aeneid-1
+    pages: [381]
+    topics: [myth, worship, domains]
+    story: wanderings-of-aeneas
+    says: >-
+      Anius, king and priest of Phoebus, welcomes the Trojans. Aeneas prays
+      in the god's old stone temple for a home and a lasting city. The doors
+      and the laurels shake, the tripod moans, and a voice tells the sons of
+      Dardanus to seek their ancient mother, the land that first bore them.
+      There the house of Aeneas shall rule over all lands.
+    quotes:
+      - text: "Seek out your ancient mother"
+        page: 381
+      - text: "There the house of Aeneas shall lord it over all lands, even his children's children and their race that shall be born of them"
+        page: 381
+    names: [Phoebus, "god of Thymbra"]
+    note: >-
+      Anchises takes the mother to be Crete (3.103–117, scan pages 381 and
+      383), and he is wrong; see 3.154–171.
+  - id: b3-118
+    passage: "3.118–120"
+    volume: aeneid-1
+    pages: [383]
+    topics: [worship]
+    says: >-
+      Anchises sacrifices a bull to Neptune and a bull to Apollo before the
+      Trojans sail on.
+    quotes:
+      - text: "a bull to Neptune, a bull to thee, fair Apollo"
+        page: 383
+    names: [Neptune, Apollo]
+  - id: b3-154
+    passage: "3.154–171"
+    volume: aeneid-1
+    pages: [385, 387]
+    topics: [myth, domains]
+    story: wanderings-of-aeneas
+    says: >-
+      In Crete a plague strikes the Trojans. At night the Penates of Troy
+      appear to Aeneas, sent by Apollo to say what he would say at his
+      oracle: the god did not mean Crete. The true home is Hesperia, now
+      called Italy, where Dardanus came from.
+    quotes:
+      - text: "Not these the shores the Delian Apollo counselled, not in Crete did he bid thee settle"
+        page: 385
+    names: [Apollo, "Delian Apollo"]
+    note: >-
+      The Penates speak. Anchises accepts it with the words "Let us yield to
+      Phoebus" (3.188, scan page 387).
+  - id: b3-251
+    passage: "3.251–257"
+    volume: aeneid-1
+    pages: [391]
+    topics: [myth, domains]
+    story: wanderings-of-aeneas
+    says: >-
+      Celaeno, eldest of the Furies, foretells that the Trojans will reach
+      Italy but will not wall their city before hunger makes them eat their
+      tables. The Father foretold this to Phoebus, and Phoebus Apollo to
+      her.
+    quotes:
+      - text: "to Phoebus and Phoebus Apollo to me, I, eldest of the Furies, reveal to you"
+        page: 391
+    names: ["Phoebus Apollo"]
+    note: >-
+      Celaeno speaks. She is one of the Harpies (3.211–212, scan page 389).
+      The Father is Jupiter.
+  - id: b3-274
+    passage: "3.274–280"
+    volume: aeneid-1
+    pages: [393]
+    topics: [worship]
+    says: >-
+      The Trojans come in sight of the peaks of Leucata and the shrine of
+      Apollo, which sailors fear. They land there, bring offerings and hold
+      the games of Ilium on the shore of Actium.
+    quotes:
+      - text: "shrine, dreaded by sailors"
+        page: 393
+      - text: "throng the Actian shores in the games of Ilium"
+        page: 393
+    names: []
+    note: >-
+      The stored text misreads the name as "Aj)ollo's"; the facing Latin
+      (3.275) has Apollo. The offerings named are to Jove.
+  - id: b3-359
+    passage: "3.359–373"
+    volume: aeneid-1
+    pages: [399]
+    topics: [worship, symbols, domains]
+    says: >-
+      Aeneas asks the seer Helenus, who knows the will of Phoebus, the
+      tripods, the laurel of the Clarian god, the stars and the signs of
+      birds. Helenus sacrifices steers, unbinds the fillets from his head,
+      leads Aeneas to the doors of Phoebus and prophesies.
+    quotes:
+      - text: "who knowest the will of Phoebus, the tripods, the laurel of the Clarian, the stars, and tongues of birds"
+        page: 399
+    names: [Phoebus, Clarian]
+    note: >-
+      Aeneas speaks.
+  - id: b4-143
+    passage: "4.143–150"
+    volume: aeneid-1
+    pages: [431, 433]
+    topics: [appearance, symbols]
+    says: >-
+      Aeneas, riding out to hunt, is compared to Apollo when he leaves his
+      winter home in Lycia, visits his mother's Delos and leads the dances
+      round his altars. The god walks on the ridges of Cynthus, his flowing
+      hair bound with leaves and gold, and the arrows rattle on his
+      shoulders.
+    quotes:
+      - text: "As when Apollo quits Lycia, his winter home, and the streams of Xanthus, to visit his mother's Delos, and renews the dance"
+        page: 431
+      - text: "braiding it with golden diadem ; the shafts rattle on his shoulders"
+        page: 433
+    names: [Apollo, Lycia, Delos]
+    note: >-
+      The mother is not named here.
+  - id: b4-345
+    passage: "4.345–346"
+    volume: aeneid-1
+    pages: [445]
+    topics: [names, domains, myth]
+    story: aeneas-and-dido
+    says: >-
+      Aeneas tells Dido why he must leave: Grynean Apollo and the Lycian
+      oracles have told him to make for Italy.
+    quotes:
+      - text: "But now of great Italy has Grynean Apollo bidden me lay hold, of Italy the Lycian oracles"
+        page: 445
+    names: ["Grynean Apollo"]
+    note: >-
+      Dido mocks this: "Now prophetic Apollo, now the Lycian oracles"
+      (4.376–377, scan page 447).
+  - id: b6-9
+    passage: "6.9–19"
+    volume: aeneid-1
+    pages: [533]
+    topics: [worship, domains, myth]
+    story: wanderings-of-aeneas
+    says: >-
+      At Cumae Aeneas climbs to the height where Apollo sits, near the great
+      cave of the Sibyl. The Delian seer breathes mind and soul into her and
+      shows her the future. Daedalus built the vast temple when he landed
+      there after his flight from Minos, and gave his wings to Phoebus.
+    quotes:
+      - text: "hidden haunt of the dread Sibyl, into whom the Delian seer breathes a mighty mind and soul, revealing the future"
+        page: 533
+      - text: "built a vast temple"
+        page: 533
+    names: [Apollo, "Delian seer", Phoebus, Sibyl, Daedalus]
+    note: >-
+      The place is Euboean Cumae (6.2, same page). The grove belongs to
+      Trivia (6.13).
+  - id: b6-35
+    passage: "6.35–51"
+    volume: aeneid-1
+    pages: [535, 537]
+    topics: [worship, domains]
+    says: >-
+      Deiphobe, daughter of Glaucus, priestess of Phoebus and Trivia, asks
+      for seven bullocks and seven ewes. The cave has a hundred mouths, from
+      which the answers of the Sibyl come. As the god draws near, her face
+      and colour change, her hair falls loose, and her voice no longer
+      sounds mortal.
+    quotes:
+      - text: "the priestess of Phoebus and Trivia, Deiphobe, daughter of Glaucus"
+        page: 535
+      - text: "nor has her voice a mortal ring, since now she feels the nearer breath of"
+        page: 535
+    names: [Phoebus, Trivia, Deiphobe, Sibyl]
+    note: >-
+      The sentence ends with the word "deity" on scan page 537.
+  - id: b6-56
+    passage: "6.56–62"
+    volume: aeneid-1
+    pages: [537]
+    topics: [myth]
+    story: death-of-achilles
+    says: >-
+      Aeneas prays to Phoebus, who has always pitied Troy. The god guided
+      the arrow and the hand of Paris against the grandson of Aeacus, and he
+      led Aeneas over the seas to Italy.
+    quotes:
+      - text: "who hast ever pitied the heavy woes of Troy, who didst guide the Dardan shaft and hand of Paris against the body of Aeacus' son"
+        page: 537
+    names: [Phoebus, Paris]
+    note: >-
+      Aeneas speaks. The English says "Aeacus' son"; the Latin has Aeacides,
+      a descendant of Aeacus. The name Achilles does not stand in the lines.
+  - id: b6-69
+    passage: "6.69–74"
+    volume: aeneid-1
+    pages: [537]
+    topics: [worship, festivals]
+    says: >-
+      Aeneas vows to Phoebus and Trivia a temple of solid marble, and feast
+      days in the name of Phoebus. The Sibyl too will have a shrine in his
+      realm, where he will place her oracles and appoint chosen men.
+    quotes:
+      - text: "Then to Phoebus and Trivia will I set up a temple of solid"
+        page: 537
+      - text: "festal days in Phoebus' name"
+        page: 537
+      - text: "ordain chosen men, O gracious one"
+        page: 537
+    names: [Phoebus, Trivia]
+    note: >-
+      Aeneas speaks. The editor's footnotes refer the vow to the temple on
+      the Palatine, the Apollo games and the Sibylline books; the poem does
+      not.
+  - id: b6-77
+    passage: "6.77–101"
+    volume: aeneid-1
+    pages: [539]
+    topics: [domains, myth]
+    story: wanderings-of-aeneas
+    says: >-
+      The Sibyl rages in the cave and tries to shake the god from her
+      breast, but he tames her. Through the hundred mouths comes her answer:
+      Aeneas will reach Lavinium, but she sees grim wars and the Tiber
+      foaming with blood. She wraps truth in darkness while Apollo shakes
+      the reins and turns the spur in her breast.
+    quotes:
+      - text: "if so she may shake the mighty god from off her breast"
+        page: 539
+      - text: "wrapping truth in darkness"
+        page: 539
+      - text: "so does Apollo shake the reins as she rages, and ply the spur beneath her breast"
+        page: 539
+    names: [Phoebus, Apollo, "Cumaean Sibyl"]
+  - id: b6-343
+    passage: "6.343–348"
+    volume: aeneid-1
+    pages: [557]
+    topics: [domains]
+    says: >-
+      In the lower world Aeneas asks his dead helmsman Palinurus how he
+      died, since Apollo, never before found false, had promised that he
+      would reach Italy. Palinurus answers that the tripod of Phoebus did not
+      deceive him.
+    quotes:
+      - text: "for Apollo, never before found false, with this one answer tricked my soul"
+        page: 557
+    names: [Apollo, Phoebus]
+    note: >-
+      Palinurus had swum to Italy and was killed on the shore (6.355–361,
+      same page), so the oracle came true.
+  - id: b7-59
+    passage: "7.59–63"
+    volume: aeneid-2
+    pages: [19]
+    topics: [worship, symbols]
+    says: >-
+      In the palace of Latinus stands a holy laurel, kept in awe for many
+      years. Latinus found it when he built his first towers and dedicated
+      it to Phoebus, and from it he named his settlers Laurentes.
+    quotes:
+      - text: "found and dedicated to Phoebus, when he built his first towers"
+        page: 19
+    names: [Phoebus]
+    note: >-
+      The poet gives this as a report ("'twas said").
+  - id: b7-240
+    passage: "7.240–242"
+    volume: aeneid-2
+    pages: [31]
+    topics: [myth]
+    story: wanderings-of-aeneas
+    says: >-
+      The Trojan envoy tells Latinus that Apollo urges them with high
+      commands to the Tuscan Tiber and the holy spring of the Numicius, the
+      land from which Dardanus came.
+    quotes:
+      - text: "with high decrees Apollo urges us to Tuscan Tiber and the sacred waters of the Numician spring"
+        page: 31
+    names: [Apollo]
+    note: >-
+      Ilioneus speaks for Aeneas.
+  - id: b7-769
+    passage: "7.769–773"
+    volume: aeneid-2
+    pages: [69]
+    topics: [children]
+    says: >-
+      The finder of the healing craft that brought Hippolytus back to life
+      was born of Phoebus. The Father struck him down to the Styx with his
+      thunder.
+    quotes:
+      - text: "the finder of such healing-craft, the Phoebus-born"
+        page: 69
+    names: ["Phoebus-born"]
+    note: >-
+      The healer is not named in the text; the editor's footnote gives the
+      name Aesculapius.
+  - id: b8-333
+    passage: "8.333–336"
+    volume: aeneid-2
+    pages: [95]
+    topics: [domains, other]
+    says: >-
+      Evander tells how he came as an exile to the place where Rome will be:
+      Fortune and Fate, the warnings of his mother, the nymph Carmentis, and
+      the authority of Apollo drove him there.
+    quotes:
+      - text: "and Apollo’s divine warrant, drove me hither"
+        page: 95
+    names: [Apollo]
+    note: >-
+      Evander speaks.
+  - id: b8-704
+    passage: "8.704–706"
+    volume: aeneid-2
+    pages: [121]
+    topics: [names, symbols, other]
+    says: >-
+      In the battle of Actium on the shield of Aeneas, Actian Apollo looks
+      down and bends his bow. In terror all the Egyptians, Indians, Arabs
+      and Sabaeans turn to flee.
+    quotes:
+      - text: "Actian Apollo saw the sight, and from above was bending his bow"
+        page: 121
+    names: ["Actian Apollo"]
+    note: >-
+      Augustus leads the Italians in this battle (8.678–681, scan page 119).
+  - id: b8-714
+    passage: "8.714–722"
+    volume: aeneid-2
+    pages: [121]
+    topics: [worship]
+    says: >-
+      The shield also shows Caesar's threefold triumph in Rome. He sits at
+      the snow-white threshold of shining Phoebus, looks over the gifts of
+      the nations and hangs them on the proud doors.
+    quotes:
+      - text: "seated at the snowy threshold of shining Phoebus, reviews the gifts of nations and hangs them on the proud portals"
+        page: 121
+    names: [Phoebus, Caesar]
+    note: >-
+      Caesar is Augustus (8.678, scan page 119). The poem does not say where
+      in Rome the temple stands.
+  - id: b9-638
+    passage: "9.638–658"
+    volume: aeneid-2
+    pages: [169]
+    topics: [myth, appearance]
+    story: war-in-latium
+    says: >-
+      From a cloud the long-haired Apollo sees young Ascanius kill his first
+      enemy with an arrow. He praises him as son of gods and father of gods
+      to be: all wars shall come to rest under the house of Assaracus. Then
+      he takes the shape of the old armour-bearer Butes, tells the boy to
+      keep out of the war from now on, and vanishes. The Trojan leaders know
+      the god by his rattling quiver.
+    quotes:
+      - text: "A blessing, child, on thy young valour! So man scales the stars, O son of gods and sire of gods to be"
+        page: 169
+      - text: "nor grudges the weapons that match his own; for the rest, my child, refrain from war"
+        page: 169
+    names: [Apollo, Phoebus]
+    note: >-
+      The dead enemy is Numanus. The recognition stands at 9.659–660, same
+      page. Ascanius is also called Iulus here.
+  - id: b10-315
+    passage: "10.315–317"
+    volume: aeneid-2
+    pages: [205]
+    topics: [worship]
+    says: >-
+      Lichas was cut from his dead mother's womb and was consecrated to
+      Phoebus, because as a baby he had escaped the danger of the steel.
+    quotes:
+      - text: "consecrated to thee, Phoebus, for that as a babe he was suffered to escape the peril of the steel"
+        page: 205
+    names: [Phoebus]
+    note: >-
+      Lichas fights on the side of the Latins; Aeneas kills him.
+  - id: b11-785
+    passage: "11.785–798"
+    volume: aeneid-2
+    pages: [301]
+    topics: [worship, names, domains]
+    says: >-
+      Before he throws his spear at Camilla, Arruns prays to Apollo,
+      guardian of holy Soracte. His people are the god's first worshippers:
+      they feed a fire of pine wood and, trusting in their piety, walk
+      through the embers. Apollo grants half of the prayer: Camilla will
+      fall, but Arruns will not come home.
+    quotes:
+      - text: "Apollo, most high of gods, guardian of holy Soracte, whose chief worshippers are we"
+        page: 301
+      - text: "passing in strength of faith amid the fire, plant our steps on the deep embers"
+        page: 301
+      - text: "Phoebus heard, and in his heart vouchsafed that half his prayer should prosper"
+        page: 301
+    names: [Apollo, Phoebus, Soracte]
+    note: >-
+      Arruns speaks. "most high of gods" is his address to Apollo in the
+      prayer.
+  - id: b11-912
+    passage: "11.912–914"
+    volume: aeneid-2
+    pages: [309]
+    topics: [names, domains]
+    says: >-
+      At nightfall the red Phoebus bathes his tired horses in the Iberian
+      sea and brings back the night.
+    quotes:
+      - text: "ruddy Phoebus now laves his weary team in the Iberian flood"
+        page: 309
+    names: [Phoebus]
+    note: >-
+      Here Phoebus is the sun with his horses. "the lamp of Phoebus" for the
+      sun stands at 3.637 (scan page 417) and 4.6 (scan page 423). No line
+      gives the name Apollo to the sun.
+  - id: b12-197
+    passage: "12.197–198"
+    volume: aeneid-2
+    pages: [325]
+    topics: [parents, siblings, worship]
+    says: >-
+      Latinus swears to the treaty by Earth, Sea and Stars, and by the two
+      children of Latona.
+    quotes:
+      - text: "Latona’s twofold offspring, and two-faced Janus"
+        page: 325
+    names: [Latona]
+    note: >-
+      Latinus speaks. The children are not named; that Diana is Latona's
+      daughter stands at 11.532–537 (scan page 283).
+  - id: b12-391
+    passage: "12.391–406"
+    volume: aeneid-2
+    pages: [337, 339]
+    topics: [myth, domains, symbols]
+    story: iapyx
+    says: >-
+      Apollo loved Iapyx above others and offered him his own arts: augury,
+      the lyre and swift arrows. Iapyx chose the knowledge of herbs instead,
+      to put off the death of his sick father. Now he treats the wounded
+      Aeneas with the herbs of Phoebus, but they do not help.
+    quotes:
+      - text: "his augury, his lyre and swift arrows"
+        page: 339
+      - text: "chose rather to know the virtues of herbs and the practice of healing"
+        page: 339
+      - text: "in no wise does Apollo’s counsel aid"
+        page: 339
+    names: [Iapyx, Phoebus, Apollo]
+    note: >-
+      Venus heals the wound in the end (12.411–424, scan pages 339 and 341).
+
+silent:
+  - topic: birth
+    how: "No hit tells of his birth. Delos is his mother's island at 4.144, and only a footnote calls it his birthplace."
+  - topic: consorts
+    how: "No hit names a wife or a beloved woman."

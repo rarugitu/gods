@@ -1,0 +1,211 @@
+god: roman/vulcan
+source: metamorphoses
+harvested: 2026-12-24
+
+search:
+  - how: "node tools/sources/find.ts roman/vulcan --source metamorphoses --content text: 13 hits (13 sure, 0 to read), all read in context; the pages of the kept passages were read whole"
+  - how: "The Latin side of every opening was searched for Vulcanus, Vulcanius, Volcanus, Mulciber, Lemnius, Lemnicola and Iunonigena. At 7.104 (scan page 368 of metamorphoses-1) the Latin says that the bulls of Colchis breathe Vulcan from their nostrils; the translation has \"fire\", and the god is not meant; left out"
+  - how: "The places named under \"Vulcan\" and \"Mulciber\" in the index of metamorphoses-2 were looked up and read; this gave 12.614 and 13.313"
+  - how: "Pages without a hit were searched only, not read for this file. The editor's footnotes and index were not harvested (rule 6)"
+coverage: full
+unread: ""
+
+passages:
+  - id: b2-1
+    passage: "2.1–18"
+    volume: metamorphoses-1
+    pages: [81]
+    topics: [domains, names]
+    says: >-
+      The palace of the Sun shines with gold, bronze, ivory and silver.
+      On its doors Mulciber has carved the sea with its gods, the earth
+      with its cities and woods, and above them the sky with six signs
+      of the zodiac on each side. The work is more beautiful than the
+      metal.
+    quotes:
+      - text: "And the workmanship was more beautiful than the material"
+        page: 81
+      - text: "carved in relief the waters that enfold the central earth, the circle of the lands and the sky"
+        page: 81
+    names: [Sun, Mulciber]
+    note: >-
+      The poet speaks. That Mulciber is Vulcan is not said here; the
+      poem uses both names for the fire that burns Hercules (9.251 and
+      9.263, scan page 31 of metamorphoses-2).
+  - id: b2-105
+    passage: "2.105–110"
+    volume: metamorphoses-1
+    pages: [87, 89]
+    topics: [domains]
+    says: >-
+      The high chariot of the Sun is the work of Vulcan, with axle, pole
+      and tyres of gold, spokes of silver and a yoke set with jewels.
+    quotes:
+      - text: "that high chariot, the work of Vulcan. Its axle was of gold, the pole of gold"
+        page: 87
+    names: [Vulcan, Phoebus]
+    note: "Phaethon drives it to his ruin."
+  - id: b2-755
+    passage: "2.755–759"
+    volume: metamorphoses-1
+    pages: [133]
+    topics: [children, names]
+    says: >-
+      The child in the secret box of Minerva, born without a mother, is
+      the son of the Lemnian.
+    quotes:
+      - text: "she looked upon the son of the Lemnian, without mother born"
+        page: 133
+    names: ["the Lemnian", Minerva]
+    note: >-
+      The Latin has "Lemnicolae stirpem", 2.757 (scan page 132). The
+      child is Erichthonius (2.553, scan page 119). "Vulcan, the
+      Lemnian" stands at 4.185 (scan page 211).
+  - id: b4-171
+    passage: "4.171–181"
+    volume: metamorphoses-1
+    pages: [211]
+    topics: [myth, consorts, parents, domains]
+    story: ares-and-aphrodite
+    says: >-
+      The Sun tells Vulcan, Juno's son, of the adultery of his wife
+      Venus with Mars. The work falls from his hands. At once he makes
+      a net of bronze links, finer than wool or a spider's web, and
+      spreads it over the bed.
+    quotes:
+      - text: "he revealed her sin to the goddess' husband, Vulcan, Juno's son"
+        page: 211
+      - text: "Then Vulcan's mind reeled and the work upon which he was engaged fell from his hands"
+        page: 211
+      - text: "Straightway he fashioned a net of fine links of bronze"
+        page: 211
+    names: [Sun, Mars, Venus, Vulcan, Juno]
+    note: >-
+      Told by Leuconoë, one of the daughters of Minyas. No father is
+      named. The Latin word for Juno's son is "Iunonigena" (4.173, scan
+      page 210).
+  - id: b4-182
+    passage: "4.182–189"
+    volume: metamorphoses-1
+    pages: [211]
+    topics: [myth, names]
+    story: ares-and-aphrodite
+    says: >-
+      The two are caught in each other's arms. Vulcan the Lemnian opens
+      the ivory doors and lets the gods in. They laugh, and one of them
+      wishes for the same disgrace.
+    quotes:
+      - text: "by the husband’s art and by the net so cunningly prepared they were both caught"
+        page: 211
+      - text: "Vulcan, the Lemnian, opened wide the ivory doors and invited in the other gods"
+        page: 211
+    names: [Vulcan, "the Lemnian"]
+    note: "Told by Leuconoë."
+  - id: b7-436
+    passage: "7.436–437"
+    volume: metamorphoses-1
+    pages: [393]
+    topics: [children]
+    says: >-
+      In the land of Epidaurus Theseus killed the son of Vulcan who
+      carried a club.
+    quotes:
+      - text: "Through you the land of Epidaurus saw"
+        page: 393
+    names: [Epidaurus, Vulcan]
+    note: >-
+      From a song of the Athenians to Theseus. The page goes on
+      "Vul-can's club-wielding son laid low", the name broken at the
+      line end. The son is not named; the footnote says Periphetes.
+  - id: b9-251
+    passage: "9.249–265"
+    volume: metamorphoses-2
+    pages: [31]
+    topics: [myth, domains, names]
+    story: deification-of-hercules
+    says: >-
+      Jove tells the gods that Hercules on his pyre will feel the power
+      of Vulcan only in the part he has from his mother. Mulciber
+      consumes all that flames can destroy.
+    quotes:
+      - text: "nor shall he feel Vulcan's power save in the part his mother gave him"
+        page: 31
+      - text: "whatever the flames could destroy"
+        page: 31
+    names: [Vulcan, Muleiber, Hercules, Jove]
+    note: >-
+      The first quote is said by Jove. The god's name stands for the
+      fire. The stored text prints "Muleiber" (Latin "Mulciber", 9.263,
+      scan page 30).
+  - id: b9-423
+    passage: "9.423–424"
+    volume: metamorphoses-2
+    pages: [43]
+    topics: [children]
+    says: >-
+      When the gods ask for new youth for those they love, Mulciber
+      asks it for Erichthonius.
+    quotes:
+      - text: "Mulciber demanded renewed life for Erichthonius"
+        page: 43
+    names: [Mulciber, Erichthonius]
+    note: >-
+      The poet speaks. The lines do not call Erichthonius his son; see
+      2.757.
+  - id: b12-613
+    passage: "12.612–615"
+    volume: metamorphoses-2
+    pages: [235]
+    topics: [domains, other]
+    says: >-
+      Achilles is burned: one and the same god armed him and consumed
+      him.
+    quotes:
+      - text: "One and the same god armed him and consumed him too"
+        page: 235
+    names: [Aeacides]
+    note: >-
+      The poet speaks. The god is not named and no footnote names him.
+      The god who burns is Vulcan or Mulciber at 9.251–263 (scan page
+      31). The armour is "heavenly gifts, the work of heavenly art" at
+      13.289–290 (scan page 259), again without a name.
+  - id: b13-313
+    passage: "13.313–314"
+    volume: metamorphoses-2
+    pages: [261]
+    topics: [other, names]
+    says: "The island of Lemnos is called Vulcanian."
+    quotes:
+      - text: "Vulcanian Lemnos holds the son of Poeas"
+        page: 261
+    names: ["Vulcanian Lemnos"]
+    note: "Ulysses speaks. The Latin is \"Vulcania Lemnos\" (scan page 260)."
+  - id: b14-530
+    passage: "14.530–534"
+    volume: metamorphoses-2
+    pages: [349]
+    topics: [myth, domains, names]
+    story: fire-of-the-ships
+    says: >-
+      Turnus throws torches at the pinewood ships of Aeneas, and
+      Mulciber burns the pitch and climbs to masts and sails. The mother
+      of the gods saves the ships and turns them into nymphs.
+    quotes:
+      - text: "And now Mulciber was burning the pitchy, resinous mass and other rich food for flames"
+        page: 349
+    names: [Turnus, Mulciber]
+    note: >-
+      The poet speaks. Told of Italy. The god's name stands for the
+      fire; he does not act as a person.
+
+silent:
+  - topic: worship
+    how: "No hit speaks of a temple, a priest or a sacrifice."
+  - topic: festivals
+    how: "No hit names a feast day."
+  - topic: birth
+    how: "No hit tells of his birth or of a fall from heaven."
+  - topic: appearance
+    how: "No hit describes him; that he limps is not said."
+  - topic: siblings
+    how: "No hit names a brother or a sister."

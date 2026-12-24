@@ -1,0 +1,82 @@
+god: roman/mercury
+source: hyginus
+harvested: 2026-12-24
+
+search:
+  - how: "node tools/sources/find.ts roman/mercury --source hyginus --content text --count: 45 hits (44 sure, 1 to read)"
+  - how: "The Greek stories of this source stand in evidence/greek/hermes/hyginus.yaml; its list of fables was used to find those with a Roman trait. Read in the stored text for this file: scan pages 73, 74, 76, 77 and 201, 206, 207, 212, 214, 215 in part"
+  - how: "All lines with Vulcan-, Mercuri-, Neptun-, Dian- or Apoll- were searched for Rom-, Ital-, Lati-, Aric-, Sicil-, Virb- and Cac-; an earlier search of the whole volume for Roma, Latin, Lavin, Capitol, templum, festum, Romul and Aenea was used too"
+  - how: "Kept: the genealogies and fable 277, where the letters come to Italy. The other fables are Greek stories"
+  - how: "The text is Latin and no translation is listed: every `says` is the harvester's own summary. `names` gives the forms as printed, with the usual recognition errors undone (stored 'lovis', 'love', 'luno' are Iovis, Iove, Iuno); they were not compared with the page images. Quotes are as stored"
+coverage: partial
+unread: >-
+  The Greek fables with a hit were not read again here;
+  evidence/greek/hermes/hyginus.yaml has them. They were left out on
+  purpose.
+
+passages:
+  - id: g12-1
+    work: genealogies
+    passage: "p. 12"
+    volume: hyginus
+    pages: [74]
+    topics: [parents]
+    says: >-
+      Of Jupiter and Maia was born Mercury.
+    quotes:
+      - text: "ex love et Maia Mercurius"
+        page: 74
+    names: ["Iove", "Maia", "Mercurius"]
+    note: >-
+      Maia is a daughter of Atlas and Pleione (genealogies p. 11, scan
+      page 73).
+
+  - id: f277-1
+    work: fabulae
+    passage: "277 p. 152–153"
+    volume: hyginus
+    pages: [214, 215]
+    topics: [domains, myth]
+    story: invention-of-letters
+    says: >-
+      Some say that Mercury invented letters from the flight of
+      cranes, which form letters as they fly. He is said to have been
+      the first to bring the Greek letters to Egypt, and Cadmus
+      brought them from Egypt to Greece. Evander, an exile from
+      Arcadia, brought them to Italy, and his mother Carmenta changed
+      them into Latin ones, fifteen in number.
+    quotes:
+      - text: "alii dicunt Mercurium ex gruum volatu"
+        page: 214
+      - text: "Mercurius in Aegyptum primus detulisse dicitur"
+        page: 215
+      - text: "mater eius Gannenta in latinas commutavit"
+        page: 215
+    names: ["Mercurium", "Cadmus", "Euandrus", "Carmenta", "Aegyptum", "Italiam"]
+    note: >-
+      Others give the first letters to the Fates. The words from
+      "Mercurius in Aegyptum" to "quas" stand in square brackets,
+      marked by the editor. Stored "Gannenta" is Carmenta. Evander is
+      not called a son of Mercury here.
+
+  - id: f277-2
+    work: fabulae
+    passage: "277 p. 153"
+    volume: hyginus
+    pages: [215]
+    topics: [domains]
+    says: >-
+      Mercury was also the first to teach mortals wrestling.
+    quotes:
+      - text: "idem Mercurius et palaestram mortales primus docuìt"
+        page: 215
+    names: ["Mercurius", "palaestra"]
+    note: ""
+
+silent:
+  - topic: names
+    how: "No by-name of the god is explained in the passages read."
+  - topic: worship
+    how: "No Roman cult of the god in the search named above."
+  - topic: festivals
+    how: "No festival in the search named above."

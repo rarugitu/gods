@@ -1,0 +1,253 @@
+god: roman/apollo
+source: fasti
+harvested: 2026-12-24
+
+search:
+  - how: "node tools/sources/find.ts roman/apollo --source fasti --content text: 28 hits (6 sure, 22 to read); --content notes: 0 hits. Every hit was read in context"
+  - how: "Of the 22 hits to read ('Phoebus'), 8 are only the sun: scan pages 51 (1.164), 81 (1.651), 177 (3.353), 265 (4.688), 287 (5.17), 313 (5.419), 333 (5.694) and 351 (6.199). The other 14 are the god"
+  - how: "All six books were read whole in the English (the 178 odd scan pages 41–395) for an earlier harvest; the pages of the hits, and 65, 95, 213, 295 and 389, were read again for Apollo. The Latin was not searched by itself"
+  - how: "Every address was set by the Latin of the facing page, its lines counted and compared with the numbers in the margin"
+  - how: "Left out: 6.91–92 (Concord's hair bound with Apollo's laurel, scan page 345), 6.111–112 (the nymph Crane, taken for the sister of Phoebus, 345)"
+  - how: "Looked for and not found: a feast day of Apollo, games for him, the word 'temple' beside his name. The poem stops at the end of June"
+  - how: "The page heads, the headings with the dates and the critical notes are the editor's; no statement rests on them"
+coverage: full
+unread: ""
+
+passages:
+  - id: b1-19
+    passage: "1.19–20"
+    volume: fasti-1
+    pages: [41]
+    topics: [names, domains]
+    says: >-
+      The poet sends his page to Germanicus for judgement as anxiously as
+      if he sent it to the Clarian god to read.
+    quotes:
+      - text: "even as if sent to the Clarian god to read"
+        page: 41
+    names: ["Clarian god"]
+    note: >-
+      The page does not name Apollo and does not explain "Clarian".
+  - id: b1-290
+    passage: "1.290–294"
+    volume: fasti-1
+    pages: [57]
+    topics: [children]
+    says: >-
+      On the first of January the Senate dedicated two temples. The
+      island in the river received the son whom the nymph Coronis bore to
+      Phoebus; Jupiter shares the place, and the temple of the grandson
+      stands beside that of his mighty grandfather.
+    quotes:
+      - text: "received him whom the nymph Coronis bore to Phoebus"
+        page: 57
+    names: [Phoebus, Coronis]
+    note: >-
+      The son is Aesculapius, named at 6.761 (scan page 391); here he is
+      not named. The end of the passage is on scan page 59. The day is
+      that of Janus, the Calends.
+  - id: b2-91
+    passage: "2.91–108"
+    volume: fasti-1
+    pages: [97]
+    topics: [siblings, domains, symbols, myth]
+    story: arion
+    says: >-
+      Cynthia often stood still at the songs of Arion, as if her brother
+      played. The crown that Arion puts on before his last song would
+      suit the hair of Phoebus.
+    quotes:
+      - text: "as if the notes had been struck by her brother’s hand"
+        page: 97
+      - text: "He took the crown that might well, Phoebus, become thy locks"
+        page: 97
+    names: [Phoebus, Cynthia, Arion]
+    note: >-
+      The brother is not named in the first quote. What the crown was
+      made of is not said.
+  - id: b2-247
+    passage: "2.247–266"
+    volume: fasti-1
+    pages: [107, 109]
+    topics: [myth, symbols, domains]
+    story: raven-snake-and-bowl
+    says: >-
+      Phoebus sends his bird, the raven, to fetch water for a feast of
+      Jupiter. The raven waits under a fig-tree until the figs are ripe
+      and then says that a snake kept him from the spring. The god of
+      prophecy sees the lie: the raven may drink no spring water until
+      the figs are ripe. The Snake, the Bird and the Bowl are now stars
+      side by side.
+    quotes:
+      - text: "Go, my bird,’ said Phoebus"
+        page: 107
+      - text: "god of prophecy by fibs"
+        page: 109
+      - text: "for a perpetual memorial of this ancient incident the constellations of the Snake, the Bird, and the Bowl now sparkle side by side"
+        page: 109
+    names: [Phoebus, Jupiter]
+    note: >-
+      Told in February, for the night after the Ides (2.245).
+  - id: b2-713
+    passage: "2.711–720"
+    volume: fasti-1
+    pages: [139]
+    topics: [domains, myth]
+    story: brutus-at-delphi
+    says: >-
+      A snake takes the meat of a sacrifice from the altar, and Phoebus
+      is asked what it means. The oracle says that he will win who first
+      kisses his mother. The others hurry home; Brutus, who plays the
+      fool, falls down and kisses his mother Earth.
+    quotes:
+      - text: "Phoebus was consulted. An oracle was delivered in these terms: ‘‘ He who shall first have kissed his mother will be victorious"
+        page: 139
+      - text: "lying prone he kissed his mother Earth"
+        page: 139
+    names: [Phoebus, Brutus, Tarquin]
+    note: >-
+      The page does not say where the oracle was; Livy says Delphi
+      (1.56.5) and "the highest power at Rome" for "victorious"
+      (1.56.10).
+  - id: b3-137
+    passage: "3.137–142"
+    volume: fasti-1
+    pages: [161]
+    topics: [symbols]
+    says: >-
+      On the first day of March the laurels of the flamens are renewed,
+      and the king's door is green with the tree of Phoebus. The laurel
+      at the hearth of Vesta is changed too.
+    quotes:
+      - text: "king’s door is green with the tree of Phoebus"
+        page: 161
+    names: [Phoebus, Vesta]
+    note: >-
+      The rite is not one of Apollo. The day is "the Calends of March"
+      (3.135).
+  - id: b3-827
+    passage: "3.827–828"
+    volume: fasti-1
+    pages: [209]
+    topics: [domains]
+    says: >-
+      Those who drive out sicknesses by the art of Phoebus are called to
+      bring gifts to Minerva at her feast.
+    quotes:
+      - text: "banish sicknesses by Phoebus’ art"
+        page: 209
+    names: [Phoebus]
+    note: >-
+      The healers are asked to honour Minerva (3.809–834), not Apollo.
+  - id: b3-853
+    passage: "3.853–860"
+    volume: fasti-1
+    pages: [211]
+    topics: [domains, names, myth]
+    story: phrixus-and-helle
+    says: >-
+      When no corn grows, a messenger is sent to the tripods to ask what
+      remedy the Delphic god offers. He is bribed and reports falsely
+      that the oracle demands the death of Helle and Phrixus.
+    quotes:
+      - text: "report, by a sure oracle, what remedy the Delphic god would prescribe for the dearth"
+        page: 211
+    names: ["Delphic god", Helle, Phrixus]
+    note: >-
+      The god is not called Apollo here.
+  - id: b4-261
+    passage: "4.261–264"
+    volume: fasti-1
+    pages: [235]
+    topics: [domains, names, worship, myth]
+    story: great-mother-comes-to-rome
+    says: >-
+      A dark oracle bids the Romans seek the Mother. The senators do not
+      understand it, and Paean is asked. He tells them to fetch the
+      Mother of the Gods from Mount Ida.
+    quotes:
+      - text: "Paean was consulted and said, ‘ Fetch the Mother of the Gods; she is to be found on Mount Ida"
+        page: 235
+    names: [Paean, "Mother of the Gods"]
+    note: >-
+      Paean is a by-name of Apollo by the name map; the page does not
+      explain it.
+  - id: b4-949
+    passage: "4.949–954"
+    volume: fasti-1
+    pages: [283]
+    topics: [worship, symbols]
+    says: >-
+      On the Palatine three eternal gods share one house. One part
+      belongs to Phoebus, another to Vesta, and the rest to Caesar
+      himself. Laurels and oak leaves stand before it.
+    quotes:
+      - text: "owns part of the house; another part has been given up to Vesta ; what remains is occupied by Caesar himself"
+        page: 283
+      - text: "Long live the laurels of the Palatine"
+        page: 283
+    names: [Phoebus, Vesta, Caesar]
+    note: >-
+      The stored text has "_Phoebus" before the first quote. The page
+      does not say "temple", and it does not name the Caesar.
+  - id: b6-425
+    passage: "6.425–428"
+    volume: fasti-1
+    pages: [367]
+    topics: [domains, names, myth]
+    story: palladium
+    says: >-
+      When the image of Minerva has fallen from heaven at Troy,
+      Smintheus is asked. In the dim light of his shady grove he answers
+      with truthful lips that the city will be safe as long as it keeps
+      the goddess.
+    quotes:
+      - text: "Smintheus was consulted, and in the dim light of his shady grove he gave this answer"
+        page: 367
+      - text: "Preserve the heavenly goddess, so shall ye preserve the city"
+        page: 367
+    names: [Smintheus]
+    note: >-
+      Smintheus is a by-name of Apollo by the name map; the page does not
+      explain it.
+  - id: b6-705
+    passage: "6.703–708"
+    volume: fasti-1
+    pages: [385]
+    topics: [myth, domains]
+    story: marsyas
+    says: >-
+      A satyr finds the flute that Minerva threw away, learns to play it
+      and challenges Phoebus. Phoebus defeats him, and he is hanged and
+      flayed.
+    quotes:
+      - text: "but, vanquished by Phoebus, he was hanged and his body flayed of its skin"
+        page: 385
+    names: [Phoebus]
+    note: >-
+      Minerva speaks. The satyr is not named.
+  - id: b6-759
+    passage: "6.759–762"
+    volume: fasti-1
+    pages: [391]
+    topics: [children, parents, myth]
+    story: death-of-asclepius
+    says: >-
+      Jupiter struck down with a thunderbolt the healer who had raised
+      Hippolytus from the dead. Phoebus complained. But Aesculapius is
+      now a god, and Phoebus is asked to make peace with his father, who
+      did for his sake what he forbids to others.
+    quotes:
+      - text: "Phoebus, thou didst complain. But Aesculapius is a god"
+        page: 391
+      - text: "be reconciled to thy parent"
+        page: 391
+    names: [Phoebus, Aesculapius, Jupiter]
+    note: >-
+      It makes Jupiter the father of Phoebus and Aesculapius his son.
+
+silent:
+  - topic: birth
+    how: "No line tells of his birth; Latona appears only at 5.543 (scan page 321), without him."
+  - topic: festivals
+    how: "No feast of Apollo stands in the six books, which end with June."

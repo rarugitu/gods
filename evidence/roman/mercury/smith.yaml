@@ -1,0 +1,191 @@
+god: roman/mercury
+source: smith
+harvested: 2026-12-24
+
+search:
+  - how: "node tools/sources/find.ts roman/mercury --source smith --content text --count: 36 hits (5 sure, 31 to read). All lines with Mercury, Mercurius or Mercurii were listed with the article they stand in and looked at: most are works of art, book titles, places and the planet; the articles named here were then read"
+  - how: "Read whole: Mercurius, Larunda, Maia, Felicitas"
+  - how: "Read in part, around the name: Hermes (the sentences on the Romans), Laetorius (No. 1), Priscus (Servilius Priscus Structus, No. 1), Mamilia Gens"
+  - how: "Read and left out: statues of Mercury, the coin of the Mamilii (Mercury as ancestor of Ulysses), Greek stories told with the name Mercury (Baucis), and the Greek part of Hermes, which stands in evidence/greek/hermes/smith.yaml"
+  - how: "The page image of smith-2, scan page 1060 (the article Mercurius), was looked at and agrees with the quotes"
+coverage: partial
+unread: >-
+  The hits in articles about persons and works of art were seen only as
+  single lines. The refs in the notes were copied from the articles and
+  were not looked up.
+
+passages:
+  - id: mercurius-1
+    passage: "Mercurius"
+    volume: smith-2
+    pages: [1060]
+    topics: [domains, names]
+    says: >-
+      Mercury was a Roman god of trade and profit. His name is connected with
+      the Latin words for goods and trading.
+    quotes:
+      - text: "a Roman divinity of commerce and gain, probably one of the dii lucrii"
+        page: 1060
+      - text: "connected with merx and mercari"
+        page: 1060
+    names: ["Mercurius"]
+    note: >-
+      The article does not translate merx and mercari. Refs as printed: Paul.
+      Diac. p. 124; Schol. ad Pers. Sat. v. 112.
+
+  - id: mercurius-2
+    passage: "Mercurius"
+    volume: smith-2
+    pages: [1060]
+    topics: [worship]
+    says: >-
+      A temple was built to him near the Circus Maximus as early as 495 B.C.
+      He also had an altar by a well near the Porta Capena, where a temple
+      seems to have been built later.
+    quotes:
+      - text: "A temple was built to him as early as b. c. 495"
+        page: 1060
+      - text: "an altar of the god existed near the Porta Capena, by the side of a well"
+        page: 1060
+    names: ["Circus Maximus", "Porta Capena"]
+    note: >-
+      Refs as printed: Liv. ii. 21, 27; Ov. Fast. v. 669, 673.
+
+  - id: laetorius-1
+    passage: "Laetorius"
+    volume: smith-2
+    pages: [723]
+    topics: [worship]
+    says: >-
+      In 495 B.C. M. Laetorius, a centurion, was chosen to found a guild of
+      merchants, to dedicate a temple of Mercury and to oversee the corn
+      market.
+    quotes:
+      - text: "to dedicate a temple of Mercury, and to superintend the"
+        page: 723
+    names: ["M. Laetorius", "Mercury"]
+    note: >-
+      The article takes the account from Livy (ii. 27).
+
+  - id: mercurius-3
+    passage: "Mercurius"
+    volume: smith-2
+    pages: [1060]
+    topics: [festivals, worship, variant]
+    says: >-
+      His festival was on the 25th of May and was kept above all by
+      merchants. They went to the well near the Porta Capena, which was said
+      to have magic powers, and sprinkled themselves and their goods with its
+      water, to be cleansed and make a large profit.
+    quotes:
+      - text: "His festival was celebrated on the 25th of May, and chiefly by merchants"
+        page: 1060
+      - text: "with water from that well they used to sprinkle themselves and their merchandise, that they might be purified, and yield a large profit"
+        page: 1060
+    names: ["Porta Capena"]
+    note: >-
+      Variant: the page image has the 25th too, but the Fasti, which the
+      article cites for it (v. 670), have the Ides of May (5.669–672, in
+      evidence/roman/mercury/fasti.yaml). Follow the Fasti. Ref as printed
+      also: Fest. p. 148.
+
+  - id: mercurius-4
+    passage: "Mercurius"
+    volume: smith-2
+    pages: [1060]
+    topics: [names, symbols, worship]
+    says: >-
+      As the ill-willed (malevolus) he had a statue in the vicus sobrius, the
+      sober street, where no shops were allowed. Milk was offered to him there
+      instead of wine. The statue held a purse, a sign of his work.
+    quotes:
+      - text: "the sober street, in which no shops were allowed to be kept, and milk was offered to him there instead of wine"
+        page: 1060
+      - text: "This statue had a purse in its hand, to indicate his functions."
+        page: 1060
+    names: ["malevolus", "vicus sobrius"]
+    note: >-
+      Refs as printed: Fest. pp. 161, 297; Schol. ad Pers. l. c.
+
+  - id: mercurius-5
+    passage: "Mercurius"
+    volume: smith-2
+    pages: [1060]
+    topics: [other, symbols]
+    says: >-
+      In later times the Romans identified Mercury with the Greek Hermes and
+      gave him all of Hermes' attributes and myths. The Fetiales, however,
+      never accepted this. Instead of the caduceus they used a sacred branch
+      as the sign of peace. Smith finds the likeness of the two gods very
+      slight.
+    quotes:
+      - text: "The Romans of later times identified Mercurius, the patron of merchants and tradespeople, with the Greek Hermes"
+        page: 1060
+      - text: "the Fetiales never recognised the identity ; and instead of the caduceus used a sacred branch as the emblem of peace"
+        page: 1060
+    names: ["Mercurius", "Hermes", "Fetiales"]
+    note: >-
+      The pairing of the two gods. The article does not explain who the
+      Fetiales were. Ref as printed: Hor. Carm. i. 10.
+
+  - id: felicitas-1
+    passage: "Felicitas"
+    volume: smith-2
+    pages: [157]
+    topics: [symbols]
+    says: >-
+      On Roman medals Felicitas, happiness as a person, is often a matron with
+      the staff of Mercury, the caduceus, and a horn of plenty.
+    quotes:
+      - text: "with the staff of Mercury (caduceus) and a cornucopia"
+        page: 157
+    names: ["Felicitas", "Mercury"]
+    note: "Kept only because it calls the caduceus his staff."
+
+  - id: maia-1
+    passage: "Maia"
+    volume: smith-2
+    pages: [919]
+    topics: [parents]
+    says: >-
+      Maia, a daughter of Atlas and Pleione and the eldest of the Pleiades,
+      bore Hermes to Zeus in a cave of mount Cyllene. A goddess of the same
+      name, also called Majesta, was worshipped at Rome.
+    quotes:
+      - text: "Maia is also the name of a divinity worshipped at Rome, who was also called Majesta."
+        page: 919
+      - text: "Zeus the mother of Hermes"
+        page: 919
+    names: ["Maia", "Atlas", "Pleione", "Hermes", "Zeus", "Majesta"]
+    note: >-
+      The parentage is told of the Greek god. In the popular belief of later
+      times the Roman Maia was held to be the same as his mother. Smith
+      doubts it: she was more likely an old name of the bona dea (scan page
+      920). Refs as printed: Horat. Carm. i. 10. 1, 2. 42.
+
+  - id: larunda-1
+    passage: "Larunda"
+    volume: smith-2
+    pages: [737]
+    topics: [consorts, children, myth]
+    story: juturna
+    says: >-
+      The nymph Larunda, or Lara, told Juno of Jupiter's love for Juturna.
+      Jupiter took her tongue from her and had Mercury lead her to the lower
+      world. On the way Mercury fell in love with her, and she bore two Lares.
+    quotes:
+      - text: "condemning her to be conducted into the lower world by Mercury"
+        page: 737
+      - text: "fell in love with her, and afterwards she gave birth to two Lares"
+        page: 737
+    names: ["Larunda", "Lara", "Juno", "Jupiter", "Juturna", "Mercury", "Lares"]
+    note: >-
+      Refs as printed: Ov. Fast. ii. 599; Auson. Monosyll. de Diis, 9.
+
+silent:
+  - topic: siblings
+    how: "Nothing in the articles read."
+  - topic: birth
+    how: "Nothing on the Roman side."
+  - topic: appearance
+    how: "Only the statue with the purse (mercurius-4) and works of art, left out."

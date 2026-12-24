@@ -1,0 +1,65 @@
+god: roman/apollo
+source: livy
+harvested: 2026-12-24
+
+search:
+  - how: "node tools/sources/find.ts roman/apollo --source livy --content text: 1 hit (1 sure), on scan page 237, read in context"
+  - how: "The stored text of the volume was searched for Apollo, Delphi and Pythia, in Latin too; in book 1 it gave no other place than scan pages 234–237"
+  - how: "Pages read whole in the English for this god: 235, 237. The other pages of book 1 were searched, not read"
+coverage: full
+unread: ""
+
+passages:
+  - id: l1-56-5
+    work: history
+    passage: "1.56.4–9"
+    volume: livy-1
+    pages: [235, 237]
+    topics: [domains, worship, myth]
+    story: brutus-at-delphi
+    says: >-
+      A snake glides out of a wooden pillar in the palace. King
+      Tarquinius is afraid and sends two of his sons to Delphi, to the
+      most famous oracle in the world. Brutus, who plays the fool, goes
+      with them and brings Apollo a golden staff hidden in a staff of
+      cornel wood, a riddling image of his own mind.
+    quotes:
+      - text: "he determined to send to Delphi, the most famous oracle in the world"
+        page: 235
+      - text: "a golden staff inclosed within one"
+        page: 235
+      - text: "of cornel wood, hollowed out to receive it, as a gift to Apollo, and a roundabout indication of his own"
+        page: 237
+    names: [Apollo, Delphi, Brutus, Tarquinius]
+    note: >-
+      The king is the last Tarquinius. "He is said to have carried": Livy
+      reports it.
+  - id: l1-56-10
+    work: history
+    passage: "1.56.10–12"
+    volume: livy-1
+    pages: [237]
+    topics: [domains, names, myth]
+    story: brutus-at-delphi
+    says: >-
+      The young men ask who will be king in Rome. A voice from the depths
+      of the cave answers that the highest power will be his who first
+      kisses his mother. Brutus sees another meaning in the Pythian words:
+      he pretends to stumble and kisses the Earth, the mother of all
+      mortals.
+    quotes:
+      - text: "highest power at Rome shall be his, young men, who shall be first among you to kiss his mother"
+        page: 237
+      - text: "Brutus thought the Pythian utterance had another meaning"
+        page: 237
+    names: [Pythian, Brutus]
+    note: >-
+      Apollo is not said to speak; "a voice" ("vocem redditam ferunt",
+      scan page 236). Ovid tells the story shorter, with another question
+      and "victorious" for "the highest power" (fasti 2.711–720).
+
+silent:
+  - topic: festivals
+    how: "The one hit names no feast."
+  - topic: parents
+    how: "The one hit names no relative."

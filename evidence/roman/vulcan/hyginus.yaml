@@ -1,0 +1,39 @@
+god: roman/vulcan
+source: hyginus
+harvested: 2026-12-24
+
+search:
+  - how: "node tools/sources/find.ts roman/vulcan --source hyginus --content text --count: 19 hits, all sure"
+  - how: "The Greek stories of this source stand in evidence/greek/hephaestus/hyginus.yaml; its list of fables was used to find those with a Roman trait. Read in the stored text for this file: scan pages 73, 74, 76, 77 and 201, 206, 207, 212, 214, 215 in part"
+  - how: "All lines with Vulcan-, Mercuri-, Neptun-, Dian- or Apoll- were searched for Rom-, Ital-, Lati-, Aric-, Sicil-, Virb- and Cac-; an earlier search of the whole volume for Roma, Latin, Lavin, Capitol, templum, festum, Romul and Aenea was used too"
+  - how: "Kept: the genealogies only. The list of the sons of Vulcan (fable 158) names no Roman figure, neither Cacus nor Caeculus; the other fables are Greek stories"
+  - how: "The text is Latin and no translation is listed: every `says` is the harvester's own summary. `names` gives the forms as printed, with the usual recognition errors undone (stored 'lovis', 'love', 'luno' are Iovis, Iove, Iuno); they were not compared with the page images. Quotes are as stored"
+coverage: partial
+unread: >-
+  The Greek fables with a hit were not read again here;
+  evidence/greek/hephaestus/hyginus.yaml has them. They were left out
+  on purpose.
+
+passages:
+  - id: g12-1
+    work: genealogies
+    passage: "p. 12"
+    volume: hyginus
+    pages: [74]
+    topics: [parents, birth]
+    says: >-
+      Of Juno without a father was born Vulcan.
+    quotes:
+      - text: "ex lunone sine patre Vulcanus"
+        page: 74
+    names: ["Iunone", "Vulcanus"]
+    note: >-
+      The same line has Minerva born from the head of Jupiter.
+
+silent:
+  - topic: names
+    how: "No by-name of the god is explained in the passages read."
+  - topic: worship
+    how: "No Roman cult of the god in the search named above."
+  - topic: festivals
+    how: "No festival in the search named above."

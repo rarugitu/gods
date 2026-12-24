@@ -1,0 +1,263 @@
+god: roman/neptune
+source: smith
+harvested: 2026-12-24
+
+search:
+  - how: "node tools/sources/find.ts roman/neptune --source smith --content text --count: 24 hits, all sure. All lines with Neptun- were listed with the article they stand in; the articles named here were then read"
+  - how: "Read whole: Neptunus, Consus, Salacia, Portunus, Venilia, Saturnius, Consentes Dii"
+  - how: "Read in part, around the name: Poseidon (its last part), Equester, Penates, Pompeius (Sextus)"
+  - how: "Read and left out: Portunus and Venilia (sea divinities whom the articles do not tie to Neptune), Consentes Dii (Neptune is not among the names given), coins and works of art, and the Greek part of Poseidon, which stands in evidence/greek/poseidon/smith.yaml"
+  - how: "The article Neptunus sends the reader for the Neptunalia to the Dictionary of Antiquities, which is not among the sources"
+coverage: partial
+unread: >-
+  The hits in articles about persons, artists and coins were seen only as
+  single lines. The refs in the notes were copied from the articles and
+  were not looked up. No page image was looked at.
+
+passages:
+  - id: neptunus-1
+    passage: "Neptunus"
+    volume: smith-2
+    pages: [1173]
+    topics: [domains, names]
+    says: >-
+      Neptune was the chief sea god of the Romans. The early Romans were not
+      a seafaring people, so the sea gods are not often mentioned.
+    quotes:
+      - text: "the chief marine divinity of the Romans"
+        page: 1173
+      - text: "As the early Romans were not a maritime people, and had not much to do with the sea, the marine divinities are not often mentioned"
+        page: 1173
+    names: ["Neptunus"]
+    note: >-
+      The article derives the name, with "probably", from a verb for
+      swimming; the words are damaged in the stored text.
+
+  - id: neptunus-2
+    passage: "Neptunus"
+    volume: smith-2
+    pages: [1173]
+    topics: [festivals]
+    says: >-
+      The day of his festival is hardly known with certainty; it seems to
+      have been the 23rd of July. Nothing is known of its rites, except that
+      the people made huts of the branches of trees, in which they probably
+      feasted and drank.
+    quotes:
+      - text: "it seems to have been the 23rd of July"
+        page: 1173
+      - text: "the people formed tents"
+        page: 1173
+      - text: "of the branches of trees, in which they probably rejoiced in feasting and drinking"
+        page: 1173
+    names: ["Neptunus"]
+    note: >-
+      The article calls the huts umbrae and gives the name Neptunalia only
+      in a reference. The feasting is Smith's guess ("probably"). Refs as
+      printed: Varro, de Ling. Lat. vi. 19; Horat. Carm. iii. 28; Paul.
+      Diac. p. 377; Tertull. de Spect. 6.
+
+  - id: neptunus-3
+    passage: "Neptunus"
+    volume: smith-2
+    pages: [1173]
+    topics: [worship]
+    says: >-
+      His temple stood in the Campus Martius, not far from the septa.
+    quotes:
+      - text: "not far from the septa"
+        page: 1173
+    names: ["Campus Martius"]
+    note: >-
+      "His" is Neptune's, named in the sentence before. The septa are not
+      explained. The stored text prints "Campus Martins". Ref as printed: P.
+      Vict. Reg. Urb. ix.
+
+  - id: neptunus-4
+    passage: "Neptunus"
+    volume: smith-2
+    pages: [1173]
+    topics: [worship]
+    says: >-
+      When a Roman commander sailed out with a fleet, he first made a
+      sacrifice to Neptune, which was thrown into the sea.
+    quotes:
+      - text: "Roman commander sailed out with a fleet, he first offered up a sacrifice to Neptunus, which was thrown into the sea"
+        page: 1173
+    names: ["Neptunus"]
+    note: >-
+      Refs as printed: Cic. de Nat. Deor. iii. 20; Liv. xxix. 27.
+
+  - id: neptunus-5
+    passage: "Neptunus"
+    volume: smith-2
+    pages: [1173]
+    topics: [other]
+    says: >-
+      In the Roman poets Neptune is wholly identified with the Greek
+      Poseidon, and they give him all of Poseidon's attributes.
+    quotes:
+      - text: "completely identified with the Greek Poseidon, and accordingly all the attributes of the latter are transferred by them to the former"
+        page: 1173
+    names: ["Neptunus", "Poseidon"]
+    note: >-
+      The pairing of the two gods. The article Poseidon (smith-3, scan page
+      519) says the same and names Poseidon's attributes in art: the
+      dolphin, the horse and the trident.
+
+  - id: poseidon-1
+    passage: "Poseidon"
+    volume: smith-3
+    pages: [519]
+    topics: [symbols]
+    says: >-
+      In works of art Poseidon is known by the dolphin, the horse or the
+      trident. The Latin poets constantly transfer what belongs to him to
+      their own Neptune.
+    quotes:
+      - text: "easily recognised by his attributes, the dolphin, the horse, or the trident"
+        page: 519
+      - text: "the attributes belonging to the former are constantly transferred by the Latin poets to the latter"
+        page: 519
+    names: ["Poseidon", "Neptunus"]
+    note: >-
+      The first sentence is about the Greek god; it reaches Neptune only
+      through the second. Ref as printed: Paus. x. 36. § 4.
+
+  - id: salacia-1
+    passage: "Salacia"
+    volume: smith-3
+    pages: [705]
+    topics: [consorts]
+    says: >-
+      Salacia, the goddess of the sea among the Romans, was the wife of
+      Neptune. Her name is connected with the word for salt and means the
+      wide, open sea.
+    quotes:
+      - text: "the female divinity of the sea among the Romans, and the wife of Neptune"
+        page: 705
+      - text: "accordingly denotes the wide, open sea"
+        page: 705
+    names: ["Salacia", "Neptune"]
+    note: >-
+      The article adds that Servius in one place calls Salacia only a
+      surname of Venus. It does not translate sal. Refs as printed: Varro,
+      De Ling. Lat. v. 72; August. De Civ. Dei, vii. 22; Serv. ad Aen. i.
+      144, x. 76.
+
+  - id: saturnius-1
+    passage: "Saturnius"
+    volume: smith-3
+    pages: [738]
+    topics: [parents, names]
+    says: >-
+      Saturnius means a son of Saturn, and is used as a surname of Jupiter
+      and of Neptune.
+    quotes:
+      - text: "that is, a son of Saturnus, and accordingly used as a surname of Jupiter and Neptune"
+        page: 738
+    names: ["Saturnius", "Saturnus", "Jupiter", "Neptune"]
+    note: >-
+      Refs as printed: Virg. Aen. iv. 372, v. 799.
+
+  - id: equester-1
+    passage: "Equester"
+    volume: smith-2
+    pages: [56]
+    topics: [names, domains]
+    says: >-
+      Equester is a surname of several divinities, among them Poseidon
+      (Neptune), who had created the horse and in whose honour horse races
+      were held.
+    quotes:
+      - text: "surname of several divinities, such as Poseidon (Neptune), who had created the horse, and in whose honour horse-races were held"
+        page: 56
+    names: ["Equester", "Poseidon", "Neptune"]
+    note: >-
+      Greek and Roman refs stand mixed here. As printed: Serv. ad Virg.
+      Georg. i. 12; Liv. i. 9; Paus. v. 15. § 4.
+
+  - id: consus-1
+    passage: "Consus"
+    volume: smith-1
+    pages: [867]
+    topics: [names, festivals, myth]
+    story: sabine-women
+    says: >-
+      When the Romans had no women and the neighbours refused them, Romulus
+      spread the report that he had found the altar of an unknown god under
+      the earth. The god was called Consus, and Romulus vowed him sacrifices
+      and a festival if his plan to win wives for the Romans succeeded. Livy
+      calls the god Neptunus Equestris.
+    quotes:
+      - text: "Romulus spread a report, that he had found the altar of an unknown god buried under the earth"
+        page: 867
+      - text: "calls the god Neptunus Equestris"
+        page: 867
+    names: ["Consus", "Romulus", "Neptunus Equestris"]
+    note: >-
+      The festival is the Consualia. Refs as printed: Plut. Rom. 14;
+      Dionys. ii. 30; Liv. i. 9.
+
+  - id: consus-2
+    passage: "Consus"
+    volume: smith-1
+    pages: [867, 868]
+    topics: [variant, festivals]
+    says: >-
+      Some call Consus the god of secret counsels, others the hidden god,
+      that is, a god of the lower world. Smith follows the second reading:
+      the altar lay under the earth, and the mules and horses in the races
+      at the Consualia were under the care of the gods below.
+    quotes:
+      - text: "of secret deliberations, and others the hidden or mysterious god, that is, a god of the lower regions"
+        page: 867
+      - text: "were used in the races at the Consualia"
+        page: 868
+    names: ["Consus", "Consualia"]
+    note: >-
+      Variant: against consus-1, where Livy takes the god for Neptune. The
+      view is Hartung's, whom Smith follows.
+
+  - id: penates-1
+    passage: "Penates"
+    volume: smith-3
+    pages: [195]
+    topics: [other, worship]
+    says: >-
+      Some guessed that the Penates of Rome were Neptune and Apollo, because
+      these two had put walls round Troy.
+    quotes:
+      - text: "conjectured that the Penates were Neptune and Apollo, because these divinities had surrounded Troy with walls"
+        page: 195
+    names: ["Penates", "Neptune", "Apollo"]
+    note: >-
+      One of several opinions in the article. Refs as printed: Arnob. iii.
+      40; Macrob. l. c.
+
+  - id: pompeius-1
+    passage: "Pompeius"
+    volume: smith-3
+    pages: [502]
+    topics: [other]
+    says: >-
+      When his fleet was stronger than any other, Sextus Pompey in his
+      arrogance called himself the son of Neptune. After a storm had struck
+      Octavian's fleet he sacrificed to Neptune for the timely help.
+    quotes:
+      - text: "in his arrogance he called himself the son of Neptune"
+        page: 502
+      - text: "sacrifices to Neptune for his timely assistance"
+        page: 502
+    names: ["Pompey", "Neptune", "Octavian"]
+    note: ""
+
+silent:
+  - topic: siblings
+    how: "Jupiter bears the same surname (saturnius-1); no article read lists the brothers and sisters of the Roman god."
+  - topic: children
+    how: "Nothing on the Roman side in the articles read."
+  - topic: birth
+    how: "Nothing in the articles read."
+  - topic: appearance
+    how: "Only single coins and works of art, left out."
