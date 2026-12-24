@@ -14,7 +14,7 @@ Read these before you work:
 ## Rules you must not break
 
 1. **Sources only.** Statements about mythology come from the source library in `sources/`, never from your memory. If the library does not support a claim, leave the claim out.
-2. **Who approves what.** Pages, glossary entries, plain pages and images are approved by the checks: once a separate checker, a fresh agent and never the drafter, has found every statement supported and all checks pass (the owner, 2026-12-24). Record such an approval only with `node tools/content/approve.ts`, which refuses while a condition does not hold. It is written `by: checks` and is never called a review by the owner. Write `by: owner` only when the owner has approved that text in plain words in the session. The owner still decides on the design, on `docs/PRD.md` and on the list in `docs/SOURCES.md`, merges the pull requests, and alone switches the release.
+2. **Who approves what.** Pages, glossary entries, plain pages and images are approved by the checks: once a separate checker, a fresh agent and never the drafter, has found every statement supported and all checks pass (the owner, 2026-12-24). The checker reads everything a reader sees, and its last act is `node tools/content/stamp.ts`: only a checker runs it, never the drafter, the translator or the session. Record an approval only with `node tools/content/approve.ts`, which refuses while a condition does not hold. It is written `by: checks` and is never called a review by the owner. Write `by: owner` only when the owner has approved that text in plain words in the session. The owner still decides on the design, on `docs/PRD.md` and on the list in `docs/SOURCES.md`, merges the pull requests, and alone switches the release.
 3. **Nothing is public before the release.** Until the owner has given the final yes to phase 1, the public site is the "coming soon" page. Unapproved text never appears on the public site, before the release or after it.
 4. **Protected files.** Do not change `docs/PRD.md` or the list in `docs/SOURCES.md` without the owner. Change an approved text only for a reason you name in the report: its approval is then stale, and the change is checked and approved again.
 5. **Honest checks.** Fix a failing check at its cause. Do not weaken, skip or delete a check to get a pass.
@@ -55,6 +55,7 @@ Read these before you work:
 | `node tools/sources/passages.ts verify --complete` | Verifies the passage indexes: each rebuilds unchanged from the stored text |
 | `node tools/content/validate.ts` | The format check of the content files |
 | `node tools/content/check.ts` | The content checks (`--release` for the release rules, `--status` for a table of pages) |
+| `node tools/content/stamp.ts <file key> <language>` | The last act of a checker: stamps the text of a file as read and checked, or refuses |
 | `node tools/content/approve.ts <file key> <language>` | Records an approval by the checks, or refuses and names what is missing (`--dry-run` writes nothing) |
 | `node tools/content/review-sheet.ts <page>` | Writes the review sheet, the readable record of what was checked |
 | `node tools/evidence/check.ts` | The check of the evidence files: format, quotes, passage addresses (`<pantheon>/<god>` or a path to limit it; `--index <pantheon>/<god>` writes the overview `index.md`, with `--check` verifies it) |

@@ -22,7 +22,7 @@ import {
   allDocs,
   approvalState,
   languagesOf,
-  unmetConditions,
+  approvalConditions,
 } from "../../tools/lib/content.ts";
 import type {
   ContentDoc,
@@ -42,7 +42,7 @@ export function languageState(
   lang: string,
 ): LanguageState {
   if (!languagesOf(model, doc).includes(lang)) return "unwritten";
-  const state = approvalState(doc, lang);
+  const state = approvalState(model, doc, lang);
   // An approval by the checks whose conditions do not hold is no approval.
   return state === "none" || state === "unmet" ? "unapproved" : state;
 }
@@ -136,7 +136,7 @@ export function staleApprovals(model: ContentModel): StaleApproval[] {
   const out: StaleApproval[] = [];
   for (const doc of allDocs(model)) {
     for (const lang of Object.keys(doc.approvals ?? {})) {
-      if (approvalState(doc, lang) === "stale") {
+      if (approvalState(model, doc, lang) === "stale") {
         out.push({ key: doc.key, sourceFile: doc.sourceFile, lang });
       }
     }
@@ -155,12 +155,12 @@ export function unmetApprovals(model: ContentModel): UnmetApproval[] {
   const out: UnmetApproval[] = [];
   for (const doc of allDocs(model)) {
     for (const lang of Object.keys(doc.approvals ?? {})) {
-      if (approvalState(doc, lang) === "unmet") {
+      if (approvalState(model, doc, lang) === "unmet") {
         out.push({
           key: doc.key,
           sourceFile: doc.sourceFile,
           lang,
-          reasons: unmetConditions(doc, lang),
+          reasons: approvalConditions(model, doc, lang),
         });
       }
     }

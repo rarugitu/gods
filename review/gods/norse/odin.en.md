@@ -6,6 +6,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 - **File:** `norse/odin`, [`content/gods/norse/odin.yaml`](../../../content/gods/norse/odin.yaml) · god page · Norse
 - **State:** English: pre-checked, not approved · Polish: written, not approved
+- **Check of this very text:** ⚠️ no checker has stamped this text
 - **Statements:** 86 (60 sentences, 4 domains, 5 symbols, 17 relatives)
 - **Checker's verdicts:** 86 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
 - **Flags:** 0 open · 11 answered
@@ -2333,43 +2334,43 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 
 ## <a id="approval"></a>Approval
 
-**The owner does not review each page.** By the owner's decision of 2026-12-24 a text or an image counts as approved once a separate checker has found every statement supported and all checks pass. An approval says who gave it: `by: checks` or `by: owner`. This sheet records nothing. It is the readable record of what was checked.
+**The owner does not review each page.** By the owner's decision of 2026-12-24 a text or an image counts as approved once a separate checker has read it as it is, has found every statement supported and has stamped it, and all checks pass. An approval says who gave it: `by: checks` or `by: owner`. This sheet records nothing. It is the readable record of what was checked.
 
 The conditions are checked, and the approval is recorded, by `node tools/content/approve.ts norse/odin en`, for each file on its own. The tool refuses while one condition does not hold, and it never writes an approval in the owner's name.
 
 An approval stores the fingerprint below. A fingerprint is computed from what a reader of the English page sees (the names, the sentences, the citations and the quotes the page shows) and from the evidence each statement was checked against, as both stand on this sheet: for every citation the volume, the scan pages and every quoted passage word for word. So the approval belongs to this text and to these passages, and to no others: if a word of the text or of a quoted passage changes afterwards, or a citation is moved to another volume or scan page, the fingerprint no longer matches, the approval counts as stale and the build fails until the change is checked and approved again.
 
-The fingerprint does not cover the checker's verdicts and the flags: they are notes on the text, not part of it. They are guarded another way: an approved file must carry a verdict that still belongs to its statement on every statement with citations, and the content check fails where one is missing, stale or *not supported*. An approval by the checks asks for more, and counts only while every verdict is *supported* and no flag is open. A new verdict alone never renews an approval: after a change to the text or to a passage it is given anew.
+The fingerprint does not cover the checker's verdicts and the flags: they are notes on the text, not part of it. They are guarded another way: an approved file must carry a verdict that still belongs to its statement on every statement with citations, and the content check fails where one is missing, stale or *not supported*. An approval by the checks asks for more, and counts only while every verdict is *supported*, no flag is open and the stamp of the checker belongs to this very text. The stamp stands for all that has no verdict of its own: titles, names, shown quotes, the order of the page. A new verdict alone never renews an approval: after a change to the text or to a passage it is given anew.
 
-| File | Language | Fingerprint an approval would record | Now |
-|---|---|---|---|
-| `norse/odin` | `en` | `sha256:aa43d4de0e875462647fb85a864aee09f821b4f35cd8c66e343f2556a80b80f1` | pre-checked, not approved |
-| `glossary:asgard` | `en` | `sha256:827dfdf889f1627aeabf895e6cce2ffae0b92e8d425fa06bb696f6bfb2512b83`<br>recorded with `with: norse/odin` | pre-checked, not approved |
-| `glossary:draupnir` | `en` | `sha256:d283f329eb8b541382f351c62140441af4b2e8306b9dae86375e3cbcf4d72de6`<br>recorded with `with: norse/odin` | pre-checked, not approved |
-| `glossary:fenrir` | `en` | `sha256:3462be2be9477d95ef5945363aeee1e1202cd14d5b2fb908b5d709ed035ca54d`<br>recorded with `with: norse/odin` | pre-checked, not approved |
-| `glossary:gungnir` | `en` | `sha256:702cdf29165dcd6cc89429f8de94703a058007fb6f20e5342ec9d9bcf7c7fb93`<br>recorded with `with: norse/odin` | pre-checked, not approved |
-| `glossary:mimir` | `en` | `sha256:7f60bf824fbdd328f85ea13e4bb55a7068598655a9d674eac6a15ab61869e4b7`<br>recorded with `with: norse/odin` | pre-checked, not approved |
-| `glossary:runes` | `en` | `sha256:647ad4f8958b1a4b639cb617d3bdaf8a8ef91f4c171418f7e3314807841a6151`<br>recorded with `with: norse/odin` | pre-checked, not approved |
-| `glossary:sleipnir` | `en` | `sha256:492d37182e2615f1c5ab18c397351527f37b4fbe05b9a40cf372df05e23b5996`<br>recorded with `with: norse/odin` | pre-checked, not approved |
-| `glossary:valhalla` | `en` | `sha256:dd3f3c579cb48073de09cc3e8d108256d92f88ec09c56f5eb42776081060caeb`<br>recorded with `with: norse/odin` | pre-checked, not approved |
-| `glossary:valkyries` | `en` | `sha256:d9f790fbd68a8fc6bd5792e96c7d5601355a6c2a52896e65e091b54f6e5acb51`<br>recorded with `with: norse/odin` | pre-checked, not approved |
-| `glossary:yggdrasil` | `en` | `sha256:5ae2308a2227eb3f7d18830e712d8142fee0054ded9440b97811ba98292c0719`<br>recorded with `with: norse/odin` | pre-checked, not approved |
-| `image:odin-watercolour-smk` | `en` | `sha256:b9ae4ccd29092b320829d721cd85c22778a22056693f514301c8bfeed91b6dde` | written, not approved |
+| File | Language | Fingerprint an approval would record | Now | Check of this very text |
+|---|---|---|---|---|
+| `norse/odin` | `en` | `sha256:aa43d4de0e875462647fb85a864aee09f821b4f35cd8c66e343f2556a80b80f1` | pre-checked, not approved | ⚠️ no checker has stamped this text |
+| `glossary:asgard` | `en` | `sha256:827dfdf889f1627aeabf895e6cce2ffae0b92e8d425fa06bb696f6bfb2512b83`<br>recorded with `with: norse/odin` | pre-checked, not approved | ⚠️ no checker has stamped this text |
+| `glossary:draupnir` | `en` | `sha256:d283f329eb8b541382f351c62140441af4b2e8306b9dae86375e3cbcf4d72de6`<br>recorded with `with: norse/odin` | pre-checked, not approved | ⚠️ no checker has stamped this text |
+| `glossary:fenrir` | `en` | `sha256:3462be2be9477d95ef5945363aeee1e1202cd14d5b2fb908b5d709ed035ca54d`<br>recorded with `with: norse/odin` | pre-checked, not approved | ⚠️ no checker has stamped this text |
+| `glossary:gungnir` | `en` | `sha256:702cdf29165dcd6cc89429f8de94703a058007fb6f20e5342ec9d9bcf7c7fb93`<br>recorded with `with: norse/odin` | pre-checked, not approved | ⚠️ no checker has stamped this text |
+| `glossary:mimir` | `en` | `sha256:7f60bf824fbdd328f85ea13e4bb55a7068598655a9d674eac6a15ab61869e4b7`<br>recorded with `with: norse/odin` | pre-checked, not approved | ⚠️ no checker has stamped this text |
+| `glossary:runes` | `en` | `sha256:647ad4f8958b1a4b639cb617d3bdaf8a8ef91f4c171418f7e3314807841a6151`<br>recorded with `with: norse/odin` | pre-checked, not approved | ⚠️ no checker has stamped this text |
+| `glossary:sleipnir` | `en` | `sha256:492d37182e2615f1c5ab18c397351527f37b4fbe05b9a40cf372df05e23b5996`<br>recorded with `with: norse/odin` | pre-checked, not approved | ⚠️ no checker has stamped this text |
+| `glossary:valhalla` | `en` | `sha256:dd3f3c579cb48073de09cc3e8d108256d92f88ec09c56f5eb42776081060caeb`<br>recorded with `with: norse/odin` | pre-checked, not approved | ⚠️ no checker has stamped this text |
+| `glossary:valkyries` | `en` | `sha256:d9f790fbd68a8fc6bd5792e96c7d5601355a6c2a52896e65e091b54f6e5acb51`<br>recorded with `with: norse/odin` | pre-checked, not approved | ⚠️ no checker has stamped this text |
+| `glossary:yggdrasil` | `en` | `sha256:5ae2308a2227eb3f7d18830e712d8142fee0054ded9440b97811ba98292c0719`<br>recorded with `with: norse/odin` | pre-checked, not approved | ⚠️ no checker has stamped this text |
+| `image:odin-watercolour-smk` | `en` | `sha256:b9ae4ccd29092b320829d721cd85c22778a22056693f514301c8bfeed91b6dde` | written, not approved | ⚠️ no checker has stamped this text |
 
 What an approval by the checks still lacks:
 
-- `norse/odin`: nothing that the file itself shows, only the record; the tool runs the content check first
-- `glossary:asgard`: nothing that the file itself shows, only the record; the tool runs the content check first
-- `glossary:draupnir`: nothing that the file itself shows, only the record; the tool runs the content check first
-- `glossary:fenrir`: nothing that the file itself shows, only the record; the tool runs the content check first
-- `glossary:gungnir`: nothing that the file itself shows, only the record; the tool runs the content check first
-- `glossary:mimir`: nothing that the file itself shows, only the record; the tool runs the content check first
-- `glossary:runes`: nothing that the file itself shows, only the record; the tool runs the content check first
-- `glossary:sleipnir`: nothing that the file itself shows, only the record; the tool runs the content check first
-- `glossary:valhalla`: nothing that the file itself shows, only the record; the tool runs the content check first
-- `glossary:valkyries`: nothing that the file itself shows, only the record; the tool runs the content check first
-- `glossary:yggdrasil`: nothing that the file itself shows, only the record; the tool runs the content check first
-- `image:odin-watercolour-smk`: nothing that the file itself shows, only the record; the tool runs the content check first
+- `norse/odin`: no checker has stamped this text
+- `glossary:asgard`: no checker has stamped this text
+- `glossary:draupnir`: no checker has stamped this text
+- `glossary:fenrir`: no checker has stamped this text
+- `glossary:gungnir`: no checker has stamped this text
+- `glossary:mimir`: no checker has stamped this text
+- `glossary:runes`: no checker has stamped this text
+- `glossary:sleipnir`: no checker has stamped this text
+- `glossary:valhalla`: no checker has stamped this text
+- `glossary:valkyries`: no checker has stamped this text
+- `glossary:yggdrasil`: no checker has stamped this text
+- `image:odin-watercolour-smk`: no checker has stamped this text
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint norse/odin en` prints it from the content file.
 

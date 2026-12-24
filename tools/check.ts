@@ -11,6 +11,15 @@
 
 import { main } from "./check/runner.ts";
 import type { Step } from "./check/runner.ts";
+import { loadSiteConfig } from "./lib/site.ts";
+
+/**
+ * The content check. Once the site is released, what is on it is held to the
+ * rules of the release for good.
+ */
+export function contentCommand(released: boolean): string {
+  return `node tools/content/check.ts${released ? " --release" : ""}`;
+}
 
 export const STEPS: readonly Step[] = [
   { name: "format", command: "npm run --silent format:check" },
@@ -27,7 +36,7 @@ export const STEPS: readonly Step[] = [
     name: "passages",
     command: "node tools/sources/passages.ts verify --complete",
   },
-  { name: "content", command: "node tools/content/check.ts" },
+  { name: "content", command: contentCommand(loadSiteConfig().released) },
   // The evidence the pages are written from (evidence/README.md): its
   // format, its quotes against the stored text, its addresses against the
   // passage indexes.

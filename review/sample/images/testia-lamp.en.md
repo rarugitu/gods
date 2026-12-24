@@ -9,6 +9,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 - **File:** `image:testia-lamp`, [`content/images/testia-lamp.yaml`](../../../tests/unit/fixtures/content/sample/content/images/testia-lamp.yaml) · image record
 - **State:** English: written, not approved · Polish: written, not approved
+- **Check of this very text:** ⚠️ no checker has stamped this text
 - **Fingerprint of the English text and its evidence:** `sha256:4c82903a3e8d65eec49737157573a563fc671e7e11950a066c952c616f3b7cb7`
 
 ## <a id="contents"></a>Contents
@@ -57,21 +58,21 @@ Passages that describe what the image shows:
 
 ## <a id="approval"></a>Approval
 
-**The owner does not review each page.** By the owner's decision of 2026-12-24 a text or an image counts as approved once a separate checker has found every statement supported and all checks pass. An approval says who gave it: `by: checks` or `by: owner`. This sheet records nothing. It is the readable record of what was checked.
+**The owner does not review each page.** By the owner's decision of 2026-12-24 a text or an image counts as approved once a separate checker has read it as it is, has found every statement supported and has stamped it, and all checks pass. An approval says who gave it: `by: checks` or `by: owner`. This sheet records nothing. It is the readable record of what was checked.
 
 The conditions are checked, and the approval is recorded, by `node tools/content/approve.ts --root tests/unit/fixtures/content/sample image:testia-lamp en`, for each file on its own. The tool refuses while one condition does not hold, and it never writes an approval in the owner's name.
 
 An approval stores the fingerprint below. A fingerprint is computed from what a reader of the English page sees (the names, the sentences, the citations and the quotes the page shows) and from the evidence each statement was checked against, as both stand on this sheet: for every citation the volume, the scan pages and every quoted passage word for word. So the approval belongs to this text and to these passages, and to no others: if a word of the text or of a quoted passage changes afterwards, or a citation is moved to another volume or scan page, the fingerprint no longer matches, the approval counts as stale and the build fails until the change is checked and approved again.
 
-The fingerprint does not cover the checker's verdicts and the flags: they are notes on the text, not part of it. They are guarded another way: an approved file must carry a verdict that still belongs to its statement on every statement with citations, and the content check fails where one is missing, stale or *not supported*. An approval by the checks asks for more, and counts only while every verdict is *supported* and no flag is open. A new verdict alone never renews an approval: after a change to the text or to a passage it is given anew.
+The fingerprint does not cover the checker's verdicts and the flags: they are notes on the text, not part of it. They are guarded another way: an approved file must carry a verdict that still belongs to its statement on every statement with citations, and the content check fails where one is missing, stale or *not supported*. An approval by the checks asks for more, and counts only while every verdict is *supported*, no flag is open and the stamp of the checker belongs to this very text. The stamp stands for all that has no verdict of its own: titles, names, shown quotes, the order of the page. A new verdict alone never renews an approval: after a change to the text or to a passage it is given anew.
 
-| File | Language | Fingerprint an approval would record | Now |
-|---|---|---|---|
-| `image:testia-lamp` | `en` | `sha256:4c82903a3e8d65eec49737157573a563fc671e7e11950a066c952c616f3b7cb7` | written, not approved |
+| File | Language | Fingerprint an approval would record | Now | Check of this very text |
+|---|---|---|---|---|
+| `image:testia-lamp` | `en` | `sha256:4c82903a3e8d65eec49737157573a563fc671e7e11950a066c952c616f3b7cb7` | written, not approved | ⚠️ no checker has stamped this text |
 
 What an approval by the checks still lacks:
 
-- `image:testia-lamp`: the image is AI-generated: its record has no origin that a check could rely on, so the owner decides about it
+- `image:testia-lamp`: no checker has stamped this text; the image is AI-generated: its record has no origin that a check could rely on, so the owner decides about it
 
 To verify a fingerprint: `node tools/content/validate.ts --root tests/unit/fixtures/content/sample --fingerprint image:testia-lamp en` prints it from the content file.
 

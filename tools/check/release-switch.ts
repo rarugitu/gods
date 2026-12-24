@@ -14,8 +14,10 @@
 //   draft        draft build of the fixture with one stale approval laid
 //                over it: every page, the banner exactly on the drafts
 //
-// and two builds that must FAIL: a public build of content with a stale
-// approval, and a public build of content with a format problem.
+// and builds that must FAIL: a public build of content with a stale
+// approval, one of content approved by the checks whose translation no
+// checker has read as it is, one of a page approved by the checks that lacks
+// a part of the template, and one of content with a format problem.
 //
 // What is expected of the fixture is written out below, page by page and
 // word by word, and not worked out by the code of the site. On top of that
@@ -31,10 +33,16 @@ import {
   mkdirSync,
   readFileSync,
   rmSync,
+  writeFileSync,
 } from "node:fs";
 import { join } from "node:path";
 
-import { loadContent } from "../lib/content.ts";
+import {
+  allDocs,
+  fingerprint,
+  loadContent,
+  textFingerprint,
+} from "../lib/content.ts";
 import {
   BUILD_ENV,
   joinBase,
@@ -738,6 +746,74 @@ async function main(): Promise<number> {
             ]),
         ...(existsSync(stale.directory) &&
         listFiles(stale.directory).some((file) => file.endsWith(".html"))
+          ? ["the failed build left pages behind"]
+          : []),
+      ],
+    );
+  }
+  // An approval by the checks falls with any one of its conditions.
+  const unmet: readonly (readonly [string, string, string, RegExp])[] = [
+    [
+      "a translation without the stamp of a checker",
+      "content/glossary/mock-mountain.yaml",
+      "no checker has stamped this text",
+      /(\nchecked:\n {2}en:\n(?: {4}.*\n)+) {2}pl:\n(?: {4}.*\n)+/,
+    ],
+    [
+      "a missing part of the page template",
+      "content/gods/mockish/umbra.yaml",
+      "parts of the page template missing: myths",
+      /(\nnotKnown: \[.*?)myths, /,
+    ],
+  ];
+  for (const [index, [what, file, reason, cut]] of unmet.entries()) {
+    const root = fixtureCopy(`unmet-${index}`, (copy) => {
+      const path = join(copy, file);
+      const text = readFileSync(path, "utf8");
+      const changed = text.replace(cut, "$1");
+      if (changed === text) throw new Error(`nothing to take out of ${file}`);
+      writeFileSync(path, changed);
+      // `notKnown` is part of the text, so its records are made anew: only
+      // the missing part itself is left to stop the build.
+      let renewed = changed;
+      const doc = allDocs(loadContent(copy)).find(
+        (item) => item.sourceFile === file,
+      );
+      for (const lang of Object.keys(doc?.approvals ?? {})) {
+        if (doc === undefined) break;
+        for (const record of [doc.approvals?.[lang], doc.checked?.[lang]]) {
+          if (record === undefined) continue;
+          renewed = renewed.replaceAll(
+            record.fingerprint,
+            fingerprint(doc, lang),
+          );
+          if ("of" in record && record.of !== undefined) {
+            renewed = renewed.replaceAll(
+              record.of,
+              textFingerprint(doc, doc.defaultLanguage),
+            );
+          }
+        }
+      }
+      writeFileSync(path, renewed);
+    });
+    const result = build(`unmet-${index}`, {
+      released: "true",
+      contentRoot: root,
+    });
+    findings.group(
+      `a released build with an approval by the checks and ${what} fails and says why`,
+      [
+        ...(result.status === 0 ? ["the build succeeded"] : []),
+        ...(result.output.includes(file) &&
+        /approvals? by the checks do(?:es)? not hold/.test(result.output) &&
+        result.output.includes(reason)
+          ? []
+          : [
+              `the output does not name the approval:\n${result.output.trim().split("\n").slice(-8).join("\n")}`,
+            ]),
+        ...(existsSync(result.directory) &&
+        listFiles(result.directory).some((name) => name.endsWith(".html"))
           ? ["the failed build left pages behind"]
           : []),
       ],

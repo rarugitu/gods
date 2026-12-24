@@ -98,6 +98,10 @@ const TESTUS_APPROVED = storedApproval(TESTUS, "en");
 const MOUNTAIN_APPROVED_END = storedApproval(MOUNTAIN, "en").slice(-5);
 
 /** The verdict of the one claim of the Mock Mountain, as the fixture has it. */
+/** The stamp of a checker on the English text of the entry. */
+const MOUNTAIN_STAMP =
+  "checked:\n  en:\n    date: 2026-12-23\n    fingerprint: sha256:f2a21520a2448c05326a2ea5ba9f32cac484cb7114db1063ecb661a41f68a99d\n";
+
 const MOUNTAIN_VERDICT =
   / {4}check:\n {6}verdict: supported\n {6}date: 2026-12-23\n {6}fingerprint: sha256:[0-9a-f]{16}\n/;
 
@@ -1535,7 +1539,7 @@ const CASES: Case[] = [
     file: TESTUS,
     severity: "error",
     message:
-      /^approved by the checks in "en", but the conditions do not hold: no verdict on s4; only partly supported: s2\. Such an approval counts only while they all do$/,
+      /^approved by the checks in "en", but the conditions do not hold: no verdict on s4; only partly supported: s2; no checker has stamped this text\. Such an approval counts only while they all do$/,
     path: "approvals.en",
     breakIt: (root) => {
       edit(
@@ -1571,7 +1575,7 @@ const CASES: Case[] = [
     file: MOUNTAIN,
     severity: "error",
     message:
-      /^approved by the checks in "en", but the conditions do not hold: no verdict on g1\./,
+      /^approved by the checks in "en", but the conditions do not hold: no verdict on g1;/,
     options: () => ({ mode: "release" }),
     breakIt: (root) => {
       edit(root, MOUNTAIN, (text) =>
@@ -1583,12 +1587,80 @@ const CASES: Case[] = [
     pass: {
       options: () => ({ mode: "release" }),
       change: (root) => {
-        edit(
-          root,
-          MOUNTAIN,
-          swap("  en:\n    by: owner", "  en:\n    by: checks"),
+        edit(root, MOUNTAIN, (text) =>
+          text
+            .replace("  en:\n    by: owner", "  en:\n    by: checks")
+            .replace("checked:\n", MOUNTAIN_STAMP),
         );
       },
+    },
+  },
+  {
+    name: "an approved translation that no checker has stamped",
+    code: "approval-conditions",
+    file: MOUNTAIN,
+    severity: "error",
+    message:
+      /^approved by the checks in "pl", but the conditions do not hold: no checker has stamped this text\./,
+    path: "approvals.pl",
+    breakIt: (root) => {
+      edit(root, MOUNTAIN, (text) => text.replace(/checked:\n(?: .*\n)+/, ""));
+    },
+  },
+  {
+    name: "a translation that changed after a checker stamped it",
+    code: "stamp-stale",
+    file: MOUNTAIN,
+    severity: "warning",
+    message:
+      /^the text has changed since a checker read it on 2026-12-23: a checker reads it again and stamps it anew \(node tools\/content\/stamp\.ts glossary:mock-mountain pl\)$/,
+    path: "checked.pl",
+    breakIt: (root) => {
+      edit(root, MOUNTAIN, swap("pl: Góra Atrap\n", "pl: Szczyt Atrap\n"));
+    },
+  },
+  {
+    name: "a text that changed after its translation was stamped",
+    code: "stamp-stale",
+    file: MOUNTAIN,
+    severity: "warning",
+    message:
+      /^the "en" text has changed since a checker compared the "pl" text with it on 2026-12-23/,
+    options: () => ({ mode: "release" }),
+    breakIt: (root) => {
+      edit(
+        root,
+        MOUNTAIN,
+        swap("keeps the lamp of trials.", "keeps the lamp."),
+      );
+    },
+  },
+  {
+    name: "a stamp on a translation that does not say what it was compared with",
+    code: "format",
+    file: MOUNTAIN,
+    severity: "error",
+    message: /^missing "of": the fingerprint of the "en" text/,
+    path: "checked.pl",
+    breakIt: (root) => {
+      edit(root, MOUNTAIN, (text) =>
+        text.replace(/\n {4}of: sha256:[0-9a-f]{64}/, ""),
+      );
+    },
+  },
+  {
+    name: "a stamp dated in the future",
+    code: "approval-date",
+    file: MOUNTAIN,
+    severity: "error",
+    message: /^the stamp of the checker in "pl" is dated 2027-01-15/,
+    path: "checked.pl.date",
+    breakIt: (root) => {
+      edit(
+        root,
+        MOUNTAIN,
+        swap("  pl:\n    date: 2026-12-23", "  pl:\n    date: 2027-01-15"),
+      );
     },
   },
   {
@@ -1732,7 +1804,7 @@ const CASES: Case[] = [
     file: TESTUS,
     severity: "warning",
     message:
-      /^the pre-check found "s2" only partly supported \(The passage says that she counted the trials, not that she still does\.\): correct the statement, or say in a flag what is to be decided$/,
+      /^the pre-check found "s2" only partly supported \(The passage says that she counted the trials, not that she still does\.\): correct the statement until it is supported, or take it out; no flag makes it pass$/,
     path: "summary[1].check",
     breakIt: (root) => {
       edit(

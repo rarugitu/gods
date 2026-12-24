@@ -26,12 +26,13 @@ import {
   formatCitation,
   formatProblem,
   hasCoveredEvidence,
+  stampState,
+  stampWords,
   languagesOf,
   localise,
   parseInline,
   parseTarget,
   targetDoc,
-  unmetConditions,
 } from "./content.ts";
 import type {
   CheckState,
@@ -382,20 +383,35 @@ export function marksOf(text: string, pantheon: string | null): string[] {
 // ---------------------------------------------------------------------------
 // States
 
-export function approvalText(doc: ContentDoc, lang: string): string {
+export function approvalText(
+  model: ContentModel,
+  doc: ContentDoc,
+  lang: string,
+): string {
   const approval = doc.approvals?.[lang];
-  const state = approvalState(doc, lang);
+  const state = approvalState(model, doc, lang);
   if (approval === undefined || state === "none") return "not approved";
   const given = `approved ${approverWords(approval.by)} on ${approval.date}`;
   if (state === "approved") return given;
   if (state === "unmet") {
-    return `${ICON.warn} **approval does not hold**: ${given}, but ${escapeMarkdown(unmetConditions(doc, lang).join("; "))}`;
+    return `${ICON.warn} **approval does not hold**: ${given}, but ${escapeMarkdown(approvalConditions(model, doc, lang).join("; "))}`;
   }
   return `${ICON.warn} **approval stale**: ${given}, but ${staleWords(doc, lang)}`;
 }
 
+/**
+ * Whether the check of this very text is recorded: the stamp of the checker,
+ * who read everything a reader of the language sees, the parts without a
+ * verdict included.
+ */
+export function stampText(doc: ContentDoc, lang: string): string {
+  const mark = stampState(doc, lang) === "current" ? ICON.ok : ICON.warn;
+  return `${mark} ${escapeMarkdown(stampWords(doc, lang))}`;
+}
+
 /** The line under "Needs attention" for an approval that does not count; null when there is none. */
 export function approvalFault(
+  model: ContentModel,
   doc: ContentDoc,
   lang: string,
   /** Which file, where a sheet shows several: ` (key)`, or nothing. */
@@ -404,11 +420,11 @@ export function approvalFault(
   const approval = doc.approvals?.[lang];
   if (approval === undefined) return null;
   const given = `approved ${approverWords(approval.by)} on ${approval.date}`;
-  switch (approvalState(doc, lang)) {
+  switch (approvalState(model, doc, lang)) {
     case "stale":
       return `${ICON.warn} **Approval stale**${which}: ${given}, but ${staleWords(doc, lang)}. The change is checked, and the file approved again.`;
     case "unmet":
-      return `${ICON.warn} **Approval does not hold**${which}: ${given}, but ${escapeMarkdown(unmetConditions(doc, lang).join("; "))}.`;
+      return `${ICON.warn} **Approval does not hold**${which}: ${given}, but ${escapeMarkdown(approvalConditions(model, doc, lang).join("; "))}.`;
     default:
       return null;
   }
@@ -475,7 +491,8 @@ export function stateText(
   lang: string,
 ): string {
   if (!languagesOf(model, doc).includes(lang)) return "not written yet";
-  if (approvalState(doc, lang) !== "none") return approvalText(doc, lang);
+  if (approvalState(model, doc, lang) !== "none")
+    return approvalText(model, doc, lang);
   if (lang !== model.defaultLanguage || doc.fileType === "image") {
     return "written, not approved";
   }
@@ -1008,7 +1025,8 @@ export function glossaryHomes(model: ContentModel): Map<string, string | null> {
       .find((key) => key !== undefined && docByKey(model, key) !== undefined);
     const referring = users.get(entry.id) ?? [];
     const open = referring.find(
-      (page) => approvalState(page, model.defaultLanguage) !== "approved",
+      (page) =>
+        approvalState(model, page, model.defaultLanguage) !== "approved",
     );
     homes.set(entry.id, approvedWith ?? open?.key ?? referring[0]?.key ?? null);
   }
@@ -1091,7 +1109,7 @@ function coverageWords(
     return [
       `An approval stores the fingerprint below. A fingerprint is computed from what a reader of the ${name} page sees (${seen}) and from the evidence each statement was checked against, as both stand on this sheet: for every citation the volume, the scan pages and every quoted passage word for word. So the approval belongs to this text and to these passages, and to no others: if a word of the text or of a quoted passage changes afterwards, or a citation is moved to another volume or scan page, the fingerprint no longer matches, the approval counts as stale and the build fails until the change is checked and approved again.`,
       "",
-      "The fingerprint does not cover the checker's verdicts and the flags: they are notes on the text, not part of it. They are guarded another way: an approved file must carry a verdict that still belongs to its statement on every statement with citations, and the content check fails where one is missing, stale or *not supported*. An approval by the checks asks for more, and counts only while every verdict is *supported* and no flag is open. A new verdict alone never renews an approval: after a change to the text or to a passage it is given anew.",
+      "The fingerprint does not cover the checker's verdicts and the flags: they are notes on the text, not part of it. They are guarded another way: an approved file must carry a verdict that still belongs to its statement on every statement with citations, and the content check fails where one is missing, stale or *not supported*. An approval by the checks asks for more, and counts only while every verdict is *supported*, no flag is open and the stamp of the checker belongs to this very text. The stamp stands for all that has no verdict of its own: titles, names, shown quotes, the order of the page. A new verdict alone never renews an approval: after a change to the text or to a passage it is given anew.",
       "",
     ];
   }
@@ -1104,7 +1122,7 @@ function coverageWords(
   const base = escapeMarkdown(languageName(model, model.defaultLanguage));
   return [
     ...plain,
-    `This review covers language and name forms only, so this fingerprint does not cover the evidence: the volume and the scan pages of a citation, and the stored passages that the ${name} page does not print. Those belong to the approval of the ${base} text, which is given claim by claim against the passages and goes stale when one of them changes; the ${name} approval then waits until the ${base} text is approved again.`,
+    `This review covers language and name forms only, so this fingerprint does not cover the evidence: the volume and the scan pages of a citation, and the stored passages that the ${name} page does not print. Those belong to the approval of the ${base} text, which is given claim by claim against the passages and goes stale when one of them changes; the ${name} approval then waits until the ${base} text is approved again. The stamp of the language check also names the ${base} text the translation was compared with: when a word of that text changes, the ${name} text is checked again.`,
     "",
   ];
 }
@@ -1136,22 +1154,29 @@ export function approvalSection(
         ? `${code(fingerprint(doc, lang))}${withPage}`
         : `${ICON.warn} not written in ${escapeMarkdown(name)} yet: nothing to approve`,
       stateText(model, doc, lang),
+      written ? stampText(doc, lang) : "–",
     ];
   });
   const lacking = docs
-    .filter((doc) => approvalState(doc, lang) !== "approved")
+    .filter((doc) => approvalState(model, doc, lang) !== "approved")
     .map((doc) => ({ doc, faults: approvalConditions(model, doc, lang) }));
   const key = main?.key ?? "<file key>";
   return [
     `## ${anchor("approval")}Approval`,
     "",
-    "**The owner does not review each page.** By the owner's decision of 2026-12-24 a text or an image counts as approved once a separate checker has found every statement supported and all checks pass. An approval says who gave it: `by: checks` or `by: owner`. This sheet records nothing. It is the readable record of what was checked.",
+    "**The owner does not review each page.** By the owner's decision of 2026-12-24 a text or an image counts as approved once a separate checker has read it as it is, has found every statement supported and has stamped it, and all checks pass. An approval says who gave it: `by: checks` or `by: owner`. This sheet records nothing. It is the readable record of what was checked.",
     "",
     `The conditions are checked, and the approval is recorded, by ${code(`node tools/content/approve.ts${rootOption} ${key} ${lang}`)}, for each file on its own. The tool refuses while one condition does not hold, and it never writes an approval in the owner's name.`,
     "",
     ...coverageWords(model, docs, lang),
     ...table(
-      ["File", "Language", "Fingerprint an approval would record", "Now"],
+      [
+        "File",
+        "Language",
+        "Fingerprint an approval would record",
+        "Now",
+        "Check of this very text",
+      ],
       rows,
     ),
     "",

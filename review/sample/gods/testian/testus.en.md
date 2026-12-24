@@ -9,6 +9,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 - **File:** `testian/testus`, [`content/gods/testian/testus.yaml`](../../../../tests/unit/fixtures/content/sample/content/gods/testian/testus.yaml) · god page · Testian
 - **State:** English: approved by the owner on 2026-12-23 · Polish: approved by the owner on 2026-12-23
+- **Check of this very text:** ⚠️ no checker has stamped this text
 - **Statements:** 17 (9 sentences, 2 domains, 1 symbol, 4 relatives, 1 cited name form)
 - **Checker's verdicts:** 14 supported · 1 partly supported · 0 not supported · 0 without a verdict · 0 stale
 - **Flags:** 0 open · 1 answered
@@ -379,19 +380,19 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 
 ## <a id="approval"></a>Approval
 
-**The owner does not review each page.** By the owner's decision of 2026-12-24 a text or an image counts as approved once a separate checker has found every statement supported and all checks pass. An approval says who gave it: `by: checks` or `by: owner`. This sheet records nothing. It is the readable record of what was checked.
+**The owner does not review each page.** By the owner's decision of 2026-12-24 a text or an image counts as approved once a separate checker has read it as it is, has found every statement supported and has stamped it, and all checks pass. An approval says who gave it: `by: checks` or `by: owner`. This sheet records nothing. It is the readable record of what was checked.
 
 The conditions are checked, and the approval is recorded, by `node tools/content/approve.ts --root tests/unit/fixtures/content/sample testian/testus en`, for each file on its own. The tool refuses while one condition does not hold, and it never writes an approval in the owner's name.
 
 An approval stores the fingerprint below. A fingerprint is computed from what a reader of the English page sees (the names, the sentences, the citations and the quotes the page shows) and from the evidence each statement was checked against, as both stand on this sheet: for every citation the volume, the scan pages and every quoted passage word for word. So the approval belongs to this text and to these passages, and to no others: if a word of the text or of a quoted passage changes afterwards, or a citation is moved to another volume or scan page, the fingerprint no longer matches, the approval counts as stale and the build fails until the change is checked and approved again.
 
-The fingerprint does not cover the checker's verdicts and the flags: they are notes on the text, not part of it. They are guarded another way: an approved file must carry a verdict that still belongs to its statement on every statement with citations, and the content check fails where one is missing, stale or *not supported*. An approval by the checks asks for more, and counts only while every verdict is *supported* and no flag is open. A new verdict alone never renews an approval: after a change to the text or to a passage it is given anew.
+The fingerprint does not cover the checker's verdicts and the flags: they are notes on the text, not part of it. They are guarded another way: an approved file must carry a verdict that still belongs to its statement on every statement with citations, and the content check fails where one is missing, stale or *not supported*. An approval by the checks asks for more, and counts only while every verdict is *supported*, no flag is open and the stamp of the checker belongs to this very text. The stamp stands for all that has no verdict of its own: titles, names, shown quotes, the order of the page. A new verdict alone never renews an approval: after a change to the text or to a passage it is given anew.
 
-| File | Language | Fingerprint an approval would record | Now |
-|---|---|---|---|
-| `testian/testus` | `en` | `sha256:3a04afbb1db02ffc058d8bba219be604e823ee12bf6409672d6a6f5eb9dd49aa` | approved by the owner on 2026-12-23 |
-| `glossary:mock-mountain` | `en` | `sha256:f2a21520a2448c05326a2ea5ba9f32cac484cb7114db1063ecb661a41f68a99d`<br>recorded with `with: testian/testus` | approved by the owner on 2026-12-23 |
-| `image:testus-statue` | `en` | `sha256:bfdc413171208b45092567e0bccdfb21fe60ddf44ddad8210d877b875c77e34c` | approved by the owner on 2026-12-23 |
+| File | Language | Fingerprint an approval would record | Now | Check of this very text |
+|---|---|---|---|---|
+| `testian/testus` | `en` | `sha256:3a04afbb1db02ffc058d8bba219be604e823ee12bf6409672d6a6f5eb9dd49aa` | approved by the owner on 2026-12-23 | ⚠️ no checker has stamped this text |
+| `glossary:mock-mountain` | `en` | `sha256:f2a21520a2448c05326a2ea5ba9f32cac484cb7114db1063ecb661a41f68a99d`<br>recorded with `with: testian/testus` | approved by the owner on 2026-12-23 | ⚠️ no checker has stamped this text |
+| `image:testus-statue` | `en` | `sha256:bfdc413171208b45092567e0bccdfb21fe60ddf44ddad8210d877b875c77e34c` | approved by the owner on 2026-12-23 | ⚠️ no checker has stamped this text |
 
 To verify a fingerprint: `node tools/content/validate.ts --root tests/unit/fixtures/content/sample --fingerprint testian/testus en` prints it from the content file.
 

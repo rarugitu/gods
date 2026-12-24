@@ -40,6 +40,7 @@ import {
   ICON,
   approvalFault,
   approvalSection,
+  stampText,
   carriedEntries,
   citationFacts,
   citationFaults,
@@ -749,7 +750,7 @@ function attentionOf(
         `${ICON.warn} **Not written in ${escapeMarkdown(languageName(model, lang))}**${name}: at least one text is missing.`,
       );
     }
-    const fault = approvalFault(doc, lang, name);
+    const fault = approvalFault(context.model, doc, lang, name);
     if (fault !== null) attention.notes.push(fault);
     for (const flag of flagsFor(doc.flags, lang, model.defaultLanguage)) {
       if (flag.status === "open") {
@@ -1106,6 +1107,7 @@ export function renderClaimSheet(
     "",
     `- **File:** ${code(doc.key)}, ${link(code(doc.sourceFile), linkToFile(context, sheet, doc.sourceFile))} · ${kindWords(context, doc, lang)}`,
     `- **State:** ${statesLine(model, doc)}`,
+    `- **Check of this very text:** ${stampText(doc, lang)}`,
     ...(doc.fileType === "image" ? [] : countsLines(context, doc, own, lang)),
     `- **Fingerprint of the ${escapeMarkdown(name)} text${hasCoveredEvidence(doc, lang) ? " and its evidence" : ""}:** ${code(fingerprint(doc, lang))}`,
     "",

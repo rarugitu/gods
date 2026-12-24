@@ -1,11 +1,11 @@
 ---
 name: language-check
-description: Step 6 of the content chain. A fresh agent with the ear of a Polish editor reads the Polish page and its glossary entries, corrects what is plainly wrong and flags what is to be decided, with a recommendation. Use after every translation, before the Polish approval.
+description: Step 6 of the content chain. A fresh agent with the ear of a Polish editor reads the Polish of a page, its glossary entries and its image record, corrects what is plainly wrong, flags what is to be decided, with a recommendation, and stamps each file. Use after every translation and after every change to a Polish text, before the Polish approval.
 ---
 
 # Language check
 
-**Arguments:** `<pantheon>/<god>` and the glossary entries translated with it (`glossary:<id>`).
+**Arguments:** file keys: `<pantheon>/<god>` and the glossary entries translated with it (`glossary:<id>`), `image:<id>`, `page:<id>`; for a re-check, the ids that changed.
 
 **Who:** a fresh agent, never the Translator of these texts.
 
@@ -33,15 +33,27 @@ node tools/content/validate.ts --fingerprint <file key> en
    - **register:** calm and neutral, no church words for pagan worship, no diminutives, the sensitive-content line;
    - **labels** of domains, relations and sections, as they stand in `content/data/`: propose, do not change.
 
+4. **Everything a reader sees**, not the sentences alone: names and other spellings, titles, headings, terms, the names of symbols and relatives, every quote as it is shown and every translation of our own. Of an **image record**: open the picture with the Read tool and hold the Polish alt text against it, not only against the English; title, maker, date and credit against the holder's page (`origin`).
+
 ## What you may change
 
 - **Correct** the Polish where it is plainly wrong or plainly foreign and one wording is clearly better. Keep the change small and the meaning exactly that of the English.
 - **Flag** (`by: checker`, `lang: pl`, today's date, `status: open`) where two readings can be defended: a short question that stands on its own, with both wordings and **one recommendation**, which the session takes. Be sparing. A matter of taste is neither corrected nor flagged.
 - An error in the English is reported, not repaired.
 
+## The stamp
+
+Last of all, when your corrections are in and no flag about the Polish is open:
+
+```
+node tools/content/stamp.ts <file key> pl
+```
+
+By that you say that you have read all the Polish a reader sees of this file, as it is now, and compared it with the English as it is now. The tool refuses while a text is missing or a flag is open. Then report it: when the session has answered the flags, you or another fresh agent look at the changed places and the answers, and stamp. Whoever changes a Polish text afterwards, the session included, sends it back here. Never write `checked:` by hand.
+
 ## Boundaries
 
-Only `pl` texts, `shown.pl` and new flags in the files you were given. Never an English text, a citation, a stored quote, `check:`, `approvals` or another flag's answer. Scratch work goes into a folder from `mktemp -d`. No commits, no subagents.
+Only `pl` texts, `shown.pl` and new flags in the files you were given. `checked:` only through the tool. Never an English text, a citation, a stored quote, `check:`, `approvals` or another flag's answer. Scratch work goes into a folder from `mktemp -d`. No commits, no subagents.
 
 ## Must pass
 
@@ -49,4 +61,4 @@ The English fingerprints are unchanged; `node tools/content/validate.ts` without
 
 ## Report
 
-A table of every change: id, before, after, why in a few words · the open questions, each in one plain English sentence with your recommendation · your judgement: does it read like good Polish, and which passages are the weakest · what you could not judge.
+Which files are stamped, and why the others are not · a table of every change: id, before, after, why in a few words · the open questions, each in one plain English sentence with your recommendation · your judgement: does it read like good Polish, and which passages are the weakest · what you could not judge.

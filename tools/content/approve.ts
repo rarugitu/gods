@@ -13,107 +13,44 @@
 //   --root <dir>            the project root instead of the working directory
 //   --today YYYY-MM-DD      the date to record instead of the system clock's
 //
-// The conditions: those of `approvalConditions` (tools/lib/content-model.ts),
-// and no error of the format check or of the content check in the file.
+// The conditions: those of `approvalConditions`
+// (tools/lib/content-approvals.ts), the stamp of a checker on this very text
+// among them, and no error of the format check or, by the rules of the
+// release, of the content check in the file. Warnings are printed.
 //
-// The tool cannot see who gave the verdicts. That the checker was a fresh
-// agent, and never the drafter, is a rule for the session that runs it
-// (.claude/skills/god-page/SKILL.md).
+// The tool cannot see who gave the verdicts and the stamp. That the checker
+// was a fresh agent, and never the drafter, is a rule for the session that
+// runs it (.claude/skills/god-page/SKILL.md). It never writes a stamp.
 //
 // It never writes `by: owner`: an approval by the owner is the owner's own
 // words, and no tool can stand in for them.
 //
 // Exit code: 0 recorded, or approved already; 1 refused; 2 wrong usage.
 
-import { existsSync, readFileSync, writeFileSync } from "node:fs";
-import { join } from "node:path";
-
 import {
   PAGE_KEY_PATTERN,
   approvalConditions,
   approvalState,
   approverWords,
-  docByKey,
   fingerprint,
-  formatProblem,
-  loadContent,
 } from "../lib/content.ts";
 import type { ContentDoc, ContentModel } from "../lib/content.ts";
-import { ApprovalTextError, withApproval } from "../lib/content-approve.ts";
-import type { ChecksApproval } from "../lib/content-approve.ts";
+import { RecordError } from "../lib/content-record.ts";
+import type { ChecksApproval } from "../lib/content-record.ts";
 import { refersTo, runContentRules } from "../lib/content-rules.ts";
-import type { Finding } from "../lib/content-rules.ts";
+import type { Finding, RuleCode } from "../lib/content-rules.ts";
 import { glossaryHomes } from "../lib/review-parts.ts";
-import { isLibraryFault, openContent } from "./check.ts";
-import type { OpenContent } from "./check.ts";
-
-interface Arguments {
-  key: string;
-  lang: string;
-  with: string | null;
-  dryRun: boolean;
-  root: string;
-  today: string | null;
-}
-
-class UsageError extends Error {
-  override name = "UsageError";
-}
+import type { BridgeLoader } from "./check.ts";
+import {
+  UsageError,
+  openFile,
+  parseRecordArguments,
+  writeRecord,
+} from "./record.ts";
+import type { RecordArguments } from "./record.ts";
 
 const USAGE = `Usage:
   node tools/content/approve.ts <file key> <language> [--with <pantheon>/<id>] [--dry-run] [--root <dir>] [--today YYYY-MM-DD]`;
-
-export function parseArguments(argv: readonly string[]): Arguments {
-  const parsed: Arguments = {
-    key: "",
-    lang: "",
-    with: null,
-    dryRun: false,
-    root: process.cwd(),
-    today: null,
-  };
-  const words: string[] = [];
-  const take = (index: number, option: string): string => {
-    const value = argv[index];
-    if (value === undefined || value.startsWith("--")) {
-      throw new UsageError(`${option} needs a value`);
-    }
-    return value;
-  };
-  for (let i = 0; i < argv.length; i++) {
-    const argument = argv[i] ?? "";
-    switch (argument) {
-      case "--with":
-        parsed.with = take(++i, "--with");
-        break;
-      case "--dry-run":
-        parsed.dryRun = true;
-        break;
-      case "--root":
-        parsed.root = take(++i, "--root");
-        break;
-      case "--today":
-        parsed.today = take(++i, "--today");
-        if (
-          !/^[0-9]{4}-[0-9]{2}-[0-9]{2}$/.test(parsed.today) ||
-          Number.isNaN(new Date(`${parsed.today}T00:00:00Z`).getTime())
-        ) {
-          throw new UsageError("--today needs a date as YYYY-MM-DD");
-        }
-        break;
-      default:
-        if (argument.startsWith("--")) {
-          throw new UsageError(`unknown option "${argument}"`);
-        }
-        words.push(argument);
-    }
-  }
-  const [key, lang, ...rest] = words;
-  if (key === undefined || lang === undefined || rest.length > 0) {
-    throw new UsageError("give one file key and one language");
-  }
-  return { ...parsed, key, lang };
-}
 
 /** The model with one file replaced: what the content check would then see. */
 function withDoc(model: ContentModel, doc: ContentDoc): ContentModel {
@@ -158,35 +95,54 @@ function pageOfEntry(
   return { page: home };
 }
 
-/** Rules whose findings in the default language the conditions name already. */
-const VERDICT_CODES: readonly string[] = [
+/**
+ * Findings that say nothing new here: the conditions name the same thing, or
+ * it is what this approval, or that of another file, is about to settle.
+ */
+const NOT_COUNTED: readonly RuleCode[] = [
+  "approval-conditions",
+  "approval-missing",
+  "approval-order",
+  "flag-open",
+  "image-alt",
+  "image-approval",
+  "language-missing",
+  "stamp-stale",
+  "template-missing",
+];
+
+/** The same, in the default language, whose conditions ask for the verdicts. */
+const VERDICT_CODES: readonly RuleCode[] = [
   "verdict-missing",
-  "verdict-stale",
   "verdict-not-supported",
+  "verdict-partly",
+  "verdict-stale",
 ];
 
 /**
- * True for an error of the content check that stands against an approval in
- * `lang` and is not among its conditions. The approvals of other languages
- * do not count: a translation that waits for this approval must not hold it
- * back.
+ * True for a finding of the content check that this approval has to answer
+ * for. What concerns another language has a key of that language in its path
+ * (`text`, `shown`, `approvals`): a translation that waits for this approval
+ * must not hold it back.
  */
-function standsAgainst(
+function concerns(
   finding: Finding,
   model: ContentModel,
   lang: string,
 ): boolean {
-  if (finding.severity !== "error") return false;
-  if (finding.path.startsWith("approvals.")) {
-    return (
-      finding.path.startsWith(`approvals.${lang}`) &&
-      finding.code !== "approval-conditions" &&
-      finding.code !== "approval-order"
-    );
+  if (NOT_COUNTED.includes(finding.code)) return false;
+  if (lang === model.defaultLanguage && VERDICT_CODES.includes(finding.code)) {
+    return false;
   }
-  return !(
-    lang === model.defaultLanguage && VERDICT_CODES.includes(finding.code)
+  const segments = finding.path.split(/[.[\]]+/);
+  return !model.languages.some(
+    ({ code }) => code !== lang && segments.includes(code),
   );
+}
+
+function findingWords(finding: Finding): string {
+  const place = finding.line === undefined ? "" : `line ${finding.line}, `;
+  return `${place}${finding.message} [${finding.code}]`;
 }
 
 /** Runs the tool; returns the exit code. */
@@ -194,50 +150,30 @@ export async function main(
   argv: readonly string[],
   out: (line: string) => void = console.log,
   err: (line: string) => void = console.error,
+  bridge?: BridgeLoader,
 ): Promise<number> {
-  let args: Arguments;
+  let args: RecordArguments;
   try {
-    args = parseArguments(argv);
+    args = parseRecordArguments(argv, true);
   } catch (error) {
     if (!(error instanceof UsageError)) throw error;
     err(`${error.message}\n${USAGE}`);
     return 2;
   }
-  if (!existsSync(join(args.root, "content"))) {
-    err(`${args.root} has no content/ folder\n${USAGE}`);
-    return 2;
-  }
-  let content: OpenContent;
-  try {
-    content = await openContent(args.root);
-  } catch (error) {
-    if (!isLibraryFault(error)) throw error;
-    err(`the source library cannot be read: ${error.message}`);
-    return 1;
-  }
-  const { model } = content;
+  const opened = await openFile(args, err, bridge);
+  if (typeof opened === "number") return opened;
+  const { content, model, doc } = opened;
   const { key, lang } = args;
-  if (model.problems.length > 0) {
-    for (const problem of model.problems) err(formatProblem(problem));
-    err("nothing recorded: the format check fails; correct the problems above");
-    return 1;
-  }
-  const doc = docByKey(model, key);
-  if (doc === undefined) {
-    err(`no content file with the key "${key}"`);
-    return 1;
-  }
-  if (!model.languages.some((language) => language.code === lang)) {
-    err(`unknown language "${lang}"`);
-    return 1;
-  }
   if (args.with !== null && doc.fileType !== "glossary") {
     err(`--with belongs to a glossary entry, and "${key}" is none\n${USAGE}`);
     return 2;
   }
 
   const recorded = doc.approvals?.[lang];
-  if (recorded !== undefined && approvalState(doc, lang) === "approved") {
+  if (
+    recorded !== undefined &&
+    approvalState(model, doc, lang) === "approved"
+  ) {
     out(
       `${key} is approved in "${lang}" already, ${approverWords(recorded.by)} on ${recorded.date}, and the approval counts: nothing written`,
     );
@@ -247,7 +183,7 @@ export async function main(
   const missing = approvalConditions(model, doc, lang);
   const approval: ChecksApproval = {
     by: "checks",
-    date: args.today ?? new Date().toISOString().slice(0, 10),
+    date: args.today,
     fingerprint: fingerprint(doc, lang),
   };
   if (doc.fileType === "glossary") {
@@ -257,23 +193,22 @@ export async function main(
   }
   if (content.failure !== undefined) missing.push(content.failure);
 
-  // The content check, run on the file as it would be with the approval: an
-  // approved file is held to more than a draft.
+  // The content check by the rules of the release, run on the file as it
+  // would be with the approval: an approved file is held to more than a draft.
   const candidate = {
     ...doc,
     approvals: { ...doc.approvals, [lang]: approval },
   } as ContentDoc;
-  const errors = runContentRules(withDoc(model, candidate), {
+  const findings = runContentRules(withDoc(model, candidate), {
     ...content.options,
-    mode: "draft",
-    ...(args.today === null ? {} : { today: args.today }),
+    mode: "release",
+    today: args.today,
   }).filter(
     (finding) =>
-      finding.file === doc.sourceFile && standsAgainst(finding, model, lang),
+      finding.file === doc.sourceFile && concerns(finding, model, lang),
   );
-  for (const finding of errors) {
-    const place = finding.line === undefined ? "" : `line ${finding.line}, `;
-    missing.push(`${place}${finding.message} [${finding.code}]`);
+  for (const finding of findings) {
+    if (finding.severity === "error") missing.push(findingWords(finding));
   }
   if (missing.length > 0) {
     err(`${key} is not approved in "${lang}". What is missing:`);
@@ -282,46 +217,33 @@ export async function main(
     return 1;
   }
 
-  const file = join(args.root, doc.sourceFile);
-  const before = readFileSync(file, "utf8");
-  let text: string;
   try {
-    text = withApproval(before, lang, approval);
+    writeRecord(
+      args,
+      doc,
+      "approvals",
+      approval,
+      (after, written) => approvalState(after, written, lang) === "approved",
+    );
   } catch (error) {
-    if (!(error instanceof ApprovalTextError)) throw error;
+    if (!(error instanceof RecordError)) throw error;
     err(`${doc.sourceFile}: ${error.message}; nothing recorded`);
     return 1;
   }
-  const words = `${key} ${lang}: by ${approval.by}, ${approval.date}, ${approval.fingerprint}${approval.with === undefined ? "" : `, with ${approval.with}`}`;
-  if (args.dryRun) {
-    out(`would record ${words}`);
-  } else {
-    writeFileSync(file, text);
-    // The last word has the loader: the approval must count, as written.
-    const after = docByKey(loadContent({ root: args.root }), key);
-    if (after === undefined || approvalState(after, lang) !== "approved") {
-      writeFileSync(file, before);
-      err(
-        `${doc.sourceFile}: the approval did not count once it was written; the file is as it was`,
-      );
-      return 1;
-    }
-    out(`recorded ${words}`);
-  }
-
-  if (lang === model.defaultLanguage) {
-    const others = Object.keys(doc.approvals ?? {}).filter(
-      (code) => code !== lang,
-    );
-    for (const code of others) {
-      out(
-        `note: "${code}" was approved before. If a sentence in "${lang}" has changed since, its translation is checked again: no fingerprint shows that a translation was left behind`,
-      );
+  out(
+    `${args.dryRun ? "would record" : "recorded"} ${key} ${lang}: by ${approval.by}, ${approval.date}, ${approval.fingerprint}${approval.with === undefined ? "" : `, with ${approval.with}`}`,
+  );
+  for (const finding of findings) {
+    if (finding.severity === "warning") {
+      out(`warning: ${findingWords(finding)}`);
     }
   }
   if (doc.fileType === "god-page" && doc.image !== undefined) {
     const image = model.images.get(doc.image);
-    if (image !== undefined && approvalState(image, lang) !== "approved") {
+    if (
+      image !== undefined &&
+      approvalState(model, image, lang) !== "approved"
+    ) {
       out(
         `note: ${image.key}, which the page shows, is not approved in "${lang}": the page is not ready until it is`,
       );

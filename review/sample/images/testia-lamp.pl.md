@@ -10,6 +10,7 @@ This sheet is the record of the language check of the **Polish** text. That chec
 - **File:** `image:testia-lamp`, [`content/images/testia-lamp.yaml`](../../../tests/unit/fixtures/content/sample/content/images/testia-lamp.yaml)
 - **English text, which must be approved first:** ⚠️ not approved
 - **State:** English: written, not approved · Polish: written, not approved
+- **Language check of this very text:** ⚠️ no checker has stamped this text
 - **Sentences:** 0 · **texts without a Polish form:** 0
 - **Notes of the language check:** 0 open · 0 answered
 - **Quotes shown on the Polish page:** 0
@@ -56,21 +57,21 @@ The full record is on the [English sheet](testia-lamp.en.md).
 
 ## <a id="approval"></a>Approval
 
-**The owner does not review each page.** By the owner's decision of 2026-12-24 a text or an image counts as approved once a separate checker has found every statement supported and all checks pass. An approval says who gave it: `by: checks` or `by: owner`. This sheet records nothing. It is the readable record of what was checked.
+**The owner does not review each page.** By the owner's decision of 2026-12-24 a text or an image counts as approved once a separate checker has read it as it is, has found every statement supported and has stamped it, and all checks pass. An approval says who gave it: `by: checks` or `by: owner`. This sheet records nothing. It is the readable record of what was checked.
 
 The conditions are checked, and the approval is recorded, by `node tools/content/approve.ts --root tests/unit/fixtures/content/sample image:testia-lamp pl`, for each file on its own. The tool refuses while one condition does not hold, and it never writes an approval in the owner's name.
 
 An approval stores the fingerprint below. A fingerprint is computed from what a reader of the Polish page sees: the names, the sentences, the citations and the quotes the page shows, as they stand on this sheet. So the approval belongs to this text and to no other: if a word of it changes afterwards, the fingerprint no longer matches, the approval counts as stale and the build fails until the change is checked and approved again.
 
-This review covers language and name forms only, so this fingerprint does not cover the evidence: the volume and the scan pages of a citation, and the stored passages that the Polish page does not print. Those belong to the approval of the English text, which is given claim by claim against the passages and goes stale when one of them changes; the Polish approval then waits until the English text is approved again.
+This review covers language and name forms only, so this fingerprint does not cover the evidence: the volume and the scan pages of a citation, and the stored passages that the Polish page does not print. Those belong to the approval of the English text, which is given claim by claim against the passages and goes stale when one of them changes; the Polish approval then waits until the English text is approved again. The stamp of the language check also names the English text the translation was compared with: when a word of that text changes, the Polish text is checked again.
 
-| File | Language | Fingerprint an approval would record | Now |
-|---|---|---|---|
-| `image:testia-lamp` | `pl` | `sha256:c4b1773136e2760012acd7a6c28d65530abb1cf99b5fcdf6830291907a7806dc` | written, not approved |
+| File | Language | Fingerprint an approval would record | Now | Check of this very text |
+|---|---|---|---|---|
+| `image:testia-lamp` | `pl` | `sha256:c4b1773136e2760012acd7a6c28d65530abb1cf99b5fcdf6830291907a7806dc` | written, not approved | ⚠️ no checker has stamped this text |
 
 What an approval by the checks still lacks:
 
-- `image:testia-lamp`: not approved in "en"; the image is AI-generated: its record has no origin that a check could rely on, so the owner decides about it
+- `image:testia-lamp`: no checker has stamped this text; not approved in "en"; the image is AI-generated: its record has no origin that a check could rely on, so the owner decides about it
 
 To verify a fingerprint: `node tools/content/validate.ts --root tests/unit/fixtures/content/sample --fingerprint image:testia-lamp pl` prints it from the content file.
 

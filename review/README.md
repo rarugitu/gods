@@ -14,7 +14,8 @@ approval. **A sheet is not a sign that the owner reviewed the page** (see
 **Claim review**, in the default language (English): every statement with the
 quoted passages a separate checker compared it with.
 
-- At the top: the state of the page in each language, the counts (statements,
+- At the top: the state of the page in each language, whether a checker has
+  stamped this very text, the counts (statements,
   verdicts, flags, exempt sentences, quotes found) and the fingerprint of the
   text and its evidence.
 - Then **Needs attention**: everything that is not plainly in order,
@@ -38,7 +39,8 @@ quoted passages a separate checker compared it with.
 **Language review**, in every other language (Polish). It is of language and
 name forms only; the claims were approved in English.
 
-- At the top: whether the English text is approved (it must be, first), the
+- At the top: whether the English text is approved (it must be, first), whether
+  the language check of this very text is recorded, the
   number of sentences and of missing texts, and the notes of the language
   check.
 - Name forms and titles in both languages, then every sentence in a table with
@@ -129,8 +131,8 @@ tool writes today.
 
 The owner does not review each page. By the owner's decision of 2026-12-24 a
 page, a glossary entry, a plain page or an image counts as approved once a
-separate checker has found every statement supported and all checks pass. Every
-approval says who gave it: `by: checks`, or `by: owner` for the few texts the
+separate checker has read it, found every statement supported and stamped it
+(`node tools/content/stamp.ts`), and all checks pass. Every approval says who gave it: `by: checks`, or `by: owner` for the few texts the
 owner approved in person.
 
 1. The questions that are left are settled by the recommended option, and the
@@ -173,8 +175,9 @@ approval must have, on every statement with citations, a verdict that still
 belongs to the statement as it is. A verdict that is missing, stale or "not
 supported" fails the check there, and the claim sheet lists it under "Needs
 attention". An approval by the checks asks for more: every statement, exempt
-sentences included, is "supported", and no flag is open. It counts only while
-that holds. So a verdict cannot be taken out of an approved file unnoticed, and
+sentences included, is "supported", no flag is open, and the stamp of the
+checker belongs to this very text, titles, names and quotes included. It counts
+only while that holds. So a verdict cannot be taken out of an approved file unnoticed, and
 a new verdict on a changed passage does not renew an approval by itself: it
 stays stale until it is given again.
 

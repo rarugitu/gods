@@ -1,12 +1,11 @@
 // The content model: what the loader (content.ts) returns, and the questions
-// the site and the tools ask of it. Addresses, references, approvals,
+// the site and the tools ask of it. Addresses, references,
 // citations, ranks and the page template are all answered here, from the
 // model alone: nothing in this file reads a file.
 //
 // No pantheon, language, domain or kind of relation is named here: they are
 // data (content/data/).
 
-import { isApproved, unmetConditions } from "./content-approvals.ts";
 import { checkFingerprint, shownQuotes } from "./content-fingerprint.ts";
 import { parseInline, parseTarget } from "./content-inline.ts";
 import type { RefTarget } from "./content-inline.ts";
@@ -160,6 +159,12 @@ export interface LoadOptions {
   sources?: readonly SourceInfo[];
   /** The ids of the volumes of the source library. When given, a citation of another volume is a problem. */
   volumes?: Iterable<string>;
+  /**
+   * Texts read in place of what is on disk, by the path of a content file
+   * relative to the root: what the loader would say of a file before it is
+   * written.
+   */
+  texts?: ReadonlyMap<string, string>;
 }
 
 export class ContentError extends Error {
@@ -403,56 +408,6 @@ export function resolveInline(
     }
   }
   return out;
-}
-
-// ---------------------------------------------------------------------------
-// Approvals
-
-/**
- * Everything that stands against an approval by the checks of a file in a
- * language, in words; empty when its conditions hold. To the conditions the
- * file alone can answer (`unmetConditions`) it adds the page template: a page
- * is not done while a part is neither filled nor marked as not known.
- */
-export function approvalConditions(
-  model: ContentModel,
-  doc: ContentDoc,
-  lang: string,
-): string[] {
-  const faults = unmetConditions(doc, lang);
-  if (doc.fileType === "god-page") {
-    const missing = templateStatus(model, doc)
-      .filter((part) => part.state === "missing")
-      .map((part) => part.field);
-    if (missing.length > 0) {
-      faults.push(`parts of the page template missing: ${missing.join(", ")}`);
-    }
-  }
-  return faults;
-}
-
-/**
- * True when a file may appear on the public site in a language: it is
- * approved, and so is the image a god or group page shows.
- */
-export function isPublishable(
-  model: ContentModel,
-  doc: ContentDoc,
-  lang: string,
-): boolean {
-  if (!isApproved(doc, lang)) return false;
-  if (doc.fileType === "god-page" && doc.image !== undefined) {
-    const image = model.images.get(doc.image);
-    if (image === undefined || !isApproved(image, lang)) return false;
-  }
-  return true;
-}
-
-/** The `isVisible` of the public build: only what is approved may be linked to. */
-export function publicVisibility(
-  model: ContentModel,
-): (doc: ContentDoc, lang: string) => boolean {
-  return (doc, lang) => isPublishable(model, doc, lang);
 }
 
 // ---------------------------------------------------------------------------

@@ -15,15 +15,11 @@
 import {
   approvalState,
   approvalSubject,
-  unmetConditions,
+  isPublishable,
+  approvalConditions,
 } from "./content-approvals.ts";
 import type { ApprovalState } from "./content-approvals.ts";
-import {
-  allDocs,
-  isPublishable,
-  languagesOf,
-  templateStatus,
-} from "./content-model.ts";
+import { allDocs, languagesOf, templateStatus } from "./content-model.ts";
 import type { ContentModel } from "./content-model.ts";
 import type { Approver, ContentDoc } from "./content-schema.ts";
 import type { Finding } from "./content-rules-core.ts";
@@ -125,10 +121,10 @@ export function readiness(
 
   const languages = model.languages.map((language): LanguageReadiness => {
     const lang = language.code;
-    const approval = approvalState(doc, lang);
+    const approval = approvalState(model, doc, lang);
     const imageApproved = !showsImage
       ? null
-      : image !== null && approvalState(image, lang) === "approved";
+      : image !== null && approvalState(model, image, lang) === "approved";
     const blockers: string[] = [];
     if (!written.includes(lang)) blockers.push("not written");
     else if (approval === "none") blockers.push("not approved");
@@ -138,7 +134,7 @@ export function readiness(
       );
     else if (approval === "unmet")
       blockers.push(
-        `the approval by the checks does not hold: ${unmetConditions(doc, lang).join(", ")}`,
+        `the approval by the checks does not hold: ${approvalConditions(model, doc, lang).join(", ")}`,
       );
     if (imageApproved === false) blockers.push("the image is not approved");
     if (missingParts.length > 0)

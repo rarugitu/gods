@@ -611,6 +611,37 @@ flags:
 
 An open flag stands against an approval by the checks in the language it names; one that names no language stands against every language.
 
+### The stamp of a checker
+
+A verdict is about one statement. A page has more on it: names, titles, headings, other spellings, terms, the quotes as shown and our own translations of them, the place of a variant, the order of it all; and a translation or an image record has no verdicts at all. So the last act of a checker is a stamp on the file, one for each language:
+
+```yaml
+checked:
+  en:
+    date: 2026-12-24
+    fingerprint: sha256:9d4be0f1… # what validate.ts --fingerprint prints for "en"
+  pl:
+    date: 2026-12-24
+    fingerprint: sha256:41c7a2e8… # the same for "pl"
+    of: sha256:77b09f3d… # the English text it was compared with, without the evidence
+```
+
+It says: a fresh checker has read everything a reader of this language sees of this file, as it is now, and stands by it. The Checker of the pre-check gives it in the default language, the agent of the language check in any other.
+
+```
+node tools/content/stamp.ts <file key> <language>
+```
+
+The tool refuses while a text is missing, while a flag is open that names the language or none, and in the default language while a statement has no current verdict `supported`. **Only the checker runs it**, never the Drafter, the Translator or the session; `approve.ts` never writes a stamp.
+
+| State (`stampState`) | Means |
+|---|---|
+| current | The text is the one that was read; for a translation, the text in the default language too |
+| stale | The text has changed since. In the default language also when the evidence of a citation has |
+| outdated | A translation only: its own text is the same, but the text it was compared with (`of`) has changed |
+
+`of` is `textFingerprint` of the default language: what a reader sees there, **without the evidence**. So a corrected scan page does not send a translation back to be checked, and a changed sentence, title or shown quote does. The content check warns of a stamp that is not current (`stamp-stale`). No fingerprint covers a stamp. The format check asks for `of` on a translation and refuses it in the default language.
+
 ### Approvals and fingerprints
 
 An approval is recorded per file and language, and says who gave it:
@@ -625,21 +656,22 @@ approvals:
 
 | `by` | Means | Counts while |
 |---|---|---|
-| `checks` | A separate checker found every statement supported and all checks passed. **No person is said to have read the text** | the fingerprint matches **and** every condition below holds |
+| `checks` | A separate checker read the text, found every statement supported and stamped it, and all checks passed. **No person is said to have read the text** | the fingerprint matches **and** every condition below holds |
 | `owner` | The owner approved this text in plain words | the fingerprint matches |
 
 By the owner's decision of 2026-12-24 files are approved by the checks (`PRD.md`, section 7; `PLAN.md`, section 12, decision 9). `by: owner` stays for what the owner has approved in person, and no tool writes it.
 
-**The conditions of an approval by the checks** (`approvalConditions`, `unmetConditions`):
+**The conditions of an approval by the checks** (`approvalConditions`):
 
 1. The file holds every text of the language.
-2. In the default language: **every statement has a current verdict `supported`**, exempt sentences and sentences about the site included, for nobody else reads those. `partly` is not enough, with a flag or without. Name forms carry no verdict: the quote check covers their citations.
-3. In any other language: the approval in the default language counts.
-4. No flag is open that names the language or names none.
-5. An image: the record has its origin, its institution, its licence, its alt text in the language, and the image file. An **AI-generated image** has no origin that a check could rely on, so only the owner can approve it.
-6. A god or group page: every part of the template is filled or listed in `notKnown`.
+2. In the default language: **every statement has a current verdict `supported`**, exempt sentences and sentences about the site included, for nobody else reads those. `partly` is not enough, with a flag or without.
+3. **The stamp of a checker is current**: on this very text and, for a translation, on the text in the default language as it is now. It covers what has no verdict: name forms (which mostly have no citation either), titles, headings, terms, shown quotes, alt texts and every translation.
+4. In any other language: the approval in the default language counts.
+5. No flag is open that names the language or names none.
+6. An image: the record has its origin, its institution, its licence, its alt text in the language, and the image file. An **AI-generated image** has no origin that a check could rely on, so only the owner can approve it.
+7. A god or group page: every part of the template is filled or listed in `notKnown`.
 
-The content check looks at all of them again in every run. When one no longer holds, the approval does not count: the check fails (`approval-conditions`, in draft mode and in release mode), the file is not public, and a public build stops.
+The content check, the site and the tools ask the same question (`approvalState`) in every run. When one no longer holds, the approval does not count: the check fails (`approval-conditions`, in draft mode and in release mode), the file is not public, and a public build stops.
 
 **Recording one:**
 
@@ -647,7 +679,7 @@ The content check looks at all of them again in every run. When one no longer ho
 node tools/content/approve.ts <file key> <language>
 ```
 
-The tool writes `by: checks`, the date, the fingerprint and, for a glossary entry, `with`, and changes no other line. It refuses and names what is missing while a condition does not hold, while the file has an error of the format check or of the content check, or while the addresses of citations cannot be checked. An approval that counts is left as it is, whoever gave it. One that no longer counts is replaced, also one by the owner: the new approval is the checks'. `--dry-run` writes nothing; `--with <pantheon>/<god>` names the page of a glossary entry, which is otherwise found by the rule of the review sheets. What no script can see is who gave the verdicts: that the checker was a fresh agent is for the session to see to (`.claude/skills/god-page/SKILL.md`).
+The tool writes `by: checks`, the date, the fingerprint and, for a glossary entry, `with`, and changes no other line. It refuses and names what is missing while a condition does not hold, while the format check fails, while the file has an error of the content check **by the rules of the release**, or while the addresses of citations cannot be checked. What concerns another language only, and the missing approval of the image, do not hold it back. The warnings that are left are printed. An approval that counts is left as it is, whoever gave it. One that no longer counts is replaced, also one by the owner: the new approval is the checks'. `--dry-run` writes nothing; `--with <pantheon>/<god>` names the page of a glossary entry, which is otherwise found by the rule of the review sheets. Both tools read the new text with the loader before they touch the file, put it in place in one step, and leave a file alone that was edited in the meantime. What no script can see is who gave the verdicts and the stamp: that the checker was a fresh agent is for the session to see to (`.claude/skills/god-page/SKILL.md`).
 
 ```
 node tools/content/validate.ts --fingerprint <file key> <language>
@@ -678,7 +710,7 @@ Why the two differ: the check in the default language is the **claim review**. T
 
 Which language is the default one is data. The loader writes it on every file it returns (`defaultLanguage`), and `coversEvidence(file, language)` says whether a fingerprint covers the evidence. No language is named in the code.
 
-**Not covered, in any language:** the texts of other languages; `check`; `flags`; `approvals`; the reason in `exempt`. Verdicts and flags are notes on the text, not part of it: the rule above guards the verdicts of an approved file.
+**Not covered, in any language:** the texts of other languages; `check`; `flags`; `checked`; `approvals`; the reason in `exempt`. Verdicts and flags are notes on the text, not part of it: the rule above guards the verdicts of an approved file.
 
 **Not covered, in a language other than the default one:** the place of a passage in the library (`volume`, `pages`, a quote's `page`); the `fromImage` mark; quotes the language does not show; and the stored words of a quote for which the language shows words of its own.
 
@@ -690,7 +722,7 @@ The canonical JSON has its keys in code-point order and no white space; its stri
 |---|---|---|
 | approved | An approval is recorded for the language and its fingerprint matches the text and, in the default language, the evidence. If the checks gave it, its conditions hold | `isApproved`, `approvalState` |
 | stale | An approval is recorded, but the text has changed since, or in the default language the evidence of a citation has | `approvalState`, `approvalSubject` |
-| unmet | The checks approved the text as it is, but a condition of such an approval does not hold | `approvalState`, `unmetConditions` |
+| unmet | The checks approved the text as it is, but a condition of such an approval does not hold | `approvalState`, `approvalConditions` |
 | publishable | The file is approved in the language, and so is the image a god or group page shows | `isPublishable` |
 | ready | The file is publishable in **every** language of the site | `isReady` in `src/lib/visibility.ts` |
 
@@ -698,7 +730,7 @@ The canonical JSON has its keys in code-point order and no white space; its stri
 
 An approval can be recorded only for a language in which the file holds every text. A glossary entry's approval also names the page it was approved with (`with`).
 
-**What no fingerprint shows.** The fingerprint of a translation covers the translation alone. When the default text is changed and approved again, an old approval of a translation still matches, although the translation may lag behind. So after such a change the translation is checked again; `approve.ts` prints a reminder.
+**A translation cannot lag behind.** The fingerprint of a translation covers the translation alone. When the default text is changed and approved again, it is the `of` of the stamp that no longer matches: an approval of the translation by the checks then does not count until a checker has compared the two again and stamped the translation.
 
 ## 11. The format check
 
@@ -748,7 +780,7 @@ const model = loadContent(); // or loadContent(root), or loadContent({ root, vol
 assertNoProblems(model); // throws a ContentError that lists every problem
 ```
 
-`loadContent` never throws for a fault in the content: every fault is in `model.problems`. A file that fails the shape check is left out of the model and named in `model.unreadable`. The code is split by job: `content.ts` (the loader, and everything re-exported), `content-schema.ts` (shapes and types), `content-yaml.ts` (YAML, places, messages), `content-data.ts` (data files), `content-checks.ts` (the checks of one file), `content-approvals.ts` (which approvals count), `content-model.ts` (the other questions below), `content-inline.ts` (inline marks), `content-walk.ts` (walking over a file), `content-fingerprint.ts` (fingerprints).
+`loadContent` never throws for a fault in the content: every fault is in `model.problems`. A file that fails the shape check is left out of the model and named in `model.unreadable`. The code is split by job: `content.ts` (the loader, and everything re-exported), `content-schema.ts` (shapes and types), `content-yaml.ts` (YAML, places, messages), `content-data.ts` (data files), `content-checks.ts` (the checks of one file), `content-approvals.ts` (stamps, and which approvals count), `content-model.ts` (the other questions below), `content-inline.ts` (inline marks), `content-walk.ts` (walking over a file), `content-fingerprint.ts` (fingerprints).
 
 | Need | Use |
 |---|---|
@@ -756,7 +788,7 @@ assertNoProblems(model); // throws a ContentError that lists every problem
 | The files | `model.gods` (by `<pantheon>/<id>`), `glossary`, `images`, `plainPages` (by id); `docByKey`, `allDocs`, `pagesOfPantheon`, `introductionOf` |
 | Languages of a file | `languagesOf`, `missingLanguages` |
 | Addresses and links | `pathOf`, `resolveInline`, `resolveRef`, `parseInline`, `inlineToPlain` |
-| Approvals | `fingerprint`, `coversEvidence`, `hasCoveredEvidence`, `approvalState`, `approvalSubject`, `isApproved`, `unmetConditions`, `approvalConditions`, `isPublishable`, `publicVisibility` |
+| Approvals | `fingerprint`, `coversEvidence`, `hasCoveredEvidence`, `approvalState`, `approvalSubject`, `isApproved`, `approvalConditions`, `stampState`, `stampConditions`, `textFingerprint`, `isPublishable`, `publicVisibility` |
 | Statements and citations | `citables`, `claimLists`, `citeLists`, `citableText`, `citationParts`, `formatCitation`, `shownQuotes`, `shownQuotesOf`, `restsOnOurTranslation` |
 | Ranks and variants | `rankOf`, `bestRank`, `variantTargets`, `variantStatements` |
 | Verdicts | `checkFingerprint`, `checkState` |

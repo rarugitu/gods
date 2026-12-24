@@ -126,7 +126,7 @@ function printStatus(model: ContentModel, out: (line: string) => void): void {
     const languages = model.languages.map((language) => {
       if (!languagesOf(model, doc).includes(language.code))
         return `${language.code}: not written`;
-      const state = approvalState(doc, language.code);
+      const state = approvalState(model, doc, language.code);
       const by = doc.approvals?.[language.code]?.by;
       const word =
         state === "none" || by === undefined

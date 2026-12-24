@@ -553,12 +553,13 @@ In the order of the content chain (`PLAN.md`, section 7). `<key>` is the page ke
 - A verdict for each statement. With citations: `supported` (the passage says all of it), `partly` (some of it, or less strongly), `not-supported`. Any other verdict than `supported` has a note. An exempt sentence is `supported` when its reason holds and it states nothing about mythology; a sentence about the site when it agrees with the PRD, the plan and the site as it is.
 - Flags for rule breaks: wrong pantheon's name; claim beyond the passage or from memory; altered quote; graphic or softened wording; missing attribution; a variant given as the main version, or two versions blended; citation too wide; interpretation or judgement.
 - The Checker does not repair. It reports. A verdict is stored with the fingerprint of what was checked (`node tools/content/validate.ts --check-fingerprint <key> <statement id>`) and goes stale when the sentence, a citation or a stored quote changes.
+- The Checker reads everything a reader sees, the parts without a verdict too: names and other spellings, titles, headings, terms, shown quotes, our own translations of quotes, the place of each variant. Its last act is the stamp: `node tools/content/stamp.ts <key> en`, for each file it has checked (`CONTENT-FORMAT.md`, section 10).
 - No `not-supported` and no `partly` statement is left: each is mended until it is `supported`, or taken out.
 
 **4 Approval** (the session, English). The sheet: `node tools/content/review-sheet.ts <key>` (`review/README.md`).
 
 - Every open flag is settled by the recommended option and answered in the flag (section 17, "Standing rule").
-- A last look at the sheet: is every statement supported, by a Checker who was a fresh agent? Is the main version from the right source? Does the page read plainly, and would it suit a general audience?
+- A last look at the sheet: is every statement supported, and the whole text stamped, by a Checker who was a fresh agent? Is the main version from the right source? Does the page read plainly, and would it suit a general audience?
 - `node tools/content/approve.ts <key> en`, and the same for each new glossary entry and the image. It records an approval by the checks, or refuses and says why. It is not a review by the owner, and nothing may call it one.
 
 **5 Polish** (Translator)
@@ -567,11 +568,11 @@ In the order of the content chain (`PLAN.md`, section 7). `<key>` is the page ke
 - [ ] Polish quotes from the listed printing by section 10, or our translation, marked as ours.
 - [ ] Polish typography; nothing repaired silently; `node tools/content/validate.ts` no longer lists the page as not written in Polish.
 
-**6 Language check** (a fresh agent): the six points of section 13.
+**6 Language check** (a fresh agent): the six points of section 13, on every text the reader sees, then the stamp: `node tools/content/stamp.ts <key> pl`.
 
 **7 Approval** (the session, Polish; the sheet: `node tools/content/review-sheet.ts <key> --lang pl`): the notes of the language check are settled; a last look at old-spelling forms that were kept and at bracketed names; then `node tools/content/approve.ts <key> pl`, and the same for the entries and the image.
 
-**8 Image** (Image scout): the checklist of section 14; the record complete in both languages; the image itself looked at; the session takes the best candidate that passes, the first in the scout's ranking.
+**8 Image** (Image scout): the checklist of section 14; the record complete in both languages; the image itself looked at; then a Checker compares the record with the holder's page and the alt text with the picture, and stamps it (the language check does the same for the Polish); the session takes the best candidate that passes, the first in the scout's ranking.
 
 **9 Ready** (script): `node tools/content/check.ts --status` shows the page approved in every language, with its image, and `node tools/content/check.ts --release` passes.
 

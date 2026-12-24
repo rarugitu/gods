@@ -19,9 +19,9 @@ description: Records the approval by the checks of a page, its glossary entries 
 
 The tool of step 2 checks what a script can see. You vouch for the rest:
 
-- **The verdicts come from a fresh agent** that was never the Drafter of these sentences, and each re-check too. For another language than English: the language check was made by a fresh agent, never the Translator. If you cannot say who gave a verdict, have the statements checked again.
-- **No verdict was written to make the tool pass**: not by you, not by the Drafter, not with a fingerprint computed for an old verdict.
-- **Every flag is answered** by the recommended option, in words that say what was decided (`review-sheet`). The text was changed where the answer asks for it, and the change was checked.
+- **The verdicts and the stamp come from a fresh agent** that was never the Drafter of these sentences, and each re-check too. For another language than English: the language check was made by a fresh agent, never the Translator. If you cannot say who gave a verdict, have the statements checked again.
+- **No verdict and no stamp was written to make the tool pass**: not by you, not by the Drafter, not with a fingerprint computed for an old verdict.
+- **Every flag is answered** by the recommended option, in words that say what was decided (`review-sheet`). The text was changed where the answer asks for it, and the change was checked and stamped, in Polish too.
 - **The sheet reads well** from top to bottom, and "Needs attention" lists nothing that is still to be done.
 
 ## 2. Record
@@ -35,7 +35,9 @@ node tools/content/approve.ts <file key> <lang>
 
 The file keys are `<pantheon>/<god>`, `glossary:<id>`, `image:<id>`; the approval table of the sheet lists them. The tool writes `by: checks`, the date, the fingerprint and, for an entry, `with`. An approval that counts already is left alone, whoever gave it.
 
-**When it refuses,** it names what is missing. Go back to the step that mends it: `draft` and `pre-check` for a verdict or a sentence, `review-sheet` for an open flag, `translate` for a missing text, `find-image` for a record. Then run it again. Never write or edit the block under `approvals` by hand.
+**Warnings** it prints do not stop it: read each, and mend what is not in order as it stands.
+
+**When it refuses,** it names what is missing. Go back to the step that mends it: `draft` and `pre-check` for a verdict, a sentence or a missing English stamp, `language-check` for a missing Polish one, `review-sheet` for an open flag, `translate` for a missing text, `find-image` for a record. Then run it again. Never write or edit the blocks under `approvals` and `checked` by hand, and never run `stamp.ts` yourself.
 
 **An AI-generated image** is refused always: the owner decides about it.
 

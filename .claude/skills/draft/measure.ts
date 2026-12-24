@@ -1,12 +1,13 @@
 // Measures a content file for the Drafter and the Checker: the words of each
 // part and of the whole running text, the sentences above 25 words, and the
-// statements that need a verdict of the pre-check (none yet, or stale).
+// statements that need a verdict of the pre-check (none yet, or stale), and
+// whether a checker has stamped the text of each language as it is.
 // It judges nothing: the targets are in docs/CONTENT-GUIDE.md, section 4.
 //
 //   node .claude/skills/draft/measure.ts <file key> [<language>]
 //
 // Run it from the root of the repository. A file key is `<pantheon>/<id>`,
-// `glossary:<id>` or `page:<id>`.
+// `glossary:<id>`, `page:<id>` or `image:<id>`.
 
 import {
   checkState,
@@ -15,6 +16,7 @@ import {
   docByKey,
   inlineToPlain,
   loadContent,
+  stampWords,
 } from "../../../tools/lib/content.ts";
 
 const LONGEST = 25;
@@ -59,3 +61,6 @@ for (const citable of citables(doc)) {
 console.log(`verdicts: ${open.current} current`);
 console.log(`no verdict: ${open.none.join(", ") || "none"}`);
 console.log(`stale verdict: ${open.stale.join(", ") || "none"}`);
+for (const { code } of model.languages) {
+  console.log(`stamp (${code}): ${stampWords(doc, code)}`);
+}

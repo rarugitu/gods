@@ -1,11 +1,11 @@
 ---
 name: pre-check
-description: Step 3 of the content chain. A fresh Checker judges every statement of an English page and its glossary entries against the cited passages and records a verdict on each; or judges again only the statements that changed. Use after a draft and after every change to a sentence, a citation or a quote.
+description: Step 3 of the content chain. A fresh Checker judges every statement of an English page, a glossary entry or a plain page against the cited passages, or an image record against the holder's page and the picture, reads everything else a reader sees, and stamps the file; or checks again what changed. Use after a draft, after an image was stored and after every change to an English text, a citation or a quote.
 ---
 
 # Pre-check
 
-**Arguments:** `<pantheon>/<god>` and the glossary entries that go with it (`glossary:<id>`); for a re-check, the ids to judge.
+**Arguments:** file keys: `<pantheon>/<god>` and the glossary entries that go with it (`glossary:<id>`), `image:<id>`, `page:<id>`; for a re-check, the ids to judge.
 
 **Goal:** a verdict on every statement, so strict that the page can be approved on it. **No person reads the page after you:** a page counts as approved once you find every statement supported and the checks pass (`docs/CONTENT-GUIDE.md`, section 17). In doubt, it is `partly`.
 
@@ -28,7 +28,7 @@ node tools/sources/page-image.ts <volume> <scan page> <file.jpg>
 node tools/content/validate.ts --check-fingerprint <file key> <id>
 ```
 
-The first command lists the statements without a verdict and those whose verdict is stale; the `awk` line prints one scan page. Verse is often stored in split columns there, so a quote can look broken: read on before you doubt it. For an entry, give the first command `glossary:<id>`; `node tools/content/check.ts --release` reports `verdict-missing` and `verdict-stale` for all files together.
+The first command lists the statements without a verdict and those whose verdict is stale; the `awk` line prints one scan page. Verse is often stored in split columns there, so a quote can look broken: read on before you doubt it. For an entry, give the first command `glossary:<id>`; `node tools/content/check.ts --release` reports `verdict-missing` and `verdict-stale` for all files together, but not an exempt sentence or a sentence about the site without a verdict: `measure.ts` lists those too.
 
 ## Each statement
 
@@ -65,9 +65,33 @@ A statement is a sentence, a domain (`domain:<id>`), a symbol or a relative.
 
 The main version follows the highest rank; no fact is told in two ways; the summary and the relatives agree with the text; first mentions are explained; stories are resolved and in the source's order; sentence length, tone, names and word targets follow the guide (all exceeded targets together are one flag on the file); `notKnown` lists nothing the page itself shows to be known.
 
+## What has no verdict
+
+A verdict belongs to a statement. A reader sees more, and nobody reads it after you. Go through all of it:
+
+- the main name, the original form, the other spellings and their language tags; of an entry the term and the kind. A name form without a citation: is it found in a listed source, or in the name map?
+- the titles of myths, variants and pages, and the headings: do they say no more than their sentences?
+- every quote as it is shown (`shown.en`) against the stored text and the page image, and **every translation of our own** (`ours: true`) against the original words;
+- for each variant, whether `of` names the statement it really departs from; the order of sentences, blocks and relatives;
+- `notKnown`: is each part listed there really absent from the page, and does nothing on the page contradict it?
+
+What is wrong there becomes a flag on the statement or on the file, with one recommendation.
+
+## An image record
+
+`image:<id>` has no statements. Check instead:
+
+1. **The record against the holder's own page** (`origin`): title, maker, date, institution, credit line, and the licence in the holder's words, for this image. The holder's record names the god. If the page cannot be reached, say so and do not stamp.
+2. **The picture itself:** open the image file with the Read tool. The alt text says what is seen in it, and nothing that is not: count figures and attributes, left and right, material, what is broken off. Then the points of the guide's section 14.
+3. A fault becomes a flag on the file (`flags:` of the record) with one recommendation.
+
+## A plain page
+
+`page:<id>`: a page about mythology is judged like a god's page. On a page about the site every sentence is compared with `docs/PRD.md`, `docs/PLAN.md` and the site as it is; so are its title and its headings.
+
 ## A re-check
 
-Judge only the statements that changed or are new: those you were given, and any other that the first command lists. All other verdicts stand; do not touch them. Judge the present wording before you read the old note. That you suggested a wording is no reason to pass it. Look once more at the page as a whole, briefly.
+Judge only the statements that changed or are new: those you were given, and any other that the first command lists. All other verdicts stand; do not touch them. Judge the present wording before you read the old note. That you suggested a wording is no reason to pass it. Look once more at the page as a whole and at what has no verdict, briefly: what has changed there since the last stamp shows in `git diff`.
 
 ## Recording
 
@@ -76,10 +100,17 @@ Judge only the statements that changed or are new: those you were given, and any
 3. A broken rule becomes a flag on the statement, or on the file: `by: checker`, `status: open`, in plain words, with **one recommendation**: the session takes the recommended option. A `partly` needs none: it goes back to the Drafter, and no answer to a flag makes it pass. When the present wording has settled a flag of a Checker, set it to `resolved` and say in `answer` how. Any other flag stays open until the session has answered it.
 4. Insert lines; do not rewrite the file with a YAML library, which would reformat it. A note that contains double quotes stands in single quotes; `npx prettier --check <files>` tells.
 5. Print the fingerprints again: they must be the same as before. That proves that you changed no text and no evidence.
+6. **Last of all, stamp each file you have checked:**
+
+   ```
+   node tools/content/stamp.ts <file key> en
+   ```
+
+   By that you say that you have read everything a reader of the English sees of this file, as it is now, and stand by it. The tool refuses while a statement is not `supported`, a verdict is missing or stale, or a flag is open. Then there is no stamp yet: report it. When the findings are mended and the flags answered, you or another fresh Checker look at the changes and the answers, and stamp. Never write `checked:` by hand, and never stamp what you have not read.
 
 ## Boundaries
 
-Only the content files you were given, and in them only `check:` and `flags:`. Never `approvals`. Scratch work goes into a folder from `mktemp -d`. No commits, no subagents.
+Only the content files you were given, and in them only `check:` and `flags:`, and `checked:` through the tool. Never `approvals`. Scratch work goes into a folder from `mktemp -d`. No commits, no subagents.
 
 ## Must pass
 
@@ -87,4 +118,4 @@ Only the content files you were given, and in them only `check:` and `flags:`. N
 
 ## Report
 
-Totals: checked, supported, partly, not supported; flags new, resolved, open · a table of every statement that is not plainly supported or carries a flag: id, sentence, verdict, what the passage says, one line of advice for the Drafter · wrong or wide citations, and where you suspect a higher-ranked passage · findings on the whole page · each shown quote and what it was compared with · open questions, each with your recommendation · what you could not check. Do not paste the page.
+Which files are stamped, and why the others are not · totals: checked, supported, partly, not supported; flags new, resolved, open · a table of every statement that is not plainly supported or carries a flag: id, sentence, verdict, what the passage says, one line of advice for the Drafter · wrong or wide citations, and where you suspect a higher-ranked passage · findings on the whole page · each shown quote and what it was compared with · open questions, each with your recommendation · what you could not check. Do not paste the page.

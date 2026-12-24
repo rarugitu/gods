@@ -52,7 +52,7 @@ The session takes **the best candidate that passes: the first in the scout's ran
 
 ## Part 2: storing the image
 
-1. Store the file and its record in `content/images/`: `<id>.jpg` and `<id>.yaml`, with an id such as `zeus-<kind of work>-<holder>`. Take the largest size the holder offers, up to about 4,000 pixels on the long side, because the build makes the smaller ones. No `approvals`.
+1. Store the file and its record in `content/images/`: `<id>.jpg` and `<id>.yaml`, with an id such as `zeus-<kind of work>-<holder>`. Take the largest size the holder offers, up to about 4,000 pixels on the long side, because the build makes the smaller ones. No `checked`, no `approvals`: a fresh Checker compares the record with the holder's page and the alt text with the picture, and stamps it (`pre-check`, then `language-check`, with `image:<id>`).
 2. Set `image: <id>` in the page. If the page is already approved, stop first: this makes its approvals stale, and the session must know that the page has to be approved again.
 3. Look at the stored file once more, and read the alt text beside it.
 

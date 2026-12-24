@@ -343,7 +343,7 @@ test("the evidence of an approved claim is swapped: the approval is stale", () =
   const before = check(SAMPLE);
   const approved = docByKey(before.model, "testian/testus");
   assert.ok(approved !== undefined);
-  assert.equal(approvalState(approved, "en"), "approved");
+  assert.equal(approvalState(before.model, approved, "en"), "approved");
   assert.equal(readiness(before.model, approved, before.findings).ready, true);
   for (const [what, change] of swaps) {
     const root = copyOfSample();
@@ -352,7 +352,11 @@ test("the evidence of an approved claim is swapped: the approval is stale", () =
     const testus = docByKey(model, "testian/testus");
     assert.ok(testus !== undefined);
     // The approval in the language of the claim review no longer stands …
-    assert.equal(approvalState(testus, model.defaultLanguage), "stale", what);
+    assert.equal(
+      approvalState(model, testus, model.defaultLanguage),
+      "stale",
+      what,
+    );
     assert.equal(
       isPublishable(model, testus, model.defaultLanguage),
       false,
@@ -368,7 +372,7 @@ test("the evidence of an approved claim is swapped: the approval is stale", () =
     assert.equal(row.languages[1]?.state, "approved", what);
     // The text of the other language did not change: its fingerprint covers
     // language and name forms only.
-    assert.equal(approvalState(testus, "pl"), "approved", what);
+    assert.equal(approvalState(model, testus, "pl"), "approved", what);
   }
 });
 
@@ -387,8 +391,8 @@ test("a verdict is deleted from an approved file: an error, and the file is not 
     const testus = docByKey(model, "testian/testus");
     assert.ok(testus !== undefined);
     // A verdict is no part of the approved text: the approvals stand.
-    assert.equal(approvalState(testus, "en"), "approved");
-    assert.equal(approvalState(testus, "pl"), "approved");
+    assert.equal(approvalState(model, testus, "en"), "approved");
+    assert.equal(approvalState(model, testus, "pl"), "approved");
     assert.deepEqual(codesOf(findings, TESTUS, "error"), [" verdict-missing"]);
     const row = readiness(model, testus, findings);
     assert.equal(row.ready, false);
@@ -421,7 +425,7 @@ test("the evidence is swapped and its stale verdict deleted: both are caught", (
   const { model, findings } = check(root);
   const testus = docByKey(model, "testian/testus");
   assert.ok(testus !== undefined);
-  assert.equal(approvalState(testus, "en"), "stale");
+  assert.equal(approvalState(model, testus, "en"), "stale");
   assert.deepEqual(codesOf(findings, TESTUS, "error"), [
     " verdict-missing",
     "approvals.en approval-stale",
@@ -463,8 +467,8 @@ test("the evidence is swapped and a fresh verdict recorded: the approval is stil
   assert.equal(row.checksClean, true);
   // And still the approval is stale, and the page is neither publishable in
   // the language of the claim review nor ready.
-  assert.equal(approvalState(testus, "en"), "stale");
-  assert.equal(isApproved(testus, "en"), false);
+  assert.equal(approvalState(model, testus, "en"), "stale");
+  assert.equal(isApproved(model, testus, "en"), false);
   assert.equal(isPublishable(model, testus, "en"), false);
   assert.deepEqual(codesOf(findings, TESTUS, "error"), [
     "approvals.en approval-stale",

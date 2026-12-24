@@ -29,7 +29,8 @@ Collect them (`node tools/content/check.ts` prints `flag-open`), with the questi
 1. Look whether it is settled already: by the guide and its section 17, the PRD, the rank of the sources, or an earlier answer (`grep -rh 'answer:' content/`). An earlier answer binds: the same question gets the same answer on every page.
 2. Otherwise take the recommended option of whoever raised it. If there is none, or if two agents recommend different things, choose the option that claims less and stays closer to the cited passage.
 3. Write it into the flag: `status: resolved`, `answer: "<what was decided> (standing rule of the owner, 2026-12-24)"`. The answer says what was decided and why in half a sentence. It never says that the owner decided this point.
-4. If the answer changes a sentence, a citation or a quote: `draft` (revision), then `pre-check` for the changed statements. In Polish: the change, and a look at the sentences around it.
+4. If the answer changes a sentence, a citation or a quote: `draft` (revision), then `pre-check` for the changed statements. If it changes a Polish text: make the change, then `language-check` for the changed sentences and those around them. Never leave a changed text to your own eye alone.
+5. An open flag holds back the stamp. When all flags of a file are answered, the checker that left it unstamped, or another fresh one, looks at the answers and the changes and stamps the file. You never run `stamp.ts` yourself.
 
 **The rule settles choices, not facts.** A statement that its passage does not carry is mended or taken out; no answer makes it supported. An answer that settles a rule for later pages is named in the report and added to the guide.
 
@@ -50,7 +51,7 @@ node tools/content/review-sheet.ts <pantheon>/<god> glossary:<id> --lang en
 
 What is approved stands on a sheet. Never let an entry pass with a page whose sheet does not show it.
 
-Read the sheet once from top to bottom, as a reader who doubts every sentence, above all "Needs attention". Every line there is either in order as it stands, or work for the Drafter or the Checker. The section "Approval" lists what an approval by the checks still lacks. Sheets are generated: a mistake is corrected in the content file.
+Read the sheet once from top to bottom, as a reader who doubts every sentence, above all "Needs attention". Every line there is either in order as it stands, or work for the Drafter or the Checker. The top of the sheet says whether the check of this very text is recorded; the section "Approval" says it for every file, and lists what an approval by the checks still lacks. Sheets are generated: a mistake is corrected in the content file.
 
 Write the sheets again after every change, answers included. `node tools/content/review-sheet.ts <pantheon>/<god> --lang en --check` says whether the sheet on disk is up to date.
 
@@ -60,4 +61,4 @@ Commit the content files and the sheets by path, then go on with `record-approva
 
 ## Boundaries
 
-This step writes the answers into the flags, and files under `review/`. No text, no citation, no verdict, no `approvals`. The sheets are never published as an artifact or anywhere outside the repository.
+This step writes the answers into the flags, and files under `review/`. No text, no citation, no verdict, no stamp, no `approvals`. The sheets are never published as an artifact or anywhere outside the repository.

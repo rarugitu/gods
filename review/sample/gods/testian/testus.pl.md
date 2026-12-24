@@ -10,6 +10,7 @@ This sheet is the record of the language check of the **Polish** text. That chec
 - **File:** `testian/testus`, [`content/gods/testian/testus.yaml`](../../../../tests/unit/fixtures/content/sample/content/gods/testian/testus.yaml)
 - **English text, which must be approved first:** ✅ approved by the owner on 2026-12-23
 - **State:** English: approved by the owner on 2026-12-23 · Polish: approved by the owner on 2026-12-23
+- **Language check of this very text:** ⚠️ no checker has stamped this text
 - **Sentences:** 10 · **texts without a Polish form:** 0
 - **Notes of the language check:** 0 open · 0 answered
 - **Quotes shown on the Polish page:** 3
@@ -187,19 +188,19 @@ The same in every language: mons fictus (`la`, Latin).
 
 ## <a id="approval"></a>Approval
 
-**The owner does not review each page.** By the owner's decision of 2026-12-24 a text or an image counts as approved once a separate checker has found every statement supported and all checks pass. An approval says who gave it: `by: checks` or `by: owner`. This sheet records nothing. It is the readable record of what was checked.
+**The owner does not review each page.** By the owner's decision of 2026-12-24 a text or an image counts as approved once a separate checker has read it as it is, has found every statement supported and has stamped it, and all checks pass. An approval says who gave it: `by: checks` or `by: owner`. This sheet records nothing. It is the readable record of what was checked.
 
 The conditions are checked, and the approval is recorded, by `node tools/content/approve.ts --root tests/unit/fixtures/content/sample testian/testus pl`, for each file on its own. The tool refuses while one condition does not hold, and it never writes an approval in the owner's name.
 
 An approval stores the fingerprint below. A fingerprint is computed from what a reader of the Polish page sees: the names, the sentences, the citations and the quotes the page shows, as they stand on this sheet. So the approval belongs to this text and to no other: if a word of it changes afterwards, the fingerprint no longer matches, the approval counts as stale and the build fails until the change is checked and approved again.
 
-This review covers language and name forms only, so this fingerprint does not cover the evidence: the volume and the scan pages of a citation, and the stored passages that the Polish page does not print. Those belong to the approval of the English text, which is given claim by claim against the passages and goes stale when one of them changes; the Polish approval then waits until the English text is approved again.
+This review covers language and name forms only, so this fingerprint does not cover the evidence: the volume and the scan pages of a citation, and the stored passages that the Polish page does not print. Those belong to the approval of the English text, which is given claim by claim against the passages and goes stale when one of them changes; the Polish approval then waits until the English text is approved again. The stamp of the language check also names the English text the translation was compared with: when a word of that text changes, the Polish text is checked again.
 
-| File | Language | Fingerprint an approval would record | Now |
-|---|---|---|---|
-| `testian/testus` | `pl` | `sha256:d63437273007549f3199c38cf6fd5df6aef24e94789f38911b57ad0da865f987` | approved by the owner on 2026-12-23 |
-| `glossary:mock-mountain` | `pl` | `sha256:78276b67e8fa38d940fa9badd660bebefac0690e86205e925ece7069fa70301f`<br>recorded with `with: testian/testus` | approved by the checks on 2026-12-23 |
-| `image:testus-statue` | `pl` | `sha256:71adf811eb54bc70a9f1d7339c744870bab1870522b7648f8fb29cd9cff5ad84` | approved by the owner on 2026-12-23 |
+| File | Language | Fingerprint an approval would record | Now | Check of this very text |
+|---|---|---|---|---|
+| `testian/testus` | `pl` | `sha256:d63437273007549f3199c38cf6fd5df6aef24e94789f38911b57ad0da865f987` | approved by the owner on 2026-12-23 | ⚠️ no checker has stamped this text |
+| `glossary:mock-mountain` | `pl` | `sha256:78276b67e8fa38d940fa9badd660bebefac0690e86205e925ece7069fa70301f`<br>recorded with `with: testian/testus` | approved by the checks on 2026-12-23 | ✅ a checker read this very text on 2026-12-23 |
+| `image:testus-statue` | `pl` | `sha256:71adf811eb54bc70a9f1d7339c744870bab1870522b7648f8fb29cd9cff5ad84` | approved by the owner on 2026-12-23 | ⚠️ no checker has stamped this text |
 
 To verify a fingerprint: `node tools/content/validate.ts --root tests/unit/fixtures/content/sample --fingerprint testian/testus pl` prints it from the content file.
 

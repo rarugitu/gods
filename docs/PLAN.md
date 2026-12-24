@@ -211,15 +211,15 @@ Each batch runs the chain of section 7 for its pages. Glossary entries are draft
 |---|---|---|---|---|
 | 1 Harvest | Harvester | Source library, name map | Evidence file: every passage about the god, with source, passage address and scan page | Every passage is found in the library |
 | 2 Draft | Drafter | Evidence file, content guide | The page in English; each sentence tied to its passages | Format check; citations resolve; quotes match the book |
-| 3 Pre-check | Checker, a fresh agent that sees only claims and passages | The draft | A verdict per claim (supported, partly, not supported) and flags for rule breaks | No "not supported" claim is left; "partly" claims are fixed until they are supported, or left out |
-| 4 Approval | The session, with `tools/content/approve.ts` | The verdicts, the flags, the checks | The approval `by: checks`; the review sheet as the record of what was checked | Every statement supported, no open flag, all checks pass; otherwise steps 2 and 3 are repeated |
+| 3 Pre-check | Checker, a fresh agent that sees only claims and passages | The draft | A verdict per claim (supported, partly, not supported), flags for rule breaks and, last, the stamp on the whole text | No "not supported" claim is left; "partly" claims are fixed until they are supported, or left out |
+| 4 Approval | The session, with `tools/content/approve.ts` | The verdicts, the flags, the checks | The approval `by: checks`; the review sheet as the record of what was checked | Every statement supported, the stamp on this very text, no open flag, all checks pass; otherwise steps 2 and 3 are repeated |
 | 5 Polish | Translator | Approved English, name list, Polish printings | Polish text sentence by sentence; Polish quotes | Every English sentence has its Polish one |
-| 6 Language check | A fresh agent | Both texts | Notes on changed meaning, name forms, style | No open note: questions are settled by the recommended option |
-| 7 Approval | The session, with `tools/content/approve.ts` | Both texts, the flags, the checks | The approval `by: checks`; the sheet with both languages side by side | The English approval is valid, every text exists, no open flag, all checks pass |
+| 6 Language check | A fresh agent | Both texts | Notes on changed meaning, name forms, style; last, the stamp on the whole text | No open note: questions are settled by the recommended option |
+| 7 Approval | The session, with `tools/content/approve.ts` | Both texts, the flags, the checks | The approval `by: checks`; the sheet with both languages side by side | The English approval is valid, every text exists, the stamp on this very text and on the English it was compared with, no open flag, all checks pass |
 | 8 Image | Image scout | Open museum and library collections | Candidates with full records; the session takes the best that passes | Record complete; image rules checked by looking at the image |
 | 9 Ready | Script | The approvals | The page counts as ready for the release | Each approval matches the text exactly |
 
-- **Approval record.** An approval stores who gave it (`by: checks` or `by: owner`), the date and a fingerprint of the approved text. One by the checks counts only while its conditions hold. For the English page the fingerprint also covers the evidence of each citation: the volume, the scan pages and the stored passages. If any of these changes later, the fingerprint no longer matches and the build fails until the change is checked and approved again. Approved text cannot change unnoticed.
+- **Approval record.** An approval stores who gave it (`by: checks` or `by: owner`), the date and a fingerprint of the approved text. One by the checks counts only while its conditions hold, the stamp of a checker on this very text among them. For the English page the fingerprint also covers the evidence of each citation: the volume, the scan pages and the stored passages. If any of these changes later, the fingerprint no longer matches and the build fails until the change is checked and approved again. Approved text cannot change unnoticed.
 - **Published quotes.** Recognised text of scans has errors. A quote that appears on a page is proofread against the page image, and the image wins.
 - **Doubtful claims.** The session settles flagged claims by the recommended option and writes it into the flag: `answer: "… (standing rule of the owner, 2026-12-24)"`. No question of content goes to the owner.
 - **Missing image.** If no public-domain image is found, the PRD allows an AI image. The tool for that is chosen when the first case appears. The checks cannot approve such an image: its record has no origin to rely on, so the owner decides.
@@ -239,6 +239,7 @@ Added by this plan:
 - Every sentence about mythology has at least one citation.
 - Where versions differ, the main version cites the highest-ranked source.
 - Every approval matches the current text, and every approval by the checks still meets its conditions.
+- Once the release switch is on, `npm run check` holds the content to the rules of the release.
 - Before the release the public build holds the "coming soon" page alone; after it, approved pages only.
 - Built pages request nothing from other servers.
 - The Sources page agrees with `SOURCES.md`.

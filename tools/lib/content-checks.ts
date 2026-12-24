@@ -497,6 +497,53 @@ export function checkCitables(
   }
 }
 
+/** The stamps of the checkers: known language, real date, whole text, `of` where it belongs. */
+export function checkStamps(
+  context: FileContext,
+  complete: readonly string[],
+): void {
+  const { add, doc, lookup, model } = context;
+  for (const [code, stamp] of Object.entries(doc.checked ?? {})) {
+    const path = ["checked", code];
+    if (!lookup.languageCodes.includes(code)) {
+      add(
+        "language",
+        path,
+        `unknown language "${code}" (${DATA_FILES.languages} has: ${listOf(lookup.languageCodes)})`,
+      );
+      continue;
+    }
+    if (!isRealDate(stamp.date)) {
+      add(
+        "shape",
+        [...path, "date"],
+        `"${stamp.date}" is not a date of the calendar`,
+      );
+    }
+    if (!complete.includes(code)) {
+      add(
+        "approval",
+        path,
+        `checked in "${code}", but the file does not hold every text in "${code}"`,
+      );
+    }
+    if (code === model.defaultLanguage && stamp.of !== undefined) {
+      add(
+        "shape",
+        [...path, "of"],
+        `"of" belongs to a translation: it names the "${code}" text a translation was compared with`,
+      );
+    }
+    if (code !== model.defaultLanguage && stamp.of === undefined) {
+      add(
+        "shape",
+        path,
+        `missing "of": the fingerprint of the "${model.defaultLanguage}" text the translation was compared with, as tools/content/stamp.ts writes it`,
+      );
+    }
+  }
+}
+
 export function checkApprovals(
   context: FileContext,
   complete: readonly string[],

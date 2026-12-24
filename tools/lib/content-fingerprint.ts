@@ -174,13 +174,18 @@ export function coversEvidence(doc: ContentDoc, lang: string): boolean {
  * Everything a fingerprint of one file in `lang` covers, as a plain value:
  * what a reader of `lang` sees of the file and, in the default language of
  * the site, the evidence of every citation (`evidenceOf`). Left out: the
- * texts of other languages, verdicts, flags, approvals, the reason a claim
+ * texts of other languages, verdicts, flags, stamps, approvals, the reason a claim
  * is exempt and quotes that pages in `lang` do not show; in every language
  * but the default one, also the place of a passage in the library (volume
- * and scan pages) and the stored words of the quotes.
+ * and scan pages) and the stored words of the quotes. With `evidence` false
+ * the evidence is left out in the default language too (`textFingerprint`).
  */
-export function visibleContent(doc: ContentDoc, lang: string): Json {
-  const cover: Coverage = { lang, evidence: coversEvidence(doc, lang) };
+export function visibleContent(
+  doc: ContentDoc,
+  lang: string,
+  evidence: boolean = coversEvidence(doc, lang),
+): Json {
+  const cover: Coverage = { lang, evidence };
   const head = {
     fingerprint: FINGERPRINT_VERSION,
     fileType: doc.fileType,
@@ -290,6 +295,16 @@ export function visibleContent(doc: ContentDoc, lang: string): Json {
  */
 export function fingerprint(doc: ContentDoc, lang: string): string {
   return `${FINGERPRINT_PREFIX}${sha256Hex(canonicalJson(visibleContent(doc, lang)))}`;
+}
+
+/**
+ * The fingerprint of what a reader of `lang` sees of a file, without the
+ * evidence in any language. A stamp on a translation stores that of the text
+ * it was compared with (`of`): a sentence that changes there sends the
+ * translation back to be checked, a corrected scan page does not.
+ */
+export function textFingerprint(doc: ContentDoc, lang: string): string {
+  return `${FINGERPRINT_PREFIX}${sha256Hex(canonicalJson(visibleContent(doc, lang, false)))}`;
 }
 
 // ---------------------------------------------------------------------------

@@ -1,20 +1,24 @@
 // Approvals (docs/CONTENT-FORMAT.md, section 10): whether the approval that a
-// file carries in a language counts.
+// file carries in a language counts, and whether a checker has stamped the
+// text as it is.
 //
 // An approval says who gave it (`by`). One by the owner counts while its
 // fingerprint matches. One by the checks counts only while its conditions
-// hold as well (`unmetConditions`): it stands for nothing but them, so it
+// hold as well (`approvalConditions`): it stands for nothing but them, so it
 // falls with them. It never means that the owner read the text.
 //
-// Everything here is answered from one file alone. What an approval by the
-// checks asks of the model too (the page template) is in content-model.ts
-// (`approvalConditions`).
+// There is one question, `approvalState`, and it is always asked with the
+// model: the site, the content check and the tools cannot then judge an
+// approval by different conditions.
 
 import {
   checkFingerprint,
   coversEvidence,
   fingerprint,
+  textFingerprint,
 } from "./content-fingerprint.ts";
+import { templateStatus } from "./content-model.ts";
+import type { ContentModel } from "./content-model.ts";
 import type {
   Approver,
   ContentDoc,
@@ -28,24 +32,59 @@ import { citables, citeLists, textSites } from "./content-walk.ts";
  * since. `stale`: recorded, but it has changed: the text or, in the default
  * language of the site, the evidence of a citation (`approvalSubject`).
  * `unmet`: recorded by the checks for the text as it is, but one of the
- * conditions of such an approval does not hold (`unmetConditions`). Only
+ * conditions of such an approval does not hold (`approvalConditions`). Only
  * `approved` counts.
  */
 export type ApprovalState = "approved" | "stale" | "unmet" | "none";
 
-export function approvalState(doc: ContentDoc, lang: string): ApprovalState {
+export function approvalState(
+  model: ContentModel,
+  doc: ContentDoc,
+  lang: string,
+): ApprovalState {
   const approval = doc.approvals?.[lang];
   if (approval === undefined) return "none";
   if (approval.fingerprint !== fingerprint(doc, lang)) return "stale";
-  if (approval.by === "checks" && unmetConditions(doc, lang).length > 0) {
+  if (
+    approval.by === "checks" &&
+    approvalConditions(model, doc, lang).length > 0
+  ) {
     return "unmet";
   }
   return "approved";
 }
 
 /** True when an approval is recorded for this language and counts. */
-export function isApproved(doc: ContentDoc, lang: string): boolean {
-  return approvalState(doc, lang) === "approved";
+export function isApproved(
+  model: ContentModel,
+  doc: ContentDoc,
+  lang: string,
+): boolean {
+  return approvalState(model, doc, lang) === "approved";
+}
+
+/**
+ * True when a file may appear on the public site in a language: it is
+ * approved, and so is the image a god or group page shows.
+ */
+export function isPublishable(
+  model: ContentModel,
+  doc: ContentDoc,
+  lang: string,
+): boolean {
+  if (!isApproved(model, doc, lang)) return false;
+  if (doc.fileType === "god-page" && doc.image !== undefined) {
+    const image = model.images.get(doc.image);
+    if (image === undefined || !isApproved(model, image, lang)) return false;
+  }
+  return true;
+}
+
+/** The `isVisible` of the public build: only what is approved may be linked to. */
+export function publicVisibility(
+  model: ContentModel,
+): (doc: ContentDoc, lang: string) => boolean {
+  return (doc, lang) => isPublishable(model, doc, lang);
 }
 
 /** Who gave an approval, in words: "by the owner", "by the checks". */
@@ -164,29 +203,90 @@ function imageFaults(image: LoadedImage): string[] {
   return faults;
 }
 
+/** The texts a file lacks in a language. */
+function textFaults(doc: ContentDoc, lang: string): string[] {
+  const gaps = textSites(doc).filter(
+    (site) => typeof site.value !== "string" && site.value[lang] === undefined,
+  ).length;
+  return gaps === 0
+    ? []
+    : [`${gaps} text${gaps === 1 ? "" : "s"} missing in "${lang}"`];
+}
+
+/**
+ * What the stamp of a checker says of the text as it is now. `current`: a
+ * checker has read this very text and, for a translation, compared it with
+ * the text in the default language as it is. `stale`: the text has changed
+ * since. `outdated`: the translation has not, but the text it was compared
+ * with has.
+ */
+export type StampState = "current" | "stale" | "outdated" | "none";
+
+export function stampState(doc: ContentDoc, lang: string): StampState {
+  const stamp = doc.checked?.[lang];
+  if (stamp === undefined) return "none";
+  if (stamp.fingerprint !== fingerprint(doc, lang)) return "stale";
+  if (
+    lang !== doc.defaultLanguage &&
+    stamp.of !== textFingerprint(doc, doc.defaultLanguage)
+  ) {
+    return "outdated";
+  }
+  return "current";
+}
+
+/** The state of a stamp in words, without the file: for messages and sheets. */
+export function stampWords(doc: ContentDoc, lang: string): string {
+  const date = doc.checked?.[lang]?.date ?? "";
+  switch (stampState(doc, lang)) {
+    case "current":
+      return `a checker read this very text on ${date}`;
+    case "stale":
+      return `the text has changed since a checker read it on ${date}`;
+    case "outdated":
+      return `the "${doc.defaultLanguage}" text has changed since a checker compared the "${lang}" text with it on ${date}`;
+    case "none":
+      return "no checker has stamped this text";
+  }
+}
+
+/**
+ * What keeps a checker from stamping a file in a language: a text is
+ * missing, a flag is open or, in the default language, a statement has no
+ * current verdict "supported".
+ */
+export function stampConditions(doc: ContentDoc, lang: string): string[] {
+  return [
+    ...textFaults(doc, lang),
+    ...(lang === doc.defaultLanguage ? verdictFaults(doc) : []),
+    ...flagFaults(doc, lang),
+  ];
+}
+
 /**
  * The conditions of an approval by the checks that a file does not meet in a
  * language, in words; empty when they all hold.
  *
  * - The file holds every text of the language.
  * - No flag is open about the language or about a statement itself.
- * - An image: the record is complete.
  * - In the default language: every statement has a current verdict
  *   "supported".
+ * - The stamp of a checker is on the text as it is; on a translation, also
+ *   on the text in the default language as it is.
  * - In any other language: the text in the default language is approved.
+ * - An image: the record is complete.
+ * - A god or group page: every part of the page template is filled or marked
+ *   as not known.
  */
-export function unmetConditions(doc: ContentDoc, lang: string): string[] {
-  const faults: string[] = [];
-  const gaps = textSites(doc).filter(
-    (site) => typeof site.value !== "string" && site.value[lang] === undefined,
-  ).length;
-  if (gaps > 0) {
-    faults.push(`${gaps} text${gaps === 1 ? "" : "s"} missing in "${lang}"`);
-  }
-  if (lang === doc.defaultLanguage) {
-    faults.push(...verdictFaults(doc));
-  } else {
-    const state = approvalState(doc, doc.defaultLanguage);
+export function approvalConditions(
+  model: ContentModel,
+  doc: ContentDoc,
+  lang: string,
+): string[] {
+  const faults = stampConditions(doc, lang);
+  if (stampState(doc, lang) !== "current") faults.push(stampWords(doc, lang));
+  if (lang !== doc.defaultLanguage) {
+    const state = approvalState(model, doc, doc.defaultLanguage);
     if (state !== "approved") {
       faults.push(
         state === "none"
@@ -195,7 +295,14 @@ export function unmetConditions(doc: ContentDoc, lang: string): string[] {
       );
     }
   }
-  faults.push(...flagFaults(doc, lang));
   if (doc.fileType === "image") faults.push(...imageFaults(doc));
+  if (doc.fileType === "god-page") {
+    const missing = templateStatus(model, doc)
+      .filter((part) => part.state === "missing")
+      .map((part) => part.field);
+    if (missing.length > 0) {
+      faults.push(`parts of the page template missing: ${missing.join(", ")}`);
+    }
+  }
   return faults;
 }

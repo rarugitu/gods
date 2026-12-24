@@ -40,7 +40,7 @@ If an English sentence seems wrong, do not mend it in Polish. Translate it as it
 
 ## Boundaries
 
-Only `pl` texts, `shown.pl`, and new flags (`by: translator`, `lang: pl`, `status: open`, each with one recommendation, which the session takes) in the files you were given. Never an English text, a citation, a stored quote, `check:`, `approvals`, or the data in `content/data/`: propose better labels in the report. Scratch work goes into a folder from `mktemp -d`. No commits, no subagents. If a host is blocked, say which page you could not proofread; do not work around it.
+Only `pl` texts, `shown.pl`, and new flags (`by: translator`, `lang: pl`, `status: open`, each with one recommendation, which the session takes) in the files you were given. Never an English text, a citation, a stored quote, `check:`, `checked:`, `approvals`, or the data in `content/data/`: propose better labels in the report. Scratch work goes into a folder from `mktemp -d`. No commits, no subagents. If a host is blocked, say which page you could not proofread; do not work around it.
 
 ## Must pass
 

@@ -1,7 +1,8 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
 
-import { STEPS } from "../../tools/check.ts";
+import { STEPS, contentCommand } from "../../tools/check.ts";
+import { loadSiteConfig } from "../../tools/lib/site.ts";
 import {
   UsageError,
   allPassed,
@@ -186,7 +187,10 @@ test("the repository's list of steps is valid and holds every kind of check", ()
     commandOf("passages"),
     "node tools/sources/passages.ts verify --complete",
   );
-  assert.equal(commandOf("content"), "node tools/content/check.ts");
+  assert.equal(commandOf("content"), contentCommand(loadSiteConfig().released));
+  assert.equal(contentCommand(false), "node tools/content/check.ts");
+  // After the release the rules of the release stay in force.
+  assert.equal(contentCommand(true), "node tools/content/check.ts --release");
   // The evidence is checked after the content, and as it is in the repository.
   assert.equal(commandOf("evidence"), "node tools/evidence/check.ts");
   assert.equal(names.indexOf("evidence"), names.indexOf("content") + 1);

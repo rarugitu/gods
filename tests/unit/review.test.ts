@@ -939,6 +939,31 @@ test("the claim sheet says that its approval covers the passages, the language s
   assert.doesNotMatch(language, /from the evidence each/u);
 });
 
+test("a sheet says whether the check of this very text is recorded", () => {
+  const entry = "glossary:mock-mountain";
+  assert.match(
+    sheetOf(SAMPLE, entry, "pl"),
+    /^- \*\*Language check of this very text:\*\* ✅ a checker read this very text on 2026-12-23$/mu,
+  );
+  assert.match(
+    sheetOf(SAMPLE, entry, "en"),
+    /^- \*\*Check of this very text:\*\* ⚠️ no checker has stamped this text$/mu,
+  );
+  // On the sheet of the page, for every file it carries.
+  assert.match(
+    section(sheetOf(SAMPLE, "testian/testus", "pl"), "approval"),
+    /\| `glossary:mock-mountain` \| `pl` \| .* \| ✅ a checker read this very text on 2026-12-23 \|/u,
+  );
+  const root = copyOfSample();
+  edit(root, "content/glossary/mock-mountain.yaml", (text) =>
+    text.replace("pl: Góra Atrap\n", "pl: Szczyt Atrap\n"),
+  );
+  assert.match(
+    sheetOf(root, entry, "pl"),
+    /^- \*\*Language check of this very text:\*\* ⚠️ the text has changed since a checker read it on 2026-12-23$/mu,
+  );
+});
+
 test("a passage swapped under an approved claim shows on both sheets as a stale approval", () => {
   const root = copyOfSample();
   edit(root, TESTUS, (text) =>

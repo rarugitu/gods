@@ -9,6 +9,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 - **File:** `page:not-found`, [`content/pages/not-found.yaml`](../../../tests/unit/fixtures/content/sample/content/pages/not-found.yaml) · plain page · about the site itself
 - **State:** English: draft, not approved · Polish: written, not approved
+- **Check of this very text:** ⚠️ no checker has stamped this text
 - **Statements:** 1 (1 sentence)
 - **Flags:** 0 open · 0 answered
 - **Also:** 0 exempt sentences · 0 resting only on our own translation · 0 with a citation that quotes no passage
@@ -40,19 +41,19 @@ No citation is needed: the page is about the site itself.
 
 ## <a id="approval"></a>Approval
 
-**The owner does not review each page.** By the owner's decision of 2026-12-24 a text or an image counts as approved once a separate checker has found every statement supported and all checks pass. An approval says who gave it: `by: checks` or `by: owner`. This sheet records nothing. It is the readable record of what was checked.
+**The owner does not review each page.** By the owner's decision of 2026-12-24 a text or an image counts as approved once a separate checker has read it as it is, has found every statement supported and has stamped it, and all checks pass. An approval says who gave it: `by: checks` or `by: owner`. This sheet records nothing. It is the readable record of what was checked.
 
 The conditions are checked, and the approval is recorded, by `node tools/content/approve.ts --root tests/unit/fixtures/content/sample page:not-found en`, for each file on its own. The tool refuses while one condition does not hold, and it never writes an approval in the owner's name.
 
 An approval stores the fingerprint below. A fingerprint is computed from what a reader of the English page sees: the names, the sentences, the citations and the quotes the page shows, as they stand on this sheet. So the approval belongs to this text and to no other: if a word of it changes afterwards, the fingerprint no longer matches, the approval counts as stale and the build fails until the change is checked and approved again.
 
-| File | Language | Fingerprint an approval would record | Now |
-|---|---|---|---|
-| `page:not-found` | `en` | `sha256:f5176c3896a90462d9767452fce080baf52b6a26f010eeb5a52f94977d5b2fb3` | draft, not approved |
+| File | Language | Fingerprint an approval would record | Now | Check of this very text |
+|---|---|---|---|---|
+| `page:not-found` | `en` | `sha256:f5176c3896a90462d9767452fce080baf52b6a26f010eeb5a52f94977d5b2fb3` | draft, not approved | ⚠️ no checker has stamped this text |
 
 What an approval by the checks still lacks:
 
-- `page:not-found`: no verdict on n1
+- `page:not-found`: no verdict on n1; no checker has stamped this text
 
 To verify a fingerprint: `node tools/content/validate.ts --root tests/unit/fixtures/content/sample --fingerprint page:not-found en` prints it from the content file.
 

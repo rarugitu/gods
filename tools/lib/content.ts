@@ -17,6 +17,7 @@ import { join } from "node:path";
 
 import {
   checkApprovals,
+  checkStamps,
   checkCitables,
   checkFileName,
   checkGlossaryEntry,
@@ -256,7 +257,7 @@ export function loadContent(options: string | LoadOptions = {}): ContentModel {
   const imagesDir = `${contentDir}/${IMAGES_DIR}`;
   const imageFilesUsed = new Set<string>();
   for (const { nameId, file } of yamlFilesOf(root, imagesDir, problems, true)) {
-    const source = readYaml(root, file, problems);
+    const source = readYaml(root, file, problems, given.texts?.get(file));
     const parsed = checkShape(
       ImageRecordSchema,
       source,
@@ -302,7 +303,7 @@ export function loadContent(options: string | LoadOptions = {}): ContentModel {
     problems,
     false,
   )) {
-    const source = readYaml(root, file, problems);
+    const source = readYaml(root, file, problems, given.texts?.get(file));
     const parsed = checkShape(
       GlossaryEntrySchema,
       source,
@@ -348,7 +349,7 @@ export function loadContent(options: string | LoadOptions = {}): ContentModel {
       continue;
     }
     for (const { nameId, file } of yamlFilesOf(root, folder, problems, false)) {
-      const source = readYaml(root, file, problems);
+      const source = readYaml(root, file, problems, given.texts?.get(file));
       const parsed = checkShape(GodPageSchema, source, adder(source, problems));
       const key = `${entry.name}/${nameId}`;
       if (parsed === undefined) {
@@ -374,7 +375,7 @@ export function loadContent(options: string | LoadOptions = {}): ContentModel {
     problems,
     false,
   )) {
-    const source = readYaml(root, file, problems);
+    const source = readYaml(root, file, problems, given.texts?.get(file));
     const parsed = checkShape(PlainPageSchema, source, adder(source, problems));
     if (parsed === undefined) {
       model.unreadable.push(`page:${nameId}`);
@@ -411,6 +412,7 @@ export function loadContent(options: string | LoadOptions = {}): ContentModel {
     model.docLanguages.set(pending.doc.key, complete);
     checkCitables(context, citationsNeeded);
     own(context);
+    checkStamps(context, complete);
     checkApprovals(context, complete);
   };
   for (const pending of images) {

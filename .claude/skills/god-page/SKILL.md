@@ -13,24 +13,30 @@ description: The whole content chain for one god, from the harvest to a page app
 
 ## The chain
 
-| #   | Step, with its file in `.claude/skills/`         | Who                                                                | State afterwards                                       |
-| --- | ------------------------------------------------ | ------------------------------------------------------------------ | ------------------------------------------------------ |
-| 1   | `harvest`                                        | one agent for each group of sources; the session joins the labels  | `evidence/<key>/` complete, `index.md` up to date      |
-| 2   | `draft`                                          | one agent, the Drafter                                             | the English page and entries, no verdicts              |
-| 3   | `pre-check`                                      | a fresh agent, the Checker                                         | a verdict on every statement                           |
-| 2a  | `draft`, revision                                | the same Drafter, if it can still be reached                       | the named statements changed, their verdicts stale     |
-| 3a  | `pre-check`, re-check                            | the same Checker or a fresh one, never the Drafter                 | no missing and no stale verdict                        |
-| 8   | `find-image`                                     | one agent, the Image scout; the session takes the best that passes | `image:` set, record complete in both languages        |
-| 4   | `review-sheet` `en`                              | the session                                                        | every flag answered, the sheet written                 |
-| –   | `record-approval` `en`                           | the session, with `tools/content/approve.ts`                       | English approved by the checks: page, entries, image   |
-| 5   | `translate`                                      | one agent, the Translator                                          | Polish complete, English fingerprints unchanged        |
-| 6   | `language-check`                                 | a fresh agent                                                      | Polish corrected, doubts flagged with a recommendation |
-| 7   | `review-sheet` `pl`, then `record-approval` `pl` | the session, with `tools/content/approve.ts`                       | Polish approved by the checks                          |
-| 9   | ready                                            | the session                                                        | below                                                  |
+| #   | Step, with its file in `.claude/skills/`            | Who                                                                | State afterwards                                                                                         |
+| --- | --------------------------------------------------- | ------------------------------------------------------------------ | -------------------------------------------------------------------------------------------------------- |
+| 1   | `harvest`                                           | one agent for each group of sources; the session joins the labels  | `evidence/<key>/` complete, `index.md` up to date                                                        |
+| 2   | `draft`                                             | one agent, the Drafter                                             | the English page and entries, no verdicts                                                                |
+| 3   | `pre-check`                                         | a fresh agent, the Checker                                         | a verdict on every statement, the findings on the rest                                                   |
+| 2a  | `draft`, revision                                   | the same Drafter, if it can still be reached                       | the named statements changed, their verdicts stale                                                       |
+| 3a  | `pre-check`, re-check                               | the same Checker or a fresh one, never the Drafter                 | no missing and no stale verdict                                                                          |
+| 8   | `find-image`                                        | one agent, the Image scout; the session takes the best that passes | `image:` set, record complete in both languages                                                          |
+| 8a  | `pre-check` `image:<id>`                            | a fresh agent, never the Image scout                               | the record compared with the holder's page, the alt text with the picture; the record stamped in English |
+| 4   | `review-sheet` `en`                                 | the session                                                        | every flag answered, the sheet written                                                                   |
+| 4a  | `pre-check`, the last look                          | the Checker, or another fresh one                                  | the answers and the last changes read; page and entries stamped in English                               |
+| –   | `record-approval` `en`                              | the session, with `tools/content/approve.ts`                       | English approved by the checks: page, entries, image                                                     |
+| 5   | `translate`                                         | one agent, the Translator                                          | Polish complete, English fingerprints unchanged                                                          |
+| 6   | `language-check`, with the entries and `image:<id>` | a fresh agent                                                      | Polish corrected, doubts flagged with a recommendation; without an open flag stamped in Polish           |
+| 7   | `review-sheet` `pl`                                 | the session                                                        | every flag answered, the sheet written                                                                   |
+| 7a  | `language-check`, the last look                     | the same agent or another fresh one                                | if step 6 or 7 left anything open: the answers and changes read, the files stamped in Polish             |
+| –   | `record-approval` `pl`                              | the session, with `tools/content/approve.ts`                       | Polish approved by the checks: page, entries, image                                                      |
+| 9   | ready                                               | the session                                                        | below                                                                                                    |
 
-The numbers are those of the plan. **The image comes before the English approval**, although the plan counts it as step 8: the page's fingerprint covers the image, and one that is added later costs both approvals.
+The numbers are those of the plan. **The image comes before the English approval**, although the plan counts it as step 8: the page's fingerprint covers the image, and one that is added later costs both stamps and both approvals. If no flag is open after step 3a and the image is set, the Checker stamps there, and 4a falls away.
 
-**Who checks.** An approval by the checks is worth as much as the agent that gave the verdicts, and no person reads the page after that agent. So the Checker is a fresh agent, started for this and told nothing but its arguments; never the Drafter, never an agent that revised one of the sentences, never the session itself. The same holds for the language check: a fresh agent, never the Translator. No script can see this. The session vouches for it when it records the approval.
+**A plain page** (`page:<id>`: home, About, privacy, an introduction) goes the same way: draft, `pre-check` with `page:<id>`, `translate`, `language-check` with `page:<id>`, each with its stamp, and `record-approval` for each language.
+
+**Who checks.** An approval by the checks is worth as much as the agent that gave the verdicts, and no person reads the page after that agent. So the Checker is a fresh agent, started for this and told nothing but its arguments; never the Drafter, never an agent that revised one of the sentences, never the session itself. The same holds for the language check: a fresh agent, never the Translator. Each ends with the stamp of the checker on every file it has read (`node tools/content/stamp.ts`), which only the checker writes; any later change of a text sends the file back to that step. No script can see who ran it. The session vouches for it when it records the approval.
 
 Steps 2a and 3a repeat until every statement is `supported`. A `partly` is mended or taken out; a flag does not make it pass. The pilot took three revisions, each smaller than the one before, and a check after each. If the Drafter needs a passage that the evidence lacks, a Harvester supplements the file first.
 

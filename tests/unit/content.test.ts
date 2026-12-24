@@ -454,15 +454,18 @@ test("the approvals of the sample match their texts", () => {
     for (const lang of ["en", "pl"]) {
       const file = doc(sample, key);
       assert.equal(
-        approvalState(file, lang),
+        approvalState(sample, file, lang),
         "approved",
         `${key} ${lang}: the fixture should store ${fingerprint(file, lang)}`,
       );
-      assert.equal(isApproved(file, lang), true);
+      assert.equal(isApproved(sample, file, lang), true);
     }
   }
-  assert.equal(approvalState(god(sample, "testian/testia"), "en"), "none");
-  assert.equal(isApproved(god(sample, "testian/testia"), "pl"), false);
+  assert.equal(
+    approvalState(sample, god(sample, "testian/testia"), "en"),
+    "none",
+  );
+  assert.equal(isApproved(sample, god(sample, "testian/testia"), "pl"), false);
 });
 
 test("a change to an approved text makes the approval stale in that language only", () => {
@@ -478,9 +481,9 @@ test("a change to an approved text makes the approval stale in that language onl
   const model = loadContent(root);
   assert.deepEqual(lines(model), []);
   const testus = god(model, "testian/testus");
-  assert.equal(approvalState(testus, "en"), "stale");
-  assert.equal(isApproved(testus, "en"), false);
-  assert.equal(approvalState(testus, "pl"), "approved");
+  assert.equal(approvalState(model, testus, "en"), "stale");
+  assert.equal(isApproved(model, testus, "en"), false);
+  assert.equal(approvalState(model, testus, "pl"), "approved");
 });
 
 test("a page is publishable only when its image is approved too", () => {
@@ -500,7 +503,7 @@ test("a page is publishable only when its image is approved too", () => {
   const model = loadContent(root);
   assert.deepEqual(lines(model), []);
   const changed = god(model, "testian/testus");
-  assert.equal(isApproved(changed, "en"), true);
+  assert.equal(isApproved(model, changed, "en"), true);
   assert.equal(isPublishable(model, changed, "en"), false);
   assert.equal(isPublishable(model, changed, "pl"), true);
 });
@@ -513,8 +516,14 @@ test("a changed image file makes the approval of its record stale", () => {
   );
   const model = loadContent(root);
   assert.deepEqual(lines(model), []);
-  assert.equal(approvalState(doc(model, "image:testus-statue"), "en"), "stale");
-  assert.equal(approvalState(doc(model, "image:testus-statue"), "pl"), "stale");
+  assert.equal(
+    approvalState(model, doc(model, "image:testus-statue"), "en"),
+    "stale",
+  );
+  assert.equal(
+    approvalState(model, doc(model, "image:testus-statue"), "pl"),
+    "stale",
+  );
 });
 
 test("the fingerprint does not depend on the order of keys or the white space of the YAML", () => {
@@ -632,6 +641,7 @@ test("every value of a page changes the fingerprint, except those the format lea
       ]),
       /(^|\.)check\./, // verdicts
       /(^|\.)flags\./, // flags
+      /^checked\./, // the stamps of the checkers
       /^approvals\./, // approvals
       /\.exempt$/, // the reason a claim needs no citation
     ];
@@ -1045,7 +1055,7 @@ test("an unknown key is an error that names the keys allowed", () => {
   assert.equal(top.length, 1);
   assert.match(
     top[0] ?? "",
-    /^content\/gods\/testian\/testus\.yaml:6 colour: unknown key "colour"; the keys allowed here are: id, pantheon, type, name, original, otherNames, domains, symbols, relatives, summary, myths, variants, sections, notKnown, image, flags, approvals$/,
+    /^content\/gods\/testian\/testus\.yaml:6 colour: unknown key "colour"; the keys allowed here are: id, pantheon, type, name, original, otherNames, domains, symbols, relatives, summary, myths, variants, sections, notKnown, image, flags, checked, approvals$/,
   );
 
   const nested = broken(
@@ -2061,11 +2071,11 @@ test("a fourth pantheon and a third language are added with data files and conte
   const testus = god(model, "testian/testus");
   assert.deepEqual(missingLanguages(model, testus), ["de"]);
   assert.equal(
-    isApproved(testus, "en"),
+    isApproved(model, testus, "en"),
     true,
     "an approval survives a new language",
   );
-  assert.equal(isApproved(testus, "pl"), true);
+  assert.equal(isApproved(model, testus, "pl"), true);
 });
 
 test("the new language is checked like the others", () => {

@@ -4,13 +4,15 @@
 // verdicts against the text, flags, and image records.
 
 import {
+  approvalConditions,
   approvalState,
   approvalSubject,
   approverWords,
+  stampState,
+  stampWords,
 } from "./content-approvals.ts";
 import {
   allDocs,
-  approvalConditions,
   bestRank,
   checkState,
   docByKey,
@@ -347,7 +349,7 @@ export function approvalRules(input: RuleInput): Finding[] {
       doc.approvals ?? {};
     for (const [code, approval] of Object.entries(approvals)) {
       const path = ["approvals", code];
-      if (approvalState(doc, code) === "stale") {
+      if (approvalState(model, doc, code) === "stale") {
         add(
           "approval-stale",
           doc,
@@ -376,9 +378,9 @@ export function approvalRules(input: RuleInput): Finding[] {
       }
       if (
         code !== model.defaultLanguage &&
-        approvalState(doc, model.defaultLanguage) !== "approved"
+        approvalState(model, doc, model.defaultLanguage) !== "approved"
       ) {
-        const state = approvalState(doc, model.defaultLanguage);
+        const state = approvalState(model, doc, model.defaultLanguage);
         add(
           "approval-order",
           doc,
@@ -402,9 +404,29 @@ export function approvalRules(input: RuleInput): Finding[] {
         }
       }
     }
+    for (const [code, stamp] of Object.entries(doc.checked ?? {})) {
+      const path = ["checked", code];
+      const state = stampState(doc, code);
+      if (state === "stale" || state === "outdated") {
+        add(
+          "stamp-stale",
+          doc,
+          path,
+          `${stampWords(doc, code)}: a checker reads it again and stamps it anew (node tools/content/stamp.ts ${doc.key} ${code})`,
+        );
+      }
+      if (stamp.date > limit) {
+        add(
+          "approval-date",
+          doc,
+          [...path, "date"],
+          `the stamp of the checker in "${code}" is dated ${stamp.date}, which is after today (${input.today})`,
+        );
+      }
+    }
     const unapproved = model.languages
       .map((language) => language.code)
-      .filter((code) => approvalState(doc, code) === "none");
+      .filter((code) => approvalState(model, doc, code) === "none");
     if (unapproved.length > 0) {
       add(
         "approval-missing",
@@ -511,7 +533,7 @@ export function verdictRules(input: RuleInput): Finding[] {
           "verdict-partly",
           doc,
           path,
-          `the pre-check found "${citable.ref}" only partly supported${check.note === undefined ? "" : ` (${excerpt(check.note, 100)})`}: correct the statement, or say in a flag what is to be decided`,
+          `the pre-check found "${citable.ref}" only partly supported${check.note === undefined ? "" : ` (${excerpt(check.note, 100)})`}: correct the statement until it is supported, or take it out; no flag makes it pass`,
         );
       }
     }
@@ -651,14 +673,14 @@ export function imageRules(input: RuleInput): Finding[] {
     if (image === undefined) continue;
     for (const language of model.languages) {
       if (
-        approvalState(page, language.code) === "approved" &&
-        approvalState(image, language.code) !== "approved"
+        approvalState(model, page, language.code) === "approved" &&
+        approvalState(model, image, language.code) !== "approved"
       ) {
         add(
           "image-approval",
           page,
           ["image"],
-          `the page is approved in "${language.code}", but its image "${image.id}" is ${approvalState(image, language.code) === "stale" ? "changed since its approval" : "not approved"} in "${language.code}": the page cannot be published in "${language.code}" until the image is approved`,
+          `the page is approved in "${language.code}", but its image "${image.id}" is ${approvalState(model, image, language.code) === "stale" ? "changed since its approval" : "not approved"} in "${language.code}": the page cannot be published in "${language.code}" until the image is approved`,
         );
       }
     }
