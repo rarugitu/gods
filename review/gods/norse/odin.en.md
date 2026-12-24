@@ -5,14 +5,14 @@
 This sheet is the record of the check of the **English** text: every statement with the passages it rests on, a link to each scan page, and the checker's verdict. It records no approval: [how a text is approved](#approval).
 
 - **File:** `norse/odin`, [`content/gods/norse/odin.yaml`](../../../content/gods/norse/odin.yaml) · god page · Norse
-- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
+- **State:** English: approved by the checks on 2026-12-24 · Polish: ⚠️ **approval stale**: approved by the checks on 2026-12-24, but the text has changed since
 - **Check of this very text:** ✅ a checker read this very text on 2026-12-24
 - **Statements:** 86 (60 sentences, 4 domains, 5 symbols, 17 relatives)
 - **Checker's verdicts:** 86 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
 - **Flags:** 0 open · 11 answered
 - **Also:** 0 exempt sentences · 1 resting only on our own translation · 0 with a citation that quotes no passage
 - **Quoted passages:** 200; 198 found word for word on the cited scan page, ⚠️ **2 not**
-- **Fingerprint of the English text and its evidence:** `sha256:9b8cc1dfc8142ed67d54154ac0fa7f3373f6e8ff065c9095653f16d5e57f8b2a`
+- **Fingerprint of the English text and its evidence:** `sha256:54ea78ca1b4d3dd1342c02ba89778bef9a049d58263320e2a8e7eb5df1ef76b2`
 
 ## <a id="contents"></a>Contents
 
@@ -41,14 +41,14 @@ This sheet is the record of the check of the **English** text: every statement w
 | [`hall-6`](#st-hall-6)<br>Myth: The lord of Valhalla | Each day Hugin and Munin fly over the earth, and Odin says that he fears for them. | ❔ Quote: **Read from the page image**: the scan has no recognised text, so no script can find these words. To be proofread against the image.<br>⚠️ volume "edda-lelewel-1828" has no recognised text: it is read from the page images |
 | [`child-hod`](#st-child-hod)<br>Relatives | Children: Hod | Rests only on **our own translation** of the source |
 | [`world-6`](#st-world-6)<br>Myth: The making of the world | In the <em>Poetic Edda</em>, three gods find the man Ask and the woman Embla, who have neither soul nor sense. | **Flag, answered** (checker, 2026-12-24): First mention (guide, section 3): "Ask and Embla" are named without saying who they are. The reader learns that they are a man and a woman only two sentences later, in world-8. |
-| [`wisdom-5`](#st-wisdom-5)<br>Myth: The search for wisdom | With a shriek he takes up the <ins>runes</ins><sup>→ glossary:runes</sup> and falls back. | **Flag, answered** (checker, 2026-12-24): Special term (guide, section 5): "runes" stands here for the first time and is nowhere explained, neither in the sentence nor by a glossary entry. A listed source has an explanation: Bellows's note to Voluspo 60 says that the runes "were both magic signs, generally carved on wood, and sung or spoken charms" (poetic-edda, printed page 25, scan page 65). Should the page explain the word, or is it familiar enough? |
+| [`wisdom-5`](#st-wisdom-5)<br>Myth: The search for wisdom | With a shriek Odin takes up the <ins>runes</ins><sup>→ glossary:runes</sup> and falls back. | **Flag, answered** (checker, 2026-12-24): Special term (guide, section 5): "runes" stands here for the first time and is nowhere explained, neither in the sentence nor by a glossary entry. A listed source has an explanation: Bellows's note to Voluspo 60 says that the runes "were both magic signs, generally carved on wood, and sung or spoken charms" (poetic-edda, printed page 25, scan page 65). Should the page explain the word, or is it familiar enough? |
 | [`mead-1`](#st-mead-1)<br>Myth: The mead of poetry | The giant Suttung owns a mead that makes whoever drinks it a poet. | **Flag, answered** (checker, 2026-12-24): The two translations of the Prose Edda differ. Anderson: whoever drinks the mead "becomes a skald and sage". Neckel and Niedner: "Skalde oder Gelehrter", a poet or a scholar (juengere-edda, scan pages 127-128). The guide (section 2, rule 7) says not to use Anderson's reading where the two disagree. Should "and a sage" be dropped, or is the difference small enough to keep it? |
 | [`mead-11`](#st-mead-11)<br>Myth: The mead of poetry | In the <em>Poetic Edda</em>, he leaves Gunnlod in grief. | **Flag, answered** (checker, 2026-12-24): Tense (guide, section 5): a myth is told in the present tense, and this sentence is in the past ("left"). |
 | [`baldr-3`](#st-baldr-3)<br>Myth: The death of Baldr | She tells him that the blind god Hod will kill Baldr, and that Odin's son Vali will avenge him. | **Flag, answered** (checker, 2026-12-24): First mention (guide, section 3): Hod is named here without saying who he is. The page explains it one sentence later ("the blind god Hod"). |
 | [`end-6`](#st-end-6)<br>Myth: The end of the world | In one poem of the <em>Poetic Edda</em> his son Vidar stabs the wolf to the heart; in another he tears its jaws apart. | **Flag, answered** (checker, 2026-12-24): Sensitive content (guide, section 6: no detail of the body): "stabs the wolf to the heart" and "tears its jaws apart" say how the wolf is killed. Both are in the poems, and the difference between them is the point of the sentence. Is this wording acceptable, or should it say only that the poems tell the killing differently? **Answer:** Keep the sentence (owner, 2026-12-24). |
 | [`v-saxo-1`](#st-v-saxo-1)<br>Variant: Odin in Saxo | Saxo's <em>Danish History</em> tells of one Odin whom all Europe falsely honours as a god. | **Flag, answered** (checker, 2026-12-24): The heading of this variant, "A false god", gives Saxo's verdict as if it were the page's own (guide, section 5: no judgement; section 7: a variant is attributed). The sentence itself names Saxo. Should the heading be neutral, for example "Odin in Saxo"? |
 | [`v-humans-2`](#st-v-humans-2)<br>Variant: People from trees | All people descend from this pair, Ask and Embla. | **Flag, answered** (checker, 2026-12-24): Two versions may be mixed here (guide, section 7, rule 6). The two sentences before this one give the Poetic Edda's story, with Odin, Hönir and Lothur. This one comes from the Prose Edda's story, with Odin and his brothers, which the page gives as a variant ("People from trees"). The passage supports the sentence, but the reader is not told that the source changes. Should the sentence name the Prose Edda or move to the variant? |
-| [`g2`](#g-sleipnir--g2)<br>Glossary entry: Sleipnir | Loki<sup>→ norse/loki, no page yet</sup> bears him as a foal after running with the horse Svadilfari. | **Flag, answered** (checker, 2026-12-24): Tense (guide, section 5): a myth is told in the present tense, and this sentence is in the past ("bore"). |
+| [`g2`](#g-sleipnir--g2)<br>Glossary entry: Sleipnir | <ins>Loki</ins><sup>→ norse/loki</sup> bears him as a foal after running with the horse Svadilfari. | **Flag, answered** (checker, 2026-12-24): Tense (guide, section 5): a myth is told in the present tense, and this sentence is in the past ("bore"). |
 | [`g3`](#g-valhalla--g3)<br>Glossary entry: Valhalla | It has 540 doors, and 800 fighters go to war through each one. | **Flag, answered** (checker, 2026-12-24): Two points of the guide (section 5). Numbers from 11 are written in digits, so 540 and 800. And "the wolf" is not explained: the reader of this entry does not know that it is Fenrir, whom the stanza does not name either. |
 | [`g3`](#g-yggdrasil--g3)<br>Glossary entry: Yggdrasil | The gods hold court there every day. | **Flag, answered** (checker, 2026-12-24): The two translations of the Prose Edda differ. Anderson: the gods "meet in council every day". Neckel and Niedner: they hold court there every day ("Gericht halten", juengere-edda, scan page 69, read on the page image). The guide (section 2, rule 7) says not to use Anderson's reading where the two disagree. Should the sentence say that they hold court, citing the German edition too? |
 
@@ -286,7 +286,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 #### <a id="st-consort-frigg"></a>`consort-frigg`
 
-<strong>Unions: Frigg<sup>→ norse/frigg, no page yet</sup></strong>
+<strong>Unions: Frigg<sup>→ norse/frigg</sup></strong>
 
 - *Poetic Edda*, Lokasenna 1, trans. Bellows<br>source `poetic-edda` · rank 14 · group A · volume `poetic-edda` · [scan page 191](https://archive.org/details/poeticedda00edda/page/n190/mode/1up) (printed 151)
 
@@ -352,7 +352,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 #### <a id="st-consort-skadi"></a>`consort-skadi`
 
-<strong>Unions: Skadi<sup>→ norse/skadi, no page yet</sup></strong>
+<strong>Unions: Skadi<sup>→ norse/skadi</sup></strong>
 
 Belongs to the variant [`v-king`](#var-v-king), not to the main version.
 
@@ -374,7 +374,7 @@ Belongs to the variant [`v-king`](#var-v-king), not to the main version.
 
 #### <a id="st-child-thor"></a>`child-thor`
 
-<strong>Children: Thor<sup>→ norse/thor, no page yet</sup></strong>
+<strong>Children: Thor<sup>→ norse/thor</sup></strong>
 
 - *Poetic Edda*, Harbarthsljoth 9, trans. Bellows<br>source `poetic-edda` · rank 14 · group A · volume `poetic-edda` · [scan page 165](https://archive.org/details/poeticedda00edda/page/n164/mode/1up) (printed 125)
 
@@ -386,7 +386,7 @@ Belongs to the variant [`v-king`](#var-v-king), not to the main version.
 
 #### <a id="st-child-baldr"></a>`child-baldr`
 
-<strong>Children: Baldr<sup>→ norse/baldr, no page yet</sup></strong>
+<strong>Children: Baldr<sup>→ norse/baldr</sup></strong>
 
 - *Poetic Edda*, Voluspo 32, trans. Bellows<br>source `poetic-edda` · rank 14 · group A · volume `poetic-edda` · [scan page 54](https://archive.org/details/poeticedda00edda/page/n53/mode/1up) (printed 14)
 
@@ -434,7 +434,7 @@ Belongs to the variant [`v-king`](#var-v-king), not to the main version.
 
 #### <a id="st-child-heimdall"></a>`child-heimdall`
 
-<strong>Children: Heimdall<sup>→ norse/heimdall, no page yet</sup></strong>
+<strong>Children: Heimdall<sup>→ norse/heimdall</sup></strong>
 
 - *The Poetic Edda (Bellows)*, p. 166–167<br>source `edition-notes` · rank 19 · group B · volume `poetic-edda` · [scan page 206](https://archive.org/details/poeticedda00edda/page/n205/mode/1up) (printed 166), [scan page 207](https://archive.org/details/poeticedda00edda/page/n206/mode/1up) (printed 167)
 
@@ -450,7 +450,7 @@ Belongs to the variant [`v-king`](#var-v-king), not to the main version.
 
 #### <a id="st-child-bragi"></a>`child-bragi`
 
-<strong>Children: Bragi<sup>→ norse/bragi, no page yet</sup></strong>
+<strong>Children: Bragi<sup>→ norse/bragi</sup></strong>
 
 - *The Younger Edda (Anderson)*, p. 276<br>source `edition-notes` · rank 19 · group B · volume `prose-edda` · [scan page 284](https://archive.org/details/youngereddaalsoc00snoruoft/page/n283/mode/1up) (printed 276)
 
@@ -496,7 +496,7 @@ Belongs to the variant [`v-king`](#var-v-king), not to the main version.
 
 #### <a id="st-s2"></a>`s2`
 
-<strong>He is the husband of Frigg<sup>→ norse/frigg, no page yet</sup> and the father of Thor<sup>→ norse/thor, no page yet</sup> and Baldr<sup>→ norse/baldr, no page yet</sup>.</strong>
+<strong>He is the husband of <ins>Frigg</ins><sup>→ norse/frigg</sup> and the father of <ins>Thor</ins><sup>→ norse/thor</sup> and <ins>Baldr</ins><sup>→ norse/baldr</sup>.</strong>
 
 - *Poetic Edda*, Lokasenna 1, trans. Bellows<br>source `poetic-edda` · rank 14 · group A · volume `poetic-edda` · [scan page 191](https://archive.org/details/poeticedda00edda/page/n190/mode/1up) (printed 151)
 
@@ -578,7 +578,7 @@ Belongs to the variant [`v-king`](#var-v-king), not to the main version.
 
 #### <a id="st-s5"></a>`s5`
 
-<strong>At Ragnarok, the end of the world, the wolf <ins>Fenrir</ins><sup>→ glossary:fenrir</sup> kills him, and his son Vidar avenges him.</strong>
+<strong>At <ins>Ragnarok</ins><sup>→ glossary:ragnarok</sup>, the end of the world, the wolf <ins>Fenrir</ins><sup>→ glossary:fenrir</sup> kills him, and his son Vidar avenges him.</strong>
 
 - *Poetic Edda*, Vafthruthnismol 52–53, trans. Bellows<br>source `poetic-edda` · rank 14 · group A · volume `poetic-edda` · [scan page 123](https://archive.org/details/poeticedda00edda/page/n122/mode/1up) (printed 83)
 
@@ -847,7 +847,7 @@ Belongs to the variant [`v-king`](#var-v-king), not to the main version.
 
 #### <a id="st-wisdom-4"></a>`wisdom-4`
 
-<strong>The editor's notes to the poem name the tree as the ash <ins>Yggdrasil</ins><sup>→ glossary:yggdrasil</sup>.</strong>
+<strong>Bellows, the translator of the <em>Poetic Edda</em>, explains the tree as the ash <ins>Yggdrasil</ins><sup>→ glossary:yggdrasil</sup>.</strong>
 
 - *The Poetic Edda (Bellows)*, p. 60<br>source `edition-notes` · rank 19 · group B · volume `poetic-edda` · [scan page 100](https://archive.org/details/poeticedda00edda/page/n99/mode/1up) (printed 60)
 
@@ -859,7 +859,7 @@ Belongs to the variant [`v-king`](#var-v-king), not to the main version.
 
 #### <a id="st-wisdom-5"></a>`wisdom-5`
 
-<strong>With a shriek he takes up the <ins>runes</ins><sup>→ glossary:runes</sup> and falls back.</strong>
+<strong>With a shriek Odin takes up the <ins>runes</ins><sup>→ glossary:runes</sup> and falls back.</strong>
 
 - *Poetic Edda*, Hovamol 140, trans. Bellows<br>source `poetic-edda` · rank 14 · group A · volume `poetic-edda` · [scan page 101](https://archive.org/details/poeticedda00edda/page/n100/mode/1up) (printed 61)
 
@@ -1120,7 +1120,7 @@ Belongs to the variant [`v-king`](#var-v-king), not to the main version.
 
 #### <a id="st-hall-2"></a>`hall-2`
 
-<strong>The same poem also says that Freyja<sup>→ norse/freyja, no page yet</sup> chooses half of the dead, and Odin has the other half.</strong>
+<strong>The same poem also says that <ins>Freyja</ins><sup>→ norse/freyja</sup> chooses half of the dead, and Odin has the other half.</strong>
 
 - *Poetic Edda*, Grimnismol 8, trans. Bellows<br>source `poetic-edda` · rank 14 · group A · volume `poetic-edda` · [scan page 129](https://archive.org/details/poeticedda00edda/page/n128/mode/1up) (printed 89)
 
@@ -1339,7 +1339,7 @@ Belongs to the variant [`v-king`](#var-v-king), not to the main version.
 
 #### <a id="st-baldr-4"></a>`baldr-4`
 
-<strong>Guided by Loki<sup>→ norse/loki, no page yet</sup>, Hod shoots mistletoe at Baldr and kills him.</strong>
+<strong>Guided by <ins>Loki</ins><sup>→ norse/loki</sup>, Hod shoots mistletoe at Baldr and kills him.</strong>
 
 - *Poetic Edda*, Voluspo 33, trans. Bellows<br>source `poetic-edda` · rank 14 · group A · volume `poetic-edda` · [scan page 55](https://archive.org/details/poeticedda00edda/page/n54/mode/1up) (printed 15)
 
@@ -1369,7 +1369,7 @@ Belongs to the variant [`v-king`](#var-v-king), not to the main version.
 
 #### <a id="st-baldr-7"></a>`baldr-7`
 
-<strong>Hel<sup>→ norse/hel, no page yet</sup>, who gives homes to those who die of sickness or old age, promises to release Baldr if all things weep for him.</strong>
+<strong><ins>Hel</ins><sup>→ norse/hel</sup>, who gives homes to those who die of sickness or old age, promises to release Baldr if all things weep for him.</strong>
 
 - Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 34, trans. Anderson<br>source `prose-edda` · rank 15 · group A · volume `prose-edda` · [scan page 100](https://archive.org/details/youngereddaalsoc00snoruoft/page/n99/mode/1up) (printed 92)
 
@@ -1615,7 +1615,7 @@ Relatives that belong to this variant: [`consort-skadi`](#st-consort-skadi).
 
 #### <a id="st-v-king-2"></a>`v-king-2`
 
-<strong>Skadi<sup>→ norse/skadi, no page yet</sup> leaves her husband Njord<sup>→ norse/njord, no page yet</sup> and marries him.</strong>
+<strong><ins>Skadi</ins><sup>→ norse/skadi</sup> leaves her husband <ins>Njord</ins><sup>→ norse/njord</sup> and marries him.</strong>
 
 - Snorri Sturluson, *Heimskringla*, Ynglinga Saga 9, trans. Laing<br>source `heimskringla` · rank 18 · group A · volume `heimskringla-1` · [scan page 247](https://archive.org/details/heimskringlaorch00snor/page/n238/mode/1up) (printed 223)
 
@@ -1896,7 +1896,7 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 
 #### <a id="g-draupnir--g3"></a>`g3`
 
-<strong>Odin lays it on the pyre of Baldr<sup>→ norse/baldr, no page yet</sup>, who sends it back to him as a keepsake.</strong>
+<strong>Odin lays it on the pyre of <ins>Baldr</ins><sup>→ norse/baldr</sup>, who sends it back to him as a keepsake.</strong>
 
 - Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 51, trans. Anderson<br>source `prose-edda` · rank 15 · group A · volume `prose-edda` · [scan page 142](https://archive.org/details/youngereddaalsoc00snoruoft/page/n141/mode/1up) (printed 134)
 
@@ -1920,7 +1920,7 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 
 #### <a id="g-fenrir--g1"></a>`g1`
 
-<strong>Fenrir is a wolf, a child of Loki<sup>→ norse/loki, no page yet</sup> and the giantess Angrboda.</strong>
+<strong>Fenrir is a wolf, a child of <ins>Loki</ins><sup>→ norse/loki</sup> and the giantess Angrboda.</strong>
 
 - *Poetic Edda*, Hyndluljoth 42, trans. Bellows<br>source `poetic-edda` · rank 14 · group A · volume `poetic-edda` · [scan page 270](https://archive.org/details/poeticedda00edda/page/n269/mode/1up) (printed 230)
 
@@ -1938,7 +1938,7 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 
 #### <a id="g-fenrir--g2"></a>`g2`
 
-<strong>When the gods bind him, he bites off the hand of Tyr<sup>→ norse/tyr, no page yet</sup>.</strong>
+<strong>When the gods bind him, he bites off the hand of <ins>Tyr</ins><sup>→ norse/tyr</sup>.</strong>
 
 - *Poetic Edda*, Lokasenna 1, trans. Bellows<br>source `poetic-edda` · rank 14 · group A · volume `poetic-edda` · [scan page 192](https://archive.org/details/poeticedda00edda/page/n191/mode/1up) (printed 152)
 
@@ -1988,7 +1988,7 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 
 #### <a id="g-gungnir--g2"></a>`g2`
 
-<strong>Loki<sup>→ norse/loki, no page yet</sup> gives it to him.</strong>
+<strong><ins>Loki</ins><sup>→ norse/loki</sup> gives it to him.</strong>
 
 - Snorri Sturluson, *Prose Edda*, Extracts from the Poetical Diction, p. 191, trans. Anderson<br>source `prose-edda` · rank 15 · group A · volume `prose-edda` · [scan page 199](https://archive.org/details/youngereddaalsoc00snoruoft/page/n198/mode/1up) (printed 191)
 
@@ -2126,7 +2126,7 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 
 #### <a id="g-sleipnir--g2"></a>`g2`
 
-<strong>Loki<sup>→ norse/loki, no page yet</sup> bears him as a foal after running with the horse Svadilfari.</strong>
+<strong><ins>Loki</ins><sup>→ norse/loki</sup> bears him as a foal after running with the horse Svadilfari.</strong>
 
 - *Poetic Edda*, Hyndluljoth 42, trans. Bellows<br>source `poetic-edda` · rank 14 · group A · volume `poetic-edda` · [scan page 270](https://archive.org/details/poeticedda00edda/page/n269/mode/1up) (printed 230)
 
@@ -2322,6 +2322,10 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 
 **Flag, answered** (checker, 2026-12-24): The two translations of the Prose Edda differ. Anderson: the gods "meet in council every day". Neckel and Niedner: they hold court there every day ("Gericht halten", juengere-edda, scan page 69, read on the page image). The guide (section 2, rule 7) says not to use Anderson's reading where the two disagree. Should the sentence say that they hold court, citing the German edition too?
 
+Entries this page links to that are reviewed on another sheet:
+
+- [`glossary:ragnarok`](baldr.en.md#g-ragnarok) Ragnarok: approved by the checks on 2026-12-24
+
 <sub>[↑ contents](#contents)</sub>
 
 ## <a id="sec-flags"></a>Flags on the file as a whole
@@ -2346,7 +2350,7 @@ The fingerprint does not cover the checker's verdicts and the flags: they are no
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `norse/odin` | `en` | `sha256:9b8cc1dfc8142ed67d54154ac0fa7f3373f6e8ff065c9095653f16d5e57f8b2a` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
+| `norse/odin` | `en` | `sha256:54ea78ca1b4d3dd1342c02ba89778bef9a049d58263320e2a8e7eb5df1ef76b2` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 | `glossary:asgard` | `en` | `sha256:827dfdf889f1627aeabf895e6cce2ffae0b92e8d425fa06bb696f6bfb2512b83`<br>recorded with `with: norse/odin` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 | `glossary:draupnir` | `en` | `sha256:d283f329eb8b541382f351c62140441af4b2e8306b9dae86375e3cbcf4d72de6`<br>recorded with `with: norse/odin` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 | `glossary:fenrir` | `en` | `sha256:3462be2be9477d95ef5945363aeee1e1202cd14d5b2fb908b5d709ed035ca54d`<br>recorded with `with: norse/odin` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |

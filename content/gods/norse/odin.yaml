@@ -687,8 +687,8 @@ summary:
       fingerprint: sha256:5f92baa081d0f03d
   - id: s5
     text:
-      en: At Ragnarok, the end of the world, the wolf [[glossary:fenrir|Fenrir]] kills him, and his son Vidar avenges him.
-      pl: W czasie Ragnarok, końca świata, zabija go wilk [[glossary:fenrir|Fenrir]], a syn Widar mści jego śmierć.
+      en: At [[glossary:ragnarok|Ragnarok]], the end of the world, the wolf [[glossary:fenrir|Fenrir]] kills him, and his son Vidar avenges him.
+      pl: W czasie [[glossary:ragnarok|Ragnarok]], końca świata, zabija go wilk [[glossary:fenrir|Fenrir]], a syn Widar mści jego śmierć.
     cites:
       - source: poetic-edda
         work: vafthruthnismol
@@ -732,7 +732,7 @@ summary:
     check:
       verdict: supported
       date: 2026-12-24
-      fingerprint: sha256:7ab8405863aa4dbe
+      fingerprint: sha256:0a83ab5db4be0b63
 myths:
   - id: world
     title:
@@ -993,8 +993,8 @@ myths:
             answer: "Our own translation of Bellows, marked as ours, because no listed Polish printing has the stanza (standing rule of the owner, 2026-12-24)."
       - id: wisdom-4
         text:
-          en: The editor's notes to the poem name the tree as the ash [[glossary:yggdrasil|Yggdrasil]].
-          pl: Według przypisów edytora do tej pieśni tym drzewem jest jesion [[glossary:yggdrasil|Yggdrasil]].
+          en: Bellows, the translator of the *Poetic Edda*, explains the tree as the ash [[glossary:yggdrasil|Yggdrasil]].
+          pl: Bellows, tłumacz *Eddy poetyckiej*, wyjaśnia, że tym drzewem jest jesion [[glossary:yggdrasil|Yggdrasil]].
         cites:
           - source: edition-notes
             work: poetic-edda
@@ -1007,10 +1007,10 @@ myths:
         check:
           verdict: supported
           date: 2026-12-24
-          fingerprint: sha256:6109694bac91c331
+          fingerprint: sha256:87c4507653d10f01
       - id: wisdom-5
         text:
-          en: With a shriek he takes up the [[glossary:runes|runes]] and falls back.
+          en: With a shriek Odin takes up the [[glossary:runes|runes]] and falls back.
           pl: Z krzykiem Odyn podnosi [[glossary:runes|runy]] i upada do tyłu.
         cites:
           - source: poetic-edda
@@ -1032,7 +1032,7 @@ myths:
         check:
           verdict: supported
           date: 2026-12-24
-          fingerprint: sha256:2f20cf51e05e03a2
+          fingerprint: sha256:48fb3656d5471644
         flags:
           - note: 'Special term (guide, section 5): "runes" stands here for the first time and is nowhere explained, neither in the sentence nor by a glossary entry. A listed source has an explanation: Bellows''s note to Voluspo 60 says that the runes "were both magic signs, generally carved on wood, and sung or spoken charms" (poetic-edda, printed page 25, scan page 65). Should the page explain the word, or is it familiar enough?'
             by: checker
@@ -2167,7 +2167,7 @@ flags:
 checked:
   en:
     date: 2026-12-24
-    fingerprint: sha256:9b8cc1dfc8142ed67d54154ac0fa7f3373f6e8ff065c9095653f16d5e57f8b2a
+    fingerprint: sha256:54ea78ca1b4d3dd1342c02ba89778bef9a049d58263320e2a8e7eb5df1ef76b2
   pl:
     date: 2026-12-24
     fingerprint: sha256:5c6b15f036d819a66a9330ddbf9154e5ac39d0976d93e9aca5484c0b40680be5
@@ -2176,7 +2176,7 @@ approvals:
   en:
     by: checks
     date: 2026-12-24
-    fingerprint: sha256:9b8cc1dfc8142ed67d54154ac0fa7f3373f6e8ff065c9095653f16d5e57f8b2a
+    fingerprint: sha256:54ea78ca1b4d3dd1342c02ba89778bef9a049d58263320e2a8e7eb5df1ef76b2
   pl:
     by: checks
     date: 2026-12-24
