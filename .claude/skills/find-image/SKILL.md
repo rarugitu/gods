@@ -43,7 +43,7 @@ The session puts the choice to the owner as one question with the addresses. Onl
 
 ## Part 2: the owner has picked
 
-1. Store the file and its record in `content/images/`: `<id>.jpg` and `<id>.yaml`, with an id such as `zeus-<kind of work>-<holder>`. Take a size of about 2,000 pixels on the long side if the holder offers it. _(size assumed)_ No `approvals`.
+1. Store the file and its record in `content/images/`: `<id>.jpg` and `<id>.yaml`, with an id such as `zeus-<kind of work>-<holder>`. Take the largest size the holder offers, up to about 4,000 pixels on the long side, because the build makes the smaller ones. No `approvals`.
 2. Set `image: <id>` in the page. If the page is already approved, stop first: this makes its approvals stale, and the session must have told the owner.
 3. Look at the stored file once more, and read the alt text beside it.
 

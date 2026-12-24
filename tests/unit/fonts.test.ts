@@ -4,7 +4,7 @@
 // uses. What a browser then draws is tested in tests/browser/design/.
 import assert from "node:assert/strict";
 import { existsSync, readFileSync } from "node:fs";
-import { dirname, join } from "node:path";
+import { basename, dirname, join } from "node:path";
 import { test } from "node:test";
 
 import {
@@ -49,13 +49,18 @@ for (const [name, group] of families) {
   });
 }
 
-test("each font has its licence beside it", () => {
+test("each font has its licence beside it, and the site publishes it", () => {
   for (const face of faces) {
     const licence = join(dirname(face.file), "OFL.txt");
     assert.ok(existsSync(licence), licence);
     assert.match(
       readFileSync(licence, "utf8"),
       /SIL OPEN FONT LICENSE Version 1\.1/,
+    );
+    const family = basename(dirname(face.file));
+    assert.equal(
+      readFileSync(join("public/fonts", family, "OFL.txt"), "utf8"),
+      readFileSync(licence, "utf8"),
     );
   }
 });

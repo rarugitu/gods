@@ -170,7 +170,7 @@ test("the draft build shows every file in the languages it is written in", () =>
     shownImages(model, isVisible)
       .map((image) => image.file)
       .sort(),
-    ["testia-lamp.svg", "testus-statue.png", "umbra-shade.svg"],
+    ["testia-lamp.svg", "testus-statue.png", "umbra-shade.png"],
   );
 });
 

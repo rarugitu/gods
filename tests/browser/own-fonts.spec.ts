@@ -16,3 +16,31 @@ for (const pageType of PAGE_TYPES) {
     expect(used.foreign).toEqual([]);
   });
 }
+
+for (const pageType of PAGE_TYPES) {
+  test(`${pageType.name}: the display serif is never smaller than 21px`, async ({
+    page,
+  }) => {
+    await page.setViewportSize({ width: 390, height: 800 });
+    await openAndStay(page, pageType);
+    const sizes = await page.evaluate(() =>
+      [...document.querySelectorAll("body *")]
+        .filter((element) =>
+          [...element.childNodes].some(
+            (node) => node.nodeType === 3 && node.textContent?.trim() !== "",
+          ),
+        )
+        .map((element) => ({
+          text: element.textContent?.trim(),
+          style: getComputedStyle(element),
+        }))
+        .filter(({ style }) => style.fontFamily.includes("Noto Serif Display"))
+        .map(({ text, style }) => ({
+          text,
+          size: Number.parseFloat(style.fontSize),
+        })),
+    );
+    expect(sizes.length).toBeGreaterThan(0);
+    expect(sizes.filter(({ size }) => size < 21)).toEqual([]);
+  });
+}

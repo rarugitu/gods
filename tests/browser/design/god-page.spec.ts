@@ -1,7 +1,8 @@
 // The design on the god page, on the page of Zeus as it is in the
 // repository: accessibility at the width of a phone and of a desktop, no
 // sideways scrolling, a visible focus, and the site's own fonts for every
-// letter. Nothing here depends on whether that page has its artwork yet.
+// letter. The artwork of that page is offered in several sizes: the right one
+// is loaded, and nothing moves while it is.
 import { readFileSync } from "node:fs";
 
 import { expect, test } from "@playwright/test";
@@ -261,6 +262,87 @@ test("holds an artwork with its label, and a section of the pantheon", async ({
   for (const height of found?.links ?? []) {
     expect(height).toBeGreaterThanOrEqual(24);
   }
+});
+
+/** What the page of Zeus shows of its artwork, and which file it took. */
+function artwork(page: Page) {
+  return page.locator("figure.image img").evaluate((element) => {
+    const image = element as HTMLImageElement;
+    const { x, y, width, height } = image.getBoundingClientRect();
+    return {
+      box: { x, y, width, height },
+      label: document
+        .querySelector("figure.image figcaption")
+        ?.getBoundingClientRect().top,
+      // With a "srcset" this is the width that "sizes" gives.
+      said: image.naturalWidth,
+      file: image.currentSrc,
+    };
+  });
+}
+
+for (const width of [320, 390, 480, 520, 768, 959, 960, 1280]) {
+  test(`says how wide the artwork is shown at ${width} px`, async ({
+    page,
+  }) => {
+    await open(page, width);
+    const { box, said } = await artwork(page);
+    expect(Math.abs(said - box.width)).toBeLessThanOrEqual(1);
+  });
+}
+
+test("keeps the place of the artwork free while its file loads", async ({
+  page,
+}) => {
+  let release = () => {};
+  let held = Promise.resolve();
+  await page.route("**/images/**", async (route) => {
+    await held;
+    await route.continue();
+  });
+  for (const { width, height } of WIDTHS) {
+    held = new Promise<void>((resolve) => {
+      release = resolve;
+    });
+    await page.setViewportSize({ width, height });
+    await page.goto(PAGE, { waitUntil: "domcontentloaded" });
+    await page.evaluate(() => document.fonts.ready);
+    const before = await artwork(page);
+    expect(before.said).toBe(0);
+    release();
+    await page
+      .locator("figure.image img")
+      .evaluate((image) => (image as HTMLImageElement).decode());
+    const after = await artwork(page);
+    expect(after.said).toBeGreaterThan(0);
+    for (const side of ["x", "y", "width", "height"] as const) {
+      expect(Math.abs(after.box[side] - before.box[side])).toBeLessThan(1);
+    }
+    expect(Math.abs((after.label ?? 0) - (before.label ?? 0))).toBeLessThan(1);
+  }
+});
+
+test("gives a phone a small file of the artwork, and a sharp one", async ({
+  browser,
+}) => {
+  const context = await browser.newContext({
+    baseURL: test.info().project.use.baseURL,
+    viewport: { width: 390, height: 844 },
+    deviceScaleFactor: 3,
+  });
+  const page = await context.newPage();
+  const loaded: { url: string; size: number }[] = [];
+  page.on("response", async (response) => {
+    if (!response.url().includes("/images/")) return;
+    loaded.push({ url: response.url(), size: (await response.body()).length });
+  });
+  await page.goto(PAGE, { waitUntil: "networkidle" });
+  const { box, file } = await artwork(page);
+  expect(loaded.map(({ url }) => url)).toEqual([file]);
+  expect(loaded[0]?.size).toBeLessThan(250_000);
+  const width = Number(/\.(\d+)\.webp$/.exec(file)?.[1]);
+  expect(width).toBeGreaterThanOrEqual(box.width * 3);
+  await context.close();
 });
 
 for (const { name, width, height } of WIDTHS) {

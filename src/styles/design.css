@@ -27,6 +27,13 @@
   padding-block: 0 var(--space-6);
 }
 
+/* The display serif is too fine for the size of the lead (DESIGN.md). */
+.notice h2,
+.language-list a {
+  font-size: var(--text-story);
+  font-weight: 500;
+}
+
 .page:not(.god),
 .notice {
   padding-top: var(--space-5);
@@ -126,10 +133,15 @@
   margin: 0.75rem;
 }
 
-/* A tall, narrow work is as high as a screen, not higher. */
+/* A tall, narrow work is as high as a screen, not higher. The page gives an
+   image its size within that height, and says in "sizes" how wide it is here
+   (shownSize and imageSizes in src/lib/views.ts): a change of a width here is
+   one there too. Where a limit still cuts the height alone, the work keeps
+   its shape. */
 .god .image img {
   max-width: calc(100% - 1.5rem);
   max-height: 40rem;
+  object-fit: contain;
 }
 
 .god .placeholder {
@@ -327,6 +339,14 @@
 }
 
 @media print {
+  .site-main {
+    padding: 0;
+  }
+
+  .page .notes ol {
+    columns: 2;
+  }
+
   .god-opening {
     background: none;
     box-shadow: none;
@@ -336,5 +356,9 @@
   .god .placeholder,
   .god .image img {
     max-height: 12cm;
+  }
+
+  .god .image img {
+    width: auto;
   }
 }

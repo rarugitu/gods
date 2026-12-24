@@ -11,8 +11,10 @@ import {
   citationSegments,
   glossaryView,
   godView,
+  imageSizes,
   listedPages,
   plainView,
+  shownSize,
   statusRows,
 } from "../../src/lib/views.ts";
 import type { GodView, ViewOptions } from "../../src/lib/views.ts";
@@ -27,17 +29,25 @@ import {
   pathOf,
 } from "../../tools/lib/content.ts";
 import type { LoadedGodPage, ResolvedNode } from "../../tools/lib/content.ts";
+import { servedImage } from "../../tools/lib/images.ts";
+import type { ServedImage } from "../../tools/lib/images.ts";
 import type { SiteState } from "../../tools/lib/site.ts";
 
 const model = loadContent(
   join(process.cwd(), "tests", "fixtures", "site-content"),
 );
 
+const images = new Map<string, ServedImage>();
+for (const image of model.images.values()) {
+  images.set(image.id, await servedImage(model, image));
+}
+
 const options = (state: SiteState, lang: string): ViewOptions => ({
   model,
   state,
   lang,
   translatedBy: lang === "pl" ? "przeł." : "trans.",
+  images,
 });
 
 function god(key: string): LoadedGodPage {
@@ -367,7 +377,6 @@ test("the parts of the template are filled, not known, or missing", () => {
   );
   const image = godView(god("testian/testus"), options("released", "en")).image;
   assert.ok(image.state === "filled");
-  assert.equal(image.value.src, "/images/testus-statue.png");
   assert.equal(image.value.aiGenerated, false);
   assert.equal(image.value.licence.label, "Public domain");
   const ai = godView(god("testian/testia"), options("draft", "en")).image;
@@ -375,6 +384,57 @@ test("the parts of the template are filled, not known, or missing", () => {
   assert.equal(ai.value.aiGenerated, true);
   assert.equal(ai.value.origin, null);
   assert.ok(ai.value.note !== null);
+});
+
+test("an image is offered in every version, with the size it is shown at", () => {
+  const statue = godView(
+    god("testian/testus"),
+    options("released", "en"),
+  ).image;
+  assert.ok(statue.state === "filled");
+  assert.equal(statue.value.src, "/images/testus-statue.1000.webp");
+  assert.deepEqual(statue.value.versions, [
+    { path: "/images/testus-statue.480.webp", width: 480 },
+    { path: "/images/testus-statue.960.webp", width: 960 },
+    { path: "/images/testus-statue.1000.webp", width: 1000 },
+  ]);
+  // Stored with 1000 × 1250 pixels, and no higher than 640 on the page.
+  assert.equal(statue.value.width, 512);
+  assert.equal(statue.value.height, 640);
+  assert.equal(statue.value.sizes, imageSizes(512));
+  // An SVG is one file, served as it is: there is nothing to choose from.
+  const lamp = godView(god("testian/testia"), options("draft", "en")).image;
+  assert.ok(lamp.state === "filled");
+  assert.equal(lamp.value.src, "/images/testia-lamp.svg");
+  assert.deepEqual(lamp.value.versions, []);
+  // A build that has no file of an image does not print an address of one.
+  assert.throws(
+    () =>
+      godView(god("testian/testus"), {
+        ...options("draft", "en"),
+        images: new Map(),
+      }),
+    /image:testus-statue: the build has no file of this image/,
+  );
+});
+
+test("an image keeps its shape and is never shown larger than it is", () => {
+  assert.deepEqual(shownSize({ width: 2583, height: 2442 }), {
+    width: 677,
+    height: 640,
+  });
+  assert.deepEqual(shownSize({ width: 900, height: 2700 }), {
+    width: 213,
+    height: 640,
+  });
+  assert.deepEqual(shownSize({ width: 300, height: 200 }), {
+    width: 300,
+    height: 200,
+  });
+  assert.deepEqual(shownSize({ width: 1, height: 5000 }), {
+    width: 1,
+    height: 640,
+  });
 });
 
 test("a public build refuses to print a file that is not ready", () => {

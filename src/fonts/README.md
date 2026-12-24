@@ -1,6 +1,6 @@
 # Fonts
 
-The font files of the site. A page loads them from the site itself, never from another server. All are under the SIL Open Font License 1.1; the licence of each family is the `OFL.txt` beside its files, taken from `github.com/google/fonts` (`ofl/<family>/OFL.txt`) on 2026-12-24.
+The font files of the site. A page loads them from the site itself, never from another server. All are under the SIL Open Font License 1.1; the licence of each family is the `OFL.txt` beside its files, taken from `github.com/google/fonts` (`ofl/<family>/OFL.txt`) on 2026-12-24. The licence asks that its text goes with every copy, so `public/fonts/<family>/OFL.txt` holds it again and the site publishes it.
 
 | Folder                | Family                                                | Used for            | Taken from                                          |
 | --------------------- | ----------------------------------------------------- | ------------------- | --------------------------------------------------- |

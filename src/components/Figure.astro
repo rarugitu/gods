@@ -16,11 +16,27 @@ interface Props {
 
 const { image, language } = Astro.props;
 const texts = textsFor(language);
+/** The files of an image for the browser to choose from, if there are several. */
+const choice = ({ versions, sizes }: ImageView) =>
+  versions.length === 0
+    ? {}
+    : {
+        srcset: versions
+          .map(({ path, width }) => `${href(path)} ${width}w`)
+          .join(", "),
+        sizes,
+      };
 ---
 
 {image.state === "filled" ? (
   <figure class="image">
-    <img src={href(image.value.src)} alt={image.value.alt} />
+    <img
+      src={href(image.value.src)}
+      {...choice(image.value)}
+      width={image.value.width}
+      height={image.value.height}
+      alt={image.value.alt}
+    />
     <figcaption>
       <p>
         <span class="image-title">{image.value.title}</span>

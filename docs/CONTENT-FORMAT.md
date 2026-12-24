@@ -513,6 +513,16 @@ ai:
   cites: [ … ] # optional: the attributes shown, as the sources describe them
 ```
 
+**The size of the file.** Store the largest file the institution offers, up to about 4,000 pixels on the long side, and do not change it: the approvals cover its sha256. The site does not serve a large file: the build makes smaller versions of it (`tools/lib/images.ts`), and the page lets the browser choose one:
+
+| Stored image | What the site serves |
+|---|---|
+| wider than 1600 pixels | `<id>.480.webp`, `<id>.960.webp`, `<id>.1600.webp` |
+| 481 to 1600 pixels wide | the widths of that list below its own, and its own width: `testus-statue.png` of 1000 pixels gives `testus-statue.480.webp`, `testus-statue.960.webp`, `testus-statue.1000.webp` |
+| up to 480 pixels wide, or an SVG | the stored file, as it is |
+
+`<id>` is the name of the stored file without its ending. A version is the whole picture: nothing is cut, sharpened or enlarged. Its colours are converted to sRGB by the profile of the file, and everything else in the file (EXIF, texts, the profile) is left out. A file that is served as it is keeps what is in it.
+
 `origin` and `institution` are needed unless the image is AI-generated; `ai` is needed when it is, and an error when it is not.
 
 ## 9. Plain page

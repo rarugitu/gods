@@ -13,7 +13,7 @@
 
 import { createHash } from "node:crypto";
 import { readFileSync } from "node:fs";
-import { join } from "node:path";
+import { dirname, join } from "node:path";
 
 import {
   allDocs,
@@ -25,7 +25,8 @@ import {
   pathOf,
   textSites,
 } from "../lib/content.ts";
-import type { ContentDoc, ContentModel } from "../lib/content.ts";
+import type { ContentDoc, ContentModel, LoadedImage } from "../lib/content.ts";
+import { servedBytes, servedImage, versionStem } from "../lib/images.ts";
 import { listFiles } from "./files.ts";
 import { decodeCharacterReferences, scanHtml } from "./html.ts";
 
@@ -70,19 +71,26 @@ export function isPublic(model: ContentModel, doc: ContentDoc): boolean {
 export interface ExpectedFiles {
   /** The HTML files, relative to the built directory, sorted. */
   readonly pages: readonly string[];
-  /** The image files of the content, relative to the built directory, sorted. */
-  readonly images: readonly string[];
+  /**
+   * The image files of the content, relative to the built directory, sorted,
+   * each with the SHA-256 it must have: the version the build makes of the
+   * approved file, or that file itself (tools/lib/images.ts).
+   */
+  readonly images: ReadonlyMap<string, string>;
 }
 
 /**
  * The pages and images of the public site after the release: for every
  * public file its page in every language, the list of a pantheon that has a
  * public page or introduction, the glossary when it has a public entry, and
- * the images of public pages. Nothing else.
+ * the images of public pages. Nothing else. The versions of the images are
+ * made anew here, not taken from the cache of the build.
  */
-export function releasedFiles(model: ContentModel): ExpectedFiles {
+export async function releasedFiles(
+  model: ContentModel,
+): Promise<ExpectedFiles> {
   const pages = new Set<string>(framePages(model));
-  const images = new Set<string>();
+  const shown = new Set<LoadedImage>();
   for (const { code } of model.languages) {
     for (const doc of allDocs(model)) {
       if (!isPublic(model, doc)) continue;
@@ -92,7 +100,7 @@ export function releasedFiles(model: ContentModel): ExpectedFiles {
         pages.add(fileOfPath(`/${code}/${doc.pantheon}/`));
         const image =
           doc.image === undefined ? undefined : model.images.get(doc.image);
-        if (image !== undefined) images.add(`images/${image.file}`);
+        if (image !== undefined) shown.add(image);
       }
     }
     for (const pantheon of model.pantheons) {
@@ -102,14 +110,28 @@ export function releasedFiles(model: ContentModel): ExpectedFiles {
       }
     }
   }
-  return { pages: [...pages].sort(), images: [...images].sort() };
+  const images = await Promise.all(
+    [...shown].map(async (image) => {
+      const { source, files } = await servedImage(model, image);
+      return Promise.all(
+        files.map(async (file): Promise<[string, string]> => [
+          `images/${file.name}`,
+          sha256(await servedBytes(source, file)),
+        ]),
+      );
+    }),
+  );
+  return {
+    pages: [...pages].sort(),
+    images: new Map(images.flat().sort(([a], [b]) => (a < b ? -1 : 1))),
+  };
 }
 
 /** The files of the site that are no page and no image of the content. */
 export interface OtherFiles {
   /** The files of `public/`, which every build copies as they are. */
   readonly publicFiles: readonly string[];
-  /** The digests (`digestOf`) of the site's own font files, in `src/fonts/`. */
+  /** The digests of the site's own fonts (`ownFontDigests`). */
   readonly fontDigests: readonly string[];
 }
 
@@ -118,16 +140,43 @@ const BUILT_STYLES = /^_astro\/[^/]+\.css$/;
 /** The fonts the stylesheets load. The build copies them byte for byte. */
 const BUILT_FONT = /^_astro\/[^/]+\.woff2$/;
 
+/** Something packed into a stylesheet, where no check would look at it. */
+const PACKED_ASSET = /\bdata:/i;
+
+function sha256(bytes: Uint8Array): string {
+  return createHash("sha256").update(bytes).digest("hex");
+}
+
 /** The SHA-256 of a file: two files with the same one are the same file. */
 export function digestOf(path: string): string {
-  return createHash("sha256").update(readFileSync(path)).digest("hex");
+  return sha256(readFileSync(path));
+}
+
+/** The files a stylesheet loads: the addresses in its `url("…")`. */
+const LOADED_FILE = /url\(\s*["']?([^"')]+)["']?\s*\)/g;
+
+/**
+ * The digests of the site's own fonts: the files that the stylesheet of the
+ * fonts loads. Each must be a WOFF2 file by its first bytes, because the
+ * check does not search a font for texts.
+ */
+export function ownFontDigests(stylesheet: string): string[] {
+  const files = [...readFileSync(stylesheet, "utf8").matchAll(LOADED_FILE)];
+  return files.map(([, address = ""]) => {
+    const path = join(dirname(stylesheet), address);
+    const bytes = readFileSync(path);
+    if (bytes.subarray(0, 4).toString("latin1") !== "wOF2") {
+      throw new Error(`${path} is loaded as a font, but it is no WOFF2 file`);
+    }
+    return sha256(bytes);
+  });
 }
 
 /**
  * Compares the files of a built site with what it may hold. Every HTML file
  * must be expected and every expected one present; every other file must be
  * a stylesheet of the build, a copy of one of the site's own fonts, a file
- * of `public/` or an expected image.
+ * of `public/` or an expected image, with the picture it must have.
  */
 export function checkFileSet(
   directory: string,
@@ -138,7 +187,6 @@ export function checkFileSet(
   const files = listFiles(directory);
   const present = new Set(files);
   const pages = new Set(expected.pages);
-  const images = new Set(expected.images);
   for (const file of files) {
     if (file.endsWith(".html")) {
       if (!pages.has(file)) {
@@ -152,11 +200,23 @@ export function checkFileSet(
             "this file must not be in the build: it is none of the site's own fonts (src/fonts/)",
         });
       }
-    } else if (
-      !images.has(file) &&
-      !BUILT_STYLES.test(file) &&
-      !others.publicFiles.includes(file)
-    ) {
+    } else if (expected.images.has(file)) {
+      if (expected.images.get(file) !== digestOf(join(directory, file))) {
+        problems.push({
+          file,
+          message:
+            "this picture must not be in the build: it is not what the build makes of the approved image file",
+        });
+      }
+    } else if (BUILT_STYLES.test(file)) {
+      if (PACKED_ASSET.test(readFileSync(join(directory, file), "utf8"))) {
+        problems.push({
+          file,
+          message:
+            'this stylesheet holds a "data:" address: a font or a picture must be a file of its own, so that it can be checked',
+        });
+      }
+    } else if (!others.publicFiles.includes(file)) {
       problems.push({
         file,
         message:
@@ -164,7 +224,7 @@ export function checkFileSet(
       });
     }
   }
-  for (const file of [...expected.pages, ...expected.images]) {
+  for (const file of [...expected.pages, ...expected.images.keys()]) {
     if (!present.has(file)) {
       problems.push({ file, message: "is missing from the build" });
     }
@@ -183,7 +243,7 @@ export interface Needle {
   /**
    * `sentence`: a claim. `quote`: the words of a quote. `label`: a name, a
    * title or a term. `image`: an alt text, a credit or the name of an image
-   * file. `internal`: a text that no page ever shows (a verdict's note, a
+   * file or of its versions. `internal`: a text that no page ever shows (a verdict's note, a
    * flag, the reason of an exemption, the prompt of an AI image).
    */
   readonly kind: "sentence" | "quote" | "label" | "image" | "internal";
@@ -269,6 +329,8 @@ export function needlesOf(doc: ContentDoc): Needle[] {
   }
   if (doc.fileType === "image") {
     add("image", doc.file);
+    // The address of any version of it, whatever its width.
+    add("image", `images/${versionStem(doc.file)}`);
     add("internal", doc.ai?.prompt);
   }
   return needles;
@@ -532,7 +594,10 @@ export function checkComingSoon(
   model: ContentModel,
   options: PublicCheckOptions,
 ): PublicCheckResult {
-  const expected: ExpectedFiles = { pages: framePages(model), images: [] };
+  const expected: ExpectedFiles = {
+    pages: framePages(model),
+    images: new Map(),
+  };
   const all = allDocs(model).flatMap(needlesOf);
   const { needles, dropped } = withoutAllowed(all, options.interfaceTexts);
   return {
@@ -555,12 +620,12 @@ export function checkComingSoon(
  * of a god who has no public page yet, as plain words. And no file still
  * says that the site is to come.
  */
-export function checkReleased(
+export async function checkReleased(
   directory: string,
   model: ContentModel,
   options: PublicCheckOptions,
-): PublicCheckResult {
-  const expected = releasedFiles(model);
+): Promise<PublicCheckResult> {
+  const expected = await releasedFiles(model);
   const publicDocs = allDocs(model).filter((doc) => isPublic(model, doc));
   const hidden = allDocs(model).filter((doc) => !isPublic(model, doc));
   const secret = [

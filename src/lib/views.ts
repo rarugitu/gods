@@ -35,6 +35,7 @@ import type {
   NameForm,
   ResolvedNode,
 } from "../../tools/lib/content.ts";
+import type { ServedImage } from "../../tools/lib/images.ts";
 import type { SiteState } from "../../tools/lib/site.ts";
 import { imageOf, isReady, shortfalls, visibility } from "./visibility.ts";
 import type { Shortfall, Visibility } from "./visibility.ts";
@@ -144,6 +145,8 @@ export interface ViewOptions {
   readonly lang: string;
   /** The word for "translated by" in the language of the page. */
   readonly translatedBy: string;
+  /** The files the build has of every image it shows, by the id of the image. */
+  readonly images: ReadonlyMap<string, ServedImage>;
 }
 
 /** Works through one page: resolves references and numbers the notes. */
@@ -151,6 +154,7 @@ class PageBuilder {
   readonly model: ContentModel;
   readonly state: SiteState;
   readonly lang: string;
+  readonly images: ViewOptions["images"];
   readonly isVisible: Visibility;
   readonly notes: NoteView[] = [];
   readonly drafts: DraftNotice[] = [];
@@ -160,6 +164,7 @@ class PageBuilder {
     this.model = options.model;
     this.state = options.state;
     this.lang = options.lang;
+    this.images = options.images;
     this.words = { translatedBy: options.translatedBy };
     this.isVisible = visibility(options.model, options.state);
   }
@@ -349,8 +354,18 @@ export interface SectionView {
 }
 
 export interface ImageView {
-  /** The site path of the image file. */
+  /** The site path of the largest file of the image. */
   readonly src: string;
+  /** Every file of the image with its width in pixels; empty when there is one only. */
+  readonly versions: readonly {
+    readonly path: string;
+    readonly width: number;
+  }[];
+  /** The size the page gives the image where it has the room, in CSS pixels. */
+  readonly width: number;
+  readonly height: number;
+  /** How wide the image is shown, for the `sizes` attribute. */
+  readonly sizes: string;
   readonly alt: string;
   readonly title: string;
   readonly creator: string;
@@ -399,16 +414,66 @@ export function isLongName(name: string): boolean {
 }
 
 /** The site path of an image file. Image files have one address for every language. */
-export function imagePath(image: LoadedImage): string {
-  return `/images/${image.file}`;
+export function imagePath(name: string): string {
+  return `/images/${name}`;
+}
+
+/** The height of the tallest artwork: 40rem in design.css, in CSS pixels. */
+const TALLEST = 640;
+
+/**
+ * The size of an artwork on the page before the width of its column limits
+ * it: its own, or smaller if it would be taller than the design allows. The
+ * browser gets it as `width` and `height`, so it keeps the right place free
+ * while the file loads.
+ */
+export function shownSize(size: { width: number; height: number }): {
+  width: number;
+  height: number;
+} {
+  const scale = Math.min(1, TALLEST / size.height);
+  return {
+    width: Math.max(1, Math.round(size.width * scale)),
+    height: Math.max(1, Math.round(size.height * scale)),
+  };
+}
+
+/**
+ * How wide design.css shows an artwork, from which the browser picks a file:
+ * on a desktop the column of 27rem, below that 28rem or the width of the
+ * window without the margins of the page (3rem), each without the white
+ * mount (1.5rem). Never wider than `shownSize`. A test in
+ * tests/browser/design/ compares it with the width on the page.
+ */
+export function imageSizes(width: number): string {
+  return [
+    `(min-width: 60rem) min(25.5rem, ${width}px)`,
+    `(min-width: 31rem) min(26.5rem, ${width}px)`,
+    `min(100vw - 4.5rem, ${width}px)`,
+  ].join(", ");
 }
 
 function imageView(builder: PageBuilder, image: LoadedImage): ImageView {
   const licence = builder.model.licences.find(
     (item) => item.id === image.licence,
   );
+  const served = builder.images.get(image.id);
+  const largest = served?.files.at(-1);
+  if (served === undefined || largest === undefined) {
+    throw new Error(`${image.key}: the build has no file of this image`);
+  }
+  const size = shownSize(served);
   return {
-    src: imagePath(image),
+    src: imagePath(largest.name),
+    versions:
+      served.files.length < 2
+        ? []
+        : served.files.map((file) => ({
+            path: imagePath(file.name),
+            width: file.width,
+          })),
+    ...size,
+    sizes: imageSizes(size.width),
     alt: builder.text(image.alt),
     title: builder.text(image.title),
     creator: builder.text(image.creator),

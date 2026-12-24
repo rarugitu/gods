@@ -66,7 +66,7 @@ In the order of reading: pantheon, name and original form; artwork; summary; the
 
 | Part | Component | Rule |
 |---|---|---|
-| Artwork and label | `Figure.astro` | Title, creator and date, then credit, licence and origin. An AI image says so in bold. No image yet: a grey field marked as a placeholder, in the draft build only |
+| Artwork and label | `Figure.astro` | Title, creator and date, then credit, licence and origin. An AI image says so in bold. The browser picks one of the sizes the build makes (section 6). No image yet: a grey field marked as a placeholder, in the draft build only |
 | Quote | `Quotes.astro`, `Quote.astro` | Set apart by its letters and a rule, never by colour alone, always with its passage. Our own translation is marked |
 | Note mark | `NoteMark.astro` | A raised number in the accent colour, read out as "Note 12". It never opens up the lines or starts one |
 | Sources | `Notes.astro` | One note per cited statement; the arrow leads back |
@@ -92,20 +92,31 @@ The family tree (phase 2), lists, search and the error link (M4) have no place m
 
 ## 6. Fonts, weight and checks
 
-Every file is self-hosted under the SIL Open Font License 1.1: see [`src/fonts/README.md`](../src/fonts/README.md). What a first visit to the page of Zeus downloads, without its artwork:
+Every file is self-hosted under the SIL Open Font License 1.1: see [`src/fonts/README.md`](../src/fonts/README.md). The site publishes the licence texts with the fonts, in `public/fonts/`. What a first visit to the page of Zeus downloads, without its artwork:
 
 | | Fonts | Page and styles |
 |---|---|---|
 | English | 129 kB | 11 kB |
 | Polish | 211 kB | 12 kB |
 
+**The artwork** is served as WebP, 480, 960 and 1600 px wide, made by the build from the stored file ([`CONTENT-FORMAT.md`](CONTENT-FORMAT.md), section 8). `srcset` offers them and `sizes` says how wide the design shows the artwork: 25.5 rem on a desktop (the column of 27 rem without the white mount), 26.5 rem below 60 rem, the width of the window less 4.5 rem on a phone. `width` and `height` keep its place free while it loads. A width changed in `design.css` is changed in `imageSizes` or `shownSize` (`src/lib/views.ts`) too. The coin of Zeus:
+
+| File | Size | Loaded, for example, by |
+|---|---|---|
+| 480 px | 34 kB | A desktop with an ordinary screen |
+| 960 px | 101 kB | A phone 390 px wide with a threefold screen; a desktop with a double one |
+| 1600 px | 207 kB | A larger phone, in a browser that always rounds up |
+
 | Check | Where |
 |---|---|
 | Every character of the name map, the guide's name tables, the content files and the interface texts, and all of polytonic Greek, Old Norse, macrons and Polish, has a glyph in every family and style | `tests/unit/fonts.test.ts` |
 | Contrast of every pair of colours for every accent; every pantheon has an accent | `tests/unit/design-values.test.ts` |
 | On the page of Zeus: axe (WCAG 2.2 A and AA) at 390 and 1280 px, no sideways scrolling at 320, 390, 768 and 1280 px, a visible focus on every link, no letter drawn by a font of the system. With other content put into that page: room for the name of each of the 42 gods in both languages, Latin set with its own letters, a tall artwork, the grey field of a missing one, a section, words longer than a column | `tests/browser/design/` |
+| `sizes` is the width the artwork has, from 320 to 1280 px; nothing moves while it loads; a phone loads one file, under 250 kB and sharp | `tests/browser/design/` |
+| A version is the whole picture in its own colours, with no text inside, and the same bytes each time | `tests/unit/images.test.ts` |
+| The public build holds the images of approved pages only, each as the build makes it of the approved file | `tools/check/built-site.ts` |
 | No letter of a public page is drawn by a font of the system | `tests/browser/own-fonts.spec.ts` |
-| The public build holds no font file but copies of those in `src/fonts/` | `tools/check/built-site.ts` |
+| The public build holds no font file but copies of those `src/styles/fonts.css` loads, and nothing packed into a stylesheet | `tools/check/built-site.ts` |
 
 A limit for the size of a page is set in task 4.8.
 
@@ -113,7 +124,7 @@ A limit for the size of a page is set in task 4.8.
 
 - [x] **Which design:** B, "Gallery" (gate G3, 2026-12-24).
 - [x] The three accent colours (2026-12-24).
-- [ ] The artwork of Zeus (task 3.4). The grey field is a placeholder of 4:5.
+- [x] The artwork of Zeus: the silver coin of the Cleveland Museum of Art (task 3.4, 2026-12-24). A page without an artwork still shows the grey field, in the draft only.
 - [ ] The two draft-only texts of the placeholder (`draft.placeholder`, `draft.placeholderCaption` in `src/i18n/`).
 
 Assumed by Claude: the artwork comes before the summary; a version without a title gets no heading.

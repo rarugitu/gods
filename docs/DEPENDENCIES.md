@@ -2,7 +2,7 @@
 
 Every tool and library the project uses, with the version installed and its licence. The rule is in [`CLAUDE.md`](../CLAUDE.md): a new dependency is named here, with its licence, in the same change that adds it.
 
-Last updated: 2026-12-24 (task 3.2: the fonts). The versions are the ones `package-lock.json` pins; licences are read from each package's own `package.json`.
+Last updated: 2026-12-24 (`sharp`, for the sizes of the images). The versions are the ones `package-lock.json` pins; licences are read from each package's own `package.json`.
 
 Nothing in these tables is sent to a visitor's browser, except the pages, styles, fonts and small scripts that Astro builds from this repository. The built site loads nothing from other servers.
 
@@ -11,8 +11,13 @@ Nothing in these tables is sent to a visitor's browser, except the pages, styles
 | Package | Version | Licence | What it is for |
 |---|---|---|---|
 | [`astro`](https://astro.build) | 7.5.3 | MIT | The site generator: builds the static pages in `dist/` from `src/`, and serves them locally (`dev`, `preview`) |
+| [`sharp`](https://sharp.pixelplumbing.com) | 0.35.6 | Apache-2.0 | Makes the smaller versions of the images (`tools/lib/images.ts`). Astro brings the same version in for its own image service, which the site does not use |
 | [`yaml`](https://eemeli.org/yaml/) | 2.9.1 | ISC | Reads the YAML files: the list of languages, the interface texts, the content files |
 | [`zod`](https://zod.dev) | 4.6.7 | MIT | Checks that data read from files has the expected shape, and says what is wrong when it does not |
+
+`sharp` does its work with **libvips** 8.18.8, which comes prebuilt in a package per system (`@img/sharp-libvips-linux-x64`, `@img/sharp-libvips-linux-arm64` and so on, 1.3.5, LGPL-3.0-or-later). That package also holds the libraries libvips uses, libwebp 1.6.0 (New BSD License) among them; its `README.md` lists the licence of each. They run during the build only: no part of them is in the site.
+
+`sharp` is pinned to one exact version in `package.json`, because another version may write other bytes for the same picture.
 
 ## Fonts
 

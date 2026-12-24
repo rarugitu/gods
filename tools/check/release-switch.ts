@@ -86,7 +86,12 @@ const RELEASED_PAGES = [
     "testian/testus/",
   ]),
 ].sort();
-const RELEASED_IMAGES = ["images/testus-statue.png"];
+/** The versions of a file 1000 px wide. The stored file is not among them. */
+const RELEASED_IMAGES = [
+  "images/testus-statue.1000.webp",
+  "images/testus-statue.480.webp",
+  "images/testus-statue.960.webp",
+];
 
 const DRAFT_PAGES = [
   ...FRAME,
@@ -110,8 +115,9 @@ const DRAFT_PAGES = [
 ].sort();
 const DRAFT_IMAGES = [
   "images/testia-lamp.svg",
-  "images/testus-statue.png",
-  "images/umbra-shade.svg",
+  ...RELEASED_IMAGES,
+  "images/umbra-shade.480.webp",
+  "images/umbra-shade.600.webp",
 ];
 
 /**
@@ -147,6 +153,9 @@ const DRAFT_BANNERS: Readonly<Record<string, readonly string[]>> = {
   "pl/testian/index.html": ["en:unapproved", "pl:unapproved"],
 };
 
+/** A text inside the image files of the fixture. No built file may hold it. */
+const INSIDE_IMAGES = "a note inside the image file";
+
 /** Words of fixture files that are NOT public. None may be in the released build. */
 const NEVER_RELEASED = [
   // mockish/umbra: approved, but its image is not
@@ -176,6 +185,8 @@ const NEVER_RELEASED = [
   "Is the present tense acceptable here?",
   "not that she still does",
   "A woman counting beside a lamp",
+  // inside the image files, that of a public page included
+  INSIDE_IMAGES,
 ];
 
 /** Words of every fixture file. None may be in the unreleased build. */
@@ -427,7 +438,7 @@ function built(build: Build): string[] {
       ];
 }
 
-function main(): number {
+async function main(): Promise<number> {
   const findings = new Findings();
   const config = loadSiteConfig();
   rmSync(OUT, { recursive: true, force: true });
@@ -447,6 +458,17 @@ function main(): number {
     model.problems.map((problem) => `${problem.file}: ${problem.message}`),
   );
   const options = publicCheckOptions(model);
+  const stored = join(FIXTURE, "content", "images");
+  findings.group(
+    "the large images of the fixture have a text inside, which a build must drop",
+    sameList(
+      "file with that text",
+      filesWith(stored, [INSIDE_IMAGES]).map(
+        (line) => line.split(" ")[0] ?? "",
+      ),
+      [`${stored}/testus-statue.png`, `${stored}/umbra-shade.png`],
+    ),
+  );
 
   // (a) The public build before the release.
   console.log('\nPublic build, released: false ("coming soon")');
@@ -500,10 +522,10 @@ function main(): number {
         ...sameList("image", files.images, RELEASED_IMAGES),
       ],
     );
-    const generic = releasedFiles(model);
+    const generic = await releasedFiles(model);
     findings.group("the generic rule names the same pages and images", [
       ...sameList("page", generic.pages, RELEASED_PAGES),
-      ...sameList("image", generic.images, RELEASED_IMAGES),
+      ...sameList("image", [...generic.images.keys()], RELEASED_IMAGES),
     ]);
     findings.group(
       "no file of it holds a word of a page, entry or image that is not public",
@@ -543,7 +565,7 @@ function main(): number {
       for (const element of scanHtml(
         readFileSync(join(directory, file), "utf8"),
       )) {
-        for (const name of ["href", "src"]) {
+        for (const name of ["href", "src", "srcset"]) {
           const value = element.attributes.get(name) ?? "";
           for (const part of NEVER_LINKED) {
             if (value.includes(part)) {
@@ -570,7 +592,7 @@ function main(): number {
       "no link leads to anything that is not public, and a public entry is linked",
       linked,
     );
-    const result = checkReleased(directory, model, options);
+    const result = await checkReleased(directory, model, options);
     findings.group(
       `the generic rules hold: no draft banner, no "noindex", no text of a file that is not public (${result.needles} looked for)`,
       [
@@ -626,8 +648,13 @@ function main(): number {
       "the generic rules hold",
       builtProblems(
         directory,
-        checkReleased(directory, introModel, publicCheckOptions(introModel))
-          .problems,
+        (
+          await checkReleased(
+            directory,
+            introModel,
+            publicCheckOptions(introModel),
+          )
+        ).problems,
       ),
     );
     findings.group(
@@ -650,6 +677,10 @@ function main(): number {
       ...sameList("page", files.pages, DRAFT_PAGES),
       ...sameList("image", files.images, DRAFT_IMAGES),
     ]);
+    findings.group(
+      "no text from inside an image file is in it",
+      filesWith(directory, [INSIDE_IMAGES]),
+    );
     const banners: string[] = [];
     const noindex: string[] = [];
     for (const file of files.pages) {
@@ -750,5 +781,5 @@ function main(): number {
 }
 
 if (import.meta.main) {
-  process.exitCode = main();
+  process.exitCode = await main();
 }

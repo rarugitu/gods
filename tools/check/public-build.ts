@@ -13,8 +13,9 @@
 //                     any file of the build
 //   released: true    the pages of the files that are approved in every
 //                     language, in every language, and no other page; no
-//                     sentence, quote or image of any other file; and no
-//                     file that still says "coming soon"
+//                     sentence, quote or image of any other file; every
+//                     image as the build makes it of the approved file; and
+//                     no file that still says "coming soon"
 //
 // In both states: no file besides these but the stylesheets, the site's own
 // fonts and the files of public/; no draft banner, no mark of the draft
@@ -33,8 +34,8 @@ import { loadSiteConfig } from "../lib/site.ts";
 import {
   checkComingSoon,
   checkReleased,
-  digestOf,
   formatBuiltProblem,
+  ownFontDigests,
 } from "./built-site.ts";
 import type { PublicCheckOptions, PublicCheckResult } from "./built-site.ts";
 import { isDirectory, listFiles } from "./files.ts";
@@ -55,15 +56,12 @@ export function publicCheckOptions(
   repository: string = process.cwd(),
 ): PublicCheckOptions {
   const publicDir = join(repository, "public");
-  const fontDir = join(repository, "src", "fonts");
   const texts = model.languages.map((language) =>
     loadInterfaceTexts(language.code, repository),
   );
   return {
     publicFiles: existsSync(publicDir) ? listFiles(publicDir) : [],
-    fontDigests: listFiles(fontDir)
-      .filter((file) => file.endsWith(".woff2"))
-      .map((file) => digestOf(join(fontDir, file))),
+    fontDigests: ownFontDigests(join(repository, "src/styles/fonts.css")),
     // The tagline is not among them: the bare address prints it in any state.
     comingSoonTexts: texts.flatMap(({ comingSoon }) => [
       comingSoon.title,
@@ -125,7 +123,7 @@ export function report(
   return 0;
 }
 
-function main(argv: readonly string[]): number {
+async function main(argv: readonly string[]): Promise<number> {
   const directory = argv[0] ?? "dist";
   const label = "Public-build check";
   if (
@@ -151,7 +149,7 @@ function main(argv: readonly string[]): number {
         label,
         directory,
         "the released site (approved pages only)",
-        checkReleased(directory, model, options),
+        await checkReleased(directory, model, options),
       )
     : report(
         label,
@@ -162,5 +160,5 @@ function main(argv: readonly string[]): number {
 }
 
 if (import.meta.main) {
-  process.exitCode = main(process.argv.slice(2));
+  process.exitCode = await main(process.argv.slice(2));
 }

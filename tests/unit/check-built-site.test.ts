@@ -26,6 +26,7 @@ import {
   isPublic,
   needlesOf,
   normaliseForSearch,
+  ownFontDigests,
   releasedFiles,
   searchableTexts,
   withoutAllowed,
@@ -33,6 +34,7 @@ import {
 } from "../../tools/check/built-site.ts";
 import type { PublicCheckOptions } from "../../tools/check/built-site.ts";
 import { allDocs, docByKey, loadContent } from "../../tools/lib/content.ts";
+import { servedBytes, servedImage } from "../../tools/lib/images.ts";
 
 const model = loadContent(
   join(process.cwd(), "tests", "fixtures", "site-content"),
@@ -58,7 +60,7 @@ after(() => {
 });
 
 /** Writes a built site into a temporary directory. */
-function site(files: Readonly<Record<string, string>>): string {
+function site(files: Readonly<Record<string, string | Buffer>>): string {
   const directory = mkdtempSync(join(tmpdir(), "numina-built-"));
   temporary.push(directory);
   for (const [file, content] of Object.entries(files)) {
@@ -71,6 +73,18 @@ function site(files: Readonly<Record<string, string>>): string {
 const page = (body: string, head = ""): string =>
   `<!doctype html><html lang="en"><head><title>Numina</title>${head}</head><body><main>${body}</main></body></html>`;
 const NOINDEX = '<meta name="robots" content="noindex">';
+
+/** The files the build makes of the one image that is public, `testus-statue`. */
+const STATUE: Readonly<Record<string, Buffer>> = await (async () => {
+  const image = model.images.get("testus-statue");
+  assert.ok(image !== undefined);
+  const { source, files } = await servedImage(model, image);
+  const built: Record<string, Buffer> = {};
+  for (const file of files) {
+    built[`images/${file.name}`] = await servedBytes(source, file);
+  }
+  return built;
+})();
 
 /** The "coming soon" site as the build makes it. */
 const COMING_SOON: Readonly<Record<string, string>> = {
@@ -245,7 +259,7 @@ test("addresses become files, and every build has its frame", () => {
   ]);
 });
 
-test("public is: approved in every language, the image too", () => {
+test("public is: approved in every language, the image too", async () => {
   assert.deepEqual(
     allDocs(model)
       .filter((doc) => isPublic(model, doc))
@@ -259,25 +273,34 @@ test("public is: approved in every language, the image too", () => {
       "page:home",
     ],
   );
-  assert.deepEqual(releasedFiles(model), {
-    pages: [
-      "404.html",
-      "en/about/index.html",
-      "en/glossary/index.html",
-      "en/index.html",
-      "en/testian/index.html",
-      "en/testian/sample-sisters/index.html",
-      "en/testian/testus/index.html",
-      "index.html",
-      "pl/about/index.html",
-      "pl/glossary/index.html",
-      "pl/index.html",
-      "pl/testian/index.html",
-      "pl/testian/sample-sisters/index.html",
-      "pl/testian/testus/index.html",
-    ],
-    images: ["images/testus-statue.png"],
-  });
+  const { pages, images } = await releasedFiles(model);
+  assert.deepEqual(
+    { pages, images: [...images.keys()] },
+    {
+      pages: [
+        "404.html",
+        "en/about/index.html",
+        "en/glossary/index.html",
+        "en/index.html",
+        "en/testian/index.html",
+        "en/testian/sample-sisters/index.html",
+        "en/testian/testus/index.html",
+        "index.html",
+        "pl/about/index.html",
+        "pl/glossary/index.html",
+        "pl/index.html",
+        "pl/testian/index.html",
+        "pl/testian/sample-sisters/index.html",
+        "pl/testian/testus/index.html",
+      ],
+      // The versions the build makes, not the stored testus-statue.png.
+      images: [
+        "images/testus-statue.1000.webp",
+        "images/testus-statue.480.webp",
+        "images/testus-statue.960.webp",
+      ],
+    },
+  );
 });
 
 test('the "coming soon" site passes', () => {
@@ -309,6 +332,9 @@ test("before the release a missing start page fails", () => {
 test("before the release any other file fails: an image, a data file, a search index", () => {
   for (const file of [
     "images/testus-statue.png",
+    "images/testus-statue.480.webp",
+    "images/umbra-shade.480.webp",
+    "images/unknown.webp",
     "search-index.json",
     "sitemap.xml",
     "_astro/page.abc.js",
@@ -345,6 +371,12 @@ test("before the release a text of the content fails wherever it stands", () => 
         '<img alt="A marble figure of a bearded god who holds a checkered&#32;staff.">',
       ),
       /image.*A marble figure of a bearded god/,
+    ],
+    // The address of a version of an image, whatever its width.
+    [
+      "en/index.html",
+      page('<img alt="" src="/images/umbra-shade.777.webp">'),
+      /image:umbra-shade.*image.*"images\/umbra-shade\."/,
     ],
     // In a description of the page.
     [
@@ -428,30 +460,31 @@ test("a public build with a mark of the draft preview fails", () => {
 });
 
 /** A released site of the fixture: every expected file, each with words of its own. */
-function releasedSite(extra: Readonly<Record<string, string>> = {}): string {
-  const expected = releasedFiles(model);
-  const files: Record<string, string> = { ...COMING_SOON };
+async function releasedSite(
+  extra: Readonly<Record<string, string | Buffer>> = {},
+): Promise<string> {
+  const expected = await releasedFiles(model);
+  const files: Record<string, string | Buffer> = { ...COMING_SOON, ...STATUE };
   for (const file of expected.pages) {
     files[file] = page("Testus", file === "404.html" ? NOINDEX : "");
   }
-  for (const file of expected.images) files[file] = "PNG";
   return site({ ...files, ...extra });
 }
 
-test("after the release the pages of public files pass, and a name may be plain text", () => {
-  const directory = releasedSite({
+test("after the release the pages of public files pass, and a name may be plain text", async () => {
+  const directory = await releasedSite({
     // The public page names its sister, who has no public page.
     "en/testian/testus/index.html": page(
       "He keeps the lamp, and his sister Testia counts the trials. See the Mockish Testus. Spark Jar.",
     ),
   });
-  const result = checkReleased(directory, model, OPTIONS);
+  const result = await checkReleased(directory, model, OPTIONS);
   assert.deepEqual(messages(result.problems), []);
   assert.equal(result.pages, 14);
   assert.ok(result.needles > 20);
 });
 
-test("after the release a page that is not public fails, in any language", () => {
+test("after the release a page that is not public fails, in any language", async () => {
   for (const file of [
     "en/mockish/testus/index.html",
     "pl/mockish/testus/index.html",
@@ -462,47 +495,121 @@ test("after the release a page that is not public fails, in any language", () =>
     "preview/en/index.html",
   ]) {
     const problems = messages(
-      checkReleased(releasedSite({ [file]: page("x") }), model, OPTIONS)
-        .problems,
+      (
+        await checkReleased(
+          await releasedSite({ [file]: page("x") }),
+          model,
+          OPTIONS,
+        )
+      ).problems,
     );
     assert.deepEqual(problems, [`${file}: this page must not be in the build`]);
   }
 });
 
-test("after the release an image of a page that is not public fails", () => {
+test("after the release an image of a page that is not public fails", async () => {
+  // The stored file, and the versions a build could make of it.
+  for (const name of [
+    "umbra-shade.png",
+    "umbra-shade.480.webp",
+    "umbra-shade.600.webp",
+    "testia-lamp.svg",
+  ]) {
+    const file = `images/${name}`;
+    const problems = messages(
+      (await checkReleased(await releasedSite({ [file]: "x" }), model, OPTIONS))
+        .problems,
+    );
+    assert.ok(
+      problems[0]?.startsWith(`${file}: this file must not be in the build`),
+      problems.join(" | "),
+    );
+    // Its name gives it away as well.
+    const key = `image:${name.slice(0, name.indexOf("."))}`;
+    assert.ok(
+      problems[1]?.startsWith(`${file}: holds a text of ${key}`),
+      problems.join(" | "),
+    );
+  }
+});
+
+test("after the release a page that names a version of such an image fails", async () => {
+  const directory = await releasedSite({
+    "en/about/index.html": page(
+      '<img alt="" src="/a.webp" srcset="/images/umbra-shade.480.webp 480w">',
+    ),
+  });
   const problems = messages(
-    checkReleased(
-      releasedSite({ "images/umbra-shade.svg": "<svg/>" }),
-      model,
-      OPTIONS,
-    ).problems,
+    (await checkReleased(directory, model, OPTIONS)).problems,
   );
-  assert.equal(problems.length, 2);
+  assert.equal(problems.length, 1, problems.join(" | "));
   assert.match(
     problems[0] ?? "",
-    /^images\/umbra-shade\.svg: this file must not be in the build/,
-  );
-  // Its name gives it away as well.
-  assert.match(
-    problems[1] ?? "",
-    /^images\/umbra-shade\.svg: holds a text of image:umbra-shade/,
+    /^en\/about\/index\.html: holds a text of image:umbra-shade/,
   );
 });
 
-test("after the release a missing public page fails", () => {
-  const expected = releasedFiles(model);
-  const files: Record<string, string> = { ...COMING_SOON };
+test("after the release a public image is there in the versions of the build only", async () => {
+  // The stored file, a width the build does not make, another format.
+  for (const file of [
+    "images/testus-statue.png",
+    "images/testus-statue.1600.webp",
+    "images/testus-statue.480.jpg",
+    "images/deep/testus-statue.480.webp",
+  ]) {
+    const problems = messages(
+      (await checkReleased(await releasedSite({ [file]: "x" }), model, OPTIONS))
+        .problems,
+    );
+    assert.equal(problems.length, 1, problems.join(" | "));
+    assert.ok(
+      problems[0]?.startsWith(`${file}: this file must not be in the build`),
+    );
+  }
+  const { "images/testus-statue.960.webp": _removed, ...rest } = STATUE;
+  const directory = await releasedSite();
+  rmSync(join(directory, "images"), { recursive: true });
+  mkdirSync(join(directory, "images"));
+  for (const [file, bytes] of Object.entries(rest)) {
+    writeFileSync(join(directory, file), bytes);
+  }
+  assert.deepEqual(
+    messages((await checkReleased(directory, model, OPTIONS)).problems),
+    ["images/testus-statue.960.webp: is missing from the build"],
+  );
+});
+
+test("after the release another picture under the name of a public image fails", async () => {
+  const umbra = model.images.get("umbra-shade");
+  assert.ok(umbra !== undefined);
+  const { source, files } = await servedImage(model, umbra);
+  const [smallest] = files;
+  assert.ok(smallest !== undefined);
+  const file = "images/testus-statue.480.webp";
+  const directory = await releasedSite({
+    [file]: await servedBytes(source, smallest),
+  });
+  assert.deepEqual(
+    messages((await checkReleased(directory, model, OPTIONS)).problems),
+    [
+      `${file}: this picture must not be in the build: it is not what the build makes of the approved image file`,
+    ],
+  );
+});
+
+test("after the release a missing public page fails", async () => {
+  const expected = await releasedFiles(model);
+  const files: Record<string, string | Buffer> = { ...COMING_SOON, ...STATUE };
   for (const file of expected.pages)
     files[file] = page("x", file === "404.html" ? NOINDEX : "");
-  for (const file of expected.images) files[file] = "PNG";
   delete files["pl/testian/testus/index.html"];
   assert.deepEqual(
-    messages(checkReleased(site(files), model, OPTIONS).problems),
+    messages((await checkReleased(site(files), model, OPTIONS)).problems),
     ["pl/testian/testus/index.html: is missing from the build"],
   );
 });
 
-test("after the release a sentence, a quote or an alt text of a file that is not public fails", () => {
+test("after the release a sentence, a quote or an alt text of a file that is not public fails", async () => {
   const cases: readonly (readonly [string, RegExp])[] = [
     // An English page approved in English only.
     [
@@ -530,9 +637,11 @@ test("after the release a sentence, a quote or an alt text of a file that is not
     ["Is the present tense acceptable here?", /testian\/testus.*internal/],
   ];
   for (const [words, expected] of cases) {
-    const directory = releasedSite({ "en/about/index.html": page(words) });
+    const directory = await releasedSite({
+      "en/about/index.html": page(words),
+    });
     const problems = messages(
-      checkReleased(directory, model, OPTIONS).problems,
+      (await checkReleased(directory, model, OPTIONS)).problems,
     );
     assert.equal(problems.length, 1, `${words}: ${problems.join(" | ")}`);
     assert.match(
@@ -543,8 +652,8 @@ test("after the release a sentence, a quote or an alt text of a file that is not
   }
 });
 
-test('after the release a page that still says "coming soon" fails', () => {
-  const directory = releasedSite({
+test('after the release a page that still says "coming soon" fails', async () => {
+  const directory = await releasedSite({
     // The description of the bare address, in an attribute.
     "index.html": page(
       "Numina",
@@ -553,7 +662,7 @@ test('after the release a page that still says "coming soon" fails', () => {
     "pl/index.html": page("<h1>Numina</h1><p>The site is being built.</p>"),
   });
   assert.deepEqual(
-    messages(checkReleased(directory, model, OPTIONS).problems),
+    messages((await checkReleased(directory, model, OPTIONS)).problems),
     [
       'index.html: still says that the site is to come, after the release: "Numina: gods that do not exist. Coming soon."',
       'pl/index.html: still says that the site is to come, after the release: "The site is being built."',
@@ -570,15 +679,15 @@ test('after the release a page that still says "coming soon" fails', () => {
   );
 });
 
-test("after the release a draft banner or a noindex fails", () => {
-  const directory = releasedSite({
+test("after the release a draft banner or a noindex fails", async () => {
+  const directory = await releasedSite({
     "en/testian/testus/index.html": page(
       '<div class="draft-banner">Draft</div>',
       NOINDEX,
     ),
   });
   assert.deepEqual(
-    messages(checkReleased(directory, model, OPTIONS).problems),
+    messages((await checkReleased(directory, model, OPTIONS)).problems),
     [
       "en/testian/testus/index.html: carries the draft banner",
       'en/testian/testus/index.html: tells search engines to leave it out ("noindex"), which only the draft preview and the "not found" page do',
@@ -586,16 +695,48 @@ test("after the release a draft banner or a noindex fails", () => {
   );
 });
 
-test("before and after the release the build may hold the site's own fonts, and no other", () => {
+test("nothing is packed into a stylesheet", async () => {
+  const directory = site(COMING_SOON);
+  for (const address of [
+    'url("data:font/woff2;base64,VW1icmE=")',
+    "url(data:image/svg+xml,%3Csvg%3E)",
+  ]) {
+    writeFileSync(join(directory, "_astro/packed.css"), `a{src:${address}}`);
+    assert.deepEqual(
+      messages((await checkComingSoon(directory, model, OPTIONS)).problems),
+      [
+        '_astro/packed.css: this stylesheet holds a "data:" address: a font or a picture must be a file of its own, so that it can be checked',
+      ],
+    );
+  }
+});
+
+test("the site's own fonts are those its stylesheet loads, and each is a font", () => {
+  const digests = ownFontDigests("src/styles/fonts.css");
+  assert.equal(digests.length, 12);
+  assert.ok(digests.includes(digestOf(FONT)));
+
+  const directory = mkdtempSync(join(tmpdir(), "numina-fonts-"));
+  temporary.push(directory);
+  const stylesheet = join(directory, "fonts.css");
+  writeFileSync(join(directory, "notes.woff2"), "Umbra is the god of shade.");
+  writeFileSync(stylesheet, '@font-face{src:url("./notes.woff2")}');
+  assert.throws(() => ownFontDigests(stylesheet), /it is no WOFF2 file/);
+});
+
+test("before and after the release the build may hold the site's own fonts, and no other", async () => {
   const states = [
     { check: checkComingSoon, make: () => site(COMING_SOON) },
     { check: checkReleased, make: () => releasedSite() },
   ];
   for (const { check, make } of states) {
-    const directory = make();
+    const directory = await make();
     // Under the name the build gives it.
     copyFileSync(FONT, join(directory, "_astro/latin-normal.Bo_j9asI.woff2"));
-    assert.deepEqual(messages(check(directory, model, OPTIONS).problems), []);
+    assert.deepEqual(
+      messages((await check(directory, model, OPTIONS)).problems),
+      [],
+    );
 
     // Another font, or anything else that calls itself one.
     for (const [file, content] of [
@@ -603,9 +744,12 @@ test("before and after the release the build may hold the site's own fonts, and 
       ["_astro/notes.abc123.woff2", "Umbra is the Mockish god of shade."],
     ] as const) {
       writeFileSync(join(directory, file), content);
-      assert.deepEqual(messages(check(directory, model, OPTIONS).problems), [
-        `${file}: this file must not be in the build: it is none of the site's own fonts (src/fonts/)`,
-      ]);
+      assert.deepEqual(
+        messages((await check(directory, model, OPTIONS)).problems),
+        [
+          `${file}: this file must not be in the build: it is none of the site's own fonts (src/fonts/)`,
+        ],
+      );
       rmSync(join(directory, file));
     }
 
@@ -620,7 +764,9 @@ test("before and after the release the build may hold the site's own fonts, and 
       "fonts/a.woff2",
     ];
     for (const file of elsewhere) copyFileSync(FONT, join(directory, file));
-    const problems = messages(check(directory, model, OPTIONS).problems);
+    const problems = messages(
+      (await check(directory, model, OPTIONS)).problems,
+    );
     for (const file of elsewhere) {
       assert.ok(
         problems.some((problem) =>
@@ -659,7 +805,12 @@ test("the file set allows stylesheets, public files and expected images, and not
     messages(
       checkFileSet(
         directory,
-        { pages: ["index.html"], images: ["images/a.png"] },
+        {
+          pages: ["index.html"],
+          images: new Map([
+            ["images/a.png", digestOf(join(directory, "images/a.png"))],
+          ]),
+        },
         OPTIONS,
       ),
     ).map((line) => line.split(":")[0]),
