@@ -5,8 +5,8 @@
 This sheet is the record of the check of the **English** text: every statement with the passages it rests on, a link to each scan page, and the checker's verdict. It records no approval: [how a text is approved](#approval).
 
 - **File:** `roman/jupiter`, [`content/gods/roman/jupiter.yaml`](../../../content/gods/roman/jupiter.yaml) · god page · Roman
-- **State:** English: pre-checked, not approved · Polish: written, not approved
-- **Check of this very text:** ⚠️ no checker has stamped this text
+- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
+- **Check of this very text:** ✅ a checker read this very text on 2026-12-24
 - **Statements:** 63 (33 sentences, 5 domains, 5 symbols, 20 relatives)
 - **Checker's verdicts:** 63 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
 - **Flags:** 0 open · 12 answered
@@ -1411,7 +1411,7 @@ Every part of the page template is filled, or marked as not known from the sourc
 The image has a record and an approval of its own.
 
 - **Record:** `image:jupiter-statuette-met`, [`content/images/jupiter-statuette-met.yaml`](../../../content/images/jupiter-statuette-met.yaml)
-- **State:** English: written, not approved · Polish: written, not approved
+- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
 
 <img src="../../../content/images/jupiter-statuette-met.jpg" alt="Bronze statuette of Jupiter Capitolinus: a bearded man sits bare-chested, a cloak over his legs and left shoulder, left arm raised, a short ridged object in his right hand." width="360">
 
@@ -1462,13 +1462,8 @@ The fingerprint does not cover the checker's verdicts and the flags: they are no
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `roman/jupiter` | `en` | `sha256:08b3bc07ad0a58fc22d0e50f3bfdc20e7efdf13926823f71e2deb094a8b9697b` | pre-checked, not approved | ⚠️ no checker has stamped this text |
-| `image:jupiter-statuette-met` | `en` | `sha256:bb89d3b7567f0e36d3723bb4d9c2f3a306ed1f1c2107c8a9e2e1cac1741f41fd` | written, not approved | ⚠️ no checker has stamped this text |
-
-What an approval by the checks still lacks:
-
-- `roman/jupiter`: no checker has stamped this text
-- `image:jupiter-statuette-met`: no checker has stamped this text
+| `roman/jupiter` | `en` | `sha256:08b3bc07ad0a58fc22d0e50f3bfdc20e7efdf13926823f71e2deb094a8b9697b` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
+| `image:jupiter-statuette-met` | `en` | `sha256:bb89d3b7567f0e36d3723bb4d9c2f3a306ed1f1c2107c8a9e2e1cac1741f41fd` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint roman/jupiter en` prints it from the content file.
 

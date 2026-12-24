@@ -5,9 +5,9 @@
 This sheet is the record of the language check of the **Polish** text. That check covers **language and name forms only**: the claims and their passages are on the [English sheet](zeus.en.md). Each row sets the English text beside its translation. The sheet records no approval: [how a text is approved](#approval).
 
 - **File:** `greek/zeus`, [`content/gods/greek/zeus.yaml`](../../../content/gods/greek/zeus.yaml)
-- **English text, which must be approved first:** ⚠️ not approved
-- **State:** English: pre-checked, not approved · Polish: written, not approved
-- **Language check of this very text:** ⚠️ no checker has stamped this text
+- **English text, which must be approved first:** ✅ approved by the checks on 2026-12-24
+- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
+- **Language check of this very text:** ✅ a checker read this very text on 2026-12-24
 - **Sentences:** 69 · **texts without a Polish form:** 0
 - **Notes of the language check:** 0 open · 3 answered
 - **Quotes shown on the Polish page:** 3
@@ -15,7 +15,7 @@ This sheet is the record of the language check of the **Polish** text. That chec
 
 ## <a id="contents"></a>Contents
 
-- [Needs attention](#attention) (2)
+- [Needs attention](#attention) (0)
 - [Names and titles](#sec-names)
 - [Sentences](#sec-sentences)
 - [Citations](#sec-citations)
@@ -27,8 +27,7 @@ This sheet is the record of the language check of the **Polish** text. That chec
 
 ## <a id="attention"></a>Needs attention
 
-- ⚠️ **The English text is not approved**. The Polish text is translated from the approved English text, so that one comes first.
-- ⚠️ **The English text is not approved** (`image:zeus-tetradrachm-cleveland`). The Polish text is translated from the approved English text, so that one comes first.
+Nothing on this sheet is marked for attention.
 
 ## <a id="sec-names"></a>Names and titles
 
@@ -369,7 +368,7 @@ Shown on the Polish page:
 ## <a id="sec-image"></a>Image
 
 - **Record:** `image:zeus-tetradrachm-cleveland`, [`content/images/zeus-tetradrachm-cleveland.yaml`](../../../content/images/zeus-tetradrachm-cleveland.yaml)
-- **State:** English: written, not approved · Polish: written, not approved
+- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
 
 <img src="../../../content/images/zeus-tetradrachm-cleveland.jpg" alt="Srebrna moneta: brodaty mężczyzna z nagim torsem siedzi, trzyma orła i długą laskę; pod orłem przednia połowa skrzydlatego konia, po prawej greckie litery. Tetradrachma: Zeus (rewers)." width="360">
 
@@ -388,7 +387,7 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 
 ### <a id="g-aegis"></a>aegis (`glossary:aegis`)
 
-- **State:** English: approved by the owner on 2026-12-24 · Polish: written, not approved
+- **State:** English: approved by the owner on 2026-12-24 · Polish: approved by the checks on 2026-12-24
 
 |   | English | Polish |
 |---|---|---|
@@ -402,7 +401,7 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 
 ### <a id="g-olympus"></a>Olympus (`glossary:olympus`)
 
-- **State:** English: approved by the owner on 2026-12-24 · Polish: written, not approved
+- **State:** English: approved by the owner on 2026-12-24 · Polish: approved by the checks on 2026-12-24
 
 |   | English | Polish |
 |---|---|---|
@@ -416,7 +415,7 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 
 ### <a id="g-tartarus"></a>Tartarus (`glossary:tartarus`)
 
-- **State:** English: approved by the owner on 2026-12-24 · Polish: written, not approved
+- **State:** English: approved by the owner on 2026-12-24 · Polish: approved by the checks on 2026-12-24
 
 |   | English | Polish |
 |---|---|---|
@@ -431,7 +430,7 @@ The same in every language: Τάρταρος (`grc`, Ancient Greek).
 
 ### <a id="g-titans"></a>Titans (`glossary:titans`)
 
-- **State:** English: approved by the owner on 2026-12-24 · Polish: written, not approved
+- **State:** English: approved by the owner on 2026-12-24 · Polish: approved by the checks on 2026-12-24
 
 |   | English | Polish |
 |---|---|---|
@@ -450,25 +449,16 @@ The conditions are checked, and the approval is recorded, by `node tools/content
 
 An approval stores the fingerprint below. A fingerprint is computed from what a reader of the Polish page sees: the names, the sentences, the citations and the quotes the page shows, as they stand on this sheet. So the approval belongs to this text and to no other: if a word of it changes afterwards, the fingerprint no longer matches, the approval counts as stale and the build fails until the change is checked and approved again.
 
-This review covers language and name forms only, so this fingerprint does not cover the evidence: the volume and the scan pages of a citation, and the stored passages that the Polish page does not print. Those belong to the approval of the English text, which is given claim by claim against the passages and goes stale when one of them changes; the Polish approval then waits until the English text is approved again. The stamp of the language check also names the English text the translation was compared with: when a word of that text changes, the Polish text is checked again.
+This review covers language and name forms only, so this fingerprint does not cover the evidence: the volume and the scan pages of a citation, and the stored passages that the Polish page does not print. Those belong to the approval of the English text, which is given claim by claim against the passages and goes stale when one of them changes; the Polish approval then waits until the English text is approved again. The stamp of the language check also names the English text the translation was compared with: when a word of that text changes, or the stored words of a quote that the Polish page shows, the Polish text is checked again.
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `greek/zeus` | `pl` | `sha256:bc9394eb542f45099ec18d4efda97d6e413250e12255734e83c12b6a106c4908` | written, not approved | ⚠️ no checker has stamped this text |
-| `glossary:aegis` | `pl` | `sha256:270c22e6d80bf2a214613953c710abf6c7051d1f2c09820176599667ab5296c2`<br>recorded with `with: greek/zeus` | written, not approved | ⚠️ no checker has stamped this text |
-| `glossary:olympus` | `pl` | `sha256:8261eff46c3a8005f3223fd55b9ba10f4214b1f827a983680a7e498234369b2e`<br>recorded with `with: greek/zeus` | written, not approved | ⚠️ no checker has stamped this text |
-| `glossary:tartarus` | `pl` | `sha256:8baa76683f77e9d4a22f6362f64a29ece42ce06e264a084b6357ab9b2bbab8d2`<br>recorded with `with: greek/zeus` | written, not approved | ⚠️ no checker has stamped this text |
-| `glossary:titans` | `pl` | `sha256:279037b56084c687b1a0ed37780a08a8409f819c450dc197f6ff0106b9ed0cf2`<br>recorded with `with: greek/zeus` | written, not approved | ⚠️ no checker has stamped this text |
-| `image:zeus-tetradrachm-cleveland` | `pl` | `sha256:2e5ff5c20dfe0713e6891814e122618588aab8c0e644c7af9afff32538309abd` | written, not approved | ⚠️ no checker has stamped this text |
-
-What an approval by the checks still lacks:
-
-- `greek/zeus`: no checker has stamped this text; not approved in "en"
-- `glossary:aegis`: no checker has stamped this text
-- `glossary:olympus`: no checker has stamped this text
-- `glossary:tartarus`: no checker has stamped this text
-- `glossary:titans`: no checker has stamped this text
-- `image:zeus-tetradrachm-cleveland`: no checker has stamped this text; not approved in "en"
+| `greek/zeus` | `pl` | `sha256:bc9394eb542f45099ec18d4efda97d6e413250e12255734e83c12b6a106c4908` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
+| `glossary:aegis` | `pl` | `sha256:270c22e6d80bf2a214613953c710abf6c7051d1f2c09820176599667ab5296c2`<br>recorded with `with: greek/zeus` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
+| `glossary:olympus` | `pl` | `sha256:8261eff46c3a8005f3223fd55b9ba10f4214b1f827a983680a7e498234369b2e`<br>recorded with `with: greek/zeus` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
+| `glossary:tartarus` | `pl` | `sha256:8baa76683f77e9d4a22f6362f64a29ece42ce06e264a084b6357ab9b2bbab8d2`<br>recorded with `with: greek/zeus` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
+| `glossary:titans` | `pl` | `sha256:279037b56084c687b1a0ed37780a08a8409f819c450dc197f6ff0106b9ed0cf2`<br>recorded with `with: greek/zeus` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
+| `image:zeus-tetradrachm-cleveland` | `pl` | `sha256:2e5ff5c20dfe0713e6891814e122618588aab8c0e644c7af9afff32538309abd` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint greek/zeus pl` prints it from the content file.
 

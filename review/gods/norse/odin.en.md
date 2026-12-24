@@ -5,14 +5,14 @@
 This sheet is the record of the check of the **English** text: every statement with the passages it rests on, a link to each scan page, and the checker's verdict. It records no approval: [how a text is approved](#approval).
 
 - **File:** `norse/odin`, [`content/gods/norse/odin.yaml`](../../../content/gods/norse/odin.yaml) · god page · Norse
-- **State:** English: pre-checked, not approved · Polish: written, not approved
-- **Check of this very text:** ⚠️ no checker has stamped this text
+- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
+- **Check of this very text:** ✅ a checker read this very text on 2026-12-24
 - **Statements:** 86 (60 sentences, 4 domains, 5 symbols, 17 relatives)
 - **Checker's verdicts:** 86 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
 - **Flags:** 0 open · 11 answered
 - **Also:** 0 exempt sentences · 1 resting only on our own translation · 0 with a citation that quotes no passage
 - **Quoted passages:** 200; 198 found word for word on the cited scan page, ⚠️ **2 not**
-- **Fingerprint of the English text and its evidence:** `sha256:aa43d4de0e875462647fb85a864aee09f821b4f35cd8c66e343f2556a80b80f1`
+- **Fingerprint of the English text and its evidence:** `sha256:9b8cc1dfc8142ed67d54154ac0fa7f3373f6e8ff065c9095653f16d5e57f8b2a`
 
 ## <a id="contents"></a>Contents
 
@@ -952,7 +952,7 @@ Belongs to the variant [`v-king`](#var-v-king), not to the main version.
 
   ⚠️ volume "edda-lelewel-1828" has no recognised text: it is read from the page images
 
-  > gdym się z Odinem rozpierał, moją wymową. Ty zawsze najmędrszy z ludzi!
+  > Ty zawsze najmędrszy z ludzi!
 
   ❔ **Read from the page image**: the scan has no recognised text, so no script can find these words. To be proofread against the image.
 
@@ -1775,7 +1775,7 @@ Every part of the page template is filled, or marked as not known from the sourc
 The image has a record and an approval of its own.
 
 - **Record:** `image:odin-watercolour-smk`, [`content/images/odin-watercolour-smk.yaml`](../../../content/images/odin-watercolour-smk.yaml)
-- **State:** English: written, not approved · Polish: written, not approved
+- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
 
 <img src="../../../content/images/odin-watercolour-smk.jpg" alt="Watercolour of a bearded man in a blue cloak, seated with a spear between two dark birds and two wolves, in a border of interlaced plants and animals: Odin." width="360">
 
@@ -1801,7 +1801,7 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 ### <a id="g-asgard"></a>Asgard (`glossary:asgard`)
 
 - **File:** [`content/glossary/asgard.yaml`](../../../content/glossary/asgard.yaml) · Place · Norse
-- **State:** English: pre-checked, not approved · Polish: written, not approved
+- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
 - **Term:** Asgard
 
 #### <a id="g-asgard--g1"></a>`g1`
@@ -1857,7 +1857,7 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 ### <a id="g-draupnir"></a>Draupnir (`glossary:draupnir`)
 
 - **File:** [`content/glossary/draupnir.yaml`](../../../content/glossary/draupnir.yaml) · Object · Norse
-- **State:** English: pre-checked, not approved · Polish: written, not approved
+- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
 - **Term:** Draupnir
 
 #### <a id="g-draupnir--g1"></a>`g1`
@@ -1915,7 +1915,7 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 ### <a id="g-fenrir"></a>Fenrir (`glossary:fenrir`)
 
 - **File:** [`content/glossary/fenrir.yaml`](../../../content/glossary/fenrir.yaml) · Being · Norse
-- **State:** English: pre-checked, not approved · Polish: written, not approved
+- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
 - **Term:** Fenrir
 
 #### <a id="g-fenrir--g1"></a>`g1`
@@ -1971,7 +1971,7 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 ### <a id="g-gungnir"></a>Gungnir (`glossary:gungnir`)
 
 - **File:** [`content/glossary/gungnir.yaml`](../../../content/glossary/gungnir.yaml) · Object · Norse
-- **State:** English: pre-checked, not approved · Polish: written, not approved
+- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
 - **Term:** Gungnir
 
 #### <a id="g-gungnir--g1"></a>`g1`
@@ -2017,7 +2017,7 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 ### <a id="g-mimir"></a>Mimir (`glossary:mimir`)
 
 - **File:** [`content/glossary/mimir.yaml`](../../../content/glossary/mimir.yaml) · Being · Norse
-- **State:** English: pre-checked, not approved · Polish: written, not approved
+- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
 - **Term:** Mimir
 
 #### <a id="g-mimir--g1"></a>`g1`
@@ -2060,11 +2060,11 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 
 ✅ **Checker: supported** (2026-12-24).
 
-### <a id="g-runes"></a>Runes (`glossary:runes`)
+### <a id="g-runes"></a>runes (`glossary:runes`)
 
 - **File:** [`content/glossary/runes.yaml`](../../../content/glossary/runes.yaml) · Object · Norse
-- **State:** English: pre-checked, not approved · Polish: written, not approved
-- **Term:** Runes
+- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
+- **Term:** runes
 
 #### <a id="g-runes--g1"></a>`g1`
 
@@ -2098,10 +2098,12 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 
 ✅ **Checker: supported** (2026-12-24).
 
+**Flag, answered** (checker, 2026-12-24): The English term stood with a capital ("Runes"), although the word is a common noun: the sentences and the Polish term have a small letter, and so has the term of the entry on the aegis. Should the term have one too? **Answer:** Yes: "runes" (standing rule of the owner, 2026-12-24).
+
 ### <a id="g-sleipnir"></a>Sleipnir (`glossary:sleipnir`)
 
 - **File:** [`content/glossary/sleipnir.yaml`](../../../content/glossary/sleipnir.yaml) · Being · Norse
-- **State:** English: pre-checked, not approved · Polish: written, not approved
+- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
 - **Term:** Sleipnir
 
 #### <a id="g-sleipnir--g1"></a>`g1`
@@ -2149,7 +2151,7 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 ### <a id="g-valhalla"></a>Valhalla (`glossary:valhalla`)
 
 - **File:** [`content/glossary/valhalla.yaml`](../../../content/glossary/valhalla.yaml) · Place · Norse
-- **State:** English: pre-checked, not approved · Polish: written, not approved
+- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
 - **Term:** Valhalla
 
 #### <a id="g-valhalla--g1"></a>`g1`
@@ -2201,7 +2203,7 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 ### <a id="g-valkyries"></a>Valkyries (`glossary:valkyries`)
 
 - **File:** [`content/glossary/valkyries.yaml`](../../../content/glossary/valkyries.yaml) · Being · Norse
-- **State:** English: pre-checked, not approved · Polish: written, not approved
+- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
 - **Term:** Valkyries
 
 #### <a id="g-valkyries--g1"></a>`g1`
@@ -2259,7 +2261,7 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 ### <a id="g-yggdrasil"></a>Yggdrasil (`glossary:yggdrasil`)
 
 - **File:** [`content/glossary/yggdrasil.yaml`](../../../content/glossary/yggdrasil.yaml) · Object · Norse
-- **State:** English: pre-checked, not approved · Polish: written, not approved
+- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
 - **Term:** Yggdrasil
 
 #### <a id="g-yggdrasil--g1"></a>`g1`
@@ -2344,33 +2346,18 @@ The fingerprint does not cover the checker's verdicts and the flags: they are no
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `norse/odin` | `en` | `sha256:aa43d4de0e875462647fb85a864aee09f821b4f35cd8c66e343f2556a80b80f1` | pre-checked, not approved | ⚠️ no checker has stamped this text |
-| `glossary:asgard` | `en` | `sha256:827dfdf889f1627aeabf895e6cce2ffae0b92e8d425fa06bb696f6bfb2512b83`<br>recorded with `with: norse/odin` | pre-checked, not approved | ⚠️ no checker has stamped this text |
-| `glossary:draupnir` | `en` | `sha256:d283f329eb8b541382f351c62140441af4b2e8306b9dae86375e3cbcf4d72de6`<br>recorded with `with: norse/odin` | pre-checked, not approved | ⚠️ no checker has stamped this text |
-| `glossary:fenrir` | `en` | `sha256:3462be2be9477d95ef5945363aeee1e1202cd14d5b2fb908b5d709ed035ca54d`<br>recorded with `with: norse/odin` | pre-checked, not approved | ⚠️ no checker has stamped this text |
-| `glossary:gungnir` | `en` | `sha256:702cdf29165dcd6cc89429f8de94703a058007fb6f20e5342ec9d9bcf7c7fb93`<br>recorded with `with: norse/odin` | pre-checked, not approved | ⚠️ no checker has stamped this text |
-| `glossary:mimir` | `en` | `sha256:7f60bf824fbdd328f85ea13e4bb55a7068598655a9d674eac6a15ab61869e4b7`<br>recorded with `with: norse/odin` | pre-checked, not approved | ⚠️ no checker has stamped this text |
-| `glossary:runes` | `en` | `sha256:647ad4f8958b1a4b639cb617d3bdaf8a8ef91f4c171418f7e3314807841a6151`<br>recorded with `with: norse/odin` | pre-checked, not approved | ⚠️ no checker has stamped this text |
-| `glossary:sleipnir` | `en` | `sha256:492d37182e2615f1c5ab18c397351527f37b4fbe05b9a40cf372df05e23b5996`<br>recorded with `with: norse/odin` | pre-checked, not approved | ⚠️ no checker has stamped this text |
-| `glossary:valhalla` | `en` | `sha256:dd3f3c579cb48073de09cc3e8d108256d92f88ec09c56f5eb42776081060caeb`<br>recorded with `with: norse/odin` | pre-checked, not approved | ⚠️ no checker has stamped this text |
-| `glossary:valkyries` | `en` | `sha256:d9f790fbd68a8fc6bd5792e96c7d5601355a6c2a52896e65e091b54f6e5acb51`<br>recorded with `with: norse/odin` | pre-checked, not approved | ⚠️ no checker has stamped this text |
-| `glossary:yggdrasil` | `en` | `sha256:5ae2308a2227eb3f7d18830e712d8142fee0054ded9440b97811ba98292c0719`<br>recorded with `with: norse/odin` | pre-checked, not approved | ⚠️ no checker has stamped this text |
-| `image:odin-watercolour-smk` | `en` | `sha256:b9ae4ccd29092b320829d721cd85c22778a22056693f514301c8bfeed91b6dde` | written, not approved | ⚠️ no checker has stamped this text |
-
-What an approval by the checks still lacks:
-
-- `norse/odin`: no checker has stamped this text
-- `glossary:asgard`: no checker has stamped this text
-- `glossary:draupnir`: no checker has stamped this text
-- `glossary:fenrir`: no checker has stamped this text
-- `glossary:gungnir`: no checker has stamped this text
-- `glossary:mimir`: no checker has stamped this text
-- `glossary:runes`: no checker has stamped this text
-- `glossary:sleipnir`: no checker has stamped this text
-- `glossary:valhalla`: no checker has stamped this text
-- `glossary:valkyries`: no checker has stamped this text
-- `glossary:yggdrasil`: no checker has stamped this text
-- `image:odin-watercolour-smk`: no checker has stamped this text
+| `norse/odin` | `en` | `sha256:9b8cc1dfc8142ed67d54154ac0fa7f3373f6e8ff065c9095653f16d5e57f8b2a` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
+| `glossary:asgard` | `en` | `sha256:827dfdf889f1627aeabf895e6cce2ffae0b92e8d425fa06bb696f6bfb2512b83`<br>recorded with `with: norse/odin` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
+| `glossary:draupnir` | `en` | `sha256:d283f329eb8b541382f351c62140441af4b2e8306b9dae86375e3cbcf4d72de6`<br>recorded with `with: norse/odin` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
+| `glossary:fenrir` | `en` | `sha256:3462be2be9477d95ef5945363aeee1e1202cd14d5b2fb908b5d709ed035ca54d`<br>recorded with `with: norse/odin` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
+| `glossary:gungnir` | `en` | `sha256:702cdf29165dcd6cc89429f8de94703a058007fb6f20e5342ec9d9bcf7c7fb93`<br>recorded with `with: norse/odin` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
+| `glossary:mimir` | `en` | `sha256:7f60bf824fbdd328f85ea13e4bb55a7068598655a9d674eac6a15ab61869e4b7`<br>recorded with `with: norse/odin` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
+| `glossary:runes` | `en` | `sha256:9bf8ab35f5ef0f2acef448f6e92e42a950ec17c8d69811c57d6f807bd4b6a2dd`<br>recorded with `with: norse/odin` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
+| `glossary:sleipnir` | `en` | `sha256:492d37182e2615f1c5ab18c397351527f37b4fbe05b9a40cf372df05e23b5996`<br>recorded with `with: norse/odin` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
+| `glossary:valhalla` | `en` | `sha256:dd3f3c579cb48073de09cc3e8d108256d92f88ec09c56f5eb42776081060caeb`<br>recorded with `with: norse/odin` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
+| `glossary:valkyries` | `en` | `sha256:d9f790fbd68a8fc6bd5792e96c7d5601355a6c2a52896e65e091b54f6e5acb51`<br>recorded with `with: norse/odin` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
+| `glossary:yggdrasil` | `en` | `sha256:5ae2308a2227eb3f7d18830e712d8142fee0054ded9440b97811ba98292c0719`<br>recorded with `with: norse/odin` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
+| `image:odin-watercolour-smk` | `en` | `sha256:b9ae4ccd29092b320829d721cd85c22778a22056693f514301c8bfeed91b6dde` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint norse/odin en` prints it from the content file.
 

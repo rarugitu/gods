@@ -159,11 +159,18 @@ Notes on the status, 2026-12-23:
 |---|---|---|---|---|
 | 3.1 | **Zeus in English.** Harvest, draft, pre-check, review sheet | Gate G4: the English page is approved | L | done |
 | 3.2 | **Design and god page.** Design values and the complete god page of the PRD, built on the Zeus draft. Two variants as screenshots at phone and desktop width | Gate G3: the owner picks a variant. The accessibility test passes and every name form shows in the chosen fonts | L | done |
-| 3.3 | **Zeus in Polish.** Translation, Polish quotes from the listed Polish printings (modern spelling, changed names in brackets), language check | Gate G4: the Polish page is approved by the checks | M | doing |
+| 3.3 | **Zeus in Polish.** Translation, Polish quotes from the listed Polish printings (modern spelling, changed names in brackets), language check | Gate G4: the Polish page is approved by the checks | M | done |
 | 3.4 | **Zeus's image.** Two or three candidates with full records, checked against the image rules by looking at them; alt texts in both languages | One is chosen and its record is complete | S | done |
 | 3.5 | **Checker trial.** Plant known errors in a copy of the Zeus draft: a wrong parent, a Roman name for a Greek god, an unsupported claim, an altered quote, graphic wording | Every planted error is caught by the pre-check or a script. If not, the procedure is fixed and the trial repeated | S | done |
-| 3.6 | **Finish Zeus and write the procedures.** The steps that worked become checked-in procedures for harvest, draft, pre-check, translation, image and recording an approval | Zeus is approved in both languages and complete in the draft preview; a fresh session can run each procedure from its file alone | M | doing |
-| 3.7 | **Jupiter and Odin.** The procedures run on the first Roman and the first Norse god | Both are approved in both languages. Guide, format and procedures are updated with what was learned; time and agent runs per page are noted | L | doing |
+| 3.6 | **Finish Zeus and write the procedures.** The steps that worked become checked-in procedures for harvest, draft, pre-check, translation, image and recording an approval | Zeus is approved in both languages and complete in the draft preview; a fresh session can run each procedure from its file alone | M | done |
+| 3.7 | **Jupiter and Odin.** The procedures run on the first Roman and the first Norse god | Both are approved in both languages. Guide, format and procedures are updated with what was learned; time and agent runs per page are noted | L | done |
+
+Notes on the pilot, 2026-12-24:
+
+- **3.7, agent runs per page.** Odin (830 words, ten glossary entries) and Jupiter (500 words, no new entry) each took four harvest agents, one draft, one revision, two checkers (the second one twice), one image scout, one translator, one language checker and one last look; the check of the images was shared by all three pages.
+- **3.7, time per run.** Image scout 13 to 32 minutes; translation 9 to 10; language check 3 to 4; last look 2 to 7. The two pages ran side by side, English in one night and Polish with the approvals in about two hours.
+- **What the next batches need less of:** the name forms, the shared pointer and the museums' addresses are now in the guide and the procedures.
+- **The gates.** G3: the owner picked the design on 2026-12-24. G4 was passed by the checks, by the owner's decision of the same day.
 
 ### M4 Site features
 

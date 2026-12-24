@@ -1,4 +1,4 @@
-# Zeus.
+# Zeus. Approved by the checks in both languages, 2026-12-24.
 id: zeus
 pantheon: greek
 type: god
@@ -1199,6 +1199,7 @@ myths:
             by: checker
             date: 2026-12-23
             status: resolved
+            answer: "The sentence now names the giver: Earth, as in Hesiod, the only source it cites. Apollodorus, who names Rhea, is no longer cited here and is not used as a variant (settled by the checker, 2026-12-24)."
       - id: birth-7
         text:
           en: "Later Zeus vanquishes Cronos, who brings his children up again, the stone first."
@@ -1438,6 +1439,7 @@ myths:
             by: checker
             date: 2026-12-23
             status: resolved
+            answer: "The sentence now names Cottus, Briareos and Gyes itself, as the cited lines do, and the page writes “Briareos” everywhere, as answered at titans-9 (settled by the checker, 2026-12-24)."
       - id: titans-6
         text:
           en: By the counsel of Zeus the Titan gods are hidden in
@@ -1820,6 +1822,7 @@ myths:
             by: checker
             date: 2026-12-23
             status: resolved
+            answer: "The sentence now opens with “In *Works and Days*”, so it names the source of the explanation (settled by the checker, 2026-12-24)."
       - id: prometheus-7
         text:
           en: "The woman takes the lid off a great jar and scatters ills, hard toil and sicknesses, and only Hope remains inside."
@@ -2357,6 +2360,7 @@ variants:
             by: checker
             date: 2026-12-23
             status: resolved
+            answer: "The sentence now names the speaker: “In the *Iliad*, Poseidon says that …” (settled by the checker, 2026-12-24)."
       - id: v-lots-2
         text:
           en: Zeus wins the sky, Poseidon the sea and [[hades|Hades]] the murky darkness.
@@ -2469,9 +2473,27 @@ flags:
     by: checker
     date: 2026-12-23
     status: resolved
+    answer: "The page now says who they are at first mention: Earth and Heaven in birth-2, Cottus, Briareos and Gyes in titans-9, Prometheus in prometheus-1, the Trojans and the Achaeans in thetis-6, Thetis in thetis-1. It no longer names Aegipan, Mecone or Othrys (settled by the checker, 2026-12-24)."
   - note: "Names. The English page says “Earth” and “Heaven”, as Evelyn-White prints them, and the Polish says „Ziemia” and „Niebo”. Polish books on mythology often have „Gaja” and „Uranos”. Keep „Ziemia” and „Niebo”?"
     by: translator
     lang: pl
     date: 2026-12-24
     status: resolved
     answer: "Keep „Ziemia” and „Niebo” (owner, 2026-12-24)."
+checked:
+  en:
+    date: 2026-12-24
+    fingerprint: sha256:9271497b055a9065a6ef1edb0cab65341c9ad2c239bccdeb5ab57bae67581d95
+  pl:
+    date: 2026-12-24
+    fingerprint: sha256:bc9394eb542f45099ec18d4efda97d6e413250e12255734e83c12b6a106c4908
+    of: sha256:f5af19953b7f9c3e22aa16a4b6bac42c41b49d3f71e3ec1dc1bfe15d9faed947
+approvals:
+  en:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:9271497b055a9065a6ef1edb0cab65341c9ad2c239bccdeb5ab57bae67581d95
+  pl:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:bc9394eb542f45099ec18d4efda97d6e413250e12255734e83c12b6a106c4908

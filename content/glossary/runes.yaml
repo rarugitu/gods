@@ -1,7 +1,7 @@
 id: runes
 kind: object
 term:
-  en: Runes
+  en: runes
   pl: runy
 pantheons:
   - norse
@@ -46,3 +46,28 @@ claims:
       verdict: supported
       date: 2026-12-24
       fingerprint: sha256:977d3d3c91719813
+flags:
+  - note: 'The English term stood with a capital ("Runes"), although the word is a common noun: the sentences and the Polish term have a small letter, and so has the term of the entry on the aegis. Should the term have one too?'
+    by: checker
+    date: 2026-12-24
+    status: resolved
+    answer: 'Yes: "runes" (standing rule of the owner, 2026-12-24).'
+checked:
+  en:
+    date: 2026-12-24
+    fingerprint: sha256:9bf8ab35f5ef0f2acef448f6e92e42a950ec17c8d69811c57d6f807bd4b6a2dd
+  pl:
+    date: 2026-12-24
+    fingerprint: sha256:96b86ce66e54e3cc27be4f681bde126ec7c6fe2fb52d52b2de2b201b3f9361ff
+    of: sha256:d30b29d6209f3bf99092857cefcbaab4ca8f55baeb75b99103b2d492165bf634
+approvals:
+  en:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:9bf8ab35f5ef0f2acef448f6e92e42a950ec17c8d69811c57d6f807bd4b6a2dd
+    with: norse/odin
+  pl:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:96b86ce66e54e3cc27be4f681bde126ec7c6fe2fb52d52b2de2b201b3f9361ff
+    with: norse/odin

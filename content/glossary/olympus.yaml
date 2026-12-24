@@ -62,9 +62,22 @@ claims:
       verdict: supported
       date: 2026-12-23
       fingerprint: sha256:88998ce354ef3d93
+checked:
+  en:
+    date: 2026-12-24
+    fingerprint: sha256:7bf8cb16c2d3c8c644cca5af1e1bceeba8b3a7297944c45cef9718b097add922
+  pl:
+    date: 2026-12-24
+    fingerprint: sha256:8261eff46c3a8005f3223fd55b9ba10f4214b1f827a983680a7e498234369b2e
+    of: sha256:e83cfd7e6f64a247ed66187d186f766cd5242de993ca42283f86fb83aace0314
 approvals:
   en:
     by: owner
     date: 2026-12-24
     fingerprint: sha256:7bf8cb16c2d3c8c644cca5af1e1bceeba8b3a7297944c45cef9718b097add922
+    with: greek/zeus
+  pl:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:8261eff46c3a8005f3223fd55b9ba10f4214b1f827a983680a7e498234369b2e
     with: greek/zeus

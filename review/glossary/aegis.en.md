@@ -5,8 +5,8 @@
 This sheet is the record of the check of the **English** text: every statement with the passages it rests on, a link to each scan page, and the checker's verdict. It records no approval: [how a text is approved](#approval).
 
 - **File:** `glossary:aegis`, [`content/glossary/aegis.yaml`](../../content/glossary/aegis.yaml) · glossary entry
-- **State:** English: approved by the owner on 2026-12-24 · Polish: written, not approved
-- **Check of this very text:** ⚠️ no checker has stamped this text
+- **State:** English: approved by the owner on 2026-12-24 · Polish: approved by the checks on 2026-12-24
+- **Check of this very text:** ✅ a checker read this very text on 2026-12-24
 - **Statements:** 3 (3 sentences)
 - **Checker's verdicts:** 3 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
 - **Flags:** 0 open · 0 answered
@@ -89,7 +89,7 @@ The fingerprint does not cover the checker's verdicts and the flags: they are no
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `glossary:aegis` | `en` | `sha256:95c10fa41737f45d76a337dcbefa3bf09af91d490dcf424931e2fe84075e3927` | approved by the owner on 2026-12-24 | ⚠️ no checker has stamped this text |
+| `glossary:aegis` | `en` | `sha256:95c10fa41737f45d76a337dcbefa3bf09af91d490dcf424931e2fe84075e3927` | approved by the owner on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint glossary:aegis en` prints it from the content file.
 

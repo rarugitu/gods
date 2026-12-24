@@ -5,8 +5,8 @@
 This sheet is the record of the check of the **English** text: every statement with the passages it rests on, a link to each scan page, and the checker's verdict. It records no approval: [how a text is approved](#approval).
 
 - **File:** `greek/zeus`, [`content/gods/greek/zeus.yaml`](../../../content/gods/greek/zeus.yaml) · god page · Greek
-- **State:** English: pre-checked, not approved · Polish: written, not approved
-- **Check of this very text:** ⚠️ no checker has stamped this text
+- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
+- **Check of this very text:** ✅ a checker read this very text on 2026-12-24
 - **Statements:** 97 (59 sentences, 5 domains, 4 symbols, 29 relatives)
 - **Checker's verdicts:** 97 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
 - **Flags:** 0 open · 10 answered
@@ -37,13 +37,13 @@ This sheet is the record of the check of the **English** text: every statement w
 
 | Statement | It says | Why it is listed |
 |---|---|---|
-| [`birth-6`](#st-birth-6)<br>Myth: The birth of Zeus | Earth gives Cronos a great stone wrapped in swaddling clothes, and he swallows it in place of the child. | **Flag, answered** (checker, 2026-12-23): The two cited passages name different givers of the stone. In Theogony 485–491 as stored, “she gave a great stone” follows sentences whose subject is Earth (“Thither came Earth … and hid him …; but to the … son of Heaven … she gave”). Apollodorus 1.1.7 says “Rhea wrapped a stone in swaddling clothes and gave it to Cronus”. The sentence is in the passive and names no giver, so both passages support it, but the reader is not told that they differ. Is that acceptable, or should the giver follow Hesiod, with Apollodorus as a variant (guide, section 7)? |
+| [`birth-6`](#st-birth-6)<br>Myth: The birth of Zeus | Earth gives Cronos a great stone wrapped in swaddling clothes, and he swallows it in place of the child. | **Flag, answered** (checker, 2026-12-23): The two cited passages name different givers of the stone. In Theogony 485–491 as stored, “she gave a great stone” follows sentences whose subject is Earth (“Thither came Earth … and hid him …; but to the … son of Heaven … she gave”). Apollodorus 1.1.7 says “Rhea wrapped a stone in swaddling clothes and gave it to Cronus”. The sentence is in the passive and names no giver, so both passages support it, but the reader is not told that they differ. Is that acceptable, or should the giver follow Hesiod, with Apollodorus as a variant (guide, section 7)? **Answer:** The sentence now names the giver: Earth, as in Hesiod, the only source it cites. Apollodorus, who names Rhea, is no longer cited here and is not used as a variant (settled by the checker, 2026-12-24). |
 | [`titans-9`](#st-titans-9)<br>Myth: The war with the Titans | Three sons of Earth and Heaven, Cottus, Briareos and Gyes, have a hundred arms each. | **Flag, answered** (drafter, 2026-12-23): Name form. The Theogony prints “Briareos” (149, 714, 817) and “Obriareus” (617, 734), each time beside Cottus and Gyes; the index of the edition treats the two as one. The page writes “Briareos” everywhere. Is that the form to use? **Answer:** Yes: “Briareos” everywhere (owner, 2026-12-24). |
-| [`titans-5`](#st-titans-5)<br>Myth: The war with the Titans | Cottus, Briareos and Gyes fight among the foremost, hurl the Titans beneath the earth and bind them in chains. | **Flag, answered** (checker, 2026-12-23): The passage prints “Cottus and Briareos and Gyes”; titans-3 and titans-6 print “Obriareus”, as lines 617 and 734 do. No cited passage says that Briareos and Obriareus are one figure: the sequence of the story implies it, and the index of the edition equates them (“Obriareus (= Briareus, q.v.)”). Also, “These three” follows a sentence about Zeus (titans-4), two sentences after the three were named. |
-| [`prometheus-6`](#st-prometheus-6)<br>Myth: Prometheus, fire and Pandora | In <em>Works and Days</em>, she is called Pandora because all who dwell on Olympus each give a gift. | **Flag, answered** (checker, 2026-12-23): Missing attribution. The sentence explains a name (“She is called Pandora, because …”). Guide, section 5, rule 2 of “When the sentence must name its source”: a sentence that gives an explanation or the meaning of a name says whose it is, whichever book it comes from. The explanation is Hesiod’s, in Works and Days 80–82, and the sentence does not say so. |
+| [`titans-5`](#st-titans-5)<br>Myth: The war with the Titans | Cottus, Briareos and Gyes fight among the foremost, hurl the Titans beneath the earth and bind them in chains. | **Flag, answered** (checker, 2026-12-23): The passage prints “Cottus and Briareos and Gyes”; titans-3 and titans-6 print “Obriareus”, as lines 617 and 734 do. No cited passage says that Briareos and Obriareus are one figure: the sequence of the story implies it, and the index of the edition equates them (“Obriareus (= Briareus, q.v.)”). Also, “These three” follows a sentence about Zeus (titans-4), two sentences after the three were named. **Answer:** The sentence now names Cottus, Briareos and Gyes itself, as the cited lines do, and the page writes “Briareos” everywhere, as answered at titans-9 (settled by the checker, 2026-12-24). |
+| [`prometheus-6`](#st-prometheus-6)<br>Myth: Prometheus, fire and Pandora | In <em>Works and Days</em>, she is called Pandora because all who dwell on Olympus each give a gift. | **Flag, answered** (checker, 2026-12-23): Missing attribution. The sentence explains a name (“She is called Pandora, because …”). Guide, section 5, rule 2 of “When the sentence must name its source”: a sentence that gives an explanation or the meaning of a name says whose it is, whichever book it comes from. The explanation is Hesiod’s, in Works and Days 80–82, and the sentence does not say so. **Answer:** The sentence now opens with “In \*Works and Days\*”, so it names the source of the explanation (settled by the checker, 2026-12-24). |
 | [`prometheus-8`](#st-prometheus-8)<br>Myth: Prometheus, fire and Pandora | Zeus binds Prometheus in chains and sets on him an eagle that eats his liver. | **Flag, answered** (drafter, 2026-12-23): Sensitive content (guide, section 6): "an eagle that eats his liver" names the act once, as Hesiod does ("which used to eat his immortal liver"). Is this wording acceptable, or should the sentence stop at the eagle? **Answer:** Keep the sentence as it is (owner, 2026-12-24). |
 | [`athena-7`](#st-athena-7)<br>Myth: The birth of Athena | Hera<sup>→ greek/hera, no page yet</sup>, angry with Zeus, bears Hephaestus without union with him. | **Flag, answered** (checker, 2026-12-23): The same work seems to disagree with itself. Theogony 927–929 (cited) says that Hera bore Hephaestus “without union with Zeus”. At about lines 578–580 (hesiod-hymns, scan page 177) the same translation says that “the very famous Limping God” made the crown “as a favour to Zeus his father”. Guide, section 7, rule 5: two passages of one work that disagree are both cited, and the sentence says so. The variant v-hephaestus-1 gives Zeus as his father to Homer only. For the owner: is the second passage to be cited here or in the variant? **Answer:** Keep both sentences, athena-7 and athena-8, at the end of the Athena story (owner, 2026-12-24). |
-| [`v-lots-1`](#st-v-lots-1)<br>Variant: v-lots | In the <em>Iliad</em>, Poseidon says that he, Zeus and Hades cast lots for their portions. | **Flag, answered** (checker, 2026-12-23): The casting of lots is told by Poseidon, in an angry speech to Iris in which he claims equal honour with Zeus (Iliad 15.184–199); the narrator does not tell it. “In the Iliad” is true, but the sentence reads as narration. Apollodorus 1.2.1, cited on v-lots-2, tells of the lots in his own voice. Should the sentence name the speaker? |
+| [`v-lots-1`](#st-v-lots-1)<br>Variant: v-lots | In the <em>Iliad</em>, Poseidon says that he, Zeus and Hades cast lots for their portions. | **Flag, answered** (checker, 2026-12-23): The casting of lots is told by Poseidon, in an angry speech to Iris in which he claims equal honour with Zeus (Iliad 15.184–199); the narrator does not tell it. “In the Iliad” is true, but the sentence reads as narration. Apollodorus 1.2.1, cited on v-lots-2, tells of the lots in his own voice. Should the sentence name the speaker? **Answer:** The sentence now names the speaker: “In the \*Iliad\*, Poseidon says that …” (settled by the checker, 2026-12-24). |
 
 ## <a id="sec-names"></a>Names
 
@@ -983,7 +983,7 @@ Belongs to the variant [`v-hephaestus`](#var-v-hephaestus), not to the main vers
 
 ✅ **Checker: supported** (2026-12-23).
 
-**Flag, answered** (checker, 2026-12-23): The two cited passages name different givers of the stone. In Theogony 485–491 as stored, “she gave a great stone” follows sentences whose subject is Earth (“Thither came Earth … and hid him …; but to the … son of Heaven … she gave”). Apollodorus 1.1.7 says “Rhea wrapped a stone in swaddling clothes and gave it to Cronus”. The sentence is in the passive and names no giver, so both passages support it, but the reader is not told that they differ. Is that acceptable, or should the giver follow Hesiod, with Apollodorus as a variant (guide, section 7)?
+**Flag, answered** (checker, 2026-12-23): The two cited passages name different givers of the stone. In Theogony 485–491 as stored, “she gave a great stone” follows sentences whose subject is Earth (“Thither came Earth … and hid him …; but to the … son of Heaven … she gave”). Apollodorus 1.1.7 says “Rhea wrapped a stone in swaddling clothes and gave it to Cronus”. The sentence is in the passive and names no giver, so both passages support it, but the reader is not told that they differ. Is that acceptable, or should the giver follow Hesiod, with Apollodorus as a variant (guide, section 7)? **Answer:** The sentence now names the giver: Earth, as in Hesiod, the only source it cites. Apollodorus, who names Rhea, is no longer cited here and is not used as a variant (settled by the checker, 2026-12-24).
 
 #### <a id="st-birth-7"></a>`birth-7`
 
@@ -1177,7 +1177,7 @@ Belongs to the variant [`v-hephaestus`](#var-v-hephaestus), not to the main vers
 
 ✅ **Checker: supported** (2026-12-23).
 
-**Flag, answered** (checker, 2026-12-23): The passage prints “Cottus and Briareos and Gyes”; titans-3 and titans-6 print “Obriareus”, as lines 617 and 734 do. No cited passage says that Briareos and Obriareus are one figure: the sequence of the story implies it, and the index of the edition equates them (“Obriareus (= Briareus, q.v.)”). Also, “These three” follows a sentence about Zeus (titans-4), two sentences after the three were named.
+**Flag, answered** (checker, 2026-12-23): The passage prints “Cottus and Briareos and Gyes”; titans-3 and titans-6 print “Obriareus”, as lines 617 and 734 do. No cited passage says that Briareos and Obriareus are one figure: the sequence of the story implies it, and the index of the edition equates them (“Obriareus (= Briareus, q.v.)”). Also, “These three” follows a sentence about Zeus (titans-4), two sentences after the three were named. **Answer:** The sentence now names Cottus, Briareos and Gyes itself, as the cited lines do, and the page writes “Briareos” everywhere, as answered at titans-9 (settled by the checker, 2026-12-24).
 
 #### <a id="st-titans-6"></a>`titans-6`
 
@@ -1437,7 +1437,7 @@ Belongs to the variant [`v-hephaestus`](#var-v-hephaestus), not to the main vers
 
 ✅ **Checker: supported** (2026-12-23).
 
-**Flag, answered** (checker, 2026-12-23): Missing attribution. The sentence explains a name (“She is called Pandora, because …”). Guide, section 5, rule 2 of “When the sentence must name its source”: a sentence that gives an explanation or the meaning of a name says whose it is, whichever book it comes from. The explanation is Hesiod’s, in Works and Days 80–82, and the sentence does not say so.
+**Flag, answered** (checker, 2026-12-23): Missing attribution. The sentence explains a name (“She is called Pandora, because …”). Guide, section 5, rule 2 of “When the sentence must name its source”: a sentence that gives an explanation or the meaning of a name says whose it is, whichever book it comes from. The explanation is Hesiod’s, in Works and Days 80–82, and the sentence does not say so. **Answer:** The sentence now opens with “In \*Works and Days\*”, so it names the source of the explanation (settled by the checker, 2026-12-24).
 
 #### <a id="st-prometheus-7"></a>`prometheus-7`
 
@@ -1855,7 +1855,7 @@ Main version: rank 1 (`hesiod`). This variant: rank 2 (`iliad`). ✅ The main ve
 
 ✅ **Checker: supported** (2026-12-23).
 
-**Flag, answered** (checker, 2026-12-23): The casting of lots is told by Poseidon, in an angry speech to Iris in which he claims equal honour with Zeus (Iliad 15.184–199); the narrator does not tell it. “In the Iliad” is true, but the sentence reads as narration. Apollodorus 1.2.1, cited on v-lots-2, tells of the lots in his own voice. Should the sentence name the speaker?
+**Flag, answered** (checker, 2026-12-23): The casting of lots is told by Poseidon, in an angry speech to Iris in which he claims equal honour with Zeus (Iliad 15.184–199); the narrator does not tell it. “In the Iliad” is true, but the sentence reads as narration. Apollodorus 1.2.1, cited on v-lots-2, tells of the lots in his own voice. Should the sentence name the speaker? **Answer:** The sentence now names the speaker: “In the \*Iliad\*, Poseidon says that …” (settled by the checker, 2026-12-24).
 
 #### <a id="st-v-lots-2"></a>`v-lots-2`
 
@@ -1951,7 +1951,7 @@ Every part of the page template is filled, or marked as not known from the sourc
 The image has a record and an approval of its own.
 
 - **Record:** `image:zeus-tetradrachm-cleveland`, [`content/images/zeus-tetradrachm-cleveland.yaml`](../../../content/images/zeus-tetradrachm-cleveland.yaml)
-- **State:** English: written, not approved · Polish: written, not approved
+- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
 
 <img src="../../../content/images/zeus-tetradrachm-cleveland.jpg" alt="Silver coin: a bearded, bare-chested man sits holding an eagle and a long staff; below the eagle, half a winged horse; on the right, Greek letters. Tetradrachm: Zeus (reverse)." width="360">
 
@@ -1977,7 +1977,7 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 ### <a id="g-aegis"></a>aegis (`glossary:aegis`)
 
 - **File:** [`content/glossary/aegis.yaml`](../../../content/glossary/aegis.yaml) · Object · Greek
-- **State:** English: approved by the owner on 2026-12-24 · Polish: written, not approved
+- **State:** English: approved by the owner on 2026-12-24 · Polish: approved by the checks on 2026-12-24
 - **Term:** aegis
 
 #### <a id="g-aegis--g1"></a>`g1`
@@ -2029,7 +2029,7 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 ### <a id="g-olympus"></a>Olympus (`glossary:olympus`)
 
 - **File:** [`content/glossary/olympus.yaml`](../../../content/glossary/olympus.yaml) · Place · Greek
-- **State:** English: approved by the owner on 2026-12-24 · Polish: written, not approved
+- **State:** English: approved by the owner on 2026-12-24 · Polish: approved by the checks on 2026-12-24
 - **Term:** Olympus
 
 #### <a id="g-olympus--g1"></a>`g1`
@@ -2079,7 +2079,7 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 ### <a id="g-tartarus"></a>Tartarus (`glossary:tartarus`)
 
 - **File:** [`content/glossary/tartarus.yaml`](../../../content/glossary/tartarus.yaml) · Place · Greek
-- **State:** English: approved by the owner on 2026-12-24 · Polish: written, not approved
+- **State:** English: approved by the owner on 2026-12-24 · Polish: approved by the checks on 2026-12-24
 - **Term:** Tartarus
 - **Original form:** Τάρταρος (`grc`, Ancient Greek)
 
@@ -2116,7 +2116,7 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 ### <a id="g-titans"></a>Titans (`glossary:titans`)
 
 - **File:** [`content/glossary/titans.yaml`](../../../content/glossary/titans.yaml) · Being · Greek
-- **State:** English: approved by the owner on 2026-12-24 · Polish: written, not approved
+- **State:** English: approved by the owner on 2026-12-24 · Polish: approved by the checks on 2026-12-24
 - **Term:** Titans
 
 #### <a id="g-titans--g1"></a>`g1`
@@ -2165,7 +2165,7 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 
 - **Flag, answered** (checker, 2026-12-23): The stored Theogony carries a second account of the births of Hephaestus and Athena that the page neither uses nor mentions: the lines the edition numbers 929a–929t (hesiod-hymns, scan page 203, from “But Hera was very angry and quarrelled with her mate”). There Hera bears Hephaestus first; then Zeus lies with Metis “apart from Hera”, swallows her “for fear that she might bring forth something stronger than his thunderbolt”, and gives birth to Athena by way of his head “on the banks of the river Trito”, “arrayed in arms of war”. It differs from athena-1 to athena-4 in the order of events and in the reason given. These lines have no address in the passage scheme (sources/passages/checks/hesiod.md), so they cannot be cited today. Guide, section 7, rule 5. **Answer:** Leave it out for now. When lettered lines can be cited, the added text goes to the owner for approval (owner, 2026-12-24). The lines have addresses since 2026-12-24; the owner then decided: the second account goes on Athena's page, and the text of this page stays as it is.
 
-- **Flag, answered** (checker, 2026-12-23): Guide, section 3 (“Say who someone is at first mention”) and section 5 (every special term explained or linked): the page names without a word of introduction Prometheus (prometheus-1), Thetis (thetis-1), Obriareus, Cottus and Gyes (titans-3) and Aegipan (v-typhon-2), and the places Mecone (prometheus-1) and Othrys (titans-2). Earth and Heaven are said to be Rhea’s parents at their second mention (birth-3), not at their first (birth-2). The Trojans and the Achaeans (thetis-1) are not explained.
+- **Flag, answered** (checker, 2026-12-23): Guide, section 3 (“Say who someone is at first mention”) and section 5 (every special term explained or linked): the page names without a word of introduction Prometheus (prometheus-1), Thetis (thetis-1), Obriareus, Cottus and Gyes (titans-3) and Aegipan (v-typhon-2), and the places Mecone (prometheus-1) and Othrys (titans-2). Earth and Heaven are said to be Rhea’s parents at their second mention (birth-3), not at their first (birth-2). The Trojans and the Achaeans (thetis-1) are not explained. **Answer:** The page now says who they are at first mention: Earth and Heaven in birth-2, Cottus, Briareos and Gyes in titans-9, Prometheus in prometheus-1, the Trojans and the Achaeans in thetis-6, Thetis in thetis-1. It no longer names Aegipan, Mecone or Othrys (settled by the checker, 2026-12-24).
 
 <sub>[↑ contents](#contents)</sub>
 
@@ -2181,17 +2181,12 @@ The fingerprint does not cover the checker's verdicts and the flags: they are no
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `greek/zeus` | `en` | `sha256:9271497b055a9065a6ef1edb0cab65341c9ad2c239bccdeb5ab57bae67581d95` | pre-checked, not approved | ⚠️ no checker has stamped this text |
-| `glossary:aegis` | `en` | `sha256:95c10fa41737f45d76a337dcbefa3bf09af91d490dcf424931e2fe84075e3927`<br>recorded with `with: greek/zeus` | approved by the owner on 2026-12-24 | ⚠️ no checker has stamped this text |
-| `glossary:olympus` | `en` | `sha256:7bf8cb16c2d3c8c644cca5af1e1bceeba8b3a7297944c45cef9718b097add922`<br>recorded with `with: greek/zeus` | approved by the owner on 2026-12-24 | ⚠️ no checker has stamped this text |
-| `glossary:tartarus` | `en` | `sha256:a5d98bf6ab48134087c1c542f5cafdfcca3ca1bc32766709c0ba1cdfbbc39d44`<br>recorded with `with: greek/zeus` | approved by the owner on 2026-12-24 | ⚠️ no checker has stamped this text |
-| `glossary:titans` | `en` | `sha256:fb8178a4320687bdfc142e4a250873dfff2077ae2dabcb5f214c072c8225966b`<br>recorded with `with: greek/zeus` | approved by the owner on 2026-12-24 | ⚠️ no checker has stamped this text |
-| `image:zeus-tetradrachm-cleveland` | `en` | `sha256:ae345735af9695b1f2cf708a143c47fa3d730bec4824176ebab2e023e3f5bc6d` | written, not approved | ⚠️ no checker has stamped this text |
-
-What an approval by the checks still lacks:
-
-- `greek/zeus`: no checker has stamped this text
-- `image:zeus-tetradrachm-cleveland`: no checker has stamped this text
+| `greek/zeus` | `en` | `sha256:9271497b055a9065a6ef1edb0cab65341c9ad2c239bccdeb5ab57bae67581d95` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
+| `glossary:aegis` | `en` | `sha256:95c10fa41737f45d76a337dcbefa3bf09af91d490dcf424931e2fe84075e3927`<br>recorded with `with: greek/zeus` | approved by the owner on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
+| `glossary:olympus` | `en` | `sha256:7bf8cb16c2d3c8c644cca5af1e1bceeba8b3a7297944c45cef9718b097add922`<br>recorded with `with: greek/zeus` | approved by the owner on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
+| `glossary:tartarus` | `en` | `sha256:a5d98bf6ab48134087c1c542f5cafdfcca3ca1bc32766709c0ba1cdfbbc39d44`<br>recorded with `with: greek/zeus` | approved by the owner on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
+| `glossary:titans` | `en` | `sha256:fb8178a4320687bdfc142e4a250873dfff2077ae2dabcb5f214c072c8225966b`<br>recorded with `with: greek/zeus` | approved by the owner on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
+| `image:zeus-tetradrachm-cleveland` | `en` | `sha256:ae345735af9695b1f2cf708a143c47fa3d730bec4824176ebab2e023e3f5bc6d` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint greek/zeus en` prints it from the content file.
 

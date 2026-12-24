@@ -1,4 +1,4 @@
-# Odin.
+# Odin. Approved by the checks in both languages, 2026-12-24.
 id: odin
 pantheon: norse
 type: god
@@ -813,7 +813,7 @@ myths:
       - id: world-4
         text:
           en: From his eyebrows they build Midgard, a stronghold around the earth against the giants.
-          pl: Z brwi Ymira budują wokół ziemi Midgard, warownię przeciw olbrzymom.
+          pl: Z brwi Ymira budują Midgard, warownię wokół ziemi przeciw olbrzymom.
         cites:
           - source: poetic-edda
             work: grimnismol
@@ -1132,15 +1132,22 @@ myths:
             pages:
               - 15
             quotes:
-              - text: gdym się z Odinem rozpierał, moją wymową. Ty zawsze najmędrszy z ludzi!
+              - text: Ty zawsze najmędrszy z ludzi!
                 fromImage: true
                 shown:
                   pl:
-                    text: "[G]dym się z Odynem rozpierał, moją wymową. Ty zawsze najmędrszy z ludzi!"
+                    text: Ty zawsze najmędrszy z ludzi!
         check:
           verdict: supported
           date: 2026-12-24
-          fingerprint: sha256:ebc83a9eb6a7396c
+          fingerprint: sha256:58ed183fb846574c
+        flags:
+          - note: "The Polish quote began in the middle of a sentence. In the print (Lelewel 1828, page 25) „moją wymową” belongs to „wynurzyłem”, which the quote left out, so „gdym się z Odynem rozpierał, moją wymową” had no main clause and said something else. Should the quote be longer, or only its last sentence?"
+            by: checker
+            lang: pl
+            date: 2026-12-24
+            status: resolved
+            answer: "Only the last sentence, „Ty zawsze najmędrszy z ludzi!”: it is whole, and it is what the statement beside it says (standing rule of the owner, 2026-12-24)."
   - id: mead
     title:
       en: The mead of poetry
@@ -2157,3 +2164,20 @@ flags:
     date: 2026-12-24
     status: resolved
     answer: "„Edytor” (przypisy edytora), here and in the entry on the runes; it replaces „wydawca” in the flag above, and the rest of that flag stands. Men's names are declined (Hoda, Wilego, Walego, Widara, Mimira, Fenrira, Sindriego), except We and Boe; women's names that end in a consonant are not (Frigg, Jord, Rind, Gunnlod, Thok), and those in -a are (Bestli, Embli, Angrbody). Ragnarok, Hlidskjalf and Gungnir stay as they are. An undeclined name does not stand directly before another name or before a verb that could belong to it (standing rule of the owner, 2026-12-24)."
+checked:
+  en:
+    date: 2026-12-24
+    fingerprint: sha256:9b8cc1dfc8142ed67d54154ac0fa7f3373f6e8ff065c9095653f16d5e57f8b2a
+  pl:
+    date: 2026-12-24
+    fingerprint: sha256:5c6b15f036d819a66a9330ddbf9154e5ac39d0976d93e9aca5484c0b40680be5
+    of: sha256:61eae40961793e7d284bf8467845cf2685ef7c00d824738211f6770e2a40aaf8
+approvals:
+  en:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:9b8cc1dfc8142ed67d54154ac0fa7f3373f6e8ff065c9095653f16d5e57f8b2a
+  pl:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:5c6b15f036d819a66a9330ddbf9154e5ac39d0976d93e9aca5484c0b40680be5
