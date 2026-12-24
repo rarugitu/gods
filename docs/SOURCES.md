@@ -40,7 +40,7 @@ Inside group A, for each pantheon:
 | 14 | `plutarch` | A | Plutarch, *Lives*: Romulus and Numa | English | B. Perrin (1920) | 1914 | Roman |
 | 15 | `poetic-edda` | A | *Poetic Edda* | English | H. A. Bellows (1939) | 1923 | Norse |
 | 16 | `prose-edda` | A | Snorri Sturluson, *Prose Edda* (in part) | English | R. B. Anderson (1936) | 1880 | Norse |
-| 17 | `edda-lelewel` | A | *Edda* (selections) | Polish | J. Lelewel (1861) | 1807, revised 1828 | Norse |
+| 17 | `edda-lelewel` | A | *Edda* (selections) | Polish | J. Lelewel (1861), K. Brodziński (1835) | 1807, revised 1828 | Norse |
 | 18 | `saxo` | A | Saxo Grammaticus, *Danish History*, books 1–9 | English | O. Elton (1945) | 1894 | Norse |
 | 19 | `heimskringla` | A | Snorri Sturluson, *Heimskringla* (*Ynglinga Saga*) | English | S. Laing (1868) | 1844 | Norse |
 | 20 | `edition-notes` | B | Introductions and notes in the editions above | English, Polish | as above | as above | all |
@@ -48,7 +48,7 @@ Inside group A, for each pantheon:
 | 22 | `bulfinch` | B | T. Bulfinch, *The Age of Fable* | English | T. Bulfinch (1867) | 1855 | Greek, Roman, Norse |
 | 23 | `originals` | C | Original texts of the works above | Greek, Latin, Old Norse | any edition that qualifies | – | all |
 | 24 | `hyginus` | C | Hyginus, *Fabulae* | Latin | M. Schmidt (1888) | 1872 | Greek, Roman |
-| 25 | `juengere-edda` | C | Snorri Sturluson, *Die jüngere Edda* | German | G. Neckel (1940), F. Niedner (1934) | 1925 | Norse |
+| 25 | `juengere-edda` | C | Snorri Sturluson, *Die jüngere Edda* | German | G. Neckel (1940), F. Niedner (1934); F. Genzmer's stanzas are excluded | 1925 | Norse |
 
 ## Notes on editions
 
@@ -61,7 +61,8 @@ Inside group A, for each pantheon:
 - **Roman names for Greek gods.** Older translations of Greek works call the gods by Roman names. Volume 1 of Dmochowski's *Iliada* (row 3) prints "Jowisz" 181 times and "Zeus" never, and Bulfinch (row 22) mostly writes "Jupiter". Siemieński's *Odysseja* (row 5) has Greek names in old forms, such as "Zews". `PRD.md`, section 7, says how pages and quotes handle this.
 - **Ovid, *Fasti* (row 10):** the 1929 edition is Frazer's five-volume set from Macmillan. His Loeb volume dates from 1931 and qualifies from 1 January 2027.
 - **Prose Edda (row 16):** Anderson translates the *Gylfaginning*, *Brage's Talk* and selected passages of the *Skáldskaparmál*. A later bibliography rates the translation unreliable, so its claims should be cross-checked against row 25 or the original. The older English translations are less complete, and the fuller one is excluded below.
-- **Lelewel's *Edda* (row 17):** the 1807 edition translates selected passages from Mallet's French version. The 1828 edition is revised and enlarged.
+- **Lelewel's *Edda* (row 17):** the 1807 edition translates selected passages from Mallet's French version. The 1828 edition is revised and enlarged. Its poems V and VI (printed pages 33–45) are translated by K. Brodziński, as their headings say; a quote from them names him.
+- ***Die jüngere Edda* (row 25):** the note on printed page 357 gives some of the stanzas to Felix Genzmer. They are excluded: never quoted, translated or used as evidence. The prose of Neckel and Niedner's stanzas stay in use.
 - **Dmochowski's *Iliada* (row 3):** the National Library of Poland holds the first edition: volumes 1 and 2 dated 1800 and volume 3 dated 1801. The poem fills volumes 1 and 2; volume 3 holds essays on Homer.
 - **Saxo (row 18):** the introduction is by F. York Powell, who died in 1904.
 - **Smith's *Dictionary* (row 21):** written by many contributors, who are not checked by name. All wrote before 1850, so none can have died after 1955.
