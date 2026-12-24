@@ -1,0 +1,45 @@
+id: runes
+kind: object
+term:
+  en: Runes
+pantheons:
+  - norse
+claims:
+  - id: g1
+    text:
+      en: An editor of the *Poetic Edda* explains the runes as magic signs, generally carved on wood, and as sung or spoken charms.
+    cites:
+      - source: edition-notes
+        work: poetic-edda
+        passage: p. 25
+        volume: poetic-edda
+        pages:
+          - 65
+        quotes:
+          - text: The runes were both magic signs, generally carved on wood, and sung or spoken charms.
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:1d54892b35ff6a92
+  - id: g2
+    text:
+      en: "[[norse/odin|Odin]] takes them up after hanging on a tree for nine nights."
+    cites:
+      - source: poetic-edda
+        work: hovamol
+        passage: "139–140"
+        volume: poetic-edda
+        pages:
+          - 100
+          - 101
+        quotes:
+          - text: I ween that I hung on the windy tree, Hung there for nights full nine
+            page: 100
+          - text: offered I was To Othin, myself to myself
+            page: 100
+          - text: I took up the runes, shrieking I took them, And forthwith back I fell.
+            page: 101
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:977d3d3c91719813
