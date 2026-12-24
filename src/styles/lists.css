@@ -26,7 +26,11 @@
 }
 
 @media (scripting: enabled) {
-  .filters[hidden],
+  .filters[hidden] {
+    display: flex !important;
+    visibility: hidden;
+  }
+
   .search-form[hidden] {
     display: grid !important;
     visibility: hidden;
@@ -150,10 +154,11 @@
   color: var(--color-text-muted);
 }
 
-/* The controls of the filters and of the search. */
+/* The controls of the filters and of the search. The filters go onto more
+   lines when large text needs the room. */
 .filters {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) auto;
+  display: flex;
+  flex-wrap: wrap;
   gap: var(--space-2) var(--space-3);
   align-items: end;
   padding-block: var(--space-3);
@@ -185,22 +190,31 @@
 
 /* On a phone the label stands beside its list, which has room for its words. */
 .filters p:has(select) {
-  display: grid;
-  grid-column: 1 / -1;
-  grid-template-columns: 6rem minmax(0, 1fr);
+  display: flex;
+  flex: 1 1 100%;
+  flex-wrap: wrap;
   align-items: center;
+  min-width: 0;
+}
+
+.filters label {
+  flex: 0 0 6rem;
+}
+
+.filters p > select {
+  flex: 1 1 8rem;
 }
 
 /* As high with the button as without it. */
 .filters-count {
   display: flex;
+  flex: 1 1 auto;
   align-items: center;
   min-height: var(--target-min);
 }
 
 .filters button,
 .search-form button {
-  justify-self: start;
   padding-inline: var(--space-3);
   border-color: var(--accent);
   color: var(--accent);
@@ -303,13 +317,14 @@
     gap: var(--space-5) var(--space-4);
   }
 
-  .filters {
-    grid-template-columns: repeat(2, minmax(0, 17rem)) auto 1fr;
-  }
-
   .filters p:has(select) {
     display: block;
-    grid-column: auto;
+    flex: 1 1 10rem;
+    max-width: 17rem;
+  }
+
+  .filters-count {
+    flex: none;
   }
 }
 

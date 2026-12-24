@@ -20,6 +20,14 @@ const textWith = (...places: readonly string[]) =>
 
 const InterfaceTextsSchema = z.strictObject({
   siteName: text,
+  /**
+   * Words that a line must not end with (src/lib/short-words.ts). Only a
+   * language with such a rule has them.
+   */
+  shortWords: z
+    .array(z.string().regex(/^\p{L}+$/u))
+    .min(1)
+    .optional(),
   skipToContent: text,
   languageNav: text,
   comingSoon: z.strictObject({

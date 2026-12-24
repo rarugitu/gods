@@ -767,7 +767,7 @@ test("nothing is packed into a stylesheet", async () => {
 
 test("the site's own fonts are those its stylesheet loads, and each is a font", () => {
   const digests = ownFontDigests("src/styles/fonts.css");
-  assert.equal(digests.length, 12);
+  assert.equal(digests.length, 15);
   assert.ok(digests.includes(digestOf(FONT)));
 
   const directory = mkdtempSync(join(tmpdir(), "numina-fonts-"));

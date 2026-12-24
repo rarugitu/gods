@@ -91,6 +91,12 @@ export const STEPS: readonly Step[] = [
     command: sourcesPageCommand(loadSiteConfig().released),
     needs: ["build", "draft"],
   },
+  // No page loads more than its type may (docs/DESIGN.md, section 6).
+  {
+    name: "page-size",
+    command: "node tools/check/page-size.ts dist-draft dist",
+    needs: ["build", "draft"],
+  },
   {
     name: "browser",
     command: "npm run --silent test:browser",

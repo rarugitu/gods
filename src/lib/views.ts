@@ -55,6 +55,54 @@ import type { Shortfall, Visibility } from "./visibility.ts";
 export interface CitationSegment {
   readonly text: string;
   readonly title: boolean;
+  /** The language of the words, when it is not the one of the page. */
+  readonly lang?: string;
+}
+
+/** The languages of the names in a citation that are not in the page's own. */
+export interface TitleLanguages {
+  readonly title?: string;
+  readonly work?: string;
+}
+
+/**
+ * In which language a page prints the title of a source and the name of the
+ * work in it, where that is not its own: a screen reader then says "The
+ * Fooling of Gylfe" on a Polish page with an English voice.
+ *
+ * - A title has the language that the page of the sources marks it with.
+ * - A name of a work that the data gives in the same words for every language
+ *   of the site was not translated: it is in the language of the book.
+ *
+ * What neither rule knows stays unmarked.
+ */
+export function titleLanguages(
+  model: ContentModel,
+  parts: CitationParts,
+  lang: string,
+): TitleLanguages {
+  const page = model.sourcesPage;
+  if (page === null) return {};
+  const marked = page.views[lang]?.groups
+    .flatMap((group) => group.sources)
+    .find((source) => source.id === parts.source)
+    ?.work.find((piece) => piece.title && piece.text === parts.title)?.lang;
+  const names = Object.values(
+    model.sourceLabels.find((item) => item.id === parts.source)?.works ?? {},
+  ).map((work) => new Set(Object.values(work.title)));
+  const untranslated =
+    parts.title !== undefined &&
+    parts.work !== undefined &&
+    names.some((all) => all.size === 1 && all.has(parts.work ?? ""));
+  const written = page.tables.sources.find((item) => item.id === parts.source);
+  // Of a book in two languages it cannot be told which one a name is in.
+  const own = untranslated
+    ? page.languages[written?.language ?? ""]?.tag
+    : undefined;
+  return {
+    ...(marked === undefined || marked === lang ? {} : { title: marked }),
+    ...(own === undefined || own === lang ? {} : { work: own }),
+  };
 }
 
 /**
@@ -66,15 +114,22 @@ export interface CitationSegment {
 export function citationSegments(
   parts: CitationParts,
   words: { translatedBy: string },
+  languages: TitleLanguages = {},
 ): CitationSegment[] {
   const line = formatCitation(parts, words);
   const titles = citationTitles(parts)
-    .filter((title) => title.marked)
-    .map((title) => title.text);
+    .map((title, index) => ({
+      ...title,
+      lang:
+        index === 0 && parts.title !== undefined
+          ? languages.title
+          : languages.work,
+    }))
+    .filter((title) => title.marked || title.lang !== undefined);
   const segments: CitationSegment[] = [];
   let rest = line;
-  for (const title of titles) {
-    const marked = `*${title}*`;
+  for (const { text: title, marked: isTitle, lang } of titles) {
+    const marked = isTitle ? `*${title}*` : title;
     const at = rest.indexOf(marked);
     if (at < 0) {
       throw new Error(
@@ -82,7 +137,11 @@ export function citationSegments(
       );
     }
     if (at > 0) segments.push({ text: rest.slice(0, at), title: false });
-    segments.push({ text: title, title: true });
+    segments.push({
+      text: title,
+      title: isTitle,
+      ...(lang === undefined ? {} : { lang }),
+    });
     rest = rest.slice(at + marked.length);
   }
   if (rest !== "") segments.push({ text: rest, title: false });
@@ -198,9 +257,11 @@ class PageBuilder {
   }
 
   private citation(cite: Citation): CitationSegment[] {
+    const parts = citationParts(this.model, cite, this.lang);
     return citationSegments(
-      citationParts(this.model, cite, this.lang),
+      parts,
       this.words,
+      titleLanguages(this.model, parts, this.lang),
     );
   }
 

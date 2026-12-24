@@ -666,9 +666,13 @@ async function main(): Promise<number> {
       PLAIN_NAMES.filter(([file, words]) => {
         const path = join(directory, file);
         // With the tags left in: a link inside the words would break the run.
+        // A no-break space (src/lib/short-words.ts) counts as a space, as in
+        // every check that compares texts.
         return (
           !existsSync(path) ||
-          !decodeCharacterReferences(readFileSync(path, "utf8")).includes(words)
+          !decodeCharacterReferences(readFileSync(path, "utf8"))
+            .replace(/\s+/g, " ")
+            .includes(words)
         );
       }).map(
         ([file, words]) =>
