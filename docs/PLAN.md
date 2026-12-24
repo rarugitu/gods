@@ -137,7 +137,7 @@ Lelewel's *Edda* has no recognised text at the library. Its passages are read fr
 
 Notes on the status, 2026-12-23:
 
-- **0.3** is done: the "coming soon" page is live at its address, and on 2026-12-24 a test that failed on purpose blocked pull request 3 (GitHub: `BLOCKED`, required check `ci`).
+- **0.3** is done: the "coming soon" page is live at its address. On 2026-12-24 a test failed on purpose on pull request 3: GitHub reported `ci` as failed and as a required check of that pull request, under the active rule for `main`. The state `BLOCKED` alone proves nothing, because the rule also requires one approving review and that was missing too; a merge with the review given and `ci` failing was not tried.
 - **1.3:** 34 volumes are stored. The title pages of four scans differ from `SOURCES.md`, one scan lacks a leaf, and two editions name further translators; these are listed in `sources/FETCH-METHOD.md` and `sources/passages/checks/` and wait for the owner.
 - **1.4:** 24 of the 25 address schemes are confirmed against page images. The scheme for row 23 (original texts) is provisional: it is confirmed only where an original is indexed beside its translation.
 - **1.5:** every source with stored text has a name map. The original-language pages and Lelewel's *Edda* have none.
