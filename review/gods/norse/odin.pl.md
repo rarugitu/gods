@@ -6,8 +6,8 @@ This sheet is the record of the language check of the **Polish** text. That chec
 
 - **File:** `norse/odin`, [`content/gods/norse/odin.yaml`](../../../content/gods/norse/odin.yaml)
 - **English text, which must be approved first:** ✅ approved by the checks on 2026-12-24
-- **State:** English: approved by the checks on 2026-12-24 · Polish: ⚠️ **approval stale**: approved by the checks on 2026-12-24, but the text has changed since
-- **Language check of this very text:** ⚠️ the text has changed since a checker read it on 2026-12-24
+- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
+- **Language check of this very text:** ✅ a checker read this very text on 2026-12-24
 - **Sentences:** 88 · **texts without a Polish form:** 0
 - **Notes of the language check:** 0 open · 4 answered
 - **Quotes shown on the Polish page:** 3
@@ -15,7 +15,7 @@ This sheet is the record of the language check of the **Polish** text. That chec
 
 ## <a id="contents"></a>Contents
 
-- [Needs attention](#attention) (3)
+- [Needs attention](#attention) (2)
 - [Names and titles](#sec-names)
 - [Sentences](#sec-sentences)
 - [Citations](#sec-citations)
@@ -27,7 +27,6 @@ This sheet is the record of the language check of the **Polish** text. That chec
 
 ## <a id="attention"></a>Needs attention
 
-- ⚠️ **Approval stale**: approved by the checks on 2026-12-24, but the text has changed since. The change is checked, and the file approved again.
 - ❔ [quote 2](#quote-2): **Read from the page image**: the scan has no recognised text, so no script can find these words. To be proofread against the image.
 - ❔ [quote 3](#quote-3): **Read from the page image**: the scan has no recognised text, so no script can find these words. To be proofread against the image.
 
@@ -522,7 +521,7 @@ This review covers language and name forms only, so this fingerprint does not co
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `norse/odin` | `pl` | `sha256:baa5369a0645d9894680ee0913c758ff7032907183293d5c6d539fc4ded27ab0` | ⚠️ **approval stale**: approved by the checks on 2026-12-24, but the text has changed since | ⚠️ the text has changed since a checker read it on 2026-12-24 |
+| `norse/odin` | `pl` | `sha256:baa5369a0645d9894680ee0913c758ff7032907183293d5c6d539fc4ded27ab0` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 | `glossary:asgard` | `pl` | `sha256:f87eb3ad64c38b05ebcb64201720e54105fbeff8181f6259aa067434b99d18ea`<br>recorded with `with: norse/odin` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 | `glossary:draupnir` | `pl` | `sha256:43ce5e826102e6a24c4f56fbdc27e8d37ffbedf990a77d812d80ef00fe02a920`<br>recorded with `with: norse/odin` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 | `glossary:fenrir` | `pl` | `sha256:e124614d813a46641862943bbc895323ce0aad01129eaeb13f9a3378b137b283`<br>recorded with `with: norse/odin` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
@@ -534,10 +533,6 @@ This review covers language and name forms only, so this fingerprint does not co
 | `glossary:valkyries` | `pl` | `sha256:59510c50627e07c3aa05fe27dfaa1ab6f5f78bea2a0bb5c997210d5fee596ede`<br>recorded with `with: norse/odin` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 | `glossary:yggdrasil` | `pl` | `sha256:4d7734bab968772b2ac9bca3135f2f8448d034d8e7beeabde4976593abdc87b5`<br>recorded with `with: norse/odin` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 | `image:odin-watercolour-smk` | `pl` | `sha256:9efcf1707f4aa260a274c2f3e95c6c27e986ab9c93f608a465107da940c7f07d` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
-
-What an approval by the checks still lacks:
-
-- `norse/odin`: the text has changed since a checker read it on 2026-12-24
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint norse/odin pl` prints it from the content file.
 

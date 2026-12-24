@@ -5,6 +5,7 @@ pantheon: norse
 subject: mythology
 title:
   en: Norse mythology
+  pl: Mitologia nordycka
 flags:
   - note: >-
       Who gives life to the first two people? In the *Poetic Edda* it is Odin, Honir and Lothur, in the *Prose Edda*
@@ -23,15 +24,29 @@ flags:
     date: 2026-12-24
     status: resolved
     answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
+  - note: "Names new with this page. Recommended: Niflheim (Niflheimu), like Jotunheim; Snorri Sturluson (Snorriego Sturlusona, Snorriemu Sturlusonowi), the first name like Loki."
+    by: translator
+    lang: pl
+    date: 2026-12-24
+    status: resolved
+    answer: "Niflheim (Niflheimu), Snorri Sturluson (Snorriego Sturlusona), as recommended (standing rule of the owner, 2026-12-24)."
+  - note: "Tyr “has power over victory in war” (gods-4): „Od Tyra zależy zwycięstwo w wojnie”, or „włada zwycięstwem”? Recommended: „zależy”, which is plain Polish; the page of Tyr takes the same words."
+    by: checker
+    lang: pl
+    date: 2026-12-24
+    status: resolved
+    answer: "„Od Tyra zależy zwycięstwo w wojnie”, as recommended (standing rule of the owner, 2026-12-24)."
 body:
   - type: heading
     text:
       en: The beginning of the world
+      pl: Początek świata
   - type: paragraph
     claims:
       - id: begin-1
         text:
           en: The *Poetic Edda*, a collection of Old Norse poems, tells of a time without earth or heaven.
+          pl: "*Edda poetycka*, zbiór pieśni staronordyjskich, opowiada o czasach, gdy nie było ani ziemi, ani nieba."
         cites:
           - source: poetic-edda
             work: voluspo
@@ -56,6 +71,7 @@ body:
       - id: begin-2
         text:
           en: "In the *Prose Edda*, [[odin|Odin]] and his brothers Vili and Ve kill the giant Ymir."
+          pl: "W *Eddzie prozaicznej* [[odin|Odyn]] i jego bracia Wili i We zabijają olbrzyma Ymira."
         cites:
           - source: prose-edda
             work: gylfe
@@ -79,6 +95,7 @@ body:
       - id: begin-3
         text:
           en: They make the earth from his body and the sky from his skull.
+          pl: "Z jego ciała tworzą ziemię, a z czaszki niebo."
         cites:
           - source: poetic-edda
             work: grimnismol
@@ -104,6 +121,7 @@ body:
       - id: begin-4
         text:
           en: From his eyebrows they build Midgard, a stronghold around the earth against the giants.
+          pl: "Z brwi Ymira budują Midgard, warownię wokół ziemi przeciw olbrzymom."
         cites:
           - source: poetic-edda
             work: grimnismol
@@ -132,6 +150,7 @@ body:
       - id: begin-5
         text:
           en: In the same book, the brothers find two trees by the sea and make of them the man Ask and the woman Embla.
+          pl: "W tej samej księdze bracia znajdują nad morzem dwa drzewa i czynią z nich mężczyznę Aska i kobietę Emblę."
         cites:
           - source: prose-edda
             work: gylfe
@@ -155,6 +174,7 @@ body:
       - id: begin-6
         text:
           en: All people descend from these two.
+          pl: "Od tej pary pochodzą wszyscy ludzie."
         cites:
           - source: prose-edda
             work: gylfe
@@ -170,11 +190,13 @@ body:
   - type: heading
     text:
       en: The worlds and the ash Yggdrasil
+      pl: Światy i jesion Yggdrasil
   - type: paragraph
     claims:
       - id: worlds-1
         text:
           en: "A wise-woman in the *Poetic Edda* speaks of nine worlds in a tree."
+          pl: "Wieszczka w *Eddzie poetyckiej* mówi o dziewięciu światach na drzewie."
         cites:
           - source: poetic-edda
             work: voluspo
@@ -204,6 +226,7 @@ body:
       - id: worlds-2
         text:
           en: "Bellows, the translator, explains the tree as the ash [[glossary:yggdrasil|Yggdrasil]] and names worlds of gods, elves, people, giants, fire and the dead."
+          pl: "Tłumacz Bellows wyjaśnia, że tym drzewem jest jesion [[glossary:yggdrasil|Yggdrasil]], i wymienia światy bogów, elfów, ludzi, olbrzymów, ognia i zmarłych."
         cites:
           - source: edition-notes
             work: poetic-edda
@@ -222,6 +245,7 @@ body:
       - id: worlds-3
         text:
           en: The branches of the ash spread over the whole world and reach above heaven.
+          pl: "Gałęzie jesionu rozpościerają się nad całym światem i sięgają ponad niebo."
         cites:
           - source: prose-edda
             work: gylfe
@@ -238,6 +262,7 @@ body:
       - id: worlds-4
         text:
           en: The gods live in [[glossary:asgard|Asgard]], their stronghold in the middle of the world.
+          pl: "Bogowie mieszkają w [[glossary:asgard|Asgardzie]], swojej warowni pośrodku świata."
         cites:
           - source: prose-edda
             work: gylfe
@@ -254,6 +279,7 @@ body:
       - id: worlds-5
         text:
           en: They have made a bridge from earth to heaven, the rainbow [[glossary:bifrost|Bifrost]].
+          pl: "Zbudowali most z ziemi do nieba, tęczę [[glossary:bifrost|Bifrost]]."
         cites:
           - source: prose-edda
             work: gylfe
@@ -270,6 +296,7 @@ body:
       - id: worlds-6
         text:
           en: "[[heimdall|Heimdall]], their watchman, guards it against the giants."
+          pl: "Przed olbrzymami strzeże tego mostu [[heimdall|Heimdall]], strażnik bogów."
         cites:
           - source: prose-edda
             work: gylfe
@@ -293,11 +320,13 @@ body:
   - type: heading
     text:
       en: The Aesir and the Vanir
+      pl: Azowie i Wanowie
   - type: paragraph
     claims:
       - id: gods-1
         text:
           en: The [[glossary:aesir-and-vanir|Aesir]], the gods of Asgard, are the race of Odin and his wife [[frigg|Frigg]].
+          pl: "[[glossary:aesir-and-vanir|Azowie]], bogowie z Asgardu, to ród Odyna i jego żony, [[frigg|Frigg]]."
         cites:
           - source: prose-edda
             work: gylfe
@@ -315,6 +344,7 @@ body:
       - id: gods-2
         text:
           en: Odin's son [[thor|Thor]] is the strongest of all gods and men.
+          pl: "Syn Odyna [[thor|Thor]] jest najsilniejszy ze wszystkich bogów i ludzi."
         cites:
           - source: poetic-edda
             work: harbarthsljoth
@@ -338,6 +368,7 @@ body:
       - id: gods-3
         text:
           en: "[[baldr|Baldr]], the son of Odin and Frigg, is the best of the gods."
+          pl: "[[baldr|Baldur]], syn Odyna i Frigg, jest najlepszym z bogów."
         cites:
           - source: prose-edda
             work: gylfe
@@ -360,6 +391,7 @@ body:
       - id: gods-4
         text:
           en: "[[tyr|Tyr]] has power over victory in war."
+          pl: "Od [[tyr|Tyra]] zależy zwycięstwo w wojnie."
         cites:
           - source: prose-edda
             work: gylfe
@@ -376,6 +408,7 @@ body:
       - id: gods-5
         text:
           en: "[[idun|Idun]], the wife of [[bragi|Bragi]], the god of poetry, keeps the apples that make ageing gods young again."
+          pl: "[[idun|Idun]], żona [[bragi|Bragiego]], boga poezji, przechowuje jabłka, które przywracają młodość starzejącym się bogom."
         cites:
           - source: prose-edda
             work: gylfe
@@ -404,6 +437,7 @@ body:
       - id: vanir-1
         text:
           en: The first war in the world is between the gods and another people, the Vanir.
+          pl: "Pierwszą wojnę na świecie toczą bogowie z innym ludem, Wanami."
         cites:
           - source: poetic-edda
             work: voluspo
@@ -431,6 +465,7 @@ body:
       - id: vanir-2
         text:
           en: The Vanir give the gods [[njord|Njord]], who calms the sea, as a hostage.
+          pl: "Wanowie oddają bogom jako zakładnika [[njord|Njorda]], który uspokaja morze."
         cites:
           - source: poetic-edda
             work: vafthruthnismol
@@ -456,6 +491,7 @@ body:
       - id: vanir-3
         text:
           en: His children are [[freyr|Freyr]], who rules over rain and sunshine, and [[freyja|Freyja]], the most famous of the goddesses.
+          pl: "Dziećmi Njorda są [[freyr|Frejr]], który włada deszczem i blaskiem słońca, i [[freyja|Freja]], najsławniejsza z bogiń."
         cites:
           - source: prose-edda
             work: gylfe
@@ -478,6 +514,7 @@ body:
       - id: vanir-4
         text:
           en: "Njord's wife [[skadi|Skadi]], a giant's daughter, hunts in the mountains on skis."
+          pl: "Żona Njorda, [[skadi|Skadi]], córka olbrzyma, poluje w górach na nartach."
         cites:
           - source: prose-edda
             work: gylfe
@@ -503,11 +540,13 @@ body:
   - type: heading
     text:
       en: Loki, the giants and the dead
+      pl: Loki, olbrzymi i zmarli
   - type: paragraph
     claims:
       - id: loki-1
         text:
           en: "[[loki|Loki]] is counted among the gods, and his father is a giant."
+          pl: "[[loki|Lokiego]] zalicza się do bogów, a jego ojcem jest olbrzym."
         cites:
           - source: prose-edda
             work: gylfe
@@ -525,6 +564,7 @@ body:
       - id: loki-2
         text:
           en: With the giantess Angrboda he has three children, the wolf [[glossary:fenrir|Fenrir]], the [[glossary:midgard-serpent|Midgard serpent]] and [[hel|Hel]].
+          pl: "Z olbrzymką Angrbodą Loki ma troje dzieci: wilka [[glossary:fenrir|Fenrira]], [[glossary:midgard-serpent|węża Midgardu]] i [[hel|Hel]]."
         cites:
           - source: poetic-edda
             work: hyndluljoth
@@ -548,6 +588,7 @@ body:
       - id: loki-3
         text:
           en: The gods know prophecies that great misfortune will come from these three.
+          pl: "Bogowie znają przepowiednie, według których ta trójka sprowadzi wielkie nieszczęście."
         cites:
           - source: prose-edda
             work: gylfe
@@ -564,6 +605,7 @@ body:
       - id: loki-4
         text:
           en: Odin throws the serpent into the sea around all lands.
+          pl: "Odyn wrzuca węża do morza, które otacza wszystkie lądy."
         cites:
           - source: prose-edda
             work: gylfe
@@ -586,6 +628,7 @@ body:
       - id: loki-5
         text:
           en: The gods bind Fenrir, who bites off Tyr's hand.
+          pl: "Bogowie wiążą Fenrira, a wilk odgryza Tyrowi dłoń."
         cites:
           - source: poetic-edda
             work: lokasenna
@@ -608,6 +651,7 @@ body:
       - id: loki-6
         text:
           en: Loki causes the death of Baldr, and he too lies bound until [[glossary:ragnarok|Ragnarok]], the end of the world.
+          pl: "Loki doprowadza do śmierci Baldura i on także leży w więzach aż do [[glossary:ragnarok|Ragnarok]], końca świata."
         cites:
           - source: poetic-edda
             work: lokasenna
@@ -637,6 +681,7 @@ body:
       - id: dead-1
         text:
           en: Odin casts Hel into Niflheim, where she gives homes to those who die of sickness or old age.
+          pl: "Odyn strąca Hel do Niflheimu, gdzie daje ona dom tym, co umierają z choroby lub ze starości."
         cites:
           - source: prose-edda
             work: gylfe
@@ -661,6 +706,7 @@ body:
       - id: dead-2
         text:
           en: For his own hall, [[glossary:valhalla|Valhalla]], he chooses men who have fallen in battle.
+          pl: "Do własnego dworu, [[glossary:valhalla|Walhalli]], Odyn wybiera wojowników poległych w bitwie."
         cites:
           - source: poetic-edda
             work: grimnismol
@@ -677,6 +723,7 @@ body:
       - id: dead-3
         text:
           en: The [[glossary:valkyries|Valkyries]], whom he sends to every battle, choose who is to die.
+          pl: "[[glossary:valkyries|Walkirie]], które Odyn posyła na każdą bitwę, wybierają, kto ma zginąć."
         cites:
           - source: prose-edda
             work: gylfe
@@ -692,11 +739,13 @@ body:
   - type: heading
     text:
       en: Ragnarok and the new earth
+      pl: Ragnarok i nowa ziemia
   - type: paragraph
     claims:
       - id: end-1
         text:
           en: At Ragnarok Fenrir gets loose, and Loki and the giants come to the battlefield.
+          pl: "W czasie Ragnarok Fenrir uwalnia się z więzów, a Loki i olbrzymi przybywają na pole bitwy."
         cites:
           - source: prose-edda
             work: gylfe
@@ -719,6 +768,7 @@ body:
       - id: end-2
         text:
           en: Heimdall wakes the gods with his horn, [[glossary:gjallarhorn|Gjallarhorn]].
+          pl: "Heimdall budzi bogów dźwiękiem swojego rogu [[glossary:gjallarhorn|Gjallarhorn]]."
         cites:
           - source: prose-edda
             work: gylfe
@@ -734,6 +784,7 @@ body:
       - id: end-3
         text:
           en: The wolf swallows Odin, but Odin's son Vidar kills it.
+          pl: "Wilk połyka Odyna, ale Widar, syn Odyna, zabija wilka."
         cites:
           - source: poetic-edda
             work: lokasenna
@@ -761,6 +812,7 @@ body:
       - id: end-4
         text:
           en: Thor kills the Midgard serpent, walks nine steps and falls dead from its venom.
+          pl: "Thor zabija węża Midgardu, robi dziewięć kroków i pada martwy od jego jadu."
         cites:
           - source: poetic-edda
             work: voluspo
@@ -783,6 +835,7 @@ body:
       - id: end-5
         text:
           en: Then the giant Surt burns up the whole world.
+          pl: "Następnie olbrzym Surt spala cały świat."
         cites:
           - source: prose-edda
             work: gylfe
@@ -806,6 +859,7 @@ body:
       - id: end-6
         text:
           en: Afterwards the earth rises again from the sea, all green.
+          pl: "Potem ziemia znów wynurza się z morza, cała zielona."
         cites:
           - source: poetic-edda
             work: voluspo
@@ -834,6 +888,9 @@ body:
             quotes:
               - text: "Widzisz jak ziemia na nowo się z morza podnosi."
                 fromImage: true
+                shown:
+                  pl:
+                    text: Widzisz jak ziemia na nowo się z morza podnosi.
         check:
           verdict: supported
           date: 2026-12-24
@@ -841,6 +898,7 @@ body:
       - id: end-7
         text:
           en: Some gods live on, and Baldr comes back from the realm of Hel.
+          pl: "Niektórzy bogowie żyją nadal, a Baldur wraca z krainy Hel."
         cites:
           - source: poetic-edda
             work: voluspo
@@ -867,11 +925,13 @@ body:
   - type: heading
     text:
       en: The books that tell it
+      pl: Książki, które o tym opowiadają
   - type: paragraph
     claims:
       - id: books-1
         text:
           en: Bellows thinks it likely that most poems about the gods in the *Poetic Edda* are older than the year 1000.
+          pl: "Bellows uważa za prawdopodobne, że większość pieśni o bogach w *Eddzie poetyckiej* powstała przed rokiem 1000."
         cites:
           - source: edition-notes
             work: poetic-edda
@@ -888,6 +948,7 @@ body:
       - id: books-1b
         text:
           en: "Bellows calls the *Prose Edda* a handbook for poets."
+          pl: "Bellows nazywa *Eddę prozaiczną* podręcznikiem dla poetów."
         cites:
           - source: edition-notes
             work: poetic-edda
@@ -904,6 +965,7 @@ body:
       - id: books-2
         text:
           en: "Anderson, its translator, credits the most important part to Snorri Sturluson, an Icelander who died in 1241."
+          pl: "Tłumacz tej księgi, Anderson, przypisuje jej najważniejszą część Snorriemu Sturlusonowi, Islandczykowi, który zmarł w 1241 roku."
         cites:
           - source: edition-notes
             work: prose-edda
@@ -929,6 +991,7 @@ body:
       - id: books-3
         text:
           en: "Snorri's *Heimskringla*, says Anderson, is a history of the kings of Norway."
+          pl: "*Heimskringla* Snorriego, mówi Anderson, to historia królów Norwegii."
         cites:
           - source: edition-notes
             work: prose-edda
@@ -952,6 +1015,7 @@ body:
       - id: books-4
         text:
           en: There Odin is a chief in Asia, who comes north and teaches others magic arts.
+          pl: "Odyn jest w niej wodzem w Azji, który przybywa na północ i uczy innych magii."
         cites:
           - source: heimskringla
             work: ynglinga-saga
@@ -981,6 +1045,7 @@ body:
       - id: books-5
         text:
           en: After his death, first Njord and then Freyr rule the Swedes.
+          pl: "Po śmierci Odyna Szwedami rządzi najpierw Njord, a potem Frejr."
         cites:
           - source: heimskringla
             work: ynglinga-saga
@@ -1001,6 +1066,7 @@ body:
       - id: books-6
         text:
           en: Saxo, a historian of the Middle Ages, calls Thor and Odin in his *Danish History* men skilled in sorcery who claimed to be gods.
+          pl: "Saxo Gramatyk, średniowieczny historyk, nazywa w *Gesta Danorum* Thora i Odyna ludźmi biegłymi w czarach, którzy podawali się za bogów."
         cites:
           - source: saxo
             passage: 6 p. 225
@@ -1024,8 +1090,16 @@ checked:
   en:
     date: 2026-12-24
     fingerprint: sha256:2694e570d1a6659cb12acf81bd6854b6f7b21a6debfe381dd4b02fa93cb3b01d
+  pl:
+    date: 2026-12-24
+    fingerprint: sha256:564d49bc618859e2b3255b87a678ee3ff7d25d722dda6e0e15bdbf7fb26c8101
+    of: sha256:1f849d6e1d2deb1fe19b4e7565aee529c25dd07b6fd6835ed7b8548ea650dbad
 approvals:
   en:
     by: checks
     date: 2026-12-24
     fingerprint: sha256:2694e570d1a6659cb12acf81bd6854b6f7b21a6debfe381dd4b02fa93cb3b01d
+  pl:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:564d49bc618859e2b3255b87a678ee3ff7d25d722dda6e0e15bdbf7fb26c8101

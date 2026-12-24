@@ -517,6 +517,14 @@ Settled with the pages of Odin and Baldr (translator and language checker, 2026-
 | Longobards, Lombards; Gotland | Longobardowie (Longobardów), Lombardowie (Lombardów); Gotlandia (Gotlandii) | |
 | feather dress; falcon guise | szata z piór; sokola szata | |
 | goes through the air and over the sea | w powietrzu i po morzu | Freyr's boar, Gna's horse |
+| Bifrost | Bifrost (Bifrostu) | Not declined beside „most” or „tęcza” |
+| Gjallarhorn | the same | Not declined; „róg Gjallarhorn” |
+| Niflheim | Niflheim (Niflheimu) | Like Jotunheim |
+| Snorri Sturluson | Snorri Sturluson (Snorriego Sturlusona) | First name like Loki |
+| mountain giants | górscy olbrzymi | |
+| followers (of Surt) | drużyna | |
+| Old Norse poems | pieśni staronordyjskie | |
+| has power over victory in war | od (Tyra) zależy zwycięstwo w wojnie | The introduction and Tyr's page |
 
 The rule behind it: *v* becomes *w*, and Old Norse marks are left out. A name that is not declined does not stand right before another name, or before a verb that could seem to belong to it.
 

@@ -202,7 +202,7 @@ Each batch runs the chain of section 7 for its pages. Glossary entries are draft
 | Norse 1 | Thor, Loki, Baldr, Frigg | doing: Thor, Baldr and Frigg approved in both languages; Loki checked, waits for a picture |
 | Norse 2 | Freyja, Freyr, Njord, Skadi | doing: Freyja and Freyr approved in both languages; Njord and Skadi checked, wait for pictures |
 | Norse 3 | Tyr, Heimdall, Idun, Bragi, Hel | doing: all five checked in English, wait for pictures |
-| Norse 4 | Introduction to Norse mythology; pass over links and glossary | doing: introduction approved in English, being translated |
+| Norse 4 | Introduction to Norse mythology; pass over links and glossary | doing: introduction and link pass done; full checks after the last gods |
 
 ### M6 Release, and one dated task
 
