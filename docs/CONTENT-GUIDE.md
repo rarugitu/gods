@@ -104,7 +104,7 @@ A Roman page carries the Roman side only (PRD, section 4). It is shorter: 200 to
 - **Summary:** 2–4 sentences on who the god is for the Romans.
 - **Worship and festivals:** two sections of their own in the Roman page template (`content/data/pantheons.yaml`), each filled or listed in `notKnown`: temples, priests and rites in the first, feast days in the second, 2–6 sentences in all. *(length assumed; draft 0.1 proposed one block among the main myths: section 17)*
 - **Stories found only in Roman sources:** 0–3 blocks, as in 4.1.
-- **Shared myths:** one sentence per myth and a link to that myth on the Greek page; at most five. *(number assumed)* Pattern: "[Roman author] tells of [Roman god] the story of [myth]; it is told on the page of [Greek god]." The sentence cites the Roman passage. The pairing itself must be one a listed source makes (section 8).
+- **Shared myths:** one sentence per myth and a link to that myth on the Greek page; at most five. *(number assumed)* Pattern: "[Roman author] tells of [Roman god] the story of [myth]; it is told on the page of [Greek god]." In Polish: „[…]; można o tym przeczytać na stronie [greckiego boga].” The sentence cites the Roman passage. The pairing itself must be one a listed source makes (section 8).
 
 ### 4.3 Group page
 
@@ -458,6 +458,34 @@ Old Norse forms are in normalised spelling and are not yet verified in a listed 
 - Each English main form is recorded in the name map of at least one listed English edition, except Skadi: Bellows prints Skathi and Anderson Skade, and only the German edition prints Skadi.
 - "Brage" in the *Heimskringla* is the skald Brage the Old, not the god. In the stored text of the German *Edda* "Frigg" is misread throughout ("Srigg").
 - Not named (`absent`): Idun and Bragi in Saxo; Njord and Skadi in Bulfinch; Idun in the *Heimskringla*.
+
+#### Other Norse names and terms in Polish
+
+Settled with the page of Odin (translator and language checker, 2026-12-24) by modern Polish usage; no listed book gives them. The genitive stands in brackets.
+
+| English | Polish | Note |
+|---|---|---|
+| Vili, Ve | Wili (Wilego), We | We is not declined |
+| Vali, Vidar | Wali (Walego), Widar (Widara) | "Wali", "Wili" and "We" are also Polish words: never at the start of a sentence |
+| Bur, Ymir, Mimir, Fenrir | Bur (Bura), Ymir (Ymira), Mimir (Mimira), Fenrir (Fenrira) | |
+| Vafthrudnir, Gagnrad, Suttung, Ask | Wafthrudnir (Wafthrudnira), Gagnrad, Suttung (Suttunga), Ask (Aska) | |
+| Hod, Hermod | Hod (Hoda), Hermod (Hermoda) | Without marks |
+| Sindri, Ivaldi, Geri, Freki, Svadilfari | Sindri (Sindriego), Iwaldi (Iwaldiego), Geri (Geriego), Freki (Frekiego), Swadilfari (Swadilfariego) | Like Loki |
+| Hugin, Munin | Hugin (Hugina), Munin (Munina) | |
+| Jord, Rind, Gunnlod, Thok | the same | Women's names that end in a consonant are not declined |
+| Bestla, Embla, Angrboda, Rinda | Bestla (Bestli), Embla (Embli), Angrboda (Angrbody), Rinda (Rindy) | |
+| Sleipnir, Draupnir | Sleipnir (Sleipnira), Draupnir (Draupnira) | |
+| Gungnir, Yggdrasil | the same | Not declined beside „włócznia”, „jesion” |
+| Asgard, Midgard, Valhalla | Asgard (Asgardu), Midgard (Midgardu), Walhalla (Walhalli) | |
+| Hlidskjalf, Ragnarok | the same | „w czasie Ragnarok”, „aż do Ragnarok” |
+| Valkyries, runes | walkirie, runy | Lower case |
+| hall; high seat; stronghold | dwór; wysoki tron; warownia | |
+| poem of the *Edda*; wise-woman | pieśń; wieszczka | |
+| dwarf; giant, giantess | karzeł; olbrzym, olbrzymka | |
+| mead; mead of poetry; draught | miód pitny, then miód; miód poezji; haust | |
+| editor of a printing | edytor | Not „wydawca”, which is a publisher |
+
+The rule behind it: *v* becomes *w*, and Old Norse marks are left out. A name that is not declined does not stand right before another name, or before a verb that could seem to belong to it.
 
 ## 13. Polish pages
 
