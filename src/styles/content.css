@@ -1,15 +1,16 @@
 /*
- * Plain styles for the content pages: enough to read a page and to pass the
- * accessibility test, with the shared design values only. The design of the
- * site is task 3.2; nothing here is meant to last.
+ * The structure of the content pages. design.css places the parts and gives
+ * them their look.
  */
 .page {
   display: grid;
   gap: var(--space-4);
   max-width: var(--measure);
+  /* A word longer than its column breaks and does not run out of it. */
+  overflow-wrap: break-word;
 }
 
-.page > *,
+.page *,
 .page section,
 .page nav {
   min-width: 0;
@@ -17,9 +18,35 @@
 
 .page section,
 .page nav,
-.page header {
+.god-opening,
+.god-facts,
+.stories,
+.story,
+.prose,
+.variants,
+.variant,
+.quotes {
   display: grid;
   gap: var(--space-3);
+  align-content: start;
+}
+
+/* The size of a god's name follows the room it has (`cqi`). */
+.god-head {
+  container-type: inline-size;
+}
+
+.god-pantheon a {
+  display: inline-block;
+  padding-block: 0.25rem;
+}
+
+.god-original {
+  margin-top: var(--space-2);
+}
+
+.image-title {
+  font-style: italic;
 }
 
 .page h1 {
@@ -37,6 +64,11 @@
   font-size: var(--text-body);
   font-weight: 600;
   line-height: var(--line-heading);
+  text-wrap: balance;
+}
+
+.page p {
+  text-wrap: pretty;
 }
 
 .page ul,
@@ -63,37 +95,69 @@
   min-height: var(--target-min);
 }
 
-.name-list {
+.page .name-list,
+.page .fact-list {
   list-style: none;
-  padding-left: 0 !important;
+  padding-left: 0;
 }
 
 .facts {
   display: grid;
-  gap: var(--space-1) var(--space-4);
+  gap: var(--space-3);
 }
 
 .facts dt {
   font-weight: 600;
 }
 
-@media (min-width: 40rem) {
-  .facts {
-    grid-template-columns: minmax(8rem, max-content) 1fr;
-  }
-}
-
+/* The mark of a note: a raised number that does not open up the lines and is
+   never parted from the word before it. Its padding, which takes no room
+   above and below, makes it easier to hit than it looks. */
 .note-mark {
-  font-size: var(--text-small);
-  line-height: 1;
+  font-size: 0.72em;
+  line-height: 0;
+  vertical-align: 0.45em;
+  white-space: nowrap;
 }
 
-.note-mark a,
+.note-mark a {
+  padding: 0.75em 0.12em;
+  text-decoration: none;
+  font-variant-numeric: lining-nums tabular-nums;
+}
+
+.note-mark a:hover {
+  text-decoration: underline;
+}
+
+/* In a list the marks stand under each other: as high as a line, no more. */
+.fact-list .note-mark a {
+  margin-right: -0.95em;
+  padding: 0.4em 1.2em 0.4em 0.4em;
+}
+
+/* Before the next name on the same line the mark stands close, as in text. */
+.name-form:not(:last-child) .note-mark a {
+  margin-right: 0;
+  padding-inline: 0.12em;
+}
+
+/* The way back stands at the end of the first line of its note, so the
+   arrows line up and none falls onto a line of its own. */
+.notes li {
+  position: relative;
+  padding-right: 1.5rem;
+  break-inside: avoid;
+}
+
 .note-back {
-  display: inline-block;
-  min-width: 1.5rem;
-  min-height: 1.5rem;
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 1.5rem;
+  height: 1.5rem;
   text-align: center;
+  text-decoration: none;
 }
 
 .notes {
@@ -102,11 +166,32 @@
   font-size: var(--text-small);
 }
 
+/* What a link inside the page has led to. */
+.notes li:target,
+.variant:target,
+.entry:target {
+  background: var(--color-surface);
+  outline: var(--space-2) solid var(--color-surface);
+}
+
 .quote {
   display: grid;
+  align-content: start;
   gap: var(--space-1);
   padding-left: var(--space-3);
   border-left: var(--focus-width) solid var(--color-line);
+}
+
+/* Verse: each line on a line of its own. What does not fit goes on indented,
+   so that it does not look like the next line. */
+.verse-line {
+  display: block;
+  padding-left: 1.5em;
+  text-indent: -1.5em;
+}
+
+.verse br {
+  display: none;
 }
 
 .quote figcaption,
@@ -115,12 +200,37 @@
   color: var(--color-text-muted);
 }
 
+/* Links on lines of their own, one under the other: each a full target. */
+.image figcaption a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 1.5rem;
+}
+
 .image img {
   display: block;
   max-width: 100%;
   height: auto;
   min-width: var(--space-6);
   background: var(--color-surface);
+}
+
+/* Draft preview only: the place of an image that is not chosen yet. */
+.placeholder {
+  display: grid;
+  place-content: center;
+  aspect-ratio: 4 / 5;
+  width: 100%;
+  padding: var(--space-4);
+  background: #d9dad9;
+  border: var(--line-thin) dashed #6b6d6e;
+  color: #33363a;
+  text-align: center;
+}
+
+.placeholder p {
+  max-width: 14rem;
+  font-size: var(--text-small);
 }
 
 .not-known {
@@ -132,13 +242,35 @@
   border-top: var(--line-thin) solid var(--color-line);
 }
 
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
 /* The draft preview. */
 .draft-banner {
-  display: grid;
-  gap: var(--space-2);
-  padding: var(--space-3);
+  padding: var(--space-2) var(--space-3);
   background: var(--color-surface);
-  border: var(--focus-width) solid var(--color-text);
+  border: var(--line-thin) solid var(--color-line);
+  font-size: var(--text-small);
+}
+
+.draft-banner p,
+.draft-banner ul,
+.draft-banner li {
+  display: inline;
+}
+
+.page .draft-banner ul {
+  padding-left: 0.25em;
+}
+
+.draft-banner li:not(:last-child)::after {
+  content: "; ";
 }
 
 .draft-mark {
@@ -180,4 +312,26 @@ span.draft-mark::after {
 
 .status-table code {
   font-weight: 400;
+}
+
+@media print {
+  .draft-banner,
+  .note-back {
+    display: none;
+  }
+
+  .page {
+    max-width: none;
+  }
+
+  .page h2,
+  .page h3 {
+    break-after: avoid;
+  }
+
+  .quote,
+  .image,
+  .fact {
+    break-inside: avoid;
+  }
 }

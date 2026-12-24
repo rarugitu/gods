@@ -1,0 +1,337 @@
+god: norse/odin
+source: bulfinch
+harvested: 2026-12-24
+
+search:
+  - how: "node tools/sources/find.ts norse/odin --source bulfinch --content text: 29 hits (27 sure, 2 to read), all read in context. The 2 to read are Alfadur: on scan page 451 a by-name of Odin, on scan page 475 not Odin."
+  - how: "Read whole: chapters 38 (scan pages 448–458) and 40 (468–477), and of chapter 39, on Thor, scan pages 459–460 and 466–467, which do not name Odin; its other pages (461–465) were searched for: Odin, Woden, Valhalla, Alfadur, Asgard, Sleipnir, Mimir, nothing found."
+  - how: "Left out as bare mentions: Frey mounts Odin's throne (38 p. 445), the title of Gray's ode on the Descent of Odin (40 p. 456 and 464), the caption of the picture on scan page 448."
+  - how: "The 3 hits of --content notes are lines of the index of names."
+coverage: full
+unread: ""
+
+passages:
+  - id: b38p437a
+    passage: "38 p. 437"
+    volume: bulfinch
+    pages: [449]
+    topics: [parents, siblings, myth]
+    story: creation-of-the-world
+    says: >-
+      The cow Audhumbla licked a being out of the ice in three days. He was
+      a god. From him and his wife, a daughter of the giant race, came the
+      three brothers Odin, Vili and Ve. They killed the giant Ymir and made
+      the earth of his body, the seas of his blood, the mountains of his
+      bones, the trees of his hair, the heavens of his skull and the clouds
+      of his brain; of his eyebrows they formed Midgard for man.
+    quotes:
+      - text: "This new being was a god, from whom and his wife, a daughter of the giant race, sprang the three brothers Odin, Vili, and Ve. They slew the giant Ymir, and out of his body formed the earth"
+        page: 449
+      - text: "eyebrows the gods formed Midgard"
+        page: 449
+    names: [Odin, Vili, Ve, Ymir, Audhumbla, Midgard]
+    note: >-
+      Bulfinch gives neither parent a name. He makes the being from the ice
+      the father of the three; in prose-edda gylfe 6 Bor, son of Bure, is
+      their father.
+
+  - id: b38p437b
+    passage: "38 p. 437"
+    volume: bulfinch
+    pages: [449]
+    topics: [myth, domains]
+    story: creation-of-the-world
+    says: >-
+      Odin set the sun and moon in the heavens and gave them their courses,
+      and so ordered day and night and the seasons.
+    quotes:
+      - text: "Odin then regulated the periods of day and night and the seasons by placing in the heavens the sun and moon"
+        page: 449
+    names: [Odin]
+
+  - id: b38p438
+    passage: "38 p. 438"
+    volume: bulfinch
+    pages: [450]
+    topics: [myth, variant]
+    story: first-humans
+    says: >-
+      By the sea the gods made a man out of an ash tree and a woman out of
+      an alder and called them Aske and Embla. Odin gave them life and soul,
+      Vili reason and motion, and Ve the senses, expressive features and
+      speech.
+    quotes:
+      - text: "they made a woman out of an alder, and called the man Aske and the woman Embla. Odin then gave them life and soul, Vili reason and motion, and Ve bestowed upon them the senses"
+        page: 450
+    names: [Odin, Vili, Ve, Aske, Embla]
+    note: >-
+      Disagrees with poetic-edda voluspo 17–18, where the three who give the
+      gifts are Othin, Hönir and Lothur. Prose-edda gylfe 9 has Bor's sons,
+      without a tree's name for either.
+
+  - id: b38p439a
+    passage: "38 p. 438–439"
+    volume: bulfinch
+    pages: [450, 451]
+    topics: [symbols, appearance]
+    says: >-
+      The most beautiful palace of Asgard is Valhalla, the residence of
+      Odin. From his throne he overlooks heaven and earth. On his shoulders
+      sit the ravens Hugin and Munin, who fly over the whole world every day
+      and report to him. At his feet lie his wolves Geri and Freki, to whom
+      he gives all his meat, for he needs no food; mead is food and drink to
+      him.
+    quotes:
+      - text: "halla, the residence of Odin. When seated on his throne he overlooks all heaven and earth."
+        page: 451
+      - text: "At his feet lie his two wolves, Geri and Freki, to whom Odin gives all the meat that is set before him"
+        page: 451
+      - text: "Mead is for him both food and drink."
+        page: 451
+    names: [Odin, Valhalla, Hugin, Munin, Geri, Freki]
+    note: >-
+      The stored text reads "Ilugin" for Hugin. "Val-" stands at the end of
+      scan page 450 and "halla" at the top of 451. Bulfinch does not say
+      that Odin has one eye.
+
+  - id: b38p439b
+    passage: "38 p. 439"
+    volume: bulfinch
+    pages: [451]
+    topics: [domains]
+    says: >-
+      Odin invented the Runic characters. The Norns engrave the runes of
+      fate on a metal shield.
+    quotes:
+      - text: "He invented the Runic characters"
+        page: 451
+    names: [Runic, Norns]
+    note: >-
+      'He' is Odin, named a few lines above. The story of how he won the
+      runes is not told.
+
+  - id: b38p439c
+    passage: "38 p. 439"
+    volume: bulfinch
+    pages: [451]
+    topics: [names]
+    says: >-
+      Wednesday, the fourth day of the week, comes from Odin's name in the
+      spelling Woden.
+    quotes:
+      - text: "as it sometimes is, came Wednesday, the name of the fourth day of the week."
+        page: 451
+    names: [Odin, Woden, Wednesday]
+    note: >-
+      The quote follows the words "From Odin's name, spelt Woden". The
+      stored text has a stray quotation mark before Woden.
+
+  - id: b38p439d
+    passage: "38 p. 439"
+    volume: bulfinch
+    pages: [451]
+    topics: [names, variant]
+    says: >-
+      Odin is often called Alfadur, All-father. But the name is sometimes
+      used in a way that shows an idea of a god above Odin, uncreated and
+      eternal.
+    quotes:
+      - text: "Odin is frequently called Alfadur, (All-father,) but this name is sometimes used in a way that shows that the Scandinavians had an idea of a deity superior to Odin, uncreated and eternal."
+        page: 451
+    names: [Odin, Alfadur, All-father]
+    note: >-
+      Disagrees with prose-edda gylfe 20, where Odin is called Alfather
+      because he is the father of all the gods. In chapter 40 p. 463 (scan
+      page 475) "Alfadur (the Almighty)" makes a new heaven and earth after
+      Odin's death: there it is not Odin.
+
+  - id: b38p439e
+    passage: "38 p. 439"
+    volume: bulfinch
+    pages: [451]
+    topics: [myth]
+    story: valhalla
+    says: >-
+      In Valhalla, his great hall, Odin feasts with his chosen heroes, all
+      who have fallen bravely in battle. Those who die a peaceful death are
+      shut out. They eat the boar Schrimnir, who is whole again every night,
+      and drink mead from the she-goat Heidrun. Every day they fight until
+      they cut each other in pieces, and recover for the meal.
+    quotes:
+      - text: "Valhalla is the great hall of Odin, wherein he feasts, with his chosen heroes, all those who have fallen bravely in battle, for all who die a peaceful death are excluded."
+        page: 451
+    names: [Valhalla, Odin, Schrimnir, Heidrun]
+
+  - id: b38p440a
+    passage: "38 p. 440"
+    volume: bulfinch
+    pages: [452]
+    topics: [myth, domains]
+    story: valhalla
+    says: >-
+      Odin wants many heroes in Valhalla, to be able to meet the giants on
+      the day of the final contest. He sends the Valkyrior, warlike virgins
+      on horseback, to every battlefield to choose those who shall be slain.
+    quotes:
+      - text: "is desirous to collect a great many heroes in Valhalla, to be able to meet the giants in a day when the final contest must come"
+        page: 452
+      - text: "The Valkyrior are his messengers, and their name means"
+        page: 452
+    names: [Odin, Valkyrior, Valhalla]
+    note: >-
+      The name is explained as "Choosers of the slain". That their armour
+      makes the northern lights is Bulfinch's statement on the same page.
+
+  - id: b38p440b
+    passage: "38 p. 440"
+    volume: bulfinch
+    pages: [452]
+    topics: [children]
+    says: >-
+      Thor, the thunderer, is Odin's eldest son and the strongest of gods
+      and men.
+    quotes:
+      - text: "eldest son, is the strongest of gods and men"
+        page: 452
+    names: [Thor, Odin]
+    note: >-
+      The quote follows the words "Thor, the thunderer, Odin's". His mother
+      is not named.
+
+  - id: b38p441
+    passage: "38 p. 441–442"
+    volume: bulfinch
+    pages: [453, 454]
+    topics: [myth]
+    story: children-of-loki
+    says: >-
+      The gods knew that Loki's three children, the wolf Fenris, the Midgard
+      serpent and Hela, would bring them evil. Odin sent for them. He threw
+      the serpent into the deep ocean around the earth, and cast Hela into
+      Niffleheim and gave her power over nine regions, where she receives
+      those who die of sickness or old age.
+    quotes:
+      - text: "So Odin deemed it advisable to send one to"
+        page: 453
+      - text: "bring them to him. When they came he threw the serpent into that deep ocean by which the"
+        page: 454
+      - text: "Hela he cast into Niffleheim, and gave her power over nine worlds or regions"
+        page: 454
+    names: [Odin, Loki, Fenris, Hela]
+    note: >-
+      'He' is Odin, who sends for them at the foot of scan page 453. In the
+      binding of the wolf that follows (p. 442) only "the gods" act; Odin is
+      not named.
+
+  - id: b40p456a
+    passage: "40 p. 456"
+    volume: bulfinch
+    pages: [468]
+    topics: [consorts, children, myth]
+    story: death-of-baldr
+    says: >-
+      Baldur dreamed that his life was in danger. Frigga, the wife of Odin,
+      took an oath from all things not to harm him. Odin was still afraid
+      for his son.
+    quotes:
+      - text: "wife of Odin, exacted an oath from fire and water"
+        page: 468
+      - text: "feeling alarmed for the fate of his son"
+        page: 468
+    names: [Frigga, Odin, Baldur]
+    note: >-
+      The first quote follows the words "Then Frigga, the".
+
+  - id: b40p456b
+    passage: "40 p. 456"
+    volume: bulfinch
+    pages: [468]
+    topics: [myth, variant]
+    story: death-of-baldr
+    says: >-
+      Odin decided to ask the prophetess Angerbode, a giantess, the mother
+      of Fenris, Hela and the Midgard serpent. She was dead, and Odin had to
+      seek her in Hela's dominions.
+    quotes:
+      - text: "to consult the prophetess Angerbode, a giantess, mother of Fenris, Hela, and the Midgard serpent."
+        page: 468
+      - text: "was dead, and Odin was forced to seek her in Hela's dominions."
+        page: 468
+    names: [Odin, Angerbode, Fenris, Hela]
+    note: >-
+      Disagrees with poetic-edda baldrs-draumar, where the dead wise-woman
+      has no name; there Othin calls her the mother of three giants (13).
+      Bulfinch does not tell what she answered. The two lines of verse after
+      it, on the "coal-black steed", are from Gray's ode, not from a source.
+
+  - id: b40p458
+    passage: "40 p. 458"
+    volume: bulfinch
+    pages: [470]
+    topics: [children, symbols, myth]
+    story: death-of-baldr
+    says: >-
+      Frigga promised her love to the one who would ride to Hel and offer a
+      ransom for Baldur. Hermod the Nimble, the son of Odin, offered to go.
+      He rode Odin's horse Sleipnir, which has eight legs and can outrun the
+      wind.
+    quotes:
+      - text: "Nimble, the son of Odin, offered to undertake the journey."
+        page: 470
+      - text: "horse, Sleipnir, which has eight legs, and can"
+        page: 470
+    names: [Hermod, Odin, Sleipnir, Baldur, Frigga]
+
+  - id: b40p460a
+    passage: "40 p. 460"
+    volume: bulfinch
+    pages: [472]
+    topics: [myth, symbols]
+    story: death-of-baldr
+    says: >-
+      To Baldur's funeral Odin came first, with Frigga, the Valkyrior and
+      his ravens.
+    quotes:
+      - text: "First came Odin accompanied by Frigga, the Valkyrior, and his ravens"
+        page: 472
+    names: [Odin, Frigga, Valkyrior, Baldur]
+
+  - id: b40p460b
+    passage: "40 p. 460"
+    volume: bulfinch
+    pages: [472]
+    topics: [myth]
+    story: binding-of-loki
+    says: >-
+      Loki fled from the angry gods and hid in a hut on a mountain. Odin
+      found out his hiding-place, and the gods gathered to take him.
+    quotes:
+      - text: "But Odin found out his hiding-place and the gods assembled to take him."
+        page: 472
+    names: [Odin, Loki]
+
+  - id: b40p463
+    passage: "40 p. 463"
+    volume: bulfinch
+    pages: [475]
+    topics: [myth, children]
+    story: ragnarok
+    says: >-
+      At the last battle Odin leads the gods. He fights the wolf Fenris and
+      is killed by it; his son Vidar then kills the wolf.
+    quotes:
+      - text: "advance led on by Odin, who engages the wolf Fenris"
+        page: 475
+      - text: "who is however slain by Vidar"
+        page: 475
+    names: [Odin, Fenris, Vidar]
+    note: >-
+      The second quote is followed by the words "Odin's son".
+
+silent:
+  - topic: birth
+    how: "Only that the three brothers sprang from their parents (38 p. 437); no story of a birth or childhood."
+  - topic: worship
+    how: "Chapters 38 and 40 name no temple, sacrifice or prayer to Odin."
+  - topic: festivals
+    how: "Chapters 38 and 40 name no feast. The day of the week called after him (38 p. 439) is not a feast."

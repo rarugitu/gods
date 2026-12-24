@@ -13,11 +13,13 @@
 //                     any file of the build
 //   released: true    the pages of the files that are approved in every
 //                     language, in every language, and no other page; no
-//                     sentence, quote or image of any other file; and no
-//                     file that still says "coming soon"
+//                     sentence, quote or image of any other file; every
+//                     image as the build makes it of the approved file; and
+//                     no file that still says "coming soon"
 //
-// In both states: no draft banner, no mark of the draft preview, and no
-// "noindex" besides the "not found" page.
+// In both states: no file besides these but the stylesheets, the site's own
+// fonts and the files of public/; no draft banner, no mark of the draft
+// preview, and no "noindex" besides the "not found" page.
 //
 // The same rules are proven on a fixture site in every state by
 // tools/check/release-switch.ts.
@@ -33,6 +35,7 @@ import {
   checkComingSoon,
   checkReleased,
   formatBuiltProblem,
+  ownFontDigests,
 } from "./built-site.ts";
 import type { PublicCheckOptions, PublicCheckResult } from "./built-site.ts";
 import { isDirectory, listFiles } from "./files.ts";
@@ -44,9 +47,9 @@ function leaves(value: unknown): string[] {
 }
 
 /**
- * What the check needs to know besides the content: the files of `public/`
- * and the texts the site prints whatever the content is (its interface
- * texts and the labels of the data files).
+ * What the check needs to know besides the content: the files of `public/`,
+ * the site's own fonts, and the texts the site prints whatever the content
+ * is (its interface texts and the labels of the data files).
  */
 export function publicCheckOptions(
   model: ContentModel,
@@ -58,6 +61,7 @@ export function publicCheckOptions(
   );
   return {
     publicFiles: existsSync(publicDir) ? listFiles(publicDir) : [],
+    fontDigests: ownFontDigests(join(repository, "src/styles/fonts.css")),
     // The tagline is not among them: the bare address prints it in any state.
     comingSoonTexts: texts.flatMap(({ comingSoon }) => [
       comingSoon.title,
@@ -81,6 +85,7 @@ export function publicCheckOptions(
           item.author,
           item.title,
           item.translator,
+          (item.otherTranslators ?? []).map((part) => part.translator),
           Object.values(item.works).map((work) => work.title),
         ]),
       ]),
@@ -118,7 +123,7 @@ export function report(
   return 0;
 }
 
-function main(argv: readonly string[]): number {
+async function main(argv: readonly string[]): Promise<number> {
   const directory = argv[0] ?? "dist";
   const label = "Public-build check";
   if (
@@ -144,7 +149,7 @@ function main(argv: readonly string[]): number {
         label,
         directory,
         "the released site (approved pages only)",
-        checkReleased(directory, model, options),
+        await checkReleased(directory, model, options),
       )
     : report(
         label,
@@ -155,5 +160,5 @@ function main(argv: readonly string[]): number {
 }
 
 if (import.meta.main) {
-  process.exitCode = main(process.argv.slice(2));
+  process.exitCode = await main(process.argv.slice(2));
 }

@@ -109,6 +109,9 @@ export default defineConfig({
     // Styles stay in files of their own: no inline styles or scripts.
     inlineStylesheets: "never",
   },
+  // Every asset is a file of its own, never a "data:" address in a stylesheet:
+  // the check of the build compares files (tools/check/built-site.ts).
+  vite: { build: { assetsInlineLimit: 0 } },
   devToolbar: { enabled: false },
   integrations: [buildNotice(), contentInDev()],
 });

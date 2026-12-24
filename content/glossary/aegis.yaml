@@ -1,0 +1,91 @@
+id: aegis
+kind: object
+term:
+  en: aegis
+  pl: egida
+pantheons:
+  - greek
+claims:
+  - id: g1
+    text:
+      en:
+        "The aegis is a thing that [[greek/zeus|Zeus]] bears: it is fearful, gleams
+        brightly and has a shaggy fringe."
+      pl: "Egida to rzecz, którą nosi [[greek/zeus|Zeus]]: budzi grozę, jasno lśni i ma kosmate frędzle."
+    cites:
+      - source: iliad
+        passage: "15.307–310"
+        volume: iliad-2
+        pages: [139]
+        quotes:
+          - text:
+              bearing the fell aegis, girt with shaggy fringe, awful, gleaming bright,
+              that the smith Hephaestus gave to Zeus to bear for the putting to
+              rout of warriors
+    check:
+      verdict: supported
+      date: 2026-12-23
+      fingerprint: sha256:5827cc77d9d1e623
+  - id: g2
+    text:
+      en: The smith [[greek/hephaestus|Hephaestus]] gave it to Zeus for putting
+        warriors to rout.
+      pl: Kowal [[greek/hephaestus|Hefajstos]] dał ją Zeusowi, aby zmuszał nią wojowników do ucieczki.
+    cites:
+      - source: iliad
+        passage: "15.307–310"
+        volume: iliad-2
+        pages: [139]
+        quotes:
+          - text:
+              bearing the fell aegis, girt with shaggy fringe, awful, gleaming bright,
+              that the smith Hephaestus gave to Zeus to bear for the putting to
+              rout of warriors
+    check:
+      verdict: supported
+      date: 2026-12-23
+      fingerprint: sha256:a05e2eab2039f874
+  - id: g3
+    text:
+      en: In the *Iliad*, Zeus takes the aegis, thunders and shakes it.
+      pl: W *Iliadzie* Zeus bierze egidę, grzmi i potrząsa nią.
+    cites:
+      - source: iliad
+        passage: "17.593–596"
+        volume: iliad-2
+        pages: [285]
+        quotes:
+          - text:
+              the son of Cronos took his tasselled aegis, all gleaming bright, and
+              enfolded Ida with clouds, and lightened and thundered mightily,
+              and shook the aegis
+          - text: giving victory to the Trojans, but the Achaeans he drave in rout
+      - source: iliad
+        passage: "17.626–627"
+        volume: iliad-2
+        pages: [287]
+        quotes:
+          - text: how that Zeus was giving to the Trojans victory to turn the tide of battle
+    check:
+      verdict: supported
+      date: 2026-12-23
+      fingerprint: sha256:fb0afda2f3d9806c
+checked:
+  en:
+    date: 2026-12-24
+    fingerprint: sha256:95c10fa41737f45d76a337dcbefa3bf09af91d490dcf424931e2fe84075e3927
+  pl:
+    date: 2026-12-24
+    fingerprint: sha256:270c22e6d80bf2a214613953c710abf6c7051d1f2c09820176599667ab5296c2
+    of: sha256:5a13642c6841fed40ef442cb667883ff8f857cde07056dc347cc9127adcd0db3
+approvals:
+  en:
+    by: owner
+    date: 2026-12-24
+    fingerprint: sha256:95c10fa41737f45d76a337dcbefa3bf09af91d490dcf424931e2fe84075e3927
+    with: greek/zeus
+  pl:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:270c22e6d80bf2a214613953c710abf6c7051d1f2c09820176599667ab5296c2
+    with: greek/zeus

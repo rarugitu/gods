@@ -1,34 +1,36 @@
 /*
  * Shared design values. Every colour, font, size and space of the site is
- * named here and used by name elsewhere. These are the plain values of the
- * "coming soon" page; the real design is set in task 3.2.
+ * named here and used by name elsewhere (docs/DESIGN.md, section 3). The
+ * accent colours of the pantheons are in accents.css.
  */
 :root {
-  /* Colours: a calm light page. The text, link and focus colours have a
-     contrast of at least 7:1 against both backgrounds; the line colour, used
-     for rules and borders only, has at least 3:1. */
-  --color-page: #faf8f3;
-  --color-surface: #f1ede3;
-  --color-text: #1f1d1a;
-  --color-text-muted: #4f4a42;
-  --color-line: #8a8273;
-  --color-link: #1b4a7a;
-  --color-link-hover: #0f2f52;
-  --color-focus: #1b4a7a;
+  /* Colours: a calm light page. Text, links and focus have a contrast of at
+     least 4.5:1 on the page, the surface and the wall, for every accent
+     (tests/unit/design-values.test.ts). */
+  --color-page: #ffffff;
+  --color-surface: #f1f2f3;
+  --color-text: #16181b;
+  --color-text-muted: #4b5056;
+  --color-line: #82878d;
+  --color-hair: #d2d6da;
+  --color-link: var(--accent);
+  --color-link-hover: var(--color-text);
+  --color-focus: var(--accent);
+  /* The painted wall: the accent, thinned with white. */
+  --color-wall: color-mix(in srgb, var(--accent) 17%, #ffffff);
 
-  /* Type: fonts of the reader's own system only. */
-  --font-heading:
-    "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia,
-    "Times New Roman", serif;
-  --font-body:
-    system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", "Noto Sans",
-    Arial, sans-serif;
+  /* Type: the site's own fonts (fonts.css). */
+  --font-heading: "Noto Serif Display", Georgia, "Times New Roman", serif;
+  --font-body: "Source Sans 3", system-ui, "Segoe UI", Arial, sans-serif;
   --text-small: 0.9375rem;
+  --text-note: 0.875rem;
   --text-body: 1.0625rem;
-  --text-lead: 1.3125rem;
-  --text-title: clamp(2.5rem, 1.6rem + 4.5vw, 4.5rem);
-  --line-body: 1.6;
-  --line-heading: 1.15;
+  --text-story: 1.5rem;
+  --text-lead: 1.1875rem;
+  --text-part: 2.25rem;
+  --text-title: clamp(4.5rem, 2.5rem + 9vw, 9rem);
+  --line-body: 1.55;
+  --line-heading: 1.12;
 
   /* Space and measure. */
   --space-1: 0.25rem;
@@ -38,11 +40,31 @@
   --space-5: 2.5rem;
   --space-6: 4rem;
   --measure: 38rem;
-  --page-width: 62rem;
+  --page-width: 76rem;
 
   /* Lines and focus. */
   --line-thin: 1px;
   --focus-width: 3px;
   --focus-offset: 3px;
   --target-min: 2.75rem;
+}
+
+@media (min-width: 60rem) {
+  :root {
+    --text-body: 1.125rem;
+    --text-lead: 1.3125rem;
+    --text-story: 1.75rem;
+    --text-part: 3rem;
+  }
+}
+
+@media print {
+  :root {
+    --text-title: 4rem;
+    --text-body: 10pt;
+    --text-lead: 12pt;
+    --text-part: 1.75rem;
+    --text-story: 1.3125rem;
+    --text-note: 8pt;
+  }
 }

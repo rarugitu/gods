@@ -1,0 +1,358 @@
+god: roman/jupiter
+source: hyginus
+harvested: 2026-12-24
+
+search:
+  - how: "node tools/sources/find.ts roman/jupiter --source hyginus --content text: 195 hits (194 sure, 1 to read) on scan pages 73–214. The hit to read (scan page 144, 'lo vis') is the god. The line of every hit was read with one line before and after it, to find what a Roman page could use"
+  - how: "Read whole by this harvester: scan pages 72–75, 78, 79, 82, 85–89, 144, 150, 179, 187, 188, 192, 194, 195, 206, 207, 209, 210 and 213"
+  - how: "The text pages (71–215) were searched for Roman matter: Rom-, Latin-, Capitol-, Itali-, Numa, Ops and Opis, templum, sacerdos, aquil-, fulm-. No Roman rite, temple or festival of Jupiter was found"
+  - how: "--content notes: 32 hits, in the editor's preface, the list of chapters and the index of names; not harvested"
+  - how: "Kept: the genealogies, since they give his family under Roman names; the fables with a Roman trait (139, 220, 94); and four tellings that the other harvested sources of Jupiter do not have (143, 150, 152, 167)"
+  - how: "The text is Latin and no translation is listed: every `says` is the harvester's own summary. `names` gives the forms as printed, with the usual recognition errors undone (stored 'lovis', 'love', 'luno' are Iovis, Iove, Iuno); they were not compared with the page images. Quotes are as stored"
+coverage: partial
+unread: >-
+  The fables with a hit that are not listed as read whole under `search`
+  were seen only in the lines around the name. They tell Greek stories;
+  evidence/greek/zeus/hyginus.yaml has them, with every hit read. They
+  were left out here on purpose.
+
+passages:
+  - id: g11-1
+    work: genealogies
+    passage: "p. 11"
+    volume: hyginus
+    pages: [73]
+    topics: [parents, siblings]
+    says: >-
+      Of Saturn and Ops were born Vesta, Ceres, Juno, Pluto, Neptune and
+      Jupiter.
+    quotes:
+      - text: "Ex Saturno et Ope: Vesta Ceres luno Pluto Neptunus lupiter"
+        page: 73
+    names: ["Iupiter", "Saturno", "Ope", "Vesta", "Ceres", "Iuno", "Pluto", "Neptunus"]
+    note: >-
+      The order proves nothing about age: according to the apparatus the
+      manuscript had "Iupiter Pluto Neptunus", and the editor changed it.
+
+  - id: g12-1
+    work: genealogies
+    passage: "p. 12"
+    volume: hyginus
+    pages: [74]
+    topics: [consorts, children]
+    says: >-
+      Of Dione and Jupiter was born Venus. Of Jupiter and Juno were born
+      Mars, and also Iuventus and Libertas.
+    quotes:
+      - text: "Ex Dione et love Venus ex love et lunone Mars"
+        page: 74
+      - text: "ex love rursus et lunone"
+        page: 74
+      - text: "tus Libertas"
+        page: 74
+    names: ["Iove", "Dione", "Venus", "Iunone", "Mars", "Iuventus", "Libertas"]
+    note: >-
+      "Iuventus" is broken over two lines, with the line number of the
+      margin in the break, so the last quote has only its second half. The
+      apparatus records a proposal to read "Lucina" for "Libertas". In the
+      Fasti (5.229–258) Mars has no father.
+
+  - id: g12-2
+    work: genealogies
+    passage: "p. 12"
+    volume: hyginus
+    pages: [74]
+    topics: [children]
+    says: >-
+      From the head of Jupiter was born Minerva.
+    quotes:
+      - text: "Ex lovis capite Minerva"
+        page: 74
+    names: ["Iovis", "Minerva"]
+    note: >-
+      No mother is named. The next words, "ex Iunone sine patre Vulcanus",
+      make Vulcan a son of Juno without a father.
+
+  - id: g12-3
+    work: genealogies
+    passage: "p. 12"
+    volume: hyginus
+    pages: [74]
+    topics: [consorts, children]
+    says: >-
+      Of Jupiter and Eurynome were born the Graces, of Jupiter and Themis
+      the Hours, of Jupiter and Ceres Proserpina, of Jupiter and Moneta
+      the Muses.
+    quotes:
+      - text: "Ex love et Eurynome Gratiae"
+        page: 74
+      - text: "Ex love et Themide Horae ex love et Cerere Proserpina"
+        page: 74
+      - text: "Ex love et Moneta Musae"
+        page: 74
+    names: ["Iove", "Eurynome", "Gratiae", "Themide", "Horae", "Cerere", "Proserpina", "Moneta", "Musae"]
+    note: >-
+      Moneta is here the mother of the Muses, not Juno's by-name; compare
+      the article Moneta in Smith (smith-2, scan page 1126).
+
+  - id: g12-4
+    work: genealogies
+    passage: "p. 12"
+    volume: hyginus
+    pages: [74]
+    topics: [consorts, children]
+    says: >-
+      Of Jupiter and Latona were born Apollo and Diana, of Jupiter and
+      Clymene Mnemosyne, of Jupiter and Maia Mercury, of Jupiter and Luna
+      Pandia.
+    quotes:
+      - text: "ex love et Latona Apollo et Diana"
+        page: 74
+      - text: "Ex love et Clymene Mnemosyne ex love et Maia Mercurius"
+        page: 74
+      - text: "Ex love et Luna Pandia"
+        page: 74
+    names: ["Iove", "Latona", "Apollo", "Diana", "Clymene", "Mnemosyne", "Maia", "Mercurius", "Luna", "Pandia"]
+    note: >-
+      The editor changed the order of these lines, and "Pandia" is a
+      correction; the apparatus gives the manuscript's readings.
+
+  - id: f139-1
+    work: fabulae
+    passage: "139 p. 17"
+    volume: hyginus
+    pages: [79]
+    topics: [birth, parents, myth]
+    story: birth-of-zeus
+    says: >-
+      After Ops had borne Jupiter to Saturn, Juno asked her to give him up
+      to her. Saturn had thrown Orcus down under Tartarus and Neptune
+      under the waves. When he asked for the new child, Ops showed him a
+      wrapped stone, and he swallowed it. He noticed and searched for
+      Jupiter through the lands; but Juno carried Jupiter to the island of
+      Crete.
+    quotes:
+      - text: "Postquam Opis lovem ex Saturno peperit, petit luno ut sibi eum concederet"
+        page: 79
+      - text: "illa lapidem *involutum ostendit"
+        page: 79
+      - text: "luno autem lovem in Greten[si] insula|m{ detulit"
+        page: 79
+    names: ["Iovem", "Opis", "Saturno", "Iuno", "Orcum", "Neptunum"]
+    note: >-
+      It is Juno, his sister in the genealogies (g11-1), who saves him.
+      The stored text is damaged: "Greten[si] insula|m{" stands for
+      "Creten[si] insula|m|". The reason for Saturn's deed, a son fated to
+      take his kingship, rests partly on words the editor supplied. The
+      heading "Curetes" is supplied.
+
+  - id: f139-2
+    work: fabulae
+    passage: "139 p. 17"
+    volume: hyginus
+    pages: [79]
+    topics: [birth, myth]
+    story: birth-of-zeus
+    says: >-
+      The boy's nurse Amalthea hung him in a cradle in a tree, so that he
+      should be found neither in the sky nor on earth nor in the sea. So
+      that his crying should not be heard, she called young boys together
+      and gave them small bronze shields and spears, to go round the tree
+      and make a noise. In Greek they are called Curetes; others call them
+      Corybantes; these, however, are called Lares.
+    quotes:
+      - text: "Amalthea pueri nutrìx eum in cunis in arbore suspendit, ut neque coelo neque terra neque mari inveniretur"
+        page: 79
+      - text: "et ne pueri vagitus exaudiretur, impuberes convocavit eisque clipeola aenea et hastas"
+        page: 79
+      - text: "qui Graece Curetes sunt appellati ; alii Corybantes dicuntur, hi autem Lares appellantur"
+        page: 79
+    names: ["Amalthea", "Curetes", "Corybantes", "Lares"]
+    note: >-
+      The Roman name Lares for the Curetes is the Roman trait of the
+      story. The last clause is uncertain: who "these" (hi) are is not
+      clear. A scholion printed in the apparatus says in Latin that the
+      Curetes are called Lares familiares. In the Fasti (2.607–616) the
+      Lares are sons of Mercury and Lara.
+
+  - id: f220-1
+    work: fabulae
+    passage: "220 p. 130"
+    volume: hyginus
+    pages: [192]
+    topics: [myth]
+    story: cura
+    says: >-
+      Cura (Care) shaped a figure out of clayey mud. While she wondered
+      what she had made, Jupiter came by. She asked him to give it breath
+      and easily obtained it. When she wished to give it her own name,
+      Jupiter forbade it and said that it must have his. While the two
+      argued, Tellus rose as well and wanted her name for it, since she
+      had given her body.
+    quotes:
+      - text: "intervenit lovis. rogat eum Cura ut ei darei spiritum , quod facile ab love impetravit"
+        page: 192
+      - text: "imponere, lovis prohibuit suumque nomen ei dandum esse dixit"
+        page: 192
+    names: ["Iovis", "Iove", "Cura", "Tellus"]
+    note: >-
+      Stored "darei" is "daret". The word "hominem" (a man) after "began
+      to shape" is in the editor's brackets.
+
+  - id: f220-2
+    work: fabulae
+    passage: "220 p. 130"
+    volume: hyginus
+    pages: [192]
+    topics: [myth]
+    story: cura
+    says: >-
+      They took Saturn as judge. He said that Jupiter had given the
+      breath, and that Cura, who first shaped him, should possess him as
+      long as he lives. Because of the dispute over the name he shall be
+      called homo, since he seems to be made of humus, earth.
+    quotes:
+      - text: "sumpserunt Satumum iudicem"
+        page: 192
+      - text: "tu lovis. quoniam spiritum dedisti"
+        page: 192
+      - text: "homo vocetur quoniam ex humo videtur esse factus"
+        page: 192
+    names: ["Iovis", "Saturnum", "Cura", "homo"]
+    note: >-
+      The play on homo and humus works only in Latin. The verdict has a
+      gap after "since you gave the breath", so what Jupiter and Tellus
+      receive cannot be told; "corpus recipito" (receive the body) follows
+      the gap. The apparatus reports a restoration, and a scholar who
+      wished the fable struck out. Stored "Satumum" is "Saturnum".
+
+  - id: f94-1
+    work: fabulae
+    passage: "94 p. 88"
+    volume: hyginus
+    pages: [150]
+    topics: [myth]
+    story: anchises-struck-by-lightning
+    says: >-
+      Venus bore Aeneas to Anchises and told him not to speak of it among
+      men. Anchises told it to his companions over wine, and for this
+      Jupiter struck him with a thunderbolt. Some say that he died a
+      natural death.
+    quotes:
+      - text: "ex quo procreavit Aeneam eique praecepit, ne id apud homines enunciaret"
+        page: 150
+      - text: "ob id a love fulmine est ictus. Quidam dicunt eum sua morte obisse"
+        page: 150
+    names: ["Iove", "Venus", "Anchises", "Aeneam"]
+    note: >-
+      Gives the reason that the Aeneid (2.647–649) leaves out. In the
+      Aeneid Anchises lives on after the stroke; the fable sets "some say
+      he died a natural death" against it, as if he had died of it.
+
+  - id: f143-1
+    work: fabulae
+    passage: "143 p. 23–24"
+    volume: hyginus
+    pages: [85, 86]
+    topics: [myth, domains]
+    story: phoroneus
+    says: >-
+      For many ages men lived without towns and laws, speaking one
+      language, under the rule of Jupiter. After Mercury had interpreted
+      the speech of men and divided the nations, discord began among
+      mortals. This did not please Jupiter, and so the first kingship was
+      handed to Phoroneus.
+    quotes:
+      - text: "sub lovis imperio"
+        page: 85
+      - text: "tum discordia inter mortales esse coepit, quod lovi placitum non est. itaque exordium regnandi tradidit Phoroneo"
+        page: 86
+    names: ["Iovis", "Iovi", "Mercurius", "Phoroneo"]
+    note: >-
+      Greek setting (Argos); the other harvested sources of Jupiter do not
+      have it. Who hands over the kingship is not named; by the run of the
+      sentences it is Jupiter. What Mercury did to the languages is not
+      clear from the Latin.
+
+  - id: f150-1
+    work: fabulae
+    passage: "150 p. 25"
+    volume: hyginus
+    pages: [87]
+    topics: [myth, variant]
+    story: titanomachy
+    says: >-
+      Juno urged the Titans to drive Jupiter from the kingship and give it
+      back to Saturn. When they tried to climb into the sky, Jupiter with
+      Minerva, Apollo and Diana threw them down into Tartarus. On Atlas,
+      who had led them, he laid the vault of the sky.
+    quotes:
+      - text: "lovem ut regno pellant Satumoque restituant"
+        page: 87
+      - text: "eos lovis cum Minerva et Apolline et Diana in tartarum deiecit"
+        page: 87
+      - text: "Atlanti autem, qui dux eorum fuit, coelifornicem super humeros imposuit"
+        page: 87
+    names: ["Iovem", "Iovis", "Iuno", "Titanos", "Saturno", "Minerva", "Apolline", "Diana", "Atlanti"]
+    note: >-
+      A Greek story. It disagrees with the usual order: here the war comes
+      after Jupiter has long been king, and his own children help him;
+      compare Bulfinch 1 p. 16, where he wins the kingship by it. Stored
+      "Satumoque" is "Saturnoque", "coelifornicem" is "coeli fornicem".
+      The heading "Titanomachia" is supplied.
+
+  - id: f152-1
+    work: fabulae
+    passage: "152 p. 26"
+    volume: hyginus
+    pages: [88]
+    topics: [myth, variant]
+    story: flood-of-deucalion
+    says: >-
+      Jupiter struck Phaethon with a thunderbolt, and everything began to
+      burn. To have a reason for destroying the whole race of mortals,
+      Jupiter pretended that he wanted to put out the fire. He let the
+      rivers loose on every side, and all mortals perished except Pyrrha
+      and Deucalion.
+    quotes:
+      - text: "hunc luppiter cum fulmine percussisset, omnia** ardere coeperunt"
+        page: 88
+      - text: "lovis ut omne genus mortalium cum causa ìnterficeret, simulavit se id velie extinguere: *amnes undique irrigavit, omneque genus mortalium interiit praeter Pyrrham et Deucalionem"
+        page: 88
+    names: ["Iuppiter", "Iovis", "Phaethon", "Pyrrham", "Deucalionem"]
+    note: >-
+      A Greek story. It disagrees with the Metamorphoses, where the flood
+      follows the crimes of Lycaon and Phaethon's fire comes later. The
+      asterisks are the editor's marks of gaps. Stored "velie" is "velle".
+      The paragraph has no heading of its own.
+
+  - id: f167-1
+    work: fabulae
+    passage: "167 p. 20"
+    volume: hyginus
+    pages: [82]
+    topics: [myth, children, consorts]
+    story: birth-of-dionysus
+    says: >-
+      Liber, the son of Jupiter and Proserpina, was torn apart by the
+      Titans. Jupiter gave his heart, ground up, to Semele in a drink.
+    quotes:
+      - text: "Liber lovis et Proserpinae filius a Titanis est distractus, cuius cor contrìtum lovis Semelae dedit in potionem"
+        page: 82
+    names: ["Iovis", "Liber", "Proserpinae", "Titanis", "Semelae"]
+    note: >-
+      A Greek story. By it Semele became pregnant with Liber again, so he
+      has two mothers in this fable; elsewhere (fabulae 179, scan page 97)
+      Hyginus tells only of Semele.
+
+silent:
+  - topic: names
+    how: "No passage read explains a name or by-name of the god. 'Iovi victori' (fabulae 185, scan page 179) stands in a Greek story on Parnassus."
+  - topic: symbols
+    how: "Only the thunderbolt, as his weapon in the stories; no passage read calls anything his symbol."
+  - topic: worship
+    how: "No Roman cult, temple or priest of the god in the search named above; the temples of fabulae 225 (scan pages 194 and 195) are Greek."
+  - topic: festivals
+    how: "No festival of the god in the search named above."
+  - topic: appearance
+    how: "No passage read describes the god."

@@ -1,5 +1,6 @@
 // Review sheets (docs/PLAN.md, task 2.4): a page file turned into a sheet
-// that the owner reads on GitHub to approve the page.
+// that people read on GitHub: the record of what was checked, statement by
+// statement.
 //
 // - In the default language the sheet is a claim review: each statement with
 //   its passages, a link to the scan page and the checker's verdict
@@ -8,7 +9,7 @@
 //   (review-language.ts).
 //
 // A sheet is a report. Nothing here writes to a content file, and nothing
-// records an approval: only the owner approves.
+// records an approval: tools/content/approve.ts does.
 
 import { existsSync } from "node:fs";
 import { join, relative, sep } from "node:path";

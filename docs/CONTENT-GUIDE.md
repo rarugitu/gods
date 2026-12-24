@@ -1,8 +1,8 @@
 # Content guide
 
-Status: draft 0.2, 2026-12-23 — not yet approved by the owner (gate G2)
+Status: version 1.1, 2026-12-24. Version 1.0 was approved by the owner on 2026-12-23 (gate G2). The owner's decisions of that day on points 26, 27 and 29, and the standing rule of 2026-12-24 on questions and approvals, are recorded in section 17
 
-This is the manual for the agents that draft, check and translate pages, and the yardstick the owner reviews against. It applies [`PRD.md`](PRD.md) (sections 3 to 9) and [`PLAN.md`](PLAN.md) (section 7). Where it disagrees with the PRD, the PRD wins and this guide is wrong.
+This is the manual for the agents that draft, check and translate pages, and the yardstick the Checker judges by. It applies [`PRD.md`](PRD.md) (sections 3 to 9) and [`PLAN.md`](PLAN.md) (section 7). Where it disagrees with the PRD, the PRD wins and this guide is wrong.
 
 Items marked *(assumed)* were chosen by Claude where the PRD is silent. They are collected as questions in section 17. The syntax of the content files is in [`CONTENT-FORMAT.md`](CONTENT-FORMAT.md); this guide says what to write and names the field it goes into, not how the field is marked up.
 
@@ -17,12 +17,12 @@ Examples with "X" and "Y" are schematic. Examples with real names come from the 
 ## 2. Working from the sources
 
 1. **Draft from the evidence file, never from memory.** The evidence file holds the passages the Harvester found for the god. If a sentence cannot point to a passage in it, the sentence is not written.
-2. **A well-known "fact" that is not in the listed books is left out.** If it seems essential, stop and put it to the owner as a question. Do not write it "for now".
+2. **A well-known "fact" that is not in the listed books is left out.** If it seems essential, it is still left out, and the report names it. Do not write it "for now".
 3. **Read the passage, not its reputation.** Hesiod, *Theogony* 453–458 lists the children of Rhea and Cronos as "Hestia, Demeter, and gold-shod Hera and strong Hades [...] and the loud-crashing Earth-Shaker, and wise Zeus". The passage does not name Poseidon. A sentence that says "Poseidon" here needs a second passage that says who the Earth-Shaker is.
 4. **Rank decides.** The order of [`SOURCES.md`](SOURCES.md) decides the main version, the first citation and what the family tree shows.
 5. **Group A** (rows 1–19) carries the myths. **Group B** (rows 20–22: the editors' introductions and notes, Smith's *Dictionary*, Bulfinch) supplies background and fills gaps. It never overrides group A, and it is named in the sentence (section 5). Keep background short and prefer what the ancient texts themselves say.
 6. **Group C** (rows 23–25: the original texts, Hyginus, Neckel and Niedner's German *Edda*) is read in our own translation. It ranks last, is used only where groups A and B are silent or need a cross-check, and is marked "our translation" (section 11).
-7. **Anderson's *Prose Edda* (row 16)** is rated unreliable by a later bibliography (`SOURCES.md`). Every claim whose best support is `prose-edda` is compared with `juengere-edda` or the Old Norse text before it is written. If they agree, cite `prose-edda` and record the cross-check in the evidence file. If they disagree, do not use Anderson's reading: flag the claim for the owner. *(procedure assumed)*
+7. **Anderson's *Prose Edda* (row 16)** is rated unreliable by a later bibliography (`SOURCES.md`). Every claim whose best support is `prose-edda` is compared with `juengere-edda` or the Old Norse text before it is written. If they agree, cite `prose-edda` and record the cross-check in the evidence file. If they disagree, do not use Anderson's reading: leave the claim out and report it. *(procedure assumed)*
 8. **The Polish printings** (rows 3, 5, 9, 12, 17) supply Polish quotes. Claims are drafted from the English edition of the same work, and a difference between two translations of one work is not a variant. *(assumed)*
 9. **Recognised text has errors.** The stored text of a scan is never edited. A quote that will appear on a page is proofread against the page image, and the image wins (section 10 lists typical errors).
 10. **Typed-out copies** (Project Gutenberg) only help to find a passage. Claims and quotes come from the scan.
@@ -34,8 +34,8 @@ What the checks of the library found. The files named are in `sources/`; `checks
 
 | Edition | What to know | Written down in |
 |---|---|---|
-| `metamorphoses-1`, `metamorphoses-2`, `plutarch-1` | The scans are later reprints than `SOURCES.md` names: 1951, 1958, 1959. The owner's decision is pending (section 17) | `FETCH-METHOD.md`, "Printing statements on the title pages" |
-| `bulfinch` | No year on the title page; 1855 is the year of the copyright entry. Decision pending | the same |
+| `plutarch-1` | The scan is a reprint of 1959, later than `SOURCES.md` names, and its text differs from the printing of 1914 in at least one place. By the owner's decision (section 17, point 29) it is not quoted until it is replaced or the owner decides. The two *Metamorphoses* volumes were replaced by printings of 1929 on 2026-12-23 | `FETCH-METHOD.md`, "Printing statements on the title pages" |
+| `bulfinch` | Replaced on 2026-12-23 by a scan whose title page is dated 1855 | the same |
 | `odyssey-1` | A leaf is missing, printed pages 309–310: no English of 9.76–104, no Greek of 9.105–131 | `checks/odyssey.md` |
 | `hesiod-hymns`, `odyssey-2` | The Greek was recognised as noise. It can be read on the page image only, and no file can hold it as a checked quote yet (section 17) | `FETCH-METHOD.md`, "What the recognised text is like"; `checks/hesiod.md`, `checks/odyssey.md` |
 | `apollodorus` | Frazer's notes fill much of nearly every page. They are cited as `edition-notes` by printed page, never as Apollodorus, and they use Roman names | `checks/apollodorus.md`; `names/apollodorus.json` |
@@ -52,7 +52,7 @@ What the checks of the library found. The files named are in `sources/`; `checks
 
 Content is stored one sentence per claim, each sentence with its own citations, English and Polish side by side.
 
-**In the file** (`CONTENT-FORMAT.md`, section 5). A claim has an id, its text in each language, and either `cites` or `exempt` (the reason why the sentence needs no citation). A citation names the source, the work, the passage, the volume and the scan pages, and holds the supporting passage as a quote, word for word as the *stored* text has it, so that the quote check finds it and the owner sees claim and passage together on the review sheet. Links, foreign words and titles inside a sentence use the inline marks of that section.
+**In the file** (`CONTENT-FORMAT.md`, section 5). A claim has an id, its text in each language, and either `cites` or `exempt` (the reason why the sentence needs no citation). A citation names the source, the work, the passage, the volume and the scan pages, and holds the supporting passage as a quote, word for word as the *stored* text has it, so that the quote check finds it and a reader sees claim and passage together on the review sheet. Links, foreign words and titles inside a sentence use the inline marks of that section.
 
 **What needs a citation.** Everything on a god page, a group page, a glossary entry and an introduction is a statement about mythology or about a source, background included: plot, relatives, domains, symbols, worship, festivals, dates, where a story is told, what a name means, and that two gods are counterparts. Each item in the lists of domains, symbols and relatives is a claim too.
 
@@ -72,7 +72,7 @@ Content is stored one sentence per claim, each sentence with its own citations, 
 - **Length:** 12 to 20 words is the aim; 25 is the ceiling. *(assumed)*
 - **Two passages on one sentence** are allowed when the statement needs both, for example a name from one and the deed from another. Every part of the sentence must rest on at least one of its citations. If a sentence needs three passages, split it. *(assumed)*
 - **Narrow citations.** Cite the lines that carry the claim, not the whole episode. A range longer than about 60 lines or one chapter is too wide for a single sentence. *(assumed)*
-- **Evidence is approved with the text.** The approval of the English page covers each citation's volume, scan pages and stored quotes (`CONTENT-FORMAT.md`, section 10). A change to any of them afterwards makes the approval stale, and the owner approves again.
+- **Evidence is approved with the text.** The approval of the English page covers each citation's volume, scan pages and stored quotes (`CONTENT-FORMAT.md`, section 10). A change to any of them afterwards makes the approval stale, and the page is checked and approved again.
 
 ## 4. Page templates
 
@@ -104,7 +104,7 @@ A Roman page carries the Roman side only (PRD, section 4). It is shorter: 200 to
 - **Summary:** 2–4 sentences on who the god is for the Romans.
 - **Worship and festivals:** two sections of their own in the Roman page template (`content/data/pantheons.yaml`), each filled or listed in `notKnown`: temples, priests and rites in the first, feast days in the second, 2–6 sentences in all. *(length assumed; draft 0.1 proposed one block among the main myths: section 17)*
 - **Stories found only in Roman sources:** 0–3 blocks, as in 4.1.
-- **Shared myths:** one sentence per myth and a link to that myth on the Greek page; at most five. *(number assumed)* Pattern: "[Roman author] tells of [Roman god] the story of [myth]; it is told on the page of [Greek god]." The sentence cites the Roman passage. The pairing itself must be one a listed source makes (section 8).
+- **Shared myths:** one sentence per myth and a link to that myth on the Greek page; at most five. *(number assumed)* Pattern: "[Roman author] tells of [Roman god] the story of [myth]; it is told on the page of [Greek god]." In Polish: „[…]; można o tym przeczytać na stronie [greckiego boga].” The sentence cites the Roman passage. The pairing itself must be one a listed source makes (section 8).
 
 ### 4.3 Group page
 
@@ -113,9 +113,9 @@ For a group of gods, and for gods too thin for a page of their own. Fields as in
 ### 4.4 Glossary entry
 
 - **What earns an entry:** a giant, monster, hero, mortal, place or object that a page names and that has no page of its own, when the reader needs it to follow the sentence or it appears on two or more pages. *(test assumed)*
-- **Gods do not get entries.** A god without a page yet is named with a few identifying words ("his father Cronos"), and those words are covered by the sentence's citation.
+- **Gods do not get entries.** A god without a page yet is named with a few identifying words ("his father Cronos"), and those words are covered by the sentence's citation. One exception: a group of gods without a page of its own, such as the Titans, may have an entry. *(owner, 2026-12-24)*
 - **Length:** headword in both languages, original form, 1–3 cited sentences, 20–60 words.
-- **When:** drafted with the page that first needs it and reviewed on the same sheet (plan, decision 8). Later pages reuse the entry and may propose one added sentence.
+- **When:** drafted with the page that first needs it, checked with it and shown on the same sheet (plan, decision 8). Later pages reuse the entry and may propose one added sentence.
 
 ### 4.5 Introduction to a mythology
 
@@ -235,11 +235,11 @@ Violent and sexual myths are stated plainly and briefly, without graphic detail 
 
 1. Where a listed Polish translation of the work exists, quote it, by the rules of section 10: the *Iliada* (row 3), the *Odyseja* (row 5), the *Eneida* (row 9), the *Przemiany* (row 12), Lelewel's *Edda* (row 17, read from the page image).
 2. Otherwise translate the English quote ourselves and mark it as ours (`ours: true`). The site then prints „(przekład własny)” after its citation; the guide proposes the words „cytat w przekładzie własnym” for this case (section 17). *(wording assumed)*
-3. If the Polish translator left the passage out, or renders it so freely that it no longer shows what the sentence says, use rule 2 and flag it for the owner. *(assumed)*
+3. If the Polish translator left the passage out, or renders it so freely that it no longer shows what the sentence says, use rule 2 and say so in the report. *(assumed)*
 
 **A quote is kept in two forms** (`CONTENT-FORMAT.md`, section 5, "Quotes"):
 
-- **Stored** (`text`): copied from the library's stored text, recognition errors included, for the quote check and the owner's claim review. For a volume without recognised text (Lelewel's *Edda*) it is read from the page image and marked `fromImage`. A quote with this form only is evidence and never appears on the site.
+- **Stored** (`text`): copied from the library's stored text, recognition errors included, for the quote check and the claim review. For a volume without recognised text (Lelewel's *Edda*) it is read from the page image and marked `fromImage`. A quote with this form only is evidence and never appears on the site.
 - **Shown** (`shown`, per language): what a page prints. English: the words of the edition, corrected against the page image where the recognition erred. Old Polish: modern spelling by section 10. Our own translation: its words, marked `ours`.
 
 The reading from the page image has no field of its own; the review sheet links to the scan page beside both forms.
@@ -281,7 +281,7 @@ The first letter of a verse line keeps its capital. Commas, dashes and full stop
 | Word order | always |
 | Verse lines | One line of verse is one line of the quote. A line the printer broke to fit round an ornament is still one line (`odyseja`, scan 56) |
 
-When in doubt whether a difference is spelling or a different form, keep the printed form and list it for the owner on the review sheet. *(assumed)*
+When in doubt whether a difference is spelling or a different form, keep the printed form and list it in the report. *(assumed)*
 
 ### 10.3 Names of gods in old Polish quotes
 
@@ -358,7 +358,7 @@ The table gives the example address of each scheme and the line the site prints 
 | 14 | `plutarch` | `romulus 2.3–6` | Life, chapter, section | Plutarch, *Romulus* 2.3–6, trans. Perrin | Plutarch, *Romulus* 2.3–6, przeł. Perrin |
 | 15 | `poetic-edda` | `voluspo 45–46` | Poem, stanza in Bellows's numbering | *Poetic Edda*, Voluspo 45–46, trans. Bellows | *Edda poetycka*, Voluspo 45–46, przeł. Bellows |
 | 16 | `prose-edda` | `gylfe 20–22` | Part, Anderson's paragraph | Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 20–22, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, The Fooling of Gylfe 20–22, przeł. Anderson |
-| 17 | `edda-lelewel` | `ed-1828 p. 45` | Edition, printed page | *Edda (1828)*, p. 45, trans. Lelewel | *Edda (1828)*, p. 45, przeł. Lelewel |
+| 17 | `edda-lelewel` | `ed-1828 p. 45` | Edition, printed page | *Edda (1828)*, p. 45, trans. Brodziński | *Edda (1828)*, p. 45, przeł. Brodziński |
 | 18 | `saxo` | `2 p. 54` | Book, printed page | Saxo Grammaticus, *Danish History* 2 p. 54, trans. Elton | Saxo Gramatyk, *Gesta Danorum* 2 p. 54, przeł. Elton |
 | 19 | `heimskringla` | `ynglinga-saga 4` | Saga, chapter | Snorri Sturluson, *Heimskringla*, Ynglinga Saga 4, trans. Laing | Snorri Sturluson, *Heimskringla*, Saga o Ynglingach 4, przeł. Laing |
 | 20 | `edition-notes` | `iliada-3 p. 159` | Volume, printed page | *Iliada (Dmochowski), vol. 3*, p. 159 | *Iliada (Dmochowski), t. 3*, p. 159 |
@@ -370,19 +370,19 @@ The table gives the example address of each scheme and the line the site prints 
 
 Other addresses of the same schemes: `works-and-days 42–58` (row 1); `epitome 2.3` (row 7); `preface 6` (row 13); `numa` and the two comparisons, `theseus-romulus 4.1`, `lycurgus-numa 2.6` (row 14); the prose pieces by printed page, `drap-niflunga p. 448` (row 15) and `poetical-diction p. 175` (row 16); `ed-1807` (row 17); a named part of a volume, `iliada-1 preface` (row 20); `genealogies p. 11` (row 24); `skaldskaparmal 41` (row 25). In row 19 only the Ynglinga Saga has an address. Smith's volume and page are stored, not shown.
 
-**Where the print is not yet what this guide proposes.** The site prints the stored address as it stands, and `sources.yaml` holds one author, one title and one translator for a source. So a printed page keeps the English "p." on a Polish page, a book or a chapter has no word before it, a translator's own line count looks like the original's, and the language of a translation, the translator of a part, the author of an original text and Smith's contributors are not printed. The proposals for each are questions 14 to 28 of section 17; until they are settled and built, the table above is what a reader sees.
+**Where the print is not yet what this guide proposes.** The site prints the stored address as it stands, and `sources.yaml` holds one author and one title for a source. So a printed page keeps the English "p." on a Polish page, a book or a chapter has no word before it, a translator's own line count looks like the original's, and the language of a translation, the author of an original text and Smith's contributors are not printed. The proposals for each are questions 14 to 28 of section 17; until they are settled and built, the table above is what a reader sees.
 
-**Translators by part.** Three sources have more than one translator, and a citation names only the first:
+**Translators by part.** Three sources have more than one translator:
 
-- **Eneida (row 9).** Books 10–12 are W. Jakubowski's (`SOURCES.md`); the passage index records the translator of each book.
-- **Lelewel's *Edda* of 1828 (row 17).** Poems V ("För Skirnis") and VI ("Thryms quida"), printed pages 33–45, are verse translations by Kazimierz Brodziński, as their headings say (`checks/edda-lelewel.md`).
-- **The German *Edda* (row 25).** The title page names Neckel and Niedner. A note on printed page 357 divides the work: the prose is Neckel's; the skaldic stanzas of parts 2 and 3 are mostly Niedner's; the stanzas that also stand in the volumes Thule 1 and 2, the stanza on page 49, stanzas 13–16, 58, 59 and 73–75 of part 2 and stanzas 100–102 of part 3 are Felix Genzmer's (`checks/juengere-edda.md`). `SOURCES.md` does not name Genzmer.
+- **Eneida (row 9).** Books 10–12 are W. Jakubowski's (`SOURCES.md`), and a citation of them names him.
+- **Lelewel's *Edda* of 1828 (row 17).** Poems V ("För Skirnis") and VI ("Thryms quida"), printed pages 33–45, are verse translations by Kazimierz Brodziński, as their headings say (`checks/edda-lelewel.md`). A citation of these pages names him (the owner, section 17, point 27). Lelewel's own poem VII begins at the foot of page 45: quote it from page 46 on.
+- **The German *Edda* (row 25).** The title page names Neckel and Niedner. A note on printed page 357 divides the work: the prose is Neckel's; the skaldic stanzas of parts 2 and 3 are mostly Niedner's; the stanzas that also stand in the volumes Thule 1 and 2, the stanza on page 49, stanzas 13–16, 58, 59 and 73–75 of part 2 and stanzas 100–102 of part 3 are Felix Genzmer's (`checks/juengere-edda.md`). His stanzas are excluded (the owner, section 17, point 26): the checks refuse a quote from any place listed in `sources/passages/excluded/juengere-edda.json`. A sentence that retells such a stanza without quoting it is for the Checker to find.
 
-A quote from such a part would be credited to the wrong translator. So none is shown from *Eneida* 10–12 or from Lelewel's poems V and VI until the format can name the translator of a part, and nothing of Genzmer's stanzas is quoted or translated until the owner has decided (section 17). *(assumed)*
+The translators of parts are in `sources.yaml` (`otherTranslators`); a citation that crosses a boundary names both.
 
 ## 12. Names and spellings of the 42 gods
 
-Everything in these tables is a proposal for the owner.
+Everything in these tables was proposed by Claude. A doubtful form is settled by the recommended option (section 17).
 
 - **Page key:** `<pantheon>/<id>` (`CONTENT-FORMAT.md`, section 2), so the two Apollos are `greek/apollo` and `roman/apollo`. The tables give the id; the heading gives the pantheon.
 - **Main names** are the only forms used in running text. Polish names are declined; the genitive is given as a guide.
@@ -459,10 +459,38 @@ Old Norse forms are in normalised spelling and are not yet verified in a listed 
 - "Brage" in the *Heimskringla* is the skald Brage the Old, not the god. In the stored text of the German *Edda* "Frigg" is misread throughout ("Srigg").
 - Not named (`absent`): Idun and Bragi in Saxo; Njord and Skadi in Bulfinch; Idun in the *Heimskringla*.
 
+#### Other Norse names and terms in Polish
+
+Settled with the page of Odin (translator and language checker, 2026-12-24) by modern Polish usage; no listed book gives them. The genitive stands in brackets.
+
+| English | Polish | Note |
+|---|---|---|
+| Vili, Ve | Wili (Wilego), We | We is not declined |
+| Vali, Vidar | Wali (Walego), Widar (Widara) | "Wali", "Wili" and "We" are also Polish words: never at the start of a sentence |
+| Bur, Ymir, Mimir, Fenrir | Bur (Bura), Ymir (Ymira), Mimir (Mimira), Fenrir (Fenrira) | |
+| Vafthrudnir, Gagnrad, Suttung, Ask | Wafthrudnir (Wafthrudnira), Gagnrad, Suttung (Suttunga), Ask (Aska) | |
+| Hod, Hermod | Hod (Hoda), Hermod (Hermoda) | Without marks |
+| Sindri, Ivaldi, Geri, Freki, Svadilfari | Sindri (Sindriego), Iwaldi (Iwaldiego), Geri (Geriego), Freki (Frekiego), Swadilfari (Swadilfariego) | Like Loki |
+| Hugin, Munin | Hugin (Hugina), Munin (Munina) | |
+| Jord, Rind, Gunnlod, Thok | the same | Women's names that end in a consonant are not declined |
+| Bestla, Embla, Angrboda, Rinda | Bestla (Bestli), Embla (Embli), Angrboda (Angrbody), Rinda (Rindy) | |
+| Sleipnir, Draupnir | Sleipnir (Sleipnira), Draupnir (Draupnira) | |
+| Gungnir, Yggdrasil | the same | Not declined beside „włócznia”, „jesion” |
+| Asgard, Midgard, Valhalla | Asgard (Asgardu), Midgard (Midgardu), Walhalla (Walhalli) | |
+| Hlidskjalf, Ragnarok | the same | „w czasie Ragnarok”, „aż do Ragnarok” |
+| Valkyries, runes | walkirie, runy | Lower case |
+| hall; high seat; stronghold | dwór; wysoki tron; warownia | |
+| poem of the *Edda*; wise-woman | pieśń; wieszczka | |
+| dwarf; giant, giantess | karzeł; olbrzym, olbrzymka | |
+| mead; mead of poetry; draught | miód pitny, then miód; miód poezji; haust | |
+| editor of a printing | edytor | Not „wydawca”, which is a publisher |
+
+The rule behind it: *v* becomes *w*, and Old Norse marks are left out. A name that is not declined does not stand right before another name, or before a verb that could seem to belong to it.
+
 ## 13. Polish pages
 
 - **Translated, not rewritten.** The Polish page is made from the approved English page, sentence by sentence: one Polish sentence for each English sentence, in the same order, with the same claims and the same citations. Nothing is added, dropped, merged or split. Only the quotes differ (section 9). In the file the Polish text stands beside the English under the same id, and a file holds every text of a language or none of them.
-- **If the English seems wrong,** do not repair it in Polish. Flag it; the English page goes back to the owner.
+- **If the English seems wrong,** do not repair it in Polish. Flag it; the English page goes back to the Drafter and the Checker.
 - **Names:** the Polish main forms of section 12, declined by Polish grammar. A name that cannot be declined gets a helping noun where the case would be unclear („bogini Hel”, „bogini Frigg”).
 - **Register:** modern standard Polish, neutral and calm, the same tenses as the English. Do not imitate the old translations. No diminutives. No church words for pagan worship: write „świątynia”, „obrzęd”, „kapłan” (Dmochowski prints „kościoły” for temples: `iliada-1`, scan 25; that stays in his quote and out of our text).
 - **Sensitive wording** stays at the English level: not softer, not harsher (section 6).
@@ -522,15 +550,17 @@ In the order of the content chain (`PLAN.md`, section 7). `<key>` is the page ke
 
 **3 Pre-check** (Checker: a fresh agent that sees only claims and passages)
 
-- A verdict for each statement with citations: `supported` (the passage says all of it), `partly` (some of it, or less strongly), `not-supported`. Any other verdict than `supported` has a note.
+- A verdict for each statement. With citations: `supported` (the passage says all of it), `partly` (some of it, or less strongly), `not-supported`. Any other verdict than `supported` has a note. An exempt sentence is `supported` when its reason holds and it states nothing about mythology; a sentence about the site when it agrees with the PRD, the plan and the site as it is.
 - Flags for rule breaks: wrong pantheon's name; claim beyond the passage or from memory; altered quote; graphic or softened wording; missing attribution; a variant given as the main version, or two versions blended; citation too wide; interpretation or judgement.
 - The Checker does not repair. It reports. A verdict is stored with the fingerprint of what was checked (`node tools/content/validate.ts --check-fingerprint <key> <statement id>`) and goes stale when the sentence, a citation or a stored quote changes.
-- No `not-supported` statement is left; a `partly` statement is fixed or flagged.
+- The Checker reads everything a reader sees, the parts without a verdict too: names and other spellings, titles, headings, terms, shown quotes, our own translations of quotes, the place of each variant. Its last act is the stamp: `node tools/content/stamp.ts <key> en`, for each file it has checked (`CONTENT-FORMAT.md`, section 10).
+- No `not-supported` and no `partly` statement is left: each is mended until it is `supported`, or taken out.
 
-**4 Review** (Owner, English). The sheet: `node tools/content/review-sheet.ts <key>` (`review/README.md`).
+**4 Approval** (the session, English). The sheet: `node tools/content/review-sheet.ts <key>` (`review/README.md`).
 
-- Does each passage say what the claim says? Are the flagged claims settled? Is the main version from the right source? Does the page read plainly, and would it suit a general audience?
-- Only the owner approves. The approval is recorded after the owner has given it in plain words, with the fingerprint that `node tools/content/validate.ts --fingerprint <key> en` prints.
+- Every open flag is settled by the recommended option and answered in the flag (section 17, "Standing rule").
+- A last look at the sheet: is every statement supported, and the whole text stamped, by a Checker who was a fresh agent? Is the main version from the right source? Does the page read plainly, and would it suit a general audience?
+- `node tools/content/approve.ts <key> en`, and the same for each new glossary entry and the image. It records an approval by the checks, or refuses and says why. It is not a review by the owner, and nothing may call it one.
 
 **5 Polish** (Translator)
 
@@ -538,11 +568,11 @@ In the order of the content chain (`PLAN.md`, section 7). `<key>` is the page ke
 - [ ] Polish quotes from the listed printing by section 10, or our translation, marked as ours.
 - [ ] Polish typography; nothing repaired silently; `node tools/content/validate.ts` no longer lists the page as not written in Polish.
 
-**6 Language check** (a fresh agent): the six points of section 13.
+**6 Language check** (a fresh agent): the six points of section 13, on every text the reader sees, then the stamp: `node tools/content/stamp.ts <key> pl`.
 
-**7 Review** (Owner, Polish; `node tools/content/review-sheet.ts <key> --lang pl`): language and name forms only; old-spelling forms that were kept; bracketed names.
+**7 Approval** (the session, Polish; the sheet: `node tools/content/review-sheet.ts <key> --lang pl`): the notes of the language check are settled; a last look at old-spelling forms that were kept and at bracketed names; then `node tools/content/approve.ts <key> pl`, and the same for the entries and the image.
 
-**8 Image** (Image scout): the checklist of section 14; the record complete in both languages; the image itself looked at; the owner picks.
+**8 Image** (Image scout): the checklist of section 14; the record complete in both languages; the image itself looked at; then a Checker compares the record with the holder's page and the alt text with the picture, and stamps it (the language check does the same for the Polish); the session takes the best candidate that passes, the first in the scout's ranking.
 
 **9 Ready** (script): `node tools/content/check.ts --status` shows the page approved in every language, with its image, and `node tools/content/check.ts --release` passes.
 
@@ -553,9 +583,22 @@ In the order of the content chain (`PLAN.md`, section 7). `<key>` is the page ke
 - **Old Polish spelling** (section 10): eight page images looked at for draft 0.1 (`iliada-1` scans 24, 27, 28; `odyseja` scans 56, 57; `przemiany-1` scans 41, 54, 100); forms cited to other scans were seen in recognised text only. The real examples of sections 2, 5, 8 and 13 were found again in the stored text.
 - **Not verified:** Old Norse forms; forms without a source ID; Lelewel's name forms; the Polish main names, which come from general usage and not from a listed book; the year of Felix Genzmer's death.
 
-## 17. Open points for the owner
+## 17. Decisions of the owner, and points settled by recommendation
 
-Each is a rule this draft assumed, or a place where the guide and the tools differ. The recommended answer is what the guide now says, unless the point says otherwise.
+### Standing rule of the owner, 2026-12-24
+
+The owner's words: "Stop asking me such detailed questions about the gods and inaccuracies. I always go recommended option. So the rest this way." Asked later that day how pages get their approval from now on: "No approvals from me from now on. I'm no expert on gods. You go recommended options yourself". The option recommended to the owner, and thereby taken: every page, image, glossary entry and plain page counts as approved once a separate checker finds every statement supported and all checks pass; the About page says that the owner did not review each page; nothing goes public without the owner's final yes.
+
+What follows for the work:
+
+- **No question about the gods, a text or an image goes to the owner.** Whoever raises a doubt writes a flag with a recommendation. The session takes the recommended option and answers the flag: `status: resolved`, `answer: "<what was decided> (standing rule of the owner, 2026-12-24)"`. It does not write that the owner decided the point.
+- **The rule settles choices, not facts.** It never makes a statement supported. Where the passage does not carry the sentence, the recommended option is to mend the sentence or to leave it out.
+- **An approval by the checks is written `by: checks`** and never as a review by the owner (`CONTENT-FORMAT.md`, section 10).
+- **Still the owner's:** the design, `PRD.md`, the list in `SOURCES.md` and doubts about the copyright rule, an AI-generated image, the merges, the release.
+
+### The points
+
+Each is a rule the draft assumed, or a place where the guide and the tools differ. The owner approved the guide on 2026-12-23, so the recommended answer of each point is the rule, and what the guide says. Where a point left the answer to the owner, the decision is written under it. Where the tools do not yet do what a point says, that is a task for the plan, not an open question.
 
 **Template and lengths**
 
@@ -596,10 +639,10 @@ Each is a rule this draft assumed, or a place where the guide and the tools diff
 
 **Citations: translators and editions**
 
-26. Felix Genzmer translated a set of stanzas in the German *Edda* (section 11); `SOURCES.md` does not name him. May they be used? The year of his death is **to be verified**: 1959 was recalled in the session and has not been checked in any catalogue. *Recommended: the owner checks it against the public-domain rule (PRD, section 8); until then nothing of these stanzas is quoted or translated.*
-27. Kazimierz Brodziński translated poems V and VI of Lelewel's *Edda* of 1828; `SOURCES.md` names Lelewel alone. May they be quoted under his name? *Recommended: yes, once the owner has confirmed that the public-domain rule holds for him.*
+26. Felix Genzmer translated a set of stanzas in the German *Edda* (section 11); `SOURCES.md` does not name him. May they be used? The year of his death is **to be verified**: 1959 was recalled in the session and has not been checked in any catalogue. *Recommended: the owner checks it against the public-domain rule (PRD, section 8); until then nothing of these stanzas is quoted or translated.* **Decided by the owner, 2026-12-23:** Genzmer's stanzas are excluded. The book stays in use for the prose of Neckel and Niedner; the stanzas the note on its printed page 357 gives to Genzmer are never quoted, translated or used as evidence.
+27. Kazimierz Brodziński translated poems V and VI of Lelewel's *Edda* of 1828; `SOURCES.md` names Lelewel alone. May they be quoted under his name? *Recommended: yes, once the owner has confirmed that the public-domain rule holds for him.* **Decided by the owner, 2026-12-23:** yes; a quote from printed pages 33–45 names Brodziński as its translator.
 28. Extend `sources.yaml` to name the translator of a work or a range (*Eneida* 10–12, Lelewel's poems V and VI)? *Recommended: yes, before the first quote from such a part.*
-29. The scans of `metamorphoses-1`, `metamorphoses-2` and `plutarch-1` are reprints of 1951, 1958 and 1959, and Bulfinch's title page has no year. Keep them, or fetch other scans? *Recommended: the owner decides against the public-domain rule; this guide assumes nothing.*
+29. The scans of `metamorphoses-1`, `metamorphoses-2` and `plutarch-1` are reprints of 1951, 1958 and 1959, and Bulfinch's title page has no year. Keep them, or fetch other scans? *Recommended: the owner decides against the public-domain rule; this guide assumes nothing.* **Decided by the owner, 2026-12-23:** the four scans are replaced by scans of printings from before 1931 with a dated title page. Where no such scan is found, the volume is not quoted until the owner decides.
 30. `odyssey-1` lacks the English of *Odyssey* 9.76–104. Accept the gap? *Recommended: yes, until a page needs those lines.*
 31. Allow `fromImage` for the Greek pages of `hesiod-hymns` and `odyssey-2`, whose recognised text is noise? Today the mark is only for a volume without recognised text. *Recommended: yes, when the first original from them is cited.*
 
@@ -611,7 +654,7 @@ Each is a rule this draft assumed, or a place where the guide and the tools diff
 35. Anderson's *Prose Edda*: cross-check every claim against the German edition, and where they disagree leave Anderson's reading out and ask? *Recommended: yes.*
 36. Norse names of figures without a page: d for *ð*, th for *þ*, no accents (Asgard-type forms), rather than Bellows's "th" forms? *Recommended: yes; it matches the PRD's own list.*
 
-**Polish names** (the modern forms are for the owner to settle)
+**Polish names** (the modern forms are settled by the recommended option)
 
 37. Artemida or Artemis? *Recommended: Artemida.*
 38. Dionizos, Hefajstos, Posejdon, Demeter (not declined)? *Recommended: as listed.*

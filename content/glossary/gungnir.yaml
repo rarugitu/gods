@@ -1,0 +1,82 @@
+id: gungnir
+kind: object
+term:
+  en: Gungnir
+  pl: Gungnir
+pantheons:
+  - norse
+claims:
+  - id: g1
+    text:
+      en: Gungnir is the spear of [[norse/odin|Odin]], made by the dwarfs called Ivaldi's sons.
+      pl: Gungnir to włócznia [[norse/odin|Odyna]], wykonana przez karłów zwanych synami Iwaldiego.
+    cites:
+      - source: prose-edda
+        work: poetical-diction
+        passage: p. 189
+        volume: prose-edda
+        pages:
+          - 197
+        quotes:
+          - text: Then went Loke to the dwarfs that are called Ivald's sons, and they made the hair and Skidbladner, and the spear that Odin owned and is called Gungner.
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:109aff61180f578b
+  - id: g2
+    text:
+      en: "[[norse/loki|Loki]] gives it to him."
+      pl: Daje mu ją [[norse/loki|Loki]].
+    cites:
+      - source: prose-edda
+        work: poetical-diction
+        passage: p. 191
+        volume: prose-edda
+        pages:
+          - 199
+        quotes:
+          - text: Loke gave to Odin the spear Gungner
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:c9f63a0168108a89
+  - id: g3
+    text:
+      en: Odin carries it against the wolf [[glossary:fenrir|Fenrir]] when the world ends.
+      pl: Gdy świat się kończy, Odyn rusza z nią na wilka [[glossary:fenrir|Fenrira]].
+    cites:
+      - source: prose-edda
+        work: gylfe
+        passage: "56"
+        volume: prose-edda
+        pages:
+          - 150
+          - 151
+        quotes:
+          - text: Odin rides first; with his golden helmet, resplendent byrnie, and his spear Gungner, he advances against the Fenris-wolf.
+            page: 150
+          - text: over the earth and burns up all the world
+            page: 151
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:c56f739fbc061a87
+checked:
+  en:
+    date: 2026-12-24
+    fingerprint: sha256:702cdf29165dcd6cc89429f8de94703a058007fb6f20e5342ec9d9bcf7c7fb93
+  pl:
+    date: 2026-12-24
+    fingerprint: sha256:88011486b36fcc6adc2153d78c03279e94c2d53a8787d8ae580e6317af25fa41
+    of: sha256:0ac187a4b3984ff3c164ab129d00bc649aa4b33c186475db586215a444ced46c
+approvals:
+  en:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:702cdf29165dcd6cc89429f8de94703a058007fb6f20e5342ec9d9bcf7c7fb93
+    with: norse/odin
+  pl:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:88011486b36fcc6adc2153d78c03279e94c2d53a8787d8ae580e6317af25fa41
+    with: norse/odin

@@ -11,7 +11,7 @@
 // It reads files of the repository only; no network.
 
 import assert from "node:assert/strict";
-import { existsSync, readFileSync } from "node:fs";
+import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import { test } from "node:test";
 import { fileURLToPath } from "node:url";
@@ -42,7 +42,7 @@ interface Scheme {
   worksFrom?: string;
   delegates?: string;
   example: string;
-  works?: { id: string; names: Names }[];
+  works?: { id: string; names: Names; levels?: { type?: string }[] }[];
 }
 
 interface SchemesFile {
@@ -265,8 +265,8 @@ const PRINTED: Record<string, [string, string]> = {
     "Snorri Sturluson, *Edda prozaiczna*, The Fooling of Gylfe 20–22, przeł. Anderson",
   ],
   "edda-lelewel": [
-    "*Edda (1828)*, p. 45, trans. Lelewel",
-    "*Edda (1828)*, p. 45, przeł. Lelewel",
+    "*Edda (1828)*, p. 45, trans. Brodziński",
+    "*Edda (1828)*, p. 45, przeł. Brodziński",
   ],
   saxo: [
     "Saxo Grammaticus, *Danish History* 2 p. 54, trans. Elton",
@@ -301,6 +301,99 @@ const PRINTED: Record<string, [string, string]> = {
     "Snorri Sturluson, *Die jüngere Edda*, Gylfis Betörung 26 (przekład własny)",
   ],
 };
+
+interface IndexFile {
+  volume: string;
+  people: Record<string, string>;
+  parts: {
+    id: string;
+    kind: string;
+    source?: string;
+    work?: string;
+    side?: string;
+    translator?: string;
+    division?: (number | string)[];
+    spans?: [number, ...(number | string)[]][];
+    entries?: unknown;
+  }[];
+}
+
+/**
+ * Places where a citation names one translator although the page holds the
+ * text of two, by a decision of the owner.
+ */
+const DECIDED: Record<string, string> = {
+  // Poem VI ends and poem VII, which is Lelewel's, begins on page 45. The
+  // owner, 2026-12-23: a quote from pages 33–45 names Brodziński
+  // (docs/CONTENT-GUIDE.md, section 17, point 27).
+  "edda-lelewel ed-1828 p. 45": "Brodziński",
+};
+
+test("a citation prints the translator that the passage index records for the passage", () => {
+  const file = JSON.parse(readFileSync(SCHEMES, "utf8")) as SchemesFile;
+  const folder = join(REPOSITORY, "sources/passages/index");
+  let compared = 0;
+  const seen = new Map<string, Set<string>>();
+  for (const name of readdirSync(folder).sort()) {
+    const index = JSON.parse(
+      readFileSync(join(folder, name), "utf8"),
+    ) as IndexFile;
+    for (const part of index.parts) {
+      if (part.kind !== "text" || part.translator === undefined) continue;
+      if (part.source === undefined || part.spans === undefined) continue;
+      if (part.side === "original") continue;
+      const labels = labelsOf(part.source);
+      if (labels.translator === undefined) continue;
+      const recorded = index.people[part.translator];
+      assert.ok(recorded, `${name}: ${part.translator}`);
+      const scheme = file.schemes.find((item) => item.source === part.source);
+      const works = scheme?.works ?? [];
+      const work = works.find((item) => item.id === part.work) ?? works[0];
+      const levels = work?.levels ?? [];
+      const paged = levels[levels.length - 1]?.type === "page";
+      const upper = (part.division ?? []).join(".");
+      for (const [, first, last] of part.spans) {
+        for (const value of [first, last]) {
+          const passage = paged
+            ? `${upper === "" ? "" : `${upper} `}p. ${value}`
+            : `${upper === "" ? "" : `${upper}.`}${value}`;
+          const cite: Citation = {
+            source: part.source,
+            passage,
+            volume: index.volume,
+            pages: [0],
+            ...(part.work === undefined ? {} : { work: part.work }),
+          };
+          const printed = citationParts(model, cite, "en").translator;
+          assert.ok(printed !== undefined);
+          const key = [part.source, part.work, passage]
+            .filter((word) => word !== undefined)
+            .join(" ");
+          compared += 1;
+          const names = seen.get(part.source) ?? new Set();
+          seen.set(part.source, names.add(printed));
+          if (DECIDED[key] !== undefined) {
+            assert.equal(printed, DECIDED[key], key);
+          } else {
+            assert.ok(
+              recorded.includes(printed),
+              `${key}: the citation prints "${printed}", the index of ${index.volume} records "${recorded}"`,
+            );
+          }
+        }
+      }
+    }
+  }
+  assert.ok(compared > 1000, `${compared} places compared`);
+  assert.deepEqual(
+    [...(seen.get("eneida") ?? [])],
+    ["Dmochowski", "Jakubowski"],
+  );
+  assert.deepEqual(
+    [...(seen.get("edda-lelewel") ?? [])],
+    ["Lelewel", "Brodziński"],
+  );
+});
 
 /** The words a page prints around a citation, from the site's interface texts. */
 function wordsOf(lang: string): { translatedBy: string; ours: string } {

@@ -40,7 +40,7 @@ Inside group A, for each pantheon:
 | 14 | `plutarch` | A | Plutarch, *Lives*: Romulus and Numa | English | B. Perrin (1920) | 1914 | Roman |
 | 15 | `poetic-edda` | A | *Poetic Edda* | English | H. A. Bellows (1939) | 1923 | Norse |
 | 16 | `prose-edda` | A | Snorri Sturluson, *Prose Edda* (in part) | English | R. B. Anderson (1936) | 1880 | Norse |
-| 17 | `edda-lelewel` | A | *Edda* (selections) | Polish | J. Lelewel (1861) | 1807, revised 1828 | Norse |
+| 17 | `edda-lelewel` | A | *Edda* (selections) | Polish | J. Lelewel (1861), K. Brodziński (1835) | 1807, revised 1828 | Norse |
 | 18 | `saxo` | A | Saxo Grammaticus, *Danish History*, books 1–9 | English | O. Elton (1945) | 1894 | Norse |
 | 19 | `heimskringla` | A | Snorri Sturluson, *Heimskringla* (*Ynglinga Saga*) | English | S. Laing (1868) | 1844 | Norse |
 | 20 | `edition-notes` | B | Introductions and notes in the editions above | English, Polish | as above | as above | all |
@@ -48,7 +48,7 @@ Inside group A, for each pantheon:
 | 22 | `bulfinch` | B | T. Bulfinch, *The Age of Fable* | English | T. Bulfinch (1867) | 1855 | Greek, Roman, Norse |
 | 23 | `originals` | C | Original texts of the works above | Greek, Latin, Old Norse | any edition that qualifies | – | all |
 | 24 | `hyginus` | C | Hyginus, *Fabulae* | Latin | M. Schmidt (1888) | 1872 | Greek, Roman |
-| 25 | `juengere-edda` | C | Snorri Sturluson, *Die jüngere Edda* | German | G. Neckel (1940), F. Niedner (1934) | 1925 | Norse |
+| 25 | `juengere-edda` | C | Snorri Sturluson, *Die jüngere Edda* | German | G. Neckel (1940), F. Niedner (1934); F. Genzmer's stanzas are excluded | 1925 | Norse |
 
 ## Notes on editions
 
@@ -61,7 +61,8 @@ Inside group A, for each pantheon:
 - **Roman names for Greek gods.** Older translations of Greek works call the gods by Roman names. Volume 1 of Dmochowski's *Iliada* (row 3) prints "Jowisz" 181 times and "Zeus" never, and Bulfinch (row 22) mostly writes "Jupiter". Siemieński's *Odysseja* (row 5) has Greek names in old forms, such as "Zews". `PRD.md`, section 7, says how pages and quotes handle this.
 - **Ovid, *Fasti* (row 10):** the 1929 edition is Frazer's five-volume set from Macmillan. His Loeb volume dates from 1931 and qualifies from 1 January 2027.
 - **Prose Edda (row 16):** Anderson translates the *Gylfaginning*, *Brage's Talk* and selected passages of the *Skáldskaparmál*. A later bibliography rates the translation unreliable, so its claims should be cross-checked against row 25 or the original. The older English translations are less complete, and the fuller one is excluded below.
-- **Lelewel's *Edda* (row 17):** the 1807 edition translates selected passages from Mallet's French version. The 1828 edition is revised and enlarged.
+- **Lelewel's *Edda* (row 17):** the 1807 edition translates selected passages from Mallet's French version. The 1828 edition is revised and enlarged. Its poems V and VI (printed pages 33–45) are translated by K. Brodziński, as their headings say; a quote from them names him.
+- ***Die jüngere Edda* (row 25):** the note on printed page 357 gives some of the stanzas to Felix Genzmer. They are excluded: never quoted, translated or used as evidence. The prose of Neckel and Niedner's stanzas stay in use.
 - **Dmochowski's *Iliada* (row 3):** the National Library of Poland holds the first edition: volumes 1 and 2 dated 1800 and volume 3 dated 1801. The poem fills volumes 1 and 2; volume 3 holds essays on Homer.
 - **Saxo (row 18):** the introduction is by F. York Powell, who died in 1904.
 - **Smith's *Dictionary* (row 21):** written by many contributors, who are not checked by name. All wrote before 1850, so none can have died after 1955.
@@ -82,7 +83,7 @@ Scans opened on 2026-12-23. "Printing" is what the title page of that scan says.
 | 8 | *Aeneid* | [vol. 1](https://archive.org/details/virgilwithenglis01virg), [vol. 2](https://archive.org/details/virgil0002hrus) | 1930 reprints of 1916 and 1918 |
 | 9 | *Eneida* | [Polona](https://polona.pl/preview/cee76fec-c93a-45f2-9acd-32f41f3bab19) | 1809 |
 | 10 | *Fasti* | [vol. 1, text and translation](https://archive.org/details/fastiofovid0001jame) | 1929 |
-| 11 | *Metamorphoses* | [vol. 1](https://archive.org/details/metamorphoses01oviduoft), [vol. 2](https://archive.org/details/metamorphoseswit02oviduoft) | Second edition, 1921; 1939 reprint of the 1916 text |
+| 11 | *Metamorphoses* | [vol. 1](https://archive.org/details/ovidmetamorphose0000fran_c8d7), [vol. 2](https://archive.org/details/ovidmetamorphose0000fran_s4p5) | 1929 reprint of the second edition of 1921; 1929 reprint of the 1916 text |
 | 12 | *Przemiany* | Polona: [books 1–5](https://polona.pl/preview/fc4b7fed-751d-40d6-9929-72f4461191d7), [books 6–10](https://polona.pl/preview/d3bf3de8-09e1-4c7c-ab02-4e81c6c62c5b), [books 11–15](https://polona.pl/preview/26bd5a2f-ff61-41c9-9c38-b4dbf823df28) | 1825, 1826, 1826 |
 | 13 | Livy | [vol. 1](https://archive.org/details/livy01livy) | 1967 reprint of the 1919 text |
 | 14 | Plutarch | [vol. 1](https://archive.org/details/plutarchslives01plutuoft) | Preface dated 1914; printing year not stated |
@@ -92,7 +93,7 @@ Scans opened on 2026-12-23. "Printing" is what the title page of that scan says.
 | 18 | Saxo | [Internet Archive](https://archive.org/details/firstninebooksof00saxouoft) | 1894 |
 | 19 | *Heimskringla* | [vol. 1](https://archive.org/details/heimskringlaorch00snor), [vol. 2](https://archive.org/details/heimskringlaorch02snor), [vol. 3](https://archive.org/details/heimskringlaorch03snor) | 1844 |
 | 21 | Smith's *Dictionary* | [vol. 1](https://archive.org/details/dictionaryofgre01smituoft), [vol. 2](https://archive.org/details/dictionaryofgree02smituoft), [vol. 3](https://archive.org/details/dictionaryofgree03smituoft) | 1870 printing |
-| 22 | *The Age of Fable* | [Internet Archive](https://archive.org/details/ageoffableorstor00bulf_0) | 1855, third edition |
+| 22 | *The Age of Fable* | [Internet Archive](https://archive.org/details/ageoffableorstor00bulfiala) | 1855 |
 | 24 | Hyginus | [Internet Archive](https://archive.org/details/hyginifabulaeed01hygigoog) | 1872 |
 | 25 | *Die jüngere Edda* | [Internet Archive](https://archive.org/details/diejungereeddamitdemsogeneckel) | 1925 |
 

@@ -1,0 +1,1264 @@
+god: greek/zeus
+source: homeric-hymns
+harvested: 2026-12-23
+
+search:
+  - how: "node tools/sources/find.ts greek/zeus --source homeric-hymns: 229 hits. 163 stand in the text of hymns 1–33 (hesiod-hymns, scan pages 343–519, English pages); all 163 were read in context."
+  - how: "The English pages of all 33 hymns were read whole (hesiod-hymns, odd scan pages 343–519), so that places where Zeus is meant by 'he', 'the father' or 'the Son of Cronos' were seen too."
+  - how: "Of the 21 hits flagged 'to read' in the hymns (all 'Son of Cronos'), 19 are Zeus; two are Hades (scan page 347: 'the Son of Cronos, He who has many names', 2.18; 'that Son of Cronos, of many names', 2.31)."
+  - how: "The other 66 hits (content 'notes') stand outside the hymns: the editor's introduction (scan pages 24–49) and the other pieces at the back of the volume (scan pages 523–649: the Epigrams, the Epic Cycle, the Battle of Frogs and Mice, the Contest of Homer and Hesiod). They were read in the hit list with its context lines and not harvested: they are not part of hymns 1–33 and have no address in this source."
+  - how: "Lines inside a page were counted on the facing Greek page of the stored text (the Greek is recognised badly, but the verse lines and the numbers at every fifth line stand); each address was then resolved with tools/sources/passages.ts."
+coverage: full
+unread: ""
+
+passages:
+  - id: hh1a
+    passage: "1.1–9"
+    volume: hesiod-hymns
+    pages: [343]
+    topics: [myth, children, consorts, names, variant]
+    story: birth-of-dionysus
+    says: >-
+      The hymn to Dionysus lists what "some say": that Semele bore him to
+      Zeus the thunder-lover at Dracanum, on Icarus, in Naxos or by the river
+      Alpheus; others say he was born in Thebes. The hymn calls all of these
+      lies: the Father of men and gods gave him birth far from men and
+      secretly from Hera. It then names Nysa, a high wooded mountain far off
+      in Phoenice, near the streams of Aegyptus, and breaks off.
+    quotes:
+      - text: "that pregnant Semele bare you to Zeus the thunder-lover"
+        page: 343
+      - text: "but all these lie. The Father of men and gods gave you birth remote from men and secretly from white-armed Hera."
+        page: 343
+    names: [Zeus, Zeus the thunder-lover, The Father of men and gods, Semele, Hera]
+    note: >-
+      Variant inside the source: the hymn rejects the accounts of where
+      Semele bore Dionysus to Zeus and says the Father himself gave him
+      birth; hymns 7.55–57 and 26.1–6 call Dionysus the son of Zeus and
+      Semele without naming a place of birth. Whether hymn 1 rejects only the
+      places or also the birth from Semele is not said: the text breaks off
+      after line 9. The stored text prints "Tearus" for the second place; the
+      Greek page has the name of Icarus. An editor's footnote on the page
+      explains the by-name "Insewn" of Dionysus; it was not harvested.
+
+  - id: hh1b
+    passage: "1.10–16"
+    volume: hesiod-hymns
+    pages: [343, 345]
+    topics: [appearance, names]
+    says: >-
+      At the end of a speech whose beginning is lost (men will lay up
+      offerings for "her" in her shrines, and mortals will sacrifice
+      hecatombs to "you" at feasts every three years), the Son of Cronos nods
+      with his dark brows; the divine locks of the king flow forward from his
+      immortal head, and he makes great Olympus reel. So wise Zeus ordains it
+      with a nod.
+    quotes:
+      - text: "The Son of Cronos spoke and nodded with his dark brows. And the divine locks of the king flowed forward from his immortal head"
+        page: 343
+      - text: "So spake wise Zeus and ordained it with a nod."
+        page: 345
+    names: [The Son of Cronos, wise Zeus, the king]
+    note: >-
+      The hymn is two fragments (lines 1–9 and 10–21). Who "her" and "you"
+      are is not said in the lines that remain; an editor's footnote on scan
+      page 343 says that Zeus is speaking and that "her" is Semele.
+
+  - id: hh2a
+    passage: "2.1–3"
+    volume: hesiod-hymns
+    pages: [345]
+    topics: [myth, names]
+    story: abduction-of-persephone
+    says: >-
+      The hymn to Demeter opens: Demeter's daughter was carried off by
+      Aidoneus, to whom all-seeing Zeus the loud-thunderer gave her.
+    quotes:
+      - text: "her trim-ankled daughter whom Aidoneus rapt away, given to him by all-seeing Zeus the loud-thunderer"
+        page: 345
+    names: [all-seeing Zeus the loud-thunderer, Demeter, Aidoneus]
+
+  - id: hh2b
+    passage: "2.8–9"
+    volume: hesiod-hymns
+    pages: [345]
+    topics: [myth]
+    story: abduction-of-persephone
+    says: >-
+      The narcissus that the girl reaches for was made to grow by Earth at
+      the will of Zeus and to please the Host of Many, as a snare for her.
+    quotes:
+      - text: "which Earth made to grow at the will of Zeus and to please the Host of Many"
+        page: 345
+    names: [Zeus, Earth, Host of Many]
+
+  - id: hh2c
+    passage: "2.20–29"
+    volume: hesiod-hymns
+    pages: [347]
+    topics: [myth, children, worship, names]
+    story: abduction-of-persephone
+    says: >-
+      As she is borne away lamenting, the girl cries out to her father, the
+      Son of Cronos, "who is most high and excellent". No god or mortal hears
+      her except Hecate and Helios. Her father is sitting aloof, apart from
+      the gods, in his temple where many pray, and receiving offerings from
+      mortal men.
+    quotes:
+      - text: "calling upon her father, the Son of Cronos, who is most high and excellent"
+        page: 347
+      - text: "But he was sitting aloof, apart from the gods, in his temple where many pray, and receiving sweet offerings from mortal men."
+        page: 347
+    names: [the Son of Cronos, Hecate, Helios]
+    note: >-
+      The father is named only as "the Son of Cronos" here; lines 30–32 name
+      Zeus (next passage). On the same page "the Son of Cronos, He who has
+      many names" (2.18) is Hades.
+
+  - id: hh2d
+    passage: "2.30–32"
+    volume: hesiod-hymns
+    pages: [347]
+    topics: [myth, siblings]
+    story: abduction-of-persephone
+    says: >-
+      The Ruler of Many and Host of Many, himself called "that Son of
+      Cronos, of many names", carries the girl away on his chariot by leave
+      of Zeus; she is his own brother's child, and unwilling.
+    quotes:
+      - text: "bearing her away by leave of Zeus on his immortal chariot—his own brother's child and all unwilling"
+        page: 347
+    names: [Zeus, Son of Cronos, Ruler of Many, Host of Many]
+
+  - id: hh2e
+    passage: "2.74–81"
+    volume: hesiod-hymns
+    pages: [351]
+    topics: [myth, siblings, names]
+    story: abduction-of-persephone
+    says: >-
+      Helios tells Demeter that no other god is to blame but cloud-gathering
+      Zeus, who gave her daughter to Hades, her father's brother, to be
+      called his wife; Hades seized her and took her down to his realm.
+    quotes:
+      - text: "None other of the deathless gods is to blame, but only cloud-gathering Zeus who gave her to Hades, her father’s brother, to be called his buxom wife."
+        page: 351
+    names: [cloud-gathering Zeus, Helios, Demeter, Hades]
+    note: >-
+      Helios goes on (2.82–87, same page) to call Aidoneus Demeter's "own
+      brother and born of the same stock", who received a "third share"
+      "when division was made at the first"; Zeus is not named in those
+      lines.
+
+  - id: hh2f
+    passage: "2.90–94"
+    volume: hesiod-hymns
+    pages: [351]
+    topics: [myth, names]
+    story: abduction-of-persephone
+    says: >-
+      Demeter is so angered with the dark-clouded Son of Cronos that she
+      avoids the gathering of the gods and Olympus and goes among men,
+      disfiguring her form.
+    quotes:
+      - text: "the dark-clouded Son of Cronos that she avoided the gathering of the gods and high Olympus"
+        page: 351
+    names: [the dark-clouded Son of Cronos, Demeter]
+
+  - id: hh2g
+    passage: "2.310–324"
+    volume: hesiod-hymns
+    pages: [367, 369]
+    topics: [myth, names]
+    story: abduction-of-persephone
+    says: >-
+      Demeter's famine would have destroyed the race of men and robbed the
+      gods of Olympus of gifts and sacrifices, had not Zeus perceived it.
+      First he sends Iris to call Demeter. Iris tells her that father Zeus,
+      whose wisdom is everlasting, calls her to join the gods. Demeter is not
+      moved.
+    quotes:
+      - text: "had not Zeus perceived and marked this in his heart. First he sent golden-winged Iris to call rich-haired Demeter"
+        page: 367
+      - text: "father Zeus, whose wisdom is everlasting, calls you to come join the tribes of the eternal gods"
+        page: 369
+    names: [Zeus, the dark-clouded Son of Cronos, "father Zeus, whose wisdom is everlasting", Iris, Demeter]
+
+  - id: hh2h
+    passage: "2.325–333"
+    volume: hesiod-hymns
+    pages: [369]
+    topics: [myth]
+    story: abduction-of-persephone
+    says: >-
+      Then "the father" sends all the gods, one after another; they offer
+      Demeter gifts and whatever rights she might choose among the gods. She
+      rejects them all: she will not set foot on Olympus nor let fruit grow
+      until she sees her daughter.
+    quotes:
+      - text: "Then again the father sent forth all the blessed and eternal gods besides"
+        page: 369
+    names: [the father, Demeter]
+
+  - id: hh2i
+    passage: "2.334–341"
+    volume: hesiod-hymns
+    pages: [369]
+    topics: [myth]
+    story: abduction-of-persephone
+    says: >-
+      When all-seeing Zeus the loud-thunderer hears this, he sends the
+      Slayer of Argus to Erebus, to win Hades over with soft words and lead
+      Persephone out to the light, so that her mother may see her and cease
+      from her anger. Hermes obeys.
+    quotes:
+      - text: "Now when all-seeing Zeus the loud-thunderer heard this, he sent the Slayer of Argus whose wand is of gold to Erebus"
+        page: 369
+    names: [all-seeing Zeus the loud-thunderer, Slayer of Argus, Hermes, Hades, Persephone]
+
+  - id: hh2j
+    passage: "2.347–358"
+    volume: hesiod-hymns
+    pages: [371]
+    topics: [myth, names]
+    story: abduction-of-persephone
+    says: >-
+      Hermes tells Hades that father Zeus bids him bring Persephone out of
+      Erebus to the gods, because Demeter means to destroy men and so end
+      the honours of the gods. Aidoneus smiles grimly and obeys the behest
+      of Zeus the king.
+    quotes:
+      - text: "father Zeus bids me bring noble Persephone forth"
+        page: 371
+      - text: "And Aidoneus, ruler over the dead, smiled grimly and obeyed the behest of Zeus the kings"
+        page: 371
+    names: [father Zeus, Zeus the king, Hades, Aidoneus, Persephone]
+    note: >-
+      The stored text reads "Zeus the kings"; the last letter is a
+      recognition error for the full stop after "king". Proofread against
+      the page image before the quote is shown.
+
+  - id: hh2k
+    passage: "2.360–364"
+    volume: hesiod-hymns
+    pages: [371]
+    topics: [siblings]
+    says: >-
+      Hades tells Persephone that he will be no unfitting husband for her
+      among the gods, being own brother to father Zeus.
+    quotes:
+      - text: "for I shall be no unfitting husband for you among the deathless gods, that am own brother to father Zeus"
+        page: 371
+    names: [father Zeus, Persephone]
+
+  - id: hh2l
+    passage: "2.393–400"
+    volume: hesiod-hymns
+    pages: [373]
+    topics: [children, myth]
+    story: abduction-of-persephone
+    says: >-
+      Demeter tells Persephone: if she has tasted no food below, she will
+      come back from Hades and live with her mother and her father, the
+      dark-clouded Son of Cronos, honoured by all the gods; if she has, she
+      must dwell beneath the earth a third part of the seasons every year
+      and be two parts with her mother and the other gods.
+    quotes:
+      - text: "you shall come back from loathly Hades and live with me and your father, the dark-clouded Son of Cronos"
+        page: 373
+    names: [the dark-clouded Son of Cronos, Hades]
+    note: >-
+      The Greek page prints parts of lines 387–404 in brackets; its footnote
+      says they are restorations printed in the Oxford text of 1911.
+
+  - id: hh2m
+    passage: "2.406–416"
+    volume: hesiod-hymns
+    pages: [375]
+    topics: [myth, children]
+    story: abduction-of-persephone
+    says: >-
+      Persephone tells her mother that Hermes came as messenger from her
+      father the Son of Cronos and the other Sons of Heaven to bid her come
+      back from Erebus, and that Hades carried her off beneath the earth "by
+      the deep plan of my father the Son of Cronos".
+    quotes:
+      - text: "swift messenger from my father the Son of Cronos and the other Sons of Heaven"
+        page: 375
+      - text: "he rapt me away by the deep plan of my father the Son of Cronos"
+        page: 375
+    names: [the Son of Cronos, Hermes]
+
+  - id: hh2n
+    passage: "2.441–448"
+    volume: hesiod-hymns
+    pages: [377]
+    topics: [myth]
+    story: abduction-of-persephone
+    says: >-
+      All-seeing Zeus sends Rhea as messenger to bring Demeter to the gods.
+      He promises to give Demeter what rights she chooses among the gods and
+      agrees that her daughter shall go down to darkness for the third part
+      of the year and live the two other parts with her mother and the other
+      gods. Demeter does not disobey the message of Zeus.
+    quotes:
+      - text: "And all-seeing Zeus sent a messenger to them"
+        page: 377
+      - text: "agreed that her daughter should go down for the third part of the circling year to darkness and gloom, but for the two parts should live with her mother and the other deathless gods"
+        page: 377
+    names: [all-seeing Zeus, Rhea, Demeter]
+
+  - id: hh2o
+    passage: "2.459–469"
+    volume: hesiod-hymns
+    pages: [377, 379]
+    topics: [myth, names]
+    story: abduction-of-persephone
+    says: >-
+      Rhea gives Demeter the message: far-seeing Zeus the loud-thunderer
+      calls her to the gods, has promised her the rights she pleases and has
+      agreed to the division of the year; so he has declared it shall be and
+      has bowed his head in token. Rhea asks her not to be too angry with
+      the dark-clouded Son of Cronos and to make the fruit grow for men.
+    quotes:
+      - text: "Come, my daughter; for far-seeing Zeus"
+        page: 377
+      - text: "so has he declared it shall be and has bowed his head in token"
+        page: 379
+      - text: "be not too angry unrelentingly with the dark-clouded Son of Cronos"
+        page: 379
+    names: [far-seeing Zeus, the dark-clouded Son of Cronos, Rhea, Demeter]
+    note: >-
+      The stored text is damaged after the first quote ("far-seeing Zeus the
+      java! thunderer"); the same by-name stands whole at 2.3 and 2.334. The
+      Greek page prints parts of lines 462–470 in brackets as restorations
+      (its footnote).
+
+  - id: hh2p
+    passage: "2.483–486"
+    volume: hesiod-hymns
+    pages: [379]
+    topics: [names, other]
+    says: >-
+      When Demeter has taught her rites, the goddesses go to Olympus and
+      dwell there beside Zeus who delights in thunder.
+    quotes:
+      - text: "And there they dwell beside Zeus who delights in thunder, awful and reverend goddesses."
+        page: 379
+    names: [Zeus who delights in thunder]
+
+  - id: hh3a
+    passage: "3.1–13"
+    volume: hesiod-hymns
+    pages: [381]
+    topics: [children, consorts, names]
+    says: >-
+      When Apollo goes through the house of Zeus bending his bow, the gods
+      tremble and spring up from their seats. Leto alone stays by the side
+      of Zeus who delights in thunder; she unstrings the bow and hangs it on
+      a pillar of his father's house. The Father gives Apollo nectar in a
+      golden cup, welcoming his dear son, and Leto rejoices that she bore a
+      mighty son and an archer.
+    quotes:
+      - text: "But Leto alone stays by the side of Zeus who delights in thunder"
+        page: 381
+      - text: "the Father gives him nectar in a golden cup welcoming his dear son"
+        page: 381
+    names: [Zeus, Zeus who delights in thunder, the Father, Leto, Apollo]
+
+  - id: hh3b
+    passage: "3.130–132"
+    volume: hesiod-hymns
+    pages: [389]
+    topics: [worship]
+    says: >-
+      The new-born Apollo says among the goddesses that the lyre and the
+      curved bow shall be dear to him and that he will declare to men the
+      unfailing will of Zeus.
+    quotes:
+      - text: "will declare to men the unfailing will of Zeus"
+        page: 389
+    names: [Zeus, Phoebus Apollo]
+
+  - id: hh3c
+    passage: "3.194–196"
+    volume: hesiod-hymns
+    pages: [395]
+    topics: [children]
+    says: >-
+      On Olympus the Graces and the Seasons dance with Harmonia, Hebe and
+      Aphrodite, who is called daughter of Zeus.
+    quotes:
+      - text: "Harmonia and Hebe and Aphrodite, daughter of _ Zeus, holding each other by the wrist"
+        page: 395
+    names: [Zeus, Aphrodite]
+    note: >-
+      The underscore in the quote is a stray mark of the recognition at the
+      start of a line; the quote is copied as stored.
+
+  - id: hh3d
+    passage: "3.204–206"
+    volume: hesiod-hymns
+    pages: [395]
+    topics: [children, consorts]
+    says: >-
+      Gold-tressed Leto and wise Zeus rejoice as they watch their dear son
+      Apollo playing among the gods.
+    quotes:
+      - text: "And they, even gold-tressed Leto and wise Zeus, rejoice in their great hearts as they watch their dear son playing among the undying gods."
+        page: 395
+    names: [wise Zeus, Leto]
+
+  - id: hh3e
+    passage: "3.278–280"
+    volume: hesiod-hymns
+    pages: [401]
+    topics: [other]
+    says: >-
+      Apollo comes to the town of the presumptuous Phlegyae, who dwell in a
+      glade near the Cephisian lake and care not for Zeus.
+    quotes:
+      - text: "the presumptuous Phlegyae who dwell on this earth in a lovely glade near the Cephisian lake, caring not for Zeus"
+        page: 401
+    names: [Zeus]
+
+  - id: hh3f
+    passage: "3.305–309"
+    volume: hesiod-hymns
+    pages: [401, 403]
+    topics: [myth, children]
+    story: birth-of-athena
+    says: >-
+      The she-dragon once received Typhaon from Hera and brought him up. Hera bore him because she was angry with father Zeus, when the
+      Son of Cronos bore Athena in his head.
+    quotes:
+      - text: "Hera bare him because she was angry with father"
+        page: 401
+      - text: "Zeus, when the Son of Cronos bare ail-glorious Athena in his head"
+        page: 403
+    names: [father Zeus, the Son of Cronos, Hera, Athena, Typhaon]
+    note: >-
+      The sentence runs over the page break. The stored text reads
+      "ail-glorious", a recognition error for "all-glorious".
+
+  - id: hh3g
+    passage: "3.309–315"
+    volume: hesiod-hymns
+    pages: [403]
+    topics: [myth, consorts, children, names]
+    story: birth-of-athena
+    says: >-
+      Hera, angry, says before the assembled gods that cloud-gathering Zeus
+      begins to dishonour her although he made her his true-hearted wife:
+      apart from her he has given birth to bright-eyed Athena, who is
+      foremost among all the gods.
+    quotes:
+      - text: "cloud-gathering Zeus begins to dishonour me wantonly, when he has made me his true-hearted wife"
+        page: 403
+      - text: "apart from me he has given birth to bright-eyed Athena who is foremost among all the blessed gods"
+        page: 403
+    names: [cloud-gathering Zeus, Hera, Athena]
+    note: >-
+      In lines 316–321 Hera calls Hephaestus "my son Hephaestus whom I
+      bare", weakly and shrivelled of foot, whom she cast into the sea; the
+      passage does not name his father.
+
+  - id: hh3h
+    passage: "3.322–330"
+    volume: hesiod-hymns
+    pages: [403]
+    topics: [myth, consorts]
+    story: birth-of-typhaon
+    says: >-
+      Hera reproaches Zeus: how dared he give birth to Athena by himself?
+      Would she not have borne him a child, she who was called his wife
+      among the gods? She will contrive that a son be born to her to be
+      foremost among the gods, without shaming their marriage; she will not
+      come to his bed but stay far off from him.
+    quotes:
+      - text: "How dared you by yourself give birth to bright-eyed Athena?"
+        page: 403
+      - text: "And I will not come to your bed, but will consort with the blessed gods far off from you."
+        page: 403
+    names: [Hera, Athena]
+
+  - id: hh3i
+    passage: "3.334–339"
+    volume: hesiod-hymns
+    pages: [405]
+    topics: [myth]
+    story: birth-of-typhaon
+    says: >-
+      Hera prays to Earth, to Heaven and to the Titan gods who dwell beneath
+      the earth about Tartarus that she may bear a child apart from Zeus, no
+      less than him in strength: as much stronger than Zeus as all-seeing
+      Zeus is than Cronos.
+    quotes:
+      - text: "grant that I may bear a child apart from Zeus, no wit lesser than him in strength—nay, let him be as much stronger than Zeus as all-seeing Zeus than Cronos"
+        page: 405
+    names: [Zeus, all-seeing Zeus, Cronos, Hera]
+
+  - id: hh3j
+    passage: "3.343–352"
+    volume: hesiod-hymns
+    pages: [405]
+    topics: [myth, consorts]
+    story: birth-of-typhaon
+    says: >-
+      For a full year Hera does not come to the bed of wise Zeus, nor sit in
+      her carved chair as before to plan wise counsel for him; she stays in
+      her temples. When the time is fulfilled she bears Typhaon, like
+      neither gods nor mortal men, to be a plague to men.
+    quotes:
+      - text: "And thereafter she never came to the bed of wise Zeus for a full year, nor to sit in her carved chair as aforetime to plan wise counsel for him"
+        page: 405
+      - text: "she bare one neither like the gods nor mortal men, fell, cruel Typhaon, to be a plague to men"
+        page: 405
+    names: [wise Zeus, Hera, Typhaon]
+
+  - id: hh3k
+    passage: "3.427–435"
+    volume: hesiod-hymns
+    pages: [411]
+    topics: [domains]
+    says: >-
+      The ship runs on "exulting in the breeze from Zeus";
+      off the gulf of Crisa a strong, clear west wind comes on them by
+      ordinance of Zeus and blows from heaven, so that the ship may finish
+      its course with all speed.
+    quotes:
+      - text: "exulting in the breeze from Zeus"
+        page: 411
+      - text: "There came on them a strong, clear west-wind by ordinance of Zeus and blew from heaven vehemently"
+        page: 411
+    names: [Zeus]
+
+  - id: hh3l
+    passage: "3.545"
+    volume: hesiod-hymns
+    pages: [419]
+    topics: [children, consorts]
+    says: >-
+      The hymn to Apollo takes leave of him as the son of Zeus and Leto.
+    quotes:
+      - text: "And so, farewell, son of Zeus and Leto"
+        page: 419
+    names: [Zeus, Leto]
+    note: >-
+      Apollo also names himself so at 3.480 (scan page 415): "I am the son
+      of Zeus; Apollo is my name".
+
+  - id: hh4a
+    passage: "4.1–13"
+    volume: hesiod-hymns
+    pages: [419, 421]
+    topics: [myth, consorts, children, names]
+    story: birth-of-hermes
+    says: >-
+      Hermes is the son of Zeus and Maia. Maia, a rich-tressed nymph and a
+      shy goddess, avoided the company of the gods and lived in a deep,
+      shady cave. There the son of Cronos used to lie with her at dead of
+      night, unseen by gods and men, while sleep held white-armed Hera fast.
+      When the purpose of great Zeus was fulfilled and the tenth moon had
+      come, she bore a son.
+    quotes:
+      - text: "Hermes, the son of Zeus and Maia"
+        page: 419
+      - text: "There the son of Cronos used to lie with the rich-tressed nymph, unseen by deathless gods and mortal men, at dead of night that sweet sleep might hold white-armed Hera fast."
+        page: 421
+      - text: "And when the purpose of great Zeus was fulfilled, and the tenth moon with her was fixed in heaven, she was delivered"
+        page: 421
+    names: [Zeus, the son of Cronos, great Zeus, Maia, Hera, Hermes]
+
+  - id: hh4b
+    passage: "4.57–59"
+    volume: hesiod-hymns
+    pages: [423]
+    topics: [parents, consorts, names]
+    says: >-
+      On his new lyre Hermes sings of Zeus the son of Cronos and of Maia,
+      of their converse in love, the tale of his own begetting.
+    quotes:
+      - text: "He sang of Zeus the son of Cronos and neat-shod Maia"
+        page: 423
+    names: [Zeus the son of Cronos, Maia]
+
+  - id: hh4c
+    passage: "4.182–183"
+    volume: hesiod-hymns
+    pages: [433]
+    topics: [names, symbols]
+    says: >-
+      Hermes is called the son of Zeus who holds the aegis.
+    quotes:
+      - text: "the son of Zeus who holds the aegis, and the lady Maia"
+        page: 433
+    names: [Zeus who holds the aegis]
+    note: >-
+      The same by-name stands at 4.396, 4.551, 5.8, 5.23, 5.27, 5.187, 28.7
+      and 28.17. No passage of the hymns says what the aegis is.
+
+  - id: hh4d
+    passage: "4.322–332"
+    volume: hesiod-hymns
+    pages: [443]
+    topics: [myth, domains, children, names]
+    story: theft-of-apollos-cattle
+    says: >-
+      Hermes and Apollo, "these lovely children of Zeus", come to the top of
+      Olympus, to their father the Son of Cronos, for there the scales of
+      judgement are set for them both; the immortals are gathering in
+      assembly. The two stand at the knees of Zeus, and Zeus who thunders on
+      high asks Apollo whence he brings this spoil, a new-born child with
+      the look of a herald: a weighty matter has come before the council of
+      the gods.
+    quotes:
+      - text: "to their father, the Son of Cronos ; for there were the scales of judgement set for them both"
+        page: 443
+      - text: "stood at the knees of Zeus: and Zeus who thunders on high spoke to his glorious son"
+        page: 443
+    names: [Zeus, the Son of Cronos, Zeus who thunders on high, Hermes, Apollo]
+    note: >-
+      Just before (4.312, same page) Hermes asks Apollo to "give right and
+      take it before Zeus, the Son of Cronos".
+
+  - id: hh4e
+    passage: "4.366–368"
+    volume: hesiod-hymns
+    pages: [447]
+    topics: [myth, domains, names]
+    story: theft-of-apollos-cattle
+    says: >-
+      Hermes answers, pointing at the Son of Cronos, the lord of all the
+      gods, and begins "Zeus, my father".
+    quotes:
+      - text: "at the Son of Cronos, the lord of all the gods"
+        page: 447
+    names: [the Son of Cronos, the lord of all the gods, Zeus]
+
+  - id: hh4f
+    passage: "4.389–396"
+    volume: hesiod-hymns
+    pages: [447, 449]
+    topics: [myth]
+    story: theft-of-apollos-cattle
+    says: >-
+      Zeus laughs out loud to see his child denying guilt about the cattle
+      so cunningly. He bids the two be of one mind and search for the
+      cattle, and Hermes to lead the way and show, without mischief, where
+      he has hidden them. The Son of Cronos bows his head, and Hermes obeys,
+      for the will of Zeus who holds the aegis easily prevails with him.
+    quotes:
+      - text: "But Zeus laughed out loud to see his"
+        page: 447
+      - text: "And he bade them both to be of one mind and search for the cattle"
+        page: 449
+      - text: "Then the Son of Cronos bowed his head: and goodly Hermes obeyed him; for the will of Zeus who holds the aegis easily prevailed with him."
+        page: 449
+    names: [Zeus, the Son of Cronos, Zeus who holds the aegis, Hermes]
+
+  - id: hh4g
+    passage: "4.468–472"
+    volume: hesiod-hymns
+    pages: [453]
+    topics: [worship, children]
+    says: >-
+      Hermes says to Apollo, the son of Zeus, that he sits foremost among
+      the gods; that wise Zeus loves him, as is right, and has given him
+      splendid gifts; and that, as they say, from the utterance of Zeus
+      Apollo has learned the honours due to the gods and oracles from Zeus,
+      all his ordinances.
+    quotes:
+      - text: "And wise Zeus loves you as all right is, and has given you splendid gifts."
+        page: 453
+      - text: "from the utterance of Zeus you have learned both the honours due to the gods, O Far-worker, and oracles from Zeus, even all his ordinances"
+        page: 453
+    names: [Zeus, wise Zeus, Apollo]
+
+  - id: hh4h
+    passage: "4.503–507"
+    volume: hesiod-hymns
+    pages: [455, 457]
+    topics: [myth]
+    story: theft-of-apollos-cattle
+    says: >-
+      Apollo and Hermes, the sons of Zeus, turn the cows back to the sacred
+      meadow and hasten back to Olympus, delighting in the lyre. Wise Zeus
+      is glad and makes them both friends.
+    quotes:
+      - text: "Afterwards they two, the all-glorious sons of Zeus turned the cows back towards the sacred meadow"
+        page: 455
+      - text: "Then wise Zeus was glad and made them both friends."
+        page: 457
+    names: [Zeus, wise Zeus]
+
+  - id: hh4i
+    passage: "4.514–517"
+    volume: hesiod-hymns
+    pages: [457]
+    topics: [other]
+    says: >-
+      Apollo tells Hermes he fears that Hermes may steal his lyre and bow,
+      because Hermes has an office from Zeus: to establish deeds of barter
+      among men throughout the earth.
+    quotes:
+      - text: "for you have an office from Zeus, to establish deeds of barter amongst men throughout the fruitful earth"
+        page: 457
+    names: [Zeus, Hermes]
+
+  - id: hh4j
+    passage: "4.524–526"
+    volume: hesiod-hymns
+    pages: [457]
+    topics: [myth, symbols]
+    story: theft-of-apollos-cattle
+    says: >-
+      Apollo swears to be friend to Hermes and to love no other of the
+      immortals, "neither god nor man sprung from Zeus", better than him;
+      and the Father sends forth an eagle in confirmation.
+    quotes:
+      - text: "neither god nor man sprung from Zeus, better than Hermes : and the Father sent forth an eagle in confirmation"
+        page: 457
+    names: [Zeus, the Father, Apollo, Hermes]
+    note: >-
+      The eagle stands in a line that the Greek page prints in brackets,
+      numbered 526a, with the footnote "Allen's supplement": the editor
+      supplies it to fill a gap, and the translation prints it without a
+      mark. The line has no whole number of its own.
+
+  - id: hh4k
+    passage: "4.533–540"
+    volume: hesiod-hymns
+    pages: [459]
+    topics: [worship]
+    says: >-
+      Apollo tells Hermes that soothsaying is not lawful for him or for any
+      other god to learn: only the mind of Zeus knows that. Apollo has sworn
+      a strong oath that no other of the gods but he shall know the
+      wise-hearted counsel of Zeus, and Hermes must not bid him tell the
+      decrees that all-seeing Zeus intends.
+    quotes:
+      - text: "it is not lawful for you to learn it, nor for any other of the deathless gods: only the mind of Zeus knows that"
+        page: 459
+      - text: "no other of the eternal gods save I should know the wise-hearted counsel of Zeus"
+        page: 459
+    names: [Zeus, all-seeing Zeus, Apollo]
+
+  - id: hh4l
+    passage: "4.568–575"
+    volume: hesiod-hymns
+    pages: [461]
+    topics: [myth]
+    story: theft-of-apollos-cattle
+    says: >-
+      From heaven father Zeus himself confirms Apollo's words and commands
+      that Hermes be lord over all birds of omen, lions, boars, dogs and all
+      flocks and sheep, and that he alone be the appointed messenger to
+      Hades. So Apollo shows his kindness for the son of Maia, and the Son
+      of Cronos gives him grace besides.
+    quotes:
+      - text: "And from heaven father Zeus himself gave confirmation to his words"
+        page: 461
+      - text: "also that he only should be the appointed messenger to Hades"
+        page: 461
+      - text: "and the Son of Cronos gave him grace besides"
+        page: 461
+    names: [father Zeus, the Son of Cronos, Hermes, Apollo, Hades]
+    note: >-
+      The words that name Zeus as the one who confirms and commands (first
+      quote, and "birds of omen") stand in two lines that the Greek page
+      prints in brackets, numbered 568a and 568b, with the footnote "Allen's
+      supplement"; the translation prints them without a mark. Lines
+      569–573 (the beasts, the office of messenger to Hades) and 575 (the
+      Son of Cronos gives grace) are not bracketed.
+
+  - id: hh5a
+    passage: "5.7–8"
+    volume: hesiod-hymns
+    pages: [463]
+    topics: [children]
+    says: >-
+      The first of the three whom Aphrodite cannot bend is bright-eyed
+      Athene, the daughter of Zeus who holds the aegis.
+    quotes:
+      - text: "First is the daughter of Zeus who holds the aegis, bright-eyed Athene"
+        page: 463
+    names: [Zeus who holds the aegis, Athene]
+
+  - id: hh5b
+    passage: "5.21–32"
+    volume: hesiod-hymns
+    pages: [463, 465]
+    topics: [myth, names]
+    story: hestias-oath
+    says: >-
+      Hestia was the first-born child of Cronos and the youngest too, by
+      will of Zeus who holds the aegis. Poseidon and Apollo both sought to
+      wed her; she refused and, touching the head of father Zeus, swore a
+      great oath to be a maiden all her days. Zeus the Father gave her a
+      high honour instead of marriage: she has her place in the midst of the
+      house and the richest portion, a share of honour in all the temples of
+      the gods, and is chief of the goddesses among mortals.
+    quotes:
+      - text: "She was the first-born child of wily Cronos and youngest too"
+        page: 463
+      - text: "by will of Zeus who holds the aegis"
+        page: 463
+      - text: "touching the head of father Zeus who holds the aegis, she, that fair goddess, sware a great oath"
+        page: 465
+      - text: "So Zeus the Father gave her an high honour instead of marriage, and she has her place in the midst of the house and has the richest portion."
+        page: 465
+    names: [Zeus who holds the aegis, father Zeus, Zeus the Father, Cronos, Hestia, Poseidon, Apollo]
+    note: >-
+      The passage does not say how Hestia is first-born and youngest; an
+      editor's footnote on scan page 463 explains it. The passage calls
+      Hestia a child of Cronos and does not itself call her the sister of
+      Zeus.
+
+  - id: hh5c
+    passage: "5.36–44"
+    volume: hesiod-hymns
+    pages: [465]
+    topics: [consorts, siblings, domains, names]
+    says: >-
+      Aphrodite leads astray even the heart of Zeus who delights in
+      thunder, though he is greatest of all and has the lot of highest
+      majesty: whenever she pleases she beguiles his wise heart and mates
+      him with mortal women, unknown to Hera, his sister and his wife. Hera
+      is the grandest in beauty among the goddesses; Cronos begot her with
+      her mother Rhea, and Zeus, whose wisdom is everlasting, made her his
+      chaste and careful wife.
+    quotes:
+      - text: "Even the heart of Zeus, who delights in thunder, is led astray by her; though he is greatest of all and has the lot of highest majesty"
+        page: 465
+      - text: "unknown to Hera, his sister and his wife"
+        page: 465
+      - text: "most glorious is she whom wily Cronos with her mother Rhea did beget: and Zeus, whose wisdom is everlasting, made her his chaste and careful wife"
+        page: 465
+    names: ["Zeus, who delights in thunder", "Zeus, whose wisdom is everlasting", Hera, Cronos, Rhea, Aphrodite]
+    note: >-
+      The words before the second quote read "mates him with morta! women"
+      in the stored text (a recognition error for "mortal").
+
+  - id: hh5d
+    passage: "5.45–57"
+    volume: hesiod-hymns
+    pages: [465, 467]
+    topics: [myth]
+    story: aphrodite-and-anchises
+    says: >-
+      Zeus casts upon Aphrodite herself the desire to be joined in love with
+      a mortal man, so that not even she should be innocent of a mortal's
+      love and could not say mockingly among the gods that she had mated
+      gods with mortal women and goddesses with mortal men. He puts in her
+      heart desire for Anchises, who is tending cattle on the hills of Ida;
+      when she sees him she loves him.
+    quotes:
+      - text: "But upon Aphrodite herself Zeus cast sweet"
+        page: 465
+      - text: "desire to be joined in love with a mortal man, to the end that, very soon, not even she should be innocent of a mortal’s love"
+        page: 465
+      - text: "And so he put in her heart sweet desire for Anchises who was tending cattle at that time among the steep hills of many-fountained Ida"
+        page: 467
+    names: [Zeus, Aphrodite, Anchises]
+    note: >-
+      The first two quotes are one sentence; the stored text has a stray
+      dash between "sweet" and "desire".
+
+  - id: hh5e
+    passage: "5.81–82"
+    volume: hesiod-hymns
+    pages: [467]
+    topics: [children]
+    says: >-
+      Aphrodite, called the daughter of Zeus, stands before Anchises in the
+      likeness of a maiden.
+    quotes:
+      - text: "And Aphrodite, the daughter of Zeus stood before him, being like a pure maiden in height and mien"
+        page: 467
+    names: [Zeus, Aphrodite]
+    note: >-
+      "Aphrodite the daughter of Zeus" stands again at 5.107 and 5.191. The
+      hymns do not name her mother. Hymn 6.3–5 says that the west wind
+      wafted her over the sea "in soft foam" to Cyprus and names no parent.
+
+  - id: hh5f
+    passage: "5.200–206"
+    volume: hesiod-hymns
+    pages: [477]
+    topics: [myth]
+    story: ganymede
+    says: >-
+      Aphrodite tells Anchises that those of his race are always the most
+      like the gods in beauty and stature: wise Zeus carried off
+      golden-haired Ganymedes because of his beauty, to be among the
+      immortals and pour drink for the gods in the house of Zeus, where he
+      draws the red nectar from the golden bowl, honoured by all the
+      immortals.
+    quotes:
+      - text: "Verily wise Zeus carried off golden-haired Ganymedes because of his beauty, to be amongst the Deathless Ones and pour drink for the gods in the house of Zeus"
+        page: 477
+    names: [wise Zeus, Ganymedes]
+
+  - id: hh5g
+    passage: "5.207–217"
+    volume: hesiod-hymns
+    pages: [477]
+    topics: [myth]
+    story: ganymede
+    says: >-
+      Tros did not know where the heaven-sent whirlwind had caught up his
+      son and mourned him without cease, until Zeus pitied him and gave him
+      high-stepping horses, such as carry the immortals, as recompense for
+      his son. At the command of Zeus, Hermes (the Guide, the slayer of
+      Argus) told him all, and that his son would be deathless and unageing
+      like the gods; then Tros rejoiced.
+    quotes:
+      - text: "until Zeus pitied him and gave him high-stepping horses such as carry the immortals as recompense for his son"
+        page: 477
+      - text: "And at the command of Zeus, the Guide, the slayer of Argus, told him all, and how his son would be deathless and unageing, even as the gods."
+        page: 477
+    names: [Zeus, Tros]
+
+  - id: hh5h
+    passage: "5.218–224"
+    volume: hesiod-hymns
+    pages: [477]
+    topics: [myth, names]
+    story: tithonus
+    says: >-
+      Eos carried off Tithonus, who was of Anchises' race, and went to ask the
+      dark-clouded Son of Cronos that he should be deathless and live for
+      ever. Zeus bowed his head to her prayer and fulfilled it; but Eos did
+      not think to ask youth for him.
+    quotes:
+      - text: "And she went to ask the dark-clouded Son of Cronos that he should be deathless and live eternally; and Zeus bowed his head to her prayer and fulfilled her desire."
+        page: 477
+      - text: "she thought not in her heart to ask youth for him"
+        page: 477
+    names: [the dark-clouded Son of Cronos, Zeus, Eos, Tithonus]
+
+  - id: hh5i
+    passage: "5.286–288"
+    volume: hesiod-hymns
+    pages: [483]
+    topics: [myth, symbols]
+    story: aphrodite-and-anchises
+    says: >-
+      Aphrodite warns Anchises: if he tells all and boasts that he lay with
+      Aphrodite, Zeus will smite him in his anger with a smoking
+      thunderbolt.
+    quotes:
+      - text: "Zeus will smite you in his anger with a smoking thunderbolt"
+        page: 483
+    names: [Zeus, Aphrodite]
+    note: >-
+      The first words of the sentence ("But if you") stand at the foot of
+      scan page 481; the index puts line 286 on scan page 483.
+
+  - id: hh7a
+    passage: "7.55–57"
+    volume: hesiod-hymns
+    pages: [489]
+    topics: [children, consorts]
+    says: >-
+      Dionysus tells the helmsman who he is: Dionysus, whom Semele, the
+      daughter of Cadmus, bore of union with Zeus.
+    quotes:
+      - text: "I am loud-crying Dionysus whom Cadmus’ daughter Semele bare of union with Zeus."
+        page: 489
+    names: [Zeus, Dionysus, Semele, Cadmus]
+
+  - id: hh12a
+    passage: "12.1–5"
+    volume: hesiod-hymns
+    pages: [493]
+    topics: [consorts, siblings, names]
+    says: >-
+      Hera, whom Rhea bore, is queen of the immortals and surpasses all in
+      beauty; she is the sister and the wife of loud-thundering Zeus, and all
+      the blessed on Olympus reverence and honour her even as they do Zeus
+      who delights in thunder.
+    quotes:
+      - text: "golden-throned Hera whom Rhea bare"
+        page: 493
+      - text: "she is the sister and the wife of loud-thundering. Zeus"
+        page: 493
+      - text: "whom all the blessed throughout high Olympus reverence and honour even as Zeus who delights in thunder"
+        page: 493
+    names: [loud-thundering Zeus, Zeus who delights in thunder, Hera, Rhea]
+    note: >-
+      The full stop inside the second quote is a stray mark of the
+      recognition; the quote is copied as stored.
+
+  - id: hh14a
+    passage: "14.1–2"
+    volume: hesiod-hymns
+    pages: [495]
+    topics: [children, names]
+    says: >-
+      The singer calls on the clear-voiced Muse, daughter of mighty Zeus.
+    quotes:
+      - text: "clear-voiced Muse, daughter of mighty Zeus"
+        page: 495
+    names: [mighty Zeus, Muse]
+
+  - id: hh15a
+    passage: "15.1–3"
+    volume: hesiod-hymns
+    pages: [495]
+    topics: [children, consorts]
+    says: >-
+      Heracles is the son of Zeus and much the mightiest of men on earth.
+      Alcmena bore him in Thebes, when the dark-clouded Son of Cronos had
+      lain with her.
+    quotes:
+      - text: "Heracles, the son of Zeus and much the mightiest of men on earth"
+        page: 495
+      - text: "Alemena bare him in Thebes, the city of lovely dances, when the dark-clouded Son cf Cronos had lain with her."
+        page: 495
+    names: [Zeus, the dark-clouded Son of Cronos, Heracles, Alcmena]
+    note: >-
+      The stored text reads "Alemena" and "Son cf Cronos": recognition
+      errors for "Alcmena" (the Greek page has the name of Alcmena) and "Son
+      of Cronos". Proofread against the page image before the quote is
+      shown.
+
+  - id: hh17a
+    passage: "17.1–5"
+    volume: hesiod-hymns
+    pages: [497]
+    topics: [children, consorts, names]
+    says: >-
+      Castor and Polydeuces, the Tyndaridae, sprang from Olympian Zeus. Leda
+      bore them beneath the heights of Taygetus, when the dark-clouded Son
+      of Cronos had secretly bent her to his will. The hymn ends by hailing
+      them as "children of Tyndareus".
+    quotes:
+      - text: "Castor and Polydeuces, the Tyndaridae, who sprang from Olympian Zeus"
+        page: 497
+      - text: "when the dark-clouded Son of Cronos had privily bent her to his will"
+        page: 497
+      - text: "Hail, children of Tyndareus, riders upon swift horses"
+        page: 497
+    names: [Olympian Zeus, the dark-clouded Son of Cronos, Leda, Castor, Polydeuces, Tyndaridae, Tyndareus]
+    note: >-
+      The hymn prints both: the twins "sprang from Olympian Zeus" and are
+      "Tyndaridae" and "children of Tyndareus". It does not say who
+      Tyndareus is.
+
+  - id: hh18a
+    passage: "18.1–9"
+    volume: hesiod-hymns
+    pages: [497, 499]
+    topics: [myth, consorts, children]
+    story: birth-of-hermes
+    says: >-
+      Hermes was born of Maia, the daughter of Atlas, when she had mated
+      with Zeus. A shy goddess, she avoided the throng of the gods and lived
+      in a shadowy cave, and there the Son of Cronos used to lie with her at
+      dead of night, while Hera lay asleep; neither god nor mortal knew it.
+    quotes:
+      - text: "He was born of Maia, the daughter of Atlas, when she had mated with Zeus"
+        page: 497
+      - text: "there the Son of Cronos used to lie with the rich-tressed nymph at dead"
+        page: 497
+      - text: "and neither deathless god nor mortal man knew it"
+        page: 499
+    names: [Zeus, the Son of Cronos, Maia, Atlas, Hera, Hermes]
+    note: >-
+      The first line of scan page 499 ("of night, while white-armed Hera
+      lay…") is damaged in the stored text.
+
+  - id: hh23a
+    passage: "23.1–4"
+    volume: hesiod-hymns
+    pages: [505]
+    topics: [names, domains, other]
+    says: >-
+      The hymn to Zeus, whole, under the heading "To the Son of Cronos, Most
+      High": the singer will sing of Zeus, chiefest among the gods and
+      greatest, all-seeing, the lord of all, the fulfiller, who whispers
+      words of wisdom to Themis as she sits leaning towards him. He asks the
+      all-seeing Son of Cronos, most excellent and great, to be gracious.
+    quotes:
+      - text: "TO THE SON OF CRONOS, MOST HIGH"
+        page: 505
+      - text: "Zeus, chiefest among the gods and greatest, all-seeing, the lord of all, the fulfiller who whispers words of wisdom to Themis as she sits leaning towards him."
+        page: 505
+      - text: "Be gracious, all-seeing Son of Cronos, most excellent and great !"
+        page: 505
+    names: ["Son of Cronos, Most High", Zeus, all-seeing, the lord of all, the fulfiller, all-seeing Son of Cronos, Themis]
+    note: >-
+      The first quote is the heading of the hymn on the English page. The
+      hymn does not say what Themis is to Zeus.
+
+  - id: hh24a
+    passage: "24.1–5"
+    volume: hesiod-hymns
+    pages: [505]
+    topics: [names]
+    says: >-
+      Hestia, who tends the house of Apollo at Pytho, is asked to come into
+      the house "having one mind with Zeus the all-wise".
+    quotes:
+      - text: "come, having one mind with Zeus the all-wise"
+        page: 505
+    names: [Zeus the all-wise, Hestia]
+
+  - id: hh25a
+    passage: "25.1–6"
+    volume: hesiod-hymns
+    pages: [507]
+    topics: [domains, children]
+    says: >-
+      The singer begins with the Muses, Apollo and Zeus: singers and players
+      of the lyre are on earth through the Muses and Apollo, but kings are
+      from Zeus. Near its end the hymn says "Hail, children of Zeus!".
+    quotes:
+      - text: "For it is through the Muses and Apollo that there are singers upon the earth and players upon the lyre; but kings are from Zeus."
+        page: 507
+      - text: "Hail, children of Zeus!"
+        page: 507
+    names: [Zeus, Muses, Apollo]
+    note: >-
+      The hymn is headed "To the Muses and Apollo"; the greeting does not
+      name the children it is said to.
+
+  - id: hh26a
+    passage: "26.1–6"
+    volume: hesiod-hymns
+    pages: [507]
+    topics: [myth, children, consorts]
+    story: birth-of-dionysus
+    says: >-
+      Dionysus is the son of Zeus and Semele. The Nymphs received him from
+      the lord his father and nurtured him in the dells of Nysa, where by
+      the will of his father he grew up in a sweet-smelling cave, reckoned
+      among the immortals.
+    quotes:
+      - text: "splendid son of Zeus and _ glorious Semele"
+        page: 507
+      - text: "their bosoms from the lord his father and fostered and nurtured him carefully in the dells of Nysa, where by the will of his father he grew up in a sweet-smelling cave, being reckoned among the immortals"
+        page: 507
+    names: [Zeus, the lord his father, Semele, Dionysus]
+    note: >-
+      The underscore in the first quote is a stray mark of the recognition;
+      the quote is copied as stored. The words before the second quote are
+      "The rich-haired Nymphs received him in".
+
+  - id: hh27a
+    passage: "27.1–21"
+    volume: hesiod-hymns
+    pages: [509]
+    topics: [children, consorts]
+    says: >-
+      The hymn to Artemis, "own sister" to Apollo, tells how she goes to the
+      house of her brother at Delphi, where the Muses and Graces sing how
+      Leto bore children supreme among the immortals; it ends by hailing the
+      children of Zeus and Leto.
+    quotes:
+      - text: "goes to the great house of her dear brother Phoebus Apollo"
+        page: 509
+      - text: "singing how neat-ankled Leto bare children supreme among the immortals both in thought and in deed"
+        page: 509
+      - text: "Hail to you, children of Zeus and _ rich-haired Leto!"
+        page: 509
+    names: [Zeus, Leto, Artemis, Apollo]
+    note: >-
+      The underscore in the last quote is a stray mark of the recognition;
+      the quote is copied as stored. The statement that names Zeus is line
+      21.
+
+  - id: hh28a
+    passage: "28.4–16"
+    volume: hesiod-hymns
+    pages: [511]
+    topics: [myth, children]
+    story: birth-of-athena
+    says: >-
+      Wise Zeus himself bore Athena from his awful head, arrayed in warlike
+      arms of flashing gold, and awe seized all the gods. She sprang from
+      the immortal head and stood before Zeus who holds the aegis, shaking a
+      sharp spear. Olympus reeled, the earth cried out, the sea was tossed,
+      and the Son of Hyperion stopped his horses, until she had taken the
+      armour from her shoulders. And wise Zeus was glad.
+    quotes:
+      - text: "From his awful head wise Zeus himself bare her arrayed in warlike arms of flashing gold, and awe seized all the gods as they gazed."
+        page: 511
+      - text: "But Athena sprang quickly from the immortal head and stood before Zeus who holds the aegis, shaking a sharp spear"
+        page: 511
+      - text: "And wise Zeus was glad."
+        page: 511
+    names: [wise Zeus, Zeus who holds the aegis, Athena, Pallas Athene]
+    note: >-
+      Line 17 hails her as "daughter of Zeus who holds the aegis". In the
+      stored text the words "pure virgin, saviour of cities, courageous,
+      Tritogeneia." (lines 3–4) stand out of place at the foot of scan page
+      511.
+
+  - id: hh31a
+    passage: "31.1–2"
+    volume: hesiod-hymns
+    pages: [515]
+    topics: [children]
+    says: >-
+      The singer calls on the Muse Calliope, daughter of Zeus.
+    quotes:
+      - text: "O Muse Calliope, daughter of Zeus"
+        page: 515
+    names: [Zeus, Calliope]
+
+  - id: hh32a
+    passage: "32.1–2"
+    volume: hesiod-hymns
+    pages: [515]
+    topics: [children]
+    says: >-
+      The singer calls on the Muses, daughters of Zeus, well-skilled in
+      song.
+    quotes:
+      - text: "sweet voiced Muses, daughters of Zeus"
+        page: 515
+    names: [Zeus, Muses]
+    note: >-
+      The hymns do not name the mother of the Muses in a passage that names
+      Zeus; 4.429–430 calls Mnemosyne "mother of the Muses" without naming
+      their father.
+
+  - id: hh32b
+    passage: "32.14–17"
+    volume: hesiod-hymns
+    pages: [517]
+    topics: [consorts, children]
+    says: >-
+      Once the Son of Cronos was joined in love with Selene; she conceived
+      and bore a daughter, Pandia, exceedingly lovely among the gods.
+    quotes:
+      - text: "Once the Son of Cronos was joined with her in love; and she conceived and bare a daughter Pandia, exceeding lovely amongst the deathless gods."
+        page: 517
+      - text: "Hail, white-armed goddess, bright Selene"
+        page: 517
+    names: [the Son of Cronos, Selene, Pandia]
+
+  - id: hh33a
+    passage: "33.1–5"
+    volume: hesiod-hymns
+    pages: [517]
+    topics: [children, consorts]
+    says: >-
+      The Tyndaridae, Castor and Polydeuces, are called the Sons of Zeus and
+      children of Leda. When Leda had lain with the dark-clouded Son of
+      Cronos she bore them beneath the peak of Taygetus.
+    quotes:
+      - text: "the Tyndaridae, the Sons of Zeus, glorious children of neat-ankled Leda"
+        page: 517
+      - text: "When Leda had lain with the dark-clouded Son of Cronos, she bare them beneath the peak of the great hill Taygetus"
+        page: 517
+    names: [Zeus, the dark-clouded Son of Cronos, Leda, Castor, Polydeuces, Tyndaridae]
+
+silent:
+  - topic: birth
+    how: "All 33 hymns were read: none tells of the birth or childhood of Zeus. He is 'the Son of Cronos' throughout (once 'Zeus the son of Cronos', 4.57); no passage names his mother. Rhea is named as mother of Hera (5.42–43, 12.1) and of Demeter (2.60, 2.75), not of Zeus."
+  - topic: festivals
+    how: "No hymn names a festival of Zeus or a date. The feasts 'each three years' of 1.11–12 are for the one the lost speech addresses, not for Zeus."

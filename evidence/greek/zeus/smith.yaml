@@ -1,0 +1,2383 @@
+god: greek/zeus
+source: smith
+harvested: 2026-12-23
+
+# Smith's Dictionary is a reference work of the 19th century. The address of a
+# passage is its headword, so every passage of one article has the same
+# address; the quotes and the scan pages tell them apart. The mythological
+# articles read here are all signed "L. S." (Leonhard Schmitz).
+#
+# `note` gives the references to ancient authors that the article prints after
+# the statement. For the article ZEUS they were compared with the page images.
+# For the other articles they are read from the stored text, with its plain
+# recognition errors put right ("Horn." Hom., "//." Il., "Pans." Paus.,
+# "ApoUod." Apollod., "Tlieog." Theog.); they were not compared with the image.
+search:
+  - how: "node tools/sources/find.ts greek/zeus --source smith: 1,079 hits, all sure, all under the form \"Zeus\" (smith-1 361, smith-2 368, smith-3 350). 159 of them were read in context: the hits inside the 23 articles named in the next two lines"
+  - how: "The article ZEUS was read whole (smith-3, scan pages 1334–1336; 49 hits, running heads included). Its references and its Greek by-names were compared with the page images of the three pages"
+  - how: "The articles of the figures whom the article ZEUS names as his parents (Cronus, Rhea), as his consorts (Hera, Metis, Themis, Eurynome, Demeter, Mnemosyne, Leto; and Europa, whom he carries off) and as his children (Ares, Hephaestus, Hebe, Athena, Horae, Moira for the Moerae, Charis for the Charites, Persephone, Musae, Apollo, Artemis, Eileithyia) were read as far as they speak of Zeus: every hit of the name inside the article with the sentences around it (110 hits). The short articles Cronus, Metis, Themis, Eurynome, Mnemosyne, Europa, Hebe, Horae, Eileithyia and Charis were read whole"
+  - how: "Page images looked at: smith-3 1334, 1335, 1336 and smith-2 399 (the opening of HERA)"
+coverage: partial
+unread: >-
+  920 of the 1,079 hits, on 443 scan pages, were not read: every hit outside
+  the 23 articles named under `search`. Not read in particular: (1) the
+  articles of the by-names, each an article of its own (at least 53 of
+  the unread hits stand in the words "a surname of Zeus", the first of them
+  under Abrettenus in smith-1 on scan page 21), so the by-names recorded here are only those the article ZEUS
+  and the article Themis print; (2) the articles of the many figures called a
+  son or a daughter of Zeus (at least 103 of the unread hits stand in the words "son of Zeus"
+  or "daughter of Zeus"), among them those of gods whom the article ZEUS counts among the
+  twelve Olympians without calling them his children (Hermes, Aphrodite) and
+  of Dionysus, Heracles, Minos, Semele, Alcmene and Ganymedes; (3) the articles
+  of the other figures of his stories (Typhon, Titan, Cyclopes, Gaea,
+  Prometheus, Amaltheia, Adrasteia, Dactyli, Poseidon, Hades, Hestia, Dice,
+  Nemesis, and Lycaon and Curetes, which are not in the passage index); (4) the
+  article Jupiter and every other mention in passing. Inside the long articles
+  Hera, Demeter, Athena, Apollo, Artemis, Ares, Hephaestus, Leto, Moira, Musae,
+  Persephone and Rhea only the sentences around the name Zeus were read, so a
+  statement about him that does not print his name there ("the god", "her
+  father") may have been missed.
+
+passages:
+  # ---------------------------------------------------------------- Apollo
+  - id: apollo-1
+    passage: "Apollo"
+    volume: smith-1
+    pages: [248]
+    topics: [children]
+    says: >-
+      According to Homer, Apollo is the son of Zeus and Leto. Hesiod states
+      the same and adds that Apollo's sister was Artemis.
+    quotes:
+      - text: "the son of Zeus and Leto."
+        page: 248
+      - text: "states the same, and adds, that Apollo's sister was Artemis."
+        page: 248
+    names: [Zeus, Apollo, Leto, Artemis]
+    note: "Refs: Hom. Il. i. 21, 36; Hesiod, Theog. 918."
+
+  - id: apollo-2
+    passage: "Apollo"
+    volume: smith-1
+    pages: [248]
+    topics: [children, variant]
+    says: >-
+      The account of Apollo's parentage was not the same in all traditions:
+      the Egyptians made him a son of Dionysus and Isis. The opinion most
+      universally received was that Apollo, the son of Zeus and Leto, was born
+      in the island of Delos together with his sister Artemis.
+    quotes:
+      - text: "But the opinion most universally received was, that Apollo, the son of Zeus and Leto, was bom in the island of Delos, together with his sister Artemis"
+        page: 248
+      - text: "made out that he was a son of Dionysus and Isis."
+        page: 248
+    names: [Zeus, Apollo, Leto, Artemis, Dionysus, Isis]
+    note: "Variant on the parents of Apollo: Dionysus and Isis (an Egyptian account) against Zeus and Leto (apollo-1). Refs: Cic. de Nat. Deor. iii. 23; Herod. ii. 156; for the birth on Delos the Homeric hymn on Apollo, Callimachus on Delos, Apollod. i. 4. § 1, Hygin. Fab. 140. The stored text reads \"bom\" for \"born\"."
+
+  - id: apollo-3
+    passage: "Apollo"
+    volume: smith-1
+    pages: [248]
+    topics: [domains]
+    says: >-
+      Immediately after his birth Apollo declared that he would henceforth
+      declare to men the will of Zeus.
+    quotes:
+      - text: "declared, that henceforth he would declare to men the will of Zeus."
+        page: 248
+    names: [Zeus, Apollo]
+    note: "Refs given after the sentence that follows: Theognis, 5, &c.; Eurip. Hecub. 457, &c."
+
+  - id: apollo-4
+    passage: "Apollo"
+    volume: smith-1
+    pages: [248]
+    topics: [children, domains]
+    says: >-
+      Apollo, though one of the great gods of Olympus, is represented in some
+      sort of dependence on Zeus, who is regarded as the source of the powers
+      exercised by his son.
+    quotes:
+      - text: "is yet represented in some sort of dependence on Zeus, who is regarded as the source of the powers exercised by his son."
+        page: 248
+    names: [Zeus, Apollo]
+    note: "No reference is printed with this sentence."
+
+  - id: apollo-5
+    passage: "Apollo"
+    volume: smith-1
+    pages: [248, 249]
+    topics: [domains]
+    says: >-
+      Zeus himself was the source of all the prophetic powers of Apollo, and
+      Apollo is accordingly called "the prophet of his father Zeus".
+    quotes:
+      - text: "The source of all his prophetic powers was Zeus"
+        page: 248
+      - text: "and Apollo is accordingly called \"the prophet of his father Zeus.\""
+        page: 249
+    names: [Zeus, Apollo]
+    note: "The sentence runs over the page break. Ref: Aeschyl. Eum. 19. In brackets the article adds that Apollodorus states that Apollo received it (a Greek word, damaged in the stored text) from Pan."
+
+  - id: apollo-6
+    passage: "Apollo"
+    volume: smith-1
+    pages: [248]
+    topics: [myth]
+    story: gigantomachy
+    says: >-
+      Apollo is said to have assisted Zeus in his contest with the giants.
+    quotes:
+      - text: "He is also said to have assisted Zeus in his contest with the giants."
+        page: 248
+    names: [Zeus, Apollo]
+    note: "Ref: Apollod. i. 6. § 2."
+
+  - id: apollo-7
+    passage: "Apollo"
+    volume: smith-1
+    pages: [249]
+    topics: [myth]
+    story: laomedon
+    says: >-
+      At the command of Zeus, Apollo guarded the cattle of Laomedon in the
+      valleys of mount Ida.
+    quotes:
+      - text: "At the command of Zeus, Apollo guarded the cattle of Laomedon in the valleys of mount Ida."
+        page: 249
+    names: [Zeus, Apollo, Laomedon]
+    note: "Ref: Il. xxi. 488."
+
+  # ------------------------------------------------------------------ Ares
+  - id: ares-1
+    passage: "Ares"
+    volume: smith-1
+    pages: [294]
+    topics: [children, variant]
+    says: >-
+      Ares is represented as the son of Zeus and Hera. A later tradition,
+      related by Ovid, has Hera conceive Ares by touching a certain flower;
+      the article calls it an imitation of the legend about the birth of
+      Hephaestus.
+    quotes:
+      - text: "He is represented as the son of Zeus and Hera."
+        page: 294
+      - text: "A later tradition, according to which Hera conceived Ares by touching a certain flower, appears to be an imitation of the legend about the birth of Hephaestus, and is related by Ovid."
+        page: 294
+    names: [Zeus, Hera, Ares, Hephaestus]
+    note: "Variant on the father of Ares: Hera alone, by a flower (Ov. Fast. v. 255, &c.), against Zeus and Hera (Hom. Il. v. 893, &c.; Hes. Theog. 921; Apollod. i. 3. § 1). That the later tradition imitates the legend of Hephaestus is the writer's judgement."
+
+  - id: ares-2
+    passage: "Ares"
+    volume: smith-1
+    pages: [294]
+    topics: [domains]
+    says: >-
+      In war, Eris calls it forth, Zeus directs its course, and Ares loves it
+      for its own sake.
+    quotes:
+      - text: "His sister Eris calls forth war, Zeus directs its course, but Ares loves war for its own sake"
+        page: 294
+    names: [Zeus, Ares, Eris]
+    note: "Part of the writer's comparison of the gods connected with war; no reference is printed with this sentence."
+
+  - id: ares-3
+    passage: "Ares"
+    volume: smith-1
+    pages: [294]
+    topics: [children]
+    says: >-
+      The savage and sanguinary character of Ares makes him hated by the
+      other gods and by his own parents.
+    quotes:
+      - text: "This savage and sanguinary character of Ares makes him hated by the other gpds and his own parents."
+        page: 294
+    names: [Ares]
+    note: "Ref: Il. v. 889–909. The parents are Zeus and Hera (ares-1); the sentence before says that Zeus calls Ares by a Greek word (Il. v. 889) that is noise in the stored text and was not read from the image. The stored text reads \"gpds\" for \"gods\"."
+
+  - id: ares-4
+    passage: "Ares"
+    volume: smith-1
+    pages: [294]
+    topics: [myth]
+    story: typhoeus
+    says: >-
+      In the contest of Typhon against Zeus, Ares was obliged, together with
+      the other gods, to flee to Egypt, where he changed himself into a fish.
+    quotes:
+      - text: "In the contest of Typhon against Zeus, Ares was obliged, together with the other gods, to flee to Egj'pt, where he metamorphosed himself into a fish."
+        page: 294
+    names: [Zeus, Typhon, Ares]
+    note: "Ref: Antonin. Lib. 28. This article prints \"Typhon\", the article ZEUS \"Typhoeus\" (zeus-28). The stored text reads \"Egj'pt\" for \"Egypt\"."
+
+  # --------------------------------------------------------------- Artemis
+  - id: artemis-1
+    passage: "Artemis"
+    volume: smith-1
+    pages: [393]
+    topics: [children, variant]
+    says: >-
+      According to the Homeric account and Hesiod, Artemis was the daughter of
+      Zeus and Leto, the sister of Apollo, born with him at the same time in
+      the island of Delos. According to a tradition that Pausanias found in
+      Aeschylus she was a daughter of Demeter and not of Leto, and according
+      to an Egyptian story the daughter of Dionysus and Isis, with Leto only
+      her nurse.
+    quotes:
+      - text: "she was the daughter of Zeus and Leto"
+        page: 393
+      - text: "She was the sister of Apollo, and born with him at the same time in the island of Delos."
+        page: 393
+      - text: "Artemis was a daughter of Demeter, and not of Leto"
+        page: 393
+    names: [Zeus, Leto, Artemis, Apollo, Demeter, Dionysus, Isis]
+    note: "Variant on the mother of Artemis: Demeter (Paus. viii. 37. § 3, from Aeschylus) against Leto (Hesiod, Theog. 918); the tradition does not name the father. The Egyptian story (Herod. ii. 156) gives other parents altogether. The article adds that these legends come from identifying Artemis with other local or foreign divinities: the writer's view."
+
+  # ---------------------------------------------------------------- Athena
+  - id: athena-1
+    passage: "Athena"
+    volume: smith-1
+    pages: [415]
+    topics: [children, myth]
+    story: birth-of-athena
+    says: >-
+      Homer calls Athena a daughter of Zeus, without any allusion to her
+      mother or to the manner in which she came into existence. Most of the
+      later traditions agree that she was born from the head of Zeus.
+    quotes:
+      - text: "calls her a daughter of Zeus, without any allusion to her mother or to the manner in which she was called into existence, while most of the later traditions agree in stating that she was born from the head of Zeus."
+        page: 415
+    names: [Zeus, Athena]
+    note: "Ref: Homer, Il. v. 880."
+
+  - id: athena-2
+    passage: "Athena"
+    volume: smith-1
+    pages: [415]
+    topics: [consorts, children, myth, variant]
+    story: birth-of-athena
+    says: >-
+      According to Hesiod, Metis, the first wife of Zeus, was the mother of
+      Athena. When Metis was pregnant with her, Zeus, on the advice of Gaea
+      and Uranus, swallowed Metis up, and afterwards himself gave birth to
+      Athena, who sprang from his head.
+    quotes:
+      - text: "Metis, the first wife of Zeus, was the mother of Athena, but when Metis was pregnant with her, Zeus, on the advice of Gaea and Uranus, swallowed Metis up, and afterwards gave birth himself to Athena, who sprang from his head."
+        page: 415
+    names: [Zeus, Metis, Athena, Gaea, Uranus]
+    note: "Refs: Hesiod, Theog. 886, &c., 924. Disagrees with the article ZEUS (zeus-30), which gives the same lines of Hesiod and says that Zeus took the child out of the body of Metis and concealed it in his own; here, and in the article Metis (metis-3), he swallows Metis herself. This article prints \"Gaea\", the article ZEUS \"Ge\"."
+
+  - id: athena-3
+    passage: "Athena"
+    volume: smith-1
+    pages: [415]
+    topics: [myth]
+    story: birth-of-athena
+    says: >-
+      Pindar adds that Hephaestus split the head of Zeus with his axe, and
+      that Athena sprang forth with a mighty war-shout.
+    quotes:
+      - text: "adds, that Hephaestus split the head of Zeus with his axe, and that Athena sprang forth with a mighty war-shout."
+        page: 415
+    names: [Zeus, Hephaestus, Athena]
+    note: "Ref: Pindar, Ol. vii. 35, &c."
+
+  - id: athena-4
+    passage: "Athena"
+    volume: smith-1
+    pages: [415]
+    topics: [myth, variant]
+    story: birth-of-athena
+    says: >-
+      Others relate that Prometheus or Hermes or Palamaon assisted Zeus in
+      giving birth to Athena, and name the river Triton as the place of the
+      event.
+    quotes:
+      - text: "Others relate, that Prometheus or Hermes or Palamaon assisted Zeus in giving birth to Athena, and mentioned the river Triton as the place where the event took place."
+        page: 415
+    names: [Zeus, Prometheus, Hermes, Palamaon, Athena]
+    note: "Variant on who helped Zeus: Prometheus, Hermes or Palamaon against Hephaestus (athena-3). Refs: Apollod. i. 4. § 6 (so the stored text; not compared with the image); Schol. ad Pind. Ol. vii."
+
+  - id: athena-5
+    passage: "Athena"
+    volume: smith-1
+    pages: [415]
+    topics: [myth]
+    story: birth-of-athena
+    says: >-
+      Other traditions relate that Athena sprang from the head of Zeus in full
+      armour; Stesichorus is said to have been the most ancient authority for
+      this.
+    quotes:
+      - text: "traditions again relate, that Athena sprang from the head of Zeus in full armour, a statement for which Stesichorus is said to have been the most ancient authority."
+        page: 415
+    names: [Zeus, Athena]
+    note: "Refs: Tzetz. ad Lycoph. 355; Philostr. Icon. (the numbers are damaged in the stored text); Schol. ad Apollon. iv. 1310."
+
+  - id: athena-6
+    passage: "Athena"
+    volume: smith-1
+    pages: [415, 416]
+    topics: [children, variant]
+    says: >-
+      All these traditions agree in making Athena a daughter of Zeus. A second
+      set regards her as the daughter of Pallas, the winged giant. A third
+      tradition, of Libya, calls her a daughter of Poseidon and Tritonis:
+      Herodotus says that she once became angry with her father and went to
+      Zeus, who made her his own daughter.
+    quotes:
+      - text: "All these traditions, however, agree in making Athena a daughter of Zeus"
+        page: 415
+      - text: "her as the daughter of Pallas, the winged giant"
+        page: 415
+      - text: "A third tradition carries us to Libya, and calls Athena a daughter of Poseidon and Tritonis."
+        page: 416
+      - text: "on one occasion became angry with her father and went to Zeus, who made her his own daughter."
+        page: 416
+    names: [Zeus, Athena, Pallas, Poseidon, Tritonis]
+    note: "Variant on the father of Athena: Pallas (Tzetz. ad Lycoph.; Cic. de Nat. Deor. iii. 23), or Poseidon with Zeus as an adoptive father (Herod. iv. 180), against Zeus (athena-1); for Pallas the article prints \"Tzetz. ad Lycoph. l. c.\", that is 355 (athena-5). The article goes on to further traditions about Athena that do not name Zeus; they were not read."
+
+  - id: athena-7
+    passage: "Athena"
+    volume: smith-1
+    pages: [416]
+    topics: [children, other]
+    says: >-
+      The common notion of the Greeks about Athena, the most widely spread in
+      the ancient world, is that she was the daughter of Zeus. The writer
+      adds: if Metis is taken to have been her mother, then, as her father was
+      the most powerful and her mother the wisest among the gods, Athena was a
+      combination of the two.
+    quotes:
+      - text: "spread in the ancient world, is, that she was the daughter of Zeus"
+        page: 416
+      - text: "as her father was the most powerful and her mother the wisest among the gods, so Athena was a combination of the two"
+        page: 416
+    names: [Zeus, Metis, Athena]
+    note: "The first half is given as the common Greek notion; the second half (the \"clue to the character\" of Athena) is the writer's own interpretation, not an ancient statement. No reference is printed."
+
+  - id: athena-8
+    passage: "Athena"
+    volume: smith-1
+    pages: [416]
+    topics: [children]
+    says: >-
+      Later writers represent Athena as sitting on the right hand side of her
+      father Zeus and supporting him with her counsel.
+    quotes:
+      - text: "represent her as sitting on the right hand side of her father Zeus, and supporting him with her counsel."
+        page: 416
+    names: [Zeus, Athena]
+    note: "Refs printed after the sentence (for it and for the clause before it): Hom. Od. xxiii. 160, xviii. 190; Hymn. in Ven. 4, 7, &c.; Plut. Cim. 10; Ovid, Fast. iii. 833; Orph. Hymn. xxxi. 8; Spanh. ad Callim. p. 643; Horat. Carm. i. 12. 19."
+
+  - id: athena-9
+    passage: "Athena"
+    volume: smith-1
+    pages: [417]
+    topics: [myth]
+    story: gigantomachy
+    says: >-
+      In the war of Zeus against the giants Athena assisted her father and
+      Heracles with her counsel and also took an active part: she buried
+      Enceladus under the island of Sicily and slew Pallas.
+    quotes:
+      - text: "In the war of Zeus against the giants, she assisted her father and Heracles with her counsel, and also took an active"
+        page: 417
+      - text: "for she buried Enceladus under the island of Sicily, and slew Pallas."
+        page: 417
+    names: [Zeus, Athena, Heracles, Enceladus, Pallas]
+    note: "Refs: Apollod. i. 6. § 1, &c.; comp. Spanheim, ad Callim. p. 643; Horat. Carm. i. 12. 19."
+
+  # ---------------------------------------------------------------- Charis
+  - id: charis-1
+    passage: "Charis"
+    volume: smith-1
+    pages: [704]
+    topics: [children, consorts, variant]
+    says: >-
+      The parentage of the Charites is differently described. The most common
+      account makes them the daughters of Zeus by Hera, Eurynome, Eunomia,
+      Eurydomene, Harmonia or Lethe. According to others they were the
+      daughters of Apollo by Aegle or Euanthe, or of Dionysus by Aphrodite or
+      Coronis.
+    quotes:
+      - text: "the most common account makes them the daughters of Zeus either by Hera, Eurynome, Eunomia, Eurydomene, Harraonia, or Lethe."
+        page: 704
+      - text: "According to others they were the daughters of Apollo by Aegle or Euanthe"
+        page: 704
+    names: [Zeus, Charites, Hera, Eurynome, Eunomia, Eurydomene, Harmonia, Lethe, Apollo, Dionysus]
+    note: "Variant on the parents of the Charites: six mothers are named with Zeus (the article ZEUS has Eurynome only, zeus-31), and Apollo or Dionysus as the father in other accounts. Refs for Zeus: Hesiod, Theog. 907, &c.; Apollod. i. 3. § 1; Pind. Ol. xiv. 15; Phurnut. 15; Orph. Hymn. 59. 2; Stat. Theb. ii. 286; Eustath. ad Hom. p. 982. For Apollo: Paus. ix. 35. § 1. The stored text reads \"Harraonia\" for \"Harmonia\". The headword of the Charites is \"CHARIS\"; \"CHARITES\" only points to it."
+
+  # ---------------------------------------------------------------- Cronus
+  - id: cronus-1
+    passage: "Cronus"
+    volume: smith-1
+    pages: [916]
+    topics: [parents, siblings]
+    says: >-
+      Cronus, a son of Uranus and Ge and the youngest among the Titans, was
+      married to Rhea, by whom he became the father of Hestia, Demeter, Hera,
+      Hades, Poseidon and Zeus. Cheiron is also called a son of Cronus.
+    quotes:
+      - text: "a son of Uranus and Ge, and the youngest among the Titans. He was married to Rhea, by whom he became the father of Hestia, Demeter, Hera, Hades, Poseidon, and Zeus. Cheiron is also called a son of Cronus."
+        page: 916
+    names: [Zeus, Cronus, Rhea, Uranus, Ge, Hestia, Demeter, Hera, Hades, Poseidon, Cheiron]
+    note: "Refs: Hesiod, Theog. 137, 452, &c.; Apollod. i. 1. § 3, &c. The headword is \"Cronus\"; the article ZEUS prints \"Cronos\". The passage does not name Cheiron's mother or call him a brother of Zeus."
+
+  - id: cronus-2
+    passage: "Cronus"
+    volume: smith-1
+    pages: [916]
+    topics: [myth]
+    story: titanomachy
+    says: >-
+      The government of the world was taken from Uranus and given to Cronus,
+      who in his turn lost it through Zeus, as Ge and Uranus had predicted to
+      him.
+    quotes:
+      - text: "the government of the world was taken from Uranus and given to Cronus, who in his turn lost it through Zeus, as was predicted to him by Ge and Uranus."
+        page: 916
+    names: [Zeus, Cronus, Uranus, Ge]
+    note: "The article gives no reference here and sends the reader to the article ZEUS. It does not say how Cronus lost the government."
+
+  # --------------------------------------------------------------- Demeter
+  - id: demeter-1
+    passage: "Demeter"
+    volume: smith-1
+    pages: [978]
+    topics: [siblings, myth]
+    story: birth-of-zeus
+    says: >-
+      Demeter was the daughter of Cronus and Rhea, and sister of Hestia, Hera,
+      Aides, Poseidon and Zeus. Like the other children of Cronus she was
+      devoured by her father, who gave her forth again after taking the emetic
+      that Metis had given him.
+    quotes:
+      - text: "Demeter was the daughter of Cronus and Rhea, and sister of Hestia, Hera, Aides, Poseidon, and Zeus."
+        page: 978
+      - text: "Like the other children of Cronus she was devoured by her father, but he gave her forth again after taking the emetic which Metis had given him."
+        page: 978
+    names: [Zeus, Demeter, Cronus, Rhea, Hestia, Hera, Aides, Poseidon, Metis]
+    note: "Refs: Hesiod, Theog. 452, &c.; Apollod. i. 2. § 1. This article prints \"Aides\" where the article ZEUS prints \"Hades\"."
+
+  - id: demeter-2
+    passage: "Demeter"
+    volume: smith-1
+    pages: [978]
+    topics: [consorts, children]
+    says: >-
+      By her brother Zeus, Demeter became the mother of Persephone
+      (Proserpina) and of Dionysus.
+    quotes:
+      - text: "By her brother Zeus, Demeter became the mother of Persephone (Proserpina) and Dionysus"
+        page: 978
+    names: [Zeus, Demeter, Persephone, Proserpina, Dionysus]
+    note: "Refs: Hesiod, Theog. 912; Diod. iii. 62. The article ZEUS names Persephone alone as his child by Demeter (zeus-31) and does not name Dionysus at all."
+
+  - id: demeter-3
+    passage: "Demeter"
+    volume: smith-1
+    pages: [978]
+    topics: [myth]
+    story: abduction-of-persephone
+    says: >-
+      Zeus, without the knowledge of Demeter, had promised Persephone to
+      Pluto. While the girl was gathering flowers, which Zeus had caused to
+      grow in order to tempt her and to favour Pluto's scheme, the earth
+      opened and she was carried off by Aidoneus (Pluto).
+    quotes:
+      - text: "had promised Persephone to Pluto"
+        page: 978
+      - text: "gathering flowers which Zeus had caused to grow in order to tempt her and to favour Pluto's scheme, the earth suddenly opened and she was carried off by Aidoneus (Pluto)."
+        page: 978
+    names: [Zeus, Demeter, Persephone, Pluto, Aidoneus]
+    note: "The article calls this \"the rape of her daughter Persephone by Pluto\". The references for the story stand further on in the article (comp. Ov. Met. v. 565, Fast. iv. 614; Hygin. Fab. 146); between this step and demeter-4 the article lists the places where the abduction was set and tells of Demeter's search for nine days; Zeus is not named there."
+
+  - id: demeter-4
+    passage: "Demeter"
+    volume: smith-1
+    pages: [978]
+    topics: [myth]
+    story: abduction-of-persephone
+    says: >-
+      Helios revealed to Demeter and Hecate that Pluto had been the ravisher,
+      with the consent of Zeus. Demeter in her anger avoided Olympus and dwelt
+      upon earth among men.
+    quotes:
+      - text: "Pluto had been the ravisher, and with the consent of Zeus."
+        page: 978
+      - text: "Demeter in her anger at this news avoided Olympus, and dwelt upon earth among men"
+        page: 978
+    names: [Zeus, Demeter, Pluto, Helios, Hecate]
+
+  - id: demeter-5
+    passage: "Demeter"
+    volume: smith-1
+    pages: [978]
+    topics: [myth]
+    story: abduction-of-persephone
+    says: >-
+      As Demeter kept the fields from bearing and produced a famine, Zeus,
+      anxious that the race of mortals should not die out, sent Iris to induce
+      her to return to Olympus, in vain. Then he sent all the gods of Olympus
+      with entreaties and presents; she vowed not to return, nor to restore
+      the fertility of the earth, till she had seen her daughter again.
+    quotes:
+      - text: "produced famine on the earth by not allowing the fields to produce any fruit, Zeus, anxious that the race of mortals should not become extinct, sent Iris to induce Demeter to return to"
+        page: 978
+      - text: "At length Zeus sent out all the gods of Olympus to conciliate her by entreaties and presents"
+        page: 978
+      - text: "but she vowed not to return to Olympus, nor to restore the fertility of the earth, till she had seen her daughter again."
+        page: 978
+    names: [Zeus, Demeter, Iris]
+    note: "The first sentence runs from the left column into the right one. Ref after the sending of Iris: comp. Paus. viii. 42. § 2."
+
+  - id: demeter-6
+    passage: "Demeter"
+    volume: smith-1
+    pages: [978]
+    topics: [myth]
+    story: abduction-of-persephone
+    says: >-
+      Zeus sent Hermes into Erebus to fetch back Persephone. Aidoneus
+      consented to her return, but gave her a part of a pomegranate to eat, so
+      that she might not always remain with Demeter.
+    quotes:
+      - text: "Zeus accordingly sent Hennes into Erebus to fetch back Persephone."
+        page: 978
+      - text: "Aidoneus consented, indeed, to Persephone returning, but gave her a part of a pomegranate to eat, in order that she might not always remain with Demeter."
+        page: 978
+    names: [Zeus, Hermes, Persephone, Aidoneus, Demeter]
+    note: "The stored text reads \"Hennes\" for \"Hermes\"."
+
+  - id: demeter-7
+    passage: "Demeter"
+    volume: smith-1
+    pages: [978]
+    topics: [myth]
+    story: abduction-of-persephone
+    says: >-
+      Zeus then sent Rhea to persuade Demeter to return to Olympus, and
+      granted that Persephone should spend only a part of the year (the
+      winter) in darkness under the earth and the rest of the year with her
+      mother. Rhea conciliated Demeter, who again allowed the fruits of the
+      fields to grow.
+    quotes:
+      - text: "Zeus now sent Rhea to persuade Demeter to return to"
+        page: 978
+      - text: "and also granted that Persephone should spend only a part of the year"
+        page: 978
+      - text: "in subterraneous darkness, and that during the rest of the year she should remain with her mother"
+        page: 978
+      - text: "conciliated Demeter, who now again allowed the fruits of the fields to grow."
+        page: 978
+    names: [Zeus, Rhea, Demeter, Persephone]
+    note: "Refs: comp. Ov. Met. v. 565, Fast. iv. 614; Hygin. Fab. 146. The article Persephone gives the share of the year differently (persephone-4)."
+
+  # ------------------------------------------------------------ Eileithyia
+  - id: eileithyia-1
+    passage: "Eileithyia"
+    volume: smith-2
+    pages: [20]
+    topics: [children, variant]
+    says: >-
+      According to the Iliad the Eileithyiae were daughters of Hera, the
+      goddess of marriage. According to Hesiod, Zeus was the father of
+      Eileithyia, and she was the sister of Hebe and Ares.
+    quotes:
+      - text: "According to the Iliad the Eileithyiae were daughters of Hera, the goddess of marriage"
+        page: 20
+      - text: "Zeus was the father of Eileithyia, and she was the sister of Hebe and Ares"
+        page: 20
+    names: [Zeus, Hera, Eileithyia, Eileithyiae, Hebe, Ares]
+    note: "Refs: Hom. Il. xix. 119 (comp. Pind. Nem. vii. init.; Ov. Met. ix. 285, &c.; Anton. Lib. 29); Hesiod, Theog. 922; Apollod. i. 3. § 1. Variant on the parentage: the Iliad's account, as given, has several Eileithyiae, daughters of Hera, and names no father; Hesiod's has one Eileithyia, with Zeus as father. The article ZEUS gives her as his daughter by Hera (zeus-31)."
+
+  # ---------------------------------------------------------------- Europa
+  - id: europa-1
+    passage: "Europa"
+    volume: smith-2
+    pages: [122]
+    topics: [myth]
+    story: europa
+    says: >-
+      Europa, according to the Iliad a daughter of Phoenix but according to
+      the common tradition a daughter of Agenor, was carried off from
+      Phoenicia to Crete by Zeus, who had changed himself into a bull.
+    quotes:
+      - text: "a daughter of Agenor, was carried off by Zeus, who had metamorphosed himself into a bull, from Phoenicia to Crete."
+        page: 122
+      - text: "a daughter of Phoenix, but according to the common tradition a daughter of Agenor"
+        page: 122
+    names: [Zeus, Europa, Phoenix, Agenor]
+    note: "Refs: Il. xiv. 321 (for Phoenix); Apollod. iii. 1. § 1; Mosch. ii. 7; Herod. i. 173; Paus. vii. 4. § 1, ix. 19. § 1; Ov. Met. ii. 839, &c. The article says nothing more of Zeus and Europa: no union and no children. \"Europa\" is not in the passage index of smith-2; `passages.ts check` accepts the address because the article opens on this page."
+
+  # -------------------------------------------------------------- Eurynome
+  - id: eurynome-1
+    passage: "Eurynome"
+    volume: smith-2
+    pages: [126]
+    topics: [consorts, children]
+    says: >-
+      Eurynome, a daughter of Oceanus, became by Zeus the mother of the
+      Charites, or of Asopus.
+    quotes:
+      - text: "By Zeus she became the mother of the Charites, or of Asopus."
+        page: 126
+      - text: "A daughter of Oceanus."
+        page: 126
+    names: [Zeus, Eurynome, Charites, Asopus, Oceanus]
+    note: "Refs: Hes. Theog. 908; Apollod. iii. 12. § 6. This is the first of the persons under the headword (\"1.\"). \"Eurynome\" is not in the passage index of smith-2; `passages.ts check` accepts the address because the article opens on this page."
+
+  # ------------------------------------------------------------------ Hebe
+  - id: hebe-1
+    passage: "Hebe"
+    volume: smith-2
+    pages: [375]
+    topics: [children]
+    says: >-
+      Hebe, the personification of youth, is described as a daughter of Zeus
+      and Hera.
+    quotes:
+      - text: "the personification of youth, is described as a daughter of Zeus and Hera"
+        page: 375
+    names: [Zeus, Hera, Hebe]
+    note: "Ref: Apollod. i. 3. § 1. \"Hebe\" is not in the passage index of smith-2; `passages.ts check` accepts the address because the article opens on this page."
+
+  # ------------------------------------------------------------ Hephaestus
+  - id: hephaestus-1
+    passage: "Hephaestus"
+    volume: smith-2
+    pages: [397]
+    topics: [children]
+    says: >-
+      Hephaestus, the god of fire, was according to the Homeric account the
+      son of Zeus and Hera.
+    quotes:
+      - text: "was, according to the Homeric account, the son of Zeus and Hera."
+        page: 397
+    names: [Zeus, Hera, Hephaestus]
+    note: "Refs (they run on to scan page 398): Il. i. 578, xiv. 338, xviii. 396, xxi. 332, Od. viii. 312."
+
+  - id: hephaestus-2
+    passage: "Hephaestus"
+    volume: smith-2
+    pages: [398]
+    topics: [children, variant]
+    says: >-
+      Later traditions state that Hephaestus had no father: Hera gave birth to
+      him independently of Zeus, because she was jealous of Zeus having given
+      birth to Athena independently of her. The article notes that this is
+      opposed to the common story that Hephaestus split the head of Zeus and
+      so helped him to give birth to Athena, where Hephaestus is older than
+      Athena.
+    quotes:
+      - text: "Later traditions state that he had no father, and that Hera gave birth to him independent of Zeus, as she was jealous of Zeus having given birth to Athena independent of her."
+        page: 398
+      - text: "This, however, is opposed to the common story, that Hephaestus split the head of Zeus, and thus assisted him in giving birth to Athena"
+        page: 398
+    names: [Zeus, Hera, Hephaestus, Athena]
+    note: "Variant on the father of Hephaestus: none (Apollod. i. 3. § 5; Hygin. Fab. Praef.) against Zeus (hephaestus-1). The article ZEUS gives both: Zeus and Hera after Homer (zeus-14), Hera alone after Hesiod (zeus-32). For other accounts of his origin the article points to Cicero, de Nat. Deor. iii. 22, Pausanias viii. 53. § 2 and Eustathius ad Hom. p. 987."
+
+  - id: hephaestus-3
+    passage: "Hephaestus"
+    volume: smith-2
+    pages: [398]
+    topics: [myth]
+    story: hephaestus-cast-from-heaven
+    says: >-
+      Once, while Hera was quarrelling with Zeus, Hephaestus took her part.
+      This so offended his father that he seized him by the leg and hurled him
+      down from Olympus. Hephaestus fell for a whole day and in the evening
+      came down in the island of Lemnos, where the Sintians received him
+      kindly.
+    quotes:
+      - text: "once, while she was quarrelling with Zeus, he took her part, and thereby offended his father so much, that he seized him by the leg, and hurled him down from Olympus."
+        page: 398
+      - text: "Hephaestus was a whole day falling, but in the evening he came down"
+        page: 398
+      - text: "where he was kindly received by the Sintians."
+        page: 398
+    names: [Zeus, Hera, Hephaestus]
+    note: "Refs: Hom. Il. i. 590, &c.; Val. Flacc. ii. 85; Apollod. i. 3. § 5, \"who, however, confounds the two occasions on which Hephaestus was thrown from Olympus\". The article calls this his second fall. In the first, told just before, it is his mother who drops him from Olympus because he was weakly from birth (Hom. Il. xviii. 394, &c.); Zeus has no part in it. The stored text reads \"iu the island of Leranos\" for \"in the island of Lemnos\"."
+
+  # ------------------------------------------------------------------ Hera
+  - id: hera-1
+    passage: "Hera"
+    volume: smith-2
+    pages: [399]
+    topics: [names, other]
+    says: >-
+      The article opens with an etymology: the name Hera is probably
+      identical with "hera", mistress, just as her husband Zeus was called by
+      a certain name in the Aeolian dialect.
+    quotes:
+      - text: "mistress, just as her husband, Zeus, was"
+        page: 399
+      - text: "in the Aeolian dialect"
+        page: 399
+    names: [Zeus, Hera]
+    note: "An etymology: the writer's opinion (\"probably\"), not an ancient statement about the god. The Aeolian name is printed in Greek and is noise in the stored text (\"%ppos\"); on the page image it reads ἔῤῥος. Ref: Hesych. s. v."
+
+  - id: hera-2
+    passage: "Hera"
+    volume: smith-2
+    pages: [399]
+    topics: [siblings, variant]
+    says: >-
+      Hera was, according to some accounts, the eldest daughter of Cronos and
+      Rhea and a sister of Zeus. Apollodorus, however, calls Hestia the eldest
+      daughter of Cronos, and Lactantius calls Hera a twin-sister of Zeus.
+    quotes:
+      - text: "Hera was, according to some accounts, the eldest daughter of Cronos and Rhea, and a sister of Zeus."
+        page: 399
+      - text: "calls Hestia the eldest daughter of Cronos"
+        page: 399
+      - text: "calls her a twin-sister of Zeus."
+        page: 399
+    names: [Zeus, Hera, Cronos, Rhea, Hestia]
+    note: "Variant on the order of birth: Hera the eldest daughter (Hom. Il. xvi. 432; comp. iv. 58; Ov. Fast. vi. 29), Hestia the eldest (Apollodorus i. 1. § 5), Hera the twin of Zeus (Lactantius i. 14)."
+
+  - id: hera-3
+    passage: "Hera"
+    volume: smith-2
+    pages: [399]
+    topics: [consorts]
+    says: >-
+      According to the Homeric poems Hera was brought up by Oceanus and
+      Thetys, as Zeus had usurped the throne of Cronos; afterwards she became
+      the wife of Zeus without the knowledge of her parents.
+    quotes:
+      - text: "she was brought up by Oceanus and Thetys, as Zeus had usurped the throne of Cronos ; and afterwards she became the wife of Zeus, without the knowledge of her parents."
+        page: 399
+    names: [Zeus, Hera, Oceanus, Thetys, Cronos]
+    note: "Ref: Il. xiv. 201, &c. \"Thetys\" is as printed."
+
+  - id: hera-4
+    passage: "Hera"
+    volume: smith-2
+    pages: [399]
+    topics: [consorts, worship, myth]
+    story: marriage-of-zeus-and-hera
+    says: >-
+      Several places in Greece claimed to have been the scene of the marriage
+      of Hera with Zeus: Euboea, Samos, Cnossus in Crete and Mount Thornax in
+      the south of Argolis. The marriage has a prominent part in the worship
+      of Hera. On that occasion all the gods honoured the bride with presents,
+      and Ge gave her a tree with golden apples.
+    quotes:
+      - text: "Her marriage with Zeus also offered ample scope for poetical invention"
+        page: 399
+      - text: "several places in Greece claimed the honour of having been the scene of the marriage, such as Euboea"
+        page: 399
+      - text: "This marriage acts a prominent part in the worship of Hera under the name of"
+        page: 399
+      - text: "on that occasion all the gods honoured the bride with presents, and Ge presented to her a tree with golden apples"
+        page: 399
+    names: [Zeus, Hera, Ge]
+    note: "Refs: Theocrit. xvii. 131, &c.; for Euboea Steph. Byz. s. v. Karystos (the Greek is damaged in the stored text); for Samos Lactant. de Fals. Relig. i. 17; for Cnossus Diod. v. 72; for Mount Thornax Schol. ad Theocrit. xv. 64, Paus. ii. 17. § 4, 36. § 2; for the presents Apollod. ii. 5. § 11, Serv. ad Aen. iv. 484. The name of the marriage in the worship is printed in Greek (hieros gamos; noise in the stored text, not read from the image). The article adds: \"The Homeric poems know nothing of all this\"."
+
+  - id: hera-5
+    passage: "Hera"
+    volume: smith-2
+    pages: [399]
+    topics: [consorts]
+    says: >-
+      In Homer, after the marriage with Zeus Hera was treated by the Olympian
+      gods with the same reverence as her husband. Zeus listened to her
+      counsels and told his secrets to her rather than to other gods. Yet she
+      is far inferior to him in power, must obey him unconditionally, and like
+      the other gods is chastised by him when she has offended him. She is not
+      the queen of gods and men but simply the wife of the supreme god.
+    quotes:
+      - text: "after the marriage with Zeus, she was treated by the Olympian gods with the same reverence as her husband."
+        page: 399
+      - text: "Zeus himself, according to Homer, listened to her counsels, and communicated his secrets to her rather than to other gods"
+        page: 399
+      - text: "far inferior to him in power ; she must obey him unconditionally,"
+        page: 399
+      - text: "and, like the other gods, she is chastised by him when she has offended him"
+        page: 399
+      - text: "but simply the wife of the supreme god."
+        page: 399
+    names: [Zeus, Hera]
+    note: "Refs: Il. xv. 85, &c.; comp. i. 532, &c., iv. 60, &c.; xvi. 458, i. 547; i. 540, &c.; iv. 56, viii. 427, 463. The sentence on her obedience runs from the left column into the right one. The stored text reads \"Hera therefore is not, like Zeus, the queen of gods and men\"."
+
+  - id: hera-6
+    passage: "Hera"
+    volume: smith-2
+    pages: [399]
+    topics: [myth]
+    story: plot-to-bind-zeus
+    says: >-
+      Frequent disputes arise between Hera and Zeus. On one occasion Hera,
+      together with Poseidon and Athena, contemplated putting Zeus into
+      chains.
+    quotes:
+      - text: "Hence there arise frequent disputes between Hera and Zeus ; and on one occasion Hera, in conjunction with Poseidon and Athena, contemplated putting Zeus into chains"
+        page: 399
+    names: [Zeus, Hera, Poseidon, Athena]
+    note: "Refs: Il. viii. 408, i. 399."
+
+  - id: hera-7
+    passage: "Hera"
+    volume: smith-2
+    pages: [399]
+    topics: [myth]
+    story: hera-hung-from-olympus
+    says: >-
+      In such disputes Zeus not only threatens Hera but beats her. Once he
+      hung her up in the clouds, her hands chained and two anvils hanging from
+      her feet.
+    quotes:
+      - text: "Zeus, in such cases, not only threatens, but beats her ; and once he even hung her up in the clouds, her hands chained, and with two anvils suspended from her feet"
+        page: 399
+    names: [Zeus, Hera]
+    note: "Refs: Il. viii. 400, &c., 477, xv. 17, &c.; Eustath. ad Hom. p. 1003. The article ZEUS says only that she \"is punished for her opposition\" (zeus-15)."
+
+  - id: hera-8
+    passage: "Hera"
+    volume: smith-2
+    pages: [399]
+    topics: [myth]
+    story: deception-of-zeus
+    says: >-
+      When Hera cannot gain her ends otherwise she uses cunning: she borrowed
+      from Aphrodite the girdle, the giver of charm and fascination, to excite
+      the love of Zeus.
+    quotes:
+      - text: "she borrowed from Aphrodite the girdle, the giver of charm and fascination, to excite the love of Zeus"
+        page: 399
+    names: [Zeus, Hera, Aphrodite]
+    note: "Ref: Il. xiv. 215, &c. The article does not say here what she wanted to gain."
+
+  - id: hera-9
+    passage: "Hera"
+    volume: smith-2
+    pages: [399]
+    topics: [consorts, children]
+    says: >-
+      By Zeus, Hera was the mother of Ares, Hebe and Hephaestus.
+    quotes:
+      - text: "By Zeus she was the mother of Ares, Hebe, and Hephaestus"
+        page: 399
+    names: [Zeus, Hera, Ares, Hebe, Hephaestus]
+    note: "Refs: Il. v. 896, Od. xi. 604, Il. i. 585; Hes. Theog. 921, &c.; Apollod. i. 3. § 1. The article adds: \"Respecting the different traditions about the descent of these three divinities see the separate articles\" (ares-1, hebe-1, hephaestus-2). It also says that the Eileithyiae are described as her daughters (Hom. Il. xi. 271, xix. 118), without naming a father."
+
+  - id: hera-10
+    passage: "Hera"
+    volume: smith-2
+    pages: [399]
+    topics: [worship]
+    says: >-
+      Hera had sanctuaries and was worshipped in many parts of Greece, often
+      in common with Zeus.
+    quotes:
+      - text: "Hera had sanctuaries, and was worshipped in many parts of Greece, often in common with Zeus."
+        page: 399
+    names: [Zeus, Hera]
+    note: "The places that follow (scan page 400) were not read for this file."
+
+  # ----------------------------------------------------------------- Horae
+  - id: horae-1
+    passage: "Horae"
+    volume: smith-2
+    pages: [531]
+    topics: [domains, other]
+    says: >-
+      In Homer, who names neither their parents nor their number, the Horae
+      are the Olympian divinities of the weather and the ministers of Zeus; in
+      this capacity they guard the doors of Olympus. As Zeus has the power of
+      gathering and dispersing the clouds, they are in reality only his
+      ministers, and sometimes also those of Hera.
+    quotes:
+      - text: "they are the Olympian divinities of the weather and the ministers of Zeus ; and in this capacity they guard the doors of Olympus"
+        page: 531
+      - text: "As, however, Zeus has the power of gathering and dispersing the clouds, they are in reality only his ministers, and sometimes also those of Hera."
+        page: 531
+    names: [Zeus, Horae, Hera]
+    note: "Refs: Od. xxiv. 343; comp. x. 469, xix. 132, Il. v. 749, viii. 393; for the second sentence Il. viii. 433; comp. Moschus, Idyll. ii. 160; Paus. v. 11. § 2. \"Horae\" is not in the passage index of smith-2; `passages.ts check` accepts the address because the article opens on this page."
+
+  - id: horae-2
+    passage: "Horae"
+    volume: smith-2
+    pages: [531]
+    topics: [children, consorts]
+    says: >-
+      Hesiod calls the Horae the daughters of Zeus and Themis and gives them
+      the names Eunomia, Dice and Eirene; he describes them as giving to a
+      state good laws, justice and peace.
+    quotes:
+      - text: "he calls them the daughters of Zeus and Themis, and gives them the significant names of Eunomia, Dice, and Eirene."
+        page: 531
+    names: [Zeus, Themis, Horae, Eunomia, Dice, Eirene]
+    note: "Refs: Theog. 901, &c.; Apollod. i. 3. § 1; Diod. v. 72. The article says the number of the Horae differs from writer to writer (two at Athens, later commonly three)."
+
+  # ------------------------------------------------------------------ Leto
+  - id: leto-1
+    passage: "Leto"
+    volume: smith-2
+    pages: [786]
+    topics: [consorts, children]
+    says: >-
+      According to Hesiod, Leto was a daughter of the Titan Coeus and Phoebe,
+      a sister of Asteria, and the mother of Apollo and Artemis by Zeus, to
+      whom she was married before Hera. Homer likewise calls her the mother of
+      Apollo and Artemis by Zeus.
+    quotes:
+      - text: "a daughter of the Titan Coeus and Phoebe, a sister of Asteria, and the mother of Apollo and Artemis by Zeus, to whom she was married before Hera."
+        page: 786
+    names: [Zeus, Leto, Latona, Coeus, Phoebe, Asteria, Apollo, Artemis, Hera]
+    note: "Refs: Hesiod, Theog. 406, 921; Homer, Il. i. 9, xiv. 327, xxi. 499, Od. xi. 318, 580. The article gives \"Latona\" as her Latin name."
+
+  - id: leto-2
+    passage: "Leto"
+    volume: smith-2
+    pages: [787]
+    topics: [consorts, variant]
+    says: >-
+      Later writers do not describe Leto as the lawful wife of Zeus but merely
+      as a concubine, who was persecuted by Hera during her pregnancy.
+    quotes:
+      - text: "they do not describe her as the lawful wife of Zeus, but merely as a concubine, who was persecuted during her pregnancy by Hera."
+        page: 787
+    names: [Zeus, Leto, Hera]
+    note: "Disagrees with leto-1 on her standing: a concubine in later writers (Apollod. i. 4. § 1; Callim. Hymn. in Del. 61, &c.; Schol. ad Eurip. Phoen. 232, &c.; Hygin. Fab. 140) against a wife married before Hera in Hesiod. The article Apollo also tells how Hera \"in her jealousy pursued Leto from land to land\" (smith-1, scan page 248)."
+
+  - id: leto-3
+    passage: "Leto"
+    volume: smith-2
+    pages: [787]
+    topics: [myth, variant]
+    story: birth-of-apollo-and-artemis
+    says: >-
+      Servius relates two legends. In one, Zeus changed Leto into a quail, and
+      in this state she arrived in the floating island, hence called Ortygia.
+      In the other, Zeus was enamoured with Asteria; she was changed through
+      her prayers into a bird and then into a rock under the sea, which rose
+      at the request of Leto and received her.
+    quotes:
+      - text: "Zeus changed Leto into a quail"
+        page: 787
+      - text: "Zeus was enamoured with Asteria, but she being metamorphosed, through her prayers, into a bird."
+        page: 787
+    names: [Zeus, Leto, Asteria]
+    note: "Ref: Servius ad Aen. iii. 72. Variant on how Leto came to the island: the two legends are alternatives to each other and to the account before them, in which Leto wanders to the floating island of Delos, then named Asteria. The stored text has recognition errors here (\"lioHting island\", \"Hew across the sea\")."
+
+  # ----------------------------------------------------------------- Metis
+  - id: metis-1
+    passage: "Metis"
+    volume: smith-2
+    pages: [1082]
+    topics: [myth]
+    story: birth-of-zeus
+    says: >-
+      Metis, the personification of prudence, is described as a daughter of
+      Oceanus and Thetys. At the instigation of Zeus she gave Cronos a
+      vomitive, whereupon he brought back the children he had devoured.
+    quotes:
+      - text: "At the instigation of Zeus, she gave to Cronos a vomitive, whereupon he brought back his children whom he had devoured"
+        page: 1082
+    names: [Zeus, Metis, Cronos, Oceanus, Thetys]
+    note: "Refs: Apollod. i. 2. § 1, &c.; Hes. Theog. 471. The article ZEUS says \"by a cunning device of Ge or Metis\" and does not say that Zeus asked for it (zeus-24). \"Thetys\" is as stored; the stored text reads \"pmdence\" for \"prudence\" (neither compared with the image). \"Metis\" is not in the passage index of smith-2; `passages.ts check` accepts the address because the article opens on this page."
+
+  - id: metis-2
+    passage: "Metis"
+    volume: smith-2
+    pages: [1082]
+    topics: [consorts]
+    says: >-
+      Metis was the first love and wife of Zeus. At first she had tried to
+      withdraw from him by changing herself into various shapes.
+    quotes:
+      - text: "She was the first love and wife of Zeus, from whom she had at first endeavoured to withdraw by metamorphosing herself in various ways."
+        page: 1082
+    names: [Zeus, Metis]
+    note: "The references follow the next sentences (metis-3)."
+
+  - id: metis-3
+    passage: "Metis"
+    volume: smith-2
+    pages: [1082]
+    topics: [myth, children, variant]
+    story: birth-of-athena
+    says: >-
+      Metis prophesied to Zeus that she would bear first a girl and then a
+      boy, to whom the rule of the world was destined. For this reason Zeus
+      devoured her when she was pregnant with Athena, and afterwards himself
+      gave birth to a daughter, who issued from his head. According to Hesiod
+      he devoured Metis on the advice of Uranus and Ge, who also revealed to
+      him the destiny of his son.
+    quotes:
+      - text: "She prophesied to him that she would give birth first to a girl and afterwards to a boy, to whom the rule of the world was destined"
+        page: 1082
+      - text: "For this reason Zeus devoured her, when she was pregnant with Athena, and afterwards he himself gave birth to a daughter, who issued from his head"
+        page: 1082
+      - text: "according to Hesiod, Zeus devoured Metis on the advice of Uranus and Ge, who also revealed to him the destiny of his son."
+        page: 1082
+    names: [Zeus, Metis, Athena, Uranus, Ge]
+    note: "Refs: Apollod. i. 3. § 6; Hes. Theog. 886; comp. Welcker, Die Aeschyl. Tril. p. 278. Two disagreements inside the dictionary: (1) here and in the article Athena (athena-2) Zeus devours Metis, in the article ZEUS he takes the child out of her body (zeus-30); (2) here the prophecy is first given as Metis's own and then, after Hesiod, as the advice of Uranus and Ge. The article also says that Plato (Sympos. p. 203, b.) speaks of Porus as a son of Metis, without naming a father."
+
+  # ------------------------------------------------------------- Mnemosyne
+  - id: mnemosyne-1
+    passage: "Mnemosyne"
+    volume: smith-2
+    pages: [1120]
+    topics: [consorts, children]
+    says: >-
+      Mnemosyne, a daughter of Uranus and one of the Titanides, became by Zeus
+      the mother of the Muses.
+    quotes:
+      - text: "a daughter of Uranus, and one of the Titanides, became by Zeus the mother of the Muses."
+        page: 1120
+    names: [Zeus, Mnemosyne, Uranus, Muses]
+    note: "Refs: Hom. Hymn. in Merc. 429; Hes. Theog. 54, 915; Diod. v. 67; Orph. Hymn. 76; Cic. De Nat. Deor. iii. 21. The article glosses her name as \"memory\". \"Mnemosyne\" is not in the passage index of smith-2; `passages.ts check` accepts the address because the article opens on this page."
+
+  # ----------------------------------------------------------------- Moira
+  - id: moira-1
+    passage: "Moira"
+    volume: smith-2
+    pages: [1124]
+    topics: [domains]
+    says: >-
+      The Homeric Moira is not an inflexible fate to which the gods themselves
+      must bow. On the contrary Zeus, as the father of gods and men, weighs
+      out their fate to them, and if he chooses he has the power of saving
+      even those who are already on the point of being seized by their fate.
+    quotes:
+      - text: "The Homeric Moira is not, as some have thought, an inflexible fate, to which the gods themselves must bow ; but, on the contrary, Zeus, as the father of gods and men, weighs out their fate to them"
+        page: 1124
+      - text: "and if he chooses, he has the power of saving even those who are already on the point of being seized by their fate"
+        page: 1124
+    names: [Zeus, Moira]
+    note: "Refs: Il. viii. 69, xxii. 209; comp. xix. 108; Il. xvi. 434, 441, 443. \"Not, as some have thought\" is the writer arguing against other scholars; the statement about Zeus is given as Homer's."
+
+  - id: moira-2
+    passage: "Moira"
+    volume: smith-2
+    pages: [1124]
+    topics: [children, names, worship]
+    says: >-
+      The Moirae are in a state of dependence upon their father and agree with
+      his counsels. Hence he has a by-name that means the guide or leader of
+      the Moirae, and hence they were represented along with their father in
+      temples and works of art, as at Megara, in the temple of Despoena in
+      Arcadia and at Delphi. They are further described as engraving on
+      indestructible tables the decrees of their father Zeus.
+    quotes:
+      - text: "the Moirae must be considered as in a state of dependence upon their father, and as agreeing with his counsels."
+        page: 1124
+      - text: "the guide or leader of the Moirae"
+        page: 1124
+      - text: "hence also they were represented along with their father in temples and works of art, as at Megara"
+        page: 1124
+      - text: "They are further described as engraving on indestructible tables the decrees of their father Zeus."
+        page: 1124
+    names: [Zeus, Moirae]
+    note: "The by-name is printed in Greek and is damaged in the stored text (\"Moipayerrjs\", that is Moiragetes; not read from the image). Refs: for the by-name Paus. v. 15. § 4; for Megara Paus. i. 40. § 3; for Arcadia viii. 37. § 1; for Delphi x. 24. § 4, comp. viii. 42. § 2; for the tables Claudian, xv. 202, comp. Ov. Met. xv. 808, &c. The paragraph is muddled as stored: it opens by saying that Hesiod (Theog. 217, &c., 904; comp. Apollod. i. 3. § 1) calls the Moirae, with the Keres, daughters of Night, names the three (Clotho, Lachesis, Atropos), and then speaks of \"this genealogy\" and \"their father\", who is named as Zeus only at the end. The mother is not named here; the article ZEUS and the article Themis give Themis (zeus-31, themis-1). The article uses the form \"Moirae\", the article ZEUS \"Moerae\"."
+
+  - id: moira-3
+    passage: "Moira"
+    volume: smith-2
+    pages: [1124]
+    topics: [children, variant]
+    says: >-
+      Later writers differ from Hesiod in their genealogy of the Moirae: they
+      are called children of Erebus and Night, of Cronos and Night, of Ge and
+      Oceanus, or of Ananke or Necessity.
+    quotes:
+      - text: "Later writers differ in their genealogy of the Moirae from that of Hesiod ; thus they are called children of Erebus and Night"
+        page: 1124
+      - text: "of Cronos and Night"
+        page: 1124
+      - text: "of Ge and Oceanus"
+        page: 1124
+      - text: "or lastly of Ananke or Necessity."
+        page: 1124
+    names: [Moirae, Erebus, Night, Cronos, Ge, Oceanus, Ananke]
+    note: "Variant on the parents of the Moirae: these four genealogies against Zeus as their father (moira-2). Refs: Cic. De Nat. Deor. iii. 17; Tzetz. ad Lyc. 406; Athenag. 15, Lycoph. 144; Plat. De Re Publ. (the title is damaged in the stored text) p. 617, d."
+
+  - id: moira-4
+    passage: "Moira"
+    volume: smith-2
+    pages: [1124]
+    topics: [domains, variant]
+    says: >-
+      The Moirae were conceived differently at different times and by
+      different authors. Where they appear as divinities of fate in the strict
+      sense they are independent and direct fate, and Zeus, as well as the
+      other gods and men, must submit to them.
+    quotes:
+      - text: "In the former character they are independent, at the helm of necessity, direct fate"
+        page: 1124
+      - text: "and Zeus, as well as the other gods and men, must submit to them."
+        page: 1124
+    names: [Zeus, Moirae]
+    note: "Disagrees with moira-1 and with the article ZEUS (zeus-12: \"fate itself was subordinate to him\"): here Zeus must submit to the Moirae. Refs: Aeschyl. Prom. 511, 515; Herod. i. 91; Lactant. Institut. i. 11, 13 (\"i. II, 13\" in the stored text); Stob. Eclog. i. pp. 162, 170."
+
+  # ----------------------------------------------------------------- Musae
+  - id: musae-1
+    passage: "Musae"
+    volume: smith-2
+    pages: [1139]
+    topics: [children, consorts, variant]
+    says: >-
+      The genealogy of the Muses is not the same in all writers. The most
+      common notion was that they were the daughters of Zeus and Mnemosyne,
+      born in Pieria at the foot of Mount Olympus. Some call them daughters of
+      Uranus and Gaea, others of Pierus and a Pimpleian nymph, or of Apollo,
+      or of Zeus and Plusia, or of Zeus and Moneta, or of Zeus and Minerva, or
+      of Aether and Gaea.
+    quotes:
+      - text: "The most common notion was, that they were the daughters of Zeus and Mnemosyne, and born in Pieria, at the foot of Mount Olympus"
+        page: 1139
+      - text: "or of Zeus and Plusia, or of Zeus and Moneta, probably a mere translation of Mnemosyne or Mneme"
+        page: 1139
+      - text: "or of Zeus and Minerva"
+        page: 1139
+    names: [Zeus, Mnemosyne, Muses, Uranus, Gaea, Pierus, Apollo, Plusia, Moneta, Minerva, Aether]
+    note: "Variant on the parents of the Muses. Refs for Zeus and Mnemosyne: Hes. Theog. 52, &c., 915; Hom. Il. ii. 491, Od. i. 10 (the line number is damaged in the stored text: \"i- JO\"); Apollod. i. 3. § 1. For Uranus and Gaea: Schol. ad Pind. Nem. iii. 16; Paus. ix. 29. § 2; Diod. iv. 7; Arnob. adv. Gent. iii. 37. For Zeus and Minerva: Isid. Orig. iii. 14. For Aether and Gaea: Hygin. Fab. Praef. \"Moneta\" and \"Minerva\" are Latin names, printed as such; that Moneta is \"probably a mere translation of Mnemosyne\" is the writer's remark."
+
+  - id: musae-2
+    passage: "Musae"
+    volume: smith-2
+    pages: [1139]
+    topics: [children]
+    says: >-
+      As daughters of Zeus and Plusia four Muses are mentioned: Thelxinoe,
+      Aoede, Arche and Melete.
+    quotes:
+      - text: "As daughters of Zeus and Plusia we find mention of four Muses, viz. Thelxinoe (the heart delighting), Aoede (song), Arche (beginning), and Melete."
+        page: 1139
+    names: [Zeus, Plusia, Muses, Thelxinoe, Aoede, Arche, Melete]
+    note: "Refs: Cic., Arnob., Tzetz. (as cited before in the article); Serv. ad Aen. i. 12. The article gives other numbers and names of the Muses with other parents."
+
+  # ------------------------------------------------------------ Persephone
+  - id: persephone-1
+    passage: "Persephone"
+    volume: smith-3
+    pages: [216]
+    topics: [children]
+    says: >-
+      Persephone, in Latin Proserpina, is the daughter of Zeus and Demeter.
+    quotes:
+      - text: "the daughter of Zeus and Demeter."
+        page: 216
+    names: [Zeus, Demeter, Persephone, Proserpina]
+    note: "Refs: Hom. Il. xiv. 326, Od. xi. 216; Hes. Theog. 912, &c.; Apollod. i. 5. § 1."
+
+  - id: persephone-2
+    passage: "Persephone"
+    volume: smith-3
+    pages: [216]
+    topics: [children, consorts, variant]
+    says: >-
+      As the infernal goddess of death Persephone is also called a daughter of
+      Zeus and Styx. In Arcadia she was worshipped under the name of Despoena
+      and was called a daughter of Poseidon Hippius and Demeter.
+    quotes:
+      - text: "Being the infernal goddess of death, she is also called a daughter of Zeus and Styx"
+        page: 216
+      - text: "was called a daughter of"
+        page: 216
+    names: [Zeus, Styx, Persephone, Despoena, Poseidon, Demeter]
+    note: "Variant on the parents of Persephone: Zeus and Styx (Apollod. i. 3. § 1), or in Arcadia Poseidon Hippius and Demeter (Paus. viii. 37. §§ 3, 6, 25. § 5), against Zeus and Demeter (persephone-1). The stored text reads \"Poseidon, Hippius, and Demeter\", with a comma after Poseidon; not compared with the image."
+
+  - id: persephone-3
+    passage: "Persephone"
+    volume: smith-3
+    pages: [216]
+    topics: [myth]
+    story: abduction-of-persephone
+    says: >-
+      Homer does not mention the carrying off of Persephone by Pluto against
+      her will; it is first mentioned by Hesiod. Zeus, it is said, advised
+      Pluto, who was in love with Persephone, to carry her off, as her mother
+      Demeter was not likely to let her daughter go down to Hades.
+    quotes:
+      - text: "advised Pluto, who was in love with the beautiful Persephone, to carry her off, as her mother, Demeter, was not likely to allow her daughter to go down to Hades."
+        page: 216
+      - text: "The story of her being carried off by Pluto, against her will, is not mentioned by Homer"
+        page: 216
+    names: [Zeus, Pluto, Persephone, Demeter, Hades]
+    note: "Refs: Hesiod, Theog. 914; comp. Hygin. Fab. 146. Here Zeus advises Pluto; in the article Demeter he has promised her to Pluto and makes flowers grow to tempt her (demeter-3)."
+
+  - id: persephone-4
+    passage: "Persephone"
+    volume: smith-3
+    pages: [216]
+    topics: [myth]
+    story: abduction-of-persephone
+    says: >-
+      Demeter's anger at the abduction obliged Zeus to request Pluto to send
+      Persephone back. Pluto complied but first gave her a kernel of a
+      pomegranate to eat, by which she became doomed to the lower world. It
+      was agreed that she should spend one third of every year (later writers
+      say one half) in Hades with Pluto and the remaining two thirds with the
+      gods above.
+    quotes:
+      - text: "Her anger at the abduction obliged Zeus to request Pluto to send Persephone"
+        page: 216
+      - text: "an agreement was made that Persephone should spend one third"
+        page: 216
+      - text: "of every year in Hades with Pluto, and the remaining two thirds with the gods above."
+        page: 216
+    names: [Zeus, Pluto, Persephone, Cora, Demeter, Hades]
+    note: "Refs: Apollod. i. 5. § 1, &c.; Ov. Met. v. 565; comp. the article Demeter. The words in brackets are damaged in the stored text (\"later writers say owe ha/f\"); \"one half\" was not compared with the image. The sentence runs from the left column into the right one. The article Demeter says \"only a part of the year (i. e. the winter)\" (demeter-7)."
+
+  - id: persephone-5
+    passage: "Persephone"
+    volume: smith-3
+    pages: [216]
+    topics: [consorts, children]
+    says: >-
+      The mystic Persephone, as the article calls the goddess of the mystical
+      theories of the Orphics, is said to have become by Zeus the mother of
+      Dionysus, Iacchus, Zagreus or Sabazius.
+    quotes:
+      - text: "This mystic Persephone is further said to have become by Zeus the mother of Dionysus, lacchus, Zagreus or Sabazius."
+        page: 216
+    names: [Zeus, Persephone, Dionysus, Iacchus, Zagreus, Sabazius]
+    note: "Refs: Hesych. s. v. Zagreus; Schol. ad Eurip. Or. 952; Aristoph. Ran. 326; Diod. iv. 4; Arrian, Exped. Al. (the book number is damaged in the stored text) 16; Lydus De Mens. p. 198; Cic. de Nat. Deor. iii. 23. \"This mystic Persephone\" is the Cora of \"the mystical theories of the Orphics, and what are called the Platonists\", of whom the sentences before speak (Orph. Hymn. 29. 16). The stored text reads \"lacchus\" for \"Iacchus\". Whether the four names are four children or names of one is not said."
+
+  - id: persephone-6
+    passage: "Persephone"
+    volume: smith-3
+    pages: [216]
+    topics: [worship, other]
+    says: >-
+      The worship of Persephone is mentioned at Thebes, which Zeus is said to
+      have given to her as an acknowledgment for a favour she had bestowed on
+      him.
+    quotes:
+      - text: "Her worship further is mentioned at Thebes, which Zeus is said to have given to her as an acknowledgment for a favour she had bestowed on him"
+        page: 216
+    names: [Zeus, Persephone]
+    note: "Ref: Schol. ad Eurip. Phoen. 687. The article does not say what the favour was."
+
+  # ------------------------------------------------------------------ Rhea
+  - id: rhea-1
+    passage: "Rhea"
+    volume: smith-3
+    pages: [660]
+    topics: [parents, siblings]
+    says: >-
+      Rhea, according to the Hesiodic Theogony a daughter of Uranus and Ge,
+      became by Cronos the mother of Hestia, Demeter, Hera, Aides, Poseidon
+      and Zeus.
+    quotes:
+      - text: "She became by Cronos the mother of Hestia, Demeter, Hera, Aides, Poseidon, and Zeus."
+        page: 660
+      - text: "was a daughter of Uranus and Ge"
+        page: 660
+    names: [Zeus, Rhea, Cronos, Uranus, Ge, Hestia, Demeter, Hera, Aides, Poseidon]
+    note: "Refs: Theogony 133; comp. Apollod. i. 1. § 3."
+
+  - id: rhea-2
+    passage: "Rhea"
+    volume: smith-3
+    pages: [660]
+    topics: [birth, myth]
+    story: birth-of-zeus
+    says: >-
+      Cronos is said to have devoured all his children by Rhea. When she was
+      on the point of giving birth to Zeus she went, by the advice of her
+      parents, to Lyctus in Crete. When Zeus was born she gave Cronos a stone
+      wrapped up like an infant, and the god swallowed it as he had swallowed
+      his other children.
+    quotes:
+      - text: "Cronos is said to have devoured all his children by Rhea, but when she was on the point of giving birth to Zeus, she, by the advice of her parents, went to Lyctus in Crete."
+        page: 660
+      - text: "When Zeus was born she gave to Cronos a stone wrapped up like an infant, and the god swallowed it as he had swallowed his other children."
+        page: 660
+    names: [Zeus, Rhea, Cronos]
+    note: "Refs: Hes. Theog. 446, &c.; Apollod. i. 1. § 5, &c.; Diod. v. 70. This article prints \"Lyctus\", the article ZEUS \"Lyctos\"."
+
+  - id: rhea-3
+    passage: "Rhea"
+    volume: smith-3
+    pages: [661]
+    topics: [birth]
+    says: >-
+      The common tradition was that Zeus was born in Crete, either on Mount
+      Dicte or on Mount Ida.
+    quotes:
+      - text: "The common tradition, further, was that Zeus was born in Crete, either on Mount Dicte or Mount Ida."
+        page: 661
+    names: [Zeus]
+    note: "No reference is printed with this sentence."
+
+  - id: rhea-4
+    passage: "Rhea"
+    volume: smith-3
+    pages: [661]
+    topics: [worship, birth]
+    says: >-
+      At Delphi there was a stone of no great size, which was anointed with
+      oil every day and on solemn occasions wrapped in white wool. It was
+      believed to be the stone that Cronos swallowed when he thought he was
+      devouring Zeus.
+    quotes:
+      - text: "At Delphi there was a stone of not very large dimensions, which was every day anointed with oil, and on solemn occasions was wrapped up in white wool"
+        page: 661
+      - text: "this stone was believed to have been the one which Cronos swallowed when he thought he was devouring Zeus"
+        page: 661
+    names: [Zeus, Cronos]
+    note: "Ref: Paus. x. 24. § 5. The article ZEUS says that Zeus himself set the stone up at Delphi (zeus-24)."
+
+  - id: rhea-5
+    passage: "Rhea"
+    volume: smith-3
+    pages: [661]
+    topics: [birth, variant]
+    says: >-
+      Local traditions that Rhea gave birth to Zeus in this or that place of
+      Greece itself occur in various places. Some stated that he was born at
+      Thebes; another legend stated that Rhea gave birth at Chaeroneia in
+      Boeotia; the Arcadians related that Zeus was born in their country, on
+      Mount Lycaon. Similar traces are found in Messenia, Laconia, Mysia and
+      at Cyzicus.
+    quotes:
+      - text: "Such local traditions implying that Rhea gave birth to Zeus in this or that place of Greece itself occur in various other localities."
+        page: 661
+      - text: "Some expressly stated that he was bom at Thebes"
+        page: 661
+      - text: "legend stated that Rhea gave birth at Chaeroneia in Boeotia"
+        page: 661
+      - text: "The Arcadians also related that Zeus was born in their country, on Mount Lycaon, the principal seat of Arcadian religion"
+        page: 661
+    names: [Zeus, Rhea]
+    note: "Variant on the birthplace: these places against Crete (rhea-3). Refs: for Thebes Tzetz. ad Lyc. 1194 (damaged in the stored text: \"1 i 94\"); for Chaeroneia Paus. ix. 41. § 3; for Arcadia Paus. viii. 36. § 2, 41. § 2, comp. Callim. Hymn. in Jov. 10, 16, &c.; for Messenia Paus. iv. 33. § 2; Laconia iii. 22. § 4; Mysia Strab. xiii. p. 589; Cyzicus i. p. 45, xii. p. 575. The article ZEUS names Chaeroneia nowhere and adds Aegion and Olenos (zeus-23); it prints \"Mount Lycaeon\" where this article prints \"Mount Lycaon\". The stored text reads \"bom\" for \"born\"."
+
+  - id: rhea-6
+    passage: "Rhea"
+    volume: smith-3
+    pages: [661]
+    topics: [worship]
+    says: >-
+      In a temple of Zeus at Plataeae, Rhea was represented in the act of
+      handing the stone covered in cloth to Cronos.
+    quotes:
+      - text: "in a temple of Zeus at Plataeae Rhea was represented in the act of handing the stone covered in cloth to Cronos"
+        page: 661
+    names: [Zeus, Rhea, Cronos]
+    note: "Ref: Paus. ix. 2. § 5. The article also names a temple of Rhea at Athens \"in the peribolos of the Olympieium\" (Paus. i. 18. § 7)."
+
+  - id: rhea-7
+    passage: "Rhea"
+    volume: smith-3
+    pages: [661]
+    topics: [birth]
+    says: >-
+      In all European countries Rhea was conceived to be accompanied by the
+      Curetes, who are inseparably connected with the birth and bringing up of
+      Zeus in Crete.
+    quotes:
+      - text: "Rhea was conceived to be accompanied by the Curetes, who are inseparably connected with the birth and bringing up of Zeus in Crete"
+        page: 661
+    names: [Zeus, Rhea, Curetes]
+    note: "No reference is printed with this sentence. The article Curetes is not in the passage index and was not read."
+
+  # ---------------------------------------------------------------- Themis
+  - id: themis-1
+    passage: "Themis"
+    volume: smith-3
+    pages: [1035]
+    topics: [consorts, children]
+    says: >-
+      Themis, a daughter of Uranus (others say of Helios) and Ge, was married
+      to Zeus, by whom she became the mother of the Horae, Eunomia, Dice
+      (Astraea) and Eirene, and of the Moerae.
+    quotes:
+      - text: "was married to Zeus, by whom she became the mother of the Horae, Eunomia, Dice"
+        page: 1035
+      - text: "and the Moerae."
+        page: 1035
+    names: [Zeus, Themis, Uranus, Helios, Ge, Horae, Eunomia, Dice, Astraea, Eirene, Moerae]
+    note: "Refs: Hes. Theog. 135, 901, &c.; Apollod. i. 3. § 1; for Helios Tzetz. ad Lycoph. 129. The stored text reads \"Kirene\" for \"Eirene\" (the article Horae prints \"Eirene\", horae-2). This is the first of two persons under the headword (\"1.\"); the headword is followed on the page by other articles that open with the same letters (Themison)."
+
+  - id: themis-2
+    passage: "Themis"
+    volume: smith-3
+    pages: [1035]
+    topics: [other]
+    says: >-
+      In the Homeric poems Themis is described as convening, by the command of
+      Zeus, the assembly of the gods.
+    quotes:
+      - text: "and as convening, by the command of Zeus, the assembly of the gods."
+        page: 1035
+    names: [Zeus, Themis]
+    note: "Ref: Il. xx. 4."
+
+  - id: themis-3
+    passage: "Themis"
+    volume: smith-3
+    pages: [1035]
+    topics: [worship, names]
+    says: >-
+      At Thebes Themis had a sanctuary in common with the Moerae and Zeus
+      Agoraeus.
+    quotes:
+      - text: "at Thebes she had a sanctuary in common with the Moerae and Zeus Agoraeus"
+        page: 1035
+    names: [Zeus, "Zeus Agoraeus", Themis, Moerae]
+    note: "Ref: Paus. ix. 25. § 4. \"Agoraeus\" is the by-name that the article ZEUS prints in Greek for Zeus as the protector of the assembly of the people (zeus-08)."
+
+  - id: themis-4
+    passage: "Themis"
+    volume: smith-3
+    pages: [1035]
+    topics: [children]
+    says: >-
+      Nymphs believed to be daughters of Zeus and Themis lived in a cave on
+      the river Eridanus, and the Hesperides also are called daughters of Zeus
+      and Themis.
+    quotes:
+      - text: "Nymphs believed to be daughters of Zeus and Themis lived in a cave on the river Eridanus"
+        page: 1035
+      - text: "also are called daughters of Zeus and Themis."
+        page: 1035
+    names: [Zeus, Themis, Hesperides]
+    note: "Refs: for the nymphs Apollod. ii. 5. § 11; Schol. ad Apollon. Rhod. iv. 1396; Hesych. s. v. (a Greek word, damaged in the stored text); for the Hesperides Schol. ad Eurip. Hippol. 737. The stored text reads \"Hesp^rides\". The second sentence runs from the left column into the right one."
+
+  # ------------------------------------------------------------------ Zeus
+  - id: zeus-01
+    passage: "Zeus"
+    volume: smith-3
+    pages: [1334]
+    topics: [parents, siblings, consorts]
+    says: >-
+      Zeus, the greatest of the Olympian gods and the father of gods and men,
+      was a son of Cronos and Rhea, a brother of Poseidon, Hades (Pluto),
+      Hestia, Demeter and Hera, and at the same time married to his sister
+      Hera.
+    quotes:
+      - text: "the greatest of the Olympian gods, and the father of gods and men, was a son of Cronos and Rhea, a brother of Poseidon, Hades (Pluto), Hestia, Demeter, Hera, and at the same time married to his sister Hera."
+        page: 1334
+    names: [Zeus, Cronos, Rhea, Poseidon, Hades, Pluto, Hestia, Demeter, Hera]
+    note: "The opening of the article. The references follow the next sentence (zeus-02). The Greek form after the headword is Ζεύς (page image)."
+
+  - id: zeus-02
+    passage: "Zeus"
+    volume: smith-3
+    pages: [1334]
+    topics: [domains, myth]
+    story: division-of-the-world
+    says: >-
+      When Zeus and his brothers divided the government of the world among
+      themselves by lot, Poseidon obtained the sea, Hades the lower world and
+      Zeus the heavens and the upper regions; the earth became common to all.
+    quotes:
+      - text: "When Zeus and his brothers distributed among themselves the government of the world by lot, Poseidon obtained the sea. Hades the lower world, and Zeus the heavens and the upper regions, but the earth became common to all"
+        page: 1334
+    names: [Zeus, Poseidon, Hades]
+    note: "Refs as printed: Hom. Il. xv. 187, &c., i. 528, ii. 111; Virg. Aen. iv. 372. The stored text has a full stop after \"the sea\"; the page prints a comma."
+
+  - id: zeus-03
+    passage: "Zeus"
+    volume: smith-3
+    pages: [1334]
+    topics: [parents, variant]
+    says: >-
+      Later mythologers count three Zeus in their genealogies, two Arcadian
+      ones and one Cretan: the first is said to be a son of Aether, the second
+      of Coelus and the third of Saturnus.
+    quotes:
+      - text: "Later mythologers enumerate three Zeus in their genealogies two Arcadian ones and one Cretan"
+        page: 1334
+      - text: "said to be a son of Aether, the second of Coelus, and the third of Saturnus"
+        page: 1334
+    names: [Zeus, Aether, Coelus, Saturnus]
+    note: "Variant on the father: three gods of the name, sons of Aether, of Coelus and of Saturnus, against the one son of Cronos and Rhea (zeus-01). Ref as printed: Cic. de Nat. Deor. iii. 21. \"Coelus\" and \"Saturnus\" are Latin names, printed as such (the reference is to a Latin author); the article does not say here which Greek gods are meant."
+
+  - id: zeus-04
+    passage: "Zeus"
+    volume: smith-3
+    pages: [1334]
+    topics: [domains, names]
+    says: >-
+      Some writers use the name of the king of heaven, who sends dew, rain,
+      snow, thunder and lightning, for heaven itself in its physical sense.
+    quotes:
+      - text: "some writers use the name of the king of heaven who sends dew, rain, snow, thunder, and lightning for heaven itself in its physical sense."
+        page: 1334
+    names: []
+    note: "Refs as printed: Horat. Carm. i. 1. 25; Virg. Georg. ii. 419 (both Latin poets). The sentence opens \"This accounts for the fact that\", linking it to the three Zeus of zeus-03: the link is the writer's."
+
+  - id: zeus-05
+    passage: "Zeus"
+    volume: smith-3
+    pages: [1334]
+    topics: [other]
+    says: >-
+      According to the Homeric account Zeus, like the other Olympian gods,
+      dwelt on Mount Olympus in Thessaly, which was believed to reach with its
+      summit into heaven itself.
+    quotes:
+      - text: "According to the Homeric account Zeus, like the other Olympian gods, dwelt on Mount Olympus in Thessaly, which was believed to penetrate with its lofty summit into heaven itself"
+        page: 1334
+    names: [Zeus]
+    note: "His dwelling. Refs as printed: Il. i. 221, &c., 354, 609, xxi. 438."
+
+  - id: zeus-06
+    passage: "Zeus"
+    volume: smith-3
+    pages: [1334]
+    topics: [names, domains]
+    says: >-
+      In Homer he is called the father of gods and men, the most high and
+      powerful among the immortals, whom all others obey.
+    quotes:
+      - text: "He is called the father of gods and men"
+        page: 1334
+      - text: "the most high and powerful among the immortals, whom all others obey"
+        page: 1334
+    names: []
+    note: "Refs as printed: for \"father of gods and men\" Il. i. 514, v. 33; comp. Aeschyl. Sept. 512; for the rest Il. xix. 258, viii. 10, &c."
+
+  - id: zeus-07
+    passage: "Zeus"
+    volume: smith-3
+    pages: [1334]
+    topics: [domains]
+    says: >-
+      He is the highest ruler, who manages everything with his counsel, and
+      the founder of kingly power, of law and of order; hence Dice, Themis and
+      Nemesis are his assistants.
+    quotes:
+      - text: "He is the highest ruler, who with his counsel manages every thing"
+        page: 1334
+      - text: "founder of kingly power, of law and of order, whence Dice, Themis and Nemesis are his assistants"
+        page: 1334
+    names: [Dice, Themis, Nemesis]
+    note: "Refs as printed: Il. i. 175, viii. 22; then i. 238, ii. 205, ix. 99, xvi. 387; comp. Hes. Op. et D. 36; Callim. Hymn. in Jov. 79."
+
+  - id: zeus-08
+    passage: "Zeus"
+    volume: smith-3
+    pages: [1334]
+    topics: [domains, names]
+    says: >-
+      As the founder of law and order he protects the assembly of the people
+      and the meetings of the council, and as he presides over the whole state
+      so also over every house and family. For each of the three the article
+      prints a Greek by-name.
+    quotes:
+      - text: "For the same reason he protects the assembly of the people"
+        page: 1334
+      - text: "the meetings of the council"
+        page: 1334
+      - text: "and as he presides over the whole state, so also over every house and family"
+        page: 1334
+    names: []
+    note: "The three by-names are printed in Greek and are noise in the stored text. On the page image they read: ἀγοραῖος (the assembly of the people), βουλαῖος (the council), ἑρκεῖος (house and family). The article does not translate them. Refs as printed, after the third: Od. xxii. 335; comp. Ov. Ib. 285. The article Themis prints the first in Latin letters, \"Zeus Agoraeus\" (themis-3)."
+
+  - id: zeus-09
+    passage: "Zeus"
+    volume: smith-3
+    pages: [1334]
+    topics: [domains, names]
+    says: >-
+      He also watched over the sanctity of the oath and the law of
+      hospitality, and protected suppliants. For each of the three the article
+      prints a Greek by-name.
+    quotes:
+      - text: "He also watched over the sanctity of the oath"
+        page: 1334
+      - text: "the law of hospitality"
+        page: 1334
+      - text: "and protected suppliants"
+        page: 1334
+    names: []
+    note: "The by-names, read from the page image (noise in the stored text): ὅρκιος (the oath), ξένιος (hospitality), ἱκέσιος (suppliants). Refs as printed, after the third: Od. ix. 270; comp. Paus. v. 24. § 2."
+
+  - id: zeus-10
+    passage: "Zeus"
+    volume: smith-3
+    pages: [1334]
+    topics: [domains, names]
+    says: >-
+      He avenged those who were wronged and punished those who had committed a
+      crime, for he watched the doings and sufferings of all men. The article
+      prints a Greek by-name for this.
+    quotes:
+      - text: "He avenged those who were wronged, and punished those who had committed a crime, for he watched the doings and sufferings of all men"
+        page: 1334
+    names: []
+    note: "The by-name, read from the page image (noise in the stored text): ἐπόψιος. Refs as printed: Od. xiii. 213; comp. Apollon. Rhod. i. 1123."
+
+  - id: zeus-11
+    passage: "Zeus"
+    volume: smith-3
+    pages: [1334]
+    topics: [domains, names]
+    says: >-
+      He was the original source of all prophetic power; all prophetic signs
+      and sounds proceeded from him. The article prints a Greek by-name for
+      this.
+    quotes:
+      - text: "He was further the original source of"
+        page: 1334
+      - text: "all prophetic power, from whom all prophetic signs and sounds proceeded"
+        page: 1334
+    names: []
+    note: "The sentence runs from the left column into the right one. The by-name, read from the page image (noise in the stored text): πανομφαῖος. Refs as printed: Il. viii. 250; comp. Aeschyl. Eum. 19; Callim. Hymn. in Jov. 69. See also apollo-5."
+
+  - id: zeus-12
+    passage: "Zeus"
+    volume: smith-3
+    pages: [1334]
+    topics: [domains]
+    says: >-
+      Everything good as well as bad comes from Zeus; by his own choice he
+      assigns their good or evil lot to mortals, and fate itself was
+      subordinate to him.
+    quotes:
+      - text: "Every thing good as well as bad comes from Zeus, and according to his own choice he assigns their good or evil lot to mortals"
+        page: 1334
+      - text: "and fate itself was subordinate to him."
+        page: 1334
+    names: [Zeus]
+    note: "Refs as printed: Od. iv. 237, vi. 188, ix. 552, Il. x. 71, xvii. 632, &c. The article Moira says the same of Homer (moira-1) and the opposite of other writers (moira-4)."
+
+  - id: zeus-13
+    passage: "Zeus"
+    volume: smith-3
+    pages: [1334]
+    topics: [symbols, domains, names]
+    says: >-
+      He is armed with thunder and lightning, and the shaking of his aegis
+      produces storm and tempest. A number of his epithets in the Homeric
+      poems describe him as the thunderer, the gatherer of clouds and the
+      like.
+    quotes:
+      - text: "He is armed with thunder and lightning, and the shaking of his aegis produces storm and tempest"
+        page: 1334
+      - text: "a number of epithets of Zeus in the Homeric poems describe him as the thunderer, the gatherer of clouds, and the like."
+        page: 1334
+    names: [Zeus]
+    note: "Ref as printed: Il. xvii. 593. The Greek epithets themselves are not printed here, only their meaning."
+
+  - id: zeus-14
+    passage: "Zeus"
+    volume: smith-3
+    pages: [1334]
+    topics: [consorts, children]
+    says: >-
+      In the Homeric account he was married to Hera, by whom he had two sons,
+      Ares and Hephaestus, and one daughter, Hebe.
+    quotes:
+      - text: "He was married to Hera, by whom he had two sons. Ares and Hephaestus, and one daughter, Hebe"
+        page: 1334
+    names: [Hera, Ares, Hephaestus, Hebe]
+    note: "Refs as printed: Il. i. 585, v. 896, Od. xi. 604. The sentence stands in the paragraph that opens \"According to the Homeric account\". The stored text has a full stop after \"two sons\"; the page prints a comma. Compare zeus-31 and zeus-32 for the children by Hera after Hesiod."
+
+  - id: zeus-15
+    passage: "Zeus"
+    volume: smith-3
+    pages: [1334]
+    topics: [consorts]
+    says: >-
+      Hera sometimes acts as an independent divinity; she is ambitious and
+      rebels against her lord, but she is inferior to him and is punished for
+      her opposition. His amours with other goddesses or mortal women are not
+      concealed from her, though they generally rouse her jealousy and
+      revenge.
+    quotes:
+      - text: "Hera sometimes acts as an independent divinity, she is ambitious and rebels against her lord, but she is nevertheless inferior to him, and is punished for her opposition"
+        page: 1334
+      - text: "his amours with other goddesses or mortal women are not concealed from her, though they generally rouse her jealousy and revenge"
+        page: 1334
+    names: [Hera]
+    note: "Refs as printed: Il. xv. 17, &c., xix. 95, &c.; Il. xiv. 317. The article names none of the goddesses or mortal women here."
+
+  - id: zeus-16
+    passage: "Zeus"
+    volume: smith-3
+    pages: [1334]
+    topics: [myth]
+    story: trojan-war
+    says: >-
+      During the Trojan war Zeus, at the request of Thetis, favoured the
+      Trojans until Agamemnon made good the wrong he had done to Achilles.
+    quotes:
+      - text: "During the Trojan war, Zeus, at the request of Thetis, favoured the Trojans, until Agamemnon made good the wrong he had done to Achilles."
+        page: 1334
+    names: [Zeus, Thetis, Agamemnon, Achilles]
+    note: "No reference is printed with this sentence."
+
+  - id: zeus-17
+    passage: "Zeus"
+    volume: smith-3
+    pages: [1334]
+    topics: [other]
+    says: >-
+      The writer's view of the god's original nature: Zeus was "no doubt"
+      originally a god of a portion of nature; in the Homeric poems this
+      primitive character of a personification of certain powers of nature is
+      already partly effaced, and the god appears as a political and national
+      divinity, the king and father of men, the founder and protector of all
+      institutions hallowed by law, custom or religion.
+    quotes:
+      - text: "Zeus, no doubt, was originally a god of a portion of nature"
+        page: 1334
+      - text: "the god appears as a political and national divinity, as the king and father of men, as the founder and protector of all institutions hallowed by law, custom, or religion."
+        page: 1334
+    names: [Zeus]
+    note: "An interpretation of the writer (L. S.) and of the scholarship of his time, not a statement of an ancient author; no reference is printed. Not to be used as a fact about the god. The facts given inside the same sentence are in zeus-18."
+
+  - id: zeus-18
+    passage: "Zeus"
+    volume: smith-3
+    pages: [1334]
+    topics: [symbols, domains]
+    says: >-
+      The oak with its eatable fruit and the fertile doves were sacred to him
+      at Dodona and in Arcadia; rain, storms and the seasons were regarded as
+      his work; and there are Cretan stories of milk, honey and cornucopia.
+    quotes:
+      - text: "whence the oak with its eatable fruit and the fertile doves were sacred to him at Dodona and in Arcadia"
+        page: 1334
+      - text: "hence also rain, storms, and the seasons were regarded as his work, and hence the Cretan stories of milk, honey, and cornucopia"
+        page: 1334
+    names: []
+    note: "These facts stand inside the sentence of zeus-17, where the writer derives them (\"whence\", \"hence\") from his view that Zeus was at first a god of nature: the derivation is opinion, the sacred oak and doves are given as fact. No reference is printed. For the oak see also zeus-42 and zeus-53; for the Cretan milk and honey zeus-43."
+
+  - id: zeus-19
+    passage: "Zeus"
+    volume: smith-3
+    pages: [1334]
+    topics: [parents, siblings]
+    says: >-
+      Hesiod also calls Zeus the son of Cronos and Rhea and the brother of
+      Hestia, Demeter, Hera, Hades and Poseidon.
+    quotes:
+      - text: "also calls Zeus the son of Cronos and Rhea"
+        page: 1334
+      - text: "and the brother of Hestia, Demeter, Hera, Hades, and Poseidon."
+        page: 1334
+    names: [Zeus, Cronos, Rhea, Hestia, Demeter, Hera, Hades, Poseidon]
+    note: "Ref as printed: Hesiod, Theog. 116, &c. An asterisk after \"Rhea\" points to the article's footnote (zeus-20)."
+
+  - id: zeus-20
+    passage: "Zeus"
+    volume: smith-3
+    pages: [1334]
+    topics: [parents, variant]
+    says: >-
+      As Rhea is sometimes identified with Ge, Zeus is also called a son of
+      Ge.
+    quotes:
+      - text: "As Rhea is sometimes identified with Ge, Zeus is also called a son of Ge."
+        page: 1334
+    names: [Zeus, Rhea, Ge]
+    note: "A footnote of the article itself, at the foot of the right column, marked with an asterisk at \"Rhea\" in zeus-19. Variant on the mother: Ge against Rhea, explained by the article as an identification of the two. Ref as printed: Aeschyl. Suppl. 901."
+
+  - id: zeus-21
+    passage: "Zeus"
+    volume: smith-3
+    pages: [1334]
+    topics: [birth, myth]
+    story: birth-of-zeus
+    says: >-
+      In Hesiod's account Cronos swallowed his children immediately after
+      their birth. When Rhea was near giving birth to Zeus she asked Uranus
+      and Ge how the child might be saved. Before the hour of birth they sent
+      her to Lyctos in Crete, asking her to bring up her child there.
+    quotes:
+      - text: "Cronos swallowed his children immediately after their birth, but when Rhea was near giving birth to Zeus, she applied to Uranus and Ge for advice as to how the child might be saved."
+        page: 1334
+      - text: "Before the hour of birth came, Uranus and Ge sent Rhea to Lyctos in Crete, requesting her to bring up her child there."
+        page: 1334
+    names: [Zeus, Cronos, Rhea, Uranus, Ge]
+    note: "Part of the account opened with \"Hesiod (Theog. 116, &c.)\"; the next reference (Apollod. i. 2. § 1; Hes. Theog. 617, &c.) closes the whole account at zeus-26."
+
+  - id: zeus-22
+    passage: "Zeus"
+    volume: smith-3
+    pages: [1334]
+    topics: [birth, myth]
+    story: birth-of-zeus
+    says: >-
+      Rhea concealed her infant in a cave of Mount Aegaeon and gave Cronos a
+      stone wrapped up in cloth, which he swallowed in the belief that it was
+      his son.
+    quotes:
+      - text: "Rhea accordingly concealed her infant in a cave of Mount Aegaeon, and gave to Cronos a stone wrapped up in cloth, which he swallowed in the belief that it was his son."
+        page: 1334
+    names: [Cronos, Rhea]
+    note: "Hesiod's account, continued. Compare the cave of mount Dicte in zeus-43."
+
+  - id: zeus-23
+    passage: "Zeus"
+    volume: smith-3
+    pages: [1334]
+    topics: [birth, variant]
+    says: >-
+      Other traditions state that Zeus was born and brought up on Mount Dicte
+      or Ida (also the Trojan Ida), at Ithome in Messenia, at Thebes in
+      Boeotia, at Aegion in Achaia or at Olenos in Aetolia. According to the
+      common account, however, he grew up in Crete.
+    quotes:
+      - text: "traditions state that Zeus was born and brought up on Mount Dicte or Ida (also the Trojan Ida), Ithome in Messenia, Thebes in Boeotia, Aegion in Achaia, or Olenos in Aetolia."
+        page: 1334
+      - text: "According to the common account, however, Zeus grew up in Crete."
+        page: 1334
+    names: [Zeus]
+    note: "Variant on the place of birth and upbringing: these places against Lyctos and Mount Aegaeon in Crete (zeus-21, zeus-22). No reference is printed with this sentence; the article Rhea gives references for some of the places (rhea-5). The stored text reads \"Othet traditions\"."
+
+  - id: zeus-24
+    passage: "Zeus"
+    volume: smith-3
+    pages: [1334]
+    topics: [myth, worship]
+    story: birth-of-zeus
+    says: >-
+      Meanwhile Cronos, by a cunning device of Ge or Metis, was made to bring
+      up the children he had swallowed, and first of all the stone, which Zeus
+      afterwards set up at Delphi.
+    quotes:
+      - text: "In the meantime Cronos by a cunning device of Ge or Metis was made to bring up the children he had swallowed, and first of all the stone, which was afterwards set up by Zeus at Delphi."
+        page: 1334
+    names: [Zeus, Cronos, Ge, Metis]
+    note: "\"Ge or Metis\": the article leaves both. The article Metis says that she gave Cronos a vomitive at the instigation of Zeus (metis-1). For the stone at Delphi see rhea-4."
+
+  - id: zeus-25
+    passage: "Zeus"
+    volume: smith-3
+    pages: [1334]
+    topics: [myth, symbols]
+    story: titanomachy
+    says: >-
+      The young god freed the Cyclopes from the bonds with which Cronos had
+      fettered them, and in their gratitude they provided him with thunder and
+      lightning.
+    quotes:
+      - text: "The young god now delivered the Cyclopes from the bonds with which they had been fettered by Cronos, and they in their gratitude provided him with thunder and lightning."
+        page: 1334
+    names: [Cronos, Cyclopes]
+    note: "The references close the account at zeus-26."
+
+  - id: zeus-26
+    passage: "Zeus"
+    volume: smith-3
+    pages: [1334]
+    topics: [myth]
+    story: titanomachy
+    says: >-
+      On the advice of Ge, Zeus also freed the hundred-armed Gigantes
+      Briareos, Cottus and Gyes, so that they might assist him in his fight
+      against the Titans.
+    quotes:
+      - text: "On the advice of Ge, Zeus also liberated the hundred-armed Gigantes, Briareos, Cottus, and Gyes, that they might assist him in his fight against"
+        page: 1334
+    names: [Zeus, Ge, Gigantes, Briareos, Cottus, Gyes, Titans]
+    note: "Refs as printed (they run on to scan page 1335): Apollod. i. 2. § 1; Hes. Theog. 617, &c. \"Gigantes\" is the article's word for the three hundred-armed ones here; on the next page it calls the guards of the Titans \"Hecatoncheires\" (zeus-27). The stored text reads \"tht Titans\"."
+
+  - id: zeus-27
+    passage: "Zeus"
+    volume: smith-3
+    pages: [1335]
+    topics: [myth]
+    story: titanomachy
+    says: >-
+      The Titans were conquered and shut up in Tartarus, where they were from
+      then on guarded by the Hecatoncheires.
+    quotes:
+      - text: "The Titans were conquered and shut up in Tartarus"
+        page: 1335
+      - text: "where they were henceforth guarded by the"
+        page: 1335
+    names: [Titans, Hecatoncheires]
+    note: "Ref as printed: Theog. 717. The article tells nothing of the fight itself. The stored text reads \"Heca-tonchc'ires\" for \"Hecatoncheires\" (page image)."
+
+  - id: zeus-28
+    passage: "Zeus"
+    volume: smith-3
+    pages: [1335]
+    topics: [myth]
+    story: typhoeus
+    says: >-
+      Thereupon Tartarus and Ge begot Typhoeus, who began a fearful struggle
+      with Zeus but was conquered.
+    quotes:
+      - text: "Thereupon Tartanis and Ge begot Typhoeus, who began a fearful struggle with Zeus, but was conquered."
+        page: 1335
+    names: [Zeus, Tartarus, Ge, Typhoeus]
+    note: "Ref as printed: Theog. 820, &c. The stored text reads \"Tartanis\"; the page prints \"Tartarus\". The article Ares prints \"Typhon\" and adds the flight of the gods to Egypt (ares-4)."
+
+  - id: zeus-29
+    passage: "Zeus"
+    volume: smith-3
+    pages: [1335]
+    topics: [domains, consorts]
+    says: >-
+      Zeus now obtained the dominion of the world, and chose Metis for his
+      wife.
+    quotes:
+      - text: "Zeus now obtained the dominion of the world, and chose Metis for his wife."
+        page: 1335
+    names: [Zeus, Metis]
+    note: "Ref as printed: Theog. 881, &c."
+
+  - id: zeus-30
+    passage: "Zeus"
+    volume: smith-3
+    pages: [1335]
+    topics: [myth, children, variant]
+    story: birth-of-athena
+    says: >-
+      When Metis was pregnant with Athena, Zeus took the child out of her body
+      and concealed it in his own, on the advice of Uranus and Ge, who told
+      him that he would thereby keep the supremacy of the world: for if Metis
+      had given birth to a son, this son, as fate had ordained, would have
+      acquired the sovereignty.
+    quotes:
+      - text: "was pregnant with Athena, he took the child out of her body and concealed it in his own, on the advice of Uranus and Ge, who told him that thereby he would retain the supremacy of the world."
+        page: 1335
+      - text: "For if Metis had given birth to a son, this son (so fate had ordained it) would have acquired the sovereignty."
+        page: 1335
+    names: [Metis, Athena, Uranus, Ge]
+    note: "Disagrees with the articles Metis and Athena of the same dictionary (metis-3, athena-2), which say that Zeus devoured or swallowed Metis herself; all three give Hesiod, Theog. 886. The reference here, \"Theog. 886, &c.\", stands after zeus-32."
+
+  - id: zeus-31
+    passage: "Zeus"
+    volume: smith-3
+    pages: [1335]
+    topics: [consorts, children]
+    says: >-
+      After this Zeus became, by his second wife Themis, the father of the
+      Horae and Moerae; of the Charites by Eurynome; of Persephone by Demeter;
+      of the Muses by Mnemosyne; of Apollo and Artemis by Leto; and of Hebe,
+      Ares and Eileithyia by Hera.
+    quotes:
+      - text: "After this Zeus, by his second wife Themis, became the father of the Horae and Moerae ; of the Charites by Eurynome, of Persephone by Demeter, of the Muses by Mnemosyne, of Apollo and Artemis by Leto, and of Hebe, Ares, and Eileithyia by Hera."
+        page: 1335
+    names: [Zeus, Themis, Horae, Moerae, Charites, Eurynome, Persephone, Demeter, Muses, Mnemosyne, Apollo, Artemis, Leto, Hebe, Ares, Eileithyia, Hera]
+    note: "Hesiod's account; the reference \"Theog. 886, &c.\" stands after the next sentence (zeus-32). Only Themis is given a number (\"second wife\", Metis being the first, zeus-29); the article does not call the others wives here. Compare the Homeric children by Hera in zeus-14: Ares, Hephaestus and Hebe, without Eileithyia."
+
+  - id: zeus-32
+    passage: "Zeus"
+    volume: smith-3
+    pages: [1335]
+    topics: [children, myth, variant]
+    story: birth-of-athena
+    says: >-
+      Athena was born out of the head of Zeus, while Hera gave birth to
+      Hephaestus without the co-operation of Zeus.
+    quotes:
+      - text: "Athena was born out of the head of Zeus; while Hera, on the other hand, gave birth to Hephaestus without the co-operation of Zeus."
+        page: 1335
+    names: [Zeus, Athena, Hera, Hephaestus]
+    note: "Ref as printed: Theog. 886, &c. On Hephaestus this disagrees with the Homeric account given earlier in the same article (zeus-14), where he is a son of Zeus and Hera; see also hephaestus-1 and hephaestus-2."
+
+  - id: zeus-33
+    passage: "Zeus"
+    volume: smith-3
+    pages: [1335]
+    topics: [other]
+    says: >-
+      The family of the Cronidae embraces the twelve great gods of Olympus:
+      Zeus, the head of them all, Poseidon, Apollo, Ares, Hermes, Hephaestus,
+      Hestia, Demeter, Hera, Athena, Aphrodite and Artemis.
+    quotes:
+      - text: "The family of the Cronidae accordingly embraces the"
+        page: 1335
+      - text: "great gods of Olympus, Zeus (the head of them all), Poseidon, Apollo, Ares, Hermes, Hephaestus, Hestia, Demeter, Hera, Athena, Aphrodite, and Artemis."
+        page: 1335
+    names: [Zeus, Cronidae, Poseidon, Apollo, Ares, Hermes, Hephaestus, Hestia, Demeter, Hera, Athena, Aphrodite, Artemis]
+    note: "No reference is printed. The stored text reads \"tv/elve\" for \"twelve\" (page image). The article does not say how Hermes and Aphrodite belong to the family: it names neither as a child of Zeus."
+
+  - id: zeus-34
+    passage: "Zeus"
+    volume: smith-3
+    pages: [1335]
+    topics: [worship, other]
+    says: >-
+      These twelve Olympian gods were in some places worshipped as a body, as
+      at Athens. They were recognised by the Greeks and also adopted by the
+      Romans, who in particular identified their Jupiter with the Greek Zeus.
+    quotes:
+      - text: "These twelve Olympian gods, who in some places were worshipped as a body, as at Athens"
+        page: 1335
+      - text: "were recognised not only by the Greeks, but were adopted also by the Romans, who, in particular, identified their Jupiter with the Greek Zeus."
+        page: 1335
+    names: [Zeus, Jupiter]
+    note: "Ref as printed, for Athens: Thucyd. vi. 54. This is the dictionary's statement that the Romans identified Jupiter with Zeus; the Roman god has an article of his own (Jupiter, smith-2), which was not read for this file."
+
+  - id: zeus-35
+    passage: "Zeus"
+    volume: smith-3
+    pages: [1335]
+    topics: [other]
+    says: >-
+      The writer's view of the local traditions: it would seem that there were
+      originally several, at least three, divinities, each supreme in its own
+      country, which in time became united in the minds of the people into one
+      great national divinity. He accordingly speaks of an Arcadian, a
+      Dodonaean, a Cretan and a national Hellenic Zeus.
+    quotes:
+      - text: "it would seem that originally there were several, at least three, divinities which in their respective countries were supreme, but which in the course of time became united in the minds of the people into one great national divinity."
+        page: 1335
+      - text: "We may accordingly speak of an Arcadian, Dodonaean, Cretan, and a national Hellenic Zeus."
+        page: 1335
+    names: [Zeus]
+    note: "An interpretation of the writer (\"it would seem\"), not a statement of an ancient author; no reference is printed. Not to be used as a fact about the god. The four numbered sections that follow (zeus-36 to zeus-50) are arranged by it; the local traditions in them are given with ancient references."
+
+  - id: zeus-36
+    passage: "Zeus"
+    volume: smith-3
+    pages: [1335]
+    topics: [birth, names, variant]
+    says: >-
+      The Arcadian Zeus, called Zeus Lycaeus, was born, according to the
+      legends of the country, in Arcadia: either on Mount Parrhasion or in a
+      district of Mount Lycaeon that was called Cretea.
+    quotes:
+      - text: "was bom, according to the legends of the country, in Arcadia, either on Mount Parrhasion"
+        page: 1335
+      - text: "or in a district of Mount Lycaeon, which was called Cretea."
+        page: 1335
+    names: ["Arcadian Zeus", "Zeus Lycaeus"]
+    note: "Section 1 of the four. Variant on the birthplace: Arcadia against Crete (zeus-21 to zeus-23). The heading reads on the page image \"1. The Arcadian Zeus (Ζεὺς Λυκαῖος)\"; the stored text has \"I.\" for \"1.\" and noise for the Greek. The form \"Zeus Lycaeus\" is printed in Latin letters a few lines on (zeus-38). Refs as printed: for Parrhasion Callim. Hymn. in Jov. 7, 10; for Cretea Paus. viii. 38. § 1; Callim. l. c. 14. The stored text reads \"bom\" for \"born\"."
+
+  - id: zeus-37
+    passage: "Zeus"
+    volume: smith-3
+    pages: [1335]
+    topics: [birth]
+    says: >-
+      In Arcadia he was brought up by the nymphs Theisoa, Neda and Hagno; the
+      first gave her name to an Arcadian town, the second to a river and the
+      third to a well.
+    quotes:
+      - text: "He was brought up there by the nymphs Theisoa, Neda, and Hagno ; the first of these gave her name to an Arcadian town, the second to a river, and the third to a well."
+        page: 1335
+    names: [Theisoa, Neda, Hagno]
+    note: "Refs as printed: Paus. viii. 38. § 2, &c., 47. § 2; comp. Callim. l. c. 33."
+
+  - id: zeus-38
+    passage: "Zeus"
+    volume: smith-3
+    pages: [1335]
+    topics: [names, worship, festivals, myth]
+    story: lycaon
+    says: >-
+      Lycaon, a son of Pelasgus, who built Lycosura, the first and most
+      ancient town, called Zeus "Lycaeus", erected a temple and instituted the
+      festival of the Lyceia in his honour. He further offered him bloody
+      sacrifices, among them his own son, and in consequence was changed into
+      a wolf.
+    quotes:
+      - text: "Lycaon, a son of Pelasgus, who built the first and most ancient town of Lycosura, called Zeus Lycaeus, and erected a temple and instituted the festival of the Lyceia in honour of him"
+        page: 1335
+      - text: "he further offered to him bloody sacrifices, and among others his own son, in consequence of which he was metamorphosed into a wolf"
+        page: 1335
+    names: [Zeus, "Zeus Lycaeus", Lycaon, Pelasgus]
+    note: "Refs as printed: Paus. viii. 2. § 1, 38. § 1; Callim. l. c. 4; Ov. Met. i. 218. After \"wolf\" the article prints the Greek word for wolf (λύκος on the page image; noise in the stored text), which hints at the by-name without saying that it comes from it. The article gives no date for the Lyceia and does not say who changed Lycaon."
+
+  - id: zeus-39
+    passage: "Zeus"
+    volume: smith-3
+    pages: [1335]
+    topics: [worship]
+    says: >-
+      No one was allowed to enter the sanctuary of Zeus Lycaeus on Mount
+      Lycaeon. It was believed that whoever entered it died within twelve
+      months, and that in it neither human beings nor animals cast a shadow.
+      Those who entered it on purpose were stoned to death unless they escaped
+      by flight; those who had got in by accident were sent to Eleutherae.
+    quotes:
+      - text: "No one was allowed to enter the sanctuary of Zeus Lycaeus on Mount Lycaeon, and there was a belief that, if any one entered it, he died within twelve months after, and that in it neither human beings nor animals cast a shadow."
+        page: 1335
+      - text: "Those who entered it intentionally were stoned to death, unless they escaped by flight"
+        page: 1335
+      - text: "sent to Eleutherae."
+        page: 1335
+    names: ["Zeus Lycaeus"]
+    note: "Refs as printed: Paus. viii. 38. § 5; comp. Schol. ad Callim. Hymn. in Jov. 13; for the punishments Plut. Quaest. Gr. 39. The stored text reads \"wi're sent\" for \"were sent\"."
+
+  - id: zeus-40
+    passage: "Zeus"
+    volume: smith-3
+    pages: [1335]
+    topics: [worship, symbols]
+    says: >-
+      On the highest summit of Lycaeon there was an altar of Zeus; in front of
+      it, towards the east, stood two pillars bearing golden eagles. The
+      sacrifices offered there were kept secret.
+    quotes:
+      - text: "there was an altar of Zeus, in front of which, towards the east, there were two pillars"
+        page: 1335
+      - text: "golden eagles. The sacrifices offered there were kept secret."
+        page: 1335
+    names: [Zeus]
+    note: "The sentence runs from the left column into the right one. Refs as printed: Paus. viii. 38. § 5; Callim. l. c. 68. The stored text reads \"bearinj,\" for \"bearing\"."
+
+  - id: zeus-41
+    passage: "Zeus"
+    volume: smith-3
+    pages: [1335]
+    topics: [worship, names]
+    says: >-
+      The Dodonaean Zeus possessed the most ancient oracle in Greece, at
+      Dodona in Epeirus, near mount Tomarus (Tmarus or Tomurus), from which he
+      derived his name.
+    quotes:
+      - text: "possessed the most ancient oracle in Greece, at Dodona in Epeirus, near mount Tomarus (Tmarus or Tomurus), from which he derived his name."
+        page: 1335
+    names: ["Dodonaean Zeus"]
+    note: "Section 2 of the four. The heading reads on the page image \"2. The Dodonaean Zeus (Ζεὺς Δωδωναῖος or Πελασγικός)\"; the Greek is noise in the stored text. The article does not say which name is derived from the mountain. Refs as printed: Hom. Il. ii. 750, xvi. 233; Herod. ii. 52; Paus. i. 17. § 5; Strab. v. p. 338, vi. p. 504; Virg. Eclog. viii. 44. For the oracle the article points to another book: \"Dict. of Ant. s. v. Oraculum\"."
+
+  - id: zeus-42
+    passage: "Zeus"
+    volume: smith-3
+    pages: [1335]
+    topics: [domains, symbols, birth, variant]
+    says: >-
+      At Dodona Zeus was mainly a prophetic god, and the oak tree was sacred
+      to him. There too he was said to have been reared by the Dodonaean
+      nymphs, the Hyades.
+    quotes:
+      - text: "At Dodona Zeus was mainly a prophetic god, and the oaktree was sacred to him ; but there too he was said to have been reared by the Dodonaean nymphs"
+        page: 1335
+    names: [Zeus, Hyades]
+    note: "Variant on who reared him: the Dodonaean nymphs here, the Arcadian nymphs in zeus-37, the Curetes and the nymphs Adrasteia and Ida in zeus-43. Refs as printed, with \"Hyades\" at their head inside the brackets: Schol. ad Hom. Il. xviii. 486; Hygin. Fab. 182; Ov. Fast. vi. 711, Met. iii. 314."
+
+  - id: zeus-43
+    passage: "Zeus"
+    volume: smith-3
+    pages: [1335]
+    topics: [birth, names]
+    says: >-
+      The Cretan Zeus is the god to whom Rhea, concealed from Cronos, gave
+      birth in a cave of mount Dicte, and whom she entrusted to the Curetes
+      and to the nymphs Adrasteia and Ida, the daughters of Melisseus. They
+      fed him with the milk of the goat Amaltheia, and the bees of the
+      mountain provided him with honey.
+    quotes:
+      - text: "He is the god, to whom Rhea, concealed from Cronos, gave birth in a cave of mount Dicte, and whom she entrusted to the Curetes and the nymphs Adrasteia and Ida, the daughters of Melisseus."
+        page: 1335
+      - text: "They fed him with milk of the goat Amaltheia, and the bees of the mountain provided him with honey."
+        page: 1335
+    names: ["Cretan Zeus", Rhea, Cronos, Curetes, Adrasteia, Ida, Melisseus, Amaltheia]
+    note: "Section 3 of the four. The heading reads on the page image \"3. The Cretan Zeus (Ζεὺς Δικταῖος or Κρηταγενής)\"; the Greek is noise in the stored text. The cave is here on mount Dicte, in Hesiod's account as the article gives it on Mount Aegaeon (zeus-22). Refs as printed: Apollod. i. 1. § 6; Callim. l. c.; Diod. v. 70; comp. Athen. xi. 70; Ov. Fast. v. 115."
+
+  - id: zeus-44
+    passage: "Zeus"
+    volume: smith-3
+    pages: [1335]
+    topics: [worship]
+    says: >-
+      Crete is called the island or nurse of the great Zeus, and his worship
+      there appears to have been very ancient.
+    quotes:
+      - text: "Crete is called the island or nurse of the great Zeus, and his worship there appears to have been very ancient."
+        page: 1335
+    names: [Zeus]
+    note: "Refs as printed: Virg. Aen. iii. 104; Dionys. Perieg. 501. \"Appears to have been very ancient\" is the writer's judgement."
+
+  - id: zeus-45
+    passage: "Zeus"
+    volume: smith-3
+    pages: [1335]
+    topics: [worship]
+    says: >-
+      Among the places in Crete particularly sacred to the god were the
+      district about mount Ida, especially Cnosus, said to have been built by
+      the Curetes, where Minos had ruled and conversed with Zeus; and the
+      towns about mount Dicte: Lyctos, Praesos, Hierapytna, Biennos,
+      Eleuthernae and Oaxus.
+    quotes:
+      - text: "the district about mount Ida, especially Cnosus, which was said to have been built by the Curetes, and where Minos had ruled and conversed with Zeus"
+        page: 1335
+      - text: "further the towns about mount Dicte, as Lyctos"
+        page: 1335
+      - text: "Praesos, Hierapytna, Biennos, Eleuthernae and Oaxus."
+        page: 1335
+    names: [Zeus, Curetes, Minos]
+    note: "Refs as printed: for Cnosus Hom. Od. xix. 172; Plat. de Leg. i. 1; Diod. v. 70; Strab. x. p. 730; Cic. de Nat. Deor. iii. 21; for Lyctos Hes. Theog. 477; then \"Comp. Hoeck, Creta, i. p. 160, &c., 339, &c.\" (a modern book). The article does not call Minos a son of Zeus. Gortyn, named between the two groups, is zeus-46."
+
+  - id: zeus-46
+    passage: "Zeus"
+    volume: smith-3
+    pages: [1335]
+    topics: [myth, names, worship]
+    story: europa
+    says: >-
+      At Gortyn in Crete the god, in the form of a bull, landed when he had
+      carried off Europa from Phoenicia; there he was worshipped under the
+      surname of Hecatombaeus.
+    quotes:
+      - text: "Gortyn, where the god, in the form of a bull, landed when he had carried off Europa from Phoenicia, and where he was worshipped under the surname of Hecatombaeus"
+        page: 1335
+    names: [Europa, Hecatombaeus]
+    note: "Ref as printed: Hesych. s. v. The surname is not explained. See europa-1."
+
+  - id: zeus-47
+    passage: "Zeus"
+    volume: smith-3
+    pages: [1335]
+    topics: [worship, festivals]
+    says: >-
+      Near the temple of the national Hellenic Zeus at Olympia in Elis the
+      great national panegyris was celebrated every fifth year. There too Zeus
+      was regarded as the father and king of gods and men and as the supreme
+      god of the Hellenic nation.
+    quotes:
+      - text: "near whose temple at Olympia in Elis, the great national panegyris was celebrated every fifth year."
+        page: 1335
+      - text: "There too Zeus was regarded as the father and king of gods and men, and as the supreme god of the Hellenic nation."
+        page: 1335
+    names: [Zeus, "national Hellenic Zeus"]
+    note: "Section 4 of the four. No reference is printed with these two sentences. The article does not name the panegyris here; a few lines on it speaks of \"the Olympian games\" (zeus-50)."
+
+  - id: zeus-48
+    passage: "Zeus"
+    volume: smith-3
+    pages: [1335]
+    topics: [appearance, worship]
+    says: >-
+      His statue at Olympia was made by Pheidias a few years before the
+      outbreak of the Peloponnesian war; the majestic and sublime idea for it
+      was suggested to the artist by words of Homer.
+    quotes:
+      - text: "His statue there was executed by Pheidias, a few years before the outbreak of the Peloponnesian war, the majestic and sublime idea for this statue having been suggested to the artist by the words of Homer"
+        page: 1335
+    names: [Pheidias]
+    note: "Refs as printed: Homer, Il. i. 527; \"Comp. Hygin. Fab. 223\". The article does not quote Homer's words or describe the statue; see zeus-56."
+
+  - id: zeus-49
+    passage: "Zeus"
+    volume: smith-3
+    pages: [1335]
+    topics: [birth, variant, worship]
+    says: >-
+      According to the traditions of Elis, Cronos was the first ruler of the
+      country, and in the golden age a temple was dedicated to him at Olympia.
+      Rhea, it is further said, entrusted the infant Zeus to the Idaean
+      Dactyls, also called Curetes, who had come from mount Ida in Crete to
+      Elis.
+    quotes:
+      - text: "According to the traditions of Elis, Cronos was the first ruler of the country, and in the golden age there was a temple dedicated to him at Olympia."
+        page: 1335
+      - text: "Rhea, it is further said, entrusted the infant Zeus to the Idaean Dactyls, who were also called Curetes, and had come from mount Ida in Crete to Elis."
+        page: 1335
+    names: [Zeus, Cronos, Rhea, "Idaean Dactyls", Curetes]
+    note: "Variant on who had the infant in their care: in Elis the Idaean Dactyls; compare zeus-37, zeus-42 and zeus-43. The reference stands after zeus-50: Paus. v. 7. § 4."
+
+  - id: zeus-50
+    passage: "Zeus"
+    volume: smith-3
+    pages: [1335]
+    topics: [festivals, myth]
+    story: founding-of-the-olympian-games
+    says: >-
+      Heracles, one of the Dactyls, contended with his brothers in a footrace
+      and adorned the victor with a wreath of olive. In this manner he is said
+      to have founded the Olympian games, and Zeus to have contended with
+      Cronos for the kingdom of Elis.
+    quotes:
+      - text: "Heracles, one of them, contended with his brother Dactyls in a footrace, and adorned the victor with a wreath of olive."
+        page: 1335
+      - text: "In this manner he is said to have founded the Olympian games, and Zeus to have contended with Cronos for the kingdom of Elis."
+        page: 1335
+    names: [Zeus, Cronos, Heracles, Dactyls]
+    note: "Ref as printed: Paus. v. 7. § 4. This Heracles is \"one of\" the Idaean Dactyls; the article does not call him a son of Zeus. What kind of contest Zeus had with Cronos is not said."
+
+  - id: zeus-51
+    passage: "Zeus"
+    volume: smith-3
+    pages: [1335]
+    topics: [names]
+    says: >-
+      The Greek and Latin poets give Zeus an immense number of epithets and
+      surnames, derived partly from the places where he was worshipped and
+      partly from his powers and functions.
+    quotes:
+      - text: "The Greek and Latin poets give to Zeus an immense number of epithets and surnames, which are derived partly from the places where he was worshipped, and partly from his powers and functions."
+        page: 1335
+    names: [Zeus]
+    note: "The article lists none here. In this dictionary each surname has an article of its own (\"a surname of Zeus\"); they were not read for this file (see `unread`)."
+
+  - id: zeus-52
+    passage: "Zeus"
+    volume: smith-3
+    pages: [1335, 1336]
+    topics: [worship]
+    says: >-
+      He was worshipped throughout Greece and her colonies, so that it would
+      be useless and almost impossible to count up all the places.
+    quotes:
+      - text: "He was worshipped throughout Greece aud"
+        page: 1335
+      - text: "her colonies, so that it would be useless and almost"
+        page: 1336
+    names: []
+    note: "The sentence runs over the page break. The stored text reads \"aud\" for \"and\" and, on scan page 1336, \"im{)ossible\" for \"impossible\"."
+
+  - id: zeus-53
+    passage: "Zeus"
+    volume: smith-3
+    pages: [1336]
+    topics: [symbols, worship]
+    says: >-
+      The eagle, the oak and the summits of mountains were sacred to him, and
+      his sacrifices generally consisted of goats, bulls and cows.
+    quotes:
+      - text: "The eagle, the oak, and the summits of mountains were sacred to him, and his sacrifices generally consisted of goats, bulls and cows,"
+        page: 1336
+    names: []
+    note: "Refs as printed: Hom. Il. ii. 403; Aristot. Ethic. v. 10, ix. 2; Virg. Aen. iii. 21, ix. 627."
+
+  - id: zeus-54
+    passage: "Zeus"
+    volume: smith-3
+    pages: [1336]
+    topics: [symbols, appearance]
+    says: >-
+      His usual attributes are the sceptre, the eagle, the thunderbolt and a
+      figure of Victory in his hand, and sometimes also a cornucopia.
+    quotes:
+      - text: "His usual attributes are, the sceptre, eagle, thunderbolt, and a figure of Victory in his hand, and sometimes also a cornucopia."
+        page: 1336
+    names: []
+    note: "The attributes of his images. The reference stands at the end of the article: Müller, Anc. Art and its Rem. §§ 349–351 (a modern book, not an ancient author)."
+
+  - id: zeus-55
+    passage: "Zeus"
+    volume: smith-3
+    pages: [1336]
+    topics: [appearance, symbols]
+    says: >-
+      The Olympian Zeus sometimes wears a wreath of olive, and the Dodonaean
+      Zeus a wreath of oak leaves.
+    quotes:
+      - text: "The Olympian Zeus sometimes wears a wreath of olive, and the Dodoiiaean Zeus a wreath of oak leaves."
+        page: 1336
+    names: ["Olympian Zeus", "Dodonaean Zeus"]
+    note: "The stored text reads \"Dodo-iiaean\" over a line end; the page prints \"Dodonaean\". Reference as for zeus-54."
+
+  - id: zeus-56
+    passage: "Zeus"
+    volume: smith-3
+    pages: [1336]
+    topics: [appearance]
+    says: >-
+      In works of art Zeus is generally represented as the omnipotent father
+      and king of gods and men, according to the idea embodied in the statue
+      of the Olympian Zeus by Pheidias.
+    quotes:
+      - text: "In works of art Zeus is generally represented as the omnipotent father and king of gods and men, according to the idea which had been embodied in the statue of the Olvmpian Zeus by Pheidias."
+        page: 1336
+    names: [Zeus, "Olympian Zeus", Pheidias]
+    note: "The end of the article, signed \"[L. S.]\". Ref as printed: Müller, Anc. Art and its Rem. §§ 349–351. The stored text reads \"Olvmpian\" for \"Olympian\". The article says nothing more of how he looks (no hair, beard, age or dress)."
+
+# No topic of the list is without a passage in the articles that were read.
+# With `coverage: partial` this file cannot show that Smith is silent on
+# anything. What the article ZEUS itself does not give, although it was read
+# whole, is said in the notes: no date of a festival (zeus-38, zeus-47), no
+# description of the god's looks beyond his attributes (zeus-56), no list of
+# his surnames (zeus-51), no names of his mortal consorts and their children
+# (zeus-15).
+silent: []

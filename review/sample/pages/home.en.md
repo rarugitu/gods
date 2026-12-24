@@ -5,10 +5,11 @@
 > [!IMPORTANT]
 > Artificial sample. Testus, Testia and the books quoted here are invented for the tests: they exist in no mythology and no library, and the links to scans lead nowhere.
 
-This sheet is for the owner's review of the **English** text: every statement with the passages it rests on, a link to each scan page, and the checker's verdict. It records nothing: [only the owner approves](#approval).
+This sheet is the record of the check of the **English** text: every statement with the passages it rests on, a link to each scan page, and the checker's verdict. It records no approval: [how a text is approved](#approval).
 
 - **File:** `page:home`, [`content/pages/home.yaml`](../../../tests/unit/fixtures/content/sample/content/pages/home.yaml) · plain page · about the site itself
 - **State:** English: draft, not approved · Polish: written, not approved
+- **Check of this very text:** ⚠️ no checker has stamped this text
 - **Statements:** 4 (4 sentences)
 - **Flags:** 0 open · 0 answered
 - **Also:** 0 exempt sentences · 0 resting only on our own translation · 0 with a citation that quotes no passage
@@ -17,12 +18,12 @@ This sheet is for the owner's review of the **English** text: every statement wi
 
 ## <a id="contents"></a>Contents
 
-- [Needs your attention](#attention) (0)
+- [Needs attention](#attention) (0)
 - [Text](#sec-text)
 - [Approval](#approval)
 - [Legend](#legend)
 
-## <a id="attention"></a>Needs your attention
+## <a id="attention"></a>Needs attention
 
 Nothing on this sheet is marked for attention.
 
@@ -62,13 +63,19 @@ No citation is needed: the page is about the site itself.
 
 ## <a id="approval"></a>Approval
 
-**Only the owner approves.** This sheet records nothing, and no tool or agent may approve a text. To approve, say so in plain words in the session. For example: "I approve the English page of The sample gods." Doubtful claims come to you as questions in the session; the rest is approved from this sheet.
+**The owner does not review each page.** By the owner's decision of 2026-12-24 a text or an image counts as approved once a separate checker has read it as it is, has found every statement supported and has stamped it, and all checks pass. An approval says who gave it: `by: checks` or `by: owner`. This sheet records nothing. It is the readable record of what was checked.
 
-The session then records, in each file, the date of your approval and the fingerprint below. A fingerprint is computed from what a reader of the English page sees: the names, the sentences, the citations and the quotes the page shows, as they stand on this sheet. So the approval belongs to this text and to no other: if a word of it changes afterwards, the fingerprint no longer matches, the approval counts as stale and the build fails until you approve again.
+The conditions are checked, and the approval is recorded, by `node tools/content/approve.ts --root tests/unit/fixtures/content/sample page:home en`, for each file on its own. The tool refuses while one condition does not hold, and it never writes an approval in the owner's name.
 
-| File | Language | Fingerprint an approval would record | Now |
-|---|---|---|---|
-| `page:home` | `en` | `sha256:0fdc15d74bb460cedabe67df08b5c6e602f46c8a6a52599b83313974f2dfe44a` | draft, not approved |
+An approval stores the fingerprint below. A fingerprint is computed from what a reader of the English page sees: the names, the sentences, the citations and the quotes the page shows, as they stand on this sheet. So the approval belongs to this text and to no other: if a word of it changes afterwards, the fingerprint no longer matches, the approval counts as stale and the build fails until the change is checked and approved again.
+
+| File | Language | Fingerprint an approval would record | Now | Check of this very text |
+|---|---|---|---|---|
+| `page:home` | `en` | `sha256:0fdc15d74bb460cedabe67df08b5c6e602f46c8a6a52599b83313974f2dfe44a` | draft, not approved | ⚠️ no checker has stamped this text |
+
+What an approval by the checks still lacks:
+
+- `page:home`: no verdict on p1, p2, l1, l2; no checker has stamped this text
 
 To verify a fingerprint: `node tools/content/validate.ts --root tests/unit/fixtures/content/sample --fingerprint page:home en` prints it from the content file.
 

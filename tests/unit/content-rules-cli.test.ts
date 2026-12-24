@@ -26,6 +26,7 @@ import {
   checkState,
   citables,
   docByKey,
+  fingerprint,
   isApproved,
   isPublishable,
   loadContent,
@@ -182,6 +183,7 @@ test("the state of every file of the sample, language by language", () => {
     lang: "pl",
     written: true,
     approval: "approved",
+    approvedBy: "owner",
     imageApproved: true,
     publishable: true,
     state: "ready",
@@ -211,7 +213,7 @@ test("a page is ready in a language only when its image is approved there", () =
     root,
     STATUE,
     swap(
-      "  pl:\n    date: 2026-12-23\n    fingerprint: sha256:71adf811eb54bc70a9f1d7339c744870bab1870522b7648f8fb29cd9cff5ad84\n",
+      "  pl:\n    by: owner\n    date: 2026-12-23\n    fingerprint: sha256:71adf811eb54bc70a9f1d7339c744870bab1870522b7648f8fb29cd9cff5ad84\n",
       "",
     ),
   );
@@ -225,6 +227,7 @@ test("a page is ready in a language only when its image is approved there", () =
     lang: "pl",
     written: true,
     approval: "approved",
+    approvedBy: "owner",
     imageApproved: false,
     publishable: false,
     state: "approved",
@@ -288,7 +291,7 @@ test("ready is stricter than publishable: a verdict that is not in order holds a
 });
 
 // ---------------------------------------------------------------------------
-// The evidence behind an approval. The owner approves the page in the
+// The evidence behind an approval. A page is approved in the
 // language pages are drafted in claim by claim, against the quoted passages.
 // Three ways to change such a passage under an approved claim, and what
 // stops each.
@@ -341,7 +344,7 @@ test("the evidence of an approved claim is swapped: the approval is stale", () =
   const before = check(SAMPLE);
   const approved = docByKey(before.model, "testian/testus");
   assert.ok(approved !== undefined);
-  assert.equal(approvalState(approved, "en"), "approved");
+  assert.equal(approvalState(before.model, approved, "en"), "approved");
   assert.equal(readiness(before.model, approved, before.findings).ready, true);
   for (const [what, change] of swaps) {
     const root = copyOfSample();
@@ -350,7 +353,11 @@ test("the evidence of an approved claim is swapped: the approval is stale", () =
     const testus = docByKey(model, "testian/testus");
     assert.ok(testus !== undefined);
     // The approval in the language of the claim review no longer stands …
-    assert.equal(approvalState(testus, model.defaultLanguage), "stale", what);
+    assert.equal(
+      approvalState(model, testus, model.defaultLanguage),
+      "stale",
+      what,
+    );
     assert.equal(
       isPublishable(model, testus, model.defaultLanguage),
       false,
@@ -366,7 +373,7 @@ test("the evidence of an approved claim is swapped: the approval is stale", () =
     assert.equal(row.languages[1]?.state, "approved", what);
     // The text of the other language did not change: its fingerprint covers
     // language and name forms only.
-    assert.equal(approvalState(testus, "pl"), "approved", what);
+    assert.equal(approvalState(model, testus, "pl"), "approved", what);
   }
 });
 
@@ -385,8 +392,8 @@ test("a verdict is deleted from an approved file: an error, and the file is not 
     const testus = docByKey(model, "testian/testus");
     assert.ok(testus !== undefined);
     // A verdict is no part of the approved text: the approvals stand.
-    assert.equal(approvalState(testus, "en"), "approved");
-    assert.equal(approvalState(testus, "pl"), "approved");
+    assert.equal(approvalState(model, testus, "en"), "approved");
+    assert.equal(approvalState(model, testus, "pl"), "approved");
     assert.deepEqual(codesOf(findings, TESTUS, "error"), [" verdict-missing"]);
     const row = readiness(model, testus, findings);
     assert.equal(row.ready, false);
@@ -419,7 +426,7 @@ test("the evidence is swapped and its stale verdict deleted: both are caught", (
   const { model, findings } = check(root);
   const testus = docByKey(model, "testian/testus");
   assert.ok(testus !== undefined);
-  assert.equal(approvalState(testus, "en"), "stale");
+  assert.equal(approvalState(model, testus, "en"), "stale");
   assert.deepEqual(codesOf(findings, TESTUS, "error"), [
     " verdict-missing",
     "approvals.en approval-stale",
@@ -428,11 +435,11 @@ test("the evidence is swapped and its stale verdict deleted: both are caught", (
   assert.equal(readiness(model, testus, findings).ready, false);
 });
 
-test("the evidence is swapped and a fresh verdict recorded: the owner's approval is still stale", () => {
+test("the evidence is swapped and a fresh verdict recorded: the approval is still stale", () => {
   // What a new pre-check would do: it compares the claim with the new
   // passage and records its verdict. The verdict is then current and the
   // quote is found, so no rule about verdicts or quotes has anything to say.
-  // Only the owner approves: an agent's verdict does not stand in for it.
+  // A verdict does not renew an approval: it is given anew.
   const root = copyOfSample();
   edit(root, TESTUS, swap(M2_QUOTE, M2_SWAPPED));
   const swapped = loadContent(root);
@@ -461,8 +468,8 @@ test("the evidence is swapped and a fresh verdict recorded: the owner's approval
   assert.equal(row.checksClean, true);
   // And still the approval is stale, and the page is neither publishable in
   // the language of the claim review nor ready.
-  assert.equal(approvalState(testus, "en"), "stale");
-  assert.equal(isApproved(testus, "en"), false);
+  assert.equal(approvalState(model, testus, "en"), "stale");
+  assert.equal(isApproved(model, testus, "en"), false);
   assert.equal(isPublishable(model, testus, "en"), false);
   assert.deepEqual(codesOf(findings, TESTUS, "error"), [
     "approvals.en approval-stale",
@@ -688,9 +695,9 @@ test("the sample passes in draft mode, with its findings file by file", async ()
     '  note: the page template lacks "image": fill each part, or list it in "notKnown" when the listed sources say nothing about it [template-missing]',
   ]);
   assert.deepEqual(result.out.slice(-3), [
-    "warnings: 1",
-    "notes: 11",
-    "content check (draft mode): 11 files, 0 errors, 1 warning, 11 notes: passed",
+    "warnings: 2",
+    "notes: 12",
+    "content check (draft mode): 11 files, 0 errors, 2 warnings, 12 notes: passed",
   ]);
 });
 
@@ -717,7 +724,7 @@ test("a passage index whose checker cannot be loaded fails the check", async () 
   assert.equal(text.code, 1);
   assert.deepEqual(text.err, [
     "error: the passage index could not be loaded, so the addresses of citations were not checked (the bridge is broken)",
-    "content check (draft mode): 11 files, 0 errors, 1 warning, 11 notes: FAILED",
+    "content check (draft mode): 11 files, 0 errors, 2 warnings, 12 notes: FAILED",
   ]);
   const json = await run("--json");
   assert.equal(json.code, 1);
@@ -755,7 +762,7 @@ test("the sample fails in release mode: files are unwritten and unapproved", asy
   const result = await run("--root", SAMPLE, "--release", "--today", TODAY);
   assert.equal(result.code, 1);
   assert.deepEqual(result.err, [
-    "content check (release mode): 11 files, 10 errors, 5 warnings, 9 notes: FAILED",
+    "content check (release mode): 11 files, 10 errors, 6 warnings, 10 notes: FAILED",
   ]);
   assert.ok(result.out.includes("errors: 10"));
   assert.ok(
@@ -768,6 +775,51 @@ test("the sample fails in release mode: files are unwritten and unapproved", asy
       '  error: not approved in "en" and "pl": for the release every file is approved in every language [approval-missing]',
     ),
   );
+});
+
+test("after the release a new draft does not fail the check, an unfinished approved file does", async () => {
+  const flags = ["--after-release", "--today", TODAY];
+  const drafts = await run("--root", SAMPLE, ...flags);
+  assert.deepEqual(drafts.err, []);
+  assert.equal(drafts.code, 0);
+  assert.ok(
+    drafts.out.some((line) =>
+      /^ {2}note: not approved in "en" and "pl".*\[approval-missing\]$/.test(
+        line,
+      ),
+    ),
+  );
+  assert.match(
+    drafts.out.at(-1) ?? "",
+    /^content check \(after-release mode\): 11 files, 0 errors, .*: passed$/,
+  );
+
+  // The same page with an approval in one language, while its translation is
+  // still to come: the missing part of the template now counts, the missing
+  // translation does not.
+  const root = copyOfSample();
+  const page = docByKey(loadContent(root), "testian/testia");
+  assert.ok(page !== undefined);
+  edit(
+    root,
+    page.sourceFile,
+    (text) =>
+      `${text}approvals:\n  en: { by: owner, date: "${TODAY}", fingerprint: "${fingerprint(page, "en")}" }\n`,
+  );
+  const result = await run("--root", root, "--json", ...flags);
+  assert.equal(result.code, 1);
+  const { findings } = JSON.parse(result.out.join("\n")) as {
+    findings: Finding[];
+  };
+  const severity = (code: string) =>
+    findings.find(
+      (finding) => finding.code === code && finding.file === page.sourceFile,
+    )?.severity;
+  assert.equal(severity("template-missing"), "error");
+  assert.equal(severity("language-missing"), "note");
+  assert.equal(severity("approval-missing"), "note");
+
+  assert.equal((await run("--release", "--after-release")).code, 2);
 });
 
 test("a root where everything is finished passes in release mode", async () => {
@@ -785,7 +837,7 @@ test("a root where everything is finished passes in release mode", async () => {
   assert.ok(result.out.includes("3 of 3 files ready for the release"));
   assert.equal(
     result.out[result.out.length - 1],
-    "content check (release mode): 3 files, 0 errors, 1 warning, 12 notes: passed",
+    "content check (release mode): 3 files, 0 errors, 2 warnings, 13 notes: passed",
   );
 });
 
@@ -802,7 +854,7 @@ test("an altered quote fails the check, with the file, the line and the code", a
   const result = await run("--root", root, "--today", TODAY);
   assert.equal(result.code, 1);
   assert.deepEqual(result.err, [
-    "content check (draft mode): 11 files, 1 error, 1 warning, 11 notes: FAILED",
+    "content check (draft mode): 11 files, 1 error, 2 warnings, 12 notes: FAILED",
   ]);
   const at = result.out.indexOf(SISTERS);
   assert.ok(at >= 0);
@@ -866,8 +918,8 @@ test("--json prints one document with the findings, the counts and the status", 
   };
   assert.equal(parsed.mode, "release");
   assert.equal(parsed.files, 11);
-  assert.deepEqual(parsed.count, { error: 10, warning: 5, note: 9 });
-  assert.equal(parsed.findings.length, 24);
+  assert.deepEqual(parsed.count, { error: 10, warning: 6, note: 10 });
+  assert.equal(parsed.findings.length, 26);
   assert.deepEqual(
     parsed.findings.find((finding) => finding.code === "approval-missing"),
     {
@@ -972,7 +1024,7 @@ test("the tool runs as a script and sets the exit code", () => {
   assert.equal(passing.status, 0, passing.stderr);
   assert.match(
     passing.stdout,
-    /content check \(draft mode\): 11 files, 0 errors, 1 warning, 11 notes: passed\n$/,
+    /content check \(draft mode\): 11 files, 0 errors, 2 warnings, 12 notes: passed\n$/,
   );
   const failing = spawnSync(
     process.execPath,
@@ -982,7 +1034,7 @@ test("the tool runs as a script and sets the exit code", () => {
   assert.equal(failing.status, 1);
   assert.match(
     failing.stderr,
-    /^content check \(release mode\): 11 files, 10 errors, 5 warnings, 9 notes: FAILED\n$/,
+    /^content check \(release mode\): 11 files, 10 errors, 6 warnings, 10 notes: FAILED\n$/,
   );
   const usage = spawnSync(process.execPath, [TOOL, "--frobnicate"], {
     encoding: "utf8",

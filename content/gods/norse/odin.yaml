@@ -1,0 +1,2183 @@
+# Odin. Approved by the checks in both languages, 2026-12-24.
+id: odin
+pantheon: norse
+type: god
+name:
+  en: Odin
+  pl: Odyn
+original:
+  text: Óðinn
+  lang: non
+otherNames:
+  - text: Othin
+    lang: en
+  - text: Woden
+    lang: en
+domains:
+  - domain: war
+    cites:
+      - source: poetic-edda
+        work: voluspo
+        passage: "23"
+        volume: poetic-edda
+        pages:
+          - 51
+        quotes:
+          - text: On the host his spear did Othin hurl, Then in the world did war first come
+      - source: poetic-edda
+        work: grimnismol
+        passage: "8"
+        volume: poetic-edda
+        pages:
+          - 129
+        quotes:
+          - text: And there does Othin each day choose The men who have fallen in fight.
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:8c743e0c6dbc7f63
+  - domain: wisdom
+    cites:
+      - source: poetic-edda
+        work: vafthruthnismol
+        passage: "55"
+        volume: poetic-edda
+        pages:
+          - 123
+        quotes:
+          - text: With Othin in knowledge now have I striven, And ever the wiser thou art.
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:930666ecb4077419
+  - domain: poetry
+    cites:
+      - source: poetic-edda
+        work: hyndluljoth
+        passage: 2–3
+        volume: poetic-edda
+        pages:
+          - 258
+          - 259
+        quotes:
+          - text: The favor of Heerfather seek we to find
+            page: 258
+          - text: to the singer his art
+            page: 259
+      - source: prose-edda
+        work: brage
+        passage: "5"
+        volume: prose-edda
+        pages:
+          - 172
+        quotes:
+          - text: But Suttung's mead Odin gave to the asas and to those men who are able to make verses.
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:16432df4a475eff5
+  - domain: magic
+    cites:
+      - source: poetic-edda
+        work: baldrs-draumar
+        passage: 2–4
+        volume: poetic-edda
+        pages:
+          - 236
+        quotes:
+          - text: Then Othin rose, the enchanter old
+          - text: At the father of magic he howled from afar
+          - text: Magic he spoke and mighty charms
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:87c11caaa2aa5baf
+symbols:
+  - id: ravens
+    name:
+      en: two ravens
+      pl: dwa kruki
+    cites:
+      - source: poetic-edda
+        work: grimnismol
+        passage: "20"
+        volume: poetic-edda
+        pages:
+          - 132
+        quotes:
+          - text: O’er Mithgarth Hugin and Munin both Each day set forth to fly
+      - source: prose-edda
+        work: gylfe
+        passage: "39"
+        volume: prose-edda
+        pages:
+          - 113
+        quotes:
+          - text: Two ravens sit on Odin's skoulders
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:6de7a3e4dece8ebe
+  - id: wolves
+    name:
+      en: two wolves
+      pl: dwa wilki
+    cites:
+      - source: poetic-edda
+        work: grimnismol
+        passage: "19"
+        volume: poetic-edda
+        pages:
+          - 132
+        quotes:
+          - text: Freki and Geri does Heerfather feed
+          - text: Othin, forever live.
+      - source: prose-edda
+        work: gylfe
+        passage: "39"
+        volume: prose-edda
+        pages:
+          - 113
+        quotes:
+          - text: The food that is placed on kis table ke gives to kis two wolves, wkick kigkt Gere and Freke.
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:bcb14a86a28d52a2
+  - id: symbol-sleipnir
+    name:
+      en: Sleipnir
+      pl: Sleipnir
+    ref: glossary:sleipnir
+    cites:
+      - source: poetic-edda
+        work: baldrs-draumar
+        passage: "2"
+        volume: poetic-edda
+        pages:
+          - 236
+        quotes:
+          - text: Then Othin rose, the enchanter old, And the saddle he laid on Sleipnir’s back
+      - source: prose-edda
+        work: gylfe
+        passage: "15"
+        volume: prose-edda
+        pages:
+          - 81
+        quotes:
+          - text: Sleipner is the best one ; he belongs to Odin, and he has eight feet.
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:a423ddb8be269b8b
+  - id: symbol-gungnir
+    name:
+      en: Gungnir
+      pl: Gungnir
+    ref: glossary:gungnir
+    cites:
+      - source: prose-edda
+        work: gylfe
+        passage: "56"
+        volume: prose-edda
+        pages:
+          - 150
+        quotes:
+          - text: Odin rides first; with his golden helmet, resplendent byrnie, and his spear Gungner
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:0e84a8f95a1c47ed
+  - id: symbol-draupnir
+    name:
+      en: Draupnir
+      pl: Draupnir
+    ref: glossary:draupnir
+    cites:
+      - source: prose-edda
+        work: gylfe
+        passage: "51"
+        volume: prose-edda
+        pages:
+          - 142
+        quotes:
+          - text: Odin laid on the funeral-pile his gold ring, Draupner
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:935f9f52f57d15f0
+relatives:
+  - id: parent-bur
+    kind: parent
+    name:
+      en: Bur
+      pl: Bur
+    cites:
+      - source: poetic-edda
+        work: hyndluljoth
+        passage: "31"
+        volume: poetic-edda
+        pages:
+          - 268
+        quotes:
+          - text: The father of Baldr was the heir of Bur
+      - source: poetic-edda
+        work: voluspo
+        passage: "32"
+        volume: poetic-edda
+        pages:
+          - 54
+        quotes:
+          - text: I saw for Baldr, the bleeding god, The son of Othin
+      - source: prose-edda
+        work: gylfe
+        passage: "6"
+        volume: prose-edda
+        pages:
+          - 68
+        quotes:
+          - text: This Bor married a woman whose name was Bestla, the daughter of the giant Bolthorn; they had three sons, — the one hight Odin, the other Vile, and the third Ve.
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:d1ce2d1382cda7de
+  - id: parent-bestla
+    kind: parent
+    name:
+      en: Bestla
+      pl: Bestla
+    cites:
+      - source: prose-edda
+        work: gylfe
+        passage: "6"
+        volume: prose-edda
+        pages:
+          - 68
+        quotes:
+          - text: This Bor married a woman whose name was Bestla, the daughter of the giant Bolthorn; they had three sons, — the one hight Odin, the other Vile, and the third Ve.
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:f36aeb09176019a4
+  - id: sibling-vili
+    kind: sibling
+    name:
+      en: Vili
+      pl: Wili
+    cites:
+      - source: prose-edda
+        work: gylfe
+        passage: "6"
+        volume: prose-edda
+        pages:
+          - 68
+        quotes:
+          - text: This Bor married a woman whose name was Bestla, the daughter of the giant Bolthorn; they had three sons, — the one hight Odin, the other Vile, and the third Ve.
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:385e862608ef8478
+  - id: sibling-ve
+    kind: sibling
+    name:
+      en: Ve
+      pl: We
+    cites:
+      - source: prose-edda
+        work: gylfe
+        passage: "6"
+        volume: prose-edda
+        pages:
+          - 68
+        quotes:
+          - text: This Bor married a woman whose name was Bestla, the daughter of the giant Bolthorn; they had three sons, — the one hight Odin, the other Vile, and the third Ve.
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:8cd8904ecf61257d
+  - id: consort-frigg
+    kind: consort
+    name:
+      en: Frigg
+      pl: Frigg
+    ref: frigg
+    cites:
+      - source: poetic-edda
+        work: lokasenna
+        passage: "1"
+        volume: poetic-edda
+        pages:
+          - 191
+        quotes:
+          - text: To this feast came Othin and Frigg, his wife.
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:ed220aa2f46956bd
+  - id: consort-jord
+    kind: consort
+    name:
+      en: Jord
+      pl: Jord
+    cites:
+      - source: prose-edda
+        work: gylfe
+        passage: "9"
+        volume: prose-edda
+        pages:
+          - 73
+        quotes:
+          - text: Odin seated himself there in the high-seat
+          - text: Jord (earth) was his daughter and his wife ; with her he begat his first son, and that is Asa-Thor.
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:69adaed18d043c97
+  - id: consort-rind
+    kind: consort
+    name:
+      en: Rind
+      pl: Rind
+    cites:
+      - source: poetic-edda
+        work: baldrs-draumar
+        passage: "11"
+        volume: poetic-edda
+        pages:
+          - 238
+        quotes:
+          - text: Rind bears Vali in Vestrsalir, And one night old fights Othin’s son
+      - source: prose-edda
+        work: gylfe
+        passage: "30"
+        volume: prose-edda
+        pages:
+          - 97
+        quotes:
+          - text: Ale, or Vale, is the son of Odin and Rind.
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:7e9112f3d50dcb73
+  - id: consort-gunnlod
+    kind: consort
+    name:
+      en: Gunnlod
+      pl: Gunnlod
+    cites:
+      - source: prose-edda
+        work: brage
+        passage: "5"
+        volume: prose-edda
+        pages:
+          - 170
+          - 171
+          - 172
+        quotes:
+          - text: Odin called himself Bolverk.
+            page: 170
+          - text: Bolverk went to where Gunlad was, and shared
+            page: 171
+          - text: her couch for three nights.
+            page: 172
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:5f36c0de985f3335
+  - id: consort-skadi
+    kind: consort
+    name:
+      en: Skadi
+      pl: Skadi
+    ref: skadi
+    variant: v-king
+    cites:
+      - source: heimskringla
+        work: ynglinga-saga
+        passage: "9"
+        volume: heimskringla-1
+        pages:
+          - 247
+        quotes:
+          - text: Niord took a wife called Skada
+          - text: live with him, but married afterwards Odin, and had
+          - text: many sons by him
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:04591fdd6002f04c
+  - id: child-thor
+    kind: child
+    name:
+      en: Thor
+      pl: Thor
+    ref: thor
+    cites:
+      - source: poetic-edda
+        work: harbarthsljoth
+        passage: "9"
+        volume: poetic-edda
+        pages:
+          - 165
+        quotes:
+          - text: I am Othin’s son, Meili’s brother, and Magni’s father, The strong one of the gods; with Thor now speech canst thou get.
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:5ad6612ac37cd856
+  - id: child-baldr
+    kind: child
+    name:
+      en: Baldr
+      pl: Baldur
+    ref: baldr
+    cites:
+      - source: poetic-edda
+        work: voluspo
+        passage: "32"
+        volume: poetic-edda
+        pages:
+          - 54
+        quotes:
+          - text: I saw for Baldr, the bleeding god, The son of Othin
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:2ada88d825fb3435
+  - id: child-vali
+    kind: child
+    name:
+      en: Vali
+      pl: Wali
+    cites:
+      - source: poetic-edda
+        work: baldrs-draumar
+        passage: "11"
+        volume: poetic-edda
+        pages:
+          - 238
+        quotes:
+          - text: Rind bears Vali in Vestrsalir, And one night old fights Othin’s son
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:a18a8022814f06cb
+  - id: child-vidar
+    kind: child
+    name:
+      en: Vidar
+      pl: Widar
+    cites:
+      - source: poetic-edda
+        work: lokasenna
+        passage: "1"
+        volume: poetic-edda
+        pages:
+          - 192
+        quotes:
+          - text: and Vithar, the son of Othin
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:205d9903aab19034
+  - id: child-hod
+    kind: child
+    name:
+      en: Hod
+      pl: Hod
+    cites:
+      - source: juengere-edda
+        work: skaldskaparmal
+        passage: "13"
+        volume: juengere-edda
+        pages:
+          - 150
+        quotes:
+          - text: Man nennt ihn den Blinden Aſen, Baldrs Täter, den Miftelzweig:Schügen, Odins Sohn
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:26500481d26351c7
+  - id: child-heimdall
+    kind: child
+    name:
+      en: Heimdall
+      pl: Heimdall
+    ref: heimdall
+    cites:
+      - source: edition-notes
+        work: poetic-edda
+        passage: p. 166–167
+        volume: poetic-edda
+        pages:
+          - 206
+          - 207
+        quotes:
+          - text: Heimdall
+            page: 206
+          - text: He was a son of Othin, born of nine sisters
+            page: 207
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:d82f29a6b9060aab
+  - id: child-bragi
+    kind: child
+    name:
+      en: Bragi
+      pl: Bragi
+    ref: bragi
+    cites:
+      - source: edition-notes
+        work: prose-edda
+        passage: p. 276
+        volume: prose-edda
+        pages:
+          - 284
+        quotes:
+          - text: a son of Odin; the best of skalds
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:e3e53fda2349296e
+  - id: child-hermod
+    kind: child
+    name:
+      en: Hermod
+      pl: Hermod
+    cites:
+      - source: edition-notes
+        work: poetic-edda
+        passage: p. 218
+        volume: poetic-edda
+        pages:
+          - 258
+        quotes:
+          - text: "Hermoth: mentioned in the Prose Edda as a son of Othin"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:1e6a0ce1831aa801
+image: odin-watercolour-smk
+
+summary:
+  - id: s1
+    text:
+      en: Odin is the greatest of the gods, and the others serve him as children serve a father.
+      pl: Odyn jest największym z bogów, a pozostali służą mu jak dzieci ojcu.
+    cites:
+      - source: poetic-edda
+        work: grimnismol
+        passage: "44"
+        volume: poetic-edda
+        pages:
+          - 142
+        quotes:
+          - text: Of all the gods is Othin the greatest
+      - source: prose-edda
+        work: gylfe
+        passage: "20"
+        volume: prose-edda
+        pages:
+          - 88
+        quotes:
+          - text: Odin is the highest and oldest of the asas. He rules all things, but the other gods, each according to his might, serve him as children a father.
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:f405bf5b64c15333
+  - id: s2
+    text:
+      en: He is the husband of [[frigg|Frigg]] and the father of [[thor|Thor]] and [[baldr|Baldr]].
+      pl: Jest mężem [[frigg|Frigg]] oraz ojcem [[thor|Thora]] i [[baldr|Baldura]].
+    cites:
+      - source: poetic-edda
+        work: lokasenna
+        passage: "1"
+        volume: poetic-edda
+        pages:
+          - 191
+        quotes:
+          - text: To this feast came Othin and Frigg, his wife.
+      - source: poetic-edda
+        work: harbarthsljoth
+        passage: "9"
+        volume: poetic-edda
+        pages:
+          - 165
+        quotes:
+          - text: I am Othin’s son, Meili’s brother, and Magni’s father, The strong one of the gods; with Thor now speech canst thou get.
+      - source: poetic-edda
+        work: voluspo
+        passage: "32"
+        volume: poetic-edda
+        pages:
+          - 54
+        quotes:
+          - text: I saw for Baldr, the bleeding god, The son of Othin
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:aff7748f44d39eb2
+  - id: s3
+    text:
+      en: He gives an eye for a drink from a well of wisdom and hangs nine nights on a tree.
+      pl: Oddaje oko za łyk ze studni mądrości i przez dziewięć nocy wisi na drzewie.
+    cites:
+      - source: poetic-edda
+        work: hovamol
+        passage: "139"
+        volume: poetic-edda
+        pages:
+          - 100
+        quotes:
+          - text: I ween that I hung on the windy tree, Hung there for nights full nine
+          - text: offered I was To Othin, myself to myself
+      - source: prose-edda
+        work: gylfe
+        passage: "15"
+        volume: prose-edda
+        pages:
+          - 80
+          - 81
+        quotes:
+          - text: wherein knowledge and wisdom are concealed.
+            page: 80
+          - text: Alfather once came there and asked for a drink from the well, but he did not get it before he left one of his eyes as a pledge.
+            page: 80
+          - text: "Well know I, Odin, Where you hid your eye:"
+            page: 81
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:034f6f57a038ce9b
+  - id: s4
+    text:
+      en: He chooses fallen warriors for his hall, [[glossary:valhalla|Valhalla]], and gives poets the mead of poetry.
+      pl: Wybiera poległych wojowników do swego dworu, [[glossary:valhalla|Walhalli]], i daje poetom miód poezji.
+    cites:
+      - source: poetic-edda
+        work: grimnismol
+        passage: 8–9
+        volume: poetic-edda
+        pages:
+          - 129
+        quotes:
+          - text: Stands Valhall stretching wide; And there does Othin each day choose The men who have fallen in fight.
+          - text: Easy is it to know for him who to Othin Comes and beholds the hall
+      - source: prose-edda
+        work: brage
+        passage: "3"
+        volume: prose-edda
+        pages:
+          - 168
+        quotes:
+          - text: whoever drinks from it becomes a skald and sage
+      - source: prose-edda
+        work: brage
+        passage: "5"
+        volume: prose-edda
+        pages:
+          - 172
+        quotes:
+          - text: But Suttung's mead Odin gave to the asas and to those men who are able to make verses.
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:5f92baa081d0f03d
+  - id: s5
+    text:
+      en: At Ragnarok, the end of the world, the wolf [[glossary:fenrir|Fenrir]] kills him, and his son Vidar avenges him.
+      pl: W czasie Ragnarok, końca świata, zabija go wilk [[glossary:fenrir|Fenrir]], a syn Widar mści jego śmierć.
+    cites:
+      - source: poetic-edda
+        work: vafthruthnismol
+        passage: 52–53
+        volume: poetic-edda
+        pages:
+          - 123
+        quotes:
+          - text: What shall bring the doom of death to Othin
+          - text: The wolf shall fell the father of men, And this shall Vithar avenge
+      - source: poetic-edda
+        work: lokasenna
+        passage: "1"
+        volume: poetic-edda
+        pages:
+          - 192
+        quotes:
+          - text: and Vithar, the son of Othin
+      - source: prose-edda
+        work: gylfe
+        passage: "35"
+        volume: prose-edda
+        pages:
+          - 104
+        quotes:
+          - text: There he will lie until Ragnarok.
+      - source: prose-edda
+        work: gylfe
+        passage: "56"
+        volume: prose-edda
+        pages:
+          - 150
+          - 151
+        quotes:
+          - text: he advances against the Fenris-wolf.
+            page: 150
+          - text: The wolf swallows Odin, and thus causes his death
+            page: 151
+          - text: over the earth and burns up all the world
+            page: 151
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:7ab8405863aa4dbe
+myths:
+  - id: world
+    title:
+      en: The making of the world
+      pl: Stworzenie świata
+    claims:
+      - id: world-1
+        text:
+          en: Odin and his brothers Vili and Ve, the sons of Bur, kill the giant Ymir.
+          pl: Odyn i jego bracia Wili i We, synowie Bura, zabijają olbrzyma Ymira.
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "7"
+            volume: prose-edda
+            pages:
+              - 68
+            quotes:
+              - text: The sons of Bor slew the giant Ymer
+          - source: prose-edda
+            work: gylfe
+            passage: "6"
+            volume: prose-edda
+            pages:
+              - 68
+            quotes:
+              - text: This Bor married a woman whose name was Bestla, the daughter of the giant Bolthorn; they had three sons, — the one hight Odin, the other Vile, and the third Ve.
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:b666f9c50f30a444
+      - id: world-2
+        text:
+          en: They make the earth from his body and the sky from his skull.
+          pl: Z jego ciała tworzą ziemię, a z czaszki niebo.
+        cites:
+          - source: poetic-edda
+            work: grimnismol
+            passage: "40"
+            volume: poetic-edda
+            pages:
+              - 140
+            quotes:
+              - text: Out of Ymir’s flesh was fashioned the earth
+              - text: Of his skull the heavens high.
+          - source: prose-edda
+            work: gylfe
+            passage: "8"
+            volume: prose-edda
+            pages:
+              - 69
+            quotes:
+              - text: What was done then by the sons of Bor
+              - text: They took the body of Ymer, carried it into the midst of Ginungagap and made of him the earth.
+              - text: They took his skull and made thereof the sky
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:2c970bb65948957c
+      - id: world-3
+        text:
+          en: They set glowing sparks in the sky to light heaven and earth.
+          pl: Umieszczają na niebie żarzące się iskry, by oświetlały niebo i ziemię.
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "8"
+            volume: prose-edda
+            pages:
+              - 69
+            quotes:
+              - text: What was done then by the sons of Bor
+              - text: glowing sparks, that were loose and had been cast out from Muspelheim, and placed them in the midst of the boundless heaven, both above and below, to light up heaven and earth.
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:8cf4460c61651473
+      - id: world-4
+        text:
+          en: From his eyebrows they build Midgard, a stronghold around the earth against the giants.
+          pl: Z brwi Ymira budują Midgard, warownię wokół ziemi przeciw olbrzymom.
+        cites:
+          - source: poetic-edda
+            work: grimnismol
+            passage: 40–41
+            volume: poetic-edda
+            pages:
+              - 140
+              - 141
+            quotes:
+              - text: Out of Ymir’s flesh was fashioned the earth
+                page: 140
+              - text: Mithgarth the gods from his eyebrows made
+                page: 141
+          - source: prose-edda
+            work: gylfe
+            passage: "8"
+            volume: prose-edda
+            pages:
+              - 69
+              - 70
+            quotes:
+              - text: What was done then by the sons of Bor
+                page: 69
+              - text: against the attack of restless giants they built a burg within the sea and around the earth. For this purpose they used the giant Ymer's eyebrows, and they called the burg Midgard.
+                page: 70
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:1e7ddb90b156fa44
+      - id: world-5
+        text:
+          en: In the middle of the world they build [[glossary:asgard|Asgard]], where the gods live.
+          pl: Pośrodku świata budują [[glossary:asgard|Asgard]], w którym mieszkają bogowie.
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "9"
+            volume: prose-edda
+            pages:
+              - 72
+            quotes:
+              - text: the sons of Bor made for themselves in the middle of the world a burg, which is called Asgard
+              - text: There dwelt the gods and their race
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:8f79df6f4317f3d6
+      - id: world-6
+        text:
+          en: In the *Poetic Edda*, three gods find the man Ask and the woman Embla, who have neither soul nor sense.
+          pl: W *Eddzie poetyckiej* trzej bogowie znajdują mężczyznę Aska i kobietę Emblę, którzy nie mają ani duszy, ani rozumu.
+        cites:
+          - source: poetic-edda
+            work: voluspo
+            passage: 17–18
+            volume: poetic-edda
+            pages:
+              - 48
+            quotes:
+              - text: Then from the throng did three come forth, From the home of the gods, the mighty and gracious
+              - text: Ask and Embla,
+              - text: Soul they had not,
+              - text: sense they had not,
+          - source: prose-edda
+            work: gylfe
+            passage: "9"
+            volume: prose-edda
+            pages:
+              - 72
+            quotes:
+              - text: the man they called Ask, and the woman Embla.
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:00078bab57d00ead
+        flags:
+          - note: 'First mention (guide, section 3): "Ask and Embla" are named without saying who they are. The reader learns that they are a man and a woman only two sentences later, in world-8.'
+            by: checker
+            date: 2026-12-24
+            status: resolved
+      - id: world-7
+        text:
+          en: Odin gives them soul; the other two give them sense, heat and colour.
+          pl: Odyn daje im duszę, a dwaj pozostali – rozum, ciepło i barwę.
+        cites:
+          - source: poetic-edda
+            work: voluspo
+            passage: 17–18
+            volume: poetic-edda
+            pages:
+              - 48
+            quotes:
+              - text: Then from the throng did three come forth
+              - text: Ask and Embla,
+              - text: Soul gave Othin,
+              - text: sense gave Hönir,
+              - text: Heat gave Lothur
+              - text: and goodly hue.
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:a30b791c829b9940
+  - id: wisdom
+    title:
+      en: The search for wisdom
+      pl: W poszukiwaniu mądrości
+    claims:
+      - id: wisdom-1
+        text:
+          en: At the well of [[glossary:mimir|Mimir]], which holds knowledge and wisdom, Odin gives one of his eyes for a drink.
+          pl: Przy studni [[glossary:mimir|Mimira]], która kryje wiedzę i mądrość, Odyn oddaje za łyk jedno ze swoich oczu.
+        cites:
+          - source: poetic-edda
+            work: voluspo
+            passage: 28–29
+            volume: poetic-edda
+            pages:
+              - 53
+            quotes:
+              - text: Othin, I know where thine eye is hidden.
+              - text: Deep in the wide-famed well of Mimir
+          - source: prose-edda
+            work: gylfe
+            passage: "15"
+            volume: prose-edda
+            pages:
+              - 80
+              - 81
+            quotes:
+              - text: is the well of Mimer, wherein knowledge and wisdom are concealed.
+                page: 80
+              - text: Alfather once came there and asked for a drink from the well, but he did not get it before he left one of his eyes as a pledge.
+                page: 80
+              - text: "Well know I, Odin, Where you hid your eye:"
+                page: 81
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:6ceb069bda2067b1
+      - id: wisdom-2
+        text:
+          en: In the *Poetic Edda*, Odin tells how he hangs on a windy tree for nine nights, wounded with a spear.
+          pl: W *Eddzie poetyckiej* Odyn opowiada, jak przez dziewięć nocy wisi na owiewanym wiatrem drzewie, zraniony włócznią.
+        cites:
+          - source: poetic-edda
+            work: hovamol
+            passage: "139"
+            volume: poetic-edda
+            pages:
+              - 100
+            quotes:
+              - text: I ween that I hung on the windy tree, Hung there for nights full nine; With the spear I was wounded, and offered I was To Othin, myself to myself,
+                shown:
+                  en:
+                    text: |-
+                      I ween that I hung on the windy tree,
+                      Hung there for nights full nine;
+                      With the spear I was wounded, and offered I was
+                      To Othin, myself to myself,
+                  pl:
+                    text: |-
+                      Mniemam, że wisiałem na wietrznym drzewie,
+                      Wisiałem tam całe dziewięć nocy;
+                      Włócznią byłem zraniony i ofiarowany
+                      Odynowi, ja sam sobie samemu,
+                    ours: true
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:8090acc1c469fc2f
+        flags:
+          - note: "Which Polish quote? Lelewel's *Edda* of 1828 is the listed Polish printing, but its Hawamal is a set of excerpts (printed pages 89–96, scan pages 47–51, all read on the page images), and this stanza is not among them."
+            by: translator
+            lang: pl
+            date: 2026-12-24
+            status: resolved
+            answer: "Our own translation of Bellows, marked as ours, because no listed Polish printing has the stanza (standing rule of the owner, 2026-12-24)."
+      - id: wisdom-4
+        text:
+          en: The editor's notes to the poem name the tree as the ash [[glossary:yggdrasil|Yggdrasil]].
+          pl: Według przypisów edytora do tej pieśni tym drzewem jest jesion [[glossary:yggdrasil|Yggdrasil]].
+        cites:
+          - source: edition-notes
+            work: poetic-edda
+            passage: p. 60
+            volume: poetic-edda
+            pages:
+              - 100
+            quotes:
+              - text: "The windy tree: the ash Yggdrasil"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:6109694bac91c331
+      - id: wisdom-5
+        text:
+          en: With a shriek he takes up the [[glossary:runes|runes]] and falls back.
+          pl: Z krzykiem Odyn podnosi [[glossary:runes|runy]] i upada do tyłu.
+        cites:
+          - source: poetic-edda
+            work: hovamol
+            passage: "140"
+            volume: poetic-edda
+            pages:
+              - 101
+            quotes:
+              - text: I took up the runes, shrieking I took them, And forthwith back I fell.
+          - source: poetic-edda
+            work: hovamol
+            passage: "139"
+            volume: poetic-edda
+            pages:
+              - 100
+            quotes:
+              - text: offered I was To Othin, myself to myself
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:2f20cf51e05e03a2
+        flags:
+          - note: 'Special term (guide, section 5): "runes" stands here for the first time and is nowhere explained, neither in the sentence nor by a glossary entry. A listed source has an explanation: Bellows''s note to Voluspo 60 says that the runes "were both magic signs, generally carved on wood, and sung or spoken charms" (poetic-edda, printed page 25, scan page 65). Should the page explain the word, or is it familiar enough?'
+            by: checker
+            date: 2026-12-24
+            status: resolved
+      - id: wisdom-6
+        text:
+          en: Then he begins to thrive and to gain wisdom.
+          pl: Wtedy zaczyna rozkwitać i zdobywać mądrość.
+        cites:
+          - source: poetic-edda
+            work: hovamol
+            passage: "142"
+            volume: poetic-edda
+            pages:
+              - 101
+            quotes:
+              - text: Then began I to thrive, and wisdom to get
+          - source: poetic-edda
+            work: hovamol
+            passage: "139"
+            volume: poetic-edda
+            pages:
+              - 100
+            quotes:
+              - text: offered I was To Othin, myself to myself
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:a8e3492c2e7da9d3
+      - id: wisdom-7
+        text:
+          en: Under the name Gagnrad, Odin visits the giant Vafthrudnir to match their wisdom.
+          pl: Odyn pod imieniem Gagnrad odwiedza olbrzyma Wafthrudnira, by zmierzyć się z nim na mądrość.
+        cites:
+          - source: poetic-edda
+            work: vafthruthnismol
+            passage: "1"
+            volume: poetic-edda
+            pages:
+              - 109
+            quotes:
+              - text: "Othin spake: 1. “Counsel me, Frigg, for I long to fare, And Vafthruthnir fain would find; In wisdom old with the giant wise Myself would I seek to match."
+          - source: poetic-edda
+            work: vafthruthnismol
+            passage: "8"
+            volume: poetic-edda
+            pages:
+              - 110
+            quotes:
+              - text: "Othin spake: 8. “Gagnrath they call me, and thirsty I come From a journey hard to thy hall"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:115c260f3ac52996
+      - id: wisdom-8
+        text:
+          en: The giant will let him leave only if he proves the wiser.
+          pl: Olbrzym pozwoli mu odejść tylko wtedy, gdy Odyn okaże się mądrzejszy.
+        cites:
+          - source: poetic-edda
+            work: vafthruthnismol
+            passage: "7"
+            volume: poetic-edda
+            pages:
+              - 110
+            quotes:
+              - text: "Vafthruthnir spake: 7. “Who is the man that speaks to me"
+              - text: Forth from our dwelling thou never shalt fare, Unless wiser than I thou art.
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:6af06fe2f9b0271a
+      - id: wisdom-9
+        text:
+          en: At the end the giant admits that Odin is always the wiser.
+          pl: Na koniec olbrzym przyznaje, że Odyn zawsze jest mądrzejszy.
+        cites:
+          - source: poetic-edda
+            work: vafthruthnismol
+            passage: "55"
+            volume: poetic-edda
+            pages:
+              - 123
+            quotes:
+              - text: "Vafthruthnir spake: 55. “No man can tell"
+              - text: With Othin in knowledge now have I striven, And ever the wiser thou art.
+                shown:
+                  en:
+                    text: |-
+                      With Othin in knowledge now have I striven,
+                      And ever the wiser thou art.
+          - source: edda-lelewel
+            work: ed-1828
+            passage: p. 25
+            volume: edda-lelewel-1828
+            pages:
+              - 15
+            quotes:
+              - text: Ty zawsze najmędrszy z ludzi!
+                fromImage: true
+                shown:
+                  pl:
+                    text: Ty zawsze najmędrszy z ludzi!
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:58ed183fb846574c
+        flags:
+          - note: "The Polish quote began in the middle of a sentence. In the print (Lelewel 1828, page 25) „moją wymową” belongs to „wynurzyłem”, which the quote left out, so „gdym się z Odynem rozpierał, moją wymową” had no main clause and said something else. Should the quote be longer, or only its last sentence?"
+            by: checker
+            lang: pl
+            date: 2026-12-24
+            status: resolved
+            answer: "Only the last sentence, „Ty zawsze najmędrszy z ludzi!”: it is whole, and it is what the statement beside it says (standing rule of the owner, 2026-12-24)."
+  - id: mead
+    title:
+      en: The mead of poetry
+      pl: Miód poezji
+    claims:
+      - id: mead-1
+        text:
+          en: The giant Suttung owns a mead that makes whoever drinks it a poet.
+          pl: Olbrzym Suttung ma miód pitny, który czyni poetą każdego, kto się go napije.
+        cites:
+          - source: prose-edda
+            work: brage
+            passage: "3"
+            volume: prose-edda
+            pages:
+              - 168
+            quotes:
+              - text: thus was produced such mead that whoever drinks from it becomes a skald and sage.
+          - source: prose-edda
+            work: brage
+            passage: "4"
+            volume: prose-edda
+            pages:
+              - 169
+            quotes:
+              - text: the giant Suttung
+              - text: Suttung brought the mead home with him
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:8d2e4292b84fd475
+        flags:
+          - note: 'The two translations of the Prose Edda differ. Anderson: whoever drinks the mead "becomes a skald and sage". Neckel and Niedner: "Skalde oder Gelehrter", a poet or a scholar (juengere-edda, scan pages 127-128). The guide (section 2, rule 7) says not to use Anderson''s reading where the two disagree. Should "and a sage" be dropped, or is the difference small enough to keep it?'
+            by: checker
+            date: 2026-12-24
+            status: resolved
+      - id: mead-2
+        text:
+          en: He hides it and sets his daughter Gunnlod to guard it.
+          pl: Ukrywa go, a na straży stawia swoją córkę Gunnlod.
+        cites:
+          - source: prose-edda
+            work: brage
+            passage: "4"
+            volume: prose-edda
+            pages:
+              - 169
+            quotes:
+              - text: Suttung brought the mead home with him, and hid it in a place called Hnitbjorg. He set his daughter Gunlad to guard it.
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:809007e94473a27d
+      - id: mead-5
+        text:
+          en: Odin turns into a serpent and creeps to her through a hole bored in rock.
+          pl: Odyn zamienia się w węża i wpełza do niej przez otwór wywiercony w skale.
+        cites:
+          - source: prose-edda
+            work: brage
+            passage: "5"
+            volume: prose-edda
+            pages:
+              - 170
+              - 171
+            quotes:
+              - text: Odin called himself Bolverk.
+                page: 170
+              - text: requested Bauge to bore a hole through the rock
+                page: 171
+              - text: Bolverk changed himself into the likeness of a serpent and crept into the auger-hole.
+                page: 171
+              - text: Bolverk went to where Gunlad was, and shared
+                page: 171
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:22dfdf156307b92e
+      - id: mead-6
+        text:
+          en: He shares Gunnlod's bed for three nights, and she promises him three draughts.
+          pl: Przez trzy noce dzieli łoże z Gunnlod, a ona obiecuje mu trzy hausty miodu.
+        cites:
+          - source: prose-edda
+            work: brage
+            passage: "5"
+            volume: prose-edda
+            pages:
+              - 170
+              - 171
+              - 172
+            quotes:
+              - text: Odin called himself Bolverk.
+                page: 170
+              - text: Bolverk went to where Gunlad was, and shared
+                page: 171
+              - text: her couch for three nights. She then promised to give him three draughts from the mead.
+                page: 172
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:176d40a1b88488d7
+      - id: mead-7
+        text:
+          en: With them he drinks all the mead.
+          pl: Trzema haustami Odyn wypija cały miód.
+        cites:
+          - source: prose-edda
+            work: brage
+            passage: "5"
+            volume: prose-edda
+            pages:
+              - 170
+              - 172
+            quotes:
+              - text: Odin called himself Bolverk.
+                page: 170
+              - text: With the first draught he emptied Odrarer, in the second Bodn, and in the third Son, and thus he had all the mead.
+                page: 172
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:04ce05d70190c4cb
+      - id: mead-8
+        text:
+          en: As an eagle he flies to Asgard and spits the mead into jars.
+          pl: Pod postacią orła leci do Asgardu i wypluwa miód do dzbanów.
+        cites:
+          - source: prose-edda
+            work: brage
+            passage: "5"
+            volume: prose-edda
+            pages:
+              - 172
+            quotes:
+              - text: Then he took on the guise of an eagle, and flew off as fast as he could.
+              - text: When Odin reached Asgard, he spewed the mead up into the jars.
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:be3cd42c766ec8e7
+      - id: mead-9
+        text:
+          en: He gives it to the gods and to people who can make verses.
+          pl: Daje go bogom oraz tym ludziom, którzy potrafią układać wiersze.
+        cites:
+          - source: prose-edda
+            work: brage
+            passage: "5"
+            volume: prose-edda
+            pages:
+              - 172
+            quotes:
+              - text: But Suttung's mead Odin gave to the asas and to those men who are able to make verses.
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:9b1ede635f85a13c
+      - id: mead-11
+        text:
+          en: In the *Poetic Edda*, he leaves Gunnlod in grief.
+          pl: W *Eddzie poetyckiej* zostawia Gunnlod pogrążoną w smutku.
+        cites:
+          - source: poetic-edda
+            work: hovamol
+            passage: "110"
+            volume: poetic-edda
+            pages:
+              - 92
+            quotes:
+              - text: On his ring swore Othin the oath
+              - text: And Gunnloth to grief he left.
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:147436707f1791da
+        flags:
+          - note: 'Tense (guide, section 5): a myth is told in the present tense, and this sentence is in the past ("left").'
+            by: checker
+            date: 2026-12-24
+            status: resolved
+  - id: hall
+    title:
+      en: The lord of Valhalla
+      pl: Pan Walhalli
+    claims:
+      - id: hall-1
+        text:
+          en: In Valhalla, as one poem of the *Poetic Edda* tells, Odin each day chooses men who have fallen in battle.
+          pl: W Walhalli, jak mówi jedna z pieśni *Eddy poetyckiej*, Odyn każdego dnia wybiera wojowników poległych w bitwie.
+        cites:
+          - source: poetic-edda
+            work: grimnismol
+            passage: "8"
+            volume: poetic-edda
+            pages:
+              - 129
+            quotes:
+              - text: Stands Valhall stretching wide; And there does Othin each day choose The men who have fallen in fight.
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:389540a4dcf5cd58
+      - id: hall-2
+        text:
+          en: The same poem also says that [[freyja|Freyja]] chooses half of the dead, and Odin has the other half.
+          pl: Ta sama pieśń mówi też, że [[freyja|Freja]] wybiera połowę zmarłych, a drugą połowę ma Odyn.
+        cites:
+          - source: poetic-edda
+            work: grimnismol
+            passage: "8"
+            volume: poetic-edda
+            pages:
+              - 129
+            quotes:
+              - text: And there does Othin each day choose The men who have fallen in fight.
+          - source: poetic-edda
+            work: grimnismol
+            passage: "14"
+            volume: poetic-edda
+            pages:
+              - 130
+              - 131
+            quotes:
+              - text: The ninth is Folkvang, where Freyja decrees
+                page: 130
+              - text: The half of the dead each day does she choose, And half does Othin have.
+                page: 131
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:d05f8381ff11fdf9
+      - id: hall-3
+        text:
+          en: He sends the [[glossary:valkyries|Valkyries]] to every battle, where they choose who is to die.
+          pl: Na każdą bitwę posyła [[glossary:valkyries|walkirie]], a one wybierają tam, kto ma zginąć.
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "37"
+            volume: prose-edda
+            pages:
+              - 108
+            quotes:
+              - text: These are called valkyries. Odin sends them to all battles, where they choose those who are to be slain, and rule over the victory.
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:649a28ef07571dc8
+      - id: hall-4
+        text:
+          en: The heroes in his hall fight each other every day, and then all are healed.
+          pl: Bohaterowie w jego dworze codziennie walczą ze sobą, a potem wszyscy są znów zdrowi.
+        cites:
+          - source: poetic-edda
+            work: vafthruthnismol
+            passage: "41"
+            volume: poetic-edda
+            pages:
+              - 119
+              - 120
+            quotes:
+              - text: The heroes all in Othin’s hall Each day to fight go forth
+                page: 119
+              - text: They fell each other, and fare from the fight All healed full soon to sit.
+                page: 120
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:ccb7a0174103931f
+      - id: hall-5
+        text:
+          en: Odin feeds the wolves Geri and Freki but lives on wine alone.
+          pl: Odyn karmi wilki Geriego i Frekiego, ale sam żywi się tylko winem.
+        cites:
+          - source: poetic-edda
+            work: grimnismol
+            passage: "19"
+            volume: poetic-edda
+            pages:
+              - 132
+            quotes:
+              - text: Freki and Geri does Heerfather feed
+              - text: But on wine alone does the weapon-decked god, Othin, forever live.
+          - source: prose-edda
+            work: gylfe
+            passage: "39"
+            volume: prose-edda
+            pages:
+              - 113
+            quotes:
+              - text: The food that is placed on kis table ke gives to kis two wolves, wkick kigkt Gere and Freke.
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:2c7ec108f6e20b8e
+      - id: hall-7
+        text:
+          en: Two ravens, Hugin and Munin, tell him all that they see and hear.
+          pl: Dwa kruki, Hugin i Munin, opowiadają mu o wszystkim, co widzą i słyszą.
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "39"
+            volume: prose-edda
+            pages:
+              - 113
+            quotes:
+              - text: Two ravens sit on Odin's skoulders, and bring to kis ears all tkat tkey kear and see. Tkeir names are Hugin and Munin.
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:338e804d99650346
+      - id: hall-6
+        text:
+          en: Each day Hugin and Munin fly over the earth, and Odin says that he fears for them.
+          pl: Każdego dnia Hugin i Munin latają nad ziemią, a Odyn mówi, że się o nie lęka.
+        cites:
+          - source: poetic-edda
+            work: grimnismol
+            passage: "20"
+            volume: poetic-edda
+            pages:
+              - 132
+            quotes:
+              - text: O’er Mithgarth Hugin and Munin both Each day set forth to fly ; For Hugin I fear lest he come not home, But for Munin my care is more.
+                shown:
+                  en:
+                    text: |-
+                      O’er Mithgarth Hugin and Munin both
+                      Each day set forth to fly;
+                      For Hugin I fear lest he come not home,
+                      But for Munin my care is more.
+          - source: poetic-edda
+            work: grimnismol
+            passage: "53"
+            volume: poetic-edda
+            pages:
+              - 145
+            quotes:
+              - text: now Othin behold !
+          - source: edda-lelewel
+            work: ed-1828
+            passage: p. 28
+            volume: edda-lelewel-1828
+            pages:
+              - 17
+            quotes:
+              - text: Hugin (myśl) i Munin (pamięć) latają codzień po ziemskiéj posadzie. Lękam się o Hugina, że niepowraca, więcéj się trwożę o Munina
+                fromImage: true
+                shown:
+                  pl:
+                    text: Hugin (myśl) i Munin (pamięć) latają co dzień po ziemskiej posadzie. Lękam się o Hugina, że nie powraca, więcej się trwożę o Munina.
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:6e14ef4ce23ccd2f
+      - id: hall-8
+        text:
+          en: From the high seat Hlidskjalf in Asgard, he looks over all the worlds.
+          pl: Z wysokiego tronu Hlidskjalf w Asgardzie spogląda na wszystkie światy.
+        cites:
+          - source: poetic-edda
+            work: grimnismol
+            passage: "1"
+            volume: poetic-edda
+            pages:
+              - 126
+            quotes:
+              - text: Othin and Frigg sat in Hlithskjolf and looked over all the worlds.
+          - source: prose-edda
+            work: gylfe
+            passage: "9"
+            volume: prose-edda
+            pages:
+              - 72
+              - 73
+            quotes:
+              - text: In Asgard is a place called Hlidskjalf, and when
+                page: 72
+              - text: Odin seated himself there in the high-seat, he saw over the whole world
+                page: 73
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:56212993d4c7216d
+  - id: baldr-death
+    title:
+      en: The death of Baldr
+      pl: Śmierć Baldura
+    claims:
+      - id: baldr-1
+        text:
+          en: Odin's son Baldr has evil dreams.
+          pl: Baldur, syn Odyna, ma złe sny.
+        cites:
+          - source: poetic-edda
+            work: voluspo
+            passage: "32"
+            volume: poetic-edda
+            pages:
+              - 54
+            quotes:
+              - text: I saw for Baldr, the bleeding god, The son of Othin
+          - source: poetic-edda
+            work: baldrs-draumar
+            passage: "1"
+            volume: poetic-edda
+            pages:
+              - 236
+            quotes:
+              - text: Why baleful dreams to Baldr had come.
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:c50911a290cd5e89
+      - id: baldr-2
+        text:
+          en: Odin rides [[glossary:sleipnir|Sleipnir]] down to the world of the dead and wakes a wise-woman from her grave with magic.
+          pl: Odyn jedzie na [[glossary:sleipnir|Sleipnirze]] w dół, do świata zmarłych, i czarami budzi wieszczkę z grobu.
+        cites:
+          - source: poetic-edda
+            work: baldrs-draumar
+            passage: 2–4
+            volume: poetic-edda
+            pages:
+              - 236
+            quotes:
+              - text: Then Othin rose, the enchanter old, And the saddle he laid on Sleipnir’s back; Thence rode he down to Niflhel deep
+              - text: was the wise-woman’s grave ; Magic he spoke and mighty charms, Till spell-bound she rose, and in death she spoke
+          - source: poetic-edda
+            work: vafthruthnismol
+            passage: "43"
+            volume: poetic-edda
+            pages:
+              - 120
+            quotes:
+              - text: to Niflhel beneath, The home where dead men dwell.
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:edd8142a46dd537b
+      - id: baldr-3
+        text:
+          en: She tells him that the blind god Hod will kill Baldr, and that Odin's son Vali will avenge him.
+          pl: Wieszczka mówi mu, że Baldura zabije niewidomy bóg Hod, a pomści go syn Odyna, Wali.
+        cites:
+          - source: poetic-edda
+            work: baldrs-draumar
+            passage: 9–11
+            volume: poetic-edda
+            pages:
+              - 238
+              - 239
+            quotes:
+              - text: "The Wise-Woman spake: 9. “Hoth thither bears"
+                page: 238
+              - text: of Baldr become,
+                page: 238
+              - text: Who shall vengeance win for the evil work
+                page: 238
+              - text: Rind bears Vali in Vestrsalir, And one night old fights Othin’s son
+                page: 238
+              - text: Till the slayer of Baldr he brings to the flames.
+                page: 239
+          - source: prose-edda
+            work: gylfe
+            passage: "28"
+            volume: prose-edda
+            pages:
+              - 97
+            quotes:
+              - text: Hoder higlit one of the asas, who is blind
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:612effd753506f4e
+        flags:
+          - note: 'First mention (guide, section 3): Hod is named here without saying who he is. The page explains it one sentence later ("the blind god Hod").'
+            by: checker
+            date: 2026-12-24
+            status: resolved
+      - id: baldr-4
+        text:
+          en: Guided by [[loki|Loki]], Hod shoots mistletoe at Baldr and kills him.
+          pl: Kierowany przez [[loki|Lokiego]], Hod strzela do Baldura jemiołą i zabija go.
+        cites:
+          - source: poetic-edda
+            work: voluspo
+            passage: "33"
+            volume: poetic-edda
+            pages:
+              - 55
+            quotes:
+              - text: Came a harmful shaft that Hoth should hurl
+          - source: prose-edda
+            work: gylfe
+            passage: "50"
+            volume: prose-edda
+            pages:
+              - 140
+            quotes:
+              - text: Hoder took the mistletoe and shot at Balder under the guidance of Loke. The dart pierced him and he fell dead to the ground.
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:622c4c0f0922aa97
+      - id: baldr-5
+        text:
+          en: Odin grieves most, because he best understands what the gods have lost.
+          pl: Odyn boleje najbardziej, bo najlepiej rozumie, co bogowie utracili.
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "50"
+            volume: prose-edda
+            pages:
+              - 141
+            quotes:
+              - text: Odin took this misfortune most to heart, since he best comprehended how great a loss and injury the fall of Balder was to the asas.
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:06829670af5de8a6
+      - id: baldr-7
+        text:
+          en: "[[hel|Hel]], who gives homes to those who die of sickness or old age, promises to release Baldr if all things weep for him."
+          pl: "[[hel|Hel]], która daje dom tym, co umierają z choroby lub ze starości, obiecuje wypuścić Baldura, jeśli wszystko po nim zapłacze."
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "34"
+            volume: prose-edda
+            pages:
+              - 100
+            quotes:
+              - text: Hel he cast into
+              - text: she should appoint abodes to them that are sent to her, namely, those who die from sickness or old age.
+          - source: prose-edda
+            work: gylfe
+            passage: "52"
+            volume: prose-edda
+            pages:
+              - 144
+            quotes:
+              - text: If all things, said she, both quick and dead, will weep for him, then he shall go back to the asas, but if anything refuses to shed tears, then he shall remain with Hel.
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:1454533940e3ad65
+      - id: baldr-8
+        text:
+          en: The giantess Thok refuses, and he stays with Hel.
+          pl: Olbrzymka Thok odmawia i Baldur zostaje u Hel.
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "53"
+            volume: prose-edda
+            pages:
+              - 144
+            quotes:
+              - text: a giantess (gygr= ogress) whose name was Thok.
+              - text: Let Hel keep what she has!
+          - source: prose-edda
+            work: gylfe
+            passage: "54"
+            volume: prose-edda
+            pages:
+              - 145
+            quotes:
+              - text: standing in the way of his being loosed from Hel.
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:a536af9e0648f22a
+      - id: baldr-9
+        text:
+          en: Vali soon kills his brother's slayer.
+          pl: Wkrótce Wali uśmierca zabójcę swego brata.
+        cites:
+          - source: poetic-edda
+            work: hyndluljoth
+            passage: "30"
+            volume: poetic-edda
+            pages:
+              - 267
+            quotes:
+              - text: When Baldr o’er the hill of death was bowed ; And this to avenge was Vali swift, When his brother’s slayer soon he slew.
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:c6f489328ea9be84
+  - id: end
+    title:
+      en: The end of the world
+      pl: Koniec świata
+    claims:
+      - id: end-1
+        text:
+          en: The gods have bound Fenrir, and he lies in his fetters until Ragnarok.
+          pl: Bogowie związali Fenrira, a on leży w więzach aż do Ragnarok.
+        cites:
+          - source: poetic-edda
+            work: lokasenna
+            passage: "1"
+            volume: poetic-edda
+            pages:
+              - 192
+            quotes:
+              - text: the wolf Fenrir had bitten off his other hand when they had bound him
+          - source: prose-edda
+            work: gylfe
+            passage: "35"
+            volume: prose-edda
+            pages:
+              - 104
+            quotes:
+              - text: There he will lie until Ragnarok.
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:5481a19f6aa1143c
+      - id: end-2
+        text:
+          en: Prophecies say that he will be the death of Odin.
+          pl: Przepowiednie mówią, że przyniesie śmierć Odynowi.
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "35"
+            volume: prose-edda
+            pages:
+              - 104
+            quotes:
+              - text: they would not stain them with the blood of the wolf, though prophecies foretell that he must become the bane of Odin.
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:172421a3712f550b
+      - id: end-3
+        text:
+          en: When Ragnarok comes, Odin rides to Mimir's well to ask for advice.
+          pl: Gdy nadchodzi Ragnarok, Odyn jedzie do studni Mimira prosić o radę.
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "55"
+            volume: prose-edda
+            pages:
+              - 148
+            quotes:
+              - text: "RAGNAROK. 55. Then said Ganglere: What tidings are to be told of"
+          - source: prose-edda
+            work: gylfe
+            passage: "56"
+            volume: prose-edda
+            pages:
+              - 150
+            quotes:
+              - text: Odin rides to Mimer's well to ask advice of Mimer for himself and his folk.
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:23ae457183c02bb7
+      - id: end-4
+        text:
+          en: With a golden helmet and his spear [[glossary:gungnir|Gungnir]], he rides first against the wolf.
+          pl: Jedzie pierwszy przeciw wilkowi, w złotym hełmie i ze swoją włócznią [[glossary:gungnir|Gungnir]].
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "56"
+            volume: prose-edda
+            pages:
+              - 150
+            quotes:
+              - text: Odin rides first; with his golden helmet, resplendent byrnie, and his spear Gungner, he advances against the Fenris-wolf.
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:300dec01039ea3d1
+      - id: end-5
+        text:
+          en: The wolf swallows him, and he dies.
+          pl: Wilk go połyka i Odyn ginie.
+        cites:
+          - source: poetic-edda
+            work: vafthruthnismol
+            passage: 52–53
+            volume: poetic-edda
+            pages:
+              - 123
+            quotes:
+              - text: What shall bring the doom of death to Othin
+              - text: The wolf shall fell the father of men
+          - source: prose-edda
+            work: gylfe
+            passage: "56"
+            volume: prose-edda
+            pages:
+              - 151
+            quotes:
+              - text: The wolf swallows Odin, and thus causes his death
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:c99f26113d39a751
+      - id: end-6
+        text:
+          en: In one poem of the *Poetic Edda* his son Vidar stabs the wolf to the heart; in another he tears its jaws apart.
+          pl: W jednej z pieśni *Eddy poetyckiej* syn Odyna Widar przebija wilkowi serce; w innej rozdziera mu paszczę.
+        cites:
+          - source: poetic-edda
+            work: voluspo
+            passage: "54"
+            volume: poetic-edda
+            pages:
+              - 63
+            quotes:
+              - text: "Vithar, to fight with the foaming wolf; In the giant’s son does he thrust his sword Full to the heart: his father is avenged."
+          - source: poetic-edda
+            work: vafthruthnismol
+            passage: "53"
+            volume: poetic-edda
+            pages:
+              - 123
+            quotes:
+              - text: And this shall Vithar avenge ; The terrible jaws shall he tear apart, And so the wolf shall he slay.
+          - source: poetic-edda
+            work: lokasenna
+            passage: "1"
+            volume: poetic-edda
+            pages:
+              - 192
+            quotes:
+              - text: and Vithar, the son of Othin
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:98ee4429e9f9c32c
+        flags:
+          - note: 'Sensitive content (guide, section 6: no detail of the body): "stabs the wolf to the heart" and "tears its jaws apart" say how the wolf is killed. Both are in the poems, and the difference between them is the point of the sentence. Is this wording acceptable, or should it say only that the poems tell the killing differently?'
+            by: checker
+            date: 2026-12-24
+            status: resolved
+            answer: "Keep the sentence (owner, 2026-12-24)."
+      - id: end-7
+        text:
+          en: After the fire that burns the world, Vidar and Vali live in the home of the gods.
+          pl: Po pożarze, który spala świat, Widar i Wali mieszkają w domu bogów.
+        cites:
+          - source: poetic-edda
+            work: vafthruthnismol
+            passage: "51"
+            volume: poetic-edda
+            pages:
+              - 122
+            quotes:
+              - text: In the gods’ home Vithar and Vali shall dwell, When the fires of Surt have sunk
+          - source: prose-edda
+            work: gylfe
+            passage: "56"
+            volume: prose-edda
+            pages:
+              - 151
+            quotes:
+              - text: over the earth and burns up all the world
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:8c179e32daa0ca0d
+      - id: end-8
+        text:
+          en: Baldr and Hod come back from the realm of Hel.
+          pl: Baldur i Hod wracają z krainy Hel.
+        cites:
+          - source: poetic-edda
+            work: voluspo
+            passage: "62"
+            volume: poetic-edda
+            pages:
+              - 65
+            quotes:
+              - text: and Baldr comes back;
+              - text: Baldr and Hoth dwell
+          - source: prose-edda
+            work: gylfe
+            passage: "58"
+            volume: prose-edda
+            pages:
+              - 156
+            quotes:
+              - text: Then come Balder and Hoder from Hel.
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:ddeeb85e63801234
+variants:
+  - id: v-king
+    of: s1
+    title:
+      en: A chief in Asia
+      pl: Wódz w Azji
+    claims:
+      - id: v-king-1
+        text:
+          en: In the *Heimskringla*, Odin is a chief in Asgard, the chief city of a land in Asia.
+          pl: W *Heimskringli* Odyn jest wodzem w Asgardzie, głównym mieście pewnego kraju w Azji.
+        cites:
+          - source: heimskringla
+            work: ynglinga-saga
+            passage: "2"
+            volume: heimskringla-1
+            pages:
+              - 241
+            quotes:
+              - text: The country east of the Tanaquisl in Asia was
+              - text: called Asaland, or Asaheim, and the chief city in that
+              - text: land was called Asgaard.
+              - text: In that city was a chief
+              - text: called Odin, and it was a great place for sacrifice.
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:0c7faa4e36b8a152
+      - id: v-king-2
+        text:
+          en: "[[skadi|Skadi]] leaves her husband [[njord|Njord]] and marries him."
+          pl: "[[skadi|Skadi]] opuszcza swojego męża [[njord|Njorda]] i wychodzi za Odyna."
+        cites:
+          - source: heimskringla
+            work: ynglinga-saga
+            passage: "9"
+            volume: heimskringla-1
+            pages:
+              - 247
+            quotes:
+              - text: Niord took a wife called Skada
+              - text: live with him, but married afterwards Odin, and had
+              - text: many sons by him
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:184756a45861b9fc
+  - id: v-saxo
+    of: s1
+    title:
+      en: Odin in Saxo
+      pl: Odyn u Saxo Gramatyka
+    claims:
+      - id: v-saxo-1
+        text:
+          en: Saxo's *Danish History* tells of one Odin whom all Europe falsely honours as a god.
+          pl: "*Gesta Danorum* Saxo Gramatyka opowiadają o pewnym Odynie, którego cała Europa niesłusznie czci jako boga."
+        cites:
+          - source: saxo
+            passage: 1 p. 30
+            volume: saxo
+            pages:
+              - 166
+            quotes:
+              - text: At this time there was one Odin, who was credited over all Europe with the honour, which was false, of godhead
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:f79dc05397d54c19
+        flags:
+          - note: 'The heading of this variant, "A false god", gives Saxo''s verdict as if it were the page''s own (guide, section 5: no judgement; section 7: a variant is attributed). The sentence itself names Saxo. Should the heading be neutral, for example "Odin in Saxo"?'
+            by: checker
+            date: 2026-12-24
+            status: resolved
+  - id: v-humans
+    of: world-6
+    title:
+      en: People from trees
+      pl: Ludzie z drzew
+    claims:
+      - id: v-humans-1
+        text:
+          en: In the *Prose Edda*, Odin and his brothers find two trees by the sea and make people of them.
+          pl: W *Eddzie prozaicznej* Odyn i jego bracia znajdują nad morzem dwa drzewa i czynią z nich ludzi.
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "6"
+            volume: prose-edda
+            pages:
+              - 68
+            quotes:
+              - text: This Bor married a woman whose name was Bestla, the daughter of the giant Bolthorn; they had three sons, — the one hight Odin, the other Vile, and the third Ve.
+          - source: prose-edda
+            work: gylfe
+            passage: "9"
+            volume: prose-edda
+            pages:
+              - 72
+            quotes:
+              - text: As Bor's sons went along the sea-strand, they found two trees. These trees they took up and made men of them.
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:9943dbeeb00010df
+      - id: v-humans-2
+        text:
+          en: All people descend from this pair, Ask and Embla.
+          pl: Od tej pary, Aska i Embli, pochodzą wszyscy ludzie.
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "9"
+            volume: prose-edda
+            pages:
+              - 72
+            quotes:
+              - text: the man they called Ask, and the woman Embla. From them all mankind is descended
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:1550382fe7455fd6
+        flags:
+          - note: 'Two versions may be mixed here (guide, section 7, rule 6). The two sentences before this one give the Poetic Edda''s story, with Odin, Hönir and Lothur. This one comes from the Prose Edda''s story, with Odin and his brothers, which the page gives as a variant ("People from trees"). The passage supports the sentence, but the reader is not told that the source changes. Should the sentence name the Prose Edda or move to the variant?'
+            by: checker
+            date: 2026-12-24
+            status: resolved
+  - id: v-avenger
+    of: baldr-9
+    title:
+      en: The avenger's death
+      pl: Śmierć mściciela
+    claims:
+      - id: v-avenger-1
+        text:
+          en: In Saxo's *Danish History*, the avenger of Baldr is Boe, Odin's son by Rinda.
+          pl: W *Gesta Danorum* Saxo Gramatyka mścicielem Baldura jest Boe, syn Odyna i Rindy.
+        cites:
+          - source: saxo
+            passage: 3 p. 99
+            volume: saxo
+            pages:
+              - 235
+            quotes:
+              - text: But Odin, now that he had regained the emblems of godhead
+              - text: Then finding that Boe, his son by Rinda, was enamoured of the hardships of war, he called him, and bade him bear in mind the slaying of his brother
+              - text: take vengeance on the murderers of Balder
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:cdae03431d9ed9ae
+      - id: v-avenger-2
+        text:
+          en: He wins, but dies of his wounds the next day.
+          pl: Zwycięża, ale następnego dnia umiera od ran.
+        cites:
+          - source: saxo
+            passage: 3 p. 100
+            volume: saxo
+            pages:
+              - 236
+            quotes:
+              - text: Boe in battle and was killed ; but small joy the victory gave Boe.
+              - text: to perish next day of the pain of his wounds.
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:a35a18c8035925d1
+  - id: v-death
+    of: end-5
+    title:
+      en: A death in bed
+      pl: Śmierć w łożu
+    claims:
+      - id: v-death-1
+        text:
+          en: In the *Heimskringla*, Odin dies in his bed in Sweden, after having himself marked with the point of a spear.
+          pl: W *Heimskringli* Odyn umiera w Szwecji we własnym łożu, a przed śmiercią każe się naznaczyć ostrzem włóczni.
+        cites:
+          - source: heimskringla
+            work: ynglinga-saga
+            passage: "10"
+            volume: heimskringla-1
+            pages:
+              - 248
+            quotes:
+              - text: Odin died in his bed in Sweden ; and when he was near his death he made himself be marked with the point of a spear
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:e0338c22b8b15266
+flags:
+  - note: "A son with a page of his own is missing. Tyr is one of the 14 Norse gods of the site, and the German Edda calls him a son of Odin (Dichtersprache 9, juengere-edda, scan page 149), in the same list that the page uses for Hod. In the Hymiskvitha of the Poetic Edda he calls the giant Hymir his father; Bellows's note there says that he is elsewhere spoken of as a son of Othin. Should Tyr be listed among the children, here or as a variant, or be left for his own page?"
+    by: checker
+    date: 2026-12-24
+    status: resolved
+    answer: "Leave it to Tyr's own page (owner, 2026-12-24)."
+  - note: 'Sizes (guide, sections 3 and 4.1). Three stories are longer than the target of 3 to 8 sentences: "The search for wisdom" (9), "The mead of poetry" (11) and "The death of Baldr" (9); none is above 160 words. Seven sentences rest on three or four citations, where the guide says to split: s2, s4, s5, world-1, wisdom-5, hall-6 and end-6 (in hall-6 one of them is only for the Polish quote). Is this acceptable, as these are targets?'
+    by: checker
+    date: 2026-12-24
+    status: resolved
+  - note: "Three or more citations on one sentence, where the guide (section 3) says to split: s2 (3), s4 (3), s5 (4), hall-6 (3, one of them only for the Polish quote) and end-6 (3). Every part of these sentences is carried. Is this acceptable, as it is a target? The lengths of the stories, which an earlier flag named, are now within the targets."
+    by: checker
+    date: 2026-12-24
+    status: resolved
+    answer: "Accepted as they are (owner, 2026-12-24)."
+  - note: "Polish names and words. This is the first Norse page in Polish, and section 12 of the guide gives no form for figures who are not among the 14 gods. Which spelling do they take, and which Polish words stand for the things that come back on later pages?"
+    by: translator
+    lang: pl
+    date: 2026-12-24
+    status: resolved
+    answer: "Polish spelling without the Old Norse marks, in line with Odyn and Freja: w for v (Wili, We, Wali, Widar, Wafthrudnir, Walhalla, walkirie), and Ragnarok and Hod without a mark. Hall is „dwór”, dwarf „karzeł”, a poem of the Edda „pieśń”, Mimir's well „studnia”, wise-woman „wieszczka”, high seat „wysoki tron”, the editor of a printing „wydawca”. Later Norse pages follow this (standing rule of the owner, 2026-12-24)."
+  - note: "Which Polish word stands for the editor of a printing? The flag above says „wydawca”, but a general reader takes that word for the publisher. The other words are „edytor” and „redaktor”; „redaktor” suggests a newspaper or a publishing house. And are the names in that flag declined?"
+    by: checker
+    lang: pl
+    date: 2026-12-24
+    status: resolved
+    answer: "„Edytor” (przypisy edytora), here and in the entry on the runes; it replaces „wydawca” in the flag above, and the rest of that flag stands. Men's names are declined (Hoda, Wilego, Walego, Widara, Mimira, Fenrira, Sindriego), except We and Boe; women's names that end in a consonant are not (Frigg, Jord, Rind, Gunnlod, Thok), and those in -a are (Bestli, Embli, Angrbody). Ragnarok, Hlidskjalf and Gungnir stay as they are. An undeclined name does not stand directly before another name or before a verb that could belong to it (standing rule of the owner, 2026-12-24)."
+checked:
+  en:
+    date: 2026-12-24
+    fingerprint: sha256:9b8cc1dfc8142ed67d54154ac0fa7f3373f6e8ff065c9095653f16d5e57f8b2a
+  pl:
+    date: 2026-12-24
+    fingerprint: sha256:5c6b15f036d819a66a9330ddbf9154e5ac39d0976d93e9aca5484c0b40680be5
+    of: sha256:61eae40961793e7d284bf8467845cf2685ef7c00d824738211f6770e2a40aaf8
+approvals:
+  en:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:9b8cc1dfc8142ed67d54154ac0fa7f3373f6e8ff065c9095653f16d5e57f8b2a
+  pl:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:5c6b15f036d819a66a9330ddbf9154e5ac39d0976d93e9aca5484c0b40680be5

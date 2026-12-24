@@ -13,15 +13,15 @@
 // keeps the loader's answer next to the stricter one.
 
 import {
-  allDocs,
   approvalState,
   approvalSubject,
   isPublishable,
-  languagesOf,
-  templateStatus,
-} from "./content-model.ts";
-import type { ApprovalState, ContentModel } from "./content-model.ts";
-import type { ContentDoc } from "./content-schema.ts";
+  approvalConditions,
+} from "./content-approvals.ts";
+import type { ApprovalState } from "./content-approvals.ts";
+import { allDocs, languagesOf, templateStatus } from "./content-model.ts";
+import type { ContentModel } from "./content-model.ts";
+import type { Approver, ContentDoc } from "./content-schema.ts";
 import type { Finding } from "./content-rules-core.ts";
 import { verdictCount } from "./content-rules-pages.ts";
 import type { VerdictCount } from "./content-rules-pages.ts";
@@ -37,16 +37,26 @@ import type { VerdictCount } from "./content-rules-pages.ts";
  *   against the release (`blockers` says what).
  * `stale`: the text changed after its approval or, in the language pages
  *   are drafted in, the evidence of a citation did.
+ * `unmet`: approved by the checks for the text as it is, but a condition of
+ *   such an approval does not hold.
  * `ready`: approved, and nothing stands against the release.
  */
 export type ReadyState =
-  "not-written" | "draft" | "pre-checked" | "approved" | "stale" | "ready";
+  | "not-written"
+  | "draft"
+  | "pre-checked"
+  | "approved"
+  | "stale"
+  | "unmet"
+  | "ready";
 
 export interface LanguageReadiness {
   lang: string;
   /** The file holds every text in the language. */
   written: boolean;
   approval: ApprovalState;
+  /** Who gave the recorded approval; null where there is none. */
+  approvedBy: Approver | null;
   /**
    * Whether the image the page shows is approved in the language; null when
    * the file shows no image.
@@ -111,16 +121,20 @@ export function readiness(
 
   const languages = model.languages.map((language): LanguageReadiness => {
     const lang = language.code;
-    const approval = approvalState(doc, lang);
+    const approval = approvalState(model, doc, lang);
     const imageApproved = !showsImage
       ? null
-      : image !== null && approvalState(image, lang) === "approved";
+      : image !== null && approvalState(model, image, lang) === "approved";
     const blockers: string[] = [];
     if (!written.includes(lang)) blockers.push("not written");
     else if (approval === "none") blockers.push("not approved");
     else if (approval === "stale")
       blockers.push(
         `the ${approvalSubject(doc, lang)} changed after its approval`,
+      );
+    else if (approval === "unmet")
+      blockers.push(
+        `the approval by the checks does not hold: ${approvalConditions(model, doc, lang).join(", ")}`,
       );
     if (imageApproved === false) blockers.push("the image is not approved");
     if (missingParts.length > 0)
@@ -143,8 +157,8 @@ export function readiness(
       );
     const state: ReadyState = !written.includes(lang)
       ? "not-written"
-      : approval === "stale"
-        ? "stale"
+      : approval === "stale" || approval === "unmet"
+        ? approval
         : approval === "approved"
           ? blockers.length === 0
             ? "ready"
@@ -156,6 +170,7 @@ export function readiness(
       lang,
       written: written.includes(lang),
       approval,
+      approvedBy: doc.approvals?.[lang]?.by ?? null,
       imageApproved,
       publishable: isPublishable(model, doc, lang),
       state,

@@ -7,11 +7,14 @@ import { test } from "node:test";
 
 import {
   RESERVED_IDS,
+  isLongName,
   citationSegments,
   glossaryView,
   godView,
+  imageSizes,
   listedPages,
   plainView,
+  shownSize,
   statusRows,
 } from "../../src/lib/views.ts";
 import type { GodView, ViewOptions } from "../../src/lib/views.ts";
@@ -20,22 +23,31 @@ import {
   allDocs,
   citationParts,
   citeLists,
+  fingerprint,
   formatCitation,
   loadContent,
   pathOf,
 } from "../../tools/lib/content.ts";
 import type { LoadedGodPage, ResolvedNode } from "../../tools/lib/content.ts";
+import { servedImage } from "../../tools/lib/images.ts";
+import type { ServedImage } from "../../tools/lib/images.ts";
 import type { SiteState } from "../../tools/lib/site.ts";
 
 const model = loadContent(
   join(process.cwd(), "tests", "fixtures", "site-content"),
 );
 
+const images = new Map<string, ServedImage>();
+for (const image of model.images.values()) {
+  images.set(image.id, await servedImage(model, image));
+}
+
 const options = (state: SiteState, lang: string): ViewOptions => ({
   model,
   state,
   lang,
   translatedBy: lang === "pl" ? "przeł." : "trans.",
+  images,
 });
 
 function god(key: string): LoadedGodPage {
@@ -230,7 +242,7 @@ test("every cited statement has one numbered note, in the order of the page", ()
     view.notes.filter((note) => note.ourTranslation).map((note) => note.number),
     [3],
   );
-  // Names, domains, symbols and relatives are cited too.
+  // Domains, symbols, names and relatives are cited too, in this order.
   assert.ok(view.otherNames.state === "filled");
   assert.deepEqual(
     view.otherNames.value.map((name) => [
@@ -240,7 +252,7 @@ test("every cited statement has one numbered note, in the order of the page", ()
     ]),
     [
       ["Testos", "en", undefined],
-      ["Probus", "la", 4],
+      ["Probus", "la", 7],
     ],
   );
   assert.ok(view.original.state === "filled");
@@ -251,6 +263,29 @@ test("every cited statement has one numbered note, in the order of the page", ()
       view.original.value.language,
     ],
     ["Τέστος", "grc", "Ancient Greek"],
+  );
+});
+
+test("the note of the original form comes first, as the form does", () => {
+  const doc = god("testian/testus");
+  assert.ok(doc.original !== undefined);
+  const cites = doc.summary[0]?.cites;
+  assert.ok(cites !== undefined);
+  const cited = { ...doc, original: { ...doc.original, cites } };
+  const view = godView(cited, options("draft", "en"));
+  assert.ok(view.original.state === "filled");
+  assert.equal(view.original.value.note?.number, 1);
+  assert.equal(view.summary.sentences[0]?.note?.number, 2);
+});
+
+test("a name with a word of more than six letters is a long one", () => {
+  assert.equal(isLongName("Hermes"), false);
+  assert.equal(isLongName("Testus and Testia"), false);
+  assert.equal(isLongName("Þórrinn"), true);
+  assert.equal(isLongName("The Sampler Sisters"), true);
+  assert.equal(
+    godView(god("testian/testus"), options("released", "en")).longName,
+    false,
   );
 });
 
@@ -295,6 +330,31 @@ test("a page shows the quotes of its language, ours marked as ours", () => {
   );
 });
 
+test("verse keeps its lines, and prose stays one text", () => {
+  const page = structuredClone(god("testian/testus"));
+  const quote = page.summary[0]?.cites?.[0]?.quotes?.[0];
+  assert.ok(quote !== undefined);
+  const linesOf = (lang: string) =>
+    godView(page, options("draft", lang)).summary.quotes[0]?.lines;
+  // Prose, whether the page shows the stored words or words of its own.
+  assert.deepEqual(linesOf("en"), [quote.text]);
+  assert.deepEqual(linesOf("pl"), [quote.shown?.["pl"]?.text]);
+  // Our own translation of verse has lines too.
+  quote.shown = {
+    en: { text: "Testus was the first,\n  and he kept the lamp\n" },
+    pl: { text: "Testus był pierwszy\ni strzegł lampy", ours: true },
+  };
+  assert.deepEqual(linesOf("en"), [
+    "Testus was the first,",
+    "and he kept the lamp",
+  ]);
+  assert.deepEqual(linesOf("pl"), ["Testus był pierwszy", "i strzegł lampy"]);
+  // The line breaks of the scan in a stored passage are no verse.
+  quote.text = "Testus was the first\nof the sample gods";
+  quote.shown = { en: {} };
+  assert.deepEqual(linesOf("en"), [quote.text]);
+});
+
 test("the parts of the template are filled, not known, or missing", () => {
   const view = godView(god("mockish/testus"), options("draft", "en"));
   assert.equal(view.original.state, "not-known");
@@ -317,7 +377,6 @@ test("the parts of the template are filled, not known, or missing", () => {
   );
   const image = godView(god("testian/testus"), options("released", "en")).image;
   assert.ok(image.state === "filled");
-  assert.equal(image.value.src, "/images/testus-statue.png");
   assert.equal(image.value.aiGenerated, false);
   assert.equal(image.value.licence.label, "Public domain");
   const ai = godView(god("testian/testia"), options("draft", "en")).image;
@@ -325,6 +384,57 @@ test("the parts of the template are filled, not known, or missing", () => {
   assert.equal(ai.value.aiGenerated, true);
   assert.equal(ai.value.origin, null);
   assert.ok(ai.value.note !== null);
+});
+
+test("an image is offered in every version, with the size it is shown at", () => {
+  const statue = godView(
+    god("testian/testus"),
+    options("released", "en"),
+  ).image;
+  assert.ok(statue.state === "filled");
+  assert.equal(statue.value.src, "/images/testus-statue.1000.webp");
+  assert.deepEqual(statue.value.versions, [
+    { path: "/images/testus-statue.480.webp", width: 480 },
+    { path: "/images/testus-statue.960.webp", width: 960 },
+    { path: "/images/testus-statue.1000.webp", width: 1000 },
+  ]);
+  // Stored with 1000 × 1250 pixels, and no higher than 640 on the page.
+  assert.equal(statue.value.width, 512);
+  assert.equal(statue.value.height, 640);
+  assert.equal(statue.value.sizes, imageSizes(512));
+  // An SVG is one file, served as it is: there is nothing to choose from.
+  const lamp = godView(god("testian/testia"), options("draft", "en")).image;
+  assert.ok(lamp.state === "filled");
+  assert.equal(lamp.value.src, "/images/testia-lamp.svg");
+  assert.deepEqual(lamp.value.versions, []);
+  // A build that has no file of an image does not print an address of one.
+  assert.throws(
+    () =>
+      godView(god("testian/testus"), {
+        ...options("draft", "en"),
+        images: new Map(),
+      }),
+    /image:testus-statue: the build has no file of this image/,
+  );
+});
+
+test("an image keeps its shape and is never shown larger than it is", () => {
+  assert.deepEqual(shownSize({ width: 2583, height: 2442 }), {
+    width: 677,
+    height: 640,
+  });
+  assert.deepEqual(shownSize({ width: 900, height: 2700 }), {
+    width: 213,
+    height: 640,
+  });
+  assert.deepEqual(shownSize({ width: 300, height: 200 }), {
+    width: 300,
+    height: 200,
+  });
+  assert.deepEqual(shownSize({ width: 1, height: 5000 }), {
+    width: 1,
+    height: 640,
+  });
 });
 
 test("a public build refuses to print a file that is not ready", () => {
@@ -444,4 +554,49 @@ test("the table of drafts has every file with its state in each language", () =>
     "en:approved pl:approved",
     true,
   ]);
+});
+
+test("a symbol with an entry leads to it, a symbol without one is plain", () => {
+  const testus = god("testian/testus");
+  const symbols = (testus.symbols ?? []).map((symbol, index) =>
+    index === 0 ? { ...symbol, ref: "glossary:mock-mountain" } : symbol,
+  );
+  const linksOf = (doc: typeof testus, given = options("draft", "en")) => {
+    const view = godView(doc, given);
+    assert.ok(view.symbols.state === "filled");
+    return view.symbols.value.map((symbol) => symbol.link);
+  };
+  assert.deepEqual(new Set(linksOf(testus)), new Set([null]));
+  assert.equal(
+    linksOf({ ...testus, symbols })[0],
+    "/en/glossary/#mock-mountain",
+  );
+  // The released site links to the entry only when the entry is public.
+  const linked = { ...testus, symbols };
+  const inRelease = (entry: object): string | null | undefined => {
+    const doc = {
+      ...linked,
+      approvals: Object.fromEntries(
+        ["en", "pl"].map((lang) => [
+          lang,
+          {
+            by: "owner" as const,
+            date: "2026-12-23",
+            fingerprint: fingerprint(linked, lang),
+          },
+        ]),
+      ),
+    };
+    const mountain = model.glossary.get("mock-mountain");
+    assert.ok(mountain !== undefined);
+    const glossary = new Map(model.glossary);
+    glossary.set("mock-mountain", { ...mountain, ...entry });
+    const gods = new Map(model.gods).set("testian/testus", doc);
+    return linksOf(doc, {
+      ...options("released", "en"),
+      model: { ...model, glossary, gods },
+    })[0];
+  };
+  assert.equal(inRelease({}), "/en/glossary/#mock-mountain");
+  assert.equal(inRelease({ approvals: {} }), null);
 });

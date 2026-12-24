@@ -1,0 +1,1672 @@
+god: norse/odin
+source: juengere-edda
+harvested: 2026-12-24
+
+search:
+  - how: "node tools/sources/find.ts norse/odin --source juengere-edda --content text: 339 hits (336 sure, 3 to read), all read in context"
+  - how: "The 3 hits to read: 'Wafud' on scan page 191 is Odin by the editors' footnote; 'Wafud' on scan page 75 is Windswal's father and 'Bölwerk' on scan page 259 is a skald: false"
+  - how: "Read whole: Gylfis Betörung and the start of Die Dichtersprache (scan pages 56–151), then the prose chapters 17, 18, 19, 22, 32 to 35, 39, 43, 47 and 65; the other chapters of Die Dichtersprache by their hits, with the lines around them"
+  - how: "Excluded by hand, never quoted or used: the stanzas translated by Felix Genzmer (every stanza whose footnote points to 'Thule 1' or 'Thule 2'; scan page 56; stanzas 13 to 16, 58, 59, 73 to 75 of Die Dichtersprache) and every stanza of which the volume does not show whose it is. Almost all verse of Gylfis Betörung falls under this"
+  - how: "Not harvested: the 32 hits in the editors' own pages (--content notes), all footnotes, and the hits in the Strophenverzeichnis (from scan page 282), which has no address"
+coverage: full
+unread: ""
+
+passages:
+  # Gylfis Betörung. Hoch, Ebenhoch and Dritt answer Gangleri (King Gylfi).
+  - id: gy2
+    work: gylfaginning
+    passage: "2"
+    volume: juengere-edda
+    pages: [57]
+    topics: [myth]
+    story: valhalla
+    says: >-
+      In the burg of the Aesir Gylfi saw a hall so high that he could
+      hardly look over it, its roof covered with gilded shields like
+      shingles. Thiodolf of Hwin bears witness that Walhall was roofed with
+      shields.
+    quotes:
+      - text: "ihr Dach war mit vergoldeten Schilden belegt, wie ein Schindeldach."
+        page: 57
+      - text: "daß Walhall mit Schilden gededt war"
+        page: 57
+    names: [Walhall]
+    note: "Odin is not named here; that Walhall is his is in gylfaginning 20 and 38 (gy20b, gy38a). The stanza that follows is excluded."
+
+  - id: gy3a
+    work: gylfaginning
+    passage: "3"
+    volume: juengere-edda
+    pages: [58]
+    topics: [names]
+    says: >-
+      The highest or oldest of all gods is called Allvater. In old Asgard he
+      had twelve names: Allvater, Herre or Herjan, Nikar or Hnikar, Nikud or
+      Hnikud, Fjölnir, Oski, Omi, Biflidi or Biflindi, Swidur, Swidrir,
+      Widrir, Jalg or Jalk.
+    quotes:
+      - text: "„Er heißt in unferer Sprade Allvater, aber im alten Asgard hatte er zwölf Namen"
+        page: 58
+    names: [Allvater, Herre, Herjan, Nikar, Hnikar, Nikud, Hnikud, Fjölnir, Oski, Omi, Biflidi, Biflindi, Swidur, Swidrir, Widrir, Jalg, Jalk]
+    note: "Hoch speaks. The passage does not say Odin; that Odin is called Allvater is in gylfaginning 20 (gy20b). The Fraktur is misread in the stored text ('Serjan', 'Hnifar', 'Hnißud', 'Sjdlnir', 'Osfi'); the forms in `names` are the harvester's reading, to be compared with the page image before use."
+
+  - id: gy3b
+    work: gylfaginning
+    passage: "3"
+    volume: juengere-edda
+    pages: [58]
+    topics: [domains, myth]
+    story: creation-of-the-world
+    says: >-
+      He lives through all ages, rules his whole realm and governs all
+      things great and small. He made heaven and earth and the air. His
+      greatest work is that he made man and gave him a breath that will
+      live and never pass away. All who keep right ways shall be with him
+      where it is called Gimle; bad people go to Hel. Before heaven and
+      earth were made he was with the frost-giants.
+    quotes:
+      - text: "„Er lebt über alle Zeitalter hin und regiert fein ganzes Reich und waltet über alles, Großes und Kleines“."
+        page: 58
+      - text: "„Er hat gefchaffen Himmel und Erde und die Luft und all ihr Zubehör“."
+        page: 58
+      - text: "daß er den Menfchen machte und ihm den Atem gab, der leben wird und nie vergehen"
+        page: 58
+      - text: "„Da war er bei den Reifrieſen.“"
+        page: 58
+    names: [Allvater, Gimle]
+    note: "'He' is Allvater, named in the same paragraph. Hoch, Ebenhoch and Dritt speak in turn."
+
+  - id: gy6
+    work: gylfaginning
+    passage: "6"
+    volume: juengere-edda
+    pages: [61]
+    topics: [parents, siblings, domains]
+    says: >-
+      Borr, son of Buri, took to wife Bestla, daughter of the giant
+      Bölthorn. They had three sons: Odin, Wili and We. Hoch believes that
+      this Odin and his brothers rule heaven and earth, and that his is the
+      name of the greatest and most noble.
+    quotes:
+      - text: "Diefer nahm die Beſtla, Tochter des Riefen Bölthorn, zur Srau, und diefe befamen drei Söhne: Odin, Wili und We."
+        page: 61
+      - text: "daß diefer Odin und feine Brüder die Regierer von Himmel und Erde find"
+        page: 61
+    names: [Odin, Wili, We, Borr, Buri, Bestla, Bölthorn]
+    note: "'Dieser' is Borr, named in the sentence before. Buri came out of the salt stones that the cow Audhumla licked (same paragraph)."
+
+  - id: gy7
+    work: gylfaginning
+    passage: "7"
+    volume: juengere-edda
+    pages: [61]
+    topics: [myth]
+    story: creation-of-the-world
+    says: >-
+      Bor's sons killed the giant Ymir. In the blood from his wounds they
+      drowned the whole race of frost-giants except Bergelmir, who escaped
+      with his people.
+    quotes:
+      - text: "„Bors Söhne erfchlugen den Riefen Amir"
+        page: 61
+      - text: "daß fie darin das ganze Reifriefen- gefchlecht ertränßen Ponnten, außer einem"
+        page: 61
+    names: [Bergelmir]
+    note: "Bor's sons are Odin, Wili and We (gylfaginning 6, same page). The recognition reads the Y of Ymir as A ('Amir'). Bergelmir saves himself on his 'Mahlkasten' (box of a mill), a rendering the editors defend in a footnote on scan page 62."
+
+  - id: gy8a
+    work: gylfaginning
+    passage: "8"
+    volume: juengere-edda
+    pages: [62]
+    topics: [myth]
+    story: creation-of-the-world
+    says: >-
+      Bor's sons brought Ymir into the middle of Ginnungagap and made the
+      earth of him: the sea and lakes of his blood, the earth of his flesh,
+      the mountains of his bones, stones of his teeth and jaws. Of his skull
+      they made the sky and set a dwarf under each of its four corners.
+      They set the sparks from Muspellheim in the sky and gave all lights
+      their places and courses.
+    quotes:
+      - text: "fie nahmen den Amir, fchafften ihn mitten in das Binnungagap und madten aus ihm bie Erde"
+        page: 62
+      - text: "„Sie nahmen auch feinen Schädel, machten daraus den Himmel"
+        page: 62
+      - text: "Sie wiefen allen Eichtern ihre Stätte an"
+        page: 62
+    names: []
+    note: "'They' are Bor's sons, named in the question that opens the chapter: Odin, Wili and We (gylfaginning 6)."
+
+  - id: gy8b
+    work: gylfaginning
+    passage: "8"
+    volume: juengere-edda
+    pages: [63]
+    topics: [myth]
+    story: creation-of-the-world
+    says: >-
+      They gave the giants land on the shore of the outer sea. Within, they
+      set a fence around the world against the giants, made of Ymir's
+      eyelashes, and called the burg Midgard. They threw his brain into the
+      air and made the clouds of it.
+    quotes:
+      - text: "legten fie einen Zaun um die Welt herum an zum Schuß gegen die Riefen"
+        page: 63
+      - text: "nannten die fo entftandene Burg Midgard."
+        page: 63
+      - text: "Sie nahmen aud fein Gehirn, warfen es in die Luft und machten daraus die Wolken"
+        page: 63
+    names: [Midgard]
+    note: "'They' are Bor's sons (scan page 62)."
+
+  - id: gy9a
+    work: gylfaginning
+    passage: "9"
+    volume: juengere-edda
+    pages: [64]
+    topics: [myth]
+    story: first-humans
+    says: >-
+      Bor's sons, walking along the seashore, found two tree trunks and made
+      people of them. The first god gave them breath and life, the second
+      understanding and movement, the third face, speech, hearing and
+      sight. The man was called Ask and the woman Embla, and mankind
+      descends from them.
+    quotes:
+      - text: "„Als Bors Söhne am Mleeresftrande entlanggingen, fanden fie zwei Baums ftämme, nahmen fie auf und machten daraus Wienfchen"
+        page: 64
+      - text: "erfte Bott gab ihnen Atem und Leben, der zweite Verſtand und Bewegung, der dritte Antlig, Rede, Gehoͤr und Sehkraft"
+        page: 64
+    names: [Embla]
+    note: "Bor's sons are Odin, Wili and We (gylfaginning 6). The passage does not say which god gave which gift. Ask is misread in the stored text as 'Ast'."
+
+  - id: gy9b
+    work: gylfaginning
+    passage: "9"
+    volume: juengere-edda
+    pages: [64]
+    topics: [myth, symbols, domains]
+    story: creation-of-the-world
+    says: >-
+      After that they built a burg in the middle of the world, called
+      Asgard, where the gods and their descendants lived. There is a place
+      called Hlidskjalf. When Allvater sat down there in the high-seat he
+      looked over all worlds and everyone's doings, and he kept in memory
+      all that he saw.
+    quotes:
+      - text: "Danach bauten fie eine Burg mitten in der Welt, die heißt Asgard."
+        page: 64
+      - text: "fo ſchaute er über alle Welten und jedermanns Hantierung, und er behielt alles, was er fab, im Gedächtnis."
+        page: 64
+    names: [Asgard]
+    note: "'They' are Bor's sons. 'He' is Allvater (stored broken over the line as 'Alls vater'); Hlidskjalf is stored as 'Hlidffjalf'."
+
+  - id: gy9c
+    work: gylfaginning
+    passage: "9"
+    volume: juengere-edda
+    pages: [64]
+    topics: [consorts, children, names]
+    says: >-
+      His wife was Frigg, daughter of Fjörgwin; from the two comes the line
+      of the Aesir. He can be called Allvater because he is the father of
+      all gods and men and of all that he and his power made. The earth
+      (Jörd) was his daughter and also his wife; by her he had his first
+      son, Asen-Thor.
+    quotes:
+      - text: "Seine Gemahlin hieß Srigg"
+        page: 64
+      - text: "Allvater Bann er heißen, weil er Dater ift aller Götter und Menſchen"
+        page: 64
+      - text: "fie war aber zugleich feine Srau; ausihr fchuf er den erften Sohn, das ift der Afen=Thor"
+        page: 64
+    names: [Allvater]
+    note: "'She' in the third quote is the earth, Jörd. F is misread as S on these pages: 'Srigg' is Frigg. On Jörd's father gylfaginning 10 disagrees (gy10)."
+
+  - id: gy10
+    work: gylfaginning
+    passage: "10"
+    volume: juengere-edda
+    pages: [65]
+    topics: [myth, variant]
+    story: creation-of-the-world
+    says: >-
+      Night had by her second husband Anar a daughter, Jörd, and by her
+      third, Delling of the race of the Aesir, a son, Dag. Allvater took
+      Night and her son Day, gave them two horses and two wagons and sent
+      them up into the sky to drive around the earth.
+    quotes:
+      - text: "namens Anar, und deren Tochter hieß Joͤrd."
+        page: 65
+      - text: "Da nahm Allvater die Nacht und ihren Sohn Dag, ſchenkte ihnen zwei Pferde und zwei Wagen"
+        page: 65
+    names: [Allvater, Dag, Anar, Delling]
+    note: "Disagrees with gylfaginning 9 (gy9c) on Jörd's father: here Anar, there Allvater. They drive around the earth 'in je zweimal zwölf Stunden', each in twice twelve hours; Anderson has 'each in twelve hours by turns' (prose-edda gylfe 10)."
+
+  - id: gy14
+    work: gylfaginning
+    passage: "14"
+    volume: juengere-edda
+    pages: [67]
+    topics: [myth, domains]
+    story: creation-of-the-world
+    says: >-
+      When Asgard was built, Allvater first set the rulers in their seats
+      and had them decide the fates of men with him. This was on the Idafeld
+      in the middle of the burg. Their first work was a temple with their
+      twelve seats and Allvater's high-seat, the best and largest building
+      on earth, like pure gold without and within.
+    quotes:
+      - text: "hieß ſie mit ihm die Menſchenſchickſale beſtimmen und uͤber die Einrichtung der Burg befinden."
+        page: 67
+      - text: "Ihre erfte Arbeit war der Bau des Tempels, in dem außer dem HZochſitz Allvaters ihre zwölf Sige ftehen."
+        page: 67
+    names: [Allvater, Idafeld]
+    note: "'He' is Allvater, named in the question. The hall's name is translated as 'Frohheim' (stored 'Srobeim'); Anderson keeps Gladsheim (prose-edda gylfe 14)."
+
+  - id: gy15a
+    work: gylfaginning
+    passage: "15"
+    volume: juengere-edda
+    pages: [70]
+    topics: [myth, appearance]
+    story: odins-eye
+    says: >-
+      Under the root of the ash that reaches to the frost-giants is Mimir's
+      well, in which keenness and understanding are hidden. One day Allvater
+      came and asked for a drink from it, but got it only after he had left
+      his eye there as a pledge.
+    quotes:
+      - text: "ift der Mimirbrunnen, in dem Scharffinn und Derftand verborgen find."
+        page: 70
+      - text: "Hierhin Bam eines Tages Allvater und verlangte einen Trunf aus dem Brunnen, befam ihn aber erft, nachdem er fein Auge als Pfand hinterlegt hatte."
+        page: 70
+    names: [Allvater, Mimir]
+    note: "The stanza from the Wöluspa that follows is excluded; Anderson has it (prose-edda gylfe 15)."
+
+  - id: gy15b
+    work: gylfaginning
+    passage: "15"
+    volume: juengere-edda
+    pages: [70]
+    topics: [symbols]
+    says: >-
+      Sleipnir, Odin's eight-legged horse, is the best of the horses of the
+      Aesir.
+    quotes:
+      - text: "Sleipnir ift der befte, das achtbeinige Roß Odins"
+        page: 70
+    names: [Odin, Sleipnir]
+
+  - id: gy17
+    work: gylfaginning
+    passage: "17"
+    volume: juengere-edda
+    pages: [74]
+    topics: [symbols, other]
+    says: >-
+      Walaskjalf is a great dwelling that belongs to Odin. The gods built it
+      and roofed it with pure silver. In it is the high-seat Hlidskjalf, and
+      when Allvater sits on it he looks over all worlds.
+    quotes:
+      - text: "im Befige Ddins, erbaut von den Göttern und von ihnen mit Iauterem Silber gededt"
+        page: 74
+      - text: "wenn Allvater darauf figt, ſchaut er Über alle Welten"
+        page: 74
+    names: [Odin, Allvater]
+    note: "The names of the hall and the seat are misread in the stored text ('Wala ſtjalf', '5lidſkjalf')."
+
+  - id: gy20a
+    work: gylfaginning
+    passage: "20"
+    volume: juengere-edda
+    pages: [76]
+    topics: [domains, consorts]
+    says: >-
+      Odin is the noblest and oldest of the Aesir. He rules over all things,
+      and the other gods, mighty as they are, all serve him as children
+      serve their father. Frigg is his wife; she knows the fates of all
+      people, though she does not prophesy.
+    quotes:
+      - text: "„Der vornehmſte und Altefte der Afen iſt Odin, Er herrſcht Über alle Dinge"
+        page: 76
+      - text: "fo dienen fie doch alle ihm wie die Binder ihrem Dater"
+        page: 76
+      - text: "Srigg jedoch ift feine Srau"
+        page: 76
+    names: [Odin]
+    note: "Dritt speaks. The stored text reads K as B ('Binder' for 'Kinder') and F as S ('Srigg'). The stanza in which Odin speaks to Loki is excluded."
+
+  - id: gy20b
+    work: gylfaginning
+    passage: "20"
+    volume: juengere-edda
+    pages: [76]
+    topics: [names, domains, myth]
+    story: valhalla
+    says: >-
+      Odin is called Allvater, because he is the father of all gods, and
+      Walvater, because all who fall on the battlefield are his adopted
+      sons. He gives them Walhall and Wingolf, and they are then called
+      Einherier. He is also called god of the hanged and of captives
+      (Hangagud, Haptagud) and god of cargoes (Farmagud), and he gave
+      himself still other names when he had come to King Geirröd.
+    quotes:
+      - text: "Odin heißt Allvater, denn er ift der Pater aller Bötter. Er heißt auch Walvater, denn alle, die auf der Walftatt fallen, find feine Adoptivſoͤhne"
+        page: 76
+      - text: "Er heißt auch Gehaͤng⸗ ten= und Befangenengott"
+        page: 76
+      - text: "als er zu dem Rönig Geirroͤd gekommen war"
+        page: 76
+    names: [Odin, Allvater, Walvater, Haptagud, Walhall, Wingolf]
+    note: "The stored text has 'Jangas, Haptagud' and 'Sarmagud' for Hanga-, Haptagud and Farmagud. The list of names in verse is excluded, and shortened by the editors; Anderson has it whole (prose-edda gylfe 20)."
+
+  - id: gy20c
+    work: gylfaginning
+    passage: "20"
+    volume: juengere-edda
+    pages: [76, 77]
+    topics: [names, worship]
+    says: >-
+      Most of his names come from this: in each of the many languages of the
+      world people wished to make his name their own, to call on him and
+      pray to him for themselves. Some of the stories behind the names
+      happened on his journeys.
+    quotes:
+      - text: "fih den Namen haben aneignen wollen zu Anrufung und Ge⸗ bet im eigenen Gebrauch."
+        page: 77
+      - text: "haben fich auf feinen Reifen zugetragen"
+        page: 77
+    names: []
+    note: "Hoch speaks of Odin's names, to Gangleri. The sentence begins on scan page 76 ('die Leute')."
+
+  - id: gy22
+    work: gylfaginning
+    passage: "22"
+    volume: juengere-edda
+    pages: [78]
+    topics: [children]
+    says: >-
+      Baldr is a second son of Odin. He is the best, and all praise him.
+    quotes:
+      - text: "Lin zweiter Sohn Odins iſt Baldr, und von dieſem ift Gutes zu erzählen"
+        page: 78
+    names: [Odin, Baldr]
+
+  - id: gy24
+    work: gylfaginning
+    passage: "24"
+    volume: juengere-edda
+    pages: [80]
+    topics: [domains]
+    says: >-
+      Whenever Freyja rides to a battle, half of the fallen belong to her
+      and the other half to Odin.
+    quotes:
+      - text: "da gehört ihr die Hälfte der Befalles nen, die andere Hälfte Odin"
+        page: 80
+    names: [Odin]
+    note: "'Ihr' is Freyja, named two sentences before. The stanza that follows is excluded. gylfaginning 20 and 38 (gy20b, gy38a) give all the fallen to Odin."
+
+  - id: gy30
+    work: gylfaginning
+    passage: "30"
+    volume: juengere-edda
+    pages: [82]
+    topics: [children, consorts]
+    says: >-
+      Ali or Wali is the son of Odin and Rind.
+    quotes:
+      - text: "Wali, der Sohn Ddins und der Rind, tft kuͤhn in Schlachten"
+        page: 82
+    names: [Odin, Wali, Rind]
+    note: "Rind is also named as Wali's mother in gylfaginning 36 (scan page 89)."
+
+  - id: gy34a
+    work: gylfaginning
+    passage: "34"
+    volume: juengere-edda
+    pages: [84]
+    topics: [myth]
+    story: children-of-loki
+    says: >-
+      The gods learned by prophecy that Loki's three children would bring
+      them much harm. Allvater sent the gods to seize them. He threw the
+      serpent into the deep sea around all lands. Odin threw Hel into
+      Nebelheim and gave her power over nine worlds, to house those who die
+      of sickness or old age.
+    quotes:
+      - text: "warf er die Schlange in das tiefe Meer, das alle Lande umgibt"
+        page: 84
+      - text: "Die Hel warf Ddin ins Ylebels beim und gab ihr Gewalt über neun Welten"
+        page: 84
+    names: [Odin, Hel]
+    note: "'He' in the first quote is Allvater (stored broken over the line as 'Alls vater'). The children of Loki and the giantess Angrboda, the Fenris-wolf, the Midgard-serpent and Hel, are named on scan page 83."
+
+  - id: gy34b
+    work: gylfaginning
+    passage: "34"
+    volume: juengere-edda
+    pages: [84, 85]
+    topics: [myth]
+    story: binding-of-fenrir
+    says: >-
+      The Aesir reared the wolf at home. It grew, and all prophecies said it
+      would harm them; it broke the fetters Löding and Dromi. Then Allvater
+      sent Skirnir, Frey's messenger, down to Schwarzalbenheim to some
+      dwarfs, who made the fetter Gleipnir.
+    quotes:
+      - text: "Den Wolf zogen die Afen bei fi zu Haufe auf"
+        page: 84
+      - text: "und Allvater fchickte einen gewiffen Sfirnir, den Boten des Srey, hinab ins Schwarzalbenheim zu ein paar Zwergen"
+        page: 85
+    names: [Allvater, Dromi]
+    note: "Skirnir is stored as 'Sfirnir', Frey as 'Srey'."
+
+  - id: gy34c
+    work: gylfaginning
+    passage: "34"
+    volume: juengere-edda
+    pages: [86, 87]
+    topics: [myth]
+    story: binding-of-fenrir
+    says: >-
+      The wolf was bound, and Tyr, who had laid his hand in its mouth as a
+      pledge, lost the hand. The gods did not kill the wolf, although the
+      prophecies say that it will be Odin's killer: they honoured their
+      holy places too highly to stain them with its blood.
+    quotes:
+      - text: "Da lachten alle, nur Tyr nicht; der büßte feine Hand ein"
+        page: 86
+      - text: "daß fie fie nicht mit dem Blute des Wolfes befudeln wollten, obgleich die Weisfagungen lauten, daß er Ddins Täter wer- den fol"
+        page: 87
+    names: [Odin, Tyr]
+
+  - id: gy35
+    work: gylfaginning
+    passage: "35"
+    volume: juengere-edda
+    pages: [88]
+    topics: [other]
+    says: >-
+      The goddess Lofn obtains permission from Allvater or Frigg for man and
+      woman to come together, even when it was forbidden before.
+    quotes:
+      - text: "daß fie von Allvater oder von Srigg die Erlaubnis erwirkt zum Verkehr von Mann und Stau"
+        page: 88
+    names: [Allvater, Lofn]
+    note: "'Stau' is a misreading of 'Frau', 'Srigg' of 'Frigg'."
+
+  - id: gy36
+    work: gylfaginning
+    passage: "36"
+    volume: juengere-edda
+    pages: [89]
+    topics: [domains, myth]
+    story: valhalla
+    says: >-
+      The Valkyries serve in Walhall and carry drink around. Odin sends them
+      to every battle, where they mark men for death and decide who wins.
+    quotes:
+      - text: "Dies find die Walküren. Sie werden von Odin zu jeder Schlacht entfandt"
+        page: 89
+      - text: "entfcheiden, wer fiegt"
+        page: 89
+    names: [Odin, Walhall]
+
+  - id: gy38a
+    work: gylfaginning
+    passage: "38"
+    volume: juengere-edda
+    pages: [91]
+    topics: [myth, domains]
+    story: valhalla
+    says: >-
+      All who have fallen in battle since the beginning of the world are now
+      with Odin in Walhall. Many more will come, and still the band will
+      seem too small when the wolf comes. They eat the boar Sährimnir, which
+      is boiled every day and is whole again in the evening.
+    quotes:
+      - text: "alle, die ſeit Urbeginn der Welt in der Schlacht gefallen ſind, ſeien jetzt bei Odin in Walhall."
+        page: 91
+      - text: "Diefer Eber wird täglich von neuem gefotten und ift abends wieder heil"
+        page: 91
+    names: [Odin, Walhall]
+    note: "The first quote is what Gangleri repeats ('Du sagst'); Hoch confirms it ('Du hast recht')."
+
+  - id: gy38b
+    work: gylfaginning
+    passage: "38"
+    volume: juengere-edda
+    pages: [91, 92]
+    topics: [symbols, other]
+    says: >-
+      Odin gives the food on his table to his two wolves, Geri and Freki. He
+      needs no food himself; wine is both food and drink to him.
+    quotes:
+      - text: "er feinen beiden Wölfen Geri und Freki. Er felbft bedarf | Peiner Speife. Als Speife und Tran? zugleich dient ihm Wein."
+        page: 92
+    names: [Geri, Freki]
+    note: "'He' is Odin, named in Gangleri's question on scan page 91. The stroke '|' in the quote is a reading error."
+
+  - id: gy38c
+    work: gylfaginning
+    passage: "38"
+    volume: juengere-edda
+    pages: [92]
+    topics: [symbols, names]
+    says: >-
+      Two ravens, Hugin and Munin, sit on his shoulders and tell him all
+      they see or hear. At dawn he sends them out to fly over the whole
+      world, and by breakfast they are back. For this he is called the
+      raven-god.
+    quotes:
+      - text: "Zwei Raben figen ihm auf den Schultern und fagen ihm alles ins Ohr, was fie fehen oder hören; fie heißen Hugin und Munin."
+        page: 92
+      - text: "Im Morgengrauen ſchickt er fie aus zum Slug über die ganze Welt"
+        page: 92
+      - text: "Man nennt ihn daher den Rabengott."
+        page: 92
+    names: [Hugin, Munin, Rabengott]
+    note: "'He' is Odin, of whose food the lines before speak."
+
+  - id: gy39
+    work: gylfaginning
+    passage: "39"
+    volume: juengere-edda
+    pages: [92, 93]
+    topics: [myth]
+    story: valhalla
+    says: >-
+      Allvater does not invite kings, jarls and great lords to give them
+      water. The goat Heidrun stands on the roof of Walhall and feeds on the
+      tree Lärad; mead runs from her udder, so much that all the Einherier
+      are drunk with it.
+    quotes:
+      - text: "als Fönnte Alivater Bönige, Jarle und andere große Herren zu fich einladen und ihnen Wafler zu trinken geben!"
+        page: 92
+      - text: "aus ihren Eutern rinnt Met, jeden Tag ein Schöpfeimer voll"
+        page: 93
+    names: [Heidrun, Walhall]
+    note: "'Alivater' is a misreading of 'Allvater'. Hoch rejects the thought in the first quote."
+
+  - id: gy41
+    work: gylfaginning
+    passage: "41"
+    volume: juengere-edda
+    pages: [94]
+    topics: [myth, domains]
+    story: valhalla
+    says: >-
+      Odin is a mighty chief, since he commands so great an army. Every day
+      the Einherier put on their war gear, go out into the yard, fight and
+      kill one another. When breakfast time comes they ride home to Walhall
+      and sit down to drink.
+    quotes:
+      - text: "Odin iſt ein gewal⸗ tiger Haͤuptling, wenn er ein ſo großes Heer befehligt."
+        page: 94
+      - text: "geben in den Hof hinaus, Pämpfen und erſchlagen einander."
+        page: 94
+      - text: "Odin ift ein gewaltiger Herr; dafür gibt es viele Belege."
+        page: 94
+    names: [Odin, Walhall]
+    note: "The first quote is Gangleri's, the others are Hoch's. The stanzas are excluded."
+
+  - id: gy42a
+    work: gylfaginning
+    passage: "42"
+    volume: juengere-edda
+    pages: [94, 95, 96]
+    topics: [myth]
+    story: sleipnir
+    says: >-
+      Gangleri asks whose the horse Sleipnir is and what is told of it. Hoch
+      tells of a craftsman who offered to build the gods a burg safe from
+      the giants, for Freyja, the sun and the moon. He was to do it in one
+      winter without help, but on Loki's advice he was allowed his horse
+      Swadilfari. Three days before summer it was almost done, and the
+      Aesir threatened Loki with death unless he found a way out.
+    quotes:
+      - text: "erbot fich, ihnen in drei Halbjahren eine fo treffliche Burg zu bauen, daß fie fiher wären"
+        page: 95
+      - text: "auf Lokis Rat wurde ihm dies gewährt."
+        page: 95
+      - text: "ihn eines ſchlimmen Todes für wert, falls er nicht einen Aus⸗ weg fände"
+        page: 96
+    names: [Sleipnir, Swadilfari]
+    note: "Odin is not named; Sleipnir is his (gylfaginning 15, gy15b)."
+
+  - id: gy42b
+    work: gylfaginning
+    passage: "42"
+    volume: juengere-edda
+    pages: [96]
+    topics: [myth]
+    story: sleipnir
+    says: >-
+      A mare drew Swadilfari away and the work stood still. The builder fell
+      into a giant's rage, the Aesir called Thor, and Thor killed him. The
+      mare had been Loki. He later bore a grey foal with eight legs, the
+      best horse among gods and men.
+    quotes:
+      - text: "da geriet er in den Riefenzorn."
+        page: 96
+      - text: "er gebar nach einiger Zeit ein Sohlen, das war grau und hatte acht Beine, und es ift das befte Roß bei Göttern und Wenfchen."
+        page: 96
+    names: [Swadilfari]
+    note: "'He' in the second quote is Loki, named in the same sentence. The foal is Sleipnir: the story answers Gangleri's question about it (scan page 94)."
+
+  - id: gy49a
+    work: gylfaginning
+    passage: "49"
+    volume: juengere-edda
+    pages: [110, 111]
+    topics: [myth]
+    story: death-of-baldr
+    says: >-
+      Baldr had dreams of danger to his life. Frigg took oaths from all
+      things to spare him, and the Aesir amused themselves by shooting and
+      striking at him. Loki, in a woman's shape, learned from Frigg that she
+      had asked no oath of the mistletoe. He gave it to the blind Höd and
+      directed him; it pierced Baldr, who fell dead.
+    quotes:
+      - text: "Srigg ließ ſich Eide fhwören"
+        page: 110
+      - text: "Das Geſchoß durch⸗ drang Baldr, und er fiel tot zur Erde"
+        page: 111
+    names: [Baldr]
+    note: "Odin does not appear in this part. Frigg is stored as 'Srigg', Höd as '558' and '555'."
+
+  - id: gy49b
+    work: gylfaginning
+    passage: "49"
+    volume: juengere-edda
+    pages: [112]
+    topics: [myth]
+    story: death-of-baldr
+    says: >-
+      Odin felt this misfortune most deeply, because he saw best how great a
+      loss Baldr's fall was for the Aesir. Frigg asked who would ride to Hel
+      and offer ransom. Hermod the Bold offered himself; Odin's horse
+      Sleipnir was brought out, and he rode away on it.
+    quotes:
+      - text: "Am tiefften empfand Odin diefes Unglüd, weil er am beften einfab, einen wie großen Verluft und Schaden Baldrs Sal für die Afen bedeutete."
+        page: 112
+      - text: "Da wurde Sleipnir, Odins Roß, genommen und vorgeführt, und Hermod beftieg diefes Roß und fprengte davon."
+        page: 112
+    names: [Odin, Baldr, Hermod, Sleipnir]
+    note: "Hermod is here only 'der Kühne' and, on scan page 114, Baldr's brother; Anderson adds 'Odin's swain' (prose-edda gylfe 50)."
+
+  - id: gy49c
+    work: gylfaginning
+    passage: "49"
+    volume: juengere-edda
+    pages: [112, 113]
+    topics: [myth, symbols]
+    story: death-of-baldr
+    says: >-
+      When the giantess came to launch Baldr's ship, Odin called four
+      berserks to guard the wolf she rode. To the burning Odin came with
+      Frigg, the Valkyries and his ravens. He laid on the pyre the gold ring
+      Draupnir, from which eight gold rings of the same weight dripped every
+      ninth night.
+    quotes:
+      - text: "Odin rief vier Berferfer herbei, das Roß zu bewachen"
+        page: 112
+      - text: "Zuerft ift von Odin zu erzählen, daß mit ihm Srigg Pam und die Walkyrjen und feine Raben"
+        page: 113
+      - text: "Er hatte die Ylatur, daß jede neunte Ylacıt acht ebenfo fhwere Boldringe von ihm abtropften"
+        page: 113
+    names: [Odin]
+    note: "'Das Roß' in the first quote is the giantess's wolf. 'He' in the third is the ring, Draupnir, whose name is broken over the line in print."
+
+  - id: gy49d
+    work: gylfaginning
+    passage: "49"
+    volume: juengere-edda
+    pages: [113, 114]
+    topics: [myth, symbols]
+    story: death-of-baldr
+    says: >-
+      Hermod rode for nine nights and asked Hel to let Baldr ride home. She
+      would, if all things in the world, living and dead, wept for him.
+      Baldr took the ring Draupnir and sent it to Odin as a keepsake.
+    quotes:
+      - text: "daß er neun Tlächte® lang durch dunkle, tiefe Täler ritt"
+        page: 113
+      - text: "Baldr begleitete ihn zur Halle hinaus und nahm den Ring Draupnir und ſchickte ihn Ddin zum Andenken."
+        page: 114
+    names: [Odin, Baldr, Hermod, Draupnir]
+
+  - id: gy49e
+    work: gylfaginning
+    passage: "49"
+    volume: juengere-edda
+    pages: [114, 115]
+    topics: [myth]
+    story: death-of-baldr
+    says: >-
+      People, animals, earth, stones, wood and metal all wept for Baldr.
+      Only a giantess in a cave, who called herself Thökk, refused. People
+      think that she was Loki.
+    quotes:
+      - text: "Alle taten das, Menfchen und Tiere und die Erde und die Steine und das Holz und alles Metall"
+        page: 114
+      - text: "Man meint, dies fei Loki, der Sohn der Laufey, gewefen"
+        page: 115
+    names: [Baldr, Loki]
+    note: "Thökk's stanza (scan pages 114, 115) is left out: the volume does not show who translated it. Odin does not appear in the prose of this part."
+
+  - id: gy50
+    work: gylfaginning
+    passage: "50"
+    volume: juengere-edda
+    pages: [115]
+    topics: [myth]
+    story: binding-of-loki
+    says: >-
+      Loki fled from the angry gods and hid in a house with four doors.
+      Odin had seen from Hlidskjalf where he was.
+    quotes:
+      - text: "Odin hatte von Hlidfkjalf aus ge⸗ fehen, wo er fidh befand"
+        page: 115
+    names: [Odin]
+    note: "'He' is Loki."
+
+  - id: gy51a
+    work: gylfaginning
+    passage: "51"
+    volume: juengere-edda
+    pages: [118]
+    topics: [myth, appearance, symbols]
+    story: ragnarok
+    says: >-
+      Heimdall wakes the gods with his horn. Odin rides to Mimir's well and
+      takes counsel of Mimir for himself and his own. He rides ahead of the
+      Aesir and Einherier in a golden helmet and a fine coat of mail, with
+      his spear Gungnir, towards the Fenris-wolf. Thor rides beside him but
+      cannot help him.
+    quotes:
+      - text: "Dann reitet Odin zu Mimirs Brunnen und holt Rats ein von Mimir für fid) und die Seinen"
+        page: 118
+      - text: "Doran reitet Odin im Goldhelm und in fhöner Brünne und mit feinem Speer Gungnir."
+        page: 118
+    names: [Odin, Mimir, Gungnir]
+
+  - id: gy51b
+    work: gylfaginning
+    passage: "51"
+    volume: juengere-edda
+    pages: [119]
+    topics: [myth]
+    story: ragnarok
+    says: >-
+      The wolf swallows Odin, and that is his death. At once Widar comes,
+      sets one foot on the wolf's lower jaw, takes the upper jaw in his hand
+      and tears its throat open, and the wolf dies.
+    quotes:
+      - text: "Der Wolf verfhlingt Odin, das wird deffen Tod, aber fogleich erfcheint Widar"
+        page: 119
+      - text: "Mit der einen Hand ergreift Widar den Dberliefer des Wolfes und reißt fo feinen Schlund auf, wodurch der Wolf verendet."
+        page: 119
+    names: [Odin, Widar]
+    note: "The stanzas that follow (scan pages 119, 120) are excluded. Anderson's version of them has another death of the wolf (prose-edda gylfe 56), and an editors' footnote on scan page 120 remarks on the difference."
+
+  - id: gy53
+    work: gylfaginning
+    passage: "53"
+    volume: juengere-edda
+    pages: [121, 122]
+    topics: [myth]
+    story: ragnarok
+    says: >-
+      The earth rises from the sea again, green and fair. Widar and Wali are
+      alive and live on the Idafeld, where Asgard stood. Thor's sons Modi and
+      Magni come there, and Baldr and Höd come from Hel.
+    quotes:
+      - text: "„Die Erde fteigt aus dem Meere empor und ift grün und ſchoͤn"
+        page: 121
+      - text: "fie wohnen auf dem Ida⸗ felde, wo früher Asgard ſtand."
+        page: 121
+    names: [Widar, Asgard, Modi, Magni]
+    note: "Odin is not named among those who live. Wali is stored as 'Walt', Höd as 'H5d'."
+
+  # Die Dichtersprache
+  - id: sk1a
+    work: skaldskaparmal
+    passage: "1"
+    volume: juengere-edda
+    pages: [124]
+    topics: [other]
+    says: >-
+      When Ägir visited Asgard, Odin had swords brought into the hall in the
+      evening, so bright that they shone and no other light was needed
+      during the feast.
+    quotes:
+      - text: "ließ Ddin Schwerter in die Halle bringen, die waren fo blank, daß fie leuchteten"
+        page: 124
+    names: [Odin]
+
+  - id: sk1b
+    work: skaldskaparmal
+    passage: "1"
+    volume: juengere-edda
+    pages: [124, 125]
+    topics: [myth]
+    story: theft-of-idun
+    says: >-
+      Odin, Loki and Hönir set out and had little to eat. They took an ox
+      from a herd to cook it, but it would not get done. An eagle in the oak
+      said that this was its doing and asked for a share. When it took the
+      best parts Loki struck it with a pole and was carried off, stuck to
+      the pole. He had to promise to bring Idun and her apples out of
+      Asgard.
+    quotes:
+      - text: "daß drei Afen einmal von Haufe aufbrachen, Odin, Loki und Hönir, über Berge und Odmarken wanderten und wenig zu eflen hatten"
+        page: 124
+      - text: "wenn er ihm nicht endlich verfpreche, Idun mit ihren Üpfeln aus Asgard heraus⸗ zuſchaffen."
+        page: 125
+    names: [Odin, Loki, Hönir, Idun, Asgard]
+    note: "Bragi tells this to Ägir. The ox is cooked in a 'Seydir', a way of cooking that a footnote explains (between hot stones); Anderson has a boiling broth (prose-edda brage 2)."
+
+  - id: sk1c
+    work: skaldskaparmal
+    passage: "1"
+    volume: juengere-edda
+    pages: [125, 126]
+    topics: [myth]
+    story: theft-of-idun
+    says: >-
+      Loki lured Idun out, and the giant Thjazi carried her off as an eagle.
+      The Aesir soon grew grey and old. They forced Loki to fetch her; he
+      flew back in Freyja's falcon dress with Idun in the form of a nut, and
+      the Aesir killed Thjazi, who came after him.
+    quotes:
+      - text: "Den Afen befam Iduns Verſchwinden ſchlecht; fie wurden fhnell_grau und alt."
+        page: 125
+      - text: "erfchlugen den Riefen Thjazi innerhalb des Afentors"
+        page: 126
+    names: [Idun, Thjazi]
+    note: "Odin is not named in this part."
+
+  - id: sk1d
+    work: skaldskaparmal
+    passage: "1"
+    volume: juengere-edda
+    pages: [126, 127]
+    topics: [myth]
+    story: skadis-atonement
+    says: >-
+      Skadi, Thjazi's daughter, came armed to Asgard to avenge her father,
+      and the Aesir offered her atonement. Odin also granted her this: he
+      threw Thjazi's eyes up into the sky and made two stars of them.
+    quotes:
+      - text: "Die Afen boten ihr Dergleih und Buße"
+        page: 126
+      - text: "Odin habe der Sfadi noch das als Buße gewährt, daß er Thjazis Augen an den Himmel emporwarf und zwei Sterne daraus machte."
+        page: 127
+    names: [Odin]
+    note: "Skadi is stored as 'Sfadi'."
+
+  - id: sk1e
+    work: skaldskaparmal
+    passage: "1"
+    volume: juengere-edda
+    pages: [127]
+    topics: [myth]
+    story: war-of-the-aesir-and-vanir
+    says: >-
+      The gods were at feud with the people called Vanir. They made peace,
+      and both sides spat into a bowl. Of this token of peace the gods made
+      a man, Kwasir, so wise that he could answer every question.
+    quotes:
+      - text: "daß die Götter fich verfehdet hatten mit dem Volk der fogenannten Wanen."
+        page: 127
+      - text: "ſchufen daraus einen Menfchen. Der heißt Rwafir."
+        page: 127
+    names: []
+    note: "Odin is not named. Kwasir is stored as 'Rwafir' (K read as R)."
+
+  - id: sk1f
+    work: skaldskaparmal
+    passage: "1"
+    volume: juengere-edda
+    pages: [127, 128]
+    topics: [myth]
+    story: mead-of-poetry
+    says: >-
+      Two dwarfs killed Kwasir and mixed his blood with honey in the vessels
+      Odrerir, Son and Bodn. Whoever drinks this mead becomes a skald or a
+      learned man. The dwarfs also killed the giant Gilling and his wife,
+      and gave the mead to his son Suttung as atonement. Suttung kept it at
+      Schlagbergen (Hnitbjörg) with his daughter Gunnlöd as guard.
+    quotes:
+      - text: "vermifchten das Blut mit Honig, und daraus entftand ein Met"
+        page: 127
+      - text: "Suttung nahm den Met mit nad) Haufe und bewahrte ihn dort auf"
+        page: 128
+    names: [Suttung, Galar, Son, Bodn]
+    note: "Odin is not named in this part. The dwarfs are Fjalar (stored 'Sjelar') and Galar."
+
+  - id: sk1g
+    work: skaldskaparmal
+    passage: "1"
+    volume: juengere-edda
+    pages: [129]
+    topics: [myth, names]
+    story: mead-of-poetry
+    says: >-
+      Odin came to a meadow where nine men were mowing and sharpened their
+      scythes. They all wanted to buy the whetstone; he threw it into the
+      air, and in grasping for it they killed one another with the scythes.
+      He lodged with the giant Baugi, Suttung's brother, called himself
+      Bölwerk, and offered to do the work of nine men for one drink of
+      Suttung's mead.
+    quotes:
+      - text: "Er aber warf ihn in die Luft. Da alle ihn greifen wollten, teilten fie fich in der Weife in ihn, daß fie einander mit den Senfen erfchlugen"
+        page: 129
+      - text: "Ddin nannte fich bei ihm Bölwerf"
+        page: 129
+      - text: "verlangteals Belohnung nur einen Trunf von dem Suttungenmet."
+        page: 129
+    names: [Odin, Baugi, Suttung, Bölwerk]
+    note: "Bragi tells this to Ägir. The mowers are 'Knechte' (farm hands, servants); Anderson has 'thralls'."
+
+  - id: sk1h
+    work: skaldskaparmal
+    passage: "1"
+    volume: juengere-edda
+    pages: [129, 130]
+    topics: [myth]
+    story: mead-of-poetry
+    says: >-
+      Bölwerk worked all summer, but Suttung refused every drop. Bölwerk had
+      Baugi bore through the rock with the drill Rati, took the shape of a
+      snake and crept into the hole. Baugi stabbed after him with the drill
+      but missed.
+    quotes:
+      - text: "Aber Suttung verweigerte ent- ſchieden jeden Tropfen von dem Wet."
+        page: 129
+      - text: "Nun nahm Bölwer? Schlangengeftalt an und kroch in das Bohrlodh hinein."
+        page: 130
+    names: [Suttung, Baugi, Rati]
+    note: "Bölwerk is Odin (scan page 129)."
+
+  - id: sk1i
+    work: skaldskaparmal
+    passage: "1"
+    volume: juengere-edda
+    pages: [130]
+    topics: [myth, consorts]
+    story: mead-of-poetry
+    says: >-
+      Bölwerk came to Gunnlöd and slept with her for three nights. Then she
+      promised him three draughts of the mead, and with three draughts he
+      emptied Odrerir, Bodn and Son and had all of it.
+    quotes:
+      - text: "fchlief bei ihr drei Naͤchte, und dann verfprach fie ihm drei Züge von dem Met."
+        page: 130
+      - text: "fo hatte er den ganzen Met."
+        page: 130
+    names: [Gunnlöd, Bodn, Son]
+    note: "Bölwerk is Odin (scan page 129)."
+
+  - id: sk1j
+    work: skaldskaparmal
+    passage: "1"
+    volume: juengere-edda
+    pages: [130]
+    topics: [myth, domains]
+    story: mead-of-poetry
+    says: >-
+      He took an eagle's shape and flew off, and Suttung flew after him as an
+      eagle. Over Asgard Odin spat the mead into the bowls of the Aesir.
+      Some he let go behind him; anyone could have that, and it is called
+      the rhymesters' share. The mead he gave to the Aesir and to those
+      people who could make poetry. So poetry is called Odin's booty, find,
+      drink and gift.
+    quotes:
+      - text: "als Odin nun über Asgard Ichwebte, da fpie er den Met in die Schäffeln."
+        page: 130
+      - text: "fo ließ Odin einigen Met nach hinten fahren, auf den man nicht achtgab; das konnte jeder haben, der wollte"
+        page: 130
+      - text: "ſchenkte Odin den Afen und ſolchen Menfchen, welche dichten Fonnten."
+        page: 130
+    names: [Odin, Asgard, Suttung]
+
+  - id: sk1k
+    work: skaldskaparmal
+    passage: "1"
+    volume: juengere-edda
+    pages: [131]
+    topics: [names]
+    says: >-
+      Poets call Odin "Tyr of victory", "Tyr of the hanged" and "Tyr of
+      cargoes": they take the name of another god and add something that
+      belongs to Odin.
+    quotes:
+      - text: "Zum Beifpiel fagen wir „Sieg⸗Tyr“ ober „Gehenkten⸗Tyr“ oder „Laſten⸗Tyr“, das find Ddinsnamen"
+        page: 131
+    names: [Odin, Sieg-Tyr, Gehenkten-Tyr, Lasten-Tyr]
+    note: "Bragi speaks. 'Ebenso Wagen-Tyr' (likewise Tyr of the wagon) follows; an editors' footnote gives that name to Thor, while Anderson gives Reidartyr to Odin (prose-edda brage 6)."
+
+  - id: sk2a
+    work: skaldskaparmal
+    passage: "2"
+    volume: juengere-edda
+    pages: [131]
+    topics: [names]
+    says: >-
+      The skald Arnor says that Odin is called Allvater.
+    quotes:
+      - text: "So fagt Arnor der Jarlenffalde, Odin heiße Allvster."
+        page: 131
+    names: [Odin]
+    note: "'Allvster' is a misreading of 'Allvater'. The sentence opens the chapter of examples for the poets' names of Odin."
+
+  - id: sk2b
+    work: skaldskaparmal
+    passage: "2"
+    volume: juengere-edda
+    pages: [132]
+    topics: [names, symbols]
+    says: >-
+      Skalds call Odin lord of the hanged and Hangatyr, whose hat a troop
+      wears as it goes down a slope, and raven-god, whose holy cup is poetry.
+    quotes:
+      - text: "Herr’ns der Gehenkten"
+        page: 132
+      - text: "Schritt, Jangatyrs! Hut auf?, Sangabwärts nur bange Die Schar."
+        page: 132
+      - text: "Holder Mann Becher, heil'gen, Haͤufig bot Rabengottes! Mir"
+        page: 132
+    names: [Rabengott, Hangatyr]
+    note: "Skaldic stanzas 2 (Haward the Lame), 3 (Totschlag-Glum) and 4 (Ref). Hangatyr is stored as 'Jangatyrs'. That Odin is meant follows from the chapter; that the hat is a helmet and the cup poetry stands in the editors' footnotes only. The marks ! and ? are footnote numbers."
+
+  - id: sk2c
+    work: skaldskaparmal
+    passage: "2"
+    volume: juengere-edda
+    pages: [133]
+    topics: [names, myth]
+    story: death-of-baldr
+    says: >-
+      Skalds call Odin Farmatyr, Kampftyr (Tyr of battle) and Hroptatyr. Ulf
+      Uggi's son says that Hroptatyr rode to the great pyre of his son.
+    quotes:
+      - text: "Bot dar Rampftyr* wahrhaft."
+        page: 133
+      - text: "Sroptatyr!, erbab’ner, Holzftoß’ des Sohns,? großem, Zu — von der Lipp’ mir Lobes Lied glitt maͤchtig — ritt da"
+        page: 133
+    names: [Farmatyr, Kampftyr, Hroptatyr]
+    note: "Skaldic stanzas 5 (Eywind), 6 (Glum Geiri's son) and 8 (Ulf). The names are stored as 'Sarmatyrst', 'Rampftyr' and 'Sroptatyr'. For Kampftyr the original has Sigtyr, by a footnote. That the son is Baldr also stands in a footnote; gylfaginning 49 tells of the pyre (gy49c)."
+
+  - id: sk2d
+    work: skaldskaparmal
+    passage: "2"
+    volume: juengere-edda
+    pages: [134]
+    topics: [names, consorts]
+    says: >-
+      Skalds call Odin Thridi, and Ygg, whose cunning binds Rind. The book
+      says that the earth is called Odin's wife in poetry.
+    quotes:
+      - text: "Beifpiel dafür, daß die Erde in der Poefie Odins Srau heißt."
+        page: 134
+      - text: "Tat unter ſich Thridis?"
+        page: 134
+      - text: "Rind Nggs* Lift binder?"
+        page: 134
+    names: [Odin, Thridi, Ygg, Rind]
+    note: "Skaldic stanzas 10 (Hallfred) and 12 (Kormak), and the prose between them. Ygg is stored as 'Nggs' (genitive), 'bindet' as 'binder?'. How he won Rind is not told; a footnote says by magic."
+
+  - id: sk2e
+    work: skaldskaparmal
+    passage: "2"
+    volume: juengere-edda
+    pages: [135]
+    topics: [names, siblings, other]
+    says: >-
+      In a poem by Egil Odin is called lord of Walhall, brother of Wili,
+      friend of Mimir and foe of the wolf.
+    quotes:
+      - text: "Hier heißt Odin Walballs Herr, Wilis Bruder, Mimirs Sreund und Sind des Wolfs."
+        page: 135
+    names: [Odin, Mimir, Wili]
+    note: "The prose of the book after stanzas 15 and 16; the stanzas themselves are excluded and were not used."
+
+  - id: sk2f
+    work: skaldskaparmal
+    passage: "2"
+    volume: juengere-edda
+    pages: [136]
+    topics: [names, domains]
+    says: >-
+      Skalds call Odin Walgaut, whom Ref thanks for the mead of poetry,
+      Hertyr, and the one who questions ravens, to the pyre of whose son
+      Heimdall rode.
+    quotes:
+      - text: "Vielberuͤhmter, voll dir Sals! Met dank’ ich, Dalgaut"
+        page: 136
+      - text: "Vlaß aus Hertyrs"
+        page: 136
+      - text: "Hin ritt ftolz auf den Hengfte Heimdall zu des gefall’nen Raben-Rauner:Sohnes!"
+        page: 136
+    names: [Walgaut, Hertyr, Heimdall]
+    note: "Skaldic stanzas 17 (Ref), 18 (Einar Schalenklang) and 19 (Ulf Uggi's son). Walgaut is stored as 'Dalgaut' and the dwarf's name before 'Met' as 'Sals'. 'Raben-Rauner' is one who whispers with ravens; 'questions' follows the editors' footnote (literally 'Erforscher')."
+
+  - id: sk2g
+    work: skaldskaparmal
+    passage: "2"
+    volume: juengere-edda
+    pages: [137]
+    topics: [names, symbols]
+    says: >-
+      Skalds say that Hropt throws Gungnir, and call Odin the ruler of
+      Hlidskjalf, who decided the outcome where Harek's army lay cut down.
+    quotes:
+      - text: "Hropt? wirft den Bungnir.*"
+        page: 137
+      - text: "Was er vorhatte, Zerrſcher Hlidffjalfs?! felbft entfchied du, Wo zerhau'n ſchier Hareks Heer lag"
+        page: 137
+    names: [Hropt, Gungnir, Hlidskjalf]
+    note: "Skaldic stanzas 21 (Kormak) and 22 (Thoralf). Gungnir is stored as 'Bungnir'. 'Decided the outcome' is the harvester's reading of a difficult rendering. The number of stanza 21 is missing in the stored text."
+
+  - id: sk2h
+    work: skaldskaparmal
+    passage: "2"
+    volume: juengere-edda
+    pages: [137]
+    topics: [myth, names]
+    story: mead-of-poetry
+    says: >-
+      Eywind says that the mighty traveller carried it in flight, on wings,
+      out of Surt's valleys.
+    quotes:
+      - text: "Den im Slug Sahrıgewalt’ger! Trug aus Surts Tales:Tlied’rung.?"
+        page: 137
+    names: [Fahrtgewaltiger]
+    note: "Skaldic stanza 23. The stanza does not name what was carried, nor Odin; the chapter gives examples of his names, and the editors' footnotes point to him and to the theft of the mead. The first letters are doubtful ('Sahrıgewalt’ger', 'Tales:Tlied’rung'), so the wording needs the page image before use. In Bragi's tale the mead lies with Suttung (sk1f), not in Surt's valleys."
+
+  - id: sk2i
+    work: skaldskaparmal
+    passage: "2"
+    volume: juengere-edda
+    pages: [138]
+    topics: [names, parents]
+    says: >-
+      Skalds call Odin Bestla's son, Bor's son and Buri's grandson.
+    quotes:
+      - text: "Beftlas Sohn! mißt die meiften Meifter Herrfhertums"
+        page: 138
+      - text: "In Borsfohns!, Buris£nkels? Mer!"
+        page: 138
+    names: [Bestla, Bor, Buri]
+    note: "Skaldic stanzas 25 (Einar) and 26 (Thorwald). 'Mer' is a misreading of 'Met', mead. The kinship is told in gylfaginning 6 (gy6)."
+
+  - id: sk3a
+    work: skaldskaparmal
+    passage: "3"
+    volume: juengere-edda
+    pages: [138]
+    topics: [domains]
+    says: >-
+      Among the skalds' names for poetry are Odin's mead, and the booty, the
+      find, the burden and the gift of Odin.
+    quotes:
+      - text: "wie die Skalden die Dichtkunft mit folhen Namen benannt haben"
+        page: 138
+      - text: "„Beute —“, „Sund —“, „Laft —“, „Gabe Odins“."
+        page: 138
+    names: [Odin]
+    note: "Only the list is given; the story is in skaldskaparmal 1 (sk1j), which has 'drink' where this list has 'burden'."
+
+  - id: sk3b
+    work: skaldskaparmal
+    passage: "3"
+    volume: juengere-edda
+    pages: [140, 141, 142]
+    topics: [names]
+    says: >-
+      In their names for poetry the skalds also call Odin Rögnir, friend of
+      Mim, Thund, Widur and Grimnir: Rögnir's wave, Thund's find, Widur's
+      booty, Grimnir's gift.
+    quotes:
+      - text: "Wog’ umwiegt mih Rögnirs."
+        page: 140
+      - text: "Schön Sunds walt' ih Thundes."
+        page: 141
+      - text: "Olaf, heerfampf=hurt’ger!, Sin nimm — weih’ die Grimnirs? Gab’"
+        page: 142
+    names: [Rögnir, Mim, Thund, Widur, Grimnir]
+    note: "Skaldic stanzas 34 (Einar Schalenklang), 37 (Wölwen-Stein), 38 (Orm) and 39 (Ulf). That each name is Odin's stands in the editors' footnotes; the stanzas give them inside names for poetry, which this chapter calls Odin's mead."
+
+  - id: sk3c
+    work: skaldskaparmal
+    passage: "3"
+    volume: juengere-edda
+    pages: [140, 142]
+    topics: [names]
+    says: >-
+      Eywind calls poetry the drink of the High One and the kettle-wet of
+      the gallows' burden. The book explains the kettle: poetry is called
+      Odin's kettle-wet because the mead was made in the kettle Odrerir.
+    quotes:
+      - text: "In Balgenlaft’s* Reffelnap° Knüpf’ an die Götte"
+        page: 140
+      - text: "er entftand dort in dem Keſſel und heißt daher „Odins Keffel- naß“, wie Eywind fagt"
+        page: 142
+    names: [Odin, Galgenlast]
+    note: "Skaldic stanza 33, repeated as 40. The prose on scan page 142 shows that 'Galgenlast' (gallows' burden) is Odin. The book does not say why; that he hanged himself is told only in the editors' footnote on scan page 140. 'The High One' is stored as 'goh’s', and Har in the original."
+
+  - id: sk4
+    work: skaldskaparmal
+    passage: "4"
+    volume: juengere-edda
+    pages: [143]
+    topics: [children, consorts]
+    says: >-
+      Thor is called son of Odin and Jörd. The skald Bragi calls him
+      Widrir's heir.
+    quotes:
+      - text: "Man nennt ihn Sohn Odins und der Jörd"
+        page: 143
+      - text: "Widrir-Erbens"
+        page: 143
+    names: [Odin, Jörd, Widrir]
+    note: "'Him' is Thor, named in the question that opens the chapter. Stanza 42 (Bragi)."
+
+  - id: sk5
+    work: skaldskaparmal
+    passage: "5"
+    volume: juengere-edda
+    pages: [147]
+    topics: [children, consorts]
+    says: >-
+      Baldr is called son of Odin and Frigg.
+    quotes:
+      - text: "Man nennt ihn Sohn Odins und der Srigg"
+        page: 147
+    names: [Odin]
+    note: "'Him' is Baldr, named in the question."
+
+  - id: sk8
+    work: skaldskaparmal
+    passage: "8"
+    volume: juengere-edda
+    pages: [149]
+    topics: [children]
+    says: >-
+      Heimdall, the son of nine mothers, is also a son of Odin.
+    quotes:
+      - text: "Er ift auch ein Sohn Odins."
+        page: 149
+    names: [Odin]
+    note: "'He' is Heimdall, named at the opening of the chapter."
+
+  - id: sk9
+    work: skaldskaparmal
+    passage: "9"
+    volume: juengere-edda
+    pages: [149]
+    topics: [children]
+    says: >-
+      Tyr is called a son of Odin.
+    quotes:
+      - text: "Man nennt ihn den Ein⸗ händigen Afen, des Wolfes Pflegevater, Bott der Kämpfe, Odins Sohn."
+        page: 149
+    names: [Odin]
+    note: "'Him' is Tyr, named in the question."
+
+  - id: sk10
+    work: skaldskaparmal
+    passage: "10"
+    volume: juengere-edda
+    pages: [149]
+    topics: [children]
+    says: >-
+      Bragi, the originator of poetry, is called a son of Odin.
+    quotes:
+      - text: "und Sohn Odins."
+        page: 149
+      - text: "der DichtPunft Urheber"
+        page: 149
+    names: [Odin]
+    note: "The subject is Bragi: 'Man nennt ihn Iduns Mann, der Dichtkunst Urheber [...] und Sohn Odins'."
+
+  - id: sk11
+    work: skaldskaparmal
+    passage: "11"
+    volume: juengere-edda
+    pages: [150]
+    topics: [children]
+    says: >-
+      Widar, foe and killer of the Fenris-wolf, is called avenger of the gods
+      and son of Odin.
+    quotes:
+      - text: "Sohn Odins, Bruder der Aſen."
+        page: 150
+      - text: "Raͤcher⸗Aſen der Bötter"
+        page: 150
+    names: [Odin]
+    note: "The subject is Widar, named in the question."
+
+  - id: sk12
+    work: skaldskaparmal
+    passage: "12"
+    volume: juengere-edda
+    pages: [150]
+    topics: [children, consorts]
+    says: >-
+      Wali is called son of Odin and Rind, stepson of Frigg, avenger of
+      Baldr and killer of Höd.
+    quotes:
+      - text: "Man nennt ihn Sohn Odins und der Rind, der Srigg Stieffohn"
+        page: 150
+    names: [Odin, Rind]
+    note: "'Him' is Wali, named in the question."
+
+  - id: sk13
+    work: skaldskaparmal
+    passage: "13"
+    volume: juengere-edda
+    pages: [150]
+    topics: [children]
+    says: >-
+      Höd, the blind god who killed Baldr, is called a son of Odin.
+    quotes:
+      - text: "Man nennt ihn den Blinden Aſen, Baldrs Täter, den Miftelzweig:Schügen, Odins Sohn"
+        page: 150
+    names: [Odin]
+    note: "'Him' is Höd, stored in the question as '5583'."
+
+  - id: sk15
+    work: skaldskaparmal
+    passage: "15–16"
+    volume: juengere-edda
+    pages: [150]
+    topics: [other]
+    says: >-
+      Hönir is called Odin's companion on the bench, on the road and in talk.
+      Loki is called the companion and bench-fellow of Odin and the Aesir.
+    quotes:
+      - text: "Weg: oder Geſpraͤchſsgenoſſen Odins"
+        page: 150
+      - text: "Banfgenoffen Ddins und der Afen"
+        page: 150
+    names: [Odin, Hönir, Loki]
+    note: "The subjects stand in the two questions, 'Hönir' and 'Loki'."
+
+  - id: sk17a
+    work: skaldskaparmal
+    passage: "17"
+    volume: juengere-edda
+    pages: [151, 152]
+    topics: [myth, appearance]
+    story: thor-and-hrungnir
+    says: >-
+      Odin rode on Sleipnir to Riesenheim, to the giant Hrungnir, who asked
+      who it was that rode in a golden helmet over air and sea. Odin wagered
+      his head that there was no horse as good in Riesenheim. Hrungnir
+      chased him in anger and found himself inside the gate of the Aesir.
+      They invited him in, and he later told Thor that Odin had asked him to
+      drink.
+    quotes:
+      - text: "da ritt Odin auf Sleipnir nach Riefenheim und Bam zu einem Riefen namens Hrungnir"
+        page: 151
+      - text: "der im Boldhelm über Euft und Meer reite"
+        page: 151
+      - text: "er wette feinen Kopf, daß es Bein ebenfo gutes Pferd in Riefenheim gebe."
+        page: 151
+      - text: "Odin habe ihn zum Trunf eingeladen, und er fei bier mit deffen Erlaubnis."
+        page: 152
+    names: [Odin, Sleipnir, Hrungnir]
+    note: "Bragi tells this to Ägir."
+
+  - id: sk17b
+    work: skaldskaparmal
+    passage: "17"
+    volume: juengere-edda
+    pages: [154]
+    topics: [myth]
+    story: thor-and-hrungnir
+    says: >-
+      Thor gave Hrungnir's horse Goldmähne to his son Magni. Odin said that
+      Thor was wrong to give the good horse to the son of the giantess and
+      not to his own father.
+    quotes:
+      - text: "Da ergriff Odin das Wort und fagte, Thor handle nicht richtig, wenn er den guten Hengft dem Sohn der Riefin fhenfe, und nicht dem eigenen Pater."
+        page: 154
+    names: [Odin, Thor, Magni]
+    note: "'Pater' is a misreading of 'Vater'."
+
+  - id: sk19
+    work: skaldskaparmal
+    passage: "19"
+    volume: juengere-edda
+    pages: [168]
+    topics: [consorts]
+    says: >-
+      Frigg is called Odin's wife, mother of Baldr, and the rival of Jörd,
+      Rind, Gunnlöd and Grid.
+    quotes:
+      - text: "Ddins Weib, Balders Mutter, Nebenbuhlerin der Jörd, der Rind, der Gunnloͤd, der Grid"
+        page: 168
+    names: [Odin, Jörd, Rind, Gunnlöd, Grid]
+    note: "The subject is Frigg: 'Man nennt sie [...]' (stored 'Srigg'). What the four were to Odin is not said here; for Jörd, Rind and Gunnlöd see gylfaginning 9 and 30 and skaldskaparmal 1."
+
+  - id: sk22
+    work: skaldskaparmal
+    passage: "22"
+    volume: juengere-edda
+    pages: [169, 170]
+    topics: [myth, names]
+    story: theft-of-idun
+    says: >-
+      In Thjodolf's song Haustläng the giant comes in an eagle's shape to
+      the gods as they cook. The helmeted ruler of the gods says that
+      something is hindering the meal. The eagle asks Meili's father for its
+      fill, and the lord of the world bids Farbauti's son share out the ox.
+    quotes:
+      - text: "bebelmter Steurer Sprach von der Hapte Macht? da."
+        page: 169
+      - text: "Weltherr,! wohlgefäll’ger,? Wollt’, eilig ſollt' teilen Sür fie all’ den Sarren?"
+        page: 170
+    names: [Weltherr, Meili, Thjassi]
+    note: "Skaldic stanzas 93 to 96, translated by Niedner. The stanzas do not name Odin; the editors' footnotes take 'Steurer von der Hapte Macht', 'Meilis Vater', 'Rabengott' and 'Weltherr' as Odin. The prose of the same story, with his name, is in skaldskaparmal 1 (sk1b). The rendering is hard to read; `says` keeps to the plain sense."
+
+  - id: sk24
+    work: skaldskaparmal
+    passage: "24"
+    volume: juengere-edda
+    pages: [176]
+    topics: [consorts]
+    says: >-
+      The earth (Jörd) is called mother of Thor, daughter of Onar, bride of
+      Odin and rival of Frigg, Rind and Gunnlöd.
+    quotes:
+      - text: "Mutter Thors, Tochter Onars, Braut Ddins, Nebenbuhlerin der Srigg"
+        page: 176
+    names: [Odin, Rind, Thor, Onar]
+    note: "Again Jörd's father is not Odin, as in gylfaginning 10 (gy10)."
+
+  - id: sk33
+    work: skaldskaparmal
+    passage: "33"
+    volume: juengere-edda
+    pages: [185]
+    topics: [myth]
+    story: lokis-insults
+    says: >-
+      Ägir invited Odin and all the Aesir to visit him after three months.
+      Odin came with Njörd, Frey, Tyr, Bragi, Widar and Loki, and with Frigg
+      and other goddesses. Loki quarrelled with all the gods and killed
+      Ägir's servant Fimafeng.
+    quotes:
+      - text: "Iud er Odin und alle Afen mit dreimonatiger Srift zu ſich ein."
+        page: 185
+      - text: "Da zankte Lofi mit allen Göttern und erfchlug Agirs Bnecht"
+        page: 185
+    names: [Odin, Bragi, Tyr, Widar]
+    note: "'He' is Ägir, named on scan page 184. In Walhall swords gave the light in place of fire (same page)."
+
+  - id: sk34
+    work: skaldskaparmal
+    passage: "34"
+    volume: juengere-edda
+    pages: [186]
+    topics: [myth]
+    story: valhalla
+    says: >-
+      In Asgard, before the gate of Walhall, stands a grove called Glasir
+      whose leaves are pure red gold.
+    quotes:
+      - text: "ein Hain, der Blafir heißt, deſſen Laub ift eitel rotes Gold"
+        page: 186
+    names: [Asgard]
+    note: "Glasir is stored as 'Blafir', Walhall as 'Walball'. Stanza 142, which has 'before Sigtyr's halls', is left out: the volume does not show who translated it."
+
+  - id: sk35
+    work: skaldskaparmal
+    passage: "35"
+    volume: juengere-edda
+    pages: [186, 187, 188]
+    topics: [myth, symbols]
+    story: treasures-of-the-gods
+    says: >-
+      The dwarfs called Iwaldi's sons made hair for Sif, the ship Skidbladnir
+      and Odin's spear Gungnir. Loki wagered his head that Sindri could not
+      make three things as good; Sindri made a boar with golden bristles, the
+      ring Draupnir and a hammer. Odin, Thor and Frey were judges. Odin got
+      the spear, which never stopped in its thrust, and the ring, from which
+      eight as heavy drip every ninth night.
+    quotes:
+      - text: "diefe machten das Haar und den Skidbladnir und Ddins Ger Gungnir."
+        page: 186
+      - text: "die Entfcheidung follte gelten, welche Odin, Thor und Sreyr fällen würden."
+        page: 187
+      - text: "der Ger machte im Stoß niemals halt"
+        page: 187
+      - text: "jede neunte Nacht würden acht Ringe von ihm abtropfen, gleich ſchwer wie er felbit."
+        page: 188
+    names: [Odin, Gungnir, Draupnir, Brokk, Sindri, Thor]
+    note: "Anderson says of the spear that it 'never would miss its mark' (prose-edda poetical-diction p. 189–191)."
+
+  - id: sk39a
+    work: skaldskaparmal
+    passage: "39"
+    volume: juengere-edda
+    pages: [192]
+    topics: [myth]
+    story: andvaris-gold
+    says: >-
+      Odin, Loki and Hönir set out to explore the world. Loki killed an otter
+      with a stone. They lodged with the farmer Hreidmar, who saw that the
+      otter was his son; he and his sons bound the Aesir. The ransom was to
+      fill the otter's skin with red gold and cover it with gold. Odin sent
+      Loki to the dwarf Andwari, who had to give up all his gold and a ring.
+    quotes:
+      - text: "Als die Afen aufgebrochen waren, um die Welt zu erfunden, Odin, Loki und Hönir"
+        page: 192
+      - text: "den Balg mit rotem Bolde füllen und ihn ganz damit um⸗ geben"
+        page: 192
+      - text: "Da ſchickte Odin den Lofi ins Schwarzalbenheim"
+        page: 192
+    names: [Odin, Loki, Hönir, Hreidmar, Andwari, Regin]
+
+  - id: sk39b
+    work: skaldskaparmal
+    passage: "39"
+    volume: juengere-edda
+    pages: [193]
+    topics: [myth, symbols]
+    story: andvaris-gold
+    says: >-
+      The dwarf had said that the ring would cost its owner his head. Odin
+      found the ring beautiful and took it out of the hoard. Hreidmar saw
+      one whisker of the otter uncovered, and Odin had to cover it with the
+      ring. When Odin had taken his spear and Loki his shoes, Loki said that
+      ring and gold would bring death to whoever owned them.
+    quotes:
+      - text: "Als der den Ring fab, Pam er ihm fchön vor, und er entfernte ihn aus dem Schag"
+        page: 193
+      - text: "Da zog Odin den Ring hervor, bedeckte damit das Barthaar und fagte, jet wären fie der Otterbuße quitt"
+        page: 193
+      - text: "als Odin feinen Ger genommen hatte und Loki feine Schuhe"
+        page: 193
+    names: [Odin, Loki, Hreidmar]
+    note: "'Der' in the first quote is Odin, named in the sentence before."
+
+  - id: sk42
+    work: skaldskaparmal
+    passage: "42"
+    volume: juengere-edda
+    pages: [202]
+    topics: [children]
+    says: >-
+      Skjöld, from whom the Skjöldungs descend, was a son of Odin. He ruled
+      in what is now called Denmark.
+    quotes:
+      - text: "dem Sohne Odins, von dem die SPjöldungen ftammen."
+        page: 202
+    names: [Odin]
+    note: "Skjöld is stored as 'SPj5Ld'."
+
+  - id: sk47
+    work: skaldskaparmal
+    passage: "47–48"
+    volume: juengere-edda
+    pages: [217, 219]
+    topics: [domains, names]
+    says: >-
+      Poets call battle the storm of Odin and swords the fire of Odin.
+      Eywind calls battle Hoar's weather.
+    quotes:
+      - text: "Man nennt fie Uns wetter der Waffen, der Schilde, Odins, der Walküre, der Heerfönige"
+        page: 217
+      - text: "Schwerter heißen Odins Seuer"
+        page: 219
+    names: [Odin, Hoar]
+    note: "'Unwetter' is storm. Hoar is in stanza 197 (scan page 217); that it is a by-name of Odin stands in the footnote."
+
+  - id: sk49
+    work: skaldskaparmal
+    passage: "49"
+    volume: juengere-edda
+    pages: [229]
+    topics: [domains, names]
+    says: >-
+      Battle is Odin's weather. In a stanza by Glum it is called Widrir's
+      weather, and the sword the rod of battle.
+    quotes:
+      - text: "Die Schlacht iſt Odins Wetter, wie ſchon verzeichnet."
+        page: 229
+      - text: "Hier heißt die Schlaht Widrirs Wetter, das Schwert Rute der Schlacht"
+        page: 229
+    names: [Odin, Widrir]
+
+  - id: sk65
+    work: skaldskaparmal
+    passage: "65"
+    volume: juengere-edda
+    pages: [274]
+    topics: [names]
+    says: >-
+      King Guti, after whom Gotland is named, was so called after Odin: his
+      name comes from Odin's name Gaut. Gautland or Gotland is also named
+      after this name of Odin, and Sweden (Swithiod) after Swidur, another
+      of his names.
+    quotes:
+      - text: "Er felbft war fo genannt nady Odin, und zwar ift fein Name von Odins Namen Gaut abgeleitet"
+        page: 274
+      - text: "wie Schweden (Swithiod) nadı Swidur, was auch eine Bezeidh- nung Dbdins ift."
+        page: 274
+    names: [Odin, Gaut, Swidur]
+    note: "'He' in the first quote is King Guti, named in the sentence before."
+
+silent:
+  - topic: birth
+    how: "The parents and brothers are named (gylfaginning 6), but no passage tells of his birth or childhood."
+  - topic: festivals
+    how: "No passage names a feast held for him or a date: all hits of find.ts were read, and scan pages 56–151 whole."

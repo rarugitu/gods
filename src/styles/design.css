@@ -1,0 +1,364 @@
+/*
+ * The look of the site, "Gallery" (docs/DESIGN.md): a room of a museum. The
+ * artwork hangs on a wall in the colour of the pantheon with the god's name
+ * beside it, and the rest of the page is set as wall panels, side by side.
+ * Large sharp serif headings over a plain sans serif text.
+ *
+ * These rules are in no layer, so they win over the structure of the pages
+ * (global.css and content.css, in the layer "base"), however specific the
+ * selectors there are. The values are in tokens.css.
+ */
+@import "./fonts.css";
+@import "./accents.css";
+
+/* The frame. */
+.site-header {
+  column-gap: var(--space-2);
+  border: 0;
+  font-size: var(--text-small);
+}
+
+.site-name {
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+
+.site-main {
+  padding-block: 0 var(--space-6);
+}
+
+/* The display serif is too fine for the size of the lead (DESIGN.md). */
+.notice h2,
+.language-list a {
+  font-size: var(--text-story);
+  font-weight: 500;
+}
+
+.page:not(.god),
+.notice {
+  padding-top: var(--space-5);
+}
+
+.page h2 {
+  margin-top: 0;
+  font-size: var(--text-part);
+  font-weight: 500;
+}
+
+.page h3 {
+  font-size: var(--text-story);
+  font-weight: 500;
+}
+
+/* A long title, "Greek mythology", needs a smaller size than a name. */
+.page:not(.god) h1,
+.notice h1 {
+  font-size: clamp(2.75rem, 2rem + 3vw, 4.5rem);
+  font-weight: 500;
+}
+
+.page > h2 {
+  margin-top: var(--space-4);
+}
+
+.note-mark a {
+  color: var(--accent);
+}
+
+/* The god page. */
+.page.god {
+  gap: var(--space-6);
+  max-width: none;
+}
+
+.god .draft-banner {
+  margin-bottom: calc(0px - var(--space-6));
+  border: 0;
+  padding-inline: 0;
+  background: none;
+}
+
+/* The wall runs the whole width of the window. The shadow paints it, so
+   nothing is wider than the page and nothing scrolls sideways. */
+.god-opening {
+  gap: var(--space-4) var(--space-6);
+  padding-block: var(--space-4) var(--space-5);
+  background: var(--color-wall);
+  box-shadow: 0 0 0 100vmax var(--color-wall);
+  clip-path: inset(0 -100vmax);
+}
+
+.god-opening .muted,
+.god-opening figcaption {
+  color: var(--color-text);
+}
+
+.god-pantheon a {
+  font-weight: 600;
+}
+
+.god h1 {
+  margin-left: -0.03em;
+  /* Room for the tails of letters such as "p" and "J". */
+  padding-bottom: 0.12em;
+  font-size: min(var(--text-title), 26cqi);
+  font-weight: 500;
+  line-height: 0.98;
+  letter-spacing: -0.02em;
+}
+
+.god h1.long-name {
+  font-size: min(var(--text-title), 17cqi);
+}
+
+.god-original [lang] {
+  font-family: var(--font-heading);
+  font-size: 2rem;
+  line-height: 1.3;
+}
+
+/* The artwork in a white mount, its label under it. */
+.god .image {
+  display: grid;
+  gap: var(--space-3);
+  justify-self: start;
+  width: 100%;
+  max-width: 28rem;
+}
+
+.god .image img,
+.god .placeholder {
+  outline: 0.75rem solid #ffffff;
+  outline-offset: 0;
+  margin: 0.75rem;
+}
+
+/* A tall, narrow work is as high as a screen, not higher. The page gives an
+   image its size within that height, and says in "sizes" how wide it is here
+   (shownSize and imageSizes in src/lib/views.ts): a change of a width here is
+   one there too. Where a limit still cuts the height alone, the work keeps
+   its shape. */
+.god .image img {
+  max-width: calc(100% - 1.5rem);
+  max-height: 40rem;
+  object-fit: contain;
+}
+
+.god .placeholder {
+  width: calc(100% - 1.5rem);
+}
+
+.god .image figcaption {
+  font-size: var(--text-note);
+  line-height: 1.45;
+}
+
+.god .lead {
+  max-width: 36rem;
+  line-height: 1.5;
+}
+
+/* Quotes: large, in the letters of the headings. */
+.quotes {
+  gap: var(--space-5) var(--space-6);
+}
+
+.quote {
+  gap: var(--space-3);
+  padding: 0;
+  border: 0;
+}
+
+.quote blockquote {
+  font-family: var(--font-heading);
+  font-size: 1.375rem;
+  font-weight: 500;
+  line-height: 1.4;
+}
+
+.story .quote {
+  padding-left: var(--space-3);
+  border-left: 3px solid var(--accent);
+}
+
+/* Under a source note: in the letters and the size of the note. */
+.notes .quote {
+  gap: 0;
+  margin-block: var(--space-1);
+  padding-left: var(--space-2);
+  border-left: 2px solid var(--color-line);
+}
+
+.notes .quote :is(blockquote, figcaption) {
+  font: inherit;
+}
+
+/* Facts: columns of short lists under a heavy rule. */
+.god-facts {
+  gap: var(--space-5);
+}
+
+.god .facts {
+  gap: var(--space-3) var(--space-5);
+}
+
+.fact {
+  display: grid;
+  grid-template-columns: 6.75rem minmax(0, 1fr);
+  gap: var(--space-1) var(--space-2);
+  align-content: start;
+  padding-top: var(--space-2);
+  border-top: 2px solid var(--accent);
+}
+
+.god .facts dt {
+  font-weight: 700;
+}
+
+.page .fact-list li + li {
+  margin-top: 0;
+}
+
+/* A remark on a relative goes to a line of its own when it does not fit. */
+[data-relative] .muted {
+  display: inline-block;
+}
+
+.fact-list li {
+  break-inside: avoid;
+  min-height: 1.625rem;
+}
+
+.god-part,
+.god-relatives,
+.notes {
+  gap: var(--space-4);
+}
+
+.stories {
+  gap: var(--space-5) var(--space-6);
+}
+
+.story {
+  padding-top: var(--space-3);
+  border-top: 1px solid var(--color-line);
+}
+
+.prose {
+  max-width: var(--measure);
+}
+
+.variant {
+  gap: var(--space-2);
+}
+
+.variant h3 {
+  font-size: 1.3125rem;
+}
+
+.variants {
+  gap: var(--space-4) var(--space-5);
+}
+
+.variant {
+  padding-top: var(--space-2);
+  border-top: 1px solid var(--color-hair);
+}
+
+.notes {
+  padding-top: var(--space-5);
+  border-top: 1px solid var(--color-line);
+  font-size: var(--text-note);
+}
+
+.notes ol {
+  columns: 19rem 3;
+  column-gap: var(--space-5);
+  padding-left: 2rem;
+  line-height: 1.45;
+}
+
+.notes li::marker {
+  color: var(--accent);
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+
+/* A long list of a fact runs in two columns where there is room for them. */
+@supports selector(:has(a)) {
+  .fact:has(li:nth-child(7)) .fact-list {
+    columns: 6.5rem 2;
+    column-gap: var(--space-2);
+  }
+}
+
+@media (min-width: 40rem) {
+  .god .facts {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    row-gap: var(--space-4);
+  }
+
+  .fact {
+    grid-template-columns: minmax(0, 1fr);
+    border-top-width: 3px;
+  }
+
+  .variants,
+  .god > .quotes {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 60rem) {
+  .god-opening {
+    grid-template-columns: minmax(0, 1fr) 27rem;
+    grid-template-rows: auto 1fr;
+    padding-block: var(--space-5);
+  }
+
+  .god .image {
+    grid-column: 2;
+    grid-row: 1 / span 2;
+  }
+
+  .stories {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .variants {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .god-relatives .facts {
+    grid-template-columns: repeat(auto-fit, minmax(8rem, 1fr));
+  }
+
+  .god-relatives .fact:has(li:nth-child(7)) {
+    grid-column: span 2;
+  }
+}
+
+@media print {
+  .site-main {
+    padding: 0;
+  }
+
+  .page .notes ol {
+    columns: 2;
+  }
+
+  .god-opening {
+    background: none;
+    box-shadow: none;
+    clip-path: none;
+  }
+
+  .god .placeholder,
+  .god .image img {
+    max-height: 12cm;
+  }
+
+  .god .image img {
+    width: auto;
+  }
+}

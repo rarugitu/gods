@@ -326,12 +326,17 @@ function readGods(root: string, problems: string[]): GodsFile {
   return out;
 }
 
-/** The gods of the map, in the order of `gods.json`. */
-export function loadGods(options?: NamesOptions): God[] {
+/** The pantheons and the gods of `gods.json`, in the order of the file. */
+export function loadGodsFile(options?: NamesOptions): GodsFile {
   const problems: string[] = [];
   const file = readGods(namesRootOf(options), problems);
   if (problems.length > 0) throw new NamesError(problems);
-  return file.gods;
+  return file;
+}
+
+/** The gods of the map, in the order of `gods.json`. */
+export function loadGods(options?: NamesOptions): God[] {
+  return loadGodsFile(options).gods;
 }
 
 /**

@@ -1,0 +1,75 @@
+id: tartarus
+kind: place
+term:
+  en: Tartarus
+  pl: Tartar
+original:
+  text: Τάρταρος
+  lang: grc
+pantheons:
+  - greek
+claims:
+  - id: g1
+    text:
+      en: Tartarus lies as far beneath the earth as heaven is above it.
+      pl: Tartar leży tak głęboko pod ziemią, jak wysoko nad nią jest niebo.
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "720–721"
+        volume: hesiod-hymns
+        pages: [187]
+        quotes:
+          - text:
+              as far beneath the earth as heaven is above earth; for so far is it from
+              earth to Tartarus
+    check:
+      verdict: supported
+      date: 2026-12-23
+      fingerprint: sha256:de0d0ef753531337
+  - id: g2
+    text:
+      en:
+        By the counsel of [[greek/zeus|Zeus]], the Titan gods are hidden there under
+        misty gloom.
+      pl: Zgodnie z zamysłem [[greek/zeus|Zeusa]] bogowie Tytani są tam ukryci w mglistym mroku.
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "729–735"
+        volume: hesiod-hymns
+        pages: [189]
+        quotes:
+          - text:
+              There by the counsel of Zeus who drives the clouds the Titan gods are
+              hidden under misty gloom
+      - source: hesiod
+        work: theogony
+        passage: "725–726"
+        volume: hesiod-hymns
+        pages: [187]
+        quotes:
+          - text: Tartarus upon the tenth. Round it runs a fence of bronze
+    check:
+      verdict: supported
+      date: 2026-12-23
+      fingerprint: sha256:5ac0b1edb3341b3c
+checked:
+  en:
+    date: 2026-12-24
+    fingerprint: sha256:a5d98bf6ab48134087c1c542f5cafdfcca3ca1bc32766709c0ba1cdfbbc39d44
+  pl:
+    date: 2026-12-24
+    fingerprint: sha256:8baa76683f77e9d4a22f6362f64a29ece42ce06e264a084b6357ab9b2bbab8d2
+    of: sha256:a8e49c935d1a5a8146128078c1d36663ed9274e616c97ffbfe8e5866068a1152
+approvals:
+  en:
+    by: owner
+    date: 2026-12-24
+    fingerprint: sha256:a5d98bf6ab48134087c1c542f5cafdfcca3ca1bc32766709c0ba1cdfbbc39d44
+    with: greek/zeus
+  pl:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:8baa76683f77e9d4a22f6362f64a29ece42ce06e264a084b6357ab9b2bbab8d2
+    with: greek/zeus

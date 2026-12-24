@@ -1,0 +1,28 @@
+{
+  "format": 1,
+  "about": "The spelling changes a shown quote may make without a word being another word, per language of the edition. It is the closed list of docs/CONTENT-GUIDE.md, section 10.1, as rules: \"row\" is the row of its table. Letters are compared in lower case. What the list allows but a script cannot tell from another word is left out on purpose, so that a person looks at it: a nasal mark at the end of a word (imie, imię), and every place where a row would turn one common word into another (row 6: mijał, miał and zjem, ziem; row 10: usnął, uznał). \"keptApart\" holds the words that row 12 does not join to the next one: \"nie raz\" (not once) is not \"nieraz\" (often).",
+  "languages": {
+    "pl": {
+      "smallForCapital": 13,
+      "wordBreaks": [11, 12],
+      "keptApart": ["nie"],
+      "rules": [
+        { "row": 1, "from": "(?<=[aeiouyąęóé])y", "to": "j" },
+        { "row": 2, "from": "i(?=[aeiouyąęóé])", "to": "j" },
+        { "row": 3, "from": "^j(?![aeiouyąęóé])", "to": "i", "capital": true },
+        { "row": 4, "from": "x", "to": "ks" },
+        { "row": 5, "from": "é", "to": "e" },
+        { "row": 5, "from": "ó(?=m$)", "to": "o" },
+        {
+          "row": 6,
+          "from": "(?<=[bdfghklmnprtw])[yj](?=[aeiouyąęóé])",
+          "to": "i"
+        },
+        { "row": 6, "from": "(?<=[dfglrt])ij(?=[aeiouyąęóé])", "to": "i" },
+        { "row": 8, "from": "^z", "to": "ż", "capital": true },
+        { "row": 9, "from": "s(?=[pwmnlc]i)", "to": "ś" },
+        { "row": 10, "from": "(?<=.)s(?=[cćfhkpsśt])", "to": "z" }
+      ]
+    }
+  }
+}

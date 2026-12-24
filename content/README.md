@@ -15,4 +15,4 @@ Check the format with `node tools/content/validate.ts` and the content with `nod
 
 `data/sources.yaml` says how a citation names each source in each language. Its work ids are those of the passage schemes (`sources/passages/schemes.json`), and a citation's `passage` is an address of the source's scheme ([`sources/PASSAGES.md`](../sources/PASSAGES.md)).
 
-Statements about mythology come from the source library in `sources/`, never from memory, and only the owner approves a text. After the release the public site shows a file only when it is approved in every language of the site, with its image.
+Statements about mythology come from the source library in `sources/`, never from memory. A text or an image is approved by the checks, once a separate checker has read it, found every statement supported and stamped it (`node tools/content/stamp.ts`), and all checks pass (`node tools/content/approve.ts <file key> <language>`); each approval says who gave it (`by: checks` or `by: owner`). After the release the public site shows a file only when it is approved in every language of the site, with its image.

@@ -1,0 +1,2052 @@
+god: greek/zeus
+source: hyginus
+harvested: 2026-12-23
+
+search:
+  - how: "node tools/sources/find.ts greek/zeus --source hyginus: 227 hits (226 sure, 1 to read), all under forms shared with roman/jupiter (Iovis, Iove, Iovem, Iovi, Iupiter, Iuppiter). 195 hits stand on the text pages (scan pages 73–214), 32 in the editor's preface, the list of chapters and the index of names. All 227 were read in context."
+  - how: "The opening genealogies were read whole (scan pages 71–74). Each of the 70 text pages with a hit was read whole above the critical apparatus, and each fable in which the god acts from its heading to its end, over the page break where it runs on."
+  - how: "The text was searched a second time for spellings the name search could miss (a divided 'Io vis', 'Ioyis', the run-together 'loviscanes', the by-names Hammon, Olympius, Dodonaeus, Herceus, and the words fulmen and tonitrua). It found 'Io vi Olympio' (scan page 194) and 'loviscanes' (scan page 113), both on pages already read, and no further page."
+  - how: "Hits in the critical apparatus at the foot of a page (manuscript readings, conjectures, parallels from scholia), in the preface and in the index are the editor's words and are not harvested here. The one hit flagged 'to read' (scan page 144, 'lo vis') is the god: fabulae 80."
+  - how: "The text is Latin with no listed translation: every `says` is the harvester's own English summary of the Latin. `says` gives the Latin names in their usual English forms (Jupiter, Juno, Saturn, Neptune, Mercury, Vulcan) or as Hyginus has them (Ops, Latona, Liber, Minerva); no Greek name is put where Hyginus prints a Latin one. `names` gives the forms as the edition prints them, read from the stored text with the recognition errors that sources/names/hyginus.json describes undone (stored 'lovis', 'love', 'lupiter', 'luno', 'PoUux' are printed Iovis, Iove, Iupiter, Iuno, Pollux); they were not compared with the page images. Quotes are word for word as stored, errors included."
+  - how: "Hyginus's usual word for a god lying with a woman is 'compressit' (also 'comprimere', 'compressa'). It is rendered 'lay with'; the word itself implies pressing or force but the passages do not say more."
+coverage: full
+unread: ""
+
+passages:
+  - id: f2
+    work: fabulae
+    passage: "2 p. 38"
+    volume: hyginus
+    pages: [100]
+    topics: [other]
+    says: >-
+      Ino tells the messenger sent to Delphi to bring back a false answer:
+      if Phrixus is sacrificed to Jupiter, the plague will end. Phrixus is
+      led to the altar with the sacrificial bands, and his father Athamas
+      is about to pray to Jupiter when the messenger reveals Ino's plan.
+    quotes:
+      - text: 'si Phrixum immolasset lovi, pestilentiae fore finem'
+        page: 100
+      - text: 'aram cum infulis esset adductus et pater lovem comprecari vellet'
+        page: 100
+    names: [Iovi, Iovem, Ino, Phrixum, Athamas]
+    note: "The god does not act; the passage shows a human sacrifice to him demanded by a forged oracle."
+
+  - id: f5
+    work: fabulae
+    passage: "5 p. 40"
+    volume: hyginus
+    pages: [102]
+    topics: [consorts]
+    says: >-
+      Because Semele had lain with Jupiter, Juno was hostile to her whole
+      family.
+    quotes:
+      - text: 'Semele quod cum love concubuerat, ob id luno toto generi eius fuit infesta'
+        page: 102
+    names: [Iove, Iuno, Semele]
+    note: ""
+
+  - id: f7
+    work: fabulae
+    passage: "7 p. 41"
+    volume: hyginus
+    pages: [103]
+    topics: [consorts, children, myth]
+    story: antiope
+    says: >-
+      Antiopa, daughter of Nycteus, was violated by Epopeus through a trick
+      and cast out by her husband Lycus. Jupiter lay with her when she was
+      thus without a husband. Dirce, whom Lycus then married, had her bound
+      in the dark. When her time to give birth came, she escaped from her
+      bonds by the will of Jupiter to Mount Cithaeron and bore her sons at
+      a crossroads; shepherds brought them up and called them Zethus and
+      Amphion.
+    quotes:
+      - text: 'Antiopa Nyctei filia ab Epopee per dolum est stuprata'
+        page: 103
+      - text: 'Hanc viduam lupiter compressit'
+        page: 103
+      - text: 'ex vinculis lovis voluntate in montem Cithaeronem'
+        page: 103
+    names: [Iupiter, Iovis, Antiopa, Nyctei, Epopeo, Lyco, Zethon, Amphionem]
+    note: "The names of the sons stand in a line with Greek words that the recognition turned into noise ('Ze- t|h|bn ... alterum autem Amphionem'). Stored 'Epopee' is printed 'Epopeo'."
+
+  - id: f8
+    work: fabulae
+    passage: "8 p. 41"
+    volume: hyginus
+    pages: [103]
+    topics: [consorts, children, myth, variant]
+    story: antiope
+    says: >-
+      In the version headed "the same, of Euripides, which Ennius writes":
+      Antiopa was the daughter of king Nycteus in Boeotia. Drawn by her
+      beauty, Jupiter made her pregnant. When her father wished to punish
+      her, she fled to Cithaeron, bore twins and left them; a shepherd
+      brought them up and named them Zethus and Amphion.
+    quotes:
+      - text: 'Nyctei regis in Boeotia fuit filia Antiopa, eius formae bonitate'
+        page: 103
+      - text: 'luppiter adductus gravidam fecit quam pater cum punire vellet'
+        page: 103
+      - text: 'parit geminos et reliin|quit. quos pastor educavit, Zetlhjum et Amphionem nominavit'
+        page: 103
+    names: [Iuppiter, Antiopa, Nyctei, Zethum, Amphionem]
+    note: "Disagrees with fabulae 7 on the circumstances: there Antiopa is the wife of Lycus, violated by Epopeus and cast out before Jupiter lies with her, and she flees from Dirce's prison; here she is in her father's house, flees from him, and Epopeus marries her afterwards. In the stored text the margin's line number 15 stands between 'bonitate' and 'luppiter'."
+
+  - id: f9
+    work: fabulae
+    passage: "9 p. 42"
+    volume: hyginus
+    pages: [104]
+    topics: [children]
+    says: >-
+      Amphion and Zethus, sons of Jupiter and of Antiopa daughter of
+      Nycteus, walled Thebes at Apollo's command.
+    quotes:
+      - text: 'Amphion et Zet|h|us lovis et Antìopes Nyctei filii iussu Apollinis Thebas muro circumcinxerunt'
+        page: 104
+    names: [Iovis, Amphion, Zethus, Antiopes, Nyctei, Apollinis]
+    note: ""
+
+  - id: f14
+    work: fabulae
+    passage: "14 p. 46"
+    volume: hyginus
+    pages: [108]
+    topics: [children]
+    says: >-
+      In the list of the Argonauts: Hercules, son of Jupiter and of
+      Alcumena daughter of Electryon, a Theban; Castor and Pollux, sons of
+      Jupiter and of Leda daughter of Thestius, Lacedaemonians.
+    quotes:
+      - text: 'hebcvles Ioyìs et Alcumenae Electryonis filiae filius, Thebanus'
+        page: 108
+      - text: 'castor et pollvx lovis et Ledae Thestii filiae filii, Lacedaemonii'
+        page: 108
+    names: [Iovis, Hercules, Alcumenae, Electryonis, Castor, Pollux, Ledae, Thestii]
+    note: "The names of the heroes are printed in small capitals, which the recognition misread ('hebcvles' for HERCVLES). On Castor see the note at f77."
+
+  - id: f19
+    work: fabulae
+    passage: "19 p. 51"
+    volume: hyginus
+    pages: [113]
+    topics: [myth]
+    story: phineus
+    says: >-
+      Phineus, a Thracian, son of Agenor, made known the counsels of the
+      gods; for this Jupiter blinded him and set over him the Harpies, who
+      are said to be the hounds of Jupiter, to snatch the food from his
+      mouth.
+    quotes:
+      - text: 'deorum Consilia cum enunciaret ab love est excaecatus et apposuit ei Harpyias quae loviscanes esse'
+        page: 113
+      - text: 'dicuntur quae escam ab ore eius auferrent'
+        page: 113
+    names: [Iove, Iovis, Phineus, Harpyias]
+    note: "Stored 'loviscanes' is 'Iovis canes'. Words before this (Phineus blinded his own sons; Apollo gave him the gift of augury) stand in square brackets: the editor holds them to be a later addition."
+
+  - id: f29a
+    work: fabulae
+    passage: "29 p. 63"
+    volume: hyginus
+    pages: [125]
+    topics: [consorts, myth]
+    story: birth-of-heracles
+    says: >-
+      While Amphitryon was away storming Oechalia, Alcimena took Jupiter
+      for her husband and received him in her chamber. He told her what he
+      had done in Oechalia, and she, believing him her husband, lay with
+      him. He lay with her so gladly that he used up one day and joined two
+      nights together, so that Alcimena wondered at so long a night.
+    quotes:
+      - text: 'existimans \ lovem coniugem suum esse eitm thalamis recepita'
+        page: 125
+      - text: 'qui tam libens cum ea concubuit, vi unum diem usurpar et duas noctes'
+        page: 125
+    names: [Iovem, Alcimena, Amphitryon]
+    note: "This part of the fable is printed in italics from a manuscript fragment and is badly recognised: stored 'eitm' is 'eum', 'recepita' is 'recepit', 'vi' is 'ut', 'usurpar et' is 'usurparet'; the stroke is the fragment's line division. The reading of the sense is not in doubt. The name is spelt Alcimena here, Alcumena elsewhere."
+
+  - id: f29b
+    work: fabulae
+    passage: "29 p. 63"
+    volume: hyginus
+    pages: [125]
+    topics: [children, myth]
+    story: birth-of-heracles
+    says: >-
+      When Amphitryon came home and Alcimena told him he had already come
+      and lain with her, he understood that some divine power had been
+      there in his place, and from that day he did not lie with her. She,
+      having lain with Jupiter, bore Hercules.
+    quotes:
+      - text: 'quae ex love compressa peperit Herculem'
+        page: 125
+    names: [Iove, Alcimena, Amphitryon, Herculem]
+    note: ""
+
+  - id: f30
+    work: fabulae
+    passage: "30 p. 64"
+    volume: hyginus
+    pages: [126]
+    topics: [myth]
+    story: labours-of-heracles
+    says: >-
+      Among the labours of Hercules: he cleaned the cattle dung of king
+      Augeas in one day, the greater part with Jupiter as helper; letting a
+      river in, he washed all the dung away.
+    quotes:
+      - text: 'bobile uno die purgavit maiorem | partem love adiutore'
+        page: 126
+    names: [Iove, Augiae]
+    note: "Uncertain. The passage is from the damaged manuscript fragment (italics, line strokes), and the editor's apparatus suspects the words 'Iove adiutore' and 'maiorem partem' of standing in the wrong place. Not to be relied on without a look at the page."
+
+  - id: f31
+    work: fabulae
+    passage: "31 p. 65"
+    volume: hyginus
+    pages: [127]
+    topics: [myth]
+    story: heracles-and-cycnus
+    says: >-
+      Hercules overcame and killed Cygnus, son of Mars. When Mars came and
+      wished to fight him in arms because of his son, Jupiter sent a
+      thunderbolt between them and so parted them.
+    quotes:
+      - text: 'Cygnum Martis filium armis superatum * occidit quo cum Mars venisset et armis propter filium contendere'
+        page: 127
+      - text: 'vellet cum eo, lovis inter eos fulmen misit atque ita eos distraxit'
+        page: 127
+    names: [Iovis, Cygnum, Martis, Mars]
+    note: ""
+
+  - id: f32
+    work: fabulae
+    passage: "32 p. 66"
+    volume: hyginus
+    pages: [128]
+    topics: [myth]
+    story: heracles-and-the-tripod
+    says: >-
+      When Apollo would not give him an oracle on how to cleanse his
+      crime, Hercules in anger carried the tripod off from Apollo's shrine;
+      he later gave it back at the command of Jupiter.
+    quotes:
+      - text: 'Hercules iratus de fano eius trìpodem sustulit, (quem postea lovis iussu reddidit)'
+        page: 128
+    names: [Iovis, Hercules, Apollo]
+    note: ""
+
+  - id: f41
+    work: fabulae
+    passage: "41 p. 70"
+    volume: hyginus
+    pages: [132]
+    topics: [children]
+    says: >-
+      Minos, son of Jupiter and Europa, made war on the Athenians.
+    quotes:
+      - text: 'Minos lovìs et Europae filius cum Àtheniensibus belligeravìt'
+        page: 132
+    names: [Iovis, Minos, Europae]
+    note: "Minos is also called son of Jupiter in fabulae 198 (scan page 188), without the mother."
+
+  - id: f46
+    work: fabulae
+    passage: "46 p. 72"
+    volume: hyginus
+    pages: [134]
+    topics: [myth]
+    story: erechtheus
+    says: >-
+      After Eumolpus, son of Neptune, was killed by the Athenians and a
+      daughter of Erechtheus had been sacrificed to Neptune, Erechtheus
+      himself was struck with a thunderbolt by Jupiter at Neptune's
+      request.
+    quotes:
+      - text: 'ipse Erechtheus ab love'
+        page: 134
+      - text: 'rogatu fulmine est ictus'
+        page: 134
+    names: [Iove, Erechtheus, Neptuni]
+    note: "Between the two quotes the stored text has '5Neptani' (the margin's line number and 'Neptuni')."
+
+  - id: f49
+    work: fabulae
+    passage: "49 p. 57"
+    volume: hyginus
+    pages: [119]
+    topics: [myth, symbols]
+    story: death-of-asclepius
+    says: >-
+      Aesculapius, son of Apollo, is said to have given life back to
+      Glaucus, son of Minos; for this Jupiter struck him with a
+      thunderbolt. Apollo, because he could not harm Jupiter, killed those
+      who had made the thunderbolts, the Cyclopes; for that deed Apollo was
+      given into servitude to Admetus, king of Thessaly.
+    quotes:
+      - text: 'quem lupiter ob id fulmine percussit'
+        page: 119
+      - text: 'quod lovi nocere non potuit, eos qui fulmina fecerant'
+        page: 119
+    names: [Iupiter, Iovi, Aesculapius, Apollinis, Apollo, Glauco, Cyclopes, Admeto]
+    note: "The words 'sive Hippolyto' (or to Hippolytus) stand in square brackets as a later addition. 'Cyclopes' follows the second quote, broken by the margin's line number ('Cy-15 clopes')."
+
+  - id: f52a
+    work: fabulae
+    passage: "52 p. 58"
+    volume: hyginus
+    pages: [120]
+    topics: [consorts, children, myth]
+    story: aegina
+    says: >-
+      Jupiter wished to lie with Aegina, daughter of Asopus, and feared
+      Juno; he carried her to the island Oenone and made her pregnant, and
+      Aeacus was born.
+    quotes:
+      - text: 'lupiter cum Aeginam Àsopi filiam vellet comprimere et lunonem vereretur detulit eam in insulam Oenonen et gravidam fecit, unde natus est Aeacus'
+        page: 120
+    names: [Iupiter, Iunonem, Aeginam, Asopi, Aeacus, Oenonen]
+    note: "The apparatus says the manuscript had 'delon' for the island; 'Oenonen' is a correction from the margin of an early edition."
+
+  - id: f52b
+    work: fabulae
+    passage: "52 p. 58"
+    volume: hyginus
+    pages: [120]
+    topics: [myth]
+    story: aegina
+    says: >-
+      Juno sent a serpent into the water of the island, and whoever drank
+      of it died. Aeacus, who had lost his companions and could not hold
+      out with so few men, saw ants and asked Jupiter to give him as many
+      men for his protection. Jupiter changed the ants into men, who were
+      called Myrmidones because ants are "myrmeces" in Greek; the island
+      took the name Aegina.
+    quotes:
+      - text: 'formicas intuens petiit ab love, ut |tot| homines in praesidio sibi daret'
+        page: 120
+      - text: 'tunc lupiter formicas in homines transfiguravit qui Myrmidones sunt appellati'
+        page: 120
+    names: [Iove, Iupiter, Iuno, Aeacus, Myrmidones, Aeginae]
+    note: "'tot' (as many) between upright strokes is supplied by the editor."
+
+  - id: f53a
+    work: fabulae
+    passage: "53 p. 58–59"
+    volume: hyginus
+    pages: [120, 121]
+    topics: [myth]
+    story: asteria
+    says: >-
+      Jupiter loved Asterie, daughter of a Titan; she scorned him. He
+      changed her into the bird "ortyx", in Latin "coturnix" (the quail),
+      and threw her into the sea; from her rose an island, which was called
+      Ortygia.
+    quotes:
+      - text: 'lovis cum Asterien * Titanis filiam amaret, illa eum contempsit'
+        page: 120
+      - text: 'a quo in avem ortygem commutata est, quam nos coturnicem dicimus. eamque in mare abiecìt et ex ea insula est enata, quae Ortygìa est appellata'
+        page: 121
+    names: [Iovis, Asterien, Ortygia]
+    note: "The asterisk before 'Titanis' is the editor's mark of a gap (the Titan's name). The genealogies (p. 11) have 'Asterie' as a daughter of Polus and Phoebe."
+
+  - id: f53b
+    work: fabulae
+    passage: "53 p. 59"
+    volume: hyginus
+    pages: [121]
+    topics: [myth]
+    story: birth-of-apollo-and-artemis
+    says: >-
+      The island Ortygia floated. Latona was later carried to it by the
+      wind Aquilo at the command of Jupiter, when Python was pursuing her;
+      there, holding an olive tree, she bore Apollo and Diana. The island
+      was afterwards called Delos.
+    quotes:
+      - text: 'quo postea Latona ab Aquilone vento delat''a est iussu lovis tunc, cum eam Python persequeretur'
+        page: 121
+    names: [Iovis, Latona, Aquilone, Python, Apollinem, Dianam, Delos]
+    note: ""
+
+  - id: f54a
+    work: fabulae
+    passage: "54 p. 59"
+    volume: hyginus
+    pages: [121]
+    topics: [myth]
+    story: zeus-and-thetis
+    says: >-
+      It was fated for the Nereid Thetis that her son would be stronger
+      than his father. Only Prometheus knew this. Jupiter wished to lie
+      with her, and Prometheus promised to warn him if he were freed from
+      his chains. On that pledge he warned Jupiter not to lie with Thetis,
+      lest a stronger son be born and cast Jupiter out of his kingship, as
+      Jupiter himself had done to Saturn.
+    quotes:
+      - text: 'Thetidi Nereidi fatum fuit, qui ex ea natus esset fortiorem fore quam patrem'
+        page: 121
+      - text: 'lovis vellet cum ea concumbere, Prometheus lovi polliéetur se eum praemoniturum , si se vinculis liberasset'
+        page: 121
+      - text: 'ne cum Thetide concumberet, ne sì fortior nasceretur lovem de regno deiiceret, quemadmodum et ipse Saturno fecerat'
+        page: 121
+    names: [Iovis, Iovi, Iovem, Thetidi, Prometheus, Saturno]
+    note: "The only place where Hyginus says that Jupiter cast Saturn out of the kingship; he does not tell how."
+
+  - id: f54b
+    work: fabulae
+    passage: "54 p. 59"
+    volume: hyginus
+    pages: [121]
+    topics: [myth]
+    story: zeus-and-thetis
+    says: >-
+      So Thetis is given in marriage to Peleus, son of Aeacus, and Hercules
+      is sent to kill the eagle that was eating out Prometheus's heart;
+      when it was killed, Prometheus was released from Mount Caucasus after
+      thirty years.
+    quotes:
+      - text: 'datur Thetis in coniugium Peleo Aeaci filio, et mittitur Hercules, ut aquilam interficiat, quae eius cor exedebat'
+        page: 121
+      - text: 'Prometheus post trìginta *annos de monte Caucaso est solutus'
+        page: 121
+    names: [Thetis, Peleo, Hercules, Prometheus]
+    note: "Who gives Thetis and who sends Hercules is not said (passive verbs). The asterisk before 'annos' is the editor's mark of a doubt about the number."
+
+  - id: f55
+    work: fabulae
+    passage: "55 p. 59"
+    volume: hyginus
+    pages: [121]
+    topics: [consorts, myth]
+    story: tityus
+    says: >-
+      Because Latona had lain with Jupiter, Juno had ordered Tityus, a son
+      of Terra of huge size, to do violence to Latona. When he tried,
+      Jupiter killed him with a thunderbolt. He is said to lie stretched
+      over nine acres (iugera) in the underworld, with a serpent set beside
+      him to eat out his liver, which grows again with the moon.
+    quotes:
+      - text: 'Latona quod cum love concubuerat, Inno Tityo Terrae filio immani magnitudine iusserat, ut Latonae vim afferret'
+        page: 121
+      - text: 'qui cum conatus esset a love fulmine est interfectus'
+        page: 121
+    names: [Iove, Iuno, Latona, Tityo, Terrae]
+    note: "Stored 'Inno' is 'Iuno'."
+
+  - id: f61
+    work: fabulae
+    passage: "61 p. 61"
+    volume: hyginus
+    pages: [123]
+    topics: [myth, symbols]
+    story: salmoneus
+    says: >-
+      Salmoneus, son of Aeolus and brother of Sisyphus, imitated the
+      thunder and the lightning of Jupiter: sitting in a four-horse chariot
+      he threw burning torches at the people. For this Jupiter struck him
+      with a thunderbolt.
+    quotes:
+      - text: 'cum tonitrua et fulmina imitaretur lovis, sedens quadrigam faces ardentes in populum fmitteret et cives; ob id a love fulmine est ictus'
+        page: 123
+    names: [Iovis, Iove, Salmoneus, Aeoli, Sisyphi]
+    note: "The editor marks 'mitteret et cives' as corrupt (the dagger, stored as 'f'). Fabulae 250 (scan page 201) names Salmoneus again as struck by a thunderbolt with his chariot, without naming the god."
+
+  - id: f62
+    work: fabulae
+    passage: "62 p. 61"
+    volume: hyginus
+    pages: [123]
+    topics: [myth]
+    story: ixion
+    says: >-
+      Ixion tried to lie with Juno by force. At the command of Jupiter,
+      Juno put a cloud in her place, which Ixion took for the likeness of
+      Juno; from it the Centaurs were born. At the command of Jupiter,
+      Mercury bound Ixion in the underworld on a wheel, which is said to
+      turn there still.
+    quotes:
+      - text: 'Ixion fLeontei filius conatus est lunonem comprìmere. Inno lovis iussu nubem supposuit'
+        page: 123
+      - text: 'at Mercurius lovis iussu Ixionem ad inferos in rota constrinxit quae ibi adhuc dicitur verti'
+        page: 123
+    names: [Iovis, Iunonem, Iuno, Ixion, Mercurius]
+    note: "The name of Ixion's father ('Leontei') is marked as corrupt by the editor."
+
+  - id: f63a
+    work: fabulae
+    passage: "63 p. 61–62"
+    volume: hyginus
+    pages: [123, 124]
+    topics: [consorts, children, myth]
+    story: danae
+    says: >-
+      It was fated that the child of Danae, daughter of Acrisius and
+      Aganippe, would kill Acrisius, so he shut her within a stone wall.
+      Jupiter, changed into a shower of gold, lay with Danae, and from this
+      Perseus was born.
+    quotes:
+      - text: 'lovis autem in imbrem aureum conversus cum'
+        page: 123
+      - text: 'Danae concubuit, ex quo compressa natus est Perseus'
+        page: 124
+    names: [Iovis, Danae, Acrisii, Aganippes, Perseus]
+    note: ""
+
+  - id: f63b
+    work: fabulae
+    passage: "63 p. 62"
+    volume: hyginus
+    pages: [124]
+    topics: [myth]
+    story: danae
+    says: >-
+      Her father shut Danae with Perseus in a chest and threw it into the
+      sea. By the will of Jupiter it was carried to the island Seriphus.
+    quotes:
+      - text: 'pater ob stuprum inclusam in arca cum Perseo in mare deiecit. ea voluntate lovis delata est in insulam Serìphum'
+        page: 124
+    names: [Iovis, Perseo, Seriphum]
+    note: ""
+
+  - id: f68
+    work: fabulae
+    passage: "68 p. 75"
+    volume: hyginus
+    pages: [137]
+    topics: [myth]
+    story: seven-against-thebes
+    says: >-
+      At the siege of Thebes Capaneus said that he would take Thebes
+      against the will of Jupiter; as he climbed the wall he was struck by
+      Jupiter with a thunderbolt.
+    quotes:
+      - text: 'Capaneus centra lovis voluntatem Thebas se capturum dixit, et cum murum ascenderet fulmine ab love est percussus'
+        page: 137
+    names: [Iovis, Iove, Capaneus]
+    note: "The edition prints two versions of this fable side by side under the heading 'LXXI b Polynices LXVIII'; the passage index has both as fabulae 68. The quote is from the first block of the stored page (the left column, LXXI b). The other column says the same and has an asterisk where the striker would be named ('fulmine * est percussus'). Stored 'centra' is 'contra'."
+
+  - id: f75
+    work: fabulae
+    passage: "75 p. 79–80"
+    volume: hyginus
+    pages: [141, 142]
+    topics: [myth]
+    story: tiresias
+    says: >-
+      Jupiter and Juno had a playful dispute over who takes more pleasure
+      in sex, the male or the female. They took Tiresias as judge, who had
+      known both. When he judged in favour of Jupiter, Juno in anger
+      blinded him; but Jupiter for this made him live seven ages and be a
+      seer more truthful than other mortals.
+    quotes:
+      - text: 'Inter lovem et lunonem fuit iocosa altercatio, quis magis de re venerea voluptatem caperet, masculus an f[o]emuia'
+        page: 141
+      - text: 'cum secundum lovem iudicasset, Inno irata fmanu aversa eum'
+        page: 141
+      - text: 'at lovis ob id fecit ut septem aetates viveret vatesque praeter c[aleteros mortales |yeracissimus| esset'
+        page: 142
+    names: [Iovem, Iovis, Iunonem, Iuno, Tiresiam]
+    note: "The fable does not say which side each of the two argued, only that the verdict went 'secundum Iovem'. The words 'manu aversa' (with the back of her hand) are marked as corrupt; 'veracissimus' is supplied by the editor."
+
+  - id: f76
+    work: fabulae
+    passage: "76 p. 80"
+    volume: hyginus
+    pages: [142]
+    topics: [children]
+    says: >-
+      In the list of the kings of the Thebans: Amphion, son of Jupiter;
+      Zethus, son of Jupiter.
+    quotes:
+      - text: 'Amphion lovis'
+        page: 142
+      - text: 'Zet(h)us lovis'
+        page: 142
+    names: [Iovis, Amphion, Zethus]
+    note: "The list is printed in two columns, which the stored text runs together."
+
+  - id: f77
+    work: fabulae
+    passage: "77 p. 80"
+    volume: hyginus
+    pages: [142]
+    topics: [consorts, children, myth]
+    story: leda
+    says: >-
+      Jupiter, changed into a swan, lay with Leda, daughter of Thestius, by
+      the river Eurotas; by him she bore Pollux and Helena, and by
+      Tyndareus Castor and Clytemnestra.
+    quotes:
+      - text: 'lupiter Ledam Thestii filiam in cygnam conversus ad flumen Eurotam fcompressit et ex eo peperit Pollucem et Helenam; ex Tyndareo autem Gastorem et Clytemnestram'
+        page: 142
+    names: [Iupiter, Ledam, Thestii, Pollucem, Helenam, Tyndareo, Castorem, Clytemnestram]
+    note: "Hyginus is not at one with himself on Leda's children. Here and in fabulae 80 only Pollux and Helena are Jupiter's; fabulae 14, 155, 173, 224, 251, 273 and 275 call both Castor and Pollux sons of Jupiter; fabulae 78 and 79 make Helena the daughter of Tyndareus, fabulae 240 the daughter of Jupiter. 'compressit' is marked as corrupt by the editor (dagger, stored as 'f'). Stored 'cygnam': the print was not checked (cygnum is expected)."
+
+  - id: f78
+    work: fabulae
+    passage: "78 p. 80"
+    volume: hyginus
+    pages: [142]
+    topics: [children, variant]
+    says: >-
+      Tyndareus, son of Oebalus, begot Clytemnestra and Helena by Leda,
+      daughter of Thestius.
+    quotes:
+      - text: 'Tyndareus Oebali filius ex Leda Thestii filia procreavit Clytemnestram et Helenam'
+        page: 142
+    names: [Tyndareus, Leda, Clytemnestram, Helenam]
+    note: "Disagrees with fabulae 77, 80 and 240, where Helena is the child of Jupiter and Leda. Fabulae 79 (scan page 143) also has 'Helenam Tyndarei et Ledae filiam'. The god is not named in the passage. The heading of this fable is misprinted LXXVII in the book (sources/passages/checks/hyginus.md)."
+
+  - id: f79
+    work: fabulae
+    passage: "79 p. 81"
+    volume: hyginus
+    pages: [143]
+    topics: [myth]
+    story: theseus-and-pirithous
+    says: >-
+      Theseus and Pirithous carried off Helena. When Jupiter saw that they
+      were so bold as to put themselves in danger, he ordered them in a
+      dream to go together and ask Pluto for Proserpina as a wife for
+      Pirithous. They went down to the underworld, where the Furies laid
+      them out and tore them for a long time, until Hercules obtained
+      their release from Pluto.
+    quotes:
+      - text: 'Quod lovis eos cum vidisset tantam audaciam habere, ut se ipsi ad periculum offerrent, in quiete eis imperavit, ut'
+        page: 143
+      - text: 'peterent ambo a Plutone Pirithoo Proserpinam in coniugium'
+        page: 143
+    names: [Iovis, Theseus, Pirithoo, Plutone, Proserpinam, Helenam]
+    note: ""
+
+  - id: f80
+    work: fabulae
+    passage: "80 p. 81–82"
+    volume: hyginus
+    pages: [143, 144]
+    topics: [children, myth]
+    story: dioscuri
+    says: >-
+      After Castor was killed, Pollux received a star from Jupiter, and it
+      was not given to his brother, because Jupiter said that Castor and
+      Clytemnestra were born of the seed of Tyndareus, while Pollux and
+      Helena were children of Jupiter. Pollux then begged to be allowed to
+      share his gift with his brother, and Jupiter allowed it; hence he is
+      said to be "redeemed by a death in turn".
+    quotes:
+      - text: 'Cum autem ipse stellam ab love accepisset et fratri non esset data, ideo quod diceret lovis'
+        page: 143
+      - text: 'Castorem semine Tyndarei et Clytemnestram natos, ipsum autem et Helenam lo vis esse filios'
+        page: 144
+      - text: 'tunc deprecatus PoUux ut liceret ei munus suam cum fratre communicare. cui permisit'
+        page: 144
+    names: [Iove, Iovis, Castorem, Pollux, Helenam, Clytemnestram, Tyndarei]
+    note: "'ipse' (he himself) is Pollux, who has just buried Castor. See the note at f77 on the disagreement about Castor."
+
+  - id: f82a
+    work: fabulae
+    passage: "82 p. 82"
+    volume: hyginus
+    pages: [144]
+    topics: [children]
+    says: >-
+      Tantalus, son of Jupiter and of Pluto, begot Pelops by Dione.
+    quotes:
+      - text: 'Tantalus lovis et Plutonis fiUus procreavit ex Dione Pelopem'
+        page: 144
+    names: [Iovis, Tantalus, Plutonis, Dione, Pelopem]
+    note: "'Plutonis' is here the name of the mother (fabulae 155: 'Tantalus ex Plutone Himantis filia'), a woman called Pluto, not the god of the underworld, whose name has the same form in this book."
+
+  - id: f82b
+    work: fabulae
+    passage: "82 p. 82"
+    volume: hyginus
+    pages: [144]
+    topics: [myth]
+    story: tantalus
+    says: >-
+      Jupiter used to entrust his plans to Tantalus and admit him to the
+      feast of the gods; Tantalus reported them to men. For this he is said
+      to stand in the underworld in water up to the middle of his body and
+      always to thirst: when he wants a draught the water draws back; the
+      fruit above his head is moved away by the wind when he reaches for
+      it; and a huge rock hangs over his head, which he always fears will
+      fall on him.
+    quotes:
+      - text: 'lupiter Tantalo concredere sua Consilia solitus erat et ad epulum deorum admittere: quae Tantalus ad bomines renunciavit'
+        page: 144
+      - text: 'ob id dicitur ad inferos in aqua media fine corporis stare semperque sitire'
+        page: 144
+    names: [Iupiter, Tantalo, Tantalus]
+    note: "The editor's preface (scan pages 46–47) argues that the words from 'Iupiter' to the end of the fable are not Hyginus's own. Who set the punishment is not said."
+
+  - id: f91
+    work: fabulae
+    passage: "91 p. 87"
+    volume: hyginus
+    pages: [149]
+    topics: [names, worship]
+    says: >-
+      At Troy, when Deiphobus drew his sword on Paris, Paris leapt onto the
+      altar of Jupiter Herceus.
+    quotes:
+      - text: 'at ille in aram Io vis Hercei insiluit'
+        page: 149
+    names: [Iovis Hercei, Deiphobus]
+    note: "The by-name Herceus is not explained."
+
+  - id: f92a
+    work: fabulae
+    passage: "92 p. 87"
+    volume: hyginus
+    pages: [149]
+    topics: [myth]
+    story: judgement-of-paris
+    says: >-
+      When Thetis married Peleus, Jupiter is said to have called all the
+      gods to the feast except Eris, that is Discordia. She came later, was
+      not admitted, and from the door threw an apple into the middle,
+      saying that the most beautiful should take it.
+    quotes:
+      - text: 'lovis, cum Thetis Peleo nuberet, ad epulum dicitur omnes deos convocasse excepta Eride id est Discordia'
+        page: 149
+    names: [Iovis, Thetis, Peleo, Eride, Discordia]
+    note: ""
+
+  - id: f92b
+    work: fabulae
+    passage: "92 p. 88"
+    volume: hyginus
+    pages: [150]
+    topics: [myth]
+    story: judgement-of-paris
+    says: >-
+      When Juno, Venus and Minerva each claimed the prize of beauty and a
+      great quarrel arose among them, Jupiter ordered Mercury to lead them
+      to Alexander Paris on Mount Ida and to bid him judge.
+    quotes:
+      - text: 'lovis imperat Mercurio, ut deducat eas in Ida monte ad Alexandrum Parìdem, eumque iubeat indicare'
+        page: 150
+    names: [Iovis, Mercurio, Alexandrum Paridem, Iuno, Venus, Minerva]
+    note: "The three goddesses and the quarrel are named at the foot of printed page 87 (scan page 149); the sentence runs over the page break. Stored 'indicare' is 'iudicare'."
+
+  - id: f94
+    work: fabulae
+    passage: "94 p. 88"
+    volume: hyginus
+    pages: [150]
+    topics: [myth]
+    story: aphrodite-and-anchises
+    says: >-
+      Venus bore Aeneas to Anchises and told him not to make it known
+      among men. Anchises spoke of it among his companions over wine; for
+      this he was struck by Jupiter with a thunderbolt. Some say he died a
+      natural death.
+    quotes:
+      - text: 'ex quo procreavit Aeneam eique praecepit, ne id apud homines enunciaret'
+        page: 150
+      - text: 'ob id a love fulmine est ictus. Quidam dicunt eum sua morte obisse'
+        page: 150
+    names: [Iove, Venus, Anchisam, Aeneam]
+    note: ""
+
+  - id: f106a
+    work: fabulae
+    passage: "106 p. 97"
+    volume: hyginus
+    pages: [159]
+    topics: [children]
+    says: >-
+      Patroclus, in the arms of Achilles, killed Sarpedon, son of Jupiter
+      and Europa.
+    quotes:
+      - text: 'Sarpedonemque lovìs et Europae filium occidit'
+        page: 159
+    names: [Iovis, Sarpedonem, Europae]
+    note: "Sarpedon is also called son of Jupiter in fabulae 273 (scan page 210)."
+
+  - id: f106b
+    work: fabulae
+    passage: "106 p. 97"
+    volume: hyginus
+    pages: [159]
+    topics: [myth]
+    story: ransom-of-hector
+    says: >-
+      When Achilles would not give Hector's body to his father for burial,
+      Priam at the command of Jupiter, with Mercury as guide, came into the
+      camp of the Danai and received his son's body for its weight in gold.
+    quotes:
+      - text: 'lovis iussu duce Mercurio in castra Danaorum venit et filli corpus auro repensum accepit'
+        page: 159
+    names: [Iovis, Priamus, Mercurio]
+    note: ""
+
+  - id: f124
+    work: fabulae
+    passage: "124 p. 106"
+    volume: hyginus
+    pages: [168]
+    topics: [children]
+    says: >-
+      In the list of the kings of the Achaeans: Argus, son of Jupiter;
+      Tantalus, son of Jupiter.
+    quotes:
+      - text: 'Argus lovis filius'
+        page: 168
+      - text: 'Tantalus lovis filius'
+        page: 168
+    names: [Iovis, Argus, Tantalus]
+    note: ""
+
+  - id: f125a
+    work: fabulae
+    passage: "125 p. 107"
+    volume: hyginus
+    pages: [169]
+    topics: [myth, domains]
+    story: return-of-odysseus
+    says: >-
+      Ulysses came to Aeolus, to whom power over the winds had been handed
+      by Jupiter.
+    quotes:
+      - text: 'Ad Aeolum tHellenis filium, cui ab love'
+        page: 169
+      - text: 'potestas fuit tradita'
+        page: 169
+    names: [Iove, Aeolum]
+    note: "Between the quotes the stored text has 'ventorum5' ('ventorum', of the winds, with the margin's line number). The name of Aeolus's father is marked as corrupt by the editor."
+
+  - id: f125b
+    work: fabulae
+    passage: "125 p. 108"
+    volume: hyginus
+    pages: [170]
+    topics: [myth]
+    story: cattle-of-helios
+    says: >-
+      In Sicily the companions of Ulysses, while he slept, took the sacred
+      cattle of Sol, and as they cooked it the meat bleated from the
+      cauldron. For this Jupiter set his ship on fire with a thunderbolt.
+    quotes:
+      - text: 'In insulam Siciliam ad Solis pecus sacrum'
+        page: 170
+      - text: 'ob id lovis navem eius fulmine incendit'
+        page: 170
+    names: [Iovis, Solis, Ulysses]
+    note: ""
+
+  - id: f125c
+    work: fabulae
+    passage: "125 p. 109"
+    volume: hyginus
+    pages: [171]
+    topics: [myth]
+    story: return-of-odysseus
+    says: >-
+      The nymph Calypso, daughter of Atlas, taken with the looks of
+      Ulysses, kept him a whole year and would not let him go, until
+      Mercury at the command of Jupiter told the nymph to send him away.
+    quotes:
+      - text: 'anno toto eum retinuit ncque a se diraittere voluit donec Mercurius lovis iussu denuntiavit nymphae ut eum dimitteret'
+        page: 171
+    names: [Iovis, Calypso, Mercurius, Ulyssis]
+    note: "Stored 'ncque' is 'neque', 'diraittere' is 'dimittere'."
+
+  - id: f133
+    work: fabulae
+    passage: "133 p. 114"
+    volume: hyginus
+    pages: [176]
+    topics: [names, worship, myth]
+    story: ammon
+    says: >-
+      When Liber was looking for water and found none, a ram is said to
+      have come suddenly out of the sand; with it as guide Liber found
+      water. He asked Jupiter to put the ram among the stars, and in the
+      place where he had found the water he set up a temple, which is
+      called the temple of Jupiter Hammon.
+    quotes:
+      - text: 'quo duce Liber cum aquam invenisset petit ab love, ut eum in astrorum numerum referret'
+        page: 176
+      - text: 'in eo autem loco ubi aquam invenerat templum constituit, quod lovis Hammonis dicitur'
+        page: 176
+    names: [Iove, Iovis Hammonis, Liber]
+    note: "The place ('in India') is marked as corrupt by the editor. The heading 'Hammon' is supplied. The apparatus quotes a fuller telling from a scholiast on Statius (Liber asks Jupiter to prove himself his father; the image with ram's horns; oracles): that is the editor's note, not Hyginus."
+
+  - id: f138
+    work: fabulae
+    passage: "138 p. 16"
+    volume: hyginus
+    pages: [78]
+    topics: [birth, myth]
+    story: philyra
+    says: >-
+      When Saturn was searching for Jupiter through the lands, in Thrace he
+      changed into a horse and lay with Philyra, daughter of Oceanus; she
+      bore the centaur Chiron. When Philyra saw that she had borne a shape
+      never seen, she asked Jupiter to change her into another shape, and
+      she was changed into the tree "philyra", that is the linden.
+    quotes:
+      - text: 'lovem cum qaaereret per terras, in Thracia cum Philyra Oceani filia in equum conversus concubuit'
+        page: 78
+      - text: 'petit ab love, ut se in ali[qu]am speciem commutaret, quae in arborem philyram hoc est tiliam commutata est'
+        page: 78
+    names: [Iovem, Iove, Saturnus, Philyra, Oceani, Chironem]
+    note: "'Saturnus' stands before the first quote, stored as 'ISaturnus'. Stored 'qaaereret' is 'quaereret'."
+
+  - id: f139a
+    work: fabulae
+    passage: "139 p. 17"
+    volume: hyginus
+    pages: [79]
+    topics: [parents, siblings, birth, myth]
+    story: birth-of-zeus
+    says: >-
+      After Opis bore Jupiter to Saturn, Juno asked her to give him up to
+      her, because Saturn had thrown Orcus down under Tartarus and Neptune
+      under the waves: he knew that if any child of his lived on, it was
+      fated that it would take his kingship from him.
+    quotes:
+      - text: 'Postquam Opis lovem ex Saturno peperit, petit luno ut sibi eum concederet, quoniam Saturnus Orcum sub tartara deiecerat et Neptunum sub undas'
+        page: 79
+      - text: 'quod sciret, si quis ex eo natus |superesset fatum| esse |u|t se regno privaret'
+        page: 79
+    names: [Iovem, Opis, Saturno, Saturnus, Iuno, Orcum, Neptunum]
+    note: "The words 'superesset fatum' between upright strokes are supplied by the editor, so the reason given for Saturn's deed rests partly on a conjecture. The passage does not call Orcus, Neptune or Juno the brothers and sister of Jupiter in so many words (the genealogies, p. 11, list them as children of Saturn and Ops, with Pluto where this fable has Orcus). The heading 'Curetes' is supplied."
+
+  - id: f139b
+    work: fabulae
+    passage: "139 p. 17"
+    volume: hyginus
+    pages: [79]
+    topics: [birth, myth]
+    story: birth-of-zeus
+    says: >-
+      When Saturn asked Ops where the child she had borne was, she showed
+      him a wrapped stone, and Saturn swallowed it. When he noticed, he
+      began to search for Jupiter through the lands; but Juno carried
+      Jupiter to the island of Crete.
+    quotes:
+      - text: 'illa lapidem *involutum ostendit'
+        page: 79
+      - text: 'coepit lovem quaerere per terras , luno autem lovem in Greten[si] insula|m{ detulit'
+        page: 79
+    names: [Iovem, Saturnus, Opem, Iuno]
+    note: "Stored 'Greten[si] insula|m{' is the editor's 'Creten[si] insula|m|' (he reads 'to the island Crete')."
+
+  - id: f139c
+    work: fabulae
+    passage: "139 p. 17"
+    volume: hyginus
+    pages: [79]
+    topics: [birth, myth]
+    story: birth-of-zeus
+    says: >-
+      Amalthea, the boy's nurse, hung him in a cradle in a tree, so that he
+      should be found neither in the sky nor on the earth nor in the sea.
+      So that the boy's crying should not be heard, she called together
+      young boys, gave them small bronze shields and spears, and told them
+      to go round the tree making a clatter. In Greek they are called
+      Curetes; others call them Corybantes; they are also called Lares.
+    quotes:
+      - text: 'at Amalthea pueri nutrìx eum in cunis in arbore suspendit, ut neque coelo neque terra neque mari inveniretur'
+        page: 79
+      - text: 'et ne pueri vagitus exaudiretur, impuberes convocavit eisque clipeola aenea et hastas'
+        page: 79
+      - text: 'qui Graece Curetes sunt appellati ; alii Corybantes dicuntur, hi autem Lares appellantur'
+        page: 79
+    names: [Amalthea, Curetes, Corybantes, Lares]
+    note: "The last clause reads literally 'these however are called Lares'; who 'these' are is not clear."
+
+  - id: f140a
+    work: fabulae
+    passage: "140 p. 17–18"
+    volume: hyginus
+    pages: [79, 80]
+    topics: [consorts, myth]
+    story: birth-of-apollo-and-artemis
+    says: >-
+      Jupiter lay with Latona, daughter of Polus. When Juno learnt of it,
+      she brought it about that Latona should give birth where the sun did
+      not reach.
+    quotes:
+      - text: 'eo tempore lovis cum Latonal5 Poli filia concubuit hoc cum luno resciit, facit ut Latona ibi parerei'
+        page: 79
+      - text: 'quo Sol non accederet'
+        page: 80
+    names: [Iovis, Latona, Poli, Iuno]
+    note: "Stored 'Latonal5' is 'Latona' with the margin's line number 15; 'parerei' is 'pareret'. The heading 'Python' is supplied."
+
+  - id: f140b
+    work: fabulae
+    passage: "140 p. 18"
+    volume: hyginus
+    pages: [80]
+    topics: [children, myth]
+    story: birth-of-apollo-and-artemis
+    says: >-
+      When the serpent Python perceived that Latona was pregnant by
+      Jupiter, he pursued her to kill her. At the command of Jupiter the
+      wind Aquilo lifted Latona and carried her to Neptune, who protected
+      her and brought her to the island Ortygia, later called Delos. There
+      Latona, holding an olive tree, bore Apollo and Diana.
+    quotes:
+      - text: 'Python ubi sensit, Latonam ex love gravidam esse, persegui coepìt ut eam interficeret: at Latonam lovis iussu ventus Aquilo sublatam ad Neptunum pertulit'
+        page: 80
+      - text: 'ibi Latona oleam tenens parit ÀpoUinem et Dianam'
+        page: 80
+    names: [Iove, Iovis, Latonam, Python, Aquilo, Neptunum, Apollinem, Dianam]
+    note: ""
+
+  - id: f142
+    work: fabulae
+    passage: "142 p. 23"
+    volume: hyginus
+    pages: [85]
+    topics: [myth]
+    story: pandora
+    says: >-
+      Prometheus, son of Iapetus, first shaped men out of clay. Afterwards
+      Vulcan, at the command of Jupiter, made the figure of a woman out of
+      clay; Minerva gave her life and the other gods each a gift, and so
+      they named her Pandora. She was given in marriage to Epimetheus.
+    quotes:
+      - text: 'Vulcanus Io vis iussu ex luto mulierìs effigiem fecit, cui Minerva animam dedit'
+        page: 85
+      - text: 'c[a]eterìque dii alius aliud donum dederunt ob idque Pandoram nominarunt'
+        page: 85
+    names: [Iovis, Vulcanus, Minerva, Pandoram, Prometheus, Epimetheo]
+    note: "The heading 'Pandora' is supplied."
+
+  - id: f143
+    work: fabulae
+    passage: "143 p. 23–24"
+    volume: hyginus
+    pages: [85, 86]
+    topics: [domains, myth]
+    story: phoroneus
+    says: >-
+      For many ages men lived without towns and laws, speaking one
+      language, under the rule of Jupiter. After Mercury had interpreted the
+      speech of men and distributed the nations, discord began among
+      mortals, which did not please Jupiter. So he handed the first
+      kingship to Phoroneus.
+    quotes:
+      - text: 'Homines ante s|a|ecula multa sine oppidis legibusque vitam exegerunt una lingua loquentes'
+        page: 85
+      - text: 'sub lovis imperio'
+        page: 85
+      - text: 'tum discordia inter mortales esse coepit, quod lovi placitum non est. itaque exordium regnandi tradidit Phoroneo'
+        page: 86
+    names: [Iovis, Iovi, Mercurius, Phoroneo]
+    note: "The one who hands over the kingship is not named; by the run of the sentences it is Jupiter. What Mercury did to the languages ('sermones hominum interpretatus est') is not clear from the Latin: he interpreted them, or made them several; the words that follow hold Greek that the recognition turned into noise. The text goes on: for that favour he (Phoroneus) was the first to hold rites for Juno. The words 'sub Iovis imperio' are printed between quotation marks. The heading 'Phoroneus' is supplied."
+
+  - id: f144
+    work: fabulae
+    passage: "144 p. 23"
+    volume: hyginus
+    pages: [85]
+    topics: [myth]
+    story: prometheus
+    says: >-
+      Men used to ask the immortals for fire and did not know how to keep
+      it. Prometheus brought it down to earth in a fennel stalk and showed
+      men how to keep it covered with ash. For this Mercury, at the command
+      of Jupiter, bound him to a rock on Mount Caucasus with iron nails and
+      set an eagle beside him to eat out his heart; as much as it ate by
+      day grew again by night. After thirty years Hercules killed the eagle
+      and freed him.
+    quotes:
+      - text: 'quod postea Prometheus in ferula detulit in terras'
+        page: 85
+      - text: 'Mercurìus lovis iussu deligavit eum in monte Caucaso ad saxum clavis ferreis et aquilam apposuit, quae cor eius'
+        page: 85
+    names: [Iovis, Prometheus, Mercurius, Hercules]
+    note: "The heading 'Prometheus' is supplied."
+
+  - id: f145a
+    work: fabulae
+    passage: "145 p. 24"
+    volume: hyginus
+    pages: [86]
+    topics: [consorts, children]
+    says: >-
+      Nioba, daughter of Phoroneus, was the first mortal woman Jupiter lay
+      with; from her was born Argus, who named the town Argos after
+      himself.
+    quotes:
+      - text: 'hanc lupiter mortalem primam compressiti ex ea natus est Àrgus'
+        page: 86
+    names: [Iupiter, Nioba, Phoroneo, Argus]
+    note: "Stored 'compressiti' is 'compressit' with a following point. The name of Nioba's mother is marked as corrupt. The heading 'Niobe sive Io' is supplied."
+
+  - id: f145b
+    work: fabulae
+    passage: "145 p. 24"
+    volume: hyginus
+    pages: [86]
+    topics: [consorts, myth]
+    story: io
+    says: >-
+      Jupiter loved Io, daughter of Inachus and Argia, lay with her and
+      turned her into the shape of a cow, so that Juno should not know her.
+      When Juno found out, she sent Argus, whose eyes shone on every side,
+      to guard her; Mercury killed him at the command of Jupiter.
+    quotes:
+      - text: 'Hanc lupiter dilectam compressit et in vaccae figuram convertit, ne Inno eam cognosceret'
+        page: 86
+      - text: 'hunc Mercurius lovis iussu interfecit'
+        page: 86
+    names: [Iupiter, Iovis, Io, Inacho, Argia, Iuno, Argum, Mercurius]
+    note: "Stored 'Inno' is 'Iuno'."
+
+  - id: f145c
+    work: fabulae
+    passage: "145 p. 24"
+    volume: hyginus
+    pages: [86]
+    topics: [children, myth]
+    story: io
+    says: >-
+      Juno then sent a terror on Io and drove her to throw herself into the
+      sea, which was called the Ionian; from there she swam to Scythia and
+      then to Egypt, where she bore Epaphus. When Jupiter knew that she had
+      borne so many hardships through his doing, he gave her back her own
+      shape and made her a goddess of the Egyptians, who is called Isis.
+    quotes:
+      - text: 'inde in Aegyptum, ubi parit Epaphum'
+        page: 86
+      - text: 'lovis cum sciret suapte [propter] opera tot eam aerumnas tulisse, formam suam ei propriam restituit'
+        page: 86
+      - text: 'esse fecit, quae Isis nuncupatur'
+        page: 86
+    names: [Iovis, Iuno, Epaphum, Isis]
+    note: ""
+
+  - id: f146a
+    work: fabulae
+    passage: "146 p. 20"
+    volume: hyginus
+    pages: [82]
+    topics: [children, consorts, myth]
+    story: abduction-of-persephone
+    says: >-
+      Pluton asked Jupiter for Proserpina, the daughter of Jupiter and
+      Ceres, in marriage. Jupiter said that Ceres would not allow her
+      daughter to be in dark Tartarus, but told him to carry her off while
+      she was picking flowers on Mount Aetna in Sicily. Pluton came with a
+      four-horse chariot and carried her off.
+    quotes:
+      - text: 'Pluton petit ab love Proserpinam filiam eius et Cereris in coniugium [daret]'
+        page: 82
+      - text: 'lovis negavit Cererem passuram ut filia sua in tartaro tenebricoso sit, sed iubet eum raperò eam flores legentem in monte Aetna'
+        page: 82
+    names: [Iove, Iovis, Pluton, Proserpinam, Cereris, Cererem]
+    note: "Stored 'raperò' is 'rapere'. The heading 'Proserpina' is supplied."
+
+  - id: f146b
+    work: fabulae
+    passage: "146 p. 20"
+    volume: hyginus
+    pages: [82]
+    topics: [myth]
+    story: abduction-of-persephone
+    says: >-
+      Afterwards Ceres obtained from Jupiter that Proserpina should be half
+      of the year with her and half with Pluton.
+    quotes:
+      - text: 'quod postea Ceres ab love impetravit, ut dimidia parte anni apud se, dimidia apud Plutonem esset'
+        page: 82
+    names: [Iove, Ceres, Plutonem]
+    note: ""
+
+  - id: f149
+    work: fabulae
+    passage: "149 p. 25"
+    volume: hyginus
+    pages: [87]
+    topics: [children, myth]
+    story: io
+    says: >-
+      Jupiter ordered Epaphus, whom he had begotten of Io, to fortify towns
+      in Egypt and to reign there. Epaphus founded Memphis first and many
+      others.
+    quotes:
+      - text: 'lupiter Epaphum, quem ex Io procreaverat , Aegypto oppida communìre ibique regnare iussit'
+        page: 87
+    names: [Iupiter, Epaphum, Io]
+    note: "The heading 'Epaphus' is supplied."
+
+  - id: f150a
+    work: fabulae
+    passage: "150 p. 25"
+    volume: hyginus
+    pages: [87]
+    topics: [myth]
+    story: titanomachy
+    says: >-
+      When Juno saw that Epaphus, born of a concubine, held so great a
+      kingdom, she saw to it that Epaphus should be killed while hunting,
+      and urged the Titans to drive Jupiter from the kingship and give it
+      back to Saturn.
+    quotes:
+      - text: 'curat, in venata ut Epaphus necetur, Titanosque hortatur, lovem ut regno pellant Satumoque restituant'
+        page: 87
+    names: [Iovem, Iuno, Epapho, Titanos, Saturno]
+    note: "Stored 'venata' is 'venatu', 'Satumoque' is 'Saturnoque'. The heading 'Titanomachia' is supplied."
+
+  - id: f150b
+    work: fabulae
+    passage: "150 p. 25"
+    volume: hyginus
+    pages: [87]
+    topics: [myth]
+    story: titanomachy
+    says: >-
+      When the Titans tried to climb into the sky, Jupiter with Minerva,
+      Apollo and Diana threw them down into Tartarus. On Atlas, who was
+      their leader, he laid the vault of the sky upon his shoulders; he is
+      said to hold up the sky still.
+    quotes:
+      - text: 'hi cum conarentur in coelum ascendere, eos lovis cum Minerva et Apolline et Diana in tartarum deiecit'
+        page: 87
+      - text: 'Atlanti autem, qui dux eorum fuit, coelifornicem super humeros imposuit'
+        page: 87
+    names: [Iovis, Minerva, Apolline, Diana, Atlanti]
+    note: "In this telling the war of the Titans comes after the birth of Epaphus, and Jupiter's helpers are his own children. Stored 'coelifornicem' is 'coeli fornicem'."
+
+  - id: f152a
+    work: fabulae
+    passage: "152 p. 26"
+    volume: hyginus
+    pages: [88]
+    topics: [myth, domains]
+    story: typhoeus
+    says: >-
+      Tartarus begot of Terra Typhon, of monstrous size and shape, with a
+      hundred serpents' heads growing from his shoulders. He challenged
+      Jupiter to fight with him for the kingship. Jupiter struck his breast
+      with a burning thunderbolt, and when he was ablaze laid Mount Aetna
+      in Sicily upon him, which is said to burn from that to this day.
+    quotes:
+      - text: 'Tartarus ex Terra procreavit Typhonem immani magnitudine specieque portentosa cui centum capita draconum ex humerìs enata'
+        page: 88
+      - text: 'hic lovem provocavit si vellet secum de regno certare|t|. lovis fulmine ardenti pectus eius percussit; qui cum flagrarci montem Aetnam qui est in Sicilia super eum imposuit'
+        page: 88
+    names: [Iovem, Iovis, Typhonem, Tartarus, Terra]
+    note: "The whole paragraph stands in square brackets: the editor holds it to be a later addition. Stored 'flagrarci' is 'flagraret'. The heading 'Typhon' is supplied."
+
+  - id: f152b
+    work: fabulae
+    passage: "152 p. 26"
+    volume: hyginus
+    pages: [88]
+    topics: [myth]
+    story: flood-of-deucalion
+    says: >-
+      Phaethon, son of Sol and Clymene, secretly mounted his father's
+      chariot, was carried too high and fell in fear into the river
+      Eridanus. When Jupiter struck him with a thunderbolt, everything
+      began to burn. Jupiter, to have a reason for destroying the whole
+      race of mortals, pretended that he wished to put the fire out: he let
+      the rivers loose on every side, and the whole race of mortals
+      perished except Pyrrha and Deucalion.
+    quotes:
+      - text: 'hunc luppiter cum fulmine percussisset, omnia** ardere coeperunt'
+        page: 88
+      - text: 'lovis ut omne genus mortalium cum causa ìnterficeret, simulavit se id velie extinguere: *amnes undique irrigavit, omneque genus mortalium interiit praeter Pyrrham et Deucalionem'
+        page: 88
+    names: [Iuppiter, Iovis, Phaethon, Solis, Clymenes, Pyrrham, Deucalionem]
+    note: "This paragraph follows the Typhon paragraph under the same number without a heading of its own; the passage index has it as fabulae 152. The asterisks are the editor's marks of gaps. Fabulae 154 (scan page 89) tells of Phaethon again, 'struck by a thunderbolt', without naming the god."
+
+  - id: f153
+    work: fabulae
+    passage: "153 p. 27"
+    volume: hyginus
+    pages: [89]
+    topics: [myth]
+    story: flood-of-deucalion
+    says: >-
+      After the flood only Deucalion and Pyrrha were left, who had fled to
+      Mount Aetna. As they could not live for loneliness, they asked
+      Jupiter either to give them people or to strike them with the same
+      disaster. Jupiter told them to throw stones behind them: those that
+      Deucalion threw he ordered to be men, those that Pyrrha threw,
+      women.
+    quotes:
+      - text: 'petierunt ab love ut aut homines daret, aut eos pari calamitate afficeret tum lovis iussit eos lapides post se iactare'
+        page: 89
+      - text: 'quos Deucalion iactavit vìros esse iussit, quos Pyrrha mulieres'
+        page: 89
+    names: [Iove, Iovis, Deucalion, Pyrrha]
+    note: "The fable begins on printed page 26 (scan page 88), where the flood and the flight to Aetna are told."
+
+  - id: f155a
+    work: fabulae
+    passage: "155 p. 13"
+    volume: hyginus
+    pages: [75]
+    topics: [children, consorts]
+    says: >-
+      The list of the children of Jupiter begins: Liber by Proserpina, whom
+      the Titans tore apart; Hercules by Alcumena; Liber by Semele,
+      daughter of Cadmus and Harmonia; Castor and Pollux by Leda, daughter
+      of Thestius.
+    quotes:
+      - text: 'Liber ex Proserpina quem Titanes carpserunt, Hercules ex Alcumena, Liber ex Semele Cadmi et Harmoniae {filia|, Gastor et PoUux ex Leda Thestii filia'
+        page: 75
+    names: [Iovis, Liber, Proserpina, Hercules, Alcumena, Semele, Castor, Pollux, Leda]
+    note: "The god is named only in the heading 'Iovis filii' (stored '|CLV lovis fimi'), which an early editor (Micyllus) supplied from the book's own list of chapters (scan page 66: '155 Iovis filii'). The list has two Libers, one by Proserpina and one by Semele; fabulae 167 joins them into one story. On Castor see the note at f77."
+
+  - id: f155b
+    work: fabulae
+    passage: "155 p. 13"
+    volume: hyginus
+    pages: [75]
+    topics: [children, consorts]
+    says: >-
+      The list goes on: Argus by Nioba, daughter of Phoroneus; Epaphus by
+      Io, daughter of Inachus; Perseus by Danae, daughter of Acrisius;
+      Zethus and Amphion by Antiopa, daughter of Nycteus; Minos, Sarpedon
+      and Rhadamanthus by Europa, daughter of Agenor.
+    quotes:
+      - text: 'Argus ex Nioba Phoronei filia, Epaphus ex Io Inachi filia, Perseus ex Danae Aerisi! filia, Zethus et Amphion ex Antiopa Nyctei filia'
+        page: 75
+      - text: 'Minos Sarpedon et Bhadamanthus'
+        page: 75
+      - text: 'ex Europa Agenoris filia'
+        page: 75
+    names: [Argus, Nioba, Epaphus, Io, Perseus, Danae, Zethus, Amphion, Antiopa, Minos, Sarpedon, Rhadamanthus, Europa]
+    note: "Stored 'Aerisi!' is 'Acrisii', 'Bhadamanthus' is 'Rhadamanthus'. The heading is supplied (see f155a)."
+
+  - id: f155c
+    work: fabulae
+    passage: "155 p. 13"
+    volume: hyginus
+    pages: [75]
+    topics: [children, consorts]
+    says: >-
+      The list goes on: Hellen by Pyrrha, daughter of Epimetheus; Aethlios
+      by Protogenia, daughter of Deucalion; Dardanus by Electra, daughter
+      of Atlas; Lacedaemon by Taygete, daughter of Atlas; Tantalus by
+      Pluto, daughter of Himas; Aeacus by Aegina, daughter of Asopus.
+    quotes:
+      - text: 'Hellen ex Pyrrha Epimethei filia, Aethlios ex Protegenia Deucalionis filia, Dardanus ex Electra Atlantis filia, Lacedaemon ex Taygete Atlantis filia, Tantalus ex Plutone Himantis filia, Aeacus ex Aegina Asopi filia'
+        page: 75
+    names: [Hellen, Pyrrha, Aethlios, Protogenia, Dardanus, Electra, Lacedaemon, Taygete, Tantalus, Plutone, Aeacus, Aegina]
+    note: "Several of these names are the editors' corrections of the manuscript (the apparatus gives 'helena' for Hellen, 'ethalion' for Aethlios). The father's name of Pluto is given only in the genitive 'Himantis'. The heading is supplied (see f155a)."
+
+  - id: f155d
+    work: fabulae
+    passage: "155 p. 13"
+    volume: hyginus
+    pages: [75]
+    topics: [children, consorts]
+    says: >-
+      The list ends: Aegipan by a she-goat; a name that is corrupt;
+      Arcas by Callisto, daughter of Lycaon; Pirithous by Dia, daughter of
+      Deioneus.
+    quotes:
+      - text: 'Aegipan ex capra, fBoètis'
+        page: 75
+      - text: 'Arcada ex Callisto Lycaonis filia, Pirithous ex Dia Deionei filia'
+        page: 75
+    names: [Aegipan, Arcada, Callisto, Pirithous, Dia]
+    note: "'Boetis' is marked as corrupt and a gap is marked after it. Elsewhere Hyginus calls Pirithous the son of Ixion (fabulae 14, 79, 257). The heading is supplied (see f155a)."
+
+  - id: f164
+    work: fabulae
+    passage: "164 p. 18"
+    volume: hyginus
+    pages: [80]
+    topics: [myth]
+    story: contest-for-attica
+    says: >-
+      When Neptune and Minerva contended over who should first found a town
+      in the land of Attica, they took Jupiter as judge. Because Minerva
+      first planted the olive there, judgement was given for her. Neptune
+      in anger wished to flood the land with the sea; Mercury, at the
+      command of Jupiter, forbade him to do it.
+    quotes:
+      - text: 'Inter Neptunum et Minervam cum esset certatio, qui prìmus'
+        page: 80
+      - text: 'in terra Attica conderet, lovem iudicem sumpserunt'
+        page: 80
+      - text: 'quod Mercurius lovis iussu id ne faceret prohibuit'
+        page: 80
+    names: [Iovem, Iovis, Neptunum, Minervam, Mercurius]
+    note: "The heading 'Athenae' is supplied."
+
+  - id: f166a
+    work: fabulae
+    passage: "166 p. 19–20"
+    volume: hyginus
+    pages: [81, 82]
+    topics: [myth]
+    story: hephaestus-binds-hera
+    says: >-
+      Vulcan made golden thrones of adamant for Jupiter and the other gods;
+      when Juno sat down she suddenly hung in the air. Vulcan, angry at
+      having been thrown from the sky, said he had no mother; but Liber
+      brought him drunk into the council of the gods, and he could not
+      refuse his duty. Then he received from Jupiter the choice of
+      obtaining whatever he asked of the gods.
+    quotes:
+      - text: 'Vulcanus lovi c[a]eterisque diis solia aurea ex adamante cum fecisset, Inno cum sedisset subito in aere pendere coepit'
+        page: 81
+      - text: 'tum optionem a love accepit'
+        page: 81
+      - text: 'si quid ab iis petiisset, impetraret'
+        page: 82
+    names: [Iovi, Iove, Vulcanus, Iuno, Liber pater]
+    note: "Who threw Vulcan from the sky is not said. Stored 'Inno' is 'Iuno'."
+
+  - id: f166b
+    work: fabulae
+    passage: "166 p. 20"
+    volume: hyginus
+    pages: [82]
+    topics: [myth]
+    story: birth-of-erichthonius
+    says: >-
+      Neptune, an enemy of Minerva, urged Vulcan to ask for Minerva in
+      marriage. This was granted; but when he came to the bedchamber,
+      Minerva, on the advice of Jupiter, defended her virginity with her
+      weapons. In the struggle his seed fell on the earth, and from it a
+      boy was born with the lower body of a serpent, Erichthonius.
+    quotes:
+      - text: 'Minerva monitu lovis virginitatem suam armis defendit'
+        page: 82
+    names: [Iovis, Minerva, Vulcanum, Neptunus, Erichthonium]
+    note: ""
+
+  - id: f167a
+    work: fabulae
+    passage: "167 p. 20"
+    volume: hyginus
+    pages: [82]
+    topics: [children, consorts, myth]
+    story: birth-of-dionysus
+    says: >-
+      Liber, son of Jupiter and Proserpina, was torn apart by the Titans.
+      Jupiter gave his heart, ground up, to Semele in a drink, and she
+      became pregnant from it.
+    quotes:
+      - text: 'Liber lovis et Proserpinae filius a Titanis est distractus, cuius cor contrìtum lovis Semelae dedit in potionem'
+        page: 82
+    names: [Iovis, Liber, Proserpinae, Titanis, Semelae]
+    note: ""
+
+  - id: f167b
+    work: fabulae
+    passage: "167 p. 20"
+    volume: hyginus
+    pages: [82]
+    topics: [consorts, myth]
+    story: birth-of-dionysus
+    says: >-
+      Juno changed herself into Beroe, Semele's nurse, and told her to ask
+      Jupiter to come to her as he comes to Juno, "so that you may know
+      what pleasure it is to lie with a god". Semele asked Jupiter and was
+      struck by a thunderbolt. Liber was taken from her womb and given to
+      Nysus to bring up; hence he is called Dionysus, and "Bimater" (of two
+      mothers).
+    quotes:
+      - text: 'pete a love ut sic ad te veniat, quem ad modum ad lunonem'
+        page: 82
+      - text: 'Illa autem instigata petit ab love, et fulmine est icta. ex cuius utero Liberum exuit et Nyso dedit nutriendum unde Dionysus est appellatus et Bimater est dictus'
+        page: 82
+    names: [Iove, Iuno, Iunonem, Semeles, Beroen, Liberum, Nyso, Dionysus, Bimater]
+    note: "The one who takes Liber from the womb ('exuit') is not named; by the run of the sentences it is Jupiter. Fabulae 179 says Mercury snatched the child from the fire."
+
+  - id: f173
+    work: fabulae
+    passage: "173 p. 28"
+    volume: hyginus
+    pages: [90]
+    topics: [children]
+    says: >-
+      In the list of those who went against the Calydonian boar: Castor and
+      Pollux, sons of Jupiter.
+    quotes:
+      - text: 'et POLLUX lovis filii'
+        page: 90
+    names: [Iovis, Castor, Pollux]
+    note: "On Castor see the note at f77. The list is printed in columns, which the stored text runs together."
+
+  - id: f176a
+    work: fabulae
+    passage: "176 p. 30"
+    volume: hyginus
+    pages: [92]
+    topics: [consorts, children, myth]
+    story: lycaon
+    says: >-
+      Jupiter is said to have come as a guest to Lycaon, son of Pelasgus,
+      and to have lain with his daughter Callisto; from this Arcas was
+      born, who gave the land its name from his own.
+    quotes:
+      - text: 'Ad Lycaonem Pelasgi filium lovis in hospitium venisse dicitur et fiUam eius Callisto compressisse ; ex quo natus est Arcas'
+        page: 92
+    names: [Iovis, Lycaonem, Pelasgi, Callisto, Arcas]
+    note: ""
+
+  - id: f176b
+    work: fabulae
+    passage: "176 p. 30"
+    volume: hyginus
+    pages: [92]
+    topics: [myth]
+    story: lycaon
+    says: >-
+      The sons of Lycaon wished to test whether Jupiter was a god: they
+      mixed human flesh with the other meat and set it before him at the
+      feast. When he noticed it, he overturned the table in anger and
+      killed the sons of Lycaon with a thunderbolt. On that spot Arcas
+      later built a town called Trapezus. The father, Lycaon, Jupiter
+      changed into the shape of a wolf.
+    quotes:
+      - text: 'sed Lycaonis filii lovem tentare voluerunt, deusne esset'
+        page: 92
+      - text: 'iratus mensam evertit, Lycaonis filios fulmine necavit'
+        page: 92
+      - text: 'luppiter in lyci figuram mutavit'
+        page: 92
+    names: [Iovem, Iuppiter, Lycaonis, Arcas]
+    note: "'lyci' is the Greek word for wolf in Latin letters; Hyginus does not translate it. The name of the town is printed in Greek letters, which the recognition turned into noise; fabulae 275 has it in Latin letters ('Trapezunta')."
+
+  - id: f177
+    work: fabulae
+    passage: "177 p. 30"
+    volume: hyginus
+    pages: [92]
+    topics: [consorts, myth]
+    story: callisto
+    says: >-
+      Callisto, daughter of Lycaon, is said to have been made a bear
+      through the anger of Juno, because she lay with Jupiter. Afterwards
+      Jupiter placed her among the stars; she is called Septentrio, a sign
+      that does not move from its place and does not set, for Tethys, wife
+      of Oceanus and nurse of Juno, forbids her to set in the Ocean.
+    quotes:
+      - text: 'Callisto Lycaonis filia ursa dicitur facta esse ob iram lunonis quod cum love concubuit. Postea lovis in stellarum numerum retulit, quae septentrio appellatur'
+        page: 92
+    names: [Iove, Iovis, Callisto, Lycaonis, Iunonis, Tethys]
+    note: "The apparatus suspects that this fable was the end of the one before it. The verses that follow are in square brackets (a later addition)."
+
+  - id: f178
+    work: fabulae
+    passage: "178 p. 34"
+    volume: hyginus
+    pages: [96]
+    topics: [consorts, children, myth]
+    story: europa
+    says: >-
+      Europa of Sidon was the daughter of Argiope and Agenor. Jupiter,
+      changed into a bull, carried her from Sidon to Crete and begot of her
+      Minos, Sarpedon and Rhadamanthus.
+    quotes:
+      - text: 'hanc lupiter in taurum conversus a Sidone Gretam transportavit et ex ea procreavit Mino[n]em Sarpedonem Ehadamanthum'
+        page: 96
+    names: [Iupiter, Europa, Argiopes, Agenoris, Minoem, Sarpedonem, Rhadamanthum]
+    note: "Stored 'Gretam' is 'Cretam', 'Ehadamanthum' is 'Rhadamanthum'; the mother's name is stored as 'Ai^opes'."
+
+  - id: f179
+    work: fabulae
+    passage: "179 p. 35"
+    volume: hyginus
+    pages: [97]
+    topics: [consorts, children, myth]
+    story: birth-of-dionysus
+    says: >-
+      Jupiter wished to lie with Semele, daughter of Cadmus and Harmonia.
+      When Juno learnt of it, she took the shape of the nurse Beroe and
+      persuaded Semele to ask Jupiter to come to her as he comes to Juno.
+      Semele asked this of Jupiter; when it was granted, Jupiter came with
+      lightning and thunder, and Semele was burnt up. From her womb Liber
+      was born, whom Mercury snatched from the fire and gave to Nysus to
+      bring up; in Greek he is called Dionysus.
+    quotes:
+      - text: 'lovis cum Semele voluit concumbere'
+        page: 97
+      - text: 'persuasit, ut peteret ab love, ut eodem modo ad se quomodo ad lunonem veniret'
+        page: 97
+      - text: 'qua re impetrata lovis cum fulmine et tonitribus venit et Semele[m] conflagravit. ex utero eius Liber est natus (quem Mercurius ab igne ereptum Nyso dedit educandum)'
+        page: 97
+    names: [Iovis, Iove, Semele, Iuno, Iunonem, Beroen, Liber, Mercurius, Nyso, Dionysus]
+    note: "Fabulae 167 tells it otherwise at the start: Semele conceives from a drink that holds the heart of the first Liber."
+
+  - id: f182
+    work: fabulae
+    passage: "182 p. 35"
+    volume: hyginus
+    pages: [97]
+    topics: [birth]
+    says: >-
+      The daughters of Oceanus Idothea, Amalthea and Adrastea, whom others
+      call daughters of Melisseus, were the nurses of Jupiter.
+    quotes:
+      - text: 'Oceani filiae Idothea A{ma|ltbea Adrast|e|a (alii dicunt Meliss|e|i'
+        page: 97
+      - text: 'filias esse) lovis nutrices'
+        page: 97
+    names: [Iovis, Idothea, Amalthea, Adrastea, Melissei, Oceani]
+    note: "The sentence stands in square brackets: the editor holds it to be a later addition, and letters of the names are supplied between strokes. Fabulae 139 names one nurse, Amalthea; fabulae 224 names Cynosura; fabulae 275 speaks of a nurse after whom Thebes was named."
+
+  - id: f183
+    work: fabulae
+    passage: "183 p. 36"
+    volume: hyginus
+    pages: [98]
+    topics: [children, consorts, parents]
+    says: >-
+      The Horae are daughters of Jupiter, son of Saturn, and of Themis the
+      Titaness: Auxo, Eunomia, Pherusa, Carpo, Dice, Euporie, Thallo,
+      Irene, Orthosie. Other authors give ten, with other names.
+    quotes:
+      - text: 'hae sunt lovis Saturni filii et Tbemidis filiae Titanidae'
+        page: 98
+      - text: 'Auxo Eunomia Pberusa'
+        page: 98
+    names: [Iovis, Saturni, Themidis, Horarum]
+    note: "Stored 'Tbemidis' is 'Themidis'. The names of the Horae are printed in three columns."
+
+  - id: f185
+    work: fabulae
+    passage: "185 p. 117"
+    volume: hyginus
+    pages: [179]
+    topics: [names, worship, myth]
+    story: atalanta
+    says: >-
+      Hippomenes forgot to thank Venus for his victory over Atalanta. In
+      her anger, when he was sacrificing on Mount Parnassus to Jupiter
+      Victor, he was fired with desire and lay with Atalanta in the shrine.
+      For this deed Jupiter turned them into a lion and a lioness.
+    quotes:
+      - text: 'irata Venere in monte Parnaso cum sacrificaret lovi victori, cupiditate incensus cum ea in fano concubuit. quos luppiter ob id factum in leonem et leam convertit'
+        page: 179
+    names: [Iovi victori, Iuppiter, Venere, Hippomene, Atalantam]
+    note: "The by-name 'victor' is printed without a capital and is not explained."
+
+  - id: f195
+    work: fabulae
+    passage: "195 p. 125"
+    volume: hyginus
+    pages: [187]
+    topics: [myth]
+    story: orion
+    says: >-
+      Jupiter, Neptune and Mercury came as guests to king Hyrieus in
+      Thrace. As he received them generously, they offered him whatever he
+      might ask; he wished for children. Mercury brought out the hide of
+      the bull that Hyrieus had sacrificed to them; they urinated into it
+      and buried it in the earth, and from it Orion was born. When Orion
+      tried to violate Diana, she killed him; afterwards Jupiter placed him
+      among the stars.
+    quotes:
+      - text: 'lovis Neptunus Mercurius in Thraciam ad Hyrieum regem in hospitium venerunt'
+        page: 187
+      - text: 'in eum urinam fecerunt et in terram obruerunt; unde natus est Orion'
+        page: 187
+      - text: 'ab love in stellarum numerum est relatus'
+        page: 187
+    names: [Iovis, Iove, Neptunus, Mercurius, Hyrieum, Orion, Dianam]
+    note: "The king's name is a correction of the editors (the apparatus gives the manuscript's 'byrseum')."
+
+  - id: f196
+    work: fabulae
+    passage: "196 p. 125"
+    volume: hyginus
+    pages: [187]
+    topics: [myth]
+    story: typhoeus
+    says: >-
+      When the gods in Egypt feared the monstrous Typhon, Pan told them to
+      change themselves into wild beasts, to deceive him more easily.
+      Jupiter afterwards killed Typhon with a thunderbolt.
+    quotes:
+      - text: 'Dii in Aegypto cum Typhonis immanitatem metuerent, Pan iussit eos, ut in feras bestias se converterent'
+        page: 187
+      - text: 'quem lovis postea fulmine interfeeit'
+        page: 187
+    names: [Iovis, Typhonis, Pan]
+    note: "The fable does not say whether Jupiter was among the gods who changed shape. Stored 'interfeeit' is 'interfecit'."
+
+  - id: f197
+    work: fabulae
+    passage: "197 p. 126"
+    volume: hyginus
+    pages: [188]
+    topics: [myth]
+    story: syrian-venus
+    says: >-
+      Venus, hatched from an egg that fell into the Euphrates and later
+      called the Syrian goddess, surpassed the others in justice and
+      uprightness and was given a choice by Jupiter; the fishes that had
+      rolled the egg to the bank were placed among the stars.
+    quotes:
+      - text: 'et ab love optione data* pisces in astrorum numerum relati sunt'
+        page: 188
+    names: [Iove, Venerem]
+    note: "The editor marks a gap after 'data': what Venus chose is lost, and the link between the choice and the fishes is the reader's inference."
+
+  - id: f202
+    work: fabulae
+    passage: "202 p. 128"
+    volume: hyginus
+    pages: [190]
+    topics: [myth]
+    story: coronis
+    says: >-
+      Apollo had made Coronis, daughter of Phlegyas, pregnant and set a
+      crow to guard her. Ischys, son of Elatus, lay with her; for this he
+      was killed by Jupiter with a thunderbolt. Apollo struck the pregnant
+      Coronis dead, cut Asclepius from her womb and brought him up.
+    quotes:
+      - text: 'cum ea Ischys Elati filius concubuit ob id ab love fulmine est interfectus'
+        page: 190
+    names: [Iove, Apollo, Coronida, Ischys, Asclepium]
+    note: ""
+
+  - id: f220a
+    work: fabulae
+    passage: "220 p. 130"
+    volume: hyginus
+    pages: [192]
+    topics: [myth]
+    story: cura
+    says: >-
+      Cura (Care), crossing a river, took up clayey mud and began to shape
+      it. While she wondered what she had made, Jupiter came by; Cura asked
+      him to give it breath, which she easily obtained from Jupiter. When
+      Cura wished to give it her own name, Jupiter forbade it and said it
+      must be given his name. While they argued, Tellus rose too and said
+      it should have her name, since she had given her body for it.
+    quotes:
+      - text: 'intervenit lovis. rogat eum Cura ut ei darei spiritum , quod facile ab love impetravit'
+        page: 192
+      - text: 'imponere, lovis prohibuit suumque nomen ei dandum esse dixit'
+        page: 192
+    names: [Iovis, Iove, Cura, Tellus]
+    note: "Stored 'darei' is 'daret'. The word 'hominem' (a man) after 'began to shape' is in square brackets."
+
+  - id: f220b
+    work: fabulae
+    passage: "220 p. 130"
+    volume: hyginus
+    pages: [192]
+    topics: [myth]
+    story: cura
+    says: >-
+      They took Saturn as judge. His verdict: Jupiter gave the breath;
+      Cura, who first shaped him, shall possess him as long as he lives;
+      and since there is a dispute about the name, he shall be called
+      "homo", because he seems to be made of "humus" (earth).
+    quotes:
+      - text: 'sumpserunt Satumum iudicem'
+        page: 192
+      - text: 'tu lovis. quoniam spiritum dedisti'
+        page: 192
+      - text: 'eum possideat; sed quoniam de nomine eius controversia est, homo vocetur quoniam ex humo videtur esse factus'
+        page: 192
+    names: [Iovis, Saturnum, Saturnus, Cura]
+    note: "The verdict is damaged: after 'tu Iovis, quoniam spiritum dedisti' the editor marks a gap, and the stored words go on 'corpus recipito' (receive the body), so what Jupiter and what Tellus are to receive cannot be told from this text. The passage does not call Saturn Jupiter's father. The apparatus notes that one scholar wished the whole fable struck out."
+
+  - id: f223
+    work: fabulae
+    passage: "223 p. 131"
+    volume: hyginus
+    pages: [193]
+    topics: [names, worship]
+    says: >-
+      Among the seven wonders: the statue of Jupiter Olympius, which
+      Phidias made of ivory and gold, seated, sixty feet.
+    quotes:
+      - text: 'Signum lovis Olympii, quod fecit Phidias ex ebore et auro sedens pedes LX'
+        page: 193
+    names: [Iovis Olympii, Phidias]
+    note: "The place of the statue is not named. The by-name Olympius is not explained."
+
+  - id: f224a
+    work: fabulae
+    passage: "224 p. 131"
+    volume: hyginus
+    pages: [193]
+    topics: [children, consorts]
+    says: >-
+      In the list of mortals who were made immortal: Hercules, son of
+      Jupiter and Alcumena; Liber, son of Jupiter and Semele; Castor and
+      Pollux, brothers of Helena, sons of Jupiter and Leda; Perseus, son of
+      Jupiter and Danae, received among the stars; Arcas, son of Jupiter
+      and Callisto, placed among the stars.
+    quotes:
+      - text: 'Hercules lovis et Alcumenae'
+        page: 193
+      - text: 'Liber lovis et Semelae filius'
+        page: 193
+      - text: 'lovis et Ledae filii'
+        page: 193
+      - text: 'Perseus lovis et Danaes filius'
+        page: 193
+      - text: 'Arcas lovis et Callisto filius'
+        page: 193
+    names: [Iovis, Hercules, Alcumenae, Liber, Semelae, Castor, Pollux, Ledae, Perseus, Danaes, Arcas, Callisto]
+    note: "The list is printed in two columns, which the stored text weaves together line by line; who made them immortal is not said. On Castor see the note at f77."
+
+  - id: f224b
+    work: fabulae
+    passage: "224 p. 132"
+    volume: hyginus
+    pages: [194]
+    topics: [birth]
+    says: >-
+      In the same list: Cynosura, nurse of Jupiter, was placed in the
+      second Septentrio.
+    quotes:
+      - text: 'Cynosura lovis nutrix, in alterum'
+        page: 194
+    names: [Iovis, Cynosura]
+    note: "The editor's apparatus doubts whether this second list (those placed among the stars) is by Hyginus. See f182 on the other nurses."
+
+  - id: f225
+    work: fabulae
+    passage: "225 p. 132–133"
+    volume: hyginus
+    pages: [194, 195]
+    topics: [worship, names]
+    says: >-
+      In the list of those who first set up temples of the gods: Pelasgus,
+      son of Triopas, first built a temple to Jupiter Olympius, in Arcadia.
+      Thessalus built the temple of Jupiter Dodonaeus in the land of the
+      Molossians.
+    quotes:
+      - text: 'Aedem Io vi Olympio primum fecit Pelasgus Triopae filius in'
+        page: 194
+      - text: 'Thessalus templum [quod est in Macedonia] lovis Dodonaei in terra Molossorum'
+        page: 195
+    names: [Iovi Olympio, Iovis Dodonaei, Pelasgus, Thessalus]
+    note: "'Arcadia' is the first word of printed page 133. The words 'quod est in Macedonia' are in square brackets, and the apparatus marks a gap beside 'Thessalus'. The by-names are not explained. The name search did not find 'Io vi' (the word is divided in the stored text)."
+
+  - id: f240
+    work: fabulae
+    passage: "240 p. 134"
+    volume: hyginus
+    pages: [196]
+    topics: [children]
+    says: >-
+      In the list of women who killed their husbands: Helena, daughter of
+      Jupiter and Leda, killed Deiphobus; Deianira killed Hercules, son of
+      Jupiter and Alcumena.
+    quotes:
+      - text: 'lovis et Ledae filia Deiphobum Priami filium'
+        page: 196
+      - text: 'Deìanira Oenei filia Herculem lovis et Alcumenae filium impulsu Nessi'
+        page: 196
+    names: [Iovis, Helena, Ledae, Herculem, Alcumenae]
+    note: "'Helena' ends the line before the first quote; the margin's line number 10 stands between. Helena as Jupiter's daughter agrees with fabulae 77 and 80 and disagrees with fabulae 78 and 79. Hercules is called 'Iovis filius' again, without more, in fabulae 241, 242, 251, 257 and 273 (scan pages 196, 197, 201, 204, 209); Perseus 'Iovis et Danaes filius' in fabulae 244 and 273 (scan pages 199, 208); Castor and Pollux 'Iovis et Ledae filii' in fabulae 251 (scan page 201)."
+
+  - id: f250
+    work: fabulae
+    passage: "250 p. 138"
+    volume: hyginus
+    pages: [200]
+    topics: [children, variant]
+    says: >-
+      In the list of chariot teams that destroyed their drivers: Iasion,
+      son of Jupiter by Electra, daughter of Atlas.
+    quotes:
+      - text: 'lasionem lovis* filium ex Electra Atlantis'
+        page: 200
+    names: [Iovis, Iasionem, Electra, Atlantis]
+    note: "The entry opens a passage in square brackets (a later addition in the editor's view), and an asterisk follows 'Iovis'; 'filia' stands at the top of the next page. Disagrees with fabulae 270 (scan page 207), which names Iasion's father otherwise, in a word marked as corrupt ('Ilithii filius'). Fabulae 155 gives Jupiter and Electra the son Dardanus and does not name Iasion."
+
+  - id: f271
+    work: fabulae
+    passage: "271 p. 146"
+    volume: hyginus
+    pages: [208]
+    topics: [consorts]
+    says: >-
+      In the list of the most beautiful youths: Ganymedes, son of
+      Erichthonius, whom Jupiter loved.
+    quotes:
+      - text: 'Ganymedes Erìchthonii filius, quem Io vis amavit'
+        page: 208
+    names: [Iovis, Ganymedes, Erichthonii]
+    note: "All Hyginus says of the two is 'amavit' (loved); no story is told. Fabulae 224 calls Ganymedes the son of Assaracus and has him placed in the sign Aquarius, without naming the god."
+
+  - id: f273
+    work: fabulae
+    passage: "273 p. 147"
+    volume: hyginus
+    pages: [209]
+    topics: [children]
+    says: >-
+      At the games that Acastus held: Castor, son of Jupiter, won the
+      foot-race and Pollux, son of the same, the boxing; Hercules, son of
+      Jupiter, won the "pammachium".
+    quotes:
+      - text: 'Castor Io vis filius stadio PoUux eiusdem filius cestu'
+        page: 209
+      - text: 'Hercules lovis filius pammachio'
+        page: 209
+    names: [Iovis, Castor, Pollux, Hercules]
+    note: "On Castor see the note at f77."
+
+  - id: f274
+    work: fabulae
+    passage: "274 p. 149"
+    volume: hyginus
+    pages: [211]
+    topics: [children]
+    says: >-
+      In the list of inventors: a son of Jupiter, whose name is corrupt in
+      the text, first found gold, in Panchaia on Mount Tasus.
+    quotes:
+      - text: 'fSacus lovis filius in Panchaia in monte Taso aurum primus invenit'
+        page: 211
+    names: [Iovis, Sacus]
+    note: "The editor marks the name 'Sacus' as corrupt (dagger, stored as 'f'). No mother is named. Not usable for a relation as it stands."
+
+  - id: f275a
+    work: fabulae
+    passage: "275 p. 151"
+    volume: hyginus
+    pages: [213]
+    topics: [other, birth]
+    says: >-
+      In the list of founders of towns: Jupiter founded in India Thebes "of
+      the Thebaid", by the name of his nurse; it is called "hecatonpylae"
+      because it has a hundred gates.
+    quotes:
+      - text: 'Io vis in India Thebas Thebaidos, nomine nutrìcis suae'
+        page: 213
+      - text: 'hecatonpylae appellantur ideo quod centum portas habent'
+        page: 213
+    names: [Iovis]
+    note: "The verb (founded) is understood from the heading 'Oppida qui quae condiderunt'. The nurse's name is not given beyond what the town's name implies. 'In India' with a Thebes of the Thebaid is odd; the text was not checked against the page image."
+
+  - id: f275b
+    work: fabulae
+    passage: "275 p. 151"
+    volume: hyginus
+    pages: [213]
+    topics: [children]
+    says: >-
+      In the same list, as founders: Epaphus, son of Jupiter, founded
+      Memphis in Egypt; Arcas, son of Jupiter, Trapezus in Arcadia; Apollo,
+      son of Jupiter, a town printed "Arnas"; Dardanus, son of Jupiter,
+      Dardania; Perseus, son of Jupiter, a town printed "Perseida"; Castor
+      and Pollux, sons of Jupiter, a town printed "Dioscorida".
+    quotes:
+      - text: 'Epaphus Io vis filius in Aegypto Mempbim, Arcas Io vis filius in Arcadia Trapezunta. Apollo Io vis filius* Arnas'
+        page: 213
+      - text: 'Dardanus lovis filius'
+        page: 213
+      - text: 'lovis filius Perseida. GastoretPollux lovis filii Dioscorida'
+        page: 213
+    names: [Iovis, Epaphus, Arcas, Apollo, Dardanus, Perseus, Castor, Pollux]
+    note: "The names of the founders are printed spaced out, which the stored text shows as single letters or run-together words. The town names are quoted in the case the list prints (accusative); an asterisk after 'Apollo Iovis filius' marks a gap. On printed page 152 (scan page 214) the list adds that Perseus, son of Jupiter, founded Mycenae. On Castor see the note at f77."
+
+  - id: g11
+    work: genealogies
+    passage: "p. 11"
+    volume: hyginus
+    pages: [73]
+    topics: [parents, siblings]
+    says: >-
+      Of Saturn and Ops were born Vesta, Ceres, Juno, Pluto, Neptune and
+      Jupiter.
+    quotes:
+      - text: 'Ex Saturno et Ope: Vesta Ceres luno Pluto Neptunus lupiter'
+        page: 73
+    names: [Iupiter, Saturno, Ope, Vesta, Ceres, Iuno, Pluto, Neptunus]
+    note: "The apparatus says the manuscript had the last three in the order 'Iupiter Pluto Neptunus'; the editor changed it after Apollodorus. The order of birth should not be argued from this line."
+
+  - id: g12a
+    work: genealogies
+    passage: "p. 12"
+    volume: hyginus
+    pages: [74]
+    topics: [children, consorts]
+    says: >-
+      Of Dione and Jupiter was born Venus. Of Jupiter and Juno, Mars; and
+      again of Jupiter and Juno, Iuventus and Libertas. Of Juno without a
+      father, Vulcan.
+    quotes:
+      - text: 'Ex Dione et love Venus ex love et lunone Mars'
+        page: 74
+      - text: 'ex lunone sine patre Vulcanus'
+        page: 74
+      - text: 'ex love rursus et lunone'
+        page: 74
+      - text: 'tus Libertas'
+        page: 74
+    names: [Iove, Iunone, Dione, Venus, Mars, Vulcanus, Iuventus, Libertas]
+    note: "'Iuventus' is broken over two lines with the margin's line number between ('luven- / 5 tus Libertas'), so the last quote holds only its second half. The apparatus proposes 'Lucina' for 'Libertas' (the editor's conjecture)."
+
+  - id: g12b
+    work: genealogies
+    passage: "p. 12"
+    volume: hyginus
+    pages: [74]
+    topics: [children]
+    says: >-
+      Minerva was born from the head of Jupiter.
+    quotes:
+      - text: 'Ex lovis capite Minerva'
+        page: 74
+    names: [Iovis, Minerva]
+    note: "No mother is named and nothing more is told."
+
+  - id: g12c
+    work: genealogies
+    passage: "p. 12"
+    volume: hyginus
+    pages: [74]
+    topics: [children, consorts]
+    says: >-
+      Of Jupiter and Eurynome were born the Gratiae; of Jupiter and Themis
+      the Horae; of Jupiter and Ceres Proserpina; of Jupiter and Moneta the
+      Musae.
+    quotes:
+      - text: 'Ex love et Eurynome Gratiae'
+        page: 74
+      - text: 'Ex love et Themide Horae ex love et Cerere Proserpina'
+        page: 74
+      - text: 'Ex love et Moneta Musae'
+        page: 74
+    names: [Iove, Eurynome, Gratiae, Themide, Horae, Cerere, Proserpina, Moneta, Musae]
+    note: "The apparatus says the editor changed the order of these lines from that of the manuscript."
+
+  - id: g12d
+    work: genealogies
+    passage: "p. 12"
+    volume: hyginus
+    pages: [74]
+    topics: [children, consorts]
+    says: >-
+      Of Jupiter and Latona were born Apollo and Diana; of Jupiter and
+      Clymene Mnemosyne; of Jupiter and Maia Mercury; of Jupiter and Luna
+      Pandia.
+    quotes:
+      - text: 'ex love et Latona Apollo et Diana'
+        page: 74
+      - text: 'Ex love et Clymene Mnemosyne ex love et Maia Mercurius'
+        page: 74
+      - text: 'Ex love et Luna Pandia'
+        page: 74
+    names: [Iove, Latona, Apollo, Diana, Clymene, Mnemosyne, Maia, Mercurius, Luna, Pandia]
+    note: "'Pandia' is the editor's correction; the apparatus gives the manuscript's 'pandion'. Mnemosyne is here a daughter of Jupiter (by Clymene), while the Musae are his daughters by Moneta (g12c)."
+
+silent:
+  - topic: festivals
+    how: "No passage names a festival of the god or a date. The games listed in fabulae 273 are not said to be held for him."
+  - topic: appearance
+    how: "No passage describes how the god looks. The only image named is Phidias's seated statue of ivory and gold (fabulae 223, entry f223), and the shapes he takes in the stories (swan, bull, shower of gold) are under myth."

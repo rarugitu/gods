@@ -1,0 +1,2760 @@
+god: norse/odin
+source: edition-notes
+harvested: 2026-12-24
+search:
+  - how: >-
+      Counts per edition with find.ts norse/odin --content notes --source:
+      poetic-edda 86 hits, juengere-edda 32, prose-edda 265, heimskringla 199,
+      saxo 73, bulfinch 3. The source edition-notes itself has no name map, so
+      find.ts finds nothing under it.
+  - how: >-
+      Bellows: the footnotes and introductory notes of scan 41 to 596 that name
+      Othin, his family or his objects, picked by a filter over all footnotes,
+      because the tool counts the footnotes on text pages as text.
+  - how: >-
+      Anderson: the notes (scan 229 to 281) and the vocabulary (283 to 298) read
+      whole; the preface by its hits.
+  - how: >-
+      Neckel and Niedner: the pages named by the other Harvesters read whole,
+      the other footnotes that name Odin by a filter, the introduction by its
+      hits.
+  - how: >-
+      Laing: the footnotes to the Ynglinga saga (scan 240 to 253, 262) and the
+      hits in the dissertation. Elton and Powell: every hit.
+coverage: partial
+unread: >-
+  Bellows's general introduction (scan 15 to 37) apart from the passage on
+  spelling, and his index of names. Anderson's own introduction and index
+  beyond the lines with a hit. Neckel's list of stanzas. Laing's footnotes
+  on scan 254 to 285 apart from 262. The footnotes in the later sagas of the
+  Heimskringla were seen, but they have no address in edition-notes and are
+  not recorded. Left out: the stanzas of the Jüngere Edda translated by
+  Genzmer, and the explanations that the list of excluded places names.
+
+passages:
+  - id: be-xxvii
+    work: poetic-edda
+    passage: "p. xxvii"
+    volume: poetic-edda
+    pages: [37]
+    topics: [names]
+    says: >-
+      Bellows explains how he writes the names. He prints Othin, with th,
+      instead of the usual Odin.
+    quotes:
+      - text: "Othin instead of Odin"
+        page: 37
+    names: ["Othin", "Odin"]
+    note: >-
+      Bellows on his own spelling. The other editions print Odin; Powell and
+      some notes of Elton print Woden.
+
+  - id: be-p3
+    work: poetic-edda
+    passage: "p. 3"
+    volume: poetic-edda
+    pages: [43]
+    topics: [names, domains]
+    says: >-
+      Valfather means Father of the Slain. It is Othin, chief of the gods, so
+      called because the Valkyries (Choosers of the Slain) brought the slain
+      warriors to him at Valhall (Hall of the Slain).
+    quotes:
+      - text: "Othin, chief of the gods, so called because the slain warriors were brought to him at Val-hall"
+        page: 43
+    names: ["Valfather", "Othin", "Valkyries", "Valhall"]
+
+  - id: be-p4
+    work: poetic-edda
+    passage: "p. 4"
+    volume: poetic-edda
+    pages: [44]
+    topics: [parents, siblings]
+    says: >-
+      Bur's sons are Othin, Vili and Ve. Of Bur nothing is known but that his
+      wife was Bestla, daughter of Bolthorn.
+    quotes:
+      - text: "Bur’s sons: Othin, Vili, and Ve. Of Bur we know only that his wife was Bestla, daughter of Bolthorn"
+        page: 44
+    names: ["Bur", "Othin", "Vili", "Ve", "Bestla", "Bolthorn"]
+
+  - id: be-p8
+    work: poetic-edda
+    passage: "p. 8–9"
+    volume: poetic-edda
+    pages: [48, 49]
+    topics: [other]
+    says: >-
+      Hönir sometimes appears in the poems in company with Othin and Loki. Loki
+      was adopted by Othin, who later had good reason to regret it.
+    quotes:
+      - text: "occasionally appears in the poems in company with Othin and Loki"
+        page: 48
+      - text: "by Othin, who subsequently had good reason to regret it"
+        page: 49
+    names: ["Hönir", "Othin", "Loki", "Lothur"]
+    note: >-
+      That Lothur is an older name for Loki is Bellows's opinion ("apparently").
+
+  - id: be-p10
+    work: poetic-edda
+    passage: "p. 10"
+    volume: poetic-edda
+    pages: [50]
+    topics: [names]
+    says: >-
+      Hor, The High One, is Othin.
+    quotes:
+      - text: "(“The High One”) : Othin"
+        page: 50
+    names: ["Hor", "Othin"]
+
+  - id: be-p12
+    work: poetic-edda
+    passage: "p. 12"
+    volume: poetic-edda
+    pages: [52]
+    topics: [myth, symbols]
+    story: odins-eye
+    says: >-
+      Valfather's pledge is Othin's eye. He gave it to the water-spirit Mimir
+      (or Mim) in exchange for Mimir's wisdom.
+    quotes:
+      - text: "which he gave to the water-spirit Mimir (or Mim) in exchange for the latter’s wisdom"
+        page: 52
+    names: ["Valfather", "Othin", "Mimir", "Mim"]
+    note: >-
+      "The sun?" as the meaning of the eye is Bellows's guess and is left out.
+
+  - id: be-p12b
+    work: poetic-edda
+    passage: "p. 12"
+    volume: poetic-edda
+    pages: [52]
+    topics: [variant, myth]
+    story: odins-eye
+    says: >-
+      There were several differing versions of the story of Othin's relations
+      with Mimir. The one of the pledged eye and the one of Mim's head do not
+      agree.
+    quotes:
+      - text: "There were several differing versions of the story of Othin’s relations with Mimir; another one, quite incompatible with this, appears in stanza 47."
+        page: 52
+    names: ["Othin", "Mimir"]
+    note: >-
+      Disagrees with be-p20: there Mimir is the hostage whose head was cut off;
+      here he is the water-spirit who holds the eye. Both are in the Voluspo.
+
+  - id: be-p12c
+    work: poetic-edda
+    passage: "p. 12"
+    volume: poetic-edda
+    pages: [52]
+    topics: [children, consorts]
+    says: >-
+      Thor, the thunder-god, is the son of Othin and Jorth (Earth).
+    quotes:
+      - text: "son of Othin and Jorth (Earth)"
+        page: 52
+    names: ["Thor", "Othin", "Jorth"]
+
+  - id: be-p13
+    work: poetic-edda
+    passage: "p. 13"
+    volume: poetic-edda
+    pages: [53]
+    topics: [names]
+    says: >-
+      The Old One in the Voluspo is Othin.
+    quotes:
+      - text: "The Old One: Othin."
+        page: 53
+    names: ["The Old One", "Othin"]
+
+  - id: be-p14
+    work: poetic-edda
+    passage: "p. 14"
+    volume: poetic-edda
+    pages: [54]
+    topics: [names, children]
+    says: >-
+      Heerfather means Father of the Host and is Othin. Herjan, Leader of Hosts,
+      is Othin too. Baldr is the son of Othin and Frigg.
+    quotes:
+      - text: "(“Father of the Host”) : Othin"
+        page: 54
+      - text: "Herjan (“Leader of Hosts”) : Othin"
+        page: 54
+      - text: "the son of Othin and Frigg"
+        page: 54
+    names: ["Heerfather", "Herjan", "Othin", "Baldr", "Frigg"]
+    note: >-
+      On p. 103 Bellows renders Herjan "The Ruler"; Anderson has "the
+      devastator" (an-p247c).
+
+  - id: be-p14b
+    work: poetic-edda
+    passage: "p. 14"
+    volume: poetic-edda
+    pages: [54]
+    topics: [names, domains]
+    says: >-
+      The Valkyries are sometimes called Wish-Maidens, because they fulfil
+      Othin's wishes.
+    quotes:
+      - text: "as the fulfillers of Othin’s wishes"
+        page: 54
+    names: ["Valkyries", "Wish-Maidens", "Othin"]
+
+  - id: be-p15
+    work: poetic-edda
+    passage: "p. 15"
+    volume: poetic-edda
+    pages: [55]
+    topics: [children, consorts]
+    says: >-
+      Othin begot Vali expressly to avenge Baldr's death. The day after his
+      birth Vali fought and slew Hoth. Frigg is Othin's wife.
+    quotes:
+      - text: "Vali, whom Othin begot expressly to avenge Baldr’s death"
+        page: 55
+      - text: "Frigg: Othin’s wife."
+        page: 55
+    names: ["Vali", "Othin", "Baldr", "Hoth", "Frigg"]
+
+  - id: be-p20
+    work: poetic-edda
+    passage: "p. 20"
+    volume: poetic-edda
+    pages: [60]
+    topics: [myth, symbols]
+    story: mimirs-head
+    says: >-
+      The gods sent Mimir with Hönir as a hostage to the Wanes after their war.
+      The Wanes cut off his head and returned it. Othin embalmed the head and by
+      magic gave it the power of speech, so that Mimir's wisdom was always at
+      hand.
+    quotes:
+      - text: "Othin embalmed the head, and by magic gave it the power of speech"
+        page: 60
+    names: ["Mim", "Mimir", "Hönir", "Wanes", "Othin"]
+    note: >-
+      Bellows retells the story; he says himself that it does not fit the
+      stanzas on the eye (be-p12b).
+
+  - id: be-p21
+    work: poetic-edda
+    passage: "p. 21"
+    volume: poetic-edda
+    pages: [61]
+    topics: [myth]
+    story: ragnarok
+    says: >-
+      The giant that breaks loose is the wolf Fenrir, who slays Othin in the
+      final struggle.
+    quotes:
+      - text: "Fenrir, who slays Othin in the final struggle"
+        page: 61
+    names: ["Fenrir", "Othin"]
+
+  - id: be-p22
+    work: poetic-edda
+    passage: "p. 22"
+    volume: poetic-edda
+    pages: [62]
+    topics: [consorts, names]
+    says: >-
+      Hlin is apparently another name for Frigg, Othin's wife. The joy of Frigg
+      is Othin.
+    quotes:
+      - text: "apparently another name for Frigg, Othin’s wife"
+        page: 62
+      - text: "The joy of Frigg: Othin."
+        page: 62
+    names: ["Hlin", "Frigg", "Othin"]
+    note: >-
+      That Hlin is Frigg is Bellows's opinion ("apparently").
+
+  - id: be-p23
+    work: poetic-edda
+    passage: "p. 23"
+    volume: poetic-edda
+    pages: [63]
+    topics: [names, children]
+    says: >-
+      Sigfather, Father of Victory, is Othin. His son Vithar is the silent god,
+      famed for his great shield and his strength. Hlothyn is another name for
+      Jorth, mother of Thor, whose father was Othin.
+    quotes:
+      - text: "(“Father of Victory”) : Othin. His son, Vithar, is the silent god"
+        page: 63
+      - text: "another name for Jorth (“Earth”), Thor’s mother; his father was Othin."
+        page: 63
+    names: ["Sigfather", "Othin", "Vithar", "Hlothyn", "Jorth", "Thor"]
+
+  - id: be-p24
+    work: poetic-edda
+    passage: "p. 24"
+    volume: poetic-edda
+    pages: [64]
+    topics: [names]
+    says: >-
+      Fjorgyn as a masculine word is a name for Othin; as a feminine word it
+      means Jorth.
+    quotes:
+      - text: "In the masculine it is a name for Othin"
+        page: 64
+    names: ["Fjorgyn", "Othin", "Jorth"]
+    note: >-
+      Anderson's vocabulary has Fjorgyn as the mother of Frigg and of Thor (p.
+      278); Neckel's text (p. 161) calls Frigg Fjörgyn's daughter.
+
+  - id: be-p25
+    work: poetic-edda
+    passage: "p. 25–26"
+    volume: poetic-edda
+    pages: [65, 66]
+    topics: [names, siblings]
+    says: >-
+      The Ruler of Gods is Othin. Hropt is another name for Othin, and his
+      battle-hall is Valhall. Tveggi, The Twofold, is another name for Othin;
+      his brothers are Vili and Ve. The runes were both magic signs, mostly
+      carved on wood, and sung or spoken charms.
+    quotes:
+      - text: "The Ruler of Gods: Othin."
+        page: 65
+      - text: "The runes were both magic signs, generally carved on wood, and sung or spoken charms."
+        page: 65
+      - text: "Hropt: another name for Othin. His “battle-hall” is Valhall"
+        page: 65
+      - text: "His brothers are Vili and Ve"
+        page: 66
+    names: ["The Ruler of Gods", "Hropt", "Tveggi", "Othin", "Vili", "Ve", "Valhall"]
+
+  - id: be-p28
+    work: poetic-edda
+    passage: "p. 28"
+    volume: poetic-edda
+    pages: [68]
+    topics: [domains]
+    says: >-
+      The Hovamol, a collection of proverbs and wise counsels, was attributed to
+      Othin. The name means The Words of the High One.
+    quotes:
+      - text: "attributed to Othin"
+        page: 68
+    names: ["Hovamol", "Othin"]
+
+  - id: be-p50
+    work: poetic-edda
+    passage: "p. 50"
+    volume: poetic-edda
+    pages: [90]
+    topics: [myth, names, symbols]
+    story: mead-of-poetry
+    says: >-
+      The giant Suttung had the magic mead, a draught of which gave the gift of
+      poetry. Othin changed himself into a snake, bored through a mountain into
+      Suttung's home, made love to the giant's daughter Gunnloth, and with her
+      help drank all the mead. Then he flew away as an eagle. With Suttung he
+      took the name Bolverk, the Evil-Doer. The gimlet with which he bored is
+      Rati, the Traveller.
+    quotes:
+      - text: "a draught of which conferred the gift of poetry"
+        page: 90
+      - text: "changed himself into a snake, bored his way through a mountain into Suttung’s home"
+        page: 90
+      - text: "he assumed the name of Bolverk"
+        page: 90
+      - text: "the gimlet with which Othin bored through the mountain"
+        page: 90
+    names: ["Suttung", "Othin", "Gunnloth", "Bolverk", "Rati"]
+
+  - id: be-p51
+    work: poetic-edda
+    passage: "p. 51"
+    volume: poetic-edda
+    pages: [91]
+    topics: [myth, domains, names]
+    story: mead-of-poetry
+    says: >-
+      Othin did not mean to give the mead to men. As he flew over the earth with
+      Suttung behind him he spilled some of it, and in this way mankind also won
+      the gift of poetry. Othrörir is here the name of the mead; in another
+      stanza it is the vessel. Hor, the High One, is Othin.
+    quotes:
+      - text: "Othin had no intention of bestowing any of the precious mead upon men"
+        page: 91
+      - text: "he spilled some of it out of his mouth, and in this way mankind also won the gift of poetry"
+        page: 91
+    names: ["Othin", "Suttung", "Othrörir", "Hor"]
+
+  - id: be-p52
+    work: poetic-edda
+    passage: "p. 52"
+    volume: poetic-edda
+    pages: [92]
+    topics: [myth]
+    story: mead-of-poetry
+    says: >-
+      Othin swore to Suttung that there was no Bolverk among the gods. He knew
+      that he had broken the most sacred of oaths, the one sworn on his ring.
+    quotes:
+      - text: "conscious of having violated the most sacred of oaths, that sworn on his ring"
+        page: 92
+    names: ["Othin", "Suttung", "Bolverk"]
+    note: >-
+      That the oath was this one is Bellows's reading of the stanza
+      ("possibly").
+
+  - id: be-p60
+    work: poetic-edda
+    passage: "p. 60"
+    volume: poetic-edda
+    pages: [100]
+    topics: [myth, symbols]
+    story: hanging-on-the-tree
+    says: >-
+      The windy tree is the ash Yggdrasil. Its name means the Horse of Othin,
+      from this story: to win the magic runes Othin hanged himself on it as an
+      offering to himself, and wounded himself with his own spear.
+    quotes:
+      - text: "(literally “the Horse of Othin,” so called because of this story)"
+        page: 100
+      - text: "hanged himself as an offering to himself, and wounded himself with his own spear"
+        page: 100
+    names: ["Yggdrasil", "Othin"]
+
+  - id: be-p61
+    work: poetic-edda
+    passage: "p. 61"
+    volume: poetic-edda
+    pages: [101]
+    topics: [parents, domains]
+    says: >-
+      Bolthorn was Othin's grandfather and Bestla his mother. The king of
+      singers is Othin.
+    quotes:
+      - text: "Bolthorn was Othin’s grandfather, and Bestla his mother."
+        page: 101
+      - text: "The king of singers: Othin."
+        page: 101
+    names: ["Bolthorn", "Othin", "Bestla"]
+    note: >-
+      The guess that Othin's uncle was Mimir is a theory and is left out.
+
+  - id: be-p63
+    work: poetic-edda
+    passage: "p. 63"
+    volume: poetic-edda
+    pages: [103]
+    topics: [names]
+    says: >-
+      Thund is another name for Othin.
+    quotes:
+      - text: "Thund: another name for Othin"
+        page: 103
+    names: ["Thund", "Othin"]
+
+  - id: be-p66
+    work: poetic-edda
+    passage: "p. 66"
+    volume: poetic-edda
+    pages: [106]
+    topics: [names]
+    says: >-
+      Hroptatyr is Othin.
+    quotes:
+      - text: "Hroptatyr : Othin."
+        page: 106
+    names: ["Hroptatyr", "Othin"]
+
+  - id: be-p69
+    work: poetic-edda
+    passage: "p. 69–70"
+    volume: poetic-edda
+    pages: [109, 110]
+    topics: [names, myth]
+    story: odin-and-vafthrudnir
+    says: >-
+      In the poem of the contest with the giant Vafthruthnir, Heerfather and Ygg
+      (the Terrible) are Othin. He calls himself Gagnrath, the Gain-Counsellor:
+      on his travels he always takes a name other than his own.
+    quotes:
+      - text: "(“Father of the Host”) : Othin"
+        page: 109
+      - text: "Ygg (“the Terrible”) : Othin."
+        page: 110
+      - text: "Othin on his travels always assumes a name other than his own."
+        page: 110
+    names: ["Vafthruthnir", "Heerfather", "Ygg", "Gagnrath", "Othin"]
+
+  - id: be-p84
+    work: poetic-edda
+    passage: "p. 84"
+    volume: poetic-edda
+    pages: [124]
+    topics: [myth]
+    story: odin-and-geirroth
+    says: >-
+      Othin, hidden under the name Grimnir, was by an error tortured by King
+      Geirröth. Bound between two fires he showed his wisdom to the king's
+      little son Agnar, who had been kind to him.
+    quotes:
+      - text: "Othin, concealed under the name of Grimnir, is through an error tortured by King Geirröth."
+        page: 124
+    names: ["Othin", "Grimnir", "Geirröth", "Agnar"]
+
+  - id: be-p86
+    work: poetic-edda
+    passage: "p. 86"
+    volume: poetic-edda
+    pages: [126]
+    topics: [symbols, consorts, names]
+    says: >-
+      Frigg is Othin's wife; the two nearly always disagreed in some such way as
+      in this story. Hlithskjolf, Gate-Shelf, is Othin's watch-tower in heaven,
+      from which he can overlook all the nine worlds. Grimnir means the Hooded
+      One.
+    quotes:
+      - text: "She and Othin nearly always disagreed in some such way as the one outlined in this story"
+        page: 126
+      - text: "Othin’s watch-tower in heaven, whence he can overlook all the nine worlds"
+        page: 126
+      - text: "Grimnir: “the Hooded One.”"
+        page: 126
+    names: ["Frigg", "Othin", "Hlithskjolf", "Grimnir"]
+    note: >-
+      Neckel and Anderson make Hlidskjalf a throne or seat (ne-p130, an-v282).
+
+  - id: be-p88
+    work: poetic-edda
+    passage: "p. 88"
+    volume: poetic-edda
+    pages: [128]
+    topics: [names, symbols]
+    says: >-
+      Veratyr, Lord of Men, is Othin. Valaskjolf, the Shelf of the Slain, is
+      Othin's home, in which is his watch-tower Hlithskjolf.
+    quotes:
+      - text: "Veratyr (“Lord of Men”) : Othin."
+        page: 128
+      - text: "Othin’s home, in which is his watch-tower, Hlithskjolf"
+        page: 128
+    names: ["Veratyr", "Valaskjolf", "Hlithskjolf", "Othin"]
+    note: >-
+      Anderson renders Veratyr "the Lord of Beings" (an-p246).
+
+  - id: be-p89
+    work: poetic-edda
+    passage: "p. 89"
+    volume: poetic-edda
+    pages: [129]
+    topics: [symbols]
+    says: >-
+      Glathsheim, the Place of Joy, is Othin's home, the greatest and most
+      beautiful hall in the world. Valhall, the hall of the slain heroes, is
+      also a favourite home of Othin.
+    quotes:
+      - text: "Othin’s home, the greatest and most beautiful hall in the world"
+        page: 129
+      - text: "a favorite home of Othin"
+        page: 129
+    names: ["Glathsheim", "Valhall", "Othin"]
+
+  - id: be-p91
+    work: poetic-edda
+    passage: "p. 91"
+    volume: poetic-edda
+    pages: [131]
+    topics: [children, myth]
+    story: ragnarok
+    says: >-
+      Vithar avenged his father, Othin, by slaying the wolf Fenrir.
+    quotes:
+      - text: "avenged his father, Othin, by slaying the wolf Fenrir"
+        page: 131
+    names: ["Vithar", "Othin", "Fenrir"]
+
+  - id: be-p92
+    work: poetic-edda
+    passage: "p. 92"
+    volume: poetic-edda
+    pages: [132]
+    topics: [symbols, appearance]
+    says: >-
+      The wolves Freki (The Greedy) and Geri (The Ravenous) sit by Othin's side
+      at the feast. He gives them all the food set before him, since wine is
+      food and drink for him.
+    quotes:
+      - text: "two wolves who sit by Othin’s side at the feast"
+        page: 132
+      - text: "since wine is food and drink alike for him"
+        page: 132
+    names: ["Freki", "Geri", "Othin", "Heerfather"]
+
+  - id: be-p92b
+    work: poetic-edda
+    passage: "p. 92"
+    volume: poetic-edda
+    pages: [132]
+    topics: [symbols, names]
+    says: >-
+      Hugin (Thought) and Munin (Memory) are the two ravens who sit on Othin's
+      shoulders and fly out daily to bring him news of the world.
+    quotes:
+      - text: "the two ravens who sit on Othin’s shoulders, and fly forth daily to bring him news of the world"
+        page: 132
+    names: ["Hugin", "Munin", "Othin"]
+
+  - id: be-p98
+    work: poetic-edda
+    passage: "p. 98"
+    volume: poetic-edda
+    pages: [138]
+    topics: [names]
+    says: >-
+      Ofnir and Svafnir, names of serpents that Othin also gives himself, may
+      mean The Bewilderer and The Sleep-Bringer.
+    quotes:
+      - text: "(“The Bewilderer” and “The Sleep-Bringer”)"
+        page: 138
+    names: ["Ofnir", "Svafnir", "Othin"]
+    note: >-
+      Neckel explains Swäfnir otherwise, as a guess (ne-p70). Anderson counts
+      both among the serpent-names (an-p247).
+
+  - id: be-p101
+    work: poetic-edda
+    passage: "p. 101"
+    volume: poetic-edda
+    pages: [141]
+    topics: [symbols]
+    says: >-
+      Ivaldi was the father of the dwarfs who made the ship Skithblathnir,
+      Othin's spear Gungnir, and the golden hair for Thor's wife Sif.
+    quotes:
+      - text: "but also Othin’s spear Gungnir"
+        page: 141
+    names: ["Ivaldi", "Gungnir", "Othin", "Skithblathnir", "Sif"]
+
+  - id: be-p102
+    work: poetic-edda
+    passage: "p. 102"
+    volume: poetic-edda
+    pages: [142]
+    topics: [symbols, myth]
+    story: sleipnir
+    says: >-
+      Sleipnir is Othin's eight-legged horse. Loki bore it to the stallion
+      Svathilfari, which belonged to the giant who built a fortress for the
+      gods.
+    quotes:
+      - text: "Othin’s eight-legged horse, one of Loki’s numerous progeny, borne by him to the stallion Svathilfari"
+        page: 142
+    names: ["Sleipnir", "Othin", "Loki", "Svathilfari"]
+
+  - id: be-p103
+    work: poetic-edda
+    passage: "p. 103"
+    volume: poetic-edda
+    pages: [143]
+    topics: [names, appearance]
+    says: >-
+      As Othin appeared in disguise in nearly every episode, the number of his
+      names was almost limitless. The meaning of many is guesswork.
+    quotes:
+      - text: "the number of his names was necessarily almost limitless"
+        page: 143
+      - text: "often their significance is sheer guesswork"
+        page: 143
+    names: ["Othin"]
+
+  - id: be-p103b
+    work: poetic-edda
+    passage: "p. 103"
+    volume: poetic-edda
+    pages: [143]
+    topics: [names]
+    says: >-
+      Bellows gives these meanings for the names in stanza 46: Grim, The Hooded;
+      Gangleri, The Wanderer; Herjan, The Ruler; Hjalmberi, The Helmet-Bearer;
+      Thekk, The Much-Loved; Thrithi, The Third; Helblindi, Hel-Blinder; Hor,
+      The High One. Thuth and Uth cannot be explained.
+    quotes:
+      - text: "Gangleri: “The Wanderer.”"
+        page: 143
+      - text: "Herjan: “The Ruler.” Hjalmberi: “The Helmet-Bearer.”"
+        page: 143
+      - text: "names defy guesswork. Helblindi: “Hel-Blinder”"
+        page: 143
+    names: ["Grim", "Gangleri", "Herjan", "Hjalmberi", "Thekk", "Thrithi", "Thuth", "Uth", "Helblindi", "Herblindi", "Hor"]
+    note: >-
+      Two manuscripts have Herblindi, Host-Blinder. For Herjan Bellows himself
+      has "Leader of Hosts" on p. 14 (be-p14).
+
+  - id: be-p103c
+    work: poetic-edda
+    passage: "p. 103"
+    volume: poetic-edda
+    pages: [143]
+    topics: [names, appearance]
+    says: >-
+      Meanings of the names in stanzas 47 and 48: Sath, The Truthful; Svipal,
+      The Changing; Sanngetal, The Truth-Teller; Herteit, Glad of the Host;
+      Hnikar, The Overthrower; Bileyg, The Shifty-Eyed; Baleyg, The
+      Flaming-Eyed; Bolverk, Doer of Ill; Fjolnir, The Many-Shaped; Grimnir, The
+      Hooded; Glapsvith, Swift in Deceit; Fjolsvith, Wide of Wisdom; Sithhott,
+      With Broad Hat; Sithskegg, Long-Bearded.
+    quotes:
+      - text: "“The Overthrower.” Bileyg: “The Shifty-Eyed.” Baleyg: “The Flaming-Eyed.”"
+        page: 143
+      - text: "“Swift in Deceit.” Fjolsvith: “Wide of Wisdom.”"
+        page: 143
+      - text: "“With Broad Hat.” Sithskegg: “Long-Bearded.”"
+        page: 143
+    names: ["Sath", "Svipal", "Sanngetal", "Herteit", "Hnikar", "Bileyg", "Baleyg", "Bolverk", "Fjolnir", "Grimnir", "Glapsvith", "Fjolsvith", "Sithhott", "Sithskegg"]
+    note: >-
+      Anderson differs in some: Hnikar the breaker, Sanngetal the true
+      investigator, Fjolsvid the swift, the wise (an-p247 to an-p247c).
+
+  - id: be-p104
+    work: poetic-edda
+    passage: "p. 104"
+    volume: poetic-edda
+    pages: [144]
+    topics: [names, domains]
+    says: >-
+      Meanings of the names in stanzas 48 and 49: Sigfather, Father of Victory;
+      Hnikuth, Overthrower; Valfather, Father of the Slain; Atrith, The Rider;
+      Farmatyr, Helper of Cargoes, that is, god of sailors; Oski, God of Wishes;
+      Jafnhor, Equally High; Omi, The Shouter; Gondlir, Wand-Bearer; Harbarth,
+      Graybeard. Kjalar may be Ruler of Keels. Thror and Vithur are uncertain.
+    quotes:
+      - text: "“The Rider.” Farmatyr : “Helper of Cargoes” (i. e., god of sailors)"
+        page: 144
+      - text: "Thror and Vithur are also of uncertain meaning. Oski: “God of Wishes.”"
+        page: 144
+      - text: "“The Shouter.” Gondlir: “Wand-Bearer.” Harbarth: “Graybeard”"
+        page: 144
+    names: ["Sigfather", "Hnikuth", "Valfather", "Atrith", "Farmatyr", "Kjalar", "Thror", "Vithur", "Oski", "Biflindi", "Jafnhor", "Omi", "Gondlir", "Harbarth"]
+
+  - id: be-p104b
+    work: poetic-edda
+    passage: "p. 104"
+    volume: poetic-edda
+    pages: [144]
+    topics: [other]
+    says: >-
+      Nothing is known of Asmund, of Othin's appearance as Jalk, of the time he
+      went in a sledge as Kjalar, or of the story of the giant Sokkmimir.
+    quotes:
+      - text: "Nothing is known of Asmund, of Othin’s appearance as Jalk"
+        page: 144
+      - text: "Nothing further is known of the episode here mentioned."
+        page: 144
+    names: ["Asmund", "Othin", "Jalk", "Kjalar", "Sokkmimir", "Mithvitnir"]
+    note: >-
+      Anderson's vocabulary says that Odin slew Sokmimer (an-v287), Laing that
+      he visited him as Ividur (la-p228). Bellows knows of neither.
+
+  - id: be-p105
+    work: poetic-edda
+    passage: "p. 105"
+    volume: poetic-edda
+    pages: [145]
+    topics: [names]
+    says: >-
+      Meanings of the names in stanzas 53 and 54: Ygg, The Terrible; Thund, The
+      Thunderer; Vak, The Wakeful; Skilfing, The Shaker; Vofuth, The Wanderer;
+      Hroptatyr, Crier of the Gods; Gaut, Father.
+    quotes:
+      - text: "Ygg: Othin (“The Terrible”)."
+        page: 145
+      - text: "“The Thunderer.” Vak: “The Wakeful.” Skilfing: “The Shaker.” Vofuth: “The Wanderer.”"
+        page: 145
+      - text: "“Crier of the Gods.” Gaut: “Father.”"
+        page: 145
+    names: ["Ygg", "Othin", "Thund", "Vak", "Skilfing", "Vofuth", "Hroptatyr", "Gaut"]
+    note: >-
+      Anderson renders Gautr "the Creator" (an-p246).
+
+  - id: be-p114
+    work: poetic-edda
+    passage: "p. 114"
+    volume: poetic-edda
+    pages: [154]
+    topics: [symbols, myth]
+    story: death-of-baldr
+    says: >-
+      The dwarfs made the ring Draupnir, Dropper, for Othin. He laid it on
+      Baldr's pyre, and Baldr sent it back to him from hell.
+    quotes:
+      - text: "who laid it on Baldr’s pyre when the latter’s corpse was burned"
+        page: 154
+      - text: "Baldr, however, sent the ring back to Othin from hell."
+        page: 154
+    names: ["Draupnir", "Othin", "Baldr"]
+
+  - id: be-p122
+    work: poetic-edda
+    passage: "p. 122"
+    volume: poetic-edda
+    pages: [162]
+    topics: [names]
+    says: >-
+      Harbarth, Gray-Beard, the ferryman who mocks Thor, is Othin.
+    quotes:
+      - text: "Harbarth (“Gray-Beard”) : Othin."
+        page: 162
+    names: ["Harbarth", "Othin", "Thor"]
+
+  - id: be-p125
+    work: poetic-edda
+    passage: "p. 125"
+    volume: poetic-edda
+    pages: [165]
+    topics: [children]
+    says: >-
+      Meili is a practically unknown son of Othin, named in the Edda only here.
+    quotes:
+      - text: "a practically unknown son of Othin"
+        page: 165
+    names: ["Meili", "Othin"]
+
+  - id: be-p126
+    work: poetic-edda
+    passage: "p. 126"
+    volume: poetic-edda
+    pages: [166]
+    topics: [myth, symbols]
+    story: thor-and-hrungnir
+    says: >-
+      The giant Hrungnir wagered his head that his horse Gullfaxi was swifter
+      than Othin's Sleipnir. He lost the race.
+    quotes:
+      - text: "was swifter than Othin’s Sleipnir"
+        page: 166
+    names: ["Hrungnir", "Gullfaxi", "Othin", "Sleipnir"]
+
+  - id: be-p141
+    work: poetic-edda
+    passage: "p. 141"
+    volume: poetic-edda
+    pages: [181]
+    topics: [children, variant]
+    says: >-
+      Tyr is elsewhere spoken of as a son of Othin, but in the Hymiskvitha he
+      calls the giant Hymir his father.
+    quotes:
+      - text: "who is elsewhere spoken of as a son of Othin, should here call Hymir his father"
+        page: 181
+    names: ["Tyr", "Othin", "Hymir"]
+    note: >-
+      Disagrees with the places that make Tyr a son of Othin. Bellows leaves the
+      question open.
+
+  - id: be-p160
+    work: poetic-edda
+    passage: "p. 160"
+    volume: poetic-edda
+    pages: [200]
+    topics: [domains, siblings, names]
+    says: >-
+      Othin was the god of magic; nothing else is told of his having disguised
+      himself as a witch. Fjorgyn is Othin. Vili and Ve are his brothers, sons
+      with him of Bur and Bestla. Vithrir is another name for Othin.
+    quotes:
+      - text: "the god of magic, but there is no other reference to his ever having disguised himself as a witch"
+        page: 200
+      - text: "Othin’s brothers, who appear merely as, with Othin, the sons of Bur and Bestla"
+        page: 200
+      - text: "Vithrir : another name for Othin."
+        page: 200
+    names: ["Othin", "Fjorgyn", "Vili", "Ve", "Bur", "Bestla", "Vithrir"]
+
+  - id: be-p160b
+    work: poetic-edda
+    passage: "p. 160"
+    volume: poetic-edda
+    pages: [200]
+    topics: [myth, consorts]
+    story: odins-brothers-and-frigg
+    says: >-
+      The Ynglingasaga says that during one of Othin's long absences his two
+      brothers took Frigg as their mistress.
+    quotes:
+      - text: "his two brothers took Frigg as their mistress"
+        page: 200
+    names: ["Othin", "Frigg", "Vili", "Ve"]
+    note: >-
+      Bellows reports the Ynglingasaga (Heimskringla).
+
+  - id: be-p166
+    work: poetic-edda
+    passage: "p. 166–167"
+    volume: poetic-edda
+    pages: [206, 207]
+    topics: [children, names]
+    says: >-
+      Hropt is Othin. Heimdall was a son of Othin, born of nine sisters.
+    quotes:
+      - text: "Hropt: Othin."
+        page: 206
+      - text: "a son of Othin, born of nine sisters"
+        page: 207
+    names: ["Hropt", "Othin", "Heimdall"]
+
+  - id: be-p170
+    work: poetic-edda
+    passage: "p. 170"
+    volume: poetic-edda
+    pages: [210]
+    topics: [children, myth]
+    story: ragnarok
+    says: >-
+      The Son of Earth is Thor, son of Othin and Jorth. The wolf Fenrir slays
+      Othin in the final battle.
+    quotes:
+      - text: "Thor, son of Othin and Jorth (Earth)"
+        page: 210
+      - text: "who slays Othin"
+        page: 210
+    names: ["Thor", "Othin", "Jorth", "Fenrir", "Sigfather"]
+
+  - id: be-p185
+    work: poetic-edda
+    passage: "p. 185"
+    volume: poetic-edda
+    pages: [225]
+    topics: [names]
+    says: >-
+      Sithgrani, Long-Beard, is Othin.
+    quotes:
+      - text: "(“Long-Beard”) : Othin"
+        page: 225
+    names: ["Sithgrani", "Othin"]
+    note: >-
+      Stored with a wrong letter in the name.
+
+  - id: be-p196
+    work: poetic-edda
+    passage: "p. 195–197"
+    volume: poetic-edda
+    pages: [235, 236, 237]
+    topics: [domains, names, children, myth]
+    story: death-of-baldr
+    says: >-
+      Baldr is the son of Othin and Frigg. Othin is called Father of magic, for
+      he appears constantly as the god of magic. He hides who he is and calls
+      himself Vegtam (The Wanderer), son of Valtam (The Fighter).
+    quotes:
+      - text: "best and noblest of the gods, the son of Othin"
+        page: 235
+      - text: "Othin appears constantly as the god of magic"
+        page: 236
+      - text: "calling himself the son of Valtam"
+        page: 237
+    names: ["Baldr", "Othin", "Frigg", "Vegtam", "Valtam"]
+
+  - id: be-p198
+    work: poetic-edda
+    passage: "p. 198"
+    volume: poetic-edda
+    pages: [238]
+    topics: [consorts, children]
+    says: >-
+      Rind is mentioned by Snorri as one of the goddesses. Vali, her son, was
+      begotten to avenge Baldr's death.
+    quotes:
+      - text: "mentioned by Snorri as one of the goddesses"
+        page: 238
+      - text: "begotten by Othin for the express purpose of avenging Baldr’s death"
+        page: 238
+    names: ["Rind", "Vali", "Baldr"]
+    note: >-
+      On p. 236 Bellows calls Rind a giantess (be-p236).
+
+  - id: be-p203
+    work: poetic-edda
+    passage: "p. 202–203"
+    volume: poetic-edda
+    pages: [242, 243]
+    topics: [variant, other]
+    says: >-
+      The prose heading of the Rigsthula calls the wandering god Rig Heimdall.
+      Bellows thinks he was more likely Othin.
+    quotes:
+      - text: "the poet had Othin, and not Heimdall, in mind"
+        page: 242
+      - text: "that Rig is Othin, and not Heimdall"
+        page: 243
+    names: ["Rig", "Heimdall", "Othin"]
+    note: >-
+      Disagrees with the heading in the manuscript, which names Heimdall. An
+      editor's opinion, not a source for a story of Othin; see also p. 213.
+
+  - id: be-p218
+    work: poetic-edda
+    passage: "p. 218–219"
+    volume: poetic-edda
+    pages: [258, 259]
+    topics: [names, children, myth]
+    story: sword-in-the-tree
+    says: >-
+      Heerfather is Othin. Hermoth is mentioned in the Prose Edda as a son of
+      Othin. By the Volsungasaga Sigmund was Othin's great-great-grandson. The
+      stranger who thrust the sword into the tree for Sigmund was Othin.
+    quotes:
+      - text: "mentioned in the Prose Edda as a son of Othin"
+        page: 258
+      - text: "Othin’s great-great-grandson"
+        page: 258
+      - text: "a mysterious stranger (Othin, of course)"
+        page: 259
+    names: ["Heerfather", "Hermoth", "Othin", "Sigmund"]
+    note: >-
+      Bellows retells the Volsungasaga, which is not in the library.
+
+  - id: be-p221
+    work: poetic-edda
+    passage: "p. 221"
+    volume: poetic-edda
+    pages: [261]
+    topics: [children]
+    says: >-
+      Skjold was a mythical king, Othin's son and the ancestor of the Danish
+      kings.
+    quotes:
+      - text: "who was Othin’s son and the ancestor of the Danish kings"
+        page: 261
+    names: ["Skjold", "Othin"]
+
+  - id: be-p228
+    work: poetic-edda
+    passage: "p. 228"
+    volume: poetic-edda
+    pages: [268]
+    topics: [names, parents]
+    says: >-
+      Bur's heir is Othin.
+    quotes:
+      - text: "Bur’s heir: Othin"
+        page: 268
+    names: ["Bur", "Othin"]
+
+  - id: be-p236
+    work: poetic-edda
+    passage: "p. 236"
+    volume: poetic-edda
+    pages: [276]
+    topics: [consorts, children, myth]
+    story: odin-and-rinda
+    says: >-
+      Rind was the giantess who became the mother of Vali, Othin's son, who
+      avenged Baldr when one night old. Rani is presumably Othin; a skaldic poem
+      says that he won Rind by magic.
+    quotes:
+      - text: "who became the mother of Vali, Othin’s son, the one-night-old avenger of Baldr"
+        page: 276
+      - text: "who, according to a skaldic poem, won Rind by magic"
+        page: 276
+    names: ["Rind", "Rani", "Vali", "Othin", "Baldr"]
+    note: >-
+      That Rani is Othin is Bellows's opinion ("presumably").
+
+  - id: be-p274
+    work: poetic-edda
+    passage: "p. 274"
+    volume: poetic-edda
+    pages: [316]
+    topics: [symbols]
+    says: >-
+      Glasir is the wood with golden leaves before Othin's hall. Snorri calls it
+      the fairest wood among gods and men.
+    quotes:
+      - text: "Glasir stands with golden leaves before Othin’s hall,"
+        page: 316
+    names: ["Glasir", "Othin"]
+
+  - id: be-p295
+    work: poetic-edda
+    passage: "p. 295"
+    volume: poetic-edda
+    pages: [337]
+    topics: [names, symbols]
+    says: >-
+      Vithrir is Othin; his hounds are the wolves Freki and Geri.
+    quotes:
+      - text: "Vithrir is Othin, and his hounds are the wolves Freki and Geri."
+        page: 337
+    names: ["Vithrir", "Othin", "Freki", "Geri"]
+
+  - id: be-p302
+    work: poetic-edda
+    passage: "p. 302"
+    volume: poetic-edda
+    pages: [344]
+    topics: [names]
+    says: >-
+      Allfather is Othin.
+    quotes:
+      - text: "Allfather : Othin."
+        page: 344
+    names: ["Allfather", "Othin"]
+
+  - id: be-p323
+    work: poetic-edda
+    passage: "p. 323"
+    volume: poetic-edda
+    pages: [365]
+    topics: [symbols]
+    says: >-
+      Othin's spear was the weapon that made victory certain.
+    quotes:
+      - text: "Othin’s spear, the weapon which made victory certain"
+        page: 365
+    names: ["Othin"]
+
+  - id: be-p335
+    work: poetic-edda
+    passage: "p. 335"
+    volume: poetic-edda
+    pages: [377]
+    topics: [myth]
+    story: death-of-sinfjotli
+    says: >-
+      The man who carries the dead Sinfjotli away in his boat is presumably
+      Othin.
+    quotes:
+      - text: "is presumably Othin"
+        page: 377
+    names: ["Sinfjotli", "Othin"]
+    note: >-
+      The Edda text does not name the man; Bellows's opinion.
+
+  - id: be-p342
+    work: poetic-edda
+    passage: "p. 342"
+    volume: poetic-edda
+    pages: [384]
+    topics: [symbols]
+    says: >-
+      In the Volsungasaga Othin gave Sigurth the horse Grani, whose father was
+      Sleipnir.
+    quotes:
+      - text: "father was Sleipnir, Othin’s eight-legged horse, and Othin himself gave him to Sigurth"
+        page: 384
+    names: ["Grani", "Sleipnir", "Othin", "Sigurth"]
+    note: >-
+      Bellows reports the Volsungasaga, which is not in the library, and adds
+      that the prose before the Reginsmol tells a different story.
+
+  - id: be-p357
+    work: poetic-edda
+    passage: "p. 357"
+    volume: poetic-edda
+    pages: [399]
+    topics: [names, myth]
+    story: hnikar-and-sigurd
+    says: >-
+      Hnikar, who talks with Regin when he and Sigurth are close to shipwreck,
+      is really Othin. As Hnikar he advises on lucky omens and good conduct in
+      battle.
+    quotes:
+      - text: "who is really Othin"
+        page: 399
+      - text: "gives some general advice as to lucky omens and good conduct in battle"
+        page: 399
+    names: ["Hnikar", "Othin", "Sigurth"]
+
+  - id: be-p366
+    work: poetic-edda
+    passage: "p. 366"
+    volume: poetic-edda
+    pages: [408]
+    topics: [names, myth]
+    story: hnikar-and-sigurd
+    says: >-
+      The unnamed man in the prose between the stanzas is Othin. Hnikar and
+      Fjolnir are names Othin gives himself in Grimnismol. Feng, The Seizer,
+      does not appear elsewhere.
+    quotes:
+      - text: "A man: Othin."
+        page: 408
+      - text: "Othin gives himself both these names in Grimnismol"
+        page: 408
+    names: ["Hnikar", "Fjolnir", "Feng", "Othin", "Sigurth"]
+
+  - id: be-p368
+    work: poetic-edda
+    passage: "p. 368"
+    volume: poetic-edda
+    pages: [410]
+    topics: [domains]
+    says: >-
+      The wedge formation in battle was said to have been invented by Othin
+      himself, who taught it only to the most favoured warriors.
+    quotes:
+      - text: "invented by Othin himself, and taught by him only to the most favored warriors"
+        page: 410
+    names: ["Othin"]
+
+  - id: be-p372
+    work: poetic-edda
+    passage: "p. 372"
+    volume: poetic-edda
+    pages: [414]
+    topics: [myth]
+    story: sigurd-and-fafnir
+    says: >-
+      In the Volsungasaga an old man advised Sigurth to dig more trenches before
+      he fought Fafnir. Bellows says that he was Othin.
+    quotes:
+      - text: "(Othin, of course) appeared and advised him to dig other trenches"
+        page: 414
+    names: ["Othin", "Sigurth", "Fafnir"]
+    note: >-
+      Bellows reports the Volsungasaga, which is not in the library.
+
+  - id: be-p393
+    work: poetic-edda
+    passage: "p. 393"
+    volume: poetic-edda
+    pages: [435]
+    topics: [names, domains]
+    says: >-
+      Hropt is Othin. From the head of Mim Othin derived his wisdom in magic.
+    quotes:
+      - text: "Hropt: Othin"
+        page: 435
+      - text: "from which Othin derived his wisdom in magic"
+        page: 435
+    names: ["Hropt", "Mim", "Othin"]
+
+  - id: be-p395
+    work: poetic-edda
+    passage: "p. 395"
+    volume: poetic-edda
+    pages: [437]
+    topics: [symbols]
+    says: >-
+      Gungnir is Othin's spear, made by the dwarfs. He sometimes lent it to
+      heroes to whom he granted victory.
+    quotes:
+      - text: "made by the dwarfs, which he occasionally lent to heroes to whom he granted victory"
+        page: 437
+    names: ["Gungnir", "Othin"]
+
+  - id: be-p416
+    work: poetic-edda
+    passage: "p. 416"
+    volume: poetic-edda
+    pages: [458]
+    topics: [names]
+    says: >-
+      Herjan is Othin; his maids are the Valkyries.
+    quotes:
+      - text: "Herjan: Othin; his maids are the Valkyries"
+        page: 458
+    names: ["Herjan", "Othin", "Valkyries"]
+
+  - id: be-p494
+    work: poetic-edda
+    passage: "p. 494"
+    volume: poetic-edda
+    pages: [536]
+    topics: [names]
+    says: >-
+      Sigtyr, Victory-God, is Othin.
+    quotes:
+      - text: "(“Victory-God”): Othin"
+        page: 536
+    names: ["Sigtyr", "Othin"]
+
+  - id: be-p553
+    work: poetic-edda
+    passage: "p. 553"
+    volume: poetic-edda
+    pages: [595]
+    topics: [myth, appearance]
+    story: odin-and-jarmerik
+    says: >-
+      In the Volsungasaga Othin enters the hall as an old man with one eye and
+      advises that Hamther and Sorli, whom iron will not wound, be killed with
+      stones.
+    quotes:
+      - text: "as an old man with one eye"
+        page: 595
+    names: ["Othin", "Hamther", "Sorli", "Jormunrek"]
+    note: >-
+      Bellows reports the Volsungasaga, which is not in the library. Compare
+      Saxo, story odin-and-jarmerik.
+
+  - id: an-p225
+    work: prose-edda
+    passage: "p. 225"
+    volume: prose-edda
+    pages: [233]
+    topics: [symbols]
+    says: >-
+      Godheim is the home of Odin and the other gods.
+    quotes:
+      - text: "the home of Odin and the other gods"
+        page: 233
+    names: ["Godheim", "Odin"]
+    note: >-
+      Footnote of Anderson to the extract from the Heimskringla.
+
+  - id: an-p232
+    work: prose-edda
+    passage: "p. 232"
+    volume: prose-edda
+    pages: [240]
+    topics: [names]
+    says: >-
+      Sigtun is named from Sige, which means victory and is one of Odin's names;
+      tun means an enclosure.
+    quotes:
+      - text: "is one of Odin's names"
+        page: 240
+    names: ["Sigtun", "Sige", "Odin"]
+
+  - id: an-p234
+    work: prose-edda
+    passage: "p. 234"
+    volume: prose-edda
+    pages: [242]
+    topics: [symbols, variant]
+    says: >-
+      In the mythology the ship Skidbladner belongs to Frey. The dwarfs made it
+      for him.
+    quotes:
+      - text: "In the mythology this ship belongs to Frey"
+        page: 242
+    names: ["Skidbladner", "Frey"]
+    note: >-
+      Disagrees with the Heimskringla text, which gives the ship to Odin. On p.
+      263 Anderson calls that correct too (an-p263).
+
+  - id: an-p243
+    work: prose-edda
+    passage: "p. 243"
+    volume: prose-edda
+    pages: [251]
+    topics: [names]
+    says: >-
+      Har means the High One, Jafnhar the Equally High One, and Thride the Third
+      One. Har is Odin.
+    quotes:
+      - text: "Har means the High One, Jafnhar the Equally High One, and Thride the Third One."
+        page: 251
+    names: ["Har", "Jafnhar", "Thride", "Odin"]
+
+  - id: an-p244
+    work: prose-edda
+    passage: "p. 244"
+    volume: prose-edda
+    pages: [252]
+    topics: [names]
+    says: >-
+      The chapter gives twelve names of Odin. In the Eddas and the skaldic lays
+      he has nearly two hundred. The most common is Odin; in Anglo-Saxon and Old
+      High German it is Wodan.
+    quotes:
+      - text: "he has in all nearly two hundred names"
+        page: 252
+      - text: "in Anglo-Saxon and in Old High German Wodan"
+        page: 252
+    names: ["Odin", "Wodan"]
+
+  - id: an-p244b
+    work: prose-edda
+    passage: "p. 244"
+    volume: prose-edda
+    pages: [252]
+    topics: [worship]
+    says: >-
+      Paulus Diakonus wrote that Wodan, or Gwodan, was worshipped by all
+      branches of the Teutons.
+    quotes:
+      - text: "was worshiped by all branches of the Teutons"
+        page: 252
+    names: ["Wodan", "Gwodan"]
+    note: >-
+      Anderson's comparisons with names of far-off peoples are theories and are
+      left out.
+
+  - id: an-p246
+    work: prose-edda
+    passage: "p. 246"
+    volume: prose-edda
+    pages: [254]
+    topics: [names]
+    says: >-
+      Alfather is probably contracted from a word for the Father of the Ages and
+      the Creations. Veratyr is the Lord of Beings, Rogner the Ruler, Got
+      (Gautr) the Creator, Mjotud the Creator. These names speak of Odin as
+      creator, arranger and ruler of gods and men.
+    quotes:
+      - text: "the Father of the Ages and the Creations"
+        page: 254
+      - text: "the Lord of Beings"
+        page: 254
+      - text: "have reference to Odin's divinity as creator, arranger and ruler of gods and men"
+        page: 254
+    names: ["Alfather", "Veratyr", "Rogner", "Got", "Gautr", "Mjotud", "Odin"]
+    note: >-
+      Bellows has "Lord of Men" for Veratyr (be-p88) and "Father" for Gaut
+      (be-p105). Stored as 'Yeratyr' and 'liogner'.
+
+  - id: an-p247
+    work: prose-edda
+    passage: "p. 246–247"
+    volume: prose-edda
+    pages: [254, 255]
+    topics: [names, appearance]
+    says: >-
+      Svid and Fjolsvid mean the swift, the wise. Ganglere, Gangrad and Vegtam
+      mean the wanderer; Vidrer the weather-ruler. With serpent-names like Ofner
+      and Svafner they speak of Odin's knowledge, his journeys and the shapes he
+      takes.
+    quotes:
+      - text: "the swift, the wise"
+        page: 255
+      - text: "the wanderer, the waywont"
+        page: 255
+      - text: "refer to Odin's knowledge, his journeys, the various shapes he assumes"
+        page: 255
+    names: ["Svid", "Fjolsvid", "Ganglere", "Gangrad", "Vegtam", "Vidrer", "Ofner", "Svafner", "Odin"]
+    note: >-
+      Vegtam is stored as 'Yegtam'.
+
+  - id: an-p247b
+    work: prose-edda
+    passage: "p. 247"
+    volume: prose-edda
+    pages: [255]
+    topics: [names, appearance]
+    says: >-
+      Sidhot is the slouchy hat, Sidskeg the long-beard, Baleyg the burning-eye,
+      Grimner the masked, Jalk the youth. These names tell the forms in which
+      Odin was thought to appear.
+    quotes:
+      - text: "the slouchy hat ; Sidskeg = the long-beard"
+        page: 255
+      - text: "the burning-eye ; Grimner = the masked"
+        page: 255
+      - text: "slouchy hat, his long beard, or his age"
+        page: 255
+    names: ["Sidhot", "Sidskeg", "Baleyg", "Grimner", "Jalk"]
+
+  - id: an-p247c
+    work: prose-edda
+    passage: "p. 247"
+    volume: prose-edda
+    pages: [255]
+    topics: [names, domains]
+    says: >-
+      Sanngetal is the true investigator and Farmatyr the cargo-god: names of
+      Odin as discoverer of runes and protector of trade. Herfather is father of
+      hosts, Herjan the devastator, Sigfather the father of victory, Sigtyr god
+      of victory, Skilfing producing trembling, Hnikar the breaker: names of the
+      god of war and victory. Oske is wish, because he gratifies our desires.
+    quotes:
+      - text: "discoverer of runes, protector of trade and commerce"
+        page: 255
+      - text: "represent Odin as the god of war and victory"
+        page: 255
+      - text: "because he gratifies our desires"
+        page: 255
+    names: ["Sanngetal", "Farmatyr", "Herfather", "Herjan", "Sigfather", "Sigtyr", "Skilfing", "Hnikar", "Oske", "Odin"]
+    note: >-
+      Differs from Bellows for Herjan (be-p14, be-p103b), Sanngetal and Hnikar
+      (be-p103c).
+
+  - id: an-p250
+    work: prose-edda
+    passage: "p. 250"
+    volume: prose-edda
+    pages: [258]
+    topics: [parents]
+    says: >-
+      The names Bure and Bor mean the bearing and the born, that is, father and
+      son.
+    quotes:
+      - text: "mean the bearing and the born ; that is, father and son"
+        page: 258
+    names: ["Bure", "Bor"]
+    note: >-
+      The note goes on with guesses about Bestla and Bolthorn; left out.
+
+  - id: an-p259
+    work: prose-edda
+    passage: "p. 259"
+    volume: prose-edda
+    pages: [267]
+    topics: [symbols]
+    says: >-
+      Valaskjalf is Odin's hall, and Sleipner is Odin's horse.
+    quotes:
+      - text: "Odin's hall"
+        page: 267
+      - text: "Sleipner (Odin's)"
+        page: 267
+    names: ["Valaskjalf", "Sleipner", "Odin"]
+
+  - id: an-p261
+    work: prose-edda
+    passage: "p. 261–262"
+    volume: prose-edda
+    pages: [269, 270]
+    topics: [myth, consorts]
+    story: freyjas-necklace
+    says: >-
+      Freyja was a mistress of Odin. She got a golden necklace from four dwarfs,
+      on terms that broke her faith to him. Loke told Odin, who ordered him to
+      bring the ornament. Loke slipped into her bower as a fly, stung her as a
+      flea so that she turned over, took the necklace and gave it to Odin.
+      Freyja went to Odin's hall, upbraided him, and in the end got it back.
+    quotes:
+      - text: "Freyja, it is told, was a mistress of Odin."
+        page: 269
+      - text: "Odin commanded him to get possession of the ornament."
+        page: 269
+      - text: "insisted on its restoration, which she finally obtained"
+        page: 270
+    names: ["Freyja", "Odin", "Loke", "Alfrig", "Dvalin", "Berling", "Grer", "Brising"]
+    note: >-
+      Anderson quotes Thorpe's retelling "in the saga of Olaf Tryggvason".
+      Second hand; the saga itself is not cited here.
+
+  - id: an-p263
+    work: prose-edda
+    passage: "p. 263"
+    volume: prose-edda
+    pages: [271]
+    topics: [symbols, variant]
+    says: >-
+      In the Heimskringla Skidbladner is called Odin's ship. Anderson finds this
+      correct: all that belonged to the gods was his also.
+    quotes:
+      - text: "In Heimskringla Skidbladner is called Odin's ship. This is correct."
+        page: 271
+    names: ["Skidbladner", "Odin"]
+    note: >-
+      Disagrees with the Eddas, where the ship is Frey's (an-p234). The
+      reconciliation is Anderson's.
+
+  - id: an-v276
+    work: prose-edda
+    passage: "p. 276–277"
+    volume: prose-edda
+    pages: [284, 285]
+    topics: [children, parents, variant]
+    says: >-
+      Balder is the son of Odin and Frigg, slain by Hoder. Bestla is the wife of
+      Bure and mother of Odin. Bolthorn is a giant, father of Bestla. Brage is a
+      son of Odin, the best of skalds. Bure is Odin's grandfather.
+    quotes:
+      - text: "Wife of Bure and mother of Odin"
+        page: 284
+      - text: "a son of Odin; the best of skalds"
+        page: 284
+      - text: "Grandfather of Odin"
+        page: 285
+    names: ["Balder", "Odin", "Frigg", "Bestla", "Bure", "Bolthorn", "Brage"]
+    note: >-
+      The vocabulary contradicts itself: Bestla is here the wife of Bure, but
+      Bure is Odin's grandfather, and Odin is the son of Bor and Bestla
+      (an-v285).
+
+  - id: an-v278
+    work: prose-edda
+    passage: "p. 277–279"
+    volume: prose-edda
+    pages: [285, 286, 287]
+    topics: [symbols, consorts]
+    says: >-
+      Draupner is Odin's ring. Freke and Gere are his wolves. Frigg is Odin's
+      wife and mother of the gods. Gladsheim is Odin's dwelling.
+    quotes:
+      - text: "Odin's ring"
+        page: 285
+      - text: "Wife of Odin and mother of the gods"
+        page: 286
+      - text: "Odin's dwelling"
+        page: 287
+    names: ["Draupner", "Freke", "Gere", "Frigg", "Gladsheim", "Odin"]
+
+  - id: an-v280
+    work: prose-edda
+    passage: "p. 280"
+    volume: prose-edda
+    pages: [288]
+    topics: [symbols, names]
+    says: >-
+      Gungner is Odin's spear. Gwodan is an old name for Odin.
+    quotes:
+      - text: "Odin's spear"
+        page: 288
+      - text: "An old name for Odin"
+        page: 288
+    names: ["Gungner", "Gwodan", "Odin"]
+
+  - id: an-v282
+    work: prose-edda
+    passage: "p. 282"
+    volume: prose-edda
+    pages: [290]
+    topics: [symbols]
+    says: >-
+      Hlidskjalf is the seat of Odin, from which he looked out over all the
+      world. Hugin is one of his ravens.
+    quotes:
+      - text: "The seat of Odin, whence he looked out over all the world"
+        page: 290
+      - text: "One of Odin's ravens"
+        page: 290
+    names: ["Hlidskjalf", "Hugin", "Odin"]
+    note: >-
+      Bellows calls it a watch-tower (be-p86).
+
+  - id: an-v283
+    work: prose-edda
+    passage: "p. 283–284"
+    volume: prose-edda
+    pages: [291, 292]
+    topics: [consorts, children]
+    says: >-
+      Jord is the wife of Odin and mother of Thor. Meile is a son of Odin.
+    quotes:
+      - text: "Wife of Odin, mother of Thor"
+        page: 291
+      - text: "a son of Odin"
+        page: 292
+    names: ["Jord", "Odin", "Thor", "Meile"]
+
+  - id: an-v285
+    work: prose-edda
+    passage: "p. 285"
+    volume: prose-edda
+    pages: [293]
+    topics: [parents]
+    says: >-
+      Odin is the son of Bor and Bestla, and the chief of the Teutonic gods.
+    quotes:
+      - text: "Son of Bor and Bestla; the chief of Teutonic gods."
+        page: 293
+    names: ["Odin", "Bor", "Bestla"]
+
+  - id: an-v286
+    work: prose-edda
+    passage: "p. 286"
+    volume: prose-edda
+    pages: [294]
+    topics: [symbols, names]
+    says: >-
+      Rate is an auger that Odin used to get the poetic mead. Rafnagud and
+      Reidartyr are names of Odin. Rind is the mother of Vale.
+    quotes:
+      - text: "used by Odin in obtaining the poetic mead"
+        page: 294
+    names: ["Rate", "Rafnagud", "Reidartyr", "Rind", "Vale", "Odin"]
+    note: >-
+      Neckel explains the name he renders Wagen-Tyr as Thor (p. 124, note).
+
+  - id: an-v287
+    work: prose-edda
+    passage: "p. 287"
+    volume: prose-edda
+    pages: [295]
+    topics: [symbols, other]
+    says: >-
+      Sleipner is Odin's eight-footed steed. Sokmimer is a giant slain by Odin.
+    quotes:
+      - text: "Odin's eight-footed steed"
+        page: 295
+      - text: "A giant slain by Odin"
+        page: 295
+    names: ["Sleipner", "Sokmimer", "Odin"]
+    note: >-
+      In Bellows's Grimnismol (stanza 50) Othin only says that he deceived
+      Sokkmimir.
+
+  - id: an-v288
+    work: prose-edda
+    passage: "p. 288"
+    volume: prose-edda
+    pages: [296]
+    topics: [children, consorts]
+    says: >-
+      Thor is the son of Odin and Fjorgyn.
+    quotes:
+      - text: "Son of Odin and Fjorgyn"
+        page: 296
+    names: ["Thor", "Odin", "Fjorgyn"]
+
+  - id: an-v289
+    work: prose-edda
+    passage: "p. 289–290"
+    volume: prose-edda
+    pages: [297, 298]
+    topics: [symbols, children, siblings, names]
+    says: >-
+      Valaskjalf is one of Odin's dwellings. Valhal is the hall to which he
+      invites those slain in battle. Vidar is the son of Odin and the giantess
+      Grid. Vile is the brother of Odin and Ve. Wodan is a name of Odin.
+    quotes:
+      - text: "The hall to which Odin invites those slain in battle"
+        page: 297
+      - text: "Son of Odin and the giantess Grid"
+        page: 297
+      - text: "Brother of Odin and Ve"
+        page: 297
+      - text: "A name of Odin"
+        page: 298
+    names: ["Valaskjalf", "Valhal", "Vidar", "Grid", "Vile", "Ve", "Wodan", "Yg", "Odin"]
+
+  - id: ne-p21
+    work: juengere-edda
+    passage: "p. 21"
+    volume: juengere-edda
+    pages: [28]
+    topics: [worship, myth]
+    story: odins-journey-from-asia
+    says: >-
+      Neckel says in the introduction: of old people told of journeys of the
+      Asen on earth, above all of Odin's. So the learned story arose that under
+      Odin's lead they came out of Asia and built temples in Germania.
+    quotes:
+      - text: "unter Ddins Anführung aus Afien gefommen"
+        page: 28
+    names: ["Asen", "Odin"]
+    note: >-
+      The Asian journey is a learned fable, in Neckel's opinion.
+
+  - id: ne-p26
+    work: juengere-edda
+    passage: "p. 26"
+    volume: juengere-edda
+    pages: [33]
+    topics: [domains]
+    says: >-
+      The Einherier were Odin's following and were to fight with him against the
+      monsters that destroy the world. Odin is the friend of poets, and himself
+      a master of verse and of magic.
+    quotes:
+      - text: "Waren fie doch Odins Befolge"
+        page: 33
+      - text: "felbft ein Meifter der Ders: wie der"
+        page: 33
+    names: ["Einherier", "Odin"]
+    note: >-
+      Introduction by Neckel.
+
+  - id: ne-p50
+    work: juengere-edda
+    passage: "p. 50"
+    volume: juengere-edda
+    pages: [57]
+    topics: [names, symbols]
+    says: >-
+      Swafnir is Odin. That shields are called the shingles of his hall shows
+      that Walhall was thought to have a roof of shields.
+    quotes:
+      - text: "von Swafnirs (Odins) Saal"
+        page: 57
+    names: ["Swafnir", "Odin", "Walhall"]
+
+  - id: ne-p67
+    work: juengere-edda
+    passage: "p. 67"
+    volume: juengere-edda
+    pages: [74]
+    topics: [names, symbols]
+    says: >-
+      In the Grimnismal Odin, the divine builder and owner of the hall, is
+      called simply the Ase; elsewhere he is the almighty Ase.
+    quotes:
+      - text: "ſchlechtweg „der Aſe“ genannt"
+        page: 74
+    names: ["Odin"]
+    note: >-
+      The note adds that Tacitus (Germania 39) has Wodan without his name as the
+      god who rules all; that is Neckel's reading.
+
+  - id: ne-p69
+    work: juengere-edda
+    passage: "p. 69"
+    volume: juengere-edda
+    pages: [76]
+    topics: [domains, children]
+    says: >-
+      The fallen are called Odin's adopted sons because they are received among
+      the gods, who are his children by birth.
+    quotes:
+      - text: "genommen, die ja Odins leibliche Rinder find"
+        page: 76
+    names: ["Odin", "Einherier"]
+
+  - id: ne-p70
+    work: juengere-edda
+    passage: "p. 70"
+    volume: juengere-edda
+    pages: [77]
+    topics: [names]
+    says: >-
+      Snorri means that some of Odin's names come from foreign lands. Neckel
+      holds this true of the name Wodan itself and, as people suppose, of
+      Swäfnir, which he renders god of the Swabians.
+    quotes:
+      - text: "Swäfnir („Schwabengott“)"
+        page: 77
+    names: ["Odin", "Wodan", "Swäfnir"]
+    note: >-
+      Neckel marks the second as a supposition. Bellows renders Svafnir The
+      Sleep-Bringer (be-p98).
+
+  - id: ne-p122
+    work: juengere-edda
+    passage: "p. 122"
+    volume: juengere-edda
+    pages: [129]
+    topics: [names]
+    says: >-
+      Bölwerk, the name Odin takes with the giant Baugi, means evil deed.
+    quotes:
+      - text: "Srüber gebrauchte man ftatt deffen ein Horn. * „BsferTat\"."
+        page: 129
+    names: ["Bölwerk", "Odin", "Baugi"]
+    note: >-
+      The page image has „Böse-Tat“; the stored text is damaged.
+
+  - id: ne-p124
+    work: juengere-edda
+    passage: "p. 124"
+    volume: juengere-edda
+    pages: [131]
+    topics: [symbols, names]
+    says: >-
+      Allvater's sea of malt in a stanza of Arnor is Odin's: the poets' mead,
+      the song.
+    quotes:
+      - text: "Odins. Defien Malzmeer: der Dichtermet, das Lied."
+        page: 131
+    names: ["Allvater", "Odin", "Arnor"]
+
+  - id: ne-p125
+    work: juengere-edda
+    passage: "p. 125"
+    volume: juengere-edda
+    pages: [132]
+    topics: [names, symbols]
+    says: >-
+      Hangatyr is the god of the hanged, Odin. Odin's hat is a helmet.
+      Hrafnasar, the raven-god, is Odin; his holy cup is the vessel of the
+      poets' mead.
+    quotes:
+      - text: "D. h. des Gottes der Gebenkten: Odins."
+        page: 132
+      - text: "Original: Hrafnäsar, d. h. Odins."
+        page: 132
+      - text: "dem Odinshut (dem Helme)"
+        page: 132
+    names: ["Hangatyr", "Hrafnasar", "Odin"]
+
+  - id: ne-p126
+    work: juengere-edda
+    passage: "p. 126"
+    volume: juengere-edda
+    pages: [133]
+    topics: [names, children]
+    says: >-
+      Sigtyr is a by-name of Odin. Hroptatyr is Odin; the son to whose pyre he
+      rides is Balder.
+    quotes:
+      - text: "Sigtyr, Beiname Odins"
+        page: 133
+      - text: "1 Odin. * Balders."
+        page: 133
+    names: ["Sigtyr", "Hroptatyr", "Odin", "Balder"]
+
+  - id: ne-p127
+    work: juengere-edda
+    passage: "p. 127"
+    volume: juengere-edda
+    pages: [134]
+    topics: [consorts, names]
+    says: >-
+      Jörd is the Earth; Odin had left this first wife. Ygg is Odin, who won
+      Rind by magic. The Diar are the gods.
+    quotes:
+      - text: "Odin hatte diefe erfte Gemahlin verlaflen"
+        page: 134
+      - text: "Er gewann die Rind durch Zauber."
+        page: 134
+    names: ["Jörd", "Odin", "Ygg", "Rind", "Diar"]
+    note: >-
+      The text of the edition says only that the Earth is called Odin's wife;
+      "first" and "left" are the note's reading of a stanza.
+
+  - id: ne-p129
+    work: juengere-edda
+    passage: "p. 129"
+    volume: juengere-edda
+    pages: [136]
+    topics: [names, symbols, children]
+    says: >-
+      Hertyr is the god of the hosts of warriors, Odin. The one who questions
+      ravens is Odin, from Hugin and Munin. His dead son is Balder.
+    quotes:
+      - text: "(woͤrtlich Erforfcher) ift Odin"
+        page: 136
+      - text: "Deffen toter Sohn: Balder."
+        page: 136
+    names: ["Hertyr", "Odin", "Hugin", "Munin", "Balder"]
+
+  - id: ne-p130
+    work: juengere-edda
+    passage: "p. 130"
+    volume: juengere-edda
+    pages: [137]
+    topics: [symbols, names]
+    says: >-
+      Hlidskjalf is Odin's throne, from which he looks over the world; its lord
+      is Odin. Aldafödr, father of mankind, is Odin, and his heir is Thor.
+      Allwalter, lord and guardian of the Ynglings, is Odin. Hropt is Odin, and
+      Gungnir is his spear.
+    quotes:
+      - text: "Der Herr und Befhüter der Pnglinge: Odin."
+        page: 137
+      - text: "Ddins Thron, von dem er die Welt überfchaut."
+        page: 137
+      - text: "(des Vaters der Menſchheit): Odins"
+        page: 137
+    names: ["Hlidskjalf", "Odin", "Aldafödr", "Thor", "Allwalter", "Hropt", "Gungnir"]
+    note: >-
+      Anderson explains Alfather from the same word as Father of the Ages
+      (an-p246).
+
+  - id: ne-p130b
+    work: juengere-edda
+    passage: "p. 130"
+    volume: juengere-edda
+    pages: [137]
+    topics: [names, myth]
+    story: mead-of-poetry
+    says: >-
+      In a stanza of Eywind the traveller who carries something away in flight
+      is Odin. The note points to the robbery of the poets' mead.
+    quotes:
+      - text: "der Wanderer (Bdin)"
+        page: 137
+      - text: "vom Raube des Dichtermetes dur Odin"
+        page: 137
+    names: ["Odin", "Eywind"]
+
+  - id: ne-p131
+    work: juengere-edda
+    passage: "p. 131"
+    volume: juengere-edda
+    pages: [138]
+    topics: [parents, symbols]
+    says: >-
+      The son of Bor and grandson of Buri is Odin. Odin's mead is the poets'
+      mead, poetry.
+    quotes:
+      - text: "Odins Met: Der Staldenmet, die Dichtung"
+        page: 138
+    names: ["Bor", "Buri", "Odin"]
+
+  - id: ne-p133
+    work: juengere-edda
+    passage: "p. 133"
+    volume: juengere-edda
+    pages: [140]
+    topics: [names, myth]
+    story: hanging-on-the-tree
+    says: >-
+      The burden of the gallows is Odin, the god of the hanged, who offered
+      himself by hanging. Rögnir is Odin.
+    quotes:
+      - text: "der ſich felbft durch Aufhängen opferte"
+        page: 140
+      - text: "D. h. Odins. Defien Woge: der Dichtermet"
+        page: 140
+    names: ["Odin", "Rögnir"]
+
+  - id: ne-p134
+    work: juengere-edda
+    passage: "p. 134"
+    volume: juengere-edda
+    pages: [141]
+    topics: [names, symbols]
+    says: >-
+      The friend of Mim, the god of wisdom, is Odin. Thund is Odin; his find is
+      the poets' mead that he robbed. Widur is Odin, and his booty is the same
+      mead.
+    quotes:
+      - text: "(des Weisheitsgottes) Sreund ift Odin"
+        page: 141
+      - text: "Widur = Odin."
+        page: 141
+    names: ["Mim", "Odin", "Thund", "Widur"]
+    note: >-
+      Bellows calls Mimir a water-spirit (be-p12).
+
+  - id: ne-p136
+    work: juengere-edda
+    passage: "p. 136"
+    volume: juengere-edda
+    pages: [143]
+    topics: [names, children]
+    says: >-
+      Widrir is Odin; his heir is his son Thor.
+    quotes:
+      - text: "Widrir = Odin. Alfo des Odinsfohnes: Thors."
+        page: 143
+    names: ["Widrir", "Odin", "Thor"]
+
+  - id: ne-p156
+    work: juengere-edda
+    passage: "p. 156"
+    volume: juengere-edda
+    pages: [163]
+    topics: [names, other]
+    says: >-
+      Gaut's home is Asgard; Gaut is Odin. Loki had made blood-brotherhood with
+      Odin, Thor's father.
+    quotes:
+      - text: "Blutsbrüderfchaft gefchloffen hatte"
+        page: 163
+    names: ["Gaut", "Odin", "Asgard", "Loki", "Thor"]
+
+  - id: ne-p157
+    work: juengere-edda
+    passage: "p. 157"
+    volume: juengere-edda
+    pages: [164]
+    topics: [names, children]
+    says: >-
+      Jolnir is Odin; his son is Thor.
+    quotes:
+      - text: "(Odins) Sohn: Thor."
+        page: 164
+    names: ["Jolnir", "Odin", "Thor"]
+    note: >-
+      Laing derives Yule from this name (la-p83).
+
+  - id: ne-p161
+    work: juengere-edda
+    passage: "p. 161"
+    volume: juengere-edda
+    pages: [168]
+    topics: [domains]
+    says: >-
+      Beside Odin, Freyja has a share in the fallen.
+    quotes:
+      - text: "hat neben Odin Anteil an den Gefallenen"
+        page: 168
+    names: ["Freyja", "Odin"]
+
+  - id: ne-p162
+    work: juengere-edda
+    passage: "p. 162–163"
+    volume: juengere-edda
+    pages: [169, 170]
+    topics: [names, children, myth]
+    story: theft-of-idun
+    says: >-
+      In the poem on Idun and the giant Thjazi the three Asen are Odin, Loki and
+      Hönir. The Hapte are the gods, whose ruler is Odin. Meili was Thor's
+      brother, and his father is Odin.
+    quotes:
+      - text: "Die Aapte find die Bötter, deren Herrſcher Odin ift."
+        page: 169
+      - text: "Den Odin (Meili war Thors Bruder)."
+        page: 170
+    names: ["Odin", "Loki", "Hönir", "Meili", "Thor", "Thjazi"]
+
+  - id: ne-p170
+    work: juengere-edda
+    passage: "p. 170"
+    volume: juengere-edda
+    pages: [177]
+    topics: [names, consorts]
+    says: >-
+      The one with the shining eye is Odin; his bride is Jörd, the Earth.
+    quotes:
+      - text: "des Glanzaͤugigen“: Odins"
+        page: 177
+    names: ["Odin", "Jörd"]
+
+  - id: ne-p172
+    work: juengere-edda
+    passage: "p. 172"
+    volume: juengere-edda
+    pages: [179]
+    topics: [symbols]
+    says: >-
+      Sleipnir is Odin's eight-footed horse; skalds then use the name for any
+      horse.
+    quotes:
+      - text: "Odins achtfüßiges Roß, dann Roß überhaupt"
+        page: 179
+    names: ["Sleipnir", "Odin"]
+
+  - id: ne-p194
+    work: juengere-edda
+    passage: "p. 194"
+    volume: juengere-edda
+    pages: [201]
+    topics: [names, consorts]
+    says: >-
+      Hergaut is Odin; his wife is Jörd, the Earth.
+    quotes:
+      - text: "Gattin Joͤrd, die Erde"
+        page: 201
+    names: ["Hergaut", "Odin", "Jörd"]
+
+  - id: ne-p210
+    work: juengere-edda
+    passage: "p. 209–210"
+    volume: juengere-edda
+    pages: [216, 217]
+    topics: [names, domains]
+    says: >-
+      Har and Hoar are by-names of Odin. Har's storm and Hoar's weather mean
+      battle.
+    quotes:
+      - text: "Sturm = Kampf"
+        page: 216
+      - text: "Beiname Odins. Deſſen Wetter: der Kampf."
+        page: 217
+    names: ["Har", "Hoar", "Odin"]
+
+  - id: ne-p221
+    work: juengere-edda
+    passage: "p. 221"
+    volume: juengere-edda
+    pages: [228]
+    topics: [names, symbols]
+    says: >-
+      Hjarrandi, Widrir and Swölnir are Odin. Swölnir's hall is Walhall.
+    quotes:
+      - text: "(Odins) Hürden"
+        page: 228
+      - text: "(Odins) Sasl= Walhall"
+        page: 228
+    names: ["Hjarrandi", "Widrir", "Swölnir", "Odin", "Walhall"]
+
+  - id: ne-p240
+    work: juengere-edda
+    passage: "p. 240–241"
+    volume: juengere-edda
+    pages: [247, 248]
+    topics: [symbols]
+    says: >-
+      Geri is Odin's wolf, and Freki his other wolf; skalds then use the names
+      for any wolf.
+    quotes:
+      - text: "Ddins Wolf, dann Wolf überhaupt"
+        page: 247
+      - text: "Odins anderer Wolf"
+        page: 248
+    names: ["Geri", "Freki", "Odin"]
+
+  - id: ne-p257
+    work: juengere-edda
+    passage: "p. 257"
+    volume: juengere-edda
+    pages: [266]
+    topics: [names, consorts]
+    says: >-
+      Ygg's storm is battle; Ygg is Odin. Oski is Odin; his wife is Jörd, the
+      Earth.
+    quotes:
+      - text: "Yggs (Odins) Sturm = Kampf"
+        page: 266
+      - text: "(Odins) Srau: Jdrd, die Erde"
+        page: 266
+    names: ["Ygg", "Oski", "Odin", "Jörd"]
+    note: >-
+      Oski is stored as 'Osti'.
+
+  - id: ne-p265
+    work: juengere-edda
+    passage: "p. 265"
+    volume: juengere-edda
+    pages: [274]
+    topics: [other]
+    says: >-
+      The editors note that Snorri here treats Odin as a king of early times and
+      conqueror of Sweden, as he does in the Ynglinga saga.
+    quotes:
+      - text: "Odin als Vorzeitstönig und Eroberer von"
+        page: 274
+    names: ["Odin", "Snorri"]
+
+  - id: la-p83
+    work: heimskringla-1
+    passage: "p. 83"
+    volume: heimskringla-1
+    pages: [107]
+    topics: [festivals, worship, names]
+    says: >-
+      Three great religious feasts seem to have been held by the worshippers of
+      Odin. The one in midwinter honoured Thor; Yule has its name from Yiolner,
+      one of Odin's names. The second honoured Friggia. The third, at the
+      beginning of spring, honoured Odin.
+    quotes:
+      - text: "the name of Yule, derived from Yiolner, one of Odin's names"
+        page: 107
+      - text: "in honour of Odin, in the beginning of spring"
+        page: 107
+    names: ["Thor", "Yiolner", "Odin", "Friggia"]
+    note: >-
+      Laing's account in his dissertation ("appear to have been"). It names no
+      source.
+
+  - id: la-p83b
+    work: heimskringla-1
+    passage: "p. 83"
+    volume: heimskringla-1
+    pages: [107]
+    topics: [worship]
+    says: >-
+      A hereditary priesthood descended from the twelve diars, also called
+      drottars or godars, who came with Odin from Asia. They were judges as well
+      as priests.
+    quotes:
+      - text: "who accompanied Odin from Asia"
+        page: 107
+    names: ["Odin", "diars", "drottars", "godars"]
+    note: >-
+      Laing builds on the Ynglinga saga.
+
+  - id: la-p88
+    work: heimskringla-1
+    passage: "p. 88"
+    volume: heimskringla-1
+    pages: [112]
+    topics: [worship, appearance, variant]
+    says: >-
+      At Upsala, which Laing calls the residence of Odin himself, Adam of Bremen
+      described three statues: Thor in the middle, with Woden and Fricco beside
+      him.
+    quotes:
+      - text: "the residence of Odin himself"
+        page: 112
+      - text: "Thor is stated to be seated on the throne as the supreme deity, and Odin and Friggia on each side"
+        page: 112
+    names: ["Odin", "Thor", "Woden", "Fricco"]
+    note: >-
+      Disagrees with the books that make Odin the chief god: here Thor has the
+      first place. Laing reports Adam of Bremen, who is not in the library.
+
+  - id: la-p91
+    work: heimskringla-1
+    passage: "p. 91"
+    volume: heimskringla-1
+    pages: [115]
+    topics: [names]
+    says: >-
+      Wednesday, Thursday and Friday have their names from the religion of Odin.
+    quotes:
+      - text: "Wednesday, Thursday, and Friday — from the Odin religion"
+        page: 115
+    names: ["Odin"]
+
+  - id: la-p216
+    work: heimskringla-1
+    passage: "p. 216"
+    volume: heimskringla-1
+    pages: [240]
+    topics: [symbols]
+    says: >-
+      Great Swithiod was also called Godheim, the home of Odin and the other
+      gods.
+    quotes:
+      - text: "the home of Odin and the other gods"
+        page: 240
+    names: ["Swithiod", "Godheim", "Odin"]
+
+  - id: la-p222
+    work: heimskringla-1
+    passage: "p. 222"
+    volume: heimskringla-1
+    pages: [246]
+    topics: [symbols, domains]
+    says: >-
+      Laing guesses that Odin's ship Skidbladnir may stand for boats covered
+      with skin or leather. Orlog was predestination in the religion of Odin.
+    quotes:
+      - text: "in the religion of Odin"
+        page: 246
+    names: ["Skidbladnir", "Orlog", "Odin"]
+    note: >-
+      The first is Laing's guess.
+
+  - id: la-p224
+    work: heimskringla-1
+    passage: "p. 224"
+    volume: heimskringla-1
+    pages: [248]
+    topics: [myth, worship]
+    story: odins-death-in-sweden
+    says: >-
+      On the marking of the dying Odin with a spear, Laing names the sign of the
+      cross and Thor's hammer, and thinks the passage is a pious insertion.
+    quotes:
+      - text: "But this is probably a pious interpolation."
+        page: 248
+    names: ["Odin", "Thor"]
+    note: >-
+      Laing's opinion against the text of the Ynglinga saga.
+
+  - id: la-p228
+    work: heimskringla-1
+    passage: "p. 228"
+    volume: heimskringla-1
+    pages: [252]
+    topics: [names, other]
+    says: >-
+      Sækmimer was the giant of the rocks, whom Odin visited under the assumed
+      name of Ividur.
+    quotes:
+      - text: "whom Odin visited under the assumed name of Ividur"
+        page: 252
+    names: ["Sækmimer", "Odin", "Ividur"]
+    note: >-
+      In the Grimnismol the names used with Sokkmimir are Svithur and Svithrir
+      (Bellows, stanza 50). Anderson has Odin slay the giant (an-v287).
+
+  - id: la-p238
+    work: heimskringla-1
+    passage: "p. 238"
+    volume: heimskringla-1
+    pages: [262]
+    topics: [names, domains]
+    says: >-
+      Horva was a sea-king whose name the skalds also gave to Odin. Odin was the
+      god of the hanged, and Odin's horse was a name for the gallows.
+    quotes:
+      - text: "Odin was the god of the hanged; and Odin's horse was a name for the gallows."
+        page: 262
+    names: ["Horva", "Odin"]
+
+  - id: el-p80
+    work: saxo
+    passage: "p. 80"
+    volume: saxo
+    pages: [216]
+    topics: [variant, other]
+    says: >-
+      Bjarke was to gain second sight by looking through the bent arm of Rute.
+      The conquering sign that he makes first is, Elton thinks, probably the
+      arrow of the god Tew.
+    quotes:
+      - text: "to gain second sight by looking through the bent arm of Rute"
+        page: 216
+      - text: "is probably the broad arrow of Tew"
+        page: 216
+    names: ["Bjarke", "Rute", "Tew"]
+    note: >-
+      Disagrees with a reading of the sign as one of Odin's: Elton gives it to
+      Tew, as a probability. Compare s2p80 in saxo.yaml.
+
+  - id: el-p98
+    work: saxo
+    passage: "p. 98"
+    volume: saxo
+    pages: [234]
+    topics: [symbols]
+    says: >-
+      Saxo calls Asgard Byzantium. He took the heathen legends for history, so
+      for him Asgard was a real city.
+    quotes:
+      - text: "he is forced to believe that Asgard represented some actual city which had been deified"
+        page: 234
+    names: ["Asgard", "Byzantium"]
+    note: >-
+      Needed wherever Saxo says that Odin lived at Byzantium.
+
+  - id: el-p195
+    work: saxo
+    passage: "p. 195"
+    volume: saxo
+    pages: [331]
+    topics: [names]
+    says: >-
+      Uggerus is a name of Odin.
+    quotes:
+      - text: "Uggerus, a name of Odin."
+        page: 331
+    names: ["Uggerus", "Odin"]
+
+  - id: el-p258
+    work: saxo
+    passage: "p. 258"
+    volume: saxo
+    pages: [394]
+    topics: [other]
+    says: >-
+      Rote (Rotho) is the name of one of the Walkyries in the prose Edda, whom
+      Odin sent out to choose who should fall in battle.
+    quotes:
+      - text: "whom Odin sent out to choose who should fall in battle"
+        page: 394
+    names: ["Rote", "Rotho", "Walkyries", "Odin"]
+
+  - id: el-p307
+    work: saxo
+    passage: "p. 307"
+    volume: saxo
+    pages: [443]
+    topics: [domains]
+    says: >-
+      An old heathen saying has it that Woden sets kings warring.
+    quotes:
+      - text: "\"Woden sets kings warring\", says the old heathen saw."
+        page: 443
+    names: ["Woden"]
+    note: >-
+      Elton gives no source for the saying.
+
+  - id: el-p429
+    work: saxo
+    passage: "p. 429–430"
+    volume: saxo
+    pages: [565, 566]
+    topics: [names]
+    says: >-
+      The index puts under Odin the healer who in Book 9 calls himself Rostar:
+      the better form is Roftar, that is Hroptr. Ygg and Uggerus are listed as
+      Odin too.
+    quotes:
+      - text: "Uggerus, 195"
+        page: 565
+      - text: "properly Roftar"
+        page: 566
+    names: ["Odin", "Rostar", "Roftar", "Hroptr", "Ygg", "Uggerus"]
+    note: >-
+      The footnotes on p. 367 say the same; there the stored text is too damaged
+      to quote. On the page image they read "Man of amazing size] Odin." and
+      "Roftar [Hróptr] would be a better reading."
+
+  - id: el-p433
+    work: saxo
+    passage: "p. 433"
+    volume: saxo
+    pages: [569]
+    topics: [names]
+    says: >-
+      The index lists Wecha (Wacr) as an alias of Odin, and Ygg as a name of
+      Odin.
+    quotes:
+      - text: "alias of Odin"
+        page: 569
+    names: ["Wecha", "Wacr", "Ygg", "Odin"]
+
+  - id: el-p423
+    work: saxo
+    passage: "p. 423"
+    volume: saxo
+    pages: [559]
+    topics: [children]
+    says: >-
+      The index lists Boe, or Bous, as the son of Odin.
+    quotes:
+      - text: "son of Odin"
+        page: 559
+    names: ["Boe", "Bous", "Odin"]
+
+  - id: po-xlix
+    work: saxo
+    passage: "p. xlix"
+    volume: saxo
+    pages: [57]
+    topics: [domains]
+    says: >-
+      The boar's-head array, a column with a wedge-shaped head that could split
+      the strongest line, is ascribed to Woden.
+    quotes:
+      - text: "To Woden is ascribed the device of the boar's head"
+        page: 57
+    names: ["Woden"]
+
+  - id: po-lii
+    work: saxo
+    passage: "p. lii"
+    volume: saxo
+    pages: [60]
+    topics: [worship]
+    says: >-
+      At the start of a battle a javelin was hurled, or an arrow shot, over the
+      enemy's ranks, to give the foe to Woden.
+    quotes:
+      - text: "over the enemy's ranks as a sacratio to Woden of the foe at the beginning of a battle"
+        page: 60
+    names: ["Woden"]
+    note: >-
+      Powell adds that older vernacular books record it too.
+
+  - id: po-lix
+    work: saxo
+    passage: "p. lix"
+    volume: saxo
+    pages: [67]
+    topics: [domains, children]
+    says: >-
+      Woden is the most active god and the Danes' chief god, as Frey is the
+      Swedes'. In heroic life he is the patron of great heroes and kings. He is
+      the father of Thor.
+    quotes:
+      - text: "The most active god, the Dane's chief god"
+        page: 67
+      - text: "He appears in heroic life as patron of great heroes and kings."
+        page: 67
+      - text: "Woden is the father of Thor"
+        page: 67
+    names: ["Woden", "Frey", "Thor"]
+
+  - id: po-lx
+    work: saxo
+    passage: "p. lx"
+    volume: saxo
+    pages: [68]
+    topics: [appearance, names]
+    says: >-
+      Woden appears under various disguises and names, usually as a one-eyed old
+      man, cowled and hooded. Once he is Hroptr, a huge man skilled in healing.
+      He is Yggr the prophet, and Wecha the healer who woos Wrinda.
+    quotes:
+      - text: "usually as a one-eyed old man, cowled and hooded"
+        page: 68
+      - text: "once as Hroptr, a huge man skilled in leechcraft"
+        page: 68
+      - text: "As Yggr the prophet he advises the hero and the gods"
+        page: 68
+    names: ["Woden", "Hroptr", "Yggr", "Wecha", "Wacr", "Wrinda"]
+    note: >-
+      Powell sums up places of Saxo; in several Saxo himself does not name Odin.
+
+  - id: po-lxb
+    work: saxo
+    passage: "p. lx"
+    volume: saxo
+    pages: [68]
+    topics: [myth, domains]
+    story: odin-and-hadding
+    says: >-
+      As an old slinger and archer Woden helps Hadding, and teaches him how to
+      array his troops. He carries off one of his followers on a magic horse
+      that rides over seas in the air.
+    quotes:
+      - text: "he helps his favourite Hadding"
+        page: 68
+      - text: "sets him on his magic horse that rides over seas in the air"
+        page: 68
+    names: ["Woden", "Hadding", "Lysir"]
+    note: >-
+      Saxo names nobody in these places; the identification is Powell's. He also
+      makes the rover Lysir Woden, but in Saxo the old man and Lysir are two
+      persons (s1p28 in saxo.yaml).
+
+  - id: po-lxc
+    work: saxo
+    passage: "p. lx"
+    volume: saxo
+    pages: [68]
+    topics: [myth, domains]
+    story: odin-and-harald
+    says: >-
+      As the charioteer Brune Woden drives Harald to his death in battle. He can
+      make his favourites proof against steel, and he foretells their victories
+      and deaths.
+    quotes:
+      - text: "he drives Harald to his death in battle"
+        page: 68
+      - text: "He can grant charmed lives to his favourites against steel"
+        page: 68
+    names: ["Woden", "Brune", "Harald"]
+
+  - id: po-lxd
+    work: saxo
+    passage: "p. lx–lxi"
+    volume: saxo
+    pages: [68, 69]
+    topics: [myth, symbols, worship]
+    story: odins-golden-image
+    says: >-
+      Woden lived at Upsala and Byzantium (Asgard). The northern kings sent him
+      a golden image, which he made speak oracles. His wife Frigga stole its
+      bracelets and was false to him with a servant, who advised her to destroy
+      the image.
+    quotes:
+      - text: "Woden himself dwelt at Upsala and Byzantium"
+        page: 68
+      - text: "stole the bracelets and played him false with a servant"
+        page: 69
+    names: ["Woden", "Frigga", "Upsala", "Byzantium"]
+
+  - id: po-lxi
+    work: saxo
+    passage: "p. lxi–lxii"
+    volume: saxo
+    pages: [69, 70]
+    topics: [myth]
+    story: odins-exile
+    says: >-
+      When Woden went away, an impostor, Mith-Othin, took his place at Upsala,
+      and fled when Woden came back. At another time Woden was banished, and
+      Wuldor (Oller), a high priest, held his name for ten years until Woden
+      returned.
+    quotes:
+      - text: "usurped his place at Upsala"
+        page: 69
+      - text: "who assumed Woden's name and flourished for ten years"
+        page: 70
+    names: ["Woden", "Mith-Othin", "Wuldor", "Oller"]
+    note: >-
+      That the impostor may be Loke is a guess of Powell's ("possibly"). Stored
+      as 'MilS-CHSin'.
+
+  - id: po-lxib
+    work: saxo
+    passage: "p. lxi"
+    volume: saxo
+    pages: [69]
+    topics: [myth, children]
+    story: death-of-baldr
+    says: >-
+      Balder is Woden's son and the rival of Hother for Nanna. Woden and his son
+      Thor fought for Balder in vain. Hother at last stabbed Balder, who died
+      after three days.
+    quotes:
+      - text: "Woden and Thor his son fought for him against Hother"
+        page: 69
+    names: ["Woden", "Balder", "Thor", "Hother", "Nanna"]
+
+  - id: po-lxic
+    work: saxo
+    passage: "p. lxi–lxii"
+    volume: saxo
+    pages: [69, 70]
+    topics: [myth, children, consorts]
+    story: odin-and-rinda
+    says: >-
+      The wizard Hrossthiof told Woden that he must beget a son by Wrinda to
+      avenge Balder. He wooed her as a warrior, a goldsmith and a soldier, and
+      was beaten off each time. As the woman Wecha, skilled in healing, he won
+      by trickery. Their son Bous slew Hother and died of his wounds.
+    quotes:
+      - text: "told him he must beget a son by Wrinda"
+        page: 69
+      - text: "slew Hother in battle, and died himself of his wounds"
+        page: 70
+    names: ["Hrossthiof", "Woden", "Wrinda", "Rinda", "Wecha", "Bous", "Balder", "Hother"]
+
+  - id: po-lxv
+    work: saxo
+    passage: "p. lxv"
+    volume: saxo
+    pages: [73]
+    topics: [domains]
+    says: >-
+      Where Saxo's verse has Pluto weave the dooms of the mighty, Powell sees
+      Woden as the one who dooms warriors to death.
+    quotes:
+      - text: "points to Woden as death-doomer of the warrior"
+        page: 73
+    names: ["Woden", "Pluto"]
+    note: >-
+      Powell's reading; Saxo has Pluto.
+
+  - id: po-lxxviii
+    work: saxo
+    passage: "p. lxxviii"
+    volume: saxo
+    pages: [86]
+    topics: [myth]
+    story: odin-and-jarmerik
+    says: >-
+      Woden taught Eormenric, the Gothic king, to overcome with stones the
+      brothers whom steel could not cut.
+    quotes:
+      - text: "Woden taught Eormenric, the Gothic king, how to overcome them with stones"
+        page: 86
+    names: ["Woden", "Eormenric", "Swanhild"]
+
+  - id: po-lxxx
+    work: saxo
+    passage: "p. lxxx"
+    volume: saxo
+    pages: [88]
+    topics: [domains]
+    says: >-
+      Witches and wizards are hateful to the gods. Woden casts them out, though
+      he himself was the mightiest of wizards.
+    quotes:
+      - text: "though he himself was the mightiest of wizards"
+        page: 88
+    names: ["Woden"]
+
+  - id: po-cxvi
+    work: saxo
+    passage: "p. cxvi"
+    volume: saxo
+    pages: [124]
+    topics: [worship]
+    says: >-
+      In the ninth century Woden was given the first place among the gods. The
+      Swedes kept their own belief in Frey, and the Norwegians theirs in Thor.
+    quotes:
+      - text: "The presidency accorded in the ninth century to Woden over the Anses"
+        page: 124
+    names: ["Woden", "Frey", "Thor", "Tew"]
+    note: >-
+      Powell's view of the history.
+
+  - id: po-cxix
+    work: saxo
+    passage: "p. cxix"
+    volume: saxo
+    pages: [127]
+    topics: [myth, symbols]
+    story: odin-and-hadding
+    says: >-
+      Woden took Hadding over the sea wrapped in his mantle, as they rode
+      Sleipner over the waves.
+    quotes:
+      - text: "who took him over-sea wrapt in his mantle as they rode Sleipner over the waves"
+        page: 127
+    names: ["Woden", "Hadding", "Sleipner"]
+    note: >-
+      Saxo names neither Odin nor the horse here; Powell does.
+
+  - id: po-cxx
+    work: saxo
+    passage: "p. cxx"
+    volume: saxo
+    pages: [128]
+    topics: [other]
+    says: >-
+      Woden gave Heremod a helm and a mail coat, and Heremod went on journeys
+      for the gods.
+    quotes:
+      - text: "helm Woden gave him went journeys for the gods"
+        page: 128
+    names: ["Woden", "Heremod"]
+    note: >-
+      From a footnote that reports a theory of Rydberg on Swipdag; only the
+      gifts are kept.
+
+silent:
+  - topic: birth
+    how: >-
+      No editor's note read tells of Odin's birth or childhood; the notes give
+      only his parents.

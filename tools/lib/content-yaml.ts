@@ -193,11 +193,13 @@ export function readYaml(
   root: string,
   file: string,
   problems: Problem[],
+  /** The text to read in place of the file's own. */
+  given?: string,
 ): YamlSource {
   const none: YamlSource = { file, value: undefined, locate: () => undefined };
   let text: string;
   try {
-    text = readFileSync(join(root, file), "utf8");
+    text = given ?? readFileSync(join(root, file), "utf8");
   } catch {
     problems.push({
       file,

@@ -1,0 +1,95 @@
+id: draupnir
+kind: object
+term:
+  en: Draupnir
+  pl: Draupnir
+pantheons:
+  - norse
+claims:
+  - id: g1
+    text:
+      en: Draupnir is the gold ring of [[norse/odin|Odin]], made by the dwarf Sindri.
+      pl: Draupnir to złoty pierścień [[norse/odin|Odyna]], wykonany przez karła Sindriego.
+    cites:
+      - source: prose-edda
+        work: gylfe
+        passage: "51"
+        volume: prose-edda
+        pages:
+          - 142
+        quotes:
+          - text: Odin laid on the funeral-pile his gold ring, Draupner
+      - source: prose-edda
+        work: poetical-diction
+        passage: p. 190
+        volume: prose-edda
+        pages:
+          - 198
+        quotes:
+          - text: who hight Brok, that his brother Sindre would not be able to make three other treasures
+          - text: took out of the furnace the gold ring called Draupner.
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:8ca9f12acd4a7721
+  - id: g2
+    text:
+      en: Every ninth night it produces eight rings of equal weight.
+      pl: Co dziewiątą noc powstaje z niego osiem pierścieni o równej wadze.
+    cites:
+      - source: prose-edda
+        work: gylfe
+        passage: "51"
+        volume: prose-edda
+        pages:
+          - 142
+        quotes:
+          - text: Draupner, which had the property of producing, every ninth night, eight gold rings of equal weight.
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:28ec547ed1bfd93a
+  - id: g3
+    text:
+      en: Odin lays it on the pyre of [[norse/baldr|Baldr]], who sends it back to him as a keepsake.
+      pl: Odyn kładzie go na stosie pogrzebowym [[norse/baldr|Baldura]], który odsyła mu go na pamiątkę.
+    cites:
+      - source: prose-edda
+        work: gylfe
+        passage: "51"
+        volume: prose-edda
+        pages:
+          - 142
+        quotes:
+          - text: Odin laid on the funeral-pile his gold ring, Draupner
+      - source: prose-edda
+        work: gylfe
+        passage: "52"
+        volume: prose-edda
+        pages:
+          - 144
+        quotes:
+          - text: Hermod arose, and Balder accompanied him out of the hall. He took the ring Draupner and sent it as a keepsake to Odin.
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:5e5813144b321d16
+checked:
+  en:
+    date: 2026-12-24
+    fingerprint: sha256:d283f329eb8b541382f351c62140441af4b2e8306b9dae86375e3cbcf4d72de6
+  pl:
+    date: 2026-12-24
+    fingerprint: sha256:43ce5e826102e6a24c4f56fbdc27e8d37ffbedf990a77d812d80ef00fe02a920
+    of: sha256:8f856cfa2ba713ba93fbab552eb1a72d7521720baaea296c3ff8b1e6061e0eb3
+approvals:
+  en:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:d283f329eb8b541382f351c62140441af4b2e8306b9dae86375e3cbcf4d72de6
+    with: norse/odin
+  pl:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:43ce5e826102e6a24c4f56fbdc27e8d37ffbedf990a77d812d80ef00fe02a920
+    with: norse/odin

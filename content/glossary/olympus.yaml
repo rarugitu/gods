@@ -1,0 +1,83 @@
+id: olympus
+kind: place
+term:
+  en: Olympus
+  pl: Olimp
+pantheons:
+  - greek
+claims:
+  - id: g1
+    text:
+      en: Olympus is where the gods have their palaces.
+      pl: Olimp to miejsce, w którym bogowie mają swoje pałace.
+    cites:
+      - source: iliad
+        passage: "11.75–83"
+        volume: iliad-1
+        pages: [513]
+        quotes:
+          - text:
+              abode in peace in their own halls, where for each one a fair palace was
+              builded amid the folds of Olympus
+    check:
+      verdict: supported
+      date: 2026-12-23
+      fingerprint: sha256:a163e181478600ef
+  - id: g2
+    text:
+      en: "In the *Iliad*, [[greek/hera|Hera]] finds [[greek/zeus|Zeus]] sitting on its topmost peak, apart from the other gods."
+      pl: W *Iliadzie* [[greek/hera|Hera]] zastaje [[greek/zeus|Zeusa]] siedzącego na najwyższym szczycie Olimpu, z dala od innych bogów.
+    cites:
+      - source: iliad
+        passage: "5.753–756"
+        volume: iliad-1
+        pages: [275]
+        quotes:
+          - text:
+              they found the son of Cronos as he sat apart from the other gods on the
+              topmost peak of many-ridged Olympus
+          - text: Then the goddess, white-armed Hera
+          - text: made question of Zeus most high, the son of Cronos
+    check:
+      verdict: supported
+      date: 2026-12-23
+      fingerprint: sha256:986b34045b69aff1
+  - id: g3
+    text:
+      en:
+        According to Smith's *Dictionary*, the Homeric poems place the gods on Mount
+        Olympus in Thessaly.
+      pl: Według *Słownika* Smitha poematy homeryckie umieszczają bogów na górze Olimp w Tesalii.
+    cites:
+      - source: smith
+        passage: Zeus
+        volume: smith-3
+        pages: [1334]
+        quotes:
+          - text:
+              According to the Homeric account Zeus, like the other Olympian gods, dwelt
+              on Mount Olympus in Thessaly, which was believed to penetrate with
+              its lofty summit into heaven itself
+    check:
+      verdict: supported
+      date: 2026-12-23
+      fingerprint: sha256:88998ce354ef3d93
+checked:
+  en:
+    date: 2026-12-24
+    fingerprint: sha256:7bf8cb16c2d3c8c644cca5af1e1bceeba8b3a7297944c45cef9718b097add922
+  pl:
+    date: 2026-12-24
+    fingerprint: sha256:8261eff46c3a8005f3223fd55b9ba10f4214b1f827a983680a7e498234369b2e
+    of: sha256:e83cfd7e6f64a247ed66187d186f766cd5242de993ca42283f86fb83aace0314
+approvals:
+  en:
+    by: owner
+    date: 2026-12-24
+    fingerprint: sha256:7bf8cb16c2d3c8c644cca5af1e1bceeba8b3a7297944c45cef9718b097add922
+    with: greek/zeus
+  pl:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:8261eff46c3a8005f3223fd55b9ba10f4214b1f827a983680a7e498234369b2e
+    with: greek/zeus

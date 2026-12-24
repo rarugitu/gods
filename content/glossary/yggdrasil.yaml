@@ -1,0 +1,104 @@
+id: yggdrasil
+kind: object
+term:
+  en: Yggdrasil
+  pl: Yggdrasil
+pantheons:
+  - norse
+claims:
+  - id: g1
+    text:
+      en: Yggdrasil is an ash, the best and greatest of all trees.
+      pl: Yggdrasil to jesion, najlepsze i największe ze wszystkich drzew.
+    cites:
+      - source: poetic-edda
+        work: grimnismol
+        passage: "44"
+        volume: poetic-edda
+        pages:
+          - 142
+        quotes:
+          - text: The best of trees must Yggdrasil be
+      - source: prose-edda
+        work: gylfe
+        passage: "15"
+        volume: prose-edda
+        pages:
+          - 80
+        quotes:
+          - text: by the ash Ygdrasil.
+          - text: This ash is the best and greatest of all trees
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:d327e391e2f54038
+  - id: g2
+    text:
+      en: Its branches spread over the whole world and reach above heaven.
+      pl: Jego gałęzie rozpościerają się nad całym światem i sięgają ponad niebo.
+    cites:
+      - source: prose-edda
+        work: gylfe
+        passage: "15"
+        volume: prose-edda
+        pages:
+          - 80
+        quotes:
+          - text: This ash is the best and greatest of all trees ; its branches spread over all the world, and reach up above heaven.
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:375b8aabe2952da1
+  - id: g3
+    text:
+      en: The gods hold court there every day.
+      pl: Bogowie co dzień odbywają tam sądy.
+    cites:
+      - source: poetic-edda
+        work: grimnismol
+        passage: "30"
+        volume: poetic-edda
+        pages:
+          - 136
+        quotes:
+          - text: On these steeds the gods shall go When dooms to give each day they ride To the ash-tree Yggdrasil.
+      - source: juengere-edda
+        work: gylfaginning
+        passage: "15"
+        volume: juengere-edda
+        pages:
+          - 69
+          - 70
+        quotes:
+          - text: Eſche Nggdrafil, da ſollen die Goͤtter jeden Tag Bericht hal⸗
+            page: 69
+          - text: Dort haben die Götter ihre Gerichtsftätte.
+            page: 70
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:6ac1f943c778df12
+    flags:
+      - note: 'The two translations of the Prose Edda differ. Anderson: the gods "meet in council every day". Neckel and Niedner: they hold court there every day ("Gericht halten", juengere-edda, scan page 69, read on the page image). The guide (section 2, rule 7) says not to use Anderson''s reading where the two disagree. Should the sentence say that they hold court, citing the German edition too?'
+        by: checker
+        date: 2026-12-24
+        status: resolved
+checked:
+  en:
+    date: 2026-12-24
+    fingerprint: sha256:5ae2308a2227eb3f7d18830e712d8142fee0054ded9440b97811ba98292c0719
+  pl:
+    date: 2026-12-24
+    fingerprint: sha256:4d7734bab968772b2ac9bca3135f2f8448d034d8e7beeabde4976593abdc87b5
+    of: sha256:919ea1093f641db3f95aeb9548325f3a56a9eb10d023e7117a6a14b249bd39cd
+approvals:
+  en:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:5ae2308a2227eb3f7d18830e712d8142fee0054ded9440b97811ba98292c0719
+    with: norse/odin
+  pl:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:4d7734bab968772b2ac9bca3135f2f8448d034d8e7beeabde4976593abdc87b5
+    with: norse/odin

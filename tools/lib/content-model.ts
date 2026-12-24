@@ -1,17 +1,12 @@
 // The content model: what the loader (content.ts) returns, and the questions
-// the site and the tools ask of it. Addresses, references, approvals,
+// the site and the tools ask of it. Addresses, references,
 // citations, ranks and the page template are all answered here, from the
 // model alone: nothing in this file reads a file.
 //
 // No pantheon, language, domain or kind of relation is named here: they are
 // data (content/data/).
 
-import {
-  checkFingerprint,
-  coversEvidence,
-  fingerprint,
-  shownQuotes,
-} from "./content-fingerprint.ts";
+import { checkFingerprint, shownQuotes } from "./content-fingerprint.ts";
 import { parseInline, parseTarget } from "./content-inline.ts";
 import type { RefTarget } from "./content-inline.ts";
 import { TEMPLATE_FIELDS } from "./content-schema.ts";
@@ -28,6 +23,8 @@ import type {
   Variant,
 } from "./content-schema.ts";
 import { citables, citeLists, localise } from "./content-walk.ts";
+import { translatorsOf } from "./content-translators.ts";
+import type { TranslatorPart } from "./content-translators.ts";
 import { formatProblem } from "./content-yaml.ts";
 import type { Problem } from "./content-yaml.ts";
 
@@ -85,7 +82,9 @@ export interface SourceLabels {
   author?: LangMap;
   title?: LangMap;
   works: Record<string, { title: LangMap }>;
+  /** The translator of the source, but for the parts under `otherTranslators`. */
   translator?: string;
+  otherTranslators?: TranslatorPart[];
 }
 
 /** What the loader needs to know of a row of docs/SOURCES.md. */
@@ -160,6 +159,12 @@ export interface LoadOptions {
   sources?: readonly SourceInfo[];
   /** The ids of the volumes of the source library. When given, a citation of another volume is a problem. */
   volumes?: Iterable<string>;
+  /**
+   * Texts read in place of what is on disk, by the path of a content file
+   * relative to the root: what the loader would say of a file before it is
+   * written.
+   */
+  texts?: ReadonlyMap<string, string>;
 }
 
 export class ContentError extends Error {
@@ -406,79 +411,6 @@ export function resolveInline(
 }
 
 // ---------------------------------------------------------------------------
-// Approvals
-
-/**
- * `approved`: recorded, and what the approval was given for has not changed
- * since. `stale`: recorded, but it has changed: the text or, in the default
- * language of the site, the evidence of a citation (`approvalSubject`).
- */
-export type ApprovalState = "approved" | "stale" | "none";
-
-export function approvalState(doc: ContentDoc, lang: string): ApprovalState {
-  const approval = doc.approvals?.[lang];
-  if (approval === undefined) return "none";
-  return approval.fingerprint === fingerprint(doc, lang) ? "approved" : "stale";
-}
-
-/**
- * True when an approval of a file in a language is given for evidence too:
- * the language is the default one, and the file carries a citation.
- */
-export function hasCoveredEvidence(doc: ContentDoc, lang: string): boolean {
-  return (
-    coversEvidence(doc, lang) &&
-    citeLists(doc).some((list) => list.cites.length > 0)
-  );
-}
-
-/**
- * What an approval of a file in a language is given for, in words for a
- * message ("the … changed after its approval"): the text; for an image the
- * record and its file; and in the default language of the site, where the
- * owner reviews every claim against its passages, also the evidence of the
- * citations (the volume, the scan pages and the stored quotes).
- */
-export function approvalSubject(doc: ContentDoc, lang: string): string {
-  const evidence = hasCoveredEvidence(doc, lang);
-  if (doc.fileType === "image") {
-    return evidence
-      ? "record, its image file or the evidence of its citations"
-      : "record or its image file";
-  }
-  return evidence ? "text or the evidence of its citations" : "text";
-}
-
-/** True when the owner's approval is recorded for this language and matches the text as it is now. */
-export function isApproved(doc: ContentDoc, lang: string): boolean {
-  return approvalState(doc, lang) === "approved";
-}
-
-/**
- * True when a file may appear on the public site in a language: it is
- * approved, and so is the image a god or group page shows.
- */
-export function isPublishable(
-  model: ContentModel,
-  doc: ContentDoc,
-  lang: string,
-): boolean {
-  if (!isApproved(doc, lang)) return false;
-  if (doc.fileType === "god-page" && doc.image !== undefined) {
-    const image = model.images.get(doc.image);
-    if (image === undefined || !isApproved(image, lang)) return false;
-  }
-  return true;
-}
-
-/** The `isVisible` of the public build: only what is approved may be linked to. */
-export function publicVisibility(
-  model: ContentModel,
-): (doc: ContentDoc, lang: string) => boolean {
-  return (doc, lang) => isPublishable(model, doc, lang);
-}
-
-// ---------------------------------------------------------------------------
 // Citations, ranks, verdicts
 
 export interface CitationParts {
@@ -492,6 +424,7 @@ export interface CitationParts {
   /** The title of the work cited, when the source holds several. */
   work?: string;
   passage: string;
+  /** The translator of the passage cited; of two, both, joined by a comma. */
   translator?: string;
   /** True when the source is in a language we translate ourselves. */
   ourTranslation: boolean;
@@ -555,7 +488,19 @@ export function citationParts(
       ? undefined
       : localise(labels.works[cite.work]?.title, lang);
   if (work !== undefined) parts.work = work;
-  if (labels.translator !== undefined) parts.translator = labels.translator;
+  // The translator is read from the passage in the default language of the
+  // site: a passage may be written in words of its own for each language.
+  const translators = translatorsOf(
+    labels,
+    cite.work,
+    localise(cite.passage, model.defaultLanguage) ?? "",
+  ) ?? [
+    // Whose passage it is cannot be told (the format check reports it), so
+    // no one is named for another's work: every translator is named.
+    labels.translator ?? "",
+    ...(labels.otherTranslators ?? []).map((part) => part.translator),
+  ];
+  if (translators.length > 0) parts.translator = translators.join(", ");
   return parts;
 }
 

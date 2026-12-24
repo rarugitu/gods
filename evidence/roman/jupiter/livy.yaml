@@ -1,0 +1,495 @@
+god: roman/jupiter
+source: livy
+harvested: 2026-12-24
+
+search:
+  - how: "node tools/sources/find.ts roman/jupiter --source livy --content text: 24 hits (23 sure, 1 to read) on 18 scan pages; every hit was read in context, and these pages (55, 69, 81, 85, 87, 107, 111, 113, 115, 125, 153, 155, 157, 163, 179, 185, 223, 231) were read whole with the facing Latin"
+  - how: "The hit to read, 'Jupiter Indiges' (1.2.6, scan page 55), is the name given to the dead Aeneas and was left out. The hit on scan page 115 stands in the editor's footnote on the Argei"
+  - how: "English pages without a hit that were read whole: 45, 51, 57, 71, 73, 75, 77, 79, 83, 89, 97, 99, 103, 105, 109, 117, 119, 121, 123, 147, 149, 151, 159, 161, 165, 167, 173, 181, 201, 227, 229, 233, 235, 241, 243. Page 233 gave 1.56.1"
+  - how: "The other English pages of the book were not read: 43, 47, 49, 53, 59, 61, 63, 65, 67, 91, 93, 95, 101, 127–145 (odd), 169, 171, 175, 177, 183, 187–199 (odd), 203–221 (odd), 225, 237, 239, 245, 247, 249. Their Latin pages were searched for Iuppiter and its cases (with the misreadings lovis and luppiter), Diespiter, fulmen, Capitolium, Tarpeius, Dialis, flamen, Feretrius, Elicius, Stator, aquila, quercus, Idus, Olympus, caelestis, pater, parens and deum; no match there concerned Jupiter. A place that means Jupiter without any of these words could be missing"
+  - how: "Read and left out, since no god is named: 1.3.9 (Romulus Silvius struck by lightning), 1.16.1–8 (Romulus vanishes in a thunderstorm), 1.31.1–4 (the rain of stones and the voice from the grove on the Alban Mount), 1.34.8–9 (the eagle that lifts the cap of Lucumo, explained as sent by 'that god')"
+  - how: "--content notes: 2 hits, on scan pages 251 and 253, in the ancient summary printed after the book; not harvested, since they are not Livy's text"
+  - how: "The volume holds book 1 only of the History in the library's index; no address of another book was looked for"
+coverage: full
+unread: ""
+
+passages:
+  - id: l1-7-10
+    work: history
+    passage: "1.7.10"
+    volume: livy-1
+    pages: [69]
+    topics: [children]
+    says: >-
+      Evander greets Hercules as the son of Jupiter. His mother foretold
+      to him that Hercules would be added to the number of the gods, and
+      that an altar would be dedicated to him here.
+    quotes:
+      - text: "Hail, Hercules, son of Jupiter !"
+        page: 69
+      - text: "foretold to me that you should be added to the number of the gods"
+        page: 69
+    names: [Jupiter, Hercules, Evander]
+    note: >-
+      Evander speaks, after Hercules has killed Cacus. The altar is for
+      Hercules, not for Jupiter.
+  - id: l1-10-5
+    work: history
+    passage: "1.10.5–6"
+    volume: livy-1
+    pages: [81]
+    topics: [myth, worship, names]
+    story: jupiter-feretrius
+    says: >-
+      Romulus, after killing the enemy's commander, carries the spoils
+      up the Capitol and lays them down by an oak which the shepherds
+      hold sacred. As he makes his offering he marks out the limits of a
+      temple to Jupiter and gives the god a title: Jupiter Feretrius.
+      The precinct is to be a seat for the spoils of honour which men
+      will bring there when they have slain kings and commanders of the
+      enemy.
+    quotes:
+      - text: "by an oak which the shepherds held sacred, at the same time as he made his offering he marked out the limits of a temple to Jupiter, and bestowed a title upon him"
+        page: 81
+      - text: "\"Jupiter Feretrius,\" he said, \"to thee I, victorious Romulus, myself a king, bring the panoply of a king"
+        page: 81
+      - text: "a seat for the spoils of honour"
+        page: 81
+    names: [Jupiter, "Jupiter Feretrius", Romulus]
+    note: >-
+      Romulus speaks to the god. The page does not explain the title
+      Feretrius. It calls the oak sacred to the shepherds and does not
+      call it Jupiter's tree. He carries the spoils on "a frame,
+      suitably fashioned for the purpose" (Latin "ferculo"); that the
+      title comes from it is not said.
+  - id: l1-10-7
+    work: history
+    passage: "1.10.7"
+    volume: livy-1
+    pages: [81]
+    topics: [worship]
+    says: >-
+      This was the first temple consecrated in Rome. In all the years
+      since then, with their many wars, the spoils of honour have been
+      won only twice.
+    quotes:
+      - text: "This was the origin of the first temple that was consecrated in Rome"
+        page: 81
+      - text: "Twice only since then, in all these years with their many wars, have the spoils of honour been won"
+        page: 81
+    names: [Romulus]
+    note: >-
+      The temple is that of Jupiter Feretrius (1.10.6, same page).
+  - id: l1-12-1
+    work: history
+    passage: "1.12.1–3"
+    volume: livy-1
+    pages: [85]
+    topics: [other]
+    says: >-
+      The Sabines hold the citadel of Rome. The Romans march up the slope against them, and their line gives way and flees to the old gate of the Palatine.
+    quotes:
+      - text: "the Sabines held the citadel"
+        page: 85
+      - text: "the Roman line gave way at once and fled towards the old gate of the Palatine"
+        page: 85
+    names: [Romulus]
+    note: >-
+      Jupiter is not the subject here: kept because the page needs it.
+
+  - id: l1-12-3
+    work: history
+    passage: "1.12.3–6"
+    volume: livy-1
+    pages: [85, 87]
+    topics: [myth, worship, names, domains]
+    story: jupiter-stator
+    says: >-
+      The Romans flee before the Sabines towards the Palatine. Romulus
+      lifts his sword and shield to heaven and prays to Jupiter, by
+      whose omen he laid the first foundations of the city: let the
+      father of gods and men keep the enemy back from this spot, take
+      away the Romans' terror and stay their flight. He vows a temple to
+      Jupiter the Stayer, as a memorial that the city was saved by his
+      help.
+    quotes:
+      - text: "O Jupiter, it was thy omen that directed me when I laid here on the Palatine the first foundations of my City"
+        page: 85
+      - text: "do thou, father of gods and men, keep them back from this spot at least; deliver the Romans from their terror, and stay their shameful flight"
+        page: 85
+      - text: "I here vow to thee, Jupiter the Stayer, a temple"
+        page: 85
+      - text: "by thy present help"
+        page: 87
+    names: [Jupiter, "father of gods and men", "Jupiter the Stayer"]
+    note: >-
+      Romulus speaks to the god. "Jupiter the Stayer" translates
+      "Statori Iovi". Between the pages stands "to be a / memorial to
+      our descendants how the City was saved".
+  - id: l1-12-7
+    work: history
+    passage: "1.12.7"
+    volume: livy-1
+    pages: [87]
+    topics: [myth, names]
+    story: jupiter-stator
+    says: >-
+      As if he had perceived that his prayer was heard, Romulus cries
+      that Jupiter Optimus Maximus commands the Romans to stand and
+      renew the fight. They stand, as though directed by a voice from
+      heaven.
+    quotes:
+      - text: "Here, Romans, Jupiter Optimus Maximus commands us to stand and renew the fight!"
+        page: 87
+      - text: "as though directed by a voice from Heaven"
+        page: 87
+    names: ["Jupiter Optimus Maximus", Romulus]
+    note: >-
+      Livy writes "as if" and "as though": he does not say that the god
+      answered. The translation leaves Optimus Maximus in Latin.
+  - id: l1-12-10
+    work: history
+    passage: "1.12.10"
+    volume: livy-1
+    pages: [87]
+    topics: [other]
+    says: >-
+      The Romans and the Sabines renew the battle in the valley between the two hills, and the Romans have the advantage.
+    quotes:
+      - text: "the advantage rested with the Romans"
+        page: 87
+    names: []
+    note: >-
+      Jupiter is not the subject here: kept because the page needs it.
+
+  - id: l1-18-7
+    work: history
+    passage: "1.18.7–10"
+    volume: livy-1
+    pages: [107]
+    topics: [worship, domains, names]
+    says: >-
+      Numa is made king by augury. The augur marks off the heavens with
+      his crook, lays his right hand on Numa's head and asks Father
+      Jupiter for unmistakable signs, if it is Heaven's will that Numa
+      be king in Rome. When the auspices he named appear, Numa is
+      declared king.
+    quotes:
+      - text: "Father Jupiter, if it is Heaven's will that this man Numa Pompilius, whose head I am touching, be king in Rome, do thou exhibit to us unmistakable signs"
+        page: 107
+      - text: "upon their appearance Numa was declared king"
+        page: 107
+    names: ["Father Jupiter", "Numa Pompilius"]
+    note: >-
+      The augur speaks. The page has "prayed to the gods" before the
+      crook is moved; only the prayer itself names Jupiter.
+  - id: l1-20-1
+    work: history
+    passage: "1.20.1–2"
+    volume: livy-1
+    pages: [111]
+    topics: [worship]
+    says: >-
+      Numa performs very many priestly duties himself, especially those
+      that now belong to the Flamen Dialis. So that they should not be
+      neglected when kings go to war, he appoints a flamen for Jupiter
+      as his perpetual priest, and gives him a conspicuous dress and the
+      royal curule chair. He adds two other flamens, one for Mars and
+      one for Quirinus.
+    quotes:
+      - text: "especially those which now belong to the Flamen Dialis"
+        page: 111
+      - text: "appointed a flamen for Jupiter, as his perpetual priest"
+        page: 111
+      - text: "To him he added two other flamens, one for Mars, the other for Quirinus"
+        page: 111
+    names: ["Flamen Dialis", Jupiter, Mars, Quirinus]
+    note: >-
+      The king is Numa (1.18.10 and 1.20.7).
+  - id: l1-20-7
+    work: history
+    passage: "1.20.7"
+    volume: livy-1
+    pages: [113]
+    topics: [myth, worship, names]
+    story: numa-and-jupiter-elicius
+    says: >-
+      The pontifex is to teach which prodigies, shown by lightning or
+      another visible sign, are to be taken in hand and averted. To draw
+      this knowledge from the minds of the gods, Numa dedicates an altar
+      on the Aventine to Jupiter Elicius and asks the god by augury
+      which portents are to be regarded.
+    quotes:
+      - text: "what prodigies manifested by lightning or other visible sign were to be taken in hand and averted"
+        page: 113
+      - text: "Numa dedicated an altar on the Aventine to Jupiter Elicius, and consulted the god by augury, that he might learn what portents were to be regarded"
+        page: 113
+    names: ["Jupiter Elicius", Numa]
+    note: >-
+      The god does not appear or speak in Livy. The Latin has "ad ea
+      elicienda ex mentibus divinis Iovi Elicio aram" ("With the purpose
+      of eliciting this knowledge"): the verb and the title stand side
+      by side, but Livy does not say that the one explains the other.
+  - id: l1-24-7
+    work: history
+    passage: "1.24.7–9"
+    volume: livy-1
+    pages: [125]
+    topics: [worship, domains, names]
+    says: >-
+      Before the combat with the Albans the treaty is sworn. The pater
+      patratus calls on Jupiter to hear: the Roman people will not be
+      the first to depart from the terms. If it does so by general
+      consent and with malice, great Diespiter is to smite it as he now
+      smites the pig, and harder, since his power is greater. Then he
+      strikes the pig with a flint.
+    quotes:
+      - text: "Hear, Jupiter ; hear, pater patratus of the Alban People"
+        page: 125
+      - text: "do thou, great Diespiter, so smite the Roman People as I shall here to-day smite this pig"
+        page: 125
+      - text: "he struck the pig with a flint"
+        page: 125
+    names: [Jupiter, Diespiter]
+    note: >-
+      The speaker is Spurius Fusius, made pater patratus by the fetial
+      Marcus Valerius. The formula is an oath of the state; Livy says
+      that he leaves out the longer wording.
+  - id: l1-31-8
+    work: history
+    passage: "1.31.8"
+    volume: livy-1
+    pages: [153]
+    topics: [myth, worship, names, domains]
+    story: death-of-tullus-hostilius
+    says: >-
+      King Tullus finds in the commentaries of Numa certain secret
+      sacrifices to Jupiter Elicius and performs them in secret, but
+      wrongly. No divine manifestation is given him. Jupiter, provoked
+      by the faulty rite, strikes him with a thunderbolt, and he is
+      consumed in the flames of his house.
+    quotes:
+      - text: "devoted himself in secret to those rites ; but the ceremony was improperly undertaken or performed"
+        page: 153
+      - text: "in consequence of the wrath of Jupiter, who was provoked by his faulty observance, he was struck by a thunderbolt and consumed in the flames of his house"
+        page: 153
+    names: ["Jupiter Elicius", Jupiter, Tullus]
+    note: >-
+      Livy gives it as tradition ("so tradition tells"). The stored text
+      prints the title run together, "JupiterElicius", so it is not
+      quoted.
+  - id: l1-32-6
+    work: history
+    passage: "1.32.6–7"
+    volume: livy-1
+    pages: [155, 157]
+    topics: [worship, domains]
+    says: >-
+      The envoy who demands redress from another people covers his head
+      with a woollen bonnet at the frontier and calls on Jupiter, the
+      boundaries and righteousness to hear him. After his demands he
+      takes Jupiter to witness: if he demands unjustly and against
+      religion, may he never enjoy his native land.
+    quotes:
+      - text: "\"Hear, Jupiter; hear, ye boundaries of\""
+        page: 155
+      - text: "I am the public herald of the Roman People"
+        page: 155
+      - text: "after which he takes Jupiter to"
+        page: 157
+      - text: "If I demand unduly and against religion"
+        page: 157
+    names: [Jupiter]
+    note: >-
+      The law of the fetials, which King Ancus copied from the Aequicoli
+      (1.32.5, scan page 155).
+  - id: l1-32-9
+    work: history
+    passage: "1.32.9–10"
+    volume: livy-1
+    pages: [157]
+    topics: [worship, domains]
+    says: >-
+      If those he demands are not surrendered after thirty-three days,
+      the envoy declares war: he calls on Jupiter, Janus Quirinus and
+      all the gods of heaven, earth and the lower world to witness that
+      this people is unjust and makes no reparation.
+    quotes:
+      - text: "Hear, Jupiter, and thou, Janus Quirinus, and hear all heavenly gods, and ye, gods of earth, and ye of the lower world ; I call you to witness"
+        page: 157
+    names: [Jupiter, "Janus Quirinus"]
+    note: >-
+      After this the messenger goes back to Rome and the Fathers are
+      consulted, so the words "he declares war" of the page stand for
+      the first step only.
+  - id: l1-33-9
+    work: history
+    passage: "1.33.9"
+    volume: livy-1
+    pages: [163]
+    topics: [worship, names]
+    says: >-
+      In the reign of Ancus the temple of Jupiter Feretrius was
+      enlarged, in recognition of signal success in war.
+    quotes:
+      - text: "in recognition of signal success in war the temple of Jupiter Feretrius was enlarged"
+        page: 163
+    names: ["Jupiter Feretrius"]
+    note: >-
+      The founding of the temple is at 1.10.5–7.
+  - id: l1-38-7
+    work: history
+    passage: "1.38.7"
+    volume: livy-1
+    pages: [179]
+    topics: [myth, worship]
+    story: temple-on-the-capitol
+    says: >-
+      King Tarquinius lays the foundations of the temple of Jupiter on
+      the Capitol, which he had vowed in the Sabine war, with a
+      presentiment of the splendour the place would one day have.
+    quotes:
+      - text: "foundations for the temple of Jupiter on the Capitol, which he had vowed in the Sabine war"
+        page: 179
+    names: [Jupiter]
+    note: >-
+      He is the elder of the two Tarquinii: 1.55.1 (scan page 231) says
+      that the father made the vow and the son fulfilled it.
+  - id: l1-41-4
+    work: history
+    passage: "1.41.4"
+    volume: livy-1
+    pages: [185]
+    topics: [worship, names]
+    says: >-
+      The king's house stood near the temple of Jupiter the Stayer.
+    quotes:
+      - text: "the king lived near the temple of Jupiter the Stayer"
+        page: 185
+    names: ["Jupiter the Stayer"]
+    note: >-
+      Said in passing, of the elder Tarquinius. The temple was vowed by
+      Romulus at 1.12.6; the book does not tell of its building.
+  - id: l1-53-2
+    work: history
+    passage: "1.53.2–3"
+    volume: livy-1
+    pages: [223]
+    topics: [myth, worship, names]
+    story: temple-on-the-capitol
+    says: >-
+      Tarquinius takes Suessa Pometia by storm, and from the booty
+      raises forty talents of silver. He plans a temple of Jupiter so
+      splendid that it will be worthy of the king of gods and men, of
+      the Roman empire and of the site, and puts the money aside for it.
+    quotes:
+      - text: "a temple of Jupiter so magnificent that it should be worthy of the king of gods and men, the Roman empire, and the majesty of the site itself"
+        page: 223
+      - text: "The money from the captured city he put aside to build this temple"
+        page: 223
+    names: [Jupiter, "king of gods and men"]
+    note: >-
+      This is the younger Tarquinius.
+  - id: l1-55-1
+    work: history
+    passage: "1.55.1–2"
+    volume: livy-1
+    pages: [231]
+    topics: [myth, worship]
+    story: temple-on-the-capitol
+    says: >-
+      Tarquinius's first concern in the city is to build the temple of
+      Jupiter on the Tarpeian Mount, as a memorial that of the two
+      Tarquinii the father had made the vow and the son had fulfilled
+      it. So that the site may belong wholly to Jupiter, he decides to
+      annul the consecration of several shrines that King Tatius had
+      vowed there.
+    quotes:
+      - text: "to build a temple of Jupiter on the Tarpeian"
+        page: 231
+      - text: "the father had made the vow and the son had fulfilled it"
+        page: 231
+      - text: "belong wholly to Jupiter and his temple"
+        page: 231
+    names: [Jupiter, Tarquinius, Tatius]
+  - id: l1-55-3
+    work: history
+    passage: "1.55.3–4"
+    volume: livy-1
+    pages: [231]
+    topics: [myth, worship]
+    story: temple-on-the-capitol
+    says: >-
+      The gods show the greatness of the empire at the start of the
+      work. The birds allow all the other shrines to be removed, but not
+      that of Terminus. It is taken to mean that the whole kingdom will
+      be firm and steadfast.
+    quotes:
+      - text: "they refused their consent for the shrine of Terminus"
+        page: 231
+      - text: "of all the gods he alone was not called away from the place consecrated to him, meant that the whole kingdom would be firm and steadfast"
+        page: 231
+    names: [Terminus]
+    note: >-
+      Jupiter is not named in these sentences; the place is the site of
+      his temple (1.55.2).
+  - id: l1-55-5
+    work: history
+    passage: "1.55.5–6"
+    volume: livy-1
+    pages: [231]
+    topics: [myth, worship]
+    story: temple-on-the-capitol
+    says: >-
+      A second prodigy follows: the men digging for the foundations of
+      the temple are said to find a human head with its features whole.
+      The soothsayers read it as a sign that here will be the citadel of
+      the empire and the head of the world.
+    quotes:
+      - text: "A human head, its features intact, was found, so it is said, by the men who were digging for the foundations of the temple"
+        page: 231
+      - text: "here was to be the citadel of the empire and the head of the world"
+        page: 231
+    names: []
+    note: >-
+      The temple is that of Jupiter (1.55.1–2). The page does not
+      connect the head with the name Capitol.
+  - id: l1-56-1
+    work: history
+    passage: "1.56.1"
+    volume: livy-1
+    pages: [233]
+    topics: [myth, worship]
+    story: temple-on-the-capitol
+    says: >-
+      Intent upon completing the temple, the king calls in workmen from
+      every quarter of Etruria and uses for it the state funds and the
+      labour of the commons.
+    quotes:
+      - text: "Being intent upon completing the temple, the king called in workmen from every quarter of Etruria"
+        page: 233
+      - text: "labourers drawn from the commons"
+        page: 233
+    names: []
+    note: >-
+      The king is the younger Tarquinius, the temple that of Jupiter
+      (1.55.1, scan page 231). Before this (1.55.7–9) Livy says that the
+      spoils of Pometia barely paid for the foundations.
+
+silent:
+  - topic: parents
+    how: "Not found in the 24 hits, in the 35 further pages read whole or in the search of the Latin side"
+  - topic: siblings
+    how: "Not found in the 24 hits, in the 35 further pages read whole or in the search of the Latin side"
+  - topic: consorts
+    how: "Not found in the 24 hits, in the 35 further pages read whole or in the search of the Latin side; Juno is not called his wife on a page that was read"
+  - topic: birth
+    how: "Not found in the 24 hits, in the 35 further pages read whole or in the search of the Latin side"
+  - topic: appearance
+    how: "Not found in the 24 hits, in the 35 further pages read whole or in the search of the Latin side; no image of the god is described"
+  - topic: festivals
+    how: "Not found in the 24 hits, in the 35 further pages read whole or in the search of the Latin side; no feast day of the god is named"
+  - topic: symbols
+    how: "Not found in the 24 hits, in the 35 further pages read whole or in the search of the Latin side as something called his own. The thunderbolt (1.31.8), the oak held sacred by shepherds (1.10.5) and the flint (1.24.9) stand in other entries"
+  - topic: variant
+    how: "Not found in the 24 hits, in the 35 further pages read whole or in the search of the Latin side"

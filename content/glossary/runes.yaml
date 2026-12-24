@@ -1,0 +1,73 @@
+id: runes
+kind: object
+term:
+  en: runes
+  pl: runy
+pantheons:
+  - norse
+claims:
+  - id: g1
+    text:
+      en: An editor of the *Poetic Edda* explains the runes as magic signs, generally carved on wood, and as sung or spoken charms.
+      pl: Edytor *Eddy poetyckiej* objaśnia runy jako magiczne znaki, zwykle ryte w drewnie, oraz jako śpiewane lub wypowiadane zaklęcia.
+    cites:
+      - source: edition-notes
+        work: poetic-edda
+        passage: p. 25
+        volume: poetic-edda
+        pages:
+          - 65
+        quotes:
+          - text: The runes were both magic signs, generally carved on wood, and sung or spoken charms.
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:1d54892b35ff6a92
+  - id: g2
+    text:
+      en: "[[norse/odin|Odin]] takes them up after hanging on a tree for nine nights."
+      pl: "[[norse/odin|Odyn]] podnosi je po tym, jak przez dziewięć nocy wisiał na drzewie."
+    cites:
+      - source: poetic-edda
+        work: hovamol
+        passage: "139–140"
+        volume: poetic-edda
+        pages:
+          - 100
+          - 101
+        quotes:
+          - text: I ween that I hung on the windy tree, Hung there for nights full nine
+            page: 100
+          - text: offered I was To Othin, myself to myself
+            page: 100
+          - text: I took up the runes, shrieking I took them, And forthwith back I fell.
+            page: 101
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:977d3d3c91719813
+flags:
+  - note: 'The English term stood with a capital ("Runes"), although the word is a common noun: the sentences and the Polish term have a small letter, and so has the term of the entry on the aegis. Should the term have one too?'
+    by: checker
+    date: 2026-12-24
+    status: resolved
+    answer: 'Yes: "runes" (standing rule of the owner, 2026-12-24).'
+checked:
+  en:
+    date: 2026-12-24
+    fingerprint: sha256:9bf8ab35f5ef0f2acef448f6e92e42a950ec17c8d69811c57d6f807bd4b6a2dd
+  pl:
+    date: 2026-12-24
+    fingerprint: sha256:96b86ce66e54e3cc27be4f681bde126ec7c6fe2fb52d52b2de2b201b3f9361ff
+    of: sha256:d30b29d6209f3bf99092857cefcbaab4ca8f55baeb75b99103b2d492165bf634
+approvals:
+  en:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:9bf8ab35f5ef0f2acef448f6e92e42a950ec17c8d69811c57d6f807bd4b6a2dd
+    with: norse/odin
+  pl:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:96b86ce66e54e3cc27be4f681bde126ec7c6fe2fb52d52b2de2b201b3f9361ff
+    with: norse/odin

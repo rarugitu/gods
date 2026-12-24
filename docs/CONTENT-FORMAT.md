@@ -143,6 +143,10 @@ testament: # a source id of SOURCES.md
     lamps:
       title: { en: The Lamps, pl: Lampy }
   translator: Translator # optional; printed after "trans." / "przeł."
+  otherTranslators: # optional; the parts of the source that someone else translated
+    - work: lamps # needed when the source holds several works
+      passages: "3–4" # an address or a list of addresses, as a citation writes it
+      translator: Another
 handbook:
   author: { en: Mock, pl: Mock }
   title: { en: Handbook of Invented Gods, pl: Handbook of Invented Gods } # for a source that is one work
@@ -152,11 +156,13 @@ A citation is printed as *author, title, work, passage, translator*, each part w
 
 - The title of a work is set off, in italics on the site. A work of a source that has a `title` of its own is a part of that book (a poem of a collection) and is printed plain after the title: "*Collected*, Part 3".
 - The passage is printed as it is stored. One that opens with a number follows the title after a space ("*The Trials* 1"); any other follows after a comma ("*Ballada o próbach*, stanza 1").
-- The translator follows the word for "translated by", which is an interface text of the site (`notes.translatedBy`: "trans.", „przeł.”).
+- The translator follows the word for "translated by", which is an interface text of the site (`notes.translatedBy`: "trans.", „przeł.”). It is **the translator of the passage cited**: the one of `otherTranslators` whose `passages` hold it, and `translator` everywhere else. A citation that runs over a boundary names both, in the order of the text: "*Eneida* 9.800–10.5, trans. Dmochowski, Jakubowski".
 
 A source needs its entry before the first page cites it. An entry needs at least one of `author`, `title` and `works`. For the listed sources the work ids are those of the passage schemes (`sources/passages/schemes.json`); a test compares the two files (`tests/unit/review-data.test.ts`).
 
-**What an entry cannot say.** It holds one `translator` for the whole source and every language, and nothing about the language of the translation. So a citation cannot name the translator of one part of a source (books 10–12 of the *Eneida*), mark a translation as English or Polish, or name the editor of one volume among the editors' notes. The content guide proposes all three (`CONTENT-GUIDE.md`, sections 11 and 17); each needs an extension of this file's format and is not built.
+**A source with more than one translator.** `passages` compares numbers level by level, and an address of fewer levels holds everything below it: `10–12` is books 10 to 12 of the *Eneida*, `p. 33–45` is thirteen pages. The format check refuses an entry without a main `translator`, a work the source does not have, passages it cannot read, and two parts that overlap; and a citation whose passage it cannot read in a source that has `otherTranslators`, because its translator cannot be told. A test compares every name that is printed with the translators the passage indexes record. Two sources use it: `eneida` (books 10–12: Jakubowski) and `edda-lelewel` (`ed-1828`, pp. 33–45: Brodziński, by the owner's decision, although the next poem, which is Lelewel's, begins at the foot of p. 45: quote that one from p. 46 on).
+
+**What an entry cannot say.** Nothing about the language of the translation. So a citation cannot mark a translation as English or Polish, or name the editor of one volume among the editors' notes. The content guide proposes both (`CONTENT-GUIDE.md`, sections 11 and 17); each needs an extension of this file's format and is not built.
 
 ## 5. Texts, sentences and citations
 
@@ -197,7 +203,7 @@ The text of a page is a list of **claims**. A claim is one sentence:
       quotes:
         - text: Testia his sister counted the trials, and none was lost.
   check: { … } # the pre-check's verdict (section 10)
-  flags: [ … ] # doubts for the owner (section 10)
+  flags: [ … ] # doubts to be settled (section 10)
 ```
 
 A sentence that says nothing about mythology (it only points to another page, say) carries the reason instead of citations:
@@ -263,7 +269,8 @@ What is stored and what is derived:
 | Part of "Testor, *The Trials* 1–2, trans. Translator" | Comes from |
 |---|---|
 | The source and its rank | `source`, looked up in `SOURCES.md` |
-| Author, title of the work, translator | `data/sources.yaml`, by `source` and `work`, in the language of the page |
+| Author, title of the work | `data/sources.yaml`, by `source` and `work`, in the language of the page |
+| Translator | `data/sources.yaml`, by `source`, `work` and `passage` |
 | The passage | `passage`, printed as it is stored |
 | The scan page, for the review sheet and the quote check | `volume` and `pages` |
 | "our translation" after the note of a statement | A statement all of whose sources are in a group with `ourTranslation: true` (`data/source-groups.yaml`): `restsOnOurTranslation` |
@@ -282,7 +289,9 @@ What the check reports about a passage (`RULES` in `tools/lib/content-rules-core
 | `passage-unchecked` | Nothing can be said by the state of the index: the volume is not indexed, or the source has no scheme | note |
 | `passage-check-failed` | The check itself failed: the index is stale, cannot be read, or was written by hand and changed after it was sealed. Nothing is known about the address, so it is never a pass | error, in a draft too |
 
-The site marks "our translation" once per statement, as the PRD words it. The review sheet marks every citation of a group with `ourTranslation`, and lists a statement that rests only on such sources under "Needs your attention".
+In some volumes the line numbers of a text are an estimate on every page. `passage-approximate` then stands on every passage from it and says nothing about the single one, so the content check and the evidence check print one line per file and volume, with the number of passages. Read those passages on their scan pages. The counts and `--json` hold every note, and a note with any other reason is always printed on its own: so is a passage that the index puts on a neighbouring page, where only the margin of error allows the cited one.
+
+The site marks "our translation" once per statement, as the PRD words it. The review sheet marks every citation of a group with `ourTranslation`, and lists a statement that rests only on such sources under "Needs attention".
 
 **Quotes** do two jobs:
 
@@ -308,6 +317,29 @@ The site marks "our translation" once per statement, as the PRD words it. The re
 ```
 
 A quote is plain text: inline marks are not read in it. A quote that runs over a page break is cited as two quotes.
+
+**Verse** keeps its lines where the `text` under `shown.<lang>` has them, in the words of the edition and in our own translation. Write it as a block (`|-`), one line of the poem to a line:
+
+```yaml
+shown:
+  en:
+    text: |-
+      Testus was the first of the sample gods,
+      and he kept the lamp
+```
+
+The page and the review sheet print these lines one under the other. Spaces at the ends of a line and empty lines are dropped. So write prose on one line, or folded (`>-`): a line break in a block is a line break on the page. `shown: { en: {} }` prints the stored `text` as one paragraph, because its line breaks are those of the scan; verse therefore always needs a `text` of its own under `shown`.
+
+**Shown words against stored words.** Where a page shows the words of the edition (no `ours`, in a language of the volume), the content check compares `shown.<lang>.text` with the stored `text`, word by word:
+
+| Code | When | Severity |
+|---|---|---|
+| `shown-differs` | A word is another one, is missing or was added. The finding prints both words and the scan page | warning |
+| `shown-bracketed` | A word stands in square brackets, or words are left out and marked `[...]`: the finding says which stored words the mark stands for. Read them: a "not" can hide there | note |
+
+No finding: punctuation and typographic marks, note marks of the scan, line breaks and words divided at the end of a line, and the spelling changes of the content guide, section 10.1 (as data in `tools/lib/content-spelling.json`). The data is narrower than the list where a change makes another common word (*usnął*, *uznał*; *nie raz*, *nieraz*); such a change is a finding though the list allows it. A corrected recognition error is a finding, because a script cannot tell it from a changed word. The Checker compares the word with the page image and answers the warning in the report of the pre-check. The format has no field for that answer, so the warning stays.
+
+**Text that is never quoted.** A volume may hold words of a translator who is not cleared for use. They are listed in `sources/passages/excluded/` (`sources/PASSAGES.md`, "Text that is never used"): today the stanzas by Genzmer in the German *Jüngere Edda*. A quote taken from one, shown or not, is an error in a draft too (`quote-excluded`), here and in the evidence files; the prose beside it may be quoted.
 
 **A quote from a volume without recognised text.** The fetch plan marks a scan that has no text in the library (`"text": "none"`: the two scans of Lelewel's *Edda*). No script can find a quote there, so the quote is read from the page image and says so:
 
@@ -347,6 +379,10 @@ domains:
 symbols:
   - id: staff
     name: { en: checkered staff, pl: laska w kratę }
+    cites: [ … ]
+  - id: mountain
+    name: { en: Mock Mountain, pl: Góra Atrap }
+    ref: glossary:mock-mountain # optional: the symbol's glossary entry, whether it exists yet or not
     cites: [ … ]
 
 relatives:
@@ -404,9 +440,11 @@ Rules the format check enforces:
 
 - **Ids.** The ids of claims, myths, variants, symbols and relatives share one space in the file and are unique in it. A statement is addressed as *file key* + *id* (`testian/testus` `s1`); a domain as `domain:<id>`.
 - **Relatives.** `name` is always given, so the page reads the same before and after the relative gets a page. When `ref` leads to a file that exists, the name must be that file's main name in each language. `ref` is a god or group page or a glossary entry.
+- **Symbols.** A symbol may have a `ref` too, to a glossary entry only (`glossary:<id>`). It is held to the same rule: when the entry exists, the name of the symbol must be the entry's term in each language; when it does not, the reference is listed as a note and the name is plain text until it does. The site and the review sheet show it as a link. A page that names an entry this way refers to it, as one whose sentence links to it does, so the entry may be approved `with` that page.
 - **Variants.** `of` names something of the main version: not a variant, not a claim inside one, not a relative marked with a `variant`. "The main version cites the highest-ranked source" is then a comparison of two sets of citations: those of what `of` names (for a myth, all its claims) and those of the variant's own claims and of the relatives marked with it. The loader gives both sets (`variantTargets`, `variantStatements`, `bestRank`).
 - **Family trees** (phase 2) read `relatives`: the entries without `variant` are the main line, those with one are the other versions, each with its source.
 - **The page template** is: `original`, `otherNames`, `domains`, `symbols`, `relatives`, `myths`, `variants`, `image`, and the `sections` its pantheon lists in `pantheons.yaml`. `name` and `summary` are always needed. A part is either filled or listed in `notKnown`, never both; a part that is neither is *missing* and the page is not done (`templateStatus`). The site prints "not known from the sources" for a part listed in `notKnown`.
+- **Names of the other pantheon.** In sentences, titles, and the names of symbols and relatives, a name that belongs only to a god of a pantheon paired with the page's own is a warning (`name-other-pantheon`, from the content check). Two pantheons are paired by the relatives that lead from one to the other. The names come from the pages and from the name map (`sources/names/`), with the inflected forms these give; a form that no data gives is not found. No finding: a name both pantheons share, the page's own names and `otherNames`, a relative of the kind that pairs the two, a reference to that god's page, the title of a work (`*…*`) and a quote.
 - A Roman page with one line that points to the Greek page is a claim with a reference, cited or `exempt` as the content guide says.
 
 ## 7. Glossary entry
@@ -434,8 +472,9 @@ claims: # short; each cited
 
 approvals:
   en:
+    by: checks # who gave it: checks | owner (section 10)
     date: 2026-12-23
-    fingerprint: sha256:5c1f… # section 10
+    fingerprint: sha256:5c1f…
     with: testian/testus # the page it was approved with: the page that first needed it
 ```
 
@@ -447,7 +486,7 @@ A glossary entry belongs to no pantheon, so a reference in it always names the p
 
 ```yaml
 id: testus-statue
-file: testus-statue.png # an id and .jpg, .jpeg, .png, .webp, .avif or .svg
+file: testus-statue.png # the id and .jpg, .jpeg, .png, .webp, .avif or .svg
 title: # of the work
   en: Testus with his staff
   pl: Testus z laską
@@ -474,6 +513,16 @@ ai:
   prompt: A woman counting beside a lamp, in the style of an engraving.
   cites: [ … ] # optional: the attributes shown, as the sources describe them
 ```
+
+**The size of the file.** Store the largest file the institution offers, up to about 4,000 pixels on the long side, and do not change it: the approvals cover its sha256. The site does not serve a large file: the build makes smaller versions of it (`tools/lib/images.ts`), and the page lets the browser choose one:
+
+| Stored image | What the site serves |
+|---|---|
+| wider than 1600 pixels | `<id>.480.webp`, `<id>.960.webp`, `<id>.1600.webp` |
+| up to 1600 pixels wide | the widths of that list below its own, and its own width: `testus-statue.png` of 1000 pixels gives `testus-statue.480.webp`, `testus-statue.960.webp`, `testus-statue.1000.webp` |
+| an SVG | the stored file, as it is |
+
+`<id>` is the id of the record, which is also the name of the stored file (the format check holds them together). A version is the whole picture: nothing is cut, sharpened or enlarged. Its colours are converted to sRGB by the profile of the file, and everything else in the file (EXIF, texts, the profile) is left out. An SVG keeps what is in it.
 
 `origin` and `institution` are needed unless the image is AI-generated; `ai` is needed when it is, and an error when it is not.
 
@@ -522,7 +571,7 @@ The sentences of a plain page are claims too, each with its id, so that they are
 
 ### The pre-check's verdict
 
-Everything that carries citations (a claim, a domain, a symbol, a relative) may carry the verdict of the pre-check:
+Every statement (a claim, a domain, a symbol, a relative) may carry the verdict of the pre-check:
 
 ```yaml
 check:
@@ -532,7 +581,7 @@ check:
   fingerprint: sha256:3f0c2a9d51b7e846 # of what was checked
 ```
 
-The `fingerprint` ties the verdict to what the checker compared: the statement in the default language, its citations (source, work, passage, volume, pages) and its quoted passages. It is `sha256:` and the first 16 hex digits of a sha256, and is printed by
+The `fingerprint` ties the verdict to what the checker compared: the statement in the default language (of a relative or a symbol its `ref` too), its citations (source, work, passage, volume, pages) and its quoted passages. It is `sha256:` and the first 16 hex digits of a sha256, and is printed by
 
 ```
 node tools/content/validate.ts --check-fingerprint <file key> <ref>
@@ -540,34 +589,97 @@ node tools/content/validate.ts --check-fingerprint <file key> <ref>
 
 When the sentence, a citation or a quoted passage changes afterwards, the stored fingerprint no longer matches and the verdict is **stale** (`checkState`). A translation, a flag or what pages show of a quote does not make it stale.
 
-**An approved file has a current verdict on every statement that needs one.** A statement needs a verdict when it carries citations and is not a name form: a claim with `cites`, a domain, a symbol, a relative. An exempt sentence and a sentence of a page about the site carry no citations and need none. In a file that carries an approval, the content check fails for a verdict that is missing (`verdict-missing`), stale (`verdict-stale`) or `not-supported` (`verdict-not-supported`), in draft mode and in release mode alike, and the file is not ready for the release. In a file without an approval a missing verdict is not reported while the page is written, and is a warning in release mode. So a verdict cannot be taken out of an approved file to hide that it went stale.
+**An approved file has a current verdict on every statement that needs one.** A statement needs a verdict when it carries citations and is not a name form: a claim with `cites`, a domain, a symbol, a relative. An exempt sentence and a sentence of a page about the site carry no citations and need none for this rule; an approval by the checks asks for one on them too (below). In a file that carries an approval, the content check fails for a verdict that is missing (`verdict-missing`), stale (`verdict-stale`) or `not-supported` (`verdict-not-supported`), in draft mode and in release mode alike, and the file is not ready for the release. In a file without an approval a missing verdict is not reported while the page is written, and is a warning in release mode. So a verdict cannot be taken out of an approved file to hide that it went stale.
+
+**What `supported` means without a citation.** Of an exempt sentence: the reason in `exempt` holds, and the sentence states nothing about mythology. Of a sentence about the site: it agrees with `PRD.md`, `PLAN.md` and the site as it is. The checker says so with the same block, and the `fingerprint` is computed in the same way.
 
 A verdict is the checker's, never the owner's. It is not part of what an approval covers, and a new verdict never makes a stale approval valid again.
 
 ### Flags
 
-A flag is a doubt put to the owner. It may stand on a statement or on the file as a whole.
+A flag is a doubt that somebody has to settle. It may stand on a statement or on the file as a whole. Questions of content are settled by the recommended option, by a standing rule of the owner (`CONTENT-GUIDE.md`, section 17).
 
 ```yaml
 flags:
-  - note: Is the present tense acceptable here? # in words for the owner
+  - note: Is the present tense acceptable here? # in plain words, with a recommendation
     by: checker # optional: the role that raised it
     lang: pl # optional: the language whose text it is about
     date: 2026-12-23
     status: resolved # open | resolved
-    answer: Yes, summaries are written in the present tense. # optional: what the owner decided
+    answer: Yes, summaries are written in the present tense. (standing rule of the owner, 2026-12-24) # what was decided, and by whom or by which rule
 ```
+
+An open flag stands against an approval by the checks in the language it names; one that names no language stands against every language.
+
+### The stamp of a checker
+
+A verdict is about one statement. A page has more on it: names, titles, headings, other spellings, terms, the quotes as shown and our own translations of them, the place of a variant, the order of it all; and a translation or an image record has no verdicts at all. So the last act of a checker is a stamp on the file, one for each language:
+
+```yaml
+checked:
+  en:
+    date: 2026-12-24
+    fingerprint: sha256:9d4be0f1… # what validate.ts --fingerprint prints for "en"
+  pl:
+    date: 2026-12-24
+    fingerprint: sha256:41c7a2e8… # the same for "pl"
+    of: sha256:77b09f3d… # what it was compared with: the English text and the stored quotes it shows
+```
+
+It says: a fresh checker has read everything a reader of this language sees of this file, as it is now, and stands by it. The Checker of the pre-check gives it in the default language, the agent of the language check in any other.
+
+```
+node tools/content/stamp.ts <file key> <language>
+```
+
+The tool refuses while a text is missing, while a flag is open that names the language or none, and in the default language while a statement has no current verdict `supported`; also when the file has a current stamp already. **Only the checker runs it**, never the Drafter, the Translator or the session; `approve.ts` never writes a stamp.
+
+| State (`stampState`) | Means |
+|---|---|
+| current | The text is the one that was read; for a translation, the text in the default language too |
+| stale | The text has changed since. In the default language also when the evidence of a citation has |
+| outdated | A translation only: its own text is the same, but what it was compared with (`of`) has changed: the text in the default language, or a stored quote it shows |
+
+`of` is `textFingerprint(doc, <language of the translation>)`: what a reader sees in the default language and the **stored `text` of every quote that has a `shown` in the language of the translation**, because the shown words are made from it. The volume, the scan pages and the quotes that the translation does not show stay out. So a corrected scan page does not send a translation back to be checked; a changed sentence, title or shown quote does, and so does a stored quote behind a modernised spelling or a translation of our own. The content check warns of a stamp that is not current (`stamp-stale`). No fingerprint covers a stamp. The format check asks for `of` on a translation and refuses it in the default language.
 
 ### Approvals and fingerprints
 
-Only the owner approves. An approval is recorded per file and language:
+An approval is recorded per file and language, and says who gave it:
 
 ```yaml
 approvals:
   en:
+    by: checks # checks | owner; needed on every approval
     date: 2026-12-23
     fingerprint: sha256:9d4be0f1… # sha256: and 64 hex digits
 ```
+
+| `by` | Means | Counts while |
+|---|---|---|
+| `checks` | A separate checker read the text, found every statement supported and stamped it, and all checks passed. **No person is said to have read the text** | the fingerprint matches **and** every condition below holds |
+| `owner` | The owner approved this text in plain words | the fingerprint matches |
+
+By the owner's decision of 2026-12-24 files are approved by the checks (`PRD.md`, section 7; `PLAN.md`, section 12, decision 9). `by: owner` stays for what the owner has approved in person, and no tool writes it.
+
+**The conditions of an approval by the checks** (`approvalConditions`):
+
+1. The file holds every text of the language.
+2. In the default language: **every statement has a current verdict `supported`**, exempt sentences and sentences about the site included, for nobody else reads those. `partly` is not enough, with a flag or without.
+3. **The stamp of a checker is current**: on this very text and, for a translation, on the text in the default language as it is now. It covers what has no verdict: name forms (which mostly have no citation either), titles, headings, terms, shown quotes, alt texts and every translation.
+4. In any other language: the approval in the default language counts.
+5. No flag is open that names the language or names none.
+6. An image: the record has its origin, its institution, its licence, its alt text in the language, and the image file. An **AI-generated image** has no origin that a check could rely on, so only the owner can approve it.
+7. A god or group page: every part of the template is filled or listed in `notKnown`.
+
+The content check, the site and the tools ask the same question (`approvalState`) in every run. When one no longer holds, the approval does not count: the check fails (`approval-conditions`, in draft mode and in release mode), the file is not public, and a public build stops.
+
+**Recording one:**
+
+```
+node tools/content/approve.ts <file key> <language>
+```
+
+The tool writes `by: checks`, the date, the fingerprint and, for a glossary entry, `with`, and changes no other line. It refuses and names what is missing while a condition does not hold, while the format check fails, while the file has an error of the content check **by the rules of the release**, or while the addresses of citations cannot be checked. What concerns another language only, and the missing approval of the image, do not hold it back. The warnings that are left are printed. An approval that counts is left as it is, whoever gave it. One that no longer counts is replaced, also one by the owner: the new approval is the checks'. `--dry-run` writes nothing; `--with <pantheon>/<god>` names the page of a glossary entry, which is otherwise found by the rule of the review sheets. Both tools read the new text with the loader before they touch the file, put it in place in one step, and leave a file alone that was edited in the meantime. What no script can see is who gave the verdicts and the stamp: that the checker was a fresh agent is for the session to see to (`.claude/skills/god-page/SKILL.md`).
 
 ```
 node tools/content/validate.ts --fingerprint <file key> <language>
@@ -579,7 +691,7 @@ What a reader sees, in every language:
 
 | File | Covered |
 |---|---|
-| God or group page | id, pantheon, type; the main name in the language; the original form and the other spellings with their tags; domains; symbols and relatives (ids, kind, name in the language, `ref`, `variant`); every claim of the summary, the myths, the variants and the sections (id, sentence in the language); the titles in the language; variant ids and `of`; `notKnown`; the id of the image; and **every citation** of all of these |
+| God or group page | id, pantheon, type; the main name in the language; the original form and the other spellings with their tags; domains; symbols and relatives (ids, kind, name in the language, `ref`, `variant`; a symbol without a `ref` counts exactly as before symbols could have one); every claim of the summary, the myths, the variants and the sections (id, sentence in the language); the titles in the language; variant ids and `of`; `notKnown`; the id of the image; and **every citation** of all of these |
 | Glossary entry | id, kind, term in the language, original form, other spellings, pantheons, the claims and their citations |
 | Image record | id, file name, **the sha256 of the image file**, title, creator, date, origin, licence, institution, credit and alt text in the language, `aiGenerated`, the AI tool and the citations of an AI image |
 | Plain page | id, place, pantheon, subject, title, every block and claim in the language, and their citations |
@@ -594,11 +706,11 @@ Of a citation it covers, in every language: source, work, the passage in the lan
 
 This holds wherever a file carries citations: the name forms, domains, symbols, relatives and claims of a god or group page; the name forms and claims of a glossary entry; the claims of a plain page; the citations of an AI image.
 
-Why the two differ: the review in the default language is the **claim review**. The owner checks every statement against the passages quoted on the sheet and approves the page claim by claim (`PRD.md`, section 7). So that approval is given for the passages as much as for the sentences, and it must not outlive them: when a stored passage is replaced, or a citation is pointed at another volume or scan page, the approval in the default language is **stale** and the owner approves again. The review in every other language covers language and name forms only. Its fingerprint covers what the reader sees and nothing of the evidence, so a corrected scan page does not send a translation back to the owner; the translation waits all the same, because a language is approved only after the default one (`approval-order`).
+Why the two differ: the check in the default language is the **claim review**. The checker compares every statement with its passages (`PRD.md`, section 7). So that approval is given for the passages as much as for the sentences, and it must not outlive them: when a stored passage is replaced, or a citation is pointed at another volume or scan page, the approval in the default language is **stale**, and the file is checked and approved again. The review in every other language covers language and name forms only. Its fingerprint covers what the reader sees and nothing of the evidence, so a corrected scan page does not send a translation back to be checked; the translation waits all the same, because a language is approved only after the default one (`approval-order`).
 
 Which language is the default one is data. The loader writes it on every file it returns (`defaultLanguage`), and `coversEvidence(file, language)` says whether a fingerprint covers the evidence. No language is named in the code.
 
-**Not covered, in any language:** the texts of other languages; `check`; `flags`; `approvals`; the reason in `exempt`. Verdicts and flags are notes on the text, not part of it: the rule above guards the verdicts of an approved file.
+**Not covered, in any language:** the texts of other languages; `check`; `flags`; `checked`; `approvals`; the reason in `exempt`. Verdicts and flags are notes on the text, not part of it: the rule above guards the verdicts of an approved file.
 
 **Not covered, in a language other than the default one:** the place of a passage in the library (`volume`, `pages`, a quote's `page`); the `fromImage` mark; quotes the language does not show; and the stored words of a quote for which the language shows words of its own.
 
@@ -608,14 +720,17 @@ The canonical JSON has its keys in code-point order and no white space; its stri
 
 | State | Means | Function |
 |---|---|---|
-| approved | An approval is recorded for the language and its fingerprint matches the text and, in the default language, the evidence | `isApproved`, `approvalState` |
+| approved | An approval is recorded for the language and its fingerprint matches the text and, in the default language, the evidence. If the checks gave it, its conditions hold | `isApproved`, `approvalState` |
 | stale | An approval is recorded, but the text has changed since, or in the default language the evidence of a citation has | `approvalState`, `approvalSubject` |
+| unmet | The checks approved the text as it is, but a condition of such an approval does not hold | `approvalState`, `approvalConditions` |
 | publishable | The file is approved in the language, and so is the image a god or group page shows | `isPublishable` |
 | ready | The file is publishable in **every** language of the site | `isReady` in `src/lib/visibility.ts` |
 
 **The public site shows a file only when it is ready.** The PRD says that a page is ready when both languages are approved, so a page approved in one language stays off the public site in every language, and the language switch never leads to a text nobody approved. The loader answers per language (`isPublishable`, `publicVisibility`); the site asks it of every language (`isReady`, `visibility`), and a reference to a file that is not ready shows its plain words.
 
 An approval can be recorded only for a language in which the file holds every text. A glossary entry's approval also names the page it was approved with (`with`).
+
+**A translation cannot lag behind.** The fingerprint of a translation covers the translation alone. When the default text is changed and approved again, it is the `of` of the stamp that no longer matches: an approval of the translation by the checks then does not count until a checker has compared the two again and stamped the translation.
 
 ## 11. The format check
 
@@ -640,7 +755,7 @@ The file, the line where it is known, the path inside the file, what is wrong an
 
 When a data file has a problem, the content files are not checked until it is corrected: they would fail by the hundred for the same cause. A file that fails the shape check is reported once; references to it from other files are not reported again.
 
-**What it leaves to the content checks** (`PLAN.md`, section 8), which are built on the same loader: that quotes are found word for word in the library on the cited pages; that the volume serves the cited source; that the main version cites the highest-ranked source; that approvals and verdicts match the text; that an approved file has a verdict on every statement that needs one; that every page is written and approved in every language; that every part of the template is filled or marked; that an image record is complete in every language.
+**What it leaves to the content checks** (`PLAN.md`, section 8), which are built on the same loader: that quotes are found word for word in the library on the cited pages; that the volume serves the cited source; that the main version cites the highest-ranked source; that approvals and verdicts match the text, and that the conditions of an approval by the checks hold; that an approved file has a verdict on every statement that needs one; that every page is written and approved in every language; that every part of the template is filled or marked; that an image record is complete in every language.
 
 Two lists are notes, not problems: files that are not written in every language yet, and references to pages that do not exist yet.
 
@@ -650,7 +765,7 @@ Two lists are notes, not problems: files that are not written in every language 
 
 **A language:** add it to `data/languages.yaml`, add its label to every entry of the other data files, and give the site its interface texts (`src/i18n/<code>.yaml`). Existing pages are then "not written in it yet" and their approvals in the other languages stay valid; each page is translated by adding its texts in the new language.
 
-**Another default language** is a different matter. The fingerprint of the default language covers the evidence (section 10), so moving `default: true` changes the fingerprints of every file with citations in both languages concerned: those approvals become stale, and the owner approves again, the new default language claim by claim.
+**Another default language** is a different matter. The fingerprint of the default language covers the evidence (section 10), so moving `default: true` changes the fingerprints of every file with citations in both languages concerned: those approvals become stale, and the files are checked and approved again, the new default language claim by claim.
 
 Neither a pantheon nor a language takes a change to the code. A test does both on the sample content (`tests/unit/content.test.ts`: `extended/` laid over `sample/`), and another fails if the code of the content tools (`tools/lib/content*.ts`, `tools/lib/review*.ts`, `tools/lib/scan-links.ts`, `tools/content/`) names a pantheon, a domain, a kind of relation or a language of the site, by its code or by its name.
 
@@ -665,7 +780,7 @@ const model = loadContent(); // or loadContent(root), or loadContent({ root, vol
 assertNoProblems(model); // throws a ContentError that lists every problem
 ```
 
-`loadContent` never throws for a fault in the content: every fault is in `model.problems`. A file that fails the shape check is left out of the model and named in `model.unreadable`. The code is split by job: `content.ts` (the loader, and everything re-exported), `content-schema.ts` (shapes and types), `content-yaml.ts` (YAML, places, messages), `content-data.ts` (data files), `content-checks.ts` (the checks of one file), `content-model.ts` (the questions below), `content-inline.ts` (inline marks), `content-walk.ts` (walking over a file), `content-fingerprint.ts` (fingerprints).
+`loadContent` never throws for a fault in the content: every fault is in `model.problems`. A file that fails the shape check is left out of the model and named in `model.unreadable`. The code is split by job: `content.ts` (the loader, and everything re-exported), `content-schema.ts` (shapes and types), `content-yaml.ts` (YAML, places, messages), `content-data.ts` (data files), `content-checks.ts` (the checks of one file), `content-approvals.ts` (stamps, and which approvals count), `content-model.ts` (the other questions below), `content-inline.ts` (inline marks), `content-walk.ts` (walking over a file), `content-fingerprint.ts` (fingerprints).
 
 | Need | Use |
 |---|---|
@@ -673,7 +788,7 @@ assertNoProblems(model); // throws a ContentError that lists every problem
 | The files | `model.gods` (by `<pantheon>/<id>`), `glossary`, `images`, `plainPages` (by id); `docByKey`, `allDocs`, `pagesOfPantheon`, `introductionOf` |
 | Languages of a file | `languagesOf`, `missingLanguages` |
 | Addresses and links | `pathOf`, `resolveInline`, `resolveRef`, `parseInline`, `inlineToPlain` |
-| Approvals | `fingerprint`, `coversEvidence`, `hasCoveredEvidence`, `approvalState`, `approvalSubject`, `isApproved`, `isPublishable`, `publicVisibility` |
+| Approvals | `fingerprint`, `coversEvidence`, `hasCoveredEvidence`, `approvalState`, `approvalSubject`, `isApproved`, `approvalConditions`, `stampState`, `stampConditions`, `textFingerprint`, `isPublishable`, `publicVisibility` |
 | Statements and citations | `citables`, `claimLists`, `citeLists`, `citableText`, `citationParts`, `formatCitation`, `shownQuotes`, `shownQuotesOf`, `restsOnOurTranslation` |
 | Ranks and variants | `rankOf`, `bestRank`, `variantTargets`, `variantStatements` |
 | Verdicts | `checkFingerprint`, `checkState` |

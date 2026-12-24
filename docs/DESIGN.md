@@ -1,0 +1,130 @@
+# Design
+
+Status: version 1.0, 2026-12-24 (task 3.2). The owner has picked the design; section 7 lists what is still open.
+
+The design follows section 10 of [`PRD.md`](PRD.md): museum-like and light, calm light pages, serif headings, artworks as the centrepiece, one accent colour per pantheon, usable on a phone, WCAG 2.2 AA. Plain CSS, no framework, no scripts.
+
+## 1. The design, "Gallery"
+
+A room of a museum. A band in a pale tint of the pantheon's colour is the wall: the name and the summary on the left, the artwork in a white mount on the right, its label below. Under it, facts stand in columns and the myths as panels, two beside each other. Headings and quotes are in a sharp display serif, Noto Serif Display, the text in a plain sans serif, Source Sans 3.
+
+- **Good at:** the first screen of a desktop says who the god is and shows the artwork whole. Facts and myths are quick to scan. Each mythology has a room of its own colour.
+- **Weak at:** the artwork's column is 27 rem wide on a desktop, so a wide painting comes out small. The display serif has very fine strokes, so it is for large sizes only.
+
+The page of Zeus is about 4,720 px long at a width of 1280 px. On a phone it is about 10,450 px long, of which about a third is the list of sources, and it opens with the name and the artwork.
+
+Two designs were proposed at gate G3: A, "Catalogue", a printed exhibition catalogue in one old style serif, and B, "Gallery". The owner picked B, with its three accent colours, on 2026-12-24. A is deleted; it is in the history of the repository.
+
+Every page wears the design, the public "coming soon" page included. `npm run dev` shows the draft preview in it, `npm run build:draft` builds every page into `dist-draft/`.
+
+## 2. Where things are
+
+| Path | What it holds |
+|---|---|
+| `src/styles/tokens.css` | The values: every colour, font, size and space, by name |
+| `src/styles/accents.css` | The accent colour of each pantheon, as data |
+| `src/styles/global.css`, `content.css` | The structure of all pages and of the content pages, in the cascade layer `base`; `base.css` and `content-base.css` put them there |
+| `src/styles/design.css` | The look: it places the parts of a page. Not in a layer, so it wins over the structure |
+| `src/styles/fonts.css` | Which font file draws which characters |
+| `src/fonts/` | The font files, their origin and licences |
+
+## 3. Values
+
+Every colour, size and space is a custom property on `:root`. Styles use the names, not the numbers.
+
+**Colour**
+
+| Name | Value | Used for |
+|---|---|---|
+| `--color-page` | `#ffffff` | The page |
+| `--color-surface` | `#f1f2f3` | Notices, the place a link has led to |
+| `--color-wall` | 17% accent in white | The band behind name and artwork |
+| `--color-text` | `#16181b` | Text |
+| `--color-text-muted` | `#4b5056` | Labels, credits |
+| `--color-line` | `#82878d` | Rules that carry structure |
+| `--color-hair` | `#d2d6da` | Rules that only decorate |
+
+**Accent, one per pantheon:** `accent-greek` `#1f4b7a` (blue), `accent-roman` `#8a2430` (deep red), `accent-norse` `#245746` (dark green). `content/data/pantheons.yaml` names the colour of each pantheon, and the page carries that name in `data-accent`. A page of no pantheon, or of one whose colour has no value yet, gets a neutral grey. A new colour is one value and one rule in `accents.css`.
+
+**Type**
+
+| Name | Phone / desktop | Used for |
+|---|---|---|
+| `--text-title` | 75 / 144 px | The god's name. One with a word of more than six letters gets a size that follows the room it has, so that it stays on one line |
+| `--text-part` | 36 / 48 px | Myths, Relatives, Sources |
+| `--text-story` | 24 / 28 px | The title of a myth |
+| `--text-lead` | 19 / 21 px | The summary |
+| `--text-body` | 17 / 18 px | Text |
+| `--text-small` | 15 px | Labels, credits |
+| `--text-note` | 14 px | The notes, the label of the artwork |
+
+**Line length:** 38 rem, about 70 to 80 characters. **Space:** six steps, `--space-1` (4 px) to `--space-6` (64 px).
+
+## 4. The parts of the god page
+
+In the order of reading: pantheon, name and original form; artwork; summary; the quotes of the summary; domains, symbols, other spellings; relatives; myths; other versions; the sections of the pantheon's template (worship, festivals); sources. The numbers of the notes follow this order.
+
+| Part | Component | Rule |
+|---|---|---|
+| Artwork and label | `Figure.astro` | Title, creator and date, then credit, licence and origin. An AI image says so in bold. The browser picks one of the sizes the build makes (section 6). No image yet: a grey field marked as a placeholder, in the draft build only |
+| Quote | `Quotes.astro`, `Quote.astro` | Set apart by its letters and a rule, never by colour alone, always with its passage. Our own translation is marked |
+| Note mark | `NoteMark.astro` | A raised number in the accent colour, read out as "Note 12". It never opens up the lines or starts one |
+| Sources | `Notes.astro` | One note per cited statement; the arrow leads back |
+| Short lists | `LabelList.astro` | A symbol gets its capital from the page, the file stays as it is |
+| Other spellings | `Name.astro` | Names of one language stand together, the language said once |
+| Other versions | `GodPage.astro` | A version without a title of its own gets no heading |
+| Not known | `Part.astro` | "Not known from the sources." in the place of the part |
+
+The family tree (phase 2), lists, search and the error link (M4) have no place marked on the page. The tree would follow the relatives; the error link would follow the sources.
+
+## 5. Rules
+
+1. **Colour never carries meaning alone.** Links in text are underlined, and the pantheon is named in words.
+2. **Contrast:** 4.5:1 for all text, on the page, the surface and the wall, for every accent.
+3. **Focus** is a ring of 3 px in the accent colour, on everything that takes it.
+4. **Targets** are at least 24 by 24 px, or part of a sentence.
+5. **Nothing scrolls sideways** from 320 px up, except a wide table inside its own frame.
+6. **Foreign words carry their language** (`lang`), and every letter is drawn by the site's fonts.
+7. **Movement:** one, the skip link sliding in, and none when the reader asks for reduced motion.
+8. **Print:** no navigation, draft notice or wall; smaller sizes; sources in two columns.
+9. **The display serif** is for headings and quotes, not below 21 px.
+10. **No inline styles, no outside requests.**
+
+## 6. Fonts, weight and checks
+
+Every file is self-hosted under the SIL Open Font License 1.1: see [`src/fonts/README.md`](../src/fonts/README.md). The site publishes the licence texts with the fonts, in `public/fonts/`. What a first visit to the page of Zeus downloads, without its artwork:
+
+| | Fonts | Page and styles |
+|---|---|---|
+| English | 129 kB | 11 kB |
+| Polish | 211 kB | 12 kB |
+
+**The artwork** is served as WebP, 480, 960 and 1600 px wide, made by the build from the stored file ([`CONTENT-FORMAT.md`](CONTENT-FORMAT.md), section 8). `srcset` offers them and `sizes` says how wide the design shows the artwork: 25.5 rem on a desktop (the column of 27 rem without the white mount), 26.5 rem below 60 rem, the width of the window less 4.5 rem on a phone. `width` and `height` keep its place free while it loads. A width changed in `design.css` is changed in `imageSizes` or `shownSize` (`src/lib/views.ts`) too. The coin of Zeus:
+
+| File | Size | Loaded, for example, by |
+|---|---|---|
+| 480 px | 34 kB | A desktop with an ordinary screen |
+| 960 px | 101 kB | A phone 390 px wide with a threefold screen; a desktop with a double one |
+| 1600 px | 207 kB | A larger phone, in a browser that always rounds up |
+
+| Check | Where |
+|---|---|
+| Every character of the name map, the guide's name tables, the content files and the interface texts, and all of polytonic Greek, Old Norse, macrons and Polish, has a glyph in every family and style | `tests/unit/fonts.test.ts` |
+| Contrast of every pair of colours for every accent; every pantheon has an accent | `tests/unit/design-values.test.ts` |
+| On the page of Zeus: axe (WCAG 2.2 A and AA) at 390 and 1280 px, no sideways scrolling at 320, 390, 768 and 1280 px, a visible focus on every link, no letter drawn by a font of the system. With other content put into that page: room for the name of each of the 42 gods in both languages, Latin set with its own letters, a tall artwork, the grey field of a missing one, a section, words longer than a column | `tests/browser/design/` |
+| `sizes` is the width the artwork has, from 320 to 1280 px; nothing moves while it loads; a phone loads one file, under 250 kB and sharp | `tests/browser/design/` |
+| A version is the whole picture in its own colours, with no text inside, and the same bytes each time | `tests/unit/images.test.ts` |
+| The public build holds the images of approved pages only, each as the build makes it of the approved file | `tools/check/built-site.ts` |
+| No letter of a public page is drawn by a font of the system | `tests/browser/own-fonts.spec.ts` |
+| The public build holds no font file but copies of those `src/styles/fonts.css` loads, and nothing packed into a stylesheet | `tools/check/built-site.ts` |
+
+A limit for the size of a page is set in task 4.8.
+
+## 7. The owner's decisions
+
+- [x] **Which design:** B, "Gallery" (gate G3, 2026-12-24).
+- [x] The three accent colours (2026-12-24).
+- [x] The artwork of Zeus: the silver coin of the Cleveland Museum of Art (task 3.4, 2026-12-24). A page without an artwork still shows the grey field, in the draft only.
+- [ ] The two draft-only texts of the placeholder (`draft.placeholder`, `draft.placeholderCaption` in `src/i18n/`).
+
+Assumed by Claude: the artwork comes before the summary; a version without a title gets no heading.

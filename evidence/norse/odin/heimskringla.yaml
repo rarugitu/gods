@@ -1,0 +1,833 @@
+god: norse/odin
+source: heimskringla
+harvested: 2026-12-24
+
+search:
+  - how: "node tools/sources/find.ts norse/odin --source heimskringla --content text: 70 hits (68 sure, 2 to read), all read in context. The 70 stand on the pages of the Ynglinga Saga. One is the title of the saga, seven are margin titles, nine stand in Laing's footnotes; his words are not harvested here (rule 6)."
+  - how: "The Ynglinga Saga was read whole (heimskringla-1, scan pages 240–285), with the verses and the footnotes."
+  - how: "The 2 hits to read are Horva on scan page 262: a verse and the footnote on it. The verse is kept with a note (y28)."
+  - how: "The 199 hits of --content notes (Laing's dissertation and notes, and the later sagas, which have no address) were counted, not read. The later sagas cannot be cited."
+  - how: "The page images of scan pages 241 and 246 were looked at for the names Ve and ghost-sovereign."
+coverage: full
+unread: ""
+
+passages:
+  - id: y2a
+    work: ynglinga-saga
+    passage: "2"
+    volume: heimskringla-1
+    pages: [241]
+    topics: [worship, variant]
+    says: >-
+      In Asaland, the country east of the Tanaquisl in Asia, the chief city
+      was Asgaard. In it was a chief called Odin, and it was a great place
+      for sacrifice. Twelve temple godars, called Diars or Drotners,
+      directed the sacrifices and judged the people.
+    quotes:
+      - text: "In that city was a chief"
+        page: 241
+      - text: "called Odin, and it was a great place for sacrifice."
+        page: 241
+      - text: "should both direct the sacrifices, and also judge the people."
+        page: 241
+    names: [Odin, Asgaard, Asaland, Asaheim, Diars, Drotners]
+    note: >-
+      Disagrees with the Eddas on what Odin is: here he is a human chief in
+      a city in Asia; in prose-edda gylfe 6 he and his brothers are rulers
+      of heaven and earth. The saga keeps to this view throughout; the later
+      entries do not repeat it. Prose-edda foreword 8–13 also brings him
+      from Asia as a man.
+
+  - id: y2b
+    work: ynglinga-saga
+    passage: "2"
+    volume: heimskringla-1
+    pages: [241]
+    topics: [domains, worship]
+    says: >-
+      Odin was a great and far-travelled warrior who conquered many kingdoms
+      and won every battle. His people believed that victory belonged to
+      him. Before he sent men into battle or on an expedition he laid his
+      hand on their heads and called down a blessing on them. In danger by
+      land or sea they called upon his name and thought that they got
+      comfort and aid by it. He was often away on journeys for many seasons.
+    quotes:
+      - text: "It was the belief of his people that victory belonged to him in every battle."
+        page: 241
+      - text: "he first laid his hand upon their heads, and called down a blessing upon them"
+        page: 241
+      - text: "whenever they fell into danger by land or sea, to call upon his name"
+        page: 241
+    names: [Odin]
+
+  - id: y3
+    work: ynglinga-saga
+    passage: "3"
+    volume: heimskringla-1
+    pages: [241, 242]
+    topics: [siblings, consorts, myth, variant]
+    story: odins-brothers-and-frigg
+    says: >-
+      Odin had two brothers, Ve and Vitir, who governed the kingdom when he
+      was absent. Once he was away so long that people doubted whether he
+      would return. His brothers divided his estate, and both of them took
+      his wife Frigg to themselves. Odin soon came home and took his wife
+      back.
+    quotes:
+      - text: "Odin had two brothers, the one called"
+        page: 241
+      - text: "his two brothers took it upon themselves to divide his estate ; but both of them took his wife Frigg to themselves. Odin soon after returned home"
+        page: 242
+    names: [Odin, Ve, Vitir, Frigg]
+    note: >-
+      Disagrees on the name of the second brother: Vitir here, Vile in
+      prose-edda gylfe 6, Vili in poetic-edda lokasenna 26. The print has
+      "Ve" (seen on the image of scan page 241); the stored text reads "Ye".
+      Lokasenna 26 has Loki reproach Frigg with the same matter.
+
+  - id: y4a
+    work: ynglinga-saga
+    passage: "4"
+    volume: heimskringla-1
+    pages: [242]
+    topics: [myth]
+    story: war-of-the-aesir-and-vanir
+    says: >-
+      Odin went out with a great army against the Vanaland people, who
+      defended themselves well. Victory changed sides, both ravaged the
+      other's land, and both grew tired of it. They made a truce and
+      exchanged hostages. The Vanaland people sent Niord the Rich and his
+      son Frey, and also their wisest man, Quaser. The people of Asaland
+      sent Haener, a stout and handsome man, and with him Mimir, a man of
+      great understanding.
+    quotes:
+      - text: "Odin went out with a great army against the"
+        page: 242
+      - text: "so that victory was changeable, and they ravaged the lands of each other"
+        page: 242
+      - text: "made a truce, and exchanged hostages."
+        page: 242
+    names: [Odin, Niord, Frey, Hæner, Mimir, Quaser]
+    note: >-
+      The stored text spells the name of the people "Yanaland" and Hæner
+      "HsBuer", "Hsener", "HaBner"; the page prints V and æ.
+
+  - id: y4b
+    work: ynglinga-saga
+    passage: "4"
+    volume: heimskringla-1
+    pages: [242, 243]
+    topics: [myth, domains]
+    story: mimirs-head
+    says: >-
+      The Vanaland people made Haener a chief, but without Mimir beside him
+      he could give no counsel. They thought that they had been deceived in
+      the exchange, beheaded Mimir and sent his head to the Asaland people.
+      Odin smeared the head with herbs so that it should not rot and sang
+      incantations over it. This gave it the power to speak to him, and it
+      told him many secrets.
+    quotes:
+      - text: "They took Mimir, therefore, and beheaded him, and sent his head to the Asaland people. Odin took the head, smeared it with herbs so that it should not rot, and sang incantations"
+        page: 242
+      - text: "to him, and discovered to him many secrets."
+        page: 243
+    names: [Odin, Mimir, Hæner]
+    note: >-
+      The first line of scan page 243 has the margin mark "saga i." inside
+      the sentence, so the second quote begins after it; the line reads
+      "over it. Thereby he gave it the power that it spoke to him". Compare
+      poetic-edda voluspo 47, where Othin heeds the head of Mim.
+
+  - id: y4c
+    work: ynglinga-saga
+    passage: "4"
+    volume: heimskringla-1
+    pages: [243]
+    topics: [myth, worship]
+    story: war-of-the-aesir-and-vanir
+    says: >-
+      Odin made Niord and Frey priests of the sacrifices, and they became
+      deities of the Asaland people. Niord's daughter Freya was priestess of
+      the sacrifices and first taught the Asaland people the magic art that
+      was in use among the Vanaland people.
+    quotes:
+      - text: "Odin placed Niord and Frey as priests of the sacrifices, and they became deities of the Asaland people."
+        page: 243
+      - text: "first taught the Asaland people the magic art"
+        page: 243
+    names: [Odin, Niord, Frey, Freya]
+    note: >-
+      Compare y6a (chapter 6), where all the others learned their magic arts
+      from Odin, who knew them first. The saga does not reconcile the two.
+
+  - id: y5a
+    work: ynglinga-saga
+    passage: "5"
+    volume: heimskringla-1
+    pages: [243]
+    topics: [myth, domains]
+    story: odins-journey-from-asia
+    says: >-
+      Odin had great possessions near Turkland. By foreknowledge and magic
+      sight he knew that his posterity would settle in the northern half of
+      the world. The Roman chiefs were then subduing all peoples, and many
+      chiefs fled. Odin set his brothers Ve and Vitir over Asgaard and went
+      out himself with all the gods and many other people, first west to
+      Gardarige and then south to Saxland.
+    quotes:
+      - text: "But Odin having foreknowledge, and"
+        page: 243
+      - text: "knew that his posterity would come to settle and dwell in the northern half of the world."
+        page: 243
+      - text: "he himself, with all the gods and a great many other people, wandered out, first westward to"
+        page: 243
+    names: [Odin, Ve, Vitir, Asgaard, Turkland, Gardarige, Saxland]
+    note: >-
+      Both reasons for leaving stand here side by side, the foreknowledge
+      and the Roman conquests; prose-edda foreword 8 has the second,
+      foreword 10 the first. The stored text reads "Ye and Yitir". Laing's
+      footnotes: Gardarige is Russia, Saxland is Germany.
+
+  - id: y5b
+    work: ynglinga-saga
+    passage: "5"
+    volume: heimskringla-1
+    pages: [243]
+    topics: [myth, children]
+    story: odins-journey-from-asia
+    says: >-
+      Odin had many sons. He subdued an extensive kingdom in Saxland and set
+      his sons to defend it. Then he went north to the sea and lived on an
+      island called Odinso in Fyen.
+    quotes:
+      - text: "He had many sons ; and after having subdued an extensive kingdom in"
+        page: 243
+      - text: "abode in an island which is called Odinso in Fyen."
+        page: 243
+    names: [Odinso, Fyen, Saxland]
+    note: >-
+      'He' is Odin, named in the sentence before ("Odin set his brothers ...
+      over Asgaard"). The sons are not named here; prose-edda foreword 10
+      names three.
+
+  - id: y5c
+    work: ynglinga-saga
+    passage: "5"
+    volume: heimskringla-1
+    pages: [243, 244]
+    topics: [myth, children]
+    story: odins-journey-from-asia
+    says: >-
+      From Odinso Odin sent Gefion across the sound to discover new
+      countries. King Gylfe gave her a ploughgate of land. She bore four
+      sons to a giant, turned them into oxen and ploughed out the land that
+      became Sealand. Skiold, a son of Odin, married her, and they lived at
+      Leidre.
+    quotes:
+      - text: "Then he sent Gefion across the sound to the north, to discover new countries"
+        page: 243
+      - text: "Skiold, a son of Odin, married her, and they dwelt at Leidre."
+        page: 244
+    names: [Gefion, Gylfe, Skiold, Odin, Sealand, Leidre]
+    note: >-
+      'He' in the first quote is Odin, who had taken up his abode on Odinso
+      (scan page 243). Skjold as Odin's son also in prose-edda foreword 11.
+
+  - id: y5d
+    work: ynglinga-saga
+    passage: "5"
+    volume: heimskringla-1
+    pages: [244]
+    topics: [myth, worship]
+    story: odins-journey-from-asia
+    says: >-
+      When Odin heard that the land beside Gylfe prospered he went there,
+      and Gylfe made peace because he could not oppose the people of
+      Asaland. The two had many tricks and enchantments against each other,
+      but the Asaland people always had the better of it. Odin settled at
+      the Maelare lake, at Sigtun, and built a large temple with sacrifices
+      after the custom of Asaland. He gave domains to the temple gods: Niord
+      dwelt in Noatun, Frey in Upsal, Heimdal in Himinberg, Thor in
+      Thrudvong and Baldor in Breidablik.
+    quotes:
+      - text: "Odin and Gylfe had many tricks and enchantments against each other"
+        page: 244
+      - text: "called Sigtun. There he erected a large temple, where there were sacrifices according to the customs of the Asaland people."
+        page: 244
+      - text: "To the temple gods he gave also domains."
+        page: 244
+    names: [Odin, Gylfe, Sigtun, Niord, Frey, Heimdal, Thor, Baldor]
+    note: >-
+      The saga does not call Thor or Baldor a son of Odin.
+
+  - id: y6a
+    work: ynglinga-saga
+    passage: "6"
+    volume: heimskringla-1
+    pages: [244, 245]
+    topics: [domains, appearance]
+    says: >-
+      After he came to the north Odin practised and taught the arts that
+      people long used afterwards. He was the cleverest of all, and all the
+      others learned their magic arts from him. Among his friends his
+      countenance was so beautiful and friendly that it cheered everyone; in
+      war he appeared fierce and dreadful. This was because he could change
+      his colour and form as he liked.
+    quotes:
+      - text: "he began to exercise and teach others"
+        page: 244
+      - text: "him all the others learned their magic arts"
+        page: 245
+      - text: "his countenance was so beautiful and friendly"
+        page: 245
+      - text: "in war he appeared fierce and dreadful. This arose from his being able to change his colour and form in any way he liked."
+        page: 245
+    names: [Odin]
+    note: >-
+      The first line of scan page 245 is broken by the margin mark ("Odin
+      was the cleverest of all, and from saga i. him all the others"). The
+      saga nowhere says that Odin has one eye.
+
+  - id: y6b
+    work: ynglinga-saga
+    passage: "6"
+    volume: heimskringla-1
+    pages: [245]
+    topics: [domains, names]
+    says: >-
+      Odin spoke so cleverly and smoothly that all who heard him were
+      persuaded. He spoke everything in rhyme, in the way called
+      scald-craft. He and his temple gods were called song-smiths, because
+      the art of song came from them into the northern countries.
+    quotes:
+      - text: "He spoke every thing in rhyme, such as now composed, and which we call scald-craft. He and his temple gods were called song-smiths, for from them came that art of song into the northern countries."
+        page: 245
+    names: [song-smiths]
+    note: >-
+      'He' is Odin, named at the top of the page ("Odin was the cleverest of
+      all"). The chapter says nothing of the mead of poetry.
+
+  - id: y6c
+    work: ynglinga-saga
+    passage: "6"
+    volume: heimskringla-1
+    pages: [245]
+    topics: [domains]
+    says: >-
+      In battle Odin could make his enemies blind, deaf or terror-struck,
+      and their weapons as blunt as a willow twig. His own men went forward
+      without armour, mad as dogs or wolves, bit their shields and were
+      strong as bears; neither fire nor iron hurt them. They were called
+      Bersaerkers.
+    quotes:
+      - text: "Odin could make his enemies in battle blind, or deaf, or terror-struck, and their weapons so blunt that they could no more cut than a willow twig"
+        page: 245
+      - text: "his men rushed forwards without armour, were as mad as dogs or wolves"
+        page: 245
+      - text: "These were called Bersaerkers."
+        page: 245
+    names: [Odin, Bersærkers]
+
+  - id: y7a
+    work: ynglinga-saga
+    passage: "7"
+    volume: heimskringla-1
+    pages: [245]
+    topics: [domains]
+    says: >-
+      Odin could change his shape: his body lay as if dead or asleep while
+      he, as a fish, worm, bird or beast, went in a twinkling to distant
+      lands on his own or other people's business. With words alone he could
+      quench fire, still the sea and turn the wind.
+    quotes:
+      - text: "Odin could transform his shape"
+        page: 245
+      - text: "With words alone he could quench fire, still the ocean in tempest, and turn the wind to any quarter he pleased."
+        page: 245
+    names: [Odin]
+
+  - id: y7b
+    work: ynglinga-saga
+    passage: "7"
+    volume: heimskringla-1
+    pages: [245, 246]
+    topics: [symbols, variant]
+    says: >-
+      Odin had a ship called Skidbladnir, in which he sailed over wide seas
+      and which he could roll up like a cloth.
+    quotes:
+      - text: "Odin had a ship which"
+        page: 245
+      - text: "called Skidbladnir, in which he sailed over wide"
+        page: 245
+      - text: "seas, and which he could roll up like a cloth."
+        page: 246
+    names: [Odin, Skidbladnir]
+    note: >-
+      Disagrees with the Eddas on whose ship it is: in prose-edda the dwarfs
+      gave Skidbladner to Frey (the Fooling of Gylfe, scan page 120), and in
+      poetic-edda grimnismol 43 (scan page 141) Skithblathnir was made for
+      Freyr.
+
+  - id: y7c
+    work: ynglinga-saga
+    passage: "7"
+    volume: heimskringla-1
+    pages: [246]
+    topics: [myth, domains]
+    story: mimirs-head
+    says: >-
+      Odin carried Mimir's head with him, and it told him all the news of
+      other countries.
+    quotes:
+      - text: "Odin carried with him Mimir's head, which told him all the news of other countries."
+        page: 246
+    names: [Odin, Mimir]
+
+  - id: y7d
+    work: ynglinga-saga
+    passage: "7"
+    volume: heimskringla-1
+    pages: [246]
+    topics: [names, domains]
+    says: >-
+      Sometimes Odin called the dead out of the earth or sat beside the
+      burial-mounds. For this he was called the ghost-sovereign and lord of
+      the mounds.
+    quotes:
+      - text: "Sometimes even he called the dead out of the earth, or set himself beside the burial-mounds ; whence he was called the ghost' sovereign, and lord of the mounds."
+        page: 246
+    names: [ghost-sovereign, lord of the mounds]
+    note: >-
+      'He' is Odin, named in the sentence before. The page prints
+      "ghost-sovereign" (seen on the image of scan page 246); the stored
+      text reads "ghost' sovereign".
+
+  - id: y7e
+    work: ynglinga-saga
+    passage: "7"
+    volume: heimskringla-1
+    pages: [246]
+    topics: [symbols]
+    says: >-
+      Odin had two ravens that he had taught to speak. They flew far and
+      wide through the land and brought him the news.
+    quotes:
+      - text: "He had two ravens, to whom he had taught the speech of man ; and they flew far and wide through the land, and brought him the news."
+        page: 246
+    names: [Odin]
+    note: >-
+      'He' is Odin, named a few lines above ("Odin carried with him Mimir's
+      head"). The ravens have no names here.
+
+  - id: y7f
+    work: ynglinga-saga
+    passage: "7"
+    volume: heimskringla-1
+    pages: [246]
+    topics: [domains, names]
+    says: >-
+      Odin taught all these arts in runes and in songs called incantations.
+      Therefore the Asaland people are called incantation-smiths.
+    quotes:
+      - text: "He taught all these arts in Runes, and songs which are called incantations, and therefore the Asaland people are"
+        page: 246
+    names: [Runes, incantation-smiths]
+    note: >-
+      'He' is Odin (see y7e). Nothing is said of how he came by the runes.
+
+  - id: y7g
+    work: ynglinga-saga
+    passage: "7"
+    volume: heimskringla-1
+    pages: [246]
+    topics: [domains]
+    says: >-
+      Odin also practised the art in which the greatest power lies, called
+      magic. By it he could know the fate of men beforehand, bring death,
+      ill luck or bad health on people, and take strength or wit from one
+      person and give it to another. Such witchcraft was followed by
+      weakness and anxiety, so it was not thought respectable for men, and
+      the priestesses were brought up in it.
+    quotes:
+      - text: "Odin understood also the art in which the greatest power is lodged, and which he himself practised ; namely, what is called magic."
+        page: 246
+      - text: "bring on the death, ill luck, or bad health of people, and take the strength or wit from one person and give it to another."
+        page: 246
+      - text: "it was not thought respectable for men to practise it"
+        page: 246
+    names: [Odin]
+    note: >-
+      Compare y4c: this art came to the Asaland people through Freya. In
+      poetic-edda lokasenna 24 Loki reproaches Othin with magic.
+
+  - id: y7h
+    work: ynglinga-saga
+    passage: "7"
+    volume: heimskringla-1
+    pages: [246]
+    topics: [domains]
+    says: >-
+      Odin knew where missing cattle were hidden under the earth. He knew
+      the songs that opened the earth, hills, stones and mounds to him,
+      bound those who dwell in them by his word, and went in and took what
+      he pleased. His enemies dreaded him and his friends trusted in him. He
+      taught most of his arts to his priests of the sacrifices.
+    quotes:
+      - text: "Odin knew finely where all missing cattle were concealed under the earth, and understood the songs by which the earth, the hills, the stones, and mounds were opened to him"
+        page: 246
+      - text: "His enemies dreaded him ; his friends put their trust in him"
+        page: 246
+    names: [Odin]
+    note: >-
+      The page itself prints "missing cattle" (seen on the image of scan
+      page 246).
+
+  - id: y7i
+    work: ynglinga-saga
+    passage: "7"
+    volume: heimskringla-1
+    pages: [247]
+    topics: [worship, names]
+    says: >-
+      People sacrificed to Odin and to the twelve chiefs from Asaland,
+      called them their gods, and believed in them long after. From Odin's
+      name came the name Audun, which people gave to his sons.
+    quotes:
+      - text: "People sacrificed to Odin, and the twelve chiefs from Asaland, — called them their gods, and believed in them long after."
+        page: 247
+      - text: "name came the name Audun, which people gave to his sons"
+        page: 247
+    names: [Odin, Audun]
+    note: >-
+      The derivation of the name is the saga's own. It goes on with names
+      made from Thor's: Thorer, Thorarinn, Steenthor, Hafthor.
+
+  - id: y8a
+    work: ynglinga-saga
+    passage: "8"
+    volume: heimskringla-1
+    pages: [247]
+    topics: [worship, myth, variant]
+    story: valhalla
+    says: >-
+      Odin made the law of Asaland the law of his land. All dead men should
+      be burned and their property with them, and the ashes cast into the
+      sea or buried. He said that everyone would come to Valhalla with the
+      riches that had been on his pile, and would also enjoy what he himself
+      had buried in the earth. Men of consequence should have a mound, and
+      warriors of proven manhood a standing stone.
+    quotes:
+      - text: "Odin established the same law in his land that had"
+        page: 247
+      - text: "every one will come to Valhalla with the riches he had with him upon the pile"
+        page: 247
+      - text: "For men of consequence a mound should be raised to their memory"
+        page: 247
+    names: [Odin, Valhalla]
+    note: >-
+      Disagrees with the Eddas on who comes to Valhalla: here everyone who
+      is burned with his goods; in prose-edda gylfe 20 those who fall in
+      battle.
+
+  - id: y8b
+    work: ynglinga-saga
+    passage: "8"
+    volume: heimskringla-1
+    pages: [247]
+    topics: [festivals, worship]
+    says: >-
+      By Odin's law there should be a blood-sacrifice towards winter for a
+      good year, one in the middle of winter for a good crop, and a third in
+      summer for victory in battle. All over Sweden the people paid Odin a
+      tax on each head; for it he had to defend the country and pay for the
+      sacrifice feasts towards winter.
+    quotes:
+      - text: "winter there should be blood- sacrifice for a good year, and in the middle of winter for a good crop ; and the third sacrifice should be in summer, for victory in battle."
+        page: 247
+      - text: "Over all Sweden the people paid Odin a scatt or tax"
+        page: 247
+    names: [Odin]
+    note: >-
+      The feasts have no names here, and the chapter does not say to which
+      god the sacrifices are made; it says only that Odin ordered them. The
+      first quote begins after "To- wards", which is broken at a line end:
+      "Towards winter".
+
+  - id: y9
+    work: ynglinga-saga
+    passage: "9"
+    volume: heimskringla-1
+    pages: [247, 248]
+    topics: [consorts, children, variant]
+    says: >-
+      Niord's wife Skada would not live with him and afterwards married
+      Odin. They had many sons; one was called Saeming, and Earl Hakon the
+      Great traced his descent to him. A poem of Eyvind Skaldaspiller says
+      that the giant-queen Skada bore Saeming to Asa's son, and to Odin many
+      a son, heroes of many battles.
+    quotes:
+      - text: "live with him, but married afterwards Odin, and had"
+        page: 247
+      - text: "many sons by him, of whom one was called Saeming"
+        page: 247
+      - text: "To Asa's son Queen Skada bore"
+        page: 247
+      - text: "To Odin bore full many a son. Heroes of many a battle won."
+        page: 248
+    names: [Skada, Niord, Odin, Sæming, Asa, Eyvind Skaldaspiller]
+    note: >-
+      Disagrees with the Eddas, where Skade is Njord's wife and no marriage
+      to Odin is told (prose-edda gylfe 23, scan page 92). Prose-edda
+      foreword 13 also has Saming as Odin's son, without a mother. "Asa's
+      son" is not explained in the text. Lines 1–2 of the chapter are broken
+      by margin marks in the stored text.
+
+  - id: y10a
+    work: ynglinga-saga
+    passage: "10"
+    volume: heimskringla-1
+    pages: [248]
+    topics: [myth, variant, symbols]
+    story: odins-death-in-sweden
+    says: >-
+      Odin died in his bed in Sweden. Near his death he had himself marked
+      with the point of a spear. He said that he was going to Godheim, would
+      welcome all his friends there, and that all brave warriors should be
+      dedicated to him. The Swedes believed that he had gone to the ancient
+      Asgaard and would live there for ever.
+    quotes:
+      - text: "Odin died in his bed in Sweden ; and when he was near his death he made himself be marked with the point of a spear"
+        page: 248
+      - text: "said he was going to Godheim, and would give a welcome there to all his friends, and all brave warriors should be dedicated to him"
+        page: 248
+      - text: "the Swedes believed that he was gone to the ancient Asgaard, and would live there eternally."
+        page: 248
+    names: [Odin, Godheim, Asgaard]
+    note: >-
+      Disagrees with the Eddas on his death: at Ragnarok the wolf kills him
+      (poetic-edda vafthruthnismol 53, prose-edda gylfe 56). Laing's
+      footnote takes the mark of the spear for the sign of the cross; that
+      is his opinion and belongs to edition-notes.
+
+  - id: y10b
+    work: ynglinga-saga
+    passage: "10"
+    volume: heimskringla-1
+    pages: [248]
+    topics: [worship, domains]
+    says: >-
+      After Odin's death the belief in him began, and the calling upon him.
+      The Swedes believed that he often showed himself to them before a
+      great battle. To some he gave victory, others he invited to himself,
+      and both lots were thought good.
+    quotes:
+      - text: "Then began the belief in Odin, and the calling upon him. The Swedes believed that he often showed himself to them before any great battle. To some he gave victory ; others he invited to himself; and they reckoned both of these to be well off in their fate."
+        page: 248
+    names: [Odin]
+    note: >-
+      Compare y2b and y7i, where people call on Odin and sacrifice to him
+      already in his lifetime or without a time given.
+
+  - id: y10c
+    work: ynglinga-saga
+    passage: "10"
+    volume: heimskringla-1
+    pages: [248]
+    topics: [worship, myth]
+    story: odins-death-in-sweden
+    says: >-
+      Odin was burnt, with great splendour at his pile. People believed that
+      the higher the smoke rose, the higher the dead man would be raised,
+      and that he would be the richer, the more property was burnt with him.
+    quotes:
+      - text: "Odin was burnt, and at his pile there was great splendour. It was their faith, that the higher the smoke arose in the air, the higher he would be raised whose pile it was"
+        page: 248
+    names: [Odin]
+
+  - id: y11
+    work: ynglinga-saga
+    passage: "11"
+    volume: heimskringla-1
+    pages: [249]
+    topics: [worship]
+    says: >-
+      Niord died of sickness, and before he died he had himself marked for
+      Odin with the spear-point. The Swedes burned him.
+    quotes:
+      - text: "Niord died on the bed of sickness, and before he died made himself be marked for Odin with the spear-point."
+        page: 249
+    names: [Niord, Odin]
+
+  - id: y15
+    work: ynglinga-saga
+    passage: "15"
+    volume: heimskringla-1
+    pages: [251, 252]
+    topics: [myth]
+    story: swegder-seeks-odin
+    says: >-
+      King Swegder made a solemn vow to seek Godheim and Odin. He travelled
+      for five years, to Turkland and the Great Sweden, and later went out
+      again. At a house called Stein, drunk after sunset, he saw a dwarf
+      under a great stone. The dwarf stood in the door and called him to
+      come in and see Odin. Swegder ran into the stone, which closed behind
+      him, and he never came back.
+    quotes:
+      - text: "made a solemn vow to seek Godheim and Odin."
+        page: 251
+      - text: "told him to come in, and he should see Odin. Swegder ran into the stone, which instantly closed behind him, and Swegder never came back."
+        page: 251
+      - text: "The elf's false words the king believed."
+        page: 252
+    names: [Swegder, Swegdir, Odin, Godheim]
+    note: >-
+      Odin does not appear himself. The stanza on scan page 252 is by
+      Thiodolf of Huine.
+
+  - id: y16
+    work: ynglinga-saga
+    passage: "16"
+    volume: heimskringla-1
+    pages: [253]
+    topics: [other]
+    says: >-
+      Thiodolf's poem says of King Vanland, killed by witchcraft, that he
+      was dragged to the dwelling-place where men meet Odin face to face.
+    quotes:
+      - text: "to the dwelling-place Where men meet Odin face to face."
+        page: 253
+    names: [Vanland, Odin]
+    note: >-
+      Speaker: the poet Thiodolf. Vanland dies in his sleep, not in battle;
+      compare y52.
+
+  - id: y28
+    work: ynglinga-saga
+    passage: "28"
+    volume: heimskringla-1
+    pages: [262]
+    topics: [symbols, names]
+    says: >-
+      King Jorund was hanged by Gylog. Thiodolf's poem says that he had to
+      ride on Horva's horse at Limfiord's side.
+    quotes:
+      - text: "The army leader thus must ride On Horva'sl horse, at Limfiord's side."
+        page: 262
+    names: [Jorund, Horva]
+    note: >-
+      Odin is not named in the text. Only Laing's footnote on this page
+      makes the link: Horva is a sea-king whose name the scalds also give to
+      Odin, Odin was the god of the hanged, and "Odin's horse" was a name
+      for the gallows. The footnote belongs to edition-notes; without it
+      this passage says nothing of Odin. The "l" in "Horva'sl" is the
+      footnote mark.
+
+  - id: y29a
+    work: ynglinga-saga
+    passage: "29"
+    volume: heimskringla-1
+    pages: [263]
+    topics: [myth, worship, domains]
+    story: king-on-sacrifices-his-sons
+    says: >-
+      King On of Upsal sacrificed his son to Odin at the age of sixty, and
+      Odin answered that he should live sixty years longer. Later he
+      sacrificed his second son, and Odin answered that he should live as
+      long as he gave him a son every tenth year, and that he should name a
+      district of his country after the number of sons he offered.
+    quotes:
+      - text: "to Odin. On got an answer from Odin, that he should live sixty years longer"
+        page: 263
+      - text: "answer from Odin, that he should live as long as he gave him one of his sons every tenth year"
+        page: 263
+    names: [On, Odin]
+    note: >-
+      The heading sentence of the chapter gives the king's name as "On or
+      Ane".
+
+  - id: y29b
+    work: ynglinga-saga
+    passage: "29"
+    volume: heimskringla-1
+    pages: [263, 264]
+    topics: [myth, worship]
+    story: king-on-sacrifices-his-sons
+    says: >-
+      On went on until he had sacrificed nine sons; by then he lay in bed
+      and drank from a horn like an infant. He wanted to sacrifice the last
+      son too and to give Odin Upsal and its domains under the name of the
+      Ten Lands, but the Swedes did not allow it, and he died. Thiodolf's
+      poem says that he slaughtered his sons at Odin's shrine to get length
+      of life from Odin.
+    quotes:
+      - text: "to give Odin Upsal and the domains thereunto belonging, under the name of the Ten Lands, but the Swedes would not allow"
+        page: 264
+      - text: "Slaughtered his sons at Odin's shrine"
+        page: 264
+      - text: "To get from Odin length of life."
+        page: 264
+    names: [On, Odin, Upsal]
+
+  - id: y47
+    work: ynglinga-saga
+    passage: "47"
+    volume: heimskringla-1
+    pages: [280]
+    topics: [worship]
+    says: >-
+      The Swedes blamed King Olaf the Tree-feller for famine because he was
+      sparing in his sacrifices. They surrounded his house and burnt him in
+      it, giving him to Odin as a sacrifice for good crops. Thiodolf's poem
+      says that he died at Odin's shrine by the lake side.
+    quotes:
+      - text: "burnt him in it, giving him to Odin as a sacrifice for good crops."
+        page: 280
+      - text: "At Odin's shrine by the lake side."
+        page: 280
+    names: [Olaf, Odin]
+
+  - id: y52
+    work: ynglinga-saga
+    passage: "52"
+    volume: heimskringla-1
+    pages: [283]
+    topics: [other]
+    says: >-
+      King Halfdan the Mild died on the bed of sickness. Thiodolf's poem
+      says that by Haele's summons he was called away to Odin's Thing.
+    quotes:
+      - text: "summons, a great king Was called away to Odin's Thing"
+        page: 283
+      - text: "he died there on the bed of sickness"
+        page: 283
+    names: [Hæle, Odin, Halfdan]
+    note: >-
+      Speaker of the verse: the poet Thiodolf. A man who dies of sickness
+      goes to Odin's Thing here; compare y16.
+
+  - id: y54
+    work: ynglinga-saga
+    passage: "54"
+    volume: heimskringla-1
+    pages: [285]
+    topics: [children, other]
+    says: >-
+      Thiodolf's poem calls King Olaf of Westfold a branch of Odin's stem
+      and the stout prop of Norway's realm.
+    quotes:
+      - text: "Long while this branch of Odin's stem Was the stout prop of Norway's realm"
+        page: 285
+    names: [Odin, Olaf]
+    note: >-
+      The kings of the saga count as Odin's descendants, not his sons. The
+      same in the verses on Egil, "The fair-haired son of Odin's race"
+      (chapter 30, scan page 266), and on Eystein, "The branch of Odin was
+      laid low" (chapter 35, scan page 270), and in the title of the saga,
+      "the Yngling family from Odin to Halfdan the Black" (scan page 240).
+
+silent:
+  - topic: parents
+    how: "The saga was read whole. It names Odin's brothers (chapter 3), but no father or mother."
+  - topic: birth
+    how: "The saga was read whole. It begins with Odin as chief in Asgaard and tells nothing of his birth or childhood."

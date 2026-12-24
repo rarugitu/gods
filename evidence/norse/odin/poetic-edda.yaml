@@ -1,0 +1,2797 @@
+god: norse/odin
+source: poetic-edda
+harvested: 2026-12-24
+
+search:
+  - how: "node tools/sources/find.ts norse/odin --source poetic-edda --content text: 501 hits (477 sure, 24 to read), all read in context. 420 stand on scan pages 41–291, 81 on 41 pages of the later poems. Many of them stand in Bellows's introductory notes and footnotes, which share the pages of the poems; his words are not harvested here (rule 6)."
+  - how: "Scan pages 41–291 (Voluspo to Svipdagsmol, that is all the poems about the gods, with the notes) were read whole, so that places where Othin is meant by 'I', 'he', 'the father' or a by-name were seen too."
+  - how: "In the poems about heroes (scan pages 294–595) the 41 pages with a hit were read whole, and 18 pages beside them. The other pages were searched for: one-eyed, old man, ferryman, Valhall, Valkyr-, Hugin, Munin, Sleipnir, Gungnir, raven, god, gods, Hel-way, Sigtyr, Hönir, spear-, chooser; the lines found were read, and nothing about Othin was among them."
+  - how: "Of the 24 hits to read, 18 are Othin (Hor, Thund, Sigfather). Hor on scan page 47 is a dwarf (voluspo 15) and Thund on scan page 133 (two hits) a river (grimnismol 21). Rani on scan page 276 (svipdagsmol 6, 'That Rani taught to Rind', and two hits in the footnote on it) is left out: only the footnote takes him for Othin, 'presumably', and the order of the two names is an editor's change."
+  - how: "Left out because only a footnote sees Othin in them: Rig in the Rigsthula (the prose before stanza 1 calls him Heimdall), the 'god' who set Valaskjolf for himself (grimnismol 6), the man in the boat who takes Sinfjotli's body (fra-dautha-sinfjotla p. 335), and what the footnotes tell of Volsung, the sword of Sigmund and the horse Grani."
+  - how: "The 86 hits of --content notes (general introduction and index of names) were counted, not read: they belong to edition-notes."
+coverage: full
+unread: ""
+
+passages:
+  - id: vo1
+    work: voluspo
+    passage: "1"
+    volume: poetic-edda
+    pages: [43]
+    topics: [names, other]
+    says: >-
+      The speaker asks the holy races, Heimdall's sons high and low, for a
+      hearing. She says that Valfather wishes her to relate well the old
+      tales she remembers of men long ago.
+    quotes:
+      - text: "Thou wilt, Valfather, that well I relate Old tales I remember of men long ago."
+        page: 43
+    names: [Valfather, Heimdall]
+    note: >-
+      Speaker: a wise-woman (she does not name herself); she addresses Othin
+      by name in stanza 28 ("Othin, I know where thine eye is hidden"). So
+      Valfather is the one she speaks to, Othin.
+
+  - id: vo4
+    work: voluspo
+    passage: "3–4"
+    volume: poetic-edda
+    pages: [44]
+    topics: [myth, parents, siblings]
+    story: creation-of-the-world
+    says: >-
+      In the age when Ymir lived there was no sea, sand, earth or heaven,
+      only a yawning gap. Then Bur's sons lifted the level land and made
+      Mithgarth the mighty; the sun warmed the stones and the ground was
+      green with growing leeks.
+    quotes:
+      - text: "Of old was the age"
+        page: 44
+      - text: "Then Bur’s sons lifted"
+        page: 44
+      - text: "Mithgarth the mighty"
+        page: 44
+    names: [Bur, Ymir, Mithgarth]
+    note: >-
+      Speaker: a wise-woman (she does not name herself); she addresses Othin
+      by name in stanza 28 ("Othin, I know where thine eye is hidden"). The
+      stanza does not print the names of Bur's sons, and neither Othin nor
+      his brothers are named here. Within the poems the link is made by
+      hyndluljoth 31 ("The father of Baldr was the heir of Bur") with
+      voluspo 32 ("Baldr, the bleeding god, The son of Othin"). That the
+      sons are Othin, Vili and Ve is Bellows's footnote on this page. In the
+      stored text the half-lines of stanzas 3 and 4 stand apart, so the
+      quotes are short; the line reads "Then Bur's sons lifted the level
+      land, Mithgarth the mighty there they made".
+
+  - id: vo17
+    work: voluspo
+    passage: "17–18"
+    volume: poetic-edda
+    pages: [48]
+    topics: [myth]
+    story: first-humans
+    says: >-
+      Three gods, mighty and gracious, came forth from the home of the gods
+      and found on the land Ask and Embla, without fate and empty of might.
+      They had no soul, no sense, no heat, motion or goodly hue. Othin gave
+      them soul, Hönir gave sense, and Lothur gave heat and goodly hue.
+    quotes:
+      - text: "Then from the throng did three come forth, From the home of the gods, the mighty and gracious"
+        page: 48
+      - text: "Soul gave Othin,"
+        page: 48
+      - text: "Ask and Embla,"
+        page: 48
+    names: [Othin, Hönir, Lothur, Ask, Embla]
+    note: >-
+      Speaker: a wise-woman (she does not name herself); she addresses Othin
+      by name in stanza 28 ("Othin, I know where thine eye is hidden"). The
+      stanzas do not say what Ask and Embla were made of, nor that they were
+      the first man and woman; both are in Bellows's footnote. In the stored
+      text the half-lines of stanzas 17 and 18 stand apart: "sense gave
+      Hönir" belongs to the line "Soul gave Othin".
+
+  - id: vo21
+    work: voluspo
+    passage: "21"
+    volume: poetic-edda
+    pages: [50]
+    topics: [myth, names]
+    story: war-of-the-aesir-and-vanir
+    says: >-
+      The wise-woman remembers the first war in the world, when the gods had
+      smitten Gollveig with spears and burned her in the hall of Hor. Three
+      times burned and three times born, she still lives.
+    quotes:
+      - text: "The war I remember, the first in the world, When the gods with spears had smitten Gollveig, And in the hall of Hor had burned her"
+        page: 50
+    names: [Hor, Gollveig]
+    note: >-
+      Speaker: a wise-woman (she does not name herself); she addresses Othin
+      by name in stanza 28 ("Othin, I know where thine eye is hidden"). Hor
+      is Othin: grimnismol 46 has the name in his own list. The stanza does
+      not say that Othin himself took part in the burning.
+
+  - id: vo23
+    work: voluspo
+    passage: "23–24"
+    volume: poetic-edda
+    pages: [51]
+    topics: [myth, symbols]
+    story: war-of-the-aesir-and-vanir
+    says: >-
+      Othin hurled his spear over the host, and then war first came into the
+      world. The wall that girdled the gods was broken and the warlike Wanes
+      trod the field. The gods then held council on whether they should give
+      tribute or whether worship should belong to all alike.
+    quotes:
+      - text: "On the host his spear did Othin hurl, Then in the world did war first come"
+        page: 51
+      - text: "the field by the warlike Wanes was trodden"
+        page: 51
+      - text: "Or to all alike should worship belong"
+        page: 51
+    names: [Othin, Wanes]
+    note: >-
+      Speaker: a wise-woman (she does not name herself); she addresses Othin
+      by name in stanza 28 ("Othin, I know where thine eye is hidden").
+      Bellows's footnote: stanzas 23 and 24 are transposed from the order of
+      the manuscripts.
+
+  - id: vo27
+    work: voluspo
+    passage: "27"
+    volume: poetic-edda
+    pages: [52]
+    topics: [myth, names]
+    story: odins-eye
+    says: >-
+      The wise-woman knows of Heimdall's horn, hidden under the
+      high-reaching holy tree. A mighty stream pours on it from Valfather's
+      pledge.
+    quotes:
+      - text: "On it there pours from Valfather’s pledge A mighty stream: would you know yet more?"
+        page: 52
+    names: [Valfather, Heimdall]
+    note: >-
+      Speaker: a wise-woman (she does not name herself); she addresses Othin
+      by name in stanza 28 ("Othin, I know where thine eye is hidden"). What
+      the pledge is, this stanza does not say; stanza 29 speaks of "the
+      pledge of Othin" beside his hidden eye in Mimir's well.
+
+  - id: vo28
+    work: voluspo
+    passage: "28–29"
+    volume: poetic-edda
+    pages: [53]
+    topics: [myth, appearance, names]
+    story: odins-eye
+    says: >-
+      The wise-woman sat alone when the Old One, the terror of gods, sought
+      her and gazed in her eyes. She asked what he had come to ask and told
+      him that she knows where his eye is hidden: deep in the wide-famed
+      well of Mimir. Each morning Mimir drinks mead from the pledge of
+      Othin.
+    quotes:
+      - text: "Alone I sat when the Old One sought me, The terror of gods, and gazed in mine eyes"
+        page: 53
+      - text: "I know where Othin’s eye is hidden, Deep in the wide-famed well of Mimir; Mead from the pledge of Othin each morn Does Mimir drink"
+        page: 53
+    names: [Othin, the Old One, The terror of gods, Mimir]
+    note: >-
+      Speaker: the wise-woman, to Othin ("Othin, I know where thine eye is
+      hidden"). The stanzas do not say why the eye lies in the well or what
+      Othin received for it; that he gave it for wisdom is Bellows's
+      footnote on scan page 52. The first line of stanza 29 is, by Bellows's
+      footnote, a conjecture of editors based on Snorri. Mimir is alive
+      here; compare vo47a and si13, which speak of the head of Mim.
+
+  - id: vo30
+    work: voluspo
+    passage: "30"
+    volume: poetic-edda
+    pages: [53]
+    topics: [names, other]
+    says: >-
+      The wise-woman had necklaces and rings from Heerfather. Her speech and
+      her magic wisdom were wise, and she saw widely over all the worlds.
+    quotes:
+      - text: "Necklaces had I and rings from Heerfather, Wise was my speech and my magic wisdom"
+        page: 53
+    names: [Heerfather]
+    note: >-
+      Speaker: a wise-woman (she does not name herself); she addresses Othin
+      by name in stanza 28 ("Othin, I know where thine eye is hidden").
+      Heerfather is Othin: grimnismol 19 has both names for the one who
+      feeds the wolves.
+
+  - id: vo31
+    work: voluspo
+    passage: "31"
+    volume: poetic-edda
+    pages: [54]
+    topics: [names, other]
+    says: >-
+      The wise-woman saw Valkyries assemble from all sides, ready to ride to
+      the ranks of the gods: Skuld, who bore the shield, Skogul, Guth, Hild,
+      Gondul and Geirskogul. She calls them Herjan's maidens, ready to ride
+      over the earth.
+    quotes:
+      - text: "On all sides saw I Valkyries assemble, Ready to ride to the ranks of the gods"
+        page: 54
+      - text: "Of Herjan’s maidens the list have ye heard, Valkyries ready to ride o’er the earth."
+        page: 54
+    names: [Herjan, Valkyries, Skuld, Skogul, Guth, Hild, Gondul, Geirskogul]
+    note: >-
+      Speaker: a wise-woman (she does not name herself); she addresses Othin
+      by name in stanza 28 ("Othin, I know where thine eye is hidden").
+      Herjan is Othin: the name is in his own list, grimnismol 46. "Herjan's
+      maids" also in guthrunarkvitha-i 18 (scan page 458). Another list of
+      names in gr36.
+
+  - id: vo32
+    work: voluspo
+    passage: "32–34"
+    volume: poetic-edda
+    pages: [54, 55]
+    topics: [myth, children, consorts]
+    story: death-of-baldr
+    says: >-
+      The wise-woman saw the destiny set for Baldr, the bleeding god, the
+      son of Othin. The mistletoe stood full grown, and from its slender
+      branch came the harmful shaft that Hoth should hurl. The brother of
+      Baldr was born before long, and one night old Othin's son fought; he
+      neither washed his hands nor combed his hair until he brought Baldr's
+      foe to the pyre. Frigg wept in Fensalir for Valhall's need.
+    quotes:
+      - text: "I saw for Baldr, the bleeding god, The son of Othin, his destiny set"
+        page: 54
+      - text: "Came a harmful shaft that Hoth should hurl; But the brother of Baldr was born ere long, And one night old fought Othin’s son."
+        page: 55
+      - text: "But in Fensalir did Frigg weep sore For Valhall’s need"
+        page: 55
+    names: [Othin, Baldr, Hoth, Frigg, Valhall]
+    note: >-
+      Speaker: a wise-woman (she does not name herself); she addresses Othin
+      by name in stanza 28 ("Othin, I know where thine eye is hidden"). The
+      avenging brother is not named here; ba10 and hn30 name Vali. The
+      stanzas do not call Frigg Othin's wife or Baldr's mother.
+
+  - id: vo43
+    work: voluspo
+    passage: "43"
+    volume: poetic-edda
+    pages: [59]
+    topics: [myth]
+    story: ragnarok
+    says: >-
+      The cock Gollinkambi crowed to the gods and wakes the heroes in
+      Othin's hall. Another crows beneath the earth, a rust-red bird at the
+      bars of Hel.
+    quotes:
+      - text: "Then to the gods crowed Gollinkambi, He wakes the heroes in Othin’s hall"
+        page: 59
+    names: [Othin, Gollinkambi, Hel]
+    note: >-
+      Speaker: a wise-woman (she does not name herself); she addresses Othin
+      by name in stanza 28 ("Othin, I know where thine eye is hidden"). That
+      Gollinkambi is a cock is said by Bellows's footnote; stanza 42 calls
+      the bird Fjalar a cock.
+
+  - id: vo47a
+    work: voluspo
+    passage: "47"
+    volume: poetic-edda
+    pages: [60]
+    topics: [myth]
+    story: mimirs-head
+    says: >-
+      As Yggdrasil shakes and the giant is loose, Othin gives heed to the
+      head of Mim.
+    quotes:
+      - text: "Yggdrasil shakes, and shiver on high The ancient limbs, and the giant is loose ; To the head of Mim does Othin give heed"
+        page: 60
+    names: [Othin, Mim, Yggdrasil]
+    note: >-
+      Speaker: a wise-woman (she does not name herself); she addresses Othin
+      by name in stanza 28 ("Othin, I know where thine eye is hidden"). How
+      Mim's head came to be, and that Othin gave it speech, is not told in
+      the poems; Bellows tells it in his footnote. Mimir (vo28) and Mim are
+      printed as two forms; the footnotes treat them as one. The stanza
+      belongs to the account of the last battle.
+
+  - id: vo47b
+    work: voluspo
+    passage: "47"
+    volume: poetic-edda
+    pages: [60]
+    topics: [myth]
+    story: ragnarok
+    says: >-
+      After the words that Othin heeds the head of Mim, the stanza adds that
+      the kinsman of Surt shall slay him soon.
+    quotes:
+      - text: "To the head of Mim does Othin give heed, But the kinsman of Surt shall slay him soon."
+        page: 60
+    names: [Othin, Surt, Mim]
+    note: >-
+      Speaker: a wise-woman (she does not name herself); she addresses Othin
+      by name in stanza 28 ("Othin, I know where thine eye is hidden").
+      "Him" is Othin by the sense of the two lines, but the words could be
+      read of Mim. The kinsman of Surt is not named; that he is the wolf is
+      Bellows's footnote (vo53 and va52 name the wolf as Othin's foe). The
+      last line stands in only one of the two manuscripts (footnote).
+
+  - id: vo53
+    work: voluspo
+    passage: "53"
+    volume: poetic-edda
+    pages: [62]
+    topics: [myth, consorts]
+    story: ragnarok
+    says: >-
+      Another hurt comes to Hlin when Othin goes to fight with the wolf and
+      Beli's fair slayer seeks out Surt: there the joy of Frigg must fall.
+    quotes:
+      - text: "Now comes to Hlin yet another hurt, When Othin fares to fight with the wolf"
+        page: 62
+      - text: "For there must fall the joy of Frigg."
+        page: 62
+    names: [Othin, Hlin, Frigg, Surt]
+    note: >-
+      Speaker: a wise-woman (she does not name herself); she addresses Othin
+      by name in stanza 28 ("Othin, I know where thine eye is hidden"). "The
+      joy of Frigg" is Othin by the sense; the footnote says so. The stanza
+      does not say that Hlin is Frigg (footnote: "apparently another name
+      for Frigg"). The wolf is not named here; stanza 40 speaks of "the
+      brood of Fenrir", va44 names Fenrir.
+
+  - id: vo54
+    work: voluspo
+    passage: "54"
+    volume: poetic-edda
+    pages: [63]
+    topics: [myth, children, names]
+    story: ragnarok
+    says: >-
+      Then comes Vithar, Sigfather's mighty son, to fight with the foaming
+      wolf. He thrusts his sword to the heart of the giant's son, and his
+      father is avenged.
+    quotes:
+      - text: "Then comes Sigfather’s mighty son, Vithar, to fight with the foaming wolf; In the giant’s son does he thrust his sword Full to the heart: his father is avenged."
+        page: 63
+    names: [Sigfather, Vithar]
+    note: >-
+      Speaker: a wise-woman (she does not name herself); she addresses Othin
+      by name in stanza 28 ("Othin, I know where thine eye is hidden").
+      Sigfather is Othin: the name is in his own list, grimnismol 48.
+      Compare va52: there Vithar tears the wolf's jaws apart.
+
+  - id: vo55
+    work: voluspo
+    passage: "55–56"
+    volume: poetic-edda
+    pages: [63]
+    topics: [myth, children]
+    story: ragnarok
+    says: >-
+      The son of Hlothyn comes; against the serpent goes Othin's son. The
+      warder of earth smites in anger, and the son of Fjorgyn goes nine
+      paces and sinks, slain by the serpent.
+    quotes:
+      - text: "Hither there comes the son of Hlothyn"
+        page: 63
+      - text: "Against the serpent goes Othin’s son."
+        page: 63
+      - text: "Nine paces fares the son of Fjorgyn, And, slain by the serpent, fearless he sinks."
+        page: 63
+    names: [Othin, Hlothyn, Fjorgyn]
+    note: >-
+      Speaker: a wise-woman (she does not name herself); she addresses Othin
+      by name in stanza 28 ("Othin, I know where thine eye is hidden"). The
+      stanzas do not name this son. That he is Thor, and that Hlothyn and
+      Fjorgyn are names of his mother Earth, is Bellows's footnote;
+      harbarthsljoth 56 has "there shall Fjorgyn her son Thor find". A line
+      of stanza 55 is lost, and Bellows calls both stanzas damaged.
+
+  - id: vo60
+    work: voluspo
+    passage: "60"
+    volume: poetic-edda
+    pages: [64, 65]
+    topics: [names, myth]
+    story: ragnarok
+    says: >-
+      After the earth has risen anew the gods meet in Ithavoll. They talk of
+      the terrible girdler of earth and call to mind the mighty past and the
+      ancient runes of the Ruler of Gods.
+    quotes:
+      - text: "The gods in Ithavoll meet together"
+        page: 64
+      - text: "And the ancient runes of the Ruler of Gods."
+        page: 65
+    names: [the Ruler of Gods]
+    note: >-
+      Speaker: a wise-woman (she does not name herself); she addresses Othin
+      by name in stanza 28 ("Othin, I know where thine eye is hidden"). That
+      the Ruler of Gods is Othin is Bellows's footnote; hovamol 143–144 has
+      "the ruler of gods" writing runes and Othin writing them for the gods.
+
+  - id: vo62
+    work: voluspo
+    passage: "62–63"
+    volume: poetic-edda
+    pages: [65]
+    topics: [myth, names, siblings]
+    story: ragnarok
+    says: >-
+      In the new world unsown fields bear ripe fruit and Baldr comes back.
+      Baldr and Hoth dwell in Hropt's battle-hall. Hönir wins the prophetic
+      wand, and the sons of the brothers of Tveggi live in Vindheim.
+    quotes:
+      - text: "in Hropt’s battle-hall,"
+        page: 65
+      - text: "And the sons of the brothers of Tveggi abide In Vindheim now"
+        page: 65
+    names: [Hropt, Tveggi, Baldr, Hoth, Hönir]
+    note: >-
+      Speaker: a wise-woman (she does not name herself); she addresses Othin
+      by name in stanza 28 ("Othin, I know where thine eye is hidden"). That
+      Hropt and Tveggi are Othin is Bellows's footnote; neither name is in
+      the lists of the Grimnismol. Hropt also in lo45 and si13. The brothers
+      of Tveggi are not named here. In the stored text the half-lines of
+      stanza 62 stand apart: "Baldr and Hoth dwell" / "in Hropt's
+      battle-hall".
+
+  - id: ho13
+    work: hovamol
+    passage: "13–14"
+    volume: poetic-edda
+    pages: [72]
+    topics: [myth]
+    story: mead-of-poetry
+    says: >-
+      The speaker says that he lay fettered with the feathers of the heron,
+      the bird of forgetfulness that steals men's minds over beer, and was
+      held in Gunnloth's house. He was dead-drunk when he was with wise
+      Fjalar.
+    quotes:
+      - text: "With the heron’s feathers fettered I lay And in Gunnloth’s house was held."
+        page: 72
+      - text: "Drunk I was, I was dead-drunk, When with Fjalar wise I was"
+        page: 72
+    names: [Gunnloth, Fjalar]
+    note: >-
+      The speaker is "I" and is not named; hovamol 110 names Othin as the
+      one who left Gunnloth to grief. Stanzas 104–110 name the giant
+      Suttung, not Fjalar; that Fjalar is another name for him is a guess in
+      Bellows's footnote.
+
+  - id: ho96
+    work: hovamol
+    passage: "96–98"
+    volume: poetic-edda
+    pages: [88, 89]
+    topics: [myth, consorts]
+    story: odin-and-billings-daughter
+    says: >-
+      The speaker sat in the reeds and waited long for his love, the wise
+      maiden, whom he loved as his life but never had. He found Billing's
+      daughter asleep on her bed, bright as the sun. She told Othin to come
+      again at evening if he wanted to win a woman; it would be evil if
+      others than they two knew of such a sin.
+    quotes:
+      - text: "Billing’s daughter I found on her bed, In slumber bright as the sun"
+        page: 88
+      - text: "Othin, again at evening come, If a woman thou wouldst win; Evil it were if others than we Should know of such a sin."
+        page: 89
+    names: [Othin, Billing]
+    note: >-
+      Speaker: Othin, named in stanza 98 by the maiden. She is not named,
+      only called Billing's daughter.
+
+  - id: ho99
+    work: hovamol
+    passage: "99–102"
+    volume: poetic-edda
+    pages: [89, 90]
+    topics: [myth]
+    story: odin-and-billings-daughter
+    says: >-
+      He hurried away hoping for joy. When he came back at night the
+      warriors were all awake with burning lights. When he came again
+      towards morning all were asleep, and he found a dog bound on the fair
+      one's bed. From the crafty maid he had only scorn, and he won nothing
+      from her.
+    quotes:
+      - text: "The warriors all were awake ; With burning lights and waving brands I learned my luckless way."
+        page: 89
+      - text: "A dog I found in the fair one’s place, Bound there upon her bed."
+        page: 89
+      - text: "Foul scorn was my meed from the crafty maid, And nought from the woman I won."
+        page: 90
+    names: []
+    note: >-
+      Speaker: Othin, named in stanza 98 ("Othin, again at evening come").
+      He tells it as proof that many fair maids are false to a lover (stanza
+      102).
+
+  - id: ho104
+    work: hovamol
+    passage: "104"
+    volume: poetic-edda
+    pages: [90]
+    topics: [myth]
+    story: mead-of-poetry
+    says: >-
+      The speaker found the old giant and has now come back. Silence would
+      have gained him little; he spoke many words in Suttung's hall to get
+      his will.
+    quotes:
+      - text: "I found the old giant, now back have I fared, Small gain from silence I got; Full many a word, my will to get, I spoke in Suttung’s hall."
+        page: 90
+    names: [Suttung]
+    note: >-
+      Speaker "I": Othin, named in stanza 110 ("On his ring swore Othin the
+      oath").
+
+  - id: ho105
+    work: hovamol
+    passage: "105"
+    volume: poetic-edda
+    pages: [90, 91]
+    topics: [myth]
+    story: mead-of-poetry
+    says: >-
+      The mouth of Rati made room for his passage and gnawed a space in the
+      stone. Above and below lay the giants' paths; so he rashly risked his
+      head.
+    quotes:
+      - text: "The mouth of Rati made room for my passage, And space in the stone he gnawed"
+        page: 90
+      - text: "Above and below the giants’ paths lay, So rashly I risked my head."
+        page: 91
+    names: [Rati]
+    note: >-
+      Speaker "I": Othin, named in stanza 110. What Rati is, the stanza does
+      not say; Bellows's footnote calls it a gimlet.
+
+  - id: ho106
+    work: hovamol
+    passage: "106"
+    volume: poetic-edda
+    pages: [91]
+    topics: [myth, consorts]
+    story: mead-of-poetry
+    says: >-
+      Gunnloth gave him, on a golden stool, a drink of the marvelous mead.
+      He gave her a harsh reward for her heroic heart and her troubled
+      spirit.
+    quotes:
+      - text: "Gunnloth gave on a golden stool A drink of the marvelous mead; A harsh reward did I let her have For her heroic heart"
+        page: 91
+    names: [Gunnloth]
+    note: >-
+      Speaker "I": Othin, named in stanza 110.
+
+  - id: ho107
+    work: hovamol
+    passage: "107–108"
+    volume: poetic-edda
+    pages: [91]
+    topics: [myth, consorts]
+    story: mead-of-poetry
+    says: >-
+      He enjoyed well the beauty he had earned. So Othrörir has now been
+      brought up to the midst of the men of earth. He would hardly have come
+      home from the giants' land if Gunnloth, the good maiden whose arms had
+      been about him, had not helped him.
+    quotes:
+      - text: "So Othrörir now has up been brought To the midst of the men of earth."
+        page: 91
+      - text: "Had not Gunnloth helped me, the maiden good, Whose arms about me had been."
+        page: 91
+    names: [Othrörir, Gunnloth]
+    note: >-
+      Speaker "I": Othin, named in stanza 110. Othrörir is not explained; in
+      stanza 141 the mead is "Poured out from Othrörir". That the mead gives
+      the gift of poetry is said by Bellows's footnotes only, not by the
+      stanzas.
+
+  - id: ho109
+    work: hovamol
+    passage: "109"
+    volume: poetic-edda
+    pages: [91, 92]
+    topics: [myth, names]
+    story: mead-of-poetry
+    says: >-
+      On the following day the frost-giants came to the hall of Hor for word
+      from him. They asked about Bolverk: was he back among the gods, or had
+      Suttung slain him?
+    quotes:
+      - text: "The day that followed, the frost-giants came, Some word of Hor to win"
+        page: 91
+      - text: "Of Bolverk they asked, were he back midst the gods, Or had Suttung slain him there?"
+        page: 92
+    names: [Hor, Bolverk, Suttung]
+    note: >-
+      Speaker: Othin. That Bolverk is the name he had used with Suttung
+      follows from stanzas 104–110 together; both Hor and Bolverk are in his
+      own list (grimnismol 46–47).
+
+  - id: ho110
+    work: hovamol
+    passage: "110"
+    volume: poetic-edda
+    pages: [92]
+    topics: [myth]
+    story: mead-of-poetry
+    says: >-
+      Othin swore an oath on his ring; who shall now trust his word? He
+      sought to betray Suttung with drink, and he left Gunnloth to grief.
+    quotes:
+      - text: "On his ring swore Othin the oath, methinks; Who now his troth shall trust? Suttung’s betrayal he sought with drink, And Gunnloth to grief he left."
+        page: 92
+    names: [Othin, Suttung, Gunnloth]
+    note: >-
+      The stanza speaks of Othin in the third person. What he swore is not
+      said. The number is misread in the stored text ("no." for 110).
+
+  - id: ho111
+    work: hovamol
+    passage: "111–112"
+    volume: poetic-edda
+    pages: [92, 93]
+    topics: [domains, names]
+    says: >-
+      A speaker on the chanter's stool, by the wells of Urth, says that he
+      was silent, saw, thought and heard the speech of Hor in the hall of
+      Hor: words of runes and counsels. The counsels follow, each addressed
+      to Loddfafnir, who will profit if he listens.
+    quotes:
+      - text: "I saw and was silent, I saw and thought, And heard the speech of Hor."
+        page: 92
+      - text: "Of runes heard I words, nor were counsels wanting, At the hall of Hor"
+        page: 92
+      - text: "Profit thou hast if thou hearest, Great thy gain if thou learnest"
+        page: 93
+    names: [Hor, Loddfafnir, Urth]
+    note: >-
+      Who sits on the chanter's stool is not said; Bellows takes him for
+      Loddfafnir repeating Othin's words. The counsels run to stanza 137:
+      choice of friends, women, drink, guests, dealing with evil men (among
+      them 132, scan page 98: never mock a guest or a traveller; 134: do not
+      scorn the gray-haired singer). The stanza number 111 is misread as
+      "in." in the stored text.
+
+  - id: ho138
+    work: hovamol
+    passage: "138"
+    volume: poetic-edda
+    pages: [100]
+    topics: [domains, names]
+    says: >-
+      Hor's words have now been spoken in the hall: kind for the kindred of
+      men, cursed for the kindred of giants. Hail to the speaker, to him who
+      learns and to those who listen.
+    quotes:
+      - text: "Now are Hor’s words spoken in the hall, Kind for the kindred of men, Cursed for the kindred of giants"
+        page: 100
+    names: [Hor]
+    note: >-
+      Bellows's footnote: in the manuscript this stanza stands at the end of
+      the whole poem.
+
+  - id: ho139
+    work: hovamol
+    passage: "139"
+    volume: poetic-edda
+    pages: [100]
+    topics: [myth, symbols, worship]
+    story: hanging-on-the-tree
+    says: >-
+      The speaker hung on the windy tree for nine full nights, wounded with
+      the spear and offered to Othin, himself to himself, on the tree of
+      which no one knows what root runs beneath it.
+    quotes:
+      - text: "I ween that I hung on the windy tree, Hung there for nights full nine; With the spear I was wounded, and offered I was To Othin, myself to myself"
+        page: 100
+    names: [Othin]
+    note: >-
+      Speaker "I": Othin, by the words "To Othin, myself to myself". The
+      tree is not named here; that it is Yggdrasil is Bellows's footnote.
+
+  - id: ho140
+    work: hovamol
+    passage: "140"
+    volume: poetic-edda
+    pages: [101]
+    topics: [myth]
+    story: hanging-on-the-tree
+    says: >-
+      No one gave him loaf or horn. He looked below, took up the runes
+      shrieking, and then fell back.
+    quotes:
+      - text: "None made me happy with loaf or horn, And there below I looked; I took up the runes, shrieking I took them, And forthwith back I fell."
+        page: 101
+    names: []
+    note: >-
+      Speaker: Othin (stanza 139: "offered I was To Othin, myself to
+      myself").
+
+  - id: ho141
+    work: hovamol
+    passage: "141–142"
+    volume: poetic-edda
+    pages: [101]
+    topics: [myth, other]
+    story: hanging-on-the-tree
+    says: >-
+      He got nine mighty songs from the son of Bolthorn, Bestla's father,
+      and a drink of the goodly mead poured out from Othrörir. Then he began
+      to thrive and to get wisdom; each word led him to another word and
+      each deed to another deed.
+    quotes:
+      - text: "Nine mighty songs I got from the son Of Bolthorn, Bestla’s father; And a drink I got of the goodly mead Poured out from Othrörir."
+        page: 101
+      - text: "Then began I to thrive, and wisdom to get"
+        page: 101
+    names: [Bolthorn, Bestla, Othrörir]
+    note: >-
+      Speaker: Othin (stanza 139). The stanza does not say that Bestla is
+      his mother: that is Bellows's footnote, and no stanza of the poems
+      names Othin's mother. The son of Bolthorn is not named. Stanza 141
+      breaks into the account of the runes; Bellows thinks it interpolated.
+
+  - id: ho143
+    work: hovamol
+    passage: "143–144"
+    volume: poetic-edda
+    pages: [101, 102]
+    topics: [domains, names]
+    says: >-
+      You shall find runes and fateful signs that the king of singers
+      colored, that the mighty gods made and that the ruler of gods writes.
+      Othin wrote them for the gods, Dain for the elves, Dvalin for the
+      dwarfs, Alsvith for giants and all mankind, and some the speaker wrote
+      himself.
+    quotes:
+      - text: "Runes shalt thou find, and fateful signs, That the king of singers colored, And the mighty gods have made"
+        page: 101
+      - text: "That the ruler of gods doth write."
+        page: 102
+      - text: "Othin for the gods, Dain for the elves, And Dvalin for the dwarfs"
+        page: 102
+    names: [Othin, the king of singers, the ruler of gods, Dain, Dvalin,
+      Alsvith]
+    note: >-
+      The speaker is not named ("some myself I wrote"); if he is Othin, he
+      speaks of himself in the third person. That "the king of singers" is
+      Othin is Bellows's footnote. Stanza 79 (scan page 84) has a like,
+      damaged line: runes that the gods made "And the Master-Poet painted".
+
+  - id: ho146
+    work: hovamol
+    passage: "146"
+    volume: poetic-edda
+    pages: [103]
+    topics: [worship, names]
+    says: >-
+      Better no prayer than too big an offering, and better no sacrifice
+      than too big a one: so Thund wrote of old, before man's race began,
+      where he rose on high when he came home.
+    quotes:
+      - text: "Better is none than too big a sacrifice, So Thund of old wrote ere man’s race began, Where he rose on high when home he came."
+        page: 103
+    names: [Thund]
+    note: >-
+      Thund is Othin: grimnismol 54 ("Now am I Othin [...] Ere that did they
+      call me Thund"). Bellows doubts that the last two lines belong here.
+      Stanza 145 asks whether one knows how to write, tint, ask, offer, send
+      and sacrifice.
+
+  - id: ho147
+    work: hovamol
+    passage: "147–150"
+    volume: poetic-edda
+    pages: [103, 104]
+    topics: [domains]
+    says: >-
+      The speaker knows songs that no king's wife and no son of man knows.
+      The first is called help and helps in sorrow, pain and sickness; the
+      second is needed by those who would be healers; the third blunts the
+      blade of an enemy; the fourth breaks fetters from feet and hands.
+    quotes:
+      - text: "The songs I know that king’s wives know not, Nor men that are sons of men"
+        page: 103
+      - text: "Blunt do I make mine enemy’s blade, Nor bites his sword or staff."
+        page: 104
+      - text: "So great is the charm that forth I may go, The fetters spring from my feet"
+        page: 104
+    names: []
+    note: >-
+      The speaker is "I" and is not named in stanzas 147–165; stanza 161
+      speaks of Hroptatyr in the third person, stanza 164 addresses
+      Loddfafnir. The list follows Othin's account of the runes (139–142)
+      and the words of Thund (146).
+
+  - id: ho151
+    work: hovamol
+    passage: "151–154"
+    volume: poetic-edda
+    pages: [104, 105]
+    topics: [domains]
+    says: >-
+      The fifth song stops an arrow in flight; the sixth turns harm sent
+      with a sapling's roots back on the sender; the seventh quenches a
+      burning hall over the heads of comrades; the eighth settles hatred
+      among heroes' sons.
+    quotes:
+      - text: "It flies not so swift that I stop it not, If ever my eyes behold it."
+        page: 104
+      - text: "It burns not so wide that I will not quench it, I know that song to sing."
+        page: 104
+      - text: "When hatred grows among heroes’ sons, I soon can set it right."
+        page: 105
+    names: []
+    note: >-
+      The speaker is "I" and is not named in stanzas 147–165; stanza 161
+      speaks of Hroptatyr in the third person, stanza 164 addresses
+      Loddfafnir. The list follows Othin's account of the runes (139–142)
+      and the words of Thund (146).
+
+  - id: ho155
+    work: hovamol
+    passage: "155–157"
+    volume: poetic-edda
+    pages: [105]
+    topics: [domains]
+    says: >-
+      The ninth song calms wind and sea to shelter a ship; the tenth sends
+      house-riders flying on high wildly back to their own homes in their
+      true shapes; the eleventh, sung into the shields, lets the speaker's
+      friends go whole into battle and come whole home.
+    quotes:
+      - text: "The wind I calm upon the waves, And the sea I put to sleep."
+        page: 105
+      - text: "I sing in the shields, and in strength they go Whole to the field of fight"
+        page: 105
+    names: []
+    note: >-
+      The speaker is "I" and is not named in stanzas 147–165; stanza 161
+      speaks of Hroptatyr in the third person, stanza 164 addresses
+      Loddfafnir. The list follows Othin's account of the runes (139–142)
+      and the words of Thund (146).
+
+  - id: ho158
+    work: hovamol
+    passage: "158"
+    volume: poetic-edda
+    pages: [105, 106]
+    topics: [domains]
+    says: >-
+      With the twelfth song, if he sees a hanged man swing high on a tree,
+      he writes and colors the runes so that the man comes forth and talks
+      to him.
+    quotes:
+      - text: "if high on a tree I see a hanged man swing"
+        page: 105
+      - text: "So do I write and color the runes That forth he fares, And to me talks."
+        page: 106
+    names: []
+    note: >-
+      The speaker is "I" and is not named in stanzas 147–165; stanza 161
+      speaks of Hroptatyr in the third person, stanza 164 addresses
+      Loddfafnir. The list follows Othin's account of the runes (139–142)
+      and the words of Thund (146).
+
+  - id: ho159
+    work: hovamol
+    passage: "159–161"
+    volume: poetic-edda
+    pages: [106]
+    topics: [domains, names]
+    says: >-
+      With the thirteenth song he sprinkles a young thane with water so that
+      he shall not fall in battle; with the fourteenth he can name all the
+      gods and elves; the fifteenth was sung by the dwarf Thjothrörir before
+      the doors of Delling: might for the gods, glory for elves and wisdom
+      for Hroptatyr the wise.
+    quotes:
+      - text: "if a thane full young With water I sprinkle well; He shall not fall, though he fares mid the host"
+        page: 106
+      - text: "Might he sang for the gods, and glory for elves, And wisdom for Hroptatyr wise."
+        page: 106
+    names: [Hroptatyr, Delling]
+    note: >-
+      The speaker is "I" and is not named in stanzas 147–165; stanza 161
+      speaks of Hroptatyr in the third person, stanza 164 addresses
+      Loddfafnir. The list follows Othin's account of the runes (139–142)
+      and the words of Thund (146). Hroptatyr is Othin: grimnismol 54 has
+      the name in his own list.
+
+  - id: ho162
+    work: hovamol
+    passage: "162–165"
+    volume: poetic-edda
+    pages: [106, 107]
+    topics: [domains]
+    says: >-
+      The sixteenth and seventeenth songs win a maiden's mind and keep a
+      young maiden from leaving him; the eighteenth he will tell to no
+      maiden or wife, save only to her in whose arms he lies or who is his
+      sister.
+    quotes:
+      - text: "The mind I turn of the white-armed maid, And thus change all her thoughts."
+        page: 106
+      - text: "An eighteenth I know, that ne’er will I tell To maiden or wife of man"
+        page: 107
+    names: [Loddfafnir]
+    note: >-
+      The speaker is "I" and is not named in stanzas 147–165; stanza 161
+      speaks of Hroptatyr in the third person, stanza 164 addresses
+      Loddfafnir. The list follows Othin's account of the runes (139–142)
+      and the words of Thund (146).
+
+  - id: va1
+    work: vafthruthnismol
+    passage: "1–4"
+    volume: poetic-edda
+    pages: [109]
+    topics: [myth, consorts, names]
+    story: odin-and-vafthrudnir
+    says: >-
+      Othin asks Frigg for counsel: he longs to go to the giant Vafthruthnir
+      and match himself with him in old wisdom. Frigg would keep Heerfather
+      at home, for she knows no giant equal in might to Vafthruthnir. He
+      says he has travelled and found much and would know how Vafthruthnir
+      lives; she wishes the Father of men a safe journey and a keen mind.
+    quotes:
+      - text: "Counsel me, Frigg, for I long to fare, And Vafthruthnir fain would find; In wisdom old with the giant wise Myself would I seek to match."
+        page: 109
+      - text: "Heerfather here at home would I keep"
+        page: 109
+      - text: "Father of men, let thy mind be keen When speech with the giant thou seekest."
+        page: 109
+    names: [Othin, Frigg, Heerfather, Father of men, Vafthruthnir]
+    note: >-
+      Dialogue with the printed headings "Othin spake", "Frigg spake". The
+      stanzas do not call Frigg his wife; the prose before lokasenna 1 does
+      (lo1).
+
+  - id: va5
+    work: vafthruthnismol
+    passage: "5–8"
+    volume: poetic-edda
+    pages: [109, 110]
+    topics: [myth, names]
+    story: odin-and-vafthrudnir
+    says: >-
+      He went to try the giant's wisdom, and Ygg entered the hall of the
+      father of Im. He greeted Vafthruthnir and asked whether he was wise.
+      The giant said that the stranger should never leave unless he proved
+      the wiser. Othin called himself Gagnrath, thirsty from a long journey.
+    quotes:
+      - text: "He found the hall of the father of Im, And in forthwith went Ygg."
+        page: 110
+      - text: "Forth from our dwelling thou never shalt fare, Unless wiser than I thou art."
+        page: 110
+      - text: "Gagnrath they call me, and thirsty I come From a journey hard to thy hall"
+        page: 110
+    names: [Othin, Ygg, Gagnrath, Vafthruthnir, Im]
+    note: >-
+      Speakers by the printed headings.
+
+  - id: va11
+    work: vafthruthnismol
+    passage: "11–19"
+    volume: poetic-edda
+    pages: [111, 112, 113]
+    topics: [myth]
+    story: odin-and-vafthrudnir
+    says: >-
+      Standing on the floor, Othin answers four questions of the giant: the
+      horse that draws the day is Skinfaxi, the horse that brings night is
+      Hrimfaxi, the river between gods and giants is Ifing, and the field
+      where Surt and the gods shall fight is Vigrith. The giant calls him
+      wise, seats him beside himself and wagers his head on their wisdom.
+    quotes:
+      - text: "Skinfaxi is he, the steed who for men The glittering day doth draw"
+        page: 111
+      - text: "Wise art thou, guest ! To my bench shalt thou go, In our seats let us speak together ; Here in the hall our heads, O guest, Shall we wager our wisdom upon."
+        page: 113
+    names: [Othin, Gagnrath, Vafthruthnir, Skinfaxi, Hrimfaxi, Ifing, Vigrith,
+      Surt]
+    note: >-
+      Speakers by the printed headings.
+
+  - id: va20
+    work: vafthruthnismol
+    passage: "20–43"
+    volume: poetic-edda
+    pages: [113, 114, 115, 116, 117, 118, 119, 120]
+    topics: [myth]
+    story: odin-and-vafthrudnir
+    says: >-
+      Othin puts twelve numbered questions and Vafthruthnir answers them:
+      where earth and sky, moon and sun, day and night, winter and summer,
+      the first giant, the wind and Njorth come from, and what warriors
+      fight each day. On the first he says that the earth was fashioned out
+      of Ymir's flesh, the mountains of his bones, the sky of his skull and
+      the ocean of his blood.
+    quotes:
+      - text: "First answer me well, if thy wisdom avails, And thou knowest it, Vafthruthnir, now: In earliest time whence came the earth"
+        page: 113
+      - text: "Out of Ymir’s flesh was fashioned the earth, And the mountains were made of his bones; The sky from the frost-cold giant’s skull, And the ocean out of his blood."
+        page: 114
+      - text: "Twelfth answer me now how all thou knowest Of the fate that is fixed for the gods"
+        page: 120
+    names: [Othin, Vafthruthnir, Ymir, Njorth]
+    note: >-
+      Speakers by the printed headings. The giant does not say who fashioned
+      the earth; compare vo4 and gr40.
+
+  - id: va41
+    work: vafthruthnismol
+    passage: "40–41"
+    volume: poetic-edda
+    pages: [119, 120]
+    topics: [myth]
+    story: valhalla
+    says: >-
+      To the question what men go forth each day to fight, Vafthruthnir
+      answers: all the heroes in Othin's hall. They fell each other, then
+      leave the fight healed and soon sit together.
+    quotes:
+      - text: "The heroes all in Othin’s hall Each day to fight go forth"
+        page: 119
+      - text: "They fell each other, and fare from the fight All healed full soon to sit."
+        page: 120
+    names: [Othin, Vafthruthnir]
+    note: >-
+      Asked by Othin, answered by the giant. Stanza 40 is damaged. The hall
+      is not named here.
+
+  - id: va44
+    work: vafthruthnismol
+    passage: "44–51"
+    volume: poetic-edda
+    pages: [120, 121, 122]
+    topics: [myth]
+    story: odin-and-vafthrudnir
+    says: >-
+      Othin asks what comes after the end. Vafthruthnir answers that Lif and
+      Lifthrasir live through the mighty winter hidden in Hoddmimir's wood,
+      that the sun bears a daughter before Fenrir snatches her, that three
+      throngs of maidens protect the dwellers on earth, and that Vithar and
+      Vali shall dwell in the gods' home when the fires of Surt have sunk,
+      while Mothi and Magni have Mjollnir.
+    quotes:
+      - text: "Who then shall rule the realm of the gods, When the fires of Surt have sunk?"
+        page: 122
+      - text: "In the gods’ home Vithar and Vali shall dwell, When the fires of Surt have sunk"
+        page: 122
+    names: [Othin, Vafthruthnir, Vithar, Vali, Fenrir, Surt, Lif, Lifthrasir,
+      Mothi, Magni]
+    note: >-
+      Speakers by the printed headings. The stanzas do not call Vithar and
+      Vali sons of Othin; vo54, lo1 and ba10 do.
+
+  - id: va52
+    work: vafthruthnismol
+    passage: "52–53"
+    volume: poetic-edda
+    pages: [122, 123]
+    topics: [myth, names]
+    story: ragnarok
+    says: >-
+      Othin asks what shall bring death to Othin when the gods go to
+      destruction. The giant answers that the wolf shall fell the father of
+      men, and that Vithar shall avenge it by tearing the terrible jaws
+      apart and so slaying the wolf.
+    quotes:
+      - text: "What shall bring the doom of death to Othin, When the gods to destruction go?"
+        page: 123
+      - text: "The wolf shall fell the father of men, And this shall Vithar avenge ; The terrible jaws shall he tear apart, And so the wolf shall he slay."
+        page: 123
+    names: [Othin, the father of men, Vithar]
+    note: >-
+      Asked by Othin, still under the name Gagnrath, answered by
+      Vafthruthnir. Compare vo54: there Vithar thrusts his sword to the
+      wolf's heart.
+
+  - id: va54
+    work: vafthruthnismol
+    passage: "54–55"
+    volume: poetic-edda
+    pages: [123]
+    topics: [myth, children]
+    story: odin-and-vafthrudnir
+    says: >-
+      Othin asks what Othin himself spoke in the ears of his son before he
+      burned in the bale-fire. The giant answers that no man can tell what
+      he said in olden time in the ears of his son. He has told his tales
+      with fated mouth; he has striven in knowledge with Othin, who is ever
+      the wiser.
+    quotes:
+      - text: "What spake Othin himself in the ears of his son, Ere in the bale-fire he burned?"
+        page: 123
+      - text: "With Othin in knowledge now have I striven, And ever the wiser thou art."
+        page: 123
+    names: [Othin, Vafthruthnir]
+    note: >-
+      The son is not named; Bellows's footnote names Baldr. That the giant
+      loses his head is not told, only wagered in stanza 19 (va11).
+
+  - id: gr1a
+    work: grimnismol
+    passage: "1"
+    volume: poetic-edda
+    pages: [125, 126]
+    topics: [myth]
+    story: odin-and-geirroth
+    says: >-
+      King Hrauthung's sons Agnar, ten winters old, and Geirröth, eight, are
+      driven out to sea while fishing and stay the winter with a poor
+      peasant and his wife. She cares for Agnar, he for Geirröth, whom he
+      teaches wisdom. In spring the peasant gives them a boat and speaks
+      secretly with Geirröth. At home Geirröth leaps ashore and pushes the
+      boat with Agnar out to sea; he becomes king.
+    quotes:
+      - text: "The housewife took care of Agnar, and the peasant cared for"
+        page: 125
+      - text: "Geirröth, and taught him wisdom."
+        page: 126
+      - text: "the peasant spoke secretly with Geirröth"
+        page: 126
+      - text: "Go thou now where evil may have thee!"
+        page: 126
+    names: [Hrauthung, Agnar, Geirröth]
+    note: >-
+      Prose of the collection before stanza 1 (no number of its own). It
+      does not say who the peasant and his wife are; further on Othin calls
+      Geirröth his own fosterling and Agnar Frigg's (gr1b).
+
+  - id: gr1b
+    work: grimnismol
+    passage: "1"
+    volume: poetic-edda
+    pages: [126]
+    topics: [myth, consorts, symbols]
+    story: odin-and-geirroth
+    says: >-
+      Othin and Frigg sit in Hlithskjolf and look over all the worlds. Othin
+      points out that Agnar, her fosterling, begets children with a giantess
+      in a cave, while his own fosterling Geirröth is a king. Frigg says
+      that Geirröth is so miserly that he tortures his guests. Othin calls
+      this the greatest of lies, and they make a wager.
+    quotes:
+      - text: "Othin and Frigg sat in Hlithskjolf and looked over all the worlds."
+        page: 126
+      - text: "But Geirröth, my fosterling, is a king, and now rules over his land."
+        page: 126
+      - text: "Othin replied that this was the greatest of lies; and they made a wager about this matter."
+        page: 126
+    names: [Othin, Frigg, Hlithskjolf, Agnar, Geirröth]
+    note: >-
+      Prose before stanza 1. Hlithskjolf is not explained here; the prose
+      before skirnismol 1 (scan page 147) has Freyr sitting in it and
+      looking over all the worlds.
+
+  - id: gr1c
+    work: grimnismol
+    passage: "1"
+    volume: poetic-edda
+    pages: [126, 127]
+    topics: [myth, appearance, names]
+    story: odin-and-geirroth
+    says: >-
+      Frigg sends her servant Fulla to warn Geirröth of a magician whom no
+      dog, however fierce, will leap at. The king has the man seized whom
+      the dogs will not attack. He wears a dark-blue mantle, calls himself
+      Grimnir and says no more, though he is questioned. The king has him
+      tortured and set between two fires, where he sits eight nights.
+    quotes:
+      - text: "He wore a dark-blue mantle and called himself Grimnir, but said no more about himself"
+        page: 126
+      - text: "The king had him tortured to make him speak, and set him between two fires, and he sat there eight nights."
+        page: 127
+    names: [Grimnir, Frigg, Fulla, Geirröth]
+    note: >-
+      Prose before stanza 1. "He" is Othin: stanza 49 has "Grimnir they call
+      me in Geirröth's hall", stanza 53 "now Othin behold!". The prose says
+      that it was a very great slander to call Geirröth inhospitable.
+
+  - id: gr1d
+    work: grimnismol
+    passage: "1–3"
+    volume: poetic-edda
+    pages: [127, 128]
+    topics: [myth, names]
+    story: odin-and-geirroth
+    says: >-
+      Agnar, the king's ten-year-old son, brings Grimnir a full horn to
+      drink and says that the king does ill to torment him without cause.
+      The fire is so near that the mantle burns on Grimnir's back. Grimnir
+      says that in eight nights no one brought him food save Agnar, who
+      alone shall rule over the Goths, and hails him by the voice of
+      Veratyr: never will he receive a greater gift for a single drink.
+    quotes:
+      - text: "Agnar went to Grimnir, and gave him a full horn to drink from"
+        page: 127
+      - text: "And no man brought meat to me, Save Agnar alone, and alone shall rule Geirröth’s son o’er the Goths."
+        page: 127
+      - text: "Hail to thee, Agnar! for hailed thou art By the voice of Veratyr"
+        page: 127
+      - text: "For a single drink shalt thou never receive A greater gift as reward."
+        page: 128
+    names: [Grimnir, Agnar, Geirröth, Veratyr]
+    note: >-
+      Speaker: Othin, sitting between the fires under the name Grimnir; he
+      names himself in stanza 53 ("now Othin behold!"). Veratyr is himself,
+      by the sense of stanza 3; the name is not in the lists of stanzas
+      46–54. This Agnar is the son of Geirröth, called after his father's
+      brother.
+
+  - id: gr7
+    work: grimnismol
+    passage: "7"
+    volume: poetic-edda
+    pages: [128, 129]
+    topics: [other]
+    says: >-
+      The fourth dwelling is Sökkvabekk, where cool waves flow. There Othin
+      and Saga drink daily in gladness from cups of gold.
+    quotes:
+      - text: "Sökkvabekk is the fourth, where cool waves flow"
+        page: 128
+      - text: "There daily do Othin and Saga drink In gladness from cups of gold."
+        page: 129
+    names: [Othin, Saga, Sökkvabekk]
+    note: >-
+      Speaker: Othin, sitting between the fires under the name Grimnir; he
+      names himself in stanza 53 ("now Othin behold!"). What Saga is to
+      Othin is not said.
+
+  - id: gr8
+    work: grimnismol
+    passage: "8–10"
+    volume: poetic-edda
+    pages: [129]
+    topics: [myth, domains]
+    story: valhalla
+    says: >-
+      The fifth dwelling is Glathsheim, where Valhall stands gold-bright and
+      wide. There Othin each day chooses the men who have fallen in fight.
+      The hall is known by its rafters of spears, its roof of shields and
+      the breastplates on its benches; a wolf hangs by the western door and
+      an eagle hovers over it.
+    quotes:
+      - text: "The fifth is Glathsheim, and gold-bright there Stands Valhall stretching wide; And there does Othin each day choose The men who have fallen in fight."
+        page: 129
+      - text: "Its rafters are spears, with shields is it roofed, On its benches are breastplates strewn."
+        page: 129
+      - text: "There hangs a wolf by the western door, And o’er it an eagle hovers."
+        page: 129
+    names: [Othin, Valhall, Glathsheim]
+    note: >-
+      Speaker: Othin, sitting between the fires under the name Grimnir; he
+      names himself in stanza 53 ("now Othin behold!").
+
+  - id: gr14
+    work: grimnismol
+    passage: "14"
+    volume: poetic-edda
+    pages: [130, 131]
+    topics: [variant, other]
+    says: >-
+      The ninth dwelling is Folkvang, where Freyja decrees who shall have
+      seats in the hall. Each day she chooses half of the dead, and Othin
+      has half.
+    quotes:
+      - text: "The ninth is Folkvang, where Freyja decrees"
+        page: 130
+      - text: "The half of the dead each day does she choose, And half does Othin have."
+        page: 131
+    names: [Othin, Freyja, Folkvang]
+    note: >-
+      Speaker: Othin, sitting between the fires under the name Grimnir; he
+      names himself in stanza 53 ("now Othin behold!"). Disagrees with gr8
+      (grimnismol 8), where Othin each day chooses the men who have fallen
+      in fight and no share of Freyja is mentioned, and with ha24
+      (harbarthsljoth 24): "The noble who fall in the fight hath Othin, And
+      Thor hath the race of the thralls."
+
+  - id: gr17
+    work: grimnismol
+    passage: "17"
+    volume: poetic-edda
+    pages: [131, 132]
+    topics: [myth, children]
+    story: ragnarok
+    says: >-
+      Vithi, the land of Vithar, is filled with growing trees and high
+      grass. There the son leapt down from his steed when he wished to
+      avenge his father.
+    quotes:
+      - text: "Is Vithi, Vithar’s land"
+        page: 131
+      - text: "But there did the son from his steed leap down, When his father he fain would avenge."
+        page: 132
+    names: [Vithar, Vithi]
+    note: >-
+      Speaker: Othin, sitting between the fires under the name Grimnir; he
+      names himself in stanza 53 ("now Othin behold!"). The father is not
+      named here: vo54 calls Vithar Sigfather's son, lo1 the son of Othin.
+
+  - id: gr18
+    work: grimnismol
+    passage: "18–19"
+    volume: poetic-edda
+    pages: [132]
+    topics: [myth, symbols, names]
+    story: valhalla
+    says: >-
+      In Eldhrimnir Andhrimnir cooks the flesh of Sæhrimnir, the best of
+      food, on which the warriors feast. Heerfather, the far-famed fighter
+      of old, feeds Freki and Geri; but the weapon-decked god, Othin, lives
+      forever on wine alone.
+    quotes:
+      - text: "The best of food, but few men know On what fare the warriors feast."
+        page: 132
+      - text: "Freki and Geri does Heerfather feed, The far-famed fighter of old : But on wine alone does the weapon-decked god, Othin, forever live."
+        page: 132
+    names: [Othin, Heerfather, the weapon-decked god, Freki, Geri, Sæhrimnir,
+      Andhrimnir, Eldhrimnir]
+    note: >-
+      Speaker: Othin, sitting between the fires under the name Grimnir; he
+      names himself in stanza 53 ("now Othin behold!"). The stanzas do not
+      say what Freki and Geri are; Bellows's footnote calls them two wolves.
+      hh12 has "Vithrir's hounds". Nor do they say that Sæhrimnir is a boar
+      (footnote).
+
+  - id: gr20
+    work: grimnismol
+    passage: "20"
+    volume: poetic-edda
+    pages: [132]
+    topics: [symbols]
+    says: >-
+      Hugin and Munin fly out over Mithgarth each day. The speaker fears
+      that Hugin may not come home, but his care for Munin is greater.
+    quotes:
+      - text: "O’er Mithgarth Hugin and Munin both Each day set forth to fly ; For Hugin I fear lest he come not home, But for Munin my care is more."
+        page: 132
+    names: [Hugin, Munin, Mithgarth]
+    note: >-
+      Speaker: Othin, sitting between the fires under the name Grimnir; he
+      names himself in stanza 53 ("now Othin behold!"). The stanza does not
+      say that they are ravens or that they bring news; Bellows's footnote
+      does. h242 speaks of "Othin's hawks".
+
+  - id: gr22
+    work: grimnismol
+    passage: "22–23"
+    volume: poetic-edda
+    pages: [133]
+    topics: [myth]
+    story: valhalla
+    says: >-
+      There stands Valgrind, the old sacred gate; few can tell how it is
+      locked. Valhall has five hundred and forty doors, and eight hundred
+      fighters go out through each when they go to war with the wolf.
+    quotes:
+      - text: "Five hundred doors and forty there are, I ween, in Valhail’s walls; Eight hundred fighters through one door fare When to war with the wolf they go."
+        page: 133
+    names: [Valhall, Valgrind]
+    note: >-
+      Speaker: Othin, sitting between the fires under the name Grimnir; he
+      names himself in stanza 53 ("now Othin behold!"). The stored text
+      misreads the name in this line as "Valhail".
+
+  - id: gr24
+    work: grimnismol
+    passage: "24"
+    volume: poetic-edda
+    pages: [133, 134]
+    topics: [children]
+    says: >-
+      Bilskirnir has five hundred and forty rooms. Of all the roofed homes
+      the speaker has seen, his son's seemed to him the greatest.
+    quotes:
+      - text: "Five hundred rooms and forty there are I ween, in Bilskirnir built"
+        page: 133
+      - text: "Of all the homes whose roofs I beheld, My son’s the greatest meseemed."
+        page: 134
+    names: [Bilskirnir]
+    note: >-
+      Speaker: Othin, sitting between the fires under the name Grimnir; he
+      names himself in stanza 53 ("now Othin behold!"). The son is not
+      named; that Bilskirnir is Thor's house is Bellows's footnote. ha9 has
+      Thor call himself Othin's son.
+
+  - id: gr25
+    work: grimnismol
+    passage: "25–26"
+    volume: poetic-edda
+    pages: [134]
+    topics: [myth]
+    story: valhalla
+    says: >-
+      By Heerfather's hall stands the goat Heithrun, who bites the branches
+      of Lærath and fills the pitcher with clear mead that never fails, and
+      the hart Eikthyrnir, from whose horns a stream drops into Hvergelmir,
+      from which all the rivers run.
+    quotes:
+      - text: "Heithrun is the goat who stands by Heerfather’s hall, And the branches of Lærath she bites"
+        page: 134
+      - text: "The pitcher she fills with the fair, clear mead, Ne’er fails the foaming drink."
+        page: 134
+    names: [Heerfather, Heithrun, Eikthyrnir, Lærath, Hvergelmir]
+    note: >-
+      Speaker: Othin, sitting between the fires under the name Grimnir; he
+      names himself in stanza 53 ("now Othin behold!").
+
+  - id: gr36
+    work: grimnismol
+    passage: "36"
+    volume: poetic-edda
+    pages: [139]
+    topics: [myth]
+    story: valhalla
+    says: >-
+      Hrist and Mist bring the speaker the horn at his will. Skeggjold and
+      Skogul, Hild and Thruth, Hlok and Herfjotur, Gol and Geironul,
+      Randgrith, Rathgrith and Reginleif bring beer to the warriors.
+    quotes:
+      - text: "Hrist and Mist bring the horn at my will"
+        page: 139
+      - text: "Beer to the warriors bring."
+        page: 139
+    names: [Hrist, Mist, Skeggjold, Skogul, Hild, Thruth, Hlok, Herfjotur,
+      Gol, Geironul, Randgrith, Rathgrith, Reginleif]
+    note: >-
+      Speaker: Othin, sitting between the fires under the name Grimnir; he
+      names himself in stanza 53 ("now Othin behold!"). The stanza does not
+      call them Valkyries (Bellows's footnote does); of these names vo31 has
+      Skogul and Hild in its list of Valkyries.
+
+  - id: gr40
+    work: grimnismol
+    passage: "40–41"
+    volume: poetic-edda
+    pages: [140, 141]
+    topics: [myth]
+    story: creation-of-the-world
+    says: >-
+      The earth was fashioned out of Ymir's flesh, the ocean out of his
+      blood, the hills of his bones, the trees of his hair and the heavens
+      of his skull. From his eyebrows the gods made Mithgarth for the sons
+      of men, and out of his brain they made the clouds.
+    quotes:
+      - text: "Out of Ymir’s flesh was fashioned the earth, And the ocean out of his blood"
+        page: 140
+      - text: "Mithgarth the gods from his eyebrows made, And set for the sons of men"
+        page: 141
+    names: [Ymir, Mithgarth]
+    note: >-
+      Speaker: Othin, sitting between the fires under the name Grimnir; he
+      names himself in stanza 53 ("now Othin behold!"). He says "the gods"
+      and does not name himself as a maker. voluspo 4 has Bur's sons make
+      Mithgarth (vo4), and does not mention Ymir's body.
+
+  - id: gr44
+    work: grimnismol
+    passage: "44"
+    volume: poetic-edda
+    pages: [142]
+    topics: [symbols, other]
+    says: >-
+      In a list of the best of each kind, Yggdrasil is the best of trees,
+      Othin the greatest of all the gods and Sleipnir the best of steeds.
+    quotes:
+      - text: "Of all the gods is Othin the greatest, And Sleipnir the best of steeds"
+        page: 142
+    names: [Othin, Sleipnir, Yggdrasil]
+    note: >-
+      Speaker: Othin, sitting between the fires under the name Grimnir; he
+      names himself in stanza 53 ("now Othin behold!"). The stanza does not
+      say that Sleipnir is Othin's; ba1 has Othin lay the saddle on
+      Sleipnir's back.
+
+  - id: gr45
+    work: grimnismol
+    passage: "45"
+    volume: poetic-edda
+    pages: [142]
+    topics: [myth]
+    story: odin-and-geirroth
+    says: >-
+      The speaker has raised his face to the race of the gods and awakened
+      the wished-for aid; the message has gone to all the gods who sit and
+      drink in Ægir's hall.
+    quotes:
+      - text: "To the race of the gods my face have I raised, And the wished-for aid have I waked"
+        page: 142
+    names: [Ægir]
+    note: >-
+      Speaker: Othin, sitting between the fires under the name Grimnir; he
+      names himself in stanza 53 ("now Othin behold!"). Before this, in
+      stanza 42 (scan page 141), he promises the favor of Ull and of all the
+      gods to the one who first reaches into the flames.
+
+  - id: gr46
+    work: grimnismol
+    passage: "46–48"
+    volume: poetic-edda
+    pages: [143, 144]
+    topics: [names]
+    says: >-
+      The speaker lists his names: Grim, Gangleri, Herjan, Hjalmberi, Thekk,
+      Thrithi, Thuth, Uth, Helblindi, Hor; Sath, Svipal, Sanngetal, Herteit,
+      Hnikar, Bileyg, Baleyg, Bolverk, Fjolnir, Grim, Grimnir, Glapsvith,
+      Fjolsvith; Sithhott, Sithskegg, Sigfather, Hnikuth, Allfather,
+      Valfather, Atrith, Farmatyr. He has never had a single name since he
+      first went among men.
+    quotes:
+      - text: "Grim is my name, Gangleri am I, Herjan and Hjalmberi"
+        page: 143
+      - text: "Bileyg, Baleyg, Bolverk, Fjolnir, Grim and Grimnir, Glapsvith, Fjolsvith."
+        page: 143
+      - text: "Sithhott, Sithskegg, Sigfather, Hnikuth,"
+        page: 143
+      - text: "Allfather, Valfather, Atrith, Farmatyr: A single name have I never had Since first among men I fared."
+        page: 144
+    names: [Grim, Gangleri, Herjan, Hjalmberi, Thekk, Thrithi, Thuth, Uth,
+      Helblindi, Hor, Sath, Svipal, Sanngetal, Herteit, Hnikar, Bileyg,
+      Baleyg, Bolverk, Fjolnir, Grimnir, Glapsvith, Fjolsvith, Sithhott,
+      Sithskegg, Sigfather, Hnikuth, Allfather, Valfather, Atrith, Farmatyr]
+    note: >-
+      Speaker: Othin, sitting between the fires under the name Grimnir; he
+      names himself in stanza 53 ("now Othin behold!"). The poem gives no
+      meanings. Bellows translates most of the names in the footnotes of
+      scan pages 143 and 144 (for example "Father of the Slain", "With Broad
+      Hat", "Long-Bearded"); they are to be taken from edition-notes.
+
+  - id: gr49
+    work: grimnismol
+    passage: "49"
+    volume: poetic-edda
+    pages: [144]
+    topics: [names]
+    says: >-
+      They call him Grimnir in Geirröth's hall, Jalk with Asmund, Kjalar
+      when he went in a sledge, Thror at the council, Vithur in the fight;
+      Oski, Biflindi, Jafnhor and Omi, Gondlir and Harbarth among the gods.
+    quotes:
+      - text: "Grimnir they call me in Geirröth’s hall, With Asmund Jalk am I; Kjalar I was when I went in a sledge, At the council Thror am I called, As Vithur I fare to the fight"
+        page: 144
+      - text: "Oski, Biflindi, Jafnhor and Omi, Gondlir and Harbarth midst gods."
+        page: 144
+    names: [Grimnir, Jalk, Kjalar, Thror, Vithur, Oski, Biflindi, Jafnhor,
+      Omi, Gondlir, Harbarth, Asmund, Geirröth]
+    note: >-
+      Speaker: Othin, sitting between the fires under the name Grimnir; he
+      names himself in stanza 53 ("now Othin behold!"). This stanza is the
+      only place in the poems that makes Harbarth a name of Othin (see ha1).
+
+  - id: gr50
+    work: grimnismol
+    passage: "50"
+    volume: poetic-edda
+    pages: [144]
+    topics: [names, other]
+    says: >-
+      As Svithur and Svithrir he once deceived the old giant Sokkmimir, and
+      he was the slayer of Mithvitnir's famed son.
+    quotes:
+      - text: "I deceived the giant Sokkmimir old As Svithur and Svithrir of yore; Of Mithvitnir’s son the slayer I was When the famed one found his doom."
+        page: 144
+    names: [Svithur, Svithrir, Sokkmimir, Mithvitnir]
+    note: >-
+      Speaker: Othin, sitting between the fires under the name Grimnir; he
+      names himself in stanza 53 ("now Othin behold!"). The poems tell
+      nothing more of this deed; whether Sokkmimir is Mithvitnir's son is
+      not said.
+
+  - id: gr51
+    work: grimnismol
+    passage: "51–53"
+    volume: poetic-edda
+    pages: [145]
+    topics: [myth, names]
+    story: odin-and-geirroth
+    says: >-
+      The speaker tells Geirröth that he is drunk and has lost much: no more
+      help from him or his heroes. He did not heed what he was told, and his
+      friends' words were false. The speaker sees the sword of his friend
+      waiting wet with blood: Ygg shall soon have his sword-pierced body.
+      "Now Othin behold! Now come to me if thou canst!"
+    quotes:
+      - text: "Drunk art thou, Geirröth, too much didst thou drink"
+        page: 145
+      - text: "Thy sword-pierced body shall Ygg have soon, For thy life is ended at last; The maids are hostile ; now Othin behold ! Now come to me if thou canst!"
+        page: 145
+    names: [Othin, Ygg, Geirröth]
+    note: >-
+      Speaker: Othin, sitting between the fires under the name Grimnir; he
+      names himself in stanza 53 ("now Othin behold!"). A line of stanza 51
+      is lost. Who "the maids" are is not said (Bellows: the three Norns).
+
+  - id: gr54
+    work: grimnismol
+    passage: "54"
+    volume: poetic-edda
+    pages: [145]
+    topics: [names]
+    says: >-
+      The speaker is now Othin; he was once Ygg, and before that was called
+      Thund. Vak and Skilfing, Vofuth and Hroptatyr, Gaut and Jalk among the
+      gods, Ofnir and Svafnir: all are names of none but him.
+    quotes:
+      - text: "Now am I Othin, Ygg was I once, Ere that did they call me Thund ; Vak and Skilfing, Vofuth and Hroptatyr, Gaut and Jalk midst the gods; Ofnir and Svafnir, and all, methinks, Are names for none but me."
+        page: 145
+    names: [Othin, Ygg, Thund, Vak, Skilfing, Vofuth, Hroptatyr, Gaut, Jalk,
+      Ofnir, Svafnir]
+    note: >-
+      Speaker: Othin, sitting between the fires under the name Grimnir; he
+      names himself in stanza 53 ("now Othin behold!"). Thund is also
+      printed for a river (grimnismol 21), and Ofnir and Svafnir for two
+      serpents under the ash (grimnismol 34). Bellows gives meanings in the
+      footnote ("The Terrible", "The Wakeful", "The Wanderer").
+
+  - id: gr54p
+    work: grimnismol
+    passage: "54"
+    volume: poetic-edda
+    pages: [146]
+    topics: [myth]
+    story: odin-and-geirroth
+    says: >-
+      King Geirröth sits with his sword half drawn on his knee. When he
+      hears that Othin has come, he rises to take him from the fire. The
+      sword slips from his hand hilt down, the king stumbles and falls on it
+      and dies. Othin vanishes, and Agnar long rules there as king.
+    quotes:
+      - text: "But when he heard that Othin was come thither, then he rose up and sought to take Othin from the fire."
+        page: 146
+      - text: "The king stumbled and fell forward, and the sword pierced him through, and slew him. Then Othin vanished, but Agnar long ruled there as king."
+        page: 146
+    names: [Othin, Geirröth, Agnar]
+    note: >-
+      Prose of the collection after stanza 54.
+
+  - id: sk21
+    work: skirnismol
+    passage: "21–22"
+    volume: poetic-edda
+    pages: [153, 154]
+    topics: [myth, children]
+    story: death-of-baldr
+    says: >-
+      Skirnir offers Gerth the ring that was burned of old with Othin's son,
+      from which eight of like weight fall every ninth night. She does not
+      want it, though it was burned with Othin's son.
+    quotes:
+      - text: "Then do I bring thee the ring that was burned"
+        page: 153
+      - text: "Of old with Othin’s son ; From it do eight of like weight fall On every ninth night."
+        page: 154
+    names: [Othin, Gerth]
+    note: >-
+      Speakers by the printed headings. Neither the ring nor the son is
+      named, and whose ring it was is not said; Bellows's footnote names
+      Draupnir, Othin's ring, and Baldr.
+
+  - id: sk33
+    work: skirnismol
+    passage: "33"
+    volume: poetic-edda
+    pages: [157]
+    topics: [other]
+    says: >-
+      Skirnir threatens Gerth: Othin grows angry, the best of the gods is
+      angered, and Freyr shall be her foe; she has won the magic wrath of
+      the gods.
+    quotes:
+      - text: "Othin grows angry, angered is the best of the gods, Freyr shall be thy foe"
+        page: 157
+    names: [Othin, Freyr]
+    note: >-
+      Speaker: Skirnir, to Gerth. "The best of the gods" may be Othin or a
+      second god; Bellows does not explain it.
+
+  - id: ha1
+    work: harbarthsljoth
+    passage: "1–8"
+    volume: poetic-edda
+    pages: [162, 163, 164]
+    topics: [myth]
+    story: thor-and-harbarth
+    says: >-
+      Thor, on his way back from a journey in the East, comes to a sound
+      with a ferryman on the other side and offers him food for the
+      crossing. The ferryman calls him a peasant, tells him that his mother
+      is dead, and mocks his bare feet and beggar's dress. The boat was
+      given him by Hildolf, who bade him take no robbers or horse thieves;
+      Thor must say his name.
+    quotes:
+      - text: "on the other side of the sound was a ferryman with a boat"
+        page: 162
+      - text: "Barefoot thou standest, and wearest a beggar’s dress; Not even hose dost thou have."
+        page: 164
+      - text: "Hildolf is he who bade me have it, A hero wise; his home is at Rathsey’s sound."
+        page: 164
+    names: [Thor, Hildolf]
+    note: >-
+      Harbarth is a name of Othin by grimnismol 49 (gr49); nothing in this
+      poem itself says that the ferryman is Othin, and he speaks of Othin in
+      the third person (24, 56). The prose calls him "a ferryman"; he gives
+      the name Harbarth in stanza 10.
+
+  - id: ha9
+    work: harbarthsljoth
+    passage: "9–10"
+    volume: poetic-edda
+    pages: [164, 165]
+    topics: [myth, children, names]
+    story: thor-and-harbarth
+    says: >-
+      Thor names himself: he is Othin's son, Meili's brother, Magni's father
+      and the strong one of the gods. The ferryman answers that he is called
+      Harbarth and seldom hides his name.
+    quotes:
+      - text: "And all my race; I am Othin’s son, Meili’s brother, and Magni’s father, The strong one of the gods"
+        page: 165
+      - text: "Harbarth am I, and seldom I hide my name."
+        page: 165
+    names: [Othin, Thor, Meili, Magni, Harbarth]
+    note: >-
+      Harbarth is a name of Othin by grimnismol 49 (gr49); nothing in this
+      poem itself says that the ferryman is Othin, and he speaks of Othin in
+      the third person (24, 56). The stanza calls Meili Thor's brother, not
+      expressly Othin's son (Bellows's footnote: a "son of Othin, mentioned
+      here only"). Thor is also "the son of Ygg" in hymiskvitha 2 (scan page
+      180), "kinsman of Othin" in 22 (185) and "the son of Othin" in 36
+      (189).
+
+  - id: ha16
+    work: harbarthsljoth
+    passage: "16–18"
+    volume: poetic-edda
+    pages: [167]
+    topics: [myth]
+    story: thor-and-harbarth
+    says: >-
+      Harbarth boasts that he was five winters with Fjolvar on the isle
+      Algrön, where they fought, felled the slain and mastered maids. He was
+      wiser in counsel than all, slept by seven sisters and had joy from
+      each.
+    quotes:
+      - text: "Five full winters with Fjolvar was I, And dwelt in the isle that is Algrön called"
+        page: 167
+      - text: "Wiser than all in counsel I was, And there I slept by the sisters seven, And joy full great did I get from each."
+        page: 167
+    names: [Harbarth, Fjolvar, Algrön, Thor]
+    note: >-
+      Speaker: Harbarth, to Thor. Harbarth is a name of Othin by grimnismol
+      49 (gr49); nothing in this poem itself says that the ferryman is
+      Othin, and he speaks of Othin in the third person (24, 56).
+
+  - id: ha20
+    work: harbarthsljoth
+    passage: "20–22"
+    volume: poetic-edda
+    pages: [168, 169]
+    topics: [myth]
+    story: thor-and-harbarth
+    says: >-
+      Harbarth says that he worked much love-craft on those who ride by
+      night and stole them from their husbands. The giant Hlebarth gave him
+      his wand, and he stole the giant's wits away. Thor reproaches him for
+      repaying good gifts with an evil mind; he answers that in such things
+      each is for himself.
+    quotes:
+      - text: "Much love-craft I wrought with them who ride by night, When I stole them by stealth from their husbands"
+        page: 168
+      - text: "His wand he gave me as gift, And I stole his wits away."
+        page: 168
+      - text: "In such things each for himself."
+        page: 169
+    names: [Harbarth, Hlebarth, Thor]
+    note: >-
+      Speaker: Harbarth, to Thor. Harbarth is a name of Othin by grimnismol
+      49 (gr49); nothing in this poem itself says that the ferryman is
+      Othin, and he speaks of Othin in the third person (24, 56). That the
+      night-riders are witches is Bellows's footnote.
+
+  - id: ha24
+    work: harbarthsljoth
+    passage: "24"
+    volume: poetic-edda
+    pages: [169]
+    topics: [myth, domains, variant]
+    story: thor-and-harbarth
+    says: >-
+      Harbarth was in Valland, raised wars, angered princes and never
+      brought peace. The nobles who fall in fight belong to Othin, and the
+      race of the thralls to Thor.
+    quotes:
+      - text: "In Valland I was, and wars 1 raised, Princes I angered, and peace brought never; The noble who fall in the fight hath Othin, And Thor hath the race of the thralls."
+        page: 169
+    names: [Othin, Harbarth, Thor, Valland]
+    note: >-
+      Speaker: Harbarth, mocking Thor. Harbarth is a name of Othin by
+      grimnismol 49 (gr49); nothing in this poem itself says that the
+      ferryman is Othin, and he speaks of Othin in the third person (24,
+      56). Disagrees with grimnismol 14 (gr14), where Freyja has half of the
+      dead and Othin half, and with grimnismol 8 (gr8), which gives Othin
+      the choice of the men fallen in fight without a rank. The stored text
+      misreads "I" as "1" in the first line.
+
+  - id: ha30
+    work: harbarthsljoth
+    passage: "30–32"
+    volume: poetic-edda
+    pages: [171, 172]
+    topics: [myth]
+    story: thor-and-harbarth
+    says: >-
+      Harbarth tells that in the East he played with a linen-white maid and
+      met her by stealth, and she granted him joy. He says he could have
+      used Thor's help to hold her fast.
+    quotes:
+      - text: "I played with the linen-white maid, and met her by stealth"
+        page: 171
+      - text: "Thy help did I need then, Thor, to hold the white maid fast."
+        page: 172
+    names: [Harbarth, Thor]
+    note: >-
+      Speaker: Harbarth, to Thor. Harbarth is a name of Othin by grimnismol
+      49 (gr49); nothing in this poem itself says that the ferryman is
+      Othin, and he speaks of Othin in the third person (24, 56).
+
+  - id: ha40
+    work: harbarthsljoth
+    passage: "40–42"
+    volume: poetic-edda
+    pages: [173]
+    topics: [myth]
+    story: thor-and-harbarth
+    says: >-
+      Harbarth was in the host that came here to raise the banners and
+      redden the spear. When Thor asks whether he sought to bring hatred, he
+      offers a ring for Thor's hand, as the judge decides who makes peace
+      between them.
+    quotes:
+      - text: "The banners to raise,"
+        page: 173
+      - text: "In the host I was"
+        page: 173
+      - text: "A ring for thy hand"
+        page: 173
+    names: [Harbarth, Thor]
+    note: >-
+      Speaker: Harbarth, to Thor. Harbarth is a name of Othin by grimnismol
+      49 (gr49); nothing in this poem itself says that the ferryman is
+      Othin, and he speaks of Othin in the third person (24, 56). In the
+      stored text the half-lines of stanzas 40–42 stand apart: "In the host
+      I was that hither fared, The banners to raise, and the spear to
+      redden."
+
+  - id: ha44
+    work: harbarthsljoth
+    passage: "44"
+    volume: poetic-edda
+    pages: [174]
+    topics: [myth]
+    story: thor-and-harbarth
+    says: >-
+      Asked where he found such scornful words, Harbarth says that he
+      learned them from the old men who dwell in the hills of home. Thor
+      says that this is a fine name for heaps of stones.
+    quotes:
+      - text: "I learned it from men, the men so old, Who dwell in the hills of home."
+        page: 174
+    names: [Harbarth, Thor]
+    note: >-
+      Speaker: Harbarth; Thor's answer is stanza 45. Harbarth is a name of
+      Othin by grimnismol 49 (gr49); nothing in this poem itself says that
+      the ferryman is Othin, and he speaks of Othin in the third person (24,
+      56). That these are the dead, whom Othin questions by magic, is
+      Bellows's footnote.
+
+  - id: ha52
+    work: harbarthsljoth
+    passage: "52–60"
+    volume: poetic-edda
+    pages: [175, 176, 177]
+    topics: [myth, consorts]
+    story: thor-and-harbarth
+    says: >-
+      Harbarth did not think that Asathor would be hindered by a ferryman,
+      and refuses to take him over. He tells him the long way round, to
+      Verland, where Fjorgyn shall find her son Thor and show him the road
+      to Othin's realm. Thor threatens to repay him if they ever meet;
+      Harbarth sends him off where every evil thing shall have him.
+    quotes:
+      - text: "I thought not ever that Asathor would be hindered By a ferryman thus from faring."
+        page: 175
+      - text: "And there shall Fjorgyn her son Thor find, And the road of her children she shows him to Othin’s realm."
+        page: 176
+      - text: "Get hence where every evil thing shall have thee !"
+        page: 177
+    names: [Othin, Harbarth, Asathor, Thor, Fjorgyn, Verland]
+    note: >-
+      Harbarth is a name of Othin by grimnismol 49 (gr49); nothing in this
+      poem itself says that the ferryman is Othin, and he speaks of Othin in
+      the third person (24, 56). Fjorgyn is Thor's mother here; that she
+      bore him to Othin follows only with stanza 9 ("I am Othin's son"). The
+      passage does not explain Fjorgyn (Bellows: Jorth, Earth).
+
+  - id: lo1
+    work: lokasenna
+    passage: "1"
+    volume: poetic-edda
+    pages: [191, 192]
+    topics: [myth, consorts, children]
+    story: lokis-insults
+    says: >-
+      Ægir prepared ale for the gods in the mighty kettle. To the feast came
+      Othin and Frigg, his wife, and among others Vithar, the son of Othin.
+      Thor was away in the East.
+    quotes:
+      - text: "To this feast came Othin and Frigg, his wife."
+        page: 191
+      - text: "and Vithar, the son of Othin"
+        page: 192
+    names: [Othin, Frigg, Vithar, Ægir, Thor]
+    note: >-
+      Prose of the collection before stanza 1.
+
+  - id: lo9
+    work: lokasenna
+    passage: "9–10"
+    volume: poetic-edda
+    pages: [195, 196]
+    topics: [myth]
+    story: lokis-insults
+    says: >-
+      Loki reminds Othin that in olden days they both mixed their blood, and
+      that Othin promised to pour no ale unless it were brought for them
+      both. Othin tells Vithar to stand and let the wolf's father find a
+      seat at the feast, lest Loki speak evil in Ægir's hall.
+    quotes:
+      - text: "Remember, Othin, in olden days That we both our blood have mixed ; Then didst thou promise no ale to pour, Unless it were brought for us both."
+        page: 195
+      - text: "Stand forth then, Vithar, and let the wolf’s father Find a seat at our feast"
+        page: 195
+      - text: "Lest evil should Loki speak aloud Here within Ægir’s hall."
+        page: 196
+    names: [Othin, Loki, Vithar, Ægir]
+    note: >-
+      Speakers by the printed headings. In stanza 16 (scan page 197) Ithun
+      says of Loki "chosen as wish-son he was", without saying by whom;
+      Bellows explains the word as adopted son and names Othin.
+
+  - id: lo21
+    work: lokasenna
+    passage: "21"
+    volume: poetic-edda
+    pages: [199]
+    topics: [myth, domains]
+    story: lokis-insults
+    says: >-
+      Othin calls Loki mad for rousing the wrath of Gefjun, who sees the
+      fate set for all, "Even as I, methinks".
+    quotes:
+      - text: "Mad art thou, Loki, and little of wit, The wrath of Gefjun to rouse; For the fate that is set for all she sees, Even as I, methinks."
+        page: 199
+    names: [Othin, Loki, Gefjun]
+    note: >-
+      Speaker: Othin, to Loki.
+
+  - id: lo22
+    work: lokasenna
+    passage: "22–23"
+    volume: poetic-edda
+    pages: [199]
+    topics: [myth, domains]
+    story: lokis-insults
+    says: >-
+      Loki says that Othin does not justly set the fate of the fight among
+      men: often he gave the prize of battle to the baser man, who did not
+      deserve it. Othin answers that, though he did so, Loki spent eight
+      winters under the earth milking cows as a maid and bore babes.
+    quotes:
+      - text: "Be silent, Othin! not justly thou settest The fate of the fight among men ; Oft gavst thou to him who deserved not the gift, To the baser, the battle’s prize."
+        page: 199
+      - text: "Though I gave to him who deserved not the gift, To the baser, the battle’s prize"
+        page: 199
+    names: [Othin, Loki]
+    note: >-
+      Speakers by the printed headings.
+
+  - id: lo24
+    work: lokasenna
+    passage: "24"
+    volume: poetic-edda
+    pages: [200]
+    topics: [myth]
+    story: lokis-insults
+    says: >-
+      Loki answers that Othin, they say, once worked charms with spells in
+      Samsey like witches, and went among men in a witch's guise; he calls
+      this unmanly.
+    quotes:
+      - text: "They say that with spells in Samsey once Like witches with charms didst thou work; And in witch’s guise among men didst thou go ; Unmanly thy soul must seem."
+        page: 200
+    names: [Samsey]
+    note: >-
+      Speaker: Loki, answering Othin (heading of stanza 23: "Othin spake").
+
+  - id: lo25
+    work: lokasenna
+    passage: "25–26"
+    volume: poetic-edda
+    pages: [200]
+    topics: [myth, consorts, siblings, names]
+    story: lokis-insults
+    says: >-
+      Frigg says that Othin and Loki should not speak among men of the deeds
+      they two did of old. Loki calls her Fjorgyn's wife, ever lustful in
+      love: she, the wife of Vithrir, has held both Vili and Ve in her
+      bosom.
+    quotes:
+      - text: "Of the deeds ye two of old have done Ye should make no speech among men"
+        page: 200
+      - text: "Be silent, Frigg! thou art Fjorgyn’s wife, But ever lustful in love ; For Vili and Ve, thou wife of Vithrir, Both in thy bosom have lain."
+        page: 200
+    names: [Frigg, Fjorgyn, Vithrir, Vili, Ve]
+    note: >-
+      Speakers by the printed headings. Both Fjorgyn and Vithrir stand for
+      her husband here; Frigg is Othin's wife by the prose before stanza 1
+      (lo1). That Vili and Ve are Othin's brothers is not said in the stanza
+      (Bellows's footnote). Elsewhere Fjorgyn is Thor's mother
+      (harbarthsljoth 56). Vithrir also in hh12.
+
+  - id: lo27
+    work: lokasenna
+    passage: "27–28"
+    volume: poetic-edda
+    pages: [201]
+    topics: [myth, children]
+    story: death-of-baldr
+    says: >-
+      Frigg says that if she had a son like Baldr by her in Ægir's hall,
+      Loki would not get away without a fight. Loki answers that it is his
+      blame that she no longer sees Baldr ride home to the hall.
+    quotes:
+      - text: "If a son like Baldr were by me now, Here within Ægir’s hall"
+        page: 201
+      - text: "Mine is the blame that Baldr no more Thou seest ride home to the hall."
+        page: 201
+    names: [Frigg, Baldr, Loki, Ægir]
+    note: >-
+      Speakers by the printed headings. The words suggest that Baldr is
+      Frigg's son but do not say it outright; Othin is not named. In vo32
+      and ba7 Hoth is the one who kills Baldr, and those stanzas do not
+      mention Loki.
+
+  - id: lo45
+    work: lokasenna
+    passage: "45"
+    volume: poetic-edda
+    pages: [206]
+    topics: [names, children]
+    says: >-
+      Byggvir is proud that the children of Hropt all drink ale together
+      here.
+    quotes:
+      - text: "And here am I proud that the children of Hropt Together all drink ale."
+        page: 206
+    names: [Byggvir, Hropt]
+    note: >-
+      Speaker: Byggvir, Freyr's servant, to Loki, at the feast of the gods.
+      That Hropt is Othin is Bellows's footnote; the phrase may mean the
+      gods in general.
+
+  - id: lo58
+    work: lokasenna
+    passage: "58"
+    volume: poetic-edda
+    pages: [210]
+    topics: [myth, names]
+    story: ragnarok
+    says: >-
+      Loki mocks Thor, the son of Earth: he will be less fierce when he must
+      fight the wolf, when it swallows Sigfather up.
+    quotes:
+      - text: "Lo, in has come the son of Earth : Why threaten so loudly, Thor ? Less fierce thou shalt go to fight with the wolf When he swallows Sigfather up."
+        page: 210
+    names: [Sigfather, Thor, Earth]
+    note: >-
+      Speaker: Loki. Sigfather is Othin (grimnismol 48). In vo54 and va52 it
+      is Vithar, not Thor, who fights the wolf after Othin's fall; in vo55
+      Othin's son goes against the serpent. The word "son" is supplied by
+      the editors (footnote).
+
+  - id: th1
+    work: thrymskvitha
+    passage: "1"
+    volume: poetic-edda
+    pages: [214, 215]
+    topics: [children, consorts]
+    says: >-
+      Vingthor wakes and misses his mighty hammer; as the son of Jorth he
+      gropes about for it.
+    quotes:
+      - text: "Wild was Vingthor when he awoke, And when his mighty hammer he missed"
+        page: 214
+      - text: "As the son of Jorth about him sought."
+        page: 215
+    names: [Vingthor, Jorth]
+    note: >-
+      Othin is not named here; th21 calls the same Thor "Othin's son". That
+      Jorth had him by Othin follows only from the two together.
+
+  - id: th21
+    work: thrymskvitha
+    passage: "21"
+    volume: poetic-edda
+    pages: [219]
+    topics: [children]
+    says: >-
+      The goats are driven home and harnessed, the mountains burst and the
+      earth burns, as Othin's son goes to Jotunheim.
+    quotes:
+      - text: "The mountains burst, earth burned with fire, And Othin’s son sought Jotunheim."
+        page: 219
+    names: [Othin]
+    note: >-
+      The son is Thor (stanza 18: "Then bound they on Thor the bridal
+      veil"). The poem ends with the same name: "And so his hammer got
+      Othin's son" (33, scan page 222).
+
+  - id: al6
+    work: alvissmol
+    passage: "6"
+    volume: poetic-edda
+    pages: [225]
+    topics: [children, names]
+    says: >-
+      Vingthor, the wide wanderer, says that he is Sithgrani's son.
+    quotes:
+      - text: "Vingthor, the wanderer wide, am I, And I am Sithgrani’s son"
+        page: 225
+    names: [Vingthor, Sithgrani]
+    note: >-
+      Speaker: Thor, to the dwarf Alvis. That Sithgrani is Othin follows
+      from Thor's being Othin's son (ha9); the footnote says so.
+
+  - id: ba1
+    work: baldrs-draumar
+    passage: "1–3"
+    volume: poetic-edda
+    pages: [235, 236]
+    topics: [myth, symbols, names]
+    story: death-of-baldr
+    says: >-
+      The gods and goddesses meet to learn why baleful dreams have come to
+      Baldr. Othin, the old enchanter, lays the saddle on Sleipnir's back
+      and rides down to Niflhel. The hound that comes from hell, bloody on
+      its breast, howls at the father of magic; he rides on till he reaches
+      the high house of Hel.
+    quotes:
+      - text: "Why baleful dreams to Baldr had come."
+        page: 236
+      - text: "Then Othin rose, the enchanter old, And the saddle he laid on Sleipnir’s back; Thence rode he down to Niflhel deep"
+        page: 236
+      - text: "At the father of magic he howled from afar; Forward rode Othin, the earth resounded"
+        page: 236
+    names: [Othin, the enchanter old, the father of magic, Sleipnir, Baldr,
+      Hel, Niflhel]
+
+  - id: ba4
+    work: baldrs-draumar
+    passage: "4–6"
+    volume: poetic-edda
+    pages: [236, 237]
+    topics: [myth, domains, names]
+    story: death-of-baldr
+    says: >-
+      Othin rides to the eastern door, where he knows the grave of the
+      wise-woman is, and speaks magic and mighty charms till she rises
+      spell-bound. She asks who the unknown man is that has disturbed her
+      long death. He calls himself Vegtam, Valtam's son, and asks for whom
+      the benches in hell are decked with rings and gold.
+    quotes:
+      - text: "Magic he spoke and mighty charms, Till spell-bound she rose, and in death she spoke"
+        page: 236
+      - text: "Vegtam my name, I am Valtam’s son; Speak thou of hell, for of heaven I know"
+        page: 237
+    names: [Othin, Vegtam, Valtam]
+    note: >-
+      Speakers by the printed headings "Othin spake" and "The Wise-Woman
+      spake".
+
+  - id: ba7
+    work: baldrs-draumar
+    passage: "7–9"
+    volume: poetic-edda
+    pages: [237, 238]
+    topics: [myth, children]
+    story: death-of-baldr
+    says: >-
+      The wise-woman says that the mead is brewed for Baldr. Asked by Othin
+      who shall be the bane of Baldr and steal the life from Othin's son,
+      she answers that Hoth bears the far-famed branch there and shall kill
+      him.
+    quotes:
+      - text: "Here for Baldr the mead is brewed, The shining drink, and a shield lies o’er it"
+        page: 237
+      - text: "Who shall the bane of Baldr become, And steal the life from Othin’s son?"
+        page: 238
+      - text: "Hoth thither bears"
+        page: 238
+    names: [Othin, Baldr, Hoth]
+    note: >-
+      Speakers by the printed headings. In the stored text the half-lines of
+      stanza 9 stand apart: "Hoth thither bears the far-famed branch, He
+      shall the bane of Baldr become".
+
+  - id: ba10
+    work: baldrs-draumar
+    passage: "10–11"
+    volume: poetic-edda
+    pages: [238, 239]
+    topics: [myth, children, consorts]
+    story: death-of-baldr
+    says: >-
+      Othin asks who shall avenge the evil deed or bring Baldr's slayer to
+      the flames. The wise-woman answers that Rind bears Vali in Vestrsalir,
+      and that one night old Othin's son fights; he shall not wash his hands
+      or comb his hair till he brings Baldr's slayer to the flames.
+    quotes:
+      - text: "Who shall vengeance win for the evil work, Or bring to the flames the slayer of Baldr?"
+        page: 238
+      - text: "Rind bears Vali in Vestrsalir, And one night old fights Othin’s son"
+        page: 238
+      - text: "Till the slayer of Baldr he brings to the flames."
+        page: 239
+    names: [Othin, Rind, Vali, Baldr, Vestrsalir]
+    note: >-
+      Speakers by the printed headings. The passage does not say outright
+      that Rind had Vali by Othin; it follows from "Rind bears Vali" and
+      "Othin's son".
+
+  - id: ba12
+    work: baldrs-draumar
+    passage: "12–14"
+    volume: poetic-edda
+    pages: [239, 240]
+    topics: [myth]
+    story: death-of-baldr
+    says: >-
+      Othin asks what maidens shall then weep and toss the yards of the
+      sails to the sky. The wise-woman recognizes him: he is not Vegtam but
+      Othin, the old enchanter. He says that she is no wise-woman but the
+      mother of three giants. She bids him ride home and be proud: no one
+      shall seek her more till Loki is loose from his bonds and the
+      destroyers come to the last strife.
+    quotes:
+      - text: "Vegtam thou art not, as erstwhile I thought; Othin thou art, the enchanter old."
+        page: 239
+      - text: "No wise-woman art thou, nor wisdom hast; Of giants three the mother art thou."
+        page: 239
+      - text: "Home ride, Othin, be ever proud"
+        page: 239
+      - text: "Till Loki wanders loose from his bonds"
+        page: 240
+    names: [Othin, Vegtam, the enchanter old, Loki]
+    note: >-
+      Speakers by the printed headings. Why the question gives him away is
+      not said.
+
+  - id: hn1
+    work: hyndluljoth
+    passage: "1–3"
+    volume: poetic-edda
+    pages: [258, 259]
+    topics: [domains, names, worship]
+    says: >-
+      Freyja wakes Hyndla to ride with her to Valhall, the sacred hall, and
+      seek the favor of Heerfather. He gladly gives gold to his followers;
+      to Hermoth he gave helm and mail-coat, to Sigmund a sword. He gives
+      triumph to some and treasure to others, wisdom and skill in words to
+      many, fair winds to the sailor, his art to the singer and a manly
+      heart to many a hero.
+    quotes:
+      - text: "To Valhall to seek the sacred hall."
+        page: 258
+      - text: "The favor of Heerfather seek we to find, To his followers gold he gladly gives; To Hermoth gave he helm and mail-coat, And to Sigmund he gave a sword as gift."
+        page: 258
+      - text: "Triumph to some, and treasure to others, To many wisdom and skill in words, Fair winds to the sailor, to the singer his art, And a manly heart to many a hero."
+        page: 259
+    names: [Heerfather, Valhall, Hermoth, Sigmund, Freyja, Hyndla]
+    note: >-
+      Speaker: Freyja, to Hyndla. Heerfather is Othin (grimnismol 19).
+      Stanza 3 has no subject of its own and goes on from stanza 2; Bellows
+      notes that one editor thinks it interpolated.
+
+  - id: hn30
+    work: hyndluljoth
+    passage: "30–31"
+    volume: poetic-edda
+    pages: [267, 268]
+    topics: [myth, children, parents]
+    story: death-of-baldr
+    says: >-
+      When Baldr was bowed over the hill of death the gods were counted
+      eleven. Vali was swift to avenge it and soon slew his brother's
+      slayer. The father of Baldr was the heir of Bur.
+    quotes:
+      - text: "And this to avenge was Vali swift, When his brother’s slayer soon he slew."
+        page: 267
+      - text: "The father of Baldr was the heir of Bur"
+        page: 268
+    names: [Baldr, Vali, Bur]
+    note: >-
+      Othin is not named: vo32 calls Baldr "The son of Othin", so the heir
+      of Bur is he. Speaker by the setting: Hyndla, in the part that Bellows
+      calls a fragment of "The Short Voluspo". The rest of stanza 31 is
+      lost.
+
+  - id: hn42
+    work: hyndluljoth
+    passage: "42"
+    volume: poetic-edda
+    pages: [270]
+    topics: [myth, symbols]
+    story: sleipnir
+    says: >-
+      Loki begot the wolf with Angrbotha, and he bore Sleipnir to
+      Svathilfari.
+    quotes:
+      - text: "The wolf did Loki with Angrbotha win, And Sleipnir bore he to Svathilfari"
+        page: 270
+    names: [Sleipnir, Loki, Angrbotha, Svathilfari]
+    note: >-
+      Othin is not named; ba1 has him saddle Sleipnir. What Svathilfari is,
+      and that Sleipnir has eight legs, is said only in Bellows's footnotes.
+
+  - id: hn45
+    work: hyndluljoth
+    passage: "45"
+    volume: poetic-edda
+    pages: [271]
+    topics: [myth]
+    story: ragnarok
+    says: >-
+      Then comes another, greater than all, whose name the speaker does not
+      dare to say. Few now can see farther than the moment when Othin shall
+      meet the wolf.
+    quotes:
+      - text: "Few are they now that farther can see Than the moment when Othin shall meet the wolf."
+        page: 271
+    names: [Othin]
+    note: >-
+      Speaker as in hn30.
+
+  - id: hh12
+    work: helgakvitha-hundingsbana-i
+    passage: "12–13"
+    volume: poetic-edda
+    pages: [336, 337]
+    topics: [symbols, names, domains]
+    says: >-
+      Helgi tells the sons of Hunding to expect a mighty storm of gray
+      lances and Othin's grimness. In the battle that follows, Vithrir's
+      hounds go hungrily through the isle.
+    quotes:
+      - text: "Waiting, he said, was a mighty storm Of lances gray and Othin’s grimness."
+        page: 336
+      - text: "Through the isle went hungrily Vithrir’s hounds."
+        page: 337
+    names: [Othin, Vithrir]
+    note: >-
+      "He" is the prince, Helgi (stanza 8: "Helgi he named him"). Vithrir is
+      Othin by lokasenna 26, where Frigg is Vithrir's wife. That the hounds
+      are wolves is Bellows's footnote.
+
+  - id: hh40
+    work: helgakvitha-hundingsbana-i
+    passage: "40"
+    volume: poetic-edda
+    pages: [344]
+    topics: [names, other]
+    says: >-
+      Sinfjotli insults Gothmund: he was once an evil Valkyrie in
+      Allfather's home, for whose sake all the warriors had to fight.
+    quotes:
+      - text: "A Valkyrie wast thou, loathly witch, Evil and base, in Allfather’s home; The warriors all must ever fight, Woman subtle, for sake of thee."
+        page: 344
+    names: [Allfather]
+    note: >-
+      Speaker: Sinfjotli, to Gothmund. Allfather is Othin (grimnismol 48).
+      The stanza number stands below the text in the stored page.
+
+  - id: h227
+    work: helgakvitha-hundingsbana-ii
+    passage: "27"
+    volume: poetic-edda
+    pages: [365]
+    topics: [myth, worship, symbols]
+    story: death-of-helgi
+    says: >-
+      Dag, the son of Hogni, offered sacrifice to Othin to be avenged for
+      his father's death. Othin gave Dag his spear. Dag found his
+      brother-in-law Helgi at Fjoturlund and thrust the spear through his
+      body, and Helgi fell.
+    quotes:
+      - text: "Dag, the son of Hogni, offered sacrifice to Othin to be avenged for his father’s death ; Othin gave Dag his spear."
+        page: 365
+      - text: "He thrust the spear through Helgi’s body. Then Helgi fell"
+        page: 365
+    names: [Othin, Dag, Hogni, Helgi]
+    note: >-
+      Prose of the collection between stanzas 27 and 28; the address is that
+      of the stanza before it.
+
+  - id: h233
+    work: helgakvitha-hundingsbana-ii
+    passage: "33"
+    volume: poetic-edda
+    pages: [366]
+    topics: [myth, domains]
+    story: death-of-helgi
+    says: >-
+      Dag tells his sister that she is mad to curse her brother: Othin is
+      ruler of every ill and sunders kin with runes of spite.
+    quotes:
+      - text: "Othin is ruler of every ill, Who sunders kin with runes of spite."
+        page: 366
+    names: [Othin]
+    note: >-
+      Speaker: Dag, to Sigrun, after he has killed her husband Helgi.
+
+  - id: h237
+    work: helgakvitha-hundingsbana-ii
+    passage: "37"
+    volume: poetic-edda
+    pages: [367, 368]
+    topics: [myth]
+    story: death-of-helgi
+    says: >-
+      A hill was made in Helgi's memory. When he came to Valhall, Othin bade
+      him rule over everything with himself.
+    quotes:
+      - text: "A hill was made in Helgi’s memory. And when he"
+        page: 367
+      - text: "came to Valhall, then Othin bade him rule over everything with himself."
+        page: 368
+    names: [Othin, Helgi, Valhall]
+    note: >-
+      Prose of the collection after stanza 37.
+
+  - id: h242
+    work: helgakvitha-hundingsbana-ii
+    passage: "42"
+    volume: poetic-edda
+    pages: [369]
+    topics: [symbols]
+    says: >-
+      Sigrun is as glad to meet dead Helgi as Othin's hawks are, eager for
+      prey, when they scent slaughter and warm flesh or, wet with dew, see
+      the red of day.
+    quotes:
+      - text: "Now am I glad of our meeting together, As Othin’s hawks, so eager for prey, When slaughter and flesh all warm they scent"
+        page: 369
+    names: [Othin]
+    note: >-
+      Speaker: Sigrun, to Helgi in his burial hill. In stanza 49 (scan page
+      372) she hopes for him "from Othin's seat". The poem does not say what
+      birds the hawks are.
+
+  - id: re1
+    work: reginsmol
+    passage: "1"
+    volume: poetic-edda
+    pages: [400, 401]
+    topics: [myth]
+    story: andvaris-gold
+    says: >-
+      Regin tells Sigurth that Othin, Hönir and Loki once came to Andvari's
+      waterfall. Loki killed with a stone an otter eating a salmon, and the
+      gods stripped off its skin. It was Regin's brother Otr. At Hreithmar's
+      house they were seized and had to ransom their lives by filling the
+      skin with gold and covering it outside with red gold. They sent Loki
+      to get it.
+    quotes:
+      - text: "that once Othin and Hönir and Loki had come to Andvari’s waterfall"
+        page: 400
+      - text: "Then we seized them, and told them, as ransom for their lives, to fill the otter skin with gold, and completely cover it outside as well with red gold."
+        page: 401
+    names: [Othin, Hönir, Loki, Andvari, Otr, Hreithmar, Regin, Sigurth]
+    note: >-
+      Prose of the collection before stanza 1, partly in Regin's words.
+
+  - id: re5
+    work: reginsmol
+    passage: "5"
+    volume: poetic-edda
+    pages: [403]
+    topics: [myth]
+    story: andvaris-gold
+    says: >-
+      The gods filled and covered the otter-skin with gold. Hreithmar saw a
+      single whisker and bade them cover it. Then Othin brought out the ring
+      Andvaranaut and covered the hair.
+    quotes:
+      - text: "The gods gave Hreithmar the gold, and filled up the otter-skin, and stood it on its feet."
+        page: 403
+      - text: "Then Othin brought out the ring Andvaranaut and covered the hair."
+        page: 403
+    names: [Othin, Hreithmar, Andvaranaut]
+    note: >-
+      Prose of the collection after stanza 5, in which the dwarf curses the
+      gold: it shall bring death to two brothers and evil to eight heroes.
+      Loki had taken the ring from Andvari.
+
+  - id: re15
+    work: reginsmol
+    passage: "15–18"
+    volume: poetic-edda
+    pages: [407, 408, 409]
+    topics: [myth, names, domains]
+    story: hnikar-and-sigurd
+    says: >-
+      Sigurth sails to avenge his father and runs into a great storm off a
+      headland. A man on the mountain asks who rides there. He says that he
+      was called Hnikar when Volsung once gladdened the ravens and gave
+      battle; they may call him the Man from the Mountain, Feng or Fjolnir,
+      and he will go with them. They sail to land, he comes on board, and
+      the storm subsides.
+    quotes:
+      - text: "They ran into a great storm, and were off a certain headland. A man stood on the mountain"
+        page: 408
+      - text: "Hnikar I was when Volsung once Gladdened the ravens and battle gave; Call me the Man from the Mountain now, Feng or Fjolnir; with you will I fare."
+        page: 408
+      - text: "the man went on board the ship, and the storm subsided"
+        page: 409
+    names: [Hnikar, the Man from the Mountain, Feng, Fjolnir, Volsung,
+      Sigurth, Regin]
+    note: >-
+      The man is not called Othin in the poem; Hnikar and Fjolnir are both
+      in Othin's own list (grimnismol 47), and Bellows's footnote says that
+      he is Othin. Prose after stanzas 15 and 18, with stanzas 16–18
+      between.
+
+  - id: re19
+    work: reginsmol
+    passage: "19–22"
+    volume: poetic-edda
+    pages: [409]
+    topics: [myth, domains]
+    story: hnikar-and-sigurd
+    says: >-
+      Sigurth asks Hnikar, who sees the fate given to gods and men, what
+      signs are best for one who fights. Hnikar names three: a black raven
+      met on the road, two fighters greedy of fame seen on the path before
+      the house, and a howling wolf heard under the ash; good fortune comes
+      to him who sees his foe first.
+    quotes:
+      - text: "Hnikar, say, for thou seest the fate That to gods and men is given"
+        page: 409
+      - text: "It is well, methinks, if the warrior meets A raven black on his road."
+        page: 409
+      - text: "Third it is well if a howling wolf Thou hearest under the ash"
+        page: 409
+    names: [Hnikar, Sigurth]
+    note: >-
+      The man is not called Othin in the poem; Hnikar and Fjolnir are both
+      in Othin's own list (grimnismol 47), and Bellows's footnote says that
+      he is Othin.
+
+  - id: re23
+    work: reginsmol
+    passage: "23–25"
+    volume: poetic-edda
+    pages: [409, 410]
+    topics: [myth, domains]
+    story: hnikar-and-sigurd
+    says: >-
+      Hnikar goes on: a man shall not fight facing the late setting sun; he
+      wins who can see well and forms his men like a wedge. It is a foul
+      sign to stumble on the way to battle. The wise man goes combed, washed
+      and fed in the morning, for he does not know where he will be at
+      evening.
+    quotes:
+      - text: "Win he shall who well can see, And wedge-like forms his men for the fray."
+        page: 410
+      - text: "Foul is the sign if thy foot shall stumble As thou goest forth to fight"
+        page: 410
+    names: []
+    note: >-
+      Speaker: Hnikar (heading of stanza 20: "Hnikar spake"). The man is not
+      called Othin in the poem; Hnikar and Fjolnir are both in Othin's own
+      list (grimnismol 47), and Bellows's footnote says that he is Othin.
+      The sun is printed as "The moon's bright sister". Bellows thinks
+      stanzas 23 and 25 are from elsewhere.
+
+  - id: fa43
+    work: fafnismol
+    passage: "43"
+    volume: poetic-edda
+    pages: [426]
+    topics: [myth, names]
+    story: punishment-of-brynhild
+    says: >-
+      On the mountain sleeps a battle-maid with fire playing about her. Ygg
+      has smitten her with the thorn, because she felled the fighter whom he
+      wished to save.
+    quotes:
+      - text: "Ygg with the thorn hath smitten her thus, For she felled the fighter he fain would save."
+        page: 426
+    names: [Ygg]
+    note: >-
+      Speaker: a bird, to Sigurth ("Another spake"). Ygg is Othin
+      (grimnismol 54). The maid is not named here. The fire is printed as
+      "the bane of the wood" (stanza 42: "All with flame is it ringed
+      without").
+
+  - id: si4
+    work: sigrdrifumol
+    passage: "4"
+    volume: poetic-edda
+    pages: [432, 433]
+    topics: [myth, domains]
+    story: punishment-of-brynhild
+    says: >-
+      The woken maiden says that Othin decreed that she could not break the
+      heavy spells of sleep. She is Sigrdrifa, a Valkyrie. Othin had
+      promised victory to Hjalmgunnar, an old and mighty warrior, but she
+      slew him in the battle. For this Othin pricked her with the
+      sleep-thorn and said that she should never again win victory in battle
+      but should be wedded. She vowed to marry no man who knew fear.
+    quotes:
+      - text: "Othin decreed that I could not break The heavy spells of sleep."
+        page: 432
+      - text: "Sigrdrifa slew Hjalmgunnar in the battle, and Othin"
+        page: 432
+      - text: "with the sleep-thorn in punishment for this, and said that she should never thereafter win victory in battle, but that she should be wedded"
+        page: 432
+      - text: "never marry a man who knew the meaning of fear"
+        page: 433
+    names: [Othin, Sigrdrifa, Hjalmgunnar, Agnar]
+    note: >-
+      Stanza 4 is spoken by the maiden to Sigurth; the rest is prose of the
+      collection after it. The prose names her Sigrdrifa; a heading before
+      stanza 20 calls her Brynhild, as Bellows does throughout. The stored
+      text misreads "pricked" as "prickdd".
+
+  - id: si13
+    work: sigrdrifumol
+    passage: "13–14"
+    volume: poetic-edda
+    pages: [435, 436]
+    topics: [myth, names, domains, variant]
+    story: mimirs-head
+    says: >-
+      Hropt arranged, wrote and thought out the runes, out of the draught
+      that had dropped from the head of Heithdraupnir and the horn of
+      Hoddrofnir. He stood on the mountain with Brimir's sword and a helm on
+      his head; then the head of Mim first spoke and told words of truth.
+    quotes:
+      - text: "Them Hropt arranged, and them he wrote, And them in thought he made,"
+        page: 435
+      - text: "Out of the draught that down had dropped From the head of Heithdraupnir"
+        page: 436
+      - text: "On the mountain he stood with Brimir’s sword, On his head the helm he bore; Then first the head of Mim spoke forth, And words of truth it told."
+        page: 436
+    names: [Hropt, Heithdraupnir, Hoddrofnir, Brimir, Mim]
+    note: >-
+      Disagrees with hovamol 139–140 (ho139, ho140) on how the god got the
+      runes: there he takes them up hanging on the tree, here he makes them
+      out of the draught. Speaker: the Valkyrie, teaching Sigurth runes.
+      That Hropt is Othin is Bellows's footnote. "Them" are the runes:
+      stanza 12 has "Thought-runes learn". Bellows calls stanza 14 damaged.
+
+  - id: si15
+    work: sigrdrifumol
+    passage: "15–17"
+    volume: poetic-edda
+    pages: [436, 437]
+    topics: [symbols]
+    says: >-
+      He bade runes be written on the shield before the shining goddess, on
+      Arvak's ear and Alsvith's hoof, on Sleipnir's teeth and the straps of
+      the sledge, on Bragi's tongue, the wolf's claws and the eagle's beak,
+      and on Gungnir's point.
+    quotes:
+      - text: "He bade write on the shield before the shining goddess"
+        page: 436
+      - text: "On Sleipnir’s teeth, and the straps of the sledge."
+        page: 436
+      - text: "On Gungnir’s point,"
+        page: 437
+    names: [Sleipnir, Gungnir, Bragi, Arvak, Alsvith]
+    note: >-
+      "He" is not named; Hropt stands in stanza 13, the head of Mim in 14.
+      The stanzas do not say what Gungnir is or that it and Sleipnir are
+      Othin's; Bellows's footnote calls Gungnir Othin's spear. This is the
+      only stanza of the poems that names Gungnir.
+
+  - id: si18
+    work: sigrdrifumol
+    passage: "18"
+    volume: poetic-edda
+    pages: [437]
+    topics: [other]
+    says: >-
+      The runes that had been written of old were shaved off, mixed with the
+      holy mead and sent on wide ways; so the gods, the elves, the wise
+      Wanes and mortal men have them.
+    quotes:
+      - text: "Shaved off were the runes that of old were written, And mixed with the holy mead, And sent on ways so wide"
+        page: 437
+    names: [Wanes]
+    note: >-
+      Who shaved them off is not said; Bellows's footnote names Othin. Kept
+      because it goes on from stanzas 13–17.
+
+  - id: he8
+    work: helreith-brynhildar
+    passage: "8–10"
+    volume: poetic-edda
+    pages: [487]
+    topics: [myth]
+    story: punishment-of-brynhild
+    says: >-
+      Brynhild tells that she sent old Hjalmgunnar, leader of the Goths,
+      down to hell and gave victory to Autha's brother, and that Othin was
+      mightily angry for it. He beset her with overlapping red and white
+      shields in Skatalund, bade that her sleep be broken only by one who
+      had never felt fear, and let fire burn high around her hall; only he
+      who brought her the gold that Fafnir guarded should cross it.
+    quotes:
+      - text: "And victory brought to Autha’s brother; For this was Othin’s anger mighty."
+        page: 487
+      - text: "He beset me with shields in Skatalund"
+        page: 487
+      - text: "He bade that my sleep should broken be By him who fear had nowhere found."
+        page: 487
+    names: [Othin, Hjalmgunnar, Autha, Skatalund, Fafnir]
+    note: >-
+      Speaker: Brynhild, to a giantess on her way to Hel. In si4 the vow to
+      marry no man who knows fear is her own; here it is Othin's command who
+      may break her sleep. The thorn is not mentioned.
+
+  - id: at32
+    work: atlakvitha-en-gronlenzka
+    passage: "32"
+    volume: poetic-edda
+    pages: [536]
+    topics: [names, other]
+    says: >-
+      Guthrun reminds Atli of the oaths he often swore to Gunnar: by the sun
+      in the south, by Sigtyr's mountain, by the horse of the rest-bed and
+      by the ring of Ull.
+    quotes:
+      - text: "by Sigtyr’s mountain,"
+        page: 536
+      - text: "and the ring of Ull."
+        page: 536
+    names: [Sigtyr, Ull, Atli, Gunnar]
+    note: >-
+      Speaker: Guthrun, to Atli. That Sigtyr is Othin is Bellows's footnote;
+      the name is not in the lists of the Grimnismol. The half-lines of the
+      stanza stand apart in the stored text.
+
+silent:
+  - topic: birth
+    how: "No poem tells of Othin's birth or childhood. His father is 'Bur' only through hyndluljoth 31 and voluspo 4 (hn30, vo4); no stanza names his mother. Bestla, whom Bellows's footnotes call his mother, stands once in the text (hovamol 141), as the daughter of Bolthorn, without a word on Othin."
+  - topic: festivals
+    how: "No hit and no page read names a festival or a date of worship for Othin. Sacrifice to him is mentioned once (h227), without a feast."

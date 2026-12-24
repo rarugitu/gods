@@ -11,6 +11,16 @@
 
 import { main } from "./check/runner.ts";
 import type { Step } from "./check/runner.ts";
+import { loadSiteConfig } from "./lib/site.ts";
+
+/**
+ * The content check. Once the site is released, every file that carries an
+ * approval is held to the rules of the release, and new pages are drafts as
+ * before. The full `--release` run is for the audit before the switch.
+ */
+export function contentCommand(released: boolean): string {
+  return `node tools/content/check.ts${released ? " --after-release" : ""}`;
+}
 
 export const STEPS: readonly Step[] = [
   { name: "format", command: "npm run --silent format:check" },
@@ -27,7 +37,11 @@ export const STEPS: readonly Step[] = [
     name: "passages",
     command: "node tools/sources/passages.ts verify --complete",
   },
-  { name: "content", command: "node tools/content/check.ts" },
+  { name: "content", command: contentCommand(loadSiteConfig().released) },
+  // The evidence the pages are written from (evidence/README.md): its
+  // format, its quotes against the stored text, its addresses against the
+  // passage indexes.
+  { name: "evidence", command: "node tools/evidence/check.ts" },
   { name: "build", command: "npm run --silent build" },
   { name: "links", command: "node tools/check/links.ts dist", needs: "build" },
   {
@@ -44,10 +58,13 @@ export const STEPS: readonly Step[] = [
   // Both states of the public build and the draft preview, on a fixture
   // site built into dist-check/. The browser tests open its draft build.
   { name: "release-switch", command: "node tools/check/release-switch.ts" },
+  // The draft of the repository's own pages, for the browser tests of the
+  // design (docs/DESIGN.md).
+  { name: "draft", command: "npm run --silent build:draft" },
   {
     name: "browser",
     command: "npm run --silent test:browser",
-    needs: ["build", "release-switch"],
+    needs: ["build", "release-switch", "draft"],
   },
 ];
 

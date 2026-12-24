@@ -6,6 +6,7 @@
 import assert from "node:assert/strict";
 import {
   cpSync,
+  mkdirSync,
   mkdtempSync,
   readFileSync,
   rmSync,
@@ -47,6 +48,15 @@ import type {
   Severity,
 } from "../../tools/lib/content-rules.ts";
 
+import {
+  declinedLike,
+  godNamesFromRoot,
+} from "../../tools/lib/content-god-names.ts";
+import type { GodNames } from "../../tools/lib/content-god-names.ts";
+import { compareShownWords } from "../../tools/lib/content-shown-words.ts";
+import { NamesError } from "../../tools/lib/names.ts";
+
+const REPOSITORY = fileURLToPath(new URL("../../", import.meta.url));
 const SAMPLE = fileURLToPath(
   new URL("./fixtures/content/sample", import.meta.url),
 );
@@ -88,6 +98,10 @@ const TESTUS_APPROVED = storedApproval(TESTUS, "en");
 const MOUNTAIN_APPROVED_END = storedApproval(MOUNTAIN, "en").slice(-5);
 
 /** The verdict of the one claim of the Mock Mountain, as the fixture has it. */
+/** The stamp of a checker on the English text of the entry. */
+const MOUNTAIN_STAMP =
+  "checked:\n  en:\n    date: 2026-12-23\n    fingerprint: sha256:f2a21520a2448c05326a2ea5ba9f32cac484cb7114db1063ecb661a41f68a99d\n";
+
 const MOUNTAIN_VERDICT =
   / {4}check:\n {6}verdict: supported\n {6}date: 2026-12-23\n {6}fingerprint: sha256:[0-9a-f]{16}\n/;
 
@@ -135,6 +149,7 @@ interface RunOptions {
   mode?: Mode;
   library?: LibraryAccess;
   passages?: PassageChecker;
+  names?: () => GodNames | null;
   today?: string;
   sources?: SourceInfo[];
 }
@@ -148,6 +163,7 @@ function run(root: string, options: RunOptions = {}): Finding[] {
     library: options.library ?? libraryFromRoot(root),
     today: options.today ?? TODAY,
     ...(options.passages === undefined ? {} : { passages: options.passages }),
+    ...(options.names === undefined ? {} : { names: options.names }),
   });
 }
 
@@ -262,6 +278,56 @@ const HANDBOOK_CITE = `      - source: handbook
           - text: Others make Nulla his mother.`;
 
 const BALLAD_SHOWN = `text: "[Testus], pierwszy z bogów prób, strzegł lampy"`;
+
+/** Shows the quote of the Sample Sisters in the language of its edition, in these words. */
+function showSisters(opening: string): (text: string) => string {
+  const stored =
+    "          - text: The Sample Sisters, three in number, sang when a trial passed\n";
+  return swap(
+    stored,
+    `${stored}            shown:\n              en:\n                text: ${opening} sang when a trial passed\n`,
+  );
+}
+
+/** A name map that knows two gods of the names overlay who have no page. */
+const RECORDED: GodNames = {
+  gods: [
+    { key: "testian/testus", pantheon: "testian", id: "testus" },
+    { key: "testian/testia", pantheon: "testian", id: "testia" },
+    { key: "testian/fidelia", pantheon: "testian", id: "fidelia" },
+    { key: "mockish/testus", pantheon: "mockish", id: "testus" },
+    { key: "mockish/imitatia", pantheon: "mockish", id: "imitatia" },
+  ],
+  families: [
+    // Listed under one god, because a book prints it for that god too.
+    {
+      gods: ["testian/fidelia", "mockish/imitatia"],
+      languages: ["en"],
+      stem: "Imitatia",
+      endings: [""],
+    },
+    {
+      gods: ["testian/fidelia", "mockish/imitatia"],
+      languages: ["pl"],
+      stem: "Imitacj",
+      endings: ["a", "i", "ę"],
+    },
+    // Near to neither god: whose name it is cannot be told.
+    {
+      gods: ["testian/fidelia", "mockish/imitatia"],
+      languages: ["en", "pl"],
+      stem: "Pallor",
+      endings: [""],
+    },
+    // Two gods of one id share the name with all its forms.
+    {
+      gods: ["testian/testus", "mockish/testus"],
+      languages: ["pl"],
+      stem: "Testus",
+      endings: ["", "owi"],
+    },
+  ],
+};
 
 const CASES: Case[] = [
   // --- 1. Every page exists in every language -----------------------------
@@ -611,6 +677,37 @@ const CASES: Case[] = [
     },
   },
   {
+    name: "a quote from a part of a volume that is never used",
+    code: "quote-excluded",
+    file: TESTUS,
+    severity: "error",
+    message:
+      /^"In his hand Testus bore a checkered staff\.": the words are taken from the line on the staff \(scan page 2 of "testament-1"\), which is among the lines of another translator: never quoted, translated or used as evidence\. Decided in the fixture\.$/,
+    breakIt: (root) => {
+      const folder = join(root, "sources", "passages", "excluded");
+      mkdirSync(folder, { recursive: true });
+      writeFileSync(
+        join(folder, "testament-1.json"),
+        JSON.stringify({
+          format: 1,
+          volume: "testament-1",
+          what: "lines of another translator",
+          decision: "Decided in the fixture.",
+          basis: "The note of the fixture.",
+          places: [
+            {
+              page: 2,
+              what: "the line on the staff",
+              sure: "named",
+              from: "In his hand",
+              to: "staff",
+            },
+          ],
+        }),
+      );
+    },
+  },
+  {
     name: "a quote across a page break is accepted with a note when the citation names both pages",
     code: "quote-split",
     file: TESTUS,
@@ -895,6 +992,34 @@ const CASES: Case[] = [
     },
   },
   {
+    name: "a shown quote with another word than the stored quote",
+    code: "shown-differs",
+    file: SISTERS,
+    severity: "warning",
+    message:
+      /^the page shows "four" where the stored text has "three" \(after "The Sample Sisters"\)\. Look at the page image \(scan page [0-9]+\): only a recognition error/,
+    path: "summary[0].cites[0].quotes[0].shown.en.text",
+    breakIt: (root) => {
+      edit(root, SISTERS, showSisters("The Sample Sisters, four in number,"));
+    },
+    pass: {
+      // Other signs, and words left out where the mark for it stands.
+      change: (root) => {
+        edit(root, SISTERS, showSisters("The Sample Sisters [...] in number;"));
+      },
+    },
+  },
+  {
+    name: "a word in brackets is listed with the word it stands for",
+    code: "shown-bracketed",
+    file: TESTUS,
+    severity: "note",
+    message:
+      /^the page shows "\[Testus\]" for "Probus": a word changed, and marked as such$/,
+    path: "summary[0].cites[1].quotes[0].shown.pl.text",
+    pass: { file: SISTERS },
+  },
+  {
     name: "a passage that the passage index puts on another page",
     code: "passage-address",
     file: TESTUS,
@@ -1051,7 +1176,7 @@ const CASES: Case[] = [
     file: INTRO,
     severity: "warning",
     message:
-      /^the reason "TODO" says nothing: say in a few words why the sentence "i2" states nothing about mythology, so that the owner can judge it$/,
+      /^the reason "TODO" says nothing: say in a few words why the sentence "i2" states nothing about mythology, so that the checker can judge it$/,
     path: "body[0].claims[1].exempt",
     breakIt: (root) => {
       edit(root, INTRO, swap("exempt: Navigation.", "exempt: TODO"));
@@ -1209,10 +1334,10 @@ const CASES: Case[] = [
     file: TESTUS,
     severity: "error",
     message: new RegExp(
-      `^approved text changed: the approval of 2026-12-23 in "en" was given for ${TESTUS_APPROVED.slice(0, 19)}…, and the text or the evidence of its citations now gives sha256:[0-9a-f]{12}…; the owner must approve again$`,
+      `^approved text changed: the approval by the owner of 2026-12-23 in "en" was given for ${TESTUS_APPROVED.slice(0, 19)}…, and the text or the evidence of its citations now gives sha256:[0-9a-f]{12}…; have the change checked, then approve again \\(node tools/content/approve\\.ts testian/testus en\\)$`,
     ),
     path: "approvals.en",
-    at: `  en:\n    date: 2026-12-23\n    fingerprint: ${TESTUS_APPROVED.slice(0, 11)}`,
+    at: `  en:\n    by: owner\n    date: 2026-12-23\n    fingerprint: ${TESTUS_APPROVED.slice(0, 11)}`,
     breakIt: (root) => {
       edit(
         root,
@@ -1226,14 +1351,14 @@ const CASES: Case[] = [
   },
   {
     // The approval of the language pages are drafted in covers the passages
-    // the owner checked the claims against: another passage of the same scan
+    // the claims were checked against: another passage of the same scan
     // page, which the quote check finds, makes it stale.
     name: "a passage swapped under an approved claim",
     code: "approval-stale",
     file: TESTUS,
     severity: "error",
     message:
-      /^approved text changed: the approval of 2026-12-23 in "en" was given for sha256:[0-9a-f]{12}…, and the text or the evidence of its citations now gives sha256:[0-9a-f]{12}…; the owner must approve again$/,
+      /^approved text changed: the approval by the owner of 2026-12-23 in "en" was given for sha256:[0-9a-f]{12}…, and the text or the evidence of its citations now gives sha256:[0-9a-f]{12}…; have the change checked, then approve again \(node tools\/content\/approve\.ts testian\/testus en\)$/,
     path: "approvals.en",
     breakIt: (root) => {
       edit(
@@ -1252,7 +1377,7 @@ const CASES: Case[] = [
     file: TESTUS,
     severity: "error",
     message:
-      /^approved text changed: the approval of 2026-12-23 in "pl" was given for sha256:[0-9a-f]{12}…, and the text now gives sha256:[0-9a-f]{12}…; the owner must approve again$/,
+      /^approved text changed: the approval by the owner of 2026-12-23 in "pl" was given for sha256:[0-9a-f]{12}…, and the text now gives sha256:[0-9a-f]{12}…; have the change checked, then approve again \(node tools\/content\/approve\.ts testian\/testus pl\)$/,
     path: "approvals.pl",
     breakIt: (root) => {
       edit(
@@ -1271,7 +1396,7 @@ const CASES: Case[] = [
     file: STATUE,
     severity: "error",
     message:
-      /^approved text changed: the approval of 2026-12-23 in "pl" was given for sha256:71adf811eb54…, and the record or its image file now gives/,
+      /^approved text changed: the approval by the owner of 2026-12-23 in "pl" was given for sha256:71adf811eb54…, and the record or its image file now gives/,
     path: "approvals.pl",
     breakIt: (root) => {
       const path = join(root, "content/images/testus-statue.png");
@@ -1287,22 +1412,28 @@ const CASES: Case[] = [
     file: MOUNTAIN,
     severity: "error",
     message:
-      /^the approval in "pl" is dated 2027-01-15, which is after today \(2026-12-23\): an approval is recorded on the day the owner gives it$/,
+      /^the approval in "pl" is dated 2027-01-15, which is after today \(2026-12-23\): an approval is recorded on the day it is given$/,
     path: "approvals.pl.date",
     breakIt: (root) => {
       edit(
         root,
         MOUNTAIN,
-        swap("  pl:\n    date: 2026-12-23", "  pl:\n    date: 2027-01-15"),
+        swap(
+          "  pl:\n    by: checks\n    date: 2026-12-23",
+          "  pl:\n    by: checks\n    date: 2027-01-15",
+        ),
       );
     },
     pass: {
-      // The day after today is let pass: the owner may be ahead of UTC.
+      // The day after today is let pass: the session may be ahead of UTC.
       change: (root) => {
         edit(
           root,
           MOUNTAIN,
-          swap("  pl:\n    date: 2026-12-23", "  pl:\n    date: 2026-12-24"),
+          swap(
+            "  pl:\n    by: checks\n    date: 2026-12-23",
+            "  pl:\n    by: checks\n    date: 2026-12-24",
+          ),
         );
       },
     },
@@ -1318,7 +1449,10 @@ const CASES: Case[] = [
       edit(
         root,
         MOUNTAIN,
-        swap("  pl:\n    date: 2026-12-23", "  pl:\n    date: 2026-13-45"),
+        swap(
+          "  pl:\n    by: checks\n    date: 2026-12-23",
+          "  pl:\n    by: checks\n    date: 2026-13-45",
+        ),
       );
     },
   },
@@ -1335,7 +1469,7 @@ const CASES: Case[] = [
         root,
         TESTUS,
         swap(
-          `  en:\n    date: 2026-12-23\n    fingerprint: ${TESTUS_APPROVED}\n`,
+          `  en:\n    by: owner\n    date: 2026-12-23\n    fingerprint: ${TESTUS_APPROVED}\n`,
           "",
         ),
       );
@@ -1394,6 +1528,164 @@ const CASES: Case[] = [
           `${MOUNTAIN_APPROVED_END}\n    with: testian/testus`,
           `${MOUNTAIN_APPROVED_END}\n    with: testian/sample-sisters`,
         ),
+      );
+    },
+  },
+  {
+    // The sample page has a statement that is only partly supported: the
+    // owner approved it so, and the checks alone never could.
+    name: "an approval by the checks of a page with a partly supported statement",
+    code: "approval-conditions",
+    file: TESTUS,
+    severity: "error",
+    message:
+      /^approved by the checks in "en", but the conditions do not hold: no verdict on s4; only partly supported: s2; no checker has stamped this text\. Such an approval counts only while they all do$/,
+    path: "approvals.en",
+    breakIt: (root) => {
+      edit(
+        root,
+        TESTUS,
+        swap(
+          "  en:\n    by: owner\n    date:",
+          "  en:\n    by: checks\n    date:",
+        ),
+      );
+    },
+  },
+  {
+    name: "an approval by the checks with a flag that is open again",
+    code: "approval-conditions",
+    file: MOUNTAIN,
+    severity: "error",
+    message:
+      /^approved by the checks in "pl", but the conditions do not hold: open flag on the file\./,
+    path: "approvals.pl",
+    breakIt: (root) => {
+      edit(root, MOUNTAIN, (text) =>
+        text.replace(
+          "\napprovals:\n",
+          '\nflags:\n  - { note: A doubt., date: "2026-12-23", status: open }\napprovals:\n',
+        ),
+      );
+    },
+  },
+  {
+    name: "an approval by the checks is held to its conditions for the release too",
+    code: "approval-conditions",
+    file: MOUNTAIN,
+    severity: "error",
+    message:
+      /^approved by the checks in "en", but the conditions do not hold: no verdict on g1;/,
+    options: () => ({ mode: "release" }),
+    breakIt: (root) => {
+      edit(root, MOUNTAIN, (text) =>
+        text
+          .replace(MOUNTAIN_VERDICT, "")
+          .replace("  en:\n    by: owner", "  en:\n    by: checks"),
+      );
+    },
+    pass: {
+      options: () => ({ mode: "release" }),
+      change: (root) => {
+        edit(root, MOUNTAIN, (text) =>
+          text
+            .replace("  en:\n    by: owner", "  en:\n    by: checks")
+            .replace("checked:\n", MOUNTAIN_STAMP),
+        );
+      },
+    },
+  },
+  {
+    name: "an approved translation that no checker has stamped",
+    code: "approval-conditions",
+    file: MOUNTAIN,
+    severity: "error",
+    message:
+      /^approved by the checks in "pl", but the conditions do not hold: no checker has stamped this text\./,
+    path: "approvals.pl",
+    breakIt: (root) => {
+      edit(root, MOUNTAIN, (text) => text.replace(/checked:\n(?: .*\n)+/, ""));
+    },
+  },
+  {
+    name: "a translation that changed after a checker stamped it",
+    code: "stamp-stale",
+    file: MOUNTAIN,
+    severity: "warning",
+    message:
+      /^the text has changed since a checker read it on 2026-12-23: a checker reads it again and stamps it anew \(node tools\/content\/stamp\.ts glossary:mock-mountain pl\)$/,
+    path: "checked.pl",
+    breakIt: (root) => {
+      edit(root, MOUNTAIN, swap("pl: Góra Atrap\n", "pl: Szczyt Atrap\n"));
+    },
+  },
+  {
+    name: "a text that changed after its translation was stamped",
+    code: "stamp-stale",
+    file: MOUNTAIN,
+    severity: "warning",
+    message:
+      /^the "en" text, or a stored quote that the "pl" text shows, has changed since a checker compared the two on 2026-12-23/,
+    options: () => ({ mode: "release" }),
+    breakIt: (root) => {
+      edit(
+        root,
+        MOUNTAIN,
+        swap("keeps the lamp of trials.", "keeps the lamp."),
+      );
+    },
+  },
+  {
+    name: "a stamp on a translation that does not say what it was compared with",
+    code: "format",
+    file: MOUNTAIN,
+    severity: "error",
+    message: /^missing "of": the fingerprint of the "en" text/,
+    path: "checked.pl",
+    breakIt: (root) => {
+      edit(root, MOUNTAIN, (text) =>
+        text.replace(/\n {4}of: sha256:[0-9a-f]{64}/, ""),
+      );
+    },
+  },
+  {
+    name: "a stamp dated in the future",
+    code: "approval-date",
+    file: MOUNTAIN,
+    severity: "error",
+    message: /^the stamp of the checker in "pl" is dated 2027-01-15/,
+    path: "checked.pl.date",
+    breakIt: (root) => {
+      edit(
+        root,
+        MOUNTAIN,
+        swap("  pl:\n    date: 2026-12-23", "  pl:\n    date: 2027-01-15"),
+      );
+    },
+  },
+  {
+    name: "an approval that does not say who gave it",
+    code: "format",
+    file: MOUNTAIN,
+    severity: "error",
+    message: /^expected one of: checks, owner; found nothing$/,
+    path: "approvals.en.by",
+    breakIt: (root) => {
+      edit(root, MOUNTAIN, swap("  en:\n    by: owner\n", "  en:\n"));
+    },
+  },
+  {
+    name: "an approval by someone the format does not know",
+    code: "format",
+    file: MOUNTAIN,
+    severity: "error",
+    message: /^expected one of: checks, owner; found the text "agent"$/,
+    path: "approvals.en.by",
+    breakIt: (root) => {
+      edit(
+        root,
+        MOUNTAIN,
+        swap("  en:\n    by: owner\n", "  en:\n    by: agent\n"),
       );
     },
   },
@@ -1507,12 +1799,12 @@ const CASES: Case[] = [
     },
   },
   {
-    name: 'the verdict "partly" without a flag for the owner',
+    name: 'the verdict "partly" without a flag',
     code: "verdict-partly",
     file: TESTUS,
     severity: "warning",
     message:
-      /^the pre-check found "s2" only partly supported \(The passage says that she counted the trials, not that she still does\.\): correct the statement, or put it to the owner with a flag$/,
+      /^the pre-check found "s2" only partly supported \(The passage says that she counted the trials, not that she still does\.\): correct the statement until it is supported, or take it out; no flag makes it pass$/,
     path: "summary[1].check",
     breakIt: (root) => {
       edit(
@@ -1787,7 +2079,7 @@ const CASES: Case[] = [
     file: TESTUS,
     severity: "warning",
     message:
-      /^the page is approved in "pl", but its image "testus-statue" is not approved in "pl": the page cannot be published in "pl" until the owner approves the image$/,
+      /^the page is approved in "pl", but its image "testus-statue" is not approved in "pl": the page cannot be published in "pl" until the image is approved$/,
     path: "image",
     at: "image: testus-statue",
     breakIt: (root) => {
@@ -1795,7 +2087,7 @@ const CASES: Case[] = [
         root,
         STATUE,
         swap(
-          "  pl:\n    date: 2026-12-23\n    fingerprint: sha256:71adf811eb54bc70a9f1d7339c744870bab1870522b7648f8fb29cd9cff5ad84\n",
+          "  pl:\n    by: owner\n    date: 2026-12-23\n    fingerprint: sha256:71adf811eb54bc70a9f1d7339c744870bab1870522b7648f8fb29cd9cff5ad84\n",
           "",
         ),
       );
@@ -1814,7 +2106,7 @@ const CASES: Case[] = [
         root,
         STATUE,
         swap(
-          "  pl:\n    date: 2026-12-23\n    fingerprint: sha256:71adf811eb54bc70a9f1d7339c744870bab1870522b7648f8fb29cd9cff5ad84\n",
+          "  pl:\n    by: owner\n    date: 2026-12-23\n    fingerprint: sha256:71adf811eb54bc70a9f1d7339c744870bab1870522b7648f8fb29cd9cff5ad84\n",
           "",
         ),
       );
@@ -1926,6 +2218,65 @@ const CASES: Case[] = [
       );
     },
   },
+  {
+    name: "the recorded name of a god of the other pantheon who has no page",
+    code: "name-other-pantheon",
+    file: TESTUS,
+    severity: "warning",
+    message: /^"Imitatia" is a name of "mockish\/imitatia"/,
+    path: "relatives[0].name.en",
+    overlay: "names",
+    options: () => ({ names: () => RECORDED }),
+    breakIt: (root) => {
+      edit(root, TESTUS, (text) => {
+        // The first relative has a page, so the name goes to one without.
+        const at = text.indexOf("relatives:");
+        return (
+          text.slice(0, at) +
+          text
+            .slice(at)
+            .replace(
+              "relatives:\n",
+              'relatives:\n  - id: rel-planted\n    kind: parent\n    name: { en: Imitatia, pl: Fidelia }\n    cites:\n      - source: testament\n        work: trials\n        passage: "1"\n        volume: testament-1\n        pages: [1]\n',
+            )
+        );
+      });
+    },
+  },
+  {
+    name: "a declined form that the name map gives",
+    code: "name-other-pantheon",
+    file: TESTUS,
+    severity: "warning",
+    message: /^"Imitację" is a name of "mockish\/imitatia"/,
+    path: "myths[0].title.pl",
+    overlay: "names",
+    options: () => ({ names: () => RECORDED }),
+    breakIt: (root) => {
+      edit(
+        root,
+        TESTUS,
+        swap(
+          "pl: Ponowne zapalenie lampy }",
+          "pl: Ponowne zapalenie lampy przez Imitację }",
+        ),
+      );
+    },
+  },
+  {
+    name: "a name map that cannot be read",
+    code: "names-unreadable",
+    file: "sources/names",
+    severity: "error",
+    message: /^the name map cannot be read, .*: a fault$/,
+    path: "",
+    options: () => ({ names: () => null }),
+    failOptions: () => ({
+      names: () => {
+        throw new NamesError(["a fault"]);
+      },
+    }),
+  },
 ];
 
 function findingsOf(findings: Finding[], code: RuleCode, file: string) {
@@ -1994,7 +2345,9 @@ test("the sample has no errors while it is written", () => {
     findings
       .filter((finding) => finding.severity === "warning")
       .map((finding) => `${finding.file} ${finding.code}`),
-    [`${TESTUS} cites-without-quote`],
+    // "bogow prob" shown as "bogów prób": the scan lost the marks, or the
+    // book has none. The list of allowed spellings does not name it.
+    [`${TESTUS} cites-without-quote`, `${TESTUS} shown-differs`],
   );
 });
 
@@ -2036,6 +2389,30 @@ test("while the format check fails, the rules are not run, and a note says so", 
 test("a rule does not report in a mode that gives it no severity", () => {
   assert.equal(severityOf("approval-missing", "draft"), null);
   assert.equal(severityOf("approval-missing", "release"), "error");
+  // After the release: the rules of the release for what is approved, those of
+  // a draft for the rest; what still waits for a text or an approval never
+  // fails.
+  assert.equal(severityOf("template-missing", "after-release"), "note");
+  assert.equal(severityOf("template-missing", "after-release", true), "error");
+  assert.equal(severityOf("exempt-reason", "after-release"), "warning");
+  assert.equal(severityOf("exempt-reason", "after-release", true), "error");
+  for (const approved of [false, true]) {
+    for (const [code, severity] of [
+      ["approval-missing", "note"],
+      ["language-missing", "note"],
+      ["image-alt", "note"],
+      ["image-approval", "warning"],
+    ] as const) {
+      assert.equal(severityOf(code, "after-release", approved), severity, code);
+      assert.equal(severityOf(code, "release", approved), "error", code);
+    }
+  }
+  for (const code of Object.keys(RULES) as RuleCode[]) {
+    // What is an error in a draft stays one.
+    if (severityOf(code, "draft") !== "error") continue;
+    assert.equal(severityOf(code, "after-release"), "error", code);
+    assert.equal(severityOf(code, "after-release", true), "error", code);
+  }
   assert.equal(severityOf("verdict-stale", "draft"), "warning");
   assert.equal(severityOf("verdict-stale", "draft", true), "error");
   assert.equal(severityOf("verdict-missing", "draft"), null);
@@ -2226,7 +2603,7 @@ test("a modernised spelling passes the comparison of shown and stored words", ()
   }
 });
 
-test("a reason that tells the owner nothing", () => {
+test("a reason that tells the reader nothing", () => {
   for (const reason of [
     "TODO",
     "tbd",
@@ -2370,7 +2747,449 @@ test("another spelling of the page's own god does not excuse the name of the oth
   assert.equal(found[0]?.severity, "warning");
 });
 
+// ---------------------------------------------------------------------------
+// The words of a shown quote
+
+/** The differences as `stored→shown`, in the order of the quote. */
+function differences(stored: string, shown: string, lang = "en"): string[] {
+  return compareShownWords(stored, shown, lang).differences.map(
+    (found) => `${found.stored}→${found.shown}`,
+  );
+}
+
+test("a changed, a missing and an added word are found, with both words", () => {
+  const stored = "he had overcome by might his father";
+  assert.deepEqual(differences(stored, "he had overcome by guile his father"), [
+    "might→guile",
+  ]);
+  assert.deepEqual(differences(stored, "he had overcome his father"), [
+    "by might→",
+  ]);
+  assert.deepEqual(
+    differences(stored, "he had overcome by might his great father"),
+    ["→great"],
+  );
+  assert.deepEqual(differences("he was not angry", "he was angry"), ["not→"]);
+  // One letter is enough, and so is a capital or an apostrophe.
+  assert.deepEqual(differences("the night fell", "the might fell"), [
+    "night→might",
+  ]);
+  assert.deepEqual(differences("the gods", "the Gods"), ["gods→Gods"]);
+  assert.deepEqual(differences("the Gods", "the gods"), ["Gods→gods"]);
+  assert.deepEqual(differences("the king's head", "the kings head"), [
+    "king's→kings",
+  ]);
+  // Words in a row are one difference.
+  assert.deepEqual(differences("he came by night", "he went at noon"), [
+    "came by night→went at noon",
+  ]);
+  assert.deepEqual(differences("any one saw", "anyone saw"), [
+    "any one→anyone",
+  ]);
+});
+
+test("signs, line-end hyphens and note marks are no difference of words", () => {
+  for (const [stored, shown] of [
+    ["the king's immortal head ; and he", "the king’s immortal head; and he"],
+    ["loud- thundering cloud-\ngatherer", "loud-thundering cloudgatherer"],
+    ["the heaven- and the earth", "the heaven—and the earth"],
+    ["to quake.¹ He spoke", "to quake. He spoke"],
+    ["one line and\nanother", "one line\nand another"],
+    ["'Tis he", "’Tis he"],
+  ] as const) {
+    assert.deepEqual(differences(stored, shown), [], shown);
+  }
+});
+
+test("a word cut at the end of a line is not two words, and a seam must be where the sign is", () => {
+  assert.deepEqual(differences("he was now-\nhere", "he was now here"), [
+    "now-→now",
+  ]);
+  assert.deepEqual(differences("he was now-\nhere", "he was nowhere"), []);
+  assert.deepEqual(differences("an other's lamp", "another's lamp"), [
+    "an other's→another's",
+  ]);
+  assert.deepEqual(differences("Testus & Testia", "Testus Testia"), ["&→"]);
+});
+
+test("the marks of the guide pass, and only for the words they stand for", () => {
+  const stored = "Then Probus, lord of all the lamps, spoke";
+  assert.deepEqual(differences(stored, "Then Probus [...] spoke"), []);
+  assert.deepEqual(differences(stored, "Then Probus ... spoke"), [
+    "lord of all the lamps→",
+  ]);
+  const named = compareShownWords(
+    stored,
+    "[T]hen [Testus], lord of all the lamps, spoke",
+    "en",
+  );
+  assert.deepEqual(named, {
+    differences: [],
+    bracketed: [{ stored: "Probus", shown: "[Testus]" }],
+  });
+  assert.deepEqual(
+    differences("Probus's lamp burned", "[Testus]'s lamp burned"),
+    [],
+  );
+  // A bracket stands for its own word and hides no other.
+  assert.deepEqual(
+    differences(stored, "Then [Testus], lord of all the stars, spoke"),
+    ["lamps→stars"],
+  );
+  // Brackets that the book prints are no change.
+  assert.deepEqual(
+    compareShownWords("he [and] she", "he [and] she", "en").bracketed,
+    [],
+  );
+});
+
+test("the words behind an omission mark are listed, and no other brackets hide any", () => {
+  const stored = "he was not angry";
+  for (const mark of ["he was [...] angry", "he was[…]angry"]) {
+    assert.deepEqual(compareShownWords(stored, mark, "en"), {
+      differences: [],
+      bracketed: [{ stored: "not", shown: "[...]" }],
+    });
+  }
+  for (const mark of ["[,]", "[]", "[?]"]) {
+    assert.deepEqual(differences(stored, `he was ${mark} angry`), ["not→"]);
+  }
+  const root = copyOfSample();
+  edit(root, SISTERS, showSisters("The Sample Sisters [...] in number"));
+  assert.deepEqual(
+    findingsOf(run(root), "shown-bracketed", SISTERS).map(
+      (finding) => finding.message,
+    ),
+    [
+      'the page leaves out "three", and marks it "[...]": make sure that the sense stays the same without these words',
+    ],
+  );
+});
+
+test("the spelling changes of the content guide pass, every example of its table", () => {
+  const guide = readFileSync(join(REPOSITORY, "docs/CONTENT-GUIDE.md"), "utf8");
+  const from = guide.indexOf("### 10.1");
+  const rows = guide
+    .slice(from, guide.indexOf("### 10.2", from))
+    .split("\n")
+    .filter((line) => /^\| [0-9]+ \|/.test(line))
+    .map((line) => line.split("|").map((cell) => cell.trim()));
+  assert.equal(rows.length, 14);
+  const examples = rows.flatMap((row) =>
+    (row[3] ?? "").split(";").flatMap((example) => {
+      const [stored, shown] = example
+        .replace(/\(.*?\)/g, "")
+        .split("→")
+        .map((form) => form.trim());
+      return stored === undefined || shown === undefined
+        ? []
+        : [{ row: row[1], stored, shown }];
+    }),
+  );
+  assert.ok(examples.length >= 35, `only ${examples.length} examples`);
+  assert.deepEqual(
+    examples
+      .filter(
+        ({ stored, shown }) => differences(stored, shown, "pl").length > 0,
+      )
+      .map(({ row, stored }) => `${row} ${stored}`),
+    // A nasal mark at the end of a word may be another ending ("wola",
+    // "wolą"): a person looks at it.
+    ["9 imie"],
+  );
+  // The changes belong to one language, and to one direction.
+  assert.deepEqual(differences("iego", "jego", "en"), ["iego→jego"]);
+  assert.deepEqual(differences("jego", "iego", "pl"), ["jego→iego"]);
+  assert.deepEqual(differences("wola", "wolą", "pl"), ["wola→wolą"]);
+  assert.deepEqual(differences("moc", "noc", "pl"), ["moc→noc"]);
+});
+
+test("a change of spelling that makes another word is not excused", () => {
+  for (const [stored, shown] of [
+    ["mijał", "miał"], // passed, had
+    ["wije", "wie"], // weaves, knows
+    ["zjem", "ziem"], // I shall eat, of lands
+    ["usnął", "uznał"], // fell asleep, acknowledged
+    ["nie raz", "nieraz"], // not once, often
+  ] as const) {
+    assert.deepEqual(
+      differences(stored, shown, "pl"),
+      [`${stored}→${shown}`],
+      stored,
+    );
+  }
+  // The other way round the guide's row 11 parts the words.
+  assert.deepEqual(differences("niedał", "nie dał", "pl"), []);
+  // The commonest word of row 3 is one letter long; only a capital is meant.
+  assert.deepEqual(differences("J rzekł", "I rzekł", "pl"), []);
+  assert.deepEqual(differences("j rzekł", "i rzekł", "pl"), ["j→i"]);
+});
+
+// ---------------------------------------------------------------------------
+// Names of another pantheon, from the name map
+
+test("a name on record belongs to the god it resembles, and to no other", () => {
+  const root = copyOfSample("names");
+  // "Imitatia" is on record for English alone.
+  const title = "Fidelia, Pallor, Testusowi, Imitatia i zapalenie lampy";
+  edit(root, TESTUS, swap("pl: Ponowne zapalenie lampy }", `pl: "${title}" }`));
+  assert.equal(
+    loadContent(root).gods.get("testian/testus")?.myths?.[0]?.title["pl"],
+    title,
+  );
+  assert.deepEqual(
+    run(root, { names: () => RECORDED }).filter(
+      (finding) => finding.code === "name-other-pantheon",
+    ),
+    [],
+  );
+});
+
+test("other words of a reference to a god are no name of that god", () => {
+  const root = copyOfSample("names");
+  edit(
+    root,
+    TESTIA,
+    swap(
+      "and counts the trials.",
+      "and counts the trials for the [[mockish/mockus|Lord]], and the Lord knows.",
+    ),
+  );
+  assert.deepEqual(findingsOf(run(root), "name-other-pantheon", TESTIA), []);
+});
+
+test("the title of a work may hold any name, a sentence may not", () => {
+  const found = (sentence: string): number => {
+    const root = copyOfSample("names");
+    edit(
+      root,
+      SISTERS,
+      swap("gdy próba się powiedzie.", `gdy próba się powiedzie, ${sentence}.`),
+    );
+    return findingsOf(run(root), "name-other-pantheon", SISTERS).length;
+  };
+  assert.equal(found("jak w *Pieśni Mokus*"), 0);
+  assert.equal(found("jak w pieśni Mokus"), 1);
+});
+
+test("a relative of another kind does not pass under the name of the other god", () => {
+  // A god of the other pantheon, given as a parent: the reference is no excuse.
+  const root = copyOfSample("names");
+  const parent = (name: string, ref: string) =>
+    `relatives:\n  - id: rel-planted\n    kind: parent\n    name: ${name}\n    ref: ${ref}\n    cites:\n      - source: testament\n        work: trials\n        passage: "1"\n        volume: testament-1\n        pages: [1]\n`;
+  edit(
+    root,
+    TESTUS,
+    swap("relatives:\n", parent("{ en: Mockus, pl: Mokus }", "mockish/mockus")),
+  );
+  assert.deepEqual(
+    findingsOf(run(root), "name-other-pantheon", TESTUS).map(
+      (finding) => finding.path,
+    ),
+    ["relatives[0].name.en", "relatives[0].name.pl"],
+  );
+});
+
+test("a relative under the name of the other pantheon's god does not make it a name of its own", () => {
+  // The relative has no page, so its name is known only as this page prints
+  // it; and this page prints the wrong one.
+  const root = copyOfSample("names");
+  edit(
+    root,
+    TESTUS,
+    swap(
+      "relatives:\n",
+      'relatives:\n  - id: rel-planted\n    kind: parent\n    name: { en: Mockus, pl: Absentus }\n    ref: absentus\n    cites:\n      - source: testament\n        work: trials\n        passage: "1"\n        volume: testament-1\n        pages: [1]\n',
+    ),
+  );
+  assert.deepEqual(
+    findingsOf(run(root), "name-other-pantheon", TESTUS).map(
+      (finding) => finding.path,
+    ),
+    ["relatives[0].name.en"],
+  );
+});
+
+test("a god whose page is not translated yet has the name that other pages print", () => {
+  // The page of Testia is English only; the page of Mockus prints her Polish
+  // name in the relation that pairs the two.
+  const root = copyOfSample("names");
+  assert.equal(
+    loadContent(root).gods.get("testian/testia")?.name["pl"],
+    undefined,
+  );
+  edit(root, MOCKUS, swap("pl: Mokus jest", "pl: Mokus, czyli Testia, jest"));
+  assert.deepEqual(
+    findingsOf(run(root), "name-other-pantheon", MOCKUS).map(
+      (finding) => finding.path,
+    ),
+    ["summary[0].text.pl"],
+  );
+});
+
+test("another spelling that both gods have is a name of either", () => {
+  // Both pages list "Lampus". On the page of Testia it is her own; where the
+  // list of a page also holds the other god's main name, it holds what books
+  // print, and is no excuse.
+  const spellings = (...names: string[]) =>
+    `otherNames:\n${names.map((name) => `  - text: ${name}\n    lang: en\n`).join("")}`;
+  const found = (...own: string[]): string[] => {
+    const root = copyOfSample("names");
+    edit(root, MOCKUS, (text) =>
+      text.replace("otherNames:\n", spellings("Lampus")),
+    );
+    edit(
+      root,
+      TESTIA,
+      swap(
+        "name:\n  en: Testia\n",
+        `name:\n  en: Testia\n${spellings(...own)}`,
+      ),
+    );
+    edit(root, TESTIA, swap("otherNames, symbols, myths", "symbols, myths"));
+    edit(
+      root,
+      TESTIA,
+      swap("and counts the trials.", "and counts the trials as Lampus."),
+    );
+    return findingsOf(run(root), "name-other-pantheon", TESTIA).map(
+      (finding) => finding.path,
+    );
+  };
+  assert.deepEqual(found("Lampus"), []);
+  assert.deepEqual(found("Somnia"), ["summary[0].text.en"]);
+  assert.deepEqual(found("Lampus", "Mockus"), ["summary[0].text.en"]);
+});
+
+test("a page's list of what books print is not held against the other god's page", () => {
+  // Testia's list holds the main name of Mockus and "Lampus": the second may
+  // be a name of Mockus as well, so his page may use it.
+  const found = (...listed: string[]): number => {
+    const root = copyOfSample("names");
+    edit(
+      root,
+      TESTIA,
+      swap(
+        "name:\n  en: Testia\n",
+        `name:\n  en: Testia\notherNames:\n${listed.map((name) => `  - text: ${name}\n    lang: en\n`).join("")}`,
+      ),
+    );
+    edit(root, TESTIA, swap("otherNames, symbols, myths", "symbols, myths"));
+    edit(root, MOCKUS, (text) =>
+      text.replace("en: Mockus is a god", "en: Mockus, or Lampus, is a god"),
+    );
+    return findingsOf(run(root), "name-other-pantheon", MOCKUS).length;
+  };
+  assert.equal(found("Mockus", "Lampus"), 0);
+  assert.equal(found("Lampus"), 1);
+});
+
+test("a name declines like a recorded name that is one letter apart", () => {
+  const family = {
+    gods: [],
+    languages: [],
+    stem: "Tews",
+    endings: ["", "a", "owi"],
+  };
+  assert.deepEqual(declinedLike("Teus", family), ["Teus", "Teusa", "Teusowi"]);
+  assert.deepEqual(declinedLike("Other", family), []);
+});
+
+test("the name map of the repository, and a root without one", () => {
+  assert.equal(godNamesFromRoot(SAMPLE), null);
+  const names = godNamesFromRoot(REPOSITORY);
+  assert.ok(names !== null);
+  const forms = names.families
+    .filter((family) => family.languages.includes("pl"))
+    .flatMap((family) => family.endings.map((end) => family.stem + end));
+  assert.ok(forms.includes("Minerwę"));
+  // By-names, doubtful forms and phrases are not taken.
+  assert.ok(!forms.includes("Saturnid") && !forms.includes("Ateny"));
+  assert.ok(!forms.some((form) => form.includes(" ")));
+});
+
+test("on the page of Zeus: the planted errors are found, and nothing else", () => {
+  const root = mkdtempSync(join(tmpdir(), "content-rules-test-"));
+  temporary.push(root);
+  const file = "content/gods/greek/zeus.yaml";
+  // With the images: the page may name one.
+  const parts = ["content/data", "content/images", "docs/SOURCES.md", file];
+  for (const part of parts) {
+    cpSync(join(REPOSITORY, part), join(root, part), { recursive: true });
+  }
+  const library = libraryFromRoot(REPOSITORY);
+  const names = () => godNamesFromRoot(REPOSITORY);
+  const found = (): string[] =>
+    run(root, { library, names })
+      .filter(
+        (finding) =>
+          finding.file === file &&
+          ["shown-differs", "name-other-pantheon"].includes(finding.code),
+      )
+      .map((finding) => finding.message.split(" (")[0] ?? "");
+  assert.deepEqual(found(), []);
+  edit(
+    root,
+    file,
+    swap(
+      "en: Zeus himself gives birth to Athena",
+      "en: Zeus himself gives birth to Minerva",
+    ),
+  );
+  edit(root, file, swap("urodzić [[athena|Atenę]]", "urodzić Minerwę"));
+  edit(
+    root,
+    file,
+    swap(
+      "              en: {}\n              pl:\n                text: I królował",
+      "              en:\n                text: And he was reigning in heaven, himself holding the lightning and glowing thunderbolt, when he had overcome by guile his father Cronos\n              pl:\n                text: I królował",
+    ),
+  );
+  assert.deepEqual(found(), [
+    'the page shows "guile" where the stored text has "might"',
+    '"Minerwę" is a name of "roman/minerva", a god of another pantheon than this page',
+    '"Minerva" is a name of "roman/minerva", a god of another pantheon than this page',
+  ]);
+});
+
 test("the name rule never fails the check", () => {
   assert.equal(severityOf("name-other-pantheon", "draft"), "warning");
   assert.equal(severityOf("name-other-pantheon", "release"), "warning");
+});
+
+test("a page that names a glossary entry as a symbol refers to it", () => {
+  const root = copyOfSample();
+  const approvedWith = (): string[] =>
+    run(root)
+      .filter((finding) => finding.code === "approval-with")
+      .map((finding) => finding.path);
+  edit(
+    root,
+    MOUNTAIN,
+    swap(
+      `${MOUNTAIN_APPROVED_END}\n    with: testian/testus`,
+      `${MOUNTAIN_APPROVED_END}\n    with: testian/sample-sisters`,
+    ),
+  );
+  assert.deepEqual(approvedWith(), ["approvals.en.with"]);
+  edit(root, SISTERS, (text) =>
+    text.replace("domains, symbols, myths", "domains, myths").replace(
+      "\nsummary:\n",
+      `
+symbols:
+  - id: hill
+    name: { en: Mock Mountain, pl: Góra Atrap }
+    ref: glossary:mock-mountain
+    cites:
+      - source: testament
+        work: trials
+        passage: "1"
+        volume: testament-1
+        pages: [1]
+
+summary:
+`,
+    ),
+  );
+  assert.deepEqual(approvedWith(), []);
 });

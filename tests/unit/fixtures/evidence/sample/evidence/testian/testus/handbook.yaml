@@ -1,0 +1,48 @@
+god: testian/testus
+source: handbook
+harvested: 2026-12-22
+
+search:
+  - how: "The entry TESTUS was read whole."
+coverage: partial
+unread: "The other entries of the handbook were not searched for the name | they are not in the stored text."
+
+passages:
+  - id: k1
+    passage: "Testus"
+    volume: handbook-1
+    pages: [0]
+    topics: [names]
+    says: The Mockish people call the god by the same name as the Testians.
+    quotes:
+      - text: "The Mockish people called him by the same name."
+        page: 0
+    names: [TESTUS]
+
+  - id: k2
+    passage: "Testus"
+    volume: handbook-1
+    pages: [0]
+    topics: [variant, domains]
+    says: Some say that Testia, not Testus, kept the lamp.
+    quotes:
+      - text: "Some say that the lamp was kept not by Testus but by Testia."
+        page: 0
+    note: "Disagrees with testament t1, where Testus keeps the lamp."
+
+  - id: k3
+    passage: "Testus"
+    volume: handbook-1
+    pages: [0]
+    topics: [variant, parents]
+    says: Others make Nulla the mother of Testus.
+    quotes:
+      - text: "Others make Nulla his mother."
+        page: 0
+    note: "Testament t2 names Protos alone, as the one who begat him."
+
+silent:
+  - topic: birth
+    how: "The entry does not tell of his birth."
+  - topic: consorts
+    how: "The entry names no consort."

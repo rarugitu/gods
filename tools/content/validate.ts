@@ -25,6 +25,7 @@ import { join } from "node:path";
 import {
   allDocs,
   approvalState,
+  approverWords,
   checkFingerprint,
   citables,
   docByKey,
@@ -125,13 +126,16 @@ function printStatus(model: ContentModel, out: (line: string) => void): void {
     const languages = model.languages.map((language) => {
       if (!languagesOf(model, doc).includes(language.code))
         return `${language.code}: not written`;
-      const state = approvalState(doc, language.code);
+      const state = approvalState(model, doc, language.code);
+      const by = doc.approvals?.[language.code]?.by;
       const word =
-        state === "approved"
-          ? "approved"
-          : state === "stale"
-            ? "CHANGED SINCE APPROVAL"
-            : "not approved";
+        state === "none" || by === undefined
+          ? "not approved"
+          : state === "approved"
+            ? `approved ${approverWords(by)}`
+            : state === "stale"
+              ? "CHANGED SINCE APPROVAL"
+              : "APPROVAL BY THE CHECKS DOES NOT HOLD";
       return `${language.code}: ${word}`;
     });
     out(`${doc.key}  ${languages.join("; ")}`);

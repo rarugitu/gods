@@ -6,8 +6,8 @@
 //
 // In the default language of the site it covers more: the evidence of every
 // citation (the volume, the scan pages and every stored quote). The review
-// in that language is the claim review, where the owner checks each
-// statement against its quoted passages; so the approval that follows it
+// in that language is the claim review, where each statement is checked
+// against its quoted passages; so the approval that follows it
 // must belong to those passages too, or a passage could be swapped under an
 // approved claim. The review in any other language covers language and name
 // forms only, and its fingerprint covers what the reader sees and no more.
@@ -126,11 +126,27 @@ function evidenceOf(cite: Citation): Json {
   };
 }
 
+/**
+ * The stored words of the quotes of a citation that pages in `lang` show.
+ * Where a page shows words of its own (a modern spelling, our own
+ * translation), these are what they were made from and are compared with.
+ */
+function storedQuotes(cite: Citation, lang: string): Json {
+  return (cite.quotes ?? [])
+    .filter((quote) => quote.shown?.[lang] !== undefined)
+    .map((quote) => quote.text);
+}
+
 /** What a fingerprint covers of the citations of a statement. */
 interface Coverage {
   lang: string;
   /** True for the default language of the site: the evidence is covered too. */
   evidence: boolean;
+  /**
+   * The language of a translation the text is compared with: the stored
+   * words of every quote that pages in that language show are covered too.
+   */
+  shownIn?: string;
 }
 
 function visibleCites(cites: Citation[] | undefined, cover: Coverage): Json {
@@ -145,6 +161,9 @@ function visibleCites(cites: Citation[] | undefined, cover: Coverage): Json {
     // A key of its own, so that a stored quote and a shown one can never be
     // taken for each other; left out where the evidence is not covered.
     ...(cover.evidence ? { evidence: evidenceOf(cite) } : {}),
+    ...(cover.shownIn === undefined
+      ? {}
+      : { stored: storedQuotes(cite, cover.shownIn) }),
   }));
 }
 
@@ -174,13 +193,23 @@ export function coversEvidence(doc: ContentDoc, lang: string): boolean {
  * Everything a fingerprint of one file in `lang` covers, as a plain value:
  * what a reader of `lang` sees of the file and, in the default language of
  * the site, the evidence of every citation (`evidenceOf`). Left out: the
- * texts of other languages, verdicts, flags, approvals, the reason a claim
+ * texts of other languages, verdicts, flags, stamps, approvals, the reason a claim
  * is exempt and quotes that pages in `lang` do not show; in every language
  * but the default one, also the place of a passage in the library (volume
- * and scan pages) and the stored words of the quotes.
+ * and scan pages) and the stored words of the quotes. With `translation` it
+ * is what a translation in that language is compared with
+ * (`textFingerprint`): no evidence in the default language either, but the
+ * stored words of the quotes that the translation shows.
  */
-export function visibleContent(doc: ContentDoc, lang: string): Json {
-  const cover: Coverage = { lang, evidence: coversEvidence(doc, lang) };
+export function visibleContent(
+  doc: ContentDoc,
+  lang: string,
+  translation?: string,
+): Json {
+  const cover: Coverage =
+    translation === undefined
+      ? { lang, evidence: coversEvidence(doc, lang) }
+      : { lang, evidence: false, shownIn: translation };
   const head = {
     fingerprint: FINGERPRINT_VERSION,
     fileType: doc.fileType,
@@ -205,6 +234,9 @@ export function visibleContent(doc: ContentDoc, lang: string): Json {
         symbols: (doc.symbols ?? []).map((entry) => ({
           id: entry.id,
           name: inLanguage(entry.name, lang),
+          // Only where there is one: a symbol without a reference has the
+          // fingerprint it had before symbols could have one.
+          ...(entry.ref === undefined ? {} : { ref: entry.ref }),
           cites: visibleCites(entry.cites, cover),
         })),
         relatives: (doc.relatives ?? []).map((entry) => ({
@@ -289,6 +321,17 @@ export function fingerprint(doc: ContentDoc, lang: string): string {
   return `${FINGERPRINT_PREFIX}${sha256Hex(canonicalJson(visibleContent(doc, lang)))}`;
 }
 
+/**
+ * The fingerprint of everything a translation of a file is compared with:
+ * what a reader of the default language sees, and the stored words of every
+ * quote that pages in the language of the translation show. The stamp on the
+ * translation stores it (`of`): a sentence or such a quote that changes
+ * sends the translation back to be checked, a corrected scan page does not.
+ */
+export function textFingerprint(doc: ContentDoc, translation: string): string {
+  return `${FINGERPRINT_PREFIX}${sha256Hex(canonicalJson(visibleContent(doc, doc.defaultLanguage, translation)))}`;
+}
+
 // ---------------------------------------------------------------------------
 // What the pre-check compared
 
@@ -331,6 +374,7 @@ export function checkedContent(citable: Citable, lang: string): Json {
       return {
         ...head,
         name: inLanguage(citable.item.name, lang),
+        ...(citable.item.ref === undefined ? {} : { ref: citable.item.ref }),
         cites: checkedCites(citable.item.cites, lang),
       };
     case "relative":

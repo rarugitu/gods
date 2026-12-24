@@ -1,6 +1,8 @@
 // The content of this build, read once, and the pages made from it. The
 // build stops here when the content may not be built (site-content.ts).
 
+import { servedImage } from "../../tools/lib/images.ts";
+import type { ServedImage } from "../../tools/lib/images.ts";
 import { textsFor } from "./i18n-texts.ts";
 import { pageAt, sitePages, versionsOf } from "./pages.ts";
 import type { SitePage } from "./pages.ts";
@@ -16,6 +18,14 @@ export const isVisible = visibility(model, build.state);
 export const pages = sitePages(model, build.state);
 /** The images this build shows. No other image file is in the build. */
 export const images = shownImages(model, isVisible);
+/** The files the build has of each of them, by the id of the image. */
+export const servedImages: ReadonlyMap<string, ServedImage> = new Map(
+  await Promise.all(
+    images.map(
+      async (image) => [image.id, await servedImage(model, image)] as const,
+    ),
+  ),
+);
 
 /** What the view of a page needs to know of this build. */
 export function viewOptions(lang: string): ViewOptions {
@@ -24,6 +34,7 @@ export function viewOptions(lang: string): ViewOptions {
     state: build.state,
     lang,
     translatedBy: textsFor(languageOf(lang)).notes.translatedBy,
+    images: servedImages,
   };
 }
 

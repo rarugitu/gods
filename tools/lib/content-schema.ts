@@ -128,7 +128,7 @@ export const CheckSchema = z.strictObject({
 export const FLAG_STATES = ["open", "resolved"] as const;
 
 export const FlagSchema = z.strictObject({
-  /** The doubt, in words for the owner. */
+  /** The doubt, in plain words. */
   note: text,
   /** Who raised it (a role of the content chain). */
   by: line.optional(),
@@ -136,31 +136,57 @@ export const FlagSchema = z.strictObject({
   lang: languageTag.optional(),
   date,
   status: z.enum(FLAG_STATES),
-  /** What the owner decided. */
+  /** What was decided, and by whom or by which rule. */
   answer: text.optional(),
 });
 
 const cites = z.array(CitationSchema).min(1);
 const flags = z.array(FlagSchema).min(1).optional();
 
-export const ApprovalSchema = z.strictObject({
+const wholeFingerprint = z
+  .string()
+  .regex(
+    FINGERPRINT_PATTERN,
+    "expected sha256: and 64 hex digits, as `validate.ts --fingerprint` prints them",
+  );
+
+/**
+ * The stamp of a checker on a file in one language: the last act of the
+ * pre-check or of the language check, written by tools/content/stamp.ts. It
+ * says that a checker has read everything a reader of the language sees of
+ * the file, titles, names and quotes included, as it is now.
+ */
+export const StampSchema = z.strictObject({
   date,
-  fingerprint: z
-    .string()
-    .regex(
-      FINGERPRINT_PATTERN,
-      "expected sha256: and 64 hex digits, as `validate.ts --fingerprint` prints them",
-    ),
+  /** `fingerprint(doc, lang)` of what was read. */
+  fingerprint: wholeFingerprint,
+  /**
+   * Every language but the default one: `textFingerprint` of the text in the
+   * default language that the translation was compared with.
+   */
+  of: wholeFingerprint.optional(),
+});
+
+const checked = z.record(z.string(), StampSchema).optional();
+
+/**
+ * Who gave an approval. `checks`: the conditions of such an approval held
+ * (content-approvals.ts), and no person is said to have read the text.
+ * `owner`: the owner approved it in plain words.
+ */
+export const APPROVERS = ["checks", "owner"] as const;
+
+export const ApprovalSchema = z.strictObject({
+  /** Needed on every approval, so that none is ambiguous. */
+  by: z.enum(APPROVERS),
+  date,
+  fingerprint: wholeFingerprint,
 });
 
 export const GlossaryApprovalSchema = z.strictObject({
+  by: z.enum(APPROVERS),
   date,
-  fingerprint: z
-    .string()
-    .regex(
-      FINGERPRINT_PATTERN,
-      "expected sha256: and 64 hex digits, as `validate.ts --fingerprint` prints them",
-    ),
+  fingerprint: wholeFingerprint,
   /** The page the entry was approved with: `<pantheon>/<id>`. */
   with: z
     .string()
@@ -173,6 +199,8 @@ export type Citation = z.infer<typeof CitationSchema>;
 export type Verdict = (typeof VERDICTS)[number];
 export type Check = z.infer<typeof CheckSchema>;
 export type Flag = z.infer<typeof FlagSchema>;
+export type Stamp = z.infer<typeof StampSchema>;
+export type Approver = (typeof APPROVERS)[number];
 export type Approval = z.infer<typeof ApprovalSchema>;
 export type GlossaryApproval = z.infer<typeof GlossaryApprovalSchema>;
 
@@ -208,6 +236,8 @@ export const DomainEntrySchema = z.strictObject({
 export const SymbolEntrySchema = z.strictObject({
   id,
   name: langLines,
+  /** The glossary entry about the symbol, whether it exists yet or not. */
+  ref: line.optional(),
   cites,
   check: CheckSchema.optional(),
   flags,
@@ -304,6 +334,7 @@ export const GodPageSchema = z.strictObject({
   /** The id of an image record. */
   image: id.optional(),
   flags,
+  checked,
   approvals: z.record(z.string(), ApprovalSchema).optional(),
 });
 
@@ -318,6 +349,7 @@ export const GlossaryEntrySchema = z.strictObject({
   pantheons: z.array(id).min(1).optional(),
   claims,
   flags,
+  checked,
   approvals: z.record(z.string(), GlossaryApprovalSchema).optional(),
 });
 
@@ -353,6 +385,7 @@ export const ImageRecordSchema = z.strictObject({
   aiGenerated: z.boolean(),
   ai: AiImageSchema.optional(),
   flags,
+  checked,
   approvals: z.record(z.string(), ApprovalSchema).optional(),
 });
 
@@ -384,6 +417,7 @@ export const PlainPageSchema = z.strictObject({
   title: langLines,
   body: z.array(BlockSchema).min(1),
   flags,
+  checked,
   approvals: z.record(z.string(), ApprovalSchema).optional(),
 });
 
@@ -481,6 +515,19 @@ export const SourceLabelsFileSchema = z.record(
       .optional(),
     /** The translator's name as a citation gives it. */
     translator: line.optional(),
+    /** The parts of the source that another translator translated. */
+    otherTranslators: z
+      .array(
+        z.strictObject({
+          /** The work of the passages, for a source that holds several. */
+          work: id.optional(),
+          /** The passages, as the source's addresses write them. */
+          passages: line,
+          translator: line,
+        }),
+      )
+      .min(1)
+      .optional(),
   }),
 );
 

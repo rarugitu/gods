@@ -37,7 +37,14 @@ import type {
   LoadedPlainPage,
   PathSegment,
 } from "./content-schema.ts";
-import { citables, citeLists, pathText, textSites } from "./content-walk.ts";
+import { translatorsOf } from "./content-translators.ts";
+import {
+  citables,
+  citeLists,
+  localise,
+  pathText,
+  textSites,
+} from "./content-walk.ts";
 import { isRealDate, listOf } from "./content-yaml.ts";
 import type { AddProblem, YamlSource } from "./content-yaml.ts";
 
@@ -123,6 +130,62 @@ function checkTarget(
     const position = source.locate(path);
     if (position !== undefined) pending.line = position.line;
     model.pending.push(pending);
+  }
+}
+
+/**
+ * The reference of something a page names (a relative, a symbol): it leads
+ * to a file of a kind that fits, and where that file exists its main name is
+ * the name the page prints, in every language of both.
+ */
+function checkNamedRef(
+  context: FileContext,
+  page: LoadedGodPage,
+  path: readonly PathSegment[],
+  name: Readonly<Record<string, string>>,
+  ref: string,
+  rule: {
+    what: string;
+    kinds: readonly RefTarget["kind"][];
+    expected: string;
+  },
+): void {
+  const { model, add } = context;
+  const target = parseTarget(ref);
+  if (typeof target === "string") {
+    add("reference", [...path, "ref"], target);
+    return;
+  }
+  if (!rule.kinds.includes(target.kind)) {
+    add(
+      "reference",
+      [...path, "ref"],
+      `a ${rule.what} is ${rule.expected}, not "${ref}"`,
+    );
+    return;
+  }
+  checkTarget(
+    context,
+    [...path, "ref"],
+    target,
+    Object.values(name).join(" / "),
+  );
+  const named =
+    target.kind === "page"
+      ? model.gods.get(`${target.pantheon ?? page.pantheon}/${target.id}`)?.name
+      : target.kind === "glossary"
+        ? model.glossary.get(target.id)?.term
+        : undefined;
+  if (named === undefined) return;
+  for (const [code, ours] of Object.entries(name)) {
+    const theirs = named[code];
+    if (theirs !== undefined && theirs !== ours) {
+      add(
+        "reference",
+        [...path, "name", code],
+        `the ${rule.what} is named "${ours}", but "${ref}" has the name "${theirs}" in "${code}"; the two must agree`,
+      );
+    }
   }
 }
 
@@ -255,6 +318,19 @@ function checkCitation(
         `source "${cite.source}" holds several works: name one with "work" (${listOf(Object.keys(labels.works))})`,
       );
     }
+  }
+  const translated = lookup.sourceLabels.get(cite.source);
+  const passage = localise(cite.passage, context.model.defaultLanguage);
+  if (
+    translated !== undefined &&
+    passage !== undefined &&
+    translatorsOf(translated, cite.work, passage) === null
+  ) {
+    add(
+      "citation",
+      [...path, "passage"],
+      `cannot tell from "${passage}" who translated it: "${cite.source}" has several translators (${DATA_FILES.sources}), so the passage is written as an address of the source`,
+    );
   }
   if (lookup.volumes !== null && !lookup.volumes.has(cite.volume)) {
     add(
@@ -421,6 +497,53 @@ export function checkCitables(
   }
 }
 
+/** The stamps of the checkers: known language, real date, whole text, `of` where it belongs. */
+export function checkStamps(
+  context: FileContext,
+  complete: readonly string[],
+): void {
+  const { add, doc, lookup, model } = context;
+  for (const [code, stamp] of Object.entries(doc.checked ?? {})) {
+    const path = ["checked", code];
+    if (!lookup.languageCodes.includes(code)) {
+      add(
+        "language",
+        path,
+        `unknown language "${code}" (${DATA_FILES.languages} has: ${listOf(lookup.languageCodes)})`,
+      );
+      continue;
+    }
+    if (!isRealDate(stamp.date)) {
+      add(
+        "shape",
+        [...path, "date"],
+        `"${stamp.date}" is not a date of the calendar`,
+      );
+    }
+    if (!complete.includes(code)) {
+      add(
+        "approval",
+        path,
+        `checked in "${code}", but the file does not hold every text in "${code}"`,
+      );
+    }
+    if (code === model.defaultLanguage && stamp.of !== undefined) {
+      add(
+        "shape",
+        [...path, "of"],
+        `"of" belongs to a translation: it names the "${code}" text a translation was compared with`,
+      );
+    }
+    if (code !== model.defaultLanguage && stamp.of === undefined) {
+      add(
+        "shape",
+        path,
+        `missing "of": the fingerprint of the "${model.defaultLanguage}" text the translation was compared with, as tools/content/stamp.ts writes it`,
+      );
+    }
+  }
+}
+
 export function checkApprovals(
   context: FileContext,
   complete: readonly string[],
@@ -528,37 +651,19 @@ export function checkGodPage(
       );
     }
     if (relative.ref === undefined) return;
-    const target = parseTarget(relative.ref);
-    if (typeof target === "string") {
-      add("reference", [...path, "ref"], target);
-      return;
-    }
-    if (target.kind !== "page" && target.kind !== "glossary") {
-      add(
-        "reference",
-        [...path, "ref"],
-        `a relative is a god or group page ("<pantheon>/<id>" or "<id>") or a glossary entry ("glossary:<id>"), not "${relative.ref}"`,
-      );
-      return;
-    }
-    const words = Object.values(relative.name).join(" / ");
-    checkTarget(context, [...path, "ref"], target, words);
-    const named =
-      target.kind === "page"
-        ? model.gods.get(`${target.pantheon ?? page.pantheon}/${target.id}`)
-            ?.name
-        : model.glossary.get(target.id)?.term;
-    if (named === undefined) return;
-    for (const [code, name] of Object.entries(relative.name)) {
-      const theirs = named[code];
-      if (theirs !== undefined && theirs !== name) {
-        add(
-          "reference",
-          [...path, "name", code],
-          `the relative is named "${name}", but "${relative.ref}" has the name "${theirs}" in "${code}"; the two must agree`,
-        );
-      }
-    }
+    checkNamedRef(context, page, path, relative.name, relative.ref, {
+      what: "relative",
+      kinds: ["page", "glossary"],
+      expected: `a god or group page ("<pantheon>/<id>" or "<id>") or a glossary entry ("glossary:<id>")`,
+    });
+  });
+  (page.symbols ?? []).forEach((symbol, i) => {
+    if (symbol.ref === undefined) return;
+    checkNamedRef(context, page, ["symbols", i], symbol.name, symbol.ref, {
+      what: "symbol",
+      kinds: ["glossary"],
+      expected: `a glossary entry ("glossary:<id>")`,
+    });
   });
   const targets = new Set<string>();
   // A relative that belongs to a variant is part of that other version.
@@ -671,6 +776,15 @@ export function checkImage(context: FileContext, image: LoadedImage): void {
       "reference",
       ["licence"],
       `unknown licence "${image.licence}" (${DATA_FILES.licences} has: ${listOf(lookup.licenceIds)})`,
+    );
+  }
+  // The build names its versions after the file: two records whose files
+  // differ in the ending only would get each other's picture.
+  if (image.file.slice(0, image.file.lastIndexOf(".")) !== image.id) {
+    add(
+      "rule",
+      ["file"],
+      `the image file "${image.file}" must have the id as its name: "${image.id}" and the ending`,
     );
   }
   if (image.fileSha256 === null) {

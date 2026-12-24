@@ -3,7 +3,7 @@
 // list, each with the mark of its source note; then the quotes they show.
 import Inline from "./Inline.astro";
 import NoteMark from "./NoteMark.astro";
-import Quote from "./Quote.astro";
+import Quotes from "./Quotes.astro";
 import type { Language } from "../lib/site.ts";
 import type { ClaimsView } from "../lib/views.ts";
 
@@ -12,10 +12,18 @@ interface Props {
   language: Language;
   /** True to print the sentences as the items of a list. */
   list?: boolean;
+  /** False when the page prints the quotes in a place of their own. */
+  showQuotes?: boolean;
   class?: string;
 }
 
-const { claims, language, list = false, class: className } = Astro.props;
+const {
+  claims,
+  language,
+  list = false,
+  showQuotes = true,
+  class: className,
+} = Astro.props;
 ---
 
 {list ? (
@@ -40,6 +48,4 @@ const { claims, language, list = false, class: className } = Astro.props;
     ))}
   </p>
 )}
-{claims.quotes.map((quote) => (
-  <Quote quote={quote} language={language} />
-))}
+{showQuotes && <Quotes quotes={claims.quotes} language={language} />}

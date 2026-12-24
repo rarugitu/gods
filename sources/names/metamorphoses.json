@@ -22,7 +22,7 @@
         21,
         487
       ],
-      "note": "Books 1 to 8. The publisher's list after scan p. 487 is outside."
+      "note": "Books 1 to 8. The printer's imprint and blank leaves after scan p. 487 are outside."
     },
     {
       "id": "metamorphoses-2",
@@ -49,7 +49,7 @@
         438,
         510
       ],
-      "note": "Index of names, with glosses and references by book and line. The publisher's list after it is outside."
+      "note": "Index of names, with glosses and references by book and line (the half title on scan p. 439 has no recognised text; the index begins on p. 441). The blank leaves after it are outside."
     }
   ],
   "gods": {
@@ -151,20 +151,11 @@
           "note": "Book 4: \"son of the thunderbolt, twice born, child of two mothers\"."
         },
         {
-          "form": "lacchus",
+          "form": "Iacchus",
           "kind": "epithet",
-          "flags": [
-            "ocr"
-          ],
-          "note": "\"Iacchus\", in the list of his names in book 4; the stored text has a small l for the capital I."
+          "note": "In the list of his names in book 4; the index: \"a name for Bacchus\"."
         }
       ],
-      "ocr": {
-        "Bacchns": "Bacchus",
-        "Ilacchus": "Bacchus",
-        "Iacchds": "lacchus",
-        "Nycteliue": "Nyctelius"
-      },
       "known": [
         {
           "volume": "metamorphoses-1",
@@ -186,6 +177,10 @@
         "seed": 7,
         "drawn": 5,
         "confirmed": 5
+      },
+      "ocr": {
+        "Baechus": "Bacchus",
+        "Nyetelius": "Nyctelius"
       }
     },
     "greek/hades": {
@@ -232,12 +227,9 @@
           "note": "Book 10: Orpheus comes \"to Persephone and him who rules those unlovely realms, lord of the shades\"."
         },
         {
-          "form": "king of the sliades",
+          "form": "king of the shades",
           "kind": "epithet",
-          "flags": [
-            "ocr"
-          ],
-          "note": "\"King of the shades\", book 7 (Medea's prayer); stored with \"sliades\"."
+          "note": "Book 7 (Medea's prayer)."
         },
         {
           "form": "Jove's brother",
@@ -309,7 +301,7 @@
         {
           "form": "Almighty Father",
           "kind": "epithet",
-          "note": "Four times."
+          "note": "Five times."
         },
         {
           "form": "omnipotent Father",
@@ -374,10 +366,9 @@
         }
       ],
       "ocr": {
-        "Jupite": "Jupiter",
         "Jnpiter": "Jupiter",
         "luppiter": "Jupiter",
-        "Ahnighty Father": "Almighty Father"
+        "J upiter": "Jupiter"
       },
       "known": [
         {
@@ -400,7 +391,7 @@
         "seed": 7,
         "drawn": 5,
         "confirmed": 5,
-        "note": "The 255 hits of the tolerant search for \"Jove\" are all the common word \"love\" (the search reads J and l as one letter); they are flagged ocr-fuzzy and none is the god."
+        "note": "The 256 hits of the tolerant search for \"Jove\" are all the common word \"love\" (the search reads J and l as one letter); they are flagged ocr-fuzzy and none is the god."
       }
     },
     "roman/juno": {
@@ -579,9 +570,6 @@
           "note": "Book 5: she yokes her dragons."
         }
       ],
-      "ocr": {
-        "Cere": "Ceres"
-      },
       "known": [
         {
           "volume": "metamorphoses-1",
@@ -610,7 +598,7 @@
           "flags": [
             "ambiguous"
           ],
-          "note": "The goddess in 32 of 40 hits. Not the goddess: the Athenian prince Pallas, whose sons come to Aegina with Cephalus (book 7; scan pp. 397 and 409 of volume 1, three hits), and in the index the same prince and the Titan Pallas, father of Aurora (five hits: under Aurora, Butes, Clytos and twice under the two headwords Pallas)."
+          "note": "The goddess in 33 of 41 hits. Not the goddess: the Athenian prince Pallas, whose sons come to Aegina with Cephalus (book 7; scan pp. 397 and 409 of volume 1, three hits), and in the index the same prince and the Titan Pallas, father of Aurora (five hits: under Aurora, Butes, Clytus, Pallantias and the headword \"Pallas (gen. Pallantis)\")."
         },
         {
           "form": "Tritonia",
@@ -628,10 +616,7 @@
         },
         {
           "form": "Athene",
-          "flags": [
-            "ambiguous"
-          ],
-          "note": "The Greek name, in the index (\"the Greek goddess Athene\"); a second hit in the index is \"Athens\" misread."
+          "note": "The Greek name, once, in the index (\"a surname of the Greek goddess Athene\")."
         },
         {
           "form": "Jove's daughter",
@@ -665,11 +650,6 @@
           "note": "Minerva in book 2 (the crow's tale); in book 12 the same words are Diana."
         }
       ],
-      "ocr": {
-        "Miuerva": "Minerva",
-        "Pallis": "Pallas",
-        "Tritouis": "Tritonis"
-      },
       "known": [
         {
           "volume": "metamorphoses-1",
@@ -689,9 +669,9 @@
       ],
       "sample": {
         "seed": 0,
-        "drawn": 40,
-        "confirmed": 32,
-        "note": "All 40 hits of \"Pallas\" were read: 32 are the goddess, 8 are the Athenian prince or the Titan of that name (see the note of the form), so the form is flagged. A drawn sample of the sure hits (seed 7, five hits: Tritonia twice, Minerva, and two index lines) was all the goddess."
+        "drawn": 41,
+        "confirmed": 33,
+        "note": "All 41 hits of \"Pallas\" were read: 33 are the goddess, 8 are the Athenian prince or the Titan of that name (see the note of the form), so the form is flagged. A drawn sample of the sure hits (seed 7, five hits: Tritonia in books 5 and 8, Minerva in book 8, and two index lines, Minerva and Tritonis) was all the goddess."
       }
     },
     "roman/apollo": {
@@ -702,6 +682,10 @@
         {
           "form": "Phoebus",
           "note": "Apollo, and \"especially as the Sun-god\" (the index): in books 1, 2 and 4 Phoebus is the Sun, the father of Phaethon; sometimes the sun itself."
+        },
+        {
+          "form": "PHOEBUS",
+          "note": "In capitals, in the epitaph of Phaethon (book 2): \"IN PHOEBUS' CAR HE FARED\"."
         },
         {
           "form": "Delian",
@@ -767,11 +751,6 @@
           "note": "Book 11: Ceyx plans to consult him."
         }
       ],
-      "ocr": {
-        "Uelian": "Delian",
-        "PHOEBUs": "Phoebus",
-        "Dulius": "Delius"
-      },
       "known": [
         {
           "volume": "metamorphoses-1",
@@ -793,6 +772,9 @@
         "seed": 7,
         "drawn": 5,
         "confirmed": 5
+      },
+      "ocr": {
+        "A pollo": "Apollo"
       }
     },
     "roman/diana": {
@@ -876,10 +858,6 @@
           "note": "The moon-goddess; the index calls her \"the heavenly manifestation of Diana on earth\"."
         }
       ],
-      "ocr": {
-        "Diaua": "Diana",
-        "Latouia": "Latonia"
-      },
       "known": [
         {
           "volume": "metamorphoses-1",
@@ -952,15 +930,7 @@
         {
           "form": "goddess of Cythera",
           "kind": "epithet",
-          "note": "Book 4, twice."
-        },
-        {
-          "form": "goddess of Cvthera",
-          "kind": "epithet",
-          "flags": [
-            "ocr"
-          ],
-          "note": "\"Goddess of Cythera\", book 15, Jupiter to Venus; stored with v for y."
+          "note": "Book 4, twice; book 15, Jupiter to Venus."
         },
         {
           "form": "Idalian",
@@ -981,11 +951,6 @@
           "note": "A footnote in book 14: \"i.e. Cyprian, an epithet of Venus\". Elsewhere \"the Cyprian land\" and the name of a hound."
         }
       ],
-      "ocr": {
-        "Veuus": "Venus",
-        "Veuns": "Venus",
-        "Venui": "Venus"
-      },
       "known": [
         {
           "volume": "metamorphoses-1",
@@ -1052,7 +1017,10 @@
           "page": 87,
           "how": "The index of names (volume 2, scan pp. 441 to 510), under Vulcan: \"very skilful in working in metals, II. 5, 106\"; the chariot, \"the work of Vulcan\"."
         }
-      ]
+      ],
+      "ocr": {
+        "Muleiber": "Mulciber"
+      }
     },
     "roman/mercury": {
       "forms": [
@@ -1094,11 +1062,6 @@
           "note": "Book 2: he flies over Athens."
         }
       ],
-      "ocr": {
-        "Cjllenius": "Cyllenius",
-        "CylleniuR": "Cyllenius",
-        "Mercuriua": "Mercury"
-      },
       "known": [
         {
           "volume": "metamorphoses-1",
@@ -1115,7 +1078,10 @@
           "page": 249,
           "how": "The index of names (volume 2, scan pp. 441 to 510), under Mercurius: \"called … Cyllenius … XIII. 146\"; Ulysses names his forefather."
         }
-      ]
+      ],
+      "ocr": {
+        "Mereury": "Mercury"
+      }
     },
     "roman/vesta": {
       "forms": [
@@ -1202,17 +1168,17 @@
     {
       "volume": "metamorphoses-1",
       "page": 199,
-      "result": "Read in full (book 4, the names of Bacchus). All found once the list was recorded: Bromius, Lyaeus, Nyseus, Thyoneus, Lenaeus, Nyctelius, Eleleus, Iacchus (stored as \"lacchus\"), Euhan, Liber, \"twice born\". Not recorded: \"son of the thunderbolt\", \"child of two mothers\"."
+      "result": "Read in full (book 4, the names of Bacchus). All found once the list was recorded: Bromius, Lyaeus, Nyseus, Thyoneus, Lenaeus, Nyctelius, Eleleus, Iacchus, Euhan, Liber, \"twice born\". Not recorded: \"son of the thunderbolt\", \"child of two mothers\"."
     },
     {
       "volume": "metamorphoses-1",
       "page": 211,
-      "result": "Read in full (book 4, Mars and Venus). All named mentions found, also \"Juno's son\", \"the Lemnian\", \"the goddess of Cythera\". The Sun, who betrays them, is \"the Sun\" and \"this god\" here, not Phoebus: not searched. One false hit: \"love\", read as Jove by the tolerant search."
+      "result": "Read in full (book 4, Mars and Venus). All named mentions found, also \"Juno's son\", \"the Lemnian\", \"the goddess of Cythera\". The Sun, who betrays them, is \"the Sun\" and \"this god\" here, not Phoebus: not searched. \"love\" on the page is not a hit: Jove is searched as written only."
     },
     {
       "volume": "metamorphoses-1",
       "page": 285,
-      "result": "Read to the wounding of Dis (book 5, Venus to Cupid). Named mentions found: Jove, Pallas, Diana, Ceres, Venus, Dis. Not searched: \"that god to whom the final lot of the triple kingdom fell\" (Dis), \"the very king that rules the deities of the sea\" (Neptune). Four false hits of \"love\"."
+      "result": "Read to the wounding of Dis (book 5, Venus to Cupid). Named mentions found: Jove, Pallas, Diana, Ceres, Venus, Dis. Not searched: \"that god to whom the final lot of the triple kingdom fell\" (Dis), \"the very king that rules the deities of the sea\" (Neptune). \"love\" on the page is not a hit: Jove is searched as written only."
     },
     {
       "volume": "metamorphoses-1",

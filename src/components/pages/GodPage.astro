@@ -1,17 +1,21 @@
 ---
-// A god page or a group page, rendered plainly: every part of the page
-// template in order, each statement with the mark of its source note.
-// The design of this page is task 3.2; nothing here is designed.
+// A god page or a group page: every part of the page template in order,
+// each statement with the mark of its source note. The order here is the
+// order of reading; the styles place the parts (docs/DESIGN.md).
 import Claims from "../Claims.astro";
 import Content from "./Content.astro";
+import Figure from "../Figure.astro";
+import LabelList from "../LabelList.astro";
 import Name from "../Name.astro";
 import NoteMark from "../NoteMark.astro";
 import Part from "../Part.astro";
+import Quotes from "../Quotes.astro";
 import { viewOptions } from "../../lib/content.ts";
 import { textsFor } from "../../lib/i18n-texts.ts";
 import type { SitePage } from "../../lib/pages.ts";
 import { build, href, languageOf } from "../../lib/site.ts";
 import { godView } from "../../lib/views.ts";
+import type { NameView } from "../../lib/views.ts";
 
 interface Props {
   page: Extract<SitePage, { kind: "god" }>;
@@ -24,204 +28,192 @@ const view = godView(page.doc, viewOptions(page.lang));
 // A part that is neither filled nor marked is shown in the preview only.
 const shown = (part: { state: string }): boolean =>
   part.state !== "missing" || build.state === "draft";
+/** The names in their order, those of one language that follow each other together. */
+function namesByLanguage(names: readonly NameView[]): NameView[][] {
+  const groups: NameView[][] = [];
+  for (const name of names) {
+    const last = groups.at(-1);
+    if (last?.[0]?.lang === name.lang) last.push(name);
+    else groups.push([name]);
+  }
+  return groups;
+}
 ---
 
-<Content page={page} title={view.name} drafts={view.drafts} notes={view.notes}>
-  <header>
-    <h1>{view.name}</h1>
-    {view.group && <p class="muted">{texts.page.group}</p>}
-  </header>
-
-  <Claims claims={view.summary} language={language} class="lead" />
-
-  {shown(view.image) && (
-    <section aria-labelledby="part_image">
-      <h2 id="part_image">{texts.page.image}</h2>
-      <Part state={view.image.state} language={language}>
-        {view.image.state === "filled" && (
-          <figure class="image">
-            <img src={href(view.image.value.src)} alt={view.image.value.alt} />
-            <figcaption>
-              <p>
-                <span class="image-title">{view.image.value.title}</span>
-                {`, ${view.image.value.creator}, ${view.image.value.date}`}
-              </p>
-              <p>{view.image.value.credit}</p>
-              {view.image.value.aiGenerated && (
-                <p>
-                  <strong class="ai-label">{texts.image.aiGenerated}</strong>
-                  <NoteMark note={view.image.value.note} language={language} />
-                </p>
-              )}
-              <p>
-                {`${texts.image.licence}: `}
-                {view.image.value.licence.url !== null ? (
-                  <a href={view.image.value.licence.url}>
-                    {view.image.value.licence.label}
-                  </a>
-                ) : (
-                  view.image.value.licence.label
-                )}
-              </p>
-              {view.image.value.origin !== null && (
-                <p>
-                  <a href={view.image.value.origin}>{texts.image.origin}</a>
-                </p>
-              )}
-            </figcaption>
-          </figure>
+<Content
+  page={page}
+  title={view.name}
+  drafts={view.drafts}
+  notes={view.notes}
+  pantheon={view.pantheon.id}
+  class="god"
+>
+  <div class="god-opening">
+    <header class="god-head">
+      <p class="god-pantheon">
+        {view.pantheon.path !== null ? (
+          <a href={href(view.pantheon.path)}>{view.pantheon.name}</a>
+        ) : (
+          view.pantheon.name
         )}
-      </Part>
-    </section>
-  )}
-
-  <dl class="facts">
-    <dt>{texts.page.pantheon}</dt>
-    <dd>
-      {view.pantheon.path !== null ? (
-        <a href={href(view.pantheon.path)}>{view.pantheon.name}</a>
-      ) : (
-        view.pantheon.name
-      )}
-    </dd>
-    {shown(view.original) && (
-      <Fragment>
-        <dt>{texts.page.original}</dt>
-        <dd>
+        {view.group && <span class="muted"> ({texts.page.group})</span>}
+      </p>
+      <h1 class:list={{ "long-name": view.longName }}>{view.name}</h1>
+      {shown(view.original) && (
+        <div class="god-original">
+          <span
+            class:list={{ "visually-hidden": view.original.state === "filled" }}
+          >
+            {texts.page.original}:
+          </span>
           <Part state={view.original.state} language={language}>
             {view.original.state === "filled" && (
               <Name name={view.original.value} language={language} />
             )}
           </Part>
-        </dd>
-      </Fragment>
-    )}
-    {shown(view.otherNames) && (
-      <Fragment>
-        <dt>{texts.page.otherNames}</dt>
-        <dd>
-          <Part state={view.otherNames.state} language={language}>
-            {view.otherNames.state === "filled" && (
-              <ul class="name-list">
-                {view.otherNames.value.map((name) => (
-                  <li>
-                    <Name name={name} language={language} />
-                  </li>
-                ))}
-              </ul>
-            )}
-          </Part>
-        </dd>
-      </Fragment>
-    )}
-    {shown(view.domains) && (
-      <Fragment>
-        <dt>{texts.page.domains}</dt>
-        <dd>
-          <Part state={view.domains.state} language={language}>
-            {view.domains.state === "filled" && (
-              <ul class="name-list">
-                {view.domains.value.map((item) => (
-                  <li>
-                    {item.label}
-                    <NoteMark note={item.note} language={language} />
-                  </li>
-                ))}
-              </ul>
-            )}
-          </Part>
-        </dd>
-      </Fragment>
-    )}
-    {shown(view.symbols) && (
-      <Fragment>
-        <dt>{texts.page.symbols}</dt>
-        <dd>
-          <Part state={view.symbols.state} language={language}>
-            {view.symbols.state === "filled" && (
-              <ul class="name-list">
-                {view.symbols.value.map((item) => (
-                  <li>
-                    {item.label}
-                    <NoteMark note={item.note} language={language} />
-                  </li>
-                ))}
-              </ul>
-            )}
-          </Part>
-        </dd>
-      </Fragment>
-    )}
-  </dl>
+        </div>
+      )}
+    </header>
+    <Figure image={view.image} language={language} />
+    <Claims
+      claims={view.summary}
+      language={language}
+      showQuotes={false}
+      class="lead"
+    />
+  </div>
+  <Quotes quotes={view.summary.quotes} language={language} />
 
-  {shown(view.relatives) && (
-    <section aria-labelledby="part_relatives">
-      <h2 id="part_relatives">{texts.page.relatives}</h2>
-      <Part state={view.relatives.state} language={language}>
-        {view.relatives.state === "filled" && (
-          <dl class="facts">
-            {view.relatives.value.map((group) => (
-              <Fragment>
-                <dt>{group.label}</dt>
-                <dd>
-                  <ul class="name-list">
-                    {group.relatives.map((relative) => (
-                      <li data-relative={relative.id}>
-                        {relative.link !== null ? (
-                          <a href={href(relative.link)}>{relative.name}</a>
-                        ) : (
-                          relative.name
-                        )}
-                        <NoteMark note={relative.note} language={language} />
-                        {relative.variant !== null && (
-                          <span class="muted">
-                            {" ("}
-                            <a href={`#variant_${relative.variant.id}`}>
-                              {texts.page.otherVersion}
-                            </a>
-                            {")"}
-                          </span>
-                        )}
-                      </li>
-                    ))}
-                  </ul>
-                </dd>
-              </Fragment>
+  <div class="god-facts">
+    <dl class="facts">
+      {shown(view.domains) && (
+        <div class="fact">
+          <dt>{texts.page.domains}</dt>
+          <dd>
+            <Part state={view.domains.state} language={language}>
+              {view.domains.state === "filled" && (
+                <LabelList items={view.domains.value} language={language} />
+              )}
+            </Part>
+          </dd>
+        </div>
+      )}
+      {shown(view.symbols) && (
+        <div class="fact">
+          <dt>{texts.page.symbols}</dt>
+          <dd>
+            <Part state={view.symbols.state} language={language}>
+              {view.symbols.state === "filled" && (
+                <LabelList items={view.symbols.value} language={language} />
+              )}
+            </Part>
+          </dd>
+        </div>
+      )}
+      {shown(view.otherNames) && (
+        <div class="fact">
+          <dt>{texts.page.otherNames}</dt>
+          <dd>
+            <Part state={view.otherNames.state} language={language}>
+              {view.otherNames.state === "filled" && (
+                <ul class="fact-list">
+                  {namesByLanguage(view.otherNames.value).map((names) => (
+                    <li>
+                      {names.map((name, index) => (
+                        <Fragment>
+                          {index > 0 ? ", " : ""}
+                          <Name
+                            name={name}
+                            language={language}
+                            showLanguage={index === names.length - 1}
+                          />
+                        </Fragment>
+                      ))}
+                    </li>
+                  ))}
+                </ul>
+              )}
+            </Part>
+          </dd>
+        </div>
+      )}
+    </dl>
+
+    {shown(view.relatives) && (
+      <section class="god-relatives" aria-labelledby="part_relatives">
+        <h2 id="part_relatives">{texts.page.relatives}</h2>
+        <Part state={view.relatives.state} language={language}>
+          {view.relatives.state === "filled" && (
+            <dl class="facts">
+              {view.relatives.value.map((group) => (
+                <div class="fact">
+                  <dt>{group.label}</dt>
+                  <dd>
+                    <ul class="fact-list">
+                      {group.relatives.map((relative) => (
+                        <li data-relative={relative.id}>
+                          {relative.link !== null ? (
+                            <a href={href(relative.link)}>{relative.name}</a>
+                          ) : (
+                            relative.name
+                          )}
+                          <NoteMark note={relative.note} language={language} />
+                          {relative.variant !== null && (
+                            <span class="muted">
+                              {" ("}
+                              <a href={`#variant_${relative.variant.id}`}>
+                                {texts.page.otherVersion}
+                              </a>
+                              {")"}
+                            </span>
+                          )}
+                        </li>
+                      ))}
+                    </ul>
+                  </dd>
+                </div>
+              ))}
+            </dl>
+          )}
+        </Part>
+      </section>
+    )}
+  </div>
+
+  {shown(view.myths) && (
+    <section class="god-part" aria-labelledby="part_myths">
+      <h2 id="part_myths">{texts.page.myths}</h2>
+      <Part state={view.myths.state} language={language}>
+        {view.myths.state === "filled" && (
+          <div class="stories">
+            {view.myths.value.map((myth) => (
+              <div class="story">
+                <h3>{myth.title}</h3>
+                <div class="prose">
+                  <Claims claims={myth.claims} language={language} />
+                </div>
+              </div>
             ))}
-          </dl>
+          </div>
         )}
       </Part>
     </section>
   )}
 
-  {shown(view.myths) && (
-    <section aria-labelledby="part_myths">
-      <h2 id="part_myths">{texts.page.myths}</h2>
-      <Part state={view.myths.state} language={language}>
-        {view.myths.state === "filled" &&
-          view.myths.value.map((myth) => (
-            <Fragment>
-              <h3>{myth.title}</h3>
-              <Claims claims={myth.claims} language={language} />
-            </Fragment>
-          ))}
-      </Part>
-    </section>
-  )}
-
   {shown(view.variants) && (
-    <section aria-labelledby="part_variants">
+    <section class="god-part" aria-labelledby="part_variants">
       <h2 id="part_variants">{texts.page.variants}</h2>
       <Part state={view.variants.state} language={language}>
-        {view.variants.state === "filled" &&
-          view.variants.value.map((variant) => (
-            <Fragment>
-              <h3 id={`variant_${variant.id}`}>
-                {variant.title ?? texts.page.variant}
-              </h3>
-              <Claims claims={variant.claims} language={language} />
-            </Fragment>
-          ))}
+        {view.variants.state === "filled" && (
+          <div class="variants">
+            {view.variants.value.map((variant) => (
+              <div class="variant" id={`variant_${variant.id}`}>
+                {variant.title !== null && <h3>{variant.title}</h3>}
+                <Claims claims={variant.claims} language={language} />
+              </div>
+            ))}
+          </div>
+        )}
       </Part>
     </section>
   )}
@@ -229,13 +221,15 @@ const shown = (part: { state: string }): boolean =>
   {view.sections
     .filter((section) => shown(section.part))
     .map((section) => (
-      <section aria-labelledby={`section_${section.kind}`}>
+      <section class="god-part" aria-labelledby={`section_${section.kind}`}>
         <h2 id={`section_${section.kind}`}>{section.title}</h2>
-        <Part state={section.part.state} language={language}>
-          {section.part.state === "filled" && (
-            <Claims claims={section.part.value} language={language} />
-          )}
-        </Part>
+        <div class="prose">
+          <Part state={section.part.state} language={language}>
+            {section.part.state === "filled" && (
+              <Claims claims={section.part.value} language={language} />
+            )}
+          </Part>
+        </div>
       </section>
     ))}
 </Content>

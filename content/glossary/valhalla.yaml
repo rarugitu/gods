@@ -1,0 +1,85 @@
+id: valhalla
+kind: place
+term:
+  en: Valhalla
+  pl: Walhalla
+pantheons:
+  - norse
+claims:
+  - id: g1
+    text:
+      en: Valhalla is the hall of [[norse/odin|Odin]], where he chooses men who have fallen in battle.
+      pl: Walhalla to dwór [[norse/odin|Odyna]], w którym wybiera on wojowników poległych w bitwie.
+    cites:
+      - source: poetic-edda
+        work: grimnismol
+        passage: 8–9
+        volume: poetic-edda
+        pages:
+          - 129
+        quotes:
+          - text: Stands Valhall stretching wide; And there does Othin each day choose The men who have fallen in fight.
+          - text: Easy is it to know for him who to Othin Comes and beholds the hall
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:c853caa566c8b777
+  - id: g2
+    text:
+      en: Its rafters are spears, and its roof is of shields.
+      pl: Jej krokwie to włócznie, a dach jest z tarcz.
+    cites:
+      - source: poetic-edda
+        work: grimnismol
+        passage: 8–9
+        volume: poetic-edda
+        pages:
+          - 129
+        quotes:
+          - text: Stands Valhall stretching wide
+          - text: Its rafters are spears, with shields is it roofed
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:ac761f9811a4128d
+  - id: g3
+    text:
+      en: It has 540 doors, and 800 fighters go to war through each one.
+      pl: Ma 540 drzwi, a przez każde z nich wyrusza na wojnę 800 wojowników.
+    cites:
+      - source: poetic-edda
+        work: grimnismol
+        passage: "23"
+        volume: poetic-edda
+        pages:
+          - 133
+        quotes:
+          - text: Five hundred doors and forty there are, I ween, in Valhail’s walls; Eight hundred fighters through one door fare When to war with the wolf they go.
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:421f41b0d1e6fa06
+    flags:
+      - note: 'Two points of the guide (section 5). Numbers from 11 are written in digits, so 540 and 800. And "the wolf" is not explained: the reader of this entry does not know that it is Fenrir, whom the stanza does not name either.'
+        by: checker
+        date: 2026-12-24
+        status: resolved
+checked:
+  en:
+    date: 2026-12-24
+    fingerprint: sha256:dd3f3c579cb48073de09cc3e8d108256d92f88ec09c56f5eb42776081060caeb
+  pl:
+    date: 2026-12-24
+    fingerprint: sha256:052110de8b950e7cdb08ec3b4ae351cedf6206ad1b9b8ff88939547f6a8b1206
+    of: sha256:d5359b850f859439063dc33a39efbee04279419752cb44a0dcc87606ddffde79
+approvals:
+  en:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:dd3f3c579cb48073de09cc3e8d108256d92f88ec09c56f5eb42776081060caeb
+    with: norse/odin
+  pl:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:052110de8b950e7cdb08ec3b4ae351cedf6206ad1b9b8ff88939547f6a8b1206
+    with: norse/odin

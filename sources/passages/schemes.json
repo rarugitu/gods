@@ -179,7 +179,7 @@
       "source": "hesiod",
       "status": "confirmed",
       "cited": "Work and line of the Greek text: Theogony 453–506.",
-      "numbering": "The lines of the Greek original, as Evelyn-White's edition numbers them at the end of every fifth line of the Greek page (Theogony 1–1022, Works and Days 1–828). The English prose faces the Greek and has the lines of the page it faces; no running head carries them. The edition leaves out or moves a few lines and prints extra ones under a letter (Theogony 929a–929t), which have no address. The volume also holds the Shield of Heracles, the fragments and the Homerica, which have no work id here and cannot be cited.",
+      "numbering": "The lines of the Greek original, as Evelyn-White's edition numbers them at the end of every fifth line of the Greek page (Theogony 1–1022, Works and Days 1–828). The English prose faces the Greek and has the lines of the page it faces; no running head carries them. The edition leaves out or moves a few lines and prints extra ones under the number before them and a letter: Theogony 929a–929t, Works and Days 169a–169d. An address writes them so (929c, 929a–929t); they stand between their number and the next. The volume also holds the Shield of Heracles, the fragments and the Homerica, which have no work id here and cannot be cited.",
       "basis": "Page images of all 71 Greek pages of the two poems and ten samples, 2026-12-23 (sources/passages/checks/hesiod.md): the first line of every page was read from its image, because the Greek was recognised as noise and the scan cuts many margin numbers.",
       "original": "grc",
       "works": [
@@ -191,7 +191,8 @@
           },
           "levels": [
             {
-              "name": "line"
+              "name": "line",
+              "lettered": true
             }
           ]
         },
@@ -203,7 +204,8 @@
           },
           "levels": [
             {
-              "name": "line"
+              "name": "line",
+              "lettered": true
             }
           ]
         }
@@ -325,7 +327,7 @@
       "source": "homeric-hymns",
       "status": "confirmed",
       "cited": "Number of the hymn and line of the Greek text: Homeric Hymns 2.1–3 (the Hymn to Demeter).",
-      "numbering": "The 33 hymns of Evelyn-White's edition, numbered I to XXXIII, and the lines of the Greek original. The running head of an English page of a long hymn gives the hymn (roman numeral), its title and the lines of the two facing pages (\"IV.—TO HERMES, 4-35\"); a page of short hymns names one of them, without lines. Addresses write the hymn number in arabic. Hymn 3 is one hymn of 546 lines (to Delian and to Pythian Apollo).",
+      "numbering": "The 33 hymns of Evelyn-White's edition, numbered I to XXXIII, and the lines of the Greek original. The running head of an English page of a long hymn gives the hymn (roman numeral), its title and the lines of the two facing pages (\"IV.—TO HERMES, 4-35\"); a page of short hymns names one of them, without lines. Addresses write the hymn number in arabic. Hymn 3 is one hymn of 546 lines (to Delian and to Pythian Apollo). Six extra lines carry a letter: 3.539a–539b, 4.526a, 4.568a–568b, 31.15a.",
       "basis": "Stored text of hesiod-hymns and page images, 2026-12-23 (sources/passages/checks/homeric-hymns.md): every page shared by two or three hymns read from its image; ten samples right.",
       "original": "grc",
       "works": [
@@ -341,7 +343,8 @@
               "max": 33
             },
             {
-              "name": "line"
+              "name": "line",
+              "lettered": true
             }
           ]
         }
@@ -352,7 +355,7 @@
       "source": "apollodorus",
       "status": "confirmed",
       "cited": "Book, chapter and section: The Library 1.6.1; for the Epitome, chapter and section: Epitome 1.5.",
-      "numbering": "The books, chapters and sections of the Greek text, as Frazer prints them; addresses write them in arabic. The Library has three books (chapters 1–9, 1–8 and 1–16; volume 2 begins at 3.10); the Epitome follows book 3 in volume 2 and has chapters 1–7 with their own sections, without books. The running head of an English page gives the sections of the page (\"THE LIBRARY, I. vi. 1-2\", \"EPITOME, v. 3-5\"); a chapter opens a paragraph with its numeral; the section numbers stand only in the margin of the Greek page. The English side is exact to the page, the Greek side to the section. The lettered sections 15a–15c of Epitome 6 are addressed as 6.15.",
+      "numbering": "The books, chapters and sections of the Greek text, as Frazer prints them; addresses write them in arabic. The Library has three books (chapters 1–9, 1–8 and 1–16; volume 2 begins at 3.10); the Epitome follows book 3 in volume 2 and has chapters 1–7 with their own sections, without books. The running head of an English page gives the sections of the page (\"THE LIBRARY, I. vi. 1-2\", \"EPITOME, v. 3-5\"); a chapter opens a paragraph with its numeral; the section numbers stand only in the margin of the Greek page. The English side is exact to the page, the Greek side to the section. Chapter 6 of the Epitome has three sections with a letter, 6.15a–15c; 6.15 names section 15 with all three.",
       "basis": "Running heads, chapter numerals and Greek margins of both volumes (apollodorus-1, apollodorus-2), ten samples against page images on 2026-12-23: sources/passages/checks/apollodorus.md.",
       "original": "grc",
       "works": [
@@ -387,7 +390,8 @@
               "max": 7
             },
             {
-              "name": "section"
+              "name": "section",
+              "lettered": true
             }
           ]
         }
@@ -1288,7 +1292,7 @@
       "source": "bulfinch",
       "status": "confirmed",
       "cited": "Chapter and printed page: The Age of Fable, ch. 3, p. 40.",
-      "numbering": "Bulfinch's chapters (roman numerals in the book, arabic in addresses) and the printed pages of the third edition (copyright entry of 1855; the title page gives no year). Every chapter opens on a page of its own, so a printed page belongs to one chapter.",
+      "numbering": "Bulfinch's chapters (roman numerals in the book, arabic in addresses) and the printed pages of the printing of 1855 (the year on its title page). Every chapter opens on a page of its own, so a printed page belongs to one chapter.",
       "basis": "Stored text of bulfinch and page images, 2026-12-23 (sources/passages/checks/bulfinch.md): 41 chapter headings, each at the top of a page, whose printed page numbers agree with the book's table of contents; ten samples right.",
       "works": [
         {

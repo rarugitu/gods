@@ -318,6 +318,20 @@ test("the claim sheet shows each statement with its citation, passage, scan link
     /<ins>Mock Mountain<\/ins><sup>→ glossary:mock-mountain<\/sup>/u,
   );
   assert.match(entry(sheet, "s3"), /<em>lucerna<\/em><sup>la<\/sup>/u);
+  // So is a symbol that links to an entry, whether it is written or not; the
+  // sheet of the page then carries the entry.
+  assert.doesNotMatch(entry(sheet, "staff"), /→/u);
+  const linked = copyOfSample();
+  edit(linked, TESTUS, (text) =>
+    text.replace(
+      "name: { en: checkered staff, pl: laska w kratę }\n",
+      "name: { en: Mock Mountain, pl: Góra Atrap }\n    ref: glossary:mock-mountain\n",
+    ),
+  );
+  assert.match(
+    entry(sheetOf(linked, "testian/testus", "en"), "staff"),
+    /Symbol: Mock Mountain<sup>→ glossary:mock-mountain<\/sup>/u,
+  );
   // A statement without a verdict says so: on a draft that the pre-check
   // has not seen yet.
   const draft = sheetOf(SAMPLE, "testian/sample-sisters", "en");
@@ -328,7 +342,7 @@ test("the claim sheet shows each statement with its citation, passage, scan link
   );
 });
 
-test("what needs the owner's attention stands first, the most serious first", () => {
+test("what needs attention stands first, the most serious first", () => {
   const root = copyOfSample();
   edit(root, TESTUS, (text) =>
     text
@@ -339,9 +353,7 @@ test("what needs the owner's attention stands first, the most serious first", ()
       ),
   );
   const sheet = sheetOf(root, "testian/testus", "en");
-  const attention = sheet.indexOf(
-    '## <a id="attention"></a>Needs your attention',
-  );
+  const attention = sheet.indexOf('## <a id="attention"></a>Needs attention');
   assert.notEqual(attention, -1);
   // Before every part of the page itself.
   for (const id of ["sec-names", "sec-domains", "sec-summary", "sec-myths"]) {
@@ -480,7 +492,7 @@ test("the sheet warns of a volume that does not serve the source exactly where t
 
   // A source without volumes of its own (the notes of an edition) is cited
   // from the volume it is printed in: the check accepts that, and the sheet
-  // raises no alarm that the owner would learn to pass over.
+  // raises no alarm that a reader would learn to pass over.
   const notes = copyOfSample();
   edit(notes, "docs/SOURCES.md", (text) =>
     text.replace(
@@ -617,7 +629,7 @@ test("the language sheet sets the two texts side by side, sentence by sentence",
   assert.match(sheet, /language and name forms only/u);
   assert.match(
     sheet,
-    /\*\*English text, which must be approved first:\*\* ✅ approved on 2026-12-23/u,
+    /\*\*English text, which must be approved first:\*\* ✅ approved by the owner on 2026-12-23/u,
   );
   const sentences = section(sheet, "sec-sentences");
   assert.equal(
@@ -712,6 +724,31 @@ test("a quote shown in modern spelling stands beside its stored form, the differ
   assert.match(quotes, /> Testus lucernam custodit in monte ficto\./u);
   assert.match(quotes, /> Testus strzeże lampy na zmyślonej górze\./u);
   assert.match(quotes, /\*Fragmenta ficta\* 1 \(przekład własny\)/u);
+});
+
+test("verse stands line by line on the sheets, as on the page", () => {
+  const root = copyOfSample();
+  edit(root, TESTUS, (text) =>
+    text
+      .replace(
+        `                text: "[Testus], pierwszy z bogów prób, strzegł lampy"\n`,
+        "                text: |-\n                  [Testus], pierwszy z bogów prób,\n                  strzegł lampy\n",
+      )
+      .replace(
+        "                text: Testus keeps the lamp on the feigned mountain.\n",
+        "                text: |-\n                  Testus keeps the lamp\n                  on the feigned mountain.\n",
+      ),
+  );
+  // Our own translation, on the claim sheet.
+  assert.match(
+    sheetOf(root, "testian/testus", "en"),
+    /> Testus keeps the lamp\\\n\s*> on the feigned mountain\./u,
+  );
+  // The words of the edition, beside the stored form.
+  assert.match(
+    section(sheetOf(root, "testian/testus", "pl"), "sec-quotes"),
+    /\| Shown on the Polish page \| .*<strong>prób<\/strong>,<br>strzegł lampy \|/u,
+  );
 });
 
 test("a missing translation is shown as a gap", () => {
@@ -844,15 +881,22 @@ test("an answered flag on the file as a whole is shown on both sheets", () => {
 });
 
 // ---------------------------------------------------------------------------
-// Approval: only the owner approves
+// Approval: how it is given, and by whom
 
-test("a sheet ends with the fingerprint an approval would record, and says who approves", () => {
+test("a sheet ends with the fingerprint an approval would record, and says how a file is approved", () => {
   const context = contextOf(SAMPLE);
   const doc = docOf(context, "testian/testia");
   const sheet = renderSheet(context, doc, "en", SAMPLE_ROOT_OPTION);
   const approval = section(sheet, "approval");
-  assert.match(approval, /\*\*Only the owner approves\.\*\*/u);
-  assert.match(approval, /no tool or agent may approve a text/u);
+  assert.match(approval, /\*\*The owner does not review each page\.\*\*/u);
+  assert.match(
+    approval,
+    /`node tools\/content\/approve\.ts --root tests\/unit\/fixtures\/content\/sample testian\/testia en`/u,
+  );
+  assert.match(
+    approval,
+    /^- `testian\/testia`: no verdict on .*; parts of the page template missing: image$/mu,
+  );
   assert.match(
     approval,
     /\| `testian\/testia` \| `en` \| `sha256:[0-9a-f]{64}` \| draft: the pre-check has not run \|/u,
@@ -871,7 +915,7 @@ test("the claim sheet says that its approval covers the passages, the language s
   const claims = section(sheetOf(SAMPLE, "testian/testus", "en"), "approval");
   assert.match(
     claims,
-    /A fingerprint is computed from what a reader of the English page sees \([^)]*\) and from the evidence you checked each statement against, as both stand on this sheet: for every citation the volume, the scan pages and every quoted passage word for word\./u,
+    /A fingerprint is computed from what a reader of the English page sees \([^)]*\) and from the evidence each statement was checked against, as both stand on this sheet: for every citation the volume, the scan pages and every quoted passage word for word\./u,
   );
   assert.match(
     claims,
@@ -879,7 +923,7 @@ test("the claim sheet says that its approval covers the passages, the language s
   );
   assert.match(
     claims,
-    /A verdict never stands in for your approval: a new pre-check of a changed passage leaves the approval stale\./u,
+    /A new verdict alone never renews an approval: after a change to the text or to a passage it is given anew\./u,
   );
   // The old sentence, which was true before the evidence was covered.
   assert.doesNotMatch(
@@ -890,9 +934,34 @@ test("the claim sheet says that its approval covers the passages, the language s
   const language = section(sheetOf(SAMPLE, "testian/testus", "pl"), "approval");
   assert.match(
     language,
-    /This review covers language and name forms only, so this fingerprint does not cover the evidence: the volume and the scan pages of a citation, and the stored passages that the Polish page does not print\. Those belong to your approval of the English text/u,
+    /This review covers language and name forms only, so this fingerprint does not cover the evidence: the volume and the scan pages of a citation, and the stored passages that the Polish page does not print\. Those belong to the approval of the English text/u,
   );
-  assert.doesNotMatch(language, /from the evidence you checked/u);
+  assert.doesNotMatch(language, /from the evidence each/u);
+});
+
+test("a sheet says whether the check of this very text is recorded", () => {
+  const entry = "glossary:mock-mountain";
+  assert.match(
+    sheetOf(SAMPLE, entry, "pl"),
+    /^- \*\*Language check of this very text:\*\* ✅ a checker read this very text on 2026-12-23$/mu,
+  );
+  assert.match(
+    sheetOf(SAMPLE, entry, "en"),
+    /^- \*\*Check of this very text:\*\* ⚠️ no checker has stamped this text$/mu,
+  );
+  // On the sheet of the page, for every file it carries.
+  assert.match(
+    section(sheetOf(SAMPLE, "testian/testus", "pl"), "approval"),
+    /\| `glossary:mock-mountain` \| `pl` \| .* \| ✅ a checker read this very text on 2026-12-23 \|/u,
+  );
+  const root = copyOfSample();
+  edit(root, "content/glossary/mock-mountain.yaml", (text) =>
+    text.replace("pl: Góra Atrap\n", "pl: Szczyt Atrap\n"),
+  );
+  assert.match(
+    sheetOf(root, entry, "pl"),
+    /^- \*\*Language check of this very text:\*\* ⚠️ the text has changed since a checker read it on 2026-12-23$/mu,
+  );
 });
 
 test("a passage swapped under an approved claim shows on both sheets as a stale approval", () => {
@@ -906,21 +975,21 @@ test("a passage swapped under an approved claim shows on both sheets as a stale 
   const claims = sheetOf(root, "testian/testus", "en");
   assert.match(
     section(claims, "attention"),
-    /^- ⚠️ \*\*Approval stale\*\*: approved on 2026-12-23, but the text or the evidence of its citations has changed since\. It needs your approval again\.$/mu,
+    /^- ⚠️ \*\*Approval stale\*\*: approved by the owner on 2026-12-23, but the text or the evidence of its citations has changed since\. The change is checked, and the file approved again\.$/mu,
   );
   assert.match(
     section(claims, "approval"),
-    /\| `testian\/testus` \| `en` \| `sha256:[0-9a-f]{64}` \| ⚠️ \*\*approval stale\*\*: approved on 2026-12-23, but the text or the evidence of its citations has changed since \|/u,
+    /\| `testian\/testus` \| `en` \| `sha256:[0-9a-f]{64}` \| ⚠️ \*\*approval stale\*\*: approved by the owner on 2026-12-23, but the text or the evidence of its citations has changed since \|/u,
   );
   // The translation did not change, and its sheet says which text did.
   const language = sheetOf(root, "testian/testus", "pl");
   assert.match(
     section(language, "attention"),
-    /^- ⚠️ \*\*The English text is not approved\*\*: \*\*approval stale\*\*: approved on 2026-12-23, but the text or the evidence of its citations has changed since\./mu,
+    /^- ⚠️ \*\*The English text is not approved\*\*: \*\*approval stale\*\*: approved by the owner on 2026-12-23, but the text or the evidence of its citations has changed since\./mu,
   );
   assert.match(
     section(language, "approval"),
-    /\| `testian\/testus` \| `pl` \| `sha256:[0-9a-f]{64}` \| approved on 2026-12-23 \|/u,
+    /\| `testian\/testus` \| `pl` \| `sha256:[0-9a-f]{64}` \| approved by the owner on 2026-12-23 \|/u,
   );
 });
 

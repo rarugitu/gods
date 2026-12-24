@@ -1,0 +1,174 @@
+god: roman/jupiter
+source: bulfinch
+harvested: 2026-12-24
+
+search:
+  - how: "node tools/sources/find.ts roman/jupiter --source bulfinch --content text: 172 hits (169 sure, 3 to read). Every hit was read in context. The 3 to read (scan pages 258, 401 and 407) are Ammon and were left out"
+  - how: "--content notes: 3 hits, in the index of the book; not harvested"
+  - how: "Read whole: scan pages 27, 28, 33, 39, 138, 379 and 380"
+  - how: "Left out, because they are stories of Zeus under the Roman name and better sources have them: the war with the Titans, the ages of man and the flood, Io, Callisto, Europa, Semele, Baucis and Philemon, the Trojan war and the others; also his weapon, his shield and his eagle (1 p. 16), which stand there under the Greek gods. The retelling of the Aeneid (scan pages 360–394) gives nothing about him that evidence/roman/jupiter/aeneid.yaml does not have from the poem. The statue by Phidias, Ammon and the lines of modern poets were left out too"
+  - how: "The address was confirmed for each passage with tools/sources/passages.ts page"
+coverage: full
+unread: ""
+
+passages:
+  - id: b1-15a
+    passage: "1 p. 15"
+    volume: bulfinch
+    pages: [27]
+    topics: [names, parents]
+    says: >-
+      Jupiter, or Jove (Zeus), is called the father of gods and men, but
+      had a beginning himself. Saturn (Cronos) was his father and Rhea
+      (Ops) his mother.
+    quotes:
+      - text: "Jupiter, or Jove, (Zeus,) though called the father of gods and men, had himself a beginning. Saturn (Cronos) was his father, and Rhea (Ops) his mother."
+        page: 27
+    names: ["Jupiter", "Jove", "Zeus", "Saturn", "Cronos", "Rhea", "Ops"]
+    note: >-
+      The Greek family of Zeus under Roman names: Bulfinch puts the Greek
+      name in brackets, but for the mother the Roman one. He counts this
+      among the "Grecian divinities, though received also by the Romans"
+      (b1-21a).
+
+  - id: b1-21a
+    passage: "1 p. 21"
+    volume: bulfinch
+    pages: [33]
+    topics: [other]
+    says: >-
+      The gods described before this place are Greek, though the Romans
+      received them too. Those that follow are peculiar to Roman
+      mythology.
+    quotes:
+      - text: "The preceding are Grecian divinities, though received also by the Romans. Those which follow are peculiar to Roman mythology."
+        page: 33
+    names: ["Roman divinities"]
+    note: >-
+      The statement on the counterpart. Jupiter stands among the preceding
+      (pp. 15–16) and is not named in the sentence. The heading is "Roman
+      divinities".
+
+  - id: b1-21b
+    passage: "1 p. 21"
+    volume: bulfinch
+    pages: [33]
+    topics: [myth]
+    story: saturn-in-latium
+    says: >-
+      Saturn was an ancient Italian deity. People tried to identify him
+      with the Greek Cronos and told that after Jupiter dethroned him he
+      fled to Italy, where he reigned during the Golden Age.
+    quotes:
+      - text: "It was attempted to identify him with the Grecian god Cronos, and fabled that after his dethronement by Jupiter, he fled to Italy, where he reigned during what was called the Golden Age."
+        page: 33
+    names: ["Jupiter", "Saturn", "Cronos"]
+    note: >-
+      Roman. Bulfinch presents the story as made up to join two gods. His
+      footnote on p. 16 (scan page 28) says likewise that the Saturn of
+      the Romans was considered the same as Cronos.
+
+  - id: b32-367
+    passage: "32 p. 367–368"
+    volume: bulfinch
+    pages: [379, 380]
+    topics: [worship]
+    says: >-
+      In the reign of one of the Tarquins a woman offered the king nine
+      books for sale, burned three and then three more when he refused,
+      and got the first price for the last three. They held the destinies
+      of the Roman state. They were kept in a stone chest in the temple of
+      Jupiter Capitolinus, and only officers appointed for that duty might
+      look into them.
+    quotes:
+      - text: "In the reign of one of the Tarquins there appeared before the king a woman who offered him nine books for"
+        page: 379
+      - text: "They were kept in the temple of Jupiter Capitolinus, preserved in a stone chest, and allowed to be inspected only by especial officers appointed for that duty"
+        page: 380
+    names: ["Jupiter Capitolinus", "Sibyl", "Tarquins"]
+    note: >-
+      Roman; a legend of the Sibyl, not a deed of the god. The officers
+      consulted the books on great occasions and explained their oracles
+      to the people. Smith (Tarquinius, smith-3, scan page 990) has the
+      same story and names the younger Tarquinius and the vaults of the
+      temple.
+
+  - id: b11-126a
+    passage: "11 p. 126"
+    volume: bulfinch
+    pages: [138]
+    topics: [myth]
+    story: cupid-and-psyche
+    says: >-
+      Cupid flew to heaven and brought his plea before Jupiter. Jupiter
+      listened with favour and pleaded the cause of the lovers with Venus
+      so earnestly that he won her consent.
+    quotes:
+      - text: "presented himself before Jupiter with his supplication. Jupiter lent a favoring ear, and pleaded the cause of the lovers so earnestly with Venus that he won her consent."
+        page: 138
+    names: ["Jupiter", "Cupid", "Venus"]
+    note: >-
+      The lovers are Cupid and Psyche. All names are Roman and no Greek
+      name is set beside Jupiter's; the page does not name an author. The
+      other harvested sources of Jupiter do not have the story.
+
+  - id: b11-126b
+    passage: "11 p. 126"
+    volume: bulfinch
+    pages: [138]
+    topics: [myth]
+    story: cupid-and-psyche
+    says: >-
+      Jupiter sent Mercury to bring Psyche up to the heavenly assembly. He
+      handed her a cup of ambrosia and told her to drink and be immortal;
+      Cupid would never break away from the bond, and the marriage would
+      be perpetual.
+    quotes:
+      - text: "On this he sent Mercury to bring Psyche up to the heavenly assembly, and when she arrived, handing her a cup of ambrosia, he said, \" Drink this, Psyche, and be immortal"
+        page: 138
+      - text: "but these nuptials shall be perpetual"
+        page: 138
+    names: ["Jupiter", "Mercury", "Psyche", "Cupid"]
+    note: >-
+      "He" is Jupiter, from b11-126a. After this the page says that a
+      daughter named Pleasure was born to Cupid and Psyche.
+
+  - id: b2-27
+    passage: "2 p. 27"
+    volume: bulfinch
+    pages: [39]
+    topics: [myth, variant]
+    story: pandora
+    says: >-
+      In another story Jupiter sent Pandora in good faith, to bless man.
+      She had a box with her marriage presents, into which every god had
+      put some blessing. She opened it carelessly and the blessings
+      escaped, all but hope.
+    quotes:
+      - text: "Another story is, that Pandora was sent in good faith, by Jupiter, to bless man"
+        page: 39
+      - text: "the blessings all escaped, hope only excepted"
+        page: 39
+    names: ["Jupiter", "Pandora"]
+    note: >-
+      A story of Zeus under the Roman name. Disagrees with the story told
+      just before it (p. 26–27), where a jar of evils is opened. Bulfinch
+      thinks this one more probable and names no author.
+
+silent:
+  - topic: symbols
+    how: "For Rome. No hit speaks of a symbol of the Roman god; the thunder, the shield and the eagle stand under the Greek gods (1 p. 16)."
+  - topic: domains
+    how: "For Rome. The division of the world with Neptune and Pluto stands under the Greek gods (1 p. 16)."
+  - topic: siblings
+    how: "For Rome. Neptune and Pluto are called his brothers under the Greek gods (1 p. 16)."
+  - topic: consorts
+    how: "For Rome. Juno (Hera) is called his wife under the Greek gods (1 p. 16)."
+  - topic: children
+    how: "For Rome. His children are named in the Greek stories only."
+  - topic: birth
+    how: "For Rome. That Saturn devoured his children and Jupiter escaped stands under the Greek gods (1 p. 16)."
+  - topic: festivals
+    how: "No hit names a festival of the Roman god. The Saturnalia (1 p. 21) are Saturn's."
+  - topic: appearance
+    how: "No hit describes the Roman god."

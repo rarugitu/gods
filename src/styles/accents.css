@@ -1,0 +1,27 @@
+/*
+ * One accent colour per pantheon, as data: `content/data/pantheons.yaml`
+ * gives each pantheon the name of its colour, and the page carries that name
+ * in `data-accent`. A new colour takes one value and one rule here. Every
+ * accent is dark enough to be read as text on the page and on the tinted
+ * surface made from it (tests/unit/design-values.test.ts).
+ */
+:root {
+  --accent-greek: #1f4b7a;
+  --accent-roman: #8a2430;
+  --accent-norse: #245746;
+
+  /* Pages of no pantheon, and a pantheon whose colour is not named here. */
+  --accent: #45484d;
+}
+
+[data-accent="accent-greek"] {
+  --accent: var(--accent-greek);
+}
+
+[data-accent="accent-roman"] {
+  --accent: var(--accent-roman);
+}
+
+[data-accent="accent-norse"] {
+  --accent: var(--accent-norse);
+}

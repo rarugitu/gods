@@ -46,8 +46,6 @@ const InterfaceTextsSchema = z.strictObject({
     relatives: text,
     myths: text,
     variants: text,
-    /** Heading of a variant that has no title of its own. */
-    variant: text,
     /** Mark on a relative that belongs to another version. */
     otherVersion: text,
     image: text,
@@ -77,6 +75,9 @@ const InterfaceTextsSchema = z.strictObject({
     intro: text,
     image: text,
     preview: text,
+    /** In the place of an image that is not chosen yet, and under it. */
+    placeholder: text,
+    placeholderCaption: text,
     states: z.strictObject({
       unwritten: text,
       unapproved: text,

@@ -1,6 +1,6 @@
 # PRD: Numina, a mythology gods website
 
-Status: draft 0.5, 2026-12-23
+Status: draft 0.6, 2026-12-24. Changed from draft 0.5 by the owner's decision of 2026-12-24, in one rule only: pages are approved by a separate checker and the automated checks, and no longer by the owner (sections 2, 5 and 7)
 
 Items marked *(assumed)* were chosen by Claude without an answer from the owner. Everything else is the owner's decision.
 
@@ -17,7 +17,7 @@ These three pantheons are the starting set. More may follow.
 Success means content quality:
 
 - Every published page cites its sources at passage level.
-- Every page is approved by the owner in both languages.
+- Every page is approved in both languages: a separate checker has found every statement supported by its passage, and all checks pass. The owner does not review each page. *(owner, 2026-12-24)*
 - Every image has a recorded origin and licence.
 - The automated checks in section 10 pass on every build. *(assumed)*
 
@@ -49,7 +49,7 @@ The site is not adults-only (18+): all text and images must suit a general audie
 | Search and filter | By name, other spellings, pantheon and domain, plus page text *(assumed)*; works with and without diacritics | 1 |
 | Sources page | Every source in ranked order, with author, translator, year and public-domain basis | 1 |
 | Glossary | Short cited entries for the beings, places and objects that have no page | 1 |
-| About page | Explains how texts and images are made, including that texts are drafted by AI and reviewed by the owner | 1 |
+| About page | Explains how texts and images are made, including that texts are drafted by AI, that a separate AI pass checks each statement against its passage, and that the owner did not review each page | 1 |
 | Other pages | Home, an introduction to each mythology, privacy note *(assumed)* | 1 |
 | Error reports | A link on every page to report an error as a GitHub issue *(assumed)* | 1 |
 | Family trees | One per pantheon. The tree follows the highest-ranked source; other versions appear as dashed links with their source named | 2 |
@@ -80,25 +80,25 @@ Phase 1 goes public in one release. Until all 42 pages are approved, the public 
 - **Old Polish quotes.** The listed Polish translations were printed between 1800 and 1873. Their quotes appear in modern spelling and with the gods' modern names. Where a translator gave a Greek god a Roman name (the *Iliada* of 1800 prints "Jowisz" for Zeus), the quote carries the Greek name in square brackets, so the reader sees that a word was changed. *(brackets assumed)* The Sources page explains this.
 - **Variants.** Where sources disagree, the highest-ranked source gives the main version. The others follow as alternatives, each cited.
 - **Sensitive content.** Violent and sexual myths are stated plainly and briefly, without graphic detail.
-- **Names.** Each god has one main name per language and a list of other spellings (e.g. Odin, Óðinn, Woden). Names are modern: Polish pages use the forms common in modern Polish. The owner settles doubtful cases. *(last sentence assumed)*
+- **Names.** Each god has one main name per language and a list of other spellings (e.g. Odin, Óðinn, Woden). Names are modern: Polish pages use the forms common in modern Polish. Doubtful cases are settled by the recommended option, and the choice is recorded. *(last sentence: owner, 2026-12-24)*
 - **Greek and Roman gods are kept apart.** Many older books call Greek gods by Roman names (Jupiter or Jowisz for Zeus). A page uses the god's own name whatever the book prints: a myth that belongs on a Greek page (section 4) names the Greek god. The citation still points to the passage. *(assumed)*
 
 ### Workflow
 
 1. **Draft.** AI drafts the English page from the text of the listed sources, not from what the model remembers.
 2. **Pre-check.** A second, independent AI pass checks each claim against its quoted source passage and flags doubts.
-3. **Review.** Each claim arrives with the quoted passage it rests on, plus any flags. The owner checks the claims and approves the page.
-4. **Polish.** The Polish page is translated from the approved English page. Its review covers language and name forms only.
-5. **Publish.** A page is ready when both languages are approved. Phase 1 goes public in one release (section 6). Approval is recorded per page and language in the content files. *(record assumed)*
+3. **Approval.** The page counts as approved once the separate check finds every claim supported, no flag is open and all automated checks pass. A review sheet shows each claim with the quoted passage it rests on, as the record of what was checked. Open questions are settled by the recommended option, which is recorded with the question.
+4. **Polish.** The Polish page is translated from the approved English page. A separate AI pass checks it, for language and name forms only, and it is approved in the same way.
+5. **Publish.** A page is ready when both languages are approved. Phase 1 goes public in one release (section 6), and only after the owner's final yes. Approval is recorded per page and language in the content files, with who gave it. *(record assumed)*
 
-The owner is the only person who approves pages, in both languages.
+The owner does not approve single pages, glossary entries or images. An approval given by the checks is recorded as such and is never presented as a review by the owner. *(owner, 2026-12-24)*
 
 **Definition of done** for a page *(assumed)*:
 
 - Every field of the page template is filled, or marked as not known from the sources.
-- Every claim has a citation.
+- Every claim has a citation, and a separate checker has found it supported.
 - The image has its origin and licence recorded.
-- Both languages are approved.
+- Both languages are approved as described above.
 - The checks in section 10 pass.
 
 ## 8. Source policy

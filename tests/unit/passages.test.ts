@@ -696,8 +696,11 @@ test("an answer that is not exact says so: a break in the numbering, an estimate
     approximate: true,
     doubts: [estimate],
   });
-  // Inside the margin of error of the page.
-  assert.deepEqual(cite("3.10", 2).doubts, [estimate]);
+  // Inside the margin of error of the page, but the index has another page.
+  assert.deepEqual(cite("3.10", 2).doubts, [
+    estimate,
+    "the index itself puts metamorphoses 3.10 on scan page 1 of wiersze-2, and only the margin of error of the estimate allows scan page 2",
+  ]);
   // The end of a range that only the margin of error reaches.
   const edge = cite("3.15–22", 2);
   assert.equal(edge.status, "ok");

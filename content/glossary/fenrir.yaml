@@ -1,0 +1,92 @@
+id: fenrir
+kind: being
+term:
+  en: Fenrir
+  pl: Fenrir
+pantheons:
+  - norse
+claims:
+  - id: g1
+    text:
+      en: Fenrir is a wolf, a child of [[norse/loki|Loki]] and the giantess Angrboda.
+      pl: Fenrir to wilk, dziecko [[norse/loki|Lokiego]] i olbrzymki Angrbody.
+    cites:
+      - source: poetic-edda
+        work: hyndluljoth
+        passage: "42"
+        volume: poetic-edda
+        pages:
+          - 270
+        quotes:
+          - text: The wolf did Loki with Angrbotha win
+      - source: prose-edda
+        work: gylfe
+        passage: "34"
+        volume: prose-edda
+        pages:
+          - 99
+        quotes:
+          - text: A giantess in Jotunheim, hight Angerboda. With her he begat three children. The first was the Fenris-wolf
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:9c4f9923a9bf6519
+  - id: g2
+    text:
+      en: When the gods bind him, he bites off the hand of [[norse/tyr|Tyr]].
+      pl: Gdy bogowie go wiążą, odgryza dłoń [[norse/tyr|Tyrowi]].
+    cites:
+      - source: poetic-edda
+        work: lokasenna
+        passage: "1"
+        volume: poetic-edda
+        pages:
+          - 192
+        quotes:
+          - text: Tyr, who had but one hand, was there; the wolf Fenrir had bitten off his other hand when they had bound him.
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:632a730d46d7272f
+  - id: g3
+    text:
+      en: At the end of the world he swallows [[norse/odin|Odin]].
+      pl: Gdy nadchodzi koniec świata, połyka [[norse/odin|Odyna]].
+    cites:
+      - source: prose-edda
+        work: gylfe
+        passage: "56"
+        volume: prose-edda
+        pages:
+          - 150
+          - 151
+        quotes:
+          - text: he advances against the Fenris-wolf.
+            page: 150
+          - text: The wolf swallows Odin, and thus causes his death
+            page: 151
+          - text: over the earth and burns up all the world
+            page: 151
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:88df15a956ef7a1d
+checked:
+  en:
+    date: 2026-12-24
+    fingerprint: sha256:3462be2be9477d95ef5945363aeee1e1202cd14d5b2fb908b5d709ed035ca54d
+  pl:
+    date: 2026-12-24
+    fingerprint: sha256:e124614d813a46641862943bbc895323ce0aad01129eaeb13f9a3378b137b283
+    of: sha256:cc3593e3bf90e6c049063c8e463d6b1a772f1ba5ea6953b91695a6d1690c98d0
+approvals:
+  en:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:3462be2be9477d95ef5945363aeee1e1202cd14d5b2fb908b5d709ed035ca54d
+    with: norse/odin
+  pl:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:e124614d813a46641862943bbc895323ce0aad01129eaeb13f9a3378b137b283
+    with: norse/odin

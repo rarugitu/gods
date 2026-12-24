@@ -1,0 +1,68 @@
+id: titans
+kind: being
+term:
+  en: Titans
+  pl: Tytani
+pantheons:
+  - greek
+claims:
+  - id: g1
+    text:
+      en: "In the *Theogony*, Heaven calls some of his sons Titans in reproach, saying that they strained and did a fearful deed."
+      pl: W *Teogonii* Niebo z wyrzutem nazywa niektórych swoich synów Tytanami, mówiąc, że się wytężyli i dopuścili strasznego czynu.
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "207–210"
+        volume: hesiod-hymns
+        pages: [151]
+        quotes:
+          - text: "But these sons whom he begot himself great"
+          - text: "need to call Titans (Strainers) in reproach, for he said that they strained and did presumptuously"
+          - text: "a fearful deed"
+    check:
+      verdict: supported
+      date: 2026-12-23
+      fingerprint: sha256:bc0f9c7e1c88a3c8
+  - id: g2
+    text:
+      en: "They fight from high Othrys against the gods born of Cronos and Rhea, who fight from Olympus."
+      pl: Z wysokiego Otrysu toczą walkę przeciw bogom zrodzonym z Kronosa i Rei, którzy walczą z Olimpu.
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "629–638"
+        volume: hesiod-hymns
+        pages: [181]
+        quotes:
+          - text: "Titans from high Othrys, but the gods, givers of good, whom rich-haired Rhea bare in union with Cronos, from Olympus"
+          - text: "fighting continually with one another at that time for ten full years"
+    check:
+      verdict: supported
+      date: 2026-12-23
+      fingerprint: sha256:20e2e1e190b10d11
+flags:
+  - note: "Guide, section 4.4, says “Gods do not get entries”, and the Theogony calls these beings “the Titan gods” (629–638, cited on g2). May the Titans have a glossary entry all the same, or should the page explain them in a few words of its own?"
+    by: checker
+    date: 2026-12-23
+    status: resolved
+    answer: "Yes: a group of gods without a page of its own may have an entry (owner, 2026-12-24)."
+checked:
+  en:
+    date: 2026-12-24
+    fingerprint: sha256:fb8178a4320687bdfc142e4a250873dfff2077ae2dabcb5f214c072c8225966b
+  pl:
+    date: 2026-12-24
+    fingerprint: sha256:279037b56084c687b1a0ed37780a08a8409f819c450dc197f6ff0106b9ed0cf2
+    of: sha256:157cdc25938be48ab610f49a3138b134854a2fae127d4d4b118526699c9c8f92
+approvals:
+  en:
+    by: owner
+    date: 2026-12-24
+    fingerprint: sha256:fb8178a4320687bdfc142e4a250873dfff2077ae2dabcb5f214c072c8225966b
+    with: greek/zeus
+  pl:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:279037b56084c687b1a0ed37780a08a8409f819c450dc197f6ff0106b9ed0cf2
+    with: greek/zeus

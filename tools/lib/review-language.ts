@@ -1,5 +1,5 @@
 // The review sheet of a file in a language other than the default one: the
-// language review. The owner checks language and name forms only, so every
+// language review. It is of language and name forms only, so every
 // row sets the text of the default language beside its translation. A text
 // that is not there is shown as a gap, never skipped.
 
@@ -31,7 +31,9 @@ import {
 import {
   GENERATED_NOTE,
   ICON,
+  approvalFault,
   approvalSection,
+  stampText,
   approvalText,
   carriedEntries,
   citationFacts,
@@ -58,7 +60,6 @@ import {
   sectionTitle,
   sentence,
   sheetPath,
-  staleWords,
   statementFlags,
   statementViews,
   statesLine,
@@ -655,18 +656,14 @@ export function renderLanguageSheet(
         `${ICON.warn} **Not written in ${escapeMarkdown(name)} yet**${which}: at least one text is missing, and nothing can be approved.`,
       );
     }
-    const baseState = approvalState(item, base);
+    const baseState = approvalState(model, item, base);
     if (baseState !== "approved") {
       notes.push(
-        `${ICON.warn} **The ${escapeMarkdown(baseName)} text is not approved**${which}${baseState === "stale" ? `: ${approvalText(item, base).replace(`${ICON.warn} `, "")}` : ""}. The ${escapeMarkdown(name)} text is translated from the approved ${escapeMarkdown(baseName)} text, so that one comes first.`,
+        `${ICON.warn} **The ${escapeMarkdown(baseName)} text is not approved**${which}${baseState !== "none" ? `: ${approvalText(model, item, base).replace(`${ICON.warn} `, "")}` : ""}. The ${escapeMarkdown(name)} text is translated from the approved ${escapeMarkdown(baseName)} text, so that one comes first.`,
       );
     }
-    const approval = item.approvals?.[lang];
-    if (approval !== undefined && approvalState(item, lang) === "stale") {
-      notes.push(
-        `${ICON.warn} **Approval stale**${which}: approved on ${approval.date}, but ${staleWords(item, lang)}. It needs your approval again.`,
-      );
-    }
+    const fault = approvalFault(model, item, lang, which);
+    if (fault !== null) notes.push(fault);
     for (const flag of flagsFor(item.flags, lang, base)) {
       if (flag.status === "open") notes.push(`${flagWords(flag)}${which}`);
     }
@@ -682,7 +679,7 @@ export function renderLanguageSheet(
     );
   }
   notes.push(...tally.notes);
-  const baseApproved = approvalState(doc, base) === "approved";
+  const baseApproved = approvalState(model, doc, base) === "approved";
   const flags = [
     ...flagsFor(doc.flags, lang, base),
     ...allViews.flatMap((view) =>
@@ -699,11 +696,12 @@ export function renderLanguageSheet(
     `# ${escapeMarkdown(docTitle(doc, base))}: language review (${escapeMarkdown(name)})`,
     "",
     ...noticeBlock(context),
-    `This sheet is for the owner's review of the **${escapeMarkdown(name)}** text. That review covers **language and name forms only**: the claims and their passages are reviewed on the ${link(`${escapeMarkdown(baseName)} sheet`, linkToSheet(sheet, sheetPath(doc, base)))}. Each row sets the ${escapeMarkdown(baseName)} text beside its translation. The sheet records nothing: ${link("only the owner approves", "#approval")}.`,
+    `This sheet is the record of the language check of the **${escapeMarkdown(name)}** text. That check covers **language and name forms only**: the claims and their passages are on the ${link(`${escapeMarkdown(baseName)} sheet`, linkToSheet(sheet, sheetPath(doc, base)))}. Each row sets the ${escapeMarkdown(baseName)} text beside its translation. The sheet records no approval: ${link("how a text is approved", "#approval")}.`,
     "",
     `- **File:** ${code(doc.key)}, ${link(code(doc.sourceFile), linkToFile(context, sheet, doc.sourceFile))}`,
-    `- **${escapeMarkdown(baseName)} text, which must be approved first:** ${baseApproved ? ICON.ok : ICON.warn} ${approvalText(doc, base).replace(`${ICON.warn} `, "")}`,
+    `- **${escapeMarkdown(baseName)} text, which must be approved first:** ${baseApproved ? ICON.ok : ICON.warn} ${approvalText(model, doc, base).replace(`${ICON.warn} `, "")}`,
     `- **State:** ${statesLine(model, doc)}`,
+    `- **Language check of this very text:** ${stampText(doc, lang)}`,
     `- **Sentences:** ${sentences} · **texts without a ${escapeMarkdown(name)} form:** ${tally.gaps}`,
     `- **Notes of the language check:** ${flags.filter((flag) => flag.status === "open").length} open · ${flags.filter((flag) => flag.status === "resolved").length} answered`,
     `- **Quotes shown on the ${escapeMarkdown(name)} page:** ${shownHere.length}`,
@@ -711,14 +709,14 @@ export function renderLanguageSheet(
     "",
     `## ${anchor("contents")}Contents`,
     "",
-    `- ${link("Needs your attention", "#attention")} (${notes.length})`,
+    `- ${link("Needs attention", "#attention")} (${notes.length})`,
     ...sections.map(
       (section) => `- ${link(escapeMarkdown(section.title), `#${section.id}`)}`,
     ),
     `- ${link("Approval", "#approval")}`,
     `- ${link("Legend", "#legend")}`,
     "",
-    `## ${anchor("attention")}Needs your attention`,
+    `## ${anchor("attention")}Needs attention`,
     "",
   ];
   if (notes.length === 0) {

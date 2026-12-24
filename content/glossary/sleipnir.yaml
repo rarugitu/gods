@@ -1,0 +1,86 @@
+id: sleipnir
+kind: being
+term:
+  en: Sleipnir
+  pl: Sleipnir
+pantheons:
+  - norse
+claims:
+  - id: g1
+    text:
+      en: Sleipnir is the horse of [[norse/odin|Odin]], the best of horses, and has eight feet.
+      pl: Sleipnir to koń [[norse/odin|Odyna]], najlepszy z koni, i ma osiem nóg.
+    cites:
+      - source: poetic-edda
+        work: grimnismol
+        passage: "44"
+        volume: poetic-edda
+        pages:
+          - 142
+        quotes:
+          - text: And Sleipnir the best of steeds
+      - source: prose-edda
+        work: gylfe
+        passage: "15"
+        volume: prose-edda
+        pages:
+          - 81
+        quotes:
+          - text: Sleipner is the best one ; he belongs to Odin, and he has eight feet.
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:90b7018f28671ccb
+  - id: g2
+    text:
+      en: "[[norse/loki|Loki]] bears him as a foal after running with the horse Svadilfari."
+      pl: "[[norse/loki|Loki]] rodzi go jako źrebię po gonitwie z koniem Swadilfarim."
+    cites:
+      - source: poetic-edda
+        work: hyndluljoth
+        passage: "42"
+        volume: poetic-edda
+        pages:
+          - 270
+        quotes:
+          - text: The wolf did Loki with Angrbotha win, And Sleipnir bore he to Svathilfari
+      - source: prose-edda
+        work: gylfe
+        passage: "43"
+        volume: prose-edda
+        pages:
+          - 118
+          - 119
+        quotes:
+          - text: help of his horse, called Svadilfare
+            page: 118
+          - text: But Loke had run such a race with Svadilfare that he some time after bore a foal.
+            page: 119
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:4c25eed9dff27486
+    flags:
+      - note: 'Tense (guide, section 5): a myth is told in the present tense, and this sentence is in the past ("bore").'
+        by: checker
+        date: 2026-12-24
+        status: resolved
+checked:
+  en:
+    date: 2026-12-24
+    fingerprint: sha256:492d37182e2615f1c5ab18c397351527f37b4fbe05b9a40cf372df05e23b5996
+  pl:
+    date: 2026-12-24
+    fingerprint: sha256:6a078ed288c977d737ade4ab41db16a50f20b97cba9164c467c394032f5bacae
+    of: sha256:f299ccfff5f6115473fdc3473cdb098d659b58be57a4016c103bc7d24925134d
+approvals:
+  en:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:492d37182e2615f1c5ab18c397351527f37b4fbe05b9a40cf372df05e23b5996
+    with: norse/odin
+  pl:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:6a078ed288c977d737ade4ab41db16a50f20b97cba9164c467c394032f5bacae
+    with: norse/odin

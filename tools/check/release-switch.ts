@@ -14,8 +14,10 @@
 //   draft        draft build of the fixture with one stale approval laid
 //                over it: every page, the banner exactly on the drafts
 //
-// and two builds that must FAIL: a public build of content with a stale
-// approval, and a public build of content with a format problem.
+// and builds that must FAIL: a public build of content with a stale
+// approval, one of content approved by the checks whose translation no
+// checker has read as it is, one of a page approved by the checks that lacks
+// a part of the template, and one of content with a format problem.
 //
 // What is expected of the fixture is written out below, page by page and
 // word by word, and not worked out by the code of the site. On top of that
@@ -31,10 +33,16 @@ import {
   mkdirSync,
   readFileSync,
   rmSync,
+  writeFileSync,
 } from "node:fs";
 import { join } from "node:path";
 
-import { loadContent } from "../lib/content.ts";
+import {
+  allDocs,
+  fingerprint,
+  loadContent,
+  textFingerprint,
+} from "../lib/content.ts";
 import {
   BUILD_ENV,
   joinBase,
@@ -86,7 +94,12 @@ const RELEASED_PAGES = [
     "testian/testus/",
   ]),
 ].sort();
-const RELEASED_IMAGES = ["images/testus-statue.png"];
+/** The versions of a file 1000 px wide. The stored file is not among them. */
+const RELEASED_IMAGES = [
+  "images/testus-statue.1000.webp",
+  "images/testus-statue.480.webp",
+  "images/testus-statue.960.webp",
+];
 
 const DRAFT_PAGES = [
   ...FRAME,
@@ -110,8 +123,9 @@ const DRAFT_PAGES = [
 ].sort();
 const DRAFT_IMAGES = [
   "images/testia-lamp.svg",
-  "images/testus-statue.png",
-  "images/umbra-shade.svg",
+  ...RELEASED_IMAGES,
+  "images/umbra-shade.480.webp",
+  "images/umbra-shade.600.webp",
 ];
 
 /**
@@ -147,6 +161,9 @@ const DRAFT_BANNERS: Readonly<Record<string, readonly string[]>> = {
   "pl/testian/index.html": ["en:unapproved", "pl:unapproved"],
 };
 
+/** A text inside the image files of the fixture. No built file may hold it. */
+const INSIDE_IMAGES = "a note inside the image file";
+
 /** Words of fixture files that are NOT public. None may be in the released build. */
 const NEVER_RELEASED = [
   // mockish/umbra: approved, but its image is not
@@ -176,6 +193,8 @@ const NEVER_RELEASED = [
   "Is the present tense acceptable here?",
   "not that she still does",
   "A woman counting beside a lamp",
+  // inside the image files, that of a public page included
+  INSIDE_IMAGES,
 ];
 
 /** Words of every fixture file. None may be in the unreleased build. */
@@ -427,7 +446,7 @@ function built(build: Build): string[] {
       ];
 }
 
-function main(): number {
+async function main(): Promise<number> {
   const findings = new Findings();
   const config = loadSiteConfig();
   rmSync(OUT, { recursive: true, force: true });
@@ -447,6 +466,17 @@ function main(): number {
     model.problems.map((problem) => `${problem.file}: ${problem.message}`),
   );
   const options = publicCheckOptions(model);
+  const stored = join(FIXTURE, "content", "images");
+  findings.group(
+    "the large images of the fixture have a text inside, which a build must drop",
+    sameList(
+      "file with that text",
+      filesWith(stored, [INSIDE_IMAGES]).map(
+        (line) => line.split(" ")[0] ?? "",
+      ),
+      [`${stored}/testus-statue.png`, `${stored}/umbra-shade.png`],
+    ),
+  );
 
   // (a) The public build before the release.
   console.log('\nPublic build, released: false ("coming soon")');
@@ -500,10 +530,10 @@ function main(): number {
         ...sameList("image", files.images, RELEASED_IMAGES),
       ],
     );
-    const generic = releasedFiles(model);
+    const generic = await releasedFiles(model);
     findings.group("the generic rule names the same pages and images", [
       ...sameList("page", generic.pages, RELEASED_PAGES),
-      ...sameList("image", generic.images, RELEASED_IMAGES),
+      ...sameList("image", [...generic.images.keys()], RELEASED_IMAGES),
     ]);
     findings.group(
       "no file of it holds a word of a page, entry or image that is not public",
@@ -543,7 +573,7 @@ function main(): number {
       for (const element of scanHtml(
         readFileSync(join(directory, file), "utf8"),
       )) {
-        for (const name of ["href", "src"]) {
+        for (const name of ["href", "src", "srcset"]) {
           const value = element.attributes.get(name) ?? "";
           for (const part of NEVER_LINKED) {
             if (value.includes(part)) {
@@ -570,7 +600,7 @@ function main(): number {
       "no link leads to anything that is not public, and a public entry is linked",
       linked,
     );
-    const result = checkReleased(directory, model, options);
+    const result = await checkReleased(directory, model, options);
     findings.group(
       `the generic rules hold: no draft banner, no "noindex", no text of a file that is not public (${result.needles} looked for)`,
       [
@@ -626,8 +656,13 @@ function main(): number {
       "the generic rules hold",
       builtProblems(
         directory,
-        checkReleased(directory, introModel, publicCheckOptions(introModel))
-          .problems,
+        (
+          await checkReleased(
+            directory,
+            introModel,
+            publicCheckOptions(introModel),
+          )
+        ).problems,
       ),
     );
     findings.group(
@@ -650,6 +685,10 @@ function main(): number {
       ...sameList("page", files.pages, DRAFT_PAGES),
       ...sameList("image", files.images, DRAFT_IMAGES),
     ]);
+    findings.group(
+      "no text from inside an image file is in it",
+      filesWith(directory, [INSIDE_IMAGES]),
+    );
     const banners: string[] = [];
     const noindex: string[] = [];
     for (const file of files.pages) {
@@ -712,6 +751,71 @@ function main(): number {
       ],
     );
   }
+  // An approval by the checks falls with any one of its conditions.
+  const unmet: readonly (readonly [string, string, string, RegExp])[] = [
+    [
+      "a translation without the stamp of a checker",
+      "content/glossary/mock-mountain.yaml",
+      "no checker has stamped this text",
+      /(\nchecked:\n {2}en:\n(?: {4}.*\n)+) {2}pl:\n(?: {4}.*\n)+/,
+    ],
+    [
+      "a missing part of the page template",
+      "content/gods/mockish/umbra.yaml",
+      "parts of the page template missing: myths",
+      /(\nnotKnown: \[.*?)myths, /,
+    ],
+  ];
+  for (const [index, [what, file, reason, cut]] of unmet.entries()) {
+    const root = fixtureCopy(`unmet-${index}`, (copy) => {
+      const path = join(copy, file);
+      const text = readFileSync(path, "utf8");
+      const changed = text.replace(cut, "$1");
+      if (changed === text) throw new Error(`nothing to take out of ${file}`);
+      writeFileSync(path, changed);
+      // `notKnown` is part of the text, so its records are made anew: only
+      // the missing part itself is left to stop the build.
+      let renewed = changed;
+      const doc = allDocs(loadContent(copy)).find(
+        (item) => item.sourceFile === file,
+      );
+      for (const lang of Object.keys(doc?.approvals ?? {})) {
+        if (doc === undefined) break;
+        for (const record of [doc.approvals?.[lang], doc.checked?.[lang]]) {
+          if (record === undefined) continue;
+          renewed = renewed.replaceAll(
+            record.fingerprint,
+            fingerprint(doc, lang),
+          );
+          if ("of" in record && record.of !== undefined) {
+            renewed = renewed.replaceAll(record.of, textFingerprint(doc, lang));
+          }
+        }
+      }
+      writeFileSync(path, renewed);
+    });
+    const result = build(`unmet-${index}`, {
+      released: "true",
+      contentRoot: root,
+    });
+    findings.group(
+      `a released build with an approval by the checks and ${what} fails and says why`,
+      [
+        ...(result.status === 0 ? ["the build succeeded"] : []),
+        ...(result.output.includes(file) &&
+        /approvals? by the checks do(?:es)? not hold/.test(result.output) &&
+        result.output.includes(reason)
+          ? []
+          : [
+              `the output does not name the approval:\n${result.output.trim().split("\n").slice(-8).join("\n")}`,
+            ]),
+        ...(existsSync(result.directory) &&
+        listFiles(result.directory).some((name) => name.endsWith(".html"))
+          ? ["the failed build left pages behind"]
+          : []),
+      ],
+    );
+  }
   const brokenRoot = fixtureCopy("broken", (root) => {
     appendFileSync(
       join(root, "content/gods/testian/testus.yaml"),
@@ -750,5 +854,5 @@ function main(): number {
 }
 
 if (import.meta.main) {
-  process.exitCode = main();
+  process.exitCode = await main();
 }

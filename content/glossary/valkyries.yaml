@@ -1,0 +1,98 @@
+id: valkyries
+kind: being
+term:
+  en: Valkyries
+  pl: walkirie
+pantheons:
+  - norse
+claims:
+  - id: g1
+    text:
+      en: The Valkyries are maidens of [[norse/odin|Odin]] who ride over the earth.
+      pl: Walkirie to panny [[norse/odin|Odyna]], które konno przemierzają ziemię.
+    cites:
+      - source: poetic-edda
+        work: voluspo
+        passage: "31"
+        volume: poetic-edda
+        pages:
+          - 54
+        quotes:
+          - text: Of Herjan’s maidens the list have ye heard, Valkyries ready to ride o’er the earth.
+      - source: poetic-edda
+        work: grimnismol
+        passage: "46"
+        volume: poetic-edda
+        pages:
+          - 143
+        quotes:
+          - text: Herjan and Hjalmberi
+      - source: poetic-edda
+        work: grimnismol
+        passage: "53"
+        volume: poetic-edda
+        pages:
+          - 145
+        quotes:
+          - text: now Othin behold !
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:d06540d6a9425f2a
+  - id: g2
+    text:
+      en: He sends them to every battle, where they choose who is to die and decide the victory.
+      pl: Odyn posyła je na każdą bitwę, a one wybierają tam, kto ma zginąć, i rozstrzygają o zwycięstwie.
+    cites:
+      - source: prose-edda
+        work: gylfe
+        passage: "37"
+        volume: prose-edda
+        pages:
+          - 108
+        quotes:
+          - text: These are called valkyries. Odin sends them to all battles, where they choose those who are to be slain, and rule over the victory.
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:4b24ec4737de4f23
+  - id: g3
+    text:
+      en: In [[glossary:valhalla|Valhalla]] they carry the drink round.
+      pl: W [[glossary:valhalla|Walhalli]] roznoszą napoje.
+    cites:
+      - source: prose-edda
+        work: gylfe
+        passage: "37"
+        volume: prose-edda
+        pages:
+          - 107
+          - 108
+        quotes:
+          - text: There are still others who are to serve in Valhal, bear the drink around
+            page: 107
+          - text: These are called valkyries.
+            page: 108
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:1de30fdd8ac93105
+checked:
+  en:
+    date: 2026-12-24
+    fingerprint: sha256:d9f790fbd68a8fc6bd5792e96c7d5601355a6c2a52896e65e091b54f6e5acb51
+  pl:
+    date: 2026-12-24
+    fingerprint: sha256:59510c50627e07c3aa05fe27dfaa1ab6f5f78bea2a0bb5c997210d5fee596ede
+    of: sha256:38749d0eadb607608df6521b78d3576a0364e1f4df2b80f4d5724b14d7835ec8
+approvals:
+  en:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:d9f790fbd68a8fc6bd5792e96c7d5601355a6c2a52896e65e091b54f6e5acb51
+    with: norse/odin
+  pl:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:59510c50627e07c3aa05fe27dfaa1ab6f5f78bea2a0bb5c997210d5fee596ede
+    with: norse/odin

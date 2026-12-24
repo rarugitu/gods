@@ -17,3 +17,6 @@ playwright/.cache/
 .env.*
 .DS_Store
 *.log
+
+# A file that tools/content/stamp.ts or approve.ts is writing
+.*.yaml.writing

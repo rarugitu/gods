@@ -35,6 +35,7 @@ import type {
   NameForm,
   ResolvedNode,
 } from "../../tools/lib/content.ts";
+import type { ServedImage } from "../../tools/lib/images.ts";
 import type { SiteState } from "../../tools/lib/site.ts";
 import { imageOf, isReady, shortfalls, visibility } from "./visibility.ts";
 import type { Shortfall, Visibility } from "./visibility.ts";
@@ -83,9 +84,24 @@ export function citationSegments(
 /** A quote that the page prints, with the passage it is from. */
 export interface QuoteView {
   readonly text: string;
+  /**
+   * The lines of the quote: several for verse, one for prose. Only the words
+   * a file writes for the page (`shown.<language>.text`) have lines; the line
+   * breaks of a stored passage are those of the scan and mean nothing.
+   */
+  readonly lines: readonly string[];
   /** True for our own translation, which the page marks as ours. */
   readonly ours: boolean;
   readonly citation: readonly CitationSegment[];
+}
+
+/** The lines of a text written for the page; a text of one line stays as it is. */
+export function verseLines(text: string): string[] {
+  const lines = text
+    .split("\n")
+    .map((line) => line.trim())
+    .filter((line) => line !== "");
+  return lines.length > 1 ? lines : [text];
 }
 
 /** A numbered note: the citations of one statement. */
@@ -129,6 +145,8 @@ export interface ViewOptions {
   readonly lang: string;
   /** The word for "translated by" in the language of the page. */
   readonly translatedBy: string;
+  /** The files the build has of every image it shows, by the id of the image. */
+  readonly images: ReadonlyMap<string, ServedImage>;
 }
 
 /** Works through one page: resolves references and numbers the notes. */
@@ -136,6 +154,7 @@ class PageBuilder {
   readonly model: ContentModel;
   readonly state: SiteState;
   readonly lang: string;
+  readonly images: ViewOptions["images"];
   readonly isVisible: Visibility;
   readonly notes: NoteView[] = [];
   readonly drafts: DraftNotice[] = [];
@@ -145,6 +164,7 @@ class PageBuilder {
     this.model = options.model;
     this.state = options.state;
     this.lang = options.lang;
+    this.images = options.images;
     this.words = { translatedBy: options.translatedBy };
     this.isVisible = visibility(options.model, options.state);
   }
@@ -179,9 +199,19 @@ class PageBuilder {
   private quotesOf(cites: readonly Citation[] | undefined): QuoteView[] {
     const quotes: QuoteView[] = [];
     for (const cite of cites ?? []) {
-      for (const quote of shownQuotes(cite, this.lang)) {
-        quotes.push({ ...quote, citation: this.citation(cite) });
-      }
+      const written = (cite.quotes ?? [])
+        .map((quote) => quote.shown?.[this.lang])
+        .filter((shown) => shown !== undefined);
+      shownQuotes(cite, this.lang).forEach((quote, i) => {
+        quotes.push({
+          ...quote,
+          lines:
+            written[i]?.text === undefined
+              ? [quote.text]
+              : verseLines(quote.text),
+          citation: this.citation(cite),
+        });
+      });
     }
     return quotes;
   }
@@ -252,7 +282,11 @@ class PageBuilder {
     const label =
       this.model.foreignLanguages.find((item) => item.id === form.lang)?.label[
         this.lang
-      ] ?? this.model.languages.find((item) => item.code === form.lang)?.name;
+      ] ??
+      // A language of the site: "Polish" on an English page, not "Polski".
+      (this.model.languages.some((item) => item.code === form.lang)
+        ? new Intl.DisplayNames([this.lang], { type: "language" }).of(form.lang)
+        : undefined);
     return {
       text: form.text,
       lang: form.lang,
@@ -283,6 +317,8 @@ export interface NameView {
 export interface LabelledView {
   readonly id: string;
   readonly label: string;
+  /** The site path of the glossary entry of a symbol; null for a plain label. */
+  readonly link: string | null;
   readonly note: NoteView | null;
 }
 
@@ -318,8 +354,18 @@ export interface SectionView {
 }
 
 export interface ImageView {
-  /** The site path of the image file. */
+  /** The site path of the largest file of the image. */
   readonly src: string;
+  /** Every file of the image with its width in pixels; empty when there is one only. */
+  readonly versions: readonly {
+    readonly path: string;
+    readonly width: number;
+  }[];
+  /** The size the page gives the image where it has the room, in CSS pixels. */
+  readonly width: number;
+  readonly height: number;
+  /** How wide the image is shown, for the `sizes` attribute. */
+  readonly sizes: string;
   readonly alt: string;
   readonly title: string;
   readonly creator: string;
@@ -336,8 +382,14 @@ export interface ImageView {
 
 export interface GodView {
   readonly name: string;
+  /** True when the name needs a smaller size to fit (`isLongName`). */
+  readonly longName: boolean;
   readonly group: boolean;
-  readonly pantheon: { readonly name: string; readonly path: string | null };
+  readonly pantheon: {
+    readonly id: string;
+    readonly name: string;
+    readonly path: string | null;
+  };
   readonly original: Part<NameView>;
   readonly otherNames: Part<readonly NameView[]>;
   readonly domains: Part<readonly LabelledView[]>;
@@ -352,17 +404,76 @@ export interface GodView {
   readonly drafts: readonly DraftNotice[];
 }
 
+/**
+ * True for a name with a word of more than six letters. Set in the largest
+ * size such a word is wider than a phone, so the styles give it a size that
+ * follows the room there is (`.long-name`).
+ */
+export function isLongName(name: string): boolean {
+  return name.split(/[\s-]+/u).some((word) => [...word].length > 6);
+}
+
 /** The site path of an image file. Image files have one address for every language. */
-export function imagePath(image: LoadedImage): string {
-  return `/images/${image.file}`;
+export function imagePath(name: string): string {
+  return `/images/${name}`;
+}
+
+/** The height of the tallest artwork: 40rem in design.css, in CSS pixels. */
+const TALLEST = 640;
+
+/**
+ * The size of an artwork on the page before the width of its column limits
+ * it: its own, or smaller if it would be taller than the design allows. The
+ * browser gets it as `width` and `height`, so it keeps the right place free
+ * while the file loads.
+ */
+export function shownSize(size: { width: number; height: number }): {
+  width: number;
+  height: number;
+} {
+  const scale = Math.min(1, TALLEST / size.height);
+  return {
+    width: Math.max(1, Math.round(size.width * scale)),
+    height: Math.max(1, Math.round(size.height * scale)),
+  };
+}
+
+/**
+ * How wide design.css shows an artwork, from which the browser picks a file:
+ * on a desktop the column of 27rem, below that 28rem or the width of the
+ * window without the margins of the page (3rem), each without the white
+ * mount (1.5rem). Never wider than `shownSize`. A test in
+ * tests/browser/design/ compares it with the width on the page.
+ */
+export function imageSizes(width: number): string {
+  return [
+    `(min-width: 60rem) min(25.5rem, ${width}px)`,
+    `(min-width: 31rem) min(26.5rem, ${width}px)`,
+    `min(100vw - 4.5rem, ${width}px)`,
+  ].join(", ");
 }
 
 function imageView(builder: PageBuilder, image: LoadedImage): ImageView {
   const licence = builder.model.licences.find(
     (item) => item.id === image.licence,
   );
+  const served = builder.images.get(image.id);
+  const largest = served?.files.at(-1);
+  if (served === undefined || largest === undefined) {
+    throw new Error(`${image.key}: the build has no file of this image`);
+  }
+  const size = shownSize(served);
   return {
-    src: imagePath(image),
+    src: imagePath(largest.name),
+    versions:
+      served.files.length < 2
+        ? []
+        : served.files.map((file) => ({
+            path: imagePath(file.name),
+            width: file.width,
+          })),
+    ...size,
+    sizes: imageSizes(size.width),
     alt: builder.text(image.alt),
     title: builder.text(image.title),
     creator: builder.text(image.creator),
@@ -404,7 +515,9 @@ export function godView(doc: LoadedGodPage, options: ViewOptions): GodView {
   };
 
   // In the order of the page, which is the order of the notes.
-  const summary = builder.claims(doc.summary, doc.pantheon);
+  const original = part("original", () =>
+    builder.name(doc.original as NameForm),
+  );
 
   const record = imageOf(model, doc);
   const image: Part<ImageView> =
@@ -412,18 +525,15 @@ export function godView(doc: LoadedGodPage, options: ViewOptions): GodView {
       ? { state: status.get("image") === "not-known" ? "not-known" : "missing" }
       : { state: "filled", value: imageView(builder, record) };
 
-  const original = part("original", () =>
-    builder.name(doc.original as NameForm),
-  );
-  const otherNames = part("otherNames", () =>
-    (doc.otherNames ?? []).map((form) => builder.name(form)),
-  );
+  const summary = builder.claims(doc.summary, doc.pantheon);
+
   const domains = part("domains", () =>
     (doc.domains ?? []).map((entry) => {
       const domain = model.domains.find((item) => item.id === entry.domain);
       return {
         id: entry.domain,
         label: domain === undefined ? entry.domain : builder.text(domain.label),
+        link: null,
         note: builder.note(entry.cites, true),
       };
     }),
@@ -432,8 +542,13 @@ export function godView(doc: LoadedGodPage, options: ViewOptions): GodView {
     (doc.symbols ?? []).map((entry) => ({
       id: entry.id,
       label: builder.text(entry.name),
+      link:
+        entry.ref === undefined ? null : builder.link(entry.ref, doc.pantheon),
       note: builder.note(entry.cites, true),
     })),
+  );
+  const otherNames = part("otherNames", () =>
+    (doc.otherNames ?? []).map((form) => builder.name(form)),
   );
   const relatives = part("relatives", () => {
     const groups: {
@@ -505,8 +620,10 @@ export function godView(doc: LoadedGodPage, options: ViewOptions): GodView {
 
   return {
     name,
+    longName: isLongName(name),
     group: doc.type === "group",
     pantheon: {
+      id: doc.pantheon,
       name:
         pantheon === undefined
           ? doc.pantheon

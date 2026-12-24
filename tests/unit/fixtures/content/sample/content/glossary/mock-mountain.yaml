@@ -27,12 +27,19 @@ claims:
       date: 2026-12-23
       fingerprint: sha256:f094d867c861b164
 
+checked:
+  pl:
+    date: 2026-12-23
+    fingerprint: sha256:78276b67e8fa38d940fa9badd660bebefac0690e86205e925ece7069fa70301f
+    of: sha256:a21a5c699caa9656e7a8d56f67b04cdd7b41abd1d91a19c61057f67dc668090a
 approvals:
   en:
+    by: owner
     date: 2026-12-23
     fingerprint: sha256:f2a21520a2448c05326a2ea5ba9f32cac484cb7114db1063ecb661a41f68a99d
     with: testian/testus
   pl:
+    by: checks
     date: 2026-12-23
     fingerprint: sha256:78276b67e8fa38d940fa9badd660bebefac0690e86205e925ece7069fa70301f
     with: testian/testus

@@ -9,6 +9,7 @@ import {
   mkdtempSync,
   readFileSync,
   readdirSync,
+  renameSync,
   rmSync,
   writeFileSync,
 } from "node:fs";
@@ -453,15 +454,18 @@ test("the approvals of the sample match their texts", () => {
     for (const lang of ["en", "pl"]) {
       const file = doc(sample, key);
       assert.equal(
-        approvalState(file, lang),
+        approvalState(sample, file, lang),
         "approved",
         `${key} ${lang}: the fixture should store ${fingerprint(file, lang)}`,
       );
-      assert.equal(isApproved(file, lang), true);
+      assert.equal(isApproved(sample, file, lang), true);
     }
   }
-  assert.equal(approvalState(god(sample, "testian/testia"), "en"), "none");
-  assert.equal(isApproved(god(sample, "testian/testia"), "pl"), false);
+  assert.equal(
+    approvalState(sample, god(sample, "testian/testia"), "en"),
+    "none",
+  );
+  assert.equal(isApproved(sample, god(sample, "testian/testia"), "pl"), false);
 });
 
 test("a change to an approved text makes the approval stale in that language only", () => {
@@ -477,9 +481,9 @@ test("a change to an approved text makes the approval stale in that language onl
   const model = loadContent(root);
   assert.deepEqual(lines(model), []);
   const testus = god(model, "testian/testus");
-  assert.equal(approvalState(testus, "en"), "stale");
-  assert.equal(isApproved(testus, "en"), false);
-  assert.equal(approvalState(testus, "pl"), "approved");
+  assert.equal(approvalState(model, testus, "en"), "stale");
+  assert.equal(isApproved(model, testus, "en"), false);
+  assert.equal(approvalState(model, testus, "pl"), "approved");
 });
 
 test("a page is publishable only when its image is approved too", () => {
@@ -499,7 +503,7 @@ test("a page is publishable only when its image is approved too", () => {
   const model = loadContent(root);
   assert.deepEqual(lines(model), []);
   const changed = god(model, "testian/testus");
-  assert.equal(isApproved(changed, "en"), true);
+  assert.equal(isApproved(model, changed, "en"), true);
   assert.equal(isPublishable(model, changed, "en"), false);
   assert.equal(isPublishable(model, changed, "pl"), true);
 });
@@ -512,8 +516,14 @@ test("a changed image file makes the approval of its record stale", () => {
   );
   const model = loadContent(root);
   assert.deepEqual(lines(model), []);
-  assert.equal(approvalState(doc(model, "image:testus-statue"), "en"), "stale");
-  assert.equal(approvalState(doc(model, "image:testus-statue"), "pl"), "stale");
+  assert.equal(
+    approvalState(model, doc(model, "image:testus-statue"), "en"),
+    "stale",
+  );
+  assert.equal(
+    approvalState(model, doc(model, "image:testus-statue"), "pl"),
+    "stale",
+  );
 });
 
 test("the fingerprint does not depend on the order of keys or the white space of the YAML", () => {
@@ -631,6 +641,7 @@ test("every value of a page changes the fingerprint, except those the format lea
       ]),
       /(^|\.)check\./, // verdicts
       /(^|\.)flags\./, // flags
+      /^checked\./, // the stamps of the checkers
       /^approvals\./, // approvals
       /\.exempt$/, // the reason a claim needs no citation
     ];
@@ -1044,7 +1055,7 @@ test("an unknown key is an error that names the keys allowed", () => {
   assert.equal(top.length, 1);
   assert.match(
     top[0] ?? "",
-    /^content\/gods\/testian\/testus\.yaml:6 colour: unknown key "colour"; the keys allowed here are: id, pantheon, type, name, original, otherNames, domains, symbols, relatives, summary, myths, variants, sections, notKnown, image, flags, approvals$/,
+    /^content\/gods\/testian\/testus\.yaml:6 colour: unknown key "colour"; the keys allowed here are: id, pantheon, type, name, original, otherNames, domains, symbols, relatives, summary, myths, variants, sections, notKnown, image, flags, checked, approvals$/,
   );
 
   const nested = broken(
@@ -1277,7 +1288,7 @@ test("every text of a language is present, or none", () => {
   const found = lines(loadContent(root));
   assert.deepEqual(found, [
     `content/gods/testian/testus.yaml:${lineOf(root, TESTUS, "en: Testus is the first") - 1} summary[0].text: no text in "pl", though the file has "pl" texts (the first is name.pl); a file holds every text of a language, or none`,
-    `content/gods/testian/testus.yaml:${lineOf(root, TESTUS, "approvals:") + 4} approvals.pl: approved in "pl", but the file does not hold every text in "pl"`,
+    `content/gods/testian/testus.yaml:${lineOf(root, TESTUS, "approvals:") + 5} approvals.pl: approved in "pl", but the file does not hold every text in "pl"`,
   ]);
 
   const unknown = broken(
@@ -1659,6 +1670,50 @@ test("relatives, variants and the template marks are checked", () => {
   );
 });
 
+test("a symbol may link to a glossary entry, checked like a relative", () => {
+  const NAME = "    name: { en: checkered staff, pl: laska w kratę }\n";
+  const withRef = (ref: string, name = NAME): ((text: string) => string) =>
+    swap(NAME, `${name}    ref: ${ref}\n`);
+  const symbolProblems = (ref: string, name = NAME): string[] =>
+    broken(TESTUS, withRef(ref, name)).filter((line) =>
+      line.includes("symbols["),
+    );
+  assertOneProblem(
+    symbolProblems("testia"),
+    /symbols\[0\]\.ref: a symbol is a glossary entry \("glossary:<id>"\), not "testia"$/,
+  );
+  assertOneProblem(
+    symbolProblems("page:about"),
+    /symbols\[0\]\.ref: a symbol is a glossary entry/,
+  );
+  assertOneProblem(symbolProblems("glossary:Not An Id"), /symbols\[0\]\.ref: /);
+  // The name is the entry's term, in each language.
+  const mountain = "    name: { en: Mock Mountain, pl: Góra Atrap }\n";
+  assert.deepEqual(symbolProblems("glossary:mock-mountain", mountain), []);
+  assertOneProblem(
+    symbolProblems(
+      "glossary:mock-mountain",
+      "    name: { en: Mock Mountain, pl: Góra Prób }\n",
+    ),
+    /symbols\[0\]\.name\.pl: the symbol is named "Góra Prób", but "glossary:mock-mountain" has the name "Góra Atrap" in "pl"; the two must agree$/,
+  );
+  // An entry that does not exist yet is a note, not a problem.
+  const root = copyOfSample();
+  edit(root, TESTUS, withRef("glossary:staff"));
+  const model = loadContent(root);
+  assert.deepEqual(model.problems, []);
+  assert.ok(
+    model.pending.some(
+      (item) =>
+        item.path === "symbols[0].ref" && item.target === "glossary:staff",
+    ),
+  );
+  assert.equal(
+    god(model, "testian/testus").symbols?.[0]?.ref,
+    "glossary:staff",
+  );
+});
+
 test("verdicts, flags and approvals are checked", () => {
   const note = broken(
     TESTUS,
@@ -1707,7 +1762,7 @@ test("verdicts, flags and approvals are checked", () => {
   const language = broken(
     "content/gods/testian/testia.yaml",
     (text) =>
-      `${text}\napprovals:\n  pl:\n    date: 2026-12-23\n    fingerprint: sha256:${"0".repeat(64)}\n`,
+      `${text}\napprovals:\n  pl:\n    by: owner\n    date: 2026-12-23\n    fingerprint: sha256:${"0".repeat(64)}\n`,
   );
   assertOneProblem(
     language,
@@ -1720,6 +1775,24 @@ test("image records are checked", () => {
   rmSync(join(root, "content/images/testus-statue.png"));
   assert.deepEqual(lines(loadContent(root)), [
     'content/images/testus-statue.yaml:3 file: the image file "testus-statue.png" is not next to its record',
+  ]);
+
+  // Two files that differ in the ending only would share their versions.
+  const renamed = copyOfSample();
+  renameSync(
+    join(renamed, "content/images/testus-statue.png"),
+    join(renamed, "content/images/other.png"),
+  );
+  const record = join(renamed, "content/images/testus-statue.yaml");
+  writeFileSync(
+    record,
+    swap(
+      "file: testus-statue.png\n",
+      "file: other.png\n",
+    )(readFileSync(record, "utf8")),
+  );
+  assert.deepEqual(lines(loadContent(renamed)), [
+    'content/images/testus-statue.yaml:3 file: the image file "other.png" must have the id as its name: "testus-statue" and the ending',
   ]);
 
   const origin = broken(
@@ -1998,11 +2071,11 @@ test("a fourth pantheon and a third language are added with data files and conte
   const testus = god(model, "testian/testus");
   assert.deepEqual(missingLanguages(model, testus), ["de"]);
   assert.equal(
-    isApproved(testus, "en"),
+    isApproved(model, testus, "en"),
     true,
     "an approval survives a new language",
   );
-  assert.equal(isApproved(testus, "pl"), true);
+  assert.equal(isApproved(model, testus, "pl"), true);
 });
 
 test("the new language is checked like the others", () => {

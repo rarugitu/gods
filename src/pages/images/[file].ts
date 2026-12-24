@@ -1,13 +1,14 @@
 // The image files of the content. A build holds the images of the pages it
 // shows and no other: the public build before the release has none, and
-// after it only the images of approved pages, each approved itself.
-
-import { readFileSync } from "node:fs";
-import { dirname, join } from "node:path";
+// after it only the images of approved pages, each approved itself. Of a
+// large image it holds smaller versions, made here, and not the stored file
+// (tools/lib/images.ts).
 
 import type { APIRoute } from "astro";
 
-import { images, model } from "../../lib/content.ts";
+import { cachedBytes } from "../../../tools/lib/images.ts";
+import type { ServedFile } from "../../../tools/lib/images.ts";
+import { servedImages } from "../../lib/content.ts";
 
 const MEDIA_TYPES: Readonly<Record<string, string>> = {
   jpg: "image/jpeg",
@@ -19,18 +20,21 @@ const MEDIA_TYPES: Readonly<Record<string, string>> = {
 };
 
 export function getStaticPaths() {
-  return images.map((image) => ({
-    params: { file: image.file },
-    props: {
-      // The image file stands next to its record.
-      source: join(model.root, dirname(image.sourceFile), image.file),
-    },
-  }));
+  return [...servedImages.values()].flatMap(({ source, files }) =>
+    files.map((file) => ({
+      params: { file: file.name },
+      props: { source, file },
+    })),
+  );
 }
 
-export const GET: APIRoute = ({ props, params }) => {
+export const GET: APIRoute = async ({ props, params }) => {
   const extension = (params["file"] ?? "").split(".").pop() ?? "";
-  return new Response(readFileSync(props["source"] as string), {
+  const bytes = await cachedBytes(
+    props["source"] as string,
+    props["file"] as ServedFile,
+  );
+  return new Response(new Uint8Array(bytes), {
     headers: {
       "Content-Type": MEDIA_TYPES[extension] ?? "application/octet-stream",
     },

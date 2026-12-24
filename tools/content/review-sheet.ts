@@ -1,5 +1,5 @@
-// Makes the review sheets: a page file turned into a Markdown sheet that the
-// owner reads on GitHub to approve the page (docs/PLAN.md, task 2.4;
+// Makes the review sheets: a page file turned into a Markdown sheet that is
+// read on GitHub, the record of what was checked (docs/PLAN.md, task 2.4;
 // review/README.md).
 //
 //   node tools/content/review-sheet.ts <file key>…
@@ -22,8 +22,8 @@
 //
 // The sheet in the default language is the claim review; in another language
 // it is the language review, with both texts side by side. A sheet is a
-// report: this tool writes to no content file and records no approval. Only
-// the owner approves.
+// report: this tool writes to no content file and records no approval
+// (tools/content/approve.ts does).
 
 import {
   existsSync,

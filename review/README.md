@@ -1,22 +1,24 @@
 # Review sheets
 
-A review sheet is a page file turned into a Markdown document that the owner
-reads on GitHub to approve the page. The sheets here are written by
+A review sheet is a page file turned into a Markdown document that anyone can
+read on GitHub: the record of what was checked. The sheets here are written by
 `tools/content/review-sheet.ts`. They are generated: do not edit one by hand,
 the next run overwrites it.
 
 A sheet is a report. The tool writes to no content file and records no
-approval. **Only the owner approves** (see [Approval](#approval)).
+approval. **A sheet is not a sign that the owner reviewed the page** (see
+[Approval](#approval)).
 
 ## The two kinds of sheet
 
-**Claim review**, in the default language (English). The owner checks every
-statement against the quoted passages.
+**Claim review**, in the default language (English): every statement with the
+quoted passages a separate checker compared it with.
 
-- At the top: the state of the page in each language, the counts (statements,
+- At the top: the state of the page in each language, whether a checker has
+  stamped this very text, the counts (statements,
   verdicts, flags, exempt sentences, quotes found) and the fingerprint of the
   text and its evidence.
-- Then **Needs your attention**: everything that is not plainly in order,
+- Then **Needs attention**: everything that is not plainly in order,
   the most serious first, each with a link to its entry. That is every claim
   the checker did not find supported, every stale verdict, every statement
   without a verdict (failing, when the file is already approved), every flag,
@@ -32,12 +34,13 @@ statement against the quoted passages.
   passage word for word, a link to the scan page, the result of looking the
   quote up in the stored text of the scan again, and the checker's verdict.
 - At the end: how the page is approved, with the fingerprint an approval would
-  record, and a legend.
+  record and what an approval by the checks still lacks, and a legend.
 
-**Language review**, in every other language (Polish). The owner checks
-language and name forms only; the claims were approved in English.
+**Language review**, in every other language (Polish). It is of language and
+name forms only; the claims were approved in English.
 
-- At the top: whether the English text is approved (it must be, first), the
+- At the top: whether the English text is approved (it must be, first), whether
+  the language check of this very text is recorded, the
   number of sentences and of missing texts, and the notes of the language
   check.
 - Name forms and titles in both languages, then every sentence in a table with
@@ -126,20 +129,27 @@ tool writes today.
 
 ## Approval
 
-Only the owner approves. No tool and no agent may record an approval that the
-owner did not give, and this tool cannot record one at all.
+The owner does not review each page. By the owner's decision of 2026-12-24 a
+page, a glossary entry, a plain page or an image counts as approved once a
+separate checker has read it, found every statement supported and stamped it
+(`node tools/content/stamp.ts`), and all checks pass. Every approval says who gave it: `by: checks`, or `by: owner` for the few texts the
+owner approved in person.
 
-1. The owner reads the sheet on GitHub. Doubtful claims also come to the owner
-   as questions in the session (PLAN, section 7); the rest is approved from the
-   sheet.
-2. The owner approves in plain words in the session, for example: "I approve
-   the English page of X."
-3. The session then records, in the content file, the date of the approval and
-   the fingerprint that the sheet shows in its approval table. A page's sheet
-   lists the page, the glossary entries it carries and its image; each gets
-   its own record.
+1. The questions that are left are settled by the recommended option, and the
+   answer is written into the flag (`docs/CONTENT-GUIDE.md`, section 17).
+2. The session writes the sheet and takes a last look at it.
+3. It records the approval of each file on the sheet, the page, the glossary
+   entries it carries and its image:
 
-What an approval covers depends on the kind of sheet it was given from
+   ```
+   node tools/content/approve.ts <file key> <lang>
+   ```
+
+   That tool refuses while a condition does not hold and names what is missing.
+   It cannot write `by: owner`. The review sheet tool records nothing at all.
+4. The sheet is written again, so that it shows the approval.
+
+What an approval covers depends on the language
 (`docs/CONTENT-FORMAT.md`, section 10):
 
 - **The claim review (the default language, English).** The fingerprint is
@@ -151,7 +161,7 @@ What an approval covers depends on the kind of sheet it was given from
   text and to those passages, and to no others. If a word of the text or of a
   passage changes afterwards, or a citation is moved to another volume or scan
   page, the fingerprint no longer matches, the approval counts as stale and
-  the build fails until the owner approves again.
+  the build fails until the change is checked and approved again.
 - **The language review (every other language, Polish).** The fingerprint is
   computed from what a reader of the page sees in that language, and from
   nothing else: that review covers language and name forms only. A change to
@@ -164,9 +174,12 @@ are guarded by a rule of the content check instead: a file that carries an
 approval must have, on every statement with citations, a verdict that still
 belongs to the statement as it is. A verdict that is missing, stale or "not
 supported" fails the check there, and the claim sheet lists it under "Needs
-your attention". So a verdict cannot be taken out of an approved file
-unnoticed, and a new verdict on a changed passage does not stand in for the
-owner's approval: the approval stays stale until the owner gives it again.
+attention". An approval by the checks asks for more: every statement, exempt
+sentences included, is "supported", no flag is open, and the stamp of the
+checker belongs to this very text, titles, names and quotes included. It counts
+only while that holds. So a verdict cannot be taken out of an approved file unnoticed, and
+a new verdict on a changed passage does not renew an approval by itself: it
+stays stale until it is given again.
 
 An approval does not reach into other files. A citation is printed with the
 author and the title that `content/data/sources.yaml` gives, and a link is

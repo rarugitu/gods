@@ -15,6 +15,7 @@ sources/
     overrides/<volume>.json    its corrections, each justified by a page image (written by hand)
     index/<volume>.json        the page index of a volume (built by the script, never edited)
     hand-indexes.json          the seals of the indexes written by hand (written by `seal`)
+    excluded/<volume>.json     the text of a volume that is never used (written by hand)
     checks/<source>.md         the sample check of a source; a confirmed scheme must have one
 tools/
   lib/passages.ts              addresses, indexes, resolving, checking a citation
@@ -79,13 +80,15 @@ An address is plain text in one canonical form. `parseAddress` accepts only that
 ```
 address  = item *( "; " item )
 item     = [ work " " ] locator [ "–" end ]
-locator  = level *( "." level )            numbers without leading zeros, from 1
+locator  = level *( "." level )            numbers without leading zeros, from 1;
+                                                          the last may carry a letter ("929a")
          | [ level *( "." level ) " " ] "p. " page        schemes that end in a printed page
          | headword                                         dictionary entries
 ```
 
 - A **work** is named when the source has several (`theogony 453`), or when the scheme says it is always named (`ynglinga-saga 4`). The ids are in `schemes.json`.
 - A **range** is written with an en dash, never a hyphen. The end names only the levels that change: `1.22–47`, `1.605–2.5`, `library 1.6.1–3`. The end must come after the start.
+- A **number with a letter** (`theogony 929a`, `epitome 6.15b`) names a passage that the edition numbers so, because it adds lines to the received count. Only a scheme whose last level says `"lettered": true` in `schemes.json` has them: `hesiod`, `homeric-hymns` and the Epitome of `apollodorus`. The lettered passages stand after their number and before the next: 929, 929a … 929t, 930. So `927–929` ends with line 929, as it always did, `927–930` runs across the lettered lines, and both ends of a range are written in full: `929a–929t`, never `929a–t`. A letter the edition does not print (`929u`) is found nowhere.
 - A **list** is joined by a semicolon and a space: `1.22; 2.5–9`.
 - A **printed page** is arabic or lower-case roman: `11 p. 284`, `iliada-3 p. iv–vi`. A text that is cited by its arabic page numbers has no roman page: `odyseja 11 p. xiv` is a valid address that is found nowhere.
 - A **number** has at most 6 digits. A longer one cannot be read back exactly, and no book has such a line.
@@ -129,6 +132,7 @@ The display forms come from `formatAddress(source, address, "en" | "pl")`: `Ilia
 - `counted` lists pages whose numbers were not read on the page but follow by counting from a neighbour that was read, with every line accounted for.
 - `estimated` lists pages whose numbers are a spread between two pages that were read, because the lines counted between them do not add up (the recognition lost lines). `maxError` is the most lines such a page can be off. `checkCitation` accepts a citation of an estimated page that is at most `maxError` lines from the index, and says that it is an estimate (`approximate`).
 - `breaks` records where the **printed** numbering itself breaks: `[scan page, step]`. A negative step means the numbers step back at that page (some numbers stand for two lines each); a positive one means they jump ahead (some numbers stand for no line). `resolve` gives both pages for a doubled number and says so, and `checkCitation` marks a citation that runs across a break as `approximate`, with the break in words.
+- `lettered` lists the passages whose number has a letter: `[scan page, first, last]`, written with the levels below `division` (`[203, "929a", "929q"]`, `[271, "6.15a", "6.15b"]`). They stand beside the `spans`, which hold whole numbers only. They come from overrides alone: no layout reads them.
 - `entries` (dictionaries): headword to scan pages. `partial: true` means that only some entries are listed, so a headword that is missing cannot be called wrong: `checkCitation` answers `unlisted`. The headwords are written as an address writes them; `verify` refuses any other form.
 
 Part ids made by the build: `book-<n>`, `book-<n>-original`, `argument-<n>`, `notes-<n>`. All others come from the profile.
@@ -162,7 +166,7 @@ Exit status 0 means yes (built, in order, found, citation right); 1 means a find
 
 - `modes` lists the registered modes, the names a profile can use.
 - `build` writes the index of each named volume and prints the build report: every override used, every number that was read but not used, every stretch that is counted or estimated, every break. `--dry-run` prints the report and writes nothing. Read the report; it is the list of places worth a look at the page.
-- `verify` checks the schemes (every example parses and reads back, provisional schemes say what to confirm), rebuilds every index in memory and compares it with the stored file byte for byte, checks every index against itself (pages exist, parts do not overlap, lines run on from page to page except at recorded breaks, books fit the scheme), and reports overrides that the build did not use. For an index written by hand it compares the file with its seal. For every scheme that is `confirmed` it reads the sample check `checks/<source>.md` and fails when the file is missing, has no table of samples, or has a sample with another verdict than "right"; it names the schemes confirmed on fewer than ten samples. It lists stored volumes without an index; with `--complete` that is a failure too.
+- `verify` checks the schemes (every example parses and reads back, provisional schemes say what to confirm), rebuilds every index in memory and compares it with the stored file byte for byte, checks every index against itself (pages exist, parts do not overlap, lines run on from page to page except at recorded breaks, books fit the scheme), and reports overrides that the build did not use. For an index written by hand it compares the file with its seal. It finds every place of `excluded/` in the stored text ([Text that is never used](#text-that-is-never-used)). For every scheme that is `confirmed` it reads the sample check `checks/<source>.md` and fails when the file is missing, has no table of samples, or has a sample with another verdict than "right"; it names the schemes confirmed on fewer than ten samples. It lists stored volumes without an index; with `--complete` that is a failure too.
 - `seal` records the checksum of an index written by hand in `hand-indexes.json`: see [Hand indexes and dictionaries](#hand-indexes-and-dictionaries).
 - `resolve iliada "1.567"` gives volume, scan page, printed page, what the page holds and the translator.
 - `page eneida 424` gives what a scan page holds: `eneida 12.437–462, W. Jakubowski`.
@@ -209,6 +213,32 @@ A citation of an original text names the work, not the source (`source: original
 
 The codes and their severities are in `RULES` of `tools/lib/content-rules-core.ts`.
 
+## Text that is never used
+
+A volume can be free to use and still hold words that are not: those of a translator who is not cleared. `passages/excluded/<volume>.json` lists them, place by place, and the content check and the evidence check refuse a quote taken from one (`quote-excluded`, an error in a draft too).
+
+```json
+{
+  "format": 1,
+  "volume": "juengere-edda",
+  "what": "stanzas translated by Felix Genzmer",
+  "decision": "who decided it, when, and where that is written",
+  "basis": "what the list was made from",
+  "places": [
+    { "page": 135, "what": "stanza 13 of part 2 and its explanation, printed page 128",
+      "sure": "named", "from": "Lob vom Bunlödliebften", "to": "Staldenmet." }
+  ]
+}
+```
+
+- `page` is the scan page; a stretch over a page break is two places. `from` and `to` are its first and last words **as the stored text has them**, recognition errors included. `from` stands once on the page; `to` is its first occurrence after that. `verify` fails when one is not found, so a place cannot stop guarding its text unnoticed.
+- `sure` says how sure it is that the place belongs to the list: `named` (the book names it), `marked` (the book gives a rule, and a note at the place says that it applies), `likely` (the rule applies by all signs, without such a note), `open` (it cannot be told from the volume). **All four are refused**, and the message says which it is. To free a place, take it out of the list, with the reason in the check file of the source.
+- A quote is refused when every place where its words stand on the cited pages touches an excluded stretch, if only by a word; of a quote over a page break, when either half does. A name that stands in the prose of the page as well is not taken from the stanza. Everything else on the page stays usable.
+- A volume with such a list says so in its profile (`"excluded": true`). A list that is missing although the profile asks for it, that cannot be read, or that has a place that is not found, lets no quote of the volume pass, and `verify` fails; it also fails for a list that no profile asks for.
+- The check sees quotes. A statement that rests on an excluded stretch without quoting it, or a passage of the evidence that only retells it, is for the reader of the review sheet to see.
+
+The one list so far is `juengere-edda`: 91 places, described in `checks/juengere-edda.md`.
+
 ## How an index is built
 
 The build reads the stored text of a volume page by page. What it needs to be told is in the volume's **profile**; how the text is laid out and numbered is the work of **modes**; what the build gets wrong is corrected by an **override**.
@@ -238,6 +268,7 @@ The build reads the stored text of a volume page by page. What it needs to be to
 
 - `volume` must be the name of the file.
 - `people`: the names behind the keys this profile uses in `translators` and `by`. Each profile lists its own; the same key must mean the same person in every profile.
+- `excluded`: `true` for a volume that holds text which is never used ([Text that is never used](#text-that-is-never-used)); left out otherwise.
 - `parts`: the parts a person has to name, with their scan pages: title pages, prefaces, essays, glossaries. Each can give a `head`, a word of its heading; the build fails unless that word stands at the top of the part's first page, so a profile cannot drift from the text unnoticed.
 - `text`: one block, or a list of blocks, each for text of one listed work (`source`). A volume without such text has none (`iliada-3`). A block names its `layout`; without one it is `books`. Every other key belongs to the layout and to the modes it uses, and a key that none of them knows is refused.
 
@@ -261,7 +292,7 @@ Layouts:
 - **`latin-loeb-prose`**: a Loeb volume of prose cited by chapter and section (Livy, Plutarch). The running head of a translation page names the chapters and sections of the opening.
 - **`norse-pieces`**: a row of pieces that the profile names one by one (the poems of the Poetic Edda, the parts of the Younger Edda, the books of Saxo, the sagas of the Heimskringla). Nothing is searched for; a numbering mode numbers each piece.
 - **`headed-pieces`**: short numbered pieces, each under a heading of a roman numeral and a title, not always in the order of their numbers (Schmidt's Hyginus). The address is the number of the piece and the printed page.
-- **`dictionary-heads`**: a dictionary in two columns, each under a running head (Smith). The index maps headwords to the scan pages the entry stands on.
+- **`dictionary-heads`**: a dictionary in two columns, each under a running head (Smith). The index maps headwords to the scan pages the entry stands on. A headword is taken on two readings that agree: the line that opens the entry, and either the running head of the page or the running text of the volume, which has the name in ordinary letters.
 
 Separators:
 
@@ -307,11 +338,12 @@ A page that is `read` or `counted` is exact as far as the stored text can tell. 
 - `page` with `class`: `E` empty, `S` short, `V` verse, `P` prose;
 - `page` with `firstLine`: the first number of the page;
 - `page` with `lines`: how many numbers the page takes up;
+- `page` with `lettered`: `{ "<part id>": [first, last] }`, the passages with a letter that the page prints, for a part of the index. Each must follow the whole number it belongs to, and the letters run on from page to page without a gap;
 - `page` with `data`: anything else a mode needs to be told about the page. The mode that reads it says in its module what it means.
 
 Each must give `reason`, what the page shows, and `seen`, which page image was looked at and when. **An override is written only after looking at the page image**, never from the stored text alone and never from memory of the work. The build fails on an override that it did not use, so a correction cannot outlive its cause.
 
-Fourteen overrides are in force in the Polona volumes, all seen on 2026-12-23. The overrides of the other volumes are in their `overrides/<volume>.json` files, each with its reason and the page image that was looked at (334 entries in 23 files on 2026-12-23), and the check file of the source says what they are for.
+Fourteen overrides are in force in the Polona volumes, all seen on 2026-12-23. The overrides of the other volumes are in their `overrides/<volume>.json` files, each with its reason and the page image that was looked at (366 entries on 2026-12-24, those of the Polona volumes included), and the check file of the source says what they are for.
 
 | Volume | Scan page | Override | Why |
 | --- | --- | --- | --- |

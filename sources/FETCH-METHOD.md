@@ -12,7 +12,7 @@ Tasks 1.2 and 1.3 of [`docs/PLAN.md`](../docs/PLAN.md): the method, the trials t
 
 `node tools/sources/verify.ts --complete` passes: 34 of 36 scans stored, 2 without recognised text by plan.
 
-**Three scans are a later printing than `SOURCES.md` states, one scan lacks a leaf, and one has a leaf twice.** See "Printing statements on the title pages" and "Gaps and repeats in the scans" below. Nothing was substituted: every volume is the scan that `SOURCES.md` names.
+**One scan is a later printing than `SOURCES.md` states (`plutarch-1`), one scan lacks a leaf, and one has a leaf twice.** See "Printing statements on the title pages" and "Gaps and repeats in the scans" below. Every volume is the scan that `SOURCES.md` names. By the owner's decision of 2026-12-23 a scan of a later printing is replaced by a scan of a printing from before 1931 with a dated title page, and `SOURCES.md` names the new scan: see "Scans replaced on 2026-12-23".
 
 ## Hosts
 
@@ -82,7 +82,7 @@ Item identifier: the last part of the scan link in `SOURCES.md` (`https://archiv
 How the fetch works (`fetchArchive` in `tools/sources/fetch.ts`, `tools/lib/fetchers.ts`, `tools/lib/djvuxml.ts`):
 
 - **The scan page index is the leaf number of the scan record.** `_djvu.xml` holds exactly one `OBJECT` per leaf with `addToAccessFormats` true, in order, and the number at the end of its `PAGE` value (`poeticedda00edda_0005.djvu`) is that leaf's number. The fetch checks both for every volume: the count, and the leaf number at every position. It stops if either fails. They held for all 26 items.
-- **Indexes may start at 1 and may skip numbers.** The scan record leaves out the colour cards at the ends, tissue leaves, and shots the operator rejected (`Delete`). Those leaves have no page in `text.txt`, and their numbers are passed over. 24 of the 26 volumes start at page 1; `iliad-2` and `juengere-edda` start at 0. The manifest lists the leaves that were left out (`origin.record.leavesLeftOut`). Four rejected leaves were looked at (`heimskringla-1` 44, `bulfinch` 174, `apollodorus-1` 136, `aeneid-1` 106): each is a second or spoiled shot of a page that is also in the scan.
+- **Indexes may start at 1 and may skip numbers.** The scan record leaves out the colour cards at the ends, tissue leaves, and shots the operator rejected (`Delete`). Those leaves have no page in `text.txt`, and their numbers are passed over. 24 of the 26 volumes start at page 1; `iliad-2` and `juengere-edda` start at 0. The manifest lists the leaves that were left out (`origin.record.leavesLeftOut`). Three rejected leaves of the stored scans were looked at (`heimskringla-1` 44, `apollodorus-1` 136, `aeneid-1` 106): each is a second or spoiled shot of a page that is also in the scan. (A fourth, leaf 174 of the Bulfinch scan stored before 2026-12-23, was of the same kind; the scan stored now has no rejected leaf.)
 - **Printed numbers.** Per leaf: the scan record's `pageNumber` if it has one, otherwise the number of `_page_numbers.json`. The manifest says how many came from each (`origin.record.printedNumbers`). The numbers of the scan record are typed by the operator at some leaves and counted on between them, so an unnumbered page inside a run can carry a number (see "Printed numbers" below).
 - **Roman numerals typed as 1, 2, 3.** If the scan record has a run of numbers rising by one, and `_page_numbers.json` reads a roman numeral of the same value on at least three leaves of the run and the same arabic number on none, the whole run is written in roman numerals (capitals). This happened in one volume (`apollodorus-1`, 60 leaves: the introduction, pages v to lxiv).
 - **Text.** Each `LINE` becomes a line, with an empty line between paragraphs. Then the same cleaning as for Polona (`README.md`).
@@ -128,8 +128,8 @@ The raw files of the 26 items are 596 MB. The download log covers 72 of the file
 | `aeneid-1` | `virgilwithenglis01virg` | 618 | 606 | 596 | 576 | 923,108 | en 290, la 279, mixed 7, und 30 |
 | `aeneid-2` | `virgil0002hrus` | 576 | 574 | 566 | 561 | 948,869 | en 262, la 245, mixed 11, und 56 |
 | `fasti-1` | `fastiofovid0001jame` | 404 | 402 | 389 | 375 | 779,678 | en 195, la 165, mixed 9, und 33 |
-| `metamorphoses-1` | `metamorphoses01oviduoft` | 508 | 502 | 488 | 465 | 741,126 | en 233, la 226, mixed 5, und 38 |
-| `metamorphoses-2` | `metamorphoseswit02oviduoft` | 530 | 524 | 506 | 507 | 856,215 | en 273, la 207, mixed 7, und 37 |
+| `metamorphoses-1` | `ovidmetamorphose0000fran_c8d7` | 494 | 492 | 487 | 470 | 727,959 | en 233, la 226, mixed 2, und 31 |
+| `metamorphoses-2` | `ovidmetamorphose0000fran_s4p5` | 516 | 514 | 500 | 502 | 841,590 | en 274, la 207, mixed 2, und 31 |
 | `livy-1` | `livy01livy` | 508 | 502 | 491 | 459 | 766,077 | en 248, la 217, mixed 7, und 30 |
 | `plutarch-1` | `plutarchslives01plutuoft` | 624 | 620 | 613 | 616 | 1,241,152 | en 293, grc 282, mixed 1, und 44 |
 | `poetic-edda` | `poeticedda00edda` | 638 | 636 | 622 | 595 | 916,271 | en 612, und 24 |
@@ -141,26 +141,24 @@ The raw files of the 26 items are 596 MB. The download log covers 72 of the file
 | `smith-1` | `dictionaryofgre01smituoft` | 1124 | 1120 | 1110 | 1102 | 7,371,149 | en 1108, und 12 |
 | `smith-2` | `dictionaryofgree02smituoft` | 1244 | 1240 | 1230 | 1219 | 8,290,143 | en 1226, und 14 |
 | `smith-3` | `dictionaryofgree03smituoft` | 1430 | 1426 | 1416 | 1408 | 9,274,288 | en 1413, und 13 |
-| `bulfinch` | `ageoffableorstor00bulf_0` | 510 | 504 | 494 | 486 | 777,187 | en 487, und 17 |
+| `bulfinch` | `ageoffableorstor00bulfiala` | 510 | 504 | 494 | 483 | 773,238 | en 490, und 14 |
 | `hyginus` | `hyginifabulaeed01hygigoog` | 235 | 235 | 229 | 214 | 485,454 | la 225, und 10 |
 | `juengere-edda` | `diejungereeddamitdemsogeneckel` | 374 | 374 | 369 | 356 | 646,070 | de 367, und 7 |
-| **26 volumes** | | **15,635** | **15,520** | **15,240** | **14,954** | **46,073,822** | |
+| **26 volumes** | | **15,607** | **15,500** | **15,233** | **14,951** | **46,042,081** | |
 
 ### Printing statements on the title pages
 
 The title page and its back were looked at on the page image for every one of the 26 volumes (images at 500 to 1400 pixels width, 2026-12-23). "Leaf" is the scan page index.
 
-**Three scans are not the printing `SOURCES.md` states. This matters for the public-domain rule (`PRD.md` section 8) and is for the owner to decide. The volumes are stored as planned; nothing was changed in `SOURCES.md` or in the plan.**
+**One scan is not the printing `SOURCES.md` states. This matters for the public-domain rule (`PRD.md` section 8). The owner decided on 2026-12-23 to replace such a scan by one of a printing from before 1931; the volumes already replaced are in "Scans replaced on 2026-12-23" below, and their title pages are in the second table.**
 
 | Volume | `SOURCES.md` says | The scan says |
 |---|---|---|
-| `metamorphoses-1` (`metamorphoses01oviduoft`) | "Second edition, 1921" | Title page (leaf 7): "… Cambridge, Massachusetts / Harvard University Press / London / William Heinemann Ltd / MCMLI". Back of the title page (leaf 8): "First printed 1916 / Second edition 1921 / Reprinted 1925, 1928, 1929, 1936, 1939, 1944 / 1946, 1951" and "Printed in Great Britain". **The scan is the 1951 reprint of the second edition** |
-| `metamorphoses-2` (`metamorphoseswit02oviduoft`) | "1939 reprint of the 1916 text" | Title page (leaf 7): "… London / William Heinemann Ltd / Cambridge Massachusetts / Harvard University Press / MCMLVIII". Back (leaf 8): "First published . . . 1916 / Reprinted 1922, 1926, 1929, 1933, 1939 / 1946, 1951, 1958" and "Printed in Great Britain". **The scan is the 1958 reprint** |
 | `plutarch-1` (`plutarchslives01plutuoft`) | "Preface dated 1914; printing year not stated" | Title page (leaf 7): "… London / William Heinemann Ltd / Cambridge, Massachusetts / Harvard University Press / MCMLIX". Back (leaf 8): "First Printed 1914 / Reprinted 1928, 1948, 1959 / Printed in Great Britain". **The printing year is stated: the scan is the 1959 reprint** |
 
-Whether these reprints differ in text from the printings `SOURCES.md` names was not examined.
+Whether the reprints differ in text from the early printings was examined when the replacements were looked for: see "Scans replaced on 2026-12-23".
 
-The other 23 volumes agree with `SOURCES.md`:
+The other 25 volumes agree with `SOURCES.md`:
 
 | Volume | Title page (leaf) | Back of the title page |
 |---|---|---|
@@ -173,6 +171,8 @@ The other 23 volumes agree with `SOURCES.md`:
 | `apollodorus-2` | 9: the same, vol. II, MCMXXI | 10: a library stamp only |
 | `aeneid-1` | 13: London, Heinemann; New York, Putnam; MCMXXX | 14: "To my wife / Printed in Great Britain". Leaf 8: "First printed 1916 / Reprinted 1920, 1922, 1925, 1926, 1927, 1929, 1930 (3 times)" |
 | `aeneid-2` | 7: the same, vol. II, MCMXXX | 8: "First printed 1918 / Reprinted 1922, 1925, 1927, 1929, 1930" |
+| `metamorphoses-1` | 7: London, Heinemann; New York, Putnam; MCMXXIX. Stamp of the Woolwich Public Libraries | 8: "First printed . . . 1916 / Second Edition . . . 1921 / Reprinted . . . 1925, 1928, 1929 / Printed in Great Britain" |
+| `metamorphoses-2` | 7: the same, vol. II, MCMXXIX. The same stamp | 8: "First published . . . 1916 / Reprinted . . . 1922, 1926, 1929 / Printed in Great Britain" |
 | `fasti-1` | 9: Macmillan and Co., Limited, London, 1929 | 10: "Copyright" and "Printed in Great Britain by R. & R. Clark, Limited, Edinburgh" |
 | `livy-1` | 7: Cambridge, Mass., Harvard University Press; London, Heinemann; MCMLXVII | 8: "First printed 1919 / Reprinted 1925, 1939, 1952, 1957, 1961, 1967" |
 | `poetic-edda` | 13: New York, The American-Scandinavian Foundation; London, Humphrey Milford, Oxford University Press; 1923 | 14: "Copyright, 1923, by The American-Scandinavian Foundation" |
@@ -182,11 +182,23 @@ The other 23 volumes agree with `SOURCES.md`:
 | `heimskringla-2` | 5: the same, vol. II, 1844 | 6: printer's line |
 | `heimskringla-3` | 9: the same, vol. III, 1844 | 10: printer's line |
 | `smith-1`, `smith-2`, `smith-3` | 9 in each: Boston, Little, Brown, and Company, 1870 | 10 in each: blank |
-| `bulfinch` | 9: "Third edition. Boston: published by Bazin & Ellsworth, No. 1 Cornhill." **No year on the title page** | 10: "Entered according to Act of Congress in the year 1855, by Thomas Bulfinch…". `SOURCES.md` says "1855, third edition": 1855 is the year of the copyright entry; the scan does not state the year of this printing |
+| `bulfinch` | 11: "The Age of Fable; or, Stories of Gods and Heroes. By Thomas Bulfinch. … Boston: Sanborn, Carter, and Bazin. 1855." No edition is named | 12: "Entered according to Act of Congress in the year 1855, by Thomas Bulfinch, In the Clerk's Office of the District Court of the District of Massachusetts. / Cambridge: Allen & Farnham, printers. / Stereotyped at the Boston Stereotype Foundry." |
 | `hyginus` | 7: Jenae, apud Hermannum Dufft, MDCCCLXXII | 8: blank |
 | `juengere-edda` | 6: Eugen Diederichs Verlag in Jena, no year | 7: "Drittes Tausend" and "Copyright 1925 by Eugen Diederichs Verlag in Jena" |
 
-The scan record's own mark for the title leaf (`origin.record.titleLeafInScanRecord`) is wrong for two volumes: `odyssey-1` (says 24, the title page is 13) and `fasti-1` (says 15, the title page is 9).
+The scan record's own mark for the title leaf (`origin.record.titleLeafInScanRecord`) is wrong for three volumes: `odyssey-1` (says 24, the title page is 13), `fasti-1` (says 15, the title page is 9) and `metamorphoses-1` (says 21, which is the half title before book 1; the title page is 7).
+
+### Scans replaced on 2026-12-23
+
+The owner's decision: a stored scan that is not the printing `SOURCES.md` named is replaced by a scan of a printing from before 1931 whose title page or its back gives the year; where none is found, the volume stays as it is and is not quoted until the owner decides. The Internet Archive was searched for every printing of the volume; the title page and its back of each scan chosen were read on the page image. The volume id stays; `SOURCES.md` and the plan name the new scan; the text was fetched with `fetch.ts <volume> --force`.
+
+| Volume | Was | Is now | Its title page and back | Complete? | Text against the scan it replaces |
+|---|---|---|---|---|---|
+| `metamorphoses-1` | `metamorphoses01oviduoft`, the 1951 reprint | `ovidmetamorphose0000fran_c8d7`, the 1929 reprint of the second edition of 1921 (a copy of the Woolwich Public Libraries) | See the table above | Yes. 494 leaves; the two colour cards (0, 493) are left out. The number read on the page is the scan page less 20 on 414 of the 465 pages from 22 to 486, and no other constant difference shows. Every page of the text has the scan page index it had in the scan before. The publisher's list at the back of the 1951 reprint (11 pages) is not in this printing | Every page from scan page 5 to 487 (front matter and text, English and Latin) was compared word by word with the page of the same index in the 1951 reprint. Five places differed by a whole word; all five were read and are recognition errors of one scan or the other. A difference of a single letter cannot be told from a recognition error this way |
+| `metamorphoses-2` | `metamorphoseswit02oviduoft`, the 1958 reprint | `ovidmetamorphose0000fran_s4p5`, the 1929 reprint of the 1916 text (the companion volume of the same library) | See the table above | Yes. 516 leaves; the two colour cards (0, 515) are left out. The number read on the page is the scan page less 10 on 411 of the 499 pages from 12 to 510, and no other constant difference shows. Every page of the text and of the index has the scan page index it had in the scan before. The publisher's list at the back of the 1958 reprint (10 pages) is not in this printing | Every page from scan page 5 to 437 was compared word by word with the page of the same index in the 1958 reprint. Six places differed by a whole word; all six were read and are recognition errors of one scan or the other. The index of names (two columns) was not compared this way |
+| `bulfinch` | `ageoffableorstor00bulf_0`: "Third edition. Boston: published by Bazin & Ellsworth", no year on the title page; 1855 only in the copyright entry on its back | `ageoffableorstor00bulfiala`, the edition of 1855 (a copy of the University of California, San Diego). It names no edition and is taken as the first: the other scans looked at print "Second edition" (1856) and "Third edition" on their title pages | See the table above | Yes for the work. 510 leaves; two tissue leaves (9, 10) and four cards (508–511) are left out, and no leaf is marked as rejected. The printed number is the scan page less 12 from the preface to the end of the index (scan pages 15–497, printed 3–485) in one run; the printed numbers of thirteen pages were seen on the images. **The back matter differs from the third edition:** this edition has no "List of Illustrative Passages" (two pages in the third edition), its index of names stands on printed pages 480–485 (483–488 there), and an advertisement for the author's *Hebrew Lyrics* follows (scan page 499). The six pages of the index begin with the same entries as in the third edition | Every page from the preface to the end of the Proverbial Expressions (printed pages 3–479) was compared word by word with the page of the same printed number in the scan before. Twelve places differed by a whole word; all twelve were read and are recognition errors of one scan or the other (for example "Borne" for "Rome", a picture caption read or not read). The index of names was not compared this way |
+
+No scan of the first edition of 1916 or of the 1921 printing of volume 1 was found. Of volume 2 an earlier reprint is on the Internet Archive as well (`ovidmetamorphose0000fran`: "MCMXXII" and "First published, 1916 / Reprinted, 1922", read in its recognised text only); the 1929 copy was taken because it is the companion of volume 1, was recognised with a Latin and English model (the 1922 scan with an English one only), and keeps the scan page indexes. The other scans looked at, and what their title pages print, are in the report of the task.
 
 ### Gaps and repeats in the scans
 
@@ -216,8 +228,8 @@ For each of the other 25 volumes two pages were drawn with `node tools/sources/s
 | `aeneid-1` | 51 (27), 571 (545), 350 (324) | Match; tags right (en, en, la) |
 | `aeneid-2` | 46 (34), 538 (526), 328 (316), 282 (270) | Match; tags right (la, und for an index page, la, la) |
 | `fasti-1` | 32 (xxvi, not in the marker), 375 (337), 229 (191), 198 (160) | Match; tags right (en, en, en, la) |
-| `metamorphoses-1` | 40 (20), 469 (449), 285 (265) | Match; tags right (la, en, en) |
-| `metamorphoses-2` | 42 (32), 489 (479), 22 (12), 298 (288) | Match; tags right (la, en for an index page, la, la) |
+| `metamorphoses-1` | 37 (17), 460 (440), 17 (xiii, not in the marker) | Match; tags right (en, la, mixed for a page of the bibliography) |
+| `metamorphoses-2` | 41 (31), 481 (471), 21 (11), 291 (281) | Match; tags right (en, en for an index page, en, en). The draw gave no Latin page; ten Latin pages of the two volumes were seen with their tags in the sample check of the passage index (`passages/checks/metamorphoses.md`), all `la` |
 | `livy-1` | 38 (xxxiv, not in the marker), 465 (425), 283 (243), 242 (202) | Match; tags right (en, en, en, la) |
 | `plutarch-1` | 48 (24), 582 (558) | Match |
 | `prose-edda` | 27 (19), 294 (286) | Match |
@@ -228,7 +240,7 @@ For each of the other 25 volumes two pages were drawn with `node tools/sources/s
 | `smith-1` | 84 (66), 1047 (1029) | Match; columns in the right order |
 | `smith-2` | 92 (78), 1159 (1145) | Match; columns in the right order |
 | `smith-3` | 106 (94), 1334 (1322) | Match; columns in the right order |
-| `bulfinch` | 42 (32), 475 (461) | Match |
+| `bulfinch` | 43 (31), 472 (460) | Match |
 | `hyginus` | 21 (XV), 220 (158) | Match |
 | `juengere-edda` | 30 (23), 350 (341) | Match |
 
@@ -238,7 +250,8 @@ For each of the other 25 volumes two pages were drawn with `node tools/sources/s
 
 - Where both lists give a number for a leaf they agree, in all 26 items, with three exceptions: `apollodorus-1` (22 leaves: arabic in the scan record, roman in `_page_numbers.json`; now written in roman numerals), `saxo` (115 leaves: "xi" against "XI"; the scan record's small letters are kept, and they are what the page prints) and `plutarch-1` (8 leaves of the publisher's list at the back: 1 to 8 against 585 to 592; the scan record is kept).
 - **Roman numerals are not uniform in case.** Small letters in `iliad-1`, `plutarch-1`, `saxo` and `smith-1` (as the scan record has them; `saxo` 47 prints "xxxix"). Capitals in `hyginus` (scan record; page 21 prints "XV"), in `hesiod-hymns`, `fasti-1` and `livy-1` (from `_page_numbers.json`, which writes capitals) and in `apollodorus-1` (rewritten by the fetch; the pages print small letters). Compare roman numbers without regard to case.
-- **A printed number can stand twice in a volume.** Publisher's lists at the back start again at 1 (`iliad-1` from scan page 607, `aeneid-1` 599, `aeneid-2` 565, `metamorphoses-2` 511, `plutarch-1` 609–616, after which the scan record counts on with 593; `heimskringla-3` 410). In `apollodorus-2` the scan record numbers the unnumbered front matter 1 to 6 (scan pages 7–12) before the text starts at 1 on scan page 13. In `poetic-edda` scan pages 292 (blank) and 293 (half title of the second part) carry the counted-on numbers 252 and 253; the pages that print 252 and 253 are 294 and 295. These places are in `printedNumberBreaks`. Of them, `odyssey-1` 333 and `poetic-edda` 294 were confirmed on images or stored text of the pages; the back-matter breaks were read in the stored text only.
+- **A printed number can stand twice in a volume.** Publisher's lists at the back start again at 1 (`iliad-1` from scan page 607, `aeneid-1` 599, `aeneid-2` 565, `plutarch-1` 609–616, after which the scan record counts on with 593; `heimskringla-3` 410). In `apollodorus-2` the scan record numbers the unnumbered front matter 1 to 6 (scan pages 7–12) before the text starts at 1 on scan page 13. In `poetic-edda` scan pages 292 (blank) and 293 (half title of the second part) carry the counted-on numbers 252 and 253; the pages that print 252 and 253 are 294 and 295. These places are in `printedNumberBreaks`. Of them, `odyssey-1` 333 and `poetic-edda` 294 were confirmed on images or stored text of the pages; the back-matter breaks were read in the stored text only.
+- In `metamorphoses-1` the scan record counts on over the leaves after the text: scan pages 488–491 (the printer's imprint and blank leaves) carry 468–471. In `metamorphoses-2` the blank leaves 511–513 carry 501–503.
 - Pages of front matter often have no number in either list although the page prints a roman numeral (`poetic-edda` 27, `hesiod-hymns` 53, `fasti-1` 32, `livy-1` 38). The numeral is in the page text.
 
 ### Digitiser notices removed
@@ -251,13 +264,12 @@ For each of the other 25 volumes two pages were drawn with `node tools/sources/s
 | `heimskringla-3` | `internet-archive-notice` | 7 | 4 |
 | `smith-1`, `smith-2` | `internet-archive-notice` | 8 | 4 each |
 | `smith-3` | `internet-archive-notice` | 6 | 4 |
-| `bulfinch` | `internet-archive-notice` | 5 | 3 |
 | `hyginus` | `google-notice-page` | 1, 2 | 61 |
 | `juengere-edda` | `google-library-stamp` | 8 pages | 14 |
 | `juengere-edda` | `digitized-by-line` | 2, 371 | 2 |
 | `juengere-edda` | `google-logo-line` | 362 pages | 362 |
 
-Nothing was removed from the other 16 volumes. Every page image of `juengere-edda` carries the footer "Digitized by Google / Original from University of Michigan"; the recognition read the logo as a line of its own on 362 pages. The rules match whole lines by exact patterns taken from these scans (`tools/lib/notices.ts`, with unit tests on the real lines). A notice that was misread beyond the patterns stays in the text; none was seen on the pages that were looked at.
+Nothing was removed from the other 17 volumes. Every page image of `juengere-edda` carries the footer "Digitized by Google / Original from University of Michigan"; the recognition read the logo as a line of its own on 362 pages. The rules match whole lines by exact patterns taken from these scans (`tools/lib/notices.ts`, with unit tests on the real lines). A notice that was misread beyond the patterns stays in the text. One is known: scan page 4 of `bulfinch` is the leaf of the Internet Archive, and its four lines are stored as "Digitized by tine Internet Arciiive / in 2007 witii funding from / IVIicrosoft Corporation / littp://www.arcliive.org/details/ageoffableorstorOObulfiala" (the scan stored before 2026-12-23 had the notice read right, and it was removed). The page is outside the work and outside every part of the passage index.
 
 ### What the recognised text is like, volume by volume
 
@@ -267,6 +279,7 @@ Seen on the pages that were compared with their images. Recognition errors are n
 - **Loeb volumes** (`hesiod-hymns`, `iliad-*`, `odyssey-*`, `apollodorus-*`, `aeneid-*`, `metamorphoses-*`, `livy-1`, `plutarch-1`): the original on even scan pages, the translation on odd ones (seen on every image looked at; not proved for every page). Verse line numbers stand at the ends of lines ("… domorum 445"), sheet marks at the foot ("I 2 M 545", "VOL. I. Q"). Critical notes and footnotes stand below the text of their page.
 - **Greek.** `hesiod-hymns` and `odyssey-2`: the Greek pages were recognised as Latin letters and are noise; they are tagged `und` and cannot be quoted. `iliad-1`, `iliad-2`, `odyssey-1`, `apollodorus-1`, `apollodorus-2`, `plutarch-1`: Greek letters, readable, with lines of junk between verse lines where the recognition took accents for a line of text. Greek words inside English text (Smith's *Dictionary*, notes) are mostly noise.
 - `iliad-1`: the line numbers in the outer margin are cut by the scan ("3" for 305).
+- `metamorphoses-1`, `metamorphoses-2`: on some Latin pages the line numbers of the margin stand together as lines of their own, away from their verses (`metamorphoses-1` 34). The blank backs at the ends of the books (`metamorphoses-1` 78, 142, 196, 256, 306, 360, 424; `metamorphoses-2` 72, 128, 188, 236, 308, 372, 438) and some half titles (`metamorphoses-1` 79, 307; `metamorphoses-2` 73, 237) hold lines of noise: the recognition read the print that shows through the paper. The half title "INDEX" of `metamorphoses-2` (439) has no recognised text. A reader pencilled English glosses between the Latin lines of `metamorphoses-2` 310 and 312 (seen on the images; other pages were not searched for them); a few stray marks stand in the text there.
 - `iliad-2`: a black-and-white scan from the Digital Library of India; the two pages looked at are clean.
 - `apollodorus-1`, `apollodorus-2`: a Greek page often holds two or three lines of Greek and a long English note; such pages are tagged `mixed`. A pencilled shelf mark at the foot of a page can be in the text (`apollodorus-1` 19).
 - `fasti-1`: on Latin pages the line numbers stand in the left margin and are recognised as lines of their own; translation pages carry the page number in the running head ("MATUTA AND PORTUNUS 337") and Latin critical notes below the English text.
@@ -275,7 +288,7 @@ Seen on the pages that were compared with their images. Recognition errors are n
 - `saxo`: Old Norse in footnotes is read poorly.
 - `heimskringla-1`, `-2`, `-3`: **the chapter titles are printed in the margin and are not reliable in the text.** They appear either as separate short lines at the top of the page, away from their paragraph (`heimskringla-1` 494: "Chapter / XCVIII. / King / Swend's / marriage."), or joined to the ends of text lines and partly lost (`heimskringla-2` 389: "…ordered the people to be Chapter"; the number XXII is not in the text). The saga number of the margin ("SAGA VII.") is joined to the first line.
 - `smith-1`, `-2`, `-3`: two columns, read left then right on all six pages looked at. The running head of the right column, and on odd pages the page number, stand in the middle of the page text, where the columns meet ("DION. / 1029"). Headwords keep their stress mark as an apostrophe ("EUDO'CIA"). Faint print gives more misreads in places ("nn upright").
-- `bulfinch`: verse quotations keep their lines; sheet marks at the foot ("39 *").
+- `bulfinch`: verse quotations keep their lines; sheet marks at the foot ("33*"). Outside the work the text holds library marks (scan pages 1–3, 504–506), the misread notice of the Internet Archive (4) and, on scan page 501, 127 lines of noise: a printed slip that advertises books for nurses is pasted there sideways (seen on the image). The frontispiece (8) has no text.
 - `hyginus`: Latin throughout, preface and index included; index pages in two columns, read left then right.
 - `juengere-edda`: Fraktur type. The long s is kept as `ſ` or read as "f" ("Befjongefchichte" for "Gefjongeschichte"), line-end hyphens are `⸗` or `-`, and misreads are frequent. The quote search maps `ſ` to "s" but cannot repair an "f".
 - **Indexes** of names and numbers in two-language volumes are tagged `und`, `en` or `mixed`, page by page.
@@ -310,8 +323,8 @@ Three defects of a first form of the line rule were found by the tally below and
 
 | Side | Pages | Tags |
 |---|---|---|
-| Translation (odd) | 3,372 | `en` 3,338; `und` 34: 27 pages with fewer than 40 letters (section titles such as "BOOK VI") and 7 pages where the recognition made noise of a blank page or a plate (`hesiod-hymns` 341, 521; `apollodorus-2` 139; `plutarch-1` 113, 227, 329, 427) |
-| Original (even) | 3,372 | **`en` 0.** `grc` 1,245; `la` 1,339; `mixed` 237 (of them 216 in the two Apollodorus volumes: Greek with long English notes); `und` 551 (of them 516 the noise-Greek pages of `hesiod-hymns` and `odyssey-2`; the rest: pages with fewer than 40 letters, and five pages the recognition made little of) |
+| Translation (odd) | 3,372 | `en` 3,338; `und` 34: 25 pages with fewer than 40 letters (section titles such as "BOOK VI"; in the two volumes of the *Metamorphoses* some of these have no recognised text at all) and 9 pages where the recognition made noise of a blank page, a half title or a plate (`hesiod-hymns` 341, 521; `apollodorus-2` 139; `metamorphoses-1` 79; `metamorphoses-2` 73; `plutarch-1` 113, 227, 329, 427) |
+| Original (even) | 3,372 | **`en` 0.** `grc` 1,245; `la` 1,339; `mixed` 237 (of them 216 in the two Apollodorus volumes: Greek with long English notes); `und` 551 (of them 516 the noise-Greek pages of `hesiod-hymns` and `odyssey-2`; the rest: pages with fewer than 40 letters, five pages the recognition made little of, and the blank backs of `metamorphoses-1` and `metamorphoses-2` named above, read as noise) |
 
 So inside the facing parts every translation page with enough text is `en`, and no page of the original is `en`.
 
@@ -338,7 +351,7 @@ The pages of source 23 (`originals`) are therefore the pages tagged `grc`, `la` 
 
 ## Open points
 
-1. **For the owner:** the three later printings (`metamorphoses-1`, `metamorphoses-2`, `plutarch-1`) and the missing year on Bulfinch's title page: see "Printing statements on the title pages".
+1. **For the owner:** the later printing still stored (`plutarch-1`): see "Printing statements on the title pages". No scan that could replace it was found that the tools can index; the candidates are in the report of the task of 2026-12-23. By the owner's decision the volume is not quoted until the owner decides.
 2. **For the owner:** `odyssey-1` lacks printed pages 309–310. A passage of *Odyssey* 9.76–131 cannot be quoted in full from this scan.
 3. The Polona reader link (`item-view/<id>?page=<n>`) is still untried (task 2.4).
 4. Published quotes need the proofreading against the page image that `PLAN.md` section 7 asks for; for Greek and for Fraktur this is where most corrections will fall.

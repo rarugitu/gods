@@ -163,6 +163,9 @@ export function passageCheckerFromRoot(
           return {
             status: "ok",
             approximate: true,
+            ...(result.wholeVolume === true
+              ? { wholeVolume: query.volume }
+              : {}),
             message: `the passage index puts the passage on scan page ${query.page} of "${query.volume}", but cannot be exact: ${(result.doubts ?? [result.message]).join("; ")}`,
           };
         case "unchecked":
