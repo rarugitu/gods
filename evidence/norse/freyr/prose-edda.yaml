@@ -1,0 +1,247 @@
+god: norse/freyr
+source: prose-edda
+harvested: 2026-12-24
+
+search:
+  - how: "node tools/sources/find.ts norse/freyr --source prose-edda --content text: 31 hits (30 sure, 1 to read), all read in context"
+  - how: "The hit to read, 'Yngve' on scan page 55, is a son of Odin and king in Sweden; the page does not call him Frey"
+  - how: "Read whole, for eight gods at once: The Fooling of Gylfe, its Afterword, Brage's Talk, its Afterword and the Extracts from the Poetical Diction (scan pages 57–227); of the Foreword scan pages 48–54, the other pages by their hits"
+  - how: "Every passage kept here was compared with the same passage of juengere-edda; the result opens each note. Where Anderson's passage is a stanza that Felix Genzmer translated in the German book, the note says that the comparison is not possible"
+  - how: "Passed over as bare mentions: Skirner as 'Frey's messenger' in the binding of the wolf (102), Frey in the lists of two feasts (161, 195), 'Bele's bright slayer' in a stanza of the Elder Edda (153)"
+  - how: "Anderson's own pages (preface, introduction, notes, vocabulary, index) and his footnotes are not harvested here; they belong to edition-notes"
+coverage: full
+unread: ""
+
+passages:
+  # The Fooling of Gylfe. Har, Jafnhar and Thride answer Ganglere (King Gylfe).
+  - id: g24a
+    work: gylfe
+    passage: "24"
+    volume: prose-edda
+    pages: [93, 94]
+    topics: [parents, siblings, appearance]
+    says: >-
+      Njord in Noatun then had two children, a son Frey and a daughter
+      Freyja. They were fair of face and mighty.
+    quotes:
+      - text: "Njord, in Noatun, afterward begat two"
+        page: 93
+      - text: "They were fair of face, and"
+        page: 93
+      - text: "Frey is the most famous of the asas."
+        page: 94
+    names: [Njord, Frey, Freyja, Noatun]
+    note: "Cross-check: juengere-edda gylfaginning 24 (scan page 80) agrees. The mother is not named; the sentence follows the account of Njord's marriage with Skade. The stored text prints his name here as 'Fray'."
+
+  - id: g24b
+    work: gylfe
+    passage: "24"
+    volume: prose-edda
+    pages: [94]
+    topics: [domains, worship]
+    says: >-
+      Frey is the most famous of the asas. He rules over rain and
+      sunshine and over the fruits of the earth. It is good to call on
+      him for harvests and peace. He also governs the wealth of men.
+    quotes:
+      - text: "He rules over rain and sunshine, and over"
+        page: 94
+      - text: "It is good to call on him for harvests and peace. He also sways the wealth of men."
+        page: 94
+    names: [Frey]
+    note: "Cross-check: juengere-edda gylfaginning 24 (scan page 80) agrees. 'He' is Frey, named in the sentence before."
+
+  - id: g38a
+    work: gylfe
+    passage: "38"
+    volume: prose-edda
+    pages: [109]
+    topics: [myth]
+    story: freyr-and-gerd
+    says: >-
+      Gerd was the daughter of Gymer and of Orboda, who was of the race
+      of mountain giants; she was the fairest of all women. Frey sat
+      down in Hlidskjalf, looked over all the worlds and saw her go to a
+      house in the north. When she raised her hands to open the door,
+      sky and sea shone from them. For daring to sit in that holy seat
+      Frey went away full of grief, and he neither spoke, slept nor
+      drank.
+    quotes:
+      - text: "Their daughter was Gerd, the fairest of all women."
+        page: 109
+      - text: "she raised her hands to open the door, both the sky and the sea glistened therefrom"
+        page: 109
+      - text: "Frey went away full of grief. When he came home, he neither spake, slept, nor drank"
+        page: 109
+    names: [Frey, Gerd, Gymer, Hlidskjalf]
+    note: "Cross-check: juengere-edda gylfaginning 37 (scan pages 89, 90) agrees. The stored text breaks the mother's name over a line ('Orbo- da')."
+
+  - id: g38b
+    work: gylfe
+    passage: "38"
+    volume: prose-edda
+    pages: [109, 110]
+    topics: [myth]
+    story: freyr-and-gerd
+    says: >-
+      Njord sent for Skirner, Frey's servant, and told him to ask Frey
+      why he was so angry that he spoke to nobody. Frey said that he had
+      seen a beautiful woman and could not live if he did not get her.
+      He told Skirner to ask for her hand and bring her home, with or
+      without her father's consent.
+    quotes:
+      - text: "Then Njord sent for Skirner, Frey's servant, bade him go to Frey and ask him with whom he was so angry"
+        page: 109
+      - text: "for her sake he had become so filled with grief, that he could not live any longer if he could not get her"
+        page: 110
+    names: [Njord, Frey, Skirner]
+    note: "Cross-check: juengere-edda gylfaginning 37 (scan page 90) agrees. The woman is Gerd (g38a)."
+
+  - id: g38c
+    work: gylfe
+    passage: "38"
+    volume: prose-edda
+    pages: [110]
+    topics: [myth, consorts, symbols]
+    story: freyr-and-gerd
+    says: >-
+      Skirner agreed to go if Frey gave him his sword, which was so good
+      that it fought by itself. Frey gave it. Skirner won Gerd's promise
+      to come after nine nights to Bar-Isle and there hold her wedding
+      with Frey. Frey found the waiting long.
+    quotes:
+      - text: "Frey must give him his sword, that was so excellent that it wielded itself in fight"
+        page: 110
+      - text: "should come to Bar-Isle and there have her wedding with Frey."
+        page: 110
+      - text: "Long is one night, Long are two nights, How can I hold out three?"
+        page: 110
+    names: [Frey, Skirner, Gerd]
+    note: "Cross-check: juengere-edda gylfaginning 37 (scan page 90) agrees (prose; the stanza there is excluded). The stanza is from the Elder Edda (Anderson's footnote: Skirner's Journey, 42), the better source for a quote."
+
+  - id: g38d
+    work: gylfe
+    passage: "38"
+    volume: prose-edda
+    pages: [110, 111]
+    topics: [myth, symbols]
+    story: freyr-and-gerd
+    says: >-
+      Because he had given his sword away, Frey was unarmed when he
+      fought with Bele, and killed him with a hart's horn. He could have
+      killed him with his hand. But he will miss the sword when the sons
+      of Muspel come to the fight.
+    quotes:
+      - text: "This is the reason why Frey was unarmed when he fought with Bele, and slew him with a hart's horn."
+        page: 110
+      - text: "Frey could have slain him with his hand. But the time will come when he will find himself in a worse plight for not having his sword"
+        page: 111
+    names: [Frey, Bele]
+    note: "Cross-check: juengere-edda gylfaginning 37 (scan page 91) agrees. Har answers Ganglere. The fight against Surt is in gylfe 56 (g56a). Who Bele was is not said here."
+
+  - id: g44
+    work: gylfe
+    passage: "44"
+    volume: prose-edda
+    pages: [120]
+    topics: [symbols]
+    says: >-
+      Some dwarfs, the sons of Ivalde, made the ship Skidbladner and
+      gave it to Frey. It has room for all the asas with their weapons
+      and always has a fair wind when the sails are up. It can be folded
+      like a cloth and carried in a pocket.
+    quotes:
+      - text: "Some dwarfs, the sons of Ivalde, made Skidbladner and gave it to Frey."
+        page: 120
+      - text: "Frey can fold it together like a napkin and carry it in his pocket"
+        page: 120
+    names: [Frey, Skidbladner, Ivalde]
+    note: "Cross-check: juengere-edda gylfaginning 43 (scan page 97) agrees. poetical-diction p. 189–191 (p191a) tells how Loke brought the ship from the dwarfs."
+
+  - id: g51c
+    work: gylfe
+    passage: "51"
+    volume: prose-edda
+    pages: [142]
+    topics: [myth, symbols]
+    story: death-of-baldr
+    says: >-
+      To Balder's funeral came first Odin with Frigg, the valkyries and
+      his ravens. Frey rode in a chariot drawn by the boar Gullinburste,
+      or Slidrugtanne. Freyja drove her cats. Many frost-giants and
+      mountain-giants came too. Odin laid the ring Draupner on the pile,
+      and Balder's horse was led to it with all its harness.
+    quotes:
+      - text: "First of all came Odin, accompanied by Frigg and the valky- ries and his ravens."
+        page: 142
+      - text: "Frey came riding in his chariot drawn by the boar called Gullinburste or Slidrugtanne."
+        page: 142
+      - text: "Freyja drove her cats"
+        page: 142
+      - text: "Balder's horse, fully caparisoned, was led to his master's pile."
+        page: 142
+    names:
+      [Balder, Odin, Frigg, Frey, Freyja, Gullinburste, Slidrugtanne, Draupner]
+    note: "Cross-check: juengere-edda gylfaginning 49 (scan page 113) agrees. How he got the boar is in poetical-diction p. 191 (p191a)."
+
+  - id: g56a
+    work: gylfe
+    passage: "56"
+    volume: prose-edda
+    pages: [150, 151]
+    topics: [myth, symbols]
+    story: ragnarok
+    says: >-
+      At Ragnarok Frey fights Surt, and heavy blows are exchanged before
+      Frey falls. He dies because he does not have the good sword that
+      he gave to Skirner.
+    quotes:
+      - text: "Surt, and heavy blows are exchanged ere Frey falls. The cause of his death is that he has not that good sword which he gave to Skirner."
+        page: 151
+    names: [Frey, Surt, Skirner]
+    note: "Cross-check: juengere-edda gylfaginning 51 (scan page 118) agrees. The sentence opens on scan page 150 ('Frey encounters'). How he gave the sword away is in gylfe 38 (g38c). A stanza of the Vala's Prophecy (scan page 153) calls him 'Bele's bright slayer', by Anderson's footnote."
+
+  # Extracts from the Poetical Diction
+  - id: p186
+    work: poetical-diction
+    passage: "p. 186"
+    volume: prose-edda
+    pages: [194]
+    topics: [names]
+    says: >-
+      In the song Haustlong the gods, who grow old and grey without
+      Idun, are called the race of Yngve-Frey.
+    quotes:
+      - text: "All the race Of Yngve-Frey, at the Thing, Grew old and gray"
+        page: 194
+    names: [Yngve-Frey, Idun]
+    note: "Cross-check: juengere-edda skaldskaparmal 22 (scan page 172) agrees (stanza 101: 'die Sippe, edle, Ingwifreys'). The song does not say who Yngve-Frey is; the German editors' note has 'Beinamen des Gottes Frey'. The Yngve of the Foreword (scan page 55) is a son of Odin."
+
+  - id: p191a
+    work: poetical-diction
+    passage: "p. 191"
+    volume: prose-edda
+    pages: [199]
+    topics: [myth, symbols]
+    story: treasures-of-the-gods
+    says: >-
+      Odin, Thor and Frey were the judges. Loke gave Frey the ship
+      Skidbladner, which always has a fair wind and can be folded like a
+      cloth and carried in a pocket. Brok gave him the boar, which runs
+      through air and over sea by night and day faster than any horse,
+      and whose bristles shine so that it is never dark where it is.
+    quotes:
+      - text: "to Frey he gave the boar, stating that it would run through the air and over seas, by night or by day, faster than any horse"
+        page: 199
+      - text: "Skidbladner would always have fair wind as soon as the sails were hoisted"
+        page: 199
+    names: [Frey, Odin, Thor, Loke, Skidbladner, Brok]
+    note: "Cross-check: juengere-edda skaldskaparmal 35 (scan pages 187, 188) agrees. The boar is not named here; at Balder's funeral it is Gullinburste or Slidrugtanne (g51c)."
+
+silent:
+  - topic: birth
+    how: "No passage tells of the birth or childhood."
+  - topic: festivals
+    how: "No passage names a feast held for the god or a date."
+  - topic: children
+    how: "No passage names a child."

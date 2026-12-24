@@ -1,0 +1,1151 @@
+god: norse/thor
+source: poetic-edda
+harvested: 2026-12-24
+
+search:
+  - how: >-
+      node tools/sources/find.ts norse/thor --source poetic-edda --content text:
+      235 hits (235 sure), all read in context. Many stand in Bellows's
+      introductory notes and footnotes, which share the pages of the poems; his
+      words are in edition-notes.yaml.
+  - how: >-
+      Scan pages 41–67, 107–109, 117–242 and 257–291 were read whole (Voluspo,
+      the end of the Vafthruthnismol, Grimnismol, Skirnismol, Harbarthsljoth,
+      Hymiskvitha, Lokasenna, Thrymskvitha, Alvissmol, Baldrs Draumar,
+      Hyndluljoth, Svipdagsmol), so that places where Thor is only "he", "the
+      giant" or a by-name were seen too.
+  - how: >-
+      The rest of the Hovamol and of the Vafthruthnismol, the Rigsthula and the
+      poems about heroes were searched, not read: Thor and all his by-names,
+      Mjollnir, hammer, goat, thunder, Sif, Mothi, Magni, Jorth, Fjorgyn. What
+      they gave there: "Hrungnir's killer" (scan page 436, kept as si15) and
+      other people's names (Thora, Thorsnes).
+  - how: >-
+      Passing mentions left out: harbarthsljoth 10–13, 17, 21, 27, 31–36, 41–46
+      and 51 (threats and short replies between Thor and Harbarth). The thirteen
+      questions of the Alvissmol are kept as one passage (al9).
+coverage: full
+unread: ""
+
+passages:
+  - id: vo26
+    work: voluspo
+    passage: "25–26"
+    volume: poetic-edda
+    pages: [51, 52]
+    topics: [myth, other]
+    story: sleipnir
+    says: >-
+      The gods sat in council to find who had filled the air with venom, or
+      had given Oth's bride to the brood of the giants. Then Thor rose up in
+      swelling rage; he seldom sits when he hears such things. The oaths and
+      the mighty pledges made between them were broken.
+    quotes:
+      - text: "In swelling rage then rose up Thor, — Seldom he sits when he such things hears, — And the oaths were broken, the words and bonds"
+        page: 52
+      - text: "Or had given Oth’s bride to the giants’ brood."
+        page: 51
+    names: ["Thor", "Oth's bride"]
+    note: >-
+      Speaker: a wise-woman (she does not name herself), to Othin (voluspo 28:
+      "Othin, I know where thine eye is hidden"). The stanzas do not say who
+      the other party was or what Thor did. That this is the story of the
+      giant builder, that Oth's bride is Freyja and that Thor slew the giant
+      is Bellows's footnote (edition-notes be-p11); the story is told in the
+      Prose Edda under the label sleipnir.
+
+  - id: vo55
+    work: voluspo
+    passage: "55–56"
+    volume: poetic-edda
+    pages: [63]
+    topics: [myth, parents, names]
+    story: ragnarok
+    says: >-
+      The son of Hlothyn comes and the bright snake gapes to heaven; against
+      the serpent goes Othin's son. The warder of earth smites in anger, and
+      all men must flee from their homes. The son of Fjorgyn goes nine paces
+      and sinks, fearless, slain by the serpent.
+    quotes:
+      - text: "Hither there comes the son of Hlothyn, The bright snake gapes to heaven above; Against the serpent goes Othin’s son."
+        page: 63
+      - text: "In anger smites the warder of earth"
+        page: 63
+      - text: "Nine paces fares the son of Fjorgyn, And, slain by the serpent, fearless he sinks."
+        page: 63
+    names: ["son of Hlothyn", "Othin's son", "the warder of earth", "the son of Fjorgyn"]
+    note: >-
+      Speaker: a wise-woman (she does not name herself), to Othin (voluspo 28:
+      "Othin, I know where thine eye is hidden"). The stanzas do not print the
+      name Thor. harbarthsljoth 56 has "there shall Fjorgyn her son Thor find"
+      and harbarthsljoth 9 "I am Othin's son"; the footnote says that all four
+      phrases mean Thor and that Hlothyn and Fjorgyn are names of his mother
+      Jorth, Earth. The stanzas do not say that the serpent dies: only the
+      footnote does ("after slaying the serpent"); compare hy23 "the worm's
+      destroyer". A line of stanza 55 is lost and Bellows calls both stanzas
+      "clearly in bad shape" (edition-notes be-p23). Lokasenna 58 speaks of a
+      fight with the wolf (lo58).
+
+  - id: va51
+    work: vafthruthnismol
+    passage: "51"
+    volume: poetic-edda
+    pages: [122]
+    topics: [myth, children, symbols, names]
+    story: ragnarok
+    says: >-
+      When the fires of Surt have sunk, Vithar and Vali shall live in the
+      gods' home, and Mothi and Magni shall have Mjollnir when Vingnir falls
+      in fight.
+    quotes:
+      - text: "Mothi and Magni shall Mjollnir have When Vingnir falls in fight."
+        page: 122
+    names: ["Mothi", "Magni", "Mjollnir", "Vingnir"]
+    note: >-
+      Speaker: the giant Vafthruthnir, to Othin, who asked who shall rule the
+      realm of the gods after the end. That Vingnir is Thor, and that Mothi
+      and Magni are his sons, is not said here; the poems have "Magni's
+      father" (harbarthsljoth 9, Thor of himself) and "the father of Mothi"
+      (hymiskvitha 35). The footnote says it plainly.
+
+  - id: gr4
+    work: grimnismol
+    passage: "4"
+    volume: poetic-edda
+    pages: [128]
+    topics: [other]
+    says: >-
+      Hard by the gods and the elves lies a holy land. Thor shall live in
+      Thruthheim until the gods go to destruction.
+    quotes:
+      - text: "And Thor shall ever in Thruthheim dwell, Till the gods to destruction go."
+        page: 128
+    names: ["Thor", "Thruthheim"]
+    note: >-
+      Speaker: Othin under the name Grimnir, bound between two fires, to
+      Agnar, son of King Geirröth. The first dwelling in his list.
+
+  - id: gr24
+    work: grimnismol
+    passage: "24"
+    volume: poetic-edda
+    pages: [133, 134]
+    topics: [other, parents]
+    says: >-
+      Bilskirnir has five hundred and forty rooms. Of all the roofed homes
+      that the speaker has seen, his son's seemed to him the greatest.
+    quotes:
+      - text: "Five hundred rooms and forty there are I ween, in Bilskirnir built;"
+        page: 133
+      - text: "Of all the homes whose roofs I beheld, My son’s the greatest meseemed."
+        page: 134
+    names: ["Bilskirnir"]
+    note: >-
+      Speaker: Othin under the name Grimnir, bound between two fires, to
+      Agnar, son of King Geirröth. So "my son" is Othin's son. The stanza does
+      not name Thor: that Bilskirnir is his house is in the footnote, which
+      calls the stanza "almost certainly an interpolation" (edition-notes
+      be-p93).
+
+  - id: gr29
+    work: grimnismol
+    passage: "29"
+    volume: poetic-edda
+    pages: [136]
+    topics: [other]
+    says: >-
+      Each day Thor shall wade through Kormt and Ormt and the two Kerlaugs,
+      when he goes to give dooms at the ash-tree Yggdrasil; for heaven's
+      bridge burns in flame and the sacred waters seethe.
+    quotes:
+      - text: "Kormt and Ormt and the Kerlaugs twain Shall Thor each day wade through, (When dooms to give he forth shall go To the ash-tree Yggdrasil;)"
+        page: 136
+      - text: "For heaven’s bridge burns all in flame"
+        page: 136
+    names: ["Thor", "Kormt", "Ormt", "Kerlaugs", "Yggdrasil"]
+    note: >-
+      Speaker: Othin under the name Grimnir, bound between two fires, to
+      Agnar, son of King Geirröth. The next stanza says that the gods ride
+      there on their steeds. Bellows thinks lines 3–4 interpolated from it and
+      gives two explanations (edition-notes be-p96).
+
+  - id: ha1
+    work: harbarthsljoth
+    passage: "1–3"
+    volume: poetic-edda
+    pages: [162, 163]
+    topics: [myth, appearance]
+    story: thor-and-harbarth
+    says: >-
+      Thor, on his way back from a journey in the East, comes to a sound with
+      a ferryman and a boat on the other side. The ferryman asks what kind of
+      a peasant is calling over the bay. Thor offers food for the passage: he
+      has a basket on his back, and before he left the house he ate his fill
+      of herrings and porridge.
+    quotes:
+      - text: "Thor was on his way back from a journey in the East, and came to a sound"
+        page: 162
+      - text: "What kind of a peasant is yon"
+        page: 163
+      - text: "A basket I have on my back, and food therein, none better; At leisure I ate, ere the house I left, Of herrings and porridge, so plenty I had."
+        page: 163
+    names: ["Thor"]
+    note: >-
+      Prose, then speech between Thor and the ferryman, who calls himself
+      Harbarth in stanza 10. Harbarth is Othin: he gives the name as his own
+      in grimnismol 49.
+
+  - id: ha4
+    work: harbarthsljoth
+    passage: "4–8"
+    volume: poetic-edda
+    pages: [163, 164]
+    topics: [myth, appearance, parents]
+    story: thor-and-harbarth
+    says: >-
+      The ferryman tells Thor that his homecoming is doleful, for his mother,
+      he thinks, is dead; Thor answers that this is the mightiest grief. The
+      ferryman mocks him: he has not three good dwellings, stands barefoot in
+      a beggar's dress and has no hose. He was told to take over no robbers
+      and stealers of steeds, and asks for his name.
+    quotes:
+      - text: "Doleful thine home-coming is: thy mother, methinks, is dead."
+        page: 163
+      - text: "Barefoot thou standest, and wearest a beggar’s dress; Not even hose dost thou have."
+        page: 164
+    names: ["Thor"]
+    note: >-
+      Speaker: Harbarth (Othin), to Thor, in mockery. That the mother is dead
+      is only the ferryman's taunt; in stanza 56 he says himself that Fjorgyn
+      shall find her son Thor. The footnote names her Jorth, Earth.
+
+  - id: ha9
+    work: harbarthsljoth
+    passage: "9"
+    volume: poetic-edda
+    pages: [164, 165]
+    topics: [myth, parents, siblings, children, names]
+    story: thor-and-harbarth
+    says: >-
+      Thor tells his name and his race, though he is in danger: he is Othin's
+      son, Meili's brother and Magni's father, the strong one of the gods.
+    quotes:
+      - text: "My name indeed shall I tell, though in danger I am"
+        page: 164
+      - text: "I am Othin’s son, Meili’s brother, and Magni’s father, The strong one of the gods; with Thor now speech canst thou get."
+        page: 165
+    names: ["Thor", "Othin", "Meili", "Magni"]
+    note: >-
+      Speaker: Thor, to the ferryman.
+
+  - id: ha14
+    work: harbarthsljoth
+    passage: "14–15"
+    volume: poetic-edda
+    pages: [166]
+    topics: [myth]
+    story: thor-and-hrungnir
+    says: >-
+      Harbarth says that Thor has met no fiercer man since Hrungnir died. Thor
+      answers that he fought with Hrungnir, the haughty giant with a head of
+      stone, felled him and stretched him before him.
+    quotes:
+      - text: "how with Hrungnir I fought, The haughty giant, whose head of stone was made ; And yet I felled him, and stretched him before me."
+        page: 166
+    names: ["Thor", "Hrungnir", "Harbarth"]
+    note: >-
+      Speakers: Harbarth (Othin) and Thor. The first of the boasts with which
+      the two answer each other. Lokasenna 61 and 63 call the hammer
+      "Hrungnir's slayer".
+
+  - id: ha19
+    work: harbarthsljoth
+    passage: "19"
+    volume: poetic-edda
+    pages: [168]
+    topics: [myth, variant]
+    story: skadis-atonement
+    says: >-
+      Thor boasts that he felled the fierce giant Thjazi and hurled the eyes
+      of Alvaldi's son to the hot heavens; these are the mightiest marks of
+      his deeds, which all men since can see.
+    quotes:
+      - text: "Thjazi I felled, the giant fierce, And I hurled the eyes of Alvaldi’s son To the heavens hot above; Of my deeds the mightiest marks are these"
+        page: 168
+    names: ["Thjazi", "Alvaldi's son"]
+    note: >-
+      Speaker: Thor, to Harbarth. Disagrees with prose-edda brage 2
+      (evidence/norse/odin/prose-edda.yaml), where Odin casts Thjasse's eyes
+      into heaven as an atonement to his daughter; and in lokasenna 50 Loki
+      says that he was "first and last" at the fight where Thjazi was caught.
+      The atonement itself is not told here; the label is that of the story of
+      the eyes.
+
+  - id: ha23
+    work: harbarthsljoth
+    passage: "23"
+    volume: poetic-edda
+    pages: [169]
+    topics: [myth, domains]
+    story: thor-and-harbarth
+    says: >-
+      Thor says that he went east and felled the ill-working women of the
+      giants, who went to the mountain. The throng of the giants would be
+      great if all were alive, and there would be no men left in Mithgarth.
+    quotes:
+      - text: "Eastward I fared, of the giants I felled Their ill-working women who went to the mountain ; And large were the giants’ throng if all were alive ; No men would there be in Mithgarth more."
+        page: 169
+    names: ["Mithgarth"]
+    note: >-
+      Speaker: Thor, to Harbarth. The passage gives the reason for his killing
+      of giants: men could not live otherwise.
+
+  - id: ha24
+    work: harbarthsljoth
+    passage: "24–25"
+    volume: poetic-edda
+    pages: [169, 170]
+    topics: [myth, domains]
+    story: thor-and-harbarth
+    says: >-
+      Harbarth says that the nobles who fall in the fight belong to Othin and
+      the race of the thralls to Thor. Thor answers that he would give the
+      gods unequal gifts of men if he had too much might.
+    quotes:
+      - text: "The noble who fall in the fight hath Othin, And Thor hath the race of the thralls."
+        page: 169
+      - text: "Unequal gifts of men wouldst thou give to the gods, If might too much thou shouldst have."
+        page: 170
+    names: ["Othin", "Thor"]
+    note: >-
+      Speaker: Harbarth, who is Othin in disguise, in a contest of insults: no
+      plain statement about worship. The footnote: "Nowhere else is it
+      indicated that Thor has an asylum for dead peasants."
+
+  - id: ha26
+    work: harbarthsljoth
+    passage: "26"
+    volume: poetic-edda
+    pages: [170]
+    topics: [myth]
+    story: thor-and-utgard-loki
+    says: >-
+      Harbarth says that Thor has might enough but never a heart: out of
+      cowardly fear he crawled into a glove and forgot that he was Thor, so
+      afraid that he dared not fart or sneeze lest Fjalar should hear.
+    quotes:
+      - text: "Thor has might enough, but never a heart; For cowardly fear in a glove wast thou fain to crawl, And there forgot thou wast Thor;"
+        page: 170
+      - text: "To fart or sneeze lest Fjalar should hear."
+        page: 170
+    names: ["Thor", "Fjalar"]
+    note: >-
+      Speaker: Harbarth (Othin), to Thor, as an insult. The giant is Fjalar
+      here and Skrymir in lokasenna 62; the footnote explains that both stand
+      for Utgartha-Loki of Snorri's story. The poems do not tell the story
+      itself.
+
+  - id: ha29
+    work: harbarthsljoth
+    passage: "29"
+    volume: poetic-edda
+    pages: [171]
+    topics: [myth]
+    story: thor-and-harbarth
+    says: >-
+      Thor guarded the river in the East where the sons of Svarang sought him.
+      They hurled stones, but had little joy of winning and came to ask him
+      for peace.
+    quotes:
+      - text: "Eastward I was, and the river I guarded well, Where the sons of Svarang sought me there ; Stones did they hurl; small joy did they have of winning"
+        page: 171
+    names: ["Svarang"]
+    note: >-
+      Speaker: Thor, to Harbarth. That the sons of Svarang are giants is a
+      guess of the footnote.
+
+  - id: ha37
+    work: harbarthsljoth
+    passage: "37–39"
+    volume: poetic-edda
+    pages: [172, 173]
+    topics: [myth]
+    story: thor-and-harbarth
+    says: >-
+      Thor slew the brides of the Berserkers in Hlesey, for they were most
+      evil and betrayed all. When Harbarth calls it a shame to slay women, he
+      answers that they were more like she-wolves: they shook his ship,
+      threatened with clubs of iron and drove off Thjalfi.
+    quotes:
+      - text: "In Hlesey the brides of the Berserkers slew I; Most evil they were, and all they betrayed."
+        page: 172
+      - text: "She-wolves they were like, and women but little ;"
+        page: 173
+      - text: "With clubs of iron they threatened, and Thjalfi they drove off."
+        page: 173
+    names: ["Hlesey", "Berserkers", "Thjalfi", "Thor"]
+    note: >-
+      Speakers: Thor and Harbarth. That Thjalfi is Thor's servant is in the
+      footnote.
+
+  - id: ha47
+    work: harbarthsljoth
+    passage: "47–50"
+    volume: poetic-edda
+    pages: [174, 175]
+    topics: [myth, symbols, consorts]
+    story: thor-and-harbarth
+    says: >-
+      Thor threatens to wade the water and strike Harbarth with his hammer.
+      Harbarth answers that Sif has a lover at home, on whom Thor should
+      rather try his strength. Thor calls it a lie; Harbarth says it is the
+      truth.
+    quotes:
+      - text: "If a blow of my hammer thou hast."
+        page: 174
+      - text: "Sif has a lover at home, and him shouldst thou meet ;"
+        page: 174
+      - text: "Thou witless man! Thou liest, I ween."
+        page: 175
+    names: ["Sif"]
+    note: >-
+      Speakers: Thor and Harbarth (Othin). An insult that Thor denies. The
+      lines do not call Sif his wife; hymiskvitha 3, 15 and 35 do. The lover
+      is not named; Loki claims the same of one man in lokasenna 54 (lo54).
+
+  - id: ha52
+    work: harbarthsljoth
+    passage: "52–60"
+    volume: poetic-edda
+    pages: [175, 176, 177]
+    topics: [myth, names, parents, children]
+    story: thor-and-harbarth
+    says: >-
+      Harbarth did not think that Asathor could be hindered by a ferryman.
+      Thor bids him set Magni's father across, but he refuses and sends him
+      the long way round: by the road to the left to Verland, where Fjorgyn
+      shall find her son Thor and show him the road of her children to Othin's
+      realm. Thor says he will pay him for the passage if they ever meet, and
+      Harbarth curses him.
+    quotes:
+      - text: "I thought not ever that Asathor would be hindered By a ferryman thus from faring."
+        page: 175
+      - text: "And there shall Fjorgyn her son Thor find, And the road of her children she shows him to Othin’s realm."
+        page: 176
+      - text: "Get hence where every evil thing shall have thee !"
+        page: 177
+    names: ["Asathor", "Thor", "Magni", "Fjorgyn", "Verland", "Othin"]
+    note: >-
+      Speakers: Harbarth (Othin) and Thor. Fjorgyn is here a woman and Thor's
+      mother; lokasenna 26 has the name for the husband of Frigg. That she is
+      Jorth, Earth, is Bellows's footnote (edition-notes be-p134). One of the
+      two manuscripts gives the last line to Thor.
+
+  - id: hy1
+    work: hymiskvitha
+    passage: "1–3"
+    volume: poetic-edda
+    pages: [179, 180]
+    topics: [myth, names, consorts, parents]
+    story: thor-and-hymir
+    says: >-
+      The gods want to feast in Ægir's hall. The son of Ygg gazes in the eyes
+      of the giant and tells him that he shall make a feast for the gods. The
+      giant, seeking revenge for the toil, bids Sif's mate bring the kettle in
+      which he will brew ale for them all.
+    quotes:
+      - text: "The son of Ygg gazed in his eyes: “For the gods a feast shalt thou forthwith get.”"
+        page: 180
+      - text: "The word-wielder toil for the giant worked, And so revenge on the gods he sought ; He bade Sif’s mate the kettle bring:"
+        page: 180
+    names: ["The son of Ygg", "Sif's mate", "Ægir"]
+    note: >-
+      Narrative stanzas: the poet tells it. Thor is not named: he is
+      "Hlorrithi" in stanza 4 and "Thor" in stanza 24. Ygg is Othin
+      (grimnismol 54). The giant is Ægir by stanza 1.
+
+  - id: hy4
+    work: hymiskvitha
+    passage: "4–7"
+    volume: poetic-edda
+    pages: [180, 181]
+    topics: [myth, names, symbols]
+    story: thor-and-hymir
+    says: >-
+      No god knows where to get such a kettle until Tyr tells Hlorrithi that
+      his father, the wise and fierce Hymir, who lives east of Elivagar at the
+      end of heaven, has one a mile deep. The two go from Asgarth to the home
+      of Egil, who guards the goats with the horns, and on to Hymir's hall.
+    quotes:
+      - text: "There dwells to the east of Elivagar Hymir the wise at the end of heaven; A kettle my father fierce doth own, A mighty vessel a mile in depth."
+        page: 180
+      - text: "From Asgarth came they to Egil’s home; The goats with horns bedecked he guarded ; Then they sped to the hall where Hymir dwelt."
+        page: 181
+    names: ["Hlorrithi", "Tyr", "Hymir", "Egil", "Asgarth", "Elivagar"]
+    note: >-
+      Speaker of the first quote: Tyr, to Hlorrithi, who is Thor (stanza 28
+      has Hlorrithi for the one called Thor in 24). Tyr calls Hymir his
+      father; Bellows notes that he is elsewhere a son of Othin. The stanza
+      does not say whose the goats are; stanza 38 has "Hlorrithi's goats".
+
+  - id: hy8
+    work: hymiskvitha
+    passage: "8–11"
+    volume: poetic-edda
+    pages: [181, 182]
+    topics: [myth, names, domains]
+    story: thor-and-hymir
+    says: >-
+      In the hall is a grandmother with nine hundred heads, and a fair woman
+      who brings beer and hides the two guests under the kettle, for her mate
+      is often grim to guests. Hymir comes late from the hunt with icicles in
+      his beard. She tells him that his son has come, and with him the foeman
+      of Hroth, the friend of mankind, whom they call Veur.
+    quotes:
+      - text: "Hail to thee, Hymir! good thoughts mayst thou have ;"
+        page: 182
+      - text: "And with him fares the foeman of Hroth, The friend of mankind, and Veur they call him."
+        page: 182
+    names: ["Hymir", "Veur", "Hroth"]
+    note: >-
+      Speaker of the quotes: Hymir's mate, Tyr's mother by stanzas 8 and 9.
+      Veur is Thor: stanza 22 calls Veur "the kinsman of Othin", and stanza 24
+      names Thor as the one with the line; the footnote says so. Nothing is
+      known of Hroth (footnote).
+
+  - id: hy12
+    work: hymiskvitha
+    passage: "12–16"
+    volume: poetic-edda
+    pages: [183]
+    topics: [myth, consorts, appearance]
+    story: thor-and-hymir
+    says: >-
+      At the giant's glance the beam breaks, and of the kettles that fall only
+      one stays whole. The two come forth, and Hymir sees the foeman of the
+      giantess on his floor. He has three steers boiled, and the husband of
+      Sif eats two of them alone before he sleeps. The next evening, Hymir
+      says, the three of them must eat what they hunt.
+    quotes:
+      - text: "Much sorrow his heart foretold when he saw The giantess’ foeman come forth on the floor;"
+        page: 183
+      - text: "The husband of Sif, ere to sleep he went, Alone two oxen of Hymir’s ate."
+        page: 183
+    names: ["husband of Sif", "Hymir", "Hlorrithi"]
+    note: >-
+      Narrative stanzas: the poet tells it. Stanza 16 stands in broken
+      half-lines in the stored text; it has "Hlorrithi's meal". Another great
+      meal: th22.
+
+  - id: hy17
+    work: hymiskvitha
+    passage: "17–22"
+    volume: poetic-edda
+    pages: [184, 185]
+    topics: [myth, names]
+    story: thor-and-hymir
+    says: >-
+      Veur wants to row out to sea if the giant gives him bait. Hymir sends
+      him to the herd, and he breaks off the head of a black ox. The lord of
+      the goats bids the giant row farther out, but he has little will to.
+      Hymir pulls up two whales at one cast; in the stern the kinsman of Othin
+      prepares his line.
+    quotes:
+      - text: "From the beast the slayer of giants broke The fortress high of his double horns."
+        page: 184
+      - text: "The lord of the goats bade the ape-begotten Farther to steer the steed of the rollers;"
+        page: 185
+      - text: "In the stern the kinsman of Othin sat, And Veur with cunning his cast prepared."
+        page: 185
+    names: ["Veur", "slayer of giants", "lord of the goats", "kinsman of Othin", "Hymir"]
+    note: >-
+      Narrative stanzas: the poet tells it. "The fortress of the horns" is the
+      head of the ox: stanza 23 has "the head of the ox".
+
+  - id: hy23
+    work: hymiskvitha
+    passage: "23–25"
+    volume: poetic-edda
+    pages: [185, 186]
+    topics: [myth, names, symbols, domains]
+    story: thor-and-hymir
+    says: >-
+      The warder of men, the worm's destroyer, baits his hook with the head of
+      the ox, and the girdler of the whole earth, the foe of the gods, gapes
+      at it. Thor pulls the venomous serpent up to the boat and strikes its
+      head with his hammer. The monsters roar, the rocks resound and the old
+      earth shakes; then the fish sinks into the sea.
+    quotes:
+      - text: "The warder of men, the worm’s destroyer, Fixed on his hook the head of the ox; There gaped at the bait the foe of the gods, The girdler of all the earth beneath."
+        page: 185
+      - text: "The venomous serpent swiftly up To the boat did Thor, the bold one, pull; With his hammer the loathly hill of the hair Of the brother of Fenrir he smote from above."
+        page: 186
+      - text: "Then sank the fish in the sea forthwith."
+        page: 186
+    names: ["The warder of men", "the worm's destroyer", "Thor", "the brother of Fenrir"]
+    note: >-
+      Narrative stanzas: the poet tells it. The stanzas do not print the
+      serpent's name; the footnote has Mithgarthsorm. They do not say whether
+      it lives or dies. In Snorri's version, by the footnote, Hymir cuts the
+      line (edition-notes be-p146); a line or more may be lost here.
+
+  - id: hy26
+    work: hymiskvitha
+    passage: "26–28"
+    volume: poetic-edda
+    pages: [186, 187]
+    topics: [myth]
+    story: thor-and-hymir
+    says: >-
+      They row back, the giant joyless and speechless. Hymir offers his guest
+      half of the work: to make the boat fast or to carry the whales home.
+      Hlorrithi grips the stem, lifts the boat with the water in it and
+      carries it with oars, bailer and whales to the giant's house.
+    quotes:
+      - text: "Hlorrithi stood and the stem he gripped, And the sea-horse with water awash he lifted ; Oars and bailer and all he bore With the surf-swine home to the giant’s house."
+        page: 187
+    names: ["Hlorrithi", "Hymir"]
+    note: >-
+      Narrative stanzas: the poet tells it. "Sea-horse" is the boat and
+      "surf-swine" the whales (footnote).
+
+  - id: hy29
+    work: hymiskvitha
+    passage: "29–32"
+    volume: poetic-edda
+    pages: [187, 188]
+    topics: [myth]
+    story: thor-and-hymir
+    says: >-
+      The stubborn giant will call no one strong who cannot break his cup.
+      Hlorrithi throws the glass through the pillars of stone, but it stays
+      whole. The giant's fair loved one gives him the advice to strike Hymir's
+      skull, which is harder than glass. The goats' mighty ruler does so with
+      all the strength of a god: the head stays whole and the cup is
+      shattered.
+    quotes:
+      - text: "None truly strong, though stoutly he rowed, Would he call save one who could break the cup."
+        page: 187
+      - text: "Smite the skull of Hymir, heavy with food, For harder it is than ever was glass."
+        page: 188
+      - text: "The goats’ mighty ruler"
+        page: 188
+    names: ["Hlorrithi", "Thor", "Hymir", "The goats' mighty ruler"]
+    note: >-
+      Narrative stanzas: the poet tells it. The second quote is spoken by the
+      giant's loved one, to Thor. Stanza 32 stands in broken half-lines in the
+      stored text, so its quote is short: "then rose on his knee, And with all
+      the strength of a god he struck".
+
+  - id: hy33
+    work: hymiskvitha
+    passage: "33–35"
+    volume: poetic-edda
+    pages: [188]
+    topics: [myth, names, consorts, children]
+    story: thor-and-hymir
+    says: >-
+      Hymir mourns his cup and lets them have the kettle if they can carry it
+      out. Tyr tries twice to move it, in vain. The father of Mothi seizes the
+      rim; Sif's husband lifts the kettle on his head, and the handles clatter
+      about his heels.
+    quotes:
+      - text: "The father of Mothi the rim seized firm"
+        page: 188
+      - text: "Up on his head Sif’s husband raised it, And about his heels the handles clattered."
+        page: 188
+    names: ["The father of Mothi", "Sif's husband", "Tyr", "Hymir"]
+    note: >-
+      Narrative stanzas: the poet tells it. Both by-names are Thor: the
+      footnote says so, and stanzas 36 and 37 go on with "the son of Othin"
+      and Mjollnir.
+
+  - id: hy36
+    work: hymiskvitha
+    passage: "36–37"
+    volume: poetic-edda
+    pages: [189]
+    topics: [myth, symbols, parents]
+    story: thor-and-hymir
+    says: >-
+      Soon the son of Othin looks back and sees Hymir coming from the east
+      with a throng of the many-headed. He sets down the kettle, wields
+      Mjollnir, the lover of murder, and slays all the whales of the waste.
+    quotes:
+      - text: "The son of Othin, once more to see; From their caves in the east beheld he coming With Hymir the throng of the many-headed."
+        page: 189
+      - text: "And Mjollnir, the lover of murder, he wielded; So all the whales of the waste he slew."
+        page: 189
+    names: ["The son of Othin", "Mjollnir", "Hymir"]
+    note: >-
+      Narrative stanzas: the poet tells it. "Whales of the waste" are giants
+      (footnote). The poem does not say in plain words that Hymir dies.
+
+  - id: hy38
+    work: hymiskvitha
+    passage: "38–39"
+    volume: poetic-edda
+    pages: [189, 190]
+    topics: [myth, symbols, variant]
+    story: thor-and-hymir
+    says: >-
+      On the way one of Hlorrithi's goats lies down half-dead, lame in the
+      leg: that was the work of the evil Loki. All have heard, the poet says,
+      what prize he won from the wilderness-dweller, who gave him both his
+      children for it.
+    quotes:
+      - text: "Not long had they fared ere one there lay Of Hlorrithi’s goats half-dead on the ground ; In his leg the pole-horse there was lame ; The deed the evil Loki had done."
+        page: 189
+      - text: "Who both his children"
+        page: 190
+    names: ["Hlorrithi", "Loki"]
+    note: >-
+      Narrative stanzas: the poet tells it. Disagrees with Snorri as Bellows
+      retells him (edition-notes be-p149): there a peasant's son, Thjalfi,
+      splits the goat's leg-bone, and Loki is not to blame; the harvest of the
+      Prose Edda decides. Stanza 39 stands in broken half-lines: "What prize
+      he won from the wilderness-dweller, Who both his children gave him to
+      boot." The children are not named.
+
+  - id: hy40
+    work: hymiskvitha
+    passage: "40"
+    volume: poetic-edda
+    pages: [190]
+    topics: [myth]
+    story: thor-and-hymir
+    says: >-
+      The mighty one comes to the council of the gods with the kettle that was
+      Hymir's, so that the gods can drink their ale in Ægir's hall.
+    quotes:
+      - text: "The mighty one came"
+        page: 190
+      - text: "And the kettle he had"
+        page: 190
+      - text: "In Ægir’s hall at"
+        page: 190
+    names: ["Hymir", "Ægir"]
+    note: >-
+      Narrative stanzas: the poet tells it. The stanza stands in broken
+      half-lines in the stored text and the first letters of two are lost; it
+      reads "The mighty one came to the council of gods, And the kettle he had
+      that Hymir's was". Bellows calls the last two lines "mostly guesswork".
+
+  - id: lo1
+    work: lokasenna
+    passage: "1"
+    volume: poetic-edda
+    pages: [191, 192]
+    topics: [myth, consorts]
+    story: lokis-insults
+    says: >-
+      Thor does not come to Ægir's feast, for he is on a journey in the East.
+      Sif, Thor's wife, is there.
+    quotes:
+      - text: "Thor came not, as he was on a journey in the East. Sif,"
+        page: 191
+      - text: "Thor’s wife, was there"
+        page: 192
+    names: ["Thor", "Sif", "Ægir"]
+    note: >-
+      Prose of the compiler, not a stanza; the passage index gives it to the
+      stanza next to it.
+
+  - id: lo54
+    work: lokasenna
+    passage: "53–54"
+    volume: poetic-edda
+    pages: [208, 209]
+    topics: [myth, consorts, variant]
+    story: lokis-insults
+    says: >-
+      Sif pours mead for Loki and says that he knows her alone among the gods
+      to be blameless. Loki answers that he knows one man well who had her
+      from Hlorrithi's arms.
+    quotes:
+      - text: "For me at least, alone of the gods, Blameless thou knowest to be."
+        page: 208
+      - text: "But one do I know full well, methinks, Who had thee from Hlorrithi’s arms"
+        page: 209
+    names: ["Sif", "Loki", "Hlorrithi"]
+    note: >-
+      Speakers: Sif and Loki. Disagrees with Sif's own words in the stanza
+      before and with Thor's in harbarthsljoth 49, who calls the same charge a
+      lie. The next line, "(Loki the crafty in lies.)", is "probably spurious"
+      (footnote).
+
+  - id: lo55
+    work: lokasenna
+    passage: "55–57"
+    volume: poetic-edda
+    pages: [209, 210]
+    topics: [myth, symbols, names]
+    story: lokis-insults
+    says: >-
+      Beyla feels the mountains shake: Hlorrithi is coming home and will
+      silence the man who slanders gods and men. Thor comes and threatens to
+      shut Loki's mouth with Mjollnir and to strike his head from his neck.
+    quotes:
+      - text: "The mountains shake, and surely I think From his home comes Hlorrithi now; He will silence the man who is slandering here Together both gods and men."
+        page: 209
+      - text: "Unmanly one, cease, or the mighty hammer, Mjollnir, shall close thy mouth ;"
+        page: 209
+    names: ["Hlorrithi", "Thor", "Mjollnir", "Loki", "Beyla"]
+    note: >-
+      Speakers: Beyla, servant of Freyr, and Thor, to Loki.
+
+  - id: lo58
+    work: lokasenna
+    passage: "58–59"
+    volume: poetic-edda
+    pages: [210]
+    topics: [myth, parents, variant]
+    story: lokis-insults
+    says: >-
+      Loki calls Thor the son of Earth and mocks his threats: he will be less
+      fierce when he goes to fight the wolf that swallows Sigfather. Thor
+      threatens to hurl him up and out into the East, where no one shall see
+      him again.
+    quotes:
+      - text: "Lo, in has come the son of Earth : Why threaten so loudly, Thor ? Less fierce thou shalt go to fight with the wolf When he swallows Sigfather up."
+        page: 210
+    names: ["the son of Earth", "Thor", "Sigfather", "Mjollnir"]
+    note: >-
+      Speakers: Loki and Thor. Disagrees with voluspo 55–56, where Thor meets
+      the serpent, not the wolf, in the last battle (and voluspo 54, where
+      Vithar fights the wolf). The word "son" is not in the manuscript; all
+      editors supply it (footnote).
+
+  - id: lo60
+    work: lokasenna
+    passage: "60–62"
+    volume: poetic-edda
+    pages: [210, 211]
+    topics: [myth]
+    story: thor-and-utgard-loki
+    says: >-
+      Loki tells Thor to speak no more of his journeys on the East-road, for
+      the great one hid in the thumb of a glove and forgot that he was Thor.
+      The straps of Skrymir's wallet seemed rough to him when he could not get
+      at his food.
+    quotes:
+      - text: "In the thumb of a glove didst thou hide, thou great one, And there forgot thou wast Thor."
+        page: 211
+      - text: "Rough seemed the straps of Skrymir’s wallet, When thy meat thou mightest not get"
+        page: 211
+    names: ["Thor", "Skrymir"]
+    note: >-
+      Speaker: Loki, to Thor, as an insult. The same adventure as in ha26,
+      where the giant is called Fjalar.
+
+  - id: lo61
+    work: lokasenna
+    passage: "61–64"
+    volume: poetic-edda
+    pages: [211, 212]
+    topics: [myth, symbols]
+    story: lokis-insults
+    says: >-
+      Thor threatens Loki with the hammer, Hrungnir's slayer, which shall
+      break his bones and send him to hell. Loki has said to the gods what he
+      wished, but before Thor alone he goes out, for Thor fights well.
+    quotes:
+      - text: "My right hand shall smite thee with Hrungnir’s slayer, Till all thy bones are broken."
+        page: 211
+      - text: "But before thee alone do I now go forth"
+        page: 212
+    names: ["Hrungnir's slayer", "Mjollnir", "Thor"]
+    note: >-
+      Speakers: Thor and Loki. The recognised text prints "tightest" for
+      "fightest" in stanza 64, so that line is not quoted.
+
+  - id: th1
+    work: thrymskvitha
+    passage: "1–4"
+    volume: poetic-edda
+    pages: [214, 215]
+    topics: [myth, names, parents, appearance, symbols]
+    story: theft-of-thors-hammer
+    says: >-
+      Vingthor wakes in anger and misses his mighty hammer. He shakes his
+      beard and his hair bristles as the son of Jorth gropes about for it. He
+      tells Loki that the hammer is stolen, and the two go to Freyja to borrow
+      her feather-dress, so that the hammer may be sought.
+    quotes:
+      - text: "Wild was Vingthor when he awoke, And when his mighty hammer he missed"
+        page: 214
+      - text: "He shook his beard, his hair was bristling, As the son of Jorth about him sought."
+        page: 215
+      - text: "Nowhere on earth is it known to man, Nor in heaven above: our hammer is stolen."
+        page: 215
+    names: ["Vingthor", "the son of Jorth", "Loki", "Freyja"]
+    note: >-
+      Narrative stanzas: the poet tells it. The third quote is Thor's, to
+      Loki. Stanza 3 does not say which of the two asks for the feather-dress
+      ("thy feather-dress lend me, That so my hammer I may seek"); it is Loki
+      who flies.
+
+  - id: th6
+    work: thrymskvitha
+    passage: "5–10"
+    volume: poetic-edda
+    pages: [216, 217]
+    topics: [myth]
+    story: theft-of-thors-hammer
+    says: >-
+      Loki flies to the giants and finds Thrym, their master, who has hidden
+      Hlorrithi's hammer eight miles deep in the earth. No one shall bring it
+      back unless he wins Freyja as his wife. Loki brings Thor the news in the
+      courtyard of the gods.
+    quotes:
+      - text: "Thrym sat on a mound, the giants’ master"
+        page: 216
+      - text: "Thrym, king of the giants, keeps thy hammer, And back again shall no man bring it If Freyja he wins not to be his wife."
+        page: 217
+    names: ["Thrym", "Hlorrithi", "Loki", "Freyja", "Thor"]
+    note: >-
+      Narrative stanzas: the poet tells it. The second quote is Loki's, to
+      Thor. "Eight miles down deep in the earth" stands in broken half-lines
+      on scan page 216.
+
+  - id: th13
+    work: thrymskvitha
+    passage: "11–17"
+    volume: poetic-edda
+    pages: [217, 218, 219]
+    topics: [myth, symbols, appearance]
+    story: theft-of-thors-hammer
+    says: >-
+      Freyja refuses in wrath to go to the giants' home. The gods and
+      goddesses take counsel, and Heimdall proposes to dress Thor as the
+      bride, with the veil, the Brisings' necklace, keys, a woman's dress,
+      gems on his breast and a pretty cap. Thor fears that the gods will call
+      him unmanly; Loki answers that the giants will soon live in Asgarth if
+      the hammer does not come home.
+    quotes:
+      - text: "Bind we on Thor the bridal veil, Let him bear the mighty"
+        page: 218
+      - text: "Me would the gods unmanly call If I let bind the bridal veil."
+        page: 218
+      - text: "Else will the giants in Asgarth dwell If thy hammer is brought not home to thee."
+        page: 219
+    names: ["Thor", "Heimdall", "Freyja", "Loki", "Hlorrithi", "Asgarth"]
+    note: >-
+      Narrative stanzas: the poet tells it. Speakers of the quotes: Heimdall
+      to the gods, Thor, Loki to Thor. The recognised text breaks the next
+      word ("B risings' necklace"), so the first quote stops before it.
+
+  - id: th18
+    work: thrymskvitha
+    passage: "18–21"
+    volume: poetic-edda
+    pages: [219]
+    topics: [myth, parents, symbols]
+    story: theft-of-thors-hammer
+    says: >-
+      They dress Thor as the bride, and Loki goes with him as his
+      maid-servant. The goats are driven home and harnessed; the mountains
+      burst and the earth burns with fire as Othin's son goes to Jotunheim.
+    quotes:
+      - text: "Then bound they on Thor the bridal veil, And next the mighty Brisings’ necklace."
+        page: 219
+      - text: "Then home the goats to the hall were driven, They wrenched at the halters, swift were they to run ; The mountains burst, earth burned with fire, And Othin’s son sought Jotunheim."
+        page: 219
+    names: ["Thor", "Othin's son", "Loki", "Jotunheim"]
+    note: >-
+      Narrative stanzas: the poet tells it. The stanza does not print a wagon;
+      the footnote adds that "Thor's wagon was always drawn by goats".
+
+  - id: th22
+    work: thrymskvitha
+    passage: "22–25"
+    volume: poetic-edda
+    pages: [219, 220]
+    topics: [myth, consorts, appearance]
+    story: theft-of-thors-hammer
+    says: >-
+      Thrym has the benches strewn with straw for Freyja, his bride. Thor
+      alone eats an ox, eight salmon and all the dainties set for the women,
+      and Sif's mate drinks three tuns of mead. Thrym has never seen a bride
+      bite so broadly or drink so much.
+    quotes:
+      - text: "Thor alone ate an ox, and eight salmon, All the dainties as well that were set for the women ; And drank Sif’s mate three tuns of mead."
+        page: 220
+      - text: "I ne’er saw bride with a broader bite, Nor a maiden who drank more mead than this!"
+        page: 220
+    names: ["Thor", "Sif's mate", "Thrym", "Freyja"]
+    note: >-
+      Narrative stanzas: the poet tells it. The second quote is Thrym's.
+
+  - id: th26
+    work: thrymskvitha
+    passage: "26–28"
+    volume: poetic-edda
+    pages: [220, 221]
+    topics: [myth, appearance]
+    story: theft-of-thors-hammer
+    says: >-
+      The clever serving-maid answers that Freyja has fasted eight nights out
+      of longing. Thrym looks under the veil to kiss the bride and leaps back
+      the length of the hall: fire seems to burn from her eyes. The maid
+      answers that Freyja has not slept for eight nights.
+    quotes:
+      - text: "From food has Freyja eight nights fasted, So hot was her longing for Jotunheim."
+        page: 220
+      - text: "Why are so fearful the eyes of Freyja? Fire, methinks, from her eyes burns forth."
+        page: 221
+    names: ["Freyja", "Thrym", "Jotunheim"]
+    note: >-
+      Narrative stanzas: the poet tells it. The eyes are those of Thor under
+      the veil (stanza 18). The serving-maid is Loki by stanza 20. "Fire" is
+      not in the manuscript; most editors supply it from a late copy
+      (footnote).
+
+  - id: th30
+    work: thrymskvitha
+    passage: "29–33"
+    volume: poetic-edda
+    pages: [221, 222]
+    topics: [myth, symbols]
+    story: theft-of-thors-hammer
+    says: >-
+      Thrym has the hammer brought in to hallow the bride and lets Mjollnir
+      lie on the maiden's knees. Hlorrithi's heart laughs when he sees his
+      hammer. He kills Thrym first and then all the folk of the giants, and
+      gives the giant's old sister, who had begged for the bridal fee, a
+      stroke instead of shillings. So Othin's son got his hammer back.
+    quotes:
+      - text: "Bring in the hammer"
+        page: 221
+      - text: "The heart in the breast of Hlorrithi laughed When the hard-souled one his hammer beheld ; First Thrym, the king of the giants, he killed, Then all the folk of the giants he felled."
+        page: 222
+      - text: "And so his hammer got Othin’s son."
+        page: 222
+    names: ["Thrym", "Mjollnir", "Hlorrithi", "Othin's son"]
+    note: >-
+      Narrative stanzas: the poet tells it. Stanza 30 stands in broken
+      half-lines: "Bring in the hammer to hallow the bride; On the maiden's
+      knees let Mjollnir lie". No other stanza read speaks of the hammer as a
+      thing that hallows.
+
+  - id: al1
+    work: alvissmol
+    passage: "1–4"
+    volume: poetic-edda
+    pages: [224, 225]
+    topics: [myth, children]
+    story: thor-and-alvis
+    says: >-
+      The dwarf Alvis comes to take home his bride. Thor mocks his pale nose.
+      Alvis says that he lives under the earth beneath the rocks, seeks the
+      wagon-guider and wants the gods to keep their promise. Thor will break
+      it: a father has the first right over the bride, and he was not at home
+      when the promise was given.
+    quotes:
+      - text: "Now shall the bride my benches adorn, And homeward haste forthwith ;"
+        page: 224
+      - text: "With the wagon-guider a word do I seek; Let the gods their bond not break."
+        page: 225
+      - text: "Break it shall I, for over the bride Her father has foremost right; At home was I not when the promise thou hadst"
+        page: 225
+    names: ["Alvis", "the wagon-guider"]
+    note: >-
+      Speakers: the dwarf Alvis and Thor (named in stanza 6 as Vingthor). The
+      poem does not name the daughter; the footnote has Thruth, "the only
+      daughter of his whose name is recorded". The text of the last line of
+      stanza 4 is "most uncertain" (footnote).
+
+  - id: al5
+    work: alvissmol
+    passage: "5–8"
+    volume: poetic-edda
+    pages: [225, 226]
+    topics: [myth, names, parents, appearance]
+    story: thor-and-alvis
+    says: >-
+      Alvis takes the father for a wandering man. He answers that he is
+      Vingthor, the wide wanderer, Sithgrani's son, and will not give the maid
+      with his good will. The dwarf shall have her only if he can tell him all
+      he wishes to know of every world.
+    quotes:
+      - text: "thou wandering man !"
+        page: 225
+      - text: "Vingthor, the wanderer wide, am I, And I am Sithgrani’s son ;"
+        page: 225
+      - text: "The love of the maid I may not keep thee From winning, thou guest so wise, If of every world thou canst tell me all That now I wish to know."
+        page: 226
+    names: ["Vingthor", "Sithgrani"]
+    note: >-
+      Speakers: Alvis and Thor. That Sithgrani is Othin is in the footnote.
+
+  - id: al9
+    work: alvissmol
+    passage: "9–35"
+    volume: poetic-edda
+    pages: [226, 227, 228, 229, 230, 231, 232, 233, 234]
+    topics: [myth]
+    story: thor-and-alvis
+    says: >-
+      Thor asks what earth, heaven, moon, sun, clouds, wind, calm, sea, fire,
+      wood, night, seed and ale are called in each world, and Alvis answers
+      all thirteen questions. Thor has never seen more old wisdom in one
+      breast, but he has betrayed him with wiles: the day has caught the
+      dwarf, and the sun shines in the hall.
+    quotes:
+      - text: "What call they the earth, that lies before all, In each and every world?"
+        page: 226
+      - text: "In a single breast I never have seen More wealth of wisdom old;"
+        page: 233
+      - text: "But with treacherous wiles must I now betray thee: The day has caught thee, dwarf!"
+        page: 234
+    names: ["Alvis"]
+    note: >-
+      Speakers: Thor and Alvis. The poem does not say what the sun does to the
+      dwarf; that it turns dwarfs into stone is Bellows's footnote.
+
+  - id: hn4
+    work: hyndluljoth
+    passage: "4"
+    volume: poetic-edda
+    pages: [259]
+    topics: [worship, other]
+    says: >-
+      The speaker will honor Thor and ask that his favor may always be with
+      her companion, though he has little love for the brides of the giants.
+    quotes:
+      - text: "Thor shall I honor, and this shall I ask, That his favor true mayst thou ever find;"
+        page: 259
+    names: ["Thor"]
+    note: >-
+      Speaker: Freyja, to the giantess Hyndla. The last line stands in broken
+      half-lines: "Though little the brides of the giants he loves." The word
+      "honor" is the translator's; no rite is described.
+
+  - id: si15
+    work: sigrdrifumol
+    passage: "15"
+    volume: poetic-edda
+    pages: [436]
+    topics: [symbols, names]
+    says: >-
+      Runes were bidden to be written on the wheel of the car of Hrungnir's
+      killer.
+    quotes:
+      - text: "On the wheel of the car of Hrungnir’s killer"
+        page: 436
+    names: ["Hrungnir's killer"]
+    note: >-
+      Speaker: the woken Valkyrie, to Sigurth. The stanza does not name Thor;
+      harbarthsljoth 14–15 has him as the one who felled Hrungnir. The line is
+      "in bad shape": the name may not be Hrungnir, and "killer" is a
+      conjectural addition (footnote). The only place in the poems read that
+      prints a car of his.
+
+silent:
+  - topic: birth
+    how: >-
+      No poem tells of Thor's birth or childhood; his parents are named only
+      in by-names (vo55, ha9, ha52, th1, lo58).
+  - topic: festivals
+    how: >-
+      No hit and no page read names a feast of Thor.

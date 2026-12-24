@@ -1,0 +1,185 @@
+god: norse/skadi
+source: poetic-edda
+harvested: 2026-12-24
+
+search:
+  - how: >-
+      node tools/sources/find.ts norse/skadi --source poetic-edda --content
+      text: 18 hits (18 sure), all read in context. Many stand in Bellows's
+      introductory notes and footnotes; his words are in edition-notes.yaml.
+  - how: >-
+      Scan pages 41–67, 107–109, 117–242, 257–291 and 399–404 were read whole,
+      so that places where Skathi is not named were seen too.
+  - how: >-
+      The rest of the Hovamol and of the Vafthruthnismol, the Rigsthula and the
+      poems about heroes were searched for Skathi and Thjazi, not read: no hit.
+  - how: >-
+      Skathi is named in the poems themselves in four places only: grimnismol
+      11, the Lokasenna (prose and stanzas 49–52), hyndluljoth 32. The words
+      that the manuscripts of the Skirnismol give her stand in a footnote
+      (edition-notes be-p108).
+coverage: full
+unread: ""
+
+passages:
+  - id: gr11
+    work: grimnismol
+    passage: "11"
+    volume: poetic-edda
+    pages: [129, 130]
+    topics: [parents, consorts, appearance, other]
+    says: >-
+      The sixth dwelling is Thrymheim, where Thjazi, the giant of marvelous
+      might, lived. Now Skathi, the god's fair bride, lives in the home that
+      her father had.
+    quotes:
+      - text: "where Thjazi dwelt, The giant of marvelous might;"
+        page: 129
+      - text: "Now Skathi abides, the god’s fair bride, In the home that her father had."
+        page: 130
+    names: ["Skathi", "Thjazi", "Thrymheim"]
+    note: >-
+      Speaker: Othin under the name Grimnir, bound between two fires, to
+      Agnar, son of King Geirröth. The stanza does not name the god; the
+      footnote and lo1 have Njorth. The recognised text prints "Thrvmheim".
+
+  - id: ha19
+    work: harbarthsljoth
+    passage: "19"
+    volume: poetic-edda
+    pages: [168]
+    topics: [myth]
+    story: skadis-atonement
+    says: >-
+      Thor boasts that he felled the fierce giant Thjazi and hurled the eyes
+      of Alvaldi's son to the hot heavens, where all men can see them.
+    quotes:
+      - text: "Thjazi I felled, the giant fierce, And I hurled the eyes of Alvaldi’s son To the heavens hot above;"
+        page: 168
+    names: ["Thjazi", "Alvaldi's son"]
+    note: >-
+      Speaker: Thor, to Harbarth. Skathi is not named; Thjazi is her father
+      (hyndluljoth 32). For the disagreement on who killed him and who threw
+      the eyes see norse/thor, ha19.
+
+  - id: lo1
+    work: lokasenna
+    passage: "1"
+    volume: poetic-edda
+    pages: [192]
+    topics: [myth, consorts]
+    story: lokis-insults
+    says: >-
+      Skathi is at Ægir's feast with Njorth, whose wife she is.
+    quotes:
+      - text: "There were Njorth and Skathi his wife, Freyr and Freyja"
+        page: 192
+    names: ["Njorth", "Skathi", "Freyr", "Freyja"]
+    note: >-
+      Prose of the compiler, not a stanza; the passage index gives it to the
+      stanza next to it.
+
+  - id: lo49
+    work: lokasenna
+    passage: "49–51"
+    volume: poetic-edda
+    pages: [207, 208]
+    topics: [myth, parents]
+    story: lokis-insults
+    says: >-
+      Skathi foretells that the gods will bind Loki on the rocks with bowels
+      torn from his frost-cold son. Loki answers that he was first and last at
+      the deadly fight where Thjazi was caught. If that is so, says Skathi,
+      cold counsel for him shall ever come from her dwellings and fields.
+    quotes:
+      - text: "Light art thou, Loki, but longer thou mayst not In freedom flourish thy tail ; On the rocks the gods bind thee with bowels torn Forth from thy frost-cold son."
+        page: 207
+      - text: "Wert thou first and last at the deadly fight There where Thjazi was caught, From my dwellings and fields shall ever come forth A counsel cold for thee."
+        page: 208
+    names: ["Skathi", "Loki", "Thjazi"]
+    note: >-
+      Speaker of both quotes: Skathi, to Loki. That Thjazi is her father is
+      not said here; hyndluljoth 32 says it.
+
+  - id: lo52
+    work: lokasenna
+    passage: "52"
+    volume: poetic-edda
+    pages: [208]
+    topics: [myth]
+    story: lokis-insults
+    says: >-
+      Loki says that she spoke more kindly to him when she bade him come to
+      her bed.
+    quotes:
+      - text: "More lightly thou spakest with Laufey’s son, When thou badst me come to thy bed ;"
+        page: 208
+    names: ["Laufey's son", "Loki", "Skathi"]
+    note: >-
+      Speaker: Loki, to Skathi, as an insult; she does not answer. No other
+      passage knows of it (footnote).
+
+  - id: lo65p
+    work: lokasenna
+    passage: "65"
+    volume: poetic-edda
+    pages: [212]
+    topics: [myth]
+    story: binding-of-loki
+    says: >-
+      When the gods have bound Loki, Skathi takes a poison-snake and fastens
+      it over his face, so that the poison drops on him.
+    quotes:
+      - text: "Skathi took a poison-snake and fastened it up over Loki’s face, and the poison dropped thereon."
+        page: 212
+    names: ["Skathi", "Loki"]
+    note: >-
+      Prose of the compiler, not a stanza; the passage index gives it to the
+      stanza next to it.
+
+  - id: hn32
+    work: hyndluljoth
+    passage: "32"
+    volume: poetic-edda
+    pages: [268]
+    topics: [parents]
+    says: >-
+      Thjazi, the giant who loved the dark, was of the kin of Gymir and
+      Aurbotha. His daughter was Skathi.
+    quotes:
+      - text: "To these as well was Thjazi kin, The dark-loving giant; his daughter was Skathi."
+        page: 268
+    names: ["Thjazi", "Skathi", "Gymir", "Aurbotha"]
+    note: >-
+      Speaker: Hyndla, a giantess, to Freyja. From the part that Bellows calls
+      a fragment of "The Short Voluspo". "These" are Gerth and her parents,
+      named in the two lines before.
+
+silent:
+  - topic: domains
+    how: >-
+      No stanza read says what Skathi is goddess of; skis, bow and hunting are
+      not said of her on any page read.
+  - topic: symbols
+    how: >-
+      No hit gives her an animal, a plant or an object, apart from the snake
+      over Loki (lo65p).
+  - topic: birth
+    how: >-
+      No poem tells of her birth or childhood.
+  - topic: siblings
+    how: >-
+      No hit names a brother or sister.
+  - topic: children
+    how: >-
+      No stanza names a child of Skathi. In the manuscripts of the Skirnismol
+      she calls Freyr "our son"; Bellows changes it (edition-notes be-p108).
+  - topic: worship
+    how: >-
+      No hit speaks of a sacrifice, a temple or a prayer to her.
+  - topic: festivals
+    how: >-
+      No hit names a feast.
+  - topic: names
+    how: >-
+      No stanza read gives Skathi a by-name or explains the name.

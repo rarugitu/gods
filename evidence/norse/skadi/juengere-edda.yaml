@@ -1,0 +1,170 @@
+god: norse/skadi
+source: juengere-edda
+harvested: 2026-12-24
+
+search:
+  - how: "node tools/sources/find.ts norse/skadi --source juengere-edda --content text: 17 hits (17 sure, 0 to read), all read in context"
+  - how: "This file holds only what confirms, corrects or adds to prose-edda, the same work in English, whose file has the full account; a topic without a passage here is not silent for that reason"
+  - how: "Read whole, for eight gods at once: Gylfis Betörung 9, 15 and 20 to 54 (scan pages 64, 70, 71, 76–123) and Die Dichtersprache 1 to 22, 32 to 35, 37 and 39 (scan pages 124–173, 184–193); the other chapters by their hits, with the lines around them"
+  - how: "The recognised Fraktur has many errors (long s as 'f', F as 'S', K as 'B', 'R' or 'P', G as 'B'). Quotes keep them as stored; the forms in `names` are the harvester's reading"
+  - how: "Excluded, never quoted or used: the stanzas translated by Felix Genzmer. Hits in the Strophenverzeichnis (from scan page 282) are paraphrases for warriors and women and have no address"
+coverage: full
+unread: ""
+
+passages:
+  # Gylfis Betörung. Hoch, Ebenhoch and Dritt answer Gangleri (King Gylfi).
+  - id: gy23b
+    work: gylfaginning
+    passage: "23"
+    volume: juengere-edda
+    pages: [79]
+    topics: [parents, consorts, symbols, myth]
+    story: njord-and-skadi
+    says: >-
+      Njörd's wife is Skadi, daughter of the giant Thjazi. She wants to
+      live in the mountains in Thrymheim, he near the sea. They agreed
+      to stay nine days in Thrymheim and then nine days in Noatun by
+      turns. At last Skadi went back up to the mountains. She travels on
+      skis with a bow and kills game.
+    quotes:
+      - text: "immer neun Tage in Thrymheim, und dann neun Tage in Noatun zu weilen"
+        page: 79
+      - text: "Da wanderte Skadi wieder hinauf auf die Berge und wohnte fortan in Thrymheim."
+        page: 79
+    names: [Njörd, Skadi, Thjazi, Thrymheim, Noatun]
+    note: "Corrects prose-edda gylfe 23 (g23c), which has nine nights in Thrymheim and three in Noatun. The verses of the two and the stanza on Thrymheim are excluded."
+
+  - id: gy50
+    work: gylfaginning
+    passage: "50"
+    volume: juengere-edda
+    pages: [115, 116]
+    topics: [myth]
+    story: binding-of-loki
+    says: >-
+      Loki fled and hid on a mountain in a house with four doors, and by
+      day as a salmon in the Franang fall. The Aesir caught him with a
+      net, and Thor held him by the tail. They bound him over three
+      stones with the entrails of his son Narfi. Skadi fixed a poisonous
+      snake above him, and his wife Sigyn holds a basin under the
+      poison. When it drips on his face he jerks so that the earth
+      quakes.
+    quotes:
+      - text: "und verftedte ſich auf einem Berge"
+        page: 115
+      - text: "Da nahm SPadi eine Biftfhlange und brachte fie über ihm an"
+        page: 116
+    names: [Loki, Thor, Wali, Nari, Narfi, Skadi, Sigyn]
+    note: "Confirms prose-edda gylfe 54 (g54a to g54c), except the hiding place: 'in a rock' in Anderson."
+
+  # Die Dichtersprache
+  - id: sk1a
+    work: skaldskaparmal
+    passage: "1"
+    volume: juengere-edda
+    pages: [126]
+    topics: [parents, consorts, myth]
+    story: skadis-atonement
+    says: >-
+      Skadi came armed to Asgard to avenge her father Thjazi. As
+      compensation she might choose a husband among the Aesir by the
+      feet alone. She chose a pair of very beautiful feet and said that
+      nothing on Baldr would be ugly. But it was Njörd of Noatun.
+    quotes:
+      - text: "An Baldr wird nichts Häßliches fein.“ Es war aber Wjörd aus Noatun."
+        page: 126
+    names: [Skadi, Thjazi, Baldr, Njörd, Noatun]
+    note: "Confirms prose-edda brage 2 (b2d, b2e). 'Wjörd' is a misreading of 'Njörd'."
+
+  - id: sk1b
+    work: skaldskaparmal
+    passage: "1"
+    volume: juengere-edda
+    pages: [126]
+    topics: [myth]
+    story: skadis-atonement
+    says: >-
+      The Aesir were also to make Skadi laugh. Loki tied a rope to a
+      goat's beard and the other end to his own genitals. Both pulled
+      and screamed. Then he let himself fall into Skadi's lap, and she
+      laughed.
+    quotes:
+      - text: "das andere Ende fich felber um die Schamteile"
+        page: 126
+      - text: "Dann ließ Loki fi) der Skadi in den Schoß fallen, und da lachte fie"
+        page: 126
+    names: [Skadi, Loki]
+    note: "Corrects prose-edda brage 2 (b2f), where Loke ties the string 'around his own body'. Sensitive detail: the guide's section 6 rules the wording on the page."
+
+  - id: sk6
+    work: skaldskaparmal
+    passage: "6"
+    volume: juengere-edda
+    pages: [147, 148]
+    topics: [consorts]
+    says: >-
+      Njörd is called god of the Wanes, kinsman of the Wanes, a Wane,
+      father of Frey and Freyja, and god of gifts of wealth. It is
+      mentioned that Skadi left him.
+    quotes:
+      - text: "Bott der Reichtumsgaben"
+        page: 147
+      - text: "Hier ift erwähnt, daß Skadi den Njörd verließ"
+        page: 148
+    names: [Njörd, Frey, Freyja, Skadi]
+    note: "Not in prose-edda: Anderson's Extracts leave this chapter out. Stanza 59 between the two quotes is excluded and not used. Refers back to gylfaginning 23 (gy23b)."
+
+  - id: sk16
+    work: skaldskaparmal
+    passage: "16"
+    volume: juengere-edda
+    pages: [150, 151]
+    topics: [other]
+    says: >-
+      Loki is called son of Farbauti and of Laufey or Nal, brother of
+      Byleist and Helblindi, father of the Fenris wolf, of the Midgard
+      serpent and of Hel, table companion of Odin and the Aesir, thief
+      of the giants, of the goat, of the Brising necklace and of Idun's
+      apples, kinsman of Sleipnir, Sigyn's husband, enemy of the gods,
+      spoiler of Sif's hair, slanderer and deceiver of the gods,
+      contriver of Balder's death, the bound As, and stubborn enemy of
+      Heimdall and Skadi.
+    quotes:
+      - text: "Laufey oder der Nal, Bruder Byleifts und"
+        page: 150
+      - text: "Sigyns Mann, der Bötter Seind, Sifs Haarfchädiger, Unheilfehmied"
+        page: 151
+      - text: "den Bebundenen Afen, den bartnädigen Seind SHeimdalls und der Skadi"
+        page: 151
+    names:
+      [
+        Loki,
+        Farbauti,
+        Laufey,
+        Nal,
+        Byleist,
+        Helblindi,
+        Nari,
+        Ali,
+        Geirröd,
+        Idun,
+        Sleipnir,
+        Sigyn,
+        Sif,
+        Balder,
+        Heimdall,
+        Skadi,
+      ]
+    note: "Not in prose-edda: Anderson's Extracts leave this chapter out. Only the last words concern her: Loki is the enemy of Skadi."
+
+silent:
+  - topic: birth
+    how: "No passage tells of the birth or childhood."
+  - topic: festivals
+    how: "No passage names a feast held for the god or a date."
+  - topic: worship
+    how: "No passage names a cult, a temple, a sacrifice or a call for help."
+  - topic: siblings
+    how: "No passage names a brother or a sister."
+  - topic: children
+    how: "No passage names a child."

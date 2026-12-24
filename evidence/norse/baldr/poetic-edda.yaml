@@ -1,0 +1,340 @@
+god: norse/baldr
+source: poetic-edda
+harvested: 2026-12-24
+
+search:
+  - how: >-
+      node tools/sources/find.ts norse/baldr --source poetic-edda --content
+      text: 67 hits (67 sure), all read in context. Many stand in Bellows's
+      introductory notes and footnotes; his words are in edition-notes.yaml.
+  - how: >-
+      Scan pages 41–67, 107–109, 117–242, 257–291 and 399–404 were read whole,
+      among them the Baldrs Draumar and the Lokasenna, so that places where
+      Baldr is only "Othin's son" were seen too.
+  - how: >-
+      The rest of the Hovamol and of the Vafthruthnismol, the Rigsthula and the
+      poems about heroes were searched, not read: Baldr, Nanna, Hoth, mistletoe.
+      Nothing about the god was among them. The Nanna of hyndluljoth 20 is
+      "daughter of Nokkvi" and an ancestress of Ottar, not the wife of Baldr.
+  - how: >-
+      Passing mentions left out: baldrs-draumar 3–6 beyond what ba2 has; the
+      footnotes that only refer to other notes.
+coverage: full
+unread: ""
+
+passages:
+  - id: vo32
+    work: voluspo
+    passage: "32–33"
+    volume: poetic-edda
+    pages: [54, 55]
+    topics: [myth, parents, siblings]
+    story: death-of-baldr
+    says: >-
+      The wise-woman saw the destiny set for Baldr, the bleeding god, the son
+      of Othin. The mistletoe stood full grown in the high fields, and from
+      its slender and fair branch came the harmful shaft that Hoth should
+      hurl. Baldr's brother was born before long, and this son of Othin fought
+      when he was one night old.
+    quotes:
+      - text: "I saw for Baldr, the bleeding god, The son of Othin, his destiny set:"
+        page: 54
+      - text: "Full grown in strength the mistletoe stood."
+        page: 55
+      - text: "From the branch which seemed so slender and fair Came a harmful shaft that Hoth should hurl; But the brother of Baldr was born ere long, And one night old fought Othin’s son."
+        page: 55
+    names: ["Baldr", "Othin", "Hoth"]
+    note: >-
+      Speaker: a wise-woman (she does not name herself), to Othin (voluspo 28:
+      "Othin, I know where thine eye is hidden"). "Famous and fair in the
+      lofty fields" is said of the mistletoe, not of Baldr. The brother is
+      Vali by baldrs-draumar 11 and hyndluljoth 30. Neither Loki nor a reason
+      for the shaft is named here; see lo27.
+
+  - id: vo34
+    work: voluspo
+    passage: "34"
+    volume: poetic-edda
+    pages: [55]
+    topics: [myth]
+    story: death-of-baldr
+    says: >-
+      The avenger did not wash his hands or comb his hair until he bore
+      Baldr's foe to the fire. Frigg wept bitterly in Fensalir for Valhall's
+      need.
+    quotes:
+      - text: "His hands he washed not, his hair he combed not, Till he bore to the bale-blaze Baldr’s foe. But in Fensalir did Frigg weep sore For Valhall’s need"
+        page: 55
+    names: ["Baldr", "Frigg", "Fensalir", "Valhall"]
+    note: >-
+      Speaker: a wise-woman (she does not name herself), to Othin (voluspo 28:
+      "Othin, I know where thine eye is hidden"). The stanza does not call
+      Frigg his mother; lokasenna 27 does in effect (lo27).
+
+  - id: vo62
+    work: voluspo
+    passage: "62"
+    volume: poetic-edda
+    pages: [65]
+    topics: [myth]
+    story: ragnarok
+    says: >-
+      In the new world unsown fields bear ripe fruit, all ills grow better and
+      Baldr comes back. Baldr and Hoth dwell in Hropt's battle-hall, and the
+      mighty gods.
+    quotes:
+      - text: "and Baldr comes back;"
+        page: 65
+      - text: "Baldr and Hoth dwell"
+        page: 65
+      - text: "in Hropt’s battle-hall,"
+        page: 65
+    names: ["Baldr", "Hoth", "Hropt"]
+    note: >-
+      Speaker: a wise-woman (she does not name herself), to Othin (voluspo 28:
+      "Othin, I know where thine eye is hidden"). The stanza stands in broken
+      half-lines in the stored text: "All ills grow better, and Baldr comes
+      back; Baldr and Hoth dwell in Hropt's battle-hall". Hropt is Othin
+      (sigrdrifumol 13 and the footnote).
+
+  - id: va54
+    work: vafthruthnismol
+    passage: "54–55"
+    volume: poetic-edda
+    pages: [123]
+    topics: [myth, parents]
+    story: death-of-baldr
+    says: >-
+      Othin asks what Othin himself spoke in the ears of his son before he
+      burned in the bale-fire. The giant knows by this who his guest is: no
+      man can tell what he said to his son in olden time.
+    quotes:
+      - text: "What spake Othin himself in the ears of his son, Ere in the bale-fire he burned?"
+        page: 123
+      - text: "No man can tell what in olden time Thou spak’st in the ears of thy son ;"
+        page: 123
+    names: ["Othin"]
+    note: >-
+      Speakers: Othin and the giant Vafthruthnir. The son is not named; the
+      footnote says Baldr, and skirnismol 21 also speaks of a son of Othin who
+      was burned.
+
+  - id: gr12
+    work: grimnismol
+    passage: "12"
+    volume: poetic-edda
+    pages: [130]
+    topics: [other]
+    says: >-
+      The seventh dwelling is Breithablik, where Baldr has set a home for
+      himself, in a land that lies fair and is free from evil fate.
+    quotes:
+      - text: "The seventh is Breithablik; Baldr has there For himself a dwelling set, In the land I know that lies so fair, And from evil fate is free."
+        page: 130
+    names: ["Baldr", "Breithablik"]
+    note: >-
+      Speaker: Othin under the name Grimnir, bound between two fires, to
+      Agnar, son of King Geirröth.
+
+  - id: sk21
+    work: skirnismol
+    passage: "21–22"
+    volume: poetic-edda
+    pages: [153, 154]
+    topics: [myth, symbols, parents]
+    story: death-of-baldr
+    says: >-
+      Skirnir offers Gerth the ring that was burned of old with Othin's son;
+      from it eight rings of like weight fall every ninth night. She does not
+      want it.
+    quotes:
+      - text: "Then do I bring thee the ring that was burned"
+        page: 153
+      - text: "Of old with Othin’s son ; From it do eight of like weight fall On every ninth night."
+        page: 154
+    names: ["Othin's son"]
+    note: >-
+      Speaker: Skirnir, servant of Freyr, to Gerth. Neither the son nor the
+      ring is named; the footnote has Baldr and Draupnir.
+
+  - id: lo27
+    work: lokasenna
+    passage: "27–28"
+    volume: poetic-edda
+    pages: [201]
+    topics: [myth, parents]
+    story: death-of-baldr
+    says: >-
+      Frigg says to Loki that he would not go out from the gods without a
+      fight if a son like Baldr were by her now. Loki answers that he bears
+      the blame that she no more sees Baldr ride home to the hall.
+    quotes:
+      - text: "If a son like Baldr were by me now, Here within Ægir’s hall"
+        page: 201
+      - text: "Mine is the blame that Baldr no more Thou seest ride home to the hall."
+        page: 201
+    names: ["Baldr", "Frigg", "Loki", "Ægir"]
+    note: >-
+      Speakers: Frigg and Loki. "A son like Baldr" is the poems' nearest word
+      for Frigg as his mother; the footnote to baldrs-draumar 1 has "the son
+      of Othin and Frigg". The only place in the poems where Loki has a share
+      in the death; how, they do not say.
+
+  - id: ba1
+    work: baldrs-draumar
+    passage: "1"
+    volume: poetic-edda
+    pages: [235, 236]
+    topics: [myth]
+    story: death-of-baldr
+    says: >-
+      The gods and goddesses meet in council and seek to learn why baleful
+      dreams have come to Baldr.
+    quotes:
+      - text: "Once were the gods together met, And the goddesses came and council held"
+        page: 235
+      - text: "And the far-famed ones the truth would find, Why baleful dreams to Baldr had come."
+        page: 236
+    names: ["Baldr"]
+    note: >-
+      Narrative stanzas: the poet tells it.
+
+  - id: ba2
+    work: baldrs-draumar
+    passage: "2–7"
+    volume: poetic-edda
+    pages: [236, 237]
+    topics: [myth]
+    story: death-of-baldr
+    says: >-
+      Othin rides Sleipnir down to Niflhel and wakes a dead wise-woman with
+      charms. He asks for whom the benches in hell are bright with rings and
+      gold. She answers that here the mead is brewed for Baldr, a shield lies
+      over the shining drink, and the mighty gods have lost their hope.
+    quotes:
+      - text: "For whom are the benches bright with rings, And the platforms gay bedecked with gold?"
+        page: 237
+      - text: "Here for Baldr the mead is brewed, The shining drink, and a shield lies o’er it; But their hope is gone from the mighty gods."
+        page: 237
+    names: ["Othin", "Baldr", "Sleipnir", "Niflhel"]
+    note: >-
+      Speakers of the quotes: Othin, who calls himself Vegtam, and the
+      wise-woman.
+
+  - id: ba8
+    work: baldrs-draumar
+    passage: "8–9"
+    volume: poetic-edda
+    pages: [238]
+    topics: [myth, parents]
+    story: death-of-baldr
+    says: >-
+      Othin asks who shall be the bane of Baldr and steal the life from
+      Othin's son. Hoth, the wise-woman answers, bears the far-famed branch
+      there and shall be Baldr's bane.
+    quotes:
+      - text: "Who shall the bane of Baldr become, And steal the life from Othin’s son?"
+        page: 238
+      - text: "Hoth thither bears"
+        page: 238
+      - text: "from Othin’s son."
+        page: 238
+    names: ["Baldr", "Hoth", "Othin"]
+    note: >-
+      Speakers: Othin and the wise-woman. Stanza 9 stands in broken
+      half-lines: "Hoth thither bears the far-famed branch, He shall the bane
+      of Baldr become". The branch is the mistletoe by voluspo 32–33. Hoth is
+      not called his brother or blind in any stanza; both are in the
+      footnotes.
+
+  - id: ba10
+    work: baldrs-draumar
+    passage: "10–11"
+    volume: poetic-edda
+    pages: [238, 239]
+    topics: [myth, siblings]
+    story: death-of-baldr
+    says: >-
+      Asked who shall avenge the deed, the wise-woman says that Rind bears
+      Vali in Vestrsalir. This son of Othin fights when he is one night old;
+      he will not wash his hands or comb his hair until he brings Baldr's
+      slayer to the flames.
+    quotes:
+      - text: "Rind bears Vali in Vestrsalir, And one night old fights Othin’s son;"
+        page: 238
+      - text: "Till the slayer of Baldr he brings to the flames."
+        page: 239
+    names: ["Rind", "Vali", "Othin", "Baldr"]
+    note: >-
+      Speaker: the wise-woman, to Othin.
+
+  - id: ba12
+    work: baldrs-draumar
+    passage: "12"
+    volume: poetic-edda
+    pages: [239]
+    topics: [myth]
+    story: death-of-baldr
+    says: >-
+      Othin asks what maidens shall weep then and toss the yards of the sails
+      to the sky.
+    quotes:
+      - text: "What maidens are they who then shall weep, And toss to the sky the yards of the sails?"
+        page: 239
+    names: ["Baldr"]
+    note: >-
+      Speaker: Othin, to the wise-woman, who knows him by this question and
+      does not answer it. Baldr is not named in the stanza. Bellows calls the
+      lines "thoroughly obscure" (edition-notes be-p199).
+
+  - id: hn30
+    work: hyndluljoth
+    passage: "30–31"
+    volume: poetic-edda
+    pages: [267, 268]
+    topics: [myth, parents, siblings]
+    story: death-of-baldr
+    says: >-
+      The gods were counted eleven when Baldr bowed over the hill of death.
+      Vali was swift to avenge it and soon slew his brother's slayer. The
+      father of Baldr was the heir of Bur.
+    quotes:
+      - text: "Eleven in number the gods were known, When Baldr o’er the hill of death was bowed ; And this to avenge was Vali swift, When his brother’s slayer soon he slew."
+        page: 267
+      - text: "The father of Baldr was the heir of Bur"
+        page: 268
+    names: ["Baldr", "Vali", "Bur"]
+    note: >-
+      Speaker: Hyndla, a giantess, to Freyja. From the part that Bellows calls
+      a fragment of "The Short Voluspo". Vali is his brother here.
+
+silent:
+  - topic: birth
+    how: >-
+      No poem tells of Baldr's birth or childhood.
+  - topic: domains
+    how: >-
+      No stanza read says what Baldr is god of. "The best and fairest" stands
+      only in Bellows's notes.
+  - topic: consorts
+    how: >-
+      No stanza names a wife of Baldr; Nanna and the son Forseti stand in a
+      footnote only (scan page 131).
+  - topic: children
+    how: >-
+      Grimnismol 15 names Forseti as a dweller in Glitnir, but not as Baldr's
+      son.
+  - topic: appearance
+    how: >-
+      No stanza describes how Baldr looks, apart from "the bleeding god"
+      (vo32).
+  - topic: worship
+    how: >-
+      No hit and no page read speaks of a sacrifice, a temple or a prayer to
+      Baldr.
+  - topic: festivals
+    how: >-
+      No hit names a feast of Baldr.
+  - topic: names
+    how: >-
+      No stanza read gives Baldr a by-name or explains the name.

@@ -1,0 +1,74 @@
+god: norse/thor
+source: heimskringla
+harvested: 2026-12-24
+
+search:
+  - how: "node tools/sources/find.ts norse/thor --source heimskringla --content text: 3 hits (3 sure), all read in context. One is Laing's footnote on Thor's hammer (scan page 248); his words are not harvested here (rule 6)."
+  - how: "The Ynglinga Saga was read whole (heimskringla-1, scan pages 240–285), with the verses and the footnotes."
+  - how: "The later sagas, in which Thor is an idol and a toast, have no address and cannot be cited; they were not read."
+coverage: full
+unread: ""
+
+passages:
+  - id: y5
+    work: ynglinga-saga
+    passage: "5"
+    volume: heimskringla-1
+    pages: [244]
+    topics: [myth, worship]
+    story: odins-journey-from-asia
+    says: >-
+      Odin settled at Sigtun and built a large temple there, with sacrifices
+      after the custom of the Asaland people. He gave domains to the temple
+      gods: Thor dwelt in Thrudvong.
+    quotes:
+      - text: "To the temple gods he gave also domains."
+        page: 244
+      - text: "Thor in Thrudvong, Baldor in Breidablik; to all of them he gave good domains."
+        page: 244
+    names: [Thor, Thrudvong, Odin, Sigtun]
+    note: >-
+      The verb stands earlier in the sentence: "Niord dwelt in Noatun". The
+      saga tells of the gods as chiefs from Asia, and Thrudvong is a domain
+      in Sweden that Odin gives. It does not call Thor a son of Odin.
+
+  - id: y7
+    work: ynglinga-saga
+    passage: "7"
+    volume: heimskringla-1
+    pages: [247]
+    topics: [worship, names]
+    says: >-
+      People sacrificed to Odin and the twelve chiefs from Asaland, called
+      them their gods and believed in them long after. From Thor's name come
+      the names Thorer and Thorarinn, and with other additions Steenthor and
+      Hafthor.
+    quotes:
+      - text: "People sacrificed to Odin, and the twelve chiefs from Asaland, — called them their gods, and believed in them long after."
+        page: 247
+      - text: "from Thor's name comes Thorer, also Thorarinn ; and also it is sometimes augmented by other additions, as Steenthor, or Hafthor"
+        page: 247
+    names: [Thor, Thorer, Thorarinn, Steenthor, Hafthor, Odin]
+    note: >-
+      The twelve chiefs are not named one by one; that Thor is one of them
+      is not said. The names are names of men.
+
+silent:
+  - topic: domains
+    how: "The saga was read whole. It gives Thor a dwelling and says nothing of thunder or of what he rules."
+  - topic: symbols
+    how: "The saga was read whole. Thor's hammer stands only in Laing's footnote (scan page 248)."
+  - topic: parents
+    how: "The saga was read whole. It names no father or mother of Thor."
+  - topic: siblings
+    how: "The saga was read whole; none is named."
+  - topic: consorts
+    how: "The saga was read whole; none is named."
+  - topic: children
+    how: "The saga was read whole; none is named."
+  - topic: birth
+    how: "The saga was read whole; nothing is told."
+  - topic: festivals
+    how: "The saga was read whole. The three yearly sacrifices of chapter 8 are not given to Thor."
+  - topic: appearance
+    how: "The saga was read whole; nothing is told."

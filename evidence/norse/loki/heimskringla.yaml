@@ -1,0 +1,75 @@
+god: norse/loki
+source: heimskringla
+harvested: 2026-12-24
+
+search:
+  - how: "node tools/sources/find.ts norse/loki --source heimskringla --content text: 6 hits (6 sure), all read in context. Four stand in Laing's footnotes (scan pages 255 and 282); his words are not harvested here (rule 6)."
+  - how: "The Ynglinga Saga was read whole (heimskringla-1, scan pages 240–285), with the verses and the footnotes. Loke is named only in two of Thiodolf's verses, never in the prose: he is not among the gods who come with Odin or receive domains (chapter 5)."
+coverage: full
+unread: ""
+
+passages:
+  - id: y20
+    work: ynglinga-saga
+    passage: "20"
+    volume: heimskringla-1
+    pages: [255]
+    topics: [children]
+    says: >-
+      Thiodolf's verse on the death of King Dyggve says that Loke's daughter
+      wanted a husband of Ingve's race in her house, and therefore snatched
+      Dyggve away from the light of day.
+    quotes:
+      - text: "For Loke's daughter* in her house Of Ingve's race would have a spouse"
+        page: 255
+      - text: "Therefore the fell-one snatched away Brave Dyggve from the light of day."
+        page: 255
+    names: [Loke, Ingve, Dyggve]
+    note: >-
+      Speaker of the verse: the poet Thiodolf. The verse does not name the
+      daughter; Laing's footnote on the page does (Hael), and so does the
+      verse in chapter 51 (y51). The asterisk in the first quote is the mark
+      of that footnote.
+
+  - id: y51
+    work: ynglinga-saga
+    passage: "51"
+    volume: heimskringla-1
+    pages: [282]
+    topics: [children, siblings]
+    says: >-
+      Thiodolf's verse on King Eystein, who drowned, says that grim Haele,
+      the girl of Lokke, Tempest's brother, clutched his soul away.
+    quotes:
+      - text: "Of Lokkef, Tempest's brother's girl, Grim Haele, clutched his soul away"
+        page: 282
+    names: [Lokke, Hæle, Tempest, Eystein]
+    note: >-
+      Speaker of the verse: the poet Thiodolf. The stored text reads
+      "Lokkef": the f is the mark of Laing's footnote. The verse can be read
+      as "Lokke, the brother of Tempest"; the footnote reads it so and gives
+      the brother the name Bileister. The daughter is Hæle; compare
+      prose-edda gylfe 33 (Byleist is Loke's brother) and 34 (Hel is his
+      daughter).
+
+silent:
+  - topic: names
+    how: "The saga was read whole. It gives no by-name and explains no name."
+  - topic: domains
+    how: "The saga was read whole. \"The evil principle\" stands in Laing's footnotes, not in the text."
+  - topic: symbols
+    how: "The saga was read whole; nothing is told."
+  - topic: parents
+    how: "The saga was read whole; none is named."
+  - topic: consorts
+    how: "The saga was read whole; none is named."
+  - topic: birth
+    how: "The saga was read whole; nothing is told."
+  - topic: myth
+    how: "The saga was read whole. It tells no story in which Loke acts."
+  - topic: worship
+    how: "The saga was read whole. No sacrifice or temple is Loke's."
+  - topic: festivals
+    how: "The saga was read whole; none is named."
+  - topic: appearance
+    how: "The saga was read whole; nothing is told."

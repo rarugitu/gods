@@ -1,0 +1,122 @@
+god: norse/njord
+source: juengere-edda
+harvested: 2026-12-24
+
+search:
+  - how: "node tools/sources/find.ts norse/njord --source juengere-edda --content text: 23 hits (19 sure, 4 to read), all read in context"
+  - how: "The 4 hits to read are the plural 'Njörde' in paraphrases for warriors, not the god"
+  - how: "This file holds only what confirms, corrects or adds to prose-edda, the same work in English, whose file has the full account; a topic without a passage here is not silent for that reason"
+  - how: "Read whole, for eight gods at once: Gylfis Betörung 9, 15 and 20 to 54 (scan pages 64, 70, 71, 76–123) and Die Dichtersprache 1 to 22, 32 to 35, 37 and 39 (scan pages 124–173, 184–193); the other chapters by their hits, with the lines around them"
+  - how: "The recognised Fraktur has many errors (long s as 'f', F as 'S', K as 'B', 'R' or 'P', G as 'B'). Quotes keep them as stored; the forms in `names` are the harvester's reading"
+  - how: "Excluded, never quoted or used: the stanzas translated by Felix Genzmer. Hits in the Strophenverzeichnis (from scan page 282) are paraphrases for warriors and women and have no address"
+coverage: full
+unread: ""
+
+passages:
+  # Gylfis Betörung. Hoch, Ebenhoch and Dritt answer Gangleri (King Gylfi).
+  - id: gy23a
+    work: gylfaginning
+    passage: "23"
+    volume: juengere-edda
+    pages: [78, 79]
+    topics: [domains, worship, birth, names]
+    says: >-
+      Njörd lives in Noatun in heaven, which means enclosure of ships.
+      He rules the wind and calms sea and fire, and men call on him for
+      seafaring and fishing. He is not of the race of the Aesir. He grew
+      up in Wanenheim; the Wanes gave him to the gods as a hostage and
+      took Hönir for it.
+    quotes:
+      - text: "man ruft ihn an für Seefahrt und Siſchfang"
+        page: 78
+      - text: "Dom Aſengeſchlecht ift Njoͤrd nicht."
+        page: 79
+    names: [Njörd, Noatun, Hönir]
+    note: "Confirms prose-edda gylfe 23 (g23a, g23b) and adds the sentence that he is not of the race of the Aesir. The peace between gods and Wanes is ascribed to Hönir ('dieser'), not to Njörd. The meaning of Noatun, 'Gehöft der Schiffe', is given in brackets in the text, that is by the translator."
+
+  - id: gy23b
+    work: gylfaginning
+    passage: "23"
+    volume: juengere-edda
+    pages: [79]
+    topics: [consorts, myth]
+    story: njord-and-skadi
+    says: >-
+      Njörd's wife is Skadi, daughter of the giant Thjazi. She wants to
+      live in the mountains in Thrymheim, he near the sea. They agreed
+      to stay nine days in Thrymheim and then nine days in Noatun by
+      turns. At last Skadi went back up to the mountains. She travels on
+      skis with a bow and kills game.
+    quotes:
+      - text: "immer neun Tage in Thrymheim, und dann neun Tage in Noatun zu weilen"
+        page: 79
+      - text: "Da wanderte Skadi wieder hinauf auf die Berge und wohnte fortan in Thrymheim."
+        page: 79
+    names: [Njörd, Skadi, Thjazi, Thrymheim, Noatun]
+    note: "Corrects prose-edda gylfe 23 (g23c), which has nine nights in Thrymheim and three in Noatun. The verses of the two and the stanza on Thrymheim are excluded."
+
+  - id: gy24
+    work: gylfaginning
+    passage: "24"
+    volume: juengere-edda
+    pages: [80]
+    topics: [children]
+    says: >-
+      Later Njörd in Noatun had two children, a son Frey and a daughter
+      Freyja. Frey rules rain and sunshine and so the growth of the
+      earth, and is called on for harvest and peace. Freyja is the most
+      famous of the goddesses; it is good for lovers to call on her.
+    quotes:
+      - text: "Später befam Yijörd in Noatun zwei Rinder, das eine hieß Srey, die Tochter Freyja"
+        page: 80
+      - text: "Liebende tun gut, fie anzurufen"
+        page: 80
+    names: [Njörd, Noatun, Frey, Freyja]
+    note: "Confirms prose-edda gylfe 24. 'Srey' is a misreading of 'Frey'."
+
+  # Die Dichtersprache
+  - id: sk1a
+    work: skaldskaparmal
+    passage: "1"
+    volume: juengere-edda
+    pages: [126]
+    topics: [consorts, myth, appearance]
+    story: skadis-atonement
+    says: >-
+      Skadi came armed to Asgard to avenge her father Thjazi. As
+      compensation she might choose a husband among the Aesir by the
+      feet alone. She chose a pair of very beautiful feet and said that
+      nothing on Baldr would be ugly. But it was Njörd of Noatun.
+    quotes:
+      - text: "An Baldr wird nichts Häßliches fein.“ Es war aber Wjörd aus Noatun."
+        page: 126
+    names: [Skadi, Thjazi, Baldr, Njörd, Noatun]
+    note: "Confirms prose-edda brage 2 (b2d, b2e). 'Wjörd' is a misreading of 'Njörd'."
+
+  - id: sk6
+    work: skaldskaparmal
+    passage: "6"
+    volume: juengere-edda
+    pages: [147, 148]
+    topics: [names, children, domains, consorts]
+    says: >-
+      Njörd is called god of the Wanes, kinsman of the Wanes, a Wane,
+      father of Frey and Freyja, and god of gifts of wealth. It is
+      mentioned that Skadi left him.
+    quotes:
+      - text: "Bott der Reichtumsgaben"
+        page: 147
+      - text: "Hier ift erwähnt, daß Skadi den Njörd verließ"
+        page: 148
+    names: [Njörd, Frey, Freyja, Skadi]
+    note: "Not in prose-edda: Anderson's Extracts leave this chapter out. Stanza 59 between the two quotes is excluded and not used. 'Hier' in the second quote is the excluded stanza; the sentence is the author's prose and goes on 'wie schon erzählt' (gylfaginning 23, gy23b)."
+
+silent:
+  - topic: festivals
+    how: "No passage names a feast held for the god or a date."
+  - topic: siblings
+    how: "No passage names a brother or a sister."
+  - topic: parents
+    how: "No passage names the parents."
+  - topic: symbols
+    how: "No passage gives the god an animal, a plant or an object."

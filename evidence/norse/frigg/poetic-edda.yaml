@@ -1,0 +1,252 @@
+god: norse/frigg
+source: poetic-edda
+harvested: 2026-12-24
+
+search:
+  - how: >-
+      node tools/sources/find.ts norse/frigg --source poetic-edda --content
+      text: 43 hits (41 sure, 2 to read), all read in context. Many stand in
+      Bellows's introductory notes and footnotes; his words are in
+      edition-notes.yaml.
+  - how: >-
+      Scan pages 41–67, 107–109, 117–242, 257–291, 399–404 and 514 were read
+      whole, so that places where Frigg is not named were seen too.
+  - how: >-
+      The rest of the Hovamol and of the Vafthruthnismol, the Rigsthula and the
+      poems about heroes were searched, not read: Frigg, Hlin, Fulla, Fensalir,
+      Fjorgyn. The only place there is oddrunargratr 8 (od8).
+  - how: >-
+      The 2 hits to read are Hlin in voluspo 53 and its footnote (vo53).
+      Mengloth in the Svipdagsmol, Saga in grimnismol 7 and Gefjun in lokasenna
+      20–21 are left out: only footnotes see Frigg in them.
+coverage: full
+unread: ""
+
+passages:
+  - id: vo34
+    work: voluspo
+    passage: "34"
+    volume: poetic-edda
+    pages: [55]
+    topics: [myth, other]
+    story: death-of-baldr
+    says: >-
+      After Baldr's death Frigg wept bitterly in Fensalir for Valhall's need.
+    quotes:
+      - text: "But in Fensalir did Frigg weep sore For Valhall’s need"
+        page: 55
+    names: ["Frigg", "Fensalir", "Valhall"]
+    note: >-
+      Speaker: a wise-woman (she does not name herself), to Othin (voluspo 28:
+      "Othin, I know where thine eye is hidden"). The stanza does not say that
+      Baldr is her son or Fensalir her home; the first follows from lo27, the
+      second is in the footnote.
+
+  - id: vo53
+    work: voluspo
+    passage: "53"
+    volume: poetic-edda
+    pages: [62]
+    topics: [myth, consorts, names]
+    story: ragnarok
+    says: >-
+      Another hurt comes to Hlin when Othin goes to fight with the wolf and
+      Beli's fair slayer seeks out Surt, for there the joy of Frigg must fall.
+    quotes:
+      - text: "Now comes to Hlin yet another hurt, When Othin fares to fight with the wolf"
+        page: 62
+      - text: "For there must fall the joy of Frigg."
+        page: 62
+    names: ["Hlin", "Frigg", "Othin", "Surt"]
+    note: >-
+      Speaker: a wise-woman (she does not name herself), to Othin (voluspo 28:
+      "Othin, I know where thine eye is hidden"). "The joy of Frigg" is Othin
+      by the sense and by the footnote. The stanza does not say that Hlin is
+      Frigg; the footnote has "apparently another name for Frigg".
+
+  - id: va1
+    work: vafthruthnismol
+    passage: "1–4"
+    volume: poetic-edda
+    pages: [109]
+    topics: [myth, consorts]
+    story: odin-and-vafthrudnir
+    says: >-
+      Othin asks Frigg for counsel before he goes to match his wisdom with the
+      giant Vafthruthnir. She would rather keep Heerfather at home, for she
+      knows no giant as mighty; then she wishes him a safe journey and return
+      and a keen mind.
+    quotes:
+      - text: "Counsel me, Frigg, for I long to fare, And Vafthruthnir fain would find;"
+        page: 109
+      - text: "Heerfather here at home would I keep, Where the gods together dwell ;"
+        page: 109
+      - text: "Safe mayst thou go, safe come again, And safe be the way thou wendest !"
+        page: 109
+    names: ["Frigg", "Othin", "Heerfather", "Vafthruthnir"]
+    note: >-
+      Speakers: Othin and Frigg. The stanzas do not call her his wife; the
+      prose of the Lokasenna does (lo1).
+
+  - id: gr1b
+    work: grimnismol
+    passage: "1"
+    volume: poetic-edda
+    pages: [126]
+    topics: [myth]
+    story: odin-and-geirroth
+    says: >-
+      Othin and Frigg sit in Hlithskjolf and look over all the worlds. Othin
+      mocks her fosterling Agnar, who lives with a giantess in a cave, while
+      his own, Geirröth, is a king. Frigg says that Geirröth is so miserly
+      that he tortures his guests when he thinks too many come. They make a
+      wager about it.
+    quotes:
+      - text: "Othin and Frigg sat in Hlithskjolf and looked over all the worlds."
+        page: 126
+      - text: "Frigg said: “He is so miserly that he tortures his guests if he thinks that too many of them come to him.”"
+        page: 126
+    names: ["Othin", "Frigg", "Hlithskjolf", "Agnar", "Geirröth"]
+    note: >-
+      Prose of the compiler, not a stanza; the passage index gives it to the
+      stanza next to it. The couple who brought up the boys are only "a poor
+      peasant" and "the housewife" in the prose (scan page 125).
+
+  - id: gr1c
+    work: grimnismol
+    passage: "1"
+    volume: poetic-edda
+    pages: [126, 127]
+    topics: [myth]
+    story: odin-and-geirroth
+    says: >-
+      Frigg sends her maid-servant Fulla to warn Geirröth of a magician whom
+      no dog will leap at. It is a great slander that the king is not
+      hospitable, but he has the man in the dark-blue mantle seized and
+      tortured between two fires. The man is Othin.
+    quotes:
+      - text: "Frigg sent her maid-servant, Fulla, to Geirröth. She bade the king beware lest a magician who was come thither to his land should bewitch him"
+        page: 126
+      - text: "The king had him tortured to make him speak, and set him between two fires"
+        page: 127
+    names: ["Frigg", "Fulla", "Geirröth", "Grimnir"]
+    note: >-
+      Prose of the compiler, not a stanza; the passage index gives it to the
+      stanza next to it. That Grimnir is Othin comes out in stanza 54.
+
+  - id: lo1
+    work: lokasenna
+    passage: "1"
+    volume: poetic-edda
+    pages: [191]
+    topics: [consorts, myth]
+    story: lokis-insults
+    says: >-
+      To Ægir's feast came Othin and Frigg, his wife.
+    quotes:
+      - text: "To this feast came Othin and Frigg, his wife."
+        page: 191
+    names: ["Othin", "Frigg"]
+    note: >-
+      Prose of the compiler, not a stanza; the passage index gives it to the
+      stanza next to it. The plainest words in the volume for the marriage.
+
+  - id: lo25
+    work: lokasenna
+    passage: "25–26"
+    volume: poetic-edda
+    pages: [200]
+    topics: [myth, consorts, names]
+    story: lokis-insults
+    says: >-
+      Frigg asks that the deeds that Othin and Loki did in days gone by should
+      not be told among men. Loki calls her Fjorgyn's wife and Vithrir's wife,
+      ever lustful, who had both Vili and Ve in her bosom.
+    quotes:
+      - text: "Whate’er ye have done in days gone by, Old tales should ne’er be told."
+        page: 200
+      - text: "Be silent, Frigg! thou art Fjorgyn’s wife, But ever lustful in love ; For Vili and Ve, thou wife of Vithrir, Both in thy bosom have lain."
+        page: 200
+    names: ["Frigg", "Fjorgyn", "Vithrir", "Vili", "Ve"]
+    note: >-
+      Speakers: Frigg, to Othin and Loki; Loki, as an insult. Vithrir is Othin
+      (footnote). Bellows prints "Fjorgyn's wife" and takes Fjorgyn for Othin;
+      the Prose Edda has to be compared on Fjorgyn. In harbarthsljoth 56
+      Fjorgyn is Thor's mother.
+
+  - id: lo27
+    work: lokasenna
+    passage: "27–28"
+    volume: poetic-edda
+    pages: [201]
+    topics: [myth, children]
+    story: death-of-baldr
+    says: >-
+      Frigg says that Loki would not leave the gods without a fight if a son
+      like Baldr were by her now. He answers that it is his fault that she no
+      more sees Baldr ride home.
+    quotes:
+      - text: "If a son like Baldr were by me now, Here within Ægir’s hall"
+        page: 201
+      - text: "Mine is the blame that Baldr no more Thou seest ride home to the hall."
+        page: 201
+    names: ["Frigg", "Baldr", "Loki", "Ægir"]
+    note: >-
+      Speakers: Frigg and Loki. The poems' only word on Frigg as Baldr's
+      mother; the footnotes say it plainly.
+
+  - id: lo29
+    work: lokasenna
+    passage: "29"
+    volume: poetic-edda
+    pages: [201]
+    topics: [domains]
+    says: >-
+      Frigg knows well the fate of all, though she does not say it herself.
+    quotes:
+      - text: "does Frigg know well, Though herself she says it not."
+        page: 201
+    names: ["Frigg", "Freyja", "Loki"]
+    note: >-
+      Speaker: Freyja, to Loki. The line begins "The fate of all"; the
+      recognised text has "Hie" for "The", so the quote starts after it.
+
+  - id: od8
+    work: oddrunargratr
+    passage: "8"
+    volume: poetic-edda
+    pages: [514]
+    topics: [domains, worship]
+    says: >-
+      Borgny, whom Oddrun has helped in childbirth with charms, wishes that
+      the holy ones, Frigg and Freyja and favoring gods, may help Oddrun as
+      she saved her.
+    quotes:
+      - text: "So may the holy ones thee help, Frigg and Freyja and favoring gods, As thou hast saved me from sorrow now."
+        page: 514
+    names: ["Frigg", "Freyja", "Borgny", "Oddrun"]
+    note: >-
+      Speaker: Borgny, a woman of the hero poems, to Oddrun, after the birth
+      of a boy and a girl (stanza 7). A blessing, not a rite. From this stanza
+      the footnote makes Frigg a goddess of healing (edition-notes be-p472).
+
+silent:
+  - topic: parents
+    how: >-
+      No stanza names her parents. Fjorgyn stands beside her once, and Bellows
+      translates it as her husband (lo25).
+  - topic: siblings
+    how: >-
+      No hit names a brother or sister of Frigg.
+  - topic: birth
+    how: >-
+      No poem tells of her birth or childhood.
+  - topic: symbols
+    how: >-
+      No hit gives her an animal, a plant or an object.
+  - topic: appearance
+    how: >-
+      No stanza describes how she looks.
+  - topic: festivals
+    how: >-
+      No hit names a feast of Frigg.

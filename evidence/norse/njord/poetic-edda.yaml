@@ -1,0 +1,230 @@
+god: norse/njord
+source: poetic-edda
+harvested: 2026-12-24
+
+search:
+  - how: >-
+      node tools/sources/find.ts norse/njord --source poetic-edda --content
+      text: 40 hits (39 sure, 1 to read), all read in context. Many stand in
+      Bellows's introductory notes and footnotes; his words are in
+      edition-notes.yaml.
+  - how: >-
+      Scan pages 41–67, 107–109, 117–242, 257–291 and 399–404 were read whole,
+      so that places where Njorth is not named were seen too.
+  - how: >-
+      The rest of the Hovamol and of the Vafthruthnismol, the Rigsthula and the
+      poems about heroes were searched, not read: Njorth, Noatun, Wanes. Only
+      the Wanes stand there once (sigrdrifumol 18), without him.
+  - how: >-
+      The hit to read is "Nj orth" in a footnote on scan page 203. Passing
+      mentions left out: skirnismol 39–42, where Freyr is "the son of Njorth"
+      (sk1 has the relation), and voluspo 23–24 on the war with the Wanes, which
+      does not name him.
+coverage: full
+unread: ""
+
+passages:
+  - id: va38
+    work: vafthruthnismol
+    passage: "38–39"
+    volume: poetic-edda
+    pages: [118, 119]
+    topics: [myth, parents, worship]
+    story: war-of-the-aesir-and-vanir
+    says: >-
+      Othin asks whence Njorth came to the kin of the gods, for he was not
+      begotten of gods; he rules rich in temples and shrines. Vafthruthnir
+      answers that the wise ones created him in the home of the Wanes and gave
+      him as a pledge to the gods. When the world falls he shall go home to
+      the wise Wanes.
+    quotes:
+      - text: "Whence came up Njorth to the kin of the gods, — (Rich in temples and shrines he rules, — ) Though of gods he was never begot ?"
+        page: 119
+      - text: "In the home of the Wanes did the wise ones create him, And gave him as pledge to the gods; At the fall of the world shall he fare once more Home to the Wanes so wise."
+        page: 119
+    names: ["Njorth", "Wanes"]
+    note: >-
+      Speakers: Othin and the giant Vafthruthnir. The stanzas do not speak of
+      the war; the footnote does (edition-notes be-p10). The line on temples
+      is "presumably spurious" (footnote). Lokasenna 34 and 35 also call him a
+      hostage. No other passage read says that he goes back at the end.
+
+  - id: gr11
+    work: grimnismol
+    passage: "11"
+    volume: poetic-edda
+    pages: [129, 130]
+    topics: [consorts]
+    says: >-
+      The sixth dwelling is Thrymheim, where Thjazi, the giant of marvelous
+      might, lived. Now Skathi, the god's fair bride, lives in the home that
+      her father had.
+    quotes:
+      - text: "Now Skathi abides, the god’s fair bride, In the home that her father had."
+        page: 130
+    names: ["Skathi", "Thjazi", "Thrymheim"]
+    note: >-
+      Speaker: Othin under the name Grimnir, bound between two fires, to
+      Agnar, son of King Geirröth. The stanza does not name the god; the
+      footnote has Njorth, and so has the prose of the Lokasenna (lo1). She
+      lives in Thrymheim and he in Noatun (gr16): the poems do not explain it,
+      Bellows tells it after Snorri (edition-notes be-p90).
+
+  - id: gr16
+    work: grimnismol
+    passage: "16"
+    volume: poetic-edda
+    pages: [131]
+    topics: [domains, worship, other]
+    says: >-
+      The eleventh dwelling is Noatun. There Njorth has set a home for
+      himself, and the sinless ruler of men sits in his temple, timbered high.
+    quotes:
+      - text: "The eleventh is Noatun; there has Njorth For himself a dwelling set; The sinless ruler of men there sits In his temple timbered high."
+        page: 131
+    names: ["Njorth", "Noatun"]
+    note: >-
+      Speaker: Othin under the name Grimnir, bound between two fires, to
+      Agnar, son of King Geirröth. The stanza says nothing of the sea; that
+      Noatun means "Ships'-Haven" and that Njorth calms the waves is in the
+      footnote (edition-notes be-p91).
+
+  - id: gr43
+    work: grimnismol
+    passage: "43"
+    volume: poetic-edda
+    pages: [141]
+    topics: [children]
+    says: >-
+      The ship Skithblathnir was made for the bright god Freyr, the noble son
+      of Njorth.
+    quotes:
+      - text: "The best of ships for the bright god Freyr, The noble son of Njorth."
+        page: 141
+    names: ["Freyr", "Njorth", "Skithblathnir"]
+    note: >-
+      Speaker: Othin under the name Grimnir, bound between two fires, to
+      Agnar, son of King Geirröth.
+
+  - id: sk1
+    work: skirnismol
+    passage: "1–2"
+    volume: poetic-edda
+    pages: [147, 148]
+    topics: [myth, children]
+    story: freyr-and-gerd
+    says: >-
+      Freyr, the son of Njorth, sits love-sick after he has seen a maiden in
+      Jotunheim. Njorth bids the servant Skirnir go and seek speech from his
+      son and learn who has so moved the wise one.
+    quotes:
+      - text: "Freyr, the son of Njorth, had sat one day in Hlithskjolf"
+        page: 147
+      - text: "Njorth bade him ask speech of Freyr."
+        page: 148
+      - text: "Go now, Skirnir! and seek to gain Speech from my son ;"
+        page: 148
+    names: ["Njorth", "Freyr", "Skirnir"]
+    note: >-
+      Prose of the compiler, not a stanza; the passage index gives it to the
+      stanza next to it. The last quote is Njorth's, to Skirnir. In the
+      manuscripts Skathi speaks these words and says "our son"; Bellows
+      changes the text after Snorri (edition-notes be-p108).
+
+  - id: lo1
+    work: lokasenna
+    passage: "1"
+    volume: poetic-edda
+    pages: [192]
+    topics: [myth, consorts]
+    story: lokis-insults
+    says: >-
+      Njorth and Skathi, his wife, are at Ægir's feast, with Freyr and Freyja.
+    quotes:
+      - text: "There were Njorth and Skathi his wife, Freyr and Freyja"
+        page: 192
+    names: ["Njorth", "Skathi", "Freyr", "Freyja"]
+    note: >-
+      Prose of the compiler, not a stanza; the passage index gives it to the
+      stanza next to it.
+
+  - id: lo33
+    work: lokasenna
+    passage: "33–35"
+    volume: poetic-edda
+    pages: [202, 203]
+    topics: [myth, children]
+    story: lokis-insults
+    says: >-
+      Njorth defends Freyja: it does little harm if a woman has a lord or a
+      lover or both, but it is a wonder that a womanish god who has borne
+      babes comes here. Loki says that Njorth was sent eastward as a hostage
+      to the gods, where the daughters of Hymir put his mouth to a shameful
+      use. Njorth answers that his gain was great: he has the son whom no man
+      hates and who is the foremost of the gods.
+    quotes:
+      - text: "Small ill does it work though a woman may have A lord or a lover or both ;"
+        page: 202
+      - text: "Be silent, Njorth; thou wast eastward sent, To the gods as a hostage given; And the daughters of Hymir their privy had When use did they make of thy mouth."
+        page: 203
+      - text: "Great was my gain, though long was I gone, To the gods as a hostage given; The son did I have whom no man hates, And foremost of gods is found."
+        page: 203
+    names: ["Njorth", "Loki", "Hymir"]
+    note: >-
+      Speakers: Njorth and Loki. The words on the daughters of Hymir are an
+      insult; nothing else is known of them (footnote). The son is Freyr
+      (footnote; grimnismol 43).
+
+  - id: lo36
+    work: lokasenna
+    passage: "36"
+    volume: poetic-edda
+    pages: [203]
+    topics: [myth, siblings, children, consorts]
+    story: lokis-insults
+    says: >-
+      Loki bids Njorth not to boast too high: he had so fair a son with his
+      sister.
+    quotes:
+      - text: "With thy sister hadst thou so fair a son, Thus hadst thou no worse a hope."
+        page: 203
+    names: ["Njorth", "Loki"]
+    note: >-
+      Speaker: Loki, as an insult that Njorth does not answer. The sister is
+      not named. Bellows says that the Ynglingasaga supports the story
+      (edition-notes be-p163).
+
+  - id: th22
+    work: thrymskvitha
+    passage: "22"
+    volume: poetic-edda
+    pages: [219, 220]
+    topics: [myth, children]
+    story: theft-of-thors-hammer
+    says: >-
+      Thrym expects Freyja as his bride, the daughter of Njorth out of Noatun.
+    quotes:
+      - text: "Now Freyja they bring to be my bride, The daughter of Njorth out of Noatun."
+        page: 220
+    names: ["Freyja", "Njorth", "Noatun"]
+    note: >-
+      Speaker: the giant Thrym, to his giants.
+
+silent:
+  - topic: birth
+    how: >-
+      "The wise ones" created him in the home of the Wanes (va38); no poem
+      tells more, and none names his parents.
+  - topic: symbols
+    how: >-
+      No stanza gives him an animal, a plant or an object. The ship of gr43 is
+      Freyr's.
+  - topic: appearance
+    how: >-
+      No stanza describes how he looks.
+  - topic: festivals
+    how: >-
+      No hit names a feast of Njorth.
+  - topic: names
+    how: >-
+      No stanza read gives Njorth a by-name or explains the name.

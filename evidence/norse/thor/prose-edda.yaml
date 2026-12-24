@@ -1,0 +1,952 @@
+god: norse/thor
+source: prose-edda
+harvested: 2026-12-24
+
+search:
+  - how: "node tools/sources/find.ts norse/thor --source prose-edda --content text: 214 hits (211 sure, 3 to read), all read in context"
+  - how: "The 3 hits to read: 'Thol' on scan page 114 is a river, not Thor; '.lord's son' (Jord's son) on 182 and 'Eindride' on 183 are Thor by Anderson's footnotes"
+  - how: "Read whole, for eight gods at once: The Fooling of Gylfe, its Afterword, Brage's Talk, its Afterword and the Extracts from the Poetical Diction (scan pages 57–227); of the Foreword scan pages 48–54, the other pages by their hits"
+  - how: "Every passage kept here was compared with the same passage of juengere-edda; the result opens each note. Where Anderson's passage is a stanza that Felix Genzmer translated in the German book, the note says that the comparison is not possible"
+  - how: "Passed over as bare mentions or doubles: the names of Vingthor's line in the Foreword (52, 53), Vidar 'strongest next after Thor' (97), the verses on Thor at the master builder's end (120) and at Ragnarok (153, 157), which are from the Elder Edda, the seat among the judges (161), most lines of Thor's Drapa (187–191), 'giant-slayer' in Brage's verse (213)"
+  - how: "Anderson's own pages (preface, introduction, notes, vocabulary, index) and his footnotes are not harvested here; they belong to edition-notes"
+coverage: full
+unread: ""
+
+passages:
+  # Foreword: the gods as men from Troy
+  - id: f6
+    work: foreword
+    passage: "6"
+    volume: prose-edda
+    pages: [49]
+    topics: [other]
+    says: >-
+      Saturn of Crete had a son Jupiter, a warrior held in awe by all
+      nations. Jupiter is put in the place of Thor, since all evil
+      wights fear him.
+    quotes:
+      - text: "Jupiter is put in the place of Thor, since all evil wights fear him."
+        page: 49
+    names: [Jupiter, Thor]
+    note: "Cross-check: not found in juengere-edda, which has no Foreword. The Foreword explains the gods as men of old kingdoms. The one place of this book that sets Thor beside a god of the south."
+
+  - id: f9t
+    work: foreword
+    passage: "9"
+    volume: prose-edda
+    pages: [52, 53]
+    topics: [parents, consorts, children, appearance, variant]
+    says: >-
+      Munon or Mennon, a king in Troy, and Troan, a daughter of Priamos,
+      had a son Tror, 'him we call Thor'. He was fostered in Thrace by
+      the duke Loricos. He was fair of face and his hair was fairer than
+      gold. At twelve he had his full strength and lifted ten bear skins
+      at once. He killed his foster-father Loricos and Loricos's wife
+      Lora or Glora, and took Thrace, 'this we call Thrudheim'. He
+      conquered berserks, giants, a very big dragon and many beasts. In
+      the north he found the prophetess Sibyl, 'whom we call Sif', and
+      married her; her hair was like gold. Their son was Loride.
+    quotes:
+      - text: "they had a son who hight Tror, him we call Thor."
+        page: 52
+      - text: "his hair was fairer than gold"
+        page: 52
+      - text: "conquered single- handed all the berserks and all the giants, and one very big dragon and many beasts"
+        page: 52
+      - text: "whom we call Sif, and married her"
+        page: 52
+    names:
+      [
+        Tror,
+        Thor,
+        Munon,
+        Mennon,
+        Troan,
+        Loricos,
+        Lora,
+        Glora,
+        Sibyl,
+        Sif,
+        Loride,
+        Hloride,
+        Thrudheim,
+      ]
+    note: "Cross-check: not found in juengere-edda, which has no Foreword. The learned Foreword makes Thor a man of Troy. Disagrees with gylfe 9 (g9), where he is the first son of Odin and Jord; here Odin descends from him. The line goes on on scan page 53 with Moda (Mode) and Magi (Magne) as later descendants, who are Thor's sons in gylfe 58 (g58)."
+
+  # The Fooling of Gylfe. Har, Jafnhar and Thride answer Ganglere (King Gylfe).
+  - id: g9
+    work: gylfe
+    passage: "9"
+    volume: prose-edda
+    pages: [73]
+    topics: [parents, names, domains]
+    says: >-
+      Odin's wife was Frigg, daughter of Fjorgvin; from the two is
+      descended the race of the asas. Jord (earth) was Odin's daughter
+      and his wife, and with her he had his first son, Asa-Thor. Thor
+      was given force and strength, by which he conquers all living
+      things.
+    quotes:
+      - text: "His wife hight Frigg, and she was the daughter of Fjorgvin"
+        page: 73
+      - text: "with her he begat his first son, and that is Asa-Thor."
+        page: 73
+      - text: "To him was given force and strength, whereby he conquers all things quick."
+        page: 73
+    names: [Odin, Frigg, Fjorgvin, Jord, Asa-Thor]
+    note: "Cross-check: juengere-edda gylfaginning 9 (scan page 64) agrees. 'Her' in the second quote is Jord (earth), named in the same sentence. Jord 'the mother of Thor' is counted among the goddesses in gylfe 37 (g37)."
+
+  - id: g15
+    work: gylfe
+    passage: "15"
+    volume: prose-edda
+    pages: [81]
+    topics: [other]
+    says: >-
+      The asas ride every day over Bifrost to their place of judgment at
+      the fountain of Urd. Balder's horse was burned with him. Thor goes
+      there on foot and wades rivers.
+    quotes:
+      - text: "The asas ride hither every day over Bifrost"
+        page: 81
+      - text: "Thor goes on foot to the doomstead, and wades the following rivers"
+        page: 81
+    names: [Thor, Balder, Bifrost]
+    note: "Cross-check: juengere-edda gylfaginning 15 (scan pages 70, 71) agrees (prose; the stanza that names the rivers is excluded there). The stanza is from the Elder Edda (Anderson's footnote: Grimner's Lay, 29), the better source for the rivers Kormt, Ormt and the two Kerlaugs and for the reason, that the bridge burns."
+
+  - id: g21a
+    work: gylfe
+    passage: "21"
+    volume: prose-edda
+    pages: [90]
+    topics: [names, domains, other]
+    says: >-
+      Asked about the other asas, Har names Thor first, as the foremost
+      of them. He is called Asa-Thor or Oku-Thor and is the strongest of
+      all gods and men. He rules over the realm Thrudvang. His hall
+      Bilskirner has five hundred and forty floors and is the largest
+      house that is known.
+    quotes:
+      - text: "Thor is the foremost of them. He is called Asa- Thor, or Oku-Thor."
+        page: 90
+      - text: "He is the strongest of all gods and men, and rules over the realm which is called Thrudvang."
+        page: 90
+      - text: "His hall is called Bilskirner. Therein are five hundred and forty floors"
+        page: 90
+    names: [Thor, Asa-Thor, Oku-Thor, Thrudvang, Bilskirner]
+    note: "Cross-check: juengere-edda gylfaginning 21 (scan page 77) agrees except: the realm is Thrudvang in Anderson, 'Thrudheim' in the German (which has 'Thrudwang' in 47, scan page 108, with the editors' note that it is the same); and 'the largest house that men have made' (Anderson) is 'das größte Gebäude, von dem man weiß' (the largest one knows of) in the German, which `says` follows. Har answers Ganglere's question about 'the other asas', after Odin (gylfe 20). Oku-Thor is 'Wagen-Thor' (Thor of the wagon) in the German; the next page (g21b) explains the name by the goats and the chariot."
+
+  - id: g21b
+    work: gylfe
+    passage: "21"
+    volume: prose-edda
+    pages: [91]
+    topics: [symbols, names]
+    says: >-
+      Thor has two goats, Tangnjost and Tangrisner, and a chariot which
+      they draw; therefore he is called Oku-Thor. He has three
+      treasures: the hammer Mjolner, which the giants know well, for he
+      has split many a skull of their kin with it; the belt of strength,
+      which doubles his strength; and iron gloves, which he needs to
+      hold the hammer's haft.
+    quotes:
+      - text: "Thor has two goats, by name Tangnjost and Tangrisner"
+        page: 91
+      - text: "The goats draw the chariot; wherefore he is called Oku-Thor."
+        page: 91
+      - text: "One of them is the hammer Mjolner, which the frost-giants and mountain-giants well know when it is raised"
+        page: 91
+      - text: "his iron gloves ; these he cannot do without when he lays hold of the hammer's haft"
+        page: 91
+    names: [Thor, Oku-Thor, Tangnjost, Tangrisner, Mjolner]
+    note: "Cross-check: juengere-edda gylfaginning 21 (scan pages 77, 78) agrees. The name of the belt is damaged in the stored text ('Megin^arder'); poetical-diction p. 176 prints Megingjard. Anderson's footnote calls the author's explanation of Oku-Thor mistaken; that is the editor's word."
+
+  - id: g31
+    work: gylfe
+    passage: "31"
+    volume: prose-edda
+    pages: [97]
+    topics: [children, consorts]
+    says: >-
+      Uller is a son of Sif and a step-son of Thor.
+    quotes:
+      - text: "Uller is the name of one, who is a son of Sif, and a step-son of Thor."
+        page: 97
+    names: [Uller, Sif, Thor]
+    note: "Cross-check: juengere-edda gylfaginning 31 (scan page 82) agrees. A step-son. That Sif is Thor's wife is said outright in the Foreword (f9t) and in juengere-edda skaldskaparmal 4 and 21."
+
+  - id: g37
+    work: gylfe
+    passage: "37"
+    volume: prose-edda
+    pages: [108]
+    topics: [parents]
+    says: >-
+      Jord, the mother of Thor, is counted among the goddesses.
+    quotes:
+      - text: "Jord, the mother of Thor, and Rind, Vale's mother, are numbered among the goddesses."
+        page: 108
+    names: [Jord, Thor, Rind, Vale]
+    note: "Cross-check: juengere-edda gylfaginning 36 (scan page 89) agrees."
+
+  - id: g43a
+    work: gylfe
+    passage: "43"
+    volume: prose-edda
+    pages: [117, 118]
+    topics: [myth]
+    story: sleipnir
+    says: >-
+      When the gods had made Midgard and Valhal, a builder offered to
+      build them a burg safe against the giants. As his reward he wanted
+      Freyja and the sun and the moon. The gods agreed, if he finished
+      it in one winter without any man's help. At Loke's suggestion he
+      was allowed his horse Svadilfare, which hauled huge rocks by
+      night.
+    quotes:
+      - text: "he should have Freyja, and he wanted the sun and moon besides"
+        page: 117
+      - text: "they should allow him to have the help of his horse, called Svadilfare, and at the suggestion of Loke this was granted him"
+        page: 118
+    names: [Freyja, Loke, Svadilfare]
+    note: "Cross-check: juengere-edda gylfaginning 42 (scan page 95) agrees. Thor is away, 'on a journey to the east fighting trolls' (scan page 118), and the builder had sworn guarantees because of him. The label is the one in use in evidence/norse/odin."
+
+  - id: g43c
+    work: gylfe
+    passage: "43"
+    volume: prose-edda
+    pages: [119]
+    topics: [myth, symbols]
+    story: sleipnir
+    says: >-
+      When the asas were sure that the builder was a mountain-giant,
+      they did not keep their oaths but called on Thor. He came at once
+      and paid the builder his wages with his hammer Mjolner: the first
+      blow broke his skull into small pieces.
+    quotes:
+      - text: "they did not heed their oaths, but called on Thor. He came straightway, swung his hammer, Mjolner, and paid the workman his wages"
+        page: 119
+      - text: "the first blow of the hammer, which broke his skull into small pieces"
+        page: 119
+    names: [Thor, Mjolner]
+    note: "Cross-check: juengere-edda gylfaginning 42 (scan page 96) disagrees on one point: seeing that he will fail, the builder 'resumed his giant form' (Anderson), but 'da geriet er in den Riesenzorn' (he fell into a giant's rage) in the German. The rest agrees; `says` leaves the point out. A stanza of the Vala's Prophecy follows on scan page 120 ('Thor alone did this'), better taken from the Elder Edda."
+
+  - id: g45a
+    work: gylfe
+    passage: "45"
+    volume: prose-edda
+    pages: [122]
+    topics: [myth, symbols]
+    story: thor-and-utgard-loki
+    says: >-
+      Oku-Thor set out with his goats and his chariot, and with him
+      Loke. They lodged with a peasant. Thor killed the goats and had
+      them boiled, and invited the peasant, his wife, his son Thjalfe
+      and his daughter Roskva to eat. He told them to throw the bones
+      onto the skins. Thjalfe broke a thigh bone with his knife to get
+      at the marrow. In the morning Thor hallowed the skins with the
+      hammer Mjolner, and the goats stood up; but one limped.
+    quotes:
+      - text: "In the evening Thor took his goats and killed them both, whereupon he had them flayed and borne into a kettle."
+        page: 122
+      - text: "Thjalfe, the bonde's son, had the thigh of one of the goats, which he broke asunder with his knife"
+        page: 122
+      - text: "took the hammer Mjolner, lifted it and hallowed the goat-skins. Then the goats arose, but one of them limped on one of its hind legs."
+        page: 122
+    names: [Oku-Thor, Thor, Loke, Thjalfe, Roskva, Mjolner]
+    note: "Cross-check: juengere-edda gylfaginning 44 (scan pages 98, 99) agrees. Thride and Har are asked whether Thor ever met anything stronger than himself; the passage opens the journey to Utgard-Loke (g46a) and has its story label. Hymir's song in the Elder Edda also has a lame goat, with another cause. The paragraph has no number in print: the index counts it as gylfe 45."
+
+  - id: g45b
+    work: gylfe
+    passage: "45"
+    volume: prose-edda
+    pages: [123]
+    topics: [myth, appearance]
+    story: thor-and-utgard-loki
+    says: >-
+      Thor let his brows sink over his eyes and gripped the hammer until
+      his knuckles were white. The peasant and his household begged for
+      peace and offered all they had. Thor's anger left him, and he took
+      the children Thjalfe and Roskva; they have been his servants ever
+      since.
+    quotes:
+      - text: "Thor took hold of the handle of his hammer so hard that his knuckles grew white."
+        page: 123
+      - text: "took as a ransom the bonde's children, Thjalfe and Roskva. They became his servants, and have always accompanied him since that time."
+        page: 123
+    names: [Thor, Thjalfe, Roskva]
+    note: "Cross-check: juengere-edda gylfaginning 44 (scan page 99) agrees."
+
+  - id: g46a
+    work: gylfe
+    passage: "46"
+    volume: prose-edda
+    pages: [123, 124]
+    topics: [myth]
+    story: thor-and-utgard-loki
+    says: >-
+      Thor went east into Jotunheim with Loke, Thjalfe and Roskva. At
+      night they found a very large hall. The ground shook, and they hid
+      in a side room, with Thor in the doorway holding his hammer. In
+      the morning they saw a huge man asleep in the wood. He called
+      himself Skrymer, and the hall was his glove, the side room its
+      thumb.
+    quotes:
+      - text: "went on his way east into Jotunheim"
+        page: 123
+      - text: "Thor held his hammer by the handle, ready to defend himself"
+        page: 124
+      - text: "Then Thor saw that the glove was the hall in which he had spent the night, and that the adjoining room was the thumb of the glove."
+        page: 124
+    names: [Thor, Loke, Thjalfe, Roskva, Skrymer, Asa-Thor]
+    note: "Cross-check: juengere-edda gylfaginning 45 (scan pages 99, 100) agrees. Skrymer is Utgard-Loke himself, as he tells Thor at the parting (gylfe 48, g48a)."
+
+  - id: g46b
+    work: gylfe
+    passage: "46"
+    volume: prose-edda
+    pages: [125, 126, 127]
+    topics: [myth]
+    story: thor-and-utgard-loki
+    says: >-
+      Skrymer tied all the food into one bag, and Thor could not loosen
+      a single knot. Three times that night Thor struck the sleeping
+      Skrymer on the head with Mjolner. Skrymer woke and asked whether a
+      leaf had fallen on him, then an acorn, then some moss from the
+      tree. He warned them not to brag before the men of Utgard-Loke and
+      went off to the north.
+    quotes:
+      - text: "he could not get one knot loosened"
+        page: 125
+      - text: "Skry- mer awoke and asked whether some leaf had fallen upon his head"
+        page: 125
+      - text: "The hammer sank up to the handle."
+        page: 126
+    names: [Thor, Skrymer, Mjolner, Utgard-Loke]
+    note: "Cross-check: juengere-edda gylfaginning 45 (scan pages 100, 101) agrees."
+
+  - id: g47a
+    work: gylfe
+    passage: "47"
+    volume: prose-edda
+    pages: [127, 128, 129]
+    topics: [myth]
+    story: thor-and-utgard-loki
+    says: >-
+      They came to the burg of King Utgard-Loke, who scorned Thor as a
+      stripling. No one might stay there without some skill. Loke said
+      that no one could eat faster than he, and he ate against one Loge
+      from the two ends of a trough. Loke ate all the flesh, but Loge
+      ate flesh, bones and trough, and Loke lost. Thjalfe ran three
+      races against one Huge and lost them all.
+    quotes:
+      - text: "there is no one present who can eat his food faster than I"
+        page: 128
+      - text: "Loke had eaten all the flesh off from the bones, but Loge had con- sumed both the flesh and the bones, and the trough too."
+        page: 128
+    names: [Utgard-Loke, Thor, Oku-Thor, Loke, Loge, Thjalfe, Huge]
+    note: "Cross-check: juengere-edda gylfaginning 46 (scan pages 102, 103) agrees. Utgard-Loke is a giant king and not the god Loke, who travels with Thor."
+
+  - id: g47b
+    work: gylfe
+    passage: "47"
+    volume: prose-edda
+    pages: [130, 131]
+    topics: [myth]
+    story: thor-and-utgard-loki
+    says: >-
+      Thor chose to drink. Utgard-Loke had a horn brought that good
+      drinkers empty in one draught and nobody in more than three. Thor
+      drank three times with all his might. After the third draught the
+      horn held visibly less, but he gave it back.
+    quotes:
+      - text: "there is no drinker so wretched that he cannot exhaust it in three"
+        page: 130
+      - text: "Then Thor became wroth, set the horn to his mouth and drank with all his might and kept on as long as he could"
+        page: 131
+      - text: "he gave back the horn and would not drink any more"
+        page: 131
+    names: [Thor, Asa-Thor, Utgard-Loke]
+    note: "Cross-check: juengere-edda gylfaginning 46 (scan pages 104, 105) agrees."
+
+  - id: g47c
+    work: gylfe
+    passage: "47"
+    volume: prose-edda
+    pages: [131, 132]
+    topics: [myth]
+    story: thor-and-utgard-loki
+    says: >-
+      Then Thor was to lift Utgard-Loke's grey cat from the floor. It
+      arched its back, and he raised only one of its feet. In anger he
+      asked for a wrestling match. Utgard-Loke called his old
+      foster-mother Elle. The harder Thor gripped, the firmer she stood,
+      and at last he was brought down on one knee.
+    quotes:
+      - text: "the cat lifted one foot, and Thor did not carry the game any further"
+        page: 132
+      - text: "the more Thor tightened his grasp, the firmer she stood"
+        page: 132
+      - text: "before long Thor was brought down on one knee"
+        page: 132
+    names: [Thor, Asa-Thor, Utgard-Loke, Elle]
+    note: "Cross-check: juengere-edda gylfaginning 46 (scan pages 105, 106) agrees."
+
+  - id: g48a
+    work: gylfe
+    passage: "48"
+    volume: prose-edda
+    pages: [133, 134]
+    topics: [myth]
+    story: thor-and-utgard-loki
+    says: >-
+      In the morning Utgard-Loke led them out of the burg and told Thor
+      that he had deceived him with illusions. He himself was the man in
+      the wood. He had put a mountain before the hammer, and Thor's
+      three blows had cut three valleys in it. Loge, who ate against
+      Loke, was wildfire. Huge, who ran against Thjalfe, was
+      Utgard-Loke's thought.
+    quotes:
+      - text: "Know, then, that I have deceived you with illusions."
+        page: 133
+      - text: "The mountain I brought before the blows without your seeing it."
+        page: 134
+      - text: "he burned the trough no less rapidly than the meat"
+        page: 134
+    names: [Utgard-Loke, Thor, Loke, Loge, Thjalfe, Huge]
+    note: "Cross-check: juengere-edda gylfaginning 47 (scan pages 106, 107) agrees."
+
+  - id: g48b
+    work: gylfe
+    passage: "48"
+    volume: prose-edda
+    pages: [134, 135]
+    topics: [myth]
+    story: thor-and-utgard-loki
+    says: >-
+      The horn stood with one end in the sea, and Thor's drinking made
+      what is now called the ebb. The cat was the Midgard-serpent, which
+      lies around all lands, and all were frightened when he raised its
+      foot. Elle was old age, whom no one can withstand. Thor lifted his
+      hammer to strike, but Utgard-Loke and the burg were gone. He went
+      home to Thrudvang and resolved to meet the Midgard-serpent again.
+    quotes:
+      - text: "One end of the horn stood in the sea, but that you did not see."
+        page: 134
+      - text: "It was in reality the Midgard-serpent, which surrounds all lands."
+        page: 135
+      - text: "none has ever been, and none shall ever be, that Elle (eld, old age) will not get the better of him"
+        page: 135
+      - text: "he saw a beautiful and large plain, but no burg"
+        page: 135
+    names: [Thor, Utgard-Loke, Elle, Midgard-serpent, Thrudvang]
+    note: "Cross-check: juengere-edda gylfaginning 47 (scan pages 107, 108) agrees. Utgard-Loke speaks to Thor. 'It' in the second quote is the cat."
+
+  - id: g49a
+    work: gylfe
+    passage: "49"
+    volume: prose-edda
+    pages: [136, 137]
+    topics: [myth]
+    story: thor-and-hymir
+    says: >-
+      Soon after, Thor left Midgard without chariot, goats or
+      companions, in the shape of a young man, and lodged with the giant
+      Hymer. In the morning he asked to row out with him to fish. Hymer
+      thought him too small and young. For bait Thor took the largest of
+      Hymer's oxen, Himinbrjot, and tore off its head.
+    quotes:
+      - text: "He went out of Midgard in the guise of a young man, and came in the evening to a giant by name Hymer."
+        page: 136
+      - text: "He took the largest ox, which w^as called Himinbrjot, twisted his head off"
+        page: 137
+    names: [Thor, Hymer, Himinbrjot]
+    note: "Cross-check: juengere-edda gylfaginning 48 (scan pages 108, 109) agrees. Anderson's footnote: the giant is 'Called Ymer in the Younger Edda, but the Elder Edda calls him Hymer' (scan page 136); the German has 'Hymir'."
+
+  - id: g49b
+    work: gylfe
+    passage: "49"
+    volume: prose-edda
+    pages: [137, 138]
+    topics: [myth, symbols, appearance]
+    story: thor-and-hymir
+    says: >-
+      Thor rowed far out, though Hymer feared the Midgard-serpent. He
+      threw out the ox-head on a strong line, and the serpent took it.
+      Thor put on his divine strength and pulled so hard that his feet
+      went through the boat and he stood on the bottom of the sea. He
+      drew the serpent up to the gunwale. As he lifted the hammer, the
+      frightened giant cut the line, and the serpent sank back. Thor
+      threw the hammer after it. Some say that he struck off its head,
+      but Har thinks that it still lives in the ocean. Thor struck the
+      giant so that he fell overboard, and waded ashore.
+    quotes:
+      - text: "The Midgard-serpent took the ox-head into his mouth, whereby the hook entered his palate"
+        page: 138
+      - text: "He pulled the serpent up to the gunwale ; and in truth no one has ever seen a more terrible sight than when Thor whet his eyes on the serpent, and the latter stared at him and spouted venom."
+        page: 138
+      - text: "the giant fumbled for his fishing-knife and cut off Thor's line at the gun- wale, whereby the serpent sank back into the sea"
+        page: 138
+      - text: "I think the truth is that the Midgard-serpent still lives and lies in the ocean"
+        page: 138
+    names: [Thor, Hymer, Midgard-serpent]
+    note: "Cross-check: juengere-edda gylfaginning 48 (scan pages 109, 110) agrees except: where the hammer is said to have struck off the head: 'at the bottom' (Anderson), 'in der Höhe der Wogenkämme' (at the height of the wave crests) in the German. `says` leaves the place out. The afterword to Brage's Talk (ab167) says that Thor then killed Hymer."
+
+  - id: g51a
+    work: gylfe
+    passage: "51"
+    volume: prose-edda
+    pages: [141, 142]
+    topics: [myth]
+    story: death-of-baldr
+    says: >-
+      The asas brought Balder's body to the sea. His ship Hringhorn was
+      very large, and they could not launch it for his pyre. They sent
+      for the giantess Hyrrokken, who came riding on a wolf with
+      serpents for reins. She pushed the ship out so hard that fire
+      sprang from the rollers and the earth shook. Thor would have
+      crushed her skull with his hammer, but all the gods asked peace
+      for her.
+    quotes:
+      - text: "Hringhorn was the name of Balder's ship"
+        page: 141
+      - text: "Hyrrokken went to the prow and launched the ship with one single push"
+        page: 142
+      - text: "Then Thor became wroth, grasped his hammer, and would forthwith have crushed her skull, had not all the gods asked peace for her."
+        page: 142
+    names: [Balder, Hringhorn, Hyrrokken, Thor]
+    note: "Cross-check: juengere-edda gylfaginning 49 (scan page 112) agrees except: the ship is 'the largest of all ships' in Anderson, only immensely large ('ungeheuer groß') in the German, which `says` follows."
+
+  - id: g51b
+    work: gylfe
+    passage: "51"
+    volume: prose-edda
+    pages: [142]
+    topics: [myth, symbols]
+    story: death-of-baldr
+    says: >-
+      Balder's body was carried onto the ship. His wife Nanna, daughter
+      of Nep, saw it, and her heart broke; she was laid on the pyre with
+      him. Thor stood by and hallowed the pile with Mjolner. A dwarf
+      named Lit ran before his feet, and Thor kicked him into the fire.
+    quotes:
+      - text: "when his wife, Nanna, daughter of Nep, saw this, her heart was broken with grief and she died"
+        page: 142
+      - text: "Before his feet ran a dwarf, whose name is Lit. Him Thor kicked with his foot and dashed him into the fire"
+        page: 142
+    names: [Balder, Nanna, Nep, Thor, Mjolner, Lit]
+    note: "Cross-check: juengere-edda gylfaginning 49 (scan page 113) agrees. The hallowing is broken over a line ('Thor stood by and hal- lowed the pile with Mjolner'). The hammer also hallows the goat-skins (g45a)."
+
+  - id: g54b
+    work: gylfe
+    passage: "54"
+    volume: prose-edda
+    pages: [145, 146, 147]
+    topics: [myth]
+    story: binding-of-loki
+    says: >-
+      Kvaser, the wisest of the asas, saw the ashes of the net and
+      understood its use. The asas made a net after its pattern and
+      dragged the river. Loke first lay between two stones, then leapt
+      over the net. When he leapt again, Thor, who waded in the middle,
+      caught him; he slipped until Thor held him by the tail. That is
+      why the salmon has so slim a tail.
+    quotes:
+      - text: "Thor grasped after him and caught him, but he slipped in his hand"
+        page: 146
+      - text: "Thor did not get a firm hold before he got to the tail, and this is the reason why the salmon has so slim a tail"
+        page: 147
+    names: [Loke, Thor]
+    note: "Cross-check: juengere-edda gylfaginning 50 (scan pages 115, 116) agrees. 'Him' is Loke, in the shape of a salmon."
+
+  - id: g56b
+    work: gylfe
+    passage: "56"
+    volume: prose-edda
+    pages: [150, 151]
+    topics: [myth]
+    story: ragnarok
+    says: >-
+      At Ragnarok Thor cannot help Odin, for he has his hands full with
+      the Midgard-serpent. He wins great fame by killing it, but goes
+      only nine paces away and falls dead, poisoned by the venom that it
+      blew on him.
+    quotes:
+      - text: "can give him no assistance, for he has his hands full"
+        page: 150
+      - text: "Thor gets great renown by slaying the Midgard- serpent, but retreats only nine paces when he falls to the earth dead, poisoned by the venom that the serpent blows on him."
+        page: 151
+    names: [Thor, Odin, Midgard-serpent]
+    note: "Cross-check: juengere-edda gylfaginning 51 (scan pages 118, 119) agrees. 'Him' in the first quote is Odin. The stanzas of the Vala's Prophecy on scan page 153 tell the same of 'the famous Son of Hlodyn', by Anderson's footnote Thor; they are better taken from the Elder Edda."
+
+  - id: g58
+    work: gylfe
+    passage: "58"
+    volume: prose-edda
+    pages: [156]
+    topics: [myth, children, symbols]
+    story: ragnarok
+    says: >-
+      After Ragnarok the earth rises again from the sea, green and fair.
+      The sons of Thor, Mode and Magne, come to the plains of Ida and
+      have Mjolner. Balder and Hoder come from Hel. They sit together
+      and talk of what happened before.
+    quotes:
+      - text: "Thither come also the sons of Thor, Mode and Magne, and they have Mjolner. Then come Balder and Hoder from Hel."
+        page: 156
+      - text: "They all sit together and talk about the things that happened aforetime"
+        page: 156
+    names: [Thor, Mode, Magne, Mjolner, Balder, Hoder, Hel]
+    note: "Cross-check: juengere-edda gylfaginning 53 (scan pages 121, 122) agrees."
+
+  # Afterword to the Fooling of Gylfe
+  - id: ag151
+    work: afterword-gylfe
+    passage: "p. 151"
+    volume: prose-edda
+    pages: [159]
+    topics: [other]
+    says: >-
+      The asas gave the names of the tales to men and places, so that
+      people should not doubt that they were the same. One is called
+      Thor, 'and he is Asa-Thor, the old', and the deeds of Hektor in
+      Troy are ascribed to him. Men think that the Turks told of Ulysses
+      and called him Loke.
+    quotes:
+      - text: "There was one who is called Thor, and he is Asa-Thor, the old."
+        page: 159
+      - text: "to him are ascribed the great deeds done by Hektor in Troy"
+        page: 159
+      - text: "the Turks have told of Ulysses, and have called him Loke"
+        page: 159
+    names: [Thor, Asa-Thor, Oku-Thor, Hektor, Ulysses, Loke]
+    note: "Cross-check: juengere-edda gylfaginning 54 (scan page 123) agrees that the asas gave out the names and that Thor's was one; Hektor and Ulysses are not found there. The learned explanation of the gods as men of Troy, as in the Foreword (f9t)."
+
+  # Afterword to Brage's Talk
+  - id: ab167
+    work: afterword-brage
+    passage: "p. 167–168"
+    volume: prose-edda
+    pages: [175, 176]
+    topics: [other, children, variant]
+    says: >-
+      The Afterword explains the tales of Oku-Thor as tales of Hektor.
+      That Oku-Thor fished with an ox-head and drew up the
+      Midgard-serpent is another version of Hektor and Achilleus. The
+      asas say that when he missed the serpent, he killed the giant
+      Hymer. In Ragnarok the serpent blew venom on Thor and struck him
+      dead. Mode and Magne are the sons of Oku-Thor.
+    quotes:
+      - text: "the asas say that when Oku-Thor missed the serpent, he slew the giant Hymer"
+        page: 175
+      - text: "Mode and Magne, the sons of Oku -Thor"
+        page: 176
+    names:
+      [Oku-Thor, Thor, Midgard-serpent, Hektor, Achilleus, Hymer, Mode, Magne]
+    note: "Cross-check: not found in juengere-edda: skaldskaparmal 1 (scan page 131) has the address to young skalds, without the part on Troy. Disagrees with gylfe 49 (g49b) on Hymer: there Thor strikes him overboard, and his death is not told."
+
+  # Extracts from the Poetical Diction
+  - id: p170
+    work: poetical-diction
+    passage: "p. 169–171"
+    volume: prose-edda
+    pages: [177, 178, 179]
+    topics: [myth]
+    story: thor-and-hrungnir
+    says: >-
+      The giant Hrungner, who had galloped after Odin into Asgard, drank
+      from Thor's bowls and boasted that he would carry off Valhal, kill
+      all the gods and take home only Freyja and Sif. Freyja poured for
+      him. When the asas named Thor, he was at once in the hall,
+      swinging his hammer. Hrungner said that he was under Odin's
+      protection and that it would bring Thor little honour to kill him
+      unarmed. He challenged him to a duel at Grjottungard, the first
+      challenge Thor ever had.
+    quotes:
+      - text: "kill all the gods except Freyja and Sif, whom he was going to take home with him"
+        page: 178
+      - text: "At once Thor was in the hall, swung his hammer in the air"
+        page: 178
+      - text: "Thor was by no means the man to refuse to fight a duel when he was challenged, an honor which never had been shown him before."
+        page: 179
+    names: [Thor, Hrungner, Freyja, Sif, Odin, Grjottungard]
+    note: "Cross-check: juengere-edda skaldskaparmal 17 (scan pages 152, 153) agrees. The opening, Odin's ride to Hrungner, is on scan page 177. The passage does not call Sif Thor's wife."
+
+  - id: p171
+    work: poetical-diction
+    passage: "p. 171–172"
+    volume: prose-edda
+    pages: [179, 180]
+    topics: [myth, symbols]
+    story: thor-and-hrungnir
+    says: >-
+      The giants made a man of clay, Mokkerkalfe, nine rasts tall, with
+      a mare's heart. Hrungner's heart, head and shield were of stone.
+      Thor's companion Thjalfe told Hrungner that Thor would come at him
+      from below, and he stood on his shield. Then he saw lightning and
+      heard loud crashes, and Thor came at him and hurled his hammer.
+      Hrungner threw his stone, which broke against the hammer in the
+      air; one part struck Thor's head, and he fell. The hammer Mjolner
+      crushed Hrungner's skull, and his foot lay on Thor's neck.
+    quotes:
+      - text: "he goes down into the earth and will attack you from below"
+        page: 180
+      - text: "were flashes of lightning, and he heard loud crashings"
+        page: 180
+      - text: "the hammer Mjolner hit Hrungner right in the head, and crushed his skull in small pieces"
+        page: 180
+    names: [Thor, Hrungner, Mokkerkalfe, Thjalfe, Mjolner]
+    note: "Cross-check: juengere-edda skaldskaparmal 17 (scan pages 153, 154) disagrees on Hrungner's weapon: a 'flint-stone' (Anderson, who has the 'flint- mountains' come from its pieces), a 'Schleifstein', a whetstone (German). The rest agrees; `says` has only 'stone'. 'He' in the first quote is Thor; Thjalfe speaks. The lightning and the crashes at his coming are the nearest this book comes to Thor as thunderer in prose."
+
+  - id: p173a
+    work: poetical-diction
+    passage: "p. 173"
+    volume: prose-edda
+    pages: [181]
+    topics: [myth, children, consorts]
+    story: thor-and-hrungnir
+    says: >-
+      Neither Thjalfe nor the asas could move the giant's foot. Then
+      came Magne, the son of Thor and Jarnsaxa, threw it off and said
+      that he could have killed the giant with his fist. Thor gave him
+      Hrungner's horse Goldfax. Odin said that Thor was wrong to give so
+      good a horse to the son of a giantess instead of to his father.
+    quotes:
+      - text: "Then came Magne, the son of Thor and Jarnsaxa."
+        page: 181
+      - text: "Odin said that Thor did wrong in giving so fine a horse to the son of a giantess, instead of to his father."
+        page: 181
+    names: [Thor, Magne, Jarnsaxa, Goldfax, Odin, Hrungner]
+    note: "Cross-check: juengere-edda skaldskaparmal 17 (scan page 154) agrees except: Magne's age: 'three nights' (Anderson), 'drei Tage' (three days) in the German; `says` leaves it out. Jarnsaxa is the giantess."
+
+  - id: p173b
+    work: poetical-diction
+    passage: "p. 173–174"
+    volume: prose-edda
+    pages: [181, 182]
+    topics: [myth]
+    story: thor-and-hrungnir
+    says: >-
+      The piece of stone stuck in Thor's head. The vala Groa, wife of
+      Orvandel the Bold, sang magic songs over him until it grew loose.
+      To reward her Thor told her that he had carried Orvandel in a
+      basket out of Jotunheim, that one toe had frozen, and that he had
+      thrown it into the sky as a star, Orvandel's toe; her husband
+      would soon be home. In her joy Groa forgot her songs, and the
+      stone is still in Thor's head.
+    quotes:
+      - text: "the vala whose name is Groa, the wife of Orvandel the Bold. She sang her magic songs over Thor"
+        page: 181
+      - text: "made of it the star which is called Orvan- del's toe"
+        page: 182
+      - text: "it sticks fast in Thor's head yet"
+        page: 182
+    names: [Thor, Groa, Orvandel]
+    note: "Cross-check: juengere-edda skaldskaparmal 17 (scan pages 154, 155) agrees (with 'Schleifstein', whetstone, for 'flint-stone', as in p171)."
+
+  - id: p174
+    work: poetical-diction
+    passage: "p. 174–175"
+    volume: prose-edda
+    pages: [182, 183]
+    topics: [names, siblings, parents, symbols]
+    says: >-
+      The song of Thjodolf of Hvin on the fight with Hrungner calls Thor
+      the giants' terrifier, Meile's brother, Jord's son, Uller's
+      step-father and Balder's brother. The moon-way trembled and the
+      heavens stood in flames when the goats drew his chariot to the
+      fight.
+    quotes:
+      - text: "The heavens stood all in flames For Uller's step-father"
+        page: 182
+      - text: "When the span of goats Drew the sublime chariot And its divine master To the meeting with Hrungner."
+        page: 182
+      - text: "Balder's brother* did not tremble"
+        page: 183
+    names: [Hrungner, Meile, Jord, Uller, Balder, Eindride]
+    note: "Cross-check: juengere-edda skaldskaparmal 17 (scan pages 155, 156, 157) agrees (stanzas 65 to 71: 'Meilis Bruder', 'Joerds Sohn', 'Ulls Vater', 'Bruder Balders'). That all these names mean Thor is said by Anderson's footnotes on both pages; the prose before the song ('Out of this saga Thjodolf of Hvin has made a song') is about Thor and Hrungner."
+
+  - id: p176
+    work: poetical-diction
+    passage: "p. 176–177"
+    volume: prose-edda
+    pages: [184, 185]
+    topics: [myth, symbols]
+    story: thor-and-geirrod
+    says: >-
+      Flying for sport in Frigg's falcon-guise, Loke came to the house
+      of the giant Geirrod and was caught. Geirrod shut him in a chest
+      and starved him for three months. To save his life Loke swore to
+      bring Thor there without his hammer or his belt of strength.
+    quotes:
+      - text: "when he once flew out to amuse himself in Frigg's falcon-guise"
+        page: 184
+      - text: "Then Geirrod locked him down in a chest, and starved him for three months"
+        page: 185
+      - text: "he swore an oath to Geirrod that he would get Thor to come to Geirrodsgard without his ham- mer or his belt of strength"
+        page: 185
+    names: [Loke, Frigg, Geirrod, Thor, Mjolner, Megingjard]
+    note: "Cross-check: juengere-edda skaldskaparmal 18 (scan page 158) agrees. Geirrod is a giant and not the King Geirrod of gylfe 20 whom Odin visited."
+
+  - id: p177
+    work: poetical-diction
+    passage: "p. 177–178"
+    volume: prose-edda
+    pages: [185, 186]
+    topics: [myth]
+    story: thor-and-geirrod
+    says: >-
+      On the way the giantess Grid, mother of Vidar, warned Thor about
+      Geirrod and lent him her own belt of strength, steel gloves and
+      staff, Gridarvol. Thor waded the great river Vimer, with Loke
+      holding on to the belt. The river rose to his shoulders, because
+      Geirrod's daughter Gjalp stood over it and swelled it. Thor threw
+      a stone at her and pulled himself out by a shrub.
+    quotes:
+      - text: "she lent him her own belt of strength and steel gloves, and her staff, which is called Gridarvol"
+        page: 185
+      - text: "Then Thor looked up and saw in a cleft Gjalp, the daughter of Geirrod, standing on both sides of the stream, and causing its growth."
+        page: 186
+      - text: "At its source the stream must be stemmed."
+        page: 186
+    names: [Thor, Loke, Grid, Vidar, Gridarvol, Geirrod, Gjalp]
+    note: "Cross-check: juengere-edda skaldskaparmal 18 (scan pages 158, 159) agrees except: the river is 'the largest of all rivers' in Anderson, only a mighty water ('einem mächtigen Gewässer') in the German; and the shrub is a rowan ('Bergesche') in the German. `says` has 'great river' and Anderson's 'shrub'. Thor speaks the last quote. The staff's name and the gloves are the giantess's, not Thor's own treasures."
+
+  - id: p178
+    work: poetical-diction
+    passage: "p. 178–179"
+    volume: prose-edda
+    pages: [186, 187]
+    topics: [myth]
+    story: thor-and-geirrod
+    says: >-
+      In their lodging Thor sat on the only seat, which rose under him
+      to the roof. He pushed the staff against the rafters, pressed down
+      and broke the backs of Geirrod's daughters Gjalp and Greip, who
+      were under it. In the hall Geirrod threw a red-hot piece of iron
+      at him with tongs. Thor caught it with the gloves and threw it
+      back through the iron post behind which Geirrod hid, through
+      Geirrod and through the wall.
+    quotes:
+      - text: "Under the seat were Geirrod's daughters, Gjalp and Greip, and he had broken the backs of both of them."
+        page: 186
+      - text: "he caught it with his steel gloves, and lifted it up in the air"
+        page: 187
+      - text: "Thor threw the wedge with so great force that it struck through the post, through Geirrod, through the wall"
+        page: 187
+    names: [Thor, Geirrod, Gjalp, Greip, Gridarvol]
+    note: "Cross-check: juengere-edda skaldskaparmal 18 (scan pages 159, 160) agrees except: the lodging is 'the guest-room' (Anderson), 'das Ziegenhaus' (the goats' house) in the German; and the 'iron wedge' is a lump of iron ('Eisenklumpen'). `says` leaves both open."
+
+  - id: p183
+    work: poetical-diction
+    passage: "p. 183"
+    volume: prose-edda
+    pages: [191]
+    topics: [names, children, worship]
+    says: >-
+      Eilif's song Thor's Drapa calls Thor Freyja's old friend and
+      Thruda's father, and says that he is much worshipped.
+    quotes:
+      - text: "But the battle-hastener, Freyja's old friend"
+        page: 191
+      - text: "Against Thruda's* father"
+        page: 191
+      - text: "The much worshiped thunderer"
+        page: 191
+    names: [Freyja, Thruda, Thor]
+    note: "Cross-check: juengere-edda skaldskaparmal 18 (scan pages 166, 167) agrees except: 'thunderer' has no counterpart in stanza 91 there, which has 'Stets hehr man ihn ehret' (men always honour him highly). `says` leaves the word out. That Thruda is a daughter of Thor and Sif is Anderson's footnote; juengere-edda skaldskaparmal 4 and 21 say it in the text. 'Thunderer' must not be cited from here alone."
+
+  - id: p189
+    work: poetical-diction
+    passage: "p. 189"
+    volume: prose-edda
+    pages: [197]
+    topics: [myth]
+    story: treasures-of-the-gods
+    says: >-
+      Loke, Laufey's son, had craftily cut off all Sif's hair. Thor
+      seized him and would have broken every bone in him, if he had not
+      sworn to get the swarthy elves to make for Sif a hair of gold that
+      grows like other hair. The dwarfs called Ivald's sons made the
+      hair, the ship Skidbladner and Odin's spear Gungner.
+    quotes:
+      - text: "Loke Laufey's son had once craftily cut all the hair off Sif; but when Thor found it out he seized Loke, and would have broken every bone in him"
+        page: 197
+      - text: "they made the hair and Skidbladner, and the spear that Odin owned and is called Gungner."
+        page: 197
+    names: [Loke, Laufey, Sif, Thor, Ivald, Skidbladner, Gungner, Odin]
+    note: "Cross-check: juengere-edda skaldskaparmal 35 (scan page 186) agrees. The passage does not call Sif Thor's wife; it is said in the Foreword (f9t) and in juengere-edda skaldskaparmal 4 and 21."
+
+  - id: p190
+    work: poetical-diction
+    passage: "p. 189–190"
+    volume: prose-edda
+    pages: [197, 198]
+    topics: [myth, symbols]
+    story: treasures-of-the-gods
+    says: >-
+      Loke wagered his head with the dwarf Brok that Brok's brother
+      Sindre could not make three treasures as good. While Brok worked
+      the bellows a fly stung him three times, but only the third time
+      did he let go for a moment. Sindre took from the furnace a boar
+      with golden bristles, the gold ring Draupner and a hammer.
+    quotes:
+      - text: "Loke wagered his head with the dwarf"
+        page: 197
+      - text: "the smith took out of the furnace the gold ring called Draupner"
+        page: 198
+      - text: "Thereupon he took a hammer out of the furnace."
+        page: 198
+    names: [Loke, Brok, Sindre, Draupner]
+    note: "Cross-check: juengere-edda skaldskaparmal 35 (scan pages 186, 187) agrees. The hammer is Thor's Mjolner; its name is not printed in this story. Neither book says that the fly was Loke."
+
+  - id: p191b
+    work: poetical-diction
+    passage: "p. 191–192"
+    volume: prose-edda
+    pages: [199, 200]
+    topics: [myth, symbols]
+    story: treasures-of-the-gods
+    says: >-
+      Brok gave Thor the hammer. He could strike with it as hard as he
+      pleased; it would always come back to his hand, and it could
+      become so small that he might hide it in his bosom. Its one fault
+      was a rather short handle. The gods judged it the best of all the
+      treasures and the greatest protection against the frost-giants.
+    quotes:
+      - text: "it would never fly so far that it did not return to his hand"
+        page: 200
+      - text: "it had one fault, which was, that the handle was rather short"
+        page: 200
+      - text: "the hammer was the best of all these treasures and the greatest protection against the frost-giants"
+        page: 200
+    names: [Thor, Brok]
+    note: "Cross-check: juengere-edda skaldskaparmal 35 (scan page 188) agrees except: when thrown he 'would never lose it' (Anderson), it would never miss ('niemals fehlen') in the German. `says` leaves the point out."
+
+  - id: p192
+    work: poetical-diction
+    passage: "p. 192"
+    volume: prose-edda
+    pages: [200]
+    topics: [myth]
+    story: treasures-of-the-gods
+    says: >-
+      Loke had lost the wager. He fled in the shoes with which he could
+      run through air and over sea, but Thor caught him. He said that
+      the head was the dwarf's but not the neck. So Brok sewed Loke's
+      lips together with his brother's awl.
+    quotes:
+      - text: "he had the shoes with which he could run through the air and over the sea"
+        page: 200
+      - text: "Loke said that the head was his, but not the neck"
+        page: 200
+      - text: "Now Brok sewed Loke's mouth together"
+        page: 200
+    names: [Loke, Brok, Thor]
+    note: "Cross-check: juengere-edda skaldskaparmal 35 (scan page 188) agrees except: the end. The dwarf 'broke off the thread at the end of the sewing' (Anderson); in the German Loki tears the edges open ('aber Loki riß die Ränder auf'). `says` leaves the end out."
+
+silent:
+  - topic: birth
+    how: "Only the learned Foreword tells of a childhood, of the man Tror of Troy (f9t); no passage tells of the god's birth."
+  - topic: festivals
+    how: "No passage names a feast held for the god or a date."

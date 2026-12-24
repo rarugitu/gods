@@ -1,0 +1,95 @@
+god: norse/skadi
+source: heimskringla
+harvested: 2026-12-24
+
+search:
+  - how: "node tools/sources/find.ts norse/skadi --source heimskringla --content text: 2 hits (2 sure), both read in context."
+  - how: "The Ynglinga Saga was read whole (heimskringla-1, scan pages 240–285), with the verses and the footnotes. Skada is named only in chapter 9."
+coverage: full
+unread: ""
+
+passages:
+  - id: y9a
+    work: ynglinga-saga
+    passage: "9"
+    volume: heimskringla-1
+    pages: [247]
+    topics: [consorts, children, myth, variant]
+    story: njord-and-skadi
+    says: >-
+      Niord took a wife called Skada. She would not live with him and
+      afterwards married Odin. She had many sons by Odin, one of whom was
+      called Saeming.
+    quotes:
+      - text: "Niord took a wife called Skada ; but she would not"
+        page: 247
+      - text: "live with him, but married afterwards Odin, and had"
+        page: 247
+      - text: "many sons by him, of whom one was called Saeming"
+        page: 247
+    names: [Skada, Niord, Odin, Sæming]
+    note: >-
+      The three quotes are one sentence; margin words stand between them in
+      the stored text. Disagrees with prose-edda gylfe 23, where Skade goes
+      back to her father's home on the mountain and no marriage with Odin is
+      told. Why she would not live with Niord is not said here.
+
+  - id: y9b
+    work: ynglinga-saga
+    passage: "9"
+    volume: heimskringla-1
+    pages: [247, 248]
+    topics: [names, domains, children]
+    says: >-
+      A verse of Eyvind Skaldaspiller calls Skada the giant-queen of rock
+      and snow, who loves to dwell on earth below, and the iron pine-tree's
+      daughter, sprung from the rocks that rib the sea. She bore Saeming to
+      Asa's son, and to Odin many sons, heroes of many battles.
+    quotes:
+      - text: "To Asa's son Queen Skada bore"
+        page: 247
+      - text: "The giant- queen of rock and snow, Who loves to dwell on earth below"
+        page: 247
+      - text: "The iron pine-tree's daughter, she Sprung from the rocks that rib the sea. To Odin bore full many a son."
+        page: 248
+    names: [Skada, Queen Skada, giant-queen, iron pine-tree's daughter, Sæming, Odin]
+    note: >-
+      Speaker of the verse: the poet Eyvind Skaldaspiller, whom the saga
+      quotes. "Asa's son" is Odin, as the prose before the verse shows. The
+      verse does not name her father; the phrases are the poet's images in
+      Laing's rhymed translation. The stored text reads "Sgeming" for
+      Saeming.
+
+  - id: y9c
+    work: ynglinga-saga
+    passage: "9"
+    volume: heimskringla-1
+    pages: [248]
+    topics: [children]
+    says: >-
+      Earl Hakon the Great reckoned his pedigree up to Saeming, the son of
+      Skada and Odin.
+    quotes:
+      - text: "Earl Hakon the Great reckoned up his pedigree."
+        page: 248
+    names: [Sæming, Hakon]
+    note: >-
+      The quote follows the words "To Saeming", which the stored text reads
+      "To Seeming". His parents are named in the passage before (scan page
+      247).
+
+silent:
+  - topic: parents
+    how: "The saga was read whole. It names no father or mother; the verse in chapter 9 calls her the iron pine-tree's daughter, an image of the poet."
+  - topic: symbols
+    how: "The saga was read whole. It names no bow, snow-shoes or animal of Skada's."
+  - topic: siblings
+    how: "The saga was read whole; none is named."
+  - topic: birth
+    how: "The saga was read whole; nothing is told."
+  - topic: worship
+    how: "The saga was read whole. No sacrifice or temple is Skada's."
+  - topic: festivals
+    how: "The saga was read whole; none is named."
+  - topic: appearance
+    how: "The saga was read whole; nothing is told but the images of the verse in chapter 9."

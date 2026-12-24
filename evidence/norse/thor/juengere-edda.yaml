@@ -1,0 +1,292 @@
+god: norse/thor
+source: juengere-edda
+harvested: 2026-12-24
+
+search:
+  - how: "node tools/sources/find.ts norse/thor --source juengere-edda --content text: 290 hits (289 sure, 1 to read), all read in context"
+  - how: "The hit to read, 'Thors' cut at a line end on scan page 160, is 'Thorsdrapa'"
+  - how: "This file holds only what confirms, corrects or adds to prose-edda, the same work in English, whose file has the full account; a topic without a passage here is not silent for that reason"
+  - how: "Read whole, for eight gods at once: Gylfis Betörung 9, 15 and 20 to 54 (scan pages 64, 70, 71, 76–123) and Die Dichtersprache 1 to 22, 32 to 35, 37 and 39 (scan pages 124–173, 184–193); the other chapters by their hits, with the lines around them"
+  - how: "The recognised Fraktur has many errors (long s as 'f', F as 'S', K as 'B', 'R' or 'P', G as 'B'). Quotes keep them as stored; the forms in `names` are the harvester's reading"
+  - how: "Excluded, never quoted or used: the stanzas translated by Felix Genzmer. Hits in the Strophenverzeichnis (from scan page 282) are paraphrases for warriors and women and have no address"
+coverage: full
+unread: ""
+
+passages:
+  # Gylfis Betörung. Hoch, Ebenhoch and Dritt answer Gangleri (King Gylfi).
+  - id: gy9
+    work: gylfaginning
+    passage: "9"
+    volume: juengere-edda
+    pages: [64]
+    topics: [parents, names]
+    says: >-
+      Allvater's wife was Frigg, Fjörgwin's daughter; from the two comes
+      the line of the Aesir. The earth (Jörd) was his daughter and also
+      his wife; by her he had his first son, Thor of the Aesir, who came
+      into the world with extraordinary strength and is superior to all
+      beings.
+    quotes:
+      - text: "Seine Gemahlin hieß Srigg"
+        page: 64
+      - text: "fie war aber zugleich feine Srau; ausihr fchuf er den erften Sohn, das ift der Afen=Thor"
+        page: 64
+    names: [Frigg, Fjörgwin, Jörd, Asen-Thor]
+    note: "Confirms prose-edda gylfe 9 (g9). 'Srigg' and 'Srau' are misreadings of 'Frigg' and 'Frau'. 'Sie' is the earth, Jörd."
+
+  - id: gy21
+    work: gylfaginning
+    passage: "21"
+    volume: juengere-edda
+    pages: [77]
+    topics: [names, domains, symbols, other]
+    says: >-
+      Thor, also called Thor of the Aesir or Thor of the wagon, stands
+      at the head of the others. He is the strongest of all gods and
+      men. His realm is where it is called Thrudheim, and his hall
+      Bilskirnir is the largest building known. Two goats draw his
+      wagon. He has three treasures; one is the hammer Mjölnir, which
+      the giants know.
+    quotes:
+      - text: "Sein Reich liegt dort, wo es Thrudheim heißt"
+        page: 77
+      - text: "er ift das größte Bebäude, von dem man weiß"
+        page: 77
+      - text: "daher heißt er Wagen-Thor"
+        page: 77
+    names:
+      [
+        Thor,
+        Asen-Thor,
+        Wagen-Thor,
+        Thrudheim,
+        Bilskirnir,
+        Tanngnjost,
+        Tanngrisnir,
+        Mjölnir,
+      ]
+    note: "Confirms prose-edda gylfe 21 (g21a, g21b), except: the realm is Thrudheim (Anderson: Thrudvang), and the hall is the largest one knows of (Anderson: that men have made). The belt and the iron gloves stand on scan page 78, which the index gives to chapters 22 and 23; they agree. The German reads the by-name that Anderson leaves as 'Oku-Thor' as 'Wagen-Thor' (Thor of the wagon)."
+
+  - id: gy42
+    work: gylfaginning
+    passage: "42"
+    volume: juengere-edda
+    pages: [96]
+    topics: [myth]
+    story: sleipnir
+    says: >-
+      When the builder saw that he would not finish, he fell into a
+      giant's rage. The Aesir then saw that he was a mountain-giant and
+      called Thor, who broke his skull with the first blow of Mjölnir.
+      Loki, who had been the mare, bore a grey foal with eight legs.
+    quotes:
+      - text: "Als der Baumeifter ſah, daß die Arbeit nicht fertig werden würde, da geriet er in den Riefenzorn."
+        page: 96
+      - text: "er gebar nach einiger Zeit ein Sohlen, das war grau und hatte acht Beine"
+        page: 96
+    names: [Thor, Mjölnir, Loki, Swadilfari]
+    note: "Corrects prose-edda gylfe 43 (g43c), where the builder 'resumed his giant form'. The stanzas that follow are excluded."
+
+  - id: gy47
+    work: gylfaginning
+    passage: "47"
+    volume: juengere-edda
+    pages: [106, 107, 108]
+    topics: [myth]
+    story: thor-and-utgard-loki
+    says: >-
+      Utgard-Loki tells Thor that all was deception of the senses. The
+      man in the wood was himself. Loki's opponent Logi was wildfire,
+      Thjalfi's opponent Hugi was his thought. The horn lay in the sea,
+      the cat was the Midgard serpent, and Elli was old age.
+    quotes:
+      - text: "Uber der mit Klamen Logi war das Lauffeuer"
+        page: 107
+      - text: "das andre Ende des Hornes lag, deinen Augen verborgen, draußen im Meere"
+        page: 107
+      - text: "eswardieMidgard- fhlange, die umalle Lande herumliegt"
+        page: 107
+    names: [Utgard-Loki, Thor, Loki, Logi, Thjalfi, Hugi, Elli]
+    note: "Confirms prose-edda gylfe 48 (g48a, g48b)."
+
+  - id: gy48
+    work: gylfaginning
+    passage: "48"
+    volume: juengere-edda
+    pages: [109, 110]
+    topics: [myth]
+    story: thor-and-hymir
+    says: >-
+      Thor caught the Midgard serpent with an ox-head as bait and drew
+      it up to the side of the boat. As he raised the hammer, Hymir cut
+      the line. Some tell that Thor struck off its head at the height of
+      the wave crests; Hoch thinks that it still lives in the outer sea.
+    quotes:
+      - text: "er habe ihr damit in der Höhe der Wogenlämme den Bopf abgefchlagen"
+        page: 110
+      - text: "daß die Midgardfchlange noch lebt und in der Außenfee liegt"
+        page: 110
+    names: [Thor, Hymir]
+    note: "Corrects prose-edda gylfe 49 (g49b), where the head is said to be struck off 'at the bottom'."
+
+  - id: gy51t
+    work: gylfaginning
+    passage: "51"
+    volume: juengere-edda
+    pages: [118, 119]
+    topics: [myth]
+    story: ragnarok
+    says: >-
+      At Ragnarök Thor rides beside Odin but cannot help him. He kills
+      the Midgard serpent, walks nine steps from the place and falls
+      dead from the poison that it breathed on him.
+    quotes:
+      - text: "Thor wird der Midgardfchlange zum Täter"
+        page: 119
+    names: [Thor, Odin]
+    note: "Confirms prose-edda gylfe 56 (g56b)."
+
+  - id: gy53
+    work: gylfaginning
+    passage: "53"
+    volume: juengere-edda
+    pages: [121, 122]
+    topics: [myth, children, symbols]
+    story: ragnarok
+    says: >-
+      After Ragnarök the earth rises again from the sea. Thor's sons
+      Modi and Magni come to the Idafeld and bring Mjölnir. Baldr and
+      Höd come there from Hel.
+    quotes:
+      - text: "Dahin kommen dann aud Thors Söhne, Modi und Magni, und bringen den Mjdlnir mit."
+        page: 121
+    names: [Thor, Modi, Magni, Mjölnir, Baldr, Höd]
+    note: "Confirms prose-edda gylfe 58 (g58). The stanza that follows is excluded."
+
+  # Die Dichtersprache
+  - id: sk4
+    work: skaldskaparmal
+    passage: "4"
+    volume: juengere-edda
+    pages: [143]
+    topics: [parents, consorts, children, names, symbols, domains]
+    says: >-
+      Thor is called son of Odin and Jörd, father of Magni, Modi and
+      Thrud, husband of Sif, stepfather of Ull, owner of Mjölnir, of the
+      belt of strength and of Bilskirnir, defender of Asgard and
+      Midgard, enemy and killer of giants and giantesses, conqueror of
+      Hrungnir, Geirröd and Thriwaldi, lord of Thjalfi and Röskwa, and
+      enemy of the Midgard serpent.
+    quotes:
+      - text: "Man nennt ihn Sohn Odins und der Jörd, Vater Magnis, Modis und der Thrud, Mann der Sif, Stiefvater Ulls"
+        page: 143
+      - text: "Verteidiger von Asgard und von Midgard, Seind und Täter der Riefen und Riefenweiber"
+        page: 143
+    names:
+      [
+        Thor,
+        Odin,
+        Jörd,
+        Magni,
+        Modi,
+        Thrud,
+        Sif,
+        Ull,
+        Mjölnir,
+        Bilskirnir,
+        Hrungnir,
+        Geirröd,
+        Thriwaldi,
+        Thjalfi,
+        Röskwa,
+        Wingnir,
+        Hlora,
+      ]
+    note: "Not in prose-edda: Anderson's Extracts leave this chapter out. The fullest list of his family in the two books. He is also called foster-father of Wingnir and Hlora."
+
+  - id: sk17
+    work: skaldskaparmal
+    passage: "17"
+    volume: juengere-edda
+    pages: [153, 154, 155]
+    topics: [myth, children, consorts]
+    story: thor-and-hrungnir
+    says: >-
+      Hrungnir's weapon was a whetstone. It broke against Thor's hammer;
+      one piece made the whetstone mountains, the other stuck in Thor's
+      head, where it still is. Magni, son of Thor and Jarnsaxa, freed
+      him from the giant's leg.
+    quotes:
+      - text: "das andere Stuͤck drang in Thors Kopf"
+        page: 154
+      - text: "Da trat Magni hinzu, der Sohn Thors und der Jarnfara"
+        page: 154
+    names: [Hrungnir, Thor, Magni, Jarnsaxa, Groa, Aurwandil]
+    note: "Corrects prose-edda poetical-diction p. 171–174 (p171, p173b), where the weapon is a 'flint-stone': the German has 'Schleifstein' throughout. Magni is three days old here, three nights in Anderson. The rest of the story agrees. 'Jarnfara' is a misreading of 'Jarnsara' (Jarnsaxa)."
+
+  - id: sk18
+    work: skaldskaparmal
+    passage: "18"
+    volume: juengere-edda
+    pages: [158, 159, 160]
+    topics: [myth]
+    story: thor-and-geirrod
+    says: >-
+      Loki, caught in Frigg's falcon garment by the giant Geirröd, swore
+      to bring Thor there without hammer and belt. In the river Wimur
+      Thor saved himself by a rowan. Geirröd lodged him in the goats'
+      house. There Thor broke the backs of Geirröd's daughters under his
+      chair, and in the hall he killed Geirröd with the glowing lump of
+      iron that the giant had thrown at him.
+    quotes:
+      - text: "befam eine Bergefche zu fafien und ftieg fo aus dem Waſſer"
+        page: 159
+      - text: "zunaͤchſt das Ziegenhaus als Herberge angewieſen"
+        page: 159
+      - text: "Gjalp und Breip, und er hatte ihnen beiden das Ruͤck⸗ grat gebrochen"
+        page: 159
+    names: [Loki, Frigg, Geirröd, Thor, Grid, Gridarwöl, Wimur, Gjalp, Greip]
+    note: "Corrects prose-edda poetical-diction p. 176–179 (p177, p178): a rowan for 'a shrub', the goats' house for 'the guest-room', a lump of iron for 'an iron wedge'. Stanza 72 is excluded."
+
+  - id: sk21
+    work: skaldskaparmal
+    passage: "21"
+    volume: juengere-edda
+    pages: [168]
+    topics: [consorts, children]
+    says: >-
+      Sif is called Thor's wife, Ull's mother, the goddess with the
+      beautiful hair, rival of Jarnsaxa and mother of Thrud.
+    quotes:
+      - text: "die haarfchöne Böttin, Nebenbuhlerin der Jarnfara, Mutter der Thrud"
+        page: 168
+    names: [Sif, Thor, Ull, Jarnsaxa, Thrud]
+    note: "Not in prose-edda: Anderson's Extracts leave this chapter out. 'Thors Frau' opens the list and is broken over a line in the stored text ('Thors Srau, Uls Mutter')."
+
+  - id: sk35
+    work: skaldskaparmal
+    passage: "35"
+    volume: juengere-edda
+    pages: [186, 187, 188]
+    topics: [myth, symbols]
+    story: treasures-of-the-gods
+    says: >-
+      Loki cut off Sif's hair and had to get her golden hair from the
+      dwarfs. In a wager for his head Sindri made a boar with golden
+      bristles, the ring Draupnir and a hammer. The hammer would never
+      miss what it was thrown at and would always come back to Thor's
+      hand. The dwarf sewed Loki's lips together, but Loki tore the
+      edges open.
+    quotes:
+      - text: "wenn er damit nadı etwas werfe, fo werde er niemals fehlen"
+        page: 188
+      - text: "Er nähte nun die Lippen zu⸗ fammen, aber Eofi riß die Ränder auf!."
+        page: 188
+    names: [Loki, Sif, Thor, Brokk, Sindri, Draupnir, Freyr]
+    note: "Corrects prose-edda poetical-diction p. 191–192 (p191b, p192), where Thor would 'never lose' the hammer and the dwarf breaks off the thread. The rest of the story agrees."
+
+silent:
+  - topic: birth
+    how: "No passage tells of the birth or childhood."
+  - topic: festivals
+    how: "No passage names a feast held for the god or a date."
