@@ -5,7 +5,7 @@
 This sheet is the record of the check of the **English** text: every statement with the passages it rests on, a link to each scan page, and the checker's verdict. It records no approval: [how a text is approved](#approval).
 
 - **File:** `norse/thor`, [`content/gods/norse/thor.yaml`](../../../content/gods/norse/thor.yaml) · god page · Norse
-- **State:** English: approved by the checks on 2026-12-24 · Polish: written, not approved
+- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
 - **Check of this very text:** ✅ a checker read this very text on 2026-12-24
 - **Statements:** 66 (49 sentences, 3 domains, 5 symbols, 9 relatives)
 - **Checker's verdicts:** 66 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
@@ -1526,7 +1526,7 @@ Every part of the page template is filled, or marked as not known from the sourc
 The image has a record and an approval of its own.
 
 - **Record:** `image:thor-engraving-smk`, [`content/images/thor-engraving-smk.yaml`](../../../content/images/thor-engraving-smk.yaml)
-- **State:** English: approved by the checks on 2026-12-24 · Polish: written, not approved
+- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
 
 <img src="../../../content/images/thor-engraving-smk.jpg" alt="Wood engraving of a beardless man with curly hair, striding in a tunic, a broad belt and gloves, a short-handled hammer in his hand: Thor." width="360">
 

@@ -1,4 +1,4 @@
-# Thor. English draft, 2026-12-24.
+# Thor. Approved by the checks in both languages, 2026-12-24.
 id: thor
 pantheon: norse
 type: god
@@ -1385,7 +1385,7 @@ myths:
       - id: duel-8
         text:
           en: None of the gods can move it until Magni, Thor's son by the giantess Jarnsaxa, comes and throws it off.
-          pl: Żaden z bogów nie potrafi jej ruszyć; dopiero Magni, syn Thora i olbrzymki Jarnsaxy, przychodzi i ją zrzuca.
+          pl: Żaden z bogów nie potrafi ruszyć tej stopy; dopiero Magni, syn Thora i olbrzymki Jarnsaxy, przychodzi i ją zrzuca.
         cites:
           - source: prose-edda
             work: poetical-diction
@@ -1466,7 +1466,7 @@ myths:
       - id: end-3
         text:
           en: When the earth has risen again from the sea, his sons Magni and Modi have Mjolnir.
-          pl: Po tym, jak ziemia znów wynurza się z morza, Mjolnir mają synowie Thora, Magni i Modi.
+          pl: Gdy ziemia znów wynurzyła się z morza, młot Mjolnir mają synowie Thora, Magni i Modi.
         cites:
           - source: poetic-edda
             work: vafthruthnismol
@@ -1580,7 +1580,7 @@ variants:
       - id: v-club-1
         text:
           en: In Saxo's *Danish History*, Thor fights for [[baldr|Baldr]] with a club in a battle at sea.
-          pl: W *Gesta Danorum* Saxo Gramatyka po stronie [[baldr|Baldura]] walczy w bitwie morskiej Thor, uzbrojony w maczugę.
+          pl: W *Gesta Danorum* Saxo Gramatyka Thor, uzbrojony w maczugę, walczy w bitwie morskiej po stronie [[baldr|Baldura]].
         cites:
           - source: saxo
             passage: 3 p. 88
@@ -1666,12 +1666,39 @@ sections:
           verdict: supported
           date: 2026-12-24
           fingerprint: sha256:aedc637e1263eef8
+flags:
+  - note: "The hall that turns out to be a glove (utgard-2): „dwór” or „sala”? Recommended: „dwór”, the word for a hall on every Norse page; the travellers take it for a building."
+    by: checker
+    lang: pl
+    date: 2026-12-24
+    status: resolved
+    answer: "„Dwór”, as recommended (standing rule of the owner, 2026-12-24)."
+  - note: "“Thors-day” in worship-3. The Polish name of the day does not come from Thor, so the sentence needs the English word and its meaning. Recommended: the English word, followed by „czyli «dzień Thora»”."
+    by: checker
+    lang: pl
+    date: 2026-12-24
+    status: resolved
+    answer: "As recommended (standing rule of the owner, 2026-12-24)."
+  - note: "Names new with this page. Recommended: Magni (Magniego), Modi (Modiego), Meili (Meiliego), Thjalfi (Thjalfiego), Utgard-Loki (Utgard-Lokiego), Aegir (Aegira), Hymir (Hymira), Skrymir (Skrymira), Hrungnir (Hrungnira), Roskwa (Roskwy), Jarnsaxa (Jarnsaxy); Sif, Thrud and Elli not declined."
+    by: checker
+    lang: pl
+    date: 2026-12-24
+    status: resolved
+    answer: "As recommended (standing rule of the owner, 2026-12-24)."
 checked:
   en:
     date: 2026-12-24
     fingerprint: sha256:dfae5dffbefe8ee27fc62d7c2807a286c46f72575d6cb40de95f0bb569945b63
+  pl:
+    date: 2026-12-24
+    fingerprint: sha256:19929cc8029a15c09298aa89a663edb8b83b03247dcf6d9722fe1f057b40b63a
+    of: sha256:b4e06c99df5ab45a918dc4f2eec91b85e5ba38459e8cbb24871e774ee547e433
 approvals:
   en:
     by: checks
     date: 2026-12-24
     fingerprint: sha256:dfae5dffbefe8ee27fc62d7c2807a286c46f72575d6cb40de95f0bb569945b63
+  pl:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:19929cc8029a15c09298aa89a663edb8b83b03247dcf6d9722fe1f057b40b63a

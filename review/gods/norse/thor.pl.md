@@ -6,12 +6,12 @@ This sheet is the record of the language check of the **Polish** text. That chec
 
 - **File:** `norse/thor`, [`content/gods/norse/thor.yaml`](../../../content/gods/norse/thor.yaml)
 - **English text, which must be approved first:** ✅ approved by the checks on 2026-12-24
-- **State:** English: approved by the checks on 2026-12-24 · Polish: written, not approved
-- **Language check of this very text:** ⚠️ no checker has stamped this text
+- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
+- **Language check of this very text:** ✅ a checker read this very text on 2026-12-24
 - **Sentences:** 49 · **texts without a Polish form:** 0
-- **Notes of the language check:** 0 open · 0 answered
+- **Notes of the language check:** 0 open · 3 answered
 - **Quotes shown on the Polish page:** 2
-- **Fingerprint of the Polish text:** `sha256:043de19ba8c17959d1eed05953f96bd54eb85f323bc58bd4a49a9b4eb936ec6f`
+- **Fingerprint of the Polish text:** `sha256:19929cc8029a15c09298aa89a663edb8b83b03247dcf6d9722fe1f057b40b63a`
 
 ## <a id="contents"></a>Contents
 
@@ -72,6 +72,12 @@ Labels the page takes from the data files. They are shared by all pages and are 
 | Heading over relatives of kind `consort` | Unions | Związki |
 | Heading over relatives of kind `child` | Children | Dzieci |
 | Heading of the section `worship` | Worship | Kult |
+
+Notes of the language check on names, labels and the file:
+
+- The file as a whole: **Flag, answered** (checker, 2026-12-24): The hall that turns out to be a glove (utgard-2): „dwór” or „sala”? Recommended: „dwór”, the word for a hall on every Norse page; the travellers take it for a building. **Answer:** „Dwór”, as recommended (standing rule of the owner, 2026-12-24).
+- The file as a whole: **Flag, answered** (checker, 2026-12-24): “Thors-day” in worship-3. The Polish name of the day does not come from Thor, so the sentence needs the English word and its meaning. Recommended: the English word, followed by „czyli «dzień Thora»”. **Answer:** As recommended (standing rule of the owner, 2026-12-24).
+- The file as a whole: **Flag, answered** (checker, 2026-12-24): Names new with this page. Recommended: Magni (Magniego), Modi (Modiego), Meili (Meiliego), Thjalfi (Thjalfiego), Utgard-Loki (Utgard-Lokiego), Aegir (Aegira), Hymir (Hymira), Skrymir (Skrymira), Hrungnir (Hrungnira), Roskwa (Roskwy), Jarnsaxa (Jarnsaxy); Sif, Thrud and Elli not declined. **Answer:** As recommended (standing rule of the owner, 2026-12-24).
 
 ## <a id="sec-sentences"></a>Sentences
 
@@ -136,7 +142,7 @@ Labels the page takes from the data files. They are shared by all pages and are 
 | <a id="st-duel-5"></a>`duel-5` | Amid lightning and loud crashes Thor hurls his hammer, and Hrungnir throws his stone weapon against it. | Wśród błyskawic i głośnego huku Thor ciska młotem, a Hrungnir rzuca w młot swoją kamienną bronią. |
 | <a id="st-duel-6"></a>`duel-6` | The weapon breaks, and one piece strikes Thor's head and stays stuck in it. | Broń olbrzyma pęka, a jeden z odłamków trafia Thora w głowę i w niej pozostaje. |
 | <a id="st-duel-7"></a>`duel-7` | The hammer kills Hrungnir, but the giant's foot comes to lie on Thor's neck. | Młot zabija Hrungnira, ale stopa olbrzyma opada na szyję Thora. |
-| <a id="st-duel-8"></a>`duel-8` | None of the gods can move it until Magni, Thor's son by the giantess Jarnsaxa, comes and throws it off. | Żaden z bogów nie potrafi jej ruszyć; dopiero Magni, syn Thora i olbrzymki Jarnsaxy, przychodzi i ją zrzuca. |
+| <a id="st-duel-8"></a>`duel-8` | None of the gods can move it until Magni, Thor's son by the giantess Jarnsaxa, comes and throws it off. | Żaden z bogów nie potrafi ruszyć tej stopy; dopiero Magni, syn Thora i olbrzymki Jarnsaxy, przychodzi i ją zrzuca. |
 
 ### Myth: The last battle
 
@@ -144,7 +150,7 @@ Labels the page takes from the data files. They are shared by all pages and are 
 |---|---|---|
 | <a id="st-end-1"></a>`end-1` | At Ragnarok Thor fights the Midgard serpent. | W czasie Ragnarok Thor walczy z wężem Midgardu. |
 | <a id="st-end-2"></a>`end-2` | He kills it, but he walks only nine steps before he falls dead from its venom. | Zabija węża, ale robi tylko dziewięć kroków i pada martwy od jego jadu. |
-| <a id="st-end-3"></a>`end-3` | When the earth has risen again from the sea, his sons Magni and Modi have Mjolnir. | Po tym, jak ziemia znów wynurza się z morza, Mjolnir mają synowie Thora, Magni i Modi. |
+| <a id="st-end-3"></a>`end-3` | When the earth has risen again from the sea, his sons Magni and Modi have Mjolnir. | Gdy ziemia znów wynurzyła się z morza, młot Mjolnir mają synowie Thora, Magni i Modi. |
 
 ### Variant: The cut fishing line
 
@@ -163,7 +169,7 @@ Labels the page takes from the data files. They are shared by all pages and are 
 
 |   | English | Polish |
 |---|---|---|
-| <a id="st-v-club-1"></a>`v-club-1` | In Saxo's <em>Danish History</em>, Thor fights for <ins>Baldr</ins><sup>→ norse/baldr</sup> with a club in a battle at sea. | W <em>Gesta Danorum</em> Saxo Gramatyka po stronie <ins>Baldura</ins><sup>→ norse/baldr</sup> walczy w bitwie morskiej Thor, uzbrojony w maczugę. |
+| <a id="st-v-club-1"></a>`v-club-1` | In Saxo's <em>Danish History</em>, Thor fights for <ins>Baldr</ins><sup>→ norse/baldr</sup> with a club in a battle at sea. | W <em>Gesta Danorum</em> Saxo Gramatyka Thor, uzbrojony w maczugę, walczy w bitwie morskiej po stronie <ins>Baldura</ins><sup>→ norse/baldr</sup>. |
 | <a id="st-v-club-2"></a>`v-club-2` | When Baldr's enemy Hother cuts the club off at the handle, the gods flee. | Gdy Hother, wróg Baldura, przerąbuje trzonek maczugi, bogowie uciekają. |
 
 ### Worship
@@ -278,7 +284,7 @@ Shown on the English page and not on the Polish page: a quote on [`theft-6`](#st
 ## <a id="sec-image"></a>Image
 
 - **Record:** `image:thor-engraving-smk`, [`content/images/thor-engraving-smk.yaml`](../../../content/images/thor-engraving-smk.yaml)
-- **State:** English: approved by the checks on 2026-12-24 · Polish: written, not approved
+- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
 
 <img src="../../../content/images/thor-engraving-smk.jpg" alt="Drzeworyt: mężczyzna bez brody, o kręconych włosach, kroczy w tunice, szerokim pasie i rękawicach, z młotem o krótkim trzonku w dłoni. Tytuł: Thor." width="360">
 
@@ -303,13 +309,8 @@ This review covers language and name forms only, so this fingerprint does not co
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `norse/thor` | `pl` | `sha256:043de19ba8c17959d1eed05953f96bd54eb85f323bc58bd4a49a9b4eb936ec6f` | written, not approved | ⚠️ no checker has stamped this text |
-| `image:thor-engraving-smk` | `pl` | `sha256:06157c34b2ef775797d126bd842e74b4d99d025583f05414631fc0939f8acd21` | written, not approved | ⚠️ no checker has stamped this text |
-
-What an approval by the checks still lacks:
-
-- `norse/thor`: no checker has stamped this text
-- `image:thor-engraving-smk`: no checker has stamped this text
+| `norse/thor` | `pl` | `sha256:19929cc8029a15c09298aa89a663edb8b83b03247dcf6d9722fe1f057b40b63a` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
+| `image:thor-engraving-smk` | `pl` | `sha256:06157c34b2ef775797d126bd842e74b4d99d025583f05414631fc0939f8acd21` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint norse/thor pl` prints it from the content file.
 

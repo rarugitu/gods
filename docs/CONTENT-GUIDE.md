@@ -506,6 +506,17 @@ Settled with the pages of Odin and Baldr (translator and language checker, 2026-
 | Yule; Fröblod | Jul; Fröblod | Not declined |
 | tooth-gift; magic staff | dar za ząb; magiczna laska | |
 | good seasons; women of rank | urodzajne lata; kobiety wysokiego stanu | |
+| Magni, Modi, Meili, Thjalfi | Magni (Magniego), Modi (Modiego), Meili (Meiliego), Thjalfi (Thjalfiego) | Like Loki |
+| Utgard-Loki | Utgard-Loki (Utgard-Lokiego) | Only the second part is declined |
+| Aegir, Hymir, Skrymir, Hrungnir | Aegir (Aegira), Hymir (Hymira), Skrymir (Skrymira), Hrungnir (Hrungnira) | |
+| Geirrod, Agnar, Fjorgvin | Geirrod (Geirroda), Agnar (Agnara), Fjorgwin (Fjorgwina) | |
+| Grimnir | Grimnir (Grimnira) | „pod imieniem Grimnir”, as with Gagnrad |
+| Roskva, Jarnsaxa, Fulla | Roskwa (Roskwy), Jarnsaxa (Jarnsaxy), Fulla (Fulli) | |
+| Sif, Thrud, Elli, Hlin, Gna | the same | Women's names, not declined |
+| Fensalir | the same | Not declined |
+| Longobards, Lombards; Gotland | Longobardowie (Longobardów), Lombardowie (Lombardów); Gotlandia (Gotlandii) | |
+| feather dress; falcon guise | szata z piór; sokola szata | |
+| goes through the air and over the sea | w powietrzu i po morzu | Freyr's boar, Gna's horse |
 
 The rule behind it: *v* becomes *w*, and Old Norse marks are left out. A name that is not declined does not stand right before another name, or before a verb that could seem to belong to it.
 

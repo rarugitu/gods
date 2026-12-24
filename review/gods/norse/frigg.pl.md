@@ -6,12 +6,12 @@ This sheet is the record of the language check of the **Polish** text. That chec
 
 - **File:** `norse/frigg`, [`content/gods/norse/frigg.yaml`](../../../content/gods/norse/frigg.yaml)
 - **English text, which must be approved first:** ✅ approved by the checks on 2026-12-24
-- **State:** English: approved by the checks on 2026-12-24 · Polish: written, not approved
-- **Language check of this very text:** ⚠️ no checker has stamped this text
+- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
+- **Language check of this very text:** ✅ a checker read this very text on 2026-12-24
 - **Sentences:** 38 · **texts without a Polish form:** 0
-- **Notes of the language check:** 0 open · 0 answered
+- **Notes of the language check:** 0 open · 3 answered
 - **Quotes shown on the Polish page:** 1
-- **Fingerprint of the Polish text:** `sha256:001a7bbc607885b5591fdaabd787b8f457846090f8f4f677da49c609556ee955`
+- **Fingerprint of the Polish text:** `sha256:bd65f6b61e6a3fdc6d03ca1e746d0f16a2be833d1d9e4db7189eece6f3dac21f`
 
 ## <a id="contents"></a>Contents
 
@@ -39,7 +39,7 @@ This sheet is the record of the language check of the **Polish** text. That chec
 | Relative `child-baldr` | Baldr | Baldur |
 | Title of the myth `household` | Frigg and her household | Frigg i jej domownicy |
 | Title of the myth `mother` | The mother of Baldr | Matka Baldura |
-| Title of the myth `wager` | The wager over King Geirrod | Zakład o króla Geirroda |
+| Title of the myth `wager` | The wager over King Geirrod | Zakład w sprawie króla Geirroda |
 | Title of the myth `longobards` | The name of the Longobards | Nazwa Longobardów |
 | Title of the myth `golden-image` | The golden image in Saxo | Złoty posąg u Saxo Gramatyka |
 | Title of the variant `v-brothers` | Odin's two brothers | Dwaj bracia Odyna |
@@ -55,6 +55,12 @@ Labels the page takes from the data files. They are shared by all pages and are 
 | Heading over relatives of kind `consort` | Unions | Związki |
 | Heading over relatives of kind `child` | Children | Dzieci |
 
+Notes of the language check on names, labels and the file:
+
+- The file as a whole: **Flag, answered** (checker, 2026-12-24): The wager over King Geirrod: „zakład o króla” or „zakład w sprawie króla”? Recommended: „w sprawie”; after „zakład o” a reader expects the stake, and the king is not the stake. **Answer:** „W sprawie”, in the title and in the summary (standing rule of the owner, 2026-12-24).
+- The file as a whole: **Flag, answered** (checker, 2026-12-24): The “falcon guise” of Frigg beside the “feather dress” of Freyja. Recommended: „sokola szata” and „szata z piór”, two names as in the English. **Answer:** As recommended (standing rule of the owner, 2026-12-24).
+- The file as a whole: **Flag, answered** (checker, 2026-12-24): Names new with this page. Recommended: Geirrod (Geirroda), Agnar (Agnara), Fjorgwin (Fjorgwina), Fulla (Fulli), Grimnir (Grimnira, but „pod imieniem Grimnir”), Longobardowie (Longobardów), Gotlandia (Gotlandii); Hlin, Gna and Fensalir not declined; Saxo’s Paulus stays Paulus, as in the English. **Answer:** As recommended (standing rule of the owner, 2026-12-24).
+
 ## <a id="sec-sentences"></a>Sentences
 
 ### Summary
@@ -65,7 +71,7 @@ Labels the page takes from the data files. They are shared by all pages and are 
 | <a id="st-s2"></a>`s2` | The <em>Prose Edda</em> names her first among the goddesses. | <em>Edda prozaiczna</em> wymienia ją jako pierwszą wśród bogiń. |
 | <a id="st-s3"></a>`s3` | She knows the fate of all but does not tell it. | Zna los wszystkich, ale go nie wyjawia. |
 | <a id="st-s4"></a>`s4` | She makes almost everything swear not to hurt Baldr, but not the mistletoe, and it kills him. | Każe niemal wszystkiemu przysiąc, że nie skrzywdzi Baldura, lecz pomija jemiołę, a jemioła go zabija. |
-| <a id="st-s5"></a>`s5` | When she and Odin make a wager about a king, he goes to the king in disguise and is tortured. | Gdy Frigg i Odyn zawierają zakład w sprawie pewnego króla, przebrany Odyn udaje się do niego i zostaje poddany torturom. |
+| <a id="st-s5"></a>`s5` | When she and Odin make a wager about a king, he goes to the king in disguise and is tortured. | Gdy Frigg i Odyn zakładają się w sprawie pewnego króla, przebrany Odyn udaje się do niego i jest torturowany. |
 
 ### Myth: Frigg and her household
 
@@ -74,7 +80,7 @@ Labels the page takes from the data files. They are shared by all pages and are 
 | <a id="st-household-1"></a>`household-1` | Frigg's home is Fensalir, a lordly dwelling. | Domem Frigg jest Fensalir, okazała siedziba. |
 | <a id="st-household-2"></a>`household-2` | The goddess Fulla carries Frigg's chest, looks after her shoes and knows her secrets. | Bogini Fulla nosi skrzynię Frigg, dba o jej buty i zna jej sekrety. |
 | <a id="st-household-3"></a>`household-3` | Another goddess, Hlin, guards the people whom Frigg wants to protect from danger. | Inna bogini, Hlin, strzeże ludzi, których Frigg chce chronić przed niebezpieczeństwem. |
-| <a id="st-household-4"></a>`household-4` | The goddess Gna runs Frigg's errands in various worlds, on a horse that goes through the air and over the sea. | Bogini Gna załatwia sprawy Frigg w różnych światach, a jeździ na koniu, który biegnie przez powietrze i nad morzem. |
+| <a id="st-household-4"></a>`household-4` | The goddess Gna runs Frigg's errands in various worlds, on a horse that goes through the air and over the sea. | Bogini Gna załatwia sprawy Frigg w różnych światach, a jeździ na koniu, który biegnie w powietrzu i po morzu. |
 | <a id="st-household-5"></a>`household-5` | In the <em>Poetic Edda</em>, Odin asks for Frigg's advice before he goes to match his wisdom with a giant. | W <em>Eddzie poetyckiej</em> Odyn prosi Frigg o radę, zanim wyruszy zmierzyć się z pewnym olbrzymem na mądrość. |
 | <a id="st-household-6"></a>`household-6` | She would rather keep him at home, for she knows no giant as strong as this one. | Frigg wolałaby zatrzymać Odyna w domu, bo nie zna olbrzyma równie silnego jak ten. |
 | <a id="st-household-7"></a>`household-7` | When he insists, she wishes him a safe journey and a safe return. | Gdy Odyn obstaje przy swoim, Frigg życzy mu bezpiecznej podróży i bezpiecznego powrotu. |
@@ -97,7 +103,7 @@ Labels the page takes from the data files. They are shared by all pages and are 
 |---|---|---|
 | <a id="st-wager-1"></a>`wager-1` | Odin and Frigg look over all the worlds from the seat Hlidskjalf. | Odyn i Frigg spoglądają na wszystkie światy z tronu Hlidskjalf. |
 | <a id="st-wager-2"></a>`wager-2` | Odin points out that his foster-son Geirrod is a king, while hers, Agnar, has children with a giantess in a cave. | Odyn zauważa, że jego wychowanek Geirrod jest królem, a wychowanek Frigg, Agnar, ma w jaskini dzieci z olbrzymką. |
-| <a id="st-wager-3"></a>`wager-3` | Frigg answers that Geirrod is so mean that he tortures guests when he thinks there are too many. | Frigg odpowiada: Geirrod jest tak skąpy, że torturuje gości, gdy wydaje mu się, że jest ich zbyt wielu. |
+| <a id="st-wager-3"></a>`wager-3` | Frigg answers that Geirrod is so mean that he tortures guests when he thinks there are too many. | Frigg odpowiada, że Geirrod jest tak skąpy, iż torturuje gości, gdy uważa, że jest ich zbyt wielu. |
 | <a id="st-wager-4"></a>`wager-4` | Odin calls this the greatest of lies, and they make a wager about it. | Odyn nazywa to największym z kłamstw i oboje zakładają się o to. |
 | <a id="st-wager-5"></a>`wager-5` | The king is in truth hospitable, but Frigg sends Fulla to warn him of a magician whom no dog will attack. | Król jest w rzeczywistości gościnny, ale Frigg posyła Fullę, by ostrzegła go przed czarownikiem, którego nie zaatakuje żaden pies. |
 | <a id="st-wager-6"></a>`wager-6` | Odin comes under the name Grimnir, and the king has him tortured between two fires for eight nights. | Odyn przybywa pod imieniem Grimnir, a król każe go torturować między dwoma ogniami przez osiem nocy. |
@@ -186,7 +192,7 @@ Shown on the English page and not on the Polish page: a quote on [`household-7`]
 ## <a id="sec-image"></a>Image
 
 - **Record:** `image:frigg-engraving-smk`, [`content/images/frigg-engraving-smk.yaml`](../../../content/images/frigg-engraving-smk.yaml)
-- **State:** English: approved by the checks on 2026-12-24 · Polish: written, not approved
+- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
 
 <img src="../../../content/images/frigg-engraving-smk.jpg" alt="Drzeworyt: kobieta w welonie i długiej sukni, z kluczami u pasa, siedzi na rzeźbionym krześle, które zdobią głowy zwierząt i mały ptak. Tytuł: Frigg." width="360">
 
@@ -211,13 +217,8 @@ This review covers language and name forms only, so this fingerprint does not co
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `norse/frigg` | `pl` | `sha256:001a7bbc607885b5591fdaabd787b8f457846090f8f4f677da49c609556ee955` | written, not approved | ⚠️ no checker has stamped this text |
-| `image:frigg-engraving-smk` | `pl` | `sha256:3804ac42ed41daea913f3a8267e452a601e45e0856d944fc7854c0d52ec3851d` | written, not approved | ⚠️ no checker has stamped this text |
-
-What an approval by the checks still lacks:
-
-- `norse/frigg`: no checker has stamped this text
-- `image:frigg-engraving-smk`: no checker has stamped this text
+| `norse/frigg` | `pl` | `sha256:bd65f6b61e6a3fdc6d03ca1e746d0f16a2be833d1d9e4db7189eece6f3dac21f` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
+| `image:frigg-engraving-smk` | `pl` | `sha256:3804ac42ed41daea913f3a8267e452a601e45e0856d944fc7854c0d52ec3851d` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint norse/frigg pl` prints it from the content file.
 

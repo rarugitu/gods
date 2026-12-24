@@ -1,4 +1,4 @@
-# Frigg. Drafted 2026-12-24.
+# Frigg. Approved by the checks in both languages, 2026-12-24.
 id: frigg
 pantheon: norse
 type: god
@@ -207,7 +207,7 @@ summary:
   - id: s5
     text:
       en: When she and Odin make a wager about a king, he goes to the king in disguise and is tortured.
-      pl: Gdy Frigg i Odyn zawierają zakład w sprawie pewnego króla, przebrany Odyn udaje się do niego i zostaje poddany torturom.
+      pl: Gdy Frigg i Odyn zakładają się w sprawie pewnego króla, przebrany Odyn udaje się do niego i jest torturowany.
     cites:
       - source: poetic-edda
         work: grimnismol
@@ -308,7 +308,7 @@ myths:
       - id: household-4
         text:
           en: The goddess Gna runs Frigg's errands in various worlds, on a horse that goes through the air and over the sea.
-          pl: Bogini Gna załatwia sprawy Frigg w różnych światach, a jeździ na koniu, który biegnie przez powietrze i nad morzem.
+          pl: Bogini Gna załatwia sprawy Frigg w różnych światach, a jeździ na koniu, który biegnie w powietrzu i po morzu.
         cites:
           - source: prose-edda
             work: gylfe
@@ -570,7 +570,7 @@ myths:
   - id: wager
     title:
       en: The wager over King Geirrod
-      pl: Zakład o króla Geirroda
+      pl: Zakład w sprawie króla Geirroda
     claims:
       - id: wager-1
         text:
@@ -618,7 +618,7 @@ myths:
       - id: wager-3
         text:
           en: Frigg answers that Geirrod is so mean that he tortures guests when he thinks there are too many.
-          pl: "Frigg odpowiada: Geirrod jest tak skąpy, że torturuje gości, gdy wydaje mu się, że jest ich zbyt wielu."
+          pl: "Frigg odpowiada, że Geirrod jest tak skąpy, iż torturuje gości, gdy uważa, że jest ich zbyt wielu."
         cites:
           - source: poetic-edda
             work: grimnismol
@@ -950,12 +950,38 @@ flags:
     date: 2026-12-24
     status: resolved
     answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
+  - note: "The wager over King Geirrod: „zakład o króla” or „zakład w sprawie króla”? Recommended: „w sprawie”; after „zakład o” a reader expects the stake, and the king is not the stake."
+    by: checker
+    lang: pl
+    date: 2026-12-24
+    status: resolved
+    answer: "„W sprawie”, in the title and in the summary (standing rule of the owner, 2026-12-24)."
+  - note: "The “falcon guise” of Frigg beside the “feather dress” of Freyja. Recommended: „sokola szata” and „szata z piór”, two names as in the English."
+    by: checker
+    lang: pl
+    date: 2026-12-24
+    status: resolved
+    answer: "As recommended (standing rule of the owner, 2026-12-24)."
+  - note: "Names new with this page. Recommended: Geirrod (Geirroda), Agnar (Agnara), Fjorgwin (Fjorgwina), Fulla (Fulli), Grimnir (Grimnira, but „pod imieniem Grimnir”), Longobardowie (Longobardów), Gotlandia (Gotlandii); Hlin, Gna and Fensalir not declined; Saxo’s Paulus stays Paulus, as in the English."
+    by: checker
+    lang: pl
+    date: 2026-12-24
+    status: resolved
+    answer: "As recommended (standing rule of the owner, 2026-12-24)."
 checked:
   en:
     date: 2026-12-24
     fingerprint: sha256:50282a15a70235d3c4f21d5edb507becb9f7bc0f48c3a8cda2da984b58fb6d47
+  pl:
+    date: 2026-12-24
+    fingerprint: sha256:bd65f6b61e6a3fdc6d03ca1e746d0f16a2be833d1d9e4db7189eece6f3dac21f
+    of: sha256:a2625474337aa79bfb3f46ed7a244ee5dc23522b91a4fa8ae264db8d402cf3ad
 approvals:
   en:
     by: checks
     date: 2026-12-24
     fingerprint: sha256:50282a15a70235d3c4f21d5edb507becb9f7bc0f48c3a8cda2da984b58fb6d47
+  pl:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:bd65f6b61e6a3fdc6d03ca1e746d0f16a2be833d1d9e4db7189eece6f3dac21f
