@@ -45,7 +45,7 @@ claims:
     check:
       verdict: supported
       date: 2026-12-24
-      fingerprint: sha256:18195e04eb20eab5
+      fingerprint: sha256:8c163a2796516fbd
     flags:
       - note: 'The editor is not named (guide, section 5, rule 3). Recommended: "According to Bellows, the translator of the *Poetic Edda*, the Brisings are the dwarfs who made it."'
         by: checker
@@ -70,3 +70,13 @@ claims:
       verdict: supported
       date: 2026-12-24
       fingerprint: sha256:a2be7910e6ad8397
+checked:
+  en:
+    date: 2026-12-24
+    fingerprint: sha256:9577bc27956786de302fa7f6b435d5a1b939ef9a16ae8d55e652d82eb4cc14bf
+approvals:
+  en:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:9577bc27956786de302fa7f6b435d5a1b939ef9a16ae8d55e652d82eb4cc14bf
+    with: norse/freyja

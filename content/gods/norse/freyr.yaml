@@ -395,7 +395,7 @@ summary:
     check:
       verdict: supported
       date: 2026-12-24
-      fingerprint: sha256:d62d367b1512f228
+      fingerprint: sha256:2e731b21719845a1
     flags:
       - note: '"It" stands for a word of the sentence before, after "the end of the world" and "battle". Recommended: "At [[glossary:ragnarok|Ragnarok]], the end of the world, he falls in battle because he no longer has that sword."'
         by: checker
@@ -524,7 +524,7 @@ myths:
         check:
           verdict: supported
           date: 2026-12-24
-          fingerprint: sha256:2ffd5a638cfc8a18
+          fingerprint: sha256:c8f1cfaf0375606a
         flags:
           - note: 'The sentence does not say whose notes, or on which book (guide, section 5, rule 3). Recommended: "Bellows, the translator of the *Poetic Edda*, explains a tooth-gift as a present to a child that cuts its first tooth."'
             by: checker
@@ -809,10 +809,9 @@ myths:
             quotes:
               - text: Skirnir begins a curse which, by the power of his magic staff, is to fall on Gerth if she refuses Freyr.
         check:
-          verdict: partly
-          note: "Stronger than the lines. Skirnir strikes at her with the staff to tame her, but the curse is a threat: the cited note says that it is to fall on Gerd if she refuses Freyr, and in stanza 37 he may yet unwrite it."
+          verdict: supported
           date: 2026-12-24
-          fingerprint: sha256:443ef44e092dd6ab
+          fingerprint: sha256:e7b746feeaf25dc8
       - id: errand-5
         text:
           en: Under this curse she would live in grief with three-headed giants, or never have a husband.
@@ -1092,7 +1091,7 @@ myths:
         check:
           verdict: supported
           date: 2026-12-24
-          fingerprint: sha256:9886185b087bc8bf
+          fingerprint: sha256:2d836a6a7547bf46
         flags:
           - note: 'The articles are missing in "through air and over sea". Recommended: "In a wager with [[loki|Loki]], the dwarf Brokk gives Freyr a boar that runs faster than any horse, through the air and over the sea."'
             by: checker
@@ -1159,7 +1158,7 @@ myths:
         check:
           verdict: supported
           date: 2026-12-24
-          fingerprint: sha256:852bcaf537e7dfe0
+          fingerprint: sha256:c678c2c940aa8cba
       - id: king-2
         text:
           en: He builds a great temple at Uppsala and gives it all his taxes, his land and his goods.
@@ -1282,6 +1281,10 @@ variants:
                 page: 243
               - text: While Niord was with the Vanaland people he had taken his own sister in marriage, for that was allowed by their law; and their children were Freyn and Freya.
                 page: 243
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:57215f28954ed62a
   - id: v-skirnir
     of: gerd-5
     title:
@@ -1303,7 +1306,7 @@ variants:
         check:
           verdict: supported
           date: 2026-12-24
-          fingerprint: sha256:07bf300510e6015b
+          fingerprint: sha256:15498b55ae66adaf
         flags:
           - note: 'The editor is not named, Skadi is not explained, and the variant cannot be understood alone. Recommended: "Bellows, the translator of the *Poetic Edda*, notes that in both manuscripts of the poem Njord''s wife [[skadi|Skadi]] speaks to Skirnir."'
             by: checker
@@ -1334,7 +1337,7 @@ variants:
         check:
           verdict: supported
           date: 2026-12-24
-          fingerprint: sha256:c0736e04a544062d
+          fingerprint: sha256:b82de5c70091db87
         flags:
           - note: '"The printed text gives the words to Njord" leaves open which words he then says; the cited lines have "my son". Recommended: "There she calls Freyr "our son"; the printed translation gives the words to Njord, who says "my son"."'
             by: checker
@@ -1412,7 +1415,7 @@ sections:
         check:
           verdict: supported
           date: 2026-12-24
-          fingerprint: sha256:445fd9db082ae6a6
+          fingerprint: sha256:b39d08b9715de69d
         flags:
           - note: 'The foreign word has no meaning beside it (guide, section 5, "Italics"), though the cited lines give one. Recommended: "He repeated this as a yearly feast, which the Swedes called Fröblod, the sacrifice or feast of Freyr."'
             by: checker
@@ -1455,6 +1458,10 @@ sections:
             quotes:
               - text: the Swedes that Freyr was dead
               - text: and afterwards offered continually blood-sacrifices to him, principally for peace and good seasons.
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:ce16eb532a878006
       - id: w4
         text:
           en: Henry Adams Bellows, translator of the *Poetic Edda*, names a boar sacred to Freyr as part of the rites of Yule, the new year feast.

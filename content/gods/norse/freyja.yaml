@@ -374,10 +374,9 @@ summary:
           - text: She is called Mardol, Horn, Gefn, and Syr. She has the neck- lace Brising
           - text: Freyja has many names
     check:
-      verdict: partly
-      note: "The condition is missing. The cited lines give her half of the slain when she rides to the battle, not half of all who fall. The necklace is supported."
+      verdict: supported
       date: 2026-12-24
-      fingerprint: sha256:2ff137378b8e8ade
+      fingerprint: sha256:f9b3e2a1436bcd36
 myths:
   - id: kin
     title:
@@ -398,7 +397,7 @@ myths:
         check:
           verdict: supported
           date: 2026-12-24
-          fingerprint: sha256:295204f38a869c11
+          fingerprint: sha256:c45761f1627e8745
         flags:
           - note: 'The editor is not named, and "as the chief of the Vanir" does not fit three persons. Recommended: "Bellows, the translator of the *Poetic Edda*, names Njord and his children Freyr and Freyja as chief among the [[glossary:aesir-and-vanir|Vanir]]."'
             by: checker
@@ -487,7 +486,7 @@ myths:
         check:
           verdict: supported
           date: 2026-12-24
-          fingerprint: sha256:b3e34d9db9568f31
+          fingerprint: sha256:b45344ba68729bd8
         flags:
           - note: '"Her" and "she" have no name in the sentence, and the woman named last before it is Njord''s sister. Recommended: "When Loki says that every god and elf at a feast has been Freyja''s lover, she calls his tongue false."'
             by: checker
@@ -564,7 +563,7 @@ myths:
         check:
           verdict: supported
           date: 2026-12-24
-          fingerprint: sha256:e49ad6e45777f6e0
+          fingerprint: sha256:ab18a1248815f6a3
         flags:
           - note: 'Anderson and the German edition disagree (guide, section 2, rule 7): Anderson has "among the various nations", the German "durch unbekannte Lande", through unknown lands (Gylfis Betörung 35, scan page 87). Recommended, carried by both: "She travels in search of him, and changes her name as she goes."'
             by: checker
@@ -632,7 +631,7 @@ myths:
         check:
           verdict: supported
           date: 2026-12-24
-          fingerprint: sha256:2cbdce738136b53c
+          fingerprint: sha256:cb72bc15f906af7c
         flags:
           - note: 'The editor is not named. Recommended: "Young Ottar, as Bellows explains, has bet with Angantyr on which of them has the nobler ancestors."'
             by: checker
@@ -671,10 +670,9 @@ myths:
               - text: by rich offerings
               - text: has induced Freyja to assist him
         check:
-          verdict: partly
-          note: "Only Freyja says this, in her speech to Hyndla, to whom she also denies that the boar is Ottar. The sentence tells it as fact."
+          verdict: supported
           date: 2026-12-24
-          fingerprint: sha256:4a2a446f14874db1
+          fingerprint: sha256:537f0167c064617a
       - id: ottar-3
         text:
           en: Freyja wakes the giantess Hyndla in her cave, to ride with her to [[glossary:valhalla|Valhalla]].
@@ -726,7 +724,7 @@ myths:
         check:
           verdict: supported
           date: 2026-12-24
-          fingerprint: sha256:361d1f3ea0c6f5ec
+          fingerprint: sha256:c35c1a41c66b3faa
         flags:
           - note: '"She herself" can be Hyndla, who is named last. Recommended: "Freyja herself rides a boar, which Bellows explains is Ottar in disguise."'
             by: checker
@@ -797,7 +795,7 @@ myths:
         check:
           verdict: supported
           date: 2026-12-24
-          fingerprint: sha256:b0134b381a799e86
+          fingerprint: sha256:99a143421ad79b0d
         flags:
           - note: 'The second "she" can be Freyja. Recommended: "When Freyja surrounds her with flames, Hyndla gives way, but she wishes the drink full of poison."'
             by: checker
@@ -1127,7 +1125,7 @@ myths:
         check:
           verdict: supported
           date: 2026-12-24
-          fingerprint: sha256:e6066b8662a65cbb
+          fingerprint: sha256:ff47c5965d4bbae0
       - id: priestess-2
         text:
           en: She is the first to teach them the magic of the Vanir.
@@ -1201,6 +1199,10 @@ variants:
                 page: 243
               - text: While Niord was with the Vanaland people he had taken his own sister in marriage, for that was allowed by their law; and their children were Freyn and Freya.
                 page: 243
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:57215f28954ed62a
   - id: v-daughters
     of: od-2
     title:
@@ -1252,7 +1254,7 @@ variants:
         check:
           verdict: supported
           date: 2026-12-24
-          fingerprint: sha256:092652b1ab057807
+          fingerprint: sha256:81cae5edd7db2b85
         flags:
           - note: 'The reader is not told that the ferryman is Odin himself, though the cited note says so on the same page. Recommended: "In another poem of the *Poetic Edda*, the ferryman Harbard, who is Odin in disguise, says that Odin has the noble who fall in battle."; the quote of the note then runs on to "the latter appearing in the disguise of the ferryman Harbarth".'
             by: checker

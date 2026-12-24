@@ -387,7 +387,7 @@ myths:
         check:
           verdict: supported
           date: 2026-12-24
-          fingerprint: sha256:ec0a269b6fcbe6d2
+          fingerprint: sha256:da498d26184bba5e
         flags:
           - note: '"Their home" can mean the gods or the Vanir. Recommended: "The Vanir give the gods a hostage: Njord, who has grown up in Vanaheim, the home of the Vanir."'
             by: checker
@@ -526,7 +526,7 @@ myths:
         check:
           verdict: supported
           date: 2026-12-24
-          fingerprint: sha256:237b0060f4d5a4c0
+          fingerprint: sha256:eb29d05c2c783431
         flags:
           - note: 'The editor is not named (guide, section 5, rule 3; the pages of the Greek gods name Frazer). Recommended: "Bellows, the translator of the *Poetic Edda*, explains the name Noatun as "Ships''-Haven"."'
             by: checker
@@ -734,7 +734,7 @@ myths:
         check:
           verdict: supported
           date: 2026-12-24
-          fingerprint: sha256:377fa864d2adb106
+          fingerprint: sha256:dc808728e507feb6
       - id: king-2
         text:
           en: Odin makes them priests of the sacrifices, and his people come to hold them as gods.
@@ -838,6 +838,10 @@ variants:
               - text: Odin went out with a great army against the Yana- land people
               - text: appointed a meeting for establishing peace, made a truce, and exchanged hostages.
               - text: on the other side the Yanaland people sent the wisest man in their community, who was called Quaser.
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:bc0c93c8c0521152
   - id: v-vanir
     of: v-noatun-1
     title:
@@ -861,5 +865,9 @@ variants:
                 page: 243
               - text: While Niord was with the Vanaland people he had taken his own sister in marriage, for that was allowed by their law; and their children were Freyn and Freya.
                 page: 243
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:57215f28954ed62a
 notKnown:
   - symbols
