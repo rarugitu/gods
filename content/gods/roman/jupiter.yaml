@@ -1,4 +1,4 @@
-# Jupiter. English draft, not yet checked. The image is still missing (Image scout).
+# Jupiter. The image is still missing (Image scout).
 id: jupiter
 pantheon: roman
 type: god
@@ -254,19 +254,16 @@ relatives:
     name:
       en: Ops
     cites:
-      - source: fasti
-        passage: 4.201–203
-        volume: fasti-1
+      - source: edition-notes
+        work: metamorphoses-2
+        passage: p. 490
+        volume: metamorphoses-2
         pages:
-          - 229
-          - 231
+          - 500
         quotes:
-          - text: Rhea grumble, to be so often big with child, yet never be a mother
-            page: 229
-          - text: Then Jove
-            page: 229
-          - text: was born.
-            page: 231
+          - text: he was dethroned by his three sons (Jupiter, Neptune, and Pluto
+          - text: his wife was Ops, his sister
+          - text: his children by her were the three sons
       - source: smith
         passage: Rhea
         volume: smith-3
@@ -283,6 +280,10 @@ relatives:
         by: checker
         date: 2026-12-24
         status: open
+      - note: "The passage that calls the mother Rhea (Fasti 4.201–203) no longer stands here; the sentence shared-1 still cites it. The index of the Metamorphoses, cited instead, disagrees with itself: Ops on p. 490, but “the son of Saturn and Rhea” on p. 464. Is Ops the name to show? Recommended: yes, because Smith names her as the mother in Roman worship."
+        by: drafter
+        date: 2026-12-24
+        status: open
   - id: sibling-vesta
     kind: sibling
     name:
@@ -297,14 +298,6 @@ relatives:
         quotes:
           - text: Only do thou, Vesta, look to it
           - text: So Jupiter commanded, and the virgin daughter of Saturn assented to her brother’s command
-      - source: hyginus
-        work: genealogies
-        passage: p. 11
-        volume: hyginus
-        pages:
-          - 73
-        quotes:
-          - text: "Ex Saturno et Ope: Vesta Ceres luno Pluto Neptunus lupiter"
     check:
       verdict: supported
       date: 2026-12-24
@@ -324,14 +317,16 @@ relatives:
           - text:
               Jove, holding the balance between his brother and his grieving sister, divides the revolving
               year into two equal parts
-      - source: hyginus
-        work: genealogies
-        passage: p. 11
-        volume: hyginus
+      - source: edition-notes
+        work: metamorphoses-2
+        passage: p. 490
+        volume: metamorphoses-2
         pages:
-          - 73
+          - 500
         quotes:
-          - text: "Ex Saturno et Ope: Vesta Ceres luno Pluto Neptunus lupiter"
+          - text: he was dethroned by his three sons (Jupiter, Neptune, and Pluto
+          - text: his children by her were the three sons
+          - text: also Juno, Ceres, and Vesta
     check:
       verdict: supported
       date: 2026-12-24
@@ -343,12 +338,13 @@ relatives:
     ref: juno
     cites:
       - source: aeneid
-        passage: 1.46–47
+        passage: 1.46–48
         volume: aeneid-1
         pages:
           - 271
         quotes:
           - text: Yet I, who move as queen of gods, sister at once and wife of Jove
+          - text: will any still worship Juno's godhead
     check:
       verdict: partly
       note: "The cited lines say “sister at once and wife of Jove” of a speaker they do not name. The name stands in the next line, 1.48 (“Juno’s godhead”), outside the citation."
@@ -369,14 +365,14 @@ relatives:
           - text:
               The wrath of Jove is not content with the waters from his own sky ; his sea-god brother aids
               him with auxiliary waves
-      - source: hyginus
-        work: genealogies
-        passage: p. 11
-        volume: hyginus
+      - source: edition-notes
+        work: metamorphoses-2
+        passage: p. 490
+        volume: metamorphoses-2
         pages:
-          - 73
+          - 500
         quotes:
-          - text: "Ex Saturno et Ope: Vesta Ceres luno Pluto Neptunus lupiter"
+          - text: he was dethroned by his three sons (Jupiter, Neptune, and Pluto
     check:
       verdict: supported
       date: 2026-12-24
@@ -400,14 +396,14 @@ relatives:
           - 295
         quotes:
           - text: how great a thing it is to be Jove's brother
-      - source: hyginus
-        work: genealogies
-        passage: p. 11
-        volume: hyginus
+      - source: edition-notes
+        work: metamorphoses-2
+        passage: p. 490
+        volume: metamorphoses-2
         pages:
-          - 73
+          - 500
         quotes:
-          - text: "Ex Saturno et Ope: Vesta Ceres luno Pluto Neptunus lupiter"
+          - text: he was dethroned by his three sons (Jupiter, Neptune, and Pluto
     check:
       verdict: supported
       date: 2026-12-24
@@ -419,12 +415,13 @@ relatives:
     ref: juno
     cites:
       - source: aeneid
-        passage: 1.46–47
+        passage: 1.46–48
         volume: aeneid-1
         pages:
           - 271
         quotes:
           - text: Yet I, who move as queen of gods, sister at once and wife of Jove
+          - text: will any still worship Juno's godhead
     check:
       verdict: partly
       note: "The cited lines say “sister at once and wife of Jove” of a speaker they do not name. The name stands in the next line, 1.48 (“Juno’s godhead”), outside the citation."
@@ -481,14 +478,16 @@ relatives:
     name:
       en: Latona
     cites:
-      - source: hyginus
-        work: genealogies
-        passage: p. 12
-        volume: hyginus
+      - source: edition-notes
+        work: metamorphoses-2
+        passage: p. 464
+        volume: metamorphoses-2
         pages:
-          - 74
+          - 474
         quotes:
-          - text: ex love et Latona Apollo et Diana
+          - text: luppiter, the son of Saturn and Rhea (see Saturnius)
+          - text: his amours with nymphs or mortal women and his sons by these are
+          - text: Latona, Apollo and Diana
     check:
       verdict: supported
       date: 2026-12-24
@@ -500,12 +499,14 @@ relatives:
     ref: venus
     cites:
       - source: aeneid
-        passage: 1.228–256
+        passage: 1.223–256
         volume: aeneid-1
         pages:
           - 283
           - 285
         quotes:
+          - text: Jupiter looked forth upon the sail-winged sea
+            page: 283
           - text: Venus, saddened and her bright eyes brimming with tears, spake to him
             page: 283
           - text: the Father of men and gods gently kissed his daughter's lips
@@ -579,14 +580,16 @@ relatives:
           - 59
         quotes:
           - text: Jove is my father
-      - source: hyginus
-        work: genealogies
-        passage: p. 12
-        volume: hyginus
+      - source: edition-notes
+        work: metamorphoses-2
+        passage: p. 464
+        volume: metamorphoses-2
         pages:
-          - 74
+          - 474
         quotes:
-          - text: ex love et Latona Apollo et Diana
+          - text: luppiter, the son of Saturn and Rhea (see Saturnius)
+          - text: his amours with nymphs or mortal women and his sons by these are
+          - text: Latona, Apollo and Diana
     check:
       verdict: supported
       date: 2026-12-24
@@ -597,14 +600,16 @@ relatives:
       en: Diana
     ref: diana
     cites:
-      - source: hyginus
-        work: genealogies
-        passage: p. 12
-        volume: hyginus
+      - source: edition-notes
+        work: metamorphoses-2
+        passage: p. 464
+        volume: metamorphoses-2
         pages:
-          - 74
+          - 474
         quotes:
-          - text: ex love et Latona Apollo et Diana
+          - text: luppiter, the son of Saturn and Rhea (see Saturnius)
+          - text: his amours with nymphs or mortal women and his sons by these are
+          - text: Latona, Apollo and Diana
     check:
       verdict: supported
       date: 2026-12-24
@@ -615,13 +620,21 @@ relatives:
       en: Bacchus
     cites:
       - source: metamorphoses
-        passage: 3.310–318
+        passage: 3.260–261
+        volume: metamorphoses-1
+        pages:
+          - 163
+        quotes:
+          - text: Semele was pregnant with the seed of mighty Jove
+      - source: metamorphoses
+        passage: 3.308–317
         volume: metamorphoses-1
         pages:
           - 167
         quotes:
+          - text: the palace of Agenor's son, the homeof Semele
           - text: sewed up in his father's thigh, there to await its full time of birth
-          - text: when the cradle of Bacchus, twice born, was safe, it chanced that Jove
+          - text: when the cradle of Bacchus, twice born, was safe
     check:
       verdict: partly
       note: "The cited lines say that the child was sewed up “in his father’s thigh” and name Bacchus, but do not say who the father is. Jove is named only in the next story, as jesting with Juno (3.318). That he is the father follows from the story before line 310."
@@ -702,12 +715,16 @@ summary:
       en: Jupiter is the king of gods and men, and clears the sky and its storms.
     cites:
       - source: aeneid
-        passage: 1.254–256
+        passage: 1.223–256
         volume: aeneid-1
         pages:
+          - 283
           - 285
         quotes:
+          - text: Jupiter looked forth upon the sail-winged sea
+            page: 283
           - text: with that look wherewith he clears sky and storms, the Father of men and gods
+            page: 285
       - source: livy
         work: history
         passage: 1.53.3
@@ -726,12 +743,13 @@ summary:
       en: He is a son of [[saturn|Saturn]], and [[juno|Juno]] is both his sister and wife.
     cites:
       - source: aeneid
-        passage: 1.46–47
+        passage: 1.46–48
         volume: aeneid-1
         pages:
           - 271
         quotes:
           - text: Yet I, who move as queen of gods, sister at once and wife of Jove
+          - text: will any still worship Juno's godhead
       - source: aeneid
         passage: 12.829–830
         volume: aeneid-2
@@ -767,8 +785,19 @@ summary:
       fingerprint: sha256:a2f0877ccc7bba59
   - id: s4
     text:
-      en: In Virgil's *Aeneid* he promises them an empire without end.
+      en: In Virgil's *Aeneid* he grants the Romans their empire.
     cites:
+      - source: aeneid
+        passage: 1.223–256
+        volume: aeneid-1
+        pages:
+          - 283
+          - 285
+        quotes:
+          - text: Jupiter looked forth upon the sail-winged sea
+            page: 283
+          - text: the Father of men and gods gently kissed his daughter's lips, and then spake
+            page: 285
       - source: aeneid
         passage: 1.276–279
         volume: aeneid-1
@@ -794,7 +823,7 @@ myths:
             arise from the people of fallen Troy."
         cites:
           - source: aeneid
-            passage: 1.223–238
+            passage: 1.223–239
             volume: aeneid-1
             pages:
               - 283
@@ -837,35 +866,23 @@ myths:
           verdict: supported
           date: 2026-12-24
           fingerprint: sha256:8202201b807ead1b
-      - id: empire-3
-        text:
-          en: Juno, he adds, who now troubles sea, earth and sky, will cherish the Romans with him.
-        cites:
-          - source: aeneid
-            passage: 1.279–282
-            volume: aeneid-1
-            pages:
-              - 287
-            quotes:
-              - text:
-                  harsh Juno, who now in her fear troubles sea and earth and skv, shall change to better
-                  counsels and with me cherish the Romans
-        check:
-          verdict: supported
-          date: 2026-12-24
-          fingerprint: sha256:59472da5c1aa95f9
       - id: empire-4
         text:
           en: Later Jupiter forbids Juno to pursue the Trojans further.
         cites:
           - source: aeneid
-            passage: 12.803–806
+            passage: 12.791–806
             volume: aeneid-2
             pages:
+              - 365
               - 367
             quotes:
+              - text: the king of almighty Olympus accosts Juno
+                page: 365
               - text: To chase the Trojans over land or wave, to kindle monstrous war
+                page: 367
               - text: this power hast thou had; farther to attempt I forbid!” Thus Jupiter began
+                page: 367
         check:
           verdict: partly
           note: "The cited lines name Jupiter and what he forbids, but not whom he addresses. “The goddess, child of Saturn” follows in 12.807, and Juno is named at 12.791 (“accosts Juno”). None of the citations from book 12 in this story names her."
@@ -918,7 +935,7 @@ myths:
     claims:
       - id: stayer-1
         text:
-          en: Livy tells that the Sabines, who hold the citadel of Rome, put the Roman army to flight.
+          en: Livy tells that Rome's enemies, the Sabines, hold its citadel and put its army to flight.
         cites:
           - source: livy
             work: history
@@ -928,6 +945,9 @@ myths:
               - 85
             quotes:
               - text: the Sabines held the citadel
+              - text:
+                  rage and eagerness to regain the citadel had goaded their enemy into marching up the slope
+                  against them
               - text: the Roman line gave way at once and fled towards the old gate of the Palatine
         check:
           verdict: supported
@@ -973,6 +993,19 @@ myths:
           verdict: supported
           date: 2026-12-24
           fingerprint: sha256:1dd3d09695f8a026
+      - id: stayer-4
+        text:
+          en: The battle is renewed, and the Romans have the advantage.
+        cites:
+          - source: livy
+            work: history
+            passage: 1.12.10
+            volume: livy-1
+            pages:
+              - 87
+            quotes:
+              - text: the Romans and the Sabines renewed their battle in the valley that lies between the two hills
+              - text: the advantage rested with the Romans
   - id: shield
     title:
       en: Numa and the shield from heaven
@@ -1044,14 +1077,25 @@ myths:
             quotes:
               - text: from the chill cave Numa came forth and thrust the sleepers’ hands into tight shackles
                 page: 173
-              - text:
-                  thee from the sky, O Jupiter, whence later generations to this day celebrate thee by the name
-                  of Elicius
+              - text: They drew (el/iczunt) thee from the sky, O Jupiter
                 page: 175
         check:
           verdict: supported
           date: 2026-12-24
           fingerprint: sha256:5ddbdf6a9b6055d7
+      - id: shield-9
+        text:
+          en: Numa asks how to atone for thunderbolts, and the god answers in riddles.
+        cites:
+          - source: fasti
+            passage: 3.333–338
+            volume: fasti-1
+            pages:
+              - 175
+            quotes:
+              - text: King and father of the high gods
+              - text: vouchsafe expiations sure for thunderbolts
+              - text: hid the truth in sayings dark and tortuous, and alarmed the man by an ambiguous utterance
       - id: shield-4
         text:
           en: The god tells the king to cut off a head, and Numa offers an onion.
@@ -1126,27 +1170,6 @@ myths:
           verdict: supported
           date: 2026-12-24
           fingerprint: sha256:b79d6d254f92296d
-      - id: shield-8
-        text:
-          en: The fate of the empire depends on it, so Numa has many copies made to deceive traitors.
-        cites:
-          - source: fasti
-            passage: 3.379–382
-            volume: fasti-1
-            pages:
-              - 177
-              - 179
-            quotes:
-              - text: remembering that the fate of empire was bound up with it, he formed a very shrewd design
-                page: 177
-              - text:
-                  many shields should be made, wrought after the same pattern, in order to deceive a traitor’s
-                  eyes
-                page: 179
-        check:
-          verdict: supported
-          date: 2026-12-24
-          fingerprint: sha256:8ef0d508452b72d0
   - id: shared
     title:
       en: Shared myths
@@ -1181,8 +1204,8 @@ myths:
       - id: shared-2
         text:
           en:
-            Ovid tells how Saturn, dethroned by Jupiter, stirs up the Titans; their war is told on the page
-            of [[greek/zeus|Zeus]].
+            Ovid tells how Saturn, dethroned by Jupiter, stirs up the [[glossary:titans|Titans]]; their war
+            is told on the page of [[greek/zeus|Zeus]].
         cites:
           - source: fasti
             passage: 3.796–797
@@ -1205,8 +1228,8 @@ myths:
       - id: shared-3
         text:
           en:
-            Ovid tells how [[minerva|Minerva]] leaps from the head of her father, Jupiter; it is told on the
-            page of [[greek/zeus|Zeus]].
+            Ovid writes that [[minerva|Minerva]] is said to have leaped from the head of her father, Jupiter; it
+            is told on the page of [[greek/zeus|Zeus]].
         cites:
           - source: fasti
             passage: 3.841–842
@@ -1243,20 +1266,49 @@ variants:
     claims:
       - id: v-ides-1
         text:
-          en:
-            For the Ides of January Ovid himself names a ram, and Smith's *Dictionary* names rams for every
-            month.
+          en: "Ovid himself names two offerings: the ewe-lamb for every month, and a ram for January."
         cites:
           - source: fasti
-            passage: 1.586–588
+            passage: 1.55–61
+            volume: fasti-1
+            pages:
+              - 43
+              - 45
+            quotes:
+              - text: on the Ides a bigger white ewe-lamb falls to Jupiter
+                page: 43
+              - text: These remarks apply to the whole calendar
+                page: 45
+          - source: fasti
+            passage: 1.587–588
             volume: fasti-1
             pages:
               - 77
             quotes:
-              - text: this day in Janus’ month
               - text:
                   On the Ides the chaste priest offers in the flames the bowels of a gelded ram in the temple of
                   great Jove
+          - source: fasti
+            passage: 2.1–2
+            volume: fasti-1
+            pages:
+              - 91
+            quotes:
+              - text: JANUARY is over
+              - text: even as this second month, so may my second book proceed
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:85353e304e6718e3
+        flags:
+          - note: "“Ovid himself” is unclear: the sentence this differs from (festivals-1) does not name Ovid. Guide, section 7, rule 5: when two passages of the same work disagree, both are cited and the sentence says so. The reader should learn that Ovid names a ewe-lamb for the Ides of every month in one place and a gelded ram for the Ides of January in another."
+            by: checker
+            date: 2026-12-24
+            status: open
+      - id: v-ides-2
+        text:
+          en: Smith's *Dictionary* names rams for every month.
+        cites:
           - source: smith
             passage: Jupiter
             volume: smith-2
@@ -1268,21 +1320,12 @@ variants:
                 page: 673
               - text: ides of every month by his flamen
                 page: 674
-        check:
-          verdict: supported
-          date: 2026-12-24
-          fingerprint: sha256:85353e304e6718e3
-        flags:
-          - note: "“Ovid himself” is unclear: the sentence this differs from (festivals-1) does not name Ovid. Guide, section 7, rule 5: when two passages of the same work disagree, both are cited and the sentence says so. The reader should learn that Ovid names a ewe-lamb for the Ides of every month in one place and a gelded ram for the Ides of January in another."
-            by: checker
-            date: 2026-12-24
-            status: open
 sections:
   - kind: worship
     claims:
       - id: worship-1
         text:
-          en: Livy reports that King Tarquinius built a temple of Jupiter which his father had vowed.
+          en: Livy reports that the second King Tarquinius built a temple of Jupiter which his father had vowed.
         cites:
           - source: livy
             work: history
@@ -1291,16 +1334,15 @@ sections:
             pages:
               - 231
             quotes:
-              - text: Tarquinius
               - text: Here his first concern was to build a temple of Jupiter on the Tarpeian
-              - text: the father had made the vow and the son had fulfilled it
+              - text: of the two Tarquinii, both kings, the father had made the vow and the son had fulfilled it
         check:
           verdict: supported
           date: 2026-12-24
           fingerprint: sha256:76fef4841f9249de
       - id: worship-2
         text:
-          en: It stood on the Capitol in Rome, and, according to Smith's *Dictionary*, Juno and Minerva shared it.
+          en: It stood on the Capitol, a hill in Rome.
         cites:
           - source: livy
             work: history
@@ -1310,6 +1352,23 @@ sections:
               - 179
             quotes:
               - text: foundations for the temple of Jupiter on the Capitol, which he had vowed in the Sabine war
+          - source: livy
+            work: history
+            passage: 1.55.1
+            volume: livy-1
+            pages:
+              - 231
+            quotes:
+              - text: He next turned his attention to affairs in the city
+              - text: to build a temple of Jupiter on the Tarpeian Mount
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:4b2e956b3c324bd2
+      - id: worship-4
+        text:
+          en: According to Smith's *Dictionary*, Juno and Minerva shared it.
+        cites:
           - source: smith
             passage: Penates
             volume: smith-3
@@ -1317,10 +1376,6 @@ sections:
               - 195
             quotes:
               - text: Jupiter, Juno, and Minerva, to whom Tarquinius built a common temple on the Capitol
-        check:
-          verdict: supported
-          date: 2026-12-24
-          fingerprint: sha256:4b2e956b3c324bd2
       - id: worship-3
         text:
           en:
@@ -1343,7 +1398,7 @@ sections:
     claims:
       - id: festivals-1
         text:
-          en: On the Ides, a fixed day of every month, the Romans sacrificed a white ewe-lamb to Jupiter.
+          en: On the Ides, a day in every month, the Romans sacrificed a white ewe-lamb to Jupiter.
         cites:
           - source: fasti
             passage: 1.55–61
@@ -1354,6 +1409,8 @@ sections:
             quotes:
               - text: on the Ides a bigger white ewe-lamb falls to Jupiter
                 page: 43
+              - text: The day next after all these days
+                page: 43
               - text: These remarks apply to the whole calendar
                 page: 45
         check:
@@ -1363,16 +1420,23 @@ sections:
           fingerprint: sha256:078361e2e8dc68ed
       - id: festivals-2
         text:
-          en: The Vinalia, the feast of new wine on 23 April, belonged to Jupiter.
+          en: The Vinalia, the feast of new wine on 23 April, belonged to Jupiter and Venus.
         cites:
           - source: fasti
-            passage: 4.898–900
+            passage: 4.877–900
             volume: fasti-1
             pages:
+              - 277
               - 279
             quotes:
+              - text: Why then do they call the Vinalia a festival of
+                page: 277
+              - text: Venus? And why does that day belong to Jupiter?
+                page: 277
               - text: the wine that was his due was justly paid to Jupiter
+                page: 279
               - text: "Hence the day is called the Vinalia: Jupiter claims it for his own"
+                page: 279
           - source: smith
             passage: Mezentius
             volume: smith-2
@@ -1395,7 +1459,7 @@ sections:
         text:
           en:
             According to Smith's *Dictionary*, Rome and the Latin towns honoured him every year with the
-            {{la|feriae Latinae}} on the Alban Mount.
+            {{la|feriae Latinae}}, the Latin festival.
         cites:
           - source: smith
             passage: Latialis
