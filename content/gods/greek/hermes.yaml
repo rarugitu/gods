@@ -1,9 +1,10 @@
-# Hermes. Drafted in English from evidence/greek/hermes, 2026-12-24.
+# Hermes. Approved by the checks in both languages, 2026-12-24.
 id: hermes
 pantheon: greek
 type: god
 name:
   en: Hermes
+  pl: Hermes
 original:
   text: Ἑρμῆς
   lang: grc
@@ -112,7 +113,7 @@ domains:
       fingerprint: sha256:2217acbf956632f7
 symbols:
   - id: golden-wand
-    name: { en: golden wand }
+    name: { en: golden wand, pl: złota różdżka }
     ref: glossary:golden-wand
     cites:
       - source: odyssey
@@ -126,7 +127,7 @@ symbols:
       date: 2026-12-24
       fingerprint: sha256:878ae4ad0a8616f1
   - id: golden-sandals
-    name: { en: golden sandals }
+    name: { en: golden sandals, pl: złote sandały }
     cites:
       - source: iliad
         passage: "24.333–342"
@@ -140,7 +141,7 @@ symbols:
       date: 2026-12-24
       fingerprint: sha256:0ed6cda61d17759a
   - id: tortoise
-    name: { en: tortoise }
+    name: { en: tortoise, pl: żółw }
     cites:
       - source: homeric-hymns
         passage: "4.24–25"
@@ -160,7 +161,7 @@ symbols:
       date: 2026-12-24
       fingerprint: sha256:f77fd9af695cd390
   - id: travelling-hat
-    name: { en: travelling hat }
+    name: { en: travelling hat, pl: kapelusz podróżny }
     cites:
       - source: smith
         passage: Hermes
@@ -175,7 +176,7 @@ symbols:
 relatives:
   - id: parent-zeus
     kind: parent
-    name: { en: Zeus }
+    name: { en: Zeus, pl: Zeus }
     ref: zeus
     cites:
       - source: hesiod
@@ -191,7 +192,7 @@ relatives:
       fingerprint: sha256:04773b583ddd5d68
   - id: parent-maia
     kind: parent
-    name: { en: Maia }
+    name: { en: Maia, pl: Maja }
     cites:
       - source: hesiod
         work: theogony
@@ -206,7 +207,7 @@ relatives:
       fingerprint: sha256:9c746fa0652f03ef
   - id: consort-polymele
     kind: consort
-    name: { en: Polymele }
+    name: { en: Polymele, pl: Polimela }
     cites:
       - source: iliad
         passage: "16.179–186"
@@ -223,7 +224,7 @@ relatives:
       fingerprint: sha256:160f54d4e21f593f
   - id: consort-daughter-of-dryops
     kind: consort
-    name: { en: The daughter of Dryops }
+    name: { en: The daughter of Dryops, pl: Córka Dryopsa }
     cites:
       - source: homeric-hymns
         passage: "19.28–36"
@@ -237,7 +238,7 @@ relatives:
       fingerprint: sha256:ef1993d2784067cd
   - id: consort-penelope
     kind: consort
-    name: { en: Penelope }
+    name: { en: Penelope, pl: Penelopa }
     variant: v-pan
     cites:
       - source: apollodorus
@@ -253,7 +254,7 @@ relatives:
       fingerprint: sha256:6ac5b6bd6a96f618
   - id: child-eudorus
     kind: child
-    name: { en: Eudorus }
+    name: { en: Eudorus, pl: Eudoros }
     cites:
       - source: iliad
         passage: "16.179–186"
@@ -268,7 +269,7 @@ relatives:
       fingerprint: sha256:eb4b74500ff86f3d
   - id: child-pan
     kind: child
-    name: { en: Pan }
+    name: { en: Pan, pl: Pan }
     cites:
       - source: homeric-hymns
         passage: "19.1–2"
@@ -282,7 +283,7 @@ relatives:
       fingerprint: sha256:e87f019a8a60ac3e
   - id: child-autolycus
     kind: child
-    name: { en: Autolycus }
+    name: { en: Autolycus, pl: Autolykos }
     cites:
       - source: apollodorus
         work: library
@@ -297,7 +298,7 @@ relatives:
       fingerprint: sha256:78166838d3b9c599
   - id: child-abderus
     kind: child
-    name: { en: Abderus }
+    name: { en: Abderus, pl: Abderos }
     cites:
       - source: apollodorus
         work: library
@@ -312,7 +313,7 @@ relatives:
       fingerprint: sha256:063e139af9fbc46c
   - id: child-myrtilus
     kind: child
-    name: { en: Myrtilus }
+    name: { en: Myrtilus, pl: Myrtilos }
     cites:
       - source: apollodorus
         work: epitome
@@ -327,7 +328,7 @@ relatives:
       fingerprint: sha256:5c33e8c705a6b82b
   - id: counterpart-mercury
     kind: counterpart
-    name: { en: Mercury }
+    name: { en: Mercury, pl: Merkury }
     ref: roman/mercury
     cites:
       - source: smith
@@ -347,6 +348,7 @@ summary:
   - id: s1
     text:
       en: "Hermes is the son of [[zeus|Zeus]] and the nymph Maia."
+      pl: "Hermes jest synem [[zeus|Zeusa]] i nimfy Mai."
     cites:
       - source: hesiod
         work: theogony
@@ -371,6 +373,7 @@ summary:
   - id: s2
     text:
       en: The *Theogony* calls him the herald of the gods.
+      pl: "*Teogonia* nazywa go heroldem bogów."
     cites:
       - source: hesiod
         work: theogony
@@ -386,6 +389,7 @@ summary:
   - id: s3
     text:
       en: "In the *Homeric Hymns*, he plays the lyre and steals the cattle of [[apollo|Apollo]] on the day he is born."
+      pl: "W *Hymnach homeryckich* już w dniu narodzin gra na lirze i kradnie bydło [[apollo|Apollina]]."
     cites:
       - source: homeric-hymns
         passage: "4.17–25"
@@ -396,6 +400,9 @@ summary:
             shown:
               en:
                 text: "Born with the dawning, at mid-day he played on the lyre, and in the evening he stole the cattle of far-shooting Apollo on the fourth day of the month; for on that day queenly Maia bare him."
+              pl:
+                text: "Urodzony o świcie, w południe grał na lirze, a wieczorem skradł bydło daleko strzelającego Apollina, czwartego dnia miesiąca; tego bowiem dnia urodziła go królewska Maja."
+                ours: true
           - text: "For it was Hermes who first made the tortoise a singer."
     check:
       verdict: supported
@@ -404,6 +411,7 @@ summary:
   - id: s4
     text:
       en: Zeus afterwards makes the two gods friends.
+      pl: "Potem Zeus sprawia, że obaj bogowie zostają przyjaciółmi."
     cites:
       - source: homeric-hymns
         passage: "4.506–508"
@@ -424,6 +432,7 @@ summary:
   - id: s5
     text:
       en: In the *Iliad* he guides king Priam on a journey by night, and in the *Odyssey* he leads spirits of the dead.
+      pl: "W *Iliadzie* jest przewodnikiem króla Priama w nocnej podróży, a w *Odysei* prowadzi duchy zmarłych."
     cites:
       - source: iliad
         passage: "24.677–691"
@@ -452,10 +461,12 @@ myths:
   - id: first-day
     title:
       en: The first day
+      pl: Pierwszy dzień
     claims:
       - id: day-1
         text:
           en: In the *Homeric Hymns*, Maia bears Hermes in a deep-shadowed cave on the mountain of Cyllene.
+          pl: "W *Hymnach homeryckich* Maja rodzi Hermesa w głęboko zacienionej jaskini na górze Kyllene."
         cites:
           - source: homeric-hymns
             passage: "4.1–4"
@@ -479,6 +490,7 @@ myths:
       - id: day-2
         text:
           en: He soon leaves his cradle, and at the threshold he finds a tortoise.
+          pl: "Hermes szybko opuszcza kołyskę i na progu znajduje żółwia."
         cites:
           - source: homeric-hymns
             passage: "4.20–25"
@@ -495,6 +507,7 @@ myths:
       - id: day-3
         text:
           en: From its shell, with reeds, ox hide and seven strings of sheep-gut, he makes a lyre.
+          pl: "Z jego skorupy, trzcin, wołowej skóry i siedmiu strun z owczych jelit robi lirę."
         cites:
           - source: homeric-hymns
             passage: "4.46–52"
@@ -511,6 +524,7 @@ myths:
       - id: day-4
         text:
           en: At sunset he comes to the mountains of Pieria and takes 50 cows from the cattle of the gods that graze there.
+          pl: "O zachodzie słońca przybywa w góry Pierii i zabiera 50 krów ze stad bogów, które się tam pasą."
         cites:
           - source: homeric-hymns
             passage: "4.68–74"
@@ -527,6 +541,7 @@ myths:
       - id: day-5
         text:
           en: He reverses their hoof-marks, the front behind and the hind before, and ties sandals of woven twigs under his own feet.
+          pl: "Odwraca ślady ich kopyt, tak że przednie są z tyłu, a tylne z przodu, a sobie przywiązuje do stóp sandały uplecione z gałązek."
         cites:
           - source: homeric-hymns
             passage: "4.73–84"
@@ -545,6 +560,7 @@ myths:
       - id: day-6
         text:
           en: Through the night he drives the cattle to the river Alpheus and into a byre.
+          pl: "Przez noc pędzi bydło nad rzekę Alfejos i zapędza je do obory."
         cites:
           - source: homeric-hymns
             passage: "4.94–107"
@@ -561,6 +577,7 @@ myths:
       - id: day-7
         text:
           en: There he kills two of them and divides the meat into 12 portions, but he eats none of it.
+          pl: "Tam zabija dwie krowy i dzieli mięso na 12 porcji, ale sam nic z niego nie je."
         cites:
           - source: homeric-hymns
             passage: "4.115–133"
@@ -578,6 +595,7 @@ myths:
       - id: day-8
         text:
           en: At dawn he slips home through the key-hole and lies down in his cradle like a feeble babe.
+          pl: "O świcie wślizguje się do domu przez dziurkę od klucza i kładzie się w kołysce jak słabe niemowlę."
         cites:
           - source: homeric-hymns
             passage: "4.142–153"
@@ -594,10 +612,12 @@ myths:
   - id: quarrel
     title:
       en: The quarrel before Zeus
+      pl: Spór przed Zeusem
     claims:
       - id: quarrel-1
         text:
           en: "The cows are from the herd of [[apollo|Apollo]], another son of Zeus, who comes in search of them."
+          pl: "Krowy pochodzą ze stada [[apollo|Apollina]], innego syna Zeusa, który przybywa ich szukać."
         cites:
           - source: homeric-hymns
             passage: "4.185–192"
@@ -619,6 +639,7 @@ myths:
       - id: quarrel-2
         text:
           en: He sees a long-winged bird and knows by this omen that the thief is the child of Zeus.
+          pl: "Apollo widzi długoskrzydłego ptaka i z tego znaku poznaje, że złodziejem jest dziecko Zeusa."
         cites:
           - source: homeric-hymns
             passage: "4.212–216"
@@ -634,6 +655,7 @@ myths:
       - id: quarrel-3
         text:
           en: "He finds Hermes in the cradle and threatens to cast him into [[glossary:tartarus|Tartarus]]."
+          pl: "Znajduje Hermesa w kołysce i grozi, że wtrąci go do [[glossary:tartarus|Tartaru]]."
         cites:
           - source: homeric-hymns
             passage: "4.252–257"
@@ -653,6 +675,7 @@ myths:
       - id: quarrel-4
         text:
           en: Hermes answers that he was born yesterday and knows cows only by hearsay.
+          pl: "Hermes odpowiada, że urodził się wczoraj i zna krowy tylko ze słyszenia."
         cites:
           - source: homeric-hymns
             passage: "4.260–278"
@@ -669,6 +692,7 @@ myths:
       - id: quarrel-5
         text:
           en: "The two go to [[glossary:olympus|Olympus]] and stand before their father Zeus."
+          pl: "Obaj udają się na [[glossary:olympus|Olimp]] i stają przed swoim ojcem, Zeusem."
         cites:
           - source: homeric-hymns
             passage: "4.322–329"
@@ -684,6 +708,7 @@ myths:
       - id: quarrel-6
         text:
           en: There Hermes says that he cannot tell a lie and that he did not drive the cows to his house.
+          pl: "Tam Hermes mówi, że nie umie kłamać i że nie zapędził krów do swojego domu."
         cites:
           - source: homeric-hymns
             passage: "4.366–380"
@@ -700,6 +725,7 @@ myths:
       - id: quarrel-7
         text:
           en: Zeus laughs out loud at his child and tells him to show where the cattle are hidden.
+          pl: "Zeus głośno śmieje się ze swojego dziecka i każe mu pokazać, gdzie ukryte jest bydło."
         cites:
           - source: homeric-hymns
             passage: "4.389–394"
@@ -719,6 +745,7 @@ myths:
       - id: quarrel-8
         text:
           en: Hermes obeys, and at the Alpheus he drives the cattle out again.
+          pl: "Hermes okazuje posłuszeństwo i nad Alfejosem wypędza bydło z powrotem na zewnątrz."
         cites:
           - source: homeric-hymns
             passage: "4.395–402"
@@ -735,10 +762,12 @@ myths:
   - id: gifts
     title:
       en: The lyre for the cattle
+      pl: Lira za bydło
     claims:
       - id: gifts-1
         text:
           en: Then Hermes plays the lyre before Apollo and sings of how the gods came to be.
+          pl: "Potem Hermes gra przed Apollinem na lirze i śpiewa o tym, jak powstali bogowie."
         cites:
           - source: homeric-hymns
             passage: "4.423–435"
@@ -755,6 +784,7 @@ myths:
       - id: gifts-2
         text:
           en: Apollo says that this song is worth 50 cows.
+          pl: "Apollo mówi, że ta pieśń jest warta 50 krów."
         cites:
           - source: homeric-hymns
             passage: "4.434–437"
@@ -770,6 +800,7 @@ myths:
       - id: gifts-3
         text:
           en: Hermes gives him the lyre, and Apollo hands Hermes his whip and makes him keeper of herds.
+          pl: "Hermes daje mu lirę, a Apollo wręcza Hermesowi swój bicz i czyni go opiekunem stad."
         cites:
           - source: homeric-hymns
             passage: "4.496–498"
@@ -784,6 +815,7 @@ myths:
       - id: gifts-4
         text:
           en: Zeus is glad and makes them both friends.
+          pl: "Zeus cieszy się i sprawia, że obaj zostają przyjaciółmi."
         cites:
           - source: homeric-hymns
             passage: "4.506–508"
@@ -798,6 +830,7 @@ myths:
       - id: gifts-5
         text:
           en: Hermes promises that he will never steal anything that Apollo owns.
+          pl: "Hermes obiecuje, że nigdy nie ukradnie niczego, co należy do Apollina."
         cites:
           - source: homeric-hymns
             passage: "4.513–524"
@@ -813,6 +846,7 @@ myths:
       - id: gifts-6
         text:
           en: Apollo says that he will give Hermes a golden staff with three branches.
+          pl: "Apollo mówi, że da Hermesowi złotą laskę o trzech gałązkach."
         cites:
           - source: homeric-hymns
             passage: "4.523–532"
@@ -828,6 +862,7 @@ myths:
       - id: gifts-7
         text:
           en: He says too that no other god may learn soothsaying, but he gives Hermes three winged sisters who teach divination.
+          pl: "Mówi też, że żadnemu innemu bogu nie wolno uczyć się przepowiadania przyszłości, ale daje Hermesowi trzy skrzydlate siostry, które uczą wróżenia."
         cites:
           - source: homeric-hymns
             passage: "4.523–535"
@@ -858,6 +893,7 @@ myths:
       - id: gifts-8
         text:
           en: "Zeus makes Hermes lord over all flocks and the only appointed messenger to [[hades|Hades]]."
+          pl: "Zeus czyni Hermesa panem wszystkich stad i jedynym wyznaczonym posłańcem do [[hades|Hadesa]]."
         cites:
           - source: homeric-hymns
             passage: "4.568a–573"
@@ -874,10 +910,12 @@ myths:
   - id: pan
     title:
       en: The birth of Pan
+      pl: Narodziny boga Pana
     claims:
       - id: pan-1
         text:
           en: The *Homeric Hymns* tell that Hermes, though a god, tends the sheep of a mortal man in Arcadia, a land of many springs.
+          pl: "*Hymny homeryckie* opowiadają, że Hermes, choć jest bogiem, pasie owce śmiertelnego człowieka w Arkadii, krainie wielu źródeł."
         cites:
           - source: homeric-hymns
             passage: "19.28–33"
@@ -894,6 +932,7 @@ myths:
       - id: pan-2
         text:
           en: He does so out of desire for a bride whom the hymn names only as the daughter of Dryops.
+          pl: "Robi to, ponieważ pragnie pojąć za żonę kobietę, którą hymn nazywa jedynie córką Dryopsa."
         cites:
           - source: homeric-hymns
             passage: "19.32–36"
@@ -908,6 +947,7 @@ myths:
       - id: pan-3
         text:
           en: She bears him a son with goat's feet, two horns and a full beard, and the nurse runs away in fear.
+          pl: "Rodzi mu ona syna z kozimi nogami, dwoma rogami i gęstą brodą, a piastunka ucieka ze strachu."
         cites:
           - source: homeric-hymns
             passage: "19.34–39"
@@ -923,6 +963,7 @@ myths:
       - id: pan-4
         text:
           en: Hermes is glad of the child, wraps him in the skins of hares and shows him to the gods.
+          pl: "Hermes cieszy się z dziecka, owija je w zajęcze skóry i pokazuje bogom."
         cites:
           - source: homeric-hymns
             passage: "19.40–45"
@@ -938,6 +979,7 @@ myths:
       - id: pan-5
         text:
           en: They call the boy Pan, because he delights the hearts of them all.
+          pl: "Nadają chłopcu imię Pan, ponieważ raduje on serca ich wszystkich."
         cites:
           - source: homeric-hymns
             passage: "19.45–47"
@@ -957,10 +999,12 @@ myths:
   - id: sent
     title:
       en: Sent by Zeus
+      pl: Wysłany przez Zeusa
     claims:
       - id: sent-1
         text:
           en: "In Apollodorus, Zeus orders Hermes to steal Io, a woman turned into a cow, from [[glossary:argus|Argus]], whom [[hera|Hera]] has set to guard her."
+          pl: "U Apollodorosa Zeus każe Hermesowi wykraść Io, kobietę zamienioną w krowę, [[glossary:argus|Argusowi]], którego [[hera|Hera]] postawiła przy niej na straży."
         cites:
           - source: apollodorus
             work: library
@@ -978,6 +1022,7 @@ myths:
       - id: sent-2
         text:
           en: Hermes kills Argus with a stone and is therefore called Argiphontes, which the translator Frazer explains as "slayer of Argus".
+          pl: "Hermes zabija Argusa kamieniem i dlatego nazywany jest Argejfontesem, co tłumacz Frazer objaśnia jako „zabójca Argusa”."
         cites:
           - source: apollodorus
             work: library
@@ -1001,6 +1046,7 @@ myths:
       - id: sent-3
         text:
           en: "In the *Iliad*, king Priam of [[glossary:troy|Troy]] goes to his enemies, the Achaeans, to ransom his son Hector from Achilles, who killed him."
+          pl: "W *Iliadzie* Priam, król [[glossary:troy|Troi]], udaje się do swoich nieprzyjaciół, Achajów, by wykupić syna, Hektora, od Achillesa, który go zabił."
         cites:
           - source: iliad
             passage: "24.485–502"
@@ -1030,6 +1076,7 @@ myths:
       - id: sent-4
         text:
           en: Zeus pities the old man on his way and sends Hermes to guide him so that no Achaean sees him.
+          pl: "Zeus lituje się nad starcem, który jest już w drodze, i posyła Hermesa, by prowadził go tak, żeby nie zobaczył go żaden Achaj."
         cites:
           - source: iliad
             passage: "24.331–338"
@@ -1045,6 +1092,7 @@ myths:
       - id: sent-5
         text:
           en: Hermes comes in the likeness of a young prince, takes Priam's hand and promises to defend him.
+          pl: "Hermes przychodzi pod postacią młodego księcia, bierze Priama za rękę i obiecuje, że będzie go bronił."
         cites:
           - source: iliad
             passage: "24.345–371"
@@ -1066,6 +1114,7 @@ myths:
       - id: sent-6
         text:
           en: He puts the guards of the ships to sleep and opens the gates.
+          pl: "Usypia strażników okrętów i otwiera bramy."
         cites:
           - source: iliad
             passage: "24.443–447"
@@ -1086,6 +1135,7 @@ myths:
       - id: sent-7
         text:
           en: At the hut of Achilles he tells Priam who he is and goes back to Olympus.
+          pl: "Przy chacie Achillesa wyjawia Priamowi, kim jest, i wraca na Olimp."
         cites:
           - source: iliad
             passage: "24.448–469"
@@ -1104,6 +1154,11 @@ myths:
             pages: [345]
             quotes:
               - text: "Jam Merkury: przyszedłem z rozkazu Jowisza, Abym ci w twoiey drodze był za towarzysza"
+                shown:
+                  pl:
+                    text: |-
+                      Jam [Hermes]: przyszedłem z rozkazu [Zeusa],
+                      Abym ci w twojej drodze był za towarzysza
         check:
           verdict: supported
           date: 2026-12-24
@@ -1111,6 +1166,7 @@ myths:
       - id: sent-8
         text:
           en: Later that night he wakes Priam and drives him unseen out of the camp, with Hector's body.
+          pl: "Później tej samej nocy budzi Priama i niepostrzeżenie wywozi go z obozu wraz z ciałem Hektora."
         cites:
           - source: iliad
             passage: "24.677–697"
@@ -1132,10 +1188,12 @@ myths:
   - id: odyssey
     title:
       en: Helping Odysseus
+      pl: Pomoc Odyseuszowi
     claims:
       - id: odyssey-1
         text:
           en: "In the *Odyssey*, [[glossary:odysseus|Odysseus]] tells how Hermes met him on the way to the house of the sorceress Circe."
+          pl: "W *Odysei* [[glossary:odysseus|Odyseusz]] opowiada, jak szedł do domu czarodziejki Kirke i po drodze spotkał go Hermes."
         cites:
           - source: odyssey
             passage: "10.274–279"
@@ -1156,6 +1214,7 @@ myths:
       - id: odyssey-2
         text:
           en: Against her drugs Hermes gave him moly, a herb with a black root and a flower like milk.
+          pl: "Przeciw jej miksturom Hermes dał mu moly, ziele o czarnym korzeniu i kwiecie jak mleko."
         cites:
           - source: odyssey
             passage: "10.287–307"
@@ -1179,6 +1238,7 @@ myths:
       - id: odyssey-3
         text:
           en: Odysseus drank Circe's potion and was not bewitched.
+          pl: "Odyseusz wypił napój Kirke i nie uległ czarom."
         cites:
           - source: odyssey
             passage: "10.316–332"
@@ -1198,6 +1258,7 @@ myths:
       - id: odyssey-4
         text:
           en: Zeus sends Hermes over the sea to the nymph Calypso, who keeps Odysseus on her island against his will.
+          pl: "Zeus posyła Hermesa przez morze do nimfy Kalipso, która trzyma Odyseusza na swojej wyspie wbrew jego woli."
         cites:
           - source: odyssey
             passage: "5.11–17"
@@ -1220,6 +1281,7 @@ myths:
       - id: odyssey-5
         text:
           en: He tells her that Zeus bids her send Odysseus on his way, and Calypso gives in.
+          pl: "Hermes mówi jej, że Zeus każe wyprawić Odyseusza w drogę, a Kalipso ustępuje."
         cites:
           - source: odyssey
             passage: "5.105–115"
@@ -1244,6 +1306,7 @@ myths:
       - id: odyssey-6
         text:
           en: When Odysseus has killed the men who wooed his wife, Hermes leads their spirits down to the meadow where the dead dwell.
+          pl: "Gdy Odyseusz zabił już mężczyzn, którzy zalecali się do jego żony, Hermes prowadzi ich duchy w dół, na łąkę, gdzie mieszkają zmarli."
         cites:
           - source: odyssey
             passage: "24.1–14"
@@ -1270,6 +1333,12 @@ myths:
             pages: [568]
             quotes:
               - text: "Miał on lśniącą złotem W reku laskę: niech dotknie nią śmiertelnych ludzi Kogo chce snem umorzy, albo ze snu zbudzi."
+                shown:
+                  pl:
+                    text: |-
+                      Miał on lśniącą złotem
+                      W ręku laskę: niech dotknie nią śmiertelnych ludzi
+                      Kogo chce snem umorzy, albo ze snu zbudzi.
         check:
           verdict: supported
           date: 2026-12-24
@@ -1280,10 +1349,12 @@ variants:
     of: day-3
     title:
       en: The lyre made after the theft
+      pl: Lira zrobiona po kradzieży
     claims:
       - id: v-lyre-1
         text:
           en: In Apollodorus, Hermes makes the lyre only after he has stolen Apollo's cattle, with strings from two cows that he has sacrificed.
+          pl: "U Apollodorosa Hermes robi lirę dopiero po kradzieży bydła Apollina, ze strunami z dwóch krów, które złożył w ofierze."
         cites:
           - source: apollodorus
             work: library
@@ -1307,10 +1378,12 @@ variants:
     of: gifts-7
     title:
       en: Hermes learns divination
+      pl: Hermes uczy się wróżenia
     claims:
       - id: v-divination-1
         text:
           en: In Apollodorus, Apollo offers Hermes his golden wand for a shepherd's pipe that Hermes has made.
+          pl: "U Apollodorosa Apollo proponuje Hermesowi swoją złotą różdżkę za pasterską piszczałkę, którą Hermes zrobił."
         cites:
           - source: apollodorus
             work: library
@@ -1329,6 +1402,7 @@ variants:
       - id: v-divination-2
         text:
           en: Hermes wants the art of divination as well, so he gives the pipe and learns to divine by pebbles.
+          pl: "Hermes chce posiąść także sztukę wróżenia, więc oddaje piszczałkę i uczy się wróżyć z kamyków."
         cites:
           - source: apollodorus
             work: library
@@ -1352,10 +1426,12 @@ variants:
     of: child-pan
     title:
       en: Other parents of Pan
+      pl: Inni rodzice boga Pana
     claims:
       - id: v-pan-1
         text:
           en: Apollodorus reports that, as some say, the goat-footed god Pan was born to Hermes by Penelope, the wife of Odysseus.
+          pl: "Apollodoros podaje, że według niektórych koźlonogiego boga Pana urodziła Hermesowi Penelopa, żona Odyseusza."
         cites:
           - source: homeric-hymns
             passage: "19.1–5"
@@ -1386,6 +1462,7 @@ variants:
       - id: v-pan-2
         text:
           en: In the *Library*, Apollodorus calls Pan the son of Zeus and Hybris.
+          pl: "W *Bibliotece* Apollodoros nazywa Pana synem Zeusa i Hybris."
         cites:
           - source: apollodorus
             work: library
@@ -1420,12 +1497,32 @@ flags:
     date: 2026-12-24
     status: resolved
     answer: "Left out for length. (standing rule of the owner, 2026-12-24)"
+  - note: "Polish names that the guide does not list: Kyllene, Pieria, Alfejos, Dryops, Polimela, Eudoros, Autolykos, Abderos, Myrtilos, Hybris, Kirke, Argejfontes (Argiphontes) and moly. Which forms? Recommended: these; Polimela also stands in Dmochowski’s *Iliada*, and Kirke is on the page of Hades. „Pan” is also the Polish word for “lord” and “sir”, so „Narodziny Pana” could be misread. Recommended: „boga Pana” in the two titles."
+    by: translator
+    lang: pl
+    date: 2026-12-24
+    status: resolved
+    answer: "These forms are taken, with „boga Pana” in the titles; later Greek pages follow them. (standing rule of the owner, 2026-12-24)"
+  - note: "The wand of Hermes in Polish: „różdżka” or „laska”? Siemieński’s *Odyseja* has „laska”, and the entry must tell the wand from the herald's staff. Recommended: „złota różdżka” for “golden wand”, „laska” for “staff”: the herald's staff, the magic staff of Smith's *Dictionary* and the staff with three branches."
+    by: translator
+    lang: pl
+    date: 2026-12-24
+    status: resolved
+    answer: "„Różdżka” for the wand, „laska” for the staff. (standing rule of the owner, 2026-12-24)"
 checked:
   en:
     date: 2026-12-24
     fingerprint: sha256:a4de91ba435fc06b860cde913da1a8a968548ed1a716d5c2e03bc6890d55881d
+  pl:
+    date: 2026-12-24
+    fingerprint: sha256:87c4ff31906dcf147d4f07922b8fc03aadf2a7687590c22094c58ba1b0a93df4
+    of: sha256:ae8b970f590d87ad1dcdfc41fc57412e44da9b966eed121fc5f9aee1de1c1cc5
 approvals:
   en:
     by: checks
     date: 2026-12-24
     fingerprint: sha256:a4de91ba435fc06b860cde913da1a8a968548ed1a716d5c2e03bc6890d55881d
+  pl:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:87c4ff31906dcf147d4f07922b8fc03aadf2a7687590c22094c58ba1b0a93df4

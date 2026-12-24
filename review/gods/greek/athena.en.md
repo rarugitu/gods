@@ -5,7 +5,7 @@
 This sheet is the record of the check of the **English** text: every statement with the passages it rests on, a link to each scan page, and the checker's verdict. It records no approval: [how a text is approved](#approval).
 
 - **File:** `greek/athena`, [`content/gods/greek/athena.yaml`](../../../content/gods/greek/athena.yaml) · god page · Greek
-- **State:** English: approved by the checks on 2026-12-24 · Polish: not written yet
+- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
 - **Check of this very text:** ✅ a checker read this very text on 2026-12-24
 - **Statements:** 67 (53 sentences, 4 domains, 5 symbols, 5 relatives)
 - **Checker's verdicts:** 67 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
@@ -347,7 +347,7 @@ Belongs to the variant [`v-father`](#var-v-father), not to the main version.
 
   ✅ Found word for word on scan page 493.
 
-  **Shown on the English page in these words**; where they differ from the stored text they are bold:
+  **Shown on the English page in these words**; where they differ from the stored text they are bold (also shown on the Polish page: see that sheet):
 
   > Dread is she, and with Ares she loves deeds of war, the sack of cities and the shouting and the battle. <strong>It</strong> <strong>is</strong> she who saves the people as they go out to war and come back.
 
@@ -1243,6 +1243,8 @@ Belongs to the variant [`v-father`](#var-v-father), not to the main version.
 
   ✅ Found word for word on scan page 347.
 
+  Not shown on the English page; shown on the Polish page (see that sheet).
+
 ✅ **Checker: supported** (2026-12-24).
 
 **Flag, answered** (checker, 2026-12-24): The shown quote opens with a small letter in the middle of a sentence. The guide (section 9) starts a quote where the capital fits, or brackets the letter. Recommended: show “\[T\]hou art far the best of all men in counsel and in speech, and I among all the gods am famed for wisdom and craft”. **Answer:** The letter stands in brackets (standing rule of the owner, 2026-12-24).
@@ -1497,7 +1499,7 @@ Every part of the page template is filled, or marked as not known from the sourc
 The image has a record and an approval of its own.
 
 - **Record:** `image:athena-lekythos-cleveland`, [`content/images/athena-lekythos-cleveland.yaml`](../../../content/images/athena-lekythos-cleveland.yaml)
-- **State:** English: approved by the checks on 2026-12-24 · Polish: written, not approved
+- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
 
 <img src="../../../content/images/athena-lekythos-cleveland.jpg" alt="Painted oil vessel: a helmeted woman strides left with raised spear and a round shield with a snake, a cock on either side. Athena between Cocks and Hieropoioi." width="360">
 
@@ -1523,7 +1525,7 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 ### <a id="g-perseus"></a>Perseus (`glossary:perseus`)
 
 - **File:** [`content/glossary/perseus.yaml`](../../../content/glossary/perseus.yaml) · Person · Greek
-- **State:** English: approved by the checks on 2026-12-24 · Polish: not written yet
+- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
 - **Term:** Perseus
 
 #### <a id="g-perseus--g1"></a>`g1`

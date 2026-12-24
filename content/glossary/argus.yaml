@@ -2,12 +2,14 @@ id: argus
 kind: being
 term:
   en: Argus
+  pl: Argus
 pantheons:
   - greek
 claims:
   - id: g1
     text:
       en: In Apollodorus, Argus, called the All-seeing, has eyes in the whole of his body.
+      pl: "U Apollodorosa Argus, zwany Wszystkowidzącym, ma oczy na całym ciele."
     cites:
       - source: apollodorus
         work: library
@@ -23,6 +25,7 @@ claims:
   - id: g2
     text:
       en: "[[greek/hera|Hera]] sets him to guard Io, a woman whom [[greek/zeus|Zeus]] has turned into a white cow."
+      pl: "[[greek/hera|Hera]] każe mu pilnować Io, kobiety, którą [[greek/zeus|Zeus]] zamienił w białą krowę."
     cites:
       - source: apollodorus
         work: library
@@ -39,6 +42,7 @@ claims:
   - id: g3
     text:
       en: "[[greek/hermes|Hermes]], whom Zeus has ordered to steal the cow, kills Argus with a stone."
+      pl: "[[greek/hermes|Hermes]], któremu Zeus kazał wykraść krowę, zabija Argusa kamieniem."
     cites:
       - source: apollodorus
         work: library
@@ -55,9 +59,18 @@ checked:
   en:
     date: 2026-12-24
     fingerprint: sha256:62c0ad1691704bcc0cf48d81c659ed60382397f568cb2046fbe219314ef9ed3f
+  pl:
+    date: 2026-12-24
+    fingerprint: sha256:98d2d1fef7d331c9378b7a61555ef2cdb853a0d91fbbbfe52c9a8aa716b56e18
+    of: sha256:6ea0fe98961dab31d576655dffe36755d10fec9552727bb32c6a042bdc5f6bdc
 approvals:
   en:
     by: checks
     date: 2026-12-24
     fingerprint: sha256:62c0ad1691704bcc0cf48d81c659ed60382397f568cb2046fbe219314ef9ed3f
+    with: greek/hermes
+  pl:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:98d2d1fef7d331c9378b7a61555ef2cdb853a0d91fbbbfe52c9a8aa716b56e18
     with: greek/hermes

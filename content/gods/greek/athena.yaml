@@ -1,9 +1,10 @@
-# Athena. English draft, 2026-12-24.
+# Athena. Approved by the checks in both languages, 2026-12-24.
 id: athena
 pantheon: greek
 type: god
 name:
   en: Athena
+  pl: Atena
 original:
   text: Ἀθηνᾶ
   lang: grc
@@ -101,7 +102,7 @@ domains:
       fingerprint: sha256:69fce5b21de290c1
 symbols:
   - id: aegis
-    name: { en: aegis }
+    name: { en: aegis, pl: egida }
     ref: glossary:aegis
     cites:
       - source: iliad
@@ -117,7 +118,7 @@ symbols:
       date: 2026-12-24
       fingerprint: sha256:3ba23c363fb6d832
   - id: spear
-    name: { en: spear }
+    name: { en: spear, pl: włócznia }
     cites:
       - source: iliad
         passage: "5.733–747"
@@ -131,7 +132,7 @@ symbols:
       date: 2026-12-24
       fingerprint: sha256:cf37d8cb9fd46853
   - id: helmet
-    name: { en: helmet }
+    name: { en: helmet, pl: hełm }
     cites:
       - source: iliad
         passage: "5.733–744"
@@ -151,7 +152,7 @@ symbols:
       date: 2026-12-24
       fingerprint: sha256:4a4df27ae90b25fd
   - id: olive-tree
-    name: { en: olive tree }
+    name: { en: olive tree, pl: drzewo oliwne }
     cites:
       - source: apollodorus
         work: library
@@ -172,7 +173,7 @@ symbols:
       date: 2026-12-24
       fingerprint: sha256:ea489af84fed2f60
   - id: owl
-    name: { en: owl }
+    name: { en: owl, pl: sowa }
     cites:
       - source: smith
         passage: Athena
@@ -188,7 +189,7 @@ symbols:
 relatives:
   - id: parent-zeus
     kind: parent
-    name: { en: Zeus }
+    name: { en: Zeus, pl: Zeus }
     ref: zeus
     cites:
       - source: hesiod
@@ -204,7 +205,7 @@ relatives:
       fingerprint: sha256:00652cbb60622c4b
   - id: parent-metis
     kind: parent
-    name: { en: Metis }
+    name: { en: Metis, pl: Metyda }
     cites:
       - source: hesiod
         work: theogony
@@ -227,7 +228,7 @@ relatives:
       fingerprint: sha256:8d0d1a642bafa9f5
   - id: parent-pallas
     kind: parent
-    name: { en: Pallas }
+    name: { en: Pallas, pl: Pallas }
     variant: v-father
     cites:
       - source: smith
@@ -242,7 +243,7 @@ relatives:
       fingerprint: sha256:07e55f64ccf7a18c
   - id: parent-poseidon
     kind: parent
-    name: { en: Poseidon }
+    name: { en: Poseidon, pl: Posejdon }
     ref: poseidon
     variant: v-father
     cites:
@@ -258,7 +259,7 @@ relatives:
       fingerprint: sha256:180ae93eee87329e
   - id: counterpart-minerva
     kind: counterpart
-    name: { en: Minerva }
+    name: { en: Minerva, pl: Minerwa }
     ref: roman/minerva
     cites:
       - source: smith
@@ -277,6 +278,7 @@ summary:
   - id: s1
     text:
       en: Athena is a goddess who delights in wars and battles and in famous crafts.
+      pl: "Atena jest boginią, która znajduje upodobanie w wojnach i bitwach oraz w słynnych rzemiosłach."
     cites:
       - source: homeric-hymns
         passage: "5.7–11"
@@ -291,6 +293,7 @@ summary:
   - id: s2
     text:
       en: The *Homeric Hymns* call her the guardian of the city and a saviour of cities.
+      pl: "*Hymny homeryckie* nazywają ją strażniczką miasta i wybawicielką miast."
     cites:
       - source: homeric-hymns
         passage: "11.1–4"
@@ -302,6 +305,9 @@ summary:
             shown:
               en:
                 text: Dread is she, and with Ares she loves deeds of war, the sack of cities and the shouting and the battle. It is she who saves the people as they go out to war and come back.
+              pl:
+                text: "Budzi grozę i wraz z Aresem kocha dzieła wojny, łupienie miast, wrzawę i bitwę. To ona ocala ludzi, gdy wyruszają na wojnę i gdy z niej wracają."
+                ours: true
       - source: homeric-hymns
         passage: "28.1–3"
         volume: hesiod-hymns
@@ -318,6 +324,7 @@ summary:
   - id: s3
     text:
       en: "She is a daughter of [[zeus|Zeus]] and Metis, but it is Zeus who gives birth to her, by way of his head."
+      pl: "Jest córką [[zeus|Zeusa]] i Metydy, ale to Zeus wydaje ją na świat ze swojej głowy."
     cites:
       - source: hesiod
         work: theogony
@@ -350,6 +357,7 @@ summary:
   - id: s4
     text:
       en: In Apollodorus, she wins the country of Attica and names the city of Athens after herself.
+      pl: "U Apollodorosa zdobywa dla siebie Attykę, a miasto Ateny nazywa swoim imieniem."
     cites:
       - source: apollodorus
         work: library
@@ -372,6 +380,7 @@ summary:
       en:
         In the *Iliad* she urges the Achaeans on in the war against [[glossary:troy|Troy]], and in
         the *Odyssey* she helps [[glossary:odysseus|Odysseus]] to return home.
+      pl: "W *Iliadzie* zagrzewa Achajów do walki w wojnie z [[glossary:troy|Troją]], a w *Odysei* pomaga [[glossary:odysseus|Odyseuszowi]] wrócić do domu."
     cites:
       - source: iliad
         passage: "2.446–452"
@@ -403,10 +412,12 @@ myths:
   - id: birth
     title:
       en: Born from the head of Zeus
+      pl: Zrodzona z głowy Zeusa
     claims:
       - id: birth-1
         text:
           en: Hesiod's *Theogony* holds two accounts of her birth.
+          pl: "*Teogonia* Hezjoda zawiera dwie opowieści o jej narodzinach."
         cites:
           - source: hesiod
             work: theogony
@@ -429,6 +440,7 @@ myths:
       - id: birth-2
         text:
           en: In the first, Zeus puts his wife Metis in his own belly when she is about to bear Athena.
+          pl: "W pierwszej Zeus umieszcza swoją żonę Metydę we własnym brzuchu, gdy ta ma już urodzić Atenę."
         cites:
           - source: hesiod
             work: theogony
@@ -445,6 +457,7 @@ myths:
       - id: birth-3
         text:
           en: Earth and Heaven advise him to do so, so that no other shall be king of the gods in his place.
+          pl: "Radzą mu to Ziemia i Niebo, aby nikt inny nie został królem bogów w jego miejsce."
         cites:
           - source: hesiod
             work: theogony
@@ -463,6 +476,7 @@ myths:
       - id: birth-4
         text:
           en: Later Zeus himself gives birth to Athena from his own head.
+          pl: "Później Zeus sam rodzi Atenę z własnej głowy."
         cites:
           - source: hesiod
             work: theogony
@@ -494,6 +508,7 @@ myths:
           en:
             In the second account, Zeus swallows Metis for fear that she might bear something
             stronger than his thunderbolt.
+          pl: "W drugiej opowieści Zeus połyka Metydę z obawy, że mogłaby urodzić coś silniejszego od jego pioruna."
         cites:
           - source: hesiod
             work: theogony
@@ -510,6 +525,7 @@ myths:
       - id: birth-6
         text:
           en: Metis conceives Athena straight after she is swallowed, and Metis stays hidden inside Zeus.
+          pl: "Metyda, gdy tylko zostaje połknięta, poczyna Atenę i pozostaje ukryta we wnętrzu Zeusa."
         cites:
           - source: hesiod
             work: theogony
@@ -534,6 +550,7 @@ myths:
           en:
             Zeus gives birth to Athena by way of his head on the banks of the river Trito, and she
             is arrayed in arms of war.
+          pl: "Zeus rodzi Atenę przez głowę na brzegu rzeki Tryton, a ona ma na sobie wojenną zbroję."
         cites:
           - source: hesiod
             work: theogony
@@ -554,12 +571,14 @@ myths:
   - id: attica
     title:
       en: The olive tree of Attica
+      pl: Drzewo oliwne Attyki
     claims:
       - id: attica-1
         text:
           en:
             When the gods resolve to take possession of cities for their worship, Apollodorus says,
             Athena comes to Attica after [[poseidon|Poseidon]].
+          pl: "Jak mówi Apollodoros, gdy bogowie postanawiają objąć w posiadanie miasta, by odbierać w nich cześć, Atena przybywa do Attyki po [[poseidon|Posejdonie]]."
         cites:
           - source: apollodorus
             work: library
@@ -580,6 +599,7 @@ myths:
       - id: attica-2
         text:
           en: She calls on Cecrops, the first king of Attica, to witness that she takes possession of it.
+          pl: "Wzywa Kekropsa, pierwszego króla Attyki, na świadka, że obejmuje ten kraj w posiadanie."
         cites:
           - source: apollodorus
             work: library
@@ -600,6 +620,7 @@ myths:
       - id: attica-3
         text:
           en: Then she plants an olive tree.
+          pl: "Potem sadzi drzewo oliwne."
         cites:
           - source: apollodorus
             work: library
@@ -615,6 +636,7 @@ myths:
       - id: attica-4
         text:
           en: Poseidon claims the country too, and Zeus appoints the twelve gods as judges.
+          pl: "Posejdon także rości sobie prawo do tego kraju, a Zeus wyznacza na sędziów dwunastu bogów."
         cites:
           - source: apollodorus
             work: library
@@ -639,6 +661,7 @@ myths:
           en:
             They give Attica to Athena, because Cecrops testifies that she was the first to plant
             the olive.
+          pl: "Przyznają oni Attykę Atenie, ponieważ Kekrops zaświadcza, że to ona pierwsza zasadziła oliwkę."
         cites:
           - source: apollodorus
             work: library
@@ -657,6 +680,7 @@ myths:
       - id: attica-6
         text:
           en: She therefore calls the city Athens after herself.
+          pl: "Dlatego od swojego imienia nazywa miasto Atenami."
         cites:
           - source: apollodorus
             work: library
@@ -672,10 +696,12 @@ myths:
   - id: erichthonius
     title:
       en: Athena and Erichthonius
+      pl: Atena i Erichtonios
     claims:
       - id: erichthonius-1
         text:
           en: In the *Iliad*, the earth bears Erechtheus, and Athena fosters him and settles him in her own sanctuary in Athens.
+          pl: "W *Iliadzie* ziemia rodzi Erechteusza, a Atena wychowuje go i osadza w swojej własnej świątyni w Atenach."
         cites:
           - source: iliad
             passage: "2.546–549"
@@ -692,6 +718,7 @@ myths:
           en:
             Apollodorus tells of Erichthonius, a king of Athens, whom some call a son of Athena
             and [[hephaestus|Hephaestus]].
+          pl: "Apollodoros opowiada o Erichtoniosie, królu Aten, którego niektórzy nazywają synem Ateny i [[hephaestus|Hefajstosa]]."
         cites:
           - source: apollodorus
             work: library
@@ -710,6 +737,7 @@ myths:
       - id: erichthonius-3
         text:
           en: In their story, Athena, who wants to fashion arms, comes to Hephaestus, the smith.
+          pl: "W ich opowieści Atena, która chce sporządzić broń, przychodzi do kowala Hefajstosa."
         cites:
           - source: iliad
             passage: "15.307–310"
@@ -731,6 +759,7 @@ myths:
       - id: erichthonius-4
         text:
           en: He falls in love with her, pursues her and tries to embrace her against her will.
+          pl: "On zakochuje się w niej, goni ją i próbuje ją objąć wbrew jej woli."
         cites:
           - source: apollodorus
             work: library
@@ -751,6 +780,7 @@ myths:
       - id: erichthonius-5
         text:
           en: Athena, a virgin, does not submit to him.
+          pl: "Atena, która jest dziewicą, nie ulega mu."
         cites:
           - source: apollodorus
             work: library
@@ -769,6 +799,7 @@ myths:
       - id: erichthonius-6
         text:
           en: His seed falls on the ground as she flees, and Erichthonius is born from it.
+          pl: "Gdy bogini ucieka, jego nasienie pada na ziemię i rodzi się z niego Erichtonios."
         cites:
           - source: apollodorus
             work: library
@@ -787,6 +818,7 @@ myths:
       - id: erichthonius-7
         text:
           en: Athena brings the child up without the knowledge of the other gods.
+          pl: "Atena wychowuje dziecko bez wiedzy innych bogów."
         cites:
           - source: apollodorus
             work: library
@@ -804,6 +836,7 @@ myths:
           en:
             As king, Erichthonius sets up the wooden image of Athena on the acropolis and founds
             the festival of the Panathenaea.
+          pl: "Jako król Erichtonios ustawia na akropolu drewniany posąg Ateny i ustanawia święto Panatenajów."
         cites:
           - source: apollodorus
             work: library
@@ -820,12 +853,14 @@ myths:
   - id: medusa
     title:
       en: The head of Medusa
+      pl: Głowa Meduzy
     claims:
       - id: medusa-1
         text:
           en:
             In Apollodorus, Athena and [[hermes|Hermes]] guide [[glossary:perseus|Perseus]], who is
             sent to fetch the head of the Gorgon [[glossary:medusa|Medusa]].
+          pl: "U Apollodorosa Atena i [[hermes|Hermes]] prowadzą [[glossary:perseus|Perseusza]], wysłanego po głowę Gorgony [[glossary:medusa|Meduzy]]."
         cites:
           - source: apollodorus
             work: library
@@ -844,6 +879,7 @@ myths:
       - id: medusa-2
         text:
           en: The Gorgons turn to stone those who look at them.
+          pl: "Gorgony zamieniają w kamień tych, którzy na nie spojrzą."
         cites:
           - source: apollodorus
             work: library
@@ -862,6 +898,7 @@ myths:
           en:
             Athena guides his hand, while he turns his eyes away and looks at Medusa's image in a
             bronze shield.
+          pl: "Atena kieruje ręką Perseusza, a on odwraca wzrok i patrzy na odbicie Meduzy w spiżowej tarczy."
         cites:
           - source: apollodorus
             work: library
@@ -882,6 +919,7 @@ myths:
       - id: medusa-4
         text:
           en: He beheads her while she sleeps.
+          pl: "Odcina jej głowę, gdy ona śpi."
         cites:
           - source: apollodorus
             work: library
@@ -899,6 +937,7 @@ myths:
       - id: medusa-5
         text:
           en: Later Perseus gives the head to Athena, and she sets it in the middle of her shield.
+          pl: "Później Perseusz oddaje głowę Atenie, a ona umieszcza ją pośrodku swojej tarczy."
         cites:
           - source: apollodorus
             work: library
@@ -918,6 +957,7 @@ myths:
           en:
             Some, Apollodorus adds, say that Medusa is beheaded for Athena's sake, and that she
             wanted to match the goddess even in beauty.
+          pl: "Niektórzy, dodaje Apollodoros, mówią, że Meduza zostaje ścięta ze względu na Atenę i że chciała dorównać bogini nawet pięknością."
         cites:
           - source: apollodorus
             work: library
@@ -935,6 +975,7 @@ myths:
           en:
             In the *Iliad*, a Gorgon's head is on the [[glossary:aegis|aegis]] that Athena throws
             about her shoulders for battle.
+          pl: "W *Iliadzie* głowa Gorgony znajduje się na [[glossary:aegis|egidzie]], którą Atena zarzuca na ramiona do bitwy."
         cites:
           - source: iliad
             passage: "5.733–742"
@@ -953,12 +994,14 @@ myths:
   - id: ares
     title:
       en: Against Ares at Troy
+      pl: Przeciw Aresowi pod Troją
     claims:
       - id: ares-1
         text:
           en:
             In the *Iliad*, Athena gives might and courage to Diomedes, the son of Tydeus, who
             fights against the Trojans.
+          pl: "W *Iliadzie* Atena daje siłę i odwagę Diomedesowi, synowi Tydeusa, który walczy z Trojanami."
         cites:
           - source: iliad
             passage: "5.1–8"
@@ -980,6 +1023,7 @@ myths:
       - id: ares-2
         text:
           en: "The war god [[ares|Ares]], also a child of Zeus, is among the Trojans and is killing men of the other side."
+          pl: "Bóg wojny [[ares|Ares]], także dziecko Zeusa, jest wśród Trojan i zabija ludzi z przeciwnej strony."
         cites:
           - source: iliad
             passage: "5.702–712"
@@ -1021,6 +1065,7 @@ myths:
           en:
             Athena steps into Diomedes' chariot, takes the reins and puts on the cap of
             [[hades|Hades]], so that Ares cannot see her.
+          pl: "Atena wchodzi na rydwan Diomedesa, chwyta lejce i wkłada czapkę [[hades|Hadesa]], żeby Ares nie mógł jej zobaczyć."
         cites:
           - source: iliad
             passage: "5.835–845"
@@ -1040,6 +1085,7 @@ myths:
       - id: ares-4
         text:
           en: When Ares strikes at Diomedes with his spear, she catches it and thrusts it aside.
+          pl: "Gdy Ares godzi w Diomedesa włócznią, bogini chwyta ją i odpycha na bok."
         cites:
           - source: iliad
             passage: "5.846–854"
@@ -1056,6 +1102,7 @@ myths:
       - id: ares-5
         text:
           en: Then she drives the spear of Diomedes home, and it wounds Ares.
+          pl: "Potem kieruje włócznię Diomedesa prosto do celu, a ta rani Aresa."
         cites:
           - source: iliad
             passage: "5.855–861"
@@ -1072,6 +1119,7 @@ myths:
       - id: ares-6
         text:
           en: Ares bellows as loud as nine or ten thousand warriors in battle.
+          pl: "Ares ryczy tak głośno jak dziewięć albo dziesięć tysięcy wojowników w bitwie."
         cites:
           - source: iliad
             passage: "5.859–863"
@@ -1086,6 +1134,7 @@ myths:
       - id: ares-7
         text:
           en: "He goes to [[glossary:olympus|Olympus]] and complains to Zeus that he pays Athena no heed, but rather sets her on."
+          pl: "Udaje się na [[glossary:olympus|Olimp]] i skarży się Zeusowi, że ten nie zwraca na Atenę uwagi, a wręcz ją podburza."
         cites:
           - source: iliad
             passage: "5.856–882"
@@ -1107,6 +1156,7 @@ myths:
       - id: ares-8
         text:
           en: Zeus rebukes him, but has his wound healed.
+          pl: "Zeus go gani, ale każe uleczyć jego ranę."
         cites:
           - source: iliad
             passage: "5.888–904"
@@ -1128,12 +1178,14 @@ myths:
   - id: odysseus
     title:
       en: The guardian of Odysseus
+      pl: Opiekunka Odyseusza
     claims:
       - id: odysseus-1
         text:
           en:
             In the *Odyssey*, Athena pleads with Zeus for Odysseus, whom the nymph Calypso keeps back
             in her caves.
+          pl: "W *Odysei* Atena wstawia się u Zeusa za Odyseuszem, którego nimfa Kalipso zatrzymuje w swoich jaskiniach."
         cites:
           - source: odyssey
             passage: "1.11–15"
@@ -1159,6 +1211,7 @@ myths:
           en:
             In the likeness of Mentor, a comrade of Odysseus, she sails with his son Telemachus to
             seek news of him.
+          pl: "Pod postacią Mentora, towarzysza Odyseusza, wypływa z jego synem Telemachem, by szukać wieści o Odyseuszu."
         cites:
           - source: odyssey
             passage: "2.224–225"
@@ -1194,6 +1247,7 @@ myths:
           en:
             When Odysseus reaches Ithaca, his home, she tells him that among all the gods she is
             famed for wisdom and craft.
+          pl: "Gdy Odyseusz dociera na rodzinną Itakę, bogini mówi mu, że wśród wszystkich bogów słynie z mądrości i przebiegłości."
         cites:
           - source: odyssey
             passage: "13.287–300"
@@ -1222,6 +1276,12 @@ myths:
                   Ty dowcipem i wymową płynną
                   Najpierwszyś między ludźmi; jam u Bogów słynną
                   Z przebiegłości
+                shown:
+                  pl:
+                    text: |-
+                      Ty dowcipem i wymową płynną
+                      Najpierwszyś między ludźmi; jam u bogów słynną
+                      Z przebiegłości
         check:
           verdict: supported
           date: 2026-12-24
@@ -1237,6 +1297,7 @@ myths:
           en:
             She also says that she did not want to strive against Poseidon, her father's brother, who
             was angry with him.
+          pl: "Mówi też, że nie chciała występować przeciw Posejdonowi, bratu swojego ojca, rozgniewanemu na Odyseusza."
         cites:
           - source: odyssey
             passage: "13.329–343"
@@ -1254,6 +1315,7 @@ myths:
       - id: odysseus-5
         text:
           en: With a touch of her wand she makes him look like an old beggar, so that no one will know him.
+          pl: "Dotknięciem różdżki nadaje mu wygląd starego żebraka, aby nikt go nie poznał."
         cites:
           - source: odyssey
             passage: "13.397–403"
@@ -1284,6 +1346,7 @@ myths:
           en:
             When he fights the wooers of his wife Penelope in his hall, Athena holds up her aegis,
             and they flee in panic.
+          pl: "Gdy Odyseusz walczy w sali swojego domu z zalotnikami żony, Penelopy, Atena unosi egidę, a oni uciekają w popłochu."
         cites:
           - source: odyssey
             passage: "13.375–378"
@@ -1311,6 +1374,7 @@ myths:
       - id: odysseus-7
         text:
           en: Odysseus and his companions kill the wooers.
+          pl: "Odyseusz i jego towarzysze zabijają zalotników."
         cites:
           - source: odyssey
             passage: "22.291–309"
@@ -1336,6 +1400,7 @@ myths:
           en:
             When their kinsmen take up arms, she stops the fighting and makes a covenant between
             the two sides.
+          pl: "Gdy krewni zalotników chwytają za broń, bogini przerywa walkę i ustanawia przymierze między obiema stronami."
         cites:
           - source: odyssey
             passage: "24.463–485"
@@ -1372,6 +1437,7 @@ variants:
         text:
           en: In Apollodorus, Prometheus, who gives men fire, or, as others say,
             [[hephaestus|Hephaestus]] strikes the head of Zeus with an axe.
+          pl: "U Apollodorosa Prometeusz, który daje ludziom ogień, albo – jak mówią inni – [[hephaestus|Hefajstos]] uderza toporem w głowę Zeusa."
         cites:
           - source: apollodorus
             work: library
@@ -1394,6 +1460,7 @@ variants:
       - id: v-axe-2
         text:
           en: Athena then leaps up from the top of his head, fully armed, at the river Triton.
+          pl: "Wtedy z czubka jego głowy wyskakuje Atena, w pełnym uzbrojeniu, nad rzeką Tryton."
         cites:
           - source: apollodorus
             work: library
@@ -1414,6 +1481,7 @@ variants:
           en:
             Smith's *Dictionary* also reports traditions in which the father of Athena is the
             winged giant Pallas, or Poseidon.
+          pl: "*Słownik* Smitha podaje też tradycje, według których ojcem Ateny jest skrzydlaty olbrzym Pallas albo Posejdon."
         cites:
           - source: smith
             passage: Athena
@@ -1436,6 +1504,7 @@ variants:
           en:
             Some, Apollodorus says, call Erichthonius a son of Hephaestus and Atthis, a daughter of
             the earlier king Cranaus.
+          pl: "Niektórzy, mówi Apollodoros, nazywają Erichtoniosa synem Hefajstosa i Attydy, córki wcześniejszego króla Kranaosa."
         cites:
           - source: apollodorus
             work: library
@@ -1476,12 +1545,26 @@ flags:
     date: 2026-12-24
     status: resolved
     answer: "The variant v-metis is taken out; its flag is kept here (standing rule of the owner, 2026-12-24)."
+  - note: "Polish names that the guide does not list, on this page and in the entry on Perseus: Erichtonios, Erechteusz, Attyda (Atthis), Kranaos, Tydeus, Diomedes, Danae, Akrizjos, Polidektes, Serifos, and Tryton for the river, which the English calls Trito after Hesiod and Triton after Apollodorus. Which forms? Recommended: these. Attyda follows Metyda and Tetyda and is not to be taken for the god Attis; the river has one Polish name, always with the word „rzeka”, so that it is not taken for the son of Poseidon."
+    by: translator
+    lang: pl
+    date: 2026-12-24
+    status: resolved
+    answer: "These forms are taken; later Greek pages follow them (standing rule of the owner, 2026-12-24)."
 checked:
   en:
     date: 2026-12-24
     fingerprint: sha256:b15155f6390ec7f3bd18689523bab1ac6333af1e3d086e101c4ef31e670844fa
+  pl:
+    date: 2026-12-24
+    fingerprint: sha256:cecedbd47220e25f4241283e9376e34fc644c6dd3d257e8d43f042208c77d4a6
+    of: sha256:136c844d87582dc4f9170d4a3a7d440df3a34861075ce53562c25320c98596c5
 approvals:
   en:
     by: checks
     date: 2026-12-24
     fingerprint: sha256:b15155f6390ec7f3bd18689523bab1ac6333af1e3d086e101c4ef31e670844fa
+  pl:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:cecedbd47220e25f4241283e9376e34fc644c6dd3d257e8d43f042208c77d4a6

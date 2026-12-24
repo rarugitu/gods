@@ -2,12 +2,14 @@ id: golden-wand
 kind: object
 term:
   en: golden wand
+  pl: złota różdżka
 pantheons:
   - greek
 claims:
   - id: g1
     text:
       en: "In the *Odyssey*, [[greek/hermes|Hermes]] has a golden wand with which he puts people to sleep or wakes them, as he wishes."
+      pl: "W *Odysei* [[greek/hermes|Hermes]] ma złotą różdżkę, którą wedle woli usypia ludzi albo ich budzi."
     cites:
       - source: odyssey
         passage: "24.1–5"
@@ -22,6 +24,7 @@ claims:
   - id: g2
     text:
       en: Smith's *Dictionary* holds that this magic staff and a herald's staff were later united into one.
+      pl: "Według *Słownika* Smitha tę czarodziejską laskę i laskę herolda połączono później w jedną."
     cites:
       - source: smith
         passage: Hermes
@@ -38,6 +41,7 @@ claims:
   - id: g3
     text:
       en: It says that later artists changed the white ribbons around the herald's staff into two serpents.
+      pl: "*Słownik* podaje, że późniejsi artyści zamienili białe wstążki wokół laski herolda w dwa węże."
     cites:
       - source: smith
         passage: Hermes
@@ -53,9 +57,18 @@ checked:
   en:
     date: 2026-12-24
     fingerprint: sha256:2c5274e2d13afea1ea7bb06fe199f3bdb04c5af8531b07f4dd4da55bf82cab6d
+  pl:
+    date: 2026-12-24
+    fingerprint: sha256:6dcc7b77b27bb65c0ef79c84a4d50d337be1c892c8151a4580ccc1fa45cfa0c9
+    of: sha256:a95c0d4025952d3f7250e209f66924d420c4c3aac23fb0a3e62260b6055e31bd
 approvals:
   en:
     by: checks
     date: 2026-12-24
     fingerprint: sha256:2c5274e2d13afea1ea7bb06fe199f3bdb04c5af8531b07f4dd4da55bf82cab6d
+    with: greek/hermes
+  pl:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:6dcc7b77b27bb65c0ef79c84a4d50d337be1c892c8151a4580ccc1fa45cfa0c9
     with: greek/hermes

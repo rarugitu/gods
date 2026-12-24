@@ -5,7 +5,7 @@
 This sheet is the record of the check of the **English** text: every statement with the passages it rests on, a link to each scan page, and the checker's verdict. It records no approval: [how a text is approved](#approval).
 
 - **File:** `greek/hermes`, [`content/gods/greek/hermes.yaml`](../../../content/gods/greek/hermes.yaml) · god page · Greek
-- **State:** English: approved by the checks on 2026-12-24 · Polish: not written yet
+- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
 - **Check of this very text:** ✅ a checker read this very text on 2026-12-24
 - **Statements:** 73 (53 sentences, 5 domains, 4 symbols, 11 relatives)
 - **Checker's verdicts:** 73 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
@@ -416,7 +416,7 @@ Belongs to the variant [`v-pan`](#var-v-pan), not to the main version.
 
   ✅ Found word for word on scan page 421.
 
-  **Shown on the English page in these words**; where they differ from the stored text they are bold:
+  **Shown on the English page in these words**; where they differ from the stored text they are bold (also shown on the Polish page: see that sheet):
 
   > Born with the dawning, at mid-day he played on the lyre, and in the evening he stole the cattle of far-shooting Apollo on the fourth day of the month; for on that day queenly Maia bare him.
 
@@ -1208,6 +1208,8 @@ Belongs to the variant [`v-pan`](#var-v-pan), not to the main version.
 
   ✅ Found word for word on scan page 345.
 
+  Not shown on the English page; shown on the Polish page (see that sheet).
+
 ✅ **Checker: supported** (2026-12-24).
 
 #### <a id="st-sent-8"></a>`sent-8`
@@ -1398,6 +1400,8 @@ Belongs to the variant [`v-pan`](#var-v-pan), not to the main version.
 
   ✅ Found word for word on scan page 568.
 
+  Not shown on the English page; shown on the Polish page (see that sheet).
+
 ✅ **Checker: supported** (2026-12-24).
 
 <sub>[↑ contents](#contents)</sub>
@@ -1550,7 +1554,7 @@ Every part of the page template is filled, or marked as not known from the sourc
 The image has a record and an approval of its own.
 
 - **Record:** `image:hermes-ring-met`, [`content/images/hermes-ring-met.yaml`](../../../content/images/hermes-ring-met.yaml)
-- **State:** English: approved by the checks on 2026-12-24 · Polish: written, not approved
+- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
 
 <img src="../../../content/images/hermes-ring-met.jpg" alt="Gold finger ring engraved with an image of Hermes: a naked man with a cloak down his back bends over his raised foot; small wings at both ankles." width="360">
 
@@ -1576,7 +1580,7 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 ### <a id="g-argus"></a>Argus (`glossary:argus`)
 
 - **File:** [`content/glossary/argus.yaml`](../../../content/glossary/argus.yaml) · Being · Greek
-- **State:** English: approved by the checks on 2026-12-24 · Polish: not written yet
+- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
 - **Term:** Argus
 
 #### <a id="g-argus--g1"></a>`g1`
@@ -1622,7 +1626,7 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 ### <a id="g-golden-wand"></a>golden wand (`glossary:golden-wand`)
 
 - **File:** [`content/glossary/golden-wand.yaml`](../../../content/glossary/golden-wand.yaml) · Object · Greek
-- **State:** English: approved by the checks on 2026-12-24 · Polish: not written yet
+- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
 - **Term:** golden wand
 
 #### <a id="g-golden-wand--g1"></a>`g1`

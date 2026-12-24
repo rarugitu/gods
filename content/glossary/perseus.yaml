@@ -2,12 +2,14 @@ id: perseus
 kind: person
 term:
   en: Perseus
+  pl: Perseusz
 pantheons:
   - greek
 claims:
   - id: g1
     text:
       en: "Perseus is a son of [[greek/zeus|Zeus]] and Danae, the daughter of Acrisius."
+      pl: "Perseusz jest synem [[greek/zeus|Zeusa]] i Danae, córki Akrizjosa."
     cites:
       - source: iliad
         passage: "14.312–320"
@@ -39,6 +41,7 @@ claims:
   - id: g2
     text:
       en: In Apollodorus, king Polydectes of Seriphus orders him to bring the head of a Gorgon.
+      pl: "U Apollodorosa Polidektes, król Serifos, każe mu przynieść głowę Gorgony."
     cites:
       - source: apollodorus
         work: library
@@ -55,6 +58,7 @@ claims:
   - id: g3
     text:
       en: "He finds the Gorgons asleep, beheads [[glossary:medusa|Medusa]] and later gives the head to [[greek/athena|Athena]]."
+      pl: "Zastaje Gorgony śpiące, odcina [[glossary:medusa|Meduzie]] głowę, a później oddaje ją [[greek/athena|Atenie]]."
     cites:
       - source: apollodorus
         work: library
@@ -78,9 +82,18 @@ checked:
   en:
     date: 2026-12-24
     fingerprint: sha256:1c0143e7b46a82976f8967044d77cb491edf585e525a67ec25b4f607d0c5e307
+  pl:
+    date: 2026-12-24
+    fingerprint: sha256:0d97b036fe24a854dd17807581a351e6f43ba51d04a421172fd84316950c7ad5
+    of: sha256:d5bd383a34873656714b9457067da7a94ed8ad85f8c245d361b9dda4f417960e
 approvals:
   en:
     by: checks
     date: 2026-12-24
     fingerprint: sha256:1c0143e7b46a82976f8967044d77cb491edf585e525a67ec25b4f607d0c5e307
+    with: greek/athena
+  pl:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:0d97b036fe24a854dd17807581a351e6f43ba51d04a421172fd84316950c7ad5
     with: greek/athena
