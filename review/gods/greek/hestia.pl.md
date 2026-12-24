@@ -5,27 +5,28 @@
 This sheet is the record of the language check of the **Polish** text. That check covers **language and name forms only**: the claims and their passages are on the [English sheet](hestia.en.md). Each row sets the English text beside its translation. The sheet records no approval: [how a text is approved](#approval).
 
 - **File:** `greek/hestia`, [`content/gods/greek/hestia.yaml`](../../../content/gods/greek/hestia.yaml)
-- **English text, which must be approved first:** ⚠️ not approved
-- **State:** English: pre-checked, not approved · Polish: written, not approved
+- **English text, which must be approved first:** ✅ approved by the checks on 2026-12-24
+- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
 - **Language check of this very text:** ✅ a checker read this very text on 2026-12-24
 - **Sentences:** 26 · **texts without a Polish form:** 0
 - **Notes of the language check:** 0 open · 0 answered
 - **Quotes shown on the Polish page:** 2
-- **Fingerprint of the Polish text:** `sha256:aa61d10c6a0992bbb5ef9e0a222aed0d85fb9a615999811022cfa381d2170cb0`
+- **Fingerprint of the Polish text:** `sha256:daad8decb896f818bc2cd37a55870d9e067c2208a3ae16dcc85ed5aff7164b6e`
 
 ## <a id="contents"></a>Contents
 
-- [Needs attention](#attention) (1)
+- [Needs attention](#attention) (0)
 - [Names and titles](#sec-names)
 - [Sentences](#sec-sentences)
 - [Citations](#sec-citations)
 - [Quotes shown on the Polish page](#sec-quotes)
+- [Image](#sec-image)
 - [Approval](#approval)
 - [Legend](#legend)
 
 ## <a id="attention"></a>Needs attention
 
-- ⚠️ **The English text is not approved**. The Polish text is translated from the approved English text, so that one comes first.
+Nothing on this sheet is marked for attention.
 
 ## <a id="sec-names"></a>Names and titles
 
@@ -83,8 +84,8 @@ Labels the page takes from the data files. They are shared by all pages and are 
 
 |   | English | Polish |
 |---|---|---|
-| <a id="st-oath-1"></a>`oath-1` | In the <em>Homeric Hymns</em>, Aphrodite<sup>→ greek/aphrodite, no page yet</sup>, who stirs up passion in the gods, cannot bend the heart of Hestia. | W <em>Hymnach homeryckich</em> Afrodyta<sup>→ greek/aphrodite, no page yet</sup>, która budzi w bogach namiętność, nie potrafi nagiąć serca Hestii. |
-| <a id="st-oath-2"></a>`oath-2` | <ins>Poseidon</ins><sup>→ greek/poseidon</sup> and Apollo<sup>→ greek/apollo, no page yet</sup> both seek to marry Hestia. | O rękę Hestii starają się zarówno <ins>Posejdon</ins><sup>→ greek/poseidon</sup>, jak i Apollo<sup>→ greek/apollo, no page yet</sup>. |
+| <a id="st-oath-1"></a>`oath-1` | In the <em>Homeric Hymns</em>, <ins>Aphrodite</ins><sup>→ greek/aphrodite</sup>, who stirs up passion in the gods, cannot bend the heart of Hestia. | W <em>Hymnach homeryckich</em> <ins>Afrodyta</ins><sup>→ greek/aphrodite</sup>, która budzi w bogach namiętność, nie potrafi nagiąć serca Hestii. |
+| <a id="st-oath-2"></a>`oath-2` | <ins>Poseidon</ins><sup>→ greek/poseidon</sup> and <ins>Apollo</ins><sup>→ greek/apollo</sup> both seek to marry Hestia. | O rękę Hestii starają się zarówno <ins>Posejdon</ins><sup>→ greek/poseidon</sup>, jak i <ins>Apollo</ins><sup>→ greek/apollo</sup>. |
 | <a id="st-oath-3"></a>`oath-3` | She is wholly unwilling and stubbornly refuses. | Ona wcale tego nie chce i uparcie odmawia. |
 | <a id="st-oath-4"></a>`oath-4` | Touching the head of Zeus, she swears a great oath to be a maiden all her days, and she keeps it. | Dotykając głowy Zeusa, składa wielką przysięgę, że przez wszystkie swoje dni pozostanie dziewicą, i dotrzymuje jej. |
 | <a id="st-oath-5"></a>`oath-5` | Zeus gives her a high honour instead of marriage: a place in the midst of the house and the richest portion. | Zamiast małżeństwa Zeus daje jej wielki zaszczyt: miejsce pośrodku domu i najbogatszy udział. |
@@ -97,7 +98,7 @@ Labels the page takes from the data files. They are shared by all pages and are 
 | <a id="st-house-1"></a>`house-1` | Two of the <em>Homeric Hymns</em> are addressed to Hestia. | Dwa z <em>Hymnów homeryckich</em> są skierowane do Hestii. |
 | <a id="st-house-2"></a>`house-2` | One of them says that she tends the holy house of Apollo at Pytho, and that soft oil drips from her hair. | Jeden z nich mówi, że opiekuje się ona świętym domem Apollina w Pyto, a z jej włosów kapie delikatna oliwa. |
 | <a id="st-house-3"></a>`house-3` | The other says that mortals hold no banquet without pouring wine to her both first and last. | Drugi mówi, że żadna uczta śmiertelnych nie odbywa się bez ulania dla niej wina na początku i na końcu. |
-| <a id="st-house-4"></a>`house-4` | It asks her and Hermes<sup>→ greek/hermes, no page yet</sup> to live together in the house in friendship. | Prosi ją i Hermesa<sup>→ greek/hermes, no page yet</sup>, by mieszkali razem w domu w przyjaźni. |
+| <a id="st-house-4"></a>`house-4` | It asks her and <ins>Hermes</ins><sup>→ greek/hermes</sup> to live together in the house in friendship. | Prosi ją i <ins>Hermesa</ins><sup>→ greek/hermes</sup>, by mieszkali razem w domu w przyjaźni. |
 
 ### Variant: The eldest daughter
 
@@ -174,6 +175,22 @@ Shown on the Polish page:
 
 ✅ The stored passage: Found word for word on scan page 465.
 
+## <a id="sec-image"></a>Image
+
+- **Record:** `image:hestia-engraving-rijksmuseum`, [`content/images/hestia-engraving-rijksmuseum.yaml`](../../../content/images/hestia-engraving-rijksmuseum.yaml)
+- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
+
+<img src="../../../content/images/hestia-engraving-rijksmuseum.jpg" alt="Miedzioryt na karcie albumu: posąg stojącej kobiety w welonie i długiej plisowanej szacie, z jedną dłonią na biodrze, a drugą uniesioną. Posąg Hestii." width="360">
+
+|   | English | Polish |
+|---|---|---|
+| Title | Statue of Hestia | Posąg Hestii |
+| Creator | Claude Mellan | Claude Mellan |
+| Date | 1636–1647 | 1636–1647 |
+| Institution | Rijksmuseum, Amsterdam | Rijksmuseum, Amsterdam |
+| Credit | Rijksmuseum, Amsterdam, on loan from the Rijksacademie van Beeldende Kunsten, RP-P-2015-3-16 | Rijksmuseum, Amsterdam, on loan from the Rijksacademie van Beeldende Kunsten, RP-P-2015-3-16 |
+| Alt text | Engraving on an album page: a statue of a standing woman in a veil and a long pleated robe, one hand on her hip, the other raised. Statue of Hestia. | Miedzioryt na karcie albumu: posąg stojącej kobiety w welonie i długiej plisowanej szacie, z jedną dłonią na biodrze, a drugą uniesioną. Posąg Hestii. |
+
 ## <a id="approval"></a>Approval
 
 **The owner does not review each page.** By the owner's decision of 2026-12-24 a text or an image counts as approved once a separate checker has read it as it is, has found every statement supported and has stamped it, and all checks pass. An approval says who gave it: `by: checks` or `by: owner`. This sheet records nothing. It is the readable record of what was checked.
@@ -186,11 +203,8 @@ This review covers language and name forms only, so this fingerprint does not co
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `greek/hestia` | `pl` | `sha256:aa61d10c6a0992bbb5ef9e0a222aed0d85fb9a615999811022cfa381d2170cb0` | written, not approved | ✅ a checker read this very text on 2026-12-24 |
-
-What an approval by the checks still lacks:
-
-- `greek/hestia`: not approved in "en"; parts of the page template missing: image
+| `greek/hestia` | `pl` | `sha256:daad8decb896f818bc2cd37a55870d9e067c2208a3ae16dcc85ed5aff7164b6e` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
+| `image:hestia-engraving-rijksmuseum` | `pl` | `sha256:f7f66b88cfb26427ac0c57a814f793ee2513775154b7d4466bfdded6e1a5eb1a` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint greek/hestia pl` prints it from the content file.
 
