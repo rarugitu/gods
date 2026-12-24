@@ -5,27 +5,29 @@
 This sheet is for the owner's review of the **Polish** text. That review covers **language and name forms only**: the claims and their passages are reviewed on the [English sheet](zeus.en.md). Each row sets the English text beside its translation. The sheet records nothing: [only the owner approves](#approval).
 
 - **File:** `greek/zeus`, [`content/gods/greek/zeus.yaml`](../../../content/gods/greek/zeus.yaml)
-- **English text, which must be approved first:** ✅ approved on 2026-12-24
-- **State:** English: approved on 2026-12-24 · Polish: written, not approved
+- **English text, which must be approved first:** ⚠️ not approved
+- **State:** English: pre-checked, not approved · Polish: written, not approved
 - **Sentences:** 69 · **texts without a Polish form:** 0
 - **Notes of the language check:** 0 open · 3 answered
 - **Quotes shown on the Polish page:** 3
-- **Fingerprint of the Polish text:** `sha256:fd5bb4a93d1a58ede7fe14cd2de067e613c1e24f815c48bc34545042857aff54`
+- **Fingerprint of the Polish text:** `sha256:bc9394eb542f45099ec18d4efda97d6e413250e12255734e83c12b6a106c4908`
 
 ## <a id="contents"></a>Contents
 
-- [Needs your attention](#attention) (0)
+- [Needs your attention](#attention) (2)
 - [Names and titles](#sec-names)
 - [Sentences](#sec-sentences)
 - [Citations](#sec-citations)
 - [Quotes shown on the Polish page](#sec-quotes)
+- [Image](#sec-image)
 - [Glossary entries](#sec-glossary)
 - [Approval](#approval)
 - [Legend](#legend)
 
 ## <a id="attention"></a>Needs your attention
 
-Nothing on this sheet is marked for attention.
+- ⚠️ **The English text is not approved**. The Polish text is translated from the approved English text, so that one comes first.
+- ⚠️ **The English text is not approved** (`image:zeus-tetradrachm-cleveland`). The Polish text is translated from the approved English text, so that one comes first.
 
 ## <a id="sec-names"></a>Names and titles
 
@@ -363,6 +365,22 @@ Shown on the Polish page:
 
 ✅ The stored passage: Found word for word on scan page 69.
 
+## <a id="sec-image"></a>Image
+
+- **Record:** `image:zeus-tetradrachm-cleveland`, [`content/images/zeus-tetradrachm-cleveland.yaml`](../../../content/images/zeus-tetradrachm-cleveland.yaml)
+- **State:** English: written, not approved · Polish: written, not approved
+
+<img src="../../../content/images/zeus-tetradrachm-cleveland.jpg" alt="Srebrna moneta: brodaty mężczyzna z nagim torsem siedzi na krześle bez oparcia, trzyma orła i długą laskę; po prawej greckie litery. Tetradrachma: Zeus (rewers)." width="360">
+
+|   | English | Polish |
+|---|---|---|
+| Title | Tetradrachm: Zeus (reverse) | Tetradrachma: Zeus (rewers) |
+| Creator | Greek, minted at Amphipolis in Macedonia | sztuka grecka, mennica w Amfipolis w Macedonii |
+| Date | 336–323 BC | 336–323 p.n.e. |
+| Institution | Cleveland Museum of Art | Cleveland Museum of Art |
+| Credit | Cleveland Museum of Art, Gift of J. H. Wade, 1916.981.b | Cleveland Museum of Art, Gift of J. H. Wade, 1916.981.b |
+| Alt text | Silver coin: a bare-chested, bearded man on a backless seat holds an eagle and a long staff; Greek letters run down the right side. Tetradrachm: Zeus (reverse). | Srebrna moneta: brodaty mężczyzna z nagim torsem siedzi na krześle bez oparcia, trzyma orła i długą laskę; po prawej greckie litery. Tetradrachma: Zeus (rewers). |
+
 ## <a id="sec-glossary"></a>Glossary entries
 
 A glossary entry is reviewed with the page that first needs it. These entries are approved with this page; each has a file and a fingerprint of its own.
@@ -433,11 +451,12 @@ This review covers language and name forms only, so this fingerprint does not co
 
 | File | Language | Fingerprint an approval would record | Now |
 |---|---|---|---|
-| `greek/zeus` | `pl` | `sha256:fd5bb4a93d1a58ede7fe14cd2de067e613c1e24f815c48bc34545042857aff54` | written, not approved |
+| `greek/zeus` | `pl` | `sha256:bc9394eb542f45099ec18d4efda97d6e413250e12255734e83c12b6a106c4908` | written, not approved |
 | `glossary:aegis` | `pl` | `sha256:270c22e6d80bf2a214613953c710abf6c7051d1f2c09820176599667ab5296c2`<br>recorded with `with: greek/zeus` | written, not approved |
 | `glossary:olympus` | `pl` | `sha256:8261eff46c3a8005f3223fd55b9ba10f4214b1f827a983680a7e498234369b2e`<br>recorded with `with: greek/zeus` | written, not approved |
 | `glossary:tartarus` | `pl` | `sha256:8baa76683f77e9d4a22f6362f64a29ece42ce06e264a084b6357ab9b2bbab8d2`<br>recorded with `with: greek/zeus` | written, not approved |
 | `glossary:titans` | `pl` | `sha256:279037b56084c687b1a0ed37780a08a8409f819c450dc197f6ff0106b9ed0cf2`<br>recorded with `with: greek/zeus` | written, not approved |
+| `image:zeus-tetradrachm-cleveland` | `pl` | `sha256:a96522b1f6834c24ae35a5cd19bc49f9c1045c6af1160b6b4c58dea567e48f79` | written, not approved |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint greek/zeus pl` prints it from the content file.
 

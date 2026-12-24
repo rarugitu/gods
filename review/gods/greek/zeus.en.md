@@ -5,17 +5,17 @@
 This sheet is for the owner's review of the **English** text: every statement with the passages it rests on, a link to each scan page, and the checker's verdict. It records nothing: [only the owner approves](#approval).
 
 - **File:** `greek/zeus`, [`content/gods/greek/zeus.yaml`](../../../content/gods/greek/zeus.yaml) · god page · Greek
-- **State:** English: approved on 2026-12-24 · Polish: written, not approved
+- **State:** English: pre-checked, not approved · Polish: written, not approved
 - **Statements:** 97 (59 sentences, 5 domains, 4 symbols, 29 relatives)
 - **Checker's verdicts:** 97 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
 - **Flags:** 0 open · 10 answered
 - **Also:** 0 exempt sentences · 0 resting only on our own translation · 0 with a citation that quotes no passage
 - **Quoted passages:** 227; 227 found word for word on the cited scan page
-- **Fingerprint of the English text and its evidence:** `sha256:97f03c43da1d282cc94a94decf1f5e7fa360921667c1add1cdd65fcb1ec88b1d`
+- **Fingerprint of the English text and its evidence:** `sha256:9271497b055a9065a6ef1edb0cab65341c9ad2c239bccdeb5ab57bae67581d95`
 
 ## <a id="contents"></a>Contents
 
-- [Needs your attention](#attention) (8)
+- [Needs your attention](#attention) (7)
 - [Names](#sec-names)
 - [Domains](#sec-domains)
 - [Symbols](#sec-symbols)
@@ -24,14 +24,13 @@ This sheet is for the owner's review of the **English** text: every statement wi
 - [Main myths](#sec-myths)
 - [Variants](#sec-variants)
 - [Page template](#sec-template)
+- [Image](#sec-image)
 - [Glossary entries](#sec-glossary)
 - [Flags on the file as a whole](#sec-flags)
 - [Approval](#approval)
 - [Legend](#legend)
 
 ## <a id="attention"></a>Needs your attention
-
-- ⚠️ **Template parts missing**: Image. Each is filled or marked as not known from the sources ([page template](#sec-template)).
 
 7 statements to look at, the most serious first. Each links to its entry below.
 
@@ -169,7 +168,7 @@ This sheet is for the owner's review of the **English** text: every statement wi
 
 #### <a id="st-aegis"></a>`aegis`
 
-<strong>Symbol: aegis</strong>
+<strong>Symbol: aegis<sup>→ glossary:aegis</sup></strong>
 
 - Hesiod, *Theogony* 11–13, trans. Evelyn-White<br>source `hesiod` · rank 1 · group A · volume `hesiod-hymns` · [scan page 135](https://archive.org/details/hesiodhomerichym00hesi_0/page/n134/mode/1up) (printed 79)
 
@@ -183,7 +182,7 @@ This sheet is for the owner's review of the **English** text: every statement wi
 
   ✅ Found word for word on scan page 139.
 
-✅ **Checker: supported** (2026-12-23).
+✅ **Checker: supported** (2026-12-24).
 
 #### <a id="st-eagle"></a>`eagle`
 
@@ -715,7 +714,7 @@ Belongs to the variant [`v-hephaestus`](#var-v-hephaestus), not to the main vers
 
 #### <a id="st-counterpart-jupiter"></a>`counterpart-jupiter`
 
-<strong>Counterparts: Jupiter<sup>→ roman/jupiter, no page yet</sup></strong>
+<strong>Counterparts: Jupiter<sup>→ roman/jupiter</sup></strong>
 
 - Smith, *Dictionary of Greek and Roman Biography and Mythology*, Zeus<br>source `smith` · rank 21 · group B · volume `smith-3` · [scan page 1335](https://archive.org/details/dictionaryofgree03smituoft/page/n1334/mode/1up) (printed 1323)
 
@@ -1942,7 +1941,31 @@ Every part of the page template is filled, or marked as not known from the sourc
 | Relatives | filled |
 | Main myths | filled |
 | Variants | filled |
-| Image | ⚠️ **missing**: neither filled nor marked as not known |
+| Image | filled |
+
+<sub>[↑ contents](#contents)</sub>
+
+## <a id="sec-image"></a>Image
+
+The image has a record and an approval of its own.
+
+- **Record:** `image:zeus-tetradrachm-cleveland`, [`content/images/zeus-tetradrachm-cleveland.yaml`](../../../content/images/zeus-tetradrachm-cleveland.yaml)
+- **State:** English: written, not approved · Polish: written, not approved
+
+<img src="../../../content/images/zeus-tetradrachm-cleveland.jpg" alt="Silver coin: a bare-chested, bearded man on a backless seat holds an eagle and a long staff; Greek letters run down the right side. Tetradrachm: Zeus (reverse)." width="360">
+
+| Field | Value |
+|---|---|
+| Title | Tetradrachm: Zeus (reverse) |
+| Creator | Greek, minted at Amphipolis in Macedonia |
+| Date | 336–323 BC |
+| Origin | [https://clevelandart.org/art/1916.981.b](https://clevelandart.org/art/1916.981.b) |
+| Institution | Cleveland Museum of Art |
+| Licence | CC0 1.0 (`cc0`), [licence text](https://creativecommons.org/publicdomain/zero/1.0/) |
+| Credit | Cleveland Museum of Art, Gift of J. H. Wade, 1916.981.b |
+| Alt text | Silver coin: a bare-chested, bearded man on a backless seat holds an eagle and a long staff; Greek letters run down the right side. Tetradrachm: Zeus (reverse). |
+| AI-generated | no |
+| Image file | [`zeus-tetradrachm-cleveland.jpg`](../../../content/images/zeus-tetradrachm-cleveland.jpg), sha256 `409b2f1d6e75581afe19786d0f3b9b2559ae29b43b6699d605cfd6dbcf2e707d` |
 
 <sub>[↑ contents](#contents)</sub>
 
@@ -2139,7 +2162,7 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 
 - **Flag, answered** (checker, 2026-12-23): Relatives: the kind “consort” (heading “Consorts”, in Polish „Małżonkowie”) stands on ten relatives. The cited passages say “wife” or “married” of three only: Metis, Themis and Hera. Of the others they say that she bore him children (Eurynome), that he came to her bed or lay with her (Demeter, Mnemosyne), or that she “was joined in love” with him or went up into his bed (Leto, Maia, Semele, Alcmene). Guide, section 6: “Do not sharpen.” Is “Consorts” the right heading for all ten, and is „Małżonkowie” (spouses) the right Polish label? **Answer:** The heading becomes “Unions”, in Polish „Związki”, on every page (owner, 2026-12-24).
 
-- **Flag, answered** (checker, 2026-12-23): The stored Theogony carries a second account of the births of Hephaestus and Athena that the page neither uses nor mentions: the lines the edition numbers 929a–929t (hesiod-hymns, scan page 203, from “But Hera was very angry and quarrelled with her mate”). There Hera bears Hephaestus first; then Zeus lies with Metis “apart from Hera”, swallows her “for fear that she might bring forth something stronger than his thunderbolt”, and gives birth to Athena by way of his head “on the banks of the river Trito”, “arrayed in arms of war”. It differs from athena-1 to athena-4 in the order of events and in the reason given. These lines have no address in the passage scheme (sources/passages/checks/hesiod.md), so they cannot be cited today. Guide, section 7, rule 5. **Answer:** Leave it out for now. When lettered lines can be cited, the added text goes to the owner for approval (owner, 2026-12-24).
+- **Flag, answered** (checker, 2026-12-23): The stored Theogony carries a second account of the births of Hephaestus and Athena that the page neither uses nor mentions: the lines the edition numbers 929a–929t (hesiod-hymns, scan page 203, from “But Hera was very angry and quarrelled with her mate”). There Hera bears Hephaestus first; then Zeus lies with Metis “apart from Hera”, swallows her “for fear that she might bring forth something stronger than his thunderbolt”, and gives birth to Athena by way of his head “on the banks of the river Trito”, “arrayed in arms of war”. It differs from athena-1 to athena-4 in the order of events and in the reason given. These lines have no address in the passage scheme (sources/passages/checks/hesiod.md), so they cannot be cited today. Guide, section 7, rule 5. **Answer:** Leave it out for now. When lettered lines can be cited, the added text goes to the owner for approval (owner, 2026-12-24). The lines have addresses since 2026-12-24; the owner then decided: the second account goes on Athena's page, and the text of this page stays as it is.
 
 - **Flag, answered** (checker, 2026-12-23): Guide, section 3 (“Say who someone is at first mention”) and section 5 (every special term explained or linked): the page names without a word of introduction Prometheus (prometheus-1), Thetis (thetis-1), Obriareus, Cottus and Gyes (titans-3) and Aegipan (v-typhon-2), and the places Mecone (prometheus-1) and Othrys (titans-2). Earth and Heaven are said to be Rhea’s parents at their second mention (birth-3), not at their first (birth-2). The Trojans and the Achaeans (thetis-1) are not explained.
 
@@ -2155,11 +2178,12 @@ The fingerprint does not cover the checker's verdicts and the flags: they are no
 
 | File | Language | Fingerprint an approval would record | Now |
 |---|---|---|---|
-| `greek/zeus` | `en` | `sha256:97f03c43da1d282cc94a94decf1f5e7fa360921667c1add1cdd65fcb1ec88b1d` | approved on 2026-12-24 |
+| `greek/zeus` | `en` | `sha256:9271497b055a9065a6ef1edb0cab65341c9ad2c239bccdeb5ab57bae67581d95` | pre-checked, not approved |
 | `glossary:aegis` | `en` | `sha256:95c10fa41737f45d76a337dcbefa3bf09af91d490dcf424931e2fe84075e3927`<br>recorded with `with: greek/zeus` | approved on 2026-12-24 |
 | `glossary:olympus` | `en` | `sha256:7bf8cb16c2d3c8c644cca5af1e1bceeba8b3a7297944c45cef9718b097add922`<br>recorded with `with: greek/zeus` | approved on 2026-12-24 |
 | `glossary:tartarus` | `en` | `sha256:a5d98bf6ab48134087c1c542f5cafdfcca3ca1bc32766709c0ba1cdfbbc39d44`<br>recorded with `with: greek/zeus` | approved on 2026-12-24 |
 | `glossary:titans` | `en` | `sha256:fb8178a4320687bdfc142e4a250873dfff2077ae2dabcb5f214c072c8225966b`<br>recorded with `with: greek/zeus` | approved on 2026-12-24 |
+| `image:zeus-tetradrachm-cleveland` | `en` | `sha256:0e62977c9668cb3dcc710c6ccddba2b98e6d7df5d6aae24be768c959784c7972` | written, not approved |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint greek/zeus en` prints it from the content file.
 
