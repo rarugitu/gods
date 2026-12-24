@@ -4,6 +4,7 @@ pantheon: greek
 type: god
 name:
   en: Dionysus
+  pl: "Dionizos"
 original:
   text: Διόνυσος
   lang: grc
@@ -76,7 +77,7 @@ domains:
       fingerprint: sha256:611224d688b5ff61
 symbols:
   - id: vine
-    name: { en: vine }
+    name: { en: vine, pl: winorośl }
     cites:
       - source: homeric-hymns
         passage: "7.38–40"
@@ -95,7 +96,7 @@ symbols:
       date: 2026-12-24
       fingerprint: sha256:5eb48afec0bca940
   - id: ivy
-    name: { en: ivy }
+    name: { en: ivy, pl: bluszcz }
     cites:
       - source: homeric-hymns
         passage: "26.1"
@@ -114,7 +115,7 @@ symbols:
       date: 2026-12-24
       fingerprint: sha256:093ccf386b321a3e
   - id: thyrsus
-    name: { en: thyrsus }
+    name: { en: thyrsus, pl: tyrs }
     ref: glossary:thyrsus
     cites:
       - source: apollodorus
@@ -129,7 +130,7 @@ symbols:
       date: 2026-12-24
       fingerprint: sha256:990fada7f1b8982c
   - id: panther
-    name: { en: panther }
+    name: { en: panther, pl: pantera }
     cites:
       - source: smith
         passage: Dionysus
@@ -142,7 +143,7 @@ symbols:
       date: 2026-12-24
       fingerprint: sha256:4c17e97f99163a65
   - id: dolphin
-    name: { en: dolphin }
+    name: { en: dolphin, pl: delfin }
     cites:
       - source: smith
         passage: Dionysus
@@ -157,7 +158,7 @@ symbols:
 relatives:
   - id: parent-zeus
     kind: parent
-    name: { en: Zeus }
+    name: { en: Zeus, pl: Zeus }
     ref: zeus
     cites:
       - source: hesiod
@@ -181,7 +182,7 @@ relatives:
       fingerprint: sha256:fcdc40d3aeb7f5d8
   - id: parent-semele
     kind: parent
-    name: { en: Semele }
+    name: { en: Semele, pl: Semele }
     ref: glossary:semele
     cites:
       - source: hesiod
@@ -204,7 +205,7 @@ relatives:
       fingerprint: sha256:6c2c688ef50bb10b
   - id: parent-persephone
     kind: parent
-    name: { en: Persephone }
+    name: { en: Persephone, pl: Persefona }
     variant: v-zagreus
     cites:
       - source: smith
@@ -220,7 +221,7 @@ relatives:
       fingerprint: sha256:28b9c393da84d504
   - id: consort-ariadne
     kind: consort
-    name: { en: Ariadne }
+    name: { en: Ariadne, pl: Ariadna }
     ref: glossary:ariadne
     cites:
       - source: hesiod
@@ -237,7 +238,7 @@ relatives:
       fingerprint: sha256:2751511022090892
   - id: child-thoas
     kind: child
-    name: { en: Thoas }
+    name: { en: Thoas, pl: Toas }
     cites:
       - source: apollodorus
         work: epitome
@@ -253,7 +254,7 @@ relatives:
       fingerprint: sha256:46ef27550bdd15ca
   - id: child-staphylus
     kind: child
-    name: { en: Staphylus }
+    name: { en: Staphylus, pl: Stafylos }
     cites:
       - source: apollodorus
         work: epitome
@@ -269,7 +270,7 @@ relatives:
       fingerprint: sha256:06a65f3e48201293
   - id: child-oenopion
     kind: child
-    name: { en: Oenopion }
+    name: { en: Oenopion, pl: Ojnopion }
     cites:
       - source: apollodorus
         work: epitome
@@ -285,7 +286,7 @@ relatives:
       fingerprint: sha256:d2d44a44164fe841
   - id: child-peparethus
     kind: child
-    name: { en: Peparethus }
+    name: { en: Peparethus, pl: Peparetos }
     cites:
       - source: apollodorus
         work: epitome
@@ -305,6 +306,7 @@ summary:
   - id: s1
     text:
       en: Dionysus is the son of [[zeus|Zeus]] and [[glossary:semele|Semele]], a mortal woman.
+      pl: "Dionizos jest synem [[zeus|Zeusa]] i [[glossary:semele|Semele]], śmiertelnej kobiety."
     cites:
       - source: hesiod
         work: theogony
@@ -322,6 +324,7 @@ summary:
   - id: s2
     text:
       en: According to Smith's *Dictionary*, he is the god of wine and teacher of its cultivation, and was also regarded as the god of tragic art.
+      pl: "Według *Słownika* Smitha jest bogiem wina i nauczycielem uprawy winorośli; uważano go też za boga sztuki tragicznej."
     cites:
       - source: smith
         passage: Dionysus
@@ -337,6 +340,7 @@ summary:
   - id: s3
     text:
       en: In the *Homeric Hymns*, pirates who have seized him leap into the sea and are changed into dolphins.
+      pl: "W *Hymnach homeryckich* piraci, którzy go porwali, skaczą do morza i zostają zamienieni w delfiny."
     cites:
       - source: homeric-hymns
         passage: "7.1–12"
@@ -358,6 +362,7 @@ summary:
   - id: s4
     text:
       en: In Apollodorus, he makes the women of Thebes rave in frenzy, and he drives the women of Argos mad because he is not honoured there.
+      pl: "U Apollodorosa wprawia w szał kobiety z Teb, a kobiety z Argos doprowadza do obłędu, ponieważ nie oddaje mu się tam czci."
     cites:
       - source: apollodorus
         work: library
@@ -374,6 +379,7 @@ summary:
   - id: s5
     text:
       en: He makes [[glossary:ariadne|Ariadne]] his wife, and Zeus makes her deathless.
+      pl: "Bierze za żonę [[glossary:ariadne|Ariadnę]], a Zeus czyni ją nieśmiertelną."
     cites:
       - source: hesiod
         work: theogony
@@ -392,10 +398,12 @@ myths:
   - id: birth
     title:
       en: Born from the thigh of Zeus
+      pl: "Zrodzony z uda Zeusa"
     claims:
       - id: birth-1
         text:
           en: In Apollodorus, [[zeus|Zeus]] loves [[glossary:semele|Semele]], a daughter of king [[glossary:cadmus|Cadmus]] of Thebes, without the knowledge of [[hera|Hera]].
+          pl: "U Apollodorosa [[zeus|Zeus]] bez wiedzy [[hera|Hery]] kocha [[glossary:semele|Semele]], córkę [[glossary:cadmus|Kadmosa]], króla Teb."
         cites:
           - source: apollodorus
             work: library
@@ -424,6 +432,7 @@ myths:
       - id: birth-2
         text:
           en: Zeus has agreed to do whatever Semele asks, and Hera tricks her into asking him to come as he came when he was wooing Hera.
+          pl: "Zeus zgodził się zrobić wszystko, o co Semele poprosi, a Hera podstępem skłania ją do prośby, by przybył tak, jak przybywał, gdy zalecał się do Hery."
         cites:
           - source: apollodorus
             work: library
@@ -442,6 +451,7 @@ myths:
       - id: birth-3
         text:
           en: Zeus comes in a chariot with lightning and thunder and hurls a thunderbolt, and Semele dies of fright.
+          pl: "Zeus przybywa na rydwanie wśród błyskawic i grzmotów i ciska piorun, a Semele umiera ze strachu."
         cites:
           - source: apollodorus
             work: library
@@ -457,6 +467,7 @@ myths:
       - id: birth-4
         text:
           en: Zeus snatches her child, in its sixth month, from the fire and sews it into his thigh.
+          pl: "Zeus wyrywa z ognia jej dziecko z szóstego miesiąca ciąży i zaszywa je w swoim udzie."
         cites:
           - source: apollodorus
             work: library
@@ -473,6 +484,7 @@ myths:
       - id: birth-8
         text:
           en: At the proper time Zeus undoes the stitches and gives birth to Dionysus.
+          pl: "We właściwym czasie Zeus rozpruwa szwy i rodzi Dionizosa."
         cites:
           - source: apollodorus
             work: library
@@ -488,6 +500,7 @@ myths:
       - id: birth-5
         text:
           en: "[[hermes|Hermes]] takes the child to Semele's sister Ino and her husband Athamas, to be reared as a girl, but Hera drives the couple mad."
+          pl: "[[hermes|Hermes]] zanosi dziecko do Ino, siostry Semele, i jej męża Atamasa, by wychowali je jako dziewczynkę, ale Hera wpędza oboje w obłęd."
         cites:
           - source: apollodorus
             work: library
@@ -510,6 +523,7 @@ myths:
       - id: birth-6
         text:
           en: Zeus escapes her anger by turning Dionysus into a kid, and Hermes brings him to the nymphs of Nysa in Asia.
+          pl: "Zeus unika jej gniewu, zamieniając Dionizosa w koźlę, a Hermes zanosi go do nimf z Nysy w Azji."
         cites:
           - source: apollodorus
             work: library
@@ -526,6 +540,7 @@ myths:
       - id: birth-7
         text:
           en: In the *Homeric Hymns*, the nymphs rear him in a cave, and once he is grown they follow him through the woods.
+          pl: "W *Hymnach homeryckich* nimfy wychowują go w jaskini, a gdy już jest dorosły, idą za nim przez lasy."
         cites:
           - source: homeric-hymns
             passage: "26.1–10"
@@ -543,10 +558,12 @@ myths:
   - id: pirates
     title:
       en: Dionysus and the pirates
+      pl: "Dionizos i piraci"
     claims:
       - id: pirates-1
         text:
           en: In the *Homeric Hymns*, Dionysus appears on a headland by the sea, looking like a youth with dark hair and a purple robe.
+          pl: "W *Hymnach homeryckich* Dionizos zjawia się na przylądku nad morzem, z wyglądu młodzieniec o ciemnych włosach, w purpurowej szacie."
         cites:
           - source: homeric-hymns
             passage: "7.1–6"
@@ -562,6 +579,7 @@ myths:
       - id: pirates-2
         text:
           en: Tyrsenian pirates carry him off in their ship, taking him for the son of kings, but no bonds will hold him.
+          pl: "Tyrseńscy piraci uprowadzają go swoim okrętem, biorąc go za syna królów, ale żadne więzy nie mogą go utrzymać."
         cites:
           - source: homeric-hymns
             passage: "7.1–14"
@@ -579,6 +597,7 @@ myths:
       - id: pirates-3
         text:
           en: The helmsman understands that he is a god and wants to set him free, but the master of the ship scolds the helmsman.
+          pl: "Sternik pojmuje, że to bóg, i chce go uwolnić, ale dowódca okrętu łaje sternika."
         cites:
           - source: homeric-hymns
             passage: "7.15–27"
@@ -600,6 +619,7 @@ myths:
       - id: pirates-4
         text:
           en: Soon wine runs through the ship, a vine spreads along the top of the sail, and ivy twines about the mast.
+          pl: "Wkrótce po okręcie płynie wino, górą żagla rozrasta się winorośl, a wokół masztu owija się bluszcz."
         cites:
           - source: homeric-hymns
             passage: "7.34–42"
@@ -608,7 +628,11 @@ myths:
             quotes:
               - text: "sweet, fragrant wine ran streaming throughout all the black ship and a heavenly smell arose"
                 shown:
-                  en: {}
+                  en:
+                    text: "[S]weet, fragrant wine ran streaming throughout all the black ship and a heavenly smell arose"
+                  pl:
+                    text: "Słodkie, wonne wino popłynęło strumieniami po całym czarnym okręcie i uniosła się niebiańska woń"
+                    ours: true
               - text: "a vine spread out both ways along the top of the sail"
               - text: "a dark ivy-plant twined about the mast"
         check:
@@ -618,6 +642,7 @@ myths:
       - id: pirates-5
         text:
           en: Dionysus changes into a lion, makes a bear appear, and springs upon the master.
+          pl: "Dionizos zamienia się w lwa, sprawia, że zjawia się niedźwiedź, i rzuca się na dowódcę."
         cites:
           - source: homeric-hymns
             passage: "7.44–51"
@@ -639,6 +664,7 @@ myths:
       - id: pirates-6
         text:
           en: The sailors leap into the sea and are changed into dolphins.
+          pl: "Żeglarze skaczą do morza i zostają zamienieni w delfiny."
         cites:
           - source: homeric-hymns
             passage: "7.51–53"
@@ -653,6 +679,7 @@ myths:
       - id: pirates-7
         text:
           en: Dionysus takes pity on the helmsman, makes him altogether happy and tells him who he is.
+          pl: "Dionizos lituje się nad sternikiem, czyni go w pełni szczęśliwym i wyjawia mu, kim jest."
         cites:
           - source: homeric-hymns
             passage: "7.53–57"
@@ -668,10 +695,12 @@ myths:
   - id: lycurgus
     title:
       en: Lycurgus and the ox-goad
+      pl: "Likurg i oścień na woły"
     claims:
       - id: lycurgus-1
         text:
           en: In the *Iliad*, the warrior [[glossary:diomedes|Diomedes]] tells of Lycurgus, the son of Dryas, who fought against the gods.
+          pl: "W *Iliadzie* wojownik [[glossary:diomedes|Diomedes]] opowiada o Likurgu, synu Dryasa, który walczył przeciw bogom."
         cites:
           - source: iliad
             passage: "6.122–131"
@@ -687,6 +716,7 @@ myths:
       - id: lycurgus-2
         text:
           en: Lycurgus, he says, drove the nurses of Dionysus down over the mount of Nysa and struck them with an ox-goad.
+          pl: "Mówi, że Likurg pognał piastunki Dionizosa w dół zboczem góry Nysa i bił je ościeniem na woły."
         cites:
           - source: iliad
             passage: "6.130–135"
@@ -706,6 +736,7 @@ myths:
       - id: lycurgus-3
         text:
           en: Dionysus himself fled in dread into the sea, where the sea goddess Thetis received him.
+          pl: "Sam Dionizos uciekł w trwodze do morza, gdzie przyjęła go morska bogini Tetyda."
         cites:
           - source: iliad
             passage: "6.135–137"
@@ -715,6 +746,9 @@ myths:
               - text: "But Dionysus fled, and plunged beneath the wave of the sea, and Thetis received him in her bosom, filled with dread"
                 shown:
                   en: {}
+                  pl:
+                    text: "Lecz Dionizos uciekł i zanurzył się pod morską falę, a Tetyda przyjęła go, pełnego trwogi, na swoje łono"
+                    ours: true
           - source: iliad
             passage: "18.428–433"
             volume: iliad-2
@@ -735,6 +769,7 @@ myths:
       - id: lycurgus-4
         text:
           en: The gods grew angry, Diomedes says, and Zeus made Lycurgus blind, and he did not live long.
+          pl: "Bogowie się rozgniewali, mówi Diomedes, a Zeus oślepił Likurga i ten nie żył już długo."
         cites:
           - source: iliad
             passage: "6.138–140"
@@ -755,10 +790,12 @@ myths:
   - id: wanderings
     title:
       en: The wanderings and Pentheus
+      pl: "Wędrówki i Penteusz"
     claims:
       - id: wanderings-1
         text:
           en: In Apollodorus, Dionysus discovers the vine, and [[hera|Hera]] drives him mad, so that he roams through Egypt and Syria.
+          pl: "U Apollodorosa Dionizos odkrywa winorośl, a [[hera|Hera]] wpędza go w obłęd, tak że błąka się po Egipcie i Syrii."
         cites:
           - source: apollodorus
             work: library
@@ -781,6 +818,7 @@ myths:
       - id: wanderings-2
         text:
           en: In Phrygia Rhea, the mother of [[zeus|Zeus]], purifies him, and he learns the rites of initiation.
+          pl: "We Frygii oczyszcza go Rea, matka [[zeus|Zeusa]], a on poznaje obrzędy wtajemniczenia."
         cites:
           - source: hesiod
             work: theogony
@@ -805,6 +843,7 @@ myths:
       - id: wanderings-3
         text:
           en: Later he comes to Thebes and forces the women to leave their houses and rave in frenzy on Mount Cithaeron.
+          pl: "Później przybywa do Teb i zmusza kobiety, by opuściły domy i oddawały się szałowi na górze Kitajron."
         cites:
           - source: apollodorus
             work: library
@@ -827,6 +866,7 @@ myths:
       - id: wanderings-4
         text:
           en: King Pentheus, a son of Semele's sister Agave, tries to stop them and goes to the mountain to spy on them.
+          pl: "Król Penteusz, syn Agaue, siostry Semele, próbuje je powstrzymać i idzie na górę, by je podglądać."
         cites:
           - source: apollodorus
             work: library
@@ -850,6 +890,7 @@ myths:
       - id: wanderings-5
         text:
           en: In her madness, Agave takes her son for a wild beast and kills him.
+          pl: "W obłędzie Agaue bierze swojego syna za dzikie zwierzę i go zabija."
         cites:
           - source: apollodorus
             work: library
@@ -865,6 +906,7 @@ myths:
       - id: wanderings-7
         text:
           en: At Argos too, Dionysus drives the women mad, because he is not honoured there.
+          pl: "Także w Argos Dionizos doprowadza kobiety do obłędu, ponieważ nie oddaje mu się tam czci."
         cites:
           - source: apollodorus
             work: library
@@ -880,6 +922,7 @@ myths:
       - id: wanderings-6
         text:
           en: In Attica, a man called Icarius welcomes Dionysus, receives a branch of a vine from him and learns to make wine.
+          pl: "W Attyce człowiek imieniem Ikarios gościnnie przyjmuje Dionizosa, dostaje od niego gałąź winorośli i uczy się robić wino."
         cites:
           - source: apollodorus
             work: library
@@ -900,10 +943,12 @@ myths:
   - id: ariadne
     title:
       en: Ariadne and Semele
+      pl: "Ariadna i Semele"
     claims:
       - id: ariadne-1
         text:
           en: Hesiod tells that Dionysus makes [[glossary:ariadne|Ariadne]], the daughter of Minos, his wife, and that Zeus makes her deathless and unageing.
+          pl: "Hezjod opowiada, że Dionizos bierze za żonę [[glossary:ariadne|Ariadnę]], córkę Minosa, a Zeus sprawia, że ona nie umiera i się nie starzeje."
         cites:
           - source: hesiod
             work: theogony
@@ -920,6 +965,7 @@ myths:
       - id: ariadne-2
         text:
           en: In Apollodorus, she helps Theseus of Athens in the labyrinth of Crete, and he takes her with him as far as Naxos.
+          pl: "U Apollodorosa pomaga ona Tezeuszowi z Aten w labiryncie na Krecie, a on zabiera ją ze sobą aż na Naksos."
         cites:
           - source: apollodorus
             work: epitome
@@ -944,6 +990,7 @@ myths:
       - id: ariadne-3
         text:
           en: On Naxos, Dionysus falls in love with Ariadne and carries her off to Lemnos, and they have four children.
+          pl: "Na Naksos Dionizos zakochuje się w Ariadnie i uprowadza ją na Lemnos, i mają czworo dzieci."
         cites:
           - source: apollodorus
             work: epitome
@@ -960,6 +1007,7 @@ myths:
       - id: ariadne-4
         text:
           en: Apollodorus also tells that Dionysus brings his mother Semele up from Hades, names her Thyone and rises with her to heaven.
+          pl: "Apollodoros opowiada też, że Dionizos wyprowadza swoją matkę Semele z podziemi, nadaje jej imię Tyone i wznosi się z nią do nieba."
         cites:
           - source: apollodorus
             work: library
@@ -983,6 +1031,7 @@ myths:
       - id: ariadne-5
         text:
           en: Hesiod says that the mortal mother and her immortal son are now both gods.
+          pl: "Hezjod mówi, że śmiertelna matka i jej nieśmiertelny syn są teraz oboje bogami."
         cites:
           - source: hesiod
             work: theogony
@@ -1002,10 +1051,12 @@ variants:
     of: parent-semele
     title:
       en: Zagreus, a son of Persephone
+      pl: "Zagreus, syn Persefony"
     claims:
       - id: v-zagreus-1
         text:
           en: Smith's *Dictionary* tells of a mystic Dionysus, called Zagreus, whom Zeus, in the form of a dragon, is said to have fathered with Persephone.
+          pl: "*Słownik* Smitha mówi o mistycznym Dionizosie, zwanym Zagreusem, którego Zeus pod postacią smoka miał spłodzić z Persefoną."
         cites:
           - source: smith
             passage: Zagreus
@@ -1021,6 +1072,7 @@ variants:
       - id: v-zagreus-2
         text:
           en: The [[glossary:titans|Titans]] tear Zagreus to pieces, and [[athena|Athena]] carries his heart to Zeus.
+          pl: "[[glossary:titans|Tytani]] rozszarpują Zagreusa, a [[athena|Atena]] zanosi jego serce Zeusowi."
         cites:
           - source: smith
             passage: Zagreus
@@ -1037,10 +1089,12 @@ variants:
     of: pirates-2
     title:
       en: The hired ship
+      pl: "Wynajęty okręt"
     claims:
       - id: v-pirates-1
         text:
           en: In Apollodorus, Dionysus himself hires a ship of Tyrrhenian pirates to take him to Naxos, but they sail past it and mean to sell him.
+          pl: "U Apollodorosa Dionizos sam wynajmuje okręt tyrreńskich piratów, by zawieźli go na Naksos, ale oni mijają wyspę i zamierzają go sprzedać."
         cites:
           - source: apollodorus
             work: library
@@ -1058,6 +1112,7 @@ variants:
       - id: v-pirates-2
         text:
           en: He turns the mast and the oars into snakes, and the pirates go mad and leap into the sea.
+          pl: "On zamienia maszt i wiosła w węże, a piraci wpadają w obłęd i skaczą do morza."
         cites:
           - source: apollodorus
             work: library
@@ -1075,10 +1130,12 @@ variants:
     of: lycurgus-4
     title:
       en: The madness of Lycurgus
+      pl: "Obłęd Likurga"
     claims:
       - id: v-lycurgus-1
         text:
           en: In Apollodorus, it is Dionysus who drives king Lycurgus mad, and Lycurgus kills his own son, taking him for the branch of a vine.
+          pl: "U Apollodorosa to Dionizos wpędza króla Likurga w obłęd, a Likurg zabija własnego syna, biorąc go za gałąź winorośli."
         cites:
           - source: apollodorus
             work: library
@@ -1096,6 +1153,7 @@ variants:
       - id: v-lycurgus-2
         text:
           en: The people of Lycurgus then bind him on Mount Pangaeum, where horses kill him by the will of Dionysus.
+          pl: "Potem lud Likurga wiąże go na górze Pangajon, gdzie z woli Dionizosa zabijają go konie."
         cites:
           - source: apollodorus
             work: library
@@ -1115,10 +1173,12 @@ variants:
     of: ariadne-1
     title:
       en: The death of Ariadne
+      pl: "Śmierć Ariadny"
     claims:
       - id: v-ariadne-1
         text:
           en: In the *Odyssey*, [[glossary:odysseus|Odysseus]] says that [[artemis|Artemis]] killed Ariadne on the island of Dia because of the witness of Dionysus.
+          pl: "W *Odysei* [[glossary:odysseus|Odyseusz]] mówi, że [[artemis|Artemida]] zabiła Ariadnę na wyspie Dia z powodu świadectwa Dionizosa."
         cites:
           - source: odyssey
             passage: "9.19–21"
@@ -1138,12 +1198,33 @@ variants:
           verdict: supported
           date: 2026-12-24
           fingerprint: sha256:6f5722f29cde79c1
+flags:
+  - note: "Which Polish quote stands beside lycurgus-3? The citation of Dmochowski’s *Iliada* (6.142–143) stores only a piece, „sam Bacchus wybladły, Tetys drżącego na”, which is no sentence. The page image (iliada-1, scan page 175) has the whole: „Schronił się w głębi morza sam Bacchus wybladły, / Tetys drżącego na swém łonie ſkryła boga”. To show it, the stored quote would have to be longer, and the English approval covers every stored quote. Recommended: our own translation of Murray, marked as ours."
+    by: translator
+    lang: pl
+    date: 2026-12-24
+    status: resolved
+    answer: "Our own translation of Murray, marked as ours. (standing rule of the owner, 2026-12-24)"
+  - note: "Polish names that the guide does not list, besides those of the earlier Greek pages: Ariadna, Toas, Stafylos, Ojnopion, Peparetos, Ino, Atamas, Nysa, Likurg, Dryas, Penteusz, Agaue, Kitajron, Ikarios, Naksos, Tyone, Zagreus, Pangajon, Dia, Eurytos, Minos; „tyrseńscy” for the Tyrsenian pirates of the hymn and „tyrreńscy” for the Tyrrhenian ones of Apollodorus; „z podziemi” for “up from Hades”. Which forms? Recommended: these. Ino, Agaue and Tyone are not declined, like Semele; Likurg also stands in Dmochowski’s *Iliada*; the two names of the pirates stay apart as in the English; „podziemia” keeps the god’s name from naming the place, as on the page of Hades."
+    by: translator
+    lang: pl
+    date: 2026-12-24
+    status: resolved
+    answer: "These forms are taken; later Greek pages follow them. (standing rule of the owner, 2026-12-24)"
 checked:
   en:
     date: 2026-12-24
-    fingerprint: sha256:36aa84a64dc1dd420406a2789c801bd01fb0145715aff975b10366d982a6be32
+    fingerprint: sha256:a50233977d0429ba0e15d3e6d9ca95b661bcfd4747863e13dfd7dc821ab60293
+  pl:
+    date: 2026-12-24
+    fingerprint: sha256:01abdd323f48126d369ced3988dfeb536bc859d0810b5a9bcd50aa4de98b077f
+    of: sha256:e12ad1667f020349de9b19ae809398f6726c391c6e25d968b9d0308ad86cbd0f
 approvals:
   en:
     by: checks
     date: 2026-12-24
-    fingerprint: sha256:36aa84a64dc1dd420406a2789c801bd01fb0145715aff975b10366d982a6be32
+    fingerprint: sha256:a50233977d0429ba0e15d3e6d9ca95b661bcfd4747863e13dfd7dc821ab60293
+  pl:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:01abdd323f48126d369ced3988dfeb536bc859d0810b5a9bcd50aa4de98b077f

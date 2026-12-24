@@ -3,6 +3,7 @@ pantheon: greek
 type: god
 name:
   en: Ares
+  pl: "Ares"
 original:
   text: Ἄρης
   lang: grc
@@ -59,6 +60,7 @@ symbols:
   - id: spear
     name:
       en: spear
+      pl: "włócznia"
     cites:
       - source: iliad
         passage: 5.592–595
@@ -82,6 +84,7 @@ symbols:
   - id: helmet
     name:
       en: helmet
+      pl: "hełm"
     cites:
       - source: iliad
         passage: 20.38–40
@@ -105,6 +108,7 @@ symbols:
   - id: shield
     name:
       en: shield
+      pl: "tarcza"
     cites:
       - source: iliad
         passage: 5.288–289
@@ -130,6 +134,7 @@ relatives:
     kind: parent
     name:
       en: Zeus
+      pl: "Zeus"
     ref: greek/zeus
     cites:
       - source: hesiod
@@ -156,6 +161,7 @@ relatives:
     kind: parent
     name:
       en: Hera
+      pl: "Hera"
     ref: greek/hera
     cites:
       - source: hesiod
@@ -182,6 +188,7 @@ relatives:
     kind: sibling
     name:
       en: Hebe
+      pl: "Hebe"
     cites:
       - source: hesiod
         work: theogony
@@ -207,6 +214,7 @@ relatives:
     kind: sibling
     name:
       en: Eileithyia
+      pl: "Ejlejtyja"
     cites:
       - source: hesiod
         work: theogony
@@ -232,6 +240,7 @@ relatives:
     kind: consort
     name:
       en: Aphrodite
+      pl: "Afrodyta"
     ref: greek/aphrodite
     cites:
       - source: hesiod
@@ -258,6 +267,7 @@ relatives:
     kind: consort
     name:
       en: Astyoche
+      pl: "Astyoche"
     cites:
       - source: iliad
         passage: 2.511–516
@@ -274,6 +284,7 @@ relatives:
     kind: consort
     name:
       en: Agraulus
+      pl: "Agraulos"
     cites:
       - source: apollodorus
         work: library
@@ -293,6 +304,7 @@ relatives:
     kind: child
     name:
       en: Panic
+      pl: "Panika"
     cites:
       - source: hesiod
         work: theogony
@@ -310,6 +322,7 @@ relatives:
     kind: child
     name:
       en: Fear
+      pl: "Strach"
     cites:
       - source: hesiod
         work: theogony
@@ -327,6 +340,7 @@ relatives:
     kind: child
     name:
       en: Harmonia
+      pl: "Harmonia"
     cites:
       - source: hesiod
         work: theogony
@@ -352,6 +366,7 @@ relatives:
     kind: child
     name:
       en: Ascalaphus
+      pl: "Askalafos"
     cites:
       - source: iliad
         passage: 2.511–516
@@ -368,6 +383,7 @@ relatives:
     kind: child
     name:
       en: Ialmenus
+      pl: "Jalmenos"
     cites:
       - source: iliad
         passage: 2.511–516
@@ -384,6 +400,7 @@ relatives:
     kind: child
     name:
       en: Alcippe
+      pl: "Alkippe"
     cites:
       - source: apollodorus
         work: library
@@ -410,6 +427,7 @@ relatives:
     kind: counterpart
     name:
       en: Mars
+      pl: "Mars"
     ref: roman/mars
     cites:
       - source: smith
@@ -428,6 +446,7 @@ summary:
   - id: s1
     text:
       en: Ares, the god of war, is a son of [[zeus|Zeus]] and [[hera|Hera]].
+      pl: "Ares, bóg wojny, jest synem [[zeus|Zeusa]] i [[hera|Hery]]."
     cites:
       - source: hesiod
         work: theogony
@@ -451,6 +470,7 @@ summary:
   - id: s2
     text:
       en: In the *Iliad*, he sides with the Trojans in the war at [[glossary:troy|Troy]].
+      pl: "W *Iliadzie* staje po stronie Trojan w wojnie pod [[glossary:troy|Troją]]."
     cites:
       - source: iliad
         passage: 5.590–595
@@ -473,6 +493,7 @@ summary:
   - id: s3
     text:
       en: In that poem, Zeus calls Ares the god most hateful to him, because strife and war are always dear to Ares.
+      pl: "W tym poemacie Zeus nazywa Aresa najbardziej znienawidzonym przez siebie bogiem, ponieważ Aresowi zawsze miłe są spory i wojna."
     cites:
       - source: iliad
         passage: 5.888–891
@@ -496,6 +517,7 @@ summary:
   - id: s4
     text:
       en: One of the *Homeric Hymns*, however, praises him as a saviour of cities and a helper of people.
+      pl: "Jeden z *Hymnów homeryckich* sławi go jednak jako wybawiciela miast i pomocnika ludzi."
     cites:
       - source: homeric-hymns
         passage: 8.1–9
@@ -513,6 +535,7 @@ summary:
   - id: s5
     text:
       en: "[[aphrodite|Aphrodite]] bears him Panic, Fear and Harmonia."
+      pl: "[[aphrodite|Afrodyta]] rodzi mu Panikę, Strach i Harmonię."
     cites:
       - source: hesiod
         work: theogony
@@ -538,10 +561,12 @@ myths:
   - id: war
     title:
       en: The god of battle
+      pl: "Bóg bitwy"
     claims:
       - id: war-1
         text:
           en: In the *Iliad*, Ares urges on the Trojans, and [[athena|Athena]] the Greeks.
+          pl: "W *Iliadzie* Ares zagrzewa do walki Trojan, a [[athena|Atena]] Greków."
         cites:
           - source: iliad
             passage: 4.433–440
@@ -558,6 +583,7 @@ myths:
       - id: war-2
         text:
           en: Terror, Rout and Discord urge them on too, and the poem calls Discord the sister and comrade of Ares.
+          pl: "Zagrzewają ich także Trwoga, Popłoch i Niezgoda, a poemat nazywa Niezgodę siostrą i towarzyszką Aresa."
         cites:
           - source: iliad
             passage: 4.439–441
@@ -574,6 +600,7 @@ myths:
       - id: war-3
         text:
           en: Rout, a son of Ares, puts even the staunchest warrior to flight.
+          pl: "Popłoch, syn Aresa, zmusza do ucieczki nawet najbardziej nieugiętego wojownika."
         cites:
           - source: iliad
             passage: 13.298–300
@@ -589,6 +616,7 @@ myths:
       - id: war-4
         text:
           en: Smith's *Dictionary* calls this son Phobus and says that Deimos is his brother and Aphrodite his mother.
+          pl: "*Słownik* Smitha nazywa tego syna Fobosem i mówi, że jego bratem jest Deimos, a matką Afrodyta."
         cites:
           - source: smith
             passage: Phobus
@@ -612,6 +640,7 @@ myths:
       - id: war-5
         text:
           en: One of the *Homeric Hymns* asks Ares for strength in war, but also for the courage to keep the laws of peace.
+          pl: "Jeden z *Hymnów homeryckich* prosi Aresa o siłę na wojnie, ale też o odwagę, by przestrzegać praw pokoju."
         cites:
           - source: homeric-hymns
             passage: 8.1–17
@@ -627,6 +656,9 @@ myths:
                 shown:
                   en:
                     text: "[H]ear me, helper of men, giver of dauntless youth! Shed down a kindly ray from above upon my life, and strength of war, that I may be able to drive away bitter cowardice from my head"
+                  pl:
+                    text: "Wysłuchaj mnie, pomocniku ludzi, dawco nieustraszonej młodości! Ześlij z góry na moje życie łagodny promień i siłę do wojny, abym mógł odpędzić od swojej głowy gorzkie tchórzostwo"
+                    ours: true
               - text: give you me boldness to abide within the harmless laws of peace, avoiding strife and hatred and the violent fiends of death.
                 page: 491
         check:
@@ -642,10 +674,12 @@ myths:
   - id: wound
     title:
       en: Wounded by Diomedes
+      pl: "Zraniony przez Diomedesa"
     claims:
       - id: wound-1
         text:
           en: In the war at Troy, Athena once leads Ares out of the battle by the hand, saying that both should avoid the wrath of Zeus.
+          pl: "W wojnie pod Troją Atena pewnego razu wyprowadza Aresa z bitwy za rękę, mówiąc, że oboje powinni unikać gniewu Zeusa."
         cites:
           - source: iliad
             passage: 5.29–36
@@ -663,6 +697,7 @@ myths:
       - id: wound-2
         text:
           en: Later [[apollo|Apollo]] asks him to drive off [[glossary:diomedes|Diomedes]], who has wounded Aphrodite.
+          pl: "Później [[apollo|Apollo]] prosi go, by przepędził [[glossary:diomedes|Diomedesa]], który zranił Afrodytę."
         cites:
           - source: iliad
             passage: 5.376–377
@@ -689,6 +724,7 @@ myths:
       - id: wound-3
         text:
           en: In the likeness of Acamas, a leader of the Thracians, Ares rouses the sons of King Priam.
+          pl: "Pod postacią Akamasa, wodza Traków, Ares podrywa do walki synów króla Priama."
         cites:
           - source: iliad
             passage: 5.461–470
@@ -705,6 +741,7 @@ myths:
       - id: wound-4
         text:
           en: Then he fights beside Hector, one of these sons, and the two of them kill six warriors.
+          pl: "Potem walczy u boku Hektora, jednego z tych synów, i we dwóch zabijają sześciu wojowników."
         cites:
           - source: iliad
             passage: 5.592–595
@@ -727,6 +764,7 @@ myths:
       - id: wound-5
         text:
           en: His mother Hera calls Ares a madman who regards no law, and Zeus lets her send Athena against him.
+          pl: "Hera, matka Aresa, nazywa go szaleńcem, który nie zważa na żadne prawo, a Zeus pozwala jej posłać przeciw niemu Atenę."
         cites:
           - source: iliad
             passage: 5.757–767
@@ -745,6 +783,7 @@ myths:
       - id: wound-6
         text:
           en: Athena, whom he cannot see, drives the spear of Diomedes into him, and his cry makes both armies tremble.
+          pl: "Atena, której on nie może zobaczyć, wbija w niego włócznię Diomedesa, a od jego krzyku drżą oba wojska."
         cites:
           - source: iliad
             passage: 5.844–863
@@ -763,6 +802,7 @@ myths:
       - id: wound-7
         text:
           en: Ares goes up to [[glossary:olympus|Olympus]] and complains to Zeus that Athena has set Diomedes on the gods.
+          pl: "Ares udaje się na [[glossary:olympus|Olimp]] i skarży się Zeusowi, że Atena podburzyła Diomedesa przeciw bogom."
         cites:
           - source: iliad
             passage: 5.867–882
@@ -779,6 +819,7 @@ myths:
       - id: wound-8
         text:
           en: Zeus answers him angrily, but has him healed, because Ares is his own son.
+          pl: "Zeus odpowiada mu gniewnie, ale każe go uleczyć, ponieważ Ares jest jego własnym synem."
         cites:
           - source: iliad
             passage: 5.888–904
@@ -806,6 +847,12 @@ myths:
               - 166
             quotes:
               - text: Ze wszyftkich nieśmiertelnych, mieszkających w niebie, Dla srogości, naywięcey nienawidzę ciibie. Ccłyś woyną, niezgodą, mordami zaiety
+                shown:
+                  pl:
+                    text: |-
+                      Ze wszystkich nieśmiertelnych, mieszkających w niebie,
+                      Dla srogości, najwięcej nienawidzę ciebie.
+                      Całyś wojną, niezgodą, mordami zajęty
         check:
           verdict: supported
           date: 2026-12-24
@@ -813,10 +860,12 @@ myths:
   - id: ascalaphus
     title:
       en: The death of Ascalaphus
+      pl: "Śmierć Askalafosa"
     claims:
       - id: ascalaphus-1
         text:
           en: Ascalaphus and Ialmenus, two captains of the Greeks at Troy, are sons of Ares by Astyoche.
+          pl: "Askalafos i Jalmenos, dwaj dowódcy Greków pod Troją, są synami Aresa i Astyoche."
         cites:
           - source: iliad
             passage: 2.487–493
@@ -840,6 +889,7 @@ myths:
       - id: ascalaphus-2
         text:
           en: "When Ascalaphus is killed, Ares does not know it: he sits on Olympus, where the will of Zeus keeps the gods away from the war."
+          pl: "Gdy Askalafos ginie, Ares o tym nie wie: siedzi na Olimpie, gdzie wola Zeusa trzyma bogów z dala od wojny."
         cites:
           - source: iliad
             passage: 13.518–525
@@ -856,6 +906,7 @@ myths:
       - id: ascalaphus-3
         text:
           en: Hera tells the gods of his death.
+          pl: "O śmierci Askalafosa mówi bogom Hera."
         cites:
           - source: iliad
             passage: 15.100–112
@@ -877,6 +928,7 @@ myths:
       - id: ascalaphus-4
         text:
           en: Ares wails and puts on his armour to avenge his son, even if Zeus should strike him with his bolt.
+          pl: "Ares lamentuje i wkłada zbroję, by pomścić syna, nawet gdyby Zeus miał uderzyć go swoim piorunem."
         cites:
           - source: iliad
             passage: 15.113–120
@@ -894,6 +946,7 @@ myths:
       - id: ascalaphus-5
         text:
           en: Athena, afraid for all the gods, takes his helmet, shield and spear from him.
+          pl: "Atena w obawie o wszystkich bogów odbiera mu hełm, tarczę i włócznię."
         cites:
           - source: iliad
             passage: 15.123–127
@@ -910,6 +963,7 @@ myths:
       - id: ascalaphus-6
         text:
           en: Zeus, she warns, would punish the guilty and the innocent alike, and she makes Ares sit down again.
+          pl: "Ostrzega, że Zeus ukarałby winnych na równi z niewinnymi, i każe Aresowi z powrotem usiąść."
         cites:
           - source: iliad
             passage: 15.127–142
@@ -933,10 +987,12 @@ myths:
   - id: bonds
     title:
       en: Ares in bonds
+      pl: "Ares w więzach"
     claims:
       - id: bonds-1
         text:
           en: In the *Iliad*, the goddess Dione tells how Otus and Ephialtes, the sons of Aloeus, kept Ares bound in a bronze jar for 13 months.
+          pl: "W *Iliadzie* bogini Dione opowiada, jak Otos i Efialtes, synowie Aloeusa, przez 13 miesięcy trzymali Aresa związanego w spiżowym dzbanie."
         cites:
           - source: iliad
             passage: 5.381–387
@@ -953,6 +1009,7 @@ myths:
       - id: bonds-2
         text:
           en: He would have perished there if their stepmother had not told [[hermes|Hermes]], who stole him away.
+          pl: "Zginąłby tam, gdyby ich macocha nie powiadomiła [[hermes|Hermesa]], który go wykradł."
         cites:
           - source: iliad
             passage: 5.388–391
@@ -969,6 +1026,7 @@ myths:
       - id: bonds-3
         text:
           en: Apollodorus calls the two sons of [[poseidon|Poseidon]] and says that they are nine years old when they resolve to fight the gods.
+          pl: "Apollodoros nazywa obu synami [[poseidon|Posejdona]] i mówi, że mają dziewięć lat, gdy postanawiają walczyć z bogami."
         cites:
           - source: apollodorus
             work: library
@@ -993,6 +1051,7 @@ myths:
       - id: bonds-4
         text:
           en: In the *Odyssey*, the minstrel Demodocus sings how [[hephaestus|Hephaestus]] catches Ares in bed with Aphrodite in unbreakable bonds.
+          pl: "W *Odysei* pieśniarz Demodokos śpiewa o tym, jak [[hephaestus|Hefajstos]] chwyta Aresa w łożu z Afrodytą w więzy nie do zerwania."
         cites:
           - source: odyssey
             passage: 8.261–299
@@ -1018,6 +1077,7 @@ myths:
       - id: bonds-5
         text:
           en: Hephaestus lets him go when Poseidon promises to pay what Ares owes if Ares does not, and Ares departs to Thrace.
+          pl: "Hefajstos uwalnia go, gdy Posejdon obiecuje zapłacić dług Aresa, jeśli ten sam tego nie zrobi, a Ares odchodzi do Tracji."
         cites:
           - source: odyssey
             passage: 8.344–361
@@ -1041,10 +1101,12 @@ myths:
   - id: dragon
     title:
       en: The dragon at the spring
+      pl: "Smok u źródła"
     claims:
       - id: dragon-1
         text:
           en: In Apollodorus, a dragon, which some call the offspring of Ares, guards the spring of Ares.
+          pl: "U Apollodorosa źródła Aresa strzeże smok, którego niektórzy nazywają potomkiem tego boga."
         cites:
           - source: apollodorus
             work: library
@@ -1062,6 +1124,7 @@ myths:
       - id: dragon-2
         text:
           en: "[[glossary:cadmus|Cadmus]] comes to the place where Thebes is to stand and sends companions to this spring for water, but the dragon kills most of them."
+          pl: "[[glossary:cadmus|Kadmos]] przybywa na miejsce, w którym mają stanąć Teby, i posyła towarzyszy po wodę do tego źródła, ale smok zabija większość z nich."
         cites:
           - source: apollodorus
             work: library
@@ -1080,6 +1143,7 @@ myths:
       - id: dragon-3
         text:
           en: Cadmus kills it and, by the advice of Athena, sows its teeth.
+          pl: "Kadmos zabija smoka i za radą Ateny zasiewa jego zęby."
         cites:
           - source: apollodorus
             work: library
@@ -1096,6 +1160,7 @@ myths:
       - id: dragon-6
         text:
           en: Armed men rise from the ground and kill one another until only five are left.
+          pl: "Z ziemi wyrastają uzbrojeni mężczyźni i zabijają się nawzajem, aż zostaje ich tylko pięciu."
         cites:
           - source: apollodorus
             work: library
@@ -1118,6 +1183,7 @@ myths:
       - id: dragon-4
         text:
           en: To atone for the slaughter, Cadmus serves Ares for an “eternal year”, which was then as long as eight years.
+          pl: "Aby odpokutować za zabójstwo, Kadmos służy Aresowi przez „wieczny rok”, który trwał wtedy tyle co osiem lat."
         cites:
           - source: apollodorus
             work: library
@@ -1134,6 +1200,7 @@ myths:
       - id: dragon-5
         text:
           en: Afterwards Zeus gives him Harmonia, the daughter of Ares and Aphrodite, as his wife.
+          pl: "Potem Zeus daje mu za żonę Harmonię, córkę Aresa i Afrodyty."
         cites:
           - source: apollodorus
             work: library
@@ -1150,10 +1217,12 @@ myths:
   - id: trial
     title:
       en: The trial of Ares
+      pl: "Sąd nad Aresem"
     claims:
       - id: trial-1
         text:
           en: Apollodorus names a daughter of Ares, Alcippe, whose mother Agraulus is a daughter of Cecrops, the first king of Attica.
+          pl: "Apollodoros wymienia córkę Aresa, Alkippe, której matka, Agraulos, jest córką Kekropsa, pierwszego króla Attyki."
         cites:
           - source: apollodorus
             work: library
@@ -1181,6 +1250,7 @@ myths:
       - id: trial-2
         text:
           en: Halirrhothius, a son of Poseidon, tries to rape Alcippe, and Ares kills him.
+          pl: "Halirrotios, syn Posejdona, próbuje zgwałcić Alkippe, a Ares go zabija."
         cites:
           - source: apollodorus
             work: library
@@ -1197,6 +1267,7 @@ myths:
       - id: trial-3
         text:
           en: Poseidon accuses Ares, who is tried in the Areopagus before the twelve gods and acquitted.
+          pl: "Posejdon oskarża Aresa, który staje na Areopagu przed sądem dwunastu bogów i zostaje uniewinniony."
         cites:
           - source: apollodorus
             work: library
@@ -1213,6 +1284,7 @@ myths:
       - id: trial-4
         text:
           en: Frazer, the translator of Apollodorus, notes that the name Areopagus was commonly supposed to mean “the hill of Ares”.
+          pl: "Frazer, tłumacz Apollodorosa, zauważa, że nazwa Areopag miała, jak powszechnie sądzono, znaczyć „wzgórze Aresa”."
         cites:
           - source: edition-notes
             work: apollodorus-2
@@ -1233,6 +1305,7 @@ myths:
       - id: trial-5
         text:
           en: According to Smith's *Dictionary*, the name was believed to come from this trial.
+          pl: "Według *Słownika* Smitha wierzono, że nazwa ta pochodzi od tego sądu."
         cites:
           - source: smith
             passage: Ares
@@ -1250,10 +1323,12 @@ variants:
     of: child-harmonia
     title:
       en: The parents of Harmonia
+      pl: "Rodzice Harmonii"
     claims:
       - id: v-harmonia-1
         text:
           en: According to others, says Smith's *Dictionary*, Harmonia is not a daughter of Ares and Aphrodite, but of Zeus and Electra, a daughter of Atlas.
+          pl: "Według innych, mówi *Słownik* Smitha, Harmonia nie jest córką Aresa i Afrodyty, lecz Zeusa i Elektry, córki Atlasa."
         cites:
           - source: smith
             passage: Harmonia
@@ -1270,10 +1345,12 @@ variants:
     of: dragon-4
     title:
       en: How long Cadmus serves
+      pl: "Jak długo służy Kadmos"
     claims:
       - id: v-service-1
         text:
           en: Some, says Smith's *Dictionary*, tell that Cadmus had to serve only one year for killing the dragon, and not eight.
+          pl: "Niektórzy, mówi *Słownik* Smitha, podają, że za zabicie smoka Kadmos musiał służyć tylko rok, a nie osiem lat."
         cites:
           - source: smith
             passage: Cadmus
@@ -1297,12 +1374,32 @@ flags:
     date: 2026-12-24
     status: resolved
     answer: Each sentence keeps the names of its book, and the relatives list Panic and Fear. (standing rule of the owner, 2026-12-24)
+  - note: "The sons and companions of Ares in Polish. The English keeps three sets of names apart: Panic and Fear (Theogony), Terror and Rout (Iliad), Phobus and Deimos (Smith). Which Polish words? Recommended: Panika and Strach, Trwoga and Popłoch, Fobos and Deimos; and Niezgoda for Discord, the word that the page of Hera has for Strife. Popłoch is masculine, as „syn Aresa” needs; Dmochowski’s „Ucieczka” is feminine."
+    by: translator
+    lang: pl
+    date: 2026-12-24
+    status: resolved
+    answer: "These words are taken; later Greek pages follow them. (standing rule of the owner, 2026-12-24)"
+  - note: "Polish names that the guide does not list, besides those on the page of Aphrodite: Astyoche, Askalafos, Jalmenos, Agraulos, Alkippe, Halirrotios, Akamas, Trakowie, Tracja, Otos, Efialtes, Aloeus, Areopag, Elektra, Atlas. Which forms? Recommended: these, close to the Greek like the names on the finished pages; Astyoche, Alkippe and the woman’s name Agraulos are not declined."
+    by: translator
+    lang: pl
+    date: 2026-12-24
+    status: resolved
+    answer: "These forms are taken; later Greek pages follow them. (standing rule of the owner, 2026-12-24)"
 checked:
   en:
     date: 2026-12-24
     fingerprint: sha256:98a0b35371cadcb46118e9e812a060b887b39cccaaad4883ee47a164ac4b9011
+  pl:
+    date: 2026-12-24
+    fingerprint: sha256:52c32a69a71aadb81dd4de5f622fca28ee865fdef978276bb752a4c4aa4f8cf6
+    of: sha256:3b1c4f7b5810cf30a70c33eccf3871f765a151494b4798cd90f5a7d9de3f7dd0
 approvals:
   en:
     by: checks
     date: 2026-12-24
     fingerprint: sha256:98a0b35371cadcb46118e9e812a060b887b39cccaaad4883ee47a164ac4b9011
+  pl:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:52c32a69a71aadb81dd4de5f622fca28ee865fdef978276bb752a4c4aa4f8cf6

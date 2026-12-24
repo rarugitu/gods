@@ -2,12 +2,14 @@ id: achilles
 kind: person
 term:
   en: Achilles
+  pl: "Achilles"
 pantheons:
   - greek
 claims:
   - id: g1
     text:
       en: Achilles is the son of Peleus, a mortal, and the sea goddess Thetis.
+      pl: "Achilles jest synem Peleusa, śmiertelnika, i morskiej bogini Tetydy."
     cites:
       - source: iliad
         passage: "1.1–2"
@@ -30,6 +32,7 @@ claims:
   - id: g2
     text:
       en: He fights for the Achaeans in the war against [[glossary:troy|Troy]], and the *Iliad* sings of his wrath.
+      pl: "Walczy po stronie Achajów w wojnie z [[glossary:troy|Troją]], a *Iliada* opiewa jego gniew."
     cites:
       - source: iliad
         passage: "1.1–2"
@@ -56,6 +59,7 @@ claims:
   - id: g3
     text:
       en: In Apollodorus, Paris, a son of the Trojan king Priam, and [[greek/apollo|Apollo]] shoot him in the ankle with an arrow.
+      pl: "U Apollodorosa Parys, syn trojańskiego króla Priama, i [[greek/apollo|Apollo]] trafiają go strzałą w kostkę."
     cites:
       - source: apollodorus
         work: library
@@ -89,9 +93,18 @@ checked:
   en:
     date: 2026-12-24
     fingerprint: sha256:7b70e69db8c120c24bb577f7d7d44564b4542727f4ab2c7c97a77cc12ff3aae8
+  pl:
+    date: 2026-12-24
+    fingerprint: sha256:0c5b311a1b3c1e0112e67db0d3e71e4e2a29633e598cb66a8f301d99d873286f
+    of: sha256:f69e77712765f36d8060d5ca3776fbfa1d1cd45e6108f206e36877853f3b23e7
 approvals:
   en:
     by: checks
     date: 2026-12-24
     fingerprint: sha256:7b70e69db8c120c24bb577f7d7d44564b4542727f4ab2c7c97a77cc12ff3aae8
+    with: greek/hephaestus
+  pl:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:0c5b311a1b3c1e0112e67db0d3e71e4e2a29633e598cb66a8f301d99d873286f
     with: greek/hephaestus

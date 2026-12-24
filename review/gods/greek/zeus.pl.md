@@ -11,7 +11,7 @@ This sheet is the record of the language check of the **Polish** text. That chec
 - **Sentences:** 69 · **texts without a Polish form:** 0
 - **Notes of the language check:** 0 open · 3 answered
 - **Quotes shown on the Polish page:** 3
-- **Fingerprint of the Polish text:** `sha256:bc9394eb542f45099ec18d4efda97d6e413250e12255734e83c12b6a106c4908`
+- **Fingerprint of the Polish text:** `sha256:6c9e36b7d363bfcdcf1a44b4b63b03e157a62719f9c82c7b99ed849b0ff00e43`
 
 ## <a id="contents"></a>Contents
 
@@ -103,7 +103,7 @@ Notes of the language check on names, labels and the file:
 |---|---|---|
 | <a id="st-s1"></a>`s1` | Zeus is the king of the gods and the greatest among them. | Zeus jest królem bogów i największym spośród nich. |
 | <a id="st-s2"></a>`s2` | He is a son of Cronos and Rhea and the youngest of their children. | Jest synem Kronosa i Rei, najmłodszym z ich dzieci. |
-| <a id="st-s3"></a>`s3` | His sister Hera<sup>→ greek/hera, no page yet</sup> is his wife. | Za żonę ma swoją siostrę Herę<sup>→ greek/hera, no page yet</sup>. |
+| <a id="st-s3"></a>`s3` | His sister <ins>Hera</ins><sup>→ greek/hera</sup> is his wife. | Za żonę ma swoją siostrę <ins>Herę</ins><sup>→ greek/hera</sup>. |
 | <a id="st-s4"></a>`s4` | He reigns in the sky and holds the lightning and the thunderbolt. | Króluje w niebie i dzierży błyskawicę oraz piorun. |
 | <a id="st-s5"></a>`s5` | He overcomes his father Cronos by might, drives the Titans from heaven and shares out the honours of the gods. | Siłą pokonuje swego ojca Kronosa, wypędza Tytanów z nieba i rozdziela zaszczyty między bogów. |
 
@@ -154,7 +154,7 @@ Notes of the language check on names, labels and the file:
 | <a id="st-prometheus-2"></a>`prometheus-2` | For Zeus he sets out the white bones, covered with shining fat. | Dla Zeusa kładzie białe kości przykryte lśniącym tłuszczem. |
 | <a id="st-prometheus-3"></a>`prometheus-3` | Zeus sees the trick and from that time keeps fire from mortal men. | Zeus dostrzega podstęp i odtąd odmawia śmiertelnym ludziom ognia. |
 | <a id="st-prometheus-4"></a>`prometheus-4` | Prometheus steals fire for men in a hollow fennel stalk. | Prometeusz wykrada ogień dla ludzi w pustej łodydze kopru włoskiego. |
-| <a id="st-prometheus-5"></a>`prometheus-5` | As the price of fire, Zeus has Hephaestus<sup>→ greek/hephaestus, no page yet</sup> shape a maiden out of earth, in Hesiod's words "an evil thing for men". | Jako zapłatę za ogień Zeus każe Hefajstosowi<sup>→ greek/hephaestus, no page yet</sup> ulepić z ziemi dziewczynę, według słów Hezjoda „zło dla ludzi”. |
+| <a id="st-prometheus-5"></a>`prometheus-5` | As the price of fire, Zeus has <ins>Hephaestus</ins><sup>→ greek/hephaestus</sup> shape a maiden out of earth, in Hesiod's words "an evil thing for men". | Jako zapłatę za ogień Zeus każe <ins>Hefajstosowi</ins><sup>→ greek/hephaestus</sup> ulepić z ziemi dziewczynę, według słów Hezjoda „zło dla ludzi”. |
 | <a id="st-prometheus-6"></a>`prometheus-6` | In <em>Works and Days</em>, she is called Pandora because all who dwell on Olympus each give a gift. | W <em>Pracach i dniach</em> nosi ona imię Pandora, ponieważ każdy z mieszkańców Olimpu ofiarowuje dar. |
 | <a id="st-prometheus-7"></a>`prometheus-7` | The woman takes the lid off a great jar and scatters ills, hard toil and sicknesses, and only Hope remains inside. | Kobieta zdejmuje pokrywę z wielkiego dzbana i rozsiewa nieszczęścia, ciężki trud i choroby, a w środku zostaje tylko Nadzieja. |
 | <a id="st-prometheus-8"></a>`prometheus-8` | Zeus binds Prometheus in chains and sets on him an eagle that eats his liver. | Zeus zakuwa Prometeusza w łańcuchy i zsyła na niego orła, który zjada mu wątrobę. |
@@ -164,12 +164,12 @@ Notes of the language check on names, labels and the file:
 |   | English | Polish |
 |---|---|---|
 | <a id="st-athena-1"></a>`athena-1` | Zeus makes Metis, the wisest among gods and mortal men, his first wife. | Zeus bierze za pierwszą żonę Metydę, najmądrzejszą wśród bogów i śmiertelnych ludzi. |
-| <a id="st-athena-2"></a>`athena-2` | When she is about to bear Athena<sup>→ greek/athena, no page yet</sup>, Zeus deceives her with words and puts her in his own belly. | Gdy Metyda ma już urodzić Atenę<sup>→ greek/athena, no page yet</sup>, Zeus zwodzi ją słowami i umieszcza we własnym brzuchu. |
+| <a id="st-athena-2"></a>`athena-2` | When she is about to bear <ins>Athena</ins><sup>→ greek/athena</sup>, Zeus deceives her with words and puts her in his own belly. | Gdy Metyda ma już urodzić <ins>Atenę</ins><sup>→ greek/athena</sup>, Zeus zwodzi ją słowami i umieszcza we własnym brzuchu. |
 | <a id="st-athena-3"></a>`athena-3` | Earth and Heaven advise this, so that no other god shall be king in place of Zeus. | Radzą mu to Ziemia i Niebo, aby żaden inny bóg nie został królem w miejsce Zeusa. |
 | <a id="st-athena-4"></a>`athena-4` | After a daughter, Metis is destined to bear a son who will be king of gods and men. | Metydzie jest przeznaczone, że po córce urodzi syna, który będzie królem bogów i ludzi. |
 | <a id="st-athena-5"></a>`athena-5` | Zeus himself gives birth to Athena from his own head. | Zeus sam rodzi Atenę z własnej głowy. |
 | <a id="st-athena-6"></a>`athena-6` | In the <em>Homeric Hymns</em>, she springs from his head in arms of gold, shaking a sharp spear. | W <em>Hymnach homeryckich</em> wyskakuje ona z jego głowy w złotej zbroi, potrząsając ostrą włócznią. |
-| <a id="st-athena-7"></a>`athena-7` | Hera<sup>→ greek/hera, no page yet</sup>, angry with Zeus, bears Hephaestus without union with him. | Rozgniewana na Zeusa Hera<sup>→ greek/hera, no page yet</sup>, nie łącząc się z nim, rodzi Hefajstosa. |
+| <a id="st-athena-7"></a>`athena-7` | <ins>Hera</ins><sup>→ greek/hera</sup>, angry with Zeus, bears Hephaestus without union with him. | Rozgniewana na Zeusa <ins>Hera</ins><sup>→ greek/hera</sup>, nie łącząc się z nim, rodzi Hefajstosa. |
 | <a id="st-athena-8"></a>`athena-8` | Yet elsewhere the <em>Theogony</em> calls Zeus the father of the Limping God, and it calls Hephaestus the Lame One. | Gdzie indziej jednak <em>Teogonia</em> nazywa Zeusa ojcem Utykającego Boga, a Hefajstosa Kulawym. |
 
 ### Myth: The promise to Thetis
@@ -182,7 +182,7 @@ Notes of the language check on names, labels and the file:
 | <a id="st-thetis-7"></a>`thetis-7` | He then says that Hera already blames him for helping the Trojans. | Potem mówi, że Hera już teraz zarzuca mu wspieranie Trojan. |
 | <a id="st-thetis-3"></a>`thetis-3` | He says that no word of his can be recalled once he bows his head to it. | Mówi, że nie można cofnąć żadnego jego słowa, które potwierdzi skinieniem głowy. |
 | <a id="st-thetis-4"></a>`thetis-4` | He bows his head in assent, and great Olympus quakes. | Skłania głowę na znak zgody, a wielki Olimp drży.<br><br>**Flag, answered** (translator, 2026-12-24): Which Polish quote? Dmochowski’s \*Iliada\* has this passage (iliada 1.526–528, volume iliada-1, scan page 44), read on the page image: „To wyrzekł, i brwi zmarszczył niebios pan odwieczny, / Podniosły się na głowie nieśmiertelnej włosy, / Wstrząsł się Olimp, i całe zadrżały niebiosy.” The guide (section 9) prefers it. It needs a citation of its own, and the fingerprint of the English approval covers every citation, so adding it makes that approval and the verdict of this sentence stale. Until you decide, the Polish page shows our own translation of Murray, marked as ours. Note that Dmochowski has Zeus frown, not nod. Keep our translation, or take Dmochowski’s lines and approve the English again? **Answer:** Our own translation (owner, 2026-12-24). |
-| <a id="st-thetis-5"></a>`thetis-5` | Zeus wills victory for the Trojans, to give glory to Thetis and her son Achilles. | Zeus chce zwycięstwa Trojan, aby przysporzyć chwały Tetydzie i jej synowi Achillesowi. |
+| <a id="st-thetis-5"></a>`thetis-5` | Zeus wills victory for the Trojans, to give glory to Thetis and her son <ins>Achilles</ins><sup>→ glossary:achilles</sup>. | Zeus chce zwycięstwa Trojan, aby przysporzyć chwały Tetydzie i jej synowi <ins>Achillesowi</ins><sup>→ glossary:achilles</sup>. |
 
 ### Variant: v-birthplace
 
@@ -194,7 +194,7 @@ Notes of the language check on names, labels and the file:
 
 |   | English | Polish |
 |---|---|---|
-| <a id="st-v-birth-order-1"></a>`v-birth-order-1` | In the <em>Iliad</em>, Zeus is the elder brother of Poseidon<sup>→ greek/poseidon, no page yet</sup>. | W <em>Iliadzie</em> Zeus jest starszym bratem Posejdona<sup>→ greek/poseidon, no page yet</sup>. |
+| <a id="st-v-birth-order-1"></a>`v-birth-order-1` | In the <em>Iliad</em>, Zeus is the elder brother of <ins>Poseidon</ins><sup>→ greek/poseidon</sup>. | W <em>Iliadzie</em> Zeus jest starszym bratem <ins>Posejdona</ins><sup>→ greek/poseidon</sup>. |
 
 ### Variant: v-hephaestus
 
@@ -207,14 +207,14 @@ Notes of the language check on names, labels and the file:
 |   | English | Polish |
 |---|---|---|
 | <a id="st-v-lots-1"></a>`v-lots-1` | In the <em>Iliad</em>, Poseidon says that he, Zeus and Hades cast lots for their portions. | W <em>Iliadzie</em> Posejdon mówi, że wraz z Zeusem i Hadesem ciągnął losy o to, co któremu z nich przypadnie. |
-| <a id="st-v-lots-2"></a>`v-lots-2` | Zeus wins the sky, Poseidon the sea and Hades<sup>→ greek/hades, no page yet</sup> the murky darkness. | Zeusowi przypada niebo, Posejdonowi morze, a Hadesowi<sup>→ greek/hades, no page yet</sup> gęsty mrok. |
+| <a id="st-v-lots-2"></a>`v-lots-2` | Zeus wins the sky, Poseidon the sea and <ins>Hades</ins><sup>→ greek/hades</sup> the murky darkness. | Zeusowi przypada niebo, Posejdonowi morze, a <ins>Hadesowi</ins><sup>→ greek/hades</sup> gęsty mrok. |
 
 ### Variant: v-typhon
 
 |   | English | Polish |
 |---|---|---|
 | <a id="st-v-typhon-1"></a>`v-typhon-1` | In Apollodorus, the monster, there called Typhon, cuts the sinews of Zeus's hands and feet. | U Apollodorosa potwór, nazwany tam Tyfonem, przecina Zeusowi ścięgna rąk i stóp.<br><br>**Flag, answered** (checker, 2026-12-24): One verb. „Przecina … ścięgna” says that the sinews are cut through, and the next sentence then has them stolen back, which puzzles a Polish reader. In the passage Typhon severs the sinews and hides them in a bearskin (Apollodorus 1.6.3, scan page 113), so „wycina” (cuts out) would make the two sentences fit. It says a little more than the English “cuts”. Change „przecina” to „wycina”? Recommended: yes. **Answer:** Keep „przecina” (owner, 2026-12-24). |
-| <a id="st-v-typhon-2"></a>`v-typhon-2` | Hermes<sup>→ greek/hermes, no page yet</sup> and a companion steal the sinews back, and Zeus at last casts Mount Etna on Typhon. | Hermes<sup>→ greek/hermes, no page yet</sup> i jego towarzysz wykradają ścięgna z powrotem, a Zeus w końcu zrzuca na Tyfona górę Etnę. |
+| <a id="st-v-typhon-2"></a>`v-typhon-2` | <ins>Hermes</ins><sup>→ greek/hermes</sup> and a companion steal the sinews back, and Zeus at last casts Mount Etna on Typhon. | <ins>Hermes</ins><sup>→ greek/hermes</sup> i jego towarzysz wykradają ścięgna z powrotem, a Zeus w końcu zrzuca na Tyfona górę Etnę. |
 
 ## <a id="sec-citations"></a>Citations
 
@@ -396,7 +396,7 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 |   | English | Polish |
 |---|---|---|
 | <a id="g-aegis--g1"></a>`g1` | The aegis is a thing that <ins>Zeus</ins><sup>→ greek/zeus</sup> bears: it is fearful, gleams brightly and has a shaggy fringe. | Egida to rzecz, którą nosi <ins>Zeus</ins><sup>→ greek/zeus</sup>: budzi grozę, jasno lśni i ma kosmate frędzle. |
-| <a id="g-aegis--g2"></a>`g2` | The smith Hephaestus<sup>→ greek/hephaestus, no page yet</sup> gave it to Zeus for putting warriors to rout. | Kowal Hefajstos<sup>→ greek/hephaestus, no page yet</sup> dał ją Zeusowi, aby zmuszał nią wojowników do ucieczki. |
+| <a id="g-aegis--g2"></a>`g2` | The smith <ins>Hephaestus</ins><sup>→ greek/hephaestus</sup> gave it to Zeus for putting warriors to rout. | Kowal <ins>Hefajstos</ins><sup>→ greek/hephaestus</sup> dał ją Zeusowi, aby zmuszał nią wojowników do ucieczki. |
 | <a id="g-aegis--g3"></a>`g3` | In the <em>Iliad</em>, Zeus takes the aegis, thunders and shakes it. | W <em>Iliadzie</em> Zeus bierze egidę, grzmi i potrząsa nią. |
 
 ### <a id="g-olympus"></a>Olympus (`glossary:olympus`)
@@ -410,7 +410,7 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 |   | English | Polish |
 |---|---|---|
 | <a id="g-olympus--g1"></a>`g1` | Olympus is where the gods have their palaces. | Olimp to miejsce, w którym bogowie mają swoje pałace. |
-| <a id="g-olympus--g2"></a>`g2` | In the <em>Iliad</em>, Hera<sup>→ greek/hera, no page yet</sup> finds <ins>Zeus</ins><sup>→ greek/zeus</sup> sitting on its topmost peak, apart from the other gods. | W <em>Iliadzie</em> Hera<sup>→ greek/hera, no page yet</sup> zastaje <ins>Zeusa</ins><sup>→ greek/zeus</sup> siedzącego na najwyższym szczycie Olimpu, z dala od innych bogów. |
+| <a id="g-olympus--g2"></a>`g2` | In the <em>Iliad</em>, <ins>Hera</ins><sup>→ greek/hera</sup> finds <ins>Zeus</ins><sup>→ greek/zeus</sup> sitting on its topmost peak, apart from the other gods. | W <em>Iliadzie</em> <ins>Hera</ins><sup>→ greek/hera</sup> zastaje <ins>Zeusa</ins><sup>→ greek/zeus</sup> siedzącego na najwyższym szczycie Olimpu, z dala od innych bogów. |
 | <a id="g-olympus--g3"></a>`g3` | According to Smith's <em>Dictionary</em>, the Homeric poems place the gods on Mount Olympus in Thessaly. | Według <em>Słownika</em> Smitha poematy homeryckie umieszczają bogów na górze Olimp w Tesalii. |
 
 ### <a id="g-tartarus"></a>Tartarus (`glossary:tartarus`)
@@ -453,7 +453,7 @@ This review covers language and name forms only, so this fingerprint does not co
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `greek/zeus` | `pl` | `sha256:bc9394eb542f45099ec18d4efda97d6e413250e12255734e83c12b6a106c4908` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
+| `greek/zeus` | `pl` | `sha256:6c9e36b7d363bfcdcf1a44b4b63b03e157a62719f9c82c7b99ed849b0ff00e43` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 | `glossary:aegis` | `pl` | `sha256:270c22e6d80bf2a214613953c710abf6c7051d1f2c09820176599667ab5296c2`<br>recorded with `with: greek/zeus` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 | `glossary:olympus` | `pl` | `sha256:8261eff46c3a8005f3223fd55b9ba10f4214b1f827a983680a7e498234369b2e`<br>recorded with `with: greek/zeus` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 | `glossary:tartarus` | `pl` | `sha256:8baa76683f77e9d4a22f6362f64a29ece42ce06e264a084b6357ab9b2bbab8d2`<br>recorded with `with: greek/zeus` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |

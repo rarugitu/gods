@@ -12,7 +12,7 @@ This sheet is the record of the check of the **English** text: every statement w
 - **Flags:** 0 open · 7 answered
 - **Also:** 0 exempt sentences · 0 resting only on our own translation · 0 with a citation that quotes no passage
 - **Quoted passages:** 191; 191 found word for word on the cited scan page
-- **Fingerprint of the English text and its evidence:** `sha256:a623cfb8501f9f3094a3f0acc0fd77e6a5e44b089c3a21d4f193151c51ad1cf7`
+- **Fingerprint of the English text and its evidence:** `sha256:d7dae10786ca3a42be08c26318f3b3628dc675a581283ece541dd6db32371e4f`
 
 ## <a id="contents"></a>Contents
 
@@ -339,7 +339,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 #### <a id="st-child-ares"></a>`child-ares`
 
-<strong>Children: Ares<sup>→ greek/ares, no page yet</sup></strong>
+<strong>Children: Ares<sup>→ greek/ares</sup></strong>
 
 - Hesiod, *Theogony* 921–923, trans. Evelyn-White<br>source `hesiod` · rank 1 · group A · volume `hesiod-hymns` · [scan page 203](https://archive.org/details/hesiodhomerichym00hesi_0/page/n202/mode/1up) (printed 147)
 
@@ -351,7 +351,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 #### <a id="st-child-hephaestus"></a>`child-hephaestus`
 
-<strong>Children: Hephaestus<sup>→ greek/hephaestus, no page yet</sup></strong>
+<strong>Children: Hephaestus<sup>→ greek/hephaestus</sup></strong>
 
 - Hesiod, *Theogony* 927–929, trans. Evelyn-White<br>source `hesiod` · rank 1 · group A · volume `hesiod-hymns` · [scan page 203](https://archive.org/details/hesiodhomerichym00hesi_0/page/n202/mode/1up) (printed 147)
 
@@ -611,7 +611,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 #### <a id="st-marriage-6"></a>`marriage-6`
 
-<strong>She bears him Hebe, Ares<sup>→ greek/ares, no page yet</sup> and Eileithyia, the goddess of childbirth.</strong>
+<strong>She bears him Hebe, <ins>Ares</ins><sup>→ greek/ares</sup> and Eileithyia, the goddess of childbirth.</strong>
 
 - Hesiod, *Theogony* 921–923, trans. Evelyn-White<br>source `hesiod` · rank 1 · group A · volume `hesiod-hymns` · [scan page 203](https://archive.org/details/hesiodhomerichym00hesi_0/page/n202/mode/1up) (printed 147)
 
@@ -631,7 +631,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 #### <a id="st-anger-1"></a>`anger-1`
 
-<strong>Angry and at odds with Zeus, Hera bears Hephaestus<sup>→ greek/hephaestus, no page yet</sup> without union with him.</strong>
+<strong>Angry and at odds with Zeus, Hera bears <ins>Hephaestus</ins><sup>→ greek/hephaestus</sup> without union with him.</strong>
 
 - Hesiod, *Theogony* 927–929, trans. Evelyn-White<br>source `hesiod` · rank 1 · group A · volume `hesiod-hymns` · [scan page 203](https://archive.org/details/hesiodhomerichym00hesi_0/page/n202/mode/1up) (printed 147)
 
@@ -691,7 +691,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 #### <a id="st-anger-4"></a>`anger-4`
 
-<strong>In the <em>Homeric Hymns</em>, Hera complains to the gods that Zeus has given birth to Athena<sup>→ greek/athena, no page yet</sup> apart from her.</strong>
+<strong>In the <em>Homeric Hymns</em>, Hera complains to the gods that Zeus has given birth to <ins>Athena</ins><sup>→ greek/athena</sup> apart from her.</strong>
 
 - *Homeric Hymns* 3\.309–315, trans. Evelyn-White<br>source `homeric-hymns` · rank 6 · group A · volume `hesiod-hymns` · [scan page 403](https://archive.org/details/hesiodhomerichym00hesi_0/page/n402/mode/1up) (printed 347)
 
@@ -751,7 +751,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 #### <a id="st-anger-7"></a>`anger-7`
 
-<strong>She gives him to a she-dragon, whom Apollo<sup>→ greek/apollo, no page yet</sup> later kills with his bow.</strong>
+<strong>She gives him to a she-dragon, whom <ins>Apollo</ins><sup>→ greek/apollo</sup> later kills with his bow.</strong>
 
 - *Homeric Hymns* 3\.353–358, trans. Evelyn-White<br>source `homeric-hymns` · rank 6 · group A · volume `hesiod-hymns` · [scan page 405](https://archive.org/details/hesiodhomerichym00hesi_0/page/n404/mode/1up) (printed 349)
 
@@ -809,7 +809,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 #### <a id="st-io-3"></a>`io-3`
 
-<strong>Hera asks for the cow and sets Argus the All-seeing to guard it.</strong>
+<strong>Hera asks for the cow and sets <ins>Argus</ins><sup>→ glossary:argus</sup> the All-seeing to guard it.</strong>
 
 - Apollodorus, *The Library* 2\.1.3, trans. Frazer<br>source `apollodorus` · rank 7 · group A · volume `apollodorus-1` · [scan page 199](https://archive.org/details/apollodoruslibra01apol/page/n196/mode/1up) (printed 133)
 
@@ -821,7 +821,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 #### <a id="st-io-4"></a>`io-4`
 
-<strong>Zeus orders Hermes<sup>→ greek/hermes, no page yet</sup> to steal the cow, and Hermes kills Argus with a stone.</strong>
+<strong>Zeus orders <ins>Hermes</ins><sup>→ greek/hermes</sup> to steal the cow, and Hermes kills Argus with a stone.</strong>
 
 - Apollodorus, *The Library* 2\.1.3, trans. Frazer<br>source `apollodorus` · rank 7 · group A · volume `apollodorus-1` · [scan page 199](https://archive.org/details/apollodoruslibra01apol/page/n196/mode/1up) (printed 133)
 
@@ -1069,7 +1069,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 #### <a id="st-troy-1"></a>`troy-1`
 
-<strong>Strife throws an apple as a prize of beauty, for which Hera, Athena and Aphrodite<sup>→ greek/aphrodite, no page yet</sup> contend.</strong>
+<strong>Strife throws an apple as a prize of beauty, for which Hera, Athena and <ins>Aphrodite</ins><sup>→ greek/aphrodite</sup> contend.</strong>
 
 - Apollodorus, *Epitome* 3\.2, trans. Frazer<br>source `apollodorus` · rank 7 · group A · volume `apollodorus-2` · [scan page 185](https://archive.org/details/apollodoruslibra02apol/page/n184/mode/1up) (printed 173)
 
@@ -1399,7 +1399,7 @@ Main version: rank 2 (`iliad`). This variant: rank 6 (`homeric-hymns`). ✅ The 
 
 ### <a id="var-v-hephaestus"></a>Variant `v-hephaestus`: The father of Hephaestus
 
-Differs from [`anger-1`](#st-anger-1) (Myth: Hephaestus and Typhaon): Angry and at odds with Zeus, Hera bears Hephaestus<sup>→ greek/hephaestus, no page yet</sup> without union with him.
+Differs from [`anger-1`](#st-anger-1) (Myth: Hephaestus and Typhaon): Angry and at odds with Zeus, Hera bears <ins>Hephaestus</ins><sup>→ greek/hephaestus</sup> without union with him.
 
 Main version: rank 1 (`hesiod`). This variant: rank 1 (`hesiod`). Both rest on the same source.
 
@@ -1755,6 +1755,7 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 Entries this page links to that are reviewed on another sheet:
 
 - [`glossary:titans`](zeus.en.md#g-titans) Titans: approved by the owner on 2026-12-24
+- [`glossary:argus`](hermes.en.md#g-argus) Argus: approved by the checks on 2026-12-24
 - [`glossary:olympus`](zeus.en.md#g-olympus) Olympus: approved by the owner on 2026-12-24
 
 <sub>[↑ contents](#contents)</sub>
@@ -1781,7 +1782,7 @@ The fingerprint does not cover the checker's verdicts and the flags: they are no
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `greek/hera` | `en` | `sha256:a623cfb8501f9f3094a3f0acc0fd77e6a5e44b089c3a21d4f193151c51ad1cf7` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
+| `greek/hera` | `en` | `sha256:d7dae10786ca3a42be08c26318f3b3628dc675a581283ece541dd6db32371e4f` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 | `glossary:heracles` | `en` | `sha256:bd7e05b5d55a9ae937866d466a737f3831845437a168ba6e3c5c864e70e14bdc`<br>recorded with `with: greek/hera` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 | `glossary:troy` | `en` | `sha256:0030f514c03bd7f970c9e79f776d65e481fd2035937898e8cc0d8e6a7f292ae2`<br>recorded with `with: greek/hera` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 | `image:hera-drachm-chicago` | `en` | `sha256:ce1b83de7bb773d97acc28afda0579af1ba5b38c327c4c144521840ace083b19` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |

@@ -11,7 +11,7 @@ This sheet is the record of the language check of the **Polish** text. That chec
 - **Sentences:** 59 · **texts without a Polish form:** 0
 - **Notes of the language check:** 0 open · 1 answered
 - **Quotes shown on the Polish page:** 2
-- **Fingerprint of the Polish text:** `sha256:446c5e4d02a4871253a718b1077045cabc949e09bc0659cdb22afb7206d6f831`
+- **Fingerprint of the Polish text:** `sha256:7437fa9ad2d8e738b649bfd0161f76017ac6e2555cb73e77a062190e772f646f`
 
 ## <a id="contents"></a>Contents
 
@@ -155,7 +155,7 @@ Notes of the language check on names, labels and the file:
 | <a id="st-troy-3"></a>`troy-3` | When <ins>Odysseus</ins><sup>→ glossary:odysseus</sup> brings the girl back with a sacrifice, the god hears her father's prayer to end the plague. | Gdy <ins>Odyseusz</ins><sup>→ glossary:odysseus</sup> odwozi dziewczynę wraz z ofiarą, bóg wysłuchuje modlitwy jej ojca o koniec zarazy. |
 | <a id="st-troy-4"></a>`troy-4` | Hidden in mist, he strikes the Achaean Patroclus from behind, and Hector then kills Patroclus. | Ukryty we mgle, uderza od tyłu Achaja Patroklesa, którego potem zabija Hektor. |
 | <a id="st-troy-5"></a>`troy-5` | When the gods fight one another, he tells <ins>Poseidon</ins><sup>→ greek/poseidon</sup> that it would be senseless to fight him for the sake of mortals. | Gdy bogowie walczą między sobą, Apollo mówi <ins>Posejdonowi</ins><sup>→ greek/poseidon</sup>, że byłoby bezsensem walczyć z nim ze względu na śmiertelnych. |
-| <a id="st-troy-6"></a>`troy-6` | When Hector flees from the warrior Achilles, Apollo gives him strength until his fate sinks in the scales of Zeus. | Gdy Hektor ucieka przed wojownikiem Achillesem, Apollo dodaje mu sił, aż na wadze Zeusa opada szala z jego losem. |
+| <a id="st-troy-6"></a>`troy-6` | When Hector flees from the warrior <ins>Achilles</ins><sup>→ glossary:achilles</sup>, Apollo gives him strength until his fate sinks in the scales of Zeus. | Gdy Hektor ucieka przed wojownikiem <ins>Achillesem</ins><sup>→ glossary:achilles</sup>, Apollo dodaje mu sił, aż na wadze Zeusa opada szala z jego losem. |
 | <a id="st-troy-7"></a>`troy-7` | The dying Hector foretells to Achilles that Apollo and Paris, another son of Priam, will kill him at the Scaean gate. | Umierający Hektor przepowiada Achillesowi, że Apollo i Parys, inny syn Priama, zabiją go przy Bramie Skajskiej. |
 | <a id="st-troy-8"></a>`troy-8` | In Apollodorus, their arrow hits Achilles in the ankle. | U Apollodorosa ich strzała trafia Achillesa w kostkę. |
 
@@ -352,7 +352,7 @@ This review covers language and name forms only, so this fingerprint does not co
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `greek/apollo` | `pl` | `sha256:446c5e4d02a4871253a718b1077045cabc949e09bc0659cdb22afb7206d6f831` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
+| `greek/apollo` | `pl` | `sha256:7437fa9ad2d8e738b649bfd0161f76017ac6e2555cb73e77a062190e772f646f` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 | `glossary:asclepius` | `pl` | `sha256:1051561507bb5b0e4293e98a1c1c22c657261bd5027673875cac74169b6c4005`<br>recorded with `with: greek/apollo` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 | `glossary:delos` | `pl` | `sha256:c6c0efe33adbd1e7f5f69fe5f1f15e1f96bcc4de192e46018d1e8979b561734c`<br>recorded with `with: greek/apollo` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 | `glossary:delphi` | `pl` | `sha256:2a135310c1b5ed723f4dd2903cb43f359553d89f35418c2d5595a0082cc61476`<br>recorded with `with: greek/apollo` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |

@@ -1045,8 +1045,8 @@ myths:
           fingerprint: sha256:2a55fdf543c15734
       - id: sent-3
         text:
-          en: "In the *Iliad*, king Priam of [[glossary:troy|Troy]] goes to his enemies, the Achaeans, to ransom his son Hector from Achilles, who killed him."
-          pl: "W *Iliadzie* Priam, król [[glossary:troy|Troi]], udaje się do swoich nieprzyjaciół, Achajów, by wykupić syna, Hektora, od Achillesa, który go zabił."
+          en: "In the *Iliad*, king Priam of [[glossary:troy|Troy]] goes to his enemies, the Achaeans, to ransom his son Hector from [[glossary:achilles|Achilles]], who killed him."
+          pl: "W *Iliadzie* Priam, król [[glossary:troy|Troi]], udaje się do swoich nieprzyjaciół, Achajów, by wykupić syna, Hektora, od [[glossary:achilles|Achillesa]], który go zabił."
         cites:
           - source: iliad
             passage: "24.485–502"
@@ -1066,7 +1066,7 @@ myths:
         check:
           verdict: supported
           date: 2026-12-24
-          fingerprint: sha256:27524726944812b5
+          fingerprint: sha256:ec959e21c7711213
         flags:
           - note: "This sentence and sent-4 say “the Greeks” and “no Greek”, where the lines have the Achaeans and the Danaans; the other Greek pages say “the Achaeans” when they tell the Iliad. Recommended: “king Priam of Troy goes to his enemies, the Achaeans, to ransom his son Hector from Achilles, who killed him” here, with the second citation widened to Iliad 24.677–684 (“amid foemen”), and “no Achaean sees him” in sent-4."
             by: checker
@@ -1382,8 +1382,8 @@ variants:
     claims:
       - id: v-divination-1
         text:
-          en: In Apollodorus, Apollo offers Hermes his golden wand for a shepherd's pipe that Hermes has made.
-          pl: "U Apollodorosa Apollo proponuje Hermesowi swoją złotą różdżkę za pasterską piszczałkę, którą Hermes zrobił."
+          en: In Apollodorus, Apollo offers Hermes his [[glossary:golden-wand|golden wand]] for a shepherd's pipe that Hermes has made.
+          pl: "U Apollodorosa Apollo proponuje Hermesowi swoją [[glossary:golden-wand|złotą różdżkę]] za pasterską piszczałkę, którą Hermes zrobił."
         cites:
           - source: apollodorus
             work: library
@@ -1398,7 +1398,7 @@ variants:
         check:
           verdict: supported
           date: 2026-12-24
-          fingerprint: sha256:421e335e54e58e9d
+          fingerprint: sha256:f68fdabe805eeeef
       - id: v-divination-2
         text:
           en: Hermes wants the art of divination as well, so he gives the pipe and learns to divine by pebbles.
@@ -1512,17 +1512,17 @@ flags:
 checked:
   en:
     date: 2026-12-24
-    fingerprint: sha256:a4de91ba435fc06b860cde913da1a8a968548ed1a716d5c2e03bc6890d55881d
+    fingerprint: sha256:21245cdb601458862b5e285c1178c72cb79e6e607df10a37777fea22538824fb
   pl:
     date: 2026-12-24
-    fingerprint: sha256:87c4ff31906dcf147d4f07922b8fc03aadf2a7687590c22094c58ba1b0a93df4
-    of: sha256:ae8b970f590d87ad1dcdfc41fc57412e44da9b966eed121fc5f9aee1de1c1cc5
+    fingerprint: sha256:c5c49b1b5ab6be004b0884b1d22585c051302ba6a884521eb35795b3eee7e3cb
+    of: sha256:d7956261e27d4632a7f2e40d89bc1ea08b7bee6cfe6a90f66da29398b84edae2
 approvals:
   en:
     by: checks
     date: 2026-12-24
-    fingerprint: sha256:a4de91ba435fc06b860cde913da1a8a968548ed1a716d5c2e03bc6890d55881d
+    fingerprint: sha256:21245cdb601458862b5e285c1178c72cb79e6e607df10a37777fea22538824fb
   pl:
     by: checks
     date: 2026-12-24
-    fingerprint: sha256:87c4ff31906dcf147d4f07922b8fc03aadf2a7687590c22094c58ba1b0a93df4
+    fingerprint: sha256:c5c49b1b5ab6be004b0884b1d22585c051302ba6a884521eb35795b3eee7e3cb

@@ -12,7 +12,7 @@ This sheet is the record of the check of the **English** text: every statement w
 - **Flags:** 0 open · 6 answered
 - **Also:** 0 exempt sentences · 0 resting only on our own translation · 0 with a citation that quotes no passage
 - **Quoted passages:** 166; 166 found word for word on the cited scan page
-- **Fingerprint of the English text and its evidence:** `sha256:26c6042f06854a82cf2636ddaa08e38b12256e2516e5a4f2faffec2987c1e67f`
+- **Fingerprint of the English text and its evidence:** `sha256:46fbe5c371863284df14189ec937962812d3feec93baa84858a6a7d2ff98b1e7`
 
 ## <a id="contents"></a>Contents
 
@@ -1164,7 +1164,9 @@ Belongs to the variant [`v-mother`](#var-v-mother), not to the main version.
 
   ✅ Found word for word on scan page 453.
 
-  **Shown on the English page** as it stands.
+  **Shown on the English page in these words**; where they differ from the stored text they are bold:
+
+  > <strong>\[P\]itiful</strong> creatures, that like unto leaves are now full of flaming life, eating the fruit of the field, and now again pine away and perish.
 
 - Homer, *Iliada* 21\.465–476, trans. Dmochowski<br>source `iliada` · rank 3 · group A · volume `iliada-2` · [scan page 258](https://polona.pl/item-view/422bd1c0-8a38-41fc-9d24-1e76de63daf8?page=258) (printed 251)
 
@@ -1180,7 +1182,7 @@ Belongs to the variant [`v-mother`](#var-v-mother), not to the main version.
 
 #### <a id="st-troy-6"></a>`troy-6`
 
-<strong>When Hector flees from the warrior Achilles, Apollo gives him strength until his fate sinks in the scales of Zeus.</strong>
+<strong>When Hector flees from the warrior <ins>Achilles</ins><sup>→ glossary:achilles</sup>, Apollo gives him strength until his fate sinks in the scales of Zeus.</strong>
 
 - Homer, *Iliad* 22\.188–221, trans. Murray<br>source `iliad` · rank 2 · group A · volume `iliad-2` · [scan page 479](https://archive.org/details/in.ernet.dli.2015.57762/page/n479/mode/1up) (printed 469), [scan page 481](https://archive.org/details/in.ernet.dli.2015.57762/page/n481/mode/1up) (printed 471)
 
@@ -1587,6 +1589,7 @@ Entries this page links to that are reviewed on another sheet:
 - [`glossary:cyclopes`](hades.en.md#g-cyclopes) Cyclopes: approved by the checks on 2026-12-24
 - [`glossary:tartarus`](zeus.en.md#g-tartarus) Tartarus: approved by the owner on 2026-12-24
 - [`glossary:odysseus`](poseidon.en.md#g-odysseus) Odysseus: approved by the checks on 2026-12-24
+- [`glossary:achilles`](hephaestus.en.md#g-achilles) Achilles: approved by the checks on 2026-12-24
 
 <sub>[↑ contents](#contents)</sub>
 
@@ -1616,7 +1619,7 @@ The fingerprint does not cover the checker's verdicts and the flags: they are no
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `greek/apollo` | `en` | `sha256:26c6042f06854a82cf2636ddaa08e38b12256e2516e5a4f2faffec2987c1e67f` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
+| `greek/apollo` | `en` | `sha256:46fbe5c371863284df14189ec937962812d3feec93baa84858a6a7d2ff98b1e7` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 | `glossary:asclepius` | `en` | `sha256:810c8d1df0cc4eeb768909085706dac18508f3cc2bd64007876ee8cb39d837ff`<br>recorded with `with: greek/apollo` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 | `glossary:delos` | `en` | `sha256:f68debcfb1c231600e7a3576a40bbb486f59b7630d5b6bf2087564eb9e3a6efe`<br>recorded with `with: greek/apollo` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 | `glossary:delphi` | `en` | `sha256:1226f3003c63bb4e97cdf10177461a0ea4de9957cb5c7c6fdfa4adb3165222d0`<br>recorded with `with: greek/apollo` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |

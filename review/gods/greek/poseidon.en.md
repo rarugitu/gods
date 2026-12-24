@@ -12,7 +12,7 @@ This sheet is the record of the check of the **English** text: every statement w
 - **Flags:** 0 open · 4 answered
 - **Also:** 0 exempt sentences · 0 resting only on our own translation · 0 with a citation that quotes no passage
 - **Quoted passages:** 236; 236 found word for word on the cited scan page
-- **Fingerprint of the English text and its evidence:** `sha256:940f381390b7bc4ec45e74e5e6fbb7c5c62f76851ff66446baee3d0920c92431`
+- **Fingerprint of the English text and its evidence:** `sha256:ba888a8620048f740f566045617470f1c597284aff3c19f231273adea76f69ff`
 
 ## <a id="contents"></a>Contents
 
@@ -991,7 +991,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 #### <a id="st-attica-4"></a>`attica-4`
 
-<strong>Athena<sup>→ greek/athena, no page yet</sup> comes after him and plants an olive tree, with Cecrops as her witness.</strong>
+<strong><ins>Athena</ins><sup>→ greek/athena</sup> comes after him and plants an olive tree, with Cecrops as her witness.</strong>
 
 - Apollodorus, *The Library* 3\.14.1, trans. Frazer<br>source `apollodorus` · rank 7 · group A · volume `apollodorus-2` · [scan page 91](https://archive.org/details/apollodoruslibra02apol/page/n90/mode/1up) (printed 79)
 
@@ -1079,7 +1079,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 #### <a id="st-horses-2"></a>`horses-2`
 
-<strong>When the warrior Perseus cuts off her head, their children Chrysaor and the horse <ins>Pegasus</ins><sup>→ glossary:pegasus</sup> spring forth.</strong>
+<strong>When the warrior <ins>Perseus</ins><sup>→ glossary:perseus</sup> cuts off her head, their children Chrysaor and the horse <ins>Pegasus</ins><sup>→ glossary:pegasus</sup> spring forth.</strong>
 
 - Hesiod, *Theogony* 280–281, trans. Evelyn-White<br>source `hesiod` · rank 1 · group A · volume `hesiod-hymns` · [scan page 155](https://archive.org/details/hesiodhomerichym00hesi_0/page/n154/mode/1up) (printed 99), [scan page 157](https://archive.org/details/hesiodhomerichym00hesi_0/page/n156/mode/1up) (printed 101)
 
@@ -1153,7 +1153,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 #### <a id="st-walls-1"></a>`walls-1`
 
-<strong>In the <em>Iliad</em>, Poseidon recalls how Zeus bade him and Apollo<sup>→ greek/apollo, no page yet</sup> serve Laomedon of <ins>Troy</ins><sup>→ glossary:troy</sup> for a year at a fixed wage.</strong>
+<strong>In the <em>Iliad</em>, Poseidon recalls how Zeus bade him and <ins>Apollo</ins><sup>→ greek/apollo</sup> serve Laomedon of <ins>Troy</ins><sup>→ glossary:troy</sup> for a year at a fixed wage.</strong>
 
 - Homer, *Iliad* 21\.435–445, trans. Murray<br>source `iliad` · rank 2 · group A · volume `iliad-2` · [scan page 451](https://archive.org/details/in.ernet.dli.2015.57762/page/n451/mode/1up) (printed 441)
 
@@ -2232,6 +2232,7 @@ Entries this page links to that are reviewed on another sheet:
 - [`glossary:titans`](zeus.en.md#g-titans) Titans: approved by the owner on 2026-12-24
 - [`glossary:cyclopes`](hades.en.md#g-cyclopes) Cyclopes: approved by the checks on 2026-12-24
 - [`glossary:tartarus`](zeus.en.md#g-tartarus) Tartarus: approved by the owner on 2026-12-24
+- [`glossary:perseus`](athena.en.md#g-perseus) Perseus: approved by the checks on 2026-12-24
 - [`glossary:troy`](hera.en.md#g-troy) Troy: approved by the checks on 2026-12-24
 - [`glossary:heracles`](hera.en.md#g-heracles) Heracles: approved by the checks on 2026-12-24
 - [`glossary:olympus`](zeus.en.md#g-olympus) Olympus: approved by the owner on 2026-12-24
@@ -2250,7 +2251,7 @@ The fingerprint does not cover the checker's verdicts and the flags: they are no
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `greek/poseidon` | `en` | `sha256:940f381390b7bc4ec45e74e5e6fbb7c5c62f76851ff66446baee3d0920c92431` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
+| `greek/poseidon` | `en` | `sha256:ba888a8620048f740f566045617470f1c597284aff3c19f231273adea76f69ff` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 | `glossary:medusa` | `en` | `sha256:501aae193331b43cf474bbce31170f94227d8cc4c270f3141553a0a4d9c35b4a`<br>recorded with `with: greek/poseidon` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 | `glossary:odysseus` | `en` | `sha256:e5eb6845326d019b2649f58f14f088643f47a5c1def818716a3ff561d82a0299`<br>recorded with `with: greek/poseidon` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 | `glossary:pegasus` | `en` | `sha256:915bd4153b3a7fbafacf41f38ecbcb23d63c96c0d8de3490742cd70acaf852d7`<br>recorded with `with: greek/poseidon` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |

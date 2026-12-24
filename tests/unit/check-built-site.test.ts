@@ -445,6 +445,28 @@ test("before the release a text of the content fails wherever it stands", () => 
   }
 });
 
+test("the name of the touch icon is no text of the content, the words in it are", () => {
+  const apple = { text: "apple", key: "mock/testus", kind: "label" } as const;
+  const icon = '<link rel="apple-touch-icon" href="/apple-touch-icon.png">';
+  const clean = site({
+    "index.html": page("Numina", icon),
+    "apple-touch-icon.png": "picture",
+  });
+  assert.deepEqual(findTexts(clean, [apple]), []);
+  for (const [file, content] of [
+    ["index.html", page("An apple", icon)],
+    ["index.html", page("Numina", '<link rel="apple-touch" href="/x.png">')],
+    ["images/apple.webp", "picture"],
+    ["en/apple-touch-icon-apple.html", page("Numina")],
+  ] as const) {
+    const problems = findTexts(site({ [file]: content }), [apple]);
+    assert.deepEqual(
+      problems.map((problem) => problem.file),
+      [file],
+    );
+  }
+});
+
 test("a public build with a mark of the draft preview fails", () => {
   const banner = site({
     ...COMING_SOON,

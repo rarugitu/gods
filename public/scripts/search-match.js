@@ -148,6 +148,19 @@ function isNear(field, words) {
 }
 
 /**
+ * What a word costs that a field holds: the less, the better. What the page
+ * is, its mythology above all, says where to look and not what for: the name
+ * of a god beside that of a mythology wants the god, and not the page about
+ * the mythology that names the god in its text. So it comes right after the
+ * page's own name.
+ * @param {Field} field
+ * @param {number} how 0 for the whole word, 1 for the beginning of one
+ */
+function cost(field, how) {
+  return (field.beside ? 1 : field.tier * 2) + how;
+}
+
+/**
  * The entries that hold every word of a query, the best first: a name comes
  * before a fact, a fact before the text, and a whole word before the
  * beginning of one. What is equally good keeps the order of the index. One
@@ -174,7 +187,7 @@ export function find(index, query) {
       for (const field of fields) {
         if (namesOnly && field.tier > 1) continue;
         const how = fit(field, word);
-        if (how >= 0) best = Math.min(best, field.tier * 2 + how);
+        if (how >= 0) best = Math.min(best, cost(field, how));
       }
       if (best === Infinity) {
         everyWord = false;

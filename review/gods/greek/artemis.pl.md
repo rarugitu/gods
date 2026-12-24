@@ -11,7 +11,7 @@ This sheet is the record of the language check of the **Polish** text. That chec
 - **Sentences:** 51 · **texts without a Polish form:** 0
 - **Notes of the language check:** 0 open · 3 answered
 - **Quotes shown on the Polish page:** 1
-- **Fingerprint of the Polish text:** `sha256:2b499fcd0eafaef74fcc96da94e873f05be7e9cb60aead8b0c15584b423dc357`
+- **Fingerprint of the Polish text:** `sha256:7a68d69d4cc99c99030643b3e67cacf8fabda385acccb7f8145fbfacae975e5b`
 
 ## <a id="contents"></a>Contents
 
@@ -90,7 +90,7 @@ Notes of the language check on names, labels and the file:
 |---|---|---|
 | <a id="st-huntress-1"></a>`huntress-1` | In the <em>Homeric Hymns</em>, Leto bears Artemis in Ortygia, but her brother on the island of <ins>Delos</ins><sup>→ glossary:delos</sup>. | W <em>Hymnach homeryckich</em> Leto rodzi Artemidę w Ortygii, a jej brata na wyspie <ins>Delos</ins><sup>→ glossary:delos</sup>. |
 | <a id="st-huntress-2"></a>`huntress-2` | She grows up together with him. | Artemida dorasta razem z nim. |
-| <a id="st-huntress-3"></a>`huntress-3` | Aphrodite<sup>→ greek/aphrodite, no page yet</sup>, who rouses passion even in the gods, can never win her for love. | Afrodyta<sup>→ greek/aphrodite, no page yet</sup>, która nawet w bogach budzi namiętność, nigdy nie potrafi skłonić jej do miłości. |
+| <a id="st-huntress-3"></a>`huntress-3` | <ins>Aphrodite</ins><sup>→ greek/aphrodite</sup>, who rouses passion even in the gods, can never win her for love. | <ins>Afrodyta</ins><sup>→ greek/aphrodite</sup>, która nawet w bogach budzi namiętność, nigdy nie potrafi skłonić jej do miłości. |
 | <a id="st-huntress-4"></a>`huntress-4` | Artemis loves archery, the lyre, dancing, shady woods and the cities of upright people. | Artemida kocha łucznictwo, lirę, taniec, cieniste lasy i miasta prawych ludzi. |
 | <a id="st-huntress-5"></a>`huntress-5` | When she hunts, the mountain tops tremble, the woods echo with the cries of the beasts, and the earth quakes. | Gdy poluje, drżą szczyty gór, lasy rozbrzmiewają krzykiem zwierząt, a ziemia się trzęsie. |
 | <a id="st-huntress-6"></a>`huntress-6` | Afterwards she hangs up her bow in her brother's house at <ins>Delphi</ins><sup>→ glossary:delphi</sup> and leads the dance of the Muses and the Graces, daughters of Zeus. | Potem wiesza łuk w domu swojego brata w <ins>Delfach</ins><sup>→ glossary:delphi</sup> i prowadzi taniec Muz i Charyt, córek Zeusa. |
@@ -100,7 +100,7 @@ Notes of the language check on names, labels and the file:
 
 |   | English | Polish |
 |---|---|---|
-| <a id="st-boar-1"></a>`boar-1` | In the <em>Iliad</em>, old Phoenix tells the warrior Achilles how King Oeneus of Calydon angers Artemis. | W <em>Iliadzie</em> stary Fojniks opowiada wojownikowi Achillesowi, jak Ojneus, król Kalidonu, wzbudza gniew Artemidy. |
+| <a id="st-boar-1"></a>`boar-1` | In the <em>Iliad</em>, old Phoenix tells the warrior <ins>Achilles</ins><sup>→ glossary:achilles</sup> how King Oeneus of Calydon angers Artemis. | W <em>Iliadzie</em> stary Fojniks opowiada wojownikowi <ins>Achillesowi</ins><sup>→ glossary:achilles</sup>, jak Ojneus, król Kalidonu, wzbudza gniew Artemidy. |
 | <a id="st-boar-2"></a>`boar-2` | He gives the other gods rich offerings, but her no first fruits of his harvest, whether he forgets it or does not notice. | Innym bogom składa on bogate ofiary, ale jej nie daje pierwocin ze swoich zbiorów – albo o tym zapomina, albo tego nie zauważa. |
 | <a id="st-boar-3"></a>`boar-3` | So she sends a fierce wild boar, which tears up many tall trees in his orchard. | Dlatego bogini nasyła srogiego dzika, który wyrywa z ziemi wiele wysokich drzew w jego sadzie. |
 | <a id="st-boar-4"></a>`boar-4` | His son Meleager gathers huntsmen and hounds from many cities and kills it. | Syn Ojneusa, Meleager, zbiera łowców i psy z wielu miast i zabija dzika. |
@@ -177,7 +177,7 @@ Notes of the language check on names, labels and the file:
 
 |   | English | Polish |
 |---|---|---|
-| <a id="st-v-actaeon-1"></a>`v-actaeon-1` | The writer Acusilaus, whom Apollodorus names, says that Actaeon died because Zeus was angry with him for wooing Semele, the mother of Dionysus<sup>→ greek/dionysus, no page yet</sup>. | Pisarz Akuzilaos, którego wymienia Apollodoros, mówi, że Akteon zginął, ponieważ Zeus rozgniewał się na niego za zaloty do Semele, matki Dionizosa<sup>→ greek/dionysus, no page yet</sup>. |
+| <a id="st-v-actaeon-1"></a>`v-actaeon-1` | The writer Acusilaus, whom Apollodorus names, says that Actaeon died because Zeus was angry with him for wooing <ins>Semele</ins><sup>→ glossary:semele</sup>, the mother of <ins>Dionysus</ins><sup>→ greek/dionysus</sup>. | Pisarz Akuzilaos, którego wymienia Apollodoros, mówi, że Akteon zginął, ponieważ Zeus rozgniewał się na niego za zaloty do <ins>Semele</ins><sup>→ glossary:semele</sup>, matki <ins>Dionizosa</ins><sup>→ greek/dionysus</sup>. |
 
 ### Variant: Iphigenia made immortal
 
@@ -286,7 +286,7 @@ This review covers language and name forms only, so this fingerprint does not co
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `greek/artemis` | `pl` | `sha256:2b499fcd0eafaef74fcc96da94e873f05be7e9cb60aead8b0c15584b423dc357` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
+| `greek/artemis` | `pl` | `sha256:7a68d69d4cc99c99030643b3e67cacf8fabda385acccb7f8145fbfacae975e5b` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 | `image:artemis-statuette-met` | `pl` | `sha256:52aac1db5dfcb9f235d6becb2a7efca32a8e6ae38a7e807e36b2149c6c66669e` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint greek/artemis pl` prints it from the content file.

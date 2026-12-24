@@ -278,3 +278,16 @@ test("a page is found by its mythology, alone and beside other words", () => {
   assert.deepEqual(label("mock shade"), ["Domains", "Shade"]);
   assert.deepEqual(label("mock"), ["", "Umbra walks behind the lamp."]);
 });
+
+test("a name beside its mythology finds the god, not the page about the mythology", () => {
+  const about = ["Mock mythology"];
+  const entries = [
+    entry("Mock mythology", { text: [["", "Umbra rules the mock gods."]] }),
+    entry("Testus", { about, facts: [["Siblings", "Umbra"]] }),
+    entry("Umbra", { about }),
+  ];
+  assert.equal(order("umbra mock mythology", ...entries)[0], "Umbra");
+  // The mythology alone, in any order of its words, finds its own page first.
+  assert.equal(order("mock mythology", ...entries)[0], "Mock mythology");
+  assert.equal(order("mythology mock", ...entries)[0], "Mock mythology");
+});
