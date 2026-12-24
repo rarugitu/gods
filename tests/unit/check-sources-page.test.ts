@@ -36,7 +36,7 @@ const FIXTURE = join(process.cwd(), "tests", "fixtures", "site-content");
 const DATA = "content/data/sources-page.yaml";
 const LIST = "docs/SOURCES.md";
 const model = loadContent(FIXTURE);
-const options = { model, died: { en: "died {year}", pl: "zm. {year}" } };
+const options = { model, died: { en: "died {year}", pl: "zm.\u00a0{year}" } };
 
 // ---------------------------------------------------------------------------
 // The page, written by hand from the list of the fixture
