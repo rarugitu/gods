@@ -1,0 +1,61 @@
+id: golden-wand
+kind: object
+term:
+  en: golden wand
+pantheons:
+  - greek
+claims:
+  - id: g1
+    text:
+      en: "In the *Odyssey*, [[greek/hermes|Hermes]] has a golden wand with which he puts people to sleep or wakes them, as he wishes."
+    cites:
+      - source: odyssey
+        passage: "24.1–5"
+        volume: odyssey-2
+        pages: [415]
+        quotes:
+          - text: "Cyllenian Hermes called forth the spirits of the wooers. He held in his hands his wand, a fair wand of gold, wherewith he lulls to sleep the eyes of whom he will, while others again he wakens even out of slumber"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:7c49aa7352ad61d8
+  - id: g2
+    text:
+      en: Smith's *Dictionary* holds that this magic staff and a herald's staff were later united into one.
+    cites:
+      - source: smith
+        passage: Hermes
+        volume: smith-2
+        pages: [427]
+        quotes:
+          - text: "it is frequently mentioned in the Homeric poems as the magic staff by means of which he closes and opens the eyes of mortals"
+          - text: "we must distinguish two staves, which were afterwards united into one : first, the ordinary herald's staff"
+          - text: "and secondly, a magic staff"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:ade3622adc5b0e16
+  - id: g3
+    text:
+      en: It says that later artists changed the white ribbons around the herald's staff into two serpents.
+    cites:
+      - source: smith
+        passage: Hermes
+        volume: smith-2
+        pages: [427]
+        quotes:
+          - text: "The white ribbons with which the herald's staff was originally surrounded were changed by later artists into two serpents"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:24e782365595ecc9
+checked:
+  en:
+    date: 2026-12-24
+    fingerprint: sha256:2c5274e2d13afea1ea7bb06fe199f3bdb04c5af8531b07f4dd4da55bf82cab6d
+approvals:
+  en:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:2c5274e2d13afea1ea7bb06fe199f3bdb04c5af8531b07f4dd4da55bf82cab6d
+    with: greek/hermes

@@ -1,0 +1,1487 @@
+# Athena. English draft, 2026-12-24.
+id: athena
+pantheon: greek
+type: god
+name:
+  en: Athena
+original:
+  text: Ἀθηνᾶ
+  lang: grc
+otherNames:
+  - text: Athene
+    lang: en
+  - text: Pallas
+    lang: en
+  - text: Tritogeneia
+    lang: en
+  - text: Minerva
+    lang: en
+  - text: Minerwa
+    lang: pl
+  - text: Pallada
+    lang: pl
+  - text: Atene
+    lang: pl
+domains:
+  - domain: war
+    cites:
+      - source: iliad
+        passage: "5.426–430"
+        volume: iliad-1
+        pages: [253]
+        quotes:
+          - text: "Not unto thee, my child, are given works of war"
+          - text: "all these things shall be the business of swift Ares and Athene"
+      - source: homeric-hymns
+        passage: "11.1–3"
+        volume: hesiod-hymns
+        pages: [493]
+        quotes:
+          - text: "Pallas Athene, guardian of the city"
+          - text: "with Ares she loves deeds of war"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:9c5d2abc0082ba12
+  - domain: craft
+    cites:
+      - source: iliad
+        passage: "15.410–412"
+        volume: iliad-2
+        pages: [147]
+        quotes:
+          - text: "a cunning workman, that is well skilled in all manner of craft by the promptings of Athene"
+      - source: homeric-hymns
+        passage: "5.7–15"
+        volume: hesiod-hymns
+        pages: [463]
+        quotes:
+          - text: "First is the daughter of Zeus who holds the aegis, bright-eyed Athene"
+          - text: "She first taught earthly craftsmen to make chariots of war"
+          - text: "puts knowledge of goodly arts in each one’s mind"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:645cecc40d195683
+  - domain: wisdom
+    cites:
+      - source: odyssey
+        passage: "13.296–300"
+        volume: odyssey-2
+        pages: [35]
+        quotes:
+          - text: "I among all the gods am famed for wisdom and craft. Yet thou didst not know Pallas Athene, daughter of Zeus, even me"
+      - source: smith
+        passage: Athena
+        volume: smith-1
+        pages: [416]
+        quotes:
+          - text: "later writers make her the goddess of all wisdom, knowledge, and art"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:ba2a218174a41d4a
+  - domain: cities
+    cites:
+      - source: iliad
+        passage: "6.305–310"
+        volume: iliad-1
+        pages: [311]
+        quotes:
+          - text: "Lady Athene, that dost guard our city"
+      - source: homeric-hymns
+        passage: "11.1"
+        volume: hesiod-hymns
+        pages: [493]
+        quotes:
+          - text: "Pallas Athene, guardian of the city"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:69fce5b21de290c1
+symbols:
+  - id: aegis
+    name: { en: aegis }
+    ref: glossary:aegis
+    cites:
+      - source: iliad
+        passage: "5.733–742"
+        volume: iliad-1
+        pages: [275]
+        quotes:
+          - text: "But Athene, daughter of Zeus that beareth the aegis"
+          - text: "About her shoulders she flung the"
+          - text: "tasselled aegis, fraught with terror"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:3ba23c363fb6d832
+  - id: spear
+    name: { en: spear }
+    cites:
+      - source: iliad
+        passage: "5.733–747"
+        volume: iliad-1
+        pages: [275]
+        quotes:
+          - text: "But Athene, daughter of Zeus that beareth the aegis"
+          - text: "grasped her spear, heavy and huge and strong"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:cf37d8cb9fd46853
+  - id: helmet
+    name: { en: helmet }
+    cites:
+      - source: iliad
+        passage: "5.733–744"
+        volume: iliad-1
+        pages: [275]
+        quotes:
+          - text: "But Athene, daughter of Zeus that beareth the aegis"
+          - text: "upon her head she set the helmet with two horns and with bosses four"
+      - source: smith
+        passage: Athena
+        volume: smith-1
+        pages: [417]
+        quotes:
+          - text: "The helmet, which she usually wears on her head"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:4a4df27ae90b25fd
+  - id: olive-tree
+    name: { en: olive tree }
+    cites:
+      - source: apollodorus
+        work: library
+        passage: "3.14.1"
+        volume: apollodorus-2
+        pages: [91]
+        quotes:
+          - text: "After him came Athena"
+          - text: "she planted an olive-tree"
+      - source: smith
+        passage: Athena
+        volume: smith-1
+        pages: [417]
+        quotes:
+          - text: "Among the things sacred to her we may mention the owl, serpent, cock, and olive-tree"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:ea489af84fed2f60
+  - id: owl
+    name: { en: owl }
+    cites:
+      - source: smith
+        passage: Athena
+        volume: smith-1
+        pages: [417]
+        quotes:
+          - text: "Among the things sacred to her we may mention the owl, serpent, cock, and olive-tree"
+          - text: "sacred to her, such as an olive branch, a serpent, an owl, a cock, and a lance"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:e92287cc72447b0c
+relatives:
+  - id: parent-zeus
+    kind: parent
+    name: { en: Zeus }
+    ref: zeus
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "11–14"
+        volume: hesiod-hymns
+        pages: [135]
+        quotes:
+          - text: "the daughter of Zeus the aegis-holder bright-eyed Athene"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:00652cbb60622c4b
+  - id: parent-metis
+    kind: parent
+    name: { en: Metis }
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "886–889"
+        volume: hesiod-hymns
+        pages: [199]
+        quotes:
+          - text: "Metis his wife first"
+          - text: "But when she was about to bring forth the goddess bright-eyed Athene"
+      - source: hesiod
+        work: theogony
+        passage: "929n–929p"
+        volume: hesiod-hymns
+        pages: [203]
+        quotes:
+          - text: "even Metis, Athena’s mother"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:8d0d1a642bafa9f5
+  - id: parent-pallas
+    kind: parent
+    name: { en: Pallas }
+    variant: v-father
+    cites:
+      - source: smith
+        passage: Athena
+        volume: smith-1
+        pages: [415]
+        quotes:
+          - text: "as the daughter of Pallas, the winged giant"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:07e55f64ccf7a18c
+  - id: parent-poseidon
+    kind: parent
+    name: { en: Poseidon }
+    ref: poseidon
+    variant: v-father
+    cites:
+      - source: smith
+        passage: Athena
+        volume: smith-1
+        pages: [416]
+        quotes:
+          - text: "calls Athena a daughter of Poseidon and Tritonis"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:180ae93eee87329e
+  - id: counterpart-minerva
+    kind: counterpart
+    name: { en: Minerva }
+    ref: roman/minerva
+    cites:
+      - source: smith
+        passage: Minerva
+        volume: smith-2
+        pages: [1104]
+        quotes:
+          - text: "the Romans easily identified her with the Greek Athena"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:5f098ce7713f7e1d
+image: athena-lekythos-cleveland
+
+summary:
+  - id: s1
+    text:
+      en: Athena is a goddess who delights in wars and battles and in famous crafts.
+    cites:
+      - source: homeric-hymns
+        passage: "5.7–11"
+        volume: hesiod-hymns
+        pages: [463]
+        quotes:
+          - text: "bright-eyed Athene; for she has no pleasure in the deeds of golden Aphrodite, but delights in wars and in the work of Ares, in strifes and battles and in preparing famous crafts"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:f11324721ab4b3ac
+  - id: s2
+    text:
+      en: The *Homeric Hymns* call her the guardian of the city and a saviour of cities.
+    cites:
+      - source: homeric-hymns
+        passage: "11.1–4"
+        volume: hesiod-hymns
+        pages: [493]
+        quotes:
+          - text: "Pallas Athene, guardian of the city"
+          - text: "Dread is she, and with Ares she loves deeds of war, the sack of cities and the shouting and the battle. Itis she who saves the people as they go out to war and come back."
+            shown:
+              en:
+                text: Dread is she, and with Ares she loves deeds of war, the sack of cities and the shouting and the battle. It is she who saves the people as they go out to war and come back.
+      - source: homeric-hymns
+        passage: "28.1–3"
+        volume: hesiod-hymns
+        pages: [509, 511]
+        quotes:
+          - text: "Pallas Athene, the glorious goddess"
+            page: 509
+          - text: "pure virgin, saviour of cities, courageous, Tritogeneia"
+            page: 511
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:8cadf85c8a4cf684
+  - id: s3
+    text:
+      en: "She is a daughter of [[zeus|Zeus]] and Metis, but it is Zeus who gives birth to her, by way of his head."
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "886–890"
+        volume: hesiod-hymns
+        pages: [199]
+        quotes:
+          - text: "Metis his wife first"
+          - text: "But when she was about to bring forth the goddess bright-eyed Athene; Zeus craftily deceived her"
+      - source: hesiod
+        work: theogony
+        passage: "924–926"
+        volume: hesiod-hymns
+        pages: [203]
+        quotes:
+          - text: "But Zeus himself gave birth from his own head to bright-eyed Tritogeneia"
+      - source: hesiod
+        work: theogony
+        passage: "929j–929p"
+        volume: hesiod-hymns
+        pages: [203]
+        quotes:
+          - text: "therefore did Zeus"
+          - text: "Pallas Athene: and the father of men and gods gave her birth by way of his head"
+          - text: "even Metis, Athena’s mother"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:98c293e9c2a7fa08
+  - id: s4
+    text:
+      en: In Apollodorus, she wins the country of Attica and names the city of Athens after herself.
+    cites:
+      - source: apollodorus
+        work: library
+        passage: "3.14.1"
+        volume: apollodorus-2
+        pages: [91, 93]
+        quotes:
+          - text: "So Poseidon was the first that came to Attica"
+            page: 91
+          - text: "the country was adjudged to Athena"
+            page: 93
+          - text: "Athena, therefore, called the city Athens after herself"
+            page: 93
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:3cb0e50b814250a1
+  - id: s5
+    text:
+      en:
+        In the *Iliad* she urges the Achaeans on in the war against [[glossary:troy|Troy]], and in
+        the *Odyssey* she helps [[glossary:odysseus|Odysseus]] to return home.
+    cites:
+      - source: iliad
+        passage: "2.446–452"
+        volume: iliad-1
+        pages: [109, 111]
+        quotes:
+          - text: "in their midst was the flashing-eyed Athene"
+            page: 109
+          - text: "throughout the host of the Achaeans, urging them to go forth ; and in the heart of each man she roused strength to war and to battle"
+            page: 111
+      - source: iliad
+        passage: "2.471–473"
+        volume: iliad-1
+        pages: [111]
+        quotes:
+          - text: "even in such numbers stood the long- haired Achaeans upon the plain in the face of the men of Troy, eager to rend them asunder"
+      - source: odyssey
+        passage: "6.13–14"
+        volume: odyssey-1
+        pages: [231]
+        quotes:
+          - text: "the goddess, flashing-eyed Athene, to contrive the return of great-hearted Odysseus"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:54a8a83c279c8b17
+
+myths:
+  - id: birth
+    title:
+      en: Born from the head of Zeus
+    claims:
+      - id: birth-1
+        text:
+          en: Hesiod's *Theogony* holds two accounts of her birth.
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: "924–926"
+            volume: hesiod-hymns
+            pages: [203]
+            quotes:
+              - text: "But Zeus himself gave birth from his own head to bright-eyed Tritogeneia"
+          - source: hesiod
+            work: theogony
+            passage: "929j–929m"
+            volume: hesiod-hymns
+            pages: [203]
+            quotes:
+              - text: "Pallas Athene: and the father of men and gods gave her birth by way of his head on the banks of the river Trito"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:42c225f32507228b
+      - id: birth-2
+        text:
+          en: In the first, Zeus puts his wife Metis in his own belly when she is about to bear Athena.
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: "886–890"
+            volume: hesiod-hymns
+            pages: [199]
+            quotes:
+              - text: "Metis his wife first, and she was wisest among gods and mortal men"
+              - text: "But when she was about to bring forth the goddess bright-eyed Athene; Zeus craftily deceived her with cunning words and put her in his own belly"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:f9cd7a7abbe78238
+      - id: birth-3
+        text:
+          en: Earth and Heaven advise him to do so, so that no other shall be king of the gods in his place.
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: "889–893"
+            volume: hesiod-hymns
+            pages: [199, 201]
+            quotes:
+              - text: "Zeus craftily deceived her with cunning words and put her in his own belly, as Earth and starry Heaven advised"
+                page: 199
+              - text: "to the end that no other should hold royal sway over the eternal gods in place of Zeus"
+                page: 201
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:a9f227bf73c7791c
+      - id: birth-4
+        text:
+          en: Later Zeus himself gives birth to Athena from his own head.
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: "886–888"
+            volume: hesiod-hymns
+            pages: [199]
+            quotes:
+              - text: "she was about to bring forth the goddess bright-eyed Athene"
+          - source: hesiod
+            work: theogony
+            passage: "894–896"
+            volume: hesiod-hymns
+            pages: [201]
+            quotes:
+              - text: "first the maiden bright-eyed Tritogeneia"
+          - source: hesiod
+            work: theogony
+            passage: "924–926"
+            volume: hesiod-hymns
+            pages: [203]
+            quotes:
+              - text: "But Zeus himself gave birth from his own head to bright-eyed Tritogeneia"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:fd6b7d3f50e18ce4
+      - id: birth-5
+        text:
+          en:
+            In the second account, Zeus swallows Metis for fear that she might bear something
+            stronger than his thunderbolt.
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: "929e–929j"
+            volume: hesiod-hymns
+            pages: [203]
+            quotes:
+              - text: "deceiving Metis (Thought) although she was full wise"
+              - text: "for fear that she might bring forth something stronger than his thunderbolt: therefore did Zeus, who sits on high and dwells in the aether, swallow her down suddenly"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:7fd1dee7488e48bf
+      - id: birth-6
+        text:
+          en: Metis conceives Athena straight after she is swallowed, and Metis stays hidden inside Zeus.
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: "929j–929p"
+            volume: hesiod-hymns
+            pages: [203]
+            quotes:
+              - text: "swallow her down suddenly. But she straightway conceived Pallas Athene"
+              - text: "And she remained hidden beneath the inward parts of Zeus, even Metis, Athena’s mother"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:ac3c4008e21da03b
+        flags:
+          - note: "“She stays hidden inside Zeus” can be read of Athena, who is named last; the passage says it of Metis (929n–929p). Recommended: “Metis conceives Athena straight after she is swallowed, and Metis stays hidden inside Zeus.”"
+            by: checker
+            date: 2026-12-24
+            status: resolved
+            answer: "The sentence now names Metis (standing rule of the owner, 2026-12-24)."
+      - id: birth-7
+        text:
+          en:
+            Zeus gives birth to Athena by way of his head on the banks of the river Trito, and she
+            is arrayed in arms of war.
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: "929j–929t"
+            volume: hesiod-hymns
+            pages: [203, 205]
+            quotes:
+              - text: "therefore did Zeus"
+                page: 203
+              - text: "Pallas Athene: and the father of men and gods gave her birth by way of his head on the banks of the river Trito"
+                page: 203
+              - text: "gave her birth, arrayed in arms of war"
+                page: 205
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:2316e6ddb75d8cd3
+  - id: attica
+    title:
+      en: The olive tree of Attica
+    claims:
+      - id: attica-1
+        text:
+          en:
+            When the gods resolve to take possession of cities for their worship, Apollodorus says,
+            Athena comes to Attica after [[poseidon|Poseidon]].
+        cites:
+          - source: apollodorus
+            work: library
+            passage: "3.14.1"
+            volume: apollodorus-2
+            pages: [89, 91]
+            quotes:
+              - text: "In his time, they say, the gods resolved to take possession of"
+                page: 89
+              - text: "cities in which each of them should receive his own peculiar worship. So Poseidon was the first that came to Attica"
+                page: 91
+              - text: "After him came Athena"
+                page: 91
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:e441aa26080ac459
+      - id: attica-2
+        text:
+          en: She calls on Cecrops, the first king of Attica, to witness that she takes possession of it.
+        cites:
+          - source: apollodorus
+            work: library
+            passage: "3.14.1"
+            volume: apollodorus-2
+            pages: [89, 91]
+            quotes:
+              - text: "Cecrops, a son of the soil"
+                page: 89
+              - text: "was the first king of Attica"
+                page: 89
+              - text: "After him came Athena, and, having called on Cecrops to witness her act of taking possession"
+                page: 91
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:16943a59697b2f8c
+      - id: attica-3
+        text:
+          en: Then she plants an olive tree.
+        cites:
+          - source: apollodorus
+            work: library
+            passage: "3.14.1"
+            volume: apollodorus-2
+            pages: [91]
+            quotes:
+              - text: "After him came Athena, and, having called on Cecrops to witness her act of taking possession, she planted an olive-tree"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:4eff209f79a5c0a6
+      - id: attica-4
+        text:
+          en: Poseidon claims the country too, and Zeus appoints the twelve gods as judges.
+        cites:
+          - source: apollodorus
+            work: library
+            passage: "3.14.1"
+            volume: apollodorus-2
+            pages: [91, 93]
+            quotes:
+              - text: "So Poseidon was the first that came to Attica"
+                page: 91
+              - text: "But when the two strove for possession of the country, Zeus parted"
+                page: 91
+              - text: "them and appointed arbiters"
+                page: 93
+              - text: "but the twelve gods"
+                page: 93
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:713542794f2e2f08
+      - id: attica-5
+        text:
+          en:
+            They give Attica to Athena, because Cecrops testifies that she was the first to plant
+            the olive.
+        cites:
+          - source: apollodorus
+            work: library
+            passage: "3.14.1"
+            volume: apollodorus-2
+            pages: [91, 93]
+            quotes:
+              - text: "So Poseidon was the first that came to Attica"
+                page: 91
+              - text: "in accordance with their verdict the country was adjudged to Athena, because Cecrops bore witness that she had been the first to plant the olive"
+                page: 93
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:cfda35ba608e7798
+      - id: attica-6
+        text:
+          en: She therefore calls the city Athens after herself.
+        cites:
+          - source: apollodorus
+            work: library
+            passage: "3.14.1"
+            volume: apollodorus-2
+            pages: [93]
+            quotes:
+              - text: "Athena, therefore, called the city Athens after herself"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:d7f98fcb793e8bcb
+  - id: erichthonius
+    title:
+      en: Athena and Erichthonius
+    claims:
+      - id: erichthonius-1
+        text:
+          en: In the *Iliad*, the earth bears Erechtheus, and Athena fosters him and settles him in her own sanctuary in Athens.
+        cites:
+          - source: iliad
+            passage: "2.546–549"
+            volume: iliad-1
+            pages: [117]
+            quotes:
+              - text: "great-hearted Erechtheus, whom of old Athene, daughter of Zeus, fostered, when the earth, the giver of grain, had borne him; and she made him to dwell in Athens, in her own rich sanctuary"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:983c4eb4560a4d6b
+      - id: erichthonius-2
+        text:
+          en:
+            Apollodorus tells of Erichthonius, a king of Athens, whom some call a son of Athena
+            and [[hephaestus|Hephaestus]].
+        cites:
+          - source: apollodorus
+            work: library
+            passage: "3.14.6"
+            volume: apollodorus-2
+            pages: [101, 105]
+            quotes:
+              - text: "Some say that this Erichthonius was a son of Hephaestus and Atthis, daughter of Cranaus, and some that he was ason of Hephaestus and Athena, as follows"
+                page: 101
+              - text: "Erichthonius expelled Amphictyon and became king of Athens"
+                page: 105
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:563263cdb0321d58
+      - id: erichthonius-3
+        text:
+          en: In their story, Athena, who wants to fashion arms, comes to Hephaestus, the smith.
+        cites:
+          - source: iliad
+            passage: "15.307–310"
+            volume: iliad-2
+            pages: [139]
+            quotes:
+              - text: "the smith Hephaestus gave to Zeus"
+          - source: apollodorus
+            work: library
+            passage: "3.14.6"
+            volume: apollodorus-2
+            pages: [101]
+            quotes:
+              - text: "as follows: Athena came to Hephaestus, desirous of fashioning arms"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:983310b102f5ab0e
+      - id: erichthonius-4
+        text:
+          en: He falls in love with her, pursues her and tries to embrace her against her will.
+        cites:
+          - source: apollodorus
+            work: library
+            passage: "3.14.6"
+            volume: apollodorus-2
+            pages: [101, 103]
+            quotes:
+              - text: "Athena came to Hephaestus"
+                page: 101
+              - text: "fell in love with Athena, and began to pursue"
+                page: 101
+              - text: "he attempted to embrace her ; but she, being a chaste virgin, would not submit to him"
+                page: 103
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:01334349d2ac5b92
+      - id: erichthonius-5
+        text:
+          en: Athena, a virgin, does not submit to him.
+        cites:
+          - source: apollodorus
+            work: library
+            passage: "3.14.6"
+            volume: apollodorus-2
+            pages: [101, 103]
+            quotes:
+              - text: "fell in love with Athena, and began to pursue"
+                page: 101
+              - text: "but she, being a chaste virgin, would not submit to him"
+                page: 103
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:e420f4db9bbd47a8
+      - id: erichthonius-6
+        text:
+          en: His seed falls on the ground as she flees, and Erichthonius is born from it.
+        cites:
+          - source: apollodorus
+            work: library
+            passage: "3.14.6"
+            volume: apollodorus-2
+            pages: [101, 103]
+            quotes:
+              - text: "fell in love with Athena, and began to pursue"
+                page: 101
+              - text: "as she fled and the seed fell on the ground, Erichthonius was produced"
+                page: 103
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:d4cff01b1805c4d7
+      - id: erichthonius-7
+        text:
+          en: Athena brings the child up without the knowledge of the other gods.
+        cites:
+          - source: apollodorus
+            work: library
+            passage: "3.14.6"
+            volume: apollodorus-2
+            pages: [103]
+            quotes:
+              - text: "Him Athena brought up unknown to the other gods"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:557336d5844d40d5
+      - id: erichthonius-8
+        text:
+          en:
+            As king, Erichthonius sets up the wooden image of Athena on the acropolis and founds
+            the festival of the Panathenaea.
+        cites:
+          - source: apollodorus
+            work: library
+            passage: "3.14.6"
+            volume: apollodorus-2
+            pages: [105]
+            quotes:
+              - text: "Erichthonius expelled Amphictyon and became king of Athens; and he set up the wooden image of Athena in the acropolis"
+              - text: "instituted the festival of the Panathenaea"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:1a265a69710d3b91
+  - id: medusa
+    title:
+      en: The head of Medusa
+    claims:
+      - id: medusa-1
+        text:
+          en:
+            In Apollodorus, Athena and [[hermes|Hermes]] guide [[glossary:perseus|Perseus]], who is
+            sent to fetch the head of the Gorgon [[glossary:medusa|Medusa]].
+        cites:
+          - source: apollodorus
+            work: library
+            passage: "2.4.2"
+            volume: apollodorus-1
+            pages: [221, 223]
+            quotes:
+              - text: "ordered him to bring the Gorgon’s head. So under the guidance of Hermes and Athena he made his way to the daughters of Phorcus"
+                page: 221
+              - text: "Now Medusa alone was mortal; for that reason Perseus was sent to fetch her head"
+                page: 223
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:32579fdb547c0454
+      - id: medusa-2
+        text:
+          en: The Gorgons turn to stone those who look at them.
+        cites:
+          - source: apollodorus
+            work: library
+            passage: "2.4.2"
+            volume: apollodorus-1
+            pages: [223]
+            quotes:
+              - text: "But the Gorgons had heads twined about with the scales of dragons"
+              - text: "they turned to stone such as beheld them"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:e8be9522d343323a
+      - id: medusa-3
+        text:
+          en:
+            Athena guides his hand, while he turns his eyes away and looks at Medusa's image in a
+            bronze shield.
+        cites:
+          - source: apollodorus
+            work: library
+            passage: "2.4.2"
+            volume: apollodorus-1
+            pages: [223, 225]
+            quotes:
+              - text: "So Perseus"
+                page: 223
+              - text: "stood over them as they slept, and while Athena guided his hand and he looked with averted gaze on a brazen shield, in which he beheld the image of the Gorgon"
+                page: 225
+              - text: "So Perseus put the head of Medusa in the wallet"
+                page: 225
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:328da40f7fd855a0
+      - id: medusa-4
+        text:
+          en: He beheads her while she sleeps.
+        cites:
+          - source: apollodorus
+            work: library
+            passage: "2.4.2"
+            volume: apollodorus-1
+            pages: [225]
+            quotes:
+              - text: "stood over them as they slept"
+              - text: "he beheaded her"
+              - text: "So Perseus put the head of Medusa in the wallet"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:1b5d8528db7f8092
+      - id: medusa-5
+        text:
+          en: Later Perseus gives the head to Athena, and she sets it in the middle of her shield.
+        cites:
+          - source: apollodorus
+            work: library
+            passage: "2.4.3"
+            volume: apollodorus-1
+            pages: [227]
+            quotes:
+              - text: "Perseus discovered the plot"
+              - text: "Gorgon’s head he gave to Athena"
+              - text: "Athena inserted the Gorgon’s head in the middle of her shield"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:6581b239e147279b
+      - id: medusa-6
+        text:
+          en:
+            Some, Apollodorus adds, say that Medusa is beheaded for Athena's sake, and that she
+            wanted to match the goddess even in beauty.
+        cites:
+          - source: apollodorus
+            work: library
+            passage: "2.4.3"
+            volume: apollodorus-1
+            pages: [227]
+            quotes:
+              - text: "But it is alleged by some that Medusa was beheaded for Athena’s sake; and they say that the Gorgon was fain to match herself with the goddess even in beauty"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:593f3702d3cd7c8f
+      - id: medusa-7
+        text:
+          en:
+            In the *Iliad*, a Gorgon's head is on the [[glossary:aegis|aegis]] that Athena throws
+            about her shoulders for battle.
+        cites:
+          - source: iliad
+            passage: "5.733–742"
+            volume: iliad-1
+            pages: [275]
+            quotes:
+              - text: "But Athene, daughter of Zeus that beareth the aegis"
+              - text: "arrayed her in armour for tearful war"
+              - text: "About her shoulders she flung the"
+              - text: "tasselled aegis, fraught with terror"
+              - text: "therein is the head of the dread monster, the Gorgon"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:a943e3d798fad90b
+  - id: ares
+    title:
+      en: Against Ares at Troy
+    claims:
+      - id: ares-1
+        text:
+          en:
+            In the *Iliad*, Athena gives might and courage to Diomedes, the son of Tydeus, who
+            fights against the Trojans.
+        cites:
+          - source: iliad
+            passage: "5.1–8"
+            volume: iliad-1
+            pages: [221]
+            quotes:
+              - text: "now to Tydeus’ son, Diomedes, Pallas Athene"
+              - text: "gave might and courage"
+          - source: iliad
+            passage: "5.121–126"
+            volume: iliad-1
+            pages: [229]
+            quotes:
+              - text: "Be of good courage now, Diomedes, to fight against the Trojans"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:4faf7a5377ac2bdb
+      - id: ares-2
+        text:
+          en: "The war god [[ares|Ares]], also a child of Zeus, is among the Trojans and is killing men of the other side."
+        cites:
+          - source: iliad
+            passage: "5.702–712"
+            volume: iliad-1
+            pages: [273]
+            quotes:
+              - text: "they heard that Ares was amid the Trojans"
+              - text: "Who then was first to be slain and who last by Hector, Priam’s son, and brazen Ares"
+              - text: "ware of them as they made havoc of the Argives in the fierce conflict"
+          - source: iliad
+            passage: "5.859–863"
+            volume: iliad-1
+            pages: [283]
+            quotes:
+              - text: "brazen Ares bellowed loud as nine thousand warriors or ten thousand cry in battle, when they join in the strife of the War-god"
+          - source: iliad
+            passage: "5.888–904"
+            volume: iliad-1
+            pages: [285, 287]
+            quotes:
+              - text: "Then with an angry glance from beneath his brows spake to him Zeus"
+                page: 285
+              - text: "for thou art mine offspring"
+                page: 287
+              - text: "even so swiftly healed he furious Ares"
+                page: 287
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:b4c8f71f267223bb
+        flags:
+          - note: "“Is killing men on the Trojan side” can be read as if Ares killed Trojans; the passage says the reverse. Recommended: “The war god Ares, also a child of Zeus, is among the Trojans and is killing men of the other side”, with the citation widened to Iliad 5.702–712 (“as they made havoc of the Argives”)."
+            by: checker
+            date: 2026-12-24
+            status: resolved
+            answer: "The recommended sentence is taken, and Iliad 5.702–712 is cited (standing rule of the owner, 2026-12-24)."
+      - id: ares-3
+        text:
+          en:
+            Athena steps into Diomedes' chariot, takes the reins and puts on the cap of
+            [[hades|Hades]], so that Ares cannot see her.
+        cites:
+          - source: iliad
+            passage: "5.835–845"
+            volume: iliad-1
+            pages: [281, 283]
+            quotes:
+              - text: "she stepped upon the car beside goodly Diomedes, a goddess eager for battle"
+                page: 281
+              - text: "Then Pallas Athene grasped the lash and the reins"
+                page: 283
+              - text: "Athene put on the cap of Hades, to the end that mighty Ares should not see her"
+                page: 283
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:2639dd7a7687ec95
+      - id: ares-4
+        text:
+          en: When Ares strikes at Diomedes with his spear, she catches it and thrusts it aside.
+        cites:
+          - source: iliad
+            passage: "5.846–854"
+            volume: iliad-1
+            pages: [283]
+            quotes:
+              - text: "made straight for Diomedes, tamer of horses"
+              - text: "Ares first let drive over the yoke and the reins of the horses with his spear of bronze"
+              - text: "but the spear the goddess, flashing-eyed Athene, caught in her hand and thrust above the car to fly its way in vain"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:d7cb5b5cf5768f2d
+      - id: ares-5
+        text:
+          en: Then she drives the spear of Diomedes home, and it wounds Ares.
+        cites:
+          - source: iliad
+            passage: "5.855–861"
+            volume: iliad-1
+            pages: [283]
+            quotes:
+              - text: "Next Diomedes, good at the war-cry, drave at Ares with his spear of bronze, and Pallas Athene sped it mightily"
+              - text: "There did he thrust and smite him"
+              - text: "brazen Ares bellowed loud as nine thousand warriors"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:1b8bbe1bf6e1a35c
+      - id: ares-6
+        text:
+          en: Ares bellows as loud as nine or ten thousand warriors in battle.
+        cites:
+          - source: iliad
+            passage: "5.859–863"
+            volume: iliad-1
+            pages: [283]
+            quotes:
+              - text: "brazen Ares bellowed loud as nine thousand warriors or ten thousand cry in battle"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:fe0c298c067c59ca
+      - id: ares-7
+        text:
+          en: "He goes to [[glossary:olympus|Olympus]] and complains to Zeus that he pays Athena no heed, but rather sets her on."
+        cites:
+          - source: iliad
+            passage: "5.856–882"
+            volume: iliad-1
+            pages: [283, 285]
+            quotes:
+              - text: "Pallas Athene sped it mightily"
+                page: 283
+              - text: "brazen Ares appear, as he fared amid the clouds unto broad heaven"
+                page: 285
+              - text: "to steep Olympus, and sate him down by the side of Zeus"
+                page: 285
+              - text: "to her thou payest no heed whether in word or in deed, but rather settest her on, for that this pestilent maiden is thine own child"
+                page: 285
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:a660339bbf9a112c
+      - id: ares-8
+        text:
+          en: Zeus rebukes him, but has his wound healed.
+        cites:
+          - source: iliad
+            passage: "5.888–904"
+            volume: iliad-1
+            pages: [285, 287]
+            quotes:
+              - text: "Then with an angry glance from beneath his brows spake to him Zeus"
+                page: 285
+              - text: "thou renegade. Most hateful to me art thou of all gods that hold Olympus"
+                page: 285
+              - text: "He spake, and bade Paeéon heal his hurt"
+                page: 287
+              - text: "even so swiftly healed he furious Ares"
+                page: 287
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:fc4bf61e2e7fe7c5
+  - id: odysseus
+    title:
+      en: The guardian of Odysseus
+    claims:
+      - id: odysseus-1
+        text:
+          en:
+            In the *Odyssey*, Athena pleads with Zeus for Odysseus, whom the nymph Calypso keeps back
+            in her caves.
+        cites:
+          - source: odyssey
+            passage: "1.11–15"
+            volume: odyssey-1
+            pages: [27]
+            quotes:
+              - text: "but Odysseus alone, filled with longing for his return and for his wife, did the queenly nymph Ca- lypso, that bright goddess, keep back in her hollow caves"
+          - source: odyssey
+            passage: "1.44–62"
+            volume: odyssey-1
+            pages: [31]
+            quotes:
+              - text: "Athene, answered him"
+              - text: "But my heart is torn for wise Odysseus, hapless man, who far from his friends has long been suffering woes in a sea-girt isle"
+              - text: "Yet thy heart doth not regard it, Olympian"
+              - text: "O Zeus"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:db50e22615b6aa06
+      - id: odysseus-2
+        text:
+          en:
+            In the likeness of Mentor, a comrade of Odysseus, she sails with his son Telemachus to
+            seek news of him.
+        cites:
+          - source: odyssey
+            passage: "2.224–225"
+            volume: odyssey-1
+            pages: [77]
+            quotes:
+              - text: "Mentor, who was a comrade of noble Odysseus"
+          - source: odyssey
+            passage: "2.260–279"
+            volume: odyssey-1
+            pages: [79, 81]
+            quotes:
+              - text: "Telemachus went apart to the shore of the sea"
+                page: 79
+              - text: "didst bid me go in a ship over the misty deep to seek tidings of the return of my father"
+                page: 79
+              - text: "Athene drew near to him in the likeness of Mentor"
+                page: 81
+              - text: "nor has the wisdom of Odysseus wholly failed thee"
+                page: 81
+          - source: odyssey
+            passage: "2.416–418"
+            volume: odyssey-1
+            pages: [91]
+            quotes:
+              - text: "on board the ship stepped Telemachus, and Athene went before him"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:f308489222a0ee4d
+      - id: odysseus-3
+        text:
+          en:
+            When Odysseus reaches Ithaca, his home, she tells him that among all the gods she is
+            famed for wisdom and craft.
+        cites:
+          - source: odyssey
+            passage: "13.287–300"
+            volume: odyssey-2
+            pages: [35]
+            quotes:
+              - text: "the goddess, flashing-eyed Athene, smiled, and stroked him with her hand"
+              - text: "not even in thine own land"
+              - text: "thou art far the best of all men in counsel and in speech, and I among all the gods am famed for wisdom and craft"
+                shown:
+                  en:
+                    text: "[T]hou art far the best of all men in counsel and in speech, and I among all the gods am famed for wisdom and craft"
+          - source: odyssey
+            passage: "13.344–354"
+            volume: odyssey-2
+            pages: [39]
+            quotes:
+              - text: "But come, I will shew thee the land of Ithaca"
+              - text: "Glad then was the much-enduring, goodly Odysseus, rejoicing in his own land"
+          - source: odyseja
+            passage: "13 p. 334"
+            volume: odyseja
+            pages: [347]
+            quotes:
+              - text: |-
+                  Ty dowcipem i wymową płynną
+                  Najpierwszyś między ludźmi; jam u Bogów słynną
+                  Z przebiegłości
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:3062450f12b0cee4
+        flags:
+          - note: "The shown quote opens with a small letter in the middle of a sentence. The guide (section 9) starts a quote where the capital fits, or brackets the letter. Recommended: show “[T]hou art far the best of all men in counsel and in speech, and I among all the gods am famed for wisdom and craft”."
+            by: checker
+            date: 2026-12-24
+            status: resolved
+            answer: "The letter stands in brackets (standing rule of the owner, 2026-12-24)."
+      - id: odysseus-4
+        text:
+          en:
+            She also says that she did not want to strive against Poseidon, her father's brother, who
+            was angry with him.
+        cites:
+          - source: odyssey
+            passage: "13.329–343"
+            volume: odyssey-2
+            pages: [37, 39]
+            quotes:
+              - text: "Then the goddess, flashing-eyed Athene, answered him"
+                page: 37
+              - text: "I was not minded to strive against Poseidon, my father’s brother, who laid up wrath in his heart against thee"
+                page: 39
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:d1f819ba0493c2e0
+      - id: odysseus-5
+        text:
+          en: With a touch of her wand she makes him look like an old beggar, so that no one will know him.
+        cites:
+          - source: odyssey
+            passage: "13.397–403"
+            volume: odyssey-2
+            pages: [43]
+            quotes:
+              - text: "But come, I will make thee unknown to all mortals"
+          - source: odyssey
+            passage: "13.429–438"
+            volume: odyssey-2
+            pages: [45]
+            quotes:
+              - text: "So saying, Athene touched him with her wand"
+              - text: "about all his limbs she put the skin of an aged old man"
+              - text: "she gave him a staff, and a miserable wallet"
+          - source: odyssey
+            passage: "17.201–203"
+            volume: odyssey-2
+            pages: [179]
+            quotes:
+              - text: "led his master to the city in the likeness of a woeful and aged. beggar, leaning on a staff"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:7957bc1e3abeca4b
+      - id: odysseus-6
+        text:
+          en:
+            When he fights the wooers of his wife Penelope in his hall, Athena holds up her aegis,
+            and they flee in panic.
+        cites:
+          - source: odyssey
+            passage: "13.375–378"
+            volume: odyssey-2
+            pages: [41]
+            quotes:
+              - text: "Odysseus of many devices, take thought how thou mayest put forth thy hands on the shameless wooers"
+              - text: "wooing thy godlike wife"
+          - source: odyssey
+            passage: "21.1–4"
+            volume: odyssey-2
+            pages: [317]
+            quotes:
+              - text: "wise Penelope, to set before the wooers in the halls of Odysseus the bow and the gray iron"
+          - source: odyssey
+            passage: "22.292–299"
+            volume: odyssey-2
+            pages: [371]
+            quotes:
+              - text: "Then Athene held up her aegis, the bane of mortals, on high from the roof, and the minds of the wooers were panic-stricken, and they fled through the halls"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:d13eba5e9a225dda
+      - id: odysseus-7
+        text:
+          en: Odysseus and his companions kill the wooers.
+        cites:
+          - source: odyssey
+            passage: "22.291–309"
+            volume: odyssey-2
+            pages: [371]
+            quotes:
+              - text: "So spoke the herdsman of the sleek cattle. But Odysseus wounded the son of Damastor in close fight with a thrust of his long spear, and Telemachus wounded Leiocritus"
+              - text: "even so did those others set upon the wooers and smite them left and right through the hall"
+          - source: odyssey
+            passage: "22.381–389"
+            volume: odyssey-2
+            pages: [377]
+            quotes:
+              - text: "Odysseus too gazed about all through his house"
+              - text: "he found them one and all fallen in the blood and dust"
+              - text: "the wooers lay heaped upon each other"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:e9e4722daf9ba615
+      - id: odysseus-8
+        text:
+          en:
+            When their kinsmen take up arms, she stops the fighting and makes a covenant between
+            the two sides.
+        cites:
+          - source: odyssey
+            passage: "24.463–485"
+            volume: odyssey-2
+            pages: [449, 451]
+            quotes:
+              - text: "they rushed for their arms"
+                page: 449
+              - text: "for he thought to avenge the slaying of his son"
+                page: 449
+              - text: "slaying of their sons and brothers"
+                page: 451
+          - source: odyssey
+            passage: "24.529–548"
+            volume: odyssey-2
+            pages: [453, 455]
+            quotes:
+              - text: "Refrain, men of Ithaca, from grievous war"
+                page: 453
+              - text: "So spoke Athene, and pale fear seized them"
+                page: 453
+              - text: "a solemn covenant betwixt the twain was made by Pallas Athene"
+                page: 455
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:70985fb3b8a64316
+
+variants:
+  - id: v-axe
+    of: birth-4
+    claims:
+      - id: v-axe-1
+        text:
+          en: In Apollodorus, Prometheus, who gives men fire, or, as others say,
+            [[hephaestus|Hephaestus]] strikes the head of Zeus with an axe.
+        cites:
+          - source: apollodorus
+            work: library
+            passage: "1.3.6"
+            volume: apollodorus-1
+            pages: [89]
+            quotes:
+              - text: "Prometheus or, as others say, Hephaestus, smote the head of Zeus with an axe"
+          - source: apollodorus
+            work: library
+            passage: "1.7.1"
+            volume: apollodorus-1
+            pages: [115]
+            quotes:
+              - text: "Prometheus moulded men out of water and earth® and gave them aiso fire"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:ed4e301893fe3288
+      - id: v-axe-2
+        text:
+          en: Athena then leaps up from the top of his head, fully armed, at the river Triton.
+        cites:
+          - source: apollodorus
+            work: library
+            passage: "1.3.6"
+            volume: apollodorus-1
+            pages: [89]
+            quotes:
+              - text: "smote the head of Zeus with an axe, and Athena, fully armed, leaped up from the top of his head at the river Triton"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:7c582817ac35bd7e
+  - id: v-father
+    of: parent-zeus
+    claims:
+      - id: v-father-1
+        text:
+          en:
+            Smith's *Dictionary* also reports traditions in which the father of Athena is the
+            winged giant Pallas, or Poseidon.
+        cites:
+          - source: smith
+            passage: Athena
+            volume: smith-1
+            pages: [415, 416]
+            quotes:
+              - text: "as the daughter of Pallas, the winged giant"
+                page: 415
+              - text: "calls Athena a daughter of Poseidon and Tritonis"
+                page: 416
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:f2dde89b349a2545
+  - id: v-atthis
+    of: erichthonius-2
+    claims:
+      - id: v-atthis-1
+        text:
+          en:
+            Some, Apollodorus says, call Erichthonius a son of Hephaestus and Atthis, a daughter of
+            the earlier king Cranaus.
+        cites:
+          - source: apollodorus
+            work: library
+            passage: "3.14.5–6"
+            volume: apollodorus-2
+            pages: [101]
+            quotes:
+              - text: "When Cecrops died, Cranaus came to the throne"
+              - text: "Some say that this Erichthonius was a son of Hephaestus and Atthis, daughter of Cranaus"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:932de62923e9930f
+
+flags:
+  - note: "Which version of the birth is the main one? The owner wants both accounts of the Theogony on this page. Recommended: both stand in one block, the first as the main line, the second named as the second account; Apollodorus is the variant."
+    by: drafter
+    date: 2026-12-24
+    status: resolved
+    answer: "So done (standing rule of the owner, 2026-12-24)."
+  - note: "Is Erichthonius a child of Athena? Apollodorus (3.14.6) gives it as what some say, and tells in the same story that she remains a virgin; no other source read names a child of hers without doubt. Recommended: list him under the relatives, since the words are “a son of Hephaestus and Athena”, let the story say how he is born, name the other mother in the variant, and do not list Hephaestus under the unions."
+    by: drafter
+    date: 2026-12-24
+    status: resolved
+    answer: "He is taken out of the relatives, as the pre-check advises: the source gives it only as what some say, and he comes from the ground. The story and the variant tell of his parents (standing rule of the owner, 2026-12-24)."
+  - note: "The birth of Erichthonius cannot be told without the word “seed”. Does it pass the line for sensitive content? Recommended: yes; the one neutral word stays, and the other details of the passage are left out."
+    by: drafter
+    date: 2026-12-24
+    status: resolved
+    answer: "The word stays (standing rule of the owner, 2026-12-24)."
+  - note: "Zeus has many children, all of them half brothers and half sisters of Athena. Are they listed as her siblings? Recommended: no; no source read calls anyone her brother or sister in so many words, and the page of Zeus lists them."
+    by: drafter
+    date: 2026-12-24
+    status: resolved
+    answer: "They are not listed (standing rule of the owner, 2026-12-24)."
+  - note: "The variant is set against birth-2, but does not contradict it: in both, Zeus swallows Metis when she is already with child. The shapes she takes are a detail no higher source denies, and so not a variant (guide, section 7). Recommended: take the variant v-metis out; the story of Metis and Zeus belongs on the page of Zeus."
+    by: checker
+    date: 2026-12-24
+    status: resolved
+    answer: "The variant v-metis is taken out; its flag is kept here (standing rule of the owner, 2026-12-24)."
+checked:
+  en:
+    date: 2026-12-24
+    fingerprint: sha256:b15155f6390ec7f3bd18689523bab1ac6333af1e3d086e101c4ef31e670844fa
+approvals:
+  en:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:b15155f6390ec7f3bd18689523bab1ac6333af1e3d086e101c4ef31e670844fa
