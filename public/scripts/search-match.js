@@ -17,6 +17,7 @@
  * @typedef {object} Field
  * @property {number} tier 0 the name, 1 another name, 2 a fact or a heading, 3 text.
  * @property {boolean} beside Whether a result shows it anyway, beside the name.
+ * @property {boolean} fact Whether it is a fact, such as a domain or a relative.
  * @property {string} label
  * @property {string} text
  * @property {string} lang "" for the language of the page.
@@ -102,7 +103,15 @@ export function prepare(entries) {
     /** @type {(tier: number, label: string, text: string, lang?: string) => void} */
     const add = (tier, label, text, lang = "") => {
       const folded = `${fold(text)} `;
-      fields.push({ tier, beside: false, label, text, lang, folded });
+      fields.push({
+        tier,
+        beside: false,
+        fact: false,
+        label,
+        text,
+        lang,
+        folded,
+      });
     };
     add(0, "", entry.name);
     for (const [label, text, lang] of entry.names) add(1, label, text, lang);
@@ -112,6 +121,7 @@ export function prepare(entries) {
     }
     for (const [label = "", ...items] of entry.facts) {
       add(2, label, items.join(", "));
+      fields[fields.length - 1].fact = true;
     }
     for (const [heading = "", ...sentences] of entry.text) {
       if (heading !== "") add(2, "", heading);
@@ -152,18 +162,21 @@ function isNear(field, words) {
  * is, its mythology above all, says where to look and not what for: the name
  * of a god beside that of a mythology wants the god, and not the page about
  * the mythology that names the god in its text. So it comes right after the
- * page's own name.
+ * page's own name. A fact, such as a domain, says more about a page than the
+ * heading of one of its sections, in which any word may stand.
  * @param {Field} field
  * @param {number} how 0 for the whole word, 1 for the beginning of one
  */
 function cost(field, how) {
-  return (field.beside ? 1 : field.tier * 2) + how;
+  if (field.beside) return 1 + how;
+  return field.tier * 2 - (field.fact ? 0.5 : 0) + how;
 }
 
 /**
  * The entries that hold every word of a query, the best first: a name comes
  * before a fact, a fact before the text, and a whole word before the
- * beginning of one. What is equally good keeps the order of the index. One
+ * beginning of one. Of what is equally good, the page whose own name holds
+ * more of the words comes first, and then the order of the index decides. One
  * letter alone is looked for in names only.
  *
  * Who names a mythology looks for what belongs to it: a page that belongs to
@@ -204,7 +217,11 @@ export function find(index, query) {
     const apart =
       entry.about.length === 0 &&
       !fields.some((field) => field.tier < 2 && isNear(field, words));
-    found.push({ entry, fields, score, apart });
+    const [name] = fields;
+    const own = words.filter(
+      (word) => name !== undefined && fit(name, word) >= 0,
+    ).length;
+    found.push({ entry, fields, score, apart, own });
   }
   const belonging = found.some(({ fields }) =>
     fields.some((field) => field.beside && isNear(field, words)),
@@ -213,7 +230,8 @@ export function find(index, query) {
     .sort(
       (a, b) =>
         (belonging ? Number(a.apart) - Number(b.apart) : 0) ||
-        a.score - b.score,
+        a.score - b.score ||
+        b.own - a.own,
     )
     .map(({ entry, fields }) => ({ entry, snippet: snippetOf(fields, words) }));
 }

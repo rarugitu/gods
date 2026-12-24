@@ -8,13 +8,13 @@ An overview in three parts: the sources that were harvested; what they have on e
 
 | Rank | Source | File | Harvested | Coverage | Passages | Quotes | Silent on |
 |---|---|---|---|---|---|---|---|
-| 15 | `poetic-edda` | [poetic-edda.yaml](poetic-edda.yaml) | 2026-12-24 | full | 121 | 244 | `birth`, `festivals` |
-| 16 | `prose-edda` | [prose-edda.yaml](prose-edda.yaml) | 2026-12-24 | full | 77 | 170 | `birth`, `festivals` |
-| 18 | `saxo` | [saxo.yaml](saxo.yaml) | 2026-12-24 | full | 33 | 91 | `parents`, `siblings`, `birth`, `festivals` |
-| 19 | `heimskringla` | [heimskringla.yaml](heimskringla.yaml) | 2026-12-24 | full | 37 | 79 | `parents`, `birth` |
-| 20 | `edition-notes` | [edition-notes.yaml](edition-notes.yaml) | 2026-12-24 | partial | 162 | 261 | `birth` |
-| 22 | `bulfinch` | [bulfinch.yaml](bulfinch.yaml) | 2026-12-24 | full | 17 | 27 | `birth`, `worship`, `festivals` |
-| 25 | `juengere-edda` | [juengere-edda.yaml](juengere-edda.yaml) | 2026-12-24 | full | 88 | 176 | `birth`, `festivals` |
+| 14 | `poetic-edda` | [poetic-edda.yaml](poetic-edda.yaml) | 2026-12-24 | full | 121 | 244 | `birth`, `festivals` |
+| 15 | `prose-edda` | [prose-edda.yaml](prose-edda.yaml) | 2026-12-24 | full | 77 | 170 | `birth`, `festivals` |
+| 17 | `saxo` | [saxo.yaml](saxo.yaml) | 2026-12-24 | full | 33 | 91 | `parents`, `siblings`, `birth`, `festivals` |
+| 18 | `heimskringla` | [heimskringla.yaml](heimskringla.yaml) | 2026-12-24 | full | 37 | 79 | `parents`, `birth` |
+| 19 | `edition-notes` | [edition-notes.yaml](edition-notes.yaml) | 2026-12-24 | partial | 162 | 261 | `birth` |
+| 21 | `bulfinch` | [bulfinch.yaml](bulfinch.yaml) | 2026-12-24 | full | 17 | 27 | `birth`, `worship`, `festivals` |
+| 24 | `juengere-edda` | [juengere-edda.yaml](juengere-edda.yaml) | 2026-12-24 | full | 88 | 176 | `birth`, `festivals` |
 
 Not read, where the coverage is partial:
 

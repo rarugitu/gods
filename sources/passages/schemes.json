@@ -113,10 +113,6 @@
       "en": "Livy (Foster), vol. 1",
       "pl": "Liwiusz (Foster), t. 1"
     },
-    "plutarch-1": {
-      "en": "Plutarch's Lives (Perrin), vol. 1",
-      "pl": "Plutarch, Żywoty (Perrin), t. 1"
-    },
     "poetic-edda": {
       "en": "The Poetic Edda (Bellows)",
       "pl": "Edda poetycka (Bellows)"
@@ -573,77 +569,6 @@
         }
       ],
       "example": "history 1.4.2"
-    },
-    {
-      "source": "plutarch",
-      "status": "confirmed",
-      "cited": "Life, chapter and section: Romulus 2.3; a comparison by its own chapters and sections: Comparison of Theseus and Romulus 4.1.",
-      "numbering": "The chapters and sections of the Greek text. A chapter opens with its roman numeral on both pages of an opening; the sections are numbered in the left margin of the Greek page (the left page) only. The running head of the English page gives the chapters and sections of the opening (\"ROMULUS, ii. 3-6\", \"NUMA, iv. 6-v. 1\"); addresses write them in arabic. Romulus has 29 chapters, Numa 22. The comparison that follows each pair of Lives is a work of its own, with its own chapters from I and its own head (\"THESEUS AND ROMULUS, iv. 1-v. 2\"): 6 chapters and 4. Numa ends (22.5-7) on the opening where the Comparison of Lycurgus and Numa begins. The volume also holds Theseus, Lycurgus, Solon, Publicola and the Comparison of Solon and Publicola, which are not listed sources.",
-      "basis": "Stored text of plutarch-1 and page images, 2026-12-23 (sources/passages/checks/plutarch.md): the heads of the 105 English pages follow one another without a gap once twelve are set from their images, the chapter counts agree with the last heads, ten samples right on both pages of the opening.",
-      "original": "grc",
-      "works": [
-        {
-          "id": "romulus",
-          "names": {
-            "en": "Romulus",
-            "pl": "Romulus"
-          },
-          "levels": [
-            {
-              "name": "chapter"
-            },
-            {
-              "name": "section"
-            }
-          ]
-        },
-        {
-          "id": "numa",
-          "names": {
-            "en": "Numa",
-            "pl": "Numa"
-          },
-          "levels": [
-            {
-              "name": "chapter"
-            },
-            {
-              "name": "section"
-            }
-          ]
-        },
-        {
-          "id": "theseus-romulus",
-          "names": {
-            "en": "Comparison of Theseus and Romulus",
-            "pl": "Porównanie Tezeusza z Romulusem"
-          },
-          "levels": [
-            {
-              "name": "chapter"
-            },
-            {
-              "name": "section"
-            }
-          ]
-        },
-        {
-          "id": "lycurgus-numa",
-          "names": {
-            "en": "Comparison of Lycurgus and Numa",
-            "pl": "Porównanie Likurga z Numą"
-          },
-          "levels": [
-            {
-              "name": "chapter"
-            },
-            {
-              "name": "section"
-            }
-          ]
-        }
-      ],
-      "example": "romulus 2.3–6"
     },
     {
       "source": "poetic-edda",

@@ -138,8 +138,8 @@ Lelewel's *Edda* has no recognised text at the library. Its passages are read fr
 Notes on the status, 2026-12-23:
 
 - **0.3** is done: the "coming soon" page is live at its address. On 2026-12-24 a test failed on purpose on pull request 3: GitHub reported `ci` as failed and as a required check of that pull request, under the active rule for `main`. The state `BLOCKED` alone proves nothing, because the rule also requires one approving review and that was missing too; a merge with the review given and `ci` failing was not tried.
-- **1.3:** 34 volumes are stored. The title pages of four scans differ from `SOURCES.md`, one scan lacks a leaf, and two editions name further translators; these are listed in `sources/FETCH-METHOD.md` and `sources/passages/checks/` and wait for the owner.
-- **1.4:** 24 of the 25 address schemes are confirmed against page images. The scheme for row 23 (original texts) is provisional: it is confirmed only where an original is indexed beside its translation.
+- **1.3:** 34 volumes were stored, 33 since the owner removed `plutarch` on 2026-12-24. The title pages of four scans differ from `SOURCES.md`, one scan lacks a leaf, and two editions name further translators; these are listed in `sources/FETCH-METHOD.md` and `sources/passages/checks/` and wait for the owner.
+- **1.4:** 23 of the 24 address schemes are confirmed against page images. The scheme for row 22 (original texts) is provisional: it is confirmed only where an original is indexed beside its translation.
 - **1.5:** every source with stored text has a name map. The original-language pages and Lelewel's *Edda* have none.
 - **2.3:** the owner approved the guide on 2026-12-23 (gate G2), with decisions on three points about translators and reprints (section 17 of the guide).
 
@@ -191,7 +191,7 @@ Each batch runs the chain of section 7 for its pages. Glossary entries are draft
 
 | Batch | Pages | Status |
 |---|---|---|
-| Greek 1 | Hera, Poseidon, Demeter, Hestia, Hades | doing: all but Hestia approved, her page waits for an image |
+| Greek 1 | Hera, Poseidon, Demeter, Hestia, Hades | done |
 | Greek 2 | Athena, Apollo, Artemis, Hermes | done |
 | Greek 3 | Ares, Aphrodite, Hephaestus, Dionysus | done |
 | Greek 4 | Introduction to Greek mythology; pass over links and glossary | done |

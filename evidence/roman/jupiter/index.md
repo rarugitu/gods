@@ -12,10 +12,10 @@ An overview in three parts: the sources that were harvested; what they have on e
 | 10 | `fasti` | [fasti.yaml](fasti.yaml) | 2026-12-24 | full | 103 | 210 | – |
 | 11 | `metamorphoses` | [metamorphoses.yaml](metamorphoses.yaml) | 2026-12-24 | full | 141 | 230 | `festivals` |
 | 13 | `livy` | [livy.yaml](livy.yaml) | 2026-12-24 | full | 22 | 47 | `symbols`, `parents`, `siblings`, `consorts`, `birth`, `festivals`, `appearance`, `variant` |
-| 20 | `edition-notes` | [edition-notes.yaml](edition-notes.yaml) | 2026-12-24 | partial | 2 | 5 | – |
-| 21 | `smith` | [smith.yaml](smith.yaml) | 2026-12-24 | partial | 95 | 140 | `birth` |
-| 22 | `bulfinch` | [bulfinch.yaml](bulfinch.yaml) | 2026-12-24 | full | 7 | 10 | `domains`, `symbols`, `siblings`, `consorts`, `children`, `birth`, `festivals`, `appearance` |
-| 24 | `hyginus` | [hyginus.yaml](hyginus.yaml) | 2026-12-24 | partial | 14 | 32 | `names`, `symbols`, `worship`, `festivals`, `appearance` |
+| 19 | `edition-notes` | [edition-notes.yaml](edition-notes.yaml) | 2026-12-24 | partial | 2 | 5 | – |
+| 20 | `smith` | [smith.yaml](smith.yaml) | 2026-12-24 | partial | 95 | 140 | `birth` |
+| 21 | `bulfinch` | [bulfinch.yaml](bulfinch.yaml) | 2026-12-24 | full | 7 | 10 | `domains`, `symbols`, `siblings`, `consorts`, `children`, `birth`, `festivals`, `appearance` |
+| 23 | `hyginus` | [hyginus.yaml](hyginus.yaml) | 2026-12-24 | partial | 14 | 32 | `names`, `symbols`, `worship`, `festivals`, `appearance` |
 
 Not read, where the coverage is partial:
 
@@ -23,7 +23,7 @@ Not read, where the coverage is partial:
 - `smith`: Left to evidence/greek/zeus/smith.yaml: the articles of Greek figures, in which this dictionary now and then prints Jupiter for Zeus (Ammon, Amaltheia, Callisto and others). Their hits were read here only as far as needed to see that they tell of Greek matters, and none was harvested. Long articles of Roman persons were read only around the name of the god, not from beginning to end. An article that speaks of him without printing his name or one of the words searched for can be missing. The refs in the notes were copied from the articles and were not looked up.
 - `hyginus`: The fables with a hit that are not listed as read whole under \`search\` were seen only in the lines around the name. They tell Greek stories; evidence/greek/zeus/hyginus.yaml has them, with every hit read. They were left out here on purpose.
 
-No evidence file here yet, of the sources that cover this pantheon: `eneida`, `przemiany`, `plutarch`, `originals`.
+No evidence file here yet, of the sources that cover this pantheon: `eneida`, `przemiany`, `originals`.
 
 No topic is one that every source above is silent on.
 

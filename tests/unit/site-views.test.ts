@@ -740,7 +740,7 @@ test("a title in another language than the page carries that language", () => {
   // A translated title is in the language of the page, and so is what no data
   // says anything about.
   assert.deepEqual(languages("hesiod", "theogony", "pl"), {});
-  assert.deepEqual(languages("plutarch", "numa", "pl"), {});
+  assert.deepEqual(languages("apollodorus", "epitome", "pl"), {});
 });
 
 test("the pieces of a citation carry the languages, and nothing else changes", () => {

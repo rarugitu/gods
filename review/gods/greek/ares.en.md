@@ -65,7 +65,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 253.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Ares<br>source `smith` · rank 21 · group B · volume `smith-1` · [scan page 294](https://archive.org/details/dictionaryofgre01smituoft/page/n293/mode/1up) (printed 276)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Ares<br>source `smith` · rank 20 · group B · volume `smith-1` · [scan page 294](https://archive.org/details/dictionaryofgre01smituoft/page/n293/mode/1up) (printed 276)
 
   > the god of war and one of the great Olympian gods of the Greeks
 
@@ -371,7 +371,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 93.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Ares<br>source `smith` · rank 21 · group B · volume `smith-1` · [scan page 294](https://archive.org/details/dictionaryofgre01smituoft/page/n293/mode/1up) (printed 276)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Ares<br>source `smith` · rank 20 · group B · volume `smith-1` · [scan page 294](https://archive.org/details/dictionaryofgre01smituoft/page/n293/mode/1up) (printed 276)
 
   > Alcippe, the daughter of Ares
 
@@ -383,7 +383,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 <strong>Counterparts: Mars<sup>→ roman/mars, no page yet</sup></strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Ares<br>source `smith` · rank 21 · group B · volume `smith-1` · [scan page 294](https://archive.org/details/dictionaryofgre01smituoft/page/n293/mode/1up) (printed 276)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Ares<br>source `smith` · rank 20 · group B · volume `smith-1` · [scan page 294](https://archive.org/details/dictionaryofgre01smituoft/page/n293/mode/1up) (printed 276)
 
   > The Romans identified their god Mars with the Greek Ares.
 
@@ -405,7 +405,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 203.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Ares<br>source `smith` · rank 21 · group B · volume `smith-1` · [scan page 294](https://archive.org/details/dictionaryofgre01smituoft/page/n293/mode/1up) (printed 276)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Ares<br>source `smith` · rank 20 · group B · volume `smith-1` · [scan page 294](https://archive.org/details/dictionaryofgre01smituoft/page/n293/mode/1up) (printed 276)
 
   > the god of war and one of the great Olympian gods of the Greeks
 
@@ -545,7 +545,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 <strong>Smith's <em>Dictionary</em> calls this son Phobus and says that Deimos is his brother and Aphrodite his mother.</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Phobus<br>source `smith` · rank 21 · group B · volume `smith-3` · [scan page 350](https://archive.org/details/dictionaryofgree03smituoft/page/n349/mode/1up) (printed 338)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Phobus<br>source `smith` · rank 20 · group B · volume `smith-3` · [scan page 350](https://archive.org/details/dictionaryofgree03smituoft/page/n349/mode/1up) (printed 338)
 
   > the personi- fication of fear, is described as a son of Ares and Cythereia, a brother of Deimos, and is one of the ordinary companions of Ares
 
@@ -555,7 +555,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 350.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Cythera<br>source `smith` · rank 21 · group B · volume `smith-1` · [scan page 943](https://archive.org/details/dictionaryofgre01smituoft/page/n942/mode/1up) (printed 925)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Cythera<br>source `smith` · rank 20 · group B · volume `smith-1` · [scan page 943](https://archive.org/details/dictionaryofgre01smituoft/page/n942/mode/1up) (printed 925)
 
   > surname of Aphrodite
 
@@ -1163,7 +1163,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 <strong>Frazer, the translator of Apollodorus, notes that the name Areopagus was commonly supposed to mean “the hill of Ares”.</strong>
 
-- *Apollodorus, The Library (Frazer), vol. 2*, p. 81–82<br>source `edition-notes` · rank 20 · group B · volume `apollodorus-2` · [scan page 93](https://archive.org/details/apollodoruslibra02apol/page/n92/mode/1up) (printed 81), [scan page 94](https://archive.org/details/apollodoruslibra02apol/page/n93/mode/1up) (printed 82)
+- *Apollodorus, The Library (Frazer), vol. 2*, p. 81–82<br>source `edition-notes` · rank 19 · group B · volume `apollodorus-2` · [scan page 93](https://archive.org/details/apollodoruslibra02apol/page/n92/mode/1up) (printed 81), [scan page 94](https://archive.org/details/apollodoruslibra02apol/page/n93/mode/1up) (printed 82)
 
   > The name Areopagus was
 
@@ -1179,7 +1179,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 <strong>According to Smith's <em>Dictionary</em>, the name was believed to come from this trial.</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Ares<br>source `smith` · rank 21 · group B · volume `smith-1` · [scan page 294](https://archive.org/details/dictionaryofgre01smituoft/page/n293/mode/1up) (printed 276)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Ares<br>source `smith` · rank 20 · group B · volume `smith-1` · [scan page 294](https://archive.org/details/dictionaryofgre01smituoft/page/n293/mode/1up) (printed 276)
 
   > Ares was acquitted, and this event was believed to have given rise to the name Areiopagus.
 
@@ -1195,13 +1195,13 @@ This sheet is the record of the check of the **English** text: every statement w
 
 Differs from [`child-harmonia`](#st-child-harmonia) (Relatives): Children: Harmonia
 
-Main version: rank 1 (`hesiod`). This variant: rank 21 (`smith`). ✅ The main version has the higher-ranked source.
+Main version: rank 1 (`hesiod`). This variant: rank 20 (`smith`). ✅ The main version has the higher-ranked source.
 
 #### <a id="st-v-harmonia-1"></a>`v-harmonia-1`
 
 <strong>According to others, says Smith's <em>Dictionary</em>, Harmonia is not a daughter of Ares and Aphrodite, but of Zeus and Electra, a daughter of Atlas.</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Harmonia<br>source `smith` · rank 21 · group B · volume `smith-2` · [scan page 364](https://archive.org/details/dictionaryofgree02smituoft/page/n363/mode/1up) (printed 350)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Harmonia<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 364](https://archive.org/details/dictionaryofgree02smituoft/page/n363/mode/1up) (printed 350)
 
   > a daughter of Ares and Aphrodite, or, according to others, of Zeus and Electra, the daughter of Atlas
 
@@ -1213,13 +1213,13 @@ Main version: rank 1 (`hesiod`). This variant: rank 21 (`smith`). ✅ The main v
 
 Differs from [`dragon-4`](#st-dragon-4) (Myth: The dragon at the spring): To atone for the slaughter, Cadmus serves Ares for an “eternal year”, which was then as long as eight years.
 
-Main version: rank 7 (`apollodorus`). This variant: rank 21 (`smith`). ✅ The main version has the higher-ranked source.
+Main version: rank 7 (`apollodorus`). This variant: rank 20 (`smith`). ✅ The main version has the higher-ranked source.
 
 #### <a id="st-v-service-1"></a>`v-service-1`
 
 <strong>Some, says Smith's <em>Dictionary</em>, tell that Cadmus had to serve only one year for killing the dragon, and not eight.</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Cadmus<br>source `smith` · rank 21 · group B · volume `smith-1` · [scan page 542](https://archive.org/details/dictionaryofgre01smituoft/page/n541/mode/1up) (printed 524)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Cadmus<br>source `smith` · rank 20 · group B · volume `smith-1` · [scan page 542](https://archive.org/details/dictionaryofgre01smituoft/page/n541/mode/1up) (printed 524)
 
   > Cadmus was punished for having slain the dragon by being obliged to serve for a certain period of time, some say one year, others eight years.
 

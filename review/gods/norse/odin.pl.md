@@ -311,7 +311,7 @@ Each citation of the page once, as the English and the Polish page print it.
 
 #### <a id="quote-1"></a>Quote 1, on [`wisdom-2`](#st-wisdom-2)
 
-*Edda poetycka*, Hovamol 139, przeł. Bellows<br>source `poetic-edda` · rank 15 · group A · volume `poetic-edda` · [scan page 100](https://archive.org/details/poeticedda00edda/page/n99/mode/1up) (printed 60)
+*Edda poetycka*, Hovamol 139, przeł. Bellows<br>source `poetic-edda` · rank 14 · group A · volume `poetic-edda` · [scan page 100](https://archive.org/details/poeticedda00edda/page/n99/mode/1up) (printed 60)
 
 **Our own translation**, marked as ours on the page. The passage as the library has it:
 
@@ -328,7 +328,7 @@ Shown on the Polish page:
 
 #### <a id="quote-2"></a>Quote 2, on [`wisdom-9`](#st-wisdom-9)
 
-*Edda (1828)*, p. 25, przeł. Lelewel<br>source `edda-lelewel` · rank 17 · group A · volume `edda-lelewel-1828` · [scan page 15](https://polona.pl/item-view/c0714438-e2d5-4ea5-9245-1a9cfd27cf70?page=15)
+*Edda (1828)*, p. 25, przeł. Lelewel<br>source `edda-lelewel` · rank 16 · group A · volume `edda-lelewel-1828` · [scan page 15](https://polona.pl/item-view/c0714438-e2d5-4ea5-9245-1a9cfd27cf70?page=15)
 
 Shown on the Polish page **as it stands** in the library's text:
 
@@ -338,7 +338,7 @@ Shown on the Polish page **as it stands** in the library's text:
 
 #### <a id="quote-3"></a>Quote 3, on [`hall-6`](#st-hall-6)
 
-*Edda (1828)*, p. 28, przeł. Lelewel<br>source `edda-lelewel` · rank 17 · group A · volume `edda-lelewel-1828` · [scan page 17](https://polona.pl/item-view/c0714438-e2d5-4ea5-9245-1a9cfd27cf70?page=17)
+*Edda (1828)*, p. 28, przeł. Lelewel<br>source `edda-lelewel` · rank 16 · group A · volume `edda-lelewel-1828` · [scan page 17](https://polona.pl/item-view/c0714438-e2d5-4ea5-9245-1a9cfd27cf70?page=17)
 
 Shown **in other words than the library's text has**: modern spelling, a changed name in square brackets, or a recognition error corrected against the page image. The words that differ are bold.
 

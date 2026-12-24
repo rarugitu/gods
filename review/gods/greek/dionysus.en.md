@@ -54,7 +54,7 @@ Nothing on this sheet is marked for attention.
 
   ✅ Found word for word on scan page 105.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Dionysus<br>source `smith` · rank 21 · group B · volume `smith-1` · [scan page 1066](https://archive.org/details/dictionaryofgre01smituoft/page/n1065/mode/1up) (printed 1048)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Dionysus<br>source `smith` · rank 20 · group B · volume `smith-1` · [scan page 1066](https://archive.org/details/dictionaryofgre01smituoft/page/n1065/mode/1up) (printed 1048)
 
   > the god of wine, the inventor and teacher of its cultivation
 
@@ -94,7 +94,7 @@ Nothing on this sheet is marked for attention.
 
 <strong>Domain: Theatre</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Dionysus<br>source `smith` · rank 21 · group B · volume `smith-1` · [scan page 1066](https://archive.org/details/dictionaryofgre01smituoft/page/n1065/mode/1up) (printed 1048)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Dionysus<br>source `smith` · rank 20 · group B · volume `smith-1` · [scan page 1066](https://archive.org/details/dictionaryofgre01smituoft/page/n1065/mode/1up) (printed 1048)
 
   > regarded as the god of tragic art, and as the protector of theatres
 
@@ -116,7 +116,7 @@ Nothing on this sheet is marked for attention.
 
   ✅ Found word for word on scan page 487.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Dionysus<br>source `smith` · rank 21 · group B · volume `smith-1` · [scan page 1067](https://archive.org/details/dictionaryofgre01smituoft/page/n1066/mode/1up) (printed 1049)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Dionysus<br>source `smith` · rank 20 · group B · volume `smith-1` · [scan page 1067](https://archive.org/details/dictionaryofgre01smituoft/page/n1066/mode/1up) (printed 1049)
 
   > we may notice the vine, ivy, laurel, and asphodel
 
@@ -134,7 +134,7 @@ Nothing on this sheet is marked for attention.
 
   ✅ Found word for word on scan page 507.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Dionysus<br>source `smith` · rank 21 · group B · volume `smith-1` · [scan page 1067](https://archive.org/details/dictionaryofgre01smituoft/page/n1066/mode/1up) (printed 1049)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Dionysus<br>source `smith` · rank 20 · group B · volume `smith-1` · [scan page 1067](https://archive.org/details/dictionaryofgre01smituoft/page/n1066/mode/1up) (printed 1049)
 
   > we may notice the vine, ivy, laurel, and asphodel
 
@@ -158,7 +158,7 @@ Nothing on this sheet is marked for attention.
 
 <strong>Symbol: panther</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Dionysus<br>source `smith` · rank 21 · group B · volume `smith-1` · [scan page 1067](https://archive.org/details/dictionaryofgre01smituoft/page/n1066/mode/1up) (printed 1049)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Dionysus<br>source `smith` · rank 20 · group B · volume `smith-1` · [scan page 1067](https://archive.org/details/dictionaryofgre01smituoft/page/n1066/mode/1up) (printed 1049)
 
   > the dolphin, serpent, tiger, lynx, panther, and ass
 
@@ -170,7 +170,7 @@ Nothing on this sheet is marked for attention.
 
 <strong>Symbol: dolphin</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Dionysus<br>source `smith` · rank 21 · group B · volume `smith-1` · [scan page 1067](https://archive.org/details/dictionaryofgre01smituoft/page/n1066/mode/1up) (printed 1049)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Dionysus<br>source `smith` · rank 20 · group B · volume `smith-1` · [scan page 1067](https://archive.org/details/dictionaryofgre01smituoft/page/n1066/mode/1up) (printed 1049)
 
   > the dolphin, serpent, tiger, lynx, panther, and ass
 
@@ -236,7 +236,7 @@ Nothing on this sheet is marked for attention.
 
 Belongs to the variant [`v-zagreus`](#var-v-zagreus), not to the main version.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Zagreus<br>source `smith` · rank 21 · group B · volume `smith-3` · [scan page 1321](https://archive.org/details/dictionaryofgree03smituoft/page/n1320/mode/1up) (printed 1309)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Zagreus<br>source `smith` · rank 20 · group B · volume `smith-3` · [scan page 1321](https://archive.org/details/dictionaryofgree03smituoft/page/n1320/mode/1up) (printed 1309)
 
   > a surname of the mystic Dionysus
 
@@ -356,7 +356,7 @@ Belongs to the variant [`v-zagreus`](#var-v-zagreus), not to the main version.
 
 <strong>According to Smith's <em>Dictionary</em>, he is the god of wine and teacher of its cultivation, and was also regarded as the god of tragic art.</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Dionysus<br>source `smith` · rank 21 · group B · volume `smith-1` · [scan page 1066](https://archive.org/details/dictionaryofgre01smituoft/page/n1065/mode/1up) (printed 1048)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Dionysus<br>source `smith` · rank 20 · group B · volume `smith-1` · [scan page 1066](https://archive.org/details/dictionaryofgre01smituoft/page/n1065/mode/1up) (printed 1048)
 
   > the god of wine, the inventor and teacher of its cultivation
 
@@ -450,7 +450,7 @@ Belongs to the variant [`v-zagreus`](#var-v-zagreus), not to the main version.
 
   ✅ Found word for word on scan page 385.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Dionysus<br>source `smith` · rank 21 · group B · volume `smith-1` · [scan page 1064](https://archive.org/details/dictionaryofgre01smituoft/page/n1063/mode/1up) (printed 1046)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Dionysus<br>source `smith` · rank 20 · group B · volume `smith-1` · [scan page 1064](https://archive.org/details/dictionaryofgre01smituoft/page/n1063/mode/1up) (printed 1046)
 
   > the son of Zeus and Semele, the daughter of Cadmus of Thebes
 
@@ -872,7 +872,7 @@ Belongs to the variant [`v-zagreus`](#var-v-zagreus), not to the main version.
 
   ✅ Found word for word on scan page 397.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Agave<br>source `smith` · rank 21 · group B · volume `smith-1` · [scan page 84](https://archive.org/details/dictionaryofgre01smituoft/page/n83/mode/1up) (printed 66)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Agave<br>source `smith` · rank 20 · group B · volume `smith-1` · [scan page 84](https://archive.org/details/dictionaryofgre01smituoft/page/n83/mode/1up) (printed 66)
 
   > mount Cithaeron
 
@@ -1054,7 +1054,7 @@ Belongs to the variant [`v-zagreus`](#var-v-zagreus), not to the main version.
 
 Differs from [`parent-semele`](#st-parent-semele) (Relatives): Parents: Semele<sup>→ glossary:semele</sup>
 
-Main version: rank 1 (`hesiod`). This variant: rank 21 (`smith`). ✅ The main version has the higher-ranked source.
+Main version: rank 1 (`hesiod`). This variant: rank 20 (`smith`). ✅ The main version has the higher-ranked source.
 
 Relatives that belong to this variant: [`parent-persephone`](#st-parent-persephone).
 
@@ -1062,7 +1062,7 @@ Relatives that belong to this variant: [`parent-persephone`](#st-parent-persepho
 
 <strong>Smith's <em>Dictionary</em> tells of a mystic Dionysus, called Zagreus, whom Zeus, in the form of a dragon, is said to have fathered with Persephone.</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Zagreus<br>source `smith` · rank 21 · group B · volume `smith-3` · [scan page 1321](https://archive.org/details/dictionaryofgree03smituoft/page/n1320/mode/1up) (printed 1309)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Zagreus<br>source `smith` · rank 20 · group B · volume `smith-3` · [scan page 1321](https://archive.org/details/dictionaryofgree03smituoft/page/n1320/mode/1up) (printed 1309)
 
   > a surname of the mystic Dionysus
 
@@ -1078,7 +1078,7 @@ Relatives that belong to this variant: [`parent-persephone`](#st-parent-persepho
 
 <strong>The <ins>Titans</ins><sup>→ glossary:titans</sup> tear Zagreus to pieces, and <ins>Athena</ins><sup>→ greek/athena</sup> carries his heart to Zeus.</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Zagreus<br>source `smith` · rank 21 · group B · volume `smith-3` · [scan page 1321](https://archive.org/details/dictionaryofgree03smituoft/page/n1320/mode/1up) (printed 1309)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Zagreus<br>source `smith` · rank 20 · group B · volume `smith-3` · [scan page 1321](https://archive.org/details/dictionaryofgree03smituoft/page/n1320/mode/1up) (printed 1309)
 
   > He was torn to pieces by the Titans
 
@@ -1365,7 +1365,7 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 
 <strong>The thyrsus is a staff entwined with ivy and headed with a pine-cone, according to Smith's <em>Dictionary</em>.</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Dionysus<br>source `smith` · rank 21 · group B · volume `smith-1` · [scan page 1066](https://archive.org/details/dictionaryofgre01smituoft/page/n1065/mode/1up) (printed 1048)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Dionysus<br>source `smith` · rank 20 · group B · volume `smith-1` · [scan page 1066](https://archive.org/details/dictionaryofgre01smituoft/page/n1065/mode/1up) (printed 1048)
 
   > carrying in their hands thyrsus-staffs (entwined with ivy, and headed with pine-cones)
 
@@ -1377,7 +1377,7 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 
 <strong>In works of art, the women who follow <ins>Dionysus</ins><sup>→ greek/dionysus</sup> carry it in their hands.</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Dionysus<br>source `smith` · rank 21 · group B · volume `smith-1` · [scan page 1066](https://archive.org/details/dictionaryofgre01smituoft/page/n1065/mode/1up) (printed 1048)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Dionysus<br>source `smith` · rank 20 · group B · volume `smith-1` · [scan page 1066](https://archive.org/details/dictionaryofgre01smituoft/page/n1065/mode/1up) (printed 1048)
 
   > by Bacchantic women
 

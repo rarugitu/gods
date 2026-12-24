@@ -1028,8 +1028,8 @@ test("the real fetch plan agrees with SOURCES.md and covers every scan", () => {
   const sources = loadSourcesFile();
   assert.deepEqual(checkPlan(plan, sources), []);
   const volumes = planVolumes(plan);
-  assert.equal(volumes.length, 36);
-  assert.equal(new Set(volumes.map((v) => v.id)).size, 36);
+  assert.equal(volumes.length, 35);
+  assert.equal(new Set(volumes.map((v) => v.id)).size, 35);
   assert.deepEqual(
     volumes.filter((v) => v.text === "none").map((v) => v.id),
     ["edda-lelewel-1807", "edda-lelewel-1828"],
@@ -1060,7 +1060,7 @@ test("checkPlan reports every kind of disagreement with SOURCES.md", () => {
   };
   assert.match(
     change((p) => p.rows.pop()).join("\n"),
-    /the plan has 21 rows, "Where to read" has 22/,
+    /the plan has 20 rows, "Where to read" has 21/,
   );
   assert.match(
     change((p) => {

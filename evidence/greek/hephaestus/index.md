@@ -13,8 +13,8 @@ An overview in three parts: the sources that were harvested; what they have on e
 | 4 | `odyssey` | [odyssey.yaml](odyssey.yaml) | 2026-12-24 | full | 15 | 26 | `siblings`, `children`, `worship`, `festivals` |
 | 6 | `homeric-hymns` | [homeric-hymns.yaml](homeric-hymns.yaml) | 2026-12-24 | full | 5 | 9 | `symbols`, `siblings`, `consorts`, `children`, `festivals` |
 | 7 | `apollodorus` | [apollodorus.yaml](apollodorus.yaml) | 2026-12-24 | full | 22 | 28 | `names`, `siblings`, `festivals`, `other` |
-| 21 | `smith` | [smith.yaml](smith.yaml) | 2026-12-24 | partial | 36 | 54 | `siblings` |
-| 24 | `hyginus` | [hyginus.yaml](hyginus.yaml) | 2026-12-24 | full | 9 | 17 | `names`, `domains`, `worship`, `festivals`, `appearance` |
+| 20 | `smith` | [smith.yaml](smith.yaml) | 2026-12-24 | partial | 36 | 54 | `siblings` |
+| 23 | `hyginus` | [hyginus.yaml](hyginus.yaml) | 2026-12-24 | full | 9 | 17 | `names`, `domains`, `worship`, `festivals`, `appearance` |
 
 Not read, where the coverage is partial:
 

@@ -7,12 +7,14 @@ Tasks 1.2 and 1.3 of [`docs/PLAN.md`](../docs/PLAN.md): the method, the trials t
 | Part | State |
 |---|---|
 | Polona: text page by page, printed page numbers, page images | Works. Trial book fetched and checked against five page images. Eight volumes stored |
-| Internet Archive: text page by page, printed page numbers, page images | Works. Trial book (`poetic-edda`) fetched and checked against five page images. All 26 listed scans stored |
+| Internet Archive: text page by page, printed page numbers, page images | Works. Trial book (`poetic-edda`) fetched and checked against five page images. All 25 listed scans stored |
 | Lelewel's *Edda* (two Polona scans) | No recognised text exists. The plan records the reason |
 
-`node tools/sources/verify.ts --complete` passes: 34 of 36 scans stored, 2 without recognised text by plan.
+`node tools/sources/verify.ts --complete` passes: 33 of 35 scans stored, 2 without recognised text by plan.
 
-**One scan is a later printing than `SOURCES.md` states (`plutarch-1`), one scan lacks a leaf, and one has a leaf twice.** See "Printing statements on the title pages" and "Gaps and repeats in the scans" below. Every volume is the scan that `SOURCES.md` names. By the owner's decision of 2026-12-23 a scan of a later printing is replaced by a scan of a printing from before 1931 with a dated title page, and `SOURCES.md` names the new scan: see "Scans replaced on 2026-12-23".
+**One scan lacks a leaf, and one has a leaf twice.** See "Gaps and repeats in the scans" below. Every volume is the scan that `SOURCES.md` names. By the owner's decision of 2026-12-23 a scan of a later printing is replaced by a scan of a printing from before 1931 with a dated title page, and `SOURCES.md` names the new scan: see "Scans replaced on 2026-12-23".
+
+**`plutarch-1` was removed on 2026-12-24.** Its scan is a reprint of 1959, no scan to replace it was found, and the owner took the source `plutarch` off the list. The records of the fetch below were made before that and still count it: 26 scans of the Internet Archive, 34 stored volumes.
 
 ## Hosts
 
@@ -154,7 +156,7 @@ The title page and its back were looked at on the page image for every one of th
 
 | Volume | `SOURCES.md` says | The scan says |
 |---|---|---|
-| `plutarch-1` (`plutarchslives01plutuoft`) | "Preface dated 1914; printing year not stated" | Title page (leaf 7): "… London / William Heinemann Ltd / Cambridge, Massachusetts / Harvard University Press / MCMLIX". Back (leaf 8): "First Printed 1914 / Reprinted 1928, 1948, 1959 / Printed in Great Britain". **The printing year is stated: the scan is the 1959 reprint** |
+| `plutarch-1` (`plutarchslives01plutuoft`), removed on 2026-12-24 | "Preface dated 1914; printing year not stated" | Title page (leaf 7): "… London / William Heinemann Ltd / Cambridge, Massachusetts / Harvard University Press / MCMLIX". Back (leaf 8): "First Printed 1914 / Reprinted 1928, 1948, 1959 / Printed in Great Britain". **The printing year is stated: the scan is the 1959 reprint** |
 
 Whether the reprints differ in text from the early printings was examined when the replacements were looked for: see "Scans replaced on 2026-12-23".
 
@@ -295,7 +297,7 @@ Seen on the pages that were compared with their images. Recognition errors are n
 
 ## Language tags
 
-Two rules exist (`tools/lib/lang.ts`). The eight Polona volumes were tagged with the page rule (`detectLanguage`) and keep their tags. The 26 Internet Archive volumes are tagged with the line rule (`detectLanguageByLines`). Both are described in `README.md`.
+Two rules exist (`tools/lib/lang.ts`). The eight Polona volumes were tagged with the page rule (`detectLanguage`) and keep their tags. The 25 Internet Archive volumes are tagged with the line rule (`detectLanguageByLines`). Both are described in `README.md`.
 
 ### The page rule and its limits
 
@@ -343,7 +345,7 @@ So inside the facing parts every translation page with enough text is `en`, and 
 | `mixed` | The original with a long English note below it, or a page of commentary or apparatus in both languages. Never a clean translation page inside the facing parts |
 | `und` | Fewer than 40 letters; names and numbers; or Greek recognised as noise (`hesiod-hymns`, `odyssey-2`: all Greek pages). No tag of its own was made for noise Greek: it cannot be told from other unreadable text |
 
-The pages of source 23 (`originals`) are therefore the pages tagged `grc`, `la` or `mixed`; in `hesiod-hymns` and `odyssey-2` the Greek has no usable text and must be read from the page images.
+The pages of source 22 (`originals`) are therefore the pages tagged `grc`, `la` or `mixed`; in `hesiod-hymns` and `odyssey-2` the Greek has no usable text and must be read from the page images.
 
 ## An accident during task 1.3
 
@@ -351,7 +353,7 @@ The pages of source 23 (`originals`) are therefore the pages tagged `grc`, `la` 
 
 ## Open points
 
-1. **For the owner:** the later printing still stored (`plutarch-1`): see "Printing statements on the title pages". No scan that could replace it was found that the tools can index; the candidates are in the report of the task of 2026-12-23. By the owner's decision the volume is not quoted until the owner decides.
+1. Settled: no scan that could replace the later printing `plutarch-1` was found that the tools can index (the candidates are in the report of the task of 2026-12-23), and the owner removed the source on 2026-12-24.
 2. **For the owner:** `odyssey-1` lacks printed pages 309–310. A passage of *Odyssey* 9.76–131 cannot be quoted in full from this scan.
 3. The Polona reader link (`item-view/<id>?page=<n>`) is still untried (task 2.4).
 4. Published quotes need the proofreading against the page image that `PLAN.md` section 7 asks for; for Greek and for Fraktur this is where most corrections will fall.

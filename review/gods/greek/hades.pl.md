@@ -117,7 +117,7 @@ Notes of the language check on names, labels and the file:
 | <a id="st-taking-2"></a>`taking-2` | To please Hades, Earth makes a marvellous flower grow as a snare for the girl, a narcissus. | Chcąc dogodzić Hadesowi, Ziemia sprawia, że jako pułapka na dziewczynę wyrasta cudowny kwiat, narcyz. |
 | <a id="st-taking-3"></a>`taking-3` | When she reaches for it, the ground opens and the god springs out with his immortal horses. | Gdy Persefona po niego sięga, ziemia się rozstępuje i wyskakuje z niej bóg ze swoimi nieśmiertelnymi końmi. |
 | <a id="st-taking-4"></a>`taking-4` | He takes her on his golden chariot against her will, while she cries out to her father. | Zabiera ją na swój złoty rydwan wbrew jej woli, a ona krzykiem wzywa ojca. |
-| <a id="st-taking-5"></a>`taking-5` | Demeter, in her anger, keeps the seed hidden from men, and Zeus sends Hermes<sup>→ greek/hermes, no page yet</sup> to bring Persephone back. | Rozgniewana Demeter ukrywa przed ludźmi ziarno, a Zeus posyła Hermesa<sup>→ greek/hermes, no page yet</sup>, by sprowadził Persefonę z powrotem. |
+| <a id="st-taking-5"></a>`taking-5` | Demeter, in her anger, keeps the seed hidden from men, and Zeus sends <ins>Hermes</ins><sup>→ greek/hermes</sup> to bring Persephone back. | Rozgniewana Demeter ukrywa przed ludźmi ziarno, a Zeus posyła <ins>Hermesa</ins><sup>→ greek/hermes</sup>, by sprowadził Persefonę z powrotem. |
 | <a id="st-taking-6"></a>`taking-6` | Hermes finds Hades seated on a couch, and beside him his wife, who longs for her mother. | Hermes zastaje Hadesa siedzącego na łożu, a obok niego jego żonę, która tęskni za matką. |
 
 ### Myth: The pomegranate seed
@@ -152,7 +152,7 @@ Notes of the language check on names, labels and the file:
 | <a id="st-dreaded-2"></a>`dreaded-2` | According to Smith’s <em>Dictionary</em>, people preferred to call him Pluton, the giver of wealth, to saying his dreaded name. | Według <em>Słownika</em> Smitha ludzie woleli nazywać go Plutonem, dawcą bogactwa, niż wymawiać jego budzące lęk imię. |
 | <a id="st-dreaded-3"></a>`dreaded-3` | He had a temple in Elis, the <em>Dictionary</em> adds, that was opened only once a year. | <em>Słownik</em> dodaje, że w Elidzie miał on świątynię, którą otwierano tylko raz w roku. |
 | <a id="st-dreaded-4"></a>`dreaded-4` | Whoever wears the cap of Hades cannot be seen by others. | Kto nosi czapkę Hadesa, tego inni nie widzą. |
-| <a id="st-dreaded-5"></a>`dreaded-5` | In the <em>Iliad</em>, Athena<sup>→ greek/athena, no page yet</sup> puts it on so that Ares<sup>→ greek/ares, no page yet</sup> will not see her. | W <em>Iliadzie</em> wkłada ją Atena<sup>→ greek/athena, no page yet</sup>, żeby nie zobaczył jej Ares<sup>→ greek/ares, no page yet</sup>. |
+| <a id="st-dreaded-5"></a>`dreaded-5` | In the <em>Iliad</em>, <ins>Athena</ins><sup>→ greek/athena</sup> puts it on so that <ins>Ares</ins><sup>→ greek/ares</sup> will not see her. | W <em>Iliadzie</em> wkłada ją <ins>Atena</ins><sup>→ greek/athena</sup>, żeby nie zobaczył jej <ins>Ares</ins><sup>→ greek/ares</sup>. |
 | <a id="st-dreaded-6"></a>`dreaded-6` | Heracles once wounds Hades with an arrow at Pylos. | Pewnego razu Herakles rani Hadesa strzałą w Pylos. |
 | <a id="st-dreaded-7"></a>`dreaded-7` | In pain the god goes up to <ins>Olympus</ins><sup>→ glossary:olympus</sup>, where Paeeon heals him with herbs. | Cierpiąc z bólu, bóg udaje się na <ins>Olimp</ins><sup>→ glossary:olympus</sup>, gdzie Pajeon leczy go ziołami. |
 
