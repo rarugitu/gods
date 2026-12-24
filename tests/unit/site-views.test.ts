@@ -627,6 +627,14 @@ test("a symbol with an entry leads to it, a symbol without one is plain", () => 
   assert.equal(inRelease({ approvals: {} }), null);
 });
 
+test("an entry names its mythology, which has to agree with no kind", () => {
+  const entry = glossaryView(
+    [...model.glossary.values()].filter(({ id }) => id === "mock-mountain"),
+    options("draft", "pl"),
+  ).entries[0];
+  assert.deepEqual(entry?.pantheons, ["Mitologia testyjska"]);
+});
+
 test("an entry names the pages and the entries that lead to it", () => {
   const uses = (state: SiteState, lang: string, source = model) =>
     Object.fromEntries(
@@ -681,11 +689,11 @@ test("an entry names the pages and the entries that lead to it", () => {
     "mock-mountain"
   ];
   assert.ok(
-    both?.includes("Testus (Testian): /en/testian/testus/"),
+    both?.includes("Testus · Testian mythology: /en/testian/testus/"),
     both?.join(),
   );
   assert.ok(
-    both?.includes("Testus (Mockish): /en/mockish/testus/"),
+    both?.includes("Testus · Mockish mythology: /en/mockish/testus/"),
     both?.join(),
   );
 });

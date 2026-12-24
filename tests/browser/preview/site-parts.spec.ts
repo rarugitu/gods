@@ -151,7 +151,9 @@ test.describe("the glossary", () => {
     const uses = page.locator("#mock-mountain [data-uses]").first();
     await expect(uses).toContainText("Na tych stronach");
     // Two pantheons have a god of this name.
-    await uses.getByRole("link", { name: "Testus (testyjski)" }).click();
+    await uses
+      .getByRole("link", { name: "Testus · Mitologia testyjska" })
+      .click();
     await expect(page).toHaveURL(new URL("pl/testian/testus/", baseURL).href);
   });
 

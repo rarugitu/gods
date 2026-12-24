@@ -434,7 +434,7 @@ test("a part the sources say nothing about is marked as not known", async ({
   await expect(myths).toContainText("Not known from the sources.");
   await page.goto("pl/mockish/testus/");
   await expect(page.getByRole("region", { name: "Mity" })).toContainText(
-    "Źródła o tym nie mówią.",
+    "Źródła tego nie podają.",
   );
 });
 

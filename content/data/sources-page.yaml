@@ -42,17 +42,18 @@ intro:
       pl: Dlaczego możemy z nich korzystać
     text:
       - en: >-
-          All of them are in the public domain in both the European Union and
-          the United States. For the EU this means that everyone whose text we
-          use died in {diedLimit} or earlier; for the US, that the edition was
-          published in {publishedLimit} or earlier. Each entry gives the years
-          of its own edition.
+          Everything we use from them is in the public domain in both the
+          European Union and the United States. For the EU this means that
+          everyone whose text we use died in {diedLimit} or earlier; for the US,
+          that the edition was published in {publishedLimit} or earlier. Each
+          entry says how its own edition meets these conditions.
         pl: >-
-          Wszystkie należą do domeny publicznej zarówno w Unii Europejskiej, jak
-          i w Stanach Zjednoczonych. W Unii oznacza to, że każda osoba, z której
-          tekstu korzystamy, zmarła najpóźniej w {diedLimit} r., a w USA – że
-          wydanie ukazało się najpóźniej w {publishedLimit} r. Przy każdej
-          pozycji podajemy daty dotyczące jej wydania.
+          Wszystko, co z nich bierzemy, należy do domeny publicznej zarówno
+          w Unii Europejskiej, jak i w Stanach Zjednoczonych. W Unii oznacza to,
+          że każda osoba, z której tekstu korzystamy, zmarła najpóźniej
+          w {diedLimit} r., a w USA – że wydanie ukazało się najpóźniej
+          w {publishedLimit} r. Przy każdej pozycji podajemy, jak jej wydanie
+          spełnia te warunki.
 
 notes:
   - title:
@@ -90,11 +91,11 @@ notes:
           polsku. Tłumaczymy je sami, dlatego mają najniższą rangę,
           a stwierdzenie oparte wyłącznie na nich ma dopisek „przekład własny”.
       - en: >-
-          On the Polish pages, a quote for which there is no listed Polish
+          On the Polish pages, a quote that is not taken from a listed Polish
           translation is translated by us as well, and marked in the same way.
         pl: >-
-          Na polskich stronach sami tłumaczymy także cytaty, dla których na
-          liście nie ma polskiego przekładu, i oznaczamy je tak samo.
+          Na polskich stronach sami tłumaczymy także cytaty, które nie pochodzą
+          z polskiego przekładu z listy, i oznaczamy je tak samo.
   - title:
       en: Where to read the books
       pl: Gdzie przeczytać te książki
@@ -107,8 +108,8 @@ notes:
         pl: >-
           Odnośniki prowadzą do skanów wydań, z których korzystamy: w Internet
           Archive i w Polonie, bibliotece cyfrowej Biblioteki Narodowej. Obok
-          podajemy, który druk zeskanowano. Późniejszy dodruk jest na liście
-          tylko wtedy, gdy powtarza tekst bez zmian.
+          podajemy, które wydanie zeskanowano. Późniejszy przedruk jest na
+          liście tylko wtedy, gdy powtarza tekst bez zmian.
 
 # {died} and {published} are the last years of the row in SOURCES.md.
 basis:
@@ -117,14 +118,14 @@ basis:
       EU: nobody whose text we use died after {died} (limit: {diedLimit}). US:
       published no later than {published} (limit: {publishedLimit}).
     pl: >-
-      UE: nikt, z czyjego tekstu korzystamy, nie zmarł po {died} r. (granica:
-      {diedLimit}). USA: wydano najpóźniej w {published} r. (granica:
+      UE: wszyscy, z których tekstu korzystamy, zmarli najpóźniej w {died} r.
+      (granica: {diedLimit}). USA: wydano najpóźniej w {published} r. (granica:
       {publishedLimit}).
   # Sources whose row does not say all of it.
   own:
     edition-notes:
       en: The same as for the edition in which the note stands.
-      pl: Taka sama jak dla wydania, z którego pochodzi dany wstęp lub przypis.
+      pl: Tak samo jak w przypadku wydania, z którego pochodzi dany wstęp lub przypis.
     # docs/SOURCES.md, "Notes on editions", row 21.
     smith:
       en: >-
@@ -212,7 +213,7 @@ cells:
   any edition that qualifies:
     pl: każde wydanie, które spełnia warunki
   G. Neckel (1940), F. Niedner (1934); F. Genzmer's stanzas are excluded:
-    pl: G. Neckel (1940), F. Niedner (1934); strofy w przekładzie F. Genzmera są wyłączone
+    pl: G. Neckel (1940), F. Niedner (1934); bez strof w przekładzie F. Genzmera
   1807, revised 1828:
     pl: 1807, wydanie poprawione 1828
 
@@ -238,13 +239,13 @@ cells:
 
   # Where to read: the printing
   1928 reprint; 1947 reprint of the 1925 text:
-    pl: dodruk z 1928 r.; dodruk tekstu z 1925 r., wydany w 1947 r.
+    pl: przedruk z 1928 r.; przedruk tekstu z 1925 r., wydany w 1947 r.
   1930 reprints of 1916 and 1918:
-    pl: dodruki z 1930 r. wydań z 1916 i 1918 r.
+    pl: przedruki z 1930 r. wydań z 1916 i 1918 r.
   1929 reprint of the second edition of 1921; 1929 reprint of the 1916 text:
-    pl: dodruk drugiego wydania z 1921 r., wydany w 1929 r.; dodruk tekstu z 1916 r., wydany w 1929 r.
+    pl: przedruk drugiego wydania z 1921 r., wydany w 1929 r.; przedruk tekstu z 1916 r., wydany w 1929 r.
   1967 reprint of the 1919 text:
-    pl: dodruk tekstu z 1919 r., wydany w 1967 r.
+    pl: przedruk tekstu z 1919 r., wydany w 1967 r.
   Preface dated 1914; printing year not stated:
     pl: przedmowa z datą 1914; rok druku niepodany
   1870 printing:

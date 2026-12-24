@@ -12,7 +12,34 @@ body:
         text:
           en: There is no page at this address.
           pl: Pod tym adresem nie ma żadnej strony.
+        check:
+          verdict: supported
+          note: "The host serves this page for every address without a page (src/pages/404.astro)."
+          date: 2026-12-24
+          fingerprint: sha256:f9a95bccefbef298
       - id: n2
         text:
           en: The address may contain a mistake, or the page may have been moved.
           pl: Być może w adresie jest błąd albo strona została przeniesiona.
+        check:
+          verdict: supported
+          note: "Two possible reasons, given as possible; nothing on the site speaks against them."
+          date: 2026-12-24
+          fingerprint: sha256:ef6e6e220a98f3c0
+checked:
+  en:
+    date: 2026-12-24
+    fingerprint: sha256:52696fafdd6afef21e80baade715efba3d5bfc505fae5812ccc50b2a5ee11bf2
+  pl:
+    date: 2026-12-24
+    fingerprint: sha256:6e7f096004dd0564124abe4f86418a572ba5d95a19e2560b6890c3d37fb17453
+    of: sha256:52696fafdd6afef21e80baade715efba3d5bfc505fae5812ccc50b2a5ee11bf2
+approvals:
+  en:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:52696fafdd6afef21e80baade715efba3d5bfc505fae5812ccc50b2a5ee11bf2
+  pl:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:6e7f096004dd0564124abe4f86418a572ba5d95a19e2560b6890c3d37fb17453

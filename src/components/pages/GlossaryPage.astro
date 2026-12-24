@@ -36,7 +36,7 @@ const view = glossaryView(page.entries, viewOptions(page.lang));
           <span class="draft-mark">{texts.draft.label}</span>
         )}
       </h2>
-      <p class="muted">{[entry.kind, ...entry.pantheons].join(", ")}</p>
+      <p class="muted">{[entry.kind, ...entry.pantheons].join(" · ")}</p>
       {(entry.original !== null || entry.otherNames.length > 0) && (
         <ul class="name-list">
           {[

@@ -19,7 +19,7 @@ const EXPECTED = [
     code: "pl",
     title: "Numina – wkrótce",
     tagline:
-      "Bogowie mitologii greckiej, rzymskiej i nordyckiej, a każde stwierdzenie jest powiązane z fragmentem książki z domeny publicznej.",
+      "Bogowie mitologii greckiej, rzymskiej i nordyckiej. Każde stwierdzenie jest powiązane z fragmentem książki z domeny publicznej.",
     skip: "Przejdź do treści",
   },
 ] as const;

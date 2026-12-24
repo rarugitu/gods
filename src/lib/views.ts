@@ -782,7 +782,7 @@ export interface GlossaryEntryView {
   readonly kind: string;
   readonly original: NameView | null;
   readonly otherNames: readonly NameView[];
-  /** The pantheons whose stories mention it, by name. */
+  /** The mythologies whose stories mention it, by name. */
   readonly pantheons: readonly string[];
   readonly claims: ClaimsView;
   /** The pages of this build that lead to the entry, and the entries that do. */
@@ -874,13 +874,15 @@ function glossaryUses(
       ),
     );
     // Two pantheons can have a god of the same name.
-    const pantheon =
+    const mythology =
       doc.fileType === "god-page" &&
       docs.some((other) => other.doc !== doc && other.title === title)
-        ? model.pantheons.find((item) => item.id === doc.pantheon)?.name[lang]
+        ? model.pantheons.find((item) => item.id === doc.pantheon)?.mythology[
+            lang
+          ]
         : undefined;
     const view: UseView = {
-      title: pantheon === undefined ? title : `${title} (${pantheon})`,
+      title: mythology === undefined ? title : `${title} · ${mythology}`,
       path,
     };
     for (const key of targets) {
@@ -925,7 +927,7 @@ export function glossaryView(
       otherNames: (doc.otherNames ?? []).map((form) => builder.name(form)),
       pantheons: (doc.pantheons ?? []).map((id) => {
         const pantheon = model.pantheons.find((item) => item.id === id);
-        return pantheon === undefined ? id : builder.text(pantheon.name);
+        return pantheon === undefined ? id : builder.text(pantheon.mythology);
       }),
       // An entry belongs to no pantheon: its references name theirs.
       claims: builder.claims(doc.claims, null),
