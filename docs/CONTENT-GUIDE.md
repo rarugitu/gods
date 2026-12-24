@@ -460,7 +460,7 @@ Old Norse forms are in normalised spelling and are not yet verified in a listed 
 
 #### Other Norse names and terms in Polish
 
-Settled with the page of Odin (translator and language checker, 2026-12-24) by modern Polish usage; no listed book gives them. The genitive stands in brackets.
+Settled with the pages of Odin and Baldr (translator and language checker, 2026-12-24) by modern Polish usage; no listed book gives them. The genitive stands in brackets.
 
 | English | Polish | Note |
 |---|---|---|
@@ -483,6 +483,16 @@ Settled with the page of Odin (translator and language checker, 2026-12-24) by m
 | dwarf; giant, giantess | karzeł; olbrzym, olbrzymka | |
 | mead; mead of poetry; draught | miód pitny, then miód; miód poezji; haust | |
 | editor of a printing | edytor | Not „wydawca”, which is a publisher |
+| Aesir, Vanir | Azowie (Azów), Wanowie (Wanów) | |
+| Brisings; Brisingamen | Brisingowie (Brisingów); Brisingamen | Brisingamen is not declined |
+| Mjolnir, Skidbladnir | Mjolnir (Mjolnira), Skidbladnir (Skidbladnira) | Accusative like the nominative, as with Draupnir |
+| Midgard serpent | wąż Midgardu (węża Midgardu) | Lower case |
+| Forseti, Nanna | Forseti (Forsetiego), Nanna (Nanny) | |
+| Hyrrokkin, Hringhorni, Breidablik, Boe | the same | Not declined: "olbrzymka Hyrrokkin", "statek Hringhorni" |
+| Hother, Gewar | Hother (Hothera), Gewar (Gewara) | |
+| Sigtun | Sigtuna (Sigtuny) | "w Sigtunie" |
+| Hel, goddess and realm | Hel | "u Hel", "od Hel", "do Hel"; "kraina Hel" where the place must be clear |
+| hall of Hel | dwór | "we dworze" |
 
 The rule behind it: *v* becomes *w*, and Old Norse marks are left out. A name that is not declined does not stand right before another name, or before a verb that could seem to belong to it.
 

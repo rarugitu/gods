@@ -2,12 +2,14 @@ id: skidbladnir
 kind: object
 term:
   en: Skidbladnir
+  pl: Skidbladnir
 pantheons:
   - norse
 claims:
   - id: g1
     text:
       en: Skidbladnir is the ship of [[norse/freyr|Freyr]], made by the dwarfs called Ivaldi's sons.
+      pl: Skidbladnir to statek [[norse/freyr|Frejra]], zbudowany przez karłów zwanych synami Iwaldiego.
     cites:
       - source: poetic-edda
         work: grimnismol
@@ -32,6 +34,7 @@ claims:
   - id: g2
     text:
       en: It has room for all the gods with their weapons, and a fair wind as soon as its sails are hoisted.
+      pl: Mieszczą się na nim wszyscy bogowie z bronią, a gdy tylko postawi się żagle, wieje pomyślny wiatr.
     cites:
       - source: prose-edda
         work: gylfe
@@ -49,6 +52,7 @@ claims:
   - id: g3
     text:
       en: When it is not needed, Freyr can fold it like a cloth and carry it in his pocket.
+      pl: Gdy statek nie jest potrzebny, Frejr może złożyć go jak chustę i nosić w kieszeni.
     cites:
       - source: prose-edda
         work: gylfe
@@ -67,9 +71,18 @@ checked:
   en:
     date: 2026-12-24
     fingerprint: sha256:83cd61fad524ba356e31ca8efdfde3e5285d8878e036469002e3b3a51df5adad
+  pl:
+    date: 2026-12-24
+    fingerprint: sha256:936c8cdb6b280b203fa6a950b75feea73c4462088fc06e1b1837f9b9536efcbe
+    of: sha256:69fb2afc9f785f7e86aab4c06b1c6cdaae73ba5665ef77dd85991208c018f60e
 approvals:
   en:
     by: checks
     date: 2026-12-24
     fingerprint: sha256:83cd61fad524ba356e31ca8efdfde3e5285d8878e036469002e3b3a51df5adad
+    with: norse/freyr
+  pl:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:936c8cdb6b280b203fa6a950b75feea73c4462088fc06e1b1837f9b9536efcbe
     with: norse/freyr

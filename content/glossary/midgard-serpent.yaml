@@ -3,6 +3,7 @@ id: midgard-serpent
 kind: being
 term:
   en: Midgard serpent
+  pl: wąż Midgardu
 otherNames:
   - text: Jormungand
     lang: en
@@ -12,6 +13,7 @@ claims:
   - id: g1
     text:
       en: The Midgard serpent is a child of [[norse/loki|Loki]] and the giantess Angrboda.
+      pl: Wąż Midgardu jest dzieckiem [[norse/loki|Lokiego]] i olbrzymki Angrbody.
     cites:
       - source: prose-edda
         work: gylfe
@@ -29,6 +31,7 @@ claims:
   - id: g2
     text:
       en: It lies in the sea around the whole earth and bites its own tail.
+      pl: Leży w morzu wokół całej ziemi i gryzie własny ogon.
     cites:
       - source: prose-edda
         work: gylfe
@@ -45,6 +48,7 @@ claims:
   - id: g3
     text:
       en: At the end of the world it is killed by [[norse/thor|Thor]], who dies of its venom.
+      pl: Gdy nadchodzi koniec świata, węża zabija [[norse/thor|Thor]], który umiera od jego jadu.
     cites:
       - source: prose-edda
         work: gylfe
@@ -59,13 +63,29 @@ claims:
       verdict: supported
       date: 2026-12-24
       fingerprint: sha256:27fe4d817f6f470d
+flags:
+  - note: "„wąż Midgardu” or „Wąż Midgardu”? Recommended: lower case; „wąż” is a common noun here, as “serpent” is in the English term."
+    by: checker
+    lang: pl
+    date: 2026-12-24
+    status: resolved
+    answer: "Lower case, as recommended (standing rule of the owner, 2026-12-24)."
 checked:
   en:
     date: 2026-12-24
     fingerprint: sha256:c17ebb89dd084e884e392e354ee23983b48df0346fe60393f0d6d5704099a909
+  pl:
+    date: 2026-12-24
+    fingerprint: sha256:bfe7bd771cc84312a49117b6328224977a9d80312bb3a18f8cdc8b61b4c56dbb
+    of: sha256:d44a8971e997a240325c7019c9e85b27e763b4f8519136cc2cfd8cebdbded600
 approvals:
   en:
     by: checks
     date: 2026-12-24
     fingerprint: sha256:c17ebb89dd084e884e392e354ee23983b48df0346fe60393f0d6d5704099a909
+    with: norse/loki
+  pl:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:bfe7bd771cc84312a49117b6328224977a9d80312bb3a18f8cdc8b61b4c56dbb
     with: norse/loki

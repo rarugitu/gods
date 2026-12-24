@@ -2,12 +2,14 @@ id: aesir-and-vanir
 kind: being
 term:
   en: Aesir and Vanir
+  pl: Azowie i Wanowie
 pantheons:
   - norse
 claims:
   - id: g1
     text:
       en: The Aesir are the gods of [[glossary:asgard|Asgard]], the race of [[norse/odin|Odin]] and [[norse/frigg|Frigg]].
+      pl: Azowie to bogowie z [[glossary:asgard|Asgardu]], ród [[norse/odin|Odyna]] i [[norse/frigg|Frigg]].
     cites:
       - source: prose-edda
         work: gylfe
@@ -26,6 +28,7 @@ claims:
   - id: g2
     text:
       en: The Vanir are another people; [[norse/njord|Njord]], the father of [[norse/freyr|Freyr]] and [[norse/freyja|Freyja]], comes from them.
+      pl: Wanowie to inny lud; wywodzi się z niego [[norse/njord|Njord]], ojciec [[norse/freyr|Frejra]] i [[norse/freyja|Frei]].
     cites:
       - source: poetic-edda
         work: vafthruthnismol
@@ -57,6 +60,7 @@ claims:
   - id: g3
     text:
       en: The two fight a war, make peace and exchange hostages.
+      pl: Azowie i Wanowie toczą ze sobą wojnę, zawierają pokój i wymieniają się zakładnikami.
     cites:
       - source: poetic-edda
         work: voluspo
@@ -87,13 +91,29 @@ claims:
       verdict: supported
       date: 2026-12-24
       fingerprint: sha256:a4fd01db8a6c28a0
+flags:
+  - note: "The names of the two families. „Azowie” and „Wanowie”, or „Asowie” (Lelewel has „Asy”, „Asów”), or the undeclined „Aesir” and „Vanir”? Recommended: Azowie (Azów) and Wanowie (Wanów), current Polish forms that can be declined."
+    by: checker
+    lang: pl
+    date: 2026-12-24
+    status: resolved
+    answer: "Azowie (Azów) and Wanowie (Wanów), as recommended (standing rule of the owner, 2026-12-24)."
 checked:
   en:
     date: 2026-12-24
     fingerprint: sha256:dee5256ace384878491fdc8b4919f3c0557fcf4341ee7c79aab0f20401755f49
+  pl:
+    date: 2026-12-24
+    fingerprint: sha256:c03ad3f4d4f10323faef12c1b1ea557eeb091dde350dba508742edc83a358c89
+    of: sha256:ac2e1920a5d6dbbf05409d770755c90e29c4b8530cf2227d79d57fe0beb4fad1
 approvals:
   en:
     by: checks
     date: 2026-12-24
     fingerprint: sha256:dee5256ace384878491fdc8b4919f3c0557fcf4341ee7c79aab0f20401755f49
+    with: norse/freyja
+  pl:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:c03ad3f4d4f10323faef12c1b1ea557eeb091dde350dba508742edc83a358c89
     with: norse/freyja

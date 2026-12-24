@@ -3,12 +3,14 @@ id: mjolnir
 kind: object
 term:
   en: Mjolnir
+  pl: Mjolnir
 pantheons:
   - norse
 claims:
   - id: g1
     text:
       en: Mjolnir is the hammer with which [[norse/thor|Thor]] kills giants.
+      pl: Mjolnir to młot, którym [[norse/thor|Thor]] zabija olbrzymów.
     cites:
       - source: prose-edda
         work: gylfe
@@ -26,6 +28,7 @@ claims:
   - id: g2
     text:
       en: It is the work of the dwarf Sindri, and its only fault is a rather short handle.
+      pl: Jest dziełem karła Sindriego, a jedyną wadą młota jest dość krótki trzonek.
     cites:
       - source: prose-edda
         work: poetical-diction
@@ -51,6 +54,7 @@ claims:
   - id: g3
     text:
       en: However far Thor throws it, it comes back to his hand.
+      pl: Jakkolwiek daleko Thor nim rzuci, młot wraca do jego ręki.
     cites:
       - source: prose-edda
         work: poetical-diction
@@ -72,9 +76,18 @@ checked:
   en:
     date: 2026-12-24
     fingerprint: sha256:9a1170c5d8f01f1c9a94ca72fe05ecd4cdb4a91917b5e3327d9805ccf635fbba
+  pl:
+    date: 2026-12-24
+    fingerprint: sha256:00d7cc485bfc5ad4ff1d44354b608e06402c7975cb5fa366e28fbebc6128480e
+    of: sha256:fc9d3e8d5c883a5e1a6e465ec5fe5be4ecbdaa57d8e829fb7e01b5922b0b64cb
 approvals:
   en:
     by: checks
     date: 2026-12-24
     fingerprint: sha256:9a1170c5d8f01f1c9a94ca72fe05ecd4cdb4a91917b5e3327d9805ccf635fbba
+    with: norse/loki
+  pl:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:00d7cc485bfc5ad4ff1d44354b608e06402c7975cb5fa366e28fbebc6128480e
     with: norse/loki

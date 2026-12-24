@@ -5,7 +5,7 @@
 This sheet is the record of the check of the **English** text: every statement with the passages it rests on, a link to each scan page, and the checker's verdict. It records no approval: [how a text is approved](#approval).
 
 - **File:** `norse/baldr`, [`content/gods/norse/baldr.yaml`](../../../content/gods/norse/baldr.yaml) · god page · Norse
-- **State:** English: approved by the checks on 2026-12-24 · Polish: not written yet
+- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
 - **Check of this very text:** ✅ a checker read this very text on 2026-12-24
 - **Statements:** 57 (47 sentences, 2 symbols, 8 relatives)
 - **Checker's verdicts:** 57 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
@@ -374,6 +374,8 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ❔ **Read from the page image**: the scan has no recognised text, so no script can find these words. To be proofread against the image.
 
+  Not shown on the English page; shown on the Polish page (see that sheet).
+
 ✅ **Checker: supported** (2026-12-24).
 
 #### <a id="st-dreams-2"></a>`dreams-2`
@@ -662,7 +664,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 123.
 
-  **Shown on the English page in these words**; where they differ from the stored text they are bold:
+  **Shown on the English page in these words**; where they differ from the stored text they are bold (also shown on the Polish page: see that sheet):
 
   > What spake Othin himself in the ears of his son,\
   > Ere in the bale-fire he burned?
@@ -1163,7 +1165,7 @@ Every part of the page template is filled, or marked as not known from the sourc
 The image has a record and an approval of its own.
 
 - **Record:** `image:baldr-etching-rijksmuseum`, [`content/images/baldr-etching-rijksmuseum.yaml`](../../../content/images/baldr-etching-rijksmuseum.yaml)
-- **State:** English: approved by the checks on 2026-12-24 · Polish: written, not approved
+- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
 
 <img src="../../../content/images/baldr-etching-rijksmuseum.jpg" alt="Etching: a man in armour lies dead, sword in hand, between a grieving woman and a warrior hiding his face; figures mourn on clouds above. Balder's Death." width="360">
 
@@ -1189,7 +1191,7 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 ### <a id="g-ragnarok"></a>Ragnarok (`glossary:ragnarok`)
 
 - **File:** [`content/glossary/ragnarok.yaml`](../../../content/glossary/ragnarok.yaml) · Event · Norse
-- **State:** English: approved by the checks on 2026-12-24 · Polish: not written yet
+- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
 - **Term:** Ragnarok
 
 #### <a id="g-ragnarok--g1"></a>`g1`
