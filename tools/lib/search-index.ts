@@ -30,6 +30,11 @@ const EntrySchema = z.strictObject({
   name: z.string().min(1),
   /** What the page is: its mythology, "Group", "Glossary". */
   about: z.array(z.string()),
+  /**
+   * Other words for the mythology it belongs to, "Greek gods": they are found
+   * like those of `about`, and no result shows them.
+   */
+  kin: z.array(z.string()),
   /** The original form and the other spellings: label, form, language tag. */
   names: z.array(z.tuple([z.string(), z.string(), z.string()])),
   /** Short lists: domains, symbols, relatives. */

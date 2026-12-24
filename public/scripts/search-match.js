@@ -10,13 +10,16 @@
  * @property {string} path The address of the page, without the site's prefix.
  * @property {string} name
  * @property {string[]} about What the page is: its mythology and the like.
+ * @property {string[]} kin Other words for its mythology, found but not shown.
  * @property {IndexName[]} names The original form and the other spellings.
  * @property {IndexPart[]} facts Short lists: domains, symbols, relatives.
  * @property {IndexPart[]} text The running text of the page.
  *
  * @typedef {object} Field
  * @property {number} tier 0 the name, 1 another name, 2 a fact or a heading, 3 text.
- * @property {boolean} beside Whether a result shows it anyway, beside the name.
+ * @property {boolean} beside Whether it says what the page belongs to. A result
+ *   shows that beside the name, and never as the place that matched.
+ * @property {boolean} endings Whether its words are found in every ending.
  * @property {boolean} fact Whether it is a fact, such as a domain or a relative.
  * @property {string} label
  * @property {string} text
@@ -106,6 +109,7 @@ export function prepare(entries) {
       fields.push({
         tier,
         beside: false,
+        endings: false,
         fact: false,
         label,
         text,
@@ -114,10 +118,15 @@ export function prepare(entries) {
       });
     };
     add(0, "", entry.name);
+    // The page of a mythology is named after it: there the other words for
+    // the mythology are names of the page, and it comes before the gods.
+    const isMythology = entry.about.length === 0 && entry.kin.length > 0;
+    fields[0].endings = isMythology;
     for (const [label, text, lang] of entry.names) add(1, label, text, lang);
-    for (const text of entry.about) {
-      add(2, "", text);
+    for (const text of [...entry.about, ...entry.kin]) {
+      add(isMythology ? 0 : 2, "", text);
       fields[fields.length - 1].beside = true;
+      fields[fields.length - 1].endings = true;
     }
     for (const [label = "", ...items] of entry.facts) {
       add(2, label, items.join(", "));
@@ -144,7 +153,7 @@ function fit(field, word) {
 
 /**
  * Whether a field holds one of the words, in another ending too: "rzymski"
- * is a word of "Mitologia rzymska". This puts results in order and finds none.
+ * is a word of "Mitologia rzymska".
  * @param {Field} field
  * @param {string[]} words
  */
@@ -158,6 +167,18 @@ function isNear(field, words) {
 }
 
 /**
+ * How well a field holds a word, as `fit` says, but what a page belongs to, its
+ * mythology above all, is found in every ending: who types "rzymskie" or "rzymskich" wants what is
+ * "rzymski". In any other text a word is found from its beginning only.
+ * @param {Field} field
+ * @param {string} word
+ */
+function holds(field, word) {
+  const how = fit(field, word);
+  return how < 0 && field.endings && isNear(field, [word]) ? 1 : how;
+}
+
+/**
  * What a word costs that a field holds: the less, the better. What the page
  * is, its mythology above all, says where to look and not what for: the name
  * of a god beside that of a mythology wants the god, and not the page about
@@ -168,7 +189,7 @@ function isNear(field, words) {
  * @param {number} how 0 for the whole word, 1 for the beginning of one
  */
 function cost(field, how) {
-  if (field.beside) return 1 + how;
+  if (field.beside && field.tier > 0) return 1 + how;
   return field.tier * 2 - (field.fact ? 0.5 : 0) + how;
 }
 
@@ -179,8 +200,8 @@ function cost(field, how) {
  * more of the words is put before the others, and then the order of the index
  * decides. One letter alone is looked for in names only.
  *
- * Who names a mythology looks for what belongs to it: a page that belongs to
- * nothing, such as "About", then comes last, unless its name holds a word.
+ * Who names a mythology, or gods at all, looks for what belongs to one: a page
+ * that belongs to nothing, such as "About", then comes last, unless its name holds a word.
  * @param {Prepared[]} index
  * @param {string} query
  * @returns {Result[]}
@@ -199,7 +220,7 @@ export function find(index, query) {
       let best = Infinity;
       for (const field of fields) {
         if (namesOnly && field.tier > 1) continue;
-        const how = fit(field, word);
+        const how = holds(field, word);
         if (how >= 0) best = Math.min(best, cost(field, how));
       }
       if (best === Infinity) {
@@ -215,7 +236,7 @@ export function find(index, query) {
     );
     if (named !== undefined) score = named.tier - 2;
     const apart =
-      entry.about.length === 0 &&
+      !fields.some((field) => field.beside) &&
       !fields.some((field) => field.tier < 2 && isNear(field, words));
     const [name] = fields;
     const own = words.filter(

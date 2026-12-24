@@ -1032,6 +1032,10 @@ test("after the release an index that lacks a part of a public page fails", () =
   ])[] = [
     [TESTUS, () => ({ name: "Numina", names: [] }), "Τέστος"],
     [TESTUS, () => ({ about: [] }), "Testian mythology"],
+    // The other words for its mythology, which no reader sees.
+    [TESTUS, () => ({ kin: [] }), "Testian gods"],
+    ["testian/", () => ({ kin: [] }), "Testian gods"],
+    ["testian/", () => ({ kin: [] }), "Testian"],
     [TESTUS, () => ({ names: [] }), "Probus"],
     [TESTUS, without("facts", "Domains"), "Trials"],
     [TESTUS, without("facts", "Symbols"), "checkered staff"],
