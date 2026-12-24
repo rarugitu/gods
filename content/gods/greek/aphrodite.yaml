@@ -3,6 +3,7 @@ pantheon: greek
 type: god
 name:
   en: Aphrodite
+  pl: "Afrodyta"
 original:
   text: Ἀφροδίτη
   lang: grc
@@ -75,6 +76,7 @@ symbols:
   - id: band
     name:
       en: embroidered band
+      pl: "haftowana przepaska"
     cites:
       - source: iliad
         passage: 14.211–217
@@ -91,6 +93,7 @@ symbols:
   - id: dove
     name:
       en: dove
+      pl: "gołębica"
     cites:
       - source: smith
         passage: Aphrodite
@@ -110,6 +113,7 @@ symbols:
   - id: rose
     name:
       en: rose
+      pl: "róża"
     cites:
       - source: smith
         passage: Aphrodite
@@ -125,6 +129,7 @@ symbols:
   - id: myrtle
     name:
       en: myrtle
+      pl: "mirt"
     cites:
       - source: smith
         passage: Aphrodite
@@ -140,6 +145,7 @@ symbols:
   - id: apple
     name:
       en: apple
+      pl: "jabłko"
     cites:
       - source: smith
         passage: Aphrodite
@@ -157,6 +163,7 @@ relatives:
     kind: parent
     name:
       en: Zeus
+      pl: "Zeus"
     ref: greek/zeus
     variant: v-birth
     cites:
@@ -189,6 +196,7 @@ relatives:
     kind: parent
     name:
       en: Dione
+      pl: "Dione"
     variant: v-birth
     cites:
       - source: iliad
@@ -220,6 +228,7 @@ relatives:
     kind: consort
     name:
       en: Ares
+      pl: "Ares"
     ref: greek/ares
     cites:
       - source: hesiod
@@ -246,6 +255,7 @@ relatives:
     kind: consort
     name:
       en: Anchises
+      pl: "Anchizes"
     cites:
       - source: hesiod
         work: theogony
@@ -270,6 +280,7 @@ relatives:
     kind: consort
     name:
       en: Hephaestus
+      pl: "Hefajstos"
     ref: greek/hephaestus
     variant: v-husband
     cites:
@@ -296,6 +307,7 @@ relatives:
     kind: child
     name:
       en: Panic
+      pl: "Panika"
     cites:
       - source: hesiod
         work: theogony
@@ -321,6 +333,7 @@ relatives:
     kind: child
     name:
       en: Fear
+      pl: "Strach"
     cites:
       - source: hesiod
         work: theogony
@@ -346,6 +359,7 @@ relatives:
     kind: child
     name:
       en: Harmonia
+      pl: "Harmonia"
     cites:
       - source: hesiod
         work: theogony
@@ -371,6 +385,7 @@ relatives:
     kind: child
     name:
       en: Aeneas
+      pl: "Eneasz"
     ref: glossary:aeneas
     cites:
       - source: hesiod
@@ -396,6 +411,7 @@ relatives:
     kind: child
     name:
       en: Eros
+      pl: "Eros"
     variant: v-eros
     cites:
       - source: smith
@@ -413,6 +429,7 @@ relatives:
     kind: counterpart
     name:
       en: Venus
+      pl: "Wenus"
     ref: roman/venus
     cites:
       - source: smith
@@ -432,6 +449,7 @@ summary:
   - id: s1
     text:
       en: Hesiod says that love, sweet delight, smiles and deceits are the portion of Aphrodite among gods and people.
+      pl: "Hezjod mówi, że wśród bogów i ludzi Afrodycie przypadły w udziale miłość, słodka rozkosz, uśmiechy i podstępy."
     cites:
       - source: hesiod
         work: theogony
@@ -452,6 +470,7 @@ summary:
   - id: s2
     text:
       en: In his *Theogony*, she grows in the foam of the sea and comes to Cyprus.
+      pl: "W jego *Teogonii* wyrasta ona w morskiej pianie i przybywa na Cypr."
     cites:
       - source: hesiod
         work: theogony
@@ -470,6 +489,7 @@ summary:
   - id: s3
     text:
       en: In the *Homeric Hymns*, only the hearts of [[athena|Athena]], [[artemis|Artemis]] and [[hestia|Hestia]] withstand her.
+      pl: "W *Hymnach homeryckich* opierają się jej tylko serca [[athena|Ateny]], [[artemis|Artemidy]] i [[hestia|Hestii]]."
     cites:
       - source: homeric-hymns
         passage: 5.7–35
@@ -495,6 +515,7 @@ summary:
   - id: s4
     text:
       en: With [[ares|Ares]] she has the children Panic, Fear and Harmonia.
+      pl: "Z [[ares|Aresem]] ma dzieci: Panikę, Strach i Harmonię."
     cites:
       - source: hesiod
         work: theogony
@@ -519,6 +540,7 @@ summary:
   - id: s5
     text:
       en: To the mortal Anchises she bears [[glossary:aeneas|Aeneas]], whom she tries to save in the war at [[glossary:troy|Troy]].
+      pl: "Śmiertelnikowi Anchizesowi rodzi [[glossary:aeneas|Eneasza]], którego próbuje ocalić w wojnie pod [[glossary:troy|Troją]]."
     cites:
       - source: iliad
         passage: 2.815–821
@@ -547,10 +569,12 @@ myths:
   - id: birth
     title:
       en: Born from the foam
+      pl: "Zrodzona z piany"
     claims:
       - id: birth-1
         text:
           en: In the *Theogony*, Cronos cuts off the members of his father Heaven with a sickle and throws them into the sea.
+          pl: "W *Teogonii* Kronos odcina sierpem członki swojego ojca, Nieba, i wrzuca je do morza."
         cites:
           - source: hesiod
             work: theogony
@@ -577,6 +601,7 @@ myths:
       - id: birth-2
         text:
           en: White foam spreads around the immortal flesh, and in the foam a maiden grows.
+          pl: "Wokół nieśmiertelnego ciała rozchodzi się biała piana, a w tej pianie rośnie dziewczyna."
         cites:
           - source: hesiod
             work: theogony
@@ -593,6 +618,7 @@ myths:
       - id: birth-3
         text:
           en: She first draws near the island of Cythera and then steps ashore on Cyprus, where grass grows up beneath her feet.
+          pl: "Najpierw zbliża się do wyspy Cytera, a potem wychodzi na brzeg Cypru, gdzie pod jej stopami wyrasta trawa."
         cites:
           - source: hesiod
             work: theogony
@@ -604,6 +630,9 @@ myths:
               - text: First she drew near holy Cythera, and from there, afterwards, she came to sea-girt Cyprus, and came forth an awful and lovely goddess, and grass grew up about her beneath her shapely feet.
                 shown:
                   en: {}
+                  pl:
+                    text: "Najpierw zbliżyła się do świętej Cytery, a stamtąd przybyła potem na oblany morzem Cypr i ukazała się jako bogini budząca cześć i pełna uroku, a wokół niej, pod jej kształtnymi stopami, wyrosła trawa."
+                    ours: true
           - source: smith
             passage: Cythera
             volume: smith-1
@@ -618,6 +647,7 @@ myths:
       - id: birth-4
         text:
           en: Gods and people call her Aphrodite, Hesiod explains, because she grew amid the foam, and Cytherea because she reached Cythera.
+          pl: "Bogowie i ludzie, wyjaśnia Hezjod, nazywają ją Afrodytą, ponieważ wyrosła wśród piany, a Cytereą, ponieważ dotarła do Cytery."
         cites:
           - source: hesiod
             work: theogony
@@ -634,6 +664,7 @@ myths:
       - id: birth-5
         text:
           en: Eros, or Love, one of the first beings of all, goes with her, and Desire follows her into the assembly of the gods.
+          pl: "Towarzyszy jej Eros, czyli Miłość, jedna z pierwszych wśród wszystkich istot, a Pożądanie idzie za nią na zgromadzenie bogów."
         cites:
           - source: hesiod
             work: theogony
@@ -665,6 +696,7 @@ myths:
       - id: birth-6
         text:
           en: In the *Homeric Hymns*, the west wind carries her over the sea in soft foam to Cyprus.
+          pl: "W *Hymnach homeryckich* wiatr zachodni niesie ją przez morze w miękkiej pianie na Cypr."
         cites:
           - source: homeric-hymns
             passage: 6.1–5
@@ -681,6 +713,7 @@ myths:
       - id: birth-7
         text:
           en: There the Hours, daughters of [[zeus|Zeus]], clothe her, put a crown of gold on her head and bring her to the gods.
+          pl: "Tam Hory, córki [[zeus|Zeusa]], ubierają ją, wkładają jej na głowę złotą koronę i prowadzą ją do bogów."
         cites:
           - source: hesiod
             work: theogony
@@ -706,6 +739,7 @@ myths:
       - id: birth-8
         text:
           en: Each of the gods prays that he may lead her home as his wife.
+          pl: "Każdy z bogów modli się, by móc zabrać ją do domu jako żonę."
         cites:
           - source: homeric-hymns
             passage: 6.16–18
@@ -721,10 +755,12 @@ myths:
   - id: anchises
     title:
       en: Aphrodite and Anchises
+      pl: "Afrodyta i Anchizes"
     claims:
       - id: anchises-1
         text:
           en: In the *Homeric Hymns*, Aphrodite beguiles even Zeus and mates him with mortal women.
+          pl: "W *Hymnach homeryckich* Afrodyta zwodzi nawet Zeusa i łączy go ze śmiertelnymi kobietami."
         cites:
           - source: homeric-hymns
             passage: 5.34–40
@@ -741,6 +777,7 @@ myths:
       - id: anchises-2
         text:
           en: So that she cannot mock the gods for such loves, Zeus makes her desire a mortal herself.
+          pl: "Aby nie mogła drwić z bogów z powodu takich miłości, Zeus sprawia, że i ona pragnie śmiertelnika."
         cites:
           - source: homeric-hymns
             passage: 5.45–52
@@ -758,6 +795,7 @@ myths:
       - id: anchises-3
         text:
           en: He is Anchises, who tends cattle on the hills of Ida.
+          pl: "Jest nim Anchizes, który pasie bydło na wzgórzach Idy."
         cites:
           - source: homeric-hymns
             passage: 5.53–68
@@ -774,6 +812,7 @@ myths:
       - id: anchises-4
         text:
           en: Aphrodite comes to him like a young maiden and says that she is a mortal, the daughter of Otreus, who rules Phrygia.
+          pl: "Afrodyta przychodzi do niego pod postacią młodej dziewczyny i mówi, że jest śmiertelniczką, córką Otreusa, który włada Frygią."
         cites:
           - source: homeric-hymns
             passage: 5.81–112
@@ -798,6 +837,7 @@ myths:
       - id: anchises-5
         text:
           en: Anchises lies with her, not clearly knowing what he does.
+          pl: "Anchizes łączy się z nią, nie zdając sobie jasno sprawy z tego, co robi."
         cites:
           - source: homeric-hymns
             passage: 5.155–167
@@ -814,6 +854,7 @@ myths:
       - id: anchises-6
         text:
           en: Then she appears to him as a goddess, and he hides his face in fear.
+          pl: "Potem ukazuje mu się ona jako bogini, a on ze strachu zakrywa twarz."
         cites:
           - source: homeric-hymns
             passage: 5.172–183
@@ -830,6 +871,7 @@ myths:
       - id: anchises-7
         text:
           en: She tells him that they will have a son, Aeneas, who shall reign among the Trojans.
+          pl: "Mówi mu, że będą mieli syna, Eneasza, który będzie królował wśród Trojan."
         cites:
           - source: homeric-hymns
             passage: 5.191–198
@@ -846,6 +888,7 @@ myths:
       - id: anchises-8
         text:
           en: If Anchises boasts of her love, she warns, Zeus will strike him with a thunderbolt.
+          pl: "Ostrzega, że jeśli Anchizes będzie się chełpił jej miłością, Zeus uderzy go piorunem."
         cites:
           - source: homeric-hymns
             passage: 5.191–192
@@ -869,10 +912,12 @@ myths:
   - id: paris
     title:
       en: Paris and Helen
+      pl: "Parys i Helena"
     claims:
       - id: paris-1
         text:
           en: In Apollodorus, Paris, a son of the king of Troy, judges the beauty of [[hera|Hera]], [[athena|Athena]] and Aphrodite.
+          pl: "U Apollodorosa Parys, jeden z synów króla Troi, ocenia piękność [[hera|Hery]], [[athena|Ateny]] i Afrodyty."
         cites:
           - source: apollodorus
             work: library
@@ -907,6 +952,7 @@ myths:
       - id: paris-2
         text:
           en: Aphrodite promises him the hand of Helen, and he decides in her favour.
+          pl: "Afrodyta obiecuje mu rękę Heleny, a on rozstrzyga na jej korzyść."
         cites:
           - source: apollodorus
             work: epitome
@@ -924,6 +970,7 @@ myths:
       - id: paris-3
         text:
           en: He takes Helen, the wife of King Menelaus, from Sparta to Troy.
+          pl: "Zabiera Helenę, żonę króla Menelaosa, ze Sparty do Troi."
         cites:
           - source: apollodorus
             work: epitome
@@ -952,6 +999,7 @@ myths:
       - id: paris-4
         text:
           en: In the *Iliad*, Paris and Menelaus fight man to man for her, and Menelaus begins to drag Paris off by the helmet.
+          pl: "W *Iliadzie* Parys i Menelaos walczą o nią w pojedynku, a Menelaos chwyta Parysa za hełm i zaczyna go wlec."
         cites:
           - source: iliad
             passage: 3.67–70
@@ -975,6 +1023,7 @@ myths:
       - id: paris-5
         text:
           en: Aphrodite breaks the strap of the helmet, hides Paris in thick mist and sets him down in his chamber.
+          pl: "Afrodyta zrywa rzemień hełmu, okrywa Parysa gęstą mgłą i przenosi go do jego komnaty."
         cites:
           - source: iliad
             passage: 3.371–382
@@ -992,6 +1041,7 @@ myths:
       - id: paris-6
         text:
           en: In the likeness of an old wool-comber, she calls Helen to him, but Helen knows her and refuses.
+          pl: "Pod postacią starej kobiety czeszącej wełnę wzywa do niego Helenę, ale Helena ją poznaje i odmawia."
         cites:
           - source: iliad
             passage: 3.383–410
@@ -1015,6 +1065,7 @@ myths:
       - id: paris-7
         text:
           en: Then the goddess threatens to hate Helen as much as she now loves her, and Helen follows in silence.
+          pl: "Wtedy bogini grozi, że znienawidzi Helenę tak mocno, jak teraz ją kocha, i Helena w milczeniu idzie za nią."
         cites:
           - source: iliad
             passage: 3.413–420
@@ -1038,10 +1089,12 @@ myths:
   - id: diomedes
     title:
       en: Wounded by Diomedes
+      pl: "Zraniona przez Diomedesa"
     claims:
       - id: diomedes-1
         text:
           en: In the *Iliad*, [[glossary:diomedes|Diomedes]] strikes Aeneas down with a stone in battle.
+          pl: "W *Iliadzie* [[glossary:diomedes|Diomedes]] powala w bitwie Eneasza uderzeniem kamienia."
         cites:
           - source: iliad
             passage: "5.243"
@@ -1067,6 +1120,7 @@ myths:
       - id: diomedes-2
         text:
           en: Aphrodite throws her arms round her son, shelters him with a fold of her robe and carries him out of the battle.
+          pl: "Afrodyta otacza syna ramionami, osłania go fałdą swojej szaty i wynosi z bitwy."
         cites:
           - source: iliad
             passage: 5.311–318
@@ -1088,6 +1142,7 @@ myths:
       - id: diomedes-3
         text:
           en: Athena has told Diomedes to strike Aphrodite if she enters the battle.
+          pl: "Atena kazała Diomedesowi ugodzić Afrodytę, jeśli wkroczy ona do bitwy."
         cites:
           - source: iliad
             passage: 5.131–143
@@ -1105,6 +1160,7 @@ myths:
       - id: diomedes-8
         text:
           en: He pursues her and wounds her hand with his spear.
+          pl: "Diomedes ściga boginię i rani ją włócznią w dłoń."
         cites:
           - source: iliad
             passage: 5.330–340
@@ -1131,6 +1187,7 @@ myths:
       - id: diomedes-4
         text:
           en: She lets Aeneas fall, but [[apollo|Apollo]] saves him in a dark cloud.
+          pl: "Ona upuszcza Eneasza, ale [[apollo|Apollo]] ocala go w ciemnej chmurze."
         cites:
           - source: iliad
             passage: 5.343–346
@@ -1156,6 +1213,7 @@ myths:
       - id: diomedes-5
         text:
           en: Ares, whom she calls her dear brother, gives her his horses, and the goddess Iris drives her to [[glossary:olympus|Olympus]].
+          pl: "Ares, którego nazywa ona drogim bratem, daje jej swoje konie, a bogini Iris wiezie ją na [[glossary:olympus|Olimp]]."
         cites:
           - source: iliad
             passage: 5.355–371
@@ -1188,6 +1246,7 @@ myths:
       - id: diomedes-6
         text:
           en: There the goddess Dione, who is her mother in the *Iliad*, wipes her daughter's arm, and it is healed.
+          pl: "Tam bogini Dione, która w *Iliadzie* jest jej matką, ociera ramię córki, a ono zostaje uleczone."
         cites:
           - source: iliad
             passage: 5.370–381
@@ -1212,6 +1271,7 @@ myths:
       - id: diomedes-7
         text:
           en: Zeus smiles and tells Aphrodite to leave war to Ares and Athena.
+          pl: "Zeus uśmiecha się i mówi Afrodycie, by zostawiła wojnę Aresowi i Atenie."
         cites:
           - source: iliad
             passage: 5.421–430
@@ -1238,6 +1298,11 @@ myths:
               - 148
             quotes:
               - text: "Wcale ci, rzecze, córo, nie przyftoi woyna: Kleić związki miłosne, oto dzieło twoie"
+                shown:
+                  pl:
+                    text: |-
+                      Wcale ci, rzecze, córo, nie przystoi wojna:
+                      Kleić związki miłosne, oto dzieło twoje
         check:
           verdict: supported
           date: 2026-12-24
@@ -1245,10 +1310,12 @@ myths:
   - id: adonis
     title:
       en: Aphrodite and Adonis
+      pl: "Afrodyta i Adonis"
     claims:
       - id: adonis-1
         text:
           en: Apollodorus repeats a story of the poet Panyasis about Smyrna, an Assyrian king's daughter who does not honour Aphrodite.
+          pl: "Apollodoros powtarza opowieść poety Panyasisa o Smyrnie, córce asyryjskiego króla, która nie oddaje czci Afrodycie."
         cites:
           - source: apollodorus
             work: library
@@ -1278,6 +1345,7 @@ myths:
       - id: adonis-2
         text:
           en: Through the wrath of the goddess, Smyrna conceives a passion for her own father and shares his bed without his knowledge.
+          pl: "Gniew bogini sprawia, że Smyrna zaczyna pałać namiętnością do własnego ojca i dzieli z nim łoże bez jego wiedzy."
         cites:
           - source: apollodorus
             work: library
@@ -1294,6 +1362,7 @@ myths:
       - id: adonis-3
         text:
           en: When he finds out, he pursues her with a sword, and the gods turn her into a myrrh tree, from which Adonis is born.
+          pl: "Gdy ojciec to odkrywa, ściga ją z mieczem, a bogowie zamieniają ją w drzewo mirrowe, z którego rodzi się Adonis."
         cites:
           - source: apollodorus
             work: library
@@ -1312,6 +1381,7 @@ myths:
       - id: adonis-4
         text:
           en: Because the child is beautiful, Aphrodite hides him in a chest and entrusts him to Persephone, whom [[hades|Hades]] once carried off.
+          pl: "Ponieważ dziecko jest piękne, Afrodyta ukrywa je w skrzyni i powierza Persefonie, którą niegdyś porwał [[hades|Hades]]."
         cites:
           - source: hesiod
             work: theogony
@@ -1336,6 +1406,7 @@ myths:
       - id: adonis-5
         text:
           en: Persephone will not give him back, and the case comes before Zeus.
+          pl: "Persefona nie chce oddać Adonisa i sprawa trafia przed Zeusa."
         cites:
           - source: apollodorus
             work: library
@@ -1352,6 +1423,7 @@ myths:
       - id: adonis-6
         text:
           en: "He divides the year into three parts: Adonis is to spend one with Persephone, one with Aphrodite and one by himself."
+          pl: "Dzieli on rok na trzy części: jedną Adonis ma spędzać z Persefoną, jedną z Afrodytą, a jedną sam."
         cites:
           - source: apollodorus
             work: library
@@ -1368,6 +1440,7 @@ myths:
       - id: adonis-7
         text:
           en: Adonis gives his own share to Aphrodite too, but later a boar kills him while he is hunting.
+          pl: "Adonis oddaje Afrodycie także swoją własną część, ale później, podczas polowania, zabija go dzik."
         cites:
           - source: apollodorus
             work: library
@@ -1384,6 +1457,7 @@ myths:
       - id: adonis-8
         text:
           en: After his death, Smith's *Dictionary* adds, he is allowed to spend six months of every year with her in the upper world.
+          pl: "Po śmierci, dodaje *Słownik* Smitha, wolno mu spędzać z nią sześć miesięcy każdego roku na powierzchni ziemi."
         cites:
           - source: smith
             passage: Adonis
@@ -1399,10 +1473,12 @@ myths:
   - id: ares
     title:
       en: Ares and Hephaestus
+      pl: "Ares i Hefajstos"
     claims:
       - id: ares-1
         text:
           en: In the *Theogony*, Aphrodite bears Ares two terrible gods, Panic and Fear, who drive ranks of men in disorder in war.
+          pl: "W *Teogonii* Afrodyta rodzi Aresowi dwa straszne bóstwa, Panikę i Strach, które na wojnie wprawiają szeregi wojowników w bezład."
         cites:
           - source: hesiod
             work: theogony
@@ -1427,6 +1503,7 @@ myths:
       - id: ares-2
         text:
           en: Their daughter Harmonia becomes the wife of [[glossary:cadmus|Cadmus]].
+          pl: "Harmonia, córka Afrodyty i Aresa, zostaje żoną [[glossary:cadmus|Kadmosa]]."
         cites:
           - source: hesiod
             work: theogony
@@ -1451,6 +1528,7 @@ myths:
       - id: ares-3
         text:
           en: "[[hephaestus|Hephaestus]] marries Aglaea in this poem, a daughter of Zeus and the youngest of the Graces."
+          pl: "[[hephaestus|Hefajstos]] poślubia w tym poemacie Aglaję, córkę Zeusa i najmłodszą z Charyt."
         cites:
           - source: hesiod
             work: theogony
@@ -1476,6 +1554,7 @@ myths:
       - id: ares-4
         text:
           en: In the *Odyssey*, however, the minstrel Demodocus sings how Hephaestus catches Aphrodite in bed with Ares in unbreakable bonds.
+          pl: "W *Odysei* natomiast pieśniarz Demodokos śpiewa o tym, jak Hefajstos chwyta Afrodytę w łożu z Aresem w więzy nie do zerwania."
         cites:
           - source: odyssey
             passage: 8.261–299
@@ -1501,6 +1580,7 @@ myths:
       - id: ares-5
         text:
           en: When he lets them go, she goes to her altar at Paphos on Cyprus, where the Graces bathe her and clothe her.
+          pl: "Gdy ich uwalnia, bogini udaje się do swojego ołtarza w Pafos na Cyprze, gdzie Charyty kąpią ją i ubierają."
         cites:
           - source: odyssey
             passage: 8.359–366
@@ -1520,10 +1600,12 @@ variants:
     of: birth-2
     title:
       en: The daughter of Zeus and Dione
+      pl: "Córka Zeusa i Dione"
     claims:
       - id: v-birth-1
         text:
           en: In the *Iliad*, Aphrodite is a daughter of Zeus, and the goddess Dione is her mother.
+          pl: "W *Iliadzie* Afrodyta jest córką Zeusa, a jej matką jest bogini Dione."
         cites:
           - source: iliad
             passage: 5.311–313
@@ -1548,6 +1630,7 @@ variants:
       - id: v-birth-2
         text:
           en: Apollodorus too says that she is a daughter of Zeus by Dione.
+          pl: "Także Apollodoros mówi, że jest ona córką Zeusa i Dione."
         cites:
           - source: apollodorus
             work: library
@@ -1571,10 +1654,12 @@ variants:
     of: ares-3
     title:
       en: Hephaestus as the husband of Aphrodite
+      pl: "Hefajstos jako mąż Afrodyty"
     claims:
       - id: v-husband-1
         text:
           en: In the *Odyssey*, Aphrodite is married to Hephaestus, who says that he gave her father Zeus gifts of wooing for her.
+          pl: "W *Odysei* Afrodyta jest żoną Hefajstosa, który mówi, że starając się o jej rękę, dał jej ojcu Zeusowi dary."
         cites:
           - source: odyssey
             passage: 8.306–320
@@ -1600,10 +1685,12 @@ variants:
     of: birth-5
     title:
       en: Eros as the son of Aphrodite
+      pl: "Eros jako syn Afrodyty"
     claims:
       - id: v-eros-1
         text:
           en: Later poets, says Smith's *Dictionary*, make Eros one of the youngest gods, and he is generally described as a son of Aphrodite.
+          pl: "Późniejsi poeci, mówi *Słownik* Smitha, czynią Erosa jednym z najmłodszych bogów, a zwykle opisuje się go jako syna Afrodyty."
         cites:
           - source: smith
             passage: Eros
@@ -1629,12 +1716,26 @@ flags:
     date: 2026-12-24
     status: resolved
     answer: The marriage is the variant v-husband, and Hephaestus stands under the unions as that version. (standing rule of the owner, 2026-12-24)
+  - note: "Polish names that the guide does not list, on this page and in the entries on Aeneas, Diomedes and Cadmus: Cytera and Cyterea, Dione, Anchizes, Eneasz, Otreus, Ida, Parys, Helena, Menelaos, Panyasis, Smyrna, Adonis, Hory (the Hours), Pożądanie (Desire), Panika and Strach (Panic and Fear), Aglaja, Demodokos, Pafos, Kadmos, Dardanowie, Tiryns, Teby. Which forms? Recommended: these. Cytera is the usual Polish name of the island and keeps the tie to the byname visible; Hory is the usual Polish name of these goddesses, like Charyty, and „Godziny” would say something else; Panika and Strach say what the English says and stay apart from the names of the *Iliada*; Dione is not declined, like Niobe and Klio."
+    by: translator
+    lang: pl
+    date: 2026-12-24
+    status: resolved
+    answer: "These forms are taken; later Greek pages follow them. (standing rule of the owner, 2026-12-24)"
 checked:
   en:
     date: 2026-12-24
     fingerprint: sha256:5d29c29b5072a35868ac21c90365f1ecb9d8300cdd41adc08b594348b6f374d9
+  pl:
+    date: 2026-12-24
+    fingerprint: sha256:4534b702b6e2c4eaa83361d5e33547f0e523e7729d0bdebf340cc6310591b290
+    of: sha256:886ff7079ef0f43b7970fb4bc1924d53090317479f40ed9ef6167e1a99c595bf
 approvals:
   en:
     by: checks
     date: 2026-12-24
     fingerprint: sha256:5d29c29b5072a35868ac21c90365f1ecb9d8300cdd41adc08b594348b6f374d9
+  pl:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:4534b702b6e2c4eaa83361d5e33547f0e523e7729d0bdebf340cc6310591b290

@@ -5,7 +5,7 @@
 This sheet is the record of the check of the **English** text: every statement with the passages it rests on, a link to each scan page, and the checker's verdict. It records no approval: [how a text is approved](#approval).
 
 - **File:** `greek/ares`, [`content/gods/greek/ares.yaml`](../../../content/gods/greek/ares.yaml) · god page · Greek
-- **State:** English: approved by the checks on 2026-12-24 · Polish: not written yet
+- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
 - **Check of this very text:** ✅ a checker read this very text on 2026-12-24
 - **Statements:** 61 (42 sentences, 2 domains, 3 symbols, 14 relatives)
 - **Checker's verdicts:** 61 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
@@ -577,7 +577,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 489.
 
-  **Shown on the English page in these words**; where they differ from the stored text they are bold:
+  **Shown on the English page in these words**; where they differ from the stored text they are bold (also shown on the Polish page: see that sheet):
 
   > <strong>\[H\]ear</strong> me, helper of men, giver of dauntless youth! Shed down a kindly ray from above upon my life, and strength of war, that I may be able to drive away bitter cowardice from my head
 
@@ -776,6 +776,8 @@ This sheet is the record of the check of the **English** text: every statement w
   > Ze wszyftkich nieśmiertelnych, mieszkających w niebie, Dla srogości, naywięcey nienawidzę ciibie. Ccłyś woyną, niezgodą, mordami zaiety
 
   ✅ Found word for word on scan page 166.
+
+  Not shown on the English page; shown on the Polish page (see that sheet).
 
 ✅ **Checker: supported** (2026-12-24).
 
@@ -1249,7 +1251,7 @@ Every part of the page template is filled, or marked as not known from the sourc
 The image has a record and an approval of its own.
 
 - **Record:** `image:ares-drawing-chicago`, [`content/images/ares-drawing-chicago.yaml`](../../../content/images/ares-drawing-chicago.yaml)
-- **State:** English: approved by the checks on 2026-12-24 · Polish: written, not approved
+- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
 
 <img src="../../../content/images/ares-drawing-chicago.jpg" alt="Pen drawing: two seated, naked giants hold chains; at their feet lies a man in armour on his back. Othus and Ephialtes Holding Ares Captive." width="360">
 

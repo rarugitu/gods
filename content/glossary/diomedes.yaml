@@ -2,12 +2,14 @@ id: diomedes
 kind: person
 term:
   en: Diomedes
+  pl: "Diomedes"
 pantheons:
   - greek
 claims:
   - id: g1
     text:
       en: Diomedes, the son of Tydeus, leads the men of Argos and Tiryns in the war against [[glossary:troy|Troy]].
+      pl: "Diomedes, syn Tydeusa, dowodzi ludźmi z Argos i Tirynsu w wojnie z [[glossary:troy|Troją]]."
     cites:
       - source: iliad
         passage: 2.484–493
@@ -39,6 +41,7 @@ claims:
   - id: g2
     text:
       en: In the *Iliad*, he wounds two gods, [[greek/aphrodite|Aphrodite]] and [[greek/ares|Ares]].
+      pl: "W *Iliadzie* rani dwoje bogów: [[greek/aphrodite|Afrodytę]] i [[greek/ares|Aresa]]."
     cites:
       - source: iliad
         passage: 5.376–377
@@ -64,6 +67,7 @@ claims:
   - id: g3
     text:
       en: "[[greek/athena|Athena]] tells him to strike them both."
+      pl: "Ugodzić ich oboje każe mu [[greek/athena|Atena]]."
     cites:
       - source: iliad
         passage: 5.124–133
@@ -89,9 +93,18 @@ checked:
   en:
     date: 2026-12-24
     fingerprint: sha256:f83c946a0a352adeebcd1cb59725ab1f53b297ba09ccad6027d3fae2eb79318a
+  pl:
+    date: 2026-12-24
+    fingerprint: sha256:8b8eb2b6dedfb0b91e1bcced7af4b658d1a2870f60f8ca6aa25c1ef1a320582d
+    of: sha256:ef0d7cd32d7f18a436e0db87447e63d35584583aa3024edf12367c0aa5c43e59
 approvals:
   en:
     by: checks
     date: 2026-12-24
     fingerprint: sha256:f83c946a0a352adeebcd1cb59725ab1f53b297ba09ccad6027d3fae2eb79318a
+    with: greek/aphrodite
+  pl:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:8b8eb2b6dedfb0b91e1bcced7af4b658d1a2870f60f8ca6aa25c1ef1a320582d
     with: greek/aphrodite

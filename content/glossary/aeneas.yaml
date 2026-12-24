@@ -2,12 +2,14 @@ id: aeneas
 kind: person
 term:
   en: Aeneas
+  pl: "Eneasz"
 pantheons:
   - greek
 claims:
   - id: g1
     text:
       en: Aeneas is a son of [[greek/aphrodite|Aphrodite]] and the mortal Anchises.
+      pl: "Eneasz jest synem [[greek/aphrodite|Afrodyty]] i śmiertelnika Anchizesa."
     cites:
       - source: hesiod
         work: theogony
@@ -31,6 +33,7 @@ claims:
   - id: g2
     text:
       en: In the *Iliad*, he leads the Dardanians, who fight on the side of [[glossary:troy|Troy]].
+      pl: "W *Iliadzie* dowodzi Dardanami, którzy walczą po stronie [[glossary:troy|Troi]]."
     cites:
       - source: iliad
         passage: 2.815–820
@@ -47,6 +50,7 @@ claims:
   - id: g3
     text:
       en: In Apollodorus, he flees with his father when the city falls, and the Greeks let him go because of his piety.
+      pl: "U Apollodorosa ucieka wraz z ojcem, gdy miasto pada, a Grecy pozwalają mu odejść ze względu na jego pobożność."
     cites:
       - source: apollodorus
         work: epitome
@@ -64,9 +68,18 @@ checked:
   en:
     date: 2026-12-24
     fingerprint: sha256:d739a9e323cbab3238532b9efc089ca2746efe0b14a24d892c285cfebb2f3b8e
+  pl:
+    date: 2026-12-24
+    fingerprint: sha256:e40a5667e6cbfb4e051cd50d201517c157145ff6bb814dd5aa5126faba306f50
+    of: sha256:835b422cf12e49f2ed475c63e997f5e6c42a401cbf11a0a6050225e9b495fe7c
 approvals:
   en:
     by: checks
     date: 2026-12-24
     fingerprint: sha256:d739a9e323cbab3238532b9efc089ca2746efe0b14a24d892c285cfebb2f3b8e
+    with: greek/aphrodite
+  pl:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:e40a5667e6cbfb4e051cd50d201517c157145ff6bb814dd5aa5126faba306f50
     with: greek/aphrodite

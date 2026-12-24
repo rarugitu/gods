@@ -5,7 +5,7 @@
 This sheet is the record of the check of the **English** text: every statement with the passages it rests on, a link to each scan page, and the checker's verdict. It records no approval: [how a text is approved](#approval).
 
 - **File:** `greek/aphrodite`, [`content/gods/greek/aphrodite.yaml`](../../../content/gods/greek/aphrodite.yaml) · god page · Greek
-- **State:** English: approved by the checks on 2026-12-24 · Polish: not written yet
+- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
 - **Check of this very text:** ✅ a checker read this very text on 2026-12-24
 - **Statements:** 72 (53 sentences, 3 domains, 5 symbols, 11 relatives)
 - **Checker's verdicts:** 72 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
@@ -565,7 +565,7 @@ Belongs to the variant [`v-eros`](#var-v-eros), not to the main version.
 
   ✅ Found word for word on scan page 149.
 
-  **Shown on the English page** as it stands.
+  **Shown on the English page** as it stands (also shown on the Polish page: see that sheet).
 
 - Smith, *Dictionary of Greek and Roman Biography and Mythology*, Cythera<br>source `smith` · rank 21 · group B · volume `smith-1` · [scan page 943](https://archive.org/details/dictionaryofgre01smituoft/page/n942/mode/1up) (printed 925)
 
@@ -1211,6 +1211,8 @@ Belongs to the variant [`v-eros`](#var-v-eros), not to the main version.
 
   ✅ Found word for word on scan page 148.
 
+  Not shown on the English page; shown on the Polish page (see that sheet).
+
 ✅ **Checker: supported** (2026-12-24).
 
 ### <a id="myth-adonis"></a>Aphrodite and Adonis (`adonis`)
@@ -1591,7 +1593,7 @@ Every part of the page template is filled, or marked as not known from the sourc
 The image has a record and an approval of its own.
 
 - **Record:** `image:aphrodite-statuette-met`, [`content/images/aphrodite-statuette-met.yaml`](../../../content/images/aphrodite-statuette-met.yaml)
-- **State:** English: approved by the checks on 2026-12-24 · Polish: written, not approved
+- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
 
 <img src="../../../content/images/aphrodite-statuette-met.jpg" alt="Terracotta statuette of dancing Aphrodite with Eros: a woman wrapped in a long, thin robe looks down; beside her stands a small, naked, winged boy with a round object." width="360">
 
@@ -1617,7 +1619,7 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 ### <a id="g-aeneas"></a>Aeneas (`glossary:aeneas`)
 
 - **File:** [`content/glossary/aeneas.yaml`](../../../content/glossary/aeneas.yaml) · Person · Greek
-- **State:** English: approved by the checks on 2026-12-24 · Polish: not written yet
+- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
 - **Term:** Aeneas
 
 #### <a id="g-aeneas--g1"></a>`g1`
@@ -1669,7 +1671,7 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 ### <a id="g-cadmus"></a>Cadmus (`glossary:cadmus`)
 
 - **File:** [`content/glossary/cadmus.yaml`](../../../content/glossary/cadmus.yaml) · Person · Greek
-- **State:** English: approved by the checks on 2026-12-24 · Polish: not written yet
+- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
 - **Term:** Cadmus
 
 #### <a id="g-cadmus--g1"></a>`g1`
@@ -1745,7 +1747,7 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 ### <a id="g-diomedes"></a>Diomedes (`glossary:diomedes`)
 
 - **File:** [`content/glossary/diomedes.yaml`](../../../content/glossary/diomedes.yaml) · Person · Greek
-- **State:** English: approved by the checks on 2026-12-24 · Polish: not written yet
+- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
 - **Term:** Diomedes
 
 #### <a id="g-diomedes--g1"></a>`g1`
