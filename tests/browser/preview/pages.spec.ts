@@ -518,13 +518,13 @@ test("the head of a page describes it in the page's own words, without links and
 test("an excerpt of the search keeps a one-letter word with the next one", async ({
   page,
 }) => {
-  await page.goto("pl/search/?q=strażnikiem");
+  await page.goto("pl/search/#q=strażnikiem");
   const excerpt = page.locator("[data-results] [data-snippet]").first();
   await expect(excerpt).toContainText("jest pierwszym z bogów prób i");
   const text = (await excerpt.textContent()) ?? "";
   expect(text).toContain("pierwszym z\u00a0bogów prób i\u00a0strażnikiem");
   // An English page has no such rule.
-  await page.goto("en/search/?q=keeper");
+  await page.goto("en/search/#q=keeper");
   const english = page.locator("[data-results] [data-snippet]").first();
   await expect(english).toContainText("keeper");
   expect(await english.textContent()).not.toContain("\u00a0");
