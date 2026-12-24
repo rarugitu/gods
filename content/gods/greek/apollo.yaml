@@ -3,6 +3,7 @@ pantheon: greek
 type: god
 name:
   en: Apollo
+  pl: Apollo
 original:
   text: Ἀπόλλων
   lang: grc
@@ -74,7 +75,8 @@ domains:
 symbols:
   - id: bow
     name:
-      en: Bow
+      en: bow
+      pl: łuk
     cites:
       - source: homeric-hymns
         passage: "3.127–139"
@@ -86,10 +88,11 @@ symbols:
     check:
       verdict: supported
       date: 2026-12-24
-      fingerprint: sha256:73fef6348c7ecc01
+      fingerprint: sha256:2f9a833b0798d0ce
   - id: lyre
     name:
-      en: Lyre
+      en: lyre
+      pl: lira
     cites:
       - source: homeric-hymns
         passage: "3.127–139"
@@ -101,10 +104,11 @@ symbols:
     check:
       verdict: supported
       date: 2026-12-24
-      fingerprint: sha256:b1b9ccedb44a99f8
+      fingerprint: sha256:8025d42a6797b640
   - id: laurel
     name:
-      en: Laurel
+      en: laurel
+      pl: wawrzyn
     cites:
       - source: homeric-hymns
         passage: "3.388–403"
@@ -121,10 +125,11 @@ symbols:
     check:
       verdict: supported
       date: 2026-12-24
-      fingerprint: sha256:f93bc9e0ad5e5da3
+      fingerprint: sha256:ace9e198bcc1e5de
   - id: hawk
     name:
-      en: Hawk
+      en: hawk
+      pl: jastrząb
     cites:
       - source: odyssey
         passage: "15.525–534"
@@ -135,12 +140,13 @@ symbols:
     check:
       verdict: supported
       date: 2026-12-24
-      fingerprint: sha256:50eeee5f15f99b3f
+      fingerprint: sha256:af2b891f2f5a29c1
 relatives:
   - id: parent-zeus
     kind: parent
     name:
       en: Zeus
+      pl: Zeus
     ref: greek/zeus
     cites:
       - source: hesiod
@@ -158,6 +164,7 @@ relatives:
     kind: parent
     name:
       en: Leto
+      pl: Leto
     cites:
       - source: hesiod
         work: theogony
@@ -174,6 +181,7 @@ relatives:
     kind: sibling
     name:
       en: Artemis
+      pl: Artemida
     ref: greek/artemis
     cites:
       - source: hesiod
@@ -191,6 +199,7 @@ relatives:
     kind: consort
     name:
       en: Coronis
+      pl: Koronis
     cites:
       - source: homeric-hymns
         passage: "16.1–4"
@@ -207,6 +216,7 @@ relatives:
     variant: v-mother
     name:
       en: Arsinoe
+      pl: Arsinoe
     cites:
       - source: apollodorus
         work: library
@@ -223,6 +233,7 @@ relatives:
     kind: child
     name:
       en: Asclepius
+      pl: Asklepios
     ref: glossary:asclepius
     cites:
       - source: homeric-hymns
@@ -239,6 +250,7 @@ relatives:
     kind: counterpart
     name:
       en: Apollo
+      pl: Apollo
     ref: roman/apollo
     cites:
       - source: smith
@@ -256,6 +268,7 @@ summary:
   - id: s1
     text:
       en: "Apollo is a son of [[zeus|Zeus]] and the goddess Leto and the brother of [[artemis|Artemis]]."
+      pl: "Apollo jest synem [[zeus|Zeusa]] i bogini Leto oraz bratem [[artemis|Artemidy]]."
     cites:
       - source: hesiod
         work: theogony
@@ -279,6 +292,7 @@ summary:
   - id: s2
     text:
       en: "The *Theogony* says that there are singers and harpers on earth through him and the Muses, the daughters of Zeus."
+      pl: "*Teogonia* mówi, że za sprawą jego i Muz, córek Zeusa, są na ziemi śpiewacy i harfiarze."
     cites:
       - source: hesiod
         work: theogony
@@ -301,6 +315,7 @@ summary:
   - id: s3
     text:
       en: "In the *Homeric Hymns*, the newborn god says that lyre and bow will always be dear to him and promises to declare Zeus's will."
+      pl: "W *Hymnach homeryckich* nowo narodzony bóg mówi, że lira i łuk zawsze będą mu drogie, i obiecuje oznajmiać wolę Zeusa."
     cites:
       - source: homeric-hymns
         passage: "3.115–139"
@@ -313,6 +328,9 @@ summary:
             shown:
               en:
                 text: "The lyre and the curved bow shall ever be dear to me, and I will declare to men the unfailing will of Zeus."
+              pl:
+                text: "Lira i wygięty łuk zawsze będą mi drogie, a ludziom będę oznajmiał niezawodną wolę Zeusa."
+                ours: true
     check:
       verdict: supported
       date: 2026-12-24
@@ -320,6 +338,7 @@ summary:
   - id: s4
     text:
       en: "Below Mount Parnassus he founds his temple and oracle."
+      pl: "Pod górą Parnas zakłada swoją świątynię i wyrocznię."
     cites:
       - source: homeric-hymns
         passage: "3.277–299"
@@ -336,6 +355,7 @@ summary:
   - id: s5
     text:
       en: "In the *Iliad*, he sends a plague upon the Achaeans, who attack [[glossary:troy|Troy]], and saves Hector, the leader of the Trojans."
+      pl: "W *Iliadzie* zsyła zarazę na Achajów, którzy atakują [[glossary:troy|Troję]], i ratuje Hektora, wodza Trojan."
     cites:
       - source: iliad
         passage: "1.43–67"
@@ -371,10 +391,12 @@ myths:
   - id: birth
     title:
       en: The birth on Delos
+      pl: Narodziny na Delos
     claims:
       - id: birth-1
         text:
           en: "In the *Homeric Hymns*, Leto, soon to bear Apollo, roams over lands and islands to find a home for him."
+          pl: "W *Hymnach homeryckich* Leto, która wkrótce ma urodzić Apollina, wędruje przez lądy i wyspy, by znaleźć dla niego dom."
         cites:
           - source: homeric-hymns
             passage: "3.30–50"
@@ -392,6 +414,7 @@ myths:
       - id: birth-2
         text:
           en: "All tremble, and none dares receive him until she comes to [[glossary:delos|Delos]]."
+          pl: "Wszystkie drżą i żadne z nich nie ma odwagi go przyjąć, aż Leto przybywa na [[glossary:delos|Delos]]."
         cites:
           - source: homeric-hymns
             passage: "3.30–50"
@@ -409,6 +432,7 @@ myths:
       - id: birth-3
         text:
           en: "The island fears that the child will scorn its rocky soil and thrust it down into the sea."
+          pl: "Wyspa boi się, że dziecko wzgardzi jej skalistą ziemią i wepchnie ją w głąb morza."
         cites:
           - source: homeric-hymns
             passage: "3.61–82"
@@ -425,6 +449,7 @@ myths:
       - id: birth-4
         text:
           en: "Leto swears a great oath that he will have his altar there and will honour Delos above all."
+          pl: "Leto składa wielką przysięgę, że syn będzie miał tam swój ołtarz i będzie czcił Delos ponad wszystko."
         cites:
           - source: homeric-hymns
             passage: "3.83–90"
@@ -441,6 +466,7 @@ myths:
       - id: birth-5
         text:
           en: "She is in labour for nine days and nights, while [[hera|Hera]], out of envy, keeps Eileithyia, the goddess of childbirth, on [[glossary:olympus|Olympus]]."
+          pl: "Przez dziewięć dni i nocy ma bóle porodowe, a tymczasem [[hera|Hera]] z zawiści zatrzymuje na [[glossary:olympus|Olimpie]] Ejlejtyję, boginię porodów."
         cites:
           - source: homeric-hymns
             passage: "3.91–101"
@@ -457,6 +483,7 @@ myths:
       - id: birth-6
         text:
           en: "The other goddesses send swift Iris, who fetches Eileithyia with the promise of a necklace."
+          pl: "Pozostałe boginie posyłają szybką Iris, a ta sprowadza Ejlejtyję, obiecując jej naszyjnik."
         cites:
           - source: homeric-hymns
             passage: "3.102–114"
@@ -476,6 +503,7 @@ myths:
       - id: birth-7
         text:
           en: "Leto clasps a palm tree and kneels on the meadow, and the child leaps into the light."
+          pl: "Leto obejmuje palmę i klęka na łące, a dziecko wyskakuje na światło."
         cites:
           - source: homeric-hymns
             passage: "3.115–122"
@@ -492,6 +520,7 @@ myths:
       - id: birth-8
         text:
           en: "The goddess Themis feeds him nectar and ambrosia, and at once golden bands can no longer hold him."
+          pl: "Bogini Temida karmi je nektarem i ambrozją i od tej chwili złote więzy nie mogą go już utrzymać."
         cites:
           - source: homeric-hymns
             passage: "3.120–129"
@@ -507,10 +536,12 @@ myths:
   - id: delphi
     title:
       en: The oracle at Delphi
+      pl: Wyrocznia w Delfach
     claims:
       - id: delphi-1
         text:
           en: "In the *Homeric Hymns*, Apollo lays out the foundations of a temple for his oracle at Crisa, beneath Mount Parnassus."
+          pl: "W *Hymnach homeryckich* Apollo wytycza fundamenty świątyni dla swojej wyroczni w Krisie, pod górą Parnas."
         cites:
           - source: homeric-hymns
             passage: "3.277–299"
@@ -527,6 +558,7 @@ myths:
       - id: delphi-2
         text:
           en: "At a spring there he kills with his bow a great she-dragon that does much harm to people."
+          pl: "Przy tamtejszym źródle zabija z łuku wielką smoczycę, która wyrządza ludziom wiele zła."
         cites:
           - source: homeric-hymns
             passage: "3.300–304"
@@ -548,6 +580,7 @@ myths:
       - id: delphi-3
         text:
           en: "Her body rots there, and so the place is called Pytho and the god Pythian."
+          pl: "Jej ciało gnije tam i dlatego to miejsce nazywane jest Pyto, a bóg Pytyjskim."
         cites:
           - source: homeric-hymns
             passage: "3.362–374"
@@ -563,6 +596,7 @@ myths:
       - id: delphi-4
         text:
           en: "According to Smith's *Dictionary*, Pytho is the ancient name of [[glossary:delphi|Delphi]]."
+          pl: "Według *Słownika* Smitha Pyto to dawna nazwa [[glossary:delphi|Delf]]."
         cites:
           - source: smith
             passage: "Pythius"
@@ -577,6 +611,7 @@ myths:
       - id: delphi-5
         text:
           en: "Seeking men to serve him, he springs in the shape of a dolphin on a ship from Crete."
+          pl: "Szukając ludzi, którzy by mu służyli, wskakuje pod postacią delfina na statek z Krety."
         cites:
           - source: homeric-hymns
             passage: "3.388–403"
@@ -594,6 +629,7 @@ myths:
       - id: delphi-6
         text:
           en: "He guides it to Crisa and shows himself to the sailors as a young man."
+          pl: "Prowadzi go do Krisy i ukazuje się żeglarzom jako młody mężczyzna."
         cites:
           - source: homeric-hymns
             passage: "3.418–451"
@@ -611,6 +647,7 @@ myths:
       - id: delphi-7
         text:
           en: "Playing the lyre, he leads them to Pytho, to guard his temple and show his will to people."
+          pl: "Grając na lirze, prowadzi ich do Pyto, by strzegli jego świątyni i ukazywali ludziom jego wolę."
         cites:
           - source: homeric-hymns
             passage: "3.513–523"
@@ -633,10 +670,12 @@ myths:
   - id: contests
     title:
       en: The lyre and the challengers
+      pl: Lira i rywale
     claims:
       - id: contests-1
         text:
           en: "[[hermes|Hermes]], another son of Zeus, steals Apollo's cattle on the day of his own birth and later gives him the lyre."
+          pl: "[[hermes|Hermes]], inny syn Zeusa, w dniu swoich narodzin kradnie bydło Apollina, a później daje mu lirę."
         cites:
           - source: homeric-hymns
             passage: "4.1–19"
@@ -663,6 +702,7 @@ myths:
       - id: contests-2
         text:
           en: "In Apollodorus, a certain Marsyas finds the pipes that [[athena|Athena]] has thrown away and enters a musical contest with Apollo."
+          pl: "U Apollodorosa niejaki Marsjasz znajduje piszczałki, które wyrzuciła [[athena|Atena]], i staje do zawodów muzycznych z Apollinem."
         cites:
           - source: apollodorus
             work: library
@@ -681,6 +721,7 @@ myths:
       - id: contests-3
         text:
           en: "They agree that the winner may do as he likes with the loser."
+          pl: "Umawiają się, że zwycięzca może zrobić z pokonanym, co zechce."
         cites:
           - source: apollodorus
             work: library
@@ -696,6 +737,7 @@ myths:
       - id: contests-4
         text:
           en: "Apollo turns his lyre upside down and tells Marsyas to do the same; Marsyas cannot and loses."
+          pl: "Apollo odwraca swoją lirę do góry nogami i każe Marsjaszowi zrobić to samo; Marsjasz nie potrafi i przegrywa."
         cites:
           - source: apollodorus
             work: library
@@ -711,6 +753,7 @@ myths:
       - id: contests-5
         text:
           en: "The god hangs him on a pine tree and flays him."
+          pl: "Bóg wiesza go na sośnie i obdziera ze skóry."
         cites:
           - source: apollodorus
             work: library
@@ -726,6 +769,7 @@ myths:
       - id: contests-6
         text:
           en: "Together with [[artemis|Artemis]] he kills the children of Niobe, a woman who set herself above Leto; the page of Artemis tells it."
+          pl: "Razem z [[artemis|Artemidą]] zabija dzieci Niobe, kobiety, która wywyższała się nad Leto; można o tym przeczytać na stronie Artemidy."
         cites:
           - source: iliad
             passage: "24.602–609"
@@ -740,10 +784,12 @@ myths:
   - id: asclepius
     title:
       en: Asclepius and the year of service
+      pl: Asklepios i rok służby
     claims:
       - id: asclepius-1
         text:
           en: "Coronis, the daughter of King Phlegyas, bears Apollo a son, the healer [[glossary:asclepius|Asclepius]]."
+          pl: "Koronis, córka króla Flegyasa, rodzi Apollinowi syna, uzdrowiciela [[glossary:asclepius|Asklepiosa]]."
         cites:
           - source: homeric-hymns
             passage: "16.1–4"
@@ -758,6 +804,7 @@ myths:
       - id: asclepius-2
         text:
           en: "Some, says Apollodorus, tell that she prefers a man named Ischys to the god."
+          pl: "Niektórzy, mówi Apollodoros, opowiadają, że woli ona od boga mężczyznę imieniem Ischys."
         cites:
           - source: apollodorus
             work: library
@@ -778,6 +825,7 @@ myths:
       - id: asclepius-3
         text:
           en: "Apollo turns the raven that brings him the news from white to black, and kills Coronis."
+          pl: "Apollo sprawia, że biały kruk, który przynosi mu tę wieść, staje się czarny, i zabija Koronis."
         cites:
           - source: apollodorus
             work: library
@@ -793,6 +841,7 @@ myths:
       - id: asclepius-4
         text:
           en: "He snatches the child from her pyre and brings him to the centaur Chiron, who teaches him healing."
+          pl: "Wyrywa dziecko z jej stosu pogrzebowego i zanosi je do centaura Chirona, który uczy je sztuki leczenia."
         cites:
           - source: apollodorus
             work: library
@@ -811,6 +860,7 @@ myths:
       - id: asclepius-5
         text:
           en: "Asclepius even raises the dead, and Zeus, fearing that people may learn the art, kills him with a thunderbolt."
+          pl: "Asklepios wskrzesza nawet zmarłych, a Zeus z obawy, że ludzie mogliby nauczyć się tej sztuki, zabija go piorunem."
         cites:
           - source: apollodorus
             work: library
@@ -831,6 +881,7 @@ myths:
       - id: asclepius-6
         text:
           en: "In anger Apollo kills the [[glossary:cyclopes|Cyclopes]], who made the thunderbolt."
+          pl: "W gniewie Apollo zabija [[glossary:cyclopes|Cyklopów]], którzy sporządzili ten piorun."
         cites:
           - source: apollodorus
             work: library
@@ -846,6 +897,7 @@ myths:
       - id: asclepius-7
         text:
           en: "Zeus would hurl him into [[glossary:tartarus|Tartarus]], but Leto pleads for him, and so he must serve a man as a slave for a year."
+          pl: "Zeus wtrąciłby go do [[glossary:tartarus|Tartaru]], ale Leto wstawia się za nim i dlatego Apollo musi przez rok służyć człowiekowi jako niewolnik."
         cites:
           - source: apollodorus
             work: library
@@ -870,6 +922,7 @@ myths:
       - id: asclepius-8
         text:
           en: "He herds cattle for Admetus, the king of Pherae, and makes all the cows bear twins."
+          pl: "Pasie bydło Admetowi, królowi Feraj, i sprawia, że wszystkie krowy rodzą bliźnięta."
         cites:
           - source: apollodorus
             work: library
@@ -895,10 +948,12 @@ myths:
   - id: loves
     title:
       en: Hyacinth, Marpessa and Cassandra
+      pl: Hiacynt, Marpessa i Kasandra
     claims:
       - id: loves-1
         text:
           en: "In Apollodorus, Apollo loves Hyacinth, a son of the Muse Clio, and kills him by accident with a quoit."
+          pl: "U Apollodorosa Apollo kocha Hiacynta, syna Muzy Klio, i przypadkiem zabija go dyskiem."
         cites:
           - source: hesiod
             work: theogony
@@ -923,6 +978,7 @@ myths:
       - id: loves-2
         text:
           en: "He also woos a woman named Marpessa, but a man named Idas carries her off in a winged chariot."
+          pl: "Stara się też o rękę kobiety imieniem Marpessa, ale mężczyzna imieniem Idas porywa ją skrzydlatym rydwanem."
         cites:
           - source: apollodorus
             work: library
@@ -938,6 +994,7 @@ myths:
       - id: loves-3
         text:
           en: "When the two fight over her, Zeus parts them and lets her choose."
+          pl: "Gdy obaj walczą o nią, Zeus ich rozdziela i pozwala jej wybrać."
         cites:
           - source: iliad
             passage: "9.553–572"
@@ -960,6 +1017,7 @@ myths:
       - id: loves-4
         text:
           en: "She takes Idas, for fear that Apollo may leave her when she is old."
+          pl: "Ona wybiera Idasa z obawy, że Apollo mógłby ją opuścić, gdy się zestarzeje."
         cites:
           - source: apollodorus
             work: library
@@ -975,6 +1033,7 @@ myths:
       - id: loves-5
         text:
           en: "To win the favour of Cassandra, a daughter of Priam, the king of Troy, Apollo promises to teach her prophecy."
+          pl: "Aby zyskać względy Kasandry, córki Priama, króla Troi, Apollo obiecuje nauczyć ją wieszczenia."
         cites:
           - source: apollodorus
             work: library
@@ -999,6 +1058,7 @@ myths:
       - id: loves-6
         text:
           en: "She learns the art but refuses him, and he takes from her prophecy the power to persuade."
+          pl: "Ona uczy się tej sztuki, ale go odtrąca, a on odbiera jej proroctwom moc przekonywania."
         cites:
           - source: apollodorus
             work: library
@@ -1014,10 +1074,12 @@ myths:
   - id: troy
     title:
       en: The war at Troy
+      pl: Wojna pod Troją
     claims:
       - id: troy-1
         text:
           en: "In the *Iliad*, Agamemnon, the king who leads the Achaeans, refuses to give back the daughter of Chryses, a priest of Apollo."
+          pl: "W *Iliadzie* Agamemnon, król, który dowodzi Achajami, odmawia oddania córki Chryzesa, kapłana Apollina."
         cites:
           - source: iliad
             passage: "1.22–32"
@@ -1046,6 +1108,7 @@ myths:
       - id: troy-2
         text:
           en: "The priest prays, and Apollo comes down from Olympus like the night and shoots his arrows into the camp for nine days."
+          pl: "Kapłan modli się, a Apollo schodzi z Olimpu niczym noc i przez dziewięć dni śle strzały w obóz."
         cites:
           - source: iliad
             passage: "1.35–53"
@@ -1067,6 +1130,7 @@ myths:
       - id: troy-3
         text:
           en: "When [[glossary:odysseus|Odysseus]] brings the girl back with a sacrifice, the god hears her father's prayer to end the plague."
+          pl: "Gdy [[glossary:odysseus|Odyseusz]] odwozi dziewczynę wraz z ofiarą, bóg wysłuchuje modlitwy jej ojca o koniec zarazy."
         cites:
           - source: iliad
             passage: "1.438–457"
@@ -1084,6 +1148,7 @@ myths:
       - id: troy-4
         text:
           en: "Hidden in mist, he strikes the Achaean Patroclus from behind, and Hector then kills Patroclus."
+          pl: "Ukryty we mgle, uderza od tyłu Achaja Patroklesa, którego potem zabija Hektor."
         cites:
           - source: iliad
             passage: "16.780–805"
@@ -1106,6 +1171,7 @@ myths:
       - id: troy-5
         text:
           en: "When the gods fight one another, he tells [[poseidon|Poseidon]] that it would be senseless to fight him for the sake of mortals."
+          pl: "Gdy bogowie walczą między sobą, Apollo mówi [[poseidon|Posejdonowi]], że byłoby bezsensem walczyć z nim ze względu na śmiertelnych."
         cites:
           - source: iliad
             passage: "21.435–469"
@@ -1131,6 +1197,12 @@ myths:
                   Czyż takiey pracy warci biedni śmiertelnicy,
                   Co raz piękni, iak liście, kiedy się rozwiną,
                   Znowu, iak liście zwiędłe, padaią i giną?
+                shown:
+                  pl:
+                    text: |-
+                      Czyż takiej pracy warci biedni śmiertelnicy,
+                      Co raz piękni, jak liście, kiedy się rozwiną,
+                      Znowu, jak liście zwiędłe, padają i giną?
         check:
           verdict: supported
           date: 2026-12-24
@@ -1138,6 +1210,7 @@ myths:
       - id: troy-6
         text:
           en: "When Hector flees from the warrior Achilles, Apollo gives him strength until his fate sinks in the scales of Zeus."
+          pl: "Gdy Hektor ucieka przed wojownikiem Achillesem, Apollo dodaje mu sił, aż na wadze Zeusa opada szala z jego losem."
         cites:
           - source: iliad
             passage: "22.188–221"
@@ -1163,6 +1236,7 @@ myths:
       - id: troy-7
         text:
           en: "The dying Hector foretells to Achilles that Apollo and Paris, another son of Priam, will kill him at the Scaean gate."
+          pl: "Umierający Hektor przepowiada Achillesowi, że Apollo i Parys, inny syn Priama, zabiją go przy Bramie Skajskiej."
         cites:
           - source: iliad
             passage: "22.355–360"
@@ -1196,6 +1270,7 @@ myths:
       - id: troy-8
         text:
           en: "In Apollodorus, their arrow hits Achilles in the ankle."
+          pl: "U Apollodorosa ich strzała trafia Achillesa w kostkę."
         cites:
           - source: apollodorus
             work: epitome
@@ -1223,10 +1298,12 @@ variants:
     of: delphi-2
     title:
       en: The snake Python at Delphi
+      pl: Wąż Pyton w Delfach
     claims:
       - id: v-python-1
         text:
           en: "In Apollodorus, Apollo learns prophecy from Pan, a son of Zeus, and comes to Delphi, where Themis gives the oracles."
+          pl: "U Apollodorosa Apollo uczy się wieszczenia od boga Pana, syna Zeusa, i przybywa do Delf, gdzie wyrocznie wygłasza Temida."
         cites:
           - source: apollodorus
             work: library
@@ -1243,6 +1320,7 @@ variants:
       - id: v-python-2
         text:
           en: "The snake Python, which guards the oracle, bars his way; he kills it and takes the oracle over."
+          pl: "Wąż Pyton, który strzeże wyroczni, zagradza mu drogę; Apollo zabija go i przejmuje wyrocznię."
         cites:
           - source: apollodorus
             work: library
@@ -1260,10 +1338,12 @@ variants:
     of: asclepius-1
     title:
       en: The mother of Asclepius
+      pl: Matka Asklepiosa
     claims:
       - id: v-mother-1
         text:
           en: "Apollodorus first names Arsinoe, the daughter of Leucippus, as the mother of Apollo's son Asclepius; some name Coronis."
+          pl: "Apollodoros najpierw wymienia Arsinoe, córkę Leukipposa, jako matkę Asklepiosa, syna Apollina; niektórzy wymieniają Koronis."
         cites:
           - source: apollodorus
             work: library
@@ -1303,12 +1383,26 @@ flags:
     date: 2026-12-24
     status: resolved
     answer: "Taken out here; her help at the birth stands in v-birth-1 on the page of Artemis (standing rule of the owner, 2026-12-24)."
+  - note: "Polish names that the guide does not list, on this page and in the entries on Delphi, Delos and Asclepius: Koronis, Flegyas, Ischys, Chiron, Arsinoe, Leukippos, Asklepios, Podalejrios, Machaon, Admet, Feraj, Marsjasz, Niobe, Hiacynt, Klio, Marpessa, Idas, Kasandra, Chryzes, Patrokles, Brama Skajska, Krisa, Pyton, Delfy, Jonowie. Which forms? Recommended: these. Where modern Polish has a common form it is taken (Admet, Hiacynt, Patrokles), otherwise one close to the Greek; Niobe, Koronis, Klio, Arsinoe and Feraj are not declined."
+    by: translator
+    lang: pl
+    date: 2026-12-24
+    status: resolved
+    answer: "These forms are taken; later Greek pages follow them (standing rule of the owner, 2026-12-24)."
 checked:
   en:
     date: 2026-12-24
-    fingerprint: sha256:1cdd1224d4002524782d76a1a1681caacc717d8beea6b06a8b0e42e3cb8ce324
+    fingerprint: sha256:26c6042f06854a82cf2636ddaa08e38b12256e2516e5a4f2faffec2987c1e67f
+  pl:
+    date: 2026-12-24
+    fingerprint: sha256:446c5e4d02a4871253a718b1077045cabc949e09bc0659cdb22afb7206d6f831
+    of: sha256:406ecd3b90b08fd04c0ad6df50ee96b7e9e3fc983c28479854fb0673396b1ccb
 approvals:
   en:
     by: checks
     date: 2026-12-24
-    fingerprint: sha256:1cdd1224d4002524782d76a1a1681caacc717d8beea6b06a8b0e42e3cb8ce324
+    fingerprint: sha256:26c6042f06854a82cf2636ddaa08e38b12256e2516e5a4f2faffec2987c1e67f
+  pl:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:446c5e4d02a4871253a718b1077045cabc949e09bc0659cdb22afb7206d6f831

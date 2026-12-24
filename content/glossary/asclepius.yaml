@@ -2,12 +2,14 @@ id: asclepius
 kind: person
 term:
   en: Asclepius
+  pl: Asklepios
 pantheons:
   - greek
 claims:
   - id: g1
     text:
       en: "Asclepius, a son of [[greek/apollo|Apollo]], is a healer of sicknesses."
+      pl: "Asklepios, syn [[greek/apollo|Apollina]], to uzdrowiciel, który leczy choroby."
     cites:
       - source: homeric-hymns
         passage: "16.1–4"
@@ -22,6 +24,7 @@ claims:
   - id: g2
     text:
       en: "In Apollodorus, he even raises the dead, and [[greek/zeus|Zeus]] kills him with a thunderbolt."
+      pl: "U Apollodorosa wskrzesza nawet zmarłych, a [[greek/zeus|Zeus]] zabija go piorunem."
     cites:
       - source: apollodorus
         work: library
@@ -41,7 +44,8 @@ claims:
       fingerprint: sha256:51b8d58c8e3fd9b4
   - id: g3
     text:
-      en: "In the *Iliad*, his sons Podaleirius and Machaon, both skilled healers, lead thirty ships in the war against [[glossary:troy|Troy]]."
+      en: "In the *Iliad*, his sons Podaleirius and Machaon, both skilled healers, lead 30 ships in the war against [[glossary:troy|Troy]]."
+      pl: "W *Iliadzie* jego synowie Podalejrios i Machaon, obaj biegli w sztuce leczenia, prowadzą 30 okrętów w wojnie z [[glossary:troy|Troją]]."
     cites:
       - source: iliad
         passage: "2.729–733"
@@ -59,14 +63,23 @@ claims:
     check:
       verdict: supported
       date: 2026-12-24
-      fingerprint: sha256:ed61c5397ecac21e
+      fingerprint: sha256:2a52e4c4ae15a9f8
 checked:
   en:
     date: 2026-12-24
-    fingerprint: sha256:9aae1dff9ff8af1e1b2009e8b289a820119f63913578616e5948357a2f82e84f
+    fingerprint: sha256:810c8d1df0cc4eeb768909085706dac18508f3cc2bd64007876ee8cb39d837ff
+  pl:
+    date: 2026-12-24
+    fingerprint: sha256:1051561507bb5b0e4293e98a1c1c22c657261bd5027673875cac74169b6c4005
+    of: sha256:f84355f4bb2b6e0b17afcb2c8118c5046c1fabc0c3b96f660907ea372ee20b45
 approvals:
   en:
     by: checks
     date: 2026-12-24
-    fingerprint: sha256:9aae1dff9ff8af1e1b2009e8b289a820119f63913578616e5948357a2f82e84f
+    fingerprint: sha256:810c8d1df0cc4eeb768909085706dac18508f3cc2bd64007876ee8cb39d837ff
+    with: greek/apollo
+  pl:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:1051561507bb5b0e4293e98a1c1c22c657261bd5027673875cac74169b6c4005
     with: greek/apollo

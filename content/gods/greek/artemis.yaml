@@ -3,6 +3,7 @@ pantheon: greek
 type: god
 name:
   en: Artemis
+  pl: Artemida
 original:
   text: Ἄρτεμις
   lang: grc
@@ -80,7 +81,8 @@ domains:
 symbols:
   - id: bow
     name:
-      en: Bow
+      en: bow
+      pl: łuk
     cites:
       - source: homeric-hymns
         passage: "27.1–10"
@@ -92,10 +94,11 @@ symbols:
     check:
       verdict: supported
       date: 2026-12-24
-      fingerprint: sha256:c66c2805801b20ab
+      fingerprint: sha256:8dbf56b6543d4749
   - id: deer
     name:
-      en: Deer
+      en: deer
+      pl: jeleń
     cites:
       - source: apollodorus
         work: library
@@ -113,10 +116,11 @@ symbols:
     check:
       verdict: supported
       date: 2026-12-24
-      fingerprint: sha256:bb9c54026dd1e658
+      fingerprint: sha256:47a09aa3a1db53a0
   - id: hound
     name:
-      en: Hound
+      en: hound
+      pl: pies myśliwski
     cites:
       - source: homeric-hymns
         passage: "27.1–10"
@@ -133,12 +137,13 @@ symbols:
     check:
       verdict: supported
       date: 2026-12-24
-      fingerprint: sha256:9ec5fba287bbfd39
+      fingerprint: sha256:e7419a8cf7b973b8
 relatives:
   - id: parent-zeus
     kind: parent
     name:
       en: Zeus
+      pl: Zeus
     ref: greek/zeus
     cites:
       - source: hesiod
@@ -156,6 +161,7 @@ relatives:
     kind: parent
     name:
       en: Leto
+      pl: Leto
     cites:
       - source: hesiod
         work: theogony
@@ -172,6 +178,7 @@ relatives:
     kind: sibling
     name:
       en: Apollo
+      pl: Apollo
     ref: greek/apollo
     cites:
       - source: hesiod
@@ -189,6 +196,7 @@ relatives:
     kind: counterpart
     name:
       en: Diana
+      pl: Diana
     ref: roman/diana
     cites:
       - source: smith
@@ -206,6 +214,7 @@ summary:
   - id: s1
     text:
       en: "Artemis is a daughter of [[zeus|Zeus]] and the goddess Leto and the sister of [[apollo|Apollo]]."
+      pl: "Artemida jest córką [[zeus|Zeusa]] i bogini Leto oraz siostrą [[apollo|Apollina]]."
     cites:
       - source: hesiod
         work: theogony
@@ -228,6 +237,7 @@ summary:
   - id: s2
     text:
       en: "The *Homeric Hymns* praise her as a pure maiden, an archer and a huntress with golden arrows."
+      pl: "*Hymny homeryckie* sławią ją jako czystą dziewicę, łuczniczkę i łowczynię o złotych strzałach."
     cites:
       - source: homeric-hymns
         passage: "27.1–10"
@@ -242,6 +252,7 @@ summary:
   - id: s3
     text:
       en: "The *Iliad* calls her the queen of the wild beasts."
+      pl: "*Iliada* nazywa ją królową dzikich zwierząt."
     cites:
       - source: iliad
         passage: "21.468–478"
@@ -256,6 +267,7 @@ summary:
   - id: s4
     text:
       en: "There [[hera|Hera]], the wife of Zeus, says that he lets Artemis kill any woman she will."
+      pl: "Żona Zeusa, [[hera|Hera]], mówi tam, że pozwala on Artemidzie zabić każdą kobietę, jaką ta zechce."
     cites:
       - source: iliad
         passage: "21.468–488"
@@ -278,6 +290,7 @@ summary:
   - id: s5
     text:
       en: "She sends a wild boar against Oeneus, the king of Calydon, because he has left her out of his offerings."
+      pl: "Na Ojneusa, króla Kalidonu, Artemida nasyła dzika, ponieważ pominął ją przy składaniu ofiar."
     cites:
       - source: iliad
         passage: "9.529–549"
@@ -302,10 +315,12 @@ myths:
   - id: huntress
     title:
       en: The maiden huntress
+      pl: Dziewicza łowczyni
     claims:
       - id: huntress-1
         text:
           en: "In the *Homeric Hymns*, Leto bears Artemis in Ortygia, but her brother on the island of [[glossary:delos|Delos]]."
+          pl: "W *Hymnach homeryckich* Leto rodzi Artemidę w Ortygii, a jej brata na wyspie [[glossary:delos|Delos]]."
         cites:
           - source: homeric-hymns
             passage: "3.14–29"
@@ -323,6 +338,7 @@ myths:
       - id: huntress-2
         text:
           en: "She grows up together with him."
+          pl: "Artemida dorasta razem z nim."
         cites:
           - source: homeric-hymns
             passage: "9.1–2"
@@ -337,6 +353,7 @@ myths:
       - id: huntress-3
         text:
           en: "[[aphrodite|Aphrodite]], who rouses passion even in the gods, can never win her for love."
+          pl: "[[aphrodite|Afrodyta]], która nawet w bogach budzi namiętność, nigdy nie potrafi skłonić jej do miłości."
         cites:
           - source: homeric-hymns
             passage: "5.1–20"
@@ -352,6 +369,7 @@ myths:
       - id: huntress-4
         text:
           en: "Artemis loves archery, the lyre, dancing, shady woods and the cities of upright people."
+          pl: "Artemida kocha łucznictwo, lirę, taniec, cieniste lasy i miasta prawych ludzi."
         cites:
           - source: homeric-hymns
             passage: "5.16–20"
@@ -366,6 +384,7 @@ myths:
       - id: huntress-5
         text:
           en: "When she hunts, the mountain tops tremble, the woods echo with the cries of the beasts, and the earth quakes."
+          pl: "Gdy poluje, drżą szczyty gór, lasy rozbrzmiewają krzykiem zwierząt, a ziemia się trzęsie."
         cites:
           - source: homeric-hymns
             passage: "27.1–10"
@@ -376,6 +395,9 @@ myths:
               - text: "Over the shadowy hills and windy peaks she draws her golden bow, rejoicing in the chase, and sends out grievous shafts."
                 shown:
                   en: {}
+                  pl:
+                    text: "Na cienistych wzgórzach i wietrznych szczytach napina swój złoty łuk, ciesząc się łowami, i śle bolesne strzały."
+                    ours: true
               - text: "The tops of the high mountains tremble and the tangled wood"
               - text: "echoes awesomely with the outcry of beasts: earth quakes"
         check:
@@ -385,6 +407,7 @@ myths:
       - id: huntress-6
         text:
           en: "Afterwards she hangs up her bow in her brother's house at [[glossary:delphi|Delphi]] and leads the dance of the Muses and the Graces, daughters of Zeus."
+          pl: "Potem wiesza łuk w domu swojego brata w [[glossary:delphi|Delfach]] i prowadzi taniec Muz i Charyt, córek Zeusa."
         cites:
           - source: hesiod
             work: theogony
@@ -408,6 +431,7 @@ myths:
       - id: huntress-7
         text:
           en: "In the *Odyssey*, nymphs play around her as she hunts boars and deer, and Leto is glad at heart."
+          pl: "W *Odysei* nimfy igrają wokół niej, gdy poluje na dziki i jelenie, a Leto raduje się w sercu."
         cites:
           - source: odyssey
             passage: "6.102–109"
@@ -427,10 +451,12 @@ myths:
   - id: boar
     title:
       en: The boar of Calydon
+      pl: Dzik kalidoński
     claims:
       - id: boar-1
         text:
           en: "In the *Iliad*, old Phoenix tells the warrior Achilles how King Oeneus of Calydon angers Artemis."
+          pl: "W *Iliadzie* stary Fojniks opowiada wojownikowi Achillesowi, jak Ojneus, król Kalidonu, wzbudza gniew Artemidy."
         cites:
           - source: iliad
             passage: "9.432–437"
@@ -460,6 +486,7 @@ myths:
       - id: boar-2
         text:
           en: "He gives the other gods rich offerings, but her no first fruits of his harvest, whether he forgets it or does not notice."
+          pl: "Innym bogom składa on bogate ofiary, ale jej nie daje pierwocin ze swoich zbiorów – albo o tym zapomina, albo tego nie zauważa."
         cites:
           - source: iliad
             passage: "9.529–549"
@@ -475,6 +502,7 @@ myths:
       - id: boar-3
         text:
           en: "So she sends a fierce wild boar, which tears up many tall trees in his orchard."
+          pl: "Dlatego bogini nasyła srogiego dzika, który wyrywa z ziemi wiele wysokich drzew w jego sadzie."
         cites:
           - source: iliad
             passage: "9.529–549"
@@ -491,6 +519,7 @@ myths:
       - id: boar-4
         text:
           en: "His son Meleager gathers huntsmen and hounds from many cities and kills it."
+          pl: "Syn Ojneusa, Meleager, zbiera łowców i psy z wielu miast i zabija dzika."
         cites:
           - source: iliad
             passage: "9.529–549"
@@ -505,6 +534,7 @@ myths:
       - id: boar-5
         text:
           en: "Over its head and hide the goddess then stirs up a fight between the Aetolians, who defend Calydon, and the Curetes, who attack it."
+          pl: "O jego głowę i skórę bogini wznieca potem walkę między Etolami, którzy bronią Kalidonu, a Kuretami, którzy go atakują."
         cites:
           - source: iliad
             passage: "9.529–549"
@@ -524,6 +554,7 @@ myths:
       - id: boar-6
         text:
           en: "Meleager, angry with his mother, stays at home until the city burns; then his wife persuades him to save the Aetolians."
+          pl: "Meleager, rozgniewany na matkę, zostaje w domu, aż miasto zaczyna płonąć; wtedy żona nakłania go, by ocalił Etolów."
         cites:
           - source: iliad
             passage: "9.553–572"
@@ -546,10 +577,12 @@ myths:
   - id: niobe
     title:
       en: Niobe and her children
+      pl: Niobe i jej dzieci
     claims:
       - id: niobe-1
         text:
           en: "Niobe, Apollodorus reports, is a daughter of Tantalus and the wife of Amphion."
+          pl: "Niobe, jak podaje Apollodoros, jest córką Tantala i żoną Amfiona."
         cites:
           - source: apollodorus
             work: library
@@ -565,6 +598,7 @@ myths:
       - id: niobe-2
         text:
           en: "In the *Iliad*, Achilles tells Priam, the king of [[glossary:troy|Troy]], about her and her six daughters and six sons."
+          pl: "W *Iliadzie* Achilles opowiada Priamowi, królowi [[glossary:troy|Troi]], o niej oraz o jej sześciu córkach i sześciu synach."
         cites:
           - source: iliad
             passage: "24.596–609"
@@ -589,6 +623,7 @@ myths:
       - id: niobe-3
         text:
           en: "She sets herself above Leto, who has borne only two children, while she herself has many."
+          pl: "Wywyższa się ona nad Leto, która urodziła tylko dwoje dzieci, podczas gdy ona sama ma ich wiele."
         cites:
           - source: iliad
             passage: "24.602–609"
@@ -603,6 +638,7 @@ myths:
       - id: niobe-4
         text:
           en: "For this, Artemis kills the daughters, and Apollo kills the sons with arrows from his silver bow."
+          pl: "Za to Artemida zabija córki, a Apollo zabija synów strzałami ze swojego srebrnego łuku."
         cites:
           - source: iliad
             passage: "24.602–609"
@@ -623,6 +659,7 @@ myths:
       - id: niobe-5
         text:
           en: "For nine days nobody buries them, because Zeus has turned the people to stone."
+          pl: "Przez dziewięć dni nikt ich nie grzebie, ponieważ Zeus zamienił lud w kamienie."
         cites:
           - source: hesiod
             work: theogony
@@ -648,6 +685,7 @@ myths:
       - id: niobe-6
         text:
           en: "On the tenth day the gods bury them."
+          pl: "Dziesiątego dnia grzebią je bogowie."
         cites:
           - source: iliad
             passage: "24.610–617"
@@ -662,6 +700,7 @@ myths:
       - id: niobe-7
         text:
           en: "Now, says Achilles, Niobe is a stone on Mount Sipylus and still broods over her sorrows."
+          pl: "Teraz, mówi Achilles, Niobe jest kamieniem na górze Sipylos i wciąż rozpamiętuje swoje nieszczęścia."
         cites:
           - source: iliad
             passage: "24.602–617"
@@ -681,10 +720,12 @@ myths:
   - id: hunters
     title:
       en: Orion and Actaeon
+      pl: Orion i Akteon
     claims:
       - id: hunters-1
         text:
           en: "In the *Odyssey*, the goddess Calypso complains that the gods begrudged Dawn her love for the mortal Orion."
+          pl: "W *Odysei* bogini Kalipso skarży się, że bogowie zazdrościli Jutrzence miłości do śmiertelnika Oriona."
         cites:
           - source: odyssey
             passage: "5.116–124"
@@ -701,6 +742,7 @@ myths:
       - id: hunters-2
         text:
           en: "In the end, she says, Artemis killed him in Ortygia with her gentle arrows."
+          pl: "W końcu, jak mówi, Artemida zabiła go w Ortygii swoimi łagodnymi strzałami."
         cites:
           - source: odyssey
             passage: "5.116–124"
@@ -716,6 +758,7 @@ myths:
       - id: hunters-3
         text:
           en: "Apollodorus tells of Actaeon, whom the centaur Chiron brings up as a hunter; most say that he sees Artemis bathing."
+          pl: "Apollodoros opowiada o Akteonie, którego centaur Chiron wychowuje na myśliwego; większość mówi, że widzi on Artemidę w kąpieli."
         cites:
           - source: apollodorus
             work: library
@@ -738,7 +781,8 @@ myths:
           fingerprint: sha256:fe5f85cb25fec373
       - id: hunters-4
         text:
-          en: "At once she turns him into a deer and drives his fifty dogs mad."
+          en: "At once she turns him into a deer and drives his 50 dogs mad."
+          pl: "Bogini natychmiast zamienia go w jelenia i wprawia w szał jego 50 psów."
         cites:
           - source: apollodorus
             work: library
@@ -750,10 +794,11 @@ myths:
         check:
           verdict: supported
           date: 2026-12-24
-          fingerprint: sha256:fb4318efda8e4194
+          fingerprint: sha256:16cc5de9923a3a08
       - id: hunters-5
         text:
           en: "They devour him without knowing him and then search for their master, howling."
+          pl: "Nie rozpoznając Akteona, psy pożerają go, a potem z wyciem szukają swojego pana."
         cites:
           - source: apollodorus
             work: library
@@ -769,6 +814,7 @@ myths:
       - id: hunters-6
         text:
           en: "Chiron makes an image of Actaeon, and it soothes their grief."
+          pl: "Chiron wykonuje podobiznę Akteona, a ta koi ich żal."
         cites:
           - source: apollodorus
             work: library
@@ -784,10 +830,12 @@ myths:
   - id: iphigenia
     title:
       en: The sacrifice of Iphigenia
+      pl: Ofiara z Ifigenii
     claims:
       - id: iphigenia-1
         text:
           en: "In Apollodorus, the wind holds the Greek fleet at Aulis on its way to Troy."
+          pl: "U Apollodorosa wiatr zatrzymuje w Aulidzie grecką flotę, która płynie do Troi."
         cites:
           - source: apollodorus
             work: epitome
@@ -815,6 +863,7 @@ myths:
       - id: iphigenia-2
         text:
           en: "The seer Calchas says that Artemis is angry with King Agamemnon."
+          pl: "Wróżbita Kalchas mówi, że Artemida jest rozgniewana na króla Agamemnona."
         cites:
           - source: apollodorus
             work: epitome
@@ -838,6 +887,7 @@ myths:
       - id: iphigenia-3
         text:
           en: "Shooting a deer, he said that Artemis herself could not do it better."
+          pl: "Ustrzeliwszy jelenia, król powiedział, że sama Artemida nie potrafiłaby zrobić tego lepiej."
         cites:
           - source: apollodorus
             work: epitome
@@ -853,6 +903,7 @@ myths:
       - id: iphigenia-8
         text:
           en: "His father Atreus did not sacrifice the golden lamb to her."
+          pl: "Jego ojciec Atreus nie złożył jej w ofierze złotego jagnięcia."
         cites:
           - source: apollodorus
             work: epitome
@@ -875,7 +926,8 @@ myths:
           fingerprint: sha256:4d5ed3f692a87a9b
       - id: iphigenia-4
         text:
-          en: "The ships cannot sail unless the fairest of his daughters is sacrificed to Artemis."
+          en: "The ships cannot sail unless the fairest of Agamemnon's daughters is sacrificed to Artemis."
+          pl: "Okręty nie mogą wypłynąć, jeśli najpiękniejsza z córek Agamemnona nie zostanie złożona w ofierze Artemidzie."
         cites:
           - source: apollodorus
             work: epitome
@@ -887,10 +939,11 @@ myths:
         check:
           verdict: supported
           date: 2026-12-24
-          fingerprint: sha256:36efef6086b5267b
+          fingerprint: sha256:a24cf77b57f228bb
       - id: iphigenia-5
         text:
           en: "Agamemnon sends for Iphigenia, saying that he has promised her to Achilles as his wife."
+          pl: "Agamemnon posyła po Ifigenię, mówiąc, że obiecał ją Achillesowi za żonę."
         cites:
           - source: apollodorus
             work: epitome
@@ -906,6 +959,7 @@ myths:
       - id: iphigenia-6
         text:
           en: "At the altar the goddess puts a deer in the girl's place and carries her off to the Taurians, a people of Scythia."
+          pl: "Przy ołtarzu bogini podstawia w miejsce dziewczyny jelenia i unosi ją do Taurów, ludu ze Scytii."
         cites:
           - source: apollodorus
             work: epitome
@@ -931,6 +985,7 @@ myths:
       - id: iphigenia-7
         text:
           en: "There Iphigenia is her priestess, until her brother Orestes comes, is recognised by her and flees with her."
+          pl: "Tam Ifigenia jest jej kapłanką, aż przybywa jej brat Orestes, zostaje przez nią rozpoznany i ucieka wraz z nią."
         cites:
           - source: apollodorus
             work: epitome
@@ -959,10 +1014,12 @@ myths:
   - id: hera
     title:
       en: Beaten by Hera
+      pl: Pobita przez Herę
     claims:
       - id: hera-1
         text:
           en: "In the war of the *Iliad*, Artemis helps the Trojans, and Hera helps their enemies, the Achaeans."
+          pl: "W wojnie, o której opowiada *Iliada*, Artemida pomaga Trojanom, a Hera ich nieprzyjaciołom, Achajom."
         cites:
           - source: iliad
             passage: "20.23–40"
@@ -980,6 +1037,7 @@ myths:
       - id: hera-2
         text:
           en: "When Apollo will not fight [[poseidon|Poseidon]], Artemis calls him a fool and his bow worthless."
+          pl: "Gdy Apollo nie chce walczyć z [[poseidon|Posejdonem]], Artemida nazywa go głupcem, a jego łuk bezwartościowym."
         cites:
           - source: iliad
             passage: "21.461–478"
@@ -1001,6 +1059,7 @@ myths:
       - id: hera-3
         text:
           en: "Angrily Hera tells her that she had better kill deer in the mountains than fight those who are stronger."
+          pl: "Rozgniewana Hera mówi jej, że lepiej zabijać jelenie w górach, niż walczyć z silniejszymi od siebie."
         cites:
           - source: iliad
             passage: "21.479–488"
@@ -1022,6 +1081,7 @@ myths:
       - id: hera-4
         text:
           en: "With one hand she holds both wrists of Artemis; with the other, smiling, she takes her bow and beats her about the ears with it."
+          pl: "Jedną ręką trzyma oba nadgarstki Artemidy, a drugą z uśmiechem zabiera jej łuk i bije ją nim po uszach."
         cites:
           - source: iliad
             passage: "21.489–513"
@@ -1038,6 +1098,7 @@ myths:
       - id: hera-5
         text:
           en: "Artemis flees in tears, like a dove from a falcon, and Leto gathers up the bow and the arrows."
+          pl: "Artemida ucieka z płaczem jak gołębica przed sokołem, a Leto zbiera łuk i strzały."
         cites:
           - source: iliad
             passage: "21.489–504"
@@ -1054,6 +1115,7 @@ myths:
       - id: hera-6
         text:
           en: "On [[glossary:olympus|Olympus]] Artemis sits weeping on the knees of Zeus, who laughs gently and asks who has hurt her."
+          pl: "Na [[glossary:olympus|Olimpie]] Artemida siedzi, płacząc, na kolanach Zeusa, który śmieje się łagodnie i pyta, kto ją skrzywdził."
         cites:
           - source: iliad
             passage: "21.496–510"
@@ -1072,10 +1134,12 @@ variants:
     of: huntress-1
     title:
       en: The birth of Artemis on Delos
+      pl: Narodziny Artemidy na Delos
     claims:
       - id: v-birth-1
         text:
           en: "In Apollodorus, Artemis too is born on Delos, before Apollo, and then helps Leto to give birth to him."
+          pl: "U Apollodorosa także Artemida rodzi się na Delos, przed Apollinem, a potem pomaga Leto przy jego narodzinach."
         cites:
           - source: apollodorus
             work: library
@@ -1093,10 +1157,12 @@ variants:
     of: niobe-4
     title:
       en: The children of Niobe who survive
+      pl: Ocalałe dzieci Niobe
     claims:
       - id: v-niobe-1
         text:
           en: "In Apollodorus, two of the children of Niobe escape the arrows of Artemis and Apollo: a son, Amphion, and a daughter, Chloris."
+          pl: "U Apollodorosa dwoje dzieci Niobe unika strzał Artemidy i Apollina: syn Amfion i córka Chloris."
         cites:
           - source: apollodorus
             work: library
@@ -1121,10 +1187,12 @@ variants:
     of: hunters-2
     title:
       en: Why Artemis kills Orion
+      pl: Dlaczego Artemida zabija Oriona
     claims:
       - id: v-orion-1
         text:
           en: "In Apollodorus, Artemis kills Orion on Delos."
+          pl: "U Apollodorosa Artemida zabija Oriona na Delos."
         cites:
           - source: apollodorus
             work: library
@@ -1140,6 +1208,7 @@ variants:
       - id: v-orion-2
         text:
           en: "Some say he challenged her to a match at quoits, others that he offered violence to a maiden named Opis."
+          pl: "Jedni mówią, że wyzwał ją na zawody w rzucie dyskiem, inni, że dopuścił się przemocy wobec dziewczyny imieniem Opis."
         cites:
           - source: apollodorus
             work: library
@@ -1156,10 +1225,12 @@ variants:
     of: hunters-3
     title:
       en: Actaeon and Semele
+      pl: Akteon i Semele
     claims:
       - id: v-actaeon-1
         text:
           en: "The writer Acusilaus, whom Apollodorus names, says that Actaeon died because Zeus was angry with him for wooing Semele, the mother of [[dionysus|Dionysus]]."
+          pl: "Pisarz Akuzilaos, którego wymienia Apollodoros, mówi, że Akteon zginął, ponieważ Zeus rozgniewał się na niego za zaloty do Semele, matki [[dionysus|Dionizosa]]."
         cites:
           - source: apollodorus
             work: library
@@ -1185,10 +1256,12 @@ variants:
     of: iphigenia-6
     title:
       en: Iphigenia made immortal
+      pl: Ifigenia obdarzona nieśmiertelnością
     claims:
       - id: v-iphigenia-1
         text:
           en: "Some, says Apollodorus, tell that Artemis made Iphigenia immortal."
+          pl: "Niektórzy, mówi Apollodoros, opowiadają, że Artemida uczyniła Ifigenię nieśmiertelną."
         cites:
           - source: apollodorus
             work: epitome
@@ -1226,12 +1299,32 @@ flags:
     date: 2026-12-24
     status: resolved
     answer: "Added (standing rule of the owner, 2026-12-24)."
+  - note: "Polish names that the guide does not list: Kalidon, Ojneus, Meleager, Etolowie, Kureci, Fojniks, Tantal, Amfion, Chloris, Sipylos, Ortygia, Orion, Akteon, Jutrzenka (Dawn) or Eos, Aulida, Atreus, Ifigenia, Orestes, Taurowie, Scytia, Opis, Akuzilaos. Which forms? Recommended: these. Kalidon, Meleager and Etolowie also stand in Dmochowski’s *Iliada*; Jutrzenka says what the English says, like Niezgoda and Sen on the page of Hera."
+    by: translator
+    lang: pl
+    date: 2026-12-24
+    status: resolved
+    answer: "These forms are taken; later Greek pages follow them (standing rule of the owner, 2026-12-24)."
+  - note: "How strong is “offered violence to” in v-orion-2? The old phrase does not say whether the attack was carried out. Recommended: „dopuścił się przemocy wobec”, which names the violence and says no more; „napastował” would soften it and „zgwałcił” would add to it."
+    by: translator
+    lang: pl
+    date: 2026-12-24
+    status: resolved
+    answer: "The recommended wording is taken (standing rule of the owner, 2026-12-24)."
 checked:
   en:
     date: 2026-12-24
-    fingerprint: sha256:af5bfcd12d907c1a7d52b606108b7669948224b00f9de643d73ba3fca012ff53
+    fingerprint: sha256:80d967b2c4cc0e51068caff33e46afe45044a5ac0531b484dd10e4e289a872fe
+  pl:
+    date: 2026-12-24
+    fingerprint: sha256:2b499fcd0eafaef74fcc96da94e873f05be7e9cb60aead8b0c15584b423dc357
+    of: sha256:819ebe1484ca10d9473b0f7c974c78e7dcf96c6cae305e7b8a092603c2827446
 approvals:
   en:
     by: checks
     date: 2026-12-24
-    fingerprint: sha256:af5bfcd12d907c1a7d52b606108b7669948224b00f9de643d73ba3fca012ff53
+    fingerprint: sha256:80d967b2c4cc0e51068caff33e46afe45044a5ac0531b484dd10e4e289a872fe
+  pl:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:2b499fcd0eafaef74fcc96da94e873f05be7e9cb60aead8b0c15584b423dc357

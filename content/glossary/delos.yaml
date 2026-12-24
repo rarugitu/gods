@@ -2,12 +2,14 @@ id: delos
 kind: place
 term:
   en: Delos
+  pl: Delos
 pantheons:
   - greek
 claims:
   - id: g1
     text:
       en: "Delos is a rocky island on which the goddess Leto bears [[greek/apollo|Apollo]], the son of [[greek/zeus|Zeus]]."
+      pl: "Delos to skalista wyspa, na której bogini Leto rodzi [[greek/apollo|Apollina]], syna [[greek/zeus|Zeusa]]."
     cites:
       - source: homeric-hymns
         passage: "3.1–29"
@@ -36,6 +38,7 @@ claims:
   - id: g2
     text:
       en: "In the *Homeric Hymns*, the Ionians gather there with their children and wives and delight the god with boxing, dancing and song."
+      pl: "W *Hymnach homeryckich* Jonowie zbierają się tam z dziećmi i żonami i radują boga walką na pięści, tańcem i śpiewem."
     cites:
       - source: homeric-hymns
         passage: "3.140–155"
@@ -52,9 +55,18 @@ checked:
   en:
     date: 2026-12-24
     fingerprint: sha256:f68debcfb1c231600e7a3576a40bbb486f59b7630d5b6bf2087564eb9e3a6efe
+  pl:
+    date: 2026-12-24
+    fingerprint: sha256:c6c0efe33adbd1e7f5f69fe5f1f15e1f96bcc4de192e46018d1e8979b561734c
+    of: sha256:657876eba666f1952d39f89a80de0adf815ee23c8ee867f6616127139366bbb9
 approvals:
   en:
     by: checks
     date: 2026-12-24
     fingerprint: sha256:f68debcfb1c231600e7a3576a40bbb486f59b7630d5b6bf2087564eb9e3a6efe
+    with: greek/apollo
+  pl:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:c6c0efe33adbd1e7f5f69fe5f1f15e1f96bcc4de192e46018d1e8979b561734c
     with: greek/apollo

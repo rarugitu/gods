@@ -88,7 +88,7 @@ Notes of the language check on names, labels and the file:
 |---|---|---|
 | <a id="st-s1"></a>`s1` | Hermes is the son of <ins>Zeus</ins><sup>→ greek/zeus</sup> and the nymph Maia. | Hermes jest synem <ins>Zeusa</ins><sup>→ greek/zeus</sup> i nimfy Mai. |
 | <a id="st-s2"></a>`s2` | The <em>Theogony</em> calls him the herald of the gods. | <em>Teogonia</em> nazywa go heroldem bogów. |
-| <a id="st-s3"></a>`s3` | In the <em>Homeric Hymns</em>, he plays the lyre and steals the cattle of <ins>Apollo</ins><sup>→ greek/apollo</sup> on the day he is born. | W <em>Hymnach homeryckich</em> już w dniu narodzin gra na lirze i kradnie bydło Apollina<sup>→ greek/apollo, not in Polish yet</sup>. |
+| <a id="st-s3"></a>`s3` | In the <em>Homeric Hymns</em>, he plays the lyre and steals the cattle of <ins>Apollo</ins><sup>→ greek/apollo</sup> on the day he is born. | W <em>Hymnach homeryckich</em> już w dniu narodzin gra na lirze i kradnie bydło <ins>Apollina</ins><sup>→ greek/apollo</sup>. |
 | <a id="st-s4"></a>`s4` | Zeus afterwards makes the two gods friends. | Potem Zeus sprawia, że obaj bogowie zostają przyjaciółmi. |
 | <a id="st-s5"></a>`s5` | In the <em>Iliad</em> he guides king Priam on a journey by night, and in the <em>Odyssey</em> he leads spirits of the dead. | W <em>Iliadzie</em> jest przewodnikiem króla Priama w nocnej podróży, a w <em>Odysei</em> prowadzi duchy zmarłych. |
 
@@ -109,7 +109,7 @@ Notes of the language check on names, labels and the file:
 
 |   | English | Polish |
 |---|---|---|
-| <a id="st-quarrel-1"></a>`quarrel-1` | The cows are from the herd of <ins>Apollo</ins><sup>→ greek/apollo</sup>, another son of Zeus, who comes in search of them. | Krowy pochodzą ze stada Apollina<sup>→ greek/apollo, not in Polish yet</sup>, innego syna Zeusa, który przybywa ich szukać. |
+| <a id="st-quarrel-1"></a>`quarrel-1` | The cows are from the herd of <ins>Apollo</ins><sup>→ greek/apollo</sup>, another son of Zeus, who comes in search of them. | Krowy pochodzą ze stada <ins>Apollina</ins><sup>→ greek/apollo</sup>, innego syna Zeusa, który przybywa ich szukać. |
 | <a id="st-quarrel-2"></a>`quarrel-2` | He sees a long-winged bird and knows by this omen that the thief is the child of Zeus. | Apollo widzi długoskrzydłego ptaka i z tego znaku poznaje, że złodziejem jest dziecko Zeusa. |
 | <a id="st-quarrel-3"></a>`quarrel-3` | He finds Hermes in the cradle and threatens to cast him into <ins>Tartarus</ins><sup>→ glossary:tartarus</sup>. | Znajduje Hermesa w kołysce i grozi, że wtrąci go do <ins>Tartaru</ins><sup>→ glossary:tartarus</sup>. |
 | <a id="st-quarrel-4"></a>`quarrel-4` | Hermes answers that he was born yesterday and knows cows only by hearsay. | Hermes odpowiada, że urodził się wczoraj i zna krowy tylko ze słyszenia. |

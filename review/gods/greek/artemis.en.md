@@ -5,14 +5,14 @@
 This sheet is the record of the check of the **English** text: every statement with the passages it rests on, a link to each scan page, and the checker's verdict. It records no approval: [how a text is approved](#approval).
 
 - **File:** `greek/artemis`, [`content/gods/greek/artemis.yaml`](../../../content/gods/greek/artemis.yaml) · god page · Greek
-- **State:** English: approved by the checks on 2026-12-24 · Polish: not written yet
+- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
 - **Check of this very text:** ✅ a checker read this very text on 2026-12-24
 - **Statements:** 62 (51 sentences, 4 domains, 3 symbols, 4 relatives)
 - **Checker's verdicts:** 62 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
 - **Flags:** 0 open · 5 answered
 - **Also:** 0 exempt sentences · 0 resting only on our own translation · 0 with a citation that quotes no passage
 - **Quoted passages:** 146; 146 found word for word on the cited scan page
-- **Fingerprint of the English text and its evidence:** `sha256:af5bfcd12d907c1a7d52b606108b7669948224b00f9de643d73ba3fca012ff53`
+- **Fingerprint of the English text and its evidence:** `sha256:80d967b2c4cc0e51068caff33e46afe45044a5ac0531b484dd10e4e289a872fe`
 
 ## <a id="contents"></a>Contents
 
@@ -120,7 +120,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 #### <a id="st-bow"></a>`bow`
 
-<strong>Symbol: Bow</strong>
+<strong>Symbol: bow</strong>
 
 - *Homeric Hymns* 27\.1–10, trans. Evelyn-White<br>source `homeric-hymns` · rank 6 · group A · volume `hesiod-hymns` · [scan page 509](https://archive.org/details/hesiodhomerichym00hesi_0/page/n508/mode/1up) (printed 453)
 
@@ -136,7 +136,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 #### <a id="st-deer"></a>`deer`
 
-<strong>Symbol: Deer</strong>
+<strong>Symbol: deer</strong>
 
 - Apollodorus, *The Library* 2\.5.3, trans. Frazer<br>source `apollodorus` · rank 7 · group A · volume `apollodorus-1` · [scan page 257](https://archive.org/details/apollodoruslibra01apol/page/n254/mode/1up) (printed 191)
 
@@ -154,7 +154,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 #### <a id="st-hound"></a>`hound`
 
-<strong>Symbol: Hound</strong>
+<strong>Symbol: hound</strong>
 
 - *Homeric Hymns* 27\.1–10, trans. Evelyn-White<br>source `homeric-hymns` · rank 6 · group A · volume `hesiod-hymns` · [scan page 509](https://archive.org/details/hesiodhomerichym00hesi_0/page/n508/mode/1up) (printed 453)
 
@@ -400,7 +400,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 509.
 
-  **Shown on the English page** as it stands.
+  **Shown on the English page** as it stands (also shown on the Polish page: see that sheet).
 
   > The tops of the high mountains tremble and the tangled wood
 
@@ -776,7 +776,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 #### <a id="st-hunters-4"></a>`hunters-4`
 
-<strong>At once she turns him into a deer and drives his fifty dogs mad.</strong>
+<strong>At once she turns him into a deer and drives his 50 dogs mad.</strong>
 
 - Apollodorus, *The Library* 3\.4.4, trans. Frazer<br>source `apollodorus` · rank 7 · group A · volume `apollodorus-1` · [scan page 389](https://archive.org/details/apollodoruslibra01apol/page/n386/mode/1up) (printed 323)
 
@@ -896,7 +896,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 #### <a id="st-iphigenia-4"></a>`iphigenia-4`
 
-<strong>The ships cannot sail unless the fairest of his daughters is sacrificed to Artemis.</strong>
+<strong>The ships cannot sail unless the fairest of Agamemnon's daughters is sacrificed to Artemis.</strong>
 
 - Apollodorus, *Epitome* 3\.21, trans. Frazer<br>source `apollodorus` · rank 7 · group A · volume `apollodorus-2` · [scan page 203](https://archive.org/details/apollodoruslibra02apol/page/n202/mode/1up) (printed 191)
 
@@ -1262,7 +1262,7 @@ Every part of the page template is filled, or marked as not known from the sourc
 The image has a record and an approval of its own.
 
 - **Record:** `image:artemis-statuette-met`, [`content/images/artemis-statuette-met.yaml`](../../../content/images/artemis-statuette-met.yaml)
-- **State:** English: approved by the checks on 2026-12-24 · Polish: written, not approved
+- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
 
 <img src="../../../content/images/artemis-statuette-met.jpg" alt="Bronze statuette of Artemis: a woman in a short, belted dress and boots stands on a red stone base, right hand raised to her shoulder, left arm lowered." width="360">
 
@@ -1314,7 +1314,7 @@ The fingerprint does not cover the checker's verdicts and the flags: they are no
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `greek/artemis` | `en` | `sha256:af5bfcd12d907c1a7d52b606108b7669948224b00f9de643d73ba3fca012ff53` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
+| `greek/artemis` | `en` | `sha256:80d967b2c4cc0e51068caff33e46afe45044a5ac0531b484dd10e4e289a872fe` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 | `image:artemis-statuette-met` | `en` | `sha256:bd60c9ea53ba7d8203d14186dcd95668e78e97f3f715c0b93e871ff9b4a19376` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint greek/artemis en` prints it from the content file.

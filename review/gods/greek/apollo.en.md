@@ -5,14 +5,14 @@
 This sheet is the record of the check of the **English** text: every statement with the passages it rests on, a link to each scan page, and the checker's verdict. It records no approval: [how a text is approved](#approval).
 
 - **File:** `greek/apollo`, [`content/gods/greek/apollo.yaml`](../../../content/gods/greek/apollo.yaml) · god page · Greek
-- **State:** English: approved by the checks on 2026-12-24 · Polish: not written yet
+- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
 - **Check of this very text:** ✅ a checker read this very text on 2026-12-24
 - **Statements:** 66 (51 sentences, 4 domains, 4 symbols, 7 relatives)
 - **Checker's verdicts:** 66 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
 - **Flags:** 0 open · 6 answered
 - **Also:** 0 exempt sentences · 0 resting only on our own translation · 0 with a citation that quotes no passage
 - **Quoted passages:** 166; 166 found word for word on the cited scan page
-- **Fingerprint of the English text and its evidence:** `sha256:1cdd1224d4002524782d76a1a1681caacc717d8beea6b06a8b0e42e3cb8ce324`
+- **Fingerprint of the English text and its evidence:** `sha256:26c6042f06854a82cf2636ddaa08e38b12256e2516e5a4f2faffec2987c1e67f`
 
 ## <a id="contents"></a>Contents
 
@@ -118,7 +118,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 #### <a id="st-bow"></a>`bow`
 
-<strong>Symbol: Bow</strong>
+<strong>Symbol: bow</strong>
 
 - *Homeric Hymns* 3\.127–139, trans. Evelyn-White<br>source `homeric-hymns` · rank 6 · group A · volume `hesiod-hymns` · [scan page 389](https://archive.org/details/hesiodhomerichym00hesi_0/page/n388/mode/1up) (printed 333)
 
@@ -134,7 +134,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 #### <a id="st-lyre"></a>`lyre`
 
-<strong>Symbol: Lyre</strong>
+<strong>Symbol: lyre</strong>
 
 - *Homeric Hymns* 3\.127–139, trans. Evelyn-White<br>source `homeric-hymns` · rank 6 · group A · volume `hesiod-hymns` · [scan page 389](https://archive.org/details/hesiodhomerichym00hesi_0/page/n388/mode/1up) (printed 333)
 
@@ -150,7 +150,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 #### <a id="st-laurel"></a>`laurel`
 
-<strong>Symbol: Laurel</strong>
+<strong>Symbol: laurel</strong>
 
 - *Homeric Hymns* 3\.388–403, trans. Evelyn-White<br>source `homeric-hymns` · rank 6 · group A · volume `hesiod-hymns` · [scan page 409](https://archive.org/details/hesiodhomerichym00hesi_0/page/n408/mode/1up) (printed 353)
 
@@ -168,7 +168,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 #### <a id="st-hawk"></a>`hawk`
 
-<strong>Symbol: Hawk</strong>
+<strong>Symbol: hawk</strong>
 
 - Homer, *Odyssey* 15\.525–534, trans. Murray<br>source `odyssey` · rank 4 · group A · volume `odyssey-2` · [scan page 125](https://archive.org/details/homerodyssey0002atmu_k0t7/page/n124/mode/1up) (printed 113)
 
@@ -334,7 +334,7 @@ Belongs to the variant [`v-mother`](#var-v-mother), not to the main version.
 
   ✅ Found word for word on scan page 389.
 
-  **Shown on the English page in these words**; where they differ from the stored text they are bold:
+  **Shown on the English page in these words**; where they differ from the stored text they are bold (also shown on the Polish page: see that sheet):
 
   > The lyre and the curved bow shall ever be dear to me, and <strong>I</strong> will declare to men the unfailing will of Zeus.
 
@@ -1174,6 +1174,8 @@ Belongs to the variant [`v-mother`](#var-v-mother), not to the main version.
 
   ✅ Found word for word on scan page 258.
 
+  Not shown on the English page; shown on the Polish page (see that sheet).
+
 ✅ **Checker: supported** (2026-12-24).
 
 #### <a id="st-troy-6"></a>`troy-6`
@@ -1362,7 +1364,7 @@ Every part of the page template is filled, or marked as not known from the sourc
 The image has a record and an approval of its own.
 
 - **Record:** `image:apollo-fragment-cleveland`, [`content/images/apollo-fragment-cleveland.yaml`](../../../content/images/apollo-fragment-cleveland.yaml)
-- **State:** English: approved by the checks on 2026-12-24 · Polish: written, not approved
+- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
 
 <img src="../../../content/images/apollo-fragment-cleveland.jpg" alt="Fragment of a painted clay vessel: a long-haired man in profile, black on orange, his fingers spread behind the strings of a lyre. Apollo with Lyre." width="360">
 
@@ -1388,7 +1390,7 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 ### <a id="g-asclepius"></a>Asclepius (`glossary:asclepius`)
 
 - **File:** [`content/glossary/asclepius.yaml`](../../../content/glossary/asclepius.yaml) · Person · Greek
-- **State:** English: approved by the checks on 2026-12-24 · Polish: not written yet
+- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
 - **Term:** Asclepius
 
 #### <a id="g-asclepius--g1"></a>`g1`
@@ -1425,7 +1427,7 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 
 #### <a id="g-asclepius--g3"></a>`g3`
 
-<strong>In the <em>Iliad</em>, his sons Podaleirius and Machaon, both skilled healers, lead thirty ships in the war against <ins>Troy</ins><sup>→ glossary:troy</sup>.</strong>
+<strong>In the <em>Iliad</em>, his sons Podaleirius and Machaon, both skilled healers, lead 30 ships in the war against <ins>Troy</ins><sup>→ glossary:troy</sup>.</strong>
 
 - Homer, *Iliad* 2\.729–733, trans. Murray<br>source `iliad` · rank 2 · group A · volume `iliad-1` · [scan page 131](https://archive.org/details/iliadmurray01homeuoft/page/n130/mode/1up) (printed 105)
 
@@ -1448,7 +1450,7 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 ### <a id="g-delos"></a>Delos (`glossary:delos`)
 
 - **File:** [`content/glossary/delos.yaml`](../../../content/glossary/delos.yaml) · Place · Greek
-- **State:** English: approved by the checks on 2026-12-24 · Polish: not written yet
+- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
 - **Term:** Delos
 
 #### <a id="g-delos--g1"></a>`g1`
@@ -1504,7 +1506,7 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 ### <a id="g-delphi"></a>Delphi (`glossary:delphi`)
 
 - **File:** [`content/glossary/delphi.yaml`](../../../content/glossary/delphi.yaml) · Place · Greek
-- **State:** English: approved by the checks on 2026-12-24 · Polish: not written yet
+- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
 - **Term:** Delphi
 - **Other spellings:** Pytho (`en`, English)
 
@@ -1614,8 +1616,8 @@ The fingerprint does not cover the checker's verdicts and the flags: they are no
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `greek/apollo` | `en` | `sha256:1cdd1224d4002524782d76a1a1681caacc717d8beea6b06a8b0e42e3cb8ce324` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
-| `glossary:asclepius` | `en` | `sha256:9aae1dff9ff8af1e1b2009e8b289a820119f63913578616e5948357a2f82e84f`<br>recorded with `with: greek/apollo` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
+| `greek/apollo` | `en` | `sha256:26c6042f06854a82cf2636ddaa08e38b12256e2516e5a4f2faffec2987c1e67f` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
+| `glossary:asclepius` | `en` | `sha256:810c8d1df0cc4eeb768909085706dac18508f3cc2bd64007876ee8cb39d837ff`<br>recorded with `with: greek/apollo` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 | `glossary:delos` | `en` | `sha256:f68debcfb1c231600e7a3576a40bbb486f59b7630d5b6bf2087564eb9e3a6efe`<br>recorded with `with: greek/apollo` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 | `glossary:delphi` | `en` | `sha256:1226f3003c63bb4e97cdf10177461a0ea4de9957cb5c7c6fdfa4adb3165222d0`<br>recorded with `with: greek/apollo` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 | `image:apollo-fragment-cleveland` | `en` | `sha256:df91268995175d37bea8085ca19f6268ac10ab6ba4e60c2927eae97bd431d691` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |

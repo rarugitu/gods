@@ -2,6 +2,7 @@ id: delphi
 kind: place
 term:
   en: Delphi
+  pl: Delfy
 otherNames:
   - text: Pytho
     lang: en
@@ -11,6 +12,7 @@ claims:
   - id: g1
     text:
       en: "Delphi, whose ancient name is Pytho according to Smith's *Dictionary*, is the place where [[greek/apollo|Apollo]] has his temple and his oracle."
+      pl: "Delfy, których dawna nazwa według *Słownika* Smitha brzmi Pyto, to miejsce, w którym [[greek/apollo|Apollo]] ma swoją świątynię i wyrocznię."
     cites:
       - source: homeric-hymns
         passage: "3.516–523"
@@ -38,6 +40,7 @@ claims:
   - id: g2
     text:
       en: "In the *Homeric Hymns*, the temple stands at Mount Parnassus, and Cretans whom the god has brought there keep it."
+      pl: "W *Hymnach homeryckich* świątynia stoi przy górze Parnas, a opiekują się nią Kreteńczycy, których bóg tam sprowadził."
     cites:
       - source: homeric-hymns
         passage: "3.474–485"
@@ -60,6 +63,7 @@ claims:
   - id: g3
     text:
       en: "In Apollodorus, [[glossary:heracles|Heracles]] asks the god there where he should live, and the Pythian priestess answers him."
+      pl: "U Apollodorosa [[glossary:heracles|Herakles]] pyta tam boga, gdzie ma zamieszkać, a odpowiada mu pytyjska kapłanka."
     cites:
       - source: apollodorus
         work: library
@@ -81,9 +85,18 @@ checked:
   en:
     date: 2026-12-24
     fingerprint: sha256:1226f3003c63bb4e97cdf10177461a0ea4de9957cb5c7c6fdfa4adb3165222d0
+  pl:
+    date: 2026-12-24
+    fingerprint: sha256:2a135310c1b5ed723f4dd2903cb43f359553d89f35418c2d5595a0082cc61476
+    of: sha256:58c52b18ec559f2cc842ad77aca961510fef611ce93463d348ba4c72bdf1ab69
 approvals:
   en:
     by: checks
     date: 2026-12-24
     fingerprint: sha256:1226f3003c63bb4e97cdf10177461a0ea4de9957cb5c7c6fdfa4adb3165222d0
+    with: greek/apollo
+  pl:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:2a135310c1b5ed723f4dd2903cb43f359553d89f35418c2d5595a0082cc61476
     with: greek/apollo
