@@ -1,0 +1,308 @@
+god: greek/hera
+source: hesiod
+harvested: 2026-12-24
+
+search:
+  - how: "node tools/sources/find.ts greek/hera --source hesiod --content text: 9 hits, all read in context; all in the Theogony"
+  - how: "Both poems were read whole in the English (Works and Days, hesiod-hymns scan pages 59–121; Theogony, 135–211, odd pages), once for the five gods Hera, Poseidon, Demeter, Hestia and Hades, so that lines which mean the god without the name were read too"
+  - how: "The other pieces printed under Hesiod's name (Catalogues of Women, Shield of Heracles and the rest, scan pages 122–133 and 210–339) have no address scheme (sources/passages/checks/hesiod.md) and were neither read nor harvested; the introduction and the index belong to edition-notes"
+  - how: "Line numbers: the English page takes the lines of the Greek page it faces; within a page the lines were set by the order of the sentences. No page image was looked at"
+coverage: full
+unread: ""
+
+passages:
+  - id: th1
+    work: theogony
+    passage: "11–12"
+    volume: hesiod-hymns
+    pages: [135]
+    topics: [names, appearance, worship]
+    says: >-
+      The Heliconian Muses praise in their song queenly Hera of Argos, who walks
+      on golden sandals.
+    quotes:
+      - text: "queenly Hera of Argos who walks on golden sandals"
+        page: 135
+    names: [Hera of Argos]
+    note: >-
+      The Muses are the singers ('they', 9–10). 'Of Argos' is all the line says
+      of the town; no temple or rite is named.
+
+  - id: th2
+    work: theogony
+    passage: "313–318"
+    volume: hesiod-hymns
+    pages: [159]
+    topics: [myth]
+    story: labours-of-heracles
+    says: >-
+      The goddess, white-armed Hera, nourishes the evil-minded Hydra of Lerna,
+      because she is angry beyond measure with mighty Heracles. Heracles, the
+      son of Zeus, destroys it together with Iolaus, through the plans of
+      Athene.
+    quotes:
+      - text: "Hydra of Lerna, whom the goddess, white-armed"
+        page: 159
+      - text: "Hera nourished, being angry beyond measure with"
+        page: 159
+      - text: "the mighty Heracles"
+        page: 159
+    names: [white-armed Hera, Hydra of Lerna, Heracles, Zeus, Iolaus, Athene]
+    note: >-
+      The Hydra is a child of Echidna. The poem does not say why Hera is angry,
+      and it does not call this a labour.
+
+  - id: th3
+    work: theogony
+    passage: "326–332"
+    volume: hesiod-hymns
+    pages: [159]
+    topics: [myth, consorts]
+    story: labours-of-heracles
+    says: >-
+      Hera, the good wife of Zeus, brings up the Nemean lion, a child of Echidna
+      and Orthus, and makes it haunt the hills of Nemea, a plague to men, until
+      the strength of Heracles overcomes it.
+    quotes:
+      - text: "and the Nemean lion, which Hera, the good wife of Zeus, brought up and made to haunt the hills of"
+        page: 159
+      - text: "yet the strength of stout Heracles overcame him"
+        page: 159
+    names: [Hera, Zeus, Nemean lion, Echidna, Orthus, Heracles]
+    note: >-
+      Apollodorus, Library 2.5.1, tells of the lion without naming Hera. Between
+      the quotes the page has '-Nemea, a plague to men'.
+
+  - id: th4
+    work: theogony
+    passage: "453–458"
+    volume: hesiod-hymns
+    pages: [169]
+    topics: [parents, siblings, names, appearance]
+    says: >-
+      Rhea bears splendid children to Cronos: Hestia, Demeter, gold-shod Hera,
+      strong Hades, pitiless in heart, who dwells under the earth, the
+      loud-crashing Earth-Shaker, and wise Zeus.
+    quotes:
+      - text: "But Rhea was subject in love to Cronos and bare"
+        page: 169
+      - text: "splendid children, Hestia"
+        page: 169
+      - text: "Demeter, and gold-shod"
+        page: 169
+      - text: "Hera and strong Hades, pitiless in heart, who dwells under the earth, and the loud-crashing Earth-Shaker"
+        page: 169
+      - text: "and wise Zeus, father of gods and men"
+        page: 169
+    names: [Rhea, Cronos, Hestia, Demeter, Hera, Hades, Earth-Shaker, Zeus]
+    note: >-
+      One sentence, quoted in parts because stray signs of the recognition stand
+      at the line starts.
+
+  - id: th5
+    work: theogony
+    passage: "459–467"
+    volume: hesiod-hymns
+    pages: [169]
+    topics: [myth, birth]
+    story: birth-of-zeus
+    says: >-
+      Great Cronos swallows each of these children as it comes from the womb, so
+      that no other of the sons of Heaven should hold the kingly office among
+      the gods: he had learned from Earth and Heaven that his own son was to
+      overcome him. Rhea is seized by unceasing grief.
+    quotes:
+      - text: "These great Cronos swallowed as each came forth from the womb to his"
+        page: 169
+      - text: "he learned from Earth and starry Heaven that he was destined to be overcome by his own son"
+        page: 169
+      - text: "watched and swallowed down his children: and unceasing grief seized Rhea"
+        page: 169
+    names: [Cronos, Earth, Heaven, Rhea]
+    note: >-
+      'These' are the children named in the sentence before (453–458, same
+      page): Hestia, Demeter, Hera, Hades, the Earth-Shaker and Zeus. Zeus alone
+      escapes: a stone is swallowed in his place (485–491).
+
+  - id: th6
+    work: theogony
+    passage: "493–497"
+    volume: hesiod-hymns
+    pages: [171]
+    topics: [myth]
+    story: birth-of-zeus
+    says: >-
+      As the years roll on, Cronos is beguiled by the deep suggestions of Earth
+      and brings up his offspring again, vanquished by the arts and might of his
+      own son. First he vomits up the stone, which he had swallowed last.
+    quotes:
+      - text: "was beguiled by the deep suggestions of Earth, and brought up again his offspring, vanquished by the arts and might of his own son, and he vomited up first the stone which he had swallowed last"
+        page: 171
+    names: [Cronos, Earth]
+    note: >-
+      'His offspring' are the children he swallowed (453–467, scan page 169);
+      the lines name none of them. 'His own son' is Zeus (named 498, same page).
+      Apollodorus, Library 1.2.1, tells it differently: Metis gives Cronus a
+      drug.
+
+  - id: th7
+    work: theogony
+    passage: "629–638"
+    volume: hesiod-hymns
+    pages: [181]
+    topics: [myth]
+    story: titanomachy
+    says: >-
+      The gods whom Rhea bore to Cronos fight from Olympus against the Titans,
+      who fight from high Othrys, for ten full years; neither side can end the
+      war.
+    quotes:
+      - text: "but the gods, givers of good, whom rich-haired Rhea bare in union with Cronos, from Olympus"
+        page: 181
+      - text: "were fighting continually with one another at that time for ten full years"
+        page: 181
+    names: [Rhea, Cronos, Titans, Olympus, Othrys]
+    note: >-
+      The lines name none of the children singly. Who the children of Rhea and
+      Cronos are stands in 453–458 (scan page 169).
+
+  - id: th8
+    work: theogony
+    passage: "664–670"
+    volume: hesiod-hymns
+    pages: [183]
+    topics: [myth]
+    story: titanomachy
+    says: >-
+      After the speech of Cottus all the gods, both male and female, stir up
+      battle that day: the Titan gods and all that were born of Cronos, with the
+      hundred-armed whom Zeus had brought up to the light.
+    quotes:
+      - text: "and they all, both male and female, stirred up hated battle that day, the Titan gods, and all that were born of Cronos"
+        page: 183
+    names: [Cronos, Titans, Zeus]
+    note: >-
+      The lines name none of the goddesses; the children of Cronos are listed in
+      453–458 (scan page 169).
+
+  - id: th9
+    work: theogony
+    passage: "820–822"
+    volume: hesiod-hymns
+    pages: [195]
+    topics: [variant]
+    says: >-
+      When Zeus has driven the Titans from heaven, huge Earth bears her youngest
+      child Typhoeus of the love of Tartarus.
+    quotes:
+      - text: "huge Earth bare her youngest child Typhoeus of the love of Tartarus, by the aid of golden Aphrodite"
+        page: 195
+    names: [Earth, Typhoeus, Tartarus, Aphrodite, Zeus]
+    note: >-
+      The lines do not name Hera. Kept because they disagree with the Homeric
+      Hymn to Apollo, where Hera bears Typhaon apart from Zeus
+      (evidence/greek/zeus/homeric-hymns.yaml, story birth-of-typhaon). Hesiod
+      names a Typhaon too (306, scan page 157), without parents.
+
+  - id: th10
+    work: theogony
+    passage: "921–923"
+    volume: hesiod-hymns
+    pages: [203]
+    topics: [consorts, children]
+    says: >-
+      Last of all Zeus makes Hera his blooming wife. Joined in love with the
+      king of gods and men, she brings forth Hebe, Ares and Hileithyia.
+    quotes:
+      - text: "Lastly, he made Hera his blooming wife: and she was joined in love with the king of gods and men, and brought forth Hebe and Ares and Hileithyia"
+        page: 203
+    names: [Hera, king of gods and men, Hebe, Ares, Hileithyia]
+    note: >-
+      'He' is Zeus: 'wise Zeus' in 914, 'Zeus who holds the aegis' in 918–920
+      (scan page 201). Before her the poem lists Metis, Themis, Eurynome,
+      Demeter, Mnemosyne and Leto (886–920).
+
+  - id: th11
+    work: theogony
+    passage: "924–929"
+    volume: hesiod-hymns
+    pages: [203]
+    topics: [children, myth]
+    story: birth-of-hephaestus
+    says: >-
+      Zeus himself gives birth to Tritogeneia from his own head. Hera, very
+      angry and in a quarrel with her mate, bears famous Hephaestus without
+      union with Zeus; he is skilled in crafts more than all the sons of Heaven.
+    quotes:
+      - text: "But Hera without union with Zeus—for she was very angry and quarrelled with her mate—bare famous Hephaestus, who is skilled in crafts more than all the sons of Heaven"
+        page: 203
+    names: [Hera, Zeus, Hephaestus, Tritogeneia]
+    note: >-
+      Apollodorus, Library 1.3.5, tells the same and adds that according to
+      Homer Hephaestus was a son of Hera by Zeus. The Theogony calls the Limping
+      God's father Zeus in 580 (scan page 177: 'as a favour to Zeus his
+      father').
+
+  - id: th12
+    work: theogony
+    passage: "579–580"
+    volume: hesiod-hymns
+    pages: [177]
+    topics: [children, variant]
+    says: >-
+      The Limping God works a crown of gold with his own hands as a favour to
+      Zeus his father.
+    quotes:
+      - text: "which the very famous Limping God made himself and worked with his own hands as a favour to Zeus his father"
+        page: 177
+    names: [Limping God, Zeus]
+    note: >-
+      The lines do not name Hera or Hephaestus; 'Hephaestus, the famous Lame
+      One' stands in 945 (scan page 205). Disagrees with 924–929 and 929a–929c
+      (scan page 203), where Hera bears Hephaestus without union with Zeus.
+
+  - id: th13
+    work: theogony
+    passage: "929a–929e"
+    volume: hesiod-hymns
+    pages: [203]
+    topics: [children, myth]
+    story: birth-of-hephaestus
+    says: >-
+      A second account: Hera is very angry and quarrels with her mate. Because
+      of this strife she bears, without union with Zeus, a glorious son,
+      Hephaestus, who excels all the sons of Heaven in crafts. Zeus lies with
+      the daughter of Ocean and Tethys apart from Hera.
+    quotes:
+      - text: "But Hera was very angry and quarrelled with her mate. And because of this strife she bare without union with Zeus who holds the aegis a glorious son, Hephaestus"
+        page: 203
+      - text: "But Zeus lay with the fair-cheeked daughter of Ocean and Tethys apart from Hera"
+        page: 203
+    names: [Hera, Zeus who holds the aegis, Hephaestus, Ocean, Tethys, Metis]
+    note: >-
+      The twenty lines 929a–929t repeat 924–929 in other words. The daughter of
+      Ocean is Metis, named in the next line. The letters were placed by the
+      order of the sentences on the page; the English page prints none.
+
+  - id: th14
+    work: theogony
+    passage: "950–955"
+    volume: hesiod-hymns
+    pages: [205, 207]
+    topics: [children]
+    says: >-
+      Mighty Heracles, when he has finished his grievous toils, makes Hebe, the
+      child of great Zeus and gold-shod Hera, his shy wife in snowy Olympus. He
+      lives amongst the undying gods, untroubled and unageing.
+    quotes:
+      - text: "made Hebe the child of great Zeus and gold-shod Hera his shy wife in snowy Olympus"
+        page: 205
+    names: [Heracles, Hebe, Zeus, gold-shod Hera]
+
+silent:
+  - topic: domains
+    how: "No line says what Hera rules or is goddess of."
+  - topic: symbols
+    how: "No line gives her an animal, a plant or an object; only her golden sandals are named (Theogony 11–12, 454, 952), recorded under appearance."
+  - topic: festivals
+    how: "No line names a feast of Hera."

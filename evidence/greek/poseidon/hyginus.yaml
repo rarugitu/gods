@@ -1,0 +1,488 @@
+god: greek/poseidon
+source: hyginus
+harvested: 2026-12-24
+
+# Latin with no listed translation: `says` is the harvester's own English
+# summary and uses the names Hyginus has (Neptune, Minerva, Jupiter). "Lay
+# with" renders "compressit", a word that implies pressing or force. `names`
+# gives the printed forms with the recognition errors undone; they were not
+# compared with the page images. Quotes are as stored.
+search:
+  - how: "node tools/sources/find.ts greek/poseidon --source hyginus --content text: 82 hits, all under forms shared with roman/neptune (Neptunus, Neptuni, Neptuno, Neptunum); all read in context, each fable in which the god acts from its heading to its end"
+  - how: "Names that only call a hero a son of Neptune were read but are gathered in one entry (f14b); hits in the critical apparatus are the editor's words and are not harvested"
+coverage: full
+unread: ""
+
+passages:
+  - id: g1
+    work: genealogies
+    passage: "p. 11"
+    volume: hyginus
+    pages: [73]
+    topics: [parents, siblings]
+    says: >-
+      From Saturn and Ops: Vesta, Ceres, Juno, Pluto, Neptune, Jupiter.
+    quotes:
+      - text: "Ex Saturno et Ope: Vesta Ceres luno Pluto Neptunus lupiter"
+        page: 73
+    names: [Neptunus, Saturno, Ope, Vesta, Ceres, Iuno, Pluto, Iupiter]
+    note: "Stored \"luno\" and \"lupiter\" are Iuno and Iupiter."
+
+  - id: g2
+    work: genealogies
+    passage: "p. 12"
+    volume: hyginus
+    pages: [74]
+    topics: [consorts, children]
+    says: >-
+      From Neptune and Amphitrite, Triton; from Neptune and Medusa, Chrysaor
+      and the horse Pegasus.
+    quotes:
+      - text: "ex Neptuno et Àmphitrite Triton"
+        page: 74
+      - text: "Ex Neptuno et Medusa Chrysaor et equus Pegasus"
+        page: 74
+    names: [Neptuno, Amphitrite, Triton, Medusa, Chrysaor, Pegasus]
+    note: "The second line stands again in fabulae 151 (scan page 88)."
+
+  - id: f139
+    work: fabulae
+    passage: "139 p. 17"
+    volume: hyginus
+    pages: [79]
+    topics: [birth, myth, variant]
+    story: birth-of-zeus
+    says: >-
+      Saturn had cast Orcus down under Tartarus and Neptune under the waves,
+      because he knew that a son of his would drive him from his rule.
+    quotes:
+      - text: "quoniam Saturnus Orcum sub tartara deiecerat et Neptunum sub undas"
+        page: 79
+    names: [Neptunum, Orcum, Saturnus]
+    note: "Variant: here Saturn does not swallow Neptune but casts him under the waves (the Smith article Poseidon says swallowed)."
+
+  - id: f140
+    work: fabulae
+    passage: "140 p. 17–18"
+    volume: hyginus
+    pages: [80]
+    topics: [myth]
+    story: birth-of-apollo-and-artemis
+    says: >-
+      At Jupiter's order the north wind carried Latona to Neptune, who
+      protected her from Python. He brought her to the island Ortygia and
+      covered it with waves; when Python had gone he raised it again, and it
+      was later called Delos.
+    quotes:
+      - text: "iussu ventus Aquilo sublatam ad Neptunum pertulit."
+        page: 80
+      - text: "Neptunus insulam Ortygiam in superiorem partem retulit, quae postea insula Delos est appellata"
+        page: 80
+    names: [Neptunum, Neptunus, Latona, Iovis, Python]
+    note: ""
+
+  - id: f164
+    work: fabulae
+    passage: "164 p. 18"
+    volume: hyginus
+    pages: [80]
+    topics: [myth, variant]
+    story: contest-for-attica
+    says: >-
+      Neptune and Minerva contended who should first found a town in Attica,
+      with Jupiter as judge. Minerva was judged the winner because she first
+      planted the olive. Neptune in anger began to flood the land with sea,
+      but Mercury at Jupiter's order forbade it.
+    quotes:
+      - text: "Inter Neptunum et Minervam cum esset certatio, qui prìmus"
+        page: 80
+      - text: "at Neptunus iratus in eam terram mare coepit irrigare velie"
+        page: 80
+    names: [Neptunum, Neptunus, Minerva, Iovem, Mercurius]
+    note: "Variant: Jupiter alone is judge, no gift of Neptune is named, and the flood is stopped. Stored \"velie\" is \"velle\"."
+
+  - id: f166
+    work: fabulae
+    passage: "166 p. 19–20"
+    volume: hyginus
+    pages: [82]
+    topics: [myth]
+    story: birth-of-erichthonius
+    says: >-
+      Neptune, hostile to Minerva, urged Vulcan to ask for her in marriage.
+    quotes:
+      - text: "tunc ergo Neptunus, quod Minervae erat infestus, instigavit Vulcanum"
+        page: 82
+    names: [Neptunus, Minervae, Vulcanum]
+    note: ""
+
+  - id: f169a
+    work: fabulae
+    passage: "169 p. 31–32"
+    volume: hyginus
+    pages: [93, 94]
+    topics: [consorts, children, symbols, myth]
+    story: amymone
+    says: >-
+      Amymone, daughter of Danaus, hit a satyr with a javelin while hunting,
+      and he wanted to violate her. She called on Neptune, who drove the satyr
+      off and lay with her himself; their son was Nauplius. Where it happened
+      Neptune is said to have struck the ground with his trident, and the
+      spring of Lerna flowed out.
+    quotes:
+      - text: "quo Neptunus cum venisset, Satyrum abegit et ipse cum ea concubuit; ex quo conceptu nascitur Nauplius."
+        page: 94
+      - text: "Neptunus dicitur fuscina percussisse terram"
+        page: 94
+    names: [Neptunus, Neptuni, Amymone, Danai, Nauplius]
+    note: "The Latin word for the trident is \"fuscina\"."
+
+  - id: f169b
+    work: fabulae
+    passage: "169 p. 32"
+    volume: hyginus
+    pages: [94]
+    topics: [consorts, symbols, myth, variant]
+    story: amymone
+    says: >-
+      In a second version Amymone was sent for water for a sacrifice. Neptune
+      threw his trident at the satyr and it stuck in a rock. He lay with her
+      and for that told her to draw it out, and three streams followed; the
+      spring was called after her, later Lerna.
+    quotes:
+      - text: "Neptunus fuscinam in Satyrum misisset, illa se in petram fixit"
+        page: 94
+      - text: "iussitque eius fuscinam de petra educere"
+        page: 94
+    names: [Neptunus, Amymone, Nauplius]
+    note: "Variant: against f169a the trident is thrown at the satyr. \"Tres silani\" (three spouts) is the word for the streams. The clause that names Nauplius is bracketed or marked by the editor."
+
+  - id: f3
+    work: fabulae
+    passage: "3 p. 39"
+    volume: hyginus
+    pages: [101]
+    topics: [children, myth]
+    story: phrixus-and-helle
+    says: >-
+      The golden ram that carried Phrixus and Helle was a son of Neptune and
+      Theophane.
+    quotes:
+      - text: "Neptuni et Theophanes filium. in quem natos suos ascendere iussìt"
+        page: 101
+    names: [Neptuni, Theophanes]
+    note: "The birth of the ram is told in f188."
+
+  - id: f10
+    work: fabulae
+    passage: "10 p. 43"
+    volume: hyginus
+    pages: [105]
+    topics: [other]
+    says: >-
+      When Hercules killed Neleus and ten of his sons, the eleventh,
+      Periclymenus, escaped death by the favour of his grandfather Neptune,
+      changed into the shape of an eagle.
+    quotes:
+      - text: "beneficio Neptuni avi in aquilae effigiem commutatus mortem efifugit"
+        page: 105
+    names: [Neptuni, Periclymenus]
+    note: "Stored \"efifugit\" is \"effugit\"."
+
+  - id: f12
+    work: fabulae
+    passage: "12 p. 43"
+    volume: hyginus
+    pages: [105]
+    topics: [worship, myth]
+    story: jason-carries-hera
+    says: >-
+      Pelias had been told that his death was near if a man with one shoe came
+      while he sacrificed to Neptune. He was making the yearly sacrifice to
+      Neptune when Jason came, who had left a shoe in the river.
+    quotes:
+      - text: "supervenisset, ut Neptuno sacrum faceret, tum mortem eius appropinquare."
+        page: 105
+      - text: "Is cum annua sacra faceret Neptuno"
+        page: 105
+    names: [Neptuno, Peliae, Iason]
+    note: "The label follows hera/hyginus f13, which continues this fable."
+
+  - id: f14a
+    work: fabulae
+    passage: "14 p. 45"
+    volume: hyginus
+    pages: [107]
+    topics: [consorts, myth]
+    story: caeneus
+    says: >-
+      Some say that Caeneus had been a woman, and that Neptune granted her
+      wish because of their union: she became a young man whom no blow could
+      kill. This, says the text, never happened and cannot happen.
+    quotes:
+      - text: "hunc nonnulli feminam fuisse dicunt, cui petenti Neptunum propter"
+        page: 107
+      - text: "connubium optatum dedisse"
+        page: 107
+    names: [Neptunum, Caeneus]
+    note: "The passage is bracketed by the editor as a later addition."
+
+  - id: f14b
+    work: fabulae
+    passage: "14 p. 46–48"
+    volume: hyginus
+    pages: [108, 109, 110]
+    topics: [children]
+    says: >-
+      Among the Argonauts, sons of Neptune: Nauplius by Amymone, Euphemus by
+      Europe, a second Ancaeus by Althaea, daughter of Thestius, and Erginus.
+    quotes:
+      - text: "evphemvs Neptuni et Europes"
+        page: 109
+      - text: "ANCAEVS alter Neptuni filius matre Àlthaea Thestii filia"
+        page: 109
+      - text: "ERGiNvs Neptuni filius a Mileto."
+        page: 109
+    names: [Neptuni, Nauplius, Amymone, Euphemus, Europes, Ancaeus, Erginus]
+    note: "Elsewhere in the source other men are called sons of Neptune: Eumolpus (f46), Pityocamptes and Procrustes (fabulae 38 p. 68), Lycus (scan page 127), Polyphemus (f125), Cycnus (scan page 210) and Belus (scan page 213)."
+
+  - id: f28
+    work: fabulae
+    passage: "28 p. 56–57"
+    volume: hyginus
+    pages: [118, 119]
+    topics: [children, variant, myth]
+    story: sons-of-aloeus
+    says: >-
+      Otos and Ephialtes are here sons of Aloeus and Iphimede; other writers
+      say they were sons of Neptune and Iphimede and could not be wounded.
+    quotes:
+      - text: "Alii autem auctores dicunt Neptuni et Iphimedes filios"
+        page: 119
+    names: [Neptuni, Iphimedes, Otos, Ephialtes, Aloei]
+    note: "Variant within the passage on their father. The first line calls Iphimede herself a daughter of Neptune, a reading the editor marks as doubtful."
+
+  - id: f64
+    work: fabulae
+    passage: "64 p. 62"
+    volume: hyginus
+    pages: [124]
+    topics: [myth]
+    story: perseus-and-andromeda
+    says: >-
+      Cassiope set the beauty of her daughter Andromeda above the Nereids. For
+      that Neptune demanded that Andromeda be thrown to a sea monster, from
+      which Perseus freed her.
+    quotes:
+      - text: "ob id Neptunus expostulavit , ut Andromeda Cephei filia ceto obiceretur."
+        page: 124
+    names: [Neptunus, Andromeda, Cassiope, Cephei, Perseus]
+    note: ""
+
+  - id: f37
+    work: fabulae
+    passage: "37 p. 68"
+    volume: hyginus
+    pages: [130]
+    topics: [consorts, children, myth]
+    story: birth-of-theseus
+    says: >-
+      Neptune and Aegeus lay with Aethra, daughter of Pittheus, in one night
+      in the temple of Minerva. Neptune granted the child to Aegeus.
+    quotes:
+      - text: "Aethra Pitthei filia una nocte concubuerunt. Neptunus quod ex"
+        page: 130
+    names: [Neptunus, Aegeus, Aethra]
+    note: "The child is Theseus, whom the next lines show as grown up. Theseus himself is called a descendant of Neptune in f187."
+
+  - id: f46
+    work: fabulae
+    passage: "46 p. 71–72"
+    volume: hyginus
+    pages: [133, 134]
+    topics: [children, worship, myth]
+    story: eumolpus-and-erechtheus
+    says: >-
+      Eumolpus, son of Neptune, attacked Athens because he said Attica had
+      been his father's. When the Athenians had killed him, Neptune demanded
+      that a daughter of Erechtheus be sacrificed to him, so Chthonia was
+      sacrificed. Erechtheus himself was struck by Jupiter's thunderbolt at
+      Neptune's request.
+    quotes:
+      - text: "Eumolpus Neptuni filius Athenas venit"
+        page: 133
+      - text: "Neptunus, ne filii sui morte Erechtheus laetaretur, expostulavit"
+        page: 134
+      - text: "ipse Erechtheus ab love"
+        page: 134
+    names: [Neptuni, Neptunus, Neptuno, Eumolpus, Erechtheus, Chthonia, Iove]
+    note: "Stored \"Ghthoiìia\" is Chthonia."
+
+  - id: f47
+    work: fabulae
+    passage: "47 p. 72"
+    volume: hyginus
+    pages: [134]
+    topics: [myth]
+    story: death-of-hippolytus
+    says: >-
+      Theseus believed Phaedra's false letter, drove his son Hippolytus from
+      the city and wished ruin on him from his father Neptune. A bull suddenly
+      appeared from the sea; the horses took fright at its bellowing and tore
+      Hippolytus apart.
+    quotes:
+      - text: "suum moenibus excedere iussit et optavit a Neptuno patre filio suo exitium."
+        page: 134
+      - text: "e mari taurus apparuit"
+        page: 134
+    names: [Neptuno, Theseus, Hippolytus]
+    note: ""
+
+  - id: f89
+    work: fabulae
+    passage: "89 p. 86"
+    volume: hyginus
+    pages: [148]
+    topics: [myth]
+    story: laomedon
+    says: >-
+      Neptune and Apollo are said to have walled Troy. King Laomedon had vowed
+      to sacrifice to them all the cattle born in his kingdom that year, but
+      out of greed did not keep the vow. So Neptune sent a sea monster to
+      plague Troy, and maidens had to be bound out for it, until the lot fell
+      on Hesione and Hercules and Telamon came.
+    quotes:
+      - text: "Neptunus et Apollo dicuntur Troiam muro cinxisse."
+        page: 148
+      - text: "ob eam rem Neptunus cetum mìsit qui"
+        page: 148
+    names: [Neptunus, Apollo, Laomedon, Hesiones, Hercules]
+    note: "\"Alii dicunt parum promisisse\": others say he promised too little."
+
+  - id: f125
+    work: fabulae
+    passage: "125 p. 106–109"
+    volume: hyginus
+    pages: [168, 171]
+    topics: [children, myth]
+    story: return-of-odysseus
+    says: >-
+      The Cyclops Polyphemus is a son of Neptune. When Ulysses left Calypso on
+      a raft, Neptune broke it up with his waves, because he had put out the
+      eye of his son the Cyclops.
+    quotes:
+      - text: "ad Cyclopem Polyphemum Neptuni filium."
+        page: 168
+      - text: "fluctibus disiecit , quod Cyclopem filium eius lumine privaverat."
+        page: 171
+    names: [Neptuni, Neptunus, Polyphemum, Cyclopem, Ulysse]
+    note: "Before the second quote the name is stored \"lìf eptunus\"."
+
+  - id: f135
+    work: fabulae
+    passage: "135 p. 115"
+    volume: hyginus
+    pages: [177]
+    topics: [myth, worship]
+    story: laocoon
+    says: >-
+      Laocoon was chosen by lot to sacrifice to Neptune on the shore. Apollo,
+      whom he had offended, used the occasion to send two serpents from
+      Tenedos, which killed his sons and him.
+    quotes:
+      - text: "ductus ut sacrum faceret'Neptuno ad littus"
+        page: 177
+    names: [Neptuno, Laocoon, Apollo]
+    note: "The serpents are Apollo's, not Neptune's. The Phrygians thought it happened because Laocoon had thrown a spear at the Trojan horse."
+
+  - id: f186
+    work: fabulae
+    passage: "186 p. 117–118"
+    volume: hyginus
+    pages: [179, 180]
+    topics: [consorts, children, myth]
+    story: melanippe
+    says: >-
+      Neptune lay with Melanippe, daughter of Desmontes or by others of
+      Aeolus, and she bore two sons. Desmontes blinded and imprisoned her.
+      Later Neptune helped the sons, Boeotus and Aeolus, in a fight, told them
+      that they were his, and gave Melanippe back her sight when they had
+      freed her.
+    quotes:
+      - text: "formosissimam Neptunus compressit, ex qua procreavit fìlios duos."
+        page: 179
+      - text: "Ibi Neptunus eis indicat, ex se esse natos"
+        page: 180
+      - text: "cui Neptunus lumen restituit."
+        page: 180
+    names: [Neptunus, Melanippen, Desmontis, Boeotus, Aeolus]
+    note: ""
+
+  - id: f187
+    work: fabulae
+    passage: "187 p. 118–119"
+    volume: hyginus
+    pages: [180, 181]
+    topics: [consorts, children, myth]
+    story: alope
+    says: >-
+      Neptune lay with Alope, daughter of Cercyon, and she bore Hippothous,
+      whom a mare suckled. Theseus gave Hippothous his grandfather's kingdom,
+      knowing that he was a son of Neptune, from whom he himself was
+      descended. Neptune changed Alope's body into a spring that bears her
+      name.
+    quotes:
+      - text: "cum sciret eum Neptuni filium esse, unde ipse genus ducebat."
+        page: 181
+      - text: "corpus Neptunus in fontem commutavit"
+        page: 181
+    names: [Neptunus, Neptuni, Alope, Cercyonis, Hippothous, Theseus]
+    note: ""
+
+  - id: f188
+    work: fabulae
+    passage: "188 p. 119–120"
+    volume: hyginus
+    pages: [181, 182]
+    topics: [consorts, children, myth]
+    story: theophane
+    says: >-
+      Neptune carried off Theophane from her suitors to an island. When they
+      followed, he changed her into a sheep, himself into a ram and the
+      islanders into cattle, and the suitors, who began to eat these, into
+      wolves. As a ram he lay with Theophane, and their son was the
+      golden-fleeced ram that carried Phrixus to Colchis.
+    quotes:
+      - text: "Theophanen in òvem commutavit formosissimam"
+        page: 181
+      - text: "ut erat arìes cum Theophane concubuit. ex quo natus est aries"
+        page: 181
+      - text: "chrysomallus, qui Colchos Phrìxum vexit."
+        page: 182
+    names: [Neptunus, Theophanen, Phrixum]
+    note: "The name of the island is marked corrupt by the editor (stored \"fCrumissam\")."
+
+  - id: f195
+    work: fabulae
+    passage: "195 p. 125"
+    volume: hyginus
+    pages: [187]
+    topics: [myth, children]
+    story: orion
+    says: >-
+      Jupiter, Neptune and Mercury were guests of king Hyrieus in Thrace and
+      granted him a wish. He asked for children, and Orion was born from the
+      hide of the bull he had sacrificed to them.
+    quotes:
+      - text: "lovis Neptunus Mercurius in Thraciam ad Hyrieum regem in hospitium venerunt."
+        page: 187
+    names: [Neptunus, Iovis, Mercurius, Hyrieum, Orion]
+    note: "The gods urinated on the hide and buried it."
+
+silent:
+  - topic: names
+    how: "Hyginus uses only the Roman name Neptunus; no by-name of the god stands in a hit."
+  - topic: festivals
+    how: "No hit names a festival of the god."
+  - topic: appearance
+    how: "No hit describes him; the trident is in f169a and f169b, and his shape as a ram in f188."

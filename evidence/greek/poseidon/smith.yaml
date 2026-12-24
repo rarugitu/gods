@@ -1,0 +1,1006 @@
+god: greek/poseidon
+source: smith
+harvested: 2026-12-24
+
+# The address of a passage is the headword of its article, so all passages of
+# one article share an address. The articles kept here are signed "L. S."
+# (Leonhard Schmitz). `note` gives the ancient authors the article names, read
+# from the stored text with its plain recognition errors put right; they were
+# not compared with the page image unless a note says so.
+search:
+  - how: "node tools/sources/find.ts greek/poseidon --source smith --content text: 379 hits, all sure"
+  - how: "The article POSEIDON was read whole (smith-3, scan pages 517–519). The epithets printed in Greek on scan page 518 (left column) were read on the page image"
+  - how: "The stored text of all three volumes was searched for the words surname, epithet or by-name near the name Poseidon; the short articles found so were read whole: Aegaeus, Asphalius, Epactaeus, Equester, Eurymedon, Gaeeochus, Genesius, Isthmius, Petraeus, Samius, Taureus"
+  - how: "The other hits were searched for words of worship, art, symbols, marriage and disputes and seen with about 130 letters on either side; of the articles found so Aegaeon, Amphitrite, Amymone, Arion (No. 2), Cyclopes, Hippocampe, Hippolytus, Inachus, Laocoon, Minos, Onchestus, Pelops, Taraxippus and Telchines were read as far as they speak of Poseidon"
+coverage: partial
+unread: >-
+  The hits outside the articles named under `search` were not read in full
+  context: those near a word of worship, art, symbols, marriage or disputes
+  were seen in a line or two, the others only counted. Most of them stand in
+  the articles of the many heroes called a son of Poseidon, which were not
+  collected (the article POSEIDON itself says only that he had a vast number
+  of children). Not read: the article Neptunus.
+
+passages:
+  # --------------------------------------------------------------- POSEIDON
+  - id: poseidon-1
+    passage: "Poseidon"
+    volume: smith-3
+    pages: [517]
+    topics: [names, domains]
+    says: >-
+      Poseidon is the god of the Mediterranean sea. His name seems to be
+      connected with three Greek words, according to which he is the god of
+      the fluid element.
+    quotes:
+      - text: "the god of the Mediterranean sea."
+        page: 517
+      - text: "he is the god of the fluid element."
+        page: 517
+    names: [Poseidon]
+    note: "The etymology is an opinion (\"seems to be connected\"). The article does not translate the three words; they are noise in the stored text (\"TTOTOS, TTovros and iroTafios\", probably πότος, πόντος, ποταμός; not compared with the image). Ref: Müller, Proleg. p. 290."
+
+  - id: poseidon-2
+    passage: "Poseidon"
+    volume: smith-3
+    pages: [517]
+    topics: [parents, siblings, names, myth]
+    story: division-of-the-world
+    says: >-
+      He was a son of Cronos and Rhea and a brother of Zeus, Hades, Hera,
+      Hestia and Demeter. It was determined by lot that he should rule over
+      the sea.
+    quotes:
+      - text: "He was a son of Cronos and Rhea"
+        page: 517
+      - text: "Hestia and Demeter, and it was determined by lot that he should rule over the sea."
+        page: 517
+    names: [Cronos, Rhea, Zeus, Hades, Hera, Hestia, Demeter]
+    note: "\"He\" is Poseidon. The article adds that he is hence called Kronios and by Latin poets Saturnius. Refs: Pind. Ol. vi. 48; Virg. Aen. v. 799; Il. xiv. 156, xv. 187, &c.; Hes. Theog. 456."
+
+  - id: poseidon-3
+    passage: "Poseidon"
+    volume: smith-3
+    pages: [517]
+    topics: [birth, myth]
+    story: birth-of-zeus
+    says: >-
+      Like his brothers and sisters he was swallowed after his birth by his
+      father Cronos, but thrown up again.
+    quotes:
+      - text: "Like his brothers and sisters, he was, after his birth, swallowed by his father Cronos, but thrown up again."
+        page: 517
+    names: [Cronos]
+    note: "\"He\" is Poseidon. Refs: Apollod. i. 1. § 5, 2. § 1."
+
+  - id: poseidon-4
+    passage: "Poseidon"
+    volume: smith-3
+    pages: [517]
+    topics: [birth, myth, variant]
+    story: birth-of-poseidon
+    says: >-
+      According to others Rhea hid him after his birth among a flock of lambs,
+      pretended to have borne a young horse, and gave that to Cronos to
+      devour. A well near Mantineia was believed to be called the "Lamb's
+      Well", or Arne, from this.
+    quotes:
+      - text: "he was concealed by Rhea, after his birth, among a flock of lambs, and his mother pretended to have given birth to a young horse, which she gave to Cronos to devour."
+        page: 517
+      - text: "A well in the neighbourhood of Mantineia"
+        page: 517
+    names: [Rhea, Cronos, Arne]
+    note: "Variant: against poseidon-3, where Cronos swallows him. Ref: Paus. viii. 8. § 2."
+
+  - id: poseidon-5
+    passage: "Poseidon"
+    volume: smith-3
+    pages: [517]
+    topics: [birth, variant]
+    says: >-
+      Other accounts of his childhood: his nurse was called Arne, and she told
+      Cronos that she did not know where the child was; or he was brought up
+      by the Telchines at the request of Rhea.
+    quotes:
+      - text: "the nurse of Poseidon bore the name of Arne"
+        page: 517
+      - text: "he was brought up by the Telchines at the request of Rhea."
+        page: 517
+    names: [Poseidon, Arne, Cronos, Telchines, Rhea]
+    note: "Variants of the tale of his being hidden (poseidon-4) and against poseidon-3. Refs: Tzetzes ad Lycoph. 644; Diod. v. 55."
+
+  - id: poseidon-6
+    passage: "Poseidon"
+    volume: smith-3
+    pages: [517]
+    topics: [domains, siblings]
+    says: >-
+      In the earliest poems Poseidon is equal to Zeus in dignity but weaker.
+      He is angry when Zeus tries to frighten him and even threatens his
+      mightier brother, but he is also found yielding to Zeus.
+    quotes:
+      - text: "In the earliest poems, Poseidon is described as indeed equal to Zeus in dignity, but weaker."
+        page: 517
+      - text: "we also find him yielding and submissive to Zeus"
+        page: 517
+    names: [Poseidon, Zeus]
+    note: "Refs: Il. viii. 210, xv. 165, 186, 209; comp. xiii. 355, Od. xiii. 148; Il. xv. 176, &c., 212, &c.; viii. 440."
+
+  - id: poseidon-7
+    passage: "Poseidon"
+    volume: smith-3
+    pages: [517]
+    topics: [myth]
+    story: plot-to-bind-zeus
+    says: >-
+      Once he conspired with Hera and Athena to put Zeus into chains.
+    quotes:
+      - text: "once he conspired with Hera and Athena to put him into chains"
+        page: 517
+    names: [Hera, Athena, Zeus]
+    note: "\"He\" is Poseidon, \"him\" Zeus. Ref: comp. Il. i. 400."
+
+  - id: poseidon-8
+    passage: "Poseidon"
+    volume: smith-3
+    pages: [517]
+    topics: [symbols, appearance]
+    says: >-
+      His palace was in the depth of the sea near Aegae in Euboea. There he
+      kept horses with brazen hoofs and golden manes, and rode over the waves
+      in a chariot. The sea becomes smooth as he comes, and the monsters of
+      the deep recognise him and play around the chariot.
+    quotes:
+      - text: "The palace of Poseidon was in the depth of the sea near Aegae in Euboea"
+        page: 517
+      - text: "he kept his horses with brazen hoofs and golden manes."
+        page: 517
+      - text: "the monsters of the deep recognise him and play around his chariot."
+        page: 517
+    names: [Poseidon, Aegae]
+    note: "Refs: Il. xiii. 21, 27; Od. v. 381; comp. Virg. Aen. v. 817, &c., i. 147; Apollon. Rhod. iii. 1240, &c. The article adds that Amphitrite sometimes helped him to put the horses to the chariot."
+
+  - id: poseidon-9
+    passage: "Poseidon"
+    volume: smith-3
+    pages: [517]
+    topics: [other]
+    says: >-
+      Though he generally lived in the sea, he also appears in Olympus in the
+      assembly of the gods.
+    quotes:
+      - text: "although he generally dwelt in the sea, still he also appears in Olympus in the assembly of the gods."
+        page: 517
+    names: [Olympus]
+    note: "Refs: Il. viii. 440, xiii. 44, 352, xv. 161, 190, xx. 13."
+
+  - id: poseidon-10
+    passage: "Poseidon"
+    volume: smith-3
+    pages: [517, 518]
+    topics: [myth]
+    story: laomedon
+    says: >-
+      Poseidon with Apollo is said to have built the walls of Troy for
+      Laomedon. Laomedon refused the promised reward and dismissed them with
+      threats. Poseidon sent a sea monster, which was about to devour
+      Laomedon's daughter when Heracles killed it.
+    quotes:
+      - text: "Poseidon in conjunction with Apollo is said to have built the walls of Troy for Laomedon"
+        page: 517
+      - text: "refused to give thera the reward which had been stipulated"
+        page: 518
+      - text: "Poseidon sent a marine monster, which was on the point of devouring Laomedon's daughter, when it was killed by Heracles."
+        page: 518
+    names: [Poseidon, Apollo, Laomedon, Heracles]
+    note: "Refs: Il. vii. 452, xxi. 443; Eurip. Androm. 1014; Apollod. ii. 5. § 9."
+
+  - id: poseidon-11
+    passage: "Poseidon"
+    volume: smith-3
+    pages: [517, 518]
+    topics: [myth]
+    story: wall-of-the-achaeans
+    says: >-
+      He was jealous of the wall which the Greeks built around their ships,
+      though otherwise well disposed to them, and lamented how his own walls
+      fell by their hands.
+    quotes:
+      - text: "yet he was jealous of the wall which the Greeks built around their own ships"
+        page: 517
+      - text: "erected by himself fell by the hands of the Greeks."
+        page: 518
+    names: []
+    note: "\"He\" is Poseidon. Refs: Il. xii. 17, 28, &c."
+
+  - id: poseidon-12
+    passage: "Poseidon"
+    volume: smith-3
+    pages: [518]
+    topics: [myth]
+    story: trojan-war
+    says: >-
+      For Laomedon's fraud Poseidon, like Hera, hated the Trojans, even
+      Aeneas, and sided with the Greeks. He watched from the heights of
+      Thrace or took the shape of a mortal hero and encouraged the Greeks.
+      When Zeus let the gods take sides he joined the Greeks and made the
+      earth tremble; Apollo did not like to fight against his uncle.
+    quotes:
+      - text: "Poseidon like Hera bore an implacable hatred against the Trojans, from which not even Aeneas was excepted"
+        page: 518
+      - text: "Poseidon joining the Greeks, took part in the war, and caused the earth to tremble"
+        page: 518
+      - text: "did not like to fight against his uncle."
+        page: 518
+    names: [Poseidon, Hera, Aeneas, Zeus, Apollo]
+    note: "Refs: Il. xx. 293, &c., xxi. 459, xxiv. 26, xx. 312, &c.; xiii. 12, &c., 44, &c., 209, 351, 357, 677, xiv. 136, 510; xx. 23, 34, 57, 67, xxi. 436, &c."
+
+  - id: poseidon-13
+    passage: "Poseidon"
+    volume: smith-3
+    pages: [518]
+    topics: [myth, children]
+    story: return-of-odysseus
+    says: >-
+      In the Odyssey Poseidon is hostile to Odysseus and keeps him from
+      returning home, because he had blinded Polyphemus, a son of Poseidon by
+      the nymph Thoosa.
+    quotes:
+      - text: "In the Odyssey, Poseidon appears hostile to Odysseus, whom he prevents from returning home in consequence of his having blinded Polyphemus, a son of Poseidon by the nymph Thoosa."
+        page: 518
+    names: [Poseidon, Odysseus, Polyphemus, Thoosa]
+    note: "Refs: Od. i. 20, 68, v. 286, &c., 366, &c., 423, xi. 101, &c., xiii. 125."
+
+  - id: poseidon-14
+    passage: "Poseidon"
+    volume: smith-3
+    pages: [518]
+    topics: [domains]
+    says: >-
+      As ruler of the sea he gathers clouds and calls forth storms, but he can
+      also grant a successful voyage and save those in danger. All other
+      marine divinities are subject to him.
+    quotes:
+      - text: "he is described as gathering clouds and calling forth storms"
+        page: 518
+      - text: "grant a successful voyage and save those who are in danger, and all other marine divinities are subject to him."
+        page: 518
+    names: []
+    note: "\"He\" is Poseidon, named in the sentence before."
+
+  - id: poseidon-15
+    passage: "Poseidon"
+    volume: smith-3
+    pages: [518]
+    topics: [names, domains]
+    says: >-
+      As the sea surrounds and holds the earth, he is described as the god who
+      holds the earth and who has it in his power to shake the earth.
+    quotes:
+      - text: "As the sea surrounds and holds the earth, he himself is described as the god who holds the earth"
+        page: 518
+      - text: "who has it in his power to shake the earth"
+        page: 518
+    names: []
+    note: "The epithets are printed in Greek; on the page image they read γαιήοχος, and ἐνοσίχθων, κινητὴρ γᾶς (gaieochos; enosichthon, kineter gas)."
+
+  - id: poseidon-16
+    passage: "Poseidon"
+    volume: smith-3
+    pages: [518]
+    topics: [domains, symbols, names, appearance]
+    says: >-
+      He was regarded as the creator of the horse, was believed to have taught
+      men to manage horses by the bridle, and was the originator and protector
+      of horse races. He was therefore shown on horseback or in a chariot
+      drawn by two or four horses, and was the friend of charioteers.
+    quotes:
+      - text: "He was further regarded as the creator of the horse, and was accordingly believed to have taught men the art of managing horses by the bridle, and to have been the originator and protector of horse races."
+        page: 518
+      - text: "represented on horseback, or riding in a chariot drawn by two or four horses"
+        page: 518
+      - text: "he was regarded as the friend of charioteers"
+        page: 518
+    names: []
+    note: "The epithets read on the page image: ἵππιος, ἵππειος, ἵππιος ἄναξ (hippios, hippeios, hippios anax). Refs: Il. xxiii. 307, 584; Pind. Pyth. vi. 50; Soph. Oed. Col. 712, &c.; Paus. i. 30. § 4, viii. 25. § 5, vi. 20. § 8, viii. 37. § 7; Eurip. Phoen. 1707; comp. Liv. i. 9; Pind. Ol. i. 63, &c."
+
+  - id: poseidon-17
+    passage: "Poseidon"
+    volume: smith-3
+    pages: [518]
+    topics: [myth]
+    story: contest-for-attica
+    says: >-
+      The common tradition about the horse: Poseidon and Athena disputed which
+      of them should name the capital of Attica. The gods decided for the one
+      who should give man the most useful gift. Poseidon created the horse,
+      Athena the olive tree, and the honour was hers.
+    quotes:
+      - text: "it should receive its name from him who should bestow upon man the most useful gift."
+        page: 518
+      - text: "Poseidon then created the horse, and Athena called forth the olive tree, for which the honour was conferred upon her."
+        page: 518
+    names: [Poseidon, Athena]
+    note: "Ref: Serv. ad Virg. Georg. i. 12. In poseidon-20 his gift is a well of sea-water."
+
+  - id: poseidon-18
+    passage: "Poseidon"
+    volume: smith-3
+    pages: [518]
+    topics: [variant, other]
+    says: >-
+      According to others Poseidon created the horse in Thessaly, not in
+      Attica. There he also gave the famous horses to Peleus.
+    quotes:
+      - text: "Poseidon did not create the horse in Attica, but in Thessaly, where he also gave the famous horses to Peleus."
+        page: 518
+    names: [Poseidon, Peleus]
+    note: "Variant: against poseidon-17 on the place. Refs: Lucan, Phars. vi. 396, &c.; Il. xxiii. 277; Apollod. iii. 13. § 5."
+
+  - id: poseidon-19
+    passage: "Poseidon"
+    volume: smith-3
+    pages: [518]
+    topics: [symbols]
+    says: >-
+      The symbol of his power was the trident, a spear with three points. With
+      it he shattered rocks, called forth or subdued storms and shook the
+      earth.
+    quotes:
+      - text: "The symbol of Poseidon's power was the trident"
+        page: 518
+      - text: "a spear with three points, with which he used to shatter rocks, to call forth or subdue storms, to shake the earth, and the like."
+        page: 518
+    names: [Poseidon]
+    note: ""
+
+  - id: poseidon-20
+    passage: "Poseidon"
+    volume: smith-3
+    pages: [518]
+    topics: [myth, variant]
+    story: contest-for-attica
+    says: >-
+      To take possession of Attica he thrust his trident into the ground on
+      the acropolis, and a well of sea-water came forth. Athena created the
+      olive tree, and the gods assigned Attica to her. Poseidon in anger
+      flooded the country.
+    quotes:
+      - text: "he thrust his trident into the ground on the acropolis, where a well of sea-water was thereby called forth"
+        page: 518
+      - text: "until the gods assigned Attica to Athena. Poseidon, indignant at this, caused the country to be inundated."
+        page: 518
+    names: [Poseidon, Athena]
+    note: "Variant: his gift is the sea-water well here, the horse in poseidon-17. Refs: Herod. viii. 55; Apollod. iii. 14. § 1; Paus. i. 24. § 3, &c.; Hygin. Fab. 164."
+
+  - id: poseidon-21
+    passage: "Poseidon"
+    volume: smith-3
+    pages: [518]
+    topics: [worship, other]
+    says: >-
+      Herodotus states that the name and worship of Poseidon came to the
+      Greeks from Libya. The writer thinks he was of Pelasgian origin and
+      first a personification of the fertilising power of water.
+    quotes:
+      - text: "that the name and worship of Poseidon was imported to the Greeks from Libya"
+        page: 518
+      - text: "originally a personification of the fertilising power of water"
+        page: 518
+    names: [Poseidon]
+    note: "The second half is the writer's opinion (\"probably\"). Refs: Herod. ii. 50, iv. 188."
+
+  - id: poseidon-22
+    passage: "Poseidon"
+    volume: smith-3
+    pages: [518]
+    topics: [myth, other]
+    story: contests-of-poseidon
+    says: >-
+      In many legends he disputes a country with another god. He disputed
+      Troezene with Athena and at the command of Zeus shared it with her;
+      Corinth with Helios, and received the isthmus while Helios received the
+      acropolis; Aegina with Zeus; Naxos with Dionysus. Delphi once belonged
+      to him in common with Ge, but Apollo gave him Calauria for it.
+    quotes:
+      - text: "at the command of Zeus he shared the place with her."
+        page: 518
+      - text: "isthmus was adjudged to him, while Helios received the acropolis"
+        page: 518
+      - text: "he disputed the possession of Aegina, and with Dionysus that of Naxos."
+        page: 518
+      - text: "At one time Delphi belonged to him in common with Ge, but Apollo gave him Calauria as a compensation for it."
+        page: 518
+    names: [Athena, Zeus, Helios, Dionysus, Ge, Apollo]
+    note: "\"He\" is Poseidon. Refs: Paus. ii. 30. § 6, ii. 1. § 6; Plut. Sympos. ix. 6; Paus. ii. 33. § 2, x. 5. § 3; Apollon. Rhod. iii. 1243, with the Schol."
+
+  - id: poseidon-23
+    passage: "Poseidon"
+    volume: smith-3
+    pages: [518]
+    topics: [myth, variant]
+    story: inachus-and-the-land-of-argos
+    says: >-
+      With Hera he disputed the possession of Argolis. Inachus, Cephissus and
+      Asterion judged, and in consequence Poseidon dried up the rivers of
+      these river-gods.
+    quotes:
+      - text: "With Hera he disputed the possession of Argolis"
+        page: 518
+      - text: "Poseidon caused the rivers of these river-gods to be dried up."
+        page: 518
+    names: [Poseidon, Hera, Inachus, Cephissus, Asterion]
+    note: "The article prints that Argolis \"was adjudged to the former\", which by the order of the names would be Hera (\"With Hera he disputed\"). The articles Hera and Inachus say plainly that Hera received it. Refs: Paus. ii. 15. § 5, 22. § 5; Apollod. ii. 1. § 4. Marked `variant` only because the wording can be read the other way."
+
+  - id: poseidon-24
+    passage: "Poseidon"
+    volume: smith-3
+    pages: [518]
+    topics: [myth]
+    story: titanomachy
+    says: >-
+      With Zeus he fought against Cronos and the Titans.
+    quotes:
+      - text: "In conjunction with Zeus he fought against Cronos and the Titans"
+        page: 518
+    names: [Zeus, Cronos, Titans]
+    note: "\"He\" is Poseidon. Ref: Apollod. i. 2. § 1."
+
+  - id: poseidon-25
+    passage: "Poseidon"
+    volume: smith-3
+    pages: [518]
+    topics: [myth]
+    story: gigantomachy
+    says: >-
+      In the contest with the Giants he pursued Polybotes across the sea to
+      Cos and killed him by throwing the island upon him.
+    quotes:
+      - text: "in the contest with the Giants he pursued Polybotes across the sea as far as Cos, and there killed him by throwing the island upon him."
+        page: 518
+    names: [Giants, Polybotes]
+    note: "Refs: Apollod. i. 6. § 2; Paus. i. 2. § 4. The article prints that the island itself was thrown."
+
+  - id: poseidon-26
+    passage: "Poseidon"
+    volume: smith-3
+    pages: [518]
+    topics: [myth]
+    story: zeus-and-thetis
+    says: >-
+      He sued with Zeus for the hand of Thetis, but withdrew when Themis
+      prophesied that the son of Thetis would be greater than his father.
+    quotes:
+      - text: "sued together with Zeus for the hand of Thetis, but he withdrew when Themis prophesied that the son of Thetis would be greater than his father."
+        page: 518
+    names: [Zeus, Thetis, Themis]
+    note: "Refs: Apollod. iii. 13. § 5; Tzetz. ad Lyc. 178."
+
+  - id: poseidon-27
+    passage: "Poseidon"
+    volume: smith-3
+    pages: [518]
+    topics: [myth, children]
+    story: trial-of-ares
+    says: >-
+      At Poseidon's request Hephaestus set Ares free from the net. Later
+      Poseidon accused Ares before the Areiopagus of killing his son
+      Halirrhothius.
+    quotes:
+      - text: "the latter set him free at the request of Poseidon"
+        page: 518
+      - text: "Poseidon afterwards brought a charge against Ares before the Areiopagus, for having killed his son"
+        page: 518
+    names: [Poseidon, Ares, Hephaestus, Halirrhothius]
+    note: "The son's name is divided at the line end in the stored text (\"Halir- / rhothius\"). Refs: Od. viii. 344, &c.; Apollod. iii. 14. § 2."
+
+  - id: poseidon-28
+    passage: "Poseidon"
+    volume: smith-3
+    pages: [518]
+    topics: [myth]
+    story: minos-and-the-bull
+    says: >-
+      At the request of Minos, king of Crete, Poseidon made a bull rise from
+      the sea, which Minos promised to sacrifice. Minos hid it among a herd of
+      oxen, and the god punished him by making Pasiphae fall in love with the
+      bull.
+    quotes:
+      - text: "Poseidon caused a bull to rise from the sea, which the king promised to sacrifice"
+        page: 518
+      - text: "Pasiphae to fall in love with the bull."
+        page: 518
+    names: [Poseidon, Minos, Pasiphae]
+    note: "The article calls Pasiphae the \"daughter\" of Minos; the articles Heracles and Minos tell the story too, and the second (smith-2, scan page 1105) has Poseidon make the bull furious. Ref: Apollod. iii. 1. § 3, &c."
+
+  - id: poseidon-29
+    passage: "Poseidon"
+    volume: smith-3
+    pages: [518, 519]
+    topics: [consorts, children]
+    says: >-
+      Poseidon was married to Amphitrite, by whom he had three children,
+      Triton, Rhode and Benthesicyme. He had besides a vast number of children
+      by other divinities and mortal women.
+    quotes:
+      - text: "Poseidon was married to Amphitrite, by whom he had three children, Triton, Rhode, and"
+        page: 518
+      - text: "but he had besides a vast number of children by other divinities and mortal women."
+        page: 519
+    names: [Poseidon, Amphitrite, Triton, Rhode, Benthesicyme]
+    note: "Refs: Hes. Theog. 930; Apollod. i. 4. § 6, iii. 15. § 4."
+
+  - id: poseidon-30
+    passage: "Poseidon"
+    volume: smith-3
+    pages: [519]
+    topics: [names, worship]
+    says: >-
+      He has a variety of surnames, from his legends or from his nature as god
+      of the sea. His worship extended over all Greece and southern Italy, but
+      he was especially revered in Peloponnesus and in the Ionic coast towns.
+    quotes:
+      - text: "He is mentioned by a variety of surnames"
+        page: 519
+      - text: "His worship extended over all Greece and southern Italy, but he was more especially revered in Peloponnesus"
+        page: 519
+      - text: "and in the Ionic coast towns."
+        page: 519
+    names: []
+    note: "\"He\" is Poseidon."
+
+  - id: poseidon-31
+    passage: "Poseidon"
+    volume: smith-3
+    pages: [519]
+    topics: [worship, symbols]
+    says: >-
+      Black and white bulls were generally sacrificed to him, but also wild
+      boars and rams. In Argolis bridled horses were thrown into the well
+      Deine as a sacrifice to him.
+    quotes:
+      - text: "The sacrifices offered to him generally consisted of black and white bulls"
+        page: 519
+      - text: "but wild boars and rams were also sacrificed to him."
+        page: 519
+      - text: "bridled horses were thrown into the well Deine as a sacrifice to him"
+        page: 519
+    names: []
+    note: "Refs: Od. iii. 6, Il. xx. 404, Pind. Ol. xiii. 98, Virg. Aen. v. 237; Od. xi. 130, &c., xxiii. 277, Virg. Aen. iii. 119; Paus. viii. 7. § 2."
+
+  - id: poseidon-32
+    passage: "Poseidon"
+    volume: smith-3
+    pages: [519]
+    topics: [festivals, worship]
+    says: >-
+      Horse and chariot races were held in his honour on the Corinthian
+      isthmus. The Panionia, the festival of all the Ionians near Mycale, was
+      celebrated in honour of Poseidon.
+    quotes:
+      - text: "horse and chariot races were held in his honour on the Corinthian isthmus."
+        page: 519
+      - text: "was celebrated in honour of Poseidon."
+        page: 519
+    names: [Poseidon]
+    note: "Panionia and Ionians are stored as \"Panionia, or the festival of all the lonians near Mycale\". Refs: Pind. Nem. v. 66, &c.; Herod. i. 148."
+
+  - id: poseidon-33
+    passage: "Poseidon"
+    volume: smith-3
+    pages: [519]
+    topics: [symbols, appearance]
+    says: >-
+      In art Poseidon is easily known by his attributes, the dolphin, the
+      horse or the trident. He was often shown with Amphitrite, Tritons,
+      Nereids and dolphins. He lacks the majestic calm of Zeus: like the sea
+      he appears now in violent agitation, now in repose.
+    quotes:
+      - text: "Poseidon may be easily recognised by his attributes, the dolphin, the horse, or the trident"
+        page: 519
+      - text: "His figure does not present the majestic calm which characterises his brother Zeus"
+        page: 519
+      - text: "sometimes in violent agitation, and sometimes in a state of repose."
+        page: 519
+    names: [Poseidon, Amphitrite, Tritons, Nereids, Zeus]
+    note: "Refs: Paus. x. 36. § 4, ii. 1. § 7; Hirt, Mythol. Bilderb. i. p. 26."
+
+  - id: poseidon-34
+    passage: "Poseidon"
+    volume: smith-3
+    pages: [519]
+    topics: [names]
+    says: >-
+      The Romans identified Poseidon with their own Neptunus, and the Latin
+      poets constantly transfer his attributes to Neptunus.
+    quotes:
+      - text: "the Romans identified Poseidon with their own Neptunus"
+        page: 519
+    names: [Poseidon, Neptunus]
+    note: ""
+
+  # --------------------------------------------------------------- by-names
+  - id: aegaeus-1
+    passage: "Aegaeus"
+    volume: smith-1
+    pages: [42]
+    topics: [names, worship]
+    says: >-
+      Aegaeus is a surname of Poseidon, from the town of Aegae in Euboea,
+      near which he had a magnificent temple upon a hill.
+    quotes:
+      - text: "derived from the town of Aegae in Euboea, near which he had a magnificent temple upon a hill."
+        page: 42
+    names: [Poseidon, Aegae]
+    note: "Refs: Strab. ix. p. 405; Virg. Aen. iii. 74. The article says Servius wrongly derives the name from the Aegean sea."
+
+  - id: asphalius-1
+    passage: "Asphalius"
+    volume: smith-1
+    pages: [405, 406]
+    topics: [names, worship, domains]
+    says: >-
+      Asphalius or Asphaleius is a surname under which Poseidon was worshipped
+      in several towns of Greece. It describes him as the god who grants
+      safety to ports and to navigation in general.
+    quotes:
+      - text: "a surname of Poseidon, under which he was worshipped in several towns of Greece."
+        page: 405
+      - text: "safety to ports and to navigation in general."
+        page: 406
+    names: [Poseidon]
+    note: "Refs: Strab. i. p. 57; Paus. vii. 21. § 3; Plut. Thes. 36."
+
+  - id: epactaeus-1
+    passage: "Epactaeus"
+    volume: smith-2
+    pages: [35]
+    topics: [names, worship]
+    says: >-
+      Epactaeus or Epactius, the god worshipped on the coast, was a surname of
+      Poseidon in Samos.
+    quotes:
+      - text: "the god worshipped on the coast, was used as a surname of Poseidon in Samos"
+        page: 35
+    names: [Poseidon]
+    note: "Ref: Hesych. s. v. The surname was Apollo's too."
+
+  - id: equester-1
+    passage: "Equester"
+    volume: smith-2
+    pages: [56]
+    topics: [names, domains, festivals]
+    says: >-
+      Equester, in Greek Hippios, is a surname of Poseidon, who had created
+      the horse and in whose honour horse-races were held.
+    quotes:
+      - text: "who had created the horse, and in whose honour horse-races were held"
+        page: 56
+    names: [Poseidon]
+    note: "The Greek form is noise in the stored text. Refs: Serv. ad Virg. Georg. i. 12; Liv. i. 9; Paus. v. 15. § 4. Aphrodite, Hera, Athena and Ares bore it too."
+
+  - id: eurymedon-1
+    passage: "Eurymedon"
+    volume: smith-2
+    pages: [125]
+    topics: [names]
+    says: >-
+      Eurymedon, a being ruling far and wide, is a surname of several
+      divinities, among them Poseidon.
+    quotes:
+      - text: "Eurymedon signifies a being ruling far and wide, and occurs as a surname of several divinities, such as Poseidon"
+        page: 125
+    names: [Poseidon]
+    note: "Ref: Pind. Ol. viii. 31."
+
+  - id: gaeeochus-1
+    passage: "Gaeeochus"
+    volume: smith-2
+    pages: [210]
+    topics: [names, worship]
+    says: >-
+      Gaeeochus, "the holder of the earth", is a common epithet of Poseidon,
+      and near Therapne in Laconia he had a temple under this name.
+    quotes:
+      - text: "is a common epithet of Poseidon"
+        page: 210
+      - text: "he had a temple under the name of Gaeeochus."
+        page: 210
+    names: [Poseidon]
+    note: "Refs: Od. xi. 240; Paus. iii. 20. § 2."
+
+  - id: genesius-1
+    passage: "Genesius"
+    volume: smith-2
+    pages: [255]
+    topics: [names, worship]
+    says: >-
+      Genesius, "the father", is a surname under which Poseidon had a
+      sanctuary near Lerna on the sea-coast. As Genethlius, a name of the same
+      meaning, he had a sanctuary at Sparta.
+    quotes:
+      - text: "a surname of Poseidon, under which he had a sanctuary near Lerna, on the sea-coast."
+        page: 255
+      - text: "under which the same god had a sanctuary at Sparta."
+        page: 255
+    names: [Poseidon]
+    note: "Refs: Paus. ii. 38. § 4, iii. 15. § 7."
+
+  - id: isthmius-1
+    passage: "Isthmius"
+    volume: smith-2
+    pages: [647]
+    topics: [names, festivals]
+    says: >-
+      Isthmius, the god worshipped on the Isthmus of Corinth, is a surname of
+      Poseidon, in whose honour the Isthmian games were celebrated.
+    quotes:
+      - text: "Poseidon, in honour of whom the Isthmian gamea were celebrated."
+        page: 647
+    names: [Poseidon]
+    note: "Stored \"gamea\" is \"games\". Ref: Paus. ii. 9. § 6."
+
+  - id: petraeus-1
+    passage: "Petraeus"
+    volume: smith-3
+    pages: [225]
+    topics: [names, other]
+    says: >-
+      Petraeus was a surname of Poseidon among the Thessalians, because he was
+      believed to have separated the rocks between which the Peneius flows
+      into the sea.
+    quotes:
+      - text: "he was believed to have separated the rocks, between which the river Peneius flows into the sea."
+        page: 225
+    names: [Poseidon]
+    note: "Ref: Pind. Pyth. iv. 246, with the Schol."
+
+  - id: samius-1
+    passage: "Samius"
+    volume: smith-3
+    pages: [714]
+    topics: [names, worship]
+    says: >-
+      Samius is a surname of Poseidon, from his temples in Samos and in
+      Samicon in Elis.
+    quotes:
+      - text: "derived from his temples in Samos and Samicon in"
+        page: 714
+    names: [Poseidon]
+    note: "Elis is stored as \"Eiis\". Refs: Strab. xiv. p. 637; comp. viii. pp. 343, 347; Paus. vi. 25. § 5."
+
+  - id: taureus-1
+    passage: "Taureus"
+    volume: smith-3
+    pages: [995, 996]
+    topics: [names, symbols]
+    says: >-
+      Taureus is a surname of Poseidon, either because bulls were sacrificed
+      to him or because he gave green pasture to bulls on the sea-coast.
+    quotes:
+      - text: "given to him either because bulls were sacrificed to him, or because he was the divinity that gave green"
+        page: 995
+      - text: "pasture to bulls on the sea-coast."
+        page: 996
+    names: [Poseidon]
+    note: "Refs: Hes. Scut. Herc. 104; Od. iii. 6."
+
+  # --------------------------------------------------------- other articles
+  - id: amphitrite-1
+    passage: "Amphitrite"
+    volume: smith-1
+    pages: [170]
+    topics: [consorts, children, myth]
+    story: poseidon-and-amphitrite
+    says: >-
+      When Poseidon sued for Amphitrite's hand she fled to Atlas. He sent
+      spies after her, and one of them, Delphinus, brought about the marriage;
+      the grateful god placed him among the stars.
+    quotes:
+      - text: "When Poseidon sued for her hand, she fled to Atlas, but her lover sent spies after her"
+        page: 170
+      - text: "brought about the marriage between her and Poseidon, and the grateful god rewarded his service by placing him among the stars."
+        page: 170
+    names: [Poseidon, Amphitrite, Atlas, Delphinus]
+    note: "Refs: Eratosth. Catast. 31; Hygin. Poet. Astr. ii. 17. The article says that in the Homeric poems Amphitrite is only the name of the sea."
+
+  - id: amphitrite-2
+    passage: "Amphitrite"
+    volume: smith-1
+    pages: [170]
+    topics: [myth, consorts]
+    story: scylla
+    says: >-
+      When Poseidon showed some attachment to Scylla, the jealous Amphitrite
+      threw magic herbs into the well in which Scylla bathed and turned her
+      into a monster with six heads and twelve feet.
+    quotes:
+      - text: "she threw some magic herbs into the well in which Scylla used to bathe, and thereby changed her rival into a monster with six heads and twelve feet"
+        page: 170
+    names: [Poseidon, Amphitrite, Scylla]
+    note: "Ref: Tzetz. ad Lycoph. 45, 649."
+
+  - id: amymone-1
+    passage: "Amymone"
+    volume: smith-1
+    pages: [172]
+    topics: [consorts, children, myth]
+    story: amymone
+    says: >-
+      Argos suffered from a drought, by the wish of Poseidon, who was angry
+      with Inachus. Danaus sent his daughter Amymone for water. Poseidon
+      rescued her from a satyr but appropriated her to himself, and then
+      showed her the wells at Lerna. In another form he cast his trident at
+      the satyr, it struck a rock, and when after ravishing her he made her
+      draw it out, a threefold spring gushed forth. Their son was Nauplius.
+    quotes:
+      - text: "Poseidon appeared, and rescued the maiden from the satyr, but appropriated her to himself, and then shewed her the wells at Lerna."
+        page: 172
+      - text: "Poseidon, after ravishing the maiden, bade her draw the trident from the rock, from which a threefold spring gushed forth immediately"
+        page: 172
+      - text: "Her son by Poseidon was called Nauplius."
+        page: 172
+    names: [Poseidon, Amymone, Danaus, Inachus, Nauplius]
+    note: "Refs: Apollod. ii. 1. § 4; Hygin. Fab. 169; Lucian, Dial. Marin. 6; Paus. ii. 37. § 1."
+
+  - id: arion-1
+    passage: "Arion"
+    volume: smith-1
+    pages: [305]
+    topics: [consorts, children, myth]
+    story: birth-of-the-horse-arion
+    says: >-
+      Demeter turned herself into a mare to escape Poseidon's pursuit, and he
+      deceived her by taking the shape of a horse. She bore the horse Arion
+      and a daughter whose name was unknown to the uninitiated.
+    quotes:
+      - text: "in order to escape from the pursuit of Poseidon, the goddess had metamorphosed herself into a mare, and Poseidon deceived her by assuming the figure of a horse."
+        page: 305
+      - text: "gave birth to the horse Arion, and a daughter whose name remained unknown to the uninitiated."
+        page: 305
+    names: [Poseidon, Demeter, Arion]
+    note: "Second article or number under the headword (\"2. A fabulous horse\"). Ref: Paus. viii. 25. § 4."
+
+  - id: arion-2
+    passage: "Arion"
+    volume: smith-1
+    pages: [305]
+    topics: [children, variant]
+    says: >-
+      Other accounts of the horse Arion: a child of Gaea; a child of Poseidon
+      or Zephyrus by a Harpy; or made by Poseidon in his contest with Athena.
+    quotes:
+      - text: "Poseidon or Zephyrus begot the horse by a Harpy."
+        page: 305
+      - text: "Another story related, that Poseidon created Arion in his contest with Athena."
+        page: 305
+    names: [Poseidon, Arion, Gaea, Zephyrus, Harpy, Athena]
+    note: "Variant: against arion-1. Refs: Antimachus ap. Paus.; Eustath. ad Hom. p. 1051; Quint. Smyrn. iv. 570; Serv. ad Virg. Georg. i. 12."
+
+  - id: aegaeon-1
+    passage: "Aegaeon"
+    volume: smith-1
+    pages: [42]
+    topics: [myth]
+    story: contests-of-poseidon
+    says: >-
+      Briareus was chosen as arbitrator between Poseidon and Helios. He gave
+      the Isthmus to Poseidon and the Acrocorinthus to Helios.
+    quotes:
+      - text: "Briareus was chosen as arbitrator in the dispute between Poseidon and Helios, and adjudged the Isthmus to the former and the Acrocorinthus to the latter."
+        page: 42
+    names: [Poseidon, Helios, Briareus]
+    note: "Refs: Paus. ii. 1. § 6, ii. 4. § 7."
+
+  - id: cyclopes-1
+    passage: "Cyclopes"
+    volume: smith-1
+    pages: [927]
+    topics: [symbols, myth]
+    story: titanomachy
+    says: >-
+      When Zeus released the Cyclopes in his war against Cronus and the
+      Titans, they gave him thunderbolts and lightning, Pluto a helmet and
+      Poseidon a trident.
+    quotes:
+      - text: "with a helmet, and Poseidon with a trident."
+        page: 927
+    names: [Poseidon, Cyclopes, Zeus, Pluto, Cronus, Titans]
+    note: "Pluto is stored as \"Phito\". Refs: Apollod. i. 1; Hes. Theog. 503. The article Telchines says that they made the trident (telchines-1)."
+
+  - id: hippolytus-1
+    passage: "Hippolytus"
+    volume: smith-2
+    pages: [504]
+    topics: [myth]
+    story: death-of-hippolytus
+    says: >-
+      Theseus cursed his son Hippolytus and asked his own father, Aegeus or
+      Poseidon, to destroy him. When Hippolytus was driving along the
+      sea-coast, Poseidon sent a bull out of the water; the horses took
+      fright, upset the chariot and dragged him to death.
+    quotes:
+      - text: "Poseidon sent a bull forth from the water. The horses were frightened, upset the chariot, and dragged Hippolytus till he was dead."
+        page: 504
+    names: [Poseidon, Hippolytus, Theseus, Aegeus]
+    note: "No. 2 of the article. Refs: Cic. de Nat. Deor. iii. 31, de Off. i. 10; Serv. ad Aen. vi. 445, vii. 761; Hygin. Fab. 47, 49; Apollod. iii. 10. § 3."
+
+  - id: hippocampe-1
+    passage: "Hippocampe"
+    volume: smith-2
+    pages: [494]
+    topics: [symbols]
+    says: >-
+      The horse is the symbol of Poseidon already in the Homeric poems, where
+      swift horses draw his chariot over the sea. Later poets and artists
+      showed the horses of Poseidon as a mixture of a horse and a fish, the
+      mythical sea-horse.
+    quotes:
+      - text: "The horse appears even in the Homeric poems as the symbol of Poseidon, whose chariot was drawn over the surface of the sea by swift horses."
+        page: 494
+      - text: "as a combination of a horse and a fish."
+        page: 494
+    names: [Poseidon]
+    note: "Refs: Il. xiii. 24, 29; Eurip. Androm. 1012; Virg. Georg. iv. 389; Philostr. Imag. i. 8; Stat. Theb. ii. 45."
+
+  - id: telchines-1
+    passage: "Telchines"
+    volume: smith-3
+    pages: [999, 1000]
+    topics: [birth, symbols, variant]
+    says: >-
+      Rhea entrusted Poseidon to the Telchines, and they brought him up with
+      Capheira, a daughter of Oceanus. They worked in brass and iron and made
+      the trident of Poseidon.
+    quotes:
+      - text: "Poseidon was intrusted to them by Rhea, and they in conjunction with Capheira, a daughter of Oceanus"
+        page: 1000
+      - text: "made the sickle of Cronos and the trident of Poseidon."
+        page: 1000
+    names: [Poseidon, Rhea, Capheira, Oceanus, Cronos]
+    note: "Variant: against cyclopes-1 (the Cyclopes gave the trident) and against poseidon-3 (swallowed by Cronos). \"Them\" are the Telchines. The headword is damaged in the stored text (\"TELCHPNES\", scan page 999). Refs: Diod. v. 55; Strab. xiv. p. 653; Paus. ix. 19. § 1; Callim. Hymn. in Del. 31."
+
+  - id: onchestus-1
+    passage: "Onchestus"
+    volume: smith-3
+    pages: [40]
+    topics: [worship, children]
+    says: >-
+      At the town of Onchestus, founded by his son Onchestus, the Onchestian
+      Poseidon had a temple and a statue.
+    quotes:
+      - text: "where the Onchestian Poseidon had a temple and a statue."
+        page: 40
+    names: [Poseidon, Onchestus]
+    note: "Refs: Paus. ix. 26. § 3; Steph. Byz.; Il. ii. 506. Others called Onchestus a son of Boeotus."
+
+  - id: pelops-1
+    passage: "Pelops"
+    volume: smith-3
+    pages: [193]
+    topics: [myth]
+    story: pelops-and-the-chariot
+    says: >-
+      Pelops is called the favourite of Poseidon. According to Pindar he
+      called upon Poseidon for help, and the god gave him a chariot and horses
+      with which he overcame Oenomaus.
+    quotes:
+      - text: "but called for assistance upon Poseidon, who gave him a chariot and horses by which he overcame Oenomaus."
+        page: 193
+    names: [Poseidon, Pelops, Oenomaus]
+    note: "Refs: Pind. Ol. i. 109, &c.; Il. ii. 104; Pind. Ol. i. 38."
+
+  - id: taraxippus-1
+    passage: "Taraxippus"
+    volume: smith-3
+    pages: [987]
+    topics: [names]
+    says: >-
+      Pausanias considers Taraxippus to be a surname of Poseidon Hippius.
+    quotes:
+      - text: "considers Taraxippus to be a surname of Poseidon Hippius."
+        page: 987
+    names: [Poseidon]
+    note: "Ref: Paus. vi. 20. § 8, &c."
+
+silent: []

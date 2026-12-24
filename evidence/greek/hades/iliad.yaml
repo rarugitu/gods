@@ -1,0 +1,220 @@
+god: greek/hades
+source: iliad
+harvested: 2026-12-24
+
+search:
+  - how: "node tools/sources/find.ts greek/hades --source iliad --content text --count: 49 hits (2 sure, 47 flagged). All were read; 20 on whole pages, the others, nearly all formulas of dying ('the house of Hades', 'to Hades'), in a window of about six lines"
+  - how: "Scenes read whole: 5.369–423; 8.348–373; 9.439–465, 9.549–571; 15.156–233; 20.46–72"
+  - how: "The poem was searched for 'Persephone' (9.457, 9.569), 'Pluto' (no hit), 'nether', 'lord of the dead', 'cap of': one more place, 5.845, already a hit"
+  - how: "The first and last line of each passage were looked up in the stored Greek of the facing page by counting its verses"
+# full: every hit was read in context; pages without a hit were only searched.
+coverage: full
+unread: ""
+
+passages:
+  - id: b5-190
+    passage: "5.190"
+    volume: iliad-1
+    pages: [235]
+    topics: [names]
+    says: >-
+      The son of Lycaon says he thought his arrow would send the son of
+      Tydeus forth to Aidoneus, that is, kill him.
+    quotes:
+      - text: "I deemed that I should send him forth to Aidoneus"
+        page: 235
+    names: [Aidoneus]
+    note: "The page does not say who Aidoneus is; at 20.61 he is \"Aidoneus, lord of the shades\". The speaker is Pandarus (named at 5.795, scan page 279), the man meant Diomedes."
+  - id: b5-395
+    passage: "5.395–402"
+    volume: iliad-1
+    pages: [249, 251]
+    topics: [myth]
+    story: heracles-wounds-the-gods
+    says: >-
+      Monstrous Hades was shot with an arrow in Pylos, among the dead, by
+      the son of Zeus who also wounded Hera. In pain he went to Olympus,
+      where Paeëon healed his shoulder with herbs, since he was not
+      mortal.
+    quotes:
+      - text: "so suffered monstrous Hades even as the rest a bitter arrow, when this same man, the son of Zeus that beareth the aegis"
+        page: 249
+      - text: "he went to the house of Zeus and to high Olympus with grief at heart, pierced through with pains"
+        page: 251
+      - text: "healed him ; for verily he was in no wise of mortal mould"
+        page: 251
+    names: [Hades]
+    note: "Dione tells it to Aphrodite. The man is not named: \"the mighty son of Amphitryon\" at 5.392, here \"the son of Zeus\"."
+  - id: b5-654
+    passage: "5.652–654"
+    volume: iliad-1
+    pages: [269]
+    topics: [names, symbols]
+    says: >-
+      Hades, to whom the soul of a man killed in battle goes, is called
+      Hades of the goodly steeds.
+    quotes:
+      - text: "thou shalt yield glory to me, and thy soul to Hades of the goodly steeds"
+        page: 269
+    names: ["Hades of the goodly steeds"]
+    note: "Sarpedon speaks to Tlepolemus. The same words stand at 11.443–445 (scan page 539) and in book 16 (iliad-2, scan page 221). No passage says more about the horses."
+  - id: b5-844
+    passage: "5.844–845"
+    volume: iliad-1
+    pages: [283]
+    topics: [symbols]
+    says: >-
+      Athene puts on the cap of Hades so that Ares cannot see her.
+    quotes:
+      - text: "Athene put on the cap of Hades, to the end that mighty Ares should not see her"
+        page: 283
+    names: [Hades]
+  - id: b8-13
+    passage: "8.13–16"
+    volume: iliad-1
+    pages: [365]
+    topics: [domains]
+    says: >-
+      Zeus threatens to throw a disobedient god into Tartarus, which lies
+      as far beneath Hades as heaven is above the earth.
+    quotes:
+      - text: "as far beneath Hades as heaven is above earth"
+        page: 365
+    names: [Hades]
+    note: "Here Hades is the realm, not the god."
+  - id: b8-367
+    passage: "8.367–369"
+    volume: iliad-1
+    pages: [391]
+    topics: [names, symbols, myth]
+    story: labours-of-heracles
+    says: >-
+      Eurystheus sent the son of Zeus to the house of Hades the Warder to
+      fetch the hound of loathed Hades from Erebus; without Athene he
+      would not have escaped the waters of Styx.
+    quotes:
+      - text: "sent him forth to the house of Hades the Warder, to bring from out of Erebus the hound of loathed Hades"
+        page: 391
+    names: ["Hades the Warder", "loathed Hades"]
+    note: "Athene speaks to Hera. The man is not named: \"his son when he was fordone by reason of Eurystheus' tasks\", said of Zeus's son. The hound has no name here. \"Hades, the strong warder\" stands also at 13.415 (iliad-2, scan page 43)."
+  - id: b9-158
+    passage: "9.158–159"
+    volume: iliad-1
+    pages: [419]
+    topics: [other]
+    says: >-
+      Agamemnon says that Hades cannot be soothed or overcome, and that
+      mortals therefore hate him most of all the gods.
+    quotes:
+      - text: "Hades, I ween, is not to be soothed, neither overcome, wherefore he is most hated by mortals of all gods"
+        page: 419
+    names: [Hades]
+    note: "Agamemnon speaks of Achilles, who should give way. At 9.312–313 (scan page 431) Achilles calls a liar \"hateful in my eyes, even as the gates of Hades\"."
+  - id: b9-456
+    passage: "9.454–457"
+    volume: iliad-1
+    pages: [441]
+    topics: [names, domains, consorts]
+    says: >-
+      Phoenix tells how his father cursed him to have no child, and the
+      gods fulfilled the curse, Zeus of the nether world and dread
+      Persephone.
+    quotes:
+      - text: "the gods fulfilled his curse, even Zeus of the nether world and dread Persephone"
+        page: 441
+    names: ["Zeus of the nether world", "dread Persephone"]
+    note: "The line does not print the name Hades; the name map takes this by-name for him and lists it under both gods. He is named beside Persephone, but the passage does not call her his wife."
+  - id: b9-568
+    passage: "9.566–572"
+    volume: iliad-1
+    pages: [449]
+    topics: [domains, consorts, worship]
+    says: >-
+      Althaea, cursing her son Meleager, kneels weeping, beats the earth
+      with her hands and calls on Hades and dread Persephone to bring him
+      death; the Erinys hears her from Erebus.
+    quotes:
+      - text: "beat with her hands upon the all-nurturing earth, calling upon Hades and dread Persephone"
+        page: 449
+      - text: "that they should bring death upon her son"
+        page: 449
+    names: [Hades, "dread Persephone"]
+    note: "Phoenix tells the story to Achilles. The passage does not say that Persephone is the wife of Hades."
+  - id: b15-187
+    passage: "15.187–193"
+    volume: iliad-2
+    pages: [131]
+    topics: [parents, siblings, domains, myth]
+    story: division-of-the-world
+    says: >-
+      Three brothers were born to Cronos and Rhea: Zeus, Poseidon and
+      Hades, lord of the dead below. They cast lots for the world, and
+      Hades won the murky darkness.
+    quotes:
+      - text: "the third is Hades, that is lord of the dead below"
+        page: 131
+      - text: "Hades won the murky darkness, while Zeus won the broad heaven amid the air and the clouds"
+        page: 131
+    names: ["Hades, that is lord of the dead below"]
+    note: "Poseidon speaks to Iris (\"myself\" is Poseidon). The earth and Olympus stay common to all three."
+  - id: b20-61
+    passage: "20.61–65"
+    volume: iliad-2
+    pages: [385]
+    topics: [names, domains, myth]
+    story: battle-of-the-gods
+    says: >-
+      When Poseidon shakes the earth, Aidoneus, lord of the shades, leaps
+      from his throne and cries out in fear that the ground will split and
+      show his dread, dank house, which even the gods loathe, to mortals
+      and immortals.
+    quotes:
+      - text: "seized with fear in the world below was Aidoneus, lord of the shades, and in fear leapt he from his throne and cried aloud"
+        page: 385
+      - text: "the dread and dank abode, wherefor the very gods have loathing"
+        page: 385
+    names: ["Aidoneus, lord of the shades"]
+    note: "The name Hades is not printed in the passage. \"Lord of the dead below\" is Hades at 15.188."
+  - id: b22-482
+    passage: "22.482–483"
+    volume: iliad-2
+    pages: [501]
+    topics: [domains]
+    says: >-
+      The wife of Hector says that he is going to the house of Hades beneath
+      the deeps of the earth.
+    quotes:
+      - text: "Now thou unto the house of Hades beneath the deeps of earth art departing"
+        page: 501
+    names: [Hades]
+    note: "She is \"the wife of Hector\" at 22.437–438 (scan page 497); the lines do not print her name."
+  - id: b23-71
+    passage: "23.71–76"
+    volume: iliad-2
+    pages: [509]
+    topics: [domains]
+    says: >-
+      The ghost of Patroclus asks to be buried quickly, so that he may
+      pass the gates of Hades. The other spirits keep him from crossing
+      the River, and once he is burned he will never come back from Hades.
+    quotes:
+      - text: "Bury me with all speed, that I pass within the gates of Hades"
+        page: 509
+      - text: "neither suffer they me to join myself to them beyond the River"
+        page: 509
+      - text: "never more again shall I come back from out of Hades"
+        page: 509
+    names: [Hades]
+    note: "The spirit speaks to the sleeping Achilles. Hades is the realm here. The River is not named."
+
+silent:
+  - topic: birth
+    how: "Only his parents are named (15.187); no hit tells of his birth or childhood."
+  - topic: children
+    how: "No hit names a child of Hades."
+  - topic: festivals
+    how: "No hit names a festival."
+  - topic: appearance
+    how: "No hit describes his looks beyond the word \"monstrous\" (5.395)."
+  - topic: variant
+    how: "No two passages read disagree about Hades."

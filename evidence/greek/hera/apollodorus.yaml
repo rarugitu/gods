@@ -1,0 +1,782 @@
+god: greek/hera
+source: apollodorus
+harvested: 2026-12-24
+
+search:
+  - how: "node tools/sources/find.ts greek/hera --source apollodorus --content text: 86 hits, of which about 60 stand in Apollodorus's own text in Frazer's English (the upper part of the odd scan pages: apollodorus-1, 67–469; apollodorus-2, 15–319) and were all read in context. The rest stand in Frazer's footnotes and were looked at only far enough to see what they are; they are not harvested here"
+  - how: "Apollodorus's English text was searched once for Hera, Poseidon, Demeter, Hestia and Hades together, with the footnotes cut off by line length, for the names and for Pluto, Persephone, the Maid, Amphitrite, Iasion, Arion, Eleusis, Triptolemus and the trident; at least six lines before and after every place were read. The text was not read whole: a passage that means the god with none of these words within reach could have been missed"
+  - how: "Sections were placed from the range in the head of each English page and by the order of the story; the section numbers in the Greek margin are mostly lost in the stored text. Where a page holds a doubtful break the number was read on the image of the Greek page (32 pages looked at, among them apollodorus-1, 78, 96, 126, 150, 200, 204, 224, 370; apollodorus-2, 92, 122, 140, 162, 164, 168, 186, 258, 290)"
+coverage: full
+unread: ""
+
+passages:
+  - id: a1
+    work: library
+    passage: "1.1.5"
+    volume: apollodorus-1
+    pages: [71]
+    topics: [parents, siblings, birth, myth]
+    story: birth-of-zeus
+    says: >-
+      Cronus weds his sister Rhea. Earth and Sky foretell that his own son will
+      dethrone him, so he swallows his children at birth: first Hestia, then
+      Demeter and Hera, and after them Pluto and Poseidon.
+    quotes:
+      - text: "he used to swallow his offspring at birth"
+        page: 71
+      - text: "His first-born Hestia he swallowed, then Demeter and Hera, and after them Pluto and Poseidon"
+        page: 71
+    names: [Cronus, Rhea, Hestia, Demeter, Hera, Pluto, Poseidon]
+    note: >-
+      The 'he' is Cronus, named in the sentence before (1.1.4, same page). The
+      mother is Rhea. Zeus is named as the next child in 1.1.6.
+
+  - id: a2
+    work: library
+    passage: "1.2.1"
+    volume: apollodorus-1
+    pages: [73]
+    topics: [myth]
+    story: titanomachy
+    says: >-
+      Metis, daughter of Ocean, gives Cronus a drug that forces him to disgorge
+      first the stone and then the children he had swallowed. With their aid
+      Zeus wages the war against Cronus and the Titans.
+    quotes:
+      - text: "she gave Cronus a drug to swallow, which forced him to disgorge first the stone and then the children whom he had"
+        page: 73
+      - text: "and with their aid Zeus waged the war against Cronus and the Titans"
+        page: 73
+    names: [Zeus, Metis, Cronus, Titans]
+    note: >-
+      The sentence names none of the children; they are listed in 1.1.5 (scan
+      page 71). Hesiod, Theogony 493–497, has no drug and no Metis: Cronos is
+      beguiled by Earth.
+
+  - id: a3
+    work: library
+    passage: "1.3.1"
+    volume: apollodorus-1
+    pages: [79]
+    topics: [consorts, children]
+    says: >-
+      Zeus weds Hera and begets Hebe, Ilithyia and Ares; but he has intercourse
+      with many women, both mortals and immortals.
+    quotes:
+      - text: "Now Zeus wedded Hera and begat Hebe, Ilithyia, and Ares"
+        page: 79
+      - text: "but he had intercourse with many women, both mortals and immortals"
+        page: 79
+    names: [Zeus, Hera, Hebe, Ilithyia, Ares]
+    note: >-
+      Hesiod, Theogony 921–923, names the same three children, but makes Hera
+      the last of the wives of Zeus.
+
+  - id: a4
+    work: library
+    passage: "1.3.5"
+    volume: apollodorus-1
+    pages: [85, 87]
+    topics: [children, myth, variant]
+    story: birth-of-hephaestus
+    says: >-
+      Hera gives birth to Hephaestus without intercourse with the other sex; but
+      according to Homer he is one of her children by Zeus.
+    quotes:
+      - text: "Hera gave birth to Hephaestus without intercourse with the other sex"
+        page: 85
+      - text: "one of her children by Zeus"
+        page: 87
+    names: [Hera, Hephaestus, Homer, Zeus]
+    note: >-
+      Two accounts side by side. The first agrees with Hesiod, Theogony 924–929;
+      the second Apollodorus gives as Homer's and does not choose.
+
+  - id: a5
+    work: library
+    passage: "1.3.5"
+    volume: apollodorus-1
+    pages: [87]
+    topics: [myth]
+    story: hera-hung-from-olympus
+    says: >-
+      When Hercules has taken Troy and is at sea, Hera sends a storm after him,
+      so Zeus hangs her from Olympus. Hephaestus comes to her rescue in her
+      bonds, and Zeus casts him out of heaven; he falls on Lemnos and is lamed.
+    quotes:
+      - text: "because he came to the rescue of Hera in her bonds"
+        page: 87
+      - text: "For when Hercules had taken Troy and was at sea, Hera sent a storm after him; so Zeus hung her from Olympus"
+        page: 87
+    names: [Zeus, Hera, Hercules, Hephaestus, Lemnos]
+    note: >-
+      Told again, without Hephaestus, in 2.7.1 (scan page 313).
+
+  - id: a6
+    work: library
+    passage: "1.4.1"
+    volume: apollodorus-1
+    pages: [89]
+    topics: [myth]
+    story: birth-of-apollo-and-artemis
+    says: >-
+      Because of her intrigue with Zeus, Latona is hunted by Hera over the whole
+      earth, till she comes to Delos and gives birth to Artemis and Apollo.
+    quotes:
+      - text: "But Latona for her intrigue with Zeus was hunted by Hera over the whole earth, till she came to Delos"
+        page: 89
+    names: [Latona, Zeus, Hera, Delos, Artemis, Apollo]
+
+  - id: a7
+    work: library
+    passage: "1.4.1"
+    volume: apollodorus-1
+    pages: [91, 93]
+    topics: [myth]
+    story: tityus
+    says: >-
+      Zeus hides a woman he has debauched under the earth for fear of Hera, and
+      brings to the light her son Tityus, of monstrous size.
+    quotes:
+      - text: "Zeus hid under the earth for fear of Hera, and brought forth to the light the son Tityus, of monstrous size"
+        page: 93
+    names: [Zeus, Hera, Tityus]
+    note: >-
+      The woman is Elare, daughter of Orchomenus, named on scan page 91.
+
+  - id: a8
+    work: library
+    passage: "1.4.3"
+    volume: apollodorus-1
+    pages: [95]
+    topics: [myth]
+    story: orion
+    says: >-
+      Hera casts Side, the first wife of Orion, into Hades because she rivals
+      Hera in beauty.
+    quotes:
+      - text: "He first married Side"
+        page: 95
+      - text: "whom Hera cast into Hades because she rivalled herself in beauty"
+        page: 95
+    names: [Orion, Side, Hera]
+
+  - id: a9
+    work: library
+    passage: "1.6.2"
+    volume: apollodorus-1
+    pages: [109]
+    topics: [myth]
+    story: gigantomachy
+    says: >-
+      In the battle with the giants Porphyrion attacks Hercules and Hera. Zeus
+      inspires him with lust for Hera; he tears her robes and would force her.
+      She calls for help, Zeus smites him with a thunderbolt and Hercules shoots
+      him dead with an arrow.
+    quotes:
+      - text: "But in the battle Porphyrion attacked Hercules and Hera. Nevertheless Zeus inspired him with lust for Hera"
+        page: 109
+      - text: "she called for help, and Zeus smote him with a thunderbolt, and Hercules shot him dead with an arrow"
+        page: 109
+    names: [Porphyrion, Hercules, Hera, Zeus]
+
+  - id: a10
+    work: library
+    passage: "1.7.4"
+    volume: apollodorus-1
+    pages: [121, 123]
+    topics: [myth]
+    story: ceyx-and-alcyone
+    says: >-
+      Ceyx says that his wife is Hera, and Alcyone that her husband is Zeus.
+      They perish by reason of their pride: Zeus turns them into birds.
+    quotes:
+      - text: "for he said that his wife was Hera, and she said that her husband was Zeus"
+        page: 123
+    names: [Ceyx, Alcyone, Hera, Zeus]
+
+  - id: a11
+    work: library
+    passage: "1.7.4"
+    volume: apollodorus-1
+    pages: [123, 125]
+    topics: [myth]
+    story: sons-of-aloeus
+    says: >-
+      Ephialtes, one of the two giant Aloads who threaten to climb to heaven,
+      woos Hera, and his brother Otus woos Artemis.
+    quotes:
+      - text: "Ephialtes wooed Hera, and Otus wooed Artemis"
+        page: 123
+    names: [Ephialtes, Hera, Otus, Artemis]
+    note: >-
+      Scan page 125 tells their end through Artemis.
+
+  - id: a12
+    work: library
+    passage: "1.9.2"
+    volume: apollodorus-1
+    pages: [143]
+    topics: [myth]
+    story: athamas-and-ino
+    says: >-
+      Through the wrath of Hera, Athamas goes mad and shoots his son Learchus
+      with an arrow, and Ino casts herself and Melicertes into the sea.
+    quotes:
+      - text: "Athamas was bereft also of the"
+        page: 143
+      - text: "of Ino through the wrath of Hera; for he went mad and shot Learchus with an arrow, and Ino"
+        page: 143
+      - text: "herself and Melicertes into the sea"
+        page: 143
+    names: [Athamas, Ino, Hera, Learchus, Melicertes]
+    note: >-
+      The reason for the wrath is not given here; 3.4.3 (scan page 385) gives
+      it: they reared Dionysus. Two words are misread in the stored text
+      ('ehildren', 'east').
+
+  - id: a13
+    work: library
+    passage: "1.9.8"
+    volume: apollodorus-1
+    pages: [149, 151]
+    topics: [myth, worship]
+    story: tyro
+    says: >-
+      Pelias cuts down his mother's stepmother Sidero on the very altars in the
+      precinct of Hera, where she had taken refuge, and ever after he treats
+      Hera with contumely.
+    quotes:
+      - text: "she had taken refuge in the precinct of Hera. However, Pelias cut her down"
+        page: 149
+      - text: "on the very altars, and ever after he continued to treat Hera with contumely"
+        page: 151
+    names: [Sidero, Pelias, Hera]
+    note: >-
+      The text calls Sidero 'their stepmother' (scan page 149).
+
+  - id: a14
+    work: library
+    passage: "1.9.16"
+    volume: apollodorus-1
+    pages: [161]
+    topics: [myth]
+    story: voyage-of-the-argo
+    says: >-
+      Pelias does not honour Hera. Asked what he would do with a man of whom an
+      oracle had warned him, Jason answers that he would send him for the Golden
+      Fleece, whether by chance or instigated by the angry Hera, so that Medea
+      should prove a curse to Pelias.
+    quotes:
+      - text: "offering a sacrifice at the sea to Poseidon, he sent for Jason, among many others, to participate in it"
+        page: 161
+      - text: "instigated by the angry Hera in order that Medea should prove a curse to Pelias, who did not honour Hera"
+        page: 161
+    names: [Pelias, Poseidon, Jason, Hera, Medea, Golden Fleece]
+
+  - id: a15
+    work: library
+    passage: "1.9.22"
+    volume: apollodorus-1
+    pages: [173, 175]
+    topics: [myth]
+    story: voyage-of-the-argo
+    says: >-
+      With hard rowing and the help of Hera the Argonauts pass between the
+      Clashing Rocks.
+    quotes:
+      - text: "with hard rowing and the help of Hera, they passed"
+        page: 173
+    names: [Hera, Clashing Rocks]
+
+  - id: a16
+    work: library
+    passage: "1.9.25"
+    volume: apollodorus-1
+    pages: [181]
+    topics: [myth]
+    story: voyage-of-the-argo
+    says: >-
+      At the summons of Hera, Thetis and the Nereids steer the ship past
+      Charybdis, Scylla and the Wandering Rocks.
+    quotes:
+      - text: "But Thetis with the Nereids steered the ship through them at the summons of Hera"
+        page: 181
+    names: [Thetis, Nereids, Hera, Charybdis, Scylla, Wandering Rocks]
+
+  - id: a17
+    work: library
+    passage: "1.9.28"
+    volume: apollodorus-1
+    pages: [189, 191]
+    topics: [worship, names]
+    says: >-
+      By another tradition Medea, in her flight from Corinth, leaves her infant
+      children as suppliants on the altar of Hera of the Height; the Corinthians
+      remove them and wound them to death.
+    quotes:
+      - text: "setting them as suppliants on the altar of Hera of the"
+        page: 189
+      - text: "but the Corinthians removed them and wounded them to death"
+        page: 191
+    names: [Medea, Hera of the Height, Corinthians]
+    note: >-
+      The by-name runs over the page break: 'Hera of the' (scan page 189)
+      'Height' (scan page 191).
+
+  - id: a18
+    work: library
+    passage: "2.1.3"
+    volume: apollodorus-1
+    pages: [199]
+    topics: [myth, worship]
+    story: io
+    says: >-
+      Zeus seduces Io while she holds the priesthood of Hera. Detected by Hera,
+      he turns Io into a white cow with a touch and swears that he has not known
+      her.
+    quotes:
+      - text: "Zeus seduced her while she held the priesthood of Hera, but being detected by Hera he by a touch turned Io into a white cow"
+        page: 199
+    names: [Zeus, Io, Hera]
+
+  - id: a19
+    work: library
+    passage: "2.1.3"
+    volume: apollodorus-1
+    pages: [199]
+    topics: [myth]
+    story: io
+    says: >-
+      Hera asks Zeus for the cow and sets Argus the All-seeing to guard it. Zeus
+      orders Hermes to steal the cow, and Hermes kills Argus with the cast of a
+      stone. Hera then sends a gadfly to infest the cow.
+    quotes:
+      - text: "But Hera requested the cow from Zeus for herself and set Argus the All-seeing to guard it"
+        page: 199
+      - text: "Hera next sent a gadfly to infest the cow"
+        page: 199
+    names: [Hera, Zeus, Argus the All-seeing, Hermes, Io]
+    note: >-
+      Argus tethers her to the olive tree in the grove of the Mycenaeans.
+
+  - id: a20
+    work: library
+    passage: "2.1.3"
+    volume: apollodorus-1
+    pages: [201]
+    topics: [myth]
+    story: io
+    says: >-
+      In Egypt Io recovers her form and bears Epaphus beside the Nile. Hera asks
+      the Curetes to make away with him, and they do; Zeus slays the Curetes,
+      and Io sets out in search of the child.
+    quotes:
+      - text: "Him Hera besought the Curetes to make away with, and make away with him they did"
+        page: 201
+    names: [Epaphus, Hera, Curetes, Zeus, Io]
+    note: >-
+      The stored text prints 'lo set out' for 'Io set out'.
+
+  - id: a21
+    work: library
+    passage: "2.1.4"
+    volume: apollodorus-1
+    pages: [203, 205]
+    topics: [myth]
+    story: inachus-and-the-land-of-argos
+    says: >-
+      The country of Argos is waterless: Poseidon has dried up even the springs
+      out of anger at Inachus for testifying that the land belongs to Hera.
+    quotes:
+      - text: "because Poseidon had dried up even the springs out of anger at Inachus for testifying that the land belonged to Hera"
+        page: 205
+    names: [Poseidon, Inachus, Hera]
+    note: >-
+      Argos is named on scan page 203 ('he came to Argos'). The text says no
+      more of the strife of the two gods over the land.
+
+  - id: a22
+    work: library
+    passage: "2.2.2"
+    volume: apollodorus-1
+    pages: [213]
+    topics: [myth, worship, variant]
+    story: daughters-of-proetus
+    says: >-
+      The daughters of Proetus, Lysippe, Iphinoe and Iphianassa, go mad:
+      according to Hesiod because they would not accept the rites of Dionysus,
+      but according to Acusilaus because they disparaged the wooden image of
+      Hera.
+    quotes:
+      - text: "because they would not accept the rites of Dionysus, but according to Acusilaus, because they disparaged the wooden image of Hera"
+        page: 213
+    names: [Proetus, Hesiod, Dionysus, Acusilaus, Hera]
+    note: >-
+      Two reasons side by side; only the second concerns Hera.
+
+  - id: a23
+    work: library
+    passage: "2.4.5"
+    volume: apollodorus-1
+    pages: [233]
+    topics: [myth]
+    story: birth-of-heracles
+    says: >-
+      When Hercules is about to be born, Zeus declares that the descendant of
+      Perseus then about to be born will reign over Mycenae. Out of jealousy
+      Hera persuades the Ilithyias to retard Alcmena's delivery, and contrives
+      that Eurystheus, son of Sthenelus, is born a seven-month child.
+    quotes:
+      - text: "Hera out of jealousy persuaded the Ilithyias to retard"
+        page: 233
+      - text: "that Eurystheus, son of Sthenelus, should be born a seven-month child"
+        page: 233
+    names: [Hercules, Zeus, Perseus, Mycenae, Hera, Ilithyias, Alcmena, Eurystheus, Sthenelus]
+    note: >-
+      The stored text prints 'Alemena'.
+
+  - id: a24
+    work: library
+    passage: "2.4.8"
+    volume: apollodorus-1
+    pages: [241]
+    topics: [myth, variant]
+    story: childhood-of-heracles
+    says: >-
+      When Hercules is eight months old, Hera desires his destruction and sends
+      two huge serpents to the bed; he strangles them with both his hands. But
+      Pherecydes says that Amphitryon put the serpents in the bed.
+    quotes:
+      - text: "Hera desired the destruction of the babe and sent two huge serpents to the bed"
+        page: 241
+      - text: "Hercules arose and killed the serpents by strangling them with both his hands"
+        page: 241
+    names: [Hera, Hercules, Alcmena, Amphitryon, Pherecydes]
+    note: >-
+      Two accounts side by side: Hera sends the serpents, or, in Pherecydes,
+      Amphitryon does, to learn which of the two children is his.
+
+  - id: a25
+    work: library
+    passage: "2.4.12"
+    volume: apollodorus-1
+    pages: [249]
+    topics: [myth]
+    story: madness-of-heracles
+    says: >-
+      After the battle with the Minyans Hercules is driven mad through the
+      jealousy of Hera and flings his own children, whom he had by Megara, and
+      two children of Iphicles into the fire.
+    quotes:
+      - text: "Hercules was driven mad through the jealousy of Hera and flung his own children, whom he had by Megara, and two children of Iphicles into the fire"
+        page: 249
+    names: [Hercules, Hera, Megara, Iphicles]
+    note: >-
+      He goes to Delphi, and the priestess sends him to serve Eurystheus (scan
+      page 251).
+
+  - id: a26
+    work: library
+    passage: "2.5.9"
+    volume: apollodorus-1
+    pages: [271]
+    topics: [myth]
+    story: labours-of-heracles
+    says: >-
+      When Hippolyte has promised Hercules the belt, Hera goes up and down the
+      multitude in the likeness of an Amazon and says that the strangers are
+      carrying off the queen. The Amazons charge, and Hercules kills Hippolyte.
+    quotes:
+      - text: "Hera in the likeness of an Amazon went up and down the multitude saying that the strangers who had arrived were carrying off the queen"
+        page: 271
+    names: [Hippolyte, Hera, Amazons, Hercules]
+
+  - id: a27
+    work: library
+    passage: "2.5.10"
+    volume: apollodorus-1
+    pages: [283, 285]
+    topics: [myth, worship]
+    story: labours-of-heracles
+    says: >-
+      Hera afflicts the kine of Geryon with a gadfly and they scatter among the
+      mountains of Thrace. Hercules collects them with difficulty and gives them
+      to Eurystheus, who sacrifices them to Hera.
+    quotes:
+      - text: "Hera afflicted the cows with a gadfly, and they dispersed among the skirts of the mountains of Thrace"
+        page: 283
+      - text: "conveyed the kine and gave them to Eurystheus, who sacrificed them to Hera"
+        page: 285
+    names: [Hera, Hercules, Eurystheus, Thrace]
+
+  - id: a28
+    work: library
+    passage: "2.5.11"
+    volume: apollodorus-1
+    pages: [287]
+    topics: [myth, consorts]
+    story: labours-of-heracles
+    says: >-
+      The golden apples of the Hesperides were presented by Earth to Zeus after
+      his marriage with Hera. An immortal dragon with a hundred heads guards
+      them.
+    quotes:
+      - text: "They were presented by Earth to Zeus after his marriage with Hera, and guarded by an immortal dragon with a hundred heads"
+        page: 287
+    names: [Hesperides, Earth, Zeus, Hera]
+    note: >-
+      Here the apples are given to Zeus, not to Hera.
+
+  - id: a29
+    work: library
+    passage: "2.7.1"
+    volume: apollodorus-1
+    pages: [313]
+    topics: [myth]
+    story: hera-hung-from-olympus
+    says: >-
+      When Hercules sails from Troy, Hera sends grievous storms, which so vexes
+      Zeus that he hangs her from Olympus.
+    quotes:
+      - text: "which so vexed Zeus that he hung her from Olympus"
+        page: 313
+      - text: "When Hercules was sailing from Troy, Hera sent grievous storms"
+        page: 313
+    names: [Hercules, Troy, Hera, Zeus, Olympus]
+
+  - id: a30
+    work: library
+    passage: "2.7.7"
+    volume: apollodorus-1
+    pages: [337, 339]
+    topics: [myth, children]
+    story: deification-of-heracles
+    says: >-
+      After he has been wafted up to heaven Hercules obtains immortality, is
+      reconciled to Hera and marries her daughter Hebe, by whom he has sons,
+      Alexiares and Anicetus.
+    quotes:
+      - text: "Thereafter he obtained immortality, and being reconciled to Hera he married her daughter"
+        page: 337
+      - text: "by whom he had sons, Alexiares and Anicetus"
+        page: 339
+    names: [Hercules, Hera, Hebe, Alexiares, Anicetus]
+
+  - id: a31
+    work: library
+    passage: "3.4.3"
+    volume: apollodorus-1
+    pages: [385]
+    topics: [myth]
+    story: birth-of-dionysus
+    says: >-
+      Deceived by Hera, Semele asks Zeus to come to her as he came when he was
+      wooing Hera. He comes with lightnings and thunderings and launches a
+      thunderbolt; Semele expires of fright.
+    quotes:
+      - text: "deceived by Hera she asked that he would come to her as he came when he was wooing Hera"
+        page: 385
+    names: [Zeus, Semele, Hera]
+
+  - id: a32
+    work: library
+    passage: "3.4.3"
+    volume: apollodorus-1
+    pages: [385, 387]
+    topics: [myth]
+    story: athamas-and-ino
+    says: >-
+      Hermes brings the child Dionysus to Ino and Athamas, who are to rear him
+      as a girl. Hera indignantly drives them mad: Athamas hunts his son
+      Learchus as a deer and kills him, and Ino throws Melicertes into a boiling
+      cauldron and springs into the deep with the dead child. Zeus eludes the
+      wrath of Hera by turning Dionysus into a kid.
+    quotes:
+      - text: "But Hera indignantly drove them mad, and Athamas hunted his elder son Learchus as a deer and killed him"
+        page: 385
+      - text: "But Zeus eluded the wrath of Hera by turning Dionysus into a kid"
+        page: 387
+    names: [Dionysus, Hermes, Ino, Athamas, Hera, Learchus, Melicertes, Zeus]
+    note: >-
+      1.9.2 (scan page 143) tells it shorter: Athamas shoots Learchus with an
+      arrow, and Ino casts herself and Melicertes into the sea.
+
+  - id: a33
+    work: library
+    passage: "3.5.1"
+    volume: apollodorus-1
+    pages: [391, 393]
+    topics: [myth]
+    story: wanderings-of-dionysus
+    says: >-
+      Dionysus, driven mad by Hera, roams about Egypt and Syria, until Rhea
+      purifies him in Phrygia.
+    quotes:
+      - text: "driven mad by Hera"
+        page: 391
+      - text: "after he had been purified by Rhea and learned the rites of initiation"
+        page: 393
+    names: [Dionysus, Hera, Rhea, Phrygia]
+
+  - id: a34
+    work: library
+    passage: "3.5.8"
+    volume: apollodorus-1
+    pages: [413]
+    topics: [myth]
+    story: sphinx-at-thebes
+    says: >-
+      Hera sends the Sphinx to Thebes, a heavy calamity in the reign of Creon.
+    quotes:
+      - text: "For Hera sent the Sphinx"
+        page: 413
+    names: [Hera, Sphinx, Thebes, Creon]
+    note: >-
+      The Sphinx is a child of Echidna and Typhon. The passage does not say why
+      Hera sends her.
+
+  - id: a35
+    work: library
+    passage: "3.6.7"
+    volume: apollodorus-1
+    pages: [431, 433]
+    topics: [myth]
+    story: tiresias
+    says: >-
+      Hera and Zeus dispute whether women or men feel more of the pleasures of
+      love, and refer to Tiresias, who has been both. He says that of ten parts
+      men enjoy one and women nine. Hera blinds him; Zeus gives him the art of
+      soothsaying.
+    quotes:
+      - text: "Hera and Zeus disputed whether the pleasures of love are felt more by women or by men, they referred to him for a decision"
+        page: 433
+      - text: "Wherefore Hera blinded him, but Zeus bestowed on him the art of soothsaying"
+        page: 433
+    names: [Hera, Zeus, Tiresias]
+    note: >-
+      The section gives other reasons for the blindness of Tiresias before this
+      one (scan page 429); this one is Hesiod's ('But Hesiod says that he').
+
+  - id: a36
+    work: library
+    passage: "3.8.2"
+    volume: apollodorus-1
+    pages: [461]
+    topics: [myth]
+    story: callisto
+    says: >-
+      To escape the notice of Hera, Zeus turns Callisto into a bear; but Hera
+      persuades Artemis to shoot her down as a wild beast.
+    quotes:
+      - text: "wishing to escape the notice of Hera, he turned her into a bear. But Hera persuaded Artemis to shoot her down as a wild beast"
+        page: 461
+    names: [Zeus, Hera, Callisto, Artemis]
+    note: >-
+      Some say that Artemis shot her for not keeping her maidenhood (scan pages
+      461, 463).
+
+  - id: a37
+    work: library
+    passage: "3.13.5"
+    volume: apollodorus-2
+    pages: [79]
+    topics: [myth, variant]
+    story: zeus-and-thetis
+    says: >-
+      Others affirm that Thetis will not consort with Zeus because she was
+      brought up by Hera, and that Zeus in anger will marry her to a mortal.
+    quotes:
+      - text: "others affirm that Thetis would not consort with Zeus because she"
+        page: 79
+      - text: "been brought up by Hera, and that Zeus in anger would marry her to a mortal"
+        page: 79
+    names: [Thetis, Zeus, Hera]
+    note: >-
+      Disagrees with the two accounts before it in the same section: Zeus and
+      Poseidon withdraw because of a prophecy of Themis, or Zeus is warned by
+      Prometheus. Between the quotes 'had' is misread in the stored text.
+
+  - id: e1
+    work: epitome
+    passage: "1.20"
+    volume: apollodorus-2
+    pages: [161]
+    topics: [myth]
+    story: ixion
+    says: >-
+      Ixion falls in love with Hera and attempts to force her. She reports it,
+      and Zeus lays beside him a cloud in her likeness. When Ixion boasts that
+      he has enjoyed the favours of Hera, Zeus binds him to a wheel, on which
+      winds whirl him through the air.
+    quotes:
+      - text: "Ixion fell in love with Hera and attempted to force her; and when Hera reported it, Zeus, wishing to know if the thing were so, made a cloud in the likeness of Hera and laid it beside him"
+        page: 161
+      - text: "Zeus bound him to a wheel, on which he is whirled by winds through the air"
+        page: 161
+    names: [Ixion, Hera, Zeus, Centaurus]
+    note: >-
+      The cloud bears Centaurus to Ixion.
+
+  - id: e2
+    work: epitome
+    passage: "3.2"
+    volume: apollodorus-2
+    pages: [183, 185]
+    topics: [myth]
+    story: judgement-of-paris
+    says: >-
+      Strife throws an apple as a prize of beauty to be contended for by Hera,
+      Athena and Aphrodite. Zeus commands Hermes to lead them to Alexander on
+      Ida, who is to judge. Hera promises him the kingdom over all men if she is
+      preferred to all women; he decides in favour of Aphrodite.
+    quotes:
+      - text: "Strife threw an apple as a prize of beauty to be contended for by Hera, Athena, and Aphrodite"
+        page: 185
+      - text: "Hera said that if she were preferred to all women, she would give him the kingdom over all men"
+        page: 185
+    names: [Strife, Hera, Athena, Aphrodite, Zeus, Hermes, Alexander, Ida]
+
+  - id: e3
+    work: epitome
+    passage: "3.4"
+    volume: apollodorus-2
+    pages: [187]
+    topics: [myth]
+    story: trojan-war
+    says: >-
+      When Alexander carries Helen off by sea, Hera sends them a heavy storm,
+      which forces them to put in at Sidon.
+    quotes:
+      - text: "But Hera sent them a heavy storm which forced them to"
+        page: 187
+    names: [Hera, Alexander, Helen, Sidon]
+    note: >-
+      The stored text goes on 'putin at Sidon'.
+
+  - id: e4
+    work: epitome
+    passage: "6.29"
+    volume: apollodorus-2
+    pages: [291]
+    topics: [myth]
+    story: returns-from-troy
+    says: >-
+      Menelaus, made immortal by Hera, goes to the Elysian Fields with Helen.
+    quotes:
+      - text: "made immortal by Hera he went to the Elysian Fields with Helen"
+        page: 291
+    names: [Menelaus, Hera, Elysian Fields, Helen]
+    note: >-
+      The margin of the Greek page (scan page 290, looked at) has no section 30:
+      29 runs to the end of the chapter.
+
+silent:
+  - topic: domains
+    how: "No passage says what Hera rules or is goddess of."
+  - topic: symbols
+    how: "No passage gives her an animal, a plant or an object. The golden apples are given to Zeus (Library 2.5.11)."
+  - topic: festivals
+    how: "No passage names a feast of Hera."
+  - topic: appearance
+    how: "No passage describes her; she only takes the likeness of an Amazon (Library 2.5.9)."

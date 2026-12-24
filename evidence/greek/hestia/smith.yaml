@@ -1,0 +1,289 @@
+god: greek/hestia
+source: smith
+harvested: 2026-12-24
+
+# The address of a passage is the headword of its article, so all passages of
+# one article share an address. The articles kept here are signed "L. S."
+# (Leonhard Schmitz). `note` gives the ancient authors the article names, read
+# from the stored text with its plain recognition errors put right; they were
+# not compared with the page image unless a note says so.
+search:
+  - how: "node tools/sources/find.ts greek/hestia --source smith --content text: 26 hits"
+  - how: "The article HESTIA was read whole (smith-2, scan pages 458–459). The two Greek words on scan page 459 (right of the prytaneium) were read on the page image"
+  - how: "The other hits were seen with about 130 letters on either side; the articles Eirene and Hera were read as far as they speak of Hestia"
+coverage: partial
+unread: >-
+  The hits outside the articles Hestia, Hera and Eirene were seen in a line or
+  two only, among them those of Demeter and Zeus (lists of brothers, sisters
+  and Olympians) and Persephone (Hestia identified with her by mystics). Not
+  read: the article Vesta, the Roman goddess.
+
+passages:
+  - id: hestia-1
+    passage: "Hestia"
+    volume: smith-2
+    pages: [458]
+    topics: [names, domains]
+    says: >-
+      Hestia is the goddess of the hearth, or rather of the fire burning on
+      the hearth. She was regarded as one of the twelve great gods.
+    quotes:
+      - text: "the hearth, or rather the fire burning on the hearth, was regarded as one of the twelve great gods"
+        page: 458
+    names: [Hestia]
+    note: ""
+
+  - id: hestia-2
+    passage: "Hestia"
+    volume: smith-2
+    pages: [458]
+    topics: [parents, siblings, birth, myth]
+    story: birth-of-zeus
+    says: >-
+      She was a daughter of Cronus and Rhea. By the common tradition she was
+      Rhea's first-born daughter, and so the first of the children whom Cronus
+      swallowed.
+    quotes:
+      - text: "a daughter of Cronus and Rhea."
+        page: 458
+      - text: "first of the children that was swallowed by Cronus."
+        page: 458
+    names: [Cronus, Rhea]
+    note: "\"First-born\" is stored as \"first-bom\". Refs: Hes. Theog. 453, &c.; Hom. Hymn. in Ven. 22; Apollod. i. 1. § 5. The article Hera (smith-2, scan page 399) says that some accounts make Hera the eldest daughter, and that Apollodorus calls Hestia so."
+
+  - id: hestia-3
+    passage: "Hestia"
+    volume: smith-2
+    pages: [458]
+    topics: [domains, consorts, myth]
+    story: hestias-oath
+    says: >-
+      Like Artemis and Athena she was a maiden divinity. When Apollo and
+      Poseidon sued for her hand she swore by the head of Zeus to remain a
+      virgin for ever.
+    quotes:
+      - text: "She was, like Artemis and Athena, a maiden divinity"
+        page: 458
+      - text: "Poseidon sued for her hand, she swore by the head of Zeus to remain a virgin for ever"
+        page: 458
+    names: [Artemis, Athena, Apollo, Poseidon, Zeus]
+    note: "Ref: Hom. Hymn. in Ven. 24, &c."
+
+  - id: hestia-4
+    passage: "Hestia"
+    volume: smith-2
+    pages: [458]
+    topics: [worship]
+    says: >-
+      As a maiden goddess she received cows only one year old. At Delphi she
+      was worshipped in common with Apollo and Poseidon, and at Olympia
+      together with Poseidon.
+    quotes:
+      - text: "her sacrifices consisted of cows which were only one year old."
+        page: 458
+      - text: "in the temple of Delphi, where the three divinities were worshipped in common, and Hestia and Poseidon appeared together also at Olympia."
+        page: 458
+    names: [Hestia, Apollo, Poseidon]
+    note: "Refs: Paus. v. 26. § 2, x. 5. § 3; Hom. Hymn. xxxi. 2."
+
+  - id: hestia-5
+    passage: "Hestia"
+    volume: smith-2
+    pages: [458]
+    topics: [domains]
+    says: >-
+      The hearth was the sacred centre of domestic life, so Hestia was the
+      goddess of domestic life and the giver of all domestic happiness. She
+      was believed to dwell in the inner part of every house and to have
+      invented the art of building houses.
+    quotes:
+      - text: "Hestia was the goddess of domestic life and the giver of all domestic happiness and blessings"
+        page: 458
+      - text: "to have invented the art of building houses."
+        page: 458
+    names: [Hestia]
+    note: "Refs: Hom. Hymn. in Ven. 30; Callim. Hymn. in Del. 325, in Cer. 129; Diod. v. 68; Eustath. ad Hom. p. 735."
+
+  - id: hestia-6
+    passage: "Hestia"
+    volume: smith-2
+    pages: [458]
+    topics: [other]
+    says: >-
+      As a goddess of the house she often appears together with Hermes, who
+      also protects the works of man.
+    quotes:
+      - text: "she appears often together with Hermes"
+        page: 458
+      - text: "as protecting the works of man."
+        page: 458
+    names: [Hermes]
+    note: "Refs: Hom. Hymn. xxxii. 10; Paus. v. 11. § 3 (the first number of the second is unclear in the stored text)."
+
+  - id: hestia-7
+    passage: "Hestia"
+    volume: smith-2
+    pages: [459]
+    topics: [domains, worship]
+    says: >-
+      The hearth is also the altar for the domestic gods, so she was looked on
+      as presiding at all sacrifices, and as goddess of the sacred fire of the
+      altar she had a share in the sacrifices in all temples. She was invoked
+      first, and the first part of the sacrifice was offered to her.
+    quotes:
+      - text: "she had a share in the sacrifices in all the temples of the gods."
+        page: 459
+      - text: "she was invoked first, and the first part of the sacrifice was offered to her."
+        page: 459
+    names: []
+    note: "\"She\" is Hestia. The Greek words are noise in the stored text. Refs: Hom. Hymn. in Ven. 31, xxxii. 5; Pind. Nem. xi. 5; Plat. Cratyl. p. 401, d.; Paus. v. 14. § 5; Schol. ad Aristoph. Vesp. 842."
+
+  - id: hestia-8
+    passage: "Hestia"
+    volume: smith-2
+    pages: [459]
+    topics: [domains]
+    says: >-
+      Solemn oaths were sworn by the goddess of the hearth, and the hearth was
+      the asylum where suppliants asked the people of the house for
+      protection.
+    quotes:
+      - text: "Solemn oaths were sworn by the goddess of the hearth, and the hearth itself was the sacred asylum where suppliants implored the protection of the inhabitants of the house."
+        page: 459
+    names: []
+    note: "Refs: Od. xiv. 159; Eustath. ad Hom. p. 1579."
+
+  - id: hestia-9
+    passage: "Hestia"
+    volume: smith-2
+    pages: [459]
+    topics: [worship, names]
+    says: >-
+      A town, as an extended family, had its own sacred hearth, usually in the
+      prytaneium. There the goddess had her sanctuary with a statue and the
+      sacred hearth, under a by-name, and there the prytanes sacrificed to her
+      when they entered office.
+    quotes:
+      - text: "A town or city is only an extended family, and therefore had likewise its sacred hearth, the symbol of an harmonious community of citizens and of a common worship."
+        page: 459
+      - text: "There the prytanes offered sacrifices to her, on entering upon their office"
+        page: 459
+    names: []
+    note: "The two Greek words were read on the page image: θάλαμος (thalamos), the sanctuary, and Πρυτανῖτις (Prytanitis), the by-name. The prytaneium is stored as \"prytaneiura\"."
+
+  - id: hestia-10
+    passage: "Hestia"
+    volume: smith-2
+    pages: [459]
+    topics: [worship]
+    says: >-
+      At the public hearth Hestia protected suppliants as at a private one.
+      The state usually received its guests and foreign ambassadors there.
+    quotes:
+      - text: "As this public hearth was the sacred asylum in every town, the state usually received its guests and foreign ambassadors there"
+        page: 459
+    names: [Hestia]
+    note: ""
+
+  - id: hestia-11
+    passage: "Hestia"
+    volume: smith-2
+    pages: [459]
+    topics: [worship]
+    says: >-
+      Emigrants sent out to found a colony took the fire for the hearth of
+      their new home from that of the mother town. If the fire of her hearth
+      went out it might not be lit from ordinary fire, but only by friction or
+      by burning glasses from the sun.
+    quotes:
+      - text: "the emigrants took the fire which was to burn on the hearth of their new home from that of the mother town"
+        page: 459
+      - text: "by fire produced by friction, or by burning glasses drawing fire from the sun."
+        page: 459
+    names: []
+    note: "Refs: Pind. Nem. xi. 1, &c., with the Scholiast; Parthen. Erot. 18; Dion. Hal. ii. 65."
+
+  - id: hestia-12
+    passage: "Hestia"
+    volume: smith-2
+    pages: [459]
+    topics: [other]
+    says: >-
+      Later mystical speculation assumed a sacred hearth in the centre of the
+      earth and of the universe, and confounded Hestia with Cybele, Gaea,
+      Demeter, Persephone and Artemis.
+    quotes:
+      - text: "assumed a sacred hearth not only in the centre of the earth, but even in that of the universe, and confounded Hestia in various ways with other divinities"
+        page: 459
+    names: [Hestia, Cybele, Gaea, Demeter, Persephone, Artemis]
+    note: "Refs: Orph. Hymn. 83; Plut. de Plac. Philos. 3, 11, Numa, 11."
+
+  - id: hestia-13
+    passage: "Hestia"
+    volume: smith-2
+    pages: [459]
+    topics: [worship]
+    says: >-
+      There were few separate temples of Hestia in Greece, since every
+      prytaneum was in reality her sanctuary and a portion of every sacrifice
+      was hers. At Hermione she had a temple with no image, only an altar.
+    quotes:
+      - text: "but few special temples of Hestia in Greece, as in reality every prytaneum was a sanctuary of the goddess"
+        page: 459
+      - text: "a separate temple of Hestia at Hermione, though it contained no image of her, but only an altar."
+        page: 459
+    names: [Hestia]
+    note: "Ref: Paus. ii. 35. § 2."
+
+  - id: hestia-14
+    passage: "Hestia"
+    volume: smith-2
+    pages: [459]
+    topics: [worship]
+    says: >-
+      Her offerings were the first fruits, water, oil, wine and cows of one
+      year old.
+    quotes:
+      - text: "Her sacrifices consisted of the primitiae of fruit, water, oil, wine, and cows of one year old."
+        page: 459
+    names: []
+    note: "\"Her\" is Hestia. Refs: Hesych.; Hom. Hymn. xxxi. 3, xxxii. 6; Pind. Nem. xi. 6."
+
+  - id: hestia-15
+    passage: "Hestia"
+    volume: smith-2
+    pages: [459]
+    topics: [names]
+    says: >-
+      The Romans worshipped the same goddess, or the same ideas, under the
+      name of Vesta, who is in reality identical with Hestia; the Roman
+      worship differed in several points.
+    quotes:
+      - text: "is in reality identical with Hestia; but as the Roman worship of Vesta differed in several points from that of Hestia in Greece"
+        page: 459
+    names: [Hestia, Vesta]
+    note: ""
+
+  - id: eirene-1
+    passage: "Eirene"
+    volume: smith-2
+    pages: [20]
+    topics: [worship]
+    says: >-
+      A statue of Eirene, goddess of peace, stood near that of Hestia in the
+      Prytaneion at Athens.
+    quotes:
+      - text: "stood near that of Hestia in the Prytaneion."
+        page: 20
+    names: [Hestia]
+    note: "Ref: Paus. i. 18. § 3."
+
+silent:
+  - topic: symbols
+    how: "The article names no attribute; the hearth, the fire and the altar are where she is worshipped (hestia-1, hestia-9, hestia-13)."
+  - topic: appearance
+    how: "The article speaks of a statue in the prytaneium (hestia-9) but does not describe it."
+  - topic: children
+    how: "The article calls her a virgin for ever (hestia-3) and names no child."
+  - topic: festivals
+    how: "The article names no festival."

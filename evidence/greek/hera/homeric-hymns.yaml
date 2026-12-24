@@ -1,0 +1,235 @@
+god: greek/hera
+source: homeric-hymns
+harvested: 2026-12-24
+
+search:
+  - how: "node tools/sources/find.ts greek/hera --source homeric-hymns --content text: 16 hits on scan pages 343, 387, 401–405, 421, 465, 493 and 499 (hesiod-hymns), all read in context"
+  - how: "Hymn 12, To Hera, was read whole, and hymn 3 up to line 387 (scan pages 381–407)"
+  - how: "Also read whole: the English pages 345–379, 433–439, 459–463, 473, 485–491, 495, 503–513, 519; Hera is not in them. The other pages of the hymns were only searched"
+  - how: "Not kept: 18.8–9 (scan page 499), which repeats 4.8"
+  - how: "Lines inside a page were counted on the facing Greek page of the stored text"
+coverage: full
+unread: ""
+
+passages:
+  - id: hr1
+    passage: "1.6–7"
+    volume: hesiod-hymns
+    pages: [343]
+    topics: [myth]
+    story: birth-of-dionysus
+    says: >-
+      The Father of men and gods gave birth to Dionysus far from men and
+      secretly from white-armed Hera.
+    quotes:
+      - text: "gave you birth remote from men and secretly from white-armed Hera"
+        page: 343
+    names: [white-armed Hera, "The Father of men and gods"]
+    note: "'You' is Dionysus, to whom the hymn is addressed; the Father is Zeus."
+
+  - id: hr2
+    passage: "3.91–101"
+    volume: hesiod-hymns
+    pages: [387]
+    topics: [myth, names]
+    story: birth-of-apollo-and-artemis
+    says: >-
+      Leto is in labour nine days and nights on Delos. All the chief goddesses
+      are with her except white-armed Hera, who sits in the halls of Zeus.
+      Eilithyia, the goddess of birth pains, has not heard of it: Hera out of
+      envy keeps her close on Olympus, because Leto is soon to bear a son
+      faultless and strong.
+    quotes:
+      - text: "white-armed Hera, who sat in the halls of cloud-gathering Zeus"
+        page: 387
+      - text: "white-armed Hera’s contriving, who kept her close through envy, because Leto with the lovely tresses was soon to bear a son faultless and strong"
+        page: 387
+    names: [white-armed Hera, Eilithyia, Leto, Zeus]
+
+  - id: hr3
+    passage: "3.102–114"
+    volume: hesiod-hymns
+    pages: [387, 389]
+    topics: [myth]
+    story: birth-of-apollo-and-artemis
+    says: >-
+      The goddesses send Iris to fetch Eilithyia with the promise of a great
+      necklace, and tell her to call Eilithyia aside from Hera, who might turn
+      her from coming. Iris persuades her, and they go.
+    quotes:
+      - text: "they bade Iris call her aside from white-armed Hera, lest she might afterwards turn her from coming with her words"
+        page: 387
+      - text: "and they went their way, like shy wild-doves in their going"
+        page: 389
+    names: [white-armed Hera, Iris]
+    note: "Eilithyia is printed 'Hilithyia' and 'EHilithyia' in the stored text of these lines."
+
+  - id: hr4
+    passage: "3.305–309"
+    volume: hesiod-hymns
+    pages: [401, 403]
+    topics: [myth, children, names]
+    story: birth-of-typhaon
+    says: >-
+      The she-dragon near Crisa once received from gold-throned Hera the cruel
+      Typhaon and brought him up. Hera bore him because she was angry with
+      father Zeus, when he bore Athena in his head.
+    quotes:
+      - text: "from gold-throned Hera and brought up fell, cruel Typhaon to be a plague to men"
+        page: 401
+      - text: "Hera bare him because she was angry with father"
+        page: 401
+    names: [gold-throned Hera, Typhaon, Zeus, Athena]
+    note: "That she bore him without Zeus is said at 3.334–352 (hr8, hr9)."
+
+  - id: hr5
+    passage: "3.309–315"
+    volume: hesiod-hymns
+    pages: [403]
+    topics: [myth, consorts]
+    story: birth-of-typhaon
+    says: >-
+      Queenly Hera, angry, complains before the assembled gods that Zeus
+      dishonours her although he has made her his true-hearted wife: apart
+      from her he has given birth to Athena, foremost among the gods.
+    quotes:
+      - text: "cloud-gathering Zeus begins to dishonour me wantonly, when he has made me his true-hearted wife"
+        page: 403
+      - text: "apart from me he has given birth to bright-eyed Athena"
+        page: 403
+    names: [queenly Hera, Zeus, Athena]
+    note: "The file of Zeus has these lines under birth-of-athena (evidence/greek/zeus/homeric-hymns.yaml, hh3g)."
+
+  - id: hr6
+    passage: "3.316–321"
+    volume: hesiod-hymns
+    pages: [403]
+    topics: [myth, children, variant]
+    story: hephaestus-cast-from-heaven
+    says: >-
+      Hera says that her son Hephaestus, whom she bore, was weakly and
+      shrivelled of foot, a shame to her in heaven; she took him in her own
+      hands and cast him out, and he fell into the great sea, where Thetis,
+      the daughter of Nereus, and her sisters cared for him.
+    quotes:
+      - text: "my son Hephaestus whom I bare was weakly"
+        page: 403
+      - text: "among all the blessed gods and shrivelled of foot, a shame and a disgrace to me in heaven"
+        page: 403
+      - text: "took in my hands and cast out so that he fell in the great sea"
+        page: 403
+    names: [Hephaestus, Thetis, Nereus]
+    note: "Hera speaks (3.309–310). She names no father of Hephaestus. Variant: in Iliad 1.590–594 and Apollodorus 1.3.5 it is Zeus who casts him from heaven, and he falls on Lemnos (evidence/greek/zeus/iliad.yaml, b1-590; apollodorus.yaml, a16). Iliad 18.395–397, named in the note there, agrees with the hymn."
+
+  - id: hr7
+    passage: "3.322–330"
+    volume: hesiod-hymns
+    pages: [403]
+    topics: [myth, consorts]
+    story: birth-of-typhaon
+    says: >-
+      Hera reproaches Zeus for bearing Athena by himself; she, who was called
+      his wife, would have borne him a child. She will contrive that a son be
+      born to her to be foremost among the gods, without shaming the bond of
+      wedlock, and will not come to his bed.
+    quotes:
+      - text: "now I will contrive that a son be born me to be foremost among the undying gods— and that without casting shame on the holy bond of wedlock between you and me"
+        page: 403
+    names: [Athena]
+    note: "Hera speaks to Zeus (3.309–311)."
+
+  - id: hr8
+    passage: "3.331–342"
+    volume: hesiod-hymns
+    pages: [403, 405]
+    topics: [myth, appearance, names]
+    story: birth-of-typhaon
+    says: >-
+      Hera goes apart from the gods. Large-eyed queenly Hera strikes the
+      ground with her hand and prays to Earth, Heaven and the Titan gods about
+      Tartarus for a child apart from Zeus, as much stronger than Zeus as Zeus
+      is than Cronos. The earth is moved, and she is glad.
+    quotes:
+      - text: "queenly Hera prayed, striking the ground flatwise with her hand"
+        page: 403
+      - text: "grant that I may bear a child apart from Zeus, no wit lesser than him in strength"
+        page: 405
+    names: [large-eyed queenly Hera, Earth, Heaven, Titan gods, Zeus, Cronos]
+
+  - id: hr9
+    passage: "3.343–355"
+    volume: hesiod-hymns
+    pages: [405]
+    topics: [myth, worship, children, consorts, names]
+    story: birth-of-typhaon
+    says: >-
+      For a full year she does not come to the bed of Zeus nor sit in her
+      carved chair to plan counsel for him, but stays in her temples, where
+      many pray, and delights in her offerings. Then she bears one like
+      neither gods nor men, cruel Typhaon, a plague to men, and gives him to
+      the dragoness.
+    quotes:
+      - text: "stayed in her temples where many pray, and delighted in her offerings, large-eyed queenly Hera"
+        page: 405
+      - text: "she bare one neither like the gods nor mortal men, fell, cruel Typhaon, to be a plague to men"
+        page: 405
+    names: [large-eyed queenly Hera, Typhaon, Zeus]
+
+  - id: hr10
+    passage: "4.6–9"
+    volume: hesiod-hymns
+    pages: [421]
+    topics: [myth, names]
+    story: birth-of-hermes
+    says: >-
+      The son of Cronos used to lie with the nymph in her cave at dead of
+      night, unseen by gods and men, while sweet sleep held white-armed Hera
+      fast.
+    quotes:
+      - text: "at dead of night that sweet sleep might hold white-armed Hera fast"
+        page: 421
+    names: [white-armed Hera, the son of Cronos]
+    note: "The nymph is Maia ('queenly Maia bare him', same page), the child Hermes. Hymn 18.8–9 repeats the line (scan page 499)."
+
+  - id: hr11
+    passage: "5.36–44"
+    volume: hesiod-hymns
+    pages: [465]
+    topics: [consorts, siblings, parents, appearance]
+    says: >-
+      Aphrodite leads even the heart of Zeus astray and mates him with mortal
+      women, unknown to Hera, his sister and his wife. Hera is the grandest
+      far in beauty among the goddesses; Cronos with her mother Rhea begot
+      her, and Zeus made her his chaste and careful wife.
+    quotes:
+      - text: "unknown to Hera, his sister and his wife, the grandest far in beauty among the deathless goddesses"
+        page: 465
+      - text: "most glorious is she whom wily Cronos with her mother Rhea did beget: and Zeus, whose wisdom is everlasting, made her his chaste and careful wife"
+        page: 465
+    names: [Hera, Zeus, Cronos, Rhea, Aphrodite]
+
+  - id: hr12
+    passage: "12.1–5"
+    volume: hesiod-hymns
+    pages: [493]
+    topics: [names, parents, consorts, siblings, domains, appearance]
+    says: >-
+      The hymn to golden-throned Hera, whom Rhea bore. She is queen of the
+      immortals and surpasses all in beauty; she is the sister and the wife of
+      loud-thundering Zeus, and all the blessed on Olympus honour her even as
+      Zeus.
+    quotes:
+      - text: "of golden-throned Hera whom Rhea bare. Queen of the immortals is she, surpassing all in beauty"
+        page: 493
+      - text: "the glorious one whom all the blessed throughout high Olympus reverence and honour even as Zeus who delights in thunder"
+        page: 493
+    names: [golden-throned Hera, Queen of the immortals, Rhea, Zeus]
+    note: "The stored text prints a stop inside 'loud- thundering. Zeus'."
+
+silent:
+  - topic: birth
+    how: "Her parents are named (5.42–43, 12.1); nothing is told of her birth or childhood."
+  - topic: symbols
+    how: "No animal or plant is given to her; only by-names speak of a golden throne."
+  - topic: festivals
+    how: "No hit names a festival."

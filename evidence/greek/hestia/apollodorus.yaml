@@ -1,0 +1,72 @@
+god: greek/hestia
+source: apollodorus
+harvested: 2026-12-24
+
+search:
+  - how: "node tools/sources/find.ts greek/hestia --source apollodorus --content text: 3 hits, of which 1 stand in Apollodorus's own text in Frazer's English (the upper part of the odd scan pages: apollodorus-1, 67–469; apollodorus-2, 15–319) and were all read in context. The rest stand in Frazer's footnotes and were looked at only far enough to see what they are; they are not harvested here"
+  - how: "Apollodorus's English text was searched once for Hera, Poseidon, Demeter, Hestia and Hades together, with the footnotes cut off by line length, for the names and for Pluto, Persephone, the Maid, Amphitrite, Iasion, Arion, Eleusis, Triptolemus and the trident; at least six lines before and after every place were read. The text was not read whole: a passage that means the god with none of these words within reach could have been missed"
+  - how: "Sections were placed from the range in the head of each English page and by the order of the story; the section numbers in the Greek margin are mostly lost in the stored text. Where a page holds a doubtful break the number was read on the image of the Greek page (32 pages looked at, among them apollodorus-1, 78, 96, 126, 150, 200, 204, 224, 370; apollodorus-2, 92, 122, 140, 162, 164, 168, 186, 258, 290)"
+coverage: full
+unread: ""
+
+passages:
+  - id: a1
+    work: library
+    passage: "1.1.5"
+    volume: apollodorus-1
+    pages: [71]
+    topics: [parents, siblings, birth, myth]
+    story: birth-of-zeus
+    says: >-
+      Cronus weds his sister Rhea. Earth and Sky foretell that his own son will
+      dethrone him, so he swallows his children at birth: first Hestia, then
+      Demeter and Hera, and after them Pluto and Poseidon.
+    quotes:
+      - text: "he used to swallow his offspring at birth"
+        page: 71
+      - text: "His first-born Hestia he swallowed, then Demeter and Hera, and after them Pluto and Poseidon"
+        page: 71
+    names: [Cronus, Rhea, Hestia, Demeter, Hera, Pluto, Poseidon]
+    note: >-
+      The 'he' is Cronus, named in the sentence before (1.1.4, same page).
+      'First-born': the only place in Apollodorus's text that names Hestia.
+
+  - id: a2
+    work: library
+    passage: "1.2.1"
+    volume: apollodorus-1
+    pages: [73]
+    topics: [myth]
+    story: titanomachy
+    says: >-
+      Metis, daughter of Ocean, gives Cronus a drug that forces him to disgorge
+      first the stone and then the children he had swallowed. With their aid
+      Zeus wages the war against Cronus and the Titans.
+    quotes:
+      - text: "she gave Cronus a drug to swallow, which forced him to disgorge first the stone and then the children whom he had"
+        page: 73
+      - text: "and with their aid Zeus waged the war against Cronus and the Titans"
+        page: 73
+    names: [Zeus, Metis, Cronus, Titans]
+    note: >-
+      The sentence names none of the children; they are listed in 1.1.5 (scan
+      page 71). Hesiod, Theogony 493–497, has no drug and no Metis: Cronos is
+      beguiled by Earth.
+
+silent:
+  - topic: names
+    how: "The name stands once in the text (Library 1.1.5), and the lines say nothing on it."
+  - topic: domains
+    how: "The name stands once in the text (Library 1.1.5), and the lines say nothing on it."
+  - topic: symbols
+    how: "The name stands once in the text (Library 1.1.5), and the lines say nothing on it."
+  - topic: consorts
+    how: "The name stands once in the text (Library 1.1.5), and the lines say nothing on it."
+  - topic: children
+    how: "The name stands once in the text (Library 1.1.5), and the lines say nothing on it."
+  - topic: worship
+    how: "The name stands once in the text (Library 1.1.5), and the lines say nothing on it."
+  - topic: festivals
+    how: "The name stands once in the text (Library 1.1.5), and the lines say nothing on it."
+  - topic: appearance
+    how: "The name stands once in the text (Library 1.1.5), and the lines say nothing on it."

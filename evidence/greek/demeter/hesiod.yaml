@@ -1,0 +1,269 @@
+god: greek/demeter
+source: hesiod
+harvested: 2026-12-24
+
+search:
+  - how: "node tools/sources/find.ts greek/demeter --source hesiod --content text: 10 hits, all read in context; all in the two poems"
+  - how: "Both poems were read whole in the English (Works and Days, hesiod-hymns scan pages 59–121; Theogony, 135–211, odd pages), once for the five gods Hera, Poseidon, Demeter, Hestia and Hades, so that lines which mean the god without the name were read too"
+  - how: "The other pieces printed under Hesiod's name (Catalogues of Women, Shield of Heracles and the rest, scan pages 122–133 and 210–339) have no address scheme (sources/passages/checks/hesiod.md) and were neither read nor harvested; the introduction and the index belong to edition-notes"
+  - how: "Line numbers: the English page takes the lines of the Greek page it faces; within a page the lines were set by the order of the sentences. No page image was looked at"
+coverage: full
+unread: ""
+
+passages:
+  - id: th1
+    work: theogony
+    passage: "453–458"
+    volume: hesiod-hymns
+    pages: [169]
+    topics: [parents, siblings]
+    says: >-
+      Rhea bears splendid children to Cronos: Hestia, Demeter, gold-shod Hera,
+      strong Hades, pitiless in heart, who dwells under the earth, the
+      loud-crashing Earth-Shaker, and wise Zeus.
+    quotes:
+      - text: "But Rhea was subject in love to Cronos and bare"
+        page: 169
+      - text: "splendid children, Hestia"
+        page: 169
+      - text: "Demeter, and gold-shod"
+        page: 169
+      - text: "Hera and strong Hades, pitiless in heart, who dwells under the earth, and the loud-crashing Earth-Shaker"
+        page: 169
+      - text: "and wise Zeus, father of gods and men"
+        page: 169
+    names: [Rhea, Cronos, Hestia, Demeter, Hera, Hades, Earth-Shaker, Zeus]
+    note: >-
+      One sentence, quoted in parts because stray signs of the recognition stand
+      at the line starts.
+
+  - id: th2
+    work: theogony
+    passage: "459–467"
+    volume: hesiod-hymns
+    pages: [169]
+    topics: [myth, birth]
+    story: birth-of-zeus
+    says: >-
+      Great Cronos swallows each of these children as it comes from the womb, so
+      that no other of the sons of Heaven should hold the kingly office among
+      the gods: he had learned from Earth and Heaven that his own son was to
+      overcome him. Rhea is seized by unceasing grief.
+    quotes:
+      - text: "These great Cronos swallowed as each came forth from the womb to his"
+        page: 169
+      - text: "he learned from Earth and starry Heaven that he was destined to be overcome by his own son"
+        page: 169
+      - text: "watched and swallowed down his children: and unceasing grief seized Rhea"
+        page: 169
+    names: [Cronos, Earth, Heaven, Rhea]
+    note: >-
+      'These' are the children named in the sentence before (453–458, same
+      page): Hestia, Demeter, Hera, Hades, the Earth-Shaker and Zeus. Zeus alone
+      escapes: a stone is swallowed in his place (485–491).
+
+  - id: th3
+    work: theogony
+    passage: "493–497"
+    volume: hesiod-hymns
+    pages: [171]
+    topics: [myth]
+    story: birth-of-zeus
+    says: >-
+      As the years roll on, Cronos is beguiled by the deep suggestions of Earth
+      and brings up his offspring again, vanquished by the arts and might of his
+      own son. First he vomits up the stone, which he had swallowed last.
+    quotes:
+      - text: "was beguiled by the deep suggestions of Earth, and brought up again his offspring, vanquished by the arts and might of his own son, and he vomited up first the stone which he had swallowed last"
+        page: 171
+    names: [Cronos, Earth]
+    note: >-
+      'His offspring' are the children he swallowed (453–467, scan page 169);
+      the lines name none of them. 'His own son' is Zeus (named 498, same page).
+      Apollodorus, Library 1.2.1, tells it differently: Metis gives Cronus a
+      drug.
+
+  - id: th4
+    work: theogony
+    passage: "629–638"
+    volume: hesiod-hymns
+    pages: [181]
+    topics: [myth]
+    story: titanomachy
+    says: >-
+      The gods whom Rhea bore to Cronos fight from Olympus against the Titans,
+      who fight from high Othrys, for ten full years; neither side can end the
+      war.
+    quotes:
+      - text: "but the gods, givers of good, whom rich-haired Rhea bare in union with Cronos, from Olympus"
+        page: 181
+      - text: "were fighting continually with one another at that time for ten full years"
+        page: 181
+    names: [Rhea, Cronos, Titans, Olympus, Othrys]
+    note: >-
+      The lines name none of the children singly. Who the children of Rhea and
+      Cronos are stands in 453–458 (scan page 169).
+
+  - id: th5
+    work: theogony
+    passage: "664–670"
+    volume: hesiod-hymns
+    pages: [183]
+    topics: [myth]
+    story: titanomachy
+    says: >-
+      After the speech of Cottus all the gods, both male and female, stir up
+      battle that day: the Titan gods and all that were born of Cronos, with the
+      hundred-armed whom Zeus had brought up to the light.
+    quotes:
+      - text: "and they all, both male and female, stirred up hated battle that day, the Titan gods, and all that were born of Cronos"
+        page: 183
+    names: [Cronos, Titans, Zeus]
+    note: >-
+      The lines name none of the goddesses; the children of Cronos are listed in
+      453–458 (scan page 169).
+
+  - id: th6
+    work: theogony
+    passage: "912–914"
+    volume: hesiod-hymns
+    pages: [201]
+    topics: [consorts, children, names, myth]
+    story: abduction-of-persephone
+    says: >-
+      Zeus comes to the bed of all-nourishing Demeter, and she bears white-armed
+      Persephone, whom Aidoneus carries off from her mother; but wise Zeus gave
+      her to him.
+    quotes:
+      - text: "Also he came to the bed of all-nourishing Demeter, and she bare white-armed Persephone whom Aidoneus carried off from her mother; but wise Zeus gave her to him"
+        page: 201
+    names: [all-nourishing Demeter, Persephone, Aidoneus, wise Zeus]
+    note: >-
+      'He' is Zeus, named at the end of the sentence. Apollodorus, Library
+      1.3.1, names Styx as the mother of Persephone.
+
+  - id: th7
+    work: theogony
+    passage: "969–974"
+    volume: hesiod-hymns
+    pages: [207]
+    topics: [consorts, children, myth]
+    story: demeter-and-iasion
+    says: >-
+      Demeter, bright goddess, is joined in sweet love with the hero Iasion in a
+      thrice-ploughed fallow in the rich land of Crete. She bears Plutus, a
+      kindly god who goes everywhere over land and sea and makes rich the man
+      who finds him.
+    quotes:
+      - text: "Demeter, bright goddess, was joined in sweet love with the hero Iasion in a thrice-ploughed fallow in the rich land of Crete, and bare Plutus, a kindly god"
+        page: 207
+      - text: "into whose hands he comes he makes rich, bestowing great wealth upon him"
+        page: 207
+    names: [Demeter, Iasion, Plutus]
+    note: >-
+      Apollodorus, Library 3.12.1, tells it otherwise: Iasion loves Demeter and
+      is killed by a thunderbolt in an attempt to defile her, and no child is
+      named.
+
+  - id: wd1
+    work: works-and-days
+    passage: "30–32"
+    volume: hesiod-hymns
+    pages: [61]
+    topics: [domains]
+    says: >-
+      The man who has not a year's victuals laid up, that which the earth bears,
+      Demeter's grain, has little concern with quarrels and courts.
+    quotes:
+      - text: "Little concern has he with quarrels and courts who has not a"
+        page: 61
+      - text: "victuals laid up betimes, even that which the earth bears, Demeter’s grain"
+        page: 61
+    names: [Demeter]
+    note: >-
+      The poet speaks to his brother Perses. In the stored text 'con-cern' is
+      cut at the line end; the check joins it.
+
+  - id: wd2
+    work: works-and-days
+    passage: "298–301"
+    volume: hesiod-hymns
+    pages: [81]
+    topics: [domains, names, appearance]
+    says: >-
+      Perses is to work, so that Hunger may hate him and venerable Demeter,
+      richly crowned, may love him and fill his barn with food.
+    quotes:
+      - text: "Demeter richly crowned may love you and fill your barn with food; for Hunger is altogether a meet comrade for the sluggard"
+        page: 81
+    names: [venerable Demeter richly crowned]
+    note: >-
+      The line before the quote is damaged ('that Hunger may “hate you, oad
+      venerable'); 'venerable' is legible.
+
+  - id: wd3
+    work: works-and-days
+    passage: "388–395"
+    volume: hesiod-hymns
+    pages: [87, 89]
+    topics: [domains]
+    says: >-
+      Whoever wants to get in all Demeter's fruits in due season, so that each
+      kind may grow in its season, should strip to sow, strip to plough and
+      strip to reap.
+    quotes:
+      - text: "strip to sow and strip to plough and strip to reap, if you wish to get in all Demeter’s fruits in due season"
+        page: 87
+    names: [Demeter]
+
+  - id: wd4
+    work: works-and-days
+    passage: "465–469"
+    volume: hesiod-hymns
+    pages: [93]
+    topics: [worship, domains]
+    says: >-
+      At the beginning of the ploughing, when he takes the end of the
+      plough-tail in his hand and brings down his stick on the backs of the
+      oxen, the farmer is to pray to Zeus of the Earth and to pure Demeter to
+      make Demeter's holy grain sound and heavy.
+    quotes:
+      - text: "Pray to Zeus of the Earth and to pure Demeter to make Demeter’s holy grain sound and heavy, when first you begin"
+        page: 93
+    names: [pure Demeter, Zeus of the Earth]
+
+  - id: wd5
+    work: works-and-days
+    passage: "597–599"
+    volume: hesiod-hymns
+    pages: [103]
+    topics: [domains]
+    says: >-
+      The slaves are to winnow Demeter's holy grain when strong Orion first
+      appears, on a smooth threshing-floor in an airy place.
+    quotes:
+      - text: "Set your slaves to winnow Demeter’s holy grain"
+        page: 103
+    names: [Demeter, Orion]
+    note: >-
+      Orion is the constellation; the editor's footnote sets his rising in July.
+
+  - id: wd6
+    work: works-and-days
+    passage: "805–807"
+    volume: hesiod-hymns
+    pages: [119]
+    topics: [domains]
+    says: >-
+      On the seventh of the mid-month Demeter's holy grain is to be thrown out
+      upon the threshing floor.
+    quotes:
+      - text: "Look about you very carefully and throw out Demeter’s holy grain upon the well-rolled"
+        page: 119
+    names: [Demeter]
+
+silent:
+  - topic: symbols
+    how: "Only grain is called hers (recorded under domains); no animal, plant or object besides."
+  - topic: festivals
+    how: "No line names a feast of Demeter; the days of the Works and Days (765–828) name her grain, not a feast."

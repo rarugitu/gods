@@ -1,0 +1,252 @@
+god: greek/hades
+source: homeric-hymns
+harvested: 2026-12-24
+
+search:
+  - how: "node tools/sources/find.ts greek/hades --source homeric-hymns --content text: 26 hits (14 sure, 12 to read), all read in context. Not the god: Pluto, a playmate of Persephone (2.422, scan page 375); 'loathly Hades' (2.395) and 'the house of Hades' (5.154) are the place. The hits on scan pages 347 (Pluto) and 439 stand in editor's footnotes"
+  - how: "Hymn 2, To Demeter, was read whole (odd scan pages 345–381). In it he is also 'the Son of Cronos, He who has many names' (2.18), which the name map marks under Zeus only"
+  - how: "Also read whole: the English pages 343, 383–407, 421, 433–439, 459–465, 473, 485–495, 499, 503–507, 511–513, 519. The other pages of the hymns were only searched"
+  - how: "Lines inside a page were counted on the facing Greek page of the stored text (the numbers at every fifth line)"
+coverage: full
+unread: ""
+
+passages:
+  - id: ha1
+    passage: "2.1–3"
+    volume: hesiod-hymns
+    pages: [345]
+    topics: [names, consorts, myth]
+    story: abduction-of-persephone
+    says: >-
+      Aidoneus carried off the trim-ankled daughter of Demeter; all-seeing
+      Zeus gave her to him.
+    quotes:
+      - text: "her trim-ankled daughter whom Aidoneus rapt away, given to him by all-seeing Zeus the loud-thunderer"
+        page: 345
+    names: [Aidoneus, Demeter, Zeus]
+    note: "The daughter is Persephone (2.56, scan page 349)."
+
+  - id: ha2
+    passage: "2.4–18"
+    volume: hesiod-hymns
+    pages: [345, 347]
+    topics: [myth, names, symbols, parents]
+    story: abduction-of-persephone
+    says: >-
+      While the girl gathers flowers in a meadow with the daughters of
+      Oceanus, Earth makes a marvellous narcissus grow, by the will of Zeus
+      and to please the Host of Many, as a snare for her. When she reaches for
+      it, the earth yawns in the plain of Nysa and the lord, Host of Many,
+      springs out upon her with his immortal horses: the Son of Cronos, who
+      has many names.
+    quotes:
+      - text: "which Earth made to grow at the will of Zeus and to please the Host of Many, to be a snare"
+        page: 345
+      - text: "the lord, Host of Many"
+        page: 347
+      - text: "sprang out upon her—the Son of Cronos, He who has many names"
+        page: 347
+    names: [Host of Many, Son of Cronos, He who has many names, Earth, Zeus, Nysa]
+    note: "The Host of Many is Aidoneus (2.2). An editor's footnote on scan page 347 says that the Greeks feared to name Pluto directly; it belongs to edition-notes."
+
+  - id: ha3
+    passage: "2.19–32"
+    volume: hesiod-hymns
+    pages: [347]
+    topics: [myth, names, parents, siblings, symbols]
+    story: abduction-of-persephone
+    says: >-
+      He catches her up against her will on his golden car and carries her
+      away lamenting. She calls on her father, the Son of Cronos; only Hecate
+      and Helios hear her. So "that Son of Cronos, of many names", Ruler of
+      Many and Host of Many, bears her away on his immortal chariot by leave
+      of Zeus: his own brother's child, and all unwilling.
+    quotes:
+      - text: "He caught her up reluctant on his golden car and bare her away lamenting."
+        page: 347
+      - text: "that Son of Cronos, of many names, who is Ruler of Many and Host of Many"
+        page: 347
+      - text: "by leave of Zeus on his immortal chariot—his own brother's child and all unwilling"
+        page: 347
+    names: [Son of Cronos, Ruler of Many, Host of Many, Zeus, Hecate, Helios]
+    note: "Two 'Sons of Cronos' stand on this page: the father to whom the girl calls (2.21, 2.27) is Zeus; the one of 2.18 and 2.31–32 is Hades."
+
+  - id: ha4
+    passage: "2.77–81"
+    volume: hesiod-hymns
+    pages: [351]
+    topics: [myth, consorts, siblings, domains]
+    story: abduction-of-persephone
+    says: >-
+      Helios tells Demeter that Zeus gave her daughter to Hades, the girl's
+      father's brother, to be called his wife, and that Hades seized her and
+      took her, loudly crying, in his chariot down to his realm of mist and
+      gloom.
+    quotes:
+      - text: "only cloud-gathering Zeus who gave her to Hades, her father’s brother, to be called his buxom wife"
+        page: 351
+      - text: "And Hades seized her and took her loudly crying in his chariot down to his realm of mist and gloom."
+        page: 351
+    names: [Hades, Zeus]
+
+  - id: ha5
+    passage: "2.82–87"
+    volume: hesiod-hymns
+    pages: [351]
+    topics: [myth, domains, siblings, names]
+    story: division-of-the-world
+    says: >-
+      Helios says that Aidoneus, the Ruler of Many, is no unfitting husband:
+      he is Demeter's own brother, born of the same stock, and has the third
+      share, which he received when division was made at the first; he is lord
+      of those among whom he dwells.
+    quotes:
+      - text: "Aidoneus, the Ruler of Many, is no unfitting husband among the deathless gods for your child, being your own brother and born of the same stock"
+        page: 351
+      - text: "he has that third share which he received when division was made at the first, and is appointed lord of those among whom he dwells"
+        page: 351
+    names: [Aidoneus, Ruler of Many]
+    note: "Helios speaks to Demeter ('Queen Demeter', 2.75). The passage does not say who made the division nor who has the other shares."
+
+  - id: ha6
+    passage: "2.334–346"
+    volume: hesiod-hymns
+    pages: [369]
+    topics: [myth, consorts]
+    story: abduction-of-persephone
+    says: >-
+      Zeus sends Hermes to Erebus to win over Hades with soft words and lead
+      Persephone back to the light. Hermes finds the lord Hades in his house,
+      seated on a couch, and beside him his shy mate, reluctant, because she
+      yearns for her mother.
+    quotes:
+      - text: "he found the lord Hades in his house seated upon a couch, and his shy mate with him, much reluctant, because she yearned for her mother"
+        page: 369
+    names: [the lord Hades, Persephone, Hermes, Slayer of Argus, Zeus, Erebus]
+
+  - id: ha7
+    passage: "2.347–356"
+    volume: hesiod-hymns
+    pages: [371]
+    topics: [myth, domains, appearance, names]
+    story: abduction-of-persephone
+    says: >-
+      Hermes calls him dark-haired Hades, ruler over the departed, and tells
+      him that father Zeus wants Persephone brought from Erebus to the gods,
+      because her mother in her anger means to destroy the tribes of men by
+      keeping the seed hidden.
+    quotes:
+      - text: "Dark-haired Hades, ruler over the departed, father Zeus bids me bring noble Persephone forth"
+        page: 371
+    names: ["Dark-haired Hades, ruler over the departed", Zeus, Persephone, Erebus]
+
+  - id: ha8
+    passage: "2.357–369"
+    volume: hesiod-hymns
+    pages: [371]
+    topics: [myth, consorts, siblings, domains, names]
+    story: abduction-of-persephone
+    says: >-
+      Aidoneus, ruler over the dead, smiles grimly and obeys Zeus. He tells
+      Persephone to go to her mother and to feel kindly towards him: he will
+      be no unfitting husband for her, being own brother to father Zeus.
+      While she is with him she shall rule all that lives and moves and have
+      the greatest rights among the gods, and those who do not appease her
+      with offerings shall be punished for evermore.
+    quotes:
+      - text: "Aidoneus, ruler over the dead, smiled grimly and obeyed the behest of Zeus"
+        page: 371
+      - text: "I shall be no unfitting husband for you among the deathless gods, that am own brother to father Zeus"
+        page: 371
+      - text: "while you are here, you shall rule all that lives and moves and shall have the greatest rights among the deathless gods"
+        page: 371
+    names: ["Aidoneus, ruler over the dead", Zeus, Persephone]
+
+  - id: ha9
+    passage: "2.370–376"
+    volume: hesiod-hymns
+    pages: [371]
+    topics: [myth, symbols]
+    story: abduction-of-persephone
+    says: >-
+      Persephone springs up for joy. He secretly gives her sweet pomegranate
+      seed to eat, so that she may not remain for ever with Demeter. Then
+      Aidoneus the Ruler of Many harnesses his immortal horses to the golden
+      chariot.
+    quotes:
+      - text: "secretly gave her sweet pomegranate seed to eat, taking care for himself that she might not remain continually with grave, dark-robed Demeter"
+        page: 371
+      - text: "Then Aidoneus the Ruler of Many openly got ready his deathless horses beneath the golden chariot."
+        page: 371
+    names: [Aidoneus the Ruler of Many, Persephone, Demeter]
+    note: "Compare 2.411–413 (ha10), where Persephone says that he forced her. Hermes, not Hades, drives the chariot up (2.377–383, scan page 373)."
+
+  - id: ha10
+    passage: "2.411–413"
+    volume: hesiod-hymns
+    pages: [375]
+    topics: [myth, variant]
+    story: abduction-of-persephone
+    says: >-
+      Persephone tells her mother that he secretly put a pomegranate seed in
+      her mouth and forced her to taste it against her will.
+    quotes:
+      - text: "he secretly put in my mouth sweet food, a pomegranate seed, and forced me to taste against my will"
+        page: 375
+    names: []
+    note: "Variant within the hymn: at 2.371–374 (ha9) the poet says only that he secretly gave her the seed. 'He' is Hades: Demeter has asked 'by what trick did the strong Host of Many beguile you?' (2.404, scan page 373)."
+
+  - id: ha11
+    passage: "2.414–432"
+    volume: hesiod-hymns
+    pages: [375]
+    topics: [myth, names]
+    story: abduction-of-persephone
+    says: >-
+      Persephone tells how he carried her off by the deep plan of her father,
+      the Son of Cronos: as she plucked the narcissus among her companions the
+      earth parted, and the strong lord, the Host of Many, sprang out and bore
+      her away unwilling beneath the earth in his golden chariot.
+    quotes:
+      - text: "there the strong lord, the Host of Many, sprang forth and in his golden chariot he bore me away, all unwilling, beneath the earth"
+        page: 375
+    names: ["the strong lord, the Host of Many", Son of Cronos]
+
+  - id: ha12
+    passage: "2.445–447"
+    volume: hesiod-hymns
+    pages: [377]
+    topics: [myth]
+    story: abduction-of-persephone
+    says: >-
+      Zeus agrees that Demeter's daughter shall go down to darkness and gloom
+      for the third part of the year and live for two parts with her mother
+      and the other gods.
+    quotes:
+      - text: "agreed that her daughter should go down for the third part of the circling year to darkness and gloom, but for the two parts should live with her mother"
+        page: 377
+    names: []
+    note: "Demeter says the same at 2.398–400: whoever has eaten below must go back for a third part of the seasons (scan page 373). Hades is not named in these lines. Hyginus gives half a year (evidence/greek/zeus/hyginus.yaml, f146b)."
+
+  - id: ha13
+    passage: "4.572–573"
+    volume: hesiod-hymns
+    pages: [461]
+    topics: [other]
+    says: >-
+      Zeus commands that Hermes only shall be the appointed messenger to
+      Hades, who takes no gift but shall give him no mean prize.
+    quotes:
+      - text: "he only should be the appointed messenger to Hades, who, though he takes no gift, shall give him no mean prize"
+        page: 461
+    names: [Hades, Hermes]
+
+silent:
+  - topic: birth
+    how: "He is called Son of Cronos; no hymn tells of his birth. His mother is not named with him."
+  - topic: children
+    how: "No hit gives him a child."
+  - topic: worship
+    how: "No temple, rite or sacrifice of his own: the offerings of 2.367–369 are Persephone's."
+  - topic: festivals
+    how: "No hit names a festival."

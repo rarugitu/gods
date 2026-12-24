@@ -1,0 +1,46 @@
+god: greek/demeter
+source: odyssey
+harvested: 2026-12-24
+
+search:
+  - how: "node tools/sources/find.ts greek/demeter --source odyssey --content text: 1 hit (odyssey-1, scan page 203), read in context. The book's own index of names gives no other place (sources/names/odyssey.json)"
+  - how: "The English pages were searched for Ceres and Deo too: nothing"
+coverage: full
+unread: ""
+
+passages:
+  - id: o1
+    passage: "5.125–128"
+    volume: odyssey-1
+    pages: [203]
+    topics: [myth, consorts]
+    story: demeter-and-iasion
+    says: >-
+      Fair-tressed Demeter, yielding to her passion, lay in love with Iasion
+      in the thrice-ploughed fallow land. Zeus soon knew of it and killed him
+      with his thunderbolt.
+    quotes:
+      - text: "when fair-tressed Demeter, yielding to her passion, lay in love with"
+        page: 203
+      - text: "in the thrice-ploughed fallow land, Zeus was not long without knowledge thereof, but smote him with his bright thunder-bolt and slew him"
+        page: 203
+    names: [fair-tressed Demeter, Zeus]
+    note: "Calypso speaks to Hermes, as an example of how the gods begrudge goddesses the love of mortal men. The stored text prints 'lasion' for Iasion."
+
+silent:
+  - topic: parents
+    how: "The one passage names no parent."
+  - topic: siblings
+    how: "The one passage names no brother or sister."
+  - topic: children
+    how: "The one passage names no child of Demeter and Iasion. Persephone is 'the daughter of Zeus' at 11.217 (scan page 423), without a mother."
+  - topic: domains
+    how: "The one passage does not say what she rules; the scene is a ploughed field."
+  - topic: symbols
+    how: "Nothing in the one passage."
+  - topic: birth
+    how: "Nothing in the one passage."
+  - topic: worship
+    how: "Nothing in the one passage."
+  - topic: festivals
+    how: "Nothing in the one passage."

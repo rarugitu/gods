@@ -1,0 +1,133 @@
+god: greek/hestia
+source: homeric-hymns
+harvested: 2026-12-24
+
+search:
+  - how: "node tools/sources/find.ts greek/hestia --source homeric-hymns --content text: 11 hits on scan pages 463, 505, 511 and 513 (hesiod-hymns), all read in context; one stands in an editor's footnote (463), four in headings"
+  - how: "Hymns 24 and 29, To Hestia, were read whole, and lines 1–52 of hymn 5, To Aphrodite (scan pages 463, 465)"
+  - how: "Also read whole: the English pages 343–407, 421, 433–439, 459–461, 473, 485–495, 499, 503, 507, 519; Hestia is not in them. The other pages of the hymns were only searched"
+  - how: "Lines inside a page were counted on the facing Greek page of the stored text"
+coverage: full
+unread: ""
+
+passages:
+  - id: he1
+    passage: "5.21–23"
+    volume: hesiod-hymns
+    pages: [463]
+    topics: [birth, parents, names]
+    says: >-
+      The pure maiden Hestia does not love Aphrodite's works. She was the
+      first-born child of wily Cronos and the youngest too, by the will of
+      Zeus.
+    quotes:
+      - text: "Nor yet does the pure maiden Hestia love Aphrodite’s works. She was the first-born child of wily Cronos and youngest too"
+        page: 463
+    names: [pure maiden Hestia, Cronos, Zeus, Aphrodite]
+    note: "The hymn does not say how she can be both; an editor's footnote on the page explains it from Hesiod (it belongs to edition-notes). She is one of three whose hearts Aphrodite cannot bend, with Athene and Artemis (5.7–20)."
+
+  - id: he2
+    passage: "5.24–28"
+    volume: hesiod-hymns
+    pages: [465]
+    topics: [myth]
+    story: hestias-oath
+    says: >-
+      Poseidon and Apollo both sought to marry her. She was wholly unwilling
+      and stubbornly refused; touching the head of father Zeus she swore a
+      great oath to be a maiden all her days, and it has been fulfilled.
+    quotes:
+      - text: "Poseidon and Apollo sought to wed. But she was"
+        page: 465
+      - text: "she, that fair goddess, sware a great oath which has in truth been fulfilled, that she would be a maiden all her days"
+        page: 465
+    names: [Poseidon, Apollo, Zeus]
+    note: "'She' is Hestia (5.21–22, scan page 463)."
+
+  - id: he3
+    passage: "5.29–32"
+    volume: hesiod-hymns
+    pages: [465]
+    topics: [myth, domains, worship]
+    story: hestias-oath
+    says: >-
+      Instead of marriage Zeus the Father gave her a high honour: she has her
+      place in the midst of the house and the richest portion. In all the
+      temples of the gods she has a share of honour, and among all mortal men
+      she is chief of the goddesses.
+    quotes:
+      - text: "So Zeus the Father gave her an high honour instead of marriage, and she has her place in the midst of the house and has the richest portion."
+        page: 465
+      - text: "In all the temples of the gods she has a share of honour"
+        page: 465
+      - text: "mortal men she is chief of the goddesses"
+        page: 465
+    names: [Zeus the Father]
+    note: "'She' is Hestia (5.21–22, scan page 463)."
+
+  - id: he4
+    passage: "24.1–5"
+    volume: hesiod-hymns
+    pages: [505]
+    topics: [domains, worship, appearance]
+    says: >-
+      Hestia tends the holy house of the lord Apollo at goodly Pytho, with
+      soft oil always dripping from her locks. The singer asks her to come
+      into this house, of one mind with Zeus the all-wise, and to bestow grace
+      on the song.
+    quotes:
+      - text: "Hestia, you who tend the holy house of the lord Apollo, the Far-shooter at goodly Pytho, with soft oil dripping ever from your locks"
+        page: 505
+      - text: "come now into this house, come, having one mind with Zeus the all-wise"
+        page: 505
+    names: [Hestia, Apollo, Pytho, Zeus]
+
+  - id: he5
+    passage: "29.1–6"
+    volume: hesiod-hymns
+    pages: [511]
+    topics: [domains, worship]
+    says: >-
+      Hestia has gained an everlasting abode and the highest honour in the
+      dwellings of all, gods and men. Without her mortals hold no banquet
+      where sweet wine is not poured in offering to her both first and last.
+    quotes:
+      - text: "in the high dwellings of all, both deathless gods and men who walk on earth, you have gained an everlasting abode and highest honour"
+        page: 511
+      - text: "without you mortals hold no banquet,—where one does not duly pour sweet wine in offering to Hestia both first and last"
+        page: 511
+    names: [Hestia]
+
+  - id: he6
+    passage: "29.7–14"
+    volume: hesiod-hymns
+    pages: [511, 513]
+    topics: [domains, names, parents, other]
+    says: >-
+      The hymn calls on Hermes, the Slayer of Argus, together with Hestia, the
+      worshipful and dear: they are to dwell in this house in friendship, for
+      they know the noble actions of men and aid their wisdom and strength.
+      She is greeted as Daughter of Cronos.
+    quotes:
+      - text: "be favourable and help us, you and Hestia, the worshipful and dear"
+        page: 511
+      - text: "dwell in this glorious house in friendship together"
+        page: 513
+      - text: "Hail, Daughter of Cronos, and you also, Hermes"
+        page: 513
+    names: [Hestia, Daughter of Cronos, Hermes, Slayer of Argus]
+    note: "The edition prints line 10 before line 9 (sources/passages/checks/homeric-hymns.md)."
+
+silent:
+  - topic: siblings
+    how: "Cronos is her father and Zeus is named as 'father Zeus'; no line calls any god her brother or sister. Her mother is not named."
+  - topic: consorts
+    how: "None: she swears to remain a maiden (5.26–28)."
+  - topic: children
+    how: "None: she swears to remain a maiden (5.26–28)."
+  - topic: symbols
+    how: "No hit gives her an animal, a plant or an object. The English of these hymns does not print the word hearth."
+  - topic: festivals
+    how: "No hit names a festival."
+  - topic: variant
+    how: "The passages do not disagree; that she is first-born and youngest stands in one sentence (5.22–23)."
