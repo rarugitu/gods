@@ -20,8 +20,8 @@ description: Step 2 of the content chain. Writes the English page of a god, and 
 ## Steps
 
 1. **Choose.** From the overview, take the stories in which the god is the actor and which the best sources tell. Fill the template of the guide's section 4 within its targets. A thin, exact page beats a rich, shaky one.
-2. **Read the page itself.** For every passage you cite, read the stored text around it. The Harvester's `says` is a finding aid, not your source.
-3. **Write** one statement per sentence, each with the citation of the highest-ranked source that says it: `source`, `work`, `passage`, `volume`, `pages` and the quotes that carry the words, copied from the evidence. English texts only. No `check:`, no `approvals`.
+2. **Read the page itself.** A passage you need and the evidence lacks may be cited; list it in the report, so that the evidence is supplemented. For every passage you cite, read the stored text around it. The Harvester's `says` is a finding aid, not your source.
+3. **Write** one statement per sentence, each with the citation of the highest-ranked source that says it: `source`, `work`, `passage`, `volume`, `pages` and the quotes that carry the words, copied from the evidence. A quote cannot run over a printed line number or a page head: take two. An editor's index of names counts as `edition-notes`. English texts only. No `check:`, no `approvals`.
 4. **Variants** where sources disagree (guide, section 7).
 5. **Glossary entries** for what the reader needs (guide, section 4.4), in `content/glossary/`. Look first whether the entry exists. An approved entry is not changed: propose an added sentence in the report. Every new entry is linked from the page, in a sentence or as the `ref` of a relative or a symbol: an entry without a link is on no sheet and earns a warning.
 6. **Data** the page needs and the lists lack (a domain, a kind of relation): add it to the file in `content/data/`, with a Polish label, and name it in the report.
@@ -30,7 +30,7 @@ description: Step 2 of the content chain. Writes the English page of a god, and 
 
 ## By pantheon
 
-- **Roman:** which page a passage of Virgil or Ovid belongs to is decided by the three rules in the guide's section 8. Whether a listed Greek work tells the story too is looked up, not remembered: in `evidence/greek/` (`grep -rn 'story: ' evidence/greek`), and otherwise with `find.ts` for the Greek gods of the story in sources 1 to 7. This search only sorts; nothing is cited from it. A shared myth is one sentence with a link to the Greek page (section 4.2); put these sentences together in one last block of `myths`. _(place assumed)_ If the Greek page exists, take only myths that it tells: the sentence says that they are told there. _(assumed)_ A link leads to the page as a whole. If the Greek page is not there yet, name it all the same and list the myths in the report, for whoever drafts it.
+- **Roman:** which page a passage of Virgil or Ovid belongs to is decided by the three rules in the guide's section 8. Whether a listed Greek work tells the story too is looked up, not remembered: in `evidence/greek/` (`grep -rn 'story: ' evidence/greek`), and otherwise with `find.ts` for the Greek gods of the story in sources 1 to 7. This search only sorts; nothing is cited from it. Prefer Ovid, Virgil and Livy to Hyginus for the relatives, and Miller's index of the _Metamorphoses_ (`edition-notes`) where they only say "father". A shared myth is one sentence of about 20 words with a link to the Greek page (section 4.2), so three fit beside three Roman stories; put these sentences together in one last block of `myths`. _(place assumed)_ If the Greek page exists, take only myths that it tells: the sentence says that they are told there. _(assumed)_ A link leads to the page as a whole. If the Greek page is not there yet, name it all the same and list the myths in the report, for whoever drafts it.
 - **Norse:** a claim that rests on `prose-edda` is written only if the entry's note says that the cross-check agrees. If it disagrees or was not found, leave it out and report it. Much of the _Poetic Edda_ is speech: name the speaker. Where `saxo` or `heimskringla` tells of the god as a man or a king, that is their version: name the source in the sentence. Nothing of Genzmer's stanzas (`.claude/skills/harvest/sources.md`).
 - **Names:** the page's own name, whatever the book prints (guide, sections 8 and 12).
 
@@ -39,6 +39,8 @@ description: Step 2 of the content chain. Writes the English page of a god, and 
 The first draft of the pilot claimed slightly more than its lines in many places. Read each sentence beside its quotes, as the Checker will:
 
 - [ ] Who "he", "she" or "they" is stands in the cited lines. If they print only "the father" or "his son", a second quote or citation gives the nearest line with the name.
+- [ ] In the summary and the relatives, the cited lines name the god: "the Father of men and gods" or "I" is not enough.
+- [ ] A riddle or a bargain has its question, a battle its outcome.
 - [ ] One statement per sentence. Two verbs with two facts are two sentences.
 - [ ] Every number, "first", "alone", "all" and "some" is in the lines, in that strength; none of theirs that matters is lost.
 - [ ] What a character says is given as that character's words: `In the *Iliad*, Poseidon says that …`.
@@ -64,7 +66,7 @@ You write the page, `content/glossary/**` and additions to `content/data/*.yaml`
 
 ## Must pass
 
-`node tools/content/validate.ts` without problems, and `node tools/content/check.ts` with 0 errors; every warning and note read and answered (`passage-approximate` means: look at the page). In a revision `verdict-stale` is expected for the changed sentences.
+`npx prettier --check` on your files; `node tools/content/validate.ts` without problems, and `node tools/content/check.ts` with 0 errors (the missing image and the missing Polish are notes at this step); every warning and note read and answered (`passage-approximate` means: look at the page). In a revision `verdict-stale` is expected for the changed sentences.
 
 ## Report
 
