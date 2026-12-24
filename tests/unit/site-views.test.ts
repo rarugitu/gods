@@ -508,6 +508,32 @@ test("the draft build says what each file on a page lacks", () => {
   );
 });
 
+test("a list shows of each god the original form, the domains and the smallest artwork", () => {
+  const [testus, testia, sisters] = listedPages(
+    [
+      god("testian/testus"),
+      god("testian/testia"),
+      god("testian/sample-sisters"),
+    ],
+    options("draft", "en"),
+  );
+  assert.deepEqual(testus?.original, { text: "Τέστος", lang: "grc" });
+  assert.deepEqual(testus.domains, [
+    { id: "trials", label: "Trials" },
+    { id: "lamps", label: "Lamps" },
+  ]);
+  assert.equal(testus.pantheon, "testian");
+  assert.deepEqual(testus.image, {
+    src: "/images/testus-statue.480.webp",
+    width: 480,
+    height: 600,
+    aiGenerated: false,
+  });
+  assert.equal(testia?.image?.aiGenerated, true);
+  assert.equal(sisters?.image, null);
+  assert.equal(sisters.group, true);
+});
+
 test("the table of drafts has every file with its state in each language", () => {
   const rows = statusRows(model, "pl", allDocs(model), (doc) =>
     pathOf(doc, "pl"),
@@ -599,4 +625,67 @@ test("a symbol with an entry leads to it, a symbol without one is plain", () => 
   };
   assert.equal(inRelease({}), "/en/glossary/#mock-mountain");
   assert.equal(inRelease({ approvals: {} }), null);
+});
+
+test("an entry names the pages and the entries that lead to it", () => {
+  const uses = (state: SiteState, lang: string, source = model) =>
+    Object.fromEntries(
+      glossaryView(
+        [...source.glossary.values()].filter(
+          (entry) => state === "draft" || entry.id === "mock-mountain",
+        ),
+        { ...options(state, lang), model: source },
+      ).entries.map((entry) => [
+        entry.id,
+        [...entry.usedOn, ...entry.usedIn].map(
+          (use) => `${use.title}: ${use.path}`,
+        ),
+      ]),
+    );
+  // The public page of the public entry, and no draft.
+  const released = uses("released", "en")["mock-mountain"] ?? [];
+  assert.ok(released.includes("Testus: /en/testian/testus/"));
+  const publicPaths = new Set([
+    "/en/testian/testus/",
+    "/en/testian/sample-sisters/",
+    "/en/about/",
+    "/en/",
+  ]);
+  for (const use of released) {
+    assert.ok(publicPaths.has(use.split(": ")[1] ?? ""), use);
+  }
+  // Every reference is there in the draft, resolved for the language.
+  const draft = uses("draft", "pl");
+  assert.ok(
+    draft["spark-jar"]?.some((use) => use.endsWith("/pl/testian/testus/")),
+  );
+  // Two pages of one name are told apart by their pantheon.
+  const renamed = new Map(model.gods);
+  const sisters = god("testian/sample-sisters");
+  const other = god("mockish/testus");
+  const claims = sisters.summary ?? [];
+  renamed.set("mockish/testus", {
+    ...other,
+    summary: [
+      ...(other.summary ?? []),
+      ...claims.slice(0, 1).map((claim) => ({
+        ...claim,
+        text: {
+          en: "See [[glossary:mock-mountain|it]].",
+          pl: "Zobacz [[glossary:mock-mountain|to]].",
+        },
+      })),
+    ],
+  });
+  const both = uses("draft", "en", { ...model, gods: renamed })[
+    "mock-mountain"
+  ];
+  assert.ok(
+    both?.includes("Testus (Testian): /en/testian/testus/"),
+    both?.join(),
+  );
+  assert.ok(
+    both?.includes("Testus (Mockish): /en/mockish/testus/"),
+    both?.join(),
+  );
 });

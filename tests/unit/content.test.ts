@@ -2114,6 +2114,7 @@ test("the code names no pantheon and no language", () => {
           (folder.endsWith("content") ||
             name.startsWith("content") ||
             name.startsWith("review") ||
+            name === "sources-page.ts" ||
             name === "scan-links.ts"),
       )
       .map((name) => join(folder, name)),
@@ -2121,6 +2122,7 @@ test("the code names no pantheon and no language", () => {
   assert.ok(files.length >= 6, `found only ${files.length} files`);
   for (const name of [
     "content-fingerprint.ts",
+    "sources-page.ts",
     "review-parts.ts",
     "review-claims.ts",
     "review-language.ts",

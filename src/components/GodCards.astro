@@ -1,0 +1,69 @@
+---
+// The gods of a list, each with its artwork, name, original form and
+// domains. The whole card leads to the page of the god, where the sources of
+// the domains and the label of the artwork are; the artwork here says
+// nothing that the name does not, so it has no text of its own.
+//
+// The `data-` attributes are for the filters (public/scripts/browse.js).
+import { textsFor } from "../lib/i18n-texts.ts";
+import { href } from "../lib/site.ts";
+import type { Language } from "../lib/site.ts";
+import type { ListedPage } from "../lib/views.ts";
+
+interface Props {
+  items: readonly ListedPage[];
+  language: Language;
+  /** False for a list below the first screen: its images can wait. */
+  first?: boolean;
+}
+
+const { items, language, first = true } = Astro.props;
+const texts = textsFor(language);
+/** The first row on a desktop. */
+const FIRST_ROW = 5;
+---
+
+<ul class="god-cards">
+  {items.map((item, index) => (
+    <li
+      class="god-card"
+      data-item
+      data-pantheon={item.pantheon}
+      data-domain={item.domains.map((domain) => domain.id).join(" ")}
+    >
+      <div class="god-card-art">
+        {item.image !== null && (
+          <img
+            src={href(item.image.src)}
+            width={item.image.width}
+            height={item.image.height}
+            alt=""
+            loading={first && index < FIRST_ROW ? undefined : "lazy"}
+          />
+        )}
+      </div>
+      <p class="god-card-name">
+        <a href={href(item.path)}>{item.name}</a>
+        {item.group && <span class="muted"> ({texts.page.group})</span>}
+        {item.draft && " "}
+        {item.draft && <span class="draft-mark">{texts.draft.label}</span>}
+      </p>
+      {item.original !== null && (
+        <p class="god-card-original" lang={item.original.lang}>
+          {item.original.text}
+        </p>
+      )}
+      {item.domains.length > 0 && (
+        <p class="god-card-domains">
+          <span class="visually-hidden">{texts.page.domains}: </span>
+          {item.domains.map((domain) => domain.label).join(", ")}
+        </p>
+      )}
+      {item.image?.aiGenerated && (
+        <p class="god-card-domains">
+          <strong class="ai-label">{texts.image.aiGenerated}</strong>
+        </p>
+      )}
+    </li>
+  ))}
+</ul>

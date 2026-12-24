@@ -164,6 +164,36 @@ A source needs its entry before the first page cites it. An entry needs at least
 
 **What an entry cannot say.** Nothing about the language of the translation. So a citation cannot mark a translation as English or Polish, or name the editor of one volume among the editors' notes. The content guide proposes both (`CONTENT-GUIDE.md`, sections 11 and 17); each needs an extension of this file's format and is not built.
 
+### `sources-page.yaml`: the texts of the Sources page
+
+The page `/<lang>/sources/` prints the rows of [`SOURCES.md`](SOURCES.md) in their order. That file stays the authority, and it is written in one language. This one holds what the page needs besides. It is optional: without it the site has no Sources page. Its format and its rules are in `tools/lib/sources-page.ts`.
+
+```yaml
+writtenIn: en # the language of SOURCES.md: its own words are printed there and never repeated here
+limits: { died: 1955, published: 1930 } # the last years the public-domain rule allows
+intro: # before the list
+  - title: { en: "…", pl: "…" } # optional
+    text: # paragraphs
+      - { en: "… died in {diedLimit} or earlier …", pl: "…" }
+notes: [ … ] # after the list, in the same form
+basis:
+  dates: { en: "… {died} … {published} …", pl: "…" } # {died}, {published}: the last years of the row
+  own: # for a source whose row does not give both years, or that needs more words
+    smith: { en: "…", pl: "…" }
+providers: { archive.org: Internet Archive, polona: Polona }
+languages:
+  Latin: { tag: la, label: { pl: łaciński } } # a name in the column "Language"
+cells: # the translation of every other cell, under the words of the cell
+  "Homer, *Iliad*":
+    pl: "Homer, *Iliada*"
+```
+
+**A cell of `SOURCES.md` that changes has no translation any more**, and the format check and every build stop until it has one: the page cannot go on saying the old thing. An entry for a cell that is no longer there is an error too. A translation has the numbers of its cell and names the same people with their years, the author and title are those of `sources.yaml`, and a number in any other text of the file must stand in `SOURCES.md`. No source may break the limits. The names of pantheons come from `pantheons.yaml`; a cell that only names people and years needs no translation.
+
+`tools/check/sources-page.ts` then compares the built page with `SOURCES.md`, row by row: every source, order, rank, title, translator, year and link.
+
+These texts carry no approval, like the labels of the other data files.
+
 ## 5. Texts, sentences and citations
 
 ### Texts in every language
@@ -237,6 +267,7 @@ Targets:
 | `zeus` | The same, in the pantheon of the file the sentence is in. Only in a god or group page and in the introduction of a pantheon |
 | `glossary:typhon` | A glossary entry |
 | `page:about` | A plain page |
+| `page:sources`, `page:glossary` | The Sources page and the glossary, which the site makes itself: a link while the build has the page, the plain words otherwise. No plain page can have one of these ids |
 | `https://…` | An outside address |
 
 **The words are always given**, because they are what the reader sees: the name in the right case (`[[testus|Testusa]]`), or other words entirely. So a page **may name a god who has no page yet**: `[[nulla|Nulla]]` shows "Nulla" as plain text today and becomes a link on the day `nulla.yaml` exists, with no change to this file. The format check lists such references as notes ("does not exist yet"), not as problems; a mistyped id shows up in that list. The pantheon of a target must exist.
@@ -558,7 +589,7 @@ approvals: { … }
 | `home` | `/<lang>/` | one |
 | `pantheon` | `/<lang>/<pantheon>/`: the introduction to that mythology | one per pantheon |
 | `page` | `/<lang>/<id>/` | any |
-| `not-found` | none: the page shown for an address that does not exist | one |
+| `not-found` | none: the page shown for an address that does not exist, in every language at once. Until the file may be shown, the interface texts stand in for it | one |
 
 **`subject` decides whether citations are needed.** It is a field, not a list in the code:
 
@@ -767,7 +798,7 @@ Two lists are notes, not problems: files that are not written in every language 
 
 **Another default language** is a different matter. The fingerprint of the default language covers the evidence (section 10), so moving `default: true` changes the fingerprints of every file with citations in both languages concerned: those approvals become stale, and the files are checked and approved again, the new default language claim by claim.
 
-Neither a pantheon nor a language takes a change to the code. A test does both on the sample content (`tests/unit/content.test.ts`: `extended/` laid over `sample/`), and another fails if the code of the content tools (`tools/lib/content*.ts`, `tools/lib/review*.ts`, `tools/lib/scan-links.ts`, `tools/content/`) names a pantheon, a domain, a kind of relation or a language of the site, by its code or by its name.
+Neither a pantheon nor a language takes a change to the code. A test does both on the sample content (`tests/unit/content.test.ts`: `extended/` laid over `sample/`), and another fails if the code of the content tools (`tools/lib/content*.ts`, `tools/lib/review*.ts`, `tools/lib/scan-links.ts`, `tools/lib/sources-page.ts`, `tools/content/`) names a pantheon, a domain, a kind of relation or a language of the site, by its code or by its name.
 
 ## 13. For code
 
@@ -784,7 +815,7 @@ assertNoProblems(model); // throws a ContentError that lists every problem
 
 | Need | Use |
 |---|---|
-| The lists | `model.languages`, `defaultLanguage`, `pantheons`, `domains`, `relations`, `glossaryKinds`, `foreignLanguages`, `licences`, `sectionKinds`, `sourceGroups`, `sourceLabels`, `sources` |
+| The lists | `model.languages`, `defaultLanguage`, `pantheons`, `domains`, `relations`, `glossaryKinds`, `foreignLanguages`, `licences`, `sectionKinds`, `sourceGroups`, `sourceLabels`, `sources`, `sourcesPage` |
 | The files | `model.gods` (by `<pantheon>/<id>`), `glossary`, `images`, `plainPages` (by id); `docByKey`, `allDocs`, `pagesOfPantheon`, `introductionOf` |
 | Languages of a file | `languagesOf`, `missingLanguages` |
 | Addresses and links | `pathOf`, `resolveInline`, `resolveRef`, `parseInline`, `inlineToPlain` |

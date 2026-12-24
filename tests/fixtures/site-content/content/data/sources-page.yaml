@@ -1,0 +1,47 @@
+# Invented texts of the Sources page.
+writtenIn: en
+
+limits:
+  died: 1902
+  published: 1892
+
+intro:
+  - text:
+      - en: Every sentence of the fixture rests on one of these invented books.
+        pl: Każde zdanie próbki opiera się na jednej z tych zmyślonych książek.
+      - en: They are listed because of the invented limits {diedLimit} and {publishedLimit}.
+        pl: Są na liście ze względu na zmyślone granice {diedLimit} i {publishedLimit}.
+
+notes:
+  - title: { en: A note on titles, pl: Uwaga o tytułach }
+    text:
+      - en: The {{la|lucerna}} of *The Lamps* is a lamp.
+        pl: "{{la|Lucerna}} z dzieła *Lampy* to lampa."
+
+basis:
+  dates:
+    en: "Died by {died} (limit: {diedLimit}), published by {published} (limit: {publishedLimit})."
+    pl: "Śmierć do {died} (granica: {diedLimit}), wydanie do {published} (granica: {publishedLimit})."
+  own:
+    handbook:
+      en: This basis has words of its own.
+      pl: Ta podstawa ma własne słowa.
+
+providers:
+  archive.org: Internet Archive
+  polona: Polona
+
+languages:
+  English: { tag: en, label: { pl: angielski } }
+  Polish: { tag: pl, label: { pl: polski } }
+  Latin: { tag: la, label: { pl: łaciński } }
+
+cells:
+  "Testor, *The Trials* and *The Lamps*":
+    pl: "Testor, *Próby* i *Lampy*"
+  "*Ballada o próbach*":
+    pl: "*Ballada o próbach*"
+  "M. Mock, *Handbook of Invented Gods*":
+    pl: "M. Mock, {{en|Handbook of Invented Gods}}"
+  "*Fragmenta ficta*":
+    pl: "{{la|Fragmenta ficta}}"

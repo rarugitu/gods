@@ -17,6 +17,7 @@ import {
   checkFileSet,
   checkNoDraftMarks,
   checkReleased,
+  checkSearchIndexes,
   digestOf,
   draftMarksOf,
   fileOfPath,
@@ -35,6 +36,7 @@ import {
 import type { PublicCheckOptions } from "../../tools/check/built-site.ts";
 import { allDocs, docByKey, loadContent } from "../../tools/lib/content.ts";
 import { servedBytes, servedImage } from "../../tools/lib/images.ts";
+import type { SearchEntry } from "../../tools/lib/search-index.ts";
 
 const model = loadContent(
   join(process.cwd(), "tests", "fixtures", "site-content"),
@@ -273,7 +275,8 @@ test("public is: approved in every language, the image too", async () => {
       "page:home",
     ],
   );
-  const { pages, images } = await releasedFiles(model);
+  const { pages, images, indexes } = await releasedFiles(model);
+  assert.deepEqual(indexes, ["search/en.json", "search/pl.json"]);
   assert.deepEqual(
     { pages, images: [...images.keys()] },
     {
@@ -281,14 +284,20 @@ test("public is: approved in every language, the image too", async () => {
         "404.html",
         "en/about/index.html",
         "en/glossary/index.html",
+        "en/gods/index.html",
         "en/index.html",
+        "en/search/index.html",
+        "en/sources/index.html",
         "en/testian/index.html",
         "en/testian/sample-sisters/index.html",
         "en/testian/testus/index.html",
         "index.html",
         "pl/about/index.html",
         "pl/glossary/index.html",
+        "pl/gods/index.html",
         "pl/index.html",
+        "pl/search/index.html",
+        "pl/sources/index.html",
         "pl/testian/index.html",
         "pl/testian/sample-sisters/index.html",
         "pl/testian/testus/index.html",
@@ -336,6 +345,7 @@ test("before the release any other file fails: an image, a data file, a search i
     "images/umbra-shade.480.webp",
     "images/unknown.webp",
     "search-index.json",
+    "search/en.json",
     "sitemap.xml",
     "_astro/page.abc.js",
   ]) {
@@ -459,12 +469,41 @@ test("a public build with a mark of the draft preview fails", () => {
   assert.deepEqual(messages(checkNoDraftMarks(site(COMING_SOON))), []);
 });
 
+/** What the search finds on the released site of the fixture. */
+const searched = (
+  lang: string,
+  change: (path: string) => Partial<SearchEntry> = () => ({}),
+): SearchEntry[] =>
+  [
+    "testian/testus/",
+    "testian/sample-sisters/",
+    "testian/",
+    "glossary/#mock-mountain",
+    "about/",
+  ].map((path) => ({
+    path: `/${lang}/${path}`,
+    name: "Numina",
+    about: [],
+    names: [],
+    facts: [],
+    text: [],
+    ...change(path),
+  }));
+const INDEXES: Readonly<Record<string, string>> = {
+  "search/en.json": JSON.stringify(searched("en")),
+  "search/pl.json": JSON.stringify(searched("pl")),
+};
+
 /** A released site of the fixture: every expected file, each with words of its own. */
 async function releasedSite(
   extra: Readonly<Record<string, string | Buffer>> = {},
 ): Promise<string> {
   const expected = await releasedFiles(model);
-  const files: Record<string, string | Buffer> = { ...COMING_SOON, ...STATUE };
+  const files: Record<string, string | Buffer> = {
+    ...COMING_SOON,
+    ...STATUE,
+    ...INDEXES,
+  };
   for (const file of expected.pages) {
     files[file] = page("Testus", file === "404.html" ? NOINDEX : "");
   }
@@ -480,7 +519,7 @@ test("after the release the pages of public files pass, and a name may be plain 
   });
   const result = await checkReleased(directory, model, OPTIONS);
   assert.deepEqual(messages(result.problems), []);
-  assert.equal(result.pages, 14);
+  assert.equal(result.pages, 20);
   assert.ok(result.needles > 20);
 });
 
@@ -599,7 +638,11 @@ test("after the release another picture under the name of a public image fails",
 
 test("after the release a missing public page fails", async () => {
   const expected = await releasedFiles(model);
-  const files: Record<string, string | Buffer> = { ...COMING_SOON, ...STATUE };
+  const files: Record<string, string | Buffer> = {
+    ...COMING_SOON,
+    ...STATUE,
+    ...INDEXES,
+  };
   for (const file of expected.pages)
     files[file] = page("x", file === "404.html" ? NOINDEX : "");
   delete files["pl/testian/testus/index.html"];
@@ -800,6 +843,8 @@ test("the file set allows stylesheets, public files and expected images, and not
     "scripts/language-redirect.js": "x",
     "images/a.png": "x",
     "images/b.png": "x",
+    "search/en.json": "x",
+    "search/de.json": "x",
   });
   assert.deepEqual(
     messages(
@@ -810,11 +855,159 @@ test("the file set allows stylesheets, public files and expected images, and not
           images: new Map([
             ["images/a.png", digestOf(join(directory, "images/a.png"))],
           ]),
+          indexes: ["search/en.json"],
         },
         OPTIONS,
       ),
     ).map((line) => line.split(":")[0]),
-    ["_astro/a.js", "_astro/deep/a.css", "images/b.png"],
+    ["_astro/a.js", "_astro/deep/a.css", "images/b.png", "search/de.json"],
   );
   assert.deepEqual(findTexts(directory, []), []);
+});
+
+test("a JSON file is searched with its escapes read, and across its texts", () => {
+  const source = String.raw`{"a":["He said \"yes\" to Pr\u00f3bka,"],"b":"and left."}`;
+  const texts = searchableTexts("search/en.json", source);
+  assert.ok(texts.some((text) => holdsText(text, 'He said "yes" to Próbka,')));
+  assert.ok(
+    texts.some((text) => holdsText(text, "to Próbka, b and left.")),
+    "the names of the fields are part of it",
+  );
+  // What is no JSON is searched as written.
+  assert.ok(
+    searchableTexts("x.json", "{Umbra").some((text) =>
+      holdsText(text, "Umbra"),
+    ),
+  );
+});
+
+test("before the release a text of the content in an index fails, however it is written", () => {
+  const directory = site({
+    ...COMING_SOON,
+    "search/en.json": String.raw`[{"name":"\u0055mbra"}]`,
+  });
+  const problems = messages(
+    checkComingSoon(directory, model, OPTIONS).problems,
+  );
+  assert.ok(
+    problems.some((problem) =>
+      /^search\/en\.json: holds a text of mockish\/umbra.*"Umbra"/.test(
+        problem,
+      ),
+    ),
+    problems.join(" | "),
+  );
+});
+
+test("after the release an index of public texts passes, names and quotes included", async () => {
+  const directory = await releasedSite({
+    "search/pl.json": JSON.stringify(
+      searched("pl", (path) =>
+        path === "testian/testus/"
+          ? {
+              name: "Testus",
+              names: [["Polski", "Τέστος", "grc"]],
+              text: [
+                [
+                  "Ponowne zapalenie lampy",
+                  "[Testus], pierwszy z bogów prób, strzegł lampy",
+                ],
+              ],
+            }
+          : {},
+      ),
+    ),
+  });
+  assert.deepEqual(
+    messages((await checkReleased(directory, model, OPTIONS)).problems),
+    [],
+  );
+});
+
+test("after the release a sentence that is not public fails in an index", async () => {
+  const sentence = "Umbra jest atrapowym bogiem cienia i chodzi za lampą.";
+  const directory = await releasedSite({
+    "search/pl.json": JSON.stringify(
+      searched("pl", (path) =>
+        path === "testian/testus/" ? { text: [["", sentence]] } : {},
+      ),
+    ),
+  });
+  const problems = messages(
+    (await checkReleased(directory, model, OPTIONS)).problems,
+  );
+  assert.equal(problems.length, 2, problems.join(" | "));
+  assert.match(problems[0] ?? "", /not one of its public page: "Umbra jest/);
+  assert.match(problems[1] ?? "", /holds a text of mockish\/umbra.*sentence/);
+});
+
+test("after the release not even the name of a page that is not public is in an index", () => {
+  const cases: readonly (readonly [string, RegExp])[] = [
+    // An entry of its own, with its address and nothing but its name.
+    [
+      JSON.stringify([
+        ...searched("en"),
+        { ...searched("en")[0], path: "/en/mockish/umbra/", name: "Umbra" },
+      ]),
+      /must not find "\/en\/mockish\/umbra\/"/,
+    ],
+    // A glossary entry that is approved in English only.
+    [
+      JSON.stringify([
+        ...searched("en"),
+        { ...searched("en")[0], path: "/en/glossary/#count-stone" },
+      ]),
+      /must not find "\/en\/glossary\/#count-stone"/,
+    ],
+    // Its name in the entry of a public page that does not hold it.
+    [
+      JSON.stringify(
+        searched("en", (path) => (path === "about/" ? { name: "Umbra" } : {})),
+      ),
+      /entry of "\/en\/about\/" holds a text .*: "Umbra"/,
+    ],
+    // What only the people who work on a public page see.
+    [
+      JSON.stringify(
+        searched("en", (path) =>
+          path === "testian/testus/"
+            ? { text: [["", "Is the present tense acceptable here?"]] }
+            : {},
+        ),
+      ),
+      /holds a text that is not one of its public page: "Is the present/,
+    ],
+    // The page of the other language.
+    [JSON.stringify(searched("pl")), /must not find "\/pl\/testian/],
+    // A public page that is left out, or there twice.
+    [
+      JSON.stringify(searched("en").slice(1)),
+      /does not find the public page "\/en\/testian\/testus\/"/,
+    ],
+    [
+      JSON.stringify([...searched("en"), ...searched("en")]),
+      /holds "\/en\/about\/" twice/,
+    ],
+    // Another format, in which nobody would look for these texts.
+    [
+      JSON.stringify([{ ...searched("en")[0], note: "Umbra" }]),
+      /is no index of the search/,
+    ],
+    ["not JSON", /is no index of the search/],
+  ];
+  for (const [index, expected] of cases) {
+    const directory = site({ ...INDEXES, "search/en.json": index });
+    const problems = messages(checkSearchIndexes(directory, model, ["Numina"]));
+    assert.ok(
+      problems.some(
+        (problem) =>
+          problem.startsWith("search/en.json: ") && expected.test(problem),
+      ),
+      `${index.slice(0, 80)}: ${problems.join(" | ")}`,
+    );
+  }
+  assert.deepEqual(
+    checkSearchIndexes(site({ ...INDEXES }), model, ["Numina"]),
+    [],
+  );
 });

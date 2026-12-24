@@ -1,0 +1,110 @@
+---
+// The Sources page: the ranked list of docs/SOURCES.md, one entry per row.
+// The id of an entry is the id of the source (`/<lang>/sources/#<id>`). It is
+// a list and not a table, so that it reads on a phone too. The attributes
+// `data-source` and `data-fact` are what tools/check/sources-page.ts reads.
+import Content from "./Content.astro";
+import TextPieces from "../TextPieces.astro";
+import { model } from "../../lib/content.ts";
+import { textsFor } from "../../lib/i18n-texts.ts";
+import type { SitePage } from "../../lib/pages.ts";
+import { languageOf } from "../../lib/site.ts";
+import { sourcesView } from "../../lib/sources-view.ts";
+import { RESERVED_IDS } from "../../lib/views.ts";
+
+interface Props {
+  page: Extract<SitePage, { kind: "sources" }>;
+}
+
+const { page } = Astro.props;
+const language = languageOf(page.lang);
+const { sources: words } = textsFor(language);
+const view = sourcesView(model, page.sources, page.lang, words);
+for (const { sources } of view.groups) {
+  for (const { id } of sources) {
+    if (RESERVED_IDS.includes(id)) {
+      throw new Error(`docs/SOURCES.md: the page uses the id "${id}" itself`);
+    }
+  }
+}
+---
+
+<Content page={page} title={words.title} class="sources">
+  <h1>{words.title}</h1>
+  {view.intro.map((block) => (
+    <div class="prose">
+      {block.title !== null && <h2>{block.title}</h2>}
+      {block.paragraphs.map((paragraph) => (
+        <p>
+          <TextPieces pieces={paragraph} />
+        </p>
+      ))}
+    </div>
+  ))}
+  {view.groups.map((group) => (
+    <section class="source-group">
+      <h2>{group.label}</h2>
+      <ol start={group.sources[0]?.rank}>
+        {group.sources.map((source) => (
+          <li id={source.id} data-source={source.id} value={source.rank}>
+            <h3 data-fact="work">
+              <TextPieces pieces={source.work} />
+            </h3>
+            <dl>
+              <div>
+                <dt>{words.translator}</dt>
+                <dd data-fact="translator">{source.translator}</dd>
+              </div>
+              <div>
+                <dt>{words.language}</dt>
+                <dd data-fact="language">{source.language}</dd>
+              </div>
+              {source.published !== null && (
+                <div>
+                  <dt>{words.published}</dt>
+                  <dd data-fact="published">{source.published}</dd>
+                </div>
+              )}
+              <div>
+                <dt>{words.covers}</dt>
+                <dd data-fact="covers">{source.covers}</dd>
+              </div>
+              <div class="source-wide">
+                <dt>{words.basis}</dt>
+                <dd data-fact="basis">
+                  <TextPieces pieces={source.basis} />
+                </dd>
+              </div>
+              {source.scans.length > 0 && (
+                <div class="source-wide">
+                  <dt>{words.read}</dt>
+                  <dd data-fact="read">
+                    {source.scans.map((scan) => (
+                      <a href={scan.url}>{scan.text}</a>
+                    ))}
+                  </dd>
+                </div>
+              )}
+              {source.printing !== null && (
+                <div class="source-wide">
+                  <dt>{words.printing}</dt>
+                  <dd data-fact="printing">{source.printing}</dd>
+                </div>
+              )}
+            </dl>
+          </li>
+        ))}
+      </ol>
+    </section>
+  ))}
+  {view.notes.map((block) => (
+    <div class="prose">
+      {block.title !== null && <h2>{block.title}</h2>}
+      {block.paragraphs.map((paragraph) => (
+        <p>
+          <TextPieces pieces={paragraph} />
+        </p>
+      ))}
+    </div>
+  ))}
+</Content>

@@ -75,7 +75,36 @@ In the order of reading: pantheon, name and original form; artwork; summary; the
 | Other versions | `GodPage.astro` | A version without a title of its own gets no heading |
 | Not known | `Part.astro` | "Not known from the sources." in the place of the part |
 
-The family tree (phase 2), lists, search and the error link (M4) have no place marked on the page. The tree would follow the relatives; the error link would follow the sources.
+The family tree (phase 2) has no place marked on the page. It would follow the relatives.
+
+### Lists and search
+
+Styles: `src/styles/lists.css`. Scripts: `public/scripts/`.
+
+| Part | Component | Rule |
+|---|---|---|
+| Menu | `Base.astro` | The list of all gods and the search, beside the site's name. Only when the build has these pages |
+| Card of a god | `GodCards.astro` | The artwork whole on the wall of its pantheon, then name, original form and domains. The name is the link, and the whole card can be clicked. The artwork is silent for a screen reader, because the name follows. An AI image says so here too |
+| List of all gods | `BrowsePage.astro` | One part per pantheon, in its colour. Two filters, pantheon and domain; each choice says how many gods it would show, and one that would show none cannot be chosen |
+| Search | `SearchPage.astro` | Results while typing: name, mythology, and the words where the text matched. Names come first, then other spellings, then facts and headings, then the text |
+| Mythologies on the start page | `HomePage.astro` | One panel per pantheon with the names of its gods |
+
+- **Without scripts** the list is whole and has no filters; the search page has no form, but a sentence that says why and the links to the lists.
+- **The filters and the searched words stand behind `#` in the address**, which a browser never sends to a server. A filtered list can be linked, and the Back button returns to it. The scripts store nothing.
+- **The index of the search** is one file per language, made by the build from the texts the pages show, and loaded when the reader first looks for something. The public build is checked word for word: the index holds nothing that its public pages do not.
+- **A word is found from its beginning.** Accents, capitals, ł, ø, þ and æ do not matter. There is no list of inflected forms.
+
+### Sources, glossary and footer
+
+Styles: `src/styles/sources.css`.
+
+| Part | Component | Rule |
+|---|---|---|
+| List of the sources | `SourcesPage.astro` | A numbered list, not a table, so that it reads at 320 px: rank and title, then the facts with their names. One column on a phone, two from 60 rem. The title of a book in another language carries that language |
+| Entry of the glossary | `GlossaryPage.astro` | Under the text, the pages and the entries that lead to it. Two pages of one name are told apart by their pantheon |
+| Footer | `SiteFooter.astro` | Sources, glossary and the plain pages, as far as the build has them; the link that reports an error, with a line that says what it does. The "coming soon" site has no footer. Not printed |
+
+- **The report link is a plain link** to a new issue on GitHub (`issues` in `site.config.json`) with the page's address and language in it. The page sends nothing. "Not found" cannot know the address that was asked for, so its report asks the reader for it.
 
 ## 5. Rules
 
@@ -113,6 +142,11 @@ Every file is self-hosted under the SIL Open Font License 1.1: see [`src/fonts/R
 | Contrast of every pair of colours for every accent; every pantheon has an accent | `tests/unit/design-values.test.ts` |
 | On the page of Zeus: axe (WCAG 2.2 A and AA) at 390 and 1280 px, no sideways scrolling at 320, 390, 768 and 1280 px, a visible focus on every link, no letter drawn by a font of the system. With other content put into that page: room for the name of each of the 42 gods in both languages, Latin set with its own letters, a tall artwork, the grey field of a missing one, a section, words longer than a column | `tests/browser/design/` |
 | `sizes` is the width the artwork has, from 320 to 1280 px; nothing moves while it loads; a phone loads one file, under 250 kB and sharp | `tests/browser/design/` |
+| Lists, filters and search: with scripts and without, by keyboard, through the address, in both languages; nothing is stored, and no request carries the reader's words | `tests/browser/preview/browse.spec.ts`, `search.spec.ts` |
+| The fixed list of test searches on the site's own pages | `tests/browser/design/search.spec.ts` |
+| The index of the public build holds public texts only | `tools/check/built-site.ts` |
+| The Sources page and the glossary: axe at 390 and 1280 px, no sideways scrolling from 320 px, in both languages | `tests/browser/design/` |
+| The Sources page agrees with `docs/SOURCES.md`; every page has its own report link | `tools/check/sources-page.ts`, `tools/check/report-links.ts` |
 | A version is the whole picture in its own colours, with no text inside, and the same bytes each time | `tests/unit/images.test.ts` |
 | The public build holds the images of approved pages only, each as the build makes it of the approved file | `tools/check/built-site.ts` |
 | No letter of a public page is drawn by a font of the system | `tests/browser/own-fonts.spec.ts` |

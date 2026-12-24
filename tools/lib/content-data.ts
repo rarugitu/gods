@@ -8,7 +8,12 @@ import { join } from "node:path";
 import type { z } from "zod";
 
 import { markInPlainText } from "./content-inline.ts";
-import { DATA_DIR, DATA_FILES, GLOSSARY_SEGMENT } from "./content-model.ts";
+import {
+  DATA_DIR,
+  DATA_FILES,
+  GLOSSARY_SEGMENT,
+  SOURCES_SEGMENT,
+} from "./content-model.ts";
 import type {
   Labelled,
   Language,
@@ -305,11 +310,11 @@ export function loadData(
       checkLabels(context, add, [id, "name"], entry.name);
       checkLabels(context, add, [id, "mythology"], entry.mythology);
       checkLabels(context, add, [id, "gods"], entry.gods);
-      if (id === GLOSSARY_SEGMENT) {
+      if (id === GLOSSARY_SEGMENT || id === SOURCES_SEGMENT) {
         add(
           "id",
           [id],
-          `"${id}" is the address of the glossary and cannot be a pantheon`,
+          `"${id}" is the address of the ${id === GLOSSARY_SEGMENT ? "glossary" : "page of the sources"} and cannot be a pantheon`,
         );
       }
       const earlier = orders.get(entry.order);

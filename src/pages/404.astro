@@ -1,7 +1,16 @@
 ---
 // The "not found" page. The host serves this one file for every missing
 // address, whatever its language, so it speaks every language of the site.
+//
+// In each language it says what the content has for it (the plain page whose
+// place is "not-found") when this build may show that; otherwise, and always
+// before the release, what the interface texts say.
+import "../styles/content-base.css";
+
+import Blocks from "../components/Blocks.astro";
+import DraftBanner from "../components/DraftBanner.astro";
 import Base from "../layouts/Base.astro";
+import { isVisible, model, viewOptions } from "../lib/content.ts";
 import { textsFor } from "../lib/i18n-texts.ts";
 import {
   defaultLanguage,
@@ -9,43 +18,68 @@ import {
   languages,
   localizedPath,
 } from "../lib/site.ts";
+import type { Language } from "../lib/site.ts";
+import { plainView } from "../lib/views.ts";
 
-const texts = textsFor(defaultLanguage);
-const others = languages.filter(
-  (language) => language.code !== defaultLanguage.code,
+const doc = [...model.plainPages.values()].find(
+  (page) => page.place === "not-found",
 );
+
+function partIn(language: Language) {
+  const { notFound } = textsFor(language);
+  const view =
+    doc !== undefined && isVisible(doc, language.code)
+      ? plainView(doc, viewOptions(language.code))
+      : null;
+  if (view !== null && view.notes.length > 0) {
+    // The notes of two languages would share their ids.
+    throw new Error(`${view.title}: the "not found" page can print no notes`);
+  }
+  return { language, notFound, view, title: view?.title ?? notFound.title };
+}
+
+const first = partIn(defaultLanguage);
+const others = languages
+  .filter((language) => language.code !== defaultLanguage.code)
+  .map(partIn);
 ---
 
 <Base
   language={defaultLanguage}
-  title={`${texts.notFound.title} – ${texts.siteName}`}
+  title={`${first.title} – ${textsFor(defaultLanguage).siteName}`}
   indexed={false}
 >
   <div class="notice">
-    <h1>{texts.notFound.title}</h1>
-    <p class="lead">{texts.notFound.text}</p>
+    <DraftBanner drafts={first.view?.drafts ?? []} language={defaultLanguage} />
+    <h1>{first.title}</h1>
+    {first.view === null ? (
+      <p class="lead">{first.notFound.text}</p>
+    ) : (
+      <Blocks blocks={first.view.blocks} language={defaultLanguage} />
+    )}
     <p>
       <a class="notice-link" href={href(localizedPath(defaultLanguage, "/"))}>
-        {texts.notFound.home}
+        {first.notFound.home}
       </a>
     </p>
-    {others.map((language) => {
-      const other = textsFor(language);
-      return (
-        <section lang={language.code} class="notice">
-          <h2>{other.notFound.title}</h2>
-          <p>{other.notFound.text}</p>
-          <p>
-            <a
-              class="notice-link"
-              href={href(localizedPath(language, "/"))}
-              hreflang={language.code}
-            >
-              {other.notFound.home}
-            </a>
-          </p>
-        </section>
-      );
-    })}
+    {others.map(({ language, notFound, view, title }) => (
+      <section lang={language.code} class="notice">
+        <h2>{title}</h2>
+        {view === null ? (
+          <p>{notFound.text}</p>
+        ) : (
+          <Blocks blocks={view.blocks} language={language} />
+        )}
+        <p>
+          <a
+            class="notice-link"
+            href={href(localizedPath(language, "/"))}
+            hreflang={language.code}
+          >
+            {notFound.home}
+          </a>
+        </p>
+      </section>
+    ))}
   </div>
 </Base>

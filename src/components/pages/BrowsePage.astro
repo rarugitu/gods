@@ -1,0 +1,95 @@
+---
+// All gods of every pantheon, in the order of the pantheons. The whole list
+// is in the page and works without scripts; public/scripts/browse.js then
+// shows the filters by pantheon and domain. The choices are those the list
+// has: a domain no listed god has is not offered.
+import Content from "./Content.astro";
+import GodCards from "../GodCards.astro";
+import { model, viewOptions } from "../../lib/content.ts";
+import { textsFor } from "../../lib/i18n-texts.ts";
+import type { SitePage } from "../../lib/pages.ts";
+import { href, languageOf } from "../../lib/site.ts";
+import { listedPages } from "../../lib/views.ts";
+
+interface Props {
+  page: Extract<SitePage, { kind: "browse" }>;
+}
+
+const { page } = Astro.props;
+const language = languageOf(page.lang);
+const texts = textsFor(language);
+const items = listedPages(page.pages, viewOptions(page.lang));
+const listed = new Set(items.map((item) => item.pantheon));
+const groups = [...model.pantheons]
+  .sort((a, b) => a.order - b.order)
+  .filter((pantheon) => listed.has(pantheon.id))
+  .map((pantheon) => ({
+    pantheon,
+    items: items.filter((item) => item.pantheon === pantheon.id),
+  }));
+const filters = [
+  {
+    name: "pantheon",
+    label: texts.page.pantheon,
+    choices: groups.map(({ pantheon }) => ({
+      id: pantheon.id,
+      label: pantheon.mythology[page.lang],
+    })),
+  },
+  {
+    name: "domain",
+    label: texts.browse.domain,
+    choices: model.domains
+      .filter(({ id }) =>
+        items.some((item) => item.domains.some((domain) => domain.id === id)),
+      )
+      .map(({ id, label }) => ({ id, label: label[page.lang] })),
+  },
+];
+---
+
+<Content page={page} title={texts.browse.title} class="wide">
+  <script
+    is:inline
+    type="module"
+    slot="head"
+    src={href("/scripts/browse.js")}
+  ></script>
+  <h1>{texts.browse.title}</h1>
+  <form
+    class="filters"
+    aria-label={texts.browse.filters}
+    autocomplete="off"
+    data-filters
+    hidden
+  >
+    {filters.map((filter) => (
+      <p>
+        <label for={`filter_${filter.name}`}>{filter.label}</label>
+        <select id={`filter_${filter.name}`} name={filter.name}>
+          <option value="">{texts.browse.all}</option>
+          {filter.choices.map((choice) => (
+            <option value={choice.id}>{choice.label}</option>
+          ))}
+        </select>
+      </p>
+    ))}
+    <p class="filters-count" role="status" data-count={texts.browse.count}></p>
+    <button type="reset" hidden>
+      {texts.browse.clear}
+    </button>
+  </form>
+  <p data-none hidden>
+    {texts.browse.none}
+  </p>
+  {groups.map((group, index) => (
+    <section
+      data-group
+      data-accent={group.pantheon.accent}
+      aria-labelledby={`gods_${group.pantheon.id}`}
+    >
+      <h2 id={`gods_${group.pantheon.id}`}>{group.pantheon.gods[page.lang]}</h2>
+      <GodCards items={group.items} language={language} first={index === 0} />
+    </section>
+  ))}
+</Content>

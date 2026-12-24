@@ -49,10 +49,22 @@ export default defineConfig(
       sourceType: "script",
       globals: {
         document: "readonly",
+        fetch: "readonly",
+        history: "readonly",
         location: "readonly",
         navigator: "readonly",
         window: "readonly",
+        URLSearchParams: "readonly",
+        clearTimeout: "readonly",
+        setTimeout: "readonly",
       },
     },
+  },
+  {
+    // Those that are loaded as modules (`<script type="module">`).
+    files: ["address", "browse", "search", "search-match"].map(
+      (name) => `public/scripts/${name}.js`,
+    ),
+    languageOptions: { sourceType: "module" },
   },
 );

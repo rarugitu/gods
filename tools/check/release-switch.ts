@@ -43,9 +43,11 @@ import {
   loadContent,
   textFingerprint,
 } from "../lib/content.ts";
+import { SearchIndexSchema } from "../lib/search-index.ts";
 import {
   BUILD_ENV,
   joinBase,
+  loadLanguages,
   loadSiteConfig,
   resolveBuild,
 } from "../lib/site.ts";
@@ -63,6 +65,8 @@ import { decodeCharacterReferences, scanHtml } from "./html.ts";
 import { checkLinks } from "./links.ts";
 import { checkOutsideRequests } from "./outside-requests.ts";
 import { publicCheckOptions } from "./public-build.ts";
+import { checkReportLinks } from "./report-links.ts";
+import { checkSourcesPage, diedWords } from "./sources-page.ts";
 
 export const FIXTURE = "tests/fixtures/site-content";
 export const STALE_OVERLAY = "tests/fixtures/site-content-stale";
@@ -89,11 +93,24 @@ const RELEASED_PAGES = [
     "",
     "about/",
     "glossary/",
+    "gods/",
+    "search/",
+    "sources/",
     "testian/",
     "testian/sample-sisters/",
     "testian/testus/",
   ]),
 ].sort();
+/** The index of the search, one per language. */
+const INDEXES = ["search/en.json", "search/pl.json"];
+/** What the search of the released site finds, in each language. */
+const RELEASED_FINDS = [
+  "testian/testus/",
+  "testian/sample-sisters/",
+  "testian/",
+  "glossary/#mock-mountain",
+  "about/",
+];
 /** The versions of a file 1000 px wide. The stored file is not among them. */
 const RELEASED_IMAGES = [
   "images/testus-statue.1000.webp",
@@ -108,6 +125,9 @@ const DRAFT_PAGES = [
     "about/",
     "method/",
     "glossary/",
+    "gods/",
+    "search/",
+    "sources/",
     "testian/",
     "mockish/",
     "samplic/",
@@ -154,6 +174,8 @@ const DRAFT_BANNERS: Readonly<Record<string, readonly string[]>> = {
   // One entry approved in English only, one not approved.
   "en/glossary/index.html": ["en:unapproved", "pl:unapproved", "pl:unapproved"],
   "pl/glossary/index.html": ["en:unapproved", "pl:unapproved", "pl:unapproved"],
+  // The page at a missing address says the words of the content, a draft.
+  "404.html": ["en:unapproved", "pl:unapproved"],
   "en/method/index.html": ["en:unapproved", "pl:unapproved"],
   "pl/method/index.html": ["en:unapproved", "pl:unapproved"],
   // The introduction of the pantheon is not approved.
@@ -228,6 +250,10 @@ const RELEASED_SHOWS: readonly (readonly [string, string])[] = [
     "This site is a test fixture about gods that do not exist.",
   ],
   ["en/testian/index.html", "Sample Sisters"],
+  ["en/sources/index.html", "Handbook of Invented Gods"],
+  ["pl/sources/index.html", "Każde zdanie próbki opiera się na jednej"],
+  // Its page in the content is a draft: the interface texts stand in for it.
+  ["404.html", "There is no page at this address."],
 ];
 
 /**
@@ -259,7 +285,9 @@ const NEVER_LINKED = [
   "/mockish/",
   "/samplic/",
   "/method/",
-  "/preview/",
+  // With the language: Polona's own addresses hold "/preview/" too.
+  "/preview/en/",
+  "/preview/pl/",
   "#spark-jar",
   "#count-stone",
   "testia-lamp",
@@ -281,6 +309,16 @@ const INTRO_ONLY_SHOWS: readonly (readonly [string, string])[] = [
     "An approved introduction to a pantheon none of whose pages is ready.",
   ],
   ["pl/mockish/index.html", "Zatwierdzony wstęp do panteonu"],
+  // An approved "not found" page says its own words, in every language, and
+  // its references lead to the pages the site makes itself.
+  ["404.html", "Approved page not found"],
+  ["404.html", "Zatwierdzona próbka nie ma tu strony"],
+];
+const INTRO_ONLY_LINKS = [
+  "/en/sources/",
+  "/en/glossary/",
+  "/pl/sources/",
+  "/pl/glossary/",
 ];
 /** The heading of the list and the words the draft preview has for an empty one. */
 const EMPTY_LIST_WORDS = [
@@ -391,12 +429,26 @@ function sameList(
   return problems;
 }
 
-function filesOf(directory: string): { pages: string[]; images: string[] } {
+function filesOf(directory: string): {
+  pages: string[];
+  images: string[];
+  indexes: string[];
+} {
   const files = listFiles(directory);
   return {
     pages: files.filter((file) => file.endsWith(".html")),
     images: files.filter((file) => file.startsWith("images/")),
+    indexes: files.filter((file) => file.endsWith(".json")),
   };
+}
+
+/** The addresses in the index of a language. */
+function searchedIn(directory: string, lang: string): string[] {
+  const path = join(directory, "search", `${lang}.json`);
+  if (!existsSync(path)) return [];
+  return SearchIndexSchema.parse(JSON.parse(readFileSync(path, "utf8"))).map(
+    (entry) => entry.path,
+  );
 }
 
 /** The characters of a text to search in. */
@@ -434,6 +486,17 @@ function linksAndRequests(directory: string): string[] {
     ...checkLinks({ directory, site: config.site, base: config.base }).problems,
     ...checkOutsideRequests({ directory, site: config.site }).problems,
   ].map((problem) =>
+    formatLinkProblem(directory, problem).replace(/\n\s+/g, " | "),
+  );
+}
+
+/** What tools/check/report-links.ts finds on one build. */
+function reportLinks(directory: string): string[] {
+  return checkReportLinks({
+    directory,
+    config: loadSiteConfig(),
+    languages: loadLanguages(FIXTURE),
+  }).problems.map((problem) =>
     formatLinkProblem(directory, problem).replace(/\n\s+/g, " | "),
   );
 }
@@ -487,10 +550,14 @@ async function main(): Promise<number> {
   findings.group("it builds", built(unreleased));
   if (unreleased.status === 0) {
     const files = filesOf(unreleased.directory);
-    findings.group('its pages are the "coming soon" set, and it has no image', [
-      ...sameList("page", files.pages, UNRELEASED_PAGES),
-      ...sameList("image", files.images, []),
-    ]);
+    findings.group(
+      'its pages are the "coming soon" set, and it has no image and no index of a search',
+      [
+        ...sameList("page", files.pages, UNRELEASED_PAGES),
+        ...sameList("image", files.images, []),
+        ...sameList("index", files.indexes, []),
+      ],
+    );
     findings.group(
       "no file of it holds a word of the fixture's content",
       filesWith(unreleased.directory, NEVER_UNRELEASED),
@@ -511,6 +578,10 @@ async function main(): Promise<number> {
       "its links are whole and it loads nothing from outside",
       linksAndRequests(unreleased.directory),
     );
+    findings.group(
+      "no page of it has a link that reports an error",
+      filesWith(unreleased.directory, [config.issues]),
+    );
   }
 
   // (b) The public build after the release.
@@ -528,7 +599,18 @@ async function main(): Promise<number> {
       [
         ...sameList("page", files.pages, RELEASED_PAGES),
         ...sameList("image", files.images, RELEASED_IMAGES),
+        ...sameList("index", files.indexes, INDEXES),
       ],
+    );
+    findings.group(
+      "its search finds exactly the approved pages and entries",
+      ["en", "pl"].flatMap((lang) =>
+        sameList(
+          "address in the index",
+          searchedIn(directory, lang),
+          RELEASED_FINDS.map((path) => `/${lang}/${path}`),
+        ),
+      ),
     );
     const generic = await releasedFiles(model);
     findings.group("the generic rule names the same pages and images", [
@@ -616,6 +698,14 @@ async function main(): Promise<number> {
       "its links are whole and it loads nothing from outside",
       linksAndRequests(directory),
     );
+    findings.group(
+      "every page has the link that reports an error, with its own address and language",
+      reportLinks(directory),
+    );
+    findings.group(
+      "its page of the sources agrees with the list of the fixture",
+      checkSourcesPage(directory, { model, died: diedWords(model) }),
+    );
   }
 
   // (b2) After the release, a pantheon whose introduction alone is public.
@@ -669,6 +759,19 @@ async function main(): Promise<number> {
       "its links are whole and it loads nothing from outside",
       linksAndRequests(directory),
     );
+    findings.group(
+      "every page has the link that reports an error, with its own address and language",
+      reportLinks(directory),
+    );
+    const notFound = scanHtml(
+      readFileSync(join(directory, "404.html"), "utf8"),
+    ).map((element) => element.attributes.get("href"));
+    findings.group(
+      "the approved words of the page at a missing address link to the sources and the glossary",
+      INTRO_ONLY_LINKS.filter(
+        (path) => !notFound.includes(joinBase(config.base, path)),
+      ).map((path) => `${directory}/404.html has no link to ${path}`),
+    );
   }
 
   // (c) The draft build, of the fixture with a stale approval.
@@ -684,7 +787,19 @@ async function main(): Promise<number> {
     findings.group("it holds every page, in every language the page has", [
       ...sameList("page", files.pages, DRAFT_PAGES),
       ...sameList("image", files.images, DRAFT_IMAGES),
+      ...sameList("index", files.indexes, INDEXES),
     ]);
+    findings.group(
+      "its search finds the drafts too, in the languages they are written in",
+      [
+        ...["/en/testian/testia/", "/en/glossary/#spark-jar"].filter(
+          (path) => !searchedIn(directory, "en").includes(path),
+        ),
+        ...searchedIn(directory, "pl").filter((path) =>
+          path.includes("/testia/"),
+        ),
+      ].map((path) => `wrong in the index: ${path}`),
+    );
     findings.group(
       "no text from inside an image file is in it",
       filesWith(directory, [INSIDE_IMAGES]),
@@ -724,6 +839,14 @@ async function main(): Promise<number> {
     findings.group(
       "its links are whole and it loads nothing from outside",
       linksAndRequests(directory),
+    );
+    findings.group(
+      "every page has the link that reports an error, with its own address and language",
+      reportLinks(directory),
+    );
+    findings.group(
+      "its page of the sources agrees with the list of the fixture",
+      checkSourcesPage(directory, { model, died: diedWords(model) }),
     );
   }
 

@@ -1,0 +1,18 @@
+# Shown for an address that does not exist. The host serves one page for all languages.
+id: not-found
+place: not-found
+subject: site
+title:
+  en: Page not found
+  pl: Nie znaleziono strony
+body:
+  - type: paragraph
+    claims:
+      - id: n1
+        text:
+          en: There is no page at this address.
+          pl: Pod tym adresem nie ma żadnej strony.
+      - id: n2
+        text:
+          en: The address may contain a mistake, or the page may have been moved.
+          pl: Być może w adresie jest błąd albo strona została przeniesiona.

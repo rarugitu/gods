@@ -12,7 +12,9 @@ import {
 import type { RefTarget } from "./content-inline.ts";
 import {
   DATA_FILES,
+  GLOSSARY_SEGMENT,
   IMAGES_DIR,
+  SOURCES_SEGMENT,
   YAML_EXTENSION,
   templateFieldFilled,
   templateFieldNames,
@@ -117,7 +119,11 @@ function checkTarget(
       break;
     case "plain":
       key = `page:${target.id}`;
-      exists = model.plainPages.has(target.id);
+      // A page the site makes itself is no file, and never pending.
+      exists =
+        model.plainPages.has(target.id) ||
+        (target.id === SOURCES_SEGMENT && model.sourcesPage !== null) ||
+        (target.id === GLOSSARY_SEGMENT && model.glossary.size > 0);
       break;
   }
   if (!exists && !model.unreadable.includes(key)) {

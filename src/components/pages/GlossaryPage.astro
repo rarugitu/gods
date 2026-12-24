@@ -7,7 +7,7 @@ import Name from "../Name.astro";
 import { viewOptions } from "../../lib/content.ts";
 import { textsFor } from "../../lib/i18n-texts.ts";
 import type { SitePage } from "../../lib/pages.ts";
-import { languageOf } from "../../lib/site.ts";
+import { href, languageOf } from "../../lib/site.ts";
 import { glossaryView } from "../../lib/views.ts";
 
 interface Props {
@@ -50,6 +50,23 @@ const view = glossaryView(page.entries, viewOptions(page.lang));
         </ul>
       )}
       <Claims claims={entry.claims} language={language} />
+      {[
+        { label: texts.glossary.usedOn, uses: entry.usedOn },
+        { label: texts.glossary.usedIn, uses: entry.usedIn },
+      ]
+        .filter(({ uses }) => uses.length > 0)
+        .map(({ label, uses }) => (
+          <div class="uses" data-uses>
+            <p>{label}</p>
+            <ul>
+              {uses.map((use) => (
+                <li>
+                  <a href={href(use.path)}>{use.title}</a>
+                </li>
+              ))}
+            </ul>
+          </div>
+        ))}
     </section>
   ))}
 </Content>

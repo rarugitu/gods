@@ -1,0 +1,23 @@
+---
+// The search: `/<lang>/search/`. The list of pages (src/lib/pages.ts)
+// decides whether it exists; the folder has the name of SEARCH_SEGMENT
+// (tools/lib/search-index.ts).
+import SearchPage from "../../../components/pages/SearchPage.astro";
+import { pagesOfKind } from "../../../lib/content.ts";
+import type { SitePage } from "../../../lib/pages.ts";
+
+export function getStaticPaths() {
+  return pagesOfKind("search").map((page) => ({
+    params: { lang: page.lang },
+    props: { page },
+  }));
+}
+
+interface Props {
+  page: Extract<SitePage, { kind: "search" }>;
+}
+
+const { page } = Astro.props;
+---
+
+<SearchPage page={page} />

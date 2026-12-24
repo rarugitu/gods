@@ -1,0 +1,304 @@
+/*
+ * The lists of gods, their filters, the search and the menu in the header.
+ * Part of design.css, and like it in no layer.
+ */
+
+/* The parts of a page that a script hides, whatever they look like. */
+[hidden] {
+  display: none !important;
+}
+
+/* What waits for its script keeps its place, so that nothing moves when it
+   shows. Without scripts it takes no room. */
+@media (scripting: enabled) {
+  .filters[hidden],
+  .search-form[hidden] {
+    display: grid !important;
+    visibility: hidden;
+  }
+
+  [data-without] {
+    display: none;
+  }
+}
+
+.site-menu ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.site-menu a {
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--target-min);
+  padding-inline: var(--space-2);
+  font-weight: 600;
+}
+
+.site-menu a[aria-current] {
+  color: var(--color-text);
+  text-decoration: none;
+}
+
+/* The menu stands beside the name of the site, the languages at the end. */
+.site-menu {
+  margin-inline: var(--space-2) auto;
+}
+
+.page.wide {
+  max-width: none;
+}
+
+.page.wide > section {
+  gap: var(--space-4);
+}
+
+.page.wide > section + section {
+  margin-top: var(--space-4);
+}
+
+/* A god of a list: the artwork whole, in a white mount on the wall of its
+   pantheon, its label under it. The whole card is the link. */
+.page .god-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 7.75rem), 1fr));
+  gap: var(--space-4) var(--space-3);
+  padding: 0;
+  list-style: none;
+}
+
+.page .god-card {
+  position: relative;
+  margin: 0;
+}
+
+.god-card-art {
+  display: grid;
+  aspect-ratio: 1;
+  place-items: center;
+  margin-bottom: var(--space-2);
+  padding: 9%;
+  background: var(--color-wall);
+}
+
+.god-card-art img {
+  display: block;
+  /* As large as the room allows in both directions, in its own shape. */
+  max-width: 100%;
+  max-height: 100%;
+  width: auto;
+  height: auto;
+  min-width: 0;
+  min-height: 0;
+  outline: 0.375rem solid #ffffff;
+}
+
+.god-card-name {
+  font-family: var(--font-heading);
+  font-size: var(--text-story);
+  font-weight: 500;
+  line-height: 1.2;
+}
+
+.god-card-name a::after {
+  position: absolute;
+  inset: 0;
+  content: "";
+}
+
+.god-card-name :is(.muted, .draft-mark) {
+  font-family: var(--font-body);
+  font-size: var(--text-small);
+}
+
+.god-card-original {
+  font-size: var(--text-body);
+}
+
+.god-card-domains {
+  font-size: var(--text-small);
+  line-height: 1.4;
+  color: var(--color-text-muted);
+}
+
+/* The controls of the filters and of the search. */
+.filters {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: var(--space-2) var(--space-3);
+  align-items: end;
+  padding-block: var(--space-3);
+  border-block: var(--line-thin) solid var(--color-line);
+}
+
+.filters label,
+.search-form label {
+  display: block;
+  font-weight: 600;
+}
+
+.filters select,
+.filters button,
+.search-form input,
+.search-form button {
+  min-height: var(--target-min);
+  padding-inline: var(--space-2);
+  border: var(--line-thin) solid var(--color-line);
+  border-radius: 0;
+  background: var(--color-page);
+  color: var(--color-text);
+  font: inherit;
+}
+
+.filters select {
+  width: 100%;
+}
+
+/* On a phone the label stands beside its list, which has room for its words. */
+.filters p:has(select) {
+  display: grid;
+  grid-column: 1 / -1;
+  grid-template-columns: 6rem minmax(0, 1fr);
+  align-items: center;
+}
+
+/* As high with the button as without it. */
+.filters-count {
+  display: flex;
+  align-items: center;
+  min-height: var(--target-min);
+}
+
+.filters button,
+.search-form button {
+  justify-self: start;
+  padding-inline: var(--space-3);
+  border-color: var(--accent);
+  color: var(--accent);
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.search-form {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: var(--space-2) var(--space-3);
+}
+
+.search-form :is(label, .muted) {
+  grid-column: 1 / -1;
+}
+
+.search-form .muted {
+  font-size: var(--text-small);
+}
+
+.search-form input {
+  width: 100%;
+  font-size: var(--text-lead);
+}
+
+/* Empty until something is looked for, but there: a screen reader follows
+   what changes in it. */
+.search-status:empty,
+.search-results:empty {
+  margin-top: calc(0px - var(--space-4));
+}
+
+.page .search-results {
+  padding: 0;
+  list-style: none;
+}
+
+.page .search-results li {
+  display: grid;
+  gap: var(--space-1);
+  margin: 0;
+  padding-block: var(--space-3);
+  border-top: var(--line-thin) solid var(--color-hair);
+}
+
+.page .search-results h2 {
+  font-size: var(--text-story);
+}
+
+.search-results a {
+  display: inline-block;
+  padding-block: 0.125rem;
+}
+
+.search-results mark {
+  padding-inline: 0.05em;
+  background: var(--color-wall);
+  color: inherit;
+  font-weight: 700;
+}
+
+/* The start page: a wall for each mythology, with the names of its gods. */
+.home-text {
+  font-size: var(--text-lead);
+}
+
+.mythologies {
+  display: grid;
+  gap: var(--space-3);
+}
+
+.page .mythology {
+  gap: var(--space-2);
+  padding: var(--space-3) var(--space-4) var(--space-4);
+  border-top: 3px solid var(--accent);
+  background: var(--color-wall);
+}
+
+.page .mythology ul {
+  columns: 7rem 3;
+  column-gap: var(--space-3);
+  padding: 0;
+  list-style: none;
+}
+
+.page .mythology li {
+  margin: 0;
+  break-inside: avoid;
+}
+
+.mythology li a {
+  display: inline-block;
+  padding-block: 0.25rem;
+}
+
+@media (min-width: 40rem) {
+  .page .god-cards {
+    grid-template-columns: repeat(auto-fill, minmax(12rem, 1fr));
+    gap: var(--space-5) var(--space-4);
+  }
+
+  .filters {
+    grid-template-columns: repeat(2, minmax(0, 17rem)) auto 1fr;
+  }
+
+  .filters p:has(select) {
+    display: block;
+    grid-column: auto;
+  }
+}
+
+@media (min-width: 60rem) {
+  .mythologies {
+    grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr));
+    gap: var(--space-4);
+  }
+}
+
+@media print {
+  .site-menu,
+  .filters,
+  .search-form {
+    display: none;
+  }
+}

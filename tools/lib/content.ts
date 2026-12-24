@@ -36,6 +36,7 @@ import {
   GODS_DIR,
   IMAGES_DIR,
   PAGES_DIR,
+  SOURCES_SEGMENT,
   YAML_EXTENSION,
 } from "./content-model.ts";
 import type { ContentModel, LoadOptions, SourceInfo } from "./content-model.ts";
@@ -63,6 +64,7 @@ import {
   sha256Hex,
 } from "./content-yaml.ts";
 import type { Problem, YamlSource } from "./content-yaml.ts";
+import { readSourcesPage } from "./sources-page.ts";
 import { parseSources } from "./sources.ts";
 
 export * from "./content-approvals.ts";
@@ -189,6 +191,7 @@ export function loadContent(options: string | LoadOptions = {}): ContentModel {
     root,
     contentDir,
     ...data,
+    sourcesPage: null,
     defaultLanguage:
       data.languages.find((language) => language.default)?.code ?? "",
     sources,
@@ -201,6 +204,20 @@ export function loadContent(options: string | LoadOptions = {}): ContentModel {
     unreadable: [],
     problems,
   };
+  const sourcesPageFile = `${contentDir}/${DATA_DIR}/${DATA_FILES.sourcesPage}`;
+  if (
+    problems.length === 0 &&
+    given.sources === undefined &&
+    existsSync(join(root, sourcesPageFile))
+  ) {
+    model.sourcesPage = readSourcesPage(
+      root,
+      sourcesPageFile,
+      readFileSync(join(root, given.sourcesFile ?? "docs/SOURCES.md"), "utf8"),
+      data,
+      problems,
+    );
+  }
   if (problems.length > 0) {
     // Content files are checked against the data files, so faulty data would
     // bury the real fault under hundreds of false ones.
@@ -444,6 +461,10 @@ export function loadContent(options: string | LoadOptions = {}): ContentModel {
 
   // 3. Places that only one plain page can take, and addresses that clash.
   const taken = new Map<string, string>();
+  const ownPages = new Map([
+    [GLOSSARY_SEGMENT, "the glossary"],
+    [SOURCES_SEGMENT, "the page of the sources"],
+  ]);
   for (const pending of plainPages) {
     const page = pending.doc;
     const add = adder(pending.source, problems);
@@ -464,12 +485,12 @@ export function loadContent(options: string | LoadOptions = {}): ContentModel {
     taken.set(place, page.sourceFile);
     if (
       page.place === "page" &&
-      (lookup.pantheonIds.includes(page.id) || page.id === GLOSSARY_SEGMENT)
+      (lookup.pantheonIds.includes(page.id) || ownPages.has(page.id))
     ) {
       add(
         "id",
         ["id"],
-        `a page with the id "${page.id}" would have the address of ${page.id === GLOSSARY_SEGMENT ? "the glossary" : "a pantheon"}; choose another id`,
+        `a page with the id "${page.id}" would have the address of ${ownPages.get(page.id) ?? "a pantheon"}; choose another id`,
       );
     }
   }

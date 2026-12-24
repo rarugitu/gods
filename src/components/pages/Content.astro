@@ -43,6 +43,7 @@ const accent = model.pantheons.find((item) => item.id === pantheon)?.accent;
   versions={versions(page)}
   accent={accent}
 >
+  <slot name="head" slot="head" />
   <article class:list={["page", className]}>
     <DraftBanner drafts={drafts} language={language} />
     <slot />

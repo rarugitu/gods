@@ -11,13 +11,16 @@
 // (`isPublishable` in every language), not taken from the code of the site,
 // so that the check and the site do not share a mistake. The files of an image
 // are the exception: the site and the check both take their names and their
-// making from tools/lib/images.ts, and the check makes them anew.
+// making from tools/lib/images.ts, and the check makes them anew. The
+// addresses and the format of the search indexes are shared too
+// (tools/lib/search-index.ts); what may stand in them is worked out here.
 
 import { createHash } from "node:crypto";
 import { readFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 
 import {
+  SOURCES_SEGMENT,
   allDocs,
   citeLists,
   claimLists,
@@ -29,6 +32,13 @@ import {
 } from "../lib/content.ts";
 import type { ContentDoc, ContentModel, LoadedImage } from "../lib/content.ts";
 import { servedBytes, servedImage, versionStem } from "../lib/images.ts";
+import {
+  BROWSE_SEGMENT,
+  SEARCH_SEGMENT,
+  SearchIndexSchema,
+  indexPath,
+} from "../lib/search-index.ts";
+import type { SearchEntry } from "../lib/search-index.ts";
 import { listFiles } from "./files.ts";
 import { decodeCharacterReferences, scanHtml } from "./html.ts";
 
@@ -79,20 +89,26 @@ export interface ExpectedFiles {
    * approved file, or that file itself (tools/lib/images.ts).
    */
   readonly images: ReadonlyMap<string, string>;
+  /** The indexes of the search, relative to the built directory. */
+  readonly indexes: readonly string[];
 }
 
 /**
  * The pages and images of the public site after the release: for every
  * public file its page in every language, the list of a pantheon that has a
- * public page or introduction, the glossary when it has a public entry, and
- * the images of public pages. Nothing else. The versions of the images are
- * made anew here, not taken from the cache of the build.
+ * public page or introduction, the glossary when it has a public entry, the
+ * list of all gods when there is a public one, the search with its index when
+ * there is something to find, the page of the sources when the content has its
+ * texts, and the images of public pages. Nothing else.
+ * The versions of the images are made anew here, not taken from the cache of
+ * the build.
  */
 export async function releasedFiles(
   model: ContentModel,
 ): Promise<ExpectedFiles> {
   const pages = new Set<string>(framePages(model));
   const shown = new Set<LoadedImage>();
+  const indexes: string[] = [];
   for (const { code } of model.languages) {
     for (const doc of allDocs(model)) {
       if (!isPublic(model, doc)) continue;
@@ -100,6 +116,7 @@ export async function releasedFiles(
       if (path !== null) pages.add(fileOfPath(path));
       if (doc.fileType === "god-page") {
         pages.add(fileOfPath(`/${code}/${doc.pantheon}/`));
+        pages.add(fileOfPath(`/${code}/${BROWSE_SEGMENT}/`));
         const image =
           doc.image === undefined ? undefined : model.images.get(doc.image);
         if (image !== undefined) shown.add(image);
@@ -110,6 +127,13 @@ export async function releasedFiles(
       if (intro !== undefined && isPublic(model, intro)) {
         pages.add(fileOfPath(`/${code}/${pantheon.id}/`));
       }
+    }
+    if (model.sourcesPage !== null) {
+      pages.add(fileOfPath(`/${code}/${SOURCES_SEGMENT}/`));
+    }
+    if (publicSearchTexts(model, code, []).size > 0) {
+      pages.add(fileOfPath(`/${code}/${SEARCH_SEGMENT}/`));
+      indexes.push(fileOfPath(indexPath(code)));
     }
   }
   const images = await Promise.all(
@@ -128,7 +152,7 @@ export async function releasedFiles(
   if (byName.size !== files.length) {
     throw new Error("two images of the content give files of the same name");
   }
-  return { pages: [...pages].sort(), images: byName };
+  return { pages: [...pages].sort(), images: byName, indexes };
 }
 
 /** The files of the site that are no page and no image of the content. */
@@ -180,7 +204,8 @@ export function ownFontDigests(stylesheet: string): string[] {
  * Compares the files of a built site with what it may hold. Every HTML file
  * must be expected and every expected one present; every other file must be
  * a stylesheet of the build, a copy of one of the site's own fonts, a file
- * of `public/` or an expected image, with the picture it must have.
+ * of `public/`, an expected index of the search or an expected image, with
+ * the picture it must have.
  */
 export function checkFileSet(
   directory: string,
@@ -220,15 +245,22 @@ export function checkFileSet(
             'this stylesheet holds a "data:" address: a font or a picture must be a file of its own, so that it can be checked',
         });
       }
-    } else if (!others.publicFiles.includes(file)) {
+    } else if (
+      !others.publicFiles.includes(file) &&
+      !expected.indexes.includes(file)
+    ) {
       problems.push({
         file,
         message:
-          "this file must not be in the build: it is no page, no stylesheet or font of the build, no file of public/ and no image of a public page",
+          "this file must not be in the build: it is no page, no stylesheet or font of the build, no file of public/, no index of the search and no image of a public page",
       });
     }
   }
-  for (const file of [...expected.pages, ...expected.images.keys()]) {
+  for (const file of [
+    ...expected.pages,
+    ...expected.images.keys(),
+    ...expected.indexes,
+  ]) {
     if (!present.has(file)) {
       problems.push({ file, message: "is missing from the build" });
     }
@@ -268,14 +300,19 @@ const SHORTEST_INTERNAL = 20;
  * of it and what only the people who work on it see.
  */
 export function needlesOf(doc: ContentDoc): Needle[] {
+  return textsOf(doc).filter(
+    ({ kind, text }) =>
+      [...text].length >=
+      (kind === "internal" ? SHORTEST_INTERNAL : SHORTEST_NEEDLE),
+  );
+}
+
+/** The same, the short texts included. */
+function textsOf(doc: ContentDoc): Needle[] {
   const needles: Needle[] = [];
   const add = (kind: Needle["kind"], text: string | undefined): void => {
     if (text === undefined) return;
-    const clean = normaliseForSearch(text);
-    const shortest = kind === "internal" ? SHORTEST_INTERNAL : SHORTEST_NEEDLE;
-    if ([...clean].length >= shortest) {
-      needles.push({ text: clean, key: doc.key, kind });
-    }
+    needles.push({ text: normaliseForSearch(text), key: doc.key, kind });
   };
   const each = (
     kind: Needle["kind"],
@@ -416,10 +453,32 @@ export function withoutTags(source: string): Haystack {
   return { text: text.trimEnd(), breaks };
 }
 
+/** Every text in a JSON value, the names of its fields included. */
+function textsInJson(value: unknown): string[] {
+  if (typeof value === "string") return [value];
+  if (value === null || typeof value !== "object") return [];
+  if (Array.isArray(value)) return value.flatMap(textsInJson);
+  return Object.entries(value).flatMap(([name, item]) => [
+    name,
+    ...textsInJson(item),
+  ]);
+}
+
+/** The value of a JSON source; undefined when it is none. */
+function parseJson(source: string): unknown {
+  try {
+    return JSON.parse(source) as unknown;
+  } catch {
+    return undefined;
+  }
+}
+
 /**
  * The forms in which the text of a built file is searched: every file as
  * written; an HTML file also with its character references decoded, and as
- * a reader sees it, without the tags.
+ * a reader sees it, without the tags; a JSON file also with its texts read,
+ * because a quotation mark or any other letter can be written as an escape
+ * there.
  */
 export function searchableTexts(
   file: string,
@@ -429,6 +488,10 @@ export function searchableTexts(
   if (/\.(?:html?|svg|xml)$/i.test(file)) {
     texts.push(normaliseForSearch(decodeCharacterReferences(source)));
     texts.push(withoutTags(source));
+  }
+  if (/\.json$/i.test(file)) {
+    // One after the other, so that a sentence cut in two is found as well.
+    texts.push(normaliseForSearch(textsInJson(parseJson(source)).join(" ")));
   }
   return texts;
 }
@@ -487,6 +550,121 @@ export function withoutAllowed(
     }
   }
   return { needles: kept, dropped };
+}
+
+// ---------------------------------------------------------------------------
+// The indexes of the search
+
+/**
+ * What the index of a language may hold on the public site: the address of
+ * every public page the search finds, and the texts its entry may be made of.
+ * These are the texts of the public file behind that address, whatever a page
+ * shows of them, and `words`, which the site prints anyway.
+ */
+export function publicSearchTexts(
+  model: ContentModel,
+  lang: string,
+  words: readonly string[],
+): Map<string, ReadonlySet<string>> {
+  const fixed = words.map(normaliseForSearch);
+  const found = new Map<string, Set<string>>();
+  for (const doc of allDocs(model)) {
+    const path = pathOf(doc, lang);
+    if (path === null || !isPublic(model, doc)) continue;
+    if (doc.fileType === "plain-page" && doc.place === "home") continue;
+    found.set(
+      path,
+      new Set([
+        ...fixed,
+        ...textsOf(doc)
+          .filter((needle) => needle.kind !== "internal")
+          .map((needle) => needle.text),
+      ]),
+    );
+    // The page of its pantheon is there too, with or without a text.
+    if (doc.fileType === "god-page") {
+      const list = `/${lang}/${doc.pantheon}/`;
+      if (!found.has(list)) found.set(list, new Set(fixed));
+    }
+  }
+  return found;
+}
+
+/** The texts of an entry that a reader can see. */
+function textsOfEntry(entry: SearchEntry): string[] {
+  return [
+    entry.name,
+    ...entry.about,
+    ...entry.names.flatMap(([label, form]) => [label, form]),
+    ...entry.facts.flat(),
+    ...entry.text.flat(),
+  ].filter((text) => text !== "");
+}
+
+/**
+ * The indexes of the search hold every public page and entry of their
+ * language and no other, and every text in one is, word for word, a text of
+ * the public file it leads to or a word the site prints anyway. So neither a
+ * sentence nor so much as the name of an unapproved page can be in one.
+ */
+export function checkSearchIndexes(
+  directory: string,
+  model: ContentModel,
+  words: readonly string[],
+): BuiltProblem[] {
+  const problems: BuiltProblem[] = [];
+  const present = new Set(listFiles(directory));
+  for (const { code } of model.languages) {
+    const file = fileOfPath(indexPath(code));
+    // Whether it must be there is the business of `checkFileSet`.
+    if (!present.has(file)) continue;
+    const index = SearchIndexSchema.safeParse(
+      parseJson(readFileSync(join(directory, file), "utf8")),
+    );
+    if (!index.success) {
+      problems.push({
+        file,
+        message: `is no index of the search as tools/lib/search-index.ts describes it (${index.error.issues[0]?.path.join(".") ?? ""}: ${index.error.issues[0]?.message ?? ""})`,
+      });
+      continue;
+    }
+    const allowed = publicSearchTexts(model, code, words);
+    const listed = new Set<string>();
+    for (const entry of index.data) {
+      const texts = allowed.get(entry.path);
+      if (texts === undefined) {
+        problems.push({
+          file,
+          message: `the search must not find ${JSON.stringify(entry.path)}: no public page or entry has this address`,
+        });
+        continue;
+      }
+      if (listed.has(entry.path)) {
+        problems.push({
+          file,
+          message: `holds ${JSON.stringify(entry.path)} twice`,
+        });
+      }
+      listed.add(entry.path);
+      for (const text of textsOfEntry(entry)) {
+        if (!texts.has(normaliseForSearch(text))) {
+          problems.push({
+            file,
+            message: `the entry of ${JSON.stringify(entry.path)} holds a text that is not one of its public page: ${JSON.stringify(text)}`,
+          });
+        }
+      }
+    }
+    for (const path of allowed.keys()) {
+      if (!listed.has(path)) {
+        problems.push({
+          file,
+          message: `the search does not find the public page ${JSON.stringify(path)}`,
+        });
+      }
+    }
+  }
+  return problems;
 }
 
 // ---------------------------------------------------------------------------
@@ -601,6 +779,7 @@ export function checkComingSoon(
   const expected: ExpectedFiles = {
     pages: framePages(model),
     images: new Map(),
+    indexes: [],
   };
   const all = allDocs(model).flatMap(needlesOf);
   const { needles, dropped } = withoutAllowed(all, options.interfaceTexts);
@@ -618,8 +797,9 @@ export function checkComingSoon(
 
 /**
  * After the release: the build holds the pages of public files, in every
- * language, and no other page; the images of public pages and no other; and
- * no sentence, quote or image text of a file that is not public. Names and
+ * language, and no other page; the images of public pages and no other; the
+ * indexes of the search, made of the texts of public files alone; and no
+ * sentence, quote or image text of a file that is not public. Names and
  * titles of such files are not looked for: a public page may print the name
  * of a god who has no public page yet, as plain words. And no file still
  * says that the site is to come.
@@ -655,6 +835,7 @@ export async function checkReleased(
     problems: [
       ...checkFileSet(directory, expected, options),
       ...checkNoDraftMarks(directory),
+      ...checkSearchIndexes(directory, model, options.interfaceTexts),
       ...findTexts(directory, needles),
       ...findTexts(
         directory,

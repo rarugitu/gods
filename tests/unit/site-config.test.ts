@@ -63,6 +63,7 @@ test("the repository's site.config.json is valid and not released", () => {
   assert.equal(config.site, "https://numina.pieszy.dev");
   assert.equal(config.base, "/");
   assert.equal(config.released, false);
+  assert.equal(config.issues, "https://github.com/rarugitu/gods/issues/new");
 });
 
 test("loadSiteConfig reads other prefixes", () => {

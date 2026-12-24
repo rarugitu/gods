@@ -1,0 +1,102 @@
+---
+// The search. It runs in the browser (public/scripts/search.js) over the
+// index of its language, which is loaded when something is looked for.
+// Without scripts there is no form: a sentence says so, and the lists below
+// lead to everything the search finds.
+import Content from "./Content.astro";
+import { pageOfKind, pagesOfKind } from "../../lib/content.ts";
+import { textsFor } from "../../lib/i18n-texts.ts";
+import type { SitePage } from "../../lib/pages.ts";
+import { href, languageOf } from "../../lib/site.ts";
+import { indexPath } from "../../../tools/lib/search-index.ts";
+
+interface Props {
+  page: Extract<SitePage, { kind: "search" }>;
+}
+
+const { page } = Astro.props;
+const language = languageOf(page.lang);
+const texts = textsFor(language);
+const browse = pageOfKind("browse", page.lang);
+const glossary = pageOfKind("glossary", page.lang);
+const lists = [
+  ...(browse === undefined
+    ? []
+    : [{ path: browse.path, name: texts.browse.title }]),
+  ...pagesOfKind("pantheon")
+    .filter((other) => other.lang === page.lang)
+    .map((other) => ({
+      path: other.path,
+      name: other.pantheon.mythology[page.lang],
+    })),
+  ...(glossary === undefined
+    ? []
+    : [{ path: glossary.path, name: texts.glossary.title }]),
+];
+---
+
+<Content page={page} title={texts.search.title}>
+  <script
+    is:inline
+    type="module"
+    slot="head"
+    src={href("/scripts/search.js")}
+  ></script>
+  <h1>{texts.search.title}</h1>
+  <p data-without>{texts.search.without}</p>
+  <form
+    class="search-form"
+    role="search"
+    autocomplete="off"
+    data-search
+    data-index={href(indexPath(page.lang))}
+    data-root={href("/")}
+    hidden
+  >
+    <label for="search_words">{texts.search.label}</label>
+    <input
+      id="search_words"
+      name="q"
+      type="search"
+      enterkeyhint="search"
+      spellcheck="false"
+      autocapitalize="off"
+      aria-describedby="search_hint"
+    />
+    <button type="submit">{texts.search.title}</button>
+    <p id="search_hint" class="muted">
+      {texts.search.hint}
+    </p>
+  </form>
+  <p
+    class="search-status"
+    role="status"
+    data-status
+    data-loading={texts.search.loading}
+    data-failed={texts.search.failed}
+    data-count={texts.search.count}
+    data-none={texts.search.none}
+  ></p>
+  <ol class="search-results" data-results></ol>
+  <template data-result>
+    <li>
+      <h2>
+        <a></a>
+      </h2>
+      <p class="muted" data-about></p>
+      <p data-snippet>
+        <span class="muted" data-label></span>
+      </p>
+    </li>
+  </template>
+  <nav aria-labelledby="search_lists" data-lists>
+    <h2 id="search_lists">{texts.search.lists}</h2>
+    <ul class="link-list">
+      {lists.map((list) => (
+        <li>
+          <a href={href(list.path)}>{list.name}</a>
+        </li>
+      ))}
+    </ul>
+  </nav>
+</Content>

@@ -16,11 +16,15 @@ import {
   citationParts,
   citationTitles,
   formatCitation,
+  languagesOf,
+  parseInline,
+  pathOf,
   resolveInline,
   resolveRef,
   restsOnOurTranslation,
   shownQuotes,
   templateStatus,
+  textSites,
 } from "../../tools/lib/content.ts";
 import type {
   Citation,
@@ -33,6 +37,7 @@ import type {
   LoadedImage,
   LoadedPlainPage,
   NameForm,
+  RefTarget,
   ResolvedNode,
 } from "../../tools/lib/content.ts";
 import type { ServedImage } from "../../tools/lib/images.ts";
@@ -699,9 +704,41 @@ export interface ListedPage {
   readonly group: boolean;
   /** True when the page is not ready for the public site (draft build only). */
   readonly draft: boolean;
+  /** The id of its pantheon. */
+  readonly pantheon: string;
+  readonly original: { readonly text: string; readonly lang: string } | null;
+  /** Its domains; their sources are on its page. */
+  readonly domains: readonly { readonly id: string; readonly label: string }[];
+  /** The smallest file of its artwork; null when it has none. */
+  readonly image: {
+    readonly src: string;
+    readonly width: number;
+    readonly height: number;
+    readonly aiGenerated: boolean;
+  } | null;
 }
 
-/** The pages of a list, each with its address. */
+/** The artwork of a page in a list: the smallest file, whole. */
+function listedImage(
+  builder: PageBuilder,
+  doc: LoadedGodPage,
+): ListedPage["image"] {
+  const image = imageOf(builder.model, doc);
+  if (image === undefined) return null;
+  const served = builder.images.get(image.id);
+  const smallest = served?.files[0];
+  if (served === undefined || smallest === undefined) {
+    throw new Error(`${image.key}: the build has no file of this image`);
+  }
+  return {
+    src: imagePath(smallest.name),
+    width: smallest.width,
+    height: Math.round((served.height * smallest.width) / served.width),
+    aiGenerated: image.aiGenerated,
+  };
+}
+
+/** The pages of a list, each with its address and what a list shows of it. */
 export function listedPages(
   pages: readonly LoadedGodPage[],
   options: ViewOptions,
@@ -715,6 +752,21 @@ export function listedPages(
       path: `/${options.lang}/${doc.pantheon}/${doc.id}/`,
       group: doc.type === "group",
       draft: !isReady(options.model, doc),
+      pantheon: doc.pantheon,
+      original:
+        doc.original === undefined
+          ? null
+          : { text: doc.original.text, lang: doc.original.lang },
+      domains: (doc.domains ?? []).map(({ domain }) => {
+        const label = options.model.domains.find(
+          (item) => item.id === domain,
+        )?.label;
+        return {
+          id: domain,
+          label: label === undefined ? domain : builder.text(label),
+        };
+      }),
+      image: listedImage(builder, doc),
     };
   });
 }
@@ -733,6 +785,9 @@ export interface GlossaryEntryView {
   /** The pantheons whose stories mention it, by name. */
   readonly pantheons: readonly string[];
   readonly claims: ClaimsView;
+  /** The pages of this build that lead to the entry, and the entries that do. */
+  readonly usedOn: readonly UseView[];
+  readonly usedIn: readonly UseView[];
   /** What keeps the entry off the public site; null when it is ready. */
   readonly draft: DraftNotice | null;
 }
@@ -743,6 +798,102 @@ export interface GlossaryEntryView {
  * hold a "_", which an id of the content never does.
  */
 export const RESERVED_IDS: readonly string[] = ["main"];
+
+/** A page or an entry that leads to an entry. */
+export interface UseView {
+  readonly title: string;
+  /** Site path of the page; for an entry, with its fragment. */
+  readonly path: string;
+}
+
+/** The references of a file in one language: in its sentences, symbols and relatives. */
+function refsOf(doc: ContentDoc, lang: string): (RefTarget | string)[] {
+  const refs: (RefTarget | string)[] = textSites(doc)
+    .filter((site) => site.rich)
+    .flatMap(({ value }) => {
+      const text = typeof value === "string" ? value : value[lang];
+      return text === undefined ? [] : parseInline(text).nodes;
+    })
+    .flatMap((node) => (node.type === "ref" ? [node.target] : []));
+  if (doc.fileType === "god-page") {
+    for (const { ref } of [...(doc.symbols ?? []), ...(doc.relatives ?? [])]) {
+      if (ref !== undefined) refs.push(ref);
+    }
+  }
+  return refs;
+}
+
+/**
+ * What leads to each entry of the glossary, by the key of the entry. Every
+ * reference is resolved as the page that holds it resolves it, so a page
+ * stands here exactly when it is in the build and shows the link. Pages come
+ * in the order of the pantheons, then by title; then the plain pages; the
+ * entries by their term.
+ */
+function glossaryUses(
+  options: ViewOptions,
+): Map<string, { usedOn: UseView[]; usedIn: UseView[] }> {
+  const { model, lang } = options;
+  const isVisible = visibility(model, options.state);
+  const compare = new Intl.Collator(lang).compare;
+  const orderOf = (doc: ContentDoc): number =>
+    doc.fileType === "god-page"
+      ? (model.pantheons.find((item) => item.id === doc.pantheon)?.order ?? 0)
+      : Number.POSITIVE_INFINITY;
+  const docs = [
+    ...model.gods.values(),
+    ...model.plainPages.values(),
+    ...model.glossary.values(),
+  ]
+    .filter(
+      (doc) => languagesOf(model, doc).includes(lang) && isVisible(doc, lang),
+    )
+    .map((doc) => ({
+      doc,
+      order: orderOf(doc),
+      title: titleOf(model, doc, lang),
+      path: pathOf(doc, lang),
+    }))
+    .sort(
+      (a, b) =>
+        (a.order === b.order ? 0 : a.order - b.order) ||
+        compare(a.title, b.title),
+    );
+  const uses = new Map<string, { usedOn: UseView[]; usedIn: UseView[] }>();
+  for (const { doc, title, path } of docs) {
+    // A page without an address ("not found") cannot be led to.
+    if (path === null) continue;
+    const targets = new Set(
+      refsOf(doc, lang).map(
+        (ref) =>
+          resolveRef(model, ref, {
+            lang,
+            isVisible,
+            ...(doc.fileType === "god-page" ? { pantheon: doc.pantheon } : {}),
+          })?.key,
+      ),
+    );
+    // Two pantheons can have a god of the same name.
+    const pantheon =
+      doc.fileType === "god-page" &&
+      docs.some((other) => other.doc !== doc && other.title === title)
+        ? model.pantheons.find((item) => item.id === doc.pantheon)?.name[lang]
+        : undefined;
+    const view: UseView = {
+      title: pantheon === undefined ? title : `${title} (${pantheon})`,
+      path,
+    };
+    for (const key of targets) {
+      if (key === undefined || key === null || key === doc.key) continue;
+      if (![...model.glossary.values()].some((entry) => entry.key === key))
+        continue;
+      const found = uses.get(key) ?? { usedOn: [], usedIn: [] };
+      uses.set(key, found);
+      found[doc.fileType === "glossary" ? "usedIn" : "usedOn"].push(view);
+    }
+  }
+  return uses;
+}
 
 export interface GlossaryView {
   readonly entries: readonly GlossaryEntryView[];
@@ -756,6 +907,7 @@ export function glossaryView(
 ): GlossaryView {
   const builder = new PageBuilder(options);
   const { model } = options;
+  const uses = glossaryUses(options);
   const views = entries.map((doc): GlossaryEntryView => {
     if (RESERVED_IDS.includes(doc.id)) {
       throw new Error(
@@ -777,6 +929,7 @@ export function glossaryView(
       }),
       // An entry belongs to no pantheon: its references name theirs.
       claims: builder.claims(doc.claims, null),
+      ...(uses.get(doc.key) ?? { usedOn: [], usedIn: [] }),
       draft: builder.drafts.find((notice) => notice.key === doc.key) ?? null,
     };
   });

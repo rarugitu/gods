@@ -71,7 +71,7 @@ These rules go into `CLAUDE.md` (task 0.1), which every session loads on its own
 | Content | One structured text file per page, holding both languages; every sentence carries its citations | Claude |
 | Styles | Plain CSS with shared design values (colours, type, spacing); no CSS framework | Claude |
 | Scripts in the browser | Small plain scripts for search, filters and language choice; no interface framework | Claude |
-| Search | Pagefind, with one index per language and filters; confirmed by a trial in task 4.2 | Claude |
+| Search | An index of our own, one file per language, made by the build and searched in the browser. It took the place of Pagefind in task 4.2: the checks can compare its text word for word with the public pages, and it adds no dependency. A word is found from its beginning, so another case of a Polish word may be missed | Claude |
 | Fonts | Stored in the repository; they must cover Polish, ancient Greek and Old Norse letters | Claude |
 | Tools and checks | TypeScript scripts in the repository, run by one `check` command, locally and on GitHub | Claude |
 | Tests | Unit tests for the tools; browser tests and accessibility tests on the built site | Claude |

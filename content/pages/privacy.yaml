@@ -1,0 +1,98 @@
+# What happens to a reader's data. Say only what the built site does.
+id: privacy
+place: page
+subject: site
+title:
+  en: Privacy note
+  pl: Nota o prywatności
+body:
+  - type: paragraph
+    claims:
+      - id: p1
+        text:
+          en: Numina has no user accounts, sets no cookies and uses no analytics.
+          pl: Numina nie ma kont użytkowników, nie zapisuje plików cookie i nie używa narzędzi analitycznych.
+      - id: p2
+        text:
+          en: "Its pages load nothing from other servers: styles, fonts, images and scripts come from the site itself."
+          pl: "Strony serwisu nie pobierają niczego z innych serwerów: style, czcionki, obrazy i skrypty pochodzą z samego serwisu."
+      - id: p3
+        text:
+          en: The site has no server program and no database of its own.
+          pl: Serwis nie ma własnego programu na serwerze ani własnej bazy danych.
+  - type: heading
+    text:
+      en: In the browser
+      pl: W przeglądarce
+  - type: paragraph
+    claims:
+      - id: b1
+        text:
+          en: At the address numina.pieszy.dev a script reads the browser's language setting and opens the matching version, or else the English one.
+          pl: Pod adresem numina.pieszy.dev skrypt odczytuje ustawienia języka w przeglądarce i otwiera pasującą wersję, a gdy takiej nie ma, angielską.
+      - id: b2
+        text:
+          en: Search and filters run in the browser too, with files that come from the site itself.
+          pl: Wyszukiwarka i filtry także działają w przeglądarce, na plikach pochodzących z samego serwisu.
+        flags:
+          - note: >-
+              Search and filters are being built while this is written. Should the note also say that the
+              words typed into the search are not sent to any server? Recommended: not until the built
+              search has been looked at, because an address such as "?q=…" would send them to the host.
+            by: drafter
+            date: 2026-12-24
+            status: resolved
+            answer: Left out; the sentence says only where search and filters run. (standing rule of the owner, 2026-12-24)
+      - id: b3
+        text:
+          en: The scripts of the site store nothing in the browser.
+          pl: Skrypty serwisu niczego nie zapisują w przeglądarce.
+  - type: heading
+    text:
+      en: The host
+      pl: Hosting
+  - type: paragraph
+    claims:
+      - id: g1
+        text:
+          en: The site is hosted on GitHub Pages, a service of GitHub.
+          pl: Serwis działa na GitHub Pages, usłudze firmy GitHub.
+      - id: g2
+        text:
+          en: When a page is opened, GitHub receives the reader's IP address, as any host does.
+          pl: Gdy ktoś otwiera stronę, GitHub otrzymuje jego adres IP, tak jak każdy dostawca hostingu.
+        flags:
+          - note: >-
+              GitHub's own statement could not be opened from the sandbox, so what GitHub keeps, and for
+              how long, was not checked. Recommended: say only that the host receives the address, which is
+              true of any host, and link the statement without quoting it.
+            by: drafter
+            date: 2026-12-24
+            status: resolved
+            answer: Only the receipt of the address is stated, and the statement is linked. (standing rule of the owner, 2026-12-24)
+      - id: g3
+        text:
+          en: What GitHub does with such data is a matter for [[https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement|GitHub's own privacy statement]].
+          pl: O tym, co GitHub robi z takimi danymi, mówi [[https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement|jego własne oświadczenie o ochronie prywatności]].
+  - type: heading
+    text:
+      en: Links and error reports
+      pl: Odnośniki i zgłoszenia błędów
+  - type: paragraph
+    claims:
+      - id: k1
+        text:
+          en: Some links lead to other sites, such as the Internet Archive, Polona, museums and GitHub.
+          pl: Niektóre odnośniki prowadzą do innych serwisów, takich jak Internet Archive, Polona, strony muzeów i GitHub.
+      - id: k2
+        text:
+          en: On those sites, their own privacy rules apply.
+          pl: Obowiązują tam zasady prywatności tych serwisów.
+      - id: k3
+        text:
+          en: An error report is sent through GitHub and is public, together with the name of the account that sends it.
+          pl: Zgłoszenie błędu wysyła się przez GitHub i jest ono publiczne, razem z nazwą konta, z którego je wysłano.
+      - id: k4
+        text:
+          en: Personal details are best left out of a report.
+          pl: Lepiej nie podawać w zgłoszeniu danych osobowych.

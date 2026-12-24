@@ -12,6 +12,11 @@ import { z } from "zod";
 import type { Language } from "../../tools/lib/site.ts";
 
 const text = z.string().trim().min(1);
+/** A text with places that a script fills in, such as "{count}". */
+const textWith = (...places: readonly string[]) =>
+  text.refine((value) => places.every((place) => value.includes(place)), {
+    message: `must hold ${places.join(" and ")}`,
+  });
 
 const InterfaceTextsSchema = z.strictObject({
   siteName: text,
@@ -35,6 +40,62 @@ const InterfaceTextsSchema = z.strictObject({
   }),
   glossary: z.strictObject({
     title: text,
+    /** Before the pages that use an entry, and the entries that do. */
+    usedOn: text,
+    usedIn: text,
+  }),
+  /** The labels of the Sources page. Its texts are content/data/sources-page.yaml. */
+  sources: z.strictObject({
+    title: text,
+    translator: text,
+    died: textWith("{year}"),
+    language: text,
+    published: text,
+    covers: text,
+    basis: text,
+    read: text,
+    printing: text,
+  }),
+  /** The link that reports an error, and the report it fills in. */
+  report: z.strictObject({
+    link: text,
+    note: text,
+    issueTitle: textWith("{page}"),
+    issueBody: textWith("{address}", "{language}"),
+    /** Both for a page that has no address of its own ("not found"). */
+    noteWithoutAddress: text,
+    unknownAddress: text,
+  }),
+  footer: z.strictObject({
+    /** The name of the navigation in the footer. */
+    label: text,
+  }),
+  /** The list of all gods and its filters. */
+  browse: z.strictObject({
+    title: text,
+    /** The name of the navigation in the header, and the short link in it. */
+    nav: text,
+    link: text,
+    filters: text,
+    domain: text,
+    /** The choice that filters nothing. */
+    all: text,
+    clear: text,
+    count: textWith("{shown}", "{total}"),
+    none: text,
+  }),
+  search: z.strictObject({
+    title: text,
+    label: text,
+    hint: text,
+    count: textWith("{count}", "{query}"),
+    none: textWith("{query}"),
+    loading: text,
+    failed: text,
+    /** Without scripts, before the links to the lists. */
+    without: text,
+    /** Over the links to the lists. */
+    lists: text,
   }),
   /** The labels of a god or group page. */
   page: z.strictObject({

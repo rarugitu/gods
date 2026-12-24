@@ -1,0 +1,248 @@
+# What the site is and how it is made. Rests on docs/PRD.md, docs/PLAN.md and docs/SOURCES.md.
+id: about
+place: page
+subject: site
+title:
+  en: About Numina
+  pl: O serwisie Numina
+flags:
+  - note: >-
+      Should the page call the site "a private project"? No document of the project says so in these words.
+      Recommended: say what the PRD does say, that the site is free and has no advertisements, payments or
+      accounts, and leave the phrase out.
+    by: drafter
+    date: 2026-12-24
+    status: resolved
+    answer: The phrase is left out. (standing rule of the owner, 2026-12-24)
+body:
+  - type: paragraph
+    claims:
+      - id: a1
+        text:
+          en: Numina is a free website about the gods of Greek, Roman and Norse mythology, in English and Polish.
+          pl: Numina to bezpłatny serwis o bogach mitologii greckiej, rzymskiej i nordyckiej, po polsku i po angielsku.
+      - id: a2
+        text:
+          en: It is written for curious adults and assumes no earlier knowledge.
+          pl: Powstaje z myślą o ciekawych świata dorosłych i nie wymaga wcześniejszej wiedzy.
+      - id: a3
+        text:
+          en: Its texts and images are meant to suit a general audience.
+          pl: Jego teksty i ilustracje mają być odpowiednie dla każdego odbiorcy.
+      - id: a4
+        text:
+          en: The name is Latin for “divine powers”, the plural of {{la|numen}}.
+          pl: Nazwa pochodzi z łaciny i znaczy „boskie moce”; to liczba mnoga słowa {{la|numen}}.
+      - id: a5
+        text:
+          en: The site has no advertisements, payments or user accounts; the [[page:privacy|privacy note]] says more.
+          pl: Serwis nie ma reklam, płatności ani kont użytkowników; więcej mówi [[page:privacy|nota o prywatności]].
+  - type: heading
+    text:
+      en: Sources
+      pl: Źródła
+  - type: paragraph
+    claims:
+      - id: s1
+        text:
+          en: Every statement about mythology is tied to a passage in a book on the list of sources.
+          pl: Każde stwierdzenie o mitologii jest powiązane z fragmentem książki z listy źródeł.
+      - id: s2
+        text:
+          en: The number beside a sentence leads to a note that names the book and the passage.
+          pl: Numer przy zdaniu prowadzi do przypisu, który podaje książkę i fragment.
+      - id: s3
+        text:
+          en: The [[page:sources|Sources page]] lists the books in order of authority.
+          pl: "[[page:sources|Strona ze źródłami]] wymienia książki według ich rangi."
+        flags:
+          - note: >-
+              The Sources page is built from docs/SOURCES.md and is not a plain page, so "page:sources" leads
+              nowhere yet and shows as plain words. Recommended: keep the reference, which becomes a link once
+              the site resolves it, rather than write an outside address to the site itself.
+            by: drafter
+            date: 2026-12-24
+            status: resolved
+            answer: The reference is kept. (standing rule of the owner, 2026-12-24)
+      - id: s4
+        text:
+          en: All of them are in the public domain in both the European Union and the United States.
+          pl: Wszystkie należą do domeny publicznej zarówno w Unii Europejskiej, jak i w Stanach Zjednoczonych.
+      - id: s5
+        text:
+          en: The site therefore reflects knowledge up to about 1930 and leaves out later research.
+          pl: Dlatego serwis oddaje stan wiedzy mniej więcej do 1930 roku i pomija późniejsze badania.
+      - id: s6
+        text:
+          en: What the listed books do not support is left out, even when it is well known.
+          pl: Serwis pomija to, czego nie potwierdzają książki z listy, nawet jeśli jest to powszechnie znane.
+  - type: heading
+    text:
+      en: When the books disagree
+      pl: Gdy książki się różnią
+  - type: paragraph
+    claims:
+      - id: v1
+        text:
+          en: Ancient and medieval works in published English or Polish translations rank highest.
+          pl: Najwyższą rangę mają dzieła starożytne i średniowieczne w wydanych przekładach na angielski lub polski.
+      - id: v2
+        text:
+          en: Later reference books and retellings come second and supply background.
+          pl: Po nich idą późniejsze leksykony i książki opowiadające mity na nowo, które dostarczają tła.
+      - id: v3
+        text:
+          en: Works in other languages come last, because the site translates them itself.
+          pl: Dzieła w innych językach są na końcu, bo serwis tłumaczy je sam.
+      - id: v4
+        text:
+          en: This order was set by AI.
+          pl: Tę kolejność ustaliła sztuczna inteligencja (AI).
+      - id: v5
+        text:
+          en: Where the books disagree, the one that ranks highest gives the main version.
+          pl: Gdy książki się różnią, główną wersję podaje ta, która ma najwyższą rangę.
+      - id: v6
+        text:
+          en: Other versions are marked as such, each with its own source.
+          pl: Inne wersje są oznaczone jako takie, każda z własnym źródłem.
+  - type: heading
+    text:
+      en: Greek and Roman gods
+      pl: Bogowie greccy i rzymscy
+  - type: paragraph
+    claims:
+      - id: g1
+        text:
+          en: Many older books call Greek gods by Roman names, for example Jupiter for Zeus.
+          pl: Wiele dawnych książek nadaje greckim bogom rzymskie imiona, na przykład nazywa Zeusa Jowiszem.
+      - id: g2
+        text:
+          en: Numina therefore keeps Greek and Roman gods apart, on separate pages.
+          pl: Dlatego Numina rozdziela bogów greckich i rzymskich i daje im osobne strony.
+      - id: g3
+        text:
+          en: Each page uses the god's own name, whatever the book prints.
+          pl: Każda strona używa własnego imienia boga, niezależnie od tego, jakie podaje książka.
+      - id: g4
+        text:
+          en: A Roman page covers the Roman name, worship, festivals and stories found only in Roman sources.
+          pl: Strona rzymska obejmuje rzymskie imię, kult, święta i opowieści znane tylko ze źródeł rzymskich.
+      - id: g5
+        text:
+          en: A myth shared with a Greek god is told on the Greek page, and the Roman page links to it.
+          pl: Mit wspólny z greckim bogiem jest opowiedziany na stronie greckiej, a strona rzymska do niej odsyła.
+  - type: heading
+    text:
+      en: How the pages are made
+      pl: Jak powstają strony
+  - type: paragraph
+    claims:
+      - id: m1
+        text:
+          en: The texts about mythology are drafted by AI from the listed books, not from what the model remembers.
+          pl: Teksty o mitologii pisze AI na podstawie książek z listy, a nie tego, co pamięta model.
+      - id: m2
+        text:
+          en: A separate AI pass then checks each statement against the passage it rests on.
+          pl: Następnie osobna kontrola AI porównuje każde stwierdzenie z fragmentem, na którym się ono opiera.
+      - id: m3
+        text:
+          en: Automated checks compare quotes with the stored text of the books and test citations, links and image records.
+          pl: Automatyczne testy porównują cytaty z zapisanym tekstem książek oraz sprawdzają przypisy, odnośniki i opisy ilustracji.
+      - id: m4
+        text:
+          en: The Polish texts are translated from the English by AI, and a separate AI pass checks the language and the names.
+          pl: Polskie teksty tłumaczy z angielskiego AI, a osobna kontrola AI sprawdza język i imiona.
+      - id: m5
+        text:
+          en: The owner of the site did not review each page.
+          pl: Właściciel serwisu nie sprawdzał każdej strony.
+      - id: m6
+        text:
+          en: Errors are therefore possible, both in the statements and in the translations.
+          pl: Dlatego możliwe są błędy, zarówno w stwierdzeniach, jak i w tłumaczeniach.
+  - type: heading
+    text:
+      en: Quotes and translations
+      pl: Cytaty i przekłady
+  - type: paragraph
+    claims:
+      - id: q1
+        text:
+          en: English pages quote the listed English editions as printed.
+          pl: Strony angielskie cytują angielskie wydania z listy tak, jak je wydrukowano.
+      - id: q2
+        text:
+          en: Polish pages quote a listed Polish translation where there is one for the passage.
+          pl: Strony polskie cytują polski przekład z listy, jeśli istnieje on dla danego fragmentu.
+      - id: q3
+        text:
+          en: Those translations were printed between 1800 and 1873, so the quotes are given in modern spelling.
+          pl: Przekłady te wydrukowano w latach 1800–1873, dlatego cytaty z nich mają współczesną pisownię.
+      - id: q4
+        text:
+          en: Where such a translation gives a Greek god a Roman name, the quote has the Greek name in square brackets.
+          pl: Jeśli taki przekład nadaje greckiemu bogu rzymskie imię, w cytacie stoi imię greckie w nawiasie kwadratowym.
+      - id: q5
+        text:
+          en: A translation marked “our translation” was made by AI.
+          pl: Przekład z dopiskiem „przekład własny” wykonała AI.
+  - type: heading
+    text:
+      en: Images
+      pl: Ilustracje
+  - type: paragraph
+    claims:
+      - id: i1
+        text:
+          en: As a rule, the images show public-domain works of art held by museums and libraries.
+          pl: Ilustracje z zasady przedstawiają dzieła sztuki z domeny publicznej, przechowywane w muzeach i bibliotekach.
+      - id: i2
+        text:
+          en: The photographs and scans of these works are in the public domain too, or under [[https://creativecommons.org/publicdomain/zero/1.0/|CC0]].
+          pl: Fotografie i skany tych dzieł także należą do domeny publicznej albo są udostępnione na zasadach [[https://creativecommons.org/publicdomain/zero/1.0/|CC0]].
+      - id: i3
+        text:
+          en: The label of each work gives its title, creator, date, origin and licence.
+          pl: Podpis każdego dzieła podaje tytuł, twórcę, datę, pochodzenie i licencję.
+      - id: i4
+        text:
+          en: An AI image is used only where no suitable art exists, and it is visibly labelled as AI-generated.
+          pl: Obraz stworzony przez AI pojawia się tylko tam, gdzie brak odpowiedniego dzieła, i jest wyraźnie oznaczony jako wygenerowany przez AI.
+  - type: heading
+    text:
+      en: Licences
+      pl: Licencje
+  - type: list
+    claims:
+      - id: l1
+        text:
+          en: The texts of the site are under [[https://creativecommons.org/publicdomain/zero/1.0/|CC0]].
+          pl: Teksty serwisu są udostępnione na zasadach [[https://creativecommons.org/publicdomain/zero/1.0/|CC0]].
+      - id: l2
+        text:
+          en: The code of the site is under the MIT licence.
+          pl: Kod serwisu jest udostępniony na licencji MIT.
+      - id: l3
+        text:
+          en: AI images are under CC0.
+          pl: Obrazy stworzone przez AI są udostępnione na zasadach CC0.
+  - type: heading
+    text:
+      en: Reporting an error
+      pl: Zgłaszanie błędów
+  - type: paragraph
+    claims:
+      - id: e1
+        text:
+          en: Each page has a link for reporting an error.
+          pl: Na każdej stronie jest odnośnik do zgłoszenia błędu.
+      - id: e2
+        text:
+          en: It opens a report on GitHub, with the page and the language already filled in.
+          pl: Otwiera on zgłoszenie w serwisie GitHub, z wpisaną już stroną i językiem.
+      - id: e3
+        text:
+          en: Sending a report needs a GitHub account, and the report is public.
+          pl: Do wysłania zgłoszenia potrzebne jest konto w serwisie GitHub, a samo zgłoszenie jest publiczne.

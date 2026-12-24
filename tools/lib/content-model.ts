@@ -27,6 +27,7 @@ import { translatorsOf } from "./content-translators.ts";
 import type { TranslatorPart } from "./content-translators.ts";
 import { formatProblem } from "./content-yaml.ts";
 import type { Problem } from "./content-yaml.ts";
+import type { SourcesPage } from "./sources-page.ts";
 
 // ---------------------------------------------------------------------------
 // The model
@@ -127,6 +128,8 @@ export interface ContentModel {
   sourceLabels: SourceLabels[];
   /** The rows of docs/SOURCES.md, in ranked order. */
   sources: SourceInfo[];
+  /** The texts of the Sources page; null when the data has none, and the site no such page. */
+  sourcesPage: SourcesPage | null;
   /** God and group pages by key: `<pantheon>/<id>`. */
   gods: Map<string, LoadedGodPage>;
   /** Glossary entries by id. */
@@ -173,6 +176,8 @@ export class ContentError extends Error {
 
 /** The first part of the address of the glossary; no pantheon may use it as its id. */
 export const GLOSSARY_SEGMENT = "glossary";
+/** The same of the page that lists the sources (tools/lib/sources-page.ts). */
+export const SOURCES_SEGMENT = "sources";
 
 export const DATA_DIR = "data";
 export const GODS_DIR = "gods";
@@ -192,6 +197,8 @@ export const DATA_FILES = {
   sections: "sections.yaml",
   sourceGroups: "source-groups.yaml",
   sources: "sources.yaml",
+  /** Optional: a root without it has no Sources page (tools/lib/sources-page.ts). */
+  sourcesPage: "sources-page.yaml",
 } as const;
 
 /** Throws a `ContentError` that lists every problem of the model. */
@@ -322,7 +329,7 @@ export interface ResolveOptions {
 
 export interface ResolvedLink {
   kind: RefTarget["kind"];
-  /** The key of the file linked to; null for an outside address. */
+  /** The key of the file linked to; null for an outside address and for a page the site makes itself. */
   key: string | null;
   /** The address: a path inside the site without its prefix, or the outside address. */
   href: string;
@@ -351,6 +358,31 @@ export function targetDoc(
 }
 
 /**
+ * The address of a page the site makes itself, for the references
+ * `page:sources` and `page:glossary`: no content file has one of these ids.
+ * Undefined for any other id, null when there is no such page to show.
+ */
+function ownPagePath(
+  model: ContentModel,
+  id: string,
+  options: ResolveOptions,
+): string | null | undefined {
+  const { lang } = options;
+  if (id === SOURCES_SEGMENT) {
+    return model.sourcesPage !== null ? `/${lang}/${SOURCES_SEGMENT}/` : null;
+  }
+  if (id === GLOSSARY_SEGMENT) {
+    const shown = [...model.glossary.values()].some(
+      (entry) =>
+        languagesOf(model, entry).includes(lang) &&
+        (options.isVisible === undefined || options.isVisible(entry, lang)),
+    );
+    return shown ? `/${lang}/${GLOSSARY_SEGMENT}/` : null;
+  }
+  return undefined;
+}
+
+/**
  * Resolves a reference to a link. Null means: show the plain words. That is
  * the case when the target does not exist yet, is not written in the
  * language of the page, may not be shown, has no address, or is malformed.
@@ -364,6 +396,11 @@ export function resolveRef(
   if (typeof parsed === "string") return null;
   if (parsed.kind === "external") {
     return { kind: "external", key: null, href: parsed.url };
+  }
+  if (parsed.kind === "plain") {
+    const own = ownPagePath(model, parsed.id, options);
+    if (own === null) return null;
+    if (own !== undefined) return { kind: "plain", key: null, href: own };
   }
   const doc = targetDoc(model, parsed, options.pantheon);
   if (doc === undefined) return null;

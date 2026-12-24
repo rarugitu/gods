@@ -1,0 +1,26 @@
+# Invented test page: the "not found" page, approved in every language. After
+# the release the page at a missing address says these words; in the fixture
+# itself it is a draft, and the interface texts stand in its place.
+id: not-found
+place: not-found
+subject: site
+title:
+  en: Approved page not found
+  pl: Zatwierdzony brak strony
+body:
+  - type: paragraph
+    claims:
+      - id: n1
+        text:
+          en: The approved fixture has no page here; it has [[page:sources|its sources]] and [[page:glossary|its glossary]].
+          pl: Zatwierdzona próbka nie ma tu strony; ma [[page:sources|swoje źródła]] i [[page:glossary|swój słownik]].
+
+approvals:
+  en:
+    by: owner
+    date: 2026-12-24
+    fingerprint: sha256:a76332bd7e75ee02f34859a58d2dacf1ac43b73997257f77f291459672d84130
+  pl:
+    by: owner
+    date: 2026-12-24
+    fingerprint: sha256:9959bf5b1712337291fe6f1c1bbcc40ea2aee7a19f20de241389f54893d18d5e
