@@ -25,6 +25,10 @@ claims:
           - 99
         quotes:
           - text: A giantess in Jotunheim, hight Angerboda. With her he begat three children. The first was the Fenris-wolf
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:9c4f9923a9bf6519
   - id: g2
     text:
       en: When the gods bind him, he bites off the hand of [[norse/tyr|Tyr]].
@@ -37,6 +41,10 @@ claims:
           - 192
         quotes:
           - text: Tyr, who had but one hand, was there; the wolf Fenrir had bitten off his other hand when they had bound him.
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:632a730d46d7272f
   - id: g3
     text:
       en: At Ragnarok, the end of the world, he swallows [[norse/odin|Odin]].
@@ -55,3 +63,8 @@ claims:
             page: 151
           - text: over the earth and burns up all the world
             page: 151
+    check:
+      verdict: partly
+      note: 'The name "Ragnarok" is not in the cited paragraph. Gylfe 56 tells of the wolf swallowing Odin and of the burning of the world, but the word stands at the head of the chapter and in Gylfe 55, and in Gylfe 35 for the wolf. The rest is carried.'
+      date: 2026-12-24
+      fingerprint: sha256:2b31e4dd7f05677f

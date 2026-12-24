@@ -26,6 +26,10 @@ claims:
         quotes:
           - text: by the ash Ygdrasil.
           - text: This ash is the best and greatest of all trees
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:d327e391e2f54038
   - id: g2
     text:
       en: Its branches spread over the whole world and reach above heaven.
@@ -38,6 +42,10 @@ claims:
           - 80
         quotes:
           - text: This ash is the best and greatest of all trees ; its branches spread over all the world, and reach up above heaven.
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:375b8aabe2952da1
   - id: g3
     text:
       en: The gods meet there in council every day.
@@ -50,3 +58,12 @@ claims:
           - 80
         quotes:
           - text: by the ash Ygdrasil. There the gods meet in council every day.
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:2cae1b7623e685bd
+    flags:
+      - note: 'The two translations of the Prose Edda differ. Anderson: the gods "meet in council every day". Neckel and Niedner: they hold court there every day ("Gericht halten", juengere-edda, scan page 69, read on the page image). The guide (section 2, rule 7) says not to use Anderson''s reading where the two disagree. Should the sentence say that they hold court, citing the German edition too?'
+        by: checker
+        date: 2026-12-24
+        status: open

@@ -25,6 +25,10 @@ claims:
           - 81
         quotes:
           - text: Sleipner is the best one ; he belongs to Odin, and he has eight feet.
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:90b7018f28671ccb
   - id: g2
     text:
       en: "[[norse/loki|Loki]] bore him as a foal after running with the horse Svadilfari."
@@ -49,3 +53,12 @@ claims:
             page: 118
           - text: But Loke had run such a race with Svadilfare that he some time after bore a foal.
             page: 119
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:c56885b5a014fcba
+    flags:
+      - note: 'Tense (guide, section 5): a myth is told in the present tense, and this sentence is in the past ("bore").'
+        by: checker
+        date: 2026-12-24
+        status: open
