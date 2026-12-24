@@ -11,7 +11,7 @@ This sheet is the record of the language check of the **Polish** text. That chec
 - **Sentences:** 63 · **texts without a Polish form:** 0
 - **Notes of the language check:** 0 open · 1 answered
 - **Quotes shown on the Polish page:** 2
-- **Fingerprint of the Polish text:** `sha256:4534b702b6e2c4eaa83361d5e33547f0e523e7729d0bdebf340cc6310591b290`
+- **Fingerprint of the Polish text:** `sha256:8f0990ae557752731b512a36f3d06249670afe5e19e437d2296e802cfa1749e5`
 
 ## <a id="contents"></a>Contents
 
@@ -60,7 +60,7 @@ Nothing on this sheet is marked for attention.
 | Title of the variant `v-husband` | Hephaestus as the husband of Aphrodite | Hefajstos jako mąż Afrodyty |
 | Title of the variant `v-eros` | Eros as the son of Aphrodite | Eros jako syn Afrodyty |
 
-The same in every language: Ἀφροδίτη (`grc`, Ancient Greek); Venus (`en`, English); Cytherea (`en`, English); Cypris (`en`, English); Wenus (`pl`, Polski); Wenera (`pl`, Polski).
+The same in every language: Ἀφροδίτη (`grc`, Ancient Greek); Venus (`en`, English); Cytherea (`en`, English); Cypris (`en`, English); Wenus (`pl`, Polski); Wenera (`pl`, Polski); Cypryda (`pl`, Polski).
 
 Labels the page takes from the data files. They are shared by all pages and are not part of this page's approval:
 
@@ -160,7 +160,7 @@ Notes of the language check on names, labels and the file:
 |---|---|---|
 | <a id="st-ares-1"></a>`ares-1` | In the <em>Theogony</em>, Aphrodite bears Ares two terrible gods, Panic and Fear, who drive ranks of men in disorder in war. | W <em>Teogonii</em> Afrodyta rodzi Aresowi dwa straszne bóstwa, Panikę i Strach, które na wojnie wprawiają szeregi wojowników w bezład. |
 | <a id="st-ares-2"></a>`ares-2` | Their daughter Harmonia becomes the wife of <ins>Cadmus</ins><sup>→ glossary:cadmus</sup>. | Harmonia, córka Afrodyty i Aresa, zostaje żoną <ins>Kadmosa</ins><sup>→ glossary:cadmus</sup>. |
-| <a id="st-ares-3"></a>`ares-3` | <ins>Hephaestus</ins><sup>→ greek/hephaestus</sup> marries Aglaea in this poem, a daughter of Zeus and the youngest of the Graces. | Hefajstos<sup>→ greek/hephaestus, not in Polish yet</sup> poślubia w tym poemacie Aglaję, córkę Zeusa i najmłodszą z Charyt. |
+| <a id="st-ares-3"></a>`ares-3` | <ins>Hephaestus</ins><sup>→ greek/hephaestus</sup> marries Aglaea in this poem, a daughter of Zeus and the youngest of the Graces. | <ins>Hefajstos</ins><sup>→ greek/hephaestus</sup> poślubia w tym poemacie Aglaję, córkę Zeusa i najmłodszą z Charyt. |
 | <a id="st-ares-4"></a>`ares-4` | In the <em>Odyssey</em>, however, the minstrel Demodocus sings how Hephaestus catches Aphrodite in bed with Ares in unbreakable bonds. | W <em>Odysei</em> natomiast pieśniarz Demodokos śpiewa o tym, jak Hefajstos chwyta Afrodytę w łożu z Aresem w więzy nie do zerwania. |
 | <a id="st-ares-5"></a>`ares-5` | When he lets them go, she goes to her altar at Paphos on Cyprus, where the Graces bathe her and clothe her. | Gdy ich uwalnia, bogini udaje się do swojego ołtarza w Pafos na Cyprze, gdzie Charyty kąpią ją i ubierają. |
 
@@ -346,7 +346,7 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 | <a id="g-cadmus--g1"></a>`g1` | In Apollodorus, Cadmus follows a cow until it sinks down where the city of Thebes now stands. | U Apollodorosa Kadmos idzie za krową, aż ta osuwa się na ziemię w miejscu, w którym teraz stoi miasto Teby. |
 | <a id="g-cadmus--g2"></a>`g2` | He kills a dragon that guards the spring of <ins>Ares</ins><sup>→ greek/ares</sup> there, and later becomes king. | Zabija tam smoka, który strzeże źródła <ins>Aresa</ins><sup>→ greek/ares</sup>, a później zostaje królem. |
 | <a id="g-cadmus--g3"></a>`g3` | His wife is Harmonia, the daughter of Ares and <ins>Aphrodite</ins><sup>→ greek/aphrodite</sup>. | Jego żoną jest Harmonia, córka Aresa i <ins>Afrodyty</ins><sup>→ greek/aphrodite</sup>. |
-| <a id="g-cadmus--g4"></a>`g4` | Their daughter <ins>Semele</ins><sup>→ glossary:semele</sup> is the mother of <ins>Dionysus</ins><sup>→ greek/dionysus</sup>. | Ich córka Semele<sup>→ glossary:semele, not in Polish yet</sup> jest matką Dionizosa<sup>→ greek/dionysus, not in Polish yet</sup>. |
+| <a id="g-cadmus--g4"></a>`g4` | Their daughter <ins>Semele</ins><sup>→ glossary:semele</sup> is the mother of <ins>Dionysus</ins><sup>→ greek/dionysus</sup>. | Ich córka <ins>Semele</ins><sup>→ glossary:semele</sup> jest matką <ins>Dionizosa</ins><sup>→ greek/dionysus</sup>. |
 
 ### <a id="g-diomedes"></a>Diomedes (`glossary:diomedes`)
 
@@ -374,7 +374,7 @@ This review covers language and name forms only, so this fingerprint does not co
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `greek/aphrodite` | `pl` | `sha256:4534b702b6e2c4eaa83361d5e33547f0e523e7729d0bdebf340cc6310591b290` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
+| `greek/aphrodite` | `pl` | `sha256:8f0990ae557752731b512a36f3d06249670afe5e19e437d2296e802cfa1749e5` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 | `glossary:aeneas` | `pl` | `sha256:e40a5667e6cbfb4e051cd50d201517c157145ff6bb814dd5aa5126faba306f50`<br>recorded with `with: greek/aphrodite` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 | `glossary:cadmus` | `pl` | `sha256:074364f632f173187d33c3b27be51d485a958b3a20ab23f46c18255a7563f610`<br>recorded with `with: greek/aphrodite` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 | `glossary:diomedes` | `pl` | `sha256:8b8eb2b6dedfb0b91e1bcced7af4b658d1a2870f60f8ca6aa25c1ef1a320582d`<br>recorded with `with: greek/aphrodite` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |

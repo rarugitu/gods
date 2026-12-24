@@ -5,7 +5,7 @@
 This sheet is the record of the check of the **English** text: every statement with the passages it rests on, a link to each scan page, and the checker's verdict. It records no approval: [how a text is approved](#approval).
 
 - **File:** `greek/hephaestus`, [`content/gods/greek/hephaestus.yaml`](../../../content/gods/greek/hephaestus.yaml) · god page · Greek
-- **State:** English: approved by the checks on 2026-12-24 · Polish: not written yet
+- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
 - **Check of this very text:** ✅ a checker read this very text on 2026-12-24
 - **Statements:** 61 (46 sentences, 2 domains, 5 symbols, 8 relatives)
 - **Checker's verdicts:** 61 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
@@ -798,6 +798,8 @@ Belongs to the variant [`v-wife`](#var-v-wife), not to the main version.
 
   ✅ Found word for word on scan page 188.
 
+  Not shown on the English page; shown on the Polish page (see that sheet).
+
 ✅ **Checker: supported** (2026-12-24).
 
 #### <a id="st-arms-5"></a>`arms-5`
@@ -1172,6 +1174,8 @@ Belongs to the variant [`v-wife`](#var-v-wife), not to the main version.
 
   ✅ Found word for word on scan page 227.
 
+  Not shown on the English page; shown on the Polish page (see that sheet).
+
 ✅ **Checker: supported** (2026-12-24).
 
 #### <a id="st-net-8"></a>`net-8`
@@ -1214,7 +1218,7 @@ Belongs to the variant [`v-wife`](#var-v-wife), not to the main version.
 
   ✅ Found word for word on scan page 503.
 
-  **Shown on the English page** as it stands.
+  **Shown on the English page** as it stands (also shown on the Polish page: see that sheet).
 
 ✅ **Checker: supported** (2026-12-24).
 
@@ -1456,7 +1460,7 @@ Every part of the page template is filled, or marked as not known from the sourc
 The image has a record and an approval of its own.
 
 - **Record:** `image:hephaestus-etching-met`, [`content/images/hephaestus-etching-met.yaml`](../../../content/images/hephaestus-etching-met.yaml)
-- **State:** English: approved by the checks on 2026-12-24 · Polish: written, not approved
+- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
 
 <img src="../../../content/images/hephaestus-etching-met.jpg" alt="Etching: a bearded, bare-chested man sits beside an anvil, hammer in hand, with two winged children; below hang weapons and a garland of coins. Vignette with Hephaestus and Putti." width="360">
 
@@ -1482,7 +1486,7 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 ### <a id="g-achilles"></a>Achilles (`glossary:achilles`)
 
 - **File:** [`content/glossary/achilles.yaml`](../../../content/glossary/achilles.yaml) · Person · Greek
-- **State:** English: approved by the checks on 2026-12-24 · Polish: not written yet
+- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
 - **Term:** Achilles
 
 #### <a id="g-achilles--g1"></a>`g1`

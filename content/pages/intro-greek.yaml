@@ -5,6 +5,7 @@ pantheon: greek
 subject: mythology
 title:
   en: Greek mythology
+  pl: "Mitologia grecka"
 flags:
   - note: >-
       Which order do the sections take? The content guide names the books first. Recommended: begin with the
@@ -42,11 +43,13 @@ body:
   - type: heading
     text:
       en: How the world begins
+      pl: "Jak zaczyna się świat"
   - type: paragraph
     claims:
       - id: world-1
         text:
           en: In Hesiod's poem *Theogony*, Chaos comes to be first, then Earth.
+          pl: "W poemacie Hezjoda *Teogonia* najpierw powstaje Chaos, a potem Ziemia."
         cites:
           - source: hesiod
             work: theogony
@@ -59,6 +62,9 @@ body:
                 shown:
                   en:
                     text: Verily at the first Chaos came to be, but next wide-bosomed Earth
+                  pl:
+                    text: Zaiste, najpierw powstał Chaos, a potem Ziemia o szerokiej piersi
+                    ours: true
         check:
           verdict: supported
           date: 2026-12-24
@@ -66,6 +72,7 @@ body:
       - id: world-2
         text:
           en: Chaos, says Smith's *Dictionary*, is the empty space before the creation of the world.
+          pl: "Chaos, jak mówi *Słownik* Smitha, to pusta przestrzeń sprzed stworzenia świata."
         cites:
           - source: smith
             passage: Chaos
@@ -82,6 +89,7 @@ body:
       - id: world-3
         text:
           en: Earth bears Heaven, to cover her on every side.
+          pl: "Ziemia rodzi Niebo, aby okrywało ją ze wszystkich stron."
         cites:
           - source: hesiod
             work: theogony
@@ -102,6 +110,7 @@ body:
       - id: world-4
         text:
           en: Earth and Heaven have children, among them Rhea and Cronos.
+          pl: "Ziemia i Niebo mają dzieci, wśród nich Reę i Kronosa."
         cites:
           - source: hesiod
             work: theogony
@@ -128,6 +137,7 @@ body:
       - id: world-5
         text:
           en: Heaven hides children of his in a secret place of Earth as soon as each is born.
+          pl: "Niebo ukrywa swoje dzieci w tajemnym miejscu Ziemi, gdy tylko któreś się urodzi."
         cites:
           - source: hesiod
             work: theogony
@@ -146,6 +156,7 @@ body:
       - id: world-6
         text:
           en: Earth makes a great sickle and asks her sons to punish their father.
+          pl: "Ziemia robi wielki sierp i prosi synów, by ukarali ojca."
         cites:
           - source: hesiod
             work: theogony
@@ -164,6 +175,7 @@ body:
       - id: world-7
         text:
           en: They are all afraid, but Cronos takes courage and castrates Heaven with the sickle.
+          pl: "Wszyscy się boją, ale Kronos zdobywa się na odwagę i kastruje Niebo sierpem."
         cites:
           - source: hesiod
             work: theogony
@@ -188,6 +200,7 @@ body:
       - id: world-8
         text:
           en: Later, [[aphrodite|Aphrodite]] grows in white foam on the sea.
+          pl: "Później w białej pianie na morzu wyrasta [[aphrodite|Afrodyta]]."
         cites:
           - source: hesiod
             work: theogony
@@ -206,11 +219,13 @@ body:
   - type: heading
     text:
       en: How Zeus comes to rule
+      pl: "Jak Zeus zdobywa władzę"
   - type: paragraph
     claims:
       - id: rule-1
         text:
           en: Cronos is now king of the gods and has children by Rhea.
+          pl: "Kronos jest teraz królem bogów i ma dzieci z Reą."
         cites:
           - source: hesiod
             work: theogony
@@ -236,6 +251,7 @@ body:
       - id: rule-2
         text:
           en: He has learned that his own son will overcome him, so he swallows each child at birth.
+          pl: "Dowiedział się, że pokona go własny syn, więc połyka każde dziecko zaraz po narodzinach."
         cites:
           - source: hesiod
             work: theogony
@@ -254,6 +270,7 @@ body:
       - id: rule-3
         text:
           en: When Rhea bears [[zeus|Zeus]], the youngest, in Crete, Earth gives Cronos a wrapped stone to swallow instead.
+          pl: "Gdy Rea rodzi na Krecie najmłodszego, [[zeus|Zeusa]], Ziemia daje Kronosowi do połknięcia owinięty kamień zamiast dziecka."
         cites:
           - source: hesiod
             work: theogony
@@ -274,6 +291,7 @@ body:
       - id: rule-4
         text:
           en: Years later Zeus vanquishes his father, who brings up the stone and the other children.
+          pl: "Po latach Zeus pokonuje ojca, a ten zwraca kamień i pozostałe dzieci."
         cites:
           - source: hesiod
             work: theogony
@@ -292,6 +310,7 @@ body:
       - id: rule-5
         text:
           en: For ten years the gods born of Cronos and Rhea fight the [[glossary:titans|Titans]], sons of Heaven.
+          pl: "Przez dziesięć lat bogowie zrodzeni z Kronosa i Rei walczą z [[glossary:titans|Tytanami]], synami Nieba."
         cites:
           - source: hesiod
             work: theogony
@@ -318,6 +337,7 @@ body:
       - id: rule-6
         text:
           en: The Titans lose and are hidden in [[glossary:tartarus|Tartarus]], as far beneath the earth as heaven is above.
+          pl: "Tytani przegrywają i zostają ukryci w [[glossary:tartarus|Tartarze]], tak głęboko pod ziemią, jak wysoko nad nią jest niebo."
         cites:
           - source: hesiod
             work: theogony
@@ -340,6 +360,7 @@ body:
       - id: rule-7
         text:
           en: Then the gods urge Zeus to rule over them, and he divides their honours among them.
+          pl: "Wtedy bogowie nakłaniają Zeusa, by nad nimi panował, a on rozdziela między nich zaszczyty."
         cites:
           - source: hesiod
             work: theogony
@@ -357,11 +378,13 @@ body:
   - type: heading
     text:
       en: The family of Zeus
+      pl: "Rodzina Zeusa"
   - type: paragraph
     claims:
       - id: family-1
         text:
           en: Zeus has three sisters, [[hestia|Hestia]], [[demeter|Demeter]] and [[hera|Hera]], and two brothers, [[hades|Hades]] and [[poseidon|Poseidon]].
+          pl: "Zeus ma trzy siostry – [[hestia|Hestię]], [[demeter|Demeter]] i [[hera|Herę]] – oraz dwóch braci, [[hades|Hadesa]] i [[poseidon|Posejdona]]."
         cites:
           - source: hesiod
             work: theogony
@@ -390,6 +413,7 @@ body:
       - id: family-2
         text:
           en: "Poseidon says in the *Iliad* that the brothers drew lots: he won the sea, Hades the darkness and Zeus the heaven."
+          pl: "W *Iliadzie* Posejdon mówi, że bracia ciągnęli losy: jemu przypadło morze, Hadesowi mrok, a Zeusowi niebo."
         cites:
           - source: iliad
             passage: 15.187–193
@@ -413,6 +437,7 @@ body:
       - id: family-3
         text:
           en: Hera is also the wife of Zeus, and [[ares|Ares]] is their son.
+          pl: "Hera jest także żoną Zeusa, a [[ares|Ares]] jest ich synem."
         cites:
           - source: hesiod
             work: theogony
@@ -436,6 +461,7 @@ body:
       - id: family-4
         text:
           en: Angry with Zeus, she bears the craftsman [[hephaestus|Hephaestus]] without him, but in the *Iliad* Zeus is his father.
+          pl: "Rozgniewana na Zeusa, rodzi bez niego rzemieślnika [[hephaestus|Hefajstosa]], ale w *Iliadzie* jego ojcem jest Zeus."
         cites:
           - source: hesiod
             work: theogony
@@ -461,6 +487,7 @@ body:
       - id: family-5
         text:
           en: "[[athena|Athena]] is born from the head of Zeus himself."
+          pl: "[[athena|Atena]] rodzi się z głowy samego Zeusa."
         cites:
           - source: hesiod
             work: theogony
@@ -484,6 +511,7 @@ body:
       - id: family-6
         text:
           en: The goddess Leto bears him [[apollo|Apollo]] and [[artemis|Artemis]].
+          pl: "Bogini Leto rodzi mu [[apollo|Apollina]] i [[artemis|Artemidę]]."
         cites:
           - source: hesiod
             work: theogony
@@ -508,6 +536,7 @@ body:
       - id: family-7
         text:
           en: Zeus has [[hermes|Hermes]], the herald of the gods, by the nymph Maia.
+          pl: "Z nimfą Mają Zeus ma [[hermes|Hermesa]], herolda bogów."
         cites:
           - source: hesiod
             work: theogony
@@ -535,6 +564,7 @@ body:
       - id: family-8
         text:
           en: "[[dionysus|Dionysus]] is the son of Zeus and a mortal woman, [[glossary:semele|Semele]]."
+          pl: "[[dionysus|Dionizos]] jest synem Zeusa i śmiertelnej kobiety, [[glossary:semele|Semele]]."
         cites:
           - source: hesiod
             work: theogony
@@ -553,6 +583,7 @@ body:
       - id: family-9
         text:
           en: Smith's *Dictionary* counts twelve great gods of [[glossary:olympus|Olympus]]; Hades and Dionysus are not among them.
+          pl: "*Słownik* Smitha wymienia dwunastu wielkich bogów [[glossary:olympus|Olimpu]]; nie ma wśród nich Hadesa ani Dionizosa."
         cites:
           - source: smith
             passage: Zeus
@@ -568,11 +599,13 @@ body:
   - type: heading
     text:
       en: How the gods live
+      pl: "Jak żyją bogowie"
   - type: paragraph
     claims:
       - id: life-1
         text:
           en: In the *Iliad*, the gods have palaces on Olympus that Hephaestus has built.
+          pl: "W *Iliadzie* bogowie mają na Olimpie pałace, które zbudował Hefajstos."
         cites:
           - source: iliad
             passage: 1.606–608
@@ -595,6 +628,7 @@ body:
       - id: life-3
         text:
           en: Hades, the lord of the dead, lives under the earth.
+          pl: "Hades, pan zmarłych, mieszka pod ziemią."
         cites:
           - source: hesiod
             work: theogony
@@ -618,6 +652,7 @@ body:
       - id: life-4
         text:
           en: The gods eat nectar and ambrosia.
+          pl: "Bogowie jedzą nektar i ambrozję."
         cites:
           - source: hesiod
             work: theogony
@@ -634,6 +669,7 @@ body:
       - id: life-5
         text:
           en: Because they eat no bread and drink no wine, says the *Iliad*, they have no blood and are called immortals.
+          pl: "Ponieważ nie jedzą chleba i nie piją wina, mówi *Iliada*, nie mają krwi i nazywa się ich nieśmiertelnymi."
         cites:
           - source: iliad
             passage: 5.339–342
@@ -653,6 +689,7 @@ body:
       - id: life-6
         text:
           en: At a feast in this poem, they laugh without end to see Hephaestus puffing through the palace.
+          pl: "Podczas uczty w tym poemacie śmieją się bez końca na widok Hefajstosa, który zasapany chodzi po pałacu."
         cites:
           - source: iliad
             passage: 1.597–602
@@ -669,6 +706,7 @@ body:
       - id: life-7
         text:
           en: Yet many who live on Olympus, says the goddess Dione there, have suffered at the hands of men.
+          pl: "Jednak wielu mieszkańców Olimpu, mówi tam bogini Dione, ucierpiało z rąk ludzi."
         cites:
           - source: iliad
             passage: 5.381–384
@@ -685,11 +723,13 @@ body:
   - type: heading
     text:
       en: Gods and human beings
+      pl: "Bogowie i ludzie"
   - type: paragraph
     claims:
       - id: people-1
         text:
           en: Gods and people sprang from one source, says Hesiod in his *Works and Days*.
+          pl: "Bogowie i ludzie wywodzą się z jednego źródła, mówi Hezjod w *Pracach i dniach*."
         cites:
           - source: hesiod
             work: works-and-days
@@ -706,6 +746,7 @@ body:
       - id: people-2
         text:
           en: In that poem, Zeus ordains a punishment for violence and cruel deeds.
+          pl: "W tym poemacie Zeus wyznacza karę za przemoc i okrutne czyny."
         cites:
           - source: hesiod
             work: works-and-days
@@ -722,6 +763,7 @@ body:
       - id: people-3
         text:
           en: In the *Iliad*, old Phoenix tells the warrior [[glossary:achilles|Achilles]] that vows and offerings turn the gods from wrath.
+          pl: "W *Iliadzie* stary Fojniks mówi wojownikowi [[glossary:achilles|Achillesowi]], że ślubowania i ofiary odwracają bogów od gniewu."
         cites:
           - source: iliad
             passage: 9.432–437
@@ -747,6 +789,7 @@ body:
       - id: people-5
         text:
           en: In the war of that poem, Hera and Athena help the Achaeans, Ares and Aphrodite the [[glossary:troy|Trojans]].
+          pl: "W wojnie, o której opowiada ten poemat, Hera i Atena pomagają Achajom, a Ares i Afrodyta [[glossary:troy|Trojanom]]."
         cites:
           - source: iliad
             passage: 20.23–40
@@ -765,6 +808,7 @@ body:
       - id: people-6
         text:
           en: In the *Odyssey*, Poseidon keeps [[glossary:odysseus|Odysseus]] wandering, while Athena pleads with Zeus for him.
+          pl: "W *Odysei* Posejdon każe [[glossary:odysseus|Odyseuszowi]] się tułać, a Atena wstawia się za nim u Zeusa."
         cites:
           - source: odyssey
             passage: 1.44–62
@@ -790,6 +834,7 @@ body:
       - id: people-7
         text:
           en: "[[glossary:heracles|Heracles]], a son of Zeus, finishes his toils and then lives among the gods, untroubled and ageless."
+          pl: "[[glossary:heracles|Herakles]], syn Zeusa, kończy swoje trudy, a potem żyje wśród bogów, wolny od trosk i starości."
         cites:
           - source: hesiod
             work: theogony
@@ -820,11 +865,13 @@ body:
   - type: heading
     text:
       en: The books that tell it
+      pl: "Książki, które o tym opowiadają"
   - type: paragraph
     claims:
       - id: books-1
         text:
           en: Homer's *Iliad* sings of the wrath of Achilles and the woes it brings upon the Achaeans.
+          pl: "*Iliada* Homera opiewa gniew Achillesa i nieszczęścia, które ten gniew sprowadza na Achajów."
         cites:
           - source: iliad
             passage: 1.1–7
@@ -840,6 +887,7 @@ body:
       - id: books-2
         text:
           en: His *Odyssey* tells how Odysseus wanders after he has sacked Troy.
+          pl: "Jego *Odyseja* opowiada o wędrówkach Odyseusza po tym, jak złupił on Troję."
         cites:
           - source: odyssey
             passage: 1.1–13
@@ -856,6 +904,7 @@ body:
       - id: books-4
         text:
           en: The *Theogony*, says its translator Evelyn-White, traces the families of the gods from the beginning of things.
+          pl: "*Teogonia*, mówi jej tłumacz Evelyn-White, przedstawia rody bogów od początku wszystkiego."
         cites:
           - source: edition-notes
             work: hesiod-hymns
@@ -873,6 +922,7 @@ body:
       - id: books-5
         text:
           en: The *Homeric Hymns*, says the same translator, are 33 hymns ascribed to Homer.
+          pl: "*Hymny homeryckie*, mówi ten sam tłumacz, to 33 hymny przypisywane Homerowi."
         cites:
           - source: edition-notes
             work: hesiod-hymns
@@ -890,6 +940,7 @@ body:
       - id: books-6
         text:
           en: The *Library* of Apollodorus, says its translator Frazer, is a plain summary of Greek myths and heroic legends.
+          pl: "*Biblioteka* Apollodorosa, mówi jej tłumacz Frazer, to proste streszczenie greckich mitów i legend o herosach."
         cites:
           - source: edition-notes
             work: apollodorus-1
@@ -906,6 +957,7 @@ body:
       - id: books-7
         text:
           en: "The books do not always agree: Hesiod has Aphrodite grow in foam, but in Homer the goddess Dione is her mother."
+          pl: "Książki nie zawsze są ze sobą zgodne: u Hezjoda Afrodyta wyrasta w pianie, ale u Homera jej matką jest bogini Dione."
         cites:
           - source: hesiod
             work: theogony
@@ -933,8 +985,16 @@ checked:
   en:
     date: 2026-12-24
     fingerprint: sha256:a4e9ffdf6c595fad6bfb9761d11837f6e7472e5036e7a5fcb16712d0c540f793
+  pl:
+    date: 2026-12-24
+    fingerprint: sha256:14f6410a95592d157ddcd71ac398dafbdf71f2906d801af3561619aa6680c028
+    of: sha256:a8010387427decb06c4caf037adda4c363c6cacacc0cfd3465104a280f6d0017
 approvals:
   en:
     by: checks
     date: 2026-12-24
     fingerprint: sha256:a4e9ffdf6c595fad6bfb9761d11837f6e7472e5036e7a5fcb16712d0c540f793
+  pl:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:14f6410a95592d157ddcd71ac398dafbdf71f2906d801af3561619aa6680c028

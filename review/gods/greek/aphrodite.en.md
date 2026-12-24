@@ -12,7 +12,7 @@ This sheet is the record of the check of the **English** text: every statement w
 - **Flags:** 0 open · 2 answered
 - **Also:** 0 exempt sentences · 0 resting only on our own translation · 0 with a citation that quotes no passage
 - **Quoted passages:** 203; 203 found word for word on the cited scan page
-- **Fingerprint of the English text and its evidence:** `sha256:5d29c29b5072a35868ac21c90365f1ecb9d8300cdd41adc08b594348b6f374d9`
+- **Fingerprint of the English text and its evidence:** `sha256:46ce87364d1a26f1660b5c6c006bcfe8f9e882738af40248d6302597a1e5dd38`
 
 ## <a id="contents"></a>Contents
 
@@ -39,7 +39,7 @@ Nothing on this sheet is marked for attention.
 
 - **Main name:** Aphrodite
 - **Original form:** Ἀφροδίτη (`grc`, Ancient Greek)
-- **Other spellings:** Venus (`en`, English); Cytherea (`en`, English); Cypris (`en`, English); Wenus (`pl`, Polski); Wenera (`pl`, Polski)
+- **Other spellings:** Venus (`en`, English); Cytherea (`en`, English); Cypris (`en`, English); Wenus (`pl`, Polski); Wenera (`pl`, Polski); Cypryda (`pl`, Polski)
 
 <sub>[↑ contents](#contents)</sub>
 
@@ -1865,7 +1865,7 @@ The fingerprint does not cover the checker's verdicts and the flags: they are no
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `greek/aphrodite` | `en` | `sha256:5d29c29b5072a35868ac21c90365f1ecb9d8300cdd41adc08b594348b6f374d9` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
+| `greek/aphrodite` | `en` | `sha256:46ce87364d1a26f1660b5c6c006bcfe8f9e882738af40248d6302597a1e5dd38` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 | `glossary:aeneas` | `en` | `sha256:d739a9e323cbab3238532b9efc089ca2746efe0b14a24d892c285cfebb2f3b8e`<br>recorded with `with: greek/aphrodite` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 | `glossary:cadmus` | `en` | `sha256:3d1e21a557fbd102e11a999164b84af094bcbb582a376b13c9eecc82aef3118f`<br>recorded with `with: greek/aphrodite` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 | `glossary:diomedes` | `en` | `sha256:f83c946a0a352adeebcd1cb59725ab1f53b297ba09ccad6027d3fae2eb79318a`<br>recorded with `with: greek/aphrodite` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |

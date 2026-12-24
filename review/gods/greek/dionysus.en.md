@@ -5,14 +5,14 @@
 This sheet is the record of the check of the **English** text: every statement with the passages it rests on, a link to each scan page, and the checker's verdict. It records no approval: [how a text is approved](#approval).
 
 - **File:** `greek/dionysus`, [`content/gods/greek/dionysus.yaml`](../../../content/gods/greek/dionysus.yaml) · god page · Greek
-- **State:** English: approved by the checks on 2026-12-24 · Polish: not written yet
+- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
 - **Check of this very text:** ✅ a checker read this very text on 2026-12-24
 - **Statements:** 60 (43 sentences, 4 domains, 5 symbols, 8 relatives)
 - **Checker's verdicts:** 60 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
 - **Flags:** 0 open · 0 answered
 - **Also:** 0 exempt sentences · 0 resting only on our own translation · 0 with a citation that quotes no passage
 - **Quoted passages:** 147; 147 found word for word on the cited scan page
-- **Fingerprint of the English text and its evidence:** `sha256:36aa84a64dc1dd420406a2789c801bd01fb0145715aff975b10366d982a6be32`
+- **Fingerprint of the English text and its evidence:** `sha256:a50233977d0429ba0e15d3e6d9ca95b661bcfd4747863e13dfd7dc821ab60293`
 
 ## <a id="contents"></a>Contents
 
@@ -654,7 +654,9 @@ Belongs to the variant [`v-zagreus`](#var-v-zagreus), not to the main version.
 
   ✅ Found word for word on scan page 487.
 
-  **Shown on the English page** as it stands.
+  **Shown on the English page in these words**; where they differ from the stored text they are bold (also shown on the Polish page: see that sheet):
+
+  > <strong>\[S\]weet</strong>, fragrant wine ran streaming throughout all the black ship and a heavenly smell arose
 
   > a vine spread out both ways along the top of the sail
 
@@ -766,7 +768,7 @@ Belongs to the variant [`v-zagreus`](#var-v-zagreus), not to the main version.
 
   ✅ Found word for word on scan page 299.
 
-  **Shown on the English page** as it stands.
+  **Shown on the English page** as it stands (also shown on the Polish page: see that sheet).
 
 - Homer, *Iliad* 18\.428–433, trans. Murray<br>source `iliad` · rank 2 · group A · volume `iliad-2` · [scan page 331](https://archive.org/details/in.ernet.dli.2015.57762/page/n331/mode/1up) (printed 321)
 
@@ -1228,7 +1230,7 @@ Every part of the page template is filled, or marked as not known from the sourc
 The image has a record and an approval of its own.
 
 - **Record:** `image:dionysus-statuette-met`, [`content/images/dionysus-statuette-met.yaml`](../../../content/images/dionysus-statuette-met.yaml)
-- **State:** English: approved by the checks on 2026-12-24 · Polish: written, not approved
+- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
 
 <img src="../../../content/images/dionysus-statuette-met.jpg" alt="Marble statuette of Dionysos: a beardless youth with twisted locks wears a cap, a belted tunic and a cloak; both hands, one lower leg and the other foot are missing." width="360">
 
@@ -1256,7 +1258,7 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 ### <a id="g-ariadne"></a>Ariadne (`glossary:ariadne`)
 
 - **File:** [`content/glossary/ariadne.yaml`](../../../content/glossary/ariadne.yaml) · Person · Greek
-- **State:** English: approved by the checks on 2026-12-24 · Polish: not written yet
+- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
 - **Term:** Ariadne
 
 #### <a id="g-ariadne--g1"></a>`g1`
@@ -1302,7 +1304,7 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 ### <a id="g-semele"></a>Semele (`glossary:semele`)
 
 - **File:** [`content/glossary/semele.yaml`](../../../content/glossary/semele.yaml) · Person · Greek
-- **State:** English: approved by the checks on 2026-12-24 · Polish: not written yet
+- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
 - **Term:** Semele
 
 #### <a id="g-semele--g1"></a>`g1`
@@ -1356,7 +1358,7 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 ### <a id="g-thyrsus"></a>thyrsus (`glossary:thyrsus`)
 
 - **File:** [`content/glossary/thyrsus.yaml`](../../../content/glossary/thyrsus.yaml) · Object · Greek
-- **State:** English: approved by the checks on 2026-12-24 · Polish: not written yet
+- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
 - **Term:** thyrsus
 
 #### <a id="g-thyrsus--g1"></a>`g1`
@@ -1428,7 +1430,7 @@ The fingerprint does not cover the checker's verdicts and the flags: they are no
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `greek/dionysus` | `en` | `sha256:36aa84a64dc1dd420406a2789c801bd01fb0145715aff975b10366d982a6be32` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
+| `greek/dionysus` | `en` | `sha256:a50233977d0429ba0e15d3e6d9ca95b661bcfd4747863e13dfd7dc821ab60293` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 | `glossary:ariadne` | `en` | `sha256:ffb60a3e50aacf2be5f3d0e915712c2793f0f04feef5ff7ebd7e443f3550a720`<br>recorded with `with: greek/dionysus` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 | `glossary:semele` | `en` | `sha256:21215167989f57570638bbd3ddd05bcb20f441f5b2d5105a00d182ba6e61c565`<br>recorded with `with: greek/dionysus` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 | `glossary:thyrsus` | `en` | `sha256:d4a32c27ee1a011a91ba8035241cb8832d299660a1a82e102328baa583c36ba7`<br>recorded with `with: greek/dionysus` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |

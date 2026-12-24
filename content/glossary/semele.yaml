@@ -2,12 +2,14 @@ id: semele
 kind: person
 term:
   en: Semele
+  pl: "Semele"
 pantheons:
   - greek
 claims:
   - id: g1
     text:
       en: Semele, a mortal woman, is a daughter of [[glossary:cadmus|Cadmus]] and the mother of [[greek/dionysus|Dionysus]] by [[greek/zeus|Zeus]].
+      pl: "Semele, śmiertelna kobieta, jest córką [[glossary:cadmus|Kadmosa]] i matką [[greek/dionysus|Dionizosa]], którego ojcem jest [[greek/zeus|Zeus]]."
     cites:
       - source: hesiod
         work: theogony
@@ -25,6 +27,7 @@ claims:
   - id: g2
     text:
       en: In Apollodorus, she dies of fright when Zeus comes to her with lightning and thunder.
+      pl: "U Apollodorosa umiera ze strachu, gdy Zeus przybywa do niej wśród błyskawic i grzmotów."
     cites:
       - source: apollodorus
         work: library
@@ -40,6 +43,7 @@ claims:
   - id: g3
     text:
       en: Later her son brings her up from Hades and rises with her to heaven.
+      pl: "Później syn wyprowadza ją z podziemi i wznosi się z nią do nieba."
     cites:
       - source: apollodorus
         work: library
@@ -59,9 +63,18 @@ checked:
   en:
     date: 2026-12-24
     fingerprint: sha256:21215167989f57570638bbd3ddd05bcb20f441f5b2d5105a00d182ba6e61c565
+  pl:
+    date: 2026-12-24
+    fingerprint: sha256:0e27f8c208948466ca03ba24077877c1ea67f202db690f9cfd12b74bb767f3ad
+    of: sha256:de35f0710837db127af89dfea2cbc4aea89c360575d7c8cf1890a288986cb8c0
 approvals:
   en:
     by: checks
     date: 2026-12-24
     fingerprint: sha256:21215167989f57570638bbd3ddd05bcb20f441f5b2d5105a00d182ba6e61c565
+    with: greek/dionysus
+  pl:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:0e27f8c208948466ca03ba24077877c1ea67f202db690f9cfd12b74bb767f3ad
     with: greek/dionysus
