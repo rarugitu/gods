@@ -2,12 +2,14 @@ id: phaeacians
 kind: person
 term:
   en: Phaeacians
+  pl: Feakowie
 pantheons:
   - greek
 claims:
   - id: g1
     text:
       en: The Phaeacians are a people famed for their ships, who live in Scheria.
+      pl: "Feakowie to lud słynący ze swoich okrętów, który mieszka na Scherii."
     cites:
       - source: odyssey
         passage: "13.159–166"
@@ -25,6 +27,7 @@ claims:
   - id: g2
     text:
       en: They give all men safe convoy over the sea.
+      pl: "Wszystkich ludzi bezpiecznie przewożą przez morze."
     cites:
       - source: odyssey
         passage: "8.557–566"
@@ -40,6 +43,7 @@ claims:
   - id: g3
     text:
       en: Nausithous, a son of [[greek/poseidon|Poseidon]], settled them in Scheria.
+      pl: "Na Scherii osiedlił ich Nausitoos, syn [[greek/poseidon|Posejdona]]."
     cites:
       - source: odyssey
         passage: "6.2–8"
@@ -62,9 +66,18 @@ checked:
   en:
     date: 2026-12-24
     fingerprint: sha256:1f54562f899b00499e3d6207aa73ca02cf8c921b6f481faa3f2c9e4f32a78759
+  pl:
+    date: 2026-12-24
+    fingerprint: sha256:18bc1a33e0451b1fd5b8acb2e54a08c2178c90e926a029ad39d965be3cc1b8cb
+    of: sha256:fdb5151473d745c88d3781c294ffa3394f65e68a6c0a4324de062ab12ba42031
 approvals:
   en:
     by: checks
     date: 2026-12-24
     fingerprint: sha256:1f54562f899b00499e3d6207aa73ca02cf8c921b6f481faa3f2c9e4f32a78759
+    with: greek/poseidon
+  pl:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:18bc1a33e0451b1fd5b8acb2e54a08c2178c90e926a029ad39d965be3cc1b8cb
     with: greek/poseidon

@@ -2,12 +2,14 @@ id: odysseus
 kind: person
 term:
   en: Odysseus
+  pl: Odyseusz
 pantheons:
   - greek
 claims:
   - id: g1
     text:
       en: Odysseus, the son of Laertes, lives in Ithaca and is known among men for his wiles.
+      pl: "Odyseusz, syn Laertesa, mieszka na Itace i słynie wśród ludzi z forteli."
     cites:
       - source: odyssey
         passage: "9.19–21"
@@ -23,6 +25,7 @@ claims:
   - id: g2
     text:
       en: The *Odyssey* tells of his wanderings after he has sacked [[glossary:troy|Troy]].
+      pl: "*Odyseja* opowiada o jego wędrówkach po tym, jak złupił [[glossary:troy|Troję]]."
     cites:
       - source: odyssey
         passage: "1.1–13"
@@ -44,6 +47,7 @@ claims:
   - id: g3
     text:
       en: "[[greek/poseidon|Poseidon]] does not kill him, but keeps him wandering from his native land."
+      pl: "[[greek/poseidon|Posejdon]] nie zabija go, ale każe mu się tułać z dala od ojczystej ziemi."
     cites:
       - source: odyssey
         passage: "1.74–75"
@@ -59,9 +63,18 @@ checked:
   en:
     date: 2026-12-24
     fingerprint: sha256:e5eb6845326d019b2649f58f14f088643f47a5c1def818716a3ff561d82a0299
+  pl:
+    date: 2026-12-24
+    fingerprint: sha256:1322bdeef3b13a2c24bf7a35278d2b98f7ec00ebe0be9ca939deaddf44b80b56
+    of: sha256:c60bf5dd2f9b5df65c4bfd341648c420ffcbf14f9f6b039409a84249c84ad643
 approvals:
   en:
     by: checks
     date: 2026-12-24
     fingerprint: sha256:e5eb6845326d019b2649f58f14f088643f47a5c1def818716a3ff561d82a0299
+    with: greek/poseidon
+  pl:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:1322bdeef3b13a2c24bf7a35278d2b98f7ec00ebe0be9ca939deaddf44b80b56
     with: greek/poseidon

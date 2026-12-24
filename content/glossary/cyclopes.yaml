@@ -2,12 +2,14 @@ id: cyclopes
 kind: being
 term:
   en: Cyclopes
+  pl: Cyklopi
 pantheons:
   - greek
 claims:
   - id: g1
     text:
       en: "In the *Theogony*, the Cyclopes are three children of Earth and Heaven, with a single eye in the middle of the forehead."
+      pl: "W *Teogonii* Cyklopi to troje dzieci Ziemi i Nieba, z jednym okiem pośrodku czoła."
     cites:
       - source: hesiod
         work: theogony
@@ -32,6 +34,7 @@ claims:
   - id: g2
     text:
       en: "They give [[greek/zeus|Zeus]] the thunder and make the thunderbolt."
+      pl: "Dają [[greek/zeus|Zeusowi]] grom i sporządzają piorun."
     cites:
       - source: hesiod
         work: theogony
@@ -48,6 +51,7 @@ claims:
   - id: g4
     text:
       en: "In the *Odyssey*, the Cyclopes are an overweening and lawless folk who live in caves on the mountains."
+      pl: "W *Odysei* Cyklopi to butny i nieznający praw lud, który mieszka w jaskiniach w górach."
     cites:
       - source: odyssey
         passage: "9.105–115"
@@ -70,9 +74,18 @@ checked:
   en:
     date: 2026-12-24
     fingerprint: sha256:b690e0119a9c16f3e60b54f4ad8a31a3fdef46e37101587acc269fdcf9c3ed70
+  pl:
+    date: 2026-12-24
+    fingerprint: sha256:de027ae17d036a250d8be2f78ffa464eaae967f3dd15fc94c9a41d36ce93dc2e
+    of: sha256:87dad61e7bfcd24a7836b1bb74c3e5b7fb153bb5fd1c6985069e73d8fc4dea01
 approvals:
   en:
     by: checks
     date: 2026-12-24
     fingerprint: sha256:b690e0119a9c16f3e60b54f4ad8a31a3fdef46e37101587acc269fdcf9c3ed70
+    with: greek/hades
+  pl:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:de027ae17d036a250d8be2f78ffa464eaae967f3dd15fc94c9a41d36ce93dc2e
     with: greek/hades

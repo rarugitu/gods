@@ -5,7 +5,7 @@
 This sheet is the record of the check of the **English** text: every statement with the passages it rests on, a link to each scan page, and the checker's verdict. It records no approval: [how a text is approved](#approval).
 
 - **File:** `greek/hades`, [`content/gods/greek/hades.yaml`](../../../content/gods/greek/hades.yaml) · god page · Greek
-- **State:** English: approved by the checks on 2026-12-24 · Polish: not written yet
+- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
 - **Check of this very text:** ✅ a checker read this very text on 2026-12-24
 - **Statements:** 65 (50 sentences, 3 domains, 4 symbols, 8 relatives)
 - **Checker's verdicts:** 65 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
@@ -718,6 +718,8 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 220.
 
+  Not shown on the English page; shown on the Polish page (see that sheet).
+
 - *Homeric Hymns* 2\.77–87, trans. Evelyn-White<br>source `homeric-hymns` · rank 6 · group A · volume `hesiod-hymns` · [scan page 351](https://archive.org/details/hesiodhomerichym00hesi_0/page/n350/mode/1up) (printed 295)
 
   > And Hades seized her
@@ -920,7 +922,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 371.
 
-  **Shown on the English page** as it stands.
+  **Shown on the English page** as it stands (also shown on the Polish page: see that sheet).
 
 ✅ **Checker: supported** (2026-12-24).
 
@@ -1364,7 +1366,7 @@ Every part of the page template is filled, or marked as not known from the sourc
 The image has a record and an approval of its own.
 
 - **Record:** `image:hades-woodcut-chicago`, [`content/images/hades-woodcut-chicago.yaml`](../../../content/images/hades-woodcut-chicago.yaml)
-- **State:** English: approved by the checks on 2026-12-24 · Polish: written, not approved
+- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
 
 <img src="../../../content/images/hades-woodcut-chicago.jpg" alt="Oval woodcut in black, tan and green: a naked man seen from behind, with a crown, a cloak and a two-pronged staff, stands before flames. Pluto, from The Deities." width="360">
 
@@ -1390,7 +1392,7 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 ### <a id="g-cerberus"></a>Cerberus (`glossary:cerberus`)
 
 - **File:** [`content/glossary/cerberus.yaml`](../../../content/glossary/cerberus.yaml) · Being · Greek
-- **State:** English: approved by the checks on 2026-12-24 · Polish: not written yet
+- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
 - **Term:** Cerberus
 
 #### <a id="g-cerberus--g1"></a>`g1`
@@ -1444,7 +1446,7 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 ### <a id="g-cyclopes"></a>Cyclopes (`glossary:cyclopes`)
 
 - **File:** [`content/glossary/cyclopes.yaml`](../../../content/glossary/cyclopes.yaml) · Being · Greek
-- **State:** English: approved by the checks on 2026-12-24 · Polish: not written yet
+- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
 - **Term:** Cyclopes
 
 #### <a id="g-cyclopes--g1"></a>`g1`

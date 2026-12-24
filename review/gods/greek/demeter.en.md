@@ -5,7 +5,7 @@
 This sheet is the record of the check of the **English** text: every statement with the passages it rests on, a link to each scan page, and the checker's verdict. It records no approval: [how a text is approved](#approval).
 
 - **File:** `greek/demeter`, [`content/gods/greek/demeter.yaml`](../../../content/gods/greek/demeter.yaml) · god page · Greek
-- **State:** English: approved by the checks on 2026-12-24 · Polish: not written yet
+- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
 - **Check of this very text:** ✅ a checker read this very text on 2026-12-24
 - **Statements:** 69 (48 sentences, 3 domains, 4 symbols, 14 relatives)
 - **Checker's verdicts:** 69 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
@@ -870,7 +870,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 365.
 
-  **Shown on the English page in these words**; where they differ from the stored text they are bold:
+  **Shown on the English page in these words**; where they differ from the stored text they are bold (also shown on the Polish page: see that sheet):
 
   > Lo! <strong>I</strong> <strong>am</strong> that Demeter who has share of honour and is the greatest help and cause of joy to the undying gods and mortal men.
 
@@ -1174,7 +1174,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 379.
 
-  **Shown on the English page** as it stands.
+  **Shown on the English page** as it stands (also shown on the Polish page: see that sheet).
 
 ✅ **Checker: supported** (2026-12-24).
 
@@ -1424,7 +1424,7 @@ Every part of the page template is filled, or marked as not known from the sourc
 The image has a record and an approval of its own.
 
 - **Record:** `image:demeter-figurine-cleveland`, [`content/images/demeter-figurine-cleveland.yaml`](../../../content/images/demeter-figurine-cleveland.yaml)
-- **State:** English: approved by the checks on 2026-12-24 · Polish: written, not approved
+- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
 
 <img src="../../../content/images/demeter-figurine-cleveland.jpg" alt="Terracotta figurine: a standing woman in long, draped clothes holds a shallow bowl and rests her other hand on an animal beside her. Figurine of Demeter with Pig." width="360">
 
@@ -1450,7 +1450,7 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 ### <a id="g-eleusis"></a>Eleusis (`glossary:eleusis`)
 
 - **File:** [`content/glossary/eleusis.yaml`](../../../content/glossary/eleusis.yaml) · Place · Greek
-- **State:** English: approved by the checks on 2026-12-24 · Polish: not written yet
+- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
 - **Term:** Eleusis
 
 #### <a id="g-eleusis--g1"></a>`g1`

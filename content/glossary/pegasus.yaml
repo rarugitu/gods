@@ -2,6 +2,7 @@ id: pegasus
 kind: being
 term:
   en: Pegasus
+  pl: Pegaz
 pantheons:
   - greek
 claims:
@@ -10,6 +11,7 @@ claims:
       en:
         Pegasus is a horse that springs from [[glossary:medusa|Medusa]] when the warrior Perseus
         cuts off her head.
+      pl: "Pegaz to koń, który wyskakuje z [[glossary:medusa|Meduzy]], gdy wojownik Perseusz odcina jej głowę."
     cites:
       - source: hesiod
         work: theogony
@@ -44,6 +46,7 @@ claims:
   - id: g2
     text:
       en: He dwells in the house of [[greek/zeus|Zeus]] and brings him the thunder and lightning.
+      pl: "Mieszka w domu [[greek/zeus|Zeusa]] i przynosi mu grom i błyskawicę."
     cites:
       - source: hesiod
         work: theogony
@@ -60,6 +63,7 @@ claims:
   - id: g3
     text:
       en: Apollodorus calls him a winged horse, the offspring of [[glossary:medusa|Medusa]] and [[greek/poseidon|Poseidon]].
+      pl: "Apollodoros nazywa go skrzydlatym koniem, potomkiem [[glossary:medusa|Meduzy]] i [[greek/poseidon|Posejdona]]."
     cites:
       - source: apollodorus
         work: library
@@ -76,9 +80,18 @@ checked:
   en:
     date: 2026-12-24
     fingerprint: sha256:915bd4153b3a7fbafacf41f38ecbcb23d63c96c0d8de3490742cd70acaf852d7
+  pl:
+    date: 2026-12-24
+    fingerprint: sha256:1c28a48428cc12fd0c6cfd35e6fbec50776b455f8abc76402b7288b10a25ee78
+    of: sha256:f5abf43e01b8a24de75b3b44d031bb7b172eed54789f77fe22da6f5d0b3270de
 approvals:
   en:
     by: checks
     date: 2026-12-24
     fingerprint: sha256:915bd4153b3a7fbafacf41f38ecbcb23d63c96c0d8de3490742cd70acaf852d7
+    with: greek/poseidon
+  pl:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:1c28a48428cc12fd0c6cfd35e6fbec50776b455f8abc76402b7288b10a25ee78
     with: greek/poseidon

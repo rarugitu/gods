@@ -5,7 +5,7 @@
 This sheet is the record of the check of the **English** text: every statement with the passages it rests on, a link to each scan page, and the checker's verdict. It records no approval: [how a text is approved](#approval).
 
 - **File:** `greek/poseidon`, [`content/gods/greek/poseidon.yaml`](../../../content/gods/greek/poseidon.yaml) · god page · Greek
-- **State:** English: approved by the checks on 2026-12-24 · Polish: not written yet
+- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
 - **Check of this very text:** ✅ a checker read this very text on 2026-12-24
 - **Statements:** 80 (49 sentences, 3 domains, 4 symbols, 24 relatives)
 - **Checker's verdicts:** 80 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
@@ -713,7 +713,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 505.
 
-  **Shown on the English page in these words**; where they differ from the stored text they are bold:
+  **Shown on the English page in these words**; where they differ from the stored text they are bold (also shown on the Polish page: see that sheet):
 
   > A <strong>twofold</strong> office the gods allotted you, O Shaker of the Earth, to be a tamer of horses and a saviour of ships!
 
@@ -1335,6 +1335,8 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 11.
 
+  Not shown on the English page; shown on the Polish page (see that sheet).
+
 ✅ **Checker: supported** (2026-12-24).
 
 #### <a id="st-quarrel-3"></a>`quarrel-3`
@@ -1586,6 +1588,8 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 169.
 
+  Not shown on the English page; shown on the Polish page (see that sheet).
+
 ✅ **Checker: supported** (2026-12-24).
 
 #### <a id="st-odysseus-4"></a>`odysseus-4`
@@ -1834,7 +1838,7 @@ Every part of the page template is filled, or marked as not known from the sourc
 The image has a record and an approval of its own.
 
 - **Record:** `image:poseidon-tetradrachm-cleveland`, [`content/images/poseidon-tetradrachm-cleveland.yaml`](../../../content/images/poseidon-tetradrachm-cleveland.yaml)
-- **State:** English: approved by the checks on 2026-12-24 · Polish: written, not approved
+- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
 
 <img src="../../../content/images/poseidon-tetradrachm-cleveland.jpg" alt="Silver coin: a naked, bearded man strides left with a raised trident, a cloth over his outstretched arm; Greek letters around him. Tetradrachm: Poseidon, Striding with Trident (reverse)." width="360">
 
@@ -1860,7 +1864,7 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 ### <a id="g-medusa"></a>Medusa (`glossary:medusa`)
 
 - **File:** [`content/glossary/medusa.yaml`](../../../content/glossary/medusa.yaml) · Being · Greek
-- **State:** English: approved by the checks on 2026-12-24 · Polish: not written yet
+- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
 - **Term:** Medusa
 
 #### <a id="g-medusa--g1"></a>`g1`
@@ -1914,7 +1918,7 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 ### <a id="g-odysseus"></a>Odysseus (`glossary:odysseus`)
 
 - **File:** [`content/glossary/odysseus.yaml`](../../../content/glossary/odysseus.yaml) · Person · Greek
-- **State:** English: approved by the checks on 2026-12-24 · Polish: not written yet
+- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
 - **Term:** Odysseus
 
 #### <a id="g-odysseus--g1"></a>`g1`
@@ -1966,7 +1970,7 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 ### <a id="g-pegasus"></a>Pegasus (`glossary:pegasus`)
 
 - **File:** [`content/glossary/pegasus.yaml`](../../../content/glossary/pegasus.yaml) · Being · Greek
-- **State:** English: approved by the checks on 2026-12-24 · Polish: not written yet
+- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
 - **Term:** Pegasus
 
 #### <a id="g-pegasus--g1"></a>`g1`
@@ -2032,7 +2036,7 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 ### <a id="g-phaeacians"></a>Phaeacians (`glossary:phaeacians`)
 
 - **File:** [`content/glossary/phaeacians.yaml`](../../../content/glossary/phaeacians.yaml) · Person · Greek
-- **State:** English: approved by the checks on 2026-12-24 · Polish: not written yet
+- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
 - **Term:** Phaeacians
 
 #### <a id="g-phaeacians--g1"></a>`g1`
@@ -2092,7 +2096,7 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 ### <a id="g-polyphemus"></a>Polyphemus (`glossary:polyphemus`)
 
 - **File:** [`content/glossary/polyphemus.yaml`](../../../content/glossary/polyphemus.yaml) · Being · Greek
-- **State:** English: approved by the checks on 2026-12-24 · Polish: not written yet
+- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
 - **Term:** Polyphemus
 
 #### <a id="g-polyphemus--g1"></a>`g1`
@@ -2170,7 +2174,7 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 ### <a id="g-trident"></a>trident (`glossary:trident`)
 
 - **File:** [`content/glossary/trident.yaml`](../../../content/glossary/trident.yaml) · Object · Greek
-- **State:** English: approved by the checks on 2026-12-24 · Polish: not written yet
+- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
 - **Term:** trident
 
 #### <a id="g-trident--g1"></a>`g1`

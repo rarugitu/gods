@@ -2,12 +2,14 @@ id: polyphemus
 kind: being
 term:
   en: Polyphemus
+  pl: Polifem
 pantheons:
   - greek
 claims:
   - id: g1
     text:
       en: Polyphemus is the mightiest of the [[glossary:cyclopes|Cyclopes]] and a son of [[greek/poseidon|Poseidon]] and the nymph Thoosa.
+      pl: "Polifem jest najpotężniejszym z [[glossary:cyclopes|Cyklopów]], synem [[greek/poseidon|Posejdona]] i nimfy Toosy."
     cites:
       - source: odyssey
         passage: "1.70–73"
@@ -24,6 +26,7 @@ claims:
   - id: g2
     text:
       en: Apollodorus describes him as a huge, wild man-eater with one eye on his forehead.
+      pl: "Apollodoros opisuje go jako ogromnego, dzikiego ludożercę z jednym okiem na czole."
     cites:
       - source: apollodorus
         work: epitome
@@ -40,6 +43,7 @@ claims:
   - id: g3
     text:
       en: "[[glossary:odysseus|Odysseus]], some of whose comrades he has eaten, blinds him."
+      pl: "Polifem zjada kilku towarzyszy [[glossary:odysseus|Odyseusza]], a ten go oślepia."
     cites:
       - source: odyssey
         passage: "1.68–70"
@@ -78,9 +82,18 @@ checked:
   en:
     date: 2026-12-24
     fingerprint: sha256:75685d4bb61dcab7497c1294d65ae785318863cec7d691ff4bd7297765b229e7
+  pl:
+    date: 2026-12-24
+    fingerprint: sha256:64d2874bfafaa3c54390c6483efd8ed83d1fafe91bb232f5f6c69a846a32ba61
+    of: sha256:8da44caaf07c9df137ca57e133424596c8675d4368137964df8d21cb3588a703
 approvals:
   en:
     by: checks
     date: 2026-12-24
     fingerprint: sha256:75685d4bb61dcab7497c1294d65ae785318863cec7d691ff4bd7297765b229e7
+    with: greek/poseidon
+  pl:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:64d2874bfafaa3c54390c6483efd8ed83d1fafe91bb232f5f6c69a846a32ba61
     with: greek/poseidon

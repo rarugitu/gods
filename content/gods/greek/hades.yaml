@@ -3,6 +3,7 @@ pantheon: greek
 type: god
 name:
   en: Hades
+  pl: Hades
 original:
   text: ᾍδης
   lang: grc
@@ -69,7 +70,7 @@ domains:
       fingerprint: sha256:20dd72471917fe0e
 symbols:
   - id: cerberus
-    name: { en: Cerberus }
+    name: { en: Cerberus, pl: Cerber }
     ref: glossary:cerberus
     cites:
       - source: hesiod
@@ -93,7 +94,7 @@ symbols:
       date: 2026-12-24
       fingerprint: sha256:e138c2c30b606dfc
   - id: cap
-    name: { en: cap of invisibility }
+    name: { en: cap of invisibility, pl: czapka niewidka }
     cites:
       - source: iliad
         passage: "5.844–845"
@@ -114,7 +115,7 @@ symbols:
       date: 2026-12-24
       fingerprint: sha256:ab0cae9e61e6e53f
   - id: chariot
-    name: { en: golden chariot }
+    name: { en: golden chariot, pl: złoty rydwan }
     cites:
       - source: homeric-hymns
         passage: "2.347–376"
@@ -129,7 +130,7 @@ symbols:
       date: 2026-12-24
       fingerprint: sha256:4c0d17b2f253741b
   - id: key
-    name: { en: key }
+    name: { en: key, pl: klucz }
     cites:
       - source: smith
         passage: Hades
@@ -144,7 +145,7 @@ symbols:
 relatives:
   - id: parent-cronos
     kind: parent
-    name: { en: Cronos }
+    name: { en: Cronos, pl: Kronos }
     cites:
       - source: hesiod
         work: theogony
@@ -160,7 +161,7 @@ relatives:
       fingerprint: sha256:3b184644a9c9df73
   - id: parent-rhea
     kind: parent
-    name: { en: Rhea }
+    name: { en: Rhea, pl: Rea }
     cites:
       - source: hesiod
         work: theogony
@@ -176,7 +177,7 @@ relatives:
       fingerprint: sha256:55cc491474dc6fcb
   - id: sibling-hestia
     kind: sibling
-    name: { en: Hestia }
+    name: { en: Hestia, pl: Hestia }
     ref: hestia
     cites:
       - source: hesiod
@@ -194,7 +195,7 @@ relatives:
       fingerprint: sha256:42b9b83d4e294944
   - id: sibling-demeter
     kind: sibling
-    name: { en: Demeter }
+    name: { en: Demeter, pl: Demeter }
     ref: demeter
     cites:
       - source: hesiod
@@ -212,7 +213,7 @@ relatives:
       fingerprint: sha256:b06176e8327ef7b6
   - id: sibling-hera
     kind: sibling
-    name: { en: Hera }
+    name: { en: Hera, pl: Hera }
     ref: hera
     cites:
       - source: hesiod
@@ -229,7 +230,7 @@ relatives:
       fingerprint: sha256:a088c84bbcc3ecbd
   - id: sibling-poseidon
     kind: sibling
-    name: { en: Poseidon }
+    name: { en: Poseidon, pl: Posejdon }
     ref: poseidon
     cites:
       - source: hesiod
@@ -253,7 +254,7 @@ relatives:
       fingerprint: sha256:806cedb7117713c0
   - id: sibling-zeus
     kind: sibling
-    name: { en: Zeus }
+    name: { en: Zeus, pl: Zeus }
     ref: zeus
     cites:
       - source: hesiod
@@ -271,7 +272,7 @@ relatives:
       fingerprint: sha256:2d96031421809fae
   - id: consort-persephone
     kind: consort
-    name: { en: Persephone }
+    name: { en: Persephone, pl: Persefona }
     cites:
       - source: hesiod
         work: theogony
@@ -297,6 +298,7 @@ summary:
   - id: s1
     text:
       en: Hades is the god of the lower world and the lord of the dead.
+      pl: "Hades jest bogiem świata podziemnego i panem zmarłych."
     cites:
       - source: hesiod
         work: theogony
@@ -318,6 +320,7 @@ summary:
   - id: s2
     text:
       en: "He is a son of Cronos and Rhea and a brother of [[zeus|Zeus]] and [[poseidon|Poseidon]]."
+      pl: "Jest synem Kronosa i Rei oraz bratem [[zeus|Zeusa]] i [[poseidon|Posejdona]]."
     cites:
       - source: hesiod
         work: theogony
@@ -342,6 +345,7 @@ summary:
   - id: s3
     text:
       en: A fearful hound guards his house and lets nobody out again.
+      pl: "Jego domu strzeże straszny pies, który nikogo nie wypuszcza z powrotem."
     cites:
       - source: hesiod
         work: theogony
@@ -358,6 +362,7 @@ summary:
   - id: s4
     text:
       en: "He carries off Persephone, the daughter of Zeus and [[demeter|Demeter]], and she becomes his wife."
+      pl: "Porywa Persefonę, córkę Zeusa i [[demeter|Demeter]], a ona zostaje jego żoną."
     cites:
       - source: hesiod
         work: theogony
@@ -381,6 +386,7 @@ summary:
   - id: s5
     text:
       en: She spends a third of every year with him below and the rest of it with the other gods.
+      pl: "Trzecią część każdego roku spędza ona z nim w podziemiach, a resztę z innymi bogami."
     cites:
       - source: homeric-hymns
         passage: "2.445–447"
@@ -404,10 +410,12 @@ myths:
   - id: share
     title:
       en: The sons of Cronos
+      pl: Synowie Kronosa
     claims:
       - id: share-1
         text:
           en: Hades is one of the children whom Cronos swallows as soon as they are born.
+          pl: "Hades jest jednym z dzieci, które Kronos połyka zaraz po narodzinach."
         cites:
           - source: hesiod
             work: theogony
@@ -425,6 +433,7 @@ myths:
       - id: share-2
         text:
           en: Cronos has learned that a son of his own is destined to overcome him.
+          pl: "Kronos dowiedział się, że jest mu przeznaczone ulec własnemu synowi."
         cites:
           - source: hesiod
             work: theogony
@@ -441,6 +450,7 @@ myths:
       - id: share-3
         text:
           en: "Years later Cronos, vanquished by his son [[zeus|Zeus]], brings his children up again."
+          pl: "Po latach Kronos, pokonany przez swojego syna [[zeus|Zeusa]], zwraca połknięte dzieci."
         cites:
           - source: hesiod
             work: theogony
@@ -458,6 +468,7 @@ myths:
       - id: share-4
         text:
           en: "The gods whom Rhea bore to Cronos then make war on the [[glossary:titans|Titans]] for ten full years."
+          pl: "Bogowie, których Rea urodziła Kronosowi, toczą potem wojnę z [[glossary:titans|Tytanami]] przez dziesięć pełnych lat."
         cites:
           - source: hesiod
             work: theogony
@@ -474,6 +485,7 @@ myths:
       - id: share-5
         text:
           en: "In Apollodorus, the [[glossary:cyclopes|Cyclopes]] arm Hades with a helmet, Zeus with the thunderbolt and Poseidon with a [[glossary:trident|trident]]."
+          pl: "U Apollodorosa [[glossary:cyclopes|Cyklopi]] uzbrajają Hadesa w hełm, Zeusa w piorun, a Posejdona w [[glossary:trident|trójząb]]."
         cites:
           - source: apollodorus
             work: library
@@ -490,6 +502,7 @@ myths:
       - id: share-6
         text:
           en: "When the war with the Titans is settled, Zeus divides their honours among the gods."
+          pl: "Gdy wojna z Tytanami jest rozstrzygnięta, Zeus rozdziela między bogów zaszczyty."
         cites:
           - source: hesiod
             work: theogony
@@ -511,6 +524,7 @@ myths:
       - id: share-7
         text:
           en: "In the *Homeric Hymn to Demeter*, Helios, who watches over gods and men, says that Hades received a third share at the first division."
+          pl: "W *Hymnie homeryckim do Demeter* Helios, który czuwa nad bogami i ludźmi, mówi, że przy pierwszym podziale Hades otrzymał trzecią część."
         cites:
           - source: homeric-hymns
             passage: "2.62–87"
@@ -538,10 +552,12 @@ myths:
   - id: house
     title:
       en: The house below the earth
+      pl: Dom pod ziemią
     claims:
       - id: house-1
         text:
           en: Hades dwells under the earth in echoing halls that are also the halls of Persephone.
+          pl: "Hades mieszka pod ziemią, w rozbrzmiewających echem salach, które są także salami Persefony."
         cites:
           - source: hesiod
             work: theogony
@@ -564,6 +580,7 @@ myths:
       - id: house-2
         text:
           en: The hound at the gates fawns on those who go in but devours anyone he catches going out.
+          pl: "Pies u bram łasi się do tych, którzy wchodzą, ale pożera każdego, kogo przyłapie na wychodzeniu."
         cites:
           - source: hesiod
             work: theogony
@@ -581,6 +598,7 @@ myths:
       - id: house-3
         text:
           en: "Elsewhere in the *Theogony*, the hound of Hades is called [[glossary:cerberus|Cerberus]]."
+          pl: "W innym miejscu *Teogonii* pies Hadesa nosi imię [[glossary:cerberus|Cerber]]."
         cites:
           - source: hesiod
             work: theogony
@@ -599,6 +617,7 @@ myths:
       - id: house-4
         text:
           en: "In the *Odyssey*, the goddess Circe says that the house of Hades lies beyond the stream of Oceanus."
+          pl: "W *Odysei* bogini Kirke mówi, że dom Hadesa leży za nurtem Okeanosa."
         cites:
           - source: odyssey
             passage: "10.501–512"
@@ -616,6 +635,7 @@ myths:
       - id: house-5
         text:
           en: "There Minos, a son of Zeus, sits with a golden sceptre and gives judgement to the dead."
+          pl: "Zasiada tam ze złotym berłem Minos, syn Zeusa, i sądzi zmarłych."
         cites:
           - source: odyssey
             passage: "11.568–571"
@@ -631,6 +651,7 @@ myths:
       - id: house-6
         text:
           en: "In the *Iliad*, Poseidon shakes the earth, and Hades cries out in fear that it will split open above him."
+          pl: "W *Iliadzie* Posejdon wstrząsa ziemią, a Hades krzyczy ze strachu, że rozstąpi się ona nad nim."
         cites:
           - source: iliad
             passage: "20.57–65"
@@ -653,6 +674,13 @@ myths:
                   Bał się, by Neptun ciężkim troyzęba zamachem,
                   Nie wzruszył do samego gruntu zasad ziemnych,
                   I nie odkrył tych siedlifk, czarnych, puftych, ciemnych,
+                shown:
+                  pl:
+                    text: |-
+                      Król piekieł upadł z tronu, krzyknął zjęty strachem,
+                      Bał się, by [Posejdon] ciężkim trojzęba zamachem,
+                      Nie wzruszył do samego gruntu zasad ziemnych,
+                      I nie odkrył tych siedlisk, czarnych, pustych, ciemnych,
           - source: homeric-hymns
             passage: "2.77–87"
             volume: hesiod-hymns
@@ -667,6 +695,7 @@ myths:
       - id: house-7
         text:
           en: Then mortals and gods would see his dread, dank home, which even the gods loathe.
+          pl: "Wtedy śmiertelni i bogowie ujrzeliby jego straszny, wilgotny dom, do którego nawet bogowie czują odrazę."
         cites:
           - source: iliad
             passage: "20.61–65"
@@ -682,10 +711,12 @@ myths:
   - id: taking
     title:
       en: The taking of Persephone
+      pl: Porwanie Persefony
     claims:
       - id: taking-1
         text:
           en: Zeus gives his daughter Persephone to Hades as a wife.
+          pl: "Zeus daje Hadesowi za żonę swoją córkę Persefonę."
         cites:
           - source: hesiod
             work: theogony
@@ -713,6 +744,7 @@ myths:
       - id: taking-2
         text:
           en: "To please Hades, Earth makes a marvellous flower grow as a snare for the girl, a narcissus."
+          pl: "Chcąc dogodzić Hadesowi, Ziemia sprawia, że jako pułapka na dziewczynę wyrasta cudowny kwiat, narcyz."
         cites:
           - source: homeric-hymns
             passage: "2.2–11"
@@ -736,6 +768,7 @@ myths:
       - id: taking-3
         text:
           en: "When she reaches for it, the ground opens and the god springs out with his immortal horses."
+          pl: "Gdy Persefona po niego sięga, ziemia się rozstępuje i wyskakuje z niej bóg ze swoimi nieśmiertelnymi końmi."
         cites:
           - source: homeric-hymns
             passage: "2.15–18"
@@ -757,6 +790,7 @@ myths:
       - id: taking-4
         text:
           en: "He takes her on his golden chariot against her will, while she cries out to her father."
+          pl: "Zabiera ją na swój złoty rydwan wbrew jej woli, a ona krzykiem wzywa ojca."
         cites:
           - source: homeric-hymns
             passage: "2.19–32"
@@ -772,6 +806,7 @@ myths:
       - id: taking-5
         text:
           en: "Demeter, in her anger, keeps the seed hidden from men, and Zeus sends [[hermes|Hermes]] to bring Persephone back."
+          pl: "Rozgniewana Demeter ukrywa przed ludźmi ziarno, a Zeus posyła [[hermes|Hermesa]], by sprowadził Persefonę z powrotem."
         cites:
           - source: homeric-hymns
             passage: "2.334–341"
@@ -795,6 +830,7 @@ myths:
       - id: taking-6
         text:
           en: "Hermes finds Hades seated on a couch, and beside him his wife, who longs for her mother."
+          pl: "Hermes zastaje Hadesa siedzącego na łożu, a obok niego jego żonę, która tęskni za matką."
         cites:
           - source: homeric-hymns
             passage: "2.340–345"
@@ -810,10 +846,12 @@ myths:
   - id: seed
     title:
       en: The pomegranate seed
+      pl: Ziarno granatu
     claims:
       - id: seed-1
         text:
           en: Hades smiles grimly and obeys Zeus.
+          pl: "Hades uśmiecha się ponuro i okazuje Zeusowi posłuszeństwo."
         cites:
           - source: homeric-hymns
             passage: "2.347–358"
@@ -829,6 +867,7 @@ myths:
       - id: seed-2
         text:
           en: He tells Persephone that he is no unfitting husband and that with him she shall have the greatest rights among the gods.
+          pl: "Mówi Persefonie, że nie jest niegodnym jej mężem i że u jego boku będzie miała największe prawa wśród bogów."
         cites:
           - source: homeric-hymns
             passage: "2.359–366"
@@ -840,6 +879,9 @@ myths:
               - text: And while you are here, you shall rule all that lives and moves and shall have the greatest rights among the deathless gods
                 shown:
                   en: {}
+                  pl:
+                    text: "A dopóki tu jesteś, będziesz władać wszystkim, co żyje i się porusza, i będziesz miała największe prawa wśród nieśmiertelnych bogów"
+                    ours: true
         check:
           verdict: supported
           date: 2026-12-24
@@ -847,6 +889,7 @@ myths:
       - id: seed-3
         text:
           en: "She springs up for joy, but he secretly gives her a sweet pomegranate seed to eat."
+          pl: "Persefona zrywa się z radości, ale on potajemnie daje jej do zjedzenia słodkie ziarno granatu."
         cites:
           - source: homeric-hymns
             passage: "2.370–373"
@@ -862,6 +905,7 @@ myths:
       - id: seed-4
         text:
           en: In this way he makes sure that she will not stay with Demeter for ever.
+          pl: "W ten sposób zapewnia sobie, że Persefona nie pozostanie u Demeter na zawsze."
         cites:
           - source: homeric-hymns
             passage: "2.372–374"
@@ -876,6 +920,7 @@ myths:
       - id: seed-5
         text:
           en: Then he harnesses his horses to the golden chariot, and Hermes drives her up.
+          pl: "Potem zaprzęga konie do złotego rydwanu, a Hermes zawozi Persefonę na górę."
         cites:
           - source: homeric-hymns
             passage: "2.374–385"
@@ -899,6 +944,7 @@ myths:
       - id: seed-6
         text:
           en: "Because she has tasted food below, she must go back to him for a third of every year."
+          pl: "Ponieważ skosztowała jedzenia w podziemiach, musi wracać do Hadesa na trzecią część każdego roku."
         cites:
           - source: homeric-hymns
             passage: "2.393–400"
@@ -923,10 +969,12 @@ myths:
   - id: visitors
     title:
       en: Visitors to the lower world
+      pl: Goście w świecie podziemnym
     claims:
       - id: visitors-1
         text:
           en: "Orpheus, whose songs move stones and trees, persuades Hades to send up his dead wife Eurydice."
+          pl: "Orfeusz, którego pieśni poruszają kamienie i drzewa, nakłania Hadesa, by odesłał mu na górę zmarłą żonę, Eurydykę."
         cites:
           - source: apollodorus
             work: library
@@ -947,6 +995,7 @@ myths:
       - id: visitors-2
         text:
           en: Hades sets a condition that Orpheus must not turn round before he reaches his own house.
+          pl: "Hades stawia warunek, że Orfeusz nie może się odwrócić, dopóki nie dotrze do własnego domu."
         cites:
           - source: apollodorus
             work: library
@@ -962,6 +1011,7 @@ myths:
       - id: visitors-3
         text:
           en: "Orpheus turns round and sees his wife, and she goes back."
+          pl: "Orfeusz odwraca się i widzi żonę, a ona zawraca."
         cites:
           - source: apollodorus
             work: library
@@ -978,6 +1028,7 @@ myths:
       - id: visitors-4
         text:
           en: "Theseus of Athens comes down to win Persephone as a bride for his companion Peirithous."
+          pl: "Tezeusz z Aten schodzi w podziemia, by zdobyć Persefonę na żonę dla swojego towarzysza Pejritoosa."
         cites:
           - source: apollodorus
             work: epitome
@@ -995,6 +1046,7 @@ myths:
       - id: visitors-5
         text:
           en: "Hades seats them on the Chair of Forgetfulness, to which they grow, held fast by coils of serpents."
+          pl: "Hades sadza ich na Krześle Zapomnienia, do którego przyrastają, mocno trzymani w splotach węży."
         cites:
           - source: apollodorus
             work: epitome
@@ -1010,6 +1062,7 @@ myths:
       - id: visitors-6
         text:
           en: "Peirithous stays bound for ever, but [[glossary:heracles|Heracles]], a son of Zeus, brings Theseus up."
+          pl: "Pejritoos pozostaje skrępowany na zawsze, ale [[glossary:heracles|Herakles]], syn Zeusa, wyprowadza Tezeusza na górę."
         cites:
           - source: hesiod
             work: theogony
@@ -1032,6 +1085,7 @@ myths:
       - id: visitors-7
         text:
           en: "Hades lets Heracles take Cerberus, provided that he masters him without his weapons."
+          pl: "Hades pozwala Heraklesowi zabrać Cerbera, pod warunkiem że ten ujarzmi go bez użycia swojej broni."
         cites:
           - source: apollodorus
             work: library
@@ -1047,6 +1101,7 @@ myths:
       - id: visitors-8
         text:
           en: Heracles grips the hound until it yields, and later he brings it back.
+          pl: "Herakles ściska psa, aż ten ulega, a później przyprowadza go z powrotem."
         cites:
           - source: apollodorus
             work: library
@@ -1063,10 +1118,12 @@ myths:
   - id: dreaded
     title:
       en: The dreaded god
+      pl: Bóg budzący lęk
     claims:
       - id: dreaded-1
         text:
           en: "In the *Iliad*, King Agamemnon says that mortals hate Hades most of all the gods, because nothing can soothe him."
+          pl: "W *Iliadzie* król Agamemnon mówi, że śmiertelni nienawidzą Hadesa najbardziej ze wszystkich bogów, ponieważ nic nie może go ułagodzić."
         cites:
           - source: iliad
             passage: "9.114"
@@ -1088,6 +1145,7 @@ myths:
       - id: dreaded-2
         text:
           en: "According to Smith’s *Dictionary*, people preferred to call him Pluton, the giver of wealth, to saying his dreaded name."
+          pl: "Według *Słownika* Smitha ludzie woleli nazywać go Plutonem, dawcą bogactwa, niż wymawiać jego budzące lęk imię."
         cites:
           - source: smith
             passage: Hades
@@ -1102,6 +1160,7 @@ myths:
       - id: dreaded-3
         text:
           en: "He had a temple in Elis, the *Dictionary* adds, that was opened only once a year."
+          pl: "*Słownik* dodaje, że w Elidzie miał on świątynię, którą otwierano tylko raz w roku."
         cites:
           - source: smith
             passage: Hades
@@ -1116,6 +1175,7 @@ myths:
       - id: dreaded-4
         text:
           en: Whoever wears the cap of Hades cannot be seen by others.
+          pl: "Kto nosi czapkę Hadesa, tego inni nie widzą."
         cites:
           - source: apollodorus
             work: library
@@ -1132,6 +1192,7 @@ myths:
       - id: dreaded-5
         text:
           en: "In the *Iliad*, [[athena|Athena]] puts it on so that [[ares|Ares]] will not see her."
+          pl: "W *Iliadzie* wkłada ją [[athena|Atena]], żeby nie zobaczył jej [[ares|Ares]]."
         cites:
           - source: iliad
             passage: "5.844–845"
@@ -1146,6 +1207,7 @@ myths:
       - id: dreaded-6
         text:
           en: Heracles once wounds Hades with an arrow at Pylos.
+          pl: "Pewnego razu Herakles rani Hadesa strzałą w Pylos."
         cites:
           - source: iliad
             passage: "5.395–397"
@@ -1169,6 +1231,7 @@ myths:
       - id: dreaded-7
         text:
           en: "In pain the god goes up to [[glossary:olympus|Olympus]], where Paeeon heals him with herbs."
+          pl: "Cierpiąc z bólu, bóg udaje się na [[glossary:olympus|Olimp]], gdzie Pajeon leczy go ziołami."
         cites:
           - source: iliad
             passage: "5.395–402"
@@ -1191,10 +1254,12 @@ variants:
     of: share-6
     title:
       en: The casting of lots
+      pl: Ciągnięcie losów
     claims:
       - id: v-lots-1
         text:
           en: "In the *Iliad*, Poseidon says that the three brothers cast lots and that the murky darkness fell to Hades."
+          pl: "W *Iliadzie* Posejdon mówi, że trzej bracia ciągnęli losy i że Hadesowi przypadł gęsty mrok."
         cites:
           - source: iliad
             passage: "15.184–205"
@@ -1211,6 +1276,7 @@ variants:
       - id: v-lots-2
         text:
           en: Apollodorus also tells of the lots.
+          pl: "O ciągnięciu losów opowiada także Apollodoros."
         cites:
           - source: apollodorus
             work: library
@@ -1227,10 +1293,12 @@ variants:
     of: seed-3
     title:
       en: The seed eaten by force
+      pl: Ziarno zjedzone pod przymusem
     claims:
       - id: v-forced-1
         text:
           en: "In the *Homeric Hymn to Demeter*, Hades gives Persephone the seed secretly, but she herself says that he forced her to taste it."
+          pl: "W *Hymnie homeryckim do Demeter* Hades daje Persefonie ziarno potajemnie, ona sama jednak mówi, że zmusił ją do skosztowania go."
         cites:
           - source: homeric-hymns
             passage: "2.357–373"
@@ -1266,10 +1334,12 @@ variants:
     of: seed-6
     title:
       en: Half of the year
+      pl: Połowa roku
     claims:
       - id: v-half-1
         text:
           en: "According to Smith’s *Dictionary*, later writers have Persephone spend half of every year below."
+          pl: "Według *Słownika* Smitha u późniejszych pisarzy Persefona spędza w podziemiach połowę każdego roku."
         cites:
           - source: smith
             passage: Persephone
@@ -1281,12 +1351,27 @@ variants:
           verdict: supported
           date: 2026-12-24
           fingerprint: sha256:12d47f174e908e42
+flags:
+  - note: "Three Polish wordings: „czapka niewidka” or „czapka niewidzialności” for the cap of invisibility; „dom Hadesa” or „Hades” for the house of Hades; „podziemia” or „świat podziemny” for “below”. Recommended: „czapka niewidka”, the usual Polish word for such a cap; „dom Hadesa”, so that the god's name does not also name the place; „świat podziemny” for “the lower world” and the shorter „podziemia” for “below”."
+    by: checker
+    lang: pl
+    date: 2026-12-24
+    status: resolved
+    answer: "The recommended wordings stay. Later Greek pages follow this (standing rule of the owner, 2026-12-24)."
 checked:
   en:
     date: 2026-12-24
     fingerprint: sha256:7b34dd8c364cc9aca9bc2ac36269fcbda20ee67944870592c67c3f375c9c4776
+  pl:
+    date: 2026-12-24
+    fingerprint: sha256:90a2ecbb3a9709727f413f6d6380f562fdf4352593149fc5585c234904583de4
+    of: sha256:2c5d320b45b33e437adbd51ecdef85722a8a98effd6df27d212349f68d1db904
 approvals:
   en:
     by: checks
     date: 2026-12-24
     fingerprint: sha256:7b34dd8c364cc9aca9bc2ac36269fcbda20ee67944870592c67c3f375c9c4776
+  pl:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:90a2ecbb3a9709727f413f6d6380f562fdf4352593149fc5585c234904583de4

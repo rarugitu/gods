@@ -3,6 +3,7 @@ pantheon: greek
 type: god
 name:
   en: Demeter
+  pl: Demeter
 original:
   text: Δημήτηρ
   lang: grc
@@ -69,7 +70,7 @@ domains:
       fingerprint: sha256:9549eee642b06ac2
 symbols:
   - id: grain
-    name: { en: ears of grain }
+    name: { en: ears of grain, pl: kłosy zboża }
     cites:
       - source: hesiod
         work: works-and-days
@@ -89,7 +90,7 @@ symbols:
       date: 2026-12-24
       fingerprint: sha256:a110b3e111f5320f
   - id: torch
-    name: { en: torch }
+    name: { en: torch, pl: pochodnia }
     cites:
       - source: homeric-hymns
         passage: "2.47–54"
@@ -109,7 +110,7 @@ symbols:
       date: 2026-12-24
       fingerprint: sha256:7c7344241347a42a
   - id: poppy
-    name: { en: poppy }
+    name: { en: poppy, pl: mak }
     cites:
       - source: smith
         passage: Demeter
@@ -122,7 +123,7 @@ symbols:
       date: 2026-12-24
       fingerprint: sha256:d0cc32ec12e63460
   - id: golden-sword
-    name: { en: golden sword }
+    name: { en: golden sword, pl: złoty miecz }
     cites:
       - source: homeric-hymns
         passage: "2.4"
@@ -137,7 +138,7 @@ symbols:
 relatives:
   - id: parent-cronos
     kind: parent
-    name: { en: Cronos }
+    name: { en: Cronos, pl: Kronos }
     cites:
       - source: hesiod
         work: theogony
@@ -154,7 +155,7 @@ relatives:
       fingerprint: sha256:157b68ee15a2f8d7
   - id: parent-rhea
     kind: parent
-    name: { en: Rhea }
+    name: { en: Rhea, pl: Rea }
     cites:
       - source: hesiod
         work: theogony
@@ -177,7 +178,7 @@ relatives:
       fingerprint: sha256:3af67ed2328fed0a
   - id: sibling-hestia
     kind: sibling
-    name: { en: Hestia }
+    name: { en: Hestia, pl: Hestia }
     ref: hestia
     cites:
       - source: hesiod
@@ -195,7 +196,7 @@ relatives:
       fingerprint: sha256:afbe97c843f67e7b
   - id: sibling-hera
     kind: sibling
-    name: { en: Hera }
+    name: { en: Hera, pl: Hera }
     ref: hera
     cites:
       - source: hesiod
@@ -213,7 +214,7 @@ relatives:
       fingerprint: sha256:9b1a99e022991279
   - id: sibling-hades
     kind: sibling
-    name: { en: Hades }
+    name: { en: Hades, pl: Hades }
     ref: hades
     cites:
       - source: hesiod
@@ -231,7 +232,7 @@ relatives:
       fingerprint: sha256:716d520e48db0596
   - id: sibling-poseidon
     kind: sibling
-    name: { en: Poseidon }
+    name: { en: Poseidon, pl: Posejdon }
     ref: poseidon
     cites:
       - source: hesiod
@@ -256,7 +257,7 @@ relatives:
       fingerprint: sha256:e5b35bcd749c9103
   - id: sibling-zeus
     kind: sibling
-    name: { en: Zeus }
+    name: { en: Zeus, pl: Zeus }
     ref: zeus
     cites:
       - source: hesiod
@@ -274,7 +275,7 @@ relatives:
       fingerprint: sha256:c250f03d7a5428fb
   - id: consort-zeus
     kind: consort
-    name: { en: Zeus }
+    name: { en: Zeus, pl: Zeus }
     ref: zeus
     cites:
       - source: hesiod
@@ -296,7 +297,7 @@ relatives:
       fingerprint: sha256:1cb4813a9aa6a9eb
   - id: consort-iasion
     kind: consort
-    name: { en: Iasion }
+    name: { en: Iasion, pl: Jazjon }
     cites:
       - source: hesiod
         work: theogony
@@ -311,7 +312,7 @@ relatives:
       fingerprint: sha256:15b95a32eacc3662
   - id: consort-poseidon
     kind: consort
-    name: { en: Poseidon }
+    name: { en: Poseidon, pl: Posejdon }
     ref: poseidon
     cites:
       - source: apollodorus
@@ -327,7 +328,7 @@ relatives:
       fingerprint: sha256:e1bfdec68b029d96
   - id: child-persephone
     kind: child
-    name: { en: Persephone }
+    name: { en: Persephone, pl: Persefona }
     cites:
       - source: hesiod
         work: theogony
@@ -342,7 +343,7 @@ relatives:
       fingerprint: sha256:367c2dc0c6671067
   - id: child-plutus
     kind: child
-    name: { en: Plutus }
+    name: { en: Plutus, pl: Plutos }
     cites:
       - source: hesiod
         work: theogony
@@ -357,7 +358,7 @@ relatives:
       fingerprint: sha256:58bd3ed489e71e9f
   - id: child-arion
     kind: child
-    name: { en: Arion }
+    name: { en: Arion, pl: Arion }
     cites:
       - source: apollodorus
         work: library
@@ -372,7 +373,7 @@ relatives:
       fingerprint: sha256:86724f913afde68f
   - id: counterpart-ceres
     kind: counterpart
-    name: { en: Ceres }
+    name: { en: Ceres, pl: Ceres }
     ref: roman/ceres
     cites:
       - source: smith
@@ -391,6 +392,7 @@ summary:
   - id: s1
     text:
       en: Demeter is the goddess of grain and of the fruits of the earth.
+      pl: "Demeter jest boginią zboża i płodów ziemi."
     cites:
       - source: hesiod
         work: works-and-days
@@ -413,6 +415,7 @@ summary:
   - id: s2
     text:
       en: "She is a daughter of Cronos and Rhea and a sister of [[zeus|Zeus]]."
+      pl: "Jest córką Kronosa i Rei oraz siostrą [[zeus|Zeusa]]."
     cites:
       - source: hesiod
         work: theogony
@@ -430,6 +433,7 @@ summary:
   - id: s3
     text:
       en: "By Zeus she has a daughter, Persephone, whom [[hades|Hades]], a brother of Zeus and Demeter, carries off."
+      pl: "Ma z Zeusem córkę, Persefonę, którą porywa [[hades|Hades]], brat Zeusa i Demeter."
     cites:
       - source: hesiod
         work: theogony
@@ -453,6 +457,7 @@ summary:
   - id: s4
     text:
       en: In her grief and anger Demeter lets no seed sprout, and famine threatens the whole of mankind.
+      pl: "W smutku i gniewie Demeter nie pozwala wykiełkować żadnemu ziarnu, a całej ludzkości grozi głód."
     cites:
       - source: homeric-hymns
         passage: "2.302–313"
@@ -475,6 +480,7 @@ summary:
   - id: s5
     text:
       en: "At [[glossary:eleusis|Eleusis]] the people build her a temple, and she teaches her mysteries to the kings."
+      pl: "W [[glossary:eleusis|Eleusis]] lud buduje jej świątynię, a ona uczy królów swoich misteriów."
     cites:
       - source: homeric-hymns
         passage: "2.296–319"
@@ -499,10 +505,12 @@ myths:
   - id: search
     title:
       en: The search for Persephone
+      pl: Poszukiwanie Persefony
     claims:
       - id: search-1
         text:
           en: Persephone is gathering flowers in a meadow, away from her mother.
+          pl: "Persefona zbiera kwiaty na łące, z dala od matki."
         cites:
           - source: homeric-hymns
             passage: "2.4–8"
@@ -524,6 +532,7 @@ myths:
       - id: search-2
         text:
           en: "With the leave of [[zeus|Zeus]], his brother [[hades|Hades]] carries her off by force."
+          pl: "Za zgodą [[zeus|Zeusa]] jego brat [[hades|Hades]] porywa ją siłą."
         cites:
           - source: homeric-hymns
             passage: "2.30–32"
@@ -545,6 +554,7 @@ myths:
       - id: search-3
         text:
           en: Demeter hears her daughter cry out and speeds over land and sea to look for her.
+          pl: "Demeter słyszy krzyk córki i pędzi przez ląd i morze, by jej szukać."
         cites:
           - source: homeric-hymns
             passage: "2.38–54"
@@ -572,6 +582,7 @@ myths:
       - id: search-4
         text:
           en: For nine days she wanders over the earth with flaming torches in her hands.
+          pl: "Przez dziewięć dni wędruje po ziemi z płonącymi pochodniami w rękach."
         cites:
           - source: homeric-hymns
             passage: "2.47–54"
@@ -587,6 +598,7 @@ myths:
       - id: search-5
         text:
           en: "On the tenth day she meets Hecate, the daughter of Persaeus, who heard Persephone’s voice but did not see who took her."
+          pl: "Dziesiątego dnia spotyka Hekatę, córkę Persajosa, która słyszała głos Persefony, ale nie widziała, kto ją zabrał."
         cites:
           - source: homeric-hymns
             passage: "2.24–25"
@@ -608,6 +620,7 @@ myths:
       - id: search-6
         text:
           en: "Together they go to Helios, who looks down with his beams over all the earth and sea."
+          pl: "Razem idą do Heliosa, który swoimi promieniami spogląda z góry na całą ziemię i morze."
         cites:
           - source: homeric-hymns
             passage: "2.59–71"
@@ -624,6 +637,7 @@ myths:
       - id: search-7
         text:
           en: He tells Demeter that Zeus gave the girl to Hades as his wife, and that Hades took her down to his realm of gloom.
+          pl: "Helios mówi Demeter, że Zeus dał dziewczynę Hadesowi za żonę i że Hades zabrał ją w dół, do swojego królestwa mroku."
         cites:
           - source: homeric-hymns
             passage: "2.74–81"
@@ -640,6 +654,7 @@ myths:
       - id: search-8
         text:
           en: Angry with Zeus, she leaves the company of the gods and goes among men.
+          pl: "Rozgniewana na Zeusa Demeter opuszcza grono bogów i idzie między ludzi."
         cites:
           - source: homeric-hymns
             passage: "2.78–94"
@@ -662,10 +677,12 @@ myths:
   - id: nurse
     title:
       en: The nurse at Eleusis
+      pl: Piastunka w Eleusis
     claims:
       - id: nurse-1
         text:
           en: "In the shape of an old woman, Demeter sits down by a well at [[glossary:eleusis|Eleusis]]."
+          pl: "Pod postacią starej kobiety Demeter siada przy studni w [[glossary:eleusis|Eleusis]]."
         cites:
           - source: homeric-hymns
             passage: "2.91–102"
@@ -685,6 +702,7 @@ myths:
       - id: nurse-2
         text:
           en: "The daughters of Celeus, the lord of the place, do not know her and lead her to their father’s house."
+          pl: "Córki Keleosa, pana tego miejsca, nie rozpoznają jej i prowadzą ją do domu swojego ojca."
         cites:
           - source: homeric-hymns
             passage: "2.96–111"
@@ -710,6 +728,7 @@ myths:
       - id: nurse-3
         text:
           en: Their mother Metaneira gives the stranger her little son Demophoon to nurse.
+          pl: "Ich matka Metanejra oddaje nieznajomej pod opiekę swojego małego syna, Demofonta."
         cites:
           - source: homeric-hymns
             passage: "2.212–235"
@@ -732,6 +751,7 @@ myths:
       - id: nurse-4
         text:
           en: By day Demeter anoints the child with ambrosia, and by night she hides him in the fire.
+          pl: "W dzień Demeter namaszcza dziecko ambrozją, a w nocy ukrywa je w ogniu."
         cites:
           - source: homeric-hymns
             passage: "2.235–240"
@@ -751,6 +771,7 @@ myths:
       - id: nurse-5
         text:
           en: "She would have made him immortal, but Metaneira keeps watch by night, sees him in the fire and cries out."
+          pl: "Uczyniłaby je nieśmiertelnym, ale Metanejra czuwa w nocy, widzi syna w ogniu i podnosi krzyk."
         cites:
           - source: homeric-hymns
             passage: "2.242–249"
@@ -767,6 +788,7 @@ myths:
       - id: nurse-6
         text:
           en: "In anger Demeter snatches the boy from the fire and says that he can no longer escape death."
+          pl: "W gniewie Demeter wyrywa chłopca z ognia i mówi, że nie zdoła on już uniknąć śmierci."
         cites:
           - source: homeric-hymns
             passage: "2.250–262"
@@ -783,6 +805,7 @@ myths:
       - id: nurse-7
         text:
           en: She says who she is and tells the people to build her a great temple.
+          pl: "Wyjawia, kim jest, i każe, by lud zbudował jej wielką świątynię."
         cites:
           - source: homeric-hymns
             passage: "2.268–272"
@@ -793,6 +816,9 @@ myths:
                 shown:
                   en:
                     text: Lo! I am that Demeter who has share of honour and is the greatest help and cause of joy to the undying gods and mortal men.
+                  pl:
+                    text: "Oto ja jestem ową Demeter, która ma udział w czci i jest największą pomocą i źródłem radości dla nieśmiertelnych bogów i śmiertelnych ludzi."
+                    ours: true
               - text: let all the people build me a great temple and an altar below it
         check:
           verdict: supported
@@ -801,6 +827,7 @@ myths:
       - id: nurse-8
         text:
           en: "Then she puts off old age, and light from her body fills the house."
+          pl: "Potem zrzuca z siebie starość, a światło bijące od jej ciała wypełnia dom."
         cites:
           - source: homeric-hymns
             passage: "2.275–281"
@@ -817,10 +844,12 @@ myths:
   - id: famine
     title:
       en: The year without grain
+      pl: Rok bez zboża
     claims:
       - id: famine-1
         text:
           en: "Demeter stays in the new temple, apart from all the gods, and longs for her daughter."
+          pl: "Demeter pozostaje w nowej świątyni, z dala od wszystkich bogów, i tęskni za córką."
         cites:
           - source: homeric-hymns
             passage: "2.296–304"
@@ -837,6 +866,7 @@ myths:
       - id: famine-2
         text:
           en: She brings a cruel year upon mankind and keeps the seed hidden in the ground.
+          pl: "Sprowadza na ludzi okrutny rok i trzyma ziarno ukryte w ziemi."
         cites:
           - source: homeric-hymns
             passage: "2.305–307"
@@ -851,6 +881,7 @@ myths:
       - id: famine-3
         text:
           en: Hunger would have destroyed the human race and robbed the gods of their sacrifices, had Zeus not noticed.
+          pl: "Głód zniszczyłby ród ludzki i pozbawił bogów ofiar, gdyby Zeus tego nie dostrzegł."
         cites:
           - source: homeric-hymns
             passage: "2.310–313"
@@ -865,6 +896,7 @@ myths:
       - id: famine-4
         text:
           en: "He sends golden-winged Iris to call Demeter back, and then all the other gods, one after another."
+          pl: "Zeus posyła złotoskrzydłą Iris, by wezwała Demeter z powrotem, a potem posyła wszystkich innych bogów, jednego po drugim."
         cites:
           - source: homeric-hymns
             passage: "2.313–328"
@@ -882,6 +914,7 @@ myths:
       - id: famine-5
         text:
           en: "She vows not to set foot on [[glossary:olympus|Olympus]] or let fruit grow until she sees her daughter."
+          pl: "Demeter przysięga, że nie postawi stopy na [[glossary:olympus|Olimpie]] i nie pozwoli rosnąć płodom ziemi, dopóki nie zobaczy córki."
         cites:
           - source: homeric-hymns
             passage: "2.324–333"
@@ -897,10 +930,12 @@ myths:
   - id: return
     title:
       en: The return of Persephone
+      pl: Powrót Persefony
     claims:
       - id: return-1
         text:
           en: "Zeus now has [[hermes|Hermes]] fetch Persephone from below, and a chariot brings her to her mother’s temple."
+          pl: "Wtedy Zeus każe [[hermes|Hermesowi]] sprowadzić Persefonę z podziemi, a rydwan przywozi ją przed świątynię matki."
         cites:
           - source: homeric-hymns
             passage: "2.334–341"
@@ -924,6 +959,7 @@ myths:
       - id: return-2
         text:
           en: Demeter rushes out, and mother and daughter embrace.
+          pl: "Demeter wybiega, a matka i córka padają sobie w objęcia."
         cites:
           - source: homeric-hymns
             passage: "2.384–389"
@@ -940,6 +976,7 @@ myths:
       - id: return-3
         text:
           en: "If Persephone has eaten anything below, her mother says, she must spend a third part of every year there."
+          pl: "Matka mówi, że jeśli Persefona zjadła coś w podziemiach, musi spędzać tam trzecią część każdego roku."
         cites:
           - source: homeric-hymns
             passage: "2.387–400"
@@ -956,6 +993,7 @@ myths:
       - id: return-4
         text:
           en: "When the flowers of spring bloom, Demeter adds, her daughter will come up again."
+          pl: "Demeter dodaje, że gdy zakwitną wiosenne kwiaty, jej córka znów wyjdzie na powierzchnię."
         cites:
           - source: homeric-hymns
             passage: "2.390–403"
@@ -971,6 +1009,7 @@ myths:
       - id: return-5
         text:
           en: Persephone has indeed tasted a pomegranate seed that Hades gave her.
+          pl: "Persefona rzeczywiście skosztowała ziarna granatu, które dał jej Hades."
         cites:
           - source: homeric-hymns
             passage: "2.347–374"
@@ -994,6 +1033,7 @@ myths:
       - id: return-6
         text:
           en: "Zeus agrees to this division of the year and sends Rhea, Demeter’s mother, to bring her back to the gods."
+          pl: "Zeus zgadza się na taki podział roku i posyła Reę, matkę Demeter, by sprowadziła ją z powrotem do bogów."
         cites:
           - source: homeric-hymns
             passage: "2.441–447"
@@ -1016,6 +1056,7 @@ myths:
       - id: return-7
         text:
           en: "Demeter makes fruit spring up at once, and the whole earth is laden with leaves and flowers."
+          pl: "Demeter od razu sprawia, że wyrastają plony, a cała ziemia okrywa się liśćmi i kwiatami."
         cites:
           - source: homeric-hymns
             passage: "2.470–473"
@@ -1030,10 +1071,12 @@ myths:
   - id: mysteries
     title:
       en: Her mysteries and her grain
+      pl: Jej misteria i jej zboże
     claims:
       - id: mysteries-1
         text:
           en: "Demeter then teaches her mysteries to Celeus, Triptolemus and other kings."
+          pl: "Potem Demeter uczy swoich misteriów Keleosa, Triptolemosa i innych królów."
         cites:
           - source: homeric-hymns
             passage: "2.470–477"
@@ -1049,6 +1092,7 @@ myths:
       - id: mysteries-2
         text:
           en: Nobody may pry into them or speak of them.
+          pl: "Nikomu nie wolno w nie wnikać ani o nich mówić."
         cites:
           - source: homeric-hymns
             passage: "2.476–479"
@@ -1063,6 +1107,7 @@ myths:
       - id: mysteries-3
         text:
           en: "In the *Homeric Hymn to Demeter*, the uninitiated have no such good lot after death as those who have seen the mysteries."
+          pl: "W *Hymnie homeryckim do Demeter* niewtajemniczonych nie czeka po śmierci tak dobry los jak tych, którzy widzieli misteria."
         cites:
           - source: homeric-hymns
             passage: "2.480–482"
@@ -1072,6 +1117,9 @@ myths:
               - text: Happy is he among men upon earth who has seen these mysteries; but he who is uninitiate and who has no part in them, never has lot of like good things once he is dead
                 shown:
                   en: {}
+                  pl:
+                    text: "Szczęśliwy ten z ludzi na ziemi, kto widział te misteria; lecz kto nie został wtajemniczony i nie ma w nich udziału, temu po śmierci nigdy nie przypadną podobne dobra"
+                    ours: true
         check:
           verdict: supported
           date: 2026-12-24
@@ -1079,6 +1127,7 @@ myths:
       - id: mysteries-4
         text:
           en: "In Apollodorus, Demeter gives Triptolemus, the elder child of Metaneira, wheat and a chariot of winged dragons."
+          pl: "U Apollodorosa Demeter daje Triptolemosowi, starszemu z dzieci Metanejry, pszenicę i rydwan zaprzężony w skrzydlate smoki."
         cites:
           - source: apollodorus
             work: library
@@ -1097,6 +1146,7 @@ myths:
       - id: mysteries-5
         text:
           en: Carried through the sky, he sows the whole inhabited earth.
+          pl: "Unoszony po niebie, Triptolemos obsiewa całą zamieszkaną ziemię."
         cites:
           - source: apollodorus
             work: library
@@ -1113,6 +1163,7 @@ myths:
       - id: mysteries-6
         text:
           en: "Hesiod tells the farmer to pray to her for heavy grain when he begins to plough."
+          pl: "Hezjod każe rolnikowi modlić się do Demeter o ciężkie ziarno, gdy zaczyna orkę."
         cites:
           - source: hesiod
             work: works-and-days
@@ -1129,6 +1180,7 @@ myths:
       - id: mysteries-7
         text:
           en: "According to Smith’s *Dictionary*, the Thesmophoria and the Eleusinia were the chief of her many festivals."
+          pl: "Według *Słownika* Smitha najważniejszymi z jej licznych świąt były Tesmoforia i Eleuzynia."
         cites:
           - source: smith
             passage: Demeter
@@ -1143,10 +1195,12 @@ myths:
   - id: iasion
     title:
       en: Iasion, Plutus and Arion
+      pl: Jazjon, Plutos i Arion
     claims:
       - id: iasion-1
         text:
           en: In Crete Demeter is joined in love with the hero Iasion in a field ploughed three times.
+          pl: "Na Krecie Demeter łączy się w miłości z herosem Jazjonem na trzykrotnie zaoranym polu."
         cites:
           - source: hesiod
             work: theogony
@@ -1162,6 +1216,7 @@ myths:
       - id: iasion-2
         text:
           en: "She bears Plutus, a kindly god who makes rich the man into whose hands he comes."
+          pl: "Rodzi Plutosa, życzliwego boga, który czyni bogatym tego, w czyje ręce trafi."
         cites:
           - source: hesiod
             work: theogony
@@ -1179,6 +1234,7 @@ myths:
       - id: iasion-3
         text:
           en: "In the *Odyssey*, the goddess Calypso says that Zeus killed Iasion with his thunderbolt when he learned of it."
+          pl: "W *Odysei* bogini Kalipso mówi, że gdy Zeus się o tym dowiedział, zabił Jazjona piorunem."
         cites:
           - source: odyssey
             passage: "5.116–128"
@@ -1194,6 +1250,7 @@ myths:
       - id: iasion-4
         text:
           en: "Apollodorus names another child of hers, the horse Arion, whose father is [[poseidon|Poseidon]]."
+          pl: "Apollodoros wymienia jeszcze jedno jej dziecko, konia Ariona, którego ojcem jest [[poseidon|Posejdon]]."
         cites:
           - source: apollodorus
             work: library
@@ -1212,10 +1269,12 @@ variants:
     of: child-persephone
     title:
       en: Another mother of Persephone
+      pl: Inna matka Persefony
     claims:
       - id: v-styx-1
         text:
           en: "Apollodorus says in one place that Zeus had Persephone by Styx, but in another he calls Demeter’s lost daughter Persephone."
+          pl: "Apollodoros mówi w jednym miejscu, że Persefonę urodziła Zeusowi Styks, ale w innym nazywa Persefoną zaginioną córkę Demeter."
         cites:
           - source: apollodorus
             work: library
@@ -1245,10 +1304,12 @@ variants:
     of: iasion-1
     title:
       en: Iasion as an attacker
+      pl: Jazjon jako napastnik
     claims:
       - id: v-iasion-1
         text:
           en: "In Apollodorus, Iasion is killed by a thunderbolt when he tries to defile the goddess."
+          pl: "U Apollodorosa Jazjon ginie od pioruna, gdy próbuje zhańbić boginię."
         cites:
           - source: apollodorus
             work: library
@@ -1271,10 +1332,12 @@ variants:
     of: search-7
     title:
       en: Who tells Demeter
+      pl: Kto powiadamia Demeter
     claims:
       - id: v-hermion-1
         text:
           en: "In Apollodorus, Demeter learns from the people of Hermion that Hades has carried off her daughter."
+          pl: "U Apollodorosa Demeter dowiaduje się od mieszkańców Hermione, że jej córkę porwał Hades."
         cites:
           - source: apollodorus
             work: library
@@ -1292,10 +1355,12 @@ variants:
     of: nurse-6
     title:
       en: The end of the child
+      pl: Śmierć dziecka
     claims:
       - id: v-demophon-1
         text:
           en: "In Apollodorus, the child dies in the fire when a woman named Praxithea finds him there and cries out."
+          pl: "U Apollodorosa dziecko ginie w ogniu, gdy kobieta imieniem Praksitea znajduje je tam i podnosi krzyk."
         cites:
           - source: apollodorus
             work: library
@@ -1315,8 +1380,16 @@ checked:
   en:
     date: 2026-12-24
     fingerprint: sha256:dad57ac9c709f0b16846872c12e7ed965b6289ea278e3a49c0f22130353f29f5
+  pl:
+    date: 2026-12-24
+    fingerprint: sha256:8fac67c4f6127dea5be104d681c93021e4473152c17d124039d249bba0d8cd99
+    of: sha256:ac579616ebb95d110380c17651e8fa5c1be1b45aa5c8f8b8c274d6c9f228ace6
 approvals:
   en:
     by: checks
     date: 2026-12-24
     fingerprint: sha256:dad57ac9c709f0b16846872c12e7ed965b6289ea278e3a49c0f22130353f29f5
+  pl:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:8fac67c4f6127dea5be104d681c93021e4473152c17d124039d249bba0d8cd99

@@ -1,0 +1,99 @@
+id: heracles
+kind: person
+term:
+  en: Heracles
+  pl: Herakles
+otherNames:
+  - text: Hercules
+    lang: en
+pantheons:
+  - greek
+claims:
+  - id: g1
+    text:
+      en: Heracles is a son of [[greek/zeus|Zeus]] and Alcmene.
+      pl: "Herakles jest synem [[greek/zeus|Zeusa]] i Alkmeny."
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "943–944"
+        volume: hesiod-hymns
+        pages: [205]
+        quotes:
+          - text: "And Alemena was joined in love with Zeus who drives the clouds and bare mighty Heracles"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:889a0e83946fc503
+  - id: g2
+    text:
+      en: In Apollodorus, the priestess at Delphi tells him to serve king Eurystheus for twelve years and to perform the labours set him.
+      pl: "U Apollodorosa kapłanka w Delfach każe mu przez 12 lat służyć królowi Eurysteuszowi i wykonać wyznaczone mu prace."
+    cites:
+      - source: apollodorus
+        work: library
+        passage: "2.4.12"
+        volume: apollodorus-1
+        pages: [249, 251]
+        quotes:
+          - text: "repairing to Delphi he inquired of the god where he should dwell"
+            page: 249
+          - text: "The Pythian priestess then first called him Hercules"
+            page: 249
+          - text: "And she told him to dwell in Tiryns, serving Eurystheus for twelve years and to perform the ten labours imposed on him"
+            page: 251
+      - source: apollodorus
+        work: library
+        passage: "2.4.5"
+        volume: apollodorus-1
+        pages: [233]
+        quotes:
+          - text: "a son Eurystheus, who reigned also over Mycenae"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:fdefd8223d73ae62
+    flags:
+      - note: "First mention not explained: the reader is not told who Eurystheus is. Recommended: “to serve king Eurystheus for twelve years”, with Apollodorus, Library 2.4.5 (apollodorus-1, scan page 233: “Eurystheus, who reigned also over Mycenae”) as a second citation."
+        by: checker
+        date: 2026-12-24
+        status: resolved
+        answer: "Eurystheus is called a king, with Library 2.4.5. (standing rule of the owner, 2026-12-24)"
+  - id: g3
+    text:
+      en: "When his toils are finished, he marries Hebe, the daughter of Zeus and [[greek/hera|Hera]], on [[glossary:olympus|Olympus]]."
+      pl: "Po zakończeniu swoich trudów żeni się na [[glossary:olympus|Olimpie]] z Hebe, córką Zeusa i [[greek/hera|Hery]]."
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "950–955"
+        volume: hesiod-hymns
+        pages: [205, 207]
+        quotes:
+          - text: "And mighty Heracles"
+            page: 205
+          - text: "when he had finished his grievous toils, made Hebe the child of great Zeus and gold- shod Hera his shy wife in snowy Olympus"
+            page: 205
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:0ea816f17beee6da
+checked:
+  en:
+    date: 2026-12-24
+    fingerprint: sha256:bd7e05b5d55a9ae937866d466a737f3831845437a168ba6e3c5c864e70e14bdc
+  pl:
+    date: 2026-12-24
+    fingerprint: sha256:202012b72632eef78dfbb5380ab4d852f4bbe9951cdc14096c74f319d0a387aa
+    of: sha256:84f8261a2a62fca620938c2fb7819c13a92befdd2f6fcfd0814dec96923ce8d8
+approvals:
+  en:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:bd7e05b5d55a9ae937866d466a737f3831845437a168ba6e3c5c864e70e14bdc
+    with: greek/hera
+  pl:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:202012b72632eef78dfbb5380ab4d852f4bbe9951cdc14096c74f319d0a387aa
+    with: greek/hera

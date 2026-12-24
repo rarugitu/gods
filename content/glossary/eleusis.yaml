@@ -2,12 +2,14 @@ id: eleusis
 kind: place
 term:
   en: Eleusis
+  pl: Eleusis
 pantheons:
   - greek
 claims:
   - id: g1
     text:
       en: "Eleusis is a place in Attica where King Celeus welcomes [[greek/demeter|Demeter]]."
+      pl: "Eleusis to miejsce w Attyce, w którym król Keleos przyjmuje [[greek/demeter|Demeter]]."
     cites:
       - source: apollodorus
         work: library
@@ -31,6 +33,7 @@ claims:
   - id: g2
     text:
       en: "In the *Homeric Hymns*, she has a temple there."
+      pl: "W *Hymnach homeryckich* bogini ma tam świątynię."
     cites:
       - source: homeric-hymns
         passage: "2.318–320"
@@ -45,6 +48,7 @@ claims:
   - id: g3
     text:
       en: She teaches Celeus and other kings her mysteries, secret rites that nobody may speak of.
+      pl: "Uczy Keleosa i innych królów swoich misteriów, tajemnych obrzędów, o których nikomu nie wolno mówić."
     cites:
       - source: homeric-hymns
         passage: "2.470–479"
@@ -62,9 +66,18 @@ checked:
   en:
     date: 2026-12-24
     fingerprint: sha256:e06502c9864bf825b9f79934255a7da556870359e15737e76b600de495d402c5
+  pl:
+    date: 2026-12-24
+    fingerprint: sha256:f73b882fa81c51de877113495d8cbdda16157a07e6bb51eff1c5947cae96c0e8
+    of: sha256:e6eb3b0b9b805750e14953a93f6818b6b1466a37177bc409a33ac9375c4e167e
 approvals:
   en:
     by: checks
     date: 2026-12-24
     fingerprint: sha256:e06502c9864bf825b9f79934255a7da556870359e15737e76b600de495d402c5
+    with: greek/demeter
+  pl:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:f73b882fa81c51de877113495d8cbdda16157a07e6bb51eff1c5947cae96c0e8
     with: greek/demeter

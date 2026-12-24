@@ -1,9 +1,10 @@
-# Poseidon. English draft, 2026-12-24. Not approved.
+# Poseidon. Approved by the checks in both languages, 2026-12-24.
 id: poseidon
 pantheon: greek
 type: god
 name:
   en: Poseidon
+  pl: Posejdon
 original:
   text: Ποσειδῶν
   lang: grc
@@ -74,7 +75,7 @@ domains:
       fingerprint: sha256:1ce083a3dc49147a
 symbols:
   - id: trident
-    name: { en: trident }
+    name: { en: trident, pl: trójząb }
     ref: glossary:trident
     cites:
       - source: iliad
@@ -95,7 +96,7 @@ symbols:
       date: 2026-12-24
       fingerprint: sha256:d62b2708da3d401b
   - id: horse
-    name: { en: horse }
+    name: { en: horse, pl: koń }
     cites:
       - source: iliad
         passage: "13.23–36"
@@ -115,7 +116,7 @@ symbols:
       date: 2026-12-24
       fingerprint: sha256:c3faf50562bc2c49
   - id: bull
-    name: { en: bull }
+    name: { en: bull, pl: byk }
     cites:
       - source: iliad
         passage: "20.403–405"
@@ -135,7 +136,7 @@ symbols:
       date: 2026-12-24
       fingerprint: sha256:5513680c3f084150
   - id: dolphin
-    name: { en: dolphin }
+    name: { en: dolphin, pl: delfin }
     cites:
       - source: smith
         passage: "Poseidon"
@@ -150,7 +151,7 @@ symbols:
 relatives:
   - id: parent-cronos
     kind: parent
-    name: { en: Cronos }
+    name: { en: Cronos, pl: Kronos }
     cites:
       - source: hesiod
         work: theogony
@@ -173,7 +174,7 @@ relatives:
       fingerprint: sha256:0e8d3e8bfc9f1763
   - id: parent-rhea
     kind: parent
-    name: { en: Rhea }
+    name: { en: Rhea, pl: Rea }
     cites:
       - source: hesiod
         work: theogony
@@ -196,7 +197,7 @@ relatives:
       fingerprint: sha256:33ce3a0332dd276c
   - id: sibling-hestia
     kind: sibling
-    name: { en: Hestia }
+    name: { en: Hestia, pl: Hestia }
     ref: hestia
     cites:
       - source: hesiod
@@ -221,7 +222,7 @@ relatives:
       fingerprint: sha256:905457927c492d35
   - id: sibling-demeter
     kind: sibling
-    name: { en: Demeter }
+    name: { en: Demeter, pl: Demeter }
     ref: demeter
     cites:
       - source: hesiod
@@ -246,7 +247,7 @@ relatives:
       fingerprint: sha256:a2372bc0ac8173c5
   - id: sibling-hera
     kind: sibling
-    name: { en: Hera }
+    name: { en: Hera, pl: Hera }
     ref: hera
     cites:
       - source: hesiod
@@ -270,7 +271,7 @@ relatives:
       fingerprint: sha256:c276b887fdcaf102
   - id: sibling-hades
     kind: sibling
-    name: { en: Hades }
+    name: { en: Hades, pl: Hades }
     ref: hades
     cites:
       - source: hesiod
@@ -294,7 +295,7 @@ relatives:
       fingerprint: sha256:7b9b00d1dfa1c08c
   - id: sibling-zeus
     kind: sibling
-    name: { en: Zeus }
+    name: { en: Zeus, pl: Zeus }
     ref: zeus
     cites:
       - source: hesiod
@@ -319,7 +320,7 @@ relatives:
       fingerprint: sha256:c1f154fa62dc51f7
   - id: consort-amphitrite
     kind: consort
-    name: { en: Amphitrite }
+    name: { en: Amphitrite, pl: Amfitryta }
     cites:
       - source: hesiod
         work: theogony
@@ -341,7 +342,7 @@ relatives:
       fingerprint: sha256:d29dd2eb82637b70
   - id: consort-medusa
     kind: consort
-    name: { en: Medusa }
+    name: { en: Medusa, pl: Meduza }
     ref: glossary:medusa
     cites:
       - source: hesiod
@@ -365,7 +366,7 @@ relatives:
       fingerprint: sha256:ebcc07c6114f0147
   - id: consort-demeter
     kind: consort
-    name: { en: Demeter }
+    name: { en: Demeter, pl: Demeter }
     ref: demeter
     cites:
       - source: apollodorus
@@ -381,7 +382,7 @@ relatives:
       fingerprint: sha256:2d5ea815ec6c5a58
   - id: consort-thoosa
     kind: consort
-    name: { en: Thoosa }
+    name: { en: Thoosa, pl: Toosa }
     cites:
       - source: odyssey
         passage: "1.71–73"
@@ -396,7 +397,7 @@ relatives:
       fingerprint: sha256:cf1f8ae8ff1a15ff
   - id: consort-periboea
     kind: consort
-    name: { en: Periboea }
+    name: { en: Periboea, pl: Periboja }
     cites:
       - source: odyssey
         passage: "7.61–62"
@@ -410,7 +411,7 @@ relatives:
       fingerprint: sha256:6e17b3014a5703d9
   - id: consort-tyro
     kind: consort
-    name: { en: Tyro }
+    name: { en: Tyro, pl: Tyro }
     cites:
       - source: odyssey
         passage: "11.235–254"
@@ -431,7 +432,7 @@ relatives:
       fingerprint: sha256:1c516b85d96ab45a
   - id: child-triton
     kind: child
-    name: { en: Triton }
+    name: { en: Triton, pl: Tryton }
     cites:
       - source: hesiod
         work: theogony
@@ -453,7 +454,7 @@ relatives:
       fingerprint: sha256:c8cfc0784273a378
   - id: child-pegasus
     kind: child
-    name: { en: Pegasus }
+    name: { en: Pegasus, pl: Pegaz }
     ref: glossary:pegasus
     cites:
       - source: hesiod
@@ -483,7 +484,7 @@ relatives:
       fingerprint: sha256:257a3d6f8511dce4
   - id: child-chrysaor
     kind: child
-    name: { en: Chrysaor }
+    name: { en: Chrysaor, pl: Chrysaor }
     cites:
       - source: hesiod
         work: theogony
@@ -510,7 +511,7 @@ relatives:
       fingerprint: sha256:f5f0407fa9d6a76b
   - id: child-polyphemus
     kind: child
-    name: { en: Polyphemus }
+    name: { en: Polyphemus, pl: Polifem }
     ref: glossary:polyphemus
     cites:
       - source: odyssey
@@ -534,7 +535,7 @@ relatives:
       fingerprint: sha256:f1064d0d3a70c317
   - id: child-nausithous
     kind: child
-    name: { en: Nausithous }
+    name: { en: Nausithous, pl: Nausitoos }
     cites:
       - source: odyssey
         passage: "7.61–62"
@@ -548,7 +549,7 @@ relatives:
       fingerprint: sha256:0d828c5857a4f7fb
   - id: child-pelias
     kind: child
-    name: { en: Pelias }
+    name: { en: Pelias, pl: Pelias }
     cites:
       - source: odyssey
         passage: "11.241–254"
@@ -567,7 +568,7 @@ relatives:
       fingerprint: sha256:38b03fef30f59dee
   - id: child-neleus
     kind: child
-    name: { en: Neleus }
+    name: { en: Neleus, pl: Neleus }
     cites:
       - source: odyssey
         passage: "11.241–254"
@@ -586,7 +587,7 @@ relatives:
       fingerprint: sha256:49faab186cbf6b33
   - id: child-arion
     kind: child
-    name: { en: Arion }
+    name: { en: Arion, pl: Arion }
     cites:
       - source: apollodorus
         work: library
@@ -601,7 +602,7 @@ relatives:
       fingerprint: sha256:38bcce29d1788836
   - id: child-rhode
     kind: child
-    name: { en: Rhode }
+    name: { en: Rhode, pl: Rode }
     cites:
       - source: apollodorus
         work: library
@@ -617,7 +618,7 @@ relatives:
       fingerprint: sha256:9e5a2d82503d4b38
   - id: child-benthesicyme
     kind: child
-    name: { en: Benthesicyme }
+    name: { en: Benthesicyme, pl: Bentesikyme }
     cites:
       - source: apollodorus
         work: library
@@ -632,7 +633,7 @@ relatives:
       fingerprint: sha256:c53e12fb76cfdebe
   - id: counterpart-neptune
     kind: counterpart
-    name: { en: Neptune }
+    name: { en: Neptune, pl: Neptun }
     ref: roman/neptune
     cites:
       - source: smith
@@ -651,6 +652,7 @@ summary:
   - id: s1
     text:
       en: Poseidon is the god of the sea, and it is he who shakes the earth.
+      pl: "Posejdon jest bogiem morza i to on trzęsie ziemią."
     cites:
       - source: hesiod
         work: theogony
@@ -672,6 +674,7 @@ summary:
   - id: s2
     text:
       en: The gods gave him a twofold office, to tame horses and to save ships.
+      pl: "Bogowie powierzyli mu dwojaki urząd: poskramianie koni i ratowanie okrętów."
     cites:
       - source: homeric-hymns
         passage: "22.1–5"
@@ -683,6 +686,9 @@ summary:
             shown:
               en:
                 text: A twofold office the gods allotted you, O Shaker of the Earth, to be a tamer of horses and a saviour of ships!
+              pl:
+                text: "Dwojaki urząd przydzielili ci bogowie, o Wstrząsający Ziemią: masz być poskromicielem koni i wybawcą okrętów!"
+                ours: true
     check:
       verdict: supported
       date: 2026-12-24
@@ -690,6 +696,7 @@ summary:
   - id: s3
     text:
       en: He is a son of Cronos and Rhea and an elder brother of [[zeus|Zeus]].
+      pl: "Jest synem Kronosa i Rei, starszym bratem [[zeus|Zeusa]]."
     cites:
       - source: hesiod
         work: theogony
@@ -721,6 +728,7 @@ summary:
   - id: s4
     text:
       en: With his wife Amphitrite he has a son, Triton, who owns the depths of the sea.
+      pl: "Z żoną Amfitrytą ma syna Trytona, do którego należą głębiny morza."
     cites:
       - source: hesiod
         work: theogony
@@ -745,6 +753,7 @@ summary:
       en:
         In the war of the *Iliad* he helps the Achaeans against the Trojans, and he makes
         [[glossary:odysseus|Odysseus]] a wanderer for blinding his son [[glossary:polyphemus|Polyphemus]].
+      pl: "W wojnie, o której opowiada *Iliada*, pomaga Achajom przeciw Trojanom, a [[glossary:odysseus|Odyseusza]] skazuje na tułaczkę za oślepienie swojego syna [[glossary:polyphemus|Polifema]]."
     cites:
       - source: iliad
         passage: "13.345–353"
@@ -780,10 +789,12 @@ myths:
   - id: titans
     title:
       en: Poseidon and the Titans
+      pl: Posejdon i Tytani
     claims:
       - id: titans-1
         text:
           en: Cronos swallows each of his children at birth, and Poseidon is among them.
+          pl: "Kronos połyka każde ze swoich dzieci zaraz po narodzinach, a wśród nich także Posejdona."
         cites:
           - source: hesiod
             work: theogony
@@ -807,6 +818,7 @@ myths:
       - id: titans-2
         text:
           en: Later Zeus vanquishes Cronos, who brings his children up again.
+          pl: "Później Zeus pokonuje Kronosa, a ten zwraca połknięte dzieci."
         cites:
           - source: hesiod
             work: theogony
@@ -834,6 +846,7 @@ myths:
           en:
             In the war with the [[glossary:titans|Titans]], the [[glossary:cyclopes|Cyclopes]], one-eyed sons of
             Earth, give Poseidon a [[glossary:trident|trident]].
+          pl: "W wojnie z [[glossary:titans|Tytanami]] Posejdon dostaje od [[glossary:cyclopes|Cyklopów]], jednookich synów Ziemi, [[glossary:trident|trójząb]]."
         cites:
           - source: apollodorus
             work: library
@@ -866,6 +879,7 @@ myths:
       - id: titans-4
         text:
           en: The Titans are beaten and hidden in [[glossary:tartarus|Tartarus]], at the ends of the earth.
+          pl: "Tytani zostają pokonani i ukryci w [[glossary:tartarus|Tartarze]], na krańcach ziemi."
         cites:
           - source: hesiod
             work: theogony
@@ -889,6 +903,7 @@ myths:
       - id: titans-5
         text:
           en: Poseidon fixes gates of bronze upon the place, so that they cannot go out.
+          pl: "Posejdon zakłada w tym miejscu spiżowe bramy, tak że Tytani nie mogą wyjść."
         cites:
           - source: hesiod
             work: theogony
@@ -905,12 +920,14 @@ myths:
   - id: attica
     title:
       en: The contest for Attica
+      pl: Spór o Attykę
     claims:
       - id: attica-1
         text:
           en:
             As Apollodorus reports, the gods resolve to take possession of cities, where each is
             to receive a worship of his own.
+          pl: "Jak podaje Apollodoros, bogowie postanawiają objąć w posiadanie miasta, w których każdy z nich ma odbierać własną cześć."
         cites:
           - source: apollodorus
             work: library
@@ -929,6 +946,7 @@ myths:
       - id: attica-2
         text:
           en: In the time of Cecrops, the first king of Attica, Poseidon is the first god to come there.
+          pl: "W czasach Kekropsa, pierwszego króla Attyki, Posejdon przybywa tam jako pierwszy z bogów."
         cites:
           - source: apollodorus
             work: library
@@ -949,6 +967,7 @@ myths:
       - id: attica-3
         text:
           en: With a blow of his trident on the middle of the acropolis he brings forth a sea.
+          pl: "Uderzeniem trójzębu w środek akropolu wydobywa morze."
         cites:
           - source: apollodorus
             work: library
@@ -964,6 +983,7 @@ myths:
       - id: attica-4
         text:
           en: "[[athena|Athena]] comes after him and plants an olive tree, with Cecrops as her witness."
+          pl: "Po nim przybywa [[athena|Atena]] i sadzi drzewo oliwne, a jej świadkiem jest Kekrops."
         cites:
           - source: apollodorus
             work: library
@@ -979,6 +999,7 @@ myths:
       - id: attica-5
         text:
           en: When the two strive for the country, Zeus parts them and appoints the twelve gods as judges.
+          pl: "Gdy oboje spierają się o kraj, Zeus ich rozdziela i wyznacza na sędziów dwunastu bogów."
         cites:
           - source: apollodorus
             work: library
@@ -1001,6 +1022,7 @@ myths:
           en:
             They give the country to Athena, because Cecrops testifies that she was the
             first to plant the olive.
+          pl: "Przyznają oni kraj Atenie, ponieważ Kekrops zaświadcza, że to ona pierwsza zasadziła oliwkę."
         cites:
           - source: apollodorus
             work: library
@@ -1016,6 +1038,7 @@ myths:
       - id: attica-7
         text:
           en: In hot anger Poseidon lays Attica under the sea.
+          pl: "W gwałtownym gniewie Posejdon zalewa Attykę morzem."
         cites:
           - source: apollodorus
             work: library
@@ -1031,12 +1054,14 @@ myths:
   - id: horses
     title:
       en: The horses Pegasus and Arion
+      pl: Konie Pegaz i Arion
     claims:
       - id: horses-1
         text:
           en:
             Poseidon lies with [[glossary:medusa|Medusa]], the mortal one among the
             Gorgons, in a soft meadow amid spring flowers.
+          pl: "Posejdon łączy się z [[glossary:medusa|Meduzą]], jedyną śmiertelną wśród Gorgon, na miękkiej łące, pośród wiosennych kwiatów."
         cites:
           - source: hesiod
             work: theogony
@@ -1064,6 +1089,7 @@ myths:
           en:
             When the warrior Perseus cuts off her head, their children Chrysaor and the horse
             [[glossary:pegasus|Pegasus]] spring forth.
+          pl: "Gdy wojownik Perseusz odcina jej głowę, na świat wyskakują ich dzieci: Chrysaor i koń [[glossary:pegasus|Pegaz]]."
         cites:
           - source: hesiod
             work: theogony
@@ -1097,6 +1123,7 @@ myths:
       - id: horses-3
         text:
           en: Hesiod says that Pegasus is so called because he was born near the springs of Ocean.
+          pl: "Hezjod mówi, że Pegaz nosi to imię, ponieważ urodził się w pobliżu źródeł Okeanosa."
         cites:
           - source: hesiod
             work: theogony
@@ -1113,6 +1140,7 @@ myths:
       - id: horses-4
         text:
           en: Another horse, Arion, is the child of Poseidon and his sister [[demeter|Demeter]].
+          pl: "Inny koń, Arion, jest dzieckiem Posejdona i jego siostry [[demeter|Demeter]]."
         cites:
           - source: hesiod
             work: theogony
@@ -1142,12 +1170,14 @@ myths:
   - id: walls
     title:
       en: The walls of Troy
+      pl: Mury Troi
     claims:
       - id: walls-1
         text:
           en:
             In the *Iliad*, Poseidon recalls how Zeus bade him and [[apollo|Apollo]] serve
             Laomedon of [[glossary:troy|Troy]] for a year at a fixed wage.
+          pl: "W *Iliadzie* Posejdon wspomina, jak Zeus kazał jemu i [[apollo|Apollinowi]] przez rok służyć za umówioną zapłatę Laomedontowi z [[glossary:troy|Troi]]."
         cites:
           - source: iliad
             passage: "21.435–445"
@@ -1174,6 +1204,7 @@ myths:
       - id: walls-2
         text:
           en: Poseidon says that he built a wall round the city, while Apollo herded the cattle.
+          pl: "Posejdon mówi, że zbudował wokół miasta mur, a Apollo w tym czasie pasł bydło."
         cites:
           - source: iliad
             passage: "21.435–449"
@@ -1190,6 +1221,7 @@ myths:
       - id: walls-3
         text:
           en: At the end of the term Laomedon kept back their whole wage and sent them away with threats.
+          pl: "Gdy termin służby upłynął, Laomedon zatrzymał całą ich zapłatę i odprawił ich z pogróżkami."
         cites:
           - source: iliad
             passage: "21.450–452"
@@ -1206,6 +1238,7 @@ myths:
           en:
             In Apollodorus, Apollo sends a pestilence for the unpaid wages, and Poseidon a sea
             monster that snatches people away.
+          pl: "U Apollodorosa za niewypłacone wynagrodzenie Apollo zsyła zarazę, a Posejdon potwora morskiego, który porywa ludzi."
         cites:
           - source: apollodorus
             work: library
@@ -1222,6 +1255,7 @@ myths:
       - id: walls-5
         text:
           en: Oracles promise relief if Laomedon gives his daughter Hesione to the monster.
+          pl: "Wyrocznie obiecują ratunek, jeśli Laomedon odda potworowi swoją córkę Hezjonę."
         cites:
           - source: apollodorus
             work: library
@@ -1237,6 +1271,7 @@ myths:
       - id: walls-6
         text:
           en: Laomedon fastens her to the rocks near the sea.
+          pl: "Laomedon przytwierdza ją do skał nad morzem."
         cites:
           - source: apollodorus
             work: library
@@ -1252,6 +1287,7 @@ myths:
       - id: walls-7
         text:
           en: "[[glossary:heracles|Heracles]], a son of Zeus, kills the monster and saves her."
+          pl: "[[glossary:heracles|Herakles]], syn Zeusa, zabija potwora i ratuje Hezjonę."
         cites:
           - source: hesiod
             work: theogony
@@ -1280,12 +1316,14 @@ myths:
   - id: quarrel
     title:
       en: The quarrel with Zeus
+      pl: Zatarg z Zeusem
     claims:
       - id: quarrel-1
         text:
           en:
             In the *Iliad*, the Achaeans are at war with the Trojans, and Poseidon pities them
             when they are overcome.
+          pl: "W *Iliadzie* Achajowie toczą wojnę z Trojanami, a gdy ulegają przeciwnikom, Posejdon lituje się nad nimi."
         cites:
           - source: iliad
             passage: "13.10–19"
@@ -1302,6 +1340,7 @@ myths:
       - id: quarrel-2
         text:
           en: From his golden palace in the depths he drives his chariot over the waves to their ships.
+          pl: "Ze swojego złotego pałacu w głębinach jedzie rydwanem po falach do ich okrętów."
         cites:
           - source: iliad
             passage: "13.17–31"
@@ -1329,6 +1368,12 @@ myths:
                   Mieszkance wody króla swoiego poftrzegły,
                   Płąsaiąc wieloryby, z otchłani wybiegły,
                   Morze radosne , samo roztwiera swe tonie:
+                shown:
+                  pl:
+                    text: |-
+                      Mieszkańce wody króla swojego postrzegły,
+                      Pląsając wieloryby, z otchłani wybiegły,
+                      Morze radosne, samo roztwiera swe tonie:
         check:
           verdict: supported
           date: 2026-12-24
@@ -1336,6 +1381,7 @@ myths:
       - id: quarrel-3
         text:
           en: In the likeness of the seer Calchas he urges them on and fills two warriors with strength.
+          pl: "Pod postacią wróżbity Kalchasa zagrzewa ich do walki i napełnia siłą dwóch wojowników."
         cites:
           - source: iliad
             passage: "13.43–61"
@@ -1362,6 +1408,7 @@ myths:
       - id: quarrel-4
         text:
           en: Zeus sends the goddess Iris to order him out of the war.
+          pl: "Zeus posyła boginię Iris, by kazała mu wycofać się z wojny."
         cites:
           - source: iliad
             passage: "15.157–161"
@@ -1389,6 +1436,7 @@ myths:
       - id: quarrel-5
         text:
           en: Poseidon answers in hot anger that he is of like honour with Zeus.
+          pl: "Posejdon odpowiada w gwałtownym gniewie, że przysługuje mu taka sama cześć jak Zeusowi."
         cites:
           - source: iliad
             passage: "15.184–188"
@@ -1412,6 +1460,7 @@ myths:
           en:
             Three brothers cast lots, he says, and he won the sea, [[hades|Hades]] the darkness
             and [[zeus|Zeus]] the heaven.
+          pl: "Mówi, że trzej bracia ciągnęli losy i że jemu przypadło morze, [[hades|Hadesowi]] mrok, a [[zeus|Zeusowi]] niebo."
         cites:
           - source: iliad
             passage: "15.187–193"
@@ -1439,6 +1488,7 @@ myths:
       - id: quarrel-7
         text:
           en: The earth and [[glossary:olympus|Olympus]], he adds, are common to them all.
+          pl: "Dodaje, że ziemia i [[glossary:olympus|Olimp]] są wspólne dla nich wszystkich."
         cites:
           - source: iliad
             passage: "15.187–193"
@@ -1454,6 +1504,7 @@ myths:
       - id: quarrel-8
         text:
           en: Still indignant, he yields for the present, leaves the Achaeans and plunges into the sea.
+          pl: "Wciąż oburzony, na razie ustępuje, opuszcza Achajów i zanurza się w morzu."
         cites:
           - source: iliad
             passage: "15.205–219"
@@ -1473,12 +1524,14 @@ myths:
   - id: odysseus
     title:
       en: The wrath against Odysseus
+      pl: Gniew na Odyseusza
     claims:
       - id: odysseus-1
         text:
           en:
             Odysseus, who is on his way home to Ithaca, blinds the Cyclops Polyphemus, a son of
             Poseidon.
+          pl: "Odyseusz, który wraca do domu na Itakę, oślepia Cyklopa Polifema, syna Posejdona."
         cites:
           - source: odyssey
             passage: "1.68–73"
@@ -1514,6 +1567,7 @@ myths:
           en:
             Polyphemus prays to his father that Odysseus may never reach home, or may come late,
             without his comrades, and find woes there.
+          pl: "Polifem modli się do ojca, by Odyseusz nigdy nie dotarł do domu albo by wrócił późno, bez towarzyszy, i zastał tam nieszczęścia."
         cites:
           - source: odyssey
             passage: "9.526–535"
@@ -1543,6 +1597,7 @@ myths:
         text:
           en: Poseidon later sees Odysseus sailing near the land of the
             [[glossary:phaeacians|Phaeacians]] and rouses all the winds.
+          pl: "Później Posejdon widzi, jak Odyseusz żegluje w pobliżu kraju [[glossary:phaeacians|Feaków]], i rozpętuje wszystkie wiatry."
         cites:
           - source: odyssey
             passage: "5.282–294"
@@ -1572,6 +1627,13 @@ myths:
                   Trójzębem rozkaz wiatrom, jakie są, wydawał,
                   Aby dęły zaciekle; w tuman ląd i morze
                   Gęsty obwinął — że się stała noc na dworze.
+                shown:
+                  pl:
+                    text: |-
+                      Rzekł, i bałwany wzruszył; chmur zgromadził nawał,
+                      Trójzębem rozkaz wiatrom, jakie są, wydawał,
+                      Aby dęły zaciekle; w tuman ląd i morze
+                      Gęsty obwinął — że się stała noc na dworze.
         check:
           verdict: supported
           date: 2026-12-24
@@ -1579,6 +1641,7 @@ myths:
       - id: odysseus-4
         text:
           en: He drives a great wave upon the raft of Odysseus and scatters its timbers.
+          pl: "Uderza wielką falą w tratwę Odyseusza i rozrzuca jej belki."
         cites:
           - source: odyssey
             passage: "5.365–371"
@@ -1594,6 +1657,7 @@ myths:
       - id: odysseus-5
         text:
           en: The Phaeacians nevertheless carry Odysseus home to Ithaca in a swift ship, asleep.
+          pl: "Feakowie mimo to odwożą śpiącego Odyseusza szybkim okrętem do domu, na Itakę."
         cites:
           - source: odyssey
             passage: "13.130–135"
@@ -1615,6 +1679,7 @@ myths:
       - id: odysseus-6
         text:
           en: On the advice of Zeus, Poseidon turns the ship to stone on its way back.
+          pl: "Gdy okręt wraca, Posejdon za radą Zeusa zamienia go w kamień."
         cites:
           - source: odyssey
             passage: "13.146–164"
@@ -1640,6 +1705,7 @@ myths:
           en:
             In fear of a mountain about their city, the Phaeacians make ready twelve bulls and
             pray to him.
+          pl: "Z obawy, że wokół ich miasta stanie góra, Feakowie przygotowują 12 byków i modlą się do Posejdona."
         cites:
           - source: odyssey
             passage: "13.180–187"
@@ -1655,6 +1721,7 @@ myths:
       - id: odysseus-8
         text:
           en: In Apollodorus, he does envelop the city with a mountain.
+          pl: "U Apollodorosa Posejdon rzeczywiście otacza miasto górą."
         cites:
           - source: apollodorus
             work: epitome
@@ -1675,6 +1742,7 @@ variants:
       - id: v-birth-order-1
         text:
           en: In the *Iliad*, Zeus is the elder of the two brothers.
+          pl: "W *Iliadzie* to Zeus jest starszym z dwóch braci."
         cites:
           - source: iliad
             passage: "13.345–355"
@@ -1691,6 +1759,7 @@ variants:
       - id: v-birth-order-2
         text:
           en: In the *Odyssey*, Zeus calls Poseidon "our eldest and best".
+          pl: "W *Odysei* Zeus nazywa Posejdona „najstarszym i najlepszym z nas”."
         cites:
           - source: odyssey
             passage: "13.139–146"
@@ -1712,6 +1781,7 @@ variants:
           en:
             Smith's *Dictionary* also reports that Rhea hides the new-born Poseidon among lambs
             and gives Cronos a foal to devour.
+          pl: "*Słownik* Smitha podaje też, że Rea ukrywa nowo narodzonego Posejdona wśród jagniąt, a Kronosowi daje do pożarcia źrebię."
         cites:
           - source: smith
             passage: "Poseidon"
@@ -1732,6 +1802,7 @@ variants:
           en:
             According to Smith's *Dictionary*, the common tradition is that in the contest with
             Athena Poseidon creates the horse.
+          pl: "Według *Słownika* Smitha powszechna tradycja głosi, że w sporze z Ateną Posejdon stwarza konia."
         cites:
           - source: smith
             passage: "Poseidon"
@@ -1751,6 +1822,7 @@ variants:
       - id: v-walls-1
         text:
           en: Elsewhere in the *Iliad*, Poseidon says that he and Apollo built the wall together.
+          pl: "W innym miejscu *Iliady* Posejdon mówi, że zbudował mur razem z Apollinem."
         cites:
           - source: iliad
             passage: "7.445–453"
@@ -1769,12 +1841,33 @@ variants:
           verdict: supported
           date: 2026-12-24
           fingerprint: sha256:2cb4a073c4231ccb
+flags:
+  - note: "Polish names that the guide does not list, on the pages of Poseidon, Demeter and Hades and in their glossary entries: Persajos, Pajeon (Peon in the old printings), Rode, Bentesikyme, Feakowie (also Feacy), Pejritoos (Pirytoos), Jazjon (Jazon in the *Odyseja*), and Ilion for Ilios. Which forms? Recommended: the first of each, close to the Greek; Jazjon is not to be taken for Jason; Ilion, declined, is the usual Polish form and stands in Dmochowski's *Iliada*."
+    by: checker
+    lang: pl
+    date: 2026-12-24
+    status: resolved
+    answer: "Persajos, Pajeon, Rode, Bentesikyme, Feakowie, Pejritoos, Jazjon, Ilion. Later Greek pages follow this (standing rule of the owner, 2026-12-24)."
+  - note: "“12 byków” (odysseus-7) stands beside “dwunastu bogów” (attica-5). One way of writing? Recommended: keep both; the guide writes numbers from 11 in digits (section 5), and “the twelve gods” is the name of a group, not a count."
+    by: checker
+    lang: pl
+    date: 2026-12-24
+    status: resolved
+    answer: "Both stay (standing rule of the owner, 2026-12-24)."
 checked:
   en:
     date: 2026-12-24
     fingerprint: sha256:940f381390b7bc4ec45e74e5e6fbb7c5c62f76851ff66446baee3d0920c92431
+  pl:
+    date: 2026-12-24
+    fingerprint: sha256:247420648ddecdd4988af6ae763b05a0a0d71785da9f225e80ad775a0ba994c7
+    of: sha256:8116a2708e1e9fff057d227e26bad2840c8e1eb2a3bf30a348b825e82d223e73
 approvals:
   en:
     by: checks
     date: 2026-12-24
     fingerprint: sha256:940f381390b7bc4ec45e74e5e6fbb7c5c62f76851ff66446baee3d0920c92431
+  pl:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:247420648ddecdd4988af6ae763b05a0a0d71785da9f225e80ad775a0ba994c7
