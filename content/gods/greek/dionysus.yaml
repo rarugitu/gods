@@ -1,0 +1,1149 @@
+# Dionysus. English draft, 2026-12-24.
+id: dionysus
+pantheon: greek
+type: god
+name:
+  en: Dionysus
+original:
+  text: Διόνυσος
+  lang: grc
+otherNames:
+  - text: Dionysos
+    lang: en
+  - text: Bacchus
+    lang: en
+  - text: Bachus
+    lang: pl
+  - text: Dyonizos
+    lang: pl
+domains:
+  - domain: wine
+    cites:
+      - source: hesiod
+        work: works-and-days
+        passage: "609–614"
+        volume: hesiod-hymns
+        pages: [105]
+        quotes:
+          - text: "on the sixth day draw off into vessels the gifts of joyful Dionysus"
+      - source: smith
+        passage: Dionysus
+        volume: smith-1
+        pages: [1066]
+        quotes:
+          - text: "the god of wine, the inventor and teacher of its cultivation"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:a0135e6af4e07aa4
+  - domain: frenzy
+    cites:
+      - source: homeric-hymns
+        passage: "1.17–21"
+        volume: hesiod-hymns
+        pages: [345]
+        quotes:
+          - text: "Be favourable, O Insewn, Inspirer of frenzied women"
+          - text: "farewell, Dionysus"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:3c479bc275d36bb3
+  - domain: mysteries
+    cites:
+      - source: apollodorus
+        work: library
+        passage: "1.3.2"
+        volume: apollodorus-1
+        pages: [83]
+        quotes:
+          - text: "Orpheus also invented the mysteries of Dionysus"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:abd7ab3f7a79dc22
+  - domain: theatre
+    cites:
+      - source: smith
+        passage: Dionysus
+        volume: smith-1
+        pages: [1066]
+        quotes:
+          - text: "regarded as the god of tragic art, and as the protector of theatres"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:611224d688b5ff61
+symbols:
+  - id: vine
+    name: { en: vine }
+    cites:
+      - source: homeric-hymns
+        passage: "7.38–40"
+        volume: hesiod-hymns
+        pages: [487]
+        quotes:
+          - text: "a vine spread out both ways along the top of the sail"
+      - source: smith
+        passage: Dionysus
+        volume: smith-1
+        pages: [1067]
+        quotes:
+          - text: "we may notice the vine, ivy, laurel, and asphodel"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:5eb48afec0bca940
+  - id: ivy
+    name: { en: ivy }
+    cites:
+      - source: homeric-hymns
+        passage: "26.1"
+        volume: hesiod-hymns
+        pages: [507]
+        quotes:
+          - text: "ivy-crowned Dionysus"
+      - source: smith
+        passage: Dionysus
+        volume: smith-1
+        pages: [1067]
+        quotes:
+          - text: "we may notice the vine, ivy, laurel, and asphodel"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:093ccf386b321a3e
+  - id: thyrsus
+    name: { en: thyrsus }
+    ref: glossary:thyrsus
+    cites:
+      - source: apollodorus
+        work: library
+        passage: "1.6.2"
+        volume: apollodorus-1
+        pages: [109]
+        quotes:
+          - text: "Eurytus was killed by Dionysus with a thyrsus"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:990fada7f1b8982c
+  - id: panther
+    name: { en: panther }
+    cites:
+      - source: smith
+        passage: Dionysus
+        volume: smith-1
+        pages: [1067]
+        quotes:
+          - text: "the dolphin, serpent, tiger, lynx, panther, and ass"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:4c17e97f99163a65
+  - id: dolphin
+    name: { en: dolphin }
+    cites:
+      - source: smith
+        passage: Dionysus
+        volume: smith-1
+        pages: [1067]
+        quotes:
+          - text: "the dolphin, serpent, tiger, lynx, panther, and ass"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:dabf00eed8127657
+relatives:
+  - id: parent-zeus
+    kind: parent
+    name: { en: Zeus }
+    ref: zeus
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "938–942"
+        volume: hesiod-hymns
+        pages: [205]
+        quotes:
+          - text: "bare to Zeus glorious Hermes"
+          - text: "And Semele, daughter of Cadmus was joined with him in love and bare him a splendid son, joyous"
+          - text: "Dionysus,—a mortal woman an immortal son"
+      - source: homeric-hymns
+        passage: "7.55–57"
+        volume: hesiod-hymns
+        pages: [489]
+        quotes:
+          - text: "I am loud-crying Dionysus whom Cadmus’ daughter Semele bare of union with Zeus"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:fcdc40d3aeb7f5d8
+  - id: parent-semele
+    kind: parent
+    name: { en: Semele }
+    ref: glossary:semele
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "940–942"
+        volume: hesiod-hymns
+        pages: [205]
+        quotes:
+          - text: "And Semele, daughter of Cadmus was joined with him in love and bare him a splendid son, joyous"
+          - text: "Dionysus,—a mortal woman an immortal son"
+      - source: homeric-hymns
+        passage: "7.55–57"
+        volume: hesiod-hymns
+        pages: [489]
+        quotes:
+          - text: "I am loud-crying Dionysus whom Cadmus’ daughter Semele bare of union with Zeus"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:6c2c688ef50bb10b
+  - id: parent-persephone
+    kind: parent
+    name: { en: Persephone }
+    variant: v-zagreus
+    cites:
+      - source: smith
+        passage: Zagreus
+        volume: smith-3
+        pages: [1321]
+        quotes:
+          - text: "a surname of the mystic Dionysus"
+          - text: "the form of a dragon, is said to have begotten by Persephojie"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:28b9c393da84d504
+  - id: consort-ariadne
+    kind: consort
+    name: { en: Ariadne }
+    ref: glossary:ariadne
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "947–949"
+        volume: hesiod-hymns
+        pages: [205]
+        quotes:
+          - text: "And golden-haired Dionysus made brown-haired"
+          - text: "Ariadne, the daughter of Minos, his buxom wife"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:2751511022090892
+  - id: child-thoas
+    kind: child
+    name: { en: Thoas }
+    cites:
+      - source: apollodorus
+        work: epitome
+        passage: "1.9"
+        volume: apollodorus-2
+        pages: [149]
+        quotes:
+          - text: "There Dionysus fell in love with Ariadne"
+          - text: "begat Thoas, Staphylus, Oenopion, and Peparethus"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:46ef27550bdd15ca
+  - id: child-staphylus
+    kind: child
+    name: { en: Staphylus }
+    cites:
+      - source: apollodorus
+        work: epitome
+        passage: "1.9"
+        volume: apollodorus-2
+        pages: [149]
+        quotes:
+          - text: "There Dionysus fell in love with Ariadne"
+          - text: "begat Thoas, Staphylus, Oenopion, and Peparethus"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:06a65f3e48201293
+  - id: child-oenopion
+    kind: child
+    name: { en: Oenopion }
+    cites:
+      - source: apollodorus
+        work: epitome
+        passage: "1.9"
+        volume: apollodorus-2
+        pages: [149]
+        quotes:
+          - text: "There Dionysus fell in love with Ariadne"
+          - text: "begat Thoas, Staphylus, Oenopion, and Peparethus"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:d2d44a44164fe841
+  - id: child-peparethus
+    kind: child
+    name: { en: Peparethus }
+    cites:
+      - source: apollodorus
+        work: epitome
+        passage: "1.9"
+        volume: apollodorus-2
+        pages: [149]
+        quotes:
+          - text: "There Dionysus fell in love with Ariadne"
+          - text: "begat Thoas, Staphylus, Oenopion, and Peparethus"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:4522c13ca3b11667
+
+image: dionysus-statuette-met
+summary:
+  - id: s1
+    text:
+      en: Dionysus is the son of [[zeus|Zeus]] and [[glossary:semele|Semele]], a mortal woman.
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "938–942"
+        volume: hesiod-hymns
+        pages: [205]
+        quotes:
+          - text: "bare to Zeus glorious Hermes"
+          - text: "And Semele, daughter of Cadmus was joined with him in love and bare him a splendid son, joyous"
+          - text: "Dionysus,—a mortal woman an immortal son"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:a2fd97211b0bec64
+  - id: s2
+    text:
+      en: According to Smith's *Dictionary*, he is the god of wine and teacher of its cultivation, and was also regarded as the god of tragic art.
+    cites:
+      - source: smith
+        passage: Dionysus
+        volume: smith-1
+        pages: [1066]
+        quotes:
+          - text: "the god of wine, the inventor and teacher of its cultivation"
+          - text: "regarded as the god of tragic art, and as the protector of theatres"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:995a279e46e745ee
+  - id: s3
+    text:
+      en: In the *Homeric Hymns*, pirates who have seized him leap into the sea and are changed into dolphins.
+    cites:
+      - source: homeric-hymns
+        passage: "7.1–12"
+        volume: hesiod-hymns
+        pages: [485]
+        quotes:
+          - text: "I witt tell of Dionysus"
+          - text: "seizing him straightway, put him on board their ship"
+      - source: homeric-hymns
+        passage: "7.51–53"
+        volume: hesiod-hymns
+        pages: [489]
+        quotes:
+          - text: "they leapt out overboard one and all into the bright sea, escaping from a miserable fate, and were changed into dolphins"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:5e1dea315885aeb7
+  - id: s4
+    text:
+      en: In Apollodorus, he makes the women of Thebes rave in frenzy, and he drives the women of Argos mad because he is not honoured there.
+    cites:
+      - source: apollodorus
+        work: library
+        passage: "3.5.2"
+        volume: apollodorus-1
+        pages: [397]
+        quotes:
+          - text: "he came to Thebes, and forced the women to abandon their houses and rave in Bacchic frenzy on Cithaeron"
+          - text: "Dionysus came to Argos, and there again, because they did not honour him, he drove the women mad"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:2cc2f43880336678
+  - id: s5
+    text:
+      en: He makes [[glossary:ariadne|Ariadne]] his wife, and Zeus makes her deathless.
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "944–949"
+        volume: hesiod-hymns
+        pages: [205]
+        quotes:
+          - text: "And golden-haired Dionysus made brown-haired"
+          - text: "Ariadne, the daughter of Minos, his buxom wife: and the son of Cronos made her deathless and unageing for him"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:07344a940b621d47
+
+myths:
+  - id: birth
+    title:
+      en: Born from the thigh of Zeus
+    claims:
+      - id: birth-1
+        text:
+          en: In Apollodorus, [[zeus|Zeus]] loves [[glossary:semele|Semele]], a daughter of king [[glossary:cadmus|Cadmus]] of Thebes, without the knowledge of [[hera|Hera]].
+        cites:
+          - source: apollodorus
+            work: library
+            passage: "3.4.2–3"
+            volume: apollodorus-1
+            pages: [383, 385]
+            quotes:
+              - text: "After his servitude Athena procured for him the kingdom"
+                page: 383
+              - text: "to Cadmus were born daughters, Autonoe, Ino, Semele, Agave"
+                page: 383
+              - text: "Zeus loved Semele and bedded with her unknown to"
+                page: 383
+              - text: "Now Zeus had agreed to do for her whatever she asked, and deceived by Hera"
+                page: 385
+          - source: smith
+            passage: Dionysus
+            volume: smith-1
+            pages: [1064]
+            quotes:
+              - text: "the son of Zeus and Semele, the daughter of Cadmus of Thebes"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:7a0a37541f3a4d19
+      - id: birth-2
+        text:
+          en: Zeus has agreed to do whatever Semele asks, and Hera tricks her into asking him to come as he came when he was wooing Hera.
+        cites:
+          - source: apollodorus
+            work: library
+            passage: "3.4.3"
+            volume: apollodorus-1
+            pages: [383, 385]
+            quotes:
+              - text: "Zeus loved Semele"
+                page: 383
+              - text: "Zeus had agreed to do for her whatever she asked, and deceived by Hera she asked that he would come to her as he came when he was wooing Hera"
+                page: 385
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:e978602d01845557
+      - id: birth-3
+        text:
+          en: Zeus comes in a chariot with lightning and thunder and hurls a thunderbolt, and Semele dies of fright.
+        cites:
+          - source: apollodorus
+            work: library
+            passage: "3.4.3"
+            volume: apollodorus-1
+            pages: [385]
+            quotes:
+              - text: "Zeus came to her bridal chamber in a chariot, with lightnings and thunderings, and launched a thunderbolt. But Semele expired of fright"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:5878968c4131537f
+      - id: birth-4
+        text:
+          en: Zeus snatches her child, in its sixth month, from the fire and sews it into his thigh.
+        cites:
+          - source: apollodorus
+            work: library
+            passage: "3.4.3"
+            volume: apollodorus-1
+            pages: [385]
+            quotes:
+              - text: "Zeus, snatching the sixth-month abortive child"
+              - text: "from the fire, sewed it in his thigh"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:5e0c7e629e892991
+      - id: birth-8
+        text:
+          en: At the proper time Zeus undoes the stitches and gives birth to Dionysus.
+        cites:
+          - source: apollodorus
+            work: library
+            passage: "3.4.3"
+            volume: apollodorus-1
+            pages: [385]
+            quotes:
+              - text: "at the proper time Zeus undid the stitches and gave birth to Dionysus"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:5dcfe3c9d6db30dd
+      - id: birth-5
+        text:
+          en: "[[hermes|Hermes]] takes the child to Semele's sister Ino and her husband Athamas, to be reared as a girl, but Hera drives the couple mad."
+        cites:
+          - source: apollodorus
+            work: library
+            passage: "3.4.2–3"
+            volume: apollodorus-1
+            pages: [383, 385]
+            quotes:
+              - text: "to Cadmus were born daughters, Autonoe, Ino, Semele, Agave"
+                page: 383
+              - text: "Ino was married to Athamas"
+                page: 383
+              - text: "gave birth to Dionysus, and entrusted him to Hermes. And he conveyed him to Ino and Athamas, and persuaded them to rear him as a girl"
+                page: 385
+              - text: "But Hera indignantly drove them mad"
+                page: 385
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:5314c4801d563728
+      - id: birth-6
+        text:
+          en: Zeus escapes her anger by turning Dionysus into a kid, and Hermes brings him to the nymphs of Nysa in Asia.
+        cites:
+          - source: apollodorus
+            work: library
+            passage: "3.4.3"
+            volume: apollodorus-1
+            pages: [387]
+            quotes:
+              - text: "But Zeus eluded the wrath of Hera by turning Dionysus into a kid"
+              - text: "Hermes took him and brought him to the nymphs who dwelt at Nysa in Asia"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:ceba18afc74eae73
+      - id: birth-7
+        text:
+          en: In the *Homeric Hymns*, the nymphs rear him in a cave, and once he is grown they follow him through the woods.
+        cites:
+          - source: homeric-hymns
+            passage: "26.1–10"
+            volume: hesiod-hymns
+            pages: [507]
+            quotes:
+              - text: "ivy-crowned Dionysus"
+              - text: "fostered and nurtured him carefully in the dells of Nysa, where by the will of his father he grew up in a sweet-smelling cave"
+              - text: "then began he to wander continually through the woody coombes"
+              - text: "the Nymphs followed in his train with him for their leader"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:48a27a5229fbb707
+  - id: pirates
+    title:
+      en: Dionysus and the pirates
+    claims:
+      - id: pirates-1
+        text:
+          en: In the *Homeric Hymns*, Dionysus appears on a headland by the sea, looking like a youth with dark hair and a purple robe.
+        cites:
+          - source: homeric-hymns
+            passage: "7.1–6"
+            volume: hesiod-hymns
+            pages: [485]
+            quotes:
+              - text: "tell of Dionysus, the son of glorious Semele"
+              - text: "he appeared on a jutting headland by the shore of the fruitless sea, seeming like a stripling in the first flush of manhood: his rich, dark hair was waving about him, and on his strong shoulders he wore a purple robe"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:5dd88a12a6d3950c
+      - id: pirates-2
+        text:
+          en: Tyrsenian pirates carry him off in their ship, taking him for the son of kings, but no bonds will hold him.
+        cites:
+          - source: homeric-hymns
+            passage: "7.1–14"
+            volume: hesiod-hymns
+            pages: [485]
+            quotes:
+              - text: "tell of Dionysus, the son of glorious Semele"
+              - text: "there came swiftly over the sparkling sea Tyrsenian"
+              - text: "put him on board their ship exultingly; for they thought him the son of heaven-nurtured kings"
+              - text: "the bonds would not hold him, and the withes fell far away from his hands and feet"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:ef6c1f5bc625f381
+      - id: pirates-3
+        text:
+          en: The helmsman understands that he is a god and wants to set him free, but the master of the ship scolds the helmsman.
+        cites:
+          - source: homeric-hymns
+            passage: "7.15–27"
+            volume: hesiod-hymns
+            pages: [485, 487]
+            quotes:
+              - text: "Then the helmsman understood all and cried out at once to his fellows"
+                page: 485
+              - text: "what god is this whom you have taken and bind"
+                page: 485
+              - text: "let us set him free upon the dark shore at once"
+                page: 487
+              - text: "but the master chid him with taunting words"
+                page: 487
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:4bbdd87e63ae1b09
+      - id: pirates-4
+        text:
+          en: Soon wine runs through the ship, a vine spreads along the top of the sail, and ivy twines about the mast.
+        cites:
+          - source: homeric-hymns
+            passage: "7.34–42"
+            volume: hesiod-hymns
+            pages: [487]
+            quotes:
+              - text: "sweet, fragrant wine ran streaming throughout all the black ship and a heavenly smell arose"
+                shown:
+                  en: {}
+              - text: "a vine spread out both ways along the top of the sail"
+              - text: "a dark ivy-plant twined about the mast"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:097b4471e17d16d2
+      - id: pirates-5
+        text:
+          en: Dionysus changes into a lion, makes a bear appear, and springs upon the master.
+        cites:
+          - source: homeric-hymns
+            passage: "7.44–51"
+            volume: hesiod-hymns
+            pages: [487, 489]
+            quotes:
+              - text: "But the god changed into a dreadful"
+                page: 487
+              - text: "lion there on the ship, in the bows, and roared loudly"
+                page: 487
+              - text: "created a shaggy bear which stood up ravening"
+                page: 487
+              - text: "suddenly the lion sprang upon the master and seized him"
+                page: 489
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:74d994ea209632a3
+      - id: pirates-6
+        text:
+          en: The sailors leap into the sea and are changed into dolphins.
+        cites:
+          - source: homeric-hymns
+            passage: "7.51–53"
+            volume: hesiod-hymns
+            pages: [489]
+            quotes:
+              - text: "they leapt out overboard one and all into the bright sea, escaping from a miserable fate, and were changed into dolphins"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:4fbbe2a5b2b7c1e6
+      - id: pirates-7
+        text:
+          en: Dionysus takes pity on the helmsman, makes him altogether happy and tells him who he is.
+        cites:
+          - source: homeric-hymns
+            passage: "7.53–57"
+            volume: hesiod-hymns
+            pages: [489]
+            quotes:
+              - text: "on the helmsman Dionysus had mercy and held him back and made him altogether happy"
+              - text: "I am loud-crying Dionysus"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:fc4c5efa2461b2db
+  - id: lycurgus
+    title:
+      en: Lycurgus and the ox-goad
+    claims:
+      - id: lycurgus-1
+        text:
+          en: In the *Iliad*, the warrior [[glossary:diomedes|Diomedes]] tells of Lycurgus, the son of Dryas, who fought against the gods.
+        cites:
+          - source: iliad
+            passage: "6.122–131"
+            volume: iliad-1
+            pages: [297]
+            quotes:
+              - text: "Diomedes, good at the war-cry, was first to speak"
+              - text: "for even the son of Dryas, mighty Lycurgus, lived not long, seeing that he strove with heavenly gods"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:2454c535fc8992c2
+      - id: lycurgus-2
+        text:
+          en: Lycurgus, he says, drove the nurses of Dionysus down over the mount of Nysa and struck them with an ox-goad.
+        cites:
+          - source: iliad
+            passage: "6.130–135"
+            volume: iliad-1
+            pages: [297, 299]
+            quotes:
+              - text: "mighty Lycurgus, lived not long"
+                page: 297
+              - text: "drave down over the sacred mount of Nysa the nursing mothers of mad Dionysus"
+                page: 297
+              - text: "let fall to the ground their wands, smitten with an ox-goad by man-slaying Lycurgus"
+                page: 299
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:c2a152afc362cb5d
+      - id: lycurgus-3
+        text:
+          en: Dionysus himself fled in dread into the sea, where the sea goddess Thetis received him.
+        cites:
+          - source: iliad
+            passage: "6.135–137"
+            volume: iliad-1
+            pages: [299]
+            quotes:
+              - text: "But Dionysus fled, and plunged beneath the wave of the sea, and Thetis received him in her bosom, filled with dread"
+                shown:
+                  en: {}
+          - source: iliad
+            passage: "18.428–433"
+            volume: iliad-2
+            pages: [331]
+            quotes:
+              - text: "And Thetis made answer to him"
+              - text: "Of all the daughters of the sea he subdued me alone to a mortal"
+          - source: iliada
+            passage: "6.142–143"
+            volume: iliada-1
+            pages: [175]
+            quotes:
+              - text: "sam Bacchus wybladły, Tetys drżącego na"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:b4e2a517da51b976
+      - id: lycurgus-4
+        text:
+          en: The gods grew angry, Diomedes says, and Zeus made Lycurgus blind, and he did not live long.
+        cites:
+          - source: iliad
+            passage: "6.138–140"
+            volume: iliad-1
+            pages: [299]
+            quotes:
+              - text: "Then against Lycurgus did the gods that live at ease wax wroth, and the son of Cronos made him blind; and he lived not for long, seeing that he was hated of all the immortal gods"
+          - source: iliad
+            passage: "18.429–431"
+            volume: iliad-2
+            pages: [331]
+            quotes:
+              - text: "Zeus, son of Cronos"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:52e3a71ab98a9458
+  - id: wanderings
+    title:
+      en: The wanderings and Pentheus
+    claims:
+      - id: wanderings-1
+        text:
+          en: In Apollodorus, Dionysus discovers the vine, and [[hera|Hera]] drives him mad, so that he roams through Egypt and Syria.
+        cites:
+          - source: apollodorus
+            work: library
+            passage: "3.5.1"
+            volume: apollodorus-1
+            pages: [391, 393]
+            quotes:
+              - text: "Dionysus discovered the vine"
+                page: 391
+              - text: "driven mad by Hera"
+                page: 391
+              - text: "he roamed about Egypt and"
+                page: 391
+              - text: "Syria. At first he was received by Proteus, king of"
+                page: 393
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:aeb2f9ff24f68981
+      - id: wanderings-2
+        text:
+          en: In Phrygia Rhea, the mother of [[zeus|Zeus]], purifies him, and he learns the rites of initiation.
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: "453–458"
+            volume: hesiod-hymns
+            pages: [169]
+            quotes:
+              - text: "But Rhea was subject in love to Cronos and bare"
+              - text: "and wise Zeus, father of gods and men"
+          - source: apollodorus
+            work: library
+            passage: "3.5.1"
+            volume: apollodorus-1
+            pages: [393]
+            quotes:
+              - text: "afterwards he arrived at Cybela in Phrygia"
+              - text: "after he had been purified by Rhea and learned the rites of initiation"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:6bfe1baa9b685961
+      - id: wanderings-3
+        text:
+          en: Later he comes to Thebes and forces the women to leave their houses and rave in frenzy on Mount Cithaeron.
+        cites:
+          - source: apollodorus
+            work: library
+            passage: "3.5.2"
+            volume: apollodorus-1
+            pages: [397]
+            quotes:
+              - text: "he came to Thebes, and forced the women to abandon their houses and rave in Bacchic frenzy on Cithaeron"
+              - text: "And coming to Cithaeron"
+          - source: smith
+            passage: Agave
+            volume: smith-1
+            pages: [84]
+            quotes:
+              - text: "mount Cithaeron"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:d7ba9fde74fea0f1
+      - id: wanderings-4
+        text:
+          en: King Pentheus, a son of Semele's sister Agave, tries to stop them and goes to the mountain to spy on them.
+        cites:
+          - source: apollodorus
+            work: library
+            passage: "3.4.2"
+            volume: apollodorus-1
+            pages: [383]
+            quotes:
+              - text: "to Cadmus were born daughters, Autonoe, Ino, Semele, Agave"
+          - source: apollodorus
+            work: library
+            passage: "3.5.2"
+            volume: apollodorus-1
+            pages: [397]
+            quotes:
+              - text: "Pentheus, whom Agave bore to Echion, had succeeded Cadmus in the kingdom, and he attempted to put a stop to these proceedings"
+              - text: "to spy on the Bacchanals"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:26ea59471b915915
+      - id: wanderings-5
+        text:
+          en: In her madness, Agave takes her son for a wild beast and kills him.
+        cites:
+          - source: apollodorus
+            work: library
+            passage: "3.5.2"
+            volume: apollodorus-1
+            pages: [397]
+            quotes:
+              - text: "by his mother Agave in a fit of madness; for she thought he was a wild beast"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:7169e7feb16204a1
+      - id: wanderings-7
+        text:
+          en: At Argos too, Dionysus drives the women mad, because he is not honoured there.
+        cites:
+          - source: apollodorus
+            work: library
+            passage: "3.5.2"
+            volume: apollodorus-1
+            pages: [397]
+            quotes:
+              - text: "Dionysus came to Argos, and there again, because they did not honour him, he drove the women mad"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:4fc370bacb2aa222
+      - id: wanderings-6
+        text:
+          en: In Attica, a man called Icarius welcomes Dionysus, receives a branch of a vine from him and learns to make wine.
+        cites:
+          - source: apollodorus
+            work: library
+            passage: "3.14.7"
+            volume: apollodorus-2
+            pages: [107, 109]
+            quotes:
+              - text: "Demeter and Dionysus came to Attica"
+                page: 107
+              - text: "But Demeter was welcomed by Celeus at Eleusis"
+                page: 107
+              - text: "Dionysus by Icarius, who received from him a branch of a vine and learned the process of making wine"
+                page: 109
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:b4a427ddb8be810f
+  - id: ariadne
+    title:
+      en: Ariadne and Semele
+    claims:
+      - id: ariadne-1
+        text:
+          en: Hesiod tells that Dionysus makes [[glossary:ariadne|Ariadne]], the daughter of Minos, his wife, and that Zeus makes her deathless and unageing.
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: "944–949"
+            volume: hesiod-hymns
+            pages: [205]
+            quotes:
+              - text: "And golden-haired Dionysus made brown-haired"
+              - text: "Ariadne, the daughter of Minos, his buxom wife: and the son of Cronos made her deathless and unageing for him"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:be30181980788f6f
+      - id: ariadne-2
+        text:
+          en: In Apollodorus, she helps Theseus of Athens in the labyrinth of Crete, and he takes her with him as far as Naxos.
+        cites:
+          - source: apollodorus
+            work: epitome
+            passage: "1.8–9"
+            volume: apollodorus-2
+            pages: [147, 149]
+            quotes:
+              - text: "when he came to Crete, Ariadne, daughter of Minos"
+                page: 147
+              - text: "carry her away to Athens and have her to wife"
+                page: 147
+              - text: "she besought Daedalus to disclose the way out of the labyrinth"
+                page: 147
+              - text: "she gave Theseus a clue when he went in"
+                page: 147
+              - text: "he arrived with Ariadne and the children"
+                page: 149
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:28aa7b7701b090be
+      - id: ariadne-3
+        text:
+          en: On Naxos, Dionysus falls in love with Ariadne and carries her off to Lemnos, and they have four children.
+        cites:
+          - source: apollodorus
+            work: epitome
+            passage: "1.9"
+            volume: apollodorus-2
+            pages: [149]
+            quotes:
+              - text: "Naxos. There Dionysus fell in love with Ariadne and carried her off"
+              - text: "having brought her to Lemnos he enjoyed her, and begat Thoas, Staphylus, Oenopion, and Peparethus"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:6e2d9064d2054a72
+      - id: ariadne-4
+        text:
+          en: Apollodorus also tells that Dionysus brings his mother Semele up from Hades, names her Thyone and rises with her to heaven.
+        cites:
+          - source: apollodorus
+            work: library
+            passage: "3.4.3"
+            volume: apollodorus-1
+            pages: [385]
+            quotes:
+              - text: "But Semele expired of fright"
+              - text: "gave birth to Dionysus"
+          - source: apollodorus
+            work: library
+            passage: "3.5.3"
+            volume: apollodorus-1
+            pages: [399]
+            quotes:
+              - text: "having brought up his mother from Hades and named her Thyone, he ascended up with her to heaven"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:0287e034ff3eb1b1
+      - id: ariadne-5
+        text:
+          en: Hesiod says that the mortal mother and her immortal son are now both gods.
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: "940–942"
+            volume: hesiod-hymns
+            pages: [205]
+            quotes:
+              - text: "And Semele, daughter of Cadmus"
+              - text: "Dionysus,—a mortal woman an immortal son. And now they both are gods"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:0a22b3d4d7a6d858
+
+variants:
+  - id: v-zagreus
+    of: parent-semele
+    title:
+      en: Zagreus, a son of Persephone
+    claims:
+      - id: v-zagreus-1
+        text:
+          en: Smith's *Dictionary* tells of a mystic Dionysus, called Zagreus, whom Zeus, in the form of a dragon, is said to have fathered with Persephone.
+        cites:
+          - source: smith
+            passage: Zagreus
+            volume: smith-3
+            pages: [1321]
+            quotes:
+              - text: "a surname of the mystic Dionysus"
+              - text: "whom Zeus, in the form of a dragon, is said to have begotten by Persephojie"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:5f3452c72afc7c3c
+      - id: v-zagreus-2
+        text:
+          en: The [[glossary:titans|Titans]] tear Zagreus to pieces, and [[athena|Athena]] carries his heart to Zeus.
+        cites:
+          - source: smith
+            passage: Zagreus
+            volume: smith-3
+            pages: [1321]
+            quotes:
+              - text: "He was torn to pieces by the Titans"
+              - text: "Athena carried his heart to Zeus"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:c5cb7bfce9658f6c
+  - id: v-pirates
+    of: pirates-2
+    title:
+      en: The hired ship
+    claims:
+      - id: v-pirates-1
+        text:
+          en: In Apollodorus, Dionysus himself hires a ship of Tyrrhenian pirates to take him to Naxos, but they sail past it and mean to sell him.
+        cites:
+          - source: apollodorus
+            work: library
+            passage: "3.5.2–3"
+            volume: apollodorus-1
+            pages: [397]
+            quotes:
+              - text: "Dionysus came to Argos"
+              - text: "wishing to be ferried across from Icaria to Naxos he hired a pirate ship of Tyrrhenians"
+              - text: "they sailed past Naxos and made for Asia, intending to sell him"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:9246aecc53cf767a
+      - id: v-pirates-2
+        text:
+          en: He turns the mast and the oars into snakes, and the pirates go mad and leap into the sea.
+        cites:
+          - source: apollodorus
+            work: library
+            passage: "3.5.3"
+            volume: apollodorus-1
+            pages: [397]
+            quotes:
+              - text: "he turned the mast and oars into snakes"
+              - text: "the pirates went mad, and leaped into the sea"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:ca1c721bf553e486
+  - id: v-lycurgus
+    of: lycurgus-4
+    title:
+      en: The madness of Lycurgus
+    claims:
+      - id: v-lycurgus-1
+        text:
+          en: In Apollodorus, it is Dionysus who drives king Lycurgus mad, and Lycurgus kills his own son, taking him for the branch of a vine.
+        cites:
+          - source: apollodorus
+            work: library
+            passage: "3.5.1"
+            volume: apollodorus-1
+            pages: [393]
+            quotes:
+              - text: "But Lycurgus, son of Dryas, was king of the Edonians"
+              - text: "Dionysus drove Lycurgus mad"
+              - text: "he struck his son Dryas dead with an axe, imagining that he was lopping a branch of a vine"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:a0a2a598ba851e47
+      - id: v-lycurgus-2
+        text:
+          en: The people of Lycurgus then bind him on Mount Pangaeum, where horses kill him by the will of Dionysus.
+        cites:
+          - source: apollodorus
+            work: library
+            passage: "3.5.1"
+            volume: apollodorus-1
+            pages: [395, 397]
+            quotes:
+              - text: "if Lycurgus were put to death. On hearing that, the Edonians led him to"
+                page: 395
+              - text: "Mount Pangaeum and bound him, and there by the will of Dionysus he died, destroyed by horses"
+                page: 397
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:bea856f55a2eafdd
+  - id: v-ariadne
+    of: ariadne-1
+    title:
+      en: The death of Ariadne
+    claims:
+      - id: v-ariadne-1
+        text:
+          en: In the *Odyssey*, [[glossary:odysseus|Odysseus]] says that [[artemis|Artemis]] killed Ariadne on the island of Dia because of the witness of Dionysus.
+        cites:
+          - source: odyssey
+            passage: "9.19–21"
+            volume: odyssey-1
+            pages: [327]
+            quotes:
+              - text: "I am Odysseus, son of Laertes"
+          - source: odyssey
+            passage: "11.321–325"
+            volume: odyssey-1
+            pages: [431]
+            quotes:
+              - text: "And Phaedra and Procris I saw, and fair Ariadne"
+              - text: "Artemis slew her in sea-girt Dia because of the"
+              - text: "witness of Dionysus"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:6f5722f29cde79c1
+checked:
+  en:
+    date: 2026-12-24
+    fingerprint: sha256:36aa84a64dc1dd420406a2789c801bd01fb0145715aff975b10366d982a6be32
+approvals:
+  en:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:36aa84a64dc1dd420406a2789c801bd01fb0145715aff975b10366d982a6be32

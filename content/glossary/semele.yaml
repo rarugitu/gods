@@ -1,0 +1,67 @@
+id: semele
+kind: person
+term:
+  en: Semele
+pantheons:
+  - greek
+claims:
+  - id: g1
+    text:
+      en: Semele, a mortal woman, is a daughter of [[glossary:cadmus|Cadmus]] and the mother of [[greek/dionysus|Dionysus]] by [[greek/zeus|Zeus]].
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "938–942"
+        volume: hesiod-hymns
+        pages: [205]
+        quotes:
+          - text: "bare to Zeus glorious Hermes"
+          - text: "And Semele, daughter of Cadmus was joined with him in love and bare him a splendid son, joyous"
+          - text: "Dionysus,—a mortal woman an immortal son"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:68d2968eb819bd58
+  - id: g2
+    text:
+      en: In Apollodorus, she dies of fright when Zeus comes to her with lightning and thunder.
+    cites:
+      - source: apollodorus
+        work: library
+        passage: "3.4.3"
+        volume: apollodorus-1
+        pages: [385]
+        quotes:
+          - text: "Zeus came to her bridal chamber in a chariot, with lightnings and thunderings, and launched a thunderbolt. But Semele expired of fright"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:28005db899ffa85d
+  - id: g3
+    text:
+      en: Later her son brings her up from Hades and rises with her to heaven.
+    cites:
+      - source: apollodorus
+        work: library
+        passage: "3.5.2–3"
+        volume: apollodorus-1
+        pages: [397, 399]
+        quotes:
+          - text: "Dionysus came to Argos"
+            page: 397
+          - text: "having brought up his mother from Hades and named her Thyone, he ascended up with her to heaven"
+            page: 399
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:86297cf9e65b1eff
+checked:
+  en:
+    date: 2026-12-24
+    fingerprint: sha256:21215167989f57570638bbd3ddd05bcb20f441f5b2d5105a00d182ba6e61c565
+approvals:
+  en:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:21215167989f57570638bbd3ddd05bcb20f441f5b2d5105a00d182ba6e61c565
+    with: greek/dionysus
