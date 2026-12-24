@@ -5,7 +5,7 @@ description: Step 8 of the content chain, done before the English review. The Im
 
 # Find an image
 
-> **Not tried yet.** This procedure was written from the guide and the PRD before the first image was looked for. Whoever runs it first reports what did not work, so that this file can be corrected.
+> First run on 2026-12-24 for Zeus, Odin and Jupiter: about 15 to 30 minutes each, three agents side by side.
 
 **Arguments:** `<pantheon>/<god>` to find candidates; `<pantheon>/<god> <number>` to store the candidate the owner picked.
 
@@ -17,24 +17,33 @@ description: Step 8 of the content chain, done before the English review. The Im
 
 ## Part 1: candidates
 
-1. **Where to look:** the open collections of museums and libraries, which publish a record with a licence for each object. Wikimedia Commons helps to find a work; the record and the file are then taken from the institution that holds it, because `origin` is the holder's page.
-2. **Network.** Museum hosts are blocked in the sandbox until the owner allows them. Try the hosts you need (`curl -sI https://<host>/`), collect all that answer 403, and end with one command for them all, in this form, with the name printed by `echo "$SANDBOX_NAME"` written in:
+1. **Where to look:** the open collections of museums and libraries, which publish a record with a licence for each object. Search Wikimedia Commons first: file names that end in the name of a museum lead to the holders, and only then do you know which hosts you need. The record and the file are taken from the institution that holds the work, because `origin` is the holder's page. A copy from Commons serves for looking, not for storing, unless the owner agrees.
+
+   | Holder                   | What works                                                                                                                                                                               |
+   | ------------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+   | Metropolitan Museum      | `collectionapi.metmuseum.org/public/collection/v1.1/search` (the old `/v1/search` is gone) and `/v1/objects/<id>`; files on `images2.metmuseum.org`; at least 2 seconds between requests |
+   | Art Institute of Chicago | `api.artic.edu`; files at `www.artic.edu/iiif/2/<image id>/full/<843, 1686 or 3000>,/0/default.jpg`, only with the header `AIC-User-Agent: <name>`; not every size exists for every work |
+   | Cleveland Museum of Art  | `openaccess-api.clevelandart.org/api/artworks/<number>`; files on `openaccess-cdn.clevelandart.org`                                                                                      |
+   | Statens Museum for Kunst | its pages ask for a check that only a person passes: the owner opens them                                                                                                                |
+   | Wikimedia Commons        | 10 to 15 seconds between requests, or it answers 429                                                                                                                                     |
+
+2. **Network.** Museum hosts are blocked in the sandbox until the owner allows them. Try only the hosts you need, with the address of a real file or record (`curl -s`, reading the body: a museum's own robot check also answers 403, and an allow does not help there; do not get around it). Collect all that the sandbox blocks, and end with one command for them all, in this form, with the name printed by `echo "$SANDBOX_NAME"` written in:
 
    ```
    sbx policy allow network \
      --sandbox <sandbox-name> \
-     "www.example.org,images.example.org"
+     www.example.org,images.example.org
    ```
 
-   Then wait. Do not work around a block. If the body of the 403 says `Blocked by local rule` or `Blocked by org policy`, an allow does not help: pass the message on.
+   Then wait, or, as an agent, finish the search with copies from Commons, mark what the holder still has to confirm, and put the command in your report. Do not work around a block. If the body of the 403 says `Blocked by local rule` or `Blocked by org policy`, an allow does not help: pass the message on.
 
 3. **Test each work** against the eight points of the guide's checklist. The ones that fail most easily:
    - the licence of the **photograph or scan**, not only of the work: public domain or CC0, said on the holder's page. "Free to use with credit" does not qualify;
    - the work itself: its maker died in 1955 or earlier, and it was published in 1930 or earlier (the PRD's limits for books, section 8). _(applied to images: assumed)_
-   - the **holder's record names the god**. A title given by someone else, or your own reading of the figure, does not count;
+   - the **holder's record names the god** in its title or description. A tag alone, a title given by someone else, or your own reading of the figure does not count. If two fields of the record disagree, say so and rank the work lower;
    - the right pantheon: a Roman statue "of Jupiter" is not Zeus. If only a Roman copy of a Greek work exists, say so and let the owner decide.
-4. **Look at it.** Download the file into a folder from `mktemp -d` and open it with the Read tool. Check: is the god the subject and easy to see; is it fit for the museum-gallery test (guide, section 1); does it survive being cut to the width of a phone; is there a frame, a scale or a watermark?
-5. **Write the full record** of each candidate, in both languages, as the format wants it, in your scratch folder. Credit, title, maker and date follow the holder's record. The alt text says what is seen (guide, section 14).
+4. **Look at it.** Download the file into a folder from `mktemp -d` and open it with the Read tool. Check: is the god the subject and easy to see; is it fit for the museum-gallery test (guide, section 1); does it survive being cut to the width of a phone; is there a frame, a scale or a watermark? Nothing may be cropped away, so a coin shown from both sides shows the god small. Does it contradict the page (an attribute, an eye)? None of these rules a work out; name each to the owner.
+5. **Write the full record** of each candidate, in both languages, as the format wants it, in your scratch folder. Credit, title, maker and date follow the holder's record, with the guide's "BC" and "AD"; without a named maker, its culture and place stand there. Quote a bare year (`date: "1844"`). Try the records with `node tools/content/validate.ts --root <scratch copy of the project's content>`. The alt text says what is seen (guide, section 14).
 6. Two or three candidates, the best first. If fewer pass, give fewer. **If none passes, stop there:** an AI image is allowed only then, its tool has not been chosen, and the owner decides (plan, section 7).
 
 **Report of part 1:** per candidate: title, maker, date, holder; the address of the holder's page, where the owner can see it; licence, with the words of the record; what is seen; why it fits, and what speaks against it; your recommendation; the record as YAML and the path of the file. Then what was searched, what failed and why, and the hosts that are blocked.
