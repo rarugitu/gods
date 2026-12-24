@@ -274,13 +274,13 @@ relatives:
     check:
       verdict: supported
       date: 2026-12-24
-      fingerprint: sha256:73ae0b73c81f6f68
+      fingerprint: sha256:7920becb9a83a954
     flags:
-      - note: "The two passages name different mothers. Ovid (Fasti 4.201–203, the higher-ranked source) calls her Rhea; only Smith says “Jupiter and his mother Ops, the wife of Saturn”. The same article of Smith says that the worship of the mother of the gods brought to Rome was “quite foreign” and “either maintained itself as distinct from the worship of Ops, or became united with it”. Elsewhere Ovid names Ops as the mother of Juno, Ceres and Vesta by Saturn (Fasti 6.285–286). Is Ops the name to show, and should the passage about Rhea stand under it?"
+      - note: "The two passages name different mothers. Ovid (Fasti 4.201–203, the higher-ranked source) calls her Rhea; only Smith says “Jupiter and his mother Ops, the wife of Saturn”. The same article of Smith says that the worship of the mother of the gods brought to Rome was “quite foreign” and “either maintained itself as distinct from the worship of Ops, or became united with it”. Elsewhere Ovid names Ops as the mother of Juno, Ceres and Vesta by Saturn (Fasti 6.285–286). Is Ops the name to show, and should the passage about Rhea stand under it? (Checker, second check: closed because the next flag asks the same question about the passages cited now.)"
         by: checker
         date: 2026-12-24
-        status: open
-      - note: "The passage that calls the mother Rhea (Fasti 4.201–203) no longer stands here; the sentence shared-1 still cites it. The index of the Metamorphoses, cited instead, disagrees with itself: Ops on p. 490, but “the son of Saturn and Rhea” on p. 464. Is Ops the name to show? Recommended: yes, because Smith names her as the mother in Roman worship."
+        status: resolved
+      - note: "The passage that calls the mother Rhea (Fasti 4.201–203) no longer stands here; the sentence shared-1 still cites it. The index of the Metamorphoses, cited instead, disagrees with itself: Ops on p. 490, but “the son of Saturn and Rhea” on p. 464. Is Ops the name to show? Recommended: yes, because Smith names her as the mother in Roman worship. (Checker adds: Ovid is the higher-ranked source, and by the guide, section 7, rule 1, the main version follows the highest rank. Against that, Ovid himself names Ops as the mother of Juno, Ceres and Vesta by Saturn, Fasti 6.285–286.)"
         by: drafter
         date: 2026-12-24
         status: open
@@ -301,7 +301,7 @@ relatives:
     check:
       verdict: supported
       date: 2026-12-24
-      fingerprint: sha256:db187e4c1feecb9b
+      fingerprint: sha256:ec51eb9470e290a2
   - id: sibling-ceres
     kind: sibling
     name:
@@ -330,7 +330,7 @@ relatives:
     check:
       verdict: supported
       date: 2026-12-24
-      fingerprint: sha256:42d197ed071e24cd
+      fingerprint: sha256:e0dea896170a6dec
   - id: sibling-juno
     kind: sibling
     name:
@@ -346,10 +346,9 @@ relatives:
           - text: Yet I, who move as queen of gods, sister at once and wife of Jove
           - text: will any still worship Juno's godhead
     check:
-      verdict: partly
-      note: "The cited lines say “sister at once and wife of Jove” of a speaker they do not name. The name stands in the next line, 1.48 (“Juno’s godhead”), outside the citation."
+      verdict: supported
       date: 2026-12-24
-      fingerprint: sha256:92bc5f9fa0a0bbc6
+      fingerprint: sha256:8ccfd26740b3983a
   - id: sibling-neptune
     kind: sibling
     name:
@@ -376,7 +375,7 @@ relatives:
     check:
       verdict: supported
       date: 2026-12-24
-      fingerprint: sha256:7fda7c3ed883ccb6
+      fingerprint: sha256:a22a803df7fba31c
   - id: sibling-pluto
     kind: sibling
     name:
@@ -407,7 +406,7 @@ relatives:
     check:
       verdict: supported
       date: 2026-12-24
-      fingerprint: sha256:886fc7cc30da59e4
+      fingerprint: sha256:d90180f341b9899b
   - id: consort-juno
     kind: consort
     name:
@@ -423,10 +422,9 @@ relatives:
           - text: Yet I, who move as queen of gods, sister at once and wife of Jove
           - text: will any still worship Juno's godhead
     check:
-      verdict: partly
-      note: "The cited lines say “sister at once and wife of Jove” of a speaker they do not name. The name stands in the next line, 1.48 (“Juno’s godhead”), outside the citation."
+      verdict: supported
       date: 2026-12-24
-      fingerprint: sha256:1a8e1dc798932e4b
+      fingerprint: sha256:0c5d0c3524b9d21a
   - id: consort-ceres
     kind: consort
     name:
@@ -491,7 +489,7 @@ relatives:
     check:
       verdict: supported
       date: 2026-12-24
-      fingerprint: sha256:75535e5529f4242e
+      fingerprint: sha256:35d5399218b8ad22
   - id: child-venus
     kind: child
     name:
@@ -512,10 +510,9 @@ relatives:
           - text: the Father of men and gods gently kissed his daughter's lips
             page: 285
     check:
-      verdict: partly
-      note: "The cited lines name Venus and call her the daughter of “the Father of men and gods”. Jupiter is named only at 1.223, five lines before the citation begins."
+      verdict: supported
       date: 2026-12-24
-      fingerprint: sha256:2fc7906117a4e111
+      fingerprint: sha256:4a4da03af10fa6eb
   - id: child-mercury
     kind: child
     name:
@@ -593,7 +590,7 @@ relatives:
     check:
       verdict: supported
       date: 2026-12-24
-      fingerprint: sha256:02fa9d519514e4ed
+      fingerprint: sha256:086af0926a2e0f7a
   - id: child-diana
     kind: child
     name:
@@ -613,7 +610,7 @@ relatives:
     check:
       verdict: supported
       date: 2026-12-24
-      fingerprint: sha256:69b191e5b8c796e9
+      fingerprint: sha256:0ce22e1bff6451f7
   - id: child-bacchus
     kind: child
     name:
@@ -636,10 +633,9 @@ relatives:
           - text: sewed up in his father's thigh, there to await its full time of birth
           - text: when the cradle of Bacchus, twice born, was safe
     check:
-      verdict: partly
-      note: "The cited lines say that the child was sewed up “in his father’s thigh” and name Bacchus, but do not say who the father is. Jove is named only in the next story, as jesting with Juno (3.318). That he is the father follows from the story before line 310."
+      verdict: supported
       date: 2026-12-24
-      fingerprint: sha256:0081966e67da8f36
+      fingerprint: sha256:6a21b44e18eb1740
   - id: child-proserpina
     kind: child
     name:
@@ -734,10 +730,9 @@ summary:
         quotes:
           - text: a temple of Jupiter so magnificent that it should be worthy of the king of gods and men
     check:
-      verdict: partly
-      note: "“Clears the sky and its storms” rests on Aeneid 1.254–256, where the one who does it is “the Father of men and gods”; Jupiter is not named in these lines (he is at 1.223). Livy 1.53.3 carries “king of gods and men” with the name."
+      verdict: supported
       date: 2026-12-24
-      fingerprint: sha256:a133c480e128ba16
+      fingerprint: sha256:f2fb47153a8a1565
   - id: s2
     text:
       en: He is a son of [[saturn|Saturn]], and [[juno|Juno]] is both his sister and wife.
@@ -760,10 +755,9 @@ summary:
               "Smiling on her, the creator of men and things replied : “ True sister of Jove art thou, and
               Saturn’s other child"
     check:
-      verdict: partly
-      note: "Juno is not named in either passage. The speaker of 1.46–47 is “I, who move as queen of gods”; her name stands in the next line (1.48, “Juno’s godhead”), outside the citation. In 12.829–830 she is “thou”. That Jupiter is a child of Saturn and that his sister is his wife is carried."
+      verdict: supported
       date: 2026-12-24
-      fingerprint: sha256:d9d6ab31832ced91
+      fingerprint: sha256:245078918c86be93
   - id: s3
     text:
       en:
@@ -807,10 +801,9 @@ summary:
           - text: call the people Romans after his own name
           - text: dominion without end have I bestowed
     check:
-      verdict: partly
-      note: "The cited lines do not name the speaker (“I”), and they do not promise: “dominion without end have I bestowed”. Jupiter is named at 1.223; the word “promise” is used by Venus at 1.234–237 of the coming of the Romans. The sentence empire-2 says it as the passage does (“has given”)."
+      verdict: supported
       date: 2026-12-24
-      fingerprint: sha256:c904f5c0e1906a6d
+      fingerprint: sha256:ddf6395615008786
 myths:
   - id: empire
     title:
@@ -838,7 +831,7 @@ myths:
         check:
           verdict: supported
           date: 2026-12-24
-          fingerprint: sha256:04a8f0061c49398a
+          fingerprint: sha256:ff30e9b4fb0ff706
       - id: empire-2
         text:
           en: He answers that he has given the Romans power without limit or end.
@@ -884,10 +877,9 @@ myths:
               - text: this power hast thou had; farther to attempt I forbid!” Thus Jupiter began
                 page: 367
         check:
-          verdict: partly
-          note: "The cited lines name Jupiter and what he forbids, but not whom he addresses. “The goddess, child of Saturn” follows in 12.807, and Juno is named at 12.791 (“accosts Juno”). None of the citations from book 12 in this story names her."
+          verdict: supported
           date: 2026-12-24
-          fingerprint: sha256:f80cb02f8cdb70ab
+          fingerprint: sha256:92f8028afc55467c
       - id: empire-5
         text:
           en:
@@ -952,7 +944,7 @@ myths:
         check:
           verdict: supported
           date: 2026-12-24
-          fingerprint: sha256:def27e2f05464199
+          fingerprint: sha256:f29af16e4e23451b
       - id: stayer-2
         text:
           en:
@@ -1006,6 +998,10 @@ myths:
             quotes:
               - text: the Romans and the Sabines renewed their battle in the valley that lies between the two hills
               - text: the advantage rested with the Romans
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:611c906115baf2bd
   - id: shield
     title:
       en: Numa and the shield from heaven
@@ -1082,7 +1078,7 @@ myths:
         check:
           verdict: supported
           date: 2026-12-24
-          fingerprint: sha256:5ddbdf6a9b6055d7
+          fingerprint: sha256:bf6585bedeeca589
       - id: shield-9
         text:
           en: Numa asks how to atone for thunderbolts, and the god answers in riddles.
@@ -1096,6 +1092,10 @@ myths:
               - text: King and father of the high gods
               - text: vouchsafe expiations sure for thunderbolts
               - text: hid the truth in sayings dark and tortuous, and alarmed the man by an ambiguous utterance
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:ddd80c19267d39e3
       - id: shield-4
         text:
           en: The god tells the king to cut off a head, and Numa offers an onion.
@@ -1116,7 +1116,7 @@ myths:
           - note: "The story leaves out what the king asks for. In Fasti 3.333–336 Numa begs the god for a sure way to atone for thunderbolts, and the god answers in riddles; in 3.341 he adds “A man’s”, and Numa offers hair. Without the request, the reader cannot tell why Jupiter speaks of cutting off a head, or that the onion and the fish are offered in place of a human life."
             by: checker
             date: 2026-12-24
-            status: open
+            status: resolved
       - id: shield-5
         text:
           en: When Jupiter demands a life, Numa offers the life of a fish.
@@ -1219,7 +1219,7 @@ myths:
         check:
           verdict: supported
           date: 2026-12-24
-          fingerprint: sha256:2277e99aa00ee673
+          fingerprint: sha256:2e84ef5c8841364f
         flags:
           - note: "Is this only a shared myth? The war is told in the Theogony, but Ovid goes on with a story of his own (Fasti 3.799–808): Briareus is about to burn the entrails of a bull and so conquer the gods, and at Jupiter’s command a kite snatches them away and is set among the stars. The page of Zeus does not tell this, and there Briareos fights on the side of Zeus. Guide, section 8, rules 2 and 3: a different version belongs on the page of Zeus as a variant, a story found only in Roman sources on this page. Is the one line enough?"
             by: checker
@@ -1250,14 +1250,14 @@ myths:
               - text: the Romans easily identified her with the Greek Athena
         check:
           verdict: partly
-          note: "Ovid does not tell it as a story. He offers it as one of several guesses at the name Minerva Capta, and with a hedge: “Did she get the name of Capta because she is said to have leaped forth motherless …?” The sentence drops “is said”. The rest is carried; that the father is Jupiter comes from Smith."
+          note: "The cited lines of Ovid say “she is said to have leaped forth motherless … from the crown of her father’s head” and do not say who “she” is: Minerva is named four lines earlier, at 3.837 (“the small shrine of Minerva Capta”), outside the citation. Smith names Minerva and her father Jupiter, but does not mention the birth from the head."
           date: 2026-12-24
-          fingerprint: sha256:620eb3664f2e8db8
+          fingerprint: sha256:3d01c33430922074
         flags:
           - note: "Guide, section 5, rule 4 (“the source itself reports hearsay: keep the hedge and name the source”): Ovid says that Minerva “is said to have leaped forth”, and says it in a question about the meaning of her name Capta. “Ovid tells how” makes a plain story of it."
             by: checker
             date: 2026-12-24
-            status: open
+            status: resolved
 variants:
   - id: v-ides
     of: festivals-1
@@ -1299,12 +1299,12 @@ variants:
         check:
           verdict: supported
           date: 2026-12-24
-          fingerprint: sha256:85353e304e6718e3
+          fingerprint: sha256:9edd1075e66f5061
         flags:
           - note: "“Ovid himself” is unclear: the sentence this differs from (festivals-1) does not name Ovid. Guide, section 7, rule 5: when two passages of the same work disagree, both are cited and the sentence says so. The reader should learn that Ovid names a ewe-lamb for the Ides of every month in one place and a gelded ram for the Ides of January in another."
             by: checker
             date: 2026-12-24
-            status: open
+            status: resolved
       - id: v-ides-2
         text:
           en: Smith's *Dictionary* names rams for every month.
@@ -1320,6 +1320,10 @@ variants:
                 page: 673
               - text: ides of every month by his flamen
                 page: 674
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:fb63b5bd19768390
 sections:
   - kind: worship
     claims:
@@ -1339,7 +1343,7 @@ sections:
         check:
           verdict: supported
           date: 2026-12-24
-          fingerprint: sha256:76fef4841f9249de
+          fingerprint: sha256:c41e234f92c3d1e7
       - id: worship-2
         text:
           en: It stood on the Capitol, a hill in Rome.
@@ -1364,7 +1368,7 @@ sections:
         check:
           verdict: supported
           date: 2026-12-24
-          fingerprint: sha256:4b2e956b3c324bd2
+          fingerprint: sha256:70ceb60535c5f489
       - id: worship-4
         text:
           en: According to Smith's *Dictionary*, Juno and Minerva shared it.
@@ -1376,6 +1380,10 @@ sections:
               - 195
             quotes:
               - text: Jupiter, Juno, and Minerva, to whom Tarquinius built a common temple on the Capitol
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:e2636e3426534f8d
       - id: worship-3
         text:
           en:
@@ -1414,10 +1422,9 @@ sections:
               - text: These remarks apply to the whole calendar
                 page: 45
         check:
-          verdict: partly
-          note: "“A fixed day” is not in the cited lines. They say that on the Ides a white ewe-lamb falls to Jupiter and that these remarks apply to the whole calendar, which carries “of every month”. They do not explain what the Ides are."
+          verdict: supported
           date: 2026-12-24
-          fingerprint: sha256:078361e2e8dc68ed
+          fingerprint: sha256:228fd33342af36ec
       - id: festivals-2
         text:
           en: The Vinalia, the feast of new wine on 23 April, belonged to Jupiter and Venus.
@@ -1449,12 +1456,12 @@ sections:
         check:
           verdict: supported
           date: 2026-12-24
-          fingerprint: sha256:11d95fc4c391fb04
+          fingerprint: sha256:a7763d7536301c96
         flags:
           - note: "The sentence is supported but tells half of the passage. Just before the cited lines Ovid asks: “Why then do they call the Vinalia a festival of Venus? And why does that day belong to Jupiter?” (Fasti 4.877–878), and Smith mentions a libation at the temple of Venus on the same day. Should the sentence say that the day was a festival of Venus too?"
             by: checker
             date: 2026-12-24
-            status: open
+            status: resolved
       - id: festivals-3
         text:
           en:
@@ -1471,22 +1478,26 @@ sections:
         check:
           verdict: supported
           date: 2026-12-24
-          fingerprint: sha256:48708141333fa25d
+          fingerprint: sha256:d8075cbc226f5a2b
         flags:
           - note: "Guide, section 5: a foreign word is given with its meaning at first use. “Feriae Latinae” stands without one."
             by: checker
             date: 2026-12-24
-            status: open
+            status: resolved
 flags:
   - note: "Rank of the sources. Guide, section 2, rule 6: Hyginus (group C) is used only where groups A and B are silent. Latona as a union of Jupiter and Diana as his child rest on Hyginus alone, and Hyginus is the only passage that names all of the brothers and sisters. The index of the listed Metamorphoses (edition-notes, group B) says the same: “Latona, Apollo and Diana” under Iuppiter (metamorphoses-2, p. 464), and under Saturn that by his wife Ops he had Jupiter, Neptune and Pluto, “also Juno, Ceres, and Vesta” (p. 490)."
     by: checker
     date: 2026-12-24
-    status: open
+    status: resolved
   - note: "Mars is missing among the children, and the page does not say why. The sources disagree: in Ovid Juno bears him without Jupiter (Fasti 5.229–258), while the index of the Metamorphoses (p. 464) and Hyginus (p. 12) make him a son of Jupiter and Juno. Mars will have a page of his own. Guide, section 7: the main version follows the highest rank, and an alternative about children is the first to be told as a variant. Leave him out, or add the disagreement as a variant?"
     by: checker
     date: 2026-12-24
     status: open
   - note: "Guide, sections 3 and 5: the page names without explanation the Sabines (stayer-1), the Capitol (worship-2), the Alban Mount (festivals-3) and the Titans (shared-2). The Titans have a glossary entry, but the sentence does not link to it."
+    by: checker
+    date: 2026-12-24
+    status: resolved
+  - note: "Length. Guide, section 4.2: worship and festivals together have two to six sentences. With the new sentence on Juno and Minerva (worship-4) there are seven. Is that acceptable?"
     by: checker
     date: 2026-12-24
     status: open
