@@ -1,0 +1,72 @@
+id: aeneas
+kind: person
+term:
+  en: Aeneas
+pantheons:
+  - greek
+claims:
+  - id: g1
+    text:
+      en: Aeneas is a son of [[greek/aphrodite|Aphrodite]] and the mortal Anchises.
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: 1008–1010
+        volume: hesiod-hymns
+        pages:
+          - 209
+        quotes:
+          - text: And Cytherea with the beautiful crown was joined in sweet love with the hero Anchises and bare Aeneas on the peaks of Ida
+      - source: iliad
+        passage: 2.819–821
+        volume: iliad-1
+        pages:
+          - 137
+        quotes:
+          - text: Aeneas, whom fair Aphrodite conceived to Anchises amid the spurs of Ida, a goddess couched with a mortal man
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:4562886f50ee97df
+  - id: g2
+    text:
+      en: In the *Iliad*, he leads the Dardanians, who fight on the side of [[glossary:troy|Troy]].
+    cites:
+      - source: iliad
+        passage: 2.815–820
+        volume: iliad-1
+        pages:
+          - 137
+        quotes:
+          - text: There on this day did the Trojans and their allies separate their companies.
+          - text: Of the Dardanians again the valiant son of Anchises was captain, even Aeneas
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:35092948e1dee5ab
+  - id: g3
+    text:
+      en: In Apollodorus, he flees with his father when the city falls, and the Greeks let him go because of his piety.
+    cites:
+      - source: apollodorus
+        work: epitome
+        passage: "5.21"
+        volume: apollodorus-2
+        pages:
+          - 249
+        quotes:
+          - text: Aeneas took up his father Anchises and fled, and the Greeks let him alone on account of his piety.
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:5ca0507b65ac93ae
+checked:
+  en:
+    date: 2026-12-24
+    fingerprint: sha256:d739a9e323cbab3238532b9efc089ca2746efe0b14a24d892c285cfebb2f3b8e
+approvals:
+  en:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:d739a9e323cbab3238532b9efc089ca2746efe0b14a24d892c285cfebb2f3b8e
+    with: greek/aphrodite

@@ -1,0 +1,1308 @@
+id: ares
+pantheon: greek
+type: god
+name:
+  en: Ares
+original:
+  text: Ἄρης
+  lang: grc
+otherNames:
+  - text: Mars
+    lang: en
+  - text: Enyalius
+    lang: en
+  - text: Mars
+    lang: pl
+domains:
+  - domain: war
+    cites:
+      - source: iliad
+        passage: 5.428–430
+        volume: iliad-1
+        pages:
+          - 253
+        quotes:
+          - text: Not unto thee, my child, are given works of war
+          - text: all these things shall be the business of swift Ares and Athene
+      - source: smith
+        passage: Ares
+        volume: smith-1
+        pages:
+          - 294
+        quotes:
+          - text: the god of war and one of the great Olympian gods of the Greeks
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:899a938b3790279d
+  - domain: courage
+    cites:
+      - source: homeric-hymns
+        passage: 8.1–15
+        volume: hesiod-hymns
+        pages:
+          - 489
+        quotes:
+          - text: TO ARES
+          - text: hear me, helper of men, giver of dauntless youth! Shed down a kindly ray from above upon my life, and strength of war, that I may be able to drive away bitter cowardice from my head
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:871754a3c86b305e
+    flags:
+      - note: "The first citation is not Homer's own word: Odyssey 14.216–218 stands in the tale of his life that Odysseus, in disguise, invents for the swineherd. The hymn alone carries the domain. Recommended: leave the citation of the Odyssey out and keep Homeric Hymns 8.1–15."
+        by: checker
+        date: 2026-12-24
+        status: resolved
+        answer: "The citation of the Odyssey is left out, and Homeric Hymns 8.1–15 carries the domain. (standing rule of the owner, 2026-12-24)"
+symbols:
+  - id: spear
+    name:
+      en: spear
+    cites:
+      - source: iliad
+        passage: 5.592–595
+        volume: iliad-1
+        pages:
+          - 265
+        quotes:
+          - text: Ares wielded in his hands a monstrous spear
+      - source: homeric-hymns
+        passage: 8.1–3
+        volume: hesiod-hymns
+        pages:
+          - 489
+        quotes:
+          - text: TO ARES
+          - text: strong of arm, un- wearying, mighty with the spear
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:2804b5ecc7f2684e
+  - id: helmet
+    name:
+      en: helmet
+    cites:
+      - source: iliad
+        passage: 20.38–40
+        volume: iliad-2
+        pages:
+          - 383
+        quotes:
+          - text: unto the Trojans went Ares, of the flashing helm
+      - source: homeric-hymns
+        passage: 8.1–3
+        volume: hesiod-hymns
+        pages:
+          - 489
+        quotes:
+          - text: TO ARES
+          - text: exceeding in strength, chariot-rider, golden- helmed
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:9053171ccc4d89e1
+  - id: shield
+    name:
+      en: shield
+    cites:
+      - source: iliad
+        passage: 5.288–289
+        volume: iliad-1
+        pages:
+          - 243
+        quotes:
+          - text: glutted with his blood Ares, the warrior with tough shield of hide
+      - source: homeric-hymns
+        passage: 8.1–3
+        volume: hesiod-hymns
+        pages:
+          - 489
+        quotes:
+          - text: TO ARES
+          - text: doughty in heart, shield-bearer
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:a13aec124f6ae84b
+relatives:
+  - id: parent-zeus
+    kind: parent
+    name:
+      en: Zeus
+    ref: greek/zeus
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: 921–923
+        volume: hesiod-hymns
+        pages:
+          - 203
+        quotes:
+          - text: "Lastly, he made Hera his blooming wife: and she was joined in love with the king of gods and men, and brought forth Hebe and Ares and Hileithyia. But Zeus himself gave birth"
+      - source: apollodorus
+        work: library
+        passage: 1.3.1
+        volume: apollodorus-1
+        pages:
+          - 79
+        quotes:
+          - text: Now Zeus wedded Hera and begat Hebe, Ilithyia, and Ares
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:a184f231ee2208f0
+  - id: parent-hera
+    kind: parent
+    name:
+      en: Hera
+    ref: greek/hera
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: 921–923
+        volume: hesiod-hymns
+        pages:
+          - 203
+        quotes:
+          - text: "Lastly, he made Hera his blooming wife: and she was joined in love with the king of gods and men, and brought forth Hebe and Ares and Hileithyia. But Zeus himself gave birth"
+      - source: apollodorus
+        work: library
+        passage: 1.3.1
+        volume: apollodorus-1
+        pages:
+          - 79
+        quotes:
+          - text: Now Zeus wedded Hera and begat Hebe, Ilithyia, and Ares
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:0955f46806b396ab
+  - id: sibling-hebe
+    kind: sibling
+    name:
+      en: Hebe
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: 921–923
+        volume: hesiod-hymns
+        pages:
+          - 203
+        quotes:
+          - text: "Lastly, he made Hera his blooming wife: and she was joined in love with the king of gods and men, and brought forth Hebe and Ares and Hileithyia. But Zeus himself gave birth"
+      - source: apollodorus
+        work: library
+        passage: 1.3.1
+        volume: apollodorus-1
+        pages:
+          - 79
+        quotes:
+          - text: Now Zeus wedded Hera and begat Hebe, Ilithyia, and Ares
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:26709436567d6d8e
+  - id: sibling-eileithyia
+    kind: sibling
+    name:
+      en: Eileithyia
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: 921–923
+        volume: hesiod-hymns
+        pages:
+          - 203
+        quotes:
+          - text: "Lastly, he made Hera his blooming wife: and she was joined in love with the king of gods and men, and brought forth Hebe and Ares and Hileithyia. But Zeus himself gave birth"
+      - source: apollodorus
+        work: library
+        passage: 1.3.1
+        volume: apollodorus-1
+        pages:
+          - 79
+        quotes:
+          - text: Now Zeus wedded Hera and begat Hebe, Ilithyia, and Ares
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:6b1db2a78874c2ba
+  - id: consort-aphrodite
+    kind: consort
+    name:
+      en: Aphrodite
+    ref: greek/aphrodite
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: 195–198
+        volume: hesiod-hymns
+        pages:
+          - 149
+        quotes:
+          - text: Her gods and men call Aphrodite, and the foam-born goddess and rich-crowned Cytherea, because she grew amid the foam, and Cytherea because she reached Cythera
+      - source: hesiod
+        work: theogony
+        passage: 933–937
+        volume: hesiod-hymns
+        pages:
+          - 205
+        quotes:
+          - text: Also Cytherea bare to Ares the shield-piercer Panic and Fear, terrible gods who drive in disorder the close ranks of men in numbing war, with the help of Ares, sacker of towns; and Harmonia whom high-spirited Cadmus made his wife.
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:ac8455492f4b1845
+  - id: consort-astyoche
+    kind: consort
+    name:
+      en: Astyoche
+    cites:
+      - source: iliad
+        passage: 2.511–516
+        volume: iliad-1
+        pages:
+          - 115
+        quotes:
+          - text: were led by Ascalaphus and Ial- menus, sons of Ares, whom, in the palace of Actor, son of Azeus, Astyoche, the honoured maiden, conceived of mighty Ares
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:3b02f5ff59773abb
+  - id: consort-agraulus
+    kind: consort
+    name:
+      en: Agraulus
+    cites:
+      - source: apollodorus
+        work: library
+        passage: 3.14.2
+        volume: apollodorus-2
+        pages:
+          - 93
+        quotes:
+          - text: Cecrops had daughters, Agraulus, Herse, and Pandrosus
+          - text: Agraulus had a daughter
+          - text: by Ares. In attempting to violate Alcippe
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:26e1652669f6a884
+  - id: child-panic
+    kind: child
+    name:
+      en: Panic
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: 933–937
+        volume: hesiod-hymns
+        pages:
+          - 205
+        quotes:
+          - text: Also Cytherea bare to Ares the shield-piercer Panic and Fear, terrible gods who drive in disorder the close ranks of men in numbing war, with the help of Ares, sacker of towns; and Harmonia whom high-spirited Cadmus made his wife.
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:30b22ce863e2570e
+  - id: child-fear
+    kind: child
+    name:
+      en: Fear
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: 933–937
+        volume: hesiod-hymns
+        pages:
+          - 205
+        quotes:
+          - text: Also Cytherea bare to Ares the shield-piercer Panic and Fear, terrible gods who drive in disorder the close ranks of men in numbing war, with the help of Ares, sacker of towns; and Harmonia whom high-spirited Cadmus made his wife.
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:1cb59d0ed3a5c672
+  - id: child-harmonia
+    kind: child
+    name:
+      en: Harmonia
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: 933–937
+        volume: hesiod-hymns
+        pages:
+          - 205
+        quotes:
+          - text: Also Cytherea bare to Ares the shield-piercer Panic and Fear, terrible gods who drive in disorder the close ranks of men in numbing war, with the help of Ares, sacker of towns; and Harmonia whom high-spirited Cadmus made his wife.
+      - source: apollodorus
+        work: library
+        passage: 3.4.2
+        volume: apollodorus-1
+        pages:
+          - 383
+        quotes:
+          - text: Zeus gave him to wife Harmonia, daughter of Aphrodite and Ares
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:66e1748784d1222b
+  - id: child-ascalaphus
+    kind: child
+    name:
+      en: Ascalaphus
+    cites:
+      - source: iliad
+        passage: 2.511–516
+        volume: iliad-1
+        pages:
+          - 115
+        quotes:
+          - text: were led by Ascalaphus and Ial- menus, sons of Ares, whom, in the palace of Actor, son of Azeus, Astyoche, the honoured maiden, conceived of mighty Ares
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:9b44de9453f00400
+  - id: child-ialmenus
+    kind: child
+    name:
+      en: Ialmenus
+    cites:
+      - source: iliad
+        passage: 2.511–516
+        volume: iliad-1
+        pages:
+          - 115
+        quotes:
+          - text: were led by Ascalaphus and Ial- menus, sons of Ares, whom, in the palace of Actor, son of Azeus, Astyoche, the honoured maiden, conceived of mighty Ares
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:76ffe238b19e3f21
+  - id: child-alcippe
+    kind: child
+    name:
+      en: Alcippe
+    cites:
+      - source: apollodorus
+        work: library
+        passage: 3.14.2
+        volume: apollodorus-2
+        pages:
+          - 93
+        quotes:
+          - text: Cecrops had daughters, Agraulus, Herse, and Pandrosus
+          - text: Agraulus had a daughter
+          - text: by Ares. In attempting to violate Alcippe
+      - source: smith
+        passage: Ares
+        volume: smith-1
+        pages:
+          - 294
+        quotes:
+          - text: Alcippe, the daughter of Ares
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:45f7edceef4a6e5d
+  - id: counterpart-mars
+    kind: counterpart
+    name:
+      en: Mars
+    ref: roman/mars
+    cites:
+      - source: smith
+        passage: Ares
+        volume: smith-1
+        pages:
+          - 294
+        quotes:
+          - text: The Romans identified their god Mars with the Greek Ares.
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:88c88175454ef940
+image: ares-drawing-chicago
+summary:
+  - id: s1
+    text:
+      en: Ares, the god of war, is a son of [[zeus|Zeus]] and [[hera|Hera]].
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: 921–923
+        volume: hesiod-hymns
+        pages:
+          - 203
+        quotes:
+          - text: "Lastly, he made Hera his blooming wife: and she was joined in love with the king of gods and men, and brought forth Hebe and Ares and Hileithyia. But Zeus himself gave birth"
+      - source: smith
+        passage: Ares
+        volume: smith-1
+        pages:
+          - 294
+        quotes:
+          - text: the god of war and one of the great Olympian gods of the Greeks
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:10a0e3acd95ec9c2
+  - id: s2
+    text:
+      en: In the *Iliad*, he sides with the Trojans in the war at [[glossary:troy|Troy]].
+    cites:
+      - source: iliad
+        passage: 5.590–595
+        volume: iliad-1
+        pages:
+          - 265
+        quotes:
+          - text: with him followed the strong battalions of the Trojans; and Ares led them and the queen Enyo
+      - source: iliad
+        passage: 20.38–40
+        volume: iliad-2
+        pages:
+          - 383
+        quotes:
+          - text: unto the Trojans went Ares, of the flashing helm
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:ada76cdbd327b4db
+  - id: s3
+    text:
+      en: In that poem, Zeus calls Ares the god most hateful to him, because strife and war are always dear to Ares.
+    cites:
+      - source: iliad
+        passage: 5.888–891
+        volume: iliad-1
+        pages:
+          - 285
+        quotes:
+          - text: spake to him Zeus, the cloud-gatherer
+          - text: Most hateful to me art thou of all gods that hold Olympus, for ever is strife dear to thee and wars and fightings.
+      - source: iliad
+        passage: 5.904–909
+        volume: iliad-1
+        pages:
+          - 287
+        quotes:
+          - text: so swiftly healed he furious Ares
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:45e5e628aade8f96
+  - id: s4
+    text:
+      en: One of the *Homeric Hymns*, however, praises him as a saviour of cities and a helper of people.
+    cites:
+      - source: homeric-hymns
+        passage: 8.1–9
+        volume: hesiod-hymns
+        pages:
+          - 489
+        quotes:
+          - text: TO ARES
+          - text: shield-bearer, Saviour of cities, harnessed in bronze
+          - text: hear me, helper of men
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:6d826bcc1204894b
+  - id: s5
+    text:
+      en: "[[aphrodite|Aphrodite]] bears him Panic, Fear and Harmonia."
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: 195–198
+        volume: hesiod-hymns
+        pages:
+          - 149
+        quotes:
+          - text: Her gods and men call Aphrodite, and the foam-born goddess and rich-crowned Cytherea, because she grew amid the foam, and Cytherea because she reached Cythera
+      - source: hesiod
+        work: theogony
+        passage: 933–937
+        volume: hesiod-hymns
+        pages:
+          - 205
+        quotes:
+          - text: Also Cytherea bare to Ares the shield-piercer Panic and Fear, terrible gods who drive in disorder the close ranks of men in numbing war, with the help of Ares, sacker of towns; and Harmonia whom high-spirited Cadmus made his wife.
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:99a52133526c4c90
+myths:
+  - id: war
+    title:
+      en: The god of battle
+    claims:
+      - id: war-1
+        text:
+          en: In the *Iliad*, Ares urges on the Trojans, and [[athena|Athena]] the Greeks.
+        cites:
+          - source: iliad
+            passage: 4.433–440
+            volume: iliad-1
+            pages:
+              - 211
+            quotes:
+              - text: so arose the clamour of the Trojans throughout the
+              - text: These were urged on by Ares, and the Greeks by flashing- eyed Athene
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:8b573458a547938b
+      - id: war-2
+        text:
+          en: Terror, Rout and Discord urge them on too, and the poem calls Discord the sister and comrade of Ares.
+        cites:
+          - source: iliad
+            passage: 4.439–441
+            volume: iliad-1
+            pages:
+              - 211
+            quotes:
+              - text: These were urged on by Ares
+              - text: and Terror, and Rout, and Discord that rageth incessantly, sister and comrade of man- slaying Ares
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:60efcbf787e2649b
+      - id: war-3
+        text:
+          en: Rout, a son of Ares, puts even the staunchest warrior to flight.
+        cites:
+          - source: iliad
+            passage: 13.298–300
+            volume: iliad-2
+            pages:
+              - 35
+            quotes:
+              - text: Ares, the bane of mortals, goeth forth to war, and with him followeth Rout, his son, valiant alike and fearless, that turneth to flight a warrior, were he never so staunch of heart
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:de26eb2190094307
+      - id: war-4
+        text:
+          en: Smith's *Dictionary* calls this son Phobus and says that Deimos is his brother and Aphrodite his mother.
+        cites:
+          - source: smith
+            passage: Phobus
+            volume: smith-3
+            pages:
+              - 350
+            quotes:
+              - text: the personi- fication of fear, is described as a son of Ares and Cythereia, a brother of Deimos, and is one of the ordinary companions of Ares
+              - text: xiii. 299
+          - source: smith
+            passage: Cythera
+            volume: smith-1
+            pages:
+              - 943
+            quotes:
+              - text: surname of Aphrodite
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:018673655c5a92dc
+      - id: war-5
+        text:
+          en: One of the *Homeric Hymns* asks Ares for strength in war, but also for the courage to keep the laws of peace.
+        cites:
+          - source: homeric-hymns
+            passage: 8.1–17
+            volume: hesiod-hymns
+            pages:
+              - 489
+              - 491
+            quotes:
+              - text: TO ARES
+                page: 489
+              - text: hear me, helper of men, giver of dauntless youth! Shed down a kindly ray from above upon my life, and strength of war, that I may be able to drive away bitter cowardice from my head
+                page: 489
+                shown:
+                  en:
+                    text: "[H]ear me, helper of men, giver of dauntless youth! Shed down a kindly ray from above upon my life, and strength of war, that I may be able to drive away bitter cowardice from my head"
+              - text: give you me boldness to abide within the harmless laws of peace, avoiding strife and hatred and the violent fiends of death.
+                page: 491
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:3f8bbd3fd7aaaec7
+        flags:
+          - note: "The shown quote opens with a small letter in the middle of a sentence (“hear me, helper of men”); guide, section 9: start where the capital fits, or bracket the letter. Its words agree with the page image. Recommended: show it with “[H]ear me”, as on the page of Athena."
+            by: checker
+            date: 2026-12-24
+            status: resolved
+            answer: "The quote is shown with “[H]ear me”. (standing rule of the owner, 2026-12-24)"
+  - id: wound
+    title:
+      en: Wounded by Diomedes
+    claims:
+      - id: wound-1
+        text:
+          en: In the war at Troy, Athena once leads Ares out of the battle by the hand, saying that both should avoid the wrath of Zeus.
+        cites:
+          - source: iliad
+            passage: 5.29–36
+            volume: iliad-1
+            pages:
+              - 223
+            quotes:
+              - text: flashing-eyed Athene took furious Ares by the hand
+              - text: let us give place, and avoid the wrath of Zeus
+              - text: So spake she, and led furious Ares forth from the battle
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:f0eb820f3bfabed3
+      - id: wound-2
+        text:
+          en: Later [[apollo|Apollo]] asks him to drive off [[glossary:diomedes|Diomedes]], who has wounded Aphrodite.
+        cites:
+          - source: iliad
+            passage: 5.376–377
+            volume: iliad-1
+            pages:
+              - 249
+            quotes:
+              - text: To her then made answer laughter-loving Aphro-
+              - text: Diomedes high of heart
+              - text: wounded me
+          - source: iliad
+            passage: 5.454–459
+            volume: iliad-1
+            pages:
+              - 255
+            quotes:
+              - text: Then unto furious Ares spake Phoebus Apollo
+              - text: wilt thou not now enter into the battle and withdraw this man therefrom, this son of Tydeus
+              - text: Cypris first hath he wounded in close fight
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:ccc6954e50343a1a
+      - id: wound-3
+        text:
+          en: In the likeness of Acamas, a leader of the Thracians, Ares rouses the sons of King Priam.
+        cites:
+          - source: iliad
+            passage: 5.461–470
+            volume: iliad-1
+            pages:
+              - 255
+            quotes:
+              - text: baneful Ares entered amid the Trojans’ ranks and urged them on, in the likeness of swift Acamas, leader of the Thracians
+              - text: Ye sons of Priam, the king nurtured of Zeus
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:7a0e9072d422110f
+      - id: wound-4
+        text:
+          en: Then he fights beside Hector, one of these sons, and the two of them kill six warriors.
+        cites:
+          - source: iliad
+            passage: 5.592–595
+            volume: iliad-1
+            pages:
+              - 265
+            quotes:
+              - text: Ares wielded in his hands a monstrous spear, and ranged now in front of Hector and now behind him.
+          - source: iliad
+            passage: 5.703–710
+            volume: iliad-1
+            pages:
+              - 273
+            quotes:
+              - text: Who then was first to be slain and who last by Hector, Priam’s son, and brazen Ares? Godlike Teuthras, and thereafter Orestes, driver of horses, Trechus, spearman of Aetolia, and Oenomaus, and Helenus, son of Oenops, and Oresbius
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:03bee3e0b118d932
+      - id: wound-5
+        text:
+          en: His mother Hera calls Ares a madman who regards no law, and Zeus lets her send Athena against him.
+        cites:
+          - source: iliad
+            passage: 5.757–767
+            volume: iliad-1
+            pages:
+              - 277
+            quotes:
+              - text: hast thou no indignation with Ares for these violent deeds
+              - text: this madman that regardeth not any law
+              - text: rouse against him Athene, driver of the spoil
+              - text: the goddess, white-armed Hera, failed not to hearken
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:d6585961ac73b843
+      - id: wound-6
+        text:
+          en: Athena, whom he cannot see, drives the spear of Diomedes into him, and his cry makes both armies tremble.
+        cites:
+          - source: iliad
+            passage: 5.844–863
+            volume: iliad-1
+            pages:
+              - 283
+            quotes:
+              - text: Athene put on the cap of Hades, to the end that mighty Ares should not see her
+              - text: drave at Ares with his spear of bronze, and Pallas Athene sped it mightily
+              - text: Then brazen Ares bellowed loud
+              - text: thereat trembling came upon Achaeans alike and Trojans
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:aea575de893675f2
+      - id: wound-7
+        text:
+          en: Ares goes up to [[glossary:olympus|Olympus]] and complains to Zeus that Athena has set Diomedes on the gods.
+        cites:
+          - source: iliad
+            passage: 5.867–882
+            volume: iliad-1
+            pages:
+              - 285
+            quotes:
+              - text: brazen Ares appear, as he fared amid the clouds unto broad heaven. Speedily he came to the abode of the gods, to steep Olympus, and sate him down by the side of Zeus
+              - text: Now hath she set on the son of Tydeus, Diomedes high of heart, to vent his rage upon immortal gods.
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:2a3a65a64c31afe1
+      - id: wound-8
+        text:
+          en: Zeus answers him angrily, but has him healed, because Ares is his own son.
+        cites:
+          - source: iliad
+            passage: 5.888–904
+            volume: iliad-1
+            pages:
+              - 285
+              - 287
+            quotes:
+              - text: Then with an angry glance from beneath his brows spake to him Zeus, the cloud-gatherer
+                page: 285
+              - text: Most hateful to me art thou of all gods that hold Olympus, for ever is strife dear to thee and wars and fightings.
+                page: 285
+                shown:
+                  en: {}
+              - text: for thou art mine offspring, and it was to me that thy mother bare thee
+                page: 287
+              - text: bade Paeéon heal his hurt
+                page: 287
+              - text: so swiftly healed he furious Ares
+                page: 287
+          - source: iliada
+            passage: 5.899–901
+            volume: iliada-1
+            pages:
+              - 166
+            quotes:
+              - text: Ze wszyftkich nieśmiertelnych, mieszkających w niebie, Dla srogości, naywięcey nienawidzę ciibie. Ccłyś woyną, niezgodą, mordami zaiety
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:05894642e61f3d98
+  - id: ascalaphus
+    title:
+      en: The death of Ascalaphus
+    claims:
+      - id: ascalaphus-1
+        text:
+          en: Ascalaphus and Ialmenus, two captains of the Greeks at Troy, are sons of Ares by Astyoche.
+        cites:
+          - source: iliad
+            passage: 2.487–493
+            volume: iliad-1
+            pages:
+              - 113
+            quotes:
+              - text: who were the captains of the Danaans and their lords
+              - text: all them that came beneath Ilios
+          - source: iliad
+            passage: 2.511–516
+            volume: iliad-1
+            pages:
+              - 115
+            quotes:
+              - text: were led by Ascalaphus and Ial- menus, sons of Ares, whom, in the palace of Actor, son of Azeus, Astyoche, the honoured maiden, conceived of mighty Ares
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:0d3960ef3a878811
+      - id: ascalaphus-2
+        text:
+          en: "When Ascalaphus is killed, Ares does not know it: he sits on Olympus, where the will of Zeus keeps the gods away from the war."
+        cites:
+          - source: iliad
+            passage: 13.518–525
+            volume: iliad-2
+            pages:
+              - 51
+            quotes:
+              - text: smote with his spear Ascalaphus, son of Enyalius
+              - text: But as yet loud-voiced dread Ares wist not at all that his son had fallen in the mighty conflict ; but he sat on the topmost peak of Olympus beneath the golden clouds, constrained by the will of Zeus, where also were the other immortal gods, being held aloof from the war.
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:c4bf41ee84ee148e
+      - id: ascalaphus-3
+        text:
+          en: Hera tells the gods of his death.
+        cites:
+          - source: iliad
+            passage: 15.100–112
+            volume: iliad-2
+            pages:
+              - 123
+              - 125
+            quotes:
+              - text: queenly Hera sate her down
+                page: 123
+              - text: spake among them all
+                page: 125
+              - text: his son, dearest of men to him, hath perished in battle, even Ascalaphus, whom mighty Ares declareth to be his own.
+                page: 125
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:8e7df6a4e24d5200
+      - id: ascalaphus-4
+        text:
+          en: Ares wails and puts on his armour to avenge his son, even if Zeus should strike him with his bolt.
+        cites:
+          - source: iliad
+            passage: 15.113–120
+            volume: iliad-2
+            pages:
+              - 125
+            quotes:
+              - text: with wailing spake
+              - text: avenge the slaying of my son, even though it be my fate to be smitten with the bolt of Zeus
+              - text: So spake he and bade Terror and Rout yoke his horses, and himself did on his gleaming armour.
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:9615f005ce314d46
+      - id: ascalaphus-5
+        text:
+          en: Athena, afraid for all the gods, takes his helmet, shield and spear from him.
+        cites:
+          - source: iliad
+            passage: 15.123–127
+            volume: iliad-2
+            pages:
+              - 125
+            quotes:
+              - text: had not Athene, seized with fear for all the gods, sped forth through the doorway
+              - text: taken the helm from the head of Ares and the shield from his shoulders ; and she took from his strong hand the spear of bronze
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:dbc6da00d46805fb
+      - id: ascalaphus-6
+        text:
+          en: Zeus, she warns, would punish the guilty and the innocent alike, and she makes Ares sit down again.
+        cites:
+          - source: iliad
+            passage: 15.127–142
+            volume: iliad-2
+            pages:
+              - 125
+              - 127
+            quotes:
+              - text: rebuked furious Ares
+                page: 125
+              - text: Zeus? Wouldest thou thyself
+                page: 127
+              - text: lay hands upon each in turn, the guilty alike and him in whom is no guilt
+                page: 127
+              - text: made furious Ares to sit down upon his throne
+                page: 127
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:1902b7e6a6339130
+  - id: bonds
+    title:
+      en: Ares in bonds
+    claims:
+      - id: bonds-1
+        text:
+          en: In the *Iliad*, the goddess Dione tells how Otus and Ephialtes, the sons of Aloeus, kept Ares bound in a bronze jar for 13 months.
+        cites:
+          - source: iliad
+            passage: 5.381–387
+            volume: iliad-1
+            pages:
+              - 249
+            quotes:
+              - text: To her then made answer Dione, the fair goddess
+              - text: So suffered Ares, when Otus and mighty Ephialtes, the sons of Aloeus, bound him in cruel bonds, and in a brazen jar he lay bound for thirteen months
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:ce2c81a7ae4bfd18
+      - id: bonds-2
+        text:
+          en: He would have perished there if their stepmother had not told [[hermes|Hermes]], who stole him away.
+        cites:
+          - source: iliad
+            passage: 5.388–391
+            volume: iliad-1
+            pages:
+              - 249
+            quotes:
+              - text: then would Ares, insatiate of war, have perished, had not the stepmother of the sons of Aloeus
+              - text: brought tidings unto Hermes ; and he stole forth Ares, that was now sore distressed
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:d3bf717175b1ab76
+      - id: bonds-3
+        text:
+          en: Apollodorus calls the two sons of [[poseidon|Poseidon]] and says that they are nine years old when they resolve to fight the gods.
+        cites:
+          - source: apollodorus
+            work: library
+            passage: 1.7.4
+            volume: apollodorus-1
+            pages:
+              - 123
+            quotes:
+              - text: Poseidon met her and begat two sons, Otus and Ephialtes, who are called the Aloads.
+              - text: when they were nine years
+              - text: they resolved to fight against the gods
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:c36a768ebe9688b4
+        flags:
+          - note: "Tense: what a myth tells stands in the present (guide, section 5), and here no speaker looks back, as Dione does in the two sentences before. Recommended: “Apollodorus calls the two sons of Poseidon and says that they are nine years old when they resolve to fight the gods.”"
+            by: checker
+            date: 2026-12-24
+            status: resolved
+            answer: "The sentence stands in the present tense, as recommended. (standing rule of the owner, 2026-12-24)"
+      - id: bonds-4
+        text:
+          en: In the *Odyssey*, the minstrel Demodocus sings how [[hephaestus|Hephaestus]] catches Ares in bed with Aphrodite in unbreakable bonds.
+        cites:
+          - source: odyssey
+            passage: 8.261–299
+            volume: odyssey-1
+            pages:
+              - 301
+              - 303
+            quotes:
+              - text: bearing the clear-toned lyre for Demodocus
+                page: 301
+              - text: sang of the love of Ares and Aphrodite of the fair crown, how first they lay together in the house of Hephaestus secretly
+                page: 301
+              - text: forged bonds which might not be broken or loosed
+                page: 301
+              - text: So they two went to the couch, and lay them down to sleep, and about them clung
+                page: 303
+              - text: the cunning bonds of the wise Hephaestus
+                page: 303
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:b2eab8792841becb
+      - id: bonds-5
+        text:
+          en: Hephaestus lets him go when Poseidon promises to pay what Ares owes if Ares does not, and Ares departs to Thrace.
+        cites:
+          - source: odyssey
+            passage: 8.344–361
+            volume: odyssey-1
+            pages:
+              - 307
+              - 309
+            quotes:
+              - text: Then again Poseidon, the earth-shaker, answered
+                page: 307
+              - text: Hephaestus, even if Ares shall avoid the debt and flee away, I will myself pay thee this.
+                page: 307
+              - text: So saying the mighty Hephaestus loosed the bonds
+                page: 309
+              - text: And Ares de- parted to Thrace
+                page: 309
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:1129c41cb28c1cb2
+  - id: dragon
+    title:
+      en: The dragon at the spring
+    claims:
+      - id: dragon-1
+        text:
+          en: In Apollodorus, a dragon, which some call the offspring of Ares, guards the spring of Ares.
+        cites:
+          - source: apollodorus
+            work: library
+            passage: 3.4.1
+            volume: apollodorus-1
+            pages:
+              - 381
+            quotes:
+              - text: But a dragon, which some said was the offspring of Ares, guarded the spring
+              - text: to draw water from the spring of Ares
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:8c1671fc683ad0b8
+      - id: dragon-2
+        text:
+          en: "[[glossary:cadmus|Cadmus]] comes to the place where Thebes is to stand and sends companions to this spring for water, but the dragon kills most of them."
+        cites:
+          - source: apollodorus
+            work: library
+            passage: 3.4.1
+            volume: apollodorus-1
+            pages:
+              - 381
+            quotes:
+              - text: it sank down where is now the city of Thebes
+              - text: he sent some of his companions to draw water from the spring of Ares
+              - text: destroyed most of those that were sent. In his in- dignation Cadmus killed the dragon
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:6436da0be9dc1b05
+      - id: dragon-3
+        text:
+          en: Cadmus kills it and, by the advice of Athena, sows its teeth.
+        cites:
+          - source: apollodorus
+            work: library
+            passage: 3.4.1
+            volume: apollodorus-1
+            pages:
+              - 381
+            quotes:
+              - text: Cadmus killed the dragon, and by the advice of Athena sowed its teeth
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:b752f179e09bff07
+      - id: dragon-6
+        text:
+          en: Armed men rise from the ground and kill one another until only five are left.
+        cites:
+          - source: apollodorus
+            work: library
+            passage: 3.4.1
+            volume: apollodorus-1
+            pages:
+              - 381
+              - 383
+            quotes:
+              - text: there rose from the ground armed men
+                page: 381
+              - text: These slew each other
+                page: 381
+              - text: However, five of them survived
+                page: 383
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:3afc638f9a27df09
+      - id: dragon-4
+        text:
+          en: To atone for the slaughter, Cadmus serves Ares for an “eternal year”, which was then as long as eight years.
+        cites:
+          - source: apollodorus
+            work: library
+            passage: 3.4.2
+            volume: apollodorus-1
+            pages:
+              - 383
+            quotes:
+              - text: But Cadmus, to atone for the slaughter, served Ares for an eternal year; and the year was then equivalent to eight years of our reckoning
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:0f85ea69a1b1de33
+      - id: dragon-5
+        text:
+          en: Afterwards Zeus gives him Harmonia, the daughter of Ares and Aphrodite, as his wife.
+        cites:
+          - source: apollodorus
+            work: library
+            passage: 3.4.2
+            volume: apollodorus-1
+            pages:
+              - 383
+            quotes:
+              - text: After his servitude Athena procured for him the kingdom, and Zeus gave him to wife Harmonia, daughter of Aphrodite and Ares.
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:93959e5fa9149663
+  - id: trial
+    title:
+      en: The trial of Ares
+    claims:
+      - id: trial-1
+        text:
+          en: Apollodorus names a daughter of Ares, Alcippe, whose mother Agraulus is a daughter of Cecrops, the first king of Attica.
+        cites:
+          - source: apollodorus
+            work: library
+            passage: 3.14.1
+            volume: apollodorus-2
+            pages:
+              - 89
+            quotes:
+              - text: Cecrops, a son of the soil
+              - text: was the first king of Attica
+          - source: apollodorus
+            work: library
+            passage: 3.14.2
+            volume: apollodorus-2
+            pages:
+              - 93
+            quotes:
+              - text: Cecrops had daughters, Agraulus, Herse, and Pandrosus
+              - text: Agraulus had a daughter
+              - text: by Ares. In attempting to violate Alcippe
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:ca34274d5fc3af36
+      - id: trial-2
+        text:
+          en: Halirrhothius, a son of Poseidon, tries to rape Alcippe, and Ares kills him.
+        cites:
+          - source: apollodorus
+            work: library
+            passage: 3.14.2
+            volume: apollodorus-2
+            pages:
+              - 93
+            quotes:
+              - text: In attempting to violate Alcippe, Halirrhothius, son of Poseidon and a nymph Euryte, was detected and killed by Ares.
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:cc515d12febdabd6
+      - id: trial-3
+        text:
+          en: Poseidon accuses Ares, who is tried in the Areopagus before the twelve gods and acquitted.
+        cites:
+          - source: apollodorus
+            work: library
+            passage: 3.14.2
+            volume: apollodorus-2
+            pages:
+              - 93
+            quotes:
+              - text: Impeached by Poseidon, Ares was tried in the Areopagus before the twelve gods, and was acquitted.
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:91bf15bad2a8c1cf
+      - id: trial-4
+        text:
+          en: Frazer, the translator of Apollodorus, notes that the name Areopagus was commonly supposed to mean “the hill of Ares”.
+        cites:
+          - source: edition-notes
+            work: apollodorus-2
+            passage: p. 81–82
+            volume: apollodorus-2
+            pages:
+              - 93
+              - 94
+            quotes:
+              - text: The name Areopagus was
+                page: 93
+              - text: commonly supposed to mean ‘‘ the hill of Ares”
+                page: 94
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:4db54c3d666d521c
+      - id: trial-5
+        text:
+          en: According to Smith's *Dictionary*, the name was believed to come from this trial.
+        cites:
+          - source: smith
+            passage: Ares
+            volume: smith-1
+            pages:
+              - 294
+            quotes:
+              - text: Ares was acquitted, and this event was believed to have given rise to the name Areiopagus.
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:9a0c755f616d808e
+variants:
+  - id: v-harmonia
+    of: child-harmonia
+    title:
+      en: The parents of Harmonia
+    claims:
+      - id: v-harmonia-1
+        text:
+          en: According to others, says Smith's *Dictionary*, Harmonia is not a daughter of Ares and Aphrodite, but of Zeus and Electra, a daughter of Atlas.
+        cites:
+          - source: smith
+            passage: Harmonia
+            volume: smith-2
+            pages:
+              - 364
+            quotes:
+              - text: a daughter of Ares and Aphrodite, or, according to others, of Zeus and Electra, the daughter of Atlas
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:b5b065bba94f1674
+  - id: v-service
+    of: dragon-4
+    title:
+      en: How long Cadmus serves
+    claims:
+      - id: v-service-1
+        text:
+          en: Some, says Smith's *Dictionary*, tell that Cadmus had to serve only one year for killing the dragon, and not eight.
+        cites:
+          - source: smith
+            passage: Cadmus
+            volume: smith-1
+            pages:
+              - 542
+            quotes:
+              - text: Cadmus was punished for having slain the dragon by being obliged to serve for a certain period of time, some say one year, others eight years.
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:62f58bc33fb4a7fa
+flags:
+  - note: "The Iliad calls Discord the sister of Ares, but in the Theogony (225, rank 1) Strife is a child of Night. Does she stand under his siblings? Recommended: no; the sentence war-2 says that the poem calls her so, and the relatives leave her out."
+    by: drafter
+    date: 2026-12-24
+    status: resolved
+    answer: Discord is named in war-2 as the sister the Iliad gives him, and is not listed among the relatives. (standing rule of the owner, 2026-12-24)
+  - note: "The books print the sons of Ares under several English names: Panic and Fear (Theogony), Terror and Rout (Iliad), Phobus and Deimos (Smith). No listed book sets the English names side by side. Recommended: each sentence keeps the names of its book, war-4 gives Smith's names, and the relatives list Panic and Fear from the highest-ranked source."
+    by: drafter
+    date: 2026-12-24
+    status: resolved
+    answer: Each sentence keeps the names of its book, and the relatives list Panic and Fear. (standing rule of the owner, 2026-12-24)
+checked:
+  en:
+    date: 2026-12-24
+    fingerprint: sha256:98a0b35371cadcb46118e9e812a060b887b39cccaaad4883ee47a164ac4b9011
+approvals:
+  en:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:98a0b35371cadcb46118e9e812a060b887b39cccaaad4883ee47a164ac4b9011
