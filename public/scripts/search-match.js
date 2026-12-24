@@ -118,11 +118,13 @@ export function prepare(entries) {
       });
     };
     add(0, "", entry.name);
-    // The page of a mythology is named after it.
-    fields[0].endings = entry.about.length === 0 && entry.kin.length > 0;
+    // The page of a mythology is named after it: there the other words for
+    // the mythology are names of the page, and it comes before the gods.
+    const isMythology = entry.about.length === 0 && entry.kin.length > 0;
+    fields[0].endings = isMythology;
     for (const [label, text, lang] of entry.names) add(1, label, text, lang);
     for (const text of [...entry.about, ...entry.kin]) {
-      add(2, "", text);
+      add(isMythology ? 0 : 2, "", text);
       fields[fields.length - 1].beside = true;
       fields[fields.length - 1].endings = true;
     }
@@ -165,8 +167,8 @@ function isNear(field, words) {
 }
 
 /**
- * How well a field holds a word, as `fit` says, but the name of a mythology is
- * found in every ending: who types "rzymskie" or "rzymskich" wants what is
+ * How well a field holds a word, as `fit` says, but what a page belongs to, its
+ * mythology above all, is found in every ending: who types "rzymskie" or "rzymskich" wants what is
  * "rzymski". In any other text a word is found from its beginning only.
  * @param {Field} field
  * @param {string} word
@@ -187,7 +189,7 @@ function holds(field, word) {
  * @param {number} how 0 for the whole word, 1 for the beginning of one
  */
 function cost(field, how) {
-  if (field.beside) return 1 + how;
+  if (field.beside && field.tier > 0) return 1 + how;
   return field.tier * 2 - (field.fact ? 0.5 : 0) + how;
 }
 
@@ -198,8 +200,8 @@ function cost(field, how) {
  * more of the words is put before the others, and then the order of the index
  * decides. One letter alone is looked for in names only.
  *
- * Who names a mythology looks for what belongs to it: a page that belongs to
- * nothing, such as "About", then comes last, unless its name holds a word.
+ * Who names a mythology, or gods at all, looks for what belongs to one: a page
+ * that belongs to nothing, such as "About", then comes last, unless its name holds a word.
  * @param {Prepared[]} index
  * @param {string} query
  * @returns {Result[]}

@@ -570,7 +570,8 @@ export function withoutAllowed(
 
 /**
  * The texts of a public file that the search must find in a language: what
- * its page prints, but for the source notes and the image. That is every
+ * its page prints, but for the source notes and the image, and the other
+ * words for its mythology, which no page need print. That is every
  * name, title, sentence and shown quote of the file, and the labels of the
  * data files it names by their ids.
  */
@@ -634,8 +635,16 @@ function searchedTexts(
     texts.push(...(doc.pantheons ?? []).map(mythology));
     texts.push(...(doc.pantheons ?? []).map(adjective));
   } else if (doc.fileType === "plain-page") {
-    texts.push(mythology(doc.pantheon));
-    texts.push(adjective(doc.pantheon), gods(doc.pantheon));
+    texts.push(mythology(doc.pantheon), adjective(doc.pantheon));
+    // The page of a mythology speaks of its gods when one has a page.
+    const hasGods = allDocs(model).some(
+      (other) =>
+        other.fileType === "god-page" &&
+        other.pantheon === doc.pantheon &&
+        pathOf(other, lang) !== null &&
+        isPublic(model, other),
+    );
+    if (hasGods) texts.push(gods(doc.pantheon));
   }
   return new Set(
     texts
@@ -657,8 +666,8 @@ export interface EntryTexts {
  * What the index of a language holds on the public site: the address of
  * every public page the search finds, and the texts of its entry. It may hold
  * the texts of the public file behind that address, whatever a page shows of
- * them, and `words`, which the site prints anyway; it must hold those that
- * the page prints (`searchedTexts`).
+ * them, and `words`, which the site prints anyway; what it must hold is
+ * worked out in `searchedTexts`.
  */
 export function publicSearchTexts(
   model: ContentModel,

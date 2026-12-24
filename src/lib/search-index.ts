@@ -134,7 +134,8 @@ export function searchIndex(
             path: page.path,
             name: mythology(page.pantheon.id),
             about: [],
-            kin: kinOf(page.pantheon.id),
+            // Without a page of a god it speaks of no gods.
+            kin: (page.pages.length > 0 ? kinOf : adjective)(page.pantheon.id),
             names: [],
             facts: [],
             text: blocks(plainView(page.intro, options)),

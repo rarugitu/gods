@@ -106,14 +106,19 @@ test("names come before facts, facts before text, whole words before beginnings"
 });
 
 test("who names a mythology gets what belongs to it before a plain page", () => {
+  const kin = ["testyjski", "Bogowie testyjscy"];
   const site = prepare([
     entry("Testus", {
       about: ["Mitologia testyjska"],
-      text: [["", "Testus to testyjski bóg.", "Umbra to testyjska bogini."]],
+      kin,
+      text: [["", "Testus to testyjski bóg.", "Jego jest lampa."]],
     }),
-    entry("Mitologia testyjska", { text: [["", "Bóg testyjski to Testus."]] }),
+    entry("Mitologia testyjska", {
+      kin,
+      text: [["", "Bóg testyjski to Testus."]],
+    }),
     entry("O serwisie", {
-      text: [["Bóg testyjski", "Testyjska jest też mitologia."]],
+      text: [["Bóg testyjski i lampa", "Testyjska jest też mitologia."]],
     }),
   ]);
   const order = (query: string) =>
@@ -125,19 +130,24 @@ test("who names a mythology gets what belongs to it before a plain page", () => 
   ]);
   // In another ending than the name of the mythology has.
   assert.equal(order("testyjski bóg").at(-1), "O serwisie");
-  // Its own name, or no mythology in the query: as good as it is.
+  // Who looks for gods wants them, and first the page that lists them.
+  for (const query of ["bóg", "bogowie", "bogowie testyjscy", "testyjski"]) {
+    assert.deepEqual(
+      order(query).slice(0, 2),
+      ["Mitologia testyjska", "Testus"],
+      query,
+    );
+  }
+  assert.equal(order("bóg").at(-1), "O serwisie");
+  // Its own name, or neither in the query: as good as it is.
   assert.equal(order("serwis testyjski")[0], "O serwisie");
-  assert.equal(order("bóg")[0], "O serwisie");
+  assert.equal(order("lampa")[0], "O serwisie");
 });
 
 test("a mythology is found in every ending of its name", () => {
   const kin = ["testyjski", "Bogowie testyjscy"];
   const site = prepare([
     entry("O serwisie", { text: [["", "Testyjski bóg i testyjscy bogowie."]] }),
-    entry("Mitologia testyjska", {
-      kin,
-      text: [["", "Od początku."]],
-    }),
     entry("Lampa", {
       about: ["Mitologia testyjska", "Słowniczek"],
       kin: ["testyjski"],
@@ -148,6 +158,8 @@ test("a mythology is found in every ending of its name", () => {
       kin,
       text: [["", "Umbra chodzi za lampą."]],
     }),
+    // After the gods, as in the index of the site.
+    entry("Mitologia testyjska", { kin, text: [["", "Od początku."]] }),
     entry("Probus", {
       about: ["Mitologia atrapowa"],
       kin: ["atrapowy", "Bogowie atrapowi"],
