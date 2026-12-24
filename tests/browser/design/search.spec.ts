@@ -73,6 +73,7 @@ const SEARCHES: Readonly<Record<string, readonly TestSearch[]>> = {
     // In another ending than the name of the mythology has.
     { words: "grecki bóg", finds: "greek/zeus/", before: "about/" },
     { words: "greccy bogowie", finds: "greek/zeus/" },
+    { words: "bogowie greccy", finds: "greek/", first: true },
     { words: "nordycki bóg", finds: "norse/odin/", before: "about/" },
     { words: "nordyckich bogów", finds: "norse/odin/" },
     { words: "mitologii greckiej", finds: "greek/", first: true },
