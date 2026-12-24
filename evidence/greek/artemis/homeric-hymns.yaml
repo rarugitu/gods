@@ -1,0 +1,196 @@
+god: greek/artemis
+source: homeric-hymns
+harvested: 2026-12-24
+
+search:
+  - how: "node tools/sources/find.ts greek/artemis --source homeric-hymns --content text: 17 hits on scan pages 375, 381, 391, 393, 395, 463, 469, 471, 491 and 509 (hesiod-hymns), all read in context"
+  - how: "Hymns 9 and 27, To Artemis, were read whole, and also hymns 3, 4, 5, 11–21 and 24–29"
+  - how: "Not kept: 3.165 (scan page 393), a bare prayer for her favour with Apollo's, and 5.93 (scan page 469), where Anchises only guesses that his visitor may be Artemis"
+  - how: "Lines inside a page were counted on the facing Greek page of the stored text"
+coverage: full
+unread: ""
+
+passages:
+  - id: hr1
+    passage: "2.417–425"
+    volume: hesiod-hymns
+    pages: [375]
+    topics: [myth]
+    story: abduction-of-persephone
+    says: >-
+      Persephone tells her mother who was with her in the meadow, gathering
+      flowers, when she was carried off: among others Pallas who rouses
+      battles, and Artemis delighting in arrows.
+    quotes:
+      - text: "Pallas who rouses battles and Artemis delighting in arrows: we were playing and gathering sweet flowers in our hands"
+        page: 375
+    names: [Artemis, Pallas]
+    note: "Persephone speaks to Demeter (2.405)."
+
+  - id: hr2
+    passage: "3.14–18"
+    volume: hesiod-hymns
+    pages: [381]
+    topics: [myth, birth, parents, siblings, variant]
+    story: birth-of-apollo-and-artemis
+    says: >-
+      Leto bore glorious children, the lord Apollo and Artemis who delights in
+      arrows: her in Ortygia, and him in rocky Delos.
+    quotes:
+      - text: "Rejoice, blessed Leto, for you bare glorious"
+        page: 381
+      - text: "the lord Apollo and Artemis who delights in arrows; her in Ortygia, and him in rocky Delos"
+        page: 381
+    names: [Artemis, Leto, Apollo, Ortygia, Delos]
+    note: "Variant: in Apollodorus, library 1.4.1 (evidence/greek/zeus/apollodorus.yaml), Latona bears both children on Delos, Artemis first. The hymn does not say where Ortygia is, nor which child came first."
+
+  - id: hr3
+    passage: "3.156–161"
+    volume: hesiod-hymns
+    pages: [391]
+    topics: [worship]
+    says: >-
+      At the gathering of the Ionians on Delos the girls of Delos, handmaidens
+      of the Far-shooter, praise Apollo first, and then also Leto and Artemis
+      who delights in arrows, before they sing of men and women of past days.
+    quotes:
+      - text: "when they have praised Apollo first, and also Leto and Artemis who delights in arrows, they sing a strain telling of men and women of past days"
+        page: 391
+    names: [Artemis, Leto, Apollo, Far-shooter]
+
+  - id: hr4
+    passage: "3.194–199"
+    volume: hesiod-hymns
+    pages: [395]
+    topics: [appearance, siblings, other]
+    says: >-
+      On Olympus the Graces, the Seasons, Harmonia, Hebe and Aphrodite dance,
+      holding each other by the wrist. Among them sings Artemis who delights
+      in arrows, sister of Apollo: not mean nor puny, but tall to look upon
+      and enviable in mien.
+    quotes:
+      - text: "them sings one, not mean nor puny, but tall to look upon and enviable in mien, Artemis who delights in arrows, sister of Apollo"
+        page: 395
+    names: [Artemis, Apollo]
+
+  - id: hr5
+    passage: "5.16–20"
+    volume: hesiod-hymns
+    pages: [463]
+    topics: [domains, symbols, consorts]
+    says: >-
+      Aphrodite never tames in love Artemis, the huntress with shafts of gold.
+      Artemis loves archery and the slaying of wild beasts in the mountains,
+      the lyre and dancing, thrilling cries, shady woods and the cities of
+      upright men.
+    quotes:
+      - text: "Nor does laughter-loving Aphrodite ever tame in love Artemis, the huntress with shafts of gold; for she loves archery and the slaying of wild beasts in the mountains, the lyre also and dancing and thrilling cries and shady woods and the cities of upright men."
+        page: 463
+    names: ["Artemis, the huntress with shafts of gold", Aphrodite]
+    note: "She is the second of the three goddesses whom Aphrodite cannot bend, with Athene and Hestia (5.7–23)."
+
+  - id: hr6
+    passage: "5.117–120"
+    volume: hesiod-hymns
+    pages: [471]
+    topics: [symbols, other]
+    says: >-
+      Aphrodite, passing for a mortal maiden, says that the Slayer of Argus
+      caught her up from the dance of huntress Artemis, her with the golden
+      arrows, where many nymphs and maidens were playing together.
+    quotes:
+      - text: "has caught me up from the dance of huntress Artemis, her with the golden arrows"
+        page: 471
+    names: [huntress Artemis, Slayer of Argus]
+    note: "The tale is a pretence: Aphrodite speaks to Anchises in the shape of a maiden (5.81–83, 5.107–110). Only what it says of Artemis is of use."
+
+  - id: hr7
+    passage: "9.1–2"
+    volume: hesiod-hymns
+    pages: [491]
+    topics: [siblings, domains, birth]
+    says: >-
+      Artemis is the sister of the Far-shooter, the virgin who delights in
+      arrows, and was fostered with Apollo.
+    quotes:
+      - text: "sing of Artemis, sister of the Far-shooter, the virgin who delights in arrows, who was fostered with Apollo"
+        page: 491
+    names: [Artemis, Far-shooter, Apollo]
+
+  - id: hr8
+    passage: "9.3–6"
+    volume: hesiod-hymns
+    pages: [491]
+    topics: [symbols, worship, other]
+    says: >-
+      She waters her horses from Meles deep in reeds and drives her all-golden
+      chariot swiftly through Smyrna to vine-clad Claros, where Apollo of the
+      silver bow sits waiting for the far-shooting goddess.
+    quotes:
+      - text: "She waters her horses from Meles deep in reeds, and swiftly drives her all-golden chariot through Smyrna to vine-clad Claros where Apollo, god of the silver bow, sits waiting for the far-shooting goddess who delights in arrows."
+        page: 491
+    names: [far-shooting goddess, Apollo, Claros, Smyrna, Meles]
+    note: "The hymn does not speak of a temple at Claros or Smyrna."
+
+  - id: hr9
+    passage: "27.1–3"
+    volume: hesiod-hymns
+    pages: [509]
+    topics: [domains, symbols, siblings]
+    says: >-
+      Artemis, whose shafts are of gold, cheers on the hounds. She is the pure
+      maiden, shooter of stags, who delights in archery, own sister to Apollo
+      with the golden sword.
+    quotes:
+      - text: "of Artemis, whose shafts are of gold, who cheers on the hounds, the pure maiden, shooter of stags, who delights in archery, own sister"
+        page: 509
+    names: [Artemis, pure maiden, shooter of stags, Apollo]
+    note: "The stored text goes on 'own sister te Apollo', a recognition error for 'to'."
+
+  - id: hr10
+    passage: "27.4–10"
+    volume: hesiod-hymns
+    pages: [509]
+    topics: [domains, symbols, appearance]
+    says: >-
+      Over the shadowy hills and windy peaks she draws her golden bow,
+      rejoicing in the chase, and sends out grievous shafts. Mountain tops
+      tremble, the wood echoes with the outcry of beasts, earth and sea quake;
+      she turns every way with a bold heart, destroying the race of wild
+      beasts.
+    quotes:
+      - text: "Over the shadowy hills and windy peaks she draws her golden bow, rejoicing in the chase, and sends out grievous shafts."
+        page: 509
+      - text: "goddess with a bold heart turns every way destroying the race of wild beasts"
+        page: 509
+    names: []
+    note: "'She' is Artemis (27.1, same page)."
+
+  - id: hr11
+    passage: "27.11–20"
+    volume: hesiod-hymns
+    pages: [509]
+    topics: [domains, parents, siblings, other]
+    says: >-
+      When she is satisfied, the huntress slackens her bow and goes to the
+      great house of her dear brother Phoebus Apollo in the rich land of
+      Delphi, to order the dance of the Muses and Graces. She hangs up her bow
+      and arrows and leads the dances, while they sing how neat-ankled Leto
+      bore children supreme among the immortals in thought and in deed.
+    quotes:
+      - text: "slackens her supple bow and goes to the great house of her dear brother Phoebus Apollo, to the rich land of Delphi, there to order the lovely dance of the Muses and Graces"
+        page: 509
+      - text: "There she hangs up her curved bow and her arrows, and heads and leads the dances, gracefully arrayed"
+        page: 509
+      - text: "neat-ankled Leto bare children supreme among the immortals both in thought and in deed"
+        page: 509
+      - text: "children of Zeus and"
+        page: 509
+    names: [huntress, Phoebus Apollo, Leto, Zeus, Muses, Graces, Delphi]
+    note: "The farewell of the hymn greets her and Apollo as children of Zeus and rich-haired Leto (27.21)."
+
+silent:
+  - topic: children
+    how: "None is named; she is a virgin (9.2), the pure maiden (27.2), and Aphrodite does not tame her in love (5.16–17)."
+  - topic: festivals
+    how: "No hit names a festival of hers; she is praised at the gathering of the Ionians, which is held in honour of Apollo (3.146–161)."

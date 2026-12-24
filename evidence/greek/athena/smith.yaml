@@ -1,0 +1,1347 @@
+god: greek/athena
+source: smith
+harvested: 2026-12-24
+
+# Address = headword of the article. The articles used here are signed "L. S."
+# (Leonhard Schmitz) unless the note says otherwise. `note` gives the ancient
+# authors the article names, read from the stored text; numbers in them can
+# be misread. Greek words are noise in the stored text; where a note gives
+# one, it was read on the page image (scan pages 416 and 417 of smith-1).
+search:
+  - how: "node tools/sources/find.ts greek/athena --source smith --content text: 633 hits (482 sure, 151 to read)"
+  - how: "The article Athena (smith-1, scan pages 415–418) was read whole. The index of passages lacks some headwords, so articles were also found by searching the stored text of the three volumes for 'surname' and 'epithet' near the name of the goddess"
+  - how: "Other articles were read whole or in the part that concerns her, and used only where they say something the article Athena does not"
+coverage: partial
+unread: >-
+  Most of the hits in articles on heroes, places, artists and writers were
+  seen only as a line in the search, among them Heracles, Odysseus, Achilles,
+  Diomedes, Cadmus and Bellerophon; Minerva belongs to roman/minerva and was
+  not read; Pheidias, Perseus, Theseus and Peisistratus were read only where
+  they speak of the goddess.
+
+passages:
+  - id: athena-1
+    passage: "Athena"
+    volume: smith-1
+    pages: [415]
+    topics: [parents, birth]
+    says: >-
+      Athena is one of the great divinities of the Greeks. Homer calls her a
+      daughter of Zeus and says nothing of a mother or of how she was born.
+      Most later traditions agree that she was born from the head of Zeus.
+    quotes:
+      - text: "calls her a daughter of Zeus, without any allusion to her mother"
+        page: 415
+      - text: "most of the later traditions agree in stating that she was born from the head of Zeus."
+        page: 415
+    names: [Athena, Zeus]
+    note: "Ref: Hom. Il. v. 880."
+
+  - id: athena-2
+    passage: "Athena"
+    volume: smith-1
+    pages: [415]
+    topics: [parents, birth, myth]
+    story: birth-of-athena
+    says: >-
+      According to Hesiod Metis, the first wife of Zeus, was her mother. When
+      Metis was pregnant with Athena, Zeus swallowed her on the advice of Gaea
+      and Uranus, and afterwards gave birth to Athena himself: she sprang from
+      his head.
+    quotes:
+      - text: "Metis, the first wife of Zeus, was the mother of Athena"
+        page: 415
+      - text: "swallowed Metis up, and afterwards gave birth himself to Athena, who sprang from his head."
+        page: 415
+    names: [Athena, Metis, Zeus, Gaea, Uranus]
+    note: "Refs: Hes. Theog. 886, &c., 924."
+
+  - id: athena-3
+    passage: "Athena"
+    volume: smith-1
+    pages: [415]
+    topics: [birth, myth]
+    story: birth-of-athena
+    says: >-
+      Pindar adds that Hephaestus split the head of Zeus with his axe and that
+      Athena sprang out with a mighty war-shout.
+    quotes:
+      - text: "Hephaestus split the head of Zeus with his axe, and that Athena sprang forth with a mighty war-shout."
+        page: 415
+    names: [Hephaestus, Zeus, Athena]
+    note: "Ref: Pind. Ol. vii. 35, &c."
+
+  - id: athena-4
+    passage: "Athena"
+    volume: smith-1
+    pages: [415]
+    topics: [birth, myth, variant]
+    story: birth-of-athena
+    says: >-
+      Others say that Prometheus, Hermes or Palamaon helped Zeus at the birth,
+      and name the river Triton as the place.
+    quotes:
+      - text: "Prometheus or Hermes or Palamaon assisted Zeus in giving birth to Athena, and mentioned the river Triton as the place"
+        page: 415
+    names: [Prometheus, Hermes, Palamaon, Zeus, Athena, Triton]
+    note: "Variant: against athena-3, where Hephaestus splits the head. Refs: Apollod. i. 4. § 6; Schol. ad Pind. Ol. vii."
+
+  - id: athena-5
+    passage: "Athena"
+    volume: smith-1
+    pages: [415]
+    topics: [birth, myth]
+    story: birth-of-athena
+    says: >-
+      Other traditions say that she sprang from the head of Zeus in full
+      armour. Stesichorus is said to be the most ancient authority for this.
+    quotes:
+      - text: "Athena sprang from the head of Zeus in full armour"
+        page: 415
+    names: [Athena, Zeus, Stesichorus]
+    note: "Refs: Tzetz. ad Lycoph. 355; Philostr. Icon. ii.; Schol. ad Apollon. iv. 1310."
+
+  - id: athena-6
+    passage: "Athena"
+    volume: smith-1
+    pages: [415, 416]
+    topics: [parents, symbols, variant]
+    says: >-
+      A second set of traditions makes her the daughter of Pallas, a winged
+      giant. She killed him because he tried to violate her chastity, used his
+      skin as her aegis and fastened his wings to her own feet.
+    quotes:
+      - text: "as the daughter of Pallas, the winged giant, whom she afterwards killed on account of his attempting to violate her chastity"
+        page: 415
+      - text: "she used as her aegis, and whose wings she fastened to her own feet."
+        page: 416
+    names: [Pallas]
+    note: "Variant: against the common account, in which she is the daughter of Zeus. Refs: Tzetz. ad Lycoph. 355; Cic. de Nat. Deor. iii. 23."
+
+  - id: athena-7
+    passage: "Athena"
+    volume: smith-1
+    pages: [416]
+    topics: [parents, variant]
+    says: >-
+      A third tradition, of Libya, calls her a daughter of Poseidon and
+      Tritonis. Herodotus says that she became angry with her father and went
+      to Zeus, who made her his own daughter.
+    quotes:
+      - text: "calls Athena a daughter of Poseidon and Tritonis."
+        page: 416
+      - text: "went to Zeus, who made her his own daughter."
+        page: 416
+    names: [Athena, Poseidon, Tritonis, Zeus]
+    note: "Variant: against her birth from Zeus. Ref: Herod. iv. 180. The writer takes it as a Greek myth carried to Libya."
+
+  - id: athena-8
+    passage: "Athena"
+    volume: smith-1
+    pages: [416]
+    topics: [birth, siblings]
+    says: >-
+      It is told of the Libyan Athena that the river-god Triton brought her up
+      together with his own daughter Pallas.
+    quotes:
+      - text: "she was educated b}' the river-god Triton, together with his own daughter Pallas."
+        page: 416
+    names: [Triton, Pallas]
+    note: "Ref: Apollod. iii. 12. § 3. Pallas is her companion, not a sister. How Pallas died is in palladium-1."
+
+  - id: athena-9
+    passage: "Athena"
+    volume: smith-1
+    pages: [416]
+    topics: [myth, domains]
+    story: perseus-and-medusa
+    says: >-
+      When Perseus had cut off Medusa's head, her sisters Stheno and Euryale
+      wept for her, and plaintive sounds came from the serpents round their
+      heads. Athena imitated the sounds on a reed, and so invented the flute.
+    quotes:
+      - text: "In Libya she was also said to have invented the flute"
+        page: 416
+      - text: "Athena is said to have imitated these sounds on a reed."
+        page: 416
+    names: [Athena, Perseus, Medusa, Stheno]
+    note: "Refs: Pind. Pyth. xii. 19, &c.; other accounts Hygin. Fab. 165; Apollod. i. 4. § 2; Paus. i. 24. § 1."
+
+  - id: athena-10
+    passage: "Athena"
+    volume: smith-1
+    pages: [416]
+    topics: [birth, names]
+    says: >-
+      Wherever there was a river or a well called Triton, in Crete, Thessaly,
+      Boeotia, Arcadia and Egypt, the people said that Athena was born there.
+      From this she seems to have been called Tritonis or Tritogeneia. Others
+      explained the name by an old word for "head", "the goddess born from the
+      head", or by her birth on the third day of the month.
+    quotes:
+      - text: "wherever there was a river or a well of that name, as in Crete, Thessaly, Boeotia, Arcadia, and Egypt"
+        page: 416
+      - text: "she seems to have been called Tritonis or Tritogeneia"
+        page: 416
+      - text: "it was intended to commemorate the circumstance of her being bom on the third day of the month."
+        page: 416
+    names: [Tritonis, Tritogeneia, Triton]
+    note: "The Greek word for \"head\" is noise in the stored text; on the page image it reads trito. Refs: Paus. ix. 33. § 5; Tzetz. ad Lycoph. 519."
+
+  - id: athena-11
+    passage: "Athena"
+    volume: smith-1
+    pages: [416]
+    topics: [worship]
+    says: >-
+      The writer looks for the oldest seat of her worship in Greece on the
+      river Triton in Boeotia, by lake Copais, where two ancient towns,
+      Athenae and Eleusis, were said to have been swallowed by the lake. From
+      there the Minyans carried it to Attica, Libya and other countries.
+    quotes:
+      - text: "we have to look for the most ancient seat of her worship in Greece to the banks of the river Triton in Boeotia"
+        page: 416
+      - text: "her worship was carried by the Minyans into Attica, Libya, and other countries."
+        page: 416
+    names: [Triton, Boeotia, Attica, Minyans]
+    note: "The writer's inference, after Müller, Orchom. p. 355."
+
+  - id: athena-12
+    passage: "Athena"
+    volume: smith-1
+    pages: [416]
+    topics: [parents, siblings, variant]
+    says: >-
+      One tradition makes her a daughter of Itonius and sister of Iodama, whom
+      she killed; another makes her a daughter of Hephaestus.
+    quotes:
+      - text: "made Athena a daughter of Itonius and sister of lodama, who was killed by Athena"
+        page: 416
+      - text: "she was the daughter of Hephaestus."
+        page: 416
+    names: [Itonius, Iodama, Hephaestus]
+    note: "Variant: against her birth from Zeus. Stored \"lodama\" is Iodama. Refs: Paus. ix. 34. § 1; Tzetz. ad Lycoph. 355."
+
+  - id: athena-13
+    passage: "Athena"
+    volume: smith-1
+    pages: [416]
+    topics: [domains, other]
+    says: >-
+      Her father was the most powerful and her mother the wisest of the gods,
+      and so Athena was a goddess in whom power and wisdom were harmoniously
+      blended.
+    quotes:
+      - text: "a goddess in whom power and wisdom were harmoniously blended."
+        page: 416
+    names: [Athena, Zeus, Metis]
+    note: "The writer's reading of her character."
+
+  - id: athena-14
+    passage: "Athena"
+    volume: smith-1
+    pages: [416]
+    topics: [domains]
+    says: >-
+      She is the protectress of the state and of social institutions.
+      Everything that gives the state strength, such as farming, inventions
+      and industry, and everything that protects it, such as walls, fortresses
+      and harbours, is in her care.
+    quotes:
+      - text: "her being the protectress and preserver of the state and of social institutions."
+        page: 416
+      - text: "the defence of the walls, fortresses, and harbours, is under her immediate care."
+        page: 416
+    names: []
+    note: ""
+
+  - id: athena-15
+    passage: "Athena"
+    volume: smith-1
+    pages: [416]
+    topics: [domains, symbols]
+    says: >-
+      As protectress of farming she invented the plough and the rake, made the
+      olive tree, taught people to yoke oxen, cared for the breeding of horses
+      and taught men to tame them with the bridle, her own invention.
+    quotes:
+      - text: "the inventor of the plough and rake : she created the olive tree, the greatest blessing of Attica, taught the people to yoke oxen to the plough"
+        page: 416
+      - text: "instmcted men how to tame them by the bridle, her own invention."
+        page: 416
+    names: [Attica]
+    note: "By-names of this side are printed in Greek; on the page image they read boarmia, agripha, hippia, among others. Refs: Eustath. ad Hom. p. 1076; Tzetz. ad Lycoph. 520; Hesych.; Serv. ad Aen. iv. 402; Pind. Ol. xiii. 79."
+
+  - id: athena-16
+    passage: "Athena"
+    volume: smith-1
+    pages: [416]
+    topics: [worship]
+    says: >-
+      At the beginning of spring thanks were offered to her in advance for the
+      protection she would give the fields.
+    quotes:
+      - text: "At the beginning of spring thanks were offered to her in advance"
+        page: 416
+      - text: "for the protection she was to afford to the fields."
+        page: 416
+    names: []
+    note: "Ref: Suid., under a Greek name for the offering."
+
+  - id: athena-17
+    passage: "Athena"
+    volume: smith-1
+    pages: [416]
+    topics: [domains]
+    says: >-
+      Her inventions call for thought: among them numbers, the trumpet, the
+      chariot and navigation.
+    quotes:
+      - text: "We may notice the invention of numbers"
+        page: 416
+      - text: "of the trumpet"
+        page: 416
+      - text: "the chariot, and navigation."
+        page: 416
+    names: []
+    note: "Refs: Liv. vii. 3; Böckh ad Pind. p. 344."
+
+  - id: athena-18
+    passage: "Athena"
+    volume: smith-1
+    pages: [416]
+    topics: [domains, names]
+    says: >-
+      She was believed to have invented nearly every kind of women's work and
+      was skilled in it herself. She and Hephaestus were the great patrons of
+      the useful and the elegant arts, and from this she is called Ergane.
+    quotes:
+      - text: "She was further believed to have invented nearly every kind of work in which women were employed"
+        page: 416
+      - text: "Athena and Hephaestus were the great patrons both of the useful and elegant arts."
+        page: 416
+    names: [Athena, Hephaestus, Ergane]
+    note: "The by-name is printed in Greek; it is spelled out in the article Ergane (ergane-1). Ref: Paus. i. 24. § 3."
+
+  - id: athena-19
+    passage: "Athena"
+    volume: smith-1
+    pages: [416]
+    topics: [domains, appearance]
+    says: >-
+      Later writers make her the goddess of all wisdom, knowledge and art,
+      sitting at the right hand of her father Zeus and giving him counsel.
+    quotes:
+      - text: "later writers make her the goddess of all wisdom, knowledge, and art, and represent her as sitting on the right hand side of her father Zeus"
+        page: 416
+    names: [Zeus]
+    note: "Refs: Hom. Od. xxiii. 160, xviii. 190; Hymn. in Ven. 4, 7, &c.; Plut. Cim. 10; Ovid, Fast. iii. 833; Orph. Hymn. xxxi. 8; Horat. Carm. i. 12. 19."
+
+  - id: athena-20
+    passage: "Athena"
+    volume: smith-1
+    pages: [416]
+    topics: [names]
+    says: >-
+      Several epithets express how keen her sight was or how strong her
+      intellect.
+    quotes:
+      - text: "expressing the keenness of her sight or the power of her intellect"
+        page: 416
+    names: []
+    note: "The epithets are printed in Greek; on the page image they include ophthalmitis, oxyderkes, polymetis and mechanitis."
+
+  - id: athena-21
+    passage: "Athena"
+    volume: smith-1
+    pages: [416]
+    topics: [festivals, domains]
+    says: >-
+      At Athens she was the protectress of the phratries and houses that
+      formed the basis of the state, and the festival of the Apaturia was
+      directly connected with this.
+    quotes:
+      - text: "she was at Athens the protectress of the phratries and houses which formed the basis of the state. The festival of the Apaturia had a direct reference to this"
+        page: 416
+    names: [Athens, Apaturia]
+    note: "A phratry is a brotherhood of families."
+
+  - id: athena-22
+    passage: "Athena"
+    volume: smith-1
+    pages: [416, 417]
+    topics: [domains, worship]
+    says: >-
+      She upheld law, justice and order in the courts and the assembly. She
+      was believed to have founded the ancient court of the Areiopagus, and
+      when the judges' votes were equal she gave the casting vote for the
+      accused.
+    quotes:
+      - text: "She was believed to have instituted the ancient court of the Areiopagus"
+        page: 416
+      - text: "she gave the casting one in favour of the accused."
+        page: 417
+    names: [Areiopagus]
+    note: "Refs: Od. xiii. 394; Aeschyl. Eum. 753; Paus. i. 28. § 5. The by-names of this side are printed in Greek; on the page image axiopoinos (\"the avenger\"), boulaia, agoraia."
+
+  - id: athena-23
+    passage: "Athena"
+    volume: smith-1
+    pages: [417]
+    topics: [domains]
+    says: >-
+      She is a warlike goddess in a very different sense from Ares. In Homer
+      she does not even bear arms of her own but borrows them from Zeus. She
+      keeps men from slaughter when prudence demands it, resists the savage
+      love of war of Ares, and conquers him.
+    quotes:
+      - text: "thus assumes the character of a wai-like divinity, though in a very diflferent sense from Ares, Eris, or Enyo."
+        page: 417
+      - text: "she does not even bear arms, but borrows them from Zeus"
+        page: 417
+      - text: "repels Ares's savage love of war, and conquers him."
+        page: 417
+    names: [Ares, Eris, Enyo, Zeus]
+    note: "Refs: Il. v. 736, &c., i. 199, &c., v. 840, &c., xxi. 406."
+
+  - id: athena-24
+    passage: "Athena"
+    volume: smith-1
+    pages: [417]
+    topics: [domains, names]
+    says: >-
+      She does not love war for its own sake but for what the state gains by
+      it, and supports only undertakings begun with prudence. In war towns,
+      fortresses and harbours are in her special care.
+    quotes:
+      - text: "She does not love war for its own sake, but simply on account of the advantages which the state gains in engaging in it"
+        page: 417
+      - text: "In times of war, towns, fortresses, and harbours are under her especial care"
+        page: 417
+    names: []
+    note: "Ref: Il. x. 244, &c. The war by-names are printed in Greek; on the page image ageleia, laphria, alkimache, laossoos; the names as guardian of towns erysiptolis, alalkomeneis, polias, poliouchos, akraia, akria, kleidouchos, pylaitis, promachorma."
+
+  - id: athena-25
+    passage: "Athena"
+    volume: smith-1
+    pages: [417]
+    topics: [domains]
+    says: >-
+      She protects all heroes known for prudence and good counsel as well as
+      strength: Heracles, Perseus, Bellerophontes, Achilles, Diomedes and
+      Odysseus.
+    quotes:
+      - text: "she is also the protectress of all heroes who are distinguished for prudence and good counsel, as well as for their strength and valour, such as Heracles, Perseus, Bellerophontes, Achilles, Diomedes, and Odysseus."
+        page: 417
+    names: [Heracles, Perseus, Bellerophontes, Achilles, Diomedes, Odysseus]
+    note: ""
+
+  - id: athena-26
+    passage: "Athena"
+    volume: smith-1
+    pages: [417]
+    topics: [myth]
+    story: gigantomachy
+    says: >-
+      In the war of Zeus against the giants she helped her father and Heracles
+      with her counsel and fought herself: she buried Enceladus under the
+      island of Sicily and killed Pallas.
+    quotes:
+      - text: "she buried Enceladus under the island of Sicily, and slew Pallas."
+        page: 417
+    names: [Zeus, Heracles, Enceladus, Sicily, Pallas]
+    note: "Refs: Apollod. i. 6. § 1, &c.; Horat. Carm. i. 12. 19."
+
+  - id: athena-27
+    passage: "Athena"
+    volume: smith-1
+    pages: [417]
+    topics: [myth]
+    story: returns-from-troy
+    says: >-
+      In the Trojan war she sided with the Greeks, but on their way home she
+      sent storms on them because of the way the Locrian Ajax had treated
+      Cassandra in her temple.
+    quotes:
+      - text: "In the Trojan war she sided with the more civilised Greeks"
+        page: 417
+      - text: "on account of the manner in which the Locrian Ajax had treated Cassandra in her temple."
+        page: 417
+    names: [Ajax, Cassandra]
+    note: "\"More civilised\" is the writer's word."
+
+  - id: athena-28
+    passage: "Athena"
+    volume: smith-1
+    pages: [417]
+    topics: [appearance, symbols]
+    says: >-
+      She usually appears in armour, with the aegis and a golden staff, with
+      which she gives her favourites youth and majesty.
+    quotes:
+      - text: "Athena usually appears in armour"
+        page: 417
+      - text: "a golden staff, with which she bestows on her favourites youth and majesty."
+        page: 417
+    names: [Athena]
+    note: "Ref: Hom. Od. xvi. 172."
+
+  - id: athena-29
+    passage: "Athena"
+    volume: smith-1
+    pages: [417]
+    topics: [consorts]
+    says: >-
+      She is a virgin goddess, whose heart is closed to the passion of love
+      and who shuns marriage.
+    quotes:
+      - text: "whose heart is inaccessible to the passion of love, and who shuns matrimonial connexion."
+        page: 417
+    names: []
+    note: "Refs: Orph. Hymn. xxxi. 10; Hom. Hymn. ix. 3."
+
+  - id: athena-30
+    passage: "Athena"
+    volume: smith-1
+    pages: [417]
+    topics: [myth]
+    story: tiresias
+    says: >-
+      Teiresias lost his sight because he had seen her bathing.
+    quotes:
+      - text: "Teiresias was deprived of his sight for having seen her in the bath"
+        page: 417
+    names: [Teiresias]
+    note: "Ref: Callim. Hymn. pp. 546, 589. Fuller in teiresias-1."
+
+  - id: athena-31
+    passage: "Athena"
+    volume: smith-1
+    pages: [417]
+    topics: [myth]
+    story: birth-of-erichthonius
+    says: >-
+      Hephaestus made an attempt on her chastity and was forced to flee.
+    quotes:
+      - text: "Hephaestus, who made an attempt upon her chastity, was obliged to flee."
+        page: 417
+    names: [Hephaestus]
+    note: "Refs: Apollod. iii. 6. § 7, 14. § 6; Hom. Il. ii. 547, &c. The birth of the child is in erichthonius-1."
+
+  - id: athena-32
+    passage: "Athena"
+    volume: smith-1
+    pages: [417]
+    topics: [appearance, worship]
+    says: >-
+      The old traditions always describe her as dressed. Her statue too was
+      always dressed, and when it was carried at the Attic festivals it was
+      wholly covered.
+    quotes:
+      - text: "the ancient traditions always describe the goddess as dressed"
+        page: 417
+      - text: "when it was carried about at the Attic festivals, it was entirely covered."
+        page: 417
+    names: []
+    note: "The article adds that Ovid (Heroid. v. 36), who has her naked before Paris, \"abandons the genuine old story\"."
+
+  - id: athena-33
+    passage: "Athena"
+    volume: smith-1
+    pages: [417]
+    topics: [children, variant]
+    says: >-
+      Some late traditions make her a mother: Apollo is called a son of
+      Hephaestus and Athena, and so is Lychnus.
+    quotes:
+      - text: "there are some traditions of late origin which describe her as a mother."
+        page: 417
+      - text: "Apollo is called a son of Hephaestus and Athena"
+        page: 417
+      - text: "Lychnus also is called a son of Hephaestus and Athena."
+        page: 417
+    names: [Apollo, Hephaestus, Athena, Lychnus]
+    note: "Variant: against her virgin character (athena-29). Refs: Müller, Dor. ii. 2. § 13; Spanheim, ad Callim. p. 644."
+
+  - id: athena-34
+    passage: "Athena"
+    volume: smith-1
+    pages: [417]
+    topics: [worship]
+    says: >-
+      She was worshipped in all parts of Greece. In Attica she became the
+      great national goddess of the city and the country. Her worship at
+      Lindus in Rhodes was also very old.
+    quotes:
+      - text: "Athena was worshipped in all parts of Greece"
+        page: 417
+      - text: "where she became the great national divinity of the city and the country."
+        page: 417
+      - text: "At Lindus in Rhodes her worship was likewise very ancient."
+        page: 417
+    names: [Athena, Greece, Attica, Lindus, Rhodes]
+    note: ""
+
+  - id: athena-35
+    passage: "Athena"
+    volume: smith-1
+    pages: [417]
+    topics: [symbols]
+    says: >-
+      The serpent, a symbol of perpetual renewal, was sacred to her at Athens
+      as a goddess who saves and heals.
+    quotes:
+      - text: "the serpent, the symbol of perpetual renovation, was sacred to her."
+        page: 417
+    names: []
+    note: "Her titles there are printed in Greek; read from the stored letters as soteira, hygieia and paionia (saviour, health, healer). Refs: Paus. i. 23. § 5, 31. § 3, 2. § 4."
+
+  - id: athena-36
+    passage: "Athena"
+    volume: smith-1
+    pages: [417]
+    topics: [symbols, myth]
+    story: contest-for-attica
+    says: >-
+      The owl, the serpent, the cock and the olive tree were sacred to her.
+      She was said to have made the olive in her contest with Poseidon for
+      Attica.
+    quotes:
+      - text: "the owl, serpent, cock, and olive-tree, which she was said to have created in her contest with Poseidon about the possession of Attica."
+        page: 417
+    names: [Poseidon, Attica]
+    note: "Refs: Plut. de Is. et Os.; Paus. vi. 26. § 2, i. 24. § 3; Hygin. Fab. 164."
+
+  - id: athena-37
+    passage: "Athena"
+    volume: smith-1
+    pages: [417]
+    topics: [symbols, worship]
+    says: >-
+      At Corone in Messenia her statue held a crow in its hand.
+    quotes:
+      - text: "At Corone in Messenia her statue bore a crow in its hand."
+        page: 417
+    names: [Corone, Messenia]
+    note: "Ref: Paus. iv. 34. § 3."
+
+  - id: athena-38
+    passage: "Athena"
+    volume: smith-1
+    pages: [417]
+    topics: [worship]
+    says: >-
+      Bulls, rams and cows were sacrificed to her. Eustathius says that only
+      female animals were offered, but no female lambs.
+    quotes:
+      - text: "The sacrifices offered to her consisted of bulls"
+        page: 417
+      - text: "only female animals were sacrificed to her, but no female lambs."
+        page: 417
+    names: []
+    note: "Refs: Suid.; Hom. Il. ii. 550; Ov. Met. iv. 754; Eustath. ad Hom. The two statements do not agree, and the article leaves it so."
+
+  - id: athena-39
+    passage: "Athena"
+    volume: smith-1
+    pages: [417]
+    topics: [worship]
+    says: >-
+      At Ilion Locrian maidens or children are said to have been sacrificed to
+      her every year to atone for the crime of the Locrian Ajax against
+      Cassandra. Suidas says that this went on until 346 BC.
+    quotes:
+      - text: "In Ilion, Locrian maidens or children are said to have been sacrificed to her every year as an atonement for the crime committed by the Locrian Ajax upon Cassandra"
+        page: 417
+      - text: "these human sacrifices continued to be offered to her down to b. c. 346."
+        page: 417
+    names: [Ilion, Ajax, Cassandra]
+    note: ""
+
+  - id: athena-40
+    passage: "Athena"
+    volume: smith-1
+    pages: [417]
+    topics: [festivals]
+    says: >-
+      Her great festivals at Athens were the Panathenaea and the Arrhephoria.
+    quotes:
+      - text: "Respecting the great festivals of Athena at Athens"
+        page: 417
+    names: [Athena, Athens, Panathenaea]
+    note: "The two names stand in a reference to the Dictionary of Antiquities; \"Arrhephoria\" is badly recognised in the stored text (\"Arrlicp/u/iia\"). The article gives no description."
+
+  - id: athena-41
+    passage: "Athena"
+    volume: smith-1
+    pages: [417]
+    topics: [appearance, worship]
+    says: >-
+      In art she reached the highest ideal in three statues by Pheidias: the
+      colossal one of gold and ivory on the acropolis of Athens; a still
+      larger one of bronze, made from the spoils of Marathon; and a small
+      bronze one called the beautiful or the Lemnian Athena, because the
+      Lemnians had dedicated it.
+    quotes:
+      - text: "the three statues by Pheidias."
+        page: 417
+      - text: "the third was a small bronze statue called the beautiful or the Lemnian Athena"
+        page: 417
+    names: [Pheidias, Athena, Marathon, Lemnians]
+    note: ""
+
+  - id: athena-42
+    passage: "Athena"
+    volume: smith-1
+    pages: [417]
+    topics: [appearance, symbols]
+    says: >-
+      The gold and ivory statue stood upright with a Nike four cubits high in
+      its hand. The shield stood by her feet, her robe fell to her feet, on
+      her breast was the head of Medusa, in her right hand a lance, and at her
+      feet lay a serpent.
+    quotes:
+      - text: "represented the goddess in a standing position, bearing in her hand a Nike four cubits in height."
+        page: 417
+      - text: "on her breast was the head of Medusa, in her right hand she bore a lance, and at her feet there lay a serpent."
+        page: 417
+    names: [Nike, Medusa]
+    note: "Refs: Paus. i. 24. § 7, 28. § 2. The article Pheidias puts the spear in the left hand (pheidias-2)."
+
+  - id: athena-43
+    passage: "Athena"
+    volume: smith-1
+    pages: [417]
+    topics: [symbols, appearance]
+    says: >-
+      Her marks in art are the helmet, usually decorated with griffins, rams'
+      heads, horses and sphinxes; the aegis; the round Argolic shield with the
+      head of Medusa in the centre; and an olive branch, a serpent, an owl, a
+      cock and a lance.
+    quotes:
+      - text: "It is usually ornamented in the most beautiful manner with griffins, heads of rams, horses, and sphinxes."
+        page: 417
+      - text: "The round Argolic shield, in the centre of which is represented the head of Medusa."
+        page: 417
+      - text: "an olive branch, a serpent, an owl, a cock, and a lance."
+        page: 417
+    names: [Medusa]
+    note: ""
+
+  - id: athena-44
+    passage: "Athena"
+    volume: smith-1
+    pages: [417, 418]
+    topics: [appearance]
+    says: >-
+      She usually wears the Spartan tunic without sleeves and over it a cloak,
+      the peplus or, rarely, the chlamys. Her look is thoughtful and earnest,
+      her face oval, her hair rich and combed back. The whole figure is
+      majestic and strongly built, with small hips and broad shoulders,
+      somewhat like a man's.
+    quotes:
+      - text: "The general expression of her figure is though tfulness and earnestness"
+        page: 418
+      - text: "The whole figure is majestic, and rather strong built than slender"
+        page: 418
+    names: []
+    note: ""
+
+  - id: pallas-1
+    passage: "Pallas"
+    volume: smith-3
+    pages: [112]
+    topics: [names]
+    says: >-
+      In Homer the name Pallas always stands together with the name Athena;
+      later writers use Pallas alone. Plato derives it from "to brandish",
+      because she brandishes the spear or aegis; Apollodorus from the giant
+      Pallas, whom she killed. The writer thinks it more probably the same
+      word as "virgin" or "maiden".
+    quotes:
+      - text: "In Homer this name always appears united with the name Athena"
+        page: 112
+      - text: "in reference to the goddess brandishing the spear or aegis"
+        page: 112
+      - text: "a virgin or maiden."
+        page: 112
+    names: [Pallas, Athena]
+    note: "Refs: Pind. Ol. v. 21; Plato, Cratyl. p. 406; Apollod. i. 6. § 2."
+
+  - id: palladium-1
+    passage: "Palladium"
+    volume: smith-3
+    pages: [106]
+    topics: [myth, names]
+    story: palladium
+    says: >-
+      Athena was brought up by Triton, and once she and his daughter Pallas
+      were wrestling for exercise. Zeus suddenly held the aegis before Pallas;
+      she looked up, was wounded by Athena and died. In her sorrow Athena had
+      an image of the girl made, hung the aegis round it and set it beside the
+      image of Zeus.
+    quotes:
+      - text: "Pallas, while looking up to Zeus, was wounded by Athena, and died. Athena in her sorrow caused an image of the maiden to be made, round which she hung the aegis"
+        page: 106
+    names: [Athena, Triton, Pallas, Zeus]
+    note: "Refs: Apollod. iii. 12. § 3; Schol. ad Eurip. Orest. 1129; Dionys. i. 69."
+
+  - id: palladium-2
+    passage: "Palladium"
+    volume: smith-3
+    pages: [106]
+    topics: [worship, myth, symbols]
+    story: palladium
+    says: >-
+      A Palladium is an old image of Pallas Athena, kept hidden and revered as
+      a pledge of the safety of a town. The most famous was that of Troy: Zeus
+      threw it down from Olympus, and Ilus, who was praying for an omen for
+      the building of the city, found it and built a sanctuary for it. It was
+      three cubits high, with its legs close together, a spear in the right
+      hand and a spindle and distaff in the left. It stayed at Troy until
+      Odysseus and Diomedes carried it off.
+    quotes:
+      - text: "revered as a pledge of the safety of the town or place where it existed."
+        page: 106
+      - text: "holding in its right hand a spear, and in the left a spindle and a distaff."
+        page: 106
+      - text: "This Palladium remained at Troy until Odysseus and Diomedes"
+        page: 106
+    names: [Pallas Athena, Zeus, Troy, Odysseus, Diomedes]
+    note: "Refs as for palladium-1."
+
+  - id: parthenos-1
+    passage: "Parthenos"
+    volume: smith-3
+    pages: [142]
+    topics: [names, worship]
+    says: >-
+      Parthenos, "the virgin", was her surname at Athens, where the famous
+      temple Parthenon was dedicated to her.
+    quotes:
+      - text: "a surname of Athena at Athens, where the famous temple Parthenon was dedicated to her."
+        page: 142
+    names: [Parthenos, Athena, Athens, Parthenon]
+    note: "Refs: Paus. i. 24, v. 11. § 5, viii. 41. § 5, x. 34."
+
+  - id: polias-1
+    passage: "Polias"
+    volume: smith-3
+    pages: [448]
+    topics: [names, worship]
+    says: >-
+      As Polias, "the goddess protecting the city", she was worshipped above
+      all as the guardian of the acropolis of Athens.
+    quotes:
+      - text: "she was especially worshipped as the protecting divinity of the acropolis."
+        page: 448
+    names: [Polias, Athena, Athens]
+    note: "Refs: Paus. i. 27. § 1; Arnob. adv. Gent. vi. 193."
+
+  - id: ergane-1
+    passage: "Ergane"
+    volume: smith-2
+    pages: [61]
+    topics: [names, domains]
+    says: >-
+      Ergane, "the worker", is her surname as the goddess who watches over all
+      kinds of arts and teaches them to men.
+    quotes:
+      - text: "that is, the worker, a surname of Athena, who was believed to preside over and instruct man in all kinds of arts."
+        page: 61
+    names: [Ergane, Ergatis, Athena]
+    note: "Refs: Paus. v. 14. § 5, i. 24. § 3; Plut. de Fort. p. 99; Hesych."
+
+  - id: chalcioecus-1
+    passage: "Chalcioecus"
+    volume: smith-1
+    pages: [698]
+    topics: [names, worship, festivals]
+    says: >-
+      At Sparta she was called Chalcioecus, "the goddess of the brazen house",
+      from her bronze temple, which also held her bronze statue. It was said
+      to have been begun by Tyndareus and was finished many years later by the
+      Spartan artist Gitiadas. The festival of the Chalcioecia was kept there.
+    quotes:
+      - text: "the goddess of the brazen house"
+        page: 698
+      - text: "a surname of Athena at Sparta, derived from the brazen temple which the goddess had in that city"
+        page: 698
+      - text: "Respecting the festival of the Chalcioecia celebrated at Sparta"
+        page: 698
+    names: [Chalcioecus, Athena, Sparta, Tyndareus, Gitiadas, Chalcioecia]
+    note: "Refs: Paus. iii. 17. § 3, x. 5. § 5; C. Nep. Paus. 5; Polyb. iv. 22."
+
+  - id: alea-1
+    passage: "Alea"
+    volume: smith-1
+    pages: [126]
+    topics: [names, worship, appearance]
+    says: >-
+      As Alea she was worshipped at Alea, Mantineia and Tegea. The temple at
+      Tegea was the oldest; it burned down in 394 BC and Scopas built a new
+      one, which surpassed all others in the Peloponnese in size and
+      splendour. Her ivory statue by Endoeus was taken to Rome by Augustus.
+      The temple was a revered place of refuge, and its priestess was always a
+      maiden who served only until puberty.
+    quotes:
+      - text: "under Avhich she was worshipped at Alea, Mantineia, and Tegea."
+        page: 126
+      - text: "in size and splendour surpassed all other temples in Peloponnesus"
+        page: 126
+      - text: "an ancient and revered asylum"
+        page: 126
+    names: [Alea, Athena, Mantineia, Tegea, Scopas, Endoeus, Augustus]
+    note: "The headword is stored \"A'LHIA\". Refs: Paus. viii. 23. § 1, 9. § 3, ii. 17. § 7, viii. 4. § 5, 45. § 4, 46, 47, iii. 5. § 6, 7. § 8."
+
+  - id: itonia-1
+    passage: "Itonia"
+    volume: smith-2
+    pages: [648]
+    topics: [names, worship, festivals]
+    says: >-
+      Her surname Itonia came from the town of Iton in the south of Phthiotis,
+      where she had a famous sanctuary and festivals. Her worship spread from
+      there to Boeotia and lake Copais, where the Pamboeotia was held near a
+      temple and grove of Athena.
+    quotes:
+      - text: "derived from the town of Iton, in the south of Phthiotis."
+        page: 648
+      - text: "where the Pamboeotia was celebrated, in the neighbourhood of a temple and grove of Athena."
+        page: 648
+    names: [Itonia, Athena, Iton, Phthiotis, Boeotia, Pamboeotia]
+    note: "Another tradition derives the name from Itonus, a king or priest. Refs: Paus. i. 13. § 2, ix. 34. § 1; Strab. ix. p. 435."
+
+  - id: chalinitis-1
+    passage: "Chalinitis"
+    volume: smith-1
+    pages: [699]
+    topics: [names, worship, myth]
+    story: bellerophon-and-pegasus
+    says: >-
+      At Corinth she had a temple as Chalinitis, the tamer of horses with the
+      bridle. It was told that she tamed Pegasus and gave him to
+      Bellerophontes.
+    quotes:
+      - text: "she tamed Pegasus and gave him to Bellerophontes"
+        page: 699
+    names: [Chalinitis, Athena, Corinth, Pegasus, Bellerophontes]
+    note: "Ref: Paus. ii. 4. § 1."
+
+  - id: areia-1
+    passage: "Areia"
+    volume: smith-1
+    pages: [293]
+    topics: [names, worship, myth]
+    story: trial-of-orestes
+    says: >-
+      As Areia she was worshipped at Athens. Orestes was said to have founded
+      this worship after the Areiopagus had acquitted him of the murder of his
+      mother. It was Athena Areia who gave the casting vote when the judges
+      were equally divided.
+    quotes:
+      - text: "Her worship under this name was instituted by Orestes after he had been acquitted by the Areiopagus of the murder of his mother"
+        page: 293
+      - text: "It was Athena Areia who gave her casting vote in cases where the Areiopagites were equally divided."
+        page: 293
+    names: [Areia, Athena, Orestes, Areiopagus]
+    note: "The writer notes that the name may come from a word for prayer or atonement, not from Ares. Refs: Paus. i. 8. § 4, 28. § 5; Aeschyl. Eum. 753."
+
+  - id: pronaea-1
+    passage: "Pronaea"
+    volume: smith-3
+    pages: [557]
+    topics: [names, worship]
+    says: >-
+      At Delphi she had a chapel in front of the temple of Apollo, under the
+      name Pronaea.
+    quotes:
+      - text: "under which she had a chapel at Delphi, in front of the temple of Apollo."
+        page: 557
+    names: [Pronaea, Athena, Delphi, Apollo]
+    note: "Refs: Herod. i. 92; Aeschyl. Eum. 21; Paus. ix. 10. § 2."
+
+  - id: sciras-1
+    passage: "Sciras"
+    volume: smith-3
+    pages: [765]
+    topics: [names, worship, festivals]
+    says: >-
+      As Sciras she had temples in the Attic harbour of Phaleron and on the
+      island of Salamis. In the month of Scirophorion a festival was held at
+      Athens in her honour.
+    quotes:
+      - text: "under which she had a temple in the Attic port of Phaleron, and in the island of Salamis"
+        page: 765
+      - text: "In the month of Scirophorion a festival was celebrated at Athens in honour of her"
+        page: 765
+    names: [Sciras, Athena, Phaleron, Salamis, Scirophorion]
+    note: "The name of the festival is printed in Greek; read from the stored letters as Skirophoria. Refs: Paus. i. 1. § 4, 36. § 3; Herod. viii. 94; Harpocr."
+
+  - id: lindia-1
+    passage: "Lindia"
+    volume: smith-2
+    pages: [801]
+    topics: [names, worship]
+    says: >-
+      Her surname Lindia came from the town of Lindus on Rhodes, where she had
+      a famous temple.
+    quotes:
+      - text: "derived from the town of Lindus, in the island of Rhodus, where she had a celebrated temple."
+        page: 801
+    names: [Lindia, Athena, Lindus, Rhodus]
+    note: "Refs: Diod. v. 58; Herod. ii. 182; Strab. xiv. p. 655."
+
+  - id: paeonia-1
+    passage: "Paeonia"
+    volume: smith-3
+    pages: [95]
+    topics: [names, domains]
+    says: >-
+      As Paeonia, the healing goddess, she had a statue at Athens and an altar
+      in the temple of Amphiaraus at Oropus.
+    quotes:
+      - text: "the healing goddess, was a surname of Athena"
+        page: 95
+    names: [Paeonia, Athena, Athens, Oropus]
+    note: "Ref: Paus. i. 2. § 4, 34. § 2."
+
+  - id: anemotis-1
+    passage: "Anemotis"
+    volume: smith-1
+    pages: [195]
+    topics: [names, worship]
+    says: >-
+      As Anemotis, the subduer of the winds, she had a temple at Mothone in
+      Messenia. Diomedes was said to have built it because at his prayers she
+      had calmed the storms that harmed the country.
+    quotes:
+      - text: "the subduer of the winds, a surname of Athena"
+        page: 195
+    names: [Anemotis, Athena, Mothone, Diomedes]
+    note: "Ref: Paus. iv. 35. § 5."
+
+  - id: alalcomeneis-1
+    passage: "Alalcomeneis"
+    volume: smith-1
+    pages: [106]
+    topics: [names, birth]
+    says: >-
+      Alalcomeneis is explained from the hero Alalcomenes or the Boeotian
+      village Alalcomenae, where she was believed to have been born, or from a
+      verb, as "the powerful defender".
+    quotes:
+      - text: "the Boeotian village of Alalcomenae, where she was believed to have been bom."
+        page: 106
+    names: [Alalcomeneis, Athena, Alalcomenes, Alalcomenae]
+    note: "The headword is stored \"ALALCO^IENE'IS\". Refs: Hom. Il. iv. 8; Steph. Byz."
+
+  - id: saitis-1
+    passage: "Saitis"
+    volume: smith-3
+    pages: [705]
+    topics: [names, worship]
+    says: >-
+      As Saitis she had a sanctuary on Mount Pontinus near Lerna. The Greeks
+      traced the name to the Egyptians, among whom Athena was said to have
+      been called Sais.
+    quotes:
+      - text: "among whom Athena was said to have been called Sais."
+        page: 705
+    names: [Saitis, Athena, Pontinus, Lerna, Sais]
+    note: "Refs: Paus. ii. 36; Herod. ii. 175."
+
+  - id: zagreus-1
+    passage: "Zagreus"
+    volume: smith-3
+    pages: [1321]
+    topics: [myth]
+    story: zagreus
+    says: >-
+      When the Titans had torn the mystic Dionysus to pieces, Athena carried
+      his heart to Zeus.
+    quotes:
+      - text: "Athena carried his heart to Zeus."
+        page: 1321
+    names: [Athena, Zagreus, Dionysus, Titans, Zeus]
+    note: "Ref: Tzetz. ad Lycoph. 355."
+
+  - id: erichthonius-1
+    passage: "Erichthonius"
+    volume: smith-2
+    pages: [62]
+    topics: [myth, symbols]
+    story: birth-of-erichthonius
+    says: >-
+      Hephaestus wished to embrace Athena and she repulsed him. By Ge, or by
+      Atthis daughter of Cranaus, he then became the father of a son who was
+      wholly or half a serpent. Athena brought him up without the other gods
+      knowing, gave him in a chest to Agraulos, Pandrosos and Herse and
+      forbade them to open it. They opened it, went mad and threw themselves
+      from the rock of the acropolis, or into the sea. The serpent fled into
+      Athena's shield.
+    quotes:
+      - text: "Athena reared this being without the knowledge of the other gods"
+        page: 62
+      - text: "they were seized with madness, and threw themselves down the rock of the acropolis, or, according* to others, into the sea."
+        page: 62
+      - text: "The serpent escaped into the shield of Atliena, and was protected by her."
+        page: 62
+    names: [Hephaestus, Athena, Ge, Atthis, Agraulos, Pandrosos, Herse]
+    note: "Refs: Hygin. Poet. Astr. ii. 13, Fab. 166; Apollod. iii. 14. § 6; Paus. i. 2. § 5, 18. § 2; Eurip. Ion, 260, &c.; Ov. Met. ii. 554."
+
+  - id: erichthonius-2
+    passage: "Erichthonius"
+    volume: smith-2
+    pages: [62]
+    topics: [festivals, worship]
+    says: >-
+      As king of Athens Erichthonius is said to have brought in the worship of
+      Athena, founded the festival of the Panathenaea and built a temple of
+      Athena on the acropolis.
+    quotes:
+      - text: "to have instituted the festival of"
+        page: 62
+      - text: "and to have built a temple of Athena on the acropolis."
+        page: 62
+    names: [Erichthonius, Athena, Panathenaea]
+    note: "The article adds that he declared for Athena in her dispute with Poseidon (Apollod. iii. 14. § 1), and that he was buried in her temple."
+
+  - id: peisistratus-1
+    passage: "Peisistratus"
+    volume: smith-3
+    pages: [184]
+    topics: [festivals]
+    says: >-
+      The founding of the greater Panathenaea is ascribed to Peisistratus;
+      before his time nothing is heard of a greater and a lesser festival.
+    quotes:
+      - text: "The institution of the greater Panathenaea is expressly ascribed to Peisistratus"
+        page: 184
+    names: [Panathenaea, Peisistratus]
+    note: "From a scholiast on Aristeides (p. 323, ed. Dind.). The article also says that he brought the contests of rhapsodists into the festival."
+
+  - id: theseus-1
+    passage: "Theseus"
+    volume: smith-3
+    pages: [1112]
+    topics: [festivals]
+    says: >-
+      When Theseus had united Attica, the festival until then called Athenaea
+      was founded anew under the name Panathenaea.
+    quotes:
+      - text: "The festival which was called Athenaea was now reinstituted and termed the Panathenaea"
+        page: 1112
+    names: [Athenaea, Panathenaea, Theseus]
+    note: "Ref: Thucyd. ii. 15. Against erichthonius-2, where Erichthonius founds it."
+
+  - id: cecrops-1
+    passage: "Cecrops"
+    volume: smith-1
+    pages: [676]
+    topics: [myth, symbols]
+    story: contest-for-attica
+    says: >-
+      In the reign of Cecrops Poseidon struck a well on the acropolis with his
+      trident and wanted to take the country. Athena planted an olive tree on
+      the hill, which was still shown in the latest times. She had taken
+      Cecrops as her witness, and he decided for her, because Poseidon had no
+      witness.
+    quotes:
+      - text: "planted an olivetree on the hill of the acropolis, which continued to be shewn at Athens down to the latest times"
+        page: 676
+      - text: "he decided in her favour when the possession of Attica was disputed between her and Poseidon"
+        page: 676
+    names: [Cecrops, Poseidon, Athena, Attica]
+    note: "Refs: Apollod. iii. 14. § 1, &c.; Paus. i. 26. § 6; Herod. viii. 55."
+
+  - id: arachne-1
+    passage: "Arachne"
+    volume: smith-1
+    pages: [272]
+    topics: [myth, domains]
+    story: arachne
+    says: >-
+      Arachne, a Lydian girl, was so skilled at weaving that she challenged
+      Athena. She wove a cloth with the love affairs of the gods. Athena could
+      find no fault in it and tore it to pieces, and Arachne hanged herself in
+      despair. The goddess loosened the rope and saved her life, but the rope
+      became a cobweb and Arachne a spider, the animal Athena hated most.
+    quotes:
+      - text: "she even ventured to challenge Athena to compete with her."
+        page: 272
+      - text: "as Athena could find no fault with it, she tore the work to pieces, and Arachne in despair hung herself."
+        page: 272
+      - text: "the rope was changed into a cobweb and Arachne herself into a spider"
+        page: 272
+    names: [Arachne, Athena]
+    note: "Refs: Ov. Met. vi. 1–145; Virg. Georg. iv. 246."
+
+  - id: marsyas-1
+    passage: "Marsyas"
+    volume: smith-2
+    pages: [976]
+    topics: [myth]
+    story: marsyas
+    says: >-
+      While playing the flute Athena saw her reflection in water, noticed how
+      it distorted her features and threw the flute away in disgust. Marsyas
+      picked it up.
+    quotes:
+      - text: "seen the reflection of herself in water, and observed the distortion of her features, threw away the instrument in disgust."
+        page: 976
+    names: [Athena, Marsyas]
+    note: "No ancient author is named at this place."
+
+  - id: gorgo-1
+    passage: "Gorgo"
+    volume: smith-2
+    pages: [299]
+    topics: [myth, symbols]
+    story: perseus-and-medusa
+    says: >-
+      Medusa was at first a beautiful girl. Athena changed her hair into
+      serpents because she had become the mother of Chrysaor and Pegasus by
+      Poseidon in one of Athena's temples. When Perseus had killed her, Athena
+      set the head in the middle of her shield or breastplate.
+    quotes:
+      - text: "her hair was changed into serpents by Athena"
+        page: 299
+      - text: "Athena afterwards placed the head in the centre of her shield or breastplate."
+        page: 299
+    names: [Medusa, Athena, Poseidon, Chrysaor, Pegasus, Perseus]
+    note: "Refs: Hes. Theog. 287, &c.; Apollod. ii. 4. § 3; Ov. Met. iv. 792. In Homer the aegis of Athena already holds the head of Gorgo (Il. v. 741)."
+
+  - id: perseus-1
+    passage: "Perseus"
+    volume: smith-3
+    pages: [217]
+    topics: [myth]
+    story: perseus-and-medusa
+    says: >-
+      Medusa had dared to compete with Athena for the prize of beauty. Athena
+      showed Perseus the head of Gorgo in images, told him not to trouble
+      about the two immortal Gorgons and gave him a mirror; Hermes gave him a
+      sickle.
+    quotes:
+      - text: "Athena, with whom Medusa had ventured to contend for the prize of beauty"
+        page: 217
+      - text: "Hermes with a sickle, and Athena with a mirror"
+        page: 217
+    names: [Perseus, Athena, Medusa, Hermes]
+    note: "Refs: Hes. Scut. Herc. 220, 222; Eurip. Elect. 460; Hygin. Poet. Astr. ii. 12."
+
+  - id: coronis-1
+    passage: "Coronis"
+    volume: smith-1
+    pages: [878]
+    topics: [myth, symbols]
+    story: coronis-the-crow
+    says: >-
+      Coronis, daughter of king Phoroneus of Phocis, was pursued by Poseidon
+      and prayed to Athena, who changed her into a crow.
+    quotes:
+      - text: "she was metamorphosed by Athena into a crow"
+        page: 878
+    names: [Coronis, Phoroneus, Athena, Poseidon]
+    note: "The second person of this name in the article, not the mother of Asclepius. Ref: Ov. Met. ii. 550, &c."
+
+  - id: teiresias-1
+    passage: "Teiresias"
+    volume: smith-3
+    pages: [998]
+    topics: [myth]
+    story: tiresias
+    says: >-
+      Teiresias saw Athena bathing, and she blinded him by sprinkling water in
+      his face. His mother Chariclo begged her to give him back his sight. She
+      could not, but gave him the power to understand the voices of birds and
+      a staff with which he could walk as safely as if he saw.
+    quotes:
+      - text: "he had seen Athena while she was bathing, on which occasion the goddess is said to have blinded him, by sprinkling water into his face."
+        page: 998
+      - text: "she conferred upon him the power to understand the voices of the birds"
+        page: 998
+    names: [Teiresias, Athena, Chariclo]
+    note: "Refs: Apollod. iii. 6. § 7; Callim. Lav. Pall. The article gives other reasons for his blindness."
+
+  - id: pheidias-1
+    passage: "Pheidias"
+    volume: smith-3
+    pages: [262]
+    topics: [appearance, worship]
+    says: >-
+      The colossal bronze Athena Promachos of Pheidias stood in the open air
+      between the Propylaea and the Parthenon. With its base it was between
+      fifty and sixty feet high, and ships coming to Athens could see the
+      point of the spear and the crest of the helmet from as far as Sunium. It
+      held up spear and shield like a fighter. It was still standing in AD
+      395.
+    quotes:
+      - text: "It was between fifty and sixty feet high, with the pedestal"
+        page: 262
+      - text: "the point of the spear and the crest of the helmet were visible as far oif as Sunium to ships approaching Athens."
+        page: 262
+      - text: "in the attitude of a combatant."
+        page: 262
+    names: [Athena, Parthenon, Sunium, Pheidias]
+    note: "Not signed by L. S. in the part read. \"Promachos\" is badly recognised (\"Atliena Promachis\"). Refs: Strab. vi. p. 278; Paus. i. 28. § 2; Zosimus, v. 6."
+
+  - id: pheidias-2
+    passage: "Pheidias"
+    volume: smith-3
+    pages: [262]
+    topics: [appearance, symbols]
+    says: >-
+      The gold and ivory statue in the Parthenon showed her standing in a
+      tunic to the ankles, the spear in her left hand and an image of Victory
+      four cubits high in her right, with aegis and helmet, the shield resting
+      on the ground beside her. With its base it was twenty-six cubits high,
+      nearly forty feet.
+    quotes:
+      - text: "It represented the goddess standing, clothed with a tunic reaching to the ankles, with her spear in her"
+        page: 262
+      - text: "left hand and an image of Victory four cubits high in her right"
+        page: 262
+      - text: "twenty-six cubits, or nearly forty feet, including the base."
+        page: 262
+    names: [Victory, Parthenon, Pheidias]
+    note: "The article Athena puts the lance in the right hand (athena-42)."
+
+  - id: pheidias-3
+    passage: "Pheidias"
+    volume: smith-3
+    pages: [263]
+    topics: [appearance, symbols]
+    says: >-
+      A sphinx formed the crest of the helmet, with gryphons at either side.
+      The aegis was fringed with golden serpents and had a golden head of
+      Medusa in its centre. The birth of Pandora stood in relief on the base.
+    quotes:
+      - text: "A sphinx formed the crest of her helmet, and on either side of it were gryphons"
+        page: 263
+      - text: "The aegis was fringed with golden serpents, and in its centre was a golden head of Medusa"
+        page: 263
+      - text: "the birth of Pandora, and her receiving gifts from the gods"
+        page: 263
+    names: [Medusa, Pandora]
+    note: "The battle of the giants stood inside the shield and that of the Amazons outside. The tyrant Lachares robbed the statue of its gold about 296 BC."
+
+  - id: pheidias-4
+    passage: "Pheidias"
+    volume: smith-3
+    pages: [264]
+    topics: [worship, myth]
+    story: birth-of-athena
+    says: >-
+      The gable groups of the Parthenon showed her birth at the front, on the
+      east, and her contest with Poseidon for Attica on the west.
+    quotes:
+      - text: "representing the birth of Athena"
+        page: 264
+      - text: "the contest of Athena with Poseidon for the land of Attica."
+        page: 264
+    names: [Athena, Poseidon, Attica]
+    note: "Ref: Paus. i. 24. § 5. The second gable belongs to the story contest-for-attica."
+
+silent: []

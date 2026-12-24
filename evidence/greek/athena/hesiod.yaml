@@ -1,0 +1,358 @@
+god: greek/athena
+source: hesiod
+harvested: 2026-12-24
+
+search:
+  - how: "node tools/sources/find.ts greek/athena --source hesiod --content text: 17 hits, all read in context; two of them stand in footnotes of the editor on scan page 203"
+  - how: "Both poems read whole in the English (Theogony, hesiod-hymns, odd scan pages 135–211; Works and Days, 59–121), once for Athena, Apollo, Artemis and Hermes together"
+  - how: "The other pieces printed under Hesiod's name (Catalogues of Women, Shield of Heracles and the rest, scan pages 122–133 and 210–339) have no address scheme and were neither read nor harvested; the introduction and the index belong to edition-notes"
+  - how: "Line numbers: the English page takes the lines of the Greek page it faces; within a page the lines were set by the order of the sentences. For 894–929q the Greek was compared on the page images of scan pages 200 and 202"
+coverage: full
+unread: ""
+
+passages:
+  - id: th1
+    work: theogony
+    passage: "11–14"
+    volume: hesiod-hymns
+    pages: [135]
+    topics: [parents, appearance]
+    says: >-
+      The Heliconian Muses praise in their song Zeus the aegis-holder, Hera, and
+      "the daughter of Zeus the aegis-holder bright-eyed Athene", then Phoebus
+      Apollo and Artemis.
+    quotes:
+      - text: "and the daughter of Zeus the aegis-holder bright-eyed Athene, and Phoebus Apollo, and Artemis"
+        page: 135
+    names: [Zeus the aegis-holder, bright-eyed Athene]
+
+  - id: th2
+    work: theogony
+    passage: "313–318"
+    volume: hesiod-hymns
+    pages: [159]
+    topics: [myth, names]
+    story: labours-of-heracles
+    says: >-
+      Heracles, together with Iolaus, destroys the Hydra of Lerna, which Hera
+      had nourished, "through the plans of Athene the spoil-driver".
+    quotes:
+      - text: "destroyed with the unpitying sword through the plans of Athene the spoil-driver"
+        page: 159
+      - text: "Hydra of Lerna, whom the goddess, white-armed"
+        page: 159
+    names: [Hydra of Lerna, Hera, Heracles, Iolaus, Athene the spoil-driver]
+
+  - id: th3
+    work: theogony
+    passage: "573–577"
+    volume: hesiod-hymns
+    pages: [177]
+    topics: [myth, domains]
+    story: pandora
+    says: >-
+      Athene girds and clothes the maiden formed of earth with silvery raiment,
+      spreads an embroidered veil down from her head with her own hands, and
+      puts garlands of flowers about her head.
+    quotes:
+      - text: "And the goddess bright-eyed Athene girded and clothed her with silvery raiment, and down from her head she spread with her hands a broidered veil, a wonder to see"
+        page: 177
+      - text: "and she, Pallas Athene, put about her head lovely garlands, flowers of new-grown herbs"
+        page: 177
+    names: [bright-eyed Athene, Pallas Athene]
+    note: >-
+      The maiden is not named in the Theogony; she is the "likeness of a shy
+      maiden" that the Limping God formed of earth (571–572, same page). The
+      Works and Days, 80–82, calls her Pandora.
+
+  - id: th4
+    work: theogony
+    passage: "578–580"
+    volume: hesiod-hymns
+    pages: [177]
+    topics: [myth]
+    story: pandora
+    says: >-
+      Athene also puts upon the maiden's head a crown of gold which the Limping
+      God had made with his own hands as a favour to Zeus his father.
+    quotes:
+      - text: "Also she put upon her head a crown of gold which the very famous Limping God made himself"
+        page: 177
+    names: [Limping God, Zeus]
+    note: >-
+      "She" is Pallas Athene, named in the sentence before (576–577, same page).
+
+  - id: th5
+    work: theogony
+    passage: "585–588"
+    volume: hesiod-hymns
+    pages: [179]
+    topics: [myth, parents, names]
+    story: pandora
+    says: >-
+      The maiden is led out before gods and men, delighting in the finery that
+      "the bright-eyed daughter of a mighty father" had given her.
+    quotes:
+      - text: "in the finery which the bright-eyed daughter of a mighty father had given her"
+        page: 179
+    names: [the bright-eyed daughter of a mighty father]
+    note: >-
+      The lines do not print the name; it is Athene, who clothed the maiden in
+      573–577 (scan page 177).
+
+  - id: th6
+    work: theogony
+    passage: "886–891"
+    volume: hesiod-hymns
+    pages: [199]
+    topics: [myth, birth, parents]
+    story: birth-of-athena
+    says: >-
+      Zeus, king of the gods, makes Metis his first wife; she is the wisest
+      among gods and mortal men. When she is about to bring forth bright-eyed
+      Athene, Zeus deceives her with cunning words and puts her in his own
+      belly, as Earth and starry Heaven advised.
+    quotes:
+      - text: "Metis his wife first, and she was wisest among gods and mortal men"
+        page: 199
+      - text: "But when she was about to bring forth the goddess bright-eyed Athene; Zeus craftily deceived her with cunning words and put her in his own belly, as Earth and starry Heaven advised"
+        page: 199
+    names: [Zeus, Metis, bright-eyed Athene, Earth, Heaven]
+    note: >-
+      The first account of the birth: 886–900 with 924–926. The second is
+      929e–929t. Here Metis is with child before Zeus swallows her; in 929k–929l
+      she conceives Athene after it.
+
+  - id: th7
+    work: theogony
+    passage: "891–900"
+    volume: hesiod-hymns
+    pages: [199, 201]
+    topics: [myth, birth, parents, siblings, names, domains]
+    story: birth-of-athena
+    says: >-
+      Earth and Heaven gave this advice so that no other should hold royal sway
+      over the gods in place of Zeus. Very wise children were destined to be
+      born of Metis: first the maiden bright-eyed Tritogeneia, equal to her
+      father in strength and in wise understanding, and afterwards a son of
+      overbearing spirit, king of gods and men. But Zeus put her into his belly
+      first, that the goddess might devise for him both good and evil.
+    quotes:
+      - text: "to the end that no other should hold royal sway over the eternal gods in place of Zeus"
+        page: 201
+      - text: "first the maiden bright-eyed Tritogeneia, equal to her father in strength and in wise understanding"
+        page: 201
+      - text: "she was to bear a son of overbearing spirit, king of gods and men"
+        page: 201
+      - text: "But Zeus put her into his own belly first, that the goddess might devise for him both good and evil"
+        page: 201
+    names: [Tritogeneia, Zeus]
+    note: >-
+      "Her" is Metis, named in 886 (scan page 199). Tritogeneia is Athene, whom
+      888 names (scan page 199). "The goddess" who is to devise good and evil is
+      Metis, not Athene. The son is never born in the poem. Apollodorus, Library
+      1.3.6, gives the prophecy to Earth alone.
+
+  - id: th8
+    work: theogony
+    passage: "924–926"
+    volume: hesiod-hymns
+    pages: [203]
+    topics: [myth, birth, parents, names, domains, appearance]
+    story: birth-of-athena
+    says: >-
+      Zeus himself gives birth from his own head to bright-eyed Tritogeneia, the
+      awful, the strife-stirring, the host-leader, the unwearying, the queen,
+      who delights in tumults and wars and battles.
+    quotes:
+      - text: "But Zeus himself gave birth from his own head to"
+        page: 203
+      - text: "the awful, the strife-stirring, the host-leader, the unwearying, the queen, who delights in tumults and wars and battles"
+        page: 203
+    names: [Zeus, Tritogeneia]
+    note: >-
+      The birth comes after the marriages of Zeus down to Hera (901–923). No one
+      helps Zeus and no axe is named; Apollodorus, Library 1.3.6, has Prometheus
+      or Hephaestus strike his head. The editor's footnote 1 on the page
+      explains Tritogeneia as Athena, "born on the banks of the river Trito".
+
+  - id: th9
+    work: theogony
+    passage: "927–929"
+    volume: hesiod-hymns
+    pages: [203]
+    topics: [siblings]
+    says: >-
+      Hera, angry and in a quarrel with her mate, bears Hephaestus without union
+      with Zeus; he is skilled in crafts more than all the sons of Heaven.
+    quotes:
+      - text: "without union with Zeus"
+        page: 203
+      - text: "bare famous Hephaestus, who is skilled in crafts more than all the sons of Heaven"
+        page: 203
+    names: [Hera, Zeus, Hephaestus]
+    note: >-
+      The lines do not name Athena, but stand directly after her birth from the
+      head of Zeus. They matter for the order of events: Hephaestus is born
+      after Athena here, so he cannot be the one who strikes the head of Zeus as
+      in Apollodorus, Library 1.3.6.
+
+  - id: th10
+    work: theogony
+    passage: "929e–929i"
+    volume: hesiod-hymns
+    pages: [203]
+    topics: [myth, birth, parents, variant]
+    story: birth-of-athena
+    says: >-
+      A second account. Zeus lies with the fair-cheeked daughter of Ocean and
+      Tethys apart from Hera, deceiving Metis although she is full wise. He
+      seizes her with his hands and puts her in his belly, for fear that she
+      might bring forth something stronger than his thunderbolt.
+    quotes:
+      - text: "daughter of Ocean and Tethys apart from Hera"
+        page: 203
+      - text: "although she was full wise"
+        page: 203
+      - text: "But he seized her with his hands and put her in his belly, for fear that she might bring forth something stronger than his thunderbolt"
+        page: 203
+    names: [Zeus, Ocean, Tethys, Hera, Metis]
+    note: >-
+      Disagrees with 886–900: there Metis is the first wife of Zeus, already
+      with child, and Hera the last (921); here Zeus lies with her apart from
+      Hera, after Hera in her anger has borne Hephaestus (929a–929d, same page).
+      The edition marks a gap in the text after 929f ("apart from Hera..."). A
+      footnote on the Greek page (scan page 202, read on the image) says that
+      the lines come "from another recension of lines 889–900, 924–9" and are
+      quoted by Chrysippus (in Galen).
+
+  - id: th11
+    work: theogony
+    passage: "929j–929m"
+    volume: hesiod-hymns
+    pages: [203]
+    topics: [myth, birth, parents, names, variant]
+    story: birth-of-athena
+    says: >-
+      Therefore Zeus, who sits on high and dwells in the aether, swallows her
+      suddenly. But she straightway conceives Pallas Athene, and the father of
+      men and gods gives her birth by way of his head on the banks of the river
+      Trito.
+    quotes:
+      - text: "therefore did Zeus, who sits on high and dwells in the aether, swallow her down suddenly"
+        page: 203
+      - text: "But she straightway conceived Pallas Athene: and the father of men and gods gave her birth by way of his head on the banks of the river Trito"
+        page: 203
+    names: [Zeus, Pallas Athene, Trito]
+    note: >-
+      "She" who conceives is Metis, named in 929g (same page). Disagrees with
+      886–900, where Metis is about to bring forth Athene before she is
+      swallowed, and where no place of the birth is named (nor in 924–926).
+      Apollodorus, Library 1.3.6, also has the birth at the river Triton.
+
+  - id: th12
+    work: theogony
+    passage: "929n–929p"
+    volume: hesiod-hymns
+    pages: [203]
+    topics: [parents, birth]
+    says: >-
+      Metis, Athena's mother, worker of righteousness and wiser than gods and
+      mortal men, remains hidden beneath the inward parts of Zeus.
+    quotes:
+      - text: "And she remained hidden beneath the inward parts of Zeus, even Metis, Athena's mother, worker of righteousness, who was wiser than gods and mortal men"
+        page: 203
+    names: [Zeus, Metis, Athena]
+
+  - id: th13
+    work: theogony
+    passage: "929q–929t"
+    volume: hesiod-hymns
+    pages: [203, 205]
+    topics: [myth, birth, symbols, appearance]
+    story: birth-of-athena
+    says: >-
+      There the goddess receives that whereby she excels in strength all the
+      deathless ones who dwell in Olympus, "she who made the host-scaring weapon
+      of Athena". With it Zeus gives her birth, arrayed in arms of war.
+    quotes:
+      - text: "There the goddess (Athena) received that whereby she excelled in strength all the"
+        page: 203
+      - text: "less ones who dwell in Olympus, she who made the host-scaring weapon of Athena. And with it (Zeus) gave her birth, arrayed in arms of war"
+        page: 205
+    names: [Athena, Zeus, Olympus]
+    note: >-
+      The names in round brackets are the translator's. The weapon is not named
+      in the lines; footnote 2 of the editor on scan page 203 says it is the
+      aegis and calls line 929s "probably spurious". Who "she who made" the
+      weapon is, the English leaves open; "there" is the inside of Zeus, where
+      Metis is hidden (929n–929p). The first account (924–926) says nothing of
+      arms.
+
+  - id: wd1
+    work: works-and-days
+    passage: "60–64"
+    volume: hesiod-hymns
+    pages: [63]
+    topics: [myth, domains]
+    story: pandora
+    says: >-
+      Zeus bids Hephaestus fashion a maiden of earth and water, and Athene teach
+      her needlework and the weaving of the varied web.
+    quotes:
+      - text: "Athene to teach her needlework and the weaving of the varied web"
+        page: 63
+      - text: "And he bade famous Hephaestus make haste"
+        page: 63
+    names: [Hephaestus, Athene]
+    note: >-
+      "He" is "the father of men and gods" (59, same page), Zeus.
+
+  - id: wd2
+    work: works-and-days
+    passage: "72–76"
+    volume: hesiod-hymns
+    pages: [63]
+    topics: [myth]
+    story: pandora
+    says: >-
+      Bright-eyed Athene girds and clothes the maiden; the Graces and Persuasion
+      put necklaces of gold upon her and the Hours crown her with spring
+      flowers; and Pallas Athene bedecks her form with all manner of finery.
+    quotes:
+      - text: "And the goddess bright-eyed Athene girded and clothed her, and the divine Graces and queenly Persuasion put necklaces of gold upon her"
+        page: 63
+      - text: "And Pallas Athene bedecked her form with all manner of finery"
+        page: 63
+    names: [bright-eyed Athene, Pallas Athene, Graces, Persuasion, Hours]
+    note: >-
+      Close to Theogony 573–577, but there Athene herself puts the garlands of
+      flowers on the maiden's head; here the Hours do.
+
+  - id: wd3
+    work: works-and-days
+    passage: "427–431"
+    volume: hesiod-hymns
+    pages: [91]
+    topics: [domains]
+    says: >-
+      A plough-tree of holm-oak is the strongest to plough with when one of
+      Athena's hand-men has fixed in the share-beam and fastened it to the pole
+      with dowels.
+    quotes:
+      - text: "for this is the strongest for oxen to plough with when one of Athena's hand-men has fixed in the share-beam and fastened it to the pole with dowels"
+        page: 91
+    names: [Athena]
+    note: >-
+      The one who joins the plough, a craftsman in wood, is called one of
+      Athena's hand-men (the word is divided at a line end); the lines do not say more of the goddess.
+
+silent:
+  - topic: consorts
+    how: "No line of the two poems names a consort of Athena."
+  - topic: children
+    how: "No line of the two poems names a child of Athena; the list of goddesses who lay with mortal men (965–1020) does not have her."
+  - topic: worship
+    how: "No hit speaks of a temple, a sacrifice or a rite of hers."
+  - topic: festivals
+    how: "No hit names a feast; the days of the Works and Days (765–828) do not name her."

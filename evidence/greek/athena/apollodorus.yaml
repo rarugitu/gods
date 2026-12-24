@@ -1,0 +1,853 @@
+god: greek/athena
+source: apollodorus
+harvested: 2026-12-24
+
+search:
+  - how: "node tools/sources/find.ts greek/athena --source apollodorus --content text: 128 hits, of which about 60 lines stand in Apollodorus's own text in Frazer's English (the upper part of the odd scan pages: apollodorus-1, 67–469; apollodorus-2, 15–319) and were all read in context. The rest stand in Frazer's footnotes and were told apart by line length and by eye; they were not read as such and are not harvested here"
+  - how: "The English text was searched once for Athena, Apollo, Artemis and Hermes together, with the footnotes cut off by line length, for the names and for Latona, Maia, Pallas, Palladium, aegis, Delphi, oracle, goddess, herald, lyre, olive and the persons of their stories; at least five lines before and after every place were read. The text was not read whole: a passage that means the goddess with none of these words within reach could have been missed"
+  - how: "Sections were placed from the range in the head of each English page and by the margin of the Greek page; 51 Greek pages were looked at as images for the four gods. Library 3.10.3 and 3.14.1 were placed by the order of the story"
+coverage: full
+unread: ""
+
+passages:
+  - id: a1
+    work: library
+    passage: "1.3.6"
+    volume: apollodorus-1
+    pages: [87, 89]
+    topics: [myth, birth, parents, variant]
+    story: birth-of-athena
+    says: >-
+      Zeus has intercourse with Metis, who turns into many shapes to avoid his
+      embraces. When she is with child he swallows her, because Earth said that
+      after the maiden then in her womb Metis would bear a son who should be the
+      lord of heaven.
+    quotes:
+      - text: "Zeus had intercourse with Metis, who turned into many shapes in order to avoid his embraces"
+        page: 87
+      - text: "giving birth to the maiden who was then in her womb, Metis would bear a son who should be the lord of heaven. From fear of that Zeus swallowed her"
+        page: 89
+    names: [Zeus, Metis, Earth]
+    note: >-
+      The maiden is Athena, named in the next sentence but one (page 89).
+      Differs from Hesiod, Theogony 886–900: there Metis is the first wife of
+      Zeus, does not change her shape, and Earth and Heaven both advise him. In
+      Theogony 929e–929l she conceives Athene only after she is swallowed.
+
+  - id: a2
+    work: library
+    passage: "1.3.6"
+    volume: apollodorus-1
+    pages: [89]
+    topics: [myth, birth, appearance, variant]
+    story: birth-of-athena
+    says: >-
+      When the time comes for the birth, Prometheus or, as others say,
+      Hephaestus strikes the head of Zeus with an axe, and Athena, fully armed,
+      leaps up from the top of his head at the river Triton.
+    quotes:
+      - text: "Prometheus or, as others say, Hephaestus, smote the head of Zeus with an axe, and Athena, fully armed, leaped up from the top of his head at the river Triton"
+        page: 89
+    names: [Prometheus, Hephaestus, Zeus, Athena, Triton]
+    note: >-
+      Hesiod has no helper and no axe (Theogony 924–926), and there Hephaestus
+      is born after Athena (927–929). The arms and the river stand in Hesiod's
+      second account (929m, 929t: "on the banks of the river Trito", "arrayed in
+      arms of war").
+
+  - id: a3
+    work: library
+    passage: "1.4.2"
+    volume: apollodorus-1
+    pages: [93]
+    topics: [myth]
+    story: marsyas
+    says: >-
+      Athena has thrown away the pipes because they disfigured her face; Marsyas
+      finds them.
+    quotes:
+      - text: "having found the pipes which Athena had thrown away because they disfigured her face"
+        page: 93
+    names: [Marsyas, Athena]
+    note: >-
+      The passage does not say that she invented the pipes.
+
+  - id: a4
+    work: library
+    passage: "1.6.1"
+    volume: apollodorus-1
+    pages: [107, 109]
+    topics: [myth]
+    story: gigantomachy
+    says: >-
+      The gods have an oracle that no giant can perish at the hand of gods, but
+      that a mortal's help will end them. Zeus summons Hercules to his help by
+      means of Athena. When the giant Alcyoneus revives on the ground, Hercules
+      at Athena's advice drags him outside Pallene, and so he dies.
+    quotes:
+      - text: "with the help of a mortal they would be made an end of"
+        page: 107
+      - text: "by means of Athena summoned Hercules to his help"
+        page: 109
+      - text: "However, at Athena’s advice Hercules dragged him outside Pallene, and so the giant died"
+        page: 109
+    names: [Zeus, Athena, Hercules, Alcyoneus, Pallene]
+    note: >-
+      The stored text prints "Alcyoneus" on scan page 107 and "Aleyoneus" on
+      109.
+
+  - id: a5
+    work: library
+    passage: "1.6.2"
+    volume: apollodorus-1
+    pages: [109, 111]
+    topics: [myth, symbols]
+    story: gigantomachy
+    says: >-
+      Enceladus flees, but Athena throws the island of Sicily on him in his
+      flight; and she flays the giant Pallas and uses his skin to shield her own
+      body in the fight.
+    quotes:
+      - text: "Enceladus fled, but Athena threw on him in his flight the island of Sicily"
+        page: 109
+      - text: "and she flayed Pallas and used his skin to shield her own body in"
+        page: 109
+    names: [Enceladus, Athena, Sicily, Pallas]
+    note: >-
+      Pallas is here a giant. The passage does not connect his name with a
+      by-name of the goddess.
+
+  - id: a6
+    work: library
+    passage: "1.9.16"
+    volume: apollodorus-1
+    pages: [161, 163]
+    topics: [myth, domains]
+    story: voyage-of-the-argo
+    says: >-
+      By Athena's advice Argus, son of Phrixus, builds a ship of fifty oars
+      named Argo after its builder; at the prow Athena fits in a speaking timber
+      from the oak of Dodona.
+    quotes:
+      - text: "and Argus, by Athena’s advice"
+        page: 161
+      - text: "built a ship of fifty oars named Argo after its builder; and at the prow Athena fitted in a speaking timber from the oak of Dodona"
+        page: 163
+    names: [Argus, Athena, Argo, Dodona]
+
+  - id: a7
+    work: library
+    passage: "1.9.23"
+    volume: apollodorus-1
+    pages: [175]
+    topics: [myth]
+    story: voyage-of-the-argo
+    says: >-
+      Aeetes orders Jason to sow dragon's teeth; he has got from Athena half of
+      the dragon's teeth which Cadmus sowed in Thebes.
+    quotes:
+      - text: "for he had got from Athena half of the dragon’s teeth which Cadmus sowed in Thebes"
+        page: 175
+    names: [Aeetes, Athena, Cadmus, Thebes]
+    note: >-
+      "He" is Aeetes, named in the sentence before (same page).
+
+  - id: a8
+    work: library
+    passage: "2.1.4"
+    volume: apollodorus-1
+    pages: [203]
+    topics: [myth, worship, names, domains]
+    story: danaids
+    says: >-
+      By the advice of Athena Danaus builds a ship, being the first to do so,
+      and flees with his daughters from the sons of Egyptus. Touching at Rhodes
+      he sets up the image of Lindian Athena.
+    quotes:
+      - text: "by the advice of Athena he built a ship, being the first to do so"
+        page: 203
+      - text: "And touching at Rhodes he set up the image of Lindian Athena"
+        page: 203
+    names: [Danaus, Athena, Rhodes, Lindian Athena]
+
+  - id: a9
+    work: library
+    passage: "2.1.5"
+    volume: apollodorus-1
+    pages: [209]
+    topics: [myth]
+    story: danaids
+    says: >-
+      Athena and Hermes, at the command of Zeus, purify the daughters of Danaus
+      who have killed their bridegrooms.
+    quotes:
+      - text: "Athena and Hermes purified them at the command of Zeus"
+        page: 209
+    names: [Athena, Hermes, Zeus, Danaus]
+
+  - id: a10
+    work: library
+    passage: "2.4.2"
+    volume: apollodorus-1
+    pages: [221, 225]
+    topics: [myth]
+    story: perseus-and-medusa
+    says: >-
+      Under the guidance of Hermes and Athena Perseus makes his way to the
+      daughters of Phorcus. When he stands over the sleeping Gorgons, Athena
+      guides his hand; looking with averted gaze on a brazen shield, in which he
+      sees the image of the Gorgon, he beheads Medusa.
+    quotes:
+      - text: "So under the guidance of Hermes and Athena he made his way to the daughters of Phorcus"
+        page: 221
+      - text: "while Athena guided his hand and he looked with averted gaze on a brazen shield, in which he beheld the image of the"
+        page: 225
+    names: [Hermes, Athena, Phorcus, Perseus, Gorgon, Medusa]
+    note: >-
+      "He" is Perseus (named on page 221). Medusa is named on page 223, between
+      the two quotes. The passage does not say whose the brazen shield was.
+
+  - id: a11
+    work: library
+    passage: "2.4.3"
+    volume: apollodorus-1
+    pages: [227]
+    topics: [myth, symbols]
+    story: perseus-and-medusa
+    says: >-
+      Perseus gives the Gorgon's head to Athena, and she inserts it in the
+      middle of her shield. Some allege that Medusa was beheaded for Athena's
+      sake; they say the Gorgon wished to match herself with the goddess even in
+      beauty.
+    quotes:
+      - text: "Athena inserted the Gorgon’s head in the middle of her shield"
+        page: 227
+      - text: "But it is alleged by some that Medusa was beheaded for Athena’s sake; and they say that the Gorgon was fain to match herself with the goddess even in beauty"
+        page: 227
+    names: [Perseus, Athena, Gorgon, Medusa]
+
+  - id: a12
+    work: library
+    passage: "2.4.11"
+    volume: apollodorus-1
+    pages: [247, 249]
+    topics: [myth]
+    story: labours-of-heracles
+    says: >-
+      Hercules receives weapons from Athena before his war with Erginus and the
+      Minyans, and later a robe from her, beside gifts from Hermes, Apollo and
+      Hephaestus.
+    quotes:
+      - text: "having received weapons from Athena and taken the"
+        page: 247
+      - text: "and a robe from Athena"
+        page: 249
+    names: [Hercules, Athena, Erginus, Hermes, Apollo, Hephaestus]
+    note: >-
+      The gifts come before the labours proper, which begin in 2.4.12 and 2.5.1.
+
+  - id: a13
+    work: library
+    passage: "2.5.6"
+    volume: apollodorus-1
+    pages: [265]
+    topics: [myth]
+    story: labours-of-heracles
+    says: >-
+      When Hercules does not know how to drive the Stymphalian birds from the
+      wood, Athena gives him brazen castanets which she had received from
+      Hephaestus; their clashing scares the birds.
+    quotes:
+      - text: "Athena gave him brazen castanets, which she had received from Hephaestus"
+        page: 265
+    names: [Hercules, Athena, Hephaestus]
+
+  - id: a14
+    work: library
+    passage: "2.5.11"
+    volume: apollodorus-1
+    pages: [297, 299]
+    topics: [myth]
+    story: labours-of-heracles
+    says: >-
+      Eurystheus bestows the golden apples on Hercules; Athena gets them from
+      him and conveys them back again, for it is not lawful that they should be
+      laid down anywhere.
+    quotes:
+      - text: "from whom Athena got them and conveyed them back again; for it was not lawful that they should be laid down anywhere"
+        page: 299
+    names: [Eurystheus, Hercules, Athena]
+
+  - id: a15
+    work: library
+    passage: "2.7.1"
+    volume: apollodorus-1
+    pages: [313]
+    topics: [myth]
+    story: gigantomachy
+    says: >-
+      Having laid waste Cos, Hercules comes through Athena's agency to Phlegra
+      and sides with the gods in their victorious war on the giants.
+    quotes:
+      - text: "he came through Athena’s agency to Phlegra, and sided with the gods in their victorious war on the giants"
+        page: 313
+    names: [Hercules, Athena, Phlegra]
+
+  - id: a16
+    work: library
+    passage: "2.7.3"
+    volume: apollodorus-1
+    pages: [319]
+    topics: [other]
+    says: >-
+      Hercules has received from Athena a lock of the Gorgon's hair in a bronze
+      jar; he gives it to Sterope, daughter of Cepheus, to turn an enemy to
+      flight from the walls of Tegea.
+    quotes:
+      - text: "But Hercules had received from Athena a lock of the Gorgon’s hair in a bronze jar and gave it to Sterope, daughter of Cepheus"
+        page: 319
+    names: [Hercules, Athena, Gorgon, Sterope, Cepheus, Tegea]
+
+  - id: a17
+    work: library
+    passage: "2.7.4"
+    volume: apollodorus-1
+    pages: [319, 321]
+    topics: [worship]
+    says: >-
+      Auge, daughter of Aleus of Tegea, secretly bears a child of Hercules and
+      lays it in the precinct of Athena. A pestilence wastes the country; Aleus
+      enters the precinct, discovers her motherhood and exposes the babe.
+    quotes:
+      - text: "brought forth her babe secretly and deposited it in the precinct of Athena"
+        page: 321
+    names: [Hercules, Auge, Aleus, Athena, Tegea]
+    note: >-
+      Told again in 3.9.1. The passage gives the pestilence without saying who
+      sent it.
+
+  - id: a18
+    work: library
+    passage: "3.9.1"
+    volume: apollodorus-1
+    pages: [463]
+    topics: [worship]
+    says: >-
+      Auge, whom Hercules seduced, holds the priesthood of Athena and hides her
+      babe in the goddess's precinct. The land remains barren, and the oracles
+      declare that there is impiety in the precinct of Athena.
+    quotes:
+      - text: "Auge was seduced by Hercules"
+        page: 463
+      - text: "and hid her babe in the precinct of Athena, whose priesthood she held. But the land remaining barren, and the oracles declaring that there was impiety in the precinct of Athena"
+        page: 463
+    names: [Auge, Hercules, Athena]
+    note: >-
+      The same story as 2.7.4, which has a pestilence and does not call Auge a
+      priestess.
+
+  - id: a19
+    work: library
+    passage: "3.4.1"
+    volume: apollodorus-1
+    pages: [381]
+    topics: [myth, worship]
+    story: founding-of-thebes
+    says: >-
+      Cadmus wishes to sacrifice to Athena the cow that led him to the site of
+      Thebes. When he has killed the dragon that guarded the spring of Ares, he
+      sows its teeth by the advice of Athena, and armed men rise from the
+      ground.
+    quotes:
+      - text: "Wishing to sacrifice the cow to Athena"
+        page: 381
+      - text: "Cadmus killed the dragon, and by the advice of Athena sowed its teeth"
+        page: 381
+    names: [Cadmus, Athena, Ares, Thebes, Sparti]
+
+  - id: a20
+    work: library
+    passage: "3.4.2"
+    volume: apollodorus-1
+    pages: [383]
+    topics: [myth]
+    story: founding-of-thebes
+    says: >-
+      After Cadmus has served Ares, Athena procures for him the kingdom, and
+      Zeus gives him Harmonia to wife.
+    quotes:
+      - text: "After his servitude Athena procured for him the kingdom, and Zeus gave him to wife Harmonia"
+        page: 383
+    names: [Cadmus, Athena, Zeus, Harmonia, Ares]
+
+  - id: a21
+    work: library
+    passage: "3.6.7"
+    volume: apollodorus-1
+    pages: [429]
+    topics: [myth]
+    story: tiresias
+    says: >-
+      Pherecydes says that Tiresias was blinded by Athena, to whom his mother
+      Chariclo was dear: he saw the goddess stark naked, and she covered his
+      eyes with her hands. She could not restore his sight, but cleansed his
+      ears so that he understood every note of birds, and gave him a staff of
+      cornel-wood.
+    quotes:
+      - text: "saw the goddess stark naked, and she covered his eyes with her hands, and so rendered him sightless"
+        page: 429
+      - text: "by cleansing his ears she caused him to understand every note of birds; and she gave him a staff of cornel-wood"
+        page: 429
+    names: [Pherecydes, Athena, Chariclo, Tiresias]
+    note: >-
+      One of several accounts: others say that the gods blinded him because he
+      revealed their secrets (page 427), and Hesiod's story of the snakes
+      follows (pages 429–431). The edition marks a gap in the text after
+      "Chariclo was dear to Athena".
+
+  - id: a22
+    work: library
+    passage: "3.6.8"
+    volume: apollodorus-1
+    pages: [435]
+    topics: [myth]
+    story: seven-against-thebes
+    says: >-
+      As Tydeus lies half dead, Athena brings a medicine begged of Zeus to make
+      him immortal. But Amphiaraus gives him the head of his enemy Melanippus,
+      and Tydeus splits it and gulps up the brains; in disgust she withholds the
+      benefit.
+    quotes:
+      - text: "Athena brought a medicine which she had begged of Zeus, and by which she intended to make him immortal"
+        page: 435
+      - text: "But when Athena saw that, in disgust she grudged and withheld the intended benefit"
+        page: 435
+    names: [Tydeus, Athena, Zeus, Amphiaraus, Melanippus]
+
+  - id: a23
+    work: library
+    passage: "3.10.3"
+    volume: apollodorus-2
+    pages: [29]
+    topics: [myth]
+    story: death-of-asclepius
+    says: >-
+      Aesculapius has received from Athena the blood that flowed from the veins
+      of the Gorgon. With that of the left side he harms mankind, with that of
+      the right side he saves, and so he raises the dead.
+    quotes:
+      - text: "had received from Athena the blood that flowed from the veins of the Gorgon"
+        page: 29
+      - text: "he used the blood that flowed from the right side for salvation, and by that means he raised the dead"
+        page: 29
+    names: [Aesculapius, Athena, Gorgon]
+    note: >-
+      "He" is Aesculapius, named on scan page 25 ("she bore Aesculapius").
+
+  - id: a24
+    work: library
+    passage: "3.12.3"
+    volume: apollodorus-2
+    pages: [51]
+    topics: [myth, appearance, symbols]
+    story: palladium
+    says: >-
+      Ilus, founder of Ilium, prays to Zeus for a sign and sees by day the
+      Palladium, fallen from heaven, lying before his tent. It is three cubits
+      high, its feet joined together, a spear held aloft in its right hand and
+      in the other a distaff and spindle.
+    quotes:
+      - text: "he beheld by day the Palladium, fallen from heaven, lying before his tent"
+        page: 51
+      - text: "in its right hand it held a spear aloft, and in the other hand a distaff and spindle"
+        page: 51
+    names: [Ilus, Zeus, Palladium]
+    note: >-
+      By the story that follows (3.12.3, page 53) the image is not of Athena but
+      of Pallas, daughter of Triton, made by Athena in her likeness.
+
+  - id: a25
+    work: library
+    passage: "3.12.3"
+    volume: apollodorus-2
+    pages: [53]
+    topics: [myth, birth, domains]
+    story: palladium
+    says: >-
+      When Athena was born she was brought up by Triton, who had a daughter
+      Pallas; both girls practised the arts of war. Once they fell out, and when
+      Pallas was about to strike, Zeus in fear interposed the aegis; Pallas,
+      startled, looked up and fell wounded by Athena.
+    quotes:
+      - text: "They say that when Athena was born she was brought up by Triton"
+        page: 53
+      - text: "both girls practised the arts of war"
+        page: 53
+      - text: "Zeus in fear interposed the aegis, and Pallas, being startled, looked up, and so fell wounded by Athena"
+        page: 53
+    names: [Athena, Triton, Pallas, Zeus]
+    note: >-
+      The passage does not say that Athena took the name Pallas from her.
+
+  - id: a26
+    work: library
+    passage: "3.12.3"
+    volume: apollodorus-2
+    pages: [53, 55]
+    topics: [myth, symbols]
+    story: palladium
+    says: >-
+      Grieving for Pallas, Athena makes a wooden image in her likeness, wraps
+      the aegis about its breast, sets it up beside Zeus and honours it. Later
+      Zeus throws the Palladium into the Ilian country, and Ilus builds a temple
+      for it.
+    quotes:
+      - text: "And being exceedingly grieved for her, Athena made a wooden image"
+        page: 53
+      - text: "set it up beside Zeus and honoured it"
+        page: 53
+      - text: "and Ilus built a temple for it, and honoured it"
+        page: 55
+    names: [Athena, Zeus, Electra, Palladium, Ilus]
+    note: >-
+      The aegis here is the one that Zeus had interposed; the passage does not
+      say that it became Athena's.
+
+  - id: a27
+    work: library
+    passage: "3.14.1"
+    volume: apollodorus-2
+    pages: [89, 91]
+    topics: [myth, symbols, worship]
+    story: contest-for-attica
+    says: >-
+      In the time of Cecrops the gods resolve to take possession of cities in
+      which each should receive his own worship. Poseidon comes first to Attica
+      and with his trident produces a sea on the acropolis. After him Athena,
+      calling Cecrops to witness, plants an olive-tree, which is still shown in
+      the Pandrosium.
+    quotes:
+      - text: "having called on Cecrops to witness her act of taking possession, she planted an olive-tree, which is still shown in the Pandrosium"
+        page: 91
+      - text: "After him came Athena"
+        page: 91
+    names: [Cecrops, Poseidon, Attica, Athena, Pandrosium]
+
+  - id: a28
+    work: library
+    passage: "3.14.1"
+    volume: apollodorus-2
+    pages: [91, 93]
+    topics: [myth, names]
+    story: contest-for-attica
+    says: >-
+      Zeus appoints the twelve gods as arbiters. The country is adjudged to
+      Athena, because Cecrops bears witness that she was the first to plant the
+      olive. She calls the city Athens after herself; Poseidon in anger floods
+      the Thriasian plain.
+    quotes:
+      - text: "the country was adjudged to Athena, because Cecrops bore witness that she had been the first to plant the olive"
+        page: 93
+      - text: "Athena, therefore, called the city Athens after herself"
+        page: 93
+    names: [Zeus, Athena, Cecrops, Athens, Poseidon, Thriasian plain]
+    note: >-
+      Apollodorus rejects the view of some that Cecrops and Cranaus, or
+      Erysichthon, were the arbiters.
+
+  - id: a29
+    work: library
+    passage: "3.14.6"
+    volume: apollodorus-2
+    pages: [101, 103]
+    topics: [myth, children, consorts, variant]
+    story: birth-of-erichthonius
+    says: >-
+      Some say that Erichthonius is a son of Hephaestus and Atthis, daughter of
+      Cranaus, others that he is a son of Hephaestus and Athena. She comes to
+      Hephaestus to have arms made; he falls in love with her and pursues her,
+      but she, being a chaste virgin, does not submit, and his seed falls on her
+      leg. In disgust she wipes it off with wool and throws it on the ground,
+      and Erichthonius is produced.
+    quotes:
+      - text: "a son of Hephaestus and Atthis, daughter of Cranaus"
+        page: 101
+      - text: "Athena came to Hephaestus, desirous of fashioning arms"
+        page: 101
+      - text: "but she, being a chaste virgin, would not submit to him"
+        page: 103
+      - text: "In disgust, she wiped off the seed with wool and threw it on the ground; and as she fled and the seed fell on the ground, Erichthonius was produced"
+        page: 103
+    names: [Erichthonius, Hephaestus, Atthis, Cranaus, Athena, Aphrodite]
+    note: >-
+      Two accounts of his mother side by side: Atthis or Athena. The text calls
+      him a son of Athena and in the same breath tells that she stayed a virgin
+      and that he came from the ground.
+
+  - id: a30
+    work: library
+    passage: "3.14.6"
+    volume: apollodorus-2
+    pages: [103]
+    topics: [myth]
+    story: birth-of-erichthonius
+    says: >-
+      Athena brings Erichthonius up unknown to the other gods, wishing to make
+      him immortal. She puts him in a chest and commits it to Pandrosus,
+      daughter of Cecrops, forbidding her to open it. The sisters of Pandrosus
+      open it and see a serpent coiled about the babe; some say the serpent
+      destroyed them, others that Athena's anger drove them mad and they threw
+      themselves down from the acropolis.
+    quotes:
+      - text: "Him Athena brought up unknown to the other gods, wishing to make him immortal"
+        page: 103
+      - text: "she committed it to Pandrosus, daughter of Cecrops, forbidding her to open the chest"
+        page: 103
+      - text: "they were driven mad by reason of the anger of Athena and threw themselves down from the acropolis"
+        page: 103
+    names: [Athena, Pandrosus, Cecrops]
+
+  - id: a31
+    work: library
+    passage: "3.14.6"
+    volume: apollodorus-2
+    pages: [103, 105]
+    topics: [worship, festivals]
+    says: >-
+      Brought up by Athena herself in the precinct, Erichthonius becomes king of
+      Athens; he sets up the wooden image of Athena in the acropolis and
+      institutes the festival of the Panathenaea.
+    quotes:
+      - text: "he set up the wooden image of Athena in the acropolis"
+        page: 105
+      - text: "instituted the festival of the Panathenaea"
+        page: 105
+    names: [Athena, Erichthonius, Athens, Panathenaea]
+
+  - id: a32
+    work: library
+    passage: "3.14.7"
+    volume: apollodorus-2
+    pages: [107]
+    topics: [worship]
+    says: >-
+      Erichthonius is buried in the same precinct of Athena.
+    quotes:
+      - text: "When Erichthonius died and was buried in the same precinct of Athena"
+        page: 107
+    names: [Erichthonius, Athena]
+
+  - id: a33
+    work: library
+    passage: "3.15.1"
+    volume: apollodorus-2
+    pages: [113]
+    topics: [worship]
+    says: >-
+      When Pandion dies his sons divide the inheritance: Erechtheus gets the
+      kingdom, and Butes the priesthood of Athena and Poseidon Erechtheus.
+    quotes:
+      - text: "and Butes got the priesthood of Athena and Poseidon Erechtheus"
+        page: 113
+    names: [Pandion, Erechtheus, Butes, Athena, Poseidon Erechtheus]
+
+  - id: a34
+    work: library
+    passage: "3.15.7"
+    volume: apollodorus-2
+    pages: [127]
+    topics: [festivals]
+    says: >-
+      Aegeus celebrates at Athens the games of the Panathenian festival, in
+      which Androgeus, son of Minos, vanquishes all comers.
+    quotes:
+      - text: "celebrated the games of the Panathenian festival, in which Androgeus, son of Minos, vanquished all comers"
+        page: 127
+    names: [Aegeus, Athens, Panathenian festival, Androgeus]
+    note: >-
+      The lines do not name Athena. That Erichthonius founded the Panathenaea,
+      right after setting up her image, stands in 3.14.6.
+
+  - id: e1
+    work: epitome
+    passage: "3.2"
+    volume: apollodorus-2
+    pages: [185]
+    topics: [myth, domains]
+    story: judgement-of-paris
+    says: >-
+      Strife throws an apple as a prize of beauty for Hera, Athena and
+      Aphrodite. Hermes leads them to Alexander on Ida. Hera promises him the
+      kingdom over all men, Athena victory in war, Aphrodite the hand of Helen;
+      he decides for Aphrodite.
+    quotes:
+      - text: "Strife threw an apple as a prize of beauty to be contended for by Hera, Athena, and Aphrodite"
+        page: 185
+      - text: "Athena promised victory in war"
+        page: 185
+      - text: "And he decided in favour of Aphrodite"
+        page: 185
+    names: [Strife, Hera, Athena, Aphrodite, Hermes, Alexander, Helen]
+
+  - id: e2
+    work: epitome
+    passage: "5.6"
+    volume: apollodorus-2
+    pages: [231]
+    topics: [myth]
+    story: arms-of-achilles
+    says: >-
+      Passed over for the arms of Achilles, Ajax plans a night attack on the
+      army. Athena drives him mad and turns him, sword in hand, among the
+      cattle, which he slaughters, taking them for the Achaeans; coming to his
+      senses he kills himself.
+    quotes:
+      - text: "And Athena drove him mad, and turned him, sword in hand, among the cattle"
+        page: 231
+    names: [Ajax, Ulysses, Athena, Achaeans]
+    note: >-
+      The arms are those of Achilles (5.5, scan pages 227–229). The end of the
+      story runs into section 5.7.
+
+  - id: e3
+    work: epitome
+    passage: "5.10"
+    volume: apollodorus-2
+    pages: [237]
+    topics: [myth]
+    story: palladium
+    says: >-
+      Helenus tells that Ilium can be taken only if, among other things, the
+      Palladium, which had fallen from heaven, is stolen from Troy: while it is
+      within the walls the city cannot be taken.
+    quotes:
+      - text: "were stolen from Troy, for while it was within the walls the city could not be taken"
+        page: 237
+      - text: "if the Palladium"
+        page: 237
+    names: [Helenus, Ilium, Palladium, Troy]
+    note: >-
+      The lines do not name Athena; the origin of the Palladium stands in
+      Library 3.12.3. Helenus is named on scan page 235.
+
+  - id: e4
+    work: epitome
+    passage: "5.13"
+    volume: apollodorus-2
+    pages: [239]
+    topics: [myth]
+    story: palladium
+    says: >-
+      Ulysses enters Troy by night as a beggar and with Helen's help steals the
+      Palladium; he brings it to the ships with the aid of Diomedes.
+    quotes:
+      - text: "he with her help stole away the Palladium, and after killing many of the guards, brought it to the ships with the aid of Diomedes"
+        page: 239
+    names: [Ulysses, Diomedes, Helen, Palladium]
+    note: >-
+      The lines do not name Athena.
+
+  - id: e5
+    work: epitome
+    passage: "5.15"
+    volume: apollodorus-2
+    pages: [243, 245]
+    topics: [myth, worship]
+    story: fall-of-troy
+    says: >-
+      The Greeks engrave on the wooden horse the words "For their return home,
+      the Greeks dedicate this thankoffering to Athena".
+    quotes:
+      - text: "For their return home, the Greeks dedicate this thankoffering to Athena"
+        page: 245
+    names: [Greeks, Athena]
+
+  - id: e6
+    work: epitome
+    passage: "5.22"
+    volume: apollodorus-2
+    pages: [251]
+    topics: [myth, worship]
+    story: fall-of-troy
+    says: >-
+      The Locrian Ajax sees Cassandra clinging to the wooden image of Athena and
+      violates her; therefore, they say, the image looks to heaven.
+    quotes:
+      - text: "the Locrian Ajax, seeing Cassandra clinging to the wooden image of Athena, violated her; therefore they say that the image looks to heaven"
+        page: 251
+    names: [Locrian Ajax, Cassandra, Athena]
+
+  - id: e7
+    work: epitome
+    passage: "5.23"
+    volume: apollodorus-2
+    pages: [253, 255]
+    topics: [myth]
+    story: returns-from-troy
+    says: >-
+      When the Greeks are about to sail away from Troy, Calchas detains them,
+      saying that Athena is angry with them on account of the impiety of Ajax.
+      They would have killed Ajax, but he flees to the altar.
+    quotes:
+      - text: "they were detained by Calchas, who said that Athena was angry with them on account of the impiety of Ajax"
+        page: 255
+    names: [Calchas, Athena, Ajax]
+    note: >-
+      Ajax is the Locrian Ajax (5.22). In 6.1 (page 255) Agamemnon insists on
+      staying to sacrifice to Athena, and Menelaus on sailing.
+
+  - id: e8
+    work: epitome
+    passage: "6.5"
+    volume: apollodorus-2
+    pages: [259]
+    topics: [myth]
+    story: returns-from-troy
+    says: >-
+      Athena entreats Zeus to send a tempest against the Greeks; it meets them
+      at Tenos, and many ships founder.
+    quotes:
+      - text: "encountered a storm at Tenos; for Athena entreated Zeus to send a tempest against the Greeks; and many ships foundered"
+        page: 259
+    names: [Athena, Zeus, Tenos, Greeks]
+
+  - id: e9
+    work: epitome
+    passage: "6.6"
+    volume: apollodorus-2
+    pages: [259]
+    topics: [myth, symbols]
+    story: returns-from-troy
+    says: >-
+      Athena throws a thunderbolt at the ship of Ajax. He reaches a rock and
+      boasts that he is saved in spite of the intention of Athena; Poseidon
+      splits the rock with his trident, and Ajax falls into the sea and
+      perishes.
+    quotes:
+      - text: "And Athena threw a thunderbolt at the ship"
+        page: 259
+      - text: "declared that he was saved in spite of the intention of Athena"
+        page: 259
+    names: [Athena, Ajax, Poseidon]
+
+  - id: e10
+    work: epitome
+    passage: "6.20–22"
+    volume: apollodorus-2
+    pages: [279, 281]
+    topics: [worship]
+    says: >-
+      Three years after the Locrians have regained their country a plague visits it, and an oracle bids the
+      Locrians propitiate Athena at Ilium and send two maidens as suppliants for
+      a thousand years. The maidens do not approach the goddess, but sweep and
+      sprinkle her sanctuary, with cropped hair and in single garments.
+    quotes:
+      - text: "they received an oracle bidding them to propitiate Athena at Ilium and to send two maidens as suppliants for a thousand years"
+        page: 279
+      - text: "And they did not approach the goddess, but swept and sprinkled the sanctuary"
+        page: 279
+    names: [Locrians, Locris, Athena, Ilium, Periboea, Cleopatra]
+
+silent:
+  - topic: siblings
+    how: "She is a daughter of Zeus and Metis (Library 1.3.6); no passage speaks of a brother or sister by Metis, beyond the son whom Metis would have borne."

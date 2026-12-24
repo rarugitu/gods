@@ -1,0 +1,956 @@
+god: greek/hermes
+source: smith
+harvested: 2026-12-24
+
+# Address = headword of the article. The articles used here are signed "L. S."
+# (Leonhard Schmitz) unless the note says otherwise. `note` gives the ancient
+# authors the article names, read from the stored text; numbers in them can
+# be misread. Greek words are noise in the stored text; where a note gives
+# one, it was read on the page image (scan pages 426 and 427 of smith-2).
+search:
+  - how: "node tools/sources/find.ts greek/hermes --source smith --content text: 286 hits (275 sure, 11 to read)"
+  - how: "The article Hermes (smith-2, scan pages 425–427) was read whole. The index of passages lacks some headwords, so articles were also found by searching the stored text of the three volumes for 'surname' and 'epithet' near the name of the god"
+  - how: "Other articles were read whole or in the part that concerns him, and used only where they say something the article Hermes does not"
+coverage: partial
+unread: >-
+  Most of the hits in articles on heroes, places, artists and writers were
+  seen only as a line in the search; Mercurius belongs to roman/mercury and
+  was not read; Praxiteles, Perseus and Pan were read only where they speak
+  of the god.
+
+passages:
+  - id: hermes-1
+    passage: "Hermes"
+    volume: smith-2
+    pages: [425]
+    topics: [parents, birth, names]
+    says: >-
+      Hermes is a son of Zeus and Maia, the daughter of Atlas. He was born in
+      a cave of Mount Cyllene in Arcadia, and so he is called Atlantiades or
+      Cyllenius.
+    quotes:
+      - text: "a son of Zeus and Maia, the daughter of Atlas, wag born in a cave of Mount Cyllene in Arcadia"
+        page: 425
+      - text: "he is called Atlantiades or Cyllenius"
+        page: 425
+    names: [Hermes, Zeus, Maia, Atlas, Cyllene, Arcadia, Atlantiades, Cyllenius]
+    note: "Stored \"wag\" is was. Refs: Hom. Od. viii. 335, xiv. 435, xxiv. 1; Hymn. in Merc. 1, &c.; Ov. Met. i. 682, xiv. 291."
+
+  - id: hermes-2
+    passage: "Hermes"
+    volume: smith-2
+    pages: [425]
+    topics: [birth, variant]
+    says: >-
+      Philostratus places his birth on Olympus.
+    quotes:
+      - text: "places his birth in Olympus."
+        page: 425
+    names: [Philostratus, Olympus]
+    note: "Variant: against the cave of Cyllene (hermes-1). Ref: Philostr. Icon. i. 26."
+
+  - id: hermes-3
+    passage: "Hermes"
+    volume: smith-2
+    pages: [425]
+    topics: [myth]
+    story: theft-of-apollos-cattle
+    says: >-
+      In the first hours after his birth he escaped from his cradle, went to
+      Pieria and carried off some of the oxen of Apollo.
+    quotes:
+      - text: "In the first hours after his birth, he escaped from his cradle, went to Pieiria, and carried off some of the oxen of Apollo."
+        page: 425
+    names: [Pieria, Apollo]
+    note: "Ref: Hom. Hymn. in Merc. 17."
+
+  - id: hermes-4
+    passage: "Hermes"
+    volume: smith-2
+    pages: [425]
+    topics: [myth, variant]
+    story: theft-of-apollos-cattle
+    says: >-
+      The Iliad and the Odyssey do not tell this story, though they have
+      Hermes as a cunning thief. Other accounts place the theft later in his
+      life.
+    quotes:
+      - text: "In the Iliad and Odyssey this tradition is not mentioned, though Hermes is characterised as a cunning thief."
+        page: 425
+      - text: "refer the theft of the oxen to a more advanced period of the life of the god."
+        page: 425
+    names: [Hermes]
+    note: "Variant: against hermes-3 in the time of the theft. Refs: Il. v. 390, xxiv. 24; Apollod. iii. 10. § 2; Anton. Lib. 23."
+
+  - id: hermes-5
+    passage: "Hermes"
+    volume: smith-2
+    pages: [426]
+    topics: [myth, worship]
+    story: theft-of-apollos-cattle
+    says: >-
+      So that his footprints should not betray him he put on sandals. He drove
+      the oxen to Pylos, killed two and hid the rest in a cave. He nailed the
+      skins to a rock and offered sacrifice to the twelve gods, and so he is
+      probably called the inventor of worship and sacrifice.
+    quotes:
+      - text: "Hermes put on sandals, and drove the oxen to Pylos, where he killed two, and concealed the rest in a cave."
+        page: 426
+      - text: "he offered scrifices to the twelve gods, whence he is probably called the inventor of divine Avorship and sacrifices."
+        page: 426
+    names: [Hermes, Pylos]
+    note: "Refs: Hom. Hymn. in Merc. 75, &c., 125, &c.; Diod. i. 16; Anton. Lib."
+
+  - id: hermes-6
+    passage: "Hermes"
+    volume: smith-2
+    pages: [426]
+    topics: [myth, domains, symbols]
+    story: theft-of-apollos-cattle
+    says: >-
+      At the entrance of his cave on Cyllene he found a tortoise. He took its
+      shell, drew strings across it and so invented the lyre and the plectrum.
+      Some say it had three strings, others seven.
+    quotes:
+      - text: "he found a tortoise at the entrance of his native cave. He took the animal's shell, drew strings across it, and thus invented the lyre and plectrum."
+        page: 426
+    names: [Cyllene]
+    note: "Refs: Hom. Hymn. in Merc. 51; Diod. i. 16, v. 75; Orph. Argon. 381; Horat. Carm. i. 10. 6."
+
+  - id: hermes-7
+    passage: "Hermes"
+    volume: smith-2
+    pages: [426]
+    topics: [myth]
+    story: theft-of-apollos-cattle
+    says: >-
+      Apollo found out the thief by his power of prophecy and accused him
+      before his mother Maia, who showed him the child in the cradle. Apollo
+      took the boy to Zeus. Hermes denied the theft, but when no one believed
+      him he led Apollo to Pylos and gave the oxen back.
+    quotes:
+      - text: "She showed to the god the child in its cradle ; but Apollo took the boy before Zeus, and demanded back his oxen."
+        page: 426
+      - text: "he conducted Apollo to Pylos, and restored to him his oxen"
+        page: 426
+    names: [Apollo, Maia, Zeus, Hermes, Pylos]
+    note: ""
+
+  - id: hermes-8
+    passage: "Hermes"
+    volume: smith-2
+    pages: [426]
+    topics: [myth, symbols, domains]
+    story: theft-of-apollos-cattle
+    says: >-
+      Apollo was so charmed by the sound of the lyre that he let Hermes keep
+      the animals. Hermes then invented the syrinx, and the two became close
+      friends. Apollo gave him his golden shepherd's staff and taught him to
+      prophesy with dice, and Zeus made him his own herald and that of the
+      gods of the lower world.
+    quotes:
+      - text: "he was so charmed that he allowed Hermes to keep the animals."
+        page: 426
+      - text: "Hermes now invented the syrinx"
+        page: 426
+      - text: "Apollo presented his young friend with his own golden shepherd's staff, taught him the art of prophesying by means of dice, and Zeus made him his own herald, and also of the gods of the lower world."
+        page: 426
+    names: [Apollo, Hermes, Zeus]
+    note: "Ref: Hom. Hymn. in Merc. 514, &c."
+
+  - id: hermes-9
+    passage: "Hermes"
+    volume: smith-2
+    pages: [426]
+    topics: [myth, domains, variant]
+    story: theft-of-apollos-cattle
+    says: >-
+      In the Homeric hymn Apollo refused to teach him prophecy and sent him to
+      three sisters on Parnassus, but gave him the care of flocks and
+      pastures.
+    quotes:
+      - text: "Apollo refused to teach Hermes the art of prophecy, and referred him for it to the three sisters dwelling on Parnassus"
+        page: 426
+      - text: "he conferred upon him the office of protecting flocks and pastures"
+        page: 426
+    names: [Apollo, Hermes, Parnassus]
+    note: "Variant: against hermes-8, where Apollo teaches him to prophesy with dice. Ref: Hymn. in Merc. 533, &c., 568."
+
+  - id: hermes-10
+    passage: "Hermes"
+    volume: smith-2
+    pages: [426]
+    topics: [domains]
+    says: >-
+      His chief part in the traditions is that of herald of the gods, already
+      in the Homeric poems. As herald he is the god of skill in speech and of
+      eloquence.
+    quotes:
+      - text: "his being the herald of the gods, and in this capacity he appears even in the Homeric poems"
+        page: 426
+      - text: "he is the god of skill in the use of speech and of eloquence in general"
+        page: 426
+    names: [Hermes]
+    note: "Refs: Il. i. 333, iv. 193, vii. 279, 385, viii. 517, xi. 684; Orph. Hymn. 27. 4; Hor. Carm. i. 10. 1."
+
+  - id: hermes-11
+    passage: "Hermes"
+    volume: smith-2
+    pages: [426]
+    topics: [worship]
+    says: >-
+      Because he was a skilled speaker the tongues of sacrificed animals were
+      offered to him.
+    quotes:
+      - text: "the tongues of sacrificial animals were offered to him."
+        page: 426
+    names: []
+    note: "Refs: Aristoph. Pax, 1062; Athen. i. p. 16."
+
+  - id: hermes-12
+    passage: "Hermes"
+    volume: smith-2
+    pages: [426]
+    topics: [domains]
+    says: >-
+      He is the god of prudence and skill in dealing with people, and also of
+      cunning, fraud, perjury and the inclination to steal, though he did such
+      things with skill and even with grace.
+    quotes:
+      - text: "Hermes was also the god of prudence and skill in all the relations of social intercourse."
+        page: 426
+      - text: "even fraud, perjury, and the inclination to steal"
+        page: 426
+      - text: "always with a certain skill, dexterity, and even gracefulness."
+        page: 426
+    names: [Hermes]
+    note: "Refs: Il. xx. 35, xxiv. 282; Od. ii. 38; Hymn. in Merc. 66, 260, 383; Apollod. i. 6. § 3."
+
+  - id: hermes-13
+    passage: "Hermes"
+    volume: smith-2
+    pages: [426]
+    topics: [domains]
+    says: >-
+      He was held to be the author of many inventions: besides the lyre and
+      the syrinx, the alphabet, numbers, astronomy, music, the art of
+      fighting, gymnastics, the growing of the olive, measures and weights.
+    quotes:
+      - text: "he is said to have invented the alphabet, numbers, astronomy, music, the art of fighting, gymnastics, the cultivation of the olive tree, measures, weights, and many other things."
+        page: 426
+    names: []
+    note: "Refs: Plut. Sympos. ix. 3; Diod. v. 75; Hygin. Fab. 277."
+
+  - id: hermes-14
+    passage: "Hermes"
+    volume: smith-2
+    pages: [426]
+    topics: [myth]
+    story: ransom-of-hector
+    says: >-
+      He led Priam to Achilles to fetch the body of Hector.
+    quotes:
+      - text: "he conducted Priam to Achilles to fetch the body of Hector"
+        page: 426
+    names: [Priam, Achilles, Hector]
+    note: "Ref: Il. xxiv. 336."
+
+  - id: hermes-15
+    passage: "Hermes"
+    volume: smith-2
+    pages: [426]
+    topics: [myth]
+    story: ixion
+    says: >-
+      He tied Ixion to the wheel.
+    quotes:
+      - text: "tied Ixion to the wheel"
+        page: 426
+    names: [Ixion]
+    note: "Ref: Hygin. Fab. 62."
+
+  - id: hermes-16
+    passage: "Hermes"
+    volume: smith-2
+    pages: [426]
+    topics: [myth]
+    story: judgement-of-paris
+    says: >-
+      He led Hera, Aphrodite and Athena to Paris.
+    quotes:
+      - text: "Athena to Paris"
+        page: 426
+    names: [Aphrodite, Athena, Paris]
+    note: "\"Hera\" is stored \"Hem\". Refs: Hygin. Fab. 92; Paus. v. 19. § 1."
+
+  - id: hermes-17
+    passage: "Hermes"
+    volume: smith-2
+    pages: [426]
+    topics: [myth]
+    story: prometheus
+    says: >-
+      He fastened Prometheus to Mount Caucasus.
+    quotes:
+      - text: "fastened Prometheus to Mount Caucasus"
+        page: 426
+    names: [Prometheus, Caucasus]
+    note: "Ref: Serv. ad Virg. Eclog. vi. 42."
+
+  - id: hermes-18
+    passage: "Hermes"
+    volume: smith-2
+    pages: [426]
+    topics: [myth]
+    story: birth-of-dionysus
+    says: >-
+      He rescued Dionysus from the flames after his birth, or received him
+      from the hands of Zeus to carry him to Athamas.
+    quotes:
+      - text: "rescued Dionysus after his birth from the flames, or received him from the hands of Zeus to carry him to Athamas"
+        page: 426
+    names: [Dionysus, Zeus, Athamas]
+    note: "Refs: Apollod. iii. 4. § 3; Apollon. Rhod. iv. 1137."
+
+  - id: hermes-19
+    passage: "Hermes"
+    volume: smith-2
+    pages: [426]
+    topics: [myth]
+    story: heracles-and-the-tripod
+    says: >-
+      He sold Heracles to Omphale.
+    quotes:
+      - text: "sold Heracles to Omphale"
+        page: 426
+    names: [Heracles, Omphale]
+    note: "The article does not say why. Ref: Apollod. ii. 6. § 3."
+
+  - id: hermes-20
+    passage: "Hermes"
+    volume: smith-2
+    pages: [426]
+    topics: [myth, names]
+    story: io
+    says: >-
+      Zeus ordered him to carry off Io, who had been changed into a cow and
+      was guarded by Argus. Hierax betrayed him, and he killed Argus. From
+      this he is commonly called Argeiphontes.
+    quotes:
+      - text: "was ordered by Zeus to carry oft' lo, who was metamorphosed into a cow, and guarded by Argus ; but being betrayed by Hierax, he slew Argus."
+        page: 426
+    names: [Zeus, Io, Argus, Hierax]
+    note: "Stored \"lo\" is Io. The name is printed in Greek; spelled out in the article Argeiphontes (\"the murderer of Argus Panoptes\"). Refs: Apollod. ii. 1. § 3; Il. xxiv. 182; Ov. Met. i. 670, &c."
+
+  - id: hermes-21
+    passage: "Hermes"
+    volume: smith-2
+    pages: [426]
+    topics: [myth]
+    story: trojan-war
+    says: >-
+      In the Trojan war he was on the side of the Greeks.
+    quotes:
+      - text: "In the Trojan war Hermes was on the side of the Greeks."
+        page: 426
+    names: [Hermes]
+    note: "Ref: Il. xx. 72, &c."
+
+  - id: hermes-22
+    passage: "Hermes"
+    volume: smith-2
+    pages: [426]
+    topics: [domains]
+    says: >-
+      He also serves Zeus as charioteer and cupbearer.
+    quotes:
+      - text: "he is also the charioteer and cupbearer."
+        page: 426
+    names: [Zeus]
+    note: "Refs: Hom. Od. i. 143, Il. xxiv. 178, 440, Hymn. in Cer. 380."
+
+  - id: hermes-23
+    passage: "Hermes"
+    volume: smith-2
+    pages: [426]
+    topics: [domains, names]
+    says: >-
+      He leads dreams, which Zeus sends, to men, and he can send refreshing
+      sleep or take it away.
+    quotes:
+      - text: "the god who had it in his power to send refreshing sleep or to take it away."
+        page: 426
+    names: [Zeus, Hermes]
+    note: "The title is printed in Greek; on the page image hegetor oneiron, leader of dreams. Refs: Hymn. in Merc. 14; Il. ii. 26, xxiv. 343, &c."
+
+  - id: hermes-24
+    passage: "Hermes"
+    volume: smith-2
+    pages: [426]
+    topics: [domains, names]
+    says: >-
+      An important duty of his was to lead the shades of the dead from the
+      upper into the lower world.
+    quotes:
+      - text: "Another important function of Hermes was to conduct the shades of the dead from the upper into the lower world"
+        page: 426
+    names: [Hermes]
+    note: "The titles are printed in Greek; on the page image psychopompos, nekropompos, psychagogos. Refs: Hom. Od. xxiv. 1, 9; Hymn. in Cer. 379, &c.; Diog. Laert. viii. 31; Hygin. Fab. 251."
+
+  - id: hermes-25
+    passage: "Hermes"
+    volume: smith-2
+    pages: [426]
+    topics: [domains, names, worship]
+    says: >-
+      He was the god of roads: he protected travellers and punished those who
+      refused to help a traveller who had lost the way. The Athenian generals
+      sacrificed to him as Hegemonius or Agetor when they set out on a
+      campaign.
+    quotes:
+      - text: "the god of roads, who protected travellers, and punished those who refused to assist travellers who had mistaken their way."
+        page: 426
+      - text: "the Athenian generals, on setting out on an expedition, offered sacrifices to Hermes, sumamed Hegemonius, or Agetor"
+        page: 426
+    names: [Hermes, Hegemonius, Agetor]
+    note: "Refs: Il. vii. 277, &c.; Theocrit. xxv. 5; Aristoph. Plut. 1159."
+
+  - id: hermes-26
+    passage: "Hermes"
+    volume: smith-2
+    pages: [426, 427]
+    topics: [domains, worship, names]
+    says: >-
+      He was held to further dealings and commerce among men. Many statues of
+      him stood on roads, at doors and at gates.
+    quotes:
+      - text: "he was the promoter of social intercourse and of commerce among men"
+        page: 426
+      - text: "numerous statues of the god were erected on roads, at doors and gates"
+        page: 427
+    names: []
+    note: "The by-names as god of commerce are printed in Greek; on the page image diemporos, empolaios, palinkapelos, kerdemporos, agoraios. Refs: Aristoph. Plut. 1155; Paus. i. 15. § 1, ii. 9. § 7, iii. 11. § 8."
+
+  - id: hermes-27
+    passage: "Hermes"
+    volume: smith-2
+    pages: [427]
+    topics: [domains, worship]
+    says: >-
+      He is the god of gain and riches, above all of sudden and unexpected
+      riches. As giver of good luck he watched over the game of dice: the
+      players threw an olive leaf on the dice and drew this leaf first.
+    quotes:
+      - text: "the god of gain and riches, especially of sudden and unexpected riches"
+        page: 427
+      - text: "those who played it threw an olive leaf upon the dice, and first drew this leaf."
+        page: 427
+    names: [Hermes]
+    note: "Refs: Hom. Il. vii. 183; Aristoph. Pax, 365."
+
+  - id: hermes-28
+    passage: "Hermes"
+    volume: smith-2
+    pages: [427]
+    topics: [domains, worship]
+    says: >-
+      He protects sacrificial animals and was believed to make sheep more
+      fertile. For this shepherds above all worshipped him, and he is named
+      together with Pan and the Nymphs.
+    quotes:
+      - text: "was believed in particular to increase the fertility of sheep."
+        page: 427
+      - text: "he was especially worshipped by shepherds, and is mentioned in connection with Pan and the Nymphs."
+        page: 427
+    names: [Pan, Nymphs]
+    note: "Refs: Hymn. in Merc. 567, &c.; Il. xiv. 490, xvi. 180, &c.; Hes. Theog. 444; Od. xiv. 435."
+
+  - id: hermes-29
+    passage: "Hermes"
+    volume: smith-2
+    pages: [427]
+    topics: [domains, other]
+    says: >-
+      The writer sees in this a remnant of the old Arcadian religion, in which
+      he was the god who made the earth fruitful.
+    quotes:
+      - text: "the fertilising god of the earth, who conferred his blessings on man"
+        page: 427
+    names: [Arcadia]
+    note: "The writer's opinion."
+
+  - id: hermes-30
+    passage: "Hermes"
+    volume: smith-2
+    pages: [427]
+    topics: [domains, appearance]
+    says: >-
+      He was the patron of all the gymnastic games of the Greeks. This idea
+      seems late, for Homer has no trace of it. Later artists took their ideal
+      of him from the gymnasium and showed him as a youth with beautiful,
+      evenly developed limbs.
+    quotes:
+      - text: "the patron of all the gymnastic games of the Greeks. This idea seems to be of late origin"
+        page: 427
+      - text: "represented him as a youth whose limbs were beautifully and harmoniously developed by gymnastic exercises."
+        page: 427
+    names: []
+    note: "Refs: Pind. Nem. x. 53, Pyth. ii. 10, Isthm. i. 60; Aristoph. Plut. 1161. The writer adds that Athens seems to have been the first place to worship him so."
+
+  - id: hermes-31
+    passage: "Hermes"
+    volume: smith-2
+    pages: [427]
+    topics: [worship]
+    says: >-
+      The oldest seat of his worship is Arcadia, where he was born and where
+      Lycaon, son of Pelasgus, is said to have built him the first temple.
+      From there it came to Athens and spread through all Greece.
+    quotes:
+      - text: "The most ancient seat of his worship is Arcadia, the land of his birth, where Lycaon, the son of Pelasgus, is said to have built to him the first temple."
+        page: 427
+      - text: "his worship was carried to Athens, and ultimately spread through all Greece."
+        page: 427
+    names: [Arcadia, Lycaon, Pelasgus, Athens, Greece]
+    note: "Ref: Hygin. Fab. 225."
+
+  - id: hermes-32
+    passage: "Hermes"
+    volume: smith-2
+    pages: [427]
+    topics: [festivals]
+    says: >-
+      The festivals held in his honour were called Hermaea.
+    quotes:
+      - text: "The festivals celebrated in his honour were called"
+        page: 427
+    names: [Hermaea]
+    note: "The name is printed in Greek; read from the stored letters as Hermaia. The article sends the reader to the Dictionary of Antiquities."
+
+  - id: hermes-33
+    passage: "Hermes"
+    volume: smith-2
+    pages: [427]
+    topics: [symbols]
+    says: >-
+      The palm tree, the tortoise, the number four and several kinds of fish
+      were sacred to him.
+    quotes:
+      - text: "the palm tree, the tortoise, the number four, and several kinds of fish"
+        page: 427
+    names: []
+    note: "Refs for this and hermes-34: Paus. vii. 22. § 2; Aristoph. Plut. 1121, 1144; Hom. Od. xiv. 435, xix. 397; Athen. i. p. 16."
+
+  - id: hermes-34
+    passage: "Hermes"
+    volume: smith-2
+    pages: [427]
+    topics: [worship]
+    says: >-
+      Incense, honey, cakes, pigs and above all lambs and young goats were
+      sacrificed to him.
+    quotes:
+      - text: "incense, honey, cakes, pigs, and especially lambs and young goats."
+        page: 427
+    names: []
+    note: ""
+
+  - id: hermes-35
+    passage: "Hermes"
+    volume: smith-2
+    pages: [427]
+    topics: [symbols, appearance]
+    says: >-
+      One of his marks is a travelling hat with a broad brim, which in later
+      times was given two small wings; sometimes the wings grow from his hair.
+    quotes:
+      - text: "travelling hat, with a broad brim, which in later times was adorned with two little wings"
+        page: 427
+    names: [Hermes]
+    note: ""
+
+  - id: hermes-36
+    passage: "Hermes"
+    volume: smith-2
+    pages: [427]
+    topics: [symbols, appearance]
+    says: >-
+      Another is the staff. In Homer it is a magic staff with which he closes
+      and opens the eyes of mortals. By the Homeric hymn and Apollodorus he
+      had it from Apollo. The writer thinks that two staves were later made
+      into one, a herald's staff and a magic one. Later artists changed the
+      white ribbons of the herald's staff into two serpents and added a pair
+      of wings.
+    quotes:
+      - text: "the magic staff by means of which he closes and opens the eyes of mortals"
+        page: 427
+      - text: "The white ribbons with which the herald's staff was originally surrounded were changed by later artists into two serpents"
+        page: 427
+      - text: "further adorned with a pair of wings"
+        page: 427
+    names: [Apollo]
+    note: "Refs: Il. vii. 277, xviii. 505; Lucian, Dial. Deor. vii. 5; Virg. Aen. iv. 242, &c.; Macrob. Sat. i. 19."
+
+  - id: hermes-37
+    passage: "Hermes"
+    volume: smith-2
+    pages: [427]
+    topics: [symbols, appearance]
+    says: >-
+      His golden sandals carried him over land and sea as fast as the wind.
+      Homer nowhere says that they had wings; artists put wings at his ankles
+      to show their speed. Sometimes he holds a purse.
+    quotes:
+      - text: "They were beautiful and golden, and carried the god across land and sea with the rapidity of wind ; but Homer no where says or suggests that they were provided with wings."
+        page: 427
+      - text: "Hermes sometimes holds a purse in his hands."
+        page: 427
+    names: [Hermes, Homer]
+    note: "Refs: Orph. Hymn. xxvii. 4; Ov. Met. xi. 312."
+
+  - id: agetor-1
+    passage: "Agetor"
+    volume: smith-1
+    pages: [89]
+    topics: [names, worship]
+    says: >-
+      As Agetor, who leads the souls of men to the lower world, he had a
+      statue at Megalopolis.
+    quotes:
+      - text: "to Hermes, who conducts the souls of men to the lower world. Under this name Hermes had a statue at Megalopolis."
+        page: 89
+    names: [Agetor, Hermes, Megalopolis]
+    note: "Ref: Paus. viii. 31. § 4. The article Hermes gives the name another setting (hermes-25)."
+
+  - id: agoraea-1
+    passage: "Agoraea"
+    volume: smith-1
+    pages: [93]
+    topics: [names, domains]
+    says: >-
+      Agoraeus is an epithet of several gods who protected the assemblies of
+      the people in the agora. For Hermes, as the god of commerce, it seems to
+      point to the agora as the market-place.
+    quotes:
+      - text: "As Hermes was the god of commerce, this surname seems to have reference to the"
+        page: 93
+    names: [Agoraeus, Hermes]
+    note: "The headword reads \"Agoraea and Agoraeus\". The last word, agora, is printed in Greek. Refs: Paus. i. 15. § 1, ii. 9. § 7, ix. 17. § 1."
+
+  - id: cyllenius-1
+    passage: "Cyllenius"
+    volume: smith-1
+    pages: [928]
+    topics: [names, worship]
+    says: >-
+      He has the surname Cyllenius from Mount Cyllene in Arcadia, where he had
+      a temple, or because Maia bore him on that mountain.
+    quotes:
+      - text: "which he derived from mount Cyllene in Arcadia, where he had a temple"
+        page: 928
+    names: [Cyllenius, Hermes, Cyllene, Arcadia, Maia]
+    note: "The headword is stored \"CYLLE'NlijS\". Refs: Paus. viii. 17. § 1; Virg. Aen. viii. 139, &c."
+
+  - id: eriunius-1
+    passage: "Eriunius"
+    volume: smith-2
+    pages: [64]
+    topics: [names, domains]
+    says: >-
+      Eriunius, "the giver of good fortune", is a surname of Hermes and is
+      also used in place of his name.
+    quotes:
+      - text: "the giver of good fortune, occurs as a surname of Hermes, but is also used as a proper name instead of Hermes."
+        page: 64
+    names: [Eriunius, Hermes]
+    note: "Refs: Hom. Il. xxiv. 440, 457, Od. viii. 322; Aristoph. Ran. 1143."
+
+  - id: imbramus-1
+    passage: "Imbramus"
+    volume: smith-2
+    pages: [585]
+    topics: [names, worship]
+    says: >-
+      Imbramus is a surname of Hermes, connected with a Hermes of the islands
+      Lemnos, Imbros and Samothrace. A coin of Imbros shows him with a bowl
+      and a knotty staff.
+    quotes:
+      - text: "He is seen on a coin of Imbros, with a patera and a knotty staff."
+        page: 585
+    names: [Imbramus, Hermes, Lemnos, Imbros, Samothrace]
+    note: "The link is Welcker's (Trilogie, p. 217). Refs: Eustath. ad Dionys. Per. 524; Steph. Byz."
+
+  - id: promachus-1
+    passage: "Promachus"
+    volume: smith-3
+    pages: [556]
+    topics: [names, worship]
+    says: >-
+      At Tanagra he had the surname Promachus, "the champion".
+    quotes:
+      - text: "the champion"
+        page: 556
+      - text: "of Hermes at Tanagra"
+        page: 556
+    names: [Promachus, Hermes, Tanagra]
+    note: "Ref: Paus. ix. 22. § 2."
+
+  - id: nomius-1
+    passage: "Nomius"
+    volume: smith-2
+    pages: [1221]
+    topics: [names, domains]
+    says: >-
+      Nomius is a surname of gods who protect pastures and shepherds, among
+      them Hermes, Apollo, Pan and Aristaeus.
+    quotes:
+      - text: "a surname of divinities protecting the pastures and shepherds"
+        page: 1221
+    names: [Nomius, Hermes, Apollo, Pan, Aristaeus]
+    note: "Refs: Aristoph. Thesmoph. 983; Anthol. Palat. ix. 217; Callim. Hymn. in Apoll. 47."
+
+  - id: maia-1
+    passage: "Maia"
+    volume: smith-2
+    pages: [919]
+    topics: [parents, birth]
+    says: >-
+      His mother Maia, daughter of Atlas and Pleione, was the eldest of the
+      Pleiades. She bore him to Zeus in a grotto of Mount Cyllene.
+    quotes:
+      - text: "was the eldest of the Pleiades, and in a grotto of mount Cyllene in Arcadia she became by Zeus the mother of Hermes."
+        page: 919
+    names: [Maia, Atlas, Pleione, Pleiades, Zeus, Hermes, Cyllene]
+    note: "Refs: Hom. Od. xiv. 435, Hymn. in Merc. 3; Hes. Theog. 938; Apollod. iii. 10. § 2."
+
+  - id: battus-1
+    passage: "Battus"
+    volume: smith-1
+    pages: [494]
+    topics: [myth]
+    story: theft-of-apollos-cattle
+    says: >-
+      Battus, a shepherd of Neleus, saw Hermes drive off the cattle stolen
+      from Apollo and swore to keep it secret for a reward. Hermes did not
+      trust him. He came back in another shape and offered him a present to
+      tell, and Battus told all he knew. Hermes touched him with his staff and
+      changed him into a stone.
+    quotes:
+      - text: "saw Hermes driving away the cattle he had stolen from Apollo."
+        page: 494
+      - text: "Hermes touched him with his staff, and changed him into a stone."
+        page: 494
+    names: [Battus, Neleus, Hermes, Apollo]
+    note: "Refs: Ovid, Met. ii. 688, &c.; Anton. Lib. 22."
+
+  - id: agraulos-1
+    passage: "Agraulos"
+    volume: smith-1
+    pages: [93]
+    topics: [myth, consorts]
+    story: herse-and-agraulos
+    says: >-
+      Hermes came to Athens during the Panathenaea and fell in love with
+      Herse, daughter of Cecrops. Athena made her sister Agraulos jealous, and
+      Agraulos tried to keep the god out of Herse's house. In anger he changed
+      her into a stone.
+    quotes:
+      - text: "Hermes came to Athens during the celebration of the Panathenaea, and fell in love with Herse."
+        page: 93
+      - text: "he changed Agraulos into a stone."
+        page: 93
+    names: [Hermes, Athens, Panathenaea, Herse, Athena, Agraulos]
+    note: "Ref: Ovid, Met. ii. 710, &c."
+
+  - id: pandora-1
+    passage: "Pandora"
+    volume: smith-3
+    pages: [123]
+    topics: [myth]
+    story: pandora
+    says: >-
+      When the first woman was made, Hermes gave her boldness and cunning, and
+      he took her to Epimetheus.
+    quotes:
+      - text: "Hermes gave her boldness and cunning"
+        page: 123
+      - text: "Hermes took her to Epimetheus"
+        page: 123
+    names: [Hermes, Pandora, Epimetheus]
+    note: "Ref: Hes. Op. et Dies, 50, &c."
+
+  - id: perseus-1
+    passage: "Perseus"
+    volume: smith-3
+    pages: [217]
+    topics: [myth]
+    story: perseus-and-medusa
+    says: >-
+      When Perseus went out against Medusa, Hermes gave him a sickle and
+      Athena a mirror.
+    quotes:
+      - text: "Hermes with a sickle, and Athena with a mirror"
+        page: 217
+    names: [Hermes, Athena, Perseus]
+    note: "Refs: Hes. Scut. Herc. 220, 222; Eurip. Elect. 460; Hygin. Poet. Astr. ii. 12."
+
+  - id: pan-1
+    passage: "Pan"
+    volume: smith-3
+    pages: [118]
+    topics: [children, consorts]
+    says: >-
+      Pan is described as a son of Hermes: by the daughter of Dryops, by
+      Callisto, by Oeneis or Thymbris, or by Penelope, whom Hermes visited in
+      the shape of a ram.
+    quotes:
+      - text: "a son of Hermes by the daughter of Dryops"
+        page: 118
+      - text: "as the son of Hermes by Penelope, whom the god visited in the shape of a ram"
+        page: 118
+    names: [Pan, Hermes, Dryops, Callisto, Oeneis, Thymbris, Penelope]
+    note: "Other traditions give Pan other fathers. Refs: Hom. Hymn. vii. 34; Herod. ii. 145; Apollod. i. 4. § 1."
+
+  - id: hermaphroditus-1
+    passage: "Hermaphroditus"
+    volume: smith-2
+    pages: [422]
+    topics: [children, consorts]
+    says: >-
+      Hermaphroditus was a son of Hermes and Aphrodite in a tradition in Ovid.
+      His name is made up of theirs. The nymph of the well Salmacis embraced
+      him while he bathed, and the gods joined the two bodies in one.
+    quotes:
+      - text: "The name is compounded of Hermes and Aphrodite"
+        page: 422
+      - text: "he was a son of Hermes and Aphrodite"
+        page: 422
+    names: [Hermaphroditus, Hermes, Aphrodite, Salmacis]
+    note: "Refs: Ov. Met. iv. 285, &c.; Hygin. Fab. 271."
+
+  - id: autolycus-1
+    passage: "Autolycus"
+    volume: smith-1
+    pages: [464]
+    topics: [children, consorts]
+    says: >-
+      Autolycus was a son of Hermes, or of Daedalion, by Chione, Philonis or
+      Telauge. He was famous for his cunning and his oaths, and was the father
+      of Anticleia, the mother of Odysseus.
+    quotes:
+      - text: "A son of Hermes or Daedalion by Chione, Philonis, or Telauge."
+        page: 464
+      - text: "was renowned among men for his cunning and oaths."
+        page: 464
+    names: [Autolycus, Hermes, Daedalion, Chione, Anticleia, Odysseus]
+    note: "Refs: Apollod. i. 9. § 16; Hygin. Fab. 201; Hom. Od. xix. 394, &c."
+
+  - id: cephalus-1
+    passage: "Cephalus"
+    volume: smith-1
+    pages: [685]
+    topics: [children, consorts]
+    says: >-
+      Cephalus was a son of Hermes and Herse. Eos carried him off.
+    quotes:
+      - text: "A son of Hermes and Herse, was carried off by Eos"
+        page: 685
+    names: [Cephalus, Hermes, Herse, Eos]
+    note: "The article notes that Hyginus makes his mother Creusa. Refs: Apollod. iii. 14. § 3; Hygin. Fab. 160, 270."
+
+  - id: myrtilus-1
+    passage: "Myrtilus"
+    volume: smith-2
+    pages: [1146]
+    topics: [children]
+    says: >-
+      Myrtilus, charioteer of king Oenomaus of Elis, was a son of Hermes by
+      Cleobule, Clytia, Phaetusa or Myrto. When Pelops had thrown him into the
+      sea, his father set him among the stars as the charioteer. At Pheneus
+      his tomb was shown behind the temple of Hermes.
+    quotes:
+      - text: "a son of Hermes by Cleobule, or by Clytia"
+        page: 1146
+      - text: "His father placed him among the stars as auriga."
+        page: 1146
+    names: [Myrtilus, Hermes, Cleobule, Clytia, Oenomaus, Pelops, Pheneus]
+    note: "Refs: Paus. viii. 14. § 7, 8; Hygin. Fab. 84, Poet. Astr. ii. 13."
+
+  - id: daphnis-1
+    passage: "Daphnis"
+    volume: smith-1
+    pages: [957]
+    topics: [children, consorts]
+    says: >-
+      Daphnis, a Sicilian shepherd to whom the invention of pastoral poetry is
+      ascribed, is called a son of Hermes by a nymph, or only the beloved of
+      Hermes.
+    quotes:
+      - text: "He is called a son of Hermes by a nymph"
+        page: 957
+      - text: "or merely the beloved of Hermes."
+        page: 957
+    names: [Daphnis, Hermes]
+    note: "Refs: Diod. iv. 84; Aelian, V. H. x. 18."
+
+  - id: evander-1
+    passage: "Evander"
+    volume: smith-2
+    pages: [73]
+    topics: [children]
+    says: >-
+      Evander, who led settlers from Pallantium in Arcadia to Italy about
+      sixty years before the Trojan war, was a son of Hermes by an Arcadian
+      nymph.
+    quotes:
+      - text: "A son of Hermes by an Arcadian nymph, a daughter of Ladon"
+        page: 73
+    names: [Evander, Hermes, Ladon]
+    note: "The mother is called Themis or Nicostrata, and by the Romans Carmenta or Tiburtis. Refs: Paus. viii. 43. § 2; Dionys. A. R. i. 31."
+
+  - id: aesculapius-1
+    passage: "Aesculapius"
+    volume: smith-1
+    pages: [62, 63]
+    topics: [myth, variant]
+    story: coronis
+    says: >-
+      When the body of Coronis was to be burnt, Hermes, according to some,
+      saved the child Aesculapius from the flames and took him to Cheiron.
+      Others say that Apollo did it.
+    quotes:
+      - text: "saved tho child (Aesculapius) from the"
+        page: 63
+    names: [Coronis, Hermes, Aesculapius, Cheiron, Apollo]
+    note: "Variant within the article: Apollo or Hermes saves the child."
+
+  - id: hippolytus-1
+    passage: "Hippolytus"
+    volume: smith-2
+    pages: [504]
+    topics: [myth]
+    story: gigantomachy
+    says: >-
+      Hermes killed the giant Hippolytus.
+    quotes:
+      - text: "One of the giants who was killed by Hermes."
+        page: 504
+    names: [Hippolytus, Hermes]
+    note: "Ref: Apollod. i. 6. § 2."
+
+  - id: praxiteles-1
+    passage: "Praxiteles"
+    volume: smith-3
+    pages: [533]
+    topics: [appearance]
+    says: >-
+      Praxiteles made a marble group of Hermes carrying the infant Dionysus.
+    quotes:
+      - text: "Hermes carrying the infant Dionysus"
+        page: 533
+    names: [Hermes, Dionysus, Praxiteles]
+    note: "Not signed by L. S. in the part read. Ref: Paus. v. 17. § 1. The article knows copies only on a relief and a vase."
+
+silent:
+  - topic: siblings
+    how: "The articles read name no brother or sister as such; Apollo is his friend in hermes-8."

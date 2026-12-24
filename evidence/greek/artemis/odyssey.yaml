@@ -1,0 +1,218 @@
+god: greek/artemis
+source: odyssey
+harvested: 2026-12-24
+
+search:
+  - how: "node tools/sources/find.ts greek/artemis --source odyssey --content text: 17 hits (odyssey-1 and odyssey-2), every one read in context"
+  - how: "One passage that names her only as 'the keen-sighted archer goddess' was found while reading: 11.198–199"
+  - how: "Not kept: 17.37 and 19.54, where Penelope is 'like unto Artemis or golden Aphrodite'"
+  - how: "Lines inside a page were counted on the facing Greek page of the stored text"
+coverage: full
+unread: ""
+
+passages:
+  - id: o1
+    passage: "4.120–122"
+    volume: odyssey-1
+    pages: [139]
+    topics: [symbols, appearance]
+    says: >-
+      Helen comes from her chamber like Artemis of the golden arrows.
+    quotes:
+      - text: "Helen, like Artemis of the golden arrows"
+        page: 139
+    names: [Artemis of the golden arrows]
+    note: "A footnote of the editor discusses the Greek word, which commonly means 'distaff' (edition-notes)."
+
+  - id: o2
+    passage: "5.121–124"
+    volume: odyssey-1
+    pages: [203]
+    topics: [myth, symbols]
+    story: orion
+    says: >-
+      When rosy-fingered Dawn took Orion to herself, the gods begrudged her,
+      till in Ortygia chaste Artemis assailed him with her gentle shafts and
+      slew him.
+    quotes:
+      - text: "when rosy-fingered Dawn took to herself Orion, ye gods that live at ease begrudged her, till in Ortygia chaste Artemis"
+        page: 203
+      - text: "shafts and slew him"
+        page: 203
+    names: [chaste Artemis, Dawn, Orion, Ortygia]
+    note: "Calypso speaks to Hermes. The edition calls her 'of the golden throne', printed 'threne' in the stored text."
+
+  - id: o3
+    passage: "6.102–109"
+    volume: odyssey-1
+    pages: [237, 239]
+    topics: [domains, appearance, parents, other]
+    says: >-
+      Artemis, the archer, roves over the ridges of Taygetus or Erymanthus,
+      joying in the pursuit of boars and swift deer. The wood-nymphs, the
+      daughters of Zeus, sport with her, and Leto is glad at heart. High above
+      them all she holds her head, and is easily known, though all are fair.
+    quotes:
+      - text: "Artemis, the archer, roves"
+        page: 237
+      - text: "over the mountains, along the ridges of lofty Taygetus or Erymanthus, joying in the pursuit of boars and"
+        page: 237
+      - text: "swift deer, and with her sport the wood-nymphs, the daughters of Zeus who bears the aegis, and Leto is glad at heart"
+        page: 239
+      - text: "high above them all Artemis holds her head and brows, and easily may she be known, though all are fair"
+        page: 239
+    names: ["Artemis, the archer", Leto, wood-nymphs, Taygetus, Erymanthus]
+    note: "A comparison: so Nausicaa shines among her handmaidens. The passage does not say outright that Leto is her mother; the Homeric Hymns do (3.14–15, evidence/greek/artemis/homeric-hymns.yaml, hr2)."
+
+  - id: o4
+    passage: "6.149–152"
+    volume: odyssey-1
+    pages: [241]
+    topics: [parents, appearance]
+    says: >-
+      Odysseus tells Nausicaa that, if she is a goddess, he likens her most to
+      Artemis, the daughter of great Zeus, in comeliness, stature and form.
+    quotes:
+      - text: "daughter of great Zeus, do"
+        page: 241
+      - text: "liken thee most nearly in comeliness and in stature and in form"
+        page: 241
+    names: ["Artemis, the daughter of great Zeus"]
+    note: "The stored text prints a stray mark before the name Artemis and '1]' for 'I' between the quotes."
+
+  - id: o5
+    passage: "11.170–173"
+    volume: odyssey-1
+    pages: [421]
+    topics: [domains, symbols]
+    says: >-
+      In the house of Hades Odysseus asks his mother whether a long disease
+      killed her or the archer Artemis with her gentle shafts.
+    quotes:
+      - text: "Artemis, assail thee with her gentle shafts, and slay thee"
+        page: 421
+    names: ["the archer, Artemis"]
+    note: "Odysseus speaks to his mother."
+
+  - id: o5a
+    passage: "11.198–203"
+    volume: odyssey-1
+    pages: [423]
+    topics: [domains, symbols, names]
+    says: >-
+      His mother answers that neither the keen-sighted archer goddess with her
+      gentle shafts nor any disease took her life, but longing for him.
+    quotes:
+      - text: "goddess assail me in my halls with her gentle shafts"
+        page: 423
+    names: [keen-sighted archer goddess]
+    note: "The archer goddess is Artemis (11.172, scan page 421)."
+
+  - id: o6
+    passage: "11.321–325"
+    volume: odyssey-1
+    pages: [431]
+    topics: [myth]
+    story: theseus-and-ariadne
+    says: >-
+      Theseus wanted to bring Ariadne, the daughter of Minos, from Crete to
+      Athens, but had no joy of her: Artemis slew her first in sea-girt Dia
+      because of the witness of Dionysus.
+    quotes:
+      - text: "Theseus was fain to bear from Crete to the hill of sacred Athens; but he had no joy of her, for ere that Artemis slew her in sea-girt Dia because of the"
+        page: 431
+      - text: "witness of Dionysus"
+        page: 431
+    names: [Artemis, Ariadne, Theseus, Minos, Dionysus, Dia]
+    note: "Odysseus tells whom he saw in the house of Hades. The poem does not say what Dionysus bore witness to."
+
+  - id: o7
+    passage: "15.407–411"
+    volume: odyssey-2
+    pages: [117]
+    topics: [domains, symbols]
+    says: >-
+      On the isle Syria there is no famine and no sickness; when men grow old,
+      Apollo of the silver bow comes with Artemis and slays them with his
+      gentle shafts.
+    quotes:
+      - text: "Apollo, of the silver bow, comes with Artemis, and assails them with his gentle shafts, and slays them"
+        page: 117
+    names: [Artemis, "Apollo, of the silver bow", Syria]
+    note: "The swineherd Eumaeus speaks to Odysseus."
+
+  - id: o8
+    passage: "15.477–481"
+    volume: odyssey-2
+    pages: [121]
+    topics: [domains, other]
+    says: >-
+      On the seventh day at sea Artemis, the archer, smote the Phoenician
+      woman who had stolen the child Eumaeus from his father's house, and she
+      fell into the hold like a sea bird.
+    quotes:
+      - text: "then Artemis, the archer, smote the woman, and she fell with a thud into the hold, as a sea bird plunges"
+        page: 121
+    names: ["Artemis, the archer"]
+    note: "Eumaeus speaks to Odysseus. The poem does not say that she was punished."
+
+  - id: o9
+    passage: "18.202–205"
+    volume: odyssey-2
+    pages: [223]
+    topics: [domains, names]
+    says: >-
+      Penelope wakes from a soft sleep and wishes that pure Artemis would now
+      give her so soft a death.
+    quotes:
+      - text: "Would that pure Artemis would even now give so soft a death"
+        page: 223
+    names: [pure Artemis]
+    note: "Penelope speaks."
+
+  - id: o10
+    passage: "20.60–82"
+    volume: odyssey-2
+    pages: [291, 293]
+    topics: [worship, parents, domains, symbols, names]
+    says: >-
+      Penelope prays first of all to Artemis, mighty goddess, daughter of
+      Zeus, to fix her arrow in her breast and take her life, so that she may
+      go beneath the earth with Odysseus before her mind.
+    quotes:
+      - text: "Artemis, mighty goddess, daughter of Zeus, would that now thou wouldest fix thy arrow in my breast and take away my life even in this hour"
+        page: 291
+      - text: "Artemis would smite me, so that with Odysseus before my mind I might even pass beneath the hateful earth"
+        page: 293
+    names: ["Artemis, mighty goddess, daughter of Zeus", fair-tressed Artemis]
+    note: "Penelope speaks."
+
+  - id: o11
+    passage: "20.66–78"
+    volume: odyssey-2
+    pages: [291]
+    topics: [myth, domains]
+    story: daughters-of-pandareus
+    says: >-
+      To the orphaned daughters of Pandareus chaste Artemis gave stature, as
+      Here gave them beauty and wisdom and Athene skill in handiwork; later
+      the spirits of the storm snatched them away.
+    quotes:
+      - text: "chaste Artemis gave them stature"
+        page: 291
+    names: [chaste Artemis, Here, Athene, Aphrodite, Pandareus]
+    note: "Penelope speaks, praying to Artemis."
+
+silent:
+  - topic: siblings
+    how: "She comes with Apollo at 15.410, but no passage calls them brother and sister."
+  - topic: birth
+    how: "No hit tells of her birth. Ortygia is only the place where Orion dies (5.123)."
+  - topic: consorts
+    how: "No hit gives her a husband or a lover; she is 'chaste' (5.123, 20.71) and 'pure' (18.202)."
+  - topic: children
+    how: "No hit gives her a child."
+  - topic: festivals
+    how: "No hit names a festival, a temple or a sacrifice of hers; only Penelope's prayer (20.60–65)."
+  - topic: variant
+    how: "The passages do not disagree with each other."

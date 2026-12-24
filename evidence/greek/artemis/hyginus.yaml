@@ -1,0 +1,460 @@
+god: greek/artemis
+source: hyginus
+harvested: 2026-12-24
+
+# Latin with no listed translation: `says` is the harvester's own English
+# summary and uses the names Hyginus has (Diana, Latona, Jupiter, Vulcan).
+# `names` gives the printed forms with the recognition errors undone; they
+# were not compared with the page images. Quotes are as stored.
+search:
+  - how: "node tools/sources/find.ts greek/artemis --source hyginus --content text: 52 hits, all under forms shared with roman/diana (Diana, Dianae, Dianam); all read in context, each fable in which the goddess acts from its heading to its end"
+  - how: "The text pages (scan pages 71–215) were searched a second time for divided or misread forms of the name and for her by-names in the text"
+  - how: "Read and not kept: Medea posing as a priestess of Diana (fabulae 24 to 27), Hilaira as her priestess (fabulae 80), Helen taken from her temple (fabulae 79), where the goddess does not act. Hits in the critical apparatus are the editor's words and are not harvested"
+coverage: full
+unread: ""
+
+passages:
+  - id: g1
+    work: genealogies
+    passage: "p. 12"
+    volume: hyginus
+    pages: [74]
+    topics: [parents, siblings]
+    says: >-
+      From Jupiter and Latona, Apollo and Diana.
+    quotes:
+      - text: "ex love et Latona Apollo et Diana"
+        page: 74
+    names: [Diana, Apollo, Iove, Latona]
+    note: "Stored \"love\" is Iove."
+
+  - id: f140
+    work: fabulae
+    passage: "140 p. 18"
+    volume: hyginus
+    pages: [80]
+    topics: [birth, myth, symbols]
+    story: birth-of-apollo-and-artemis
+    says: >-
+      Pursued by Python, Latona was brought to the island later called Delos,
+      and holding an olive tree she bore Apollo and Diana. Vulcan gave them
+      arrows as a gift.
+    quotes:
+      - text: "ibi Latona oleam tenens parit ÀpoUinem et Dianam, quibus Vulcanus sagittas dedit donum."
+        page: 80
+    names: [Latona, Apollinem, Dianam, Vulcanus]
+    note: "The whole story is in apollo/hyginus f140b; told again in fabulae 53."
+
+  - id: f146
+    work: fabulae
+    passage: "146 p. 20"
+    volume: hyginus
+    pages: [82]
+    topics: [myth]
+    story: abduction-of-persephone
+    says: >-
+      Proserpina was picking flowers on Mount Etna with Venus, Diana and
+      Minerva when Pluto carried her off.
+    quotes:
+      - text: "Proserpina dum flores cum Venere et Diana et Minerva legit"
+        page: 82
+    names: [Diana, Proserpina, Venere, Minerva]
+    note: ""
+
+  - id: f150
+    work: fabulae
+    passage: "150 p. 25"
+    volume: hyginus
+    pages: [87]
+    topics: [myth, variant]
+    story: titanomachy
+    says: >-
+      When the Titans tried to climb into heaven, Jupiter with Minerva, Apollo
+      and Diana threw them down into Tartarus.
+    quotes:
+      - text: "lovis cum Minerva et Apolline et Diana in tartarum deiecit"
+        page: 87
+    names: [Diana, Apolline, Minerva, Iovis, Titanosque]
+    note: "Variant in the time of the war: it comes after Epaphus is born."
+
+  - id: f172
+    work: fabulae
+    passage: "172 p. 28"
+    volume: hyginus
+    pages: [90]
+    topics: [myth, worship]
+    story: calydonian-boar
+    says: >-
+      Oeneus, king of Aetolia, made the yearly sacrifice to all the gods and
+      passed over Diana. In anger she sent a boar of huge size to lay waste
+      the fields of Calydon. Meleager, son of Oeneus, promised to go against
+      it with chosen leaders of Greece.
+    quotes:
+      - text: "ea irata aprum immani magnitudine, qui agrum Calydonium vastaret, misit."
+        page: 90
+    names: [Dianam, Oeneus, Meleager]
+    note: "The goddess is named just before the quote (\"Dianam praeteriisset\"). Fabulae 173 lists the hunters."
+
+  - id: f174
+    work: fabulae
+    passage: "174 p. 29"
+    volume: hyginus
+    pages: [91]
+    topics: [myth]
+    story: calydonian-boar
+    says: >-
+      In Diana's anger, because Oeneus had not made her yearly offering, she
+      sent the boar. Meleager killed it with chosen young men of Greece and
+      gave its hide to the maiden Atalanta for her courage.
+    quotes:
+      - text: "ira Dianae, quia Oeneus sacra annua ei non fecerat"
+        page: 91
+      - text: "agrum Calydonium vastaret misit"
+        page: 91
+    names: [Dianae, Oeneus, Meleager, Atalantae]
+    note: "Meleager's mother Althaea then burned the brand on which his life hung."
+
+  - id: f180
+    work: fabulae
+    passage: "180 p. 36"
+    volume: hyginus
+    pages: [98]
+    topics: [myth]
+    story: actaeon
+    says: >-
+      Actaeon, son of Aristaeus and Autonoe, a herdsman, watched Diana bathing
+      and wanted to violate her. In anger she made horns grow on his head, and
+      he was eaten by his own dogs.
+    quotes:
+      - text: "Actaeon Aristaei et Autonoes filius pastor Dianam lavantem"
+        page: 98
+      - text: "speculatus est et eam violare voluit."
+        page: 98
+      - text: "a suis canibus consumeretur"
+        page: 98
+    names: [Actaeon, Aristaei, Autonoes, Diana]
+    note: ""
+
+  - id: f181
+    work: fabulae
+    passage: "181 p. 36–37"
+    volume: hyginus
+    pages: [98, 99]
+    topics: [myth, variant]
+    story: actaeon
+    says: >-
+      Diana, tired from hunting in summer, was bathing at the spring
+      Parthenius in the shady valley Gargaphia. Actaeon, grandson of Cadmus,
+      came there to cool himself and his dogs and met her sight. So that he
+      could not speak she turned him into a stag, and his own dogs tore him as
+      a stag.
+    quotes:
+      - text: "Diana cum in valle opacissima cui nomen est Gargaphia"
+        page: 98
+      - text: "in cervum ab ea est conversus."
+        page: 99
+      - text: "laceratus est"
+        page: 99
+    names: [Diana, Actaeon, Cadmi, Gargaphia, Parthenius]
+    note: "Variant: he comes by chance and is a hunter; in fabulae 180 he means to violate her. The text is partly supplied and bracketed by the editor; a list of his dogs follows."
+
+  - id: f9
+    work: fabulae
+    passage: "9 p. 42"
+    volume: hyginus
+    pages: [104]
+    topics: [myth, siblings]
+    story: niobe
+    says: >-
+      Because Niobe boasted of her fourteen children above Latona and scorned
+      Apollo and Diana, Apollo killed her sons while they hunted, and Diana
+      killed the daughters in the palace, all but Chloris.
+    quotes:
+      - text: "Diana filias in regia interemit praeter"
+        page: 104
+    names: [Diana, Niobe, Latonae, Apollo, Chloridem]
+    note: "The name of the one spared is divided at the line end."
+
+  - id: f28
+    work: fabulae
+    passage: "28 p. 57"
+    volume: hyginus
+    pages: [119]
+    topics: [myth]
+    story: sons-of-aloeus
+    says: >-
+      Other writers say that Otos and Ephialtes, sons of Aloeus, could not be
+      hurt by iron and wished to violate Diana. Apollo sent a hind between
+      them, and, trying to hit it with their javelins, they killed each other.
+    quotes:
+      - text: "Hi cum Dianam comprìmere voluissent"
+        page: 119
+    names: [Dianam, Apollo, Otos, Ephialtes]
+    note: "\"Comprimere\" is rendered \"violate\". \"Cervam misit\" (sent a hind) is stored \"cei^vam misit\"."
+
+  - id: f53
+    work: fabulae
+    passage: "53 p. 59"
+    volume: hyginus
+    pages: [121]
+    topics: [birth, myth]
+    story: birth-of-apollo-and-artemis
+    says: >-
+      On the floating island Ortygia, later Delos, where the north wind had
+      carried her at Jupiter's order while Python pursued her, Latona, holding
+      an olive, bore Apollo and Diana.
+    quotes:
+      - text: "oleam tenens Latona peperit Apollinem et Dianam."
+        page: 121
+    names: [Latona, Apollinem, Dianam, Pythonem]
+    note: ""
+
+  - id: f98a
+    work: fabulae
+    passage: "98 p. 92"
+    volume: hyginus
+    pages: [154]
+    topics: [myth]
+    story: sacrifice-of-iphigenia
+    says: >-
+      On the way to Troy a storm held Agamemnon and Menelaus at Aulis through
+      Diana's anger, because Agamemnon in hunting had violated her hind and
+      spoken proudly against her. Calchas said that the only way to make
+      amends was to sacrifice Agamemnon's daughter Iphigenia.
+    quotes:
+      - text: "in Aulide tempestas eos ira Dianae retinebat, quod Agamemnon in venando cervam eius violavit superbiusque in Dianam est locutus."
+        page: 154
+    names: [Dianae, Agamemnon, Menelao, Calchas, Iphigeniam]
+    note: ""
+
+  - id: f98b
+    work: fabulae
+    passage: "98 p. 92–93"
+    volume: hyginus
+    pages: [154, 155]
+    topics: [myth, worship]
+    story: sacrifice-of-iphigenia
+    says: >-
+      When her father was about to sacrifice Iphigenia, Diana pitied the girl,
+      threw a mist over them, put a hind in her place, carried her through the
+      clouds to the Tauric land and made her priestess of her temple there.
+    quotes:
+      - text: "Diana virginem miserata est et caliginem"
+        page: 154
+      - text: "cervamque prò ea supposuìt"
+        page: 155
+      - text: "in terram Tauricam detulit ibique templi sui sacerdotem fecit."
+        page: 155
+    names: [Diana, Iphigeniamque, Tauricam]
+    note: ""
+
+  - id: f120
+    work: fabulae
+    passage: "120 p. 103–104"
+    volume: hyginus
+    pages: [165, 166]
+    topics: [myth, worship]
+    story: iphigenia-among-the-taurians
+    says: >-
+      Among the Taurians the custom was that any stranger who came into their
+      land was sacrificed in Diana's temple. Orestes, driven by the Furies,
+      was told by the oracle to bring her image from there to Argos. He and
+      Pylades were taken and led to be sacrificed, but the priestess was his
+      sister Iphigenia, and they fled with the image by a trick.
+    quotes:
+      - text: "hospes venisset tempio Dianae immolaretur."
+        page: 165
+      - text: "indeque de tempio Dianae signum Argos afferret"
+        page: 165
+      - text: "signo sublato cum fratre Oreste et Pylade in navem ascendit"
+        page: 166
+    names: [Dianae, Orestem, Pylades, Iphigenia, Thoantem]
+    note: "Fabulae 121 adds that they came to Mycenae safe with the image (\"cum signo Dianae\")."
+
+  - id: f122
+    work: fabulae
+    passage: "122 p. 105"
+    volume: hyginus
+    pages: [167]
+    topics: [myth]
+    story: iphigenia-among-the-taurians
+    says: >-
+      Orestes meant to kill Erigone, daughter of Aegisthus and Clytemnestra,
+      but Diana carried her off and made her a priestess in Attica.
+    quotes:
+      - text: "sed Diana eam rapuit et in terram Atticam"
+        page: 167
+    names: [Diana, Erigonam, Orestes]
+    note: "\"Sacerdotem fecit\" (made her priestess) follows after an asterisk of the editor."
+
+  - id: f186
+    work: fabulae
+    passage: "186 p. 118"
+    volume: hyginus
+    pages: [180]
+    topics: [worship, names]
+    says: >-
+      A day comes on which king Metapontus goes out to Diana Metapontina to
+      sacrifice.
+    quotes:
+      - text: "Dianam Metapontinam ad sacrum faciendum."
+        page: 180
+    names: [Dianam Metapontinam, Metapontus]
+    note: "From the story of Melanippe and her sons by Neptune; only the by-name and the rite concern the goddess."
+
+  - id: f189
+    work: fabulae
+    passage: "189 p. 120"
+    volume: hyginus
+    pages: [182]
+    topics: [myth, symbols]
+    story: cephalus-and-procris
+    says: >-
+      Procris fled to Crete, where Diana hunted. Diana told her that maidens
+      hunted with her and that, since Procris was no maiden, she must leave
+      their company. Hearing of her misfortunes, Diana pitied her and gave her
+      a javelin that no one could escape and the dog Laelaps, which no wild
+      beast could outrun, and told her to go and contend with Cephalus.
+    quotes:
+      - text: "mecum virgines venantur, tu virgo non es, secede de hoc"
+        page: 182
+      - text: "dat ei iaculum, quod nemo evitare posset et canem Laelapem , quem nulla fera effugere posset"
+        page: 182
+    names: [Diana, Procris, Cephalus, Laelapem]
+    note: ""
+
+  - id: f195
+    work: fabulae
+    passage: "195 p. 125"
+    volume: hyginus
+    pages: [187]
+    topics: [myth]
+    story: orion
+    says: >-
+      Orion wanted to violate Diana and was killed by her. Later Jupiter set
+      him among the stars.
+    quotes:
+      - text: "Qui cum Dianam vellet violare, ab ea est interfectus."
+        page: 187
+    names: [Orion, Dianam, Iove]
+    note: "His birth is in hermes/hyginus f195."
+
+  - id: f200
+    work: fabulae
+    passage: "200 p. 127"
+    volume: hyginus
+    pages: [189]
+    topics: [myth]
+    story: chione
+    says: >-
+      Chione, who bore Philammon to Apollo and Autolycus to Mercury, spoke too
+      proudly against Diana while hunting and was killed by her with arrows.
+    quotes:
+      - text: "venatione in Dianam est locuta superbius. Itaque ab ea sagittis est interfecta."
+        page: 189
+    names: [Dianam, Chione]
+    note: "Fabulae 201 names her as mother of Autolycus."
+
+  - id: f223
+    work: fabulae
+    passage: "223 p. 131"
+    volume: hyginus
+    pages: [193]
+    topics: [worship]
+    says: >-
+      Among the seven wonderful works: the temple of Diana at Ephesus, made by
+      the Amazon Otrera, wife of Mars.
+    quotes:
+      - text: "Ephesi Dianae templum, quod fecit Amazon Otrera Martis"
+        page: 193
+    names: [Dianae, Otrera, Martis, Ephesi]
+    note: "Fabulae 225 repeats that Otrera first made it (\"templum Diana e Ephesi prima fecit\") and says a king later restored it, with a corrupt name."
+
+  - id: f238
+    work: fabulae
+    passage: "238 p. 133"
+    volume: hyginus
+    pages: [195]
+    topics: [myth]
+    story: sacrifice-of-iphigenia
+    says: >-
+      In the list of those who killed their daughters: Agamemnon, son of
+      Atreus, his daughter Iphigenia, whom Diana saved.
+    quotes:
+      - text: "Agamemnon Atrei filius Iphigeniam, quam Diana servavit"
+        page: 195
+    names: [Agamemnon, Iphigeniam, Diana]
+    note: ""
+
+  - id: f251
+    work: fabulae
+    passage: "251 p. 139"
+    volume: hyginus
+    pages: [201]
+    topics: [myth]
+    story: death-of-hippolytus
+    says: >-
+      In the list of those who returned from the dead by leave of the Fates:
+      Hippolytus, son of Theseus, by the will of Diana, who was afterwards
+      called Virbius.
+    quotes:
+      - text: "Hippolytus Thesei filius voluntate Dianae , qui postea Virbius est appellatus."
+        page: 201
+    names: [Hippolytus, Thesei, Dianae, Virbius]
+    note: ""
+
+  - id: f261a
+    work: fabulae
+    passage: "261 p. 144"
+    volume: hyginus
+    pages: [206]
+    topics: [myth, names]
+    story: sacrifice-of-iphigenia
+    says: >-
+      At Aulis Agamemnon killed Diana's hind unknowingly, and the angry
+      goddess stilled the winds and brought plague. Iphigenia was brought by a
+      pretence of marriage, but the goddess pitied her, took her away and put
+      a hind in her place; she was carried to king Thoas in the Tauric city
+      and made priestess of Dictynna Diana.
+    quotes:
+      - text: "Dianae cervam occidit ignarus, unde dea irata flatus ventorum removit."
+        page: 206
+      - text: "sacerdosque facta Dictynnae Dianae."
+        page: 206
+    names: [Dianae, Agamemnon, Iphigenia, Dictynnae Dianae, Thoanti]
+    note: "The editor brackets the whole fable as a later addition, from Servius on the Aeneid. Variant of f98a: he kills the hind unknowingly."
+
+  - id: f261b
+    work: fabulae
+    passage: "261 p. 144–145"
+    volume: hyginus
+    pages: [206, 207]
+    topics: [worship, names, symbols, myth]
+    story: iphigenia-among-the-taurians
+    says: >-
+      Iphigenia recognised her brother Orestes, who killed Thoas and carried
+      off the image hidden in a bundle of wood, and for that the goddess is
+      called Fascelis, not only for the torch with which she is painted and
+      for which she is also called Lucifera. The image was brought to Aricia.
+      Later, when the cruelty of the rites displeased the Romans, she was
+      moved to the Laconians, where the custom of sacrifice was kept up by the
+      flogging of young men, who competed in how many blows they could bear.
+    quotes:
+      - text: "simulacrum sustulit absconditum fasce lignorum"
+        page: 206
+      - text: "Lucifera dicitur"
+        page: 207
+      - text: "adolescentum verberibus servabatur"
+        page: 207
+      - text: "contendebant , qui plura posset verbera sustinere."
+        page: 207
+    names: [Diana, Fascelis, Lucifera, Orestem, Thoante, Laconas]
+    note: "Bracketed by the editor. \"Fascelis\" is derived from the bundle (\"fascis\"); a second form, stored \"ifacelitis|\", from the torch (\"a face\"). The words on it are partly supplied by the editor. The young men are called in Greek \"bomonikai\", noise in the stored text."
+
+silent:
+  - topic: festivals
+    how: "No hit names a festival; the flogging of young men among the Laconians is in f261b as a rite."
+  - topic: domains
+    how: "No hit states what she rules; hunting shows in the stories (f181, f189)."
+  - topic: appearance
+    how: "No hit describes her, beyond the torch of a bracketed passage (f261b)."

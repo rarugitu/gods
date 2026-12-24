@@ -1,0 +1,977 @@
+god: greek/apollo
+source: homeric-hymns
+harvested: 2026-12-24
+
+search:
+  - how: "node tools/sources/find.ts greek/apollo --source homeric-hymns --content text: 171 hits between scan pages 381 and 511 (hesiod-hymns), all read in context"
+  - how: "Hymn 3, To Apollo (Delian and Pythian parts), and hymn 4, To Hermes, were read whole (scan pages 381–461), and also hymn 5.1–169 and hymns 9–21 and 24–29"
+  - how: "In hymn 4 only the steps that say something of Apollo are kept; the whole story stands in evidence/greek/hermes/homeric-hymns.yaml under the same label"
+  - how: "Not kept: 'son of Zeus' where it is Hermes (4.28, 4.101, 4.145, 4.455) or Heracles (15.1, 15.9); 3.165–178, the poet's farewell to the girls of Delos; 5.151 and 7.19, bare mentions"
+  - how: "Looked for and not found: a name for the she-dragon he kills; a part of his in healing beyond the cry 'Hail, Healer!' and his son Asclepius; the sun as his (Helios is another god, 3.371, 3.411)"
+  - how: "Lines inside a page were counted on the facing Greek page of the stored text"
+coverage: full
+unread: ""
+
+passages:
+  # ------------------------------------------------ Hymn 3, Delian part
+  - id: ap1
+    passage: "3.1–13"
+    volume: hesiod-hymns
+    pages: [381]
+    topics: [parents, symbols, domains, appearance]
+    says: >-
+      When Apollo who shoots afar goes through the house of Zeus, bending his
+      bright bow, the gods tremble and spring up from their seats. Leto alone
+      stays by Zeus; she unstrings his bow, closes his quiver and hangs the
+      weapons on a golden peg against a pillar of his father's house. Zeus
+      gives him nectar in a golden cup and welcomes his dear son. Leto
+      rejoices because she bore a mighty son and an archer.
+    quotes:
+      - text: "As he goes through the house of Zeus, the gods tremble before him and all spring up from their seats when he draws near, as he bends his bright bow."
+        page: 381
+      - text: "queenly Leto rejoices because she bare a mighty son and an archer"
+        page: 381
+    names: [Apollo who shoots afar, Leto, Zeus]
+
+  - id: ap2
+    passage: "3.14–18"
+    volume: hesiod-hymns
+    pages: [381]
+    topics: [myth, birth, parents, siblings]
+    story: birth-of-apollo-and-artemis
+    says: >-
+      Leto bore glorious children, the lord Apollo and Artemis who delights in
+      arrows: her in Ortygia, and him in rocky Delos, as she rested against
+      the Cynthian hill, by a palm-tree by the streams of Inopus.
+    quotes:
+      - text: "the lord Apollo and Artemis who delights in arrows; her in Ortygia, and him in rocky Delos, as you rested against the great mass of the Cynthian hill hard by a palm-tree by the streams of Inopus"
+        page: 381
+    names: [Apollo, Artemis, Leto, Delos, Ortygia]
+    note: "The hymn speaks to Leto ('you'). For the disagreement with Apollodorus on the place where Artemis was born see evidence/greek/artemis/homeric-hymns.yaml, hr2."
+
+  - id: ap3
+    passage: "3.19–29"
+    volume: hesiod-hymns
+    pages: [383]
+    topics: [domains, birth]
+    says: >-
+      The whole range of song is fallen to Phoebus, over the mainland and the
+      isles. Mountain peaks and headlands, rivers flowing to the deep, beaches
+      and havens are his delight. Leto bore him in sea-girt Delos to be the
+      joy of men, and arising from there he rules over all mortal men.
+    quotes:
+      - text: "the whole range of song is fallen to you, both over the mainland that rears heifers and over the isles"
+        page: 383
+      - text: "All mountain-peaks and high headlands of lofty hills and rivers flowing out to the deep"
+        page: 383
+      - text: "whence arising you rule over all mortal men"
+        page: 383
+    names: [Phoebus, Leto, Delos, Mount Cynthus]
+
+  - id: ap4
+    passage: "3.30–50"
+    volume: hesiod-hymns
+    pages: [383, 385]
+    topics: [myth, birth]
+    story: birth-of-apollo-and-artemis
+    says: >-
+      Leto, in travail with the god who shoots afar, roamed over many lands
+      and islands to see if any would make a dwelling for her son. They
+      trembled and feared, and none, not even the richest, dared receive
+      Phoebus, until she set foot on Delos.
+    quotes:
+      - text: "so far roamed Leto in travail with the god who shoots afar, to see if any land would be willing to make a dwelling for her son"
+        page: 383
+      - text: "none, not even the richest of them, dared receive"
+        page: 383
+      - text: "Phoebus, until queenly Leto set foot on Delos"
+        page: 385
+    names: [Leto, Phoebus, Delos]
+    note: "The hymn lists the places, from Crete and Athens to Naxos, Paros and Rhenaea (3.30–44). It gives no reason for their fear here; what Delos fears stands at 3.66–78 (ap6)."
+
+  - id: ap5
+    passage: "3.51–60"
+    volume: hesiod-hymns
+    pages: [385]
+    topics: [myth, worship]
+    story: birth-of-apollo-and-artemis
+    says: >-
+      Leto asks Delos to be the abode of her son Phoebus Apollo and to make
+      him a rich temple. The island is poor and no other will touch it; but
+      with the temple of far-shooting Apollo all men will bring hecatombs and
+      gather there.
+    quotes:
+      - text: "if you would be willing to be the abode of my son Phoebus Apollo and make him a rich temple"
+        page: 385
+      - text: "if you have the temple of far-shooting Apollo, all men will bring you hecatombs and gather here"
+        page: 385
+    names: [Delos, Phoebus Apollo, Leto]
+    note: "Leto speaks to the island."
+
+  - id: ap6
+    passage: "3.61–82"
+    volume: hesiod-hymns
+    pages: [385, 387]
+    topics: [myth, worship]
+    story: birth-of-apollo-and-artemis
+    says: >-
+      Delos would gladly receive the child, but has heard that Apollo will be
+      very haughty and lord it among gods and men. The island fears that he
+      will scorn its rocky soil and thrust it down into the sea. It asks for a
+      great oath that he will first build there a glorious temple to be an
+      oracle for men.
+    quotes:
+      - text: "They say that Apollo will be one that is very haughty and will greatly lord it among gods and men all over the fruitful earth."
+        page: 385
+      - text: "here first he will build a glorious temple to be an oracle for men"
+        page: 387
+    names: [Delos, Leto, daughter of great Coeus, Apollo]
+    note: "Delos speaks to Leto, and calls her 'most glorious daughter of great Coeus' (3.62)."
+
+  - id: ap7
+    passage: "3.83–90"
+    volume: hesiod-hymns
+    pages: [387]
+    topics: [myth, worship]
+    story: birth-of-apollo-and-artemis
+    says: >-
+      Leto swears the great oath of the gods, by Earth, Heaven and the water
+      of Styx, that Phoebus shall have his fragrant altar and precinct on
+      Delos and shall honour the island above all. Delos is very glad.
+    quotes:
+      - text: "surely Phoebus shall have here his fragrant altar"
+        page: 387
+      - text: "and precinct, and you he shall honour above all"
+        page: 387
+    names: [Leto, Phoebus, Styx, Delos]
+
+  - id: ap8
+    passage: "3.91–101"
+    volume: hesiod-hymns
+    pages: [387]
+    topics: [myth, birth]
+    story: birth-of-apollo-and-artemis
+    says: >-
+      Leto is in labour nine days and nine nights. The chief goddesses are
+      with her, Dione, Rhea, Ichnaea, Themis and Amphitrite, but not Hera. Out
+      of envy Hera keeps Eilithyia, goddess of sore travail, on Olympus,
+      because Leto is soon to bear a son faultless and strong.
+    quotes:
+      - text: "But Leto was racked nine days and nine nights with pangs beyond wont."
+        page: 387
+      - text: "Hera’s contriving, who kept her close through envy, because Leto with the lovely tresses was soon to bear a son faultless and strong"
+        page: 387
+    names: [Leto, Hera, Eilithyia, Dione, Rhea, Ichnaea, Themis, Amphitrite]
+
+  - id: ap9
+    passage: "3.102–114"
+    volume: hesiod-hymns
+    pages: [387, 389]
+    topics: [myth, birth]
+    story: birth-of-apollo-and-artemis
+    says: >-
+      The goddesses send Iris from the island to fetch Eilithyia, with the
+      promise of a great necklace strung with golden threads, nine cubits
+      long. Iris calls her aside from Hera and persuades her, and the two go
+      their way like shy wild-doves.
+    quotes:
+      - text: "But the goddesses sent out Iris from the well-set isle"
+        page: 387
+      - text: "promising her a great"
+        page: 387
+      - text: "and they went their way, like shy wild-doves in their going"
+        page: 389
+    names: [Iris, Eilithyia, Hera]
+    note: "In these lines the stored text prints Eilithyia also as 'Hilithyia', 'EHilithyia' and 'Faltihyia'."
+
+  - id: ap10
+    passage: "3.115–122"
+    volume: hesiod-hymns
+    pages: [389]
+    topics: [myth, birth, variant]
+    story: birth-of-apollo-and-artemis
+    says: >-
+      As soon as Eilithyia sets foot on Delos the birth begins. Leto casts her
+      arms about a palm tree and kneels on the soft meadow, and the earth
+      laughs for joy beneath. The child leaps forth to the light and all the
+      goddesses raise a cry; they wash him with sweet water, swathe him in a
+      new white garment and fasten a golden band about him.
+    quotes:
+      - text: "arms about a palm tree and kneeled on the soft meadow while the earth laughed for joy beneath"
+        page: 389
+      - text: "Then the child leaped forth to the light, and all the goddesses raised a cry."
+        page: 389
+      - text: "swathed you in a white garment of fine texture, new-woven, and fastened a golden band about you"
+        page: 389
+    names: [Leto, Phoebus, Delos]
+    note: "The hymn turns to the god: 'you' is great Phoebus. Variant: in Apollodorus, library 1.4.1 (evidence/greek/zeus/apollodorus.yaml), it is Artemis, born first, who helps at the birth of Apollo; the hymn has Eilithyia and does not name Artemis among those present."
+
+  - id: ap11
+    passage: "3.123–129"
+    volume: hesiod-hymns
+    pages: [389]
+    topics: [myth, birth, symbols]
+    story: birth-of-apollo-and-artemis
+    says: >-
+      Leto does not give Apollo, bearer of the golden blade, her breast;
+      Themis pours him nectar and ambrosia. As soon as he has tasted that
+      food, the golden cords can no longer hold him, and all their ends are
+      undone.
+    quotes:
+      - text: "but Themis duly poured nectar and ambrosia with her divine hands"
+        page: 389
+      - text: "you could no longer then be held by golden cords nor confined with bands, but all their ends were undone"
+        page: 389
+    names: ["Apollo, bearer of the golden blade", Themis, Leto, Phoebus]
+
+  - id: ap12
+    passage: "3.130–139"
+    volume: hesiod-hymns
+    pages: [389, 391]
+    topics: [myth, domains, symbols, appearance]
+    story: birth-of-apollo-and-artemis
+    says: >-
+      Phoebus Apollo speaks out among the goddesses: the lyre and the curved
+      bow shall ever be dear to him, and he will declare to men the unfailing
+      will of Zeus. The long-haired god begins to walk upon the earth; the
+      goddesses are amazed, and all Delos is laden with gold and blossoms, for
+      joy that the god chose her for his dwelling.
+    quotes:
+      - text: "The lyre and the curved bow shall ever be dear to me, and"
+        page: 389
+      - text: "will declare to men the unfailing will of Zeus"
+        page: 389
+      - text: "Phoebus, the long-haired god who shoots afar"
+        page: 389
+      - text: "beholding the child of Zeus and Leto, for joy because the god chose her above the islands and shore to make his dwelling in her"
+        page: 391
+    names: [Phoebus Apollo, Zeus, Leto, Delos]
+    note: "A footnote on the Greek page (scan page 390) says that lines 136–138 are an alternative for line 139."
+
+  - id: ap13
+    passage: "3.140–148"
+    volume: hesiod-hymns
+    pages: [391]
+    topics: [worship, domains]
+    says: >-
+      Apollo of the silver bow walked on craggy Cynthus and wandered about the
+      islands. Many are his temples and wooded groves, and the peaks and
+      rivers are dear to him, yet he delights most in Delos; there the
+      long-robed Ionians gather in his honour with their children and wives.
+    quotes:
+      - text: "Many are your temples and wooded"
+        page: 391
+      - text: "yet in Delos do you most delight your heart; for there the long robed Ionians gather in your honour with their children and shy wives"
+        page: 391
+    names: ["lord Apollo, god of the silver bow", Phoebus, Delos, Cynthus, Ionians]
+
+  - id: ap14
+    passage: "3.149–164"
+    volume: hesiod-hymns
+    pages: [391, 393]
+    topics: [worship, festivals]
+    says: >-
+      At their gathering the Ionians delight him with boxing, dancing and
+      song. The girls of Delos, handmaidens of the Far-shooter, praise Apollo
+      first, then Leto and Artemis, and sing of men and women of past days;
+      they can imitate the tongues of all men.
+    quotes:
+      - text: "mindful, they delight you with boxing and dancing and song, so often as they hold their gathering"
+        page: 391
+      - text: "when they have praised Apollo first, and also Leto and Artemis who delights in arrows, they sing a strain telling of men and women of past days"
+        page: 391
+    names: [Apollo, Far-shooter, Ionians, Leto, Artemis]
+    note: "The hymn gives this festival neither a name nor a date."
+
+  # ------------------------------------------------ Hymn 3, Pythian part
+  - id: ap15
+    passage: "3.179–185"
+    volume: hesiod-hymns
+    pages: [393]
+    topics: [worship, symbols, appearance]
+    says: >-
+      Lycia is his, and Maeonia and Miletus, but over Delos he greatly reigns
+      himself. Leto's son goes to rocky Pytho playing upon his hollow lyre,
+      clad in divine, perfumed garments.
+    quotes:
+      - text: "Lycia is yours and lovely Maeonia and Miletus, charming city by the sea, but over Delos you greatly reign your own self"
+        page: 393
+      - text: "all-glorious son goes to rocky Pytho, playing upon his hollow lyre, clad in divine, perfumed garments"
+        page: 393
+    names: [Leto, Pytho, Delos, Lycia, Maeonia, Miletus]
+
+  - id: ap16
+    passage: "3.186–206"
+    volume: hesiod-hymns
+    pages: [393, 395]
+    topics: [domains, symbols, appearance, parents, siblings]
+    says: >-
+      From earth he speeds to Olympus, to the house of Zeus, and at once the
+      gods think only of the lyre and song. The Muses sing, the Graces, the
+      Seasons, Harmonia, Hebe and Aphrodite dance, and his sister Artemis
+      sings. Apollo plays his lyre, stepping high, and a radiance shines
+      around him, while Leto and Zeus rejoice as they watch their dear son.
+    quotes:
+      - text: "and all the Muses together, voice"
+        page: 395
+      - text: "Apollo plays his lyre stepping high and featly and a radiance shines around him, the gleaming of his feet and close-woven vest"
+        page: 395
+      - text: "Leto and wise Zeus, rejoice in their great hearts as they watch their dear son playing among the undying gods"
+        page: 395
+    names: [Apollo, Artemis, Leto, Zeus, Muses]
+
+  - id: ap17
+    passage: "3.207–213"
+    volume: hesiod-hymns
+    pages: [395]
+    topics: [consorts, other]
+    says: >-
+      The singer asks whether he shall sing of Apollo as wooer, and only names
+      the tales: how he went wooing the daughter of Azan along with Ischys,
+      the son of Elatius, or with Phorbas, or with Ereutheus, or with
+      Leucippus and the wife of Leucippus.
+    quotes:
+      - text: "Shall I sing of you as wooer and in the fields of love, how you went wooing the daughter of Azan along with god-like Ischys the son of well-horsed Elatius"
+        page: 395
+    names: [daughter of Azan, Ischys, Phorbas, Ereutheus, Leucippus]
+    note: "The text is damaged after 'the wife of Leucippus' (3.212): the edition prints dots, and the Greek page a line of asterisks. The hymn names no outcome."
+
+  - id: ap18
+    passage: "3.214–228"
+    volume: hesiod-hymns
+    pages: [395, 397]
+    topics: [myth, worship]
+    story: founding-of-delphi
+    says: >-
+      At the first Apollo went about the earth seeking a place of oracle for
+      men. He came down from Olympus to Pieria, passed through many lands to
+      Euboea, where the Lelantine plain did not please him for a temple and
+      groves, and went on to the wooded abode of Thebe, where as yet no man
+      lived.
+    quotes:
+      - text: "how at the first you went about the earth seeking a place of oracle for men, O far-shooting Apollo"
+        page: 395
+      - text: "you stood in the Lelantine plain, but it pleased not your heart to make a temple there and wooded groves"
+        page: 397
+    names: [far-shooting Apollo, Pieria, Euboea, Thebe]
+
+  - id: ap19
+    passage: "3.244–276"
+    volume: hesiod-hymns
+    pages: [397, 399]
+    topics: [myth, worship, names]
+    story: founding-of-delphi
+    says: >-
+      At Telphusa the place seems fit for a temple and an oracle, and Apollo
+      lays out the foundations. Telphusa is angry. She tells him that the
+      noise of horses and mules at her springs will always irk him, and
+      persuades him to build at Crisa below the glades of Parnassus, where men
+      will bring gifts to him as Iepaeon ("Hail-Healer"). She says it so that
+      she alone, and not he, shall have renown there.
+    quotes:
+      - text: "here I am minded to make a glorious temple, an oracle for men"
+        page: 399
+      - text: "build at Crisa below the glades of Parnassus"
+        page: 399
+      - text: "that she alone, and not the Far-Shooter, should have renown there"
+        page: 399
+    names: [Phoebus Apollo, Far-Shooter, "lepaeon (‘ Hail-Healer’)", Telphusa, Crisa, Parnassus]
+    note: "The stored text prints the by-name as 'lepaeon' with a small l; compare 'Ie Paean (Hail, Healer!)' at 3.500 (ap30). Telphusa is spoken to as a person and is a spring with streams (3.379–387)."
+
+  - id: ap20
+    passage: "3.277–293"
+    volume: hesiod-hymns
+    pages: [399, 401]
+    topics: [myth, worship]
+    story: founding-of-delphi
+    says: >-
+      He comes to Crisa beneath snowy Parnassus, a foothill turned to the
+      west, with a cliff hanging over it and a rugged glade below. There he
+      resolves to build a glorious temple to be an oracle for men; people from
+      the Peloponnesus, Europe and the isles will come to question him, and he
+      will give them counsel that cannot fail.
+    quotes:
+      - text: "came to Crisa beneath snowy Parnassus, a foothill turned towards the west"
+        page: 401
+      - text: "coming to question me. And I will deliver to them all counsel that cannot fail, answering them in my rich temple."
+        page: 401
+    names: [Phoebus Apollo, Crisa, Parnassus]
+    note: "The hymn calls the place Crisa and Pytho; the name Delphi stands in hymn 27.14 (ap52)."
+
+  - id: ap21
+    passage: "3.294–299"
+    volume: hesiod-hymns
+    pages: [401]
+    topics: [myth, worship]
+    story: founding-of-delphi
+    says: >-
+      Phoebus Apollo lays out all the foundations, wide and very long. On them
+      Trophonius and Agamedes, the sons of Erginus, lay a footing of stone,
+      and countless tribes of men build the whole temple of wrought stones.
+    quotes:
+      - text: "upon these the sons of Erginus, Trophonius and Agamedes, dear to the deathless gods, laid a footing of stone"
+        page: 401
+      - text: "And the countless tribes of men built the whole temple of wrought stones, to be sung of for ever."
+        page: 401
+    names: [Phoebus Apollo, Trophonius, Agamedes, Erginus]
+
+  - id: ap22
+    passage: "3.300–309"
+    volume: hesiod-hymns
+    pages: [401, 403]
+    topics: [myth, parents, symbols]
+    story: apollo-and-the-dragon
+    says: >-
+      Near by, at a sweet flowing spring, the lord, the son of Zeus, killed
+      with his strong bow the bloated, great she-dragon, a fierce monster that
+      did great mischief to men and their sheep. She it was who once received
+      Typhaon from Hera and brought him up.
+    quotes:
+      - text: "there with his strong bow the lord, the son of Zeus, killed the bloated, great she-dragon, a fierce monster"
+        page: 401
+      - text: "She it was who once received from gold-throned Hera and brought up fell, cruel Typhaon"
+        page: 401
+    names: ["the lord, the son of Zeus", Hera, Typhaon]
+    note: "The hymn gives the she-dragon no name. How Hera bore Typhaon follows at 3.305–352 (evidence/greek/hera/homeric-hymns.yaml, birth-of-typhaon)."
+
+  - id: ap23
+    passage: "3.355–362"
+    volume: hesiod-hymns
+    pages: [405, 407]
+    topics: [myth, domains]
+    story: apollo-and-the-dragon
+    says: >-
+      Whoever met the dragoness was swept away by the day of doom, until the
+      lord Apollo, who deals death from afar, shot a strong arrow at her.
+      Rent with pangs she lay gasping and writhing in the wood, and breathed
+      out her life in blood.
+    quotes:
+      - text: "until the lord Apollo, who deals death from afar, shot a strong arrow at her"
+        page: 405
+      - text: "she left her life, breathing it forth in blood"
+        page: 407
+    names: ["lord Apollo, who deals death from afar"]
+
+  - id: ap24
+    passage: "3.362–374"
+    volume: hesiod-hymns
+    pages: [407]
+    topics: [myth, names]
+    story: apollo-and-the-dragon
+    says: >-
+      Phoebus Apollo boasts over her and bids her rot on the soil that feeds
+      man. The strength of Helios makes her rot away there; therefore the
+      place is called Pytho, and men call Apollo by another name, Pythian.
+    quotes:
+      - text: "Now rot here upon the soil that feeds man!"
+        page: 407
+      - text: "wherefore the place is now called Pytho"
+        page: 407
+      - text: "Apollo by another name, Pythian; because on that spot the power of piercing Helios made the monster rot away"
+        page: 407
+    names: [Phoebus Apollo, Pythian, Pytho, Helios]
+    note: "The hymn links the name with the rotting of the monster; the English does not show the play on the Greek word."
+
+  - id: ap25
+    passage: "3.375–387"
+    volume: hesiod-hymns
+    pages: [407]
+    topics: [myth, names, worship]
+    story: founding-of-delphi
+    says: >-
+      Apollo sees that the spring had beguiled him and goes back in anger to
+      Telphusa. He pushes a crag over upon her with a shower of rocks, hiding
+      her streams, and makes himself an altar in a grove near by. There men
+      pray to him by the name Telphusian, because he humbled the stream of
+      Telphusa.
+    quotes:
+      - text: "pushed over upon her a crag with a shower of rocks, hiding her streams"
+        page: 407
+      - text: "In that place all men pray to the great one by the name Telphusian, because he humbled the stream of"
+        page: 407
+    names: [Phoebus Apollo, Telphusian, Telphusa]
+
+  - id: ap26
+    passage: "3.388–403"
+    volume: hesiod-hymns
+    pages: [409]
+    topics: [myth, worship, symbols]
+    story: founding-of-delphi
+    says: >-
+      Apollo ponders what men he should bring to be his ministers in rocky
+      Pytho. He sees a swift ship with Cretans from Cnossos, sailing to Pylos
+      for traffic, and springs upon it in the open sea like a dolphin in
+      shape, a great and awesome monster, shaking the ship. It is these men
+      who announce the decrees that he speaks in answer from his laurel tree
+      below the dells of Parnassus.
+    quotes:
+      - text: "Phoebus Apollo, bearer of the golden blade, speaks in answer from his laurel tree below the dells of"
+        page: 409
+      - text: "the open sea he sprang upon their swift ship, like a dolphin in shape, and lay there, a great and awesome monster"
+        page: 409
+    names: ["Phoebus Apollo, bearer of the golden blade", Cretans, Cnossos, Pytho]
+
+  - id: ap27
+    passage: "3.404–439"
+    volume: hesiod-hymns
+    pages: [409, 411]
+    topics: [myth]
+    story: founding-of-delphi
+    says: >-
+      The sailors sit silent for fear. The ship does not obey the helm; Apollo
+      guides it with the breeze all along the Peloponnesus, and then, with a
+      west wind sent by Zeus, to Crisa, where it grounds on the sands.
+    quotes:
+      - text: "the well-built ship would not obey the helm"
+        page: 411
+      - text: "far-working Apollo, guided it easily with the breath of the breeze"
+        page: 411
+      - text: "the lord Apollo, son of Zeus, led them on until they reached far-seen Crisa, land of vines"
+        page: 411
+    names: ["lord Apollo, son of Zeus", far-working Apollo, Zeus, Crisa]
+
+  - id: ap28
+    passage: "3.440–451"
+    volume: hesiod-hymns
+    pages: [411, 413]
+    topics: [myth, appearance, symbols]
+    story: founding-of-delphi
+    says: >-
+      Like a star at noonday he leaps from the ship, with flashes of fire that
+      reach to heaven, and enters his shrine between priceless tripods, where
+      he makes a flame flare up. Then he returns to the ship in the form of a
+      man, brisk and sturdy, in the prime of youth, his broad shoulders
+      covered with his hair.
+    quotes:
+      - text: "like a star at noonday, the lord, far-working Apollo, leaped from the ship"
+        page: 411
+      - text: "He entered into his shrine between"
+        page: 411
+      - text: "bearing the form of a man, brisk and sturdy, in the prime of his youth"
+        page: 413
+    names: ["lord, far-working Apollo", Phoebus, Crisa]
+
+  - id: ap29
+    passage: "3.474–485"
+    volume: hesiod-hymns
+    pages: [415]
+    topics: [myth, parents, worship]
+    story: founding-of-delphi
+    says: >-
+      He tells the Cretans who he is: the son of Zeus, Apollo by name. He
+      brought them over the sea, meaning no hurt. They shall not return home,
+      but shall keep his rich temple, know the plans of the gods and be
+      honoured for all time.
+    quotes:
+      - text: "I am the son of Zeus; Apollo is my name"
+        page: 415
+      - text: "here you shall keep my rich temple that is greatly honoured among men, and you shall know the plans of the deathless gods"
+        page: 415
+    names: [far-working Apollo, Apollo, Zeus]
+
+  - id: ap30
+    passage: "3.486–501"
+    volume: hesiod-hymns
+    pages: [415]
+    topics: [myth, names, worship]
+    story: founding-of-delphi
+    says: >-
+      He bids them build an altar on the beach, offer white meal on it and
+      pray to him as Apollo Delphinius, because he first sprang upon the ship
+      in the form of a dolphin; the altar shall be called Delphinius too.
+      After their meal they are to come with him singing the hymn Ie Paean
+      ("Hail, Healer!") to the place where they shall keep his temple.
+    quotes:
+      - text: "in as much as at the first on the hazy sea I sprang upon the swift ship in the form of a dolphin, pray to me as Apollo Delphinius"
+        page: 415
+      - text: "come with me singing the hymn Ie Paean (Hail, Healer!)"
+        page: 415
+    names: [Apollo Delphinius, Ie Paean]
+    note: "Apollo speaks to the Cretans."
+
+  - id: ap31
+    passage: "3.502–523"
+    volume: hesiod-hymns
+    pages: [417]
+    topics: [myth, worship, symbols]
+    story: founding-of-delphi
+    says: >-
+      They do as he bids. Then the lord Apollo leads them with a lyre in his
+      hands, playing sweetly as he steps high, and the Cretans follow him to
+      Pytho, marching in time and chanting the Ie Paean. He shows them his
+      most holy sanctuary and rich temple by Parnassus.
+    quotes:
+      - text: "Apollo, the son of Zeus, to lead them, holding a lyre in his hands, and playing sweetly as he stepped high and featly"
+        page: 417
+      - text: "So the Cretans followed him to Pytho, marching in time as they chanted the Ie Paean"
+        page: 417
+    names: ["Apollo, the son of Zeus", Cretans, Pytho, Parnassus]
+
+  - id: ap32
+    passage: "3.524–544"
+    volume: hesiod-hymns
+    pages: [417, 419]
+    topics: [myth, worship]
+    story: founding-of-delphi
+    says: >-
+      The master of the Cretans asks how they shall live in a land without
+      vineyards or pastures. Apollo smiles and answers: they will always have
+      abundance from the sheep that the tribes of men bring for him. They are
+      to guard his temple, receive those who gather there, show men his will
+      and keep righteousness in their heart; if they disobey, other men shall
+      be their masters.
+    quotes:
+      - text: "guard you my temple and receive the tribes of men that gather to this place, and especially show mortal men my will, and do you keep righteousness in your heart"
+        page: 419
+      - text: "then other men shall be your masters and with a strong hand shall make you subject for ever"
+        page: 419
+    names: ["Apollo, the son of Zeus"]
+    note: "The Greek of 3.539 is damaged; the edition fills the gap with lines numbered 539a and 539b, marked on the Greek page (scan page 418) as a suggestion of Allen."
+
+  # ------------------------------------------------ Hymn 4, To Hermes
+  - id: ap33
+    passage: "4.17–23"
+    volume: hesiod-hymns
+    pages: [421]
+    topics: [myth]
+    story: theft-of-apollos-cattle
+    says: >-
+      Hermes, born at dawn, played on the lyre at mid-day and stole the cattle
+      of far-shooting Apollo in the evening.
+    quotes:
+      - text: "in the evening he stole the cattle of far-shooting Apollo on the fourth day of the month"
+        page: 421
+    names: [far-shooting Apollo]
+    note: "'He' is Hermes (4.1, scan page 419)."
+
+  - id: ap34
+    passage: "4.184–200"
+    volume: hesiod-hymns
+    pages: [433, 435]
+    topics: [myth]
+    story: theft-of-apollos-cattle
+    says: >-
+      At dawn Apollo comes to Onchestus and asks an old man about his cows,
+      which are missing from his herd in Pieria. The black bull and four
+      fierce-eyed hounds were left behind, which is a great marvel; the cows
+      strayed out of the meadow as the sun was going down.
+    quotes:
+      - text: "come here from Pieria seeking cattle, cows all of them, all with curving horns, from my herd"
+        page: 433
+      - text: "behind, the dogs and the bull—which is a great marvel"
+        page: 435
+    names: [Apollo, Son of Leto, Onchestus, Pieria]
+
+  - id: ap35
+    passage: "4.201–226"
+    volume: hesiod-hymns
+    pages: [435, 437]
+    topics: [myth, domains]
+    story: theft-of-apollos-cattle
+    says: >-
+      The old man says that he marked a child driving cattle backwards. Apollo
+      sees a long-winged bird and knows by that omen that the thief is the
+      child of Zeus. At Pylos he marvels at the tracks, which are turned
+      backwards towards the meadow, and at the monstrous footprints beside
+      them.
+    quotes:
+      - text: "seeing a long-winged bird, he knew at once by that omen that the thief was the child of Zeus"
+        page: 435
+      - text: "These are indeed the tracks of straight-horned oxen, but they are turned backwards towards the flowery meadow."
+        page: 435
+    names: ["lord Apollo, son of Zeus", Far-Shooter, Pylos]
+    note: "The stored text breaks 'straight-horned' at the line end; the hyphen belongs to the word."
+
+  - id: ap36
+    passage: "4.227–259"
+    volume: hesiod-hymns
+    pages: [437, 439]
+    topics: [myth]
+    story: theft-of-apollos-cattle
+    says: >-
+      Apollo comes in a rage to the cave on Cyllene, searches every corner of
+      the dwelling and its closets, and threatens the child in the cradle: he
+      will cast him into dusky Tartarus unless he tells of the cattle.
+    quotes:
+      - text: "Child, lying in the cradle, make haste and tell me of my cattle, or we two will soon fall out angrily."
+        page: 439
+      - text: "take and cast you into dusky Tartarus and awful hopeless darkness"
+        page: 439
+    names: [Apollo, Far-Shooter, Son of Leto, Cyllene]
+
+  - id: ap37
+    passage: "4.281–303"
+    volume: hesiod-hymns
+    pages: [441]
+    topics: [myth]
+    story: theft-of-apollos-cattle
+    says: >-
+      Apollo laughs softly at Hermes' denial, takes the child and begins to
+      carry him. Hermes sends forth an omen and sneezes, and Apollo drops him
+      on the ground; he says that he will find the cattle by these omens.
+    quotes:
+      - text: "But far-working Apollo laughed softly and said"
+        page: 441
+      - text: "I shall find the strong cattle presently by these omens, and you shall"
+        page: 441
+    names: [far-working Apollo, Phoebus Apollo]
+
+  - id: ap38
+    passage: "4.313–343"
+    volume: hesiod-hymns
+    pages: [443, 445]
+    topics: [myth, parents]
+    story: theft-of-apollos-cattle
+    says: >-
+      Still disputing, the two lovely children of Zeus go up to Olympus, to
+      their father, for the scales of judgement are set there for them both.
+      Apollo accuses the child as a burgling robber who stole his cows from
+      their meadow in the evening and drove them along the shore towards
+      Pylos.
+    quotes:
+      - text: "came, these lovely children of Zeus, to the top of fragrant Olympus, to their father, the Son of Cronos"
+        page: 443
+      - text: "He stole away my cows from their meadow and drove them off in"
+        page: 445
+    names: [Apollo of the Silver Bow, God of the Silver Bow, Son of Zeus and Leto, Phoebus, far-working Apollo, Hermes, Zeus]
+    note: "What Zeus decides stands at 4.389–396 (evidence/greek/hermes/homeric-hymns.yaml)."
+
+  - id: ap39
+    passage: "4.403–414"
+    volume: hesiod-hymns
+    pages: [449]
+    topics: [myth]
+    story: theft-of-apollos-cattle
+    says: >-
+      At the byre by the Alpheus the son of Leto sees the hides of the two
+      cows that Hermes flayed, and dreads the strength that will be his. He
+      twists strong withes to bind him, but they fall away, take root and
+      cover the cattle, and Apollo is astonished.
+    quotes:
+      - text: "I dread the strength that will be yours"
+        page: 449
+      - text: "Apollo twisted strong withes with his hands meaning to bind Hermes with firm bands"
+        page: 449
+    names: [son of Leto, Apollo, Hermes]
+
+  - id: ap40
+    passage: "4.416–455"
+    volume: hesiod-hymns
+    pages: [451, 453]
+    topics: [myth, domains]
+    story: theft-of-apollos-cattle
+    says: >-
+      Hermes plays the lyre and sings, and Phoebus Apollo laughs for joy; a
+      soft longing takes hold of him. He says the song is worth fifty cows and
+      that they will settle their quarrel peacefully. He is a follower of the
+      Olympian Muses, but has never cared for any music as he does for this.
+    quotes:
+      - text: "Phoebus Apollo laughed for joy; for the sweet throb of the marvellous music went to his heart"
+        page: 451
+      - text: "this song of yours is worth fifty cows"
+        page: 451
+      - text: "though I am a follower of the Olympian Muses who love dances and the bright path of song"
+        page: 453
+    names: [Phoebus Apollo, son of all-glorious Leto, Far-shooter, Olympian Muses]
+
+  - id: ap41
+    passage: "4.464–474"
+    volume: hesiod-hymns
+    pages: [453]
+    topics: [domains, parents]
+    says: >-
+      Hermes says to Apollo that he sits foremost among the gods and is goodly
+      and strong; wise Zeus loves him and has given him splendid gifts; and
+      from the utterance of Zeus, they say, he has learned the honours due to
+      the gods and oracles, all the ordinances of Zeus.
+    quotes:
+      - text: "you sit foremost among the deathless gods, O son of Zeus, and are goodly and strong"
+        page: 453
+      - text: "from the utterance of Zeus you have learned both the honours due to the gods, O Far-worker, and oracles from Zeus, even all his ordinances"
+        page: 453
+    names: [Far-worker, son of Zeus, Zeus]
+    note: "Hermes speaks to Apollo."
+
+  - id: ap42
+    passage: "4.475–502"
+    volume: hesiod-hymns
+    pages: [455]
+    topics: [myth, symbols]
+    story: theft-of-apollos-cattle
+    says: >-
+      Hermes gives Apollo the lyre as a gift. Phoebus Apollo takes it, puts
+      his shining whip in Hermes' hand and ordains him keeper of herds. He
+      takes the lyre upon his left arm, tries each string and sings sweetly to
+      its note.
+    quotes:
+      - text: "I will give you this lyre, glorious son of Zeus"
+        page: 455
+      - text: "Phoebus Apollo took it, and readily put his shining whip in Hermes’ hand, and ordained him keeper of herds"
+        page: 455
+    names: [glorious son of Zeus, Phoebus Apollo, glorious son of Leto, "lord far-working Apollo", Hermes]
+
+  - id: ap43
+    passage: "4.503–526"
+    volume: hesiod-hymns
+    pages: [455, 457]
+    topics: [myth, symbols, siblings]
+    story: theft-of-apollos-cattle
+    says: >-
+      Zeus makes the two sons friends, and Hermes loves the son of Leto
+      continually. Apollo fears that Hermes may steal the lyre and his curved
+      bow, and asks for the great oath of the gods. Hermes promises never to
+      steal anything of his, and Apollo swears to love no other among the
+      immortals better than Hermes.
+    quotes:
+      - text: "Then wise Zeus was glad and made them both friends. And Hermes loved the son of Leto continually"
+        page: 457
+      - text: "I fear you may steal"
+        page: 457
+      - text: "from me the lyre and my curved bow together"
+        page: 457
+      - text: "vowing that he would love no other among the immortals, neither god nor man sprung from Zeus, better than Hermes"
+        page: 457
+    names: [son of Leto, Far-shooter, "Apollo, son of Leto", Hermes, Zeus]
+
+  - id: ap44
+    passage: "4.533–549"
+    volume: hesiod-hymns
+    pages: [459]
+    topics: [domains, worship, siblings]
+    says: >-
+      Apollo refuses to teach Hermes soothsaying: he has sworn a strong oath
+      that no other of the eternal gods shall know the counsel of Zeus. Of men
+      he will harm one and profit another. Whoever comes guided by birds of
+      sure omen shall have advantage through his voice; whoever trusts to
+      idly-chattering birds shall come on an idle journey, yet his gifts
+      Apollo would take.
+    quotes:
+      - text: "I am pledged and have vowed and sworn a strong oath that no other of the eternal gods save I should know the wise-hearted counsel of Zeus."
+        page: 459
+      - text: "Whosoever shall come guided by the call and flight of birds of sure omen, that man shall have advantage through my voice, and I will not deceive him."
+        page: 459
+    names: [Zeus]
+    note: "Apollo speaks to Hermes and calls him 'my brother' (4.539)."
+
+  - id: ap45
+    passage: "4.550–568"
+    volume: hesiod-hymns
+    pages: [459, 461]
+    topics: [myth, domains]
+    story: theft-of-apollos-cattle
+    says: >-
+      Instead Apollo gives Hermes three winged virgins, sisters who dwell
+      under a ridge of Parnassus. They teach a divination apart from his own,
+      which he practised while he was yet a boy following herds, though his
+      father paid no heed to it.
+    quotes:
+      - text: "These are teachers of divination apart from me, the art which I practised while yet a boy following herds, though my father paid no heed to it."
+        page: 459
+    names: [Zeus, Parnassus]
+    note: "Apollo speaks. The hymn does not name the three; an editor's footnote on the page calls them the Thriae (edition-notes)."
+
+  # ------------------------------------------------ Other hymns
+  - id: ap46
+    passage: "5.24–28"
+    volume: hesiod-hymns
+    pages: [465]
+    topics: [myth, consorts]
+    story: hestias-oath
+    says: >-
+      Poseidon and Apollo both sought to wed Hestia. She was wholly unwilling
+      and swore a great oath to be a maiden all her days.
+    quotes:
+      - text: "Poseidon and Apollo sought to wed. But she was"
+        page: 465
+    names: [Poseidon, Apollo]
+    note: "'She' is Hestia (5.21–22, scan page 463)."
+
+  - id: ap47
+    passage: "9.1–6"
+    volume: hesiod-hymns
+    pages: [491]
+    topics: [siblings, birth, worship]
+    says: >-
+      Artemis is the sister of the Far-shooter and was fostered with Apollo.
+      She drives her chariot to vine-clad Claros, where Apollo, god of the
+      silver bow, sits waiting for her.
+    quotes:
+      - text: "sing of Artemis, sister of the Far-shooter, the virgin who delights in arrows, who was fostered with Apollo"
+        page: 491
+      - text: "vine-clad Claros where Apollo, god of the silver bow, sits waiting"
+        page: 491
+    names: ["Apollo, god of the silver bow", Far-shooter, Artemis, Claros]
+
+  - id: ap48
+    passage: "16.1–4"
+    volume: hesiod-hymns
+    pages: [497]
+    topics: [children, consorts]
+    says: >-
+      Asclepius, healer of sicknesses, is the son of Apollo. Fair Coronis,
+      daughter of King Phlegyas, bore him in the Dotian plain, a great joy to
+      men, a soother of cruel pangs.
+    quotes:
+      - text: "Asclepius, son of Apollo and healer of sicknesses. In the Dotian plain fair Coronis, daughter of King Phlegyas, bare him, a great joy to men, a soother of cruel pangs."
+        page: 497
+    names: [Apollo, Asclepius, Coronis, King Phlegyas]
+
+  - id: ap49
+    passage: "21.1–4"
+    volume: hesiod-hymns
+    pages: [503]
+    topics: [domains, symbols]
+    says: >-
+      Of Phoebus even the swan sings with clear voice to the beating of his
+      wings, as he alights by the river Peneus; and of him the minstrel with
+      his lyre always sings both first and last.
+    quotes:
+      - text: "of you even the swan sings with clear voice to the beating of his wings, as he alights upon the bank by the eddying river Peneus"
+        page: 503
+      - text: "the sweet-tongued minstrel, holding his high-pitched lyre, always sings both first and last"
+        page: 503
+    names: [Phoebus]
+    note: "The stored text prints the first word of the hymn as 'Pyorsus', a recognition error for 'Phoebus'; the heading is 'TO APOLLO'."
+
+  - id: ap50
+    passage: "24.1–3"
+    volume: hesiod-hymns
+    pages: [505]
+    topics: [worship]
+    says: >-
+      Hestia tends the holy house of the lord Apollo, the Far-shooter, at
+      goodly Pytho.
+    quotes:
+      - text: "Hestia, you who tend the holy house of the lord Apollo, the Far-shooter at goodly Pytho"
+        page: 505
+    names: ["lord Apollo, the Far-shooter", Hestia, Pytho]
+
+  - id: ap51
+    passage: "25.1–4"
+    volume: hesiod-hymns
+    pages: [507]
+    topics: [domains]
+    says: >-
+      Through the Muses and Apollo there are singers upon the earth and
+      players upon the lyre, but kings are from Zeus.
+    quotes:
+      - text: "For it is through the Muses and Apollo that there are singers upon the earth and players upon the lyre; but kings are from Zeus."
+        page: 507
+    names: [Muses, Apollo, Zeus]
+
+  - id: ap52
+    passage: "27.11–15"
+    volume: hesiod-hymns
+    pages: [509]
+    topics: [worship, siblings]
+    says: >-
+      After the hunt Artemis goes to the great house of her dear brother
+      Phoebus Apollo in the rich land of Delphi, to order the dance of the
+      Muses and Graces.
+    quotes:
+      - text: "goes to the great house of her dear brother Phoebus Apollo, to the rich land of Delphi, there to order the lovely dance of the Muses and Graces"
+        page: 509
+    names: [Phoebus Apollo, Delphi, Muses, Graces]
+    note: "The only place in the hymns to these gods that prints the name Delphi. The hymn calls Apollo also 'with the golden sword' (27.3)."
+
+silent: []

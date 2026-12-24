@@ -1,0 +1,130 @@
+god: greek/hermes
+source: hesiod
+harvested: 2026-12-24
+
+search:
+  - how: "node tools/sources/find.ts greek/hermes --source hesiod --content text: 8 hits, all read in context"
+  - how: "Both poems read whole in the English (Theogony, hesiod-hymns, odd scan pages 135–211; Works and Days, 59–121), once for Athena, Apollo, Artemis and Hermes together"
+  - how: "The other pieces printed under Hesiod's name (Catalogues of Women, Shield of Heracles and the rest, scan pages 122–133 and 210–339) have no address scheme and were neither read nor harvested; the introduction and the index belong to edition-notes"
+  - how: "Line numbers: the English page takes the lines of the Greek page it faces; within a page the lines were set by the order of the sentences"
+coverage: full
+unread: ""
+
+passages:
+  - id: th1
+    work: theogony
+    passage: "444–447"
+    volume: hesiod-hymns
+    pages: [167]
+    topics: [domains]
+    says: >-
+      Hecate is good in the byre with Hermes to increase the stock; if she will,
+      she makes herds of kine and goats and flocks of sheep many from a few, or
+      many to be less.
+    quotes:
+      - text: "She is good in the byre with Hermes to increase the stock"
+        page: 167
+      - text: "The droves of kine and wide herds of goats and flocks of fleecy sheep, if she will, she increases from a few, or makes many to be less"
+        page: 167
+    names: [Hermes]
+    note: >-
+      "She" is Hecate, named in 441 (same page: "who pray to Hecate"). The
+      second sentence speaks of her alone.
+
+  - id: th2
+    work: theogony
+    passage: "938–939"
+    volume: hesiod-hymns
+    pages: [205]
+    topics: [parents, birth, domains, names]
+    says: >-
+      Maia, the daughter of Atlas, goes up into the holy bed of Zeus and bears
+      him glorious Hermes, the herald of the deathless gods.
+    quotes:
+      - text: "And Maia, the daughter of Atlas, bare to Zeus glorious Hermes, the herald of the deathless gods, for she went up into his holy bed"
+        page: 205
+    names: [Maia, Atlas, Zeus, Hermes]
+    note: >-
+      The lines give no place of birth. Apollodorus, Library 3.10.2, has a cave
+      of Cyllene.
+
+  - id: wd1
+    work: works-and-days
+    passage: "67–68"
+    volume: hesiod-hymns
+    pages: [63]
+    topics: [myth, names]
+    story: pandora
+    says: >-
+      Zeus charges Hermes the guide, the Slayer of Argus, to put in the maiden a
+      shameless mind and a deceitful nature.
+    quotes:
+      - text: "And he charged Hermes the guide, the Slayer of Argus, to put in her a shameless mind and a deceitful nature"
+        page: 63
+    names: [Hermes the guide, the Slayer of Argus]
+    note: >-
+      "He" is "the father of men and gods" (59, same page), Zeus. The poem does
+      not tell how Argus was slain; Apollodorus, Library 2.1.3, does.
+
+  - id: wd2
+    work: works-and-days
+    passage: "77–82"
+    volume: hesiod-hymns
+    pages: [63, 65]
+    topics: [myth, names, domains]
+    story: pandora
+    says: >-
+      The Guide, the Slayer of Argus, contrives within the maiden lies and
+      crafty words and a deceitful nature at the will of Zeus, and the Herald of
+      the gods puts speech in her. He calls this woman Pandora, because all who
+      dwell on Olympus each gave a gift, a plague to men.
+    quotes:
+      - text: "the Guide, the Slayer of Argus, contrived within her lies and crafty words and a deceitful nature at the"
+        page: 63
+      - text: "and the Herald of the gods put speech in her"
+        page: 65
+      - text: "he called this woman"
+        page: 65
+    names: [the Guide, the Slayer of Argus, the Herald of the gods, Pandora]
+    note: >-
+      The lines print by-names only; 67–68 (same scan page 63) has "Hermes the
+      guide, the Slayer of Argus". "He" who names her is, by the sentence, the
+      Herald of the gods. The stored text of 80–82 is damaged by pen marks
+      ("(And_he called this woman | / Pandora.!").
+
+  - id: wd3
+    work: works-and-days
+    passage: "83–89"
+    volume: hesiod-hymns
+    pages: [65]
+    topics: [myth, names, domains]
+    story: pandora
+    says: >-
+      The Father sends the Argus-Slayer, the swift messenger of the gods, to
+      take the snare to Epimetheus as a gift. Epimetheus forgets that Prometheus
+      had bidden him never to take a gift of Zeus, and accepts it.
+    quotes:
+      - text: "swift messenger of the gods, to take it to Epimetheus as a gift"
+        page: 65
+      - text: "And Epimetheus did not think on what Prometheus had said to him"
+        page: 65
+    names: [Argus-Slayer, Epimetheus, Prometheus, Olympian Zeus]
+    note: >-
+      The lines print "glorious Argus-Slayer" for Hermes (stored text: "sent
+      elorious Argus-Slayer, the"). "It" is the snare, Pandora (80–82).
+
+silent:
+  - topic: siblings
+    how: "He is one of many children of Zeus; no line speaks of a brother or sister of his by Maia."
+  - topic: consorts
+    how: "No line of the two poems names a consort or a love of Hermes."
+  - topic: children
+    how: "No line of the two poems names a child of Hermes."
+  - topic: symbols
+    how: "No hit gives him a staff, sandals, a cap or an animal; herds stand beside his name in Theogony 444–447."
+  - topic: worship
+    how: "No hit speaks of a temple, a sacrifice or a rite."
+  - topic: festivals
+    how: "No hit names a feast; the days of the Works and Days (765–828) do not name him."
+  - topic: appearance
+    how: "He is called glorious and swift; there is no description."
