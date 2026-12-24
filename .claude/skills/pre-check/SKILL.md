@@ -28,7 +28,7 @@ node tools/sources/page-image.ts <volume> <scan page> <file.jpg>
 node tools/content/validate.ts --check-fingerprint <file key> <id>
 ```
 
-The first command lists the statements without a verdict and those whose verdict is stale; the `awk` line prints one scan page. Verse is often stored in split columns there, so a quote can look broken: read on before you doubt it. The first command takes a page only; for glossary entries, `node tools/content/check.ts --release` reports `verdict-missing` and `verdict-stale`.
+The first command lists the statements without a verdict and those whose verdict is stale; the `awk` line prints one scan page. Verse is often stored in split columns there, so a quote can look broken: read on before you doubt it. For an entry, give the first command `glossary:<id>`; `node tools/content/check.ts --release` reports `verdict-missing` and `verdict-stale` for all files together.
 
 ## Each statement
 
