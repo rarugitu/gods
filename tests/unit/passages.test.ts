@@ -25,6 +25,7 @@ import {
   loadSchemes,
   parseAddress,
   parseIndex,
+  parseSchemes,
   printedOf,
   resolve,
   scanPagesOfPrinted,
@@ -980,4 +981,39 @@ test("a badly formed index is refused with the place of the fault", () => {
       ),
     /"breaks" must be a list/,
   );
+});
+
+test("the word before a range has the languages of the word before one number", () => {
+  const withLevel = (level: Record<string, unknown>): unknown => ({
+    ...loadSchemes(options),
+    schemes: [
+      {
+        source: "poem",
+        status: "confirmed",
+        cited: "x",
+        numbering: "x",
+        basis: "x",
+        example: "1",
+        works: [{ id: "poem", names: { en: "Poem" }, levels: [level] }],
+      },
+    ],
+  });
+  const label = { en: "line", pl: "w." };
+  const labelRange = { en: "lines", pl: "w." };
+  const level = { name: "line", label, labelRange };
+  assert.deepEqual(
+    parseSchemes(withLevel(level)).schemes[0]?.works[0]?.levels[0]?.labelRange,
+    labelRange,
+  );
+  // Otherwise a page in the language left out would print the English word.
+  for (const wrong of [
+    { name: "line", label, labelRange: { en: "lines" } },
+    { name: "line", labelRange },
+    { name: "line", label, labelRange: "lines" },
+  ]) {
+    assert.throws(
+      () => parseSchemes(withLevel(wrong)),
+      /"labelRange" must map the languages of "label" to words/,
+    );
+  }
 });

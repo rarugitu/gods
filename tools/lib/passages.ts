@@ -39,6 +39,8 @@ export const RANGE_SIGN = "–";
 export const LIST_SEPARATOR = "; ";
 /** What opens a printed page number in an address. */
 export const PAGE_MARK = "p. ";
+/** Between a word and its number on a page: a line must not end there. */
+const NO_BREAK_SPACE = "\u00a0";
 
 export class PassagesError extends Error {
   constructor(message: string) {
@@ -161,6 +163,8 @@ export interface LevelDef {
    * ("book" / "pieśń"). Levels without a label are joined with full stops.
    */
   label?: Record<string, string>;
+  /** The word before a range of this level ("lines"), for every language of `label`. */
+  labelRange?: Record<string, string>;
   /**
    * The edition prints extra lines (or sections) under the number before
    * them and a letter: "929a" to "929t" after line 929. Only the last level
@@ -270,6 +274,17 @@ function parseLevel(value: unknown, at: string): LevelDef {
       throw new PassagesError(`${at}: "label" must map languages to words`);
     }
     level.label = value["label"];
+  }
+  if (value["labelRange"] !== undefined) {
+    const range = value["labelRange"];
+    const languages = (map: object = {}): string =>
+      Object.keys(map).sort().join(", ");
+    if (!stringMap(range) || languages(range) !== languages(level.label)) {
+      throw new PassagesError(
+        `${at}: "labelRange" must map the languages of "label" to words`,
+      );
+    }
+    level.labelRange = range;
   }
   if (value["lettered"] !== undefined) {
     if (value["lettered"] !== true || type !== "number") {
@@ -999,6 +1014,10 @@ function displayLocator(
   lang: string,
   file: SchemesFile,
   partTitle: string | null,
+  /** What stands between a word and its number. */
+  space: string,
+  /** True for the passage of an original text (`originals`). */
+  original: boolean,
 ): { text: string; dotted: boolean } {
   const levels = work.levels;
   if (item.part !== undefined)
@@ -1006,12 +1025,15 @@ function displayLocator(
   const last = levels[levels.length - 1];
   if (last?.type === "entry") {
     return {
-      text: `${nameIn(file.entryMarks, lang)} ${String(item.start[0] ?? "")}`,
+      text: `${nameIn(file.entryMarks, lang)}${space}${String(item.start[0] ?? "")}`,
       dotted: false,
     };
   }
+  // Lines have a word where a translator counted them; the numbers of the
+  // original text beside that translation are those of the original, and
+  // stand in figures like every other.
   const labelled = levels.some(
-    (l) => l.type === "page" || l.label !== undefined,
+    (l) => l.type === "page" || (l.label !== undefined && !original),
   );
   if (!labelled) return { text: canonicalLocator(item, levels), dotted: true };
 
@@ -1032,10 +1054,13 @@ function displayLocator(
             ? `${String(value)}${RANGE_SIGN}${String(range)}`
             : String(value);
         if (level?.type === "page")
-          return `${isLast && range !== null ? marks[1] : marks[0]} ${span}`;
-        const label =
-          level?.label === undefined ? "" : nameIn(level.label, lang);
-        return label === "" ? span : `${label} ${span}`;
+          return `${isLast && range !== null ? marks[1] : marks[0]}${space}${span}`;
+        const words =
+          isLast && range !== null
+            ? (level?.labelRange ?? level?.label)
+            : level?.label;
+        const label = words === undefined ? "" : nameIn(words, lang);
+        return label === "" ? span : `${label}${space}${span}`;
       })
       .join(", ");
   if (item.end === null)
@@ -1057,16 +1082,16 @@ function displayLocator(
 }
 
 /**
- * The form of an address shown to readers, in English (`en`) or Polish
- * (`pl`): the name of the work and the passage, e.g. "Theogony 453–506" or
- * "Odyseja, pieśń 11, s. 284". The author and the translator are not part of
- * it; they come from SOURCES.md and from `resolve`.
+ * The passages of an address in words. The name of a work stands before the
+ * first passage from it; `unnamed` is a work the caller names itself.
  */
-export function formatAddress(
+function displayItems(
   sourceId: string,
   address: Address,
   lang: string,
-  options?: PassagesOptions,
+  options: PassagesOptions | undefined,
+  space: string,
+  unnamed: string | null | undefined,
 ): string {
   if (address.source !== sourceId) {
     throw new PassagesError(
@@ -1074,9 +1099,8 @@ export function formatAddress(
     );
   }
   const file = loadSchemes(options);
-  const scheme = itemScheme(address, options);
-  const works = worksOf(scheme, options);
-  let previous: string | null | undefined;
+  const works = worksOf(itemScheme(address, options), options);
+  let previous = unnamed;
   const parts = address.items.map((item) => {
     const work = workOfItem(works, item, sourceId);
     let partTitle: string | null = null;
@@ -1086,16 +1110,55 @@ export function formatAddress(
       );
       partTitle = part?.title ?? null;
     }
-    const locator = displayLocator(item, work, lang, file, partTitle);
+    const locator = displayLocator(
+      item,
+      work,
+      lang,
+      file,
+      partTitle,
+      space,
+      address.via !== undefined,
+    );
     const named = previous === undefined || item.work !== previous;
     previous = item.work;
     if (!named) return locator.text;
     return `${nameIn(work.names, lang)}${locator.dotted ? " " : ", "}${locator.text}`;
   });
-  const text = parts.join(LIST_SEPARATOR);
+  return parts.join(LIST_SEPARATOR);
+}
+
+/**
+ * An address in words, in English (`en`) or Polish (`pl`): the name of the
+ * work and the passage, e.g. "Theogony 453–506" or "Odyseja, pieśń 11,
+ * s. 284". The author and the translator are not part of it; they come from
+ * SOURCES.md and from `resolve`.
+ */
+export function formatAddress(
+  sourceId: string,
+  address: Address,
+  lang: string,
+  options?: PassagesOptions,
+): string {
+  const text = displayItems(sourceId, address, lang, options, " ", undefined);
   if (address.via === undefined) return text;
-  const note = file.originalNotes[scheme.original ?? ""];
+  const scheme = itemScheme(address, options);
+  const note = loadSchemes(options).originalNotes[scheme.original ?? ""];
   return note === undefined ? text : `${text} (${nameIn(note, lang)})`;
+}
+
+/**
+ * The passage of an address as a citation on a page prints it: the words of
+ * `formatAddress` without the name of the work, which the citation gives
+ * itself, and with a no-break space between a word and its number.
+ */
+export function formatPassage(
+  sourceId: string,
+  address: Address,
+  lang: string,
+  options?: PassagesOptions,
+): string {
+  const work = address.items[0]?.work;
+  return displayItems(sourceId, address, lang, options, NO_BREAK_SPACE, work);
 }
 
 // ---------------------------------------------------------------------------
