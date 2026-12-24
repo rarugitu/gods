@@ -15,6 +15,7 @@ import {
   plainView,
   shownSize,
   statusRows,
+  titleLanguages,
 } from "../../src/lib/views.ts";
 import type { GodView, ViewOptions } from "../../src/lib/views.ts";
 import {
@@ -702,5 +703,67 @@ test("an entry names the pages and the entries that lead to it", () => {
   assert.ok(
     both?.includes("Testus · Mockish mythology: /en/mockish/testus/"),
     both?.join(),
+  );
+});
+
+test("a title in another language than the page carries that language", () => {
+  // The repository's own data: the fixture has no book with such a title.
+  const own = loadContent(process.cwd());
+  const languages = (source: string, work: string | undefined, lang: string) =>
+    titleLanguages(
+      own,
+      citationParts(
+        own,
+        {
+          source,
+          passage: "1",
+          volume: "1",
+          pages: [1],
+          ...(work === undefined ? {} : { work }),
+        },
+        lang,
+      ),
+      lang,
+    );
+  // A name nobody translated is in the language of the book.
+  assert.deepEqual(languages("prose-edda", "gylfe", "pl"), { work: "en" });
+  assert.deepEqual(languages("prose-edda", "gylfe", "en"), {});
+  assert.deepEqual(languages("juengere-edda", "skaldskaparmal", "en"), {
+    title: "de",
+    work: "de",
+  });
+  // A title as the page of the sources marks it.
+  assert.deepEqual(languages("smith", undefined, "pl"), { title: "en" });
+  assert.deepEqual(languages("smith", undefined, "en"), {});
+  assert.deepEqual(languages("eneida", undefined, "en"), { title: "pl" });
+  assert.deepEqual(languages("eneida", undefined, "pl"), {});
+  // A translated title is in the language of the page, and so is what no data
+  // says anything about.
+  assert.deepEqual(languages("hesiod", "theogony", "pl"), {});
+  assert.deepEqual(languages("plutarch", "numa", "pl"), {});
+});
+
+test("the pieces of a citation carry the languages, and nothing else changes", () => {
+  const parts = {
+    source: "x",
+    rank: 1,
+    group: "A",
+    title: "Titel",
+    work: "Teil",
+    passage: "3",
+    ourTranslation: false,
+  };
+  assert.deepEqual(
+    citationSegments(
+      parts,
+      { translatedBy: "trans." },
+      { title: "de", work: "de" },
+    ),
+    [
+      { text: "Titel", title: true, lang: "de" },
+      { text: ", ", title: false },
+      { text: "Teil", title: false, lang: "de" },
+      { text: " 3", title: false },
+    ],
   );
 });

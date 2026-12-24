@@ -176,14 +176,14 @@ Notes on the pilot, 2026-12-24:
 
 | ID | Task | Done when | Size | Status |
 |---|---|---|---|---|
-| 4.1 | **Lists and filters.** A list per pantheon; filters by pantheon and domain | Browser tests pass in both languages | M | todo |
-| 4.2 | **Search.** By name, other spellings and page text, with and without diacritics, in each language | A fixed list of test searches passes, e.g. "odin" finds the page of Óðinn | M | todo |
-| 4.3 | **Languages.** The switch stays on the same page. The bare address follows the browser's language, falls back to English and works without scripts. Foreign names are marked with their language | Browser tests pass | M | todo |
-| 4.4 | **Sources page.** Built from `SOURCES.md` in ranked order, with the public-domain basis, scan links and the note on modernised quotes; in both languages | A check proves that page and file agree | M | todo |
-| 4.5 | **Glossary.** Entries, links from pages to entries, an alphabetical page per language | Browser tests pass; every link from a page leads to an entry | M | todo |
-| 4.6 | **Plain pages.** Home, About (says that AI drafts, that a separate AI pass checks each statement against its passage, and that the owner did not review each page), privacy note, "not found" page | Gate G5: the texts are approved by the checks in both languages; a fresh agent has compared each sentence about the site with the PRD, this plan and the site | M | todo |
-| 4.7 | **Error reports.** A link on every page opens a GitHub issue filled in with the page and language | The link works from a god page in each language | S | todo |
-| 4.8 | **Accessibility and speed.** A WCAG 2.2 AA review by checklist, beyond the automated test; a size limit per page, enforced by a check | Checklist done, findings fixed, limit recorded in `docs/DESIGN.md` | M | todo |
+| 4.1 | **Lists and filters.** A list per pantheon; filters by pantheon and domain | Browser tests pass in both languages | M | done |
+| 4.2 | **Search.** By name, other spellings and page text, with and without diacritics, in each language | A fixed list of test searches passes, e.g. "odin" finds the page of Óðinn | M | done |
+| 4.3 | **Languages.** The switch stays on the same page. The bare address follows the browser's language, falls back to English and works without scripts. Foreign names are marked with their language | Browser tests pass | M | done |
+| 4.4 | **Sources page.** Built from `SOURCES.md` in ranked order, with the public-domain basis, scan links and the note on modernised quotes; in both languages | A check proves that page and file agree | M | done |
+| 4.5 | **Glossary.** Entries, links from pages to entries, an alphabetical page per language | Browser tests pass; every link from a page leads to an entry | M | done |
+| 4.6 | **Plain pages.** Home, About (says that AI drafts, that a separate AI pass checks each statement against its passage, and that the owner did not review each page), privacy note, "not found" page | Gate G5: the texts are approved by the checks in both languages; a fresh agent has compared each sentence about the site with the PRD, this plan and the site | M | done |
+| 4.7 | **Error reports.** A link on every page opens a GitHub issue filled in with the page and language | The link works from a god page in each language | S | done |
+| 4.8 | **Accessibility and speed.** A WCAG 2.2 AA review by checklist, beyond the automated test; a size limit per page, enforced by a check | Checklist done, findings fixed, limit recorded in `docs/DESIGN.md` | M | done |
 
 ### M5 Content at scale
 
@@ -250,7 +250,8 @@ Added by this plan:
 - Before the release the public build holds the "coming soon" page alone; after it, approved pages only.
 - Built pages request nothing from other servers.
 - The Sources page agrees with `SOURCES.md`.
-- The accessibility test passes on every page type, and the test searches pass.
+- The accessibility test passes on every page type, and the test searches pass. The review by hand is in [`ACCESSIBILITY.md`](ACCESSIBILITY.md).
+- No page loads more than its type may (`DESIGN.md`, section 6).
 - A warning, not a failure: a Roman god's name on a Greek page outside quotes and name lists, and the reverse.
 
 ## 9. What the owner does

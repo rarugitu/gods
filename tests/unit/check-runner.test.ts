@@ -181,6 +181,7 @@ test("the repository's list of steps is valid and holds every kind of check", ()
     "draft-links",
     "report-links",
     "sources-page",
+    "page-size",
     "browser",
   ]) {
     assert.ok(names.includes(name), `the step "${name}" is missing`);

@@ -16,6 +16,8 @@ interface Props {
   page: SitePage;
   /** The heading of the page; the document title adds the name of the site. */
   title: string;
+  /** What the document title says besides: two gods can have the same name. */
+  about?: string;
   drafts?: readonly DraftNotice[];
   notes?: readonly NoteView[];
   /** The pantheon the page belongs to: it gives the page its accent colour. */
@@ -26,6 +28,7 @@ interface Props {
 const {
   page,
   title,
+  about,
   drafts = [],
   notes = [],
   pantheon,
@@ -38,7 +41,11 @@ const accent = model.pantheons.find((item) => item.id === pantheon)?.accent;
 
 <Base
   language={language}
-  title={title === texts.siteName ? title : `${title} – ${texts.siteName}`}
+  title={[
+    title,
+    ...(about === undefined ? [] : [about]),
+    ...(title === texts.siteName ? [] : [texts.siteName]),
+  ].join(" – ")}
   path={page.path}
   versions={versions(page)}
   accent={accent}

@@ -8,10 +8,16 @@
 // `hreflang` links to them. The two pages that belong to no language (the
 // bare address and "not found") pass none.
 //
+// The two fonts that every page draws its first screen with are asked for at
+// once, and not only when the styles have been read.
+//
 // In the draft build every page tells search engines to leave it out, and
 // the header links to the table of drafts.
 import "../styles/base.css";
 import "../styles/design.css";
+
+import headingFont from "../fonts/noto-serif-display/latin-normal.woff2?url";
+import bodyFont from "../fonts/source-sans-3/latin-normal.woff2?url";
 
 import SiteFooter from "../components/SiteFooter.astro";
 import { pageOfKind } from "../lib/content.ts";
@@ -85,6 +91,12 @@ const menu = (["browse", "search"] as const).flatMap((kind) => {
     {versions !== undefined && isStart && (
       <link rel="alternate" hreflang="x-default" href={absoluteUrl("/")} />
     )}
+    <link rel="icon" href={href("/favicon.ico")} sizes="32x32" />
+    <link rel="icon" href={href("/favicon.svg")} type="image/svg+xml" />
+    <link rel="apple-touch-icon" href={href("/apple-touch-icon.png")} />
+    {[bodyFont, headingFont].map((font) => (
+      <link rel="preload" href={font} as="font" type="font/woff2" crossorigin />
+    ))}
     <slot name="head" />
   </head>
   <body>

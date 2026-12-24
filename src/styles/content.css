@@ -136,6 +136,13 @@
   padding: 0.4em 1.2em 0.4em 0.4em;
 }
 
+/* Before other words of its line it keeps its own room, so that they do not
+   lie on it. */
+.fact-list .note-mark:not(:last-child) a {
+  margin-inline: -0.2em 0;
+  padding-inline: 0.6em 0.9em;
+}
+
 /* Before the next name on the same line the mark stands close, as in text. */
 .name-form:not(:last-child) .note-mark a {
   margin-right: 0;
@@ -146,6 +153,9 @@
    arrows line up and none falls onto a line of its own. */
 .notes li {
   position: relative;
+  /* As high as the arrow: what stands out of a note is cut off where a column
+     ends, and the arrow with it. */
+  min-height: 1.5rem;
   padding-right: 1.5rem;
   break-inside: avoid;
 }
@@ -319,6 +329,11 @@ span.draft-mark::after {
   .draft-banner,
   .note-back {
     display: none;
+  }
+
+  .notes li {
+    min-height: 0;
+    padding-right: 0;
   }
 
   .page {

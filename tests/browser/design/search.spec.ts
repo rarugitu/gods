@@ -49,6 +49,8 @@ const SEARCHES: Readonly<Record<string, readonly TestSearch[]>> = {
     { words: "greek", finds: "greek/zeus/" },
     { words: "odin norse", finds: "norse/odin/", first: true },
     { words: "norse wisdom", finds: "norse/odin/", marks: "Wisdom" },
+    // Before the page about the site, which has both words in one sentence.
+    { words: "roman god", finds: "roman/jupiter/", first: true },
     // The text of the pages, one word and several.
     { words: "windy tree", finds: "norse/odin/", marks: "windy" },
     { words: "shaggy fringe", finds: "glossary/#aegis", marks: "shaggy" },
@@ -65,6 +67,7 @@ const SEARCHES: Readonly<Record<string, readonly TestSearch[]>> = {
     // The mythology, alone and beside a name.
     { words: "nordycka", finds: "norse/odin/" },
     { words: "zeus mitologia grecka", finds: "greek/zeus/", first: true },
+    { words: "rzymski bóg", finds: "roman/jupiter/", first: true },
     // Polish letters, typed and left out: ś ć, ł, ą, ź and the rest.
     { words: "śmierć", finds: "norse/odin/", marks: "śmierć" },
     { words: "smierc", finds: "norse/odin/", marks: "śmierć" },
