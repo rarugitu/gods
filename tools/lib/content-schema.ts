@@ -517,6 +517,8 @@ export const SourceLabelsFileSchema = z.record(
       .optional(),
     /** The translator's name as a citation gives it. */
     translator: line.optional(),
+    /** The language of the translation: a language of the site. */
+    language: line.optional(),
     /** The parts of the source that another translator translated. */
     otherTranslators: z
       .array(

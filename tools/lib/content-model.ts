@@ -88,6 +88,8 @@ export interface SourceLabels {
   works: Record<string, { title: LangMap }>;
   /** The translator of the source, but for the parts under `otherTranslators`. */
   translator?: string;
+  /** The language of the translation, by its code. */
+  language?: string;
   otherTranslators?: TranslatorPart[];
 }
 
@@ -501,8 +503,18 @@ export interface CitationParts {
   passage: string;
   /** The translator of the passage cited; of two, both, joined by a comma. */
   translator?: string;
+  /** The language of the translation, when it is not the one asked for. */
+  language?: string;
   /** True when the source is in a language we translate ourselves. */
   ourTranslation: boolean;
+}
+
+/** The words a citation is printed with, in the language of the page. */
+export interface CitationWords {
+  /** Before the name of a translator. */
+  translatedBy: string;
+  /** The short names of languages, by code, for a translation in another one. */
+  languages?: Readonly<Record<string, string>>;
 }
 
 function groupOf(model: ContentModel, group: string): SourceGroup | undefined {
@@ -584,7 +596,12 @@ export function citationParts(
     labels.translator ?? "",
     ...(labels.otherTranslators ?? []).map((part) => part.translator),
   ];
-  if (translators.length > 0) parts.translator = translators.join(", ");
+  if (translators.length > 0) {
+    parts.translator = translators.join(", ");
+    if (labels.language !== undefined && labels.language !== lang) {
+      parts.language = labels.language;
+    }
+  }
   return parts;
 }
 
@@ -624,13 +641,18 @@ const OPENS_WITH_NUMBER = /^\p{Nd}/u;
  * author, title, work and passage, then the translator after the word the
  * caller gives for "translated by" in the language of the page.
  *
+ * One pair of brackets closes the line when there is something to say in it:
+ * the language of a translation that is not in the language of the page, and
+ * the `remark` of the caller, such as the mark of our own translation.
+ *
  * A passage that opens with a number follows the title after a space
  * ("*Theogony* 453–506"); one that opens with a word follows after a comma
  * ("*Odyseja*, pieśń 11, s. 284"). The words come from `citationParts`.
  */
 export function formatCitation(
   parts: CitationParts,
-  words: { translatedBy: string },
+  words: CitationWords,
+  remark?: string,
 ): string {
   const titles = citationTitles(parts).map((title) =>
     title.marked ? `*${title.text}*` : title.text,
@@ -650,7 +672,14 @@ export function formatCitation(
     parts.translator === undefined
       ? ""
       : `, ${words.translatedBy} ${parts.translator}`;
-  return `${head.join(", ")}${tail}`;
+  const inBrackets = [
+    parts.language === undefined
+      ? undefined
+      : (words.languages?.[parts.language] ?? parts.language),
+    remark,
+  ].filter((item) => item !== undefined);
+  const end = inBrackets.length === 0 ? "" : ` (${inBrackets.join("; ")})`;
+  return `${head.join(", ")}${tail}${end}`;
 }
 
 /** The rank of a source: 1 is the highest authority. Undefined for an unknown source. */

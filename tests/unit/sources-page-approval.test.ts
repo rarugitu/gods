@@ -16,6 +16,7 @@ import { tmpdir } from "node:os";
 import { dirname, join } from "node:path";
 import { after, test } from "node:test";
 
+import { loadInterfaceTexts } from "../../src/lib/i18n.ts";
 import { sitePages } from "../../src/lib/pages.ts";
 import { sourcesPageView } from "../../src/lib/views.ts";
 import type { ViewOptions } from "../../src/lib/views.ts";
@@ -265,7 +266,13 @@ test("the preview marks the page as a draft, and a public build does not print o
   const view = (state: ViewOptions["state"]) =>
     sourcesPageView(
       page,
-      { model, state, lang: "pl", translatedBy: "przeł.", images: new Map() },
+      {
+        model,
+        state,
+        lang: "pl",
+        words: loadInterfaceTexts("pl").notes,
+        images: new Map(),
+      },
       { died: "zm. {year}" },
     );
   assert.deepEqual(

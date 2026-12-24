@@ -24,7 +24,7 @@ for (const image of model.images.values()) {
 const indexOf = (state: SiteState, lang: string) =>
   searchIndex(
     sitePages(model, state),
-    { model, state, lang, translatedBy: "trans.", images },
+    { model, state, lang, words: loadInterfaceTexts(lang).notes, images },
     loadInterfaceTexts(lang),
   );
 

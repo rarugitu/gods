@@ -5,6 +5,7 @@ import assert from "node:assert/strict";
 import { join } from "node:path";
 import { test } from "node:test";
 
+import { loadInterfaceTexts } from "../../src/lib/i18n.ts";
 import {
   isLongName,
   citationSegments,
@@ -47,7 +48,7 @@ const options = (state: SiteState, lang: string): ViewOptions => ({
   model,
   state,
   lang,
-  translatedBy: lang === "pl" ? "przeł." : "trans.",
+  words: loadInterfaceTexts(lang).notes,
   images,
 });
 
@@ -235,7 +236,7 @@ test("every cited statement has one numbered note, in the order of the page", ()
     ),
     [
       "Testor, The Trials 1, trans. Translator",
-      "Ballada o próbach, stanza 1, trans. Tłumacz",
+      "Ballada o próbach, stanza 1, trans. Tłumacz (Polish)",
     ],
   );
   // Only the statement that rests on our own translation alone says so.
@@ -313,14 +314,18 @@ test("a page shows the quotes of its language, ours marked as ours", () => {
       [
         "Testus był pierwszym z bogów prób i strzegł lampy prób na Górze Atrap.",
         true,
-        "Testor, Próby 1, przeł. Translator",
+        "Testor, Próby 1, przeł. Translator (ang.; cytat w przekładzie własnym)",
       ],
       [
         "[Testus], pierwszy z bogów prób, strzegł lampy",
         false,
         "Ballada o próbach, strofa 1, przeł. Tłumacz",
       ],
-      ["Testus strzeże lampy na zmyślonej górze.", true, "Fragmenta ficta 1"],
+      [
+        "Testus strzeże lampy na zmyślonej górze.",
+        true,
+        "Fragmenta ficta 1 (przekład własny)",
+      ],
     ],
   );
   // A quote that is evidence only is on no page.

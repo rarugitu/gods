@@ -130,9 +130,17 @@ const InterfaceTextsSchema = z.strictObject({
     /** Read with the number: "Note 3". */
     note: text,
     back: text,
+    /** On what rests only on sources we translate ourselves. */
     ourTranslation: text,
+    /** On a quote from a published translation in another language. */
+    ourQuote: text,
     /** The word before a translator's name: "trans." */
     translatedBy: text,
+    /**
+     * After a translator: the language of the translation, by its code. One
+     * short word for every other language of the site.
+     */
+    languages: z.record(z.string(), text),
   }),
   image: z.strictObject({
     aiGenerated: text,
@@ -218,10 +226,19 @@ export function loadAllInterfaceTexts(
   languages: readonly Language[],
   root: string = process.cwd(),
 ): ReadonlyMap<string, InterfaceTexts> {
+  const codes = languages.map((language) => language.code);
   return new Map(
-    languages.map((language) => [
-      language.code,
-      loadInterfaceTexts(language.code, root),
-    ]),
+    codes.map((code) => {
+      const texts = loadInterfaceTexts(code, root);
+      const missing = codes.filter(
+        (other) => other !== code && texts.notes.languages[other] === undefined,
+      );
+      if (missing.length > 0) {
+        throw new InterfaceTextsError(
+          `${join(root, "src", "i18n", `${code}.yaml`)}: notes.languages: no word for ${missing.map((other) => `"${other}"`).join(", ")}`,
+        );
+      }
+      return [code, texts];
+    }),
   );
 }

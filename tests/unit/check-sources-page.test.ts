@@ -300,6 +300,12 @@ test("what the file may not hold is an error", () => {
       "Tester, *Próby*",
       /citations of "testament" say/,
     ],
+    [
+      "content/data/sources.yaml",
+      "language: pl",
+      "language: en",
+      /citations of "ballad" say that the translation is in "en" \(sources\.yaml\), and SOURCES\.md, line \d+, says Polish/,
+    ],
     [DATA, "{{la|Fragmenta", "{{xx|Fragmenta", /unknown language tag "xx"/],
     [DATA, "{died} (limit", "{dead} (limit", /unknown value "\{dead\}"/],
     [

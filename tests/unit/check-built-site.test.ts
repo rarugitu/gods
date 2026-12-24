@@ -517,7 +517,13 @@ const searched = (
 ): SearchEntry[] =>
   searchIndex(
     sitePages(model, "released"),
-    { model, state: "released", lang, translatedBy: "", images: SERVED },
+    {
+      model,
+      state: "released",
+      lang,
+      words: loadInterfaceTexts(lang).notes,
+      images: SERVED,
+    },
     loadInterfaceTexts(lang),
   ).map((entry) =>
     entry.path === `/${lang}/${path}` ? { ...entry, ...change(entry) } : entry,
@@ -1107,7 +1113,7 @@ test("after the release an index that lacks the introduction to a pantheon fails
             model: withIntro,
             state: "released",
             lang,
-            translatedBy: "",
+            words: loadInterfaceTexts(lang).notes,
             images: SERVED,
           },
           loadInterfaceTexts(lang),

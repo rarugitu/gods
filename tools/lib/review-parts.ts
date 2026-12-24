@@ -38,6 +38,7 @@ import type {
   CheckState,
   Citable,
   Citation,
+  CitationWords,
   ContentDoc,
   ContentModel,
   Flag,
@@ -92,8 +93,7 @@ export interface ReviewContext {
 }
 
 /** The words a citation is printed with in a language. */
-export interface CitationWords {
-  translatedBy: string;
+export interface SheetWords extends CitationWords {
   ourTranslation: string;
   /**
    * The language the words are in: the language asked for, or the default
@@ -113,12 +113,21 @@ const LAST_RESORT = {
   ourTranslation: "our translation",
 };
 
-const citationWordsCache = new Map<string, CitationWords>();
+const citationWordsCache = new Map<string, SheetWords>();
+
+function wordsByCode(value: unknown): Record<string, string> {
+  if (typeof value !== "object" || value === null) return {};
+  return Object.fromEntries(
+    Object.entries(value).filter(
+      (entry): entry is [string, string] => typeof entry[1] === "string",
+    ),
+  );
+}
 
 function interfaceWords(
   root: string,
   lang: string,
-): { translatedBy: string; ourTranslation: string } | null {
+): Omit<SheetWords, "from"> | null {
   for (const base of [root, OWN_ROOT]) {
     const file = join(base, ...INTERFACE_TEXTS, `${lang}.yaml`);
     if (!existsSync(file)) continue;
@@ -127,12 +136,19 @@ function interfaceWords(
         parse(readFileSync(file, "utf8")) as { notes?: unknown } | null
       )?.notes;
       if (typeof notes !== "object" || notes === null) continue;
-      const { translatedBy, ourTranslation } = notes as Record<string, unknown>;
+      const { translatedBy, ourTranslation, languages } = notes as Record<
+        string,
+        unknown
+      >;
       if (
         typeof translatedBy === "string" &&
         typeof ourTranslation === "string"
       )
-        return { translatedBy, ourTranslation };
+        return {
+          translatedBy,
+          ourTranslation,
+          languages: wordsByCode(languages),
+        };
     } catch {
       // A file that cannot be read is the site's fault to report, not the sheet's.
     }
@@ -141,15 +157,13 @@ function interfaceWords(
 }
 
 /**
- * The words for "translated by" and "our translation" in a language. They
+ * The words for "translated by", "our translation" and the languages of
+ * translations in a language. They
  * are interface texts of the site (`src/i18n/<lang>.yaml`, under `notes`),
  * read here so that a sheet prints a citation as the page prints it and the
  * code names no language. `from` says when another language had to serve.
  */
-export function citationWords(
-  model: ContentModel,
-  lang: string,
-): CitationWords {
+export function citationWords(model: ContentModel, lang: string): SheetWords {
   const key = `${model.root}\n${lang}`;
   let words = citationWordsCache.get(key);
   if (words === undefined) {
@@ -625,12 +639,19 @@ export function printedCitation(
     if (passage === undefined) {
       escaped.passage = `${ICON.warn} **no passage in this language**`;
     }
-    const printed = formatCitation(escaped, {
-      translatedBy: escapeMarkdown(words.translatedBy),
-    });
-    return parts.ourTranslation
-      ? `${printed} (${escapeMarkdown(words.ourTranslation)})`
-      : printed;
+    return formatCitation(
+      escaped,
+      {
+        translatedBy: escapeMarkdown(words.translatedBy),
+        languages: Object.fromEntries(
+          Object.entries(words.languages ?? {}).map(([code, word]) => [
+            code,
+            escapeMarkdown(word),
+          ]),
+        ),
+      },
+      parts.ourTranslation ? escapeMarkdown(words.ourTranslation) : undefined,
+    );
   } catch (error) {
     if (!(error instanceof ContentError)) throw error;
     return `${ICON.warn} source ${code(cite.source)} has no entry in the data files: ${escapeMarkdown(passage ?? "")}`;

@@ -490,6 +490,23 @@ export function loadData(
       if (entry.author !== undefined) labels.author = entry.author;
       if (entry.title !== undefined) labels.title = entry.title;
       if (entry.translator !== undefined) labels.translator = entry.translator;
+      if (entry.language !== undefined) {
+        labels.language = entry.language;
+        if (!context.languageCodes.includes(entry.language)) {
+          add(
+            "language",
+            [id, "language"],
+            `unknown language "${entry.language}" (${DATA_FILES.languages} has: ${listOf(context.languageCodes)})`,
+          );
+        }
+        if (entry.translator === undefined) {
+          add(
+            "rule",
+            [id, "language"],
+            'the language of a translation stands beside its "translator"',
+          );
+        }
+      }
       if (entry.otherTranslators !== undefined) {
         labels.otherTranslators = entry.otherTranslators.map(
           ({ work, ...part }) =>

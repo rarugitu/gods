@@ -1,19 +1,15 @@
 ---
-// A quote that the page prints, with the passage it is from. Our own
-// translation is marked as ours. Verse keeps its lines: a `br` parts them, so
+// A quote that the page prints, with the passage it is from; the citation says
+// so when the translation is our own. Verse keeps its lines: a `br` parts them, so
 // that they stay apart where no style reaches.
 import Citation from "./Citation.astro";
-import { textsFor } from "../lib/i18n-texts.ts";
-import type { Language } from "../lib/site.ts";
 import type { QuoteView } from "../lib/views.ts";
 
 interface Props {
   quote: QuoteView;
-  language: Language;
 }
 
-const { quote, language } = Astro.props;
-const texts = textsFor(language);
+const { quote } = Astro.props;
 ---
 
 <figure class="quote">
@@ -33,8 +29,5 @@ const texts = textsFor(language);
   </blockquote>
   <figcaption>
     <Citation segments={quote.citation} />
-    {quote.ours && (
-      <span class="our-translation"> ({texts.notes.ourTranslation})</span>
-    )}
   </figcaption>
 </figure>

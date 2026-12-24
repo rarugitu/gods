@@ -64,20 +64,20 @@ Every colour, size and space is a custom property on `:root`. Styles use the nam
 
 ## 4. The parts of the god page
 
-In the order of reading: pantheon, name and original form; artwork; summary; the quotes of the summary; domains, symbols, other spellings; relatives; myths; other versions; the sections of the pantheon's template (worship, festivals); sources. The numbers of the notes follow this order.
+In the order of reading: pantheon, name and original form; artwork; summary; the quotes of the summary; domains, symbols, other names and spellings; relations; myths; other versions; the sections of the pantheon's template (worship, festivals); sources. The numbers of the notes follow this order.
 
 | Part | Component | Rule |
 |---|---|---|
 | Artwork and label | `Figure.astro` | Title, creator and date, then credit, licence and origin. An AI image says so in bold. The browser picks one of the sizes the build makes (section 6). No image yet: a grey field marked as a placeholder, in the draft build only |
-| Quote | `Quotes.astro`, `Quote.astro` | Set apart by its letters and a rule, never by colour alone, always with its passage. Our own translation is marked |
+| Quote | `Quotes.astro`, `Quote.astro` | Set apart by its letters and a rule, never by colour alone, always with its passage. Our own translation is marked in the brackets that close the passage |
 | Note mark | `NoteMark.astro` | A raised number in the accent colour, read out as "Note 12". It never opens up the lines or starts one |
 | Sources | `Notes.astro` | One note per cited statement; the arrow leads back |
 | Short lists | `LabelList.astro` | A symbol gets its capital from the page, the file stays as it is |
-| Other spellings | `Name.astro` | Names of one language stand together, the language said once |
+| Other names and spellings | `Name.astro` | Names of one language stand together, the language said once |
 | Other versions | `GodPage.astro` | A version without a title of its own gets no heading |
 | Not known | `Part.astro` | "Not known from the sources." in the place of the part |
 
-The family tree (phase 2) has no place marked on the page. It would follow the relatives.
+The family tree (phase 2) has no place marked on the page. It would follow the relations.
 
 ### Lists and search
 

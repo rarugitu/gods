@@ -274,7 +274,7 @@ test.describe("a god page", () => {
 
     // The first sentence rests on two passages: both are in its note.
     await expect(notes.nth(0).locator(".note-citations")).toHaveText(
-      "Testor, The Trials 1, trans. Translator; Ballada o próbach, stanza 1, trans. Tłumacz",
+      "Testor, The Trials 1, trans. Translator; Ballada o próbach, stanza 1, trans. Tłumacz (Polish)",
     );
     await expect(notes.nth(0).locator("cite")).toHaveText([
       "The Trials",
@@ -326,7 +326,7 @@ test.describe("a god page", () => {
       "Testus strzeże lampy na zmyślonej górze.",
     ]);
     await expect(quotes.locator("figcaption")).toHaveText([
-      "Testor, Próby 1, przeł. Translator (przekład własny)",
+      "Testor, Próby 1, przeł. Translator (ang.; cytat w przekładzie własnym)",
       "Ballada o próbach, strofa 1, przeł. Tłumacz",
       "Fragmenta ficta 1 (przekład własny)",
     ]);

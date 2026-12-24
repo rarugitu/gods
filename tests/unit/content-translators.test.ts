@@ -54,6 +54,79 @@ const problemsOf = (root: string): string[] =>
     // The loader adds that it stopped at the data files.
     .filter((line) => !line.startsWith("content: "));
 
+test("a translation in another language than the page says so, in the one pair of brackets that closes the line", () => {
+  const printed = (
+    root: string,
+    lang: string,
+    languages: Record<string, string>,
+    remark?: string,
+  ): string =>
+    formatCitation(
+      citationParts(
+        loadContent(root),
+        {
+          source: "testament",
+          work: "trials",
+          passage: "1",
+          volume: "x",
+          pages: [0],
+        },
+        lang,
+      ),
+      { translatedBy: "by", languages },
+      remark,
+    );
+  const root = sampleWith(
+    "  translator: Translator\n",
+    "  translator: Translator\n  language: en\n",
+  );
+  assert.deepEqual(problemsOf(root), []);
+  const words = { en: "ang.", pl: "Polish" };
+  assert.equal(
+    printed(root, "en", words),
+    "Testor, *The Trials* 1, by Translator",
+  );
+  assert.equal(
+    printed(root, "pl", words),
+    "Testor, *Próby* 1, by Translator (ang.)",
+  );
+  assert.equal(
+    printed(root, "pl", words, "ours"),
+    "Testor, *Próby* 1, by Translator (ang.; ours)",
+  );
+  assert.equal(
+    printed(root, "en", words, "ours"),
+    "Testor, *The Trials* 1, by Translator (ours)",
+  );
+  // Without a word for it the code stands there: it is never left out.
+  assert.equal(
+    printed(root, "pl", {}),
+    "Testor, *Próby* 1, by Translator (en)",
+  );
+  // A source that says nothing about its language gets no such word.
+  assert.equal(
+    printed(SAMPLE, "pl", words),
+    "Testor, *Próby* 1, by Translator",
+  );
+});
+
+test("the language of a translation is a language of the site, beside a translator", () => {
+  const [unknown] = problemsOf(
+    sampleWith(
+      "  translator: Translator\n",
+      "  translator: Translator\n  language: xx\n",
+    ),
+  );
+  assert.match(unknown ?? "", /testament\.language: unknown language "xx"/u);
+  const [alone] = problemsOf(
+    sampleWith("  translator: Translator\n", "  language: en\n"),
+  );
+  assert.match(
+    alone ?? "",
+    /testament\.language: .*stands beside its "translator"/u,
+  );
+});
+
 test("the numbers of an address are read on every level", () => {
   const read = (passage: string): unknown =>
     passageSpans(passage)?.map((span) => [span.start, span.end]);
