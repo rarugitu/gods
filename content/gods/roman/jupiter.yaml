@@ -1,9 +1,10 @@
-# Jupiter. The image is still missing (Image scout).
+# Jupiter.
 id: jupiter
 pantheon: roman
 type: god
 name:
   en: Jupiter
+  pl: Jowisz
 original:
   text: Iuppiter
   lang: la
@@ -120,6 +121,7 @@ symbols:
   - id: thunderbolt
     name:
       en: thunderbolt
+      pl: piorun
     cites:
       - source: fasti
         passage: 1.201–202
@@ -144,6 +146,7 @@ symbols:
   - id: eagle
     name:
       en: eagle
+      pl: orzeł
     cites:
       - source: metamorphoses
         passage: 10.157–158
@@ -169,6 +172,7 @@ symbols:
   - id: oak
     name:
       en: oak
+      pl: dąb
     cites:
       - source: metamorphoses
         passage: 7.622–623
@@ -192,6 +196,7 @@ symbols:
   - id: sceptre
     name:
       en: sceptre
+      pl: berło
     cites:
       - source: smith
         passage: Jupiter
@@ -207,6 +212,7 @@ symbols:
   - id: flint-stone
     name:
       en: flint stone
+      pl: krzemień
     cites:
       - source: smith
         passage: Jupiter
@@ -227,6 +233,7 @@ relatives:
     kind: parent
     name:
       en: Saturn
+      pl: Saturn
     ref: saturn
     cites:
       - source: aeneid
@@ -253,6 +260,7 @@ relatives:
     kind: parent
     name:
       en: Ops
+      pl: Ops
     cites:
       - source: edition-notes
         work: metamorphoses-2
@@ -289,6 +297,7 @@ relatives:
     kind: sibling
     name:
       en: Vesta
+      pl: Westa
     ref: vesta
     cites:
       - source: fasti
@@ -307,6 +316,7 @@ relatives:
     kind: sibling
     name:
       en: Ceres
+      pl: Ceres
     ref: ceres
     cites:
       - source: metamorphoses
@@ -336,6 +346,7 @@ relatives:
     kind: sibling
     name:
       en: Juno
+      pl: Junona
     ref: juno
     cites:
       - source: aeneid
@@ -354,6 +365,7 @@ relatives:
     kind: sibling
     name:
       en: Neptune
+      pl: Neptun
     ref: neptune
     cites:
       - source: metamorphoses
@@ -381,6 +393,7 @@ relatives:
     kind: sibling
     name:
       en: Pluto
+      pl: Pluton
     cites:
       - source: metamorphoses
         passage: "5.395"
@@ -412,6 +425,7 @@ relatives:
     kind: consort
     name:
       en: Juno
+      pl: Junona
     ref: juno
     cites:
       - source: aeneid
@@ -430,6 +444,7 @@ relatives:
     kind: consort
     name:
       en: Ceres
+      pl: Ceres
     ref: ceres
     cites:
       - source: fasti
@@ -456,6 +471,7 @@ relatives:
     kind: consort
     name:
       en: Maia
+      pl: Maja
     cites:
       - source: fasti
         passage: 5.85–88
@@ -476,6 +492,7 @@ relatives:
     kind: consort
     name:
       en: Latona
+      pl: Latona
     cites:
       - source: edition-notes
         work: metamorphoses-2
@@ -495,6 +512,7 @@ relatives:
     kind: child
     name:
       en: Venus
+      pl: Wenus
     ref: venus
     cites:
       - source: aeneid
@@ -518,6 +536,7 @@ relatives:
     kind: child
     name:
       en: Mercury
+      pl: Merkury
     ref: mercury
     cites:
       - source: aeneid
@@ -543,6 +562,7 @@ relatives:
     kind: child
     name:
       en: Minerva
+      pl: Minerwa
     ref: minerva
     cites:
       - source: fasti
@@ -569,6 +589,7 @@ relatives:
     kind: child
     name:
       en: Apollo
+      pl: Apollo
     ref: apollo
     cites:
       - source: metamorphoses
@@ -596,6 +617,7 @@ relatives:
     kind: child
     name:
       en: Diana
+      pl: Diana
     ref: diana
     cites:
       - source: edition-notes
@@ -616,6 +638,7 @@ relatives:
     kind: child
     name:
       en: Bacchus
+      pl: Bachus
     cites:
       - source: metamorphoses
         passage: 3.260–261
@@ -641,6 +664,7 @@ relatives:
     kind: child
     name:
       en: Proserpina
+      pl: Prozerpina
     cites:
       - source: fasti
         passage: 4.585–588
@@ -667,6 +691,7 @@ relatives:
     kind: child
     name:
       en: Hercules
+      pl: Herkules
     cites:
       - source: aeneid
         passage: "8.301"
@@ -691,6 +716,7 @@ relatives:
     kind: counterpart
     name:
       en: Zeus
+      pl: Zeus
     ref: greek/zeus
     cites:
       - source: smith
@@ -712,6 +738,7 @@ summary:
   - id: s1
     text:
       en: Jupiter is the king of gods and men, and clears the sky and its storms.
+      pl: Jowisz jest królem bogów i ludzi, rozpogadza niebo i rozprasza burze.
     cites:
       - source: aeneid
         passage: 1.223–256
@@ -739,6 +766,7 @@ summary:
   - id: s2
     text:
       en: He is a son of [[saturn|Saturn]], and [[juno|Juno]] is both his sister and wife.
+      pl: Jest synem [[saturn|Saturna]], a [[juno|Junona]] jest zarazem jego siostrą i żoną.
     cites:
       - source: aeneid
         passage: 1.46–48
@@ -766,6 +794,7 @@ summary:
       en:
         According to Smith's *Dictionary*, the Romans believed that he decided the course of human
         affairs.
+      pl: Według *Słownika* Smitha Rzymianie wierzyli, że to on decyduje o biegu ludzkich spraw.
     cites:
       - source: smith
         passage: Jupiter
@@ -783,6 +812,7 @@ summary:
   - id: s4
     text:
       en: In Virgil's *Aeneid* he grants the Romans their empire.
+      pl: W *Eneidzie* Wergiliusza Jowisz daje Rzymianom imperium.
     cites:
       - source: aeneid
         passage: 1.223–256
@@ -811,12 +841,14 @@ myths:
   - id: empire
     title:
       en: The promise of empire
+      pl: Obietnica imperium
     claims:
       - id: empire-1
         text:
           en:
             "In Virgil's *Aeneid*, [[venus|Venus]] reminds her father Jupiter of a promise: the Romans will
             arise from the people of fallen Troy."
+          pl: "W *Eneidzie* Wergiliusza [[venus|Wenus]] przypomina swemu ojcu Jowiszowi obietnicę: Rzymianie będą się wywodzić z ludu upadłej Troi."
         cites:
           - source: aeneid
             passage: 1.223–239
@@ -838,6 +870,7 @@ myths:
       - id: empire-2
         text:
           en: He answers that he has given the Romans power without limit or end.
+          pl: Jowisz odpowiada, że dał Rzymianom władzę bez granic i bez końca.
         cites:
           - source: aeneid
             passage: 1.276–279
@@ -857,14 +890,25 @@ myths:
               - 47
             quotes:
               - text: Tym ia ni granic pańftwa, ni czasu nie kładę.
+                shown:
+                  pl:
+                    text: Tym ja ni granic państwa, ni czasu nie kładę.
               - text: Bez końca dałem władzę
         check:
           verdict: supported
           date: 2026-12-24
           fingerprint: sha256:8202201b807ead1b
+        flags:
+          - note: "Which words of Dmochowski’s *Eneida* does the Polish page show? The citation stores two pieces, line 1.286 and the first half of 1.287 („Bez końca dałem władzę”). Shown both, they would print as two separate quotes with the same source line, and the page would have three quotes where the guide (section 9) allows two."
+            by: translator
+            lang: pl
+            date: 2026-12-24
+            status: resolved
+            answer: "Only line 1.286 is shown: it is a whole line of verse and says both “no bounds” and “no periods” (standing rule of the owner, 2026-12-24)."
       - id: empire-4
         text:
           en: Later Jupiter forbids Juno to pursue the Trojans further.
+          pl: Później Jowisz zabrania Junonie dalej ścigać Trojan.
         cites:
           - source: aeneid
             passage: 12.791–806
@@ -888,6 +932,7 @@ myths:
           en:
             She yields, but asks that the Latins, the Trojans' future allies, keep their name, language and
             dress.
+          pl: Junona ustępuje, lecz prosi, by Latynowie, przyszli sprzymierzeńcy Trojan, zachowali swoją nazwę, język i strój.
         cites:
           - source: aeneid
             passage: 12.818–825
@@ -911,6 +956,7 @@ myths:
       - id: empire-6
         text:
           en: Jupiter grants her wish and says he will make them all Latins of one language.
+          pl: Jowisz spełnia jej życzenie i mówi, że uczyni ich wszystkich Latynami mówiącymi jednym językiem.
         cites:
           - source: aeneid
             passage: 12.833–837
@@ -927,10 +973,12 @@ myths:
   - id: stayer
     title:
       en: Jupiter the Stayer
+      pl: Jowisz Powstrzymujący
     claims:
       - id: stayer-1
         text:
           en: Livy tells that Rome's enemies, the Sabines, hold its citadel and put its army to flight.
+          pl: Liwiusz opowiada, że wrogowie Rzymu, Sabinowie, mają w ręku jego twierdzę i zmuszają rzymskie wojsko do ucieczki.
         cites:
           - source: livy
             work: history
@@ -953,6 +1001,7 @@ myths:
           en:
             Romulus, the city's founder, begs Jupiter to stop the flight and vows a temple to him as the
             Stayer.
+          pl: Romulus, założyciel miasta, błaga Jowisza o powstrzymanie ucieczki i ślubuje mu świątynię jako Powstrzymującemu.
         cites:
           - source: livy
             work: history
@@ -969,11 +1018,19 @@ myths:
           verdict: supported
           date: 2026-12-24
           fingerprint: sha256:4e6503c63f7e4471
+        flags:
+          - note: "The byname. Livy’s Latin calls the god Stator, and Polish books usually keep „Jowisz Stator”. The English page gives the meaning, “the Stayer”, as Foster does. „Jowisz Stator” or a Polish word?"
+            by: translator
+            lang: pl
+            date: 2026-12-24
+            status: resolved
+            answer: "„Jowisz Powstrzymujący”: it says what the English says, and the reader sees the tie to the flight that he stops („powstrzymanie ucieczki”) (standing rule of the owner, 2026-12-24)."
       - id: stayer-3
         text:
           en:
             He cries that Jupiter commands them to fight on, and they stand as though directed by a voice
             from heaven.
+          pl: Woła, że Jowisz każe Rzymianom walczyć dalej, a oni zatrzymują się, jakby kierował nimi głos z nieba.
         cites:
           - source: livy
             work: history
@@ -991,6 +1048,7 @@ myths:
       - id: stayer-4
         text:
           en: The battle is renewed, and the Romans have the advantage.
+          pl: Bitwa rozpoczyna się na nowo, a przewagę mają Rzymianie.
         cites:
           - source: livy
             work: history
@@ -1008,10 +1066,12 @@ myths:
   - id: shield
     title:
       en: Numa and the shield from heaven
+      pl: Numa i tarcza z nieba
     claims:
       - id: shield-1
         text:
           en: In Ovid's *Fasti*, Jupiter scatters lightning, and Numa, the king of Rome, is afraid.
+          pl: W *Fasti* Owidiusza Jowisz sypie błyskawicami, a Numę, króla Rzymu, ogarnia lęk.
         cites:
           - source: fasti
             passage: 3.276–288
@@ -1040,6 +1100,7 @@ myths:
           en:
             His wife, the nymph Egeria, says that the native gods Picus and Faunus can teach him how to
             atone for the thunderbolt.
+          pl: Jego żona, nimfa Egeria, mówi, że rodzimi bogowie Pikus i Faun mogą go nauczyć, jak odprawić obrzęd przebłagalny po uderzeniu pioruna.
         cites:
           - source: fasti
             passage: 3.261–276
@@ -1063,9 +1124,23 @@ myths:
           verdict: supported
           date: 2026-12-24
           fingerprint: sha256:97305b59c4741cdb
+        flags:
+          - note: "“Atone for the thunderbolt” (here and in shield-9). „Odpokutować za piorun” would make Numa guilty of something, and the passage names no guilt: it speaks of a “ritual of expiation” that averts the wrath of Jove. Which Polish words?"
+            by: translator
+            lang: pl
+            date: 2026-12-24
+            status: resolved
+            answer: "„Dokonać przebłagania za piorun” in both sentences: it names a rite and no guilt (standing rule of the owner, 2026-12-24)."
+          - note: "The wording chosen in the flag above does not work for a reader: one makes amends „za” a wrong of one's own, so „przebłaganie za piorun” sounds as if the thunderbolt were the guilt, and „dokonać przebłagania” has the ring of the church. Which words instead, here and in shield-9?"
+            by: checker
+            lang: pl
+            date: 2026-12-24
+            status: resolved
+            answer: "„Odprawić obrzęd przebłagalny po uderzeniu pioruna”, which replaces the answer above in both sentences: it names the “ritual of expiation” of the passage, says plainly what it is for, and names no guilt (standing rule of the owner, 2026-12-24)."
       - id: shield-3
         text:
           en: Numa puts the two in shackles, and they draw Jupiter down from the sky.
+          pl: Numa zakuwa obu w kajdany, a oni ściągają Jowisza z nieba.
         cites:
           - source: fasti
             passage: 3.305–328
@@ -1085,6 +1160,7 @@ myths:
       - id: shield-9
         text:
           en: Numa asks how to atone for thunderbolts, and the god answers in riddles.
+          pl: Numa pyta, jak odprawiać obrzęd przebłagalny po uderzeniu pioruna, a bóg odpowiada zagadkami.
         cites:
           - source: fasti
             passage: 3.333–338
@@ -1102,6 +1178,7 @@ myths:
       - id: shield-4
         text:
           en: The god tells the king to cut off a head, and Numa offers an onion.
+          pl: Bóg mówi królowi, by uciął głowę, a Numa ofiarowuje cebulę.
         cites:
           - source: fasti
             passage: 3.339–340
@@ -1123,6 +1200,7 @@ myths:
       - id: shield-5
         text:
           en: When Jupiter demands a life, Numa offers the life of a fish.
+          pl: Gdy Jowisz żąda życia, Numa ofiarowuje życie ryby.
         cites:
           - source: fasti
             passage: "3.342"
@@ -1139,6 +1217,7 @@ myths:
       - id: shield-6
         text:
           en: Jupiter laughs, accepts, and promises a pledge of empire for the next day.
+          pl: Jowisz śmieje się, przystaje na to i obiecuje, że następnego dnia da rękojmię imperium.
         cites:
           - source: fasti
             passage: 3.343–346
@@ -1156,6 +1235,7 @@ myths:
       - id: shield-7
         text:
           en: "At sunrise he thunders three times, and the promised pledge falls from the sky: a shield."
+          pl: "O wschodzie słońca bóg grzmi trzykrotnie, a z nieba spada obiecana rękojmia: tarcza."
         cites:
           - source: fasti
             passage: 3.365–374
@@ -1168,6 +1248,9 @@ myths:
               - text: Thrice did the god thunder from a cloudless sky, thrice did he hurl his bolts.
                 shown:
                   en: {}
+                  pl:
+                    text: Trzykroć zagrzmiał bóg z bezchmurnego nieba, trzykroć cisnął swymi piorunami.
+                    ours: true
               - text: At the zenith the sky began to yawn
               - text: swaying gently in the light breeze, a shield fell down
         check:
@@ -1177,12 +1260,14 @@ myths:
   - id: shared
     title:
       en: Shared myths
+      pl: Wspólne mity
     claims:
       - id: shared-1
         text:
           en:
             Ovid tells how Saturn swallows a stone in place of the newborn Jupiter; it is told on the page
             of [[greek/zeus|Zeus]].
+          pl: Owidiusz opowiada, jak Saturn połyka kamień zamiast nowo narodzonego Jowisza; można o tym przeczytać na stronie [[greek/zeus|Zeusa]].
         cites:
           - source: fasti
             passage: 4.197–206
@@ -1205,11 +1290,19 @@ myths:
           verdict: supported
           date: 2026-12-24
           fingerprint: sha256:258dbf8b2e75d994
+        flags:
+          - note: "The pointer “it is told on the page of Zeus” (shared-1 to shared-3) will return on every Roman page. „Mówi o tym strona Zeusa” makes the page speak and sounds translated. Which Polish formula?"
+            by: checker
+            lang: pl
+            date: 2026-12-24
+            status: resolved
+            answer: "„Można o tym przeczytać na stronie Zeusa”: the usual Polish way to point to another page. Later Roman pages follow this (standing rule of the owner, 2026-12-24)."
       - id: shared-2
         text:
           en:
             Ovid tells how Saturn, dethroned by Jupiter, stirs up the [[glossary:titans|Titans]]; their war
             is told on the page of [[greek/zeus|Zeus]].
+          pl: Owidiusz opowiada, jak Saturn, pozbawiony tronu przez Jowisza, podburza [[glossary:titans|Tytanów]]; o ich wojnie można przeczytać na stronie [[greek/zeus|Zeusa]].
         cites:
           - source: fasti
             passage: 3.796–797
@@ -1235,6 +1328,7 @@ myths:
           en:
             Ovid writes that [[minerva|Minerva]] is said to have leaped from the head of her father, Jupiter; it
             is told on the page of [[greek/zeus|Zeus]].
+          pl: Owidiusz pisze, że [[minerva|Minerwa]] podobno wyskoczyła z głowy swego ojca, Jowisza; można o tym przeczytać na stronie [[greek/zeus|Zeusa]].
         cites:
           - source: fasti
             passage: 3.837–842
@@ -1268,10 +1362,12 @@ variants:
     of: festivals-1
     title:
       en: The offering on the Ides
+      pl: Ofiara w idy
     claims:
       - id: v-ides-1
         text:
           en: "Ovid names two offerings: the ewe-lamb for every month, and a ram for January."
+          pl: "Owidiusz wymienia dwie ofiary: jagniczkę w każdym miesiącu i barana w styczniu."
         cites:
           - source: fasti
             passage: 1.55–61
@@ -1313,6 +1409,7 @@ variants:
       - id: v-ides-2
         text:
           en: Smith's *Dictionary* names rams for every month.
+          pl: Według *Słownika* Smitha w każdym miesiącu składano w ofierze barany.
         cites:
           - source: smith
             passage: Jupiter
@@ -1335,6 +1432,7 @@ sections:
       - id: worship-1
         text:
           en: Livy reports that the second King Tarquinius built a temple of Jupiter which his father had vowed.
+          pl: Liwiusz podaje, że drugi z królów o imieniu Tarkwiniusz zbudował świątynię Jowisza, którą ślubował jego ojciec.
         cites:
           - source: livy
             work: history
@@ -1352,6 +1450,7 @@ sections:
       - id: worship-2
         text:
           en: It stood on the Capitol, a hill in Rome.
+          pl: Stała na Kapitolu, wzgórzu w Rzymie.
         cites:
           - source: livy
             work: history
@@ -1377,6 +1476,7 @@ sections:
       - id: worship-4
         text:
           en: According to Smith's *Dictionary*, Juno and Minerva shared it.
+          pl: Według *Słownika* Smitha dzieliły ją z Jowiszem Junona i Minerwa.
         cites:
           - source: smith
             passage: Penates
@@ -1394,6 +1494,7 @@ sections:
           en:
             According to Livy, King Numa appointed a {{la|flamen}} for Jupiter, a priest who served him
             permanently.
+          pl: Według Liwiusza król Numa wyznaczył Jowiszowi stałego kapłana, zwanego po łacinie {{la|flamen}}.
         cites:
           - source: livy
             work: history
@@ -1412,6 +1513,7 @@ sections:
       - id: festivals-1
         text:
           en: On the Ides, a day in every month, the Romans sacrificed a white ewe-lamb to Jupiter.
+          pl: W idy, dzień przypadający w każdym miesiącu, Rzymianie składali Jowiszowi w ofierze białą jagniczkę.
         cites:
           - source: fasti
             passage: 1.55–61
@@ -1430,9 +1532,17 @@ sections:
           verdict: supported
           date: 2026-12-24
           fingerprint: sha256:228fd33342af36ec
+        flags:
+          - note: "“Ewe-lamb” (here and in v-ides-1). „Jagnię” drops the sex of the animal, which the variant needs beside the ram; „owieczka” is a diminutive, which the guide (section 13) rules out. Which word?"
+            by: translator
+            lang: pl
+            date: 2026-12-24
+            status: resolved
+            answer: "„Jagniczka”: the breeders’ word for a female lamb, exact and not a pet form (standing rule of the owner, 2026-12-24)."
       - id: festivals-2
         text:
           en: The Vinalia, the feast of new wine on 23 April, belonged to Jupiter and Venus.
+          pl: Winalia, święto młodego wina obchodzone 23 kwietnia, należały do Jowisza i Wenus.
         cites:
           - source: fasti
             passage: 4.877–900
@@ -1472,6 +1582,7 @@ sections:
           en:
             According to Smith's *Dictionary*, Rome and the Latin towns honoured him every year with the
             {{la|feriae Latinae}}, the Latin festival.
+          pl: Według *Słownika* Smitha Rzym i miasta latyńskie czciły go co roku, obchodząc {{la|feriae Latinae}}, czyli święto latyńskie.
         cites:
           - source: smith
             passage: Latialis
