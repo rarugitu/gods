@@ -332,7 +332,7 @@ export function citableText(
   }
 }
 
-/** Writes a path as messages show it: `summary[2].cites[0].source`. */
+/** Writes a path as notices show it: `summary[2].cites[0].source`. */
 export function pathText(path: readonly PathSegment[]): string {
   let out = "";
   for (const segment of path) {

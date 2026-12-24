@@ -1,5 +1,5 @@
 // Reading a content file: YAML with the place of every part, the shape check
-// (zod) with messages in the words of the format, and the form in which a
+// (zod) with notices in the words of the format, and the form in which a
 // problem is reported. Used by the loader (content.ts); see
 // docs/CONTENT-FORMAT.md, "The format check".
 
@@ -309,7 +309,7 @@ export function adder(source: YamlSource, problems: Problem[]): AddProblem {
 }
 
 // ---------------------------------------------------------------------------
-// Shape: from zod issues to messages
+// Shape: from zod issues to notices
 
 export function describe(value: unknown): string {
   if (value === undefined) return "nothing";
