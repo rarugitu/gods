@@ -245,10 +245,10 @@
   min-height: 1.625rem;
 }
 
-/* Hel is a name of three narrow letters: still a full target. */
+/* Hel is a name of three narrow letters: still a full target. Padding, not an
+   inline block: the note mark must not break away from the name. */
 [data-relative] > a {
-  display: inline-block;
-  min-width: 1.625rem;
+  padding-right: 0.2em;
 }
 
 .god-part,
