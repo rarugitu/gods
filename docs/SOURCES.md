@@ -37,18 +37,17 @@ Inside group A, for each pantheon:
 | 11 | `metamorphoses` | A | Ovid, *Metamorphoses* | English | F. J. Miller (1938) | 1916 | Roman, Greek |
 | 12 | `przemiany` | A | Ovid, *Przemiany* | Polish | B. Kiciński (1844) | 1825–26 | Roman, Greek |
 | 13 | `livy` | A | Livy, *History of Rome*, book 1 | English | B. O. Foster (1938) | 1919 | Roman |
-| 14 | `plutarch` | A | Plutarch, *Lives*: Romulus and Numa | English | B. Perrin (1920) | 1914 | Roman |
-| 15 | `poetic-edda` | A | *Poetic Edda* | English | H. A. Bellows (1939) | 1923 | Norse |
-| 16 | `prose-edda` | A | Snorri Sturluson, *Prose Edda* (in part) | English | R. B. Anderson (1936) | 1880 | Norse |
-| 17 | `edda-lelewel` | A | *Edda* (selections) | Polish | J. Lelewel (1861), K. Brodziński (1835) | 1807, revised 1828 | Norse |
-| 18 | `saxo` | A | Saxo Grammaticus, *Danish History*, books 1–9 | English | O. Elton (1945) | 1894 | Norse |
-| 19 | `heimskringla` | A | Snorri Sturluson, *Heimskringla* (*Ynglinga Saga*) | English | S. Laing (1868) | 1844 | Norse |
-| 20 | `edition-notes` | B | Introductions and notes in the editions above | English, Polish | as above | as above | all |
-| 21 | `smith` | B | W. Smith (ed.), *Dictionary of Greek and Roman Biography and Mythology* | English | W. Smith (1893) and contributors | 1844–49 | Greek, Roman |
-| 22 | `bulfinch` | B | T. Bulfinch, *The Age of Fable* | English | T. Bulfinch (1867) | 1855 | Greek, Roman, Norse |
-| 23 | `originals` | C | Original texts of the works above | Greek, Latin, Old Norse | any edition that qualifies | – | all |
-| 24 | `hyginus` | C | Hyginus, *Fabulae* | Latin | M. Schmidt (1888) | 1872 | Greek, Roman |
-| 25 | `juengere-edda` | C | Snorri Sturluson, *Die jüngere Edda* | German | G. Neckel (1940), F. Niedner (1934); F. Genzmer's stanzas are excluded | 1925 | Norse |
+| 14 | `poetic-edda` | A | *Poetic Edda* | English | H. A. Bellows (1939) | 1923 | Norse |
+| 15 | `prose-edda` | A | Snorri Sturluson, *Prose Edda* (in part) | English | R. B. Anderson (1936) | 1880 | Norse |
+| 16 | `edda-lelewel` | A | *Edda* (selections) | Polish | J. Lelewel (1861), K. Brodziński (1835) | 1807, revised 1828 | Norse |
+| 17 | `saxo` | A | Saxo Grammaticus, *Danish History*, books 1–9 | English | O. Elton (1945) | 1894 | Norse |
+| 18 | `heimskringla` | A | Snorri Sturluson, *Heimskringla* (*Ynglinga Saga*) | English | S. Laing (1868) | 1844 | Norse |
+| 19 | `edition-notes` | B | Introductions and notes in the editions above | English, Polish | as above | as above | all |
+| 20 | `smith` | B | W. Smith (ed.), *Dictionary of Greek and Roman Biography and Mythology* | English | W. Smith (1893) and contributors | 1844–49 | Greek, Roman |
+| 21 | `bulfinch` | B | T. Bulfinch, *The Age of Fable* | English | T. Bulfinch (1867) | 1855 | Greek, Roman, Norse |
+| 22 | `originals` | C | Original texts of the works above | Greek, Latin, Old Norse | any edition that qualifies | – | all |
+| 23 | `hyginus` | C | Hyginus, *Fabulae* | Latin | M. Schmidt (1888) | 1872 | Greek, Roman |
+| 24 | `juengere-edda` | C | Snorri Sturluson, *Die jüngere Edda* | German | G. Neckel (1940), F. Niedner (1934); F. Genzmer's stanzas are excluded | 1925 | Norse |
 
 ## Notes on editions
 
@@ -58,14 +57,14 @@ Inside group A, for each pantheon:
 - **Catalogue dates of scans are unreliable.** Three Internet Archive scans catalogued as 1914 or 1922 turned out to be the revised editions of the 1930s. Use the scans under "Where to read", whose title pages were read.
 - **Whole editions only.** An edition is listed only when everything in it passes the rule, so the site needs no licence or permission for any part. Later editions and online copies of the same texts are not used (see "Excluded").
 - **Dmochowski's *Eneida* (row 9):** Dmochowski finished nine books before he died. W. Jakubowski translated books 10 to 12 and the whole appeared in 1809, as its preface says. It replaces Karyłowski's translation of 1924 (see "Excluded").
-- **Roman names for Greek gods.** Older translations of Greek works call the gods by Roman names. Volume 1 of Dmochowski's *Iliada* (row 3) prints "Jowisz" 181 times and "Zeus" never, and Bulfinch (row 22) mostly writes "Jupiter". Siemieński's *Odysseja* (row 5) has Greek names in old forms, such as "Zews". `PRD.md`, section 7, says how pages and quotes handle this.
+- **Roman names for Greek gods.** Older translations of Greek works call the gods by Roman names. Volume 1 of Dmochowski's *Iliada* (row 3) prints "Jowisz" 181 times and "Zeus" never, and Bulfinch (row 21) mostly writes "Jupiter". Siemieński's *Odysseja* (row 5) has Greek names in old forms, such as "Zews". `PRD.md`, section 7, says how pages and quotes handle this.
 - **Ovid, *Fasti* (row 10):** the 1929 edition is Frazer's five-volume set from Macmillan. His Loeb volume dates from 1931 and qualifies from 1 January 2027.
-- **Prose Edda (row 16):** Anderson translates the *Gylfaginning*, *Brage's Talk* and selected passages of the *Skáldskaparmál*. A later bibliography rates the translation unreliable, so its claims should be cross-checked against row 25 or the original. The older English translations are less complete, and the fuller one is excluded below.
-- **Lelewel's *Edda* (row 17):** the 1807 edition translates selected passages from Mallet's French version. The 1828 edition is revised and enlarged. Its poems V and VI (printed pages 33–45) are translated by K. Brodziński, as their headings say; a quote from them names him.
-- ***Die jüngere Edda* (row 25):** the note on printed page 357 gives some of the stanzas to Felix Genzmer. They are excluded: never quoted, translated or used as evidence. The prose of Neckel and Niedner's stanzas stay in use.
+- **Prose Edda (row 15):** Anderson translates the *Gylfaginning*, *Brage's Talk* and selected passages of the *Skáldskaparmál*. A later bibliography rates the translation unreliable, so its claims should be cross-checked against row 24 or the original. The older English translations are less complete, and the fuller one is excluded below.
+- **Lelewel's *Edda* (row 16):** the 1807 edition translates selected passages from Mallet's French version. The 1828 edition is revised and enlarged. Its poems V and VI (printed pages 33–45) are translated by K. Brodziński, as their headings say; a quote from them names him.
+- ***Die jüngere Edda* (row 24):** the note on printed page 357 gives some of the stanzas to Felix Genzmer. They are excluded: never quoted, translated or used as evidence. The prose of Neckel and Niedner's stanzas stay in use.
 - **Dmochowski's *Iliada* (row 3):** the National Library of Poland holds the first edition: volumes 1 and 2 dated 1800 and volume 3 dated 1801. The poem fills volumes 1 and 2; volume 3 holds essays on Homer.
-- **Saxo (row 18):** the introduction is by F. York Powell, who died in 1904.
-- **Smith's *Dictionary* (row 21):** written by many contributors, who are not checked by name. All wrote before 1850, so none can have died after 1955.
+- **Saxo (row 17):** the introduction is by F. York Powell, who died in 1904.
+- **Smith's *Dictionary* (row 20):** written by many contributors, who are not checked by name. All wrote before 1850, so none can have died after 1955.
 - **Changes from PRD draft 0.1:** Murray replaces Butler for Homer, Fairclough replaces Dryden for Virgil, and Miller replaces More for Ovid. The new editions are literal prose with line numbers, which passage-level citations need.
 
 ## Where to read
@@ -86,16 +85,15 @@ Scans opened on 2026-12-23. "Printing" is what the title page of that scan says.
 | 11 | *Metamorphoses* | [vol. 1](https://archive.org/details/ovidmetamorphose0000fran_c8d7), [vol. 2](https://archive.org/details/ovidmetamorphose0000fran_s4p5) | 1929 reprint of the second edition of 1921; 1929 reprint of the 1916 text |
 | 12 | *Przemiany* | Polona: [books 1–5](https://polona.pl/preview/fc4b7fed-751d-40d6-9929-72f4461191d7), [books 6–10](https://polona.pl/preview/d3bf3de8-09e1-4c7c-ab02-4e81c6c62c5b), [books 11–15](https://polona.pl/preview/26bd5a2f-ff61-41c9-9c38-b4dbf823df28) | 1825, 1826, 1826 |
 | 13 | Livy | [vol. 1](https://archive.org/details/livy01livy) | 1967 reprint of the 1919 text |
-| 14 | Plutarch | [vol. 1](https://archive.org/details/plutarchslives01plutuoft) | Preface dated 1914; printing year not stated |
-| 15 | *Poetic Edda* | [Internet Archive](https://archive.org/details/poeticedda00edda) | 1923 |
-| 16 | *Prose Edda* | [Internet Archive](https://archive.org/details/youngereddaalsoc00snoruoft) | 1880 |
-| 17 | Lelewel's *Edda* | Polona: [1807](https://polona.pl/preview/a386c18f-bffc-462b-96b9-7cc9b131cc14), [1828](https://polona.pl/preview/c0714438-e2d5-4ea5-9245-1a9cfd27cf70) | 1807, 1828 |
-| 18 | Saxo | [Internet Archive](https://archive.org/details/firstninebooksof00saxouoft) | 1894 |
-| 19 | *Heimskringla* | [vol. 1](https://archive.org/details/heimskringlaorch00snor), [vol. 2](https://archive.org/details/heimskringlaorch02snor), [vol. 3](https://archive.org/details/heimskringlaorch03snor) | 1844 |
-| 21 | Smith's *Dictionary* | [vol. 1](https://archive.org/details/dictionaryofgre01smituoft), [vol. 2](https://archive.org/details/dictionaryofgree02smituoft), [vol. 3](https://archive.org/details/dictionaryofgree03smituoft) | 1870 printing |
-| 22 | *The Age of Fable* | [Internet Archive](https://archive.org/details/ageoffableorstor00bulfiala) | 1855 |
-| 24 | Hyginus | [Internet Archive](https://archive.org/details/hyginifabulaeed01hygigoog) | 1872 |
-| 25 | *Die jüngere Edda* | [Internet Archive](https://archive.org/details/diejungereeddamitdemsogeneckel) | 1925 |
+| 14 | *Poetic Edda* | [Internet Archive](https://archive.org/details/poeticedda00edda) | 1923 |
+| 15 | *Prose Edda* | [Internet Archive](https://archive.org/details/youngereddaalsoc00snoruoft) | 1880 |
+| 16 | Lelewel's *Edda* | Polona: [1807](https://polona.pl/preview/a386c18f-bffc-462b-96b9-7cc9b131cc14), [1828](https://polona.pl/preview/c0714438-e2d5-4ea5-9245-1a9cfd27cf70) | 1807, 1828 |
+| 17 | Saxo | [Internet Archive](https://archive.org/details/firstninebooksof00saxouoft) | 1894 |
+| 18 | *Heimskringla* | [vol. 1](https://archive.org/details/heimskringlaorch00snor), [vol. 2](https://archive.org/details/heimskringlaorch02snor), [vol. 3](https://archive.org/details/heimskringlaorch03snor) | 1844 |
+| 20 | Smith's *Dictionary* | [vol. 1](https://archive.org/details/dictionaryofgre01smituoft), [vol. 2](https://archive.org/details/dictionaryofgree02smituoft), [vol. 3](https://archive.org/details/dictionaryofgree03smituoft) | 1870 printing |
+| 21 | *The Age of Fable* | [Internet Archive](https://archive.org/details/ageoffableorstor00bulfiala) | 1855 |
+| 23 | Hyginus | [Internet Archive](https://archive.org/details/hyginifabulaeed01hygigoog) | 1872 |
+| 24 | *Die jüngere Edda* | [Internet Archive](https://archive.org/details/diejungereeddamitdemsogeneckel) | 1925 |
 
 Title pages were read for the Internet Archive scans, except volumes 2 and 3 of the *Heimskringla* and of Smith's *Dictionary*. Polona is the digital library of the National Library of Poland. It offers the recognised text of each scan, which makes the old printings searchable, and the title pages were read there. Lelewel's *Edda* is the exception: it has no recognised text, so both editions rest on the catalogue record.
 
@@ -114,6 +112,7 @@ Well-known works and copies that fail the public-domain rule today. Dates checke
 |---|---|
 | Virgil, *Eneida*, trans. T. Karyłowski (1924) | The translator died in 1945, but the edition carries an introduction and notes by T. Sinko, who died in 1966. No copy of the translation alone was found |
 | Later editions of the listed Polish translations, including the copies on Wolne Lektury | Edited by people who died after 1955. The *Iliada* there follows T. Sinko's edition of 1930 and prints "Zeus" where the 1800 printing has "Jowisz". Its notes are under a licence, and the publisher reserves rights in its edition |
+| Plutarch, *Lives*, trans. B. Perrin (1914) | The only scan found that the tools can index is a reprint of 1959, whose text differs from the printing of 1914. Removed from the list by the owner on 2026-12-24 |
 | Snorri Sturluson, *Prose Edda*, trans. A. G. Brodeur (1916) | Translator died in 1971 |
 | Pausanias, *Description of Greece*, trans. W. H. S. Jones (1918–35) | Translator died in 1963 |
 | Edith Hamilton, *Mythology* (1942) | Author died in 1963 |

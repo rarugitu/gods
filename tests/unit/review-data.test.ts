@@ -70,7 +70,7 @@ test("every source of the sources list has its citation forms, in every language
     problem.file.startsWith("content/data/"),
   );
   assert.deepEqual(data, [], "the data files pass the format check");
-  assert.equal(model.sources.length, 25);
+  assert.equal(model.sources.length, 24);
   assert.deepEqual(
     model.sourceLabels.map((item) => item.id).sort(),
     model.sources.map((item) => item.id).sort(),
@@ -251,10 +251,6 @@ const PRINTED: Record<string, [string, string]> = {
   livy: [
     "Livy, *History of Rome* 1.4.2, trans. Foster",
     "Liwiusz, *Dzieje Rzymu* 1.4.2, przeł. Foster",
-  ],
-  plutarch: [
-    "Plutarch, *Romulus* 2.3–6, trans. Perrin",
-    "Plutarch, *Romulus* 2.3–6, przeł. Perrin",
   ],
   "poetic-edda": [
     "*Poetic Edda*, Voluspo 45–46, trans. Bellows",

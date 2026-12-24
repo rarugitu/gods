@@ -11,7 +11,7 @@ The map records what a book prints, not what a god is usually called. Dmochowski
 
 ## State today
 
-State on 2026-12-23. All 22 sources that have stored text of their own are filled, one map file each: `hesiod`, `iliad`, `iliada`, `odyssey`, `odyseja`, `homeric-hymns`, `apollodorus`, `aeneid`, `eneida`, `fasti`, `metamorphoses`, `przemiany`, `livy`, `plutarch`, `poetic-edda`, `prose-edda`, `saxo`, `heimskringla`, `smith`, `bulfinch`, `hyginus`, `juengere-edda`. `node tools/sources/names.ts verify` passes for the whole map, without `--filled`; it prints warnings where a sample was not confirmed in full or a known passage is found only by hits that need reading.
+State on 2026-12-24. All 21 sources that have stored text of their own are filled, one map file each: `hesiod`, `iliad`, `iliada`, `odyssey`, `odyseja`, `homeric-hymns`, `apollodorus`, `aeneid`, `eneida`, `fasti`, `metamorphoses`, `przemiany`, `livy`, `poetic-edda`, `prose-edda`, `saxo`, `heimskringla`, `smith`, `bulfinch`, `hyginus`, `juengere-edda`. `node tools/sources/names.ts verify` passes for the whole map, without `--filled`; it prints warnings where a sample was not confirmed in full or a known passage is found only by hits that need reading. (A 22nd map, `plutarch`, was removed when the owner took the source off the list on 2026-12-24.)
 
 Three sources have no map: `edda-lelewel` (the scans have no recognised text), `edition-notes` and `originals` (they are parts of the volumes of other sources: the notes and the facing original pages). The notes are searched all the same, as the `notes` pages of each source's own map; the original pages are not.
 

@@ -75,7 +75,7 @@ Nothing on this sheet is marked for attention.
 
 <strong>Domain: Beauty</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Aphrodite<br>source `smith` · rank 21 · group B · volume `smith-1` · [scan page 246](https://archive.org/details/dictionaryofgre01smituoft/page/n245/mode/1up) (printed 228)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Aphrodite<br>source `smith` · rank 20 · group B · volume `smith-1` · [scan page 246](https://archive.org/details/dictionaryofgre01smituoft/page/n245/mode/1up) (printed 228)
 
   > was, according to the popular and poetical notions of the Greeks, the goddess of love and beauty
 
@@ -123,7 +123,7 @@ Nothing on this sheet is marked for attention.
 
 <strong>Symbol: dove</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Aphrodite<br>source `smith` · rank 21 · group B · volume `smith-1` · [scan page 246](https://archive.org/details/dictionaryofgre01smituoft/page/n245/mode/1up) (printed 228), [scan page 247](https://archive.org/details/dictionaryofgre01smituoft/page/n246/mode/1up) (printed 229)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Aphrodite<br>source `smith` · rank 20 · group B · volume `smith-1` · [scan page 246](https://archive.org/details/dictionaryofgre01smituoft/page/n245/mode/1up) (printed 228), [scan page 247](https://archive.org/details/dictionaryofgre01smituoft/page/n246/mode/1up) (printed 229)
 
   > The animals sacred to her, which are often mentioned as drawing her
 
@@ -139,7 +139,7 @@ Nothing on this sheet is marked for attention.
 
 <strong>Symbol: rose</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Aphrodite<br>source `smith` · rank 21 · group B · volume `smith-1` · [scan page 246](https://archive.org/details/dictionaryofgre01smituoft/page/n245/mode/1up) (printed 228)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Aphrodite<br>source `smith` · rank 20 · group B · volume `smith-1` · [scan page 246](https://archive.org/details/dictionaryofgre01smituoft/page/n245/mode/1up) (printed 228)
 
   > In the vegetable kingdom the myrtle, rose, apple, poppy, and others, were sacred to her.
 
@@ -151,7 +151,7 @@ Nothing on this sheet is marked for attention.
 
 <strong>Symbol: myrtle</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Aphrodite<br>source `smith` · rank 21 · group B · volume `smith-1` · [scan page 246](https://archive.org/details/dictionaryofgre01smituoft/page/n245/mode/1up) (printed 228)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Aphrodite<br>source `smith` · rank 20 · group B · volume `smith-1` · [scan page 246](https://archive.org/details/dictionaryofgre01smituoft/page/n245/mode/1up) (printed 228)
 
   > In the vegetable kingdom the myrtle, rose, apple, poppy, and others, were sacred to her.
 
@@ -163,7 +163,7 @@ Nothing on this sheet is marked for attention.
 
 <strong>Symbol: apple</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Aphrodite<br>source `smith` · rank 21 · group B · volume `smith-1` · [scan page 246](https://archive.org/details/dictionaryofgre01smituoft/page/n245/mode/1up) (printed 228)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Aphrodite<br>source `smith` · rank 20 · group B · volume `smith-1` · [scan page 246](https://archive.org/details/dictionaryofgre01smituoft/page/n245/mode/1up) (printed 228)
 
   > In the vegetable kingdom the myrtle, rose, apple, poppy, and others, were sacred to her.
 
@@ -287,7 +287,7 @@ Belongs to the variant [`v-husband`](#var-v-husband), not to the main version.
 
   ✅ Found word for word on scan page 305.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Aphrodite<br>source `smith` · rank 21 · group B · volume `smith-1` · [scan page 246](https://archive.org/details/dictionaryofgre01smituoft/page/n245/mode/1up) (printed 228)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Aphrodite<br>source `smith` · rank 20 · group B · volume `smith-1` · [scan page 246](https://archive.org/details/dictionaryofgre01smituoft/page/n245/mode/1up) (printed 228)
 
   > Aphrodite was married to Hephaestus
 
@@ -373,7 +373,7 @@ Belongs to the variant [`v-husband`](#var-v-husband), not to the main version.
 
 Belongs to the variant [`v-eros`](#var-v-eros), not to the main version.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Eros<br>source `smith` · rank 21 · group B · volume `smith-2` · [scan page 64](https://archive.org/details/dictionaryofgree02smituoft/page/n63/mode/1up) (printed 50)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Eros<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 64](https://archive.org/details/dictionaryofgree02smituoft/page/n63/mode/1up) (printed 50)
 
   > generally described as a son of Aphrodite
 
@@ -385,7 +385,7 @@ Belongs to the variant [`v-eros`](#var-v-eros), not to the main version.
 
 <strong>Counterparts: Venus<sup>→ roman/venus, no page yet</sup></strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Venus<br>source `smith` · rank 21 · group B · volume `smith-3` · [scan page 1251](https://archive.org/details/dictionaryofgree03smituoft/page/n1250/mode/1up) (printed 1239)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Venus<br>source `smith` · rank 20 · group B · volume `smith-3` · [scan page 1251](https://archive.org/details/dictionaryofgree03smituoft/page/n1250/mode/1up) (printed 1239)
 
   > VENUS, the goddess of love among the Ro- mans
 
@@ -567,7 +567,7 @@ Belongs to the variant [`v-eros`](#var-v-eros), not to the main version.
 
   **Shown on the English page** as it stands (also shown on the Polish page: see that sheet).
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Cythera<br>source `smith` · rank 21 · group B · volume `smith-1` · [scan page 943](https://archive.org/details/dictionaryofgre01smituoft/page/n942/mode/1up) (printed 925)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Cythera<br>source `smith` · rank 20 · group B · volume `smith-1` · [scan page 943](https://archive.org/details/dictionaryofgre01smituoft/page/n942/mode/1up) (printed 925)
 
   > from the island of Cythera, where the goddess was said to have first landed
 
@@ -1235,7 +1235,7 @@ Belongs to the variant [`v-eros`](#var-v-eros), not to the main version.
 
   ✅ Found word for word on scan page 99.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Adonis<br>source `smith` · rank 21 · group B · volume `smith-1` · [scan page 38](https://archive.org/details/dictionaryofgre01smituoft/page/n37/mode/1up) (printed 20)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Adonis<br>source `smith` · rank 20 · group B · volume `smith-1` · [scan page 38](https://archive.org/details/dictionaryofgre01smituoft/page/n37/mode/1up) (printed 20)
 
   > cyclic poet Panyasis
 
@@ -1333,7 +1333,7 @@ Belongs to the variant [`v-eros`](#var-v-eros), not to the main version.
 
 <strong>After his death, Smith's <em>Dictionary</em> adds, he is allowed to spend six months of every year with her in the upper world.</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Adonis<br>source `smith` · rank 21 · group B · volume `smith-1` · [scan page 38](https://archive.org/details/dictionaryofgre01smituoft/page/n37/mode/1up) (printed 20)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Adonis<br>source `smith` · rank 20 · group B · volume `smith-1` · [scan page 38](https://archive.org/details/dictionaryofgre01smituoft/page/n37/mode/1up) (printed 20)
 
   > On his death Adonis was obliged to descend into the lower world, but he was allowed to spend six months out of every year with his beloved Aphrodite in the upper world.
 
@@ -1529,7 +1529,7 @@ Relatives that belong to this variant: [`consort-hephaestus`](#st-consort-hephae
 
   ✅ Found word for word on scan page 305.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Aphrodite<br>source `smith` · rank 21 · group B · volume `smith-1` · [scan page 246](https://archive.org/details/dictionaryofgre01smituoft/page/n245/mode/1up) (printed 228)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Aphrodite<br>source `smith` · rank 20 · group B · volume `smith-1` · [scan page 246](https://archive.org/details/dictionaryofgre01smituoft/page/n245/mode/1up) (printed 228)
 
   > Aphrodite was married to Hephaestus
 
@@ -1545,7 +1545,7 @@ Relatives that belong to this variant: [`consort-hephaestus`](#st-consort-hephae
 
 Differs from [`birth-5`](#st-birth-5) (Myth: Born from the foam): Eros, or Love, one of the first beings of all, goes with her, and Desire follows her into the assembly of the gods.
 
-Main version: rank 1 (`hesiod`). This variant: rank 21 (`smith`). ✅ The main version has the higher-ranked source.
+Main version: rank 1 (`hesiod`). This variant: rank 20 (`smith`). ✅ The main version has the higher-ranked source.
 
 Relatives that belong to this variant: [`child-eros`](#st-child-eros).
 
@@ -1553,7 +1553,7 @@ Relatives that belong to this variant: [`child-eros`](#st-child-eros).
 
 <strong>Later poets, says Smith's <em>Dictionary</em>, make Eros one of the youngest gods, and he is generally described as a son of Aphrodite.</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Eros<br>source `smith` · rank 21 · group B · volume `smith-2` · [scan page 64](https://archive.org/details/dictionaryofgree02smituoft/page/n63/mode/1up) (printed 50)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Eros<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 64](https://archive.org/details/dictionaryofgree02smituoft/page/n63/mode/1up) (printed 50)
 
   > The Eros of later poets, on the other hand
 

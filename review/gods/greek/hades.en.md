@@ -63,7 +63,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 191.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Hades<br>source `smith` · rank 21 · group B · volume `smith-2` · [scan page 333](https://archive.org/details/dictionaryofgree02smituoft/page/n332/mode/1up) (printed 319)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Hades<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 333](https://archive.org/details/dictionaryofgree02smituoft/page/n332/mode/1up) (printed 319)
 
   > Being the king of the lower world
 
@@ -93,7 +93,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 <strong>Domain: Wealth</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Hades<br>source `smith` · rank 21 · group B · volume `smith-2` · [scan page 332](https://archive.org/details/dictionaryofgree02smituoft/page/n331/mode/1up) (printed 318), [scan page 333](https://archive.org/details/dictionaryofgree02smituoft/page/n332/mode/1up) (printed 319)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Hades<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 332](https://archive.org/details/dictionaryofgree02smituoft/page/n331/mode/1up) (printed 318), [scan page 333](https://archive.org/details/dictionaryofgree02smituoft/page/n332/mode/1up) (printed 319)
 
   > observes that people preferred calling him Pluton (the giver of wealth) to pronouncing the dreaded name of Hades
 
@@ -123,7 +123,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 159.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Hades<br>source `smith` · rank 21 · group B · volume `smith-2` · [scan page 333](https://archive.org/details/dictionaryofgree02smituoft/page/n332/mode/1up) (printed 319)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Hades<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 333](https://archive.org/details/dictionaryofgree02smituoft/page/n332/mode/1up) (printed 319)
 
   > His ordinary attributes are the key of Hades and Cerberus.
 
@@ -177,7 +177,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 <strong>Symbol: key</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Hades<br>source `smith` · rank 21 · group B · volume `smith-2` · [scan page 333](https://archive.org/details/dictionaryofgree02smituoft/page/n332/mode/1up) (printed 319)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Hades<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 333](https://archive.org/details/dictionaryofgree02smituoft/page/n332/mode/1up) (printed 319)
 
   > His ordinary attributes are the key of Hades and Cerberus.
 
@@ -842,7 +842,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 #### <a id="st-taking-5"></a>`taking-5`
 
-<strong>Demeter, in her anger, keeps the seed hidden from men, and Zeus sends Hermes<sup>→ greek/hermes, no page yet</sup> to bring Persephone back.</strong>
+<strong>Demeter, in her anger, keeps the seed hidden from men, and Zeus sends <ins>Hermes</ins><sup>→ greek/hermes</sup> to bring Persephone back.</strong>
 
 - *Homeric Hymns* 2\.334–341, trans. Evelyn-White<br>source `homeric-hymns` · rank 6 · group A · volume `hesiod-hymns` · [scan page 369](https://archive.org/details/hesiodhomerichym00hesi_0/page/n368/mode/1up) (printed 313)
 
@@ -1150,7 +1150,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 <strong>According to Smith’s <em>Dictionary</em>, people preferred to call him Pluton, the giver of wealth, to saying his dreaded name.</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Hades<br>source `smith` · rank 21 · group B · volume `smith-2` · [scan page 332](https://archive.org/details/dictionaryofgree02smituoft/page/n331/mode/1up) (printed 318)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Hades<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 332](https://archive.org/details/dictionaryofgree02smituoft/page/n331/mode/1up) (printed 318)
 
   > observes that people preferred calling him Pluton (the giver of wealth) to pronouncing the dreaded name of Hades or Aides.
 
@@ -1162,7 +1162,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 <strong>He had a temple in Elis, the <em>Dictionary</em> adds, that was opened only once a year.</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Hades<br>source `smith` · rank 21 · group B · volume `smith-2` · [scan page 333](https://archive.org/details/dictionaryofgree02smituoft/page/n332/mode/1up) (printed 319)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Hades<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 333](https://archive.org/details/dictionaryofgree02smituoft/page/n332/mode/1up) (printed 319)
 
   > In Elis he had a sacred enclosure and a temple, which was opened only once in every year
 
@@ -1188,7 +1188,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 #### <a id="st-dreaded-5"></a>`dreaded-5`
 
-<strong>In the <em>Iliad</em>, Athena<sup>→ greek/athena, no page yet</sup> puts it on so that Ares<sup>→ greek/ares, no page yet</sup> will not see her.</strong>
+<strong>In the <em>Iliad</em>, <ins>Athena</ins><sup>→ greek/athena</sup> puts it on so that <ins>Ares</ins><sup>→ greek/ares</sup> will not see her.</strong>
 
 - Homer, *Iliad* 5\.844–845, trans. Murray<br>source `iliad` · rank 2 · group A · volume `iliad-1` · [scan page 283](https://archive.org/details/iliadmurray01homeuoft/page/n282/mode/1up) (printed 257)
 
@@ -1212,7 +1212,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 251.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Hades<br>source `smith` · rank 21 · group B · volume `smith-2` · [scan page 333](https://archive.org/details/dictionaryofgree02smituoft/page/n332/mode/1up) (printed 319)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Hades<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 333](https://archive.org/details/dictionaryofgree02smituoft/page/n332/mode/1up) (printed 319)
 
   > he might ascend Olympus, as he did at the time when he was wounded by Heracles
 
@@ -1328,13 +1328,13 @@ Main version: rank 6 (`homeric-hymns`). This variant: rank 6 (`homeric-hymns`). 
 
 Differs from [`seed-6`](#st-seed-6) (Myth: The pomegranate seed): Because she has tasted food below, she must go back to him for a third of every year.
 
-Main version: rank 6 (`homeric-hymns`). This variant: rank 21 (`smith`). ✅ The main version has the higher-ranked source.
+Main version: rank 6 (`homeric-hymns`). This variant: rank 20 (`smith`). ✅ The main version has the higher-ranked source.
 
 #### <a id="st-v-half-1"></a>`v-half-1`
 
 <strong>According to Smith’s <em>Dictionary</em>, later writers have Persephone spend half of every year below.</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Persephone<br>source `smith` · rank 21 · group B · volume `smith-3` · [scan page 216](https://archive.org/details/dictionaryofgree03smituoft/page/n215/mode/1up) (printed 204)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Persephone<br>source `smith` · rank 20 · group B · volume `smith-3` · [scan page 216](https://archive.org/details/dictionaryofgree03smituoft/page/n215/mode/1up) (printed 204)
 
   > third (later writers say owe ha/f) of every year in Hades with Pluto
 

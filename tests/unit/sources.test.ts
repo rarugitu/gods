@@ -28,7 +28,6 @@ const EXPECTED_IDS = [
   "metamorphoses",
   "przemiany",
   "livy",
-  "plutarch",
   "poetic-edda",
   "prose-edda",
   "edda-lelewel",
@@ -76,9 +75,9 @@ function failsWith(markdown: string, pattern: RegExp): void {
   );
 }
 
-test("the real SOURCES.md has 25 sources with the expected IDs and ranks", () => {
+test("the real SOURCES.md has 24 sources with the expected IDs and ranks", () => {
   const sources = loadSources();
-  assert.equal(sources.length, 25);
+  assert.equal(sources.length, 24);
   assert.deepEqual(
     sources.map((s) => s.id),
     EXPECTED_IDS,
@@ -99,8 +98,8 @@ test("the real SOURCES.md has 25 sources with the expected IDs and ranks", () =>
 
 test("rankOf gives the rank and rejects an unknown ID", () => {
   assert.equal(rankOf("hesiod"), 1);
-  assert.equal(rankOf("poetic-edda"), 15);
-  assert.equal(rankOf("juengere-edda"), 25);
+  assert.equal(rankOf("poetic-edda"), 14);
+  assert.equal(rankOf("juengere-edda"), 24);
   assert.ok(
     rankOf("iliad") < rankOf("iliada"),
     "English Iliad outranks the Polish one",
@@ -119,7 +118,7 @@ test("unknownSourceIds names every ID that is not in the list, once", () => {
 
 test('the real "Where to read" table maps scans to sources', () => {
   const file = loadSourcesFile();
-  assert.equal(file.whereToRead.length, 22);
+  assert.equal(file.whereToRead.length, 21);
   const first = file.whereToRead[0];
   assert.deepEqual(first?.ranks, [1, 6]);
   assert.deepEqual(first?.sourceIds, ["hesiod", "homeric-hymns"]);
@@ -145,7 +144,7 @@ test('the real "Where to read" table maps scans to sources', () => {
   assert.deepEqual(scansOf("originals"), []);
   assert.throws(() => scansOf("zeus"), /unknown source ID/);
   const scans = file.whereToRead.flatMap((r) => r.scans);
-  assert.equal(scans.length, 36);
+  assert.equal(scans.length, 35);
   assert.equal(scans.filter((s) => s.provider === "polona").length, 10);
 });
 
@@ -271,7 +270,7 @@ test("list.ts prints every rank and fails on an unknown ID", () => {
   const list = spawnSync(process.execPath, [tool], { encoding: "utf8" });
   assert.equal(list.status, 0, list.stderr);
   const lines = list.stdout.trim().split("\n");
-  assert.equal(lines.length, 25);
+  assert.equal(lines.length, 24);
   EXPECTED_IDS.forEach((id, i) => {
     assert.match(lines[i] ?? "", new RegExp(`^ ?${i + 1}  ${id} `));
   });
@@ -283,7 +282,7 @@ test("list.ts prints every rank and fails on an unknown ID", () => {
     },
   );
   assert.equal(good.status, 0, good.stderr);
-  assert.match(good.stdout, /saxo: rank 18/);
+  assert.match(good.stdout, /saxo: rank 17/);
   const bad = spawnSync(process.execPath, [tool, "--check", "hesiod", "zeus"], {
     encoding: "utf8",
   });

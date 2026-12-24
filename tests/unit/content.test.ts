@@ -2236,5 +2236,5 @@ test("the data files of the repository pass", () => {
     ),
     ["A", "B", "C (ours)"],
   );
-  assert.ok(real.sources.length >= 25);
+  assert.ok(real.sources.length >= 24);
 });

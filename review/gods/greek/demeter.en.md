@@ -76,7 +76,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 379.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Demeter<br>source `smith` · rank 21 · group B · volume `smith-1` · [scan page 978](https://archive.org/details/dictionaryofgre01smituoft/page/n977/mode/1up) (printed 960)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Demeter<br>source `smith` · rank 20 · group B · volume `smith-1` · [scan page 978](https://archive.org/details/dictionaryofgre01smituoft/page/n977/mode/1up) (printed 960)
 
   > Demeter was the goddess of the earth
 
@@ -118,7 +118,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 93.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Demeter<br>source `smith` · rank 21 · group B · volume `smith-1` · [scan page 979](https://archive.org/details/dictionaryofgre01smituoft/page/n978/mode/1up) (printed 961)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Demeter<br>source `smith` · rank 20 · group B · volume `smith-1` · [scan page 979](https://archive.org/details/dictionaryofgre01smituoft/page/n978/mode/1up) (printed 961)
 
   > she wore a garland of corn-ears or a simple ribband, and in her hand she held a sceptre, corn-ears or a poppy
 
@@ -140,7 +140,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 349.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Demeter<br>source `smith` · rank 21 · group B · volume `smith-1` · [scan page 979](https://archive.org/details/dictionaryofgre01smituoft/page/n978/mode/1up) (printed 961)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Demeter<br>source `smith` · rank 20 · group B · volume `smith-1` · [scan page 979](https://archive.org/details/dictionaryofgre01smituoft/page/n978/mode/1up) (printed 961)
 
   > in her hand she held a sceptre, corn-ears or a poppy, sometimes also a torch and the mystic basket
 
@@ -152,7 +152,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 <strong>Symbol: poppy</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Demeter<br>source `smith` · rank 21 · group B · volume `smith-1` · [scan page 979](https://archive.org/details/dictionaryofgre01smituoft/page/n978/mode/1up) (printed 961)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Demeter<br>source `smith` · rank 20 · group B · volume `smith-1` · [scan page 979](https://archive.org/details/dictionaryofgre01smituoft/page/n978/mode/1up) (printed 961)
 
   > in her hand she held a sceptre, corn-ears or a poppy
 
@@ -410,7 +410,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 <strong>Counterparts: Ceres<sup>→ roman/ceres, no page yet</sup></strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Demeter<br>source `smith` · rank 21 · group B · volume `smith-1` · [scan page 979](https://archive.org/details/dictionaryofgre01smituoft/page/n978/mode/1up) (printed 961)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Demeter<br>source `smith` · rank 20 · group B · volume `smith-1` · [scan page 979](https://archive.org/details/dictionaryofgre01smituoft/page/n978/mode/1up) (printed 961)
 
   > The Romans received the worship of Demeter, to whom they applied the name of Ceres, from Sicily.
 
@@ -982,7 +982,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 #### <a id="st-return-1"></a>`return-1`
 
-<strong>Zeus now has Hermes<sup>→ greek/hermes, no page yet</sup> fetch Persephone from below, and a chariot brings her to her mother’s temple.</strong>
+<strong>Zeus now has <ins>Hermes</ins><sup>→ greek/hermes</sup> fetch Persephone from below, and a chariot brings her to her mother’s temple.</strong>
 
 - *Homeric Hymns* 2\.334–341, trans. Evelyn-White<br>source `homeric-hymns` · rank 6 · group A · volume `hesiod-hymns` · [scan page 369](https://archive.org/details/hesiodhomerichym00hesi_0/page/n368/mode/1up) (printed 313)
 
@@ -1230,7 +1230,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 <strong>According to Smith’s <em>Dictionary</em>, the Thesmophoria and the Eleusinia were the chief of her many festivals.</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Demeter<br>source `smith` · rank 21 · group B · volume `smith-1` · [scan page 979](https://archive.org/details/dictionaryofgre01smituoft/page/n978/mode/1up) (printed 961)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Demeter<br>source `smith` · rank 20 · group B · volume `smith-1` · [scan page 979](https://archive.org/details/dictionaryofgre01smituoft/page/n978/mode/1up) (printed 961)
 
   > festivals celebrated in her honour, the Thesmopboria and Eleusinia were the principal ones.
 

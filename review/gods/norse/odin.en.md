@@ -66,13 +66,13 @@ This sheet is the record of the check of the **English** text: every statement w
 
 <strong>Domain: War</strong>
 
-- *Poetic Edda*, Voluspo 23, trans. Bellows<br>source `poetic-edda` · rank 15 · group A · volume `poetic-edda` · [scan page 51](https://archive.org/details/poeticedda00edda/page/n50/mode/1up) (printed 11)
+- *Poetic Edda*, Voluspo 23, trans. Bellows<br>source `poetic-edda` · rank 14 · group A · volume `poetic-edda` · [scan page 51](https://archive.org/details/poeticedda00edda/page/n50/mode/1up) (printed 11)
 
   > On the host his spear did Othin hurl, Then in the world did war first come
 
   ✅ Found word for word on scan page 51.
 
-- *Poetic Edda*, Grimnismol 8, trans. Bellows<br>source `poetic-edda` · rank 15 · group A · volume `poetic-edda` · [scan page 129](https://archive.org/details/poeticedda00edda/page/n128/mode/1up) (printed 89)
+- *Poetic Edda*, Grimnismol 8, trans. Bellows<br>source `poetic-edda` · rank 14 · group A · volume `poetic-edda` · [scan page 129](https://archive.org/details/poeticedda00edda/page/n128/mode/1up) (printed 89)
 
   > And there does Othin each day choose The men who have fallen in fight.
 
@@ -84,7 +84,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 <strong>Domain: Wisdom</strong>
 
-- *Poetic Edda*, Vafthruthnismol 55, trans. Bellows<br>source `poetic-edda` · rank 15 · group A · volume `poetic-edda` · [scan page 123](https://archive.org/details/poeticedda00edda/page/n122/mode/1up) (printed 83)
+- *Poetic Edda*, Vafthruthnismol 55, trans. Bellows<br>source `poetic-edda` · rank 14 · group A · volume `poetic-edda` · [scan page 123](https://archive.org/details/poeticedda00edda/page/n122/mode/1up) (printed 83)
 
   > With Othin in knowledge now have I striven, And ever the wiser thou art.
 
@@ -96,7 +96,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 <strong>Domain: Poetry</strong>
 
-- *Poetic Edda*, Hyndluljoth 2–3, trans. Bellows<br>source `poetic-edda` · rank 15 · group A · volume `poetic-edda` · [scan page 258](https://archive.org/details/poeticedda00edda/page/n257/mode/1up) (printed 218), [scan page 259](https://archive.org/details/poeticedda00edda/page/n258/mode/1up) (printed 219)
+- *Poetic Edda*, Hyndluljoth 2–3, trans. Bellows<br>source `poetic-edda` · rank 14 · group A · volume `poetic-edda` · [scan page 258](https://archive.org/details/poeticedda00edda/page/n257/mode/1up) (printed 218), [scan page 259](https://archive.org/details/poeticedda00edda/page/n258/mode/1up) (printed 219)
 
   > The favor of Heerfather seek we to find
 
@@ -106,7 +106,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 259.
 
-- Snorri Sturluson, *Prose Edda*, Brage's Talk 5, trans. Anderson<br>source `prose-edda` · rank 16 · group A · volume `prose-edda` · [scan page 172](https://archive.org/details/youngereddaalsoc00snoruoft/page/n171/mode/1up) (printed 164)
+- Snorri Sturluson, *Prose Edda*, Brage's Talk 5, trans. Anderson<br>source `prose-edda` · rank 15 · group A · volume `prose-edda` · [scan page 172](https://archive.org/details/youngereddaalsoc00snoruoft/page/n171/mode/1up) (printed 164)
 
   > But Suttung's mead Odin gave to the asas and to those men who are able to make verses.
 
@@ -118,7 +118,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 <strong>Domain: Magic</strong>
 
-- *Poetic Edda*, Baldrs Draumar 2–4, trans. Bellows<br>source `poetic-edda` · rank 15 · group A · volume `poetic-edda` · [scan page 236](https://archive.org/details/poeticedda00edda/page/n235/mode/1up) (printed 196)
+- *Poetic Edda*, Baldrs Draumar 2–4, trans. Bellows<br>source `poetic-edda` · rank 14 · group A · volume `poetic-edda` · [scan page 236](https://archive.org/details/poeticedda00edda/page/n235/mode/1up) (printed 196)
 
   > Then Othin rose, the enchanter old
 
@@ -142,13 +142,13 @@ This sheet is the record of the check of the **English** text: every statement w
 
 <strong>Symbol: two ravens</strong>
 
-- *Poetic Edda*, Grimnismol 20, trans. Bellows<br>source `poetic-edda` · rank 15 · group A · volume `poetic-edda` · [scan page 132](https://archive.org/details/poeticedda00edda/page/n131/mode/1up) (printed 92)
+- *Poetic Edda*, Grimnismol 20, trans. Bellows<br>source `poetic-edda` · rank 14 · group A · volume `poetic-edda` · [scan page 132](https://archive.org/details/poeticedda00edda/page/n131/mode/1up) (printed 92)
 
   > O’er Mithgarth Hugin and Munin both Each day set forth to fly
 
   ✅ Found word for word on scan page 132.
 
-- Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 39, trans. Anderson<br>source `prose-edda` · rank 16 · group A · volume `prose-edda` · [scan page 113](https://archive.org/details/youngereddaalsoc00snoruoft/page/n112/mode/1up) (printed 105)
+- Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 39, trans. Anderson<br>source `prose-edda` · rank 15 · group A · volume `prose-edda` · [scan page 113](https://archive.org/details/youngereddaalsoc00snoruoft/page/n112/mode/1up) (printed 105)
 
   > Two ravens sit on Odin's skoulders
 
@@ -160,7 +160,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 <strong>Symbol: two wolves</strong>
 
-- *Poetic Edda*, Grimnismol 19, trans. Bellows<br>source `poetic-edda` · rank 15 · group A · volume `poetic-edda` · [scan page 132](https://archive.org/details/poeticedda00edda/page/n131/mode/1up) (printed 92)
+- *Poetic Edda*, Grimnismol 19, trans. Bellows<br>source `poetic-edda` · rank 14 · group A · volume `poetic-edda` · [scan page 132](https://archive.org/details/poeticedda00edda/page/n131/mode/1up) (printed 92)
 
   > Freki and Geri does Heerfather feed
 
@@ -170,7 +170,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 132.
 
-- Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 39, trans. Anderson<br>source `prose-edda` · rank 16 · group A · volume `prose-edda` · [scan page 113](https://archive.org/details/youngereddaalsoc00snoruoft/page/n112/mode/1up) (printed 105)
+- Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 39, trans. Anderson<br>source `prose-edda` · rank 15 · group A · volume `prose-edda` · [scan page 113](https://archive.org/details/youngereddaalsoc00snoruoft/page/n112/mode/1up) (printed 105)
 
   > The food that is placed on kis table ke gives to kis two wolves, wkick kigkt Gere and Freke.
 
@@ -182,13 +182,13 @@ This sheet is the record of the check of the **English** text: every statement w
 
 <strong>Symbol: Sleipnir<sup>→ glossary:sleipnir</sup></strong>
 
-- *Poetic Edda*, Baldrs Draumar 2, trans. Bellows<br>source `poetic-edda` · rank 15 · group A · volume `poetic-edda` · [scan page 236](https://archive.org/details/poeticedda00edda/page/n235/mode/1up) (printed 196)
+- *Poetic Edda*, Baldrs Draumar 2, trans. Bellows<br>source `poetic-edda` · rank 14 · group A · volume `poetic-edda` · [scan page 236](https://archive.org/details/poeticedda00edda/page/n235/mode/1up) (printed 196)
 
   > Then Othin rose, the enchanter old, And the saddle he laid on Sleipnir’s back
 
   ✅ Found word for word on scan page 236.
 
-- Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 15, trans. Anderson<br>source `prose-edda` · rank 16 · group A · volume `prose-edda` · [scan page 81](https://archive.org/details/youngereddaalsoc00snoruoft/page/n80/mode/1up) (printed 73)
+- Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 15, trans. Anderson<br>source `prose-edda` · rank 15 · group A · volume `prose-edda` · [scan page 81](https://archive.org/details/youngereddaalsoc00snoruoft/page/n80/mode/1up) (printed 73)
 
   > Sleipner is the best one ; he belongs to Odin, and he has eight feet.
 
@@ -200,7 +200,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 <strong>Symbol: Gungnir<sup>→ glossary:gungnir</sup></strong>
 
-- Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 56, trans. Anderson<br>source `prose-edda` · rank 16 · group A · volume `prose-edda` · [scan page 150](https://archive.org/details/youngereddaalsoc00snoruoft/page/n149/mode/1up) (printed 142)
+- Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 56, trans. Anderson<br>source `prose-edda` · rank 15 · group A · volume `prose-edda` · [scan page 150](https://archive.org/details/youngereddaalsoc00snoruoft/page/n149/mode/1up) (printed 142)
 
   > Odin rides first; with his golden helmet, resplendent byrnie, and his spear Gungner
 
@@ -212,7 +212,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 <strong>Symbol: Draupnir<sup>→ glossary:draupnir</sup></strong>
 
-- Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 51, trans. Anderson<br>source `prose-edda` · rank 16 · group A · volume `prose-edda` · [scan page 142](https://archive.org/details/youngereddaalsoc00snoruoft/page/n141/mode/1up) (printed 134)
+- Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 51, trans. Anderson<br>source `prose-edda` · rank 15 · group A · volume `prose-edda` · [scan page 142](https://archive.org/details/youngereddaalsoc00snoruoft/page/n141/mode/1up) (printed 134)
 
   > Odin laid on the funeral-pile his gold ring, Draupner
 
@@ -228,19 +228,19 @@ This sheet is the record of the check of the **English** text: every statement w
 
 <strong>Parents: Bur</strong>
 
-- *Poetic Edda*, Hyndluljoth 31, trans. Bellows<br>source `poetic-edda` · rank 15 · group A · volume `poetic-edda` · [scan page 268](https://archive.org/details/poeticedda00edda/page/n267/mode/1up) (printed 228)
+- *Poetic Edda*, Hyndluljoth 31, trans. Bellows<br>source `poetic-edda` · rank 14 · group A · volume `poetic-edda` · [scan page 268](https://archive.org/details/poeticedda00edda/page/n267/mode/1up) (printed 228)
 
   > The father of Baldr was the heir of Bur
 
   ✅ Found word for word on scan page 268.
 
-- *Poetic Edda*, Voluspo 32, trans. Bellows<br>source `poetic-edda` · rank 15 · group A · volume `poetic-edda` · [scan page 54](https://archive.org/details/poeticedda00edda/page/n53/mode/1up) (printed 14)
+- *Poetic Edda*, Voluspo 32, trans. Bellows<br>source `poetic-edda` · rank 14 · group A · volume `poetic-edda` · [scan page 54](https://archive.org/details/poeticedda00edda/page/n53/mode/1up) (printed 14)
 
   > I saw for Baldr, the bleeding god, The son of Othin
 
   ✅ Found word for word on scan page 54.
 
-- Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 6, trans. Anderson<br>source `prose-edda` · rank 16 · group A · volume `prose-edda` · [scan page 68](https://archive.org/details/youngereddaalsoc00snoruoft/page/n67/mode/1up) (printed 60)
+- Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 6, trans. Anderson<br>source `prose-edda` · rank 15 · group A · volume `prose-edda` · [scan page 68](https://archive.org/details/youngereddaalsoc00snoruoft/page/n67/mode/1up) (printed 60)
 
   > This Bor married a woman whose name was Bestla, the daughter of the giant Bolthorn; they had three sons, — the one hight Odin, the other Vile, and the third Ve.
 
@@ -252,7 +252,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 <strong>Parents: Bestla</strong>
 
-- Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 6, trans. Anderson<br>source `prose-edda` · rank 16 · group A · volume `prose-edda` · [scan page 68](https://archive.org/details/youngereddaalsoc00snoruoft/page/n67/mode/1up) (printed 60)
+- Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 6, trans. Anderson<br>source `prose-edda` · rank 15 · group A · volume `prose-edda` · [scan page 68](https://archive.org/details/youngereddaalsoc00snoruoft/page/n67/mode/1up) (printed 60)
 
   > This Bor married a woman whose name was Bestla, the daughter of the giant Bolthorn; they had three sons, — the one hight Odin, the other Vile, and the third Ve.
 
@@ -264,7 +264,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 <strong>Siblings: Vili</strong>
 
-- Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 6, trans. Anderson<br>source `prose-edda` · rank 16 · group A · volume `prose-edda` · [scan page 68](https://archive.org/details/youngereddaalsoc00snoruoft/page/n67/mode/1up) (printed 60)
+- Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 6, trans. Anderson<br>source `prose-edda` · rank 15 · group A · volume `prose-edda` · [scan page 68](https://archive.org/details/youngereddaalsoc00snoruoft/page/n67/mode/1up) (printed 60)
 
   > This Bor married a woman whose name was Bestla, the daughter of the giant Bolthorn; they had three sons, — the one hight Odin, the other Vile, and the third Ve.
 
@@ -276,7 +276,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 <strong>Siblings: Ve</strong>
 
-- Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 6, trans. Anderson<br>source `prose-edda` · rank 16 · group A · volume `prose-edda` · [scan page 68](https://archive.org/details/youngereddaalsoc00snoruoft/page/n67/mode/1up) (printed 60)
+- Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 6, trans. Anderson<br>source `prose-edda` · rank 15 · group A · volume `prose-edda` · [scan page 68](https://archive.org/details/youngereddaalsoc00snoruoft/page/n67/mode/1up) (printed 60)
 
   > This Bor married a woman whose name was Bestla, the daughter of the giant Bolthorn; they had three sons, — the one hight Odin, the other Vile, and the third Ve.
 
@@ -288,7 +288,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 <strong>Unions: Frigg<sup>→ norse/frigg, no page yet</sup></strong>
 
-- *Poetic Edda*, Lokasenna 1, trans. Bellows<br>source `poetic-edda` · rank 15 · group A · volume `poetic-edda` · [scan page 191](https://archive.org/details/poeticedda00edda/page/n190/mode/1up) (printed 151)
+- *Poetic Edda*, Lokasenna 1, trans. Bellows<br>source `poetic-edda` · rank 14 · group A · volume `poetic-edda` · [scan page 191](https://archive.org/details/poeticedda00edda/page/n190/mode/1up) (printed 151)
 
   > To this feast came Othin and Frigg, his wife.
 
@@ -300,7 +300,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 <strong>Unions: Jord</strong>
 
-- Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 9, trans. Anderson<br>source `prose-edda` · rank 16 · group A · volume `prose-edda` · [scan page 73](https://archive.org/details/youngereddaalsoc00snoruoft/page/n72/mode/1up) (printed 65)
+- Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 9, trans. Anderson<br>source `prose-edda` · rank 15 · group A · volume `prose-edda` · [scan page 73](https://archive.org/details/youngereddaalsoc00snoruoft/page/n72/mode/1up) (printed 65)
 
   > Odin seated himself there in the high-seat
 
@@ -316,13 +316,13 @@ This sheet is the record of the check of the **English** text: every statement w
 
 <strong>Unions: Rind</strong>
 
-- *Poetic Edda*, Baldrs Draumar 11, trans. Bellows<br>source `poetic-edda` · rank 15 · group A · volume `poetic-edda` · [scan page 238](https://archive.org/details/poeticedda00edda/page/n237/mode/1up) (printed 198)
+- *Poetic Edda*, Baldrs Draumar 11, trans. Bellows<br>source `poetic-edda` · rank 14 · group A · volume `poetic-edda` · [scan page 238](https://archive.org/details/poeticedda00edda/page/n237/mode/1up) (printed 198)
 
   > Rind bears Vali in Vestrsalir, And one night old fights Othin’s son
 
   ✅ Found word for word on scan page 238.
 
-- Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 30, trans. Anderson<br>source `prose-edda` · rank 16 · group A · volume `prose-edda` · [scan page 97](https://archive.org/details/youngereddaalsoc00snoruoft/page/n96/mode/1up) (printed 89)
+- Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 30, trans. Anderson<br>source `prose-edda` · rank 15 · group A · volume `prose-edda` · [scan page 97](https://archive.org/details/youngereddaalsoc00snoruoft/page/n96/mode/1up) (printed 89)
 
   > Ale, or Vale, is the son of Odin and Rind.
 
@@ -334,7 +334,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 <strong>Unions: Gunnlod</strong>
 
-- Snorri Sturluson, *Prose Edda*, Brage's Talk 5, trans. Anderson<br>source `prose-edda` · rank 16 · group A · volume `prose-edda` · [scan page 170](https://archive.org/details/youngereddaalsoc00snoruoft/page/n169/mode/1up) (printed 162), [scan page 171](https://archive.org/details/youngereddaalsoc00snoruoft/page/n170/mode/1up) (printed 163), [scan page 172](https://archive.org/details/youngereddaalsoc00snoruoft/page/n171/mode/1up) (printed 164)
+- Snorri Sturluson, *Prose Edda*, Brage's Talk 5, trans. Anderson<br>source `prose-edda` · rank 15 · group A · volume `prose-edda` · [scan page 170](https://archive.org/details/youngereddaalsoc00snoruoft/page/n169/mode/1up) (printed 162), [scan page 171](https://archive.org/details/youngereddaalsoc00snoruoft/page/n170/mode/1up) (printed 163), [scan page 172](https://archive.org/details/youngereddaalsoc00snoruoft/page/n171/mode/1up) (printed 164)
 
   > Odin called himself Bolverk.
 
@@ -356,7 +356,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 Belongs to the variant [`v-king`](#var-v-king), not to the main version.
 
-- Snorri Sturluson, *Heimskringla*, Ynglinga Saga 9, trans. Laing<br>source `heimskringla` · rank 19 · group A · volume `heimskringla-1` · [scan page 247](https://archive.org/details/heimskringlaorch00snor/page/n238/mode/1up) (printed 223)
+- Snorri Sturluson, *Heimskringla*, Ynglinga Saga 9, trans. Laing<br>source `heimskringla` · rank 18 · group A · volume `heimskringla-1` · [scan page 247](https://archive.org/details/heimskringlaorch00snor/page/n238/mode/1up) (printed 223)
 
   > Niord took a wife called Skada
 
@@ -376,7 +376,7 @@ Belongs to the variant [`v-king`](#var-v-king), not to the main version.
 
 <strong>Children: Thor<sup>→ norse/thor, no page yet</sup></strong>
 
-- *Poetic Edda*, Harbarthsljoth 9, trans. Bellows<br>source `poetic-edda` · rank 15 · group A · volume `poetic-edda` · [scan page 165](https://archive.org/details/poeticedda00edda/page/n164/mode/1up) (printed 125)
+- *Poetic Edda*, Harbarthsljoth 9, trans. Bellows<br>source `poetic-edda` · rank 14 · group A · volume `poetic-edda` · [scan page 165](https://archive.org/details/poeticedda00edda/page/n164/mode/1up) (printed 125)
 
   > I am Othin’s son, Meili’s brother, and Magni’s father, The strong one of the gods; with Thor now speech canst thou get.
 
@@ -388,7 +388,7 @@ Belongs to the variant [`v-king`](#var-v-king), not to the main version.
 
 <strong>Children: Baldr<sup>→ norse/baldr, no page yet</sup></strong>
 
-- *Poetic Edda*, Voluspo 32, trans. Bellows<br>source `poetic-edda` · rank 15 · group A · volume `poetic-edda` · [scan page 54](https://archive.org/details/poeticedda00edda/page/n53/mode/1up) (printed 14)
+- *Poetic Edda*, Voluspo 32, trans. Bellows<br>source `poetic-edda` · rank 14 · group A · volume `poetic-edda` · [scan page 54](https://archive.org/details/poeticedda00edda/page/n53/mode/1up) (printed 14)
 
   > I saw for Baldr, the bleeding god, The son of Othin
 
@@ -400,7 +400,7 @@ Belongs to the variant [`v-king`](#var-v-king), not to the main version.
 
 <strong>Children: Vali</strong>
 
-- *Poetic Edda*, Baldrs Draumar 11, trans. Bellows<br>source `poetic-edda` · rank 15 · group A · volume `poetic-edda` · [scan page 238](https://archive.org/details/poeticedda00edda/page/n237/mode/1up) (printed 198)
+- *Poetic Edda*, Baldrs Draumar 11, trans. Bellows<br>source `poetic-edda` · rank 14 · group A · volume `poetic-edda` · [scan page 238](https://archive.org/details/poeticedda00edda/page/n237/mode/1up) (printed 198)
 
   > Rind bears Vali in Vestrsalir, And one night old fights Othin’s son
 
@@ -412,7 +412,7 @@ Belongs to the variant [`v-king`](#var-v-king), not to the main version.
 
 <strong>Children: Vidar</strong>
 
-- *Poetic Edda*, Lokasenna 1, trans. Bellows<br>source `poetic-edda` · rank 15 · group A · volume `poetic-edda` · [scan page 192](https://archive.org/details/poeticedda00edda/page/n191/mode/1up) (printed 152)
+- *Poetic Edda*, Lokasenna 1, trans. Bellows<br>source `poetic-edda` · rank 14 · group A · volume `poetic-edda` · [scan page 192](https://archive.org/details/poeticedda00edda/page/n191/mode/1up) (printed 152)
 
   > and Vithar, the son of Othin
 
@@ -424,7 +424,7 @@ Belongs to the variant [`v-king`](#var-v-king), not to the main version.
 
 <strong>Children: Hod</strong>
 
-- Snorri Sturluson, *Die jüngere Edda*, Die Dichtersprache 13 (our translation)<br>source `juengere-edda` · rank 25 · group C · volume `juengere-edda` · [scan page 150](https://archive.org/details/diejungereeddamitdemsogeneckel/page/n150/mode/1up) (printed 143)
+- Snorri Sturluson, *Die jüngere Edda*, Die Dichtersprache 13 (our translation)<br>source `juengere-edda` · rank 24 · group C · volume `juengere-edda` · [scan page 150](https://archive.org/details/diejungereeddamitdemsogeneckel/page/n150/mode/1up) (printed 143)
 
   > Man nennt ihn den Blinden Aſen, Baldrs Täter, den Miftelzweig:Schügen, Odins Sohn
 
@@ -436,7 +436,7 @@ Belongs to the variant [`v-king`](#var-v-king), not to the main version.
 
 <strong>Children: Heimdall<sup>→ norse/heimdall, no page yet</sup></strong>
 
-- *The Poetic Edda (Bellows)*, p. 166–167<br>source `edition-notes` · rank 20 · group B · volume `poetic-edda` · [scan page 206](https://archive.org/details/poeticedda00edda/page/n205/mode/1up) (printed 166), [scan page 207](https://archive.org/details/poeticedda00edda/page/n206/mode/1up) (printed 167)
+- *The Poetic Edda (Bellows)*, p. 166–167<br>source `edition-notes` · rank 19 · group B · volume `poetic-edda` · [scan page 206](https://archive.org/details/poeticedda00edda/page/n205/mode/1up) (printed 166), [scan page 207](https://archive.org/details/poeticedda00edda/page/n206/mode/1up) (printed 167)
 
   > Heimdall
 
@@ -452,7 +452,7 @@ Belongs to the variant [`v-king`](#var-v-king), not to the main version.
 
 <strong>Children: Bragi<sup>→ norse/bragi, no page yet</sup></strong>
 
-- *The Younger Edda (Anderson)*, p. 276<br>source `edition-notes` · rank 20 · group B · volume `prose-edda` · [scan page 284](https://archive.org/details/youngereddaalsoc00snoruoft/page/n283/mode/1up) (printed 276)
+- *The Younger Edda (Anderson)*, p. 276<br>source `edition-notes` · rank 19 · group B · volume `prose-edda` · [scan page 284](https://archive.org/details/youngereddaalsoc00snoruoft/page/n283/mode/1up) (printed 276)
 
   > a son of Odin; the best of skalds
 
@@ -464,7 +464,7 @@ Belongs to the variant [`v-king`](#var-v-king), not to the main version.
 
 <strong>Children: Hermod</strong>
 
-- *The Poetic Edda (Bellows)*, p. 218<br>source `edition-notes` · rank 20 · group B · volume `poetic-edda` · [scan page 258](https://archive.org/details/poeticedda00edda/page/n257/mode/1up) (printed 218)
+- *The Poetic Edda (Bellows)*, p. 218<br>source `edition-notes` · rank 19 · group B · volume `poetic-edda` · [scan page 258](https://archive.org/details/poeticedda00edda/page/n257/mode/1up) (printed 218)
 
   > Hermoth: mentioned in the Prose Edda as a son of Othin
 
@@ -480,13 +480,13 @@ Belongs to the variant [`v-king`](#var-v-king), not to the main version.
 
 <strong>Odin is the greatest of the gods, and the others serve him as children serve a father.</strong>
 
-- *Poetic Edda*, Grimnismol 44, trans. Bellows<br>source `poetic-edda` · rank 15 · group A · volume `poetic-edda` · [scan page 142](https://archive.org/details/poeticedda00edda/page/n141/mode/1up) (printed 102)
+- *Poetic Edda*, Grimnismol 44, trans. Bellows<br>source `poetic-edda` · rank 14 · group A · volume `poetic-edda` · [scan page 142](https://archive.org/details/poeticedda00edda/page/n141/mode/1up) (printed 102)
 
   > Of all the gods is Othin the greatest
 
   ✅ Found word for word on scan page 142.
 
-- Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 20, trans. Anderson<br>source `prose-edda` · rank 16 · group A · volume `prose-edda` · [scan page 88](https://archive.org/details/youngereddaalsoc00snoruoft/page/n87/mode/1up) (printed 80)
+- Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 20, trans. Anderson<br>source `prose-edda` · rank 15 · group A · volume `prose-edda` · [scan page 88](https://archive.org/details/youngereddaalsoc00snoruoft/page/n87/mode/1up) (printed 80)
 
   > Odin is the highest and oldest of the asas. He rules all things, but the other gods, each according to his might, serve him as children a father.
 
@@ -498,19 +498,19 @@ Belongs to the variant [`v-king`](#var-v-king), not to the main version.
 
 <strong>He is the husband of Frigg<sup>→ norse/frigg, no page yet</sup> and the father of Thor<sup>→ norse/thor, no page yet</sup> and Baldr<sup>→ norse/baldr, no page yet</sup>.</strong>
 
-- *Poetic Edda*, Lokasenna 1, trans. Bellows<br>source `poetic-edda` · rank 15 · group A · volume `poetic-edda` · [scan page 191](https://archive.org/details/poeticedda00edda/page/n190/mode/1up) (printed 151)
+- *Poetic Edda*, Lokasenna 1, trans. Bellows<br>source `poetic-edda` · rank 14 · group A · volume `poetic-edda` · [scan page 191](https://archive.org/details/poeticedda00edda/page/n190/mode/1up) (printed 151)
 
   > To this feast came Othin and Frigg, his wife.
 
   ✅ Found word for word on scan page 191.
 
-- *Poetic Edda*, Harbarthsljoth 9, trans. Bellows<br>source `poetic-edda` · rank 15 · group A · volume `poetic-edda` · [scan page 165](https://archive.org/details/poeticedda00edda/page/n164/mode/1up) (printed 125)
+- *Poetic Edda*, Harbarthsljoth 9, trans. Bellows<br>source `poetic-edda` · rank 14 · group A · volume `poetic-edda` · [scan page 165](https://archive.org/details/poeticedda00edda/page/n164/mode/1up) (printed 125)
 
   > I am Othin’s son, Meili’s brother, and Magni’s father, The strong one of the gods; with Thor now speech canst thou get.
 
   ✅ Found word for word on scan page 165.
 
-- *Poetic Edda*, Voluspo 32, trans. Bellows<br>source `poetic-edda` · rank 15 · group A · volume `poetic-edda` · [scan page 54](https://archive.org/details/poeticedda00edda/page/n53/mode/1up) (printed 14)
+- *Poetic Edda*, Voluspo 32, trans. Bellows<br>source `poetic-edda` · rank 14 · group A · volume `poetic-edda` · [scan page 54](https://archive.org/details/poeticedda00edda/page/n53/mode/1up) (printed 14)
 
   > I saw for Baldr, the bleeding god, The son of Othin
 
@@ -522,7 +522,7 @@ Belongs to the variant [`v-king`](#var-v-king), not to the main version.
 
 <strong>He gives an eye for a drink from a well of wisdom and hangs nine nights on a tree.</strong>
 
-- *Poetic Edda*, Hovamol 139, trans. Bellows<br>source `poetic-edda` · rank 15 · group A · volume `poetic-edda` · [scan page 100](https://archive.org/details/poeticedda00edda/page/n99/mode/1up) (printed 60)
+- *Poetic Edda*, Hovamol 139, trans. Bellows<br>source `poetic-edda` · rank 14 · group A · volume `poetic-edda` · [scan page 100](https://archive.org/details/poeticedda00edda/page/n99/mode/1up) (printed 60)
 
   > I ween that I hung on the windy tree, Hung there for nights full nine
 
@@ -532,7 +532,7 @@ Belongs to the variant [`v-king`](#var-v-king), not to the main version.
 
   ✅ Found word for word on scan page 100.
 
-- Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 15, trans. Anderson<br>source `prose-edda` · rank 16 · group A · volume `prose-edda` · [scan page 80](https://archive.org/details/youngereddaalsoc00snoruoft/page/n79/mode/1up) (printed 72), [scan page 81](https://archive.org/details/youngereddaalsoc00snoruoft/page/n80/mode/1up) (printed 73)
+- Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 15, trans. Anderson<br>source `prose-edda` · rank 15 · group A · volume `prose-edda` · [scan page 80](https://archive.org/details/youngereddaalsoc00snoruoft/page/n79/mode/1up) (printed 72), [scan page 81](https://archive.org/details/youngereddaalsoc00snoruoft/page/n80/mode/1up) (printed 73)
 
   > wherein knowledge and wisdom are concealed.
 
@@ -552,7 +552,7 @@ Belongs to the variant [`v-king`](#var-v-king), not to the main version.
 
 <strong>He chooses fallen warriors for his hall, <ins>Valhalla</ins><sup>→ glossary:valhalla</sup>, and gives poets the mead of poetry.</strong>
 
-- *Poetic Edda*, Grimnismol 8–9, trans. Bellows<br>source `poetic-edda` · rank 15 · group A · volume `poetic-edda` · [scan page 129](https://archive.org/details/poeticedda00edda/page/n128/mode/1up) (printed 89)
+- *Poetic Edda*, Grimnismol 8–9, trans. Bellows<br>source `poetic-edda` · rank 14 · group A · volume `poetic-edda` · [scan page 129](https://archive.org/details/poeticedda00edda/page/n128/mode/1up) (printed 89)
 
   > Stands Valhall stretching wide; And there does Othin each day choose The men who have fallen in fight.
 
@@ -562,13 +562,13 @@ Belongs to the variant [`v-king`](#var-v-king), not to the main version.
 
   ✅ Found word for word on scan page 129.
 
-- Snorri Sturluson, *Prose Edda*, Brage's Talk 3, trans. Anderson<br>source `prose-edda` · rank 16 · group A · volume `prose-edda` · [scan page 168](https://archive.org/details/youngereddaalsoc00snoruoft/page/n167/mode/1up) (printed 160)
+- Snorri Sturluson, *Prose Edda*, Brage's Talk 3, trans. Anderson<br>source `prose-edda` · rank 15 · group A · volume `prose-edda` · [scan page 168](https://archive.org/details/youngereddaalsoc00snoruoft/page/n167/mode/1up) (printed 160)
 
   > whoever drinks from it becomes a skald and sage
 
   ✅ Found word for word on scan page 168.
 
-- Snorri Sturluson, *Prose Edda*, Brage's Talk 5, trans. Anderson<br>source `prose-edda` · rank 16 · group A · volume `prose-edda` · [scan page 172](https://archive.org/details/youngereddaalsoc00snoruoft/page/n171/mode/1up) (printed 164)
+- Snorri Sturluson, *Prose Edda*, Brage's Talk 5, trans. Anderson<br>source `prose-edda` · rank 15 · group A · volume `prose-edda` · [scan page 172](https://archive.org/details/youngereddaalsoc00snoruoft/page/n171/mode/1up) (printed 164)
 
   > But Suttung's mead Odin gave to the asas and to those men who are able to make verses.
 
@@ -580,7 +580,7 @@ Belongs to the variant [`v-king`](#var-v-king), not to the main version.
 
 <strong>At Ragnarok, the end of the world, the wolf <ins>Fenrir</ins><sup>→ glossary:fenrir</sup> kills him, and his son Vidar avenges him.</strong>
 
-- *Poetic Edda*, Vafthruthnismol 52–53, trans. Bellows<br>source `poetic-edda` · rank 15 · group A · volume `poetic-edda` · [scan page 123](https://archive.org/details/poeticedda00edda/page/n122/mode/1up) (printed 83)
+- *Poetic Edda*, Vafthruthnismol 52–53, trans. Bellows<br>source `poetic-edda` · rank 14 · group A · volume `poetic-edda` · [scan page 123](https://archive.org/details/poeticedda00edda/page/n122/mode/1up) (printed 83)
 
   > What shall bring the doom of death to Othin
 
@@ -590,19 +590,19 @@ Belongs to the variant [`v-king`](#var-v-king), not to the main version.
 
   ✅ Found word for word on scan page 123.
 
-- *Poetic Edda*, Lokasenna 1, trans. Bellows<br>source `poetic-edda` · rank 15 · group A · volume `poetic-edda` · [scan page 192](https://archive.org/details/poeticedda00edda/page/n191/mode/1up) (printed 152)
+- *Poetic Edda*, Lokasenna 1, trans. Bellows<br>source `poetic-edda` · rank 14 · group A · volume `poetic-edda` · [scan page 192](https://archive.org/details/poeticedda00edda/page/n191/mode/1up) (printed 152)
 
   > and Vithar, the son of Othin
 
   ✅ Found word for word on scan page 192.
 
-- Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 35, trans. Anderson<br>source `prose-edda` · rank 16 · group A · volume `prose-edda` · [scan page 104](https://archive.org/details/youngereddaalsoc00snoruoft/page/n103/mode/1up) (printed 96)
+- Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 35, trans. Anderson<br>source `prose-edda` · rank 15 · group A · volume `prose-edda` · [scan page 104](https://archive.org/details/youngereddaalsoc00snoruoft/page/n103/mode/1up) (printed 96)
 
   > There he will lie until Ragnarok.
 
   ✅ Found word for word on scan page 104.
 
-- Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 56, trans. Anderson<br>source `prose-edda` · rank 16 · group A · volume `prose-edda` · [scan page 150](https://archive.org/details/youngereddaalsoc00snoruoft/page/n149/mode/1up) (printed 142), [scan page 151](https://archive.org/details/youngereddaalsoc00snoruoft/page/n150/mode/1up) (printed 143)
+- Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 56, trans. Anderson<br>source `prose-edda` · rank 15 · group A · volume `prose-edda` · [scan page 150](https://archive.org/details/youngereddaalsoc00snoruoft/page/n149/mode/1up) (printed 142), [scan page 151](https://archive.org/details/youngereddaalsoc00snoruoft/page/n150/mode/1up) (printed 143)
 
   > he advances against the Fenris-wolf.
 
@@ -628,13 +628,13 @@ Belongs to the variant [`v-king`](#var-v-king), not to the main version.
 
 <strong>Odin and his brothers Vili and Ve, the sons of Bur, kill the giant Ymir.</strong>
 
-- Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 7, trans. Anderson<br>source `prose-edda` · rank 16 · group A · volume `prose-edda` · [scan page 68](https://archive.org/details/youngereddaalsoc00snoruoft/page/n67/mode/1up) (printed 60)
+- Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 7, trans. Anderson<br>source `prose-edda` · rank 15 · group A · volume `prose-edda` · [scan page 68](https://archive.org/details/youngereddaalsoc00snoruoft/page/n67/mode/1up) (printed 60)
 
   > The sons of Bor slew the giant Ymer
 
   ✅ Found word for word on scan page 68.
 
-- Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 6, trans. Anderson<br>source `prose-edda` · rank 16 · group A · volume `prose-edda` · [scan page 68](https://archive.org/details/youngereddaalsoc00snoruoft/page/n67/mode/1up) (printed 60)
+- Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 6, trans. Anderson<br>source `prose-edda` · rank 15 · group A · volume `prose-edda` · [scan page 68](https://archive.org/details/youngereddaalsoc00snoruoft/page/n67/mode/1up) (printed 60)
 
   > This Bor married a woman whose name was Bestla, the daughter of the giant Bolthorn; they had three sons, — the one hight Odin, the other Vile, and the third Ve.
 
@@ -646,7 +646,7 @@ Belongs to the variant [`v-king`](#var-v-king), not to the main version.
 
 <strong>They make the earth from his body and the sky from his skull.</strong>
 
-- *Poetic Edda*, Grimnismol 40, trans. Bellows<br>source `poetic-edda` · rank 15 · group A · volume `poetic-edda` · [scan page 140](https://archive.org/details/poeticedda00edda/page/n139/mode/1up) (printed 100)
+- *Poetic Edda*, Grimnismol 40, trans. Bellows<br>source `poetic-edda` · rank 14 · group A · volume `poetic-edda` · [scan page 140](https://archive.org/details/poeticedda00edda/page/n139/mode/1up) (printed 100)
 
   > Out of Ymir’s flesh was fashioned the earth
 
@@ -656,7 +656,7 @@ Belongs to the variant [`v-king`](#var-v-king), not to the main version.
 
   ✅ Found word for word on scan page 140.
 
-- Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 8, trans. Anderson<br>source `prose-edda` · rank 16 · group A · volume `prose-edda` · [scan page 69](https://archive.org/details/youngereddaalsoc00snoruoft/page/n68/mode/1up) (printed 61)
+- Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 8, trans. Anderson<br>source `prose-edda` · rank 15 · group A · volume `prose-edda` · [scan page 69](https://archive.org/details/youngereddaalsoc00snoruoft/page/n68/mode/1up) (printed 61)
 
   > What was done then by the sons of Bor
 
@@ -676,7 +676,7 @@ Belongs to the variant [`v-king`](#var-v-king), not to the main version.
 
 <strong>They set glowing sparks in the sky to light heaven and earth.</strong>
 
-- Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 8, trans. Anderson<br>source `prose-edda` · rank 16 · group A · volume `prose-edda` · [scan page 69](https://archive.org/details/youngereddaalsoc00snoruoft/page/n68/mode/1up) (printed 61)
+- Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 8, trans. Anderson<br>source `prose-edda` · rank 15 · group A · volume `prose-edda` · [scan page 69](https://archive.org/details/youngereddaalsoc00snoruoft/page/n68/mode/1up) (printed 61)
 
   > What was done then by the sons of Bor
 
@@ -692,7 +692,7 @@ Belongs to the variant [`v-king`](#var-v-king), not to the main version.
 
 <strong>From his eyebrows they build Midgard, a stronghold around the earth against the giants.</strong>
 
-- *Poetic Edda*, Grimnismol 40–41, trans. Bellows<br>source `poetic-edda` · rank 15 · group A · volume `poetic-edda` · [scan page 140](https://archive.org/details/poeticedda00edda/page/n139/mode/1up) (printed 100), [scan page 141](https://archive.org/details/poeticedda00edda/page/n140/mode/1up) (printed 101)
+- *Poetic Edda*, Grimnismol 40–41, trans. Bellows<br>source `poetic-edda` · rank 14 · group A · volume `poetic-edda` · [scan page 140](https://archive.org/details/poeticedda00edda/page/n139/mode/1up) (printed 100), [scan page 141](https://archive.org/details/poeticedda00edda/page/n140/mode/1up) (printed 101)
 
   > Out of Ymir’s flesh was fashioned the earth
 
@@ -702,7 +702,7 @@ Belongs to the variant [`v-king`](#var-v-king), not to the main version.
 
   ✅ Found word for word on scan page 141.
 
-- Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 8, trans. Anderson<br>source `prose-edda` · rank 16 · group A · volume `prose-edda` · [scan page 69](https://archive.org/details/youngereddaalsoc00snoruoft/page/n68/mode/1up) (printed 61), [scan page 70](https://archive.org/details/youngereddaalsoc00snoruoft/page/n69/mode/1up) (printed 62)
+- Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 8, trans. Anderson<br>source `prose-edda` · rank 15 · group A · volume `prose-edda` · [scan page 69](https://archive.org/details/youngereddaalsoc00snoruoft/page/n68/mode/1up) (printed 61), [scan page 70](https://archive.org/details/youngereddaalsoc00snoruoft/page/n69/mode/1up) (printed 62)
 
   > What was done then by the sons of Bor
 
@@ -718,7 +718,7 @@ Belongs to the variant [`v-king`](#var-v-king), not to the main version.
 
 <strong>In the middle of the world they build <ins>Asgard</ins><sup>→ glossary:asgard</sup>, where the gods live.</strong>
 
-- Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 9, trans. Anderson<br>source `prose-edda` · rank 16 · group A · volume `prose-edda` · [scan page 72](https://archive.org/details/youngereddaalsoc00snoruoft/page/n71/mode/1up) (printed 64)
+- Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 9, trans. Anderson<br>source `prose-edda` · rank 15 · group A · volume `prose-edda` · [scan page 72](https://archive.org/details/youngereddaalsoc00snoruoft/page/n71/mode/1up) (printed 64)
 
   > the sons of Bor made for themselves in the middle of the world a burg, which is called Asgard
 
@@ -734,7 +734,7 @@ Belongs to the variant [`v-king`](#var-v-king), not to the main version.
 
 <strong>In the <em>Poetic Edda</em>, three gods find the man Ask and the woman Embla, who have neither soul nor sense.</strong>
 
-- *Poetic Edda*, Voluspo 17–18, trans. Bellows<br>source `poetic-edda` · rank 15 · group A · volume `poetic-edda` · [scan page 48](https://archive.org/details/poeticedda00edda/page/n47/mode/1up) (printed 8)
+- *Poetic Edda*, Voluspo 17–18, trans. Bellows<br>source `poetic-edda` · rank 14 · group A · volume `poetic-edda` · [scan page 48](https://archive.org/details/poeticedda00edda/page/n47/mode/1up) (printed 8)
 
   > Then from the throng did three come forth, From the home of the gods, the mighty and gracious
 
@@ -752,7 +752,7 @@ Belongs to the variant [`v-king`](#var-v-king), not to the main version.
 
   ✅ Found word for word on scan page 48.
 
-- Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 9, trans. Anderson<br>source `prose-edda` · rank 16 · group A · volume `prose-edda` · [scan page 72](https://archive.org/details/youngereddaalsoc00snoruoft/page/n71/mode/1up) (printed 64)
+- Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 9, trans. Anderson<br>source `prose-edda` · rank 15 · group A · volume `prose-edda` · [scan page 72](https://archive.org/details/youngereddaalsoc00snoruoft/page/n71/mode/1up) (printed 64)
 
   > the man they called Ask, and the woman Embla.
 
@@ -766,7 +766,7 @@ Belongs to the variant [`v-king`](#var-v-king), not to the main version.
 
 <strong>Odin gives them soul; the other two give them sense, heat and colour.</strong>
 
-- *Poetic Edda*, Voluspo 17–18, trans. Bellows<br>source `poetic-edda` · rank 15 · group A · volume `poetic-edda` · [scan page 48](https://archive.org/details/poeticedda00edda/page/n47/mode/1up) (printed 8)
+- *Poetic Edda*, Voluspo 17–18, trans. Bellows<br>source `poetic-edda` · rank 14 · group A · volume `poetic-edda` · [scan page 48](https://archive.org/details/poeticedda00edda/page/n47/mode/1up) (printed 8)
 
   > Then from the throng did three come forth
 
@@ -800,7 +800,7 @@ Belongs to the variant [`v-king`](#var-v-king), not to the main version.
 
 <strong>At the well of <ins>Mimir</ins><sup>→ glossary:mimir</sup>, which holds knowledge and wisdom, Odin gives one of his eyes for a drink.</strong>
 
-- *Poetic Edda*, Voluspo 28–29, trans. Bellows<br>source `poetic-edda` · rank 15 · group A · volume `poetic-edda` · [scan page 53](https://archive.org/details/poeticedda00edda/page/n52/mode/1up) (printed 13)
+- *Poetic Edda*, Voluspo 28–29, trans. Bellows<br>source `poetic-edda` · rank 14 · group A · volume `poetic-edda` · [scan page 53](https://archive.org/details/poeticedda00edda/page/n52/mode/1up) (printed 13)
 
   > Othin, I know where thine eye is hidden.
 
@@ -810,7 +810,7 @@ Belongs to the variant [`v-king`](#var-v-king), not to the main version.
 
   ✅ Found word for word on scan page 53.
 
-- Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 15, trans. Anderson<br>source `prose-edda` · rank 16 · group A · volume `prose-edda` · [scan page 80](https://archive.org/details/youngereddaalsoc00snoruoft/page/n79/mode/1up) (printed 72), [scan page 81](https://archive.org/details/youngereddaalsoc00snoruoft/page/n80/mode/1up) (printed 73)
+- Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 15, trans. Anderson<br>source `prose-edda` · rank 15 · group A · volume `prose-edda` · [scan page 80](https://archive.org/details/youngereddaalsoc00snoruoft/page/n79/mode/1up) (printed 72), [scan page 81](https://archive.org/details/youngereddaalsoc00snoruoft/page/n80/mode/1up) (printed 73)
 
   > is the well of Mimer, wherein knowledge and wisdom are concealed.
 
@@ -830,7 +830,7 @@ Belongs to the variant [`v-king`](#var-v-king), not to the main version.
 
 <strong>In the <em>Poetic Edda</em>, Odin tells how he hangs on a windy tree for nine nights, wounded with a spear.</strong>
 
-- *Poetic Edda*, Hovamol 139, trans. Bellows<br>source `poetic-edda` · rank 15 · group A · volume `poetic-edda` · [scan page 100](https://archive.org/details/poeticedda00edda/page/n99/mode/1up) (printed 60)
+- *Poetic Edda*, Hovamol 139, trans. Bellows<br>source `poetic-edda` · rank 14 · group A · volume `poetic-edda` · [scan page 100](https://archive.org/details/poeticedda00edda/page/n99/mode/1up) (printed 60)
 
   > I ween that I hung on the windy tree, Hung there for nights full nine; With the spear I was wounded, and offered I was To Othin, myself to myself,
 
@@ -849,7 +849,7 @@ Belongs to the variant [`v-king`](#var-v-king), not to the main version.
 
 <strong>The editor's notes to the poem name the tree as the ash <ins>Yggdrasil</ins><sup>→ glossary:yggdrasil</sup>.</strong>
 
-- *The Poetic Edda (Bellows)*, p. 60<br>source `edition-notes` · rank 20 · group B · volume `poetic-edda` · [scan page 100](https://archive.org/details/poeticedda00edda/page/n99/mode/1up) (printed 60)
+- *The Poetic Edda (Bellows)*, p. 60<br>source `edition-notes` · rank 19 · group B · volume `poetic-edda` · [scan page 100](https://archive.org/details/poeticedda00edda/page/n99/mode/1up) (printed 60)
 
   > The windy tree: the ash Yggdrasil
 
@@ -861,13 +861,13 @@ Belongs to the variant [`v-king`](#var-v-king), not to the main version.
 
 <strong>With a shriek he takes up the <ins>runes</ins><sup>→ glossary:runes</sup> and falls back.</strong>
 
-- *Poetic Edda*, Hovamol 140, trans. Bellows<br>source `poetic-edda` · rank 15 · group A · volume `poetic-edda` · [scan page 101](https://archive.org/details/poeticedda00edda/page/n100/mode/1up) (printed 61)
+- *Poetic Edda*, Hovamol 140, trans. Bellows<br>source `poetic-edda` · rank 14 · group A · volume `poetic-edda` · [scan page 101](https://archive.org/details/poeticedda00edda/page/n100/mode/1up) (printed 61)
 
   > I took up the runes, shrieking I took them, And forthwith back I fell.
 
   ✅ Found word for word on scan page 101.
 
-- *Poetic Edda*, Hovamol 139, trans. Bellows<br>source `poetic-edda` · rank 15 · group A · volume `poetic-edda` · [scan page 100](https://archive.org/details/poeticedda00edda/page/n99/mode/1up) (printed 60)
+- *Poetic Edda*, Hovamol 139, trans. Bellows<br>source `poetic-edda` · rank 14 · group A · volume `poetic-edda` · [scan page 100](https://archive.org/details/poeticedda00edda/page/n99/mode/1up) (printed 60)
 
   > offered I was To Othin, myself to myself
 
@@ -881,13 +881,13 @@ Belongs to the variant [`v-king`](#var-v-king), not to the main version.
 
 <strong>Then he begins to thrive and to gain wisdom.</strong>
 
-- *Poetic Edda*, Hovamol 142, trans. Bellows<br>source `poetic-edda` · rank 15 · group A · volume `poetic-edda` · [scan page 101](https://archive.org/details/poeticedda00edda/page/n100/mode/1up) (printed 61)
+- *Poetic Edda*, Hovamol 142, trans. Bellows<br>source `poetic-edda` · rank 14 · group A · volume `poetic-edda` · [scan page 101](https://archive.org/details/poeticedda00edda/page/n100/mode/1up) (printed 61)
 
   > Then began I to thrive, and wisdom to get
 
   ✅ Found word for word on scan page 101.
 
-- *Poetic Edda*, Hovamol 139, trans. Bellows<br>source `poetic-edda` · rank 15 · group A · volume `poetic-edda` · [scan page 100](https://archive.org/details/poeticedda00edda/page/n99/mode/1up) (printed 60)
+- *Poetic Edda*, Hovamol 139, trans. Bellows<br>source `poetic-edda` · rank 14 · group A · volume `poetic-edda` · [scan page 100](https://archive.org/details/poeticedda00edda/page/n99/mode/1up) (printed 60)
 
   > offered I was To Othin, myself to myself
 
@@ -899,13 +899,13 @@ Belongs to the variant [`v-king`](#var-v-king), not to the main version.
 
 <strong>Under the name Gagnrad, Odin visits the giant Vafthrudnir to match their wisdom.</strong>
 
-- *Poetic Edda*, Vafthruthnismol 1, trans. Bellows<br>source `poetic-edda` · rank 15 · group A · volume `poetic-edda` · [scan page 109](https://archive.org/details/poeticedda00edda/page/n108/mode/1up) (printed 69)
+- *Poetic Edda*, Vafthruthnismol 1, trans. Bellows<br>source `poetic-edda` · rank 14 · group A · volume `poetic-edda` · [scan page 109](https://archive.org/details/poeticedda00edda/page/n108/mode/1up) (printed 69)
 
   > Othin spake: 1. “Counsel me, Frigg, for I long to fare, And Vafthruthnir fain would find; In wisdom old with the giant wise Myself would I seek to match.
 
   ✅ Found word for word on scan page 109.
 
-- *Poetic Edda*, Vafthruthnismol 8, trans. Bellows<br>source `poetic-edda` · rank 15 · group A · volume `poetic-edda` · [scan page 110](https://archive.org/details/poeticedda00edda/page/n109/mode/1up) (printed 70)
+- *Poetic Edda*, Vafthruthnismol 8, trans. Bellows<br>source `poetic-edda` · rank 14 · group A · volume `poetic-edda` · [scan page 110](https://archive.org/details/poeticedda00edda/page/n109/mode/1up) (printed 70)
 
   > Othin spake: 8. “Gagnrath they call me, and thirsty I come From a journey hard to thy hall
 
@@ -917,7 +917,7 @@ Belongs to the variant [`v-king`](#var-v-king), not to the main version.
 
 <strong>The giant will let him leave only if he proves the wiser.</strong>
 
-- *Poetic Edda*, Vafthruthnismol 7, trans. Bellows<br>source `poetic-edda` · rank 15 · group A · volume `poetic-edda` · [scan page 110](https://archive.org/details/poeticedda00edda/page/n109/mode/1up) (printed 70)
+- *Poetic Edda*, Vafthruthnismol 7, trans. Bellows<br>source `poetic-edda` · rank 14 · group A · volume `poetic-edda` · [scan page 110](https://archive.org/details/poeticedda00edda/page/n109/mode/1up) (printed 70)
 
   > Vafthruthnir spake: 7. “Who is the man that speaks to me
 
@@ -933,7 +933,7 @@ Belongs to the variant [`v-king`](#var-v-king), not to the main version.
 
 <strong>At the end the giant admits that Odin is always the wiser.</strong>
 
-- *Poetic Edda*, Vafthruthnismol 55, trans. Bellows<br>source `poetic-edda` · rank 15 · group A · volume `poetic-edda` · [scan page 123](https://archive.org/details/poeticedda00edda/page/n122/mode/1up) (printed 83)
+- *Poetic Edda*, Vafthruthnismol 55, trans. Bellows<br>source `poetic-edda` · rank 14 · group A · volume `poetic-edda` · [scan page 123](https://archive.org/details/poeticedda00edda/page/n122/mode/1up) (printed 83)
 
   > Vafthruthnir spake: 55. “No man can tell
 
@@ -948,7 +948,7 @@ Belongs to the variant [`v-king`](#var-v-king), not to the main version.
   > With Othin in knowledge now have I striven,\
   > And ever the wiser thou art.
 
-- *Edda (1828)*, p. 25, trans. Lelewel<br>source `edda-lelewel` · rank 17 · group A · volume `edda-lelewel-1828` · [scan page 15](https://polona.pl/item-view/c0714438-e2d5-4ea5-9245-1a9cfd27cf70?page=15)
+- *Edda (1828)*, p. 25, trans. Lelewel<br>source `edda-lelewel` · rank 16 · group A · volume `edda-lelewel-1828` · [scan page 15](https://polona.pl/item-view/c0714438-e2d5-4ea5-9245-1a9cfd27cf70?page=15)
 
   ⚠️ volume "edda-lelewel-1828" has no recognised text: it is read from the page images
 
@@ -966,13 +966,13 @@ Belongs to the variant [`v-king`](#var-v-king), not to the main version.
 
 <strong>The giant Suttung owns a mead that makes whoever drinks it a poet.</strong>
 
-- Snorri Sturluson, *Prose Edda*, Brage's Talk 3, trans. Anderson<br>source `prose-edda` · rank 16 · group A · volume `prose-edda` · [scan page 168](https://archive.org/details/youngereddaalsoc00snoruoft/page/n167/mode/1up) (printed 160)
+- Snorri Sturluson, *Prose Edda*, Brage's Talk 3, trans. Anderson<br>source `prose-edda` · rank 15 · group A · volume `prose-edda` · [scan page 168](https://archive.org/details/youngereddaalsoc00snoruoft/page/n167/mode/1up) (printed 160)
 
   > thus was produced such mead that whoever drinks from it becomes a skald and sage.
 
   ✅ Found word for word on scan page 168.
 
-- Snorri Sturluson, *Prose Edda*, Brage's Talk 4, trans. Anderson<br>source `prose-edda` · rank 16 · group A · volume `prose-edda` · [scan page 169](https://archive.org/details/youngereddaalsoc00snoruoft/page/n168/mode/1up) (printed 161)
+- Snorri Sturluson, *Prose Edda*, Brage's Talk 4, trans. Anderson<br>source `prose-edda` · rank 15 · group A · volume `prose-edda` · [scan page 169](https://archive.org/details/youngereddaalsoc00snoruoft/page/n168/mode/1up) (printed 161)
 
   > the giant Suttung
 
@@ -990,7 +990,7 @@ Belongs to the variant [`v-king`](#var-v-king), not to the main version.
 
 <strong>He hides it and sets his daughter Gunnlod to guard it.</strong>
 
-- Snorri Sturluson, *Prose Edda*, Brage's Talk 4, trans. Anderson<br>source `prose-edda` · rank 16 · group A · volume `prose-edda` · [scan page 169](https://archive.org/details/youngereddaalsoc00snoruoft/page/n168/mode/1up) (printed 161)
+- Snorri Sturluson, *Prose Edda*, Brage's Talk 4, trans. Anderson<br>source `prose-edda` · rank 15 · group A · volume `prose-edda` · [scan page 169](https://archive.org/details/youngereddaalsoc00snoruoft/page/n168/mode/1up) (printed 161)
 
   > Suttung brought the mead home with him, and hid it in a place called Hnitbjorg. He set his daughter Gunlad to guard it.
 
@@ -1002,7 +1002,7 @@ Belongs to the variant [`v-king`](#var-v-king), not to the main version.
 
 <strong>Odin turns into a serpent and creeps to her through a hole bored in rock.</strong>
 
-- Snorri Sturluson, *Prose Edda*, Brage's Talk 5, trans. Anderson<br>source `prose-edda` · rank 16 · group A · volume `prose-edda` · [scan page 170](https://archive.org/details/youngereddaalsoc00snoruoft/page/n169/mode/1up) (printed 162), [scan page 171](https://archive.org/details/youngereddaalsoc00snoruoft/page/n170/mode/1up) (printed 163)
+- Snorri Sturluson, *Prose Edda*, Brage's Talk 5, trans. Anderson<br>source `prose-edda` · rank 15 · group A · volume `prose-edda` · [scan page 170](https://archive.org/details/youngereddaalsoc00snoruoft/page/n169/mode/1up) (printed 162), [scan page 171](https://archive.org/details/youngereddaalsoc00snoruoft/page/n170/mode/1up) (printed 163)
 
   > Odin called himself Bolverk.
 
@@ -1026,7 +1026,7 @@ Belongs to the variant [`v-king`](#var-v-king), not to the main version.
 
 <strong>He shares Gunnlod's bed for three nights, and she promises him three draughts.</strong>
 
-- Snorri Sturluson, *Prose Edda*, Brage's Talk 5, trans. Anderson<br>source `prose-edda` · rank 16 · group A · volume `prose-edda` · [scan page 170](https://archive.org/details/youngereddaalsoc00snoruoft/page/n169/mode/1up) (printed 162), [scan page 171](https://archive.org/details/youngereddaalsoc00snoruoft/page/n170/mode/1up) (printed 163), [scan page 172](https://archive.org/details/youngereddaalsoc00snoruoft/page/n171/mode/1up) (printed 164)
+- Snorri Sturluson, *Prose Edda*, Brage's Talk 5, trans. Anderson<br>source `prose-edda` · rank 15 · group A · volume `prose-edda` · [scan page 170](https://archive.org/details/youngereddaalsoc00snoruoft/page/n169/mode/1up) (printed 162), [scan page 171](https://archive.org/details/youngereddaalsoc00snoruoft/page/n170/mode/1up) (printed 163), [scan page 172](https://archive.org/details/youngereddaalsoc00snoruoft/page/n171/mode/1up) (printed 164)
 
   > Odin called himself Bolverk.
 
@@ -1046,7 +1046,7 @@ Belongs to the variant [`v-king`](#var-v-king), not to the main version.
 
 <strong>With them he drinks all the mead.</strong>
 
-- Snorri Sturluson, *Prose Edda*, Brage's Talk 5, trans. Anderson<br>source `prose-edda` · rank 16 · group A · volume `prose-edda` · [scan page 170](https://archive.org/details/youngereddaalsoc00snoruoft/page/n169/mode/1up) (printed 162), [scan page 172](https://archive.org/details/youngereddaalsoc00snoruoft/page/n171/mode/1up) (printed 164)
+- Snorri Sturluson, *Prose Edda*, Brage's Talk 5, trans. Anderson<br>source `prose-edda` · rank 15 · group A · volume `prose-edda` · [scan page 170](https://archive.org/details/youngereddaalsoc00snoruoft/page/n169/mode/1up) (printed 162), [scan page 172](https://archive.org/details/youngereddaalsoc00snoruoft/page/n171/mode/1up) (printed 164)
 
   > Odin called himself Bolverk.
 
@@ -1062,7 +1062,7 @@ Belongs to the variant [`v-king`](#var-v-king), not to the main version.
 
 <strong>As an eagle he flies to Asgard and spits the mead into jars.</strong>
 
-- Snorri Sturluson, *Prose Edda*, Brage's Talk 5, trans. Anderson<br>source `prose-edda` · rank 16 · group A · volume `prose-edda` · [scan page 172](https://archive.org/details/youngereddaalsoc00snoruoft/page/n171/mode/1up) (printed 164)
+- Snorri Sturluson, *Prose Edda*, Brage's Talk 5, trans. Anderson<br>source `prose-edda` · rank 15 · group A · volume `prose-edda` · [scan page 172](https://archive.org/details/youngereddaalsoc00snoruoft/page/n171/mode/1up) (printed 164)
 
   > Then he took on the guise of an eagle, and flew off as fast as he could.
 
@@ -1078,7 +1078,7 @@ Belongs to the variant [`v-king`](#var-v-king), not to the main version.
 
 <strong>He gives it to the gods and to people who can make verses.</strong>
 
-- Snorri Sturluson, *Prose Edda*, Brage's Talk 5, trans. Anderson<br>source `prose-edda` · rank 16 · group A · volume `prose-edda` · [scan page 172](https://archive.org/details/youngereddaalsoc00snoruoft/page/n171/mode/1up) (printed 164)
+- Snorri Sturluson, *Prose Edda*, Brage's Talk 5, trans. Anderson<br>source `prose-edda` · rank 15 · group A · volume `prose-edda` · [scan page 172](https://archive.org/details/youngereddaalsoc00snoruoft/page/n171/mode/1up) (printed 164)
 
   > But Suttung's mead Odin gave to the asas and to those men who are able to make verses.
 
@@ -1090,7 +1090,7 @@ Belongs to the variant [`v-king`](#var-v-king), not to the main version.
 
 <strong>In the <em>Poetic Edda</em>, he leaves Gunnlod in grief.</strong>
 
-- *Poetic Edda*, Hovamol 110, trans. Bellows<br>source `poetic-edda` · rank 15 · group A · volume `poetic-edda` · [scan page 92](https://archive.org/details/poeticedda00edda/page/n91/mode/1up) (printed 52)
+- *Poetic Edda*, Hovamol 110, trans. Bellows<br>source `poetic-edda` · rank 14 · group A · volume `poetic-edda` · [scan page 92](https://archive.org/details/poeticedda00edda/page/n91/mode/1up) (printed 52)
 
   > On his ring swore Othin the oath
 
@@ -1110,7 +1110,7 @@ Belongs to the variant [`v-king`](#var-v-king), not to the main version.
 
 <strong>In Valhalla, as one poem of the <em>Poetic Edda</em> tells, Odin each day chooses men who have fallen in battle.</strong>
 
-- *Poetic Edda*, Grimnismol 8, trans. Bellows<br>source `poetic-edda` · rank 15 · group A · volume `poetic-edda` · [scan page 129](https://archive.org/details/poeticedda00edda/page/n128/mode/1up) (printed 89)
+- *Poetic Edda*, Grimnismol 8, trans. Bellows<br>source `poetic-edda` · rank 14 · group A · volume `poetic-edda` · [scan page 129](https://archive.org/details/poeticedda00edda/page/n128/mode/1up) (printed 89)
 
   > Stands Valhall stretching wide; And there does Othin each day choose The men who have fallen in fight.
 
@@ -1122,13 +1122,13 @@ Belongs to the variant [`v-king`](#var-v-king), not to the main version.
 
 <strong>The same poem also says that Freyja<sup>→ norse/freyja, no page yet</sup> chooses half of the dead, and Odin has the other half.</strong>
 
-- *Poetic Edda*, Grimnismol 8, trans. Bellows<br>source `poetic-edda` · rank 15 · group A · volume `poetic-edda` · [scan page 129](https://archive.org/details/poeticedda00edda/page/n128/mode/1up) (printed 89)
+- *Poetic Edda*, Grimnismol 8, trans. Bellows<br>source `poetic-edda` · rank 14 · group A · volume `poetic-edda` · [scan page 129](https://archive.org/details/poeticedda00edda/page/n128/mode/1up) (printed 89)
 
   > And there does Othin each day choose The men who have fallen in fight.
 
   ✅ Found word for word on scan page 129.
 
-- *Poetic Edda*, Grimnismol 14, trans. Bellows<br>source `poetic-edda` · rank 15 · group A · volume `poetic-edda` · [scan page 130](https://archive.org/details/poeticedda00edda/page/n129/mode/1up) (printed 90), [scan page 131](https://archive.org/details/poeticedda00edda/page/n130/mode/1up) (printed 91)
+- *Poetic Edda*, Grimnismol 14, trans. Bellows<br>source `poetic-edda` · rank 14 · group A · volume `poetic-edda` · [scan page 130](https://archive.org/details/poeticedda00edda/page/n129/mode/1up) (printed 90), [scan page 131](https://archive.org/details/poeticedda00edda/page/n130/mode/1up) (printed 91)
 
   > The ninth is Folkvang, where Freyja decrees
 
@@ -1144,7 +1144,7 @@ Belongs to the variant [`v-king`](#var-v-king), not to the main version.
 
 <strong>He sends the <ins>Valkyries</ins><sup>→ glossary:valkyries</sup> to every battle, where they choose who is to die.</strong>
 
-- Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 37, trans. Anderson<br>source `prose-edda` · rank 16 · group A · volume `prose-edda` · [scan page 108](https://archive.org/details/youngereddaalsoc00snoruoft/page/n107/mode/1up) (printed 100)
+- Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 37, trans. Anderson<br>source `prose-edda` · rank 15 · group A · volume `prose-edda` · [scan page 108](https://archive.org/details/youngereddaalsoc00snoruoft/page/n107/mode/1up) (printed 100)
 
   > These are called valkyries. Odin sends them to all battles, where they choose those who are to be slain, and rule over the victory.
 
@@ -1156,7 +1156,7 @@ Belongs to the variant [`v-king`](#var-v-king), not to the main version.
 
 <strong>The heroes in his hall fight each other every day, and then all are healed.</strong>
 
-- *Poetic Edda*, Vafthruthnismol 41, trans. Bellows<br>source `poetic-edda` · rank 15 · group A · volume `poetic-edda` · [scan page 119](https://archive.org/details/poeticedda00edda/page/n118/mode/1up) (printed 79), [scan page 120](https://archive.org/details/poeticedda00edda/page/n119/mode/1up) (printed 80)
+- *Poetic Edda*, Vafthruthnismol 41, trans. Bellows<br>source `poetic-edda` · rank 14 · group A · volume `poetic-edda` · [scan page 119](https://archive.org/details/poeticedda00edda/page/n118/mode/1up) (printed 79), [scan page 120](https://archive.org/details/poeticedda00edda/page/n119/mode/1up) (printed 80)
 
   > The heroes all in Othin’s hall Each day to fight go forth
 
@@ -1172,7 +1172,7 @@ Belongs to the variant [`v-king`](#var-v-king), not to the main version.
 
 <strong>Odin feeds the wolves Geri and Freki but lives on wine alone.</strong>
 
-- *Poetic Edda*, Grimnismol 19, trans. Bellows<br>source `poetic-edda` · rank 15 · group A · volume `poetic-edda` · [scan page 132](https://archive.org/details/poeticedda00edda/page/n131/mode/1up) (printed 92)
+- *Poetic Edda*, Grimnismol 19, trans. Bellows<br>source `poetic-edda` · rank 14 · group A · volume `poetic-edda` · [scan page 132](https://archive.org/details/poeticedda00edda/page/n131/mode/1up) (printed 92)
 
   > Freki and Geri does Heerfather feed
 
@@ -1182,7 +1182,7 @@ Belongs to the variant [`v-king`](#var-v-king), not to the main version.
 
   ✅ Found word for word on scan page 132.
 
-- Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 39, trans. Anderson<br>source `prose-edda` · rank 16 · group A · volume `prose-edda` · [scan page 113](https://archive.org/details/youngereddaalsoc00snoruoft/page/n112/mode/1up) (printed 105)
+- Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 39, trans. Anderson<br>source `prose-edda` · rank 15 · group A · volume `prose-edda` · [scan page 113](https://archive.org/details/youngereddaalsoc00snoruoft/page/n112/mode/1up) (printed 105)
 
   > The food that is placed on kis table ke gives to kis two wolves, wkick kigkt Gere and Freke.
 
@@ -1194,7 +1194,7 @@ Belongs to the variant [`v-king`](#var-v-king), not to the main version.
 
 <strong>Two ravens, Hugin and Munin, tell him all that they see and hear.</strong>
 
-- Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 39, trans. Anderson<br>source `prose-edda` · rank 16 · group A · volume `prose-edda` · [scan page 113](https://archive.org/details/youngereddaalsoc00snoruoft/page/n112/mode/1up) (printed 105)
+- Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 39, trans. Anderson<br>source `prose-edda` · rank 15 · group A · volume `prose-edda` · [scan page 113](https://archive.org/details/youngereddaalsoc00snoruoft/page/n112/mode/1up) (printed 105)
 
   > Two ravens sit on Odin's skoulders, and bring to kis ears all tkat tkey kear and see. Tkeir names are Hugin and Munin.
 
@@ -1206,7 +1206,7 @@ Belongs to the variant [`v-king`](#var-v-king), not to the main version.
 
 <strong>Each day Hugin and Munin fly over the earth, and Odin says that he fears for them.</strong>
 
-- *Poetic Edda*, Grimnismol 20, trans. Bellows<br>source `poetic-edda` · rank 15 · group A · volume `poetic-edda` · [scan page 132](https://archive.org/details/poeticedda00edda/page/n131/mode/1up) (printed 92)
+- *Poetic Edda*, Grimnismol 20, trans. Bellows<br>source `poetic-edda` · rank 14 · group A · volume `poetic-edda` · [scan page 132](https://archive.org/details/poeticedda00edda/page/n131/mode/1up) (printed 92)
 
   > O’er Mithgarth Hugin and Munin both Each day set forth to fly ; For Hugin I fear lest he come not home, But for Munin my care is more.
 
@@ -1219,13 +1219,13 @@ Belongs to the variant [`v-king`](#var-v-king), not to the main version.
   > For Hugin I fear lest he come not home,\
   > But for Munin my care is more.
 
-- *Poetic Edda*, Grimnismol 53, trans. Bellows<br>source `poetic-edda` · rank 15 · group A · volume `poetic-edda` · [scan page 145](https://archive.org/details/poeticedda00edda/page/n144/mode/1up) (printed 105)
+- *Poetic Edda*, Grimnismol 53, trans. Bellows<br>source `poetic-edda` · rank 14 · group A · volume `poetic-edda` · [scan page 145](https://archive.org/details/poeticedda00edda/page/n144/mode/1up) (printed 105)
 
   > now Othin behold !
 
   ✅ Found word for word on scan page 145.
 
-- *Edda (1828)*, p. 28, trans. Lelewel<br>source `edda-lelewel` · rank 17 · group A · volume `edda-lelewel-1828` · [scan page 17](https://polona.pl/item-view/c0714438-e2d5-4ea5-9245-1a9cfd27cf70?page=17)
+- *Edda (1828)*, p. 28, trans. Lelewel<br>source `edda-lelewel` · rank 16 · group A · volume `edda-lelewel-1828` · [scan page 17](https://polona.pl/item-view/c0714438-e2d5-4ea5-9245-1a9cfd27cf70?page=17)
 
   ⚠️ volume "edda-lelewel-1828" has no recognised text: it is read from the page images
 
@@ -1241,13 +1241,13 @@ Belongs to the variant [`v-king`](#var-v-king), not to the main version.
 
 <strong>From the high seat Hlidskjalf in Asgard, he looks over all the worlds.</strong>
 
-- *Poetic Edda*, Grimnismol 1, trans. Bellows<br>source `poetic-edda` · rank 15 · group A · volume `poetic-edda` · [scan page 126](https://archive.org/details/poeticedda00edda/page/n125/mode/1up) (printed 86)
+- *Poetic Edda*, Grimnismol 1, trans. Bellows<br>source `poetic-edda` · rank 14 · group A · volume `poetic-edda` · [scan page 126](https://archive.org/details/poeticedda00edda/page/n125/mode/1up) (printed 86)
 
   > Othin and Frigg sat in Hlithskjolf and looked over all the worlds.
 
   ✅ Found word for word on scan page 126.
 
-- Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 9, trans. Anderson<br>source `prose-edda` · rank 16 · group A · volume `prose-edda` · [scan page 72](https://archive.org/details/youngereddaalsoc00snoruoft/page/n71/mode/1up) (printed 64), [scan page 73](https://archive.org/details/youngereddaalsoc00snoruoft/page/n72/mode/1up) (printed 65)
+- Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 9, trans. Anderson<br>source `prose-edda` · rank 15 · group A · volume `prose-edda` · [scan page 72](https://archive.org/details/youngereddaalsoc00snoruoft/page/n71/mode/1up) (printed 64), [scan page 73](https://archive.org/details/youngereddaalsoc00snoruoft/page/n72/mode/1up) (printed 65)
 
   > In Asgard is a place called Hlidskjalf, and when
 
@@ -1265,13 +1265,13 @@ Belongs to the variant [`v-king`](#var-v-king), not to the main version.
 
 <strong>Odin's son Baldr has evil dreams.</strong>
 
-- *Poetic Edda*, Voluspo 32, trans. Bellows<br>source `poetic-edda` · rank 15 · group A · volume `poetic-edda` · [scan page 54](https://archive.org/details/poeticedda00edda/page/n53/mode/1up) (printed 14)
+- *Poetic Edda*, Voluspo 32, trans. Bellows<br>source `poetic-edda` · rank 14 · group A · volume `poetic-edda` · [scan page 54](https://archive.org/details/poeticedda00edda/page/n53/mode/1up) (printed 14)
 
   > I saw for Baldr, the bleeding god, The son of Othin
 
   ✅ Found word for word on scan page 54.
 
-- *Poetic Edda*, Baldrs Draumar 1, trans. Bellows<br>source `poetic-edda` · rank 15 · group A · volume `poetic-edda` · [scan page 236](https://archive.org/details/poeticedda00edda/page/n235/mode/1up) (printed 196)
+- *Poetic Edda*, Baldrs Draumar 1, trans. Bellows<br>source `poetic-edda` · rank 14 · group A · volume `poetic-edda` · [scan page 236](https://archive.org/details/poeticedda00edda/page/n235/mode/1up) (printed 196)
 
   > Why baleful dreams to Baldr had come.
 
@@ -1283,7 +1283,7 @@ Belongs to the variant [`v-king`](#var-v-king), not to the main version.
 
 <strong>Odin rides <ins>Sleipnir</ins><sup>→ glossary:sleipnir</sup> down to the world of the dead and wakes a wise-woman from her grave with magic.</strong>
 
-- *Poetic Edda*, Baldrs Draumar 2–4, trans. Bellows<br>source `poetic-edda` · rank 15 · group A · volume `poetic-edda` · [scan page 236](https://archive.org/details/poeticedda00edda/page/n235/mode/1up) (printed 196)
+- *Poetic Edda*, Baldrs Draumar 2–4, trans. Bellows<br>source `poetic-edda` · rank 14 · group A · volume `poetic-edda` · [scan page 236](https://archive.org/details/poeticedda00edda/page/n235/mode/1up) (printed 196)
 
   > Then Othin rose, the enchanter old, And the saddle he laid on Sleipnir’s back; Thence rode he down to Niflhel deep
 
@@ -1293,7 +1293,7 @@ Belongs to the variant [`v-king`](#var-v-king), not to the main version.
 
   ✅ Found word for word on scan page 236.
 
-- *Poetic Edda*, Vafthruthnismol 43, trans. Bellows<br>source `poetic-edda` · rank 15 · group A · volume `poetic-edda` · [scan page 120](https://archive.org/details/poeticedda00edda/page/n119/mode/1up) (printed 80)
+- *Poetic Edda*, Vafthruthnismol 43, trans. Bellows<br>source `poetic-edda` · rank 14 · group A · volume `poetic-edda` · [scan page 120](https://archive.org/details/poeticedda00edda/page/n119/mode/1up) (printed 80)
 
   > to Niflhel beneath, The home where dead men dwell.
 
@@ -1305,7 +1305,7 @@ Belongs to the variant [`v-king`](#var-v-king), not to the main version.
 
 <strong>She tells him that the blind god Hod will kill Baldr, and that Odin's son Vali will avenge him.</strong>
 
-- *Poetic Edda*, Baldrs Draumar 9–11, trans. Bellows<br>source `poetic-edda` · rank 15 · group A · volume `poetic-edda` · [scan page 238](https://archive.org/details/poeticedda00edda/page/n237/mode/1up) (printed 198), [scan page 239](https://archive.org/details/poeticedda00edda/page/n238/mode/1up) (printed 199)
+- *Poetic Edda*, Baldrs Draumar 9–11, trans. Bellows<br>source `poetic-edda` · rank 14 · group A · volume `poetic-edda` · [scan page 238](https://archive.org/details/poeticedda00edda/page/n237/mode/1up) (printed 198), [scan page 239](https://archive.org/details/poeticedda00edda/page/n238/mode/1up) (printed 199)
 
   > The Wise-Woman spake: 9. “Hoth thither bears
 
@@ -1327,7 +1327,7 @@ Belongs to the variant [`v-king`](#var-v-king), not to the main version.
 
   ✅ Found word for word on scan page 239.
 
-- Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 28, trans. Anderson<br>source `prose-edda` · rank 16 · group A · volume `prose-edda` · [scan page 97](https://archive.org/details/youngereddaalsoc00snoruoft/page/n96/mode/1up) (printed 89)
+- Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 28, trans. Anderson<br>source `prose-edda` · rank 15 · group A · volume `prose-edda` · [scan page 97](https://archive.org/details/youngereddaalsoc00snoruoft/page/n96/mode/1up) (printed 89)
 
   > Hoder higlit one of the asas, who is blind
 
@@ -1341,13 +1341,13 @@ Belongs to the variant [`v-king`](#var-v-king), not to the main version.
 
 <strong>Guided by Loki<sup>→ norse/loki, no page yet</sup>, Hod shoots mistletoe at Baldr and kills him.</strong>
 
-- *Poetic Edda*, Voluspo 33, trans. Bellows<br>source `poetic-edda` · rank 15 · group A · volume `poetic-edda` · [scan page 55](https://archive.org/details/poeticedda00edda/page/n54/mode/1up) (printed 15)
+- *Poetic Edda*, Voluspo 33, trans. Bellows<br>source `poetic-edda` · rank 14 · group A · volume `poetic-edda` · [scan page 55](https://archive.org/details/poeticedda00edda/page/n54/mode/1up) (printed 15)
 
   > Came a harmful shaft that Hoth should hurl
 
   ✅ Found word for word on scan page 55.
 
-- Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 50, trans. Anderson<br>source `prose-edda` · rank 16 · group A · volume `prose-edda` · [scan page 140](https://archive.org/details/youngereddaalsoc00snoruoft/page/n139/mode/1up) (printed 132)
+- Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 50, trans. Anderson<br>source `prose-edda` · rank 15 · group A · volume `prose-edda` · [scan page 140](https://archive.org/details/youngereddaalsoc00snoruoft/page/n139/mode/1up) (printed 132)
 
   > Hoder took the mistletoe and shot at Balder under the guidance of Loke. The dart pierced him and he fell dead to the ground.
 
@@ -1359,7 +1359,7 @@ Belongs to the variant [`v-king`](#var-v-king), not to the main version.
 
 <strong>Odin grieves most, because he best understands what the gods have lost.</strong>
 
-- Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 50, trans. Anderson<br>source `prose-edda` · rank 16 · group A · volume `prose-edda` · [scan page 141](https://archive.org/details/youngereddaalsoc00snoruoft/page/n140/mode/1up) (printed 133)
+- Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 50, trans. Anderson<br>source `prose-edda` · rank 15 · group A · volume `prose-edda` · [scan page 141](https://archive.org/details/youngereddaalsoc00snoruoft/page/n140/mode/1up) (printed 133)
 
   > Odin took this misfortune most to heart, since he best comprehended how great a loss and injury the fall of Balder was to the asas.
 
@@ -1371,7 +1371,7 @@ Belongs to the variant [`v-king`](#var-v-king), not to the main version.
 
 <strong>Hel<sup>→ norse/hel, no page yet</sup>, who gives homes to those who die of sickness or old age, promises to release Baldr if all things weep for him.</strong>
 
-- Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 34, trans. Anderson<br>source `prose-edda` · rank 16 · group A · volume `prose-edda` · [scan page 100](https://archive.org/details/youngereddaalsoc00snoruoft/page/n99/mode/1up) (printed 92)
+- Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 34, trans. Anderson<br>source `prose-edda` · rank 15 · group A · volume `prose-edda` · [scan page 100](https://archive.org/details/youngereddaalsoc00snoruoft/page/n99/mode/1up) (printed 92)
 
   > Hel he cast into
 
@@ -1381,7 +1381,7 @@ Belongs to the variant [`v-king`](#var-v-king), not to the main version.
 
   ✅ Found word for word on scan page 100.
 
-- Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 52, trans. Anderson<br>source `prose-edda` · rank 16 · group A · volume `prose-edda` · [scan page 144](https://archive.org/details/youngereddaalsoc00snoruoft/page/n143/mode/1up) (printed 136)
+- Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 52, trans. Anderson<br>source `prose-edda` · rank 15 · group A · volume `prose-edda` · [scan page 144](https://archive.org/details/youngereddaalsoc00snoruoft/page/n143/mode/1up) (printed 136)
 
   > If all things, said she, both quick and dead, will weep for him, then he shall go back to the asas, but if anything refuses to shed tears, then he shall remain with Hel.
 
@@ -1393,7 +1393,7 @@ Belongs to the variant [`v-king`](#var-v-king), not to the main version.
 
 <strong>The giantess Thok refuses, and he stays with Hel.</strong>
 
-- Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 53, trans. Anderson<br>source `prose-edda` · rank 16 · group A · volume `prose-edda` · [scan page 144](https://archive.org/details/youngereddaalsoc00snoruoft/page/n143/mode/1up) (printed 136)
+- Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 53, trans. Anderson<br>source `prose-edda` · rank 15 · group A · volume `prose-edda` · [scan page 144](https://archive.org/details/youngereddaalsoc00snoruoft/page/n143/mode/1up) (printed 136)
 
   > a giantess (gygr= ogress) whose name was Thok.
 
@@ -1403,7 +1403,7 @@ Belongs to the variant [`v-king`](#var-v-king), not to the main version.
 
   ✅ Found word for word on scan page 144.
 
-- Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 54, trans. Anderson<br>source `prose-edda` · rank 16 · group A · volume `prose-edda` · [scan page 145](https://archive.org/details/youngereddaalsoc00snoruoft/page/n144/mode/1up) (printed 137)
+- Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 54, trans. Anderson<br>source `prose-edda` · rank 15 · group A · volume `prose-edda` · [scan page 145](https://archive.org/details/youngereddaalsoc00snoruoft/page/n144/mode/1up) (printed 137)
 
   > standing in the way of his being loosed from Hel.
 
@@ -1415,7 +1415,7 @@ Belongs to the variant [`v-king`](#var-v-king), not to the main version.
 
 <strong>Vali soon kills his brother's slayer.</strong>
 
-- *Poetic Edda*, Hyndluljoth 30, trans. Bellows<br>source `poetic-edda` · rank 15 · group A · volume `poetic-edda` · [scan page 267](https://archive.org/details/poeticedda00edda/page/n266/mode/1up) (printed 227)
+- *Poetic Edda*, Hyndluljoth 30, trans. Bellows<br>source `poetic-edda` · rank 14 · group A · volume `poetic-edda` · [scan page 267](https://archive.org/details/poeticedda00edda/page/n266/mode/1up) (printed 227)
 
   > When Baldr o’er the hill of death was bowed ; And this to avenge was Vali swift, When his brother’s slayer soon he slew.
 
@@ -1429,13 +1429,13 @@ Belongs to the variant [`v-king`](#var-v-king), not to the main version.
 
 <strong>The gods have bound Fenrir, and he lies in his fetters until Ragnarok.</strong>
 
-- *Poetic Edda*, Lokasenna 1, trans. Bellows<br>source `poetic-edda` · rank 15 · group A · volume `poetic-edda` · [scan page 192](https://archive.org/details/poeticedda00edda/page/n191/mode/1up) (printed 152)
+- *Poetic Edda*, Lokasenna 1, trans. Bellows<br>source `poetic-edda` · rank 14 · group A · volume `poetic-edda` · [scan page 192](https://archive.org/details/poeticedda00edda/page/n191/mode/1up) (printed 152)
 
   > the wolf Fenrir had bitten off his other hand when they had bound him
 
   ✅ Found word for word on scan page 192.
 
-- Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 35, trans. Anderson<br>source `prose-edda` · rank 16 · group A · volume `prose-edda` · [scan page 104](https://archive.org/details/youngereddaalsoc00snoruoft/page/n103/mode/1up) (printed 96)
+- Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 35, trans. Anderson<br>source `prose-edda` · rank 15 · group A · volume `prose-edda` · [scan page 104](https://archive.org/details/youngereddaalsoc00snoruoft/page/n103/mode/1up) (printed 96)
 
   > There he will lie until Ragnarok.
 
@@ -1447,7 +1447,7 @@ Belongs to the variant [`v-king`](#var-v-king), not to the main version.
 
 <strong>Prophecies say that he will be the death of Odin.</strong>
 
-- Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 35, trans. Anderson<br>source `prose-edda` · rank 16 · group A · volume `prose-edda` · [scan page 104](https://archive.org/details/youngereddaalsoc00snoruoft/page/n103/mode/1up) (printed 96)
+- Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 35, trans. Anderson<br>source `prose-edda` · rank 15 · group A · volume `prose-edda` · [scan page 104](https://archive.org/details/youngereddaalsoc00snoruoft/page/n103/mode/1up) (printed 96)
 
   > they would not stain them with the blood of the wolf, though prophecies foretell that he must become the bane of Odin.
 
@@ -1459,13 +1459,13 @@ Belongs to the variant [`v-king`](#var-v-king), not to the main version.
 
 <strong>When Ragnarok comes, Odin rides to Mimir's well to ask for advice.</strong>
 
-- Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 55, trans. Anderson<br>source `prose-edda` · rank 16 · group A · volume `prose-edda` · [scan page 148](https://archive.org/details/youngereddaalsoc00snoruoft/page/n147/mode/1up) (printed 140)
+- Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 55, trans. Anderson<br>source `prose-edda` · rank 15 · group A · volume `prose-edda` · [scan page 148](https://archive.org/details/youngereddaalsoc00snoruoft/page/n147/mode/1up) (printed 140)
 
   > RAGNAROK. 55. Then said Ganglere: What tidings are to be told of
 
   ✅ Found word for word on scan page 148.
 
-- Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 56, trans. Anderson<br>source `prose-edda` · rank 16 · group A · volume `prose-edda` · [scan page 150](https://archive.org/details/youngereddaalsoc00snoruoft/page/n149/mode/1up) (printed 142)
+- Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 56, trans. Anderson<br>source `prose-edda` · rank 15 · group A · volume `prose-edda` · [scan page 150](https://archive.org/details/youngereddaalsoc00snoruoft/page/n149/mode/1up) (printed 142)
 
   > Odin rides to Mimer's well to ask advice of Mimer for himself and his folk.
 
@@ -1477,7 +1477,7 @@ Belongs to the variant [`v-king`](#var-v-king), not to the main version.
 
 <strong>With a golden helmet and his spear <ins>Gungnir</ins><sup>→ glossary:gungnir</sup>, he rides first against the wolf.</strong>
 
-- Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 56, trans. Anderson<br>source `prose-edda` · rank 16 · group A · volume `prose-edda` · [scan page 150](https://archive.org/details/youngereddaalsoc00snoruoft/page/n149/mode/1up) (printed 142)
+- Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 56, trans. Anderson<br>source `prose-edda` · rank 15 · group A · volume `prose-edda` · [scan page 150](https://archive.org/details/youngereddaalsoc00snoruoft/page/n149/mode/1up) (printed 142)
 
   > Odin rides first; with his golden helmet, resplendent byrnie, and his spear Gungner, he advances against the Fenris-wolf.
 
@@ -1489,7 +1489,7 @@ Belongs to the variant [`v-king`](#var-v-king), not to the main version.
 
 <strong>The wolf swallows him, and he dies.</strong>
 
-- *Poetic Edda*, Vafthruthnismol 52–53, trans. Bellows<br>source `poetic-edda` · rank 15 · group A · volume `poetic-edda` · [scan page 123](https://archive.org/details/poeticedda00edda/page/n122/mode/1up) (printed 83)
+- *Poetic Edda*, Vafthruthnismol 52–53, trans. Bellows<br>source `poetic-edda` · rank 14 · group A · volume `poetic-edda` · [scan page 123](https://archive.org/details/poeticedda00edda/page/n122/mode/1up) (printed 83)
 
   > What shall bring the doom of death to Othin
 
@@ -1499,7 +1499,7 @@ Belongs to the variant [`v-king`](#var-v-king), not to the main version.
 
   ✅ Found word for word on scan page 123.
 
-- Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 56, trans. Anderson<br>source `prose-edda` · rank 16 · group A · volume `prose-edda` · [scan page 151](https://archive.org/details/youngereddaalsoc00snoruoft/page/n150/mode/1up) (printed 143)
+- Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 56, trans. Anderson<br>source `prose-edda` · rank 15 · group A · volume `prose-edda` · [scan page 151](https://archive.org/details/youngereddaalsoc00snoruoft/page/n150/mode/1up) (printed 143)
 
   > The wolf swallows Odin, and thus causes his death
 
@@ -1511,19 +1511,19 @@ Belongs to the variant [`v-king`](#var-v-king), not to the main version.
 
 <strong>In one poem of the <em>Poetic Edda</em> his son Vidar stabs the wolf to the heart; in another he tears its jaws apart.</strong>
 
-- *Poetic Edda*, Voluspo 54, trans. Bellows<br>source `poetic-edda` · rank 15 · group A · volume `poetic-edda` · [scan page 63](https://archive.org/details/poeticedda00edda/page/n62/mode/1up) (printed 23)
+- *Poetic Edda*, Voluspo 54, trans. Bellows<br>source `poetic-edda` · rank 14 · group A · volume `poetic-edda` · [scan page 63](https://archive.org/details/poeticedda00edda/page/n62/mode/1up) (printed 23)
 
   > Vithar, to fight with the foaming wolf; In the giant’s son does he thrust his sword Full to the heart: his father is avenged.
 
   ✅ Found word for word on scan page 63.
 
-- *Poetic Edda*, Vafthruthnismol 53, trans. Bellows<br>source `poetic-edda` · rank 15 · group A · volume `poetic-edda` · [scan page 123](https://archive.org/details/poeticedda00edda/page/n122/mode/1up) (printed 83)
+- *Poetic Edda*, Vafthruthnismol 53, trans. Bellows<br>source `poetic-edda` · rank 14 · group A · volume `poetic-edda` · [scan page 123](https://archive.org/details/poeticedda00edda/page/n122/mode/1up) (printed 83)
 
   > And this shall Vithar avenge ; The terrible jaws shall he tear apart, And so the wolf shall he slay.
 
   ✅ Found word for word on scan page 123.
 
-- *Poetic Edda*, Lokasenna 1, trans. Bellows<br>source `poetic-edda` · rank 15 · group A · volume `poetic-edda` · [scan page 192](https://archive.org/details/poeticedda00edda/page/n191/mode/1up) (printed 152)
+- *Poetic Edda*, Lokasenna 1, trans. Bellows<br>source `poetic-edda` · rank 14 · group A · volume `poetic-edda` · [scan page 192](https://archive.org/details/poeticedda00edda/page/n191/mode/1up) (printed 152)
 
   > and Vithar, the son of Othin
 
@@ -1537,13 +1537,13 @@ Belongs to the variant [`v-king`](#var-v-king), not to the main version.
 
 <strong>After the fire that burns the world, Vidar and Vali live in the home of the gods.</strong>
 
-- *Poetic Edda*, Vafthruthnismol 51, trans. Bellows<br>source `poetic-edda` · rank 15 · group A · volume `poetic-edda` · [scan page 122](https://archive.org/details/poeticedda00edda/page/n121/mode/1up) (printed 82)
+- *Poetic Edda*, Vafthruthnismol 51, trans. Bellows<br>source `poetic-edda` · rank 14 · group A · volume `poetic-edda` · [scan page 122](https://archive.org/details/poeticedda00edda/page/n121/mode/1up) (printed 82)
 
   > In the gods’ home Vithar and Vali shall dwell, When the fires of Surt have sunk
 
   ✅ Found word for word on scan page 122.
 
-- Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 56, trans. Anderson<br>source `prose-edda` · rank 16 · group A · volume `prose-edda` · [scan page 151](https://archive.org/details/youngereddaalsoc00snoruoft/page/n150/mode/1up) (printed 143)
+- Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 56, trans. Anderson<br>source `prose-edda` · rank 15 · group A · volume `prose-edda` · [scan page 151](https://archive.org/details/youngereddaalsoc00snoruoft/page/n150/mode/1up) (printed 143)
 
   > over the earth and burns up all the world
 
@@ -1555,7 +1555,7 @@ Belongs to the variant [`v-king`](#var-v-king), not to the main version.
 
 <strong>Baldr and Hod come back from the realm of Hel.</strong>
 
-- *Poetic Edda*, Voluspo 62, trans. Bellows<br>source `poetic-edda` · rank 15 · group A · volume `poetic-edda` · [scan page 65](https://archive.org/details/poeticedda00edda/page/n64/mode/1up) (printed 25)
+- *Poetic Edda*, Voluspo 62, trans. Bellows<br>source `poetic-edda` · rank 14 · group A · volume `poetic-edda` · [scan page 65](https://archive.org/details/poeticedda00edda/page/n64/mode/1up) (printed 25)
 
   > and Baldr comes back;
 
@@ -1565,7 +1565,7 @@ Belongs to the variant [`v-king`](#var-v-king), not to the main version.
 
   ✅ Found word for word on scan page 65.
 
-- Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 58, trans. Anderson<br>source `prose-edda` · rank 16 · group A · volume `prose-edda` · [scan page 156](https://archive.org/details/youngereddaalsoc00snoruoft/page/n155/mode/1up) (printed 148)
+- Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 58, trans. Anderson<br>source `prose-edda` · rank 15 · group A · volume `prose-edda` · [scan page 156](https://archive.org/details/youngereddaalsoc00snoruoft/page/n155/mode/1up) (printed 148)
 
   > Then come Balder and Hoder from Hel.
 
@@ -1581,7 +1581,7 @@ Belongs to the variant [`v-king`](#var-v-king), not to the main version.
 
 Differs from [`s1`](#st-s1) (Summary): Odin is the greatest of the gods, and the others serve him as children serve a father.
 
-Main version: rank 15 (`poetic-edda`). This variant: rank 19 (`heimskringla`). ✅ The main version has the higher-ranked source.
+Main version: rank 14 (`poetic-edda`). This variant: rank 18 (`heimskringla`). ✅ The main version has the higher-ranked source.
 
 Relatives that belong to this variant: [`consort-skadi`](#st-consort-skadi).
 
@@ -1589,7 +1589,7 @@ Relatives that belong to this variant: [`consort-skadi`](#st-consort-skadi).
 
 <strong>In the <em>Heimskringla</em>, Odin is a chief in Asgard, the chief city of a land in Asia.</strong>
 
-- Snorri Sturluson, *Heimskringla*, Ynglinga Saga 2, trans. Laing<br>source `heimskringla` · rank 19 · group A · volume `heimskringla-1` · [scan page 241](https://archive.org/details/heimskringlaorch00snor/page/n232/mode/1up) (printed 217)
+- Snorri Sturluson, *Heimskringla*, Ynglinga Saga 2, trans. Laing<br>source `heimskringla` · rank 18 · group A · volume `heimskringla-1` · [scan page 241](https://archive.org/details/heimskringlaorch00snor/page/n232/mode/1up) (printed 217)
 
   > The country east of the Tanaquisl in Asia was
 
@@ -1617,7 +1617,7 @@ Relatives that belong to this variant: [`consort-skadi`](#st-consort-skadi).
 
 <strong>Skadi<sup>→ norse/skadi, no page yet</sup> leaves her husband Njord<sup>→ norse/njord, no page yet</sup> and marries him.</strong>
 
-- Snorri Sturluson, *Heimskringla*, Ynglinga Saga 9, trans. Laing<br>source `heimskringla` · rank 19 · group A · volume `heimskringla-1` · [scan page 247](https://archive.org/details/heimskringlaorch00snor/page/n238/mode/1up) (printed 223)
+- Snorri Sturluson, *Heimskringla*, Ynglinga Saga 9, trans. Laing<br>source `heimskringla` · rank 18 · group A · volume `heimskringla-1` · [scan page 247](https://archive.org/details/heimskringlaorch00snor/page/n238/mode/1up) (printed 223)
 
   > Niord took a wife called Skada
 
@@ -1637,13 +1637,13 @@ Relatives that belong to this variant: [`consort-skadi`](#st-consort-skadi).
 
 Differs from [`s1`](#st-s1) (Summary): Odin is the greatest of the gods, and the others serve him as children serve a father.
 
-Main version: rank 15 (`poetic-edda`). This variant: rank 18 (`saxo`). ✅ The main version has the higher-ranked source.
+Main version: rank 14 (`poetic-edda`). This variant: rank 17 (`saxo`). ✅ The main version has the higher-ranked source.
 
 #### <a id="st-v-saxo-1"></a>`v-saxo-1`
 
 <strong>Saxo's <em>Danish History</em> tells of one Odin whom all Europe falsely honours as a god.</strong>
 
-- Saxo Grammaticus, *Danish History* 1 p. 30, trans. Elton<br>source `saxo` · rank 18 · group A · volume `saxo` · [scan page 166](https://archive.org/details/firstninebooksof00saxouoft/page/n165/mode/1up) (printed 30)
+- Saxo Grammaticus, *Danish History* 1 p. 30, trans. Elton<br>source `saxo` · rank 17 · group A · volume `saxo` · [scan page 166](https://archive.org/details/firstninebooksof00saxouoft/page/n165/mode/1up) (printed 30)
 
   > At this time there was one Odin, who was credited over all Europe with the honour, which was false, of godhead
 
@@ -1657,19 +1657,19 @@ Main version: rank 15 (`poetic-edda`). This variant: rank 18 (`saxo`). ✅ The m
 
 Differs from [`world-6`](#st-world-6) (Myth: The making of the world): In the <em>Poetic Edda</em>, three gods find the man Ask and the woman Embla, who have neither soul nor sense.
 
-Main version: rank 15 (`poetic-edda`). This variant: rank 16 (`prose-edda`). ✅ The main version has the higher-ranked source.
+Main version: rank 14 (`poetic-edda`). This variant: rank 15 (`prose-edda`). ✅ The main version has the higher-ranked source.
 
 #### <a id="st-v-humans-1"></a>`v-humans-1`
 
 <strong>In the <em>Prose Edda</em>, Odin and his brothers find two trees by the sea and make people of them.</strong>
 
-- Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 6, trans. Anderson<br>source `prose-edda` · rank 16 · group A · volume `prose-edda` · [scan page 68](https://archive.org/details/youngereddaalsoc00snoruoft/page/n67/mode/1up) (printed 60)
+- Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 6, trans. Anderson<br>source `prose-edda` · rank 15 · group A · volume `prose-edda` · [scan page 68](https://archive.org/details/youngereddaalsoc00snoruoft/page/n67/mode/1up) (printed 60)
 
   > This Bor married a woman whose name was Bestla, the daughter of the giant Bolthorn; they had three sons, — the one hight Odin, the other Vile, and the third Ve.
 
   ✅ Found word for word on scan page 68.
 
-- Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 9, trans. Anderson<br>source `prose-edda` · rank 16 · group A · volume `prose-edda` · [scan page 72](https://archive.org/details/youngereddaalsoc00snoruoft/page/n71/mode/1up) (printed 64)
+- Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 9, trans. Anderson<br>source `prose-edda` · rank 15 · group A · volume `prose-edda` · [scan page 72](https://archive.org/details/youngereddaalsoc00snoruoft/page/n71/mode/1up) (printed 64)
 
   > As Bor's sons went along the sea-strand, they found two trees. These trees they took up and made men of them.
 
@@ -1681,7 +1681,7 @@ Main version: rank 15 (`poetic-edda`). This variant: rank 16 (`prose-edda`). ✅
 
 <strong>All people descend from this pair, Ask and Embla.</strong>
 
-- Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 9, trans. Anderson<br>source `prose-edda` · rank 16 · group A · volume `prose-edda` · [scan page 72](https://archive.org/details/youngereddaalsoc00snoruoft/page/n71/mode/1up) (printed 64)
+- Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 9, trans. Anderson<br>source `prose-edda` · rank 15 · group A · volume `prose-edda` · [scan page 72](https://archive.org/details/youngereddaalsoc00snoruoft/page/n71/mode/1up) (printed 64)
 
   > the man they called Ask, and the woman Embla. From them all mankind is descended
 
@@ -1695,13 +1695,13 @@ Main version: rank 15 (`poetic-edda`). This variant: rank 16 (`prose-edda`). ✅
 
 Differs from [`baldr-9`](#st-baldr-9) (Myth: The death of Baldr): Vali soon kills his brother's slayer.
 
-Main version: rank 15 (`poetic-edda`). This variant: rank 18 (`saxo`). ✅ The main version has the higher-ranked source.
+Main version: rank 14 (`poetic-edda`). This variant: rank 17 (`saxo`). ✅ The main version has the higher-ranked source.
 
 #### <a id="st-v-avenger-1"></a>`v-avenger-1`
 
 <strong>In Saxo's <em>Danish History</em>, the avenger of Baldr is Boe, Odin's son by Rinda.</strong>
 
-- Saxo Grammaticus, *Danish History* 3 p. 99, trans. Elton<br>source `saxo` · rank 18 · group A · volume `saxo` · [scan page 235](https://archive.org/details/firstninebooksof00saxouoft/page/n234/mode/1up) (printed 99)
+- Saxo Grammaticus, *Danish History* 3 p. 99, trans. Elton<br>source `saxo` · rank 17 · group A · volume `saxo` · [scan page 235](https://archive.org/details/firstninebooksof00saxouoft/page/n234/mode/1up) (printed 99)
 
   > But Odin, now that he had regained the emblems of godhead
 
@@ -1721,7 +1721,7 @@ Main version: rank 15 (`poetic-edda`). This variant: rank 18 (`saxo`). ✅ The m
 
 <strong>He wins, but dies of his wounds the next day.</strong>
 
-- Saxo Grammaticus, *Danish History* 3 p. 100, trans. Elton<br>source `saxo` · rank 18 · group A · volume `saxo` · [scan page 236](https://archive.org/details/firstninebooksof00saxouoft/page/n235/mode/1up) (printed 100)
+- Saxo Grammaticus, *Danish History* 3 p. 100, trans. Elton<br>source `saxo` · rank 17 · group A · volume `saxo` · [scan page 236](https://archive.org/details/firstninebooksof00saxouoft/page/n235/mode/1up) (printed 100)
 
   > Boe in battle and was killed ; but small joy the victory gave Boe.
 
@@ -1737,13 +1737,13 @@ Main version: rank 15 (`poetic-edda`). This variant: rank 18 (`saxo`). ✅ The m
 
 Differs from [`end-5`](#st-end-5) (Myth: The end of the world): The wolf swallows him, and he dies.
 
-Main version: rank 15 (`poetic-edda`). This variant: rank 19 (`heimskringla`). ✅ The main version has the higher-ranked source.
+Main version: rank 14 (`poetic-edda`). This variant: rank 18 (`heimskringla`). ✅ The main version has the higher-ranked source.
 
 #### <a id="st-v-death-1"></a>`v-death-1`
 
 <strong>In the <em>Heimskringla</em>, Odin dies in his bed in Sweden, after having himself marked with the point of a spear.</strong>
 
-- Snorri Sturluson, *Heimskringla*, Ynglinga Saga 10, trans. Laing<br>source `heimskringla` · rank 19 · group A · volume `heimskringla-1` · [scan page 248](https://archive.org/details/heimskringlaorch00snor/page/n239/mode/1up) (printed 224)
+- Snorri Sturluson, *Heimskringla*, Ynglinga Saga 10, trans. Laing<br>source `heimskringla` · rank 18 · group A · volume `heimskringla-1` · [scan page 248](https://archive.org/details/heimskringlaorch00snor/page/n239/mode/1up) (printed 224)
 
   > Odin died in his bed in Sweden ; and when he was near his death he made himself be marked with the point of a spear
 
@@ -1808,7 +1808,7 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 
 <strong>Asgard is the stronghold of the gods in the middle of the world.</strong>
 
-- Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 9, trans. Anderson<br>source `prose-edda` · rank 16 · group A · volume `prose-edda` · [scan page 72](https://archive.org/details/youngereddaalsoc00snoruoft/page/n71/mode/1up) (printed 64)
+- Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 9, trans. Anderson<br>source `prose-edda` · rank 15 · group A · volume `prose-edda` · [scan page 72](https://archive.org/details/youngereddaalsoc00snoruoft/page/n71/mode/1up) (printed 64)
 
   > in the middle of the world a burg, which is called Asgard
 
@@ -1824,13 +1824,13 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 
 <strong><ins>Odin</ins><sup>→ norse/odin</sup> and his brothers build it.</strong>
 
-- Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 6, trans. Anderson<br>source `prose-edda` · rank 16 · group A · volume `prose-edda` · [scan page 68](https://archive.org/details/youngereddaalsoc00snoruoft/page/n67/mode/1up) (printed 60)
+- Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 6, trans. Anderson<br>source `prose-edda` · rank 15 · group A · volume `prose-edda` · [scan page 68](https://archive.org/details/youngereddaalsoc00snoruoft/page/n67/mode/1up) (printed 60)
 
   > This Bor married a woman whose name was Bestla, the daughter of the giant Bolthorn; they had three sons, — the one hight Odin, the other Vile, and the third Ve.
 
   ✅ Found word for word on scan page 68.
 
-- Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 9, trans. Anderson<br>source `prose-edda` · rank 16 · group A · volume `prose-edda` · [scan page 72](https://archive.org/details/youngereddaalsoc00snoruoft/page/n71/mode/1up) (printed 64)
+- Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 9, trans. Anderson<br>source `prose-edda` · rank 15 · group A · volume `prose-edda` · [scan page 72](https://archive.org/details/youngereddaalsoc00snoruoft/page/n71/mode/1up) (printed 64)
 
   > the sons of Bor made for themselves in the middle of the world a burg, which is called Asgard
 
@@ -1842,7 +1842,7 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 
 <strong>From its high seat Hlidskjalf, Odin sees the whole world and what everyone is doing.</strong>
 
-- Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 9, trans. Anderson<br>source `prose-edda` · rank 16 · group A · volume `prose-edda` · [scan page 72](https://archive.org/details/youngereddaalsoc00snoruoft/page/n71/mode/1up) (printed 64), [scan page 73](https://archive.org/details/youngereddaalsoc00snoruoft/page/n72/mode/1up) (printed 65)
+- Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 9, trans. Anderson<br>source `prose-edda` · rank 15 · group A · volume `prose-edda` · [scan page 72](https://archive.org/details/youngereddaalsoc00snoruoft/page/n71/mode/1up) (printed 64), [scan page 73](https://archive.org/details/youngereddaalsoc00snoruoft/page/n72/mode/1up) (printed 65)
 
   > In Asgard is a place called Hlidskjalf, and when
 
@@ -1864,13 +1864,13 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 
 <strong>Draupnir is the gold ring of <ins>Odin</ins><sup>→ norse/odin</sup>, made by the dwarf Sindri.</strong>
 
-- Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 51, trans. Anderson<br>source `prose-edda` · rank 16 · group A · volume `prose-edda` · [scan page 142](https://archive.org/details/youngereddaalsoc00snoruoft/page/n141/mode/1up) (printed 134)
+- Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 51, trans. Anderson<br>source `prose-edda` · rank 15 · group A · volume `prose-edda` · [scan page 142](https://archive.org/details/youngereddaalsoc00snoruoft/page/n141/mode/1up) (printed 134)
 
   > Odin laid on the funeral-pile his gold ring, Draupner
 
   ✅ Found word for word on scan page 142.
 
-- Snorri Sturluson, *Prose Edda*, Extracts from the Poetical Diction, p. 190, trans. Anderson<br>source `prose-edda` · rank 16 · group A · volume `prose-edda` · [scan page 198](https://archive.org/details/youngereddaalsoc00snoruoft/page/n197/mode/1up) (printed 190)
+- Snorri Sturluson, *Prose Edda*, Extracts from the Poetical Diction, p. 190, trans. Anderson<br>source `prose-edda` · rank 15 · group A · volume `prose-edda` · [scan page 198](https://archive.org/details/youngereddaalsoc00snoruoft/page/n197/mode/1up) (printed 190)
 
   > who hight Brok, that his brother Sindre would not be able to make three other treasures
 
@@ -1886,7 +1886,7 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 
 <strong>Every ninth night it produces eight rings of equal weight.</strong>
 
-- Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 51, trans. Anderson<br>source `prose-edda` · rank 16 · group A · volume `prose-edda` · [scan page 142](https://archive.org/details/youngereddaalsoc00snoruoft/page/n141/mode/1up) (printed 134)
+- Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 51, trans. Anderson<br>source `prose-edda` · rank 15 · group A · volume `prose-edda` · [scan page 142](https://archive.org/details/youngereddaalsoc00snoruoft/page/n141/mode/1up) (printed 134)
 
   > Draupner, which had the property of producing, every ninth night, eight gold rings of equal weight.
 
@@ -1898,13 +1898,13 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 
 <strong>Odin lays it on the pyre of Baldr<sup>→ norse/baldr, no page yet</sup>, who sends it back to him as a keepsake.</strong>
 
-- Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 51, trans. Anderson<br>source `prose-edda` · rank 16 · group A · volume `prose-edda` · [scan page 142](https://archive.org/details/youngereddaalsoc00snoruoft/page/n141/mode/1up) (printed 134)
+- Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 51, trans. Anderson<br>source `prose-edda` · rank 15 · group A · volume `prose-edda` · [scan page 142](https://archive.org/details/youngereddaalsoc00snoruoft/page/n141/mode/1up) (printed 134)
 
   > Odin laid on the funeral-pile his gold ring, Draupner
 
   ✅ Found word for word on scan page 142.
 
-- Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 52, trans. Anderson<br>source `prose-edda` · rank 16 · group A · volume `prose-edda` · [scan page 144](https://archive.org/details/youngereddaalsoc00snoruoft/page/n143/mode/1up) (printed 136)
+- Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 52, trans. Anderson<br>source `prose-edda` · rank 15 · group A · volume `prose-edda` · [scan page 144](https://archive.org/details/youngereddaalsoc00snoruoft/page/n143/mode/1up) (printed 136)
 
   > Hermod arose, and Balder accompanied him out of the hall. He took the ring Draupner and sent it as a keepsake to Odin.
 
@@ -1922,13 +1922,13 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 
 <strong>Fenrir is a wolf, a child of Loki<sup>→ norse/loki, no page yet</sup> and the giantess Angrboda.</strong>
 
-- *Poetic Edda*, Hyndluljoth 42, trans. Bellows<br>source `poetic-edda` · rank 15 · group A · volume `poetic-edda` · [scan page 270](https://archive.org/details/poeticedda00edda/page/n269/mode/1up) (printed 230)
+- *Poetic Edda*, Hyndluljoth 42, trans. Bellows<br>source `poetic-edda` · rank 14 · group A · volume `poetic-edda` · [scan page 270](https://archive.org/details/poeticedda00edda/page/n269/mode/1up) (printed 230)
 
   > The wolf did Loki with Angrbotha win
 
   ✅ Found word for word on scan page 270.
 
-- Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 34, trans. Anderson<br>source `prose-edda` · rank 16 · group A · volume `prose-edda` · [scan page 99](https://archive.org/details/youngereddaalsoc00snoruoft/page/n98/mode/1up) (printed 91)
+- Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 34, trans. Anderson<br>source `prose-edda` · rank 15 · group A · volume `prose-edda` · [scan page 99](https://archive.org/details/youngereddaalsoc00snoruoft/page/n98/mode/1up) (printed 91)
 
   > A giantess in Jotunheim, hight Angerboda. With her he begat three children. The first was the Fenris-wolf
 
@@ -1940,7 +1940,7 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 
 <strong>When the gods bind him, he bites off the hand of Tyr<sup>→ norse/tyr, no page yet</sup>.</strong>
 
-- *Poetic Edda*, Lokasenna 1, trans. Bellows<br>source `poetic-edda` · rank 15 · group A · volume `poetic-edda` · [scan page 192](https://archive.org/details/poeticedda00edda/page/n191/mode/1up) (printed 152)
+- *Poetic Edda*, Lokasenna 1, trans. Bellows<br>source `poetic-edda` · rank 14 · group A · volume `poetic-edda` · [scan page 192](https://archive.org/details/poeticedda00edda/page/n191/mode/1up) (printed 152)
 
   > Tyr, who had but one hand, was there; the wolf Fenrir had bitten off his other hand when they had bound him.
 
@@ -1952,7 +1952,7 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 
 <strong>At the end of the world he swallows <ins>Odin</ins><sup>→ norse/odin</sup>.</strong>
 
-- Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 56, trans. Anderson<br>source `prose-edda` · rank 16 · group A · volume `prose-edda` · [scan page 150](https://archive.org/details/youngereddaalsoc00snoruoft/page/n149/mode/1up) (printed 142), [scan page 151](https://archive.org/details/youngereddaalsoc00snoruoft/page/n150/mode/1up) (printed 143)
+- Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 56, trans. Anderson<br>source `prose-edda` · rank 15 · group A · volume `prose-edda` · [scan page 150](https://archive.org/details/youngereddaalsoc00snoruoft/page/n149/mode/1up) (printed 142), [scan page 151](https://archive.org/details/youngereddaalsoc00snoruoft/page/n150/mode/1up) (printed 143)
 
   > he advances against the Fenris-wolf.
 
@@ -1978,7 +1978,7 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 
 <strong>Gungnir is the spear of <ins>Odin</ins><sup>→ norse/odin</sup>, made by the dwarfs called Ivaldi's sons.</strong>
 
-- Snorri Sturluson, *Prose Edda*, Extracts from the Poetical Diction, p. 189, trans. Anderson<br>source `prose-edda` · rank 16 · group A · volume `prose-edda` · [scan page 197](https://archive.org/details/youngereddaalsoc00snoruoft/page/n196/mode/1up) (printed 189)
+- Snorri Sturluson, *Prose Edda*, Extracts from the Poetical Diction, p. 189, trans. Anderson<br>source `prose-edda` · rank 15 · group A · volume `prose-edda` · [scan page 197](https://archive.org/details/youngereddaalsoc00snoruoft/page/n196/mode/1up) (printed 189)
 
   > Then went Loke to the dwarfs that are called Ivald's sons, and they made the hair and Skidbladner, and the spear that Odin owned and is called Gungner.
 
@@ -1990,7 +1990,7 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 
 <strong>Loki<sup>→ norse/loki, no page yet</sup> gives it to him.</strong>
 
-- Snorri Sturluson, *Prose Edda*, Extracts from the Poetical Diction, p. 191, trans. Anderson<br>source `prose-edda` · rank 16 · group A · volume `prose-edda` · [scan page 199](https://archive.org/details/youngereddaalsoc00snoruoft/page/n198/mode/1up) (printed 191)
+- Snorri Sturluson, *Prose Edda*, Extracts from the Poetical Diction, p. 191, trans. Anderson<br>source `prose-edda` · rank 15 · group A · volume `prose-edda` · [scan page 199](https://archive.org/details/youngereddaalsoc00snoruoft/page/n198/mode/1up) (printed 191)
 
   > Loke gave to Odin the spear Gungner
 
@@ -2002,7 +2002,7 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 
 <strong>Odin carries it against the wolf <ins>Fenrir</ins><sup>→ glossary:fenrir</sup> when the world ends.</strong>
 
-- Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 56, trans. Anderson<br>source `prose-edda` · rank 16 · group A · volume `prose-edda` · [scan page 150](https://archive.org/details/youngereddaalsoc00snoruoft/page/n149/mode/1up) (printed 142), [scan page 151](https://archive.org/details/youngereddaalsoc00snoruoft/page/n150/mode/1up) (printed 143)
+- Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 56, trans. Anderson<br>source `prose-edda` · rank 15 · group A · volume `prose-edda` · [scan page 150](https://archive.org/details/youngereddaalsoc00snoruoft/page/n149/mode/1up) (printed 142), [scan page 151](https://archive.org/details/youngereddaalsoc00snoruoft/page/n150/mode/1up) (printed 143)
 
   > Odin rides first; with his golden helmet, resplendent byrnie, and his spear Gungner, he advances against the Fenris-wolf.
 
@@ -2024,7 +2024,7 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 
 <strong>Mimir owns a well in which knowledge and wisdom are hidden.</strong>
 
-- Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 15, trans. Anderson<br>source `prose-edda` · rank 16 · group A · volume `prose-edda` · [scan page 80](https://archive.org/details/youngereddaalsoc00snoruoft/page/n79/mode/1up) (printed 72)
+- Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 15, trans. Anderson<br>source `prose-edda` · rank 15 · group A · volume `prose-edda` · [scan page 80](https://archive.org/details/youngereddaalsoc00snoruoft/page/n79/mode/1up) (printed 72)
 
   > is the well of Mimer, wherein knowledge and wisdom are concealed. The owner of the well hight Mimer.
 
@@ -2036,7 +2036,7 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 
 <strong>He is full of wisdom, because he drinks from it.</strong>
 
-- Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 15, trans. Anderson<br>source `prose-edda` · rank 16 · group A · volume `prose-edda` · [scan page 80](https://archive.org/details/youngereddaalsoc00snoruoft/page/n79/mode/1up) (printed 72)
+- Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 15, trans. Anderson<br>source `prose-edda` · rank 15 · group A · volume `prose-edda` · [scan page 80](https://archive.org/details/youngereddaalsoc00snoruoft/page/n79/mode/1up) (printed 72)
 
   > The owner of the well hight Mimer. He is full of wisdom, for he drinks from the well
 
@@ -2048,7 +2048,7 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 
 <strong>In the <em>Heimskringla</em>, Mimir is beheaded, and <ins>Odin</ins><sup>→ norse/odin</sup> gives his head the power to speak.</strong>
 
-- Snorri Sturluson, *Heimskringla*, Ynglinga Saga 4, trans. Laing<br>source `heimskringla` · rank 19 · group A · volume `heimskringla-1` · [scan page 242](https://archive.org/details/heimskringlaorch00snor/page/n233/mode/1up) (printed 218), [scan page 243](https://archive.org/details/heimskringlaorch00snor/page/n234/mode/1up) (printed 219)
+- Snorri Sturluson, *Heimskringla*, Ynglinga Saga 4, trans. Laing<br>source `heimskringla` · rank 18 · group A · volume `heimskringla-1` · [scan page 242](https://archive.org/details/heimskringlaorch00snor/page/n233/mode/1up) (printed 218), [scan page 243](https://archive.org/details/heimskringlaorch00snor/page/n234/mode/1up) (printed 219)
 
   > They took Mimir, therefore, and beheaded him, and sent his head to the Asaland people. Odin took the head, smeared it with herbs so that it should not rot, and sang incantations
 
@@ -2070,7 +2070,7 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 
 <strong>An editor of the <em>Poetic Edda</em> explains the runes as magic signs, generally carved on wood, and as sung or spoken charms.</strong>
 
-- *The Poetic Edda (Bellows)*, p. 25<br>source `edition-notes` · rank 20 · group B · volume `poetic-edda` · [scan page 65](https://archive.org/details/poeticedda00edda/page/n64/mode/1up) (printed 25)
+- *The Poetic Edda (Bellows)*, p. 25<br>source `edition-notes` · rank 19 · group B · volume `poetic-edda` · [scan page 65](https://archive.org/details/poeticedda00edda/page/n64/mode/1up) (printed 25)
 
   > The runes were both magic signs, generally carved on wood, and sung or spoken charms.
 
@@ -2082,7 +2082,7 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 
 <strong><ins>Odin</ins><sup>→ norse/odin</sup> takes them up after hanging on a tree for nine nights.</strong>
 
-- *Poetic Edda*, Hovamol 139–140, trans. Bellows<br>source `poetic-edda` · rank 15 · group A · volume `poetic-edda` · [scan page 100](https://archive.org/details/poeticedda00edda/page/n99/mode/1up) (printed 60), [scan page 101](https://archive.org/details/poeticedda00edda/page/n100/mode/1up) (printed 61)
+- *Poetic Edda*, Hovamol 139–140, trans. Bellows<br>source `poetic-edda` · rank 14 · group A · volume `poetic-edda` · [scan page 100](https://archive.org/details/poeticedda00edda/page/n99/mode/1up) (printed 60), [scan page 101](https://archive.org/details/poeticedda00edda/page/n100/mode/1up) (printed 61)
 
   > I ween that I hung on the windy tree, Hung there for nights full nine
 
@@ -2110,13 +2110,13 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 
 <strong>Sleipnir is the horse of <ins>Odin</ins><sup>→ norse/odin</sup>, the best of horses, and has eight feet.</strong>
 
-- *Poetic Edda*, Grimnismol 44, trans. Bellows<br>source `poetic-edda` · rank 15 · group A · volume `poetic-edda` · [scan page 142](https://archive.org/details/poeticedda00edda/page/n141/mode/1up) (printed 102)
+- *Poetic Edda*, Grimnismol 44, trans. Bellows<br>source `poetic-edda` · rank 14 · group A · volume `poetic-edda` · [scan page 142](https://archive.org/details/poeticedda00edda/page/n141/mode/1up) (printed 102)
 
   > And Sleipnir the best of steeds
 
   ✅ Found word for word on scan page 142.
 
-- Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 15, trans. Anderson<br>source `prose-edda` · rank 16 · group A · volume `prose-edda` · [scan page 81](https://archive.org/details/youngereddaalsoc00snoruoft/page/n80/mode/1up) (printed 73)
+- Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 15, trans. Anderson<br>source `prose-edda` · rank 15 · group A · volume `prose-edda` · [scan page 81](https://archive.org/details/youngereddaalsoc00snoruoft/page/n80/mode/1up) (printed 73)
 
   > Sleipner is the best one ; he belongs to Odin, and he has eight feet.
 
@@ -2128,13 +2128,13 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 
 <strong>Loki<sup>→ norse/loki, no page yet</sup> bears him as a foal after running with the horse Svadilfari.</strong>
 
-- *Poetic Edda*, Hyndluljoth 42, trans. Bellows<br>source `poetic-edda` · rank 15 · group A · volume `poetic-edda` · [scan page 270](https://archive.org/details/poeticedda00edda/page/n269/mode/1up) (printed 230)
+- *Poetic Edda*, Hyndluljoth 42, trans. Bellows<br>source `poetic-edda` · rank 14 · group A · volume `poetic-edda` · [scan page 270](https://archive.org/details/poeticedda00edda/page/n269/mode/1up) (printed 230)
 
   > The wolf did Loki with Angrbotha win, And Sleipnir bore he to Svathilfari
 
   ✅ Found word for word on scan page 270.
 
-- Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 43, trans. Anderson<br>source `prose-edda` · rank 16 · group A · volume `prose-edda` · [scan page 118](https://archive.org/details/youngereddaalsoc00snoruoft/page/n117/mode/1up) (printed 110), [scan page 119](https://archive.org/details/youngereddaalsoc00snoruoft/page/n118/mode/1up) (printed 111)
+- Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 43, trans. Anderson<br>source `prose-edda` · rank 15 · group A · volume `prose-edda` · [scan page 118](https://archive.org/details/youngereddaalsoc00snoruoft/page/n117/mode/1up) (printed 110), [scan page 119](https://archive.org/details/youngereddaalsoc00snoruoft/page/n118/mode/1up) (printed 111)
 
   > help of his horse, called Svadilfare
 
@@ -2158,7 +2158,7 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 
 <strong>Valhalla is the hall of <ins>Odin</ins><sup>→ norse/odin</sup>, where he chooses men who have fallen in battle.</strong>
 
-- *Poetic Edda*, Grimnismol 8–9, trans. Bellows<br>source `poetic-edda` · rank 15 · group A · volume `poetic-edda` · [scan page 129](https://archive.org/details/poeticedda00edda/page/n128/mode/1up) (printed 89)
+- *Poetic Edda*, Grimnismol 8–9, trans. Bellows<br>source `poetic-edda` · rank 14 · group A · volume `poetic-edda` · [scan page 129](https://archive.org/details/poeticedda00edda/page/n128/mode/1up) (printed 89)
 
   > Stands Valhall stretching wide; And there does Othin each day choose The men who have fallen in fight.
 
@@ -2174,7 +2174,7 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 
 <strong>Its rafters are spears, and its roof is of shields.</strong>
 
-- *Poetic Edda*, Grimnismol 8–9, trans. Bellows<br>source `poetic-edda` · rank 15 · group A · volume `poetic-edda` · [scan page 129](https://archive.org/details/poeticedda00edda/page/n128/mode/1up) (printed 89)
+- *Poetic Edda*, Grimnismol 8–9, trans. Bellows<br>source `poetic-edda` · rank 14 · group A · volume `poetic-edda` · [scan page 129](https://archive.org/details/poeticedda00edda/page/n128/mode/1up) (printed 89)
 
   > Stands Valhall stretching wide
 
@@ -2190,7 +2190,7 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 
 <strong>It has 540 doors, and 800 fighters go to war through each one.</strong>
 
-- *Poetic Edda*, Grimnismol 23, trans. Bellows<br>source `poetic-edda` · rank 15 · group A · volume `poetic-edda` · [scan page 133](https://archive.org/details/poeticedda00edda/page/n132/mode/1up) (printed 93)
+- *Poetic Edda*, Grimnismol 23, trans. Bellows<br>source `poetic-edda` · rank 14 · group A · volume `poetic-edda` · [scan page 133](https://archive.org/details/poeticedda00edda/page/n132/mode/1up) (printed 93)
 
   > Five hundred doors and forty there are, I ween, in Valhail’s walls; Eight hundred fighters through one door fare When to war with the wolf they go.
 
@@ -2210,19 +2210,19 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 
 <strong>The Valkyries are maidens of <ins>Odin</ins><sup>→ norse/odin</sup> who ride over the earth.</strong>
 
-- *Poetic Edda*, Voluspo 31, trans. Bellows<br>source `poetic-edda` · rank 15 · group A · volume `poetic-edda` · [scan page 54](https://archive.org/details/poeticedda00edda/page/n53/mode/1up) (printed 14)
+- *Poetic Edda*, Voluspo 31, trans. Bellows<br>source `poetic-edda` · rank 14 · group A · volume `poetic-edda` · [scan page 54](https://archive.org/details/poeticedda00edda/page/n53/mode/1up) (printed 14)
 
   > Of Herjan’s maidens the list have ye heard, Valkyries ready to ride o’er the earth.
 
   ✅ Found word for word on scan page 54.
 
-- *Poetic Edda*, Grimnismol 46, trans. Bellows<br>source `poetic-edda` · rank 15 · group A · volume `poetic-edda` · [scan page 143](https://archive.org/details/poeticedda00edda/page/n142/mode/1up) (printed 103)
+- *Poetic Edda*, Grimnismol 46, trans. Bellows<br>source `poetic-edda` · rank 14 · group A · volume `poetic-edda` · [scan page 143](https://archive.org/details/poeticedda00edda/page/n142/mode/1up) (printed 103)
 
   > Herjan and Hjalmberi
 
   ✅ Found word for word on scan page 143.
 
-- *Poetic Edda*, Grimnismol 53, trans. Bellows<br>source `poetic-edda` · rank 15 · group A · volume `poetic-edda` · [scan page 145](https://archive.org/details/poeticedda00edda/page/n144/mode/1up) (printed 105)
+- *Poetic Edda*, Grimnismol 53, trans. Bellows<br>source `poetic-edda` · rank 14 · group A · volume `poetic-edda` · [scan page 145](https://archive.org/details/poeticedda00edda/page/n144/mode/1up) (printed 105)
 
   > now Othin behold !
 
@@ -2234,7 +2234,7 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 
 <strong>He sends them to every battle, where they choose who is to die and decide the victory.</strong>
 
-- Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 37, trans. Anderson<br>source `prose-edda` · rank 16 · group A · volume `prose-edda` · [scan page 108](https://archive.org/details/youngereddaalsoc00snoruoft/page/n107/mode/1up) (printed 100)
+- Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 37, trans. Anderson<br>source `prose-edda` · rank 15 · group A · volume `prose-edda` · [scan page 108](https://archive.org/details/youngereddaalsoc00snoruoft/page/n107/mode/1up) (printed 100)
 
   > These are called valkyries. Odin sends them to all battles, where they choose those who are to be slain, and rule over the victory.
 
@@ -2246,7 +2246,7 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 
 <strong>In <ins>Valhalla</ins><sup>→ glossary:valhalla</sup> they carry the drink round.</strong>
 
-- Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 37, trans. Anderson<br>source `prose-edda` · rank 16 · group A · volume `prose-edda` · [scan page 107](https://archive.org/details/youngereddaalsoc00snoruoft/page/n106/mode/1up) (printed 99), [scan page 108](https://archive.org/details/youngereddaalsoc00snoruoft/page/n107/mode/1up) (printed 100)
+- Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 37, trans. Anderson<br>source `prose-edda` · rank 15 · group A · volume `prose-edda` · [scan page 107](https://archive.org/details/youngereddaalsoc00snoruoft/page/n106/mode/1up) (printed 99), [scan page 108](https://archive.org/details/youngereddaalsoc00snoruoft/page/n107/mode/1up) (printed 100)
 
   > There are still others who are to serve in Valhal, bear the drink around
 
@@ -2268,13 +2268,13 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 
 <strong>Yggdrasil is an ash, the best and greatest of all trees.</strong>
 
-- *Poetic Edda*, Grimnismol 44, trans. Bellows<br>source `poetic-edda` · rank 15 · group A · volume `poetic-edda` · [scan page 142](https://archive.org/details/poeticedda00edda/page/n141/mode/1up) (printed 102)
+- *Poetic Edda*, Grimnismol 44, trans. Bellows<br>source `poetic-edda` · rank 14 · group A · volume `poetic-edda` · [scan page 142](https://archive.org/details/poeticedda00edda/page/n141/mode/1up) (printed 102)
 
   > The best of trees must Yggdrasil be
 
   ✅ Found word for word on scan page 142.
 
-- Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 15, trans. Anderson<br>source `prose-edda` · rank 16 · group A · volume `prose-edda` · [scan page 80](https://archive.org/details/youngereddaalsoc00snoruoft/page/n79/mode/1up) (printed 72)
+- Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 15, trans. Anderson<br>source `prose-edda` · rank 15 · group A · volume `prose-edda` · [scan page 80](https://archive.org/details/youngereddaalsoc00snoruoft/page/n79/mode/1up) (printed 72)
 
   > by the ash Ygdrasil.
 
@@ -2290,7 +2290,7 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 
 <strong>Its branches spread over the whole world and reach above heaven.</strong>
 
-- Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 15, trans. Anderson<br>source `prose-edda` · rank 16 · group A · volume `prose-edda` · [scan page 80](https://archive.org/details/youngereddaalsoc00snoruoft/page/n79/mode/1up) (printed 72)
+- Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 15, trans. Anderson<br>source `prose-edda` · rank 15 · group A · volume `prose-edda` · [scan page 80](https://archive.org/details/youngereddaalsoc00snoruoft/page/n79/mode/1up) (printed 72)
 
   > This ash is the best and greatest of all trees ; its branches spread over all the world, and reach up above heaven.
 
@@ -2302,13 +2302,13 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 
 <strong>The gods hold court there every day.</strong>
 
-- *Poetic Edda*, Grimnismol 30, trans. Bellows<br>source `poetic-edda` · rank 15 · group A · volume `poetic-edda` · [scan page 136](https://archive.org/details/poeticedda00edda/page/n135/mode/1up) (printed 96)
+- *Poetic Edda*, Grimnismol 30, trans. Bellows<br>source `poetic-edda` · rank 14 · group A · volume `poetic-edda` · [scan page 136](https://archive.org/details/poeticedda00edda/page/n135/mode/1up) (printed 96)
 
   > On these steeds the gods shall go When dooms to give each day they ride To the ash-tree Yggdrasil.
 
   ✅ Found word for word on scan page 136.
 
-- Snorri Sturluson, *Die jüngere Edda*, Gylfis Betörung 15 (our translation)<br>source `juengere-edda` · rank 25 · group C · volume `juengere-edda` · [scan page 69](https://archive.org/details/diejungereeddamitdemsogeneckel/page/n69/mode/1up) (printed 62), [scan page 70](https://archive.org/details/diejungereeddamitdemsogeneckel/page/n70/mode/1up) (printed 63)
+- Snorri Sturluson, *Die jüngere Edda*, Gylfis Betörung 15 (our translation)<br>source `juengere-edda` · rank 24 · group C · volume `juengere-edda` · [scan page 69](https://archive.org/details/diejungereeddamitdemsogeneckel/page/n69/mode/1up) (printed 62), [scan page 70](https://archive.org/details/diejungereeddamitdemsogeneckel/page/n70/mode/1up) (printed 63)
 
   > Eſche Nggdrafil, da ſollen die Goͤtter jeden Tag Bericht hal⸗
 

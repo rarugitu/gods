@@ -130,7 +130,7 @@ Labels the page takes from the data files. They are shared by all pages and are 
 
 |   | English | Polish |
 |---|---|---|
-| <a id="st-return-1"></a>`return-1` | Zeus now has Hermes<sup>→ greek/hermes, no page yet</sup> fetch Persephone from below, and a chariot brings her to her mother’s temple. | Wtedy Zeus każe Hermesowi<sup>→ greek/hermes, no page yet</sup> sprowadzić Persefonę z podziemi, a rydwan przywozi ją przed świątynię matki. |
+| <a id="st-return-1"></a>`return-1` | Zeus now has <ins>Hermes</ins><sup>→ greek/hermes</sup> fetch Persephone from below, and a chariot brings her to her mother’s temple. | Wtedy Zeus każe <ins>Hermesowi</ins><sup>→ greek/hermes</sup> sprowadzić Persefonę z podziemi, a rydwan przywozi ją przed świątynię matki. |
 | <a id="st-return-2"></a>`return-2` | Demeter rushes out, and mother and daughter embrace. | Demeter wybiega, a matka i córka padają sobie w objęcia. |
 | <a id="st-return-3"></a>`return-3` | If Persephone has eaten anything below, her mother says, she must spend a third part of every year there. | Matka mówi, że jeśli Persefona zjadła coś w podziemiach, musi spędzać tam trzecią część każdego roku. |
 | <a id="st-return-4"></a>`return-4` | When the flowers of spring bloom, Demeter adds, her daughter will come up again. | Demeter dodaje, że gdy zakwitną wiosenne kwiaty, jej córka znów wyjdzie na powierzchnię. |

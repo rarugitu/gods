@@ -142,27 +142,7 @@ livy:
       title: { en: "History of Rome, Preface", pl: "Dzieje Rzymu, przedmowa" }
   translator: Foster
 
-# 14. Scheme confirmed (checks/plutarch.md). The comparison that follows
-# each pair of Lives is a work of its own there. The Polish names of the two
-# comparisons are the check's own, not taken from a Polish edition.
-plutarch:
-  author: { en: Plutarch, pl: Plutarch }
-  works:
-    romulus:
-      title: { en: Romulus, pl: Romulus }
-    numa:
-      title: { en: Numa, pl: Numa }
-    theseus-romulus:
-      title:
-        en: Comparison of Theseus and Romulus
-        pl: Porównanie Tezeusza z Romulusem
-    lycurgus-numa:
-      title:
-        en: Comparison of Lycurgus and Numa
-        pl: Porównanie Likurga z Numą
-  translator: Perrin
-
-# 15. Scheme confirmed (checks/poetic-edda.md). The poems are named as
+# 14. Scheme confirmed (checks/poetic-edda.md). The poems are named as
 # Bellows prints them, in both languages: Polish names are an open point of
 # the guide. Two pieces are prose and are cited by printed page.
 poetic-edda:
@@ -246,7 +226,7 @@ poetic-edda:
       title: { en: Hamthesmol, pl: Hamthesmol }
   translator: Bellows
 
-# 16. Scheme confirmed for all six parts (checks/prose-edda.md): Anderson's
+# 15. Scheme confirmed for all six parts (checks/prose-edda.md): Anderson's
 # paragraph numbers, or the printed page where a part has none. The parts are
 # named as Anderson prints them; Polish names are an open point of the guide.
 prose-edda:
@@ -273,7 +253,7 @@ prose-edda:
         pl: Extracts from the Poetical Diction
   translator: Anderson
 
-# 17. Scheme confirmed from the page images (checks/edda-lelewel.md): the
+# 16. Scheme confirmed from the page images (checks/edda-lelewel.md): the
 # edition and the printed page. Each edition is a work, so the year stands
 # with the title. In the edition of 1828 poems V and VI, printed pages
 # 33–45, are verse translations by Kazimierz Brodziński, as their headings
@@ -293,13 +273,13 @@ edda-lelewel:
       passages: p. 33–45
       translator: Brodziński
 
-# 18. Scheme confirmed (checks/saxo.md): book and printed page.
+# 17. Scheme confirmed (checks/saxo.md): book and printed page.
 saxo:
   author: { en: Saxo Grammaticus, pl: Saxo Gramatyk }
   title: { en: Danish History, pl: Gesta Danorum }
   translator: Elton
 
-# 19. Scheme confirmed for the Ynglinga Saga, the one saga SOURCES.md names
+# 18. Scheme confirmed for the Ynglinga Saga, the one saga SOURCES.md names
 # (checks/heimskringla.md). The other fifteen sagas have no work id.
 heimskringla:
   author: { en: Snorri Sturluson, pl: Snorri Sturluson }
@@ -309,7 +289,7 @@ heimskringla:
       title: { en: Ynglinga Saga, pl: Saga o Ynglingach }
   translator: Laing
 
-# 20. Scheme confirmed: the volume and the printed page, or a part of the
+# 19. Scheme confirmed: the volume and the printed page, or a part of the
 # volume's index (sources/PASSAGES.md). Draft 0.1 of the guide named the
 # editor first ("Evelyn-White, note on Hesiod, Theogony 454, p. N"). An entry
 # holds one author for the whole source, so the notes are named here by the
@@ -387,10 +367,6 @@ edition-notes:
         pl: "Przemiany (Kiciński), t. 3"
     livy-1:
       title: { en: "Livy (Foster), vol. 1", pl: "Liwiusz (Foster), t. 1" }
-    plutarch-1:
-      title:
-        en: "Plutarch's Lives (Perrin), vol. 1"
-        pl: "Plutarch, Żywoty (Perrin), t. 1"
     poetic-edda:
       title: { en: The Poetic Edda (Bellows), pl: Edda poetycka (Bellows) }
     prose-edda:
@@ -430,7 +406,7 @@ edition-notes:
         en: Die jüngere Edda (Neckel and Niedner)
         pl: Die jüngere Edda (Neckel i Niedner)
 
-# 21. Scheme confirmed (checks/smith.md): the headword. The full title, as
+# 20. Scheme confirmed (checks/smith.md): the headword. The full title, as
 # the title pages print it, in both languages. Draft 0.1 of the guide had the
 # short "Smith's Dictionary" in English: an open point of the guide.
 smith:
@@ -439,12 +415,12 @@ smith:
     en: Dictionary of Greek and Roman Biography and Mythology
     pl: Dictionary of Greek and Roman Biography and Mythology
 
-# 22. Scheme confirmed (checks/bulfinch.md): chapter and printed page.
+# 21. Scheme confirmed (checks/bulfinch.md): chapter and printed page.
 bulfinch:
   author: { en: Bulfinch, pl: Bulfinch }
   title: { en: The Age of Fable, pl: The Age of Fable }
 
-# 23. The scheme is PROVISIONAL (confirmed for the Latin pages of Przemiany
+# 22. The scheme is PROVISIONAL (confirmed for the Latin pages of Przemiany
 # only). An original is cited as the translated work; its works here are the
 # works of the sources that print their original text. The author ("Hesiod,
 # Theogony …") and the note "Greek text" cannot be held by an entry: see the
@@ -477,20 +453,8 @@ originals:
       title: { en: History of Rome, pl: Dzieje Rzymu }
     preface:
       title: { en: "History of Rome, Preface", pl: "Dzieje Rzymu, przedmowa" }
-    romulus:
-      title: { en: Romulus, pl: Romulus }
-    numa:
-      title: { en: Numa, pl: Numa }
-    theseus-romulus:
-      title:
-        en: Comparison of Theseus and Romulus
-        pl: Porównanie Tezeusza z Romulusem
-    lycurgus-numa:
-      title:
-        en: Comparison of Lycurgus and Numa
-        pl: Porównanie Likurga z Numą
 
-# 24. Scheme confirmed (checks/hyginus.md): the number of the fable and the
+# 23. Scheme confirmed (checks/hyginus.md): the number of the fable and the
 # printed page of Schmidt's edition, because he prints the fables in an order
 # of his own. The genealogies that open the book carry no number and are a
 # work of their own, cited by printed page.
@@ -504,7 +468,7 @@ hyginus:
         en: "Fabulae, the opening genealogies"
         pl: "Fabulae, genealogie otwierające"
 
-# 25. Scheme confirmed (checks/juengere-edda.md): part and chapter. The
+# 24. Scheme confirmed (checks/juengere-edda.md): part and chapter. The
 # parts have the titles the book prints, in German, in both languages of the
 # site: "Gylfis Betörung" (scan page 56) and "Die Dichtersprache" (scan page
 # 124). The stored text of the volume has no Old Norse title for them. The
