@@ -8,14 +8,14 @@ This sheet is for the owner's review of the **English** text: every statement wi
 - **State:** English: pre-checked, not approved · Polish: not written yet
 - **Statements:** 86 (60 sentences, 4 domains, 5 symbols, 17 relatives)
 - **Checker's verdicts:** 86 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
-- **Flags:** 3 open · 8 answered
+- **Flags:** 0 open · 11 answered
 - **Also:** 0 exempt sentences · 1 resting only on our own translation · 0 with a citation that quotes no passage
 - **Quoted passages:** 200; 198 found word for word on the cited scan page, ⚠️ **2 not**
 - **Fingerprint of the English text and its evidence:** `sha256:0bf91a1dbc1a78a28e3cd7a8118e578e735481e2053577094f65413ca74b54e1`
 
 ## <a id="contents"></a>Contents
 
-- [Needs your attention](#attention) (17)
+- [Needs your attention](#attention) (15)
 - [Names](#sec-names)
 - [Domains](#sec-domains)
 - [Symbols](#sec-symbols)
@@ -31,15 +31,12 @@ This sheet is for the owner's review of the **English** text: every statement wi
 
 ## <a id="attention"></a>Needs your attention
 
-- ⚠️ **Open flag** (checker, 2026-12-24): A son with a page of his own is missing. Tyr is one of the 14 Norse gods of the site, and the German Edda calls him a son of Odin (Dichtersprache 9, juengere-edda, scan page 149), in the same list that the page uses for Hod. In the Hymiskvitha of the Poetic Edda he calls the giant Hymir his father; Bellows's note there says that he is elsewhere spoken of as a son of Othin. Should Tyr be listed among the children, here or as a variant, or be left for his own page?
-- ⚠️ **Open flag** (checker, 2026-12-24): Three or more citations on one sentence, where the guide (section 3) says to split: s2 (3), s4 (3), s5 (4), hall-6 (3, one of them only for the Polish quote) and end-6 (3). Every part of these sentences is carried. Is this acceptable, as it is a target? The lengths of the stories, which an earlier flag named, are now within the targets.
 - ⚠️ **Template parts missing**: Image. Each is filled or marked as not known from the sources ([page template](#sec-template)).
 
 14 statements to look at, the most serious first. Each links to its entry below.
 
 | Statement | It says | Why it is listed |
 |---|---|---|
-| [`end-6`](#st-end-6)<br>Myth: The end of the world | In one poem of the <em>Poetic Edda</em> his son Vidar stabs the wolf to the heart; in another he tears its jaws apart. | ⚠️ **Open flag** (checker, 2026-12-24): Sensitive content (guide, section 6: no detail of the body): "stabs the wolf to the heart" and "tears its jaws apart" say how the wolf is killed. Both are in the poems, and the difference between them is the point of the sentence. Is this wording acceptable, or should it say only that the poems tell the killing differently? |
 | [`wisdom-9`](#st-wisdom-9)<br>Myth: The search for wisdom | At the end the giant admits that Odin is always the wiser. | ❔ Quote: **Read from the page image**: the scan has no recognised text, so no script can find these words. To be proofread against the image.<br>⚠️ volume "edda-lelewel-1828" has no recognised text: it is read from the page images |
 | [`hall-6`](#st-hall-6)<br>Myth: The lord of Valhalla | Each day Hugin and Munin fly over the earth, and Odin says that he fears for them. | ❔ Quote: **Read from the page image**: the scan has no recognised text, so no script can find these words. To be proofread against the image.<br>⚠️ volume "edda-lelewel-1828" has no recognised text: it is read from the page images |
 | [`child-hod`](#st-child-hod)<br>Relatives | Children: Hod | Rests only on **our own translation** of the source |
@@ -48,6 +45,7 @@ This sheet is for the owner's review of the **English** text: every statement wi
 | [`mead-1`](#st-mead-1)<br>Myth: The mead of poetry | The giant Suttung owns a mead that makes whoever drinks it a poet. | **Flag, answered** (checker, 2026-12-24): The two translations of the Prose Edda differ. Anderson: whoever drinks the mead "becomes a skald and sage". Neckel and Niedner: "Skalde oder Gelehrter", a poet or a scholar (juengere-edda, scan pages 127-128). The guide (section 2, rule 7) says not to use Anderson's reading where the two disagree. Should "and a sage" be dropped, or is the difference small enough to keep it? |
 | [`mead-11`](#st-mead-11)<br>Myth: The mead of poetry | In the <em>Poetic Edda</em>, he leaves Gunnlod in grief. | **Flag, answered** (checker, 2026-12-24): Tense (guide, section 5): a myth is told in the present tense, and this sentence is in the past ("left"). |
 | [`baldr-3`](#st-baldr-3)<br>Myth: The death of Baldr | She tells him that the blind god Hod will kill Baldr, and that Odin's son Vali will avenge him. | **Flag, answered** (checker, 2026-12-24): First mention (guide, section 3): Hod is named here without saying who he is. The page explains it one sentence later ("the blind god Hod"). |
+| [`end-6`](#st-end-6)<br>Myth: The end of the world | In one poem of the <em>Poetic Edda</em> his son Vidar stabs the wolf to the heart; in another he tears its jaws apart. | **Flag, answered** (checker, 2026-12-24): Sensitive content (guide, section 6: no detail of the body): "stabs the wolf to the heart" and "tears its jaws apart" say how the wolf is killed. Both are in the poems, and the difference between them is the point of the sentence. Is this wording acceptable, or should it say only that the poems tell the killing differently? **Answer:** Keep the sentence (owner, 2026-12-24). |
 | [`v-saxo-1`](#st-v-saxo-1)<br>Variant: Odin in Saxo | Saxo's <em>Danish History</em> tells of one Odin whom all Europe falsely honours as a god. | **Flag, answered** (checker, 2026-12-24): The heading of this variant, "A false god", gives Saxo's verdict as if it were the page's own (guide, section 5: no judgement; section 7: a variant is attributed). The sentence itself names Saxo. Should the heading be neutral, for example "Odin in Saxo"? |
 | [`v-humans-2`](#st-v-humans-2)<br>Variant: People from trees | All people descend from this pair, Ask and Embla. | **Flag, answered** (checker, 2026-12-24): Two versions may be mixed here (guide, section 7, rule 6). The two sentences before this one give the Poetic Edda's story, with Odin, Hönir and Lothur. This one comes from the Prose Edda's story, with Odin and his brothers, which the page gives as a variant ("People from trees"). The passage supports the sentence, but the reader is not told that the source changes. Should the sentence name the Prose Edda or move to the variant? |
 | [`g2`](#g-sleipnir--g2)<br>Glossary entry: Sleipnir | Loki<sup>→ norse/loki, no page yet</sup> bears him as a foal after running with the horse Svadilfari. | **Flag, answered** (checker, 2026-12-24): Tense (guide, section 5): a myth is told in the present tense, and this sentence is in the past ("bore"). |
@@ -1529,7 +1527,7 @@ Belongs to the variant [`v-king`](#var-v-king), not to the main version.
 
 ✅ **Checker: supported** (2026-12-24).
 
-⚠️ **Open flag** (checker, 2026-12-24): Sensitive content (guide, section 6: no detail of the body): "stabs the wolf to the heart" and "tears its jaws apart" say how the wolf is killed. Both are in the poems, and the difference between them is the point of the sentence. Is this wording acceptable, or should it say only that the poems tell the killing differently?
+**Flag, answered** (checker, 2026-12-24): Sensitive content (guide, section 6: no detail of the body): "stabs the wolf to the heart" and "tears its jaws apart" say how the wolf is killed. Both are in the poems, and the difference between them is the point of the sentence. Is this wording acceptable, or should it say only that the poems tell the killing differently? **Answer:** Keep the sentence (owner, 2026-12-24).
 
 #### <a id="st-end-7"></a>`end-7`
 
@@ -2298,11 +2296,11 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 
 ## <a id="sec-flags"></a>Flags on the file as a whole
 
-- ⚠️ **Open flag** (checker, 2026-12-24): A son with a page of his own is missing. Tyr is one of the 14 Norse gods of the site, and the German Edda calls him a son of Odin (Dichtersprache 9, juengere-edda, scan page 149), in the same list that the page uses for Hod. In the Hymiskvitha of the Poetic Edda he calls the giant Hymir his father; Bellows's note there says that he is elsewhere spoken of as a son of Othin. Should Tyr be listed among the children, here or as a variant, or be left for his own page?
+- **Flag, answered** (checker, 2026-12-24): A son with a page of his own is missing. Tyr is one of the 14 Norse gods of the site, and the German Edda calls him a son of Odin (Dichtersprache 9, juengere-edda, scan page 149), in the same list that the page uses for Hod. In the Hymiskvitha of the Poetic Edda he calls the giant Hymir his father; Bellows's note there says that he is elsewhere spoken of as a son of Othin. Should Tyr be listed among the children, here or as a variant, or be left for his own page? **Answer:** Leave it to Tyr's own page (owner, 2026-12-24).
 
 - **Flag, answered** (checker, 2026-12-24): Sizes (guide, sections 3 and 4.1). Three stories are longer than the target of 3 to 8 sentences: "The search for wisdom" (9), "The mead of poetry" (11) and "The death of Baldr" (9); none is above 160 words. Seven sentences rest on three or four citations, where the guide says to split: s2, s4, s5, world-1, wisdom-5, hall-6 and end-6 (in hall-6 one of them is only for the Polish quote). Is this acceptable, as these are targets?
 
-- ⚠️ **Open flag** (checker, 2026-12-24): Three or more citations on one sentence, where the guide (section 3) says to split: s2 (3), s4 (3), s5 (4), hall-6 (3, one of them only for the Polish quote) and end-6 (3). Every part of these sentences is carried. Is this acceptable, as it is a target? The lengths of the stories, which an earlier flag named, are now within the targets.
+- **Flag, answered** (checker, 2026-12-24): Three or more citations on one sentence, where the guide (section 3) says to split: s2 (3), s4 (3), s5 (4), hall-6 (3, one of them only for the Polish quote) and end-6 (3). Every part of these sentences is carried. Is this acceptable, as it is a target? The lengths of the stories, which an earlier flag named, are now within the targets. **Answer:** Accepted as they are (owner, 2026-12-24).
 
 <sub>[↑ contents](#contents)</sub>
 
