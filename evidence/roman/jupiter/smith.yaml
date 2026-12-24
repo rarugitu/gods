@@ -1,0 +1,1803 @@
+god: roman/jupiter
+source: smith
+harvested: 2026-12-24
+
+search:
+  - how: "node tools/sources/find.ts roman/jupiter --source smith --content text: 255 hits (254 sure, 1 to read), all in English, in the three volumes; none in the notes. Every hit was read with about five lines before and after it. The hit to read (smith-2, scan page 29) is not the god"
+  - how: "Read whole: Jupiter, Juno (Roman part), Elicius, Feretrius, Falacer, Imperator, Lapis, Latialis, Latinus, Lucerius, Hospitalis, Domiduca, Liberator, Pluvius, Pistor, Stator, Penetralis, Saturnius, Ops, Terminus, Veiovis, Consentes, Novensiles, Tages, Recaranus, Anxurus, Juturna, Larunda, Julus"
+  - how: "Read in part, around the name: Minerva (its first half), Janus, Mars, Tarquinius (the buildings of the two kings), Hostilius (No. 2, the king), Numa Pompilius, Romulus, Summanus, Penates, Vesta, Hebe, Rhea, Tellus, Zeus, Mezentius, and the articles of historical persons"
+  - how: "By-names of the article Jupiter for which the dictionary has no article of the god: Supinalis, Fulgurator, Tonitrualis, Tonans, Fulminator, Serenator, Capitolinus, Tarpeius, Victor, Invictus, Opitulus, Praedator, Triumphator, Prodigialis, Hercius. Diespiter only refers to Jupiter (smith-1, scan page 1027). Ruminus stands under Rumilia"
+  - how: "The stored text was also searched for Capitoline, Jovis, Diespiter, Latiaris, Feretri-, Elici-, Tonans, Summan-, Veiov-, Tarpei-, Dialis, Terminus, Dius Fidius, Sancus, Pistor and Lapis. The article Fides was seen only at its opening"
+  - how: "Read and left out: coins and inscriptions, statues and temples only named in passing, oaths and flattery of emperors, titles of poems, quotations, art history, the Jupiter of the Cabeiri after Varro, the Genius article, and the Etruscan Tages (smith-3, scan page 984: \"grandson of Jupiter\")"
+  - how: "Headwords that the check cannot find stand damaged in the stored text: 'NUMA POMPPLIUS' (smith-2, scan page 1226), 'LIBER A'TOR' (791), 'JUT URN A' (701), 'PISTOK' (smith-3, 389). M. Aurelius Antoninus opens on smith-1, scan page 457. Each of these five headwords was confirmed on the page image"
+  - how: "The page images of smith-2, scan pages 673 and 674 (the whole article Jupiter), were compared with the stored text. The entries of Numa Pompilius, Liberator, Pistor and Juturna were read on the page image too. All other pages were read in the stored text only"
+coverage: partial
+unread: >-
+  Left to evidence/greek/zeus/smith.yaml: the articles of Greek figures,
+  in which this dictionary now and then prints Jupiter for Zeus (Ammon,
+  Amaltheia, Callisto and others). Their hits were read here only as far
+  as needed to see that they tell of Greek matters, and none was
+  harvested. Long articles of Roman persons were read only around the name
+  of the god, not from beginning to end. An article that speaks of him
+  without printing his name or one of the words searched for can be
+  missing. The refs in the notes were copied from the articles and were
+  not looked up.
+
+passages:
+  - id: jupiter-1
+    passage: "Jupiter"
+    volume: smith-2
+    pages: [673]
+    topics: [names]
+    says: >-
+      The name Jupiter, or perhaps more correctly Juppiter, is a
+      contraction of Diovis pater or Diespiter. Diovis or dies was
+      originally identical with divum, heaven, so that Jupiter literally
+      means the heavenly father.
+    quotes:
+      - text: "so that Jupiter literally means \"the heavenly father.\""
+        page: 673
+    names: ["Jupiter", "JUPPITER", "Diovis pater", "Diespiter"]
+    note: >-
+      The stored text of the derivation is damaged ("a contraction o(
+      Diovis pater, or Diespiier"); the words in `says` were read from the
+      page image. Refs as printed, for this and the next entry together:
+      Serv. ad Aen. ix. 570; Fest. s.v. Lucetium, p. 114; Macrob. Sat. i.
+      15; Gell. v. 12.
+
+  - id: jupiter-2
+    passage: "Jupiter"
+    volume: smith-2
+    pages: [673]
+    topics: [names]
+    says: >-
+      The name Lucesius or Lucerius carries the same meaning. The Oscans
+      called him by it, and the poet Naevius often used it. The
+      corresponding name of Juno is Lucina.
+    quotes:
+      - text: "by which he was called by the Oscans, and which was often used by the poet Naevius"
+        page: 673
+      - text: "The corresponding name of Juno is Lucina."
+        page: 673
+    names: ["Lucesius", "Lucerius", "Lucina"]
+    note: >-
+      Refs under jupiter-1. The article Lucerius (lucerius-1) explains the
+      name as the giver of light, not as heavenly father. The stored text
+      has "nsmie" for "name" before Lucesius.
+
+  - id: jupiter-3
+    passage: "Jupiter"
+    volume: smith-2
+    pages: [673]
+    topics: [names]
+    says: >-
+      His surname Supinalis alludes to the dome of heaven.
+    quotes:
+      - text: "surname of Supinalis"
+        page: 673
+      - text: "likewise alludes to the dome of heaven."
+        page: 673
+    names: ["Supinalis"]
+    note: >-
+      Ref as printed: August. de Civ. Dei, vii. 11.
+
+  - id: jupiter-4
+    passage: "Jupiter"
+    volume: smith-2
+    pages: [673]
+    topics: [other]
+    says: >-
+      It is not impossible that a forgotten god mentioned by Varro, divus
+      pater Falacer, is the same as Jupiter, since falandum was the
+      Etruscan name for heaven.
+    quotes:
+      - text: "falandum was the Etruscan name for heaven"
+        page: 673
+      - text: "may be the same as Jupiter"
+        page: 673
+    names: ["Jupiter", "divus pater Falacer"]
+    note: >-
+      Smith's opinion, put as a possibility. Refs as printed: Varro, de L.
+      L. v. 84, vii. 45; Festus s.v. falae, p. 88. The article Falacer
+      (smith-2, scan page 147) gives the idea as Hartung's.
+
+  - id: jupiter-5
+    passage: "Jupiter"
+    volume: smith-2
+    pages: [673]
+    topics: [domains, names]
+    says: >-
+      Jupiter was the lord of heaven, and the Romans gave him power over
+      all its changes: rain, storms, thunder and lightning. From this he
+      had the epithets Pluvius, Fulgurator, Tonitrualis, Tonans,
+      Fulminator and Serenator.
+    quotes:
+      - text: "As Jupiter was the lord of heaven, the Romans attributed to him power over all the changes in"
+        page: 673
+      - text: "the heavens, as rain, storms, thunder and lightning"
+        page: 673
+    names: ["Pluvius", "Fulgurator", "Tonitrualis", "Tonans", "Fulminator", "Serenator"]
+    note: >-
+      The epithets are damaged in the stored text ("Fluviiis, Fvlgurator,
+      Tonitrualis, Tonans, Fudminalor, and S&renaior"); they were read
+      from the page image. The dictionary explains only Pluvius
+      (pluvius-1). Refs as printed: Appul. de Mund. 37; Fest. s.v.
+      prorsum; Suet. Aug. 91.
+
+  - id: jupiter-6
+    passage: "Jupiter"
+    volume: smith-2
+    pages: [673]
+    topics: [symbols, appearance]
+    says: >-
+      The pebble or flint stone was regarded as the symbol of lightning.
+      Jupiter was therefore often represented with such a stone in his
+      hand instead of a thunderbolt, and in ancient times a flint stone
+      was shown as a symbolic representation of the god.
+    quotes:
+      - text: "As the pebble or flint stone was regarded as the symbol of lightning, Jupiter was frequently represented with such a stone in his hand instead of a thunderbolt"
+        page: 673
+      - text: "in ancient times a flint stone was exhibited as a symbolic representation of the god"
+        page: 673
+    names: ["Jupiter"]
+    note: >-
+      Refs as printed: Arnob. vi. 25; Serv. ad Aen. viii. 641; August. de
+      Civ. Dei, ii. 29. Compare lapis-1.
+
+  - id: jupiter-7
+    passage: "Jupiter"
+    volume: smith-2
+    pages: [673]
+    topics: [worship, symbols]
+    says: >-
+      When they concluded a treaty the Romans took the sacred symbols of
+      Jupiter, the sceptre and the flint stone, with some grass from his
+      temple. The oath taken then was called swearing by Jupiter Lapis.
+    quotes:
+      - text: "In concluding a treaty, the Romans took the sacred symbols of Jupiter, viz. the sceptre and flint stone, together with some grass from his temple"
+        page: 673
+    names: ["Jupiter", "Jupiter Lapis"]
+    note: >-
+      The Latin of the oath is damaged in the stored text ("per Juvem
+      Lopidem jurare"); the page image has "per Jovem Lapidem jurare".
+      Refs as printed: Fest. s.v. Feretrius; Liv. xxx. 43; Appul. de Deo
+      Socrat. 4; Cic. ad Fam. vii. 12; Gell. i. 21; Polyb. iii. 26.
+
+  - id: jupiter-8
+    passage: "Jupiter"
+    volume: smith-2
+    pages: [673]
+    topics: [worship, domains]
+    says: >-
+      When the country wanted rain, people sought Jupiter's help by a
+      sacrifice called aquilicium.
+    quotes:
+      - text: "When the country wanted rain, the help of Jupiter was sought by a sacrifice called aquilicium"
+        page: 673
+    names: ["Jupiter"]
+    note: >-
+      Ref as printed: Tertull. Apol. 40. More in pluvius-1.
+
+  - id: jupiter-9
+    passage: "Jupiter"
+    volume: smith-2
+    pages: [673]
+    topics: [names, domains]
+    says: >-
+      His powers, above all the thunderbolt that was always at his
+      command, made him the highest and most powerful of the gods. He is
+      therefore ordinarily called the best and most high, optimus maximus,
+      and his temple stood on the Capitol.
+    quotes:
+      - text: "made him the highest and most powerful among the gods, whence he is ordinarily called the best and most high (optimus maximus), and his temple stood on the capitol"
+        page: 673
+    names: ["optimus maximus"]
+    note: >-
+      Refs as printed: Liv. i. 10, 38, xliii. 55.
+
+  - id: jupiter-10
+    passage: "Jupiter"
+    volume: smith-2
+    pages: [673]
+    topics: [names, domains]
+    says: >-
+      From the Capitol he had the surnames Capitolinus and Tarpeius. From
+      there he looked down on the forum and the city, and from the Alban
+      and sacred mounts over all Latium, for he was the protector of the
+      city and the country round it.
+    quotes:
+      - text: "he looked down upon the forum and the city, and from the Alban and sacred mounts he surveyed the whole of Latium"
+        page: 673
+      - text: "he was the protector of the city and the surrounding country"
+        page: 673
+    names: ["Capitolinus", "Tarpeius"]
+    note: >-
+      Ref as printed: Fest. s.v. Sacer Mons.
+
+  - id: jupiter-11
+    passage: "Jupiter"
+    volume: smith-2
+    pages: [673]
+    topics: [worship]
+    says: >-
+      The consuls worshipped him when they entered on their office. A
+      general who came back from a campaign had first of all to thank
+      Jupiter, and the victorious general celebrated his triumph in
+      Jupiter's honour.
+    quotes:
+      - text: "As such he was worshipped by the consuls on entering upon their office, and a general returning from a campaign had first of all to offer up his thanks to Jupiter"
+        page: 673
+      - text: "it was in honour of Jupiter that the victorious general celebrated his triumph"
+        page: 673
+    names: ["Jupiter"]
+    note: >-
+      "As such" is as protector of the city and the country round it. Refs
+      as printed: Liv. xxi. 63, xli. 32, xlii. 49.
+
+  - id: jupiter-12
+    passage: "Jupiter"
+    volume: smith-2
+    pages: [673]
+    topics: [names, worship]
+    says: >-
+      The god was called Imperator, Victor, Invictus, Stator, Opitulus,
+      Feretrius, Praedator, Triumphator and the like. Under all these
+      surnames he had temples or statues at Rome.
+    quotes:
+      - text: "Under all these surnames the god had temples or statues at Rome"
+        page: 673
+    names: ["Imperator", "Victor", "Invictus", "Stator", "Opitulus", "Feretrius", "Praedator", "Triumphator"]
+    note: >-
+      The article ties these names to the consuls and the victorious
+      general and does not translate them. The stored text has "Opiiulus";
+      the page image has "Opitulus". Refs as printed: Liv. i. 12, vi. 29,
+      x. 29; Ov. Fast. iv. 621; August. de Civ. Dei, viii. 11; Serv. ad
+      Aen. iii. 223; Appul. de Mund. 37; Festus s.v. Opitulus; Cic. de
+      Leg. ii. 11, in Verr. iv. 58.
+
+  - id: jupiter-13
+    passage: "Jupiter"
+    volume: smith-2
+    pages: [673]
+    topics: [worship]
+    says: >-
+      Two temples, that of Jupiter Stator at the Mucian gate and that of
+      Jupiter Feretrius, were believed to have been built in the time of
+      Romulus.
+    quotes:
+      - text: "two temples, viz. those of Jupiter Stator at the Mucian gate and Jupiter Feretrius, were believed to have been built in the time of Romulus"
+        page: 673
+    names: ["Jupiter Stator", "Jupiter Feretrius"]
+    note: >-
+      Refs as printed: Liv. i. 12, 41; Dionys. ii. 34, 50.
+
+  - id: jupiter-14
+    passage: "Jupiter"
+    volume: smith-2
+    pages: [673]
+    topics: [festivals, names]
+    says: >-
+      The Roman games and the Feriae Latinae were celebrated to him under
+      the names Capitolinus and Latialis.
+    quotes:
+      - text: "The Roman games and the Feriae Latinae were celebrated to him under the names of Capitolinus and Latialis."
+        page: 673
+    names: ["Capitolinus", "Latialis"]
+    note: >-
+      No date is given. More on the Feriae Latinae in latialis-1.
+
+  - id: jupiter-15
+    passage: "Jupiter"
+    volume: smith-2
+    pages: [673]
+    topics: [domains]
+    says: >-
+      The Romans believed that Jupiter determined the course of all
+      earthly and human affairs. He foresaw the future, and what happened
+      in it was the result of his will.
+    quotes:
+      - text: "Jupiter, according to the belief of the Romans, determined the course of all earthly and human affairs : he foresaw the future, and the events happening in it were the results of his will."
+        page: 673
+    names: ["Jupiter"]
+    note: ""
+
+  - id: jupiter-16
+    passage: "Jupiter"
+    volume: smith-2
+    pages: [673]
+    topics: [domains, symbols, names]
+    says: >-
+      He showed men the future through signs in the heavens and the flight
+      of birds, which are therefore called the messengers of Jupiter. The
+      god himself is called Prodigialis, the sender of prodigies.
+    quotes:
+      - text: "He revealed the future to man through signs in the heavens and the flight of birds, which are hence called the messengers of Jupiter"
+        page: 673
+      - text: "the sender of prodigies"
+        page: 673
+    names: ["Jupiter", "Prodigialis"]
+    note: >-
+      No kind of bird is named. The stored text has "Prodigialh"; the page
+      image has "Prodigialis". Ref as printed: Plaut. Amphitr. ii. 2, 107.
+
+  - id: jupiter-17
+    passage: "Jupiter"
+    volume: smith-2
+    pages: [673]
+    topics: [worship]
+    says: >-
+      Jupiter was invoked at the beginning of every undertaking, sacred or
+      profane, together with Janus, who blessed the beginning itself.
+    quotes:
+      - text: "Jupiter was invoked at the beginning of every undertaking, whether sacred or profane, together with Janus, who blessed the beginning itself"
+        page: 673
+    names: ["Jupiter", "Janus"]
+    note: >-
+      Refs as printed: August. de Civ. Dei, vii. 8; Liv. viii. 9; Cato, de
+      R. R. 134, 141; Macrob. Sat. i. 16. Compare janus-1.
+
+  - id: jupiter-18
+    passage: "Jupiter"
+    volume: smith-2
+    pages: [673, 674]
+    topics: [worship, festivals]
+    says: >-
+      On the ides of every month his flamen sacrificed rams to Jupiter.
+    quotes:
+      - text: "rams were sacrificed to Jupiter on the"
+        page: 673
+      - text: "ides of every month by his flamen"
+        page: 674
+    names: ["Jupiter"]
+    note: >-
+      The Fasti (1.55–56) has a white ewe-lamb on the Ides and (1.587–588)
+      a gelded ram on the Ides of January. Refs as printed: Macrob. Sat.
+      i. 15; Ov. Fast. i. 587; Fest. s.v. Idulis Ovis.
+
+  - id: jupiter-19
+    passage: "Jupiter"
+    volume: smith-2
+    pages: [674]
+    topics: [worship, festivals]
+    says: >-
+      A ram was also offered to Jupiter in the regia on the nundines, at
+      the beginning of every week. In general the first day of every
+      period of time, at Rome and in Latium, was sacred to Jupiter and was
+      marked by festivals, sacrifices or libations.
+    quotes:
+      - text: "Another sacrifice, consisting of a ram, was offered to Jupiter in the regia on the nundines, that is, at the beginning of every week"
+        page: 674
+      - text: "the first day of every period of time both at Rome and in Latium was sacred to Jupiter, and marked by festivals, sacrifices, or libations"
+        page: 674
+    names: ["Jupiter"]
+    note: >-
+      The general sentence is Smith's own ("it may be remarked in
+      general"); the same paragraph says that Juno had her offering on the
+      kalends of every month, and the Fasti (1.55–56) gives her the
+      Calends. Refs as printed: Macrob. Sat. i. 16; Festus s.v. nundinas.
+
+  - id: jupiter-20
+    passage: "Jupiter"
+    volume: smith-2
+    pages: [674]
+    topics: [domains]
+    says: >-
+      Jupiter was regarded as the guardian of law and the protector of
+      justice and virtue. He upheld the sanctity of an oath and presided
+      over all dealings based on faithfulness and justice.
+    quotes:
+      - text: "Jupiter was considered as the guardian of law, and as the protector of justice and virtue : he maintained the sanctity of an oath, and presided over all transactions which were based upon faithfulness and justice"
+        page: 674
+    names: ["Jupiter"]
+    note: ""
+
+  - id: jupiter-21
+    passage: "Jupiter"
+    volume: smith-2
+    pages: [674]
+    topics: [worship, other]
+    says: >-
+      Fides was therefore his companion on the Capitol, along with
+      Victoria. A traitor to his country and people guilty of perjury were
+      thrown down the Tarpeian rock.
+    quotes:
+      - text: "Hence Fides was his companion on the capitol, along with Victoria"
+        page: 674
+      - text: "a traitor to his country, and persons guilty of perjury, were thrown down the Tarpeian rock"
+        page: 674
+    names: ["Fides", "Victoria"]
+    note: >-
+      "Therefore" ("hence") points back to his care for oaths and good
+      faith, jupiter-20.
+
+  - id: jupiter-22
+    passage: "Jupiter"
+    volume: smith-2
+    pages: [674]
+    topics: [domains, consorts]
+    says: >-
+      Jupiter was regarded as the protector of good faith within the state
+      and towards foreign powers. He and Juno were the guardians of the
+      bond of marriage.
+    quotes:
+      - text: "in both respects Jupiter was regarded as its protector"
+        page: 674
+      - text: "Hence Jupiter and Juno were the guardians of the bond of marriage"
+        page: 674
+    names: ["Jupiter", "Juno"]
+    note: >-
+      The article does not call Juno his wife in so many words here; the
+      article Juno does (juno-2). Refs as printed: Fest. s.v.
+      Conciliatrix; Val. Max. ii. 1. § 6.
+
+  - id: jupiter-23
+    passage: "Jupiter"
+    volume: smith-2
+    pages: [674]
+    topics: [domains, consorts]
+    says: >-
+      The family, the gentes, the curiae and the whole Roman people, that
+      is, the Roman state itself, stood under the special protection of
+      the king and queen of the gods.
+    quotes:
+      - text: "so was the whole body of the Roman people, that is, the Roman state itself"
+        page: 674
+      - text: "especial protection of the king and queen of tlie gods"
+        page: 674
+    names: ["Jupiter", "Juno"]
+    note: >-
+      The king and queen of the gods are Jupiter and Juno, named in the
+      sentence before. Stored "tlie" is "the".
+
+  - id: jupiter-24
+    passage: "Jupiter"
+    volume: smith-2
+    pages: [674]
+    topics: [domains, names]
+    says: >-
+      Jupiter was also the watchful guardian of property: his surname
+      Hercius is taken from the ancient word herctum, property. As Jupiter
+      Terminus he was the protector of boundaries, not only of private
+      property but of the state.
+    quotes:
+      - text: "The fact of Jupiter being further considered as the watchful guardian of property, is implied in his surname of Hercius (from the ancient herctum, property)"
+        page: 674
+      - text: "protector of boundaries, not only of private property, but of the state"
+        page: 674
+    names: ["Hercius", "Jupiter Terminus"]
+    note: >-
+      Ref as printed: Dionysius ii. 74, whose Greek title is "Jupiter
+      Terminus" in Smith's translation. The derivation of Hercius is
+      Smith's.
+
+  - id: jupiter-25
+    passage: "Jupiter"
+    volume: smith-2
+    pages: [674]
+    topics: [symbols, worship]
+    says: >-
+      Jupiter was the prince of light, and white was sacred to him. White
+      animals were sacrificed to him, four white horses were believed to
+      draw his chariot, and his priests wore white caps. The consuls wore
+      white when they sacrificed on the Capitol on the day they entered on
+      their office.
+    quotes:
+      - text: "As Jupiter was the prince of light, the white colour was sacred to him, white animals were sacrificed to him, his chariot was believed to be drawn by four white horses, his priests wore white caps"
+        page: 674
+      - text: "the consuls were attired in white when they offered sacrifices in the capitol the day they entered on their office"
+        page: 674
+    names: ["Jupiter"]
+    note: >-
+      Ref as printed: Festus, s.v. albogalerum pileum.
+
+  - id: jupiter-26
+    passage: "Jupiter"
+    volume: smith-2
+    pages: [674]
+    topics: [other, appearance]
+    says: >-
+      When the Romans came to know the religion of the Greeks, they
+      identified Jupiter with Zeus, and later with the Egyptian Ammon. In
+      their images of the god they took over the type of the Greek Zeus.
+    quotes:
+      - text: "When the Romans became acquainted with the religion of the Greeks, they naturally identified Jupiter with Zeus, and afterwards with the Egyptian Ammon, and in their representations of the god they likewise adopted the type of the Greek Zeus."
+        page: 674
+    names: ["Jupiter", "Zeus", "Ammon"]
+    note: >-
+      The statement on the counterpart. The article ends here; it does not
+      describe the type. Smith names Hartung, Die Relig. der Röm. vol. ii.
+      p. 8.
+
+  - id: zeus-1
+    passage: "Zeus"
+    volume: smith-3
+    pages: [1335]
+    topics: [other]
+    says: >-
+      The twelve Olympian gods were adopted by the Romans too, who in
+      particular identified their Jupiter with the Greek Zeus.
+    quotes:
+      - text: "were adopted also by the Romans, who, in particular, identified their Jupiter with the Greek Zeus"
+        page: 1335
+    names: ["Jupiter", "Zeus"]
+    note: >-
+      From the article on the Greek god, which
+      evidence/greek/zeus/smith.yaml covers; only this sentence speaks of
+      the Roman one.
+
+  - id: juno-1
+    passage: "Juno"
+    volume: smith-2
+    pages: [672]
+    topics: [names, other]
+    says: >-
+      The name of Juno probably has the same root as Jupiter. As Jupiter
+      is the king of heaven and of the gods, Juno is the queen of heaven,
+      or the female Jupiter.
+    quotes:
+      - text: "As Jupiter is the king of heaven and of the gods, so Juno is the queen of heaven, or the female Jupiter."
+        page: 672
+    names: ["Jupiter", "Juno"]
+    note: >-
+      The derivation is given as probable.
+
+  - id: juno-2
+    passage: "Juno"
+    volume: smith-2
+    pages: [673]
+    topics: [consorts]
+    says: >-
+      Juno has all the characteristics of her husband, as far as they
+      concern the female sex.
+    quotes:
+      - text: "As Juno has all the characteristics of her husband, in so far as they refer to the female sex"
+        page: 673
+    names: ["Juno"]
+    note: >-
+      The husband is Jupiter, named in juno-1.
+
+  - id: minerva-1
+    passage: "Minerva"
+    volume: smith-2
+    pages: [1104]
+    topics: [children, worship]
+    says: >-
+      Minerva was the third of the Capitoline divinities. She is sometimes
+      said to have wielded the thunderbolts of Jupiter, her father.
+      Tarquin, the son of Demaratus, was believed to have united the three
+      divinities in one common temple; when meals were prepared for the
+      gods, the three always went together.
+    quotes:
+      - text: "is said to have wielded the thunderbolts of Jupiter, her father"
+        page: 1104
+      - text: "was believed to have united the three divinities in one common temple"
+        page: 1104
+      - text: "when repasts were prepared for the gods, these three always went together"
+        page: 1104
+    names: ["Jupiter", "Minerva", "Tarquin"]
+    note: >-
+      The other two are Jupiter and Juno: penates-2 names all three. No
+      mother is named. Refs as printed: August. de Civ. Dei, iv. 10; Val.
+      Max. ii. 1. § 2.
+
+  - id: minerva-2
+    passage: "Minerva"
+    volume: smith-2
+    pages: [1104]
+    topics: [other]
+    says: >-
+      According to Varro, Jupiter is the creator, Juno stands for matter,
+      and Minerva for all ideas or the plan of the universe.
+    quotes:
+      - text: "is the creator, and Juno the representative of matter"
+        page: 1104
+    names: ["Jupiter", "Juno", "Minerva"]
+    note: >-
+      Varro's philosophical reading, as quoted by Augustine (de Civ. Dei,
+      vii. 28), not a belief of the cult.
+
+  - id: saturnius-1
+    passage: "Saturnius"
+    volume: smith-3
+    pages: [738]
+    topics: [names, parents, siblings]
+    says: >-
+      Saturnius means a son of Saturn, and is used as a surname of Jupiter
+      and of Neptune.
+    quotes:
+      - text: "that is, a son of Saturnus, and accordingly used as a surname of Jupiter and Neptune"
+        page: 738
+    names: ["Saturnius", "Saturnus", "Neptune"]
+    note: >-
+      That Neptune is his brother follows from the shared father; the
+      article does not say it. Refs as printed: Virg. Aen. iv. 372, v.
+      799.
+
+  - id: rhea-1
+    passage: "Rhea"
+    volume: smith-3
+    pages: [661]
+    topics: [parents, worship]
+    says: >-
+      From the earliest times the Romans had worshipped Jupiter and his
+      mother Ops, the wife of Saturn.
+    quotes:
+      - text: "they had from the earliest times worshipped Jupiter and his mother Ops, the wife of Saturn"
+        page: 661
+    names: ["Jupiter", "Ops", "Saturn"]
+    note: >-
+      The article Ops (smith-3, scan page 51), read whole, calls her the
+      wife of Saturnus and does not name Jupiter.
+
+  - id: elicius-1
+    passage: "Elicius"
+    volume: smith-2
+    pages: [24]
+    topics: [names, worship]
+    says: >-
+      Elicius is a surname of Jupiter at Rome. King Numa dedicated an
+      altar to Jupiter Elicius on the Aventine, and was said to have set
+      up certain secret rites in the god's honour, recorded in his
+      Commentarii.
+    quotes:
+      - text: "a surname of Jupiter at Rome, where king Numa dedicated to Jupiter Elicius an altar on the Aventine"
+        page: 24
+      - text: "instituted certain secret rites to be performed in honour of the god"
+        page: 24
+    names: ["Jupiter Elicius", "Numa"]
+    note: >-
+      Refs as printed: Liv. i. 20, i. 31. Livy's own passages: 1.20.7 and
+      1.31.8.
+
+  - id: elicius-2
+    passage: "Elicius"
+    volume: smith-2
+    pages: [24]
+    topics: [names, worship]
+    says: >-
+      The name and the idea are traced to the Etruscans, who by certain
+      prayers and sacrifices called forth lightning or invited Jupiter to
+      send it. If the god appeared or sent his lightning in anger, it was
+      an unfortunate sign for the person who had invited it.
+    quotes:
+      - text: "The origin of the name as well as the notion of Jupiter Elicius is referred to the Etruscans"
+        page: 24
+      - text: "lightning or invited Jupiter to send lightning"
+        page: 24
+      - text: "when the god appeared or sent his lightning in anger, it was an unfortunate sign to the person who had invited it"
+        page: 24
+    names: ["Jupiter Elicius"]
+    note: >-
+      Smith prints the Latin verb eliciebant beside "called forth", which
+      explains the name. Refs as printed: Plin. H. N. ii. 54; Ov. Fast.
+      iii. 327; Varro, de Ling. Lat. vi. 94.
+
+  - id: elicius-3
+    passage: "Elicius"
+    volume: smith-2
+    pages: [24]
+    topics: [myth]
+    story: death-of-tullus-hostilius
+    says: >-
+      Pliny names Numa, Tullus Hostilius and Porsena among those who
+      called down lightning in early times. Tullus and his family perished
+      in the attempt.
+    quotes:
+      - text: "among the persons who in early times had called down lightning, though Tullus and his family perished in the attempt"
+        page: 24
+    names: ["Numa", "Tullus Hostilius", "Porsena"]
+    note: >-
+      The article adds modern guesses about experiments with electricity,
+      which are left out.
+
+  - id: numa-1
+    passage: "Numa Pompilius"
+    volume: smith-2
+    pages: [1226]
+    topics: [myth]
+    story: numa-and-jupiter-elicius
+    says: >-
+      Numa was taught the conjurations that compelled Jupiter himself to
+      make his will known by lightnings and the flight of birds. Others
+      had to wait for these signs from the favour of the god, who was
+      often silent to those doomed to destruction.
+    quotes:
+      - text: "revealed the conjurations for compelling Jupiter himself to make known his will, by lightnings and the flight of birds"
+        page: 1226
+      - text: "who was often silent to such as were doomed to destruction"
+        page: 1226
+    names: ["Jupiter", "Numa"]
+    note: >-
+      The article retells the legend after Niebuhr (Hist. of Rome, vol. i.
+      p. 237). The headword NUMA POMPI'LIUS was confirmed on the page
+      image (scan page 1226).
+
+  - id: numa-2
+    passage: "Numa Pompilius"
+    volume: smith-2
+    pages: [1226]
+    topics: [myth]
+    story: numa-and-jupiter-elicius
+    says: >-
+      Numa learnt the charm from Faunus and Picus, whom he enticed and
+      bound in chains on the advice of Egeria. From this pious prince the
+      god put up with such boldness. At Numa's entreaty he freed the
+      people from the terrible duty of offering human sacrifices.
+    quotes:
+      - text: "This charm he learnt from Faunus and Picus, whom, by the advice of Egeria, he enticed and bound in chains"
+        page: 1226
+      - text: "From this pious prince the god brooked such boldness."
+        page: 1226
+      - text: "the terrible duty of offering up human sacrifices"
+        page: 1226
+    names: ["Faunus", "Picus", "Egeria", "Numa"]
+    note: >-
+      In the Fasti (3.331–344) the god demands a head and a life, and Numa
+      turns the demand aside. A pen mark in the margin of the scan stands
+      as "<" in the stored text before "the terrible duty". Headword
+      confirmed on the page image, as for numa-1.
+
+  - id: numa-3
+    passage: "Numa Pompilius"
+    volume: smith-2
+    pages: [1226]
+    topics: [myth, variant]
+    story: death-of-tullus-hostilius
+    says: >-
+      When the audacious Tullus tried to imitate Numa, he was killed by a
+      flash of lightning during his conjurations in the temple of Jupiter
+      Elicius.
+    quotes:
+      - text: "he was killed by a flash of lightning during his conjurations in the temple of Jupiter Elicius"
+        page: 1226
+    names: ["Jupiter Elicius", "Tullus"]
+    note: >-
+      Disagrees on the place: in hostilius-1 and in Livy (1.31.8) he burns
+      with his house. Elicius-1 and Livy (1.20.7) speak of an altar of
+      Elicius, not of a temple. Headword confirmed on the page image, as
+      for numa-1.
+
+  - id: hostilius-1
+    passage: "Hostilius"
+    volume: smith-2
+    pages: [544, 545]
+    topics: [myth, variant]
+    story: death-of-tullus-hostilius
+    says: >-
+      In his old age Tullus Hostilius was struck by a pestilence with his
+      people. Burning stones fell on Mount Alba, and a voice as of the
+      Alban gods came from the lonely temple of Jupiter on its summit. He
+      sought the favour of the gods as Numa had done; but when he would
+      inquire of Jupiter Elicius, Jupiter was angry and struck him and his
+      whole house with fire.
+    quotes:
+      - text: "a voice as of the Alban gods came forth from the solitary temple of Jupiter on its summit"
+        page: 544
+      - text: "when he would inquire of Jupiter Elicius, Jupiter was wroth, and smote Hostilius and his"
+        page: 544
+      - text: "whole house with fire"
+        page: 545
+    names: ["Jupiter", "Jupiter Elicius", "Hostilius"]
+    note: >-
+      Disagrees with numa-3, where he is killed in the temple of Jupiter
+      Elicius. Livy (1.31.8) says that the rite was wrongly performed;
+      this article gives no fault. Ref as printed: Varr. fragm. p. 241.
+
+  - id: feretrius-1
+    passage: "Feretrius"
+    volume: smith-2
+    pages: [159]
+    topics: [names, worship]
+    says: >-
+      Feretrius is a surname of Jupiter, probably from ferire, to strike:
+      people who took an oath called on Jupiter to strike them, if they
+      swore falsely, as they struck the victim they sacrificed to him.
+    quotes:
+      - text: "to strike them as they struck the victim they sacrificed to him"
+        page: 159
+    names: ["Feretrius", "Jupiter"]
+    note: >-
+      One of two derivations; the other is feretrius-2. The verb is
+      damaged in the stored text ("hamferire"). Ref as printed: Fest. s.v.
+      Lapidem Silicem.
+
+  - id: feretrius-2
+    passage: "Feretrius"
+    volume: smith-2
+    pages: [159]
+    topics: [names, variant]
+    says: >-
+      Others took the name from ferre, because he was the giver of peace,
+      or because people dedicated the spolia opima to him.
+    quotes:
+      - text: "was the giver of peace, or because people dedicated"
+        page: 159
+      - text: "to him spolia opima"
+        page: 159
+    names: ["Feretrius"]
+    note: >-
+      Disagrees with feretrius-1 on the origin of the name. Smith prints
+      ferebant beside "dedicated". Livy (1.10.5–6) gives no origin. The
+      stored text has "itomferre". Refs as printed: Fest. s.v. Feretrius;
+      Liv. i. 10; Propert. iv. 10. 46.
+
+  - id: romulus-1
+    passage: "Romulus"
+    volume: smith-3
+    pages: [672]
+    topics: [myth, worship]
+    story: jupiter-feretrius
+    says: >-
+      Romulus killed Acron, king of Caenina, with his own hand and
+      dedicated his arms and armour to Jupiter as spolia opima.
+    quotes:
+      - text: "Romulus slew with his own hand Acron, king of Caenina, and dedicated his arms and armour, as spolia opima, to Jupiter."
+        page: 672
+    names: ["Jupiter", "Romulus", "Acron"]
+    note: >-
+      The article Acron (smith-1, scan page 32) says the same with the
+      by-name: "to Jupiter Feretrius". Livy (1.10) does not give the
+      king's name.
+
+  - id: cossus-1
+    passage: "Cossus"
+    volume: smith-1
+    pages: [883]
+    topics: [worship]
+    says: >-
+      Cossus killed Lar Tolumnius, king of the Veii, in single combat and
+      dedicated his spoils in the temple of Jupiter Feretrius. It was the
+      second of the three times that the spolia opima were won.
+    quotes:
+      - text: "dedicated his spoils in the temple of Jupiter Feretrius"
+        page: 883
+      - text: "the second of the three instances in which the spolia opima were won"
+        page: 883
+    names: ["Jupiter Feretrius", "Cossus", "Lar Tolumnius"]
+    note: >-
+      The first is that of Romulus (romulus-1), the third marcellus-1. The
+      article discusses the year, which was disputed in antiquity.
+
+  - id: marcellus-1
+    passage: "Marcellus"
+    volume: smith-2
+    pages: [942]
+    topics: [worship]
+    says: >-
+      Marcellus dedicated the spoils of Viridomarus as spolia opima in the
+      temple of Jupiter Feretrius. It was the third and last time in Roman
+      history that such an offering was made.
+    quotes:
+      - text: "in the temple of Jupiter Feretrius"
+        page: 942
+      - text: "This was the third and last instance in Roman history in which such an offering was made."
+        page: 942
+    names: ["Jupiter Feretrius", "Marcellus", "Viridomarus"]
+    note: >-
+      History, not myth. Refs as printed: Polyb. ii. 34, 35; Plut. Marc.
+      6–8, and others.
+
+  - id: stator-1
+    passage: "Stator"
+    volume: smith-3
+    pages: [915]
+    topics: [names, domains]
+    says: >-
+      Stator is a Roman surname of Jupiter. It describes him as staying
+      the Romans in their flight from an enemy, and generally as keeping
+      up the existing order of things.
+    quotes:
+      - text: "STATOR, a Roman surname of Jupiter, describing him as staying the Romans in their flight from an enemy, and generally as preserving the existing order of things"
+        page: 915
+    names: ["Stator", "Jupiter"]
+    note: >-
+      Refs as printed: Liv. i. 12, x. 37; Cic. Cat. i. 13; Flor. i. 1;
+      Senec. De Benef. iv. 7; Plin. H. N. ii. 53; August. De Civ. Dei,
+      iii. 13.
+
+  - id: romulus-2
+    passage: "Romulus"
+    volume: smith-3
+    pages: [672]
+    topics: [myth, names, worship]
+    story: jupiter-stator
+    says: >-
+      In the battle with the Sabines between the Palatine and the
+      Capitoline the Romans were driven back and the day seemed lost.
+      Romulus vowed a temple to Jupiter Stator, the Stayer of Flight; the
+      Romans took courage and returned to the fight.
+    quotes:
+      - text: "Romulus vowed a temple to Jupiter Stator, the Stayer of Flight ; whereupon the Romans took courage, and returned again to the combat"
+        page: 672
+    names: ["Jupiter Stator", "Romulus"]
+    note: >-
+      The article does not say that the god answered.
+
+  - id: imperator-1
+    passage: "Imperator"
+    volume: smith-2
+    pages: [585]
+    topics: [names, worship]
+    says: >-
+      Imperator is a surname of Jupiter at Praeneste. After the town was
+      conquered in 376 B.C., T. Quinctius brought the god's statue to the
+      Capitol at Rome, where it stood between the chapels of Jupiter and
+      Minerva. According to Cicero he was the same as the Greek Jupiter
+      Urias, the sender of favourable wind.
+    quotes:
+      - text: "T. Quinctius brought his statue to the capitol at Rome, where it was placed between the chapels of Jupiter and Minerva"
+        page: 585
+      - text: "he was identical with Jupiter Urias (i.e. the sender of favourable wind), of the Greeks"
+        page: 585
+    names: ["Imperator", "Jupiter Urias"]
+    note: >-
+      Refs as printed: Liv. vi. 29; Cicero, in Verr. iv. 57.
+
+  - id: lapis-1
+    passage: "Lapis"
+    volume: smith-2
+    pages: [735]
+    topics: [names, symbols, appearance]
+    says: >-
+      Lapis, the stone, is a surname of Jupiter at Rome, known from the
+      oath by Jupiter Lapis. People once believed that Jupiter Lapis was a
+      stone statue or a rude stone; it is now generally held that the
+      flint was the symbol of lightning, so that in some images he held a
+      stone in place of the thunderbolt.
+    quotes:
+      - text: "LAPIS, the stone, a surname of Jupiter at Rome"
+        page: 735
+      - text: "in some representations of Jupiter, he held a stone in his hand instead of the thunderbolt"
+        page: 735
+    names: ["Lapis", "Jupiter Lapis"]
+    note: >-
+      The view called "now generally acknowledged" is that of Smith's
+      time. Refs as printed: Cic. ad Fam. vii. 12; Gell. i. 21; Polyb.
+      iii. 26; Arnob. adv. Gent. iv. 25 (the article Jupiter has vi. 25);
+      August. De Civ. Dei, ii. 29; Serv. ad Aen. viii. 641.
+
+  - id: lapis-2
+    passage: "Lapis"
+    volume: smith-2
+    pages: [735]
+    topics: [worship, symbols]
+    says: >-
+      When a treaty was to be concluded, the sacred symbols of Jupiter
+      were taken from his temple: his sceptre, the pebble, and grass from
+      the district of the temple.
+    quotes:
+      - text: "When a treaty was to be concluded, the sacred symbols of Jupiter were taken from his temple, viz. his sceptre, the pebble and grass from the district of the temple"
+        page: 735
+    names: ["Jupiter"]
+    note: >-
+      Refs as printed: Liv. i. 24, xxx. 43; Fest. s.v. Feretrius.
+
+  - id: latialis-1
+    passage: "Latialis"
+    volume: smith-2
+    pages: [739]
+    topics: [names, worship, festivals]
+    says: >-
+      Latialis or Latiaris is a surname of Jupiter as the protecting god
+      of Latium. Every year the Latin towns and Rome celebrated the feriae
+      Latinae to him on the Alban mount. One of the Roman consuls
+      proclaimed and conducted them.
+    quotes:
+      - text: "Jupiter as the protecting divinity of Latium. The Latin towns and Rome celebrated to him every year the feriae Latinae, on the Alban mount, which were proclaimed and conducted by one of the Roman consuls."
+        page: 739
+    names: ["Latialis", "Latiaris", "Jupiter"]
+    note: >-
+      No date is given. Refs as printed: Liv. xxi. 63, xxii. 1; Dionys.
+      iv. 49; Serv. ad Aen. xii. 135; Suet. Calig. 22.
+
+  - id: latinus-1
+    passage: "Latinus"
+    volume: smith-2
+    pages: [739]
+    topics: [myth, names, variant]
+    story: latinus-becomes-jupiter
+    says: >-
+      According to Festus, Jupiter Latiaris once lived on the earth under
+      the name of Latinus; or else Latinus suddenly disappeared after the
+      fight with Mezentius and was changed into Jupiter Latiaris.
+    quotes:
+      - text: "Jupiter Latiaris once lived upon the earth under the name of Latinus, or Latinus after the fight with Mezentius suddenly disappeared, and was changed into Jupiter Latiaris."
+        page: 739
+    names: ["Jupiter Latiaris", "Latinus"]
+    note: >-
+      Two versions that disagree with each other: the god was a king, or
+      the king became the god. The common tradition in the same article
+      makes Latinus a mortal king of Latium, son of Faunus and Marica.
+      Smith compares Quirinus and Romulus. Ref as printed: Festus s.v.
+      Oscillum. The article Indiges (scan page 587) says that Latinus
+      became Jupiter Latiaris.
+
+  - id: indiges-1
+    passage: "Indiges"
+    volume: smith-2
+    pages: [587]
+    topics: [names, other]
+    says: >-
+      After he disappeared on the banks of the Numicus, Aeneas became a
+      deus Indiges, pater Indiges or Jupiter Indiges.
+    quotes:
+      - text: "became a deus Indiges, pater Indiges, or Jupiter Indiges"
+        page: 587
+    names: ["Jupiter Indiges", "Aeneas"]
+    note: >-
+      The name belongs to the dead Aeneas, not to the god; it is kept so
+      that it is not taken for a by-name of Jupiter. Livy 1.2.6 has the
+      same name.
+
+  - id: lucerius-1
+    passage: "Lucerius"
+    volume: smith-2
+    pages: [824]
+    topics: [names]
+    says: >-
+      Lucerius and Luceria, the giver of light, are surnames of Jupiter
+      and Juno. According to Servius the name was used especially among
+      the Oscans.
+    quotes:
+      - text: "that is, the giver of light, occur as surnames of Jupiter and Juno"
+        page: 824
+      - text: "the name was used especially among the Oscans"
+        page: 824
+    names: ["Lucerius", "Jupiter", "Juno"]
+    note: >-
+      The headword gives two further forms, badly recognised in the stored
+      text ("Zwce^ms and Lucetia^"). Refs as printed: Servius ad Aen. ix.
+      570; Macrob. Sat. i. 15; Gellius v. 12; Paul. Diac. p. 114.
+
+  - id: hospitalis-1
+    passage: "Hospitalis"
+    volume: smith-2
+    pages: [544]
+    topics: [names, domains]
+    says: >-
+      The great protector of hospitality was Jupiter, who at Rome was
+      called Jupiter hospitalis.
+    quotes:
+      - text: "great protector of hospitality was Jupiter, at Rome called Jupiter hospitalis"
+        page: 544
+    names: ["Jupiter hospitalis"]
+    note: >-
+      Refs as printed: Serv. ad Aen. i. 140; Cic. ad Q. frat. ii. 12; for
+      the Greeks, Hom. Od. xiv. 389.
+
+  - id: domiduca-1
+    passage: "Domiduca"
+    volume: smith-1
+    pages: [1078]
+    topics: [names, domains]
+    says: >-
+      Domiduca and Domiducus were Roman surnames of Juno and Jupiter. As
+      the gods of marriage they were believed to lead the bride into the
+      house of the bridegroom.
+    quotes:
+      - text: "surnames of Jupiter and Juno, who, as the gods of marriage, were believed to conduct the bride into the house of the bridegroom"
+        page: 1078
+    names: ["Domiducus", "Domiduca", "Jupiter", "Juno"]
+    note: >-
+      The printed order is "Domiduca and Domiducus [...] of Jupiter and
+      Juno"; that the masculine form is Jupiter's is plain from the
+      endings. Refs as printed: August. de Civ. Dei, vii. 3, ix. 6.
+
+  - id: liberator-1
+    passage: "Liberator"
+    volume: smith-2
+    pages: [791]
+    topics: [names, worship]
+    says: >-
+      Liberator is a surname of Jupiter, to whom Augustus built a temple
+      on the Aventine.
+    quotes:
+      - text: "a surname of Jupiter, answering to the Greek"
+        page: 791
+      - text: "to whom Augustus built a temple on the Aventine"
+        page: 791
+    names: ["Liberator", "Jupiter"]
+    note: >-
+      The Greek name between the two quotes is damaged in the stored text;
+      the page image has Ἐλευθέριος (Eleutherios). The article gives no
+      reason for the name. Refs as printed: Tac. Ann. xv. 64, xvi. 35. The
+      headword LIBERA'TOR was confirmed on the page image (scan page 791).
+
+  - id: pluvius-1
+    passage: "Pluvius"
+    volume: smith-3
+    pages: [444]
+    topics: [names, worship, domains]
+    says: >-
+      Pluvius, the sender of rain, was a surname of Jupiter among the
+      Romans. During long droughts they offered him sacrifices called
+      aquilicium, the calling forth of water, because Etruscans performed
+      magic ceremonies to call down rain from heaven.
+    quotes:
+      - text: "the sender of rain, a surname of Jupiter among the Romans, to whom sacrifices were offered during long protracted droughts"
+        page: 444
+      - text: "because certain magic ceremonies were performed by Etruscans to call down rain from heaven"
+        page: 444
+    names: ["Pluvius", "Jupiter"]
+    note: >-
+      Refs as printed: Tibull. i. 8. 26; Tertull. Apolog. 40; Fest. p. 2.
+
+  - id: aurelius-1
+    passage: "M. Aurelius Antoninus"
+    volume: smith-1
+    pages: [459]
+    topics: [appearance]
+    says: >-
+      On the Antonine column a figure that is supposed to represent
+      Jupiter Pluvius sends down streams of water from his arms and head,
+      and Roman soldiers catch it in the hollow of their shields.
+    quotes:
+      - text: "represent Jupiter Pluvius is seen sending down streams of water from his arms and head"
+        page: 459
+    names: ["Jupiter Pluvius"]
+    note: >-
+      The article is on the emperor. The column remembers the storm that
+      saved his army; that the figure is Jupiter is called a supposition.
+      The headword M. AURE'LIUS ANTONI'NUS was confirmed on the page image
+      of scan page 457, where the article opens; it runs on to 459.
+
+  - id: pistor-1
+    passage: "Pistor"
+    volume: smith-3
+    pages: [389]
+    topics: [myth, names, worship]
+    story: baker-jupiter
+    says: >-
+      Pistor, the baker, is a surname of Jupiter at Rome. When the Gauls
+      were besieging the city, the god gave the besieged the idea of
+      throwing loaves of bread among the enemy, so that these should
+      believe the Romans had plenty of food and give up the siege.
+    quotes:
+      - text: "that is, the baker, a surname of Jupiter at Rome"
+        page: 389
+      - text: "the god suggested to the besieged the idea of throwing loaves of bread among the enemies, to make them believe that the Romans had plenty of provisions"
+        page: 389
+    names: ["Pistor", "Jupiter"]
+    note: >-
+      The stored headword is "PISTOK". Refs as printed: Ov. Fast. vi. 350,
+      394; Lactant. i. 20. The headword PISTOR was confirmed on the page
+      image (scan page 389).
+
+  - id: pistor-2
+    passage: "Pistor"
+    volume: smith-3
+    pages: [389]
+    topics: [worship]
+    says: >-
+      An altar had been dedicated to Jupiter Pistor on the very day that
+      was sacred to Vesta.
+    quotes:
+      - text: "an altar had been dedicated to Jupiter Pistor on the very day which was sacred to Vesta"
+        page: 389
+    names: ["Jupiter Pistor", "Vesta"]
+    note: >-
+      The article Vesta (smith-3, scan page 1261) gives the day: the
+      Vestalia, on the 9th of June. From the altar Smith infers a
+      connection between Jupiter, Vesta and the Penates. Headword
+      confirmed on the page image, as for pistor-1.
+
+  - id: ruminus-1
+    passage: "Rumilia"
+    volume: smith-3
+    pages: [691]
+    topics: [names]
+    says: >-
+      Ruminus, the nourishing, was also a surname of Jupiter.
+    quotes:
+      - text: "was also a surname of Jupiter"
+        page: 691
+    names: ["Ruminus", "Jupiter"]
+    note: >-
+      Stands in the article on the goddess Rumilia. Ref as printed:
+      August. de Civ. Dei, vii. 11.
+
+  - id: moneta-1
+    passage: "Moneta"
+    volume: smith-2
+    pages: [1126]
+    topics: [names]
+    says: >-
+      Jupiter bore the surname Pecunia, money.
+    quotes:
+      - text: "Jupiter bore the surname of Pecunia"
+        page: 1126
+    names: ["Pecunia", "Jupiter"]
+    note: >-
+      Said to explain Juno's surname Moneta, which the article takes to
+      mean the mint; "money" is the plain sense of the word there. Ref as
+      printed: August. de Civ. Dei, vii. 11.
+
+  - id: sospita-1
+    passage: "Sospita"
+    volume: smith-3
+    pages: [897]
+    topics: [names]
+    says: >-
+      Jupiter is also called Sispes instead of Sospes, just as Juno
+      Sospita appears as Sispita in inscriptions.
+    quotes:
+      - text: "called Sispes instead of Sospes"
+        page: 897
+    names: ["Sispes", "Sospes", "Jupiter"]
+    note: >-
+      The article does not translate the name; it ties it to a Greek verb
+      that is badly recognised in the stored text. Ref as printed: Fest.
+      p. 343.
+
+  - id: penates-1
+    passage: "Penates"
+    volume: smith-3
+    pages: [194]
+    topics: [domains, worship]
+    says: >-
+      Jupiter and Juno were regarded as the protectors and promoters of
+      happiness, peace and concord in the family. Sacrifices were offered
+      to Jupiter on the hearth along with the Lares.
+    quotes:
+      - text: "were regarded as the protectors and the promoters of happiness, peace, and concord in the family"
+        page: 194
+      - text: "sacrifices were offered to him on the hearth along with the Lares"
+        page: 194
+    names: ["Jupiter", "Juno", "Lares"]
+    note: >-
+      From this Smith concludes that both were worshipped as Penates. Ref
+      as printed: Fest. s.v. Herceus.
+
+  - id: penates-2
+    passage: "Penates"
+    volume: smith-3
+    pages: [195]
+    topics: [worship]
+    says: >-
+      Some believed that the Penates were Jupiter, Juno and Minerva, to
+      whom Tarquinius built a common temple on the Capitol.
+    quotes:
+      - text: "Jupiter, Juno, and Minerva, to whom Tarquinius built a common temple on the Capitol"
+        page: 195
+    names: ["Jupiter", "Juno", "Minerva", "Tarquinius"]
+    note: >-
+      One of several ancient opinions on who the Penates were. Which
+      Tarquinius is not said.
+
+  - id: penetralis-1
+    passage: "Penetralis"
+    volume: smith-3
+    pages: [196]
+    topics: [names, worship]
+    says: >-
+      Penetralis was a surname of the gods at Rome who were worshipped in
+      the Penetrale, the central part of the house, such as Jupiter, Vesta
+      and the Penates.
+    quotes:
+      - text: "the house, such as Jupiter, Vesta, the Penates, &c."
+        page: 196
+    names: ["Penetralis", "Jupiter", "Vesta", "Penates"]
+    note: >-
+      Shared by several gods. Refs as printed: Senec. Oed. 265; Fest. s.v.
+      Herceus.
+
+  - id: terminus-1
+    passage: "Terminus"
+    volume: smith-3
+    pages: [1014]
+    topics: [worship, domains]
+    says: >-
+      Numa is said to have ordered that every one should mark the
+      boundaries of his land by stones to be consecrated to Jupiter. Every
+      year sacrifices were to be offered at them on the festival of the
+      Terminalia.
+    quotes:
+      - text: "every one should mark the boundaries of his landed property by stones to be conseciated to Jupiter"
+        page: 1014
+    names: ["Jupiter", "Numa", "Terminus"]
+    note: >-
+      The Terminalia is the feast of the god Terminus. Stored
+      "conseciated" is "consecrated". Ref as printed: Dionys. ii. 9, 74.
+
+  - id: terminus-2
+    passage: "Terminus"
+    volume: smith-3
+    pages: [1014]
+    topics: [other, domains]
+    says: >-
+      Terminus himself appears to have been no other than Jupiter, as the
+      protector of boundaries.
+    quotes:
+      - text: "The god Terminus himself appears to have been no other than Jupiter himself, in the capacity of the protector of boundaries."
+        page: 1014
+    names: ["Terminus", "Jupiter"]
+    note: >-
+      Smith's view; he adds the Terminus in the temple on the Capitol as
+      "another proof". In the Fasti (2.667–672) and in terminus-3 Terminus
+      is a god beside Jupiter. Refs as printed: Ov. Fast. ii. 639;
+      Lactant. i. 20, 37.
+
+  - id: terminus-3
+    passage: "Terminus"
+    volume: smith-3
+    pages: [1014]
+    topics: [myth, worship]
+    story: temple-on-the-capitol
+    says: >-
+      When the temple of Jupiter on the Capitol was to be founded, other
+      sanctuaries on the site had to be removed. All the gods readily gave
+      way to Jupiter and Juno, but the auguries would not let the
+      sanctuaries of Terminus and Juventas be moved. It was taken as an
+      omen that the Roman state would remain ever undiminished and young.
+    quotes:
+      - text: "all the gods readily gave way to Jupiter and Juno, but the auguries would not allow the sanctuaries of Terminus and Juventas to be removed"
+        page: 1014
+      - text: "the Roman state would remain ever undiminished and young"
+        page: 1014
+    names: ["Jupiter", "Juno", "Terminus", "Juventas"]
+    note: >-
+      Livy (1.55.3–4) and the Fasti (2.667–672) name only Terminus. The
+      article Hebe (smith-2, scan page 375) also has both, with Liv. v.
+      54.
+
+  - id: tarquinius-1
+    passage: "Tarquinius"
+    volume: smith-3
+    pages: [989]
+    topics: [worship, variant]
+    says: >-
+      The building of the Capitoline temple is attributed to the elder
+      Tarquinius. Most traditions, however, give the work to his son and
+      only the vow to the father.
+    quotes:
+      - text: "The building of the Capitoline temple is moreover attributed to the elder Tarquinius, though most traditions ascribe this work to his son, and only the vow to the father."
+        page: 989
+    names: ["Tarquinius"]
+    note: >-
+      The traditions disagree. Livy: the elder lays the foundations
+      (1.38.7), the younger builds (1.55.1). Minerva-1 names "Tarquin, the
+      son of Demaratus", the elder. The temple is Jupiter's: jupiter-9,
+      tarquinius-2.
+
+  - id: tarquinius-2
+    passage: "Tarquinius"
+    volume: smith-3
+    pages: [990]
+    topics: [myth]
+    story: temple-on-the-capitol
+    says: >-
+      With the spoils of Suessa Pometia the younger Tarquinius began to
+      build the Capitol that his father had vowed. In digging the
+      foundations, a human head was found beneath the earth, undecayed and
+      trickling with blood. Etruscan soothsayers explained it as a sign
+      that Rome was to become the head of the world.
+    quotes:
+      - text: "he commenced the erection of the Capitol which his father had vowed"
+        page: 990
+      - text: "a human head was discovered beneath the earth, undecayed and trickling with blood"
+        page: 990
+      - text: "a sign that Rome was destined to become the head of the world"
+        page: 990
+    names: ["Tarquinius"]
+    note: >-
+      The article says "the Capitol" and "this temple" and does not name
+      Jupiter here. Livy (1.55.5–6) has the head with its features whole
+      and no blood.
+
+  - id: tarquinius-3
+    passage: "Tarquinius"
+    volume: smith-3
+    pages: [990]
+    topics: [worship]
+    says: >-
+      In the vaults of this temple the king placed the Sibylline books,
+      which he bought from a sibyl. She offered nine for three hundred
+      pieces of gold, burned three and then three more when he refused,
+      and got the same price for the last three.
+    quotes:
+      - text: "temple he deposited the Sibylline books, which the king purchased from a sibyl or prophetess"
+        page: 990
+    names: ["Tarquinius"]
+    note: >-
+      The temple is the one on the Capitol (tarquinius-2); Jupiter is not
+      named. The king is the younger Tarquinius.
+
+  - id: turrianus-1
+    passage: "Turrianus"
+    volume: smith-3
+    pages: [1205]
+    topics: [appearance, worship]
+    says: >-
+      Turrianus, a Volscian of Fregellae who worked in clay, made a statue
+      of Jupiter that Tarquinius Priscus dedicated. It was painted with
+      vermilion on great festivals.
+    quotes:
+      - text: "the maker of a statue of Jupiter, which was dedicated by Tarquinius Priscus, and which was painted with vermilion on great festivals"
+        page: 1205
+    names: ["Jupiter", "Turrianus", "Tarquinius Priscus"]
+    note: >-
+      Smith warns that this rests on the common text of Pliny (H. N. xxxv.
+      12. s. 45), whose reading is "very doubtful". Where the statue stood
+      is not said. Signed "[P. S.]".
+
+  - id: maximus-1
+    passage: "Maximus"
+    volume: smith-2
+    pages: [1001]
+    topics: [worship, appearance]
+    says: >-
+      Sp. Carvilius Maximus had a colossal statue of Jupiter made for the
+      Capitol from the bronze armour taken from the Samnites. It was so
+      high that it could be seen from the temple on the Alban Mount.
+    quotes:
+      - text: "he made a colossal statue of Jupiter upon the Capitol, which was of such a height that it could be seen from the temple on the Alban Mount"
+        page: 1001
+    names: ["Jupiter", "Carvilius"]
+    note: >-
+      After his consulship of 293 B.C. Refs as printed: Liv. x. 9, 39,
+      43–46; Zonar. viii. 1; Plin. H. N. xxxiv. 7. s. 18.
+
+  - id: metellus-1
+    passage: "Metellus"
+    volume: smith-2
+    pages: [1071]
+    topics: [worship]
+    says: >-
+      Metellus built a portico and two temples dedicated to Jupiter and
+      Juno, the first at Rome built of marble.
+    quotes:
+      - text: "two temples dedicated to Jupiter and Juno, which were the first at Rome built of marble"
+        page: 1071
+    names: ["Jupiter", "Juno", "Metellus"]
+    note: >-
+      The article Hermodorus (smith-2, scan page 433) speaks of the temple
+      of Jupiter Stator in the portico of Metellus.
+
+  - id: purpureo-1
+    passage: "Purpureo"
+    volume: smith-3
+    pages: [617]
+    topics: [worship]
+    says: >-
+      L. Furius Purpureo vowed three temples to Jupiter, two in the Gallic
+      war and one in his consulship. One was consecrated in 194 B.C., the
+      other two in 192 B.C.
+    quotes:
+      - text: "vowed three temples to Jupiter, two in the Gallic war during his praetorship, and the other during his consulship"
+        page: 617
+    names: ["Jupiter", "Purpureo"]
+    note: >-
+      The article gives no by-name and no place.
+
+  - id: annius-1
+    passage: "Annius"
+    volume: smith-1
+    pages: [199]
+    topics: [other]
+    says: >-
+      In the Roman story L. Annius, sent by the Latins in 340 B.C., dared
+      to say on the Capitol that he defied the Roman Jupiter. As he
+      hurried down the steps of the temple he fell from top to bottom and
+      was taken up dead.
+    quotes:
+      - text: "he dared to say, in the capitol, that he defied the Roman Jupiter"
+        page: 199
+      - text: "he fell from the top to the bottom, and was taken up dead"
+        page: 199
+    names: ["Roman Jupiter", "Annius"]
+    note: >-
+      A legend in a historical setting. The article does not say that the
+      god struck him. Ref as printed: Liv. viii. 3–6.
+
+  - id: merula-1
+    passage: "Merula"
+    volume: smith-2
+    pages: [1063]
+    topics: [worship]
+    says: >-
+      The flamen dialis L. Cornelius Merula opened his veins in the
+      sanctuary of the Capitoline Jupiter. Before that he laid aside his
+      official head-dress, the apex, and left a written record that he had
+      not profaned the sacred emblem by death. The priesthood was then not
+      filled for 72 years.
+    quotes:
+      - text: "in the sanctuary of the Capitoline Jupiter"
+        page: 1063
+      - text: "he carefully laid aside his official head-dress (apex), and left a record in writing that he had not profaned by death the sacred emblem of his pontificate"
+        page: 1063
+    names: ["Capitoline Jupiter", "Merula"]
+    note: >-
+      History (87 B.C.); kept for the priest and his head-dress. That the
+      flamen dialis is Jupiter's priest: Livy 1.20.1–2.
+
+  - id: mars-1
+    passage: "Mars"
+    volume: smith-2
+    pages: [975]
+    topics: [worship, domains]
+    says: >-
+      Next to Jupiter, Mars had the highest honours at Rome. Jupiter, Mars
+      and Quirinus were the three tutelary divinities of Rome; king Numa
+      appointed a flamen for each.
+    quotes:
+      - text: "Jupiter, Mars, and Quirinus, were the three tutelary divinities of Rome, to each of whom king Numa appointed a flamen"
+        page: 975
+    names: ["Jupiter", "Mars", "Quirinus", "Numa"]
+    note: >-
+      Refs as printed: Liv. viii. 9; Festus, p. 188.
+
+  - id: janus-1
+    passage: "Janus"
+    volume: smith-2
+    pages: [565]
+    topics: [worship, domains]
+    says: >-
+      Jupiter sanctioned every undertaking by augury, but its beginning
+      depended on the blessing of Janus. So the two were invoked first in
+      every undertaking and named first in all prayers. The name of Janus
+      was pronounced even before that of Jupiter.
+    quotes:
+      - text: "was indeed Jupiter who by augury sanctioned every undertaking, but its beginning depended on the blessing of Janus"
+        page: 565
+      - text: "these two divinities were invoked first in every undertaking, and in all prayers their names were mentioned first"
+        page: 565
+    names: ["Jupiter", "Janus"]
+    note: >-
+      Smith adds that Janus was not for that reason thought superior. Refs
+      as printed: Macrob. Sat. i. 9; Ov. Fast. i. 70, and others.
+
+  - id: mezentius-1
+    passage: "Mezentius"
+    volume: smith-2
+    pages: [1087]
+    topics: [festivals, worship]
+    says: >-
+      Mezentius had demanded from the Latins the whole produce of their
+      vintage every year. In memory of this, it was said, the Romans
+      celebrated the Vinalia on the twenty-third of April: the new wine
+      was tasted, a libation was poured in front of the temple of Venus,
+      and a sacrifice was offered to Jupiter.
+    quotes:
+      - text: "on the twenty-third of April, when the new wine was tasted, and a libation made in front of the temple of Venus, and a sacrifice offered to Jupiter"
+        page: 1087
+    names: ["Jupiter", "Mezentius", "Venus"]
+    note: >-
+      The article makes the demand part of a peace with Ascanius; in the
+      Fasti (4.879–898) it is the price of an alliance with Turnus, and
+      Aeneas vows the wine to Jupiter. Refs as printed: Plut. Quaest. Rom.
+      45; Ov. Fast. iv. 881; Macrob. Sat. iii. 5.
+
+  - id: juturna-1
+    passage: "Juturna"
+    volume: smith-2
+    pages: [701]
+    topics: [myth, consorts]
+    story: juturna
+    says: >-
+      Juturna is said to have been loved by Jupiter, who rewarded her with
+      immortality and the rule over the waters.
+    quotes:
+      - text: "beloved by Jupiter, who rewarded her with immortality and the rule over the waters"
+        page: 701
+    names: ["Jupiter", "Juturna"]
+    note: >-
+      The article also gives Arnobius (iii. 29), who calls her the wife of
+      Janus. Refs as printed: Virg. Aen. xii. 140, 878; Ov. Fast. ii. 585,
+      606. The headword JUTURNA was confirmed on the page image (scan page
+      701).
+
+  - id: larunda-1
+    passage: "Larunda"
+    volume: smith-2
+    pages: [737]
+    topics: [myth]
+    story: juturna
+    says: >-
+      The nymph Larunda or Lara told Juno that there was some connection
+      between Jupiter and Juturna. Jupiter took away her tongue and
+      condemned her to be led into the lower world by Mercury. On the way
+      Mercury fell in love with her, and she bore two Lares.
+    quotes:
+      - text: "Jupiter punished her by depriving her of her tongue, and condemning her to be conducted into the lower world by Mercury"
+        page: 737
+    names: ["Jupiter", "Juturna", "Larunda", "Lara", "Mercury"]
+    note: >-
+      Refs as printed: Ov. Fast. ii. 599; Auson. Monosyll. de Diis, 9.
+
+  - id: recaranus-1
+    passage: "Recaranus"
+    volume: smith-3
+    pages: [653]
+    topics: [worship, variant]
+    says: >-
+      The gigantic shepherd Recaranus killed the robber Cacus, who had
+      stolen eight of his oxen. He then dedicated the ara maxima at the
+      foot of the Aventine to Jupiter and sacrificed to him the tenth part
+      of the booty.
+    quotes:
+      - text: "Hereupon he dedicated to Jupiter the ara maxima, at the foot of the Aventine, and sacrificed to the god the tenth part of the booty"
+        page: 653
+    names: ["Jupiter", "Recaranus", "Cacus"]
+    note: >-
+      Disagrees with the Fasti (1.559–582), where Hercules kills Cacus and
+      sets the altar up for himself, and with Livy (1.7.10), where the
+      altar is for Hercules. Smith holds the story for a genuine Italian
+      legend, later tied to Heracles. The refs stand at the end of the
+      article: Serv. ad Aen. viii. 203, 275, and others.
+
+  - id: corythus-1
+    passage: "Corythus"
+    volume: smith-1
+    pages: [881]
+    topics: [children]
+    says: >-
+      Corythus, an Italian hero, was a son of Jupiter and the husband of
+      Electra, the daughter of Atlas. By her he was the father of Jasius
+      and Dardanus. He is described as king of Tuscia and founder of
+      Corythus.
+    quotes:
+      - text: "a son of Jupiter, and husband of Electra, the daughter of Atlas, by whom he became the father"
+        page: 881
+    names: ["Jupiter", "Corythus", "Electra"]
+    note: >-
+      No mother is named. Ref as printed: Serv. ad Aen. iii. 167, vii.
+      207, x. 719.
+
+  - id: julus-1
+    passage: "Julus"
+    volume: smith-2
+    pages: [670]
+    topics: [children]
+    says: >-
+      According to the author of De Origine Gentis Romanae, the Latins
+      believed that Ascanius was the same as Julus. Out of gratitude they
+      described him as a son of Jupiter and called him Jobus, and later
+      Julus.
+    quotes:
+      - text: "as a son of Jupiter, but also called him Jobus, and afterwards Julus"
+        page: 670
+    names: ["Jupiter", "Ascanius", "Jobus", "Julus"]
+    note: >-
+      A title of honour, not a birth story. Ref as printed: De Orig. Gent.
+      Rom. 15.
+
+  - id: summanus-1
+    passage: "Summanus"
+    volume: smith-3
+    pages: [959]
+    topics: [domains, other]
+    says: >-
+      Summanus was an ancient Roman or Etruscan god of equal or even
+      higher rank than Jupiter. It would seem that Jupiter was the god of
+      heaven in the bright day and Summanus the god of the heaven at
+      night; lightning at night was held to be his work.
+    quotes:
+      - text: "as Jupiter was the god of heaven in the bright day, so Summanus was the god of the nocturnal heaven"
+        page: 959
+    names: ["Jupiter", "Summanus"]
+    note: >-
+      Put as an inference ("it would seem"). Smith goes on to call
+      Summanus "the Jupiter of night". Refs as printed: Augustin, De Civ.
+      Dei, iv. 23; Plin. H. N. ii. 53; Paul. Diac. s.v. Dium.
+
+  - id: veiovis-1
+    passage: "Veiovis"
+    volume: smith-3
+    pages: [1248]
+    topics: [names, other]
+    says: >-
+      Festus explains Veiovis as little Jupiter. Others explain the name
+      as the destructive Jupiter and identify him with Pluto. He seems to
+      have been an Etruscan god of a destructive nature, with a temple
+      between the Capitol and the Tarpeian rock; he was represented as a
+      youthful god armed with arrows.
+    quotes:
+      - text: "is explained by Festus"
+        page: 1248
+      - text: "while others interpret it \" the destructive Jupiter,\" and identify him with Pluto"
+        page: 1248
+      - text: "he was represented as a youthfiil god armed with arrows"
+        page: 1248
+    names: ["Veiovis", "Vedius", "Jupiter"]
+    note: >-
+      On another god. The Fasti (3.437–448) takes Vedjovis for the young
+      or little Jupiter, without thunderbolts. Stored "youthfiil" is
+      "youthful". Refs as printed: Festus p. 379; Ov. Fast. iii. 445;
+      Gell. v. 12; Macrob. Sat. iii. 9.
+
+  - id: anxurus-1
+    passage: "Anxurus"
+    volume: smith-1
+    pages: [237]
+    topics: [names, other]
+    says: >-
+      Anxurus, an Italian god, was worshipped in a grove near Anxur
+      (Terracina) together with Feronia. He was regarded as a youthful
+      Jupiter, and Feronia as Juno.
+    quotes:
+      - text: "He was regarded as a youthful Jupiter, and Feronia as Juno."
+        page: 237
+    names: ["Anxurus", "Jupiter", "Feronia", "Juno"]
+    note: >-
+      Explains the Jupiter of Anxur of the Aeneid (7.799). Ref as printed:
+      Serv. ad Aen. vii. 799.
+
+  - id: soranus-1
+    passage: "Soranus"
+    volume: smith-3
+    pages: [890]
+    topics: [other]
+    says: >-
+      According to Servius, Mount Soracte was sacred to the infernal gods,
+      especially to Diespiter.
+    quotes:
+      - text: "sacred to the infernal gods, especially to Diespiter"
+        page: 890
+    names: ["Diespiter", "Soranus"]
+    note: >-
+      The article does not say who this Diespiter is. The article Jupiter
+      counts Diespiter among the forms of his name (jupiter-1), but a god
+      of the lower world is meant here, so it should not be used for
+      Jupiter. Ref as printed: Servius ad Aen. xi. 785.
+
+  - id: consentes-1
+    passage: "Consentes"
+    volume: smith-1
+    pages: [844]
+    topics: [other]
+    says: >-
+      The Consentes Dii were twelve Etruscan gods who formed the council
+      of Jupiter. According to Seneca a yet higher council of nameless
+      gods stood above them, whom Jupiter consulted when he meant to
+      announce great calamities or changes to mankind by his lightnings.
+    quotes:
+      - text: "who formed the council of Jupiter"
+        page: 844
+      - text: "whom Jupiter consulted when he intended to announce to mankind great calamities or changes by his lightnings"
+        page: 844
+    names: ["Jupiter", "Consentes Dii"]
+    note: >-
+      Etruscan belief, not Roman; Smith thinks these twelve distinct from
+      the twelve great gods of the Greeks and Romans. Ref as printed:
+      Seneca, Quaest. Nat. ii. 41.
+
+  - id: novensiles-1
+    passage: "Novensiles"
+    volume: smith-2
+    pages: [1225]
+    topics: [other]
+    says: >-
+      Some said that the Novensiles were nine gods to whom Jupiter gave
+      permission to hurl his lightnings.
+    quotes:
+      - text: "were nine gods, to whom Jupiter gave permission to hurl his lightnings"
+        page: 1225
+    names: ["Jupiter", "Novensiles"]
+    note: >-
+      Smith: this may have applied to the Etruscan religion but appears
+      nowhere in the Roman one. Refs as printed: Arnob. iii. 38, 39; Plin.
+      H. N. ii. 52.
+
+  - id: tellus-1
+    passage: "Tellus"
+    volume: smith-3
+    pages: [1005]
+    topics: [domains, worship]
+    says: >-
+      The earth-goddess Tellus is often mentioned in contrast with
+      Jupiter, the god of heaven. In an oath by Tellus people stretched
+      their hands downward, just as they turned them upwards in swearing
+      by Jupiter.
+    quotes:
+      - text: "often mentioned in contrast with Jupiter, the god of heaven"
+        page: 1005
+      - text: "just as they turned them upwards in swearing by Jupiter"
+        page: 1005
+    names: ["Jupiter", "Tellus"]
+    note: >-
+      Refs as printed: Varro, de Re Rust. i. 1, 15; Macrob. Sat. iii. 9;
+      Liv. viii. 9, x. 29.
+
+silent:
+  - topic: birth
+    how: "The article Jupiter was read whole and tells nothing of his birth or childhood; no hit in the article of a Roman figure does. The Greek story stands under Zeus."
