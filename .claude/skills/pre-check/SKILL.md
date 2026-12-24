@@ -37,7 +37,7 @@ A statement is a sentence, a domain (`domain:<id>`), a symbol or a relative.
 1. Read the sentence. Then read the cited passage in its context: enough before and after to know who "he" is, who speaks, and whether the speaker can be believed in the story.
 2. Give the verdict.
    - `supported`: the cited lines say all of it, every name, relation, action, number and qualifier, in the same strength.
-   - `partly`: they say some of it, or less strongly, or only by implication, or who is meant rests on something outside them. A name that stands only in the chapter heading or in the next stanza is outside them.
+   - `partly`: they say some of it, or less strongly, or only by implication, or who is meant rests on something outside them. A name that stands only in the chapter heading or in the next stanza is outside them. A pronoun or a title passes if a neighbouring sentence of the page cites the lines of the same scene that name the person; a sentence of the summary and a relative stand alone.
    - `not-supported`: they do not say it, or say something else.
 
    Every verdict but the first has a `note`: which words are not carried, and what the passage does say.
