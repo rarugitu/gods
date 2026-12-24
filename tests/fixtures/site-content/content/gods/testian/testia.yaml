@@ -43,6 +43,19 @@ summary:
         pages: [1]
         quotes:
           - text: Testia his sister counted the trials, and none was lost.
+  # The draft that leads to a public glossary entry: the entry must not lead
+  # back to it on the public site.
+  - id: s2
+    text:
+      en: Her brother keeps the lamp on the [[glossary:mock-mountain|Mock Mountain]].
+    cites:
+      - source: testament
+        work: trials
+        passage: "1"
+        volume: testament-1
+        pages: [1]
+        quotes:
+          - text: he kept the lamp of trials upon the Mock Mountain
 
 notKnown: [original, otherNames, symbols, myths, variants, rites]
 

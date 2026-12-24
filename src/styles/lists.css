@@ -8,8 +8,23 @@
   display: none !important;
 }
 
-/* What waits for its script keeps its place, so that nothing moves when it
-   shows. Without scripts it takes no room. */
+/* A form that waits for its script keeps its place, so that nothing moves
+   when it shows. In the same place stands the sentence that says why there is
+   no form. The script hides it; when the script does not come, it shows after
+   a moment. Without scripts it shows at once, and the form takes no room. */
+.scripted {
+  display: grid;
+}
+
+.scripted > * {
+  grid-area: 1 / 1;
+  min-width: 0;
+}
+
+.scripted > [data-without] {
+  align-self: start;
+}
+
 @media (scripting: enabled) {
   .filters[hidden],
   .search-form[hidden] {
@@ -18,7 +33,17 @@
   }
 
   [data-without] {
-    display: none;
+    animation: script-missing 0s 2s both;
+  }
+}
+
+@keyframes script-missing {
+  from {
+    visibility: hidden;
+  }
+
+  to {
+    visibility: visible;
   }
 }
 

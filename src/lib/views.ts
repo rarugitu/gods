@@ -42,6 +42,9 @@ import type {
 } from "../../tools/lib/content.ts";
 import type { ServedImage } from "../../tools/lib/images.ts";
 import type { SiteState } from "../../tools/lib/site.ts";
+import { fillIn } from "../../tools/lib/sources-page.ts";
+import type { SourcesPage } from "../../tools/lib/sources-page.ts";
+import type { SourcesView } from "../../tools/lib/sources-view.ts";
 import { imageOf, isReady, shortfalls, visibility } from "./visibility.ts";
 import type { Shortfall, Visibility } from "./visibility.ts";
 
@@ -696,6 +699,44 @@ export function plainView(
 }
 
 // ---------------------------------------------------------------------------
+// The page of the sources
+
+export interface SourcesPageView extends SourcesView {
+  readonly title: string;
+  readonly drafts: readonly DraftNotice[];
+}
+
+/** `died` is the interface text that says when a person died: "died {year}". */
+export function sourcesPageView(
+  doc: SourcesPage,
+  options: ViewOptions,
+  words: { readonly died: string },
+): SourcesPageView {
+  const builder = new PageBuilder(options);
+  const title = builder.text(doc.title);
+  builder.showable(doc, title);
+  const view = doc.views[options.lang];
+  if (view === undefined) {
+    throw new Error(`${doc.key} has no "${options.lang}" version`);
+  }
+  return {
+    ...view,
+    title,
+    groups: view.groups.map((group) => ({
+      ...group,
+      sources: group.sources.map((source) => ({
+        ...source,
+        translator: source.translator.replace(
+          /\((\d{4})\)/g,
+          (_, year: string) => `(${fillIn(words.died, { year })})`,
+        ),
+      })),
+    })),
+    drafts: builder.drafts,
+  };
+}
+
+// ---------------------------------------------------------------------------
 // Lists
 
 export interface ListedPage {
@@ -791,13 +832,6 @@ export interface GlossaryEntryView {
   /** What keeps the entry off the public site; null when it is ready. */
   readonly draft: DraftNotice | null;
 }
-
-/**
- * Ids the layout uses in every page. An entry's id is the fragment of its
- * address, so it must not be one of them. The other ids of the templates
- * hold a "_", which an id of the content never does.
- */
-export const RESERVED_IDS: readonly string[] = ["main"];
 
 /** A page or an entry that leads to an entry. */
 export interface UseView {
@@ -911,11 +945,6 @@ export function glossaryView(
   const { model } = options;
   const uses = glossaryUses(options);
   const views = entries.map((doc): GlossaryEntryView => {
-    if (RESERVED_IDS.includes(doc.id)) {
-      throw new Error(
-        `${doc.sourceFile}: the page uses the id "${doc.id}" itself; give the entry another id`,
-      );
-    }
     const term = builder.text(doc.term);
     builder.showable(doc, term);
     const kind = model.glossaryKinds.find((item) => item.id === doc.kind);

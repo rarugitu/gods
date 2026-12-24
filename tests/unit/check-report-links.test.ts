@@ -74,7 +74,7 @@ test("a site whose every page has its own link passes", () => {
   assert.deepEqual(
     check({
       "index.html": page("en", linkTo("en", "/")),
-      "404.html": page("en", linkTo("en", null)),
+      "404.html": page("en", linkTo("en", null), linkTo("pl", null)),
       "en/index.html": page("en", linkTo("en", "/en/"), "https://example.org/"),
       "pl/a/index.html": page("pl", linkTo("pl", "/pl/a/")),
     }),
@@ -101,8 +101,17 @@ test("a page without a link, with two, or with that of another page fails", () =
       `${String(expected)}: ${problems.join(" | ")}`,
     );
   }
-  assert.match(
-    check({ "404.html": page("en", linkTo("en", "/404/")) })[0] ?? "",
-    /not none$/,
-  );
+});
+
+test('"not found" has a link for each language, and none names an address', () => {
+  const [en, pl] = [linkTo("en", null), linkTo("pl", null)];
+  const cases: readonly (readonly [string, RegExp])[] = [
+    [page("en", en), /has 1 links .*, not one for each language/],
+    [page("en", en, en), /does not name the language of the part \(pl\)/],
+    [page("en", pl, en), /does not name the language of the part \(en\)/],
+    [page("en", linkTo("en", "/404/"), pl), /not none$/],
+  ];
+  for (const [html, expected] of cases) {
+    assert.match(check({ "404.html": html })[0] ?? "", expected);
+  }
 });

@@ -10,6 +10,7 @@
 //   [data-item]            an item, with `data-<filter>`: its values, spaced
 //   [data-group]           a part of the list, hidden when nothing in it fits
 //   [data-none]            what to say when nothing fits
+//   [data-without]         words for a page whose script does not run
 import { followAddress, readAddress, writeAddress } from "./address.js";
 
 /** Two changes of one filter within this time are one step for Back. */
@@ -88,7 +89,8 @@ function start(form) {
     }
   };
 
-  let last = { filter: undefined, time: 0 };
+  const nothing = { filter: undefined, time: 0 };
+  let last = nothing;
   form.addEventListener("change", (event) => {
     const time = Date.now();
     // The arrow keys can run through the choices of a closed list.
@@ -103,6 +105,7 @@ function start(form) {
   });
   form.addEventListener("reset", (event) => {
     event.preventDefault();
+    last = nothing;
     for (const filter of filters) filter.value = "";
     show();
     writeAddress(Object.fromEntries(filters.map(({ name }) => [name, ""])), {
@@ -113,8 +116,13 @@ function start(form) {
   });
   form.addEventListener("submit", (event) => event.preventDefault());
   followAddress(() => {
+    // After Back the next change is a step of its own.
+    last = nothing;
     readFilters();
     show();
   });
   form.hidden = false;
+  for (const element of document.querySelectorAll("[data-without]")) {
+    element.hidden = true;
+  }
 }

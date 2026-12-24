@@ -86,10 +86,10 @@ Styles: `src/styles/lists.css`. Scripts: `public/scripts/`.
 | Menu | `Base.astro` | The list of all gods and the search, beside the site's name. Only when the build has these pages |
 | Card of a god | `GodCards.astro` | The artwork whole on the wall of its pantheon, then name, original form and domains. The name is the link, and the whole card can be clicked. The artwork is silent for a screen reader, because the name follows. An AI image says so here too |
 | List of all gods | `BrowsePage.astro` | One part per pantheon, in its colour. Two filters, pantheon and domain; each choice says how many gods it would show, and one that would show none cannot be chosen |
-| Search | `SearchPage.astro` | Results while typing: name, mythology, and the words where the text matched. Names come first, then other spellings, then facts and headings, then the text |
+| Search | `SearchPage.astro` | Results while typing: name, mythology, and the words where the text matched. Names come first, then other spellings, then the mythology, facts and headings, then the text |
 | Mythologies on the start page | `HomePage.astro` | One panel per pantheon with the names of its gods |
 
-- **Without scripts** the list is whole and has no filters; the search page has no form, but a sentence that says why and the links to the lists.
+- **Without scripts**, or when a script does not load, the list is whole. In the place of the filters and of the search field stands a sentence that says why they are not there, and the search page has the links to the lists.
 - **The filters and the searched words stand behind `#` in the address**, which a browser never sends to a server. A filtered list can be linked, and the Back button returns to it. The scripts store nothing.
 - **The index of the search** is one file per language, made by the build from the texts the pages show, and loaded when the reader first looks for something. The public build is checked word for word: the index holds nothing that its public pages do not.
 - **A word is found from its beginning.** Accents, capitals, ł, ø, þ and æ do not matter. There is no list of inflected forms.

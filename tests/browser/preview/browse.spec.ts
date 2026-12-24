@@ -119,6 +119,7 @@ for (const words of LANGUAGES) {
         words.groups,
       );
       await expect(page.locator("form")).toBeHidden();
+      await expect(page.locator("[data-without]")).toBeVisible();
       await expect(page.getByRole("combobox")).toHaveCount(0);
       await shown(page).first().click();
       await expect(page.getByRole("heading", { level: 1 })).toHaveText(
@@ -126,6 +127,73 @@ for (const words of LANGUAGES) {
       );
       await context.close();
     });
+  });
+}
+
+test("after Back a choice is a step of its own, however soon it comes", async ({
+  page,
+}) => {
+  // The clock stands still: every change comes within the second in which
+  // two changes of one filter are one step.
+  await page.clock.setFixedTime(new Date("2026-01-01T12:00:00Z"));
+  await page.goto("en/gods/");
+  const domain = page.getByRole("combobox", { name: "Domain" });
+  await domain.selectOption("lamps");
+  await domain.selectOption("trials");
+  await page.goBack();
+  await expect(domain).toHaveValue("");
+  await domain.selectOption("lamps");
+  await expect(shown(page)).toHaveCount(2);
+  await page.goBack();
+  await expect(page).toHaveURL(/en\/gods\/$/);
+  await expect(shown(page)).toHaveCount(5);
+  // The same after the button that clears the filters.
+  await domain.selectOption("lamps");
+  await page.getByRole("button", { name: "Clear filters" }).click();
+  await domain.selectOption("trials");
+  await page.goBack();
+  await expect(domain).toHaveValue("");
+  await expect(shown(page)).toHaveCount(5);
+});
+
+for (const { path, scripts, words } of [
+  {
+    path: "en/gods/",
+    scripts: ["browse.js", "address.js"],
+    words: "The filters need JavaScript.",
+  },
+  {
+    path: "pl/search/",
+    scripts: ["search.js", "search-match.js"],
+    words: "Wyszukiwarka działa w przeglądarce i wymaga JavaScriptu.",
+  },
+]) {
+  for (const script of scripts) {
+    test(`${path} says why there is no form when ${script} does not load`, async ({
+      page,
+    }) => {
+      await page.route(`**/scripts/${script}`, (route) => route.abort());
+      await page.goto(path);
+      const sentence = page.locator("[data-without]");
+      await expect(sentence).toContainText(words);
+      await expect(sentence).toBeVisible();
+      await expect(page.locator("main form")).toBeHidden();
+      // It stands in the place that is kept for the form.
+      const [room, own] = await Promise.all([
+        page.locator(".scripted").boundingBox(),
+        sentence.boundingBox(),
+      ]);
+      expect(own?.y).toBeCloseTo(room?.y ?? 0, 0);
+    });
+  }
+
+  test(`${path} never shows that sentence when its script runs`, async ({
+    page,
+  }) => {
+    await page.goto(path);
+    await expect(page.locator("main form")).toBeVisible();
+    await page.waitForTimeout(2200);
+    await expect(page.locator("[data-without]")).toBeHidden();
   });
 }
 
@@ -222,7 +290,7 @@ for (const width of [320, 390, 768, 1280]) {
     page,
   }) => {
     await page.setViewportSize({ width, height: 800 });
-    for (const path of ["pl/gods/", "pl/testian/", "pl/search/#q=lampa"]) {
+    for (const path of ["pl/gods/", "pl/testian/", "pl/search/"]) {
       // The script comes late: the place of the filters is kept free.
       await page.goto("about:blank");
       let release = () => {};
@@ -240,7 +308,7 @@ for (const width of [320, 390, 768, 1280]) {
       const before = await mark.boundingBox();
       release();
       await page.waitForLoadState("networkidle");
-      if (path === "pl/gods/") {
+      if (path !== "pl/testian/") {
         await expect(page.locator("form")).toBeVisible();
         expect((await mark.boundingBox())?.y).toBeCloseTo(before?.y ?? 0, 0);
       }

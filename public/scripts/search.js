@@ -10,7 +10,7 @@
 //   [data-results]         the list the results are put into
 //   template[data-result]  one result
 //   [data-lists]           the lists to use instead, hidden by results
-//   [data-without]         words for a page without scripts
+//   [data-without]         words for a page whose script does not run
 import { followAddress, readAddress, writeAddress } from "./address.js";
 import { find, prepare } from "./search-match.js";
 
@@ -133,12 +133,12 @@ function start(form) {
     writeAddress({ [NAME]: input.value.trim() }, { step: false });
     void show();
   });
-  for (const element of document.querySelectorAll("[data-without]")) {
-    element.hidden = true;
-  }
   followAddress(() => {
     input.value = readAddress(NAME);
     void show();
   });
   form.hidden = false;
+  for (const element of document.querySelectorAll("[data-without]")) {
+    element.hidden = true;
+  }
 }

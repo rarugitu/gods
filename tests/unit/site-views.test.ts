@@ -6,7 +6,6 @@ import { join } from "node:path";
 import { test } from "node:test";
 
 import {
-  RESERVED_IDS,
   isLongName,
   citationSegments,
   glossaryView,
@@ -20,6 +19,7 @@ import {
 import type { GodView, ViewOptions } from "../../src/lib/views.ts";
 import {
   ID_PATTERN,
+  RESERVED_IDS,
   allDocs,
   citationParts,
   citeLists,
@@ -538,7 +538,7 @@ test("the table of drafts has every file with its state in each language", () =>
   const rows = statusRows(model, "pl", allDocs(model), (doc) =>
     pathOf(doc, "pl"),
   );
-  assert.equal(rows.length, 16);
+  assert.equal(rows.length, 17);
   const row = (key: string) => {
     const found = rows.find((item) => item.key === key);
     assert.ok(found !== undefined, key);
@@ -662,6 +662,13 @@ test("an entry names the pages and the entries that lead to it", () => {
   for (const use of released) {
     assert.ok(publicPaths.has(use.split(": ")[1] ?? ""), use);
   }
+  // A draft leads to it as well, and is named in the draft preview only.
+  assert.ok(!released.some((use) => use.startsWith("Testia")));
+  assert.ok(
+    uses("draft", "en")["mock-mountain"]?.includes(
+      "Testia: /en/testian/testia/",
+    ),
+  );
   // Every reference is there in the draft, resolved for the language.
   const draft = uses("draft", "pl");
   assert.ok(

@@ -14,6 +14,7 @@ import {
   DATA_FILES,
   GLOSSARY_SEGMENT,
   IMAGES_DIR,
+  RESERVED_IDS,
   SOURCES_SEGMENT,
   YAML_EXTENSION,
   templateFieldFilled,
@@ -39,6 +40,7 @@ import type {
   LoadedPlainPage,
   PathSegment,
 } from "./content-schema.ts";
+import type { SourcesPage } from "./sources-page.ts";
 import { translatorsOf } from "./content-translators.ts";
 import {
   citables,
@@ -756,6 +758,13 @@ export function checkGlossaryEntry(
   entry: LoadedGlossaryEntry,
 ): void {
   const { add, lookup } = context;
+  if (RESERVED_IDS.includes(entry.id)) {
+    add(
+      "id",
+      ["id"],
+      `every page of the site uses the id "${entry.id}" itself, and an entry has its id as the fragment of its address; choose another id`,
+    );
+  }
   if (!lookup.glossaryKindIds.includes(entry.kind)) {
     add(
       "reference",
@@ -888,5 +897,13 @@ export function checkPlainPage(
         );
     }
   });
+  checkFlags(context, ["flags"], page.flags);
+}
+
+/** The flags of the Sources page; its texts were checked when it was read. */
+export function checkSourcesPage(
+  context: FileContext,
+  page: SourcesPage,
+): void {
   checkFlags(context, ["flags"], page.flags);
 }

@@ -98,7 +98,7 @@ const plain = here
         )}
         {sources !== undefined && (
           <li>
-            <a href={href(sources.path)}>{texts.sources.title}</a>
+            <a href={href(sources.path)}>{sources.sources.title[page.lang]}</a>
           </li>
         )}
         {plain.map((other) => (

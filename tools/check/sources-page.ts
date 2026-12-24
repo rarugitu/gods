@@ -5,7 +5,8 @@
 // It reads the page of every language in each built site and compares it with
 // the tables of SOURCES.md, row by row:
 //
-//   - every source is there once, in the order of the list, with its rank;
+//   - every source is there once, in the order of the list, with its rank,
+//     under the heading of its group and no other;
 //   - its title, translators with their years of death, language, year and
 //     pantheons are the cells of its row; in another language, the
 //     translations that content/data/sources-page.yaml has under those cells;
@@ -15,7 +16,7 @@
 //   - it names no year that is not in its row or one of the two limits.
 //
 // What an entry must say is worked out here, from the tables, and not by the
-// code that makes the page (src/lib/sources-view.ts): a mistake there is then
+// code that makes the page (tools/lib/sources-view.ts): a mistake there is then
 // a disagreement here.
 
 import { existsSync, readFileSync } from "node:fs";
@@ -29,6 +30,8 @@ import { basisYears } from "../lib/sources-page.ts";
 import type { SourcesPage } from "../lib/sources-page.ts";
 import { plainText } from "../lib/sources.ts";
 import type { Source } from "../lib/sources.ts";
+import { isPublic } from "./built-site.ts";
+import { isDirectory } from "./files.ts";
 import { decodeCharacterReferences } from "./html.ts";
 
 export interface SourcesPageCheckOptions {
@@ -85,6 +88,53 @@ export function readEntries(html: string): Entry[] {
     };
   });
 }
+
+/** The sources that stand under one heading. */
+interface Group {
+  readonly heading: string;
+  readonly ids: readonly string[];
+}
+
+/** The headings of a page that have sources under them, each with its sources. */
+export function readGroups(html: string): Group[] {
+  const groups: { heading: string; ids: string[] }[] = [
+    { heading: "", ids: [] },
+  ];
+  for (const found of html.matchAll(
+    /<h2\b[^>]*>([\s\S]*?)<\/h2>|<li\b[^>]*\bdata-source="([^"]*)"/g,
+  )) {
+    if (found[2] === undefined) {
+      groups.push({ heading: textOf(found[1] ?? ""), ids: [] });
+    } else {
+      groups.at(-1)?.ids.push(found[2]);
+    }
+  }
+  return groups.filter((group) => group.ids.length > 0);
+}
+
+/** The groups as the list has them: sources of one group that follow each other. */
+function expectedGroups(
+  model: ContentModel,
+  page: SourcesPage,
+  lang: string,
+): Group[] {
+  const groups: { id: string; heading: string; ids: string[] }[] = [];
+  for (const { id, group } of page.tables.sources) {
+    let last = groups.at(-1);
+    if (last?.id !== group) {
+      const label = model.sourceGroups.find((item) => item.id === group);
+      last = { id: group, heading: label?.label[lang] ?? "", ids: [] };
+      groups.push(last);
+    }
+    last.ids.push(id);
+  }
+  return groups;
+}
+
+const groupsText = (groups: readonly Group[]): string =>
+  groups
+    .map(({ heading, ids }) => `${JSON.stringify(heading)}: ${ids.join(", ")}`)
+    .join("; ") || "none";
 
 /** What the entry of a source must say in a language, straight from the tables. */
 function expectedFacts(
@@ -188,6 +238,13 @@ export function checkSourcesPageHtml(
       `the sources are not those of SOURCES.md in its order\n    page: ${shown || "none"}\n    list: ${wanted}`,
     );
   }
+  const under = groupsText(readGroups(html));
+  const groups = groupsText(expectedGroups(model, page, lang));
+  if (under !== groups) {
+    problems.push(
+      `the sources do not stand under the headings of their groups\n    page: ${under}\n    list: ${groups}`,
+    );
+  }
   for (const source of expected) {
     const entry = entries.find((item) => item.id === source.id);
     if (entry === undefined) continue;
@@ -233,12 +290,31 @@ export function checkSourcesPageHtml(
   return problems;
 }
 
-/** Checks the Sources page of every language in a built site. */
+/** True when a built site must have the page: it is a preview, or the page is public. */
+function hasSourcesPage(directory: string, model: ContentModel): boolean {
+  return (
+    isDirectory(join(directory, "preview")) ||
+    model.sourcesPage === null ||
+    isPublic(model, model.sourcesPage) ||
+    model.languages.some(({ code }) =>
+      existsSync(join(directory, code, "sources", "index.html")),
+    )
+  );
+}
+
+/**
+ * Checks the Sources page of every language in a built site. A preview always
+ * has it; the public site has it once its file is approved in every language,
+ * and before that it is no fault that the page is not there. (That it must not
+ * be there then is the business of tools/check/public-build.ts.)
+ */
 export function checkSourcesPage(
   directory: string,
   options: SourcesPageCheckOptions,
 ): string[] {
-  return options.model.languages.flatMap(({ code }) => {
+  const { model } = options;
+  if (!hasSourcesPage(directory, model)) return [];
+  return model.languages.flatMap(({ code }) => {
     const file = `${code}/sources/index.html`;
     const path = join(directory, file);
     if (!existsSync(path)) return [`${file}: the build has no such page`];
@@ -286,6 +362,12 @@ function main(argv: readonly string[]): number {
         `Sources page check: ${problems.length} disagreement(s) with docs/SOURCES.md in "${directory}":\n`,
       );
       for (const problem of problems) console.error(`${problem}\n`);
+      continue;
+    }
+    if (!hasSourcesPage(directory, model)) {
+      console.log(
+        `Sources page check: "${directory}" has no Sources page, and needs none: its file is not approved in every language.`,
+      );
       continue;
     }
     console.log(

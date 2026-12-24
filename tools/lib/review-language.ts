@@ -8,6 +8,8 @@ import {
   fingerprint,
   languagesOf,
   localise,
+  pathText,
+  textSites,
 } from "./content.ts";
 import type {
   ContentDoc,
@@ -147,6 +149,11 @@ function nameRows(
           rows.push(row(`Heading (block ${i + 1})`, block.text));
         }
       });
+      break;
+    case "sources-page":
+      for (const site of textSites(doc)) {
+        rows.push(row(code(pathText(site.path)), site.value));
+      }
       break;
     case "image":
       break;

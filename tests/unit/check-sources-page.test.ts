@@ -111,8 +111,22 @@ const PL: Row[] = [
   },
 ];
 
+/** The heading of the group that starts with a source. */
+const HEADINGS: Readonly<Record<string, string>> = {
+  testament: "Dawne dzieła w wydanych przekładach",
+  handbook: "Późniejsze opracowania",
+  fragmenta: "Dzieła w naszym przekładzie",
+};
+
 const pageOf = (rows: readonly Row[]): string =>
-  `<main><h1>Źródła</h1><p>W 1066 r.</p><ol>${rows.map((row, i) => entry(row, i + 1)).join("\n")}</ol><p>W 1492 r.</p></main>`;
+  `<main><h1>Źródła</h1><h2>Wstęp</h2><p>W 1066 r.</p><section><ol>${rows
+    .map((row, i) => {
+      const heading = HEADINGS[row.id];
+      return `${heading === undefined ? "" : `</ol></section><section><h2>${heading}</h2><ol>`}${entry(row, i + 1)}`;
+    })
+    .join(
+      "\n",
+    )}</ol></section><div><h2>Uwagi</h2><p>W 1492 r.</p></div></main>`;
 
 const PAGE = pageOf(PL);
 
@@ -174,6 +188,35 @@ test("every kind of disagreement is found", () => {
     assert.ok(
       problems.some((problem) => expected.test(problem)),
       `${what}: ${problems.join(" | ") || "not found"}`,
+    );
+  }
+});
+
+test("a wrong heading, or a source under that of another group, is found", () => {
+  const between = "</ol></section><section><h2>Późniejsze opracowania</h2><ol>";
+  assert.ok(PAGE.includes(between));
+  const cases: readonly (readonly [string, string])[] = [
+    ["every heading", PAGE.replace(/<h2>[^<]*<\/h2>/g, "<h2>X</h2>")],
+    ["one heading", PAGE.replace("Późniejsze opracowania", "Późne prace")],
+    ["no heading at all", PAGE.replace(/<h2>[^<]*<\/h2>/g, "")],
+    // `ballad` moves from the first group to the second …
+    [
+      "a source of the group before",
+      PAGE.replace(between, "").replace('<li id="ballad"', `${between}$&`),
+    ],
+    // … and `handbook` from the second to the first.
+    [
+      "a source of the group after",
+      PAGE.replace(between, "").replace('<li id="fragmenta"', `${between}$&`),
+    ],
+  ];
+  for (const [what, html] of cases) {
+    assert.notEqual(html, PAGE, what);
+    assert.ok(
+      checkSourcesPageHtml(html, "pl", options).some((problem) =>
+        /do not stand under the headings of their groups/.test(problem),
+      ),
+      what,
     );
   }
 });
@@ -296,6 +339,28 @@ test("what the file may not hold is an error", () => {
       `${from} → ${to}: ${problems.join("\n") || "no problem"}`,
     );
   }
+});
+
+test("no source takes an id that every page uses itself", () => {
+  const root = mkdtempSync(join(tmpdir(), "numina-sources-"));
+  temporary.push(root);
+  cpSync(FIXTURE, root, { recursive: true });
+  for (const [file, from, to] of [
+    [LIST, "`handbook`", "`main`"],
+    [DATA, "    handbook:\n", "    main:\n"],
+    ["content/data/sources.yaml", "\nhandbook:\n", "\nmain:\n"],
+  ] as const) {
+    const before = readFileSync(join(root, file), "utf8");
+    assert.ok(before.includes(from), file);
+    writeFileSync(join(root, file), before.replace(from, to));
+  }
+  const [problem, ...rest] = loadContent(root).problems.map(formatProblem);
+  assert.match(
+    problem ?? "",
+    /SOURCES\.md, line \d+, "main": every page of the site uses the id "main" itself/,
+  );
+  // What is left is the word that the content was not checked for it.
+  assert.equal(rest.length, 1);
 });
 
 test("years and people are read from the cells", () => {

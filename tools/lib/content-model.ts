@@ -27,6 +27,8 @@ import { translatorsOf } from "./content-translators.ts";
 import type { TranslatorPart } from "./content-translators.ts";
 import { formatProblem } from "./content-yaml.ts";
 import type { Problem } from "./content-yaml.ts";
+import { BROWSE_SEGMENT, SEARCH_SEGMENT } from "./search-index.ts";
+import { SOURCES_PAGE_KEY } from "./sources-page.ts";
 import type { SourcesPage } from "./sources-page.ts";
 
 // ---------------------------------------------------------------------------
@@ -128,7 +130,10 @@ export interface ContentModel {
   sourceLabels: SourceLabels[];
   /** The rows of docs/SOURCES.md, in ranked order. */
   sources: SourceInfo[];
-  /** The texts of the Sources page; null when the data has none, and the site no such page. */
+  /**
+   * The Sources page: a data file that is checked and approved like a page.
+   * Null when the data has none, and the site no such page.
+   */
   sourcesPage: SourcesPage | null;
   /** God and group pages by key: `<pantheon>/<id>`. */
   gods: Map<string, LoadedGodPage>;
@@ -174,10 +179,29 @@ export class ContentError extends Error {
   override name = "ContentError";
 }
 
-/** The first part of the address of the glossary; no pantheon may use it as its id. */
+/** The first part of the address of the glossary, after the language. */
 export const GLOSSARY_SEGMENT = "glossary";
 /** The same of the page that lists the sources (tools/lib/sources-page.ts). */
 export const SOURCES_SEGMENT = "sources";
+
+/**
+ * Ids the layout uses in every page (src/layouts/Base.astro). A glossary
+ * entry and a source have their id as the fragment of an address, so it must
+ * not be one of them. The other ids of the templates hold a "_", which an id
+ * of the content never does.
+ */
+export const RESERVED_IDS: readonly string[] = ["main"];
+
+/**
+ * The addresses of the pages the site makes itself, after the language, each
+ * with what stands there. No pantheon and no plain page may have such an id.
+ */
+export const OWN_ADDRESSES: ReadonlyMap<string, string> = new Map([
+  [GLOSSARY_SEGMENT, "the glossary"],
+  [SOURCES_SEGMENT, "the page of the sources"],
+  [BROWSE_SEGMENT, "the list of all gods"],
+  [SEARCH_SEGMENT, "the search"],
+]);
 
 export const DATA_DIR = "data";
 export const GODS_DIR = "gods";
@@ -218,7 +242,7 @@ export function pageKey(pantheon: string, id: string): string {
   return `${pantheon}/${id}`;
 }
 
-/** Finds a content file by key: `<pantheon>/<id>`, `glossary:<id>`, `image:<id>`, `page:<id>`. */
+/** Finds a content file by key: `<pantheon>/<id>`, `glossary:<id>`, `image:<id>`, `page:<id>`, `data:sources-page`. */
 export function docByKey(
   model: ContentModel,
   key: string,
@@ -229,16 +253,21 @@ export function docByKey(
     return model.images.get(key.slice("image:".length));
   if (key.startsWith("page:"))
     return model.plainPages.get(key.slice("page:".length));
+  if (key === SOURCES_PAGE_KEY) return model.sourcesPage ?? undefined;
   return model.gods.get(key);
 }
 
-/** Every content file of the model: pages, glossary entries, images, plain pages. */
+/**
+ * Every content file of the model that is checked and approved: pages,
+ * glossary entries, images, plain pages and the Sources page.
+ */
 export function allDocs(model: ContentModel): ContentDoc[] {
   return [
     ...model.gods.values(),
     ...model.glossary.values(),
     ...model.images.values(),
     ...model.plainPages.values(),
+    ...(model.sourcesPage === null ? [] : [model.sourcesPage]),
   ];
 }
 
@@ -295,8 +324,8 @@ export function missingLanguages(
 /**
  * The address of a file's page inside the site, without the site's address
  * prefix: `/<lang>/<pantheon>/<id>/` for a god or group page,
- * `/<lang>/glossary/#<id>` for a glossary entry, and for a plain page the
- * address of its place. Null for what has no address of its own (an image,
+ * `/<lang>/glossary/#<id>` for a glossary entry, for the Sources page its
+ * own address, and for a plain page the address of its place. Null for what has no address of its own (an image,
  * the "not found" page).
  */
 export function pathOf(doc: ContentDoc, lang: string): string | null {
@@ -310,6 +339,8 @@ export function pathOf(doc: ContentDoc, lang: string): string | null {
       if (doc.place === "pantheon") return `/${lang}/${doc.pantheon ?? ""}/`;
       if (doc.place === "page") return `/${lang}/${doc.id}/`;
       return null;
+    case "sources-page":
+      return `/${lang}/${SOURCES_SEGMENT}/`;
     case "image":
       return null;
   }
@@ -369,7 +400,12 @@ function ownPagePath(
 ): string | null | undefined {
   const { lang } = options;
   if (id === SOURCES_SEGMENT) {
-    return model.sourcesPage !== null ? `/${lang}/${SOURCES_SEGMENT}/` : null;
+    const page = model.sourcesPage;
+    return page !== null &&
+      languagesOf(model, page).includes(lang) &&
+      (options.isVisible === undefined || options.isVisible(page, lang))
+      ? pathOf(page, lang)
+      : null;
   }
   if (id === GLOSSARY_SEGMENT) {
     const shown = [...model.glossary.values()].some(

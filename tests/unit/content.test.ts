@@ -1850,6 +1850,23 @@ test("image records are checked", () => {
   );
 });
 
+test("no glossary entry takes an id that every page uses itself", () => {
+  const root = copyOfSample();
+  cpSync(
+    join(root, "content/glossary/mock-mountain.yaml"),
+    join(root, "content/glossary/main.yaml"),
+  );
+  edit(
+    root,
+    "content/glossary/main.yaml",
+    swap("id: mock-mountain\n", "id: main\n"),
+  );
+  assertOneProblem(
+    lines(loadContent(root)),
+    /^content\/glossary\/main\.yaml:2 id: every page of the site uses the id "main" itself/,
+  );
+});
+
 test("plain pages are checked", () => {
   const twoHomes = broken(
     "content/pages/about.yaml",
@@ -1873,6 +1890,26 @@ test("plain pages are checked", () => {
   assert.deepEqual(lines(loadContent(root)), [
     'content/pages/mockish.yaml:2 id: a page with the id "mockish" would have the address of a pantheon; choose another id',
   ]);
+
+  // The addresses of the pages the site makes itself.
+  for (const id of ["glossary", "sources", "gods", "search"]) {
+    const own = copyOfSample();
+    cpSync(
+      join(own, "content/pages/about.yaml"),
+      join(own, `content/pages/${id}.yaml`),
+    );
+    edit(own, `content/pages/${id}.yaml`, swap("id: about\n", `id: ${id}\n`));
+    assertOneProblem(
+      lines(loadContent(own)),
+      new RegExp(
+        `^content/pages/${id}\\.yaml:2 id: a page with the id "${id}" would have the address of the `,
+      ),
+    );
+    assertOneProblem(
+      broken("content/data/pantheons.yaml", swap("samplic:", `${id}:`)),
+      new RegExp(`"${id}" is the address of the .* and cannot be a pantheon$`),
+    );
+  }
 
   const heading = broken(
     "content/pages/home.yaml",
@@ -2115,6 +2152,7 @@ test("the code names no pantheon and no language", () => {
             name.startsWith("content") ||
             name.startsWith("review") ||
             name === "sources-page.ts" ||
+            name === "sources-view.ts" ||
             name === "scan-links.ts"),
       )
       .map((name) => join(folder, name)),
@@ -2123,6 +2161,7 @@ test("the code names no pantheon and no language", () => {
   for (const name of [
     "content-fingerprint.ts",
     "sources-page.ts",
+    "sources-view.ts",
     "review-parts.ts",
     "review-claims.ts",
     "review-language.ts",

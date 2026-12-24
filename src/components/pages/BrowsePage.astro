@@ -56,29 +56,36 @@ const filters = [
     src={href("/scripts/browse.js")}
   ></script>
   <h1>{texts.browse.title}</h1>
-  <form
-    class="filters"
-    aria-label={texts.browse.filters}
-    autocomplete="off"
-    data-filters
-    hidden
-  >
-    {filters.map((filter) => (
-      <p>
-        <label for={`filter_${filter.name}`}>{filter.label}</label>
-        <select id={`filter_${filter.name}`} name={filter.name}>
-          <option value="">{texts.browse.all}</option>
-          {filter.choices.map((choice) => (
-            <option value={choice.id}>{choice.label}</option>
-          ))}
-        </select>
-      </p>
-    ))}
-    <p class="filters-count" role="status" data-count={texts.browse.count}></p>
-    <button type="reset" hidden>
-      {texts.browse.clear}
-    </button>
-  </form>
+  <div class="scripted">
+    <p data-without>{texts.browse.without}</p>
+    <form
+      class="filters"
+      aria-label={texts.browse.filters}
+      autocomplete="off"
+      data-filters
+      hidden
+    >
+      {filters.map((filter) => (
+        <p>
+          <label for={`filter_${filter.name}`}>{filter.label}</label>
+          <select id={`filter_${filter.name}`} name={filter.name}>
+            <option value="">{texts.browse.all}</option>
+            {filter.choices.map((choice) => (
+              <option value={choice.id}>{choice.label}</option>
+            ))}
+          </select>
+        </p>
+      ))}
+      <p
+        class="filters-count"
+        role="status"
+        data-count={texts.browse.count}
+      ></p>
+      <button type="reset" hidden>
+        {texts.browse.clear}
+      </button>
+    </form>
+  </div>
   <p data-none hidden>
     {texts.browse.none}
   </p>

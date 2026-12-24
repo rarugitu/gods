@@ -24,6 +24,7 @@ import {
   checkGodPage,
   checkImage,
   checkPlainPage,
+  checkSourcesPage,
   checkTexts,
 } from "./content-checks.ts";
 import type { FileContext, Lookup } from "./content-checks.ts";
@@ -32,11 +33,10 @@ import {
   DATA_DIR,
   DATA_FILES,
   GLOSSARY_DIR,
-  GLOSSARY_SEGMENT,
   GODS_DIR,
   IMAGES_DIR,
+  OWN_ADDRESSES,
   PAGES_DIR,
-  SOURCES_SEGMENT,
   YAML_EXTENSION,
 } from "./content-model.ts";
 import type { ContentModel, LoadOptions, SourceInfo } from "./content-model.ts";
@@ -205,16 +205,23 @@ export function loadContent(options: string | LoadOptions = {}): ContentModel {
     problems,
   };
   const sourcesPageFile = `${contentDir}/${DATA_DIR}/${DATA_FILES.sourcesPage}`;
-  if (
+  const sourcesPageSource =
     problems.length === 0 &&
     given.sources === undefined &&
     existsSync(join(root, sourcesPageFile))
-  ) {
+      ? readYaml(
+          root,
+          sourcesPageFile,
+          problems,
+          given.texts?.get(sourcesPageFile),
+        )
+      : null;
+  if (sourcesPageSource !== null) {
     model.sourcesPage = readSourcesPage(
-      root,
-      sourcesPageFile,
+      sourcesPageSource,
       readFileSync(join(root, given.sourcesFile ?? "docs/SOURCES.md"), "utf8"),
       data,
+      model.defaultLanguage,
       problems,
     );
   }
@@ -459,12 +466,25 @@ export function loadContent(options: string | LoadOptions = {}): ContentModel {
     );
   }
 
+  if (sourcesPageSource !== null && model.sourcesPage !== null) {
+    // Its texts were checked when it was read: it has them in every language.
+    const page = model.sourcesPage;
+    const context: FileContext = {
+      model,
+      lookup,
+      doc: page,
+      source: sourcesPageSource,
+      add: adder(sourcesPageSource, problems),
+      homePantheon: null,
+    };
+    model.docLanguages.set(page.key, lookup.languageCodes);
+    checkSourcesPage(context, page);
+    checkStamps(context, lookup.languageCodes);
+    checkApprovals(context, lookup.languageCodes);
+  }
+
   // 3. Places that only one plain page can take, and addresses that clash.
   const taken = new Map<string, string>();
-  const ownPages = new Map([
-    [GLOSSARY_SEGMENT, "the glossary"],
-    [SOURCES_SEGMENT, "the page of the sources"],
-  ]);
   for (const pending of plainPages) {
     const page = pending.doc;
     const add = adder(pending.source, problems);
@@ -485,12 +505,12 @@ export function loadContent(options: string | LoadOptions = {}): ContentModel {
     taken.set(place, page.sourceFile);
     if (
       page.place === "page" &&
-      (lookup.pantheonIds.includes(page.id) || ownPages.has(page.id))
+      (lookup.pantheonIds.includes(page.id) || OWN_ADDRESSES.has(page.id))
     ) {
       add(
         "id",
         ["id"],
-        `a page with the id "${page.id}" would have the address of ${ownPages.get(page.id) ?? "a pantheon"}; choose another id`,
+        `a page with the id "${page.id}" would have the address of ${OWN_ADDRESSES.get(page.id) ?? "a pantheon"}; choose another id`,
       );
     }
   }

@@ -43,31 +43,33 @@ const lists = [
     src={href("/scripts/search.js")}
   ></script>
   <h1>{texts.search.title}</h1>
-  <p data-without>{texts.search.without}</p>
-  <form
-    class="search-form"
-    role="search"
-    autocomplete="off"
-    data-search
-    data-index={href(indexPath(page.lang))}
-    data-root={href("/")}
-    hidden
-  >
-    <label for="search_words">{texts.search.label}</label>
-    <input
-      id="search_words"
-      name="q"
-      type="search"
-      enterkeyhint="search"
-      spellcheck="false"
-      autocapitalize="off"
-      aria-describedby="search_hint"
-    />
-    <button type="submit">{texts.search.title}</button>
-    <p id="search_hint" class="muted">
-      {texts.search.hint}
-    </p>
-  </form>
+  <div class="scripted">
+    <p data-without>{texts.search.without}</p>
+    <form
+      class="search-form"
+      role="search"
+      autocomplete="off"
+      data-search
+      data-index={href(indexPath(page.lang))}
+      data-root={href("/")}
+      hidden
+    >
+      <label for="search_words">{texts.search.label}</label>
+      <input
+        id="search_words"
+        name="q"
+        type="search"
+        enterkeyhint="search"
+        spellcheck="false"
+        autocapitalize="off"
+        aria-describedby="search_hint"
+      />
+      <button type="submit">{texts.search.title}</button>
+      <p id="search_hint" class="muted">
+        {texts.search.hint}
+      </p>
+    </form>
+  </div>
   <p
     class="search-status"
     role="status"

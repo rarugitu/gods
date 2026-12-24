@@ -69,6 +69,8 @@ test("accents, capitals and the letters of the names are folded", () => {
     ["Þórr", "thorr"],
     ["Æsir Ǽ œ Ø ǫ", "aesir ae oe o o"],
     ["Iūnō", "iuno"],
+    ["Đuro Ħal ıldız", "duro hal ildiz"],
+    ["ðar Straße ſo", "dar strasse so"],
     // An accent written apart from its letter.
     ["o\u0301", "o"],
     ["O’er-throw!", "o er throw "],
@@ -151,4 +153,103 @@ test("of a long text a result shows the words around the match, uncut", () => {
 test("the language of a foreign name goes with its snippet", () => {
   assert.equal(find(index, "τεστος")[0]?.snippet?.lang, "grc");
   assert.equal(find(index, "trials")[0]?.snippet?.lang, "");
+});
+
+/** The names found in an index of its own, in their order. */
+const order = (query: string, ...entries: ReturnType<typeof entry>[]) =>
+  find(prepare(entries), query).map((result) => result.entry.name);
+
+test("a whole word comes before the beginning of one, in every kind of text", () => {
+  // The better page is always the later one: only its rank puts it first.
+  assert.deepEqual(order("lamp", entry("Lampyris"), entry("Old Lamp")), [
+    "Old Lamp",
+    "Lampyris",
+  ]);
+  for (const words of [
+    (text: string) => ({
+      names: [["", text, "la"]] as [[string, string, string]],
+    }),
+    (text: string) => ({ facts: [["Domains", text]] }),
+    (text: string) => ({ text: [["", text]] }),
+  ]) {
+    assert.deepEqual(
+      order("lamp", entry("A", words("lamps")), entry("B", words("a lamp"))),
+      ["B", "A"],
+    );
+  }
+});
+
+test("a page called exactly what was looked for comes first", () => {
+  assert.deepEqual(order("lamp", entry("Old Lamp"), entry("Lamp")), [
+    "Lamp",
+    "Old Lamp",
+  ]);
+  assert.deepEqual(
+    order("old lamp", entry("Old Lamp Oil"), entry("Old Lamp")),
+    ["Old Lamp", "Old Lamp Oil"],
+  );
+  // Another spelling that is exactly it comes after such a name, and before
+  // a name that only holds it.
+  assert.deepEqual(
+    order(
+      "lamp",
+      entry("Old Lamp"),
+      entry("Candle", { names: [["", "Lamp", "la"]] }),
+      entry("Lamp"),
+    ),
+    ["Lamp", "Candle", "Old Lamp"],
+  );
+});
+
+test("each kind of text ranks before the next, whatever the fit", () => {
+  assert.deepEqual(
+    order(
+      "lamp",
+      entry("Text", { text: [["", "a lamp"]] }),
+      entry("Fact", { facts: [["Domains", "lamps"]] }),
+      entry("Other", { names: [["", "old lamps", "la"]] }),
+      entry("Lamps"),
+    ),
+    ["Lamps", "Other", "Fact", "Text"],
+  );
+  // A heading counts as a fact.
+  assert.deepEqual(
+    order(
+      "lamp",
+      entry("Text", { text: [["", "a lamp"]] }),
+      entry("Heading", { text: [["The lamps", "Nothing."]] }),
+    ),
+    ["Heading", "Text"],
+  );
+});
+
+test("a page is found by its mythology, alone and beside other words", () => {
+  const about = ["Mock mythology"];
+  const entries = [
+    entry("Umbra", {
+      about,
+      facts: [["Domains", "Shade"]],
+      text: [["", "Umbra walks behind the lamp."]],
+    }),
+    entry("Lampyris", { text: [["", "Nothing."]] }),
+  ];
+  for (const query of [
+    "mock",
+    "mythology mock",
+    "umbra mock mythology",
+    "mock shade",
+  ]) {
+    assert.deepEqual(order(query, ...entries), ["Umbra"], query);
+  }
+  // The result names the mythology beside the name, so its snippet shows
+  // what else matched, or how the text begins.
+  const label = (query: string) => {
+    const snippet = find(prepare(entries), query)[0]?.snippet;
+    return [
+      snippet?.label,
+      snippet?.pieces.map((piece) => piece.text).join(""),
+    ];
+  };
+  assert.deepEqual(label("mock shade"), ["Domains", "Shade"]);
+  assert.deepEqual(label("mock"), ["", "Umbra walks behind the lamp."]);
 });

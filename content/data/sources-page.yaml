@@ -9,10 +9,18 @@
 #     the words of the cell. A cell that changes there needs a new entry here:
 #     the content check and every build stop until it has one.
 #
+# The file is checked, stamped and approved like a plain page, under the key
+# data:sources-page (section 10 there). The site shows the page only then.
+#
 # In a text: *title* for the title of a work, {{tag|words}} for words in
 # another language, {diedLimit} and {publishedLimit} for the two limits.
 
 writtenIn: en
+
+# The heading of the page and the name of the links to it.
+title:
+  en: Sources
+  pl: Źródła
 
 # The public-domain rule (docs/PRD.md, section 8). The owner decided on
 # 2026-12-23 that the list keeps these years when the legal limits move on

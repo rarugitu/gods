@@ -311,6 +311,7 @@ function pantheonOf(doc: ContentDoc): string | null {
     case "glossary":
       return doc.pantheons?.length === 1 ? (doc.pantheons[0] ?? null) : null;
     case "image":
+    case "sources-page":
       return null;
   }
 }

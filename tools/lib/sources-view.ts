@@ -1,24 +1,25 @@
-// What the Sources page shows, worked out before the template runs: the rows
-// of docs/SOURCES.md in their order, in the language of the page, each with
-// the basis on which it is in the public domain and the links to its scans.
+// What a reader of the Sources page sees, in one language: the texts of
+// content/data/sources-page.yaml with their values filled in, and between
+// them the rows of docs/SOURCES.md in their order, each with the basis on
+// which it is in the public domain and the links to its scans.
 //
-// Every word comes from SOURCES.md or from content/data/sources-page.yaml
-// (tools/lib/sources-page.ts). The built page is compared with SOURCES.md by
-// tools/check/sources-page.ts, which works its rows out without this module.
+// The loader works this out once (tools/lib/sources-page.ts), and everything
+// else reads it from there: the page prints it, and the fingerprint of the
+// file covers it. So whatever changes on the page, in this file, in
+// SOURCES.md or in the names of the groups and pantheons, makes an approval
+// stale. Only the labels of the facts are not in it: they are interface texts.
+//
+// The built page is compared with SOURCES.md by tools/check/sources-page.ts,
+// which works its rows out without this module.
+//
+// No pantheon, language or source is named here: they are data.
 
-import { parseInline } from "../../tools/lib/content.ts";
-import type { ContentModel, InlineNode } from "../../tools/lib/content.ts";
-import {
-  basisYears,
-  cellIn,
-  fillIn,
-  partsOf,
-} from "../../tools/lib/sources-page.ts";
-import type {
-  SourcesPage,
-  SourcesPageBlock,
-} from "../../tools/lib/sources-page.ts";
-import type { Source } from "../../tools/lib/sources.ts";
+import { parseInline } from "./content-inline.ts";
+import type { InlineNode } from "./content-inline.ts";
+import type { LangMap } from "./content-schema.ts";
+import { basisYears, cellIn, fillIn, partsOf } from "./sources-page.ts";
+import type { SourcesPageBlock, SourcesPageTexts } from "./sources-page.ts";
+import type { Source } from "./sources.ts";
 
 /** A piece of a text: `title` marks the title of a work, `lang` another language. */
 export interface TextPiece {
@@ -41,6 +42,7 @@ export interface SourceView {
   readonly id: string;
   readonly rank: number;
   readonly work: readonly TextPiece[];
+  /** Each person with the year of death: "A. Name (1900)". */
   readonly translator: string;
   readonly language: string;
   /** Null when SOURCES.md gives none. */
@@ -80,12 +82,19 @@ function pieces(
   });
 }
 
-/** `died` is the interface text that says when a person died: "died {year}". */
+/** The data the rows name by id or in the words of one language. */
+export interface SourcesViewContext {
+  readonly pantheons: readonly { readonly name: LangMap }[];
+  readonly sourceGroups: readonly {
+    readonly id: string;
+    readonly label: LangMap;
+  }[];
+}
+
 export function sourcesView(
-  model: ContentModel,
-  page: SourcesPage,
+  context: SourcesViewContext,
+  page: SourcesPageTexts,
   lang: string,
-  words: { readonly died: string },
 ): SourcesView {
   const limits = {
     diedLimit: page.limits.died,
@@ -115,7 +124,7 @@ export function sourcesView(
   const coversText = (cell: string): string => {
     const parts = partsOf(cell).map(
       (part) =>
-        model.pantheons.find(
+        context.pantheons.find(
           (pantheon) => pantheon.name[page.writtenIn] === part,
         )?.name[lang],
     );
@@ -144,10 +153,7 @@ export function sourcesView(
         cellIn(page, source.workMarkdown, lang),
         own && tag !== undefined && tag !== lang ? tag : undefined,
       ),
-      translator: cellIn(page, source.translator, lang).replace(
-        /\((\d{4})\)/g,
-        (_, year: string) => `(${fillIn(words.died, { year })})`,
-      ),
+      translator: cellIn(page, source.translator, lang),
       language: languages.map(languageName).join(", "),
       published: /[\p{L}\p{N}]/u.test(source.published)
         ? cellIn(page, source.published, lang)
@@ -186,7 +192,7 @@ export function sourcesView(
   for (const source of page.tables.sources) {
     let group = groups.at(-1);
     if (group?.id !== source.group) {
-      const label = model.sourceGroups.find(
+      const label = context.sourceGroups.find(
         (item) => item.id === source.group,
       )?.label;
       group = {
@@ -199,4 +205,9 @@ export function sourcesView(
     group.sources.push(view(source));
   }
   return { intro: blocks(page.intro), groups, notes: blocks(page.notes) };
+}
+
+/** The words of a text without its marks. */
+export function plainPieces(text: readonly TextPiece[]): string {
+  return text.map((piece) => piece.text).join("");
 }

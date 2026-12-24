@@ -310,6 +310,14 @@ export function visibleContent(
           claims: visibleClaims(block.claims, cover),
         })),
       };
+    case "sources-page":
+      return {
+        ...head,
+        title: inLanguage(doc.title, lang),
+        // As the page prints it, the rows of SOURCES.md included; as plain
+        // data, for the types of `Json`.
+        view: JSON.parse(JSON.stringify(doc.views[lang] ?? null)) as Json,
+      };
   }
 }
 

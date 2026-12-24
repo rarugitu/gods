@@ -3,7 +3,7 @@
 // error, the list of the sources, the ways between pages and entries, and the
 // page at a missing address.
 import { expect, test } from "@playwright/test";
-import type { Page } from "@playwright/test";
+import type { Locator, Page } from "@playwright/test";
 
 import { expectNoViolations } from "../a11y.ts";
 
@@ -34,12 +34,16 @@ test.describe("the footer", () => {
     );
   });
 
-  test("on a page of no language has the report link alone", async ({
+  test("on a page of no language has the report links alone", async ({
     page,
   }) => {
     await page.goto("no-such-page/");
     await expect(footer(page).getByRole("navigation")).toHaveCount(0);
-    await expect(footer(page).getByRole("link")).toHaveCount(1);
+    // One in each language of the site.
+    await expect(footer(page).getByRole("link")).toHaveText([
+      "Report an error on this page",
+      "Zgłoś błąd na tej stronie",
+    ]);
   });
 });
 
@@ -92,7 +96,23 @@ test("a page at a missing address says the words of the content", async ({
   // It cannot know the address, and its report asks for it.
   const report = page.getByRole("link", { name: "Report an error" });
   await expect(report).toHaveAccessibleDescription(/Please add to it/);
+  // The page speaks both languages, and so does the way to report an error.
+  const polish = page
+    .locator('footer [lang="pl"]')
+    .getByRole("link", { name: "Zgłoś błąd na tej stronie" });
+  await expect(polish).toHaveAccessibleDescription(/GitHub/);
+  const body =
+    new URL((await polish.getAttribute("href")) ?? "").searchParams.get(
+      "body",
+    ) ?? "";
+  expect(body).toContain("Język: Polski (pl)");
+  // The list of the draft banner follows its sentence as on any other page.
+  const gap = (locator: Locator) =>
+    locator.evaluate((list) => getComputedStyle(list).paddingLeft);
+  const here = await gap(page.locator(".draft-banner ul"));
   await expectNoViolations(page);
+  await page.goto("en/method/");
+  expect(here).toBe(await gap(page.locator(".draft-banner ul")));
 });
 
 test.describe("the list of the sources", () => {

@@ -79,6 +79,7 @@ const READY = [
   "image:testus-statue",
   "page:about",
   "page:home",
+  "data:sources-page",
 ];
 
 test("the fixture is sound", () => {
@@ -87,7 +88,7 @@ test("the fixture is sound", () => {
     model.languages.map((language) => language.code),
     ["en", "pl"],
   );
-  assert.equal(allDocs(model).length, 16);
+  assert.equal(allDocs(model).length, 17);
 });
 
 test("a file is ready when it is approved in every language, and its image too", () => {

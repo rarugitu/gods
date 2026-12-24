@@ -7,8 +7,11 @@
 // SOURCES.md has no translation any more, and the content check and every
 // build stop until it has one: the page cannot go on saying the old thing.
 //
-// `readSourcesPage` reads the file and reports everything that is wrong with
-// it. What the page shows is worked out in src/lib/sources-view.ts, and
+// The file is checked, stamped and approved like a plain page, under the key
+// `SOURCES_PAGE_KEY` (docs/CONTENT-FORMAT.md, section 10).
+//
+// `readSourcesPage` reports everything that is wrong with the file. What the
+// page shows is worked out in tools/lib/sources-view.ts, and
 // tools/check/sources-page.ts compares the built page with SOURCES.md.
 //
 // No pantheon, language or source is named here: they are data.
@@ -16,12 +19,24 @@
 import { z } from "zod";
 
 import { inlineToPlain, parseInline } from "./content-inline.ts";
-import { LANGUAGE_TAG_PATTERN } from "./content-schema.ts";
-import type { LangMap, PathSegment } from "./content-schema.ts";
-import { adder, checkShape, listOf, readYaml } from "./content-yaml.ts";
-import type { Problem } from "./content-yaml.ts";
+import { RESERVED_IDS } from "./content-model.ts";
+import {
+  ApprovalSchema,
+  FlagSchema,
+  LANGUAGE_TAG_PATTERN,
+  StampSchema,
+} from "./content-schema.ts";
+import type { LangMap, Loaded, PathSegment } from "./content-schema.ts";
+import { adder, checkShape, listOf } from "./content-yaml.ts";
+import type { Problem, YamlSource } from "./content-yaml.ts";
+import { sourcesView } from "./sources-view.ts";
+import type { SourcesView } from "./sources-view.ts";
 import { parseSources, plainText } from "./sources.ts";
 import type { Source, SourcesFile } from "./sources.ts";
+
+/** The id of the file among the data files, and its key among all content. */
+export const SOURCES_PAGE_ID = "sources-page";
+export const SOURCES_PAGE_KEY = `data:${SOURCES_PAGE_ID}`;
 
 const line = z
   .string()
@@ -35,6 +50,8 @@ const block = z.strictObject({
 });
 
 export const SourcesPageFileSchema = z.strictObject({
+  /** The heading of the page, and the name of every link to it. */
+  title: langLines,
   /** The language SOURCES.md is written in. */
   writtenIn: line,
   /** The last years the public-domain rule allows (docs/PRD.md, section 8). */
@@ -62,15 +79,27 @@ export const SourcesPageFileSchema = z.strictObject({
   ),
   /** The translations of the other cells of its tables, by the words there. */
   cells: z.record(z.string(), langLines),
+  flags: z.array(FlagSchema).min(1).optional(),
+  checked: z.record(z.string(), StampSchema).optional(),
+  approvals: z.record(z.string(), ApprovalSchema).optional(),
 });
 
 export type SourcesPageFile = z.infer<typeof SourcesPageFileSchema>;
 export type SourcesPageBlock = SourcesPageFile["intro"][number];
 
-export interface SourcesPage extends SourcesPageFile {
+/** The texts of the file with the tables they belong to. */
+export interface SourcesPageTexts extends SourcesPageFile {
   /** The tables of SOURCES.md. */
   readonly tables: SourcesFile;
 }
+
+/** The file as the loader returns it. */
+export type SourcesPage = SourcesPageTexts &
+  Loaded<"sources-page"> & {
+    id: string;
+    /** What a reader sees between the header and the footer, by language. */
+    views: Record<string, SourcesView>;
+  };
 
 /** What a text of `basis`, `intro` and `notes` may name in braces. */
 export const LIMIT_VALUES = ["diedLimit", "publishedLimit"] as const;
@@ -185,6 +214,10 @@ const namesInBraces = (text: string): string[] =>
 export interface SourcesPageContext {
   readonly languages: readonly { readonly code: string }[];
   readonly pantheons: readonly { readonly name: LangMap }[];
+  readonly sourceGroups: readonly {
+    readonly id: string;
+    readonly label: LangMap;
+  }[];
   readonly foreignLanguages: readonly { readonly id: string }[];
   readonly sourceLabels: readonly {
     readonly id: string;
@@ -195,17 +228,17 @@ export interface SourcesPageContext {
 
 /**
  * Reads the texts of the Sources page and compares them with SOURCES.md.
- * Everything that is wrong is added to `problems`; null when the file cannot
- * be used at all.
+ * Everything that is wrong is added to `problems`, and then there is no page.
+ * Flags, stamps and approvals are checked with those of the other files.
  */
 export function readSourcesPage(
-  root: string,
-  file: string,
+  source: YamlSource,
   sourcesMarkdown: string,
   context: SourcesPageContext,
+  defaultLanguage: string,
   problems: Problem[],
 ): SourcesPage | null {
-  const source = readYaml(root, file, problems);
+  const before = problems.length;
   const add = adder(source, problems);
   const data = checkShape(SourcesPageFileSchema, source, add);
   if (data === undefined) return null;
@@ -309,7 +342,8 @@ export function readSourcesPage(
     }
   };
 
-  // The texts before and after the list, and the basis.
+  // The title, the texts before and after the list, and the basis.
+  prose(["title"], data.title, []);
   for (const part of ["intro", "notes"] as const) {
     data[part].forEach((item, i) => {
       if (item.title !== undefined) prose([part, i, "title"], item.title, []);
@@ -334,6 +368,13 @@ export function readSourcesPage(
   // Every source passes the rule by the years of its own row.
   for (const item of tables.sources) {
     const at = `SOURCES.md, line ${item.line}, "${item.id}"`;
+    if (RESERVED_IDS.includes(item.id)) {
+      add(
+        "id",
+        [],
+        `${at}: every page of the site uses the id "${item.id}" itself, and a source has its id as the fragment of its address; choose another id`,
+      );
+    }
     if (basisYears(item) === null && data.basis.own[item.id] === undefined) {
       add(
         "rule",
@@ -469,11 +510,27 @@ export function readSourcesPage(
       }
     }
   }
-  return { ...data, tables };
+  if (problems.length > before) return null;
+  const texts: SourcesPageTexts = { ...data, tables };
+  return {
+    ...texts,
+    fileType: "sources-page",
+    id: SOURCES_PAGE_ID,
+    key: SOURCES_PAGE_KEY,
+    sourceFile: source.file,
+    defaultLanguage,
+    views: Object.fromEntries(
+      codes.map((code) => [code, sourcesView(context, texts, code)]),
+    ),
+  };
 }
 
 /** A cell in a language: as it stands, or its translation where it needs one. */
-export function cellIn(page: SourcesPage, cell: string, lang: string): string {
+export function cellIn(
+  page: SourcesPageTexts,
+  cell: string,
+  lang: string,
+): string {
   if (lang === page.writtenIn) return cell;
   return page.cells[cell]?.[lang] ?? cell;
 }

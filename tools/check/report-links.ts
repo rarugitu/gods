@@ -5,7 +5,8 @@
 // On every page of a built site there is exactly one link to the page that
 // takes error reports (`issues` in site.config.json), and the report it fills
 // in names the public address of that very page and its language. "Not found"
-// is served at any missing address, so its report names no address.
+// is served at any missing address and speaks every language of the site: it
+// has one link for each language, and its reports name no address.
 //
 // The "coming soon" site has no such link, and is not for this check.
 
@@ -52,47 +53,57 @@ export function checkReportLinks(options: ReportLinkOptions): {
         ? [{ href, url, line: element.line }]
         : [];
     });
-    const [link] = links;
-    if (link === undefined || links.length > 1) {
-      report(`has ${links.length} links that report an error, not one`);
-      continue;
-    }
+    const notFound = file === "404.html";
     const code = elements
       .find((element) => element.name === "html")
       ?.attributes.get("lang");
-    const language = languages.find((item) => item.code === code);
-    const title = link.url.searchParams.get("title") ?? "";
-    const lines = (link.url.searchParams.get("body") ?? "").split("\n");
-    if (title.trim() === "") {
-      report("the report has no title", link.href, link.line);
-    }
-    if (
-      language === undefined ||
-      !lines.some((line) =>
-        line.endsWith(`${language.name} (${language.code})`),
-      )
-    ) {
+    // The language of the page comes first, then the others in their order.
+    const own = languages.find((item) => item.code === code);
+    const expected = notFound
+      ? [own, ...languages.filter((item) => item !== own)]
+      : [own];
+    if (links.length !== expected.length) {
       report(
-        `the report does not name the language of the page (${code ?? "none"})`,
-        link.href,
-        link.line,
+        `has ${links.length} links that report an error, not ${notFound ? "one for each language" : "one"}`,
       );
+      continue;
     }
-    const own = absoluteUrl(config, "/");
-    const named = lines.flatMap((line) =>
-      line.split(" ").filter((word) => word.startsWith(own)),
-    );
-    const expected =
-      file === "404.html"
-        ? []
-        : [absoluteUrl(config, `/${file.replace(/(^|\/)index\.html$/, "$1")}`)];
-    if (named.join(" ") !== expected.join(" ")) {
-      report(
-        `the report names ${named.join(" ") || "no address"}, not ${expected.join(" ") || "none"}`,
-        link.href,
-        link.line,
-      );
-    }
+    const site = absoluteUrl(config, "/");
+    const address = notFound
+      ? ""
+      : absoluteUrl(config, `/${file.replace(/(^|\/)index\.html$/, "$1")}`);
+    links.forEach((link, i) => {
+      const language = expected[i];
+      const title = link.url.searchParams.get("title") ?? "";
+      const lines = (link.url.searchParams.get("body") ?? "").split("\n");
+      if (title.trim() === "") {
+        report("the report has no title", link.href, link.line);
+      }
+      if (
+        language === undefined ||
+        !lines.some((line) =>
+          line.endsWith(`${language.name} (${language.code})`),
+        )
+      ) {
+        report(
+          `the report does not name the language of the ${notFound ? "part" : "page"} (${language?.code ?? code ?? "none"})`,
+          link.href,
+          link.line,
+        );
+      }
+      const named = lines
+        .flatMap((line) =>
+          line.split(" ").filter((word) => word.startsWith(site)),
+        )
+        .join(" ");
+      if (named !== address) {
+        report(
+          `the report names ${named || "no address"}, not ${address || "none"}`,
+          link.href,
+          link.line,
+        );
+      }
+    });
   }
   return { problems: problems.sort(compareProblems), pages: pages.length };
 }

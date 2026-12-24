@@ -44,9 +44,8 @@ const InterfaceTextsSchema = z.strictObject({
     usedOn: text,
     usedIn: text,
   }),
-  /** The labels of the Sources page. Its texts are content/data/sources-page.yaml. */
+  /** The labels of the Sources page. Its title and its texts are content/data/sources-page.yaml. */
   sources: z.strictObject({
-    title: text,
     translator: text,
     died: textWith("{year}"),
     language: text,
@@ -83,6 +82,8 @@ const InterfaceTextsSchema = z.strictObject({
     clear: text,
     count: textWith("{shown}", "{total}"),
     none: text,
+    /** In the place of the filters when their script does not run. */
+    without: text,
   }),
   search: z.strictObject({
     title: text,
@@ -162,6 +163,7 @@ const InterfaceTextsSchema = z.strictObject({
       glossary: text,
       image: text,
       "plain-page": text,
+      "sources-page": text,
     }),
   }),
 });

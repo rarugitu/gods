@@ -11,8 +11,11 @@
 //   released     public build, released: true    approved pages only
 //   intro-only   public build, released: true, of the fixture with an
 //                approved introduction to a pantheon that has no public page
+//   sources-unapproved   the same, but the page of the sources is approved in
+//                English only: it is not there, and nothing leads to it
 //   draft        draft build of the fixture with one stale approval laid
-//                over it: every page, the banner exactly on the drafts
+//                over it, and that page of the sources: every page, the
+//                banner exactly on the drafts
 //
 // and builds that must FAIL: a public build of content with a stale
 // approval, one of content approved by the checks whose translation no
@@ -181,6 +184,9 @@ const DRAFT_BANNERS: Readonly<Record<string, readonly string[]>> = {
   // The introduction of the pantheon is not approved.
   "en/testian/index.html": ["en:unapproved", "pl:unapproved"],
   "pl/testian/index.html": ["en:unapproved", "pl:unapproved"],
+  // The page of the sources, approved in English only (`englishSourcesOnly`).
+  "en/sources/index.html": ["pl:unapproved"],
+  "pl/sources/index.html": ["pl:unapproved"],
 };
 
 /** A text inside the image files of the fixture. No built file may hold it. */
@@ -320,6 +326,13 @@ const INTRO_ONLY_LINKS = [
   "/pl/sources/",
   "/pl/glossary/",
 ];
+/** Texts of the page of the sources that stand nowhere else in the fixture. */
+const SOURCES_WORDS = [
+  "They are listed because of the invented limits",
+  "Są na liście ze względu na zmyślone granice",
+  "This basis has words of its own",
+  "A note on titles",
+];
 /** The heading of the list and the words the draft preview has for an empty one. */
 const EMPTY_LIST_WORDS = [
   "Mockish gods",
@@ -385,6 +398,18 @@ function fixtureCopy(name: string, change: (root: string) => void): string {
   cpSync(FIXTURE, root, { recursive: true });
   change(root);
   return root;
+}
+
+/** Takes the Polish approval of the page of the sources out of a copy. */
+function englishSourcesOnly(root: string): void {
+  const path = join(root, "content", "data", "sources-page.yaml");
+  const text = readFileSync(path, "utf8");
+  const changed = text.replace(
+    /(\napprovals:\n {2}en:\n(?: {4}.*\n)+) {2}pl:\n(?: {4}.*\n)+/,
+    "$1",
+  );
+  if (changed === text) throw new Error(`nothing to take out of ${path}`);
+  writeFileSync(path, changed);
 }
 
 // ---------------------------------------------------------------------------
@@ -774,10 +799,95 @@ async function main(): Promise<number> {
     );
   }
 
+  // (b3) After the release, with a page of the sources that is not approved
+  // in every language: its texts are like those of any other page.
+  console.log(
+    "\nPublic build, released: true, whose page of the sources is approved in English only",
+  );
+  const sourcesRoot = fixtureCopy("sources-unapproved", (root) => {
+    cpSync(INTRO_OVERLAY, root, { recursive: true });
+    englishSourcesOnly(root);
+  });
+  const noSources = build("sources-unapproved", {
+    released: "true",
+    contentRoot: sourcesRoot,
+  });
+  findings.group("it builds", built(noSources));
+  const sourcesModel = loadContent(sourcesRoot);
+  if (noSources.status === 0) {
+    const directory = noSources.directory;
+    findings.group("it has every other page, and not that one", [
+      ...sameList(
+        "page",
+        filesOf(directory).pages,
+        INTRO_ONLY_PAGES.filter((page) => !page.includes("/sources/")),
+      ),
+      ...filesWith(directory, SOURCES_WORDS),
+    ]);
+    findings.group(
+      "nothing leads to it: no link in the footer, on the start page or in a text",
+      filesOf(directory).pages.flatMap((file) =>
+        scanHtml(readFileSync(join(directory, file), "utf8"))
+          .filter((element) =>
+            /\/sources\//.test(element.attributes.get("href") ?? ""),
+          )
+          .map((element) => `${directory}/${file}:${element.line} links to it`),
+      ),
+    );
+    findings.group(
+      "a reference to it is plain words",
+      decodeCharacterReferences(
+        readFileSync(join(directory, "404.html"), "utf8"),
+      ).includes("has no page here; it has its sources and ")
+        ? []
+        : [`${directory}/404.html does not say "its sources" as plain text`],
+    );
+    findings.group("the generic rules hold", [
+      ...builtProblems(
+        directory,
+        (
+          await checkReleased(
+            directory,
+            sourcesModel,
+            publicCheckOptions(sourcesModel),
+          )
+        ).problems,
+      ),
+      ...checkSourcesPage(directory, {
+        model: sourcesModel,
+        died: diedWords(sourcesModel),
+      }),
+      ...linksAndRequests(directory),
+    ]);
+  }
+  if (introOnly.status === 0) {
+    // The same site with the page still in it is a leak.
+    const leaks = (
+      await checkReleased(
+        introOnly.directory,
+        sourcesModel,
+        publicCheckOptions(sourcesModel),
+      )
+    ).problems.filter(({ file }) => file?.includes("/sources/"));
+    findings.group("a build that has the page all the same is refused", [
+      ...(leaks.some(({ message }) => message.includes("data:sources-page"))
+        ? []
+        : ["its texts are not found"]),
+      ...["en", "pl"]
+        .filter(
+          (lang) => !leaks.some(({ file }) => file?.startsWith(`${lang}/`)),
+        )
+        .map((lang) => `the page in "${lang}" is not found`),
+    ]);
+  }
+
   // (c) The draft build, of the fixture with a stale approval.
-  console.log("\nDraft build (NUMINA_BUILD=draft), with one stale approval");
+  console.log(
+    "\nDraft build (NUMINA_BUILD=draft), with one stale approval and one missing",
+  );
   const staleRoot = fixtureCopy("stale", (root) => {
     cpSync(STALE_OVERLAY, root, { recursive: true });
+    englishSourcesOnly(root);
   });
   const draft = build("draft", { mode: "draft", contentRoot: staleRoot });
   findings.group("it builds", built(draft));

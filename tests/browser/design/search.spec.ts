@@ -44,6 +44,11 @@ const SEARCHES: Readonly<Record<string, readonly TestSearch[]>> = {
     { words: "thunder", finds: "greek/zeus/", marks: "Thunder" },
     { words: "magic", finds: "norse/odin/", marks: "Magic" },
     { words: "ravens", finds: "norse/odin/", marks: "ravens" },
+    // The mythology, alone and beside a name or a word of the text.
+    { words: "norse", finds: "norse/odin/" },
+    { words: "greek", finds: "greek/zeus/" },
+    { words: "odin norse", finds: "norse/odin/", first: true },
+    { words: "norse wisdom", finds: "norse/odin/", marks: "Wisdom" },
     // The text of the pages, one word and several.
     { words: "windy tree", finds: "norse/odin/", marks: "windy" },
     { words: "shaggy fringe", finds: "glossary/#aegis", marks: "shaggy" },
@@ -57,6 +62,9 @@ const SEARCHES: Readonly<Record<string, readonly TestSearch[]>> = {
     { words: "jupiter", finds: "roman/jupiter/", marks: "Jupiter" },
     { words: "egida", finds: "glossary/#aegis", first: true },
     { words: "walhalla", finds: "glossary/#valhalla", first: true },
+    // The mythology, alone and beside a name.
+    { words: "nordycka", finds: "norse/odin/" },
+    { words: "zeus mitologia grecka", finds: "greek/zeus/", first: true },
     // Polish letters, typed and left out: ś ć, ł, ą, ź and the rest.
     { words: "śmierć", finds: "norse/odin/", marks: "śmierć" },
     { words: "smierc", finds: "norse/odin/", marks: "śmierć" },

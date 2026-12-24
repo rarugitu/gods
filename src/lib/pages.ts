@@ -49,7 +49,7 @@ export type SitePage =
   | (PageBase & { kind: "god"; doc: LoadedGodPage })
   | (PageBase & { kind: "glossary"; entries: LoadedGlossaryEntry[] })
   | (PageBase & { kind: "plain"; doc: LoadedPlainPage })
-  /** The ranked list of the sources (src/lib/sources-view.ts). */
+  /** The ranked list of the sources (tools/lib/sources-view.ts). */
   | (PageBase & { kind: "sources"; sources: SourcesPage })
   /** The list of every god of every pantheon, with its filters. */
   | (PageBase & { kind: "browse"; pages: LoadedGodPage[] })
@@ -144,7 +144,7 @@ export function sitePages(model: ContentModel, state: SiteState): SitePage[] {
       }
     }
 
-    if (model.sourcesPage !== null) {
+    if (model.sourcesPage !== null && isVisible(model.sourcesPage, lang)) {
       pages.push({
         kind: "sources",
         ...inLanguage(lang, `/${SOURCES_SEGMENT}/`),

@@ -108,7 +108,7 @@ test.describe("the table of drafts", () => {
       "Ready for the public site",
     ]);
     // Sixteen content files in the fixture, and the row of headings.
-    await expect(table.getByRole("row")).toHaveCount(17);
+    await expect(table.getByRole("row")).toHaveCount(18);
 
     const cells = (key: string) =>
       table.locator(`tr[data-file="${key}"]`).getByRole("cell");

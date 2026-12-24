@@ -230,6 +230,8 @@ export function sheetPath(doc: ContentDoc, lang: string): string {
       return `images/${doc.id}.${lang}.md`;
     case "plain-page":
       return `pages/${doc.id}.${lang}.md`;
+    case "sources-page":
+      return `data/${doc.id}.${lang}.md`;
   }
 }
 
@@ -265,6 +267,7 @@ export function docTitle(doc: ContentDoc, lang: string): string {
     case "image":
       return localise(doc.title, lang) ?? doc.id;
     case "plain-page":
+    case "sources-page":
       return doc.title[lang] ?? doc.id;
   }
 }

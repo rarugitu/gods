@@ -99,7 +99,7 @@ export interface SheetPlan {
 
 /**
  * The files `--all` makes sheets for: every god and group page, every plain
- * page, and the glossary entries and images that no page's sheet carries.
+ * page, the Sources page, and the glossary entries and images that no page's sheet carries.
  */
 export function standaloneDocs(context: ReviewContext): ContentDoc[] {
   const { model } = context;

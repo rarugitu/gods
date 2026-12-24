@@ -16,6 +16,7 @@
  *
  * @typedef {object} Field
  * @property {number} tier 0 the name, 1 another name, 2 a fact or a heading, 3 text.
+ * @property {boolean} beside Whether a result shows it anyway, beside the name.
  * @property {string} label
  * @property {string} text
  * @property {string} lang "" for the language of the page.
@@ -100,10 +101,15 @@ export function prepare(entries) {
     const fields = [];
     /** @type {(tier: number, label: string, text: string, lang?: string) => void} */
     const add = (tier, label, text, lang = "") => {
-      fields.push({ tier, label, text, lang, folded: `${fold(text)} ` });
+      const folded = `${fold(text)} `;
+      fields.push({ tier, beside: false, label, text, lang, folded });
     };
     add(0, "", entry.name);
     for (const [label, text, lang] of entry.names) add(1, label, text, lang);
+    for (const text of entry.about) {
+      add(2, "", text);
+      fields[fields.length - 1].beside = true;
+    }
     for (const [label = "", ...items] of entry.facts) {
       add(2, label, items.join(", "));
     }
@@ -173,7 +179,8 @@ export function find(index, query) {
 
 /**
  * Where a page matched: the field that holds most of the words, names first.
- * A page whose own name is what was looked for shows how its text begins.
+ * A page whose own name is what was looked for shows how its text begins, and
+ * so does one that only its mythology led to: the result names that already.
  * @param {Field[]} fields
  * @param {string[]} words
  * @returns {Snippet | null}
@@ -189,6 +196,7 @@ function snippetOf(fields, words) {
   let best = opening;
   let most = 0;
   for (const field of others) {
+    if (field.beside) continue;
     const held = count(field);
     if (held > most) [best, most] = [field, held];
   }
