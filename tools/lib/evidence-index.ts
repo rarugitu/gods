@@ -1,6 +1,6 @@
 // The overview of one god's evidence: evidence/<pantheon>/<god>/index.md.
 //
-// It is written for the Drafter and the owner from the evidence files of
+// It is written for the Drafter and the Checker from the evidence files of
 // the god's folder: which sources were harvested and how fully; then, topic
 // by topic and story by story, one line for each passage, in the order of
 // the sources' rank. A passage is named `source#id`, which leads to the

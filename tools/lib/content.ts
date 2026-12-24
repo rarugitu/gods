@@ -64,6 +64,7 @@ import {
 import type { Problem, YamlSource } from "./content-yaml.ts";
 import { parseSources } from "./sources.ts";
 
+export * from "./content-approvals.ts";
 export * from "./content-fingerprint.ts";
 export * from "./content-inline.ts";
 export * from "./content-model.ts";

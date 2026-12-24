@@ -133,14 +133,16 @@ test("--status lists every file with its languages and approvals", () => {
   assert.equal(result.code, 0);
   assert.ok(
     result.out.includes(
-      "testian/testus  en: approved; pl: CHANGED SINCE APPROVAL",
+      "testian/testus  en: approved by the owner; pl: CHANGED SINCE APPROVAL",
     ),
   );
   assert.ok(
     result.out.includes("testian/testia  en: not approved; pl: not written"),
   );
   assert.ok(
-    result.out.includes("glossary:mock-mountain  en: approved; pl: approved"),
+    result.out.includes(
+      "glossary:mock-mountain  en: approved by the owner; pl: approved by the checks",
+    ),
   );
   assert.ok(
     result.out.includes("page:home  en: not approved; pl: not approved"),

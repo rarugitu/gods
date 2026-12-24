@@ -5,7 +5,7 @@
 > [!IMPORTANT]
 > Artificial sample. Testus, Testia and the books quoted here are invented for the tests: they exist in no mythology and no library, and the links to scans lead nowhere.
 
-This sheet is for the owner's review of the **Polish** text. That review covers **language and name forms only**: the claims and their passages are reviewed on the [English sheet](testia.en.md). Each row sets the English text beside its translation. The sheet records nothing: [only the owner approves](#approval).
+This sheet is the record of the language check of the **Polish** text. That check covers **language and name forms only**: the claims and their passages are on the [English sheet](testia.en.md). Each row sets the English text beside its translation. The sheet records no approval: [how a text is approved](#approval).
 
 - **File:** `testian/testia`, [`content/gods/testian/testia.yaml`](../../../../tests/unit/fixtures/content/sample/content/gods/testian/testia.yaml)
 - **English text, which must be approved first:** ⚠️ not approved
@@ -17,14 +17,14 @@ This sheet is for the owner's review of the **Polish** text. That review covers 
 
 ## <a id="contents"></a>Contents
 
-- [Needs your attention](#attention) (4)
+- [Needs attention](#attention) (4)
 - [Names and titles](#sec-names)
 - [Sentences](#sec-sentences)
 - [Citations](#sec-citations)
 - [Approval](#approval)
 - [Legend](#legend)
 
-## <a id="attention"></a>Needs your attention
+## <a id="attention"></a>Needs attention
 
 - ⚠️ **Not written in Polish yet**: at least one text is missing, and nothing can be approved.
 - ⚠️ **The English text is not approved**. The Polish text is translated from the approved English text, so that one comes first.
@@ -63,15 +63,21 @@ Each citation of the page once, as the English and the Polish page print it.
 
 ## <a id="approval"></a>Approval
 
-**Only the owner approves.** This sheet records nothing, and no tool or agent may approve a text. To approve, say so in plain words in the session. For example: "I approve the Polish page of Testia." Doubtful claims come to you as questions in the session; the rest is approved from this sheet.
+**The owner does not review each page.** By the owner's decision of 2026-12-24 a text or an image counts as approved once a separate checker has found every statement supported and all checks pass. An approval says who gave it: `by: checks` or `by: owner`. This sheet records nothing. It is the readable record of what was checked.
 
-The session then records, in each file, the date of your approval and the fingerprint below. A fingerprint is computed from what a reader of the Polish page sees: the names, the sentences, the citations and the quotes the page shows, as they stand on this sheet. So the approval belongs to this text and to no other: if a word of it changes afterwards, the fingerprint no longer matches, the approval counts as stale and the build fails until you approve again.
+The conditions are checked, and the approval is recorded, by `node tools/content/approve.ts --root tests/unit/fixtures/content/sample testian/testia pl`, for each file on its own. The tool refuses while one condition does not hold, and it never writes an approval in the owner's name.
 
-This review covers language and name forms only, so this fingerprint does not cover the evidence: the volume and the scan pages of a citation, and the stored passages that the Polish page does not print. Those belong to your approval of the English text, which is given claim by claim against the passages and goes stale when one of them changes; the Polish approval then waits until the English text is approved again.
+An approval stores the fingerprint below. A fingerprint is computed from what a reader of the Polish page sees: the names, the sentences, the citations and the quotes the page shows, as they stand on this sheet. So the approval belongs to this text and to no other: if a word of it changes afterwards, the fingerprint no longer matches, the approval counts as stale and the build fails until the change is checked and approved again.
+
+This review covers language and name forms only, so this fingerprint does not cover the evidence: the volume and the scan pages of a citation, and the stored passages that the Polish page does not print. Those belong to the approval of the English text, which is given claim by claim against the passages and goes stale when one of them changes; the Polish approval then waits until the English text is approved again.
 
 | File | Language | Fingerprint an approval would record | Now |
 |---|---|---|---|
 | `testian/testia` | `pl` | ⚠️ not written in Polish yet: nothing to approve | not written yet |
+
+What an approval by the checks still lacks:
+
+- `testian/testia`: 3 texts missing in "pl"; not approved in "en"; parts of the page template missing: image
 
 To verify a fingerprint: `node tools/content/validate.ts --root tests/unit/fixtures/content/sample --fingerprint testian/testia pl` prints it from the content file.
 

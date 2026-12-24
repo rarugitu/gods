@@ -7,13 +7,13 @@ description: Step 3 of the content chain. A fresh Checker judges every statement
 
 **Arguments:** `<pantheon>/<god>` and the glossary entries that go with it (`glossary:<id>`); for a re-check, the ids to judge.
 
-**Goal:** a verdict on every statement that carries citations, so strict that the owner can rely on it.
+**Goal:** a verdict on every statement, so strict that the page can be approved on it. **No person reads the page after you:** a page counts as approved once you find every statement supported and the checks pass (`docs/CONTENT-GUIDE.md`, section 17). In doubt, it is `partly`.
 
 ## The discipline of the role
 
 - **You see only claims and passages.** Do not open `evidence/`, the Drafter's report or anyone's scratch files. What you know about mythology does not count, neither for a claim nor against it: the question is only what the cited lines say.
 - **You do not repair.** No word of a sentence, a citation, a quote or a `shown` form is changed. You record and report.
-- **You are never the Drafter.** If you wrote or revised any of these sentences, stop and say so.
+- **You are a fresh agent, never the Drafter.** If you wrote or revised any of these sentences, or were told what verdicts are expected, stop and say so.
 
 ## Read
 
@@ -41,6 +41,8 @@ A statement is a sentence, a domain (`domain:<id>`), a symbol or a relative.
    - `not-supported`: they do not say it, or say something else.
 
    Every verdict but the first has a `note`: which words are not carried, and what the passage does say.
+
+   A sentence without citations needs a verdict too, for nobody else reads it. An exempt sentence is `supported` when the reason in `exempt` holds and it states nothing about mythology. A sentence about the site (About, privacy) is `supported` when it agrees with `docs/PRD.md`, `docs/PLAN.md` and the site as it is; the note says what you compared it with.
 
    For a domain, it is enough that the god acts in it or is asked for it in the cited lines; they need not call it his. _(assumed)_
 
@@ -71,7 +73,7 @@ Judge only the statements that changed or are new: those you were given, and any
 
 1. Before you begin, print and keep `node tools/content/validate.ts --fingerprint <file key> en` for each file (`en` is the default language).
 2. Write `check:` as in the format's section 10: verdict, note, today's date, and the fingerprint the command prints. It replaces a stale block.
-3. A broken rule becomes a flag on the statement, or on the file: `by: checker`, `status: open`, in words the owner understands. A `partly` that you want the owner to decide needs one too. When the present wording has settled a flag of a Checker, set it to `resolved`. A question to the owner stays open until the owner has answered.
+3. A broken rule becomes a flag on the statement, or on the file: `by: checker`, `status: open`, in plain words, with **one recommendation**: the session takes the recommended option. A `partly` needs none: it goes back to the Drafter, and no answer to a flag makes it pass. When the present wording has settled a flag of a Checker, set it to `resolved` and say in `answer` how. Any other flag stays open until the session has answered it.
 4. Insert lines; do not rewrite the file with a YAML library, which would reformat it. A note that contains double quotes stands in single quotes; `npx prettier --check <files>` tells.
 5. Print the fingerprints again: they must be the same as before. That proves that you changed no text and no evidence.
 
@@ -85,4 +87,4 @@ Only the content files you were given, and in them only `check:` and `flags:`. N
 
 ## Report
 
-Totals: checked, supported, partly, not supported; flags new, resolved, open · a table of every statement that is not plainly supported or carries a flag: id, sentence, verdict, what the passage says, one line of advice for the Drafter · wrong or wide citations, and where you suspect a higher-ranked passage · findings on the whole page · each shown quote and what it was compared with · questions only the owner can decide · what you could not check. Do not paste the page.
+Totals: checked, supported, partly, not supported; flags new, resolved, open · a table of every statement that is not plainly supported or carries a flag: id, sentence, verdict, what the passage says, one line of advice for the Drafter · wrong or wide citations, and where you suspect a higher-ranked passage · findings on the whole page · each shown quote and what it was compared with · open questions, each with your recommendation · what you could not check. Do not paste the page.

@@ -2,10 +2,10 @@
 
 # Jupiter: claim review (English)
 
-This sheet is for the owner's review of the **English** text: every statement with the passages it rests on, a link to each scan page, and the checker's verdict. It records nothing: [only the owner approves](#approval).
+This sheet is the record of the check of the **English** text: every statement with the passages it rests on, a link to each scan page, and the checker's verdict. It records no approval: [how a text is approved](#approval).
 
 - **File:** `roman/jupiter`, [`content/gods/roman/jupiter.yaml`](../../../content/gods/roman/jupiter.yaml) · god page · Roman
-- **State:** English: pre-checked, not approved · Polish: not written yet
+- **State:** English: pre-checked, not approved · Polish: written, not approved
 - **Statements:** 63 (33 sentences, 5 domains, 5 symbols, 20 relatives)
 - **Checker's verdicts:** 63 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
 - **Flags:** 0 open · 12 answered
@@ -15,7 +15,7 @@ This sheet is for the owner's review of the **English** text: every statement wi
 
 ## <a id="contents"></a>Contents
 
-- [Needs your attention](#attention) (7)
+- [Needs attention](#attention) (7)
 - [Names](#sec-names)
 - [Domains](#sec-domains)
 - [Symbols](#sec-symbols)
@@ -32,7 +32,7 @@ This sheet is for the owner's review of the **English** text: every statement wi
 - [Approval](#approval)
 - [Legend](#legend)
 
-## <a id="attention"></a>Needs your attention
+## <a id="attention"></a>Needs attention
 
 7 statements to look at, the most serious first. Each links to its entry below.
 
@@ -804,6 +804,8 @@ This sheet is for the owner's review of the **English** text: every statement wi
 
   ✅ Found word for word on scan page 47.
 
+  Not shown on the English page; shown on the Polish page (see that sheet).
+
   > Bez końca dałem władzę
 
   ✅ Found word for word on scan page 47.
@@ -1102,7 +1104,7 @@ This sheet is for the owner's review of the **English** text: every statement wi
 
   ✅ Found word for word on scan page 177.
 
-  **Shown on the English page** as it stands.
+  **Shown on the English page** as it stands (also shown on the Polish page: see that sheet).
 
   > At the zenith the sky began to yawn
 
@@ -1410,7 +1412,7 @@ The image has a record and an approval of its own.
 - **Record:** `image:jupiter-statuette-met`, [`content/images/jupiter-statuette-met.yaml`](../../../content/images/jupiter-statuette-met.yaml)
 - **State:** English: written, not approved · Polish: written, not approved
 
-<img src="../../../content/images/jupiter-statuette-met.jpg" alt="Small figure in green bronze: a bearded, bare-chested man sits with a cloak over his legs and left shoulder, his left arm raised. Bronze statuette of Jupiter Capitolinus." width="360">
+<img src="../../../content/images/jupiter-statuette-met.jpg" alt="Bronze statuette of Jupiter Capitolinus: a bearded man sits bare-chested, a cloak over his legs and left shoulder, left arm raised, a short ridged object in his right hand." width="360">
 
 | Field | Value |
 |---|---|
@@ -1421,7 +1423,7 @@ The image has a record and an approval of its own.
 | Institution | Metropolitan Museum of Art, New York |
 | Licence | CC0 1.0 (`cc0`), [licence text](https://creativecommons.org/publicdomain/zero/1.0/) |
 | Credit | Metropolitan Museum of Art, New York, Rogers Fund, 1917, 17.230.32 |
-| Alt text | Small figure in green bronze: a bearded, bare-chested man sits with a cloak over his legs and left shoulder, his left arm raised. Bronze statuette of Jupiter Capitolinus. |
+| Alt text | Bronze statuette of Jupiter Capitolinus: a bearded man sits bare-chested, a cloak over his legs and left shoulder, left arm raised, a short ridged object in his right hand. |
 | AI-generated | no |
 | Image file | [`jupiter-statuette-met.jpg`](../../../content/images/jupiter-statuette-met.jpg), sha256 `f4cd116bb367a13e2b4c35008c483b6592e9093fbc74c06dec4f7b74c763def6` |
 
@@ -1431,7 +1433,7 @@ The image has a record and an approval of its own.
 
 Entries this page links to that are reviewed on another sheet:
 
-- [`glossary:titans`](../greek/zeus.en.md#g-titans) Titans: approved on 2026-12-24
+- [`glossary:titans`](../greek/zeus.en.md#g-titans) Titans: approved by the owner on 2026-12-24
 
 <sub>[↑ contents](#contents)</sub>
 
@@ -1449,16 +1451,23 @@ Entries this page links to that are reviewed on another sheet:
 
 ## <a id="approval"></a>Approval
 
-**Only the owner approves.** This sheet records nothing, and no tool or agent may approve a text. To approve, say so in plain words in the session. For example: "I approve the English page of Jupiter." Doubtful claims come to you as questions in the session; the rest is approved from this sheet.
+**The owner does not review each page.** By the owner's decision of 2026-12-24 a text or an image counts as approved once a separate checker has found every statement supported and all checks pass. An approval says who gave it: `by: checks` or `by: owner`. This sheet records nothing. It is the readable record of what was checked.
 
-The session then records, in each file, the date of your approval and the fingerprint below. A fingerprint is computed from what a reader of the English page sees (the names, the sentences, the citations and the quotes the page shows) and from the evidence you checked each statement against, as both stand on this sheet: for every citation the volume, the scan pages and every quoted passage word for word. So the approval belongs to this text and to these passages, and to no others: if a word of the text or of a quoted passage changes afterwards, or a citation is moved to another volume or scan page, the fingerprint no longer matches, the approval counts as stale and the build fails until you approve again.
+The conditions are checked, and the approval is recorded, by `node tools/content/approve.ts roman/jupiter en`, for each file on its own. The tool refuses while one condition does not hold, and it never writes an approval in the owner's name.
 
-The fingerprint does not cover the checker's verdicts and the flags: they are notes on the text, not part of it. They are guarded another way: an approved file must carry a verdict that still belongs to its statement on every statement with citations, and the content check fails where one is missing, stale or *not supported*. A verdict never stands in for your approval: a new pre-check of a changed passage leaves the approval stale.
+An approval stores the fingerprint below. A fingerprint is computed from what a reader of the English page sees (the names, the sentences, the citations and the quotes the page shows) and from the evidence each statement was checked against, as both stand on this sheet: for every citation the volume, the scan pages and every quoted passage word for word. So the approval belongs to this text and to these passages, and to no others: if a word of the text or of a quoted passage changes afterwards, or a citation is moved to another volume or scan page, the fingerprint no longer matches, the approval counts as stale and the build fails until the change is checked and approved again.
+
+The fingerprint does not cover the checker's verdicts and the flags: they are notes on the text, not part of it. They are guarded another way: an approved file must carry a verdict that still belongs to its statement on every statement with citations, and the content check fails where one is missing, stale or *not supported*. An approval by the checks asks for more, and counts only while every verdict is *supported* and no flag is open. A new verdict alone never renews an approval: after a change to the text or to a passage it is given anew.
 
 | File | Language | Fingerprint an approval would record | Now |
 |---|---|---|---|
 | `roman/jupiter` | `en` | `sha256:08b3bc07ad0a58fc22d0e50f3bfdc20e7efdf13926823f71e2deb094a8b9697b` | pre-checked, not approved |
-| `image:jupiter-statuette-met` | `en` | `sha256:e5583e861dcbd60ff079172afad05044f1f0662da1028981ab39051828119a0c` | written, not approved |
+| `image:jupiter-statuette-met` | `en` | `sha256:bb89d3b7567f0e36d3723bb4d9c2f3a306ed1f1c2107c8a9e2e1cac1741f41fd` | written, not approved |
+
+What an approval by the checks still lacks:
+
+- `roman/jupiter`: nothing that the file itself shows, only the record; the tool runs the content check first
+- `image:jupiter-statuette-met`: nothing that the file itself shows, only the record; the tool runs the content check first
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint roman/jupiter en` prints it from the content file.
 

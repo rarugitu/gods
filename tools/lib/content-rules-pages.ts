@@ -4,9 +4,13 @@
 // verdicts against the text, flags, and image records.
 
 import {
-  allDocs,
   approvalState,
   approvalSubject,
+  approverWords,
+} from "./content-approvals.ts";
+import {
+  allDocs,
+  approvalConditions,
   bestRank,
   checkState,
   docByKey,
@@ -129,7 +133,7 @@ const REASON_PLACEHOLDERS: readonly string[] = [
   "later",
 ];
 
-/** True when a reason for an exemption tells the owner nothing. */
+/** True when a reason for an exemption tells the reader nothing. */
 export function emptyReason(reason: string): boolean {
   const bare = reason.toLowerCase().replace(/[^\p{L}]/gu, "");
   return bare.length < REASON_LETTERS || REASON_PLACEHOLDERS.includes(bare);
@@ -137,7 +141,7 @@ export function emptyReason(reason: string): boolean {
 
 /**
  * Every sentence about mythology has a citation. The format check demands
- * `cites` or `exempt`; here every exempt sentence is listed for the owner,
+ * `cites` or `exempt`; here every exempt sentence is listed,
  * a reason that says nothing is refused, and a statement none of whose
  * citations quotes its passage is pointed out.
  */
@@ -165,7 +169,7 @@ export function claimRules(input: RuleInput): Finding[] {
               "exempt-reason",
               doc,
               path,
-              `the reason "${claim.exempt}" says nothing: say in a few words why the sentence "${claim.id}" states nothing about mythology, so that the owner can judge it`,
+              `the reason "${claim.exempt}" says nothing: say in a few words why the sentence "${claim.id}" states nothing about mythology, so that the checker can judge it`,
             );
           }
         });
@@ -298,7 +302,7 @@ export function keyOfTarget(
 }
 
 /** True when a page refers to a key in a sentence, as a relative or as a symbol. */
-function refersTo(page: LoadedGodPage, key: string): boolean {
+export function refersTo(page: LoadedGodPage, key: string): boolean {
   for (const named of [...(page.relatives ?? []), ...(page.symbols ?? [])]) {
     if (named.ref === undefined) continue;
     const target = parseTarget(named.ref);
@@ -325,10 +329,10 @@ function refersTo(page: LoadedGodPage, key: string): boolean {
 
 /**
  * Every approval matches the current text and, in the language pages are
- * drafted in, the evidence of the citations the owner reviewed it against.
- * An approval whose fingerprint no longer matches is an error until the
- * owner approves again. An approval is
- * not dated in the future, a language other than the one pages are drafted
+ * drafted in, the evidence of the citations it was checked against. An
+ * approval whose fingerprint no longer matches is an error until the file
+ * is approved again, and so is an approval by the checks while one of its
+ * conditions does not hold. An approval is not dated in the future, a language other than the one pages are drafted
  * in is approved only after that one, and in release mode every file is
  * approved in every language.
  */
@@ -348,15 +352,26 @@ export function approvalRules(input: RuleInput): Finding[] {
           "approval-stale",
           doc,
           path,
-          `approved text changed: the approval of ${approval.date} in "${code}" was given for ${approval.fingerprint.slice(0, 19)}…, and the ${approvalSubject(doc, code)} now gives ${fingerprint(doc, code).slice(0, 19)}…; the owner must approve again`,
+          `approved text changed: the approval ${approverWords(approval.by)} of ${approval.date} in "${code}" was given for ${approval.fingerprint.slice(0, 19)}…, and the ${approvalSubject(doc, code)} now gives ${fingerprint(doc, code).slice(0, 19)}…; have the change checked, then approve again (node tools/content/approve.ts ${doc.key} ${code})`,
         );
+      }
+      if (approval.by === "checks") {
+        const unmet = approvalConditions(model, doc, code);
+        if (unmet.length > 0) {
+          add(
+            "approval-conditions",
+            doc,
+            path,
+            `approved by the checks in "${code}", but the conditions do not hold: ${unmet.join("; ")}. Such an approval counts only while they all do`,
+          );
+        }
       }
       if (approval.date > limit) {
         add(
           "approval-date",
           doc,
           [...path, "date"],
-          `the approval in "${code}" is dated ${approval.date}, which is after today (${input.today}): an approval is recorded on the day the owner gives it`,
+          `the approval in "${code}" is dated ${approval.date}, which is after today (${input.today}): an approval is recorded on the day it is given`,
         );
       }
       if (
@@ -368,7 +383,7 @@ export function approvalRules(input: RuleInput): Finding[] {
           "approval-order",
           doc,
           path,
-          `approved in "${code}", but ${state === "stale" ? `the "${model.defaultLanguage}" ${approvalSubject(doc, model.defaultLanguage)} changed after its approval` : `not approved in "${model.defaultLanguage}"`}: a translation is made from the approved "${model.defaultLanguage}" text, and approved after it`,
+          `approved in "${code}", but ${state === "stale" ? `the "${model.defaultLanguage}" ${approvalSubject(doc, model.defaultLanguage)} changed after its approval` : state === "unmet" ? `the approval in "${model.defaultLanguage}" does not hold` : `not approved in "${model.defaultLanguage}"`}: a translation is made from the approved "${model.defaultLanguage}" text, and approved after it`,
         );
       }
       if ("with" in approval) {
@@ -454,8 +469,8 @@ export function verdictCount(
  * statement changed is a warning while the page is written, and an error in
  * a file that carries an approval; so is the verdict "not-supported". A
  * statement with citations and no verdict is not reported while the page is
- * written, and is an error in a file that carries an approval: the owner
- * approves a page whose every statement the pre-check has compared with its
+ * written, and is an error in a file that carries an approval: a page is
+ * approved when the pre-check has compared every statement with its
  * passages, and taking a verdict out must not be a way to hide a stale one.
  */
 export function verdictRules(input: RuleInput): Finding[] {
@@ -496,7 +511,7 @@ export function verdictRules(input: RuleInput): Finding[] {
           "verdict-partly",
           doc,
           path,
-          `the pre-check found "${citable.ref}" only partly supported${check.note === undefined ? "" : ` (${excerpt(check.note, 100)})`}: correct the statement, or put it to the owner with a flag`,
+          `the pre-check found "${citable.ref}" only partly supported${check.note === undefined ? "" : ` (${excerpt(check.note, 100)})`}: correct the statement, or say in a flag what is to be decided`,
         );
       }
     }
@@ -506,14 +521,14 @@ export function verdictRules(input: RuleInput): Finding[] {
         "verdict-missing",
         doc,
         [],
-        `${unchecked.length} of ${checkedStatements(doc).length} statements have no verdict of the pre-check (${unchecked.slice(0, 8).join(", ")}${unchecked.length > 8 ? ", …" : ""}): ${approved ? "an approved file has a current verdict on every statement that carries citations; run the pre-check on them" : "a page is pre-checked before the owner reviews it"}`,
+        `${unchecked.length} of ${checkedStatements(doc).length} statements have no verdict of the pre-check (${unchecked.slice(0, 8).join(", ")}${unchecked.length > 8 ? ", …" : ""}): ${approved ? "an approved file has a current verdict on every statement that carries citations; run the pre-check on them" : "a page is pre-checked before it is approved"}`,
       );
     }
   }
   return findings;
 }
 
-/** Open flags are listed: each is a question the owner has not answered yet. */
+/** Open flags are listed: each is a question that is not settled yet. */
 export function flagRules(input: RuleInput): Finding[] {
   const { findings, add } = collector(input);
   for (const doc of allDocs(input.model)) {
@@ -643,7 +658,7 @@ export function imageRules(input: RuleInput): Finding[] {
           "image-approval",
           page,
           ["image"],
-          `the page is approved in "${language.code}", but its image "${image.id}" is ${approvalState(image, language.code) === "stale" ? "changed since its approval" : "not approved"} in "${language.code}": the page cannot be published in "${language.code}" until the owner approves the image`,
+          `the page is approved in "${language.code}", but its image "${image.id}" is ${approvalState(image, language.code) === "stale" ? "changed since its approval" : "not approved"} in "${language.code}": the page cannot be published in "${language.code}" until the image is approved`,
         );
       }
     }

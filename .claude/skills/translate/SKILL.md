@@ -13,7 +13,7 @@ description: Step 5 of the content chain. Writes the Polish text and the Polish 
 
 1. `CLAUDE.md`; `docs/CONTENT-GUIDE.md`: sections 5, 6, 8, 9, 10 (all of it, if a Polish printing is quoted), 11, 12 and 13, "5 Polish" in section 15, and in section 17 the points on Polish.
 2. `docs/CONTENT-FORMAT.md`: sections 3 and 5, and "Approvals and fingerprints" in section 10.
-3. A finished page for the choices already made: `content/gods/greek/zeus.yaml`, and the Polish of the glossary entries. Look a name up before you choose a form: `grep -rn '<English name>' content/`. The owner's answers count as rules: `grep -rh 'answer:' content/`.
+3. A finished page for the choices already made: `content/gods/greek/zeus.yaml`, and the Polish of the glossary entries. Look a name up before you choose a form: `grep -rn '<English name>' content/`. The answers in the flags count as rules: `grep -rh 'answer:' content/`.
 
 ## First
 
@@ -33,14 +33,14 @@ Print the English fingerprint of every file you will write in, and compare it wi
 5. **Quotes.** Every quote that the English page shows needs a Polish one:
    - If the sentence already carries a citation of a listed Polish printing, write its `shown.pl.text` by section 10 of the guide: only the spelling changes that section allows, changed names in square brackets, proofread against the page image (`node tools/sources/page-image.ts <volume> <scan page> <file.jpg>`).
    - Otherwise give our own translation on the English quote: `shown.pl: { text: …, ours: true }`.
-   - **Never add a citation or a stored quote.** The English fingerprint covers them all, and the owner's approval would be lost. If you find a fitting Polish printing that the page does not cite, flag it once, with your recommendation, and use our own translation.
+   - **Never add a citation or a stored quote.** The English fingerprint covers them all, and the English approval would be lost. If you find a fitting Polish printing that the page does not cite, flag it once, with your recommendation, and use our own translation.
 6. Read the Polish from start to end without the English, and mend what does not sound Polish.
 
 If an English sentence seems wrong, do not mend it in Polish. Translate it as it stands and report it.
 
 ## Boundaries
 
-Only `pl` texts, `shown.pl`, and new flags (`by: translator`, `lang: pl`, `status: open`) in the files you were given. Never an English text, a citation, a stored quote, `check:`, `approvals`, or the data in `content/data/`: propose better labels in the report. Scratch work goes into a folder from `mktemp -d`. No commits, no subagents. If a host is blocked, say which page you could not proofread; do not work around it.
+Only `pl` texts, `shown.pl`, and new flags (`by: translator`, `lang: pl`, `status: open`, each with one recommendation, which the session takes) in the files you were given. Never an English text, a citation, a stored quote, `check:`, `approvals`, or the data in `content/data/`: propose better labels in the report. Scratch work goes into a folder from `mktemp -d`. No commits, no subagents. If a host is blocked, say which page you could not proofread; do not work around it.
 
 ## Must pass
 

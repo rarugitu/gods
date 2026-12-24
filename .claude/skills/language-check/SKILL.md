@@ -1,6 +1,6 @@
 ---
 name: language-check
-description: Step 6 of the content chain. A fresh agent with the ear of a Polish editor reads the Polish page and its glossary entries, corrects what is plainly wrong and flags what the owner must decide. Use after every translation, before the Polish review sheet.
+description: Step 6 of the content chain. A fresh agent with the ear of a Polish editor reads the Polish page and its glossary entries, corrects what is plainly wrong and flags what is to be decided, with a recommendation. Use after every translation, before the Polish approval.
 ---
 
 # Language check
@@ -9,11 +9,11 @@ description: Step 6 of the content chain. A fresh agent with the ear of a Polish
 
 **Who:** a fresh agent, never the Translator of these texts.
 
-**Goal:** the owner reads good Polish and is asked only what needs a decision.
+**Goal:** good Polish that says what the English says. **No person reads it after you:** the Polish counts as approved once your notes are settled and the checks pass (`docs/CONTENT-GUIDE.md`, section 17).
 
 ## Read
 
-`CLAUDE.md`; `docs/CONTENT-GUIDE.md`, sections 5, 6, 8, 9, 10, 12 and 13 (the six points at its end are your checklist) and in section 17 the points on Polish; `docs/CONTENT-FORMAT.md`, section 5 (inline marks, quotes) and "Flags" in section 10. The answers the owner has given are rules: `grep -rh 'answer:' content/`.
+`CLAUDE.md`; `docs/CONTENT-GUIDE.md`, sections 5, 6, 8, 9, 10, 12 and 13 (the six points at its end are your checklist) and in section 17 the points on Polish; `docs/CONTENT-FORMAT.md`, section 5 (inline marks, quotes) and "Flags" in section 10. The answers in the flags are rules: `grep -rh 'answer:' content/`.
 
 Print and keep the fingerprints first, for every file:
 
@@ -36,7 +36,7 @@ node tools/content/validate.ts --fingerprint <file key> en
 ## What you may change
 
 - **Correct** the Polish where it is plainly wrong or plainly foreign and one wording is clearly better. Keep the change small and the meaning exactly that of the English.
-- **Flag** (`by: checker`, `lang: pl`, today's date, `status: open`) where two readings can be defended or the owner should choose: a short question that stands on its own, with both wordings and your recommendation. Be sparing. A matter of taste is neither corrected nor flagged.
+- **Flag** (`by: checker`, `lang: pl`, today's date, `status: open`) where two readings can be defended: a short question that stands on its own, with both wordings and **one recommendation**, which the session takes. Be sparing. A matter of taste is neither corrected nor flagged.
 - An error in the English is reported, not repaired.
 
 ## Boundaries
@@ -49,4 +49,4 @@ The English fingerprints are unchanged; `node tools/content/validate.ts` without
 
 ## Report
 
-A table of every change: id, before, after, why in a few words · the open questions for the owner, each in one plain English sentence with your recommendation · your judgement: does it read like good Polish, and which passages are the weakest · what you could not judge.
+A table of every change: id, before, after, why in a few words · the open questions, each in one plain English sentence with your recommendation · your judgement: does it read like good Polish, and which passages are the weakest · what you could not judge.

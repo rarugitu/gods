@@ -182,6 +182,7 @@ test("the state of every file of the sample, language by language", () => {
     lang: "pl",
     written: true,
     approval: "approved",
+    approvedBy: "owner",
     imageApproved: true,
     publishable: true,
     state: "ready",
@@ -211,7 +212,7 @@ test("a page is ready in a language only when its image is approved there", () =
     root,
     STATUE,
     swap(
-      "  pl:\n    date: 2026-12-23\n    fingerprint: sha256:71adf811eb54bc70a9f1d7339c744870bab1870522b7648f8fb29cd9cff5ad84\n",
+      "  pl:\n    by: owner\n    date: 2026-12-23\n    fingerprint: sha256:71adf811eb54bc70a9f1d7339c744870bab1870522b7648f8fb29cd9cff5ad84\n",
       "",
     ),
   );
@@ -225,6 +226,7 @@ test("a page is ready in a language only when its image is approved there", () =
     lang: "pl",
     written: true,
     approval: "approved",
+    approvedBy: "owner",
     imageApproved: false,
     publishable: false,
     state: "approved",
@@ -288,7 +290,7 @@ test("ready is stricter than publishable: a verdict that is not in order holds a
 });
 
 // ---------------------------------------------------------------------------
-// The evidence behind an approval. The owner approves the page in the
+// The evidence behind an approval. A page is approved in the
 // language pages are drafted in claim by claim, against the quoted passages.
 // Three ways to change such a passage under an approved claim, and what
 // stops each.
@@ -428,11 +430,11 @@ test("the evidence is swapped and its stale verdict deleted: both are caught", (
   assert.equal(readiness(model, testus, findings).ready, false);
 });
 
-test("the evidence is swapped and a fresh verdict recorded: the owner's approval is still stale", () => {
+test("the evidence is swapped and a fresh verdict recorded: the approval is still stale", () => {
   // What a new pre-check would do: it compares the claim with the new
   // passage and records its verdict. The verdict is then current and the
   // quote is found, so no rule about verdicts or quotes has anything to say.
-  // Only the owner approves: an agent's verdict does not stand in for it.
+  // A verdict does not renew an approval: it is given anew.
   const root = copyOfSample();
   edit(root, TESTUS, swap(M2_QUOTE, M2_SWAPPED));
   const swapped = loadContent(root);

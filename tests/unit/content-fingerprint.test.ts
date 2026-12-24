@@ -241,7 +241,11 @@ test("what readers do not see leaves the fingerprint alone", () => {
       "approval",
       (doc) =>
         (doc.approvals = {
-          en: { date: "2026-12-23", fingerprint: `sha256:${"0".repeat(64)}` },
+          en: {
+            by: "owner",
+            date: "2026-12-23",
+            fingerprint: `sha256:${"0".repeat(64)}`,
+          },
         }),
     ],
     [

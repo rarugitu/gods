@@ -1172,7 +1172,7 @@ const CASES: Case[] = [
     file: INTRO,
     severity: "warning",
     message:
-      /^the reason "TODO" says nothing: say in a few words why the sentence "i2" states nothing about mythology, so that the owner can judge it$/,
+      /^the reason "TODO" says nothing: say in a few words why the sentence "i2" states nothing about mythology, so that the checker can judge it$/,
     path: "body[0].claims[1].exempt",
     breakIt: (root) => {
       edit(root, INTRO, swap("exempt: Navigation.", "exempt: TODO"));
@@ -1330,10 +1330,10 @@ const CASES: Case[] = [
     file: TESTUS,
     severity: "error",
     message: new RegExp(
-      `^approved text changed: the approval of 2026-12-23 in "en" was given for ${TESTUS_APPROVED.slice(0, 19)}…, and the text or the evidence of its citations now gives sha256:[0-9a-f]{12}…; the owner must approve again$`,
+      `^approved text changed: the approval by the owner of 2026-12-23 in "en" was given for ${TESTUS_APPROVED.slice(0, 19)}…, and the text or the evidence of its citations now gives sha256:[0-9a-f]{12}…; have the change checked, then approve again \\(node tools/content/approve\\.ts testian/testus en\\)$`,
     ),
     path: "approvals.en",
-    at: `  en:\n    date: 2026-12-23\n    fingerprint: ${TESTUS_APPROVED.slice(0, 11)}`,
+    at: `  en:\n    by: owner\n    date: 2026-12-23\n    fingerprint: ${TESTUS_APPROVED.slice(0, 11)}`,
     breakIt: (root) => {
       edit(
         root,
@@ -1347,14 +1347,14 @@ const CASES: Case[] = [
   },
   {
     // The approval of the language pages are drafted in covers the passages
-    // the owner checked the claims against: another passage of the same scan
+    // the claims were checked against: another passage of the same scan
     // page, which the quote check finds, makes it stale.
     name: "a passage swapped under an approved claim",
     code: "approval-stale",
     file: TESTUS,
     severity: "error",
     message:
-      /^approved text changed: the approval of 2026-12-23 in "en" was given for sha256:[0-9a-f]{12}…, and the text or the evidence of its citations now gives sha256:[0-9a-f]{12}…; the owner must approve again$/,
+      /^approved text changed: the approval by the owner of 2026-12-23 in "en" was given for sha256:[0-9a-f]{12}…, and the text or the evidence of its citations now gives sha256:[0-9a-f]{12}…; have the change checked, then approve again \(node tools\/content\/approve\.ts testian\/testus en\)$/,
     path: "approvals.en",
     breakIt: (root) => {
       edit(
@@ -1373,7 +1373,7 @@ const CASES: Case[] = [
     file: TESTUS,
     severity: "error",
     message:
-      /^approved text changed: the approval of 2026-12-23 in "pl" was given for sha256:[0-9a-f]{12}…, and the text now gives sha256:[0-9a-f]{12}…; the owner must approve again$/,
+      /^approved text changed: the approval by the owner of 2026-12-23 in "pl" was given for sha256:[0-9a-f]{12}…, and the text now gives sha256:[0-9a-f]{12}…; have the change checked, then approve again \(node tools\/content\/approve\.ts testian\/testus pl\)$/,
     path: "approvals.pl",
     breakIt: (root) => {
       edit(
@@ -1392,7 +1392,7 @@ const CASES: Case[] = [
     file: STATUE,
     severity: "error",
     message:
-      /^approved text changed: the approval of 2026-12-23 in "pl" was given for sha256:71adf811eb54…, and the record or its image file now gives/,
+      /^approved text changed: the approval by the owner of 2026-12-23 in "pl" was given for sha256:71adf811eb54…, and the record or its image file now gives/,
     path: "approvals.pl",
     breakIt: (root) => {
       const path = join(root, "content/images/testus-statue.png");
@@ -1408,22 +1408,28 @@ const CASES: Case[] = [
     file: MOUNTAIN,
     severity: "error",
     message:
-      /^the approval in "pl" is dated 2027-01-15, which is after today \(2026-12-23\): an approval is recorded on the day the owner gives it$/,
+      /^the approval in "pl" is dated 2027-01-15, which is after today \(2026-12-23\): an approval is recorded on the day it is given$/,
     path: "approvals.pl.date",
     breakIt: (root) => {
       edit(
         root,
         MOUNTAIN,
-        swap("  pl:\n    date: 2026-12-23", "  pl:\n    date: 2027-01-15"),
+        swap(
+          "  pl:\n    by: checks\n    date: 2026-12-23",
+          "  pl:\n    by: checks\n    date: 2027-01-15",
+        ),
       );
     },
     pass: {
-      // The day after today is let pass: the owner may be ahead of UTC.
+      // The day after today is let pass: the session may be ahead of UTC.
       change: (root) => {
         edit(
           root,
           MOUNTAIN,
-          swap("  pl:\n    date: 2026-12-23", "  pl:\n    date: 2026-12-24"),
+          swap(
+            "  pl:\n    by: checks\n    date: 2026-12-23",
+            "  pl:\n    by: checks\n    date: 2026-12-24",
+          ),
         );
       },
     },
@@ -1439,7 +1445,10 @@ const CASES: Case[] = [
       edit(
         root,
         MOUNTAIN,
-        swap("  pl:\n    date: 2026-12-23", "  pl:\n    date: 2026-13-45"),
+        swap(
+          "  pl:\n    by: checks\n    date: 2026-12-23",
+          "  pl:\n    by: checks\n    date: 2026-13-45",
+        ),
       );
     },
   },
@@ -1456,7 +1465,7 @@ const CASES: Case[] = [
         root,
         TESTUS,
         swap(
-          `  en:\n    date: 2026-12-23\n    fingerprint: ${TESTUS_APPROVED}\n`,
+          `  en:\n    by: owner\n    date: 2026-12-23\n    fingerprint: ${TESTUS_APPROVED}\n`,
           "",
         ),
       );
@@ -1515,6 +1524,96 @@ const CASES: Case[] = [
           `${MOUNTAIN_APPROVED_END}\n    with: testian/testus`,
           `${MOUNTAIN_APPROVED_END}\n    with: testian/sample-sisters`,
         ),
+      );
+    },
+  },
+  {
+    // The sample page has a statement that is only partly supported: the
+    // owner approved it so, and the checks alone never could.
+    name: "an approval by the checks of a page with a partly supported statement",
+    code: "approval-conditions",
+    file: TESTUS,
+    severity: "error",
+    message:
+      /^approved by the checks in "en", but the conditions do not hold: no verdict on s4; only partly supported: s2\. Such an approval counts only while they all do$/,
+    path: "approvals.en",
+    breakIt: (root) => {
+      edit(
+        root,
+        TESTUS,
+        swap(
+          "  en:\n    by: owner\n    date:",
+          "  en:\n    by: checks\n    date:",
+        ),
+      );
+    },
+  },
+  {
+    name: "an approval by the checks with a flag that is open again",
+    code: "approval-conditions",
+    file: MOUNTAIN,
+    severity: "error",
+    message:
+      /^approved by the checks in "pl", but the conditions do not hold: open flag on the file\./,
+    path: "approvals.pl",
+    breakIt: (root) => {
+      edit(root, MOUNTAIN, (text) =>
+        text.replace(
+          "\napprovals:\n",
+          '\nflags:\n  - { note: A doubt., date: "2026-12-23", status: open }\napprovals:\n',
+        ),
+      );
+    },
+  },
+  {
+    name: "an approval by the checks is held to its conditions for the release too",
+    code: "approval-conditions",
+    file: MOUNTAIN,
+    severity: "error",
+    message:
+      /^approved by the checks in "en", but the conditions do not hold: no verdict on g1\./,
+    options: () => ({ mode: "release" }),
+    breakIt: (root) => {
+      edit(root, MOUNTAIN, (text) =>
+        text
+          .replace(MOUNTAIN_VERDICT, "")
+          .replace("  en:\n    by: owner", "  en:\n    by: checks"),
+      );
+    },
+    pass: {
+      options: () => ({ mode: "release" }),
+      change: (root) => {
+        edit(
+          root,
+          MOUNTAIN,
+          swap("  en:\n    by: owner", "  en:\n    by: checks"),
+        );
+      },
+    },
+  },
+  {
+    name: "an approval that does not say who gave it",
+    code: "format",
+    file: MOUNTAIN,
+    severity: "error",
+    message: /^expected one of: checks, owner; found nothing$/,
+    path: "approvals.en.by",
+    breakIt: (root) => {
+      edit(root, MOUNTAIN, swap("  en:\n    by: owner\n", "  en:\n"));
+    },
+  },
+  {
+    name: "an approval by someone the format does not know",
+    code: "format",
+    file: MOUNTAIN,
+    severity: "error",
+    message: /^expected one of: checks, owner; found the text "agent"$/,
+    path: "approvals.en.by",
+    breakIt: (root) => {
+      edit(
+        root,
+        MOUNTAIN,
+        swap("  en:\n    by: owner\n", "  en:\n    by: agent\n"),
       );
     },
   },
@@ -1628,12 +1727,12 @@ const CASES: Case[] = [
     },
   },
   {
-    name: 'the verdict "partly" without a flag for the owner',
+    name: 'the verdict "partly" without a flag',
     code: "verdict-partly",
     file: TESTUS,
     severity: "warning",
     message:
-      /^the pre-check found "s2" only partly supported \(The passage says that she counted the trials, not that she still does\.\): correct the statement, or put it to the owner with a flag$/,
+      /^the pre-check found "s2" only partly supported \(The passage says that she counted the trials, not that she still does\.\): correct the statement, or say in a flag what is to be decided$/,
     path: "summary[1].check",
     breakIt: (root) => {
       edit(
@@ -1908,7 +2007,7 @@ const CASES: Case[] = [
     file: TESTUS,
     severity: "warning",
     message:
-      /^the page is approved in "pl", but its image "testus-statue" is not approved in "pl": the page cannot be published in "pl" until the owner approves the image$/,
+      /^the page is approved in "pl", but its image "testus-statue" is not approved in "pl": the page cannot be published in "pl" until the image is approved$/,
     path: "image",
     at: "image: testus-statue",
     breakIt: (root) => {
@@ -1916,7 +2015,7 @@ const CASES: Case[] = [
         root,
         STATUE,
         swap(
-          "  pl:\n    date: 2026-12-23\n    fingerprint: sha256:71adf811eb54bc70a9f1d7339c744870bab1870522b7648f8fb29cd9cff5ad84\n",
+          "  pl:\n    by: owner\n    date: 2026-12-23\n    fingerprint: sha256:71adf811eb54bc70a9f1d7339c744870bab1870522b7648f8fb29cd9cff5ad84\n",
           "",
         ),
       );
@@ -1935,7 +2034,7 @@ const CASES: Case[] = [
         root,
         STATUE,
         swap(
-          "  pl:\n    date: 2026-12-23\n    fingerprint: sha256:71adf811eb54bc70a9f1d7339c744870bab1870522b7648f8fb29cd9cff5ad84\n",
+          "  pl:\n    by: owner\n    date: 2026-12-23\n    fingerprint: sha256:71adf811eb54bc70a9f1d7339c744870bab1870522b7648f8fb29cd9cff5ad84\n",
           "",
         ),
       );
@@ -2408,7 +2507,7 @@ test("a modernised spelling passes the comparison of shown and stored words", ()
   }
 });
 
-test("a reason that tells the owner nothing", () => {
+test("a reason that tells the reader nothing", () => {
   for (const reason of [
     "TODO",
     "tbd",

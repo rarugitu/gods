@@ -2,20 +2,20 @@
 
 # Odin: claim review (English)
 
-This sheet is for the owner's review of the **English** text: every statement with the passages it rests on, a link to each scan page, and the checker's verdict. It records nothing: [only the owner approves](#approval).
+This sheet is the record of the check of the **English** text: every statement with the passages it rests on, a link to each scan page, and the checker's verdict. It records no approval: [how a text is approved](#approval).
 
 - **File:** `norse/odin`, [`content/gods/norse/odin.yaml`](../../../content/gods/norse/odin.yaml) · god page · Norse
-- **State:** English: pre-checked, not approved · Polish: not written yet
+- **State:** English: pre-checked, not approved · Polish: written, not approved
 - **Statements:** 86 (60 sentences, 4 domains, 5 symbols, 17 relatives)
 - **Checker's verdicts:** 86 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
 - **Flags:** 0 open · 11 answered
 - **Also:** 0 exempt sentences · 1 resting only on our own translation · 0 with a citation that quotes no passage
 - **Quoted passages:** 200; 198 found word for word on the cited scan page, ⚠️ **2 not**
-- **Fingerprint of the English text and its evidence:** `sha256:0bf91a1dbc1a78a28e3cd7a8118e578e735481e2053577094f65413ca74b54e1`
+- **Fingerprint of the English text and its evidence:** `sha256:aa43d4de0e875462647fb85a864aee09f821b4f35cd8c66e343f2556a80b80f1`
 
 ## <a id="contents"></a>Contents
 
-- [Needs your attention](#attention) (15)
+- [Needs attention](#attention) (14)
 - [Names](#sec-names)
 - [Domains](#sec-domains)
 - [Symbols](#sec-symbols)
@@ -24,14 +24,13 @@ This sheet is for the owner's review of the **English** text: every statement wi
 - [Main myths](#sec-myths)
 - [Variants](#sec-variants)
 - [Page template](#sec-template)
+- [Image](#sec-image)
 - [Glossary entries](#sec-glossary)
 - [Flags on the file as a whole](#sec-flags)
 - [Approval](#approval)
 - [Legend](#legend)
 
-## <a id="attention"></a>Needs your attention
-
-- ⚠️ **Template parts missing**: Image. Each is filled or marked as not known from the sources ([page template](#sec-template)).
+## <a id="attention"></a>Needs attention
 
 14 statements to look at, the most serious first. Each links to its entry below.
 
@@ -836,7 +835,7 @@ Belongs to the variant [`v-king`](#var-v-king), not to the main version.
 
   ✅ Found word for word on scan page 100.
 
-  **Shown on the English page in these words**; where they differ from the stored text they are bold:
+  **Shown on the English page in these words**; where they differ from the stored text they are bold (also shown on the Polish page: see that sheet):
 
   > I ween that I hung on the windy tree,\
   > Hung there for nights full nine;\
@@ -955,6 +954,8 @@ Belongs to the variant [`v-king`](#var-v-king), not to the main version.
   > gdym się z Odinem rozpierał, moją wymową. Ty zawsze najmędrszy z ludzi!
 
   ❔ **Read from the page image**: the scan has no recognised text, so no script can find these words. To be proofread against the image.
+
+  Not shown on the English page; shown on the Polish page (see that sheet).
 
 ✅ **Checker: supported** (2026-12-24).
 
@@ -1230,6 +1231,8 @@ Belongs to the variant [`v-king`](#var-v-king), not to the main version.
   > Hugin (myśl) i Munin (pamięć) latają codzień po ziemskiéj posadzie. Lękam się o Hugina, że niepowraca, więcéj się trwożę o Munina
 
   ❔ **Read from the page image**: the scan has no recognised text, so no script can find these words. To be proofread against the image.
+
+  Not shown on the English page; shown on the Polish page (see that sheet).
 
 ✅ **Checker: supported** (2026-12-24).
 
@@ -1762,7 +1765,31 @@ Every part of the page template is filled, or marked as not known from the sourc
 | Relatives | filled |
 | Main myths | filled |
 | Variants | filled |
-| Image | ⚠️ **missing**: neither filled nor marked as not known |
+| Image | filled |
+
+<sub>[↑ contents](#contents)</sub>
+
+## <a id="sec-image"></a>Image
+
+The image has a record and an approval of its own.
+
+- **Record:** `image:odin-watercolour-smk`, [`content/images/odin-watercolour-smk.yaml`](../../../content/images/odin-watercolour-smk.yaml)
+- **State:** English: written, not approved · Polish: written, not approved
+
+<img src="../../../content/images/odin-watercolour-smk.jpg" alt="Watercolour of a bearded man in a blue cloak, seated with a spear between two dark birds and two wolves, in a border of interlaced plants and animals: Odin." width="360">
+
+| Field | Value |
+|---|---|
+| Title | Odin |
+| Creator | Lorenz Frølich |
+| Date | 1844 |
+| Origin | [https://open.smk.dk/en/artwork/image/KKSgb5293](https://open.smk.dk/en/artwork/image/KKSgb5293) |
+| Institution | Statens Museum for Kunst (National Gallery of Denmark), Copenhagen |
+| Licence | Public domain (`public-domain`) |
+| Credit | Lorenz Frølich, Odin, 1844, KKSgb5293, Statens Museum for Kunst |
+| Alt text | Watercolour of a bearded man in a blue cloak, seated with a spear between two dark birds and two wolves, in a border of interlaced plants and animals: Odin. |
+| AI-generated | no |
+| Image file | [`odin-watercolour-smk.jpg`](../../../content/images/odin-watercolour-smk.jpg), sha256 `8a20a010f80ae494027d5549cfa614a82124f0ea44df61740c4775ea4e1bcd36` |
 
 <sub>[↑ contents](#contents)</sub>
 
@@ -1773,7 +1800,7 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 ### <a id="g-asgard"></a>Asgard (`glossary:asgard`)
 
 - **File:** [`content/glossary/asgard.yaml`](../../../content/glossary/asgard.yaml) · Place · Norse
-- **State:** English: pre-checked, not approved · Polish: not written yet
+- **State:** English: pre-checked, not approved · Polish: written, not approved
 - **Term:** Asgard
 
 #### <a id="g-asgard--g1"></a>`g1`
@@ -1829,7 +1856,7 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 ### <a id="g-draupnir"></a>Draupnir (`glossary:draupnir`)
 
 - **File:** [`content/glossary/draupnir.yaml`](../../../content/glossary/draupnir.yaml) · Object · Norse
-- **State:** English: pre-checked, not approved · Polish: not written yet
+- **State:** English: pre-checked, not approved · Polish: written, not approved
 - **Term:** Draupnir
 
 #### <a id="g-draupnir--g1"></a>`g1`
@@ -1887,7 +1914,7 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 ### <a id="g-fenrir"></a>Fenrir (`glossary:fenrir`)
 
 - **File:** [`content/glossary/fenrir.yaml`](../../../content/glossary/fenrir.yaml) · Being · Norse
-- **State:** English: pre-checked, not approved · Polish: not written yet
+- **State:** English: pre-checked, not approved · Polish: written, not approved
 - **Term:** Fenrir
 
 #### <a id="g-fenrir--g1"></a>`g1`
@@ -1943,7 +1970,7 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 ### <a id="g-gungnir"></a>Gungnir (`glossary:gungnir`)
 
 - **File:** [`content/glossary/gungnir.yaml`](../../../content/glossary/gungnir.yaml) · Object · Norse
-- **State:** English: pre-checked, not approved · Polish: not written yet
+- **State:** English: pre-checked, not approved · Polish: written, not approved
 - **Term:** Gungnir
 
 #### <a id="g-gungnir--g1"></a>`g1`
@@ -1989,7 +2016,7 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 ### <a id="g-mimir"></a>Mimir (`glossary:mimir`)
 
 - **File:** [`content/glossary/mimir.yaml`](../../../content/glossary/mimir.yaml) · Being · Norse
-- **State:** English: pre-checked, not approved · Polish: not written yet
+- **State:** English: pre-checked, not approved · Polish: written, not approved
 - **Term:** Mimir
 
 #### <a id="g-mimir--g1"></a>`g1`
@@ -2035,7 +2062,7 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 ### <a id="g-runes"></a>Runes (`glossary:runes`)
 
 - **File:** [`content/glossary/runes.yaml`](../../../content/glossary/runes.yaml) · Object · Norse
-- **State:** English: pre-checked, not approved · Polish: not written yet
+- **State:** English: pre-checked, not approved · Polish: written, not approved
 - **Term:** Runes
 
 #### <a id="g-runes--g1"></a>`g1`
@@ -2073,7 +2100,7 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 ### <a id="g-sleipnir"></a>Sleipnir (`glossary:sleipnir`)
 
 - **File:** [`content/glossary/sleipnir.yaml`](../../../content/glossary/sleipnir.yaml) · Being · Norse
-- **State:** English: pre-checked, not approved · Polish: not written yet
+- **State:** English: pre-checked, not approved · Polish: written, not approved
 - **Term:** Sleipnir
 
 #### <a id="g-sleipnir--g1"></a>`g1`
@@ -2121,7 +2148,7 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 ### <a id="g-valhalla"></a>Valhalla (`glossary:valhalla`)
 
 - **File:** [`content/glossary/valhalla.yaml`](../../../content/glossary/valhalla.yaml) · Place · Norse
-- **State:** English: pre-checked, not approved · Polish: not written yet
+- **State:** English: pre-checked, not approved · Polish: written, not approved
 - **Term:** Valhalla
 
 #### <a id="g-valhalla--g1"></a>`g1`
@@ -2173,7 +2200,7 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 ### <a id="g-valkyries"></a>Valkyries (`glossary:valkyries`)
 
 - **File:** [`content/glossary/valkyries.yaml`](../../../content/glossary/valkyries.yaml) · Being · Norse
-- **State:** English: pre-checked, not approved · Polish: not written yet
+- **State:** English: pre-checked, not approved · Polish: written, not approved
 - **Term:** Valkyries
 
 #### <a id="g-valkyries--g1"></a>`g1`
@@ -2231,7 +2258,7 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 ### <a id="g-yggdrasil"></a>Yggdrasil (`glossary:yggdrasil`)
 
 - **File:** [`content/glossary/yggdrasil.yaml`](../../../content/glossary/yggdrasil.yaml) · Object · Norse
-- **State:** English: pre-checked, not approved · Polish: not written yet
+- **State:** English: pre-checked, not approved · Polish: written, not approved
 - **Term:** Yggdrasil
 
 #### <a id="g-yggdrasil--g1"></a>`g1`
@@ -2306,15 +2333,17 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 
 ## <a id="approval"></a>Approval
 
-**Only the owner approves.** This sheet records nothing, and no tool or agent may approve a text. To approve, say so in plain words in the session. For example: "I approve the English page of Odin." Doubtful claims come to you as questions in the session; the rest is approved from this sheet.
+**The owner does not review each page.** By the owner's decision of 2026-12-24 a text or an image counts as approved once a separate checker has found every statement supported and all checks pass. An approval says who gave it: `by: checks` or `by: owner`. This sheet records nothing. It is the readable record of what was checked.
 
-The session then records, in each file, the date of your approval and the fingerprint below. A fingerprint is computed from what a reader of the English page sees (the names, the sentences, the citations and the quotes the page shows) and from the evidence you checked each statement against, as both stand on this sheet: for every citation the volume, the scan pages and every quoted passage word for word. So the approval belongs to this text and to these passages, and to no others: if a word of the text or of a quoted passage changes afterwards, or a citation is moved to another volume or scan page, the fingerprint no longer matches, the approval counts as stale and the build fails until you approve again.
+The conditions are checked, and the approval is recorded, by `node tools/content/approve.ts norse/odin en`, for each file on its own. The tool refuses while one condition does not hold, and it never writes an approval in the owner's name.
 
-The fingerprint does not cover the checker's verdicts and the flags: they are notes on the text, not part of it. They are guarded another way: an approved file must carry a verdict that still belongs to its statement on every statement with citations, and the content check fails where one is missing, stale or *not supported*. A verdict never stands in for your approval: a new pre-check of a changed passage leaves the approval stale.
+An approval stores the fingerprint below. A fingerprint is computed from what a reader of the English page sees (the names, the sentences, the citations and the quotes the page shows) and from the evidence each statement was checked against, as both stand on this sheet: for every citation the volume, the scan pages and every quoted passage word for word. So the approval belongs to this text and to these passages, and to no others: if a word of the text or of a quoted passage changes afterwards, or a citation is moved to another volume or scan page, the fingerprint no longer matches, the approval counts as stale and the build fails until the change is checked and approved again.
+
+The fingerprint does not cover the checker's verdicts and the flags: they are notes on the text, not part of it. They are guarded another way: an approved file must carry a verdict that still belongs to its statement on every statement with citations, and the content check fails where one is missing, stale or *not supported*. An approval by the checks asks for more, and counts only while every verdict is *supported* and no flag is open. A new verdict alone never renews an approval: after a change to the text or to a passage it is given anew.
 
 | File | Language | Fingerprint an approval would record | Now |
 |---|---|---|---|
-| `norse/odin` | `en` | `sha256:0bf91a1dbc1a78a28e3cd7a8118e578e735481e2053577094f65413ca74b54e1` | pre-checked, not approved |
+| `norse/odin` | `en` | `sha256:aa43d4de0e875462647fb85a864aee09f821b4f35cd8c66e343f2556a80b80f1` | pre-checked, not approved |
 | `glossary:asgard` | `en` | `sha256:827dfdf889f1627aeabf895e6cce2ffae0b92e8d425fa06bb696f6bfb2512b83`<br>recorded with `with: norse/odin` | pre-checked, not approved |
 | `glossary:draupnir` | `en` | `sha256:d283f329eb8b541382f351c62140441af4b2e8306b9dae86375e3cbcf4d72de6`<br>recorded with `with: norse/odin` | pre-checked, not approved |
 | `glossary:fenrir` | `en` | `sha256:3462be2be9477d95ef5945363aeee1e1202cd14d5b2fb908b5d709ed035ca54d`<br>recorded with `with: norse/odin` | pre-checked, not approved |
@@ -2325,6 +2354,22 @@ The fingerprint does not cover the checker's verdicts and the flags: they are no
 | `glossary:valhalla` | `en` | `sha256:dd3f3c579cb48073de09cc3e8d108256d92f88ec09c56f5eb42776081060caeb`<br>recorded with `with: norse/odin` | pre-checked, not approved |
 | `glossary:valkyries` | `en` | `sha256:d9f790fbd68a8fc6bd5792e96c7d5601355a6c2a52896e65e091b54f6e5acb51`<br>recorded with `with: norse/odin` | pre-checked, not approved |
 | `glossary:yggdrasil` | `en` | `sha256:5ae2308a2227eb3f7d18830e712d8142fee0054ded9440b97811ba98292c0719`<br>recorded with `with: norse/odin` | pre-checked, not approved |
+| `image:odin-watercolour-smk` | `en` | `sha256:b9ae4ccd29092b320829d721cd85c22778a22056693f514301c8bfeed91b6dde` | written, not approved |
+
+What an approval by the checks still lacks:
+
+- `norse/odin`: nothing that the file itself shows, only the record; the tool runs the content check first
+- `glossary:asgard`: nothing that the file itself shows, only the record; the tool runs the content check first
+- `glossary:draupnir`: nothing that the file itself shows, only the record; the tool runs the content check first
+- `glossary:fenrir`: nothing that the file itself shows, only the record; the tool runs the content check first
+- `glossary:gungnir`: nothing that the file itself shows, only the record; the tool runs the content check first
+- `glossary:mimir`: nothing that the file itself shows, only the record; the tool runs the content check first
+- `glossary:runes`: nothing that the file itself shows, only the record; the tool runs the content check first
+- `glossary:sleipnir`: nothing that the file itself shows, only the record; the tool runs the content check first
+- `glossary:valhalla`: nothing that the file itself shows, only the record; the tool runs the content check first
+- `glossary:valkyries`: nothing that the file itself shows, only the record; the tool runs the content check first
+- `glossary:yggdrasil`: nothing that the file itself shows, only the record; the tool runs the content check first
+- `image:odin-watercolour-smk`: nothing that the file itself shows, only the record; the tool runs the content check first
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint norse/odin en` prints it from the content file.
 

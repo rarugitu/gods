@@ -2,7 +2,13 @@
 // pages made with it (src/lib/pages.ts) and the refusals of a build
 // (src/lib/site-content.ts), on the fixture site of tests/fixtures/.
 import assert from "node:assert/strict";
-import { cpSync, mkdtempSync, rmSync } from "node:fs";
+import {
+  cpSync,
+  mkdtempSync,
+  readFileSync,
+  rmSync,
+  writeFileSync,
+} from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { after, test } from "node:test";
@@ -15,6 +21,7 @@ import {
   shortfalls,
   shownImages,
   staleApprovals,
+  unmetApprovals,
   visibility,
 } from "../../src/lib/visibility.ts";
 import {
@@ -295,6 +302,40 @@ test("a stale approval is found, and stops the public build only", () => {
   for (const state of ["coming-soon", "released", "draft"] as const) {
     assert.equal(loadSiteContent(settings(state)).gods.size, 5);
   }
+});
+
+test("an approval by the checks that does not hold makes nothing public, and stops the public build only", () => {
+  assert.deepEqual(unmetApprovals(model), []);
+  const root = mkdtempSync(join(tmpdir(), "numina-unmet-"));
+  temporary.push(root);
+  cpSync(FIXTURE, root, { recursive: true });
+  // The page has a statement that is only partly supported.
+  const file = join(root, "content/gods/testian/testus.yaml");
+  const text = readFileSync(file, "utf8");
+  const changed = text.replace(
+    "  en:\n    by: owner\n    date:",
+    "  en:\n    by: checks\n    date:",
+  );
+  assert.notEqual(changed, text);
+  writeFileSync(file, changed);
+  const unmet = loadContent(root);
+  assert.deepEqual(
+    unmetApprovals(unmet).map((item) => `${item.key} ${item.lang}`),
+    ["testian/testus en"],
+  );
+  assert.equal(
+    languageState(unmet, doc("testian/testus", unmet), "en"),
+    "unapproved",
+  );
+  assert.equal(isReady(unmet, doc("testian/testus", unmet)), false);
+  for (const state of ["coming-soon", "released"] as const) {
+    assert.throws(() => loadSiteContent(settings(state, root)), {
+      name: "ContentError",
+      message:
+        /The public build stops: 1 approval by the checks does not hold\.[^]*testus\.yaml: approved by the checks in "en", but: .*only partly supported: /,
+    });
+  }
+  assert.equal(loadSiteContent(settings("draft", root)).gods.size, 5);
 });
 
 test("content that fails the format check stops every build", () => {

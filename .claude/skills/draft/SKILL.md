@@ -1,6 +1,6 @@
 ---
 name: draft
-description: Step 2 of the content chain. Writes the English page of a god, and the glossary entries it needs, from the evidence files; or revises the sentences the pre-check or the owner sent back. Use after the harvest, and again after every pre-check with findings.
+description: Step 2 of the content chain. Writes the English page of a god, and the glossary entries it needs, from the evidence files; or revises the sentences that the pre-check or a settled flag sent back. Use after the harvest, and again after every pre-check with findings.
 ---
 
 # Draft
@@ -58,11 +58,11 @@ The first draft of the pilot claimed slightly more than its lines in many places
 2. Change only what is named. A changed sentence, citation or quote makes its verdict stale: that is intended. Leave every `check:` block as it is, stale ones too, and never delete a flag of someone else. A sentence you do not touch stays byte for byte.
 3. If the evidence lacks something, do not search the books yourself: ask in the report for a supplement (`harvest`), with the lines you need.
 4. If a new sentence is needed, it gets a new id. An id is never used again for another sentence.
-5. In an approved file, change nothing unless the owner asked for it.
+5. In an approved file, change nothing but what the list names: every change makes the approval stale.
 
 ## Boundaries
 
-You write the page, `content/glossary/**` and additions to `content/data/*.yaml`. Evidence files are not yours: report an error in them. A doubt only the owner can settle becomes a flag (`by: drafter`, `status: open`), as a short question with a recommendation. Scratch work goes into a folder from `mktemp -d`. No commits, no subagents. If the format cannot hold what the guide asks, write the nearest honest form and report the gap.
+You write the page, `content/glossary/**` and additions to `content/data/*.yaml`. Evidence files are not yours: report an error in them. A doubt you cannot settle becomes a flag (`by: drafter`, `status: open`), as a short question with **one recommendation**: the session takes it (guide, section 17, "Standing rule"). Scratch work goes into a folder from `mktemp -d`. No commits, no subagents. If the format cannot hold what the guide asks, write the nearest honest form and report the gap.
 
 ## Must pass
 
@@ -70,4 +70,4 @@ You write the page, `content/glossary/**` and additions to `content/data/*.yaml`
 
 ## Report
 
-Fields filled, word count · stories chosen, stories left out and why · each choice between disagreeing sources · pages looked at as images · errors found in the evidence · gaps, and data added with its Polish label · questions for the owner, each with a recommendation · the results of both checks. In a revision: per point what you did, **the ids that changed and the new ids**, and what you decided against the Checker, with the reason.
+Fields filled, word count · stories chosen, stories left out and why · each choice between disagreeing sources · pages looked at as images · errors found in the evidence · gaps, and data added with its Polish label · open questions, each with a recommendation · the results of both checks. In a revision: per point what you did, **the ids that changed and the new ids**, and what you decided against the Checker, with the reason.

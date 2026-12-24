@@ -2,7 +2,7 @@
 
 # Zeus: language review (Polish)
 
-This sheet is for the owner's review of the **Polish** text. That review covers **language and name forms only**: the claims and their passages are reviewed on the [English sheet](zeus.en.md). Each row sets the English text beside its translation. The sheet records nothing: [only the owner approves](#approval).
+This sheet is the record of the language check of the **Polish** text. That check covers **language and name forms only**: the claims and their passages are on the [English sheet](zeus.en.md). Each row sets the English text beside its translation. The sheet records no approval: [how a text is approved](#approval).
 
 - **File:** `greek/zeus`, [`content/gods/greek/zeus.yaml`](../../../content/gods/greek/zeus.yaml)
 - **English text, which must be approved first:** ⚠️ not approved
@@ -14,7 +14,7 @@ This sheet is for the owner's review of the **Polish** text. That review covers 
 
 ## <a id="contents"></a>Contents
 
-- [Needs your attention](#attention) (2)
+- [Needs attention](#attention) (2)
 - [Names and titles](#sec-names)
 - [Sentences](#sec-sentences)
 - [Citations](#sec-citations)
@@ -24,7 +24,7 @@ This sheet is for the owner's review of the **Polish** text. That review covers 
 - [Approval](#approval)
 - [Legend](#legend)
 
-## <a id="attention"></a>Needs your attention
+## <a id="attention"></a>Needs attention
 
 - ⚠️ **The English text is not approved**. The Polish text is translated from the approved English text, so that one comes first.
 - ⚠️ **The English text is not approved** (`image:zeus-tetradrachm-cleveland`). The Polish text is translated from the approved English text, so that one comes first.
@@ -370,7 +370,7 @@ Shown on the Polish page:
 - **Record:** `image:zeus-tetradrachm-cleveland`, [`content/images/zeus-tetradrachm-cleveland.yaml`](../../../content/images/zeus-tetradrachm-cleveland.yaml)
 - **State:** English: written, not approved · Polish: written, not approved
 
-<img src="../../../content/images/zeus-tetradrachm-cleveland.jpg" alt="Srebrna moneta: brodaty mężczyzna z nagim torsem siedzi na krześle bez oparcia, trzyma orła i długą laskę; po prawej greckie litery. Tetradrachma: Zeus (rewers)." width="360">
+<img src="../../../content/images/zeus-tetradrachm-cleveland.jpg" alt="Srebrna moneta: brodaty mężczyzna z nagim torsem siedzi, trzyma orła i długą laskę; pod orłem przednia połowa skrzydlatego konia, po prawej greckie litery. Tetradrachma: Zeus (rewers)." width="360">
 
 |   | English | Polish |
 |---|---|---|
@@ -379,7 +379,7 @@ Shown on the Polish page:
 | Date | 336–323 BC | 336–323 p.n.e. |
 | Institution | Cleveland Museum of Art | Cleveland Museum of Art |
 | Credit | Cleveland Museum of Art, Gift of J. H. Wade, 1916.981.b | Cleveland Museum of Art, Gift of J. H. Wade, 1916.981.b |
-| Alt text | Silver coin: a bare-chested, bearded man on a backless seat holds an eagle and a long staff; Greek letters run down the right side. Tetradrachm: Zeus (reverse). | Srebrna moneta: brodaty mężczyzna z nagim torsem siedzi na krześle bez oparcia, trzyma orła i długą laskę; po prawej greckie litery. Tetradrachma: Zeus (rewers). |
+| Alt text | Silver coin: a bearded, bare-chested man sits holding an eagle and a long staff; below the eagle, half a winged horse; on the right, Greek letters. Tetradrachm: Zeus (reverse). | Srebrna moneta: brodaty mężczyzna z nagim torsem siedzi, trzyma orła i długą laskę; pod orłem przednia połowa skrzydlatego konia, po prawej greckie litery. Tetradrachma: Zeus (rewers). |
 
 ## <a id="sec-glossary"></a>Glossary entries
 
@@ -387,7 +387,7 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 
 ### <a id="g-aegis"></a>aegis (`glossary:aegis`)
 
-- **State:** English: approved on 2026-12-24 · Polish: written, not approved
+- **State:** English: approved by the owner on 2026-12-24 · Polish: written, not approved
 
 |   | English | Polish |
 |---|---|---|
@@ -401,7 +401,7 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 
 ### <a id="g-olympus"></a>Olympus (`glossary:olympus`)
 
-- **State:** English: approved on 2026-12-24 · Polish: written, not approved
+- **State:** English: approved by the owner on 2026-12-24 · Polish: written, not approved
 
 |   | English | Polish |
 |---|---|---|
@@ -415,7 +415,7 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 
 ### <a id="g-tartarus"></a>Tartarus (`glossary:tartarus`)
 
-- **State:** English: approved on 2026-12-24 · Polish: written, not approved
+- **State:** English: approved by the owner on 2026-12-24 · Polish: written, not approved
 
 |   | English | Polish |
 |---|---|---|
@@ -430,7 +430,7 @@ The same in every language: Τάρταρος (`grc`, Ancient Greek).
 
 ### <a id="g-titans"></a>Titans (`glossary:titans`)
 
-- **State:** English: approved on 2026-12-24 · Polish: written, not approved
+- **State:** English: approved by the owner on 2026-12-24 · Polish: written, not approved
 
 |   | English | Polish |
 |---|---|---|
@@ -443,11 +443,13 @@ The same in every language: Τάρταρος (`grc`, Ancient Greek).
 
 ## <a id="approval"></a>Approval
 
-**Only the owner approves.** This sheet records nothing, and no tool or agent may approve a text. To approve, say so in plain words in the session. For example: "I approve the Polish page of Zeus." Doubtful claims come to you as questions in the session; the rest is approved from this sheet.
+**The owner does not review each page.** By the owner's decision of 2026-12-24 a text or an image counts as approved once a separate checker has found every statement supported and all checks pass. An approval says who gave it: `by: checks` or `by: owner`. This sheet records nothing. It is the readable record of what was checked.
 
-The session then records, in each file, the date of your approval and the fingerprint below. A fingerprint is computed from what a reader of the Polish page sees: the names, the sentences, the citations and the quotes the page shows, as they stand on this sheet. So the approval belongs to this text and to no other: if a word of it changes afterwards, the fingerprint no longer matches, the approval counts as stale and the build fails until you approve again.
+The conditions are checked, and the approval is recorded, by `node tools/content/approve.ts greek/zeus pl`, for each file on its own. The tool refuses while one condition does not hold, and it never writes an approval in the owner's name.
 
-This review covers language and name forms only, so this fingerprint does not cover the evidence: the volume and the scan pages of a citation, and the stored passages that the Polish page does not print. Those belong to your approval of the English text, which is given claim by claim against the passages and goes stale when one of them changes; the Polish approval then waits until the English text is approved again.
+An approval stores the fingerprint below. A fingerprint is computed from what a reader of the Polish page sees: the names, the sentences, the citations and the quotes the page shows, as they stand on this sheet. So the approval belongs to this text and to no other: if a word of it changes afterwards, the fingerprint no longer matches, the approval counts as stale and the build fails until the change is checked and approved again.
+
+This review covers language and name forms only, so this fingerprint does not cover the evidence: the volume and the scan pages of a citation, and the stored passages that the Polish page does not print. Those belong to the approval of the English text, which is given claim by claim against the passages and goes stale when one of them changes; the Polish approval then waits until the English text is approved again.
 
 | File | Language | Fingerprint an approval would record | Now |
 |---|---|---|---|
@@ -456,7 +458,16 @@ This review covers language and name forms only, so this fingerprint does not co
 | `glossary:olympus` | `pl` | `sha256:8261eff46c3a8005f3223fd55b9ba10f4214b1f827a983680a7e498234369b2e`<br>recorded with `with: greek/zeus` | written, not approved |
 | `glossary:tartarus` | `pl` | `sha256:8baa76683f77e9d4a22f6362f64a29ece42ce06e264a084b6357ab9b2bbab8d2`<br>recorded with `with: greek/zeus` | written, not approved |
 | `glossary:titans` | `pl` | `sha256:279037b56084c687b1a0ed37780a08a8409f819c450dc197f6ff0106b9ed0cf2`<br>recorded with `with: greek/zeus` | written, not approved |
-| `image:zeus-tetradrachm-cleveland` | `pl` | `sha256:a96522b1f6834c24ae35a5cd19bc49f9c1045c6af1160b6b4c58dea567e48f79` | written, not approved |
+| `image:zeus-tetradrachm-cleveland` | `pl` | `sha256:2e5ff5c20dfe0713e6891814e122618588aab8c0e644c7af9afff32538309abd` | written, not approved |
+
+What an approval by the checks still lacks:
+
+- `greek/zeus`: not approved in "en"
+- `glossary:aegis`: nothing that the file itself shows, only the record; the tool runs the content check first
+- `glossary:olympus`: nothing that the file itself shows, only the record; the tool runs the content check first
+- `glossary:tartarus`: nothing that the file itself shows, only the record; the tool runs the content check first
+- `glossary:titans`: nothing that the file itself shows, only the record; the tool runs the content check first
+- `image:zeus-tetradrachm-cleveland`: not approved in "en"
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint greek/zeus pl` prints it from the content file.
 

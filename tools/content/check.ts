@@ -11,7 +11,7 @@
 //       approved in every language, and every cited volume is in the library.
 //   node tools/content/check.ts --status
 //       Also prints the table of files and languages with the state of each:
-//       not-written, draft, pre-checked, approved, stale or ready.
+//       not-written, draft, pre-checked, approved, stale, unmet or ready.
 //   node tools/content/check.ts --json
 //       Prints one JSON document instead: mode, findings, counts and, with
 //       --status, the state of every file.
@@ -38,6 +38,7 @@ import { existsSync } from "node:fs";
 import { join } from "node:path";
 
 import { allDocs, loadContent } from "../lib/content.ts";
+import type { ContentModel } from "../lib/content.ts";
 import {
   countFindings,
   libraryFromRoot,
@@ -179,6 +180,50 @@ async function passagesOf(
   }
 }
 
+/** The content of a root, and what the content rules are run with. */
+export interface OpenContent {
+  model: ContentModel;
+  /** The options of `runContentRules`, but for the mode and the date. */
+  options: Omit<RuleOptions, "mode">;
+  /** How many volumes the source library has. */
+  volumes: number;
+  /** Why the addresses of citations cannot be checked, when they cannot. */
+  failure?: string;
+}
+
+/**
+ * Reads the content of a root with its source library and its passage index,
+ * as this check does. Throws a `PlanError` or a `LibraryError` when the
+ * library cannot be read.
+ */
+export async function openContent(
+  root: string,
+  bridge: BridgeLoader = loadBridge,
+): Promise<OpenContent> {
+  const library = libraryFromRoot(root);
+  const volumes = library.list().map((volume) => volume.id);
+  const model = loadContent(
+    volumes.length === 0 ? { root } : { root, volumes },
+  );
+  const passages = await passagesOf(root, library, bridge);
+  const options: OpenContent["options"] = { library, root };
+  if (passages.checker !== undefined) options.passages = passages.checker;
+  return {
+    model,
+    options,
+    volumes: volumes.length,
+    ...(passages.failure === undefined ? {} : { failure: passages.failure }),
+  };
+}
+
+/** True for the errors that say that the source library cannot be read. */
+export function isLibraryFault(error: unknown): error is Error {
+  return (
+    error instanceof Error &&
+    (error.name === "PlanError" || error.name === "LibraryError")
+  );
+}
+
 /** Runs the tool; returns the exit code. */
 export async function main(
   argv: readonly string[],
@@ -199,25 +244,16 @@ export async function main(
     return 2;
   }
 
-  let library: LibraryAccess;
+  let content: OpenContent;
   try {
-    library = libraryFromRoot(args.root);
+    content = await openContent(args.root, bridge);
   } catch (error) {
-    if (
-      !(error instanceof Error) ||
-      (error.name !== "PlanError" && error.name !== "LibraryError")
-    )
-      throw error;
+    if (!isLibraryFault(error)) throw error;
     err(`the source library cannot be read: ${error.message}`);
     return 1;
   }
-  const volumes = library.list().map((volume) => volume.id);
-  const model = loadContent(
-    volumes.length === 0 ? { root: args.root } : { root: args.root, volumes },
-  );
-  const passages = await passagesOf(args.root, library, bridge);
-  const options: RuleOptions = { mode: args.mode, library, root: args.root };
-  if (passages.checker !== undefined) options.passages = passages.checker;
+  const { model, volumes, failure } = content;
+  const options: RuleOptions = { ...content.options, mode: args.mode };
   if (args.today !== null) options.today = args.today;
   const findings = runContentRules(model, options);
   const count = countFindings(findings);
@@ -233,19 +269,17 @@ export async function main(
           count,
           findings,
           ...(rows === null ? {} : { status: rows }),
-          ...(passages.failure === undefined
-            ? {}
-            : { failures: [passages.failure] }),
+          ...(failure === undefined ? {} : { failures: [failure] }),
         },
         null,
         2,
       ),
     );
-    return count.error > 0 || passages.failure !== undefined ? 1 : 0;
+    return count.error > 0 || failure !== undefined ? 1 : 0;
   }
 
   printFindings(findings, out);
-  if (volumes.length === 0 && files > 0) {
+  if (volumes === 0 && files > 0) {
     out(
       "note: no source library found under this root: every cited volume is unknown",
     );
@@ -259,8 +293,8 @@ export async function main(
     if (count[severity] > 0) out(`${PLURAL[severity]}: ${count[severity]}`);
   }
   const summary = `content check (${args.mode} mode): ${files} file${files === 1 ? "" : "s"}, ${SEVERITIES.map((severity) => `${count[severity]} ${count[severity] === 1 ? severity : PLURAL[severity]}`).join(", ")}`;
-  if (passages.failure !== undefined) err(`error: ${passages.failure}`);
-  if (count.error > 0 || passages.failure !== undefined) {
+  if (failure !== undefined) err(`error: ${failure}`);
+  if (count.error > 0 || failure !== undefined) {
     err(`${summary}: FAILED`);
     return 1;
   }

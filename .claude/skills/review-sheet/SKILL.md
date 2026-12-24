@@ -1,26 +1,39 @@
 ---
 name: review-sheet
-description: Steps 4 and 7 of the content chain. Writes the review sheets of a page and its glossary entries, in English or Polish, and puts the open questions to the owner. Use when the pre-check or the language check has no finding left, and again after every answer or correction.
+description: Steps 4 and 7 of the content chain. Settles the open flags of a page and its glossary entries by the recommended option, and writes the review sheets in English or Polish, the readable record of what was checked. Use when the pre-check or the language check has no finding left, and again after every answer or correction.
 ---
 
-# Review sheet and questions
+# Open flags and review sheet
 
 **Arguments:** `<pantheon>/<god> <language>`: `en` for the claim review, `pl` for the language review.
 
-**Who:** the session the owner talks to. This step cannot be given to an agent, because it ends in a conversation.
+**Who:** the session.
 
-**Goal:** a sheet the owner can approve from, covering every file that needs an approval, and as few questions as possible.
+**Goal:** no open flag, and a sheet on which anyone can see what was checked, for every file that needs an approval. **No question goes to the owner** (standing rule of 2026-12-24; `docs/CONTENT-GUIDE.md`, section 17).
 
 ## Read
 
-`review/README.md`; `docs/CONTENT-GUIDE.md`, section 15, "4 Review" and "7 Review"; `docs/CONTENT-FORMAT.md`, section 10, "Flags" and "Approvals and fingerprints".
+`review/README.md`; `docs/CONTENT-GUIDE.md`, section 15, "4 Approval" and "7 Approval", and "Standing rule" in section 17; `docs/CONTENT-FORMAT.md`, section 10, "Flags" and "Approvals and fingerprints".
 
 ## Before the sheet
 
-- English: `node .claude/skills/draft/measure.ts <pantheon>/<god>` reports no missing and no stale verdict, for the page and for each new entry (`glossary:<id>`). No `not-supported` is left; a `partly` is mended or carries a flag.
-- The image is chosen and its id stands in the page (`.claude/skills/find-image/SKILL.md`). The fingerprint covers it, so an image added after the approval makes the approval of the page stale in every language. If there is no image yet, tell the owner so before the review and let the owner choose: wait, or approve twice.
-- Polish: the English approval is recorded and valid; the language check has no open note except those for the owner.
+- English: `node .claude/skills/draft/measure.ts <pantheon>/<god>` reports no missing and no stale verdict, for the page and for each new entry (`glossary:<id>`). Every verdict is `supported`: a `not-supported` or a `partly` goes back to the Drafter.
+- The image is chosen and its id stands in the page (`.claude/skills/find-image/SKILL.md`). The fingerprint covers it, so an image added after the approval makes the approval of the page stale in every language.
+- Polish: the English approval is recorded and counts; the language check has been made by a fresh agent.
 - `node tools/content/check.ts`: 0 errors.
+
+## The open flags
+
+Collect them (`node tools/content/check.ts` prints `flag-open`), with the questions of the reports. For each:
+
+1. Look whether it is settled already: by the guide and its section 17, the PRD, the rank of the sources, or an earlier answer (`grep -rh 'answer:' content/`). An earlier answer binds: the same question gets the same answer on every page.
+2. Otherwise take the recommended option of whoever raised it. If there is none, or if two agents recommend different things, choose the option that claims less and stays closer to the cited passage.
+3. Write it into the flag: `status: resolved`, `answer: "<what was decided> (standing rule of the owner, 2026-12-24)"`. The answer says what was decided and why in half a sentence. It never says that the owner decided this point.
+4. If the answer changes a sentence, a citation or a quote: `draft` (revision), then `pre-check` for the changed statements. In Polish: the change, and a look at the sentences around it.
+
+**The rule settles choices, not facts.** A statement that its passage does not carry is mended or taken out; no answer makes it supported. An answer that settles a rule for later pages is named in the report and added to the guide.
+
+Four things are still for the owner, because they are no questions of content: a doubt about the copyright rule, a change of the PRD or of the list of sources, an AI-generated image, and the release.
 
 ## The sheets
 
@@ -35,40 +48,16 @@ The second command lists the glossary entries in the approval table of the sheet
 node tools/content/review-sheet.ts <pantheon>/<god> glossary:<id> --lang en
 ```
 
-An approval covers only what the owner has seen on a sheet. Never let an entry pass with a page whose sheet does not show it.
+What is approved stands on a sheet. Never let an entry pass with a page whose sheet does not show it.
 
-Read the sheet once as the owner will, above all "Needs your attention". Every line there is either in order as it stands, or a question, or work for the Drafter. Sheets are generated: a mistake is corrected in the content file.
+Read the sheet once from top to bottom, as a reader who doubts every sentence, above all "Needs attention". Every line there is either in order as it stands, or work for the Drafter or the Checker. The section "Approval" lists what an approval by the checks still lacks. Sheets are generated: a mistake is corrected in the content file.
 
-## The questions
+Write the sheets again after every change, answers included. `node tools/content/review-sheet.ts <pantheon>/<god> --lang en --check` says whether the sheet on disk is up to date.
 
-Collect the open flags (`node tools/content/check.ts` prints `flag-open`) and the questions of the reports. Then sort them:
+## Afterwards
 
-1. What the guide, the PRD or an earlier answer settles is not a question. Look through section 17 of the guide and the answered flags: `grep -rh 'answer:' content/`.
-2. What the rank of the sources settles is not a question either.
-3. What is left goes to the owner, the weightiest first, at most five at a time.
-
-Each question stands on its own, for a reader who has not seen the file, the flag or any report:
-
-- the sentence as it stands now, in full;
-- what the book says, in a few of its words, with the work and the passage;
-- what is to be decided, in one plain sentence;
-- two or three answers, the recommended one first, with the reason in half a sentence.
-
-No ids, field names, verdict words or file paths in the question. For a question about Polish, give the Polish wordings and explain them in English. If the text would change, show the new sentence.
-
-## The answers
-
-1. Write each answer into its flag: `status: resolved`, `answer: "… (owner, <date>)"`. A question that had no flag and settles a rule for later pages is named in the report, so that the guide can be brought up to date with the owner's consent.
-2. If the answer changes a sentence, a citation or a quote: `draft` (revision), then `pre-check` for the changed statements, then the sheet again. In Polish: the change, and a look at the sentences around it.
-3. Write the sheets again after every change, answers included. `node tools/content/review-sheet.ts <pantheon>/<god> --lang en --check` says whether the sheet on disk is up to date.
-
-## Handing it over
-
-1. Commit the content files and the sheets by path, and push the branch: the owner reads the sheet on GitHub.
-2. Keep the hash of that commit. `record-approval` compares the approval with the sheet in it.
-3. Tell the owner, in a few lines: the address of the sheet on GitHub (repository, `blob`, branch, path), and of each separate sheet; what is asked, approval of which files in which language; the open questions; and what the approval does not cover. Give an example of the words: "I approve the English page of Odin and its glossary entries."
-4. Wait. Silence, a friendly remark or an answer to a question is no approval. When it comes, use `record-approval`.
+Commit the content files and the sheets by path, then go on with `record-approval`. There is nothing to wait for. In the report to the owner, name in a line or two what was settled by the recommended option.
 
 ## Boundaries
 
-This step writes the answers into the flags, and files under `review/`. No text, no citation, no `approvals`. The sheets are never published as an artifact or anywhere outside the repository.
+This step writes the answers into the flags, and files under `review/`. No text, no citation, no verdict, no `approvals`. The sheets are never published as an artifact or anywhere outside the repository.

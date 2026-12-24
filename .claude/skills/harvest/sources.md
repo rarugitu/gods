@@ -41,7 +41,7 @@ Guide, section 2, rule 7. For every passage you keep from `prose-edda`:
    - `Cross-check: not found in juengere-edda.`
 3. Two more forms: `Cross-check: … agrees except: …` when only one point differs, and `Cross-check: not possible, the German verse is excluded.`
 4. The chapters shift: Anderson's `gylfe` 36–49 are 35–48 in the German, 50–53 are 49, and 54–59 are 50–54. The German volume has neither Anderson's Foreword nor his afterwords: they are always "not found".
-5. List every disagreement and everything not found in the report. The page does not use Anderson's reading there; the owner is asked.
+5. List every disagreement and everything not found in the report. The page does not use Anderson's reading there; the claim is left out.
 
 ## Genzmer's stanzas in `juengere-edda`
 

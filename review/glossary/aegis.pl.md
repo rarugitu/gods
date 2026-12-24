@@ -2,11 +2,11 @@
 
 # aegis: language review (Polish)
 
-This sheet is for the owner's review of the **Polish** text. That review covers **language and name forms only**: the claims and their passages are reviewed on the [English sheet](aegis.en.md). Each row sets the English text beside its translation. The sheet records nothing: [only the owner approves](#approval).
+This sheet is the record of the language check of the **Polish** text. That check covers **language and name forms only**: the claims and their passages are on the [English sheet](aegis.en.md). Each row sets the English text beside its translation. The sheet records no approval: [how a text is approved](#approval).
 
 - **File:** `glossary:aegis`, [`content/glossary/aegis.yaml`](../../content/glossary/aegis.yaml)
-- **English text, which must be approved first:** ✅ approved on 2026-12-24
-- **State:** English: approved on 2026-12-24 · Polish: written, not approved
+- **English text, which must be approved first:** ✅ approved by the owner on 2026-12-24
+- **State:** English: approved by the owner on 2026-12-24 · Polish: written, not approved
 - **Sentences:** 3 · **texts without a Polish form:** 0
 - **Notes of the language check:** 0 open · 0 answered
 - **Quotes shown on the Polish page:** 0
@@ -14,14 +14,14 @@ This sheet is for the owner's review of the **Polish** text. That review covers 
 
 ## <a id="contents"></a>Contents
 
-- [Needs your attention](#attention) (0)
+- [Needs attention](#attention) (0)
 - [Names and titles](#sec-names)
 - [Sentences](#sec-sentences)
 - [Citations](#sec-citations)
 - [Approval](#approval)
 - [Legend](#legend)
 
-## <a id="attention"></a>Needs your attention
+## <a id="attention"></a>Needs attention
 
 Nothing on this sheet is marked for attention.
 
@@ -53,15 +53,21 @@ Each citation of the page once, as the English and the Polish page print it.
 
 ## <a id="approval"></a>Approval
 
-**Only the owner approves.** This sheet records nothing, and no tool or agent may approve a text. To approve, say so in plain words in the session. For example: "I approve the Polish glossary entry aegis." Doubtful claims come to you as questions in the session; the rest is approved from this sheet.
+**The owner does not review each page.** By the owner's decision of 2026-12-24 a text or an image counts as approved once a separate checker has found every statement supported and all checks pass. An approval says who gave it: `by: checks` or `by: owner`. This sheet records nothing. It is the readable record of what was checked.
 
-The session then records, in each file, the date of your approval and the fingerprint below. A fingerprint is computed from what a reader of the Polish page sees: the names, the sentences, the citations and the quotes the page shows, as they stand on this sheet. So the approval belongs to this text and to no other: if a word of it changes afterwards, the fingerprint no longer matches, the approval counts as stale and the build fails until you approve again.
+The conditions are checked, and the approval is recorded, by `node tools/content/approve.ts glossary:aegis pl`, for each file on its own. The tool refuses while one condition does not hold, and it never writes an approval in the owner's name.
 
-This review covers language and name forms only, so this fingerprint does not cover the evidence: the volume and the scan pages of a citation, and the stored passages that the Polish page does not print. Those belong to your approval of the English text, which is given claim by claim against the passages and goes stale when one of them changes; the Polish approval then waits until the English text is approved again.
+An approval stores the fingerprint below. A fingerprint is computed from what a reader of the Polish page sees: the names, the sentences, the citations and the quotes the page shows, as they stand on this sheet. So the approval belongs to this text and to no other: if a word of it changes afterwards, the fingerprint no longer matches, the approval counts as stale and the build fails until the change is checked and approved again.
+
+This review covers language and name forms only, so this fingerprint does not cover the evidence: the volume and the scan pages of a citation, and the stored passages that the Polish page does not print. Those belong to the approval of the English text, which is given claim by claim against the passages and goes stale when one of them changes; the Polish approval then waits until the English text is approved again.
 
 | File | Language | Fingerprint an approval would record | Now |
 |---|---|---|---|
 | `glossary:aegis` | `pl` | `sha256:270c22e6d80bf2a214613953c710abf6c7051d1f2c09820176599667ab5296c2` | written, not approved |
+
+What an approval by the checks still lacks:
+
+- `glossary:aegis`: nothing that the file itself shows, only the record; the tool runs the content check first
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint glossary:aegis pl` prints it from the content file.
 

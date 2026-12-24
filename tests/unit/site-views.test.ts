@@ -579,7 +579,11 @@ test("a symbol with an entry leads to it, a symbol without one is plain", () => 
       approvals: Object.fromEntries(
         ["en", "pl"].map((lang) => [
           lang,
-          { date: "2026-12-23", fingerprint: fingerprint(linked, lang) },
+          {
+            by: "owner" as const,
+            date: "2026-12-23",
+            fingerprint: fingerprint(linked, lang),
+          },
         ]),
       ),
     };

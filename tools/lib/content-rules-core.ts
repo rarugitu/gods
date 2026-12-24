@@ -244,7 +244,7 @@ export const RULES = {
   "exempt-reason": {
     draft: "warning",
     release: "error",
-    about: "the reason of an exempt sentence tells the owner nothing",
+    about: "the reason of an exempt sentence tells the reader nothing",
   },
   "cites-without-quote": {
     draft: "warning",
@@ -272,6 +272,12 @@ export const RULES = {
     release: "error",
     about:
       "the approved text, or in the default language the evidence of a citation, changed after the approval",
+  },
+  "approval-conditions": {
+    draft: "error",
+    release: "error",
+    about:
+      "an approval was given by the checks, and one of the conditions of such an approval does not hold",
   },
   "approval-date": {
     draft: "error",
@@ -313,7 +319,7 @@ export const RULES = {
     draft: "warning",
     release: "warning",
     about:
-      'a statement carries the verdict "partly" and no flag puts it to the owner',
+      'a statement carries the verdict "partly" and no flag says what is to be decided',
   },
   "verdict-missing": {
     draft: null,

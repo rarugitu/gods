@@ -1,7 +1,7 @@
 // The review sheet of a file in the default language: the claim review. Every
 // statement stands with the passages it rests on, a link to each scan page,
 // the result of looking the passage up in the library, the checker's verdict
-// and the flags. What needs the owner's attention comes first.
+// and the flags. What needs attention comes first.
 
 import {
   bestRank,
@@ -38,6 +38,7 @@ import {
 import {
   GENERATED_NOTE,
   ICON,
+  approvalFault,
   approvalSection,
   carriedEntries,
   citationFacts,
@@ -61,7 +62,6 @@ import {
   printedCitation,
   sectionTitle,
   sheetPath,
-  staleWords,
   statementFlags,
   statementViews,
   statementWords,
@@ -201,7 +201,7 @@ function checkerLine(view: StatementView): string | null {
   }
 }
 
-/** Why a statement is listed under "Needs your attention"; empty when it is not. */
+/** Why a statement is listed under "Needs attention"; empty when it is not. */
 function reasonsOf(
   context: ReviewContext,
   view: StatementView,
@@ -718,7 +718,7 @@ export function imageLines(
 }
 
 // ---------------------------------------------------------------------------
-// "Needs your attention"
+// "Needs attention"
 
 interface Attention {
   /** Things about a file as a whole, one line each. */
@@ -749,15 +749,8 @@ function attentionOf(
         `${ICON.warn} **Not written in ${escapeMarkdown(languageName(model, lang))}**${name}: at least one text is missing.`,
       );
     }
-    const approval = doc.approvals?.[lang];
-    if (
-      approval !== undefined &&
-      approval.fingerprint !== fingerprint(doc, lang)
-    ) {
-      attention.notes.push(
-        `${ICON.warn} **Approval stale**${name}: approved on ${approval.date}, but ${staleWords(doc, lang)}. It needs your approval again.`,
-      );
-    }
+    const fault = approvalFault(doc, lang, name);
+    if (fault !== null) attention.notes.push(fault);
     for (const flag of flagsFor(doc.flags, lang, model.defaultLanguage)) {
       if (flag.status === "open") {
         attention.notes.push(`${flagWords(flag)}${name}`);
@@ -858,7 +851,7 @@ function attentionOf(
 }
 
 function attentionSection(attention: Attention): string[] {
-  const lines = [`## ${anchor("attention")}Needs your attention`, ""];
+  const lines = [`## ${anchor("attention")}Needs attention`, ""];
   if (attention.notes.length === 0 && attention.rows.length === 0) {
     lines.push("Nothing on this sheet is marked for attention.", "");
     return lines;
@@ -1109,7 +1102,7 @@ export function renderClaimSheet(
     `# ${escapeMarkdown(docTitle(doc, lang))}: claim review (${escapeMarkdown(name)})`,
     "",
     ...noticeBlock(context),
-    `This sheet is for the owner's review of the **${escapeMarkdown(name)}** text: every statement with the passages it rests on, a link to each scan page, and the checker's verdict. It records nothing: ${link("only the owner approves", "#approval")}.`,
+    `This sheet is the record of the check of the **${escapeMarkdown(name)}** text: every statement with the passages it rests on, a link to each scan page, and the checker's verdict. It records no approval: ${link("how a text is approved", "#approval")}.`,
     "",
     `- **File:** ${code(doc.key)}, ${link(code(doc.sourceFile), linkToFile(context, sheet, doc.sourceFile))} · ${kindWords(context, doc, lang)}`,
     `- **State:** ${statesLine(model, doc)}`,
@@ -1118,7 +1111,7 @@ export function renderClaimSheet(
     "",
     `## ${anchor("contents")}Contents`,
     "",
-    `- ${link("Needs your attention", "#attention")} (${attention.notes.length + attention.rows.length})`,
+    `- ${link("Needs attention", "#attention")} (${attention.notes.length + attention.rows.length})`,
     ...sections.map(
       (section) => `- ${link(escapeMarkdown(section.title), `#${section.id}`)}`,
     ),

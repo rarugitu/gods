@@ -1,15 +1,15 @@
 ---
 name: find-image
-description: Step 8 of the content chain, done before the English review. The Image scout finds two or three public-domain images of a god in open museum and library collections, with full records, looks at each, and stores the one the owner picks. Use as soon as the draft of a page stands.
+description: Step 8 of the content chain, done before the English approval. The Image scout finds two or three public-domain images of a god in open museum and library collections, with full records, looks at each and ranks them, and stores the best that passes. Use as soon as the draft of a page stands.
 ---
 
 # Find an image
 
 > First run on 2026-12-24 for Zeus, Odin and Jupiter: about 15 to 30 minutes each, three agents side by side.
 
-**Arguments:** `<pantheon>/<god>` to find candidates; `<pantheon>/<god> <number>` to store the candidate the owner picked.
+**Arguments:** `<pantheon>/<god>` to find candidates; `<pantheon>/<god> <number>` to store the candidate the session took.
 
-**When:** the page names its image, and the fingerprint of an approval covers that name in every language. An image added after an approval makes it stale. So the image is chosen while the draft is checked, and stands on the sheet the owner approves from.
+**When:** the page names its image, and the fingerprint of an approval covers that name in every language. An image added after an approval makes it stale. So the image is chosen while the draft is checked, and stands on the sheet before the page is approved.
 
 ## Read
 
@@ -17,7 +17,7 @@ description: Step 8 of the content chain, done before the English review. The Im
 
 ## Part 1: candidates
 
-1. **Where to look:** the open collections of museums and libraries, which publish a record with a licence for each object. Search Wikimedia Commons first: file names that end in the name of a museum lead to the holders, and only then do you know which hosts you need. The record and the file are taken from the institution that holds the work, because `origin` is the holder's page. A copy from Commons serves for looking, not for storing, unless the owner agrees.
+1. **Where to look:** the open collections of museums and libraries, which publish a record with a licence for each object. Search Wikimedia Commons first: file names that end in the name of a museum lead to the holders, and only then do you know which hosts you need. The record and the file are taken from the institution that holds the work, because `origin` is the holder's page. A copy from Commons serves for looking, not for storing.
 
    | Holder                   | What works                                                                                                                                                                               |
    | ------------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -41,19 +41,19 @@ description: Step 8 of the content chain, done before the English review. The Im
    - the licence of the **photograph or scan**, not only of the work: public domain or CC0, said on the holder's page. "Free to use with credit" does not qualify;
    - the work itself: its maker died in 1955 or earlier, and it was published in 1930 or earlier (the PRD's limits for books, section 8). _(applied to images: assumed)_
    - the **holder's record names the god** in its title or description. A tag alone, a title given by someone else, or your own reading of the figure does not count. If two fields of the record disagree, say so and rank the work lower;
-   - the right pantheon: a Roman statue "of Jupiter" is not Zeus. If only a Roman copy of a Greek work exists, say so and let the owner decide.
-4. **Look at it.** Download the file into a folder from `mktemp -d` and open it with the Read tool. Check: is the god the subject and easy to see; is it fit for the museum-gallery test (guide, section 1); does it survive being cut to the width of a phone; is there a frame, a scale or a watermark? Nothing may be cropped away, so a coin shown from both sides shows the god small. Does it contradict the page (an attribute, an eye)? None of these rules a work out; name each to the owner.
+   - the right pantheon: a Roman statue "of Jupiter" is not Zeus. If only a Roman copy of a Greek work exists, say so and rank the work lower.
+4. **Look at it.** Download the file into a folder from `mktemp -d` and open it with the Read tool. Check: is the god the subject and easy to see; is it fit for the museum-gallery test (guide, section 1); does it survive being cut to the width of a phone; is there a frame, a scale or a watermark? Nothing may be cropped away, so a coin shown from both sides shows the god small. Does it contradict the page (an attribute, an eye)? None of these rules a work out; name each in the report and let it weigh in the ranking.
 5. **Write the full record** of each candidate, in both languages, as the format wants it, in your scratch folder. Credit, title, maker and date follow the holder's record, with the guide's "BC" and "AD"; without a named maker, its culture and place stand there. Quote a bare year (`date: "1844"`). Try the records with `node tools/content/validate.ts --root <scratch copy of the project's content>`. The alt text says what is seen (guide, section 14).
 6. Two or three candidates, the best first. If fewer pass, give fewer. **If none passes, stop there:** an AI image is allowed only then, its tool has not been chosen, and the owner decides (plan, section 7).
 
-**Report of part 1:** per candidate: title, maker, date, holder; the address of the holder's page, where the owner can see it; licence, with the words of the record; what is seen; why it fits, and what speaks against it; your recommendation; the record as YAML and the path of the file. Then what was searched, what failed and why, and the hosts that are blocked.
+**Report of part 1:** per candidate: title, maker, date, holder; the address of the holder's page, where anyone can see it; licence, with the words of the record; what is seen; why it fits, and what speaks against it; your ranking with the reason; the record as YAML and the path of the file. Then what was searched, what failed and why, and the hosts that are blocked.
 
-The session puts the choice to the owner as one question with the addresses. Only the owner picks.
+The session takes **the best candidate that passes: the first in the scout's ranking**, unless its own look at the image or the record shows a fault. It does not ask the owner (guide, section 17, "Standing rule"). A candidate passes only when the **holder's own page or record states the licence**, public domain or CC0, for the image: a copy on Commons, another site or a likely reading does not do. A candidate whose holder has not confirmed it is not taken while that is open; the next one that passes is.
 
-## Part 2: the owner has picked
+## Part 2: storing the image
 
 1. Store the file and its record in `content/images/`: `<id>.jpg` and `<id>.yaml`, with an id such as `zeus-<kind of work>-<holder>`. Take the largest size the holder offers, up to about 4,000 pixels on the long side, because the build makes the smaller ones. No `approvals`.
-2. Set `image: <id>` in the page. If the page is already approved, stop first: this makes its approvals stale, and the session must have told the owner.
+2. Set `image: <id>` in the page. If the page is already approved, stop first: this makes its approvals stale, and the session must know that the page has to be approved again.
 3. Look at the stored file once more, and read the alt text beside it.
 
 ## Boundaries
@@ -62,6 +62,6 @@ Part 1 writes nothing in the repository. Part 2 writes the two files in `content
 
 ## Must pass (part 2)
 
-`node tools/content/validate.ts` without problems; `node tools/content/check.ts` with 0 errors and no `image-…` finding for this image, except `image-approval` while it waits for the owner. The image appears on both review sheets.
+`node tools/content/validate.ts` without problems; `node tools/content/check.ts` with 0 errors and no `image-…` finding for this image, except `image-approval` until `record-approval` has run for the image. The image appears on both review sheets.
 
 **Report of part 2:** the id, the size of the file, the checks, and the fingerprints the page has now.

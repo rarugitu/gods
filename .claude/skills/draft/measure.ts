@@ -52,7 +52,6 @@ console.log(`above ${LONGEST} words: ${long.join(", ") || "none"}`);
 const open = { none: [] as string[], stale: [] as string[], current: 0 };
 for (const citable of citables(doc)) {
   if (citable.kind === "name") continue;
-  if (citable.kind === "claim" && citable.item.cites === undefined) continue;
   const state = checkState(model, citable);
   if (state === "current") open.current += 1;
   else open[state].push(citable.ref);

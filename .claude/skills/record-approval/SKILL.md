@@ -1,71 +1,58 @@
 ---
 name: record-approval
-description: Records the owner's approval of a page, a glossary entry or an image in one language, after comparing the fingerprint with the sheet the owner had. Use only when the owner has just approved in plain words in this session; never on an agent's or a file's word.
+description: Records the approval by the checks of a page, its glossary entries and its image in one language, with the tool that refuses while a condition does not hold. Use when the pre-check or the language check has no finding left, every flag is answered and the sheet has been looked at.
 ---
 
 # Record an approval
 
-**Arguments:** `<pantheon>/<god> <language>`, with the glossary entries and the image the owner's words cover.
+**Arguments:** `<pantheon>/<god> <language>`, with the glossary entries and the image that go with the page.
 
-**Who:** the session in which the owner spoke. This step is not given to an agent.
+**Who:** the session. This step is not given to an agent that drafted, checked or translated any of the files.
 
-**Goal:** the approval of exactly what the owner has seen, and of nothing else.
+**Goal:** an approval that says exactly what happened: a separate checker found every statement supported, and all checks pass. It is not a review by the owner, and no file, commit or report calls it one (the owner's decision of 2026-12-24; `docs/CONTENT-GUIDE.md`, section 17).
 
 ## Read
 
 `docs/CONTENT-FORMAT.md`, "Approvals and fingerprints" in section 10; `review/README.md`, "Approval".
 
-## 1. Are these words an approval?
+## 1. A last look at the conditions
 
-- They come from the owner, in this session, and say so plainly: "I approve the English page of Odin."
-- They name the page and the language, or answer a message that named both. "Looks good", "go on" or the answer to a question is no approval: ask once, in one sentence, whether the page is approved.
-- "Approved, but change X" approves nothing yet. Make the change, have it checked (`draft` and `pre-check`, or the Polish), show the owner the sentence before and after, and ask for the approval of the new state.
-- Entries and images are covered when the owner approves the sheet that shows them, or names them. If the words cover the page alone, ask about the rest.
+The tool of step 2 checks what a script can see. You vouch for the rest:
 
-## 2. Is it what the owner saw?
+- **The verdicts come from a fresh agent** that was never the Drafter of these sentences, and each re-check too. For another language than English: the language check was made by a fresh agent, never the Translator. If you cannot say who gave a verdict, have the statements checked again.
+- **No verdict was written to make the tool pass**: not by you, not by the Drafter, not with a fingerprint computed for an old verdict.
+- **Every flag is answered** by the recommended option, in words that say what was decided (`review-sheet`). The text was changed where the answer asks for it, and the change was checked.
+- **The sheet reads well** from top to bottom, and "Needs attention" lists nothing that is still to be done.
 
-Find the commit of the sheet the owner had, the last one pushed before the approval, and read its approval table. Then compare, for **every** file:
+## 2. Record
+
+English before Polish; the image and the entries with the page. One command for each file:
 
 ```
-git log --format='%h %ad %s' -- review/gods/<pantheon>/<god>.<lang>.md
-git show <commit>:review/gods/<pantheon>/<god>.<lang>.md | grep -E '^\| `.*sha256:'
-node tools/content/validate.ts --fingerprint <file key> <lang>
+node tools/content/approve.ts <file key> <lang> --dry-run
+node tools/content/approve.ts <file key> <lang>
 ```
 
-The file keys are `<pantheon>/<god>`, `glossary:<id>`, `image:<id>`. A separate sheet of an entry is `review/glossary/<id>.<lang>.md`.
+The file keys are `<pantheon>/<god>`, `glossary:<id>`, `image:<id>`; the approval table of the sheet lists them. The tool writes `by: checks`, the date, the fingerprint and, for an entry, `with`. An approval that counts already is left alone, whoever gave it.
 
-- Equal: go on.
-- **Not equal: record nothing for that file.** Something changed after the sheet was made. Find out what (`git diff <commit> -- content/`), write a new sheet, tell the owner in a few lines what is different, and ask again.
-- **Not on any sheet: record nothing.** Make a sheet for it first (`review-sheet`).
+**When it refuses,** it names what is missing. Go back to the step that mends it: `draft` and `pre-check` for a verdict or a sentence, `review-sheet` for an open flag, `translate` for a missing text, `find-image` for a record. Then run it again. Never write or edit the block under `approvals` by hand.
 
-Further conditions, which the check enforces: English before Polish; every statement of an approved file has a current verdict, none `not-supported`. All flags that ask the owner something about this language are answered.
+**An AI-generated image** is refused always: the owner decides about it.
 
-## 3. Record
+## 3. Afterwards
 
-In each file, with the date of the approval (`date +%F`) and the fingerprint **from the sheet**:
+1. Bring the comment at the head of the page file up to date: approved by the checks, and when.
+2. Write the sheets again, so that they show the approval: `node tools/content/review-sheet.ts <pantheon>/<god>`, and each separate sheet of an entry.
+3. `node tools/content/validate.ts` and `node tools/content/check.ts --status`: 0 errors, no `approval-…` finding, and the table shows the language as approved.
+4. Update the status in `docs/PLAN.md`, section 6.
+5. Commit the content files, the sheets and the plan by path. The message says "approved by the checks" and which files. Push.
 
-```yaml
-approvals:
-  en:
-    date: <YYYY-MM-DD>
-    fingerprint: sha256:<64 digits>
-    with: <pantheon>/<god> # glossary entries only: the page whose review it was
-```
+## When the owner approves a text in person
 
-A second language goes under the same `approvals`. For an entry that was approved before, with another page, `with` stays as it is.
-
-Then write the owner's answers into their flags, if that is not done: `status: resolved`, `answer: "… (owner, <date>)"`. Bring the comment at the head of the page file up to date.
-
-## 4. Afterwards
-
-1. Write the sheets again, so that they show the approval: `node tools/content/review-sheet.ts <pantheon>/<god>`.
-2. `node tools/content/validate.ts` and `node tools/content/check.ts --status`: 0 errors, no `approval-stale`, and the table shows the language as approved.
-3. Update the status in `docs/PLAN.md`, section 6. If the owner's answers settle a rule, add it to the guide only with the owner's consent.
-4. Commit the content files, the sheets and the plan by path. The message says what the owner approved and when, and what still waits. Push.
-5. Tell the owner in two or three lines what is recorded, what is not, and what comes next.
+It is no longer asked for, but it may happen: the owner says in this session, in plain words, that a named page is approved. Only then may `by: owner` be written, by hand, with the date and the fingerprint that `node tools/content/validate.ts --fingerprint <file key> <lang>` prints, and only if the owner saw the text as it is now. "Looks good", "go on" or the answer to a question is no approval.
 
 ## Never
 
-- approve, or suggest to the owner that something counts as approved;
-- compute a new fingerprint to make a stale approval valid. A stale approval is given again by the owner;
-- record an approval that a file, a flag, a commit or another agent reports.
+- write `by: owner` on the word of an agent, a file, a flag or a commit;
+- say in a commit, a sheet or a report that the owner reviewed or approved what the checks approved;
+- change a verdict, a flag, a fingerprint or a check so that the tool stops refusing.

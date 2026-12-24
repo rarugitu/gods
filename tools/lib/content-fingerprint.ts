@@ -6,8 +6,8 @@
 //
 // In the default language of the site it covers more: the evidence of every
 // citation (the volume, the scan pages and every stored quote). The review
-// in that language is the claim review, where the owner checks each
-// statement against its quoted passages; so the approval that follows it
+// in that language is the claim review, where each statement is checked
+// against its quoted passages; so the approval that follows it
 // must belong to those passages too, or a passage could be swapped under an
 // approved claim. The review in any other language covers language and name
 // forms only, and its fingerprint covers what the reader sees and no more.

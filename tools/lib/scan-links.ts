@@ -1,5 +1,5 @@
 // Addresses that open a scan of the source library at one page, for the
-// review sheets: the owner reads a quoted passage and follows the link to the
+// review sheets: a reader finds a quoted passage and follows the link to the
 // page it was taken from.
 //
 // Both patterns were tried against the live readers on 2026-12-23

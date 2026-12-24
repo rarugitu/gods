@@ -1278,7 +1278,7 @@ test("every text of a language is present, or none", () => {
   const found = lines(loadContent(root));
   assert.deepEqual(found, [
     `content/gods/testian/testus.yaml:${lineOf(root, TESTUS, "en: Testus is the first") - 1} summary[0].text: no text in "pl", though the file has "pl" texts (the first is name.pl); a file holds every text of a language, or none`,
-    `content/gods/testian/testus.yaml:${lineOf(root, TESTUS, "approvals:") + 4} approvals.pl: approved in "pl", but the file does not hold every text in "pl"`,
+    `content/gods/testian/testus.yaml:${lineOf(root, TESTUS, "approvals:") + 5} approvals.pl: approved in "pl", but the file does not hold every text in "pl"`,
   ]);
 
   const unknown = broken(
@@ -1752,7 +1752,7 @@ test("verdicts, flags and approvals are checked", () => {
   const language = broken(
     "content/gods/testian/testia.yaml",
     (text) =>
-      `${text}\napprovals:\n  pl:\n    date: 2026-12-23\n    fingerprint: sha256:${"0".repeat(64)}\n`,
+      `${text}\napprovals:\n  pl:\n    by: owner\n    date: 2026-12-23\n    fingerprint: sha256:${"0".repeat(64)}\n`,
   );
   assertOneProblem(
     language,

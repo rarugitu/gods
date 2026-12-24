@@ -4,7 +4,8 @@
 //
 //   coming-soon   nothing
 //   released      a file that is READY: approved in every language of the
-//                 site, each approval matching the text as it is now; for a
+//                 site, each approval matching the text as it is now and, if
+//                 the checks gave it, its conditions holding; for a
 //                 god or group page, its image approved in every language too
 //   draft         a file in every language it is written in
 //
@@ -21,6 +22,7 @@ import {
   allDocs,
   approvalState,
   languagesOf,
+  unmetConditions,
 } from "../../tools/lib/content.ts";
 import type {
   ContentDoc,
@@ -41,7 +43,8 @@ export function languageState(
 ): LanguageState {
   if (!languagesOf(model, doc).includes(lang)) return "unwritten";
   const state = approvalState(doc, lang);
-  return state === "none" ? "unapproved" : state;
+  // An approval by the checks whose conditions do not hold is no approval.
+  return state === "none" || state === "unmet" ? "unapproved" : state;
 }
 
 /** One thing that keeps a file off the public site. */
@@ -135,6 +138,30 @@ export function staleApprovals(model: ContentModel): StaleApproval[] {
     for (const lang of Object.keys(doc.approvals ?? {})) {
       if (approvalState(doc, lang) === "stale") {
         out.push({ key: doc.key, sourceFile: doc.sourceFile, lang });
+      }
+    }
+  }
+  return out;
+}
+
+/** An approval by the checks whose conditions do not hold. */
+export interface UnmetApproval extends StaleApproval {
+  /** What does not hold, in words. */
+  readonly reasons: readonly string[];
+}
+
+/** Every approval by the checks that does not hold, in file order. */
+export function unmetApprovals(model: ContentModel): UnmetApproval[] {
+  const out: UnmetApproval[] = [];
+  for (const doc of allDocs(model)) {
+    for (const lang of Object.keys(doc.approvals ?? {})) {
+      if (approvalState(doc, lang) === "unmet") {
+        out.push({
+          key: doc.key,
+          sourceFile: doc.sourceFile,
+          lang,
+          reasons: unmetConditions(doc, lang),
+        });
       }
     }
   }

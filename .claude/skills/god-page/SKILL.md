@@ -7,30 +7,32 @@ description: The whole content chain for one god, from the harvest to a page app
 
 **Arguments:** `<pantheon>/<god>`, for example `roman/jupiter`. The ids are in `docs/CONTENT-GUIDE.md`, section 12.
 
-**Who:** the session the owner talks to (the lead). It starts the agents, commits their work, and speaks with the owner. It does not harvest, draft or check itself.
+**Who:** the session the owner talks to (the lead). It starts the agents, settles the open flags, records the approvals and commits. It does not harvest, draft or check itself. **It does not wait for the owner:** no question of content and no approval of a page goes to the owner (standing rule of 2026-12-24; `docs/CONTENT-GUIDE.md`, section 17).
 
 **Read:** `CLAUDE.md`; `docs/PLAN.md`, sections 2, 6 and 7; this file. Then each step's own file when the step comes up.
 
 ## The chain
 
-| #   | Step, with its file in `.claude/skills/`         | Who                                                               | State afterwards                                   |
-| --- | ------------------------------------------------ | ----------------------------------------------------------------- | -------------------------------------------------- |
-| 1   | `harvest`                                        | one agent for each group of sources; the session joins the labels | `evidence/<key>/` complete, `index.md` up to date  |
-| 2   | `draft`                                          | one agent, the Drafter                                            | the English page and entries, no verdicts          |
-| 3   | `pre-check`                                      | a fresh agent, the Checker                                        | a verdict on every statement                       |
-| 2a  | `draft`, revision                                | the same Drafter, if it can still be reached                      | the named statements changed, their verdicts stale |
-| 3a  | `pre-check`, re-check                            | the same Checker or a fresh one, never the Drafter                | no missing and no stale verdict                    |
-| 8   | `find-image`                                     | one agent, the Image scout; the owner picks                       | `image:` set, record complete in both languages    |
-| 4   | `review-sheet` `en`                              | the session with the owner                                        | the sheet pushed, the questions answered           |
-| –   | `record-approval` `en`                           | the session                                                       | English approved                                   |
-| 5   | `translate`                                      | one agent, the Translator                                         | Polish complete, English fingerprints unchanged    |
-| 6   | `language-check`                                 | a fresh agent                                                     | Polish corrected, questions flagged                |
-| 7   | `review-sheet` `pl`, then `record-approval` `pl` | the session with the owner                                        | Polish approved                                    |
-| 9   | ready                                            | the session                                                       | below                                              |
+| #   | Step, with its file in `.claude/skills/`         | Who                                                                | State afterwards                                       |
+| --- | ------------------------------------------------ | ------------------------------------------------------------------ | ------------------------------------------------------ |
+| 1   | `harvest`                                        | one agent for each group of sources; the session joins the labels  | `evidence/<key>/` complete, `index.md` up to date      |
+| 2   | `draft`                                          | one agent, the Drafter                                             | the English page and entries, no verdicts              |
+| 3   | `pre-check`                                      | a fresh agent, the Checker                                         | a verdict on every statement                           |
+| 2a  | `draft`, revision                                | the same Drafter, if it can still be reached                       | the named statements changed, their verdicts stale     |
+| 3a  | `pre-check`, re-check                            | the same Checker or a fresh one, never the Drafter                 | no missing and no stale verdict                        |
+| 8   | `find-image`                                     | one agent, the Image scout; the session takes the best that passes | `image:` set, record complete in both languages        |
+| 4   | `review-sheet` `en`                              | the session                                                        | every flag answered, the sheet written                 |
+| –   | `record-approval` `en`                           | the session, with `tools/content/approve.ts`                       | English approved by the checks: page, entries, image   |
+| 5   | `translate`                                      | one agent, the Translator                                          | Polish complete, English fingerprints unchanged        |
+| 6   | `language-check`                                 | a fresh agent                                                      | Polish corrected, doubts flagged with a recommendation |
+| 7   | `review-sheet` `pl`, then `record-approval` `pl` | the session, with `tools/content/approve.ts`                       | Polish approved by the checks                          |
+| 9   | ready                                            | the session                                                        | below                                                  |
 
-The numbers are those of the plan. **The image comes before the English review**, although the plan counts it as step 8: the page's fingerprint covers the image, and one that is added later costs both approvals.
+The numbers are those of the plan. **The image comes before the English approval**, although the plan counts it as step 8: the page's fingerprint covers the image, and one that is added later costs both approvals.
 
-Steps 2a and 3a repeat until no statement is `not-supported` and each `partly` is mended or flagged for the owner. The pilot took three revisions, each smaller than the one before, and a check after each. If the Drafter needs a passage that the evidence lacks, a Harvester supplements the file first.
+**Who checks.** An approval by the checks is worth as much as the agent that gave the verdicts, and no person reads the page after that agent. So the Checker is a fresh agent, started for this and told nothing but its arguments; never the Drafter, never an agent that revised one of the sentences, never the session itself. The same holds for the language check: a fresh agent, never the Translator. No script can see this. The session vouches for it when it records the approval.
+
+Steps 2a and 3a repeat until every statement is `supported`. A `partly` is mended or taken out; a flag does not make it pass. The pilot took three revisions, each smaller than the one before, and a check after each. If the Drafter needs a passage that the evidence lacks, a Harvester supplements the file first.
 
 ## Where does a page stand?
 
@@ -62,13 +64,13 @@ Arguments: <…>
 Also: <story labels in use | ids to judge | findings to mend | what other agents are doing now>
 ```
 
-Give the Checker nothing of the Drafter's reasoning and no hint of what you expect. Give the Drafter the Checker's findings point by point: the id, what is wrong, what is wanted; and say which points are the owner's to settle. An agent's report is not proof: run the step's checks yourself before you commit.
+Give the Checker nothing of the Drafter's reasoning and no hint of what you expect. Give the Drafter the Checker's findings point by point: the id, what is wrong, what is wanted; and say how each open flag was settled. An agent's report is not proof: run the step's checks yourself before you commit.
 
 ## Commits
 
 - Agents never commit. The session commits after each step that passed, **by path** (`git add <file> …`, never `git add -A`: other work may lie in the tree), with a message that says what the step did.
 - Work on the milestone's branch, with the repository's identity. No link to a session in a commit, a pull request or anywhere else.
-- Push when a sheet is ready for the owner, and at the end of the session.
+- Push after each recorded approval, and at the end of the session.
 - After each step bring the status in `docs/PLAN.md`, section 6, up to date.
 
 ## The checks
@@ -90,4 +92,4 @@ Steps that build or read the built site share folders and run in one group, one 
 
 `node tools/content/check.ts --status` shows the page and its entries as ready in every language, with the image. `node tools/content/check.ts --release` has no finding for these files; findings for other pages are not yours. The page reads well in the draft preview (`npm run build:draft`, then `npm run preview:draft`).
 
-Then report to the owner: what is approved, what the chain cost (agent runs, rounds, time), and what these files, the guide or the format should learn from it. A change to the procedures is made in the same session, while it is fresh.
+Then report to the owner: what the checks have approved (never as a review by the owner), what was settled by the recommended option, what the chain cost (agent runs, rounds, time), and what these files, the guide or the format should learn from it. A change to the procedures is made in the same session, while it is fresh.
