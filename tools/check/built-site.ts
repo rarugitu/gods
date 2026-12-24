@@ -584,8 +584,14 @@ function searchedTexts(
     list: readonly { id: string; label: Readonly<Record<string, string>> }[],
     id: string,
   ): string | undefined => list.find((item) => item.id === id)?.label[lang];
+  const pantheon = (id: string | undefined) =>
+    model.pantheons.find((item) => item.id === id);
   const mythology = (id: string | undefined): string | undefined =>
-    model.pantheons.find((item) => item.id === id)?.mythology[lang];
+    pantheon(id)?.mythology[lang];
+  const adjective = (id: string | undefined): string | undefined =>
+    pantheon(id)?.name[lang];
+  const gods = (id: string | undefined): string | undefined =>
+    pantheon(id)?.gods[lang];
 
   for (const site of textSites(doc)) {
     if (site.path[site.path.length - 1] === "passage") continue;
@@ -614,6 +620,7 @@ function searchedTexts(
   }
   if (doc.fileType === "god-page") {
     texts.push(mythology(doc.pantheon));
+    texts.push(adjective(doc.pantheon), gods(doc.pantheon));
     for (const { domain } of doc.domains ?? []) {
       texts.push(labelOf(model.domains, domain));
     }
@@ -625,8 +632,10 @@ function searchedTexts(
     }
   } else if (doc.fileType === "glossary") {
     texts.push(...(doc.pantheons ?? []).map(mythology));
+    texts.push(...(doc.pantheons ?? []).map(adjective));
   } else if (doc.fileType === "plain-page") {
     texts.push(mythology(doc.pantheon));
+    texts.push(adjective(doc.pantheon), gods(doc.pantheon));
   }
   return new Set(
     texts
@@ -675,13 +684,13 @@ export function publicSearchTexts(
     // The page of its pantheon is there too, with or without a text.
     if (doc.fileType === "god-page") {
       const list = `/${lang}/${doc.pantheon}/`;
-      const name = model.pantheons.find((item) => item.id === doc.pantheon)
-        ?.mythology[lang];
+      const pantheon = model.pantheons.find(({ id }) => id === doc.pantheon);
+      const names = [pantheon?.mythology, pantheon?.name, pantheon?.gods];
       if (!found.has(list)) {
         found.set(list, {
           allowed: new Set(fixed),
           required: new Set(
-            name === undefined ? [] : [normaliseForSearch(name)],
+            names.flatMap((name) => name?.[lang] ?? []).map(normaliseForSearch),
           ),
         });
       }
@@ -690,11 +699,12 @@ export function publicSearchTexts(
   return found;
 }
 
-/** The texts of an entry that a reader can see. */
+/** The texts of an entry, all that a reader can see or find. */
 function textsOfEntry(entry: SearchEntry): string[] {
   return [
     entry.name,
     ...entry.about,
+    ...entry.kin,
     ...entry.names.flatMap(([label, form]) => [label, form]),
     ...entry.facts.flat(),
     ...entry.text.flat(),

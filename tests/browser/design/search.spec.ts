@@ -15,6 +15,8 @@ interface TestSearch {
   /** Path of the page that must be found, after the language. */
   readonly finds: string;
   readonly first?: true;
+  /** Path of a page that is found too, but further down. */
+  readonly before?: string;
   /** What the result must show of the page: the words where it matched. */
   readonly marks?: string;
 }
@@ -50,7 +52,7 @@ const SEARCHES: Readonly<Record<string, readonly TestSearch[]>> = {
     { words: "odin norse", finds: "norse/odin/", first: true },
     { words: "norse wisdom", finds: "norse/odin/", marks: "Wisdom" },
     // Before the page about the site, which has both words in one sentence.
-    { words: "roman god", finds: "roman/jupiter/", first: true },
+    { words: "roman god", finds: "roman/jupiter/", before: "about/" },
     // The text of the pages, one word and several.
     { words: "windy tree", finds: "norse/odin/", marks: "windy" },
     { words: "shaggy fringe", finds: "glossary/#aegis", marks: "shaggy" },
@@ -67,7 +69,13 @@ const SEARCHES: Readonly<Record<string, readonly TestSearch[]>> = {
     // The mythology, alone and beside a name.
     { words: "nordycka", finds: "norse/odin/" },
     { words: "zeus mitologia grecka", finds: "greek/zeus/", first: true },
-    { words: "rzymski bóg", finds: "roman/jupiter/", first: true },
+    { words: "rzymski bóg", finds: "roman/jupiter/", before: "about/" },
+    // In another ending than the name of the mythology has.
+    { words: "grecki bóg", finds: "greek/zeus/", before: "about/" },
+    { words: "greccy bogowie", finds: "greek/zeus/" },
+    { words: "nordycki bóg", finds: "norse/odin/", before: "about/" },
+    { words: "nordyckich bogów", finds: "norse/odin/" },
+    { words: "mitologii greckiej", finds: "greek/", first: true },
     // Polish letters, typed and left out: ś ć, ł, ą, ź and the rest.
     { words: "śmierć", finds: "norse/odin/", marks: "śmierć" },
     { words: "smierc", finds: "norse/odin/", marks: "śmierć" },
@@ -92,7 +100,7 @@ for (const [lang, searches] of Object.entries(SEARCHES)) {
     await page.goto(`${lang}/search/`);
     const field = page.getByRole("searchbox");
     const root = new URL(`${lang}/`, baseURL).pathname;
-    for (const { words, finds, first, marks } of searches) {
+    for (const { words, finds, first, before, marks } of searches) {
       await test.step(words, async () => {
         await field.fill(words);
         await expect(page.getByRole("status")).toContainText(words);
@@ -105,6 +113,17 @@ for (const [lang, searches] of Object.entries(SEARCHES)) {
             results(page).first().locator("h2 a"),
             `"${words}" finds ${finds} first`,
           ).toHaveAttribute("href", `${root}${finds}`);
+        }
+        if (before !== undefined) {
+          const order = await results(page)
+            .locator("h2 a")
+            .evaluateAll((links) => links.map((a) => a.getAttribute("href")));
+          const later = order.indexOf(`${root}${before}`);
+          expect(later, `"${words}" finds ${before} too`).toBeGreaterThan(-1);
+          expect(
+            order.indexOf(`${root}${finds}`),
+            `"${words}" finds ${finds} before ${before}`,
+          ).toBeLessThan(later);
         }
         if (marks !== undefined) {
           await expect(

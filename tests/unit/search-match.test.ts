@@ -17,6 +17,7 @@ const entry = (
   path: `/en/${fold(name).trim()}/`,
   name,
   about: [],
+  kin: [],
   names: [],
   facts: [],
   text: [],
@@ -127,6 +128,53 @@ test("who names a mythology gets what belongs to it before a plain page", () => 
   // Its own name, or no mythology in the query: as good as it is.
   assert.equal(order("serwis testyjski")[0], "O serwisie");
   assert.equal(order("bóg")[0], "O serwisie");
+});
+
+test("a mythology is found in every ending of its name", () => {
+  const kin = ["testyjski", "Bogowie testyjscy"];
+  const site = prepare([
+    entry("O serwisie", { text: [["", "Testyjski bóg i testyjscy bogowie."]] }),
+    entry("Mitologia testyjska", {
+      kin,
+      text: [["", "Od początku."]],
+    }),
+    entry("Lampa", {
+      about: ["Mitologia testyjska", "Słowniczek"],
+      kin: ["testyjski"],
+      text: [["", "Lampa prób."]],
+    }),
+    entry("Umbra", {
+      about: ["Mitologia testyjska"],
+      kin,
+      text: [["", "Umbra chodzi za lampą."]],
+    }),
+    entry("Probus", {
+      about: ["Mitologia atrapowa"],
+      kin: ["atrapowy", "Bogowie atrapowi"],
+      text: [["", "Probus odwiedza testyjskiego gościa."]],
+    }),
+  ]);
+  const order = (query: string) =>
+    find(site, query).map((result) => result.entry.name);
+  const gods = ["Mitologia testyjska", "Umbra"];
+  assert.deepEqual(order("testyjscy bogowie"), [...gods, "O serwisie"]);
+  // Whose text only names the mythology comes after what belongs to it.
+  assert.deepEqual(order("testyjski bóg"), [...gods, "Probus", "O serwisie"]);
+  assert.deepEqual(order("testyjskich bogów"), gods);
+  assert.deepEqual(order("mitologii testyjskiej"), [
+    "Mitologia testyjska",
+    "Lampa",
+    "Umbra",
+  ]);
+  // Any other text is still found from the beginning of a word only.
+  assert.deepEqual(order("lampie"), []);
+  // What only the mythology led to shows how the page begins, and never a
+  // word that no reader sees on it.
+  const snippet = find(site, "testyjscy bogowie")[1]?.snippet;
+  assert.equal(
+    snippet?.pieces.map((piece) => piece.text).join(""),
+    "Umbra chodzi za lampą.",
+  );
 });
 
 test("every word must be on the page, wherever it stands there", () => {
