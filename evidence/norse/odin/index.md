@@ -9,10 +9,10 @@ An overview in three parts: the sources that were harvested; what they have on e
 | Rank | Source | File | Harvested | Coverage | Passages | Quotes | Silent on |
 |---|---|---|---|---|---|---|---|
 | 15 | `poetic-edda` | [poetic-edda.yaml](poetic-edda.yaml) | 2026-12-24 | full | 121 | 244 | `birth`, `festivals` |
-| 16 | `prose-edda` | [prose-edda.yaml](prose-edda.yaml) | 2026-12-24 | full | 76 | 169 | `birth`, `festivals` |
+| 16 | `prose-edda` | [prose-edda.yaml](prose-edda.yaml) | 2026-12-24 | full | 77 | 170 | `birth`, `festivals` |
 | 18 | `saxo` | [saxo.yaml](saxo.yaml) | 2026-12-24 | full | 33 | 91 | `parents`, `siblings`, `birth`, `festivals` |
 | 19 | `heimskringla` | [heimskringla.yaml](heimskringla.yaml) | 2026-12-24 | full | 37 | 79 | `parents`, `birth` |
-| 20 | `edition-notes` | [edition-notes.yaml](edition-notes.yaml) | 2026-12-24 | partial | 162 | 260 | `birth` |
+| 20 | `edition-notes` | [edition-notes.yaml](edition-notes.yaml) | 2026-12-24 | partial | 162 | 261 | `birth` |
 | 22 | `bulfinch` | [bulfinch.yaml](bulfinch.yaml) | 2026-12-24 | full | 17 | 27 | `birth`, `worship`, `festivals` |
 | 25 | `juengere-edda` | [juengere-edda.yaml](juengere-edda.yaml) | 2026-12-24 | full | 88 | 176 | `birth`, `festivals` |
 
@@ -710,6 +710,7 @@ Silent:
 - `prose-edda#f4` `foreword 4`: The rulers of the north trace their ancestors back to Troy and count all who ruled that city among the gods. Especially they put Priamos himself in…
 - `prose-edda#f10` `foreword 10`: Odin and his wife had the power of divination. By it he learned that his name would be honoured in the north above that of all kings, and so he set…
 - `prose-edda#g17` `gylfe 17`: Valaskjalf is a great dwelling in heaven that belongs to Odin. The gods made it and thatched it with silver. In it is the high-seat Hlidskjalf, and…
+- `prose-edda#g28` `gylfe 28`: Hoder is one of the asas; he is blind and very strong. The gods would wish that he never had to be named, for the work of his hand.
 - `prose-edda#g36` `gylfe 36`: The goddess Lofn has permission from Alfather or Frigg to bring men and women together, whatever difficulties stand in the way.
 - `prose-edda#g39b` `gylfe 39`: Odin gives the food on his table to his two wolves, Gere and Freke. He himself needs no food; wine is both food and drink to him.
 - `prose-edda#b1` `brage 1`: When Æger visited the asas in Asgard, Odin had swords brought into the hall in the evening, so bright that no other light was needed while they drank.
