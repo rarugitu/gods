@@ -32,6 +32,10 @@ domains:
           - 142
         quotes:
           - text: "Bragi: the god of poetry."
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:86a9f7bfff20c702
   - domain: eloquence
     cites:
       - source: prose-edda
@@ -44,6 +48,24 @@ domains:
           - text: age is the name of another of the asas.
           - text: He is famous for his wisdom, eloquence and flow- ing speech.
           - text: such men or women as distinguish themselves by their elo- quence are called brag-men
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:7e9f201557df46bb
+symbols:
+  - id: long-beard
+    name:
+      en: a long beard
+    cites:
+      - source: juengere-edda
+        work: skaldskaparmal
+        passage: "10"
+        volume: juengere-edda
+        pages: [149]
+        quotes:
+          - text: "umfchreibt man Bragi? — Man nennt ihn Jduns Mann, der DichtPunft Urheber, den Langbärtigen Afen"
+          - text: "wer einen großen Bart hat, Bartbragi — und Sohn Odins."
+
 relatives:
   - id: parent-odin
     kind: parent
@@ -68,6 +90,10 @@ relatives:
         quotes:
           - text: umfchreibt man Bragi? — Man nennt ihn Jduns Mann, der DichtPunft Urheber, den Langbärtigen Afen
           - text: wer einen großen Bart hat, Bartbragi — und Sohn Odins.
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:781fc302192e2f1a
   - id: consort-idun
     kind: consort
     name:
@@ -91,6 +117,10 @@ relatives:
         quotes:
           - text: age is the name of another of the asas.
           - text: His wife is Idun.
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:ad960bffca4e7b07
 summary:
   - id: s1
     text:
@@ -114,9 +144,13 @@ summary:
           - 142
         quotes:
           - text: "Bragi: the god of poetry."
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:7f96707e4a3697df
   - id: s2
     text:
-      en: He is a son of [[odin|Odin]] and the husband of the goddess [[idun|Idun]].
+      en: "The *Prose Edda* calls him a son of [[odin|Odin]], and his wife is the goddess [[idun|Idun]]."
     cites:
       - source: poetic-edda
         work: lokasenna
@@ -134,26 +168,48 @@ summary:
           - 142
         quotes:
           - text: His wife is Ithun, goddess of youth.
-      - source: edition-notes
-        work: prose-edda
-        passage: p. 276
-        volume: prose-edda
-        pages:
-          - 284
+      - source: juengere-edda
+        work: skaldskaparmal
+        passage: "10"
+        volume: juengere-edda
+        pages: [149]
         quotes:
-          - text: a son of Odin; the best of skalds.
+          - text: "umfchreibt man Bragi? — Man nennt ihn Jduns Mann, der DichtPunft Urheber, den Langbärtigen Afen"
+          - text: "wer einen großen Bart hat, Bartbragi — und Sohn Odins."
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:e8cac3d4aa271365
+    flags:
+      - note: 'That Odin is his father rests on groups B and C alone, so the sentence must name its source (guide, section 5, rule 3). Recommended: "The *Prose Edda* calls him a son of [[odin|Odin]], and his wife is the goddess [[idun|Idun]].", with skaldskaparmal 10 (scan page 149) in place of Anderson''s vocabulary.'
+        by: checker
+        date: 2026-12-24
+        status: resolved
+        answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
   - id: s3
     text:
       en: At a feast he quarrels with [[loki|Loki]], who calls him the least brave in battle of all the gods and elves there.
     cites:
       - source: poetic-edda
         work: lokasenna
-        passage: 13–14
+        passage: 10–14
         volume: poetic-edda
         pages:
+          - 195
           - 196
+          - 197
         quotes:
           - text: "Loki spake: 13. “In horses and rings thou shalt never be rich, Bragi, but both shalt thou lack; Of the gods and elves here together met Least brave in battle art thou,"
+            page: 196
+          - text: "Find a seat at our feast ;"
+            page: 195
+          - text: "Thine head would I bear in mine hands away,"
+            page: 197
+    check:
+      verdict: partly
+      note: 'Stanzas 13 to 14 do not say that this happens at a feast; stanza 10 does ("Find a seat at our feast"). Recommended: cite Lokasenna 10–14, scan pages 195 to 197.'
+      date: 2026-12-24
+      fingerprint: sha256:6b632aaa9eb842f2
   - id: s4
     text:
       en: In the *Prose Edda* he tells Aegir, a visitor in [[glossary:asgard|Asgard]], many stories of what has happened to the gods.
@@ -168,8 +224,20 @@ summary:
         quotes:
           - text: He made a journey to Asgard.
             page: 161
+          - text: "Next to ^ger sat Brage, and they talked much together over their drink."
+            page: 162
           - text: of many things that had happened to the asas.
             page: 162
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:640c981ca8ad370d
+    flags:
+      - note: 'No quote names Bragi. Recommended: add the line before it on scan page 162, "Next to ^ger sat Brage, and they talked much together over their drink."'
+        by: checker
+        date: 2026-12-24
+        status: resolved
+        answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
   - id: s5
     text:
       en: He also tells him where poetry comes from.
@@ -182,6 +250,10 @@ summary:
           - 168
         quotes:
           - text: Whence originated the art that is called skald ship? Made answer Brage
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:13675f99a4601e66
 myths:
   - id: poetry
     title:
@@ -200,9 +272,13 @@ myths:
             quotes:
               - text: age is the name of another of the asas.
               - text: He is famous for his wisdom, eloquence and flow- ing speech.
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:27cf0c5d00220a84
       - id: poetry-2
         text:
-          en: Men and women who are especially eloquent are called by a word that comes from his name.
+          en: "The same book says that very eloquent men and women are called by a word that comes from his name."
         cites:
           - source: prose-edda
             work: gylfe
@@ -222,9 +298,19 @@ myths:
             quotes:
               - text: nach feinem Namen nennt man
               - text: der an Wortgewandtheit andern überlegen
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:e7b3b9ef6a20a93e
+        flags:
+          - note: 'An explanation of a word must name its book in the sentence (guide, section 5, rule 2). Recommended: "The same book says that very eloquent men and women are called by a word that comes from his name."'
+            by: checker
+            date: 2026-12-24
+            status: resolved
+            answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
       - id: poetry-3
         text:
-          en: The book also gives names that poets use for him, such as the originator of poetry and the long-bearded god.
+          en: "The book also gives other names for him, such as the originator of poetry and the long-bearded god."
         cites:
           - source: juengere-edda
             work: skaldskaparmal
@@ -235,6 +321,11 @@ myths:
             quotes:
               - text: umfchreibt man Bragi? — Man nennt ihn Jduns Mann, der DichtPunft Urheber, den Langbärtigen Afen
               - text: wer einen großen Bart hat, Bartbragi — und Sohn Odins.
+        check:
+          verdict: partly
+          note: 'The passage says "Man nennt ihn"; that poets use these names is not in it. Recommended: "The book also gives other names for him, such as the originator of poetry and the long-bearded god."'
+          date: 2026-12-24
+          fingerprint: sha256:387b976f2be041fd
       - id: poetry-4
         text:
           en: A poem of the *Poetic Edda* names the best of trees, ships, gods and horses, and Bragi as the best of poets.
@@ -255,6 +346,10 @@ myths:
               - 142
             quotes:
               - text: the oldest recorded skaldic poet
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:73ce8aa55d300c47
       - id: poetry-5
         text:
           en: Bellows, the translator of the *Poetic Edda*, takes this Bragi for the god.
@@ -267,6 +362,10 @@ myths:
               - 142
             quotes:
               - text: "Bragi: the god of poetry. He is one of the later figures among the gods"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:3c6d382b3d620a3a
       - id: poetry-6
         text:
           en: He adds that the god was perhaps once a man, the Norwegian poet Bragi Boddason.
@@ -279,6 +378,10 @@ myths:
               - 142
             quotes:
               - text: Perhaps the Norwegian skald Bragi Boddason, the oldest recorded skaldic poet, had been traditionally apotheosized as early as the tenth century.
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:e0e8249238ee4746
   - id: quarrel
     title:
       en: Bragi and Loki
@@ -308,6 +411,10 @@ myths:
                 page: 191
               - text: "Ægir: the sea-god"
                 page: 192
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:70c959d3cb993149
       - id: quarrel-2
         text:
           en: When Loki asks for a seat, Bragi says that the gods will never again make a place for him.
@@ -326,6 +433,10 @@ myths:
                 page: 195
               - text: "Bragi spake: 8. “A place and a seat will the gods prepare No more in their midst for thee;"
                 page: 195
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:98e882477f88c119
       - id: quarrel-3
         text:
           en: But Odin has a seat found for Loki, who greets all the gods except Bragi.
@@ -344,6 +455,10 @@ myths:
                 page: 196
               - text: 11. ‘‘Hail to you, gods! ye goddesses, hail! Hail to the holy throng! Save for the god who yonder sits, Bragi there on the bench.”
                 page: 196
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:dd8c993828bd91e6
       - id: quarrel-4
         text:
           en: Bragi offers him a horse, a sword and a ring, so that he will not stir up hatred among the gods.
@@ -372,6 +487,10 @@ myths:
             quotes:
               - text: Konia i pałasz, dam tobie, i zaspokoję pierścieniem Braga, byleś Asom zniewag nie czynił, nie oburzał na siebie bogów.
                 fromImage: true
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:da916624720ad815
       - id: quarrel-5
         text:
           en: Loki answers that Bragi is the least brave in battle of all the gods and elves there.
@@ -384,6 +503,10 @@ myths:
               - 196
             quotes:
               - text: "Loki spake: 13. “In horses and rings thou shalt never be rich, Bragi, but both shalt thou lack; Of the gods and elves here together met Least brave in battle art thou,"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:afbfb3d4c0b2eff5
       - id: quarrel-6
         text:
           en: Bragi says that outside Aegir's hall he would carry off Loki's head in his hands.
@@ -400,6 +523,10 @@ myths:
                 page: 196
               - text: And here in Ægir’s hall, Thine head would I bear in mine hands away,
                 page: 197
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:96066f250b8d73af
       - id: quarrel-7
         text:
           en: Loki calls him an "adorner of benches", bold only in his seat, and tells him to go out and fight.
@@ -419,9 +546,13 @@ myths:
                       In thy seat art thou bold, not so are thy deeds,
                       Bragi, adorner of benches!
               - text: Go out and fight if angered thou feelest,
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:ec96a5319a98acda
       - id: quarrel-8
         text:
-          en: Idun calms Bragi, who is hot with beer, because she does not want the two to fight.
+          en: "Idun says that she is calming Bragi, who is hot with beer, because she does not want the two to fight."
         cites:
           - source: poetic-edda
             work: lokasenna
@@ -432,6 +563,11 @@ myths:
             quotes:
               - text: "Ithun spake:"
               - text: And Bragi I calm, who is hot with beer, For I wish not that fierce they should fight.”
+        check:
+          verdict: partly
+          note: 'The stanza is Idun''s own speech; the sentence tells it as fact. Recommended: "Idun says that she is calming Bragi, who is hot with beer, because she does not want the two to fight."'
+          date: 2026-12-24
+          fingerprint: sha256:3c3e3c6454f81472
   - id: teller
     title:
       en: The teller of stories
@@ -452,6 +588,10 @@ myths:
                 page: 161
               - text: Next to ^ger sat Brage, and they talked much together over their drink.
                 page: 162
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:332dedb8d6f39f4c
       - id: teller-2
         text:
           en: They drink and talk together, and Bragi tells him of many things that have happened to the gods.
@@ -465,6 +605,10 @@ myths:
             quotes:
               - text: Next to ^ger sat Brage, and they talked much together over their drink.
               - text: of many things that had happened to the asas.
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:d1c0f234dcac28e7
       - id: teller-3
         text:
           en: His first story is the one of Idun, whom a giant carries off.
@@ -481,6 +625,10 @@ myths:
                 page: 163
               - text: the giant Thjasse in the guise of an eagle, seized Idun and flew away with her
                 page: 164
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:fd64b3c549c4df96
       - id: teller-4
         text:
           en: When Aegir asks where poetry comes from, Bragi tells him of a mead that turns those who drink it into poets and sages.
@@ -494,9 +642,13 @@ myths:
             quotes:
               - text: Whence originated the art that is called skald ship? Made answer Brage
               - text: whoever drinks from it becomes a skald and sage.
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:9fc157310b29e8d4
       - id: teller-5
         text:
-          en: Two dwarfs have killed the wise Kvasir and mixed the mead from his blood and honey.
+          en: "Two dwarfs have killed Kvasir, a man of great wisdom, and mixed the mead from his blood and honey."
         cites:
           - source: prose-edda
             work: brage
@@ -505,10 +657,20 @@ myths:
             pages:
               - 168
             quotes:
-              - text: whose name was Kvaser, and who was so wise that no one could ask him any question that he could not answer.
+              - text: shaped it into a man whose name was Kvaser, and who was so wise that no one could ask him any question that he could not answer.
               - text: Once he came to the home of the dwarfs Fjalar and Galar.
               - text: slew him and let his blood run into two jars
               - text: They mixed honey with the blood, and thus was produced such mead
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:1d15e473f59147b1
+        flags:
+          - note: 'Kvasir is not explained at first mention. Recommended: "Two dwarfs have killed Kvasir, a man of great wisdom, and mixed the mead from his blood and honey.", and begin the first quote at "shaped it into a man whose name was Kvaser".'
+            by: checker
+            date: 2026-12-24
+            status: resolved
+            answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
       - id: teller-6
         text:
           en: Bragi also tells how Odin won this mead and gave it to the gods and to people who can make verses.
@@ -527,9 +689,13 @@ myths:
                 page: 172
               - text: But Suttung's mead Odin gave to the asas and to those men who are able to make verses.
                 page: 172
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:8c98c3f7f8da8838
       - id: teller-7
         text:
-          en: "Then he teaches Aegir the art of poetry, which has two parts: language and metre."
+          en: "Aegir then asks how poetry is divided, and Bragi names two things: language and metre."
         cites:
           - source: prose-edda
             work: brage
@@ -540,30 +706,43 @@ myths:
             quotes:
               - text: "how many kinds of poetry are there? Answered Brage: There are two kinds"
               - text: "Brage answers : Diction and meter."
+          - source: juengere-edda
+            work: skaldskaparmal
+            passage: "1"
+            volume: juengere-edda
+            pages: [130]
+            quotes:
+              - text: "Zweierlei gibt es bei aller Dichtkunſt"
+              - text: "„Sprache und Metrum.”"
+        check:
+          verdict: partly
+          note: 'The cited lines speak of two kinds of poetry, into one or the other of which all poetry falls, not of two parts; and Bragi answers a question. The German edition has two things to tell apart in all poetry. Recommended: "Aegir then asks how poetry is divided, and Bragi names two things: language and metre.", with skaldskaparmal 1 (scan page 130) added.'
+          date: 2026-12-24
+          fingerprint: sha256:7dc289c87e7de262
       - id: teller-8
         text:
           en: Later he tells him of the fight between [[thor|Thor]] and the giant Hrungnir.
         cites:
           - source: prose-edda
             work: poetical-diction
-            passage: p. 169
+            passage: "p. 169–172"
             volume: prose-edda
-            pages:
-              - 177
+            pages: [177, 178, 179, 180]
             quotes:
-              - text: THOR AND HRUNGNER.
-              - text: Thor had gone eastward to crush trolls.
-              - text: came to the giant whose name is Hrungner.
-          - source: prose-edda
-            work: poetical-diction
-            passage: p. 176
-            volume: prose-edda
-            pages:
-              - 184
-            quotes:
-              - text: Much of a man, it seems to me, was that Hrungner. Has Thor accomplished any other great deeds in his intercourse with trolls (giants)? Then answered Brage
+              - text: "Brage told Mger that Thor had gone eastward to crush trolls"
+                page: 177
+              - text: "came to the giant whose name is Hrungner."
+                page: 177
+              - text: "Thor proceeded to the duel"
+                page: 180
+              - text: "Hrungner seized the flint-stone with both his hands and threw it against the hammer"
+                page: 180
+        check:
+          verdict: partly
+          note: "The cited page 169 breaks off before the fight, and page 176 only looks back at Hrungnir. The duel stands on printed page 172. Recommended: cite poetical-diction p. 169–172 in place of both."
+          date: 2026-12-24
+          fingerprint: sha256:d29d43530517c87c
 notKnown:
-  - symbols
   - variants
 flags:
   - note: 'Other versions. The listed books tell nothing of Bragi in two ways; only two editors count the twelve gods differently (Bellows, p. 228, with Bragi; Anderson, p. 260, without him). Is it right that the page prints "Not known from the sources" there? Recommended: yes; how editors count is not a version of a story.'
@@ -571,3 +750,8 @@ flags:
     date: 2026-12-24
     status: resolved
     answer: "Yes: a count by two editors is no other version of a story (standing rule of the owner, 2026-12-24)."
+  - note: 'Symbols. The page prints "not known from the sources", but its own sentence poetry-3 calls Bragi the long-bearded god (skaldskaparmal 10, scan page 149). Recommended: add the symbol "a long beard" with that citation, and take "symbols" out of notKnown.'
+    by: checker
+    date: 2026-12-24
+    status: resolved
+    answer: "Done as recommended (standing rule of the owner, 2026-12-24)."

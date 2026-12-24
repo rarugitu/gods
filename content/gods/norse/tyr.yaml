@@ -38,6 +38,10 @@ domains:
           - 180
         quotes:
           - text: "Tyr: the god of battle"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:078d2926d8398083
   - domain: courage
     cites:
       - source: prose-edda
@@ -49,20 +53,30 @@ domains:
         quotes:
           - text: There is yet an asa, whose name is Tyr. He is very daring and stout-hearted.
           - text: he who surpasses others in bravery, and never yields, is Tyr-strong.
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:2438383790e0d7eb
 symbols:
-  - id: rune-tyr
+  - id: one-hand
     name:
-      en: the rune called tyr
+      en: one hand
     cites:
-      - source: edition-notes
-        work: poetic-edda
-        passage: p. 391
+      - source: poetic-edda
+        work: lokasenna
+        passage: "1"
         volume: poetic-edda
-        pages:
-          - 433
+        pages: [192]
         quotes:
-          - text: "Tyr: the sword-god"
-          - text: “tyr” is also the name of a rune which became “T.”
+          - text: "Tyr, who had but one hand, was there"
+      - source: prose-edda
+        work: gylfe
+        passage: "25"
+        volume: prose-edda
+        pages: [95]
+        quotes:
+          - text: "From that time Tyr is one-handed"
+
 relatives:
   - id: parent-hymir
     kind: parent
@@ -88,6 +102,10 @@ relatives:
             page: 182
           - text: Here has thy son to thine hall now come;
             page: 182
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:9039820ae391be7a
   - id: parent-mother
     kind: parent
     name:
@@ -119,6 +137,10 @@ relatives:
             page: 181
           - text: who is Hymir’s wife and Tyr’s mother.
             page: 182
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:c58aeadf26355b7d
   - id: parent-odin
     kind: parent
     name:
@@ -135,6 +157,10 @@ relatives:
         quotes:
           - text: umfchreibt man Tyr? — Man nennt ihn den
           - text: händigen Afen, des Wolfes Pflegevater, Bott der Kämpfe, Odins Sohn
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:4ea7d0166d1e1a04
 summary:
   - id: s1
     text:
@@ -149,6 +175,10 @@ summary:
         quotes:
           - text: There is yet an asa, whose name is Tyr. He is very daring and stout-hearted.
           - text: He sways victory in war, wherefore warriors should call on him.
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:6919b68768d39486
   - id: s2
     text:
       en: When the gods bind the wolf [[glossary:fenrir|Fenrir]], Tyr lays his right hand in its mouth as a pledge and loses the hand.
@@ -171,6 +201,10 @@ summary:
           - text: let some one of you lay his hand in my mouth as a pledge that this is done with- out deceit
           - text: no one would offer his hand, before Tyr held out his right hand and laid it in the wolf's mouth
           - text: They all laughed except Tyr; he lost his hand.
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:37242a368f4dbff7
   - id: s3
     text:
       en: In the *Poetic Edda* his father is the giant Hymir, but the *Prose Edda* calls him a son of [[odin|Odin]].
@@ -203,6 +237,10 @@ summary:
         quotes:
           - text: umfchreibt man Tyr? — Man nennt ihn den
           - text: händigen Afen, des Wolfes Pflegevater, Bott der Kämpfe, Odins Sohn
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:1b78ef9cfbc7d498
   - id: s4
     text:
       en: At [[glossary:ragnarok|Ragnarok]], the end of the world, he fights the dog Garm, and they kill each other.
@@ -224,6 +262,10 @@ summary:
           - 294
         quotes:
           - text: Ragnarok. The last day; the dissolution of the gods and the world
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:5406d6a97c0b0cf0
 myths:
   - id: battle
     title:
@@ -241,6 +283,10 @@ myths:
               - 95
             quotes:
               - text: There is yet an asa, whose name is Tyr. He is very daring and stout-hearted.
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:4b187ef63259fc1e
       - id: battle-2
         text:
           en: He has power over victory in war, and so warriors should call on him.
@@ -254,6 +300,10 @@ myths:
             quotes:
               - text: There is yet an asa, whose name is Tyr. He is very daring and stout-hearted.
               - text: He sways victory in war, wherefore warriors should call on him.
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:45dbbdaed389e4bf
       - id: battle-3
         text:
           en: The same book says that a man braver than others is called "Tyr-strong", and a very clever one "Tyr-learned".
@@ -267,6 +317,10 @@ myths:
             quotes:
               - text: he who surpasses others in bravery, and never yields, is Tyr-strong.
               - text: it is said of anyone who is specially intelligent, that he is Tyr-learned.
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:1925762352db43ea
       - id: battle-4
         text:
           en: In the *Poetic Edda*, the [[glossary:valkyries|Valkyrie]] Sigrdrifa tells the warrior Sigurd to write [[glossary:runes|runes]] of victory on his sword and to call twice on Tyr.
@@ -293,6 +347,10 @@ myths:
               - 433
             quotes:
               - text: "Tree of battle: warrior."
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:3d628a4093082e32
       - id: battle-5
         text:
           en: Bellows, the translator of the *Poetic Edda*, calls Tyr the sword-god and notes that "tyr" is also the name of a rune.
@@ -306,6 +364,10 @@ myths:
             quotes:
               - text: "Tyr: the sword-god"
               - text: “tyr” is also the name of a rune which became “T.”
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:60d1fba52c3f0084
   - id: wolf
     title:
       en: The wolf among the gods
@@ -328,6 +390,10 @@ myths:
                 page: 99
               - text: The wolf was fostered by the asas at home
                 page: 100
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:b05e5f7f2312f0e2
       - id: wolf-2
         text:
           en: Only Tyr has the courage to go to the wolf and give him food.
@@ -340,6 +406,10 @@ myths:
               - 100
             quotes:
               - text: Tyr was the only one who had the courage to go to him and give him food.
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:e819e58131816d72
       - id: wolf-3
         text:
           en: The wolf grows every day, and all prophecies say that he will bring the gods harm.
@@ -356,6 +426,10 @@ myths:
                 page: 100
               - text: every day, and all proph- ecies declared that he was predestined to become fatal to them
                 page: 101
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:1409cac310ee484b
       - id: wolf-4
         text:
           en: So the gods make a very strong fetter and ask him to try his strength on it.
@@ -372,6 +446,10 @@ myths:
                 page: 100
               - text: they resolved to make a very strong fetter, which they called Lading. They brought it to the wolf, and bade him try his strength on the fetter.
                 page: 101
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:1d6741e98d9728ab
       - id: wolf-5
         text:
           en: He breaks it, and then he breaks a second fetter, which is stronger still.
@@ -385,6 +463,10 @@ myths:
             quotes:
               - text: But as soon as he spurned against it the fetter burst asunder, and he was free from Lading. Then the asas made another fetter, by one-half stronger, and this they called Drome.
               - text: Thus he broke loose out of Drome.
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:331164afa55436fc
       - id: wolf-6
         text:
           en: Then [[odin|Odin]] sends Skirnir, the messenger of [[freyr|Freyr]], to some dwarfs, who make the fetter Gleipnir.
@@ -406,6 +488,10 @@ myths:
             quotes:
               - text: So Alfather sent the youth, who is called Skirner, and is Frey's messenger, to some dwarfs in
               - text: and had them make the fetter which is called Gleipner.
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:a7b86e662c012cb0
       - id: wolf-7
         text:
           en: It is made of six things, among them the footfall of cats, the beard of a woman and the roots of a mountain.
@@ -431,6 +517,10 @@ myths:
             quotes:
               - text: Skręcony z dźwięku stąpania kociego, z brody niewieściéj, z korzenia skały, ze ścięgna niedźwiedziego, tchu rybiego i ptasiego wymiotu
                 fromImage: true
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:e39170a2845b1329
       - id: wolf-8
         text:
           en: Gleipnir is as smooth and soft as a silken string.
@@ -444,6 +534,10 @@ myths:
             quotes:
               - text: the fetter which is called Gleipner.
               - text: It was smooth and soft as a silken string.
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:3b29e4c19881530f
   - id: hand
     title:
       en: The hand in the wolf's mouth
@@ -460,6 +554,10 @@ myths:
               - 102
             quotes:
               - text: Then they went out into the lake called Amsvartner, to the holm (rocky island) called Lyngve, and called the wolf to go with them. They showed him the silken band and bade him break it
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:f6e5c9b3facf2ff4
       - id: hand-2
         text:
           en: The wolf suspects a trick, although the gods promise to set him free if he cannot break it.
@@ -474,6 +572,10 @@ myths:
               - text: But if it is made with craft and guile, then, little though it may look, that band will never come on my feet.
               - text: even if you are unable to break this band
               - text: we will im- mediately loose you again.
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:d410a166b9bd5a44
       - id: hand-3
         text:
           en: So that no one can call him a coward, he agrees, if one of them lays a hand in his mouth as a pledge.
@@ -486,6 +588,10 @@ myths:
               - 103
             quotes:
               - text: in order that you may not accuse me of cowardice, let some one of you lay his hand in my mouth as a pledge that this is done with- out deceit.
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:8cb7fca7aa498ca5
       - id: hand-4
         text:
           en: The gods look at one another, and no one offers a hand until Tyr lays his right hand in the wolf's mouth.
@@ -499,6 +605,10 @@ myths:
             quotes:
               - text: The one asa looked at the other
               - text: no one would offer his hand, before Tyr held out his right hand and laid it in the wolf's mouth.
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:4394cf8ef2b3d2bb
       - id: hand-5
         text:
           en: The more the wolf strains against the band, the tighter it becomes.
@@ -511,18 +621,21 @@ myths:
               - 103
             quotes:
               - text: But when the wolf now began to spurn against it the band grew stiffer, and the more he strained the tighter it got.
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:af5362c6e033618e
       - id: hand-6
         text:
           en: All the gods laugh except Tyr, whose hand the wolf bites off.
         cites:
-          - source: poetic-edda
-            work: lokasenna
-            passage: "1"
-            volume: poetic-edda
-            pages:
-              - 192
+          - source: prose-edda
+            work: gylfe
+            passage: "25"
+            volume: prose-edda
+            pages: [95]
             quotes:
-              - text: Tyr, who had but one hand, was there; the wolf Fenrir had bitten off his other hand when they had bound him.
+              - text: "But when the asas would not loose the Fenris-wolf, he bit Tyr's hand off"
           - source: prose-edda
             work: gylfe
             passage: "35"
@@ -531,6 +644,16 @@ myths:
               - 103
             quotes:
               - text: They all laughed except Tyr; he lost his hand.
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:4a8bc923c85860ac
+        flags:
+          - note: 'Two books are joined where one is enough: the Prose Edda tells the bite itself (gylfe 25, scan page 95: "he bit Tyr''s hand off"). Recommended: cite gylfe 25 in place of Lokasenna 1; the sentence stays.'
+            by: checker
+            date: 2026-12-24
+            status: resolved
+            answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
       - id: hand-7
         text:
           en: The gods fasten the fetter to a rock deep in the earth, and there the wolf must lie until Ragnarok.
@@ -549,6 +672,10 @@ myths:
                 page: 104
               - text: There he will lie until Ragna- rok.
                 page: 104
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:60506c36ee494f9a
       - id: hand-8
         text:
           en: They do not kill him, because they do not want to stain their holy places with his blood.
@@ -562,6 +689,10 @@ myths:
             quotes:
               - text: why did not the asas kill the wolf
               - text: So great respect have the gods for their holiness and peace-stead, that they would not stain them with the blood of the wolf
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:7fa7aef07c40677a
   - id: kin
     title:
       en: The son of Hymir
@@ -589,6 +720,10 @@ myths:
                 page: 182
               - text: Here has thy son to thine hall now come;
                 page: 182
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:27048fa81229df10
       - id: kin-2
         text:
           en: When the gods need a kettle for a feast, he tells [[thor|Thor]] that his father has one a mile deep.
@@ -612,6 +747,10 @@ myths:
               - 180
             quotes:
               - text: "Hlorrithi: Thor."
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:f4c26a8e5824ccbe
       - id: kin-3
         text:
           en: In Hymir's hall Tyr finds his grandmother, who has nine hundred heads, and his mother, who brings him beer.
@@ -644,6 +783,10 @@ myths:
                 page: 181
               - text: who is Hymir’s wife and Tyr’s mother.
                 page: 182
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:23b8e1041bc94de4
       - id: kin-4
         text:
           en: She offers to hide him and Thor under a kettle, because her husband is often grim to guests.
@@ -665,9 +808,13 @@ myths:
               - 183
             quotes:
               - text: the one under which Thor and Tyr are hiding
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:e094a12f41ce8f63
       - id: kin-5
         text:
-          en: When Hymir lets them have the kettle, Tyr tries twice to move it, but it is Thor who lifts it.
+          en: "Hymir lets them have the kettle if they can carry it out; Tyr tries twice to move it, and then Thor lifts it."
         cites:
           - source: poetic-edda
             work: hymiskvitha
@@ -687,6 +834,11 @@ myths:
               - 188
             quotes:
               - text: "The father of Mothi and Sif’s husband: Thor."
+        check:
+          verdict: partly
+          note: 'Hymir does not simply let them have the kettle: "Enough shall it be if out ye can bring Forth from our house the kettle here." Recommended: "Hymir lets them have the kettle if they can carry it out; Tyr tries twice to move it, and then Thor lifts it."'
+          date: 2026-12-24
+          fingerprint: sha256:ea3d78810c279ab6
   - id: quarrel
     title:
       en: Tyr and Loki
@@ -716,6 +868,10 @@ myths:
                 page: 191
               - text: "Ægir: the sea-god"
                 page: 192
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:22dc30f8666c6516
       - id: quarrel-2
         text:
           en: There Tyr praises [[freyr|Freyr]] as the best of the brave heroes in the home of the gods.
@@ -728,6 +884,10 @@ myths:
               - 203
             quotes:
               - text: "Tyr spake: 37. “Of the heroes brave is Freyr the best Here in the home of the gods ;"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:5820d2a8ec8fb0d9
       - id: quarrel-3
         text:
           en: Loki answers that Tyr could never make friendship between two men, and reminds him of his lost hand.
@@ -740,6 +900,10 @@ myths:
               - 204
             quotes:
               - text: "Loki spake: 38. “Be silent, Tyr! for between two men Friendship thou ne’er couldst fashion; Fain would I tell how Fenrir once Thy right hand rent from thee.”"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:19389c072860adde
       - id: quarrel-4
         text:
           en: "Tyr says that both of them feel a loss: he misses his hand, and Loki misses the wolf."
@@ -761,6 +925,10 @@ myths:
             quotes:
               - text: "Fenrir: the wolf, Loki’s son"
               - text: "Hrothvitnir (“The Mighty Wolf”) : Fenrir"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:961f2e7bfed21d8a
       - id: quarrel-5
         text:
           en: The wolf fares ill too, he adds, for he must wait in fetters for the fall of the gods.
@@ -788,6 +956,10 @@ myths:
             quotes:
               - text: źle jest wilkowi, gdy musi w więzach, czekać władzców przyćmienia.
                 fromImage: true
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:c19051c78d6d06eb
       - id: quarrel-6
         text:
           en: Loki then boasts that Tyr's wife had a son by him.
@@ -800,13 +972,17 @@ myths:
               - 204
             quotes:
               - text: "Loki spake : 40. “Be silent, Tyr! for a son with me Thy wife once chanced to win;"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:bab141ae7e3bffa7
   - id: last-battle
     title:
       en: The last battle
     claims:
       - id: end-1
         text:
-          en: At Ragnarok, the end of the world, Fenrir gets loose and swallows Odin.
+          en: "At Ragnarok, the end of the world, the bound wolf Fenrir gets loose."
         cites:
           - source: prose-edda
             work: gylfe
@@ -818,10 +994,18 @@ myths:
             quotes:
               - text: The Fenris-wolf gets loose.
                 page: 149
-              - text: The wolf swallows Odin, and thus causes his death
-                page: 151
               - text: over the earth and burns up all the world.
                 page: 151
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:48cb17c89485bab5
+        flags:
+          - note: 'The source tells of Odin''s death after the fight of Garm and Tyr, and it belongs to Odin''s page. Recommended: "At Ragnarok, the end of the world, the bound wolf Fenrir gets loose."; the quote on Odin falls away.'
+            by: checker
+            date: 2026-12-24
+            status: resolved
+            answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
       - id: end-2
         text:
           en: The dog Garm, who was bound at the Gnipa cave, gets loose too.
@@ -835,6 +1019,10 @@ myths:
             quotes:
               - text: Even the dog Garm, that was bound before the Gnipa- cave, gets loose.
               - text: He contends with Tyr, and they kill each other.
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:7f2acc7740983b6b
       - id: end-3
         text:
           en: He fights with Tyr, and they kill each other.
@@ -848,6 +1036,10 @@ myths:
             quotes:
               - text: Even the dog Garm, that was bound before the Gnipa- cave, gets loose.
               - text: He contends with Tyr, and they kill each other.
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:42d10d7449beaf92
 variants:
   - id: v-odin
     of: parent-hymir
@@ -867,9 +1059,13 @@ variants:
             quotes:
               - text: umfchreibt man Tyr? — Man nennt ihn den
               - text: händigen Afen, des Wolfes Pflegevater, Bott der Kämpfe, Odins Sohn
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:224399b8c559078e
       - id: v-odin-2
         text:
-          en: Bellows, the translator of the *Poetic Edda*, finds it unclear why Tyr calls Hymir his father in the poem.
+          en: "Bellows, the translator of the *Poetic Edda*, finds it unclear why Tyr calls the giant Hymir his father in one of its poems."
         cites:
           - source: edition-notes
             work: poetic-edda
@@ -879,9 +1075,19 @@ variants:
               - 181
             quotes:
               - text: It is not clear why Tyr, who is elsewhere spoken of as a son of Othin, should here call Hymir his father.
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:c829404af4685dcb
+        flags:
+          - note: 'A variant must be understood alone: "the poem" is not named here, and Hymir is not explained. Recommended: "Bellows, the translator of the *Poetic Edda*, finds it unclear why Tyr calls the giant Hymir his father in one of its poems."'
+            by: checker
+            date: 2026-12-24
+            status: resolved
+            answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
 flags:
   - note: 'Symbols. The only things the listed books tie to Tyr are a rune of the same name (Bellows, p. 391) and, with "probably", the "broad arrow of Tew" (Elton, Saxo p. 80). May the rune stand as his symbol? Recommended: yes, as Bellows names it in his note on the god, beside the runes on the sword; Elton''s guess stays out.'
     by: drafter
     date: 2026-12-24
     status: resolved
-    answer: "Yes: the poem names the rune after him, and the sentence says so (standing rule of the owner, 2026-12-24)."
+    answer: "No: the Checker found that Bellows only gives the rune the same name; the one hand of the *Poetic Edda* and the *Prose Edda* is the symbol (standing rule of the owner, 2026-12-24)."

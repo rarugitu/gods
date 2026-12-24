@@ -35,6 +35,10 @@ domains:
           - 142
         quotes:
           - text: His wife is Ithun, goddess of youth.
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:0df314d557c657ea
 symbols:
   - id: apples
     name:
@@ -60,6 +64,10 @@ symbols:
           - 192
         quotes:
           - text: How shall Idun be named ? She is called the wife of Brage, the keeper of the apples
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:89dd7ddf375c5c67
 relatives:
   - id: consort-bragi
     kind: consort
@@ -84,6 +92,10 @@ relatives:
         quotes:
           - text: age is the name of another of the asas.
           - text: His wife is Idun.
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:efa7e9dd1e41e59f
 summary:
   - id: s1
     text:
@@ -106,6 +118,10 @@ summary:
         quotes:
           - text: "Bragi: the god of poetry."
           - text: His wife is Ithun, goddess of youth.
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:9ccb95dacbc867d2
   - id: s2
     text:
       en: In a box she keeps the apples that the gods eat when they grow old, and then they become young again.
@@ -122,6 +138,10 @@ summary:
             page: 95
           - text: apples of whicli the gods eat when they grow old, and then they become young again
             page: 96
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:f7c67d994ff5b33c
   - id: s3
     text:
       en: With the help of [[loki|Loki]], the giant Thjazi carries her off in the shape of an eagle, and the gods grow grey and old.
@@ -136,9 +156,13 @@ summary:
           - text: Loke coaxed Idun out of Asgard into a forest
           - text: Then came the giant Thjasse in the guise of an eagle, seized Idun and flew away with her to his home in Thrymheim.
           - text: they became gray- haired and old.
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:72621fb7ede119f2
   - id: s4
     text:
-      en: Loki flies after her in the shape of a falcon, turns her into a nut and brings her back.
+      en: "Loki flies to Thjazi's home in the shape of a falcon, turns Idun into a nut and brings her back."
     cites:
       - source: prose-edda
         work: brage
@@ -148,8 +172,15 @@ summary:
           - 165
         quotes:
           - text: He got the falcon-guise, flew north into Jotunheim
+          - text: came one day to the giant Thjasse
+          - text: Idun was at home alone
           - text: Loke turned her into the likeness of a nut, held her in his claws and flew with all his might.
           - text: When the falcon flew within the burg, he let himself drop down
+    check:
+      verdict: partly
+      note: '"Flies after her" reads as a chase. The passage has Loki borrow the falcon-guise later, fly to Jotunheim and come to the giant''s home. Recommended: "Loki flies to Thjazi''s home in the shape of a falcon, turns Idun into a nut and brings her back."'
+      date: 2026-12-24
+      fingerprint: sha256:6390b82f34622db3
   - id: s5
     text:
       en: Thjazi follows them, and the gods kill him in [[glossary:asgard|Asgard]], their stronghold.
@@ -172,6 +203,10 @@ summary:
         quotes:
           - text: made for themselves in the middle of the world a burg, which is called Asgard
           - text: There dwelt the gods and their race
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:e7a80db9f01bf481
 myths:
   - id: keeper
     title:
@@ -193,6 +228,10 @@ myths:
                 page: 95
               - text: apples of whicli the gods eat when they grow old, and then they become young again
                 page: 96
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:818f7ca3f7954485
       - id: keeper-2
         text:
           en: Then they become young again, and so it will be until [[glossary:ragnarok|Ragnarok]], the end of the world.
@@ -213,6 +252,10 @@ myths:
               - 294
             quotes:
               - text: Ragnarok. The last day; the dissolution of the gods and the world
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:62cb8f82d5d4732c
       - id: keeper-3
         text:
           en: The *Prose Edda* says that the apples are called a medicine against old age.
@@ -229,6 +272,10 @@ myths:
                 shown:
                   en:
                     text: "[T]he apples are called the medicine to bar old age"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:bdc99907b854054a
       - id: keeper-4
         text:
           en: In this book King Gylfi, who visits the gods in disguise, says that Idun's care of the apples must matter greatly to them.
@@ -253,6 +300,10 @@ myths:
               - 96
             quotes:
               - text: "Then said Ganglere : Of great importance to the gods it must be, it seems to me, that Idun preserves these apples with care and honesty."
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:ac59c1b1cbb3b36e
       - id: keeper-5
         text:
           en: He is told that the gods once ran a great risk.
@@ -266,6 +317,10 @@ myths:
             quotes:
               - text: Then said Ganglere
               - text: "Har answered, and laughed: They ran a great risk on one occasion"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:aa83944d0cc87ba2
   - id: eagle
     title:
       en: Loki and the eagle
@@ -284,6 +339,10 @@ myths:
               - text: three asas, Odin, Loke and Honer, went on a journey
               - text: From this herd they took an ox
               - text: but it was not yet boiled.
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:e83092339ea1986e
       - id: eagle-2
         text:
           en: An eagle in the oak above them says that this is his doing, and that the meat will be done if he gets his fill.
@@ -297,6 +356,10 @@ myths:
             quotes:
               - text: Then they heard a voice in the oak above them, and he wIlo sat there said that he was the cause
               - text: "Then said the eagle : If you will give me my fill of the ox, then the broth will be boiled."
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:efe0a0507ff9fe91
       - id: eagle-3
         text:
           en: They agree, and the eagle takes both thighs and both shoulders of the ox.
@@ -311,6 +374,10 @@ myths:
               - text: Then said the eagle
               - text: They agreed to this.
               - text: im- mediately snatched up first the two thighs of the ox and then both the shoulders.
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:c5e6dff1f616efce
       - id: eagle-4
         text:
           en: Loki is angry and strikes the eagle with a pole.
@@ -327,6 +394,10 @@ myths:
                 page: 163
               - text: dashed it at the body of the eagle.
                 page: 164
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:f030aa459dd48a85
       - id: eagle-5
         text:
           en: One end of the pole sticks to the eagle and the other to Loki's hands, and the eagle drags him over stones and trees.
@@ -340,6 +411,10 @@ myths:
             quotes:
               - text: One end of the pole fastened itself to the body of the eagle, and the other end stuck to Loke's hands.
               - text: Loke's feet were dragged over stones and rocks and trees
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:aafadead2ffa5965
       - id: eagle-6
         text:
           en: The eagle lets him go only when he promises to bring Idun and her apples out of Asgard.
@@ -352,6 +427,10 @@ myths:
               - 164
             quotes:
               - text: Loke shall never get free unless he will pledge himself to bring Idun and her apples out of Asgard. When Loke had promised this, he was set free
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:d35dee78bf1a2978
   - id: theft
     title:
       en: The theft of Idun
@@ -368,6 +447,10 @@ myths:
               - 164
             quotes:
               - text: Loke coaxed Idun out of Asgard into a forest, saying that he had found apples that she would think very nice
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:00166e82918daad7
       - id: theft-2
         text:
           en: He asks her to bring her own apples too, to compare them.
@@ -381,6 +464,10 @@ myths:
             quotes:
               - text: Loke coaxed Idun out of Asgard
               - text: he requested her to take with her her own apples in order to compare them.
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:88c8dcb19bdc59e3
       - id: theft-3
         text:
           en: Then the giant Thjazi comes in the shape of an eagle, seizes Idun and flies with her to his home, Thrymheim.
@@ -393,6 +480,10 @@ myths:
               - 164
             quotes:
               - text: Then came the giant Thjasse in the guise of an eagle, seized Idun and flew away with her to his home in Thrymheim.
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:1b6c8ddc01b476cd
       - id: theft-4
         text:
           en: When Idun is gone, the gods grow grey and old.
@@ -405,6 +496,10 @@ myths:
               - 164
             quotes:
               - text: The asas were ill at ease on account of the disappearance of Idun, — they became gray- haired and old.
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:a36d6624d930b9d1
       - id: theft-5
         text:
           en: They hold a council and find that she was last seen leaving Asgard with Loki.
@@ -417,6 +512,10 @@ myths:
               - 164
             quotes:
               - text: They met in council and asked each other who last had seen Idun. The last that had been seen of her was that she had gone out of Asgard in company with Loke.
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:d90961a095c936ad
       - id: theft-6
         text:
           en: They threaten Loki with death or torture, and he takes fright.
@@ -433,6 +532,10 @@ myths:
                 page: 164
               - text: and he was threatened with death or torture. But he became frightened
                 page: 165
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:1da261553a8f9435
       - id: theft-7
         text:
           en: He promises to look for Idun if the goddess [[freyja|Freyja]] lends him her falcon dress.
@@ -453,6 +556,19 @@ myths:
               - 94
             quotes:
               - text: Freyja is the most famous of the goddesses.
+          - source: juengere-edda
+            work: skaldskaparmal
+            passage: "1"
+            volume: juengere-edda
+            pages: [126]
+            quotes:
+              - text: "Da wurde Lofi ergriffen"
+              - text: "in Riefenheim nad Idun fuchen zu wollen, falls Srepja ihm ihr Salfengewand leihen wolle."
+        check:
+          verdict: partly
+          note: 'The cited lines say "promised to bring Idun back from Jotunheim"; "look for" is the reading of the German edition alone (skaldskaparmal 1, scan page 126), which is not cited. Recommended: keep the sentence and add that citation.'
+          date: 2026-12-24
+          fingerprint: sha256:69c29ee8365361d8
   - id: flight
     title:
       en: The falcon and the nut
@@ -477,6 +593,10 @@ myths:
               - 219
             quotes:
               - text: "Jotunheim: the world of the giants."
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:817b3b960731ba57
       - id: flight-2
         text:
           en: He turns her into a nut, takes her in his claws and flies away as fast as he can.
@@ -489,6 +609,10 @@ myths:
               - 165
             quotes:
               - text: Loke turned her into the likeness of a nut, held her in his claws and flew with all his might.
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:0e1b3d8b6cc11322
       - id: flight-3
         text:
           en: When Thjazi comes home and misses Idun, he takes the shape of an eagle again and flies after Loki.
@@ -505,6 +629,10 @@ myths:
                 page: 164
               - text: But when Thjasse returned home and missed Idun, he took on his eagle-guise, flew after Loke
                 page: 165
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:b60a462d83b8f259
       - id: flight-4
         text:
           en: The gods see the falcon and the eagle coming, and they carry wood shavings to the wall of Asgard.
@@ -517,6 +645,10 @@ myths:
               - 165
             quotes:
               - text: When the asas saw the falcon coming flying with the nut, and how the eagle flew, they went to the walls of Asgard and brought with them bundles of plane-shavings.
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:90f732886ebe497c
       - id: flight-5
         text:
           en: The falcon drops down inside the wall, and the gods set fire to the shavings.
@@ -529,6 +661,10 @@ myths:
               - 165
             quotes:
               - text: When the falcon flew within the burg, he let himself drop down beside the burg-wall. Then the asas kindled a fire in the shavings
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:04bf752362b8ee85
       - id: flight-6
         text:
           en: The eagle cannot stop, his feathers catch fire, and the gods kill Thjazi inside the gates.
@@ -542,18 +678,10 @@ myths:
             quotes:
               - text: the eagle, being unable to stop himself when he missed the falcon, caught fire in his feathers
               - text: The asas were on hand and slew the giant Thjasse within the gates of Asgard
-      - id: flight-7
-        text:
-          en: In the *Poetic Edda*, [[thor|Thor]] boasts that he killed Thjazi.
-        cites:
-          - source: poetic-edda
-            work: harbarthsljoth
-            passage: "19"
-            volume: poetic-edda
-            pages:
-              - 168
-            quotes:
-              - text: "Thor spake: 19. “Thjazi I felled, the giant fierce"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:641f438e1c32ae85
       - id: flight-8
         text:
           en: Thjazi's daughter, [[skadi|Skadi]], then goes to Asgard to avenge him.
@@ -566,6 +694,32 @@ myths:
               - 166
             quotes:
               - text: Skade, the daughter of the giant Thjasse, donned her helmet, and byrnie, and all her war- gear, and betook herself to Asgard to avenge her father's death.
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:fd9d6692c78cf140
+        flags:
+          - note: '"Then" follows Thor''s boast and not the killing of Thjazi. Recommended: put this sentence before flight-7, so that the boast closes the story.'
+            by: checker
+            date: 2026-12-24
+            status: resolved
+            answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
+      - id: flight-7
+        text:
+          en: In the *Poetic Edda*, [[thor|Thor]] boasts that he killed Thjazi.
+        cites:
+          - source: poetic-edda
+            work: harbarthsljoth
+            passage: "19"
+            volume: poetic-edda
+            pages:
+              - 168
+            quotes:
+              - text: "Thor spake: 19. “Thjazi I felled, the giant fierce"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:e46b9e63e18b7238
   - id: quarrel
     title:
       en: Idun at Aegir's feast
@@ -595,6 +749,10 @@ myths:
                 page: 191
               - text: "Ægir: the sea-god"
                 page: 192
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:efba1446b42a1324
       - id: quarrel-2
         text:
           en: When Bragi threatens Loki, Idun asks him not to speak words of spite to Loki in Aegir's hall.
@@ -615,6 +773,10 @@ myths:
                 page: 197
               - text: And speak not to Loki such words of spite Here within Ægir’s hall.”
                 page: 197
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:fda642f8629ede35
       - id: quarrel-3
         text:
           en: Loki insults her too, and says that she has put her arms around her brother's slayer.
@@ -631,6 +793,10 @@ myths:
                 page: 197
               - text: Since thou thy washed-bright arms didst wind About thy brother’s slayer.”
                 page: 198
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:0a67293050e52ce8
       - id: quarrel-4
         text:
           en: Bellows, the translator of the *Poetic Edda*, notes that nobody knows who this brother was, or who killed him.
@@ -643,6 +809,10 @@ myths:
               - 198
             quotes:
               - text: We do not even know who Ithun’s brother was, much less who slew him.
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:c33576f8cfa697e6
       - id: quarrel-5
         text:
           en: Idun answers that she speaks no spiteful words to Loki.
@@ -656,9 +826,13 @@ myths:
             quotes:
               - text: "Ithun spake:"
               - text: “To Loki I speak not with spiteful words Here within Ægir’s hall;
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:d4c03de9905aab54
       - id: quarrel-6
         text:
-          en: She only calms Bragi, who is hot with beer, because she does not want the two to fight.
+          en: "She says that she is calming Bragi, who is hot with beer, because she does not want the two to fight."
         cites:
           - source: poetic-edda
             work: lokasenna
@@ -683,5 +857,10 @@ myths:
             quotes:
               - text: uspakajam Braga, podpiłego, nie chcąc waszéj zatargi.
                 fromImage: true
+        check:
+          verdict: partly
+          note: '"Only" is not in the stanza, and that Bragi is hot with beer is what Idun says, not what the poem tells. Recommended: "She says that she is calming Bragi, who is hot with beer, because she does not want the two to fight."'
+          date: 2026-12-24
+          fingerprint: sha256:e1533c295c7e890c
 notKnown:
   - variants
