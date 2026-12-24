@@ -3,6 +3,7 @@ pantheon: norse
 type: god
 name:
   en: Freyja
+  pl: Freja
 original:
   text: Freyja
   lang: non
@@ -56,6 +57,7 @@ symbols:
   - id: symbol-brisingamen
     name:
       en: Brisingamen
+      pl: Brisingamen
     ref: glossary:brisingamen
     cites:
       - source: prose-edda
@@ -82,6 +84,7 @@ symbols:
   - id: feather-dress
     name:
       en: feather dress
+      pl: szata z piór
     cites:
       - source: poetic-edda
         work: thrymskvitha
@@ -107,6 +110,7 @@ symbols:
   - id: cats
     name:
       en: two cats
+      pl: dwa koty
     cites:
       - source: prose-edda
         work: gylfe
@@ -126,6 +130,7 @@ relatives:
     kind: parent
     name:
       en: Njord
+      pl: Njord
     ref: njord
     cites:
       - source: poetic-edda
@@ -153,6 +158,7 @@ relatives:
     kind: parent
     name:
       en: Njord's sister
+      pl: siostra Njorda
     cites:
       - source: heimskringla
         work: ynglinga-saga
@@ -182,6 +188,7 @@ relatives:
     kind: sibling
     name:
       en: Freyr
+      pl: Frejr
     ref: freyr
     cites:
       - source: prose-edda
@@ -209,6 +216,7 @@ relatives:
     kind: consort
     name:
       en: Od
+      pl: Od
     cites:
       - source: poetic-edda
         work: voluspo
@@ -242,6 +250,7 @@ relatives:
     kind: child
     name:
       en: Hnoss
+      pl: Hnoss
     cites:
       - source: prose-edda
         work: gylfe
@@ -260,6 +269,7 @@ relatives:
     kind: child
     name:
       en: Gerseme
+      pl: Gerseme
     variant: v-daughters
     cites:
       - source: heimskringla
@@ -281,6 +291,7 @@ summary:
   - id: s1
     text:
       en: The *Prose Edda* calls Freyja the most famous of the goddesses.
+      pl: "*Edda prozaiczna* nazywa Freję najsławniejszą z bogiń."
     cites:
       - source: prose-edda
         work: gylfe
@@ -297,6 +308,7 @@ summary:
   - id: s2
     text:
       en: It says that it is good to call on her in matters of love.
+      pl: Mówi, że w sprawach miłości dobrze jest zwracać się do Frei.
     cites:
       - source: prose-edda
         work: gylfe
@@ -314,6 +326,7 @@ summary:
   - id: s3
     text:
       en: She is the daughter of [[njord|Njord]] and the sister of [[freyr|Freyr]].
+      pl: Freja jest córką [[njord|Njorda]] i siostrą [[freyr|Frejra]].
     cites:
       - source: poetic-edda
         work: thrymskvitha
@@ -339,6 +352,7 @@ summary:
   - id: s4
     text:
       en: Her husband Od has gone far away, and she weeps tears of red gold for him.
+      pl: Jej mąż, Od, odszedł daleko, a ona płacze po nim łzami z czerwonego złota.
     cites:
       - source: prose-edda
         work: gylfe
@@ -356,6 +370,7 @@ summary:
   - id: s5
     text:
       en: She owns the necklace [[glossary:brisingamen|Brisingamen]], and half of the slain belong to her when she rides to battle.
+      pl: Freja ma naszyjnik [[glossary:brisingamen|Brisingamen]], a gdy jedzie do bitwy, połowa poległych należy do niej.
     cites:
       - source: prose-edda
         work: gylfe
@@ -383,10 +398,12 @@ myths:
   - id: kin
     title:
       en: The daughter of Njord
+      pl: Córka Njorda
     claims:
       - id: kin-1
         text:
           en: Bellows, the translator of the *Poetic Edda*, names Njord and his children Freyr and Freyja as chief among the [[glossary:aesir-and-vanir|Vanir]].
+          pl: Bellows, tłumacz *Eddy poetyckiej*, wymienia Njorda i jego dzieci, Frejra i Freję, jako najważniejszych wśród [[glossary:aesir-and-vanir|Wanów]].
         cites:
           - source: edition-notes
             work: poetic-edda
@@ -409,6 +426,7 @@ myths:
       - id: kin-loki
         text:
           en: In the *Poetic Edda*, [[loki|Loki]] says that [[njord|Njord]] had [[freyr|Freyr]] with his own sister.
+          pl: W *Eddzie poetyckiej* [[loki|Loki]] mówi, że [[freyr|Frejr]] jest synem [[njord|Njorda]] i jego własnej siostry.
         cites:
           - source: poetic-edda
             work: lokasenna
@@ -434,6 +452,7 @@ myths:
       - id: v-noatun-1
         text:
           en: In the *Prose Edda*, Njord has Freyr and Freyja in Noatun, after he has come to the gods as a hostage.
+          pl: W *Eddzie prozaicznej* Frejr i Freja przychodzą na świat w Noatun, gdy ich ojciec Njord jest już u bogów jako zakładnik.
         cites:
           - source: prose-edda
             work: gylfe
@@ -462,6 +481,7 @@ myths:
       - id: kin-4
         text:
           en: When Loki says that every god and elf at a feast has been Freyja's lover, she calls his tongue false.
+          pl: Gdy Loki mówi, że każdy bóg i elf na uczcie był kochankiem Frei, bogini odpowiada, że ma on kłamliwy język.
         cites:
           - source: poetic-edda
             work: lokasenna
@@ -498,10 +518,12 @@ myths:
   - id: od
     title:
       en: Freyja and Od
+      pl: Freja i Od
     claims:
       - id: od-1
         text:
           en: Freyja is married to a man named Od.
+          pl: Freja jest żoną mężczyzny imieniem Od.
         cites:
           - source: prose-edda
             work: gylfe
@@ -518,6 +540,7 @@ myths:
       - id: od-2
         text:
           en: Their daughter Hnoss is so fair that all fair and precious things are named after her.
+          pl: Ich córka Hnoss jest tak piękna, że od jej imienia nazywa się wszystko, co piękne i cenne.
         cites:
           - source: prose-edda
             work: gylfe
@@ -535,6 +558,7 @@ myths:
       - id: od-3
         text:
           en: Od goes far away, and Freyja weeps for him; her tears are red gold.
+          pl: Mąż Frei, Od, odchodzi daleko, a ona go opłakuje; jej łzy to czerwone złoto.
         cites:
           - source: prose-edda
             work: gylfe
@@ -552,6 +576,7 @@ myths:
       - id: od-4
         text:
           en: She travels in search of him, and changes her name as she goes.
+          pl: Freja wędruje w poszukiwaniu męża i po drodze zmienia imię.
         cites:
           - source: prose-edda
             work: gylfe
@@ -575,6 +600,7 @@ myths:
       - id: od-5
         text:
           en: So she is also called Mardol, Horn, Gefn and Syr.
+          pl: Dlatego nazywa się ją także Mardol, Horn, Gefn i Syr.
         cites:
           - source: prose-edda
             work: gylfe
@@ -592,6 +618,7 @@ myths:
       - id: od-6
         text:
           en: The *Prose Edda* adds that "Freyja's tears" is a name for gold.
+          pl: "*Edda prozaiczna* dodaje, że „łzy Frei” to jedno z określeń złota."
         cites:
           - source: prose-edda
             work: poetical-diction
@@ -609,10 +636,12 @@ myths:
   - id: ottar
     title:
       en: Freyja and Ottar
+      pl: Freja i Ottar
     claims:
       - id: ottar-1
         text:
           en: Young Ottar, as Bellows explains, has bet with Angantyr on which of them has the nobler ancestors.
+          pl: Jak wyjaśnia Bellows, młody Ottar założył się z Angantyrem o to, który z nich ma szlachetniejszych przodków.
         cites:
           - source: poetic-edda
             work: hyndluljoth
@@ -643,6 +672,7 @@ myths:
       - id: ottar-2
         text:
           en: Freyja says that he has built her a shrine of stones, and that he has always trusted in the goddesses.
+          pl: Freja mówi, że Ottar zbudował jej sanktuarium z kamieni i że zawsze ufał boginiom.
         cites:
           - source: poetic-edda
             work: hyndluljoth
@@ -678,6 +708,7 @@ myths:
       - id: ottar-3
         text:
           en: Freyja wakes the giantess Hyndla in her cave, to ride with her to [[glossary:valhalla|Valhalla]].
+          pl: Freja budzi w jaskini olbrzymkę Hyndlę, by razem z nią pojechać do [[glossary:valhalla|Walhalli]].
         cites:
           - source: poetic-edda
             work: hyndluljoth
@@ -702,6 +733,7 @@ myths:
       - id: ottar-4
         text:
           en: Freyja herself rides a boar, which Bellows explains is Ottar in disguise.
+          pl: Sama Freja jedzie na dziku; jak wyjaśnia Bellows, to Ottar pod zmienioną postacią.
         cites:
           - source: poetic-edda
             work: hyndluljoth
@@ -736,6 +768,7 @@ myths:
       - id: ottar-5
         text:
           en: At Freyja's wish, Hyndla names Ottar's forefathers and his kin.
+          pl: Na życzenie Frei Hyndla wymienia przodków i krewnych Ottara.
         cites:
           - source: poetic-edda
             work: hyndluljoth
@@ -759,6 +792,7 @@ myths:
       - id: ottar-6
         text:
           en: Freyja then asks for a beer of memory, so that he can repeat every word on the third morning.
+          pl: Potem Freja prosi o piwo pamięci, by Ottar mógł trzeciego ranka powtórzyć każde słowo.
         cites:
           - source: poetic-edda
             work: hyndluljoth
@@ -779,6 +813,7 @@ myths:
       - id: ottar-7
         text:
           en: When Freyja surrounds her with flames, Hyndla gives way, but she wishes the drink full of poison.
+          pl: Gdy Freja otacza Hyndlę płomieniami, olbrzymka ustępuje, ale życzy sobie, by napój był pełen trucizny.
         cites:
           - source: poetic-edda
             work: hyndluljoth
@@ -807,6 +842,7 @@ myths:
       - id: ottar-8
         text:
           en: Freyja answers that the curse will do no harm and that Ottar will have a good drink.
+          pl: Freja odpowiada, że klątwa nie wyrządzi szkody i że Ottar dostanie dobry napój.
         cites:
           - source: poetic-edda
             work: hyndluljoth
@@ -824,10 +860,12 @@ myths:
   - id: necklace
     title:
       en: The necklace of the Brisings
+      pl: Naszyjnik Brisingów
     claims:
       - id: necklace-1
         text:
           en: Freyja owns [[glossary:brisingamen|Brisingamen]], the necklace of the Brisings.
+          pl: Do Frei należy [[glossary:brisingamen|Brisingamen]], naszyjnik Brisingów.
         cites:
           - source: prose-edda
             work: gylfe
@@ -853,6 +891,7 @@ myths:
       - id: necklace-2
         text:
           en: When the hammer of [[thor|Thor]] is stolen, she lends Loki her feather dress to look for it.
+          pl: Gdy młot [[thor|Thora]] zostaje skradziony, Freja pożycza Lokiemu swoją szatę z piór, by mógł szukać młota.
         cites:
           - source: poetic-edda
             work: thrymskvitha
@@ -870,6 +909,11 @@ myths:
                     text: |-
                       Thine should it be though of silver bright,
                       And I would give it though ’twere of gold.
+                  pl:
+                    text: |-
+                      Byłaby twoja, choćby z jasnego srebra,
+                      I dałabym ją, choćby była ze złota.
+                    ours: true
               - text: Then Loki flew, and the feather-dress whirred
           - source: edition-notes
             work: poetic-edda
@@ -886,6 +930,7 @@ myths:
       - id: necklace-3
         text:
           en: The giant Thrym will give the hammer back only if he wins Freyja as his wife.
+          pl: Olbrzym Thrym odda młot tylko wtedy, gdy dostanie Freję za żonę.
         cites:
           - source: poetic-edda
             work: thrymskvitha
@@ -902,6 +947,7 @@ myths:
       - id: necklace-4
         text:
           en: Told to put on a bridal veil, she snorts with anger; the home of the gods shakes, and the necklace bursts.
+          pl: Gdy Freja słyszy, że ma włożyć welon panny młodej, parska z gniewu; dom bogów się trzęsie, a naszyjnik pęka.
         cites:
           - source: poetic-edda
             work: thrymskvitha
@@ -919,6 +965,7 @@ myths:
       - id: necklace-5
         text:
           en: So Thor goes to the giants dressed as the bride, and he wears the necklace.
+          pl: Dlatego do olbrzymów udaje się Thor w stroju panny młodej i z naszyjnikiem na szyi.
         cites:
           - source: poetic-edda
             work: thrymskvitha
@@ -937,6 +984,7 @@ myths:
       - id: necklace-6
         text:
           en: A song in the *Prose Edda* calls Loki the thief of Brisingamen.
+          pl: Pieśń w *Eddzie prozaicznej* nazywa Lokiego złodziejem naszyjnika Brisingamen.
         cites:
           - source: prose-edda
             work: poetical-diction
@@ -954,6 +1002,7 @@ myths:
       - id: necklace-7
         text:
           en: In the German edition of that book, [[heimdall|Heimdall]] and Loki contend for the necklace in the shape of seals.
+          pl: W niemieckim wydaniu tej księgi [[heimdall|Heimdall]] i Loki walczą o naszyjnik pod postacią fok.
         cites:
           - source: juengere-edda
             work: skaldskaparmal
@@ -971,10 +1020,12 @@ myths:
   - id: slain
     title:
       en: Half of the slain
+      pl: Połowa poległych
     claims:
       - id: slain-1
         text:
           en: Freyja's home in heaven is called Folkvang.
+          pl: Dom Frei w niebie nazywa się Folkwang.
         cites:
           - source: poetic-edda
             work: grimnismol
@@ -1000,6 +1051,7 @@ myths:
       - id: slain-2
         text:
           en: One poem of the *Poetic Edda* says that she decides there who shall have seats in the hall.
+          pl: Jedna z pieśni *Eddy poetyckiej* mówi, że Freja rozstrzyga tam, kto zasiądzie we dworze.
         cites:
           - source: poetic-edda
             work: grimnismol
@@ -1020,6 +1072,7 @@ myths:
       - id: slain-3
         text:
           en: Each day she chooses half of the dead, and [[odin|Odin]] has the other half.
+          pl: Każdego dnia Freja wybiera połowę zmarłych, a drugą połowę ma [[odin|Odyn]].
         cites:
           - source: poetic-edda
             work: grimnismol
@@ -1059,6 +1112,7 @@ myths:
       - id: slain-4
         text:
           en: The *Prose Edda* says that half of the slain are hers when she rides to battle.
+          pl: "*Edda prozaiczna* mówi, że gdy Freja jedzie do bitwy, połowa poległych należy do niej."
         cites:
           - source: prose-edda
             work: gylfe
@@ -1076,6 +1130,7 @@ myths:
       - id: slain-5
         text:
           en: Her hall, Sessrumnir, is large and beautiful.
+          pl: Dwór Frei, Sessrumnir, jest wielki i piękny.
         cites:
           - source: prose-edda
             work: gylfe
@@ -1093,6 +1148,7 @@ myths:
       - id: slain-6
         text:
           en: Two cats draw her chariot when she travels.
+          pl: Gdy bogini podróżuje, jej rydwan ciągną dwa koty.
         cites:
           - source: prose-edda
             work: gylfe
@@ -1110,10 +1166,12 @@ myths:
   - id: priestess
     title:
       en: Freyja in the Heimskringla
+      pl: Freja w Heimskringli
     claims:
       - id: priestess-1
         text:
           en: In the *Heimskringla*, a chronicle of kings, Freyja is a priestess of the sacrifices among the people of Odin.
+          pl: W *Heimskringli*, kronice królów, Freja jest wśród ludu Odyna kapłanką składającą ofiary.
         cites:
           - source: heimskringla
             work: ynglinga-saga
@@ -1131,6 +1189,7 @@ myths:
       - id: priestess-2
         text:
           en: She is the first to teach them the magic of the Vanir.
+          pl: Jako pierwsza uczy ten lud magii Wanów.
         cites:
           - source: heimskringla
             work: ynglinga-saga
@@ -1147,6 +1206,7 @@ myths:
       - id: priestess-3
         text:
           en: She alone is left of the gods in the end, and she continues the sacrifices.
+          pl: W końcu z bogów zostaje tylko Freja i nadal składa ofiary.
         cites:
           - source: heimskringla
             work: ynglinga-saga
@@ -1164,6 +1224,7 @@ myths:
       - id: priestess-4
         text:
           en: She becomes so famous that all women of rank are called by her name, from which comes the title "Frue".
+          pl: Staje się tak sławna, że jej imieniem nazywa się wszystkie dostojne kobiety; stąd pochodzi tytuł „Frue”.
         cites:
           - source: heimskringla
             work: ynglinga-saga
@@ -1182,10 +1243,12 @@ variants:
     of: v-noatun-1
     title:
       en: Born among the Vanir
+      pl: Narodziny wśród Wanów
     claims:
       - id: v-vanir-1
         text:
           en: The *Heimskringla*, a chronicle of kings, says that Njord married his own sister among the Vanir, and that Freyr and Freyja are their children.
+          pl: Według *Heimskringli*, kroniki królów, Njord ożenił się wśród Wanów z własną siostrą, a Frejr i Freja są ich dziećmi.
         cites:
           - source: heimskringla
             work: ynglinga-saga
@@ -1209,10 +1272,12 @@ variants:
     of: od-2
     title:
       en: Two daughters
+      pl: Dwie córki
     claims:
       - id: v-daughters-1
         text:
           en: In the *Heimskringla*, Freyja has two daughters, Hnoss and Gerseme.
+          pl: W *Heimskringli* Freja ma dwie córki, Hnoss i Gerseme.
         cites:
           - source: heimskringla
             work: ynglinga-saga
@@ -1231,10 +1296,12 @@ variants:
     of: slain-3
     title:
       en: The dead of noble birth
+      pl: Zmarli szlachetnego rodu
     claims:
       - id: v-slain-1
         text:
           en: In another poem of the *Poetic Edda*, the ferryman Harbard, who is Odin in disguise, says that Odin has the noble who fall in battle.
+          pl: W innej pieśni *Eddy poetyckiej* przewoźnik Harbard, czyli przebrany Odyn, mówi, że do Odyna należą szlachetnie urodzeni, którzy polegli w bitwie.
         cites:
           - source: poetic-edda
             work: harbarthsljoth
