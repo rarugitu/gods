@@ -5,7 +5,7 @@
 This sheet is the record of the check of the **English** text: every statement with the passages it rests on, a link to each scan page, and the checker's verdict. It records no approval: [how a text is approved](#approval).
 
 - **File:** `roman/saturn`, [`content/gods/roman/saturn.yaml`](../../../content/gods/roman/saturn.yaml) · god page · Roman
-- **State:** English: approved by the checks on 2026-12-24 · Polish: not written yet
+- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
 - **Check of this very text:** ✅ a checker read this very text on 2026-12-24
 - **Statements:** 45 (27 sentences, 2 domains, 2 symbols, 13 relatives, 1 cited name form)
 - **Checker's verdicts:** 44 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
@@ -273,7 +273,7 @@ Name forms that carry a citation:
 
 #### <a id="st-child-neptune"></a>`child-neptune`
 
-<strong>Children: Neptune<sup>→ roman/neptune, no page yet</sup></strong>
+<strong>Children: Neptune<sup>→ roman/neptune</sup></strong>
 
 - Virgil, *Aeneid* 5\.779–799, trans. Fairclough<br>source `aeneid` · rank 8 · group A · volume `aeneid-1` · [scan page 525](https://archive.org/details/virgilwithenglis01virg/page/n520/mode/1up) (printed 499)
 
@@ -528,6 +528,8 @@ Name forms that carry a citation:
   > Pod tym królem dla łudzi złote były wieki
 
   ✅ Found word for word on scan page 282.
+
+  Not shown on the English page; shown on the Polish page (see that sheet).
 
   > Spokoynych pod skrzydłami oycowskiey opieki
 
@@ -959,7 +961,7 @@ Every part of the page template is filled, or marked as not known from the sourc
 The image has a record and an approval of its own.
 
 - **Record:** `image:saturn-engraving-chicago`, [`content/images/saturn-engraving-chicago.yaml`](../../../content/images/saturn-engraving-chicago.yaml)
-- **State:** English: approved by the checks on 2026-12-24 · Polish: written, not approved
+- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
 
 <img src="../../../content/images/saturn-engraving-chicago.jpg" alt="Engraving: a bearded man in a cloak, leaves around his hips, stands in a niche holding a long pole with a short handle. Saturnus (Saturn), from Eight Pagan Gods." width="360">
 

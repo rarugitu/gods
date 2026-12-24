@@ -1,9 +1,10 @@
-# Janus. English draft, 2026-12-24.
+# Janus. Approved by the checks in both languages, 2026-12-24.
 id: janus
 pantheon: roman
 type: god
 name:
   en: Janus
+  pl: Janus
 original:
   text: Ianus
   lang: la
@@ -74,6 +75,7 @@ symbols:
   - id: key
     name:
       en: key
+      pl: klucz
     cites:
       - source: fasti
         passage: 1.95–100
@@ -95,6 +97,7 @@ symbols:
   - id: staff
     name:
       en: staff
+      pl: laska
     cites:
       - source: fasti
         passage: 1.95–100
@@ -118,6 +121,7 @@ relatives:
     kind: consort
     name:
       en: Venilia
+      pl: Wenilia
     cites:
       - source: metamorphoses
         passage: 14.332–334
@@ -140,6 +144,7 @@ relatives:
     kind: child
     name:
       en: Canens
+      pl: Kanens
     cites:
       - source: edition-notes
         work: metamorphoses-2
@@ -157,6 +162,7 @@ summary:
   - id: s1
     text:
       en: Janus is the two-headed Roman god of beginnings, doors and gates.
+      pl: "Janus jest dwugłowym rzymskim bogiem początków, drzwi i bram."
     cites:
       - source: fasti
         passage: 1.65–66
@@ -184,6 +190,7 @@ summary:
   - id: s2
     text:
       en: Ovid says that Greece has no god like him.
+      pl: "Owidiusz mówi, że Grecja nie ma boga podobnego do niego."
     cites:
       - source: fasti
         passage: 1.89–90
@@ -194,6 +201,9 @@ summary:
             shown:
               en:
                 text: But what god am I to say thou art, Janus of double shape? for Greece hath no divinity like thee.
+              pl:
+                text: Lecz jakim bogiem mam cię nazwać, Janusie o dwoistej postaci? Grecja bowiem nie ma bóstwa podobnego do ciebie.
+                ours: true
     check:
       verdict: supported
       date: 2026-12-24
@@ -201,6 +211,7 @@ summary:
   - id: s3
     text:
       en: According to Smith's *Dictionary*, his name was spoken in prayers even before that of [[jupiter|Jupiter]].
+      pl: "Według *Słownika* Smitha jego imię wymawiano w modlitwach nawet przed imieniem [[jupiter|Jowisza]]."
     cites:
       - source: smith
         passage: Janus
@@ -216,6 +227,7 @@ summary:
   - id: s4
     text:
       en: In Ovid's *Fasti*, Janus says that he was once a king and had his castle on a hill named after him, the Janiculum.
+      pl: "W *Fasti* Owidiusza Janus mówi, że był niegdyś królem i miał swój zamek na wzgórzu nazwanym od jego imienia, Janikulum."
     cites:
       - source: fasti
         passage: 1.245–248
@@ -238,10 +250,12 @@ myths:
   - id: two-faces
     title:
       en: The god with two faces
+      pl: Bóg o dwóch twarzach
     claims:
       - id: faces-1
         text:
           en: In the *Fasti*, Janus appears to the poet Ovid with a staff and a key in his hands.
+          pl: "W *Fasti* Janus ukazuje się poecie Owidiuszowi z laską i kluczem w dłoniach."
         cites:
           - source: fasti
             passage: 1.93–102
@@ -263,6 +277,7 @@ myths:
       - id: faces-2
         text:
           en: The god says that the ancients called him Chaos, for he is a being of old.
+          pl: "Bóg mówi, że starożytni nazywali go Chaosem, ponieważ jest istotą z dawnych czasów."
         cites:
           - source: fasti
             passage: 1.95–104
@@ -278,6 +293,7 @@ myths:
       - id: faces-3
         text:
           en: When air, fire, water and earth parted, he says, he turned from a shapeless ball into a god.
+          pl: "Gdy powietrze, ogień, woda i ziemia się rozdzieliły, on, jak mówi, z bezkształtnej kuli stał się bogiem."
         cites:
           - source: fasti
             passage: 1.95–112
@@ -295,6 +311,7 @@ myths:
       - id: faces-4
         text:
           en: As a small trace of that time, his front and back still look the same.
+          pl: "Drobnym śladem tamtego czasu jest to, że jego przód i tył wciąż wyglądają tak samo."
         cites:
           - source: fasti
             passage: 1.95–114
@@ -310,6 +327,7 @@ myths:
       - id: faces-5
         text:
           en: "Janus gives another reason too: as the porter of heaven he sees east and west at once, without turning his neck."
+          pl: "Janus podaje też inny powód: jako odźwierny nieba widzi naraz wschód i zachód, nie obracając szyi."
         cites:
           - source: fasti
             passage: 1.115–144
@@ -331,10 +349,12 @@ myths:
   - id: gate
     title:
       en: The gate and the Sabines
+      pl: Brama i Sabinowie
     claims:
       - id: gate-1
         text:
           en: In the *Fasti*, Janus tells how a bribed keeper leads the Sabines, Rome's enemies, up to the citadel.
+          pl: "W *Fasti* Janus opowiada, jak przekupiona strażniczka prowadzi Sabinów, wrogów Rzymu, do twierdzy."
         cites:
           - source: fasti
             passage: 1.259–265
@@ -360,6 +380,7 @@ myths:
       - id: gate-2
         text:
           en: They reach a gate whose bars [[juno|Juno]], the daughter of [[saturn|Saturn]], has removed.
+          pl: "Docierają do bramy, z której rygle usunęła [[juno|Junona]], córka [[saturn|Saturna]]."
         cites:
           - source: fasti
             passage: 1.265–266
@@ -384,6 +405,7 @@ myths:
       - id: gate-3
         text:
           en: Janus is afraid to fight so great a goddess and uses a trick instead.
+          pl: "Janus boi się walczyć z tak potężną boginią i zamiast tego ucieka się do podstępu."
         cites:
           - source: fasti
             passage: 1.265–268
@@ -405,6 +427,7 @@ myths:
       - id: gate-4
         text:
           en: He puts sulphur into the springs and opens them, and the boiling water bars the way.
+          pl: "Wsypuje siarkę do źródeł i otwiera je, a wrząca woda zagradza drogę."
         cites:
           - source: fasti
             passage: 1.269–272
@@ -421,6 +444,7 @@ myths:
       - id: gate-5
         text:
           en: The Sabines are driven back, and Janus is given an altar with a little shrine.
+          pl: "Sabinowie zostają odparci, a Janus otrzymuje ołtarz z małym sanktuarium."
         cites:
           - source: fasti
             passage: 1.273–276
@@ -442,10 +466,12 @@ myths:
   - id: carna
     title:
       en: Janus and Carna
+      pl: Janus i Karna
     claims:
       - id: carna-1
         text:
           en: Ovid tells how Carna, the goddess of the hinge, got her power.
+          pl: "Owidiusz opowiada, jak Karna, bogini zawiasów, otrzymała swoją moc."
         cites:
           - source: fasti
             passage: 6.101–104
@@ -461,6 +487,7 @@ myths:
       - id: carna-2
         text:
           en: She was born a nymph named Crane, who sends her suitors ahead to a cave and then hides from them.
+          pl: "Urodziła się jako nimfa imieniem Krane, która wysyła zalotników przodem do jaskini, a potem się przed nimi chowa."
         cites:
           - source: fasti
             passage: 6.105–118
@@ -477,6 +504,7 @@ myths:
       - id: carna-3
         text:
           en: She tries this with Janus too, but he sees what goes on behind his back.
+          pl: "Próbuje tego także z Janusem, ale on widzi, co dzieje się za jego plecami."
         cites:
           - source: fasti
             passage: 6.119–124
@@ -496,6 +524,7 @@ myths:
       - id: carna-4
         text:
           en: He catches her under a rock and rapes her.
+          pl: "Chwyta ją pod skałą i gwałci."
         cites:
           - source: fasti
             passage: 6.123–128
@@ -519,6 +548,7 @@ myths:
       - id: carna-5
         text:
           en: In return he gives her power over hinges, and he adds a white thorn that keeps harm from doors.
+          pl: "W zamian daje jej władzę nad zawiasami i dodaje biały cierń, który odpędza nieszczęście od drzwi."
         cites:
           - source: fasti
             passage: 6.127–130
@@ -539,10 +569,12 @@ variants:
     of: gate-4
     title:
       en: The nymphs who heat the spring
+      pl: Nimfy, które podgrzewają źródło
     claims:
       - id: v-nymphs-1
         text:
           en: In Ovid's *Metamorphoses*, not Janus but water-nymphs heat the spring that stops the Sabines, because [[venus|Venus]] asks them to.
+          pl: "W *Metamorfozach* Owidiusza źródło, które zatrzymuje Sabinów, podgrzewa nie Janus, lecz nimfy wodne, ponieważ prosi je o to [[venus|Wenus]]."
         cites:
           - source: metamorphoses
             passage: 14.783–799
@@ -562,6 +594,7 @@ sections:
       - id: worship-1
         text:
           en: Livy writes that King Numa built the temple of Janus in Rome as a sign of peace and war.
+          pl: "Liwiusz pisze, że król Numa zbudował w Rzymie świątynię Janusa jako znak pokoju i wojny."
         cites:
           - source: livy
             work: history
@@ -580,6 +613,7 @@ sections:
       - id: worship-2
         text:
           en: When it was open, the nation was at war; when it was closed, all the peoples around were at peace.
+          pl: "Gdy była otwarta, naród prowadził wojnę; gdy była zamknięta, wszystkie okoliczne ludy żyły w pokoju."
         cites:
           - source: livy
             work: history
@@ -596,6 +630,7 @@ sections:
       - id: worship-4
         text:
           en: In the *Fasti*, Janus says that his gate stands open in war so that the people who have gone out can return.
+          pl: "W *Fasti* Janus mówi, że jego brama stoi otworem podczas wojny, aby lud, który wyruszył, mógł wrócić."
         cites:
           - source: fasti
             passage: 1.277–281
@@ -617,6 +652,7 @@ sections:
       - id: worship-3
         text:
           en: "In the *Fasti*, Janus explains why he is offered incense and wine before the other gods: through him people reach them."
+          pl: "W *Fasti* Janus wyjaśnia, dlaczego składa mu się kadzidło i wino przed innymi bogami: to przez niego ludzie do nich docierają."
         cites:
           - source: fasti
             passage: 1.171–174
@@ -634,6 +670,7 @@ sections:
       - id: festivals-1
         text:
           en: According to Smith's *Dictionary*, New Year's Day was his principal festival.
+          pl: "Według *Słownika* Smitha jego głównym świętem był Nowy Rok."
         cites:
           - source: smith
             passage: Janus
@@ -649,6 +686,7 @@ sections:
       - id: festivals-2
         text:
           en: Ovid writes that people spoke glad words and exchanged good wishes on that day.
+          pl: "Owidiusz pisze, że tego dnia ludzie wypowiadali radosne słowa i składali sobie życzenia."
         cites:
           - source: fasti
             passage: 1.171–176
@@ -665,6 +703,7 @@ sections:
       - id: festivals-4
         text:
           en: Janus tells him that the gifts of dates, figs and honey are meant to make the whole year sweet.
+          pl: "Janus mówi mu, że dary z daktyli, fig i miodu mają sprawić, by cały rok był słodki."
         cites:
           - source: fasti
             passage: 1.183–188
@@ -683,6 +722,7 @@ sections:
       - id: festivals-3
         text:
           en: Ovid explains that January, the month of Janus, came first because the door, {{la|janua}}, comes first.
+          pl: "Owidiusz wyjaśnia, że styczeń, miesiąc Janusa, był pierwszy, ponieważ drzwi, po łacinie {{la|janua}}, są pierwsze."
         cites:
           - source: fasti
             passage: 2.47–51
@@ -708,12 +748,38 @@ flags:
     date: 2026-12-24
     status: resolved
     answer: "It may stand: the session asked the Checker to judge it; each sentence says something of its own, and the page has 458 words (standing rule of the owner, 2026-12-24)."
+  - note: "Polish names that the guide does not list: Wenilia, Kanens, Karna, Krane, Janikulum, Sabinowie. Which forms? Recommended: these; Kanens and Krane are not declined. The keeper in gate-1 is a woman in the passage (“traitress keeper”), and Polish must choose a gender: „strażniczka”."
+    by: translator
+    lang: pl
+    date: 2026-12-24
+    status: resolved
+    answer: "These forms are taken; later Roman pages follow them (standing rule of the owner, 2026-12-24)."
+  - note: "In festivals-3 the echo of January, Janus and janua is lost, since „styczeń” sounds like neither. Give the Latin name of the month as on the page of Juno, or leave the month in Polish? Recommended: leave it, because „miesiąc Janusa” already ties the month to the god; but say that janua is Latin („drzwi, po łacinie janua”), so that the reader hears Janus in it."
+    by: checker
+    lang: pl
+    date: 2026-12-24
+    status: resolved
+    answer: "The month stays in Polish, and the sentence says „po łacinie”, as recommended (standing rule of the owner, 2026-12-24)."
+  - note: "“Little shrine” in gate-5: „małe sanktuarium” or „kapliczka”? Recommended: „małe sanktuarium”, as on the page of Minerva; „kapliczka” is a word of the church and a pet form."
+    by: checker
+    lang: pl
+    date: 2026-12-24
+    status: resolved
+    answer: "„Małe sanktuarium”, as recommended (standing rule of the owner, 2026-12-24)."
 checked:
   en:
     date: 2026-12-24
     fingerprint: sha256:115767cfd66af4550e2cd46314c82bfa528fbe4675f828a93d8486f108ffa1cc
+  pl:
+    date: 2026-12-24
+    fingerprint: sha256:6680ef8d820352ec001715d9ca78200cda543780264ddb006ab343ea135833f6
+    of: sha256:de4390ec8d666e24451457183859c3400cecc9506c1e1a3af9aef629c4e91edc
 approvals:
   en:
     by: checks
     date: 2026-12-24
     fingerprint: sha256:115767cfd66af4550e2cd46314c82bfa528fbe4675f828a93d8486f108ffa1cc
+  pl:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:6680ef8d820352ec001715d9ca78200cda543780264ddb006ab343ea135833f6

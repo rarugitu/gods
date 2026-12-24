@@ -5,7 +5,7 @@
 This sheet is the record of the check of the **English** text: every statement with the passages it rests on, a link to each scan page, and the checker's verdict. It records no approval: [how a text is approved](#approval).
 
 - **File:** `roman/janus`, [`content/gods/roman/janus.yaml`](../../../content/gods/roman/janus.yaml) · god page · Roman
-- **State:** English: approved by the checks on 2026-12-24 · Polish: not written yet
+- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
 - **Check of this very text:** ✅ a checker read this very text on 2026-12-24
 - **Statements:** 36 (28 sentences, 2 domains, 2 symbols, 2 relatives, 2 cited name forms)
 - **Checker's verdicts:** 34 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
@@ -245,7 +245,7 @@ Name forms that carry a citation:
 
   ✅ Found word for word on scan page 45.
 
-  **Shown on the English page in these words**; where they differ from the stored text they are bold:
+  **Shown on the English page in these words**; where they differ from the stored text they are bold (also shown on the Polish page: see that sheet):
 
   > But what god am I to say thou art, Janus of double shape? for Greece hath no divinity like thee.
 
@@ -857,7 +857,7 @@ Every part of the page template is filled, or marked as not known from the sourc
 The image has a record and an approval of its own.
 
 - **Record:** `image:janus-denarius-chicago`, [`content/images/janus-denarius-chicago.yaml`](../../../content/images/janus-denarius-chicago.yaml)
-- **State:** English: approved by the checks on 2026-12-24 · Polish: written, not approved
+- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
 
 <img src="../../../content/images/janus-denarius-chicago.jpg" alt="Silver coin, both sides: a head with two bearded faces looking left and right; a standing, helmeted figure beside a trophy of arms. Denarius (Coin) Depicting the God Janus." width="360">
 

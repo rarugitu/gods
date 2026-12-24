@@ -2,6 +2,7 @@ id: vestal-virgins
 kind: person
 term:
   en: Vestal Virgins
+  pl: westalki
 otherNames:
   - text: Vestals
     lang: en
@@ -11,6 +12,7 @@ claims:
   - id: g1
     text:
       en: The Vestal Virgins, or Vestals, were the priestesses of [[roman/vesta|Vesta]] in Rome, who tended the fire in her temple.
+      pl: "Westalki, zwane też dziewicami Westy, były kapłankami [[roman/vesta|Westy]] w Rzymie i strzegły ognia w jej świątyni."
     cites:
       - source: metamorphoses
         passage: 15.730–731
@@ -47,6 +49,7 @@ claims:
   - id: g2
     text:
       en: Livy writes that King Numa appointed them and gave them pay from the public treasury.
+      pl: "Liwiusz pisze, że ustanowił je król Numa i że wyznaczył im zapłatę ze skarbu publicznego."
     cites:
       - source: livy
         work: history
@@ -64,6 +67,7 @@ claims:
   - id: g3
     text:
       en: They had to remain virgins.
+      pl: "Musiały pozostać dziewicami."
     cites:
       - source: livy
         work: history
@@ -81,9 +85,18 @@ checked:
   en:
     date: 2026-12-24
     fingerprint: sha256:91f49b573f7d616fcc957861fabd4d4005671e1cc4aa74e0a9381df94b177d4d
+  pl:
+    date: 2026-12-24
+    fingerprint: sha256:aaeeaf60112e372491c9a0944b634f5f24ea60af285dd1ad9615ba8e3d30e463
+    of: sha256:46a27a65c477245c7d5905930c4193619c37eebd927e7d5be5407230eca6a4ff
 approvals:
   en:
     by: checks
     date: 2026-12-24
     fingerprint: sha256:91f49b573f7d616fcc957861fabd4d4005671e1cc4aa74e0a9381df94b177d4d
+    with: roman/vesta
+  pl:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:aaeeaf60112e372491c9a0944b634f5f24ea60af285dd1ad9615ba8e3d30e463
     with: roman/vesta

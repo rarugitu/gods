@@ -5,7 +5,7 @@
 This sheet is the record of the check of the **English** text: every statement with the passages it rests on, a link to each scan page, and the checker's verdict. It records no approval: [how a text is approved](#approval).
 
 - **File:** `roman/minerva`, [`content/gods/roman/minerva.yaml`](../../../content/gods/roman/minerva.yaml) · god page · Roman
-- **State:** English: approved by the checks on 2026-12-24 · Polish: not written yet
+- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
 - **Check of this very text:** ✅ a checker read this very text on 2026-12-24
 - **Statements:** 40 (28 sentences, 4 domains, 6 symbols, 2 relatives)
 - **Checker's verdicts:** 40 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
@@ -370,7 +370,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 209.
 
-  **Shown on the English page in these words**; where they differ from the stored text they are bold:
+  **Shown on the English page in these words**; where they differ from the stored text they are bold (also shown on the Polish page: see that sheet):
 
   > She is the goddess of a thousand works: certainly she is the goddess of song
 
@@ -557,6 +557,8 @@ This sheet is the record of the check of the **English** text: every statement w
   > Żołądek ma największy, nić snuje z żołądka, Nie jestto już Arachne, lecz jeszcze jest prządka.
 
   ✅ Found word for word on scan page 20.
+
+  Not shown on the English page; shown on the Polish page (see that sheet).
 
 ✅ **Checker: supported** (2026-12-24).
 
@@ -988,7 +990,7 @@ Every part of the page template is filled, or marked as not known from the sourc
 The image has a record and an approval of its own.
 
 - **Record:** `image:minerva-statuette-met`, [`content/images/minerva-statuette-met.yaml`](../../../content/images/minerva-statuette-met.yaml)
-- **State:** English: approved by the checks on 2026-12-24 · Polish: written, not approved
+- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
 
 <img src="../../../content/images/minerva-statuette-met.jpg" alt="Bronze statuette of Minerva: a striding woman in a helmet and a long, billowing dress, with a small face on her breastplate; her hands are empty." width="360">
 

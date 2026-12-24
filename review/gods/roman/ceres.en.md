@@ -5,7 +5,7 @@
 This sheet is the record of the check of the **English** text: every statement with the passages it rests on, a link to each scan page, and the checker's verdict. It records no approval: [how a text is approved](#approval).
 
 - **File:** `roman/ceres`, [`content/gods/roman/ceres.yaml`](../../../content/gods/roman/ceres.yaml) · god page · Roman
-- **State:** English: approved by the checks on 2026-12-24 · Polish: not written yet
+- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
 - **Check of this very text:** ✅ a checker read this very text on 2026-12-24
 - **Statements:** 43 (26 sentences, 4 domains, 3 symbols, 10 relatives)
 - **Checker's verdicts:** 43 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
@@ -268,7 +268,7 @@ Nothing on this sheet is marked for attention.
 
 #### <a id="st-sibling-neptune"></a>`sibling-neptune`
 
-<strong>Siblings: Neptune<sup>→ roman/neptune, no page yet</sup></strong>
+<strong>Siblings: Neptune<sup>→ roman/neptune</sup></strong>
 
 - *Metamorphoses (Miller), vol. 2*, p. 490<br>source `edition-notes` · rank 19 · group B · volume `metamorphoses-2` · [scan page 500](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n499/mode/1up) (printed 490)
 
@@ -439,6 +439,8 @@ Nothing on this sheet is marked for attention.
   > Pierwsza w zboże i żywność ziemię opatrzyła
 
   ✅ Found word for word on scan page 380.
+
+  Not shown on the English page; shown on the Polish page (see that sheet).
 
   > Pierwsza prawa nadała
 
@@ -982,7 +984,7 @@ Every part of the page template is filled, or marked as not known from the sourc
 The image has a record and an approval of its own.
 
 - **Record:** `image:ceres-fresco-met`, [`content/images/ceres-fresco-met.yaml`](../../../content/images/ceres-fresco-met.yaml)
-- **State:** English: approved by the checks on 2026-12-24 · Polish: written, not approved
+- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
 
 <img src="../../../content/images/ceres-fresco-met.jpg" alt="Ceiling panel in fresco: a woman in a red dress, a green stalk in one hand, drives a chariot drawn by two dark, winged serpents. The Chariot of Ceres." width="360">
 

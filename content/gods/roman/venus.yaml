@@ -1,9 +1,10 @@
-# Venus. English draft, not yet checked. The image is still missing (Image scout).
+# Venus. Approved by the checks in both languages, 2026-12-24.
 id: venus
 pantheon: roman
 type: god
 name:
   en: Venus
+  pl: "Wenus"
 original:
   text: Venus
   lang: la
@@ -81,7 +82,7 @@ domains:
       fingerprint: sha256:184815987afa0ca6
 symbols:
   - id: myrtle
-    name: { en: myrtle }
+    name: { en: myrtle, pl: mirt }
     cites:
       - source: aeneid
         passage: "5.72"
@@ -101,7 +102,7 @@ symbols:
       date: 2026-12-24
       fingerprint: sha256:676a411a75181a04
   - id: dove
-    name: { en: dove }
+    name: { en: dove, pl: gołąb }
     cites:
       - source: metamorphoses
         passage: 14.594–597
@@ -121,7 +122,7 @@ symbols:
       date: 2026-12-24
       fingerprint: sha256:b26980f583f850a3
   - id: swan
-    name: { en: swan }
+    name: { en: swan, pl: łabędź }
     cites:
       - source: metamorphoses
         passage: 10.708–720
@@ -135,7 +136,7 @@ symbols:
       date: 2026-12-24
       fingerprint: sha256:75168811e555e38c
   - id: rose
-    name: { en: rose }
+    name: { en: rose, pl: róża }
     cites:
       - source: fasti
         passage: 4.129–138
@@ -151,7 +152,7 @@ symbols:
 relatives:
   - id: parent-jupiter
     kind: parent
-    name: { en: Jupiter }
+    name: { en: Jupiter, pl: Jowisz }
     ref: jupiter
     cites:
       - source: aeneid
@@ -171,7 +172,7 @@ relatives:
       fingerprint: sha256:92fd7ab26c33f2a5
   - id: parent-dione
     kind: parent
-    name: { en: Dione }
+    name: { en: Dione, pl: Dione }
     cites:
       - source: aeneid
         passage: 3.18–20
@@ -193,7 +194,7 @@ relatives:
       fingerprint: sha256:90e7f132df88bc86
   - id: consort-vulcan
     kind: consort
-    name: { en: Vulcan }
+    name: { en: Vulcan, pl: Wulkan }
     ref: vulcan
     cites:
       - source: aeneid
@@ -218,7 +219,7 @@ relatives:
       fingerprint: sha256:1756d844195773c5
   - id: consort-mars
     kind: consort
-    name: { en: Mars }
+    name: { en: Mars, pl: Mars }
     ref: mars
     cites:
       - source: fasti
@@ -239,7 +240,7 @@ relatives:
       fingerprint: sha256:70091b82a114f76e
   - id: consort-anchises
     kind: consort
-    name: { en: Anchises }
+    name: { en: Anchises, pl: Anchizes }
     cites:
       - source: aeneid
         passage: 1.617–618
@@ -259,7 +260,7 @@ relatives:
       fingerprint: sha256:08ceb5815607947d
   - id: consort-adonis
     kind: consort
-    name: { en: Adonis }
+    name: { en: Adonis, pl: Adonis }
     cites:
       - source: metamorphoses
         passage: 10.524–533
@@ -276,7 +277,7 @@ relatives:
       fingerprint: sha256:c30840de56fd863e
   - id: child-aeneas
     kind: child
-    name: { en: Aeneas }
+    name: { en: Aeneas, pl: Eneasz }
     ref: glossary:aeneas
     cites:
       - source: aeneid
@@ -297,7 +298,7 @@ relatives:
       fingerprint: sha256:eac1f678590465af
   - id: child-cupid
     kind: child
-    name: { en: Cupid }
+    name: { en: Cupid, pl: Kupidyn }
     cites:
       - source: aeneid
         passage: 1.657–664
@@ -319,7 +320,7 @@ relatives:
       fingerprint: sha256:4e01c7b0c499b222
   - id: child-harmonia
     kind: child
-    name: { en: Harmonia }
+    name: { en: Harmonia, pl: Harmonia }
     cites:
       - source: edition-notes
         work: metamorphoses-2
@@ -335,7 +336,7 @@ relatives:
       fingerprint: sha256:947385d85f31bf54
   - id: counterpart-aphrodite
     kind: counterpart
-    name: { en: Aphrodite }
+    name: { en: Aphrodite, pl: Afrodyta }
     ref: greek/aphrodite
     cites:
       - source: smith
@@ -354,6 +355,7 @@ summary:
   - id: s1
     text:
       en: Venus is the goddess of love and a daughter of [[jupiter|Jupiter]].
+      pl: "Wenus jest boginią miłości i córką [[jupiter|Jowisza]]."
     cites:
       - source: aeneid
         passage: 1.223–256
@@ -392,6 +394,7 @@ summary:
   - id: s2
     text:
       en: Ovid writes that beauty, virtue and good fame are in her keeping.
+      pl: "Owidiusz pisze, że piękno, cnota i dobra sława są w jej pieczy."
     cites:
       - source: fasti
         passage: 4.153–160
@@ -403,6 +406,9 @@ summary:
             shown:
               en:
                 text: "[B]eauty and virtue and good fame are in her keeping"
+              pl:
+                text: "Piękno i cnota, i dobra sława są w jej pieczy"
+                ours: true
     check:
       verdict: supported
       date: 2026-12-24
@@ -410,6 +416,7 @@ summary:
   - id: s3
     text:
       en: Through her son [[glossary:aeneas|Aeneas]] she is an ancestress of [[glossary:romulus|Romulus]], the founder of Rome.
+      pl: "Przez swojego syna [[glossary:aeneas|Eneasza]] jest przodkinią [[glossary:romulus|Romulusa]], założyciela Rzymu."
     cites:
       - source: fasti
         passage: 4.23–60
@@ -443,10 +450,12 @@ myths:
   - id: pygmalion
     title:
       en: Pygmalion and the ivory maiden
+      pl: "Pigmalion i dziewczyna z kości słoniowej"
     claims:
       - id: pygmalion-1
         text:
           en: In Ovid's *Metamorphoses*, the singer Orpheus tells how Pygmalion of Cyprus carves the figure of a woman from ivory.
+          pl: "W *Metamorfozach* Owidiusza pieśniarz Orfeusz opowiada, jak Pigmalion z Cypru rzeźbi z kości słoniowej postać kobiety."
         cites:
           - source: metamorphoses
             passage: 10.243–248
@@ -478,6 +487,7 @@ myths:
       - id: pygmalion-2
         text:
           en: It is more beautiful than any living woman, and he falls in love with it.
+          pl: "Jest ona piękniejsza niż jakakolwiek żywa kobieta i rzeźbiarz się w niej zakochuje."
         cites:
           - source: metamorphoses
             passage: 10.247–249
@@ -493,6 +503,7 @@ myths:
       - id: pygmalion-3
         text:
           en: At the feast of Venus he prays for a wife like his ivory maiden.
+          pl: "W święto Wenus modli się o żonę podobną do swojej dziewczyny z kości słoniowej."
         cites:
           - source: metamorphoses
             passage: 10.270–276
@@ -510,6 +521,7 @@ myths:
       - id: pygmalion-4
         text:
           en: Venus knows what he means, and as a sign of her favour the flame on her altar leaps up three times.
+          pl: "Wenus wie, co ma on na myśli, i na znak jej przychylności płomień na jej ołtarzu trzykrotnie strzela w górę."
         cites:
           - source: metamorphoses
             passage: 10.273–279
@@ -533,6 +545,9 @@ myths:
             pages: [334]
             quotes:
               - text: "Trzykroć błysła płomieniem życzliwa Bogini."
+                shown:
+                  pl:
+                    text: "Trzykroć błysła płomieniem życzliwa bogini."
         check:
           verdict: supported
           date: 2026-12-24
@@ -546,6 +561,7 @@ myths:
       - id: pygmalion-5
         text:
           en: At home he kisses the figure, and under his hands the ivory grows soft and comes to life.
+          pl: "W domu Pigmalion całuje rzeźbę, a pod jego dłońmi kość słoniowa mięknie i ożywa."
         cites:
           - source: metamorphoses
             passage: 10.280–294
@@ -563,6 +579,7 @@ myths:
       - id: pygmalion-6
         text:
           en: Venus attends the wedding, and the couple have a daughter, Paphos.
+          pl: "Wenus jest obecna na weselu, a parze rodzi się córka, Pafos."
         cites:
           - source: metamorphoses
             passage: 10.290–297
@@ -579,10 +596,12 @@ myths:
   - id: adonis
     title:
       en: Venus and Adonis
+      pl: "Wenus i Adonis"
     claims:
       - id: adonis-1
         text:
           en: Orpheus also tells how the arrow of her son Cupid grazes Venus by accident, and she falls in love with the mortal Adonis.
+          pl: "Orfeusz opowiada też, jak Wenus zostaje przypadkiem draśnięta strzałą swojego syna Kupidyna i zakochuje się w śmiertelniku Adonisie."
         cites:
           - source: metamorphoses
             passage: 10.524–533
@@ -622,6 +641,7 @@ myths:
       - id: adonis-2
         text:
           en: She stays away from heaven and hunts with him over hills and through woods.
+          pl: "Trzyma się z dala od nieba i poluje z nim na wzgórzach i w lasach."
         cites:
           - source: metamorphoses
             passage: 10.532–539
@@ -638,6 +658,7 @@ myths:
       - id: adonis-3
         text:
           en: She warns him against boars and lions, but he attacks a wild boar and is killed.
+          pl: "Ostrzega go przed dzikami i lwami, ale on atakuje dzika i ginie."
         cites:
           - source: metamorphoses
             passage: 10.542–552
@@ -661,6 +682,7 @@ myths:
       - id: adonis-4
         text:
           en: In memory of him Venus makes a red flower spring up, but the wind soon shakes it down.
+          pl: "Na jego pamiątkę Wenus sprawia, że wyrasta czerwony kwiat, ale wiatr szybko go strąca."
         cites:
           - source: metamorphoses
             passage: 10.717–739
@@ -684,10 +706,12 @@ myths:
   - id: aeneas
     title:
       en: The mother of Aeneas
+      pl: "Matka Eneasza"
     claims:
       - id: aeneas-1
         text:
           en: In Virgil's *Aeneid*, Venus asks her husband [[vulcan|Vulcan]] to forge arms for Aeneas, who is at war in Italy.
+          pl: "W *Eneidzie* Wergiliusza Wenus prosi swojego męża [[vulcan|Wulkana]], by wykuł oręż dla Eneasza, który toczy wojnę w Italii."
         cites:
           - source: aeneid
             passage: 8.370–386
@@ -713,6 +737,7 @@ myths:
       - id: aeneas-2
         text:
           en: She brings him the finished work herself, with a shield that shows the future triumphs of Rome.
+          pl: "Sama przynosi synowi gotowe dzieło wraz z tarczą, która ukazuje przyszłe triumfy Rzymu."
         cites:
           - source: aeneid
             passage: 8.608–628
@@ -734,6 +759,7 @@ myths:
       - id: aeneas-3
         text:
           en: In the *Metamorphoses*, she later asks Jupiter to make Aeneas a god, and he consents.
+          pl: "W *Metamorfozach* prosi później Jowisza, by uczynił Eneasza bogiem, a on się zgadza."
         cites:
           - source: metamorphoses
             passage: 14.585–595
@@ -755,6 +781,7 @@ myths:
       - id: aeneas-4
         text:
           en: A river washes away his mortal part, and she touches his lips with ambrosia and nectar.
+          pl: "Rzeka zmywa z Eneasza to, co śmiertelne, a Wenus dotyka jego ust ambrozją i nektarem."
         cites:
           - source: metamorphoses
             passage: 14.600–607
@@ -771,10 +798,12 @@ myths:
   - id: shared
     title:
       en: Shared myths
+      pl: "Wspólne mity"
     claims:
       - id: shared-1
         text:
           en: Ovid tells how Vulcan catches Venus and [[mars|Mars]] in a net; it is told on the page of [[greek/aphrodite|Aphrodite]].
+          pl: "Owidiusz opowiada, jak Wulkan chwyta Wenus i [[mars|Marsa]] w sieć; można o tym przeczytać na stronie [[greek/aphrodite|Afrodyty]]."
         cites:
           - source: metamorphoses
             passage: 4.171–187
@@ -791,6 +820,7 @@ myths:
       - id: shared-2
         text:
           en: Ovid mentions her wound in the [[glossary:troy|Trojan]] war and a Trojan who judged her above two goddesses; both are told on the page of [[greek/aphrodite|Aphrodite]].
+          pl: "Owidiusz wspomina jej ranę z wojny [[glossary:troy|trojańskiej]] i Trojanina, który ocenił ją wyżej niż dwie boginie; o obu sprawach można przeczytać na stronie [[greek/aphrodite|Afrodyty]]."
         cites:
           - source: fasti
             passage: 4.117–122
@@ -815,10 +845,12 @@ variants:
     of: parent-dione
     title:
       en: Born from the sea
+      pl: "Zrodzona z morza"
     claims:
       - id: v-sea-1
         text:
           en: In the *Aeneid*, Aeneas calls Venus Dione's daughter, but Neptune says that she drew her birth from the sea.
+          pl: "W *Eneidzie* Eneasz nazywa Wenus córką Dione, ale Neptun mówi, że zrodziła się ona z morza."
         cites:
           - source: aeneid
             passage: 3.18–20
@@ -843,6 +875,7 @@ variants:
       - id: v-sea-2
         text:
           en: In the *Metamorphoses*, she says herself that she sprang from the foam of the sea.
+          pl: "W *Metamorfozach* bogini sama mówi, że powstała z morskiej piany."
         cites:
           - source: metamorphoses
             passage: 4.531–538
@@ -867,10 +900,12 @@ variants:
     of: festivals-2
     title:
       en: The Vinalia and Venus
+      pl: "Winalia a Wenus"
     claims:
       - id: v-vinalia-1
         text:
           en: Smith's *Dictionary* says that the Vinalia was linked with Venus only because its name was misunderstood.
+          pl: "*Słownik* Smitha podaje, że Winalia łączono z Wenus tylko dlatego, że źle rozumiano ich nazwę."
         cites:
           - source: smith
             passage: Venus
@@ -895,6 +930,7 @@ sections:
       - id: worship-1
         text:
           en: Ovid writes that when chastity had declined in Rome, she was given a temple as {{la|Verticordia}}, the Changer of the Heart.
+          pl: "Owidiusz pisze, że gdy w Rzymie podupadła czystość obyczajów, wzniesiono jej świątynię jako Odmieniającej Serca, po łacinie {{la|Verticordia}}."
         cites:
           - source: fasti
             passage: 4.157–160
@@ -911,6 +947,7 @@ sections:
       - id: worship-2
         text:
           en: Another temple stood by the Colline Gate; in obedience to an oracle, she had been brought to Rome from the hill of Eryx in Sicily.
+          pl: "Inna świątynia stała przy Bramie Kollińskiej; zgodnie z nakazem wyroczni sprowadzono boginię do Rzymu ze wzgórza Eryks na Sycylii."
         cites:
           - source: fasti
             passage: 4.871–876
@@ -931,6 +968,7 @@ sections:
       - id: festivals-1
         text:
           en: In April, her month, women washed her statue, gave it flowers, and bathed under green myrtle.
+          pl: "W kwietniu, jej miesiącu, kobiety obmywały jej posąg, dawały mu kwiaty i kąpały się pod zielonym mirtem."
         cites:
           - source: fasti
             passage: 4.13–14
@@ -963,6 +1001,7 @@ sections:
       - id: festivals-2
         text:
           en: At the Vinalia, courtesans brought her incense, myrtle, mint and roses and prayed for beauty.
+          pl: "Podczas Winaliów kurtyzany przynosiły jej kadzidło, mirt, miętę i róże i modliły się o urodę."
         cites:
           - source: fasti
             passage: 4.863–870
@@ -982,12 +1021,27 @@ sections:
           verdict: supported
           date: 2026-12-24
           fingerprint: sha256:b4b8abccdd79db9a
+flags:
+  - note: "Polish names that the guide does not list: Pigmalion, Pafos, Kupidyn, Orfeusz, Brama Kollińska, Eryks, Odmieniająca Serca (for Verticordia, “the Changer of the Heart”; the plural is the usual Polish turn). Recommended: these forms."
+    by: translator
+    lang: pl
+    date: 2026-12-24
+    status: resolved
+    answer: "These forms are taken (standing rule of the owner, 2026-12-24)."
 checked:
   en:
     date: 2026-12-24
     fingerprint: sha256:99e419c5dacd891a433768cd971c64d4a393b04b5cd1bba7b395527ea4803290
+  pl:
+    date: 2026-12-24
+    fingerprint: sha256:12d1258a7c7c179bddb74582fa8ce30ba598ce399b9c82475c0b81316b2dfd5d
+    of: sha256:8f78455b756d14c82bbbadccbb2734ea593396da4e15b8b7679655ad1eca1b6b
 approvals:
   en:
     by: checks
     date: 2026-12-24
     fingerprint: sha256:99e419c5dacd891a433768cd971c64d4a393b04b5cd1bba7b395527ea4803290
+  pl:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:12d1258a7c7c179bddb74582fa8ce30ba598ce399b9c82475c0b81316b2dfd5d

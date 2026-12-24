@@ -1,9 +1,10 @@
-# Saturn. English draft, 2026-12-24.
+# Saturn. Approved by the checks in both languages, 2026-12-24.
 id: saturn
 pantheon: roman
 type: god
 name:
   en: Saturn
+  pl: Saturn
 original:
   text: Saturnus
   lang: la
@@ -49,6 +50,7 @@ symbols:
   - id: sickle
     name:
       en: sickle
+      pl: sierp
     cites:
       - source: fasti
         passage: 1.233–236
@@ -64,6 +66,7 @@ symbols:
   - id: pruning-knife
     name:
       en: crooked pruning knife
+      pl: zakrzywiony nóż ogrodniczy
     cites:
       - source: smith
         passage: Saturnus
@@ -80,6 +83,7 @@ relatives:
     kind: parent
     name:
       en: Heaven
+      pl: Niebo
     cites:
       - source: edition-notes
         work: metamorphoses-2
@@ -96,6 +100,7 @@ relatives:
     kind: parent
     name:
       en: Earth
+      pl: Ziemia
     cites:
       - source: edition-notes
         work: metamorphoses-2
@@ -112,6 +117,7 @@ relatives:
     kind: sibling
     name:
       en: Ops
+      pl: Ops
     cites:
       - source: metamorphoses
         passage: 9.497–499
@@ -135,6 +141,7 @@ relatives:
     kind: consort
     name:
       en: Ops
+      pl: Ops
     cites:
       - source: fasti
         passage: 6.285–286
@@ -162,6 +169,7 @@ relatives:
     kind: child
     name:
       en: Jupiter
+      pl: Jowisz
     ref: jupiter
     cites:
       - source: aeneid
@@ -178,6 +186,7 @@ relatives:
     kind: child
     name:
       en: Juno
+      pl: Junona
     ref: juno
     cites:
       - source: aeneid
@@ -195,6 +204,7 @@ relatives:
     kind: child
     name:
       en: Vesta
+      pl: Westa
     ref: vesta
     cites:
       - source: fasti
@@ -212,6 +222,7 @@ relatives:
     kind: child
     name:
       en: Ceres
+      pl: Ceres
     ref: ceres
     cites:
       - source: fasti
@@ -236,6 +247,7 @@ relatives:
     kind: child
     name:
       en: Neptune
+      pl: Neptun
     ref: neptune
     cites:
       - source: aeneid
@@ -253,6 +265,7 @@ relatives:
     kind: child
     name:
       en: Pluto
+      pl: Pluton
     cites:
       - source: edition-notes
         work: metamorphoses-2
@@ -270,6 +283,7 @@ relatives:
     kind: child
     name:
       en: Chiron
+      pl: Chiron
     cites:
       - source: metamorphoses
         passage: "6.126"
@@ -285,6 +299,7 @@ relatives:
     kind: child
     name:
       en: Picus
+      pl: Pikus
     cites:
       - source: aeneid
         passage: 7.48–49
@@ -306,6 +321,7 @@ relatives:
     kind: counterpart
     name:
       en: Cronos
+      pl: Kronos
     cites:
       - source: smith
         passage: Saturnus
@@ -322,6 +338,7 @@ summary:
   - id: s1
     text:
       en: According to Smith's *Dictionary*, the Roman god Saturn protected farming and had all plants in his care.
+      pl: "Według *Słownika* Smitha rzymski bóg Saturn chronił rolnictwo i miał w swojej pieczy wszystkie rośliny."
     cites:
       - source: smith
         passage: Saturnus
@@ -339,6 +356,7 @@ summary:
   - id: s2
     text:
       en: His son [[jupiter|Jupiter]] drives him from the throne.
+      pl: "Jego syn [[jupiter|Jowisz]] pozbawia go tronu."
     cites:
       - source: aeneid
         passage: 12.829–830
@@ -359,6 +377,7 @@ summary:
   - id: s3
     text:
       en: Saturn then comes to Latium, the land where Rome was built later, and rules there in a golden age.
+      pl: "Potem Saturn przybywa do Lacjum, krainy, w której później zbudowano Rzym, i panuje tam w złotym wieku."
     cites:
       - source: aeneid
         passage: 8.319–325
@@ -382,6 +401,7 @@ summary:
   - id: s4
     text:
       en: Smith writes that the ancients always took him to be the same god as the Greek Cronos, though the two have little in common.
+      pl: "Smith pisze, że starożytni zawsze uważali go za tego samego boga co grecki Kronos, choć obaj mają ze sobą niewiele wspólnego."
     cites:
       - source: smith
         passage: Saturnus
@@ -404,10 +424,12 @@ myths:
   - id: latium
     title:
       en: The king of Latium
+      pl: Król Lacjum
     claims:
       - id: latium-1
         text:
           en: In Virgil's *Aeneid*, King Evander, who founded the citadel of Rome, tells the hero [[glossary:aeneas|Aeneas]] how Saturn fled from the weapons of [[jupiter|Jupiter]].
+          pl: "W *Eneidzie* Wergiliusza król Ewander, założyciel rzymskiej twierdzy, opowiada herosowi [[glossary:aeneas|Eneaszowi]], jak Saturn uciekał przed bronią [[jupiter|Jowisza]]."
         cites:
           - source: aeneid
             passage: 8.308–320
@@ -433,6 +455,7 @@ myths:
       - id: latium-2
         text:
           en: Saturn gathers the wild people who live scattered over the mountains and gives them laws.
+          pl: "Saturn gromadzi dziki lud, który żyje rozproszony po górach, i nadaje mu prawa."
         cites:
           - source: aeneid
             passage: 8.319–322
@@ -448,6 +471,7 @@ myths:
       - id: latium-3
         text:
           en: He has the land called Latium, because he has found a safe hiding-place there.
+          pl: "Nadaje tej krainie nazwę Lacjum, ponieważ znalazł tam bezpieczną kryjówkę."
         cites:
           - source: aeneid
             passage: 8.319–323
@@ -470,6 +494,7 @@ myths:
       - id: latium-4
         text:
           en: Under him the nations live in perfect peace, and people call his reign a golden age.
+          pl: "Pod jego rządami narody żyją w doskonałym pokoju, a ludzie nazywają jego panowanie złotym wiekiem."
         cites:
           - source: aeneid
             passage: 8.319–325
@@ -490,6 +515,9 @@ myths:
                 page: 281
               - text: "Pod tym królem dla łudzi złote były wieki"
                 page: 282
+                shown:
+                  pl:
+                    text: Pod tym królem dla ludzi złote były wieki
               - text: "Spokoynych pod skrzydłami oycowskiey opieki"
                 page: 282
         check:
@@ -499,6 +527,7 @@ myths:
       - id: latium-5
         text:
           en: Little by little a worse race follows, with a frenzy for war and a passion for gain.
+          pl: "Stopniowo nastaje gorsze pokolenie, ogarnięte szałem wojny i żądzą zysku."
         cites:
           - source: aeneid
             passage: 8.324–327
@@ -513,6 +542,7 @@ myths:
       - id: latium-6
         text:
           en: In Ovid's *Fasti*, the god [[janus|Janus]] recalls that Saturn came by ship, and that copper coins show a ship for that reason.
+          pl: "W *Fasti* Owidiusza bóg [[janus|Janus]] wspomina, że Saturn przybył okrętem i że dlatego na miedzianych monetach widnieje okręt."
         cites:
           - source: fasti
             passage: 1.229–240
@@ -538,10 +568,12 @@ myths:
   - id: bull
     title:
       en: The bull and the kite
+      pl: Byk i kania
     claims:
       - id: bull-1
         text:
           en: Ovid tells how Saturn, angry at the loss of his throne, stirs up the [[glossary:titans|Titans]] to fight.
+          pl: "Owidiusz opowiada, jak Saturn, rozgniewany utratą tronu, podburza [[glossary:titans|Tytanów]] do walki."
         cites:
           - source: fasti
             passage: 3.796–798
@@ -557,6 +589,7 @@ myths:
       - id: bull-2
         text:
           en: An oracle says that whoever burns the entrails of a bull whose hinder part is a serpent can conquer the gods.
+          pl: "Wyrocznia głosi, że kto spali wnętrzności byka, którego tylna część jest wężem, ten może pokonać bogów."
         cites:
           - source: fasti
             passage: 3.799–804
@@ -572,6 +605,7 @@ myths:
       - id: bull-3
         text:
           en: The bull has been killed and its entrails are almost on the fire when Jupiter orders the birds to snatch them away.
+          pl: "Byk jest już zabity, a jego wnętrzności mają właśnie trafić do ognia, gdy Jowisz każe ptakom je porwać."
         cites:
           - source: fasti
             passage: 3.805–807
@@ -593,6 +627,7 @@ myths:
       - id: bull-4
         text:
           en: The kite brings them to him and is placed among the stars as a reward.
+          pl: "Kania przynosi mu je i w nagrodę zostaje umieszczona wśród gwiazd."
         cites:
           - source: fasti
             passage: 3.807–808
@@ -607,10 +642,12 @@ myths:
   - id: care
     title:
       en: Care and the name of man
+      pl: Troska i nazwa człowieka
     claims:
       - id: care-1
         text:
           en: Hyginus tells how {{la|Cura}}, whose name means "care", shapes a figure out of mud and Jupiter gives it breath.
+          pl: "Hyginus opowiada, jak {{la|Cura}}, której imię znaczy „troska”, lepi z błota postać, a Jowisz daje jej tchnienie."
         cites:
           - source: hyginus
             work: fabulae
@@ -633,6 +670,7 @@ myths:
       - id: care-2
         text:
           en: Then Care, Jupiter and the Earth quarrel over whose name it should bear, and they make Saturn their judge.
+          pl: "Potem Troska, Jowisz i Ziemia spierają się, czyje imię ma nosić ta postać, i na sędziego wybierają Saturna."
         cites:
           - source: hyginus
             work: fabulae
@@ -649,6 +687,7 @@ myths:
       - id: care-3
         text:
           en: Saturn decides that Care shall own it as long as it lives.
+          pl: "Saturn rozstrzyga, że dopóki postać żyje, będzie należeć do Troski."
         cites:
           - source: hyginus
             work: fabulae
@@ -665,6 +704,7 @@ myths:
       - id: care-4
         text:
           en: Its name shall be {{la|homo}}, "man", because it seems to be made of {{la|humus}}, "earth".
+          pl: "Postać ma się nazywać {{la|homo}}, „człowiek”, ponieważ wydaje się zrobiona z {{la|humus}}, „ziemi”."
         cites:
           - source: hyginus
             work: fabulae
@@ -681,10 +721,12 @@ myths:
   - id: shared
     title:
       en: Shared myths
+      pl: Wspólne mity
     claims:
       - id: shared-1
         text:
           en: Ovid tells how Saturn swallows his newborn children, and a stone in place of Jupiter; it is told on the page of [[greek/zeus|Zeus]].
+          pl: "Owidiusz opowiada, jak Saturn połyka swoje nowo narodzone dzieci, a zamiast Jowisza kamień; można o tym przeczytać na stronie [[greek/zeus|Zeusa]]."
         cites:
           - source: fasti
             passage: 4.197–206
@@ -710,10 +752,12 @@ variants:
     of: consort-ops
     title:
       en: Rhea as the mother of his children
+      pl: Rea jako matka jego dzieci
     claims:
       - id: v-rhea-1
         text:
           en: In one passage of the *Fasti*, Ovid makes Ops the mother of Saturn's daughters; in another, Rhea bears the children he swallows.
+          pl: "W jednym miejscu *Fasti* Owidiusz czyni Ops matką córek Saturna; w innym dzieci, które on połyka, rodzi Rea."
         cites:
           - source: fasti
             passage: 4.197–202
@@ -738,10 +782,12 @@ variants:
     of: s3
     title:
       en: Banished to the land of death
+      pl: Wygnany do krainy śmierci
     claims:
       - id: v-land-of-death-1
         text:
           en: In Ovid's *Metamorphoses*, Saturn is banished to the dark land of death, and Jupiter rules the world.
+          pl: "W *Metamorfozach* Owidiusza Saturn zostaje wygnany do mrocznej krainy śmierci, a światem rządzi Jowisz."
         cites:
           - source: metamorphoses
             passage: 1.113–114
@@ -757,10 +803,12 @@ variants:
     of: festivals-1
     title:
       en: The Saturnalia founded in 497 BC
+      pl: Saturnalia ustanowione w 497 r. p.n.e.
     claims:
       - id: v-saturnalia-1
         text:
           en: The article on Augurinus in Smith's *Dictionary* says that the Saturnalia were founded in 497 BC, when Saturn's temple was dedicated.
+          pl: "Hasło o Augurinusie w *Słowniku* Smitha podaje, że Saturnalia ustanowiono w 497 r. p.n.e., gdy poświęcono świątynię Saturna."
         cites:
           - source: smith
             passage: Augurinus
@@ -784,6 +832,7 @@ sections:
       - id: worship-1
         text:
           en: Smith writes that Saturn's temple in Rome stood at the foot of the Capitoline hill and held the public treasury.
+          pl: "Smith pisze, że świątynia Saturna w Rzymie stała u stóp Kapitolu i mieściła skarb publiczny."
         cites:
           - source: smith
             passage: Saturnus
@@ -803,6 +852,7 @@ sections:
       - id: worship-2
         text:
           en: According to Smith, his statue was hollow and filled with oil, and it held a crooked pruning knife.
+          pl: "Według Smitha jego posąg był pusty w środku i wypełniony oliwą, i trzymał zakrzywiony nóż ogrodniczy."
         cites:
           - source: smith
             passage: Saturnus
@@ -824,6 +874,7 @@ sections:
       - id: worship-3
         text:
           en: Smith adds that he shared temples and festivals with his wife Ops, the goddess of plenty.
+          pl: "Smith dodaje, że dzielił on świątynie i święta ze swoją żoną Ops, boginią obfitości."
         cites:
           - source: smith
             passage: Ops
@@ -841,6 +892,7 @@ sections:
       - id: festivals-2
         text:
           en: According to Smith's *Dictionary*, the Saturnalia were the Roman festival of Saturn, when friends usually sent one another small presents.
+          pl: "Według *Słownika* Smitha Saturnalia były rzymskim świętem Saturna, podczas którego przyjaciele zwykle posyłali sobie drobne podarunki."
         cites:
           - source: smith
             passage: Saturnus
@@ -861,6 +913,7 @@ sections:
       - id: festivals-1
         text:
           en: Smith reports a legend that the Saturnalia go back to King Tullus Hostilius, who vowed a yearly festival to Saturn and Ops in a war.
+          pl: "Smith przytacza legendę, że Saturnalia wywodzą się od króla Tullusa Hostiliusza, który podczas wojny ślubował Saturnowi i Ops doroczne święto."
         cites:
           - source: smith
             passage: Hostilius
@@ -882,12 +935,32 @@ flags:
     date: 2026-12-24
     status: resolved
     answer: "Added as festivals-2, which opens the festivals (standing rule of the owner, 2026-12-24)."
+  - note: "Polish names that the guide does not list: Lacjum, Ewander, Hyginus, Troska (Care), Pikus, Augurinus, Tullus Hostiliusz, Saturnalia. Which forms? Recommended: these. Ewander also stands in Dmochowski’s *Eneida*; Troska says what the English says, and the Latin Cura stands beside it once."
+    by: translator
+    lang: pl
+    date: 2026-12-24
+    status: resolved
+    answer: "These forms are taken; later Roman pages follow them (standing rule of the owner, 2026-12-24)."
+  - note: "Which words of Dmochowski’s *Eneida* does the Polish page show beside latium-4? The citation stores three pieces, and each piece shown would print as a quote of its own. Recommended: only line 8.335, „Pod tym królem dla ludzi złote były wieki”: a whole line that names the golden age, as the English quote does."
+    by: translator
+    lang: pl
+    date: 2026-12-24
+    status: resolved
+    answer: "Only line 8.335 is shown, as on the page of Jupiter one line of the *Eneida* (standing rule of the owner, 2026-12-24)."
 checked:
   en:
     date: 2026-12-24
     fingerprint: sha256:e7a730b62ae32392db6432df7d68bed6874ec9abab58ca4c582d6464b55e2919
+  pl:
+    date: 2026-12-24
+    fingerprint: sha256:d3af39fdb741bd638899a43042616943eaccd5af9bedb0a1ed55ad5612e17fe6
+    of: sha256:bf38bfae27b33cfefab495fb2daba42f849543efeed244197ccda28b4dde5728
 approvals:
   en:
     by: checks
     date: 2026-12-24
     fingerprint: sha256:e7a730b62ae32392db6432df7d68bed6874ec9abab58ca4c582d6464b55e2919
+  pl:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:d3af39fdb741bd638899a43042616943eaccd5af9bedb0a1ed55ad5612e17fe6

@@ -1,9 +1,10 @@
-# Mars. English draft, not yet checked. The image is still missing (Image scout).
+# Mars. Approved by the checks in both languages, 2026-12-24.
 id: mars
 pantheon: roman
 type: god
 name:
   en: Mars
+  pl: "Mars"
 original:
   text: Mars
   lang: la
@@ -54,7 +55,7 @@ domains:
       fingerprint: sha256:adea4fa794ee2bb4
 symbols:
   - id: spear
-    name: { en: spear }
+    name: { en: spear, pl: włócznia }
     cites:
       - source: fasti
         passage: 3.1–2
@@ -73,7 +74,7 @@ symbols:
       date: 2026-12-24
       fingerprint: sha256:154d9604738e7e99
   - id: shield
-    name: { en: shield }
+    name: { en: shield, pl: tarcza }
     cites:
       - source: fasti
         passage: 3.1–2
@@ -86,7 +87,7 @@ symbols:
       date: 2026-12-24
       fingerprint: sha256:a1efa261bfba1fd1
   - id: helmet
-    name: { en: helmet }
+    name: { en: helmet, pl: hełm }
     cites:
       - source: fasti
         passage: 3.1–2
@@ -105,7 +106,7 @@ symbols:
       date: 2026-12-24
       fingerprint: sha256:ec57fc26fe1aafa8
   - id: chariot
-    name: { en: chariot }
+    name: { en: chariot, pl: rydwan }
     cites:
       - source: fasti
         passage: 2.857–858
@@ -118,7 +119,7 @@ symbols:
       date: 2026-12-24
       fingerprint: sha256:a5a1f80eb8aa25a7
   - id: wolf
-    name: { en: wolf }
+    name: { en: wolf, pl: wilk }
     cites:
       - source: aeneid
         passage: 9.565–566
@@ -137,7 +138,7 @@ symbols:
       date: 2026-12-24
       fingerprint: sha256:23368b069e9b4b40
   - id: woodpecker
-    name: { en: woodpecker }
+    name: { en: woodpecker, pl: dzięcioł }
     cites:
       - source: fasti
         passage: 3.37–38
@@ -158,7 +159,7 @@ symbols:
 relatives:
   - id: parent-juno
     kind: parent
-    name: { en: Juno }
+    name: { en: Juno, pl: Junona }
     ref: juno
     cites:
       - source: fasti
@@ -181,7 +182,7 @@ relatives:
       fingerprint: sha256:b72a0db20ebd56e5
   - id: parent-jupiter
     kind: parent
-    name: { en: Jupiter }
+    name: { en: Jupiter, pl: Jowisz }
     ref: jupiter
     variant: v-father
     cites:
@@ -205,7 +206,7 @@ relatives:
       fingerprint: sha256:744f72d20595407f
   - id: consort-venus
     kind: consort
-    name: { en: Venus }
+    name: { en: Venus, pl: Wenus }
     ref: venus
     cites:
       - source: fasti
@@ -226,7 +227,7 @@ relatives:
       fingerprint: sha256:abd70afbea1cf0f9
   - id: consort-silvia
     kind: consort
-    name: { en: Silvia }
+    name: { en: Silvia, pl: Sylwia }
     cites:
       - source: fasti
         passage: 3.11–24
@@ -242,7 +243,7 @@ relatives:
       fingerprint: sha256:976d28dec711cd6b
   - id: child-romulus
     kind: child
-    name: { en: Romulus }
+    name: { en: Romulus, pl: Romulus }
     ref: glossary:romulus
     cites:
       - source: fasti
@@ -264,7 +265,7 @@ relatives:
       fingerprint: sha256:9bd729a555a17fa3
   - id: child-remus
     kind: child
-    name: { en: Remus }
+    name: { en: Remus, pl: Remus }
     cites:
       - source: fasti
         passage: 4.55–56
@@ -285,7 +286,7 @@ relatives:
       fingerprint: sha256:3854b0763168aee0
   - id: child-harmonia
     kind: child
-    name: { en: Harmonia }
+    name: { en: Harmonia, pl: Harmonia }
     cites:
       - source: edition-notes
         work: metamorphoses-2
@@ -307,7 +308,7 @@ relatives:
       fingerprint: sha256:02ffefdb3aa33010
   - id: counterpart-ares
     kind: counterpart
-    name: { en: Ares }
+    name: { en: Ares, pl: Ares }
     ref: greek/ares
     cites:
       - source: smith
@@ -326,6 +327,7 @@ summary:
   - id: s1
     text:
       en: Mars is the Roman god of war and the father of [[glossary:romulus|Romulus]], who founded Rome.
+      pl: "Mars jest rzymskim bogiem wojny i ojcem [[glossary:romulus|Romulusa]], który założył Rzym."
     cites:
       - source: aeneid
         passage: "9.717"
@@ -344,6 +346,9 @@ summary:
             shown:
               en:
                 text: "Mars was the god to be revered by Latium, for that he is the patron of the sword"
+              pl:
+                text: "Mars był bogiem, którego miało czcić Lacjum, ponieważ jest on opiekunem miecza"
+                ours: true
       - source: livy
         work: history
         passage: 1.7.3
@@ -358,6 +363,7 @@ summary:
   - id: s2
     text:
       en: Livy writes that the Romans call him their own father too.
+      pl: "Liwiusz pisze, że Rzymianie nazywają go także własnym ojcem."
     cites:
       - source: livy
         work: preface
@@ -373,6 +379,7 @@ summary:
   - id: s3
     text:
       en: According to Smith's *Dictionary*, only [[jupiter|Jupiter]] was honoured more at Rome, and Mars also protected farming.
+      pl: "Według *Słownika* Smitha tylko [[jupiter|Jowisza]] czczono w Rzymie bardziej, a Mars opiekował się także rolnictwem."
     cites:
       - source: smith
         passage: Mars
@@ -391,10 +398,12 @@ myths:
   - id: birth
     title:
       en: The birth of Mars
+      pl: "Narodziny Marsa"
     claims:
       - id: birth-1
         text:
           en: In Ovid's *Fasti*, the flower goddess Flora tells how [[juno|Juno]] wants to become a mother without a husband.
+          pl: "W *Fasti* Owidiusza Flora, bogini kwiatów, opowiada, jak [[juno|Junona]] chce zostać matką bez męża."
         cites:
           - source: fasti
             passage: "5.195"
@@ -420,6 +429,7 @@ myths:
       - id: birth-2
         text:
           en: Flora touches her with a flower from her garden, Juno conceives, and Mars is born, a son without a father.
+          pl: "Flora dotyka jej kwiatem ze swojego ogrodu, Junona zachodzi w ciążę i rodzi się Mars, syn bez ojca."
         cites:
           - source: fasti
             passage: 5.241–258
@@ -437,6 +447,7 @@ myths:
       - id: birth-3
         text:
           en: Flora prays that Jupiter, who does not know of it, may never find out.
+          pl: "Flora modli się, by Jowisz, który o tym nie wie, nigdy się nie dowiedział."
         cites:
           - source: fasti
             passage: 5.229–230
@@ -452,10 +463,12 @@ myths:
   - id: twins
     title:
       en: Silvia and the twins
+      pl: "Sylwia i bliźnięta"
     claims:
       - id: twins-1
         text:
           en: Ovid tells how Silvia, a priestess of [[vesta|Vesta]], goes to fetch water and falls asleep on the bank.
+          pl: "Owidiusz opowiada, jak Sylwia, kapłanka [[vesta|Westy]], idzie po wodę i zasypia na brzegu."
         cites:
           - source: fasti
             passage: 3.11–20
@@ -479,6 +492,7 @@ myths:
       - id: twins-2
         text:
           en: Mars rapes her while she sleeps.
+          pl: "Mars gwałci ją, gdy śpi."
         cites:
           - source: fasti
             passage: 3.19–24
@@ -500,6 +514,7 @@ myths:
       - id: twins-3
         text:
           en: She bears twins, Romulus and Remus, whom King Amulius, her uncle, orders to be drowned in the river.
+          pl: "Sylwia rodzi bliźnięta, Romulusa i Remusa, które jej stryj, król Amuliusz, każe utopić w rzece."
         cites:
           - source: fasti
             passage: 2.383–386
@@ -523,6 +538,7 @@ myths:
       - id: twins-4
         text:
           en: The water draws back from the crime, a she-wolf suckles them, and a woodpecker brings them food.
+          pl: "Woda cofa się przed tą zbrodnią, wilczyca karmi bliźnięta swoim mlekiem, a dzięcioł przynosi im pożywienie."
         cites:
           - source: fasti
             passage: 3.51–54
@@ -547,6 +563,7 @@ myths:
       - id: twins-5
         text:
           en: Grown up, they learn who their father is, and Romulus kills Amulius.
+          pl: "Gdy dorastają, dowiadują się, kto jest ich ojcem, a Romulus zabija Amuliusza."
         cites:
           - source: fasti
             passage: 3.59–68
@@ -562,6 +579,7 @@ myths:
       - id: twins-6
         text:
           en: Romulus founds a city and names the first month of its year, March, after Mars.
+          pl: "Romulus zakłada miasto, a pierwszy miesiąc jego roku, marzec, nazywa od imienia Marsa."
         cites:
           - source: fasti
             passage: 3.69–78
@@ -584,10 +602,12 @@ myths:
   - id: quirinus
     title:
       en: Romulus becomes a god
+      pl: "Romulus staje się bogiem"
     claims:
       - id: quirinus-1
         text:
           en: Later Mars reminds Jupiter of a promise that one of the twins shall be raised to heaven.
+          pl: "Później Mars przypomina Jowiszowi obietnicę, że jeden z bliźniaków zostanie wyniesiony do nieba."
         cites:
           - source: fasti
             passage: 2.481–488
@@ -615,6 +635,8 @@ myths:
             pages: [280]
             quotes:
               - text: "Przyrzekłeś iż mój Romul będzie w niebo wzięty."
+                shown:
+                  pl: {}
         check:
           verdict: supported
           date: 2026-12-24
@@ -622,6 +644,7 @@ myths:
       - id: quirinus-2
         text:
           en: Jupiter nods, and a storm breaks over the place where Romulus is judging his people.
+          pl: "Jowisz skinieniem wyraża zgodę, a nad miejscem, w którym Romulus sądzi swój lud, rozpętuje się burza."
         cites:
           - source: fasti
             passage: 2.489–494
@@ -638,6 +661,7 @@ myths:
       - id: quirinus-3
         text:
           en: With his father's horses Romulus rises to the stars and becomes the god Quirinus.
+          pl: "Na koniach swojego ojca Romulus wznosi się do gwiazd i staje się bogiem Kwirynusem."
         cites:
           - source: fasti
             passage: 2.475–496
@@ -653,10 +677,12 @@ myths:
   - id: shared
     title:
       en: Shared myths
+      pl: "Wspólne mity"
     claims:
       - id: shared-1
         text:
           en: Ovid tells how Vulcan, the husband of [[venus|Venus]], catches her and Mars in a net; it is told on the page of [[greek/ares|Ares]].
+          pl: "Owidiusz opowiada, jak Wulkan, mąż [[venus|Wenus]], chwyta ją i Marsa w sieć; można o tym przeczytać na stronie [[greek/ares|Aresa]]."
         cites:
           - source: metamorphoses
             passage: 4.171–187
@@ -680,6 +706,7 @@ myths:
       - id: shared-2
         text:
           en: Ovid also tells how the hero [[glossary:cadmus|Cadmus]] meets the serpent of Mars; it is told on the page of [[greek/ares|Ares]].
+          pl: "Owidiusz opowiada też, jak heros [[glossary:cadmus|Kadmos]] spotyka węża Marsa; można o tym przeczytać na stronie [[greek/ares|Aresa]]."
         cites:
           - source: metamorphoses
             passage: 3.24–32
@@ -704,10 +731,12 @@ variants:
     of: birth-2
     title:
       en: Jupiter as the father
+      pl: "Jowisz jako ojciec"
     claims:
       - id: v-father-1
         text:
           en: The index of Miller's edition of Ovid's *Metamorphoses* calls Mars a son of Jupiter and Juno.
+          pl: "Indeks do wydania *Metamorfoz* Owidiusza w opracowaniu Millera nazywa Marsa synem Jowisza i Junony."
         cites:
           - source: edition-notes
             work: metamorphoses-2
@@ -723,6 +752,7 @@ variants:
       - id: v-father-2
         text:
           en: So do the lists of families of the gods in Hyginus.
+          pl: "Tak samo podają spisy boskich rodów u Hyginusa."
         cites:
           - source: hyginus
             work: genealogies
@@ -739,10 +769,12 @@ variants:
     of: twins-2
     title:
       en: Livy's doubt
+      pl: "Wątpliwości Liwiusza"
     claims:
       - id: v-doubt-1
         text:
           en: Livy writes that the priestess named Mars as the twins' father, either because she believed it or because a god made her fault seem less.
+          pl: "Liwiusz pisze, że kapłanka nazwała Marsa ojcem bliźniąt, bo w to wierzyła albo dlatego, że gdy sprawcą był bóg, jej wina wydawała się mniejsza."
         cites:
           - source: livy
             work: history
@@ -770,6 +802,7 @@ sections:
       - id: worship-1
         text:
           en: According to Livy, King Numa gave Mars a {{la|flamen}}, a priest of his own, and chose twelve other priests, the Salii, for him.
+          pl: "Według Liwiusza król Numa wyznaczył Marsowi osobnego kapłana, zwanego po łacinie {{la|flamen}}, i wybrał dla niego 12 innych kapłanów, saliów."
         cites:
           - source: livy
             work: history
@@ -801,6 +834,7 @@ sections:
       - id: worship-2
         text:
           en: They went through the city with divine shields, singing hymns and dancing.
+          pl: "Przechodzili oni przez miasto z boskimi tarczami, śpiewając hymny i tańcząc."
         cites:
           - source: livy
             work: history
@@ -824,6 +858,7 @@ sections:
       - id: worship-3
         text:
           en: Ovid writes that the emperor Augustus, before a battle, vowed a temple to Mars as the Avenger if he won.
+          pl: "Owidiusz pisze, że cesarz August przed bitwą ślubował Marsowi świątynię jako Mścicielowi, jeśli zwycięży."
         cites:
           - source: fasti
             passage: 5.569–578
@@ -851,6 +886,7 @@ sections:
       - id: festivals-1
         text:
           en: The Equirria, horse races on his own field, were held near the end of February.
+          pl: "Ekwiria, wyścigi konne na jego własnym polu, odbywały się pod koniec lutego."
         cites:
           - source: fasti
             passage: 2.857–861
@@ -877,6 +913,7 @@ sections:
       - id: festivals-2
         text:
           en: On 1 June he had a festival; his temple stood outside the city's Capene Gate.
+          pl: "Dnia 1 czerwca miał swoje święto; jego świątynia stała poza miastem, za Bramą Kapeńską."
         cites:
           - source: fasti
             passage: 6.96–101
@@ -895,12 +932,33 @@ sections:
           verdict: supported
           date: 2026-12-24
           fingerprint: sha256:6c4ecdd109318adf
+flags:
+  - note: "Polish names that the guide does not list: Sylwia, Amuliusz, Remus, Kwirynus, saliowie (a small letter, as the name of a body of priests), Ekwiria (formed like Winalia on the page of Jupiter), Brama Kapeńska, Mściciel. “Uncle” is „stryj”: Amulius is the brother of Silvia’s father. Recommended: these forms."
+    by: translator
+    lang: pl
+    date: 2026-12-24
+    status: resolved
+    answer: "These forms are taken (standing rule of the owner, 2026-12-24)."
+  - note: "Shared-2 speaks of „wąż”, and the page of Ares, to which it leads, of „smok”; and Cadmus is „heros” here. „Wąż” or „smok”, „heros” or „bohater”? Recommended: „wąż”, because the English makes the same difference (serpent here, after Ovid; dragon there, after Apollodorus), and „heros”, the word for a hero of myth that the other pages use."
+    by: checker
+    lang: pl
+    date: 2026-12-24
+    status: resolved
+    answer: "„Wąż” and „heros”, as recommended (standing rule of the owner, 2026-12-24)."
 checked:
   en:
     date: 2026-12-24
     fingerprint: sha256:d302a3f5bce6ab0554a460ced43640405bfe62ccc220eaaf2953d5708404a84d
+  pl:
+    date: 2026-12-24
+    fingerprint: sha256:f8dd8dd6c679bf607332d4382b8cbc0757181f4bfe11db2c2f3e8c483e3a80a7
+    of: sha256:5c291b8dfd20cead81f1666771aa58227ff9a6c26511ac1b314ffa01a1431142
 approvals:
   en:
     by: checks
     date: 2026-12-24
     fingerprint: sha256:d302a3f5bce6ab0554a460ced43640405bfe62ccc220eaaf2953d5708404a84d
+  pl:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:f8dd8dd6c679bf607332d4382b8cbc0757181f4bfe11db2c2f3e8c483e3a80a7

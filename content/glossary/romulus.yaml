@@ -2,12 +2,14 @@ id: romulus
 kind: person
 term:
   en: Romulus
+  pl: "Romulus"
 pantheons:
   - roman
 claims:
   - id: g1
     text:
       en: Romulus and his twin brother Remus are sons of [[roman/mars|Mars]] and Silvia, a priestess of [[roman/vesta|Vesta]].
+      pl: "Romulus i jego brat bliźniak Remus są synami [[roman/mars|Marsa]] i Sylwii, kapłanki [[roman/vesta|Westy]]."
     cites:
       - source: fasti
         passage: 3.11–24
@@ -39,6 +41,7 @@ claims:
   - id: g2
     text:
       en: He founds the city of Rome, rules it alone and gives it his name.
+      pl: "Zakłada miasto Rzym, rządzi nim sam i nadaje mu swoje imię."
     cites:
       - source: livy
         work: history
@@ -54,6 +57,7 @@ claims:
   - id: g3
     text:
       en: In the end he is taken up among the gods and is called Quirinus.
+      pl: "Na koniec zostaje przyjęty w poczet bogów i nosi imię Kwirynus."
     cites:
       - source: fasti
         passage: 2.475–496
@@ -71,9 +75,18 @@ checked:
   en:
     date: 2026-12-24
     fingerprint: sha256:3c59a0282bc4daff96b70232033db582e3678f053c7fc360e62c51243bdf430c
+  pl:
+    date: 2026-12-24
+    fingerprint: sha256:267582986670877321e49b09401e7dc85b272e8713ada67a0cf41b8152938472
+    of: sha256:2a93b61c461c07cf40408597f3da9a9b06fda0ebfe0e083e0796f049f93245e1
 approvals:
   en:
     by: checks
     date: 2026-12-24
     fingerprint: sha256:3c59a0282bc4daff96b70232033db582e3678f053c7fc360e62c51243bdf430c
+    with: roman/mars
+  pl:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:267582986670877321e49b09401e7dc85b272e8713ada67a0cf41b8152938472
     with: roman/mars

@@ -5,7 +5,7 @@
 This sheet is the record of the check of the **English** text: every statement with the passages it rests on, a link to each scan page, and the checker's verdict. It records no approval: [how a text is approved](#approval).
 
 - **File:** `roman/vesta`, [`content/gods/roman/vesta.yaml`](../../../content/gods/roman/vesta.yaml) · god page · Roman
-- **State:** English: approved by the checks on 2026-12-24 · Polish: not written yet
+- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
 - **Check of this very text:** ✅ a checker read this very text on 2026-12-24
 - **Statements:** 38 (25 sentences, 2 domains, 2 symbols, 8 relatives, 1 cited name form)
 - **Checker's verdicts:** 37 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
@@ -241,7 +241,7 @@ Name forms that carry a citation:
 
 #### <a id="st-sibling-neptune"></a>`sibling-neptune`
 
-<strong>Siblings: Neptune<sup>→ roman/neptune, no page yet</sup></strong>
+<strong>Siblings: Neptune<sup>→ roman/neptune</sup></strong>
 
 - *Metamorphoses (Miller), vol. 2*, p. 490<br>source `edition-notes` · rank 19 · group B · volume `metamorphoses-2` · [scan page 500](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n499/mode/1up) (printed 490)
 
@@ -671,7 +671,7 @@ Main version: rank 10 (`fasti`). This variant: rank 10 (`fasti`). Both rest on t
 
   ✅ Found word for word on scan page 357.
 
-  **Shown on the English page in these words**; where they differ from the stored text they are bold:
+  **Shown on the English page in these words**; where they differ from the stored text they are bold (also shown on the Polish page: see that sheet):
 
   > An undying fire is hidden in that temple; but there is no effigy of Vesta nor of the fire.
 
@@ -861,7 +861,7 @@ Every part of the page template is filled, or marked as not known from the sourc
 The image has a record and an approval of its own.
 
 - **Record:** `image:vesta-etching-met`, [`content/images/vesta-etching-met.yaml`](../../../content/images/vesta-etching-met.yaml)
-- **State:** English: approved by the checks on 2026-12-24 · Polish: written, not approved
+- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
 
 <img src="../../../content/images/vesta-etching-met.jpg" alt="Etching: a round, columned temple inside a domed hall, smoke rising from urns. Imaginary ancient temple designed in the style of those built in honor of the Goddess Vesta." width="360">
 
@@ -887,7 +887,7 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 ### <a id="g-palladium"></a>Palladium (`glossary:palladium`)
 
 - **File:** [`content/glossary/palladium.yaml`](../../../content/glossary/palladium.yaml) · Object · Greek, Roman
-- **State:** English: approved by the checks on 2026-12-24 · Polish: not written yet
+- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
 - **Term:** Palladium
 
 #### <a id="g-palladium--g1"></a>`g1`
@@ -967,7 +967,7 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 ### <a id="g-vestal-virgins"></a>Vestal Virgins (`glossary:vestal-virgins`)
 
 - **File:** [`content/glossary/vestal-virgins.yaml`](../../../content/glossary/vestal-virgins.yaml) · Person · Roman
-- **State:** English: approved by the checks on 2026-12-24 · Polish: not written yet
+- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
 - **Term:** Vestal Virgins
 - **Other spellings:** Vestals (`en`, English)
 

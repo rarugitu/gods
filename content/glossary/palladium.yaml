@@ -2,6 +2,7 @@ id: palladium
 kind: object
 term:
   en: Palladium
+  pl: Palladium
 pantheons:
   - greek
   - roman
@@ -9,6 +10,7 @@ claims:
   - id: g1
     text:
       en: The Palladium was an image that had fallen from heaven and was kept in [[glossary:troy|Troy]].
+      pl: "Palladium było wizerunkiem, który spadł z nieba i był przechowywany w [[glossary:troy|Troi]]."
     cites:
       - source: apollodorus
         work: library
@@ -34,6 +36,7 @@ claims:
   - id: g2
     text:
       en: The captured Trojan Helenus tells the Greeks that the city cannot be taken while it is there.
+      pl: "Pojmany Trojanin Helenos mówi Grekom, że miasta nie można zdobyć, dopóki Palladium się w nim znajduje."
     cites:
       - source: apollodorus
         work: epitome
@@ -60,6 +63,7 @@ claims:
   - id: g3
     text:
       en: Ovid calls it an image of armed [[roman/minerva|Minerva]] and says that it is kept in Rome.
+      pl: "Owidiusz nazywa je wizerunkiem uzbrojonej [[roman/minerva|Minerwy]] i mówi, że jest przechowywane w Rzymie."
     cites:
       - source: fasti
         passage: 6.421–436
@@ -77,9 +81,18 @@ checked:
   en:
     date: 2026-12-24
     fingerprint: sha256:854c03bbaa366b2679c2a81b66a552212bb7415248ea1baafd097101993eec5f
+  pl:
+    date: 2026-12-24
+    fingerprint: sha256:63e14255dd196e84e981e09905d021c9ea10433ce0e0fa685df4cda13e974a5c
+    of: sha256:4cac8496c907ec3027acd6fbb5150abcfd1c3f1c8073c39b409ec5c980b50530
 approvals:
   en:
     by: checks
     date: 2026-12-24
     fingerprint: sha256:854c03bbaa366b2679c2a81b66a552212bb7415248ea1baafd097101993eec5f
+    with: roman/vesta
+  pl:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:63e14255dd196e84e981e09905d021c9ea10433ce0e0fa685df4cda13e974a5c
     with: roman/vesta

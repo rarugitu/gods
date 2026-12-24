@@ -1,9 +1,10 @@
-# Ceres. English draft, 2026-12-24.
+# Ceres. Approved by the checks in both languages, 2026-12-24.
 id: ceres
 pantheon: roman
 type: god
 name:
   en: Ceres
+  pl: Ceres
 original:
   text: Ceres
   lang: la
@@ -85,6 +86,7 @@ symbols:
   - id: ears-of-corn
     name:
       en: ears of grain
+      pl: kłosy zboża
     cites:
       - source: fasti
         passage: 4.615–616
@@ -105,6 +107,7 @@ symbols:
   - id: torch
     name:
       en: torch
+      pl: pochodnia
     cites:
       - source: fasti
         passage: 4.491–494
@@ -120,6 +123,7 @@ symbols:
   - id: winged-dragons
     name:
       en: winged dragons
+      pl: skrzydlate smoki
     cites:
       - source: metamorphoses
         passage: 8.784–795
@@ -137,6 +141,7 @@ relatives:
     kind: parent
     name:
       en: Saturn
+      pl: Saturn
     ref: saturn
     cites:
       - source: fasti
@@ -160,6 +165,7 @@ relatives:
     kind: parent
     name:
       en: Ops
+      pl: Ops
     cites:
       - source: fasti
         passage: 6.285–286
@@ -183,6 +189,7 @@ relatives:
     kind: sibling
     name:
       en: Jupiter
+      pl: Jowisz
     ref: jupiter
     cites:
       - source: edition-notes
@@ -200,6 +207,7 @@ relatives:
     kind: sibling
     name:
       en: Juno
+      pl: Junona
     ref: juno
     cites:
       - source: fasti
@@ -216,6 +224,7 @@ relatives:
     kind: sibling
     name:
       en: Vesta
+      pl: Westa
     ref: vesta
     cites:
       - source: fasti
@@ -233,6 +242,7 @@ relatives:
     kind: sibling
     name:
       en: Neptune
+      pl: Neptun
     ref: neptune
     cites:
       - source: edition-notes
@@ -251,6 +261,7 @@ relatives:
     kind: sibling
     name:
       en: Pluto
+      pl: Pluton
     cites:
       - source: edition-notes
         work: metamorphoses-2
@@ -268,6 +279,7 @@ relatives:
     kind: consort
     name:
       en: Jupiter
+      pl: Jowisz
     ref: jupiter
     cites:
       - source: metamorphoses
@@ -297,6 +309,7 @@ relatives:
     kind: child
     name:
       en: Proserpina
+      pl: Prozerpina
     cites:
       - source: metamorphoses
         passage: 5.376–395
@@ -320,6 +333,7 @@ relatives:
     kind: counterpart
     name:
       en: Demeter
+      pl: Demeter
     ref: greek/demeter
     cites:
       - source: smith
@@ -337,6 +351,7 @@ summary:
   - id: s1
     text:
       en: Ceres is the Roman goddess of grain, who gives the grain its power to grow.
+      pl: "Ceres jest rzymską boginią zboża, która daje zbożu siłę wzrostu."
     cites:
       - source: fasti
         passage: 1.671–674
@@ -358,6 +373,7 @@ summary:
   - id: s2
     text:
       en: She is a daughter of [[saturn|Saturn]] and a sister of [[jupiter|Jupiter]].
+      pl: "Jest córką [[saturn|Saturna]] i siostrą [[jupiter|Jowisza]]."
     cites:
       - source: fasti
         passage: 6.285–286
@@ -379,6 +395,7 @@ summary:
   - id: s3
     text:
       en: Ovid writes that she was the first to give people grain, and that she put bulls under the yoke.
+      pl: "Owidiusz pisze, że jako pierwsza dała ludziom zboże i że założyła bykom jarzmo."
     cites:
       - source: fasti
         passage: 4.401–404
@@ -403,6 +420,9 @@ summary:
         quotes:
           - text: "Pierwsza skib krzywym pługiem Ceres poruszyła"
           - text: "Pierwsza w zboże i żywność ziemię opatrzyła"
+            shown:
+              pl:
+                text: Pierwsza w zboże i żywność ziemię opatrzyła
           - text: "Pierwsza prawa nadała"
     check:
       verdict: supported
@@ -411,6 +431,7 @@ summary:
   - id: s4
     text:
       en: According to Smith's *Dictionary*, the Romans received the worship of [[greek/demeter|Demeter]] from Sicily and gave her the name of Ceres.
+      pl: "Według *Słownika* Smitha Rzymianie przejęli kult [[greek/demeter|Demeter]] z Sycylii i nadali jej imię Ceres."
     cites:
       - source: smith
         passage: Demeter
@@ -426,10 +447,12 @@ myths:
   - id: cyane
     title:
       en: Cyane and Arethusa
+      pl: Kyane i Aretuza
     claims:
       - id: cyane-1
         text:
           en: In Ovid's *Metamorphoses*, Pluto, the ruler of the underworld, carries off Proserpina, the daughter of Ceres.
+          pl: "W *Metamorfozach* Owidiusza Pluton, władca świata podziemnego, porywa Prozerpinę, córkę Cerery."
         cites:
           - source: metamorphoses
             passage: 5.376–396
@@ -453,6 +476,7 @@ myths:
       - id: cyane-2
         text:
           en: Cyane, a nymph of Sicily, rises from her pool and tells him to stop, but he drives down through it.
+          pl: "Kyane, nimfa z Sycylii, wynurza się ze swojego stawu i każe mu się zatrzymać, ale on zjeżdża przez staw w głąb ziemi."
         cites:
           - source: metamorphoses
             passage: 5.411–424
@@ -470,6 +494,7 @@ myths:
       - id: cyane-3
         text:
           en: In her grief Cyane melts into her own water.
+          pl: "Z żalu Kyane rozpływa się we własnej wodzie."
         cites:
           - source: metamorphoses
             passage: 5.425–437
@@ -485,6 +510,7 @@ myths:
       - id: cyane-4
         text:
           en: When Ceres comes there in search of her daughter, Cyane cannot speak, but shows her the girl's girdle on the water.
+          pl: "Gdy Ceres przybywa tam w poszukiwaniu córki, Kyane nie może mówić, ale pokazuje jej na wodzie pas dziewczyny."
         cites:
           - source: metamorphoses
             passage: 5.462–476
@@ -508,6 +534,7 @@ myths:
       - id: cyane-5
         text:
           en: In her rage Ceres breaks the ploughs of Sicily and blights the seed.
+          pl: "Rozwścieczona Ceres łamie pługi Sycylii i niszczy ziarno siewne."
         cites:
           - source: metamorphoses
             passage: 5.474–486
@@ -524,6 +551,7 @@ myths:
       - id: cyane-6
         text:
           en: Arethusa, the nymph of a spring, begs her to spare the land and says that Proserpina is below, sad, but a queen.
+          pl: "Aretuza, nimfa źródła, błaga ją, by oszczędziła tę krainę, i mówi, że Prozerpina jest w podziemiach, smutna, ale jest królową."
         cites:
           - source: metamorphoses
             passage: 5.487–508
@@ -549,6 +577,7 @@ myths:
       - id: cyane-7
         text:
           en: "[[jupiter|Jupiter]] says that Proserpina may return only if she has eaten nothing there, but she has eaten pomegranate seeds."
+          pl: "[[jupiter|Jowisz]] mówi, że Prozerpina może wrócić tylko wtedy, gdy nic tam nie zjadła, ale ona zjadła ziarna granatu."
         cites:
           - source: metamorphoses
             passage: 5.523–538
@@ -566,6 +595,7 @@ myths:
       - id: cyane-8
         text:
           en: So he divides the year, and Proserpina spends half of it with her mother and half with her husband.
+          pl: "Dlatego dzieli on rok, a Prozerpina spędza połowę z matką, a połowę z mężem."
         cites:
           - source: metamorphoses
             passage: 5.564–567
@@ -587,10 +617,12 @@ myths:
   - id: hunger
     title:
       en: The hunger of Erysichthon
+      pl: Głód Erysichtona
     claims:
       - id: hunger-1
         text:
           en: Ovid tells how Erysichthon, a man who scorns the gods, fells a great oak in the sacred grove of Ceres.
+          pl: "Owidiusz opowiada, jak Erysichton, człowiek, który gardzi bogami, ścina wielki dąb w świętym gaju Cerery."
         cites:
           - source: metamorphoses
             passage: 8.738–776
@@ -612,6 +644,7 @@ myths:
       - id: hunger-2
         text:
           en: From inside the tree, a dying nymph foretells his punishment.
+          pl: "Z wnętrza drzewa umierająca nimfa przepowiada mu karę."
         cites:
           - source: metamorphoses
             passage: 8.768–773
@@ -628,6 +661,7 @@ myths:
       - id: hunger-3
         text:
           en: The dryad sisters, mourning their own loss and the forest's, ask Ceres to punish him, and she sends Famine to him.
+          pl: "Siostry driady, opłakując stratę własną i stratę lasu, proszą Cererę, by go ukarała, a ona zsyła na niego Głód."
         cites:
           - source: metamorphoses
             passage: 8.777–791
@@ -644,6 +678,7 @@ myths:
       - id: hunger-4
         text:
           en: Famine fills him with hunger while he sleeps, and the more he eats, the more he wants.
+          pl: "Gdy Erysichton śpi, Głód napełnia go łaknieniem, a im więcej on je, tym więcej chce."
         cites:
           - source: metamorphoses
             passage: 8.814–834
@@ -661,6 +696,7 @@ myths:
       - id: hunger-5
         text:
           en: He eats up his fortune, sells his daughter and in the end feeds on his own body.
+          pl: "Przejada swój majątek, sprzedaje córkę, a w końcu żywi się własnym ciałem."
         cites:
           - source: metamorphoses
             passage: 8.843–878
@@ -680,10 +716,12 @@ myths:
   - id: shared
     title:
       en: Shared myths
+      pl: Wspólne mity
     claims:
       - id: shared-1
         text:
           en: In Ovid's *Fasti*, the Sun tells Ceres who has her daughter; the search is told on the page of [[greek/demeter|Demeter]].
+          pl: "W *Fasti* Owidiusza Słońce mówi Cererze, kto ma jej córkę; o poszukiwaniach można przeczytać na stronie [[greek/demeter|Demeter]]."
         cites:
           - source: fasti
             passage: 4.573–584
@@ -700,6 +738,7 @@ myths:
       - id: shared-2
         text:
           en: Ovid tells how Ceres gives the young Triptolemus her chariot and seed to scatter; the story is told on the page of [[greek/demeter|Demeter]].
+          pl: "Owidiusz opowiada, jak Ceres daje młodemu Triptolemosowi swój rydwan i ziarno do rozsiania; można o tym przeczytać na stronie [[greek/demeter|Demeter]]."
         cites:
           - source: metamorphoses
             passage: 5.642–661
@@ -718,10 +757,12 @@ variants:
     of: parent-ops
     title:
       en: Rhea as her mother
+      pl: Rea jako jej matka
     claims:
       - id: v-rhea-1
         text:
           en: The index of Miller's edition of the *Metamorphoses* names Rhea as the mother of Ceres.
+          pl: "Indeks do wydania *Metamorfoz* w opracowaniu Millera podaje Reę jako matkę Cerery."
         cites:
           - source: edition-notes
             work: metamorphoses-2
@@ -740,6 +781,7 @@ sections:
       - id: worship-1
         text:
           en: According to Smith's *Dictionary*, the Roman dictator Postumius Albinus vowed her first temple in Rome in 496 BC, to avert a famine.
+          pl: "Według *Słownika* Smitha pierwszą jej świątynię w Rzymie ślubował w 496 r. p.n.e. rzymski dyktator Postumiusz Albinus, by zażegnać głód."
         cites:
           - source: smith
             passage: Demeter
@@ -754,6 +796,7 @@ sections:
       - id: worship-2
         text:
           en: Ovid tells her servants to sacrifice a sow and to spare the ox, which should plough.
+          pl: "Owidiusz każe jej sługom składać w ofierze maciorę, a oszczędzać wołu, który ma orać."
         cites:
           - source: fasti
             passage: 4.412–416
@@ -770,6 +813,7 @@ sections:
       - id: worship-3
         text:
           en: Smith writes that a Greek priestess, usually from Naples or Velia, had care of her worship.
+          pl: "Smith pisze, że jej kult powierzano greckiej kapłance, zwykle z Neapolu lub z Welii."
         cites:
           - source: smith
             passage: Demeter
@@ -787,6 +831,7 @@ sections:
       - id: festivals-1
         text:
           en: Smith reports that her festival, the Cerealia, came directly before 15 April.
+          pl: "Smith podaje, że jej święto, Cerealia, przypadało bezpośrednio przed 15 kwietnia."
         cites:
           - source: smith
             passage: Gaea
@@ -808,6 +853,7 @@ sections:
       - id: festivals-2
         text:
           en: Ovid asks people to wear white at her festival, because white is her colour.
+          pl: "Owidiusz prosi, by na jej święto ubierać się na biało, ponieważ biel jest jej barwą."
         cites:
           - source: fasti
             passage: 4.619–620
@@ -822,6 +868,7 @@ sections:
       - id: festivals-3
         text:
           en: Ovid's host in the land of Carseoli told him that a fox was burned at the festival, because a burning fox once destroyed the crops.
+          pl: "Gospodarz Owidiusza w krainie Carseoli opowiedział mu, że podczas święta palono lisa, ponieważ płonący lis zniszczył kiedyś plony."
         cites:
           - source: fasti
             passage: 4.683–712
@@ -851,12 +898,38 @@ flags:
     date: 2026-12-24
     status: resolved
     answer: "The variant v-seeds is dropped and cyane-7 rests on the Metamorphoses alone; the flag stood at v-seeds-1 (standing rule of the owner, 2026-12-24)."
+  - note: "Polish names that the guide does not list: Kyane, Aretuza, Erysichton, Triptolemos, Postumiusz Albinus, Welia, Carseoli, Cerealia. Which forms? Recommended: these. Kyane follows Kyllene and Kirke of the Greek pages, though the *Przemiany* print „Cyana” and „Eryzychton”; Kyane is not declined; Carseoli keeps its Latin form."
+    by: translator
+    lang: pl
+    date: 2026-12-24
+    status: resolved
+    answer: "These forms are taken; later Roman pages follow them (standing rule of the owner, 2026-12-24)."
+  - note: "Which words of the *Przemiany* does the Polish page show beside s3? The citation stores lines 5.343, 5.344 and the half line 5.345 as three pieces, and each piece shown would print as a quote of its own, where the guide (section 9) allows a Roman page two. Recommended: only line 5.344, „Pierwsza w zboże i żywność ziemię opatrzyła”, which says what the sentence says: she was the first to give grain."
+    by: translator
+    lang: pl
+    date: 2026-12-24
+    status: resolved
+    answer: "Only line 5.344 is shown (standing rule of the owner, 2026-12-24)."
+  - note: "Cyane's “pool” in cyane-2: „staw”, „źródło” or „toń”? Recommended: „staw”: it is a body of water that she rises from and that Pluto can drive through; „źródło” is kept for Arethusa, and „toń” is a word of poetry."
+    by: checker
+    lang: pl
+    date: 2026-12-24
+    status: resolved
+    answer: "„Staw”, as recommended (standing rule of the owner, 2026-12-24)."
 checked:
   en:
     date: 2026-12-24
     fingerprint: sha256:38953bc37ad1e96e740d87db54ab12f8de488f808399400fb68325b872f716c1
+  pl:
+    date: 2026-12-24
+    fingerprint: sha256:dea321ebc5fb26306c57c35c1d659c74f1736a842a88637211c0c9c45100de3f
+    of: sha256:ffa0ebe7d3872336b915aee862b4e704bc0824c511a7ec82084f3c09d0076ac6
 approvals:
   en:
     by: checks
     date: 2026-12-24
     fingerprint: sha256:38953bc37ad1e96e740d87db54ab12f8de488f808399400fb68325b872f716c1
+  pl:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:dea321ebc5fb26306c57c35c1d659c74f1736a842a88637211c0c9c45100de3f

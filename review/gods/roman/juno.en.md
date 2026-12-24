@@ -5,7 +5,7 @@
 This sheet is the record of the check of the **English** text: every statement with the passages it rests on, a link to each scan page, and the checker's verdict. It records no approval: [how a text is approved](#approval).
 
 - **File:** `roman/juno`, [`content/gods/roman/juno.yaml`](../../../content/gods/roman/juno.yaml) · god page · Roman
-- **State:** English: approved by the checks on 2026-12-24 · Polish: not written yet
+- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
 - **Check of this very text:** ✅ a checker read this very text on 2026-12-24
 - **Statements:** 49 (31 sentences, 3 domains, 3 symbols, 12 relatives)
 - **Checker's verdicts:** 49 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
@@ -236,7 +236,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 #### <a id="st-sibling-neptune"></a>`sibling-neptune`
 
-<strong>Siblings: Neptune<sup>→ roman/neptune, no page yet</sup></strong>
+<strong>Siblings: Neptune<sup>→ roman/neptune</sup></strong>
 
 - Virgil, *Aeneid* 1\.125–130, trans. Fairclough<br>source `aeneid` · rank 8 · group A · volume `aeneid-1` · [scan page 277](https://archive.org/details/virgilwithenglis01virg/page/n272/mode/1up) (printed 251)
 
@@ -558,13 +558,15 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 38.
 
+  Not shown on the English page; shown on the Polish page (see that sheet).
+
 ✅ **Checker: supported** (2026-12-24).
 
 **Flag, answered** (checker, 2026-12-24): The address of the Polish quote is wrong: on scan page 38 of the Eneida the lines “Ja, bogów pani …” are 1.49–50, not 1.46–47 (the printed numbers 45 and 50 stand in the margin). Recommended: 1.49–50. **Answer:** 1\.49–50: the address is corrected (standing rule of the owner, 2026-12-24).
 
 #### <a id="st-trojans-5"></a>`trojans-5`
 
-<strong>A storm scatters the fleet, until her brother Neptune<sup>→ roman/neptune, no page yet</sup> calms the sea.</strong>
+<strong>A storm scatters the fleet, until her brother <ins>Neptune</ins><sup>→ roman/neptune</sup> calms the sea.</strong>
 
 - Virgil, *Aeneid* 1\.124–143, trans. Fairclough<br>source `aeneid` · rank 8 · group A · volume `aeneid-1` · [scan page 277](https://archive.org/details/virgilwithenglis01virg/page/n272/mode/1up) (printed 251)
 
@@ -1106,7 +1108,7 @@ Main version: rank 10 (`fasti`). This variant: rank 10 (`fasti`). Both rest on t
 
   ✅ Found word for word on scan page 169.
 
-  **Shown on the English page** as it stands.
+  **Shown on the English page** as it stands (also shown on the Polish page: see that sheet).
 
 - Smith, *Dictionary of Greek and Roman Biography and Mythology*, Juno<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 672](https://archive.org/details/dictionaryofgree02smituoft/page/n671/mode/1up) (printed 658)
 
@@ -1184,7 +1186,7 @@ Every part of the page template is filled, or marked as not known from the sourc
 The image has a record and an approval of its own.
 
 - **Record:** `image:juno-statuette-met`, [`content/images/juno-statuette-met.yaml`](../../../content/images/juno-statuette-met.yaml)
-- **State:** English: approved by the checks on 2026-12-24 · Polish: written, not approved
+- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
 
 <img src="../../../content/images/juno-statuette-met.jpg" alt="Bronze statuette: a standing woman in clinging drapery, shoulders bare, holds one arm across her chest and rests her other hand on a peacock's head. Juno and the peacock." width="360">
 

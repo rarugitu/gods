@@ -1,9 +1,10 @@
-# Minerva. English draft, not yet checked. The image is still missing (Image scout).
+# Minerva. Approved by the checks in both languages, 2026-12-24.
 id: minerva
 pantheon: roman
 type: god
 name:
   en: Minerva
+  pl: "Minerwa"
 original:
   text: Minerva
   lang: la
@@ -95,7 +96,7 @@ domains:
       fingerprint: sha256:662be56510546f36
 symbols:
   - id: aegis
-    name: { en: aegis }
+    name: { en: aegis, pl: egida }
     ref: glossary:aegis
     cites:
       - source: fasti
@@ -116,7 +117,7 @@ symbols:
       date: 2026-12-24
       fingerprint: sha256:627f5da2fe83bdbe
   - id: olive-tree
-    name: { en: olive tree }
+    name: { en: olive tree, pl: drzewo oliwne }
     cites:
       - source: metamorphoses
         passage: 6.70–102
@@ -142,7 +143,7 @@ symbols:
       date: 2026-12-24
       fingerprint: sha256:ab07e40e0420c8a9
   - id: spear
-    name: { en: spear }
+    name: { en: spear, pl: włócznia }
     cites:
       - source: fasti
         passage: 6.652–655
@@ -156,7 +157,7 @@ symbols:
       date: 2026-12-24
       fingerprint: sha256:96329d95678f4343
   - id: shield
-    name: { en: shield }
+    name: { en: shield, pl: tarcza }
     cites:
       - source: fasti
         passage: 3.837–842
@@ -176,7 +177,7 @@ symbols:
       date: 2026-12-24
       fingerprint: sha256:3dddf228f8d36cbd
   - id: helmet
-    name: { en: helmet }
+    name: { en: helmet, pl: hełm }
     cites:
       - source: metamorphoses
         passage: 6.70–79
@@ -198,7 +199,7 @@ symbols:
       date: 2026-12-24
       fingerprint: sha256:5b46819618c3d31f
   - id: owl
-    name: { en: owl }
+    name: { en: owl, pl: sowa }
     cites:
       - source: edition-notes
         work: metamorphoses-2
@@ -215,7 +216,7 @@ symbols:
 relatives:
   - id: parent-jupiter
     kind: parent
-    name: { en: Jupiter }
+    name: { en: Jupiter, pl: Jowisz }
     ref: jupiter
     cites:
       - source: fasti
@@ -236,7 +237,7 @@ relatives:
       fingerprint: sha256:fa86fc9528ea4e30
   - id: counterpart-athena
     kind: counterpart
-    name: { en: Athena }
+    name: { en: Athena, pl: Atena }
     ref: greek/athena
     cites:
       - source: smith
@@ -255,6 +256,7 @@ summary:
   - id: s1
     text:
       en: Minerva is a goddess of the crafts and of war, and a daughter of [[jupiter|Jupiter]].
+      pl: "Minerwa jest boginią rzemiosł i wojny oraz córką [[jupiter|Jowisza]]."
     cites:
       - source: fasti
         passage: 3.809–814
@@ -283,6 +285,7 @@ summary:
   - id: s2
     text:
       en: In the *Fasti*, Ovid's poem on the Roman year, doctors, teachers, painters and sculptors are told to honour her.
+      pl: "*Fasti*, poemat Owidiusza o rzymskim roku, każą czcić ją lekarzom, nauczycielom, malarzom i rzeźbiarzom."
     cites:
       - source: fasti
         passage: 3.827–834
@@ -296,6 +299,9 @@ summary:
             shown:
               en:
                 text: "She is the goddess of a thousand works: certainly she is the goddess of song"
+              pl:
+                text: "Jest boginią tysiąca prac: z pewnością jest boginią pieśni"
+                ours: true
     check:
       verdict: supported
       date: 2026-12-24
@@ -303,6 +309,7 @@ summary:
   - id: s3
     text:
       en: According to Smith's *Dictionary*, she gave women skill in spinning and weaving, and guided men in the dangers of war.
+      pl: "Według *Słownika* Smitha dawała kobietom biegłość w przędzeniu i tkaniu, a mężczyznami kierowała wśród niebezpieczeństw wojny."
     cites:
       - source: smith
         passage: Minerva
@@ -318,10 +325,12 @@ myths:
   - id: arachne
     title:
       en: Arachne the weaver
+      pl: "Tkaczka Arachne"
     claims:
       - id: arachne-1
         text:
           en: Ovid's *Metamorphoses* tells of Arachne, a girl of humble birth, famous in the towns of Lydia for her weaving.
+          pl: "*Metamorfozy* Owidiusza opowiadają o Arachne, dziewczynie skromnego pochodzenia, słynnej w miastach Lidii ze swego tkactwa."
         cites:
           - source: metamorphoses
             passage: 6.5–13
@@ -337,6 +346,7 @@ myths:
       - id: arachne-2
         text:
           en: She denies that Minerva taught her, and challenges the goddess to a contest.
+          pl: "Dziewczyna zaprzecza, że uczyła ją Minerwa, i wyzywa boginię do zawodów."
         cites:
           - source: metamorphoses
             passage: 6.5–25
@@ -356,6 +366,7 @@ myths:
       - id: arachne-3
         text:
           en: Disguised as an old woman, Minerva advises her to beg the goddess for pardon.
+          pl: "Minerwa w przebraniu starej kobiety radzi jej, by błagała boginię o przebaczenie."
         cites:
           - source: metamorphoses
             passage: 6.26–33
@@ -371,6 +382,7 @@ myths:
       - id: arachne-4
         text:
           en: Arachne refuses, so Minerva reveals herself, and both sit down to weave.
+          pl: "Arachne odmawia, więc Minerwa ujawnia, kim jest, i obie zasiadają do tkania."
         cites:
           - source: metamorphoses
             passage: 6.40–54
@@ -392,6 +404,7 @@ myths:
       - id: arachne-5
         text:
           en: Minerva pictures mortals punished for their pride, and Arachne pictures gods deceiving women.
+          pl: "Minerwa przedstawia śmiertelników ukaranych za pychę, a Arachne – bogów, którzy zwodzą kobiety."
         cites:
           - source: metamorphoses
             passage: 6.83–114
@@ -413,6 +426,7 @@ myths:
       - id: arachne-6
         text:
           en: No flaw can be found in Arachne's work, but Minerva, angry at her success, tears it and strikes her.
+          pl: "W dziele Arachne nie sposób znaleźć skazy, ale Minerwa, rozgniewana jej powodzeniem, rozdziera je i uderza dziewczynę."
         cites:
           - source: metamorphoses
             passage: 6.129–133
@@ -429,6 +443,7 @@ myths:
       - id: arachne-7
         text:
           en: Arachne tries to take her own life.
+          pl: "Arachne próbuje odebrać sobie życie."
         cites:
           - source: metamorphoses
             passage: 6.133–135
@@ -444,6 +459,7 @@ myths:
       - id: arachne-8
         text:
           en: Minerva pities her and lets her live on, but as a spider that still weaves.
+          pl: "Minerwa lituje się nad nią i pozwala jej żyć dalej, ale pod postacią pająka, który wciąż tka."
         cites:
           - source: metamorphoses
             passage: 6.135–145
@@ -465,6 +481,11 @@ myths:
             pages: [20]
             quotes:
               - text: "Żołądek ma największy, nić snuje z żołądka, Nie jestto już Arachne, lecz jeszcze jest prządka."
+                shown:
+                  pl:
+                    text: |-
+                      Żołądek ma największy, nić snuje z żołądka,
+                      Nie jest to już Arachne, lecz jeszcze jest prządka.
         check:
           verdict: supported
           date: 2026-12-24
@@ -472,10 +493,12 @@ myths:
   - id: flute-players
     title:
       en: The masked flute-players
+      pl: "Fleciści w maskach"
     claims:
       - id: flute-players-1
         text:
           en: In the *Fasti*, Ovid asks Minerva why flute-players in masks and long gowns roam Rome on one of her feast days.
+          pl: "W *Fasti* Owidiusz pyta Minerwę, dlaczego w jedno z jej świąt fleciści w maskach i długich szatach krążą po Rzymie."
         cites:
           - source: fasti
             passage: 6.651–655
@@ -511,6 +534,7 @@ myths:
       - id: flute-players-2
         text:
           en: She tells that an official once allowed only ten players at a funeral, and the flute-players left Rome for the town of Tibur.
+          pl: "Bogini opowiada, że pewien urzędnik zezwolił kiedyś tylko na dziesięciu grających na pogrzebie, a fleciści przenieśli się z Rzymu do miasta Tybur."
         cites:
           - source: fasti
             passage: 6.655–666
@@ -528,6 +552,7 @@ myths:
       - id: flute-players-3
         text:
           en: Rome misses the flute in the theatre and at the altars.
+          pl: "Rzymowi brakuje fletu w teatrze i przy ołtarzach."
         cites:
           - source: fasti
             passage: 6.665–668
@@ -542,6 +567,7 @@ myths:
       - id: flute-players-4
         text:
           en: One night in Tibur the players get drunk at a banquet, and their host sends them off in a wagon.
+          pl: "Pewnej nocy w Tyburze fleciści upijają się na uczcie, a gospodarz odsyła ich wozem."
         cites:
           - source: fasti
             passage: 6.669–680
@@ -558,6 +584,7 @@ myths:
       - id: flute-players-5
         text:
           en: They fall asleep, and in the morning the wagon stands in the Forum of Rome.
+          pl: "Zasypiają, a rano wóz stoi na Forum w Rzymie."
         cites:
           - source: fasti
             passage: 6.681–684
@@ -573,6 +600,7 @@ myths:
       - id: flute-players-6
         text:
           en: Masks and long gowns hide from the Senate that the players have come back.
+          pl: "Maski i długie szaty ukrywają przed senatem, że fleciści wrócili."
         cites:
           - source: fasti
             passage: 6.685–690
@@ -596,6 +624,7 @@ myths:
       - id: flute-players-7
         text:
           en: Minerva adds that she made the first long flute, but threw it away because playing it puffed up her cheeks.
+          pl: "Minerwa dodaje, że zrobiła pierwszy długi flet, ale go wyrzuciła, bo gra na nim wydymała jej policzki."
         cites:
           - source: fasti
             passage: 6.693–702
@@ -614,10 +643,12 @@ myths:
   - id: shared
     title:
       en: Shared myths
+      pl: "Wspólne mity"
     claims:
       - id: shared-1
         text:
           en: Ovid writes that she is said to have leaped from her father's head; it is told on the page of [[greek/athena|Athena]].
+          pl: "Owidiusz pisze, że Minerwa podobno wyskoczyła z głowy swego ojca; można o tym przeczytać na stronie [[greek/athena|Ateny]]."
         cites:
           - source: fasti
             passage: 3.837–842
@@ -633,6 +664,7 @@ myths:
       - id: shared-2
         text:
           en: On her web, Minerva's olive tree wins her dispute with Neptune over the naming of a land; it is told on the page of [[greek/athena|Athena]].
+          pl: "Na tkaninie Minerwy jej drzewo oliwne wygrywa spór z Neptunem o nazwę pewnej krainy; można o tym przeczytać na stronie [[greek/athena|Ateny]]."
         cites:
           - source: metamorphoses
             passage: 6.70–82
@@ -662,6 +694,7 @@ myths:
       - id: shared-3
         text:
           en: In Ovid, a crow tells how Minerva hides the child Erichthonius in a box; his birth is told on the page of [[greek/athena|Athena]].
+          pl: "U Owidiusza wrona opowiada, jak Minerwa ukrywa w skrzyni dziecko, Erichtoniosa; o jego narodzinach można przeczytać na stronie [[greek/athena|Ateny]]."
         cites:
           - source: metamorphoses
             passage: 2.547–563
@@ -687,10 +720,12 @@ variants:
     of: festivals-1
     title:
       en: The name of the Quinquatrus
+      pl: "Nazwa Quinquatrus"
     claims:
       - id: v-quinquatrus-1
         text:
           en: Smith's *Dictionary* says that the festival was so called because it began on 19 March, the fifth day after the Ides of the month.
+          pl: "*Słownik* Smitha podaje, że święto nazwano tak, ponieważ zaczynało się 19 marca, piątego dnia po idach tego miesiąca."
         cites:
           - source: smith
             passage: Minerva
@@ -714,6 +749,7 @@ sections:
       - id: worship-1
         text:
           en: According to Smith's *Dictionary*, she shared the temple on the Capitol, a hill in Rome, with Jupiter and [[juno|Juno]].
+          pl: "Według *Słownika* Smitha dzieliła świątynię na Kapitolu, wzgórzu w Rzymie, z Jowiszem i [[juno|Junoną]]."
         cites:
           - source: smith
             passage: Minerva
@@ -741,6 +777,7 @@ sections:
       - id: worship-2
         text:
           en: As Minerva Capta she had a small shrine at the foot of the Caelian, another hill in the city.
+          pl: "Jako Minerwa Capta miała małe sanktuarium u stóp Celiusa, innego wzgórza w mieście."
         cites:
           - source: fasti
             passage: 3.835–838
@@ -762,6 +799,7 @@ sections:
       - id: worship-3
         text:
           en: Ovid offers several explanations of this name and calls its origin doubtful.
+          pl: "Owidiusz podaje kilka wyjaśnień tego przydomka i nazywa jego pochodzenie wątpliwym."
         cites:
           - source: fasti
             passage: 3.838–847
@@ -783,6 +821,7 @@ sections:
       - id: festivals-1
         text:
           en: Ovid writes that the Quinquatrus, her festival in March, is named after a group of five days.
+          pl: "Owidiusz pisze, że Quinquatrus, jej marcowe święto, bierze nazwę od grupy pięciu dni."
         cites:
           - source: fasti
             passage: 3.809–810
@@ -810,6 +849,7 @@ sections:
       - id: festivals-2
         text:
           en: No swords were drawn on the first day, her birthday, but fights were held on the other four.
+          pl: "Pierwszego dnia, w jej urodziny, nie dobywano mieczy, ale w pozostałe cztery odbywały się walki."
         cites:
           - source: fasti
             passage: 3.811–814
@@ -826,6 +866,7 @@ sections:
       - id: festivals-3
         text:
           en: On the last day the trumpets were purified.
+          pl: "Ostatniego dnia oczyszczano trąby."
         cites:
           - source: fasti
             passage: 3.849–850
@@ -837,12 +878,39 @@ sections:
           verdict: supported
           date: 2026-12-24
           fingerprint: sha256:931d8958885ff46d
+flags:
+  - note: "Which Polish quote stands beside arachne-8? Kiciński (Przemiany 6.147–148, read on the page image) renders Ovid freely and has no word for “spider”. He still shows what the sentence says: she draws the thread from her belly, is no longer Arachne and is still a spinner. Recommended: Kiciński, both lines, with only “jestto” written “jest to”; the sentence above the quote names the spider."
+    by: translator
+    lang: pl
+    date: 2026-12-24
+    status: resolved
+    answer: "Kiciński’s two lines are shown (standing rule of the owner, 2026-12-24)."
+  - note: "“Flute” in the story of the players and in flute-players-7. The page of Apollo calls what Athena threw away „piszczałki”, after Apollodorus; Ovid here speaks of one long flute. Recommended: „flet” and „fleciści” throughout this page, because the players and Minerva’s flute belong together."
+    by: translator
+    lang: pl
+    date: 2026-12-24
+    status: resolved
+    answer: "„Flet” and „fleciści”, as recommended (standing rule of the owner, 2026-12-24)."
+  - note: "Polish names that the guide does not list: Arachne (not declined, like Semele), Lidia, Tybur, Celius, Minerwa Capta, Quinquatrus (kept in Latin, not declined). Erichtonios keeps the form of the page of Athena, to which the sentence leads. Recommended: these forms."
+    by: translator
+    lang: pl
+    date: 2026-12-24
+    status: resolved
+    answer: "These forms are taken (standing rule of the owner, 2026-12-24)."
 checked:
   en:
     date: 2026-12-24
     fingerprint: sha256:75d9af91e37d5b76e9a9e0220c3bcf6d5c1fe1c3e3ecff7682d9647b32d77ebc
+  pl:
+    date: 2026-12-24
+    fingerprint: sha256:1ee9fcaa290f1433c22c85a00913d1a87fd5d5d01a8fa2737f2ccf45d8c3bfdf
+    of: sha256:3ec42226b73190722ab555210a328bb070c3a21557d218537a4d888c5cae4b1b
 approvals:
   en:
     by: checks
     date: 2026-12-24
     fingerprint: sha256:75d9af91e37d5b76e9a9e0220c3bcf6d5c1fe1c3e3ecff7682d9647b32d77ebc
+  pl:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:1ee9fcaa290f1433c22c85a00913d1a87fd5d5d01a8fa2737f2ccf45d8c3bfdf
