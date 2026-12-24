@@ -1,0 +1,67 @@
+id: odysseus
+kind: person
+term:
+  en: Odysseus
+pantheons:
+  - greek
+claims:
+  - id: g1
+    text:
+      en: Odysseus, the son of Laertes, lives in Ithaca and is known among men for his wiles.
+    cites:
+      - source: odyssey
+        passage: "9.19–21"
+        volume: odyssey-1
+        pages: [327]
+        quotes:
+          - text: "I am Odysseus, son of Laertes, who am known among men for all manner of wiles"
+          - text: "I dwell in clear-seen Ithaca"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:312b4c618b66a7f9
+  - id: g2
+    text:
+      en: The *Odyssey* tells of his wanderings after he has sacked [[glossary:troy|Troy]].
+    cites:
+      - source: odyssey
+        passage: "1.1–13"
+        volume: odyssey-1
+        pages: [27]
+        quotes:
+          - text: "of the man of many devices, who wandered full many ways after he had sacked the sacred citadel of Troy"
+          - text: "but Odysseus alone, filled with longing for his return"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:b922da974ba22b80
+    flags:
+      - note: "The citation is too narrow for its second quote. Recommended: cite Odyssey 1.1–13."
+        by: checker
+        date: 2026-12-24
+        status: resolved
+        answer: "Odyssey 1.1–13 is cited (standing rule of the owner, 2026-12-24)."
+  - id: g3
+    text:
+      en: "[[greek/poseidon|Poseidon]] does not kill him, but keeps him wandering from his native land."
+    cites:
+      - source: odyssey
+        passage: "1.74–75"
+        volume: odyssey-1
+        pages: [33]
+        quotes:
+          - text: "From that time forth Poseidon, the earth-shaker, does not indeed slay Odysseus, but makes him a wanderer from his native land"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:2b02065dc32cbfc1
+checked:
+  en:
+    date: 2026-12-24
+    fingerprint: sha256:e5eb6845326d019b2649f58f14f088643f47a5c1def818716a3ff561d82a0299
+approvals:
+  en:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:e5eb6845326d019b2649f58f14f088643f47a5c1def818716a3ff561d82a0299
+    with: greek/poseidon

@@ -1,0 +1,1322 @@
+id: demeter
+pantheon: greek
+type: god
+name:
+  en: Demeter
+original:
+  text: Δημήτηρ
+  lang: grc
+otherNames:
+  - text: Ceres
+    lang: en
+  - text: Deo
+    lang: en
+  - text: Cerera
+    lang: pl
+domains:
+  - domain: harvest
+    cites:
+      - source: hesiod
+        work: works-and-days
+        passage: "388–395"
+        volume: hesiod-hymns
+        pages: [87, 89]
+        quotes:
+          - text: strip to sow and strip to plough and strip to reap, if you wish to get in all Demeter’s fruits in due season
+            page: 87
+      - source: hesiod
+        work: works-and-days
+        passage: "465–469"
+        volume: hesiod-hymns
+        pages: [93]
+        quotes:
+          - text: Pray to Zeus of the Earth and to pure Demeter to make Demeter’s holy grain sound and heavy, when first you begin
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:10373ba5dc1a510e
+  - domain: fertility
+    cites:
+      - source: homeric-hymns
+        passage: "2.470–473"
+        volume: hesiod-hymns
+        pages: [379]
+        quotes:
+          - text: rich-crowned Demeter did not refuse but straightway made fruit to spring up from the rich lands, so that the whole wide earth was laden with leaves and flowers
+      - source: smith
+        passage: Demeter
+        volume: smith-1
+        pages: [978]
+        quotes:
+          - text: Demeter was the goddess of the earth
+          - text: of her being the author of the earth's fertility was extended to that of fertility in general
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:33d71fae62cf0c90
+  - domain: mysteries
+    cites:
+      - source: homeric-hymns
+        passage: "2.470–476"
+        volume: hesiod-hymns
+        pages: [379]
+        quotes:
+          - text: rich-crowned Demeter did not refuse
+          - text: she showed the conduct of her rites and taught them all her mysteries
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:9549eee642b06ac2
+symbols:
+  - id: grain
+    name: { en: ears of grain }
+    cites:
+      - source: hesiod
+        work: works-and-days
+        passage: "465–469"
+        volume: hesiod-hymns
+        pages: [93]
+        quotes:
+          - text: to pure Demeter to make Demeter’s holy grain sound and heavy
+      - source: smith
+        passage: Demeter
+        volume: smith-1
+        pages: [979]
+        quotes:
+          - text: she wore a garland of corn-ears or a simple ribband, and in her hand she held a sceptre, corn-ears or a poppy
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:a110b3e111f5320f
+  - id: torch
+    name: { en: torch }
+    cites:
+      - source: homeric-hymns
+        passage: "2.47–54"
+        volume: hesiod-hymns
+        pages: [349]
+        quotes:
+          - text: Then for nine days queenly Deo wandered over the earth with flaming torches in her hands
+          - text: Queenly Demeter, bringer of seasons and giver of good gifts
+      - source: smith
+        passage: Demeter
+        volume: smith-1
+        pages: [979]
+        quotes:
+          - text: in her hand she held a sceptre, corn-ears or a poppy, sometimes also a torch and the mystic basket
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:7c7344241347a42a
+  - id: poppy
+    name: { en: poppy }
+    cites:
+      - source: smith
+        passage: Demeter
+        volume: smith-1
+        pages: [979]
+        quotes:
+          - text: in her hand she held a sceptre, corn-ears or a poppy
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:d0cc32ec12e63460
+  - id: golden-sword
+    name: { en: golden sword }
+    cites:
+      - source: homeric-hymns
+        passage: "2.4"
+        volume: hesiod-hymns
+        pages: [345]
+        quotes:
+          - text: Demeter, lady of the golden sword and glorious fruits
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:3a559fed41e35b1e
+relatives:
+  - id: parent-cronos
+    kind: parent
+    name: { en: Cronos }
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "453–458"
+        volume: hesiod-hymns
+        pages: [169]
+        quotes:
+          - text: But Rhea was subject in love to Cronos and bare
+          - text: splendid children, Hestia
+          - text: Demeter, and gold-shod
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:157b68ee15a2f8d7
+  - id: parent-rhea
+    kind: parent
+    name: { en: Rhea }
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "453–458"
+        volume: hesiod-hymns
+        pages: [169]
+        quotes:
+          - text: But Rhea was subject in love to Cronos and bare
+          - text: splendid children, Hestia
+          - text: Demeter, and gold-shod
+      - source: homeric-hymns
+        passage: "2.75"
+        volume: hesiod-hymns
+        pages: [351]
+        quotes:
+          - text: Queen Demeter, daughter of rich-haired Rhea
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:3af67ed2328fed0a
+  - id: sibling-hestia
+    kind: sibling
+    name: { en: Hestia }
+    ref: hestia
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "453–458"
+        volume: hesiod-hymns
+        pages: [169]
+        quotes:
+          - text: But Rhea was subject in love to Cronos and bare
+          - text: splendid children, Hestia
+          - text: Demeter, and gold-shod
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:afbe97c843f67e7b
+  - id: sibling-hera
+    kind: sibling
+    name: { en: Hera }
+    ref: hera
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "453–458"
+        volume: hesiod-hymns
+        pages: [169]
+        quotes:
+          - text: But Rhea was subject in love to Cronos and bare
+          - text: Demeter, and gold-shod
+          - text: Hera and strong Hades, pitiless in heart, who dwells under the earth, and the loud-crashing Earth-Shaker
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:9b1a99e022991279
+  - id: sibling-hades
+    kind: sibling
+    name: { en: Hades }
+    ref: hades
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "453–458"
+        volume: hesiod-hymns
+        pages: [169]
+        quotes:
+          - text: But Rhea was subject in love to Cronos and bare
+          - text: Demeter, and gold-shod
+          - text: Hera and strong Hades, pitiless in heart, who dwells under the earth, and the loud-crashing Earth-Shaker
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:716d520e48db0596
+  - id: sibling-poseidon
+    kind: sibling
+    name: { en: Poseidon }
+    ref: poseidon
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "453–458"
+        volume: hesiod-hymns
+        pages: [169]
+        quotes:
+          - text: But Rhea was subject in love to Cronos and bare
+          - text: Demeter, and gold-shod
+          - text: Hera and strong Hades, pitiless in heart, who dwells under the earth, and the loud-crashing Earth-Shaker
+      - source: hesiod
+        work: works-and-days
+        passage: "667–669"
+        volume: hesiod-hymns
+        pages: [109]
+        quotes:
+          - text: Poseidon the Earth-Shaker be set upon it, or Zeus,
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:e5b35bcd749c9103
+  - id: sibling-zeus
+    kind: sibling
+    name: { en: Zeus }
+    ref: zeus
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "453–458"
+        volume: hesiod-hymns
+        pages: [169]
+        quotes:
+          - text: But Rhea was subject in love to Cronos and bare
+          - text: Demeter, and gold-shod
+          - text: and wise Zeus, father of gods and men
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:c250f03d7a5428fb
+  - id: consort-zeus
+    kind: consort
+    name: { en: Zeus }
+    ref: zeus
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "912–914"
+        volume: hesiod-hymns
+        pages: [201]
+        quotes:
+          - text: Also he came to the bed of all-nourishing Demeter, and she bare white-armed Persephone whom Aidoneus carried off from her mother; but wise Zeus gave her to him
+      - source: odyssey
+        passage: "11.217–218"
+        volume: odyssey-1
+        pages: [423]
+        quotes:
+          - text: in no wise does Persephone, the daughter of Zeus, deceive thee
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:1cb4813a9aa6a9eb
+  - id: consort-iasion
+    kind: consort
+    name: { en: Iasion }
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "969–974"
+        volume: hesiod-hymns
+        pages: [207]
+        quotes:
+          - text: Demeter, bright goddess, was joined in sweet love with the hero Iasion in a thrice-ploughed fallow in the rich land of Crete, and bare Plutus, a kindly god
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:15b95a32eacc3662
+  - id: consort-poseidon
+    kind: consort
+    name: { en: Poseidon }
+    ref: poseidon
+    cites:
+      - source: apollodorus
+        work: library
+        passage: "3.6.8"
+        volume: apollodorus-1
+        pages: [439]
+        quotes:
+          - text: Adrastus alone was saved by his horse Arion. That horse Poseidon begot on Demeter, when in the likeness of a Fury she consorted with him
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:e1bfdec68b029d96
+  - id: child-persephone
+    kind: child
+    name: { en: Persephone }
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "912–914"
+        volume: hesiod-hymns
+        pages: [201]
+        quotes:
+          - text: Also he came to the bed of all-nourishing Demeter, and she bare white-armed Persephone
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:367c2dc0c6671067
+  - id: child-plutus
+    kind: child
+    name: { en: Plutus }
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "969–974"
+        volume: hesiod-hymns
+        pages: [207]
+        quotes:
+          - text: Demeter, bright goddess, was joined in sweet love with the hero Iasion in a thrice-ploughed fallow in the rich land of Crete, and bare Plutus, a kindly god
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:58bd3ed489e71e9f
+  - id: child-arion
+    kind: child
+    name: { en: Arion }
+    cites:
+      - source: apollodorus
+        work: library
+        passage: "3.6.8"
+        volume: apollodorus-1
+        pages: [439]
+        quotes:
+          - text: Adrastus alone was saved by his horse Arion. That horse Poseidon begot on Demeter, when in the likeness of a Fury she consorted with him
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:86724f913afde68f
+  - id: counterpart-ceres
+    kind: counterpart
+    name: { en: Ceres }
+    ref: roman/ceres
+    cites:
+      - source: smith
+        passage: Demeter
+        volume: smith-1
+        pages: [979]
+        quotes:
+          - text: The Romans received the worship of Demeter, to whom they applied the name of Ceres, from Sicily.
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:c842e5c1e5db8660
+image: demeter-figurine-cleveland
+
+summary:
+  - id: s1
+    text:
+      en: Demeter is the goddess of grain and of the fruits of the earth.
+    cites:
+      - source: hesiod
+        work: works-and-days
+        passage: "465–469"
+        volume: hesiod-hymns
+        pages: [93]
+        quotes:
+          - text: Pray to Zeus of the Earth and to pure Demeter to make Demeter’s holy grain sound and heavy
+      - source: homeric-hymns
+        passage: "2.470–483"
+        volume: hesiod-hymns
+        pages: [379]
+        quotes:
+          - text: rich-crowned Demeter did not refuse but straightway made fruit to spring up from the rich lands
+          - text: But when the bright goddess had taught them all
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:0c56c5017294e20e
+  - id: s2
+    text:
+      en: "She is a daughter of Cronos and Rhea and a sister of [[zeus|Zeus]]."
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "453–458"
+        volume: hesiod-hymns
+        pages: [169]
+        quotes:
+          - text: But Rhea was subject in love to Cronos and bare
+          - text: Demeter, and gold-shod
+          - text: and wise Zeus, father of gods and men
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:7c60c5f226b35962
+  - id: s3
+    text:
+      en: "By Zeus she has a daughter, Persephone, whom [[hades|Hades]], a brother of Zeus and Demeter, carries off."
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "912–914"
+        volume: hesiod-hymns
+        pages: [201]
+        quotes:
+          - text: Also he came to the bed of all-nourishing Demeter, and she bare white-armed Persephone whom Aidoneus carried off from her mother; but wise Zeus gave her to him
+      - source: homeric-hymns
+        passage: "2.77–87"
+        volume: hesiod-hymns
+        pages: [351]
+        quotes:
+          - text: And Hades seized her and took her loudly crying in his chariot down to his realm of mist and gloom.
+          - text: only cloud-gathering Zeus who gave her to Hades, her father’s brother
+          - text: Aidoneus, the Ruler of Many, is no unfitting husband among the deathless gods for your child, being your own brother and born of the same stock
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:ac7e27c41ded69cb
+  - id: s4
+    text:
+      en: In her grief and anger Demeter lets no seed sprout, and famine threatens the whole of mankind.
+    cites:
+      - source: homeric-hymns
+        passage: "2.302–313"
+        volume: hesiod-hymns
+        pages: [367]
+        quotes:
+          - text: wasting with yearning for her deep-bosomed daughter
+          - text: the ground would not make the seed sprout, for rich-crowned Demeter kept it hid
+          - text: she would have destroyed the whole race of man with cruel famine
+      - source: homeric-hymns
+        passage: "2.349–354"
+        volume: hesiod-hymns
+        pages: [371]
+        quotes:
+          - text: that her mother may see her with her eyes and cease from her dread anger with the immortals
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:18d818a1d2cec358
+  - id: s5
+    text:
+      en: "At [[glossary:eleusis|Eleusis]] the people build her a temple, and she teaches her mysteries to the kings."
+    cites:
+      - source: homeric-hymns
+        passage: "2.296–319"
+        volume: hesiod-hymns
+        pages: [367]
+        quotes:
+          - text: temple for rich-haired Demeter and an altar upon the rising hillock
+          - text: She came to the stronghold of fragrant Eleusis, and there finding dark-cloaked Demeter in her temple
+      - source: homeric-hymns
+        passage: "2.470–476"
+        volume: hesiod-hymns
+        pages: [379]
+        quotes:
+          - text: to the kings who deal justice
+          - text: she showed the conduct of her rites and taught them all her mysteries
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:29a63dbb9c655238
+
+myths:
+  - id: search
+    title:
+      en: The search for Persephone
+    claims:
+      - id: search-1
+        text:
+          en: Persephone is gathering flowers in a meadow, away from her mother.
+        cites:
+          - source: homeric-hymns
+            passage: "2.4–8"
+            volume: hesiod-hymns
+            pages: [345]
+            quotes:
+              - text: Apart from Demeter, lady of the golden sword and glorious fruits, she was playing with the deep-bosomed daughters of Oceanus and gathering flowers over a soft meadow
+          - source: homeric-hymns
+            passage: "2.54–67"
+            volume: hesiod-hymns
+            pages: [349]
+            quotes:
+              - text: what god of heaven or what mortal man has rapt away Persephone
+              - text: my daughter whom I bare
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:3f0222c1ea110465
+      - id: search-2
+        text:
+          en: "With the leave of [[zeus|Zeus]], his brother [[hades|Hades]] carries her off by force."
+        cites:
+          - source: homeric-hymns
+            passage: "2.30–32"
+            volume: hesiod-hymns
+            pages: [347]
+            quotes:
+              - text: bearing her away by leave of Zeus on his immortal chariot—his own brother's child and all unwilling
+          - source: homeric-hymns
+            passage: "2.77–81"
+            volume: hesiod-hymns
+            pages: [351]
+            quotes:
+              - text: only cloud-gathering Zeus who gave her to Hades, her father’s brother
+              - text: And Hades seized her
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:d2bc3033260b0f86
+      - id: search-3
+        text:
+          en: Demeter hears her daughter cry out and speeds over land and sea to look for her.
+        cites:
+          - source: homeric-hymns
+            passage: "2.38–54"
+            volume: hesiod-hymns
+            pages: [347, 349]
+            quotes:
+              - text: rang with her immortal voice
+                page: 347
+              - text: her queenly mother heard her
+                page: 347
+              - text: sped, like a wild-bird, over the firm land and yielding sea, seeking her child
+                page: 349
+              - text: Queenly Demeter, bringer of seasons
+                page: 349
+          - source: homeric-hymns
+            passage: "2.66–68"
+            volume: hesiod-hymns
+            pages: [349]
+            quotes:
+              - text: I heard the thrilling cry of my daughter whom I bare
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:f9845e1dde1bb5ae
+      - id: search-4
+        text:
+          en: For nine days she wanders over the earth with flaming torches in her hands.
+        cites:
+          - source: homeric-hymns
+            passage: "2.47–54"
+            volume: hesiod-hymns
+            pages: [349]
+            quotes:
+              - text: Then for nine days queenly Deo wandered over the earth with flaming torches in her hands
+              - text: Queenly Demeter, bringer of seasons
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:bd00e30579a82753
+      - id: search-5
+        text:
+          en: "On the tenth day she meets Hecate, the daughter of Persaeus, who heard Persephone’s voice but did not see who took her."
+        cites:
+          - source: homeric-hymns
+            passage: "2.24–25"
+            volume: hesiod-hymns
+            pages: [347]
+            quotes:
+              - text: daughter of Persaeus, heard the girl from her cave
+          - source: homeric-hymns
+            passage: "2.51–58"
+            volume: hesiod-hymns
+            pages: [349]
+            quotes:
+              - text: But when the tenth enlightening dawn had come, Hecate, with a torch in her hands, met her
+              - text: For I heard her voice, yet saw not with my eyes who it was
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:968733cc3dc04ffe
+      - id: search-6
+        text:
+          en: "Together they go to Helios, who looks down with his beams over all the earth and sea."
+        cites:
+          - source: homeric-hymns
+            passage: "2.59–71"
+            volume: hesiod-hymns
+            pages: [349]
+            quotes:
+              - text: but sped swiftly with her
+              - text: they came to Helios, who is watchman of both gods and men
+              - text: with your beams you look down from the bright upper air over all the earth and sea
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:c987a9f8a8901342
+      - id: search-7
+        text:
+          en: He tells Demeter that Zeus gave the girl to Hades as his wife, and that Hades took her down to his realm of gloom.
+        cites:
+          - source: homeric-hymns
+            passage: "2.74–81"
+            volume: hesiod-hymns
+            pages: [351]
+            quotes:
+              - text: Queen Demeter, daughter of rich-haired Rhea, I will tell you the truth
+              - text: only cloud-gathering Zeus who gave her to Hades, her father’s brother, to be called his buxom wife
+              - text: And Hades seized her and took her loudly crying in his chariot down to his realm of mist and gloom.
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:28042925ef73900c
+      - id: search-8
+        text:
+          en: Angry with Zeus, she leaves the company of the gods and goes among men.
+        cites:
+          - source: homeric-hymns
+            passage: "2.78–94"
+            volume: hesiod-hymns
+            pages: [351]
+            quotes:
+              - text: only cloud-gathering Zeus who gave her to Hades
+              - text: she was so angered with the dark-clouded Son of Cronos that she avoided the gathering of the gods and high Olympus, and went to the towns and rich fields of men
+          - source: homeric-hymns
+            passage: "2.313–317"
+            volume: hesiod-hymns
+            pages: [367]
+            quotes:
+              - text: had not Zeus perceived and marked this in his heart. First he sent golden-winged Iris
+              - text: she obeyed the dark-clouded Son of Cronos
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:ba0a1efa65716379
+  - id: nurse
+    title:
+      en: The nurse at Eleusis
+    claims:
+      - id: nurse-1
+        text:
+          en: "In the shape of an old woman, Demeter sits down by a well at [[glossary:eleusis|Eleusis]]."
+        cites:
+          - source: homeric-hymns
+            passage: "2.91–102"
+            volume: hesiod-hymns
+            pages: [351, 353]
+            quotes:
+              - text: came into the heart of Demeter
+                page: 351
+              - text: until she came to the house of wise Celeus who then was lord of fragrant Eleusis. Vexed in her dear heart, she sat near the wayside by the Maiden Well
+                page: 351
+              - text: she was like an ancient woman who is cut off from childbearing
+                page: 353
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:4ac430c3343460cc
+      - id: nurse-2
+        text:
+          en: "The daughters of Celeus, the lord of the place, do not know her and lead her to their father’s house."
+        cites:
+          - source: homeric-hymns
+            passage: "2.96–111"
+            volume: hesiod-hymns
+            pages: [351, 353]
+            quotes:
+              - text: wise Celeus who then was lord of fragrant Eleusis
+                page: 351
+              - text: There the daughters of Celeus, son of Eleusis, saw her
+                page: 353
+              - text: They knew her not
+                page: 353
+          - source: homeric-hymns
+            passage: "2.178–181"
+            volume: hesiod-hymns
+            pages: [357]
+            quotes:
+              - text: led her to the house of their dear father
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:e59a7bf51d785b74
+      - id: nurse-3
+        text:
+          en: Their mother Metaneira gives the stranger her little son Demophoon to nurse.
+        cites:
+          - source: homeric-hymns
+            passage: "2.212–235"
+            volume: hesiod-hymns
+            pages: [361]
+            quotes:
+              - text: nurse me this child whom the gods gave me in my old age
+              - text: So the goddess nursed in the palace Demophoon, wise Celeus’
+              - text: goodly son whom well-girded Metaneira bare
+          - source: homeric-hymns
+            passage: "2.160–165"
+            volume: hesiod-hymns
+            pages: [357]
+            quotes:
+              - text: tell Metaneira, our deep-bosomed mother
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:13d589e4d5135c4f
+      - id: nurse-4
+        text:
+          en: By day Demeter anoints the child with ambrosia, and by night she hides him in the fire.
+        cites:
+          - source: homeric-hymns
+            passage: "2.235–240"
+            volume: hesiod-hymns
+            pages: [361, 363]
+            quotes:
+              - text: by day rich-crowned Demeter would anoint him with
+                page: 361
+              - text: ambrosia as if he were the offspring of a god
+                page: 363
+              - text: But at night she would hide him like a brand in the heart of the fire, unknown to his dear parents.
+                page: 363
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:07ef3822b469f96b
+      - id: nurse-5
+        text:
+          en: "She would have made him immortal, but Metaneira keeps watch by night, sees him in the fire and cries out."
+        cites:
+          - source: homeric-hymns
+            passage: "2.242–249"
+            volume: hesiod-hymns
+            pages: [363]
+            quotes:
+              - text: And she would have made him deathless and unageing, had not well-girded Metaneira in her heedlessness kept watch by night
+              - text: because she feared for her son and was greatly distraught in her heart; so she lamented
+              - text: Demophoon, my son, the strange woman buries you deep in fire
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:86d6f6de5e0c1828
+      - id: nurse-6
+        text:
+          en: "In anger Demeter snatches the boy from the fire and says that he can no longer escape death."
+        cites:
+          - source: homeric-hymns
+            passage: "2.250–262"
+            volume: hesiod-hymns
+            pages: [363]
+            quotes:
+              - text: lovely-crowned Demeter, heard her, and was wroth with her
+              - text: she snatched from the fire the dear son whom Metaneira had born
+              - text: but now he can in no way escape death and the fates
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:ea74f381f08d5ae0
+      - id: nurse-7
+        text:
+          en: She says who she is and tells the people to build her a great temple.
+        cites:
+          - source: homeric-hymns
+            passage: "2.268–272"
+            volume: hesiod-hymns
+            pages: [365]
+            quotes:
+              - text: Lo! Iam that Demeter who has share of honour and is the greatest help and cause of joy to the undying gods and mortal men.
+                shown:
+                  en:
+                    text: Lo! I am that Demeter who has share of honour and is the greatest help and cause of joy to the undying gods and mortal men.
+              - text: let all the people build me a great temple and an altar below it
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:9c13372f86a7abee
+      - id: nurse-8
+        text:
+          en: "Then she puts off old age, and light from her body fills the house."
+        cites:
+          - source: homeric-hymns
+            passage: "2.275–281"
+            volume: hesiod-hymns
+            pages: [365]
+            quotes:
+              - text: thrusting old age away from her
+              - text: from the divine body of the goddess a light shone afar
+              - text: so that the strong house was filled with brightness as with lightning
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:a80569ae579fd613
+  - id: famine
+    title:
+      en: The year without grain
+    claims:
+      - id: famine-1
+        text:
+          en: "Demeter stays in the new temple, apart from all the gods, and longs for her daughter."
+        cites:
+          - source: homeric-hymns
+            passage: "2.296–304"
+            volume: hesiod-hymns
+            pages: [367]
+            quotes:
+              - text: temple for rich-haired Demeter
+              - text: Now when they had finished building
+              - text: But golden-haired Demeter sat there apart from all the blessed gods and stayed, wasting with yearning for her deep-bosomed daughter
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:42662b1c4f54decc
+      - id: famine-2
+        text:
+          en: She brings a cruel year upon mankind and keeps the seed hidden in the ground.
+        cites:
+          - source: homeric-hymns
+            passage: "2.305–307"
+            volume: hesiod-hymns
+            pages: [367]
+            quotes:
+              - text: "Then she caused a most dreadful and cruel year for mankind over the all-nourishing earth: the ground would not make the seed sprout, for rich-crowned Demeter kept it hid."
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:c245e9d87cd1d887
+      - id: famine-3
+        text:
+          en: Hunger would have destroyed the human race and robbed the gods of their sacrifices, had Zeus not noticed.
+        cites:
+          - source: homeric-hymns
+            passage: "2.310–313"
+            volume: hesiod-hymns
+            pages: [367]
+            quotes:
+              - text: So she would have destroyed the whole race of man with cruel famine and have robbed them who dwell on Olympus of their glorious right of gifts and sacrifices, had not Zeus perceived and marked this in his heart.
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:8f6a1c24cae759e5
+      - id: famine-4
+        text:
+          en: "He sends golden-winged Iris to call Demeter back, and then all the other gods, one after another."
+        cites:
+          - source: homeric-hymns
+            passage: "2.313–328"
+            volume: hesiod-hymns
+            pages: [367, 369]
+            quotes:
+              - text: First he sent golden-winged Iris to call rich-haired Demeter
+                page: 367
+              - text: "Then again the father sent forth all the blessed and eternal gods besides: and they came, one after the other"
+                page: 369
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:db6c2d1f3ae2a1d6
+      - id: famine-5
+        text:
+          en: "She vows not to set foot on [[glossary:olympus|Olympus]] or let fruit grow until she sees her daughter."
+        cites:
+          - source: homeric-hymns
+            passage: "2.324–333"
+            volume: hesiod-hymns
+            pages: [369]
+            quotes:
+              - text: But Demeter’s heart was not moved
+              - text: she vowed that she would never set foot on fragrant Olympus nor let fruit spring out of the ground, until she beheld with her eyes her own fair-faced daughter
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:a262407a0d094b31
+  - id: return
+    title:
+      en: The return of Persephone
+    claims:
+      - id: return-1
+        text:
+          en: "Zeus now has [[hermes|Hermes]] fetch Persephone from below, and a chariot brings her to her mother’s temple."
+        cites:
+          - source: homeric-hymns
+            passage: "2.334–341"
+            volume: hesiod-hymns
+            pages: [369]
+            quotes:
+              - text: Now when all-seeing Zeus the loud-thunderer heard this, he sent the Slayer of Argus
+              - text: he might lead forth chaste Persephone to the light from the misty gloom
+              - text: And Hermes obeyed
+          - source: homeric-hymns
+            passage: "2.377–389"
+            volume: hesiod-hymns
+            pages: [373]
+            quotes:
+              - text: And Hermes brought them to the place where rich-crowned Demeter was staying and checked them before her fragrant temple
+              - text: left the chariot and horses, and leaped down to run to her
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:0a6d1c8def3c3705
+      - id: return-2
+        text:
+          en: Demeter rushes out, and mother and daughter embrace.
+        cites:
+          - source: homeric-hymns
+            passage: "2.384–389"
+            volume: hesiod-hymns
+            pages: [373]
+            quotes:
+              - text: where rich-crowned Demeter was staying
+              - text: she rushed forth as does a Maenad
+              - text: falling upon her neck, embraced her
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:36f160c67bcdc115
+      - id: return-3
+        text:
+          en: "If Persephone has eaten anything below, her mother says, she must spend a third part of every year there."
+        cites:
+          - source: homeric-hymns
+            passage: "2.387–400"
+            volume: hesiod-hymns
+            pages: [373]
+            quotes:
+              - text: while Persephone on the other side, when she saw her mother’s sweet eyes
+              - text: But while Demeter was still holding her dear child in her arms
+              - text: but if you have tasted food, you must go back again beneath the secret places of the earth, there to dwell a third part of the seasons every year
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:a6fa33bdd266ff30
+      - id: return-4
+        text:
+          en: "When the flowers of spring bloom, Demeter adds, her daughter will come up again."
+        cites:
+          - source: homeric-hymns
+            passage: "2.390–403"
+            volume: hesiod-hymns
+            pages: [373]
+            quotes:
+              - text: But while Demeter was still holding her dear child in her arms
+              - text: But when the earth shall bloom with the fragrant flowers of spring in every kind, then from the realm of darkness and gloom thou shalt come up once more
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:dc8d018928a64072
+      - id: return-5
+        text:
+          en: Persephone has indeed tasted a pomegranate seed that Hades gave her.
+        cites:
+          - source: homeric-hymns
+            passage: "2.347–374"
+            volume: hesiod-hymns
+            pages: [371]
+            quotes:
+              - text: Dark-haired Hades, ruler over the departed
+              - text: Aidoneus, ruler over the dead, smiled grimly and obeyed
+              - text: When he said this, wise Persephone was filled with joy
+              - text: secretly gave her sweet pomegranate seed to eat
+          - source: homeric-hymns
+            passage: "2.411–413"
+            volume: hesiod-hymns
+            pages: [375]
+            quotes:
+              - text: a pomegranate seed, and forced me to taste against my will
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:3f445499dd4dea25
+      - id: return-6
+        text:
+          en: "Zeus agrees to this division of the year and sends Rhea, Demeter’s mother, to bring her back to the gods."
+        cites:
+          - source: homeric-hymns
+            passage: "2.441–447"
+            volume: hesiod-hymns
+            pages: [377]
+            quotes:
+              - text: rich-haired- Rhea, to bring dark-cloaked Demeter to join the families of the gods
+              - text: agreed that her daughter should go down for the third part of the circling year to darkness and gloom
+          - source: homeric-hymns
+            passage: "2.459–461"
+            volume: hesiod-hymns
+            pages: [377]
+            quotes:
+              - text: bright-coiffed Rhea said to Demeter
+              - text: Come, my daughter; for far-seeing Zeus the
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:05bcbb357bf49dbd
+      - id: return-7
+        text:
+          en: "Demeter makes fruit spring up at once, and the whole earth is laden with leaves and flowers."
+        cites:
+          - source: homeric-hymns
+            passage: "2.470–473"
+            volume: hesiod-hymns
+            pages: [379]
+            quotes:
+              - text: rich-crowned Demeter did not refuse but straightway made fruit to spring up from the rich lands, so that the whole wide earth was laden with leaves and flowers
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:a5bc836b7060dbb7
+  - id: mysteries
+    title:
+      en: Her mysteries and her grain
+    claims:
+      - id: mysteries-1
+        text:
+          en: "Demeter then teaches her mysteries to Celeus, Triptolemus and other kings."
+        cites:
+          - source: homeric-hymns
+            passage: "2.470–477"
+            volume: hesiod-hymns
+            pages: [379]
+            quotes:
+              - text: rich-crowned Demeter did not refuse
+              - text: to the kings who deal justice, Triptolemus and Diocles, the horse-driver, and to doughty Eumolpus and Celeus, leader of the people, she showed the conduct of her rites and taught them all her mysteries
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:619709a71677c077
+      - id: mysteries-2
+        text:
+          en: Nobody may pry into them or speak of them.
+        cites:
+          - source: homeric-hymns
+            passage: "2.476–479"
+            volume: hesiod-hymns
+            pages: [379]
+            quotes:
+              - text: awful mysteries which no one may in any way transgress or pry into or utter
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:05ceeda0d5688413
+      - id: mysteries-3
+        text:
+          en: "In the *Homeric Hymn to Demeter*, the uninitiated have no such good lot after death as those who have seen the mysteries."
+        cites:
+          - source: homeric-hymns
+            passage: "2.480–482"
+            volume: hesiod-hymns
+            pages: [379]
+            quotes:
+              - text: Happy is he among men upon earth who has seen these mysteries; but he who is uninitiate and who has no part in them, never has lot of like good things once he is dead
+                shown:
+                  en: {}
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:3c0d3ab43fa4af35
+      - id: mysteries-4
+        text:
+          en: "In Apollodorus, Demeter gives Triptolemus, the elder child of Metaneira, wheat and a chariot of winged dragons."
+        cites:
+          - source: apollodorus
+            work: library
+            passage: "1.5.1–2"
+            volume: apollodorus-1
+            pages: [101, 103]
+            quotes:
+              - text: Demeter received it to nurse
+                page: 101
+              - text: But for Triptolemus, the elder of Metanira’s children, she made a chariot of winged dragons, and gave him wheat
+                page: 103
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:e56325f14ede0bca
+      - id: mysteries-5
+        text:
+          en: Carried through the sky, he sows the whole inhabited earth.
+        cites:
+          - source: apollodorus
+            work: library
+            passage: "1.5.2"
+            volume: apollodorus-1
+            pages: [103]
+            quotes:
+              - text: But for Triptolemus
+              - text: gave him wheat, with which, wafted through the sky, he sowed the whole inhabited earth
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:3a4de0652593b776
+      - id: mysteries-6
+        text:
+          en: "Hesiod tells the farmer to pray to her for heavy grain when he begins to plough."
+        cites:
+          - source: hesiod
+            work: works-and-days
+            passage: "465–469"
+            volume: hesiod-hymns
+            pages: [93]
+            quotes:
+              - text: Pray to Zeus of the Earth and to pure Demeter to make Demeter’s holy grain sound and heavy, when first you begin
+              - text: when you hold in your hand the end of the plough-tail
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:332fa48a7969049a
+      - id: mysteries-7
+        text:
+          en: "According to Smith’s *Dictionary*, the Thesmophoria and the Eleusinia were the chief of her many festivals."
+        cites:
+          - source: smith
+            passage: Demeter
+            volume: smith-1
+            pages: [979]
+            quotes:
+              - text: festivals celebrated in her honour, the Thesmopboria and Eleusinia were the principal ones.
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:79cd1d8b23be68a9
+  - id: iasion
+    title:
+      en: Iasion, Plutus and Arion
+    claims:
+      - id: iasion-1
+        text:
+          en: In Crete Demeter is joined in love with the hero Iasion in a field ploughed three times.
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: "969–971"
+            volume: hesiod-hymns
+            pages: [207]
+            quotes:
+              - text: Demeter, bright goddess, was joined in sweet love with the hero Iasion in a thrice-ploughed fallow in the rich land of Crete
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:2fda11f468fe9fd9
+      - id: iasion-2
+        text:
+          en: "She bears Plutus, a kindly god who makes rich the man into whose hands he comes."
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: "969–974"
+            volume: hesiod-hymns
+            pages: [207]
+            quotes:
+              - text: Demeter, bright goddess
+              - text: bare Plutus, a kindly god who goes everywhere over land
+              - text: into whose hands he comes he makes rich, bestowing great wealth upon him
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:2357494bf7c7d7e6
+      - id: iasion-3
+        text:
+          en: "In the *Odyssey*, the goddess Calypso says that Zeus killed Iasion with his thunderbolt when he learned of it."
+        cites:
+          - source: odyssey
+            passage: "5.116–128"
+            volume: odyssey-1
+            pages: [203]
+            quotes:
+              - text: Calypso, the beautiful goddess, shuddered, and she spoke
+              - text: when fair-tressed Demeter, yielding to her passion, lay in love with lasion in the thrice-ploughed fallow land, Zeus was not long without knowledge thereof, but smote him with his bright thunder-bolt and slew him
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:2d689fd96fb2ac04
+      - id: iasion-4
+        text:
+          en: "Apollodorus names another child of hers, the horse Arion, whose father is [[poseidon|Poseidon]]."
+        cites:
+          - source: apollodorus
+            work: library
+            passage: "3.6.8"
+            volume: apollodorus-1
+            pages: [439]
+            quotes:
+              - text: Adrastus alone was saved by his horse Arion. That horse Poseidon begot on Demeter
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:7cbda472b99ff5be
+
+variants:
+  - id: v-styx
+    of: child-persephone
+    title:
+      en: Another mother of Persephone
+    claims:
+      - id: v-styx-1
+        text:
+          en: "Apollodorus says in one place that Zeus had Persephone by Styx, but in another he calls Demeter’s lost daughter Persephone."
+        cites:
+          - source: apollodorus
+            work: library
+            passage: "1.3.1"
+            volume: apollodorus-1
+            pages: [79, 81]
+            quotes:
+              - text: Now Zeus wedded Hera
+                page: 79
+              - text: by Styx he had Persephone
+                page: 81
+          - source: apollodorus
+            work: library
+            passage: "1.5.1–3"
+            volume: apollodorus-1
+            pages: [99, 101, 103]
+            quotes:
+              - text: Pluto fell in love with Persephone and with the help of Zeus carried her off secretly. But Demeter went about seeking her all over the earth
+                page: 99
+              - text: But when Zeus ordered Pluto to send up the Maid, Pluto gave her a seed of a pomegranate to eat, in order that she might not tarry long with her mother
+                page: 103
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:630b4bf78422a6d8
+  - id: v-iasion
+    of: iasion-1
+    title:
+      en: Iasion as an attacker
+    claims:
+      - id: v-iasion-1
+        text:
+          en: "In Apollodorus, Iasion is killed by a thunderbolt when he tries to defile the goddess."
+        cites:
+          - source: apollodorus
+            work: library
+            passage: "3.12.1"
+            volume: apollodorus-2
+            pages: [47]
+            quotes:
+              - text: Now Iasion loved Demeter, and in an attempt to defile the goddess he was killed by a thunderbolt
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:6acbb74c062fe595
+        flags:
+          - note: "“Defile” is Frazer’s word; the Greek on the facing page (scan page 46) has θέλων καταισχῦναι, “wishing to dishonour”. Neither says in so many words that force is meant. Name the act as an attempted rape, or keep the translator’s word? Recommended: keep the word of the edition, which neither softens nor sharpens the passage (guide, section 6)."
+            by: drafter
+            date: 2026-12-24
+            status: resolved
+            answer: "The word of the edition is kept (standing rule of the owner, 2026-12-24)."
+  - id: v-hermion
+    of: search-7
+    title:
+      en: Who tells Demeter
+    claims:
+      - id: v-hermion-1
+        text:
+          en: "In Apollodorus, Demeter learns from the people of Hermion that Hades has carried off her daughter."
+        cites:
+          - source: apollodorus
+            work: library
+            passage: "1.5.1"
+            volume: apollodorus-1
+            pages: [99]
+            quotes:
+              - text: Pluto fell in love with Persephone and with the help of Zeus carried her off secretly. But Demeter went about seeking her all over the earth
+              - text: learning from the people of Hermion that Pluto had carried her off
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:782cc9d0effc131f
+  - id: v-demophon
+    of: nurse-6
+    title:
+      en: The end of the child
+    claims:
+      - id: v-demophon-1
+        text:
+          en: "In Apollodorus, the child dies in the fire when a woman named Praxithea finds him there and cries out."
+        cites:
+          - source: apollodorus
+            work: library
+            passage: "1.5.1"
+            volume: apollodorus-1
+            pages: [101, 103]
+            quotes:
+              - text: Demeter received it to nurse
+                page: 101
+              - text: Praxithea watched, and discovering him buried in the fire she cried out; wherefore the babe was consumed by the fire
+                page: 103
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:280ff31e3f29bb5d
+checked:
+  en:
+    date: 2026-12-24
+    fingerprint: sha256:dad57ac9c709f0b16846872c12e7ed965b6289ea278e3a49c0f22130353f29f5
+approvals:
+  en:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:dad57ac9c709f0b16846872c12e7ed965b6289ea278e3a49c0f22130353f29f5

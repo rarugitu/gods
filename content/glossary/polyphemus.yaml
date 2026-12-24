@@ -1,0 +1,86 @@
+id: polyphemus
+kind: being
+term:
+  en: Polyphemus
+pantheons:
+  - greek
+claims:
+  - id: g1
+    text:
+      en: Polyphemus is the mightiest of the [[glossary:cyclopes|Cyclopes]] and a son of [[greek/poseidon|Poseidon]] and the nymph Thoosa.
+    cites:
+      - source: odyssey
+        passage: "1.70–73"
+        volume: odyssey-1
+        pages: [33]
+        quotes:
+          - text: "even the godlike Polyphemus, whose might is greatest among all the Cyclopes"
+          - text: "the nymph Thoosa bore him, daughter of Phorcys"
+          - text: "lay with Poseidon"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:8e9566fe1b17f61b
+  - id: g2
+    text:
+      en: Apollodorus describes him as a huge, wild man-eater with one eye on his forehead.
+    cites:
+      - source: apollodorus
+        work: epitome
+        passage: "7.4"
+        volume: apollodorus-2
+        pages: [295]
+        quotes:
+          - text: "Now the cave belonged to Polyphemus, who was a son of Poseidon"
+          - text: "huge, wild, cannibal man, with one eye on his forehead"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:5e4409081589a345
+  - id: g3
+    text:
+      en: "[[glossary:odysseus|Odysseus]], some of whose comrades he has eaten, blinds him."
+    cites:
+      - source: odyssey
+        passage: "1.68–70"
+        volume: odyssey-1
+        pages: [31, 33]
+        quotes:
+          - text: "because of the Cyclops, whom Odysseus blinded of"
+            page: 31
+          - text: "even the godlike Polyphemus"
+            page: 33
+      - source: apollodorus
+        work: epitome
+        passage: "7.4"
+        volume: apollodorus-2
+        pages: [293, 295]
+        quotes:
+          - text: "with a single ship, and landed with twelve companions"
+            page: 293
+          - text: "Now the cave belonged to Polyphemus"
+            page: 295
+          - text: "perceiving the men he ate some of"
+            page: 295
+          - text: "But Ulysses gave him of Maro’s wine to drink"
+            page: 295
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:9d0b9cebb6589650
+    flags:
+      - note: "“Whose comrades he meant to devour” follows the words of Odyssey 9.475–476, but a reader will take it that he did not do so. The next lines (477–479) say that he “didst not shrink from eating thy guests”, and Apollodorus, Epitome 7.4, says “he ate some of them”. That softens the story (guide, section 6). Recommended: “[[glossary:odysseus|Odysseus]], some of whose comrades he has eaten, blinds him.”, with Epitome 7.4 cited in place of Odyssey 9.475–476."
+        by: checker
+        date: 2026-12-24
+        status: resolved
+        answer: "The recommended wording is taken, with Epitome 7.4 in place of Odyssey 9.475–476 (standing rule of the owner, 2026-12-24)."
+checked:
+  en:
+    date: 2026-12-24
+    fingerprint: sha256:75685d4bb61dcab7497c1294d65ae785318863cec7d691ff4bd7297765b229e7
+approvals:
+  en:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:75685d4bb61dcab7497c1294d65ae785318863cec7d691ff4bd7297765b229e7
+    with: greek/poseidon

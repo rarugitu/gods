@@ -1,0 +1,1292 @@
+id: hades
+pantheon: greek
+type: god
+name:
+  en: Hades
+original:
+  text: ᾍδης
+  lang: grc
+otherNames:
+  - text: Pluto
+    lang: en
+  - text: Aidoneus
+    lang: en
+  - text: Pluton
+    lang: pl
+domains:
+  - domain: underworld
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "767–769"
+        volume: hesiod-hymns
+        pages: [191]
+        quotes:
+          - text: There, in front, stand the echoing halls of the god of the lower-world, strong Hades
+      - source: smith
+        passage: Hades
+        volume: smith-2
+        pages: [333]
+        quotes:
+          - text: Being the king of the lower world
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:c812f56e2cb12dc5
+  - domain: dead
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "850"
+        volume: hesiod-hymns
+        pages: [197]
+        quotes:
+          - text: Hades trembled where he rules over the dead below
+      - source: iliad
+        passage: "15.187–188"
+        volume: iliad-2
+        pages: [131]
+        quotes:
+          - text: the third is Hades, that is lord of the dead below
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:a02750ccef619d65
+  - domain: wealth
+    cites:
+      - source: smith
+        passage: Hades
+        volume: smith-2
+        pages: [332, 333]
+        quotes:
+          - text: observes that people preferred calling him Pluton (the giver of wealth) to pronouncing the dreaded name of Hades
+            page: 332
+          - text: he is the possessor and giver of all the metals contained in the earth, and hence his name Pluton.
+            page: 333
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:20dd72471917fe0e
+symbols:
+  - id: cerberus
+    name: { en: Cerberus }
+    ref: glossary:cerberus
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "310–312"
+        volume: hesiod-hymns
+        pages: [157, 159]
+        quotes:
+          - text: Cerberus who eats raw flesh, the brazen-
+            page: 157
+          - text: voiced hound of Hades, fifty-headed, relentless and strong
+            page: 159
+      - source: smith
+        passage: Hades
+        volume: smith-2
+        pages: [333]
+        quotes:
+          - text: His ordinary attributes are the key of Hades and Cerberus.
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:e138c2c30b606dfc
+  - id: cap
+    name: { en: cap of invisibility }
+    cites:
+      - source: iliad
+        passage: "5.844–845"
+        volume: iliad-1
+        pages: [283]
+        quotes:
+          - text: Athene put on the cap of Hades, to the end that mighty Ares should not see her
+      - source: apollodorus
+        work: library
+        passage: "2.4.2"
+        volume: apollodorus-1
+        pages: [223]
+        quotes:
+          - text: They had also the cap of Hades
+          - text: put the cap on his head. Wearing it, he saw whom he pleased, but was not seen by others
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:ab0cae9e61e6e53f
+  - id: chariot
+    name: { en: golden chariot }
+    cites:
+      - source: homeric-hymns
+        passage: "2.347–376"
+        volume: hesiod-hymns
+        pages: [371]
+        quotes:
+          - text: Dark-haired Hades, ruler over the departed
+          - text: Aidoneus, ruler over the dead, smiled grimly and obeyed
+          - text: Then Aidoneus the Ruler of Many openly got ready his deathless horses beneath the golden chariot.
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:4c0d17b2f253741b
+  - id: key
+    name: { en: key }
+    cites:
+      - source: smith
+        passage: Hades
+        volume: smith-2
+        pages: [333]
+        quotes:
+          - text: His ordinary attributes are the key of Hades and Cerberus.
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:80457334bd126e6f
+relatives:
+  - id: parent-cronos
+    kind: parent
+    name: { en: Cronos }
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "453–458"
+        volume: hesiod-hymns
+        pages: [169]
+        quotes:
+          - text: But Rhea was subject in love to Cronos and bare
+          - text: Hera and strong Hades, pitiless in heart, who dwells under the earth
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:3b184644a9c9df73
+  - id: parent-rhea
+    kind: parent
+    name: { en: Rhea }
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "453–458"
+        volume: hesiod-hymns
+        pages: [169]
+        quotes:
+          - text: But Rhea was subject in love to Cronos and bare
+          - text: Hera and strong Hades, pitiless in heart, who dwells under the earth
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:55cc491474dc6fcb
+  - id: sibling-hestia
+    kind: sibling
+    name: { en: Hestia }
+    ref: hestia
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "453–458"
+        volume: hesiod-hymns
+        pages: [169]
+        quotes:
+          - text: But Rhea was subject in love to Cronos and bare
+          - text: splendid children, Hestia
+          - text: Hera and strong Hades, pitiless in heart, who dwells under the earth
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:42b9b83d4e294944
+  - id: sibling-demeter
+    kind: sibling
+    name: { en: Demeter }
+    ref: demeter
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "453–458"
+        volume: hesiod-hymns
+        pages: [169]
+        quotes:
+          - text: But Rhea was subject in love to Cronos and bare
+          - text: Demeter, and gold-shod
+          - text: Hera and strong Hades, pitiless in heart, who dwells under the earth
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:b06176e8327ef7b6
+  - id: sibling-hera
+    kind: sibling
+    name: { en: Hera }
+    ref: hera
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "453–458"
+        volume: hesiod-hymns
+        pages: [169]
+        quotes:
+          - text: But Rhea was subject in love to Cronos and bare
+          - text: Hera and strong Hades, pitiless in heart, who dwells under the earth
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:a088c84bbcc3ecbd
+  - id: sibling-poseidon
+    kind: sibling
+    name: { en: Poseidon }
+    ref: poseidon
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "453–458"
+        volume: hesiod-hymns
+        pages: [169]
+        quotes:
+          - text: But Rhea was subject in love to Cronos and bare
+          - text: Hera and strong Hades, pitiless in heart, who dwells under the earth, and the loud-crashing Earth-Shaker
+      - source: iliad
+        passage: "15.184–205"
+        volume: iliad-2
+        pages: [131]
+        quotes:
+          - text: For three brethren are we, begotten of Cronos, and born of Rhea,—Zeus, and myself, and the third is Hades, that is lord of the dead below
+          - text: Then answered her again Poseidon, the Shaker of Earth
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:806cedb7117713c0
+  - id: sibling-zeus
+    kind: sibling
+    name: { en: Zeus }
+    ref: zeus
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "453–458"
+        volume: hesiod-hymns
+        pages: [169]
+        quotes:
+          - text: But Rhea was subject in love to Cronos and bare
+          - text: Hera and strong Hades, pitiless in heart, who dwells under the earth
+          - text: and wise Zeus, father of gods and men
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:2d96031421809fae
+  - id: consort-persephone
+    kind: consort
+    name: { en: Persephone }
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "912–914"
+        volume: hesiod-hymns
+        pages: [201]
+        quotes:
+          - text: she bare white-armed Persephone whom Aidoneus carried off from her mother; but wise Zeus gave her to him
+      - source: homeric-hymns
+        passage: "2.77–87"
+        volume: hesiod-hymns
+        pages: [351]
+        quotes:
+          - text: only cloud-gathering Zeus who gave her to Hades, her father’s brother, to be called his buxom wife
+          - text: Aidoneus, the Ruler of Many, is no unfitting husband
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:f45e1884b16623d5
+image: hades-woodcut-chicago
+
+summary:
+  - id: s1
+    text:
+      en: Hades is the god of the lower world and the lord of the dead.
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "767–769"
+        volume: hesiod-hymns
+        pages: [191]
+        quotes:
+          - text: the echoing halls of the god of the lower-world, strong Hades
+      - source: iliad
+        passage: "15.187–188"
+        volume: iliad-2
+        pages: [131]
+        quotes:
+          - text: the third is Hades, that is lord of the dead below
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:8e0c7335675cb09e
+  - id: s2
+    text:
+      en: "He is a son of Cronos and Rhea and a brother of [[zeus|Zeus]] and [[poseidon|Poseidon]]."
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "453–458"
+        volume: hesiod-hymns
+        pages: [169]
+        quotes:
+          - text: But Rhea was subject in love to Cronos and bare
+          - text: Hera and strong Hades, pitiless in heart, who dwells under the earth, and the loud-crashing Earth-Shaker
+          - text: and wise Zeus, father of gods and men
+      - source: iliad
+        passage: "15.184–205"
+        volume: iliad-2
+        pages: [131]
+        quotes:
+          - text: For three brethren are we, begotten of Cronos, and born of Rhea,—Zeus, and myself, and the third is Hades, that is lord of the dead below
+          - text: Then answered her again Poseidon, the Shaker of Earth
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:d443875a7888980c
+  - id: s3
+    text:
+      en: A fearful hound guards his house and lets nobody out again.
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "767–774"
+        volume: hesiod-hymns
+        pages: [191]
+        quotes:
+          - text: the echoing halls of the god of the lower-world, strong Hades, and of awful Persephone. A fearful hound guards the house in front
+          - text: but suffers them not to go out back again
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:82668cefa77badd3
+  - id: s4
+    text:
+      en: "He carries off Persephone, the daughter of Zeus and [[demeter|Demeter]], and she becomes his wife."
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "912–914"
+        volume: hesiod-hymns
+        pages: [201]
+        quotes:
+          - text: Also he came to the bed of all-nourishing Demeter, and she bare white-armed Persephone whom Aidoneus carried off from her mother; but wise Zeus gave her to him
+      - source: homeric-hymns
+        passage: "2.77–87"
+        volume: hesiod-hymns
+        pages: [351]
+        quotes:
+          - text: only cloud-gathering Zeus who gave her to Hades, her father’s brother, to be called his buxom wife
+          - text: And Hades seized her
+          - text: Aidoneus, the Ruler of Many, is no unfitting husband
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:88ffc2ba7c8d283c
+  - id: s5
+    text:
+      en: She spends a third of every year with him below and the rest of it with the other gods.
+    cites:
+      - source: homeric-hymns
+        passage: "2.445–447"
+        volume: hesiod-hymns
+        pages: [377]
+        quotes:
+          - text: her daughter should go down for the third part of the circling year to darkness and gloom, but for the two parts should live with her mother and the other deathless gods
+      - source: apollodorus
+        work: library
+        passage: "1.5.3"
+        volume: apollodorus-1
+        pages: [105]
+        quotes:
+          - text: But Persephone was compelled to remain a third of every year with Pluto and the rest of the time with the gods
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:c9dbde04aef5595d
+
+myths:
+  - id: share
+    title:
+      en: The sons of Cronos
+    claims:
+      - id: share-1
+        text:
+          en: Hades is one of the children whom Cronos swallows as soon as they are born.
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: "453–460"
+            volume: hesiod-hymns
+            pages: [169]
+            quotes:
+              - text: But Rhea was subject in love to Cronos and bare
+              - text: Hera and strong Hades, pitiless in heart, who dwells under the earth
+              - text: These great Cronos swallowed as each came forth from the womb
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:1f8be694bcaf6f89
+      - id: share-2
+        text:
+          en: Cronos has learned that a son of his own is destined to overcome him.
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: "459–465"
+            volume: hesiod-hymns
+            pages: [169]
+            quotes:
+              - text: These great Cronos swallowed
+              - text: he learned from Earth and starry Heaven that he was destined to be overcome by his own son
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:3b26ac3a90ecf00c
+      - id: share-3
+        text:
+          en: "Years later Cronos, vanquished by his son [[zeus|Zeus]], brings his children up again."
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: "493–498"
+            volume: hesiod-hymns
+            pages: [171]
+            quotes:
+              - text: And as the years rolled on, great Cronos the wily
+              - text: brought up again his offspring, vanquished by the arts and might of his own son
+              - text: And Zeus set it fast in the wide-pathed earth
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:4a7deecbc192f34f
+      - id: share-4
+        text:
+          en: "The gods whom Rhea bore to Cronos then make war on the [[glossary:titans|Titans]] for ten full years."
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: "629–636"
+            volume: hesiod-hymns
+            pages: [181]
+            quotes:
+              - text: from high Othrys, but the gods, givers of good, whom rich-haired Rhea bare in union with Cronos, from Olympus
+              - text: were fighting continually with one another at that time for ten full years
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:5cca932ec4fbd451
+      - id: share-5
+        text:
+          en: "In Apollodorus, the [[glossary:cyclopes|Cyclopes]] arm Hades with a helmet, Zeus with the thunderbolt and Poseidon with a [[glossary:trident|trident]]."
+        cites:
+          - source: apollodorus
+            work: library
+            passage: "1.2.1"
+            volume: apollodorus-1
+            pages: [75]
+            quotes:
+              - text: And the Cyclopes then gave Zeus thunder and lightning and a thunderbolt
+              - text: on Pluto they bestowed a helmet and on Poseidon a trident. Armed with these weapons the gods overcame the Titans
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:22624bfe96a7cb0d
+      - id: share-6
+        text:
+          en: "When the war with the Titans is settled, Zeus divides their honours among the gods."
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: "881–885"
+            volume: hesiod-hymns
+            pages: [199]
+            quotes:
+              - text: the Titans, they pressed far-seeing Olympian Zeus to reign and to rule over them, by Earth’s prompting. So he divided their dignities amongst them
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:4962d5c3344b9d86
+        flags:
+          - note: "How did Hades come by the lower world? Hesiod, the highest-ranked source, has Zeus divide the honours himself (Theogony 881–885) and does not say what Hades receives; the Iliad and Apollodorus tell of lots. The finished page of Zeus gives Hesiod as the main version and the lots as a variant. Do the same here, although the lots are the better-known story? Recommended: yes, so that the pages agree and rank decides (guide, section 7)."
+            by: drafter
+            date: 2026-12-24
+            status: resolved
+            answer: "Yes: Hesiod gives the main version and the lots are a variant, as on the page of Zeus (standing rule of the owner, 2026-12-24)."
+      - id: share-7
+        text:
+          en: "In the *Homeric Hymn to Demeter*, Helios, who watches over gods and men, says that Hades received a third share at the first division."
+        cites:
+          - source: homeric-hymns
+            passage: "2.62–87"
+            volume: hesiod-hymns
+            pages: [349, 351]
+            quotes:
+              - text: they came to Helios, who is watchman of both gods and men
+                page: 349
+              - text: only cloud-gathering Zeus who gave her to Hades
+                page: 351
+              - text: Aidoneus, the Ruler of Many, is no unfitting husband
+                page: 351
+              - text: he has that third share which he received when division was made at the first, and is appointed lord of those among whom he dwells
+                page: 351
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:9b2450e0fdc36302
+        flags:
+          - note: "The citation is too narrow for its first quote, which stands in line 62. Recommended: cite the hymn 2.62–87."
+            by: checker
+            date: 2026-12-24
+            status: resolved
+            answer: "The hymn is cited as 2.62–87 (standing rule of the owner, 2026-12-24)."
+  - id: house
+    title:
+      en: The house below the earth
+    claims:
+      - id: house-1
+        text:
+          en: Hades dwells under the earth in echoing halls that are also the halls of Persephone.
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: "455–456"
+            volume: hesiod-hymns
+            pages: [169]
+            quotes:
+              - text: strong Hades, pitiless in heart, who dwells under the earth
+          - source: hesiod
+            work: theogony
+            passage: "767–769"
+            volume: hesiod-hymns
+            pages: [191]
+            quotes:
+              - text: There, in front, stand the echoing halls of the god of the lower-world, strong Hades, and of awful Persephone
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:1e74ff61d7323785
+      - id: house-2
+        text:
+          en: The hound at the gates fawns on those who go in but devours anyone he catches going out.
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: "769–774"
+            volume: hesiod-hymns
+            pages: [191]
+            quotes:
+              - text: A fearful hound guards the house in front
+              - text: On those who go in he fawns with his tail and both his ears
+              - text: keeps watch and devours whomsoever he catches going out of the gates of strong Hades and awful Persephone
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:a554737140daaee9
+      - id: house-3
+        text:
+          en: "Elsewhere in the *Theogony*, the hound of Hades is called [[glossary:cerberus|Cerberus]]."
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: "310–312"
+            volume: hesiod-hymns
+            pages: [157, 159]
+            quotes:
+              - text: Cerberus who eats raw flesh, the brazen-
+                page: 157
+              - text: voiced hound of Hades, fifty-headed, relentless and strong
+                page: 159
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:38b0824c30350990
+      - id: house-4
+        text:
+          en: "In the *Odyssey*, the goddess Circe says that the house of Hades lies beyond the stream of Oceanus."
+        cites:
+          - source: odyssey
+            passage: "10.501–512"
+            volume: odyssey-1
+            pages: [403]
+            quotes:
+              - text: Circe, who will guide us on this journey
+              - text: the beautiful goddess straightway made answer
+              - text: when in thy ship thou hast now crossed the stream of Oceanus
+              - text: go thyself to the dank house of Hades
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:f4b91de6ada0db7e
+      - id: house-5
+        text:
+          en: "There Minos, a son of Zeus, sits with a golden sceptre and gives judgement to the dead."
+        cites:
+          - source: odyssey
+            passage: "11.568–571"
+            volume: odyssey-1
+            pages: [449]
+            quotes:
+              - text: There then I saw Minos, the glorious son of Zeus, golden sceptre in hand, giving judgment to the dead from his seat
+              - text: through the wide-gated house of Hades, and asked of him judgment
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:fc42d2c7d6493abf
+      - id: house-6
+        text:
+          en: "In the *Iliad*, Poseidon shakes the earth, and Hades cries out in fear that it will split open above him."
+        cites:
+          - source: iliad
+            passage: "20.57–65"
+            volume: iliad-2
+            pages: [385]
+            quotes:
+              - text: from beneath did Poseidon cause the vast earth to quake
+              - text: And seized with fear in the world below was Aidoneus, lord of the shades, and in fear leapt he from his throne and cried aloud
+                shown:
+                  en:
+                    text: And seized with fear in the world below was Aïdoneus, lord of the shades, and in fear leapt he from his throne and cried aloud
+              - text: lest above him the earth be cloven by Poseidon
+          - source: iliada
+            passage: "20.61–64"
+            volume: iliada-2
+            pages: [220]
+            quotes:
+              - text: |-
+                  Król pielcieł upadł z tronu, krzyknął zjęty ftrachem,
+                  Bał się, by Neptun ciężkim troyzęba zamachem,
+                  Nie wzruszył do samego gruntu zasad ziemnych,
+                  I nie odkrył tych siedlifk, czarnych, puftych, ciemnych,
+          - source: homeric-hymns
+            passage: "2.77–87"
+            volume: hesiod-hymns
+            pages: [351]
+            quotes:
+              - text: And Hades seized her
+              - text: Aidoneus, the Ruler of Many, is no unfitting husband
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:fa894ce83c2a7b0b
+      - id: house-7
+        text:
+          en: Then mortals and gods would see his dread, dank home, which even the gods loathe.
+        cites:
+          - source: iliad
+            passage: "20.61–65"
+            volume: iliad-2
+            pages: [385]
+            quotes:
+              - text: was Aidoneus, lord of the shades
+              - text: and his abode be made plain to view for mortals and immortals—the dread and dank abode, wherefor the very gods have loathing
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:0ba25f96fb347ed3
+  - id: taking
+    title:
+      en: The taking of Persephone
+    claims:
+      - id: taking-1
+        text:
+          en: Zeus gives his daughter Persephone to Hades as a wife.
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: "912–914"
+            volume: hesiod-hymns
+            pages: [201]
+            quotes:
+              - text: Also he came to the bed of all-nourishing Demeter, and she bare white-armed Persephone whom Aidoneus carried off from her mother; but wise Zeus gave her to him
+          - source: homeric-hymns
+            passage: "2.77–79"
+            volume: hesiod-hymns
+            pages: [351]
+            quotes:
+              - text: only cloud-gathering Zeus who gave her to Hades, her father’s brother, to be called his buxom wife
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:0801ff103c11ab0d
+        flags:
+          - note: "A higher-ranked passage says all that is missing here: Theogony 912–914, already cited at s4, gives Persephone as the child of Zeus and Demeter and says that Zeus gave her to Hades. Recommended: cite Theogony 912–914 first and the hymn 2.77–79 second, and drop the hymn 2.54–57."
+            by: checker
+            date: 2026-12-24
+            status: resolved
+            answer: "Theogony 912–914 is cited first and the hymn 2.77–79 second; the hymn 2.54–57 is dropped (standing rule of the owner, 2026-12-24)."
+      - id: taking-2
+        text:
+          en: "To please Hades, Earth makes a marvellous flower grow as a snare for the girl, a narcissus."
+        cites:
+          - source: homeric-hymns
+            passage: "2.2–11"
+            volume: hesiod-hymns
+            pages: [345]
+            quotes:
+              - text: Aidoneus rapt away, given to him by all-seeing Zeus
+              - text: the narcissus, which Earth made to grow at the will of Zeus and to please the Host of Many, to be a snare
+              - text: a marvellous, radiant flower
+          - source: homeric-hymns
+            passage: "2.79–87"
+            volume: hesiod-hymns
+            pages: [351]
+            quotes:
+              - text: And Hades seized her
+              - text: Aidoneus, the Ruler of Many, is no unfitting husband
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:6d6620ef10c00876
+      - id: taking-3
+        text:
+          en: "When she reaches for it, the ground opens and the god springs out with his immortal horses."
+        cites:
+          - source: homeric-hymns
+            passage: "2.15–18"
+            volume: hesiod-hymns
+            pages: [345, 347]
+            quotes:
+              - text: reached out with both hands to take the lovely toy
+                page: 345
+              - text: but the wide-pathed earth yawned there in the plain
+                page: 345
+              - text: of Nysa, and the lord, Host of Many, with his
+                page: 347
+              - text: horses sprang out upon her—the Son of Cronos
+                page: 347
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:152ce2b502822100
+      - id: taking-4
+        text:
+          en: "He takes her on his golden chariot against her will, while she cries out to her father."
+        cites:
+          - source: homeric-hymns
+            passage: "2.19–32"
+            volume: hesiod-hymns
+            pages: [347]
+            quotes:
+              - text: He caught her up reluctant on his golden car and bare her away lamenting. Then she cried out shrilly with her voice, calling upon her father
+              - text: on his immortal chariot—his own brother's child and all unwilling
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:4e9592adf2f20cd2
+      - id: taking-5
+        text:
+          en: "Demeter, in her anger, keeps the seed hidden from men, and Zeus sends [[hermes|Hermes]] to bring Persephone back."
+        cites:
+          - source: homeric-hymns
+            passage: "2.334–341"
+            volume: hesiod-hymns
+            pages: [369]
+            quotes:
+              - text: And Hermes obeyed
+          - source: homeric-hymns
+            passage: "2.347–374"
+            volume: hesiod-hymns
+            pages: [371]
+            quotes:
+              - text: father Zeus bids me bring noble Persephone forth
+              - text: that her mother may see her with her eyes and cease from her dread anger with the immortals
+              - text: to destroy the weakly tribes of earth-born men by keeping seed hidden beneath the earth
+              - text: remain continually with grave, dark-robed Demeter
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:7fd9aff0477913bd
+      - id: taking-6
+        text:
+          en: "Hermes finds Hades seated on a couch, and beside him his wife, who longs for her mother."
+        cites:
+          - source: homeric-hymns
+            passage: "2.340–345"
+            volume: hesiod-hymns
+            pages: [369]
+            quotes:
+              - text: And Hermes obeyed
+              - text: he found the lord Hades in his house seated upon a couch, and his shy mate with him, much reluctant, because she yearned for her mother
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:35704799a9f37b64
+  - id: seed
+    title:
+      en: The pomegranate seed
+    claims:
+      - id: seed-1
+        text:
+          en: Hades smiles grimly and obeys Zeus.
+        cites:
+          - source: homeric-hymns
+            passage: "2.347–358"
+            volume: hesiod-hymns
+            pages: [371]
+            quotes:
+              - text: Dark-haired Hades, ruler over the departed
+              - text: Aidoneus, ruler over the dead, smiled grimly and obeyed the behest of Zeus
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:a5329b40e9a7b146
+      - id: seed-2
+        text:
+          en: He tells Persephone that he is no unfitting husband and that with him she shall have the greatest rights among the gods.
+        cites:
+          - source: homeric-hymns
+            passage: "2.359–366"
+            volume: hesiod-hymns
+            pages: [371]
+            quotes:
+              - text: For he straightway urged wise Persephone
+              - text: I shall be no unfitting husband for you among the deathless gods, that am own brother to father Zeus
+              - text: And while you are here, you shall rule all that lives and moves and shall have the greatest rights among the deathless gods
+                shown:
+                  en: {}
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:c8b2207c5c0ba8b1
+      - id: seed-3
+        text:
+          en: "She springs up for joy, but he secretly gives her a sweet pomegranate seed to eat."
+        cites:
+          - source: homeric-hymns
+            passage: "2.370–373"
+            volume: hesiod-hymns
+            pages: [371]
+            quotes:
+              - text: wise Persephone was filled with joy and hastily sprang up for gladness. But he on his part
+              - text: secretly gave her sweet pomegranate seed to eat
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:9fb0ceb73644027f
+      - id: seed-4
+        text:
+          en: In this way he makes sure that she will not stay with Demeter for ever.
+        cites:
+          - source: homeric-hymns
+            passage: "2.372–374"
+            volume: hesiod-hymns
+            pages: [371]
+            quotes:
+              - text: secretly gave her sweet pomegranate seed to eat, taking care for himself that she might not remain continually with grave, dark-robed Demeter
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:9173f8d3bbc40dc4
+      - id: seed-5
+        text:
+          en: Then he harnesses his horses to the golden chariot, and Hermes drives her up.
+        cites:
+          - source: homeric-hymns
+            passage: "2.374–385"
+            volume: hesiod-hymns
+            pages: [371, 373]
+            quotes:
+              - text: Then Aidoneus the Ruler of Many openly got ready his deathless horses beneath the golden chariot. And she mounted on the chariot
+                page: 371
+              - text: And Hermes brought them to the place where rich-crowned Demeter was staying
+                page: 373
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:3df9f87637a295b6
+        flags:
+          - note: "The citation is too narrow for its second quote: “And Hermes brought them to the place where rich-crowned Demeter was staying” is line 384 of the hymn (read on the Greek page, scan page 372), and the address ends at 383. The lines cited call the driver “the strong Slayer of Argus”, whom the scene names as Hermes at taking-5. Recommended: cite the hymn 2.374–385."
+            by: checker
+            date: 2026-12-24
+            status: resolved
+            answer: "The hymn is cited as 2.374–385 (standing rule of the owner, 2026-12-24)."
+      - id: seed-6
+        text:
+          en: "Because she has tasted food below, she must go back to him for a third of every year."
+        cites:
+          - source: homeric-hymns
+            passage: "2.393–400"
+            volume: hesiod-hymns
+            pages: [373]
+            quotes:
+              - text: but if you have tasted food, you must go back again beneath the secret places of the earth, there to dwell a third part of the seasons every year
+          - source: apollodorus
+            work: library
+            passage: "1.5.3"
+            volume: apollodorus-1
+            pages: [103, 105]
+            quotes:
+              - text: Pluto gave her a seed of a pomegranate to eat
+                page: 103
+              - text: But Persephone was compelled to remain a third of every year with Pluto
+                page: 105
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:7b64e531a6ef454a
+  - id: visitors
+    title:
+      en: Visitors to the lower world
+    claims:
+      - id: visitors-1
+        text:
+          en: "Orpheus, whose songs move stones and trees, persuades Hades to send up his dead wife Eurydice."
+        cites:
+          - source: apollodorus
+            work: library
+            passage: "1.3.2"
+            volume: apollodorus-1
+            pages: [81, 83]
+            quotes:
+              - text: Orpheus
+                page: 81
+              - text: by his songs moved stones and trees. And when his wife Eurydice died, bitten by a snake
+                page: 81
+              - text: persuaded Pluto to send her up
+                page: 83
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:61449b9eed50a6d2
+      - id: visitors-2
+        text:
+          en: Hades sets a condition that Orpheus must not turn round before he reaches his own house.
+        cites:
+          - source: apollodorus
+            work: library
+            passage: "1.3.2"
+            volume: apollodorus-1
+            pages: [83]
+            quotes:
+              - text: persuaded Pluto to send her up. The god promised to do so, if on the way Orpheus would not turn round until he should be come to his own house
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:6be3f19c1f5a9029
+      - id: visitors-3
+        text:
+          en: "Orpheus turns round and sees his wife, and she goes back."
+        cites:
+          - source: apollodorus
+            work: library
+            passage: "1.3.2"
+            volume: apollodorus-1
+            pages: [83]
+            quotes:
+              - text: Orpheus would not turn round
+              - text: But he disobeyed and turning round beheld his wife; so she turned back
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:8aadbb9f4a84566e
+      - id: visitors-4
+        text:
+          en: "Theseus of Athens comes down to win Persephone as a bride for his companion Peirithous."
+        cites:
+          - source: apollodorus
+            work: epitome
+            passage: "1.23–24"
+            volume: apollodorus-2
+            pages: [165]
+            quotes:
+              - text: in the endeavour to win Persephone as a bride for Pirithous he went down to Hades
+              - text: But when Theseus arrived with Pirithous in Hades
+              - text: Hercules brought Theseus up and sent him to Athens
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:17653c087f300513
+      - id: visitors-5
+        text:
+          en: "Hades seats them on the Chair of Forgetfulness, to which they grow, held fast by coils of serpents."
+        cites:
+          - source: apollodorus
+            work: epitome
+            passage: "1.24"
+            volume: apollodorus-2
+            pages: [165]
+            quotes:
+              - text: Hades bade them first be seated on the Chair of Forgetfulness, to which they grew and were held fast by coils of serpents
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:96851fb43c184588
+      - id: visitors-6
+        text:
+          en: "Peirithous stays bound for ever, but [[glossary:heracles|Heracles]], a son of Zeus, brings Theseus up."
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: "316–318"
+            volume: hesiod-hymns
+            pages: [159]
+            quotes:
+              - text: And her Heracles, the son of Zeus, of the house of Amphitryon
+          - source: apollodorus
+            work: epitome
+            passage: "1.24"
+            volume: apollodorus-2
+            pages: [165]
+            quotes:
+              - text: Pirithous, therefore, remained bound for ever, but Hercules brought Theseus up
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:46a4b1c7d48b3d6a
+      - id: visitors-7
+        text:
+          en: "Hades lets Heracles take Cerberus, provided that he masters him without his weapons."
+        cites:
+          - source: apollodorus
+            work: library
+            passage: "2.5.12"
+            volume: apollodorus-1
+            pages: [303]
+            quotes:
+              - text: When Hercules asked Pluto for Cerberus, Pluto ordered him to take the animal provided he mastered him without the use of the weapons which he carried
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:5251eda7c46ded19
+      - id: visitors-8
+        text:
+          en: Heracles grips the hound until it yields, and later he brings it back.
+        cites:
+          - source: apollodorus
+            work: library
+            passage: "2.5.12"
+            volume: apollodorus-1
+            pages: [303]
+            quotes:
+              - text: he never relaxed his grip and pressure till it yielded
+              - text: and Hercules, after showing Cerberus to Eurystheus, carried him back to Hades
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:11b6460d4c2dca85
+  - id: dreaded
+    title:
+      en: The dreaded god
+    claims:
+      - id: dreaded-1
+        text:
+          en: "In the *Iliad*, King Agamemnon says that mortals hate Hades most of all the gods, because nothing can soothe him."
+        cites:
+          - source: iliad
+            passage: "9.114"
+            volume: iliad-1
+            pages: [417]
+            quotes:
+              - text: To him then spake in answer the king of men
+              - text: Agamemnon
+          - source: iliad
+            passage: "9.158–159"
+            volume: iliad-1
+            pages: [419]
+            quotes:
+              - text: Hades, I ween, is not to be soothed, neither overcome, wherefore he is most hated by mortals of all gods
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:9d6fb87858861c60
+      - id: dreaded-2
+        text:
+          en: "According to Smith’s *Dictionary*, people preferred to call him Pluton, the giver of wealth, to saying his dreaded name."
+        cites:
+          - source: smith
+            passage: Hades
+            volume: smith-2
+            pages: [332]
+            quotes:
+              - text: observes that people preferred calling him Pluton (the giver of wealth) to pronouncing the dreaded name of Hades or Aides.
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:31c150fbfe93f029
+      - id: dreaded-3
+        text:
+          en: "He had a temple in Elis, the *Dictionary* adds, that was opened only once a year."
+        cites:
+          - source: smith
+            passage: Hades
+            volume: smith-2
+            pages: [333]
+            quotes:
+              - text: In Elis he had a sacred enclosure and a temple, which was opened only once in every year
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:1fac10c8664fb4b5
+      - id: dreaded-4
+        text:
+          en: Whoever wears the cap of Hades cannot be seen by others.
+        cites:
+          - source: apollodorus
+            work: library
+            passage: "2.4.2"
+            volume: apollodorus-1
+            pages: [223]
+            quotes:
+              - text: They had also the cap of Hades
+              - text: put the cap on his head. Wearing it, he saw whom he pleased, but was not seen by others
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:4978c9c3359b775e
+      - id: dreaded-5
+        text:
+          en: "In the *Iliad*, [[athena|Athena]] puts it on so that [[ares|Ares]] will not see her."
+        cites:
+          - source: iliad
+            passage: "5.844–845"
+            volume: iliad-1
+            pages: [283]
+            quotes:
+              - text: Athene put on the cap of Hades, to the end that mighty Ares should not see her
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:9e7030aa32d40a1e
+      - id: dreaded-6
+        text:
+          en: Heracles once wounds Hades with an arrow at Pylos.
+        cites:
+          - source: iliad
+            passage: "5.395–397"
+            volume: iliad-1
+            pages: [249, 251]
+            quotes:
+              - text: And so suffered monstrous Hades even as the rest a bitter arrow, when this same man, the son of Zeus that beareth the aegis
+                page: 249
+              - text: smote him in Pylos amid the dead, and gave him over to pains
+                page: 251
+          - source: smith
+            passage: Hades
+            volume: smith-2
+            pages: [333]
+            quotes:
+              - text: he might ascend Olympus, as he did at the time when he was wounded by Heracles
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:d6d72f8a27a3e9e6
+      - id: dreaded-7
+        text:
+          en: "In pain the god goes up to [[glossary:olympus|Olympus]], where Paeeon heals him with herbs."
+        cites:
+          - source: iliad
+            passage: "5.395–402"
+            volume: iliad-1
+            pages: [249, 251]
+            quotes:
+              - text: And so suffered monstrous Hades
+                page: 249
+              - text: But he went to the house of Zeus and to high Olympus with grief at heart, pierced through with pains
+                page: 251
+              - text: Paeeon spread thereon simples that slay pain, and healed him
+                page: 251
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:82494c71664368fe
+
+variants:
+  - id: v-lots
+    of: share-6
+    title:
+      en: The casting of lots
+    claims:
+      - id: v-lots-1
+        text:
+          en: "In the *Iliad*, Poseidon says that the three brothers cast lots and that the murky darkness fell to Hades."
+        cites:
+          - source: iliad
+            passage: "15.184–205"
+            volume: iliad-2
+            pages: [131]
+            quotes:
+              - text: For three brethren are we, begotten of Cronos, and born of Rhea,—Zeus, and myself, and the third is Hades, that is lord of the dead below
+              - text: when the lots were shaken, won for my portion the grey sea to be my habitation for ever, and Hades won the murky darkness
+              - text: Then answered her again Poseidon, the Shaker of Earth
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:80dad96bd0834ebf
+      - id: v-lots-2
+        text:
+          en: Apollodorus also tells of the lots.
+        cites:
+          - source: apollodorus
+            work: library
+            passage: "1.2.1"
+            volume: apollodorus-1
+            pages: [75]
+            quotes:
+              - text: they themselves cast lots for the sovereignty, and to Zeus was allotted the dominion of the sky, to Poseidon the dominion of the sea, and to Pluto the dominion in Hades
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:ba6563b2db49515a
+  - id: v-forced
+    of: seed-3
+    title:
+      en: The seed eaten by force
+    claims:
+      - id: v-forced-1
+        text:
+          en: "In the *Homeric Hymn to Demeter*, Hades gives Persephone the seed secretly, but she herself says that he forced her to taste it."
+        cites:
+          - source: homeric-hymns
+            passage: "2.357–373"
+            volume: hesiod-hymns
+            pages: [371]
+            quotes:
+              - text: Aidoneus, ruler over the dead, smiled grimly and obeyed
+              - text: secretly gave her sweet pomegranate seed to eat
+          - source: homeric-hymns
+            passage: "2.390–413"
+            volume: hesiod-hymns
+            pages: [373, 375]
+            quotes:
+              - text: you shall come back from loathly Hades
+                page: 373
+              - text: by what trick did the strong Host of Many beguile you
+                page: 373
+              - text: Then beautiful Persephone answered her thus
+                page: 375
+              - text: he secretly put in my mouth sweet food, a pomegranate seed, and forced me to taste against my will
+                page: 375
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:9ee210f695998aa7
+        flags:
+          - note: "“Tells it so” points to a sentence that does not stand beside it in the list of variants, so a reader cannot tell what “so” means; and the title “The seed taken by force” says that the seed was taken, while the passage says that she was forced to taste it. Recommended: title “The seed eaten by force”, and the sentence “In the *Homeric Hymn to Demeter*, Hades gives Persephone the seed secretly, but she herself says that he forced her to taste it.”"
+            by: checker
+            date: 2026-12-24
+            status: resolved
+            answer: "The title and the sentence are changed as recommended (standing rule of the owner, 2026-12-24)."
+  - id: v-half
+    of: seed-6
+    title:
+      en: Half of the year
+    claims:
+      - id: v-half-1
+        text:
+          en: "According to Smith’s *Dictionary*, later writers have Persephone spend half of every year below."
+        cites:
+          - source: smith
+            passage: Persephone
+            volume: smith-3
+            pages: [216]
+            quotes:
+              - text: third (later writers say owe ha/f) of every year in Hades with Pluto
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:12d47f174e908e42
+checked:
+  en:
+    date: 2026-12-24
+    fingerprint: sha256:7b34dd8c364cc9aca9bc2ac36269fcbda20ee67944870592c67c3f375c9c4776
+approvals:
+  en:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:7b34dd8c364cc9aca9bc2ac36269fcbda20ee67944870592c67c3f375c9c4776
