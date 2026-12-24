@@ -1,0 +1,633 @@
+id: skadi
+pantheon: norse
+type: god
+name:
+  en: Skadi
+original:
+  text: Skaði
+  lang: non
+otherNames:
+  - text: Skathi
+    lang: en
+  - text: Skade
+    lang: en
+  - text: Skada
+    lang: en
+domains:
+  - domain: skiing
+    cites:
+      - source: prose-edda
+        work: gylfe
+        passage: "23"
+        volume: prose-edda
+        pages:
+          - 93
+        quotes:
+          - text: Then went Skade up on the mountain, and -dwelt in Thrymheim. She often goes on skees (snow-shoes), with her bow, and shoots wild beasts. She is called skee-goddess or skee-dis.
+  - domain: hunting
+    cites:
+      - source: prose-edda
+        work: gylfe
+        passage: "23"
+        volume: prose-edda
+        pages:
+          - 93
+        quotes:
+          - text: Then went Skade up on the mountain, and -dwelt in Thrymheim. She often goes on skees (snow-shoes), with her bow, and shoots wild beasts. She is called skee-goddess or skee-dis.
+symbols:
+  - id: skis
+    name:
+      en: skis
+    cites:
+      - source: prose-edda
+        work: gylfe
+        passage: "23"
+        volume: prose-edda
+        pages:
+          - 93
+        quotes:
+          - text: Then went Skade up on the mountain, and -dwelt in Thrymheim. She often goes on skees (snow-shoes), with her bow, and shoots wild beasts. She is called skee-goddess or skee-dis.
+  - id: bow
+    name:
+      en: bow
+    cites:
+      - source: prose-edda
+        work: gylfe
+        passage: "23"
+        volume: prose-edda
+        pages:
+          - 93
+        quotes:
+          - text: Then went Skade up on the mountain, and -dwelt in Thrymheim. She often goes on skees (snow-shoes), with her bow, and shoots wild beasts. She is called skee-goddess or skee-dis.
+relatives:
+  - id: parent-thjazi
+    kind: parent
+    name:
+      en: Thjazi
+    cites:
+      - source: poetic-edda
+        work: hyndluljoth
+        passage: "32"
+        volume: poetic-edda
+        pages:
+          - 268
+        quotes:
+          - text: To these as well was Thjazi kin, The dark-loving giant; his daughter was Skathi.
+      - source: prose-edda
+        work: gylfe
+        passage: "23"
+        volume: prose-edda
+        pages:
+          - 92
+        quotes:
+          - text: Skade, a daughter of the giant Thjasse.
+  - id: consort-njord
+    kind: consort
+    name:
+      en: Njord
+    ref: njord
+    cites:
+      - source: poetic-edda
+        work: lokasenna
+        passage: "1"
+        volume: poetic-edda
+        pages:
+          - 192
+        quotes:
+          - text: There were Njorth and Skathi his wife, Freyr and Freyja
+      - source: prose-edda
+        work: gylfe
+        passage: "23"
+        volume: prose-edda
+        pages:
+          - 92
+        quotes:
+          - text: Njord took to wife Skade, a daughter of the giant Thjasse.
+  - id: consort-odin
+    kind: consort
+    name:
+      en: Odin
+    ref: odin
+    variant: v-odin
+    cites:
+      - source: heimskringla
+        work: ynglinga-saga
+        passage: "9"
+        volume: heimskringla-1
+        pages:
+          - 247
+        quotes:
+          - text: Niord took a wife called Skada
+          - text: live with him, but married afterwards Odin, and had
+          - text: many sons by him, of whom one was called Saeming
+  - id: child-saeming
+    kind: child
+    name:
+      en: Saeming
+    variant: v-odin
+    cites:
+      - source: heimskringla
+        work: ynglinga-saga
+        passage: "9"
+        volume: heimskringla-1
+        pages:
+          - 247
+        quotes:
+          - text: Niord took a wife called Skada
+          - text: live with him, but married afterwards Odin, and had
+          - text: many sons by him, of whom one was called Saeming
+summary:
+  - id: s1
+    text:
+      en: Skadi is the daughter of the giant Thjazi and the wife of the god [[njord|Njord]].
+    cites:
+      - source: poetic-edda
+        work: hyndluljoth
+        passage: "32"
+        volume: poetic-edda
+        pages:
+          - 268
+        quotes:
+          - text: To these as well was Thjazi kin, The dark-loving giant; his daughter was Skathi.
+      - source: poetic-edda
+        work: lokasenna
+        passage: "1"
+        volume: poetic-edda
+        pages:
+          - 192
+        quotes:
+          - text: There were Njorth and Skathi his wife, Freyr and Freyja
+  - id: s2
+    text:
+      en: She is called the ski-goddess, and she hunts wild animals with her bow.
+    cites:
+      - source: prose-edda
+        work: gylfe
+        passage: "23"
+        volume: prose-edda
+        pages:
+          - 93
+        quotes:
+          - text: Then went Skade up on the mountain, and -dwelt in Thrymheim. She often goes on skees (snow-shoes), with her bow, and shoots wild beasts. She is called skee-goddess or skee-dis.
+  - id: s3
+    text:
+      en: When the gods have killed her father, they let her choose a husband among them as amends.
+    cites:
+      - source: prose-edda
+        work: brage
+        passage: "2"
+        volume: prose-edda
+        pages:
+          - 165
+          - 166
+        quotes:
+          - text: The asas were on hand and slew the giant Thjasse within the gates of Asgard
+            page: 165
+          - text: Skade, the daughter of the giant Thjasse
+            page: 166
+          - text: The asas offered her ransom and atonement ; and it was agreed to, in the first place, that she should choose herself a husband among the asas
+            page: 166
+  - id: s4
+    text:
+      en: She goes back from Njord's home by the sea to live in the mountains, as her father did.
+    cites:
+      - source: prose-edda
+        work: gylfe
+        passage: "23"
+        volume: prose-edda
+        pages:
+          - 92
+          - 93
+        quotes:
+          - text: She wished to live where her father had dwelt, that is, on the mountains in Thrymheim ; Njord, on the other hand, preferred to be near the sea.
+            page: 92
+          - text: Then went Skade up on the mountain, and -dwelt in Thrymheim.
+            page: 93
+  - id: s5
+    text:
+      en: After the gods have bound [[loki|Loki]], she fastens a poisonous snake above his face.
+    cites:
+      - source: poetic-edda
+        work: lokasenna
+        passage: "65"
+        volume: poetic-edda
+        pages:
+          - 212
+        quotes:
+          - text: there the gods took him.
+          - text: Skathi took a poison-snake and fastened it up over Loki’s face, and the poison dropped thereon.
+      - source: prose-edda
+        work: gylfe
+        passage: "54"
+        volume: prose-edda
+        pages:
+          - 147
+        quotes:
+          - text: Skade took a serpent and fastened up over him, so that the venom should drop from the serpent into his face.
+          - text: There he will lie bound until Eagnarok.
+myths:
+  - id: amends
+    title:
+      en: Amends for her father
+    claims:
+      - id: amends-1
+        text:
+          en: The gods have killed the giant Thjazi, Skadi's father, who had carried off the goddess [[idun|Idun]].
+        cites:
+          - source: prose-edda
+            work: brage
+            passage: "2"
+            volume: prose-edda
+            pages:
+              - 164
+              - 165
+              - 166
+            quotes:
+              - text: the giant Thjasse in the guise of an eagle, seized Idun and flew away with her
+                page: 164
+              - text: The asas were on hand and slew the giant Thjasse within the gates of Asgard
+                page: 165
+              - text: Skade, the daughter of the giant Thjasse
+                page: 166
+          - source: edition-notes
+            work: poetic-edda
+            passage: p. 128
+            volume: poetic-edda
+            pages:
+              - 168
+            quotes:
+              - text: the goddess Ithun and her apples
+      - id: amends-2
+        text:
+          en: She puts on her helmet, her coat of mail and all her war gear, and goes to [[glossary:asgard|Asgard]] to avenge him.
+        cites:
+          - source: prose-edda
+            work: brage
+            passage: "2"
+            volume: prose-edda
+            pages:
+              - 166
+            quotes:
+              - text: Skade, the daughter of the giant Thjasse, donned her helmet, and byrnie, and all her war- gear, and betook herself to Asgard to avenge her father's death.
+      - id: amends-3
+        text:
+          en: "The gods offer her amends: she may choose a husband among them, but she may see only their feet."
+        cites:
+          - source: prose-edda
+            work: brage
+            passage: "2"
+            volume: prose-edda
+            pages:
+              - 166
+            quotes:
+              - text: The asas offered her ransom and atonement ; and it was agreed to, in the first place, that she should choose herself a husband among the asas, but she was to make her choice by the feet, which was all she was to see of their persons.
+      - id: amends-4
+        text:
+          en: She chooses a wonderfully beautiful pair and names the god [[baldr|Baldr]], but the feet are those of [[njord|Njord]].
+        cites:
+          - source: prose-edda
+            work: brage
+            passage: "2"
+            volume: prose-edda
+            pages:
+              - 166
+            quotes:
+              - text: She saw one man's feet that were wonderfully beautiful, and exclaimed
+              - text: This one I choose ! On Balder there are few blemishes.
+                shown:
+                  en:
+                    text: This one I choose! On Balder there are few blemishes.
+              - text: But it was Njord, from Noatun.
+      - id: amends-5
+        text:
+          en: The gods must also make her laugh, which she believes they cannot do.
+        cites:
+          - source: prose-edda
+            work: brage
+            passage: "2"
+            volume: prose-edda
+            pages:
+              - 166
+            quotes:
+              - text: Skade, the daughter of the giant Thjasse
+              - text: it was stipulated that the asas were to do what she did not deem them capable of, and that was to make her laugh.
+      - id: amends-6
+        text:
+          en: "[[loki|Loki]] ties himself to a goat's beard with a string, and the two pull each other about and shriek."
+        cites:
+          - source: prose-edda
+            work: brage
+            passage: "2"
+            volume: prose-edda
+            pages:
+              - 166
+            quotes:
+              - text: Then Loke tied one end of a string fast to the beard of a goat and the other around his own body, and one pulled this way and the other that, and both of them shrieked out loud.
+      - id: amends-7
+        text:
+          en: Then he lets himself fall on Skadi's knees, and she laughs.
+        cites:
+          - source: prose-edda
+            work: brage
+            passage: "2"
+            volume: prose-edda
+            pages:
+              - 166
+            quotes:
+              - text: Then Loke let him- self fall on Skade's knees, and this made her laugh.
+      - id: amends-8
+        text:
+          en: In the *Poetic Edda*, [[thor|Thor]] boasts that he killed Thjazi and threw his eyes up into the sky.
+        cites:
+          - source: poetic-edda
+            work: harbarthsljoth
+            passage: "19"
+            volume: poetic-edda
+            pages:
+              - 168
+            quotes:
+              - text: "Thor spake: 19. “Thjazi I felled, the giant fierce, And I hurled the eyes of Alvaldi’s son To the heavens hot above"
+          - source: edition-notes
+            work: poetic-edda
+            passage: p. 128
+            volume: poetic-edda
+            pages:
+              - 168
+            quotes:
+              - text: "Alvaldi: of him we know only that he was the father of Thjazi"
+  - id: marriage
+    title:
+      en: The mountains and the sea
+    claims:
+      - id: marriage-1
+        text:
+          en: Skadi wishes to live where her father lived, at Thrymheim in the mountains.
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "23"
+            volume: prose-edda
+            pages:
+              - 92
+            quotes:
+              - text: Njord took to wife Skade, a daughter of the giant Thjasse. She wished to live where her father had dwelt, that is, on the mountains in Thrymheim
+      - id: marriage-2
+        text:
+          en: Njord, however, prefers to be near the sea.
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "23"
+            volume: prose-edda
+            pages:
+              - 92
+            quotes:
+              - text: Njord, on the other hand, preferred to be near the sea.
+      - id: marriage-3
+        text:
+          en: They agree to spend nine nights at Thrymheim and then some nights at Noatun, Njord's home.
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "23"
+            volume: prose-edda
+            pages:
+              - 92
+              - 93
+            quotes:
+              - text: he who is called Njord. He dwells in Noatun
+                page: 92
+              - text: They therefore agreed to pass nine
+                page: 92
+              - text: nights in Thrymheim and three in Noatun.
+                page: 93
+      - id: marriage-4
+        text:
+          en: Back at Noatun, Njord sings that he is weary of the mountains and that the howling of the wolves sounded ill.
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "23"
+            volume: prose-edda
+            pages:
+              - 93
+            quotes:
+              - text: "when Njord came back from the mountains to Noatun he sang this : Weary am I of the mountains"
+              - text: The howl of the wolves Methought sounded ill To the song of the swans.
+                shown:
+                  en:
+                    text: |-
+                      The howl of the wolves
+                      Methought sounded ill
+                      To the song of the swans.
+      - id: marriage-5
+        text:
+          en: Skadi sings that she could not sleep by the sea because the seabirds screamed.
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "23"
+            volume: prose-edda
+            pages:
+              - 93
+            quotes:
+              - text: Skade then sang
+              - text: Sleep I could not On my sea-strand couch, For the scream of the sea-fowl.
+                shown:
+                  en:
+                    text: |-
+                      Sleep I could not
+                      On my sea-strand couch,
+                      For the scream of the sea-fowl.
+      - id: marriage-6
+        text:
+          en: She goes up into the mountains and lives at Thrymheim, in her father's old home.
+        cites:
+          - source: poetic-edda
+            work: grimnismol
+            passage: "11"
+            volume: poetic-edda
+            pages:
+              - 129
+              - 130
+            quotes:
+              - text: where Thjazi dwelt, The giant of marvelous might;
+                page: 129
+              - text: Now Skathi abides, the god’s fair bride, In the home that her father had.
+                page: 130
+          - source: prose-edda
+            work: gylfe
+            passage: "23"
+            volume: prose-edda
+            pages:
+              - 93
+            quotes:
+              - text: Then went Skade up on the mountain, and -dwelt in Thrymheim.
+      - id: marriage-7
+        text:
+          en: She often goes on skis with her bow and shoots wild animals, and she is called the ski-goddess.
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "23"
+            volume: prose-edda
+            pages:
+              - 93
+            quotes:
+              - text: Then went Skade up on the mountain, and -dwelt in Thrymheim. She often goes on skees (snow-shoes), with her bow, and shoots wild beasts. She is called skee-goddess or skee-dis.
+  - id: loki
+    title:
+      en: Skadi and Loki
+    claims:
+      - id: loki-1
+        text:
+          en: Skadi and Njord are among the guests at the feast of the sea god Aegir, where [[loki|Loki]] insults the gods.
+        cites:
+          - source: poetic-edda
+            work: lokasenna
+            passage: "1"
+            volume: poetic-edda
+            pages:
+              - 192
+            quotes:
+              - text: There were Njorth and Skathi his wife, Freyr and Freyja
+              - text: Loki was there
+          - source: edition-notes
+            work: poetic-edda
+            passage: p. 151–152
+            volume: poetic-edda
+            pages:
+              - 191
+              - 192
+            quotes:
+              - text: Loki’s taunts to the assembled gods and goddesses
+                page: 191
+              - text: "Ægir: the sea-god"
+                page: 192
+      - id: loki-2
+        text:
+          en: Skadi tells him that he will not be free for long, for the gods will bind him on the rocks.
+        cites:
+          - source: poetic-edda
+            work: lokasenna
+            passage: "49"
+            volume: poetic-edda
+            pages:
+              - 207
+            quotes:
+              - text: "Skathi spake: 49. “Light art thou, Loki, but longer thou mayst not In freedom flourish thy tail ; On the rocks the gods bind thee"
+      - id: loki-3
+        text:
+          en: Loki answers that he was first and last at the deadly fight in which her father Thjazi was caught.
+        cites:
+          - source: poetic-edda
+            work: lokasenna
+            passage: "50"
+            volume: poetic-edda
+            pages:
+              - 208
+            quotes:
+              - text: I was first and last at the deadly fight There where Thjazi we caught.
+          - source: edition-notes
+            work: poetic-edda
+            passage: p. 167
+            volume: poetic-edda
+            pages:
+              - 207
+            quotes:
+              - text: "Skathi: the wife of Njorth, and daughter of the giant Thjazi"
+      - id: loki-4
+        text:
+          en: If that is so, says Skadi, cold counsel for him will always come from her home and her fields.
+        cites:
+          - source: poetic-edda
+            work: lokasenna
+            passage: "51"
+            volume: poetic-edda
+            pages:
+              - 208
+            quotes:
+              - text: "Skathi spake: 51. “Wert thou first and last at the deadly fight There where Thjazi was caught, From my dwellings and fields shall ever come forth A counsel cold for thee."
+      - id: loki-5
+        text:
+          en: After the gods have bound Loki, she fastens a poisonous snake above him, so that the poison drips on his face.
+        cites:
+          - source: poetic-edda
+            work: lokasenna
+            passage: "65"
+            volume: poetic-edda
+            pages:
+              - 212
+            quotes:
+              - text: there the gods took him.
+              - text: Skathi took a poison-snake and fastened it up over Loki’s face, and the poison dropped thereon.
+          - source: prose-edda
+            work: gylfe
+            passage: "54"
+            volume: prose-edda
+            pages:
+              - 147
+            quotes:
+              - text: Skade took a serpent and fastened up over him, so that the venom should drop from the serpent into his face.
+              - text: There he will lie bound until Eagnarok.
+variants:
+  - id: v-eyes
+    of: amends-8
+    title:
+      en: Odin and the eyes
+    claims:
+      - id: v-eyes-1
+        text:
+          en: In the *Prose Edda*, it is [[odin|Odin]] who throws Thjazi's eyes into the sky, and he makes two stars of them.
+        cites:
+          - source: prose-edda
+            work: brage
+            passage: "2"
+            volume: prose-edda
+            pages:
+              - 166
+              - 167
+            quotes:
+              - text: Odin did even more than was asked, in that he took Thjasse's eyes and
+                page: 166
+              - text: cast them up into heaven, and made two stars of them.
+                page: 167
+  - id: v-odin
+    of: marriage-6
+    title:
+      en: The wife of Odin
+    claims:
+      - id: v-odin-1
+        text:
+          en: In the *Heimskringla*, Skadi will not live with Njord and later marries Odin, who rules in Sweden.
+        cites:
+          - source: heimskringla
+            work: ynglinga-saga
+            passage: 8–9
+            volume: heimskringla-1
+            pages:
+              - 247
+            quotes:
+              - text: Over all Sweden the people paid Odin a scatt or tax
+              - text: Niord took a wife called Skada ; but she would not
+              - text: live with him, but married afterwards Odin, and had
+      - id: v-odin-2
+        text:
+          en: They have many sons, and Earl Hakon the Great counts his forefathers back to one of them, Saeming.
+        cites:
+          - source: heimskringla
+            work: ynglinga-saga
+            passage: "9"
+            volume: heimskringla-1
+            pages:
+              - 247
+              - 248
+            quotes:
+              - text: Niord took a wife called Skada
+                page: 247
+              - text: live with him, but married afterwards Odin, and had
+                page: 247
+              - text: many sons by him, of whom one was called Saeming
+                page: 247
+              - text: To Seeming Earl Hakon the Great reckoned up his pedigree.
+                page: 248

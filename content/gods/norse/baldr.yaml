@@ -1,0 +1,955 @@
+# Baldr. Drafted 2026-12-24.
+id: baldr
+pantheon: norse
+type: god
+name:
+  en: Baldr
+original:
+  text: Baldr
+  lang: non
+otherNames:
+  - text: Balder
+    lang: en
+  - text: Baldur
+    lang: en
+symbols:
+  - id: symbol-hringhorni
+    name:
+      en: the ship Hringhorni
+    cites:
+      - source: prose-edda
+        work: gylfe
+        passage: "51"
+        volume: prose-edda
+        pages: [141]
+        quotes:
+          - text: Hringhorn was the name of Balder's ship
+  - id: white-plant
+    name:
+      en: a white plant
+    cites:
+      - source: prose-edda
+        work: gylfe
+        passage: "22"
+        volume: prose-edda
+        pages: [91]
+        quotes:
+          - text: there is a plant so white that it is likened unto Balder's brow, and it is the whitest of all plants.
+relatives:
+  - id: parent-odin
+    kind: parent
+    name:
+      en: Odin
+    ref: odin
+    cites:
+      - source: poetic-edda
+        work: voluspo
+        passage: "32"
+        volume: poetic-edda
+        pages: [54]
+        quotes:
+          - text: I saw for Baldr, the bleeding god, The son of Othin
+      - source: prose-edda
+        work: gylfe
+        passage: "22"
+        volume: prose-edda
+        pages: [91]
+        quotes:
+          - text: Odin's second son is Balder
+  - id: parent-frigg
+    kind: parent
+    name:
+      en: Frigg
+    ref: frigg
+    cites:
+      - source: poetic-edda
+        work: lokasenna
+        passage: "27"
+        volume: poetic-edda
+        pages: [201]
+        quotes:
+          - text: "Frigg spake : 27. “If a son like Baldr were by me now"
+      - source: edition-notes
+        work: poetic-edda
+        passage: p. 14
+        volume: poetic-edda
+        pages: [54]
+        quotes:
+          - text: The death of Baldr, the son of Othin and Frigg
+      - source: juengere-edda
+        work: skaldskaparmal
+        passage: "19"
+        volume: juengere-edda
+        pages: [168]
+        quotes:
+          - text: Ddins Weib, Balders Mutter
+  - id: sibling-thor
+    kind: sibling
+    name:
+      en: Thor
+    ref: thor
+    cites:
+      - source: poetic-edda
+        work: harbarthsljoth
+        passage: "9"
+        volume: poetic-edda
+        pages: [165]
+        quotes:
+          - text: I am Othin’s son, Meili’s brother, and Magni’s father, The strong one of the gods; with Thor now speech canst thou get.
+      - source: poetic-edda
+        work: voluspo
+        passage: "32"
+        volume: poetic-edda
+        pages: [54]
+        quotes:
+          - text: I saw for Baldr, the bleeding god, The son of Othin
+  - id: sibling-hod
+    kind: sibling
+    name:
+      en: Hod
+    cites:
+      - source: edition-notes
+        work: poetic-edda
+        passage: p. 25
+        volume: poetic-edda
+        pages: [65]
+        quotes:
+          - text: Baldr and his brother, Hoth, who unwittingly slew him at Loki’s instigation
+      - source: juengere-edda
+        work: skaldskaparmal
+        passage: "13"
+        volume: juengere-edda
+        pages: [150]
+        quotes:
+          - text: Man nennt ihn den Blinden Aſen, Baldrs Täter, den Miftelzweig:Schügen, Odins Sohn
+  - id: sibling-hermod
+    kind: sibling
+    name:
+      en: Hermod
+    cites:
+      - source: prose-edda
+        work: gylfe
+        passage: "52"
+        volume: prose-edda
+        pages: [143]
+        quotes:
+          - text: Thereupon Hermod proceeded to the hall
+          - text: saw there sitting on the foremost seat his brother Balder
+  - id: sibling-vali
+    kind: sibling
+    name:
+      en: Vali
+    cites:
+      - source: poetic-edda
+        work: hyndluljoth
+        passage: "30"
+        volume: poetic-edda
+        pages: [267]
+        quotes:
+          - text: When Baldr o’er the hill of death was bowed ; And this to avenge was Vali swift, When his brother’s slayer soon he slew.
+  - id: consort-nanna
+    kind: consort
+    name:
+      en: Nanna
+    cites:
+      - source: prose-edda
+        work: gylfe
+        passage: "51"
+        volume: prose-edda
+        pages: [142]
+        quotes:
+          - text: Balder's corpse was borne out on the ship ; and when his wife, Nanna, daughter of Nep, saw this
+  - id: child-forseti
+    kind: child
+    name:
+      en: Forseti
+    cites:
+      - source: prose-edda
+        work: gylfe
+        passage: "32"
+        volume: prose-edda
+        pages: [97]
+        quotes:
+          - text: Forsete is a son of Balder and Nanna
+
+summary:
+  - id: s1
+    text:
+      en: Baldr, the son of [[odin|Odin]] and [[frigg|Frigg]], is the best of the gods, and light shines from him.
+    cites:
+      - source: poetic-edda
+        work: voluspo
+        passage: "32"
+        volume: poetic-edda
+        pages: [54]
+        quotes:
+          - text: I saw for Baldr, the bleeding god, The son of Othin
+      - source: prose-edda
+        work: gylfe
+        passage: "22"
+        volume: prose-edda
+        pages: [91]
+        quotes:
+          - text: Odin's second son is Balder, and of him good things are to be told. He is the best, and all praise him. He is so fair of face and so bright that rays of light issue from him
+      - source: edition-notes
+        work: poetic-edda
+        passage: p. 14
+        volume: poetic-edda
+        pages: [54]
+        quotes:
+          - text: The death of Baldr, the son of Othin and Frigg
+  - id: s2
+    text:
+      en: His home, Breidablik, is in heaven, and nothing unclean may enter it.
+    cites:
+      - source: poetic-edda
+        work: grimnismol
+        passage: "12"
+        volume: poetic-edda
+        pages: [130]
+        quotes:
+          - text: The seventh is Breithablik; Baldr has there For himself a dwelling set
+      - source: prose-edda
+        work: gylfe
+        passage: "22"
+        volume: prose-edda
+        pages: [91, 92]
+        quotes:
+          - text: Odin's second son is Balder
+            page: 91
+          - text: He inhabits the place in heaven called Breidablik, and there nothing unclean can enter.
+            page: 92
+  - id: s3
+    text:
+      en: When he dreams that his life is in danger, Frigg makes almost everything swear not to hurt him.
+    cites:
+      - source: prose-edda
+        work: gylfe
+        passage: "50"
+        volume: prose-edda
+        pages: [139, 140]
+        quotes:
+          - text: Balder dreamed dreams great and dangerous to his life.
+            page: 139
+          - text: So Frigg ex- acted an oath from fire, water, iron and all kinds of metal, stones, earth, trees, sicknesses, beasts, birds and creeping things, that they should not hurt Balder.
+            page: 139
+          - text: a little shrub that is called the mistletoe, that seemed to me too young to exact an oath from.
+            page: 140
+  - id: s4
+    text:
+      en: But the mistletoe has not sworn, and through [[loki|Loki]]'s trick the blind god Hod kills Baldr with it.
+    cites:
+      - source: prose-edda
+        work: gylfe
+        passage: "50"
+        volume: prose-edda
+        pages: [140]
+        quotes:
+          - text: a little shrub that is called the mistletoe, that seemed to me too young to exact an oath from.
+          - text: Hoder stood far to one side in the ring of men, because he was blind.
+          - text: Hoder took the mistletoe and shot at Balder under the guidance of Loke. The dart pierced him and he fell dead to the ground.
+      - source: prose-edda
+        work: gylfe
+        passage: "28"
+        volume: prose-edda
+        pages: [97]
+        quotes:
+          - text: Hoder higlit one of the asas, who is blind
+  - id: s5
+    text:
+      en: He stays with [[hel|Hel]], the goddess of the dead, until after [[glossary:ragnarok|Ragnarok]], the end of the world.
+    cites:
+      - source: prose-edda
+        work: gylfe
+        passage: 53–54
+        volume: prose-edda
+        pages: [144, 145]
+        quotes:
+          - text: Let Hel keep what she has!
+            page: 144
+          - text: standing in the way of his being loosed from Hel.
+            page: 145
+      - source: prose-edda
+        work: gylfe
+        passage: "58"
+        volume: prose-edda
+        pages: [156]
+        quotes:
+          - text: The earth rises again from the sea, and is green and fair.
+          - text: Then come Balder and Hoder from Hel.
+      - source: edition-notes
+        work: poetic-edda
+        passage: p. 196
+        volume: poetic-edda
+        pages: [236]
+        quotes:
+          - text: dwelling of Hel, goddess of the dead.
+
+myths:
+  - id: dreams
+    title:
+      en: The evil dreams
+    claims:
+      - id: dreams-1
+        text:
+          en: In the *Poetic Edda*, the gods and goddesses meet to learn why Baldr has evil dreams.
+        cites:
+          - source: poetic-edda
+            work: baldrs-draumar
+            passage: "1"
+            volume: poetic-edda
+            pages: [235, 236]
+            quotes:
+              - text: Once were the gods together met, And the goddesses came and council held,
+                page: 235
+              - text: And the far-famed ones the truth would find, Why baleful dreams to Baldr had come.
+                page: 236
+                shown:
+                  en:
+                    text: |-
+                      And the far-famed ones the truth would find,
+                      Why baleful dreams to Baldr had come.
+          - source: edda-lelewel
+            work: ed-1828
+            passage: p. 49
+            volume: edda-lelewel-1828
+            pages: [27]
+            quotes:
+              - text: Nad tym radzili potężni władzcy, za co Baldera, złe sny dręczyły
+                fromImage: true
+      - id: dreams-2
+        text:
+          en: Odin rides to the house of Hel and wakes a wise-woman from her grave with magic.
+        cites:
+          - source: poetic-edda
+            work: baldrs-draumar
+            passage: 2–4
+            volume: poetic-edda
+            pages: [236]
+            quotes:
+              - text: Then Othin rose, the enchanter old
+              - text: Till the house so high of Hel he reached.
+              - text: There, he knew well, was the wise-woman’s grave ; Magic he spoke and mighty charms, Till spell-bound she rose
+      - id: dreams-3
+        text:
+          en: He asks for whom the benches there are bright with rings.
+        cites:
+          - source: poetic-edda
+            work: baldrs-draumar
+            passage: "6"
+            volume: poetic-edda
+            pages: [237]
+            quotes:
+              - text: Othin spake
+              - text: Speak thou of hell
+              - text: For whom are the benches bright with rings, And the platforms gay bedecked with gold?
+      - id: dreams-4
+        text:
+          en: The wise-woman answers that the mead there is brewed for Baldr.
+        cites:
+          - source: poetic-edda
+            work: baldrs-draumar
+            passage: "7"
+            volume: poetic-edda
+            pages: [237]
+            quotes:
+              - text: "The Wise-Woman spake: 7. “Here for Baldr the mead is brewed"
+      - id: dreams-5
+        text:
+          en: She foretells that Hod will kill Baldr and that Vali, another son of Odin, will avenge him.
+        cites:
+          - source: poetic-edda
+            work: baldrs-draumar
+            passage: 8–11
+            volume: poetic-edda
+            pages: [238, 239]
+            quotes:
+              - text: Who shall the bane of Baldr become, And steal the life from Othin’s son?
+                page: 238
+              - text: Hoth thither bears
+                page: 238
+              - text: of Baldr become,
+                page: 238
+              - text: Rind bears Vali in Vestrsalir, And one night old fights Othin’s son;
+                page: 238
+              - text: Till the slayer of Baldr he brings to the flames.
+                page: 239
+  - id: mistletoe
+    title:
+      en: The oaths and the mistletoe
+    claims:
+      - id: mistletoe-1
+        text:
+          en: In the *Prose Edda*, Baldr tells the gods his dreams, and they decide to protect him from every kind of harm.
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "50"
+            volume: prose-edda
+            pages: [139]
+            quotes:
+              - text: When he told these dreams to the asas they took counsel together, and it was decided that they should seek peace for Balder against all kinds of harm.
+      - id: mistletoe-2
+        text:
+          en: Frigg makes fire, water, metals, stones, trees, sicknesses and animals swear not to hurt him.
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "50"
+            volume: prose-edda
+            pages: [139]
+            quotes:
+              - text: So Frigg ex- acted an oath from fire, water, iron and all kinds of metal, stones, earth, trees, sicknesses, beasts, birds and creeping things, that they should not hurt Balder.
+      - id: mistletoe-3
+        text:
+          en: Now the gods amuse themselves by shooting and throwing stones at Baldr, for nothing harms him.
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "50"
+            volume: prose-edda
+            pages: [139]
+            quotes:
+              - text: it became the pastime of Balder and the asas that he should stand up at their meetings while some of them should shoot at him, others should hew at him, while others should throw stones at him ; but no matter what they did, no harm came to him
+      - id: mistletoe-4
+        text:
+          en: This displeases Loki, and he goes to Frigg in the shape of a woman.
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "50"
+            volume: prose-edda
+            pages: [139, 140]
+            quotes:
+              - text: When Loke, Laufey's son, saw this, it
+                page: 139
+              - text: displeased him very much that Balder was not scathed. So he went to Frigg, in Fensal, having taken on himself the likeness of a woman.
+                page: 140
+      - id: mistletoe-5
+        text:
+          en: Frigg tells the woman that one little plant, the mistletoe, seemed to her too young to swear.
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "50"
+            volume: prose-edda
+            pages: [140]
+            quotes:
+              - text: "Then asked the woman : Have all things taken an oath to spare Balder? Frigg answered : West of Valhal there grows a little shrub that is called the mistletoe, that seemed to me too young to exact an oath from."
+      - id: mistletoe-6
+        text:
+          en: Loki pulls up the mistletoe and offers it to Hod, who is blind and stands apart without a weapon.
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "50"
+            volume: prose-edda
+            pages: [140]
+            quotes:
+              - text: Loke went and pulled up the mistletoe and proceeded to the meeting. Hoder stood far to one side in the ring of men, because he was blind.
+              - text: "Because I do not see where he is, and furthermore I have no weapons. Then said Loke : Do like the others and show honor to Balder; I will show you where he stands ; shoot at him with this wand."
+      - id: mistletoe-7
+        text:
+          en: Guided by Loki, Hod shoots, and Baldr falls dead.
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "50"
+            volume: prose-edda
+            pages: [140]
+            quotes:
+              - text: Hoder took the mistletoe and shot at Balder under the guidance of Loke. The dart pierced him and he fell dead to the ground.
+      - id: mistletoe-8
+        text:
+          en: The gods cannot take revenge there, because the place of their meeting is holy.
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "50"
+            volume: prose-edda
+            pages: [140, 141]
+            quotes:
+              - text: When Balder had fallen, the asas were struck speechless with horror
+                page: 140
+              - text: being assembled in a holy peace-stead, no one could take vengeance.
+                page: 141
+  - id: funeral
+    title:
+      en: The funeral ship
+    claims:
+      - id: funeral-1
+        text:
+          en: The gods want to burn Baldr on his ship, Hringhorni, but they cannot move it into the water.
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "51"
+            volume: prose-edda
+            pages: [141]
+            quotes:
+              - text: Hringhorn was the name of Balder's ship
+              - text: The gods wanted to launch it and make Balder's bale-fire thereon, but they could not move it.
+      - id: funeral-2
+        text:
+          en: They send for the giantess Hyrrokkin, who comes riding on a wolf, with serpents for reins.
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "51"
+            volume: prose-edda
+            pages: [141]
+            quotes:
+              - text: Then they sent to Jotunheim after the giantess whose name is Hyrrokken. She came riding on a wolf, and had twisted serpents for reins.
+      - id: funeral-3
+        text:
+          en: She launches the ship with one push, so hard that fire springs from the rollers and the earth shakes.
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "51"
+            volume: prose-edda
+            pages: [142]
+            quotes:
+              - text: Hyrrokken went to the prow and launched the ship with one single push, but the motion was so violent that fire sprang from the underlaid rollers and all the earth shook.
+      - id: funeral-4
+        text:
+          en: Baldr's wife, Nanna, dies of grief and is laid on the pyre too.
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "51"
+            volume: prose-edda
+            pages: [142]
+            quotes:
+              - text: Balder's corpse was borne out on the ship ; and when his wife, Nanna, daughter of Nep, saw this, her heart was broken with grief and she died. She was borne to the funeral-pile and cast on the fire.
+      - id: funeral-5
+        text:
+          en: "[[thor|Thor]] blesses the pyre with his hammer, [[glossary:mjolnir|Mjolnir]]."
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "51"
+            volume: prose-edda
+            pages: [142]
+            quotes:
+              - text: Then Thor became wroth, grasped his hammer
+              - text: Thor stood by and hal- lowed the pile with Mjolner.
+      - id: funeral-6
+        text:
+          en: Odin lays his gold ring, [[glossary:draupnir|Draupnir]], on it, and Baldr's horse is led there as well.
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "51"
+            volume: prose-edda
+            pages: [142]
+            quotes:
+              - text: Odin laid on the funeral-pile his gold ring, Draupner
+              - text: Balder's horse, fully caparisoned, was led to his master's pile.
+      - id: funeral-7
+        text:
+          en: In the *Poetic Edda*, a giant says that no man can tell what Odin said in Baldr's ear before the fire.
+        cites:
+          - source: poetic-edda
+            work: vafthruthnismol
+            passage: 54–55
+            volume: poetic-edda
+            pages: [123]
+            quotes:
+              - text: What spake Othin himself in the ears of his son, Ere in the bale-fire he burned?
+                shown:
+                  en:
+                    text: |-
+                      What spake Othin himself in the ears of his son,
+                      Ere in the bale-fire he burned?
+              - text: "Vafthruthnir spake: 55. “No man can tell what in olden time Thou spak’st in the ears of thy son"
+          - source: edda-lelewel
+            work: ed-1828
+            passage: p. 25
+            volume: edda-lelewel-1828
+            pages: [15]
+            quotes:
+              - text: co powie Odin, nim na stós wstąpi, synowi do ucha
+                fromImage: true
+          - source: edition-notes
+            work: poetic-edda
+            passage: p. 83
+            volume: poetic-edda
+            pages: [123]
+            quotes:
+              - text: "His son: Baldr."
+  - id: ride
+    title:
+      en: Hermod's ride to Hel
+    claims:
+      - id: ride-1
+        text:
+          en: Frigg promises her love and good will to the god who will ride to Hel and offer a ransom for Baldr.
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "50"
+            volume: prose-edda
+            pages: [141]
+            quotes:
+              - text: Frigg spoke and asked who there might be among the asas who desired to win all her love and good will by riding the way to Hel and trying to find Balder, and offering Hel a ran- som if she would allow Balder to return home again to Asgard.
+      - id: ride-2
+        text:
+          en: Baldr's brother Hermod takes Odin's horse, [[glossary:sleipnir|Sleipnir]], and rides for nine nights through dark valleys.
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "50"
+            volume: prose-edda
+            pages: [141]
+            quotes:
+              - text: Odin's steed, Sleipner, was led forth. Her- mod mounted him and galloped away.
+          - source: prose-edda
+            work: gylfe
+            passage: "52"
+            volume: prose-edda
+            pages: [143]
+            quotes:
+              - text: But of Hermod it is to be told that he rode nine nights through deep and dark valleys
+              - text: saw there sitting on the foremost seat his brother Balder
+      - id: ride-3
+        text:
+          en: The horse leaps over Hel's gate, and in her hall Hermod finds Baldr in the foremost seat.
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "52"
+            volume: prose-edda
+            pages: [143]
+            quotes:
+              - text: Then Hermod rode on till he came to Hel's gate.
+              - text: the horse leaped over the gate
+              - text: Thereupon Hermod proceeded to the hall and alighted from his steed. He went in, and saw there sitting on the foremost seat his brother Balder.
+      - id: ride-4
+        text:
+          en: Hel will let Baldr go if all things, living and dead, weep for him.
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "52"
+            volume: prose-edda
+            pages: [143, 144]
+            quotes:
+              - text: But Hel replied that it should now be tried whether Balder was so
+                page: 143
+              - text: If all things, said she, both quick and dead, will weep for him, then he shall go back to the asas
+                page: 144
+      - id: ride-5
+        text:
+          en: Baldr sends Draupnir back to Odin as a keepsake, and Nanna sends gifts to Frigg.
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "52"
+            volume: prose-edda
+            pages: [144]
+            quotes:
+              - text: Hermod arose, and Balder accompanied him out of the hall. He took the ring Draupner and sent it as a keepsake to Odin. Nanna sent Frigg a kerchief and other gifts
+      - id: ride-6
+        text:
+          en: The gods send messengers over all the world, and people, animals, stones, trees and metals weep for Baldr.
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "53"
+            volume: prose-edda
+            pages: [144]
+            quotes:
+              - text: Then the asas sent messengers over all the world, praying that Balder might be wept out of Hel's power. All things did so, — men and beasts, the earth, stones, trees and all metals
+      - id: ride-7
+        text:
+          en: But a giantess named Thok refuses, and so he has to stay with Hel.
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "52"
+            volume: prose-edda
+            pages: [144]
+            quotes:
+              - text: if anything re- fuses to shed tears, then he shall remain with Hel.
+          - source: prose-edda
+            work: gylfe
+            passage: "53"
+            volume: prose-edda
+            pages: [144]
+            quotes:
+              - text: giantess (gygr= ogress) whose name was Thok. They requested her to weep Balder from Hel; but she answered
+              - text: Let Hel keep what she has!
+      - id: ride-8
+        text:
+          en: The *Prose Edda* says that people generally believe Thok to be Loki.
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "53"
+            volume: prose-edda
+            pages: [144, 145]
+            quotes:
+              - text: whose name was Thok.
+                page: 144
+              - text: It is generally believed tliat this Thok was Loke
+                page: 145
+  - id: return
+    title:
+      en: Revenge and return
+    claims:
+      - id: return-1
+        text:
+          en: In the *Poetic Edda*, Vali, Odin's son by Rind, fights when he is only one night old.
+        cites:
+          - source: poetic-edda
+            work: baldrs-draumar
+            passage: "11"
+            volume: poetic-edda
+            pages: [238]
+            quotes:
+              - text: Rind bears Vali in Vestrsalir, And one night old fights Othin’s son;
+      - id: return-2
+        text:
+          en: He kills Hod and so avenges his brother Baldr.
+        cites:
+          - source: poetic-edda
+            work: hyndluljoth
+            passage: "30"
+            volume: poetic-edda
+            pages: [267]
+            quotes:
+              - text: When Baldr o’er the hill of death was bowed ; And this to avenge was Vali swift, When his brother’s slayer soon he slew.
+          - source: poetic-edda
+            work: baldrs-draumar
+            passage: "9"
+            volume: poetic-edda
+            pages: [238]
+            quotes:
+              - text: Hoth thither bears
+              - text: of Baldr become,
+      - id: return-3
+        text:
+          en: At Ragnarok the earth sinks into the sea, and afterwards it rises again, green and new.
+        cites:
+          - source: poetic-edda
+            work: voluspo
+            passage: 57–59
+            volume: poetic-edda
+            pages: [64]
+            quotes:
+              - text: The sun turns black, earth sinks in the sea
+              - text: Now do I see the earth anew Rise all green from the waves again
+          - source: edition-notes
+            work: prose-edda
+            passage: p. 286
+            volume: prose-edda
+            pages: [294]
+            quotes:
+              - text: Ragnarok. The last day; the dissolution of the gods and the world
+      - id: return-4
+        text:
+          en: Then Baldr and Hod come back from Hel and live together in Odin's hall.
+        cites:
+          - source: poetic-edda
+            work: voluspo
+            passage: "62"
+            volume: poetic-edda
+            pages: [65]
+            quotes:
+              - text: Baldr and Hoth dwell
+              - text: in Hropt’s battle-hall,
+          - source: prose-edda
+            work: gylfe
+            passage: "58"
+            volume: prose-edda
+            pages: [156]
+            quotes:
+              - text: Then come Balder and Hoder from Hel.
+          - source: edition-notes
+            work: poetic-edda
+            passage: p. 25
+            volume: poetic-edda
+            pages: [65]
+            quotes:
+              - text: "Hropt: another name for Othin. His “battle-hall” is Valhall."
+      - id: return-5
+        text:
+          en: In the *Prose Edda*, they sit with the other gods who are left and talk of what happened long ago.
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "58"
+            volume: prose-edda
+            pages: [156]
+            quotes:
+              - text: Vidar and Vale live.
+              - text: Then come Balder and Hoder from Hel. They all sit together and talk about the things that happened aforetime
+  - id: saxo-story
+    title:
+      en: Balder and Hother in Saxo
+    claims:
+      - id: saxo-story-1
+        text:
+          en: Saxo's *Danish History* tells of Balder, a son of Odin, and holds that such gods are gods in name only.
+        cites:
+          - source: saxo
+            passage: 3 p. 84
+            volume: saxo
+            pages: [220]
+            quotes:
+              - text: Now it befell that Balder the son of Odin
+          - source: saxo
+            passage: 3 p. 88–89
+            volume: saxo
+            pages: [224, 225]
+            quotes:
+              - text: for Odin and Thor and the holy array of the gods fought for Balder.
+                page: 224
+              - text: We call them gods in a supposititious rather than in a real sense
+                page: 225
+      - id: saxo-story-2
+        text:
+          en: Balder falls in love with Nanna, but she loves Hother, a young man brought up by her father, King Gewar.
+        cites:
+          - source: saxo
+            passage: 3 p. 83–84
+            volume: saxo
+            pages: [219, 220]
+            quotes:
+              - text: his son Hother passed the length of his boyhood under the tutelage of King Gewar.
+                page: 219
+              - text: pleased Nanna, the daughter of Gewar, mightily, and she began to seek his embraces.
+                page: 219
+              - text: Balder the son of Odin was troubled at the sight of Nanna bathing, and was seized with boundless love.
+                page: 220
+      - id: saxo-story-3
+        text:
+          en: She refuses Balder, saying that a god cannot marry a mortal.
+        cites:
+          - source: saxo
+            passage: 3 p. 87
+            volume: saxo
+            pages: [223]
+            quotes:
+              - text: Balder entered the country of Gewar armed, in order to sue for Nanna.
+              - text: She replied, that a god could not wed with a mortal
+      - id: saxo-story-4
+        text:
+          en: In a sea battle Odin, Thor and other gods fight for Balder, until Hother cuts through the handle of Thor's club.
+        cites:
+          - source: saxo
+            passage: 3 p. 88
+            volume: saxo
+            pages: [224]
+            quotes:
+              - text: a naval battle was fought with Balder.
+              - text: for Odin and Thor and the holy array of the gods fought for Balder.
+              - text: Thor was swinging his club with marvellous might
+              - text: Hother, though his line had already fallen back, darted up, hewed off the club at the haft
+      - id: saxo-story-5
+        text:
+          en: The gods flee, and Hother takes Nanna to Sweden as his queen.
+        cites:
+          - source: saxo
+            passage: 3 p. 88–89
+            volume: saxo
+            pages: [224, 225]
+            quotes:
+              - text: And the gods, when they had lost this weapon, fled incontinently.
+                page: 224
+              - text: graced them with most reverent obsequies.
+                page: 225
+              - text: he went back to Gewar and enjoyed the coveted embraces of Nanna.
+                page: 225
+              - text: he brought his new queen back to Sweden
+                page: 225
+      - id: saxo-story-6
+        text:
+          en: Balder defeats Hother in later battles, but at last Hother meets him and stabs him in the side.
+        cites:
+          - source: saxo
+            passage: 3 p. 91
+            volume: saxo
+            pages: [227]
+            quotes:
+              - text: the misfortunes wherewith Balder had twice victoriously stricken him.
+          - source: saxo
+            passage: 3 p. 92–93
+            volume: saxo
+            pages: [228, 229]
+            quotes:
+              - text: Balder mustered the Danes to arms and met Hother in the field.
+                page: 228
+              - text: meeting Balder plunged his sword into his side, and laid him low half-dead.
+                page: 229
+      - id: saxo-story-7
+        text:
+          en: Three days later Balder dies of the wound, and his army buries him in a mound.
+        cites:
+          - source: saxo
+            passage: 3 p. 93
+            volume: saxo
+            pages: [229]
+            quotes:
+              - text: when three days had passed, Balder perished from the excessive torture of his wound ; and his body was given a royal funeral, the army causing it to be buried in a barrow which they had made.
+
+variants:
+  - id: v-domain
+    of: s2
+    title:
+      en: Breidablik on earth
+    claims:
+      - id: v-domain-1
+        text:
+          en: In the *Heimskringla*, Odin, a chief from Asia, settles at Sigtun and gives Baldr the domain of Breidablik.
+        cites:
+          - source: heimskringla
+            work: ynglinga-saga
+            passage: "2"
+            volume: heimskringla-1
+            pages: [241]
+            quotes:
+              - text: The country east of the Tanaquisl in Asia was
+              - text: In that city was a chief
+              - text: called Odin, and it was a great place for sacrifice.
+          - source: heimskringla
+            work: ynglinga-saga
+            passage: "5"
+            volume: heimskringla-1
+            pages: [244]
+            quotes:
+              - text: Odin took up his residence at the Mselare lake, at the place now called Sigtun.
+              - text: To the temple gods he gave also domains.
+              - text: Baldor in Breidablik; to all of them he gave good domains.
+  - id: v-boe
+    of: return-2
+    title:
+      en: Another avenger
+    claims:
+      - id: v-boe-1
+        text:
+          en: In Saxo's *Danish History*, Balder is avenged by Boe, Odin's son by Rinda, who kills Hother in battle.
+        cites:
+          - source: saxo
+            passage: 3 p. 99–100
+            volume: saxo
+            pages: [235, 236]
+            quotes:
+              - text: Then finding that Boe, his son by Rinda, was enamoured of the hardships of war, he called him, and bade him bear in mind the slaying of his brother
+                page: 235
+              - text: take vengeance on the murderers of Balder
+                page: 235
+              - text: Hother determined to
+                page: 236
+              - text: Then he met Boe in battle and was killed
+                page: 236
+
+notKnown: [domains]
+
+flags:
+  - note: "Domains. No listed source says in its own words what Baldr is the god of: the Eddas call him the best, brightest and most eloquent of the gods, the German Edda has only the poetic paraphrase “god of tears” (Dichtersprache 5), and Anderson's reading of him as light or summer is a theory. Is it right that the page prints “Not known from the sources” there? Recommended: yes."
+    by: drafter
+    date: 2026-12-24
+    status: resolved
+    answer: "Yes: nothing is stretched into a domain (standing rule of the owner, 2026-12-24)."

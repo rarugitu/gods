@@ -91,7 +91,7 @@ sky:
 ```
 
 - `domains.yaml`: what a god can be the god of, for the page and the filters. Kept short; a domain is added when a page needs it.
-- `glossary-kinds.yaml`: `being`, `person`, `place`, `object`.
+- `glossary-kinds.yaml`: `being`, `person`, `place`, `object`, `event`.
 - `foreign-languages.yaml`: language tags for names and words that are in no language of the site (`grc`, `la`, `non`). The key is a BCP 47 tag; a script can be part of it (`grc-Latn`). The site marks such words with the tag in the HTML. The codes of `languages.yaml` are valid tags too.
 
 ### `relations.yaml`: kinds of relation
@@ -482,7 +482,7 @@ Rules the format check enforces:
 
 ## 7. Glossary entry
 
-`content/glossary/<id>.yaml`: a being, a person, a place or an object that the stories mention and that has no page.
+`content/glossary/<id>.yaml`: a being, a person, a place, an object or an event that the stories mention and that has no page.
 
 ```yaml
 id: mock-mountain

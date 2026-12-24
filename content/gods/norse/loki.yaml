@@ -1,0 +1,1002 @@
+# Loki. English draft, 2026-12-24.
+id: loki
+pantheon: norse
+type: god
+name:
+  en: Loki
+original:
+  text: Loki
+  lang: non
+otherNames:
+  - text: Loke
+    lang: en
+  - text: Lopt
+    lang: en
+domains:
+  - domain: cunning
+    cites:
+      - source: prose-edda
+        work: gylfe
+        passage: "33"
+        volume: prose-edda
+        pages:
+          - 99
+        quotes:
+          - text: He is the originator of deceit
+          - text: His name is Loke, or Lopt.
+          - text: He surpasses other men in the craft called cunning, and cheats in all things.
+symbols:
+  - id: salmon
+    name:
+      en: salmon
+    cites:
+      - source: poetic-edda
+        work: lokasenna
+        passage: "65"
+        volume: poetic-edda
+        pages:
+          - 212
+        quotes:
+          - text: Loki hid himself in Franang’s waterfall in the guise of a salmon, and there the gods took him.
+  - id: net
+    name:
+      en: fishing net
+    cites:
+      - source: prose-edda
+        work: gylfe
+        passage: "54"
+        volume: prose-edda
+        pages:
+          - 145
+        quotes:
+          - text: he took flax and yarn and worked them into meshes, in the manner that nets have since been made
+          - text: Loke immediately sprang up, cast the net on the fire
+  - id: shoes
+    name:
+      en: shoes for air and sea
+    cites:
+      - source: prose-edda
+        work: poetical-diction
+        passage: p. 192
+        volume: prose-edda
+        pages:
+          - 200
+        quotes:
+          - text: Loke was far away, for he had the shoes with which he could run through the air and over the sea.
+relatives:
+  - id: parent-farbauti
+    kind: parent
+    name:
+      en: Farbauti
+    cites:
+      - source: prose-edda
+        work: gylfe
+        passage: "33"
+        volume: prose-edda
+        pages:
+          - 99
+        quotes:
+          - text: His name is Loke, or Lopt.
+          - text: His father is the giant Farbaute
+  - id: parent-laufey
+    kind: parent
+    name:
+      en: Laufey
+    cites:
+      - source: poetic-edda
+        work: thrymskvitha
+        passage: "17"
+        volume: poetic-edda
+        pages:
+          - 218
+        quotes:
+          - text: "Then Loki spake, the son of Laufey:"
+      - source: prose-edda
+        work: gylfe
+        passage: "33"
+        volume: prose-edda
+        pages:
+          - 99
+        quotes:
+          - text: His name is Loke, or Lopt.
+          - text: his mother's name is Laufey, or Nal.
+  - id: sibling-byleist
+    kind: sibling
+    name:
+      en: Byleist
+    cites:
+      - source: prose-edda
+        work: gylfe
+        passage: "33"
+        volume: prose-edda
+        pages:
+          - 99
+        quotes:
+          - text: His name is Loke, or Lopt.
+          - text: His brothers are Byleist and Helblinde.
+  - id: sibling-helblindi
+    kind: sibling
+    name:
+      en: Helblindi
+    cites:
+      - source: prose-edda
+        work: gylfe
+        passage: "33"
+        volume: prose-edda
+        pages:
+          - 99
+        quotes:
+          - text: His name is Loke, or Lopt.
+          - text: His brothers are Byleist and Helblinde.
+  - id: consort-sigyn
+    kind: consort
+    name:
+      en: Sigyn
+    cites:
+      - source: poetic-edda
+        work: lokasenna
+        passage: "65"
+        volume: poetic-edda
+        pages:
+          - 212
+        quotes:
+          - text: Sigyn, Loki’s wife, sat there
+  - id: consort-angrboda
+    kind: consort
+    name:
+      en: Angrboda
+    cites:
+      - source: poetic-edda
+        work: hyndluljoth
+        passage: "42"
+        volume: poetic-edda
+        pages:
+          - 270
+        quotes:
+          - text: The wolf did Loki with Angrbotha win, And Sleipnir bore he to Svathilfari ;
+  - id: child-fenrir
+    kind: child
+    name:
+      en: Fenrir
+    ref: glossary:fenrir
+    cites:
+      - source: poetic-edda
+        work: hyndluljoth
+        passage: "42"
+        volume: poetic-edda
+        pages:
+          - 270
+        quotes:
+          - text: The wolf did Loki with Angrbotha win, And Sleipnir bore he to Svathilfari ;
+      - source: prose-edda
+        work: gylfe
+        passage: "34"
+        volume: prose-edda
+        pages:
+          - 99
+        quotes:
+          - text: Loke had yet more children.
+          - text: A giantess in Jotunheim, hight Angerboda. With her he be- gat three children. The first was the Fenris-wolf ; the second, Jormungand, that is, the Midgard- serpent, and the third, Hel.
+  - id: child-midgard-serpent
+    kind: child
+    name:
+      en: Midgard serpent
+    ref: glossary:midgard-serpent
+    cites:
+      - source: prose-edda
+        work: gylfe
+        passage: "34"
+        volume: prose-edda
+        pages:
+          - 99
+        quotes:
+          - text: Loke had yet more children.
+          - text: A giantess in Jotunheim, hight Angerboda. With her he be- gat three children. The first was the Fenris-wolf ; the second, Jormungand, that is, the Midgard- serpent, and the third, Hel.
+  - id: child-hel
+    kind: child
+    name:
+      en: Hel
+    ref: hel
+    cites:
+      - source: prose-edda
+        work: gylfe
+        passage: "34"
+        volume: prose-edda
+        pages:
+          - 99
+        quotes:
+          - text: Loke had yet more children.
+          - text: A giantess in Jotunheim, hight Angerboda. With her he be- gat three children. The first was the Fenris-wolf ; the second, Jormungand, that is, the Midgard- serpent, and the third, Hel.
+  - id: child-sleipnir
+    kind: child
+    name:
+      en: Sleipnir
+    ref: glossary:sleipnir
+    cites:
+      - source: poetic-edda
+        work: hyndluljoth
+        passage: "42"
+        volume: poetic-edda
+        pages:
+          - 270
+        quotes:
+          - text: The wolf did Loki with Angrbotha win, And Sleipnir bore he to Svathilfari ;
+  - id: child-narfi
+    kind: child
+    name:
+      en: Narfi
+    cites:
+      - source: poetic-edda
+        work: lokasenna
+        passage: "65"
+        volume: poetic-edda
+        pages:
+          - 212
+        quotes:
+          - text: Loki hid himself in Franang’s waterfall in the guise of a salmon, and there the gods took him.
+          - text: He was bound with the bowels of his son Vali, but his son Narfi was changed to a wolf.
+  - id: child-vali
+    kind: child
+    name:
+      en: Vali
+    cites:
+      - source: poetic-edda
+        work: lokasenna
+        passage: "65"
+        volume: poetic-edda
+        pages:
+          - 212
+        quotes:
+          - text: Loki hid himself in Franang’s waterfall in the guise of a salmon, and there the gods took him.
+          - text: He was bound with the bowels of his son Vali, but his son Narfi was changed to a wolf.
+summary:
+  - id: s1
+    text:
+      en: Loki is counted among the gods, and his father is the giant Farbauti.
+    cites:
+      - source: prose-edda
+        work: gylfe
+        passage: "33"
+        volume: prose-edda
+        pages:
+          - 99
+        quotes:
+          - text: There is yet one who is numbered among the asas
+          - text: His name is Loke, or Lopt.
+          - text: His father is the giant Farbaute
+  - id: s2
+    text:
+      en: He often brings the gods into great trouble, and often helps them out again by his cunning.
+    cites:
+      - source: prose-edda
+        work: gylfe
+        passage: "33"
+        volume: prose-edda
+        pages:
+          - 99
+        quotes:
+          - text: His name is Loke, or Lopt.
+          - text: asas into great trouble, and often helped them out again, with his cunning contrivances.
+  - id: s3
+    text:
+      en: He lures the goddess [[idun|Idun]] away for the giant Thjazi, and later brings her back.
+    cites:
+      - source: prose-edda
+        work: brage
+        passage: "2"
+        volume: prose-edda
+        pages:
+          - 164
+          - 165
+        quotes:
+          - text: Loke coaxed Idun out of Asgard into a forest
+            page: 164
+          - text: Then came the giant Thjasse in the guise of an eagle, seized Idun and flew away with her
+            page: 164
+          - text: Loke turned her into the likeness of a nut, held her in his claws and flew with all his might.
+            page: 165
+          - text: When the falcon flew within the burg, he let himself drop down
+            page: 165
+  - id: s4
+    text:
+      en: Among his children are the wolf [[glossary:fenrir|Fenrir]], the [[glossary:midgard-serpent|Midgard serpent]] and [[hel|Hel]], who gives homes to those who die of sickness or old age.
+    cites:
+      - source: prose-edda
+        work: gylfe
+        passage: "34"
+        volume: prose-edda
+        pages:
+          - 99
+          - 100
+        quotes:
+          - text: Loke had yet more children.
+            page: 99
+          - text: A giantess in Jotunheim, hight Angerboda. With her he be- gat three children. The first was the Fenris-wolf ; the second, Jormungand, that is, the Midgard- serpent, and the third, Hel.
+            page: 99
+          - text: she should appoint abodes to them that are sent to her, namely, those who die from sickness or old age.
+            page: 100
+  - id: s5
+    text:
+      en: He causes the death of [[baldr|Baldr]], and he lies bound until [[glossary:ragnarok|Ragnarok]], the end of the world.
+    cites:
+      - source: poetic-edda
+        work: lokasenna
+        passage: "28"
+        volume: poetic-edda
+        pages:
+          - 201
+        quotes:
+          - text: "Loki spake: 28. “Thou wilt then, Frigg, that further I tell Of the ill that now I know; Mine is the blame that Baldr no more Thou seest ride home to the hall.”"
+      - source: prose-edda
+        work: gylfe
+        passage: 54–56
+        volume: prose-edda
+        pages:
+          - 145
+          - 147
+          - 151
+        quotes:
+          - text: A very great wrong did Loke perpetrate ; first of all in causing Bal- der's death
+            page: 145
+          - text: There he will lie bound until Eagnarok.
+            page: 147
+          - text: over the earth and burns up all the world
+            page: 151
+myths:
+  - id: builder
+    title:
+      en: The builder and his horse
+    claims:
+      - id: builder-1
+        text:
+          en: A builder offers the gods a stronghold safe from the giants, and asks for the goddess [[freyja|Freyja]], the sun and the moon.
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "43"
+            volume: prose-edda
+            pages:
+              - 117
+            quotes:
+              - text: a certain builder and offered to make them a burg
+              - text: it should be perfectly safe against the mountain- giants and frost-giants
+              - text: he should have Freyja, and he wanted the sun and moon besides.
+      - id: builder-2
+        text:
+          en: The gods agree, if he finishes the work in one winter without the help of any man.
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "43"
+            volume: prose-edda
+            pages:
+              - 117
+            quotes:
+              - text: he should get what he demanded if he could get the burg done in one winter
+              - text: It was also agreed that no man should help him with the work.
+      - id: builder-3
+        text:
+          en: On Loki's advice they let him use his horse Svadilfari, which hauls great rocks by night.
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "43"
+            volume: prose-edda
+            pages:
+              - 118
+            quotes:
+              - text: they should allow him to have the help of his horse, called Svadilfare, and at the suggestion of Loke this was granted him.
+              - text: by night he hauled stone for it with his horse. But it seemed a great wonder to the asas what great rocks that horse drew
+      - id: builder-4
+        text:
+          en: Three days before summer little work is left, and the gods threaten Loki with death if he does not stop the builder.
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "43"
+            volume: prose-edda
+            pages:
+              - 118
+            quotes:
+              - text: When there were three days left before summer, the work was all completed ex- cepting the burg gate.
+              - text: they threatened him with a cruel death if he could not contrive some way of preventing the builder
+      - id: builder-5
+        text:
+          en: In the shape of a mare, Loki lures the horse into the woods, and the work is not finished.
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "43"
+            volume: prose-edda
+            pages:
+              - 119
+            quotes:
+              - text: a mare suddenly ran out of the woods to the horse and began to neigh at him.
+              - text: ran after the mare, but she ran from him into the woods.
+              - text: the builder saw that his work was not going to be completed
+              - text: But Loke had run such a race with Svadilfare that he some time after bore a foal.
+      - id: builder-6
+        text:
+          en: The gods see that the builder is a mountain giant and call [[thor|Thor]], who kills him with his hammer.
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "43"
+            volume: prose-edda
+            pages:
+              - 119
+            quotes:
+              - text: it was really a mountain-giant that had come among them, they did not heed their oaths, but called on Thor. He came straightway, swung his hammer, Mjolner
+              - text: the first blow of the hammer, which broke his skull into small pieces
+      - id: builder-7
+        text:
+          en: "Some time later Loki gives birth to a grey foal with eight feet: [[glossary:sleipnir|Sleipnir]], the best of horses."
+        cites:
+          - source: poetic-edda
+            work: hyndluljoth
+            passage: "42"
+            volume: poetic-edda
+            pages:
+              - 270
+            quotes:
+              - text: The wolf did Loki with Angrbotha win, And Sleipnir bore he to Svathilfari ;
+          - source: prose-edda
+            work: gylfe
+            passage: "43"
+            volume: prose-edda
+            pages:
+              - 117
+              - 119
+              - 120
+            quotes:
+              - text: Whose is that horse Sleipner, and what is there to say about it?
+                page: 117
+              - text: he some time after bore a foal. It was gray, and had eight feet, and this is the
+                page: 119
+              - text: best horse among gods and men.
+                page: 120
+  - id: treasures
+    title:
+      en: The treasures of the gods
+    claims:
+      - id: treasures-1
+        text:
+          en: Loki cuts off all the hair of Sif, the wife of Thor.
+        cites:
+          - source: poetic-edda
+            work: lokasenna
+            passage: "1"
+            volume: poetic-edda
+            pages:
+              - 191
+              - 192
+            quotes:
+              - text: Thor came not, as he was on a journey in the East. Sif,
+                page: 191
+              - text: Thor’s wife, was there
+                page: 192
+          - source: prose-edda
+            work: poetical-diction
+            passage: p. 189
+            volume: prose-edda
+            pages:
+              - 197
+            quotes:
+              - text: Loke Laufey's son had once craftily cut all the hair off Sif
+      - id: treasures-2
+        text:
+          en: Thor seizes him, and he has to swear that she will get new hair of gold.
+        cites:
+          - source: prose-edda
+            work: poetical-diction
+            passage: p. 189
+            volume: prose-edda
+            pages:
+              - 197
+            quotes:
+              - text: when Thor found it out he seized Loke, and would have broken every bone in him, had he not pledged himself with an oath to get the swarthy elves to make for Sif a hair of gold that should grow like other hair.
+      - id: treasures-3
+        text:
+          en: The dwarfs called the sons of Ivaldi make the hair, the ship [[glossary:skidbladnir|Skidbladnir]] and [[odin|Odin]]'s spear [[glossary:gungnir|Gungnir]].
+        cites:
+          - source: prose-edda
+            work: poetical-diction
+            passage: p. 189
+            volume: prose-edda
+            pages:
+              - 197
+            quotes:
+              - text: Then went Loke to the dwarfs that are called Ivald's sons, and they made the hair and Skidbladner, and the spear that Odin owned and is called Gungner.
+          - source: prose-edda
+            work: gylfe
+            passage: "44"
+            volume: prose-edda
+            pages:
+              - 120
+            quotes:
+              - text: Skidbladner is the best of ships
+      - id: treasures-4
+        text:
+          en: Loki bets his head with the dwarf Brokk that Brokk's brother Sindri cannot make three treasures as good.
+        cites:
+          - source: prose-edda
+            work: poetical-diction
+            passage: p. 189–190
+            volume: prose-edda
+            pages:
+              - 197
+              - 198
+            quotes:
+              - text: Thereupon Loke wagered his head with the dwarf
+                page: 197
+              - text: who hight Brok, that his brother Sindre would not be able to make three other treasures equally as good as these were.
+                page: 198
+      - id: treasures-5
+        text:
+          en: Sindri makes a boar with golden bristles, the ring [[glossary:draupnir|Draupnir]] and [[glossary:mjolnir|the hammer]] of Thor.
+        cites:
+          - source: prose-edda
+            work: poetical-diction
+            passage: p. 190–191
+            volume: prose-edda
+            pages:
+              - 198
+              - 199
+            quotes:
+              - text: That was now a boar, and its bristles were of gold.
+                page: 198
+              - text: the smith took out of the furnace the gold ring called Draupner. Then Sindre placed iron in the furnace
+                page: 198
+              - text: Thereupon he took a hammer out of the furnace.
+                page: 198
+              - text: Then he gave to Thor the hammer
+                page: 199
+      - id: treasures-6
+        text:
+          en: The gods judge the hammer the best of all the treasures, and Loki loses the bet.
+        cites:
+          - source: prose-edda
+            work: poetical-diction
+            passage: p. 192
+            volume: prose-edda
+            pages:
+              - 200
+            quotes:
+              - text: the hammer was the best of all these treasures
+              - text: they declared that the dwarf had fairly won the wager. Then Loke offered to ransom his head.
+      - id: treasures-7
+        text:
+          en: When Brokk wants to cut off Loki's head, Loki says that the head is Brokk's, but not the neck.
+        cites:
+          - source: prose-edda
+            work: poetical-diction
+            passage: p. 192
+            volume: prose-edda
+            pages:
+              - 200
+            quotes:
+              - text: Now the dwarf wanted to cut the head off Loke, but Loke said that the head was his, but not the neck.
+              - text: Now Brok sewed Loke's mouth together
+      - id: treasures-8
+        text:
+          en: Brokk sews up Loki's mouth instead.
+        cites:
+          - source: prose-edda
+            work: poetical-diction
+            passage: p. 192
+            volume: prose-edda
+            pages:
+              - 200
+            quotes:
+              - text: Then the dwarf took thread and a knife and wanted to pierce holes in Loke's lips, so as to sew his mouth to- gether
+              - text: Now Brok sewed Loke's mouth together
+  - id: children
+    title:
+      en: The children of Loki
+    claims:
+      - id: children-1
+        text:
+          en: "With the giantess Angrboda, Loki has three children: Fenrir, the Midgard serpent and Hel."
+        cites:
+          - source: poetic-edda
+            work: hyndluljoth
+            passage: "42"
+            volume: poetic-edda
+            pages:
+              - 270
+            quotes:
+              - text: The wolf did Loki with Angrbotha win, And Sleipnir bore he to Svathilfari ;
+          - source: prose-edda
+            work: gylfe
+            passage: "34"
+            volume: prose-edda
+            pages:
+              - 99
+            quotes:
+              - text: Loke had yet more children.
+              - text: A giantess in Jotunheim, hight Angerboda. With her he be- gat three children. The first was the Fenris-wolf ; the second, Jormungand, that is, the Midgard- serpent, and the third, Hel.
+      - id: children-2
+        text:
+          en: The gods know prophecies that great misfortune will come to them from these three.
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "34"
+            volume: prose-edda
+            pages:
+              - 99
+            quotes:
+              - text: When the gods knew that these three children
+              - text: were aware of the prophecies that much woe and misfortune would thence come to
+      - id: children-3
+        text:
+          en: Odin throws the serpent into the deep sea that surrounds all lands.
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "20"
+            volume: prose-edda
+            pages:
+              - 88
+            quotes:
+              - text: Odin is called Alfather, for he is the father of all the gods
+          - source: prose-edda
+            work: gylfe
+            passage: "34"
+            volume: prose-edda
+            pages:
+              - 100
+            quotes:
+              - text: Alfather sent some of the gods to take the children and bring them to him. When they came to him he threw the ser- pent into the deep sea which surrounds all lands.
+      - id: children-4
+        text:
+          en: He casts Hel into Niflheim, where she gives homes to those who die of sickness or old age.
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "34"
+            volume: prose-edda
+            pages:
+              - 100
+            quotes:
+              - text: Alfather sent some of the gods to take the children
+              - text: Hel he cast into Nillheim
+              - text: she should appoint abodes to them that are sent to her, namely, those who die from sickness or old age.
+      - id: children-5
+        text:
+          en: Fenrir grows up among the gods, and later they bind him.
+        cites:
+          - source: poetic-edda
+            work: lokasenna
+            passage: "1"
+            volume: poetic-edda
+            pages:
+              - 192
+            quotes:
+              - text: the wolf Fenrir had bitten off his other hand when they had bound him.
+          - source: prose-edda
+            work: gylfe
+            passage: "35"
+            volume: prose-edda
+            pages:
+              - 100
+            quotes:
+              - text: The wolf was fostered by the asas at home
+  - id: insults
+    title:
+      en: The quarrel at Aegir's feast
+    claims:
+      - id: insults-1
+        text:
+          en: The gods feast in the hall of the giant Aegir, and Loki kills one of Aegir's servants.
+        cites:
+          - source: poetic-edda
+            work: lokasenna
+            passage: "1"
+            volume: poetic-edda
+            pages:
+              - 191
+              - 193
+            quotes:
+              - text: Ægir, who was also called Gymir, had prepared ale for the gods
+                page: 191
+              - text: The guests praised much the ability of Ægir’s serving-men. Loki might not endure that, and he slew Fimafeng.
+                page: 193
+          - source: edition-notes
+            work: poetic-edda
+            passage: p. 139
+            volume: poetic-edda
+            pages:
+              - 179
+            quotes:
+              - text: "Ægir: a giant who is also the god of the sea"
+      - id: insults-2
+        text:
+          en: The gods drive him away, but he comes back.
+        cites:
+          - source: poetic-edda
+            work: lokasenna
+            passage: "1"
+            volume: poetic-edda
+            pages:
+              - 193
+            quotes:
+              - text: Then the gods shook their shields and howled at Loki and drove him away to the forest, and thereafter set to drinking again. Loki turned back
+      - id: insults-3
+        text:
+          en: He reminds Odin that they once mixed their blood, and Odin has a seat given to him.
+        cites:
+          - source: poetic-edda
+            work: lokasenna
+            passage: 9–10
+            volume: poetic-edda
+            pages:
+              - 195
+            quotes:
+              - text: "Loki spake: 9. “Remember, Othin, in olden days That we both our blood have mixed ;"
+              - text: "Othin spake: 10. “Stand forth then, Vithar, and let the wolf’s father Find a seat at our feast ;"
+      - id: insults-4
+        text:
+          en: Then Loki quarrels with all the gods.
+        cites:
+          - source: poetic-edda
+            work: lokasenna
+            passage: "64"
+            volume: poetic-edda
+            pages:
+              - 212
+            quotes:
+              - text: "Loki spake: 64. “I have said to the gods and the sons of the gods The things that whetted my thoughts ;"
+          - source: prose-edda
+            work: poetical-diction
+            passage: p. 188
+            volume: prose-edda
+            pages:
+              - 196
+            quotes:
+              - text: Then Loke bandied hasty words wdth all the gods
+      - id: insults-5
+        text:
+          en: He tells [[frigg|Frigg]] that he is to blame if her son Baldr no longer rides home.
+        cites:
+          - source: poetic-edda
+            work: lokasenna
+            passage: 27–28
+            volume: poetic-edda
+            pages:
+              - 201
+            quotes:
+              - text: "Frigg spake : 27. “If a son like Baldr were by me now"
+              - text: "Loki spake: 28. “Thou wilt then, Frigg, that further I tell Of the ill that now I know; Mine is the blame that Baldr no more Thou seest ride home to the hall.”"
+      - id: insults-6
+        text:
+          en: It was Loki who gave the blind god Hod the mistletoe that killed Baldr.
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "50"
+            volume: prose-edda
+            pages:
+              - 140
+            quotes:
+              - text: Loke went and pulled up the mistletoe
+              - text: "Then said Loke: Do like the others and show honor to Balder; I will show you where he stands ; shoot at him with this wand. Hoder took the mistletoe and shot at Balder under the guidance of Loke. The dart pierced him and he fell dead to the ground."
+              - text: Hoder stood far to one side in the ring of men, because he was blind.
+          - source: prose-edda
+            work: gylfe
+            passage: "28"
+            volume: prose-edda
+            pages:
+              - 97
+            quotes:
+              - text: one of the asas, who is blind
+      - id: insults-7
+        text:
+          en: "In the end Thor comes and threatens Loki with Mjolnir, and Loki leaves: he gives way to Thor alone."
+        cites:
+          - source: poetic-edda
+            work: lokasenna
+            passage: 57–64
+            volume: poetic-edda
+            pages:
+              - 209
+              - 212
+            quotes:
+              - text: "Then came Thor forth, and spake: 57. “Unmanly one, cease, or the mighty hammer, Mjollnir, shall close thy mouth ;"
+                page: 209
+              - text: But before thee alone do I now go forth
+                page: 212
+  - id: binding
+    title:
+      en: The binding of Loki
+    claims:
+      - id: binding-1
+        text:
+          en: After the feast Loki hides in a waterfall in the shape of a salmon, and there the gods catch him.
+        cites:
+          - source: poetic-edda
+            work: lokasenna
+            passage: "65"
+            volume: poetic-edda
+            pages:
+              - 212
+            quotes:
+              - text: “Ale hast thou brewed, but, Ægir, now Such feasts shalt thou make no more ;
+              - text: And after that Loki hid himself in Franang’s waterfall in the guise of a salmon, and there the gods took him.
+      - id: binding-2
+        text:
+          en: In the *Prose Edda*, they drag a river with a net, and Thor seizes the salmon by the tail.
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "54"
+            volume: prose-edda
+            pages:
+              - 146
+              - 147
+            quotes:
+              - text: they dragged the net along to the sea.
+                page: 146
+              - text: Thor grasped after him and caught him, but he slipped in his hand so that
+                page: 146
+              - text: Thor did not get a firm hold before he got to the tail, and this is the reason why the salmon has so slim a tail.
+                page: 147
+      - id: binding-3
+        text:
+          en: The gods turn his son Narfi into a wolf and bind Loki with the entrails of another son, Vali.
+        cites:
+          - source: poetic-edda
+            work: lokasenna
+            passage: "65"
+            volume: poetic-edda
+            pages:
+              - 212
+            quotes:
+              - text: Loki hid himself in Franang’s waterfall in the guise of a salmon, and there the gods took him.
+              - text: He was bound with the bowels of his son Vali, but his son Narfi was changed to a wolf.
+      - id: binding-4
+        text:
+          en: "[[skadi|Skadi]], the wife of the god [[njord|Njord]], fastens a poisonous snake above Loki's face."
+        cites:
+          - source: poetic-edda
+            work: lokasenna
+            passage: "1"
+            volume: poetic-edda
+            pages:
+              - 192
+            quotes:
+              - text: There were Njorth and Skathi his wife
+          - source: poetic-edda
+            work: lokasenna
+            passage: "65"
+            volume: poetic-edda
+            pages:
+              - 212
+            quotes:
+              - text: Skathi took a poison-snake and fastened it up over Loki’s face, and the poison dropped thereon.
+      - id: binding-5
+        text:
+          en: His wife Sigyn sits beside him and holds a shell under the poison.
+        cites:
+          - source: poetic-edda
+            work: lokasenna
+            passage: "65"
+            volume: poetic-edda
+            pages:
+              - 212
+            quotes:
+              - text: Sigyn, Loki’s wife, sat there and held a shell under the poison
+      - id: binding-6
+        text:
+          en: When she carries the full shell away, the poison drops on him, and he struggles so hard that the whole earth shakes.
+        cites:
+          - source: poetic-edda
+            work: lokasenna
+            passage: "65"
+            volume: poetic-edda
+            pages:
+              - 212
+            quotes:
+              - text: when the shell was full she bore away the poison, and meanwhile the poison dropped on Loki.
+              - text: Then he struggled so hard that the whole earth shook therewith ; and now that is called an earthquake.
+                shown:
+                  en:
+                    text: Then he struggled so hard that the whole earth shook therewith; and now that is called an earthquake.
+          - source: edda-lelewel
+            work: ed-1828
+            passage: p. 64
+            volume: edda-lelewel-1828
+            pages:
+              - 35
+            quotes:
+              - text: W tym razie tak gwałtownym miotany jest poruszeniem, że się ziemia trzęsie. To teraz trzęsieniem nazywamy ziemi.
+                fromImage: true
+  - id: last-battle
+    title:
+      en: The last battle
+    claims:
+      - id: end-1
+        text:
+          en: When the last battle comes, Loki is loose from his bonds.
+        cites:
+          - source: poetic-edda
+            work: baldrs-draumar
+            passage: "14"
+            volume: poetic-edda
+            pages:
+              - 240
+            quotes:
+              - text: Till Loki wanders loose from his bonds, And to the last strife the destroyers come.”
+      - id: end-2
+        text:
+          en: He comes to the battlefield with all the friends of Hel.
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "55"
+            volume: prose-edda
+            pages:
+              - 150
+            quotes:
+              - text: The plain Vigrid
+              - text: To this place have also come Loke and Hrym
+              - text: all the friends of Hel.
+      - id: end-3
+        text:
+          en: He fights the god [[heimdall|Heimdall]], and they kill each other.
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "56"
+            volume: prose-edda
+            pages:
+              - 151
+            quotes:
+              - text: Loke fights with Heimdal, and they kill each other.
+variants:
+  - id: v-reason
+    of: binding-1
+    title:
+      en: The reason for the binding
+    claims:
+      - id: v-reason-1
+        text:
+          en: In the *Prose Edda*, the gods punish Loki for causing Baldr's death and for keeping him from being released from the realm of Hel.
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "54"
+            volume: prose-edda
+            pages:
+              - 145
+            quotes:
+              - text: "A very great wrong did Loke perpetrate ; first of all in causing Bal- der's death, and next in standing in the way of his being loosed from Hel. Did he get no pun- ishment for this misdeed ? Har answered : Yes, he was repaid for this in a way that he will long remember."
+  - id: v-sons
+    of: binding-3
+    title:
+      en: The son who becomes a wolf
+    claims:
+      - id: v-sons-1
+        text:
+          en: In the *Prose Edda*, the gods turn Loki's son Vali, not Narfi, into a wolf.
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "54"
+            volume: prose-edda
+            pages:
+              - 147
+            quotes:
+              - text: Then they took Loke's sons, Vale and Nare or Narfe. Vale they changed into the likeness of a wolf
+      - id: v-sons-2
+        text:
+          en: Vali then kills his brother Narfi, and the gods bind Loki with Narfi's entrails, not with Vali's.
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "54"
+            volume: prose-edda
+            pages:
+              - 147
+            quotes:
+              - text: he tore his brother Narfe to pieces, with whose intestines the asas bound Loke over the three rocks.

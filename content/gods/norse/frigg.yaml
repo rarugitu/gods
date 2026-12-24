@@ -1,0 +1,714 @@
+# Frigg. Drafted 2026-12-24.
+id: frigg
+pantheon: norse
+type: god
+name:
+  en: Frigg
+original:
+  text: Frigg
+  lang: non
+otherNames:
+  - text: Frigga
+    lang: en
+domains:
+  - domain: healing
+    cites:
+      - source: poetic-edda
+        work: oddrunargratr
+        passage: "8"
+        volume: poetic-edda
+        pages: [514]
+        quotes:
+          - text: So may the holy ones thee help, Frigg and Freyja and favoring gods, As thou hast saved me from sorrow now.
+      - source: edition-notes
+        work: poetic-edda
+        passage: p. 472
+        volume: poetic-edda
+        pages: [514]
+        quotes:
+          - text: Regarding Frigg as a goddess of healing
+symbols:
+  - id: falcon-guise
+    name:
+      en: a falcon guise
+    cites:
+      - source: prose-edda
+        work: poetical-diction
+        passage: p. 176
+        volume: prose-edda
+        pages: [184]
+        quotes:
+          - text: when he once flew out to amuse himself in Frigg's falcon-guise
+relatives:
+  - id: parent-fjorgvin
+    kind: parent
+    name:
+      en: Fjorgvin
+    cites:
+      - source: prose-edda
+        work: gylfe
+        passage: "9"
+        volume: prose-edda
+        pages: [73]
+        quotes:
+          - text: His wife hight Frigg, and she was the daughter of Fjorgvin
+  - id: consort-odin
+    kind: consort
+    name:
+      en: Odin
+    ref: odin
+    cites:
+      - source: poetic-edda
+        work: lokasenna
+        passage: "1"
+        volume: poetic-edda
+        pages: [191]
+        quotes:
+          - text: To this feast came Othin and Frigg, his wife.
+  - id: child-baldr
+    kind: child
+    name:
+      en: Baldr
+    ref: baldr
+    cites:
+      - source: poetic-edda
+        work: lokasenna
+        passage: "27"
+        volume: poetic-edda
+        pages: [201]
+        quotes:
+          - text: "Frigg spake : 27. “If a son like Baldr were by me now"
+      - source: edition-notes
+        work: poetic-edda
+        passage: p. 14
+        volume: poetic-edda
+        pages: [54]
+        quotes:
+          - text: The death of Baldr, the son of Othin and Frigg
+      - source: juengere-edda
+        work: skaldskaparmal
+        passage: "19"
+        volume: juengere-edda
+        pages: [168]
+        quotes:
+          - text: Ddins Weib, Balders Mutter
+
+summary:
+  - id: s1
+    text:
+      en: Frigg is the wife of [[odin|Odin]] and the mother of [[baldr|Baldr]].
+    cites:
+      - source: poetic-edda
+        work: lokasenna
+        passage: "1"
+        volume: poetic-edda
+        pages: [191]
+        quotes:
+          - text: To this feast came Othin and Frigg, his wife.
+      - source: poetic-edda
+        work: lokasenna
+        passage: "27"
+        volume: poetic-edda
+        pages: [201]
+        quotes:
+          - text: "Frigg spake : 27. “If a son like Baldr were by me now"
+      - source: edition-notes
+        work: poetic-edda
+        passage: p. 14
+        volume: poetic-edda
+        pages: [54]
+        quotes:
+          - text: The death of Baldr, the son of Othin and Frigg
+  - id: s2
+    text:
+      en: The *Prose Edda* names her first among the goddesses.
+    cites:
+      - source: prose-edda
+        work: gylfe
+        passage: "36"
+        volume: prose-edda
+        pages: [105]
+        quotes:
+          - text: "Whicli are the goddesses ? Har answered: Frigg is the first"
+  - id: s3
+    text:
+      en: She knows the fate of all but does not tell it.
+    cites:
+      - source: poetic-edda
+        work: lokasenna
+        passage: "29"
+        volume: poetic-edda
+        pages: [201]
+        quotes:
+          - text: fate of all does Frigg know well, Though herself she says it not.
+      - source: prose-edda
+        work: gylfe
+        passage: "20"
+        volume: prose-edda
+        pages: [88]
+        quotes:
+          - text: Frigg is his wife, and she knows the fate of men, although she tells not thereof
+  - id: s4
+    text:
+      en: She makes almost everything swear not to hurt Baldr, but not the mistletoe, and it kills him.
+    cites:
+      - source: prose-edda
+        work: gylfe
+        passage: "50"
+        volume: prose-edda
+        pages: [139, 140]
+        quotes:
+          - text: So Frigg ex- acted an oath from fire, water, iron and all kinds of metal, stones, earth, trees, sicknesses, beasts, birds and creeping things, that they should not hurt Balder.
+            page: 139
+          - text: a little shrub that is called the mistletoe, that seemed to me too young to exact an oath from.
+            page: 140
+          - text: Hoder took the mistletoe and shot at Balder under the guidance of Loke. The dart pierced him and he fell dead to the ground.
+            page: 140
+  - id: s5
+    text:
+      en: When she and Odin make a wager about a king, he goes to the king in disguise and is tortured.
+    cites:
+      - source: poetic-edda
+        work: grimnismol
+        passage: "1"
+        volume: poetic-edda
+        pages: [126, 127]
+        quotes:
+          - text: Othin replied that this was the greatest of lies; and they made a wager about this matter.
+            page: 126
+          - text: He wore a dark-blue mantle and called himself Grimnir, but said no more about himself
+            page: 126
+          - text: The king had him tortured to make him speak
+            page: 127
+      - source: poetic-edda
+        work: grimnismol
+        passage: "54"
+        volume: poetic-edda
+        pages: [145]
+        quotes:
+          - text: Now am I Othin, Ygg was I once
+
+myths:
+  - id: household
+    title:
+      en: Frigg and her household
+    claims:
+      - id: household-1
+        text:
+          en: Frigg's home is the hall Fensalir.
+        cites:
+          - source: poetic-edda
+            work: voluspo
+            passage: "34"
+            volume: poetic-edda
+            pages: [55]
+            quotes:
+              - text: But in Fensalir did Frigg weep sore
+          - source: prose-edda
+            work: gylfe
+            passage: "36"
+            volume: prose-edda
+            pages: [105]
+            quotes:
+              - text: Frigg is the first; she possesses the right lordly dwelling which is called Fen- saler.
+      - id: household-2
+        text:
+          en: The goddess Fulla carries her chest, looks after her shoes and knows her secrets.
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "36"
+            volume: prose-edda
+            pages: [105]
+            quotes:
+              - text: Whicli are the goddesses ?
+              - text: The fifth is Fulla
+              - text: she carries Frigg' s chest, takes care of her shoes and knows her secrets.
+      - id: household-3
+        text:
+          en: Another goddess, Hlin, guards the people whom Frigg wants to protect from danger.
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "36"
+            volume: prose-edda
+            pages: [105, 106]
+            quotes:
+              - text: Whicli are the goddesses ?
+                page: 105
+              - text: is Hlin, who guards those men whom Frigg wants to protect from any danger.
+                page: 106
+      - id: household-4
+        text:
+          en: Gna runs Frigg's errands in many worlds, on a horse that goes through the air and over the sea.
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "36"
+            volume: prose-edda
+            pages: [106, 107]
+            quotes:
+              - text: The fourteenth is Gna, whom Frigg sends on her errands into various worlds. She rides upon a
+                page: 106
+              - text: horse called Hofvarpner, tliat runs through the air and over the sea.
+                page: 107
+      - id: household-5
+        text:
+          en: In the *Poetic Edda*, Odin asks for Frigg's advice before he goes to match his wisdom with a giant.
+        cites:
+          - source: poetic-edda
+            work: vafthruthnismol
+            passage: "1"
+            volume: poetic-edda
+            pages: [109]
+            quotes:
+              - text: "Othin spake: 1. “Counsel me, Frigg, for I long to fare, And Vafthruthnir fain would find; In wisdom old with the giant wise Myself would I seek to match."
+      - id: household-6
+        text:
+          en: She would rather keep him at home, for she knows no giant as strong as this one.
+        cites:
+          - source: poetic-edda
+            work: vafthruthnismol
+            passage: "2"
+            volume: poetic-edda
+            pages: [109]
+            quotes:
+              - text: "Frigg spake: 2. “Heerfather here at home would I keep, Where the gods together dwell ; Amid all the giants an equal in might To Vafthruthnir know I none."
+      - id: household-7
+        text:
+          en: When he insists, she wishes him a safe journey and a safe return.
+        cites:
+          - source: poetic-edda
+            work: vafthruthnismol
+            passage: 3–4
+            volume: poetic-edda
+            pages: [109]
+            quotes:
+              - text: And fain would I know how Vafthruthnir now Lives in his lofty hall.
+              - text: Safe mayst thou go, safe come again, And safe be the way thou wendest !
+                shown:
+                  en:
+                    text: |-
+                      Safe mayst thou go, safe come again,
+                      And safe be the way thou wendest!
+          - source: edda-lelewel
+            work: ed-1828
+            passage: p. 20
+            volume: edda-lelewel-1828
+            pages: [13]
+            quotes:
+              - text: Zdrów pojeżdżaj! zdrów powracaj! bądź od bogiń pozdrowion!
+                fromImage: true
+  - id: mother
+    title:
+      en: The mother of Baldr
+    claims:
+      - id: mother-1
+        text:
+          en: When Baldr dreams of danger, Frigg makes fire, water, metals, stones, trees and animals swear not to hurt him.
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "50"
+            volume: prose-edda
+            pages: [139]
+            quotes:
+              - text: Balder dreamed dreams great and dangerous to his life.
+              - text: So Frigg ex- acted an oath from fire, water, iron and all kinds of metal, stones, earth, trees, sicknesses, beasts, birds and creeping things, that they should not hurt Balder.
+      - id: mother-2
+        text:
+          en: "[[loki|Loki]], in the shape of a woman, asks her whether all things have sworn."
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "50"
+            volume: prose-edda
+            pages: [139, 140]
+            quotes:
+              - text: When Loke, Laufey's son, saw this, it
+                page: 139
+              - text: So he went to Frigg, in Fensal, having taken on himself the likeness of a woman.
+                page: 140
+              - text: "Then asked the woman : Have all things taken an oath to spare Balder?"
+                page: 140
+      - id: mother-3
+        text:
+          en: Frigg answers that the mistletoe seemed to her too young.
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "50"
+            volume: prose-edda
+            pages: [140]
+            quotes:
+              - text: "Frigg answered : West of Valhal there grows a little shrub that is called the mistletoe, that seemed to me too young to exact an oath from."
+      - id: mother-4
+        text:
+          en: Loki gives it to the blind god Hod and guides him, and Hod kills Baldr with it.
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "50"
+            volume: prose-edda
+            pages: [140]
+            quotes:
+              - text: Loke went and pulled up the mistletoe and proceeded to the meeting. Hoder stood far to one side in the ring of men, because he was blind.
+              - text: shoot at him with this wand. Hoder took the mistletoe and shot at Balder under the guidance of Loke. The dart pierced him and he fell dead to the ground.
+          - source: prose-edda
+            work: gylfe
+            passage: "28"
+            volume: prose-edda
+            pages: [97]
+            quotes:
+              - text: Hoder higlit one of the asas, who is blind
+      - id: mother-5
+        text:
+          en: At her request Hermod, Baldr's brother, rides to [[hel|Hel]], the goddess of the dead, but he cannot bring Baldr back.
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "50"
+            volume: prose-edda
+            pages: [141]
+            quotes:
+              - text: Frigg spoke and asked who there might be among the asas who desired to win all her love and good will by riding the way to Hel and trying to find Balder
+              - text: Her- mod mounted him and galloped away.
+          - source: prose-edda
+            work: gylfe
+            passage: 52–53
+            volume: prose-edda
+            pages: [143, 144]
+            quotes:
+              - text: saw there sitting on the foremost seat his brother Balder.
+                page: 143
+              - text: Let Hel keep what she has!
+                page: 144
+          - source: edition-notes
+            work: poetic-edda
+            passage: p. 196
+            volume: poetic-edda
+            pages: [236]
+            quotes:
+              - text: dwelling of Hel, goddess of the dead.
+      - id: mother-6
+        text:
+          en: In the *Poetic Edda*, Loki tells Frigg at a feast that he is to blame for Baldr's absence.
+        cites:
+          - source: poetic-edda
+            work: lokasenna
+            passage: "1"
+            volume: poetic-edda
+            pages: [191]
+            quotes:
+              - text: To this feast came Othin and Frigg, his wife.
+          - source: poetic-edda
+            work: lokasenna
+            passage: "28"
+            volume: poetic-edda
+            pages: [201]
+            quotes:
+              - text: "Loki spake: 28. “Thou wilt then, Frigg, that further I tell Of the ill that now I know; Mine is the blame that Baldr no more Thou seest ride home to the hall."
+      - id: mother-7
+        text:
+          en: At [[glossary:ragnarok|Ragnarok]], the end of the world, she suffers a second grief, when the wolf [[glossary:fenrir|Fenrir]] kills Odin.
+        cites:
+          - source: poetic-edda
+            work: voluspo
+            passage: "53"
+            volume: poetic-edda
+            pages: [62]
+            quotes:
+              - text: Now comes to Hlin yet another hurt, When Othin fares to fight with the wolf
+              - text: For there must fall the joy of Frigg.
+          - source: prose-edda
+            work: gylfe
+            passage: "56"
+            volume: prose-edda
+            pages: [151]
+            quotes:
+              - text: The wolf swallows Odin, and thus causes his death
+              - text: over the earth and burns up all the world.
+          - source: edition-notes
+            work: poetic-edda
+            passage: p. 22
+            volume: poetic-edda
+            pages: [62]
+            quotes:
+              - text: "Hlin: apparently another name for Frigg, Othin’s wife. After losing her son Baldr, she is fated now to see Othin slain by the wolf Fenrir."
+  - id: wager
+    title:
+      en: The wager over King Geirrod
+    claims:
+      - id: wager-1
+        text:
+          en: Odin and Frigg look over all the worlds from the seat Hlidskjalf.
+        cites:
+          - source: poetic-edda
+            work: grimnismol
+            passage: "1"
+            volume: poetic-edda
+            pages: [126]
+            quotes:
+              - text: Othin and Frigg sat in Hlithskjolf and looked over all the worlds.
+          - source: prose-edda
+            work: gylfe
+            passage: "9"
+            volume: prose-edda
+            pages: [72, 73]
+            quotes:
+              - text: Asgard is a place called Hlidskjalf, and when
+                page: 72
+              - text: Odin seated himself there in the high-seat
+                page: 73
+      - id: wager-2
+        text:
+          en: Odin points out that his foster-son Geirrod is a king, while hers, Agnar, has children with a giantess in a cave.
+        cites:
+          - source: poetic-edda
+            work: grimnismol
+            passage: "1"
+            volume: poetic-edda
+            pages: [126]
+            quotes:
+              - text: "Othin said : “Seest thou Agnar, thy"
+              - text: how he begets children with a giantess in the cave? But Geirröth, my fosterling, is a king, and now rules over his land.
+      - id: wager-3
+        text:
+          en: Frigg answers that Geirrod is so mean that he tortures guests when he thinks there are too many.
+        cites:
+          - source: poetic-edda
+            work: grimnismol
+            passage: "1"
+            volume: poetic-edda
+            pages: [126]
+            quotes:
+              - text: But Geirröth, my fosterling, is a king
+              - text: "Frigg said: “He is so miserly that he tortures his guests if he thinks that too many of them come to him."
+      - id: wager-4
+        text:
+          en: Odin calls this the greatest of lies, and they make a wager about it.
+        cites:
+          - source: poetic-edda
+            work: grimnismol
+            passage: "1"
+            volume: poetic-edda
+            pages: [126]
+            quotes:
+              - text: Othin replied that this was the greatest of lies; and they made a wager about this matter.
+      - id: wager-5
+        text:
+          en: The king is in truth hospitable, but Frigg sends Fulla to warn him of a magician whom no dog will attack.
+        cites:
+          - source: poetic-edda
+            work: grimnismol
+            passage: "1"
+            volume: poetic-edda
+            pages: [126]
+            quotes:
+              - text: Frigg sent her
+              - text: Fulla, to Geirröth. She bade the king beware lest a magician who was come thither to his land should bewitch him, and told this sign concerning him, that no dog was so fierce as to leap at him. Now it was a very great slander that King Geirröth was not hospitable
+      - id: wager-6
+        text:
+          en: Odin comes under the name Grimnir, and the king has him tortured between two fires for eight nights.
+        cites:
+          - source: poetic-edda
+            work: grimnismol
+            passage: "1"
+            volume: poetic-edda
+            pages: [126, 127]
+            quotes:
+              - text: nevertheless he had them take the man whom the dogs would not attack. He wore a dark-blue mantle and called himself Grimnir
+                page: 126
+              - text: The king had him tortured to make him speak, and set him between two fires, and he sat there eight nights.
+                page: 127
+          - source: poetic-edda
+            work: grimnismol
+            passage: "54"
+            volume: poetic-edda
+            pages: [145]
+            quotes:
+              - text: Now am I Othin, Ygg was I once
+      - id: wager-7
+        text:
+          en: At last Odin says who he is, and Geirrod stumbles, falls on his own sword and dies.
+        cites:
+          - source: poetic-edda
+            work: grimnismol
+            passage: 53–54
+            volume: poetic-edda
+            pages: [145, 146]
+            quotes:
+              - text: now Othin behold !
+                page: 145
+              - text: Now am I Othin, Ygg was I once
+                page: 145
+              - text: King Geirröth sat and had his sword on his knee
+                page: 146
+              - text: The king stumbled and fell forward, and the sword pierced him through, and slew him.
+                page: 146
+  - id: longobards
+    title:
+      en: The name of the Longobards
+    claims:
+      - id: longobards-1
+        text:
+          en: In Saxo's *Danish History*, the land of the Danes suffers from a famine.
+        cites:
+          - source: saxo
+            passage: 8 p. 342–343
+            volume: saxo
+            pages: [478, 479]
+            quotes:
+              - text: so that the land lacked victual, and was worn with a weary famine.
+                page: 478
+              - text: Meanwhile, the land of the Danes
+                page: 479
+      - id: longobards-2
+        text:
+          en: The people decide by lot who must leave the country.
+        cites:
+          - source: saxo
+            passage: 8 p. 342–343
+            volume: saxo
+            pages: [478, 479]
+            quotes:
+              - text: choose by lot men who should quit the country.
+                page: 478
+              - text: So the fortunes of all were staked upon the lot and those upon whom it fell were doomed to be banished.
+                page: 479
+      - id: longobards-3
+        text:
+          en: Those who go sail as far as Gotland.
+        cites:
+          - source: saxo
+            passage: 8 p. 343
+            volume: saxo
+            pages: [479]
+            quotes:
+              - text: those upon whom it fell were doomed to be banished.
+              - text: sailing past Moring, they came to anchor at Gotland
+      - id: longobards-4
+        text:
+          en: There, as Saxo reports from the writer Paulus, the goddess Frigg prompts them to call themselves Longobards, or Lombards.
+        cites:
+          - source: saxo
+            passage: 8 p. 343
+            volume: saxo
+            pages: [479]
+            quotes:
+              - text: they came to anchor at Gotland ; where, according to Paulus,1 they are said to have been prompted by the goddess Frigg to take the name of the Longobardi [Lombards], whose nation they afterwards founded.
+      - id: longobards-5
+        text:
+          en: They march on across a great part of the world and at last find a home in Italy.
+        cites:
+          - source: saxo
+            passage: 8 p. 343
+            volume: saxo
+            pages: [479]
+            quotes:
+              - text: began to march overland. They crossed and wasted a great portion of the world ; and at last, finding an abode in Italy, changed the ancient name of the nation for their own.
+  - id: golden-image
+    title:
+      en: The golden image in Saxo
+    claims:
+      - id: golden-image-1
+        text:
+          en: In Saxo's *Danish History*, Frigga is the queen of Odin, who is falsely honoured as a god.
+        cites:
+          - source: saxo
+            passage: 1 p. 30–31
+            volume: saxo
+            pages: [166, 167]
+            quotes:
+              - text: At this time there was one Odin, who was credited over all Europe with the honour, which was false, of godhead
+                page: 166
+              - text: But his queen Frigga
+                page: 167
+      - id: golden-image-2
+        text:
+          en: When the kings of the North have a golden image of Odin made, Frigga has smiths strip off its gold for her own finery.
+        cites:
+          - source: saxo
+            passage: 1 p. 30–31
+            volume: saxo
+            pages: [166, 167]
+            quotes:
+              - text: The kings of the North, desiring more zealously
+                page: 166
+              - text: to worship his deity, ernbounded his likeness in a golden image
+                page: 167
+              - text: to go forth more beautified, called smiths, and had the gold stripped from the statue.
+                page: 167
+      - id: golden-image-3
+        text:
+          en: Odin hangs the smiths and sets the image on a pedestal, where it speaks when a mortal touches it.
+        cites:
+          - source: saxo
+            passage: 1 p. 31
+            volume: saxo
+            pages: [167]
+            quotes:
+              - text: Odin hanged them, and mounted the statue upon a pedestal, which by the marvellous skill of his art he made to speak when a mortal touched it.
+      - id: golden-image-4
+        text:
+          en: Frigga takes a servant as her lover, and by his device she breaks the image down.
+        cites:
+          - source: saxo
+            passage: 1 p. 31
+            volume: saxo
+            pages: [167]
+            quotes:
+              - text: Frigga preferred the splendour of her own apparel to the divine honours of her husband, and submitted herself to the embraces of one of her servants ; and it was by this man's device she broke down the image
+      - id: golden-image-5
+        text:
+          en: Odin goes into exile in shame and returns after her death.
+        cites:
+          - source: saxo
+            passage: 1 p. 31–32
+            volume: saxo
+            pages: [167, 168]
+            quotes:
+              - text: Thus Odin, wounded by the double trespass of his wife
+                page: 167
+              - text: took to an exile overflowing with noble shame
+                page: 167
+              - text: The death of Odin's wife revived the ancient splendour of his name, and seemed to wipe out the disgrace upon his deity ; so, returning from exile
+                page: 168
+
+variants:
+  - id: v-brothers
+    of: consort-odin
+    title:
+      en: Odin's two brothers
+    claims:
+      - id: v-brothers-1
+        text:
+          en: In the *Heimskringla*, Odin, a chief in Asia, is away so long that his two brothers share his wife, Frigg.
+        cites:
+          - source: heimskringla
+            work: ynglinga-saga
+            passage: 2–3
+            volume: heimskringla-1
+            pages: [241, 242]
+            quotes:
+              - text: The country east of the Tanaquisl in Asia was
+                page: 241
+              - text: In that city was a chief
+                page: 241
+              - text: Odin had two brothers
+                page: 241
+              - text: had been so long away that the people of Asa doubted if he would ever return home,
+                page: 242
+              - text: both of them took his wife Frigg to themselves.
+                page: 242
+      - id: v-brothers-2
+        text:
+          en: Then he comes home and takes her back.
+        cites:
+          - source: heimskringla
+            work: ynglinga-saga
+            passage: "3"
+            volume: heimskringla-1
+            pages: [242]
+            quotes:
+              - text: both of them took his wife Frigg to themselves. Odin soon after returned home, and took his mfe back.
