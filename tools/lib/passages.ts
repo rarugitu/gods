@@ -1149,15 +1149,19 @@ export function formatAddress(
 /**
  * The passage of an address as a citation on a page prints it: the words of
  * `formatAddress` without the name of the work, which the citation gives
- * itself, and with a no-break space between a word and its number.
+ * itself, and with a no-break space between a word and its number. `named`
+ * is the work that the citation names: any other stands before its passage.
  */
 export function formatPassage(
   sourceId: string,
   address: Address,
   lang: string,
   options?: PassagesOptions,
+  named?: string,
 ): string {
-  const work = address.items[0]?.work;
+  // An address of a source with one work names none, and neither does its
+  // citation: the title of the source is the name.
+  const work = address.items[0]?.work === null ? null : named;
   return displayItems(sourceId, address, lang, options, NO_BREAK_SPACE, work);
 }
 

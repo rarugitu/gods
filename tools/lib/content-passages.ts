@@ -35,6 +35,11 @@ export interface PassageOfCitation {
  * schemes, for a source without one, and when it is not an address of the
  * source's scheme (the content check reports that as `passage-form`). A
  * schemes file that cannot be read throws a `PassagesError`.
+ *
+ * A passage of a source with several works goes with the work in front of it,
+ * as the scheme writes it. A passage that names the work itself is read as it
+ * stands, and the name is printed once: by the citation when it names that
+ * work, before the passage when it names none.
  */
 export function printedPassage(
   root: string,
@@ -53,16 +58,21 @@ export function printedPassage(
   const scheme = schemes.find((item) => item.source === source);
   if (scheme === undefined) return passage;
 
-  let stored = passage;
+  const forms = [passage];
   if (work !== undefined && scheme.delegates === "sources") {
     const original = originalAddress(schemes, work, passage);
-    if (!("address" in original)) return passage;
-    stored = original.address;
+    if ("address" in original) forms.unshift(original.address);
   } else if (work !== undefined) {
-    stored = `${work} ${passage}`;
+    forms.unshift(`${work} ${passage}`);
   }
-  const parsed = tryParseAddress(source, stored, options);
-  return parsed.ok
-    ? formatPassage(source, parsed.address, lang, options)
-    : passage;
+  for (const form of forms) {
+    const parsed = tryParseAddress(source, form, options);
+    if (!parsed.ok) continue;
+    // A passage that names another work than its citation is a fault, and
+    // printed as it is stored. An address names no work where there is one.
+    const own = parsed.address.items[0]?.work ?? work;
+    if (work !== undefined && own !== work) continue;
+    return formatPassage(source, parsed.address, lang, options, work);
+  }
+  return passage;
 }

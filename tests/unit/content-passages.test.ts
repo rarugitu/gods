@@ -152,6 +152,37 @@ test("the numbers of an original stay in figures, the same in every language", (
   }
 });
 
+test("a passage that names its work itself", () => {
+  // The citation names no work: the name is not lost.
+  assert.deepEqual(printed("poetic-edda", undefined, "voluspo 45–46"), [
+    "Voluspo 45–46",
+    "Voluspo 45–46",
+  ]);
+  assert.deepEqual(printed("edition-notes", undefined, "iliada-3 p. 159"), [
+    "Iliada (Dmochowski), vol. 3, p.~159",
+    "Iliada (Dmochowski), t. 3, s.~159",
+  ]);
+  // The citation names it too: it is printed once, and the passage in words.
+  assert.deepEqual(printed("hyginus", "fabulae", "fabulae 139 p. 17"), [
+    "fab.~139, p.~17",
+    "fab.~139, s.~17",
+  ]);
+  assert.deepEqual(printed("originals", "przemiany", "przemiany 1.76–88"), [
+    "1.76–88",
+    "1.76–88",
+  ]);
+  // A list that goes on in another work names that one.
+  assert.deepEqual(printed("poetic-edda", "voluspo", "45; hovamol 3"), [
+    "45; Hovamol 3",
+    "45; Hovamol 3",
+  ]);
+  // Another work than the cited one is a fault, and stays as it is stored.
+  assert.deepEqual(printed("poetic-edda", "voluspo", "hovamol 45"), [
+    "hovamol 45",
+    "hovamol 45",
+  ]);
+});
+
 test("the address schemes have their words in every language of the site", () => {
   const languages = model.languages.map((language) => language.code).sort();
   const file = loadSchemes();
