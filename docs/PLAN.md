@@ -199,9 +199,9 @@ Each batch runs the chain of section 7 for its pages. Glossary entries are draft
 | Roman 2 | Vesta, Janus, Saturn, Ceres | done |
 | Roman 3 | Neptune, Apollo, Diana, Vulcan, Mercury | done |
 | Roman 4 | Introduction to Roman mythology; pass over links and glossary | done |
-| Norse 1 | Thor, Loki, Baldr, Frigg | doing: being harvested on `milestone/m5-norse` |
-| Norse 2 | Freyja, Freyr, Njord, Skadi | doing: being harvested on `milestone/m5-norse` |
-| Norse 3 | Tyr, Heimdall, Idun, Bragi, Hel | todo |
+| Norse 1 | Thor, Loki, Baldr, Frigg | doing: checked in English, being translated |
+| Norse 2 | Freyja, Freyr, Njord, Skadi | doing: checked in English, being translated |
+| Norse 3 | Tyr, Heimdall, Idun, Bragi, Hel | doing: harvested, being drafted |
 | Norse 4 | Introduction to Norse mythology; pass over links and glossary | todo |
 
 ### M6 Release, and one dated task
