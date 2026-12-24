@@ -623,7 +623,7 @@ checked:
   pl:
     date: 2026-12-24
     fingerprint: sha256:41c7a2e8… # the same for "pl"
-    of: sha256:77b09f3d… # the English text it was compared with, without the evidence
+    of: sha256:77b09f3d… # what it was compared with: the English text and the stored quotes it shows
 ```
 
 It says: a fresh checker has read everything a reader of this language sees of this file, as it is now, and stands by it. The Checker of the pre-check gives it in the default language, the agent of the language check in any other.
@@ -632,15 +632,15 @@ It says: a fresh checker has read everything a reader of this language sees of t
 node tools/content/stamp.ts <file key> <language>
 ```
 
-The tool refuses while a text is missing, while a flag is open that names the language or none, and in the default language while a statement has no current verdict `supported`. **Only the checker runs it**, never the Drafter, the Translator or the session; `approve.ts` never writes a stamp.
+The tool refuses while a text is missing, while a flag is open that names the language or none, and in the default language while a statement has no current verdict `supported`; also when the file has a current stamp already. **Only the checker runs it**, never the Drafter, the Translator or the session; `approve.ts` never writes a stamp.
 
 | State (`stampState`) | Means |
 |---|---|
 | current | The text is the one that was read; for a translation, the text in the default language too |
 | stale | The text has changed since. In the default language also when the evidence of a citation has |
-| outdated | A translation only: its own text is the same, but the text it was compared with (`of`) has changed |
+| outdated | A translation only: its own text is the same, but what it was compared with (`of`) has changed: the text in the default language, or a stored quote it shows |
 
-`of` is `textFingerprint` of the default language: what a reader sees there, **without the evidence**. So a corrected scan page does not send a translation back to be checked, and a changed sentence, title or shown quote does. The content check warns of a stamp that is not current (`stamp-stale`). No fingerprint covers a stamp. The format check asks for `of` on a translation and refuses it in the default language.
+`of` is `textFingerprint(doc, <language of the translation>)`: what a reader sees in the default language and the **stored `text` of every quote that has a `shown` in the language of the translation**, because the shown words are made from it. The volume, the scan pages and the quotes that the translation does not show stay out. So a corrected scan page does not send a translation back to be checked; a changed sentence, title or shown quote does, and so does a stored quote behind a modernised spelling or a translation of our own. The content check warns of a stamp that is not current (`stamp-stale`). No fingerprint covers a stamp. The format check asks for `of` on a translation and refuses it in the default language.
 
 ### Approvals and fingerprints
 

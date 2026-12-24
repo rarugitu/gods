@@ -189,8 +189,12 @@ test("the repository's list of steps is valid and holds every kind of check", ()
   );
   assert.equal(commandOf("content"), contentCommand(loadSiteConfig().released));
   assert.equal(contentCommand(false), "node tools/content/check.ts");
-  // After the release the rules of the release stay in force.
-  assert.equal(contentCommand(true), "node tools/content/check.ts --release");
+  // After the release its rules stay in force for what is approved. A plain
+  // --release would make every new draft an error.
+  assert.equal(
+    contentCommand(true),
+    "node tools/content/check.ts --after-release",
+  );
   // The evidence is checked after the content, and as it is in the repository.
   assert.equal(commandOf("evidence"), "node tools/evidence/check.ts");
   assert.equal(names.indexOf("evidence"), names.indexOf("content") + 1);

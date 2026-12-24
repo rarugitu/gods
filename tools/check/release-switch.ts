@@ -788,10 +788,7 @@ async function main(): Promise<number> {
             fingerprint(doc, lang),
           );
           if ("of" in record && record.of !== undefined) {
-            renewed = renewed.replaceAll(
-              record.of,
-              textFingerprint(doc, doc.defaultLanguage),
-            );
+            renewed = renewed.replaceAll(record.of, textFingerprint(doc, lang));
           }
         }
       }

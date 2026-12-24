@@ -1122,7 +1122,7 @@ function coverageWords(
   const base = escapeMarkdown(languageName(model, model.defaultLanguage));
   return [
     ...plain,
-    `This review covers language and name forms only, so this fingerprint does not cover the evidence: the volume and the scan pages of a citation, and the stored passages that the ${name} page does not print. Those belong to the approval of the ${base} text, which is given claim by claim against the passages and goes stale when one of them changes; the ${name} approval then waits until the ${base} text is approved again. The stamp of the language check also names the ${base} text the translation was compared with: when a word of that text changes, the ${name} text is checked again.`,
+    `This review covers language and name forms only, so this fingerprint does not cover the evidence: the volume and the scan pages of a citation, and the stored passages that the ${name} page does not print. Those belong to the approval of the ${base} text, which is given claim by claim against the passages and goes stale when one of them changes; the ${name} approval then waits until the ${base} text is approved again. The stamp of the language check also names the ${base} text the translation was compared with: when a word of that text changes, or the stored words of a quote that the ${name} page shows, the ${name} text is checked again.`,
     "",
   ];
 }

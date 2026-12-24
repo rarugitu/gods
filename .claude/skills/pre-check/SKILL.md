@@ -81,7 +81,7 @@ What is wrong there becomes a flag on the statement or on the file, with one rec
 
 `image:<id>` has no statements. Check instead:
 
-1. **The record against the holder's own page** (`origin`): title, maker, date, institution, credit line, and the licence in the holder's words, for this image. The holder's record names the god. If the page cannot be reached, say so and do not stamp.
+1. **The record against the holder's own page** (`origin`): title, maker, date, institution, credit line, and the licence in the holder's words, for this image. The holder's record names the god. Where the holder's web pages turn programs away, the holder's own data service (the API record of the object) counts as the holder's record; name the address you used. If neither can be reached, say so and do not stamp.
 2. **The picture itself:** open the image file with the Read tool. The alt text says what is seen in it, and nothing that is not: count figures and attributes, left and right, material, what is broken off. Then the points of the guide's section 14.
 3. A fault becomes a flag on the file (`flags:` of the record) with one recommendation.
 
@@ -107,6 +107,8 @@ Judge only the statements that changed or are new: those you were given, and any
    ```
 
    By that you say that you have read everything a reader of the English sees of this file, as it is now, and stand by it. The tool refuses while a statement is not `supported`, a verdict is missing or stale, or a flag is open. Then there is no stamp yet: report it. When the findings are mended and the flags answered, you or another fresh Checker look at the changes and the answers, and stamp. Never write `checked:` by hand, and never stamp what you have not read.
+
+   If the tool refuses because of a format problem in **another file**, another agent is at work there: wait a little and run it again. Never mend a file that is not yours; if the problem stays, report it.
 
 ## Boundaries
 

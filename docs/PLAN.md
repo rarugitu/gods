@@ -201,7 +201,7 @@ Each batch runs the chain of section 7 for its pages. Glossary entries are draft
 
 | ID | Task | Done when | Size | Status |
 |---|---|---|---|---|
-| 6.1 | **Full audit.** All checks; every page meets the PRD's definition of done; manual accessibility checklist; every image record; every link | No open finding | M | todo |
+| 6.1 | **Full audit.** All checks; every page meets the PRD's definition of done; manual accessibility checklist; every image record; every link. `node tools/content/check.ts --release` passes. A fresh agent reads the labels in `content/data/*.yaml` and the interface texts in `src/i18n/*.yaml` in both languages: no stamp and no approval covers them | No open finding | M | todo |
 | 6.2 | **Final yes and release.** The owner accepts phase 1 in plain words; nothing goes public before that. The release setting is switched, the 42 pages go public together, and the release is tagged | Gate G6; the public site shows every approved page | S | todo |
 | D1 | **1 January 2027.** The public-domain limits move to 1956 and 1931. Re-check `SOURCES.md` on that day. The owner decided on 2026-12-23 that the moved limits are not used to admit anything new: the list keeps the limits of 1955 and 1930, for safety | The list is re-checked and its status line updated | S | todo |
 
@@ -239,7 +239,7 @@ Added by this plan:
 - Every sentence about mythology has at least one citation.
 - Where versions differ, the main version cites the highest-ranked source.
 - Every approval matches the current text, and every approval by the checks still meets its conditions.
-- Once the release switch is on, `npm run check` holds the content to the rules of the release.
+- Once the release switch is on, `npm run check` holds every file that carries an approval to the rules of the release (`--after-release`); a page without one is a draft, and what waits for a translation or an approval does not fail the check. The full `--release` run belongs to the audit before the switch (task 6.1).
 - Before the release the public build holds the "coming soon" page alone; after it, approved pages only.
 - Built pages request nothing from other servers.
 - The Sources page agrees with `SOURCES.md`.

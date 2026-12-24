@@ -14,7 +14,7 @@
 // default language, every statement has a current verdict "supported".
 //
 // The stamp holds the fingerprint of the text and, on a translation, that of
-// the text it was compared with. An approval by the checks counts only while
+// everything it was compared with. An approval by the checks counts only while
 // both match. tools/content/approve.ts never writes a stamp.
 //
 // Exit code: 0 recorded, or stamped already; 1 refused; 2 wrong usage.
@@ -58,12 +58,8 @@ export async function main(
   const { model, doc } = opened;
   const { key, lang } = args;
 
-  if (stampState(doc, lang) === "current") {
-    out(
-      `${key} is stamped in "${lang}" already: ${stampWords(doc, lang)}; nothing written`,
-    );
-    return 0;
-  }
+  // The conditions first: a verdict or a flag can change under a stamp whose
+  // text is still the same, and such a file is not in order.
   const missing = stampConditions(doc, lang);
   if (missing.length > 0) {
     err(`${key} cannot be stamped in "${lang}". What is missing:`);
@@ -71,12 +67,18 @@ export async function main(
     err("nothing recorded");
     return 1;
   }
+  if (stampState(doc, lang) === "current") {
+    out(
+      `${key} is stamped in "${lang}" already: ${stampWords(doc, lang)}; nothing written`,
+    );
+    return 0;
+  }
   const stamp: CheckerStamp = {
     date: args.today,
     fingerprint: fingerprint(doc, lang),
     ...(lang === model.defaultLanguage
       ? {}
-      : { of: textFingerprint(doc, model.defaultLanguage) }),
+      : { of: textFingerprint(doc, lang) }),
   };
   try {
     writeRecord(

@@ -26,6 +26,7 @@ import {
   checkState,
   citables,
   docByKey,
+  fingerprint,
   isApproved,
   isPublishable,
   loadContent,
@@ -774,6 +775,51 @@ test("the sample fails in release mode: files are unwritten and unapproved", asy
       '  error: not approved in "en" and "pl": for the release every file is approved in every language [approval-missing]',
     ),
   );
+});
+
+test("after the release a new draft does not fail the check, an unfinished approved file does", async () => {
+  const flags = ["--after-release", "--today", TODAY];
+  const drafts = await run("--root", SAMPLE, ...flags);
+  assert.deepEqual(drafts.err, []);
+  assert.equal(drafts.code, 0);
+  assert.ok(
+    drafts.out.some((line) =>
+      /^ {2}note: not approved in "en" and "pl".*\[approval-missing\]$/.test(
+        line,
+      ),
+    ),
+  );
+  assert.match(
+    drafts.out.at(-1) ?? "",
+    /^content check \(after-release mode\): 11 files, 0 errors, .*: passed$/,
+  );
+
+  // The same page with an approval in one language, while its translation is
+  // still to come: the missing part of the template now counts, the missing
+  // translation does not.
+  const root = copyOfSample();
+  const page = docByKey(loadContent(root), "testian/testia");
+  assert.ok(page !== undefined);
+  edit(
+    root,
+    page.sourceFile,
+    (text) =>
+      `${text}approvals:\n  en: { by: owner, date: "${TODAY}", fingerprint: "${fingerprint(page, "en")}" }\n`,
+  );
+  const result = await run("--root", root, "--json", ...flags);
+  assert.equal(result.code, 1);
+  const { findings } = JSON.parse(result.out.join("\n")) as {
+    findings: Finding[];
+  };
+  const severity = (code: string) =>
+    findings.find(
+      (finding) => finding.code === code && finding.file === page.sourceFile,
+    )?.severity;
+  assert.equal(severity("template-missing"), "error");
+  assert.equal(severity("language-missing"), "note");
+  assert.equal(severity("approval-missing"), "note");
+
+  assert.equal((await run("--release", "--after-release")).code, 2);
 });
 
 test("a root where everything is finished passes in release mode", async () => {

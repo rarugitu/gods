@@ -33,8 +33,12 @@ export type Severity = "error" | "warning" | "note";
 /**
  * `draft`: pages are being written; what is merely unfinished is a note.
  * `release`: everything must be complete; what is unfinished is an error.
+ * The audit before the release switch is turned on.
+ * `after-release`: the site is public and new pages are being written. A file
+ * that carries an approval is held to the rules of the release, any other is
+ * a draft.
  */
-export type Mode = "draft" | "release";
+export type Mode = "draft" | "release" | "after-release";
 
 interface RuleDef {
   /** Severity while pages are being written; null: not reported. */
@@ -43,6 +47,12 @@ interface RuleDef {
   release: Severity | null;
   /** Severity in a file that carries an approval, when that is stricter. */
   approved?: Severity;
+  /**
+   * True for a rule that says that something is not written or not approved
+   * yet. After the release that is a draft, also where the rest of the file
+   * is approved: a page approved in one language waits for the next.
+   */
+  waiting?: true;
   /** What the rule guards, in one line. */
   about: string;
 }
@@ -72,6 +82,7 @@ export const RULES = {
   "language-missing": {
     draft: "note",
     release: "error",
+    waiting: true,
     about: "a page, entry or plain page is not written in a language",
   },
   "template-missing": {
@@ -305,6 +316,7 @@ export const RULES = {
   "approval-missing": {
     draft: null,
     release: "error",
+    waiting: true,
     about: "a file is not approved in a language",
   },
   "verdict-stale": {
@@ -342,6 +354,7 @@ export const RULES = {
   "image-alt": {
     draft: "note",
     release: "error",
+    waiting: true,
     about: "an image record has no alt text in a language",
   },
   "image-file": {
@@ -363,6 +376,7 @@ export const RULES = {
   "image-approval": {
     draft: "warning",
     release: "error",
+    waiting: true,
     about:
       "a page is approved in a language in which its image is not, so it cannot be published",
   },
@@ -405,7 +419,9 @@ export function severityOf(
 ): Severity | null {
   const rule: RuleDef = RULES[code];
   if (approved && rule.approved !== undefined) return rule.approved;
-  return rule[mode];
+  if (mode !== "after-release") return rule[mode];
+  if (rule.waiting === true) return rule.draft ?? "note";
+  return approved ? rule.release : rule.draft;
 }
 
 /** One line per finding: `severity file:line path: message [code]`. */

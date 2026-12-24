@@ -54,7 +54,7 @@ Read these before you work:
 | `node tools/sources/passages.ts resolve <source> "<address>"` | Finds the scan page of a passage |
 | `node tools/sources/passages.ts verify --complete` | Verifies the passage indexes: each rebuilds unchanged from the stored text |
 | `node tools/content/validate.ts` | The format check of the content files |
-| `node tools/content/check.ts` | The content checks (`--release` for the release rules, `--status` for a table of pages) |
+| `node tools/content/check.ts` | The content checks (`--release` for the full audit before the release, `--after-release` for a public site with drafts, `--status` for a table of pages) |
 | `node tools/content/stamp.ts <file key> <language>` | The last act of a checker: stamps the text of a file as read and checked, or refuses |
 | `node tools/content/approve.ts <file key> <language>` | Records an approval by the checks, or refuses and names what is missing (`--dry-run` writes nothing) |
 | `node tools/content/review-sheet.ts <page>` | Writes the review sheet, the readable record of what was checked |

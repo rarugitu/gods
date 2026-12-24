@@ -1625,7 +1625,7 @@ const CASES: Case[] = [
     file: MOUNTAIN,
     severity: "warning",
     message:
-      /^the "en" text has changed since a checker compared the "pl" text with it on 2026-12-23/,
+      /^the "en" text, or a stored quote that the "pl" text shows, has changed since a checker compared the two on 2026-12-23/,
     options: () => ({ mode: "release" }),
     breakIt: (root) => {
       edit(
@@ -2389,6 +2389,30 @@ test("while the format check fails, the rules are not run, and a note says so", 
 test("a rule does not report in a mode that gives it no severity", () => {
   assert.equal(severityOf("approval-missing", "draft"), null);
   assert.equal(severityOf("approval-missing", "release"), "error");
+  // After the release: the rules of the release for what is approved, those of
+  // a draft for the rest; what still waits for a text or an approval never
+  // fails.
+  assert.equal(severityOf("template-missing", "after-release"), "note");
+  assert.equal(severityOf("template-missing", "after-release", true), "error");
+  assert.equal(severityOf("exempt-reason", "after-release"), "warning");
+  assert.equal(severityOf("exempt-reason", "after-release", true), "error");
+  for (const approved of [false, true]) {
+    for (const [code, severity] of [
+      ["approval-missing", "note"],
+      ["language-missing", "note"],
+      ["image-alt", "note"],
+      ["image-approval", "warning"],
+    ] as const) {
+      assert.equal(severityOf(code, "after-release", approved), severity, code);
+      assert.equal(severityOf(code, "release", approved), "error", code);
+    }
+  }
+  for (const code of Object.keys(RULES) as RuleCode[]) {
+    // What is an error in a draft stays one.
+    if (severityOf(code, "draft") !== "error") continue;
+    assert.equal(severityOf(code, "after-release"), "error", code);
+    assert.equal(severityOf(code, "after-release", true), "error", code);
+  }
   assert.equal(severityOf("verdict-stale", "draft"), "warning");
   assert.equal(severityOf("verdict-stale", "draft", true), "error");
   assert.equal(severityOf("verdict-missing", "draft"), null);

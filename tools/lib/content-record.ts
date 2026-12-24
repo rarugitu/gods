@@ -162,12 +162,19 @@ export function withRecord(
   }
   const result = `${lines.join("\n")}\n`;
 
-  const written = (
-    parse(result) as Partial<
-      Record<RecordBlock, Record<string, unknown>>
-    > | null
-  )?.[block]?.[lang];
+  // Read back as anyone will read it. Lines after the end mark of a document
+  // (`...`), for one, make a file that cannot be read at all.
+  const readBack = parseDocument(result);
+  const written =
+    readBack.errors.length > 0
+      ? undefined
+      : (
+          readBack.toJS() as Partial<
+            Record<RecordBlock, Record<string, unknown>>
+          > | null
+        )?.[block]?.[lang];
   if (
+    written === undefined ||
     !isDeepStrictEqual(written, { ...record }) ||
     !isDeepStrictEqual(without(result, block, lang), without(text, block, lang))
   ) {
@@ -201,6 +208,7 @@ export function replaceFile(file: string, before: string, after: string): void {
       `another run is writing this file; if none is, delete ${waiting}`,
     );
   }
+  let renamed = false;
   try {
     try {
       writeFileSync(handle, after);
@@ -215,7 +223,9 @@ export function replaceFile(file: string, before: string, after: string): void {
       );
     }
     renameSync(waiting, target);
+    renamed = true;
   } finally {
-    rmSync(waiting, { force: true });
+    // Once it has taken the name, a file that waits is that of another run.
+    if (!renamed) rmSync(waiting, { force: true });
   }
 }

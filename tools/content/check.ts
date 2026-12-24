@@ -9,6 +9,12 @@
 //   node tools/content/check.ts --release
 //       Release mode: nothing may be unfinished. Every file is written and
 //       approved in every language, and every cited volume is in the library.
+//       The audit before the release switch is turned on.
+//   node tools/content/check.ts --after-release
+//       For a site that is public while new pages are written (tools/check.ts
+//       runs it once the switch is on): files that carry an approval are held
+//       to the rules of the release, all others are drafts. What waits for a
+//       text or an approval is a note, or a warning, and never an error.
 //   node tools/content/check.ts --status
 //       Also prints the table of files and languages with the state of each:
 //       not-written, draft, pre-checked, approved, stale, unmet or ready.
@@ -69,7 +75,7 @@ class UsageError extends Error {
 }
 
 const USAGE = `Usage:
-  node tools/content/check.ts [--root <dir>] [--release] [--status] [--json] [--today YYYY-MM-DD]`;
+  node tools/content/check.ts [--root <dir>] [--release | --after-release] [--status] [--json] [--today YYYY-MM-DD]`;
 
 export function parseArguments(argv: readonly string[]): Arguments {
   const parsed: Arguments = {
@@ -94,8 +100,14 @@ export function parseArguments(argv: readonly string[]): Arguments {
         i += 1;
         break;
       case "--release":
-        parsed.mode = "release";
+      case "--after-release": {
+        const mode = argument === "--release" ? "release" : "after-release";
+        if (parsed.mode !== "draft" && parsed.mode !== mode) {
+          throw new UsageError("give --release or --after-release, not both");
+        }
+        parsed.mode = mode;
         break;
+      }
       case "--status":
         parsed.status = true;
         break;

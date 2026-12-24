@@ -14,11 +14,12 @@ import type { Step } from "./check/runner.ts";
 import { loadSiteConfig } from "./lib/site.ts";
 
 /**
- * The content check. Once the site is released, what is on it is held to the
- * rules of the release for good.
+ * The content check. Once the site is released, every file that carries an
+ * approval is held to the rules of the release, and new pages are drafts as
+ * before. The full `--release` run is for the audit before the switch.
  */
 export function contentCommand(released: boolean): string {
-  return `node tools/content/check.ts${released ? " --release" : ""}`;
+  return `node tools/content/check.ts${released ? " --after-release" : ""}`;
 }
 
 export const STEPS: readonly Step[] = [

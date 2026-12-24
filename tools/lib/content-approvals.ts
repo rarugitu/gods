@@ -226,10 +226,7 @@ export function stampState(doc: ContentDoc, lang: string): StampState {
   const stamp = doc.checked?.[lang];
   if (stamp === undefined) return "none";
   if (stamp.fingerprint !== fingerprint(doc, lang)) return "stale";
-  if (
-    lang !== doc.defaultLanguage &&
-    stamp.of !== textFingerprint(doc, doc.defaultLanguage)
-  ) {
+  if (lang !== doc.defaultLanguage && stamp.of !== textFingerprint(doc, lang)) {
     return "outdated";
   }
   return "current";
@@ -244,7 +241,7 @@ export function stampWords(doc: ContentDoc, lang: string): string {
     case "stale":
       return `the text has changed since a checker read it on ${date}`;
     case "outdated":
-      return `the "${doc.defaultLanguage}" text has changed since a checker compared the "${lang}" text with it on ${date}`;
+      return `the "${doc.defaultLanguage}" text, or a stored quote that the "${lang}" text shows, has changed since a checker compared the two on ${date}`;
     case "none":
       return "no checker has stamped this text";
   }

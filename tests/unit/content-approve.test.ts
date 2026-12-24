@@ -38,7 +38,7 @@ import {
   stampState,
   textFingerprint,
 } from "../../tools/lib/content.ts";
-import type { ContentDoc } from "../../tools/lib/content.ts";
+import type { Citation, ContentDoc } from "../../tools/lib/content.ts";
 import {
   RecordError,
   replaceFile,
@@ -266,7 +266,7 @@ test("another language: every text exists, and the default language is approved"
   assert.equal(stateOf(root, "glossary:mock-mountain", "en"), "stale");
   assert.equal(stateOf(root, "glossary:mock-mountain", "pl"), "unmet");
   assert.deepEqual(conditions(root, "glossary:mock-mountain", "pl"), [
-    'the "en" text has changed since a checker compared the "pl" text with it on 2026-12-23',
+    'the "en" text, or a stored quote that the "pl" text shows, has changed since a checker compared the two on 2026-12-23',
     'the approval in "en" no longer counts',
   ]);
 });
@@ -379,6 +379,13 @@ test("a new block of stamps stands above the approvals", () => {
   assert.equal(
     withRecord(`id: x\napprovals:\n  en:\n${OLD}`, "checked", "en", stamped),
     `id: x\nchecked:\n  en:\n    date: ${TODAY}\n    fingerprint: ${APPROVAL.fingerprint}\napprovals:\n  en:\n${OLD}`,
+  );
+});
+
+test("a file with an end mark is refused in words, and does not crash the tool", () => {
+  assert.throws(
+    () => withApprovalOf("id: x\n...\n", "en", APPROVAL),
+    /RecordError: the record cannot be written without/,
   );
 });
 
@@ -680,10 +687,118 @@ test("a stamp is given once for a text; a dry run writes nothing", async () => {
   assert.equal(read(root, SISTERS), once);
   assert.equal(
     doc(root, KEY).checked?.["pl"]?.of,
-    textFingerprint(doc(root, KEY), "en"),
+    textFingerprint(doc(root, KEY), "pl"),
   );
   assert.equal((await stamp(root, KEY)).code, 2);
   assert.equal((await stamp(root, KEY, "pl", "--with", "a/b")).code, 2);
+});
+
+test("a stamp does not hide a verdict or a flag that changed under it", async () => {
+  const root = checkedSisters();
+  for (const lang of ["en", "pl"]) await stamp(root, KEY, lang);
+  edit(root, SISTERS, (text) =>
+    text.replace(
+      "verdict: supported",
+      "verdict: partly\n      note: The lines do not name her.",
+    ),
+  );
+  // The text is the one that was stamped, so the stamp itself is current.
+  assert.equal(stampState(doc(root, KEY), "en"), "current");
+  const partly = await stamp(root, KEY, "en");
+  assert.equal(partly.code, 1);
+  assert.match(partly.err.join("\n"), /only partly supported: prima/);
+  edit(
+    root,
+    SISTERS,
+    (text) =>
+      `${text}flags:\n  - { note: A doubt., date: "${TODAY}", status: open, lang: pl }\n`,
+  );
+  assert.equal(stampState(doc(root, KEY), "pl"), "current");
+  const flagged = await stamp(root, KEY, "pl");
+  assert.equal(flagged.code, 1);
+  assert.match(flagged.err.join("\n"), /open flag on the file/);
+  assert.deepEqual([...partly.out, ...flagged.out], []);
+});
+
+test("a stored quote that a translation shows in words of its own sends it back when it changes", () => {
+  const root = copyOfSample();
+  const before = doc(root, "testian/testus");
+  const stamps = Object.fromEntries(
+    ["en", "pl"].map((lang) => [
+      lang,
+      {
+        date: TODAY,
+        fingerprint: fingerprint(before, lang),
+        ...(lang === "en" ? {} : { of: textFingerprint(before, lang) }),
+      },
+    ]),
+  );
+  /** The state of the Polish stamp after a change to one citation. */
+  const after = (change: (cites: Citation[]) => void): string => {
+    const changed = structuredClone(before);
+    assert.ok(changed.fileType === "god-page");
+    change(
+      [...changed.summary, ...(changed.variants ?? [])].flatMap((item) =>
+        "claims" in item
+          ? item.claims.flatMap((claim) => claim.cites ?? [])
+          : (item.cites ?? []),
+      ),
+    );
+    assert.notEqual(
+      fingerprint(changed, "en"),
+      fingerprint(before, "en"),
+      "the change is one of the evidence",
+    );
+    assert.equal(fingerprint(changed, "pl"), fingerprint(before, "pl"));
+    return stampState({ ...changed, checked: stamps }, "pl");
+  };
+  const quoteWith = (cites: Citation[], words: string) => {
+    const quote = cites
+      .flatMap((cite) => cite.quotes ?? [])
+      .find((item) => item.text.includes(words));
+    assert.ok(quote !== undefined, words);
+    return quote;
+  };
+  // A printing in the language, shown in modern spelling: the stored quote
+  // is shortened.
+  assert.equal(
+    after((cites) => {
+      const quote = quoteWith(cites, "pierwszy z bogow prob");
+      assert.equal(quote.shown?.["pl"]?.ours, undefined);
+      quote.text = "Probus, pierwszy z bogow prob";
+    }),
+    "outdated",
+  );
+  // Our own translation: the words it was made from change.
+  assert.equal(
+    after((cites) => {
+      const quote = quoteWith(cites, "lucernam custodit");
+      assert.equal(quote.shown?.["pl"]?.ours, true);
+      quote.text = "Testus lucernam amisit in monte ficto.";
+    }),
+    "outdated",
+  );
+  // The place in the library, and a quote the translation does not show.
+  assert.equal(
+    after((cites) => {
+      for (const cite of cites) {
+        cite.pages = [9];
+        cite.volume = "elsewhere";
+        for (const quote of cite.quotes ?? []) quote.page = 9;
+      }
+    }),
+    "current",
+  );
+  assert.equal(
+    after((cites) => {
+      const quote = cites
+        .flatMap((cite) => cite.quotes ?? [])
+        .find((item) => item.shown?.["pl"] === undefined);
+      assert.ok(quote !== undefined);
+      quote.text = "Other words";
+    }),
+    "current",
+  );
 });
 
 test("an approval is refused without a stamp, and approve.ts writes none", async () => {
@@ -798,7 +913,7 @@ test("every part of a file without a verdict makes its stamp stale: titles, head
       pl: {
         date: TODAY,
         fingerprint: fingerprint(item, "pl"),
-        of: textFingerprint(item, "en"),
+        of: textFingerprint(item, "pl"),
       },
     },
   });
@@ -953,7 +1068,7 @@ test("a new required section takes a page off the site that the checks approved"
       pl: {
         date: TODAY,
         fingerprint: fingerprint(page, "pl"),
-        of: textFingerprint(page, "en"),
+        of: textFingerprint(page, "pl"),
       },
     },
     approvals: Object.fromEntries(

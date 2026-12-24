@@ -37,7 +37,7 @@ The file keys are `<pantheon>/<god>`, `glossary:<id>`, `image:<id>`; the approva
 
 **Warnings** it prints do not stop it: read each, and mend what is not in order as it stands.
 
-**When it refuses,** it names what is missing. Go back to the step that mends it: `draft` and `pre-check` for a verdict, a sentence or a missing English stamp, `language-check` for a missing Polish one, `review-sheet` for an open flag, `translate` for a missing text, `find-image` for a record. Then run it again. Never write or edit the blocks under `approvals` and `checked` by hand, and never run `stamp.ts` yourself.
+**When it refuses** because of a format problem in another file, another agent is at work there: wait a little and run it again; never mend that agent's file. **Otherwise** it names what is missing. Go back to the step that mends it: `draft` and `pre-check` for a verdict, a sentence or a missing English stamp, `language-check` for a missing Polish one, `review-sheet` for an open flag, `translate` for a missing text, `find-image` for a record. Then run it again. Never write or edit the blocks under `approvals` and `checked` by hand, and never run `stamp.ts` yourself.
 
 **An AI-generated image** is refused always: the owner decides about it.
 

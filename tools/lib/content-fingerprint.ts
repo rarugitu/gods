@@ -126,11 +126,27 @@ function evidenceOf(cite: Citation): Json {
   };
 }
 
+/**
+ * The stored words of the quotes of a citation that pages in `lang` show.
+ * Where a page shows words of its own (a modern spelling, our own
+ * translation), these are what they were made from and are compared with.
+ */
+function storedQuotes(cite: Citation, lang: string): Json {
+  return (cite.quotes ?? [])
+    .filter((quote) => quote.shown?.[lang] !== undefined)
+    .map((quote) => quote.text);
+}
+
 /** What a fingerprint covers of the citations of a statement. */
 interface Coverage {
   lang: string;
   /** True for the default language of the site: the evidence is covered too. */
   evidence: boolean;
+  /**
+   * The language of a translation the text is compared with: the stored
+   * words of every quote that pages in that language show are covered too.
+   */
+  shownIn?: string;
 }
 
 function visibleCites(cites: Citation[] | undefined, cover: Coverage): Json {
@@ -145,6 +161,9 @@ function visibleCites(cites: Citation[] | undefined, cover: Coverage): Json {
     // A key of its own, so that a stored quote and a shown one can never be
     // taken for each other; left out where the evidence is not covered.
     ...(cover.evidence ? { evidence: evidenceOf(cite) } : {}),
+    ...(cover.shownIn === undefined
+      ? {}
+      : { stored: storedQuotes(cite, cover.shownIn) }),
   }));
 }
 
@@ -177,15 +196,20 @@ export function coversEvidence(doc: ContentDoc, lang: string): boolean {
  * texts of other languages, verdicts, flags, stamps, approvals, the reason a claim
  * is exempt and quotes that pages in `lang` do not show; in every language
  * but the default one, also the place of a passage in the library (volume
- * and scan pages) and the stored words of the quotes. With `evidence` false
- * the evidence is left out in the default language too (`textFingerprint`).
+ * and scan pages) and the stored words of the quotes. With `translation` it
+ * is what a translation in that language is compared with
+ * (`textFingerprint`): no evidence in the default language either, but the
+ * stored words of the quotes that the translation shows.
  */
 export function visibleContent(
   doc: ContentDoc,
   lang: string,
-  evidence: boolean = coversEvidence(doc, lang),
+  translation?: string,
 ): Json {
-  const cover: Coverage = { lang, evidence };
+  const cover: Coverage =
+    translation === undefined
+      ? { lang, evidence: coversEvidence(doc, lang) }
+      : { lang, evidence: false, shownIn: translation };
   const head = {
     fingerprint: FINGERPRINT_VERSION,
     fileType: doc.fileType,
@@ -298,13 +322,14 @@ export function fingerprint(doc: ContentDoc, lang: string): string {
 }
 
 /**
- * The fingerprint of what a reader of `lang` sees of a file, without the
- * evidence in any language. A stamp on a translation stores that of the text
- * it was compared with (`of`): a sentence that changes there sends the
- * translation back to be checked, a corrected scan page does not.
+ * The fingerprint of everything a translation of a file is compared with:
+ * what a reader of the default language sees, and the stored words of every
+ * quote that pages in the language of the translation show. The stamp on the
+ * translation stores it (`of`): a sentence or such a quote that changes
+ * sends the translation back to be checked, a corrected scan page does not.
  */
-export function textFingerprint(doc: ContentDoc, lang: string): string {
-  return `${FINGERPRINT_PREFIX}${sha256Hex(canonicalJson(visibleContent(doc, lang, false)))}`;
+export function textFingerprint(doc: ContentDoc, translation: string): string {
+  return `${FINGERPRINT_PREFIX}${sha256Hex(canonicalJson(visibleContent(doc, doc.defaultLanguage, translation)))}`;
 }
 
 // ---------------------------------------------------------------------------

@@ -33,7 +33,7 @@ node tools/content/validate.ts --fingerprint <file key> en
    - **register:** calm and neutral, no church words for pagan worship, no diminutives, the sensitive-content line;
    - **labels** of domains, relations and sections, as they stand in `content/data/`: propose, do not change.
 
-4. **Everything a reader sees**, not the sentences alone: names and other spellings, titles, headings, terms, the names of symbols and relatives, every quote as it is shown and every translation of our own. Of an **image record**: open the picture with the Read tool and hold the Polish alt text against it, not only against the English; title, maker, date and credit against the holder's page (`origin`).
+4. **Everything a reader sees**, not the sentences alone: names and other spellings, titles, headings, terms, the names of symbols and relatives, every quote as it is shown and every translation of our own. Of an **image record**: open the picture with the Read tool and hold the Polish alt text against it, not only against the English; title, maker, date and credit against the holder's page (`origin`) or, where that turns programs away, the holder's own data service.
 
 ## What you may change
 
@@ -50,6 +50,8 @@ node tools/content/stamp.ts <file key> pl
 ```
 
 By that you say that you have read all the Polish a reader sees of this file, as it is now, and compared it with the English as it is now. The tool refuses while a text is missing or a flag is open. Then report it: when the session has answered the flags, you or another fresh agent look at the changed places and the answers, and stamp. Whoever changes a Polish text afterwards, the session included, sends it back here. Never write `checked:` by hand.
+
+If the tool refuses because of a format problem in **another file**, another agent is at work there: wait a little and run it again. Never mend a file that is not yours; if the problem stays, report it.
 
 ## Boundaries
 
