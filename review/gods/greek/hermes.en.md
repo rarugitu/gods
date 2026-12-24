@@ -12,7 +12,7 @@ This sheet is the record of the check of the **English** text: every statement w
 - **Flags:** 0 open · 6 answered
 - **Also:** 0 exempt sentences · 0 resting only on our own translation · 0 with a citation that quotes no passage
 - **Quoted passages:** 195; 195 found word for word on the cited scan page
-- **Fingerprint of the English text and its evidence:** `sha256:a4de91ba435fc06b860cde913da1a8a968548ed1a716d5c2e03bc6890d55881d`
+- **Fingerprint of the English text and its evidence:** `sha256:21245cdb601458862b5e285c1178c72cb79e6e607df10a37777fea22538824fb`
 
 ## <a id="contents"></a>Contents
 
@@ -37,7 +37,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 | Statement | It says | Why it is listed |
 |---|---|---|
-| [`sent-3`](#st-sent-3)<br>Myth: Sent by Zeus | In the <em>Iliad</em>, king Priam of <ins>Troy</ins><sup>→ glossary:troy</sup> goes to his enemies, the Achaeans, to ransom his son Hector from Achilles, who killed him. | **Flag, answered** (checker, 2026-12-24): This sentence and sent-4 say “the Greeks” and “no Greek”, where the lines have the Achaeans and the Danaans; the other Greek pages say “the Achaeans” when they tell the Iliad. Recommended: “king Priam of Troy goes to his enemies, the Achaeans, to ransom his son Hector from Achilles, who killed him” here, with the second citation widened to Iliad 24.677–684 (“amid foemen”), and “no Achaean sees him” in sent-4. **Answer:** Both sentences are written as recommended, and the second citation of sent-3 is Iliad 24.677–684. (standing rule of the owner, 2026-12-24) |
+| [`sent-3`](#st-sent-3)<br>Myth: Sent by Zeus | In the <em>Iliad</em>, king Priam of <ins>Troy</ins><sup>→ glossary:troy</sup> goes to his enemies, the Achaeans, to ransom his son Hector from <ins>Achilles</ins><sup>→ glossary:achilles</sup>, who killed him. | **Flag, answered** (checker, 2026-12-24): This sentence and sent-4 say “the Greeks” and “no Greek”, where the lines have the Achaeans and the Danaans; the other Greek pages say “the Achaeans” when they tell the Iliad. Recommended: “king Priam of Troy goes to his enemies, the Achaeans, to ransom his son Hector from Achilles, who killed him” here, with the second citation widened to Iliad 24.677–684 (“amid foemen”), and “no Achaean sees him” in sent-4. **Answer:** Both sentences are written as recommended, and the second citation of sent-3 is Iliad 24.677–684. (standing rule of the owner, 2026-12-24) |
 | [`v-divination-2`](#st-v-divination-2)<br>Variant: Hermes learns divination | Hermes wants the art of divination as well, so he gives the pipe and learns to divine by pebbles. | **Flag, answered** (checker, 2026-12-24): The title of this variant, “Apollo teaches Hermes divination”, says more than its sentences and the passage: Hermes gives the pipe and “learned the art of divining by pebbles”, and nobody is said to teach him. Recommended: “Hermes learns divination”. **Answer:** The title is “Hermes learns divination”. (standing rule of the owner, 2026-12-24) |
 
 ## <a id="sec-names"></a>Names
@@ -1090,7 +1090,7 @@ Belongs to the variant [`v-pan`](#var-v-pan), not to the main version.
 
 #### <a id="st-sent-3"></a>`sent-3`
 
-<strong>In the <em>Iliad</em>, king Priam of <ins>Troy</ins><sup>→ glossary:troy</sup> goes to his enemies, the Achaeans, to ransom his son Hector from Achilles, who killed him.</strong>
+<strong>In the <em>Iliad</em>, king Priam of <ins>Troy</ins><sup>→ glossary:troy</sup> goes to his enemies, the Achaeans, to ransom his son Hector from <ins>Achilles</ins><sup>→ glossary:achilles</sup>, who killed him.</strong>
 
 - Homer, *Iliad* 24\.485–502, trans. Murray<br>source `iliad` · rank 2 · group A · volume `iliad-2` · [scan page 609](https://archive.org/details/in.ernet.dli.2015.57762/page/n609/mode/1up) (printed 599)
 
@@ -1446,7 +1446,7 @@ Main version: rank 6 (`homeric-hymns`). This variant: rank 7 (`apollodorus`). �
 
 #### <a id="st-v-divination-1"></a>`v-divination-1`
 
-<strong>In Apollodorus, Apollo offers Hermes his golden wand for a shepherd's pipe that Hermes has made.</strong>
+<strong>In Apollodorus, Apollo offers Hermes his <ins>golden wand</ins><sup>→ glossary:golden-wand</sup> for a shepherd's pipe that Hermes has made.</strong>
 
 - Apollodorus, *The Library* 3\.10.2, trans. Frazer<br>source `apollodorus` · rank 7 · group A · volume `apollodorus-2` · [scan page 21](https://archive.org/details/apollodoruslibra02apol/page/n20/mode/1up) (printed 9), [scan page 23](https://archive.org/details/apollodoruslibra02apol/page/n22/mode/1up) (printed 11)
 
@@ -1678,6 +1678,7 @@ Entries this page links to that are reviewed on another sheet:
 - [`glossary:tartarus`](zeus.en.md#g-tartarus) Tartarus: approved by the owner on 2026-12-24
 - [`glossary:olympus`](zeus.en.md#g-olympus) Olympus: approved by the owner on 2026-12-24
 - [`glossary:troy`](hera.en.md#g-troy) Troy: approved by the checks on 2026-12-24
+- [`glossary:achilles`](hephaestus.en.md#g-achilles) Achilles: approved by the checks on 2026-12-24
 - [`glossary:odysseus`](poseidon.en.md#g-odysseus) Odysseus: approved by the checks on 2026-12-24
 
 <sub>[↑ contents](#contents)</sub>
@@ -1706,7 +1707,7 @@ The fingerprint does not cover the checker's verdicts and the flags: they are no
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `greek/hermes` | `en` | `sha256:a4de91ba435fc06b860cde913da1a8a968548ed1a716d5c2e03bc6890d55881d` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
+| `greek/hermes` | `en` | `sha256:21245cdb601458862b5e285c1178c72cb79e6e607df10a37777fea22538824fb` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 | `glossary:argus` | `en` | `sha256:62c0ad1691704bcc0cf48d81c659ed60382397f568cb2046fbe219314ef9ed3f`<br>recorded with `with: greek/hermes` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 | `glossary:golden-wand` | `en` | `sha256:2c5274e2d13afea1ea7bb06fe199f3bdb04c5af8531b07f4dd4da55bf82cab6d`<br>recorded with `with: greek/hermes` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 | `image:hermes-ring-met` | `en` | `sha256:154ae1987e0c3a1a8ff366bdc5c996ac42d6dcaebadd4a2ca82f56ddc94acb55` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |

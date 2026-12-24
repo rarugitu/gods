@@ -455,8 +455,8 @@ myths:
     claims:
       - id: boar-1
         text:
-          en: "In the *Iliad*, old Phoenix tells the warrior Achilles how King Oeneus of Calydon angers Artemis."
-          pl: "W *Iliadzie* stary Fojniks opowiada wojownikowi Achillesowi, jak Ojneus, król Kalidonu, wzbudza gniew Artemidy."
+          en: "In the *Iliad*, old Phoenix tells the warrior [[glossary:achilles|Achilles]] how King Oeneus of Calydon angers Artemis."
+          pl: "W *Iliadzie* stary Fojniks opowiada wojownikowi [[glossary:achilles|Achillesowi]], jak Ojneus, król Kalidonu, wzbudza gniew Artemidy."
         cites:
           - source: iliad
             passage: "9.432–437"
@@ -482,7 +482,7 @@ myths:
         check:
           verdict: supported
           date: 2026-12-24
-          fingerprint: sha256:15052d79a4cfade0
+          fingerprint: sha256:09d42b13a2acd6fe
       - id: boar-2
         text:
           en: "He gives the other gods rich offerings, but her no first fruits of his harvest, whether he forgets it or does not notice."
@@ -1229,8 +1229,8 @@ variants:
     claims:
       - id: v-actaeon-1
         text:
-          en: "The writer Acusilaus, whom Apollodorus names, says that Actaeon died because Zeus was angry with him for wooing Semele, the mother of [[dionysus|Dionysus]]."
-          pl: "Pisarz Akuzilaos, którego wymienia Apollodoros, mówi, że Akteon zginął, ponieważ Zeus rozgniewał się na niego za zaloty do Semele, matki [[dionysus|Dionizosa]]."
+          en: "The writer Acusilaus, whom Apollodorus names, says that Actaeon died because Zeus was angry with him for wooing [[glossary:semele|Semele]], the mother of [[dionysus|Dionysus]]."
+          pl: "Pisarz Akuzilaos, którego wymienia Apollodoros, mówi, że Akteon zginął, ponieważ Zeus rozgniewał się na niego za zaloty do [[glossary:semele|Semele]], matki [[dionysus|Dionizosa]]."
         cites:
           - source: apollodorus
             work: library
@@ -1251,7 +1251,7 @@ variants:
         check:
           verdict: supported
           date: 2026-12-24
-          fingerprint: sha256:972f0d8a72df413a
+          fingerprint: sha256:880acc7617c78bdd
   - id: v-iphigenia
     of: iphigenia-6
     title:
@@ -1314,17 +1314,17 @@ flags:
 checked:
   en:
     date: 2026-12-24
-    fingerprint: sha256:80d967b2c4cc0e51068caff33e46afe45044a5ac0531b484dd10e4e289a872fe
+    fingerprint: sha256:4bf2524073a167022315f83705541d138a7f57d881ff35cc6a2b9accee43695e
   pl:
     date: 2026-12-24
-    fingerprint: sha256:2b499fcd0eafaef74fcc96da94e873f05be7e9cb60aead8b0c15584b423dc357
-    of: sha256:819ebe1484ca10d9473b0f7c974c78e7dcf96c6cae305e7b8a092603c2827446
+    fingerprint: sha256:7a68d69d4cc99c99030643b3e67cacf8fabda385acccb7f8145fbfacae975e5b
+    of: sha256:4fbd0cec2ca8ae4551279cf20f46d4cf5178708748257bfe897ac9270de556f7
 approvals:
   en:
     by: checks
     date: 2026-12-24
-    fingerprint: sha256:80d967b2c4cc0e51068caff33e46afe45044a5ac0531b484dd10e4e289a872fe
+    fingerprint: sha256:4bf2524073a167022315f83705541d138a7f57d881ff35cc6a2b9accee43695e
   pl:
     by: checks
     date: 2026-12-24
-    fingerprint: sha256:2b499fcd0eafaef74fcc96da94e873f05be7e9cb60aead8b0c15584b423dc357
+    fingerprint: sha256:7a68d69d4cc99c99030643b3e67cacf8fabda385acccb7f8145fbfacae975e5b

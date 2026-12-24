@@ -11,7 +11,7 @@ This sheet is the record of the language check of the **Polish** text. That chec
 - **Sentences:** 59 · **texts without a Polish form:** 0
 - **Notes of the language check:** 0 open · 2 answered
 - **Quotes shown on the Polish page:** 3
-- **Fingerprint of the Polish text:** `sha256:87c4ff31906dcf147d4f07922b8fc03aadf2a7687590c22094c58ba1b0a93df4`
+- **Fingerprint of the Polish text:** `sha256:c5c49b1b5ab6be004b0884b1d22585c051302ba6a884521eb35795b3eee7e3cb`
 
 ## <a id="contents"></a>Contents
 
@@ -147,7 +147,7 @@ Notes of the language check on names, labels and the file:
 |---|---|---|
 | <a id="st-sent-1"></a>`sent-1` | In Apollodorus, Zeus orders Hermes to steal Io, a woman turned into a cow, from <ins>Argus</ins><sup>→ glossary:argus</sup>, whom <ins>Hera</ins><sup>→ greek/hera</sup> has set to guard her. | U Apollodorosa Zeus każe Hermesowi wykraść Io, kobietę zamienioną w krowę, <ins>Argusowi</ins><sup>→ glossary:argus</sup>, którego <ins>Hera</ins><sup>→ greek/hera</sup> postawiła przy niej na straży. |
 | <a id="st-sent-2"></a>`sent-2` | Hermes kills Argus with a stone and is therefore called Argiphontes, which the translator Frazer explains as "slayer of Argus". | Hermes zabija Argusa kamieniem i dlatego nazywany jest Argejfontesem, co tłumacz Frazer objaśnia jako „zabójca Argusa”. |
-| <a id="st-sent-3"></a>`sent-3` | In the <em>Iliad</em>, king Priam of <ins>Troy</ins><sup>→ glossary:troy</sup> goes to his enemies, the Achaeans, to ransom his son Hector from Achilles, who killed him. | W <em>Iliadzie</em> Priam, król <ins>Troi</ins><sup>→ glossary:troy</sup>, udaje się do swoich nieprzyjaciół, Achajów, by wykupić syna, Hektora, od Achillesa, który go zabił. |
+| <a id="st-sent-3"></a>`sent-3` | In the <em>Iliad</em>, king Priam of <ins>Troy</ins><sup>→ glossary:troy</sup> goes to his enemies, the Achaeans, to ransom his son Hector from <ins>Achilles</ins><sup>→ glossary:achilles</sup>, who killed him. | W <em>Iliadzie</em> Priam, król <ins>Troi</ins><sup>→ glossary:troy</sup>, udaje się do swoich nieprzyjaciół, Achajów, by wykupić syna, Hektora, od <ins>Achillesa</ins><sup>→ glossary:achilles</sup>, który go zabił. |
 | <a id="st-sent-4"></a>`sent-4` | Zeus pities the old man on his way and sends Hermes to guide him so that no Achaean sees him. | Zeus lituje się nad starcem, który jest już w drodze, i posyła Hermesa, by prowadził go tak, żeby nie zobaczył go żaden Achaj. |
 | <a id="st-sent-5"></a>`sent-5` | Hermes comes in the likeness of a young prince, takes Priam's hand and promises to defend him. | Hermes przychodzi pod postacią młodego księcia, bierze Priama za rękę i obiecuje, że będzie go bronił. |
 | <a id="st-sent-6"></a>`sent-6` | He puts the guards of the ships to sleep and opens the gates. | Usypia strażników okrętów i otwiera bramy. |
@@ -175,7 +175,7 @@ Notes of the language check on names, labels and the file:
 
 |   | English | Polish |
 |---|---|---|
-| <a id="st-v-divination-1"></a>`v-divination-1` | In Apollodorus, Apollo offers Hermes his golden wand for a shepherd's pipe that Hermes has made. | U Apollodorosa Apollo proponuje Hermesowi swoją złotą różdżkę za pasterską piszczałkę, którą Hermes zrobił. |
+| <a id="st-v-divination-1"></a>`v-divination-1` | In Apollodorus, Apollo offers Hermes his <ins>golden wand</ins><sup>→ glossary:golden-wand</sup> for a shepherd's pipe that Hermes has made. | U Apollodorosa Apollo proponuje Hermesowi swoją <ins>złotą różdżkę</ins><sup>→ glossary:golden-wand</sup> za pasterską piszczałkę, którą Hermes zrobił. |
 | <a id="st-v-divination-2"></a>`v-divination-2` | Hermes wants the art of divination as well, so he gives the pipe and learns to divine by pebbles. | Hermes chce posiąść także sztukę wróżenia, więc oddaje piszczałkę i uczy się wróżyć z kamyków. |
 
 ### Variant: Other parents of Pan
@@ -373,7 +373,7 @@ This review covers language and name forms only, so this fingerprint does not co
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `greek/hermes` | `pl` | `sha256:87c4ff31906dcf147d4f07922b8fc03aadf2a7687590c22094c58ba1b0a93df4` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
+| `greek/hermes` | `pl` | `sha256:c5c49b1b5ab6be004b0884b1d22585c051302ba6a884521eb35795b3eee7e3cb` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 | `glossary:argus` | `pl` | `sha256:98d2d1fef7d331c9378b7a61555ef2cdb853a0d91fbbbfe52c9a8aa716b56e18`<br>recorded with `with: greek/hermes` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 | `glossary:golden-wand` | `pl` | `sha256:6dcc7b77b27bb65c0ef79c84a4d50d337be1c892c8151a4580ccc1fa45cfa0c9`<br>recorded with `with: greek/hermes` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 | `image:hermes-ring-met` | `pl` | `sha256:24febc9eabd283b6b524ba77cc7e0c6e0983bc5d7d016d8238fb27c2fb51bcba` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |

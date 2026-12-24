@@ -11,7 +11,7 @@ This sheet is the record of the language check of the **Polish** text. That chec
 - **Sentences:** 67 · **texts without a Polish form:** 0
 - **Notes of the language check:** 0 open · 2 answered
 - **Quotes shown on the Polish page:** 3
-- **Fingerprint of the Polish text:** `sha256:247420648ddecdd4988af6ae763b05a0a0d71785da9f225e80ad775a0ba994c7`
+- **Fingerprint of the Polish text:** `sha256:b2ad1d13923583fe8e007c622aadff99676a87fcf1d7d61c981ce20cb207b80a`
 
 ## <a id="contents"></a>Contents
 
@@ -118,7 +118,7 @@ Notes of the language check on names, labels and the file:
 | <a id="st-attica-1"></a>`attica-1` | As Apollodorus reports, the gods resolve to take possession of cities, where each is to receive a worship of his own. | Jak podaje Apollodoros, bogowie postanawiają objąć w posiadanie miasta, w których każdy z nich ma odbierać własną cześć. |
 | <a id="st-attica-2"></a>`attica-2` | In the time of Cecrops, the first king of Attica, Poseidon is the first god to come there. | W czasach Kekropsa, pierwszego króla Attyki, Posejdon przybywa tam jako pierwszy z bogów. |
 | <a id="st-attica-3"></a>`attica-3` | With a blow of his trident on the middle of the acropolis he brings forth a sea. | Uderzeniem trójzębu w środek akropolu wydobywa morze. |
-| <a id="st-attica-4"></a>`attica-4` | Athena<sup>→ greek/athena, no page yet</sup> comes after him and plants an olive tree, with Cecrops as her witness. | Po nim przybywa Atena<sup>→ greek/athena, no page yet</sup> i sadzi drzewo oliwne, a jej świadkiem jest Kekrops. |
+| <a id="st-attica-4"></a>`attica-4` | <ins>Athena</ins><sup>→ greek/athena</sup> comes after him and plants an olive tree, with Cecrops as her witness. | Po nim przybywa <ins>Atena</ins><sup>→ greek/athena</sup> i sadzi drzewo oliwne, a jej świadkiem jest Kekrops. |
 | <a id="st-attica-5"></a>`attica-5` | When the two strive for the country, Zeus parts them and appoints the twelve gods as judges. | Gdy oboje spierają się o kraj, Zeus ich rozdziela i wyznacza na sędziów dwunastu bogów. |
 | <a id="st-attica-6"></a>`attica-6` | They give the country to Athena, because Cecrops testifies that she was the first to plant the olive. | Przyznają oni kraj Atenie, ponieważ Kekrops zaświadcza, że to ona pierwsza zasadziła oliwkę. |
 | <a id="st-attica-7"></a>`attica-7` | In hot anger Poseidon lays Attica under the sea. | W gwałtownym gniewie Posejdon zalewa Attykę morzem. |
@@ -128,7 +128,7 @@ Notes of the language check on names, labels and the file:
 |   | English | Polish |
 |---|---|---|
 | <a id="st-horses-1"></a>`horses-1` | Poseidon lies with <ins>Medusa</ins><sup>→ glossary:medusa</sup>, the mortal one among the Gorgons, in a soft meadow amid spring flowers. | Posejdon łączy się z <ins>Meduzą</ins><sup>→ glossary:medusa</sup>, jedyną śmiertelną wśród Gorgon, na miękkiej łące, pośród wiosennych kwiatów. |
-| <a id="st-horses-2"></a>`horses-2` | When the warrior Perseus cuts off her head, their children Chrysaor and the horse <ins>Pegasus</ins><sup>→ glossary:pegasus</sup> spring forth. | Gdy wojownik Perseusz odcina jej głowę, na świat wyskakują ich dzieci: Chrysaor i koń <ins>Pegaz</ins><sup>→ glossary:pegasus</sup>. |
+| <a id="st-horses-2"></a>`horses-2` | When the warrior <ins>Perseus</ins><sup>→ glossary:perseus</sup> cuts off her head, their children Chrysaor and the horse <ins>Pegasus</ins><sup>→ glossary:pegasus</sup> spring forth. | Gdy wojownik <ins>Perseusz</ins><sup>→ glossary:perseus</sup> odcina jej głowę, na świat wyskakują ich dzieci: Chrysaor i koń <ins>Pegaz</ins><sup>→ glossary:pegasus</sup>. |
 | <a id="st-horses-3"></a>`horses-3` | Hesiod says that Pegasus is so called because he was born near the springs of Ocean. | Hezjod mówi, że Pegaz nosi to imię, ponieważ urodził się w pobliżu źródeł Okeanosa. |
 | <a id="st-horses-4"></a>`horses-4` | Another horse, Arion, is the child of Poseidon and his sister <ins>Demeter</ins><sup>→ greek/demeter</sup>. | Inny koń, Arion, jest dzieckiem Posejdona i jego siostry <ins>Demeter</ins><sup>→ greek/demeter</sup>. |
 
@@ -136,7 +136,7 @@ Notes of the language check on names, labels and the file:
 
 |   | English | Polish |
 |---|---|---|
-| <a id="st-walls-1"></a>`walls-1` | In the <em>Iliad</em>, Poseidon recalls how Zeus bade him and Apollo<sup>→ greek/apollo, no page yet</sup> serve Laomedon of <ins>Troy</ins><sup>→ glossary:troy</sup> for a year at a fixed wage. | W <em>Iliadzie</em> Posejdon wspomina, jak Zeus kazał jemu i Apollinowi<sup>→ greek/apollo, no page yet</sup> przez rok służyć za umówioną zapłatę Laomedontowi z <ins>Troi</ins><sup>→ glossary:troy</sup>. |
+| <a id="st-walls-1"></a>`walls-1` | In the <em>Iliad</em>, Poseidon recalls how Zeus bade him and <ins>Apollo</ins><sup>→ greek/apollo</sup> serve Laomedon of <ins>Troy</ins><sup>→ glossary:troy</sup> for a year at a fixed wage. | W <em>Iliadzie</em> Posejdon wspomina, jak Zeus kazał jemu i <ins>Apollinowi</ins><sup>→ greek/apollo</sup> przez rok służyć za umówioną zapłatę Laomedontowi z <ins>Troi</ins><sup>→ glossary:troy</sup>. |
 | <a id="st-walls-2"></a>`walls-2` | Poseidon says that he built a wall round the city, while Apollo herded the cattle. | Posejdon mówi, że zbudował wokół miasta mur, a Apollo w tym czasie pasł bydło. |
 | <a id="st-walls-3"></a>`walls-3` | At the end of the term Laomedon kept back their whole wage and sent them away with threats. | Gdy termin służby upłynął, Laomedon zatrzymał całą ich zapłatę i odprawił ich z pogróżkami. |
 | <a id="st-walls-4"></a>`walls-4` | In Apollodorus, Apollo sends a pestilence for the unpaid wages, and Poseidon a sea monster that snatches people away. | U Apollodorosa za niewypłacone wynagrodzenie Apollo zsyła zarazę, a Posejdon potwora morskiego, który porywa ludzi. |
@@ -450,7 +450,7 @@ This review covers language and name forms only, so this fingerprint does not co
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `greek/poseidon` | `pl` | `sha256:247420648ddecdd4988af6ae763b05a0a0d71785da9f225e80ad775a0ba994c7` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
+| `greek/poseidon` | `pl` | `sha256:b2ad1d13923583fe8e007c622aadff99676a87fcf1d7d61c981ce20cb207b80a` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 | `glossary:medusa` | `pl` | `sha256:150e919dad0381491063d0b1c24ed23fc74c19a26079add64f5e6bc7f60ed2e8`<br>recorded with `with: greek/poseidon` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 | `glossary:odysseus` | `pl` | `sha256:1322bdeef3b13a2c24bf7a35278d2b98f7ec00ebe0be9ca939deaddf44b80b56`<br>recorded with `with: greek/poseidon` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 | `glossary:pegasus` | `pl` | `sha256:1c28a48428cc12fd0c6cfd35e6fbec50776b455f8abc76402b7288b10a25ee78`<br>recorded with `with: greek/poseidon` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |

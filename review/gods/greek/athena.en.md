@@ -12,7 +12,7 @@ This sheet is the record of the check of the **English** text: every statement w
 - **Flags:** 0 open · 8 answered
 - **Also:** 0 exempt sentences · 0 resting only on our own translation · 0 with a citation that quotes no passage
 - **Quoted passages:** 188; 188 found word for word on the cited scan page
-- **Fingerprint of the English text and its evidence:** `sha256:b15155f6390ec7f3bd18689523bab1ac6333af1e3d086e101c4ef31e670844fa`
+- **Fingerprint of the English text and its evidence:** `sha256:2ba439ac02b99927dd35d56f65ff4932633ea331bfed0a5bb296480259ebccc9`
 
 ## <a id="contents"></a>Contents
 
@@ -38,7 +38,7 @@ This sheet is the record of the check of the **English** text: every statement w
 | Statement | It says | Why it is listed |
 |---|---|---|
 | [`birth-6`](#st-birth-6)<br>Myth: Born from the head of Zeus | Metis conceives Athena straight after she is swallowed, and Metis stays hidden inside Zeus. | **Flag, answered** (checker, 2026-12-24): “She stays hidden inside Zeus” can be read of Athena, who is named last; the passage says it of Metis (929n–929p). Recommended: “Metis conceives Athena straight after she is swallowed, and Metis stays hidden inside Zeus.” **Answer:** The sentence now names Metis (standing rule of the owner, 2026-12-24). |
-| [`ares-2`](#st-ares-2)<br>Myth: Against Ares at Troy | The war god Ares<sup>→ greek/ares, no page yet</sup>, also a child of Zeus, is among the Trojans and is killing men of the other side. | **Flag, answered** (checker, 2026-12-24): “Is killing men on the Trojan side” can be read as if Ares killed Trojans; the passage says the reverse. Recommended: “The war god Ares, also a child of Zeus, is among the Trojans and is killing men of the other side”, with the citation widened to Iliad 5.702–712 (“as they made havoc of the Argives”). **Answer:** The recommended sentence is taken, and Iliad 5.702–712 is cited (standing rule of the owner, 2026-12-24). |
+| [`ares-2`](#st-ares-2)<br>Myth: Against Ares at Troy | The war god <ins>Ares</ins><sup>→ greek/ares</sup>, also a child of Zeus, is among the Trojans and is killing men of the other side. | **Flag, answered** (checker, 2026-12-24): “Is killing men on the Trojan side” can be read as if Ares killed Trojans; the passage says the reverse. Recommended: “The war god Ares, also a child of Zeus, is among the Trojans and is killing men of the other side”, with the citation widened to Iliad 5.702–712 (“as they made havoc of the Argives”). **Answer:** The recommended sentence is taken, and Iliad 5.702–712 is cited (standing rule of the owner, 2026-12-24). |
 | [`odysseus-3`](#st-odysseus-3)<br>Myth: The guardian of Odysseus | When Odysseus reaches Ithaca, his home, she tells him that among all the gods she is famed for wisdom and craft. | **Flag, answered** (checker, 2026-12-24): The shown quote opens with a small letter in the middle of a sentence. The guide (section 9) starts a quote where the capital fits, or brackets the letter. Recommended: show “\[T\]hou art far the best of all men in counsel and in speech, and I among all the gods am famed for wisdom and craft”. **Answer:** The letter stands in brackets (standing rule of the owner, 2026-12-24). |
 
 ## <a id="sec-names"></a>Names
@@ -703,7 +703,7 @@ Belongs to the variant [`v-father`](#var-v-father), not to the main version.
 
 #### <a id="st-erichthonius-2"></a>`erichthonius-2`
 
-<strong>Apollodorus tells of Erichthonius, a king of Athens, whom some call a son of Athena and Hephaestus<sup>→ greek/hephaestus, no page yet</sup>.</strong>
+<strong>Apollodorus tells of Erichthonius, a king of Athens, whom some call a son of Athena and <ins>Hephaestus</ins><sup>→ greek/hephaestus</sup>.</strong>
 
 - Apollodorus, *The Library* 3\.14.6, trans. Frazer<br>source `apollodorus` · rank 7 · group A · volume `apollodorus-2` · [scan page 101](https://archive.org/details/apollodoruslibra02apol/page/n100/mode/1up) (printed 89), [scan page 105](https://archive.org/details/apollodoruslibra02apol/page/n104/mode/1up) (printed 93)
 
@@ -953,7 +953,7 @@ Belongs to the variant [`v-father`](#var-v-father), not to the main version.
 
 #### <a id="st-ares-1"></a>`ares-1`
 
-<strong>In the <em>Iliad</em>, Athena gives might and courage to Diomedes, the son of Tydeus, who fights against the Trojans.</strong>
+<strong>In the <em>Iliad</em>, Athena gives might and courage to <ins>Diomedes</ins><sup>→ glossary:diomedes</sup>, the son of Tydeus, who fights against the Trojans.</strong>
 
 - Homer, *Iliad* 5\.1–8, trans. Murray<br>source `iliad` · rank 2 · group A · volume `iliad-1` · [scan page 221](https://archive.org/details/iliadmurray01homeuoft/page/n220/mode/1up) (printed 195)
 
@@ -975,7 +975,7 @@ Belongs to the variant [`v-father`](#var-v-father), not to the main version.
 
 #### <a id="st-ares-2"></a>`ares-2`
 
-<strong>The war god Ares<sup>→ greek/ares, no page yet</sup>, also a child of Zeus, is among the Trojans and is killing men of the other side.</strong>
+<strong>The war god <ins>Ares</ins><sup>→ greek/ares</sup>, also a child of Zeus, is among the Trojans and is killing men of the other side.</strong>
 
 - Homer, *Iliad* 5\.702–712, trans. Murray<br>source `iliad` · rank 2 · group A · volume `iliad-1` · [scan page 273](https://archive.org/details/iliadmurray01homeuoft/page/n272/mode/1up) (printed 247)
 
@@ -1401,7 +1401,7 @@ Main version: rank 1 (`hesiod`). This variant: rank 7 (`apollodorus`). ✅ The m
 
 #### <a id="st-v-axe-1"></a>`v-axe-1`
 
-<strong>In Apollodorus, Prometheus, who gives men fire, or, as others say, Hephaestus<sup>→ greek/hephaestus, no page yet</sup> strikes the head of Zeus with an axe.</strong>
+<strong>In Apollodorus, Prometheus, who gives men fire, or, as others say, <ins>Hephaestus</ins><sup>→ greek/hephaestus</sup> strikes the head of Zeus with an axe.</strong>
 
 - Apollodorus, *The Library* 1\.3.6, trans. Frazer<br>source `apollodorus` · rank 7 · group A · volume `apollodorus-1` · [scan page 89](https://archive.org/details/apollodoruslibra01apol/page/n88/mode/1up) (printed 25)
 
@@ -1455,7 +1455,7 @@ Relatives that belong to this variant: [`parent-pallas`](#st-parent-pallas), [`p
 
 ### <a id="var-v-atthis"></a>Variant `v-atthis`
 
-Differs from [`erichthonius-2`](#st-erichthonius-2) (Myth: Athena and Erichthonius): Apollodorus tells of Erichthonius, a king of Athens, whom some call a son of Athena and Hephaestus<sup>→ greek/hephaestus, no page yet</sup>.
+Differs from [`erichthonius-2`](#st-erichthonius-2) (Myth: Athena and Erichthonius): Apollodorus tells of Erichthonius, a king of Athens, whom some call a son of Athena and <ins>Hephaestus</ins><sup>→ greek/hephaestus</sup>.
 
 Main version: rank 7 (`apollodorus`). This variant: rank 7 (`apollodorus`). Both rest on the same source.
 
@@ -1606,6 +1606,7 @@ Entries this page links to that are reviewed on another sheet:
 - [`glossary:troy`](hera.en.md#g-troy) Troy: approved by the checks on 2026-12-24
 - [`glossary:odysseus`](poseidon.en.md#g-odysseus) Odysseus: approved by the checks on 2026-12-24
 - [`glossary:medusa`](poseidon.en.md#g-medusa) Medusa: approved by the checks on 2026-12-24
+- [`glossary:diomedes`](aphrodite.en.md#g-diomedes) Diomedes: approved by the checks on 2026-12-24
 - [`glossary:olympus`](zeus.en.md#g-olympus) Olympus: approved by the owner on 2026-12-24
 
 <sub>[↑ contents](#contents)</sub>
@@ -1636,7 +1637,7 @@ The fingerprint does not cover the checker's verdicts and the flags: they are no
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `greek/athena` | `en` | `sha256:b15155f6390ec7f3bd18689523bab1ac6333af1e3d086e101c4ef31e670844fa` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
+| `greek/athena` | `en` | `sha256:2ba439ac02b99927dd35d56f65ff4932633ea331bfed0a5bb296480259ebccc9` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 | `glossary:perseus` | `en` | `sha256:1c0143e7b46a82976f8967044d77cb491edf585e525a67ec25b4f607d0c5e307`<br>recorded with `with: greek/athena` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 | `image:athena-lekythos-cleveland` | `en` | `sha256:63339cea74dd97f57a99ef8875d1527a2bc8c8cc1b2dc570ef5367636e8cae00` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 

@@ -11,7 +11,7 @@ This sheet is the record of the language check of the **Polish** text. That chec
 - **Sentences:** 56 · **texts without a Polish form:** 0
 - **Notes of the language check:** 0 open · 1 answered
 - **Quotes shown on the Polish page:** 2
-- **Fingerprint of the Polish text:** `sha256:cecedbd47220e25f4241283e9376e34fc644c6dd3d257e8d43f042208c77d4a6`
+- **Fingerprint of the Polish text:** `sha256:631c0086a43d6ea5303d296bf83ed7a222ff50cc25cee4a224b73dc66f1754b7`
 
 ## <a id="contents"></a>Contents
 
@@ -108,7 +108,7 @@ Notes of the language check on names, labels and the file:
 |   | English | Polish |
 |---|---|---|
 | <a id="st-erichthonius-1"></a>`erichthonius-1` | In the <em>Iliad</em>, the earth bears Erechtheus, and Athena fosters him and settles him in her own sanctuary in Athens. | W <em>Iliadzie</em> ziemia rodzi Erechteusza, a Atena wychowuje go i osadza w swojej własnej świątyni w Atenach. |
-| <a id="st-erichthonius-2"></a>`erichthonius-2` | Apollodorus tells of Erichthonius, a king of Athens, whom some call a son of Athena and Hephaestus<sup>→ greek/hephaestus, no page yet</sup>. | Apollodoros opowiada o Erichtoniosie, królu Aten, którego niektórzy nazywają synem Ateny i Hefajstosa<sup>→ greek/hephaestus, no page yet</sup>. |
+| <a id="st-erichthonius-2"></a>`erichthonius-2` | Apollodorus tells of Erichthonius, a king of Athens, whom some call a son of Athena and <ins>Hephaestus</ins><sup>→ greek/hephaestus</sup>. | Apollodoros opowiada o Erichtoniosie, królu Aten, którego niektórzy nazywają synem Ateny i <ins>Hefajstosa</ins><sup>→ greek/hephaestus</sup>. |
 | <a id="st-erichthonius-3"></a>`erichthonius-3` | In their story, Athena, who wants to fashion arms, comes to Hephaestus, the smith. | W ich opowieści Atena, która chce sporządzić broń, przychodzi do kowala Hefajstosa. |
 | <a id="st-erichthonius-4"></a>`erichthonius-4` | He falls in love with her, pursues her and tries to embrace her against her will. | On zakochuje się w niej, goni ją i próbuje ją objąć wbrew jej woli. |
 | <a id="st-erichthonius-5"></a>`erichthonius-5` | Athena, a virgin, does not submit to him. | Atena, która jest dziewicą, nie ulega mu. |
@@ -132,8 +132,8 @@ Notes of the language check on names, labels and the file:
 
 |   | English | Polish |
 |---|---|---|
-| <a id="st-ares-1"></a>`ares-1` | In the <em>Iliad</em>, Athena gives might and courage to Diomedes, the son of Tydeus, who fights against the Trojans. | W <em>Iliadzie</em> Atena daje siłę i odwagę Diomedesowi, synowi Tydeusa, który walczy z Trojanami. |
-| <a id="st-ares-2"></a>`ares-2` | The war god Ares<sup>→ greek/ares, no page yet</sup>, also a child of Zeus, is among the Trojans and is killing men of the other side. | Bóg wojny Ares<sup>→ greek/ares, no page yet</sup>, także dziecko Zeusa, jest wśród Trojan i zabija ludzi z przeciwnej strony. |
+| <a id="st-ares-1"></a>`ares-1` | In the <em>Iliad</em>, Athena gives might and courage to <ins>Diomedes</ins><sup>→ glossary:diomedes</sup>, the son of Tydeus, who fights against the Trojans. | W <em>Iliadzie</em> Atena daje siłę i odwagę <ins>Diomedesowi</ins><sup>→ glossary:diomedes</sup>, synowi Tydeusa, który walczy z Trojanami. |
+| <a id="st-ares-2"></a>`ares-2` | The war god <ins>Ares</ins><sup>→ greek/ares</sup>, also a child of Zeus, is among the Trojans and is killing men of the other side. | Bóg wojny <ins>Ares</ins><sup>→ greek/ares</sup>, także dziecko Zeusa, jest wśród Trojan i zabija ludzi z przeciwnej strony. |
 | <a id="st-ares-3"></a>`ares-3` | Athena steps into Diomedes' chariot, takes the reins and puts on the cap of <ins>Hades</ins><sup>→ greek/hades</sup>, so that Ares cannot see her. | Atena wchodzi na rydwan Diomedesa, chwyta lejce i wkłada czapkę <ins>Hadesa</ins><sup>→ greek/hades</sup>, żeby Ares nie mógł jej zobaczyć. |
 | <a id="st-ares-4"></a>`ares-4` | When Ares strikes at Diomedes with his spear, she catches it and thrusts it aside. | Gdy Ares godzi w Diomedesa włócznią, bogini chwyta ją i odpycha na bok. |
 | <a id="st-ares-5"></a>`ares-5` | Then she drives the spear of Diomedes home, and it wounds Ares. | Potem kieruje włócznię Diomedesa prosto do celu, a ta rani Aresa. |
@@ -158,7 +158,7 @@ Notes of the language check on names, labels and the file:
 
 |   | English | Polish |
 |---|---|---|
-| <a id="st-v-axe-1"></a>`v-axe-1` | In Apollodorus, Prometheus, who gives men fire, or, as others say, Hephaestus<sup>→ greek/hephaestus, no page yet</sup> strikes the head of Zeus with an axe. | U Apollodorosa Prometeusz, który daje ludziom ogień, albo – jak mówią inni – Hefajstos<sup>→ greek/hephaestus, no page yet</sup> uderza toporem w głowę Zeusa. |
+| <a id="st-v-axe-1"></a>`v-axe-1` | In Apollodorus, Prometheus, who gives men fire, or, as others say, <ins>Hephaestus</ins><sup>→ greek/hephaestus</sup> strikes the head of Zeus with an axe. | U Apollodorosa Prometeusz, który daje ludziom ogień, albo – jak mówią inni – <ins>Hefajstos</ins><sup>→ greek/hephaestus</sup> uderza toporem w głowę Zeusa. |
 | <a id="st-v-axe-2"></a>`v-axe-2` | Athena then leaps up from the top of his head, fully armed, at the river Triton. | Wtedy z czubka jego głowy wyskakuje Atena, w pełnym uzbrojeniu, nad rzeką Tryton. |
 
 ### Variant: v-father
@@ -329,7 +329,7 @@ This review covers language and name forms only, so this fingerprint does not co
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `greek/athena` | `pl` | `sha256:cecedbd47220e25f4241283e9376e34fc644c6dd3d257e8d43f042208c77d4a6` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
+| `greek/athena` | `pl` | `sha256:631c0086a43d6ea5303d296bf83ed7a222ff50cc25cee4a224b73dc66f1754b7` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 | `glossary:perseus` | `pl` | `sha256:0d97b036fe24a854dd17807581a351e6f43ba51d04a421172fd84316950c7ad5`<br>recorded with `with: greek/athena` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 | `image:athena-lekythos-cleveland` | `pl` | `sha256:4c654db5e997f3b76dd40017dbf90a7833dfe431882a3a339a7e9218137c493d` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 

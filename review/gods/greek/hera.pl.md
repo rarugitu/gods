@@ -11,7 +11,7 @@ This sheet is the record of the language check of the **Polish** text. That chec
 - **Sentences:** 58 · **texts without a Polish form:** 0
 - **Notes of the language check:** 0 open · 1 answered
 - **Quotes shown on the Polish page:** 2
-- **Fingerprint of the Polish text:** `sha256:3096d0e32fccaa544d6443ded61bc5bbd75bd790de3cd738ded64f6fd6aafc9d`
+- **Fingerprint of the Polish text:** `sha256:ccc782baf6af6f49250ccc46aa46059a9c50995731b7812a1af14176a26e2e98`
 
 ## <a id="contents"></a>Contents
 
@@ -103,19 +103,19 @@ Notes of the language check on names, labels and the file:
 | <a id="st-marriage-3"></a>`marriage-3` | In the <em>Iliad</em>, Hera says that she is the eldest daughter of Cronos. | W <em>Iliadzie</em> Hera mówi, że jest najstarszą córką Kronosa. |
 | <a id="st-marriage-4"></a>`marriage-4` | She also says that Oceanus, from whom the gods are sprung, and Tethys took her from Rhea and lovingly nursed her. | Mówi też, że Okeanos, od którego pochodzą bogowie, i Tetys wzięli ją od Rei i z miłością pielęgnowali. |
 | <a id="st-marriage-5"></a>`marriage-5` | In the <em>Theogony</em>, Hera is the last goddess whom Zeus makes his wife. | W <em>Teogonii</em> Hera jest ostatnią boginią, którą Zeus bierze za żonę. |
-| <a id="st-marriage-6"></a>`marriage-6` | She bears him Hebe, Ares<sup>→ greek/ares, no page yet</sup> and Eileithyia, the goddess of childbirth. | Rodzi mu Hebe, Aresa<sup>→ greek/ares, no page yet</sup> i Ejlejtyję, boginię porodów. |
+| <a id="st-marriage-6"></a>`marriage-6` | She bears him Hebe, <ins>Ares</ins><sup>→ greek/ares</sup> and Eileithyia, the goddess of childbirth. | Rodzi mu Hebe, <ins>Aresa</ins><sup>→ greek/ares</sup> i Ejlejtyję, boginię porodów. |
 
 ### Myth: Hephaestus and Typhaon
 
 |   | English | Polish |
 |---|---|---|
-| <a id="st-anger-1"></a>`anger-1` | Angry and at odds with Zeus, Hera bears Hephaestus<sup>→ greek/hephaestus, no page yet</sup> without union with him. | Rozgniewana na Zeusa i skłócona z nim Hera, nie łącząc się z mężem, rodzi Hefajstosa<sup>→ greek/hephaestus, no page yet</sup>. |
+| <a id="st-anger-1"></a>`anger-1` | Angry and at odds with Zeus, Hera bears <ins>Hephaestus</ins><sup>→ greek/hephaestus</sup> without union with him. | Rozgniewana na Zeusa i skłócona z nim Hera, nie łącząc się z mężem, rodzi <ins>Hefajstosa</ins><sup>→ greek/hephaestus</sup>. |
 | <a id="st-anger-2"></a>`anger-2` | In the <em>Iliad</em>, Hephaestus says that he fell far by the will of his mother, who wished to hide him because he was lame. | W <em>Iliadzie</em> Hefajstos mówi, że spadł daleko – z woli swojej matki, która chciała go ukryć, ponieważ był kulawy. |
 | <a id="st-anger-3"></a>`anger-3` | He adds that Thetis, a daughter of the old man of the sea, and Eurynome, a daughter of Oceanus, took him in. | Dodaje, że przygarnęły go Tetyda, córka morskiego starca, i Eurynome, córka Okeanosa. |
-| <a id="st-anger-4"></a>`anger-4` | In the <em>Homeric Hymns</em>, Hera complains to the gods that Zeus has given birth to Athena<sup>→ greek/athena, no page yet</sup> apart from her. | W <em>Hymnach homeryckich</em> Hera skarży się bogom, że Zeus wydał na świat Atenę<sup>→ greek/athena, no page yet</sup> bez niej. |
+| <a id="st-anger-4"></a>`anger-4` | In the <em>Homeric Hymns</em>, Hera complains to the gods that Zeus has given birth to <ins>Athena</ins><sup>→ greek/athena</sup> apart from her. | W <em>Hymnach homeryckich</em> Hera skarży się bogom, że Zeus wydał na świat <ins>Atenę</ins><sup>→ greek/athena</sup> bez niej. |
 | <a id="st-anger-5"></a>`anger-5` | She strikes the ground and prays to Earth, Heaven and the <ins>Titans</ins><sup>→ glossary:titans</sup> for a child stronger than Zeus. | Uderza w ziemię i modli się do Ziemi, Nieba i <ins>Tytanów</ins><sup>→ glossary:titans</sup> o dziecko silniejsze od Zeusa. |
 | <a id="st-anger-6"></a>`anger-6` | For a full year she keeps away from the bed of Zeus, and then she bears Typhaon, a plague to men. | Przez cały rok nie zbliża się do łoża Zeusa, a potem rodzi Tyfaona, plagę dla ludzi. |
-| <a id="st-anger-7"></a>`anger-7` | She gives him to a she-dragon, whom Apollo<sup>→ greek/apollo, no page yet</sup> later kills with his bow. | Oddaje go smoczycy, którą Apollo<sup>→ greek/apollo, no page yet</sup> później zabija z łuku. |
+| <a id="st-anger-7"></a>`anger-7` | She gives him to a she-dragon, whom <ins>Apollo</ins><sup>→ greek/apollo</sup> later kills with his bow. | Oddaje go smoczycy, którą <ins>Apollo</ins><sup>→ greek/apollo</sup> później zabija z łuku. |
 
 ### Myth: Io and Argus
 
@@ -123,8 +123,8 @@ Notes of the language check on names, labels and the file:
 |---|---|---|
 | <a id="st-io-1"></a>`io-1` | In Apollodorus, Hera detects Zeus's union with Io, a woman who holds her priesthood. | U Apollodorosa Hera odkrywa, że Zeus połączył się z Io, kobietą, która jest jej kapłanką. |
 | <a id="st-io-2"></a>`io-2` | With a touch Zeus turns Io into a white cow and swears that he has not known her. | Zeus dotknięciem zamienia Io w białą krowę i przysięga, że z nią nie obcował. |
-| <a id="st-io-3"></a>`io-3` | Hera asks for the cow and sets Argus the All-seeing to guard it. | Hera prosi o krowę i stawia przy niej na straży Argusa Wszystkowidzącego. |
-| <a id="st-io-4"></a>`io-4` | Zeus orders Hermes<sup>→ greek/hermes, no page yet</sup> to steal the cow, and Hermes kills Argus with a stone. | Zeus każe Hermesowi<sup>→ greek/hermes, no page yet</sup> wykraść krowę, a Hermes zabija Argusa kamieniem. |
+| <a id="st-io-3"></a>`io-3` | Hera asks for the cow and sets <ins>Argus</ins><sup>→ glossary:argus</sup> the All-seeing to guard it. | Hera prosi o krowę i stawia przy niej na straży <ins>Argusa</ins><sup>→ glossary:argus</sup> Wszystkowidzącego. |
+| <a id="st-io-4"></a>`io-4` | Zeus orders <ins>Hermes</ins><sup>→ greek/hermes</sup> to steal the cow, and Hermes kills Argus with a stone. | Zeus każe <ins>Hermesowi</ins><sup>→ greek/hermes</sup> wykraść krowę, a Hermes zabija Argusa kamieniem. |
 | <a id="st-io-5"></a>`io-5` | According to Smith's <em>Dictionary</em>, Hera moves the eyes of Argus to the tail of the peacock, her favourite bird. | Według <em>Słownika</em> Smitha Hera przenosi oczy Argusa na ogon pawia, swojego ulubionego ptaka. |
 | <a id="st-io-6"></a>`io-6` | Hera sends a gadfly against the cow, which wanders through Europe and Asia and comes at last to Egypt. | Hera nasyła na krowę gza, a ta błąka się po Europie i Azji i w końcu dociera do Egiptu. |
 | <a id="st-io-7"></a>`io-7` | There Io regains her own form and bears a son, Epaphus, beside the Nile. | Tam Io odzyskuje własną postać i nad Nilem rodzi syna, Epafosa. |
@@ -147,7 +147,7 @@ Notes of the language check on names, labels and the file:
 
 |   | English | Polish |
 |---|---|---|
-| <a id="st-troy-1"></a>`troy-1` | Strife throws an apple as a prize of beauty, for which Hera, Athena and Aphrodite<sup>→ greek/aphrodite, no page yet</sup> contend. | Niezgoda rzuca jabłko, które ma być nagrodą za piękność, a ubiegają się o nie Hera, Atena i Afrodyta<sup>→ greek/aphrodite, no page yet</sup>. |
+| <a id="st-troy-1"></a>`troy-1` | Strife throws an apple as a prize of beauty, for which Hera, Athena and <ins>Aphrodite</ins><sup>→ greek/aphrodite</sup> contend. | Niezgoda rzuca jabłko, które ma być nagrodą za piękność, a ubiegają się o nie Hera, Atena i <ins>Afrodyta</ins><sup>→ greek/aphrodite</sup>. |
 | <a id="st-troy-2"></a>`troy-2` | Hera promises the judge, Alexander or Paris, the kingdom over all men, but he decides in favour of Aphrodite. | Sędziemu, Aleksandrowi, czyli Parysowi, Hera obiecuje władzę królewską nad wszystkimi ludźmi, on jednak rozstrzyga na korzyść Afrodyty. |
 | <a id="st-troy-3"></a>`troy-3` | In the <em>Iliad</em>, this insult by Alexander makes her hate Troy, its king Priam and his people. | W <em>Iliadzie</em> ta zniewaga ze strony Aleksandra sprawia, że Hera nienawidzi Troi, jej króla Priama i jego ludu. |
 | <a id="st-troy-4"></a>`troy-4` | When Zeus speaks of peace, she grants him in return for Troy her three dearest cities, to lay waste if he comes to hate them. | Gdy Zeus mówi o pokoju, Hera w zamian za Troję oddaje mu trzy najdroższe sobie miasta, by je spustoszył, jeśli je znienawidzi. |
@@ -367,7 +367,7 @@ This review covers language and name forms only, so this fingerprint does not co
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `greek/hera` | `pl` | `sha256:3096d0e32fccaa544d6443ded61bc5bbd75bd790de3cd738ded64f6fd6aafc9d` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
+| `greek/hera` | `pl` | `sha256:ccc782baf6af6f49250ccc46aa46059a9c50995731b7812a1af14176a26e2e98` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 | `glossary:heracles` | `pl` | `sha256:202012b72632eef78dfbb5380ab4d852f4bbe9951cdc14096c74f319d0a387aa`<br>recorded with `with: greek/hera` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 | `glossary:troy` | `pl` | `sha256:08bfe79954d2b6c5e4d80c995d99014e2823e5733a1f5d6c6e84589ee2d3d9a4`<br>recorded with `with: greek/hera` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 | `image:hera-drachm-chicago` | `pl` | `sha256:dab8a46124b298e45958cb2e8bdeaa687f520f29dcccd55c4a6494e183c71985` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |

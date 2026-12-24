@@ -12,7 +12,7 @@ This sheet is the record of the check of the **English** text: every statement w
 - **Flags:** 0 open · 5 answered
 - **Also:** 0 exempt sentences · 0 resting only on our own translation · 0 with a citation that quotes no passage
 - **Quoted passages:** 146; 146 found word for word on the cited scan page
-- **Fingerprint of the English text and its evidence:** `sha256:80d967b2c4cc0e51068caff33e46afe45044a5ac0531b484dd10e4e289a872fe`
+- **Fingerprint of the English text and its evidence:** `sha256:4bf2524073a167022315f83705541d138a7f57d881ff35cc6a2b9accee43695e`
 
 ## <a id="contents"></a>Contents
 
@@ -360,7 +360,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 #### <a id="st-huntress-3"></a>`huntress-3`
 
-<strong>Aphrodite<sup>→ greek/aphrodite, no page yet</sup>, who rouses passion even in the gods, can never win her for love.</strong>
+<strong><ins>Aphrodite</ins><sup>→ greek/aphrodite</sup>, who rouses passion even in the gods, can never win her for love.</strong>
 
 - *Homeric Hymns* 5\.1–20, trans. Evelyn-White<br>source `homeric-hymns` · rank 6 · group A · volume `hesiod-hymns` · [scan page 463](https://archive.org/details/hesiodhomerichym00hesi_0/page/n462/mode/1up) (printed 407)
 
@@ -462,7 +462,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 #### <a id="st-boar-1"></a>`boar-1`
 
-<strong>In the <em>Iliad</em>, old Phoenix tells the warrior Achilles how King Oeneus of Calydon angers Artemis.</strong>
+<strong>In the <em>Iliad</em>, old Phoenix tells the warrior <ins>Achilles</ins><sup>→ glossary:achilles</sup> how King Oeneus of Calydon angers Artemis.</strong>
 
 - Homer, *Iliad* 9\.432–437, trans. Murray<br>source `iliad` · rank 2 · group A · volume `iliad-1` · [scan page 439](https://archive.org/details/iliadmurray01homeuoft/page/n438/mode/1up) (printed 413)
 
@@ -1190,7 +1190,7 @@ Main version: rank 7 (`apollodorus`). This variant: rank 7 (`apollodorus`). Both
 
 #### <a id="st-v-actaeon-1"></a>`v-actaeon-1`
 
-<strong>The writer Acusilaus, whom Apollodorus names, says that Actaeon died because Zeus was angry with him for wooing Semele, the mother of Dionysus<sup>→ greek/dionysus, no page yet</sup>.</strong>
+<strong>The writer Acusilaus, whom Apollodorus names, says that Actaeon died because Zeus was angry with him for wooing <ins>Semele</ins><sup>→ glossary:semele</sup>, the mother of <ins>Dionysus</ins><sup>→ greek/dionysus</sup>.</strong>
 
 - Apollodorus, *The Library* 3\.4.3–4, trans. Frazer<br>source `apollodorus` · rank 7 · group A · volume `apollodorus-1` · [scan page 385](https://archive.org/details/apollodoruslibra01apol/page/n382/mode/1up) (printed 319), [scan page 389](https://archive.org/details/apollodoruslibra01apol/page/n386/mode/1up) (printed 323)
 
@@ -1287,8 +1287,10 @@ Entries this page links to that are reviewed on another sheet:
 
 - [`glossary:delos`](apollo.en.md#g-delos) Delos: approved by the checks on 2026-12-24
 - [`glossary:delphi`](apollo.en.md#g-delphi) Delphi: approved by the checks on 2026-12-24
+- [`glossary:achilles`](hephaestus.en.md#g-achilles) Achilles: approved by the checks on 2026-12-24
 - [`glossary:troy`](hera.en.md#g-troy) Troy: approved by the checks on 2026-12-24
 - [`glossary:olympus`](zeus.en.md#g-olympus) Olympus: approved by the owner on 2026-12-24
+- [`glossary:semele`](dionysus.en.md#g-semele) Semele: approved by the checks on 2026-12-24
 
 <sub>[↑ contents](#contents)</sub>
 
@@ -1314,7 +1316,7 @@ The fingerprint does not cover the checker's verdicts and the flags: they are no
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `greek/artemis` | `en` | `sha256:80d967b2c4cc0e51068caff33e46afe45044a5ac0531b484dd10e4e289a872fe` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
+| `greek/artemis` | `en` | `sha256:4bf2524073a167022315f83705541d138a7f57d881ff35cc6a2b9accee43695e` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 | `image:artemis-statuette-met` | `en` | `sha256:bd60c9ea53ba7d8203d14186dcd95668e78e97f3f715c0b93e871ff9b4a19376` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint greek/artemis en` prints it from the content file.
