@@ -74,8 +74,8 @@ notes:
           modern names of the gods.
         pl: >-
           Wymienione tu polskie przekłady ukazały się drukiem między 1800
-          a 1873 r. Cytaty z nich podajemy we współczesnej pisowni i ze
-          współczesnymi imionami bogów.
+          a 1873 r. Na polskich stronach podajemy cytaty z nich we współczesnej
+          pisowni i ze współczesnymi imionami bogów.
       - en: >-
           Some translators gave Greek gods Roman names: the *Iliada* of 1800
           prints {{pl|Jowisz}}, the Polish name of Jupiter, for Zeus. Such a
@@ -134,6 +134,17 @@ basis:
     edition-notes:
       en: The same as for the edition in which the note stands.
       pl: Tak samo jak w przypadku wydania, z którego pochodzi dany wstęp lub przypis.
+    # Row 11 gives 1916, the year of the first edition. "Where to read" says
+    # that the scan of volume 1 has the text of the second edition, of 1921.
+    metamorphoses:
+      en: >-
+        EU: nobody whose text we use died after 1938 (limit: {diedLimit}). US:
+        published no later than 1921, when the second edition of volume 1
+        appeared (limit: {publishedLimit}).
+      pl: >-
+        UE: wszyscy, z których tekstu korzystamy, zmarli najpóźniej w 1938 r.
+        (granica: {diedLimit}). USA: wydano najpóźniej w 1921 r., kiedy ukazało
+        się drugie wydanie tomu 1 (granica: {publishedLimit}).
     # docs/SOURCES.md, "Notes on editions", row 21.
     smith:
       en: >-
@@ -258,3 +269,20 @@ cells:
     pl: przedmowa z datą 1914; rok druku niepodany
   1870 printing:
     pl: druk z 1870 r.
+checked:
+  en:
+    date: 2026-12-24
+    fingerprint: sha256:7a1ccd8357408941cb279bc4d06f38cc2a4f1e72cf2cfe4dfb7c6196578a46ce
+  pl:
+    date: 2026-12-24
+    fingerprint: sha256:ee80f10795116614f4487956849a41002616b5804c8ae836dbced8c8fcd724e4
+    of: sha256:7a1ccd8357408941cb279bc4d06f38cc2a4f1e72cf2cfe4dfb7c6196578a46ce
+approvals:
+  en:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:7a1ccd8357408941cb279bc4d06f38cc2a4f1e72cf2cfe4dfb7c6196578a46ce
+  pl:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:ee80f10795116614f4487956849a41002616b5804c8ae836dbced8c8fcd724e4
