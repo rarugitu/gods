@@ -191,8 +191,8 @@ Each batch runs the chain of section 7 for its pages. Glossary entries are draft
 
 | Batch | Pages | Status |
 |---|---|---|
-| Greek 1 | Hera, Poseidon, Demeter, Hestia, Hades | todo |
-| Greek 2 | Athena, Apollo, Artemis, Hermes | todo |
+| Greek 1 | Hera, Poseidon, Demeter, Hestia, Hades | doing: all but Hestia approved, her page waits for an image |
+| Greek 2 | Athena, Apollo, Artemis, Hermes | doing |
 | Greek 3 | Ares, Aphrodite, Hephaestus, Dionysus | todo |
 | Greek 4 | Introduction to Greek mythology; pass over links and glossary | todo |
 | Roman 1 | Juno, Minerva, Mars, Venus | todo |
