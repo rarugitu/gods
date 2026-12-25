@@ -1,0 +1,80 @@
+god: egyptian/set
+source: herodotus
+harvested: 2026-12-25
+
+search:
+  - how: >-
+      node tools/sources/find.ts egyptian/set --source herodotus --content
+      text: 2 hits (2 sure, 0 to read), all read in context.
+  - how: >-
+      Book 2 was read whole (herodotus-1, scan pages 129–215), without
+      Macaulay's notes. The summaries printed in the margin stand in the
+      stored text; they are not the words of Herodotus and are not quoted.
+coverage: full
+unread: ""
+
+passages:
+  - id: c144
+    passage: "2.144"
+    volume: herodotus-1
+    pages: [197, 198]
+    topics: [myth]
+    story: horus-and-set
+    says: >-
+      Typhon was king over Egypt in the time when gods ruled it. Oros, the
+      son of Osiris, deposed him and was the last god to reign.
+    quotes:
+      - text: "he was king over Egypt last, having deposed Typhon"
+        page: 198
+    names: [Typhon]
+    note: >-
+      "He" is Oros the son of Osiris. The book does not give the Egyptian
+      name of Typhon.
+
+  - id: c156
+    passage: "2.156"
+    volume: herodotus-1
+    pages: [204]
+    topics: [myth]
+    story: birth-of-horus
+    says: >-
+      Typhon sought everywhere for the son of Osiris. Leto hid the child on
+      the island Chemmis.
+    quotes:
+      - text: "at that time when Typhon came after him seeking everywhere and desiring to find the son of Osiris"
+        page: 204
+    names: [Typhon, Osiris]
+    note: >-
+      "Him" is Apollo, whom the same chapter calls Oros.
+
+silent:
+  - topic: domains
+    how: >-
+      He is named in 2.144 and 2.156 only, and nothing of this is said.
+  - topic: symbols
+    how: >-
+      He is named in 2.144 and 2.156 only, and nothing of this is said.
+  - topic: parents
+    how: >-
+      He is named in 2.144 and 2.156 only, and nothing of this is said.
+  - topic: siblings
+    how: >-
+      He is named in 2.144 and 2.156 only, and nothing of this is said.
+  - topic: consorts
+    how: >-
+      He is named in 2.144 and 2.156 only, and nothing of this is said.
+  - topic: children
+    how: >-
+      He is named in 2.144 and 2.156 only, and nothing of this is said.
+  - topic: birth
+    how: >-
+      He is named in 2.144 and 2.156 only, and nothing of this is said.
+  - topic: worship
+    how: >-
+      He is named in 2.144 and 2.156 only, and nothing of this is said.
+  - topic: festivals
+    how: >-
+      He is named in 2.144 and 2.156 only, and nothing of this is said.
+  - topic: appearance
+    how: >-
+      He is named in 2.144 and 2.156 only, and nothing of this is said.

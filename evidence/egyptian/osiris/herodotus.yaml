@@ -1,0 +1,323 @@
+god: egyptian/osiris
+source: herodotus
+harvested: 2026-12-25
+
+search:
+  - how: >-
+      node tools/sources/find.ts egyptian/osiris --source herodotus
+      --content text: 24 hits (4 sure, 20 to read), all read in context.
+  - how: >-
+      Book 2 was read whole (herodotus-1, scan pages 129–215), without
+      Macaulay's notes. The summaries printed in the margin stand in the
+      stored text; they are not the words of Herodotus and are not quoted.
+  - how: >-
+      Not kept: Dionysos at Meroe in Ethiopia (2.29), the coming of the name
+      of Dionysos to the Pelasgians (2.52), the Bacchic rites (2.81) and the
+      Dionysos of the Hellenes, son of Semele (2.145–146). The book does not
+      say Osiris there.
+  - how: >-
+      The places where Herodotus will not name a god of mourning and burial
+      (2.61, 2.86, 2.132, 2.170) have no hit of the name search. They were
+      found by reading.
+coverage: full
+unread: ""
+
+passages:
+  - id: c42a
+    passage: "2.42"
+    volume: herodotus-1
+    pages: [149]
+    topics: [names]
+    says: >-
+      The Egyptians say that Osiris is Dionysos.
+    quotes:
+      - text: "same gods, except only Isis and Osiris (who"
+        page: 149
+      - text: "they say is Dionysos), these they all reverence"
+        page: 149
+    names: [Osiris, Dionysos]
+    note: >-
+      A summary in the margin stands between the two quotes, which are one
+      sentence. The equation comes again in 2.144.
+
+  - id: c42b
+    passage: "2.42"
+    volume: herodotus-1
+    pages: [149]
+    topics: [worship]
+    says: >-
+      The Egyptians do not all worship the same gods alike, except Isis and
+      Osiris: these two they all reverence.
+    quotes:
+      - text: "same gods, except only Isis and Osiris (who"
+        page: 149
+      - text: "these they all reverence"
+        page: 149
+    names: [Isis, Osiris]
+
+  - id: c47
+    passage: "2.47"
+    volume: herodotus-1
+    pages: [152]
+    topics: [worship]
+    says: >-
+      The pig is unclean to the Egyptians, and they sacrifice swine to no
+      god but the Moon and Dionysos, to both at the same time, at the same
+      full moon; then they eat the flesh. The Egyptians tell a story to
+      explain it, which Herodotus knows but holds unseemly to tell. The poor
+      shape pigs of dough, bake them and offer these.
+    quotes:
+      - text: "to the other gods the Egyptians do not think it right to"
+        page: 152
+      - text: "sacrifice swine ; but to the Moon and to"
+        page: 152
+      - text: "alone at the same time and on the same"
+        page: 152
+      - text: "they sacrifice swine, and then eat their"
+        page: 152
+      - text: "shape pigs of dough"
+        page: 152
+    names: [Dionysos, Moon]
+    note: >-
+      Herodotus says Dionysos, not Osiris. He equates the two in 2.42
+      ("Osiris (who they say is Dionysos)") and in 2.144 ("Osiris in the
+      tongue of Hellas is Dionysos"). The words that name him are broken by
+      the margin in the stored text: "but to the Moon and to Diony- / sos
+      alone at the same time and on the same [...] full moon they sacrifice
+      swine" (scan page 152).
+
+  - id: c48
+    passage: "2.48"
+    volume: herodotus-1
+    pages: [152, 153]
+    topics: [festivals, worship]
+    says: >-
+      On the eve of the festival of Dionysos each man kills a pig before his
+      own door and gives it back to the swineherd who sold it. The rest of
+      the feast is kept almost as the Hellenes keep it, but without choral
+      dances. Instead of the phallos women carry round the villages figures
+      about a cubit high, worked by strings, whose privy member moves and is
+      nearly as large as the rest of the body. A flute goes before, and the
+      women follow singing the praises of Dionysos. A sacred story is told
+      about the reason.
+    quotes:
+      - text: "the rest of the feast of Dionysos is celebrated by the Egyptians in the same way as by the Hellenes in almost all things except choral dances"
+        page: 153
+      - text: "figures of about a cubit in height worked by strings, which women carry about the villages"
+        page: 153
+      - text: "a flute goes before and they follow singing the praises of Dionysos"
+        page: 153
+    names: [Dionysos]
+    note: >-
+      Herodotus says Dionysos, not Osiris. He equates the two in 2.42
+      ("Osiris (who they say is Dionysos)") and in 2.144 ("Osiris in the
+      tongue of Hellas is Dionysos"). Herodotus does not tell the sacred
+      story.
+
+  - id: c49
+    passage: "2.49"
+    volume: herodotus-1
+    pages: [153]
+    topics: [worship, other]
+    says: >-
+      Herodotus thinks that the Greek worship of Dionysos, with the
+      procession of the phallos, came from Egypt: Melampus learnt the rites
+      and taught them to the Hellenes.
+    quotes:
+      - text: "I shall not say that that which is done in worship of the god in Egypt came accidentally to be the same with that which is done among the Hellenes"
+        page: 153
+    names: [Dionysos, Melampus]
+    note: >-
+      Herodotus says Dionysos, not Osiris. He equates the two in 2.42
+      ("Osiris (who they say is Dionysos)") and in 2.144 ("Osiris in the
+      tongue of Hellas is Dionysos"). This is the opinion of Herodotus. He
+      adds that Melampus most probably learnt the matters of Dionysos from
+      Cadmos the Tyrian.
+
+  - id: c61
+    passage: "2.61"
+    volume: herodotus-1
+    pages: [157]
+    topics: [worship, festivals]
+    says: >-
+      At the feast of Isis at Busiris, after the sacrifice, all the men and
+      women, many myriads, beat themselves in mourning. Herodotus says that
+      religion does not permit him to say for whom.
+    quotes:
+      - text: "they beat themselves in mourning after the sacrifice, all of them both men and women, very many myriads of people ; but for whom they beat themselves it is not permitted to me by religion to say"
+        page: 157
+    names: [Isis, Busiris]
+    note: >-
+      The passage does not name the god who is mourned, and Herodotus
+      nowhere says that it is Osiris. A page may say only that he will not
+      name him, or needs another source for the name.
+
+  - id: c86
+    passage: "2.86"
+    volume: herodotus-1
+    pages: [166]
+    topics: [other]
+    says: >-
+      The embalmers show wooden models of corpses. The best way of
+      embalming, they say, is that of him whose name Herodotus thinks it
+      impiety to mention in such a matter.
+    quotes:
+      - text: "the best of the ways of embalming they say is that of him whose name I think it impiety to mention when speaking of a matter of such a kind"
+        page: 166
+    names: []
+    note: >-
+      The god is not named. Only Macaulay's note 73 to the book (scan page
+      219, printed p. 205; edition-notes) says that Osiris is meant, and it
+      compares 2.132 and 2.170.
+
+  - id: c123
+    passage: "2.123"
+    volume: herodotus-1
+    pages: [187]
+    topics: [domains]
+    says: >-
+      The Egyptians say that Demeter and Dionysos are rulers of the world
+      below.
+    quotes:
+      - text: "The Egyptians say that Demeter and Dionysos are rulers of the world below"
+        page: 187
+    names: [Demeter, Dionysos]
+    note: >-
+      Herodotus says Dionysos, not Osiris. He equates the two in 2.42
+      ("Osiris (who they say is Dionysos)") and in 2.144 ("Osiris in the
+      tongue of Hellas is Dionysos"). Demeter is Isis by 2.59 and 2.156.
+
+  - id: c132
+    passage: "2.132"
+    volume: herodotus-1
+    pages: [190, 191]
+    topics: [worship, festivals]
+    says: >-
+      At Sais a gilded wooden cow with the disc of the sun between its horns
+      is carried out into the daylight once a year, at the time when the
+      Egyptians beat themselves for the god whom Herodotus will not name on
+      such an occasion.
+    quotes:
+      - text: "the Egyptians beat themselves for that goci whom I will not name upon occasion of such a matter"
+        page: 191
+      - text: "they also carry forth the cow to the light of day"
+        page: 191
+    names: [Mykerinos]
+    note: >-
+      The god is not named; the book does not say that he is Osiris (see c86
+      for Macaulay's note). The Egyptians explain the cow as the tomb of the
+      daughter of king Mykerinos (2.129–132).
+
+  - id: c144a
+    passage: "2.144"
+    volume: herodotus-1
+    pages: [198]
+    topics: [names]
+    says: >-
+      Osiris in the Greek tongue is Dionysos.
+    quotes:
+      - text: "Now Osiris in the tongue of Hellas is Dionysos."
+        page: 198
+    names: [Osiris, Dionysos]
+
+  - id: c144b
+    passage: "2.144"
+    volume: herodotus-1
+    pages: [197, 198]
+    topics: [children, myth]
+    story: horus-and-set
+    says: >-
+      Before the human kings gods ruled in Egypt. The last of them was Oros
+      the son of Osiris, whom the Hellenes call Apollo; he deposed Typhon.
+    quotes:
+      - text: "the last of them who was king over Egypt was Oros the son"
+        page: 197
+      - text: "of Osiris, whom the Hellenes call Apollo : he was king over Egypt last, having deposed Typhon."
+        page: 198
+    names: [Oros, Osiris, Apollo, Typhon]
+
+  - id: c145
+    passage: "2.145"
+    volume: herodotus-1
+    pages: [198]
+    topics: [parents, other]
+    says: >-
+      With the Egyptians Dionysos is of the third rank of gods, those born
+      of the twelve gods. From him to the reign of Amasis they reckon
+      fifteen thousand years, fewer than from Heracles or Pan.
+    quotes:
+      - text: "Dionysos is of the third rank, namely of those who were born of the twelve gods"
+        page: 198
+      - text: "for this last they reckon down to the reign of Amasis fifteen thousand years"
+        page: 198
+    names: [Dionysos]
+    note: >-
+      Herodotus says Dionysos, not Osiris. He equates the two in 2.42
+      ("Osiris (who they say is Dionysos)") and in 2.144 ("Osiris in the
+      tongue of Hellas is Dionysos"). The parents are not named. Herodotus
+      keeps him apart from the Dionysos born of Semele, about sixteen
+      hundred years before his own time.
+
+  - id: c156
+    passage: "2.156"
+    volume: herodotus-1
+    pages: [204]
+    topics: [consorts, children, myth]
+    story: birth-of-horus
+    says: >-
+      The Egyptians say that Apollo and Artemis are children of Dionysos and
+      Isis. When Typhon came seeking to find the son of Osiris, Leto hid
+      Apollo, whom Isis had given into her charge, on the island Chemmis.
+    quotes:
+      - text: "at that time when Typhon came after him seeking everywhere and desiring to find the son of Osiris"
+        page: 204
+      - text: "they say that Apollo and Artemis are children of Dionysos and of Isis"
+        page: 204
+    names: [Osiris, Dionysos, Isis, Apollo, Artemis, Typhon, Leto]
+    note: >-
+      The passage itself uses both names for the father. In the same
+      chapter: "in the Egyptian tongue Apollo is Oros, Demeter is Isis, and
+      Artemis is Bubastis".
+
+  - id: c170
+    passage: "2.170–171"
+    volume: herodotus-1
+    pages: [210]
+    topics: [worship, festivals]
+    says: >-
+      At Sais, in the temple of Athene, is the burial-place of one whom
+      Herodotus holds it not pious to name in such a matter. By the temple
+      is a round lake edged with stone. On it the Egyptians perform by night
+      the show of his sufferings, which they call Mysteries. Herodotus knows
+      the details and leaves them unspoken.
+    quotes:
+      - text: "whom I account it not pious to name in"
+        page: 210
+      - text: "connexion with such a matter, which is in the"
+        page: 210
+      - text: "sufferings, and this the Egyptians call Mysteries."
+        page: 210
+      - text: "I know more fully in detail how they take place, but I shall leave this unspoken"
+        page: 210
+    names: [Athene, Sais, Mysteries]
+    note: >-
+      The god is not named; the book does not say that he is Osiris (see c86
+      for Macaulay's note). The line "lake they perform by night the show of
+      his" stands broken in the stored text.
+
+silent:
+  - topic: symbols
+    how: >-
+      No animal, plant or object is called his. The pigs of 2.47–48 are
+      sacrificed to him and are otherwise held unclean.
+  - topic: siblings
+    how: >-
+      Typhon is named in 2.144 and 2.156 without being called his brother;
+      Isis is not called his sister.
+  - topic: birth
+    how: >-
+      Only his place in the order of the gods (2.145).
+  - topic: appearance
+    how: >-
+      The figures carried at his feast (2.48) are not called images of the
+      god.

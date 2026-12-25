@@ -1,0 +1,138 @@
+god: egyptian/ra
+source: diodorus
+harvested: 2026-12-25
+
+search:
+  - how: >-
+      node tools/sources/find.ts egyptian/ra --source diodorus --content
+      text: 7 hits (7 sure, 0 to read), all read in context.
+  - how: >-
+      Book 1 was read whole (diodorus-1, scan pages 18–100, printed 15–98;
+      printed page 71 is not in the scan). Booth's footnotes are not
+      harvested here. The recognised text is poor: quotes keep its errors,
+      and the page image wins when one is shown to a reader.
+coverage: full
+unread: ""
+
+passages:
+  - id: p19
+    passage: "1 p. 19"
+    volume: diodorus-1
+    pages: [22]
+    topics: [names, domains, variant]
+    says: >-
+      The first men in Egypt took the sun for one of the two chief, eternal
+      gods and called him Osiris.
+    quotes:
+      - text: "the sun and the moon, the first of which they called Osiris"
+        page: 22
+    names: [Osiris]
+    note: >-
+      Disagrees with printed p. 21, where the sun is Sol and Osiris is a
+      later king: in this book the sun as a god is Osiris. Of use for Ra
+      only as a warning.
+
+  - id: p21a
+    passage: "1 p. 21"
+    volume: diodorus-1
+    pages: [24]
+    topics: [domains, names]
+    says: >-
+      Sol was the first king of Egypt and had the same name as the planet in
+      the sky. He belongs to the gods who were born mortal men and won
+      immortality by wisdom and good deeds.
+    quotes:
+      - text: "Sol was the first king of Egypt, whose name was the same with the celestial planet called Sol"
+        page: 24
+    names: [Sol]
+    note: >-
+      Some priests say that Vulcan was the first king (same page). The book
+      says Sol and never gives the Egyptian name of this god: that he is Ra
+      needs another source.
+
+  - id: p21b
+    passage: "1 p. 21"
+    volume: diodorus-1
+    pages: [24]
+    topics: [other]
+    says: >-
+      Sol is among the ancient gods who built cities in Egypt.
+    quotes:
+      - text: "many cities built by the antient gods, as by Jupiter^ Sol"
+        page: 24
+    names: [Sol]
+    note: >-
+      The book says Sol and never gives the Egyptian name of this god: that
+      he is Ra needs another source.
+
+  - id: p32
+    passage: "1 p. 32"
+    volume: diodorus-1
+    pages: [35]
+    topics: [other]
+    says: >-
+      The priests count above twenty-three thousand years from the reign of
+      Sol to the passage of Alexander into Asia.
+    quotes:
+      - text: "three and twenty thousand years from the reign of Sol"
+        page: 35
+    names: [Sol]
+    note: >-
+      On p. 29 a like number is counted from Osiris and Isis. The book says
+      Sol and never gives the Egyptian name of this god: that he is Ra needs
+      another source.
+
+  - id: p63
+    passage: "1 p. 63"
+    volume: diodorus-1
+    pages: [66]
+    topics: [worship]
+    says: >-
+      The second king Sesostris was struck blind, it is said, because he had
+      thrown his javelin at the river. After ten years an oracle told him to
+      worship the god at Heliopolis and to wash his face with the urine of a
+      woman who had known no man but her husband. He was healed and in
+      thanks dedicated two obelisks to the god, each of one stone, a hundred
+      cubits high.
+    quotes:
+      - text: "directed by the oracle to go and worship the god at HeKopolis"
+        page: 66
+      - text: "to testify his gratitude to the god of Heliopolis for this great benefit"
+        page: 66
+      - text: "dedicated them to the deity"
+        page: 66
+    names: [Heliopolis, Sesostris]
+    note: >-
+      The god is not named here; the passage says only "the god of
+      Heliopolis". In Herodotus 2.111 the same obelisks stand at the temple
+      of the Sun, and the king is Pheros. That he is Ra needs another
+      source.
+
+silent:
+  - topic: myth
+    how: >-
+      No story in which he acts is told.
+  - topic: festivals
+    how: >-
+      None is named.
+  - topic: symbols
+    how: >-
+      None is given.
+  - topic: appearance
+    how: >-
+      Nothing is said.
+  - topic: parents
+    how: >-
+      Nothing is said.
+  - topic: siblings
+    how: >-
+      Nothing is said.
+  - topic: consorts
+    how: >-
+      Nothing is said.
+  - topic: children
+    how: >-
+      Nothing is said.
+  - topic: birth
+    how: >-
+      Nothing is said.

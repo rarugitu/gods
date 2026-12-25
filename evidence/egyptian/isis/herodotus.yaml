@@ -1,0 +1,250 @@
+god: egyptian/isis
+source: herodotus
+harvested: 2026-12-25
+
+search:
+  - how: >-
+      node tools/sources/find.ts egyptian/isis --source herodotus --content
+      text: 19 hits (11 sure, 8 to read), all read in context.
+  - how: >-
+      Book 2 was read whole (herodotus-1, scan pages 129–215), without
+      Macaulay's notes. The summaries printed in the margin stand in the
+      stored text; they are not the words of Herodotus and are not quoted.
+  - how: >-
+      The page image of scan page 148 was looked at for chapter 41, where
+      the stored text is damaged by the margin.
+  - how: >-
+      Not kept: Demeter as the mother of Artemis in a play of Aeschylus
+      (2.156).
+coverage: full
+unread: ""
+
+passages:
+  - id: c40
+    passage: "2.40"
+    volume: herodotus-1
+    pages: [148]
+    topics: [worship, festivals]
+    says: >-
+      The Egyptians hold one goddess to be the greatest of all and keep the
+      greatest feast for her. For her sacrifice they flay a bullock, take
+      out the lower entrails and cut off the legs, the loin, the shoulders
+      and the neck. They fill the body with loaves, honey, raisins, figs,
+      frankincense, myrrh and other spices and burn it, pouring on much oil.
+      They fast before it, beat themselves in mourning while it burns, and
+      then feast on what is left.
+    quotes:
+      - text: "that goddess whom they regard as the greatest, of all, and to whom they celebrate the greatest feast"
+        page: 148
+      - text: "while the offerings are being burnt, they all beat themselves for mourning"
+        page: 148
+    names: []
+    note: >-
+      The chapter does not name the goddess. 2.61 does: "how they celebrate
+      the festival in honour of Isis at the city of Busiris has been told by
+      me before", with the same beating after the sacrifice. The page image
+      reads "the greatest of all", without the comma.
+
+  - id: c41
+    passage: "2.41"
+    volume: herodotus-1
+    pages: [148]
+    topics: [symbols, appearance, worship]
+    says: >-
+      The Egyptians do not sacrifice cows, because they are sacred to Isis.
+      Her image is a woman with cow's horns, as the Hellenes paint Io. All
+      the Egyptians revere cows far more than any other cattle.
+    quotes:
+      - text: "but these are sacred to Isis; for the figure of"
+        page: 148
+      - text: "a woman with cow's horns,"
+        page: 148
+      - text: "all the Egyptians without distinction reverence cows far more than any other kind of cattle"
+        page: 148
+    names: [Isis, Io]
+    note: >-
+      The page image reads "the females however they may not sacrifice, but
+      these are sacred to Isis; for the figure of Isis is in the form of a
+      woman with cow's horns, just as the Hellenes present Io in pictures".
+      The stored text between the quotes is damaged by the margin.
+
+  - id: c42
+    passage: "2.42"
+    volume: herodotus-1
+    pages: [149]
+    topics: [worship]
+    says: >-
+      The Egyptians do not all worship the same gods alike, except Isis and
+      Osiris: these two they all reverence.
+    quotes:
+      - text: "same gods, except only Isis and Osiris (who"
+        page: 149
+      - text: "these they all reverence"
+        page: 149
+    names: [Isis, Osiris]
+
+  - id: c59a
+    passage: "2.59"
+    volume: herodotus-1
+    pages: [157]
+    topics: [festivals, worship]
+    says: >-
+      The Egyptians have several great assemblies in the year. The second in
+      zeal is held at Busiris for Isis. The city lies in the middle of the
+      Delta and has a very great temple of Isis.
+    quotes:
+      - text: "next at Busiris for Isis ; for in this last-named city there is a very great temple of Isis, and this city stands in the middle of the Delta of Egypt"
+        page: 157
+    names: [Isis, Busiris]
+
+  - id: c59b
+    passage: "2.59"
+    volume: herodotus-1
+    pages: [157]
+    topics: [names]
+    says: >-
+      In the Greek tongue Isis is Demeter.
+    quotes:
+      - text: "Isis is in the tongue of the Hellenes Demeter"
+        page: 157
+    names: [Isis, Demeter]
+
+  - id: c61
+    passage: "2.61"
+    volume: herodotus-1
+    pages: [157]
+    topics: [festivals, worship]
+    says: >-
+      At the feast of Isis at Busiris, after the sacrifice, all the men and
+      women, many myriads, beat themselves in mourning. For whom, Herodotus
+      says, religion does not permit him to tell. The Carians in Egypt go
+      further and cut their foreheads with knives.
+    quotes:
+      - text: "they celebrate the festival in honour of Isis at the city of Busiris"
+        page: 157
+      - text: "they beat themselves in mourning after the sacrifice, all of them both men and women"
+        page: 157
+    names: [Isis, Busiris]
+    note: >-
+      The mourned god is not named and may not be supplied from this book.
+
+  - id: c122
+    passage: "2.122"
+    volume: herodotus-1
+    pages: [186, 187]
+    topics: [myth, festivals]
+    story: rhampsinitos-in-hades
+    says: >-
+      King Rhampsinitos went down alive to the place the Hellenes call
+      Hades. There he played dice with Demeter, won some throws and lost
+      others, and came back with a golden handkerchief as her gift. The
+      Egyptians keep a feast from this; Herodotus does not know if that is
+      the reason. On it a priest with bound eyes is led by two wolves to the
+      temple of Demeter, twenty furlongs from the city, and back again.
+    quotes:
+      - text: "there played at dice with Demeter, and in some"
+        page: 186
+      - text: "having as a gift from her a handkerchief of"
+        page: 186
+      - text: "led by two wolves to the temple of Demeter"
+        page: 187
+    names: [Demeter, Rhampsinitos]
+    note: >-
+      Herodotus says Demeter, not Isis. He equates the two in 2.59 ("Isis is
+      in the tongue of the Hellenes Demeter") and in 2.156 ("Demeter is
+      Isis"). The chapter itself does not say Isis.
+
+  - id: c123
+    passage: "2.123"
+    volume: herodotus-1
+    pages: [187]
+    topics: [domains]
+    says: >-
+      The Egyptians say that Demeter and Dionysos are rulers of the world
+      below.
+    quotes:
+      - text: "The Egyptians say that Demeter and Dionysos are rulers of the world below"
+        page: 187
+    names: [Demeter, Dionysos]
+    note: >-
+      Herodotus says Demeter, not Isis. He equates the two in 2.59 ("Isis is
+      in the tongue of the Hellenes Demeter") and in 2.156 ("Demeter is
+      Isis"). Dionysos is Osiris by 2.42 and 2.144.
+
+  - id: c156a
+    passage: "2.156"
+    volume: herodotus-1
+    pages: [204]
+    topics: [names]
+    says: >-
+      In the Egyptian tongue Demeter is Isis.
+    quotes:
+      - text: "Demeter is Isis, and Artemis is Bubastis"
+        page: 204
+    names: [Demeter, Isis, Artemis, Bubastis]
+
+  - id: c156b
+    passage: "2.156"
+    volume: herodotus-1
+    pages: [204]
+    topics: [children, consorts, myth]
+    story: birth-of-horus
+    says: >-
+      Isis gave Apollo into the charge of Leto, who hid him on the island
+      Chemmis when Typhon came seeking the son of Osiris. The Egyptians say
+      that Apollo and Artemis are the children of Dionysos and Isis, and
+      that Leto was their nurse and saved them.
+    quotes:
+      - text: "received Apollo from Isis as a charge and preserved him"
+        page: 204
+      - text: "Apollo and Artemis are children of Dionysos and of Isis"
+        page: 204
+    names: [Isis, Apollo, Artemis, Dionysos, Leto, Typhon, Osiris]
+    note: >-
+      By the same chapter Apollo is Oros and Artemis is Bubastis; Dionysos
+      is Osiris by 2.42 and 2.144.
+
+  - id: c171
+    passage: "2.171"
+    volume: herodotus-1
+    pages: [210]
+    topics: [worship]
+    says: >-
+      The mystic rites of Demeter, which the Hellenes call thesmophoria,
+      were brought out of Egypt by the daughters of Danaos, who taught them
+      to the women of the Pelasgians.
+    quotes:
+      - text: "of Demeter, which the Hellenes call thesmophoria"
+        page: 210
+      - text: "The daughters of Danaos were they who brought this rite out of Egypt"
+        page: 210
+    names: [Demeter, Danaos]
+    note: >-
+      Herodotus says Demeter, not Isis. He equates the two in 2.59 ("Isis is
+      in the tongue of the Hellenes Demeter") and in 2.156 ("Demeter is
+      Isis"). The chapter speaks of a Greek rite and does not name Isis;
+      Herodotus will not describe it.
+
+  - id: c176
+    passage: "2.176"
+    volume: herodotus-1
+    pages: [213]
+    topics: [worship]
+    says: >-
+      King Amasis built and finished for Isis her temple at Memphis, which
+      is very large and worth seeing.
+    quotes:
+      - text: "who built and finished for Isis her temple at Memphis, which is of great size and very worthy to be seen"
+        page: 213
+    names: [Isis, Amasis, Memphis]
+
+silent:
+  - topic: parents
+    how: >-
+      Not named.
+  - topic: siblings
+    how: >-
+      Osiris is not called her brother.
+  - topic: birth
+    how: >-
+      Nothing is told.

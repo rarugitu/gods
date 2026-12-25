@@ -1,0 +1,77 @@
+god: egyptian/hathor
+source: diodorus
+harvested: 2026-12-25
+
+search:
+  - how: >-
+      node tools/sources/find.ts egyptian/hathor --source diodorus --content
+      text: 4 hits (0 sure, 4 to read), all read in context.
+  - how: >-
+      Book 1 was read whole (diodorus-1, scan pages 18–100, printed 15–98;
+      printed page 71 is not in the scan). Booth's footnotes are not
+      harvested here. The recognised text is poor: quotes keep its errors,
+      and the page image wins when one is shown to a reader.
+  - how: >-
+      Not kept: the myrtle dedicated to Venus by "the antients" (printed p.
+      24), which is not said of Egypt.
+coverage: full
+unread: ""
+
+passages:
+  - id: p22
+    passage: "1 p. 22"
+    volume: diodorus-1
+    pages: [25]
+    topics: [parents, siblings, birth, myth]
+    story: birth-of-the-five-gods
+    says: >-
+      Venus is one of the five gods born to Jupiter and Juno, one on each of
+      the five days added to the year. The others are Osiris, Isis, Typhon
+      and Apollo.
+    quotes:
+      - text: "bora five gods^ one npon every day of the five"
+        page: 25
+      - text: "The names of diese gods are Osiris^ Isisj Typhon^ Apollo^ and Venus."
+        page: 25
+    names: [Venus, Osiris, Isis, Typhon, Apollo, Jupiter, Juno]
+    note: >-
+      The book does not say which Egyptian goddess Venus is here; the name
+      can be meant for another than Hathor. Do not use it for Hathor without
+      a source that settles this.
+
+  - id: p97
+    passage: "1 p. 97"
+    volume: diodorus-1
+    pages: [99]
+    topics: [names, worship]
+    says: >-
+      By an old tradition Venus is called Golden Venus by the people of the
+      country, and a field near Memphis has this name.
+    quotes:
+      - text: "Golden Venus; and that there is a field so called, within the liberties of Memphis"
+        page: 99
+    names: [Golden Venus, Venus, Memphis]
+    note: >-
+      The book says Venus and never gives the Egyptian name of this goddess:
+      that she is Hathor needs another source. Told as proof that Homer had
+      been in Egypt.
+
+silent:
+  - topic: domains
+    how: >-
+      Nothing is said.
+  - topic: symbols
+    how: >-
+      Nothing is said.
+  - topic: consorts
+    how: >-
+      Nothing is said.
+  - topic: children
+    how: >-
+      Nothing is said.
+  - topic: festivals
+    how: >-
+      Nothing is said.
+  - topic: appearance
+    how: >-
+      Nothing is said.

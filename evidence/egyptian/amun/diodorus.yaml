@@ -1,0 +1,225 @@
+god: egyptian/amun
+source: diodorus
+harvested: 2026-12-25
+
+search:
+  - how: >-
+      node tools/sources/find.ts egyptian/amun --source diodorus --content
+      text: 28 hits (3 sure, 25 to read), all read in context.
+  - how: >-
+      Book 1 was read whole (diodorus-1, scan pages 18–100, printed 15–98;
+      printed page 71 is not in the scan). Booth's footnotes are not
+      harvested here. The recognised text is poor: quotes keep its errors,
+      and the page image wins when one is shown to a reader.
+  - how: >-
+      Not kept: Jupiter as the name of the quickening spirit in nature
+      (printed p. 20), as father of Minerva, the air (p. 21), as father of
+      Bacchus and of the Greek Hercules (pp. 29–30), and as lawgiver in
+      Crete (p. 93).
+  - how: >-
+      Not kept because no god is named: the ship that Sesostris dedicated to
+      the god most worshipped by the Thebans (p. 61) and the "tutelar god of
+      Thebes" in the dream of king Sabach (p. 68).
+coverage: full
+unread: ""
+
+passages:
+  - id: p21
+    passage: "1 p. 21"
+    volume: diodorus-1
+    pages: [24]
+    topics: [names, domains]
+    says: >-
+      Among the gods who once reigned in Egypt as kings was Jupiter, whom
+      some surname Ammon. These gods were born mortal men and won
+      immortality by their wisdom and good deeds.
+    quotes:
+      - text: "Sol, Saturn, Rhea, Jupiter, (surnamed by some Ammon), Juno, Vulcan, Vesta"
+        page: 24
+      - text: "originally mortal men, but by reason of their wisdom and beneficence to all mankind, have obtained immortality"
+        page: 24
+    names: [Jupiter, Ammon, Juno]
+
+  - id: p22
+    passage: "1 p. 22"
+    volume: diodorus-1
+    pages: [25]
+    topics: [consorts, children, myth]
+    story: birth-of-the-five-gods
+    says: >-
+      Jupiter and Juno, by some accounts, ruled the whole world for their
+      great virtues. They had five children, one born on each of the five
+      days added to the year: Osiris, Isis, Typhon, Apollo and Venus.
+    quotes:
+      - text: "Jupiter and Juno, who far their great virtues^"
+        page: 25
+      - text: "bora five gods^ one npon every day of the five"
+        page: 25
+      - text: "The names of diese gods are Osiris^ Isisj Typhon^ Apollo^ and Venus."
+        page: 25
+    names: [Jupiter, Juno, Osiris, Isis, Typhon, Apollo, Venus]
+    note: >-
+      The passage says Jupiter without Ammon. The book gives Jupiter the
+      surname Ammon on printed p. 21 and calls the father of Osiris "Jupiter
+      [...] whom they call Ammon" on p. 23; it does not say it again here.
+      Other accounts make Saturn and Rhea the parents of Osiris and Isis
+      (same page).
+
+  - id: p23a
+    passage: "1 p. 23"
+    volume: diodorus-1
+    pages: [26]
+    topics: [names, children]
+    says: >-
+      The father of Osiris was a Jupiter who had reigned in Egypt before him
+      and whom the Egyptians call Ammon.
+    quotes:
+      - text: "fiither Japiter, who bad formerly reigned there^ whom they call Ammon"
+        page: 26
+    names: [Japiter, Ammon]
+    note: >-
+      "His" is Osiris. The page has "his father Jupiter". On p. 31 Ammon is
+      one of the names of Osiris himself.
+
+  - id: p23b
+    passage: "1 p. 23"
+    volume: diodorus-1
+    pages: [26]
+    topics: [worship]
+    says: >-
+      Osiris built two temples and dedicated them to his parents, Jupiter
+      and Juno. He set up two golden altars, the greater to the great god
+      Jupiter, the other to his father Jupiter Ammon.
+    quotes:
+      - text: "dedicated them to his parents, Jupiter and Juno"
+        page: 26
+      - text: "the greater to the great god Jupiter; the other to"
+        page: 26
+    names: [Jupiter, Juno, Ammon]
+    note: >-
+      The book keeps two gods apart here: the heavenly Jupiter and the king
+      Jupiter, called Ammon.
+
+  - id: p30
+    passage: "1 p. 30"
+    volume: diodorus-1
+    pages: [33]
+    topics: [children]
+    says: >-
+      The old Egyptian Hercules was, they say, the son of Jupiter; his
+      mother is not known.
+    quotes:
+      - text: "This ancient Hercules they say was the son of Jupiter, but know not who was his mother"
+        page: 33
+    names: [Hercules, Jupiter]
+    note: >-
+      The passage says Jupiter without Ammon. The book gives Jupiter the
+      surname Ammon on printed p. 21 and calls the father of Osiris "Jupiter
+      [...] whom they call Ammon" on p. 23; it does not say it again here.
+
+  - id: p31
+    passage: "1 p. 31"
+    volume: diodorus-1
+    pages: [34]
+    topics: [names, variant]
+    says: >-
+      Osiris is sometimes called Ammon.
+    quotes:
+      - text: "then again Ammon; sometimes Jupiter"
+        page: 34
+    names: [Ammon, Jupiter, Osiris]
+    note: >-
+      Disagrees with printed p. 23, where Ammon is the father of Osiris. The
+      sentence begins "They term Osiris sometimes Serapis".
+
+  - id: p51
+    passage: "1 p. 51"
+    volume: diodorus-1
+    pages: [54]
+    topics: [worship]
+    says: >-
+      King Gnephachthus had a curse on the king who first brought in luxury
+      written in the sacred records in the temple of Jupiter at Thebes.
+    quotes:
+      - text: "to be entered in the sacred records in the temple of Jupiter at Thebes"
+        page: 54
+    names: [Jupiter, Thebes, Gnephachthus]
+    note: >-
+      The passage says Jupiter without Ammon. The book gives Jupiter the
+      surname Ammon on printed p. 21 and calls the father of Osiris "Jupiter
+      [...] whom they call Ammon" on p. 23; it does not say it again here.
+
+  - id: p53
+    passage: "1 p. 53–54"
+    volume: diodorus-1
+    pages: [56, 57]
+    topics: [worship]
+    says: >-
+      At Thebes among the first royal tombs are those where the women of
+      Jupiter are said to be buried. In the tomb of king Osymandyas stood
+      images of Jupiter and Juno beside the king's.
+    quotes:
+      - text: "wherein they say the women of Jupiter"
+        page: 56
+      - text: "were the images of Jupiter and Juno, together with the kings"
+        page: 57
+    names: [Jupiter, Juno, Osymandyas]
+    note: >-
+      The passage says Jupiter without Ammon. The book gives Jupiter the
+      surname Ammon on printed p. 21 and calls the father of Osiris "Jupiter
+      [...] whom they call Ammon" on p. 23; it does not say it again here.
+
+  - id: p87
+    passage: "1 p. 87"
+    volume: diodorus-1
+    pages: [89]
+    topics: [symbols]
+    says: >-
+      The Thebans worship the eagle, because it seems a royal bird and
+      worthy of the honour due to Jupiter.
+    quotes:
+      - text: "The Thebans worship the eagle, because she seems to be a royal bird, and to deserve the adoration due to Jupiter himself"
+        page: 89
+    names: [Jupiter, Thebans]
+    note: >-
+      The passage says Jupiter without Ammon. The book gives Jupiter the
+      surname Ammon on printed p. 21 and calls the father of Osiris "Jupiter
+      [...] whom they call Ammon" on p. 23; it does not say it again here.
+
+  - id: p97
+    passage: "1 p. 97"
+    volume: diodorus-1
+    pages: [99]
+    topics: [festivals, consorts]
+    says: >-
+      Every year the Egyptians carry the shrine of Jupiter over the river to
+      the African side and bring it back a few days later, as if the god
+      were returning from Ethiopia. At another feast, of the marriage of
+      Jupiter and Juno, priests carry the shrines of both, decked with
+      flowers, to the top of a mountain.
+    quotes:
+      - text: "tabernacle over the river into Africa, and a few days after bring it back again, as if the god had returned out of Ethiopia"
+        page: 99
+      - text: "both their tabernacles, adorned with all sorts of flowers, are carried by the priests to the top of a mountain"
+        page: 99
+    names: [Jupiter, Juno]
+    note: >-
+      The passage says Jupiter without Ammon. The book gives Jupiter the
+      surname Ammon on printed p. 21 and calls the father of Osiris "Jupiter
+      [...] whom they call Ammon" on p. 23; it does not say it again here.
+      Told to show where Homer found his stories of Jupiter and Juno. The
+      city is not named.
+
+silent:
+  - topic: appearance
+    how: >-
+      He is not described; no ram is named with him.
+  - topic: birth
+    how: >-
+      Nothing is told.
+  - topic: parents
+    how: >-
+      Not named.
+  - topic: siblings
+    how: >-
+      Not named.
