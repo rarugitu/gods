@@ -6,6 +6,8 @@ WCAG 2.2, levels A and AA, all 55 success criteria. Reviewed on 2026-12-24 (task
 
 **What was tested.** The draft build of the repository's own pages and the public "coming soon" build, in English and Polish: start page; list of the gods whole, filtered and with nothing that fits; the page of each mythology; a god page in each accent colour (Zeus, Jupiter, Odin); glossary; Sources; About; privacy note; search empty, with results, with none and with its index out of reach; "not found"; the "coming soon" page; the bare address.
 
+**Every page, for the audit before the release (task 6.1).** On 2026-12-25 every rule of axe-core ran on all 107 pages of the draft build, at 320 and 1280 px, together with a search for pages that scroll sideways, pictures that do not load or have no alternative, and targets under 24 px outside running text. Nothing was found. The page of Bragi was still a draft without a picture.
+
 **How.** The words in the table stand for:
 
 | Word | What was done |
@@ -35,7 +37,7 @@ WCAG 2.2, levels A and AA, all 55 success criteria. Reviewed on 2026-12-24 (task
 | 1.4.2 Audio control | A | – | Does not apply |
 | 1.4.3 Contrast (minimum) | AA | Computed for each accent; axe; test | Passes. The lowest value is 6.0:1, muted text on the Roman wall; section 5 has the table |
 | 1.4.4 Resize text | AA | zoom, test | **Failed, fixed:** at 200 % the button "Clear filters" ran 42 px (Polish 81 px) out of a window of 1280 px; facts, Sources and the "coming soon" heading ran out of a phone; two parts of the footer lay on each other. See "Open" on the names of gods |
-| 1.4.5 Images of text | AA | Images looked at | Passes. There are none. The letters on the coin of Zeus are part of the object |
+| 1.4.5 Images of text | AA | Images looked at | Passes. The letters on the coin of Zeus are part of the object. A plate from an old book is shown as the whole page, with the caption printed under it; the alternative repeats its words |
 | 1.4.10 Reflow | AA | zoom, test | Passes. Nothing scrolls sideways at 320 px |
 | 1.4.11 Non-text contrast | AA | Computed; screenshots | Passes. Borders of fields 3.6:1 on the page; focus ring at least 6.3:1 |
 | 1.4.12 Text spacing | AA | spacing, test | Passes. Nothing is cut off or covered |
