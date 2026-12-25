@@ -1,0 +1,129 @@
+god: egyptian/bastet
+source: book-of-the-dead
+harvested: 2026-12-25
+
+search:
+  - how: >-
+      node tools/sources/find.ts egyptian/bastet --source
+      book-of-the-dead --content text: 3 hits (3 sure). All were
+      read in context, and the pages were searched again for
+      'Bast' and 'Bubast'
+  - how: >-
+      Read whole, once for the fourteen Egyptian gods together:
+      printed pp. 3–35 (the hymns to Ra and Osiris and the
+      judgment scene) and chapters 1, 15–18, 30–30B, 39, 42, 78,
+      83, 108, 110–117, 119, 125, 128, 134, 141/142, 145, 151,
+      164–167, 171, 173–176 and 181–187.
+  - how: >-
+      Every hit was read in context. The chapters not named above
+      as read whole were not read where the god has no hit
+  - how: >-
+      'Osiris' before a personal name is the dead person, not the
+      god; such places were not kept. Budge's introduction (volume
+      1, scan pages before 111), his footnotes and his
+      explanations are not harvested here. His descriptions of the
+      vignettes are kept where they stand in the chapter, each
+      with a note. Many quotes stand in speeches in which the book
+      prints an opening quotation mark at the head of every line
+      and numbers the lines of the papyrus; those marks and
+      numbers stand inside some quotes, because the stored text
+      has them there.
+coverage: full
+unread: ""
+
+passages:
+  - id: c125-368
+    work: chapters
+    passage: "125 p. 368–369"
+    volume: book-of-the-dead-2
+    pages: [164, 165]
+    topics: [worship, myth]
+    story: weighing-of-the-heart
+    says: >-
+      One of the forty-two gods of the judgment comes from the
+      city of Bast; another is called Basti and comes from the
+      Secret city.
+    quotes:
+      - text: "forth from the city of Bast"
+        page: 164
+      - text: "Basti, who comest forth from the Secret"
+        page: 165
+    names: [Bast, Bubastis, Basti]
+    note: >-
+      The dead man speaks to each of the forty-two. '(Bubastis)'
+      is the translator's gloss. That Basti is the goddess Bast is
+      not said.
+
+  - id: c135-407
+    work: chapters
+    passage: "135 p. 407"
+    volume: book-of-the-dead-2
+    pages: [203]
+    topics: [domains]
+    says: >-
+      The goddess Bast has a royal flame; whoever knows the
+      chapter does not fall at its moment, and the mighty princess
+      makes him go on happily.
+    quotes:
+      - text: "he shall not fall headlong at the moment of royal"
+        page: 203
+      - text: "flame of the goddess Bast, and the mighty princess shall make"
+        page: 203
+      - text: "him to advance happily"
+        page: 203
+    names: [Bast, Thoth]
+    note: >-
+      From the rubric. That the mighty princess is Bast is the
+      plain reading, but the text does not say it.
+
+  - id: c164-539
+    work: chapters
+    passage: "164 p. 539–540"
+    volume: book-of-the-dead-3
+    pages: [27, 28]
+    topics: [names, domains]
+    says: >-
+      Bast is part of a threefold name, Sekhet-Bast-Ra, of the
+      mistress of the gods who stands in the bows of her divine
+      father's boat to overthrow the Fiend.
+    quotes:
+      - text: "Homage to thee, O Sekhet-Bast-Ra, thou"
+        page: 27
+      - text: "mistress of the gods"
+        page: 27
+      - text: "thou art standing in the bows"
+        page: 27
+      - text: "of the boat of thy divine father"
+        page: 27
+    names: [Sekhet-Bast-Ra, Fiend]
+    note: >-
+      The chapter comes from the Turin papyrus (Lepsius). Which
+      titles belong to Bast alone the text does not say.
+
+silent:
+  - topic: parents
+    how: >-
+      No passage read names a father or a mother of the goddess.
+  - topic: siblings
+    how: >-
+      Not found. The whole translation (printed pp. 3–666) was
+      searched for 'wife', 'spouse', 'consort', 'husband',
+      'sister', 'brother' and 'daughter', and the passages kept
+      here were read for it.
+  - topic: consorts
+    how: >-
+      Not found. The whole translation (printed pp. 3–666) was
+      searched for 'wife', 'spouse', 'consort', 'husband',
+      'sister', 'brother' and 'daughter', and the passages kept
+      here were read for it. What Budge says of it in footnotes is
+      not harvested here.
+  - topic: children
+    how: >-
+      No passage read names a child of the goddess.
+  - topic: birth
+    how: >-
+      No passage read tells of the goddess's birth.
+  - topic: festivals
+    how: >-
+      Not found. The translation was searched for 'festival of'
+      and 'birthday', and no festival is named for the goddess.

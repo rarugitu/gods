@@ -1,0 +1,383 @@
+god: egyptian/hathor
+source: book-of-the-dead
+harvested: 2026-12-25
+
+search:
+  - how: >-
+      node tools/sources/find.ts egyptian/hathor --source
+      book-of-the-dead --content text: 44 hits (44 sure). All were
+      read in context. 'Hathor Takhert-p-uru-abt' (p. 665) is a
+      dead woman, 'daughter of Hathor' (p. 504) a title of a dead
+      woman
+  - how: >-
+      Read whole, once for the fourteen Egyptian gods together:
+      printed pp. 3–35 (the hymns to Ra and Osiris and the
+      judgment scene) and chapters 1, 15–18, 30–30B, 39, 42, 78,
+      83, 108, 110–117, 119, 125, 128, 134, 141/142, 145, 151,
+      164–167, 171, 173–176 and 181–187.
+  - how: >-
+      Every hit was read in context. The chapters not named above
+      as read whole were not read where the god has no hit
+  - how: >-
+      'Osiris' before a personal name is the dead person, not the
+      god; such places were not kept. Budge's introduction (volume
+      1, scan pages before 111), his footnotes and his
+      explanations are not harvested here. His descriptions of the
+      vignettes are kept where they stand in the chapter, each
+      with a note. Many quotes stand in speeches in which the book
+      prints an opening quotation mark at the head of every line
+      and numbers the lines of the papyrus; those marks and
+      numbers stand inside some quotes, because the stored text
+      has them there.
+coverage: full
+unread: ""
+
+passages:
+  - id: t15
+    work: other-texts
+    passage: "p. 15"
+    volume: book-of-the-dead-1
+    pages: [123]
+    topics: [children, parents, domains]
+    says: >-
+      In a hymn to the rising sun Hathor is the mother of the
+      sun-god: he renews himself in the form of the Disk within
+      his mother Hathor.
+    quotes:
+      - text: "Disk within thy mother Hathor"
+        page: 123
+    names: [Hathor, Tem, Heru-khuti]
+    note: >-
+      The royal scribe Nekht speaks, in the hymn to Ra of his
+      papyrus (heading p. 15). The same hymn calls Nut his mother
+      (p. 17).
+
+  - id: t25
+    work: other-texts
+    passage: "p. 25"
+    volume: book-of-the-dead-1
+    pages: [133]
+    topics: [names, myth]
+    story: weighing-of-the-heart
+    says: >-
+      Hathor, called the lady of Amenta, is among the gods who sit
+      in judgment when the heart is weighed.
+    quotes:
+      - text: "Horus the great god, Hathor the lady of Amenta"
+        page: 133
+    names: [Hathor, Horus, Amenta]
+    note: >-
+      Budge gives the names written beside the gods in the Papyrus
+      of Ani (the list begins on p. 22: 'the gods who sit in
+      judgment, whose names are').
+
+  - id: c35-160
+    work: chapters
+    passage: "35 p. 160"
+    volume: book-of-the-dead-1
+    pages: [268]
+    topics: [symbols, appearance]
+    says: >-
+      Shu has the head-dress of the goddess Hathor.
+    quotes:
+      - text: "hath the head-dress of the"
+        page: 268
+      - text: "Hathor"
+        page: 268
+    names: [Hathor, Shu]
+    note: >-
+      The dead man speaks. 'Shu' before the quote is the
+      translator's addition; what the head-dress looks like is not
+      said.
+
+  - id: c39-169
+    work: chapters
+    passage: "39 p. 169–170"
+    volume: book-of-the-dead-1
+    pages: [277, 278]
+    topics: [myth]
+    story: night-voyage-of-ra
+    says: >-
+      When Apep attacks the boat of Ra, Hathor calls upon the gods
+      to take their armour; she quakes with terror, and Ra
+      triumphs.
+    quotes:
+      - text: "Hathor"
+        page: 277
+      - text: "Take ye your armour"
+        page: 277
+      - text: "Hathor quaketh with terror, and Ra hath"
+        page: 278
+      - text: "triumphed over Apep"
+        page: 278
+    names: [Hathor, Ra, Apep]
+    note: >-
+      The dead man (papyrus of Mes-em-neter) speaks.
+
+  - id: c42-180
+    work: chapters
+    passage: "42 p. 180"
+    volume: book-of-the-dead-1
+    pages: [288]
+    topics: [appearance]
+    says: >-
+      In the Papyrus of Ani Hathor is drawn with horns and a disk
+      on her head; the eyes of the dead man are the eyes of
+      Hathor.
+    quotes:
+      - text: "The goddess Hathor, with horns and a disk on her head"
+        page: 288
+      - text: "The eyes of Osiris Ani, triumphant, are the eyes of Hathor"
+        page: 288
+    names: [Hathor, Ani, Osiris]
+    note: >-
+      The first quote is Budge's description of the vignette, the
+      second the text. 'Osiris Ani' is the dead man.
+
+  - id: c52-194
+    work: chapters
+    passage: "52 p. 194"
+    volume: book-of-the-dead-1
+    pages: [302]
+    topics: [symbols, domains]
+    says: >-
+      The dead man wishes to eat his food under the sycamore tree
+      of his lady Hathor.
+    quotes:
+      - text: "the sycamore tree"
+        page: 302
+      - text: "of my lady, the goddess Hathor"
+        page: 302
+    names: [Hathor]
+    note: >-
+      The dead man speaks. The same wish stands in chapter 189 (p.
+      640).
+
+  - id: c63-208
+    work: chapters
+    passage: "63 p. 208"
+    volume: book-of-the-dead-1
+    pages: [316]
+    topics: [symbols, domains, appearance]
+    says: >-
+      The goddess of the sycamore tree pours water from a vessel
+      into the bowl of the dead man.
+    quotes:
+      - text: "a vessel which the goddess of the sycamore tree"
+        page: 316
+    names: [Hathor, sycamore tree]
+    note: >-
+      Budge's description of the vignette. Chapter 63A. '(Hathor)'
+      is Budge's gloss.
+
+  - id: c68-232
+    work: chapters
+    passage: "68 p. 232"
+    volume: book-of-the-dead-2
+    pages: [28]
+    topics: [symbols, domains]
+    says: >-
+      The dead man will sit beneath the date palm of Hathor, who
+      dwells in the spacious Disk as it goes to Annu.
+    quotes:
+      - text: "date palm of the goddess Hathor, who dwelleth in"
+        page: 28
+      - text: "the spacious Disk"
+        page: 28
+      - text: "as it advanceth to Annu"
+        page: 28
+    names: [Hathor, Annu]
+    note: >-
+      The dead Nu speaks. The vignette (p. 231) shows the goddess
+      Hathor seated by a tree.
+
+  - id: c82-266
+    work: chapters
+    passage: "82 p. 266"
+    volume: book-of-the-dead-2
+    pages: [62]
+    topics: [symbols, domains, names]
+    says: >-
+      The dead man eats under the leaves of the palm tree of
+      Hathor, his divine Lady.
+    quotes:
+      - text: "palm tree of the goddess Hathor"
+        page: 62
+      - text: "who is"
+        page: 62
+      - text: "my divine Lady"
+        page: 62
+    names: [Hathor, Annu, Ptah]
+    note: >-
+      The dead Nu speaks.
+
+  - id: c91-284
+    work: chapters
+    passage: "91 p. 284"
+    volume: book-of-the-dead-2
+    pages: [80]
+    topics: [domains]
+    says: >-
+      Ra and Hathor dwell in one place, which the dead man
+      reaches.
+    quotes:
+      - text: "the place wherein dwell"
+        page: 80
+      - text: "Ra and Hathor"
+        page: 80
+    names: [Ra, Hathor]
+    note: >-
+      The dead Nu speaks. No tie between the two is named.
+
+  - id: c103-309
+    work: chapters
+    passage: "103 p. 309"
+    volume: book-of-the-dead-2
+    pages: [105]
+    topics: [appearance, domains]
+    says: >-
+      Hathor has a disk and horns upon her head and a sceptre in
+      her left hand; the dead wish to be among those who follow
+      her.
+    quotes:
+      - text: "The goddess Hathor, having a disk and horns"
+        page: 105
+      - text: "upon her head, and a sceptre in her left hand"
+        page: 105
+      - text: "let me be among those who follow"
+        page: 105
+      - text: "The goddess Hathor"
+        page: 105
+    names: [Hathor, Ahi]
+    note: >-
+      The first two quotes are Budge's description of the
+      vignette; then the dead Nu speaks. He calls 'O Ahi'; who
+      that is, is not said.
+
+  - id: c108-314
+    work: chapters
+    passage: "108 p. 314–316"
+    volume: book-of-the-dead-2
+    pages: [110, 111, 112]
+    topics: [names, domains, worship]
+    says: >-
+      Hathor, the lady of the evening, is one of the Souls of the
+      West, with Tem and Sebek. She is also called lady of
+      Masheru.
+    quotes:
+      - text: "Hathor, lady of Masheru"
+        page: 110
+      - text: "know the divine Souls of the West"
+        page: 112
+      - text: "and Hathor, the lady of the evening"
+        page: 112
+    names: [Hathor, Masheru, Tem, Sebek, Bakhau]
+    note: >-
+      The first quote is from Budge's description of the vignette;
+      then the dead Nu speaks.
+
+  - id: c134-403
+    work: chapters
+    passage: "134 p. 403"
+    volume: book-of-the-dead-2
+    pages: [199]
+    topics: [appearance]
+    says: >-
+      Hathor, human-headed, stands in the boat of the sun with
+      Shu, Tefnut, Seb, Nut, Osiris, Isis and Horus.
+    quotes:
+      - text: "boat are the gods Shu, Tefnut, Seb, Nut, Osiris, Isis, and"
+        page: 199
+      - text: "Hathor, human-headed"
+        page: 199
+    names: [Hathor, Shu, Tefnut, Seb, Nut, Osiris, Isis, Horus]
+    note: >-
+      Budge's description of the vignette.
+
+  - id: c166-545
+    work: chapters
+    passage: "166 p. 545"
+    volume: book-of-the-dead-3
+    pages: [33]
+    topics: [children, variant]
+    says: >-
+      The dead man is addressed as Horus, the son of Hathor.
+    quotes:
+      - text: "Thou art Horus, the"
+        page: 33
+      - text: "son of Hathor"
+        page: 33
+    names: [Horus, Hathor]
+    note: >-
+      Elsewhere in the book Horus is the son of Isis (chapter 19,
+      p. 125).
+
+  - id: c171-580
+    work: chapters
+    passage: "171 p. 580"
+    volume: book-of-the-dead-3
+    pages: [68]
+    topics: [names, worship]
+    says: >-
+      Hathor in the Great House is called upon with the other
+      great gods to give the dead man his garment of purity.
+    quotes:
+      - text: "O Hathor in the Great House"
+        page: 68
+    names: [Hathor, Tem, Shu, Tefnut, Seb, Nut, Osiris, Isis, Set, Nephthys, Khepera, Menthu, Amen]
+    note: >-
+      Spoken for the dead Amen-hetep.
+
+  - id: c186-633
+    work: chapters
+    passage: "186 p. 633–634"
+    volume: book-of-the-dead-3
+    pages: [121, 122]
+    topics: [names, domains, parents, appearance]
+    says: >-
+      Hathor is lady of Amentet, dweller in the funeral mountain,
+      lady of Ta-tchesert, daughter of Ra, beautiful of face in
+      the Boat of millions of years. The vignette shows her as a
+      hippopotamus with a disk and horns; behind her a cow looks
+      out of the mountain.
+    quotes:
+      - text: "The goddess Hathor, in the form of a hippopotamus"
+        page: 121
+      - text: "wearing upon her head a disk and horns"
+        page: 121
+      - text: "Hathor, lady of Amentet, mighty dweller in"
+        page: 121
+      - text: "the funeral mountain, lady of Ta-tchesert, daughter"
+        page: 121
+      - text: "of Ra, dweller before him, beautiful of face in"
+        page: 121
+      - text: "the Boat of millions of years"
+        page: 122
+    names: [Hathor, Amentet, Ta-tchesert, Ra, Meh-urit]
+    note: >-
+      The first two quotes are Budge's description of the vignette
+      in the Papyrus of Ani. The translation reads 'daughter (or
+      eye) of Ra'. That the cow Meh-urit 'may be identified with
+      Hathor' is Budge's opinion.
+
+silent:
+  - topic: siblings
+    how: >-
+      Not found. The whole translation (printed pp. 3–666) was
+      searched for 'wife', 'spouse', 'consort', 'husband',
+      'sister', 'brother' and 'daughter', and the passages kept
+      here were read for it.
+  - topic: consorts
+    how: >-
+      Not found. The whole translation (printed pp. 3–666) was
+      searched for 'wife', 'spouse', 'consort', 'husband',
+      'sister', 'brother' and 'daughter', and the passages kept
+      here were read for it. What Budge says of it in footnotes is
+      not harvested here.
+  - topic: birth
+    how: >-
+      No passage read tells of the goddess's birth.
+  - topic: festivals
+    how: >-
+      Not found. The translation was searched for 'festival of'
+      and 'birthday', and no festival is named for the goddess.

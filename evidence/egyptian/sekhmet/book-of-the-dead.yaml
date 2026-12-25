@@ -1,0 +1,289 @@
+god: egyptian/sekhmet
+source: book-of-the-dead
+harvested: 2026-12-25
+
+search:
+  - how: >-
+      node tools/sources/find.ts egyptian/sekhmet --source
+      book-of-the-dead --content text: 85 hits (23 sure, 62
+      flagged). All were read in context. The stored form is
+      'Sekhet'; most hits are the word 'field' (Sekhet-Aaru,
+      Sekhet-hetep) and were left out
+  - how: >-
+      Read whole, once for the fourteen Egyptian gods together:
+      printed pp. 3–35 (the hymns to Ra and Osiris and the
+      judgment scene) and chapters 1, 15–18, 30–30B, 39, 42, 78,
+      83, 108, 110–117, 119, 125, 128, 134, 141/142, 145, 151,
+      164–167, 171, 173–176 and 181–187.
+  - how: >-
+      Every hit was read in context. The chapters not named above
+      as read whole were not read where the god has no hit
+  - how: >-
+      'Osiris' before a personal name is the dead person, not the
+      god; such places were not kept. Budge's introduction (volume
+      1, scan pages before 111), his footnotes and his
+      explanations are not harvested here. His descriptions of the
+      vignettes are kept where they stand in the chapter, each
+      with a note. Many quotes stand in speeches in which the book
+      prints an opening quotation mark at the head of every line
+      and numbers the lines of the papyrus; those marks and
+      numbers stand inside some quotes, because the stored text
+      has them there.
+coverage: full
+unread: ""
+
+passages:
+  - id: c26-139
+    work: chapters
+    passage: "26 p. 139"
+    volume: book-of-the-dead-1
+    pages: [247]
+    topics: [domains]
+    says: >-
+      The goddess Sekhet is asked to make the dead man rise so
+      that he may go up to heaven.
+    quotes:
+      - text: "Sekhet make me to rise"
+        page: 247
+      - text: "so that I may ascend unto"
+        page: 247
+      - text: "heaven"
+        page: 247
+    names: [Sekhet]
+    note: >-
+      The dead Ani speaks. The stored form of the name is
+      'Sekhet'.
+
+  - id: c42-176
+    work: chapters
+    passage: "42 p. 176"
+    volume: book-of-the-dead-1
+    pages: [284]
+    topics: [names]
+    says: >-
+      In the list that makes each member of the dead man divine,
+      his belly and back are those of Sekhet.
+    quotes:
+      - text: "My belly and back are the belly and"
+        page: 284
+      - text: "back of Sekhet"
+        page: 284
+    names: [Sekhet]
+    note: >-
+      The dead man speaks and gives each member of his body to a
+      god.
+
+  - id: c42-182
+    work: chapters
+    passage: "42 p. 182"
+    volume: book-of-the-dead-1
+    pages: [290]
+    topics: [appearance]
+    says: >-
+      In the Papyrus of Ani the goddess beside the words 'the
+      reins and back of Sekhet' is drawn wearing the solar disk.
+    quotes:
+      - text: "A goddess wearing the solar disk"
+        page: 290
+      - text: "are the reins and back of Sekhet"
+        page: 290
+    names: [Sekhet, Ani]
+    note: >-
+      The first quote is Budge's description of the vignette, the
+      second the text.
+
+  - id: c57-200
+    work: chapters
+    passage: "57 p. 200"
+    volume: book-of-the-dead-1
+    pages: [308]
+    topics: [domains]
+    says: >-
+      Sekhet had power over Osiris on the night of the storms and
+      floods.
+    quotes:
+      - text: "Sekhet had power over Osiris on the night of the"
+        page: 308
+      - text: "storms and floods"
+        page: 308
+    names: [Sekhet, Osiris]
+    note: >-
+      The dead man asks for the same power over the water. The
+      story is not told.
+
+  - id: c66-229
+    work: chapters
+    passage: "66 p. 229"
+    volume: book-of-the-dead-2
+    pages: [25]
+    topics: [children]
+    says: >-
+      The dead man, speaking as Horus, says that the goddess
+      Sekhet conceived him and the goddess Neith bore him.
+    quotes:
+      - text: "Sekhet, and the goddess Neith gave birth to"
+        page: 25
+      - text: "I am Horus"
+        page: 25
+    names: [Sekhet, Neith, Horus]
+    note: >-
+      The line before reads 'conceived by the'. In chapter 174 (p.
+      594) the dead man is conceived by Sekhet and Shes-Khentet.
+
+  - id: c145-463
+    work: chapters
+    passage: "145 p. 463"
+    volume: book-of-the-dead-2
+    pages: [259]
+    topics: [worship]
+    says: >-
+      Sekhet is prayed to in the Temple of Neith.
+    quotes:
+      - text: "Sekhet in the Temple of Neith"
+        page: 259
+    names: [Sekhet, Neith]
+    note: >-
+      The dead Auf-ankh speaks. A variant on the same page has 'in
+      the Temple of the Prince'.
+
+  - id: c164-539
+    work: chapters
+    passage: "164 p. 539–540"
+    volume: book-of-the-dead-3
+    pages: [27, 28]
+    topics: [names, domains, symbols, parents, myth]
+    story: night-voyage-of-ra
+    says: >-
+      Sekhet-Bast-Ra is mistress of the gods, bearer of wings,
+      lady of the Anes bandlet and queen of the crowns of the
+      South and of the North. Mighty in enchantments, she stands
+      in the bows of her divine father's boat to overthrow the
+      Fiend.
+    quotes:
+      - text: "Homage to thee, O Sekhet-Bast-Ra, thou"
+        page: 27
+      - text: "mistress of the gods, thou bearer of wings"
+        page: 27
+      - text: "queen of the crowns of the"
+        page: 27
+      - text: "mighty one of enchantments"
+        page: 27
+      - text: "thou art standing in the bows"
+        page: 27
+      - text: "of the boat of thy divine father"
+        page: 27
+    names: [Sekhet-Bast-Ra, Fiend, Maat]
+    note: >-
+      The chapter comes from the Turin papyrus (Lepsius). The
+      father has a foreign name here; that he is Ra is not said.
+
+  - id: c164-539b
+    work: chapters
+    passage: "164 p. 539–541"
+    volume: book-of-the-dead-3
+    pages: [27, 28, 29]
+    topics: [appearance, variant]
+    says: >-
+      The goddess of the chapter is drawn with three heads and
+      outstretched wings, a dwarf on each side; the rubric calls
+      the figure Mut and gives her the heads of a goddess Pekhat,
+      a man and a vulture, a lion's claws and wings.
+    quotes:
+      - text: "with outstretched wings"
+        page: 27
+      - text: "Mut which hath"
+        page: 29
+      - text: "three heads"
+        page: 29
+      - text: "the claws of a lion"
+        page: 29
+    names: [Mut, Pekhat, Sekhet-Bast-Ra]
+    note: >-
+      The first quote is Budge's description of the vignette, the
+      others the rubric. The hymn is addressed to Sekhet-Bast-Ra;
+      the figure over which it is said is called Mut.
+
+  - id: c164-540
+    work: chapters
+    passage: "164 p. 540"
+    volume: book-of-the-dead-3
+    pages: [28]
+    topics: [domains, names, children, worship]
+    says: >-
+      The goddess is like a mighty flame and mightier than the
+      gods. She is the mother of the souls in their chests, gives
+      them rest in the underworld and keeps their bones sound. One
+      of her names is Utchat of Sekhet, mighty lady, mistress of
+      the gods.
+    quotes:
+      - text: "who art mightier"
+        page: 28
+      - text: "than the gods"
+        page: 28
+      - text: "their mother, thou source from whom they sprang"
+        page: 28
+      - text: "for them a place of repose in the hidden"
+        page: 28
+      - text: "Utchat of Sekhet, mighty"
+        page: 28
+    names: [Sekhet, Negroes, Anti]
+    note: >-
+      The goddess is addressed as Sekhet-Bast-Ra on p. 539. The
+      two names of 'divine sons' on the page are Pa-nemma and a
+      long foreign one.
+
+  - id: c179-610
+    work: chapters
+    passage: "179 p. 610"
+    volume: book-of-the-dead-3
+    pages: [98]
+    topics: [names]
+    says: >-
+      Sekhet is the great lady.
+    quotes:
+      - text: "as Sekhet, the great"
+        page: 98
+    names: [Sekhet]
+    note: >-
+      The dead man speaks: he has gained the mastery 'as Sekhet,
+      the great lady'.
+
+  - id: t660
+    work: other-texts
+    passage: "p. 660"
+    volume: book-of-the-dead-3
+    pages: [148]
+    topics: [domains]
+    says: >-
+      The goddess Sekhet has gained the mastery over what is
+      harmful to the dead man.
+    quotes:
+      - text: "Sekhet hath gained the mastery over what"
+        page: 148
+      - text: "is baleful to thee"
+        page: 148
+    names: [Sekhet]
+    note: >-
+      The Book of Breathings of Kerasher.
+
+silent:
+  - topic: siblings
+    how: >-
+      Not found. The whole translation (printed pp. 3–666) was
+      searched for 'wife', 'spouse', 'consort', 'husband',
+      'sister', 'brother' and 'daughter', and the passages kept
+      here were read for it.
+  - topic: consorts
+    how: >-
+      Not found. The whole translation (printed pp. 3–666) was
+      searched for 'wife', 'spouse', 'consort', 'husband',
+      'sister', 'brother' and 'daughter', and the passages kept
+      here were read for it. What Budge says of it in footnotes is
+      not harvested here.
+  - topic: birth
+    how: >-
+      No passage read tells of the goddess's birth.
+  - topic: festivals
+    how: >-
+      Not found. The translation was searched for 'festival of'
+      and 'birthday', and no festival is named for the goddess.

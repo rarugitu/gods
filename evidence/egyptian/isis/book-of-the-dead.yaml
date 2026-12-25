@@ -1,0 +1,681 @@
+god: egyptian/isis
+source: book-of-the-dead
+harvested: 2026-12-25
+
+search:
+  - how: >-
+      node tools/sources/find.ts egyptian/isis --source
+      book-of-the-dead --content text: 121 hits (116 sure, 5
+      flagged). All were looked at. The stored text often prints
+      'Tsis' for 'Isis' at the head of a line; such places are
+      named in the notes. 'Auset' is part of a personal name (p.
+      650 and later)
+  - how: >-
+      Read whole, once for the fourteen Egyptian gods together:
+      printed pp. 3–35 (the hymns to Ra and Osiris and the
+      judgment scene) and chapters 1, 15–18, 30–30B, 39, 42, 78,
+      83, 108, 110–117, 119, 125, 128, 134, 141/142, 145, 151,
+      164–167, 171, 173–176 and 181–187.
+  - how: >-
+      'Osiris' before a personal name is the dead person, not the
+      god; such places were not kept. Budge's introduction (volume
+      1, scan pages before 111), his footnotes and his
+      explanations are not harvested here. His descriptions of the
+      vignettes are kept where they stand in the chapter, each
+      with a note. Many quotes stand in speeches in which the book
+      prints an opening quotation mark at the head of every line
+      and numbers the lines of the papyrus; those marks and
+      numbers stand inside some quotes, because the stored text
+      has them there.
+coverage: partial
+unread: >-
+  The hits for Isis outside the parts read whole were read with one to
+  three lines around them, not with the whole chapter: chapters 2–14,
+  19–29, 31–38, 40–41, 43–77, 79–82, 84–107, 109, 118, 120–124,
+  126–127, 129–133, 135–140, 143–144, 146–150, 152–163, 168–170, 172,
+  177–180, 188–190 and other-texts pp. 649–666.
+
+passages:
+  - id: t8
+    work: other-texts
+    passage: "p. 8"
+    volume: book-of-the-dead-1
+    pages: [116]
+    topics: [names, consorts, myth]
+    story: night-voyage-of-ra
+    says: >-
+      When the enemy of the sun-god has fallen, the heart of the
+      Lady of Life is glad, because the foe of her lord has fallen
+      headlong. The translator says that she is Isis.
+    quotes:
+      - text: "The heart: of the Lady of Life “(i.e., Isis) is glad"
+        page: 116
+      - text: "the foe* of her lord hath"
+        page: 116
+      - text: "fallen headlong"
+        page: 116
+    names: [Lady of Life, Isis]
+    note: >-
+      The dead merchant Qenna speaks, in a hymn to Ra of his
+      papyrus. 'i.e., Isis' is Budge's gloss; the papyrus gives
+      only the by-name. 'Her lord' is the sun-god of the hymn; the
+      passage does not say husband.
+
+  - id: t17
+    work: other-texts
+    passage: "p. 17"
+    volume: book-of-the-dead-1
+    pages: [125]
+    topics: [myth]
+    story: night-voyage-of-ra
+    says: >-
+      Isis and Nephthys greet the rising sun, sing songs of joy to
+      him in his boat and protect him with their hands.
+    quotes:
+      - text: "Isis* and Nephthys‘ salute thee"
+        page: 125
+      - text: "they sing unto thee songs of joy at thy rising"
+        page: 125
+      - text: "they protect thee with their hands"
+        page: 125
+    names: [Isis, Nephthys]
+    note: >-
+      The royal scribe Nekht speaks, in the hymn to Ra of his
+      papyrus (heading p. 15).
+
+  - id: t29
+    work: other-texts
+    passage: "p. 29"
+    volume: book-of-the-dead-1
+    pages: [137]
+    topics: [siblings, consorts, myth]
+    story: weighing-of-the-heart
+    says: >-
+      In the judgment scene Isis, the sister and wife of Osiris,
+      stands behind his throne at his left; Nephthys stands at his
+      right.
+    quotes:
+      - text: "Behind him stand Nephthys, his sister, on his right hand and Isis, his sister and wife, on his left"
+        page: 137
+    names: [Isis, Nephthys, Osiris]
+    note: >-
+      Budge describes the picture in the Papyrus of Ani; the words
+      are his, printed as part of the scene. 'Sister and wife' is
+      his word, not the papyrus's.
+
+  - id: c1-46
+    work: chapters
+    passage: "1 p. 46"
+    volume: book-of-the-dead-1
+    pages: [154]
+    topics: [domains]
+    says: >-
+      Isis and Nephthys are the two divine nursing goddesses who
+      are to receive the dead man.
+    quotes:
+      - text: "may Isis and Nephthys, the two divine"
+        page: 154
+      - text: "nursing goddesses, receive me at the seasons"
+        page: 154
+    names: [Isis, Nephthys]
+    note: >-
+      The dead Ani speaks.
+
+  - id: c15-67
+    work: chapters
+    passage: "15 p. 67"
+    volume: book-of-the-dead-1
+    pages: [175]
+    topics: [other]
+    says: >-
+      Isis embraces Osiris in peace and drives away the fiends
+      from the mouth of his paths.
+    quotes:
+      - text: "embraceth thee in peace, and she driveth away"
+        page: 175
+      - text: "the fiends from the"
+        page: 175
+      - text: "mouth of thy paths"
+        page: 175
+    names: [Isis, Osiris]
+    note: >-
+      The dead scribe Ani speaks, in the hymn and litany to Osiris
+      of his papyrus (sheet 19). The stored text spoils the name
+      as 'Tsis' at the head of the line, so the quote begins after
+      it; 'Isis' is printed whole higher on the page.
+
+  - id: c15-71
+    work: chapters
+    passage: "15 p. 71"
+    volume: book-of-the-dead-1
+    pages: [179]
+    topics: [appearance, names]
+    says: >-
+      In the picture Isis stands behind the shrine-dwelling Osiris
+      in the character of the Divine Mother.
+    quotes:
+      - text: "behind him is the goddess Isis in the character of the Divine Mother"
+        page: 179
+    names: [Isis, Osiris]
+    note: >-
+      Budge's description of the vignette in the Papyrus of Ani,
+      sheet 20. In the Papyrus of Hu-nefer the goddess herself
+      says: 'I am thy sister Isis, the divine mother' (p. 89).
+
+  - id: c15-73
+    work: chapters
+    passage: "15 p. 73–77"
+    volume: book-of-the-dead-1
+    pages: [181, 182, 183, 184, 185]
+    topics: [appearance, other]
+    says: >-
+      In the sunrise pictures Isis and Nephthys kneel or stand on
+      either side of the Tet, the tree-trunk that held the body of
+      Osiris; Isis is captioned the divine mother.
+    quotes:
+      - text: "Isis and Nephthys, who kneel in adoration, one on each side"
+        page: 181
+      - text: "left stands Isis, the “divine mother,” and on the right Nephthys"
+        page: 185
+    names: [Isis, Nephthys, Osiris, Tet]
+    note: >-
+      Budge's captions to pictures from the papyri of Ani and
+      Hu-nefer; what the Tet is, is his explanation.
+
+  - id: c15-78
+    work: chapters
+    passage: "15 p. 78"
+    volume: book-of-the-dead-1
+    pages: [186]
+    topics: [names]
+    says: >-
+      Isis has the by-name Neb-ankh, 'Lady of life'; her heart is
+      glad when the enemy of her lord has fallen.
+    quotes:
+      - text: "the enemy of her lord"
+        page: 186
+    names: [Isis, Lady of life]
+    note: >-
+      The by-name stands spoiled in the stored text ('Neb-tankh');
+      that it means 'Lady of life' and is a name of Isis is
+      Budge's footnote 2.
+
+  - id: c15-85
+    work: chapters
+    passage: "15 p. 85–86"
+    volume: book-of-the-dead-1
+    pages: [193, 194]
+    topics: [children, variant]
+    says: >-
+      When the sun-god sets, his mother Isis embraces him and
+      recognises her son in him, the lord of fear, the mighty one
+      of terror.
+    quotes:
+      - text: "Thy mother Isis embraceth thee"
+        page: 193
+      - text: "she recognizeth her son, the lord of fear"
+        page: 194
+    names: [Isis, Ra]
+    note: >-
+      The dead man speaks to Ra-Tem (Papyrus of Nekhtu-Amen,
+      heading p. 83). Disagrees with the hymns that make Nut (pp.
+      8, 17) or Hathor (p. 15) the mother of Ra. The hymn of
+      Mut-hetep says nearly the same (p. 80).
+
+  - id: c16-89
+    work: chapters
+    passage: "16 p. 89"
+    volume: book-of-the-dead-1
+    pages: [197]
+    topics: [siblings, names]
+    says: >-
+      In a picture of the sunrise Isis stands beside the pillar of
+      Osiris and says that she is his sister, the divine mother.
+    quotes:
+      - text: "thy sister Isis, the divine mother"
+        page: 197
+    names: [Isis, Nephthys, Osiris]
+    note: >-
+      Words beside the goddess in the Papyrus of Hu-nefer, given
+      in Budge's description. He says that the pillar stands for
+      the tree-trunk which contained the dead body of Osiris.
+
+  - id: c17-95
+    work: chapters
+    passage: "17 p. 95"
+    volume: book-of-the-dead-1
+    pages: [203]
+    topics: [other]
+    says: >-
+      Isis and Nephthys are the two plumes on the head of Horus,
+      set there as his protectors.
+    quotes:
+      - text: "upon his head are Isis and Nephthys when they go forth to set themselves"
+        page: 203
+      - text: "even as his protectors"
+        page: 203
+    names: [Isis, Nephthys, Horus]
+    note: >-
+      Chapter 17 of the Papyrus of Ani: the dead man says a line,
+      and the papyrus asks 'Who then is this?' and answers.
+
+  - id: c17-107
+    work: chapters
+    passage: "17 p. 107"
+    volume: book-of-the-dead-1
+    pages: [215]
+    topics: [children, consorts]
+    says: >-
+      The son of Isis was appointed to rule in the place of his
+      father Osiris.
+    quotes:
+      - text: "the son of Isis, who was appointed to rule in the place of his father"
+        page: 215
+      - text: "OSIRIS"
+        page: 215
+    names: [Isis, Osiris, Horus]
+    note: >-
+      Chapter 17, from the Papyrus of Nebseni: the dead man says a
+      line, and the papyrus asks 'Who then is this?' and answers.
+      '[Horus]' is supplied by the translator. The passage makes
+      Osiris the father of her son; it does not say husband.
+
+  - id: c17-109
+    work: chapters
+    passage: "17 p. 109"
+    volume: book-of-the-dead-1
+    pages: [217]
+    topics: [appearance, names]
+    says: >-
+      The Watchers who give judgment are explained as the apes
+      Isis and Nephthys.
+    quotes:
+      - text: "they are the apes Isis and Nephthys"
+        page: 217
+    names: [Isis, Nephthys]
+    note: >-
+      Chapter 17 of the Papyrus of Ani: the dead man says a line,
+      and the papyrus asks 'Who then is this?' and answers.
+
+  - id: c17-110
+    work: chapters
+    passage: "17 p. 110–111"
+    volume: book-of-the-dead-1
+    pages: [218, 219]
+    topics: [other]
+    says: >-
+      The dead man is found with the hair of Isis spread over him;
+      the papyrus says that this is spoken of Isis, who hides in
+      her hair and draws it over her.
+    quotes:
+      - text: "with [her] hair spread over"
+        page: 218
+      - text: "is spoken concerning Isis, who"
+        page: 219
+      - text: "hideth in her hair"
+        page: 219
+      - text: "and draweth her hair over her"
+        page: 219
+    names: [Isis]
+    note: >-
+      Chapter 17 of the Papyrus of Ani: the dead man says a line,
+      and the papyrus asks 'Who then is this?' and answers.
+
+  - id: c18-119
+    work: chapters
+    passage: "18 p. 119"
+    volume: book-of-the-dead-1
+    pages: [227]
+    topics: [myth, siblings]
+    story: search-of-isis
+    says: >-
+      There was a night when Isis lay down to keep watch and make
+      lamentation for her brother Osiris.
+    quotes:
+      - text: "lay down to keep watch in order"
+        page: 227
+      - text: "to make lamentation for her brother"
+        page: 227
+      - text: "Osiris"
+        page: 227
+    names: [Isis, Osiris, Rekhti]
+    note: >-
+      Chapter 18: the dead Ani calls on Thoth; under each address
+      the papyrus names the gods of the place and explains the
+      night. The stored text spoils Isis as 'Tsis' at the head of
+      the line, so the quote begins after the name.
+
+  - id: c19-126
+    work: chapters
+    passage: "19 p. 126"
+    volume: book-of-the-dead-1
+    pages: [234]
+    topics: [siblings, myth]
+    story: search-of-isis
+    says: >-
+      On a certain night Isis lies down to watch and to lament her
+      brother.
+    quotes:
+      - text: "on the night when Isis lieth down"
+        page: 234
+      - text: "make lamentation for her brother"
+        page: 234
+    names: [Isis, Osiris]
+    note: >-
+      Chapter 20 (p. 128) names the brother: 'maketh lamentation
+      at the side of her brother Osiris in Abtu (Abydos)'.
+
+  - id: c69-234
+    work: chapters
+    passage: "69 p. 234"
+    volume: book-of-the-dead-2
+    pages: [30]
+    topics: [children, siblings]
+    says: >-
+      Osiris is the brother of Isis; the son, together with his
+      mother Isis, has avenged him on his enemies.
+    quotes:
+      - text: "Osiris the brother of Isis. My divine"
+        page: 30
+      - text: "together with his mother Isis, hath avenged me"
+        page: 30
+    names: [Isis, Osiris]
+    note: >-
+      The dead man speaks as Osiris. The son is not named in these
+      lines.
+
+  - id: c78-252
+    work: chapters
+    passage: "78 p. 252"
+    volume: book-of-the-dead-2
+    pages: [48]
+    topics: [children]
+    says: >-
+      Isis gave birth to Horus.
+    quotes:
+      - text: "Isis had not given birth to Horus"
+        page: 48
+    names: [Isis, Horus]
+    note: >-
+      The dead Nu speaks, in the chapter of making the
+      transformation into a divine hawk. The words are 'when as
+      yet Isis had not given birth to Horus'.
+
+  - id: c90-282
+    work: chapters
+    passage: "90 p. 282"
+    volume: book-of-the-dead-2
+    pages: [78]
+    topics: [myth, domains]
+    story: reign-of-osiris
+    says: >-
+      Isis uttered two speeches that turned back the being who, by
+      the will of Suti, came to cast the recollection of evil
+      things into the mouth of Osiris.
+    quotes:
+      - text: "two speeches which the goddess Isis uttered"
+        page: 78
+      - text: "EVIL"
+        page: 78
+      - text: "things into the mouth of Osiris"
+        page: 78
+      - text: "by the will of Suti"
+        page: 78
+    names: [Isis, Osiris, Suti]
+    note: >-
+      The dead Nu speaks.
+
+  - id: c99-299
+    work: chapters
+    passage: "99 p. 299–300"
+    volume: book-of-the-dead-2
+    pages: [95, 96]
+    topics: [other]
+    says: >-
+      Parts of the ferry-boat of the dead bear names from the
+      gods: the hand of Isis that wipes the blood from the Eye of
+      Horus, and the leg of Isis that Ra cut off with the knife to
+      bring blood into the Sektet boat.
+    quotes:
+      - text: "hand of Isis, which wipeth away the blood from the"
+        page: 95
+      - text: "Eye of Horus"
+        page: 95
+      - text: "of Isis, which Ra cut off with the knife"
+        page: 96
+      - text: "bring blood into the"
+        page: 96
+    names: [Isis, Eye of Horus, Ra]
+    note: >-
+      The parts of the boat ask the dead man for their names. The
+      stories behind the names are not told.
+
+  - id: c112-337
+    work: chapters
+    passage: "112 p. 337"
+    volume: book-of-the-dead-2
+    pages: [133]
+    topics: [children, consorts, variant]
+    says: >-
+      Isis is the mother of Mesthi, Hapi, Tuamautef and
+      Qebhsennuf, and Horus is their father.
+    quotes:
+      - text: "Now the father of Mesthi, Hapi, Tuamautef"
+        page: 133
+      - text: "Qebhsennuf is Horus, and their mother is Isis"
+        page: 133
+    names: [Isis, Horus, Mesthi, Hapi, Tuamautef, Qebhsennuf]
+    note: >-
+      The dead Nu speaks. Elsewhere in the book Isis is the mother
+      of Horus himself (chapter 113, p. 338: 'This son of Isis'),
+      and chapter 137A (p. 416) calls Osiris the 'divine Father'
+      of the four.
+
+  - id: c113-338
+    work: chapters
+    passage: "113 p. 338"
+    volume: book-of-the-dead-2
+    pages: [134]
+    topics: [children, myth]
+    story: hands-of-horus
+    says: >-
+      The mother of Horus cried out over the waters for him, and
+      Ra said that this son of Isis had perished. She called for
+      Sebek, who fished for the lost members; she made them grow
+      in their places.
+    quotes:
+      - text: "what the mother of Horus did for him"
+        page: 134
+      - text: "This son of Isis hath perished"
+        page: 134
+      - text: "and he found them, and the mother of Horus"
+        page: 134
+      - text: "made them to grow in the places"
+        page: 134
+    names: [Isis, Horus, Ra, Sebek]
+    note: >-
+      The dead Nu speaks. That the lost members are the hands and
+      arms of Horus is said on p. 339. How he lost them is not
+      told.
+
+  - id: c134-405
+    work: chapters
+    passage: "134 p. 405"
+    volume: book-of-the-dead-2
+    pages: [201]
+    topics: [children]
+    says: >-
+      Isis is the mother of Horus, whom she bore and whom Nephthys
+      nursed and dandled.
+    quotes:
+      - text: "the god Horus to whom his mother the goddess"
+        page: 201
+      - text: "hath given birth"
+        page: 201
+      - text: "and whom the goddess"
+        page: 201
+      - text: "Nephthys hath nursed and dandled"
+        page: 201
+    names: [Horus, Nephthys]
+    note: >-
+      The dead Nu is likened to Horus. The stored text prints the
+      name of Isis as 'Tsis' at the head of the line.
+
+  - id: c151-503
+    work: chapters
+    passage: "151 p. 503"
+    volume: book-of-the-dead-2
+    pages: [299]
+    topics: [domains, appearance]
+    says: >-
+      In the mummy chamber Isis kneels at the foot of the bier;
+      she says that she has come to protect the dead with the
+      north wind that comes from Tem, has strengthened his throat
+      and put his enemies under his feet.
+    quotes:
+      - text: "At the"
+        page: 299
+      - text: "head of the bier kneels Nephthys, and at the foot Isis"
+        page: 299
+      - text: "I have come to protect thee, O"
+        page: 299
+      - text: "with the north wind which cometh forth"
+        page: 299
+      - text: "under"
+        page: 299
+      - text: "thy feet"
+        page: 299
+    names: [Isis, Nephthys, Osiris, Tem]
+    note: >-
+      The first two quotes are Budge's description of the
+      vignette. 'Osiris' in her speech is the title of the dead
+      lady Mut-hetep.
+
+  - id: c156-522
+    work: chapters
+    passage: "156 p. 522–523"
+    volume: book-of-the-dead-2
+    pages: [318, 319]
+    topics: [symbols, domains, worship]
+    says: >-
+      A buckle of carnelian placed at the neck of the dead gives
+      him the protection of Isis: her blood, her powers and her
+      enchantments.
+    quotes:
+      - text: "May the blood of Isis, and the powers of Isis, and"
+        page: 318
+      - text: "the enchantments of Isis be powers to protect"
+        page: 318
+      - text: "the powers of Isis"
+        page: 318
+      - text: "shall be said over a buckle of"
+        page: 319
+      - text: "shall protect his limbs"
+        page: 319
+    names: [Isis, Horus the son of Isis]
+    note: >-
+      The dead Nu speaks. The second page is the rubric of the
+      chapter.
+
+  - id: c157-524
+    work: chapters
+    passage: "157 p. 524"
+    volume: book-of-the-dead-2
+    pages: [320]
+    topics: [children, myth, symbols]
+    story: birth-of-horus
+    says: >-
+      Isis hovers over the city, seeking the hidden dwelling of
+      Horus as he comes out of his papyrus swamps, and lifts up
+      his shoulder, which is in evil case. She protects him and
+      gives him her power; he is made one of those in the divine
+      boat and the sovereignty of the world is decreed for him.
+    quotes:
+      - text: "seeking the secret habitations of Horus"
+        page: 320
+      - text: "as he emergeth from his papyrus swamps"
+        page: 320
+      - text: "his shoulder which is in evil case"
+        page: 320
+      - text: "the sovereignty of the whole world is decreed for him"
+        page: 320
+      - text: "His mother, the"
+        page: 320
+      - text: "mighty lady, protecteth him"
+        page: 320
+    names: [Horus]
+    note: >-
+      The dead Auf-ankh speaks. The chapter is said over a vulture
+      of gold laid at the neck of the dead. The stored text prints
+      the name of Isis as 'Tsis' at the head of the first line
+      ('Tsis cometh and hovereth over the city').
+
+  - id: c161-532
+    work: chapters
+    passage: "161 p. 532"
+    volume: book-of-the-dead-3
+    pages: [20]
+    topics: [domains]
+    says: >-
+      Of the four winds that enter heaven, the west wind belongs
+      to Isis.
+    quotes:
+      - text: "the west wind to Isis"
+        page: 20
+    names: [Isis, Nephthys, Osiris, Ra]
+    note: >-
+      From the rubric, which Budge adds from the Saite recension.
+
+  - id: c181-618
+    work: chapters
+    passage: "181 p. 618"
+    volume: book-of-the-dead-3
+    pages: [106]
+    topics: [siblings, myth]
+    story: reign-of-osiris
+    says: >-
+      Isis and Nephthys, the two sisters of Osiris, come to him
+      and unite him to life, and Isis makes strength follow after
+      him.
+    quotes:
+      - text: "sisters Isis and Nephthys come unto thee, and they"
+        page: 106
+      - text: "unite thee unto life, and strength, and health"
+        page: 106
+      - text: "and Isis"
+        page: 106
+      - text: "maketh strength to follow after thy person"
+        page: 106
+    names: [Isis, Nephthys, Osiris]
+    note: >-
+      The dead Qenna speaks to Osiris.
+
+  - id: c183-627
+    work: chapters
+    passage: "183 p. 627"
+    volume: book-of-the-dead-3
+    pages: [115]
+    topics: [consorts]
+    says: >-
+      Isis is with Osiris and never leaves him.
+    quotes:
+      - text: "The goddess Isis"
+        page: 115
+      - text: "is with thee and she never leaveth thee"
+        page: 115
+    names: [Isis]
+    note: >-
+      The dead Hu-nefer speaks to Osiris (named p. 625). The words
+      do not call her his wife.
+
+silent:
+  - topic: parents
+    how: >-
+      No passage read names a father or a mother of the goddess.
+  - topic: birth
+    how: >-
+      No passage read tells of the goddess's birth.
+  - topic: festivals
+    how: >-
+      Not found. The translation was searched for 'festival of'
+      and 'birthday', and no festival is named for the goddess.

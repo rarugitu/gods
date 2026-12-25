@@ -1,0 +1,619 @@
+god: egyptian/set
+source: book-of-the-dead
+harvested: 2026-12-25
+
+search:
+  - how: >-
+      node tools/sources/find.ts egyptian/set --source
+      book-of-the-dead --content text: 102 hits (87 sure, 15
+      flagged). All were looked at. The forms are 'Set' and 'Suti'
+  - how: >-
+      Read whole, once for the fourteen Egyptian gods together:
+      printed pp. 3–35 (the hymns to Ra and Osiris and the
+      judgment scene) and chapters 1, 15–18, 30–30B, 39, 42, 78,
+      83, 108, 110–117, 119, 125, 128, 134, 141/142, 145, 151,
+      164–167, 171, 173–176 and 181–187.
+  - how: >-
+      Looked for and not told in any passage read: that Set killed
+      Osiris. The text calls him the enemy of Osiris (chapter 90)
+      and has him lose a dispute with Un-nefer (chapter 145); 'his
+      father’s murderer' stands only in Budge's footnote, p. 51
+  - how: >-
+      'Osiris' before a personal name is the dead person, not the
+      god; such places were not kept. Budge's introduction (volume
+      1, scan pages before 111), his footnotes and his
+      explanations are not harvested here. His descriptions of the
+      vignettes are kept where they stand in the chapter, each
+      with a note. Many quotes stand in speeches in which the book
+      prints an opening quotation mark at the head of every line
+      and numbers the lines of the papyrus; those marks and
+      numbers stand inside some quotes, because the stored text
+      has them there.
+coverage: partial
+unread: >-
+  The hits for Set outside the parts read whole were read with one to
+  three lines around them, not with the whole chapter: chapters 2–14,
+  19–29, 31–38, 40–41, 43–77, 79–82, 84–107, 109, 118, 120–124,
+  126–127, 129–133, 135–140, 143–144, 146–150, 152–163, 168–170, 172,
+  177–180, 188–190 and other-texts pp. 649–666.
+
+passages:
+  - id: c17-98
+    work: chapters
+    passage: "17 p. 98"
+    volume: book-of-the-dead-1
+    pages: [206]
+    topics: [myth]
+    story: horus-and-set
+    says: >-
+      In the combat of the two Fighters Set cast filth in the face
+      of Horus, and Horus destroyed the members of Set.
+    quotes:
+      - text: "on the day of the combat of the two Fighters"
+        page: 206
+      - text: "It is the day on which Horus fought with Set"
+        page: 206
+      - text: "who cast filth in the face of Horus, and when Horus destroyed the members"
+        page: 206
+      - text: "of Set"
+        page: 206
+    names: [Horus, Set, Thoth]
+    note: >-
+      Chapter 17 of the Papyrus of Ani: the dead man says a line,
+      and the papyrus asks 'Who then is this?' and answers.
+
+  - id: c17-108
+    work: chapters
+    passage: "17 p. 108"
+    volume: book-of-the-dead-1
+    pages: [216]
+    topics: [names, other]
+    says: >-
+      The great god who carries away the soul, eats hearts and
+      feeds upon offal, the guardian of the darkness whom those
+      who live in crime fear, is explained as Suti; others say
+      Smam-ur.
+    quotes:
+      - text: "the great god who carrieth away the soul"
+        page: 216
+      - text: "who eateth hearts, and who feedeth upon"
+        page: 216
+      - text: "the guardian of the darkness"
+        page: 216
+      - text: "those who live in crime"
+        page: 216
+      - text: "It is Suti, or (as others say), It is Smam-ur"
+        page: 216
+    names: [Suti, Smam-ur, Seb, Seker]
+    note: >-
+      Chapter 17 of the Papyrus of Ani: the dead man says a line,
+      and the papyrus asks 'Who then is this?' and answers. The
+      dead man prays to be delivered from him. Budge says
+      elsewhere that Suti is Set (footnote on p. 57).
+
+  - id: c17-109
+    work: chapters
+    passage: "17 p. 109"
+    volume: book-of-the-dead-1
+    pages: [217]
+    topics: [other, variant]
+    says: >-
+      For the dead man Horus purifies and Set strengthens, and Set
+      purifies and Horus strengthens.
+    quotes:
+      - text: "and Horus purifieth and Set"
+        page: 217
+      - text: "and Set purifieth and Horus"
+        page: 217
+    names: [Horus, Set, Tem]
+    note: >-
+      Chapter 17 of the Papyrus of Ani: the dead man says a line,
+      and the papyrus asks 'Who then is this?' and answers. The
+      two gods work together here; elsewhere in the same chapter
+      they fight (p. 98).
+
+  - id: c18-116
+    work: chapters
+    passage: "18 p. 116–121"
+    volume: book-of-the-dead-1
+    pages: [224, 225, 226, 227, 228, 229]
+    topics: [myth]
+    story: horus-and-set
+    says: >-
+      The fiends of Set were destroyed when he worked evil a
+      second time. At the festival of the breaking up of the earth
+      in Tattu the fiends of Set changed themselves into beasts
+      and were slain, and their blood flowed.
+    quotes:
+      - text: "the destruction of the fiends of"
+        page: 224
+      - text: "when a second time"
+        page: 224
+      - text: "he worketh evil"
+        page: 224
+      - text: "When the fiends of Set come and change themselves into"
+        page: 229
+      - text: "beasts"
+        page: 229
+      - text: "their blood floweth among them"
+        page: 229
+    names: [Set, Tattu]
+    note: >-
+      Chapter 18: the dead Ani calls on Thoth; under each address
+      the papyrus names the gods of the place and explains the
+      night.
+
+  - id: c23-133
+    work: chapters
+    passage: "23 p. 133"
+    volume: book-of-the-dead-1
+    pages: [241]
+    topics: [other]
+    says: >-
+      The swathings that close the mouth of the dead are the
+      bandages of Set, which Thoth is to loose.
+    quotes:
+      - text: "the bandages, even the bandages of Set"
+        page: 241
+      - text: "which fetter"
+        page: 241
+      - text: "my mouth"
+        page: 241
+    names: [Set, Thoth]
+    note: >-
+      The dead Ani speaks.
+
+  - id: c38-165
+    work: chapters
+    passage: "38 p. 165"
+    volume: book-of-the-dead-1
+    pages: [273]
+    topics: [siblings, variant]
+    says: >-
+      Horus and Set are the two brother-gods.
+    quotes:
+      - text: "the two brother-gods Horus and Set"
+        page: 273
+    names: [Horus, Set]
+    note: >-
+      The dead man speaks, as guide of those who live in their
+      shrines. Chapter 183 (p. 625) also calls the two Combatants
+      brothers. Elsewhere Horus is the son of Osiris and Isis
+      (chapter 19, p. 125) and Set the son of Nut (chapter 86, p.
+      276).
+
+  - id: c39-169
+    work: chapters
+    passage: "39 p. 169"
+    volume: book-of-the-dead-1
+    pages: [277]
+    topics: [domains]
+    says: >-
+      Set lets loose the storm-clouds and the thunder in the
+      horizon of heaven.
+    quotes:
+      - text: "I am Set who let loose"
+        page: 277
+      - text: "the storm-clouds and the"
+        page: 277
+      - text: "thunder in the horizon"
+        page: 277
+    names: [Set, Netcheb-ab-f, Ra]
+    note: >-
+      The dead man speaks as Set, among those who overthrow Apep.
+
+  - id: c42-176
+    work: chapters
+    passage: "42 p. 176–181"
+    volume: book-of-the-dead-1
+    pages: [284, 285, 286, 287, 288, 289]
+    topics: [other]
+    says: >-
+      In the list that makes each member of the dead man divine,
+      his backbone is the backbone of Suti, in the Papyrus of Ani
+      of Set.
+    quotes:
+      - text: "the backbone of Suti"
+        page: 284
+      - text: "is the backbone of Set"
+        page: 289
+    names: [Suti, Set, Ani]
+    note: >-
+      The dead man speaks and gives each member of his body to a
+      god. The two papyri print the two names for the same place
+      in the list. Set stands here among the gods who protect the
+      dead man's body.
+
+  - id: c50-191
+    work: chapters
+    passage: "50 p. 191"
+    volume: book-of-the-dead-1
+    pages: [299]
+    topics: [variant]
+    says: >-
+      The bones of the dead man's neck and back were knit together
+      by the god Set.
+    quotes:
+      - text: "knit together by the god Set and by the"
+        page: 299
+    names: [Set]
+    note: >-
+      The dead man speaks. Set is here a helper; compare chapter
+      18 (p. 116), where his fiends work evil.
+
+  - id: c60-205
+    work: chapters
+    passage: "60 p. 205"
+    volume: book-of-the-dead-1
+    pages: [313]
+    topics: [domains]
+    says: >-
+      Set had power over his enemies on the day when there were
+      storms and rain upon the earth.
+    quotes:
+      - text: "Set had power over"
+        page: 313
+      - text: "his enemies on the day when"
+        page: 313
+      - text: "there were storms and rain upon the earth"
+        page: 313
+    names: [Set]
+    note: >-
+      The dead Auf-ankh speaks. Who the enemies were is not said.
+
+  - id: c78-257
+    work: chapters
+    passage: "78 p. 257"
+    volume: book-of-the-dead-2
+    pages: [53]
+    topics: [myth]
+    story: horus-and-set
+    says: >-
+      Osiris is told of the wounding of the heart of Suti.
+    quotes:
+      - text: "concerning the wounding of the"
+        page: 53
+      - text: "heart of Suti"
+        page: 53
+    names: [Suti, Osiris, Horus]
+    note: >-
+      The dead Nu speaks, in the chapter of making the
+      transformation into a divine hawk.
+
+  - id: c83-269
+    work: chapters
+    passage: "83 p. 269"
+    volume: book-of-the-dead-2
+    pages: [65]
+    topics: [myth]
+    story: judgment-of-horus
+    says: >-
+      Suti was fought by Horus, and Thoth came between them with a
+      judgment.
+    quotes:
+      - text: "fought against Suti, but the"
+        page: 65
+      - text: "god Thoth cometh between them"
+        page: 65
+    names: [Suti, Thoth, Horus]
+    note: >-
+      The dead Nu speaks. The name of Horus is supplied by the
+      translator in brackets.
+
+  - id: c86-276
+    work: chapters
+    passage: "86 p. 276"
+    volume: book-of-the-dead-2
+    pages: [72]
+    topics: [parents, myth]
+    story: reign-of-osiris
+    says: >-
+      Set is the son of Nut; he lies under the fetters that he had
+      made for another.
+    quotes:
+      - text: "Set, that son of Nut"
+        page: 72
+      - text: "under the fetters"
+        page: 72
+      - text: "which he had made for me"
+        page: 72
+    names: [Set, Nut, Horus, Osiris]
+    note: >-
+      The dead man speaks. '[lieth]' is the translator's addition.
+
+  - id: c90-282
+    work: chapters
+    passage: "90 p. 282"
+    volume: book-of-the-dead-2
+    pages: [78]
+    topics: [myth]
+    story: reign-of-osiris
+    says: >-
+      Suti is the enemy of Osiris: by his will the recollection of
+      evil things was cast into the mouth of Osiris.
+    quotes:
+      - text: "things into the mouth of Osiris"
+        page: 78
+      - text: "by the will of Suti"
+        page: 78
+      - text: "his enemy"
+        page: 78
+    names: [Suti, Osiris, Isis]
+    note: >-
+      The dead Nu speaks.
+
+  - id: c108-315
+    work: chapters
+    passage: "108 p. 315"
+    volume: book-of-the-dead-2
+    pages: [111]
+    topics: [myth]
+    story: night-voyage-of-ra
+    says: >-
+      When the serpent of the Mountain of Bakhau has stopped the
+      boat of Ra and swallowed the waters, Suti is made to depart
+      with a harpoon of iron in him, must throw up all he has
+      eaten and is put into his place of restraint.
+    quotes:
+      - text: "he maketh Suti to depart"
+        page: 111
+      - text: "having the harpoon of iron"
+        page: 111
+      - text: "he is caused to throw up everything which he hath"
+        page: 111
+      - text: "is Set put into his place of"
+        page: 111
+    names: [Suti, Set, Ra]
+    note: >-
+      The dead Nu speaks. The lines run Suti and the serpent
+      together; whether Set is the serpent or its enemy is not
+      plain.
+
+  - id: c110-324
+    work: chapters
+    passage: "110 p. 324"
+    volume: book-of-the-dead-2
+    pages: [120]
+    topics: [myth]
+    story: horus-and-set
+    says: >-
+      In the Field of Peace the dead man frees Horus, of whom Set
+      has taken possession.
+    quotes:
+      - text: "Set hath taken possession of Horus, who looked"
+        page: 120
+      - text: "but I have unfettered Horus"
+        page: 120
+    names: [Horus, Set]
+    note: >-
+      The dead scribe Nebseni speaks.
+
+  - id: c110-327
+    work: chapters
+    passage: "110 p. 327"
+    volume: book-of-the-dead-2
+    pages: [123]
+    topics: [myth]
+    story: horus-and-set
+    says: >-
+      The god Hetep makes the two divine fighters, Horus and Set,
+      be at peace.
+    quotes:
+      - text: "he maketh the two divine fighters to be"
+        page: 123
+      - text: "at “ peace with those who watch over"
+        page: 123
+    names: [Horus, Set, Hetep]
+    note: >-
+      The dead scribe Nebseni speaks. The names of the fighters
+      are the translator's gloss.
+
+  - id: c112-337
+    work: chapters
+    passage: "112 p. 337"
+    volume: book-of-the-dead-2
+    pages: [133]
+    topics: [myth, appearance, symbols]
+    story: horus-and-set
+    says: >-
+      Suti turned himself into a black pig and aimed a blow of
+      fire at the eye of Horus.
+    quotes:
+      - text: "Now the black pig was Suti who had transformed"
+        page: 133
+      - text: "himself into a"
+        page: 133
+      - text: "black pig, and he it was who had"
+        page: 133
+      - text: "aimed the blow of fire which was in the eye of Horus"
+        page: 133
+    names: [Suti, Horus]
+    note: >-
+      The dead Nu speaks.
+
+  - id: c134-405
+    work: chapters
+    passage: "134 p. 405"
+    volume: book-of-the-dead-2
+    pages: [201]
+    topics: [other]
+    says: >-
+      Suti stands among the gods of the boat of Ra: his figure is
+      one of those over which the chapter is recited.
+    quotes:
+      - text: "Tem, Shu, Tefnut, Seb, Nut, Osiris, Isis, Suti"
+        page: 201
+    names: [Tem, Shu, Tefnut, Seb, Nut, Osiris, Isis, Suti]
+    note: >-
+      From the rubric. The same page speaks of Horus who 'repulsed
+      the fiends of the god Suti'.
+
+  - id: c145-450
+    work: chapters
+    passage: "145 p. 450"
+    volume: book-of-the-dead-2
+    pages: [246]
+    topics: [myth]
+    story: judgment-of-horus
+    says: >-
+      Un-nefer had a dispute with Set, and victory was given to
+      Un-nefer.
+    quotes:
+      - text: "the god Un-nefer, triumphant, washeth"
+        page: 246
+      - text: "when he hath had a dispute with Set, and when"
+        page: 246
+      - text: "victory is given unto him"
+        page: 246
+    names: [Set, Un-nefer]
+    note: >-
+      The dead Auf-ankh speaks. He names the waters in which the
+      gods washed at the pylons. Un-nefer is Osiris (chapter 1, p.
+      46).
+
+  - id: c145-455
+    work: chapters
+    passage: "145 p. 455"
+    volume: book-of-the-dead-2
+    pages: [251]
+    topics: [myth]
+    story: judgment-of-horus
+    says: >-
+      The god Astes entered the hidden chamber to be an advocate
+      for Set.
+    quotes:
+      - text: "the god Astes washed himself when he"
+        page: 251
+      - text: "entered in to be an advocate for Set within the"
+        page: 251
+      - text: "hidden chamber"
+        page: 251
+    names: [Set, Astes]
+    note: >-
+      The dead Auf-ankh speaks. He names the waters in which the
+      gods washed at the pylons.
+
+  - id: c153-514
+    work: chapters
+    passage: "153 p. 514"
+    volume: book-of-the-dead-2
+    pages: [310]
+    topics: [variant]
+    says: >-
+      Horus and Suti together hold the dead man by the hand as he
+      climbs the ladder that Ra has made for him.
+    quotes:
+      - text: "Horus and Suti hold him fast"
+        page: 310
+    names: [Horus, Suti, Ra]
+    note: >-
+      Chapter 153A. Set is here a helper beside Horus; compare
+      chapter 18 (p. 116).
+
+  - id: c175-598
+    work: chapters
+    passage: "175 p. 598"
+    volume: book-of-the-dead-3
+    pages: [86]
+    topics: [myth, variant]
+    story: horus-and-set
+    says: >-
+      The soul of Set, which is greater than all the gods, has
+      departed; it is to be bound in the divine boat.
+    quotes:
+      - text: "soul of Set, which"
+        page: 86
+      - text: "is greater “than all the gods"
+        page: 86
+      - text: "hath departed"
+        page: 86
+      - text: "that I bind his"
+        page: 86
+      - text: "soul in the divine boat"
+        page: 86
+    names: [Set, Osiris, Horus]
+    note: >-
+      The same page says of Osiris that he 'is greater than all
+      the gods'. Who speaks is not marked in these lines.
+
+  - id: c180-614
+    work: chapters
+    passage: "180 p. 614"
+    volume: book-of-the-dead-3
+    pages: [102]
+    topics: [names]
+    says: >-
+      The god has a double form, Horus-Set.
+    quotes:
+      - text: "the double god Horus-Set"
+        page: 102
+    names: [Horus-Set]
+    note: >-
+      The dead man says that his transformations are those of this
+      god.
+
+  - id: c183-625
+    work: chapters
+    passage: "183 p. 625–626"
+    volume: book-of-the-dead-3
+    pages: [113, 114]
+    topics: [siblings, myth]
+    story: judgment-of-horus
+    says: >-
+      Thoth put away the wrath in the hearts of the two
+      Combatants, and each was reconciled to his brother.
+    quotes:
+      - text: "the two Combatants to be"
+        page: 113
+      - text: "he hath put away the wrath which"
+        page: 113
+      - text: "and each hath become reconciled"
+        page: 113
+      - text: "unto his brother"
+        page: 114
+    names: [Thoth, Combatants, Osiris]
+    note: >-
+      Set is not named here. Chapter 17 (p. 98) names the two
+      Fighters as Horus and Set; Osiris is addressed.
+
+  - id: c189-642
+    work: chapters
+    passage: "189 p. 642"
+    volume: book-of-the-dead-3
+    pages: [130]
+    topics: [domains, variant]
+    says: >-
+      Suti, lord of heaven and of earth, reaps the harvest of the
+      dead man in the next world.
+    quotes:
+      - text: "and the harvest shall be reaped for me by Suti"
+        page: 130
+      - text: "of heaven and of earth"
+        page: 130
+    names: [Suti]
+    note: >-
+      The dead Nu speaks. The stored text prints 'Jord' for 'lord'
+      at the line head. Set is here a helper; compare chapter 18
+      (p. 116).
+
+silent:
+  - topic: consorts
+    how: >-
+      Not found. The whole translation (printed pp. 3–666) was
+      searched for 'wife', 'spouse', 'consort', 'husband',
+      'sister', 'brother' and 'daughter', and the passages kept
+      here were read for it. What Budge says of it in footnotes is
+      not harvested here.
+  - topic: children
+    how: >-
+      No passage read names a child of the god.
+  - topic: birth
+    how: >-
+      No passage read tells of the god's birth.
+  - topic: festivals
+    how: >-
+      Not found. The translation was searched for 'festival of'
+      and 'birthday', and no festival is named for the god.
+  - topic: worship
+    how: >-
+      No passage read names a temple or offerings of the god.
