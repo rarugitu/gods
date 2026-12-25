@@ -74,14 +74,6 @@ domains:
       fingerprint: sha256:e69fc941ce02d3d6
   - domain: war
     cites:
-      - source: egipt-starozytny
-        passage: p. 11
-        volume: egipt-starozytny
-        pages:
-          - 16
-        quotes:
-          - text: lwiogłowa bogini wojny
-          - text: Sachmet
       - source: mueller
         passage: p. 146
         volume: mythology-of-all-races-12
@@ -89,6 +81,13 @@ domains:
           - 176
         quotes:
           - text: speak of her as a warlike manifestation of the sun
+      - source: mueller
+        passage: p. 147
+        volume: mythology-of-all-races-12
+        pages:
+          - 177
+        quotes:
+          - text: the fiery one, emitting flames against the
     check:
       verdict: supported
       date: 2026-12-25
@@ -300,7 +299,7 @@ image: sekhmet-statue-met
 summary:
   - id: summary-1
     text:
-      en: Sekhmet is a goddess with the head of a lioness, who embodies the burning heat of the sun.
+      en: Sekhmet, the scholar Budge writes, is a goddess with the head of a lioness, who embodies the burning heat of the sun.
     cites:
       - source: edition-notes
         work: book-of-the-dead-1
@@ -347,7 +346,7 @@ summary:
         answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
   - id: summary-2
     text:
-      en: She is the wife of [[egyptian/ptah|Ptah]], the god of Memphis, and the mother of Nefertem.
+      en: He calls her the wife of [[egyptian/ptah|Ptah]], the god of Memphis, and the mother of Nefertem.
     cites:
       - source: gods-of-the-egyptians
         work: vol-1
@@ -590,7 +589,7 @@ myths:
           fingerprint: sha256:3119fefcac694834
       - id: helper-2
         text:
-          en: Another greets a goddess as Sekhet-Bast-Ra, a name that joins Sekhmet with [[egyptian/bastet|Bastet]] and Ra.
+          en: Another spell greets a goddess as Sekhet-Bast-Ra, a name that joins Sekhmet with [[egyptian/bastet|Bastet]] and Ra.
         cites:
           - source: book-of-the-dead
             work: chapters
@@ -814,7 +813,7 @@ variants:
   - id: v-sent
     of: night-1
     title:
-      en: Sent out by Ra herself
+      en: Sekhmet herself sent out
     claims:
       - id: v-sent-1
         text:
@@ -847,7 +846,7 @@ variants:
     claims:
       - id: v-nefertem-1
         text:
-          en: Budge names Sekhmet, Bastet or the cat or lioness goddess Pakht as his mother; Müller names Sekhmet or Bastet.
+          en: Budge names Sekhmet, Bastet or the cat or lioness goddess Pakht as the mother of Nefertem; Müller names Sekhmet or Bastet.
         cites:
           - source: gods-of-the-egyptians
             work: vol-1
