@@ -104,6 +104,7 @@ WCAG 2.2 has withdrawn 4.1.1 (Parsing).
 | Greek `#1f4b7a` | 8.9 | 8.0 | 6.7 |
 | Roman `#8a2430` | 8.8 | 7.9 | 6.6 |
 | Norse `#245746` | 8.3 | 7.4 | 6.3 |
+| Egyptian `#7a4a12` | 7.5 | 6.7 | 5.7 |
 | None `#45484d` | 9.2 | 8.2 | 6.9 |
 
 - **Without scripts:** the lists are whole; a sentence stands in the place of the filters and of the search field.
