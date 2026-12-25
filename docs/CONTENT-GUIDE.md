@@ -83,7 +83,7 @@ A part of the template with nothing in the sources is listed in the file's `notK
 | # | Field | What goes in | Target *(assumed)* |
 |---|---|---|---|
 | 1 | Name | Main name in each language, original form with its language, other spellings (section 12) | – |
-| 2 | Pantheon | Greek, Roman or Norse | one value |
+| 2 | Pantheon | Greek, Roman, Norse or Egyptian | one value |
 | 3 | Domains | What the god is god of, as short labels | 2–5, each cited |
 | 4 | Symbols | Animals, plants, objects and attributes the sources give the god | 0–5, each cited |
 | 5 | Relatives | Parents, siblings, consorts, children, as the highest-ranked source gives them | each cited; at most 12 children, those who appear on the page or have a page first |
@@ -120,6 +120,17 @@ For a group of gods, and for gods too thin for a page of their own. Fields as in
 ### 4.5 Introduction to a mythology
 
 400 to 600 words in four to six headed sections: where the stories come from (which listed works, each statement about a work cited to its edition or to group B), the main gods with links, and how the world and its beginnings are told in the highest-ranked sources. Same rules as a god page: one claim per sentence, every sentence cited. *(shape assumed)*
+
+### 4.6 Egyptian god page
+
+As 4.1, with two sections more: **worship** and **festivals**, as on a Roman page, each filled or listed in `notKnown`. The running text is 400 to 900 words in all, less for a god of whom little is told; 2 to 5 myth blocks are enough. *(this section assumed, 2026-12-25)*
+
+- **Say whose story it is.** The Egyptian texts (rows 19–22) hint at most myths and tell few; the connected stories come from Greek writers (rows 23–27). So the first sentence of a block names the book: "Plutarch, a Greek writer, tells that …", "In the *Book of the Dead* the dead person says that …". A reader must see at any place whether Egypt or a visitor speaks.
+- **Rank decides here too:** an Egyptian text gives the family and the main version where it says anything; Plutarch, Herodotus and Diodorus follow, then the books of group B.
+- **What a Greek writer explains** (the god "is" the Nile, the moon, the corn) is his explanation, never a fact about the god. One such sentence at most, with his name in it.
+- **Spells are spoken by someone.** Most of the *Book of the Dead* is said by or for a dead person, who often speaks as the god. The sentence says so where it matters.
+- **Budge, Breasted and Müller** are named in the sentence when it rests on them alone. Their datings and theories stay out.
+- **Counterparts:** a relative of the kind `counterpart` and one sentence, only where a listed book itself makes the equation (section 8).
 
 ## 5. Tone and style
 
@@ -211,6 +222,8 @@ Violent and sexual myths are stated plainly and briefly, without graphic detail 
 **The two Apollos.** The Greek and the Roman god share a name and have separate pages, `greek/apollo` and `roman/apollo` (section 12). They differ in content: the Roman page holds what rules 1 and 3 give it. A reference from another pantheon's page names the pantheon.
 
 **Norse names.** The main English names are the anglicised forms of the PRD (Odin, Thor, Njord). The page uses them whatever the edition prints: Bellows prints "Othin", Anderson "Loke" and "Balder". For other Norse names follow the same pattern *(assumed)*: *ð* becomes d, *þ* becomes th, accents and *ǫ* are dropped, and the ending *-r* is dropped after a consonant (Heimdall) but kept after a vowel (Freyr) and where it belongs to the stem (Baldr). Bellows states the rule for *-r* in his introduction. The original Old Norse form and the editions' spellings go into the name list.
+
+**Egyptian names.** The page uses the main names of section 12 for the fourteen gods, whatever the book prints: Mead's "Typhon" is Set, Budge's "Amen" is Amun, Macaulay's "Dionysos" is Osiris where Herodotus says that he is. A quote shows the changed name in square brackets. A Greek or Roman god is named on an Egyptian page only in the sentence about the equation, with a link. Where a Greek writer never says which Egyptian god he means (Hephaestus, Hermes, Helios, Aphrodite), the passage is used only if another listed book makes the equation, and the sentence cites both. Other gods and places have these forms, English and Polish (genitive) *(assumed; modern forms, as the PRD asks)*: Geb, Geb (Geba); Nut, Nut (Nut); Shu, Szu (Szu); Tefnut, Tefnut (Tefnut); Nun, Nun (Nuna); Atum, Atum (Atuma); Khepri, Chepri (Chepriego); Apep, Apop (Apopa); Mut, Mut (Mut); Khonsu, Chonsu (Chonsu); Nefertem, Nefertem (Nefertema); Imhotep, Imhotep (Imhotepa); Ammit, Ammit (Ammit); Heliopolis, Heliopolis (Heliopolis); Memphis, Memfis (Memfis); Thebes, Teby (Teb); Abydos, Abydos (Abydos); Busiris, Busiris (Busiris); Bubastis, Bubastis (Bubastis); Hermopolis, Hermopolis (Hermopolis); Byblos, Byblos (Byblos). The books print Seb or Keb for Geb, Tem for Atum, Khepera for Khepri, Amit for Ammit, Annu for Heliopolis, Khensu for Khonsu; a page may use the modern form for these without a citation of its own, as with Bellows's "Othin".
 
 **Other figures.** A figure without a page has one main form per language *(assumed)*: in English the form of the highest-ranked English edition that names the figure (so "Cronos", as Evelyn-White prints, not "Cronus"); in Polish the form common in modern Polish.
 
