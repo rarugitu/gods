@@ -47,7 +47,7 @@ Labels the page takes from the data files. They are shared by all pages and are 
 |   | English | Polish |
 |---|---|---|
 | Domain `poetry` | Poetry | Poezja |
-| Domain `eloquence` | Eloquence | Wymowa |
+| Domain `eloquence` | Eloquence | Krasomówstwo |
 | Heading over relatives of kind `parent` | Parents | Rodzice |
 | Heading over relatives of kind `consort` | Unions | Związki |
 
@@ -111,36 +111,36 @@ Each citation of the page once, as the English and the Polish page print it.
 
 | English | Polish |
 |---|---|
-| Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 26, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, The Fooling of Gylfe 26, przeł. Anderson |
-| *The Poetic Edda (Bellows)*, p. 102 | *Edda poetycka (Bellows)*, p. 102 |
+| Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 26, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, The Fooling of Gylfe 26, przeł. Anderson (ang.) |
+| *The Poetic Edda (Bellows)*, p. 102 | *Edda poetycka (Bellows)*, s. 102 |
 | Snorri Sturluson, *Die jüngere Edda*, Die Dichtersprache 10 (our translation) | Snorri Sturluson, *Die jüngere Edda*, Die Dichtersprache 10 (przekład własny) |
-| *The Younger Edda (Anderson)*, p. 276 | *Edda młodsza (Anderson)*, p. 276 |
-| *Poetic Edda*, Lokasenna 1, trans. Bellows | *Edda poetycka*, Lokasenna 1, przeł. Bellows |
-| *Poetic Edda*, Lokasenna 10–14, trans. Bellows | *Edda poetycka*, Lokasenna 10–14, przeł. Bellows |
-| Snorri Sturluson, *Prose Edda*, Brage's Talk 1, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, Brage's Talk 1, przeł. Anderson |
-| Snorri Sturluson, *Prose Edda*, Brage's Talk 3, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, Brage's Talk 3, przeł. Anderson |
+| *Prose Edda (Anderson)*, p. 276 | *Edda prozaiczna (Anderson)*, s. 276 |
+| *Poetic Edda*, Lokasenna 1, trans. Bellows | *Edda poetycka*, Lokasenna 1, przeł. Bellows (ang.) |
+| *Poetic Edda*, Lokasenna 10–14, trans. Bellows | *Edda poetycka*, Lokasenna 10–14, przeł. Bellows (ang.) |
+| Snorri Sturluson, *Prose Edda*, Brage's Talk 1, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, Brage's Talk 1, przeł. Anderson (ang.) |
+| Snorri Sturluson, *Prose Edda*, Brage's Talk 3, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, Brage's Talk 3, przeł. Anderson (ang.) |
 | Snorri Sturluson, *Die jüngere Edda*, Gylfis Betörung 26 (our translation) | Snorri Sturluson, *Die jüngere Edda*, Gylfis Betörung 26 (przekład własny) |
-| *Poetic Edda*, Grimnismol 44, trans. Bellows | *Edda poetycka*, Grimnismol 44, przeł. Bellows |
-| *The Poetic Edda (Bellows)*, p. 151–152 | *Edda poetycka (Bellows)*, p. 151–152 |
-| *Poetic Edda*, Lokasenna 7–8, trans. Bellows | *Edda poetycka*, Lokasenna 7–8, przeł. Bellows |
-| *Poetic Edda*, Lokasenna 10–11, trans. Bellows | *Edda poetycka*, Lokasenna 10–11, przeł. Bellows |
-| *Poetic Edda*, Lokasenna 12, trans. Bellows | *Edda poetycka*, Lokasenna 12, przeł. Bellows |
-| *Edda (1828)*, p. 58, trans. Lelewel | *Edda (1828)*, p. 58, przeł. Lelewel |
-| *Poetic Edda*, Lokasenna 13, trans. Bellows | *Edda poetycka*, Lokasenna 13, przeł. Bellows |
-| *Poetic Edda*, Lokasenna 14, trans. Bellows | *Edda poetycka*, Lokasenna 14, przeł. Bellows |
-| *Poetic Edda*, Lokasenna 15, trans. Bellows | *Edda poetycka*, Lokasenna 15, przeł. Bellows |
-| *Poetic Edda*, Lokasenna 18, trans. Bellows | *Edda poetycka*, Lokasenna 18, przeł. Bellows |
-| Snorri Sturluson, *Prose Edda*, Brage's Talk 2, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, Brage's Talk 2, przeł. Anderson |
-| Snorri Sturluson, *Prose Edda*, Brage's Talk 5, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, Brage's Talk 5, przeł. Anderson |
-| Snorri Sturluson, *Prose Edda*, Brage's Talk 6, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, Brage's Talk 6, przeł. Anderson |
+| *Poetic Edda*, Grimnismol 44, trans. Bellows | *Edda poetycka*, Grimnismol 44, przeł. Bellows (ang.) |
+| *The Poetic Edda (Bellows)*, pp. 151–152 | *Edda poetycka (Bellows)*, s. 151–152 |
+| *Poetic Edda*, Lokasenna 7–8, trans. Bellows | *Edda poetycka*, Lokasenna 7–8, przeł. Bellows (ang.) |
+| *Poetic Edda*, Lokasenna 10–11, trans. Bellows | *Edda poetycka*, Lokasenna 10–11, przeł. Bellows (ang.) |
+| *Poetic Edda*, Lokasenna 12, trans. Bellows | *Edda poetycka*, Lokasenna 12, przeł. Bellows (ang.) |
+| *Edda (1828)*, p. 58, trans. Lelewel (Polish) | *Edda (1828)*, s. 58, przeł. Lelewel |
+| *Poetic Edda*, Lokasenna 13, trans. Bellows | *Edda poetycka*, Lokasenna 13, przeł. Bellows (ang.) |
+| *Poetic Edda*, Lokasenna 14, trans. Bellows | *Edda poetycka*, Lokasenna 14, przeł. Bellows (ang.) |
+| *Poetic Edda*, Lokasenna 15, trans. Bellows | *Edda poetycka*, Lokasenna 15, przeł. Bellows (ang.) |
+| *Poetic Edda*, Lokasenna 18, trans. Bellows | *Edda poetycka*, Lokasenna 18, przeł. Bellows (ang.) |
+| Snorri Sturluson, *Prose Edda*, Brage's Talk 2, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, Brage's Talk 2, przeł. Anderson (ang.) |
+| Snorri Sturluson, *Prose Edda*, Brage's Talk 5, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, Brage's Talk 5, przeł. Anderson (ang.) |
+| Snorri Sturluson, *Prose Edda*, Brage's Talk 6, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, Brage's Talk 6, przeł. Anderson (ang.) |
 | Snorri Sturluson, *Die jüngere Edda*, Die Dichtersprache 1 (our translation) | Snorri Sturluson, *Die jüngere Edda*, Die Dichtersprache 1 (przekład własny) |
-| Snorri Sturluson, *Prose Edda*, Extracts from the Poetical Diction, p. 169–172, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, Extracts from the Poetical Diction, p. 169–172, przeł. Anderson |
+| Snorri Sturluson, *Prose Edda*, Extracts from the Poetical Diction, pp. 169–172, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, Extracts from the Poetical Diction, s. 169–172, przeł. Anderson (ang.) |
 
 ## <a id="sec-quotes"></a>Quotes shown on the Polish page
 
 #### <a id="quote-1"></a>Quote 1, on [`quarrel-4`](#st-quarrel-4)
 
-*Edda (1828)*, p. 58, przeł. Lelewel<br>source `edda-lelewel` · rank 16 · group A · volume `edda-lelewel-1828` · [scan page 32](https://polona.pl/item-view/c0714438-e2d5-4ea5-9245-1a9cfd27cf70?page=32)
+*Edda (1828)*, s. 58, przeł. Lelewel<br>source `edda-lelewel` · rank 16 · group A · volume `edda-lelewel-1828` · [scan page 32](https://polona.pl/item-view/c0714438-e2d5-4ea5-9245-1a9cfd27cf70?page=32)
 
 Shown **in other words than the library's text has**: modern spelling, a changed name in square brackets, or a recognition error corrected against the page image. The words that differ are bold.
 
@@ -153,7 +153,7 @@ Shown **in other words than the library's text has**: modern spelling, a changed
 
 #### <a id="quote-2"></a>Quote 2, on [`quarrel-7`](#st-quarrel-7)
 
-*Edda poetycka*, Lokasenna 15, przeł. Bellows<br>source `poetic-edda` · rank 14 · group A · volume `poetic-edda` · [scan page 197](https://archive.org/details/poeticedda00edda/page/n196/mode/1up) (printed 157)
+*Edda poetycka*, Lokasenna 15, przeł. Bellows (ang.)<br>source `poetic-edda` · rank 14 · group A · volume `poetic-edda` · [scan page 197](https://archive.org/details/poeticedda00edda/page/n196/mode/1up) (printed 157)
 
 **Our own translation**, marked as ours on the page. The passage as the library has it:
 

@@ -6,7 +6,7 @@ WCAG 2.2, levels A and AA, all 55 success criteria. Reviewed on 2026-12-24 (task
 
 **What was tested.** The draft build of the repository's own pages and the public "coming soon" build, in English and Polish: start page; list of the gods whole, filtered and with nothing that fits; the page of each mythology; a god page in each accent colour (Zeus, Jupiter, Odin); glossary; Sources; About; privacy note; search empty, with results, with none and with its index out of reach; "not found"; the "coming soon" page; the bare address.
 
-**Every page, for the audit before the release (task 6.1).** On 2026-12-25 every rule of axe-core ran on all 107 pages of the draft build, at 320 and 1280 px, together with a search for pages that scroll sideways, pictures that do not load or have no alternative, and targets under 24 px outside running text. Nothing was found. The page of Bragi was still a draft without a picture.
+**Every page, for the audit before the release (task 6.1).** On 2026-12-25 every rule of axe-core ran on all 108 pages of the draft build, at 320 and 1280 px, together with a search for pages that scroll sideways, pictures that do not load or have no alternative, and targets under 24 px outside running text. The search for narrow targets named one note number each on the pages of Janus and Vulcan, which stands between two names on one line and is exempt as a target in a line of text. Nothing else was found.
 
 **How.** The words in the table stand for:
 

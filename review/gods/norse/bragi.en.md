@@ -124,7 +124,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 <strong>Parents: Odin<sup>→ norse/odin</sup></strong>
 
-- *The Younger Edda (Anderson)*, p. 276<br>source `edition-notes` · rank 19 · group B · volume `prose-edda` · [scan page 284](https://archive.org/details/youngereddaalsoc00snoruoft/page/n283/mode/1up) (printed 276)
+- *Prose Edda (Anderson)*, p. 276<br>source `edition-notes` · rank 19 · group B · volume `prose-edda` · [scan page 284](https://archive.org/details/youngereddaalsoc00snoruoft/page/n283/mode/1up) (printed 276)
 
   > a son of Odin; the best of skalds.
 
@@ -402,7 +402,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 192.
 
-- *The Poetic Edda (Bellows)*, p. 151–152<br>source `edition-notes` · rank 19 · group B · volume `poetic-edda` · [scan page 191](https://archive.org/details/poeticedda00edda/page/n190/mode/1up) (printed 151), [scan page 192](https://archive.org/details/poeticedda00edda/page/n191/mode/1up) (printed 152)
+- *The Poetic Edda (Bellows)*, pp. 151–152<br>source `edition-notes` · rank 19 · group B · volume `poetic-edda` · [scan page 191](https://archive.org/details/poeticedda00edda/page/n190/mode/1up) (printed 151), [scan page 192](https://archive.org/details/poeticedda00edda/page/n191/mode/1up) (printed 152)
 
   > Loki’s taunts to the assembled gods and goddesses
 
@@ -474,7 +474,7 @@ This sheet is the record of the check of the **English** text: every statement w
   > And a ring gives Bragi to boot,\
   > That hatred thou makst not among the gods;
 
-- *Edda (1828)*, p. 58, trans. Lelewel<br>source `edda-lelewel` · rank 16 · group A · volume `edda-lelewel-1828` · [scan page 32](https://polona.pl/item-view/c0714438-e2d5-4ea5-9245-1a9cfd27cf70?page=32)
+- *Edda (1828)*, p. 58, trans. Lelewel (Polish)<br>source `edda-lelewel` · rank 16 · group A · volume `edda-lelewel-1828` · [scan page 32](https://polona.pl/item-view/c0714438-e2d5-4ea5-9245-1a9cfd27cf70?page=32)
 
   ⚠️ volume "edda-lelewel-1828" has no recognised text: it is read from the page images
 
@@ -697,7 +697,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 <strong>Later he tells him of the fight between <ins>Thor</ins><sup>→ norse/thor</sup> and the giant Hrungnir.</strong>
 
-- Snorri Sturluson, *Prose Edda*, Extracts from the Poetical Diction, p. 169–172, trans. Anderson<br>source `prose-edda` · rank 15 · group A · volume `prose-edda` · [scan page 177](https://archive.org/details/youngereddaalsoc00snoruoft/page/n176/mode/1up) (printed 169), [scan page 178](https://archive.org/details/youngereddaalsoc00snoruoft/page/n177/mode/1up) (printed 170), [scan page 179](https://archive.org/details/youngereddaalsoc00snoruoft/page/n178/mode/1up) (printed 171), [scan page 180](https://archive.org/details/youngereddaalsoc00snoruoft/page/n179/mode/1up) (printed 172)
+- Snorri Sturluson, *Prose Edda*, Extracts from the Poetical Diction, pp. 169–172, trans. Anderson<br>source `prose-edda` · rank 15 · group A · volume `prose-edda` · [scan page 177](https://archive.org/details/youngereddaalsoc00snoruoft/page/n176/mode/1up) (printed 169), [scan page 178](https://archive.org/details/youngereddaalsoc00snoruoft/page/n177/mode/1up) (printed 170), [scan page 179](https://archive.org/details/youngereddaalsoc00snoruoft/page/n178/mode/1up) (printed 171), [scan page 180](https://archive.org/details/youngereddaalsoc00snoruoft/page/n179/mode/1up) (printed 172)
 
   > Brage told Mger that Thor had gone eastward to crush trolls
 

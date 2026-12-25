@@ -208,7 +208,7 @@ Each batch runs the chain of section 7 for its pages. Glossary entries are draft
 
 | ID | Task | Done when | Size | Status |
 |---|---|---|---|---|
-| 6.1 | **Full audit.** All checks; every page meets the PRD's definition of done; manual accessibility checklist; every image record; every link. `node tools/content/check.ts --release` passes. A fresh agent reads the labels in `content/data/*.yaml` and the interface texts in `src/i18n/*.yaml` in both languages: no stamp and no approval covers them | No open finding | M | doing: labels and interface texts read and corrected, every page tested for accessibility, `--release` finds nothing but Bragi's page, which waits for his picture |
+| 6.1 | **Full audit.** All checks; every page meets the PRD's definition of done; manual accessibility checklist; every image record; every link. `node tools/content/check.ts --release` passes. A fresh agent reads the labels in `content/data/*.yaml` and the interface texts in `src/i18n/*.yaml` in both languages: no stamp and no approval covers them | No open finding | M | done |
 | 6.2 | **Final yes and release.** The owner accepts phase 1 in plain words; nothing goes public before that. The release setting is switched, the 42 pages go public together, and the release is tagged | Gate G6; the public site shows every approved page | S | todo |
 | D1 | **1 January 2027.** The public-domain limits move to 1956 and 1931. Re-check `SOURCES.md` on that day. The owner decided on 2026-12-23 that the moved limits are not used to admit anything new: the list keeps the limits of 1955 and 1930, for safety | The list is re-checked and its status line updated | S | todo |
 
