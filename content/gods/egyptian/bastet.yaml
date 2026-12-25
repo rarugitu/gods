@@ -1,0 +1,756 @@
+id: bastet
+pantheon: egyptian
+type: god
+name:
+  en: Bastet
+original:
+  text: Bast
+  lang: egy-Latn
+otherNames:
+  - text: Bubastis
+    lang: en
+    cites:
+      - source: herodotus
+        passage: "2.137"
+        volume: herodotus-1
+        pages:
+          - 194
+        quotes:
+          - text: Bubastis in the Hellenic tongue is Artemis
+  - text: Ubastet
+    lang: en
+    cites:
+      - source: mueller
+        passage: p. 21
+        volume: mythology-of-all-races-12
+        pages:
+          - 47
+        quotes:
+          - text: of the cat-shaped goddess Ubastet
+  - text: Bastat
+    lang: pl
+    cites:
+      - source: swiecicki
+        passage: p. 207
+        volume: swiecicki
+        pages:
+          - 212
+        quotes:
+          - text: Bastat, o głowie kota
+  - text: Bubastis
+    lang: pl
+    cites:
+      - source: herodot
+        passage: "2.137"
+        volume: herodot
+        pages:
+          - 199
+        quotes:
+          - text: Bubastis zaś w mowie Greków
+domains:
+  - domain: fire
+    cites:
+      - source: book-of-the-dead
+        work: chapters
+        passage: 135 p. 407
+        volume: book-of-the-dead-2
+        pages:
+          - 203
+        quotes:
+          - text: flame of the goddess Bast
+      - source: gods-of-the-egyptians
+        work: vol-1
+        passage: p. 447
+        volume: gods-of-the-egyptians-1
+        pages:
+          - 520
+        quotes:
+          - text: Sekhet and Bast are goddesses of fire
+  - domain: sun
+    cites:
+      - source: gods-of-the-egyptians
+        work: vol-1
+        passage: p. 447
+        volume: gods-of-the-egyptians-1
+        pages:
+          - 520
+        quotes:
+          - text: a personification of
+          - text: a power of the sun which made itself manifest in the form of heat
+  - domain: childbirth
+    cites:
+      - source: gods-of-the-egyptians
+        work: vol-1
+        passage: p. 448
+        volume: gods-of-the-egyptians-1
+        pages:
+          - 521
+        quotes:
+          - text: one of the goddesses of the birth-chamber
+symbols:
+  - id: cat
+    name:
+      en: Cat
+    cites:
+      - source: gods-of-the-egyptians
+        work: vol-2
+        passage: p. 363
+        volume: gods-of-the-egyptians-2
+        pages:
+          - 479
+        quotes:
+          - text: The Cat was sacred to Bast, the goddess of Bubastis
+      - source: mueller
+        passage: p. 150
+        volume: mythology-of-all-races-12
+        pages:
+          - 180
+        quotes:
+          - text: the cat-goddess of Bubastos
+  - id: lioness-head
+    name:
+      en: Head of a lioness
+    cites:
+      - source: gods-of-the-egyptians
+        work: vol-1
+        passage: p. 446
+        volume: gods-of-the-egyptians-1
+        pages:
+          - 519
+        quotes:
+          - text: woman with the head of a cat, but she also has, at times, the head of a lioness
+      - source: mueller
+        passage: p. 150
+        volume: mythology-of-all-races-12
+        pages:
+          - 180
+        quotes:
+          - text: She is often identified with
+          - text: head is frequently that of a lioness
+  - id: sistrum
+    name:
+      en: Sistrum
+    ref: glossary:sistrum
+    cites:
+      - source: gods-of-the-egyptians
+        work: vol-1
+        passage: p. 446
+        volume: gods-of-the-egyptians-1
+        pages:
+          - 519
+        quotes:
+          - text: The goddess Bast is usually represented
+          - text: in her right hand she holds
+          - text: a sistrum
+relatives:
+  - id: ra
+    kind: parent
+    name:
+      en: Ra
+    ref: ra
+    cites:
+      - source: book-of-the-dead-renouf
+        passage: 164 p. 336
+        volume: book-of-the-dead-renouf
+        pages:
+          - 502
+        quotes:
+          - text: Hail, Sekhet, Bast, daughter of Ra, lady of the gods
+      - source: mueller
+        passage: p. 150
+        volume: mythology-of-all-races-12
+        pages:
+          - 180
+        quotes:
+          - text: '"daughter of the sun-god"'
+  - id: nefertem
+    kind: child
+    name:
+      en: Nefertem
+    cites:
+      - source: gods-of-the-egyptians
+        work: vol-1
+        passage: p. 520
+        volume: gods-of-the-egyptians-1
+        pages:
+          - 641
+        quotes:
+          - text: or of Ptah and Bast
+      - source: mueller
+        passage: p. 140
+        volume: mythology-of-all-races-12
+        pages:
+          - 170
+        quotes:
+          - text: Nefer-tem, adored at Memphis
+          - text: as the offspring
+          - text: of Ubastet
+  - id: mihos
+    kind: child
+    name:
+      en: Mi-hos
+    cites:
+      - source: mueller
+        passage: p. 137
+        volume: mythology-of-all-races-12
+        pages:
+          - 167
+        quotes:
+          - text: Mi-hos (inferior reading
+          - text: as the son of the solar deity Re
+          - text: the cat or lioness Ubastet
+  - id: artemis
+    kind: counterpart
+    name:
+      en: Artemis
+    ref: greek/artemis
+    cites:
+      - source: herodotus
+        passage: "2.137"
+        volume: herodotus-1
+        pages:
+          - 194
+        quotes:
+          - text: Bubastis in the Hellenic tongue is Artemis
+      - source: mueller
+        passage: p. 150
+        volume: mythology-of-all-races-12
+        pages:
+          - 180
+        quotes:
+          - text: the Greeks called her Artemis
+  - id: osiris
+    kind: parent
+    name:
+      en: Osiris
+    ref: osiris
+    variant: v-parents
+    cites:
+      - source: herodotus
+        passage: "2.42"
+        volume: herodotus-1
+        pages:
+          - 149
+        quotes:
+          - text: Isis and Osiris (who
+          - text: they say is Dionysos)
+      - source: herodotus
+        passage: "2.156"
+        volume: herodotus-1
+        pages:
+          - 204
+        quotes:
+          - text: Now they say that Apollo and Artemis are children of Dionysos and of Isis
+          - text: in the Egyptian tongue Apollo is Oros, Demeter is Isis, and Artemis is Bubastis
+  - id: isis
+    kind: parent
+    name:
+      en: Isis
+    ref: isis
+    variant: v-parents
+    cites:
+      - source: herodotus
+        passage: "2.156"
+        volume: herodotus-1
+        pages:
+          - 204
+        quotes:
+          - text: Now they say that Apollo and Artemis are children of Dionysos and of Isis
+          - text: in the Egyptian tongue Apollo is Oros, Demeter is Isis, and Artemis is Bubastis
+  - id: horus
+    kind: sibling
+    name:
+      en: Horus
+    ref: horus
+    variant: v-parents
+    cites:
+      - source: herodotus
+        passage: "2.156"
+        volume: herodotus-1
+        pages:
+          - 204
+        quotes:
+          - text: Now they say that Apollo and Artemis are children of Dionysos and of Isis
+          - text: in the Egyptian tongue Apollo is Oros, Demeter is Isis, and Artemis is Bubastis
+image: bastet-statuette-met
+summary:
+  - id: summary-1
+    text:
+      en: Bastet is a goddess with the head of a cat, and at times with the head of a lioness.
+    cites:
+      - source: gods-of-the-egyptians
+        work: vol-1
+        passage: p. 446
+        volume: gods-of-the-egyptians-1
+        pages:
+          - 519
+        quotes:
+          - text: woman with the head of a cat, but she also has, at times, the head of a lioness
+      - source: mueller
+        passage: p. 150
+        volume: mythology-of-all-races-12
+        pages:
+          - 180
+        quotes:
+          - text: the cat-goddess of Bubastos
+  - id: summary-2
+    text:
+      en: Her city was Bubastis in the Egyptian Delta.
+    cites:
+      - source: gods-of-the-egyptians
+        work: vol-1
+        passage: p. 444
+        volume: gods-of-the-egyptians-1
+        pages:
+          - 515
+        quotes:
+          - text: Bast was the goddess par excellence of the eastern part of the
+          - text: the centre of her worship was at Per-Bast
+          - text: Bubastis, the capital of the
+  - id: summary-3
+    text:
+      en: An Egyptian spell calls her the daughter of the sun god [[egyptian/ra|Ra]].
+    cites:
+      - source: book-of-the-dead-renouf
+        passage: 164 p. 336
+        volume: book-of-the-dead-renouf
+        pages:
+          - 502
+        quotes:
+          - text: Hail, Sekhet, Bast, daughter of Ra, lady of the gods
+      - source: mueller
+        passage: p. 150
+        volume: mythology-of-all-races-12
+        pages:
+          - 180
+        quotes:
+          - text: '"daughter of the sun-god"'
+  - id: summary-4
+    text:
+      en: She is closely related to the lioness goddess [[egyptian/sekhmet|Sekhmet]], and both are goddesses of fire.
+    cites:
+      - source: gods-of-the-egyptians
+        work: vol-1
+        passage: p. 447
+        volume: gods-of-the-egyptians-1
+        pages:
+          - 520
+        quotes:
+          - text: both Bast and Sekhet are described as closely connected forms
+          - text: Sekhet and Bast are goddesses of fire
+      - source: mueller
+        passage: p. 146
+        volume: mythology-of-all-races-12
+        pages:
+          - 176
+        quotes:
+          - text: Sekhmet
+          - text: a leontocephalous goddess
+  - id: summary-5
+    text:
+      en: The Greeks called her [[greek/artemis|Artemis]], and the Greek writer Herodotus describes her temple and her great festival.
+    cites:
+      - source: herodotus
+        passage: "2.137"
+        volume: herodotus-1
+        pages:
+          - 194
+        quotes:
+          - text: Bubastis in the Hellenic tongue is Artemis
+      - source: herodotus
+        passage: "2.138"
+        volume: herodotus-1
+        pages:
+          - 194
+        quotes:
+          - text: her temple is ordered thus
+      - source: herodotus
+        passage: "2.59"
+        volume: herodotus-1
+        pages:
+          - 157
+        quotes:
+          - text: the greatest zeal and devotion
+          - text: Bubastis for Artemis
+      - source: mueller
+        passage: p. 150
+        volume: mythology-of-all-races-12
+        pages:
+          - 180
+        quotes:
+          - text: the Greeks called her Artemis
+myths:
+  - id: spells
+    title:
+      en: In the spells
+    claims:
+      - id: spells-1
+        text:
+          en: The *Book of the Dead* has a chapter to be recited when the moon renews itself.
+        cites:
+          - source: book-of-the-dead
+            work: chapters
+            passage: 135 p. 406
+            volume: book-of-the-dead-2
+            pages:
+              - 202
+            quotes:
+              - text: ANOTHER CHAPTER TO BE RECITED WHEN
+              - text: THE MOON RENEWETH ITSELF
+      - id: spells-2
+        text:
+          en: Whoever knows it on earth, the text says, shall not fall headlong in the royal flame of Bastet.
+        cites:
+          - source: book-of-the-dead
+            work: chapters
+            passage: 135 p. 407
+            volume: book-of-the-dead-2
+            pages:
+              - 203
+            quotes:
+              - text: If this chapter be known by him upon earth
+              - text: he shall not fall headlong at the moment of royal
+              - text: flame of the goddess Bast
+      - id: spells-3
+        text:
+          en: In one translation another chapter greets Sekhmet and Bastet together, with the words “daughter of Ra, lady of the gods”.
+        cites:
+          - source: book-of-the-dead-renouf
+            passage: 164 p. 336
+            volume: book-of-the-dead-renouf
+            pages:
+              - 502
+            quotes:
+              - text: Hail, Sekhet, Bast, daughter of Ra, lady of the gods
+      - id: spells-4
+        text:
+          en: In the scholar Budge’s translation the greeting has a single joined name, Sekhet-Bast-Ra.
+        cites:
+          - source: book-of-the-dead
+            work: chapters
+            passage: 164 p. 539
+            volume: book-of-the-dead-3
+            pages:
+              - 27
+            quotes:
+              - text: Homage to thee, O Sekhet-Bast-Ra
+      - id: spells-5
+        text:
+          en: A spell on the Metternich Stele, an Egyptian stone, tells Bastet not to fear, for nothing shall gain power over her.
+        cites:
+          - source: legends-of-the-gods
+            passage: p. 179
+            volume: legends-of-the-gods
+            pages:
+              - 305
+            quotes:
+              - text: fear not, O Bast, the strong of heart
+              - text: nothing shall gain the mastery over thee
+          - source: edition-notes
+            work: legends-of-the-gods
+            passage: p. lxxi
+            volume: legends-of-the-gods
+            pages:
+              - 111
+            quotes:
+              - text: two sides of the Metternich Stele
+          - source: edition-notes
+            work: legends-of-the-gods
+            passage: p. lxxii
+            volume: legends-of-the-gods
+            pages:
+              - 112
+            quotes:
+              - text: spells, which are cut in hieroglyphics on all the parts of the stele
+      - id: spells-6
+        text:
+          en: Then it orders the evil poison to come out of the body of a lion or a cat.
+        cites:
+          - source: legends-of-the-gods
+            passage: p. 179
+            volume: legends-of-the-gods
+            pages:
+              - 305
+            quotes:
+              - text: thou outside, following my speech (or, mouth), O evil
+              - text: poison which is in all the members of the lion
+              - text: (or, cat) which is under the knife
+  - id: nature
+    title:
+      en: Cat and lioness
+    claims:
+      - id: nature-1
+        text:
+          en: Budge writes that the cat was sacred to Bastet and was regarded as her incarnation.
+        cites:
+          - source: gods-of-the-egyptians
+            work: vol-2
+            passage: p. 363
+            volume: gods-of-the-egyptians-2
+            pages:
+              - 479
+            quotes:
+              - text: The Cat was sacred to Bast, the goddess of Bubastis, and was regarded as her incarnation
+      - id: nature-2
+        text:
+          en: Pictures, he adds, usually show her with a cat’s head and a [[glossary:sistrum|sistrum]], a rattle, in her right hand.
+        cites:
+          - source: gods-of-the-egyptians
+            work: vol-1
+            passage: p. 446
+            volume: gods-of-the-egyptians-1
+            pages:
+              - 519
+            quotes:
+              - text: The goddess Bast is usually represented in the form of a woman with the head of a cat
+              - text: in her right hand she holds a sistrum
+          - source: mueller
+            passage: p. 241
+            volume: mythology-of-all-races-12
+            pages:
+              - 275
+            quotes:
+              - text: instrument of Egypt, the sistrum, or
+              - text: rattle
+      - id: nature-3
+        text:
+          en: The scholar Müller explains that she is often identified with Sekhmet, and so she often has the head of a lioness.
+        cites:
+          - source: mueller
+            passage: p. 150
+            volume: mythology-of-all-races-12
+            pages:
+              - 180
+            quotes:
+              - text: She is often identified with
+              - text: Sekhmet
+              - text: head is frequently that of a lioness
+      - id: nature-4
+        text:
+          en: Of the two fire goddesses, Budge writes, Bastet has the milder heat, which makes plants grow and seeds sprout.
+        cites:
+          - source: gods-of-the-egyptians
+            work: vol-1
+            passage: p. 447
+            volume: gods-of-the-egyptians-1
+            pages:
+              - 520
+            quotes:
+              - text: Bast represented the milder heat which at certain periods of the day and year encouraged the growth of vegetation, and the germination of seeds
+              - text: Sekhet and Bast are goddesses of fire
+      - id: nature-5
+        text:
+          en: He also counts her among the goddesses of the birth chamber, with a special influence over pregnant women.
+        cites:
+          - source: gods-of-the-egyptians
+            work: vol-1
+            passage: p. 448
+            volume: gods-of-the-egyptians-1
+            pages:
+              - 521
+            quotes:
+              - text: exercising a special influence over women
+              - text: with child
+              - text: one of the goddesses of the birth-chamber
+      - id: nature-6
+        text:
+          en: Both scholars name Nefertem as her son, but also as the son of Sekhmet.
+        cites:
+          - source: gods-of-the-egyptians
+            work: vol-1
+            passage: p. 520
+            volume: gods-of-the-egyptians-1
+            pages:
+              - 641
+            quotes:
+              - text: who is the son of Ptah and Sekhet, or of Ptah and Pakht, or of Ptah and Bast
+          - source: mueller
+            passage: p. 140
+            volume: mythology-of-all-races-12
+            pages:
+              - 170
+            quotes:
+              - text: Ptah and Sekhmet as their son, while as the offspring
+              - text: of Ubastet
+variants:
+  - id: v-parents
+    of: ra
+    title:
+      en: Child of Isis and Osiris
+    claims:
+      - id: v-parents-1
+        text:
+          en: Herodotus reports that Egyptians made her a child of [[egyptian/osiris|Osiris]] and [[egyptian/isis|Isis]] and a sister of [[egyptian/horus|Horus]].
+        cites:
+          - source: herodotus
+            passage: "2.42"
+            volume: herodotus-1
+            pages:
+              - 149
+            quotes:
+              - text: Isis and Osiris (who
+              - text: they say is Dionysos)
+          - source: herodotus
+            passage: "2.156"
+            volume: herodotus-1
+            pages:
+              - 204
+            quotes:
+              - text: Now they say that Apollo and Artemis are children of Dionysos and of Isis
+              - text: in the Egyptian tongue Apollo is Oros, Demeter is Isis, and Artemis is Bubastis
+sections:
+  - kind: worship
+    claims:
+      - id: worship-1
+        text:
+          en: Herodotus preferred the temple of Bastet at Bubastis to larger and costlier ones.
+        cites:
+          - source: herodotus
+            passage: "2.137"
+            volume: herodotus-1
+            pages:
+              - 194
+            quotes:
+              - text: though there are other temples which are larger and built with more cost, none more than this is a pleasure to the eyes
+                shown:
+                  en: {}
+              - text: Bubastis in the Hellenic tongue is Artemis
+          - source: herodot
+            passage: "2.137"
+            volume: herodot
+            pages:
+              - 199
+            quotes:
+              - text: większe bo inne i bogatsze są bożnice, ale żadna więcćj patrzącemu nie sprawia rozkoszy
+      - id: worship-2
+        text:
+          en: Except at the entrance it was surrounded by water, in channels from the Nile that were shaded by trees.
+        cites:
+          - source: herodotus
+            passage: "2.138"
+            volume: herodotus-1
+            pages:
+              - 194
+            quotes:
+              - text: Except the
+              - text: it is completely surrounded by water
+              - text: channels come in from the Nile
+              - text: each a hundred feet broad and shaded over with trees
+      - id: worship-3
+        text:
+          en: It stood in the middle of the city, which had been raised higher, so that people could look down into it.
+        cites:
+          - source: herodotus
+            passage: "2.138"
+            volume: herodotus-1
+            pages:
+              - 194
+            quotes:
+              - text: This temple is in the middle of the city and is looked down upon from all sides
+              - text: since the city has been banked up to a height
+              - text: it is possible to look down into
+      - id: worship-4
+        text:
+          en: Inside, a grove of very large trees grew round the house that held the image of the goddess.
+        cites:
+          - source: herodotus
+            passage: "2.138"
+            volume: herodotus-1
+            pages:
+              - 194
+            quotes:
+              - text: within it there is a grove of very large trees planted round a large temple-house, within which is the image of the goddess
+      - id: worship-5
+        text:
+          en: One of the [[glossary:pyramid-texts|Pyramid Texts]], which the scholar Breasted translates, says that the dead King Pepi does not defame Bastet.
+        cites:
+          - source: breasted
+            passage: p. 173
+            volume: breasted
+            pages:
+              - 197
+            quotes:
+              - text: the moral status of the dead Pharaoh
+              - text: it is said of the king
+              - text: This Pepi blasphemes not the king
+              - text: Bastet, he does not make merry in the sanctuary
+              - text: Pyr. Ut. 467
+  - kind: festivals
+    claims:
+      - id: festivals-1
+        text:
+          en: Of all their festivals, Herodotus writes, the Egyptians kept the one of Bastet at Bubastis with the greatest zeal.
+        cites:
+          - source: herodotus
+            passage: "2.59"
+            volume: herodotus-1
+            pages:
+              - 157
+            quotes:
+              - text: hold their solemn assemblies
+              - text: the greatest zeal and devotion
+              - text: Bubastis for Artemis
+          - source: herodotus
+            passage: "2.137"
+            volume: herodotus-1
+            pages:
+              - 194
+            quotes:
+              - text: Bubastis in the Hellenic tongue is Artemis
+      - id: festivals-2
+        text:
+          en: Men and women sailed there together in crowded boats; some women shook rattles, some men played the flute, and the rest sang and clapped.
+        cites:
+          - source: herodotus
+            passage: "2.60"
+            volume: herodotus-1
+            pages:
+              - 157
+            quotes:
+              - text: they sail men and women together, and a great multitude of each sex in
+              - text: some of the women have rattles and rattle with them, while some of the men play the flute
+              - text: the rest, both women and men, sing and clap their hands
+      - id: festivals-3
+        text:
+          en: At Bubastis they offered great sacrifices and drank more wine than in all the rest of the year.
+        cites:
+          - source: herodotus
+            passage: "2.60"
+            volume: herodotus-1
+            pages:
+              - 157
+            quotes:
+              - text: Bubastis they hold festival celebrating great sacrifices, and more wine of grapes is consumed upon that festival than during the whole of the rest of the year
+      - id: festivals-4
+        text:
+          en: The people of the place told him that up to 700,000 men and women came, not counting children.
+        cites:
+          - source: herodotus
+            passage: "2.60"
+            volume: herodotus-1
+            pages:
+              - 157
+            quotes:
+              - text: say the natives
+              - text: number of seventy myriads
+              - text: of men and women, besides children
+          - source: edition-notes
+            work: herodotus-1
+            passage: p. 204
+            volume: herodotus-1
+            pages:
+              - 218
+            quotes:
+              - text: 59a. i.e. 700,000
+      - id: festivals-5
+        text:
+          en: According to the Stele of Canopus, an inscribed stone, Budge writes, her chief festivals fell in April and May.
+        cites:
+          - source: gods-of-the-egyptians
+            work: vol-1
+            passage: p. 448
+            volume: gods-of-the-egyptians-1
+            pages:
+              - 521
+            quotes:
+              - text: According to the Stele of Canopus, the chief festivals of the goddess Bubastis were celebrated in the months of April and May

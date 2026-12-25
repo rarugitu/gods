@@ -1,0 +1,775 @@
+id: ptah
+pantheon: egyptian
+type: god
+name:
+  en: Ptah
+original:
+  text: Ptaḥ
+  lang: egy-Latn
+domains:
+  - domain: craft
+    cites:
+      - source: gods-of-the-egyptians
+        work: vol-1
+        passage: p. 501
+        volume: gods-of-the-egyptians-1
+        pages:
+          - 608
+        quotes:
+          - text: and of all workers in metal and stone
+      - source: breasted
+        passage: p. 43
+        volume: breasted
+        pages:
+          - 67
+        quotes:
+          - text: Ptah, the master craftsman of the gods
+  - domain: beginnings
+    cites:
+      - source: breasted
+        passage: p. 45
+        volume: breasted
+        pages:
+          - 69
+        quotes:
+          - text: fashioned all gods, even Atum and his ennead
+          - text: Then Ptah was satisfied, after he had made all things and every divine word.
+      - source: mueller
+        passage: p. 145
+        volume: mythology-of-all-races-12
+        pages:
+          - 175
+        quotes:
+          - text: the creator of the gods and of the world
+  - domain: justice
+    cites:
+      - source: mueller
+        passage: p. 234
+        volume: mythology-of-all-races-12
+        pages:
+          - 268
+        quotes:
+          - text: Ptah, the Lord of Justice, is just to me
+symbols:
+  - id: sceptre
+    name:
+      en: Sceptre
+    cites:
+      - source: gods-of-the-egyptians
+        work: vol-1
+        passage: p. 503
+        volume: gods-of-the-egyptians-1
+        pages:
+          - 612
+        quotes:
+          - text: The commonest form in which Ptah is represented
+          - text: in his hands he holds a sceptre
+      - source: mueller
+        passage: p. 144
+        volume: mythology-of-all-races-12
+        pages:
+          - 174
+        quotes:
+          - text: a sceptre is generally held in both his hands
+  - id: apis
+    name:
+      en: Apis bull
+    ref: glossary:apis
+    cites:
+      - source: gods-of-the-egyptians
+        work: vol-2
+        passage: p. 196
+        volume: gods-of-the-egyptians-2
+        pages:
+          - 280
+        quotes:
+          - text: Apis is said to be " the renewed
+          - text: life of Ptah
+      - source: mueller
+        passage: p. 162
+        volume: mythology-of-all-races-12
+        pages:
+          - 192
+        quotes:
+          - text: He was usually regarded as the embodiment of Ptah, the chief local god
+relatives:
+  - id: sekhmet
+    kind: consort
+    name:
+      en: Sekhmet
+    ref: sekhmet
+    cites:
+      - source: gods-of-the-egyptians
+        work: vol-1
+        passage: p. 514
+        volume: gods-of-the-egyptians-1
+        pages:
+          - 629
+        quotes:
+          - text: The principal female counterpart of Ptah was the goddess
+          - text: at once his sister and wife
+      - source: mueller
+        passage: p. 145
+        volume: mythology-of-all-races-12
+        pages:
+          - 175
+        quotes:
+          - text: Sokhmet and Nefer-tem were
+          - text: associated with him as wife and son
+  - id: sekhmet-sibling
+    kind: sibling
+    name:
+      en: Sekhmet
+    ref: sekhmet
+    cites:
+      - source: gods-of-the-egyptians
+        work: vol-1
+        passage: p. 514
+        volume: gods-of-the-egyptians-1
+        pages:
+          - 629
+        quotes:
+          - text: The principal female counterpart of Ptah was the goddess
+          - text: at once his sister and wife
+  - id: nefertem
+    kind: child
+    name:
+      en: Nefertem
+    cites:
+      - source: gods-of-the-egyptians
+        work: vol-1
+        passage: p. 514
+        volume: gods-of-the-egyptians-1
+        pages:
+          - 629
+        quotes:
+          - text: mother of his son Nefer-Tem
+      - source: mueller
+        passage: p. 145
+        volume: mythology-of-all-races-12
+        pages:
+          - 175
+        quotes:
+          - text: Sokhmet and Nefer-tem were
+          - text: associated with him as wife and son
+  - id: imhotep
+    kind: child
+    name:
+      en: Imhotep
+    cites:
+      - source: legends-of-the-gods
+        passage: p. 123
+        volume: legends-of-the-gods
+        pages:
+          - 249
+        quotes:
+          - text: I-em-hetep,? the son of
+          - text: Ptah of his Southern Wall
+      - source: gods-of-the-egyptians
+        work: vol-1
+        passage: p. 522
+        volume: gods-of-the-egyptians-1
+        pages:
+          - 645
+        quotes:
+          - text: besides Nefer-Tem another son
+          - text: of Ptah called I-em-hetep
+  - id: hephaestus
+    kind: counterpart
+    name:
+      en: Hephaestus
+    ref: greek/hephaestus
+    cites:
+      - source: mueller
+        passage: p. 64
+        volume: mythology-of-all-races-12
+        pages:
+          - 90
+        quotes:
+          - text: Hephaistos" (i.e. Ptah) of Memphis
+      - source: mueller
+        passage: p. 145
+        volume: mythology-of-all-races-12
+        pages:
+          - 175
+        quotes:
+          - text: the Greeks compared him to Hephaistos
+  - id: horus
+    kind: child
+    name:
+      en: Horus
+    ref: horus
+    variant: v-children
+    cites:
+      - source: mueller
+        passage: p. 220
+        volume: mythology-of-all-races-12
+        pages:
+          - 254
+        quotes:
+          - text: a block of stone as a very wonderful specimen
+          - text: Horus and Thout
+          - text: came from Ptah
+  - id: thoth
+    kind: child
+    name:
+      en: Thoth
+    ref: thoth
+    variant: v-children
+    cites:
+      - source: mueller
+        passage: p. 220
+        volume: mythology-of-all-races-12
+        pages:
+          - 254
+        quotes:
+          - text: a block of stone as a very wonderful specimen
+          - text: Horus and Thout
+          - text: came from Ptah
+  - id: amun
+    kind: child
+    name:
+      en: Amun
+    ref: amun
+    variant: v-children
+    cites:
+      - source: gods-of-the-egyptians
+        work: vol-2
+        passage: p. 6
+        volume: gods-of-the-egyptians-2
+        pages:
+          - 28
+        quotes:
+          - text: Homage to thee, 0 Amen-Ra, lord of the thrones of the
+      - source: gods-of-the-egyptians
+        work: vol-2
+        passage: p. 7
+        volume: gods-of-the-egyptians-2
+        pages:
+          - 29
+        quotes:
+          - text: made (i.e., begotten) by Ptah
+image: ptah-statuette-met
+summary:
+  - id: summary-1
+    text:
+      en: Ptah is the god of Memphis and the master craftsman of the gods.
+    cites:
+      - source: breasted
+        passage: p. 43
+        volume: breasted
+        pages:
+          - 67
+        quotes:
+          - text: Ptah, the master craftsman of the gods, whose temple was at Memphis
+      - source: mueller
+        passage: p. 144
+        volume: mythology-of-all-races-12
+        pages:
+          - 174
+        quotes:
+          - text: the god of Memphis
+  - id: summary-2
+    text:
+      en: He is shown as a bearded man in a close-fitting garment, with a sceptre in his hands.
+    cites:
+      - source: gods-of-the-egyptians
+        work: vol-1
+        passage: p. 503
+        volume: gods-of-the-egyptians-1
+        pages:
+          - 612
+        quotes:
+          - text: bearded man with a bald head who is shrouded in a close-fitting
+          - text: in his hands he holds a sceptre
+      - source: mueller
+        passage: p. 144
+        volume: mythology-of-all-races-12
+        pages:
+          - 174
+        quotes:
+          - text: was pictured as a bearded man of unusually light
+          - text: a sceptre is generally held in both his hands
+  - id: summary-3
+    text:
+      en: His priests taught that he made the world by thought and word.
+    cites:
+      - source: breasted
+        passage: p. 43
+        volume: breasted
+        pages:
+          - 67
+        quotes:
+          - text: A mutilated stela in the British Museum
+          - text: It was the priests of Ptah, the master craftsman of the gods, whose temple was at Memphis
+      - source: breasted
+        passage: p. 45
+        volume: breasted
+        pages:
+          - 69
+        quotes:
+          - text: came into existence by the thought of the heart and the commandment of the tongue
+          - text: Then Ptah was satisfied, after he had made all things and every divine word.
+  - id: summary-4
+    text:
+      en: His wife is the lioness goddess [[egyptian/sekhmet|Sekhmet]], and their son is Nefertem.
+    cites:
+      - source: gods-of-the-egyptians
+        work: vol-1
+        passage: p. 514
+        volume: gods-of-the-egyptians-1
+        pages:
+          - 629
+        quotes:
+          - text: The principal female counterpart of Ptah was the goddess
+          - text: at once his sister and wife
+          - text: mother of his son Nefer-Tem
+          - text: a woman with the head of a lioness
+      - source: mueller
+        passage: p. 145
+        volume: mythology-of-all-races-12
+        pages:
+          - 175
+        quotes:
+          - text: Sokhmet and Nefer-tem were
+          - text: associated with him as wife and son
+  - id: summary-5
+    text:
+      en: The Greeks compared him to their smith god, [[greek/hephaestus|Hephaestus]].
+    cites:
+      - source: mueller
+        passage: p. 145
+        volume: mythology-of-all-races-12
+        pages:
+          - 175
+        quotes:
+          - text: the Greeks compared him to Hephaistos
+myths:
+  - id: heart
+    title:
+      en: Heart and tongue
+    claims:
+      - id: heart-1
+        text:
+          en: A damaged stone, whose text the scholar Breasted translates, preserves a teaching of the priests of Ptah; it is no folk tale.
+        cites:
+          - source: breasted
+            passage: p. 43
+            volume: breasted
+            pages:
+              - 67
+            quotes:
+              - text: A mutilated stela in the British Museum
+              - text: It was the priests of Ptah, the master craftsman of the gods, whose temple was at Memphis
+          - source: breasted
+            passage: p. 46
+            volume: breasted
+            pages:
+              - 70
+            quotes:
+              - text: In this document we are far indeed from the simple folk-tales of the origin of the world
+      - id: heart-2
+        text:
+          en: In it Ptah is the heart and tongue of the [[glossary:ennead|ennead]]; by the heart, Breasted explains, the Egyptians meant the mind.
+        cites:
+          - source: breasted
+            passage: p. 44
+            volume: breasted
+            pages:
+              - 68
+            quotes:
+              - text: '"Ptah the Great,"'
+              - text: he is the heart and tongue of the ennead
+              - text: the Egyptian constantly used "heart" as the seat of the mind
+      - id: heart-3
+        text:
+          en: The heart thinks, the tongue commands, and so every divine word comes into being.
+        cites:
+          - source: breasted
+            passage: p. 45
+            volume: breasted
+            pages:
+              - 69
+            quotes:
+              - text: it is the tongue which repeats the thought of the heart
+              - text: Every divine word came into existence by the thought of the heart and the commandment of the tongue
+      - id: heart-4
+        text:
+          en: Even the creator god Atum says that Ptah shaped the gods and that all things came from him.
+        cites:
+          - source: breasted
+            passage: p. 45
+            volume: breasted
+            pages:
+              - 69
+            quotes:
+              - text: "Atum, who created the gods, stated concerning Ptah-Tatenen: 'He is the fashioner of the gods, he, from whom all things went forth"
+          - source: mueller
+            passage: p. 145
+            volume: mythology-of-all-races-12
+            pages:
+              - 175
+            quotes:
+              - text: special capacity of creator he bears the name Ptah-
+              - text: Tatunen
+      - id: heart-5
+        text:
+          en: The god founds the cities and puts the gods into their holy places.
+        cites:
+          - source: breasted
+            passage: p. 45
+            volume: breasted
+            pages:
+              - 69
+            quotes:
+              - text: Then Ptah was satisfied
+          - source: breasted
+            passage: p. 46
+            volume: breasted
+            pages:
+              - 70
+            quotes:
+              - text: He fashioned the gods, he made the cities, he settled the nomes. He installed the gods in their holy places
+      - id: heart-6
+        text:
+          en: When everything is made, Ptah is content.
+        cites:
+          - source: breasted
+            passage: p. 45
+            volume: breasted
+            pages:
+              - 69
+            quotes:
+              - text: Then Ptah was satisfied, after he had made all things and every divine word.
+                shown:
+                  en: {}
+  - id: mice
+    title:
+      en: The king and the mice
+    claims:
+      - id: mice-1
+        text:
+          en: Priests in Egypt told the Greek writer Herodotus of Sethos, a priest of Ptah who became king and slighted the warriors.
+        cites:
+          - source: herodotus
+            passage: "2.141"
+            volume: herodotus-1
+            pages:
+              - 195
+            quotes:
+              - text: After him there came to the throne the priest of
+              - text: Hephaistos, whose name was Sethos
+              - text: neglected and held in no regard the warrior
+          - source: herodotus
+            passage: "2.142"
+            volume: herodotus-1
+            pages:
+              - 196
+            quotes:
+              - text: the Egyptians and the priests were they who made the report
+          - source: mueller
+            passage: p. 145
+            volume: mythology-of-all-races-12
+            pages:
+              - 175
+            quotes:
+              - text: the Greeks compared him to Hephaistos
+      - id: mice-2
+        text:
+          en: When Sanacharib, king of the Arabians and Assyrians, marches against Egypt, the warriors refuse to help.
+        cites:
+          - source: herodotus
+            passage: "2.141"
+            volume: herodotus-1
+            pages:
+              - 196
+            quotes:
+              - text: Sanacharib king of the Arabians and of the Assyrians marched a great host against Egypt
+              - text: warriors of the Egyptians refused to come to the rescue
+      - id: mice-3
+        text:
+          en: The king laments before the image of Ptah and falls asleep, and the god promises in a dream to send him helpers.
+        cites:
+          - source: herodotus
+            passage: "2.141"
+            volume: herodotus-1
+            pages:
+              - 195
+              - 196
+            quotes:
+              - text: Hephaistos, whose name was Sethos
+                page: 195
+              - text: bewailed to the image of the god
+                page: 196
+              - text: sleep came upon him
+                page: 196
+              - text: he would himself send him
+                page: 196
+          - source: mueller
+            passage: p. 145
+            volume: mythology-of-all-races-12
+            pages:
+              - 175
+            quotes:
+              - text: the Greeks compared him to Hephaistos
+      - id: mice-4
+        text:
+          en: At night field mice eat the enemies’ quivers, their bows and the handles of their shields, and the next day the enemies flee.
+        cites:
+          - source: herodotus
+            passage: "2.141"
+            volume: herodotus-1
+            pages:
+              - 196
+            quotes:
+              - text: there swarmed by night upon their enemies mice of the fields, and ate up their quivers and their bows, and moreover the handles of their shields, so that on the next day they fled
+      - id: mice-5
+        text:
+          en: In the temple of Ptah, Herodotus says, stands a stone statue of the king with a mouse in his hand and an inscription.
+        cites:
+          - source: herodotus
+            passage: "2.141"
+            volume: herodotus-1
+            pages:
+              - 196
+            quotes:
+              - text: this king stands in the temple of Hephaistos in stone, holding upon his hand a mouse
+              - text: Let him who looks upon me learn to fear the gods.
+                shown:
+                  en: {}
+          - source: herodot
+            passage: "2.141"
+            volume: herodot
+            pages:
+              - 201
+            quotes:
+              - text: na mnie pa- trząc niechaj każdy będzie pobożnym
+          - source: mueller
+            passage: p. 145
+            volume: mythology-of-all-races-12
+            pages:
+              - 175
+            quotes:
+              - text: the Greeks compared him to Hephaistos
+  - id: oath
+    title:
+      en: The false oath
+    claims:
+      - id: oath-1
+        text:
+          en: In an Egyptian text, which the scholar Müller translates, a man confesses that he swore falsely by Ptah, the lord of justice.
+        cites:
+          - source: mueller
+            passage: p. 234
+            volume: mythology-of-all-races-12
+            pages:
+              - 268
+            quotes:
+              - text: I am one who swore falsely by Ptah, the Lord of Justice
+      - id: oath-2
+        text:
+          en: Ptah makes him “see darkness in day-time”; the man has gone blind, Müller explains.
+        cites:
+          - source: mueller
+            passage: p. 234
+            volume: mythology-of-all-races-12
+            pages:
+              - 268
+            quotes:
+              - text: A man grew blind, attributed his affliction to perjury
+              - text: He made me see darkness in day-time
+      - id: oath-3
+        text:
+          en: He warns great and small to beware of Ptah, who overlooks no wrong deed.
+        cites:
+          - source: mueller
+            passage: p. 234
+            volume: mythology-of-all-races-12
+            pages:
+              - 268
+            quotes:
+              - text: To the small and to the great.
+              - text: Beware of Ptah, the Lord of Justice!
+              - text: he doth not overlook a (wrong) deed of any man
+      - id: oath-4
+        text:
+          en: Then he begs for mercy, for he has seen that the god is merciful.
+        cites:
+          - source: mueller
+            passage: p. 234
+            volume: mythology-of-all-races-12
+            pages:
+              - 268
+            quotes:
+              - text: Ptah, the Lord of Justice, is just to me
+              - text: Be merciful unto me!
+              - text: I have seen that thou art merciful
+variants:
+  - id: v-children
+    of: nefertem
+    title:
+      en: Other children of Ptah
+    claims:
+      - id: v-children-1
+        text:
+          en: In the stone text, as Müller reads it, the gods [[egyptian/horus|Horus]] and [[egyptian/thoth|Thoth]] came from Ptah.
+        cites:
+          - source: mueller
+            passage: p. 220
+            volume: mythology-of-all-races-12
+            pages:
+              - 254
+            quotes:
+              - text: a block of stone as a very wonderful specimen
+              - text: Horus and Thout
+              - text: came from Ptah
+      - id: v-children-2
+        text:
+          en: A hymn that the scholar Budge translates says that Ptah made [[egyptian/amun|Amun]].
+        cites:
+          - source: gods-of-the-egyptians
+            work: vol-2
+            passage: p. 6
+            volume: gods-of-the-egyptians-2
+            pages:
+              - 28
+            quotes:
+              - text: Homage to thee, 0 Amen-Ra, lord of the thrones of the
+          - source: gods-of-the-egyptians
+            work: vol-2
+            passage: p. 7
+            volume: gods-of-the-egyptians-2
+            pages:
+              - 29
+            quotes:
+              - text: Thou art the beautiful Sekhem who wast
+              - text: made (i.e., begotten) by Ptah
+sections:
+  - kind: worship
+    claims:
+      - id: worship-1
+        text:
+          en: Min, the first king of Egypt, founded the temple of Ptah in Memphis, the priests told Herodotus.
+        cites:
+          - source: herodotus
+            passage: "2.99"
+            volume: herodotus-1
+            pages:
+              - 172
+              - 173
+            quotes:
+              - text: Of Min, who first became king of Egypt, the priests said
+                page: 172
+              - text: city which is now called Memphis
+                page: 173
+              - text: secondly he established in the city the temple of Hephaistos
+                page: 173
+          - source: mueller
+            passage: p. 145
+            volume: mythology-of-all-races-12
+            pages:
+              - 175
+            quotes:
+              - text: the Greeks compared him to Hephaistos
+      - id: worship-2
+        text:
+          en: The high priest there, Müller writes, had the title “chief artificer”, that is, chief craftsman.
+        cites:
+          - source: mueller
+            passage: p. 145
+            volume: mythology-of-all-races-12
+            pages:
+              - 175
+            quotes:
+              - text: high-priest had the title of "chief artificer."
+      - id: worship-3
+        text:
+          en: The [[glossary:apis|Apis bull]] had a court of his own opposite a gateway of this temple, Herodotus writes.
+        cites:
+          - source: herodotus
+            passage: "2.153"
+            volume: herodotus-1
+            pages:
+              - 203
+            quotes:
+              - text: made for Hephaistos that gateway of the temple at Memphis
+              - text: he built a court for Apis, in which Apis is kept when he appears, opposite to the gateway of the temple
+          - source: mueller
+            passage: p. 145
+            volume: mythology-of-all-races-12
+            pages:
+              - 175
+            quotes:
+              - text: the Greeks compared him to Hephaistos
+      - id: worship-4
+        text:
+          en: He was usually regarded as the embodiment of Ptah, Müller writes, and was called “son of Ptah”.
+        cites:
+          - source: mueller
+            passage: p. 162
+            volume: mythology-of-all-races-12
+            pages:
+              - 192
+            quotes:
+              - text: the Apis
+              - text: He was usually regarded as the embodiment of Ptah
+              - text: or "son of Ptah,"
+      - id: worship-5
+        text:
+          en: Imhotep, a famous priest, was later worshipped as a god; an Egyptian legend calls him the son of Ptah.
+        cites:
+          - source: legends-of-the-gods
+            passage: p. 123
+            volume: legends-of-the-gods
+            pages:
+              - 249
+            quotes:
+              - text: the chief Kher-heb priest I-em-hetep,? the son of
+              - text: Ptah of his Southern Wall
+          - source: edition-notes
+            work: legends-of-the-gods
+            passage: p. 122
+            volume: legends-of-the-gods
+            pages:
+              - 248
+            quotes:
+              - text: The famous priest and magician, who was subsequently deified
+  - kind: festivals
+    claims:
+      - id: festivals-1
+        text:
+          en: Once a year, Budge writes, priests marched in procession round the walls of Memphis, usually with the king.
+        cites:
+          - source: gods-of-the-egyptians
+            work: vol-1
+            passage: p. 514
+            volume: gods-of-the-egyptians-1
+            pages:
+              - 629
+            quotes:
+              - text: Once a year the priests of Ptah-Seker-Asar formed a solemn
+              - text: by the king, they marched all round the walls of
+              - text: Memphis
+      - id: festivals-2
+        text:
+          en: They served Ptah-Seker-Asar, a god in whom Ptah was joined with the gods Seker and Osiris.
+        cites:
+          - source: gods-of-the-egyptians
+            work: vol-1
+            passage: p. 507
+            volume: gods-of-the-egyptians-1
+            pages:
+              - 620
+            quotes:
+              - text: Under the name of Ptah-Seker-Asar we find Ptah and
+              - text: united with Osiris to form a remarkable triad
+          - source: gods-of-the-egyptians
+            work: vol-1
+            passage: p. 514
+            volume: gods-of-the-egyptians-1
+            pages:
+              - 629
+            quotes:
+              - text: Once a year the priests of Ptah-Seker-Asar formed a solemn
+notKnown:
+  - otherNames
