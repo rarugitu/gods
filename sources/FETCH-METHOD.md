@@ -337,7 +337,9 @@ Sixteen volumes for the 13 Egyptian books, fetched on 2026-12-25 with the same t
 | `egipt-starozytny` | 4 (the cover): Kraków, Krakowska Spółka Wydawnicza, 1924 |
 | `swiecicki` | 8: Warszawa, drukarnia A. T. Jezierskiego, no year. 9: the censor's permission, Warsaw, 19 February 1901 (old style) |
 
-**Printed numbers.** The numbers that could be read at the head or foot of the pages were compared with the page markers by a script. In 15 volumes they agree, apart from single odd readings. In `diodorus-1` the scan record is one too high from scan page 28 on (its image prints 25, the marker says 26); how far, and what follows from it, is in `passages/checks/diodorus.md`. The passage index gives the numbers that are printed.
+**Printed numbers.** The numbers that could be read at the head or foot of the pages were compared with the page markers by a script. In 15 volumes they agree, apart from single odd readings. In `diodorus-1` the scan record is one too high on scan pages 28 to 73, which print 25 to 70. The passage index gives the numbers that are printed; the markers, and with them `find.ts` and `names.ts`, keep those of the scan record.
+
+**Gap.** Printed page 71 of `diodorus-1` is not in the scan: page 70 breaks off in the reign of Psammeticus, and scan page 74 is page 72 (`passages/checks/diodorus.md`).
 
 **Repeats.** The title page of `golden-ass` is in the scan twice (0 and 5).
 

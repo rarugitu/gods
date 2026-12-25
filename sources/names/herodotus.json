@@ -1,0 +1,350 @@
+{
+  "format": 1,
+  "source": "herodotus",
+  "languages": [
+    "en"
+  ],
+  "note": "Book II in Macaulay's translation. Herodotus names the gods of Egypt mostly by Greek names, in Macaulay's spelling (Dionysos, Hephaistos). The equations he states himself: Osiris is Dionysos (chapters 42 and 144), Isis is Demeter (59 and 156), Oros is Apollo (144 and 156), Bubastis is Artemis (137 and 156), Amun is Zeus (42). He speaks of the gods Hephaistos of Memphis, Hermes, Aphrodite and Helios of Egypt without giving their Egyptian names. He holds back the name of Osiris on purpose where he speaks of his death and burial (chapters 61, 86, 132, 170: \"him whose name I think it impiety to mention\"); those places are not found by any name. The summaries printed in the outer margin stand on the text pages, broken into the lines of the text. Macaulay's notes to the book (scan pp. 216 to 222) are searched as notes. Not listed, because no god of the list is meant: Leto of Buto, Athene of Sais, Ares of Papremis, Heracles, Pan of Mendes.",
+  "volumes": [
+    {
+      "id": "herodotus-1",
+      "content": "notes",
+      "pages": [
+        11,
+        14
+      ],
+      "note": "Macaulay's preface."
+    },
+    {
+      "id": "herodotus-1",
+      "content": "text",
+      "pages": [
+        129,
+        215
+      ],
+      "note": "Book II, with the summaries printed in the outer margin."
+    },
+    {
+      "id": "herodotus-1",
+      "content": "notes",
+      "pages": [
+        216,
+        222
+      ],
+      "note": "Macaulay's notes to Book II."
+    }
+  ],
+  "gods": {
+    "egyptian/ra": {
+      "forms": [
+        {
+          "form": "Helios",
+          "note": "Chapters 59 and 73: the god of Heliopolis, given in brackets beside \"the Sun\". The book does not say Ra."
+        },
+        {
+          "form": "temple of the Sun",
+          "note": "The temple at Heliopolis (chapters 73 and 111)."
+        },
+        {
+          "form": "Sun",
+          "flags": [
+            "ambiguous"
+          ],
+          "tolerant": false,
+          "note": "Mostly the sun in the sky (chapters 24 to 26); the god of Heliopolis in chapters 59, 73 and 111."
+        }
+      ],
+      "sample": {
+        "seed": 0,
+        "drawn": 16,
+        "confirmed": 7,
+        "note": "All hits read. The other nine are the sun in the sky (chapters 24 to 26)."
+      }
+    },
+    "egyptian/osiris": {
+      "forms": [
+        {
+          "form": "Osiris",
+          "note": "Named only in chapters 42, 144 and 156, and in a note."
+        },
+        {
+          "form": "Dionysos",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "Osiris, by chapters 42 and 144; so in 47 and 48 (his feast), 123 and 156. In chapter 29 a god of Meroe in Ethiopia. In chapters 49 and 52, and in parts of 145 and 146, the Greek god or his name in Greece."
+        }
+      ],
+      "known": [
+        {
+          "volume": "herodotus-1",
+          "page": 198,
+          "how": "The page image, read for the summary in the margin, \"The age of certain of the gods\" (chapter 145)."
+        }
+      ],
+      "sample": {
+        "seed": 0,
+        "drawn": 26,
+        "confirmed": 16,
+        "note": "All hits read. Not Osiris: Dionysos worshipped at Meroe (chapter 29) and the Dionysos of the Hellenes."
+      }
+    },
+    "egyptian/isis": {
+      "forms": [
+        {
+          "form": "Isis"
+        },
+        {
+          "form": "Demeter",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "Isis, by chapters 59 and 156; in chapters 122 and 123 the goddess of the world below in Egypt. In chapter 156 once the mother of Artemis in a play of Aeschylus; chapter 171 has the rites that the Hellenes call thesmophoria."
+        }
+      ],
+      "ocr": {
+        "jsis": "Isis"
+      },
+      "known": [
+        {
+          "volume": "herodotus-1",
+          "page": 148,
+          "how": "The page image, read for the summary in the margin, \"Cows are not sacrificed, being sacred to the goddess Isis\" (chapter 41)."
+        }
+      ],
+      "sample": {
+        "seed": 0,
+        "drawn": 19,
+        "confirmed": 17,
+        "note": "All hits read. Not Isis: Demeter in the play of Aeschylus (chapter 156) and the Demeter of the Thesmophoria (chapter 171)."
+      }
+    },
+    "egyptian/horus": {
+      "forms": [
+        {
+          "form": "Oros",
+          "note": "Chapters 144 and 156."
+        },
+        {
+          "form": "Apollo",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "Horus, by chapters 144 and 156; so in 83 (an oracle in Egypt), 155 and 156 (Buto and the floating island). In chapters 159 and 178 the god of the Milesians."
+        }
+      ],
+      "known": [
+        {
+          "volume": "herodotus-1",
+          "page": 198,
+          "how": "The page image, read for the summary in the margin, \"The age of certain of the gods\": the end of chapter 144 above it."
+        }
+      ],
+      "sample": {
+        "seed": 0,
+        "drawn": 11,
+        "confirmed": 9,
+        "note": "All hits read. Not Horus: Apollo of the Milesians (chapters 159 and 178)."
+      }
+    },
+    "egyptian/set": {
+      "forms": [
+        {
+          "form": "Typhon",
+          "note": "Chapters 144 and 156, nowhere else."
+        }
+      ],
+      "known": [
+        {
+          "volume": "herodotus-1",
+          "page": 198,
+          "how": "The page image, read for the summary in the margin, \"The age of certain of the gods\": the end of chapter 144 above it."
+        }
+      ],
+      "sample": {
+        "seed": 0,
+        "drawn": 2,
+        "confirmed": 2,
+        "note": "All hits read."
+      }
+    },
+    "egyptian/nephthys": {
+      "absent": true,
+      "searched": [
+        "Neph",
+        "Nebt"
+      ],
+      "note": "No name of the goddess stands in book II or its notes. Chapters 144 and 156, where Osiris, Isis, Oros and Typhon are named, do not mention her."
+    },
+    "egyptian/anubis": {
+      "absent": true,
+      "searched": [
+        "Anub",
+        "Anpu"
+      ],
+      "note": "No name of the god stands in book II or its notes. The embalming (chapters 86 to 88) is told without him."
+    },
+    "egyptian/thoth": {
+      "forms": [
+        {
+          "form": "Hermes",
+          "flags": [
+            "ambiguous",
+            "unsure"
+          ],
+          "note": "Chapter 138: the temple of Hermes at Bubastis. In chapters 51 and 145 the Greek god. The book does not say that he is Thoth."
+        }
+      ],
+      "sample": {
+        "seed": 0,
+        "drawn": 4,
+        "confirmed": 1,
+        "note": "All hits read. Only the temple of Hermes at Bubastis (chapter 138) can be an Egyptian god; the book does not give his Egyptian name."
+      }
+    },
+    "egyptian/hathor": {
+      "forms": [
+        {
+          "form": "Aphrodite",
+          "flags": [
+            "ambiguous",
+            "unsure"
+          ],
+          "note": "Chapter 41: the temple at Atarbechis, where the bones of the cattle are gathered; chapter 112: the \"foreign Aphrodite\" at Memphis, whom Herodotus takes for Helen, and \"the other temples of Aphrodite\"; chapter 181: the Greek goddess of Kyrene. The book does not say that she is Hathor."
+        }
+      ],
+      "sample": {
+        "seed": 0,
+        "drawn": 6,
+        "confirmed": 2,
+        "note": "All hits read. An Egyptian goddess called Aphrodite: the temple at Atarbechis (chapter 41) and \"the other temples\" of chapter 112. The book never says that she is Hathor."
+      }
+    },
+    "egyptian/ptah": {
+      "forms": [
+        {
+          "form": "Hephaistos",
+          "note": "The god of the great temple at Memphis, wherever he is named in this book. The book does not say Ptah."
+        }
+      ],
+      "known": [
+        {
+          "volume": "herodotus-1",
+          "page": 183,
+          "how": "The page image, read for the summary in the margin, \"Rhampsinitos king, who was richer than all others who came after\" (chapter 121): he built the gateway of the temple."
+        }
+      ],
+      "sample": {
+        "seed": 0,
+        "drawn": 19,
+        "confirmed": 19,
+        "note": "All hits read: the god of the temple at Memphis. The book never gives the name Ptah."
+      }
+    },
+    "egyptian/amun": {
+      "forms": [
+        {
+          "form": "Amun",
+          "note": "Chapter 42: \"the Egyptians call Zeus Amun\"."
+        },
+        {
+          "form": "Ammon",
+          "note": "The oracle in Libya (chapters 18, 32, 55)."
+        },
+        {
+          "form": "Theban Zeus",
+          "note": "Chapters 42 and 54."
+        },
+        {
+          "form": "Zeus",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "Amun, by chapter 42, and in 45, 54 to 57, 74, 83 and 143. In chapter 29 the god of Meroe in Ethiopia. In chapters 7, 13, 116, 136, 146 and 178, and in part of 55 to 57 (Dodona), the Greek god."
+        }
+      ],
+      "known": [
+        {
+          "volume": "herodotus-1",
+          "page": 149,
+          "how": "The page image, read for the summary in the margin, \"The sacrifice of sheep and goats, and especially of the festival of Zeus at Thebes\" (chapter 42)."
+        }
+      ],
+      "sample": {
+        "seed": 0,
+        "drawn": 32,
+        "confirmed": 21,
+        "note": "All hits read. The other eleven are the Greek god."
+      }
+    },
+    "egyptian/sekhmet": {
+      "absent": true,
+      "searched": [
+        "Sekh",
+        "Sechm",
+        "Pasht"
+      ],
+      "note": "No name of the goddess stands in book II or its notes."
+    },
+    "egyptian/bastet": {
+      "forms": [
+        {
+          "form": "Bubastis",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The goddess in chapters 137 and 156; in most places the city (chapters 59, 60, 67, 137, 154, 158, 166 and a note)."
+        },
+        {
+          "form": "Artemis",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "Bubastis, by chapters 137 and 156, and in chapters 59, 83 (an oracle in Egypt) and 155. Once in chapter 156 the daughter of Demeter in a play of Aeschylus."
+        }
+      ],
+      "known": [
+        {
+          "volume": "herodotus-1",
+          "page": 194,
+          "how": "The page image, read for the summary in the margin, \"The temple at Bubastis\" (chapters 137 and 138)."
+        }
+      ],
+      "sample": {
+        "seed": 0,
+        "drawn": 19,
+        "confirmed": 8,
+        "note": "All hits read. Ten are the city Bubastis, one is Artemis in the play of Aeschylus (chapter 156)."
+      }
+    },
+    "egyptian/maat": {
+      "absent": true,
+      "searched": [
+        "Maat"
+      ],
+      "note": "No name of the goddess stands in book II or its notes."
+    }
+  },
+  "probes": [
+    {
+      "volume": "herodotus-1",
+      "page": 148,
+      "result": "Compared with the page image: both names of Isis in the text are marked, one of them as the misreading \"jsis\". \"Isis\" in the marginal summary is lost in the stored text."
+    },
+    {
+      "volume": "herodotus-1",
+      "page": 149,
+      "result": "Compared with the page image: every name is marked. \"Zeus\" in the marginal summary is lost in the stored text."
+    },
+    {
+      "volume": "herodotus-1",
+      "page": 198,
+      "result": "Compared with the page image: every name is marked."
+    },
+    {
+      "volume": "herodotus-1",
+      "page": 204,
+      "result": "Read in full: every name is marked. Leto, the nurse of Apollo, is no god of the map."
+    }
+  ]
+}

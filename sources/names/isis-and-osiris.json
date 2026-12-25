@@ -1,0 +1,500 @@
+{
+  "format": 1,
+  "source": "isis-and-osiris",
+  "languages": [
+    "en"
+  ],
+  "note": "Plutarch in Mead's translation. The book names most of the gods by their Egyptian names (Osiris, Isis, Horus, Nephthys, Anubis) and Seth almost always Typhon; Thoth is Hermes. It gives many equations with Greek gods, each in one or two places only: Osiris is Dionysus (chapters 13, 28, 34, 35), Sarapis and Pluto (28, 61, 78); Isis is Athena (9, 62) and Persephassa (27); the elder Horus is Apollo (12, 54, 61); Nephthys is Aphrodite and Victory (12); Ammon is Zeus (9). The Greek names also stand for the Greek gods, so they are flagged. Mead's footnotes stand on the pages of the text and are searched with it: a hit in a note is Mead speaking, often on Gnostic and Coptic matters, not Plutarch. The running head of every right-hand page prints THE MYSTERIES OF ISIS AND OSIRIS and that of every left-hand page THRICE-GREATEST HERMES: about 52 hits each for Osiris and Isis, and 53 for Hermes, are only this head. Mead's own foreword (scan pp. 277 to 282), his afterword (389 to 390) and the rest of the volume are not part of the source and are not searched.",
+  "volumes": [
+    {
+      "id": "thrice-greatest-hermes-1",
+      "content": "text",
+      "pages": [
+        283,
+        388
+      ],
+      "note": "The treatise, with Mead's sub-headings and his footnotes at the foot of the pages."
+    }
+  ],
+  "gods": {
+    "egyptian/ra": {
+      "forms": [
+        {
+          "form": "Helios",
+          "note": "Named twice in chapter 12: the god who curses Rhea, and the father of Osiris and Aroueris. The book does not say Ra."
+        },
+        {
+          "form": "Ra",
+          "tolerant": false,
+          "note": "Only in Mead's footnotes."
+        },
+        {
+          "form": "Sun",
+          "flags": [
+            "ambiguous"
+          ],
+          "tolerant": false,
+          "note": "The sun in the sky, on almost every page about astronomy, more often than the god; chapter 36 names him brother of Apophis, chapter 52 has the offerings to him. The city Heliopolis is \"Sun-city\" (chapters 6, 33)."
+        }
+      ],
+      "known": [
+        {
+          "volume": "thrice-greatest-hermes-1",
+          "page": 302,
+          "how": "Mead's sub-heading \"THE MYSTERY-MYTH\" over chapter 12 and its next pages: the five days on which the gods were born."
+        }
+      ],
+      "sample": {
+        "seed": 0,
+        "drawn": 36,
+        "confirmed": 12,
+        "note": "All hits read. The god: Ra (note), Helios twice, and the Sun on scan pages 290 (note), 300, 327, 335 (brother of Apophis), 353 (twice) and 354 (three times: the offerings). The others are the sun in the sky, the city, or a quotation."
+      }
+    },
+    "egyptian/osiris": {
+      "forms": [
+        {
+          "form": "Osiris",
+          "note": "Also in the running head of every right-hand page."
+        },
+        {
+          "form": "Asar",
+          "note": "Only in Mead's footnotes: the Egyptian form of the name."
+        },
+        {
+          "form": "Omphis",
+          "kind": "epithet",
+          "note": "Chapter 42: \"the other name of the God\", translated Benefactor."
+        },
+        {
+          "form": "Arsaphes",
+          "kind": "epithet",
+          "note": "Chapter 37: Osiris is called so by some writers."
+        },
+        {
+          "form": "Sarapis",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "Chapters 27 to 29, 37 and 61: one god with Osiris, or Pluto, or the coffin of Apis; the chapters weigh these views against one another. Once spelled Serapis, in a footnote (scan p. 326)."
+        },
+        {
+          "form": "Dionysus",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "Chapters 13, 28, 34 and 35 say that Osiris is Dionysus; chapters 36 and 37 tell more of the two. Elsewhere the Greek god."
+        },
+        {
+          "form": "Pluto",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "Chapter 78: the god called Hades and Pluto among the Greeks is Osiris; chapters 27 and 28: Sarapis is Pluto."
+        }
+      ],
+      "known": [
+        {
+          "volume": "thrice-greatest-hermes-1",
+          "page": 302,
+          "how": "Mead's sub-heading \"THE MYSTERY-MYTH\" over chapter 12 and its next pages: the five days on which the gods were born."
+        },
+        {
+          "volume": "thrice-greatest-hermes-1",
+          "page": 332,
+          "how": "Mead's sub-heading \"CONCERNING OSIRIS AND DIONYSUS\" (chapter 35)."
+        }
+      ],
+      "sample": {
+        "seed": 7,
+        "drawn": 8,
+        "confirmed": 8,
+        "note": "One of the eight is a running head."
+      }
+    },
+    "egyptian/isis": {
+      "forms": [
+        {
+          "form": "Isis",
+          "note": "Also in the running head of every right-hand page."
+        },
+        {
+          "form": "Ast",
+          "tolerant": false,
+          "note": "Only in Mead's footnotes: the Egyptian form of the name."
+        },
+        {
+          "form": "Muth",
+          "kind": "epithet",
+          "note": "Chapter 56: a title of Isis, \"Mother\"."
+        },
+        {
+          "form": "Methyer",
+          "kind": "epithet",
+          "note": "Chapter 56: a title of Isis."
+        },
+        {
+          "form": "Athyri",
+          "kind": "epithet",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "Chapter 56: a title of Isis, \"Cosmic House of Horus\"; Mead's note takes it for Hathor."
+        },
+        {
+          "form": "Athena",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "Chapters 9 and 62: the goddess of Sais is Isis, and the Egyptians often call Isis Athena. Elsewhere the Greek goddess."
+        },
+        {
+          "form": "Persephassa",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "Chapter 27: Isis is Persephassa."
+        }
+      ],
+      "known": [
+        {
+          "volume": "thrice-greatest-hermes-1",
+          "page": 302,
+          "how": "Mead's sub-heading \"THE MYSTERY-MYTH\" over chapter 12 and its next pages: the five days on which the gods were born."
+        }
+      ],
+      "sample": {
+        "seed": 7,
+        "drawn": 8,
+        "confirmed": 8,
+        "note": "Two of the eight are running heads."
+      }
+    },
+    "egyptian/horus": {
+      "forms": [
+        {
+          "form": "Horus"
+        },
+        {
+          "form": "Aroueris",
+          "note": "Chapter 12: the elder Horus."
+        },
+        {
+          "form": "Harpocrates",
+          "note": "Chapters 19, 65 and 68: the son of Isis and Osiris, born after the death of Osiris and weak in his limbs. A footnote calls him Horus the Younger."
+        },
+        {
+          "form": "Heru",
+          "note": "Only in Mead's footnotes, alone and in Heru-ur, Heru-p-khart, Heru-em-Anpu."
+        },
+        {
+          "form": "Min",
+          "kind": "epithet",
+          "flags": [
+            "ambiguous"
+          ],
+          "tolerant": false,
+          "note": "Chapter 56: \"they usually call Horus also Min\"; and Mead's note."
+        },
+        {
+          "form": "Apollo",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "Chapters 12, 54 and 61: Horus is Apollo among the Greeks. Elsewhere the Greek god."
+        }
+      ],
+      "ocr": {
+        "Horns": "Horus"
+      },
+      "known": [
+        {
+          "volume": "thrice-greatest-hermes-1",
+          "page": 302,
+          "how": "Mead's sub-heading \"THE MYSTERY-MYTH\" over chapter 12 and its next pages: the five days on which the gods were born."
+        }
+      ],
+      "sample": {
+        "seed": 7,
+        "drawn": 8,
+        "confirmed": 8
+      }
+    },
+    "egyptian/set": {
+      "forms": [
+        {
+          "form": "Typhon",
+          "note": "The usual name of the god throughout."
+        },
+        {
+          "form": "Seth",
+          "note": "Chapters 41, 49 and 62: the Egyptian name of Typhon."
+        },
+        {
+          "form": "Bebon",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "Chapters 49 and 62: a name of Typhon, or of one of his companions."
+        },
+        {
+          "form": "Smu",
+          "note": "Chapter 62: a name of Typhon."
+        },
+        {
+          "form": "Bebi",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "Only in Mead's footnote: the Egyptian form of Bebon."
+        }
+      ],
+      "ocr": {
+        "TyphSn": "Typhon"
+      },
+      "known": [
+        {
+          "volume": "thrice-greatest-hermes-1",
+          "page": 302,
+          "how": "Mead's sub-heading \"THE MYSTERY-MYTH\" over chapter 12 and its next pages: the five days on which the gods were born."
+        }
+      ],
+      "sample": {
+        "seed": 7,
+        "drawn": 8,
+        "confirmed": 8
+      }
+    },
+    "egyptian/nephthys": {
+      "forms": [
+        {
+          "form": "Nephthys"
+        },
+        {
+          "form": "Aphrodite",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "Chapter 12: Nephthys is named End and Aphrodite. Elsewhere the Greek goddess."
+        },
+        {
+          "form": "Victory",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "Chapter 12: some call Nephthys Victory."
+        },
+        {
+          "form": "End",
+          "kind": "epithet",
+          "flags": [
+            "ambiguous"
+          ],
+          "tolerant": false,
+          "note": "Chapters 12 and 59: a name of Nephthys."
+        }
+      ],
+      "ocr": {
+        "Nephthya": "Nephthys"
+      },
+      "known": [
+        {
+          "volume": "thrice-greatest-hermes-1",
+          "page": 302,
+          "how": "Mead's sub-heading \"THE MYSTERY-MYTH\" over chapter 12 and its next pages: the five days on which the gods were born."
+        }
+      ],
+      "sample": {
+        "seed": 0,
+        "drawn": 27,
+        "confirmed": 21,
+        "note": "All hits read. Not the goddess: Aphrodite on scan pages 327, 349, 372 (twice), 374 and 381."
+      }
+    },
+    "egyptian/anubis": {
+      "forms": [
+        {
+          "form": "Anubis"
+        },
+        {
+          "form": "Hermanubis",
+          "note": "Chapter 61."
+        },
+        {
+          "form": "Anpu",
+          "note": "Only in Mead's footnote."
+        }
+      ],
+      "known": [
+        {
+          "volume": "thrice-greatest-hermes-1",
+          "page": 306,
+          "how": "The finding of the babe exposed by Nephthys, in the pages after the sub-heading \"THE MYSTERY-MYTH\" (chapter 14)."
+        }
+      ],
+      "sample": {
+        "seed": 0,
+        "drawn": 15,
+        "confirmed": 15,
+        "note": "All hits read."
+      }
+    },
+    "egyptian/thoth": {
+      "forms": [
+        {
+          "form": "Hermes",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The name the book uses for the Egyptian god (chapters 3, 11, 12, 19, 22, 41, 54, 55, 61, 68). The book never says that Hermes is Thoth. The running head THRICE-GREATEST HERMES stands on every left-hand page, and \"Hermes-city\" is a town (chapters 3 and 50): most hits are the head."
+        },
+        {
+          "form": "Thoth",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "Only in Mead's footnotes, as the Coptic name of a month."
+        }
+      ],
+      "known": [
+        {
+          "volume": "thrice-greatest-hermes-1",
+          "page": 302,
+          "how": "Mead's sub-heading \"THE MYSTERY-MYTH\" over chapter 12 and its next pages: the five days on which the gods were born."
+        }
+      ],
+      "sample": {
+        "seed": 0,
+        "drawn": 74,
+        "confirmed": 17,
+        "note": "All hits read. The god stands on scan pages 285 (four), 299, 300, 302, 313 (two), 317 (two), 341, 356 (two), 357, 364 and 371. The others are the head \"THRICE-GREATEST HERMES\" of the left-hand pages, the city (285, 351) and the month Thoth in two notes (292, 370)."
+      }
+    },
+    "egyptian/hathor": {
+      "forms": [
+        {
+          "form": "Hathor",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "Only in Mead's footnotes: three times the Coptic name of the month Athyr, once the goddess (scan p. 359, on the title Athyri)."
+        },
+        {
+          "form": "Athyri",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "Chapter 56, as a title of Isis: \"Cosmic House of Horus\". Mead's note: probably Hathor. The month is spelled Athyr or Athur and is not listed."
+        }
+      ],
+      "sample": {
+        "seed": 0,
+        "drawn": 5,
+        "confirmed": 2,
+        "note": "All hits read. The goddess: Athyri and Mead's note on it, scan page 359. The other three are the Coptic name of the month."
+      }
+    },
+    "egyptian/ptah": {
+      "absent": true,
+      "searched": [
+        "Ptah",
+        "Phtha",
+        "Phtah",
+        "Vulc",
+        "Hephais",
+        "Hephaes"
+      ],
+      "otherWords": [
+        {
+          "word": "Hephaestus",
+          "note": "Chapter 66: \"those who say that Dionysus is wine and Hephaestus flame\", a Greek allegory, not a god of Egypt."
+        }
+      ],
+      "note": "No name of the god stands in the treatise or its notes."
+    },
+    "egyptian/amun": {
+      "forms": [
+        {
+          "form": "Amoun",
+          "note": "Chapter 9."
+        },
+        {
+          "form": "Ammon",
+          "note": "Chapters 9 and 40."
+        },
+        {
+          "form": "Amen",
+          "note": "Only in Mead's footnotes."
+        },
+        {
+          "form": "Zeus",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "Chapter 9: most think that Amoun is the proper name of Zeus with the Egyptians; chapter 40: Ammon [Zeus]. The Egyptians tell of Zeus in chapters 36 (the war of Apophis) and 62 (the legs grown together), without the name Amoun. Elsewhere the Greek god."
+        }
+      ],
+      "known": [
+        {
+          "volume": "thrice-greatest-hermes-1",
+          "page": 295,
+          "how": "Mead's sub-heading \"THE MEANING OF AMOUN\" (chapter 9), seen on the page image."
+        }
+      ],
+      "sample": {
+        "seed": 0,
+        "drawn": 29,
+        "confirmed": 14,
+        "note": "All hits read. The seven sure ones, and Zeus on scan pages 295, 335 (four), 340 and 365. The other fifteen are the Greek god."
+      }
+    },
+    "egyptian/sekhmet": {
+      "absent": true,
+      "searched": [
+        "Sekh",
+        "Sechm",
+        "Sakh",
+        "Sachm",
+        "Pasht",
+        "Pacht"
+      ],
+      "note": "Not named. Chapter 38 speaks of the honour paid to the lion, without a goddess."
+    },
+    "egyptian/bastet": {
+      "absent": true,
+      "searched": [
+        "Bast",
+        "Bubast",
+        "Pasht",
+        "Pacht"
+      ],
+      "note": "Not named. Chapter 63 speaks of the cat on the sistrum as a sign of the moon, without a goddess."
+    },
+    "egyptian/maat": {
+      "forms": [
+        {
+          "form": "Maat",
+          "note": "Once, in Mead's footnote to chapter 3 on the title Righteousness or Justice that Isis bears in Hermes-city. Plutarch's text does not name the goddess."
+        }
+      ],
+      "sample": {
+        "seed": 0,
+        "drawn": 1,
+        "confirmed": 1,
+        "note": "The only hit, in Mead's note on \"Righteousness\" (chapter 3)."
+      }
+    }
+  },
+  "probes": [
+    {
+      "volume": "thrice-greatest-hermes-1",
+      "page": 302,
+      "result": "Read in full: every name of a god of the map is marked."
+    },
+    {
+      "volume": "thrice-greatest-hermes-1",
+      "page": 364,
+      "result": "Read in full: every name of a god of the map is marked."
+    }
+  ]
+}

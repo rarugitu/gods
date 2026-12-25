@@ -1,0 +1,277 @@
+{
+  "format": 1,
+  "source": "golden-ass",
+  "languages": [
+    "en"
+  ],
+  "note": "Book XI in Adlington's translation of 1566, corrected by Gaselee. Only three of the fourteen gods are named in it: Isis, Osiris and Anubis. Isis is seldom named: the text says \"the goddess\", \"the sovereign goddess\", \"queen of heaven\", so the whole book must be read for her, not only the hits. Chapter 5 is the one place where she gives the names under which the peoples worship her (mother of the gods, Minerva, Venus, Diana, Proserpine, Ceres, Juno, Bellona, Hecate, Rhamnusia) and her true name, Queen Isis; in chapter 2 Lucius prays to the queen of heaven as Ceres, Venus, the sister of Phoebus or Proserpine. Sarapis (chapter 9) is not equated with Osiris. A priest of Isis is named Mithras: he is not the god. The Latin pages are not searched. The index of names (scan pp. 625 to 636) covers all eleven books and is not searched.",
+  "volumes": [
+    {
+      "id": "golden-ass",
+      "content": "notes",
+      "pages": [
+        9,
+        28
+      ],
+      "note": "Gaselee's introduction and bibliography; Adlington's address to the reader, his life of Apuleius and the preface."
+    },
+    {
+      "id": "golden-ass",
+      "content": "text",
+      "pages": [
+        566,
+        623
+      ],
+      "note": "Book XI: the translation with its footnotes on the odd pages; the Latin on the even pages is not searched."
+    }
+  ],
+  "gods": {
+    "egyptian/ra": {
+      "absent": true,
+      "searched": [
+        "Helio",
+        "Phre",
+        "Sol"
+      ],
+      "note": "Not named. The sun is seen shining at midnight in the initiation (chapter 23), but not called a god."
+    },
+    "egyptian/osiris": {
+      "forms": [
+        {
+          "form": "Osiris",
+          "note": "Chapters 27, 28 and 30; also in the running title of Plutarch's treatise in a footnote (\"De Iside et Osiride\")."
+        },
+        {
+          "form": "father of all the gods",
+          "kind": "epithet",
+          "note": "Chapter 27: \"the sovereign father of all the gods\"."
+        }
+      ],
+      "known": [
+        {
+          "volume": "golden-ass",
+          "page": 615,
+          "how": "The index of names (scan page 632), \"Osiris, initiation into his mysteries, 587 seq.\": printed page 587."
+        }
+      ],
+      "sample": {
+        "seed": 0,
+        "drawn": 5,
+        "confirmed": 5,
+        "note": "All hits read."
+      }
+    },
+    "egyptian/isis": {
+      "forms": [
+        {
+          "form": "Isis"
+        },
+        {
+          "form": "queen of heaven",
+          "kind": "epithet",
+          "note": "Chapter 2: the opening of the prayer."
+        },
+        {
+          "form": "Mother of the gods",
+          "kind": "epithet",
+          "note": "Chapter 5: the name among the Phrygians."
+        },
+        {
+          "form": "Ceres",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "Chapter 5: a name of Isis among other peoples; chapter 2: one of the names in the prayer to the queen of heaven."
+        },
+        {
+          "form": "Venus",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "Chapter 5: a name of Isis among other peoples; chapter 2: one of the names in the prayer to the queen of heaven."
+        },
+        {
+          "form": "Proserpine",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "Chapter 5: a name of Isis among other peoples; chapter 2: one of the names in the prayer, and there also the daughter of Ceres. In chapter 23 \"the gates of Proserpine\" are the way to the dead."
+        },
+        {
+          "form": "Minerva",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "Chapter 5: a name of Isis among other peoples."
+        },
+        {
+          "form": "Diana",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "Chapter 5: a name of Isis among other peoples (the footnote that names her stands on a Latin page)."
+        },
+        {
+          "form": "Juno",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "Chapter 5: a name of Isis among other peoples."
+        },
+        {
+          "form": "Bellona",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "Chapter 5: a name of Isis among other peoples."
+        },
+        {
+          "form": "Hecate",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "Chapter 5: a name of Isis among other peoples."
+        }
+      ],
+      "ocr": {
+        "Tsis": "Isis"
+      },
+      "known": [
+        {
+          "volume": "golden-ass",
+          "page": 575,
+          "how": "The page image of the speech in which the goddess tells her names (chapter 5), read in full."
+        }
+      ],
+      "sample": {
+        "seed": 0,
+        "drawn": 21,
+        "confirmed": 19,
+        "note": "All hits read. Not Isis: Proserpine as the daughter of Ceres on scan page 569, and \"the gates of Proserpine\", the world of the dead, on 609."
+      }
+    },
+    "egyptian/horus": {
+      "absent": true,
+      "searched": [
+        "Hor",
+        "Harpocr",
+        "Orus",
+        "Apoll"
+      ],
+      "note": "The word beginnings were searched in the text and the notes, and book XI was read through: the god is not named."
+    },
+    "egyptian/set": {
+      "absent": true,
+      "searched": [
+        "Typh",
+        "Seth"
+      ],
+      "note": "Not named in the text or the notes; book XI was read through."
+    },
+    "egyptian/nephthys": {
+      "absent": true,
+      "searched": [
+        "Neph"
+      ],
+      "note": "Not named in the text or the notes; book XI was read through."
+    },
+    "egyptian/anubis": {
+      "forms": [
+        {
+          "form": "Anubis",
+          "note": "Chapter 11: in the procession, with the head of a dog and the wand of Mercury."
+        }
+      ],
+      "sample": {
+        "seed": 0,
+        "drawn": 1,
+        "confirmed": 1,
+        "note": "The only hit."
+      }
+    },
+    "egyptian/thoth": {
+      "absent": true,
+      "searched": [
+        "Thoth",
+        "Theut",
+        "Herm",
+        "Merc"
+      ],
+      "otherWords": [
+        {
+          "word": "Mercury",
+          "note": "Chapter 10: the rod Caduceus of Mercury, carried in the procession."
+        },
+        {
+          "word": "Hermagoras",
+          "note": "In the life of Apuleius: the title of one of his lost books."
+        },
+        {
+          "word": "Herma",
+          "note": "The first half of \"Hermagoras\", cut at the end of a line."
+        }
+      ],
+      "note": "Not named. Only the rod of Mercury is mentioned (chapter 10); no god of writing appears."
+    },
+    "egyptian/hathor": {
+      "absent": true,
+      "searched": [
+        "Hath",
+        "Athyr"
+      ],
+      "note": "Not named. The cow in the procession (chapter 11) stands for Isis, \"the great goddess\"."
+    },
+    "egyptian/ptah": {
+      "absent": true,
+      "searched": [
+        "Ptah",
+        "Phtha",
+        "Vulc",
+        "Hephaes"
+      ],
+      "note": "Not named in the text or the notes; book XI was read through."
+    },
+    "egyptian/amun": {
+      "absent": true,
+      "searched": [
+        "Ammon",
+        "Amun",
+        "Amoun",
+        "Jupiter"
+      ],
+      "note": "Not named in the text or the notes; book XI was read through."
+    },
+    "egyptian/sekhmet": {
+      "absent": true,
+      "searched": [
+        "Sekh",
+        "Sechm"
+      ],
+      "note": "Not named in the text or the notes; book XI was read through."
+    },
+    "egyptian/bastet": {
+      "absent": true,
+      "searched": [
+        "Bast",
+        "Bubast"
+      ],
+      "note": "Not named in the text or the notes; book XI was read through."
+    },
+    "egyptian/maat": {
+      "absent": true,
+      "searched": [
+        "Maat",
+        "Truth",
+        "Justice"
+      ],
+      "note": "Not named. The left hand carried as \"a token of equity\" (chapter 10) is a sign, not a goddess."
+    }
+  },
+  "probes": [
+    {
+      "volume": "golden-ass",
+      "page": 575,
+      "result": "Read in full: every name of the goddess is marked but \"Rhamnusia\", which the note under the page gives to Nemesis and which the map leaves out."
+    }
+  ]
+}

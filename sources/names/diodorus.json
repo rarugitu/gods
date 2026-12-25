@@ -1,0 +1,391 @@
+{
+  "format": 1,
+  "source": "diodorus",
+  "languages": [
+    "en"
+  ],
+  "note": "Book I in Booth's translation. Booth gives the gods Roman names: Sol, Vulcan, Jupiter (Ammon), Juno, Mercury (also Hermes), Ceres, Bacchus, Venus. The book states its equations itself: Osiris is Bacchus or Dionysius and Isis Ceres (printed p. 22), Osiris is called Serapis, Dionysius, Pluto, Ammon, Jupiter and Pan, and Isis Ceres, Thesmophorus, Luna and Juno (p. 31), Orus is Apollo (p. 32), Jupiter is Ammon (p. 21, p. 23). The recognised text is poor, above all in the arguments of the chapters, in the notes and in the first three chapters; names are misread often (\"Orisis\", \"Chiris\", \"andlsis\"); not found by the search are \"bis\" for Isis and \"U/onysius\" for Dionysius (printed p. 31), \"T^plMNi\" for Typhon (p. 88) and \"Ms\" for Isis (the argument of chapter I, p. 15). The page images are clear: read a quote there. The printed page that the tools show with a hit is the label of the scan library, which is one too high on scan pages 28 to 73; the page to cite is the one of the passage index (`passages.ts resolve`), and so are all printed pages in this file. Printed page 71 is not in the scan.",
+  "volumes": [
+    {
+      "id": "diodorus-1",
+      "content": "notes",
+      "pages": [
+        6,
+        9
+      ],
+      "note": "Booth's address to the reader."
+    },
+    {
+      "id": "diodorus-1",
+      "content": "text",
+      "pages": [
+        18,
+        100
+      ],
+      "note": "Book I, with Booth's few footnotes."
+    }
+  ],
+  "gods": {
+    "egyptian/ra": {
+      "forms": [
+        {
+          "form": "Sol",
+          "note": "The first king of Egypt, named after the celestial planet, and one of the gods who built cities (printed pp. 21, 32). The sun as a god is Osiris in this book (p. 19)."
+        },
+        {
+          "form": "god of Heliopolis",
+          "kind": "epithet",
+          "note": "Printed p. 63: the god to whom the king vowed the obelisks."
+        }
+      ],
+      "known": [
+        {
+          "volume": "diodorus-1",
+          "page": 24,
+          "how": "The argument of Booth's chapter I at the head of the page, read on the image, names the gods that reigned in Egypt: scan page 24 tells of them."
+        }
+      ],
+      "sample": {
+        "seed": 0,
+        "drawn": 7,
+        "confirmed": 6,
+        "note": "All hits read. One is the planet."
+      }
+    },
+    "egyptian/osiris": {
+      "forms": [
+        {
+          "form": "Osiris"
+        },
+        {
+          "form": "Bacchus",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "Osiris, by printed pp. 22 and 29. In pp. 95 and 96 the Greek god and his rites."
+        },
+        {
+          "form": "Dionysius",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "Osiris, by printed pp. 19, 23, 29, 30 and 31. On p. 50 \"Dionygius\" is the byname of a Ptolemy."
+        },
+        {
+          "form": "Serapis",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "Printed p. 31: a name of Osiris; others say that Serapis is Pluto."
+        },
+        {
+          "form": "Pluto",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "Printed p. 31: a name of Osiris, or of Serapis."
+        }
+      ],
+      "ocr": {
+        "Orisis": "Osiris",
+        "Chiris": "Osiris",
+        "Bacehosy": "Bacchus",
+        "Dionysins": "Dionysius",
+        "GredksDionysius": "Dionysius"
+      },
+      "known": [
+        {
+          "volume": "diodorus-1",
+          "page": 28,
+          "how": "The argument of Booth's chapter II, read on the image of the page: the end of the expedition of Osiris."
+        }
+      ],
+      "sample": {
+        "seed": 7,
+        "drawn": 8,
+        "confirmed": 8
+      }
+    },
+    "egyptian/isis": {
+      "forms": [
+        {
+          "form": "Isis"
+        },
+        {
+          "form": "Ceres",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "Isis, by printed pp. 22 and 31, and in the comparison of the rites (p. 95). On pp. 34 and 35 the goddess of Eleusis."
+        },
+        {
+          "form": "Thesmophorus",
+          "kind": "epithet",
+          "note": "Printed p. 31; also \"Themophorus\", p. 22."
+        },
+        {
+          "form": "Themophorus",
+          "kind": "epithet",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "Printed p. 22: Ceres as lawgiver."
+        },
+        {
+          "form": "Luna",
+          "note": "Printed p. 31: some call Isis so."
+        },
+        {
+          "form": "Juno",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "Printed p. 31: some call Isis so. Elsewhere the wife of Jupiter."
+        }
+      ],
+      "ocr": {
+        "andlsis": "Isis",
+        "Isisj": "Isis",
+        "Isi": "Isis",
+        "Jano": "Juno"
+      },
+      "known": [
+        {
+          "volume": "diodorus-1",
+          "page": 28,
+          "how": "The argument of Booth's chapter II, read on the image of the page: Osiris is buried by Isis."
+        }
+      ],
+      "sample": {
+        "seed": 7,
+        "drawn": 8,
+        "confirmed": 8
+      }
+    },
+    "egyptian/horus": {
+      "forms": [
+        {
+          "form": "Orus"
+        },
+        {
+          "form": "Apollo",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "Orus, by printed p. 32. On p. 22 one of the five gods born on the added days; on p. 24 the brother of Osiris; on p. 21 a god who built cities in Egypt; on p. 25 the leader of the Muses in the train of Osiris; on pp. 93 and 97 the Greek god."
+        }
+      ],
+      "ocr": {
+        "Orys": "Orus",
+        "Oroa": "Orus",
+        "Orusf": "Orus"
+      },
+      "known": [
+        {
+          "volume": "diodorus-1",
+          "page": 28,
+          "how": "The argument of Booth's chapter II, read on the image of the page: the death of Osiris is revenged by Isis and Orus."
+        }
+      ],
+      "sample": {
+        "seed": 0,
+        "drawn": 20,
+        "confirmed": 11,
+        "note": "All hits read. The others are Apollo as the brother of Osiris, the Greek god, and one running head: \"ORUS\" on scan page 31 is the end of \"DIODORUS\", misread."
+      }
+    },
+    "egyptian/set": {
+      "forms": [
+        {
+          "form": "Typhon"
+        }
+      ],
+      "known": [
+        {
+          "volume": "diodorus-1",
+          "page": 30,
+          "how": "The argument of Booth's chapter II, read on the image of the page: \"How he was killed\"; the chapter tells it on scan page 30."
+        }
+      ],
+      "sample": {
+        "seed": 0,
+        "drawn": 7,
+        "confirmed": 7,
+        "note": "All hits read."
+      }
+    },
+    "egyptian/nephthys": {
+      "absent": true,
+      "searched": [
+        "Neph",
+        "Nebt"
+      ],
+      "note": "Not named. Of the five gods born on the added days (printed p. 22) the fifth is printed as Venus; the book does not say which Egyptian goddess is meant. See hathor."
+    },
+    "egyptian/anubis": {
+      "forms": [
+        {
+          "form": "Anubis",
+          "note": "Printed p. 24: a son of Osiris, clad in a dog's skin; p. 87: the god with a dog's head."
+        }
+      ],
+      "sample": {
+        "seed": 0,
+        "drawn": 3,
+        "confirmed": 3,
+        "note": "All hits read."
+      }
+    },
+    "egyptian/thoth": {
+      "forms": [
+        {
+          "form": "Hermes",
+          "note": "Printed p. 23: the sacred scribe of Osiris; p. 50: the inventor of all arts and sciences."
+        },
+        {
+          "form": "Mercury",
+          "note": "The same god under his Roman name: the counsellor of Isis (printed p. 24), her teacher (p. 33), the giver of the laws (p. 93). On p. 95 the Greek conductor of souls. The book does not say Thoth."
+        }
+      ],
+      "ocr": {
+        "Merairy": "Mercury"
+      },
+      "known": [
+        {
+          "volume": "diodorus-1",
+          "page": 28,
+          "how": "The argument of Booth's chapter II, read on the image of the page: Osiris is buried by Isis and Mercury."
+        }
+      ],
+      "sample": {
+        "seed": 0,
+        "drawn": 13,
+        "confirmed": 12,
+        "note": "All hits read. Not Thoth: Mercury the conductor of souls (scan page 97, printed 95)."
+      }
+    },
+    "egyptian/hathor": {
+      "forms": [
+        {
+          "form": "Venus",
+          "flags": [
+            "ambiguous",
+            "unsure"
+          ],
+          "note": "Printed p. 22: one of the five gods born on the added days; p. 97: Golden Venus, whose field lies near Memphis; p. 24: the myrtle of the Greek goddess. The book does not say that she is Hathor."
+        }
+      ],
+      "sample": {
+        "seed": 0,
+        "drawn": 4,
+        "confirmed": 3,
+        "note": "All hits read. Not the goddess: the myrtle of Venus (printed page 24). The book never gives the name Hathor."
+      }
+    },
+    "egyptian/ptah": {
+      "forms": [
+        {
+          "form": "Vulcan",
+          "note": "The god of Memphis and first king of Egypt by some priests. The book does not say Ptah."
+        }
+      ],
+      "ocr": {
+        "Fukem": "Vulcan"
+      },
+      "known": [
+        {
+          "volume": "diodorus-1",
+          "page": 24,
+          "how": "The argument of Booth's chapter I at the head of the page, read on the image, names the gods that reigned in Egypt: scan page 24 tells of them."
+        }
+      ],
+      "sample": {
+        "seed": 0,
+        "drawn": 12,
+        "confirmed": 12,
+        "note": "All hits read. The book never gives the name Ptah."
+      }
+    },
+    "egyptian/amun": {
+      "forms": [
+        {
+          "form": "Ammon",
+          "note": "Printed pp. 21, 23 and 31."
+        },
+        {
+          "form": "Jupiter",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "Ammon, by printed pp. 21 and 23, and in Thebes (pp. 51, 53). Also the Greek god, the father of Bacchus and Hercules (pp. 29, 30), and the name of the quickening spirit (p. 20)."
+        }
+      ],
+      "ocr": {
+        "Japiter": "Jupiter"
+      },
+      "known": [
+        {
+          "volume": "diodorus-1",
+          "page": 24,
+          "how": "The argument of Booth's chapter I at the head of the page, read on the image, names the gods that reigned in Egypt: scan page 24 tells of them."
+        }
+      ],
+      "sample": {
+        "seed": 0,
+        "drawn": 28,
+        "confirmed": 16,
+        "note": "All hits read. The Egyptian god or king: Ammon on scan pages 24 and 26, and Jupiter on 18, 24 (two of four), 25 (two), 26 (four), 35, 54, 56, 57 and 99. The others: Ammon and Jupiter as names of Osiris (34), the father of Minerva (24), the spirit (23), the father of Bacchus and of Hercules (32, 33), the eagle's god (89), the lawgiver of Minos (95)."
+      }
+    },
+    "egyptian/sekhmet": {
+      "absent": true,
+      "searched": [
+        "Sekh",
+        "Sechm",
+        "Pasht"
+      ],
+      "note": "No name of the goddess stands in book I. Lions are named among the sacred beasts (printed p. 72, in the argument) without a goddess."
+    },
+    "egyptian/bastet": {
+      "absent": true,
+      "searched": [
+        "Bast",
+        "Bubast",
+        "Diana",
+        "Artem"
+      ],
+      "otherWords": [
+        {
+          "word": "Bubastus",
+          "note": "Printed p. 33: the city, built in memory of Isis."
+        }
+      ],
+      "note": "Not named as a goddess. The honours paid to cats are told on printed pp. 83 to 87 without her."
+    },
+    "egyptian/maat": {
+      "absent": true,
+      "searched": [
+        "Maat",
+        "Truth"
+      ],
+      "note": "Not named as a goddess. The chief judge wears an image of truth: printed p. 54 (the tomb of Osymandyas) and p. 78 (the courts); p. 96 has a gate of truth and a headless image of justice."
+    }
+  },
+  "probes": [
+    {
+      "volume": "diodorus-1",
+      "page": 25,
+      "result": "Read in full: every name was marked but the misreading \"Jano\" for Juno, which was then added."
+    },
+    {
+      "volume": "diodorus-1",
+      "page": 30,
+      "result": "Read in full: the misreading \"Orusf\" was missed and was then added."
+    },
+    {
+      "volume": "diodorus-1",
+      "page": 34,
+      "result": "Read in full: \"bis\" for Isis and \"U/onysius\" for Dionysius are not found. They cannot be listed: \"bis\" is a common misreading of \"his\", and a form holds no stroke."
+    }
+  ]
+}
