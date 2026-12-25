@@ -3,6 +3,7 @@ pantheon: egyptian
 type: god
 name:
   en: Osiris
+  pl: Ozyrys
 original:
   text: Ȧs-Ȧr
   lang: egy-Latn
@@ -142,6 +143,7 @@ symbols:
   - id: atef-crown
     name:
       en: Atef crown
+      pl: korona atef
     cites:
       - source: book-of-the-dead
         work: other-texts
@@ -166,6 +168,7 @@ symbols:
   - id: crook-and-whip
     name:
       en: Crook and whip
+      pl: zakrzywiona laska i bicz
     cites:
       - source: book-of-the-dead
         work: other-texts
@@ -190,6 +193,7 @@ symbols:
   - id: djed
     name:
       en: Djed pillar
+      pl: filar dżed
     ref: glossary:djed
     cites:
       - source: book-of-the-dead
@@ -219,6 +223,7 @@ symbols:
   - id: apis
     name:
       en: Apis bull
+      pl: byk Apis
     ref: glossary:apis
     cites:
       - source: isis-and-osiris
@@ -237,6 +242,7 @@ relatives:
     kind: parent
     name:
       en: Geb
+      pl: Geb
     cites:
       - source: book-of-the-dead
         work: chapters
@@ -255,6 +261,7 @@ relatives:
     kind: parent
     name:
       en: Nut
+      pl: Nut
     cites:
       - source: book-of-the-dead
         work: chapters
@@ -273,6 +280,7 @@ relatives:
     kind: parent
     name:
       en: Ra
+      pl: Ra
     ref: ra
     variant: v-ra
     cites:
@@ -293,6 +301,7 @@ relatives:
     kind: parent
     name:
       en: Shu
+      pl: Szu
     variant: v-shu
     cites:
       - source: legends-of-the-gods
@@ -310,6 +319,7 @@ relatives:
     kind: parent
     name:
       en: Tefnut
+      pl: Tefnut
     variant: v-shu
     cites:
       - source: legends-of-the-gods
@@ -327,6 +337,7 @@ relatives:
     kind: sibling
     name:
       en: Isis
+      pl: Izyda
     ref: isis
     cites:
       - source: book-of-the-dead
@@ -349,6 +360,7 @@ relatives:
     kind: sibling
     name:
       en: Nephthys
+      pl: Neftyda
     ref: nephthys
     cites:
       - source: book-of-the-dead
@@ -371,6 +383,7 @@ relatives:
     kind: sibling
     name:
       en: Set
+      pl: Set
     ref: set
     cites:
       - source: legends-of-the-gods
@@ -396,6 +409,7 @@ relatives:
     kind: sibling
     name:
       en: Horus the Elder
+      pl: Horus Starszy
     cites:
       - source: isis-and-osiris
         passage: "12"
@@ -420,6 +434,7 @@ relatives:
     kind: consort
     name:
       en: Isis
+      pl: Izyda
     ref: isis
     cites:
       - source: book-of-the-dead
@@ -449,6 +464,7 @@ relatives:
     kind: consort
     name:
       en: Nephthys
+      pl: Neftyda
     ref: nephthys
     cites:
       - source: isis-and-osiris
@@ -467,6 +483,7 @@ relatives:
     kind: child
     name:
       en: Horus
+      pl: Horus
     ref: horus
     cites:
       - source: legends-of-the-gods
@@ -484,6 +501,7 @@ relatives:
     kind: child
     name:
       en: Anubis
+      pl: Anubis
     ref: anubis
     cites:
       - source: isis-and-osiris
@@ -510,6 +528,7 @@ relatives:
     kind: counterpart
     name:
       en: Dionysus
+      pl: Dionizos
     ref: greek/dionysus
     cites:
       - source: herodotus
@@ -527,6 +546,7 @@ relatives:
     kind: counterpart
     name:
       en: Hades
+      pl: Hades
     ref: greek/hades
     cites:
       - source: isis-and-osiris
@@ -547,6 +567,7 @@ summary:
   - id: summary-1
     text:
       en: Osiris is the king of the dead, who are judged in his presence.
+      pl: Ozyrys jest królem zmarłych, których sądzi się w jego obecności.
     cites:
       - source: book-of-the-dead
         work: chapters
@@ -587,6 +608,7 @@ summary:
   - id: summary-2
     text:
       en: He is the first-born son of the earth god Geb and the sky goddess Nut.
+      pl: Jest pierworodnym synem boga ziemi Geba i bogini nieba Nut.
     cites:
       - source: book-of-the-dead
         work: chapters
@@ -612,6 +634,7 @@ summary:
   - id: summary-3
     text:
       en: "[[egyptian/isis|Isis]] is both his sister and his wife, and [[egyptian/horus|Horus]] is their son."
+      pl: "[[egyptian/isis|Izyda]] jest zarazem jego siostrą i żoną, a [[egyptian/horus|Horus]] jest ich synem."
     cites:
       - source: book-of-the-dead
         work: other-texts
@@ -640,6 +663,7 @@ summary:
   - id: summary-4
     text:
       en: Plutarch, a Greek writer, tells how [[egyptian/set|Set]], the god’s brother, traps him in a chest and later tears his body into 14 pieces.
+      pl: Grecki pisarz Plutarch opowiada, jak [[egyptian/set|Set]], brat Ozyrysa, podstępem zamyka go w skrzyni, a później rozrywa jego ciało na 14 części.
     cites:
       - source: isis-and-osiris
         passage: 13–18
@@ -668,6 +692,7 @@ summary:
   - id: summary-5
     text:
       en: In the *Book of the Dead* he is raised up and stands alive for ever.
+      pl: W *Księdze Umarłych* zostaje podniesiony i stoi żywy na wieki.
     cites:
       - source: book-of-the-dead
         work: chapters
@@ -686,10 +711,12 @@ myths:
   - id: reign
     title:
       en: King of the Two Lands
+      pl: Król Obu Krajów
     claims:
       - id: reign-1
         text:
           en: An Egyptian hymn praises Osiris as the heir of Geb and of the rule over the Two Lands, that is, Egypt.
+          pl: Egipski hymn wysławia Ozyrysa jako dziedzica Geba i władzy nad Oboma Krajami, czyli nad Egiptem.
         cites:
           - source: legends-of-the-gods
             passage: p. 97–101
@@ -717,6 +744,7 @@ myths:
       - id: reign-2
         text:
           en: Geb sees his son’s splendid qualities and commands him to guide the lands for all time.
+          pl: Geb widzi wspaniałe przymioty syna i nakazuje mu przewodzić krajom po wszystkie czasy.
         cites:
           - source: legends-of-the-gods
             passage: p. 101–103
@@ -738,6 +766,7 @@ myths:
       - id: reign-3
         text:
           en: The hymn calls him prince of the [[glossary:ennead|company of the gods]] and says that he establishes truth in Egypt.
+          pl: Hymn nazywa go księciem [[glossary:ennead|zgromadzenia bogów]] i mówi, że ustanawia on prawdę w Egipcie.
         cites:
           - source: legends-of-the-gods
             passage: p. 101
@@ -753,6 +782,7 @@ myths:
       - id: reign-4
         text:
           en: Plutarch, a Greek writer, tells that King Osiris frees the Egyptians from a life like that of wild beasts.
+          pl: Grecki pisarz Plutarch opowiada, że król Ozyrys wyzwala Egipcjan z życia podobnego do życia dzikich zwierząt.
         cites:
           - source: isis-and-osiris
             passage: "13"
@@ -769,6 +799,7 @@ myths:
       - id: reign-5
         text:
           en: He gives them fruits and laws and teaches them to honour the gods.
+          pl: Daje im płody ziemi i prawa oraz uczy ich czcić bogów.
         cites:
           - source: isis-and-osiris
             passage: "13"
@@ -784,6 +815,7 @@ myths:
       - id: reign-6
         text:
           en: Then he travels over the whole earth and wins the people without weapons, by persuasion and song.
+          pl: Potem wędruje po całej ziemi i zjednuje sobie ludzi bez broni, przekonywaniem i śpiewem.
         cites:
           - source: isis-and-osiris
             passage: "13"
@@ -801,10 +833,12 @@ myths:
   - id: chest
     title:
       en: The chest
+      pl: Skrzynia
     claims:
       - id: chest-1
         text:
           en: Plutarch tells that [[egyptian/set|Set]], the brother of Osiris, attempts no revolt while the king is away, because Isis keeps careful guard.
+          pl: Plutarch opowiada, że [[egyptian/set|Set]], brat Ozyrysa, nie próbuje buntu pod nieobecność króla, ponieważ Izyda pilnie czuwa.
         cites:
           - source: isis-and-osiris
             passage: "13"
@@ -827,6 +861,7 @@ myths:
       - id: chest-2
         text:
           en: When Osiris returns, Set plots against him with 72 men and a queen from Ethiopia.
+          pl: Gdy Ozyrys wraca, Set spiskuje przeciw niemu z 72 mężczyznami i królową z Etiopii.
         cites:
           - source: isis-and-osiris
             passage: "13"
@@ -842,6 +877,7 @@ myths:
       - id: chest-3
         text:
           en: He secretly measures the king’s body and has a beautiful chest made to its size.
+          pl: Potajemnie mierzy ciało króla i każe zrobić na tę miarę piękną skrzynię.
         cites:
           - source: isis-and-osiris
             passage: "13"
@@ -858,6 +894,7 @@ myths:
       - id: chest-4
         text:
           en: At a banquet Set promises, as if in play, to give the chest to whoever fits it exactly.
+          pl: Na uczcie Set, jakby dla zabawy, obiecuje dać skrzynię temu, kto będzie do niej dokładnie pasował.
         cites:
           - source: isis-and-osiris
             passage: "13"
@@ -877,6 +914,7 @@ myths:
       - id: chest-5
         text:
           en: All the guests try in turn and none fits, until Osiris steps in and lies down.
+          pl: Wszyscy goście próbują po kolei i nikt nie pasuje, aż do skrzyni wchodzi Ozyrys i się w niej kładzie.
         cites:
           - source: isis-and-osiris
             passage: "13"
@@ -892,6 +930,7 @@ myths:
       - id: chest-6
         text:
           en: Those present rush up, shut the lid and pour hot lead over it.
+          pl: Obecni podbiegają, zamykają wieko i zalewają je gorącym ołowiem.
         cites:
           - source: isis-and-osiris
             passage: "13"
@@ -908,6 +947,7 @@ myths:
       - id: chest-7
         text:
           en: They carry the chest to the river and let it go into the sea.
+          pl: Zanoszą skrzynię do rzeki i puszczają ją w morze.
         cites:
           - source: isis-and-osiris
             passage: "13"
@@ -924,10 +964,12 @@ myths:
   - id: search
     title:
       en: The torn body
+      pl: Rozerwane ciało
     claims:
       - id: search-1
         text:
           en: In Plutarch’s story the sea carries the chest to the land of Byblos, where a tree grows round it and hides it.
+          pl: W opowieści Plutarcha morze zanosi skrzynię do kraju Byblos, gdzie drzewo obrasta ją i ukrywa.
         cites:
           - source: isis-and-osiris
             passage: "15"
@@ -945,6 +987,7 @@ myths:
       - id: search-3
         text:
           en: Isis, who has been searching for the chest, finds it there and takes it away in a boat.
+          pl: Izyda, która szukała skrzyni, znajduje ją tam i zabiera ze sobą łodzią.
         cites:
           - source: isis-and-osiris
             passage: "14"
@@ -972,6 +1015,7 @@ myths:
       - id: search-4
         text:
           en: While she visits her son Horus, Set is out at night with his dogs and comes upon the chest.
+          pl: Gdy ona odwiedza swojego syna Horusa, Set wyrusza nocą ze swoimi psami i natrafia na skrzynię.
         cites:
           - source: isis-and-osiris
             passage: "18"
@@ -989,6 +1033,7 @@ myths:
       - id: search-5
         text:
           en: He recognises the body, tears it into 14 pieces and scatters them.
+          pl: Rozpoznaje ciało, rozrywa je na 14 części i rozrzuca.
         cites:
           - source: isis-and-osiris
             passage: "18"
@@ -1004,6 +1049,7 @@ myths:
       - id: search-6
         text:
           en: Isis looks for the pieces in a papyrus boat and holds burial rites for each one she finds.
+          pl: Izyda szuka części, płynąc łodzią z papirusu, i nad każdą, którą znajdzie, odprawia obrzędy pogrzebowe.
         cites:
           - source: isis-and-osiris
             passage: "18"
@@ -1023,6 +1069,7 @@ myths:
       - id: search-7
         text:
           en: For this reason, Plutarch says, people speak of many tombs of Osiris in Egypt.
+          pl: Z tego powodu, jak mówi Plutarch, ludzie opowiadają o wielu grobach Ozyrysa w Egipcie.
         cites:
           - source: isis-and-osiris
             passage: "18"
@@ -1038,10 +1085,12 @@ myths:
   - id: raised
     title:
       en: Raised to life
+      pl: Przywrócony do życia
     claims:
       - id: raised-1
         text:
           en: The Egyptian hymn to Osiris also tells that Isis seeks her brother untiringly.
+          pl: Egipski hymn do Ozyrysa opowiada też, że Izyda niestrudzenie szuka brata.
         cites:
           - source: legends-of-the-gods
             passage: p. 103
@@ -1058,6 +1107,7 @@ myths:
       - id: raised-2
         text:
           en: She flies round the earth with cries of grief and does not alight until she has found him.
+          pl: Lata wokół ziemi, krzycząc z żalu, i nie siada, dopóki go nie znajdzie.
         cites:
           - source: legends-of-the-gods
             passage: p. 105
@@ -1074,6 +1124,7 @@ myths:
       - id: raised-3
         text:
           en: She makes air with her wings and raises up his helpless limbs.
+          pl: Swoimi skrzydłami tworzy powietrze i podnosi jego bezwładne kończyny.
         cites:
           - source: legends-of-the-gods
             passage: p. 105
@@ -1090,6 +1141,7 @@ myths:
       - id: raised-4
         text:
           en: From him she conceives an heir, Horus, and brings the child up in secret.
+          pl: Poczyna z nim dziedzica, Horusa, i wychowuje dziecko w ukryciu.
         cites:
           - source: legends-of-the-gods
             passage: p. 105
@@ -1107,6 +1159,7 @@ myths:
       - id: raised-5
         text:
           en: The *Book of the Dead*, the scholar Budge writes, is a funeral work that scribes copied for rich and poor alike.
+          pl: "*Księga Umarłych*, pisze uczony Budge, to dzieło pogrzebowe, które skrybowie kopiowali zarówno dla bogatych, jak i dla biednych."
         cites:
           - source: edition-notes
             work: book-of-the-dead-1
@@ -1135,6 +1188,7 @@ myths:
       - id: raised-6
         text:
           en: In one of its spells the speaker tells Osiris that Horus avenges him and gathers his limbs and bones.
+          pl: W jednym z jej zaklęć ten, kto je wypowiada, mówi Ozyrysowi, że Horus mści się za niego i zbiera jego kończyny i kości.
         cites:
           - source: book-of-the-dead
             work: chapters
@@ -1154,6 +1208,7 @@ myths:
       - id: raised-7
         text:
           en: Osiris is raised up, and the speaker lets him stand alive for ever.
+          pl: Ozyrys zostaje podniesiony, a wypowiadający zaklęcie sprawia, że bóg stoi żywy na wieki.
         cites:
           - source: book-of-the-dead
             work: chapters
@@ -1171,6 +1226,7 @@ myths:
       - id: raised-8
         text:
           en: Another spell, meant to save the body from decay, greets him as the god who did not decay.
+          pl: Inne zaklęcie, które ma uchronić ciało przed rozkładem, wita go jako boga, który nie uległ rozkładowi.
         cites:
           - source: book-of-the-dead
             work: chapters
@@ -1196,6 +1252,9 @@ myths:
               - 251
             quotes:
               - text: Cześć tobie, o boski ojcze Ozyrysie, który bytujesz w całości członków swoich.
+                shown:
+                  pl:
+                    text: Cześć tobie, o boski ojcze Ozyrysie, który bytujesz w całości członków swoich.
         check:
           verdict: supported
           date: 2026-12-25
@@ -1203,10 +1262,12 @@ myths:
   - id: judge
     title:
       en: The judgment of the dead
+      pl: Sąd nad zmarłymi
     claims:
       - id: judge-1
         text:
           en: In the *Book of the Dead* a dead man named Nu enters the hall of right and truth and greets Osiris.
+          pl: W *Księdze Umarłych* zmarły imieniem Nu wchodzi do sali prawości i prawdy i pozdrawia Ozyrysa.
         cites:
           - source: book-of-the-dead
             work: chapters
@@ -1238,6 +1299,9 @@ myths:
               - 36
             quotes:
               - text: Cześć ci, o boże wielki, panie podwójnej sprawiedliwości! przybyłem do ciebie, o panie mój!
+                shown:
+                  pl:
+                    text: Cześć ci, o boże wielki, panie podwójnej sprawiedliwości! przybyłem do ciebie, o panie mój!
         check:
           verdict: supported
           date: 2026-12-25
@@ -1245,6 +1309,7 @@ myths:
       - id: judge-2
         text:
           en: Forty-two gods are with Osiris there on the day when human lives are taken into account.
+          pl: Czterdziestu dwóch bogów jest tam z Ozyrysem w dniu, w którym rozlicza się życie ludzi.
         cites:
           - source: book-of-the-dead
             work: chapters
@@ -1263,6 +1328,7 @@ myths:
       - id: judge-3
         text:
           en: In the Papyrus of Ani the heart of the scribe Ani is [[glossary:weighing-of-the-heart|weighed]] in a great balance.
+          pl: W Papirusie Aniego serce skryby Aniego zostaje [[glossary:weighing-of-the-heart|zważone]] na wielkiej wadze.
         cites:
           - source: book-of-the-dead
             work: other-texts
@@ -1287,6 +1353,7 @@ myths:
       - id: judge-4
         text:
           en: "[[egyptian/thoth|Thoth]], the scribe of the gods, finds it true, and the gods forbid the devourer [[glossary:ammit|Ammit]] power over him."
+          pl: "[[egyptian/thoth|Thot]], skryba bogów, uznaje je za prawe, a bogowie odmawiają pożeraczce [[glossary:ammit|Ammit]] władzy nad Anim."
         cites:
           - source: book-of-the-dead
             work: other-texts
@@ -1311,6 +1378,7 @@ myths:
       - id: judge-5
         text:
           en: They grant him a home for ever in the Field of Peace, to which the [[glossary:field-of-reeds|Field of Reeds]] belongs.
+          pl: Przyznają mu wieczny dom na Polu Pokoju, do którego należy [[glossary:field-of-reeds|Pole Trzcin]].
         cites:
           - source: book-of-the-dead
             work: other-texts
@@ -1337,6 +1405,7 @@ myths:
       - id: judge-6
         text:
           en: Horus leads Ani to Osiris, who sits on his throne with his sisters Isis and Nephthys behind him.
+          pl: Horus prowadzi Aniego do Ozyrysa, który siedzi na tronie, mając za sobą swoje siostry Izydę i Neftydę.
         cites:
           - source: book-of-the-dead
             work: other-texts
@@ -1357,6 +1426,7 @@ myths:
       - id: judge-7
         text:
           en: Ani declares that there is no sin in his body and asks to be among the god’s favoured followers.
+          pl: Skryba Ani oświadcza, że w jego ciele nie ma grzechu, i prosi o miejsce wśród ulubionych towarzyszy boga.
         cites:
           - source: book-of-the-dead
             work: other-texts
@@ -1381,10 +1451,12 @@ variants:
     of: summary-2
     title:
       en: Son of the sun god
+      pl: Syn boga słońca
     claims:
       - id: v-ra-1
         text:
           en: In two spells of the *Book of the Dead* his father is the sun god [[egyptian/ra|Ra]], not Geb.
+          pl: W dwóch zaklęciach *Księgi Umarłych* jego ojcem jest bóg słońca [[egyptian/ra|Ra]], a nie Geb.
         cites:
           - source: book-of-the-dead
             work: chapters
@@ -1425,10 +1497,12 @@ variants:
     of: summary-2
     title:
       en: Son of Shu and Tefnut
+      pl: Syn Szu i Tefnut
     claims:
       - id: v-shu-1
         text:
           en: "A story of the creation survives in two versions: in one Shu and Tefnut are the grandparents of Osiris, in the other his parents."
+          pl: "Opowieść o stworzeniu świata zachowała się w dwóch wersjach: w jednej Szu i Tefnut są dziadkami Ozyrysa, w drugiej jego rodzicami."
         cites:
           - source: legends-of-the-gods
             passage: p. 7
@@ -1454,10 +1528,12 @@ variants:
     of: chest-6
     title:
       en: Struck down or drowned
+      pl: Powalenie albo utonięcie
     claims:
       - id: v-death-1
         text:
           en: The scholar Breasted finds no trace in the Egyptian sources of the chest in which Osiris is shut in to die.
+          pl: Uczony Breasted nie znajduje w egipskich źródłach śladu skrzyni, w której Ozyrys zostaje zamknięty, by umrzeć.
         cites:
           - source: breasted
             passage: p. 25
@@ -1479,6 +1555,7 @@ variants:
       - id: v-death-2
         text:
           en: In the Pyramid Texts Set throws Osiris to the ground at a place called Nedyt; in another text Osiris drowns.
+          pl: W Tekstach Piramid Set rzuca Ozyrysa na ziemię w miejscu zwanym Nedyt; w innym tekście Ozyrys tonie.
         cites:
           - source: edition-notes
             work: legends-of-the-gods
@@ -1506,10 +1583,12 @@ variants:
     of: search-5
     title:
       en: How many pieces
+      pl: Ile części
     claims:
       - id: v-pieces-1
         text:
           en: Diodorus, a Greek writer, counts 26 pieces, which Set shares out among his helpers.
+          pl: Grecki pisarz Diodor mówi o 26 częściach, które Set rozdziela między swoich pomocników.
         cites:
           - source: diodorus
             passage: 1 p. 27
@@ -1525,6 +1604,7 @@ variants:
       - id: v-pieces-2
         text:
           en: Budge writes that the hieroglyphic texts give sometimes 14, sometimes 16.
+          pl: Budge pisze, że teksty hieroglificzne podają czasem 14, a czasem 16 części.
         cites:
           - source: gods-of-the-egyptians
             work: vol-2
@@ -1544,6 +1624,7 @@ sections:
       - id: worship-1
         text:
           en: Herodotus, a Greek writer, reports that Isis and Osiris were the only gods whom all Egyptians worshipped alike.
+          pl: Grecki pisarz Herodot podaje, że Izyda i Ozyrys byli jedynymi bogami, których wszyscy Egipcjanie czcili jednakowo.
         cites:
           - source: herodotus
             passage: "2.42"
@@ -1560,6 +1641,7 @@ sections:
       - id: worship-2
         text:
           en: He gives [[greek/dionysus|Dionysus]] as the Greek name of Osiris; Plutarch says that the Greeks call him [[greek/hades|Hades]].
+          pl: Według niego Ozyrys nazywa się po grecku [[greek/dionysus|Dionizos]]; Plutarch mówi, że Grecy nazywają go [[greek/hades|Hadesem]].
         cites:
           - source: isis-and-osiris
             passage: "78"
@@ -1583,6 +1665,7 @@ sections:
       - id: worship-3
         text:
           en: Rich Egyptians, Plutarch writes, were mostly buried at [[glossary:abydos|Abydos]], to share a burial place with the body of Osiris.
+          pl: Bogatych Egipcjan, pisze Plutarch, grzebano najczęściej w [[glossary:abydos|Abydos]], by dzielili miejsce pochówku z ciałem Ozyrysa.
         cites:
           - source: isis-and-osiris
             passage: "20"
@@ -1601,6 +1684,7 @@ sections:
       - id: festivals-4
         text:
           en: The Egyptian hymn tells of cries of joy at the Uak festival, a chief feast of Osiris.
+          pl: Egipski hymn mówi o okrzykach radości podczas święta Uak, jednego z głównych świąt Ozyrysa.
         cites:
           - source: legends-of-the-gods
             passage: p. 97–101
@@ -1628,6 +1712,7 @@ sections:
       - id: festivals-1
         text:
           en: On a lake at the city of Sais, Herodotus writes, the Egyptians showed the sufferings of a god by night.
+          pl: Na jeziorze przy mieście Sais, pisze Herodot, Egipcjanie przedstawiali nocą cierpienia pewnego boga.
         cites:
           - source: herodotus
             passage: 2.170–171
@@ -1644,6 +1729,7 @@ sections:
       - id: festivals-2
         text:
           en: He would not name the god, whom his translator Macaulay takes to be Osiris, and kept silent about the rites.
+          pl: Nie chciał podać imienia tego boga, którego jego tłumacz Macaulay uznaje za Ozyrysa, i zachował milczenie o obrzędach.
         cites:
           - source: herodotus
             passage: 2.170–171
@@ -1662,6 +1748,9 @@ sections:
               - 215
             quotes:
               - text: O tych ja, jakkolwiek dokładnićj wiedzący jeszcze jakie są szczególowo w nich ob- rządki, niechaj przecież świątobliwe zachowam milczenie.
+                shown:
+                  pl:
+                    text: O tych ja, jakkolwiek dokładniej wiedzący jeszcze jakie są szczegółowo w nich obrządki, niechaj przecież świątobliwe zachowam milczenie.
           - source: edition-notes
             work: herodotus-1
             passage: p. 205
@@ -1677,6 +1766,7 @@ sections:
       - id: festivals-3
         text:
           en: In the month Athyr, Plutarch writes, the priests went down to the sea at night, and a shout rose as though Osiris had been found.
+          pl: W miesiącu Athyr, pisze Plutarch, kapłani schodzili nocą nad morze i rozlegał się okrzyk, jakby odnaleziono Ozyrysa.
         cites:
           - source: isis-and-osiris
             passage: "39"

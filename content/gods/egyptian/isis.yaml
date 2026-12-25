@@ -3,6 +3,7 @@ pantheon: egyptian
 type: god
 name:
   en: Isis
+  pl: Izyda
 original:
   text: Ȧst
   lang: egy-Latn
@@ -136,6 +137,7 @@ symbols:
   - id: cow-horns
     name:
       en: Cow’s horns with the sun disk
+      pl: krowie rogi z tarczą słoneczną
     cites:
       - source: herodotus
         passage: "2.41"
@@ -161,6 +163,7 @@ symbols:
   - id: throne
     name:
       en: Throne
+      pl: tron
     cites:
       - source: gods-of-the-egyptians
         work: vol-2
@@ -177,6 +180,7 @@ symbols:
   - id: sistrum
     name:
       en: Sistrum
+      pl: sistrum
     ref: glossary:sistrum
     cites:
       - source: isis-and-osiris
@@ -205,6 +209,7 @@ symbols:
   - id: buckle
     name:
       en: Carnelian buckle
+      pl: klamra z karneolu
     cites:
       - source: book-of-the-dead
         work: chapters
@@ -235,6 +240,7 @@ symbols:
   - id: sothis
     name:
       en: Star Sothis
+      pl: gwiazda Sothis
     cites:
       - source: isis-and-osiris
         passage: "21"
@@ -260,6 +266,7 @@ relatives:
     kind: parent
     name:
       en: Geb
+      pl: Geb
     cites:
       - source: legends-of-the-gods
         passage: p. 7
@@ -278,6 +285,7 @@ relatives:
     kind: parent
     name:
       en: Nut
+      pl: Nut
     cites:
       - source: legends-of-the-gods
         passage: p. 7
@@ -296,6 +304,7 @@ relatives:
     kind: parent
     name:
       en: Shu
+      pl: Szu
     variant: v-shu
     cites:
       - source: legends-of-the-gods
@@ -314,6 +323,7 @@ relatives:
     kind: parent
     name:
       en: Tefnut
+      pl: Tefnut
     variant: v-shu
     cites:
       - source: legends-of-the-gods
@@ -332,6 +342,7 @@ relatives:
     kind: parent
     name:
       en: Thoth
+      pl: Thot
     ref: thoth
     variant: v-thoth
     cites:
@@ -360,6 +371,7 @@ relatives:
     kind: sibling
     name:
       en: Osiris
+      pl: Ozyrys
     ref: osiris
     cites:
       - source: book-of-the-dead
@@ -378,6 +390,7 @@ relatives:
     kind: sibling
     name:
       en: Nephthys
+      pl: Neftyda
     ref: nephthys
     cites:
       - source: book-of-the-dead
@@ -408,6 +421,7 @@ relatives:
     kind: sibling
     name:
       en: Set
+      pl: Set
     ref: set
     cites:
       - source: legends-of-the-gods
@@ -426,6 +440,7 @@ relatives:
     kind: sibling
     name:
       en: Horus the Elder
+      pl: Horus Starszy
     cites:
       - source: isis-and-osiris
         passage: "12"
@@ -450,6 +465,7 @@ relatives:
     kind: consort
     name:
       en: Osiris
+      pl: Ozyrys
     ref: osiris
     cites:
       - source: book-of-the-dead
@@ -472,6 +488,7 @@ relatives:
     kind: child
     name:
       en: Horus
+      pl: Horus
     ref: horus
     cites:
       - source: book-of-the-dead
@@ -498,6 +515,7 @@ relatives:
     kind: child
     name:
       en: Bastet
+      pl: Bastet
     ref: bastet
     cites:
       - source: herodotus
@@ -516,6 +534,7 @@ relatives:
     kind: counterpart
     name:
       en: Demeter
+      pl: Demeter
     ref: greek/demeter
     cites:
       - source: herodotus
@@ -533,6 +552,7 @@ relatives:
     kind: counterpart
     name:
       en: Ceres
+      pl: Ceres
     ref: roman/ceres
     cites:
       - source: golden-ass
@@ -553,6 +573,7 @@ summary:
   - id: summary-1
     text:
       en: Isis is a goddess and a great mistress of spells, whose words destroy diseases.
+      pl: Izyda jest boginią i wielką panią zaklęć, której słowa niszczą choroby.
     cites:
       - source: legends-of-the-gods
         passage: p. 163
@@ -576,6 +597,7 @@ summary:
   - id: summary-2
     text:
       en: She is the daughter of the earth god Geb and the sky goddess Nut.
+      pl: Jest córką boga ziemi Geba i bogini nieba Nut.
     cites:
       - source: legends-of-the-gods
         passage: p. 7
@@ -601,6 +623,7 @@ summary:
   - id: summary-3
     text:
       en: "[[egyptian/osiris|Osiris]] is both her brother and her husband, and [[egyptian/horus|Horus]] is their son."
+      pl: "[[egyptian/osiris|Ozyrys]] jest zarazem jej bratem i mężem, a [[egyptian/horus|Horus]] jest ich synem."
     cites:
       - source: book-of-the-dead
         work: other-texts
@@ -629,6 +652,7 @@ summary:
   - id: summary-4
     text:
       en: Plutarch, a Greek writer, tells how she searches for the chest that holds the body of Osiris and finds it in [[glossary:byblos|Byblos]].
+      pl: Grecki pisarz Plutarch opowiada, jak szuka ona skrzyni z ciałem Ozyrysa i znajduje ją w [[glossary:byblos|Byblos]].
     cites:
       - source: isis-and-osiris
         passage: 13–14
@@ -667,6 +691,7 @@ summary:
   - id: summary-5
     text:
       en: An Egyptian legend tells how she learns the hidden name of the sun god [[egyptian/ra|Ra]].
+      pl: Egipska legenda opowiada, jak poznaje ona ukryte imię boga słońca [[egyptian/ra|Ra]].
     cites:
       - source: legends-of-the-gods
         passage: p. 53
@@ -692,10 +717,12 @@ myths:
   - id: byblos
     title:
       en: The search in Byblos
+      pl: Poszukiwania w Byblos
     claims:
       - id: byblos-1
         text:
           en: Plutarch tells how [[egyptian/set|Set]], the brother of Isis, traps Osiris in a chest.
+          pl: Plutarch opowiada, jak [[egyptian/set|Set]], brat Izydy, podstępem zamyka Ozyrysa w skrzyni.
         cites:
           - source: legends-of-the-gods
             passage: p. 157
@@ -721,6 +748,7 @@ myths:
       - id: byblos-9
         text:
           en: Isis puts on mourning and searches everywhere for the chest.
+          pl: Izyda przywdziewa żałobę i wszędzie szuka skrzyni.
         cites:
           - source: isis-and-osiris
             passage: "14"
@@ -738,6 +766,7 @@ myths:
       - id: byblos-2
         text:
           en: She hears that it lies in [[glossary:byblos|Byblos]], hidden in a tree trunk that props up the king’s roof.
+          pl: Dowiaduje się, że skrzynia jest w [[glossary:byblos|Byblos]], ukryta w pniu drzewa, który podpiera dach w domu króla.
         cites:
           - source: isis-and-osiris
             passage: "15"
@@ -767,6 +796,7 @@ myths:
       - id: byblos-3
         text:
           en: There the queen takes in the weeping stranger as the nurse of her little child.
+          pl: Tam królowa przyjmuje zapłakaną nieznajomą na piastunkę swojego małego dziecka.
         cites:
           - source: isis-and-osiris
             passage: "15"
@@ -786,6 +816,7 @@ myths:
       - id: byblos-4
         text:
           en: At night Isis flies round the pillar as a swallow and sings a lament.
+          pl: Nocą Izyda lata wokół filaru pod postacią jaskółki i śpiewa pieśń żałobną.
         cites:
           - source: isis-and-osiris
             passage: "16"
@@ -803,6 +834,7 @@ myths:
       - id: byblos-6
         text:
           en: The goddess then reveals herself, claims the pillar and cuts the wood away from the coffin.
+          pl: Potem bogini wyjawia, kim jest, żąda dla siebie filaru i odcina drewno wokół trumny.
         cites:
           - source: isis-and-osiris
             passage: "16"
@@ -824,6 +856,7 @@ myths:
       - id: byblos-7
         text:
           en: She takes the coffin away in a boat and, once she is alone, opens it and weeps over Osiris.
+          pl: Zabiera trumnę łodzią, a gdy zostaje sama, otwiera ją i płacze nad Ozyrysem.
         cites:
           - source: isis-and-osiris
             passage: 16–17
@@ -847,6 +880,7 @@ myths:
       - id: byblos-8
         text:
           en: Later she searches for the pieces into which Set tears the body, as told on the page of [[egyptian/osiris|Osiris]].
+          pl: Później szuka części, na które Set rozrywa ciało, o czym opowiada strona [[egyptian/osiris|Ozyrysa]].
         cites:
           - source: isis-and-osiris
             passage: "18"
@@ -864,10 +898,12 @@ myths:
   - id: scorpions
     title:
       en: The seven scorpions
+      pl: Siedem skorpionów
     claims:
       - id: scorpions-1
         text:
           en: On the Metternich Stele, an Egyptian stone covered with spells, Isis tells that her brother Set has shut her up.
+          pl: Na Steli Metternicha, egipskim kamieniu pokrytym zaklęciami, Izyda opowiada, że uwięził ją jej brat Set.
         cites:
           - source: legends-of-the-gods
             passage: p. 157
@@ -899,6 +935,7 @@ myths:
       - id: scorpions-2
         text:
           en: "The god [[egyptian/thoth|Thoth]] advises her to hide with her son, who is to sit on his father’s throne."
+          pl: Bóg [[egyptian/thoth|Thot]] radzi jej, by ukryła się z synem, który ma zasiąść na tronie ojca.
         cites:
           - source: legends-of-the-gods
             passage: p. 157
@@ -922,6 +959,7 @@ myths:
       - id: scorpions-3
         text:
           en: She leaves in the evening, and seven scorpions go with her.
+          pl: Izyda wyrusza wieczorem, a idzie z nią siedem skorpionów.
         cites:
           - source: legends-of-the-gods
             passage: p. 157
@@ -939,6 +977,7 @@ myths:
       - id: scorpions-4
         text:
           en: Near the papyrus swamps a noble lady, Usert, sees her coming and shuts her doors.
+          pl: Niedaleko bagien papirusowych Usert, kobieta wysokiego stanu, widzi, że Izyda nadchodzi, i zamyka swoje drzwi.
         cites:
           - source: legends-of-the-gods
             passage: p. 159
@@ -967,6 +1006,7 @@ myths:
       - id: scorpions-5
         text:
           en: The scorpions give all their poison to one of them, which creeps in under the door and stings Usert’s son.
+          pl: Skorpiony oddają cały swój jad jednemu spośród siebie, a ten wpełza pod drzwiami do środka i żądli syna Usert.
         cites:
           - source: legends-of-the-gods
             passage: p. 159
@@ -983,6 +1023,7 @@ myths:
       - id: scorpions-6
         text:
           en: Isis is sorry for the blameless child, lays her hands on him and orders the poison to come out.
+          pl: Izyda lituje się nad niewinnym dzieckiem, kładzie na nim ręce i nakazuje jadowi wyjść.
         cites:
           - source: legends-of-the-gods
             passage: p. 159–161
@@ -1004,6 +1045,9 @@ myths:
                 shown:
                   en:
                     text: I am Isis, the goddess, the lady (or, mistress) of words of power, and I am the maker of words of power (i.e., spells)
+                  pl:
+                    text: "Jestem Izydą, boginią, panią (albo: władczynią) słów mocy i jestem twórczynią słów mocy (to jest zaklęć)"
+                    ours: true
         check:
           verdict: supported
           date: 2026-12-25
@@ -1011,6 +1055,7 @@ myths:
       - id: scorpions-7
         text:
           en: The child comes back to life.
+          pl: Dziecko wraca do życia.
         cites:
           - source: legends-of-the-gods
             passage: p. 163
@@ -1035,6 +1080,7 @@ myths:
       - id: scorpions-8
         text:
           en: As a penalty Usert gives up her possessions, which fill the house of a poor woman who let Isis in.
+          pl: Za karę Usert oddaje swój dobytek, a ten wypełnia dom ubogiej kobiety, która wpuściła Izydę.
         cites:
           - source: legends-of-the-gods
             passage: p. 163–165
@@ -1064,10 +1110,12 @@ myths:
   - id: stung
     title:
       en: Horus is stung
+      pl: Użądlenie Horusa
     claims:
       - id: stung-1
         text:
           en: On the same stele Isis tells that she gave birth to Horus in a nest of papyrus plants and hid him in fear.
+          pl: Na tej samej steli Izyda opowiada, że urodziła Horusa w gnieździe z papirusu i w strachu go ukryła.
         cites:
           - source: legends-of-the-gods
             passage: p. 179
@@ -1101,6 +1149,7 @@ myths:
       - id: stung-2
         text:
           en: She goes away to find food for the child, and when she returns he lies lifeless.
+          pl: Odchodzi, by znaleźć pożywienie dla dziecka, a gdy wraca, leży ono bez życia.
         cites:
           - source: legends-of-the-gods
             passage: p. 179–181
@@ -1122,6 +1171,7 @@ myths:
       - id: stung-3
         text:
           en: The people of the swamps lament with her, but none knows how to make him live.
+          pl: Ludzie z bagien lamentują razem z nią, ale nikt nie wie, jak sprawić, by dziecko żyło.
         cites:
           - source: legends-of-the-gods
             passage: p. 181–183
@@ -1147,6 +1197,7 @@ myths:
       - id: stung-4
         text:
           en: Isis finds poison in his wound, for a scorpion has stung him.
+          pl: Izyda znajduje jad w jego ranie, bo użądlił je skorpion.
         cites:
           - source: legends-of-the-gods
             passage: p. 183
@@ -1165,6 +1216,7 @@ myths:
       - id: stung-5
         text:
           en: Her sister [[egyptian/nephthys|Nephthys]] comes weeping and advises her to pray to heaven.
+          pl: Z płaczem przychodzi jej siostra [[egyptian/nephthys|Neftyda]] i radzi jej modlić się do nieba.
         cites:
           - source: legends-of-the-gods
             passage: p. 185
@@ -1191,6 +1243,7 @@ myths:
       - id: stung-6
         text:
           en: Isis calls out, and the boat of the sun god Ra stops in its course.
+          pl: Izyda woła, a barka boga słońca Ra zatrzymuje się w drodze.
         cites:
           - source: legends-of-the-gods
             passage: p. 187
@@ -1216,6 +1269,7 @@ myths:
       - id: stung-7
         text:
           en: Thoth comes from the boat with his spells to heal the child.
+          pl: Z barki wychodzi Thot ze swoimi zaklęciami, by uzdrowić dziecko.
         cites:
           - source: legends-of-the-gods
             passage: p. 187
@@ -1233,6 +1287,7 @@ myths:
       - id: stung-8
         text:
           en: The poison loses its power, the boat travels on, and Horus lives.
+          pl: Jad traci moc, barka płynie dalej, a Horus żyje.
         cites:
           - source: legends-of-the-gods
             passage: p. 195–197
@@ -1254,10 +1309,12 @@ myths:
   - id: crown
     title:
       en: Isis spares Set
+      pl: Izyda oszczędza Seta
     claims:
       - id: crown-1
         text:
           en: In Plutarch’s story Horus defeats Set after many days, and Isis receives the enemy in bonds.
+          pl: W opowieści Plutarcha Horus po wielu dniach pokonuje Seta, a Izyda przejmuje wroga w więzach.
         cites:
           - source: isis-and-osiris
             passage: "19"
@@ -1274,6 +1331,7 @@ myths:
       - id: crown-2
         text:
           en: She does not kill Set, but unties him and lets him go.
+          pl: Nie zabija Seta, lecz rozwiązuje go i puszcza wolno.
         cites:
           - source: isis-and-osiris
             passage: "19"
@@ -1289,6 +1347,7 @@ myths:
       - id: crown-3
         text:
           en: Horus does not take this calmly and pulls the crown from his mother’s head.
+          pl: Horus nie przyjmuje tego spokojnie i ściąga matce koronę z głowy.
         cites:
           - source: isis-and-osiris
             passage: "19"
@@ -1304,6 +1363,7 @@ myths:
       - id: crown-4
         text:
           en: Thoth gives her a head-dress of cow’s horns instead.
+          pl: Thot daje jej w zamian nakrycie głowy z krowich rogów.
         cites:
           - source: isis-and-osiris
             passage: "19"
@@ -1329,10 +1389,12 @@ myths:
   - id: name
     title:
       en: The hidden name of Ra
+      pl: Ukryte imię Ra
     claims:
       - id: name-1
         text:
           en: In an Egyptian legend Isis lives as a woman who knows words of power.
+          pl: W egipskiej legendzie Izyda żyje jako kobieta, która zna słowa mocy.
         cites:
           - source: legends-of-the-gods
             passage: p. 43
@@ -1348,6 +1410,7 @@ myths:
       - id: name-2
         text:
           en: She wants to become a mighty goddess by learning the name that lies hidden in Ra’s body.
+          pl: Chce zostać potężną boginią, poznając imię, które jest ukryte w ciele Ra.
         cites:
           - source: legends-of-the-gods
             passage: p. 43–47
@@ -1369,6 +1432,7 @@ myths:
       - id: name-3
         text:
           en: She kneads the old god’s spittle with dust into a serpent and leaves it on his road.
+          pl: Ze śliny starego boga i pyłu ugniata węża i zostawia go na drodze Ra.
         cites:
           - source: legends-of-the-gods
             passage: p. 43–45
@@ -1394,6 +1458,7 @@ myths:
       - id: name-4
         text:
           en: The serpent bites Ra, and the poison spreads through all his flesh.
+          pl: Wąż kąsa Ra, a jad rozchodzi się po całym jego ciele.
         cites:
           - source: legends-of-the-gods
             passage: p. 45
@@ -1418,6 +1483,7 @@ myths:
       - id: name-5
         text:
           en: Isis asks Ra for his name, and he lists his works.
+          pl: Izyda pyta Ra o imię, a on wylicza swoje dzieła.
         cites:
           - source: legends-of-the-gods
             passage: p. 51
@@ -1440,6 +1506,7 @@ myths:
       - id: name-6
         text:
           en: She replies that his name was not among them, and the poison will leave him if he tells it.
+          pl: Ona odpowiada, że jego imienia wśród nich nie było, a jad go opuści, jeśli je wyjawi.
         cites:
           - source: legends-of-the-gods
             passage: p. 53
@@ -1459,6 +1526,7 @@ myths:
       - id: name-7
         text:
           en: At last Ra lets the name pass from his body into hers.
+          pl: W końcu Ra pozwala, by imię przeszło z jego ciała do jej ciała.
         cites:
           - source: legends-of-the-gods
             passage: p. 53
@@ -1476,6 +1544,7 @@ myths:
       - id: name-8
         text:
           en: Then she commands the poison to leave, and Ra lives.
+          pl: Wtedy Izyda nakazuje jadowi odejść, a Ra żyje.
         cites:
           - source: legends-of-the-gods
             passage: p. 55
@@ -1502,10 +1571,12 @@ variants:
     of: summary-2
     title:
       en: Daughter of Shu and Tefnut
+      pl: Córka Szu i Tefnut
     claims:
       - id: v-shu-1
         text:
           en: Of the two versions of an Egyptian creation story, one makes Geb and Nut her parents, the other Shu and Tefnut.
+          pl: Z dwóch wersji egipskiej opowieści o stworzeniu świata jedna czyni jej rodzicami Geba i Nut, a druga Szu i Tefnut.
         cites:
           - source: legends-of-the-gods
             passage: p. 7
@@ -1539,10 +1610,12 @@ variants:
     of: summary-2
     title:
       en: Daughter of Thoth
+      pl: Córka Thota
     claims:
       - id: v-thoth-1
         text:
           en: Plutarch reports that she is the daughter of Thoth, whom he calls [[greek/hermes|Hermes]].
+          pl: Plutarch podaje, że jest ona córką Thota, którego nazywa [[greek/hermes|Hermesem]].
         cites:
           - source: isis-and-osiris
             passage: "12"
@@ -1569,10 +1642,12 @@ variants:
     of: byblos-2
     title:
       en: Found at Nedyt
+      pl: Odnaleziony w Nedyt
     claims:
       - id: v-nedyt-1
         text:
           en: The scholar Breasted writes that the old Pyramid Texts let her find Osiris on the shore of a place called Nedyt.
+          pl: Uczony Breasted pisze, że według starych Tekstów Piramid Izyda znajduje Ozyrysa na brzegu miejsca zwanego Nedyt.
         cites:
           - source: breasted
             passage: p. 26
@@ -1590,10 +1665,12 @@ variants:
     of: stung-7
     title:
       en: A medicine for Horus
+      pl: Lek dla Horusa
     claims:
       - id: v-titans-1
         text:
           en: Diodorus, a Greek writer, says that the [[glossary:titans|Titans]] kill Horus and that Isis raises him with a medicine she has found.
+          pl: Grecki pisarz Diodor mówi, że [[glossary:titans|Tytani]] zabijają Horusa, a Izyda wskrzesza go lekiem, który odkryła.
         cites:
           - source: diodorus
             passage: 1 p. 31
@@ -1616,10 +1693,12 @@ variants:
     of: crown-3
     title:
       en: A cow’s head
+      pl: Krowia głowa
     claims:
       - id: v-head-1
         text:
           en: The scholar Budge retells an Egyptian papyrus in which Horus cuts off her head and Thoth gives her a cow’s head.
+          pl: Uczony Budge streszcza egipski papirus, w którym Horus odcina jej głowę, a Thot daje jej głowę krowy.
         cites:
           - source: gods-of-the-egyptians
             work: vol-2
@@ -1641,6 +1720,7 @@ sections:
       - id: worship-1
         text:
           en: The Egyptians, writes the Greek Herodotus, did not sacrifice cows, which were sacred to Isis.
+          pl: Egipcjanie, pisze Grek Herodot, nie składali w ofierze krów, które były poświęcone Izydzie.
         cites:
           - source: herodotus
             passage: "2.41"
@@ -1657,6 +1737,7 @@ sections:
       - id: worship-2
         text:
           en: He gives [[greek/demeter|Demeter]] as her Greek name.
+          pl: Według niego po grecku nazywa się ona [[greek/demeter|Demeter]].
         cites:
           - source: herodotus
             passage: "2.59"
@@ -1672,6 +1753,7 @@ sections:
       - id: worship-3
         text:
           en: At the city of Sais, Plutarch reports, the seated statue of a goddess taken for Isis bore an inscription.
+          pl: W mieście Sais, podaje Plutarch, posąg siedzącej bogini, uważanej za Izydę, nosił napis.
         cites:
           - source: isis-and-osiris
             passage: "9"
@@ -1684,6 +1766,9 @@ sections:
                 shown:
                   en:
                     text: I am all that has been and is and shall be, and no mortal has ever re-vealed my robe.
+                  pl:
+                    text: Jestem wszystkim, co było i jest, i będzie, a mojej szaty nie odsłonił dotąd żaden śmiertelnik.
+                    ours: true
           - source: edition-notes
             work: thrice-greatest-hermes-1
             passage: p. 273
@@ -1699,6 +1784,7 @@ sections:
       - id: worship-4
         text:
           en: The Egyptians, Diodorus writes, said that she appeared to the sick in their sleep and cured them.
+          pl: Egipcjanie, pisze Diodor, mówili, że ukazywała się ona chorym we śnie i ich uzdrawiała.
         cites:
           - source: diodorus
             passage: 1 p. 31
@@ -1715,6 +1801,7 @@ sections:
       - id: worship-5
         text:
           en: In *The Golden Ass* by the Latin writer Apuleius she says that some call her [[roman/ceres|Ceres]], but the Egyptians use her true name.
+          pl: W *Złotym ośle* łacińskiego pisarza Apulejusza mówi ona, że niektórzy nazywają ją [[roman/ceres|Cererą]], ale Egipcjanie używają jej prawdziwego imienia.
         cites:
           - source: golden-ass
             passage: "11.5"
@@ -1726,6 +1813,9 @@ sections:
               - text: Egyptians, which are excellent in all kind of ancient doctrine, and by their proper ceremonies accustom to worship me, do call me by my true name, Queen Isis.
                 shown:
                   en: {}
+                  pl:
+                    text: Egipcjanie, którzy celują we wszelkiej dawnej nauce i zwykli czcić mnie własnymi obrzędami, nazywają mnie moim prawdziwym imieniem, królową Izydą.
+                    ours: true
         check:
           verdict: supported
           date: 2026-12-25
@@ -1733,6 +1823,7 @@ sections:
       - id: worship-6
         text:
           en: Budge writes that her worship spread from Egypt to Greece, Italy, Spain and North Africa.
+          pl: Budge pisze, że jej kult rozprzestrzenił się z Egiptu do Grecji, Italii, Hiszpanii i Afryki Północnej.
         cites:
           - source: edition-notes
             work: legends-of-the-gods
@@ -1751,6 +1842,7 @@ sections:
       - id: worship-7
         text:
           en: In places in the south of Egypt it lasted, he adds, until the beginning of the 5th century AD.
+          pl: W niektórych miejscach na południu Egiptu przetrwał on, jak dodaje, do początku V w. n.e.
         cites:
           - source: gods-of-the-egyptians
             work: vol-2
@@ -1776,6 +1868,7 @@ sections:
       - id: festivals-1
         text:
           en: The Egyptians, Herodotus writes, held a solemn assembly for Isis at Busiris in the Nile Delta.
+          pl: Egipcjanie, pisze Herodot, urządzali uroczyste zgromadzenie ku czci Izydy w Busiris w delcie Nilu.
         cites:
           - source: herodotus
             passage: "2.59"
@@ -1792,6 +1885,7 @@ sections:
       - id: festivals-2
         text:
           en: Tens of thousands beat themselves in mourning after the sacrifice, but he would not say for whom.
+          pl: Po złożeniu ofiary dziesiątki tysięcy ludzi uderzały się na znak żałoby, ale Herodot nie chciał powiedzieć, po kim.
         cites:
           - source: herodotus
             passage: "2.61"
@@ -1808,6 +1902,7 @@ sections:
       - id: festivals-3
         text:
           en: In the month Athyr, Plutarch writes, priests showed a golden cow draped in black as a mask of mourning for the goddess.
+          pl: W miesiącu Athyr, pisze Plutarch, kapłani pokazywali złotą krowę okrytą czarną tkaniną jako maskę żałoby dla bogini.
         cites:
           - source: isis-and-osiris
             passage: "39"
@@ -1827,6 +1922,7 @@ sections:
       - id: festivals-4
         text:
           en: When the winter storms were over, *The Golden Ass* tells, her priests offered her a new ship, and sailing could begin.
+          pl: Gdy mijały zimowe burze, opowiada *Złoty osioł*, jej kapłani ofiarowywali jej nowy statek i można było zacząć żeglugę.
         cites:
           - source: golden-ass
             passage: "11.5"
