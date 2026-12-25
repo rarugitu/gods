@@ -9,7 +9,7 @@ claims:
   - id: g1
     text:
       en: Byblos is the land where, in Plutarch’s story, the chest with the body of [[egyptian/osiris|Osiris]] comes ashore and [[egyptian/isis|Isis]] finds it.
-      pl: Byblos to kraj, w którym w opowieści Plutarcha skrzynia z ciałem [[egyptian/osiris|Ozyrysa]] dociera do brzegu, a [[egyptian/isis|Izyda]] ją znajduje.
+      pl: Byblos to kraj, gdzie w opowieści Plutarcha skrzynia z ciałem [[egyptian/osiris|Ozyrysa]] dociera do brzegu, a [[egyptian/isis|Izyda]] ją znajduje.
     cites:
       - source: isis-and-osiris
         passage: "15–16"
@@ -67,9 +67,18 @@ checked:
   en:
     date: 2026-12-25
     fingerprint: sha256:21b04fe7da8fb3bfaa1c671fd97ee59375f2915638136c36811e9a4b1a2482d8
+  pl:
+    date: 2026-12-25
+    fingerprint: sha256:7166c1b0c1c4d1e76d09947334d819ebbec92d3c97c5d5dc6c9263db4ab0fc97
+    of: sha256:3f6113ea17568da11f06709b2a2c0676de25545095934845cba7f80f43956b86
 approvals:
   en:
     by: checks
     date: 2026-12-25
     fingerprint: sha256:21b04fe7da8fb3bfaa1c671fd97ee59375f2915638136c36811e9a4b1a2482d8
+    with: egyptian/anubis
+  pl:
+    by: checks
+    date: 2026-12-25
+    fingerprint: sha256:7166c1b0c1c4d1e76d09947334d819ebbec92d3c97c5d5dc6c9263db4ab0fc97
     with: egyptian/anubis

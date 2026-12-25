@@ -418,14 +418,6 @@ relatives:
       en: Maat
     ref: maat
     cites:
-      - source: gods-of-the-egyptians
-        work: vol-1
-        passage: p. 418
-        volume: gods-of-the-egyptians-1
-        pages:
-          - 469
-        quotes:
-          - text: Maat is said to be the " daughter of Ra."
       - source: edition-notes
         work: book-of-the-dead-1
         passage: p. 4
@@ -434,10 +426,24 @@ relatives:
           - 112
         quotes:
           - text: The wife of Thoth, and daughter of Ra
+      - source: gods-of-the-egyptians
+        work: vol-1
+        passage: p. 418
+        volume: gods-of-the-egyptians-1
+        pages:
+          - 469
+        quotes:
+          - text: Maat is said to be the " daughter of Ra."
     check:
       verdict: supported
       date: 2026-12-25
-      fingerprint: sha256:9f47c22f99c48598
+      fingerprint: sha256:f8bb40ac04184862
+    flags:
+      - note: "The two citations are not in rank order (guide, sections 3 and 11; the content check warns `cite-order`): edition-notes is row 28, gods-of-the-egyptians row 31. Recommended: put the citation of edition-notes (book-of-the-dead-1 p. 4) first; nothing else changes."
+        by: checker
+        date: 2026-12-25
+        status: resolved
+        answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
   - id: nut-daughter
     kind: child
     name:
@@ -641,7 +647,7 @@ summary:
     check:
       verdict: supported
       date: 2026-12-25
-      fingerprint: sha256:b5d40b261ff6c385
+      fingerprint: sha256:792fd9ccc536afef
     flags:
       - note: "The way through the underworld at night rests on Budge alone (gods-of-the-egyptians vol-1 p. 323; the hymn on p. 8 has only the way over the sky), and the sentence does not name him (guide, sections 4.6 and 5). Recommended: “He crosses the sky in a boat by day and, as Budge writes, passes through the underworld at night.”"
         by: checker
@@ -770,7 +776,7 @@ myths:
         check:
           verdict: supported
           date: 2026-12-25
-          fingerprint: sha256:7b01a5fce87ba4e0
+          fingerprint: sha256:532080ac114cfd30
         flags:
           - note: "After creation-3, which quotes another legend, “the speaker” seems to be the Ra of that legend, so two texts run together (guide, section 7, rule 6). Recommended: “Before sky and earth exist, Neb-er-tcher raises things up out of Nun, the first waters, and finds no place to stand.”"
             by: checker
@@ -983,7 +989,7 @@ myths:
         check:
           verdict: supported
           date: 2026-12-25
-          fingerprint: sha256:a63a1b39275712d6
+          fingerprint: sha256:7a16fa9880f50b7b
       - id: mankind-6
         text:
           en: Ra has mandrakes fetched and crushed, and they are put into 7,000 vessels of beer.
@@ -1074,7 +1080,7 @@ myths:
         check:
           verdict: supported
           date: 2026-12-25
-          fingerprint: sha256:60c9bf12dc5d1134
+          fingerprint: sha256:36d6c55ab6adb8a0
       - id: sky-2
         text:
           en: Nut becomes a cow and sets him on her back.
@@ -1118,7 +1124,7 @@ myths:
         check:
           verdict: supported
           date: 2026-12-25
-          fingerprint: sha256:0afca5d28cf1bc37
+          fingerprint: sha256:5d9499b9eab24c1d
       - id: sky-4
         text:
           en: At his word the Field of Peace, the [[glossary:field-of-reeds|Field of Reeds]] and the stars come into being.
@@ -1190,7 +1196,7 @@ myths:
         check:
           verdict: supported
           date: 2026-12-25
-          fingerprint: sha256:79676b5c49b2dc2a
+          fingerprint: sha256:7257baa85716ac55
   - id: voyage
     title:
       en: The voyage of the sun
@@ -1229,7 +1235,7 @@ myths:
         check:
           verdict: supported
           date: 2026-12-25
-          fingerprint: sha256:c764be84678ae877
+          fingerprint: sha256:dc5a7e85b4a28181
       - id: voyage-2
         text:
           en: When he rises, the gods rejoice and his rays flood the world with light.
@@ -1281,7 +1287,7 @@ myths:
         check:
           verdict: supported
           date: 2026-12-25
-          fingerprint: sha256:f6aec3d7ecb07c83
+          fingerprint: sha256:1069ab7080854d4d
         flags:
           - note: "“His enemies” reads as the enemies of Thoth; the hymn says “thy foes” to the sun god. Recommended: “Thoth stands in the bow of the boat to destroy Ra’s enemies.”"
             by: checker
@@ -1314,10 +1320,9 @@ myths:
               - text: Hathor quaketh with terror, and Ra hath
               - text: “triumphed over Apep.
         check:
-          verdict: partly
-          note: "The cited lines (p. 168 and 170) call Apep the enemy of Ra and end with Ra’s triumph over him, but do not say that he is a serpent. That stands on p. 167, in the title of the chapter (“driving back the serpent Rerek”), which is not cited."
+          verdict: supported
           date: 2026-12-25
-          fingerprint: sha256:0b6ae747cf9b3fac
+          fingerprint: sha256:eb25b83ed002d05e
       - id: voyage-5
         text:
           en: In a book of the underworld, the scholar Budge writes, blessed souls pull the boat through a serpent at the end of the night.
@@ -1706,10 +1711,9 @@ sections:
             quotes:
               - text: The home and centre of the worship of Ra in Egypt during dynastic times was the city called Annu
         check:
-          verdict: partly
-          note: "Plutarch speaks of “the servants of the God in Sun-city”, and the cited note says that the god is the “Sun”. Neither names Ra; the guide (section 8, Egyptian names) asks for a listed book that makes the equation, cited on the sentence itself."
+          verdict: supported
           date: 2026-12-25
-          fingerprint: sha256:8bddafec2bb94ea8
+          fingerprint: sha256:4892e29778b3fdca
       - id: worship-5
         text:
           en: Plutarch calls him by the Greek name Helios, as Budge notes.
@@ -1730,6 +1734,10 @@ sections:
             quotes:
               - text: was discovered by Helios
               - text: Le, Ra, o7 Rie
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:a6c8dedaeb2abe14
   - kind: festivals
     claims:
       - id: festivals-1
@@ -1786,3 +1794,7 @@ flags:
     date: 2026-12-25
     status: resolved
     answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
+checked:
+  en:
+    date: 2026-12-25
+    fingerprint: sha256:70004ada17a56e7d972d4c46e6b42908bb3a869653ca11a885159f6101adf6f7

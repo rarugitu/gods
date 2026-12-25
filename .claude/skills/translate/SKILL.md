@@ -34,7 +34,13 @@ Print the English fingerprint of every file you will write in, and compare it wi
    - If the sentence already carries a citation of a listed Polish printing, write its `shown.pl.text` by section 10 of the guide: only the spelling changes that section allows, changed names in square brackets, proofread against the page image (`node tools/sources/page-image.ts <volume> <scan page> <file.jpg>`).
    - Otherwise give our own translation on the English quote: `shown.pl: { text: …, ours: true }`.
    - **Never add a citation or a stored quote.** The English fingerprint covers them all, and the English approval would be lost. If you find a fitting Polish printing that the page does not cite, flag it once, with your recommendation, and use our own translation.
-6. Read the Polish from start to end without the English, and mend what does not sound Polish.
+6. Read the Polish from start to end without the English, and mend what does not sound Polish. What the language checks found most often:
+   - "ona" or "on" after the verb: repeat the name, or write "bogini", "bóg".
+   - The subject changes between two sentences and is not named.
+   - A phrase at the end belongs to the wrong word ("zjednuje sobie ludzi bez broni").
+   - A participle for the English "by …ing": use "by" or "i dzięki temu".
+   - The past tense after "mówili, że" for what people believed: use the present.
+   - A noun of action as a title ("Powalenie"): use a participle ("Powalony").
 
 If an English sentence seems wrong, do not mend it in Polish. Translate it as it stands and report it.
 
