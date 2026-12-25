@@ -1,0 +1,261 @@
+god: norse/freyja
+source: prose-edda
+harvested: 2026-12-24
+
+search:
+  - how: "node tools/sources/find.ts norse/freyja --source prose-edda --content text: 22 hits (22 sure, 0 to read), all read in context"
+  - how: "Read whole, for eight gods at once: The Fooling of Gylfe, its Afterword, Brage's Talk, its Afterword and the Extracts from the Poetical Diction (scan pages 57–227); of the Foreword scan pages 48–54, the other pages by their hits"
+  - how: "Every passage kept here was compared with the same passage of juengere-edda; the result opens each note. Where Anderson's passage is a stanza that Felix Genzmer translated in the German book, the note says that the comparison is not possible"
+  - how: "Passed over as bare mentions: Freyja in the lists of the goddesses at two feasts (161, 195)"
+  - how: "Anderson's own pages (preface, introduction, notes, vocabulary, index) and his footnotes are not harvested here; they belong to edition-notes"
+coverage: full
+unread: ""
+
+passages:
+  # The Fooling of Gylfe. Har, Jafnhar and Thride answer Ganglere (King Gylfe).
+  - id: g24a
+    work: gylfe
+    passage: "24"
+    volume: prose-edda
+    pages: [93, 94]
+    topics: [parents, siblings, appearance]
+    says: >-
+      Njord in Noatun then had two children, a son Frey and a daughter
+      Freyja. They were fair of face and mighty.
+    quotes:
+      - text: "Njord, in Noatun, afterward begat two"
+        page: 93
+      - text: "They were fair of face, and"
+        page: 93
+      - text: "Frey is the most famous of the asas."
+        page: 94
+    names: [Njord, Frey, Freyja, Noatun]
+    note: "Cross-check: juengere-edda gylfaginning 24 (scan page 80) agrees. The mother is not named; the sentence follows the account of Njord's marriage with Skade."
+
+  - id: g24c
+    work: gylfe
+    passage: "24"
+    volume: prose-edda
+    pages: [94]
+    topics: [domains, symbols, other]
+    says: >-
+      Freyja is the most famous of the goddesses. Her dwelling in heaven
+      is Folkvang. When she rides to battle, half of the slain are hers
+      and half Odin's. Her hall Sesrymner is large and beautiful. She
+      drives a car drawn by two cats.
+    quotes:
+      - text: "Freyja is the most famous of the goddesses. She has in heaven a dwelling which is called Folkvang, and when she rides to the battle, one half of the slain belong to her, and the other half to Odin."
+        page: 94
+      - text: "she drives in a car drawn by two cats"
+        page: 94
+    names: [Freyja, Folkvang, Odin, Sesrymner]
+    note: "Cross-check: juengere-edda gylfaginning 24 (scan page 80) agrees. gylfe 20 and 39 (scan pages 88, 89, 112) give all the fallen to Odin. A stanza of the Elder Edda follows (Anderson's footnote: Grimner's Lay, 14)."
+
+  - id: g24d
+    work: gylfe
+    passage: "24"
+    volume: prose-edda
+    pages: [94]
+    topics: [domains, worship, names]
+    says: >-
+      Freyja listens kindly to those who call on her. From her name
+      comes the title 'frur' for women of birth and wealth. She is fond
+      of love songs, and it is good to call on her in love affairs.
+    quotes:
+      - text: "She lends a favorable ear to men who call upon her, and it is from her name the title has come that women of birth and wealth are called frur."
+        page: 94
+      - text: "She is fond of love ditties, and it is good to call on her in love affairs."
+        page: 94
+    names: [Freyja]
+    note: "Cross-check: juengere-edda gylfaginning 24 (scan page 80) agrees. 'She' is Freyja, named at the opening of the account of her."
+
+  - id: g36b
+    work: gylfe
+    passage: "36"
+    volume: prose-edda
+    pages: [105]
+    topics: [consorts, children, names, symbols, myth]
+    story: freyja-and-od
+    says: >-
+      Freyja is ranked with Frigg. She is married to Oder, and their
+      daughter is Hnos, so fair that precious things are named after
+      her. Oder went far away. Freyja weeps for him, and her tears are
+      red gold. She has many names, because she called herself
+      differently among the peoples to whom she came in search of him:
+      Mardol, Horn, Gefn and Syr. She owns the necklace Brising and is
+      called Vanadis.
+    quotes:
+      - text: "The sixth is Freyja, who is ranked with Frigg. She is wedded to the man whose name is Oder; their daughter's name is Hnos"
+        page: 105
+      - text: "Oder went far away. Freyja weeps for him, but her tears are red gold."
+        page: 105
+      - text: "She is called Mardol, Horn, Gefn, and Syr."
+        page: 105
+      - text: "and she is called Vanadis"
+        page: 105
+    names:
+      [Freyja, Frigg, Oder, Hnos, Mardol, Horn, Gefn, Syr, Brising, Vanadis]
+    note: "Cross-check: juengere-edda gylfaginning 35 (scan page 87) agrees; it translates Syr as 'Sau' (sow). 'She has the neck- lace Brising' is broken over a line. How she got the necklace is not told in this book."
+
+  - id: g43a
+    work: gylfe
+    passage: "43"
+    volume: prose-edda
+    pages: [117, 118]
+    topics: [myth]
+    story: sleipnir
+    says: >-
+      When the gods had made Midgard and Valhal, a builder offered to
+      build them a burg safe against the giants. As his reward he wanted
+      Freyja and the sun and the moon. The gods agreed, if he finished
+      it in one winter without any man's help. At Loke's suggestion he
+      was allowed his horse Svadilfare, which hauled huge rocks by
+      night.
+    quotes:
+      - text: "he should have Freyja, and he wanted the sun and moon besides"
+        page: 117
+      - text: "they should allow him to have the help of his horse, called Svadilfare, and at the suggestion of Loke this was granted him"
+        page: 118
+    names: [Freyja, Loke, Svadilfare]
+    note: "Cross-check: juengere-edda gylfaginning 42 (scan page 95) agrees. Freyja is the price and does not act. The label is the one in use for this story in evidence/norse/odin."
+
+  - id: g51c
+    work: gylfe
+    passage: "51"
+    volume: prose-edda
+    pages: [142]
+    topics: [myth, symbols]
+    story: death-of-baldr
+    says: >-
+      To Balder's funeral came first Odin with Frigg, the valkyries and
+      his ravens. Frey rode in a chariot drawn by the boar Gullinburste,
+      or Slidrugtanne. Freyja drove her cats. Many frost-giants and
+      mountain-giants came too. Odin laid the ring Draupner on the pile,
+      and Balder's horse was led to it with all its harness.
+    quotes:
+      - text: "First of all came Odin, accompanied by Frigg and the valky- ries and his ravens."
+        page: 142
+      - text: "Frey came riding in his chariot drawn by the boar called Gullinburste or Slidrugtanne."
+        page: 142
+      - text: "Freyja drove her cats"
+        page: 142
+      - text: "Balder's horse, fully caparisoned, was led to his master's pile."
+        page: 142
+    names:
+      [Balder, Odin, Frigg, Frey, Freyja, Gullinburste, Slidrugtanne, Draupner]
+    note: "Cross-check: juengere-edda gylfaginning 49 (scan page 113) agrees."
+
+  # Brage's Talk. Brage tells the stories to Æger.
+  - id: b2b
+    work: brage
+    passage: "2"
+    volume: prose-edda
+    pages: [164, 165]
+    topics: [myth, symbols]
+    story: theft-of-idun
+    says: >-
+      Loke lured Idun into a forest, and the giant Thjasse in the shape
+      of an eagle carried her off. The asas grew grey and old. They
+      threatened Loke with death or torture, and he promised to bring
+      her back if Freyja lent him her falcon-guise. He turned Idun into
+      a nut and flew off with her. Thjasse followed as an eagle; the
+      asas lit a fire at the wall, his feathers burned, and they killed
+      him within the gates of Asgard.
+    quotes:
+      - text: "The asas were ill at ease on account of the disappearance of Idun, — they became gray- haired and old."
+        page: 164
+      - text: "promised to bring Idun back from Jotunheim if Freyja would lend him the falcon-guise that she had"
+        page: 165
+      - text: "The asas were on hand and slew the giant Thjasse within the gates of Asgard"
+        page: 165
+    names: [Loke, Idun, Thjasse, Freyja]
+    note: "Cross-check: juengere-edda skaldskaparmal 1 (scan pages 125, 126) agrees. Freyja only lends the falcon-guise. In poetical-diction p. 176 (scan page 184) such a guise is Frigg's."
+
+  # Extracts from the Poetical Diction
+  - id: p170
+    work: poetical-diction
+    passage: "p. 169–171"
+    volume: prose-edda
+    pages: [177, 178, 179]
+    topics: [myth]
+    story: thor-and-hrungnir
+    says: >-
+      The giant Hrungner, who had galloped after Odin into Asgard, drank
+      from Thor's bowls and boasted that he would carry off Valhal, kill
+      all the gods and take home only Freyja and Sif. Freyja poured for
+      him. When the asas named Thor, he was at once in the hall,
+      swinging his hammer. Hrungner said that he was under Odin's
+      protection and that it would bring Thor little honour to kill him
+      unarmed. He challenged him to a duel at Grjottungard, the first
+      challenge Thor ever had.
+    quotes:
+      - text: "kill all the gods except Freyja and Sif, whom he was going to take home with him"
+        page: 178
+      - text: "At once Thor was in the hall, swung his hammer in the air"
+        page: 178
+      - text: "Thor was by no means the man to refuse to fight a duel when he was challenged, an honor which never had been shown him before."
+        page: 179
+    names: [Thor, Hrungner, Freyja, Sif, Odin, Grjottungard]
+    note: "Cross-check: juengere-edda skaldskaparmal 17 (scan pages 152, 153) agrees. 'When Freyja went forward to refill the bowls for him' (scan page 178); the German adds that she alone dared to ('Freyja allein wagte es')."
+
+  - id: p183
+    work: poetical-diction
+    passage: "p. 183"
+    volume: prose-edda
+    pages: [191]
+    topics: [other]
+    says: >-
+      Eilif's song Thor's Drapa calls Thor Freyja's old friend and
+      Thruda's father, and says that he is much worshipped.
+    quotes:
+      - text: "But the battle-hastener, Freyja's old friend"
+        page: 191
+      - text: "Against Thruda's* father"
+        page: 191
+      - text: "The much worshiped thunderer"
+        page: 191
+    names: [Freyja, Thruda, Thor]
+    note: "Cross-check: juengere-edda skaldskaparmal 18 (scan pages 166, 167) agrees except: 'thunderer' has no counterpart in stanza 91 there, which has 'Stets hehr man ihn ehret' (men always honour him highly). `says` leaves the word out. 'Freyja's old friend' is Thor. Nothing more is told of it; the German has 'Gar hold der Thröng' (stanza 88), Freyja by the editors' note."
+
+  - id: p185
+    work: poetical-diction
+    passage: "p. 185–187"
+    volume: prose-edda
+    pages: [193, 194, 195]
+    topics: [symbols]
+    says: >-
+      Thjodolf's song Haustlong tells the theft of Idun. It calls Loke
+      Farbaute's son, the husband of Sigyn, the friend of Honer, the
+      wolf's father, Lopt and Brisingamen's thief. The gods bound him
+      and threatened him with death unless he brought Idun back, and he
+      flew off in the guise of a falcon.
+    quotes:
+      - text: "Bade Farbaute's son Quickly to share The ox with the giant"
+        page: 193
+      - text: "Brisingamen's thief Afterward brought Idun To the gard of the giant."
+        page: 194
+      - text: "The friend of Honer flew In the guise of a falcon"
+        page: 194
+    names: [Loke, Farbaute, Sigyn, Honer, Lopt, Idun, Thjasse, Brisingamen]
+    note: "Cross-check: juengere-edda skaldskaparmal 22 (scan pages 169, 170, 171, 172) agrees on these points and disagrees on two: Anderson gives the threat to Thor ('Spake Thor'), the German to the assembled gods; and Anderson calls Thjasse 'Skade's foster-son', the German 'Skigöttins Vater' (the ski-goddess's father). `says` leaves both out. Only for the necklace: Loke is 'Brisingamen's thief'. The book does not tell that theft; that Brising is Freyja's is in gylfe 36 (g36b)."
+
+  - id: p187a
+    work: poetical-diction
+    passage: "p. 187"
+    volume: prose-edda
+    pages: [195]
+    topics: [symbols, names]
+    says: >-
+      Gold may be called Freyja's tears, Freyja's eyes, Sif's hair or
+      Fulla's head-gear.
+    quotes:
+      - text: "Freyja's tears; the chatter, talk or word of the giants"
+        page: 195
+    names: [Freyja, Sif, Fulla]
+    note: "Cross-check: juengere-edda skaldskaparmal 32 (scan page 184) agrees except: for 'Freyja's eyes' it has the rain or hail of Freyja's eyes ('Regen oder Hagel des Draupnir oder der Augen Freyjas'). The reason, that she weeps red gold for Oder, is in gylfe 36 (g36b)."
+
+silent:
+  - topic: birth
+    how: "No passage tells of the birth or childhood."
+  - topic: festivals
+    how: "No passage names a feast held for the god or a date."

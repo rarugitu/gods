@@ -1,0 +1,123 @@
+god: norse/tyr
+source: juengere-edda
+harvested: 2026-12-24
+
+search:
+  - how: "node tools/sources/find.ts norse/tyr --source juengere-edda --content text: 24 hits (0 sure, 24 to read), all read in context. The god stands on scan pages 80, 81, 84, 86, 119, 124, 131, 149 and 185. Elsewhere the word means 'god' in the name of another: Odin (131), Thor (157), the giant Thjassi (169), princes (294, 315, 318)"
+  - how: "This file holds only what confirms, corrects or adds to prose-edda, the same work in English, whose file has the full account; a topic without a passage here is not silent for that reason"
+  - how: "Read whole, for five gods at once: Gylfis Betörung 1 to 4, 15 to 17, 22 to 34, 40, 41 and 49 to 53 (scan pages 56–59, 69–73, 78–87, 93, 94, 110–122) and Die Dichtersprache 1, 5 to 16, 22, 33 and 34 (scan pages 124–131, 147–151, 168–173, 184–186); the other chapters by their hits, with the lines around them"
+  - how: "The recognised Fraktur has many errors (long s as 'f', F as 'S', K as 'B', 'R' or 'P', G as 'B'). Quotes keep them as stored; the forms in `names` are the harvester's reading"
+  - how: "Excluded, never quoted or used: the stanzas translated by Felix Genzmer. Hits in the Strophenverzeichnis (from scan page 282) have no address"
+coverage: full
+unread: ""
+
+passages:
+  # Gylfis Betörung. Hoch, Ebenhoch and Dritt answer Gangleri (King Gylfi).
+  - id: gy25a
+    work: gylfaginning
+    passage: "25"
+    volume: juengere-edda
+    pages: [80, 81]
+    topics: [names, domains, worship]
+    says: >-
+      Tyr is the boldest and most courageous of the Aesir and often decides
+      who wins in battles. Warriors do well to call on him. A man who is
+      superior to others and fears nothing is called 'tysrüstig', one who
+      is cleverer than others 'tysklug'.
+    quotes:
+      - text: "entfcheidet vielfach über den Sieg in Schlach⸗ ten"
+        page: 80
+      - text: "tun gut, ihn anzurufen."
+        page: 80
+    names: [Tyr]
+    note: "Confirms prose-edda gylfe 25 (g25a), with 'vielfach' (often) where Anderson has 'sways victory' without a limit."
+
+  - id: gy25b
+    work: gylfaginning
+    passage: "25"
+    volume: juengere-edda
+    pages: [81]
+    topics: [myth, appearance]
+    story: binding-of-fenrir
+    says: >-
+      Tyr showed his courage when the Aesir lured the Fenris-wolf into the
+      fetter Gleipnir. The wolf did not trust them until they laid Tyr's
+      hand in his mouth as a pledge. He bit it off at the place now called
+      the wolf's joint. So Tyr is one-handed, and he does not count as a
+      peacemaker among men.
+    quotes:
+      - text: "da biß er die Hand ab, an der Stelle, die jegt „Wolfsglied“"
+        page: 81
+      - text: "und fo ift er einhändig und gilt nicht als Sriedensftifter unter den Menfchen"
+        page: 81
+    names: [Tyr, Fenriswolf, Gleipnir]
+    note: "Corrects prose-edda gylfe 25 (g25b), where Tyr 'is now called a peacemaker among men': disagrees with Anderson's reading of the same sentence. The stored text says that the wolf bit 'als die Asen ihn losmachen wollten' (when they wanted to set him free); a 'nicht' seems to be missing in the print or in the recognition, for in chapter 34 the wolf stays bound. The page image was not looked at."
+
+  - id: gy34
+    work: gylfaginning
+    passage: "34"
+    volume: juengere-edda
+    pages: [84, 85, 86, 87]
+    topics: [myth]
+    story: binding-of-fenrir
+    says: >-
+      Only Tyr was bold enough to go up to the wolf and feed him. The wolf
+      broke the fetters Löding and Dromi. When Gleipnir was to be tried he
+      asked for a hand in his mouth as a pledge. Nobody would give his,
+      until Tyr held out his right hand. The band held, and all laughed but
+      Tyr, who lost his hand. The wolf lies bound until Ragnarök.
+    quotes:
+      - text: "heranzutreten und ihm Sutter zu geben"
+        page: 84
+      - text: "Tyr feine rechte Hand bergab und fie dem Wolf ins Maul legte"
+        page: 86
+      - text: "Da lachten alle, nur Tyr nicht; der büßte feine Hand ein"
+        page: 86
+    names: [Tyr, Löding, Dromi, Gleipnir]
+    note: "Confirms prose-edda gylfe 35 (g35a to g35d). 'Dromi' is twice as strong as the first fetter here ('doppelt so starke'), 'by one-half stronger' in Anderson. The translator's footnote on scan page 86 remarks that Tyr could have drawn his hand back in time and did not, out of honour: that is his view, for edition-notes."
+
+  - id: gy51
+    work: gylfaginning
+    passage: "51"
+    volume: juengere-edda
+    pages: [118, 119]
+    topics: [myth]
+    story: ragnarok
+    says: >-
+      At Ragnarök the dog Garm, who lies bound before the Gnipahellir, has
+      got free. He fights with Tyr, and the two kill each other.
+    quotes:
+      - text: "bat mit Tyr zu Pämpfen, und beide töten ein- ander"
+        page: 119
+    names: [Garm, Tyr]
+    note: "Confirms prose-edda gylfe 56 (g56). Garm is named in the last line of scan page 118; 'Diefer' before the quote is he."
+
+  # Die Dichtersprache
+  - id: sk9
+    work: skaldskaparmal
+    passage: "9"
+    volume: juengere-edda
+    pages: [149]
+    topics: [names, parents, domains, variant]
+    says: >-
+      In the language of poetry Tyr is called the one-handed As, the
+      foster-father of the wolf, god of battles and son of Odin.
+    quotes:
+      - text: "händigen Afen, des Wolfes Pflegevater, Bott der Kämpfe, Odins Sohn"
+        page: 149
+    names: [Tyr, Odin]
+    note: "Not in prose-edda: Anderson's Extracts leave this chapter out. The only passage of the two books that names his father. Variant: disagrees with poetic-edda hymiskvitha, where Tyr calls the giant Hymir's kettle his father's and is Hymir's son. The quote begins inside the word 'Ein-händigen', broken over the line."
+
+silent:
+  - topic: symbols
+    how: "No animal, plant or object is called his."
+  - topic: siblings
+    how: "None is named as his. Other sons of Odin are named in their own chapters."
+  - topic: consorts
+    how: "None is named."
+  - topic: children
+    how: "None is named."
+  - topic: birth
+    how: "Nothing is told of his birth or childhood."
+  - topic: festivals
+    how: "No feast or date is named."

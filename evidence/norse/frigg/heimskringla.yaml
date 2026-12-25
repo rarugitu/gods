@@ -1,0 +1,55 @@
+god: norse/frigg
+source: heimskringla
+harvested: 2026-12-24
+
+search:
+  - how: "node tools/sources/find.ts norse/frigg --source heimskringla --content text: 1 hit (1 sure), read in context."
+  - how: "The Ynglinga Saga was read whole (heimskringla-1, scan pages 240–285), with the verses and the footnotes. Frigg is named only in chapter 3; the wife whom Odin takes in Sweden is Skada (chapter 9)."
+coverage: full
+unread: ""
+
+passages:
+  - id: y3
+    work: ynglinga-saga
+    passage: "3"
+    volume: heimskringla-1
+    pages: [241, 242]
+    topics: [consorts, myth]
+    story: odins-brothers-and-frigg
+    says: >-
+      Odin's two brothers, Ve and Vitir, governed the kingdom when he was
+      absent. Once he stayed away so long that his people doubted whether he
+      would ever return. His brothers divided his estate, and both of them
+      took his wife Frigg to themselves. Odin soon came home and took his
+      wife back.
+    quotes:
+      - text: "both of them took his wife Frigg to themselves. Odin soon after returned home"
+        page: 242
+    names: [Frigg, Odin, Ve, Vitir]
+    note: >-
+      The words after the quote are "and took his wife back"; the stored
+      text misreads "wife" there. The saga tells of Odin as a chief in Asia.
+      In poetic-edda lokasenna 26 Loki reproaches Frigg with the same
+      matter. The print has "Ve"; the stored text reads "Ye".
+
+silent:
+  - topic: names
+    how: "The saga was read whole. It gives no by-name and explains no name."
+  - topic: domains
+    how: "The saga was read whole; nothing is told."
+  - topic: symbols
+    how: "The saga was read whole; nothing is told."
+  - topic: parents
+    how: "The saga was read whole; none is named."
+  - topic: siblings
+    how: "The saga was read whole; none is named."
+  - topic: children
+    how: "The saga was read whole. Odin's \"many sons\" (chapter 5) are not said to be Frigg's."
+  - topic: birth
+    how: "The saga was read whole; nothing is told."
+  - topic: worship
+    how: "The saga was read whole. No sacrifice or temple is Frigg's, and she receives no domain in chapter 5."
+  - topic: festivals
+    how: "The saga was read whole; none is named."
+  - topic: appearance
+    how: "The saga was read whole; nothing is told."

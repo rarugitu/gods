@@ -1,0 +1,379 @@
+god: norse/baldr
+source: prose-edda
+harvested: 2026-12-24
+
+search:
+  - how: "node tools/sources/find.ts norse/baldr --source prose-edda --content text: 40 hits (40 sure, 0 to read), all read in context"
+  - how: "Read whole, for eight gods at once: The Fooling of Gylfe, its Afterword, Brage's Talk, its Afterword and the Extracts from the Poetical Diction (scan pages 57–227); of the Foreword scan pages 48–54, the other pages by their hits"
+  - how: "Every passage kept here was compared with the same passage of juengere-edda; the result opens each note. Where Anderson's passage is a stanza that Felix Genzmer translated in the German book, the note says that the comparison is not possible"
+  - how: "Passed over as a bare mention: Nanna in the list of the goddesses (161)"
+  - how: "Anderson's own pages (preface, introduction, notes, vocabulary, index) and his footnotes are not harvested here; they belong to edition-notes"
+coverage: full
+unread: ""
+
+passages:
+  # Foreword: the gods as men from Troy
+  - id: f10
+    work: foreword
+    passage: "10"
+    volume: prose-edda
+    pages: [53, 54]
+    topics: [parents, names, children, variant]
+    says: >-
+      Odin set three sons over Saxland. One was Beldegg, 'whom we call
+      Balder', who had the land now called Vestfal; his son was Brander.
+    quotes:
+      - text: "Another son of Odin hight Beldegg, whom we call Balder"
+        page: 54
+      - text: "he possessed the land which now hight Vestfal"
+        page: 54
+    names: [Beldegg, Balder, Odin, Brander]
+    note: "Cross-check: not found in juengere-edda, which has no Foreword. Disagrees with gylfe 32 (g32), where Balder's son is Forsete."
+
+  # The Fooling of Gylfe. Har, Jafnhar and Thride answer Ganglere (King Gylfe).
+  - id: g15
+    work: gylfe
+    passage: "15"
+    volume: prose-edda
+    pages: [81]
+    topics: [symbols]
+    says: >-
+      The asas ride every day over Bifrost to their place of judgment at
+      the fountain of Urd. Balder's horse was burned with him. Thor goes
+      there on foot and wades rivers.
+    quotes:
+      - text: "The asas ride hither every day over Bifrost"
+        page: 81
+      - text: "Thor goes on foot to the doomstead, and wades the following rivers"
+        page: 81
+    names: [Thor, Balder, Bifrost]
+    note: "Cross-check: juengere-edda gylfaginning 15 (scan pages 70, 71) agrees (prose; the stanza that names the rivers is excluded there). The words on Balder are broken over a line ('Bal- der's horse was burned with him') and are not quoted; his horse is on the pyre in gylfe 51 (g51c)."
+
+  - id: g22
+    work: gylfe
+    passage: "22"
+    volume: prose-edda
+    pages: [91, 92]
+    topics: [parents, appearance, domains, symbols]
+    says: >-
+      Balder is Odin's second son. He is the best, and all praise him.
+      He is so fair and bright that rays of light come from him; a
+      plant, the whitest of all, is likened to him. He is the wisest,
+      mildest and most eloquent of the asas. He lives in Breidablik in
+      heaven, where nothing unclean can enter.
+    quotes:
+      - text: "Odin's second son is Balder, and of him good things are to be told. He is the best, and all praise him."
+        page: 91
+      - text: "He is so fair of face and so bright that rays of light issue from him"
+        page: 91
+      - text: "He inhabits the place in heaven called Breidablik, and there nothing unclean can enter."
+        page: 92
+    names: [Balder, Odin, Breidablik]
+    note: "Cross-check: juengere-edda gylfaginning 22 (scan page 78) disagrees on his judgments: Anderson 'none can alter the judgment he has pronounced', the German 'daß keiner seiner Urteilssprüche Bestand behält' (that none of his judgments holds). It also differs on the plant: likened to his brow in Anderson, to his eyelash ('Wimper') in the German. The rest agrees; `says` leaves both points out. The page must not say that his judgments cannot be altered, nor cite Anderson for the opposite. The first son is Thor (gylfe 9)."
+
+  - id: g32
+    work: gylfe
+    passage: "32"
+    volume: prose-edda
+    pages: [97, 98]
+    topics: [children, consorts]
+    says: >-
+      Forsete is a son of Balder and Nanna, Nep's daughter. His hall in
+      heaven is Glitner, and all who bring him their disputes go away
+      reconciled.
+    quotes:
+      - text: "Forsete is a son of Balder and Nanna, Nep's"
+        page: 97
+      - text: "All who come to him with disputes go away perfectly reconciled."
+        page: 98
+    names: [Forsete, Balder, Nanna, Glitner]
+    note: "Cross-check: juengere-edda gylfaginning 32 (scan page 83) agrees (it calls the hall 'Glastheim')."
+
+  - id: g50a
+    work: gylfe
+    passage: "50"
+    volume: prose-edda
+    pages: [139]
+    topics: [myth]
+    story: death-of-baldr
+    says: >-
+      Balder had dreams that foretold danger to his life. The asas
+      decided to seek safety for him against every kind of harm, and
+      Frigg took an oath from fire, water, iron and all metals, stones,
+      earth, trees, sicknesses, beasts, birds and creeping things not to
+      hurt him. Then the asas amused themselves by shooting, hewing and
+      throwing stones at him, and nothing harmed him.
+    quotes:
+      - text: "Balder dreamed dreams great and dangerous to his life"
+        page: 139
+      - text: "Frigg ex- acted an oath from fire, water, iron and all kinds of metal"
+        page: 139
+      - text: "no matter what they did, no harm came to him, and this seemed to all a great honor"
+        page: 139
+    names: [Balder, Frigg]
+    note: "Cross-check: juengere-edda gylfaginning 49 (scan pages 110, 111) agrees."
+
+  - id: g50b
+    work: gylfe
+    passage: "50"
+    volume: prose-edda
+    pages: [139, 140]
+    topics: [myth]
+    story: death-of-baldr
+    says: >-
+      It displeased Loke that Balder was not hurt. He went to Frigg in
+      Fensal in the likeness of a woman and learned from her that a
+      little shrub west of Valhal, the mistletoe, had seemed to her too
+      young to swear. Loke pulled it up and went to the meeting.
+    quotes:
+      - text: "West of Valhal there grows a little shrub that is called the mistletoe, that seemed to me too young to exact an oath from."
+        page: 140
+      - text: "Loke went and pulled up the mistletoe and proceeded to the meeting."
+        page: 140
+    names: [Loke, Frigg, Fensal, Balder]
+    note: "Cross-check: juengere-edda gylfaginning 49 (scan page 111) agrees. Frigg speaks in the first quote."
+
+  - id: g50c
+    work: gylfe
+    passage: "50"
+    volume: prose-edda
+    pages: [140, 141]
+    topics: [myth]
+    story: death-of-baldr
+    says: >-
+      Hoder stood apart, because he was blind. Loke gave him the
+      mistletoe and showed him where Balder stood. Hoder shot, the dart
+      pierced Balder, and he fell dead. This was the greatest misfortune
+      that ever happened to gods and men. The asas were struck
+      speechless, and no one could take vengeance, because they were in
+      a holy place of peace.
+    quotes:
+      - text: "Hoder took the mistletoe and shot at Balder under the guidance of Loke. The dart pierced him and he fell dead to the ground."
+        page: 140
+      - text: "This is the greatest misfortune that has ever happened to gods and men."
+        page: 140
+      - text: "being assembled in a holy peace-stead, no one could take vengeance"
+        page: 141
+    names: [Hoder, Balder, Loke]
+    note: "Cross-check: juengere-edda gylfaginning 49 (scan pages 111, 112) agrees. The passage does not call Hoder his brother; both are sons of Odin in juengere-edda skaldskaparmal 5 and 13."
+
+  - id: g50d
+    work: gylfe
+    passage: "50"
+    volume: prose-edda
+    pages: [141]
+    topics: [myth]
+    story: death-of-baldr
+    says: >-
+      Frigg asked who of the asas would win all her love and favour by
+      riding to Hel to find Balder and offering Hel a ransom for his
+      return to Asgard. Hermod undertook the journey and rode off on
+      Odin's horse Sleipner.
+    quotes:
+      - text: "Frigg spoke and asked who there might be among the asas who desired to win all her love and good will by riding the way to Hel and trying to find Balder"
+        page: 141
+    names: [Frigg, Balder, Hel, Hermod, Sleipner, Odin]
+    note: "Cross-check: juengere-edda gylfaginning 49 (scan page 112) disagrees on who Hermod is: Anderson 'Hermod, the Nimble, Odin's swain', the German 'Hermod der Kühne' (the Bold), with nothing about Odin. The rest agrees; `says` leaves the point out. Hermod is Balder's brother in gylfe 52 (g52a)."
+
+  - id: g51a
+    work: gylfe
+    passage: "51"
+    volume: prose-edda
+    pages: [141, 142]
+    topics: [myth, symbols]
+    story: death-of-baldr
+    says: >-
+      The asas brought Balder's body to the sea. His ship Hringhorn was
+      very large, and they could not launch it for his pyre. They sent
+      for the giantess Hyrrokken, who came riding on a wolf with
+      serpents for reins. She pushed the ship out so hard that fire
+      sprang from the rollers and the earth shook. Thor would have
+      crushed her skull with his hammer, but all the gods asked peace
+      for her.
+    quotes:
+      - text: "Hringhorn was the name of Balder's ship"
+        page: 141
+      - text: "Hyrrokken went to the prow and launched the ship with one single push"
+        page: 142
+      - text: "Then Thor became wroth, grasped his hammer, and would forthwith have crushed her skull, had not all the gods asked peace for her."
+        page: 142
+    names: [Balder, Hringhorn, Hyrrokken, Thor]
+    note: "Cross-check: juengere-edda gylfaginning 49 (scan page 112) agrees except: the ship is 'the largest of all ships' in Anderson, only immensely large ('ungeheuer groß') in the German, which `says` follows."
+
+  - id: g51b
+    work: gylfe
+    passage: "51"
+    volume: prose-edda
+    pages: [142]
+    topics: [myth, consorts]
+    story: death-of-baldr
+    says: >-
+      Balder's body was carried onto the ship. His wife Nanna, daughter
+      of Nep, saw it, and her heart broke; she was laid on the pyre with
+      him. Thor stood by and hallowed the pile with Mjolner. A dwarf
+      named Lit ran before his feet, and Thor kicked him into the fire.
+    quotes:
+      - text: "when his wife, Nanna, daughter of Nep, saw this, her heart was broken with grief and she died"
+        page: 142
+      - text: "Before his feet ran a dwarf, whose name is Lit. Him Thor kicked with his foot and dashed him into the fire"
+        page: 142
+    names: [Balder, Nanna, Nep, Thor, Mjolner, Lit]
+    note: "Cross-check: juengere-edda gylfaginning 49 (scan page 113) agrees. 'His' in the first quote is Balder's, named in the line before."
+
+  - id: g51c
+    work: gylfe
+    passage: "51"
+    volume: prose-edda
+    pages: [142]
+    topics: [myth, symbols]
+    story: death-of-baldr
+    says: >-
+      To Balder's funeral came first Odin with Frigg, the valkyries and
+      his ravens. Frey rode in a chariot drawn by the boar Gullinburste,
+      or Slidrugtanne. Freyja drove her cats. Many frost-giants and
+      mountain-giants came too. Odin laid the ring Draupner on the pile,
+      and Balder's horse was led to it with all its harness.
+    quotes:
+      - text: "First of all came Odin, accompanied by Frigg and the valky- ries and his ravens."
+        page: 142
+      - text: "Frey came riding in his chariot drawn by the boar called Gullinburste or Slidrugtanne."
+        page: 142
+      - text: "Freyja drove her cats"
+        page: 142
+      - text: "Balder's horse, fully caparisoned, was led to his master's pile."
+        page: 142
+    names:
+      [Balder, Odin, Frigg, Frey, Freyja, Gullinburste, Slidrugtanne, Draupner]
+    note: "Cross-check: juengere-edda gylfaginning 49 (scan page 113) agrees."
+
+  - id: g52a
+    work: gylfe
+    passage: "52"
+    volume: prose-edda
+    pages: [143, 144]
+    topics: [myth, siblings]
+    story: death-of-baldr
+    says: >-
+      Hermod rode nine nights to Hel and found his brother Balder
+      sitting in the foremost seat. Hel said that Balder should go back
+      to the asas if all things, living and dead, wept for him; if
+      anything refused, he should stay with her.
+    quotes:
+      - text: "saw there sitting on the foremost seat his brother Balder"
+        page: 143
+      - text: "If all things, said she, both quick and dead, will weep for him, then he shall go back to the asas"
+        page: 144
+    names: [Hermod, Balder, Hel]
+    note: "Cross-check: juengere-edda gylfaginning 49 (scan pages 113, 114) agrees. 'His brother' is Hermod's."
+
+  - id: g52b
+    work: gylfe
+    passage: "52"
+    volume: prose-edda
+    pages: [144]
+    topics: [myth]
+    story: death-of-baldr
+    says: >-
+      Balder went with Hermod out of the hall and sent the ring Draupner
+      to Odin as a keepsake. Nanna sent Frigg a kerchief and other
+      gifts, and Fulla a ring.
+    quotes:
+      - text: "He took the ring Draupner and sent it as a keepsake to Odin. Nanna sent Frigg a kerchief and other gifts, and to Fulla she sent a ring."
+        page: 144
+    names: [Balder, Hermod, Draupner, Odin, Nanna, Frigg, Fulla]
+    note: "Cross-check: juengere-edda gylfaginning 49 (scan page 114) agrees. 'He' is Balder, named in the sentence before."
+
+  - id: g53
+    work: gylfe
+    passage: "53"
+    volume: prose-edda
+    pages: [144, 145]
+    topics: [myth]
+    story: death-of-baldr
+    says: >-
+      The asas sent messengers over the whole world to ask that Balder
+      be wept out of Hel's power. Men, beasts, earth, stones, trees and
+      metals all wept. Only a giantess in a cave, who called herself
+      Thok, refused. People believe that she was Loke, who has done most
+      evil among the asas.
+    quotes:
+      - text: "All things did so, — men and beasts, the earth, stones, trees and all metals"
+        page: 144
+      - text: "Let Hel keep what she has!"
+        page: 144
+      - text: "It is generally believed tliat this Thok was Loke"
+        page: 145
+    names: [Balder, Hel, Thok, Loke, Laufey]
+    note: "Cross-check: juengere-edda gylfaginning 49 (scan pages 114, 115) agrees (prose; the stanza there is excluded). The second quote is from the stanza that Thok speaks."
+
+  - id: g58
+    work: gylfe
+    passage: "58"
+    volume: prose-edda
+    pages: [156]
+    topics: [myth]
+    story: ragnarok
+    says: >-
+      After Ragnarok the earth rises again from the sea, green and fair.
+      The sons of Thor, Mode and Magne, come to the plains of Ida and
+      have Mjolner. Balder and Hoder come from Hel. They sit together
+      and talk of what happened before.
+    quotes:
+      - text: "Thither come also the sons of Thor, Mode and Magne, and they have Mjolner. Then come Balder and Hoder from Hel."
+        page: 156
+      - text: "They all sit together and talk about the things that happened aforetime"
+        page: 156
+    names: [Thor, Mode, Magne, Mjolner, Balder, Hoder, Hel]
+    note: "Cross-check: juengere-edda gylfaginning 53 (scan pages 121, 122) agrees."
+
+  # Brage's Talk. Brage tells the stories to Æger.
+  - id: b2e
+    work: brage
+    passage: "2"
+    volume: prose-edda
+    pages: [166]
+    topics: [myth, appearance]
+    story: skadis-atonement
+    says: >-
+      First, Skade was to choose a husband among the asas, but she might
+      see only their feet. She saw one pair that was wonderfully
+      beautiful and said: 'This one I choose! On Balder there are few
+      blemishes.' But it was Njord of Noatun.
+    quotes:
+      - text: "she should choose herself a husband among the asas, but she was to make her choice by the feet"
+        page: 166
+      - text: "On Balder there are few blemishes. But it was Njord, from Noatun."
+        page: 166
+    names: [Skade, Balder, Njord, Noatun]
+    note: "Cross-check: juengere-edda skaldskaparmal 1 (scan page 126) agrees. Skade speaks. Balder does not act; the choice shows his name for beauty."
+
+  # Extracts from the Poetical Diction
+  - id: p174
+    work: poetical-diction
+    passage: "p. 174–175"
+    volume: prose-edda
+    pages: [182, 183]
+    topics: [siblings]
+    says: >-
+      The song of Thjodolf of Hvin on the fight with Hrungner calls Thor
+      the giants' terrifier, Meile's brother, Jord's son, Uller's
+      step-father and Balder's brother. The moon-way trembled and the
+      heavens stood in flames when the goats drew his chariot to the
+      fight.
+    quotes:
+      - text: "The heavens stood all in flames For Uller's step-father"
+        page: 182
+      - text: "When the span of goats Drew the sublime chariot And its divine master To the meeting with Hrungner."
+        page: 182
+      - text: "Balder's brother* did not tremble"
+        page: 183
+    names: [Hrungner, Meile, Jord, Uller, Balder, Eindride]
+    note: "Cross-check: juengere-edda skaldskaparmal 17 (scan pages 155, 156, 157) agrees (stanzas 65 to 71: 'Meilis Bruder', 'Joerds Sohn', 'Ulls Vater', 'Bruder Balders'). 'Balder's brother' is Thor, by Anderson's footnote."
+
+silent:
+  - topic: birth
+    how: "No passage tells of the birth or childhood."
+  - topic: festivals
+    how: "No passage names a feast held for the god or a date."
+  - topic: worship
+    how: "No passage names a cult, a temple, a sacrifice or a call for help."

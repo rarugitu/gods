@@ -8,9 +8,17 @@ import { languages } from "../site.ts";
 
 const GODS = ["greek/zeus/", "roman/jupiter/", "norse/odin/"];
 const PATHS = languages.flatMap(({ code }) =>
-  ["", "gods/", "greek/", ...GODS, "glossary/", "sources/", "search/"].map(
-    (path) => `${code}/${path}`,
-  ),
+  [
+    "",
+    "gods/",
+    "greek/",
+    ...GODS,
+    // Has the narrowest name, Hel, in its list of relatives.
+    "norse/loki/",
+    "glossary/",
+    "sources/",
+    "search/",
+  ].map((path) => `${code}/${path}`),
 );
 const GOD_PATHS = languages.flatMap(({ code }) =>
   GODS.map((path) => `${code}/${path}`),
@@ -80,7 +88,7 @@ for (const path of PATHS) {
       const small = await page.evaluate(() => {
         // Links in a sentence are free of the rule: their line sets the size.
         const targets = document.querySelectorAll(
-          ".god-pantheon a, .fact-list a, .notes a, figcaption a, nav a, .site-footer a, button, select, input",
+          ".god-pantheon a, .fact-list a, .notes a, .uses a, figcaption a, nav a, .site-footer a, button, select, input",
         );
         return [...targets]
           .filter((element) =>
@@ -106,8 +114,12 @@ for (const path of PATHS) {
             for (let y = box.top + 0.5; y < box.bottom; y += 1) {
               if (hits(middle.x, y)) high += 1;
             }
-            // A box may begin between two pixels: one is lost.
-            return wide >= 23 && high >= 23
+            // A box may begin between two pixels: one hit is lost, so the box
+            // itself is measured too.
+            return box.width >= 23.95 &&
+              box.height >= 23.95 &&
+              wide >= 23 &&
+              high >= 23
               ? []
               : [`${element.textContent.trim()}: ${wide} by ${high} px`];
           });

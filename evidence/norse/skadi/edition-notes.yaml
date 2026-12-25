@@ -1,0 +1,157 @@
+god: norse/skadi
+source: edition-notes
+harvested: 2026-12-24
+
+search:
+  - how: >-
+      Only the volume poetic-edda (Bellows) was searched here: his introductory
+      notes and the footnotes at the foot of the pages. The source edition-notes
+      has no name map; the hits of find.ts norse/skadi --source poetic-edda were
+      used, and all footnotes on scan pages 41–67, 107–109, 117–242, 257–291 and
+      399–404 were read whole.
+  - how: >-
+      Where Bellows only retells Snorri, a note says so and the entry is short:
+      the Prose Edda itself is harvested in its own files. Theories of a solar
+      or nature myth are left out.
+coverage: partial
+unread: >-
+  The volumes prose-edda (Anderson), juengere-edda (Neckel and Niedner),
+  heimskringla (Laing) and saxo (Elton and Powell); in Bellows his general
+  introduction (scan pages 15–37), the footnotes to the poems about heroes
+  beyond the pages with a hit, and his index of names.
+
+passages:
+  - id: be-p90
+    work: poetic-edda
+    passage: "p. 90"
+    volume: poetic-edda
+    pages: [130]
+    topics: [consorts, parents, myth]
+    story: njord-and-skadi
+    says: >-
+      Njorth married Skathi, the daughter of the giant Thjazi, who built his
+      home Thrymheim, "the Home of Clamor", on a mountain. She wanted to live
+      in her father's hall in the mountains, he by the sea at Noatun. They
+      agreed on nine nights at Thrymheim and then three at Noatun, but neither
+      could bear the other's home, so Skathi went back to Thrymheim.
+    quotes:
+      - text: "on this mountain the giant Thjazi built his home"
+        page: 130
+      - text: "She wished to live in her father’s hall among the mountains, while Njorth loved his home, Noatun, by the sea."
+        page: 130
+      - text: "Skathi returned to Thrymheim, while Njorth stayed at Noatun"
+        page: 130
+    names: ["Skathi", "Njorth", "Thjazi", "Thrymheim", "Noatun"]
+    note: >-
+      Bellows retells Snorri here: the Prose Edda itself is the better source.
+
+  - id: be-p108
+    work: poetic-edda
+    passage: "p. 108–109"
+    volume: poetic-edda
+    pages: [148, 149]
+    topics: [consorts, children, variant, myth]
+    story: freyr-and-gerd
+    says: >-
+      In the Skirnismol both manuscripts have "Then Skathi said" where Bellows
+      prints Njorth, and "our son" where he prints "my son"; Skirnir answers
+      with "your son" in the plural. Bellows follows Bugge, who changed it
+      after Snorri's version. Skathi was Njorth's wife.
+    quotes:
+      - text: "both manuscripts have “Then Skathi said:” (Skathi was Njorth’s wife), but Bugge’s emendation, based on Snorri’s version, is doubtless correct"
+        page: 148
+      - text: "have “our son,” which, of course, goes with the introduction of Skathi in the prose"
+        page: 148
+    names: ["Skathi", "Njorth", "Skirnir", "Freyr"]
+    note: >-
+      By the manuscripts it is Skathi who sends Skirnir and speaks of Freyr as
+      "our son"; the printed text of skirnismol 1–2 disagrees with them.
+
+  - id: be-p128
+    work: poetic-edda
+    passage: "p. 128"
+    volume: poetic-edda
+    pages: [168]
+    topics: [parents, consorts, myth]
+    story: skadis-atonement
+    says: >-
+      The gods let Skathi marry Njorth as amends for the death of her father
+      Thjazi, whom they had killed when he chased Loki and Ithun as an eagle.
+      It is not known which stars were called "Thjazi's Eyes".
+    quotes:
+      - text: "was Skathi, whom the gods permitted to marry Njorth as a recompense for her father’s death"
+        page: 168
+      - text: "It is not known which stars were called “Thjazi’s Eyes.”"
+        page: 168
+    names: ["Skathi", "Thjazi", "Njorth", "Loki", "Ithun"]
+    note: >-
+      Bellows retells Snorri here: the Prose Edda itself is the better source.
+
+  - id: be-p152
+    work: poetic-edda
+    passage: "p. 152"
+    volume: poetic-edda
+    pages: [192]
+    topics: [consorts, parents]
+    says: >-
+      Skathi, Njorth's wife, was the daughter of the giant Thjazi.
+    quotes:
+      - text: "Njorth’s wife was the daughter of the giant Thjazi"
+        page: 192
+    names: ["Skathi", "Njorth", "Thjazi"]
+
+  - id: be-p168
+    work: poetic-edda
+    passage: "p. 168"
+    volume: poetic-edda
+    pages: [208]
+    topics: [other]
+    says: >-
+      No other text speaks of such a relation between Skathi and Loki as he
+      claims in the Lokasenna.
+    quotes:
+      - text: "There is no other reference to such a relation between Skathi and Loki as he here suggests."
+        page: 208
+    names: ["Skathi", "Loki"]
+
+  - id: be-p179
+    work: poetic-edda
+    passage: "p. 179–180"
+    volume: poetic-edda
+    pages: [219, 220]
+    topics: [consorts, other]
+    says: >-
+      Skathi, Njorth's wife, found it impossible to stay at Noatun, his home.
+    quotes:
+      - text: "(“Ships’-Haven”) : Njorth’s home, where his wife, Skathi, found it impossible to stay"
+        page: 220
+    names: ["Noatun", "Njorth", "Skathi"]
+
+silent:
+  - topic: names
+    how: >-
+      No footnote or introductory note read gives a by-name or a meaning of
+      the name.
+  - topic: domains
+    how: >-
+      No footnote or introductory note read says what the god rules.
+  - topic: symbols
+    how: >-
+      No footnote or introductory note read gives the god an animal, a plant
+      or an object.
+  - topic: siblings
+    how: >-
+      No footnote or introductory note read names a brother or sister.
+  - topic: birth
+    how: >-
+      No footnote or introductory note read tells of the birth or childhood.
+  - topic: worship
+    how: >-
+      No footnote or introductory note read speaks of sacrifice, temples or
+      prayer to the god.
+  - topic: festivals
+    how: >-
+      No footnote or introductory note read names a feast.
+  - topic: appearance
+    how: >-
+      No footnote or introductory note read describes how the god looks.

@@ -306,8 +306,10 @@
   break-inside: avoid;
 }
 
+/* Tyr and Hel are narrower than a full target. */
 .mythology li a {
   display: inline-block;
+  min-width: 1.625rem;
   padding-block: 0.25rem;
 }
 

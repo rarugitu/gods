@@ -1,0 +1,265 @@
+god: norse/loki
+source: juengere-edda
+harvested: 2026-12-24
+
+search:
+  - how: "node tools/sources/find.ts norse/loki --source juengere-edda --content text: 156 hits (124 sure, 32 to read), all read in context"
+  - how: "The 32 hits to read are forms like 'Kofi' and 'Coki' for Loki; on scan pages 102 to 109 most of them are the giant Utgard-Loki, not the god"
+  - how: "This file holds only what confirms, corrects or adds to prose-edda, the same work in English, whose file has the full account; a topic without a passage here is not silent for that reason"
+  - how: "Read whole, for eight gods at once: Gylfis Betörung 9, 15 and 20 to 54 (scan pages 64, 70, 71, 76–123) and Die Dichtersprache 1 to 22, 32 to 35, 37 and 39 (scan pages 124–173, 184–193); the other chapters by their hits, with the lines around them"
+  - how: "The recognised Fraktur has many errors (long s as 'f', F as 'S', K as 'B', 'R' or 'P', G as 'B'). Quotes keep them as stored; the forms in `names` are the harvester's reading"
+  - how: "Excluded, never quoted or used: the stanzas translated by Felix Genzmer. Hits in the Strophenverzeichnis (from scan page 282) are paraphrases for warriors and women and have no address"
+coverage: full
+unread: ""
+
+passages:
+  # Gylfis Betörung. Hoch, Ebenhoch and Dritt answer Gangleri (King Gylfi).
+  - id: gy33
+    work: gylfaginning
+    passage: "33"
+    volume: juengere-edda
+    pages: [83]
+    topics: [names, parents, siblings, consorts, children]
+    says: >-
+      Loki or Lopt is counted among the Aesir; some call him the bringer
+      of strife among them, the author of all deceit and the shame of
+      gods and men. His father is the giant Farbauti, his mother Laufey
+      or Nadel, his brothers Byleist and Helblindi. His wife is Sigyn,
+      their son Nari or Narfi.
+    quotes:
+      - text: "fein Pater Sarbauti — ein Riefe —, feine Mutter Laufey oder Nadel, feine Brüder find Byleift und Helblindi"
+        page: 83
+      - text: "Seine Srau heißt Sigyn"
+        page: 83
+    names:
+      [
+        Loki,
+        Lopt,
+        Farbauti,
+        Laufey,
+        Nadel,
+        Byleist,
+        Helblindi,
+        Sigyn,
+        Nari,
+        Narfi,
+      ]
+    note: "Confirms prose-edda gylfe 33 (g33a, g33b). Where Anderson has 'the backbiter' the German has 'den Streitbringer'. 'Nadel' (needle) translates Nal. 'Sarbauti' is a misreading of 'Farbauti'."
+
+  - id: gy42
+    work: gylfaginning
+    passage: "42"
+    volume: juengere-edda
+    pages: [96]
+    topics: [myth, children]
+    story: sleipnir
+    says: >-
+      When the builder saw that he would not finish, he fell into a
+      giant's rage. The Aesir then saw that he was a mountain-giant and
+      called Thor, who broke his skull with the first blow of Mjölnir.
+      Loki, who had been the mare, bore a grey foal with eight legs.
+    quotes:
+      - text: "Als der Baumeifter ſah, daß die Arbeit nicht fertig werden würde, da geriet er in den Riefenzorn."
+        page: 96
+      - text: "er gebar nach einiger Zeit ein Sohlen, das war grau und hatte acht Beine"
+        page: 96
+    names: [Thor, Mjölnir, Loki, Swadilfari]
+    note: "Corrects prose-edda gylfe 43 (g43c), where the builder 'resumed his giant form'. The stanzas that follow are excluded. The foal is Sleipnir: the story answers the question whose horse he is (scan page 94)."
+
+  - id: gy49
+    work: gylfaginning
+    passage: "49"
+    volume: juengere-edda
+    pages: [110, 111, 112]
+    topics: [myth]
+    story: death-of-baldr
+    says: >-
+      Baldr the Good had heavy dreams. Frigg took oaths from all things
+      to spare him, but not from the mistletoe, which seemed to her too
+      young. Loki learned this in the shape of a woman. He gave it to
+      the blind Höd and directed him, and it pierced Baldr. This was the
+      most unhappy deed ever done among gods and men.
+    quotes:
+      - text: "daß Baldr der Gute fhwere Träume hatte"
+        page: 110
+      - text: "Srigg ließ ſich Eide fhwören"
+        page: 110
+      - text: "nahm den Miftelzweig und zielte damit auf Baldr nach Lokis Unweifung."
+        page: 111
+    names: [Baldr, Frigg, Loki, Höd, Fensal]
+    note: "Confirms prose-edda gylfe 50 (g50a to g50d). The German calls him 'Baldr der Gute'; Anderson leaves the epithet out."
+
+  - id: gy50
+    work: gylfaginning
+    passage: "50"
+    volume: juengere-edda
+    pages: [115, 116]
+    topics: [myth, consorts, children]
+    story: binding-of-loki
+    says: >-
+      Loki fled and hid on a mountain in a house with four doors, and by
+      day as a salmon in the Franang fall. The Aesir caught him with a
+      net, and Thor held him by the tail. They bound him over three
+      stones with the entrails of his son Narfi. Skadi fixed a poisonous
+      snake above him, and his wife Sigyn holds a basin under the
+      poison. When it drips on his face he jerks so that the earth
+      quakes.
+    quotes:
+      - text: "und verftedte ſich auf einem Berge"
+        page: 115
+      - text: "Da nahm SPadi eine Biftfhlange und brachte fie über ihm an"
+        page: 116
+    names: [Loki, Thor, Wali, Nari, Narfi, Skadi, Sigyn]
+    note: "Confirms prose-edda gylfe 54 (g54a to g54c), except the hiding place: 'in a rock' in Anderson."
+
+  - id: gy51l
+    work: gylfaginning
+    passage: "51"
+    volume: juengere-edda
+    pages: [118, 119]
+    topics: [myth]
+    story: ragnarok
+    says: >-
+      At Ragnarök all the dwellers of Hel follow Loki to the field
+      Wigrid. Loki and Heimdall fight, and each kills the other.
+    quotes:
+      - text: "während dem Lofi alle Helbewohner folgen"
+        page: 118
+      - text: "Lofi liefert dem Heimdall die Schlacht, und es tötet jeder den andern."
+        page: 119
+    names: [Loki, Heimdall]
+    note: "Confirms prose-edda gylfe 55 and 56 (g55, g56c). 'Lofi' is a misreading of 'Loki'."
+
+  # Die Dichtersprache
+  - id: sk1b
+    work: skaldskaparmal
+    passage: "1"
+    volume: juengere-edda
+    pages: [126]
+    topics: [myth]
+    story: skadis-atonement
+    says: >-
+      The Aesir were also to make Skadi laugh. Loki tied a rope to a
+      goat's beard and the other end to his own genitals. Both pulled
+      and screamed. Then he let himself fall into Skadi's lap, and she
+      laughed.
+    quotes:
+      - text: "das andere Ende fich felber um die Schamteile"
+        page: 126
+      - text: "Dann ließ Loki fi) der Skadi in den Schoß fallen, und da lachte fie"
+        page: 126
+    names: [Skadi, Loki]
+    note: "Corrects prose-edda brage 2 (b2f), where Loke ties the string 'around his own body'. Sensitive detail: the guide's section 6 rules the wording on the page."
+
+  - id: sk8
+    work: skaldskaparmal
+    passage: "8"
+    volume: juengere-edda
+    pages: [149]
+    topics: [myth]
+    story: heimdall-and-loki
+    says: >-
+      Heimdall is called Loki's enemy and the seeker of Freyja's
+      necklace. He went to the Waga skerry and the Singa stone when he
+      contended with Loki for the necklace of the Brisings. In Ulf
+      Uggason's Hausdrapa both were in the shape of seals.
+    quotes:
+      - text: "als er den Aandel mit Loßi hatte um das Brifingenhalsband"
+        page: 149
+      - text: "daß fie (Heimdall und Loki) in Seehundsgeftalt waren"
+        page: 149
+    names: [Heimdall, Loki, Freyja]
+    note: "Not in prose-edda: Anderson's Extracts leave this chapter out. The story itself is only mentioned; the poem is not told."
+
+  - id: sk16
+    work: skaldskaparmal
+    passage: "16"
+    volume: juengere-edda
+    pages: [150, 151]
+    topics: [names, parents, siblings, consorts, children, domains]
+    says: >-
+      Loki is called son of Farbauti and of Laufey or Nal, brother of
+      Byleist and Helblindi, father of the Fenris wolf, of the Midgard
+      serpent and of Hel, table companion of Odin and the Aesir, thief
+      of the giants, of the goat, of the Brising necklace and of Idun's
+      apples, kinsman of Sleipnir, Sigyn's husband, enemy of the gods,
+      spoiler of Sif's hair, slanderer and deceiver of the gods,
+      contriver of Balder's death, the bound As, and stubborn enemy of
+      Heimdall and Skadi.
+    quotes:
+      - text: "Laufey oder der Nal, Bruder Byleifts und"
+        page: 150
+      - text: "Sigyns Mann, der Bötter Seind, Sifs Haarfchädiger, Unheilfehmied"
+        page: 151
+      - text: "den Bebundenen Afen, den bartnädigen Seind SHeimdalls und der Skadi"
+        page: 151
+    names:
+      [
+        Loki,
+        Farbauti,
+        Laufey,
+        Nal,
+        Byleist,
+        Helblindi,
+        Nari,
+        Ali,
+        Geirröd,
+        Idun,
+        Sleipnir,
+        Sigyn,
+        Sif,
+        Balder,
+        Heimdall,
+        Skadi,
+      ]
+    note: "Not in prose-edda: Anderson's Extracts leave this chapter out. The nearest summary of his deeds in the two books. The words 'des Nari und Ali Verwandten oder Vaterbruder' can be read as father, or as kinsman or uncle, of Nari and Ali; `says` leaves them out. The word on Balder's death is broken over a line ('Rats töter Balders')."
+
+  - id: sk22
+    work: skaldskaparmal
+    passage: "22"
+    volume: juengere-edda
+    pages: [171, 172]
+    topics: [names, consorts, myth]
+    story: theft-of-idun
+    says: >-
+      In the song Haustlöng Thjodolf calls Loki the burden of Sigyn's
+      arms, the wolf's father and the thief of the Brising gods' ring.
+      The gathered gods, not one alone, threatened him unless he brought
+      Idun back.
+    quotes:
+      - text: "Sigyn:Arms Laft"
+        page: 171
+      - text: "Voll Zorn los fie? poltern."
+        page: 172
+    names: [Loki, Sigyn, Idun, Thjassi]
+    note: "Corrects prose-edda poetical-diction p. 186 (p185), which gives the threat to Thor ('Spake Thor'). The stanzas are Niedner's (92 to 104). 'Sie' are 'die zum Rat versammelten Götter' by the editors' note on scan page 172, which also explains the names. Thjassi is there the ski-goddess's father (stanza 98), not Skade's foster-son as in Anderson."
+
+  - id: sk35
+    work: skaldskaparmal
+    passage: "35"
+    volume: juengere-edda
+    pages: [186, 187, 188]
+    topics: [myth]
+    story: treasures-of-the-gods
+    says: >-
+      Loki cut off Sif's hair and had to get her golden hair from the
+      dwarfs. In a wager for his head Sindri made a boar with golden
+      bristles, the ring Draupnir and a hammer. The hammer would never
+      miss what it was thrown at and would always come back to Thor's
+      hand. The dwarf sewed Loki's lips together, but Loki tore the
+      edges open.
+    quotes:
+      - text: "wenn er damit nadı etwas werfe, fo werde er niemals fehlen"
+        page: 188
+      - text: "Er nähte nun die Lippen zu⸗ fammen, aber Eofi riß die Ränder auf!."
+        page: 188
+    names: [Loki, Sif, Thor, Brokk, Sindri, Draupnir, Freyr]
+    note: "Corrects prose-edda poetical-diction p. 191–192 (p191b, p192), where Thor would 'never lose' the hammer and the dwarf breaks off the thread. The rest of the story agrees. 'Eofi' is a misreading of 'Loki'."
+
+silent:
+  - topic: birth
+    how: "No passage tells of the birth or childhood."
+  - topic: festivals
+    how: "No passage names a feast held for the god or a date."
+  - topic: worship
+    how: "No passage names a cult, a temple, a sacrifice or a call for help."

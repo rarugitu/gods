@@ -1,0 +1,1594 @@
+# Freyr. Approved by the checks in both languages, 2026-12-24.
+id: freyr
+pantheon: norse
+type: god
+name:
+  en: Freyr
+  pl: Frejr
+original:
+  text: Freyr
+  lang: non
+otherNames:
+  - text: Frey
+    lang: en
+domains:
+  - domain: harvest
+    cites:
+      - source: prose-edda
+        work: gylfe
+        passage: "24"
+        volume: prose-edda
+        pages:
+          - 94
+        quotes:
+          - text: Frey is the most famous of the asas.
+          - text: It is good to call on him for harvests and peace.
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:c8927e8bb4365f9d
+  - domain: peace
+    cites:
+      - source: prose-edda
+        work: gylfe
+        passage: "24"
+        volume: prose-edda
+        pages:
+          - 94
+        quotes:
+          - text: Frey is the most famous of the asas.
+          - text: It is good to call on him for harvests and peace.
+      - source: heimskringla
+        work: ynglinga-saga
+        passage: "13"
+        volume: heimskringla-1
+        pages:
+          - 250
+        quotes:
+          - text: the Swedes that Freyr was dead
+          - text: offered continually blood-sacrifices to him, principally for peace and good seasons.
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:a38b9b370580ea84
+  - domain: weather
+    cites:
+      - source: prose-edda
+        work: gylfe
+        passage: "24"
+        volume: prose-edda
+        pages:
+          - 94
+        quotes:
+          - text: Frey is the most famous of the asas. He rules over rain and sunshine, and over
+          - text: fruits of the earth.
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:a9954a18000dd166
+  - domain: wealth
+    cites:
+      - source: prose-edda
+        work: gylfe
+        passage: "24"
+        volume: prose-edda
+        pages:
+          - 94
+        quotes:
+          - text: Frey is the most famous of the asas.
+          - text: He also sways the wealth of men.
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:0d0b62e0a529e08e
+symbols:
+  - id: symbol-skidbladnir
+    name:
+      en: Skidbladnir
+      pl: Skidbladnir
+    ref: glossary:skidbladnir
+    cites:
+      - source: poetic-edda
+        work: grimnismol
+        passage: "43"
+        volume: poetic-edda
+        pages:
+          - 141
+        quotes:
+          - text: In days of old did Ivaldi’s sons Skithblathnir fashion fair, The best of ships for the bright god Freyr, The noble son of Njorth.
+      - source: prose-edda
+        work: gylfe
+        passage: "44"
+        volume: prose-edda
+        pages:
+          - 120
+        quotes:
+          - text: Some dwarfs, the sons of Ivalde, made Skidbladner and gave it to Frey.
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:f56f266abc48d95a
+  - id: boar
+    name:
+      en: boar with golden bristles
+      pl: dzik o złotej szczecinie
+    cites:
+      - source: prose-edda
+        work: gylfe
+        passage: "51"
+        volume: prose-edda
+        pages:
+          - 142
+        quotes:
+          - text: Frey came riding in his chariot drawn by the boar called Gullinburste or Slidrugtanne.
+      - source: prose-edda
+        work: poetical-diction
+        passage: p. 190–191
+        volume: prose-edda
+        pages:
+          - 198
+          - 199
+        quotes:
+          - text: That was now a boar, and its bristles were of gold.
+            page: 198
+          - text: to Frey he gave the boar
+            page: 199
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:8bdc9c7976bfc813
+  - id: sword
+    name:
+      en: sword that fights by itself
+      pl: miecz, który sam walczy
+    cites:
+      - source: poetic-edda
+        work: skirnismol
+        passage: "9"
+        volume: poetic-edda
+        pages:
+          - 150
+        quotes:
+          - text: "Freyr spake : 9. “The horse will I give thee that goes through the dark And magic flickering flames, And the sword as well that will fight of itself If a worthy hero wields it."
+      - source: prose-edda
+        work: gylfe
+        passage: "38"
+        volume: prose-edda
+        pages:
+          - 110
+        quotes:
+          - text: Frey must give him his sword, that was so excellent that it wielded itself in fight
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:2f08b06beef04df5
+relatives:
+  - id: parent-njord
+    kind: parent
+    name:
+      en: Njord
+      pl: Njord
+    ref: njord
+    cites:
+      - source: poetic-edda
+        work: grimnismol
+        passage: "43"
+        volume: poetic-edda
+        pages:
+          - 141
+        quotes:
+          - text: The best of ships for the bright god Freyr, The noble son of Njorth.
+      - source: prose-edda
+        work: gylfe
+        passage: "24"
+        volume: prose-edda
+        pages:
+          - 93
+        quotes:
+          - text: Njord, in Noatun, afterward begat two
+          - text: a son, by name Fray, and a daughter, by name Freyja.
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:3ff1b07d0ac26da6
+  - id: parent-sister
+    kind: parent
+    name:
+      en: Njord's sister
+      pl: siostra Njorda
+    cites:
+      - source: poetic-edda
+        work: lokasenna
+        passage: "36"
+        volume: poetic-edda
+        pages:
+          - 203
+        quotes:
+          - text: "Loki spake: 36. “Give heed now, Njorth, nor boast too high"
+          - text: With thy sister hadst thou so fair a son
+      - source: heimskringla
+        work: ynglinga-saga
+        passage: "4"
+        volume: heimskringla-1
+        pages:
+          - 243
+        quotes:
+          - text: While Niord was with the Vanaland people he had taken his own sister in marriage, for that was allowed by their law; and their children were Freyn and Freya.
+      - source: edition-notes
+        work: poetic-edda
+        passage: p. 163
+        volume: poetic-edda
+        pages:
+          - 203
+        quotes:
+          - text: "The son: Freyr."
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:070f2e834c457275
+  - id: sibling-freyja
+    kind: sibling
+    name:
+      en: Freyja
+      pl: Freja
+    ref: freyja
+    cites:
+      - source: prose-edda
+        work: gylfe
+        passage: "24"
+        volume: prose-edda
+        pages:
+          - 93
+        quotes:
+          - text: Njord, in Noatun, afterward begat two
+          - text: a son, by name Fray, and a daughter, by name Freyja.
+      - source: edition-notes
+        work: poetic-edda
+        passage: p. 22
+        volume: poetic-edda
+        pages:
+          - 62
+        quotes:
+          - text: On Freyr, who belonged to the race of the Wanes, and was the brother of Freyja
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:f467f340dd4dbff8
+  - id: consort-gerd
+    kind: consort
+    name:
+      en: Gerd
+      pl: Gerd
+    cites:
+      - source: poetic-edda
+        work: hyndluljoth
+        passage: "32"
+        volume: poetic-edda
+        pages:
+          - 268
+        quotes:
+          - text: Freyr’s wife was Gerth, the daughter of Gymir, Of the giants’ brood, and Aurbotha bore her
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:2e65628d99f4d544
+  - id: child-fiolner
+    kind: child
+    name:
+      en: Fiolner
+      pl: Fiolner
+    cites:
+      - source: heimskringla
+        work: ynglinga-saga
+        passage: "12"
+        volume: heimskringla-1
+        pages:
+          - 249
+        quotes:
+          - text: which the Swedes ascribed to Freyr
+          - text: His wife was called Gerder, daughter of Gymis, and their son was called Fiolner.
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:bb436a64c49625ec
+image: freyr-engraving-smk
+
+summary:
+  - id: s1
+    text:
+      en: Freyr rules over rain, sunshine and the fruits of the earth.
+      pl: Frejr włada deszczem, blaskiem słońca i płodami ziemi.
+    cites:
+      - source: prose-edda
+        work: gylfe
+        passage: "24"
+        volume: prose-edda
+        pages:
+          - 94
+        quotes:
+          - text: Frey is the most famous of the asas. He rules over rain and sunshine, and over
+          - text: fruits of the earth.
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:9d9dd7407004a975
+  - id: s2
+    text:
+      en: The *Prose Edda* says that it is good to call on him for harvests and peace.
+      pl: "*Edda prozaiczna* mówi, że dobrze jest prosić go o plony i pokój."
+    cites:
+      - source: prose-edda
+        work: gylfe
+        passage: "24"
+        volume: prose-edda
+        pages:
+          - 94
+        quotes:
+          - text: Frey is the most famous of the asas.
+          - text: It is good to call on him for harvests and peace.
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:24826861d9265c4b
+  - id: s3
+    text:
+      en: He is the son of [[njord|Njord]] and the brother of [[freyja|Freyja]].
+      pl: Frejr jest synem [[njord|Njorda]] i bratem [[freyja|Frei]].
+    cites:
+      - source: poetic-edda
+        work: grimnismol
+        passage: "43"
+        volume: poetic-edda
+        pages:
+          - 141
+        quotes:
+          - text: The best of ships for the bright god Freyr, The noble son of Njorth.
+      - source: prose-edda
+        work: gylfe
+        passage: "24"
+        volume: prose-edda
+        pages:
+          - 93
+        quotes:
+          - text: Njord, in Noatun, afterward begat two
+          - text: a son, by name Fray, and a daughter, by name Freyja.
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:04ea40ab56d7c88a
+  - id: s4
+    text:
+      en: To win Gerd, a giant's daughter, he gives away his sword, which fights by itself.
+      pl: Aby zdobyć Gerd, córkę olbrzyma, oddaje swój miecz, który sam walczy.
+    cites:
+      - source: poetic-edda
+        work: skirnismol
+        passage: "9"
+        volume: poetic-edda
+        pages:
+          - 150
+        quotes:
+          - text: "Freyr spake : 9. “The horse will I give thee that goes through the dark And magic flickering flames, And the sword as well that will fight of itself If a worthy hero wields it."
+      - source: poetic-edda
+        work: lokasenna
+        passage: "42"
+        volume: poetic-edda
+        pages:
+          - 205
+        quotes:
+          - text: The daughter of Gymir with gold didst thou buy, And sold thy sword to boot
+      - source: poetic-edda
+        work: hyndluljoth
+        passage: "32"
+        volume: poetic-edda
+        pages:
+          - 268
+        quotes:
+          - text: Freyr’s wife was Gerth, the daughter of Gymir, Of the giants’ brood, and Aurbotha bore her
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:ee86b93e4e4a0688
+  - id: s5
+    text:
+      en: At [[glossary:ragnarok|Ragnarok]], the end of the world, he falls in battle because he no longer has that sword.
+      pl: W czasie [[glossary:ragnarok|Ragnarok]], końca świata, Frejr ginie w bitwie, bo nie ma już tego miecza.
+    cites:
+      - source: prose-edda
+        work: gylfe
+        passage: 55–56
+        volume: prose-edda
+        pages:
+          - 148
+          - 150
+          - 151
+        quotes:
+          - text: Ere the world falls dead.
+            page: 148
+          - text: Frey encounters
+            page: 150
+          - text: Surt, and heavy blows are exchanged ere Frey falls. The cause of his death is that he has not that good sword which he gave to Skirner.
+            page: 151
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:2e731b21719845a1
+    flags:
+      - note: '"It" stands for a word of the sentence before, after "the end of the world" and "battle". Recommended: "At [[glossary:ragnarok|Ragnarok]], the end of the world, he falls in battle because he no longer has that sword."'
+        by: checker
+        date: 2026-12-24
+        status: resolved
+        answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
+myths:
+  - id: kin
+    title:
+      en: The son of Njord
+      pl: Syn Njorda
+    claims:
+      - id: kin-1
+        text:
+          en: Freyr, the son of Njord, belongs to the [[glossary:aesir-and-vanir|Vanir]].
+          pl: Frejr, syn Njorda, należy do [[glossary:aesir-and-vanir|Wanów]].
+        cites:
+          - source: poetic-edda
+            work: skirnismol
+            passage: 38–40
+            volume: poetic-edda
+            pages:
+              - 159
+            quotes:
+              - text: Though I did not believe that I should so love Ever one of the Wanes.
+              - text: nine nights hence to the son of Njorth Will Gerth there grant delight.” Then Skirnir rode home. Freyr stood without
+          - source: edition-notes
+            work: poetic-edda
+            passage: p. 22
+            volume: poetic-edda
+            pages:
+              - 62
+            quotes:
+              - text: On Freyr, who belonged to the race of the Wanes
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:3c5766bdfb336115
+      - id: kin-loki
+        text:
+          en: In the *Poetic Edda*, [[loki|Loki]] says that [[njord|Njord]] had Freyr with his own sister.
+          pl: W *Eddzie poetyckiej* [[loki|Loki]] mówi, że Frejr jest synem [[njord|Njorda]] i jego własnej siostry.
+        cites:
+          - source: poetic-edda
+            work: lokasenna
+            passage: "36"
+            volume: poetic-edda
+            pages:
+              - 203
+            quotes:
+              - text: "Loki spake: 36. “Give heed now, Njorth, nor boast too high"
+              - text: With thy sister hadst thou so fair a son
+          - source: edition-notes
+            work: poetic-edda
+            passage: p. 163
+            volume: poetic-edda
+            pages:
+              - 203
+            quotes:
+              - text: "The son: Freyr."
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:dd3c5c52cf9d98b4
+      - id: v-noatun-1
+        text:
+          en: In the *Prose Edda*, Njord has Freyr and Freyja in Noatun, after he has come to the gods as a hostage.
+          pl: W *Eddzie prozaicznej* Frejr i Freja przychodzą na świat w Noatun, gdy ich ojciec Njord jest już u bogów jako zakładnik.
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: 23–24
+            volume: prose-edda
+            pages:
+              - 92
+              - 93
+            quotes:
+              - text: gave him as a hostage to the gods
+                page: 92
+              - text: Njord, in Noatun, afterward begat two
+                page: 93
+              - text: a son, by name Fray, and a daughter, by name Freyja.
+                page: 93
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:44947bc462debfa8
+        flags:
+          - note: 'The main version is not the one of the higher rank (guide, section 7, rule 1). On when and where Freyr and Freyja are born, the Prose Edda (row 15) outranks the Heimskringla (row 18), but kin-saga stands in the main text and this sentence in the variants. Loki''s words in the Poetic Edda do not touch the point. Recommended: change places. This sentence goes into the story after kin-loki, unchanged; the variant, "Born among the Vanir", of this sentence, reads: "The *Heimskringla*, a chronicle of kings, says that Njord married his own sister among the Vanir, and that Freyr and Freyja are their children."; v-noatun-2 is left out.'
+            by: checker
+            date: 2026-12-24
+            status: resolved
+            answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
+      - id: kin-4
+        text:
+          en: 'In ancient times the gods give Freyr a "tooth-gift": Alfheim, the home of the elves.'
+          pl: "W pradawnych czasach bogowie dają Frejrowi „dar za ząb”: Alfheim, siedzibę elfów."
+        cites:
+          - source: poetic-edda
+            work: grimnismol
+            passage: "5"
+            volume: poetic-edda
+            pages:
+              - 128
+            quotes:
+              - text: And Alfheim the gods to Freyr once gave As a tooth-gift in ancient times.
+          - source: edition-notes
+            work: poetic-edda
+            passage: p. 88
+            volume: poetic-edda
+            pages:
+              - 128
+            quotes:
+              - text: "Alfheim: the home of the elves."
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:8e23a0781f616db4
+      - id: kin-5
+        text:
+          en: Bellows, the translator of the *Poetic Edda*, explains a tooth-gift as a present to a child that cuts its first tooth.
+          pl: Bellows, tłumacz *Eddy poetyckiej*, objaśnia dar za ząb jako podarunek dla dziecka, któremu wyrzyna się pierwszy ząb.
+        cites:
+          - source: edition-notes
+            work: poetic-edda
+            passage: p. 88
+            volume: poetic-edda
+            pages:
+              - 128
+            quotes:
+              - text: custom of making a present to a child when it cuts its first tooth
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:c8f1cfaf0375606a
+        flags:
+          - note: 'The sentence does not say whose notes, or on which book (guide, section 5, rule 3). Recommended: "Bellows, the translator of the *Poetic Edda*, explains a tooth-gift as a present to a child that cuts its first tooth."'
+            by: checker
+            date: 2026-12-24
+            status: resolved
+            answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
+  - id: gerd
+    title:
+      en: Freyr and Gerd
+      pl: Frejr i Gerd
+    claims:
+      - id: gerd-1
+        text:
+          en: One day Freyr sits in Hlidskjalf, the high seat of [[odin|Odin]], and looks over all the worlds.
+          pl: Pewnego dnia Frejr siedzi na Hlidskjalf, wysokim tronie [[odin|Odyna]], i spogląda na wszystkie światy.
+        cites:
+          - source: poetic-edda
+            work: skirnismol
+            passage: "1"
+            volume: poetic-edda
+            pages:
+              - 147
+            quotes:
+              - text: Freyr, the son of Njorth, had sat one day in Hlithskjolf, and looked over all the worlds.
+          - source: prose-edda
+            work: gylfe
+            passage: "9"
+            volume: prose-edda
+            pages:
+              - 72
+              - 73
+            quotes:
+              - text: In Asgard is a place called Hlidskjalf, and when
+                page: 72
+              - text: Odin seated himself there in the high-seat, he saw over the whole world
+                page: 73
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:7f74b92a159ae786
+      - id: gerd-2
+        text:
+          en: In Jotunheim, the world of the giants, he sees a maiden whose arms shine over sea and sky.
+          pl: W Jotunheimie, świecie olbrzymów, widzi dziewczynę, której ramiona rzucają blask na morze i niebo.
+        cites:
+          - source: poetic-edda
+            work: skirnismol
+            passage: 1–6
+            volume: poetic-edda
+            pages:
+              - 147
+              - 149
+            quotes:
+              - text: He looked into Jotun- heim, and saw there a fair maiden
+                page: 147
+              - text: Her arms glittered, and from their gleam Shone all the sea and sky.
+                page: 149
+                shown:
+                  en:
+                    text: |-
+                      Her arms glittered, and from their gleam
+                      Shone all the sea and sky.
+                  pl:
+                    text: |-
+                      Lśniły jej ramiona, a od ich blasku
+                      Jaśniało całe morze i niebo.
+                    ours: true
+          - source: edition-notes
+            work: poetic-edda
+            passage: p. 179
+            volume: poetic-edda
+            pages:
+              - 219
+            quotes:
+              - text: "Jotunheim: the world of the giants."
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:067ab7a8a50dcdea
+      - id: gerd-3
+        text:
+          en: She is Gerd, the daughter of the giant Gymir and the fairest of all women.
+          pl: To Gerd, córka olbrzyma Gymira i najpiękniejsza ze wszystkich kobiet.
+        cites:
+          - source: poetic-edda
+            work: hyndluljoth
+            passage: "32"
+            volume: poetic-edda
+            pages:
+              - 268
+            quotes:
+              - text: Freyr’s wife was Gerth, the daughter of Gymir, Of the giants’ brood, and Aurbotha bore her
+          - source: prose-edda
+            work: gylfe
+            passage: "38"
+            volume: prose-edda
+            pages:
+              - 109
+            quotes:
+              - text: Orbo- da, of the race of the mountain giants. Their daughter was Gerd, the fairest of all women.
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:37a4ba6bb01680a5
+      - id: gerd-4
+        text:
+          en: Freyr goes home full of grief, and he neither speaks, sleeps nor drinks.
+          pl: Frejr wraca do domu pełen smutku; nic nie mówi, nie śpi i nie pije.
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "38"
+            volume: prose-edda
+            pages:
+              - 109
+            quotes:
+              - text: Frey went away full of grief. When he came home, he neither spake, slept, nor drank
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:d378cd5389fcd1f4
+      - id: gerd-5
+        text:
+          en: Njord tells Skirnir, Freyr's servant, to go and speak with his son.
+          pl: Njord każe Skirnirowi, słudze swojego syna, pójść i porozmawiać z Frejrem.
+        cites:
+          - source: poetic-edda
+            work: skirnismol
+            passage: "1"
+            volume: poetic-edda
+            pages:
+              - 148
+            quotes:
+              - text: Skirnir was the name of Freyr’s servant; Njorth bade him ask speech of Freyr.
+              - text: Go now, Skirnir! and seek to gain Speech from my son
+          - source: prose-edda
+            work: gylfe
+            passage: "38"
+            volume: prose-edda
+            pages:
+              - 109
+            quotes:
+              - text: Then Njord sent for Skirner, Frey's servant, bade him go to Frey
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:d4b0d516e232cd06
+      - id: gerd-6
+        text:
+          en: Freyr says that no maiden was ever dearer to a man, but that no god or elf will let them be together.
+          pl: Frejr mówi, że nigdy żadna dziewczyna nie była mężczyźnie droższa, ale że żaden bóg ani elf nie pozwoli mu być razem z nią.
+        cites:
+          - source: poetic-edda
+            work: skirnismol
+            passage: 6–7
+            volume: poetic-edda
+            pages:
+              - 149
+              - 150
+            quotes:
+              - text: "Freyr spake: 6. “From Gymir’s house I beheld go forth A maiden dear to me"
+                page: 149
+              - text: Was ever maiden to man ; But no one of gods or elves will grant That we both together should be.
+                page: 150
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:2058b89a7200b2c4
+      - id: gerd-7
+        text:
+          en: Skirnir asks for Freyr's horse and for his sword, which fights by itself, and Freyr gives him both.
+          pl: Skirnir prosi o konia Frejra i o jego miecz, który sam walczy, a Frejr daje mu jedno i drugie.
+        cites:
+          - source: poetic-edda
+            work: skirnismol
+            passage: 8–9
+            volume: poetic-edda
+            pages:
+              - 150
+            quotes:
+              - text: "Skirnir spake: 8. “Then give me the horse that goes through the dark And magic flickering flames; And the sword as well that fights of itself Against the giants grim."
+              - text: "Freyr spake : 9. “The horse will I give thee"
+              - text: And the sword as well that will fight of itself
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:ed74d42e3a544507
+  - id: errand
+    title:
+      en: Skirnir's errand
+      pl: Wyprawa Skirnira
+    claims:
+      - id: errand-1
+        text:
+          en: Skirnir rides to Gerd and offers her 11 golden apples, and then the ring [[glossary:draupnir|Draupnir]], if she will love Freyr.
+          pl: Skirnir jedzie do Gerd i proponuje jej 11 złotych jabłek, a potem pierścień [[glossary:draupnir|Draupnir]], jeśli pokocha Frejra.
+        cites:
+          - source: poetic-edda
+            work: skirnismol
+            passage: "10"
+            volume: poetic-edda
+            pages:
+              - 151
+            quotes:
+              - text: Skirnir rode into Jotunheim to Gymir’s house.
+              - text: gate of the fence which was around Gerth’s hall.
+          - source: poetic-edda
+            work: skirnismol
+            passage: 19–21
+            volume: poetic-edda
+            pages:
+              - 153
+              - 154
+            quotes:
+              - text: Eleven apples, all of gold, Here will I give thee, Gerth, To buy thy troth that Freyr shall be Deemed to be dearest to you.
+                page: 153
+              - text: Then do I bring thee the ring that was burned
+                page: 153
+              - text: From it do eight of like weight fall On every ninth night.
+                page: 154
+          - source: edition-notes
+            work: poetic-edda
+            passage: p. 114
+            volume: poetic-edda
+            pages:
+              - 154
+            quotes:
+              - text: "Ring: the ring Draupnir"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:8541bac9719a126c
+      - id: errand-2
+        text:
+          en: "Gerd refuses: she and Freyr will never share a home as long as they both live."
+          pl: "Gerd odmawia: dopóki oboje żyją, nigdy nie zamieszka z Frejrem pod jednym dachem."
+        cites:
+          - source: poetic-edda
+            work: skirnismol
+            passage: 20–22
+            volume: poetic-edda
+            pages:
+              - 153
+              - 154
+            quotes:
+              - text: Nor shall Freyr and I one dwelling find So long as we two live.
+                page: 153
+              - text: "Gerth spake: 22. “The ring I wish not"
+                page: 154
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:8c6054a6b0c440c5
+      - id: errand-3
+        text:
+          en: Skirnir threatens to kill her and her father with the sword.
+          pl: Skirnir grozi, że zabije mieczem ją i jej ojca.
+        cites:
+          - source: poetic-edda
+            work: skirnismol
+            passage: 23–25
+            volume: poetic-edda
+            pages:
+              - 154
+              - 155
+            quotes:
+              - text: "Skirnir spake: 23. “Seest thou, maiden, this keen, bright sword"
+                page: 154
+              - text: Thy head from thy neck shall I straightway hew, If thou wilt not do my will.
+                page: 154
+              - text: Thy father is doomed to die.
+                page: 155
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:8e848c6fa52ca0da
+      - id: errand-4
+        text:
+          en: She does not give way, and he threatens her with a curse, which his magic staff will bring upon her if she refuses Freyr.
+          pl: Gerd nie ustępuje, a Skirnir grozi jej klątwą, którą sprowadzi na nią jego magiczna laska, jeśli odrzuci ona Frejra.
+        cites:
+          - source: poetic-edda
+            work: skirnismol
+            passage: 24–26
+            volume: poetic-edda
+            pages:
+              - 154
+              - 155
+            quotes:
+              - text: For no man’s sake will I ever suffer To be thus moved by might
+                page: 154
+              - text: I strike thee, maid, with my magic staff, To tame thee to work my will
+                page: 155
+          - source: edition-notes
+            work: poetic-edda
+            passage: p. 115
+            volume: poetic-edda
+            pages:
+              - 155
+            quotes:
+              - text: Skirnir begins a curse which, by the power of his magic staff, is to fall on Gerth if she refuses Freyr.
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:e7b746feeaf25dc8
+      - id: errand-5
+        text:
+          en: Under this curse she would live in grief with three-headed giants, or never have a husband.
+          pl: Dotknięta klątwą, Gerd żyłaby w smutku z trójgłowymi olbrzymami albo nigdy nie miałaby męża.
+        cites:
+          - source: poetic-edda
+            work: skirnismol
+            passage: 30–31
+            volume: poetic-edda
+            pages:
+              - 156
+            quotes:
+              - text: Grief shalt thou get instead of gladness
+              - text: With three-headed giants thou shalt dwell ever, Or never know a husband
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:99ef86c3373a4055
+      - id: errand-6
+        text:
+          en: At last Gerd bids Skirnir welcome, and promises to meet Freyr after nine nights in the forest of Barri.
+          pl: W końcu Gerd wita Skirnira życzliwie i obiecuje spotkać się z Frejrem po dziewięciu nocach w lesie Barri.
+        cites:
+          - source: poetic-edda
+            work: skirnismol
+            passage: 38–40
+            volume: poetic-edda
+            pages:
+              - 159
+            quotes:
+              - text: "Gerth spake: 38. “Find welcome rather, and with it take The frost-cup filled with mead"
+              - text: Barri there is, which we both know well, A forest fair and still; And nine nights hence to the son of Njorth Will Gerth there grant delight.
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:6961801d47d2d215
+      - id: errand-7
+        text:
+          en: When Skirnir brings the news, Freyr asks how he can bear to wait so long.
+          pl: Gdy Skirnir przynosi tę wiadomość, Frejr pyta, jak ma wytrzymać tak długie czekanie.
+        cites:
+          - source: poetic-edda
+            work: skirnismol
+            passage: 42–43
+            volume: poetic-edda
+            pages:
+              - 160
+            quotes:
+              - text: "Skirnir spake: 42. “Barri there is, which we both know well"
+              - text: Long is one night, longer are two; How then shall I bear three? Often to me has a month seemed less Than now half a night of desire.
+                shown:
+                  en:
+                    text: |-
+                      Long is one night, longer are two;
+                      How then shall I bear three?
+                      Often to me has a month seemed less
+                      Than now half a night of desire.
+          - source: edda-lelewel
+            work: ed-1828
+            passage: p. 39
+            volume: edda-lelewel-1828
+            pages:
+              - 22
+            quotes:
+              - text: Pierwsza noc długa, nieznośna druga, Jakże trzecia nudną! jakże będzie trudną! Ach! przez miesiąc cały, krótsze się zdały. Niźli takowa, nocy połowa.
+                fromImage: true
+                shown:
+                  pl:
+                    text: |-
+                      Pierwsza noc długa, nieznośna druga,
+                      Jakże trzecia nudną! jakże będzie trudną!
+                      Ach! przez miesiąc cały, krótsze się zdały.
+                      Niźli takowa, nocy połowa.
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:d0dadf72e752afc9
+      - id: errand-8
+        text:
+          en: Gerd becomes his wife.
+          pl: Gerd zostaje żoną Frejra.
+        cites:
+          - source: poetic-edda
+            work: hyndluljoth
+            passage: "32"
+            volume: poetic-edda
+            pages:
+              - 268
+            quotes:
+              - text: Freyr’s wife was Gerth, the daughter of Gymir, Of the giants’ brood, and Aurbotha bore her
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:efb4cf144f265c03
+  - id: lost-sword
+    title:
+      en: The sword he gave away
+      pl: Oddany miecz
+    claims:
+      - id: sword-1
+        text:
+          en: Without his sword, Freyr fights the giant Beli and kills him with a stag's antler.
+          pl: Bez swojego miecza Frejr walczy z olbrzymem Belim i zabija go rogiem jelenia.
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "38"
+            volume: prose-edda
+            pages:
+              - 110
+            quotes:
+              - text: This is the reason why Frey was unarmed when he fought with Bele, and slew him with a hart's horn.
+          - source: edition-notes
+            work: poetic-edda
+            passage: p. 22
+            volume: poetic-edda
+            pages:
+              - 62
+            quotes:
+              - text: the giant Beli
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:838bca5cef6d0899
+      - id: sword-2
+        text:
+          en: "[[loki|Loki]] mocks him: he sold his sword for Gerd, and in the last battle he will wait without a weapon."
+          pl: "[[loki|Loki]] drwi z Frejra, że sprzedał miecz za Gerd i że w ostatniej bitwie będzie czekał bez broni."
+        cites:
+          - source: poetic-edda
+            work: lokasenna
+            passage: 41–42
+            volume: poetic-edda
+            pages:
+              - 204
+              - 205
+            quotes:
+              - text: "Freyr spake: 41. “By the mouth of the river the wolf remains"
+                page: 204
+              - text: "Loki spake: 42. “The daughter of Gymir with gold didst thou buy, And sold thy sword to boot ; But when Muspell’s sons through Myrkwood ride, Thou shalt weaponless wait, poor wretch."
+                page: 205
+          - source: edition-notes
+            work: poetic-edda
+            passage: p. 165
+            volume: poetic-edda
+            pages:
+              - 205
+            quotes:
+              - text: "The daughter of Gymir: Gerth"
+              - text: led by Surt against the gods in the last battle
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:7b4490ac491e916e
+      - id: sword-3
+        text:
+          en: At [[glossary:ragnarok|Ragnarok]], Freyr goes out against Surt, the ruler of the world of fire.
+          pl: W czasie [[glossary:ragnarok|Ragnarok]] Frejr wyrusza przeciw Surtowi, władcy świata ognia.
+        cites:
+          - source: poetic-edda
+            work: voluspo
+            passage: "53"
+            volume: poetic-edda
+            pages:
+              - 62
+            quotes:
+              - text: When Othin fares to fight with the wolf, And Beli’s fair slayer seeks out Surt
+          - source: edition-notes
+            work: poetic-edda
+            passage: p. 22
+            volume: poetic-edda
+            pages:
+              - 62
+            quotes:
+              - text: "Surt: the ruler of the fire-world."
+              - text: "Beli’s slayer: the god Freyr"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:01350835589cf915
+      - id: sword-4
+        text:
+          en: They exchange heavy blows, and Freyr falls.
+          pl: Obaj zadają sobie ciężkie ciosy i Frejr pada.
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "56"
+            volume: prose-edda
+            pages:
+              - 150
+              - 151
+            quotes:
+              - text: Frey encounters
+                page: 150
+              - text: Surt, and heavy blows are exchanged ere Frey falls. The cause of his death is that he has not that good sword which he gave to Skirner.
+                page: 151
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:42ba019c6db450f8
+      - id: sword-5
+        text:
+          en: He dies because he does not have the good sword that he gave to Skirnir.
+          pl: Ginie, ponieważ nie ma tego dobrego miecza, który oddał Skirnirowi.
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "56"
+            volume: prose-edda
+            pages:
+              - 150
+              - 151
+            quotes:
+              - text: Frey encounters
+                page: 150
+              - text: Surt, and heavy blows are exchanged ere Frey falls. The cause of his death is that he has not that good sword which he gave to Skirner.
+                page: 151
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:fb3531442ce9fc72
+  - id: treasures
+    title:
+      en: The ship and the boar
+      pl: Statek i dzik
+    claims:
+      - id: treasures-1
+        text:
+          en: The dwarfs called Ivaldi's sons make the ship [[glossary:skidbladnir|Skidbladnir]] for Freyr.
+          pl: Karły zwane synami Iwaldiego budują dla Frejra statek [[glossary:skidbladnir|Skidbladnir]].
+        cites:
+          - source: poetic-edda
+            work: grimnismol
+            passage: "43"
+            volume: poetic-edda
+            pages:
+              - 141
+            quotes:
+              - text: In days of old did Ivaldi’s sons Skithblathnir fashion fair, The best of ships for the bright god Freyr, The noble son of Njorth.
+          - source: prose-edda
+            work: gylfe
+            passage: "44"
+            volume: prose-edda
+            pages:
+              - 120
+            quotes:
+              - text: Some dwarfs, the sons of Ivalde, made Skidbladner and gave it to Frey.
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:1405fe67ff455ecd
+      - id: treasures-2
+        text:
+          en: It holds all the gods with their weapons, yet Freyr can fold it up and carry it in his pocket.
+          pl: Mieszczą się na nim wszyscy bogowie z bronią, a jednak Frejr może złożyć statek i nosić go w kieszeni.
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "44"
+            volume: prose-edda
+            pages:
+              - 120
+            quotes:
+              - text: It is so large that all the asas, with their weapons and war-gear, can find room on board it
+              - text: Frey can fold it together like a napkin and carry it in his pocket.
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:a0b97c71b9a25ef1
+      - id: treasures-3
+        text:
+          en: In a wager with [[loki|Loki]], the dwarf Brokk gives Freyr a boar that runs faster than any horse, through the air and over the sea.
+          pl: W ramach zakładu z [[loki|Lokim]] karzeł Brokk daje Frejrowi dzika, który pędzi w powietrzu i po morzu szybciej niż każdy koń.
+        cites:
+          - source: prose-edda
+            work: poetical-diction
+            passage: p. 189–191
+            volume: prose-edda
+            pages:
+              - 197
+              - 198
+              - 199
+            quotes:
+              - text: Thereupon Loke wagered his head with the dwarf
+                page: 197
+              - text: who hight Brok, that his brother Sindre would not be able to make three other treasures equally as good as these were.
+                page: 198
+              - text: to Frey he gave the boar, stating that it would run through the air and over seas, by night or by day, faster than any horse
+                page: 199
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:2d836a6a7547bf46
+        flags:
+          - note: 'The articles are missing in "through air and over sea". Recommended: "In a wager with [[loki|Loki]], the dwarf Brokk gives Freyr a boar that runs faster than any horse, through the air and over the sea."'
+            by: checker
+            date: 2026-12-24
+            status: resolved
+            answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
+      - id: treasures-4
+        text:
+          en: Its golden bristles shine so brightly that it is never dark around it.
+          pl: Jego złota szczecina świeci tak jasno, że wokół dzika nigdy nie jest ciemno.
+        cites:
+          - source: prose-edda
+            work: poetical-diction
+            passage: p. 190–191
+            volume: prose-edda
+            pages:
+              - 198
+              - 199
+            quotes:
+              - text: That was now a boar, and its bristles were of gold.
+                page: 198
+              - text: to Frey he gave the boar
+                page: 199
+              - text: never could it become so dark in the night, or in the worlds of darkness, but that it would be light where this boar was pres- ent, so bright shone his bristles.
+                page: 199
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:399a96aa76d103dc
+      - id: treasures-5
+        text:
+          en: Freyr comes to the funeral of [[baldr|Baldr]] in a chariot drawn by the boar Gullinbursti.
+          pl: Na pogrzeb [[baldr|Baldura]] Frejr przyjeżdża rydwanem zaprzężonym w dzika Gullinburstiego.
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "51"
+            volume: prose-edda
+            pages:
+              - 142
+            quotes:
+              - text: Balder's corpse was borne out on the ship
+              - text: Frey came riding in his chariot drawn by the boar called Gullinburste or Slidrugtanne.
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:ddd8baedbe59e143
+  - id: king
+    title:
+      en: A king and his mound
+      pl: Król i jego kurhan
+    claims:
+      - id: king-1
+        text:
+          en: In the *Heimskringla*, a chronicle of kings, Freyr rules the Swedes after his father Njord.
+          pl: W *Heimskringli*, kronice królów, Frejr rządzi Szwedami po swoim ojcu Njordzie.
+        cites:
+          - source: heimskringla
+            work: ynglinga-saga
+            passage: "12"
+            volume: heimskringla-1
+            pages:
+              - 249
+            quotes:
+              - text: Freyr took the kingdom after Niort, and was called
+              - text: drot by the Swedes, and they paid taxes to him.
+              - text: was, like his father, fortunate in friends and in good
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:c678c2c940aa8cba
+      - id: king-2
+        text:
+          en: He builds a great temple at Uppsala and gives it all his taxes, his land and his goods.
+          pl: Buduje w Uppsali wielką świątynię i oddaje jej wszystkie swoje dochody z podatków, ziemię i dobra.
+        cites:
+          - source: heimskringla
+            work: ynglinga-saga
+            passage: "12"
+            volume: heimskringla-1
+            pages:
+              - 249
+            quotes:
+              - text: Freyr built a great temple at Upsal, made it his chief seat, and gave it all his taxes, his land, and goods.
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:e6b8d6b1c574f1f1
+      - id: king-3
+        text:
+          en: Peace and good seasons make the people richer, and they worship him more than the other gods.
+          pl: Dzięki pokojowi i urodzajnym latom lud się bogaci i czci Frejra bardziej niż innych bogów.
+        cites:
+          - source: heimskringla
+            work: ynglinga-saga
+            passage: "12"
+            volume: heimskringla-1
+            pages:
+              - 249
+            quotes:
+              - text: there were good seasons in all the land, which the Swedes ascribed to Freyr, so that he was more worshipped than the other gods, as the people became much richer in his days by reason of the peace and good seasons.
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:90d8a6bec3a5001b
+      - id: king-4
+        text:
+          en: When he dies, his men carry him secretly into a great mound and tell the Swedes that he is alive.
+          pl: Gdy Frejr umiera, jego ludzie potajemnie wnoszą go do wielkiego kurhanu, a Szwedom mówią, że żyje.
+        cites:
+          - source: heimskringla
+            work: ynglinga-saga
+            passage: "12"
+            volume: heimskringla-1
+            pages:
+              - 249
+            quotes:
+              - text: In the meantime they raised a great mound
+              - text: Now when Freyr died they bore him secretly into the mound, but told the Swedes he was alive
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:7f476df34dc2ead9
+      - id: king-5
+        text:
+          en: "They watch over him for three years and put the taxes into the mound: gold, silver and copper."
+          pl: "Przez trzy lata czuwają nad nim i składają w kurhanie podatki: złoto, srebro i miedź."
+        cites:
+          - source: heimskringla
+            work: ynglinga-saga
+            passage: "12"
+            volume: heimskringla-1
+            pages:
+              - 249
+            quotes:
+              - text: Now when Freyr died
+              - text: they kept watch over him for three years. They brought all the taxes into the mound, and through the one hole they put in the gold, through the other the silver, and through the third the copper money that was paid.
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:5996c6975ec41a5d
+      - id: king-6
+        text:
+          en: When the Swedes learn that he is dead, they believe that peace will last as long as he stays in Sweden.
+          pl: Gdy Szwedzi dowiadują się o jego śmierci, wierzą, że pokój potrwa tak długo, jak długo Frejr pozostanie w Szwecji.
+        cites:
+          - source: heimskringla
+            work: ynglinga-saga
+            passage: "13"
+            volume: heimskringla-1
+            pages:
+              - 250
+            quotes:
+              - text: the Swedes that Freyr was dead, and yet peace and good seasons continued, they believed that it must be so as long as Freyr re- mained in Sweden
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:922fcbf08fdf9fbb
+      - id: king-7
+        text:
+          en: So they do not burn his body, but call him the god of this world.
+          pl: Dlatego nie palą jego ciała, lecz nazywają go bogiem tego świata.
+        cites:
+          - source: heimskringla
+            work: ynglinga-saga
+            passage: "13"
+            volume: heimskringla-1
+            pages:
+              - 250
+            quotes:
+              - text: as long as Freyr re- mained in Sweden ; and therefore they would not burn his remains, but called him the god of this world
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:227414eab24a7b4f
+variants:
+  - id: v-vanir
+    of: v-noatun-1
+    title:
+      en: Born among the Vanir
+      pl: Narodziny wśród Wanów
+    claims:
+      - id: v-vanir-1
+        text:
+          en: The *Heimskringla*, a chronicle of kings, says that Njord married his own sister among the Vanir, and that Freyr and Freyja are their children.
+          pl: Według *Heimskringli*, kroniki królów, Njord ożenił się wśród Wanów z własną siostrą, a Frejr i Freja są ich dziećmi.
+        cites:
+          - source: heimskringla
+            work: ynglinga-saga
+            passage: "4"
+            volume: heimskringla-1
+            pages:
+              - 242
+              - 243
+            quotes:
+              - text: CHRONICLE OF THE
+                page: 242
+              - text: KINGS OF NORWAY.
+                page: 243
+              - text: While Niord was with the Vanaland people he had taken his own sister in marriage, for that was allowed by their law; and their children were Freyn and Freya.
+                page: 243
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:57215f28954ed62a
+  - id: v-skirnir
+    of: gerd-5
+    title:
+      en: Skadi and Skirnir
+      pl: Skadi i Skirnir
+    claims:
+      - id: v-skirnir-1
+        text:
+          en: Bellows, the translator of the *Poetic Edda*, notes that in both manuscripts of the poem Njord's wife [[skadi|Skadi]] speaks to Skirnir.
+          pl: Bellows, tłumacz *Eddy poetyckiej*, odnotowuje, że w obu rękopisach tej pieśni do Skirnira mówi żona Njorda, [[skadi|Skadi]].
+        cites:
+          - source: edition-notes
+            work: poetic-edda
+            passage: p. 108
+            volume: poetic-edda
+            pages:
+              - 148
+            quotes:
+              - text: both manuscripts have “Then Skathi said:” (Skathi was Njorth’s wife)
+              - text: As the stanza is clearly addressed to Skirnir
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:15498b55ae66adaf
+        flags:
+          - note: 'The editor is not named, Skadi is not explained, and the variant cannot be understood alone. Recommended: "Bellows, the translator of the *Poetic Edda*, notes that in both manuscripts of the poem Njord''s wife [[skadi|Skadi]] speaks to Skirnir."'
+            by: checker
+            date: 2026-12-24
+            status: resolved
+            answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
+      - id: v-skirnir-2
+        text:
+          en: There she calls Freyr "our son"; the printed translation gives the words to Njord, who says "my son".
+          pl: Skadi nazywa tam Frejra „naszym synem”; drukowany przekład przypisuje te słowa Njordowi, który mówi „mój syn”.
+        cites:
+          - source: poetic-edda
+            work: skirnismol
+            passage: "1"
+            volume: poetic-edda
+            pages:
+              - 148
+            quotes:
+              - text: "Njorth bade him ask speech of Freyr. He said:"
+              - text: Speech from my son
+          - source: edition-notes
+            work: poetic-edda
+            passage: p. 108
+            volume: poetic-edda
+            pages:
+              - 148
+            quotes:
+              - text: "My son: both manuscripts, and many editors, have “our son,” which, of course, goes with the introduction of Skathi in the prose."
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:b82de5c70091db87
+        flags:
+          - note: '"The printed text gives the words to Njord" leaves open which words he then says; the cited lines have "my son". Recommended: "There she calls Freyr "our son"; the printed translation gives the words to Njord, who says "my son"."'
+            by: checker
+            date: 2026-12-24
+            status: resolved
+            answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
+  - id: v-ship
+    of: symbol-skidbladnir
+    title:
+      en: The ship of Odin
+      pl: Statek Odyna
+    claims:
+      - id: v-ship-1
+        text:
+          en: In the *Heimskringla*, Skidbladnir is the ship of Odin, who sails wide seas in it and can roll it up like a cloth.
+          pl: W *Heimskringli* Skidbladnir jest statkiem Odyna, który żegluje nim po rozległych morzach i potrafi go zwinąć jak tkaninę.
+        cites:
+          - source: heimskringla
+            work: ynglinga-saga
+            passage: "7"
+            volume: heimskringla-1
+            pages:
+              - 245
+              - 246
+            quotes:
+              - text: Odin had a ship which
+                page: 245
+              - text: called Skidbladnir, in which he sailed over wide
+                page: 245
+              - text: seas, and which he could roll up like a cloth.
+                page: 246
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:1575b1db03253052
+sections:
+  - kind: worship
+    claims:
+      - id: w1
+        text:
+          en: Saxo's *Danish History* says that King Hadding sacrificed to Freyr to make his peace with the gods.
+          pl: "*Gesta Danorum* Saxo Gramatyka podają, że król Hadding złożył ofiarę Frejrowi, by pojednać się z bogami."
+        cites:
+          - source: saxo
+            passage: 1 p. 36–37
+            volume: saxo
+            pages:
+              - 172
+              - 173
+            quotes:
+              - text: For, in order to appease the deities, he sacrificed dusky victims to the god Frey.
+                page: 172
+              - text: While Hadding was sojourning with her
+                page: 173
+              - text: The king desired to know
+                page: 173
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:d57f6a541d95b9d0
+      - id: w2
+        text:
+          en: He repeated this as a yearly feast, which the Swedes called Fröblod, the sacrifice or feast of Freyr.
+          pl: Powtarzał ją co roku jako święto, które Szwedzi nazywali Fröblod, czyli ofiarą lub świętem Frejra.
+        cites:
+          - source: saxo
+            passage: 1 p. 36–37
+            volume: saxo
+            pages:
+              - 172
+              - 173
+            quotes:
+              - text: This manner of propitiation by sacrifice he repeated as an
+                page: 172
+              - text: annual feast, and left posterity to follow. This rite the Swedes call
+                page: 173
+              - text: "[the sacrifice or feast of Frey]"
+                page: 173
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:b39d08b9715de69d
+        flags:
+          - note: 'The foreign word has no meaning beside it (guide, section 5, "Italics"), though the cited lines give one. Recommended: "He repeated this as a yearly feast, which the Swedes called Fröblod, the sacrifice or feast of Freyr."'
+            by: checker
+            date: 2026-12-24
+            status: resolved
+            answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
+      - id: w3
+        text:
+          en: Saxo also writes that Freyr lived near Uppsala and that he began the offering of human beings to the gods.
+          pl: Saxo pisze też, że Frejr mieszkał niedaleko Uppsali i że to on zaczął składać bogom ofiary z ludzi.
+        cites:
+          - source: saxo
+            passage: 3 p. 90
+            volume: saxo
+            pages:
+              - 226
+            quotes:
+              - text: Also Frey, the
+              - text: of the gods, took his abode not far from Upsala
+              - text: For he paid to the gods abominable offer- ings, by beginning to slaughter human victims.
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:abd889dbf595b8c9
+        flags:
+          - note: 'The best passage on his worship is not in this section: Heimskringla, Ynglinga Saga 13 (scan page 250), "and afterwards offered continually blood-sacrifices to him, principally for peace and good seasons". Recommended: a new sentence after this one: "The *Heimskringla* says that the Swedes went on offering sacrifices to Freyr after his death, principally for peace and good seasons."'
+            by: checker
+            date: 2026-12-24
+            status: resolved
+            answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
+      - id: w5
+        text:
+          en: The *Heimskringla* says that the Swedes went on offering sacrifices to Freyr after his death, principally for peace and good seasons.
+          pl: "*Heimskringla* mówi, że po śmierci Frejra Szwedzi nadal składali mu ofiary, prosząc głównie o pokój i urodzajne lata."
+        cites:
+          - source: heimskringla
+            work: ynglinga-saga
+            passage: "13"
+            volume: heimskringla-1
+            pages:
+              - 250
+            quotes:
+              - text: the Swedes that Freyr was dead
+              - text: and afterwards offered continually blood-sacrifices to him, principally for peace and good seasons.
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:ce16eb532a878006
+      - id: w4
+        text:
+          en: Henry Adams Bellows, translator of the *Poetic Edda*, names a boar sacred to Freyr as part of the rites of Yule, the new year feast.
+          pl: Henry Adams Bellows, tłumacz *Eddy poetyckiej*, wymienia dzika poświęconego Frejrowi jako część obrzędów Jul, święta nowego roku.
+        cites:
+          - source: edition-notes
+            work: poetic-edda
+            passage: p. 284
+            volume: poetic-edda
+            pages:
+              - 326
+            quotes:
+              - text: a boar consecrated to Freyr, an integral part of the Yule rites
+              - text: the Yule feast, marking the new year, was a great event in the heathen North
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:46e4cb188f584bfb
+flags:
+  - note: "The feast of Yule: „Yule” or „Jul”? Recommended: „Jul”, not declined; it is the current Polish name, and „Yule” is the English one."
+    by: checker
+    lang: pl
+    date: 2026-12-24
+    status: resolved
+    answer: "„Jul”, as recommended (standing rule of the owner, 2026-12-24)."
+  - note: "Wordings to keep the same on the pages that follow. Recommended: „dar za ząb” for the tooth-gift, „magiczna laska” for the magic staff, „urodzajne lata” for good seasons; the sentences on the birth of Freyr and Freyja stand in the same words here, on the page of Freyja and on the page of Njord."
+    by: checker
+    lang: pl
+    date: 2026-12-24
+    status: resolved
+    answer: "As recommended (standing rule of the owner, 2026-12-24)."
+  - note: "Names new with this page. Recommended: Skirnir (Skirnira), Gymir (Gymira), Beli (Beliego), Surt (Surta), Brokk (Brokka), Gullinbursti (Gullinburstiego), Hadding (Haddinga), Jotunheim (Jotunheimu), Uppsala (Uppsali); Gerd, Barri, Noatun and Fröblod not declined."
+    by: checker
+    lang: pl
+    date: 2026-12-24
+    status: resolved
+    answer: "As recommended (standing rule of the owner, 2026-12-24)."
+checked:
+  en:
+    date: 2026-12-24
+    fingerprint: sha256:2298d3f771411575a00800ebb6e38cc9219878a5ab05164ff65e0c4b0b9d744e
+  pl:
+    date: 2026-12-24
+    fingerprint: sha256:94840b68efb22bbef8e2d36877ef9cbb44f1b1e5e0d3e5c8af63e9dbc0aa6f0d
+    of: sha256:9f64255e3be2e852ef6941039764c0e25ddc20983a35f8a7d3a2e6dd9fca47f9
+approvals:
+  en:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:2298d3f771411575a00800ebb6e38cc9219878a5ab05164ff65e0c4b0b9d744e
+  pl:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:94840b68efb22bbef8e2d36877ef9cbb44f1b1e5e0d3e5c8af63e9dbc0aa6f0d

@@ -1,0 +1,166 @@
+god: norse/frigg
+source: juengere-edda
+harvested: 2026-12-24
+
+search:
+  - how: "node tools/sources/find.ts norse/frigg --source juengere-edda --content text: 28 hits (28 sure, 0 to read), all read in context"
+  - how: "This file holds only what confirms, corrects or adds to prose-edda, the same work in English, whose file has the full account; a topic without a passage here is not silent for that reason"
+  - how: "Read whole, for eight gods at once: Gylfis Betörung 9, 15 and 20 to 54 (scan pages 64, 70, 71, 76–123) and Die Dichtersprache 1 to 22, 32 to 35, 37 and 39 (scan pages 124–173, 184–193); the other chapters by their hits, with the lines around them"
+  - how: "The recognised Fraktur has many errors (long s as 'f', F as 'S', K as 'B', 'R' or 'P', G as 'B'). Quotes keep them as stored; the forms in `names` are the harvester's reading"
+  - how: "Excluded, never quoted or used: the stanzas translated by Felix Genzmer. Hits in the Strophenverzeichnis (from scan page 282) are paraphrases for warriors and women and have no address"
+coverage: full
+unread: ""
+
+passages:
+  # Gylfis Betörung. Hoch, Ebenhoch and Dritt answer Gangleri (King Gylfi).
+  - id: gy9
+    work: gylfaginning
+    passage: "9"
+    volume: juengere-edda
+    pages: [64]
+    topics: [parents, consorts]
+    says: >-
+      Allvater's wife was Frigg, Fjörgwin's daughter; from the two comes
+      the line of the Aesir. The earth (Jörd) was his daughter and also
+      his wife; by her he had his first son, Thor of the Aesir, who came
+      into the world with extraordinary strength and is superior to all
+      beings.
+    quotes:
+      - text: "Seine Gemahlin hieß Srigg"
+        page: 64
+      - text: "fie war aber zugleich feine Srau; ausihr fchuf er den erften Sohn, das ift der Afen=Thor"
+        page: 64
+    names: [Frigg, Fjörgwin, Jörd, Asen-Thor]
+    note: "Confirms prose-edda gylfe 9 (g9). 'Srigg' and 'Srau' are misreadings of 'Frigg' and 'Frau'. 'Seine' is Allvater's, that is Odin's."
+
+  - id: gy20
+    work: gylfaginning
+    passage: "20"
+    volume: juengere-edda
+    pages: [76]
+    topics: [consorts, domains]
+    says: >-
+      Frigg is Odin's wife. She knows all human fates, though she does
+      not foretell them.
+    quotes:
+      - text: "Srigg jedoch ift feine Srau, Sie Pennt alle"
+        page: 76
+    names: [Frigg, Odin]
+    note: "Confirms prose-edda gylfe 20 (g20). The end of the sentence is broken over lines ('Wienfchens ſchickſale'). The stanza that follows is excluded."
+
+  - id: gy35
+    work: gylfaginning
+    passage: "35"
+    volume: juengere-edda
+    pages: [87]
+    topics: [domains, other]
+    says: >-
+      Frigg is the foremost of the goddesses; her dwelling Fensalir is
+      very stately. Freyja is the most honoured after Frigg. She became
+      the wife of Od, and their daughter is Hnoss. Od went far away, and
+      Freyja weeps for him; her tears are red gold. She was the owner of
+      the Brisingamen.
+    quotes:
+      - text: "Die vornehmfte ift Srigg."
+        page: 87
+      - text: "Od wanderte in weite Serne, und Sreyja weint ihm nach, ihre Tränen find rotes Bold."
+        page: 87
+      - text: "Sie war die Befigerin des Brifingamen und heißt auch Wanen⸗Dis."
+        page: 87
+    names:
+      [
+        Frigg,
+        Fensalir,
+        Freyja,
+        Od,
+        Hnoss,
+        Mardöll,
+        Hörn,
+        Gefn,
+        Syr,
+        Brisingamen,
+      ]
+    note: "Confirms prose-edda gylfe 36 (g36a, g36b)."
+
+  - id: gy49
+    work: gylfaginning
+    passage: "49"
+    volume: juengere-edda
+    pages: [110, 111, 112]
+    topics: [myth]
+    story: death-of-baldr
+    says: >-
+      Baldr the Good had heavy dreams. Frigg took oaths from all things
+      to spare him, but not from the mistletoe, which seemed to her too
+      young. Loki learned this in the shape of a woman. He gave it to
+      the blind Höd and directed him, and it pierced Baldr. This was the
+      most unhappy deed ever done among gods and men.
+    quotes:
+      - text: "daß Baldr der Gute fhwere Träume hatte"
+        page: 110
+      - text: "Srigg ließ ſich Eide fhwören"
+        page: 110
+      - text: "nahm den Miftelzweig und zielte damit auf Baldr nach Lokis Unweifung."
+        page: 111
+    names: [Baldr, Frigg, Loki, Höd, Fensal]
+    note: "Confirms prose-edda gylfe 50 (g50a to g50d). The German calls him 'Baldr der Gute'; Anderson leaves the epithet out."
+
+  # Die Dichtersprache
+  - id: sk5
+    work: skaldskaparmal
+    passage: "5"
+    volume: juengere-edda
+    pages: [147]
+    topics: [children, consorts]
+    says: >-
+      Balder is called son of Odin and Frigg, Nanna's husband, Forseti's
+      father, owner of Hringhorni and Draupnir, enemy of Höd, dweller in
+      Hel and god of tears.
+    quotes:
+      - text: "Sohn Odins und der Srigg, Nannas Mann, Sorfetis Vater, Befiger des Hringhorni und des Draupnir"
+        page: 147
+    names: [Balder, Odin, Frigg, Nanna, Forseti, Hringhorni, Draupnir, Höd]
+    note: "Not in prose-edda: Anderson's Extracts leave this chapter out."
+
+  - id: sk19
+    work: skaldskaparmal
+    passage: "19"
+    volume: juengere-edda
+    pages: [168]
+    topics: [parents, consorts, children, names, domains, symbols]
+    says: >-
+      Frigg is called Fjörgyn's daughter, Odin's wife, Balder's mother,
+      mother-in-law of Nanna, queen of the gods and goddesses, and
+      mistress of Fulla, of the falcon garment and of Fensalir.
+    quotes:
+      - text: "Ddins Weib, Balders Mutter, Nebenbuhlerin der Jörd"
+        page: 168
+      - text: "Rönigin der Afen und Afinnen, Herrin der Sulla, des Salfengewandes und von Senfalir"
+        page: 168
+    names:
+      [
+        Frigg,
+        Fjörgyn,
+        Odin,
+        Balder,
+        Jörd,
+        Rind,
+        Gunnlöd,
+        Grid,
+        Nanna,
+        Fulla,
+        Fensalir,
+      ]
+    note: "Not in prose-edda: Anderson's Extracts leave this chapter out. She is also called rival of Jörd, Rind, Gunnlöd and Grid."
+
+silent:
+  - topic: birth
+    how: "No passage tells of the birth or childhood."
+  - topic: festivals
+    how: "No passage names a feast held for the god or a date."
+  - topic: worship
+    how: "No passage names a cult, a temple, a sacrifice or a call for help."
+  - topic: appearance
+    how: "No passage describes how the god looks."
+  - topic: siblings
+    how: "No passage names a brother or a sister."

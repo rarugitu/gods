@@ -1,0 +1,88 @@
+id: skidbladnir
+kind: object
+term:
+  en: Skidbladnir
+  pl: Skidbladnir
+pantheons:
+  - norse
+claims:
+  - id: g1
+    text:
+      en: Skidbladnir is the ship of [[norse/freyr|Freyr]], made by the dwarfs called Ivaldi's sons.
+      pl: Skidbladnir to statek [[norse/freyr|Frejra]], zbudowany przez karłów zwanych synami Iwaldiego.
+    cites:
+      - source: poetic-edda
+        work: grimnismol
+        passage: "43"
+        volume: poetic-edda
+        pages:
+          - 141
+        quotes:
+          - text: In days of old did Ivaldi’s sons Skithblathnir fashion fair, The best of ships for the bright god Freyr, The noble son of Njorth.
+      - source: prose-edda
+        work: gylfe
+        passage: "44"
+        volume: prose-edda
+        pages:
+          - 120
+        quotes:
+          - text: Some dwarfs, the sons of Ivalde, made Skidbladner and gave it to Frey.
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:40738e7dcfc14a68
+  - id: g2
+    text:
+      en: It has room for all the gods with their weapons, and a fair wind as soon as its sails are hoisted.
+      pl: Mieszczą się na nim wszyscy bogowie z bronią, a gdy tylko postawi się żagle, wieje pomyślny wiatr.
+    cites:
+      - source: prose-edda
+        work: gylfe
+        passage: "44"
+        volume: prose-edda
+        pages:
+          - 120
+        quotes:
+          - text: Skidbladner is the best of ships
+          - text: It is so large that all the asas, with their weapons and war-gear, can find room on board it, and as soon as the sails are hoisted it has fair wind, no matter whither it is going.
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:1cc3695125d6bab1
+  - id: g3
+    text:
+      en: When it is not needed, Freyr can fold it like a cloth and carry it in his pocket.
+      pl: Gdy statek nie jest potrzebny, Frejr może złożyć go jak chustę i nosić w kieszeni.
+    cites:
+      - source: prose-edda
+        work: gylfe
+        passage: "44"
+        volume: prose-edda
+        pages:
+          - 120
+        quotes:
+          - text: When it is not wanted for a voyage
+          - text: Frey can fold it together like a napkin and carry it in his pocket.
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:efc7c40e09a6a636
+checked:
+  en:
+    date: 2026-12-24
+    fingerprint: sha256:83cd61fad524ba356e31ca8efdfde3e5285d8878e036469002e3b3a51df5adad
+  pl:
+    date: 2026-12-24
+    fingerprint: sha256:936c8cdb6b280b203fa6a950b75feea73c4462088fc06e1b1837f9b9536efcbe
+    of: sha256:69fb2afc9f785f7e86aab4c06b1c6cdaae73ba5665ef77dd85991208c018f60e
+approvals:
+  en:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:83cd61fad524ba356e31ca8efdfde3e5285d8878e036469002e3b3a51df5adad
+    with: norse/freyr
+  pl:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:936c8cdb6b280b203fa6a950b75feea73c4462088fc06e1b1837f9b9536efcbe
+    with: norse/freyr

@@ -1,0 +1,55 @@
+god: norse/baldr
+source: heimskringla
+harvested: 2026-12-24
+
+search:
+  - how: "node tools/sources/find.ts norse/baldr --source heimskringla --content text: 1 hit (1 sure), read in context."
+  - how: "The Ynglinga Saga was read whole (heimskringla-1, scan pages 240–285), with the verses and the footnotes. It does not tell of Baldor's death; Niord's chapter says only that all the diars or gods died in his time (chapter 11)."
+coverage: full
+unread: ""
+
+passages:
+  - id: y5
+    work: ynglinga-saga
+    passage: "5"
+    volume: heimskringla-1
+    pages: [244]
+    topics: [myth, worship]
+    story: odins-journey-from-asia
+    says: >-
+      Odin settled at Sigtun and built a large temple there, with sacrifices
+      after the custom of the Asaland people. He gave domains to the temple
+      gods: Baldor dwelt in Breidablik.
+    quotes:
+      - text: "To the temple gods he gave also domains."
+        page: 244
+      - text: "Baldor in Breidablik; to all of them he gave good domains."
+        page: 244
+    names: [Baldor, Breidablik, Odin, Sigtun]
+    note: >-
+      The verb stands earlier in the sentence: "Niord dwelt in Noatun". The
+      saga tells of the gods as chiefs from Asia, and Breidablik is a domain
+      in Sweden that Odin gives; in prose-edda gylfe 22 it is a place in
+      heaven. The saga does not call Baldor a son of Odin.
+
+silent:
+  - topic: names
+    how: "The saga was read whole. It gives no by-name and explains no name."
+  - topic: domains
+    how: "The saga was read whole. It gives Baldor a dwelling and says nothing of what he rules."
+  - topic: symbols
+    how: "The saga was read whole; nothing is told."
+  - topic: parents
+    how: "The saga was read whole; none is named."
+  - topic: siblings
+    how: "The saga was read whole; none is named."
+  - topic: consorts
+    how: "The saga was read whole; none is named."
+  - topic: children
+    how: "The saga was read whole; none is named."
+  - topic: birth
+    how: "The saga was read whole; nothing is told."
+  - topic: festivals
+    how: "The saga was read whole; none is named."
+  - topic: appearance
+    how: "The saga was read whole; nothing is told."

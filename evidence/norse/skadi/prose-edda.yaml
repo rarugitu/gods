@@ -1,0 +1,219 @@
+god: norse/skadi
+source: prose-edda
+harvested: 2026-12-24
+
+search:
+  - how: "node tools/sources/find.ts norse/skadi --source prose-edda --content text: 10 hits (10 sure, 0 to read), all read in context"
+  - how: "Read whole, for eight gods at once: The Fooling of Gylfe, its Afterword, Brage's Talk, its Afterword and the Extracts from the Poetical Diction (scan pages 57–227); of the Foreword scan pages 48–54, the other pages by their hits"
+  - how: "Every passage kept here was compared with the same passage of juengere-edda; the result opens each note. Where Anderson's passage is a stanza that Felix Genzmer translated in the German book, the note says that the comparison is not possible"
+  - how: "Passed over as a bare mention: Skade in the list of the guests at Æger's feast (195), and 'Skade's foster-son' for Thjasse (193), where the German reads 'father'"
+  - how: "Anderson's own pages (preface, introduction, notes, vocabulary, index) and his footnotes are not harvested here; they belong to edition-notes"
+coverage: full
+unread: ""
+
+passages:
+  # The Fooling of Gylfe. Har, Jafnhar and Thride answer Ganglere (King Gylfe).
+  - id: g23c
+    work: gylfe
+    passage: "23"
+    volume: prose-edda
+    pages: [92, 93]
+    topics: [parents, consorts, myth]
+    story: njord-and-skadi
+    says: >-
+      Njord married Skade, daughter of the giant Thjasse. She wished to
+      live in her father's home in the mountains, in Thrymheim; he
+      wished to be near the sea. They agreed to spend some nights in
+      each place by turns. In the end Skade went up to the mountain and
+      lived in Thrymheim.
+    quotes:
+      - text: "Njord took to wife Skade, a daughter of the giant Thjasse. She wished to live where her father had dwelt, that is, on the mountains in Thrymheim"
+        page: 92
+      - text: "Njord, on the other hand, preferred to be near the sea."
+        page: 92
+      - text: "Then went Skade up on the mountain, and -dwelt in Thrymheim."
+        page: 93
+    names: [Njord, Skade, Thjasse, Thrymheim, Noatun]
+    note: "Cross-check: juengere-edda gylfaginning 23 (scan page 79) disagrees on the nights: Anderson 'nine nights in Thrymheim and three in Noatun', the German 'immer neun Tage in Thrymheim, und dann neun Tage in Noatun' (nine and nine). The rest agrees; `says` leaves the numbers out. How she came to marry him is in brage 2 (b2e)."
+
+  - id: g23d
+    work: gylfe
+    passage: "23"
+    volume: prose-edda
+    pages: [93]
+    topics: [myth]
+    story: njord-and-skadi
+    says: >-
+      Back from the mountains Njord sang that he was weary of them after
+      nine nights: the howl of the wolves sounded ill beside the song of
+      the swans. Skade sang that she could not sleep by the sea for the
+      scream of the birds; the mew woke her every morning.
+    quotes:
+      - text: "The howl of the wolves Methought sounded ill To the song of the swans."
+        page: 93
+      - text: "Sleep I could not On my sea-strand couch, For the scream of the sea-fowl."
+        page: 93
+    names: [Njord, Skade, Noatun]
+    note: "Cross-check: not possible, the German verse is excluded. The prose around it agrees that each of them made such verses (juengere-edda gylfaginning 23, scan page 79). A quote in verse: the best short quote on the marriage in this book."
+
+  - id: g23e
+    work: gylfe
+    passage: "23"
+    volume: prose-edda
+    pages: [93]
+    topics: [domains, symbols, names, other]
+    says: >-
+      Skade often goes on skis with her bow and shoots wild beasts. She
+      is called the ski-goddess. She lives in Thrymheim, where her
+      father Thjasse lived.
+    quotes:
+      - text: "She often goes on skees (snow-shoes), with her bow, and shoots wild beasts. She is called skee-goddess or skee-dis."
+        page: 93
+      - text: "But now dwells Skade, Pure bride of the gods, In her father's old homestead."
+        page: 93
+    names: [Skade, Thjasse, Thrymheim]
+    note: "Cross-check: juengere-edda gylfaginning 23 (scan page 79) agrees (prose; the stanza there is excluded). 'She' is Skade, named in the sentence before. The stanza is from the Elder Edda (Anderson's footnote: Grimner's Lay, 11)."
+
+  - id: g54c
+    work: gylfe
+    passage: "54"
+    volume: prose-edda
+    pages: [147]
+    topics: [myth]
+    story: binding-of-loki
+    says: >-
+      Loke was brought to a cave. The asas changed his son Vale into a
+      wolf, which tore his brother Narfe to pieces, and with Narfe's
+      entrails they bound Loke over three rocks; the bonds became iron.
+      Skade fastened a serpent above him so that its venom should drip
+      into his face. His wife Sigyn stands by him and catches the venom
+      in a dish. When she goes to empty it, the drops fall on his face,
+      and he twists so that the whole earth shakes: this is the
+      earthquake. There he will lie until Ragnarok.
+    quotes:
+      - text: "Vale they changed into the likeness of a wolf, whereupon he tore his brother Narfe to pieces, with whose intestines the asas bound Loke over the three rocks."
+        page: 147
+      - text: "Skade took a serpent and fastened up over him, so that the venom should drop from the serpent into his face. But Sigyn, his wife, stands by him, and holds a dish under the venom- drops."
+        page: 147
+      - text: "Then he twists his body so violently that the whole earth shakes, and this you call earthquakes."
+        page: 147
+    names: [Loke, Vale, Nare, Narfe, Skade, Sigyn]
+    note: "Cross-check: juengere-edda gylfaginning 50 (scan page 116) agrees. 'Him' is Loke. The passage gives no reason for her act; juengere-edda skaldskaparmal 16 calls Loki the stubborn enemy of Skadi."
+
+  # Brage's Talk. Brage tells the stories to Æger.
+  - id: b2b
+    work: brage
+    passage: "2"
+    volume: prose-edda
+    pages: [164, 165]
+    topics: [myth]
+    story: theft-of-idun
+    says: >-
+      Loke lured Idun into a forest, and the giant Thjasse in the shape
+      of an eagle carried her off. The asas grew grey and old. They
+      threatened Loke with death or torture, and he promised to bring
+      her back if Freyja lent him her falcon-guise. He turned Idun into
+      a nut and flew off with her. Thjasse followed as an eagle; the
+      asas lit a fire at the wall, his feathers burned, and they killed
+      him within the gates of Asgard.
+    quotes:
+      - text: "The asas were ill at ease on account of the disappearance of Idun, — they became gray- haired and old."
+        page: 164
+      - text: "promised to bring Idun back from Jotunheim if Freyja would lend him the falcon-guise that she had"
+        page: 165
+      - text: "The asas were on hand and slew the giant Thjasse within the gates of Asgard"
+        page: 165
+    names: [Loke, Idun, Thjasse, Freyja]
+    note: "Cross-check: juengere-edda skaldskaparmal 1 (scan pages 125, 126) agrees. Skade is not named; Thjasse is her father (b2d), and his death is the cause of her journey to Asgard."
+
+  - id: b2d
+    work: brage
+    passage: "2"
+    volume: prose-edda
+    pages: [166]
+    topics: [parents, myth, appearance, symbols]
+    story: skadis-atonement
+    says: >-
+      Skade, daughter of the giant Thjasse, put on her helmet, byrnie
+      and all her war-gear and went to Asgard to avenge her father. The
+      asas offered her atonement.
+    quotes:
+      - text: "Skade, the daughter of the giant Thjasse, donned her helmet, and byrnie, and all her war- gear, and betook herself to Asgard to avenge her father's death."
+        page: 166
+      - text: "The asas offered her ransom and atonement"
+        page: 166
+    names: [Skade, Thjasse]
+    note: "Cross-check: juengere-edda skaldskaparmal 1 (scan page 126) agrees. Chapter III has no number in print: the index gives its pages to brage 2."
+
+  - id: b2e
+    work: brage
+    passage: "2"
+    volume: prose-edda
+    pages: [166]
+    topics: [myth, consorts]
+    story: skadis-atonement
+    says: >-
+      First, Skade was to choose a husband among the asas, but she might
+      see only their feet. She saw one pair that was wonderfully
+      beautiful and said: 'This one I choose! On Balder there are few
+      blemishes.' But it was Njord of Noatun.
+    quotes:
+      - text: "she should choose herself a husband among the asas, but she was to make her choice by the feet"
+        page: 166
+      - text: "On Balder there are few blemishes. But it was Njord, from Noatun."
+        page: 166
+    names: [Skade, Balder, Njord, Noatun]
+    note: "Cross-check: juengere-edda skaldskaparmal 1 (scan page 126) agrees."
+
+  - id: b2f
+    work: brage
+    passage: "2"
+    volume: prose-edda
+    pages: [166]
+    topics: [myth]
+    story: skadis-atonement
+    says: >-
+      Second, the asas were to make Skade laugh, which she thought they
+      could not do. Loke tied a string to a goat's beard and the other
+      end to himself. Each pulled, and both shrieked. Then Loke let
+      himself fall on Skade's knees, and she laughed.
+    quotes:
+      - text: "the asas were to do what she did not deem them capable of, and that was to make her laugh"
+        page: 166
+      - text: "Then Loke let him- self fall on Skade's knees, and this made her laugh."
+        page: 166
+    names: [Skade, Loke]
+    note: "Cross-check: juengere-edda skaldskaparmal 1 (scan page 126) disagrees on one point: Loke ties the string 'around his own body' (Anderson), but 'um die Schamteile' (around his genitals) in the German. The rest agrees; `says` leaves the place open."
+
+  - id: b2g
+    work: brage
+    passage: "2"
+    volume: prose-edda
+    pages: [166, 167]
+    topics: [myth, parents]
+    story: skadis-atonement
+    says: >-
+      Odin also took Thjasse's eyes, threw them up into heaven and made
+      two stars of them. Thjasse's father was Olvalde, very rich in
+      gold; his sons Thjasse, Ide and Gang shared it out by mouthfuls.
+    quotes:
+      - text: "Odin did even more than was asked, in that he took Thjasse's eyes and"
+        page: 166
+      - text: "cast them up into heaven, and made two stars of them."
+        page: 167
+      - text: "His father's name was Olvalde"
+        page: 167
+    names: [Odin, Thjasse, Olvalde, Ide, Gang]
+    note: "Cross-check: juengere-edda skaldskaparmal 1 (scan pages 126, 127) agrees; for 'did even more than was asked' it has that Odin granted Skadi this too as compensation. Skade is not named in these lines; the eyes belong to her atonement (b2d). Olvalde is her father's father."
+
+silent:
+  - topic: birth
+    how: "No passage tells of the birth or childhood."
+  - topic: festivals
+    how: "No passage names a feast held for the god or a date."
+  - topic: worship
+    how: "No passage names a cult, a temple, a sacrifice or a call for help."
+  - topic: siblings
+    how: "No passage names a brother or a sister; Ide and Gang are her father's brothers (b2g)."
+  - topic: children
+    how: "No passage names a child. Njord's children Frey and Freyja are told of after the marriage (gylfe 24), without a mother's name."

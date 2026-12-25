@@ -460,7 +460,7 @@ Old Norse forms are in normalised spelling and are not yet verified in a listed 
 
 #### Other Norse names and terms in Polish
 
-Settled with the page of Odin (translator and language checker, 2026-12-24) by modern Polish usage; no listed book gives them. The genitive stands in brackets.
+Settled with the pages of Odin and Baldr (translator and language checker, 2026-12-24) by modern Polish usage; no listed book gives them. The genitive stands in brackets.
 
 | English | Polish | Note |
 |---|---|---|
@@ -483,6 +483,74 @@ Settled with the page of Odin (translator and language checker, 2026-12-24) by m
 | dwarf; giant, giantess | karzeł; olbrzym, olbrzymka | |
 | mead; mead of poetry; draught | miód pitny, then miód; miód poezji; haust | |
 | editor of a printing | edytor | Not „wydawca”, which is a publisher |
+| Aesir, Vanir | Azowie (Azów), Wanowie (Wanów) | |
+| Brisings; Brisingamen | Brisingowie (Brisingów); Brisingamen | Brisingamen is not declined |
+| Mjolnir, Skidbladnir | Mjolnir (Mjolnira), Skidbladnir (Skidbladnira) | Accusative like the nominative, as with Draupnir |
+| Midgard serpent | wąż Midgardu (węża Midgardu) | Lower case |
+| Forseti, Nanna | Forseti (Forsetiego), Nanna (Nanny) | |
+| Hyrrokkin, Hringhorni, Breidablik, Boe | the same | Not declined: "olbrzymka Hyrrokkin", "statek Hringhorni" |
+| Hother, Gewar | Hother (Hothera), Gewar (Gewara) | |
+| Sigtun | Sigtuna (Sigtuny) | "w Sigtunie" |
+| Hel, goddess and realm | Hel | "u Hel", "od Hel", "do Hel"; "kraina Hel" where the place must be clear |
+| hall of Hel | dwór | "we dworze" |
+| Skirnir, Gymir | Skirnir (Skirnira), Gymir (Gymira) | |
+| Beli, Gullinbursti | Beli (Beliego), Gullinbursti (Gullinburstiego) | Like Loki |
+| Surt, Brokk, Hadding, Fiolner | Surt (Surta), Brokk (Brokka), Hadding (Haddinga), Fiolner (Fiolnera) | |
+| Ottar, Angantyr, Thrym, Harbard | Ottar (Ottara), Angantyr (Angantyra), Thrym (Thryma), Harbard (Harbarda) | |
+| Od | Od (Oda) | Also a Polish word: never at the start of a sentence |
+| Hyndla | Hyndla (Hyndli) | |
+| Gerd, Hnoss, Gerseme; Mardol, Horn, Gefn, Syr | the same | Women's names, not declined |
+| Jotunheim, Alfheim, Folkvang | Jotunheim (Jotunheimu), Alfheim (Alfheimu), Folkwang (Folkwangu) | „w Jotunheimie” |
+| Uppsala | Uppsala (Uppsali) | „w Uppsali” |
+| Noatun, Barri, Sessrumnir | the same | Not declined: „w Noatun”, „w lesie Barri” |
+| Yule; Fröblod | Jul; Fröblod | Not declined |
+| tooth-gift; magic staff | dar za ząb; magiczna laska | |
+| good seasons; women of rank | urodzajne lata; kobiety wysokiego stanu | |
+| Magni, Modi, Meili, Thjalfi | Magni (Magniego), Modi (Modiego), Meili (Meiliego), Thjalfi (Thjalfiego) | Like Loki |
+| Utgard-Loki | Utgard-Loki (Utgard-Lokiego) | Only the second part is declined |
+| Aegir, Hymir, Skrymir, Hrungnir | Aegir (Aegira), Hymir (Hymira), Skrymir (Skrymira), Hrungnir (Hrungnira) | |
+| Geirrod, Agnar, Fjorgvin | Geirrod (Geirroda), Agnar (Agnara), Fjorgwin (Fjorgwina) | |
+| Grimnir | Grimnir (Grimnira) | „pod imieniem Grimnir”, as with Gagnrad |
+| Roskva, Jarnsaxa, Fulla | Roskwa (Roskwy), Jarnsaxa (Jarnsaxy), Fulla (Fulli) | |
+| Sif, Thrud, Elli, Hlin, Gna | the same | Women's names, not declined |
+| Fensalir | the same | Not declined |
+| Longobards, Lombards; Gotland | Longobardowie (Longobardów), Lombardowie (Lombardów); Gotlandia (Gotlandii) | |
+| feather dress; falcon guise | szata z piór; sokola szata | |
+| goes through the air and over the sea | w powietrzu i po morzu | Freyr's boar, Gna's horse |
+| Bifrost | Bifrost (Bifrostu) | Not declined beside „most” or „tęcza” |
+| Gjallarhorn | the same | Not declined; „róg Gjallarhorn” |
+| Niflheim | Niflheim (Niflheimu) | Like Jotunheim |
+| Snorri Sturluson | Snorri Sturluson (Snorriego Sturlusona) | First name like Loki |
+| mountain giants | górscy olbrzymi | |
+| followers (of Surt) | drużyna | |
+| Old Norse poems | pieśni staronordyjskie | |
+| has power over victory in war | od (Tyra) zależy zwycięstwo w wojnie | The introduction and Tyr's page |
+| Thjazi, Farbauti, Helblindi, Narfi | Thjazi (Thjaziego), Farbauti (Farbautiego), Helblindi (Helblindiego), Narfi (Narfiego) | Like Loki |
+| Vali, Loki's son | Wali (Walego) | Like Odin's son; never at the start of a sentence |
+| Kvasir, Honir | Kwasir (Kwasira), Honir (Honira) | |
+| Byleist, Saeming | Byleist (Byleista), Saeming (Saeminga) | |
+| Laufey, Sigyn | the same | Women's names, not declined |
+| Vanaheim, Thrymheim | Wanaheim (Wanaheimu), Thrymheim (Thrymheimu) | „w Wanaheimie”, „w Thrymheimie” |
+| lord of Noatun | pan na Noatun | Not „Pan Noatun” |
+| ski-goddess | bogini nart | |
+| Bragi Boddason | Bragi Boddason (Bragiego Boddasona) | The Norwegian poet |
+| amends | zadośćuczynienie | |
+| shoes for air and sea | buty, w których można biec w powietrzu i po morzu | |
+| feast of Aegir | uczta Aegira, boga morza | |
+| Garm, Sigurd, Eystein, Thiodolf | Garm (Garma), Sigurd (Sigurda), Eystein (Eysteina), Thiodolf (Thiodolfa) | |
+| Sigrdrifa | Sigrdrifa (Sigrdrify) | |
+| Gulltopp | Gulltopp (Gulltoppa) | „na koniu Gulltoppie” |
+| Rig, Karl, Jarl, Thraell | Rig (Riga), Karl (Karla), Jarl (Jarla), Thraell (Thraella) | „ae” for „æ” |
+| Dyggve, Gylfi | Dyggwe (Dyggwego), Gylfi (Gylfiego) | |
+| Proserpine | Prozerpina (Prozerpiny) | |
+| Gleipnir | the same | Not declined: „pęta Gleipnir” |
+| Gnipa cave | jaskinia Gnipa | The name is not declined |
+| Himinbjorg, Himinberg, Eljudnir, Niflhel, Gjoll | the same | Not declined |
+| Vigrid | Wigrid | Not declined: „równina Wigrid” |
+| Modgud, Gullintanni, Ganglati, Ganglot, Heimdall's nine mothers | the same | Nominative only |
+| Starvation, Hel's knife | Głód (Głodu) | |
+| underworld | świat podziemny | |
+| falcon dress | sokola szata | As „falcon guise” |
 
 The rule behind it: *v* becomes *w*, and Old Norse marks are left out. A name that is not declined does not stand right before another name, or before a verb that could seem to belong to it.
 

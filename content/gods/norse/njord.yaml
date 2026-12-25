@@ -1,0 +1,958 @@
+# Njord. Approved by the checks in both languages, 2026-12-25.
+id: njord
+pantheon: norse
+type: god
+name:
+  en: Njord
+  pl: Njord
+original:
+  text: Njǫrðr
+  lang: non
+otherNames:
+  - text: Njorth
+    lang: en
+  - text: Niord
+    lang: en
+domains:
+  - domain: sea
+    cites:
+      - source: prose-edda
+        work: gylfe
+        passage: "23"
+        volume: prose-edda
+        pages:
+          - 92
+        quotes:
+          - text: he who is called Njord.
+          - text: He rules the course of the wind and checks the fury of the sea and of fire. He is invoked by sea- farers and by fishermen.
+      - source: edition-notes
+        work: poetic-edda
+        passage: p. 91
+        volume: poetic-edda
+        pages:
+          - 131
+        quotes:
+          - text: the home of Njorth, who calms the waves
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:b89e1055a3aecaff
+  - domain: weather
+    cites:
+      - source: prose-edda
+        work: gylfe
+        passage: "23"
+        volume: prose-edda
+        pages:
+          - 92
+        quotes:
+          - text: he who is called Njord.
+          - text: He rules the course of the wind and checks the fury of the sea and of fire.
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:250585075ffc9941
+  - domain: wealth
+    cites:
+      - source: prose-edda
+        work: gylfe
+        passage: "23"
+        volume: prose-edda
+        pages:
+          - 92
+        quotes:
+          - text: he who is called Njord.
+          - text: He is so rich and wealthy that he can give broad lands and abun- dance to those who call on him for them.
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:921d5ea8b5cfaaa5
+relatives:
+  - id: consort-sister
+    kind: consort
+    name:
+      en: Njord's sister
+      pl: siostra Njorda
+    cites:
+      - source: poetic-edda
+        work: lokasenna
+        passage: "36"
+        volume: poetic-edda
+        pages:
+          - 203
+        quotes:
+          - text: "Loki spake: 36. “Give heed now, Njorth, nor boast too high"
+          - text: With thy sister hadst thou so fair a son
+      - source: heimskringla
+        work: ynglinga-saga
+        passage: "4"
+        volume: heimskringla-1
+        pages:
+          - 243
+        quotes:
+          - text: While Niord was with the Vanaland people he had taken his own sister in marriage, for that was allowed by their law; and their children were Freyn and Freya.
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:81371fd204c1b8eb
+  - id: consort-skadi
+    kind: consort
+    name:
+      en: Skadi
+      pl: Skadi
+    ref: skadi
+    cites:
+      - source: poetic-edda
+        work: lokasenna
+        passage: "1"
+        volume: poetic-edda
+        pages:
+          - 192
+        quotes:
+          - text: There were Njorth and Skathi his wife, Freyr and Freyja
+      - source: prose-edda
+        work: gylfe
+        passage: "23"
+        volume: prose-edda
+        pages:
+          - 92
+        quotes:
+          - text: Njord took to wife Skade, a daughter of the giant Thjasse.
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:07e41bb3452f3aa3
+  - id: child-freyr
+    kind: child
+    name:
+      en: Freyr
+      pl: Frejr
+    ref: freyr
+    cites:
+      - source: poetic-edda
+        work: grimnismol
+        passage: "43"
+        volume: poetic-edda
+        pages:
+          - 141
+        quotes:
+          - text: The best of ships for the bright god Freyr, The noble son of Njorth.
+      - source: prose-edda
+        work: gylfe
+        passage: "24"
+        volume: prose-edda
+        pages:
+          - 93
+        quotes:
+          - text: Njord, in Noatun, afterward begat two
+          - text: a son, by name Fray, and a daughter, by name Freyja.
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:1befb43c43840829
+  - id: child-freyja
+    kind: child
+    name:
+      en: Freyja
+      pl: Freja
+    ref: freyja
+    cites:
+      - source: poetic-edda
+        work: thrymskvitha
+        passage: "22"
+        volume: poetic-edda
+        pages:
+          - 220
+        quotes:
+          - text: Now Freyja they bring to be my bride, The daughter of Njorth out of Noatun.
+      - source: prose-edda
+        work: gylfe
+        passage: "24"
+        volume: prose-edda
+        pages:
+          - 93
+        quotes:
+          - text: Njord, in Noatun, afterward begat two
+          - text: a son, by name Fray, and a daughter, by name Freyja.
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:bbb41bf2e8da5da3
+image: njord-illustration-california
+summary:
+  - id: s1
+    text:
+      en: Njord is the god who rules the course of the wind and calms the fury of the sea.
+      pl: "Njord to bóg, który kieruje biegiem wiatru i uspokaja wzburzone morze."
+    cites:
+      - source: prose-edda
+        work: gylfe
+        passage: "23"
+        volume: prose-edda
+        pages:
+          - 92
+        quotes:
+          - text: he who is called Njord.
+          - text: He rules the course of the wind and checks the fury of the sea and of fire.
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:167096e3da33f94a
+  - id: s2
+    text:
+      en: He comes from the [[glossary:aesir-and-vanir|Vanir]], who give him to the other gods as a hostage.
+      pl: "Wywodzi się z [[glossary:aesir-and-vanir|Wanów]], którzy oddają go innym bogom jako zakładnika."
+    cites:
+      - source: poetic-edda
+        work: vafthruthnismol
+        passage: 38–39
+        volume: poetic-edda
+        pages:
+          - 119
+        quotes:
+          - text: Whence came up Njorth to the kin of the gods
+          - text: In the home of the Wanes did the wise ones create him, And gave him as pledge to the gods
+      - source: prose-edda
+        work: gylfe
+        passage: "23"
+        volume: prose-edda
+        pages:
+          - 92
+        quotes:
+          - text: he who is called Njord.
+          - text: He was fostered in Vanaheim, but the vans
+          - text: gave him as a hostage to the gods, and received in his stead as an asa-hostage the god whose name is Honer.
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:9ff306e67c1cc70f
+  - id: s3
+    text:
+      en: He is the father of [[freyr|Freyr]] and [[freyja|Freyja]].
+      pl: "Jest ojcem [[freyr|Frejra]] i [[freyja|Frei]]."
+    cites:
+      - source: poetic-edda
+        work: grimnismol
+        passage: "43"
+        volume: poetic-edda
+        pages:
+          - 141
+        quotes:
+          - text: The best of ships for the bright god Freyr, The noble son of Njorth.
+      - source: poetic-edda
+        work: thrymskvitha
+        passage: "22"
+        volume: poetic-edda
+        pages:
+          - 220
+        quotes:
+          - text: Now Freyja they bring to be my bride, The daughter of Njorth out of Noatun.
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:2a615ce4dee4d819
+  - id: s4
+    text:
+      en: He prefers to live near the sea, but his wife [[skadi|Skadi]] goes back to her father's home in the mountains.
+      pl: "Njord woli mieszkać nad morzem, ale jego żona [[skadi|Skadi]] wraca w góry, do domu swojego ojca."
+    cites:
+      - source: prose-edda
+        work: gylfe
+        passage: "23"
+        volume: prose-edda
+        pages:
+          - 92
+          - 93
+        quotes:
+          - text: Njord took to wife Skade, a daughter of the giant Thjasse. She wished to live where her father had dwelt, that is, on the mountains in Thrymheim ; Njord, on the other hand, preferred to be near the sea.
+            page: 92
+          - text: Then went Skade up on the mountain, and -dwelt in Thrymheim.
+            page: 93
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:b130e39966be23b6
+  - id: s5
+    text:
+      en: The *Heimskringla* tells of him as a ruler of the Swedes after the death of [[odin|Odin]].
+      pl: "*Heimskringla* opowiada o nim jako o władcy Szwedów po śmierci [[odin|Odyna]]."
+    cites:
+      - source: heimskringla
+        work: ynglinga-saga
+        passage: 10–11
+        volume: heimskringla-1
+        pages:
+          - 248
+        quotes:
+          - text: Odin died in his bed in Sweden
+          - text: Niord of Noatun was then the sole sovereign of the Swedes
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:d7f100e1b369c9b1
+myths:
+  - id: hostage
+    title:
+      en: The war and the hostages
+      pl: Wojna i zakładnicy
+    claims:
+      - id: war-1
+        text:
+          en: The first war in the world is between the gods and the [[glossary:aesir-and-vanir|Vanir]].
+          pl: "Pierwszą wojnę na świecie toczą bogowie z [[glossary:aesir-and-vanir|Wanami]]."
+        cites:
+          - source: poetic-edda
+            work: voluspo
+            passage: 21–23
+            volume: poetic-edda
+            pages:
+              - 50
+              - 51
+            quotes:
+              - text: The war I remember, the first in the world
+                page: 50
+              - text: On the host his spear did Othin hurl, Then in the world did war first come
+                page: 51
+              - text: And the field by the warlike Wanes was trodden.
+                page: 51
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:b36e4767af62596b
+      - id: war-2
+        text:
+          en: The wall around the gods is broken, and they hold a council on whether to pay tribute.
+          pl: "Mur wokół bogów zostaje przełamany, a oni naradzają się, czy płacić daninę."
+        cites:
+          - source: poetic-edda
+            work: voluspo
+            passage: 23–24
+            volume: poetic-edda
+            pages:
+              - 51
+            quotes:
+              - text: The wall that girdled the gods was broken
+              - text: Then sought the gods their assembly-seats, The holy ones, and council held, Whether the gods should tribute give, Or to all alike should worship belong.
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:ab6dcf096c4ec317
+      - id: war-3
+        text:
+          en: In the *Prose Edda*, the two sides make peace, and both spit into a jar as a sign of it.
+          pl: "W *Eddzie prozaicznej* obie strony zawierają pokój i na znak tego plują do dzbana."
+        cites:
+          - source: prose-edda
+            work: brage
+            passage: "3"
+            volume: prose-edda
+            pages:
+              - 168
+            quotes:
+              - text: the gods had a war with the people that are called vans. They agreed to hold a meeting for the purpose of making peace, and settled their dispute in this wise, that they both went to a jar and spit into it.
+              - text: this mark of peace
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:34bf424deadcd252
+      - id: war-4
+        text:
+          en: From this the gods shape Kvasir, a man so wise that he can answer every question.
+          pl: "Z tej śliny bogowie tworzą Kwasira, człowieka tak mądrego, że potrafi odpowiedzieć na każde pytanie."
+        cites:
+          - source: prose-edda
+            work: brage
+            passage: "3"
+            volume: prose-edda
+            pages:
+              - 168
+            quotes:
+              - text: the gods, being unwilling to let this mark of peace perish, shaped it into a man whose name was Kvaser, and who was so wise that no one could ask him any question that he could not answer.
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:84901162685a9e3f
+        flags:
+          - note: 'A variant is due (guide, section 7): in the Heimskringla, chapter 4 (scan page 242), Kvasir is not made by the gods but is the wisest man of the Vanir. Recommended: a variant of this sentence, "Kvasir among the Vanir": "In the *Heimskringla*, Kvasir is the wisest man of the Vanir, whom they send to [[odin|Odin]]''s people when peace is made."'
+            by: checker
+            date: 2026-12-24
+            status: resolved
+            answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
+      - id: war-5
+        text:
+          en: "The Vanir give the gods a hostage: Njord, who has grown up in Vanaheim, the home of the Vanir."
+          pl: "Wanowie oddają bogom jako zakładnika Njorda, który wychował się w Wanaheimie, siedzibie Wanów."
+        cites:
+          - source: poetic-edda
+            work: vafthruthnismol
+            passage: 38–39
+            volume: poetic-edda
+            pages:
+              - 119
+            quotes:
+              - text: Whence came up Njorth to the kin of the gods
+              - text: In the home of the Wanes did the wise ones create him, And gave him as pledge to the gods
+          - source: prose-edda
+            work: gylfe
+            passage: "23"
+            volume: prose-edda
+            pages:
+              - 92
+            quotes:
+              - text: he who is called Njord.
+              - text: He was fostered in Vanaheim, but the vans
+              - text: gave him as a hostage to the gods, and received in his stead as an asa-hostage the god whose name is Honer.
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:da498d26184bba5e
+        flags:
+          - note: '"Their home" can mean the gods or the Vanir. Recommended: "The Vanir give the gods a hostage: Njord, who has grown up in Vanaheim, the home of the Vanir."'
+            by: checker
+            date: 2026-12-24
+            status: resolved
+            answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
+      - id: war-6
+        text:
+          en: In return the Vanir receive the god Honir.
+          pl: "W zamian Wanowie otrzymują boga Honira."
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "23"
+            volume: prose-edda
+            pages:
+              - 92
+            quotes:
+              - text: he who is called Njord.
+              - text: He was fostered in Vanaheim, but the vans
+              - text: gave him as a hostage to the gods, and received in his stead as an asa-hostage the god whose name is Honer.
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:3a3cb230d1201f7b
+      - id: war-7
+        text:
+          en: In the *Poetic Edda*, the giant Vafthrudnir says that Njord will go home to the Vanir when the world ends.
+          pl: "W *Eddzie poetyckiej* olbrzym Wafthrudnir mówi, że gdy nadejdzie koniec świata, Njord wróci do domu, do Wanów."
+        cites:
+          - source: poetic-edda
+            work: vafthruthnismol
+            passage: "1"
+            volume: poetic-edda
+            pages:
+              - 109
+            quotes:
+              - text: And Vafthruthnir fain would find; In wisdom old with the giant wise Myself would I seek to match.
+          - source: poetic-edda
+            work: vafthruthnismol
+            passage: 36–39
+            volume: poetic-edda
+            pages:
+              - 118
+              - 119
+            quotes:
+              - text: If thou knowest it, Vafthruthnir, now
+                page: 118
+              - text: Whence came up Njorth to the kin of the gods
+                page: 119
+              - text: At the fall of the world shall he fare once more Home to the Wanes so wise.
+                page: 119
+                shown:
+                  en:
+                    text: |-
+                      At the fall of the world shall he fare once more
+                      Home to the Wanes so wise.
+          - source: edda-lelewel
+            work: ed-1828
+            passage: p. 23–24
+            volume: edda-lelewel-1828
+            pages:
+              - 14
+              - 15
+            quotes:
+              - text: z kąd przybył Niorth, między synów Asów?
+                page: 14
+                fromImage: true
+              - text: W Wanaheim (Wanów kraju)
+                page: 14
+                fromImage: true
+              - text: z czasów przyćmieniem, powróci do domu do widzących Wanów.
+                page: 15
+                fromImage: true
+                shown:
+                  pl:
+                    text: "[Z] czasów przyćmieniem, powróci do domu do widzących Wanów."
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:f3d1b605ef8c5e19
+  - id: noatun
+    title:
+      en: The lord of Noatun
+      pl: Pan na Noatun
+    claims:
+      - id: noatun-1
+        text:
+          en: Njord lives in Noatun, which is in heaven.
+          pl: "Njord mieszka w niebie, w Noatun."
+        cites:
+          - source: poetic-edda
+            work: grimnismol
+            passage: "16"
+            volume: poetic-edda
+            pages:
+              - 131
+            quotes:
+              - text: The eleventh is Noatun; there has Njorth For himself a dwelling set
+          - source: prose-edda
+            work: gylfe
+            passage: "23"
+            volume: prose-edda
+            pages:
+              - 92
+            quotes:
+              - text: he who is called Njord. He dwells in Noatun, which is in heaven.
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:6377bf8ec297bd3f
+      - id: noatun-2
+        text:
+          en: One poem of the *Poetic Edda* calls him a ruler without sin, who sits there in a high timbered temple.
+          pl: "Jedna z pieśni *Eddy poetyckiej* nazywa go władcą bez grzechu, który zasiada tam w wysokiej świątyni z drewna."
+        cites:
+          - source: poetic-edda
+            work: grimnismol
+            passage: "16"
+            volume: poetic-edda
+            pages:
+              - 131
+            quotes:
+              - text: The eleventh is Noatun; there has Njorth For himself a dwelling set; The sinless ruler of men there sits In his temple timbered high.
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:e03512b5281c3c6f
+      - id: noatun-3
+        text:
+          en: Bellows, the translator of the *Poetic Edda*, explains the name Noatun as "Ships'-Haven".
+          pl: "Bellows, tłumacz *Eddy poetyckiej*, objaśnia nazwę Noatun jako „przystań statków”."
+        cites:
+          - source: edition-notes
+            work: poetic-edda
+            passage: p. 91
+            volume: poetic-edda
+            pages:
+              - 131
+            quotes:
+              - text: "Noatun (“Ships’-Haven”) : the home of Njorth, who calms the waves"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:eb29d05c2c783431
+        flags:
+          - note: 'The editor is not named (guide, section 5, rule 3; the pages of the Greek gods name Frazer). Recommended: "Bellows, the translator of the *Poetic Edda*, explains the name Noatun as "Ships''-Haven"."'
+            by: checker
+            date: 2026-12-24
+            status: resolved
+            answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
+      - id: noatun-4
+        text:
+          en: Njord rules the course of the wind, and he calms the fury of the sea and of fire.
+          pl: "Njord kieruje biegiem wiatru oraz uspokaja wzburzone morze i szalejący ogień."
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "23"
+            volume: prose-edda
+            pages:
+              - 92
+            quotes:
+              - text: he who is called Njord.
+              - text: He rules the course of the wind and checks the fury of the sea and of fire.
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:1838a8914d4fd7b3
+      - id: noatun-5
+        text:
+          en: The *Prose Edda* says that seafarers and fishermen call on him.
+          pl: "*Edda prozaiczna* mówi, że wzywają go żeglarze i rybacy."
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "23"
+            volume: prose-edda
+            pages:
+              - 92
+            quotes:
+              - text: he who is called Njord.
+              - text: He is invoked by sea- farers and by fishermen.
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:fe9d464ceca94ed9
+      - id: noatun-6
+        text:
+          en: He is so rich that he can give land and wealth to those who ask him for them.
+          pl: "Njord jest tak bogaty, że może dać ziemię i majątek tym, którzy go o to proszą."
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "23"
+            volume: prose-edda
+            pages:
+              - 92
+            quotes:
+              - text: he who is called Njord.
+              - text: He is so rich and wealthy that he can give broad lands and abun- dance to those who call on him for them.
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:95cae3d3b8c022cb
+      - id: noatun-7
+        text:
+          en: His wife [[skadi|Skadi]] sings that she could not sleep by the sea because the seabirds screamed.
+          pl: "Żona Njorda, [[skadi|Skadi]], śpiewa, że nad morzem nie mogła spać, bo morskie ptaki krzyczały."
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "23"
+            volume: prose-edda
+            pages:
+              - 92
+              - 93
+            quotes:
+              - text: Njord took to wife Skade
+                page: 92
+              - text: Sleep I could not On my sea-strand couch, For the scream of the sea-fowl.
+                page: 93
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:525c952f39986864
+  - id: children
+    title:
+      en: The father of Freyr and Freyja
+      pl: Ojciec Frejra i Frei
+    claims:
+      - id: kin-1
+        text:
+          en: When [[loki|Loki]] insults [[freyja|Freyja]] in the hall of the sea god Aegir, her father Njord defends her.
+          pl: "Gdy [[loki|Loki]] obraża [[freyja|Freję]] we dworze Aegira, boga morza, w jej obronie staje ojciec, Njord."
+        cites:
+          - source: poetic-edda
+            work: lokasenna
+            passage: 27–33
+            volume: poetic-edda
+            pages:
+              - 201
+              - 202
+            quotes:
+              - text: Here within Ægir’s hall
+                page: 201
+              - text: "Loki spake: 32. “Be silent, Freyja! thou foulest witch"
+                page: 202
+              - text: "Njorth spake: 33. “Small ill does it work though a woman may have A lord or a lover or both"
+                page: 202
+          - source: edition-notes
+            work: poetic-edda
+            passage: p. 152
+            volume: poetic-edda
+            pages:
+              - 192
+            quotes:
+              - text: "Ægir: the sea-god"
+              - text: "Njorth: the chief of the Wanes, and father of Freyr and Freyja"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:2d4af258252ec59c
+      - id: kin-2
+        text:
+          en: He says that he has a son whom no one hates and who is the foremost of the gods.
+          pl: "Njord mówi, że ma syna, do którego nikt nie żywi nienawiści i który jest pierwszy wśród bogów."
+        cites:
+          - source: poetic-edda
+            work: lokasenna
+            passage: "35"
+            volume: poetic-edda
+            pages:
+              - 203
+            quotes:
+              - text: "Njorth spake: 35. “Great was my gain"
+              - text: The son did I have whom no man hates, And foremost of gods is found.
+                shown:
+                  en:
+                    text: |-
+                      The son did I have whom no man hates,
+                      And foremost of gods is found.
+                  pl:
+                    text: |-
+                      Miałem syna, do którego nikt nie żywi nienawiści,
+                      A między bogami jest on pierwszy.
+                    ours: true
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:a9e074b202e1a353
+      - id: kin-loki
+        text:
+          en: In the *Poetic Edda*, [[loki|Loki]] says that Njord had [[freyr|Freyr]] with his own sister.
+          pl: "W *Eddzie poetyckiej* [[loki|Loki]] mówi, że [[freyr|Frejr]] jest synem Njorda i jego własnej siostry."
+        cites:
+          - source: poetic-edda
+            work: lokasenna
+            passage: "36"
+            volume: poetic-edda
+            pages:
+              - 203
+            quotes:
+              - text: "Loki spake: 36. “Give heed now, Njorth, nor boast too high"
+              - text: With thy sister hadst thou so fair a son
+          - source: edition-notes
+            work: poetic-edda
+            passage: p. 163
+            volume: poetic-edda
+            pages:
+              - 203
+            quotes:
+              - text: "The son: Freyr."
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:78bb1bb8789cc291
+      - id: v-noatun-1
+        text:
+          en: In the *Prose Edda*, Njord has Freyr and Freyja in Noatun, after he has come to the gods as a hostage.
+          pl: "W *Eddzie prozaicznej* Frejr i Freja przychodzą na świat w Noatun, gdy ich ojciec Njord jest już u bogów jako zakładnik."
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: 23–24
+            volume: prose-edda
+            pages:
+              - 92
+              - 93
+            quotes:
+              - text: gave him as a hostage to the gods
+                page: 92
+              - text: Njord, in Noatun, afterward begat two
+                page: 93
+              - text: a son, by name Fray, and a daughter, by name Freyja.
+                page: 93
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:44947bc462debfa8
+        flags:
+          - note: 'The main version is not the one of the higher rank (guide, section 7, rule 1). On when and where Freyr and Freyja are born, the Prose Edda (row 15) outranks the Heimskringla (row 18), but kin-saga stands in the main text and this sentence in the variants. Loki''s words in the Poetic Edda do not touch the point. Recommended: change places. This sentence goes into the story after kin-loki, unchanged; the variant, "Born among the Vanir", of this sentence, reads: "The *Heimskringla*, a chronicle of kings, says that Njord married his own sister among the Vanir, and that Freyr and Freyja are their children."; v-noatun-2 is left out.'
+            by: checker
+            date: 2026-12-24
+            status: resolved
+            answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
+  - id: king
+    title:
+      en: A king of the Swedes
+      pl: Król Szwedów
+    claims:
+      - id: king-1
+        text:
+          en: In the *Heimskringla*, a chronicle of kings, Njord and Freyr are men of the Vanir, sent as hostages to the people of [[odin|Odin]].
+          pl: "W *Heimskringli*, kronice królów, Njord i Frejr należą do Wanów i zostają wysłani jako zakładnicy do ludu [[odin|Odyna]]."
+        cites:
+          - source: heimskringla
+            work: ynglinga-saga
+            passage: "4"
+            volume: heimskringla-1
+            pages:
+              - 242
+            quotes:
+              - text: Odin went out with a great army against the Yana- land people
+              - text: and exchanged hostages. The Yanaland people sent their best men, Niord the Kich, and his son Frey.
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:dc808728e507feb6
+      - id: king-2
+        text:
+          en: Odin makes them priests of the sacrifices, and his people come to hold them as gods.
+          pl: "Odyn czyni ich kapłanami składającymi ofiary, a jego lud z czasem uznaje obu za bogów."
+        cites:
+          - source: heimskringla
+            work: ynglinga-saga
+            passage: "4"
+            volume: heimskringla-1
+            pages:
+              - 243
+            quotes:
+              - text: Odin placed Niord and Frey as priests of the sacrifices, and they became deities of the Asaland people.
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:e5a675c69d0982c9
+      - id: king-3
+        text:
+          en: After Odin's death, Njord is the only ruler of the Swedes.
+          pl: "Po śmierci Odyna Njord jest jedynym władcą Szwedów."
+        cites:
+          - source: heimskringla
+            work: ynglinga-saga
+            passage: 10–11
+            volume: heimskringla-1
+            pages:
+              - 248
+            quotes:
+              - text: Odin died in his bed in Sweden
+              - text: Niord of Noatun was then the sole sovereign of the Swedes
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:2599a085880693ec
+      - id: king-4
+        text:
+          en: There are peace, plenty and good years, and the Swedes believe that he rules over the growth of the seasons.
+          pl: "Panuje pokój i dostatek, lata są urodzajne, a Szwedzi wierzą, że to Njord włada urodzajem."
+        cites:
+          - source: heimskringla
+            work: ynglinga-saga
+            passage: "11"
+            volume: heimskringla-1
+            pages:
+              - 248
+            quotes:
+              - text: Niord of Noatun was then the sole sovereign of the Swedes
+              - text: In his days were peace and plenty, and such good years, in all respects, that the Swedes believed Niord ruled over the growth of seasons and the prosperity of the people.
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:b3672d0007aefd30
+      - id: king-5
+        text:
+          en: He dies of sickness, and before his death he has himself marked for Odin with the point of a spear.
+          pl: "Njord umiera z choroby, a przed śmiercią każe się naznaczyć dla Odyna ostrzem włóczni."
+        cites:
+          - source: heimskringla
+            work: ynglinga-saga
+            passage: "11"
+            volume: heimskringla-1
+            pages:
+              - 249
+            quotes:
+              - text: Niord died on the bed of sickness, and before he died made himself be marked for Odin with the spear-point.
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:8ff39c46522dd9c7
+      - id: king-6
+        text:
+          en: The Swedes burn his body, and all weep over his grave mound.
+          pl: "Szwedzi palą ciało Njorda i wszyscy płaczą nad jego kurhanem."
+        cites:
+          - source: heimskringla
+            work: ynglinga-saga
+            passage: "11"
+            volume: heimskringla-1
+            pages:
+              - 249
+            quotes:
+              - text: Niord died on the bed of sickness
+              - text: The Swedes burned him, and all wept over his grave-mound.
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:ea266bfba247c5b9
+variants:
+  - id: v-kvasir
+    of: war-4
+    title:
+      en: Kvasir among the Vanir
+      pl: Kwasir wśród Wanów
+    claims:
+      - id: v-kvasir-1
+        text:
+          en: In the *Heimskringla*, Kvasir is the wisest man of the Vanir, whom they send to [[odin|Odin]]'s people when peace is made.
+          pl: "W *Heimskringli* Kwasir jest najmądrzejszym z Wanów, a ci wysyłają go do ludu [[odin|Odyna]], gdy zostaje zawarty pokój."
+        cites:
+          - source: heimskringla
+            work: ynglinga-saga
+            passage: "4"
+            volume: heimskringla-1
+            pages:
+              - 242
+            quotes:
+              - text: Odin went out with a great army against the Yana- land people
+              - text: appointed a meeting for establishing peace, made a truce, and exchanged hostages.
+              - text: on the other side the Yanaland people sent the wisest man in their community, who was called Quaser.
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:bc0c93c8c0521152
+  - id: v-vanir
+    of: v-noatun-1
+    title:
+      en: Born among the Vanir
+      pl: Narodziny wśród Wanów
+    claims:
+      - id: v-vanir-1
+        text:
+          en: The *Heimskringla*, a chronicle of kings, says that Njord married his own sister among the Vanir, and that Freyr and Freyja are their children.
+          pl: "Według *Heimskringli*, kroniki królów, Njord ożenił się wśród Wanów z własną siostrą, a Frejr i Freja są ich dziećmi."
+        cites:
+          - source: heimskringla
+            work: ynglinga-saga
+            passage: "4"
+            volume: heimskringla-1
+            pages:
+              - 242
+              - 243
+            quotes:
+              - text: CHRONICLE OF THE
+                page: 242
+              - text: KINGS OF NORWAY.
+                page: 243
+              - text: While Niord was with the Vanaland people he had taken his own sister in marriage, for that was allowed by their law; and their children were Freyn and Freya.
+                page: 243
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:57215f28954ed62a
+notKnown:
+  - symbols
+flags:
+  - note: "The quote of kin-2: Lelewel's Edda of 1828 has the stanza (Lokasenna 35, page 60, scan page 33: „To mi było pociechą, gdy byłem długo, zakładnikiem bogów, że miałem syna, bez zarzutu u ludzi, u Asów pierwszego.”), but the page does not cite it. Recommended: keep our own translation; a new citation would make the English approval stale, and the page already shows Lelewel in war-7."
+    by: translator
+    lang: pl
+    date: 2026-12-25
+    status: resolved
+    answer: "Our own translation stays, as recommended (standing rule of the owner, 2026-12-24)."
+  - note: "Names new with this page. Recommended: Kwasir (Kwasira), Honir (Honira), Wanaheim (Wanaheimu, „w Wanaheimie”), like Jotunheim."
+    by: translator
+    lang: pl
+    date: 2026-12-25
+    status: resolved
+    answer: "As recommended (standing rule of the owner, 2026-12-24)."
+  - note: "“The lord of Noatun”: „Pan Noatun” reads like “Mr Noatun”, because the name is not declined. Recommended: „Pan na Noatun”, the old Polish phrase for the lord of a seat."
+    by: checker
+    lang: pl
+    date: 2026-12-25
+    status: resolved
+    answer: "„Pan na Noatun”, as recommended (standing rule of the owner, 2026-12-24)."
+checked:
+  en:
+    date: 2026-12-24
+    fingerprint: sha256:276e7565d6d6fd9dae0de391b56813f1fdb6a82b4b4d55b6a483c652850e31bc
+  pl:
+    date: 2026-12-24
+    fingerprint: sha256:e68273b1718de94134129c333c5d73ec5f9d1346793ed32c17a40c33fe845222
+    of: sha256:8b0dd6198b64a0d71eab74474bae6b62852553dce7a48c9c046e9e1635d25443
+approvals:
+  en:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:276e7565d6d6fd9dae0de391b56813f1fdb6a82b4b4d55b6a483c652850e31bc
+  pl:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:e68273b1718de94134129c333c5d73ec5f9d1346793ed32c17a40c33fe845222

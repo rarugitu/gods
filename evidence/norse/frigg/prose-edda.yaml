@@ -1,0 +1,283 @@
+god: norse/frigg
+source: prose-edda
+harvested: 2026-12-24
+
+search:
+  - how: "node tools/sources/find.ts norse/frigg --source prose-edda --content text: 26 hits (24 sure, 2 to read), all read in context"
+  - how: "The 2 hits to read are 'Hlin': on scan page 106 an attendant of Frigg, on 153 a verse that does not say who she is (g36c, g56d)"
+  - how: "Read whole, for eight gods at once: The Fooling of Gylfe, its Afterword, Brage's Talk, its Afterword and the Extracts from the Poetical Diction (scan pages 57–227); of the Foreword scan pages 48–54, the other pages by their hits"
+  - how: "Every passage kept here was compared with the same passage of juengere-edda; the result opens each note. Where Anderson's passage is a stanza that Felix Genzmer translated in the German book, the note says that the comparison is not possible"
+  - how: "Passed over as a bare mention: Frigg in the lists of the goddesses at two feasts (161, 195)"
+  - how: "Anderson's own pages (preface, introduction, notes, vocabulary, index) and his footnotes are not harvested here; they belong to edition-notes"
+coverage: full
+unread: ""
+
+passages:
+  # Foreword: the gods as men from Troy
+  - id: f8
+    work: foreword
+    passage: "8"
+    volume: prose-edda
+    pages: [51]
+    topics: [names, variant]
+    says: >-
+      Odin said that King Priamos of Troy had been called Odin and his
+      queen Frigg, and that the realm of Frigia had its name from this.
+    quotes:
+      - text: "said that Priamos had hight Odin and his queen Frigg"
+        page: 51
+    names: [Frigg, Odin, Priamos]
+    note: "Cross-check: not found in juengere-edda, which has no Foreword. Disagrees with gylfe 9 (g9), where Frigg is the daughter of Fjorgvin and the wife of Odin of Asgard."
+
+  - id: f9f
+    work: foreword
+    passage: "9"
+    volume: prose-edda
+    pages: [53]
+    topics: [names, consorts]
+    says: >-
+      Vodin, 'whom we call Odin', had a wife called Frigida, 'whom we
+      call Frigg'.
+    quotes:
+      - text: "His wife hight Frigida, whom we call Frigg."
+        page: 53
+    names: [Frigida, Frigg, Vodin, Odin]
+    note: "Cross-check: not found in juengere-edda, which has no Foreword. Foreword 10 (same page) adds that she had the power of divination like her husband ('Odin had the power of divination, and so had his wife')."
+
+  # The Fooling of Gylfe. Har, Jafnhar and Thride answer Ganglere (King Gylfe).
+  - id: g9
+    work: gylfe
+    passage: "9"
+    volume: prose-edda
+    pages: [73]
+    topics: [parents, consorts, children]
+    says: >-
+      Odin's wife was Frigg, daughter of Fjorgvin; from the two is
+      descended the race of the asas. Jord (earth) was Odin's daughter
+      and his wife, and with her he had his first son, Asa-Thor. Thor
+      was given force and strength, by which he conquers all living
+      things.
+    quotes:
+      - text: "His wife hight Frigg, and she was the daughter of Fjorgvin"
+        page: 73
+      - text: "with her he begat his first son, and that is Asa-Thor."
+        page: 73
+      - text: "To him was given force and strength, whereby he conquers all things quick."
+        page: 73
+    names: [Odin, Frigg, Fjorgvin, Jord, Asa-Thor]
+    note: "Cross-check: juengere-edda gylfaginning 9 (scan page 64) agrees. 'His' is Odin's. The race of the asas comes 'from their offspring'; the passage names no child of Frigg."
+
+  - id: g20
+    work: gylfe
+    passage: "20"
+    volume: prose-edda
+    pages: [88]
+    topics: [consorts, domains]
+    says: >-
+      Frigg is Odin's wife. She knows the fate of men but does not tell
+      it, as Odin himself said to Asa-Loke: Loke is mad, for Frigg knows
+      all fortunes, though she does not tell them.
+    quotes:
+      - text: "Frigg is his wife, and she knows the fate of men, although she tells not thereof"
+        page: 88
+      - text: "Odin himself said to Asa-Loke"
+        page: 88
+    names: [Frigg, Odin, Asa-Loke, Loke]
+    note: "Cross-check: juengere-edda gylfaginning 20 (scan page 76) agrees (prose; the stanza there is excluded). 'His' is Odin's, named in the sentence before. The stanza is from the Elder Edda (Anderson's footnote: Loke's Quarrel, 29, 47)."
+
+  - id: g36a
+    work: gylfe
+    passage: "36"
+    volume: prose-edda
+    pages: [105]
+    topics: [domains, other]
+    says: >-
+      Frigg is the first of the goddesses. She has the stately dwelling
+      Fensaler. Fulla carries Frigg's chest, looks after her shoes and
+      knows her secrets.
+    quotes:
+      - text: "Frigg is the first; she possesses the right lordly dwelling which is called Fen- saler."
+        page: 105
+      - text: "takes care of her shoes and knows her secrets"
+        page: 105
+    names: [Frigg, Fensaler, Fulla]
+    note: "Cross-check: juengere-edda gylfaginning 35 (scan page 87) agrees. 'Her' in the second quote is Frigg's; the subject is Fulla, the fifth goddess."
+
+  - id: g36c
+    work: gylfe
+    passage: "36"
+    volume: prose-edda
+    pages: [106]
+    topics: [domains, other]
+    says: >-
+      Lofn has leave from Alfather or Frigg to bring men and women
+      together. Hlin guards those whom Frigg wants to protect from
+      danger. Gna is sent by Frigg on errands into various worlds, on
+      the horse Hofvarpner, which runs through the air and over the sea.
+    quotes:
+      - text: "she has permission from Alfather or Frigg to bring together men and women"
+        page: 106
+      - text: "is Hlin, who guards those men whom Frigg wants to protect from any danger"
+        page: 106
+      - text: "The fourteenth is Gna, whom Frigg sends on her errands into various worlds."
+        page: 106
+    names: [Frigg, Alfather, Lofn, Hlin, Gna]
+    note: "Cross-check: juengere-edda gylfaginning 35 (scan page 88) agrees. In this list Hlin is Frigg's attendant. In the stanza quoted in gylfe 56 (g56d) 'another woe' comes to Hlin when Odin falls."
+
+  - id: g50a
+    work: gylfe
+    passage: "50"
+    volume: prose-edda
+    pages: [139]
+    topics: [myth]
+    story: death-of-baldr
+    says: >-
+      Balder had dreams that foretold danger to his life. The asas
+      decided to seek safety for him against every kind of harm, and
+      Frigg took an oath from fire, water, iron and all metals, stones,
+      earth, trees, sicknesses, beasts, birds and creeping things not to
+      hurt him. Then the asas amused themselves by shooting, hewing and
+      throwing stones at him, and nothing harmed him.
+    quotes:
+      - text: "Balder dreamed dreams great and dangerous to his life"
+        page: 139
+      - text: "Frigg ex- acted an oath from fire, water, iron and all kinds of metal"
+        page: 139
+      - text: "no matter what they did, no harm came to him, and this seemed to all a great honor"
+        page: 139
+    names: [Balder, Frigg]
+    note: "Cross-check: juengere-edda gylfaginning 49 (scan pages 110, 111) agrees. The passage does not call Balder her son; juengere-edda skaldskaparmal 5 and 19 do."
+
+  - id: g50b
+    work: gylfe
+    passage: "50"
+    volume: prose-edda
+    pages: [139, 140]
+    topics: [myth, other]
+    story: death-of-baldr
+    says: >-
+      It displeased Loke that Balder was not hurt. He went to Frigg in
+      Fensal in the likeness of a woman and learned from her that a
+      little shrub west of Valhal, the mistletoe, had seemed to her too
+      young to swear. Loke pulled it up and went to the meeting.
+    quotes:
+      - text: "West of Valhal there grows a little shrub that is called the mistletoe, that seemed to me too young to exact an oath from."
+        page: 140
+      - text: "Loke went and pulled up the mistletoe and proceeded to the meeting."
+        page: 140
+    names: [Loke, Frigg, Fensal, Balder]
+    note: "Cross-check: juengere-edda gylfaginning 49 (scan page 111) agrees. Frigg speaks in the first quote. She is at home in Fensal, which is Fensaler in gylfe 36 (g36a)."
+
+  - id: g50d
+    work: gylfe
+    passage: "50"
+    volume: prose-edda
+    pages: [141]
+    topics: [myth]
+    story: death-of-baldr
+    says: >-
+      Frigg asked who of the asas would win all her love and favour by
+      riding to Hel to find Balder and offering Hel a ransom for his
+      return to Asgard. Hermod undertook the journey and rode off on
+      Odin's horse Sleipner.
+    quotes:
+      - text: "Frigg spoke and asked who there might be among the asas who desired to win all her love and good will by riding the way to Hel and trying to find Balder"
+        page: 141
+    names: [Frigg, Balder, Hel, Hermod, Sleipner, Odin]
+    note: "Cross-check: juengere-edda gylfaginning 49 (scan page 112) disagrees on who Hermod is: Anderson 'Hermod, the Nimble, Odin's swain', the German 'Hermod der Kühne' (the Bold), with nothing about Odin. The rest agrees; `says` leaves the point out."
+
+  - id: g51c
+    work: gylfe
+    passage: "51"
+    volume: prose-edda
+    pages: [142]
+    topics: [myth]
+    story: death-of-baldr
+    says: >-
+      To Balder's funeral came first Odin with Frigg, the valkyries and
+      his ravens. Frey rode in a chariot drawn by the boar Gullinburste,
+      or Slidrugtanne. Freyja drove her cats. Many frost-giants and
+      mountain-giants came too. Odin laid the ring Draupner on the pile,
+      and Balder's horse was led to it with all its harness.
+    quotes:
+      - text: "First of all came Odin, accompanied by Frigg and the valky- ries and his ravens."
+        page: 142
+      - text: "Frey came riding in his chariot drawn by the boar called Gullinburste or Slidrugtanne."
+        page: 142
+      - text: "Freyja drove her cats"
+        page: 142
+      - text: "Balder's horse, fully caparisoned, was led to his master's pile."
+        page: 142
+    names:
+      [Balder, Odin, Frigg, Frey, Freyja, Gullinburste, Slidrugtanne, Draupner]
+    note: "Cross-check: juengere-edda gylfaginning 49 (scan page 113) agrees."
+
+  - id: g52b
+    work: gylfe
+    passage: "52"
+    volume: prose-edda
+    pages: [144]
+    topics: [myth]
+    story: death-of-baldr
+    says: >-
+      Balder went with Hermod out of the hall and sent the ring Draupner
+      to Odin as a keepsake. Nanna sent Frigg a kerchief and other
+      gifts, and Fulla a ring.
+    quotes:
+      - text: "He took the ring Draupner and sent it as a keepsake to Odin. Nanna sent Frigg a kerchief and other gifts, and to Fulla she sent a ring."
+        page: 144
+    names: [Balder, Hermod, Draupner, Odin, Nanna, Frigg, Fulla]
+    note: "Cross-check: juengere-edda gylfaginning 49 (scan page 114) agrees."
+
+  - id: g56d
+    work: gylfe
+    passage: "56"
+    volume: prose-edda
+    pages: [153]
+    topics: [myth, consorts]
+    story: ragnarok
+    says: >-
+      Another woe comes to Hlin when Odin goes to fight the wolf. There
+      Frigg's beloved will fall.
+    quotes:
+      - text: "Then comes to Hlin Another woe, When Odin goes With the wolf to fight"
+        page: 153
+      - text: "There will fall Frigg's beloved."
+        page: 153
+    names: [Hlin, Odin, Frigg]
+    note: "Cross-check: not possible, the German verse is excluded. A stanza of the Elder Edda (Anderson's footnote: The Vala's Prophecy), which is the better source. That Hlin is here Frigg herself is not said; in gylfe 36 (g36c) Hlin is another goddess."
+
+  # Extracts from the Poetical Diction
+  - id: p176
+    work: poetical-diction
+    passage: "p. 176–177"
+    volume: prose-edda
+    pages: [184, 185]
+    topics: [symbols, myth]
+    story: thor-and-geirrod
+    says: >-
+      Flying for sport in Frigg's falcon-guise, Loke came to the house
+      of the giant Geirrod and was caught. Geirrod shut him in a chest
+      and starved him for three months. To save his life Loke swore to
+      bring Thor there without his hammer or his belt of strength.
+    quotes:
+      - text: "when he once flew out to amuse himself in Frigg's falcon-guise"
+        page: 184
+      - text: "Then Geirrod locked him down in a chest, and starved him for three months"
+        page: 185
+      - text: "he swore an oath to Geirrod that he would get Thor to come to Geirrodsgard without his ham- mer or his belt of strength"
+        page: 185
+    names: [Loke, Frigg, Geirrod, Thor, Mjolner, Megingjard]
+    note: "Cross-check: juengere-edda skaldskaparmal 18 (scan page 158) agrees. Frigg only owns the falcon-guise; she does not act. In brage 2 (scan page 165) such a guise is Freyja's."
+
+silent:
+  - topic: birth
+    how: "No passage tells of the birth or childhood."
+  - topic: festivals
+    how: "No passage names a feast held for the god or a date."
+  - topic: worship
+    how: "No passage names a cult, a temple, a sacrifice or a call for help."
+  - topic: appearance
+    how: "No passage describes how the god looks."
+  - topic: siblings
+    how: "No passage names a brother or a sister."

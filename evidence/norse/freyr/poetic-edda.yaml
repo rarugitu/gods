@@ -1,0 +1,431 @@
+god: norse/freyr
+source: poetic-edda
+harvested: 2026-12-24
+
+search:
+  - how: >-
+      node tools/sources/find.ts norse/freyr --source poetic-edda --content
+      text: 68 hits (68 sure), all read in context. Many stand in Bellows's
+      introductory notes and footnotes; his words are in edition-notes.yaml.
+  - how: >-
+      Scan pages 41–67, 107–109, 117–242, 257–291, 399–404 and 470 were read
+      whole, among them the Skirnismol and the Lokasenna, so that places where
+      Freyr is only "he" or "the son of Njorth" were seen too.
+  - how: >-
+      The rest of the Hovamol and of the Vafthruthnismol, the Rigsthula and the
+      poems about heroes were searched, not read: Freyr, Beli, Gerth, Yngvi,
+      Ingun, boar.
+  - how: >-
+      Passing mentions left out: sigurtharkvitha-en-skamma 24 (Sigurth is "the
+      friend of Freyr", which Bellows doubts means more than "king"); the sacred
+      boar at Yule in the prose after helgakvitha-hjorvarthssonar 30, which only
+      a footnote gives to Freyr (edition-notes be-p284); Yngvi in the hero
+      poems, who is a king there.
+coverage: full
+unread: ""
+
+passages:
+  - id: vo53
+    work: voluspo
+    passage: "53"
+    volume: poetic-edda
+    pages: [62]
+    topics: [myth, names]
+    story: ragnarok
+    says: >-
+      When Othin goes to fight with the wolf, Beli's fair slayer seeks out
+      Surt.
+    quotes:
+      - text: "And Beli’s fair slayer seeks out Surt"
+        page: 62
+    names: ["Beli's fair slayer", "Surt", "Othin"]
+    note: >-
+      Speaker: a wise-woman (she does not name herself), to Othin (voluspo 28:
+      "Othin, I know where thine eye is hidden"). The stanza does not name
+      Freyr; the footnote does ("Beli's slayer: the god Freyr"). It does not
+      say in plain words that he dies; the footnote to skirnismol 8 does
+      (edition-notes be-p110).
+
+  - id: gr5
+    work: grimnismol
+    passage: "5"
+    volume: poetic-edda
+    pages: [128]
+    topics: [birth, other]
+    says: >-
+      In ancient times the gods gave Alfheim to Freyr as a tooth-gift.
+    quotes:
+      - text: "And Alfheim the gods to Freyr once gave As a tooth-gift in ancient times."
+        page: 128
+    names: ["Freyr", "Alfheim"]
+    note: >-
+      Speaker: Othin under the name Grimnir, bound between two fires, to
+      Agnar, son of King Geirröth. A tooth-gift is a present to a child that
+      cuts its first tooth (footnote).
+
+  - id: gr43
+    work: grimnismol
+    passage: "43–44"
+    volume: poetic-edda
+    pages: [141, 142]
+    topics: [symbols, parents]
+    says: >-
+      In days of old Ivaldi's sons made Skithblathnir, the best of ships, for
+      the bright god Freyr, the noble son of Njorth.
+    quotes:
+      - text: "In days of old did Ivaldi’s sons Skithblathnir fashion fair, The best of ships for the bright god Freyr, The noble son of Njorth."
+        page: 141
+      - text: "Skithblathnir best of boats;"
+        page: 142
+    names: ["Freyr", "Njorth", "Ivaldi", "Skithblathnir"]
+    note: >-
+      Speaker: Othin under the name Grimnir, bound between two fires, to
+      Agnar, son of King Geirröth. Bellows holds both stanzas for insertions
+      (edition-notes be-p101). That Ivaldi's sons are dwarfs is in the
+      footnote.
+
+  - id: sk1
+    work: skirnismol
+    passage: "1–2"
+    volume: poetic-edda
+    pages: [147, 148]
+    topics: [myth, parents]
+    story: freyr-and-gerd
+    says: >-
+      Freyr, the son of Njorth, sat one day in Hlithskjolf and looked over all
+      the worlds. In Jotunheim he saw a fair maiden go from her father's house
+      to her bower, and he felt a mighty love-sickness. Njorth sends Freyr's
+      servant Skirnir to ask him who has moved him so.
+    quotes:
+      - text: "Freyr, the son of Njorth, had sat one day in Hlithskjolf, and looked over all the worlds."
+        page: 147
+      - text: "Skirnir was the name of Freyr’s servant;"
+        page: 148
+    names: ["Freyr", "Njorth", "Hlithskjolf", "Jotunheim", "Skirnir"]
+    note: >-
+      Prose of the compiler, not a stanza; the passage index gives it to the
+      stanza next to it. In the manuscripts it is Skathi who speaks to Skirnir
+      and says "our son"; Bellows changes it to Njorth and "my son"
+      (edition-notes be-p108 in the file of norse/skadi).
+
+  - id: sk3
+    work: skirnismol
+    passage: "3–7"
+    volume: poetic-edda
+    pages: [149, 150]
+    topics: [myth, domains]
+    story: freyr-and-gerd
+    says: >-
+      Skirnir calls Freyr foremost of the gods and asks why he sits alone in
+      the wide halls all day. Since they were young together, Freyr tells him:
+      from Gymir's house he saw a maiden come whose arms glittered so that sea
+      and sky shone. No maiden was ever dearer to a man, but none of the gods
+      or elves will let them be together.
+    quotes:
+      - text: "Speak prithee, Freyr, foremost of the gods"
+        page: 149
+      - text: "Her arms glittered, and from their gleam Shone all the sea and sky."
+        page: 149
+      - text: "But no one of gods or elves will grant That we both together should be."
+        page: 150
+    names: ["Freyr", "Skirnir", "Gymir"]
+    note: >-
+      Speakers: Skirnir and Freyr.
+
+  - id: sk8
+    work: skirnismol
+    passage: "8–9"
+    volume: poetic-edda
+    pages: [150]
+    topics: [myth, symbols]
+    story: freyr-and-gerd
+    says: >-
+      Skirnir asks for the horse that goes through the dark and the magic
+      flickering flames, and for the sword that fights of itself against the
+      giants. Freyr gives him both; the sword fights of itself if a worthy
+      hero wields it.
+    quotes:
+      - text: "The horse will I give thee that goes through the dark And magic flickering flames, And the sword as well that will fight of itself If a worthy hero wields it."
+        page: 150
+    names: ["Freyr", "Skirnir"]
+    note: >-
+      Speaker of the quote: Freyr, to Skirnir. He gives the sword away here;
+      lokasenna 42 says what that will cost him (lo41).
+
+  - id: sk10
+    work: skirnismol
+    passage: "10–18"
+    volume: poetic-edda
+    pages: [151, 152, 153]
+    topics: [myth]
+    story: freyr-and-gerd
+    says: >-
+      Skirnir rides to Gymir's house in Jotunheim, where fierce dogs are bound
+      before the gate of Gerth's hall. A herdsman warns him that he will never
+      have speech with her. Gerth hears the noise and has the man called in to
+      drink mead, though she fears that her brother's slayer stands outside.
+      She asks whether he is of the elves, the gods or the wise Wanes; he is
+      none of them.
+    quotes:
+      - text: "There were fierce dogs bound before the gate of the fence which was around Gerth’s hall."
+        page: 151
+      - text: "Though this I fear, that there without My brother’s slayer stands."
+        page: 152
+    names: ["Skirnir", "Gymir", "Gerth", "Wanes", "Jotunheim"]
+    note: >-
+      Speaker of the second quote: Gerth, to her serving-maid. "Perhaps the
+      brother is Beli, slain by Freyr", says the footnote; the poem does not
+      name him.
+
+  - id: sk19
+    work: skirnismol
+    passage: "19–22"
+    volume: poetic-edda
+    pages: [153, 154]
+    topics: [myth, symbols]
+    story: freyr-and-gerd
+    says: >-
+      Skirnir offers Gerth eleven golden apples if she will say that Freyr is
+      dearest to her, and then the ring that was burned with Othin's son, from
+      which eight like it fall every ninth night. She wants neither: she and
+      Freyr shall not live together as long as they are both alive, and her
+      father has gold enough.
+    quotes:
+      - text: "Eleven apples, all of gold, Here will I give thee, Gerth, To buy thy troth that Freyr shall be Deemed to be dearest to you."
+        page: 153
+      - text: "Nor shall Freyr and I one dwelling find So long as we two live."
+        page: 153
+    names: ["Gerth", "Freyr", "Othin", "Gymir"]
+    note: >-
+      Speakers: Skirnir and Gerth. How Freyr came by Baldr's ring is told
+      nowhere (footnote).
+
+  - id: sk23
+    work: skirnismol
+    passage: "23–36"
+    volume: poetic-edda
+    pages: [154, 155, 156, 157, 158]
+    topics: [myth]
+    story: freyr-and-gerd
+    says: >-
+      Skirnir threatens to strike off Gerth's head with the bright sword and
+      to kill her father. When she does not yield he curses her with a magic
+      staff: she shall sit alone on the eagle's hill, be loathsome and stared
+      at, live with three-headed giants or never know a husband, and drink
+      filth. Othin is angry, and Freyr shall be her foe.
+    quotes:
+      - text: "Thy head from thy neck shall I straightway hew, If thou wilt not do my will."
+        page: 154
+      - text: "I strike thee, maid, with my magic staff, To tame thee to work my will;"
+        page: 155
+      - text: "Othin grows angry, angered is the best of the gods, Freyr shall be thy foe"
+        page: 157
+    names: ["Skirnir", "Gerth", "Othin", "Freyr"]
+    note: >-
+      Speaker: Skirnir, to Gerth. The poem does not say that Freyr told him to
+      threaten her. Bellows marks several lines of the curse as obscure or
+      inserted.
+
+  - id: sk37
+    work: skirnismol
+    passage: "37–39"
+    volume: poetic-edda
+    pages: [158, 159]
+    topics: [myth]
+    story: freyr-and-gerd
+    says: >-
+      Skirnir writes a charm with three runes for her, longing and madness and
+      lust, which he can unwrite again. Gerth gives him welcome and a
+      frost-cup of mead, though she did not believe that she would ever so
+      love one of the Wanes.
+    quotes:
+      - text: "I write thee a charm and three runes therewith, Longing and madness and lust ;"
+        page: 158
+      - text: "Find welcome rather, and with it take The frost-cup filled with mead ; Though I did not believe that I should so love Ever one of the Wanes."
+        page: 159
+    names: ["Gerth", "Skirnir", "Wanes"]
+    note: >-
+      Speakers: Skirnir and Gerth. So Freyr is one of the Wanes.
+
+  - id: sk40
+    work: skirnismol
+    passage: "40–43"
+    volume: poetic-edda
+    pages: [159, 160]
+    topics: [myth, consorts, parents]
+    story: freyr-and-gerd
+    says: >-
+      In nine nights Gerth will grant delight to the son of Njorth in Barri, a
+      fair, still forest. Skirnir rides home and tells Freyr, who stands
+      outside waiting. One night is long, he says, and two are longer: how
+      shall he bear three? A month has often seemed shorter to him than half a
+      night of this desire.
+    quotes:
+      - text: "Barri there is, which we both know well, A forest fair and still; And nine nights hence to the son of Njorth Will Gerth there grant delight."
+        page: 159
+      - text: "Long is one night, longer are two; How then shall I bear three? Often to me has a month seemed less Than now half a night of desire."
+        page: 160
+    names: ["Gerth", "Njorth", "Barri", "Freyr", "Skirnir"]
+    note: >-
+      Speakers: Gerth to Skirnir; Freyr to Skirnir. The meeting itself is not
+      told. Freyr speaks of three nights where Gerth has set nine; the poem
+      does not explain it.
+
+  - id: lo1
+    work: lokasenna
+    passage: "1"
+    volume: poetic-edda
+    pages: [192, 193]
+    topics: [myth]
+    story: lokis-insults
+    says: >-
+      Freyr is at Ægir's feast with Njorth, Skathi and Freyja, and so are his
+      servants Byggvir and Beyla.
+    quotes:
+      - text: "There were Njorth and Skathi his wife, Freyr and Freyja"
+        page: 192
+      - text: "Loki was there, and Freyr’s"
+        page: 192
+      - text: "servants Byggvir and Beyla."
+        page: 193
+    names: ["Freyr", "Freyja", "Njorth", "Skathi", "Byggvir", "Beyla"]
+    note: >-
+      Prose of the compiler, not a stanza; the passage index gives it to the
+      stanza next to it.
+
+  - id: lo32
+    work: lokasenna
+    passage: "32"
+    volume: poetic-edda
+    pages: [202]
+    topics: [myth, siblings]
+    story: lokis-insults
+    says: >-
+      Loki says to Freyja that the bright gods caught her in the arms of her
+      brother.
+    quotes:
+      - text: "In the arms of thy brother the bright gods caught thee"
+        page: 202
+    names: ["Freyja", "Loki"]
+    note: >-
+      Speaker: Loki, as an insult. The brother is not named here; the footnote
+      has Freyr, and says that nothing else points to such a relation between
+      them.
+
+  - id: lo35
+    work: lokasenna
+    passage: "35–36"
+    volume: poetic-edda
+    pages: [203]
+    topics: [myth, parents, birth]
+    story: lokis-insults
+    says: >-
+      Njorth has a son whom no man hates and who is held to be the foremost of
+      the gods. Loki answers that he had this fair son with his own sister.
+    quotes:
+      - text: "The son did I have whom no man hates, And foremost of gods is found."
+        page: 203
+      - text: "With thy sister hadst thou so fair a son"
+        page: 203
+    names: ["Njorth", "Loki"]
+    note: >-
+      Speakers: Njorth and Loki. The son is Freyr: Tyr takes up the praise in
+      the next stanza and names him, and grimnismol 43 calls Freyr the son of
+      Njorth. Loki's words are an insult; Bellows says that the Ynglingasaga
+      supports them and that Snorri's Edda has the children born after Njorth
+      came to the gods (edition-notes be-p163).
+
+  - id: lo37
+    work: lokasenna
+    passage: "37"
+    volume: poetic-edda
+    pages: [203, 204]
+    topics: [myth, domains]
+    story: lokis-insults
+    says: >-
+      Tyr says that Freyr is the best of the brave heroes in the home of the
+      gods. He harms neither maids nor the wives of men, and he frees the
+      bound from their fetters.
+    quotes:
+      - text: "Of the heroes brave is Freyr the best Here in the home of the gods ;"
+        page: 203
+      - text: "He harms not maids nor the wives of men, And the bound from their fetters he frees."
+        page: 204
+    names: ["Freyr"]
+    note: >-
+      Speaker: Tyr, to Loki.
+
+  - id: lo41
+    work: lokasenna
+    passage: "41–42"
+    volume: poetic-edda
+    pages: [204, 205]
+    topics: [myth, symbols, consorts]
+    story: lokis-insults
+    says: >-
+      Freyr warns Loki that he will soon be fettered like the wolf. Loki
+      answers that Freyr bought the daughter of Gymir with gold and sold his
+      sword for her; when Muspell's sons ride through Myrkwood, he will have
+      to wait for them without a weapon.
+    quotes:
+      - text: "The daughter of Gymir with gold didst thou buy, And sold thy sword to boot ; But when Muspell’s sons through Myrkwood ride, Thou shalt weaponless wait, poor wretch."
+        page: 205
+    names: ["Gymir", "Muspell", "Myrkwood", "Freyr"]
+    note: >-
+      Speakers: Freyr and Loki. The daughter of Gymir is Gerth (hyndluljoth
+      32). Loki speaks of the last battle: voluspo 53 has Freyr go against
+      Surt.
+
+  - id: lo43
+    work: lokasenna
+    passage: "43–44"
+    volume: poetic-edda
+    pages: [205, 206]
+    topics: [myth, names]
+    story: lokis-insults
+    says: >-
+      Byggvir says that, had he the famous birth of Ingunar-Freyr and so lofty
+      a seat, he would crush the croaker of ill to marrow. Loki mocks the
+      little creature that is always at Freyr's ears or mutters at the mill.
+    quotes:
+      - text: "Had I birth so famous as Ingunar-Freyr, And sat in so lofty a seat"
+        page: 205
+      - text: "At Freyr’s ears ever wilt thou be found, Or muttering hard at the mill."
+        page: 206
+    names: ["Ingunar-Freyr", "Freyr", "Byggvir"]
+    note: >-
+      Speakers: Byggvir, Freyr's servant, and Loki. The name stands only here
+      in the poems; what it means is a guess (edition-notes be-p165).
+
+  - id: hn32
+    work: hyndluljoth
+    passage: "32"
+    volume: poetic-edda
+    pages: [268]
+    topics: [consorts]
+    says: >-
+      Freyr's wife was Gerth, the daughter of Gymir and of Aurbotha, of the
+      brood of the giants. Thjazi was their kin.
+    quotes:
+      - text: "Freyr’s wife was Gerth, the daughter of Gymir, Of the giants’ brood, and Aurbotha bore her;"
+        page: 268
+    names: ["Freyr", "Gerth", "Gymir", "Aurbotha", "Thjazi"]
+    note: >-
+      Speaker: Hyndla, a giantess, to Freyja. From the part that Bellows calls
+      a fragment of "The Short Voluspo".
+
+silent:
+  - topic: children
+    how: >-
+      No hit names a child of Freyr.
+  - topic: worship
+    how: >-
+      No stanza speaks of a sacrifice, a temple or a prayer to Freyr. The Yule
+      boar stands under edition-notes.
+  - topic: festivals
+    how: >-
+      No stanza names a feast of Freyr.
+  - topic: appearance
+    how: >-
+      "Bright" (gr43) and "fair" (vo53, lo35) are all; no stanza describes
+      him.

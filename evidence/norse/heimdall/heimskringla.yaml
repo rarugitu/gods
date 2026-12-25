@@ -1,0 +1,48 @@
+god: norse/heimdall
+source: heimskringla
+harvested: 2026-12-24
+
+search:
+  - how: "node tools/sources/find.ts norse/heimdall --source heimskringla --content text: 1 hit (1 sure), read in context"
+  - how: "The Ynglinga Saga was read whole (heimskringla-1, scan pages 240–285); the rest of the three volumes is covered by the finder, which names no other passage"
+coverage: full
+unread: ""
+
+passages:
+  - id: y5
+    work: ynglinga-saga
+    passage: "5"
+    volume: heimskringla-1
+    pages: [244]
+    topics: [myth, domains]
+    story: odins-journey-from-asia
+    says: >-
+      When Odin had settled at Sigtun and built a large temple there, he
+      gave domains to the temple gods. Heimdal lived in Himinberg.
+    quotes:
+      - text: "To the temple gods he gave also domains. Niord dwelt in Noatun, Frey in Upsal, Heimdal in Himinberg"
+        page: 244
+    names: [Heimdal, Himinberg, Odin]
+    note: "Himinberg is a domain given out by Odin in Sweden here; in prose-edda gylfe 17 and 27 Himinbjorg stands at the end of heaven. The saga tells of the gods as men. This is all it says of Heimdal: he is not among those who sacrifice or rule after Odin."
+
+silent:
+  - topic: names
+    how: "Only the name Heimdal, without a by-name or an explanation."
+  - topic: symbols
+    how: "One hit in the whole work; it names no horn and no horse."
+  - topic: parents
+    how: "One hit in the whole work; it names none."
+  - topic: siblings
+    how: "One hit in the whole work; it names none."
+  - topic: consorts
+    how: "One hit in the whole work; it names none."
+  - topic: children
+    how: "One hit in the whole work; it names none."
+  - topic: birth
+    how: "One hit in the whole work; it tells nothing of it."
+  - topic: worship
+    how: "He is one of the 'temple gods' of Sigtun (ynglinga-saga 5); no sacrifice to him is told of."
+  - topic: festivals
+    how: "One hit in the whole work; it names none."
+  - topic: appearance
+    how: "One hit in the whole work; it tells nothing of it."

@@ -1,0 +1,665 @@
+god: norse/loki
+source: prose-edda
+harvested: 2026-12-24
+
+search:
+  - how: "node tools/sources/find.ts norse/loki --source prose-edda --content text: 133 hits (108 sure, 25 to read), all read in context"
+  - how: "The 25 hits to read are all 'Utgard-Loke', the giant king of scan pages 127 to 137, not the god"
+  - how: "Read whole, for eight gods at once: The Fooling of Gylfe, its Afterword, Brage's Talk, its Afterword and the Extracts from the Poetical Diction (scan pages 57–227); of the Foreword scan pages 48–54, the other pages by their hits"
+  - how: "Every passage kept here was compared with the same passage of juengere-edda; the result opens each note. Where Anderson's passage is a stanza that Felix Genzmer translated in the German book, the note says that the comparison is not possible"
+  - how: "Passed over as bare mentions or doubles: Loke in the list of the judges (161), the wolf's binding (100–104), the lines on Loke in Thor's Drapa (187, 188), the ring 'that Loke had taken from Andvare' (207)"
+  - how: "Anderson's own pages (preface, introduction, notes, vocabulary, index) and his footnotes are not harvested here; they belong to edition-notes"
+coverage: full
+unread: ""
+
+passages:
+  # The Fooling of Gylfe. Har, Jafnhar and Thride answer Ganglere (King Gylfe).
+  - id: g20
+    work: gylfe
+    passage: "20"
+    volume: prose-edda
+    pages: [88]
+    topics: [names]
+    says: >-
+      Frigg is Odin's wife. She knows the fate of men but does not tell
+      it, as Odin himself said to Asa-Loke: Loke is mad, for Frigg knows
+      all fortunes, though she does not tell them.
+    quotes:
+      - text: "Frigg is his wife, and she knows the fate of men, although she tells not thereof"
+        page: 88
+      - text: "Odin himself said to Asa-Loke"
+        page: 88
+    names: [Frigg, Odin, Asa-Loke, Loke]
+    note: "Cross-check: juengere-edda gylfaginning 20 (scan page 76) agrees (prose; the stanza there is excluded). The passage counts Loke among the asas by the name 'Asa-Loke'. The stanza is from the Elder Edda (Anderson's footnote: Loke's Quarrel, 29, 47)."
+
+  - id: g33a
+    work: gylfe
+    passage: "33"
+    volume: prose-edda
+    pages: [99]
+    topics: [names, domains, appearance]
+    says: >-
+      One is counted among the asas whom some call the backbiter of the
+      asas, the originator of deceit and the disgrace of all gods and
+      men. His name is Loke, or Lopt. He is fair of face but evil in
+      disposition and very changeable. He surpasses others in cunning.
+      He has often brought the asas into great trouble, and often helped
+      them out of it.
+    quotes:
+      - text: "There is yet one who is numbered among the asas, but whom some call the backbiter of the asas."
+        page: 99
+      - text: "His name is Loke, or Lopt."
+        page: 99
+      - text: "asas into great trouble, and often helped them out again, with his cunning contrivances"
+        page: 99
+    names: [Loke, Lopt]
+    note: "Cross-check: juengere-edda gylfaginning 33 (scan page 83) agrees except: for 'the backbiter' the German has 'den Streitbringer' (the bringer of strife). The heading of the chapter is 'Loke and his offspring'."
+
+  - id: g33b
+    work: gylfe
+    passage: "33"
+    volume: prose-edda
+    pages: [99]
+    topics: [parents, siblings, consorts, children]
+    says: >-
+      Loke's father is the giant Farbaute, his mother Laufey, or Nal;
+      his brothers are Byleist and Helblinde. His wife is Sygin, and
+      their son is Nare, or Narfe.
+    quotes:
+      - text: "His father is the giant Farbaute, but his mother's name is Laufey, or Nal. His brothers are Byleist and Helblinde."
+        page: 99
+      - text: "His wife hight Sygin, and their son, Nare, or Narfe."
+        page: 99
+    names: [Loke, Farbaute, Laufey, Nal, Byleist, Helblinde, Sygin, Nare, Narfe]
+    note: "Cross-check: juengere-edda gylfaginning 33 (scan page 83) agrees. gylfe 54 (g54c) names two sons, Vale and Nare or Narfe, and prints the wife's name 'Sigyn'."
+
+  - id: g34
+    work: gylfe
+    passage: "34"
+    volume: prose-edda
+    pages: [99, 100]
+    topics: [children, consorts, myth]
+    story: children-of-loki
+    says: >-
+      With the giantess Angerboda in Jotunheim Loke had three children:
+      the Fenris-wolf, Jormungand, that is the Midgard-serpent, and Hel.
+      Prophecies told the gods that great harm would come from them.
+      Alfather threw the serpent into the sea around all lands and cast
+      Hel into Niflheim, with power over nine worlds; the asas brought
+      up the wolf at home.
+    quotes:
+      - text: "The first was the Fenris-wolf ; the second, Jormungand, that is, the Midgard- serpent, and the third, Hel."
+        page: 99
+      - text: "he threw the ser- pent into the deep sea which surrounds all lands"
+        page: 100
+      - text: "The wolf was fostered by the asas at home"
+        page: 100
+    names:
+      [Loke, Angerboda, Fenris-wolf, Jormungand, Midgard-serpent, Hel, Alfather]
+    note: "Cross-check: juengere-edda gylfaginning 33 and 34 (scan pages 83, 84) agrees. The last quote opens gylfe 35; the binding of the wolf that follows (scan pages 100–104) does not name Loke except as the father. The serpent bites its own tail (scan page 100)."
+
+  - id: g43a
+    work: gylfe
+    passage: "43"
+    volume: prose-edda
+    pages: [117, 118]
+    topics: [myth]
+    story: sleipnir
+    says: >-
+      When the gods had made Midgard and Valhal, a builder offered to
+      build them a burg safe against the giants. As his reward he wanted
+      Freyja and the sun and the moon. The gods agreed, if he finished
+      it in one winter without any man's help. At Loke's suggestion he
+      was allowed his horse Svadilfare, which hauled huge rocks by
+      night.
+    quotes:
+      - text: "he should have Freyja, and he wanted the sun and moon besides"
+        page: 117
+      - text: "they should allow him to have the help of his horse, called Svadilfare, and at the suggestion of Loke this was granted him"
+        page: 118
+    names: [Freyja, Loke, Svadilfare]
+    note: "Cross-check: juengere-edda gylfaginning 42 (scan page 95) agrees. The label is the one in use for the master builder in evidence/norse/odin."
+
+  - id: g43b
+    work: gylfe
+    passage: "43"
+    volume: prose-edda
+    pages: [118, 119, 120]
+    topics: [myth, children]
+    story: sleipnir
+    says: >-
+      Three days before summer only the gate was wanting. The gods
+      agreed that Loke must have given the bad advice and threatened him
+      with a cruel death unless he cheated the builder of his wages.
+      That evening a mare lured Svadilfare into the woods and the work
+      stopped. The mare was Loke, who some time later bore a grey foal
+      with eight feet, the best horse among gods and men.
+    quotes:
+      - text: "they threatened him with a cruel death if he could not contrive some way of preventing the builder"
+        page: 118
+      - text: "a mare suddenly ran out of the woods to the horse and began to neigh at him"
+        page: 119
+      - text: "Loke had run such a race with Svadilfare that he some time after bore a foal. It was gray, and had eight feet"
+        page: 119
+    names: [Loke, Laufey, Svadilfare]
+    note: "Cross-check: juengere-edda gylfaginning 42 (scan pages 95, 96) agrees. (On the builder's anger see g43c in the file of Thor: Anderson and the German disagree.) The foal is Odin's horse Sleipner: the story answers the question 'Whose is that horse Sleipner' (scan page 117); these lines do not print the name. juengere-edda skaldskaparmal 16 calls Loki 'Sleipnirs Verwandten' (kinsman)."
+
+  - id: g45a
+    work: gylfe
+    passage: "45"
+    volume: prose-edda
+    pages: [122]
+    topics: [myth]
+    story: thor-and-utgard-loki
+    says: >-
+      Oku-Thor set out with his goats and his chariot, and with him
+      Loke. They lodged with a peasant. Thor killed the goats and had
+      them boiled, and invited the peasant, his wife, his son Thjalfe
+      and his daughter Roskva to eat. He told them to throw the bones
+      onto the skins. Thjalfe broke a thigh bone with his knife to get
+      at the marrow. In the morning Thor hallowed the skins with the
+      hammer Mjolner, and the goats stood up; but one limped.
+    quotes:
+      - text: "In the evening Thor took his goats and killed them both, whereupon he had them flayed and borne into a kettle."
+        page: 122
+      - text: "Thjalfe, the bonde's son, had the thigh of one of the goats, which he broke asunder with his knife"
+        page: 122
+      - text: "took the hammer Mjolner, lifted it and hallowed the goat-skins. Then the goats arose, but one of them limped on one of its hind legs."
+        page: 122
+    names: [Oku-Thor, Thor, Loke, Thjalfe, Roskva, Mjolner]
+    note: "Cross-check: juengere-edda gylfaginning 44 (scan pages 98, 99) agrees. Loke only travels with Thor: 'with him went the asa who is called Loke'."
+
+  - id: g47a
+    work: gylfe
+    passage: "47"
+    volume: prose-edda
+    pages: [127, 128, 129]
+    topics: [myth]
+    story: thor-and-utgard-loki
+    says: >-
+      They came to the burg of King Utgard-Loke, who scorned Thor as a
+      stripling. No one might stay there without some skill. Loke said
+      that no one could eat faster than he, and he ate against one Loge
+      from the two ends of a trough. Loke ate all the flesh, but Loge
+      ate flesh, bones and trough, and Loke lost. Thjalfe ran three
+      races against one Huge and lost them all.
+    quotes:
+      - text: "there is no one present who can eat his food faster than I"
+        page: 128
+      - text: "Loke had eaten all the flesh off from the bones, but Loge had con- sumed both the flesh and the bones, and the trough too."
+        page: 128
+    names: [Utgard-Loke, Thor, Oku-Thor, Loke, Loge, Thjalfe, Huge]
+    note: "Cross-check: juengere-edda gylfaginning 46 (scan pages 102, 103) agrees. Utgard-Loke is a giant king and another person than the god Loke. Loge was wildfire (gylfe 48, g48a)."
+
+  - id: g48a
+    work: gylfe
+    passage: "48"
+    volume: prose-edda
+    pages: [133, 134]
+    topics: [myth]
+    story: thor-and-utgard-loki
+    says: >-
+      In the morning Utgard-Loke led them out of the burg and told Thor
+      that he had deceived him with illusions. He himself was the man in
+      the wood. He had put a mountain before the hammer, and Thor's
+      three blows had cut three valleys in it. Loge, who ate against
+      Loke, was wildfire. Huge, who ran against Thjalfe, was
+      Utgard-Loke's thought.
+    quotes:
+      - text: "Know, then, that I have deceived you with illusions."
+        page: 133
+      - text: "The mountain I brought before the blows without your seeing it."
+        page: 134
+      - text: "he burned the trough no less rapidly than the meat"
+        page: 134
+    names: [Utgard-Loke, Thor, Loke, Loge, Thjalfe, Huge]
+    note: "Cross-check: juengere-edda gylfaginning 47 (scan pages 106, 107) agrees. 'He' in the last quote is Loge, Loke's opponent. Of Loke it says: 'He was very hungry and ate fast'."
+
+  - id: g50b
+    work: gylfe
+    passage: "50"
+    volume: prose-edda
+    pages: [139, 140]
+    topics: [myth]
+    story: death-of-baldr
+    says: >-
+      It displeased Loke that Balder was not hurt. He went to Frigg in
+      Fensal in the likeness of a woman and learned from her that a
+      little shrub west of Valhal, the mistletoe, had seemed to her too
+      young to swear. Loke pulled it up and went to the meeting.
+    quotes:
+      - text: "West of Valhal there grows a little shrub that is called the mistletoe, that seemed to me too young to exact an oath from."
+        page: 140
+      - text: "Loke went and pulled up the mistletoe and proceeded to the meeting."
+        page: 140
+    names: [Loke, Frigg, Fensal, Balder]
+    note: "Cross-check: juengere-edda gylfaginning 49 (scan page 111) agrees."
+
+  - id: g50c
+    work: gylfe
+    passage: "50"
+    volume: prose-edda
+    pages: [140, 141]
+    topics: [myth]
+    story: death-of-baldr
+    says: >-
+      Hoder stood apart, because he was blind. Loke gave him the
+      mistletoe and showed him where Balder stood. Hoder shot, the dart
+      pierced Balder, and he fell dead. This was the greatest misfortune
+      that ever happened to gods and men. The asas were struck
+      speechless, and no one could take vengeance, because they were in
+      a holy place of peace.
+    quotes:
+      - text: "Hoder took the mistletoe and shot at Balder under the guidance of Loke. The dart pierced him and he fell dead to the ground."
+        page: 140
+      - text: "This is the greatest misfortune that has ever happened to gods and men."
+        page: 140
+      - text: "being assembled in a holy peace-stead, no one could take vengeance"
+        page: 141
+    names: [Hoder, Balder, Loke]
+    note: "Cross-check: juengere-edda gylfaginning 49 (scan pages 111, 112) agrees."
+
+  - id: g53
+    work: gylfe
+    passage: "53"
+    volume: prose-edda
+    pages: [144, 145]
+    topics: [myth]
+    story: death-of-baldr
+    says: >-
+      The asas sent messengers over the whole world to ask that Balder
+      be wept out of Hel's power. Men, beasts, earth, stones, trees and
+      metals all wept. Only a giantess in a cave, who called herself
+      Thok, refused. People believe that she was Loke, who has done most
+      evil among the asas.
+    quotes:
+      - text: "All things did so, — men and beasts, the earth, stones, trees and all metals"
+        page: 144
+      - text: "Let Hel keep what she has!"
+        page: 144
+      - text: "It is generally believed tliat this Thok was Loke"
+        page: 145
+    names: [Balder, Hel, Thok, Loke, Laufey]
+    note: "Cross-check: juengere-edda gylfaginning 49 (scan pages 114, 115) agrees (prose; the stanza there is excluded). The second quote is from the stanza that Thok speaks. That she was Loke is told as a belief, not as a fact; gylfe 54 (g54a) takes it as done by him."
+
+  - id: g54a
+    work: gylfe
+    passage: "54"
+    volume: prose-edda
+    pages: [145]
+    topics: [myth]
+    story: binding-of-loki
+    says: >-
+      Loke was punished for causing Balder's death and for keeping him
+      from being released from Hel. He fled from the anger of the gods
+      and built a house with four doors to watch on all sides. By day he
+      often took the shape of a salmon and hid in Frananger Force. He
+      was knotting a net from flax and yarn when he saw the asas near,
+      for Odin had seen him from Hlidskjalf. He threw the net on the
+      fire and leapt into the river.
+    quotes:
+      - text: "Here he built a house with four doors, so that he might keep an outlook on all sides."
+        page: 145
+      - text: "he took on him the likeness of a salmon"
+        page: 145
+      - text: "Loke immediately sprang up, cast the net on the fire and leaped into the river."
+        page: 145
+    names: [Loke, Balder, Hel, Odin, Hlidskjalf]
+    note: "Cross-check: juengere-edda gylfaginning 50 (scan page 115) agrees except: where he hid: 'in a rock' (Anderson), 'auf einem Berge' (on a mountain) in the German. `says` leaves the place out. Har answers Ganglere's question whether Loke got no punishment."
+
+  - id: g54b
+    work: gylfe
+    passage: "54"
+    volume: prose-edda
+    pages: [145, 146, 147]
+    topics: [myth]
+    story: binding-of-loki
+    says: >-
+      Kvaser, the wisest of the asas, saw the ashes of the net and
+      understood its use. The asas made a net after its pattern and
+      dragged the river. Loke first lay between two stones, then leapt
+      over the net. When he leapt again, Thor, who waded in the middle,
+      caught him; he slipped until Thor held him by the tail. That is
+      why the salmon has so slim a tail.
+    quotes:
+      - text: "Thor grasped after him and caught him, but he slipped in his hand"
+        page: 146
+      - text: "Thor did not get a firm hold before he got to the tail, and this is the reason why the salmon has so slim a tail"
+        page: 147
+    names: [Loke, Thor]
+    note: "Cross-check: juengere-edda gylfaginning 50 (scan pages 115, 116) agrees. The stored text prints the wise one's name as 'K vaser'."
+
+  - id: g54c
+    work: gylfe
+    passage: "54"
+    volume: prose-edda
+    pages: [147]
+    topics: [myth, consorts, children]
+    story: binding-of-loki
+    says: >-
+      Loke was brought to a cave. The asas changed his son Vale into a
+      wolf, which tore his brother Narfe to pieces, and with Narfe's
+      entrails they bound Loke over three rocks; the bonds became iron.
+      Skade fastened a serpent above him so that its venom should drip
+      into his face. His wife Sigyn stands by him and catches the venom
+      in a dish. When she goes to empty it, the drops fall on his face,
+      and he twists so that the whole earth shakes: this is the
+      earthquake. There he will lie until Ragnarok.
+    quotes:
+      - text: "Vale they changed into the likeness of a wolf, whereupon he tore his brother Narfe to pieces, with whose intestines the asas bound Loke over the three rocks."
+        page: 147
+      - text: "Skade took a serpent and fastened up over him, so that the venom should drop from the serpent into his face. But Sigyn, his wife, stands by him, and holds a dish under the venom- drops."
+        page: 147
+      - text: "Then he twists his body so violently that the whole earth shakes, and this you call earthquakes."
+        page: 147
+    names: [Loke, Vale, Nare, Narfe, Skade, Sigyn]
+    note: "Cross-check: juengere-edda gylfaginning 50 (scan page 116) agrees. This Vale is Loke's son and another person than Odin's son Vale (gylfe 30)."
+
+  - id: g55
+    work: gylfe
+    passage: "55"
+    volume: prose-edda
+    pages: [149, 150]
+    topics: [myth]
+    story: ragnarok
+    says: >-
+      At Ragnarok the Fenris-wolf gets loose and the Midgard-serpent
+      seeks the land. To the plain Vigrid come the sons of Muspel, the
+      wolf and the serpent, Loke, and Hrym with all the frost-giants.
+      All the friends of Hel are in Loke's company.
+    quotes:
+      - text: "To this place have also come Loke and Hrym, and with him all the frost-giants."
+        page: 150
+      - text: "all the friends of Hel"
+        page: 150
+    names: [Loke, Hrym, Hel, Fenris-wolf, Vigrid]
+    note: "Cross-check: juengere-edda gylfaginning 51 (scan pages 117, 118) agrees. In the prose Hrym steers the ship Naglfar (scan page 149); in a stanza of the Vala's Prophecy quoted in gylfe 56 'Loke is steersman' of a ship from the east (scan page 152). The stanza is better taken from the Elder Edda."
+
+  - id: g56c
+    work: gylfe
+    passage: "56"
+    volume: prose-edda
+    pages: [151]
+    topics: [myth]
+    story: ragnarok
+    says: >-
+      At Ragnarok Loke fights with Heimdal, and they kill each other.
+    quotes:
+      - text: "Loke fights with Heimdal, and they kill each other."
+        page: 151
+    names: [Loke, Heimdal]
+    note: "Cross-check: juengere-edda gylfaginning 51 (scan page 119) agrees."
+
+  # Afterword to the Fooling of Gylfe
+  - id: ag151
+    work: afterword-gylfe
+    passage: "p. 151"
+    volume: prose-edda
+    pages: [159]
+    topics: [other]
+    says: >-
+      The asas gave the names of the tales to men and places, so that
+      people should not doubt that they were the same. One is called
+      Thor, 'and he is Asa-Thor, the old', and the deeds of Hektor in
+      Troy are ascribed to him. Men think that the Turks told of Ulysses
+      and called him Loke.
+    quotes:
+      - text: "There was one who is called Thor, and he is Asa-Thor, the old."
+        page: 159
+      - text: "to him are ascribed the great deeds done by Hektor in Troy"
+        page: 159
+      - text: "the Turks have told of Ulysses, and have called him Loke"
+        page: 159
+    names: [Thor, Asa-Thor, Oku-Thor, Hektor, Ulysses, Loke]
+    note: "Cross-check: juengere-edda gylfaginning 54 (scan page 123) agrees that the asas gave out the names and that Thor's was one; Hektor and Ulysses are not found there. The learned explanation of the gods as men of Troy."
+
+  # Brage's Talk. Brage tells the stories to Æger.
+  - id: b2a
+    work: brage
+    passage: "2"
+    volume: prose-edda
+    pages: [163, 164]
+    topics: [myth]
+    story: theft-of-idun
+    says: >-
+      Odin, Loke and Honer killed an ox on a journey, but it would not
+      cook. An eagle in an oak said that it was the cause and asked for
+      its fill. When it took the best parts, Loke struck it with a pole;
+      the pole stuck to the eagle and to his hands, and he was dragged
+      over stones and trees. To get free he had to promise to bring Idun
+      and her apples out of Asgard.
+    quotes:
+      - text: "three asas, Odin, Loke and Honer, went on a journey over mountains and heaths"
+        page: 163
+      - text: "The eagle flew just high enough so that Loke's feet were dragged over stones and rocks and trees"
+        page: 164
+      - text: "Loke shall never get free unless he will pledge himself to bring Idun and her apples out of Asgard."
+        page: 164
+    names: [Loke, Odin, Honer, Idun]
+    note: "Cross-check: juengere-edda skaldskaparmal 1 (scan pages 124, 125) agrees except: how the ox was cooked: boiled in broth (Anderson), in a 'Seydir', between hot stones (German). `says` leaves the point out. The eagle is the giant Thjasse (b2b)."
+
+  - id: b2b
+    work: brage
+    passage: "2"
+    volume: prose-edda
+    pages: [164, 165]
+    topics: [myth, symbols]
+    story: theft-of-idun
+    says: >-
+      Loke lured Idun into a forest, and the giant Thjasse in the shape
+      of an eagle carried her off. The asas grew grey and old. They
+      threatened Loke with death or torture, and he promised to bring
+      her back if Freyja lent him her falcon-guise. He turned Idun into
+      a nut and flew off with her. Thjasse followed as an eagle; the
+      asas lit a fire at the wall, his feathers burned, and they killed
+      him within the gates of Asgard.
+    quotes:
+      - text: "The asas were ill at ease on account of the disappearance of Idun, — they became gray- haired and old."
+        page: 164
+      - text: "promised to bring Idun back from Jotunheim if Freyja would lend him the falcon-guise that she had"
+        page: 165
+      - text: "The asas were on hand and slew the giant Thjasse within the gates of Asgard"
+        page: 165
+    names: [Loke, Idun, Thjasse, Freyja]
+    note: "Cross-check: juengere-edda skaldskaparmal 1 (scan pages 125, 126) agrees. In poetical-diction p. 176 (p176) he flies in Frigg's falcon-guise."
+
+  - id: b2f
+    work: brage
+    passage: "2"
+    volume: prose-edda
+    pages: [166]
+    topics: [myth]
+    story: skadis-atonement
+    says: >-
+      Second, the asas were to make Skade laugh, which she thought they
+      could not do. Loke tied a string to a goat's beard and the other
+      end to himself. Each pulled, and both shrieked. Then Loke let
+      himself fall on Skade's knees, and she laughed.
+    quotes:
+      - text: "the asas were to do what she did not deem them capable of, and that was to make her laugh"
+        page: 166
+      - text: "Then Loke let him- self fall on Skade's knees, and this made her laugh."
+        page: 166
+    names: [Skade, Loke]
+    note: "Cross-check: juengere-edda skaldskaparmal 1 (scan page 126) disagrees on one point: Loke ties the string 'around his own body' (Anderson), but 'um die Schamteile' (around his genitals) in the German. The rest agrees; `says` leaves the place open."
+
+  # Extracts from the Poetical Diction
+  - id: p176
+    work: poetical-diction
+    passage: "p. 176–177"
+    volume: prose-edda
+    pages: [184, 185]
+    topics: [myth, symbols]
+    story: thor-and-geirrod
+    says: >-
+      Flying for sport in Frigg's falcon-guise, Loke came to the house
+      of the giant Geirrod and was caught. Geirrod shut him in a chest
+      and starved him for three months. To save his life Loke swore to
+      bring Thor there without his hammer or his belt of strength.
+    quotes:
+      - text: "when he once flew out to amuse himself in Frigg's falcon-guise"
+        page: 184
+      - text: "Then Geirrod locked him down in a chest, and starved him for three months"
+        page: 185
+      - text: "he swore an oath to Geirrod that he would get Thor to come to Geirrodsgard without his ham- mer or his belt of strength"
+        page: 185
+    names: [Loke, Frigg, Geirrod, Thor, Mjolner, Megingjard]
+    note: "Cross-check: juengere-edda skaldskaparmal 18 (scan page 158) agrees. In brage 2 (b2b) the falcon-guise he borrows is Freyja's."
+
+  - id: p185
+    work: poetical-diction
+    passage: "p. 185–187"
+    volume: prose-edda
+    pages: [193, 194, 195]
+    topics: [names, parents, consorts, children, myth]
+    story: theft-of-idun
+    says: >-
+      Thjodolf's song Haustlong tells the theft of Idun. It calls Loke
+      Farbaute's son, the husband of Sigyn, the friend of Honer, the
+      wolf's father, Lopt and Brisingamen's thief. The gods bound him
+      and threatened him with death unless he brought Idun back, and he
+      flew off in the guise of a falcon.
+    quotes:
+      - text: "Bade Farbaute's son Quickly to share The ox with the giant"
+        page: 193
+      - text: "Brisingamen's thief Afterward brought Idun To the gard of the giant."
+        page: 194
+      - text: "The friend of Honer flew In the guise of a falcon"
+        page: 194
+    names: [Loke, Farbaute, Sigyn, Honer, Lopt, Idun, Thjasse, Brisingamen]
+    note: "Cross-check: juengere-edda skaldskaparmal 22 (scan pages 169, 170, 171, 172) agrees on these points and disagrees on two: Anderson gives the threat to Thor ('Spake Thor'), the German to the assembled gods; and Anderson calls Thjasse 'Skade's foster-son', the German 'Skigöttins Vater' (the ski-goddess's father). `says` leaves both out. The names are clear from the story of brage 2 (b2a, b2b). 'The friend of Honer' is also printed 'Honer's dear friend' (scan page 193)."
+
+  - id: p187b
+    work: poetical-diction
+    passage: "p. 187–188"
+    volume: prose-edda
+    pages: [195, 196]
+    topics: [myth]
+    story: lokis-insults
+    says: >-
+      Æger invited Odin and all the asas. With Odin came Njord, Frey,
+      Tyr, Brage, Vidar and Loke, and the goddesses Frigg, Freyja,
+      Gefjun, Skade, Idun and Sif. Thor was in the east fighting trolls.
+      Bright gold lit the hall like fire. Loke quarrelled with all the
+      gods and killed Æger's thrall.
+    quotes:
+      - text: "Thor was not there, for he had gone eastward to fight trolls."
+        page: 195
+      - text: "Then Loke bandied hasty words wdth all the gods"
+        page: 196
+    names:
+      [
+        Odin,
+        Njord,
+        Frey,
+        Tyr,
+        Brage,
+        Vidar,
+        Loke,
+        Frigg,
+        Freyja,
+        Skade,
+        Idun,
+        Sif,
+        Thor,
+      ]
+    note: "Cross-check: juengere-edda skaldskaparmal 33 (scan page 185) agrees. The words are not told here; they are in the Elder Edda."
+
+  - id: p189
+    work: poetical-diction
+    passage: "p. 189"
+    volume: prose-edda
+    pages: [197]
+    topics: [myth]
+    story: treasures-of-the-gods
+    says: >-
+      Loke, Laufey's son, had craftily cut off all Sif's hair. Thor
+      seized him and would have broken every bone in him, if he had not
+      sworn to get the swarthy elves to make for Sif a hair of gold that
+      grows like other hair. The dwarfs called Ivald's sons made the
+      hair, the ship Skidbladner and Odin's spear Gungner.
+    quotes:
+      - text: "Loke Laufey's son had once craftily cut all the hair off Sif; but when Thor found it out he seized Loke, and would have broken every bone in him"
+        page: 197
+      - text: "they made the hair and Skidbladner, and the spear that Odin owned and is called Gungner."
+        page: 197
+    names: [Loke, Laufey, Sif, Thor, Ivald, Skidbladner, Gungner, Odin]
+    note: "Cross-check: juengere-edda skaldskaparmal 35 (scan page 186) agrees."
+
+  - id: p190
+    work: poetical-diction
+    passage: "p. 189–190"
+    volume: prose-edda
+    pages: [197, 198]
+    topics: [myth]
+    story: treasures-of-the-gods
+    says: >-
+      Loke wagered his head with the dwarf Brok that Brok's brother
+      Sindre could not make three treasures as good. While Brok worked
+      the bellows a fly stung him three times, but only the third time
+      did he let go for a moment. Sindre took from the furnace a boar
+      with golden bristles, the gold ring Draupner and a hammer.
+    quotes:
+      - text: "Loke wagered his head with the dwarf"
+        page: 197
+      - text: "the smith took out of the furnace the gold ring called Draupner"
+        page: 198
+      - text: "Thereupon he took a hammer out of the furnace."
+        page: 198
+    names: [Loke, Brok, Sindre, Draupner]
+    note: "Cross-check: juengere-edda skaldskaparmal 35 (scan pages 186, 187) agrees. Neither book says that the fly was Loke."
+
+  - id: p192
+    work: poetical-diction
+    passage: "p. 192"
+    volume: prose-edda
+    pages: [200]
+    topics: [myth, symbols]
+    story: treasures-of-the-gods
+    says: >-
+      Loke had lost the wager. He fled in the shoes with which he could
+      run through air and over sea, but Thor caught him. He said that
+      the head was the dwarf's but not the neck. So Brok sewed Loke's
+      lips together with his brother's awl.
+    quotes:
+      - text: "he had the shoes with which he could run through the air and over the sea"
+        page: 200
+      - text: "Loke said that the head was his, but not the neck"
+        page: 200
+      - text: "Now Brok sewed Loke's mouth together"
+        page: 200
+    names: [Loke, Brok, Thor]
+    note: "Cross-check: juengere-edda skaldskaparmal 35 (scan page 188) agrees except: the end. The dwarf 'broke off the thread at the end of the sewing' (Anderson); in the German Loki tears the edges open ('aber Loki riß die Ränder auf'). `says` leaves the end out. 'His' in the second quote is the dwarf's in the sense of the bargain."
+
+  - id: p193
+    work: poetical-diction
+    passage: "p. 193–195"
+    volume: prose-edda
+    pages: [201, 202, 203]
+    topics: [myth]
+    story: andvaris-gold
+    says: >-
+      On a journey with Odin and Honer Loke killed an otter with a
+      stone. It was a son of Hreidmar, who bound the asas and asked as
+      ransom that the skin be filled and covered with gold. Loke caught
+      the dwarf Andvare, who lived in the water as a fish, and took all
+      his gold and his last ring, and the dwarf cursed it. When the
+      ransom was paid, Loke said that ring and gold should be the death
+      of whoever owned them.
+    quotes:
+      - text: "Loke picked up a stone, threw it at the otter and hit him in the head."
+        page: 201
+      - text: "Loke said the dwarf should not keep as much as a penny, took the ring from him and went out."
+        page: 202
+      - text: "Loke said that the curse that Andvare had pro- nounced should be fulfilled"
+        page: 203
+    names: [Loke, Odin, Honer, Hreidmar, Andvare]
+    note: "Cross-check: juengere-edda skaldskaparmal 39 (scan pages 192, 193) agrees. Loke's shoes are named again on scan page 203."
+
+silent:
+  - topic: birth
+    how: "No passage tells of the birth or childhood."
+  - topic: festivals
+    how: "No passage names a feast held for the god or a date."
+  - topic: worship
+    how: "No passage names a cult, a temple, a sacrifice or a call for help."

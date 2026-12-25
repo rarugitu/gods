@@ -1,0 +1,130 @@
+god: norse/bragi
+source: juengere-edda
+harvested: 2026-12-24
+
+search:
+  - how: "node tools/sources/find.ts norse/bragi --source juengere-edda --content text: 37 hits (0 sure, 37 to read), all read in context. Many are Bragi the Old, a skald and not the god, or kings of that name"
+  - how: "This file holds only what confirms, corrects or adds to prose-edda, the same work in English, whose file has the full account; a topic without a passage here is not silent for that reason"
+  - how: "Read whole, for five gods at once: Gylfis Betörung 1 to 4, 15 to 17, 22 to 34, 40, 41 and 49 to 53 (scan pages 56–59, 69–73, 78–87, 93, 94, 110–122) and Die Dichtersprache 1, 5 to 16, 22, 33 and 34 (scan pages 124–131, 147–151, 168–173, 184–186); the other chapters by their hits, with the lines around them"
+  - how: "The recognised Fraktur has many errors (long s as 'f', F as 'S', K as 'B', 'R' or 'P', G as 'B', I as 'J'). Quotes keep them as stored; the forms in `names` are the harvester's reading"
+  - how: "Excluded, never quoted or used: the stanzas translated by Felix Genzmer, here the verse on the best of every kind (gylfaginning 41) and a verse of the Hakon poem on scan page 134 in which Bragi is sent to meet a king. Hits in the Strophenverzeichnis (from scan page 282) have no address"
+coverage: full
+unread: ""
+
+passages:
+  # Gylfis Betörung. Hoch, Ebenhoch and Dritt answer Gangleri (King Gylfi).
+  - id: gy26
+    work: gylfaginning
+    passage: "26"
+    volume: juengere-edda
+    pages: [81]
+    topics: [names, domains, consorts]
+    says: >-
+      Bragi is famous for his cleverness and above all for his command of
+      language and the art of words. He knows most about poetry. A man or
+      woman who surpasses others in skill with words is called 'Brag' of
+      men or of women after his name. His wife is Idun.
+    quotes:
+      - text: "Er verfteht am meiften von Dichtung, und nach feinem Namen"
+        page: 81
+      - text: "Mann. Bragis Srau ift Idun."
+        page: 81
+    names: [Bragi, Idun]
+    note: "Confirms prose-edda gylfe 26 (g26), except that it does not say that poetry itself is called brag after him."
+
+  # Die Dichtersprache
+  - id: sk1
+    work: skaldskaparmal
+    passage: "1"
+    volume: juengere-edda
+    pages: [124, 127, 129, 130]
+    topics: [domains, other]
+    says: >-
+      At the feast in Asgard Bragi sat next to Ägir. They drank and talked,
+      and Bragi told him much of what the Aesir had lived through. When
+      Ägir asked, he also told him where poetry comes from, how Odin won
+      the mead, and what belongs to the art of poetry: language and metre.
+    quotes:
+      - text: "Da erzählte Bragi dem Ägir vieles, was die Afen erlebt hatten."
+        page: 124
+      - text: "Bragi erwiderte: „Es fing damit fo an, daß die Götter fich verfehdet hatten"
+        page: 127
+      - text: "„Sprache und Metrum.”"
+        page: 130
+    names: [Bragi, Ägir]
+    note: "Confirms prose-edda brage 1 to 6 (b1 to b6), and corrects b1 on one point: its list of the twelve judges has eleven names, and Bragi is not among them."
+
+  - id: sk10
+    work: skaldskaparmal
+    passage: "10"
+    volume: juengere-edda
+    pages: [149]
+    topics: [names, parents, consorts, domains, appearance]
+    says: >-
+      In the language of poetry Bragi is called Idun's husband, the
+      originator of the art of poetry, the long-bearded As and son of Odin.
+      After him a man with a big beard is called Bartbragi.
+    quotes:
+      - text: "Man nennt ihn Jduns Mann, der DichtPunft Urheber, den Langbärtigen Afen"
+        page: 149
+      - text: "wer einen großen Bart hat, Bartbragi — und Sohn Odins"
+        page: 149
+    names: [Bragi, Idun, Bartbragi, Odin]
+    note: "Not in prose-edda: Anderson's Extracts leave this chapter out. The only passage of the two books that names his father or says anything of his looks. That he is the 'originator' of poetry stands beside the story of the mead, in which Odin wins it (prose-edda b5); the book does not join the two."
+
+  - id: sk17
+    work: skaldskaparmal
+    passage: "17"
+    volume: juengere-edda
+    pages: [151]
+    topics: [other]
+    says: >-
+      Bragi goes on telling Ägir stories, among them that of Thor and the
+      giant Hrungnir.
+    quotes:
+      - text: "„Chor war ins Oftland gezogen, Trolle zu erfchlagen"
+        page: 151
+    names: [Bragi, Ägir, Thor, Hrungnir]
+    note: "Confirms prose-edda poetical-diction p. 169 (p169). The story of Geirröd follows in the same way (scan page 157)."
+
+  - id: sk22
+    work: skaldskaparmal
+    passage: "22"
+    volume: juengere-edda
+    pages: [168]
+    topics: [consorts]
+    says: >-
+      Idun is called Bragi's wife and the keeper of the apples.
+    quotes:
+      - text: "Man nennt fie Bragis Srau"
+        page: 168
+    names: [Bragi, Idun]
+    note: "Confirms prose-edda poetical-diction p. 184 (p184)."
+
+  - id: sk53
+    work: skaldskaparmal
+    passage: "53"
+    volume: juengere-edda
+    pages: [242]
+    topics: [domains]
+    says: >-
+      'Brag' is among the plain names for poetry.
+    quotes:
+      - text: "Wie heißt die Poefie felbft ohne Umfchreibung? — Sie heißt Brag"
+        page: 242
+    names: [Brag]
+    note: "Bears on prose-edda gylfe 26 (g26), where song-craft is called brag after the god. The god is not named here; the Bragi of the story that follows is Bragi the Old, the skald."
+
+silent:
+  - topic: symbols
+    how: "No object or animal is called his."
+  - topic: siblings
+    how: "None is named as his."
+  - topic: children
+    how: "None is named."
+  - topic: birth
+    how: "Nothing is told of it."
+  - topic: worship
+    how: "No temple, sacrifice or prayer is his."
+  - topic: festivals
+    how: "No feast or date is named."

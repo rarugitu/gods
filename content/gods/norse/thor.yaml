@@ -1,0 +1,1704 @@
+# Thor. Approved by the checks in both languages, 2026-12-24.
+id: thor
+pantheon: norse
+type: god
+name:
+  en: Thor
+  pl: Thor
+original:
+  text: Þórr
+  lang: non
+otherNames:
+  - text: Asa-Thor
+    lang: en
+  - text: Oku-Thor
+    lang: en
+  - text: Vingthor
+    lang: en
+  - text: Hlorrithi
+    lang: en
+domains:
+  - domain: thunder
+    cites:
+      - source: saxo
+        passage: 8 p. 349–350
+        volume: saxo
+        pages:
+          - 485
+          - 486
+        quotes:
+          - text: told them that long ago the god Thor
+            page: 485
+          - text: the women had been stricken by the might of his thunderbolts
+            page: 486
+      - source: edition-notes
+        work: poetic-edda
+        passage: p. 12
+        volume: poetic-edda
+        pages:
+          - 52
+        quotes:
+          - text: "Thor : the thunder-god, son of Othin and Jorth (Earth)"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:da114f5caa0626c8
+  - domain: strength
+    cites:
+      - source: poetic-edda
+        work: harbarthsljoth
+        passage: "9"
+        volume: poetic-edda
+        pages:
+          - 165
+        quotes:
+          - text: The strong one of the gods; with Thor now speech canst thou get.
+      - source: prose-edda
+        work: gylfe
+        passage: "21"
+        volume: prose-edda
+        pages:
+          - 90
+        quotes:
+          - text: Thor is the foremost of them.
+          - text: He is the strongest of all gods and men
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:4e3ee46057c5de48
+  - domain: protection
+    cites:
+      - source: poetic-edda
+        work: hymiskvitha
+        passage: 23–24
+        volume: poetic-edda
+        pages:
+          - 185
+          - 186
+        quotes:
+          - text: The warder of men, the worm’s destroyer, Fixed on his hook the head of the ox;
+            page: 185
+          - text: The venomous serpent swiftly up To the boat did Thor, the bold one, pull;
+            page: 186
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:db7d89a4f43ca29d
+symbols:
+  - id: symbol-mjolnir
+    name:
+      en: Mjolnir
+      pl: Mjolnir
+    ref: glossary:mjolnir
+    cites:
+      - source: poetic-edda
+        work: lokasenna
+        passage: "57"
+        volume: poetic-edda
+        pages:
+          - 209
+        quotes:
+          - text: "Then came Thor forth, and spake: 57. “Unmanly one, cease, or the mighty hammer, Mjollnir, shall close thy mouth ;"
+      - source: prose-edda
+        work: gylfe
+        passage: "21"
+        volume: prose-edda
+        pages:
+          - 91
+        quotes:
+          - text: Thor has two goats, by name Tangnjost and Tangrisner
+          - text: He possesses three valuable treas- ures.
+          - text: One of them is the hammer Mjolner
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:5fa41b3765cbca79
+  - id: goats
+    name:
+      en: two goats
+      pl: dwa kozły
+    cites:
+      - source: prose-edda
+        work: gylfe
+        passage: "21"
+        volume: prose-edda
+        pages:
+          - 91
+        quotes:
+          - text: Thor has two goats, by name Tangnjost and Tangrisner
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:67dea3f156830ba4
+  - id: chariot
+    name:
+      en: chariot
+      pl: rydwan
+    cites:
+      - source: prose-edda
+        work: gylfe
+        passage: "21"
+        volume: prose-edda
+        pages:
+          - 91
+        quotes:
+          - text: Thor has two goats, by name Tangnjost and Tangrisner
+          - text: The goats draw the chariot; wherefore he is called Oku-Thor.
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:cec12b146353c64f
+  - id: belt
+    name:
+      en: belt of strength
+      pl: pas siły
+    cites:
+      - source: prose-edda
+        work: gylfe
+        passage: "21"
+        volume: prose-edda
+        pages:
+          - 91
+        quotes:
+          - text: Thor has two goats, by name Tangnjost and Tangrisner
+          - text: (belt of strength) ; when he girds himself wdth it his strength is doubled.
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:8ff4f7c90fe7899f
+  - id: gloves
+    name:
+      en: iron gloves
+      pl: żelazne rękawice
+    cites:
+      - source: prose-edda
+        work: gylfe
+        passage: "21"
+        volume: prose-edda
+        pages:
+          - 91
+        quotes:
+          - text: Thor has two goats, by name Tangnjost and Tangrisner
+          - text: his iron gloves ; these he cannot do without when he lays hold of the hammer's haft.
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:d11236121b0e767d
+relatives:
+  - id: parent-odin
+    kind: parent
+    name:
+      en: Odin
+      pl: Odyn
+    ref: odin
+    cites:
+      - source: poetic-edda
+        work: harbarthsljoth
+        passage: "9"
+        volume: poetic-edda
+        pages:
+          - 165
+        quotes:
+          - text: I am Othin’s son, Meili’s brother, and Magni’s father, The strong one of the gods; with Thor now speech canst thou get.
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:dcea0a514bd7f098
+  - id: parent-jord
+    kind: parent
+    name:
+      en: Jord
+      pl: Jord
+    cites:
+      - source: poetic-edda
+        work: thrymskvitha
+        passage: "1"
+        volume: poetic-edda
+        pages:
+          - 214
+          - 215
+        quotes:
+          - text: Wild was Vingthor when he awoke
+            page: 214
+          - text: As the son of Jorth about him sought.
+            page: 215
+      - source: prose-edda
+        work: gylfe
+        passage: "37"
+        volume: prose-edda
+        pages:
+          - 108
+        quotes:
+          - text: Jord, the mother of Thor
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:22cf2df107a25397
+  - id: sibling-baldr
+    kind: sibling
+    name:
+      en: Baldr
+      pl: Baldur
+    ref: baldr
+    cites:
+      - source: poetic-edda
+        work: voluspo
+        passage: "32"
+        volume: poetic-edda
+        pages:
+          - 54
+        quotes:
+          - text: "I saw for Baldr, the bleeding god, The son of Othin, his destiny set:"
+      - source: poetic-edda
+        work: harbarthsljoth
+        passage: "9"
+        volume: poetic-edda
+        pages:
+          - 165
+        quotes:
+          - text: I am Othin’s son, Meili’s brother, and Magni’s father, The strong one of the gods; with Thor now speech canst thou get.
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:ccf91e1c3e84e432
+  - id: sibling-meili
+    kind: sibling
+    name:
+      en: Meili
+      pl: Meili
+    cites:
+      - source: poetic-edda
+        work: harbarthsljoth
+        passage: "9"
+        volume: poetic-edda
+        pages:
+          - 165
+        quotes:
+          - text: I am Othin’s son, Meili’s brother, and Magni’s father, The strong one of the gods; with Thor now speech canst thou get.
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:fd7b696e43ee0f6e
+  - id: consort-sif
+    kind: consort
+    name:
+      en: Sif
+      pl: Sif
+    cites:
+      - source: poetic-edda
+        work: lokasenna
+        passage: "1"
+        volume: poetic-edda
+        pages:
+          - 191
+          - 192
+        quotes:
+          - text: Thor came not, as he was on a journey in the East. Sif,
+            page: 191
+          - text: Thor’s wife, was there
+            page: 192
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:21709fe779c53a68
+  - id: consort-jarnsaxa
+    kind: consort
+    name:
+      en: Jarnsaxa
+      pl: Jarnsaxa
+    cites:
+      - source: prose-edda
+        work: poetical-diction
+        passage: p. 173
+        volume: prose-edda
+        pages:
+          - 181
+        quotes:
+          - text: Then came Magne, the son of Thor and Jarnsaxa.
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:ab20673e4fb06677
+  - id: child-magni
+    kind: child
+    name:
+      en: Magni
+      pl: Magni
+    cites:
+      - source: poetic-edda
+        work: harbarthsljoth
+        passage: "9"
+        volume: poetic-edda
+        pages:
+          - 165
+        quotes:
+          - text: I am Othin’s son, Meili’s brother, and Magni’s father, The strong one of the gods; with Thor now speech canst thou get.
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:9604317fc0dbeb5e
+  - id: child-modi
+    kind: child
+    name:
+      en: Modi
+      pl: Modi
+    cites:
+      - source: poetic-edda
+        work: hymiskvitha
+        passage: "35"
+        volume: poetic-edda
+        pages:
+          - 188
+        quotes:
+          - text: The father of Mothi the rim seized firm
+      - source: prose-edda
+        work: gylfe
+        passage: "58"
+        volume: prose-edda
+        pages:
+          - 156
+        quotes:
+          - text: the sons of Thor, Mode and Magne
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:df288260657bc885
+  - id: child-thrud
+    kind: child
+    name:
+      en: Thrud
+      pl: Thrud
+    cites:
+      - source: prose-edda
+        work: poetical-diction
+        passage: p. 183
+        volume: prose-edda
+        pages:
+          - 191
+        quotes:
+          - text: Against Thruda's* father.
+          - text: With gory hammer fared Thor.
+      - source: juengere-edda
+        work: skaldskaparmal
+        passage: "4"
+        volume: juengere-edda
+        pages:
+          - 143
+        quotes:
+          - text: umſchreibt man Thor
+          - text: Vater Magnis, Modis und der Thrud
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:f777e34ec1f24e00
+image: thor-engraving-smk
+
+summary:
+  - id: s1
+    text:
+      en: Thor is the strongest of all gods and men, and one of his treasures is the hammer [[glossary:mjolnir|Mjolnir]].
+      pl: Thor jest najsilniejszy ze wszystkich bogów i ludzi, a jednym z jego skarbów jest młot [[glossary:mjolnir|Mjolnir]].
+    cites:
+      - source: prose-edda
+        work: gylfe
+        passage: "21"
+        volume: prose-edda
+        pages:
+          - 90
+          - 91
+        quotes:
+          - text: Thor is the foremost of them.
+            page: 90
+          - text: He is the strongest of all gods and men
+            page: 90
+          - text: He possesses three valuable treas- ures.
+            page: 91
+          - text: One of them is the hammer Mjolner
+            page: 91
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:842e7298d41a8aaf
+  - id: s2
+    text:
+      en: He is the son of [[odin|Odin]] and of Jord, the Earth.
+      pl: Jest synem [[odin|Odyna]] i Jord, czyli Ziemi.
+    cites:
+      - source: poetic-edda
+        work: harbarthsljoth
+        passage: "9"
+        volume: poetic-edda
+        pages:
+          - 165
+        quotes:
+          - text: I am Othin’s son, Meili’s brother, and Magni’s father, The strong one of the gods; with Thor now speech canst thou get.
+      - source: prose-edda
+        work: gylfe
+        passage: "9"
+        volume: prose-edda
+        pages:
+          - 73
+        quotes:
+          - text: Jord (earth) was his daughter and his wife ; with her he begat his first son, and that is Asa-Thor.
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:a21a6c4eef9f2af3
+  - id: s3
+    text:
+      en: His wife is Sif, and Magni and Modi are his sons.
+      pl: Żoną Thora jest Sif, a jego synami są Magni i Modi.
+    cites:
+      - source: poetic-edda
+        work: lokasenna
+        passage: "1"
+        volume: poetic-edda
+        pages:
+          - 191
+          - 192
+        quotes:
+          - text: Thor came not, as he was on a journey in the East. Sif,
+            page: 191
+          - text: Thor’s wife, was there
+            page: 192
+      - source: prose-edda
+        work: gylfe
+        passage: "58"
+        volume: prose-edda
+        pages:
+          - 156
+        quotes:
+          - text: the sons of Thor, Mode and Magne
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:a6fc632c564f8124
+  - id: s4
+    text:
+      en: He kills giants, and says that otherwise no people would be left in Midgard, where humans live.
+      pl: Zabija olbrzymów i mówi, że w przeciwnym razie w Midgardzie, gdzie mieszkają ludzie, nie zostałby ani jeden człowiek.
+    cites:
+      - source: poetic-edda
+        work: harbarthsljoth
+        passage: 22–23
+        volume: poetic-edda
+        pages:
+          - 169
+        quotes:
+          - text: What, Thor, didst thou the while?
+          - text: Eastward I fared, of the giants I felled Their ill-working women
+          - text: And large were the giants’ throng if all were alive ; No men would there be in Mithgarth more.
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:e517bb7fbcd195a8
+  - id: s5
+    text:
+      en: Dressed as a bride, he wins back his stolen hammer.
+      pl: W stroju panny młodej odzyskuje swój skradziony młot.
+    cites:
+      - source: poetic-edda
+        work: thrymskvitha
+        passage: 18–33
+        volume: poetic-edda
+        pages:
+          - 219
+          - 222
+        quotes:
+          - text: Then bound they on Thor the bridal veil
+            page: 219
+          - text: And so his hammer got Othin’s son.
+            page: 222
+      - source: poetic-edda
+        work: thrymskvitha
+        passage: "2"
+        volume: poetic-edda
+        pages:
+          - 215
+        quotes:
+          - text: our hammer is stolen.
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:0eca0c81d5c9e0cb
+  - id: s6
+    text:
+      en: At [[glossary:ragnarok|Ragnarok]], the end of the world, he kills the [[glossary:midgard-serpent|Midgard serpent]] and dies of its venom.
+      pl: W czasie [[glossary:ragnarok|Ragnarok]], końca świata, zabija [[glossary:midgard-serpent|węża Midgardu]] i umiera od jego jadu.
+    cites:
+      - source: prose-edda
+        work: gylfe
+        passage: "56"
+        volume: prose-edda
+        pages:
+          - 151
+        quotes:
+          - text: Thor gets great renown by slaying the Midgard- serpent, but retreats only nine paces when he falls to the earth dead, poisoned by the venom that the serpent blows on him.
+          - text: over the earth and burns up all the world
+      - source: edition-notes
+        work: prose-edda
+        passage: p. 286
+        volume: prose-edda
+        pages:
+          - 294
+        quotes:
+          - text: Ragnarok. The last day; the dissolution of the gods and the world
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:eec342a79f912e4d
+myths:
+  - id: theft
+    title:
+      en: The theft of the hammer
+      pl: Kradzież młota
+    claims:
+      - id: theft-1
+        text:
+          en: Thor wakes and finds that his hammer has been stolen.
+          pl: Thor budzi się i odkrywa, że skradziono mu młot.
+        cites:
+          - source: poetic-edda
+            work: thrymskvitha
+            passage: 1–2
+            volume: poetic-edda
+            pages:
+              - 214
+              - 215
+            quotes:
+              - text: Wild was Vingthor when he awoke, And when his mighty hammer he missed ;
+                page: 214
+              - text: our hammer is stolen.
+                page: 215
+          - source: edition-notes
+            work: poetic-edda
+            passage: p. 174
+            volume: poetic-edda
+            pages:
+              - 214
+            quotes:
+              - text: "Vingthor (“Thor the Hurler”) : another name for Thor"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:1daffa4fa6d7cc88
+      - id: theft-2
+        text:
+          en: "[[loki|Loki]] flies to the land of the giants in the feather-dress of the goddess [[freyja|Freyja]]."
+          pl: "[[loki|Loki]] leci do krainy olbrzymów w szacie z piór, która należy do bogini [[freyja|Frei]]."
+        cites:
+          - source: poetic-edda
+            work: thrymskvitha
+            passage: 3–4
+            volume: poetic-edda
+            pages:
+              - 215
+            quotes:
+              - text: “Wilt thou, Freyja,
+              - text: thy feather-dress lend me,
+              - text: Then Loki flew, and the feather-dress whirred, Till he left behind him the home of the gods, And reached at last the realm of the giants.
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:289c92dca989f798
+      - id: theft-3
+        text:
+          en: Thrym, the king of the giants, has hidden the hammer in the earth and will return it only for Freyja as his wife.
+          pl: Thrym, król olbrzymów, ukrył młot w ziemi i odda go tylko wtedy, gdy dostanie Freję za żonę.
+        cites:
+          - source: poetic-edda
+            work: thrymskvitha
+            passage: 7–10
+            volume: poetic-edda
+            pages:
+              - 216
+              - 217
+            quotes:
+              - text: “I have hidden
+                page: 216
+              - text: deep in the earth ;
+                page: 216
+              - text: Thrym, king of the giants, keeps thy hammer, And back again shall no man bring it If Freyja he wins not to be his wife.
+                page: 217
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:61ed6dcec90ce6ee
+      - id: theft-4
+        text:
+          en: When Freyja angrily refuses, the god [[heimdall|Heimdall]] advises dressing Thor as the bride.
+          pl: Gdy Freja gniewnie odmawia, bóg [[heimdall|Heimdall]] radzi przebrać Thora za pannę młodą.
+        cites:
+          - source: poetic-edda
+            work: thrymskvitha
+            passage: 12–15
+            volume: poetic-edda
+            pages:
+              - 217
+              - 218
+            quotes:
+              - text: Wrathful was Freyja, and fiercely she snorted
+                page: 217
+              - text: “Most lustful indeed should I look to all If I journeyed with thee to the giants’ home.”
+                page: 217
+              - text: Then Heimdall spake, whitest of the gods
+                page: 218
+              - text: “Bind we on Thor the bridal veil
+                page: 218
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:166e534305793b74
+      - id: theft-5
+        text:
+          en: Thor fears that the gods will call him unmanly, but Loki warns that without the hammer the giants will live in [[glossary:asgard|Asgard]].
+          pl: Thor boi się, że bogowie nazwą go niemęskim, ale Loki ostrzega, że jeśli zabraknie młota, w [[glossary:asgard|Asgardzie]] zamieszkają olbrzymi.
+        cites:
+          - source: poetic-edda
+            work: thrymskvitha
+            passage: 16–17
+            volume: poetic-edda
+            pages:
+              - 218
+              - 219
+            quotes:
+              - text: "Then Thor the mighty his answer made : “Me would the gods unmanly call If I let bind the bridal veil.”"
+                page: 218
+              - text: "Then Loki spake, the son of Laufey: “Be silent, Thor, and speak not thus;"
+                page: 218
+              - text: Else will the giants in Asgarth dwell If thy hammer is brought not home to thee.”
+                page: 219
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:cba4f24302ee014a
+      - id: theft-6
+        text:
+          en: At the feast Thor eats an ox and eight salmon, and Thrym says that he never saw a bride eat so much.
+          pl: Na uczcie Thor zjada wołu i osiem łososi, a Thrym mówi, że nigdy nie widział, by panna młoda tyle jadła.
+        cites:
+          - source: poetic-edda
+            work: thrymskvitha
+            passage: 24–25
+            volume: poetic-edda
+            pages:
+              - 220
+            quotes:
+              - text: Thor alone ate an ox, and eight salmon
+              - text: "Then loud spake Thrym, the giants’ leader: “Who ever saw bride more keenly bite?"
+              - text: I ne’er saw bride with a broader bite, Nor a maiden who drank more mead than this!”
+                shown:
+                  en:
+                    text: |-
+                      I ne’er saw bride with a broader bite,
+                      Nor a maiden who drank more mead than this!
+          - source: edda-lelewel
+            work: ed-1828
+            passage: p. 44
+            volume: edda-lelewel-1828
+            pages:
+              - 25
+            quotes:
+              - text: „Kiedyż, rzekł, tyle jadły dziewice! Gdzie narzeczone, z boskiego rodu, Tyle przy ślubie, wypiły miodu?“
+                fromImage: true
+                shown:
+                  pl:
+                    text: |-
+                      Kiedyż, rzekł, tyle jadły dziewice!
+                      Gdzie narzeczone, z boskiego rodu,
+                      Tyle przy ślubie, wypiły miodu?
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:e1444679d34c4196
+      - id: theft-7
+        text:
+          en: Loki, who has come as the bride's maid, answers that Freyja has eaten nothing for eight nights out of longing.
+          pl: Loki, który przybył jako służąca panny młodej, odpowiada, że Freja z tęsknoty nic nie jadła przez osiem nocy.
+        cites:
+          - source: poetic-edda
+            work: thrymskvitha
+            passage: "20"
+            volume: poetic-edda
+            pages:
+              - 219
+            quotes:
+              - text: "Then Loki spake, the son of Laufey : “As thy maid-servant thither I go with thee"
+          - source: poetic-edda
+            work: thrymskvitha
+            passage: "26"
+            volume: poetic-edda
+            pages:
+              - 220
+            quotes:
+              - text: "Hard by there sat the serving-maid wise, So well she answered the giant’s words: “From food has Freyja eight nights fasted, So hot was her longing for Jotunheim.”"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:b37613125efad5ce
+      - id: theft-8
+        text:
+          en: When Thrym has the hammer brought in to hallow the bride, Thor kills him and all his people.
+          pl: Gdy Thrym każe wnieść młot, by uświęcić nim pannę młodą, Thor zabija Thryma i cały jego lud.
+        cites:
+          - source: poetic-edda
+            work: thrymskvitha
+            passage: 30–33
+            volume: poetic-edda
+            pages:
+              - 221
+              - 222
+            quotes:
+              - text: Then loud spake Thrym
+                page: 221
+              - text: “Bring in the hammer
+                page: 221
+              - text: to hallow the bride;
+                page: 221
+              - text: The heart in the breast of Hlorrithi laughed When the hard-souled one his hammer beheld ; First Thrym, the king of the giants, he killed, Then all the folk of the giants he felled.
+                page: 222
+              - text: And so his hammer got Othin’s son.
+                page: 222
+          - source: edition-notes
+            work: poetic-edda
+            passage: p. 176
+            volume: poetic-edda
+            pages:
+              - 216
+            quotes:
+              - text: "Hlorrithi: Thor."
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:2d971a3c0475a61d
+  - id: kettle
+    title:
+      en: The kettle and the serpent
+      pl: Kocioł i wąż
+    claims:
+      - id: kettle-1
+        text:
+          en: The giant Aegir has to give the gods a feast, and he asks Thor to bring a kettle for the ale.
+          pl: Olbrzym Aegir musi urządzić bogom ucztę i prosi Thora, by przyniósł kocioł na piwo.
+        cites:
+          - source: poetic-edda
+            work: hymiskvitha
+            passage: 1–3
+            volume: poetic-edda
+            pages:
+              - 179
+              - 180
+            quotes:
+              - text: Rich fare in Ægir’s hall they found.
+                page: 179
+              - text: “For the gods a feast shalt thou forthwith get.”
+                page: 180
+              - text: "He bade Sif’s mate the kettle bring: “Therein for ye all much ale shall I brew.”"
+                page: 180
+          - source: edition-notes
+            work: poetic-edda
+            passage: p. 140
+            volume: poetic-edda
+            pages:
+              - 180
+            quotes:
+              - text: "Word-wielder: Thor. The giant: Ægir. Sif: Thor’s wife"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:0263816036453026
+      - id: kettle-2
+        text:
+          en: The god [[tyr|Tyr]] says that his father, the giant Hymir, has a kettle a mile deep.
+          pl: Bóg [[tyr|Tyr]] mówi, że jego ojciec, olbrzym Hymir, ma kocioł głęboki na milę.
+        cites:
+          - source: poetic-edda
+            work: hymiskvitha
+            passage: 4–5
+            volume: poetic-edda
+            pages:
+              - 180
+            quotes:
+              - text: did Tyr speak forth
+              - text: Hymir the wise at the end of heaven; A kettle my father fierce doth own, A mighty vessel a mile in depth.”
+          - source: poetic-edda
+            work: hymiskvitha
+            passage: "10"
+            volume: poetic-edda
+            pages:
+              - 182
+            quotes:
+              - text: Late to his home the misshapen Hymir, The giant harsh, from his hunting came;
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:6a88f70db2b3b9c3
+      - id: kettle-3
+        text:
+          en: Thor and Tyr go to Hymir's hall, and Thor rows out to sea with the giant.
+          pl: Thor i Tyr udają się do dworu Hymira, a Thor wypływa z olbrzymem na morze łodzią wiosłową.
+        cites:
+          - source: poetic-edda
+            work: hymiskvitha
+            passage: 6–7
+            volume: poetic-edda
+            pages:
+              - 181
+            quotes:
+              - text: "Thor spake: 6. “May we win, dost thou think, this whirler of water?” Tyr spake: “Aye, friend, we can, if cunning we are.”"
+              - text: Then they sped to the hall where Hymir dwelt.
+          - source: poetic-edda
+            work: hymiskvitha
+            passage: 17–24
+            volume: poetic-edda
+            pages:
+              - 184
+              - 185
+              - 186
+            quotes:
+              - text: Fain to row on the sea was Veur, he said, If the giant bold would give him bait.
+                page: 184
+              - text: Two whales on his hook did the mighty Hymir Soon pull up on a single cast; In the stern the kinsman of Othin sat, And Veur with cunning his cast prepared.
+                page: 185
+              - text: To the boat did Thor, the bold one, pull;
+                page: 186
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:55cfcd3603b7a9e8
+      - id: kettle-4
+        text:
+          en: Thor puts the head of an ox on his hook, and the Midgard serpent, which surrounds the whole earth, takes the bait.
+          pl: Thor nabija na hak głowę wołu, a wąż Midgardu, który otacza całą ziemię, chwyta przynętę.
+        cites:
+          - source: poetic-edda
+            work: hymiskvitha
+            passage: 23–24
+            volume: poetic-edda
+            pages:
+              - 185
+              - 186
+            quotes:
+              - text: Fixed on his hook the head of the ox; There gaped at the bait the foe of the gods, The girdler of all the earth beneath.
+                page: 185
+              - text: The venomous serpent swiftly up To the boat did Thor, the bold one, pull;
+                page: 186
+          - source: edition-notes
+            work: poetic-edda
+            passage: p. 145
+            volume: poetic-edda
+            pages:
+              - 185
+            quotes:
+              - text: who in the last battle slays, and is slain by, Mith- garthsorm
+              - text: who lies in the sea, and surrounds the whole earth.
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:c9ae0de9fe43715b
+        flags:
+          - note: 'After "Thor rows out to sea with the giant", "He" can mean the giant. Recommended: "Thor puts the head of an ox on his hook, and the Midgard serpent, which surrounds the whole earth, takes the bait."'
+            by: checker
+            date: 2026-12-24
+            status: resolved
+            answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
+      - id: kettle-5
+        text:
+          en: Thor pulls it up to the boat and strikes its head with his hammer, but it sinks back into the sea.
+          pl: Thor podciąga węża do łodzi i uderza go młotem w głowę, ale wąż znów pogrąża się w morzu.
+        cites:
+          - source: poetic-edda
+            work: hymiskvitha
+            passage: 24–25
+            volume: poetic-edda
+            pages:
+              - 186
+            quotes:
+              - text: The venomous serpent swiftly up To the boat did Thor, the bold one, pull; With his hammer the loathly hill of the hair Of the brother of Fenrir he smote from above.
+              - text: The monsters roared, and the rocks resounded, And all the earth so old was shaken ;
+                shown:
+                  en:
+                    text: |-
+                      The monsters roared, and the rocks resounded,
+                      And all the earth so old was shaken;
+              - text: Then sank the fish in the sea forthwith.
+          - source: edda-lelewel
+            work: ed-1828
+            passage: p. 48
+            volume: edda-lelewel-1828
+            pages:
+              - 27
+            quotes:
+              - text: Trzeszczały skały, wyła dzicz; stara się ziemia skurczyła
+                fromImage: true
+                shown:
+                  pl:
+                    text: Trzeszczały skały, wyła dzicz; stara się ziemia skurczyła
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:53bf40c3c40e8d45
+      - id: kettle-6
+        text:
+          en: Hymir lets his guests have the kettle if they can carry it out, and Thor lifts it onto his head.
+          pl: Hymir pozwala gościom zabrać kocioł, jeśli zdołają go wynieść, a Thor unosi go i wkłada sobie na głowę.
+        cites:
+          - source: poetic-edda
+            work: hymiskvitha
+            passage: 33–35
+            volume: poetic-edda
+            pages:
+              - 188
+            quotes:
+              - text: "Hymir spake:"
+              - text: “Enough shall it be if out ye can bring Forth from our house the kettle here.”
+              - text: Up on his head Sif’s husband raised it, And about his heels the handles clattered.
+          - source: edition-notes
+            work: poetic-edda
+            passage: p. 148
+            volume: poetic-edda
+            pages:
+              - 188
+            quotes:
+              - text: "The father of Mothi and Sif’s husband: Thor."
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:414d9db6577beed5
+      - id: kettle-7
+        text:
+          en: Hymir comes after them with a throng of giants, and Thor kills the giants with Mjolnir.
+          pl: Hymir z tłumem olbrzymów rusza za gośćmi, a Thor zabija olbrzymów Mjolnirem.
+        cites:
+          - source: poetic-edda
+            work: hymiskvitha
+            passage: 36–37
+            volume: poetic-edda
+            pages:
+              - 189
+            quotes:
+              - text: The son of Othin, once more to see; From their caves in the east beheld he coming With Hymir the throng of the many-headed.
+              - text: And Mjollnir, the lover of murder, he wielded; So all the whales of the waste he slew.
+          - source: edition-notes
+            work: poetic-edda
+            passage: p. 149
+            volume: poetic-edda
+            pages:
+              - 189
+            quotes:
+              - text: "The many-headed: The giants"
+              - text: "Whales of the waste: giants."
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:8317929dbb21e2af
+      - id: kettle-8
+        text:
+          en: Then he brings the kettle to the gods.
+          pl: Potem Thor przynosi kocioł bogom.
+        cites:
+          - source: poetic-edda
+            work: hymiskvitha
+            passage: "40"
+            volume: poetic-edda
+            pages:
+              - 190
+            quotes:
+              - text: The mighty one came
+              - text: And the kettle he had
+              - text: to the council of gods
+              - text: that Hymir’s was
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:f8d835ac70549481
+  - id: utgard
+    title:
+      en: The illusions of Utgard-Loki
+      pl: Iluzje Utgard-Lokiego
+    claims:
+      - id: utgard-1
+        text:
+          en: Thor, Loki and Thor's servants Thjalfi and Roskva travel east into Jotunheim, the land of the giants.
+          pl: Thor, Loki oraz słudzy Thora, Thjalfi i Roskwa, wędrują na wschód do Jotunheimu, krainy olbrzymów.
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: 45–46
+            volume: prose-edda
+            pages:
+              - 123
+            quotes:
+              - text: Thor took hold of the handle of his hammer
+              - text: children, Thjalfe and Roskva. They became his servants
+              - text: He left his goats there and went on his way east into Jotunheim
+              - text: together with Loke and Thjalfe and Roskva.
+          - source: edition-notes
+            work: poetic-edda
+            passage: p. 179
+            volume: poetic-edda
+            pages:
+              - 219
+            quotes:
+              - text: "Jotunheim: the world of the giants."
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:eb824b0b24993ef8
+      - id: utgard-2
+        text:
+          en: They spend a night in a large hall, which turns out to be the glove of a huge man, Skrymir.
+          pl: Spędzają noc w wielkim dworze, który okazuje się rękawicą ogromnego człowieka, Skrymira.
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "46"
+            volume: prose-edda
+            pages:
+              - 123
+              - 124
+            quotes:
+              - text: found a very large hall.
+                page: 123
+              - text: He was very large, lay sleeping, and snored loudly.
+                page: 124
+              - text: He called himself Skrymer
+                page: 124
+              - text: Then Thor saw that the glove was the hall in which he had spent the night
+                page: 124
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:9332a15fde9dd654
+      - id: utgard-3
+        text:
+          en: Three times Thor strikes at the sleeping Skrymir with his hammer, but each time Skrymir wakes and talks of something falling on his head.
+          pl: Thor trzykrotnie wymierza młotem cios śpiącemu Skrymirowi, ale ten za każdym razem budzi się i mówi o czymś, co spadło mu na głowę.
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "46"
+            volume: prose-edda
+            pages:
+              - 125
+              - 126
+            quotes:
+              - text: dashed the hammer at his head. Skry- mer awoke and asked whether some leaf had fallen upon his head
+                page: 125
+              - text: gave him a blow in the middle of the crown
+                page: 126
+              - text: Did an acorn fall onto my head ? How is it with you, Thor ?
+                page: 126
+              - text: He clutched the hammer with all his might and dashed it at his temples
+                page: 126
+              - text: some moss from the branches fell on my head.
+                page: 126
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:3a22e0d59de6b481
+        flags:
+          - note: 'The German edition of the Prose Edda has twigs where the English has moss, so the moss rests on one translation. Recommended: "Three times Thor strikes at the sleeping Skrymir with his hammer, but each time Skrymir wakes and talks of something falling on his head."'
+            by: checker
+            date: 2026-12-24
+            status: resolved
+            answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
+      - id: utgard-4
+        text:
+          en: They come to the stronghold of King Utgard-Loki, who is not the god Loki, and must show what they can do.
+          pl: Wędrowcy docierają do warowni króla Utgard-Lokiego, który nie jest bogiem Lokim, i muszą pokazać, co potrafią.
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "47"
+            volume: prose-edda
+            pages:
+              - 127
+              - 128
+            quotes:
+              - text: Then they saw a burg standing on a plain
+                page: 127
+              - text: Thereupon they approached the king, Utgard-Loke, and greeted him.
+                page: 127
+              - text: No one can stay with us here, unless he is skilled in some craft
+                page: 128
+              - text: Then answered he who came in last, namely Loke
+                page: 128
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:7d6f2a2094cd61dd
+      - id: utgard-5
+        text:
+          en: Thor cannot empty a drinking horn, lifts only one paw of a cat, and is brought to one knee by an old woman, Elli.
+          pl: Thor nie potrafi opróżnić rogu do picia i podnosi kotu tylko jedną łapę, a stara kobieta, Elli, zmusza go, by ukląkł na jedno kolano.
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "47"
+            volume: prose-edda
+            pages:
+              - 130
+              - 131
+              - 132
+            quotes:
+              - text: there is no drinker so wretched that he cannot exhaust it in three.
+                page: 130
+              - text: he gave back the horn and would not drink any more.
+                page: 131
+              - text: the cat lifted one foot, and Thor did not carry the game any further.
+                page: 132
+              - text: Call hither that old woman, Elle, my foster-mother
+                page: 132
+              - text: before long Thor was brought down on one knee.
+                page: 132
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:c948dfaf3cd72d71
+      - id: utgard-6
+        text:
+          en: The next day Utgard-Loki reveals that he himself was Skrymir, and that he deceived Thor with illusions.
+          pl: Następnego dnia Utgard-Loki wyjawia, że to on był Skrymirem i że zwiódł Thora iluzjami.
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "48"
+            volume: prose-edda
+            pages:
+              - 133
+              - 134
+            quotes:
+              - text: "Then said Utgard-Loke : Now I will tell you the truth"
+                page: 133
+              - text: Know, then, that I have deceived you with illusions. When I first found you in the woods I came to meet you
+                page: 133
+              - text: you struck me three times with the hammer.
+                page: 134
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:551ec662483b8ece
+      - id: utgard-7
+        text:
+          en: One end of the drinking horn stood in the sea, the cat was the Midgard serpent, and Elli was old age.
+          pl: Jeden koniec rogu do picia tkwił w morzu, kot był wężem Midgardu, a Elli – starością.
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "48"
+            volume: prose-edda
+            pages:
+              - 134
+              - 135
+            quotes:
+              - text: One end of the horn stood in the sea, but that you did not see.
+                page: 134
+              - text: it was not such a cat as you thought. It was in reality the Midgard-serpent, which surrounds all lands.
+                page: 135
+              - text: none shall ever be, that Elle (eld, old age) will not get the better of him
+                page: 135
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:7d9ca5ab8800b809
+      - id: utgard-8
+        text:
+          en: Thor raises his hammer to strike, but the king and his stronghold have vanished.
+          pl: Thor wznosi młot do ciosu, ale król zniknął razem ze swoją warownią.
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "48"
+            volume: prose-edda
+            pages:
+              - 135
+            quotes:
+              - text: When Thor heard this tale he seized his hammer and lifted it into the air, but when he was about to strike he saw Utgard-Loke nowhere
+              - text: he saw a beautiful and large plain, but no burg.
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:bc0af7036dde0fff
+  - id: duel
+    title:
+      en: The duel with Hrungnir
+      pl: Pojedynek z Hrungnirem
+    claims:
+      - id: duel-1
+        text:
+          en: The giant Hrungnir gets drunk among the gods and boasts that he will kill all of them except Freyja and Sif.
+          pl: Olbrzym Hrungnir upija się wśród bogów i przechwala się, że zabije ich wszystkich z wyjątkiem Frei i Sif.
+        cites:
+          - source: prose-edda
+            work: poetical-diction
+            passage: p. 170
+            volume: prose-edda
+            pages:
+              - 178
+            quotes:
+              - text: the asas invited him to drink with them.
+              - text: Hrungner emptied them all. When he be- came drunk, he gave the freest vent to his loud boastings.
+              - text: kill all the gods except Freyja and Sif, whom he was going to take home with him.
+              - text: dog-wise giants were per- mitted to drink there, who had given Hrungner permission to be in Valhal
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:061973f3a975e6fb
+      - id: duel-2
+        text:
+          en: When the gods name Thor, he is there at once, and Hrungnir challenges him to a duel.
+          pl: Gdy bogowie wymawiają imię Thora, ten natychmiast się zjawia, a Hrungnir wyzywa go na pojedynek.
+        cites:
+          - source: prose-edda
+            work: poetical-diction
+            passage: p. 170–171
+            volume: prose-edda
+            pages:
+              - 178
+              - 179
+            quotes:
+              - text: they named Thor's name. At once Thor was in the hall
+                page: 178
+              - text: Hrungner again answered that it would be but little credit to Asa-Thor to kill
+                page: 178
+              - text: It would be a greater proof of his valor if he dared fight a duel
+                page: 178
+              - text: Thor was by no means the man to refuse to fight a duel when he was challenged
+                page: 179
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:3f0561fa9590aafb
+      - id: duel-3
+        text:
+          en: Hrungnir's head, heart and shield are of stone.
+          pl: Hrungnir ma głowę, serce i tarczę z kamienia.
+        cites:
+          - source: poetic-edda
+            work: harbarthsljoth
+            passage: "15"
+            volume: poetic-edda
+            pages:
+              - 166
+            quotes:
+              - text: The haughty giant, whose head of stone was made ;
+          - source: prose-edda
+            work: poetical-diction
+            passage: p. 171
+            volume: prose-edda
+            pages:
+              - 179
+            quotes:
+              - text: Hrungner had, as is well known, a heart of stone
+              - text: Even his head was of stone. His shield was of stone
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:01b593804b7bf631
+      - id: duel-4
+        text:
+          en: Thjalfi tells the giant that Thor will attack from below, and so the giant stands on his shield.
+          pl: Thjalfi mówi olbrzymowi, że Thor zaatakuje od dołu, więc olbrzym staje na swojej tarczy.
+        cites:
+          - source: prose-edda
+            work: poetical-diction
+            passage: p. 172
+            volume: prose-edda
+            pages:
+              - 180
+            quotes:
+              - text: Thjalfe ran forward to where Hrungner was standing, and said to him
+              - text: but Thor has seen you; he goes down into the earth and will attack you from below. Then Hrungner thrust the shield under his feet and stood on it
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:fca48c43d2c1a574
+      - id: duel-5
+        text:
+          en: Amid lightning and loud crashes Thor hurls his hammer, and Hrungnir throws his stone weapon against it.
+          pl: Wśród błyskawic i głośnego huku Thor ciska młotem, a Hrungnir rzuca w młot swoją kamienną bronią.
+        cites:
+          - source: prose-edda
+            work: poetical-diction
+            passage: p. 172
+            volume: prose-edda
+            pages:
+              - 180
+            quotes:
+              - text: The next that he saw were flashes of lightning, and he heard loud crashings ; and then he saw Thor in his asa- might advancing with impetuous speed, swinging his hammer and hurling it from afar
+              - text: Hrungner seized the flint-stone with both his hands and threw it against the hammer.
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:a92d6e7bea01c772
+      - id: duel-6
+        text:
+          en: The weapon breaks, and one piece strikes Thor's head and stays stuck in it.
+          pl: Broń olbrzyma pęka, a jeden z odłamków trafia Thora w głowę i w niej pozostaje.
+        cites:
+          - source: prose-edda
+            work: poetical-diction
+            passage: p. 172–174
+            volume: prose-edda
+            pages:
+              - 180
+              - 182
+            quotes:
+              - text: They met in the air, and the flint-stone broke.
+                page: 180
+              - text: the other part hit Thor's head with such force that he fell forward to the ground.
+                page: 180
+              - text: it sticks fast in Thor's head yet.
+                page: 182
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:987aee19c89092c7
+      - id: duel-7
+        text:
+          en: The hammer kills Hrungnir, but the giant's foot comes to lie on Thor's neck.
+          pl: Młot zabija Hrungnira, ale stopa olbrzyma opada na szyję Thora.
+        cites:
+          - source: poetic-edda
+            work: harbarthsljoth
+            passage: "15"
+            volume: poetic-edda
+            pages:
+              - 166
+            quotes:
+              - text: “Fain art thou to tell how with Hrungnir I fought
+              - text: And yet I felled him, and stretched him before me.
+          - source: prose-edda
+            work: poetical-diction
+            passage: p. 172
+            volume: prose-edda
+            pages:
+              - 180
+            quotes:
+              - text: But the hammer Mjolner hit Hrungner right in the head
+              - text: He himself fell forward over Thor, so that his foot lay upon Thor's neck.
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:f721f7acdbb68e00
+      - id: duel-8
+        text:
+          en: None of the gods can move it until Magni, Thor's son by the giantess Jarnsaxa, comes and throws it off.
+          pl: Żaden z bogów nie potrafi ruszyć tej stopy; dopiero Magni, syn Thora i olbrzymki Jarnsaxy, przychodzi i ją zrzuca.
+        cites:
+          - source: prose-edda
+            work: poetical-diction
+            passage: p. 173
+            volume: prose-edda
+            pages:
+              - 181
+            quotes:
+              - text: they all came to take the giant's foot off, but none of them was able to move it. Then came Magne, the son of Thor and Jarnsaxa.
+              - text: He threw Hrungner's foot off Thor
+              - text: giving so fine a horse to the son of a giantess
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:4b29fbf709a6e22d
+  - id: last-battle
+    title:
+      en: The last battle
+      pl: Ostatnia bitwa
+    claims:
+      - id: end-1
+        text:
+          en: At Ragnarok Thor fights the Midgard serpent.
+          pl: W czasie Ragnarok Thor walczy z wężem Midgardu.
+        cites:
+          - source: poetic-edda
+            work: voluspo
+            passage: "55"
+            volume: poetic-edda
+            pages:
+              - 63
+            quotes:
+              - text: Against the serpent goes Othin’s son.
+          - source: prose-edda
+            work: gylfe
+            passage: 55–56
+            volume: prose-edda
+            pages:
+              - 148
+              - 150
+              - 151
+            quotes:
+              - text: "RAGNAROK. 55. Then said Ganglere: What tidings are to be told of"
+                page: 148
+              - text: he has his hands full in his strug- gle with the Midgard-serpent.
+                page: 150
+              - text: Thor gets great renown by slaying the Midgard- serpent
+                page: 151
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:8c8e4b1e926e447a
+      - id: end-2
+        text:
+          en: He kills it, but he walks only nine steps before he falls dead from its venom.
+          pl: Zabija węża, ale robi tylko dziewięć kroków i pada martwy od jego jadu.
+        cites:
+          - source: poetic-edda
+            work: voluspo
+            passage: "56"
+            volume: poetic-edda
+            pages:
+              - 63
+            quotes:
+              - text: Nine paces fares the son of Fjorgyn, And, slain by the serpent, fearless he sinks.
+          - source: prose-edda
+            work: gylfe
+            passage: "56"
+            volume: prose-edda
+            pages:
+              - 151
+            quotes:
+              - text: Thor gets great renown by slaying the Midgard- serpent, but retreats only nine paces when he falls to the earth dead, poisoned by the venom that the serpent blows on him.
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:20495ada9b4b3c59
+      - id: end-3
+        text:
+          en: When the earth has risen again from the sea, his sons Magni and Modi have Mjolnir.
+          pl: Gdy ziemia znów wynurzyła się z morza, młot Mjolnir mają synowie Thora, Magni i Modi.
+        cites:
+          - source: poetic-edda
+            work: vafthruthnismol
+            passage: "51"
+            volume: poetic-edda
+            pages:
+              - 122
+            quotes:
+              - text: Mothi and Magni shall Mjollnir have When Vingnir falls in fight.”
+          - source: prose-edda
+            work: gylfe
+            passage: "58"
+            volume: prose-edda
+            pages:
+              - 156
+            quotes:
+              - text: The earth rises again from the sea
+              - text: Thither come also the sons of Thor, Mode and Magne, and they have Mjolner.
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:936967b8d2d78b3f
+variants:
+  - id: v-line
+    of: kettle-5
+    title:
+      en: The cut fishing line
+      pl: Przecięty sznur wędki
+    claims:
+      - id: v-line-1
+        text:
+          en: In the *Prose Edda*, Hymir takes fright and cuts the line at the moment when Thor lifts his hammer.
+          pl: W *Eddzie prozaicznej* Hymir wpada w strach i przecina sznur wędki w chwili, gdy Thor unosi młot.
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "49"
+            volume: prose-edda
+            pages:
+              - 138
+            quotes:
+              - text: It is said that the giant Hymer changed hue and grew pale from fear when he saw the serpent
+              - text: just at the moment when Thor grasped the hammer and lifted it in the air, the giant fumbled for his fishing-knife and cut off Thor's line at the gun- wale, whereby the serpent sank back into the sea.
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:7286594dd8ae62cb
+      - id: v-line-2
+        text:
+          en: Thor throws the hammer after the serpent, but the teller of the story thinks that it still lives in the ocean.
+          pl: Thor rzuca za wężem młot, ale narrator tej opowieści sądzi, że wąż nadal żyje w oceanie.
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "49"
+            volume: prose-edda
+            pages:
+              - 138
+            quotes:
+              - text: Thor threw the hammer after it
+              - text: but I think the truth is that the Midgard-serpent still lives and lies in the ocean.
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:5335490ad9a7c85f
+  - id: v-enemy
+    of: end-1
+    title:
+      en: The wolf as his last enemy
+      pl: Wilk jako ostatni wróg
+    claims:
+      - id: v-enemy-1
+        text:
+          en: "The poems of the *Poetic Edda* disagree: in one of them, Loki says that Thor will fight the wolf that swallows Odin."
+          pl: "Pieśni *Eddy poetyckiej* nie są zgodne: w jednej z nich Loki mówi, że Thor będzie walczył z wilkiem, który połknie Odyna."
+        cites:
+          - source: poetic-edda
+            work: voluspo
+            passage: "55"
+            volume: poetic-edda
+            pages:
+              - 63
+            quotes:
+              - text: Against the serpent goes Othin’s son.
+          - source: poetic-edda
+            work: lokasenna
+            passage: "58"
+            volume: poetic-edda
+            pages:
+              - 210
+            quotes:
+              - text: "Loki spake: 58. “Lo, in has come the son of Earth : Why threaten so loudly, Thor ? Less fierce thou shalt go to fight with the wolf When he swallows Sigfather up.”"
+          - source: edition-notes
+            work: poetic-edda
+            passage: p. 170
+            volume: poetic-edda
+            pages:
+              - 210
+            quotes:
+              - text: "The wolf: Fenrir, Loki’s son, who slays Othin"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:7be24ca1675d5dce
+  - id: v-club
+    of: symbol-mjolnir
+    title:
+      en: A club instead of the hammer
+      pl: Maczuga zamiast młota
+    claims:
+      - id: v-club-1
+        text:
+          en: In Saxo's *Danish History*, Thor fights for [[baldr|Baldr]] with a club in a battle at sea.
+          pl: W *Gesta Danorum* Saxo Gramatyka Thor, uzbrojony w maczugę, walczy w bitwie morskiej po stronie [[baldr|Baldura]].
+        cites:
+          - source: saxo
+            passage: 3 p. 88
+            volume: saxo
+            pages:
+              - 224
+            quotes:
+              - text: a naval battle was fought with Balder.
+              - text: Odin and Thor and the holy array of the gods fought for Balder.
+              - text: However, Thor was swinging his club with marvellous might
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:e8bd4c5e6cc4ca27
+      - id: v-club-2
+        text:
+          en: When Baldr's enemy Hother cuts the club off at the handle, the gods flee.
+          pl: Gdy Hother, wróg Baldura, przerąbuje trzonek maczugi, bogowie uciekają.
+        cites:
+          - source: saxo
+            passage: 3 p. 88
+            volume: saxo
+            pages:
+              - 224
+            quotes:
+              - text: Hother, though his line had already fallen back, darted up, hewed off the club at the haft, and made it useless. And the gods, when they had lost this weapon, fled incontinently.
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:3c36008d07ee681f
+sections:
+  - kind: worship
+    claims:
+      - id: worship-1
+        text:
+          en: Saxo's *Danish History* says that people in Norway, Sweden and Denmark worshipped Thor and prayed to him.
+          pl: "*Gesta Danorum* Saxo Gramatyka podają, że ludzie w Norwegii, Szwecji i Danii czcili Thora i modlili się do niego."
+        cites:
+          - source: saxo
+            passage: 6 p. 225
+            volume: saxo
+            pages:
+              - 361
+            quotes:
+              - text: For there were of old certain men versed in sorcery, Thor, namely, and Odin, and many others
+              - text: they ensnared Norway, Sweden, and Denmark in the vainest credulity, and by prompting these lands to worship them
+              - text: offered up solemn prayers to these inventors of sorceries
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:2a016303b2529863
+      - id: worship-2
+        text:
+          en: Saxo himself calls Thor a man skilled in sorcery who claimed to be a god.
+          pl: Sam Saxo nazywa Thora człowiekiem biegłym w czarach, który podawał się za boga.
+        cites:
+          - source: saxo
+            passage: 6 p. 225
+            volume: saxo
+            pages:
+              - 361
+            quotes:
+              - text: For there were of old certain men versed in sorcery, Thor, namely, and Odin, and many others
+              - text: began to claim the rank of gods.
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:2d85e9deea094cc9
+      - id: worship-3
+        text:
+          en: He adds that a day of the week, Thors-day, was named after Thor.
+          pl: Dodaje, że od imienia Thora nazwano dzień tygodnia, {{en|Thors-day}}, czyli „dzień Thora”.
+        cites:
+          - source: saxo
+            passage: 6 p. 225
+            volume: saxo
+            pages:
+              - 361
+            quotes:
+              - text: Hence it has come about that the holy days, in their regular course, are called among us by the names of these men
+              - text: called among our country- men Thors-day
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:aedc637e1263eef8
+flags:
+  - note: "The hall that turns out to be a glove (utgard-2): „dwór” or „sala”? Recommended: „dwór”, the word for a hall on every Norse page; the travellers take it for a building."
+    by: checker
+    lang: pl
+    date: 2026-12-24
+    status: resolved
+    answer: "„Dwór”, as recommended (standing rule of the owner, 2026-12-24)."
+  - note: "“Thors-day” in worship-3. The Polish name of the day does not come from Thor, so the sentence needs the English word and its meaning. Recommended: the English word, followed by „czyli «dzień Thora»”."
+    by: checker
+    lang: pl
+    date: 2026-12-24
+    status: resolved
+    answer: "As recommended (standing rule of the owner, 2026-12-24)."
+  - note: "Names new with this page. Recommended: Magni (Magniego), Modi (Modiego), Meili (Meiliego), Thjalfi (Thjalfiego), Utgard-Loki (Utgard-Lokiego), Aegir (Aegira), Hymir (Hymira), Skrymir (Skrymira), Hrungnir (Hrungnira), Roskwa (Roskwy), Jarnsaxa (Jarnsaxy); Sif, Thrud and Elli not declined."
+    by: checker
+    lang: pl
+    date: 2026-12-24
+    status: resolved
+    answer: "As recommended (standing rule of the owner, 2026-12-24)."
+checked:
+  en:
+    date: 2026-12-24
+    fingerprint: sha256:dfae5dffbefe8ee27fc62d7c2807a286c46f72575d6cb40de95f0bb569945b63
+  pl:
+    date: 2026-12-24
+    fingerprint: sha256:19929cc8029a15c09298aa89a663edb8b83b03247dcf6d9722fe1f057b40b63a
+    of: sha256:b4e06c99df5ab45a918dc4f2eec91b85e5ba38459e8cbb24871e774ee547e433
+approvals:
+  en:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:dfae5dffbefe8ee27fc62d7c2807a286c46f72575d6cb40de95f0bb569945b63
+  pl:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:19929cc8029a15c09298aa89a663edb8b83b03247dcf6d9722fe1f057b40b63a

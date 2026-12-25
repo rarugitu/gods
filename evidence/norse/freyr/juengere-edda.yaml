@@ -1,0 +1,101 @@
+god: norse/freyr
+source: juengere-edda
+harvested: 2026-12-24
+
+search:
+  - how: "node tools/sources/find.ts norse/freyr --source juengere-edda --content text: 44 hits (44 sure, 0 to read), all read in context"
+  - how: "This file holds only what confirms, corrects or adds to prose-edda, the same work in English, whose file has the full account; a topic without a passage here is not silent for that reason"
+  - how: "Read whole, for eight gods at once: Gylfis Betörung 9, 15 and 20 to 54 (scan pages 64, 70, 71, 76–123) and Die Dichtersprache 1 to 22, 32 to 35, 37 and 39 (scan pages 124–173, 184–193); the other chapters by their hits, with the lines around them"
+  - how: "The recognised Fraktur has many errors (long s as 'f', F as 'S', K as 'B', 'R' or 'P', G as 'B'). Quotes keep them as stored; the forms in `names` are the harvester's reading"
+  - how: "Excluded, never quoted or used: the stanzas translated by Felix Genzmer. Hits in the Strophenverzeichnis (from scan page 282) are paraphrases for warriors and women and have no address"
+coverage: full
+unread: ""
+
+passages:
+  # Gylfis Betörung. Hoch, Ebenhoch and Dritt answer Gangleri (King Gylfi).
+  - id: gy24
+    work: gylfaginning
+    passage: "24"
+    volume: juengere-edda
+    pages: [80]
+    topics: [parents, siblings, domains, worship]
+    says: >-
+      Later Njörd in Noatun had two children, a son Frey and a daughter
+      Freyja. Frey rules rain and sunshine and so the growth of the
+      earth, and is called on for harvest and peace. Freyja is the most
+      famous of the goddesses; it is good for lovers to call on her.
+    quotes:
+      - text: "Später befam Yijörd in Noatun zwei Rinder, das eine hieß Srey, die Tochter Freyja"
+        page: 80
+      - text: "Liebende tun gut, fie anzurufen"
+        page: 80
+    names: [Njörd, Noatun, Frey, Freyja]
+    note: "Confirms prose-edda gylfe 24. 'Srey' is a misreading of 'Frey'."
+
+  - id: gy37
+    work: gylfaginning
+    passage: "37"
+    volume: juengere-edda
+    pages: [89, 90, 91]
+    topics: [myth, consorts, symbols]
+    story: freyr-and-gerd
+    says: >-
+      Frey sat in Hlidskjalf, saw Gerd, daughter of Gymir, and fell into
+      grief. He sent Skirnir to woo her and gave him his sword, which
+      fought by itself. She promised to come after nine days to Barrey
+      for the wedding. So Frey had no weapon against Beli and killed him
+      with a stag's antlers, and he will miss the sword when the sons of
+      Muspell come.
+    quotes:
+      - text: "Das war fo gut, daß es von felbft zus flug."
+        page: 90
+      - text: "nach neun Tagen follte fie dorthin Pommen, wo es Barrey heißt, und dort mit Srey Brautlauf feiern"
+        page: 90
+      - text: "daß er diefen mit einem Hirfchgeweib erfchlug"
+        page: 91
+    names: [Frey, Gerd, Gymir, Skirnir, Beli, Barrey]
+    note: "Confirms prose-edda gylfe 38 (g38a to g38d). The stanza on the long nights is excluded."
+
+  - id: gy51f
+    work: gylfaginning
+    passage: "51"
+    volume: juengere-edda
+    pages: [118]
+    topics: [myth, symbols]
+    story: ragnarok
+    says: >-
+      At Ragnarök Freyr fights Surt and falls; it is his ruin that he
+      must do without the good sword that he once gave to Skirnir.
+    quotes:
+      - text: "Sreyr ftreitet gegen Surt, und es gibt einen harten Strauß, bis Sreyr fällt"
+        page: 118
+    names: [Freyr, Surt, Skirnir]
+    note: "Confirms prose-edda gylfe 56 (g56a). 'Sreyr' is a misreading of 'Freyr'."
+
+  # Die Dichtersprache
+  - id: sk7
+    work: skaldskaparmal
+    passage: "7"
+    volume: juengere-edda
+    pages: [148, 149]
+    topics: [names, parents, siblings, domains, symbols]
+    says: >-
+      Frey is called Njörd's son, Freyja's brother, god of the Wanes,
+      god of the harvest and giver of wealth. He is Beli's enemy. He
+      owns the ship Skidbladnir and the boar Gullinborsti, also called
+      Slidrugtanni.
+    quotes:
+      - text: "Erntegott und Geldgeber"
+        page: 148
+      - text: "Sreyr heißt Beli’s Seind"
+        page: 148
+    names: [Freyr, Njörd, Freyja, Beli, Skidbladnir, Gullinborsti, Slidrugtanni]
+    note: "Not in prose-edda: Anderson's Extracts leave this chapter out. Stanza 62 is excluded and not used. The editors' footnote on scan page 148 says that Beli was the brother of the giantess Gerd: that is the editors' word."
+
+silent:
+  - topic: birth
+    how: "No passage tells of the birth or childhood."
+  - topic: festivals
+    how: "No passage names a feast held for the god or a date."
+  - topic: children
+    how: "No passage names a child."

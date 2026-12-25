@@ -11,7 +11,7 @@ This sheet is the record of the language check of the **Polish** text. That chec
 - **Sentences:** 88 · **texts without a Polish form:** 0
 - **Notes of the language check:** 0 open · 4 answered
 - **Quotes shown on the Polish page:** 3
-- **Fingerprint of the Polish text:** `sha256:5c6b15f036d819a66a9330ddbf9154e5ac39d0976d93e9aca5484c0b40680be5`
+- **Fingerprint of the Polish text:** `sha256:baa5369a0645d9894680ee0913c758ff7032907183293d5c6d539fc4ded27ab0`
 
 ## <a id="contents"></a>Contents
 
@@ -96,10 +96,10 @@ Notes of the language check on names, labels and the file:
 |   | English | Polish |
 |---|---|---|
 | <a id="st-s1"></a>`s1` | Odin is the greatest of the gods, and the others serve him as children serve a father. | Odyn jest największym z bogów, a pozostali służą mu jak dzieci ojcu. |
-| <a id="st-s2"></a>`s2` | He is the husband of Frigg<sup>→ norse/frigg, no page yet</sup> and the father of Thor<sup>→ norse/thor, no page yet</sup> and Baldr<sup>→ norse/baldr, no page yet</sup>. | Jest mężem Frigg<sup>→ norse/frigg, no page yet</sup> oraz ojcem Thora<sup>→ norse/thor, no page yet</sup> i Baldura<sup>→ norse/baldr, no page yet</sup>. |
+| <a id="st-s2"></a>`s2` | He is the husband of <ins>Frigg</ins><sup>→ norse/frigg</sup> and the father of <ins>Thor</ins><sup>→ norse/thor</sup> and <ins>Baldr</ins><sup>→ norse/baldr</sup>. | Jest mężem <ins>Frigg</ins><sup>→ norse/frigg</sup> oraz ojcem <ins>Thora</ins><sup>→ norse/thor</sup> i <ins>Baldura</ins><sup>→ norse/baldr</sup>. |
 | <a id="st-s3"></a>`s3` | He gives an eye for a drink from a well of wisdom and hangs nine nights on a tree. | Oddaje oko za łyk ze studni mądrości i przez dziewięć nocy wisi na drzewie. |
 | <a id="st-s4"></a>`s4` | He chooses fallen warriors for his hall, <ins>Valhalla</ins><sup>→ glossary:valhalla</sup>, and gives poets the mead of poetry. | Wybiera poległych wojowników do swego dworu, <ins>Walhalli</ins><sup>→ glossary:valhalla</sup>, i daje poetom miód poezji. |
-| <a id="st-s5"></a>`s5` | At Ragnarok, the end of the world, the wolf <ins>Fenrir</ins><sup>→ glossary:fenrir</sup> kills him, and his son Vidar avenges him. | W czasie Ragnarok, końca świata, zabija go wilk <ins>Fenrir</ins><sup>→ glossary:fenrir</sup>, a syn Widar mści jego śmierć. |
+| <a id="st-s5"></a>`s5` | At <ins>Ragnarok</ins><sup>→ glossary:ragnarok</sup>, the end of the world, the wolf <ins>Fenrir</ins><sup>→ glossary:fenrir</sup> kills him, and his son Vidar avenges him. | W czasie <ins>Ragnarok</ins><sup>→ glossary:ragnarok</sup>, końca świata, zabija go wilk <ins>Fenrir</ins><sup>→ glossary:fenrir</sup>, a syn Widar mści jego śmierć. |
 
 ### Myth: The making of the world
 
@@ -119,8 +119,8 @@ Notes of the language check on names, labels and the file:
 |---|---|---|
 | <a id="st-wisdom-1"></a>`wisdom-1` | At the well of <ins>Mimir</ins><sup>→ glossary:mimir</sup>, which holds knowledge and wisdom, Odin gives one of his eyes for a drink. | Przy studni <ins>Mimira</ins><sup>→ glossary:mimir</sup>, która kryje wiedzę i mądrość, Odyn oddaje za łyk jedno ze swoich oczu. |
 | <a id="st-wisdom-2"></a>`wisdom-2` | In the <em>Poetic Edda</em>, Odin tells how he hangs on a windy tree for nine nights, wounded with a spear. | W <em>Eddzie poetyckiej</em> Odyn opowiada, jak przez dziewięć nocy wisi na owiewanym wiatrem drzewie, zraniony włócznią.<br><br>**Flag, answered** (translator, 2026-12-24): Which Polish quote? Lelewel's \*Edda\* of 1828 is the listed Polish printing, but its Hawamal is a set of excerpts (printed pages 89–96, scan pages 47–51, all read on the page images), and this stanza is not among them. **Answer:** Our own translation of Bellows, marked as ours, because no listed Polish printing has the stanza (standing rule of the owner, 2026-12-24). |
-| <a id="st-wisdom-4"></a>`wisdom-4` | The editor's notes to the poem name the tree as the ash <ins>Yggdrasil</ins><sup>→ glossary:yggdrasil</sup>. | Według przypisów edytora do tej pieśni tym drzewem jest jesion <ins>Yggdrasil</ins><sup>→ glossary:yggdrasil</sup>. |
-| <a id="st-wisdom-5"></a>`wisdom-5` | With a shriek he takes up the <ins>runes</ins><sup>→ glossary:runes</sup> and falls back. | Z krzykiem Odyn podnosi <ins>runy</ins><sup>→ glossary:runes</sup> i upada do tyłu. |
+| <a id="st-wisdom-4"></a>`wisdom-4` | Bellows, the translator of the <em>Poetic Edda</em>, explains the tree as the ash <ins>Yggdrasil</ins><sup>→ glossary:yggdrasil</sup>. | Bellows, tłumacz <em>Eddy poetyckiej</em>, wyjaśnia, że tym drzewem jest jesion <ins>Yggdrasil</ins><sup>→ glossary:yggdrasil</sup>. |
+| <a id="st-wisdom-5"></a>`wisdom-5` | With a shriek Odin takes up the <ins>runes</ins><sup>→ glossary:runes</sup> and falls back. | Z krzykiem Odyn podnosi <ins>runy</ins><sup>→ glossary:runes</sup> i upada do tyłu. |
 | <a id="st-wisdom-6"></a>`wisdom-6` | Then he begins to thrive and to gain wisdom. | Wtedy zaczyna rozkwitać i zdobywać mądrość. |
 | <a id="st-wisdom-7"></a>`wisdom-7` | Under the name Gagnrad, Odin visits the giant Vafthrudnir to match their wisdom. | Odyn pod imieniem Gagnrad odwiedza olbrzyma Wafthrudnira, by zmierzyć się z nim na mądrość. |
 | <a id="st-wisdom-8"></a>`wisdom-8` | The giant will let him leave only if he proves the wiser. | Olbrzym pozwoli mu odejść tylko wtedy, gdy Odyn okaże się mądrzejszy. |
@@ -144,7 +144,7 @@ Notes of the language check on names, labels and the file:
 |   | English | Polish |
 |---|---|---|
 | <a id="st-hall-1"></a>`hall-1` | In Valhalla, as one poem of the <em>Poetic Edda</em> tells, Odin each day chooses men who have fallen in battle. | W Walhalli, jak mówi jedna z pieśni <em>Eddy poetyckiej</em>, Odyn każdego dnia wybiera wojowników poległych w bitwie. |
-| <a id="st-hall-2"></a>`hall-2` | The same poem also says that Freyja<sup>→ norse/freyja, no page yet</sup> chooses half of the dead, and Odin has the other half. | Ta sama pieśń mówi też, że Freja<sup>→ norse/freyja, no page yet</sup> wybiera połowę zmarłych, a drugą połowę ma Odyn. |
+| <a id="st-hall-2"></a>`hall-2` | The same poem also says that <ins>Freyja</ins><sup>→ norse/freyja</sup> chooses half of the dead, and Odin has the other half. | Ta sama pieśń mówi też, że <ins>Freja</ins><sup>→ norse/freyja</sup> wybiera połowę zmarłych, a drugą połowę ma Odyn. |
 | <a id="st-hall-3"></a>`hall-3` | He sends the <ins>Valkyries</ins><sup>→ glossary:valkyries</sup> to every battle, where they choose who is to die. | Na każdą bitwę posyła <ins>walkirie</ins><sup>→ glossary:valkyries</sup>, a one wybierają tam, kto ma zginąć. |
 | <a id="st-hall-4"></a>`hall-4` | The heroes in his hall fight each other every day, and then all are healed. | Bohaterowie w jego dworze codziennie walczą ze sobą, a potem wszyscy są znów zdrowi. |
 | <a id="st-hall-5"></a>`hall-5` | Odin feeds the wolves Geri and Freki but lives on wine alone. | Odyn karmi wilki Geriego i Frekiego, ale sam żywi się tylko winem. |
@@ -159,9 +159,9 @@ Notes of the language check on names, labels and the file:
 | <a id="st-baldr-1"></a>`baldr-1` | Odin's son Baldr has evil dreams. | Baldur, syn Odyna, ma złe sny. |
 | <a id="st-baldr-2"></a>`baldr-2` | Odin rides <ins>Sleipnir</ins><sup>→ glossary:sleipnir</sup> down to the world of the dead and wakes a wise-woman from her grave with magic. | Odyn jedzie na <ins>Sleipnirze</ins><sup>→ glossary:sleipnir</sup> w dół, do świata zmarłych, i czarami budzi wieszczkę z grobu. |
 | <a id="st-baldr-3"></a>`baldr-3` | She tells him that the blind god Hod will kill Baldr, and that Odin's son Vali will avenge him. | Wieszczka mówi mu, że Baldura zabije niewidomy bóg Hod, a pomści go syn Odyna, Wali. |
-| <a id="st-baldr-4"></a>`baldr-4` | Guided by Loki<sup>→ norse/loki, no page yet</sup>, Hod shoots mistletoe at Baldr and kills him. | Kierowany przez Lokiego<sup>→ norse/loki, no page yet</sup>, Hod strzela do Baldura jemiołą i zabija go. |
+| <a id="st-baldr-4"></a>`baldr-4` | Guided by <ins>Loki</ins><sup>→ norse/loki</sup>, Hod shoots mistletoe at Baldr and kills him. | Kierowany przez Lokiego<sup>→ norse/loki, not in Polish yet</sup>, Hod strzela do Baldura jemiołą i zabija go. |
 | <a id="st-baldr-5"></a>`baldr-5` | Odin grieves most, because he best understands what the gods have lost. | Odyn boleje najbardziej, bo najlepiej rozumie, co bogowie utracili. |
-| <a id="st-baldr-7"></a>`baldr-7` | Hel<sup>→ norse/hel, no page yet</sup>, who gives homes to those who die of sickness or old age, promises to release Baldr if all things weep for him. | Hel<sup>→ norse/hel, no page yet</sup>, która daje dom tym, co umierają z choroby lub ze starości, obiecuje wypuścić Baldura, jeśli wszystko po nim zapłacze. |
+| <a id="st-baldr-7"></a>`baldr-7` | <ins>Hel</ins><sup>→ norse/hel</sup>, who gives homes to those who die of sickness or old age, promises to release Baldr if all things weep for him. | Hel<sup>→ norse/hel, not in Polish yet</sup>, która daje dom tym, co umierają z choroby lub ze starości, obiecuje wypuścić Baldura, jeśli wszystko po nim zapłacze. |
 | <a id="st-baldr-8"></a>`baldr-8` | The giantess Thok refuses, and he stays with Hel. | Olbrzymka Thok odmawia i Baldur zostaje u Hel. |
 | <a id="st-baldr-9"></a>`baldr-9` | Vali soon kills his brother's slayer. | Wkrótce Wali uśmierca zabójcę swego brata. |
 
@@ -183,7 +183,7 @@ Notes of the language check on names, labels and the file:
 |   | English | Polish |
 |---|---|---|
 | <a id="st-v-king-1"></a>`v-king-1` | In the <em>Heimskringla</em>, Odin is a chief in Asgard, the chief city of a land in Asia. | W <em>Heimskringli</em> Odyn jest wodzem w Asgardzie, głównym mieście pewnego kraju w Azji. |
-| <a id="st-v-king-2"></a>`v-king-2` | Skadi<sup>→ norse/skadi, no page yet</sup> leaves her husband Njord<sup>→ norse/njord, no page yet</sup> and marries him. | Skadi<sup>→ norse/skadi, no page yet</sup> opuszcza swojego męża Njorda<sup>→ norse/njord, no page yet</sup> i wychodzi za Odyna. |
+| <a id="st-v-king-2"></a>`v-king-2` | <ins>Skadi</ins><sup>→ norse/skadi</sup> leaves her husband <ins>Njord</ins><sup>→ norse/njord</sup> and marries him. | Skadi<sup>→ norse/skadi, not in Polish yet</sup> opuszcza swojego męża Njorda<sup>→ norse/njord, not in Polish yet</sup> i wychodzi za Odyna. |
 
 ### Variant: Odin in Saxo
 
@@ -397,7 +397,7 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 |---|---|---|
 | <a id="g-draupnir--g1"></a>`g1` | Draupnir is the gold ring of <ins>Odin</ins><sup>→ norse/odin</sup>, made by the dwarf Sindri. | Draupnir to złoty pierścień <ins>Odyna</ins><sup>→ norse/odin</sup>, wykonany przez karła Sindriego. |
 | <a id="g-draupnir--g2"></a>`g2` | Every ninth night it produces eight rings of equal weight. | Co dziewiątą noc powstaje z niego osiem pierścieni o równej wadze. |
-| <a id="g-draupnir--g3"></a>`g3` | Odin lays it on the pyre of Baldr<sup>→ norse/baldr, no page yet</sup>, who sends it back to him as a keepsake. | Odyn kładzie go na stosie pogrzebowym Baldura<sup>→ norse/baldr, no page yet</sup>, który odsyła mu go na pamiątkę. |
+| <a id="g-draupnir--g3"></a>`g3` | Odin lays it on the pyre of <ins>Baldr</ins><sup>→ norse/baldr</sup>, who sends it back to him as a keepsake. | Odyn kładzie go na stosie pogrzebowym <ins>Baldura</ins><sup>→ norse/baldr</sup>, który odsyła mu go na pamiątkę. |
 
 ### <a id="g-fenrir"></a>Fenrir (`glossary:fenrir`)
 
@@ -409,8 +409,8 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 
 |   | English | Polish |
 |---|---|---|
-| <a id="g-fenrir--g1"></a>`g1` | Fenrir is a wolf, a child of Loki<sup>→ norse/loki, no page yet</sup> and the giantess Angrboda. | Fenrir to wilk, dziecko Lokiego<sup>→ norse/loki, no page yet</sup> i olbrzymki Angrbody. |
-| <a id="g-fenrir--g2"></a>`g2` | When the gods bind him, he bites off the hand of Tyr<sup>→ norse/tyr, no page yet</sup>. | Gdy bogowie go wiążą, odgryza dłoń Tyrowi<sup>→ norse/tyr, no page yet</sup>. |
+| <a id="g-fenrir--g1"></a>`g1` | Fenrir is a wolf, a child of <ins>Loki</ins><sup>→ norse/loki</sup> and the giantess Angrboda. | Fenrir to wilk, dziecko Lokiego<sup>→ norse/loki, not in Polish yet</sup> i olbrzymki Angrbody. |
+| <a id="g-fenrir--g2"></a>`g2` | When the gods bind him, he bites off the hand of <ins>Tyr</ins><sup>→ norse/tyr</sup>. | Gdy bogowie go wiążą, odgryza dłoń Tyrowi<sup>→ norse/tyr, not in Polish yet</sup>. |
 | <a id="g-fenrir--g3"></a>`g3` | At the end of the world he swallows <ins>Odin</ins><sup>→ norse/odin</sup>. | Gdy nadchodzi koniec świata, połyka <ins>Odyna</ins><sup>→ norse/odin</sup>. |
 
 ### <a id="g-gungnir"></a>Gungnir (`glossary:gungnir`)
@@ -424,7 +424,7 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 |   | English | Polish |
 |---|---|---|
 | <a id="g-gungnir--g1"></a>`g1` | Gungnir is the spear of <ins>Odin</ins><sup>→ norse/odin</sup>, made by the dwarfs called Ivaldi's sons. | Gungnir to włócznia <ins>Odyna</ins><sup>→ norse/odin</sup>, wykonana przez karłów zwanych synami Iwaldiego. |
-| <a id="g-gungnir--g2"></a>`g2` | Loki<sup>→ norse/loki, no page yet</sup> gives it to him. | Daje mu ją Loki<sup>→ norse/loki, no page yet</sup>. |
+| <a id="g-gungnir--g2"></a>`g2` | <ins>Loki</ins><sup>→ norse/loki</sup> gives it to him. | Daje mu ją Loki<sup>→ norse/loki, not in Polish yet</sup>. |
 | <a id="g-gungnir--g3"></a>`g3` | Odin carries it against the wolf <ins>Fenrir</ins><sup>→ glossary:fenrir</sup> when the world ends. | Gdy świat się kończy, Odyn rusza z nią na wilka <ins>Fenrira</ins><sup>→ glossary:fenrir</sup>. |
 
 ### <a id="g-mimir"></a>Mimir (`glossary:mimir`)
@@ -465,7 +465,7 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 |   | English | Polish |
 |---|---|---|
 | <a id="g-sleipnir--g1"></a>`g1` | Sleipnir is the horse of <ins>Odin</ins><sup>→ norse/odin</sup>, the best of horses, and has eight feet. | Sleipnir to koń <ins>Odyna</ins><sup>→ norse/odin</sup>, najlepszy z koni, i ma osiem nóg. |
-| <a id="g-sleipnir--g2"></a>`g2` | Loki<sup>→ norse/loki, no page yet</sup> bears him as a foal after running with the horse Svadilfari. | Loki<sup>→ norse/loki, no page yet</sup> rodzi go jako źrebię po gonitwie z koniem Swadilfarim. |
+| <a id="g-sleipnir--g2"></a>`g2` | <ins>Loki</ins><sup>→ norse/loki</sup> bears him as a foal after running with the horse Svadilfari. | Loki<sup>→ norse/loki, not in Polish yet</sup> rodzi go jako źrebię po gonitwie z koniem Swadilfarim. |
 
 ### <a id="g-valhalla"></a>Valhalla (`glossary:valhalla`)
 
@@ -521,7 +521,7 @@ This review covers language and name forms only, so this fingerprint does not co
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `norse/odin` | `pl` | `sha256:5c6b15f036d819a66a9330ddbf9154e5ac39d0976d93e9aca5484c0b40680be5` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
+| `norse/odin` | `pl` | `sha256:baa5369a0645d9894680ee0913c758ff7032907183293d5c6d539fc4ded27ab0` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 | `glossary:asgard` | `pl` | `sha256:f87eb3ad64c38b05ebcb64201720e54105fbeff8181f6259aa067434b99d18ea`<br>recorded with `with: norse/odin` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 | `glossary:draupnir` | `pl` | `sha256:43ce5e826102e6a24c4f56fbdc27e8d37ffbedf990a77d812d80ef00fe02a920`<br>recorded with `with: norse/odin` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 | `glossary:fenrir` | `pl` | `sha256:e124614d813a46641862943bbc895323ce0aad01129eaeb13f9a3378b137b283`<br>recorded with `with: norse/odin` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |

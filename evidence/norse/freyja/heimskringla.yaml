@@ -1,0 +1,107 @@
+god: norse/freyja
+source: heimskringla
+harvested: 2026-12-24
+
+search:
+  - how: "node tools/sources/find.ts norse/freyja --source heimskringla --content text: 7 hits (7 sure), all read in context. One is a margin title, one stands in Laing's footnote on scan page 269; his words are not harvested here (rule 6)."
+  - how: "The Ynglinga Saga was read whole (heimskringla-1, scan pages 240–285), with the verses and the footnotes."
+  - how: "Left out: the Disa sacrifice and the Disa hall at Upsal, where King Adils died (chapter 33, scan page 269). The saga does not say to whom they belong; only Laing's footnote supposes that Disa was Freya."
+coverage: full
+unread: ""
+
+passages:
+  - id: y4a
+    work: ynglinga-saga
+    passage: "4"
+    volume: heimskringla-1
+    pages: [243]
+    topics: [worship, domains, parents]
+    says: >-
+      Freya, Niord's daughter, was priestess of the sacrifices among the
+      Asaland people. She first taught them the magic art that was in use
+      among the Vanaland people.
+    quotes:
+      - text: "daughter Freya was priestess of the sacrifices, and first taught the Asaland people the magic art, as it was in use and fashion among the Vanaland people."
+        page: 243
+    names: [Freya, Niord, Asaland, Vanaland]
+    note: >-
+      The quote follows the word "Niord's" (stored "Niord' s"). The saga
+      tells of the gods as people and chiefs: Freya is a priestess here.
+      Compare chapter 6 (scan page 245), where all the others learned their
+      magic arts from Odin, who knew them first, and chapter 7 (scan page
+      246), where magic was not thought respectable for men and the
+      priestesses were brought up in it. Chapter 4 does not say that Freya
+      came with the hostages: only Niord and Frey are named.
+
+  - id: y4b
+    work: ynglinga-saga
+    passage: "4"
+    volume: heimskringla-1
+    pages: [243]
+    topics: [parents, siblings, variant]
+    says: >-
+      While Niord was with the Vanaland people he had married his own
+      sister, which their law allowed. Their children were Frey and Freya.
+      Among the Asaland people such marriages were forbidden.
+    quotes:
+      - text: "While Niord was with the Vanaland people he had taken his own sister in marriage, for that was allowed by their law; and their children were Freyn and Freya."
+        page: 243
+    names: [Niord, Frey, Freya]
+    note: >-
+      Disagrees with prose-edda gylfe 23–24, where Njord begets Frey and
+      Freyja after his marriage with Skade and after he came to the gods.
+      Poetic-edda lokasenna 36 agrees with the saga on Freyr. The sister has
+      no name. The stored text reads "Freyn" for Frey.
+
+  - id: y13a
+    work: ynglinga-saga
+    passage: "13"
+    volume: heimskringla-1
+    pages: [250]
+    topics: [worship, names]
+    says: >-
+      Freya alone remained of the gods, and she became so celebrated that
+      all women of distinction were called by her name. From this comes the
+      title Frue: every woman is called frue, or mistress, over her
+      property, and the wife is called the house-frue. Freya continued the
+      blood-sacrifices. She had many other names.
+    quotes:
+      - text: "Freya alone remained of the gods, and she became on this account so celebrated that all women of distinction were called by her name, whence they now have the title Frue"
+        page: 250
+      - text: "Freya continued the blood-sacrifices. Freya had also many other names."
+        page: 250
+    names: [Freya, Frue]
+    note: >-
+      The other names are not given. "Remained" means that she outlived the
+      others: chapter 11 says that all the diars or gods died in Niord's
+      time, and Frey dies in chapter 12.
+
+  - id: y13b
+    work: ynglinga-saga
+    passage: "13"
+    volume: heimskringla-1
+    pages: [250]
+    topics: [consorts, children, variant]
+    says: >-
+      Freya's husband was called Oder, and her daughters Hnoss and Gerseme.
+      They were so beautiful that the most precious jewels were later called
+      by their names.
+    quotes:
+      - text: "Her husband was called Oder, and her daughters Hnoss and Gerseme. They were so very beautiful, that afterwards the most precious jewels were called by their names."
+        page: 250
+    names: [Freya, Oder, Hnoss, Gerseme]
+    note: >-
+      Disagrees with prose-edda gylfe 36 on the children: one daughter,
+      Hnos, is named there, two here.
+
+silent:
+  - topic: symbols
+    how: "The saga was read whole. It names no animal, chariot or necklace of Freya's."
+  - topic: birth
+    how: "The saga was read whole. It names her parents and tells nothing of a birth or childhood."
+  - topic: myth
+    how: "The saga was read whole. Freya is priestess and outlives the gods; no story is told of her."
+  - topic: festivals
+    how: "The saga was read whole. She continues the blood-sacrifices (chapter 13), but no feast is named as hers."
+  - topic: appearance
+    how: "The saga was read whole. Only her daughters are called beautiful (chapter 13)."

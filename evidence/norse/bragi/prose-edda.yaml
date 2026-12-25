@@ -1,0 +1,245 @@
+god: norse/bragi
+source: prose-edda
+harvested: 2026-12-24
+
+search:
+  - how: "node tools/sources/find.ts norse/bragi --source prose-edda --content text: 31 hits (28 sure, 3 to read), all read in context. The three to read are Brage the Old, a skald and not the god (scan pages 58, 197, 213)"
+  - how: "Read whole, for five gods at once: The Fooling of Gylfe 15 to 35, 41 to 43 (beginning) and 50 to 59 (scan pages 80–104, 115–117, 139–158), its Afterword, Brage's Talk with its Afterword (161–176) and the Extracts from the Poetical Diction to scan page 222; the other pages by their hits"
+  - how: "Every passage kept here was compared with the same passage of juengere-edda; the result opens each note. Where the two differ, `says` states only what both carry"
+  - how: "Bragi as teller: the stories he tells are harvested under the gods they are about. Here is only what shows him as the one who tells"
+  - how: "Looked for on purpose: runes of Bragi's own. There are none; the one mention of runes is his talk about names for gold (b2b)"
+  - how: "Anderson's own pages (preface, introduction, notes, vocabulary, index) and his footnotes are not harvested here; they belong to edition-notes"
+coverage: full
+unread: ""
+
+passages:
+  # The Fooling of Gylfe. Har, Jafnhar and Thride answer Ganglere (King Gylfe).
+  - id: g26
+    work: gylfe
+    passage: "26"
+    volume: prose-edda
+    pages: [95]
+    topics: [names, domains, consorts]
+    says: >-
+      Brage is one of the asas. He is famous for his wisdom and his command
+      of words, and he knows most about the art of poetry. Men or women who
+      surpass others in eloquence are named after him with the word 'brag'.
+      His wife is Idun.
+    quotes:
+      - text: "He is famous for his wisdom, eloquence and flowing speech. He is a master-skald, and from him song-craft is called brag (poetry)"
+        page: 95
+      - text: "such men or women as distinguish themselves by their eloquence are called brag-men"
+        page: 95
+      - text: "His wife is Idun."
+        page: 95
+    names: [Brage, Idun]
+    note: "Cross-check: juengere-edda gylfaginning 26 (scan page 81) agrees except: that poetry is called brag 'from him' stands only in Anderson; the German has here only the naming of eloquent people after him. In juengere-edda skaldskaparmal 53 Brag is a word for poetry, without a mention of the god. 'Master-skald' (Anderson) is 'versteht am meisten von Dichtung' (knows most about poetry) in the German."
+
+  - id: g42
+    work: gylfe
+    passage: "42"
+    volume: prose-edda
+    pages: [116]
+    topics: [domains]
+    says: >-
+      A stanza that names the best of every kind calls Brage the best of
+      skalds.
+    quotes:
+      - text: "Bifrost of bridges, Brage of Skalds"
+        page: 116
+    names: [Brage]
+    note: "Cross-check: not possible, the German verse is excluded. From Grimner's Lay, which poetic-edda has in Bellows's translation. The stanza does not say whether the god or the skald Brage the Old is meant; it sets him beside Odin, Sleipner and Bifrost."
+
+  # Brage's Talk
+  - id: b1
+    work: brage
+    passage: "1"
+    volume: prose-edda
+    pages: [161, 162]
+    topics: [other]
+    says: >-
+      Æger, a man skilled in magic, came to a feast of the asas in Asgard.
+      Brage sat next to him. They drank and talked together, and Brage told
+      him much of what had happened to the asas.
+    quotes:
+      - text: "Tyr, Heimdal, Brage, Vidar, Vale, Uller, Honer, Forsete, Loke"
+        page: 161
+      - text: "sat Brage, and they talked much together over their drink"
+        page: 162
+      - text: "of many things that had happened to the asas"
+        page: 162
+    names: [Brage, Æger, Asgard]
+    note: "Cross-check: juengere-edda skaldskaparmal 1 (scan page 124) agrees except: Anderson lists Brage among the 'twelve asas who were appointed judges'; the German also says twelve, but its list has eleven names and leaves Bragi out. `says` does not call him a judge. The frame of the stories: from here to the end of Brage's Talk, and at the head of some of the Extracts, Brage is the one who tells."
+
+  - id: b2a
+    work: brage
+    passage: "2"
+    volume: prose-edda
+    pages: [163]
+    topics: [other]
+    says: >-
+      Brage begins with the story of how Idun was carried off and
+      brought back.
+    quotes:
+      - text: "Brage began his tale by telling how three asas, Odin, Loke and Honer, went on a journey"
+        page: 163
+    names: [Brage, Odin, Loke, Honer]
+    note: "Cross-check: juengere-edda skaldskaparmal 1 (scan page 124) agrees. He tells of Idun without saying that she is his wife. The story itself is in the file of Idun."
+
+  - id: b2b
+    work: brage
+    passage: "2"
+    volume: prose-edda
+    pages: [167]
+    topics: [domains]
+    says: >-
+      Brage tells Æger how the giant Thjasse and his brothers shared out
+      their father's gold by mouthfuls. Therefore gold may be called the
+      mouth-count, the word or the tale of these giants, in runes and in
+      poetry. Æger praises this way of hiding it.
+    quotes:
+      - text: "In runes and songs we wrap the gold up by calling it the measure, or word, or tale, of these giants."
+        page: 167
+    names: [Brage, Æger, Thjasse, Ide, Gang, Olvalde]
+    note: "Cross-check: juengere-edda skaldskaparmal 1 (scan page 127) agrees ('in Runen oder Poesie'); its footnote takes 'runes' here as an old word for poetic circumlocution. The only runes in Brage's mouth. Speaker of the quote: Brage."
+
+  - id: b3
+    work: brage
+    passage: "3"
+    volume: prose-edda
+    pages: [168]
+    topics: [myth, domains]
+    story: mead-of-poetry
+    says: >-
+      Æger asks where poetry comes from. Brage tells him of the peace
+      between the gods and the vans, of the wise Kvaser, and of the mead
+      that two dwarfs mixed from his blood. Whoever drinks of it becomes a
+      skald or a sage.
+    quotes:
+      - text: "Whence originated the art that is called skald"
+        page: 168
+      - text: "The beginning of this was, that the gods had a war with the people that are called vans."
+        page: 168
+      - text: "whoever drinks from it becomes a skald and sage"
+        page: 168
+    names: [Brage, Kvaser, Fjalar, Galar]
+    note: "Cross-check: juengere-edda skaldskaparmal 1 (scan page 127) agrees. Brage only tells: he has no part in the story. The whole of it is in the file of Odin."
+
+  - id: b5
+    work: brage
+    passage: "5"
+    volume: prose-edda
+    pages: [170, 172]
+    topics: [myth, domains]
+    story: mead-of-poetry
+    says: >-
+      Æger asks how the asas got the mead of Suttung, and Brage tells how
+      Odin won it. Odin gave it to the asas and to those people who can
+      make verses.
+    quotes:
+      - text: "how came the asas by Suttung's mead ? Answered Brage"
+        page: 170
+      - text: "But Suttung's mead Odin gave to the asas and to those men who are able to make verses."
+        page: 172
+    names: [Brage, Suttung, Odin]
+    note: "Cross-check: juengere-edda skaldskaparmal 1 (scan pages 129, 130) agrees. The giver of poetry is Odin here, not Brage."
+
+  - id: b6
+    work: brage
+    passage: "6"
+    volume: prose-edda
+    pages: [172, 173]
+    topics: [domains]
+    says: >-
+      Brage teaches Æger the art of poetry. It has two parts, diction and
+      meter. There are three sorts of diction: to call a thing by its own
+      name, to use another word for it, or to use a kenning, which names
+      one god but adds what belongs to another, so that the other is meant.
+    quotes:
+      - text: "Diction and meter. What diction is used in poetry ? There are three sorts of poetic diction."
+        page: 172
+      - text: "the third sort of diction is called"
+        page: 173
+    names: [Brage, Æger, Odin, Thor, Tyr]
+    note: "Cross-check: juengere-edda skaldskaparmal 1 (scan pages 130, 131) agrees except: the second sort is naming with 'a pronoun' (Anderson), with 'Fürnamen' in the German; `says` keeps to 'another word'. In both Brage answers Æger's questions."
+
+  # Extracts from the Poetical Diction
+  - id: p169
+    work: poetical-diction
+    passage: "p. 169"
+    volume: prose-edda
+    pages: [177]
+    topics: [other]
+    says: >-
+      Brage goes on telling Æger stories: how Thor went east to fight
+      trolls, and how he came to fight the giant Hrungner.
+    quotes:
+      - text: "that Thor had gone eastward to crush trolls"
+        page: 177
+    names: [Brage, Thor, Hrungner]
+    note: "Cross-check: juengere-edda skaldskaparmal 17 (scan page 151) agrees. The story itself is in the file of Thor."
+
+  - id: p176
+    work: poetical-diction
+    passage: "p. 176"
+    volume: prose-edda
+    pages: [184]
+    topics: [other]
+    says: >-
+      Æger asks for more of Thor's great deeds, and Brage tells of his
+      journey to Geirrod.
+    quotes:
+      - text: "Then answered Brage: It is worth giving a full account of how Thor made a journey to Geirrodsgard."
+        page: 184
+    names: [Brage, Thor]
+    note: "Cross-check: juengere-edda skaldskaparmal 18 (scan page 157) agrees. The last place where Brage speaks in this book."
+
+  - id: p184
+    work: poetical-diction
+    passage: "p. 184"
+    volume: prose-edda
+    pages: [192]
+    topics: [consorts]
+    says: >-
+      In the language of poetry Idun is called the wife of Brage.
+    quotes:
+      - text: "She is called the wife of Brage"
+        page: 192
+    names: [Brage]
+    note: "Cross-check: juengere-edda skaldskaparmal 22 (scan page 168) agrees. 'She' is Idun."
+
+  - id: p187
+    work: poetical-diction
+    passage: "p. 187–188"
+    volume: prose-edda
+    pages: [195, 196]
+    topics: [myth]
+    story: lokis-insults
+    says: >-
+      Brage went with Odin and other gods to Æger's feast, where Loke
+      quarrelled with all the gods.
+    quotes:
+      - text: "On this journey went Odin, Njord, Frey, Tyr, Brage, Vidar, Loke"
+        page: 195
+      - text: "Then Loke bandied hasty words"
+        page: 196
+    names: [Brage, Æger, Loke]
+    note: "Cross-check: juengere-edda skaldskaparmal 33 (scan page 185) agrees. What was said to Brage is not told here; it is in the Elder Edda."
+
+silent:
+  - topic: symbols
+    how: "No object or animal is called his. No harp and no runes of his own are named."
+  - topic: parents
+    how: "No passage names a father or a mother. juengere-edda skaldskaparmal 10 calls him Odin's son; Anderson's Extracts leave that chapter out."
+  - topic: siblings
+    how: "None is named."
+  - topic: children
+    how: "None is named."
+  - topic: birth
+    how: "Nothing is told of it."
+  - topic: worship
+    how: "No temple, sacrifice or prayer is his."
+  - topic: festivals
+    how: "No feast or date is named."
+  - topic: appearance
+    how: "Nothing is told of his looks. The long beard is in juengere-edda skaldskaparmal 10."

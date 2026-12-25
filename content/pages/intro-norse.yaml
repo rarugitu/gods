@@ -1,0 +1,1105 @@
+# The introduction to Norse mythology. It runs from the making of the world to Ragnarok; the books stand last.
+id: intro-norse
+place: pantheon
+pantheon: norse
+subject: mythology
+title:
+  en: Norse mythology
+  pl: Mitologia nordycka
+flags:
+  - note: >-
+      Who gives life to the first two people? In the *Poetic Edda* it is Odin, Honir and Lothur, in the *Prose Edda*
+      Odin and his brothers. The page of Odin gives the first as the main version and the second as a variant.
+      Recommended: tell only the *Prose Edda* here and name it in the sentence, because the brothers have just made
+      the world in the same book; the page of Odin has both.
+    by: drafter
+    date: 2026-12-24
+    status: resolved
+    answer: "The *Prose Edda* version alone, with the book named; the page of Odin tells both (standing rule of the owner, 2026-12-24)."
+  - note: >-
+      The heading "The gods and their two families" says more than its sentences: they call the Aesir a race and the
+      Vanir "another people", at war with the gods. Recommended: "The Aesir and the Vanir".
+    by: checker
+    lang: en
+    date: 2026-12-24
+    status: resolved
+    answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
+  - note: "Names new with this page. Recommended: Niflheim (Niflheimu), like Jotunheim; Snorri Sturluson (Snorriego Sturlusona, Snorriemu Sturlusonowi), the first name like Loki."
+    by: translator
+    lang: pl
+    date: 2026-12-24
+    status: resolved
+    answer: "Niflheim (Niflheimu), Snorri Sturluson (Snorriego Sturlusona), as recommended (standing rule of the owner, 2026-12-24)."
+  - note: "Tyr “has power over victory in war” (gods-4): „Od Tyra zależy zwycięstwo w wojnie”, or „włada zwycięstwem”? Recommended: „zależy”, which is plain Polish; the page of Tyr takes the same words."
+    by: checker
+    lang: pl
+    date: 2026-12-24
+    status: resolved
+    answer: "„Od Tyra zależy zwycięstwo w wojnie”, as recommended (standing rule of the owner, 2026-12-24)."
+body:
+  - type: heading
+    text:
+      en: The beginning of the world
+      pl: Początek świata
+  - type: paragraph
+    claims:
+      - id: begin-1
+        text:
+          en: The *Poetic Edda*, a collection of Old Norse poems, tells of a time without earth or heaven.
+          pl: "*Edda poetycka*, zbiór pieśni staronordyjskich, opowiada o czasach, gdy nie było ani ziemi, ani nieba."
+        cites:
+          - source: poetic-edda
+            work: voluspo
+            passage: "3"
+            volume: poetic-edda
+            pages: [44]
+            quotes:
+              - text: "Of old was the age"
+              - text: "Earth had not been."
+              - text: "nor heaven above, and grass nowhere."
+          - source: edition-notes
+            work: poetic-edda
+            passage: p. xv
+            volume: poetic-edda
+            pages: [25]
+            quotes:
+              - text: "all the rest of extant Old Norse poetry, and these we group together as the Poetic Edda."
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:c0668b2c459106e3
+      - id: begin-2
+        text:
+          en: "In the *Prose Edda*, [[odin|Odin]] and his brothers Vili and Ve kill the giant Ymir."
+          pl: "W *Eddzie prozaicznej* [[odin|Odyn]] i jego bracia Wili i We zabijają olbrzyma Ymira."
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: 6–7
+            volume: prose-edda
+            pages: [68]
+            quotes:
+              - text: "they had three sons, — the one hight Odin, the other Vile, and the third Ve."
+              - text: "The sons of Bor slew the giant Ymer"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:f0bf7ce43a0473ca
+        flags:
+          - note: '"a handbook for poets" is the judgement of Bellows, who is not named (guide, section 2, rule 5, and section 5). Recommended: leave the words out here, "In the *Prose Edda*, [[odin|Odin]] and his brothers Vili and Ve kill the giant Ymir.", and say it with his name in the last section, before books-2: "Bellows calls the *Prose Edda* a handbook for poets."'
+            by: checker
+            lang: en
+            date: 2026-12-24
+            status: resolved
+            answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
+      - id: begin-3
+        text:
+          en: They make the earth from his body and the sky from his skull.
+          pl: "Z jego ciała tworzą ziemię, a z czaszki niebo."
+        cites:
+          - source: poetic-edda
+            work: grimnismol
+            passage: "40"
+            volume: poetic-edda
+            pages: [140]
+            quotes:
+              - text: "Out of Ymir’s flesh was fashioned the earth"
+              - text: "Of his skull the heavens high."
+          - source: prose-edda
+            work: gylfe
+            passage: "8"
+            volume: prose-edda
+            pages: [69]
+            quotes:
+              - text: "What was done then by the sons of Bor"
+              - text: "They took the body of Ymer, carried it into the midst of Ginungagap and made of him the earth."
+              - text: "They took his skull and made thereof the sky"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:2c970bb65948957c
+      - id: begin-4
+        text:
+          en: From his eyebrows they build Midgard, a stronghold around the earth against the giants.
+          pl: "Z brwi Ymira budują Midgard, warownię wokół ziemi przeciw olbrzymom."
+        cites:
+          - source: poetic-edda
+            work: grimnismol
+            passage: 40–41
+            volume: poetic-edda
+            pages: [140, 141]
+            quotes:
+              - text: "Out of Ymir’s flesh was fashioned the earth"
+                page: 140
+              - text: "Mithgarth the gods from his eyebrows made"
+                page: 141
+          - source: prose-edda
+            work: gylfe
+            passage: "8"
+            volume: prose-edda
+            pages: [69, 70]
+            quotes:
+              - text: "What was done then by the sons of Bor"
+                page: 69
+              - text: "against the attack of restless giants they built a burg within the sea and around the earth. For this purpose they used the giant Ymer's eyebrows, and they called the burg Midgard."
+                page: 70
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:1e7ddb90b156fa44
+      - id: begin-5
+        text:
+          en: In the same book, the brothers find two trees by the sea and make of them the man Ask and the woman Embla.
+          pl: "W tej samej księdze bracia znajdują nad morzem dwa drzewa i czynią z nich mężczyznę Aska i kobietę Emblę."
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "6"
+            volume: prose-edda
+            pages: [68]
+            quotes:
+              - text: "This Bor married a woman whose name was Bestla, the daughter of the giant Bolthorn; they had three sons, — the one hight Odin, the other Vile, and the third Ve."
+          - source: prose-edda
+            work: gylfe
+            passage: "9"
+            volume: prose-edda
+            pages: [72]
+            quotes:
+              - text: "As Bor's sons went along the sea-strand, they found two trees. These trees they took up and made men of them."
+              - text: "the man they called Ask, and the woman Embla."
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:747896398675b239
+      - id: begin-6
+        text:
+          en: All people descend from these two.
+          pl: "Od tej pary pochodzą wszyscy ludzie."
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "9"
+            volume: prose-edda
+            pages: [72]
+            quotes:
+              - text: "the man they called Ask, and the woman Embla. From them all mankind is descended"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:20ba7b2411dd30da
+  - type: heading
+    text:
+      en: The worlds and the ash Yggdrasil
+      pl: Światy i jesion Yggdrasil
+  - type: paragraph
+    claims:
+      - id: worlds-1
+        text:
+          en: "A wise-woman in the *Poetic Edda* speaks of nine worlds in a tree."
+          pl: "Wieszczka w *Eddzie poetyckiej* mówi o dziewięciu światach na drzewie."
+        cites:
+          - source: poetic-edda
+            work: voluspo
+            passage: "2"
+            volume: poetic-edda
+            pages: [43]
+            quotes:
+              - text: "Nine worlds I knew, the nine in the tree"
+          - source: edition-notes
+            work: poetic-edda
+            passage: p. 3
+            volume: poetic-edda
+            pages: [43]
+            quotes:
+              - text: "In stanza 1 the Volva, or wise-woman, called upon by Othin, answers him"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:6e6d6a6cd2f196c9
+        flags:
+          - note: 'That the tree is the ash Yggdrasil is the explanation of Bellows, who is named only in the next sentence and for something else; the pages of Odin and Heimdall name the editor for it. Recommended: "A wise-woman in the *Poetic Edda* speaks of nine worlds in a tree.", and in worlds-2 "Bellows, the translator, explains the tree as the ash [[glossary:yggdrasil|Yggdrasil]] and names worlds of gods, elves, people, giants, fire and the dead."'
+            by: checker
+            lang: en
+            date: 2026-12-24
+            status: resolved
+            answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
+      - id: worlds-2
+        text:
+          en: "Bellows, the translator, explains the tree as the ash [[glossary:yggdrasil|Yggdrasil]] and names worlds of gods, elves, people, giants, fire and the dead."
+          pl: "Tłumacz Bellows wyjaśnia, że tym drzewem jest jesion [[glossary:yggdrasil|Yggdrasil]], i wymienia światy bogów, elfów, ludzi, olbrzymów, ognia i zmarłych."
+        cites:
+          - source: edition-notes
+            work: poetic-edda
+            passage: p. 3
+            volume: poetic-edda
+            pages: [43]
+            quotes:
+              - text: "The tree : the world-ash Yggdrasil"
+              - text: "Nine worlds : the worlds of the gods (Asgarth), of the Wanes (Vanaheim, cf. stanza 21 and note), of the elves"
+              - text: "of men (Mithgarth), of the giants (Jotunheim), of fire"
+              - text: "of the dead (Niflheim)"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:2c6091a4982194ba
+      - id: worlds-3
+        text:
+          en: The branches of the ash spread over the whole world and reach above heaven.
+          pl: "Gałęzie jesionu rozpościerają się nad całym światem i sięgają ponad niebo."
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "15"
+            volume: prose-edda
+            pages: [80]
+            quotes:
+              - text: "by the ash Ygdrasil."
+              - text: "This ash is the best and greatest of all trees ; its branches spread over all the world, and reach up above heaven."
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:2672aa66b0a83df0
+      - id: worlds-4
+        text:
+          en: The gods live in [[glossary:asgard|Asgard]], their stronghold in the middle of the world.
+          pl: "Bogowie mieszkają w [[glossary:asgard|Asgardzie]], swojej warowni pośrodku świata."
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "9"
+            volume: prose-edda
+            pages: [72]
+            quotes:
+              - text: "in the middle of the world a burg, which is called Asgard"
+              - text: "There dwelt the gods and their race"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:e5b8b4d470fbbdfe
+      - id: worlds-5
+        text:
+          en: They have made a bridge from earth to heaven, the rainbow [[glossary:bifrost|Bifrost]].
+          pl: "Zbudowali most z ziemi do nieba, tęczę [[glossary:bifrost|Bifrost]]."
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "13"
+            volume: prose-edda
+            pages: [76]
+            quotes:
+              - text: "the gods made a bridge from earth to heaven, which is called Bifrost ?"
+              - text: "It may be that you call it the rainbow."
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:592c42e3898655ac
+      - id: worlds-6
+        text:
+          en: "[[heimdall|Heimdall]], their watchman, guards it against the giants."
+          pl: "Przed olbrzymami strzeże tego mostu [[heimdall|Heimdall]], strażnik bogów."
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "27"
+            volume: prose-edda
+            pages: [96]
+            quotes:
+              - text: "Heimdal is the name of one."
+              - text: "near Bifrost. He is the ward of the gods, and sits at the end of heaven, guarding the bridge against the mountain-giants."
+          - source: edition-notes
+            work: poetic-edda
+            passage: "p. 90"
+            volume: poetic-edda
+            pages: [130]
+            quotes:
+              - text: "keeps watch against the coming of the giants."
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:2eb316d506ad8405
+  - type: heading
+    text:
+      en: The Aesir and the Vanir
+      pl: Azowie i Wanowie
+  - type: paragraph
+    claims:
+      - id: gods-1
+        text:
+          en: The [[glossary:aesir-and-vanir|Aesir]], the gods of Asgard, are the race of Odin and his wife [[frigg|Frigg]].
+          pl: "[[glossary:aesir-and-vanir|Azowie]], bogowie z Asgardu, to ród Odyna i jego żony, [[frigg|Frigg]]."
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "9"
+            volume: prose-edda
+            pages: [73]
+            quotes:
+              - text: "Odin seated himself there in the high-seat"
+              - text: "His wife hight Frigg, and she was the daughter of Fjorgvin, and from their offspring are de- scended the race that we call asas, who inhab- ited Asgard"
+              - text: "all that race are known to be gods."
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:828662f9c3a76a5b
+      - id: gods-2
+        text:
+          en: Odin's son [[thor|Thor]] is the strongest of all gods and men.
+          pl: "Syn Odyna [[thor|Thor]] jest najsilniejszy ze wszystkich bogów i ludzi."
+        cites:
+          - source: poetic-edda
+            work: harbarthsljoth
+            passage: "9"
+            volume: poetic-edda
+            pages: [165]
+            quotes:
+              - text: "I am Othin’s son, Meili’s brother, and Magni’s father, The strong one of the gods; with Thor now speech canst thou get."
+          - source: prose-edda
+            work: gylfe
+            passage: "21"
+            volume: prose-edda
+            pages: [90]
+            quotes:
+              - text: "Thor is the foremost of them."
+              - text: "He is the strongest of all gods and men"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:b18c2a03c6375a97
+      - id: gods-3
+        text:
+          en: "[[baldr|Baldr]], the son of Odin and Frigg, is the best of the gods."
+          pl: "[[baldr|Baldur]], syn Odyna i Frigg, jest najlepszym z bogów."
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "22"
+            volume: prose-edda
+            pages: [91]
+            quotes:
+              - text: "Odin's second son is Balder, and of him good things are to be told. He is the best, and all praise him."
+          - source: edition-notes
+            work: poetic-edda
+            passage: p. 14
+            volume: poetic-edda
+            pages: [54]
+            quotes:
+              - text: "The death of Baldr, the son of Othin and Frigg"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:d9ea909a79702683
+      - id: gods-4
+        text:
+          en: "[[tyr|Tyr]] has power over victory in war."
+          pl: "Od [[tyr|Tyra]] zależy zwycięstwo w wojnie."
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "25"
+            volume: prose-edda
+            pages: [95]
+            quotes:
+              - text: "There is yet an asa, whose name is Tyr."
+              - text: "He sways victory in war, wherefore warriors should call on him."
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:2b12fdc29de7e732
+      - id: gods-5
+        text:
+          en: "[[idun|Idun]], the wife of [[bragi|Bragi]], the god of poetry, keeps the apples that make ageing gods young again."
+          pl: "[[idun|Idun]], żona [[bragi|Bragiego]], boga poezji, przechowuje jabłka, które przywracają młodość starzejącym się bogom."
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "26"
+            volume: prose-edda
+            pages: [95, 96]
+            quotes:
+              - text: "His wife is Idun. She keeps in a box those"
+                page: 95
+              - text: "apples of whicli the gods eat when they grow old, and then they become young again"
+                page: 96
+          - source: edition-notes
+            work: poetic-edda
+            passage: p. 102
+            volume: poetic-edda
+            pages: [142]
+            quotes:
+              - text: "Bragi: the god of poetry."
+              - text: "His wife is Ithun, goddess of youth."
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:96a6eb07ab8e7ea9
+  - type: paragraph
+    claims:
+      - id: vanir-1
+        text:
+          en: The first war in the world is between the gods and another people, the Vanir.
+          pl: "Pierwszą wojnę na świecie toczą bogowie z innym ludem, Wanami."
+        cites:
+          - source: poetic-edda
+            work: voluspo
+            passage: 21–23
+            volume: poetic-edda
+            pages: [50, 51]
+            quotes:
+              - text: "The war I remember, the first in the world"
+                page: 50
+              - text: "Then in the world did war first come"
+                page: 51
+              - text: "And the field by the warlike Wanes was trodden."
+                page: 51
+          - source: prose-edda
+            work: brage
+            passage: "3"
+            volume: prose-edda
+            pages: [168]
+            quotes:
+              - text: "the gods had a war with the people that are called vans."
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:b6f0f52c88008c0a
+      - id: vanir-2
+        text:
+          en: The Vanir give the gods [[njord|Njord]], who calms the sea, as a hostage.
+          pl: "Wanowie oddają bogom jako zakładnika [[njord|Njorda]], który uspokaja morze."
+        cites:
+          - source: poetic-edda
+            work: vafthruthnismol
+            passage: 38–39
+            volume: poetic-edda
+            pages: [119]
+            quotes:
+              - text: "Whence came up Njorth to the kin of the gods"
+              - text: "In the home of the Wanes did the wise ones create him, And gave him as pledge to the gods"
+          - source: prose-edda
+            work: gylfe
+            passage: "23"
+            volume: prose-edda
+            pages: [92]
+            quotes:
+              - text: "he who is called Njord."
+              - text: "He rules the course of the wind and checks the fury of the sea and of fire."
+              - text: "gave him as a hostage to the gods"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:d4a779d64b6508df
+      - id: vanir-3
+        text:
+          en: His children are [[freyr|Freyr]], who rules over rain and sunshine, and [[freyja|Freyja]], the most famous of the goddesses.
+          pl: "Dziećmi Njorda są [[freyr|Frejr]], który włada deszczem i blaskiem słońca, i [[freyja|Freja]], najsławniejsza z bogiń."
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "24"
+            volume: prose-edda
+            pages: [93, 94]
+            quotes:
+              - text: "Njord, in Noatun, afterward begat two"
+                page: 93
+              - text: "a son, by name Fray, and a daughter, by name Freyja."
+                page: 93
+              - text: "He rules over rain and sunshine"
+                page: 94
+              - text: "Freyja is the most famous of the goddesses."
+                page: 94
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:a3b709698ed24807
+      - id: vanir-4
+        text:
+          en: "Njord's wife [[skadi|Skadi]], a giant's daughter, hunts in the mountains on skis."
+          pl: "Żona Njorda, [[skadi|Skadi]], córka olbrzyma, poluje w górach na nartach."
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "23"
+            volume: prose-edda
+            pages: [92, 93]
+            quotes:
+              - text: "Njord took to wife Skade, a daughter of the giant Thjasse."
+                page: 92
+              - text: "Then went Skade up on the mountain, and -dwelt in Thrymheim. She often goes on skees (snow-shoes), with her bow, and shoots wild beasts."
+                page: 93
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:dd3bb9d7d1f0cf2a
+        flags:
+          - note: '"His wife" can be the wife of Freyr, who is named just before. Recommended: "Njord''s wife [[skadi|Skadi]], a giant''s daughter, hunts in the mountains on skis."'
+            by: checker
+            lang: en
+            date: 2026-12-24
+            status: resolved
+            answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
+  - type: heading
+    text:
+      en: Loki, the giants and the dead
+      pl: Loki, olbrzymi i zmarli
+  - type: paragraph
+    claims:
+      - id: loki-1
+        text:
+          en: "[[loki|Loki]] is counted among the gods, and his father is a giant."
+          pl: "[[loki|Lokiego]] zalicza się do bogów, a jego ojcem jest olbrzym."
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "33"
+            volume: prose-edda
+            pages: [99]
+            quotes:
+              - text: "There is yet one who is numbered among the asas"
+              - text: "His name is Loke, or Lopt."
+              - text: "His father is the giant Farbaute"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:12001e02c783ae06
+      - id: loki-2
+        text:
+          en: With the giantess Angrboda he has three children, the wolf [[glossary:fenrir|Fenrir]], the [[glossary:midgard-serpent|Midgard serpent]] and [[hel|Hel]].
+          pl: "Z olbrzymką Angrbodą Loki ma troje dzieci: wilka [[glossary:fenrir|Fenrira]], [[glossary:midgard-serpent|węża Midgardu]] i [[hel|Hel]]."
+        cites:
+          - source: poetic-edda
+            work: hyndluljoth
+            passage: "42"
+            volume: poetic-edda
+            pages: [270]
+            quotes:
+              - text: "The wolf did Loki with Angrbotha win"
+          - source: prose-edda
+            work: gylfe
+            passage: "34"
+            volume: prose-edda
+            pages: [99]
+            quotes:
+              - text: "Loke had yet more children."
+              - text: "A giantess in Jotunheim, hight Angerboda. With her he be- gat three children. The first was the Fenris-wolf ; the second, Jormungand, that is, the Midgard- serpent, and the third, Hel."
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:cb4d63b97eb599b6
+      - id: loki-3
+        text:
+          en: The gods know prophecies that great misfortune will come from these three.
+          pl: "Bogowie znają przepowiednie, według których ta trójka sprowadzi wielkie nieszczęście."
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "34"
+            volume: prose-edda
+            pages: [99]
+            quotes:
+              - text: "The first was the Fenris-wolf ; the second, Jormungand, that is, the Midgard- serpent, and the third, Hel. When the gods knew that these three children"
+              - text: "were aware of the prophecies that much woe and misfortune would thence come to"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:9f759ec6182a398e
+      - id: loki-4
+        text:
+          en: Odin throws the serpent into the sea around all lands.
+          pl: "Odyn wrzuca węża do morza, które otacza wszystkie lądy."
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "20"
+            volume: prose-edda
+            pages: [88]
+            quotes:
+              - text: "Odin is called Alfather, for he is the father of all the gods"
+          - source: prose-edda
+            work: gylfe
+            passage: "34"
+            volume: prose-edda
+            pages: [100]
+            quotes:
+              - text: "Alfather sent some of the gods to take the children and bring them to him. When they came to him he threw the ser- pent into the deep sea which surrounds all lands."
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:51d9fd2a0c288c0c
+      - id: loki-5
+        text:
+          en: The gods bind Fenrir, who bites off Tyr's hand.
+          pl: "Bogowie wiążą Fenrira, a wilk odgryza Tyrowi dłoń."
+        cites:
+          - source: poetic-edda
+            work: lokasenna
+            passage: "1"
+            volume: poetic-edda
+            pages: [192]
+            quotes:
+              - text: "Tyr, who had but one hand, was there; the wolf Fenrir had bitten off his other hand when they had bound him."
+          - source: prose-edda
+            work: gylfe
+            passage: "25"
+            volume: prose-edda
+            pages: [95]
+            quotes:
+              - text: "when the asas induced the wolf Fenrer to let himself be bound"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:244b55e276e5393b
+      - id: loki-6
+        text:
+          en: Loki causes the death of Baldr, and he too lies bound until [[glossary:ragnarok|Ragnarok]], the end of the world.
+          pl: "Loki doprowadza do śmierci Baldura i on także leży w więzach aż do [[glossary:ragnarok|Ragnarok]], końca świata."
+        cites:
+          - source: poetic-edda
+            work: lokasenna
+            passage: "28"
+            volume: poetic-edda
+            pages: [201]
+            quotes:
+              - text: "Loki spake: 28. “Thou wilt then, Frigg, that further I tell Of the ill that now I know; Mine is the blame that Baldr no more Thou seest ride home to the hall.”"
+          - source: prose-edda
+            work: gylfe
+            passage: 54–56
+            volume: prose-edda
+            pages: [145, 147, 151]
+            quotes:
+              - text: "A very great wrong did Loke perpetrate ; first of all in causing Bal- der's death"
+                page: 145
+              - text: "There he will lie bound until Eagnarok."
+                page: 147
+              - text: "over the earth and burns up all the world"
+                page: 151
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:21fbad11cf0947ca
+  - type: paragraph
+    claims:
+      - id: dead-1
+        text:
+          en: Odin casts Hel into Niflheim, where she gives homes to those who die of sickness or old age.
+          pl: "Odyn strąca Hel do Niflheimu, gdzie daje ona dom tym, co umierają z choroby lub ze starości."
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "20"
+            volume: prose-edda
+            pages: [88]
+            quotes:
+              - text: "Odin is called Alfather, for he is the father of all the gods"
+          - source: prose-edda
+            work: gylfe
+            passage: "34"
+            volume: prose-edda
+            pages: [100]
+            quotes:
+              - text: "Alfather sent some of the gods to take the children"
+              - text: "Hel he cast into Nillheim"
+              - text: "she should appoint abodes to them that are sent to her, namely, those who die from sickness or old age."
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:4478b0cb751f04c1
+      - id: dead-2
+        text:
+          en: For his own hall, [[glossary:valhalla|Valhalla]], he chooses men who have fallen in battle.
+          pl: "Do własnego dworu, [[glossary:valhalla|Walhalli]], Odyn wybiera wojowników poległych w bitwie."
+        cites:
+          - source: poetic-edda
+            work: grimnismol
+            passage: 8–9
+            volume: poetic-edda
+            pages: [129]
+            quotes:
+              - text: "Stands Valhall stretching wide; And there does Othin each day choose The men who have fallen in fight."
+              - text: "Easy is it to know for him who to Othin Comes and beholds the hall"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:19bf6e787ea317a8
+      - id: dead-3
+        text:
+          en: The [[glossary:valkyries|Valkyries]], whom he sends to every battle, choose who is to die.
+          pl: "[[glossary:valkyries|Walkirie]], które Odyn posyła na każdą bitwę, wybierają, kto ma zginąć."
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "37"
+            volume: prose-edda
+            pages: [108]
+            quotes:
+              - text: "These are called valkyries. Odin sends them to all battles, where they choose those who are to be slain"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:74f16365a28d0b85
+  - type: heading
+    text:
+      en: Ragnarok and the new earth
+      pl: Ragnarok i nowa ziemia
+  - type: paragraph
+    claims:
+      - id: end-1
+        text:
+          en: At Ragnarok Fenrir gets loose, and Loki and the giants come to the battlefield.
+          pl: "W czasie Ragnarok Fenrir uwalnia się z więzów, a Loki i olbrzymi przybywają na pole bitwy."
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: 55–56
+            volume: prose-edda
+            pages: [148, 149, 150]
+            quotes:
+              - text: "RAGNAROK. 55. Then said Ganglere: What tidings are to be told of"
+                page: 148
+              - text: "The Fenris-wolf gets loose."
+                page: 149
+              - text: "To this place have also come Loke and Hrym, and with him all the frost-giants."
+                page: 150
+              - text: "The asas and the einherjes arm themselves and speed forth to the battle-field."
+                page: 150
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:41593fdfb0185352
+      - id: end-2
+        text:
+          en: Heimdall wakes the gods with his horn, [[glossary:gjallarhorn|Gjallarhorn]].
+          pl: "Heimdall budzi bogów dźwiękiem swojego rogu [[glossary:gjallarhorn|Gjallarhorn]]."
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "56"
+            volume: prose-edda
+            pages: [150]
+            quotes:
+              - text: "Heim- dal stands up, blows with all his might in the Gjallar-horn and awakens all the gods"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:d021ea68fb244677
+      - id: end-3
+        text:
+          en: The wolf swallows Odin, but Odin's son Vidar kills it.
+          pl: "Wilk połyka Odyna, ale Widar, syn Odyna, zabija wilka."
+        cites:
+          - source: poetic-edda
+            work: lokasenna
+            passage: "1"
+            volume: poetic-edda
+            pages: [192]
+            quotes:
+              - text: "and Vithar, the son of Othin"
+          - source: prose-edda
+            work: gylfe
+            passage: "56"
+            volume: prose-edda
+            pages: [150, 151]
+            quotes:
+              - text: "he advances against the Fenris-wolf."
+                page: 150
+              - text: "The wolf swallows Odin, and thus causes his death ; but Vidar im- mediately turns and rushes at the wolf"
+                page: 151
+              - text: "Thus the wolf perishes."
+                page: 151
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:ff6b2f2a49c6db35
+      - id: end-4
+        text:
+          en: Thor kills the Midgard serpent, walks nine steps and falls dead from its venom.
+          pl: "Thor zabija węża Midgardu, robi dziewięć kroków i pada martwy od jego jadu."
+        cites:
+          - source: poetic-edda
+            work: voluspo
+            passage: "56"
+            volume: poetic-edda
+            pages: [63]
+            quotes:
+              - text: "Nine paces fares the son of Fjorgyn, And, slain by the serpent, fearless he sinks."
+          - source: prose-edda
+            work: gylfe
+            passage: "56"
+            volume: prose-edda
+            pages: [151]
+            quotes:
+              - text: "Thor gets great renown by slaying the Midgard- serpent, but retreats only nine paces when he falls to the earth dead, poisoned by the venom that the serpent blows on him."
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:bc0f8d619a57cd2f
+      - id: end-5
+        text:
+          en: Then the giant Surt burns up the whole world.
+          pl: "Następnie olbrzym Surt spala cały świat."
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "56"
+            volume: prose-edda
+            pages: [151]
+            quotes:
+              - text: "Thereupon Surt flings"
+              - text: "over the earth and burns up all the world."
+          - source: edition-notes
+            work: poetic-edda
+            passage: p. 21
+            volume: poetic-edda
+            pages: [61]
+            quotes:
+              - text: "Surt is the giant who rules the fire-world"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:b0811a8f677a23c1
+      - id: end-6
+        text:
+          en: Afterwards the earth rises again from the sea, all green.
+          pl: "Potem ziemia znów wynurza się z morza, cała zielona."
+        cites:
+          - source: poetic-edda
+            work: voluspo
+            passage: "59"
+            volume: poetic-edda
+            pages: [64]
+            quotes:
+              - text: "Now do I see the earth anew Rise all green from the waves again"
+                shown:
+                  en:
+                    text: |-
+                      Now do I see the earth anew
+                      Rise all green from the waves again
+          - source: prose-edda
+            work: gylfe
+            passage: "58"
+            volume: prose-edda
+            pages: [156]
+            quotes:
+              - text: "The earth rises again from the sea, and is green and fair."
+          - source: edda-lelewel
+            work: ed-1828
+            passage: p. 18
+            volume: edda-lelewel-1828
+            pages: [12]
+            quotes:
+              - text: "Widzisz jak ziemia na nowo się z morza podnosi."
+                fromImage: true
+                shown:
+                  pl:
+                    text: Widzisz jak ziemia na nowo się z morza podnosi.
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:ac501fa1ff3fffd1
+      - id: end-7
+        text:
+          en: Some gods live on, and Baldr comes back from the realm of Hel.
+          pl: "Niektórzy bogowie żyją nadal, a Baldur wraca z krainy Hel."
+        cites:
+          - source: poetic-edda
+            work: voluspo
+            passage: 60–62
+            volume: poetic-edda
+            pages: [64, 65]
+            quotes:
+              - text: "The gods in Ithavoll meet together"
+                page: 64
+              - text: "and Baldr comes back;"
+                page: 65
+          - source: prose-edda
+            work: gylfe
+            passage: "58"
+            volume: prose-edda
+            pages: [156]
+            quotes:
+              - text: "Vidar and Vale live."
+              - text: "Then come Balder and Hoder from Hel."
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:bb9f47e3b9a8b15f
+  - type: heading
+    text:
+      en: The books that tell it
+      pl: Książki, które o tym opowiadają
+  - type: paragraph
+    claims:
+      - id: books-1
+        text:
+          en: Bellows thinks it likely that most poems about the gods in the *Poetic Edda* are older than the year 1000.
+          pl: "Bellows uważa za prawdopodobne, że większość pieśni o bogach w *Eddzie poetyckiej* powstała przed rokiem 1000."
+        cites:
+          - source: edition-notes
+            work: poetic-edda
+            passage: p. xvii
+            volume: poetic-edda
+            pages: [27]
+            quotes:
+              - text: "it is altogether likely that most of the poems dealing with the Norse gods antedate the year 1000."
+              - text: "the collection of thirty-four poems which we now know as the Poetic or Elder Edda"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:8eb971272c763fb6
+      - id: books-1b
+        text:
+          en: "Bellows calls the *Prose Edda* a handbook for poets."
+          pl: "Bellows nazywa *Eddę prozaiczną* podręcznikiem dla poetów."
+        cites:
+          - source: edition-notes
+            work: poetic-edda
+            passage: p. xiii
+            volume: poetic-edda
+            pages: [23]
+            quotes:
+              - text: "This work, clearly a handbook for poets"
+              - text: "well known as the Prose Edda"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:c96c1fd982274c52
+      - id: books-2
+        text:
+          en: "Anderson, its translator, credits the most important part to Snorri Sturluson, an Icelander who died in 1241."
+          pl: "Tłumacz tej księgi, Anderson, przypisuje jej najważniejszą część Snorriemu Sturlusonowi, Islandczykowi, który zmarł w 1241 roku."
+        cites:
+          - source: edition-notes
+            work: prose-edda
+            passage: p. 20–22
+            volume: prose-edda
+            pages: [28, 30]
+            quotes:
+              - text: "was born in Iceland in the year 1178."
+                page: 28
+              - text: "This event took place on the 22d of September, 1241, and Snorre Sturleson was then sixty-three years old."
+                page: 30
+          - source: edition-notes
+            work: prose-edda
+            passage: p. 26
+            volume: prose-edda
+            pages: [34]
+            quotes:
+              - text: "The most im- portant portion is written, or perhaps better, com- piled, by Snorre Sturleson"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:1aecfc6d95e5efb1
+      - id: books-3
+        text:
+          en: "Snorri's *Heimskringla*, says Anderson, is a history of the kings of Norway."
+          pl: "*Heimskringla* Snorriego, mówi Anderson, to historia królów Norwegii."
+        cites:
+          - source: edition-notes
+            work: prose-edda
+            passage: p. 22
+            volume: prose-edda
+            pages: [30]
+            quotes:
+              - text: "Snorre was Iceland's most distinguished skald and sagaman."
+              - text: "His Heimskringla, embracing an elaborate history of the kings of Norway"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:d7eb255efa7781b2
+        flags:
+          - note: 'The sentence rests on Anderson alone, who is not named (guide, section 5, rule 3). Recommended: "Snorri''s *Heimskringla*, says Anderson, is a history of the kings of Norway."'
+            by: checker
+            lang: en
+            date: 2026-12-24
+            status: resolved
+            answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
+      - id: books-4
+        text:
+          en: There Odin is a chief in Asia, who comes north and teaches others magic arts.
+          pl: "Odyn jest w niej wodzem w Azji, który przybywa na północ i uczy innych magii."
+        cites:
+          - source: heimskringla
+            work: ynglinga-saga
+            passage: "2"
+            volume: heimskringla-1
+            pages: [241]
+            quotes:
+              - text: "The country east of the Tanaquisl in Asia was"
+              - text: "In that city was a chief"
+              - text: "called Odin, and it was a great place for sacrifice."
+          - source: heimskringla
+            work: ynglinga-saga
+            passage: "6"
+            volume: heimskringla-1
+            pages: [244, 245]
+            quotes:
+              - text: "When Odin of Asaland came to the north, and the gods with him, he began to exercise and teach others the arts"
+                page: 244
+              - text: "Odin was the cleverest of all, and from"
+                page: 245
+              - text: "him all the others learned their magic arts"
+                page: 245
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:d8440a2f57b95287
+      - id: books-5
+        text:
+          en: After his death, first Njord and then Freyr rule the Swedes.
+          pl: "Po śmierci Odyna Szwedami rządzi najpierw Njord, a potem Frejr."
+        cites:
+          - source: heimskringla
+            work: ynglinga-saga
+            passage: 10–12
+            volume: heimskringla-1
+            pages: [248, 249]
+            quotes:
+              - text: "Odin died in his bed in Sweden"
+                page: 248
+              - text: "Niord of Noatun was then the sole sovereign of the Swedes"
+                page: 248
+              - text: "Freyr took the kingdom after Niort, and was called"
+                page: 249
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:74d285108a3b94dd
+      - id: books-6
+        text:
+          en: Saxo, a historian of the Middle Ages, calls Thor and Odin in his *Danish History* men skilled in sorcery who claimed to be gods.
+          pl: "Saxo Gramatyk, średniowieczny historyk, nazywa w *Gesta Danorum* Thora i Odyna ludźmi biegłymi w czarach, którzy podawali się za bogów."
+        cites:
+          - source: saxo
+            passage: 6 p. 225
+            volume: saxo
+            pages: [361]
+            quotes:
+              - text: "For there were of old certain men versed in sorcery, Thor, namely, and Odin, and many others"
+              - text: "began to claim the rank of gods."
+          - source: edition-notes
+            work: saxo
+            passage: p. ix
+            volume: saxo
+            pages: [17]
+            quotes:
+              - text: "one of the notable historians of the Middle Ages"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:d42d9961fc4ccacf
+checked:
+  en:
+    date: 2026-12-24
+    fingerprint: sha256:2694e570d1a6659cb12acf81bd6854b6f7b21a6debfe381dd4b02fa93cb3b01d
+  pl:
+    date: 2026-12-24
+    fingerprint: sha256:564d49bc618859e2b3255b87a678ee3ff7d25d722dda6e0e15bdbf7fb26c8101
+    of: sha256:1f849d6e1d2deb1fe19b4e7565aee529c25dd07b6fd6835ed7b8548ea650dbad
+approvals:
+  en:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:2694e570d1a6659cb12acf81bd6854b6f7b21a6debfe381dd4b02fa93cb3b01d
+  pl:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:564d49bc618859e2b3255b87a678ee3ff7d25d722dda6e0e15bdbf7fb26c8101

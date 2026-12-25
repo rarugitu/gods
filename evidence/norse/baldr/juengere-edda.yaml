@@ -1,0 +1,119 @@
+god: norse/baldr
+source: juengere-edda
+harvested: 2026-12-24
+
+search:
+  - how: "node tools/sources/find.ts norse/baldr --source juengere-edda --content text: 63 hits (63 sure, 0 to read), all read in context"
+  - how: "This file holds only what confirms, corrects or adds to prose-edda, the same work in English, whose file has the full account; a topic without a passage here is not silent for that reason"
+  - how: "Read whole, for eight gods at once: Gylfis Betörung 9, 15 and 20 to 54 (scan pages 64, 70, 71, 76–123) and Die Dichtersprache 1 to 22, 32 to 35, 37 and 39 (scan pages 124–173, 184–193); the other chapters by their hits, with the lines around them"
+  - how: "The recognised Fraktur has many errors (long s as 'f', F as 'S', K as 'B', 'R' or 'P', G as 'B'). Quotes keep them as stored; the forms in `names` are the harvester's reading"
+  - how: "Excluded, never quoted or used: the stanzas translated by Felix Genzmer. Hits in the Strophenverzeichnis (from scan page 282) are paraphrases for warriors and women and have no address"
+coverage: full
+unread: ""
+
+passages:
+  # Gylfis Betörung. Hoch, Ebenhoch and Dritt answer Gangleri (King Gylfi).
+  - id: gy22
+    work: gylfaginning
+    passage: "22"
+    volume: juengere-edda
+    pages: [78]
+    topics: [parents, appearance, domains, symbols, variant]
+    says: >-
+      Baldr, a second son of Odin, is the best, and all praise him. A
+      plant is so white that it is compared with his eyelash. He is the
+      cleverest, most eloquent and most kindly of the Aesir, but it is
+      also peculiar to him that none of his judgments holds. He lives in
+      Breitglanz in heaven, where nothing unclean may be.
+    quotes:
+      - text: "Lin zweiter Sohn Odins iſt Baldr"
+        page: 78
+      - text: "fie mit Baldrs Wimper verglichen wird"
+        page: 78
+      - text: "aber auch das ift ihm eigen, daß Peiner feiner Urteilsfprüde Beftand behält"
+        page: 78
+    names: [Baldr, Odin, Breitglanz]
+    note: "Corrects prose-edda gylfe 22 (g22): there 'none can alter the judgment he has pronounced'. Disagrees with Anderson's reading of the same sentence; two translations of one work are no variant of the myth (guide, section 7). 'Breitglanz' is Breidablik."
+
+  - id: gy49
+    work: gylfaginning
+    passage: "49"
+    volume: juengere-edda
+    pages: [110, 111, 112]
+    topics: [myth, names]
+    story: death-of-baldr
+    says: >-
+      Baldr the Good had heavy dreams. Frigg took oaths from all things
+      to spare him, but not from the mistletoe, which seemed to her too
+      young. Loki learned this in the shape of a woman. He gave it to
+      the blind Höd and directed him, and it pierced Baldr. This was the
+      most unhappy deed ever done among gods and men.
+    quotes:
+      - text: "daß Baldr der Gute fhwere Träume hatte"
+        page: 110
+      - text: "Srigg ließ ſich Eide fhwören"
+        page: 110
+      - text: "nahm den Miftelzweig und zielte damit auf Baldr nach Lokis Unweifung."
+        page: 111
+    names: [Baldr, Frigg, Loki, Höd, Fensal]
+    note: "Confirms prose-edda gylfe 50 (g50a to g50d). The German calls him 'Baldr der Gute'; Anderson leaves the epithet out."
+
+  - id: gy53
+    work: gylfaginning
+    passage: "53"
+    volume: juengere-edda
+    pages: [121, 122]
+    topics: [myth]
+    story: ragnarok
+    says: >-
+      After Ragnarök the earth rises again from the sea. Thor's sons
+      Modi and Magni come to the Idafeld and bring Mjölnir. Baldr and
+      Höd come there from Hel.
+    quotes:
+      - text: "Dahin kommen dann aud Thors Söhne, Modi und Magni, und bringen den Mjdlnir mit."
+        page: 121
+    names: [Thor, Modi, Magni, Mjölnir, Baldr, Höd]
+    note: "Confirms prose-edda gylfe 58 (g58). The stanza that follows is excluded. Baldr is named on scan page 121, 'Balder und H5d aus der' (stored text), and the sentence ends on scan page 122."
+
+  # Die Dichtersprache
+  - id: sk1a
+    work: skaldskaparmal
+    passage: "1"
+    volume: juengere-edda
+    pages: [126]
+    topics: [myth, appearance]
+    story: skadis-atonement
+    says: >-
+      Skadi came armed to Asgard to avenge her father Thjazi. As
+      compensation she might choose a husband among the Aesir by the
+      feet alone. She chose a pair of very beautiful feet and said that
+      nothing on Baldr would be ugly. But it was Njörd of Noatun.
+    quotes:
+      - text: "An Baldr wird nichts Häßliches fein.“ Es war aber Wjörd aus Noatun."
+        page: 126
+    names: [Skadi, Thjazi, Baldr, Njörd, Noatun]
+    note: "Confirms prose-edda brage 2 (b2d, b2e). 'Wjörd' is a misreading of 'Njörd'."
+
+  - id: sk5
+    work: skaldskaparmal
+    passage: "5"
+    volume: juengere-edda
+    pages: [147]
+    topics: [parents, consorts, children, symbols, names]
+    says: >-
+      Balder is called son of Odin and Frigg, Nanna's husband, Forseti's
+      father, owner of Hringhorni and Draupnir, enemy of Höd, dweller in
+      Hel and god of tears.
+    quotes:
+      - text: "Sohn Odins und der Srigg, Nannas Mann, Sorfetis Vater, Befiger des Hringhorni und des Draupnir"
+        page: 147
+    names: [Balder, Odin, Frigg, Nanna, Forseti, Hringhorni, Draupnir, Höd]
+    note: "Not in prose-edda: Anderson's Extracts leave this chapter out. The one passage of the two books that calls him Frigg's son outright, with skaldskaparmal 19 (sk19 in the file of Frigg)."
+
+silent:
+  - topic: birth
+    how: "No passage tells of the birth or childhood."
+  - topic: festivals
+    how: "No passage names a feast held for the god or a date."
+  - topic: worship
+    how: "No passage names a cult, a temple, a sacrifice or a call for help."

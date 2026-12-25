@@ -1,0 +1,106 @@
+id: ragnarok
+kind: event
+term:
+  en: Ragnarok
+  pl: Ragnarok
+pantheons:
+  - norse
+claims:
+  - id: g1
+    text:
+      en: Ragnarok is the end of the world, when the gods go out to battle against the wolf [[glossary:fenrir|Fenrir]] and the giants.
+      pl: Ragnarok to koniec świata, gdy bogowie wyruszają do bitwy z wilkiem [[glossary:fenrir|Fenrirem]] i olbrzymami.
+    cites:
+      - source: prose-edda
+        work: gylfe
+        passage: 55–56
+        volume: prose-edda
+        pages:
+          - 150
+          - 151
+        quotes:
+          - text: Loke and Hrym, and with him all the frost-giants.
+            page: 150
+          - text: The asas and the einherjes arm themselves and speed forth to the battle-field.
+            page: 150
+          - text: he advances against the Fenris-wolf.
+            page: 150
+          - text: over the earth and burns up all the world.
+            page: 151
+      - source: edition-notes
+        work: prose-edda
+        passage: p. 286
+        volume: prose-edda
+        pages:
+          - 294
+        quotes:
+          - text: Ragnarok. The last day; the dissolution of the gods and the world
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:b7aa0f4a5e9a42fa
+  - id: g2
+    text:
+      en: "[[norse/odin|Odin]] and [[norse/thor|Thor]] fall, and fire burns up the whole world."
+      pl: "[[norse/odin|Odyn]] i [[norse/thor|Thor]] giną, a ogień spala cały świat."
+    cites:
+      - source: prose-edda
+        work: gylfe
+        passage: "56"
+        volume: prose-edda
+        pages:
+          - 151
+        quotes:
+          - text: Thor gets great renown by slaying the Midgard-serpent, but retreats only nine paces when he falls to the earth dead
+          - text: The wolf swallows Odin, and thus causes his death
+          - text: over the earth and burns up all the world.
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:53205483748f0d9b
+  - id: g3
+    text:
+      en: Afterwards a green earth rises again from the sea, and some of the gods live on.
+      pl: Potem zielona ziemia znów wynurza się z morza, a niektórzy bogowie żyją nadal.
+    cites:
+      - source: poetic-edda
+        work: voluspo
+        passage: 59–60
+        volume: poetic-edda
+        pages:
+          - 64
+        quotes:
+          - text: Now do I see the earth anew Rise all green from the waves again
+          - text: The gods in Ithavoll meet together
+      - source: prose-edda
+        work: gylfe
+        passage: "58"
+        volume: prose-edda
+        pages:
+          - 156
+        quotes:
+          - text: The earth rises again from the sea, and is green and fair.
+          - text: Vidar and Vale live.
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:a24d51d3f668112f
+checked:
+  en:
+    date: 2026-12-24
+    fingerprint: sha256:130b683418dbed34b84a4e6ff743c42b335847c7918f594d5cee74432d812f34
+  pl:
+    date: 2026-12-24
+    fingerprint: sha256:ab387f40ee34630bccd2e0949611053b497452c59ab92214a0abb3f43b83baaf
+    of: sha256:9fab0f2173062eb0300bcc563acd604515b441a9cc9f8480a731ceb21b97d226
+approvals:
+  en:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:130b683418dbed34b84a4e6ff743c42b335847c7918f594d5cee74432d812f34
+    with: norse/baldr
+  pl:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:ab387f40ee34630bccd2e0949611053b497452c59ab92214a0abb3f43b83baaf
+    with: norse/baldr

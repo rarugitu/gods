@@ -1,0 +1,150 @@
+god: norse/njord
+source: heimskringla
+harvested: 2026-12-24
+
+search:
+  - how: "node tools/sources/find.ts norse/njord --source heimskringla --content text: 12 hits (12 sure), all read in context; margin titles are among them."
+  - how: "The Ynglinga Saga was read whole (heimskringla-1, scan pages 240–285), with the verses and the footnotes."
+coverage: full
+unread: ""
+
+passages:
+  - id: y4a
+    work: ynglinga-saga
+    passage: "4"
+    volume: heimskringla-1
+    pages: [242, 243]
+    topics: [myth, worship, names, children]
+    story: war-of-the-aesir-and-vanir
+    says: >-
+      Odin's people and the Vanaland people grew tired of their war, made a
+      truce and exchanged hostages. The Vanaland people sent their best men,
+      Niord the Rich and his son Frey. Odin made the two priests of the
+      sacrifices, and they became deities of the Asaland people.
+    quotes:
+      - text: "sent their best men, Niord the Kich, and his son Frey."
+        page: 242
+      - text: "placed Niord and Frey as priests of the sacrifices, and they became deities of the Asaland people."
+        page: 243
+    names: [Niord, Niord the Rich, Frey, Odin, Asaland, Vanaland]
+    note: >-
+      The page prints "Niord the Rich"; the stored text reads "Kich", and
+      "Yanaland" for Vanaland. The second quote follows the word "Odin".
+
+  - id: y4b
+    work: ynglinga-saga
+    passage: "4"
+    volume: heimskringla-1
+    pages: [243]
+    topics: [siblings, consorts, children, variant]
+    says: >-
+      While Niord was with the Vanaland people he had married his own
+      sister, which their law allowed. Their children were Frey and Freya.
+      Among the Asaland people it was forbidden to marry so near a relation.
+    quotes:
+      - text: "While Niord was with the Vanaland people he had taken his own sister in marriage, for that was allowed by their law; and their children were Freyn and Freya."
+        page: 243
+      - text: "But among the Asaland people it was forbidden to come together in so near relationship."
+        page: 243
+    names: [Niord, Frey, Freya]
+    note: >-
+      Disagrees with prose-edda gylfe 23–24, where Njord begets Frey and
+      Freyja after his marriage with Skade and after he came to the gods.
+      Poetic-edda lokasenna 36 agrees with the saga. The sister has no name.
+      The stored text reads "Freyn" for Frey.
+
+  - id: y5
+    work: ynglinga-saga
+    passage: "5"
+    volume: heimskringla-1
+    pages: [244]
+    topics: [myth, worship]
+    story: odins-journey-from-asia
+    says: >-
+      Odin settled at Sigtun and built a large temple there, with sacrifices
+      after the custom of the Asaland people. He gave domains to the temple
+      gods: Niord dwelt in Noatun.
+    quotes:
+      - text: "To the temple gods he gave also domains. Niord dwelt in Noatun"
+        page: 244
+    names: [Niord, Noatun, Odin, Sigtun]
+    note: >-
+      Noatun is a domain in Sweden here; in prose-edda gylfe 23 it is in
+      heaven.
+
+  - id: y9
+    work: ynglinga-saga
+    passage: "9"
+    volume: heimskringla-1
+    pages: [247]
+    topics: [consorts, myth]
+    story: njord-and-skadi
+    says: >-
+      Niord took a wife called Skada. She would not live with him and
+      afterwards married Odin.
+    quotes:
+      - text: "Niord took a wife called Skada ; but she would not"
+        page: 247
+      - text: "live with him, but married afterwards Odin"
+        page: 247
+    names: [Niord, Skada, Odin]
+    note: >-
+      The two quotes are one sentence; the margin mark "Chapter" stands
+      between them in the stored text. Why she would not live with him is
+      not said; prose-edda gylfe 23 gives the mountains and the sea as the
+      reason, and says nothing of a marriage with Odin.
+
+  - id: y11a
+    work: ynglinga-saga
+    passage: "11"
+    volume: heimskringla-1
+    pages: [248]
+    topics: [myth, worship, domains, names]
+    story: njords-reign-in-sweden
+    says: >-
+      After Odin's death Niord of Noatun was the sole sovereign of the
+      Swedes. He continued the sacrifices, was called drot, or sovereign,
+      and received tax and gifts. In his days there were peace, plenty and
+      such good years that the Swedes believed that Niord ruled over the
+      growth of seasons and the prosperity of the people.
+    quotes:
+      - text: "Niord of Noatun was then the sole sovereign of the Swedes; and he continued the sacrifices"
+        page: 248
+      - text: "In his days were peace and plenty, and such good years, in all respects, that the Swedes believed Niord ruled over the growth of seasons and the prosperity of the people."
+        page: 248
+    names: [Niord, Niord of Noatun, drot]
+    note: >-
+      The saga tells of Niord as a king of the Swedes. Odin's death is
+      chapter 10. The text says "scatt"; chapter 8 explains it as a tax.
+
+  - id: y11b
+    work: ynglinga-saga
+    passage: "11"
+    volume: heimskringla-1
+    pages: [248, 249]
+    topics: [myth, worship]
+    story: njords-reign-in-sweden
+    says: >-
+      In Niord's time all the diars or gods died, and blood-sacrifices were
+      made for them. Niord died on the bed of sickness. Before he died he
+      had himself marked for Odin with the point of a spear. The Swedes
+      burned him, and all wept over his grave-mound.
+    quotes:
+      - text: "Niord died on the bed of sickness, and before he died made himself be marked for Odin with the spear-point. The Swedes burned him, and all wept over his grave-mound."
+        page: 249
+    names: [Niord, Odin, diars]
+    note: >-
+      Odin has himself marked in the same way in chapter 10. Freyr takes the
+      kingdom after him (chapter 12).
+
+silent:
+  - topic: symbols
+    how: "The saga was read whole; nothing is told."
+  - topic: parents
+    how: "The saga was read whole. A sister is mentioned (chapter 4), no father or mother."
+  - topic: birth
+    how: "The saga was read whole; nothing is told."
+  - topic: festivals
+    how: "The saga was read whole. He continues the sacrifices (chapter 11), but no feast is named as his."
+  - topic: appearance
+    how: "The saga was read whole; nothing is told."

@@ -1,0 +1,204 @@
+god: norse/hel
+source: juengere-edda
+harvested: 2026-12-24
+
+search:
+  - how: "node tools/sources/find.ts norse/hel --source juengere-edda --content text: 32 hits (0 sure, 32 to read), all read in context. The name means the goddess and the place of the dead; each note says which"
+  - how: "This file holds only what confirms, corrects or adds to prose-edda, the same work in English, whose file has the full account; a topic without a passage here is not silent for that reason"
+  - how: "Read whole, for five gods at once: Gylfis Betörung 1 to 4, 15 to 17, 22 to 34, 40, 41 and 49 to 53 (scan pages 56–59, 69–73, 78–87, 93, 94, 110–122) and Die Dichtersprache 1, 5 to 16, 22, 33 and 34 (scan pages 124–131, 147–151, 168–173, 184–186); the other chapters by their hits, with the lines around them"
+  - how: "The recognised Fraktur has many errors (long s as 'f', F as 'S', H as 'G', 'Z' or 'd', K as 'B', 'R' or 'P'). Quotes keep them as stored; the forms in `names` are the harvester's reading"
+  - how: "Excluded, never quoted or used: the stanzas translated by Felix Genzmer, here the verses of chapters 4 and 49 that name Hel. Hits in the Strophenverzeichnis (from scan page 282) have no address"
+coverage: full
+unread: ""
+
+passages:
+  # Gylfis Betörung. Hoch, Ebenhoch and Dritt answer Gangleri (King Gylfi).
+  - id: gy3
+    work: gylfaginning
+    passage: "3"
+    volume: juengere-edda
+    pages: [58]
+    topics: [domains]
+    says: >-
+      Bad people come to Hel, and from there to Nebelhel, at the very bottom
+      in the ninth world.
+    quotes:
+      - text: "das ift ganz unten in der neunten Welt"
+        page: 58
+    names: [Hel, Nebelhel]
+    note: "Confirms prose-edda gylfe 3 (g3). The place: 'zur Hel'. 'Nebelhel' translates the name Niflhel."
+
+  - id: gy4
+    work: gylfaginning
+    passage: "4"
+    volume: juengere-edda
+    pages: [59]
+    topics: [domains]
+    says: >-
+      The last of the rivers from the well Hwergelmir in Nebelheim flows
+      quite near the gate of Hel.
+    quotes:
+      - text: "die fließt ganz nahe am Helgatter"
+        page: 59
+    names: [Hwergelmir, Nebelheim]
+    note: "Confirms prose-edda gylfe 4 (g4). The place. The river is Gjöll; the German translates its name here."
+
+  - id: gy34a
+    work: gylfaginning
+    passage: "34"
+    volume: juengere-edda
+    pages: [83, 84]
+    topics: [parents, siblings, birth, domains, myth]
+    story: children-of-loki
+    says: >-
+      Hel is the third child of Loki and the giantess Angrboda, after the
+      Fenris wolf and the Midgard serpent. Odin cast her into Nebelheim and
+      gave her power over nine worlds. She shares out dwellings to those
+      sent to her, people who die of sickness or old age.
+    quotes:
+      - text: "von ihr befam Loki drei Rinder"
+        page: 83
+      - text: "gab ihr Gewalt über neun Welten, daß fie alle die Wohnorte verteilen follte"
+        page: 84
+      - text: "das find die Menſchen, die an Krankheiten oder Als ters fterben"
+        page: 84
+    names: [Angrboda, Loki, Fenriswolf, Midgardschlange, Hel, Odin, Nebelheim]
+    note: "Confirms prose-edda gylfe 34 (g34a, g34b), and names Odin where Anderson has only 'he' (Alfather). The goddess."
+
+  - id: gy34b
+    work: gylfaginning
+    passage: "34"
+    volume: juengere-edda
+    pages: [84]
+    topics: [domains, appearance, other]
+    says: >-
+      Her fences are of wondrous height and her gates mighty. Her hall is
+      Eljudnir, her dish Hunger, her knife Verschmachtung (starving), her
+      servant Ganglass, her maid Ganglaffe, the threshold Fallende Gefahr
+      (falling danger) and the wall hanging Blinkendes Unheil (gleaming
+      harm). She is half blue and half the colour of flesh, easily known,
+      and looks grimly at the ground.
+    quotes:
+      - text: "heißt ihr Saal, Hunger ihre Schüffel"
+        page: 84
+      - text: "Sallende Gefahr die Schwelle, über die man eintritt"
+        page: 84
+      - text: "halb blau, halb fleifhfarben und dadurch leicht Benntlich; fie blickt finfter zu Boden"
+        page: 84
+    names: [Eljudnir, Ganglass, Ganglaffe]
+    note: "Corrects prose-edda gylfe 34 (g34c, g34d) in details: a dish and not a table, a wall hanging and not one of the bed, 'falling danger' and not 'stumbling-block', and she looks at the ground. The bed is stored as 'Sarg' (coffin), where Anderson and Bulfinch have 'Care'; it may be a misreading of the Fraktur, so `says` leaves it out. The page image was not looked at."
+
+  - id: gy49a
+    work: gylfaginning
+    passage: "49"
+    volume: juengere-edda
+    pages: [112, 113, 114]
+    topics: [myth, domains]
+    story: death-of-baldr
+    says: >-
+      Hermod the Bold rode the way to Hel to offer her a ransom for Balder.
+      After nine nights in dark valleys he came to the golden bridge over
+      the Gjöll, kept by the maiden Modgund. The way to Hel leads down and
+      northward. His horse leaped over the gate of Hel without touching it.
+    quotes:
+      - text: "er neun Tlächte® lang durch dunkle, tiefe Täler ritt"
+        page: 113
+      - text: "du fiehft nicht wie ein Toter aus"
+        page: 113
+      - text: "führt hinab und nordwärts"
+        page: 114
+    names: [Hermod, Hel, Balder, Gjöll, Modgund]
+    note: "Confirms prose-edda gylfe 50 and 52 (g50, g52a), except that Hermod is 'der Kühne' and not 'Odin's swain', and that the bridge booms under him rather than shakes. Way and gate belong to the place, the ransom is for the goddess. The sign after 'Tlächte' (Nächte) is a footnote mark."
+
+  - id: gy49b
+    work: gylfaginning
+    passage: "49"
+    volume: juengere-edda
+    pages: [114]
+    topics: [myth, domains]
+    story: death-of-baldr
+    says: >-
+      Hel said that it should depend on whether Balder was as much loved as
+      was told. If all things in the world, living and dead, wept for him,
+      he should go home to the Aesir; if anyone refused, he should stay with
+      Hel. The Aesir then sent messengers to all the world to have him wept
+      out of Hel.
+    quotes:
+      - text: "alle Dinge in der Welt, lebendige und tote, ibn beweinen"
+        page: 114
+      - text: "dagegen bei Hel bleiben, wenn jemand fih weigert und nicht weinen will"
+        page: 114
+    names: [Hel, Balder]
+    note: "Confirms prose-edda gylfe 52 and 53 (g52b, g53). The goddess speaks, and names herself; 'aus der Hel geweint' (wept out of Hel) is the place, where Anderson has 'out of Hel's power'."
+
+  - id: gy51
+    work: gylfaginning
+    passage: "51"
+    volume: juengere-edda
+    pages: [118]
+    topics: [myth]
+    story: ragnarok
+    says: >-
+      At Ragnarök all who live in Hel follow Loki to the battle.
+    quotes:
+      - text: "während dem Lofi alle Helbewohner folgen"
+        page: 118
+    names: [Loki, Hel]
+    note: "Corrects prose-edda gylfe 55 (g55), which has 'all the friends of Hel'. The place. The goddess is not said to come."
+
+  # Die Dichtersprache
+  - id: sk5
+    work: skaldskaparmal
+    passage: "5"
+    volume: juengere-edda
+    pages: [147]
+    topics: [domains]
+    says: >-
+      Among the names for Balder in poetry is 'dweller in Hel'.
+    quotes:
+      - text: "Helbewohner, Tränengott"
+        page: 147
+    names: [Balder, Hel]
+    note: "Not in prose-edda: Anderson's Extracts leave this chapter out. The place. Höd has the same name in chapter 13 (scan page 150)."
+
+  - id: sk16
+    work: skaldskaparmal
+    passage: "16"
+    volume: juengere-edda
+    pages: [150]
+    topics: [parents, siblings]
+    says: >-
+      Loki is called the father of the Fenris wolf, of the Midgard serpent
+      and of Hel.
+    quotes:
+      - text: "und des Joͤrmungand, das ift die Midgardfchlange, der"
+        page: 150
+    names: [Loki, Hel, Fenriswolf, Midgardschlange]
+    note: "Not in prose-edda: Anderson's Extracts leave this chapter out. The goddess. The stored text prints her name, the next word after the quote, as 'del'."
+
+  - id: sk49
+    work: skaldskaparmal
+    passage: "49"
+    volume: juengere-edda
+    pages: [228]
+    topics: [names, siblings]
+    says: >-
+      In a verse on the battle of Högni and Hedin the dead are the guests of
+      'the wolf's sister'.
+    quotes:
+      - text: "„Wolfsfchwefter“? Bäfte"
+        page: 228
+    names: [Wolfsschwester]
+    note: "Not in prose-edda. Stanza 228. The verse does not name her: that she is Hel, sister of the Fenris wolf, is said by the translator's footnote. The '?' is a footnote mark. The goddess."
+
+silent:
+  - topic: symbols
+    how: "No animal, plant or object is called her sign."
+  - topic: consorts
+    how: "None is named."
+  - topic: children
+    how: "None is named."
+  - topic: worship
+    how: "No temple, sacrifice or prayer is hers."
+  - topic: festivals
+    how: "No feast or date is named."

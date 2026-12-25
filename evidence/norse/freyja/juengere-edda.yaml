@@ -1,0 +1,133 @@
+god: norse/freyja
+source: juengere-edda
+harvested: 2026-12-24
+
+search:
+  - how: "node tools/sources/find.ts norse/freyja --source juengere-edda --content text: 62 hits (54 sure, 8 to read), all read in context"
+  - how: "The 8 hits to read are 'Syr' and 'Gefn': on scan pages 87 and 191 names of Freyja; on 169, 172 and 240 part of paraphrases for other women"
+  - how: "This file holds only what confirms, corrects or adds to prose-edda, the same work in English, whose file has the full account; a topic without a passage here is not silent for that reason"
+  - how: "Read whole, for eight gods at once: Gylfis Betörung 9, 15 and 20 to 54 (scan pages 64, 70, 71, 76–123) and Die Dichtersprache 1 to 22, 32 to 35, 37 and 39 (scan pages 124–173, 184–193); the other chapters by their hits, with the lines around them"
+  - how: "The recognised Fraktur has many errors (long s as 'f', F as 'S', K as 'B', 'R' or 'P', G as 'B'). Quotes keep them as stored; the forms in `names` are the harvester's reading"
+  - how: "Excluded, never quoted or used: the stanzas translated by Felix Genzmer. Hits in the Strophenverzeichnis (from scan page 282) are paraphrases for warriors and women and have no address"
+coverage: full
+unread: ""
+
+passages:
+  # Gylfis Betörung. Hoch, Ebenhoch and Dritt answer Gangleri (King Gylfi).
+  - id: gy24
+    work: gylfaginning
+    passage: "24"
+    volume: juengere-edda
+    pages: [80]
+    topics: [parents, siblings, domains, worship]
+    says: >-
+      Later Njörd in Noatun had two children, a son Frey and a daughter
+      Freyja. Frey rules rain and sunshine and so the growth of the
+      earth, and is called on for harvest and peace. Freyja is the most
+      famous of the goddesses; it is good for lovers to call on her.
+    quotes:
+      - text: "Später befam Yijörd in Noatun zwei Rinder, das eine hieß Srey, die Tochter Freyja"
+        page: 80
+      - text: "Liebende tun gut, fie anzurufen"
+        page: 80
+    names: [Njörd, Noatun, Frey, Freyja]
+    note: "Confirms prose-edda gylfe 24. 'Srey' is a misreading of 'Frey'."
+
+  - id: gy35
+    work: gylfaginning
+    passage: "35"
+    volume: juengere-edda
+    pages: [87]
+    topics: [consorts, children, names, symbols, myth]
+    story: freyja-and-od
+    says: >-
+      Frigg is the foremost of the goddesses; her dwelling Fensalir is
+      very stately. Freyja is the most honoured after Frigg. She became
+      the wife of Od, and their daughter is Hnoss. Od went far away, and
+      Freyja weeps for him; her tears are red gold. She was the owner of
+      the Brisingamen.
+    quotes:
+      - text: "Die vornehmfte ift Srigg."
+        page: 87
+      - text: "Od wanderte in weite Serne, und Sreyja weint ihm nach, ihre Tränen find rotes Bold."
+        page: 87
+      - text: "Sie war die Befigerin des Brifingamen und heißt auch Wanen⸗Dis."
+        page: 87
+    names:
+      [
+        Frigg,
+        Fensalir,
+        Freyja,
+        Od,
+        Hnoss,
+        Mardöll,
+        Hörn,
+        Gefn,
+        Syr,
+        Brisingamen,
+      ]
+    note: "Confirms prose-edda gylfe 36 (g36a, g36b). 'Syr' is translated 'Sau' (sow) in brackets."
+
+  # Die Dichtersprache
+  - id: sk8
+    work: skaldskaparmal
+    passage: "8"
+    volume: juengere-edda
+    pages: [149]
+    topics: [symbols, myth]
+    story: heimdall-and-loki
+    says: >-
+      Heimdall is called Loki's enemy and the seeker of Freyja's
+      necklace. He went to the Waga skerry and the Singa stone when he
+      contended with Loki for the necklace of the Brisings. In Ulf
+      Uggason's Hausdrapa both were in the shape of seals.
+    quotes:
+      - text: "als er den Aandel mit Loßi hatte um das Brifingenhalsband"
+        page: 149
+      - text: "daß fie (Heimdall und Loki) in Seehundsgeftalt waren"
+        page: 149
+    names: [Heimdall, Loki, Freyja]
+    note: "Not in prose-edda: Anderson's Extracts leave this chapter out. Freyja does not act; it is her necklace."
+
+  - id: sk20
+    work: skaldskaparmal
+    passage: "20"
+    volume: juengere-edda
+    pages: [168]
+    topics: [parents, siblings, consorts, children, names, domains, symbols]
+    says: >-
+      Freyja is called Njörd's daughter, Freyr's sister, Od's wife,
+      mother of Hnoss, owner of fallen warriors, of Sessrumnir, of the
+      cats and of the Brising necklace; goddess of the Wanes, the
+      goddess beautiful in tears, goddess of love affairs.
+    quotes:
+      - text: "Ods Weib, Mutter der Bnoß"
+        page: 168
+      - text: "Woanendis, die tränenfchöne Göttin, Göttin der Liebfchaften"
+        page: 168
+    names: [Freyja, Njörd, Freyr, Od, Hnoss, Sessrumnir]
+    note: "Not in prose-edda: Anderson's Extracts leave this chapter out. 'Bnoß' is a misreading of 'Hnoß'."
+
+  - id: sk37
+    work: skaldskaparmal
+    passage: "37"
+    volume: juengere-edda
+    pages: [189, 190, 191]
+    topics: [names, symbols, consorts, children]
+    says: >-
+      Gold is called Freyja's tears. The poet Einar Skulason also
+      paraphrases her as mother of Hnoss, as Od's wife, as sister of
+      Freyr, as Njörd's daughter, as Gefn and as bride of the Wanes.
+    quotes:
+      - text: "Sreyjas Tränen"
+        page: 189
+      - text: "Hier heißt fie Gefn und Wanenbraut."
+        page: 191
+    names: [Freyja, Hnoss, Od, Freyr, Njörd, Gefn, Mardöll]
+    note: "Not in prose-edda, except the bare name 'Freyja's tears' for gold (p187a)."
+
+silent:
+  - topic: birth
+    how: "No passage tells of the birth or childhood."
+  - topic: festivals
+    how: "No passage names a feast held for the god or a date."

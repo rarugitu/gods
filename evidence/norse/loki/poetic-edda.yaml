@@ -1,0 +1,738 @@
+god: norse/loki
+source: poetic-edda
+harvested: 2026-12-24
+
+search:
+  - how: >-
+      node tools/sources/find.ts norse/loki --source poetic-edda --content text:
+      195 hits (188 sure, 7 to read), all read in context. Many stand in
+      Bellows's introductory notes and footnotes; his words are in
+      edition-notes.yaml.
+  - how: >-
+      Scan pages 41–67, 107–109, 117–242, 257–291 and 399–404 were read whole
+      (Voluspo, the end of the Vafthruthnismol, Grimnismol to Baldrs Draumar,
+      Hyndluljoth, Svipdagsmol and the story of Andvari in the Reginsmol), so
+      that places where Loki is only "he" or a by-name were seen too.
+  - how: >-
+      The rest of the Hovamol and of the Vafthruthnismol, the Rigsthula and the
+      other poems about heroes were searched, not read: Loki, Lopt, Lægjarn,
+      Lothur, Byleist, Laufey, Sigyn, Farbauti, Angrbotha, Fenrir,
+      Mithgarthsorm. The only hits there are footnotes (scan pages 345, 459,
+      535).
+  - how: >-
+      Of the 7 hits to read, Lothur (scan pages 48 and 49) is kept with its
+      doubt (vo17); Utgartha-Loki is a giant of Snorri's story, not the god, and
+      stands in footnotes only.
+  - how: >-
+      Passing mentions left out: baldrs-draumar 9 and other stanzas on Baldr in
+      which only the footnote sees Loki; voluspo 39–41, 44 and 47 on the wolf,
+      where the poem does not name his father; thrymskvitha 11, 23 and 25.
+coverage: full
+unread: ""
+
+passages:
+  - id: vo17
+    work: voluspo
+    passage: "17–18"
+    volume: poetic-edda
+    pages: [48]
+    topics: [myth, names]
+    story: first-humans
+    says: >-
+      Three gods, mighty and gracious, come from the home of the gods and find
+      Ask and Embla on the land, empty of might. Othin gives them soul, Hönir
+      sense, and Lothur heat and goodly hue.
+    quotes:
+      - text: "Then from the throng did three come forth, From the home of the gods, the mighty and gracious"
+        page: 48
+      - text: "Heat gave Lothur"
+        page: 48
+    names: ["Othin", "Hönir", "Lothur", "Ask", "Embla"]
+    note: >-
+      Speaker: a wise-woman (she does not name herself), to Othin (voluspo 28:
+      "Othin, I know where thine eye is hidden"). No stanza says that Lothur
+      is Loki. The footnote has only "apparently an older name for Loki"
+      (edition-notes be-p9): too weak for a plain statement. The stanza stands
+      in broken half-lines in the stored text.
+
+  - id: vo35
+    work: voluspo
+    passage: "35"
+    volume: poetic-edda
+    pages: [55, 56]
+    topics: [myth, consorts, appearance, variant]
+    story: binding-of-loki
+    says: >-
+      The wise-woman saw one bound in the wet woods, a lover of ill and like
+      to Loki. By his side sits Sigyn, and she is not glad to see her mate.
+    quotes:
+      - text: "One did I see in the wet woods bound, A lover of ill, and to Loki like ;"
+        page: 55
+      - text: "By his side does Sigyn sit, nor is glad To see her mate"
+        page: 56
+    names: ["Loki", "Sigyn"]
+    note: >-
+      Speaker: a wise-woman (she does not name herself), to Othin (voluspo 28:
+      "Othin, I know where thine eye is hidden"). It comes straight after the
+      death of Baldr (stanzas 32–34), without a word that joins the two.
+      Disagrees with lo65p, the prose after the Lokasenna, which puts the
+      binding after the insults at Ægir's feast. The other manuscript has two
+      lines instead in which Vali gnaws his brother and Loki is bound with the
+      bowels (edition-notes be-p16).
+
+  - id: vo51
+    work: voluspo
+    passage: "51"
+    volume: poetic-edda
+    pages: [62]
+    topics: [myth, names, siblings]
+    story: ragnarok
+    says: >-
+      From the north a ship sails over the sea with the people of Hel, and
+      Loki stands at the helm. Wild men follow the wolf, and with them goes
+      the brother of Byleist.
+    quotes:
+      - text: "O’er the sea from the north there sails a ship With the people of Hel, at the helm stands Loki ;"
+        page: 62
+      - text: "After the wolf do wild men follow, And with them the brother of Byleist goes."
+        page: 62
+    names: ["Loki", "brother of Byleist", "Hel"]
+    note: >-
+      Speaker: a wise-woman (she does not name herself), to Othin (voluspo 28:
+      "Othin, I know where thine eye is hidden"). That the brother of Byleist
+      is Loki is in the footnote; hyndluljoth 42 uses the same phrase of the
+      father of the wolf. "North" and "people of Hel" are the editor's
+      changes: the manuscripts have "east" and "people of Muspell"
+      (edition-notes be-p22).
+
+  - id: ba14
+    work: baldrs-draumar
+    passage: "14"
+    volume: poetic-edda
+    pages: [239, 240]
+    topics: [myth]
+    story: ragnarok
+    says: >-
+      The wise-woman sends Othin home: no one shall seek her again until Loki
+      wanders loose from his bonds and the destroyers come to the last strife.
+    quotes:
+      - text: "For no one of men shall seek me more"
+        page: 239
+      - text: "Till Loki wanders loose from his bonds, And to the last strife the destroyers come."
+        page: 240
+    names: ["Loki", "Othin"]
+    note: >-
+      Speaker: the wise-woman whom Othin has raised, to Othin.
+
+  - id: lo1a
+    work: lokasenna
+    passage: "1"
+    volume: poetic-edda
+    pages: [191, 192, 193]
+    topics: [myth]
+    story: lokis-insults
+    says: >-
+      The gods and elves feast with Ægir, and Loki is there. The guests praise
+      Ægir's serving-men, Fimafeng and Eldir. Loki cannot bear that and slays
+      Fimafeng. The gods shake their shields, howl at him and drive him away
+      to the forest.
+    quotes:
+      - text: "Loki was there"
+        page: 192
+      - text: "Loki might not endure that, and he slew Fimafeng. Then the gods shook their shields and howled at Loki and drove him away to the forest"
+        page: 193
+    names: ["Loki", "Fimafeng", "Eldir", "Ægir"]
+    note: >-
+      Prose of the compiler, not a stanza; the passage index gives it to the
+      stanza next to it.
+
+  - id: lo1b
+    work: lokasenna
+    passage: "1–5"
+    volume: poetic-edda
+    pages: [193, 194]
+    topics: [myth]
+    story: lokis-insults
+    says: >-
+      Loki turns back and meets Eldir outside, who tells him that the gods and
+      elves within talk of their weapons and that none of them will speak a
+      friendly word of him. Loki means to go in, to bring bale and hatred to
+      the gods and to mix their mead with venom.
+    quotes:
+      - text: "From the gods and elves who are gathered here No friend in words shalt thou find."
+        page: 193
+      - text: "Bale and hatred I bring to the gods, And their mead with venom I mix."
+        page: 194
+    names: ["Loki", "Eldir", "Ægir"]
+    note: >-
+      Speakers: Eldir to Loki, then Loki to Eldir.
+
+  - id: lo6
+    work: lokasenna
+    passage: "6–10"
+    volume: poetic-edda
+    pages: [194, 195, 196]
+    topics: [myth, names, children]
+    story: lokis-insults
+    says: >-
+      All fall silent when Loki enters. He says that he, Lopt, comes thirsty
+      from a long journey and asks for mead and a seat. Bragi refuses. Loki
+      reminds Othin that in olden days they mixed their blood and that Othin
+      promised to pour no ale unless it was brought for both. Othin bids
+      Vithar find a seat for the wolf's father, lest Loki speak evil in Ægir's
+      hall.
+    quotes:
+      - text: "Thirsty I come into this thine hall, I, Lopt, from a journey long"
+        page: 194
+      - text: "Remember, Othin, in olden days That we both our blood have mixed ; Then didst thou promise no ale to pour, Unless it were brought for us both."
+        page: 195
+      - text: "Stand forth then, Vithar, and let the wolf’s father Find a seat at our feast ;"
+        page: 195
+    names: ["Loki", "Lopt", "the wolf's father", "Othin", "Vithar", "Bragi"]
+    note: >-
+      Speakers: Loki (twice), Othin to Vithar. The wolf is Fenrir: hyndluljoth
+      42 has "The wolf did Loki with Angrbotha win". No other poem tells of
+      the oath of blood (footnote).
+
+  - id: lo11
+    work: lokasenna
+    passage: "11–18"
+    volume: poetic-edda
+    pages: [196, 197, 198]
+    topics: [myth, other]
+    story: lokis-insults
+    says: >-
+      Loki greets all gods but Bragi. Bragi offers him a horse, a sword and a
+      ring to keep the peace; Loki calls him the least brave of all, bold only
+      in his seat. Ithun asks her husband to think of Loki's kinship, for he
+      was chosen as a wish-son. Loki calls her the most lustful of women, who
+      laid her arms about her brother's slayer.
+    quotes:
+      - text: "Of the gods and elves here together met Least brave in battle art thou"
+        page: 196
+      - text: "Well, prithee, Bragi, his kinship weigh, Since chosen as wish-son he was ;"
+        page: 197
+    names: ["Loki", "Bragi", "Ithun"]
+    note: >-
+      Speakers: Loki to Bragi; Ithun to Bragi. A wish-son is an adopted son
+      (footnote). The stanza does not say who adopted him; the footnote says
+      Othin.
+
+  - id: lo19
+    work: lokasenna
+    passage: "19–24"
+    volume: poetic-edda
+    pages: [198, 199, 200]
+    topics: [myth, children]
+    story: lokis-insults
+    says: >-
+      Gefjun says that Loki is famed for his foul mockery and hates the
+      dwellers in heaven. Loki taunts her and then Othin, who often gave
+      victory to the baser man. Othin answers that Loki was eight winters
+      under the earth, milking cows as a maid, and bore babes there; that was
+      unmanly. Loki says the same of Othin, who worked charms in Samsey like a
+      witch.
+    quotes:
+      - text: "Loki is famed for his mockery foul, And the dwellers in heaven he hates."
+        page: 198
+      - text: "Winters eight wast thou under the earth, Milking the cows as a maid, (Ay, and babes didst thou bear; Unmanly thy soul must seem.)"
+        page: 199
+    names: ["Loki", "Gefjun", "Othin"]
+    note: >-
+      Speakers: Gefjun to the gods; Othin to Loki, as an insult. No other text
+      tells of the eight winters (footnote). Bellows says that lines 3–4 of
+      stanza 19 "are puzzling, and have been freely emended".
+
+  - id: lo25
+    work: lokasenna
+    passage: "25–26"
+    volume: poetic-edda
+    pages: [200]
+    topics: [myth]
+    story: lokis-insults
+    says: >-
+      Frigg asks that the deeds that Othin and Loki did of old should not be
+      spoken of among men. Loki calls her lustful and says that Vili and Ve
+      have lain in her bosom.
+    quotes:
+      - text: "Of the deeds ye two of old have done Ye should make no speech among men;"
+        page: 200
+    names: ["Frigg", "Loki", "Vili", "Ve"]
+    note: >-
+      Speaker of the quote: Frigg, to Othin and Loki.
+
+  - id: lo27
+    work: lokasenna
+    passage: "27–28"
+    volume: poetic-edda
+    pages: [201]
+    topics: [myth]
+    story: death-of-baldr
+    says: >-
+      Frigg says that Loki would not leave the hall without a fight if she had
+      a son like Baldr by her now. Loki answers that it is his fault that she
+      no more sees Baldr ride home to the hall.
+    quotes:
+      - text: "Mine is the blame that Baldr no more Thou seest ride home to the hall."
+        page: 201
+    names: ["Loki", "Baldr", "Frigg"]
+    note: >-
+      Speaker: Loki, to Frigg. The clearest words in the poems on his share in
+      Baldr's death. How he brought it about no poem says: voluspo 32–33 and
+      baldrs-draumar 9 name only Hoth and the mistletoe or the branch. The
+      story stands in the Prose Edda.
+
+  - id: lo29
+    work: lokasenna
+    passage: "29–36"
+    volume: poetic-edda
+    pages: [201, 202, 203]
+    topics: [myth, children]
+    story: lokis-insults
+    says: >-
+      Freyja calls Loki mad for making known the wrong and shame he has
+      wrought. He tells her that each of the gods and elves in the hall has
+      been her lover, and that the gods caught her in her brother's arms.
+      Njorth calls Loki a womanish god who has borne babes; Loki mocks him as
+      a hostage who had his son with his sister.
+    quotes:
+      - text: "Mad art thou, Loki, that known thou makest The wrong and shame thou hast wrought;"
+        page: 201
+      - text: "But a wonder it is that this womanish god Comes hither, though babes he has borne."
+        page: 202
+    names: ["Loki", "Freyja", "Njorth"]
+    note: >-
+      Speakers: Freyja and Njorth, to Loki. Njorth calls him a god.
+
+  - id: lo37
+    work: lokasenna
+    passage: "37–42"
+    volume: poetic-edda
+    pages: [203, 204, 205]
+    topics: [myth, children]
+    story: lokis-insults
+    says: >-
+      Tyr praises Freyr. Loki tells Tyr how Fenrir tore off his right hand,
+      and that Tyr's wife had a son with him. Freyr threatens that Loki, the
+      forger of ill, shall soon be bound like the wolf at the mouth of the
+      river. Loki answers that Freyr sold his sword for the daughter of Gymir
+      and shall stand weaponless when Muspell's sons ride.
+    quotes:
+      - text: "for a son with me Thy wife once chanced to win; Not a penny, methinks, wast thou paid for the wrong"
+        page: 204
+      - text: "Thou too shalt soon, if thy tongue is not stilled, Be fettered, thou forger of ill."
+        page: 205
+    names: ["Loki", "Tyr", "Fenrir", "Freyr"]
+    note: >-
+      Speakers: Loki to Tyr; Freyr to Loki. Neither Tyr's wife nor the son is
+      known from anywhere else (footnote).
+
+  - id: lo43
+    work: lokasenna
+    passage: "43–48"
+    volume: poetic-edda
+    pages: [205, 206, 207]
+    topics: [myth]
+    story: lokis-insults
+    says: >-
+      Byggvir, Freyr's servant, would like to crush the croaker of ill; Loki
+      mocks him as a little creature that snaps about. Heimdall says that Loki
+      is drunk and does not mind his tongue. Loki answers that Heimdall must
+      for ever stand with a stiff back and watch as warder of heaven.
+    quotes:
+      - text: "Drunk art thou, Loki, and mad are thy deeds, Why, Loki, leavst thou this not?"
+        page: 206
+    names: ["Loki", "Byggvir", "Heimdall"]
+    note: >-
+      Speaker of the quote: Heimdall, to Loki. That Byggvir serves Freyr is in
+      the prose before stanza 1.
+
+  - id: lo49
+    work: lokasenna
+    passage: "49–50"
+    volume: poetic-edda
+    pages: [207, 208]
+    topics: [myth, children, variant]
+    story: binding-of-loki
+    says: >-
+      Skathi foretells that Loki will not flourish his tail in freedom much
+      longer: the gods will bind him on the rocks with bowels torn from his
+      frost-cold son. Loki answers that he was first and last at the deadly
+      fight where they caught Thjazi.
+    quotes:
+      - text: "On the rocks the gods bind thee with bowels torn Forth from thy frost-cold son."
+        page: 207
+      - text: "I was first and last at the deadly fight There where Thjazi we caught."
+        page: 208
+    names: ["Loki", "Skathi", "Thjazi"]
+    note: >-
+      Speakers: Skathi and Loki. The son is not named here; the prose after
+      stanza 65 calls him Vali (lo65p). Thjazi is Skathi's father (hyndluljoth
+      32). Disagrees with harbarthsljoth 19, where Thor says that he felled
+      Thjazi (evidence/norse/thor/poetic-edda.yaml, ha19).
+
+  - id: lo51
+    work: lokasenna
+    passage: "51–52"
+    volume: poetic-edda
+    pages: [208]
+    topics: [myth, parents, names]
+    story: lokis-insults
+    says: >-
+      Skathi says that from her dwellings shall ever come cold counsel for
+      Loki, if he had such a part in Thjazi's end. Loki, Laufey's son, answers
+      that she spoke more kindly when she bade him to her bed.
+    quotes:
+      - text: "From my dwellings and fields shall ever come forth A counsel cold for thee."
+        page: 208
+      - text: "More lightly thou spakest with Laufey’s son, When thou badst me come to thy bed ;"
+        page: 208
+    names: ["Laufey's son", "Skathi", "Thjazi"]
+    note: >-
+      Speakers: Skathi and Loki. Laufey is his mother by the footnote; the
+      poems only say "son of Laufey". No other text knows of the affair
+      (footnote).
+
+  - id: lo53
+    work: lokasenna
+    passage: "53–56"
+    volume: poetic-edda
+    pages: [208, 209]
+    topics: [myth]
+    story: lokis-insults
+    says: >-
+      Sif pours Loki old mead in a crystal cup and says that he knows her,
+      alone of the gods, to be blameless. He says that he knows a man who had
+      her from Hlorrithi's arms. Beyla hears the mountains shake: Hlorrithi is
+      coming, who will silence the slanderer. Loki calls Beyla steeped in sin.
+    quotes:
+      - text: "Then Si-f came forward and poured mead for Loki in a crystal cup"
+        page: 208
+      - text: "He will silence the man who is slandering here Together both gods and men."
+        page: 209
+    names: ["Sif", "Loki", "Hlorrithi", "Beyla"]
+    note: >-
+      Prose, then speech: the second quote is Beyla's. "Si-f" is the
+      recognised text for Sif.
+
+  - id: lo57
+    work: lokasenna
+    passage: "57–65"
+    volume: poetic-edda
+    pages: [209, 210, 211, 212]
+    topics: [myth]
+    story: lokis-insults
+    says: >-
+      Thor comes and threatens four times to silence Loki with his hammer.
+      Loki mocks him with the fight against the wolf, the glove and Skrymir's
+      wallet. In the end he leaves, for Thor alone, and curses Ægir: he shall
+      hold no more such feasts, and flames shall play over all he has.
+    quotes:
+      - text: "A long time still do I think to live, Though thou threatenest thus with thy hammer;"
+        page: 211
+      - text: "I have said to the gods and the sons of the gods The things that whetted my thoughts ; But before thee alone do I now go forth"
+        page: 212
+      - text: "Such feasts shalt thou make no more ; O’er all that thou hast which is here within Shall play the flickering flames"
+        page: 212
+    names: ["Loki", "Thor", "Skrymir", "Ægir"]
+    note: >-
+      Speaker of the quotes: Loki, to Thor and then to Ægir.
+
+  - id: lo65p
+    work: lokasenna
+    passage: "65"
+    volume: poetic-edda
+    pages: [212]
+    topics: [myth, consorts, children, symbols, variant]
+    story: binding-of-loki
+    says: >-
+      After that Loki hides as a salmon in Franang's waterfall, where the gods
+      take him. He is bound with the bowels of his son Vali, and his son Narfi
+      is changed to a wolf. Skathi fastens a poison-snake over his face.
+      Sigyn, his wife, holds a shell under the poison, but when she carries
+      the full shell away the poison drops on him, and he struggles so hard
+      that the whole earth shakes; that is now called an earthquake.
+    quotes:
+      - text: "Loki hid himself in Franang’s waterfall in the guise of a salmon, and there the gods took him. He was bound with the bowels of his son Vali, but his son Narfi was changed to a wolf."
+        page: 212
+      - text: "Sigyn, Loki’s wife, sat there and held a shell under the poison"
+        page: 212
+      - text: "Then he struggled so hard that the whole earth shook therewith ; and now that is called an earthquake."
+        page: 212
+    names: ["Loki", "Vali", "Narfi", "Skathi", "Sigyn", "Franang"]
+    note: >-
+      Prose of the compiler, not a stanza; the passage index gives it to the
+      stanza next to it. Disagrees twice. The place in the story: here after
+      the insults, in voluspo 35 after Baldr's death; Bellows holds Snorri's
+      order, after Baldr, for the right one (edition-notes be-p172). The sons:
+      here Vali is torn and Narfi becomes the wolf; in the other manuscript of
+      voluspo 35 and in Snorri Vali is the wolf (edition-notes be-p16,
+      be-p167). This Vali is not Othin's son Vali.
+
+  - id: hy38
+    work: hymiskvitha
+    passage: "37–38"
+    volume: poetic-edda
+    pages: [189]
+    topics: [myth]
+    story: thor-and-hymir
+    says: >-
+      On the way home with the kettle one of Hlorrithi's goats lies half-dead
+      on the ground, lame in the leg. The evil Loki had done it.
+    quotes:
+      - text: "In his leg the pole-horse there was lame ; The deed the evil Loki had done."
+        page: 189
+    names: ["Loki", "Hlorrithi"]
+    note: >-
+      Narrative stanzas: the poet tells it. Bellows notes that Snorri does not
+      blame Loki for the goat (edition-notes be-p149 in the folder of
+      norse/thor).
+
+  - id: th2
+    work: thrymskvitha
+    passage: "2–4"
+    volume: poetic-edda
+    pages: [215]
+    topics: [myth, symbols]
+    story: theft-of-thors-hammer
+    says: >-
+      Thor tells Loki first that the hammer is stolen. They go to Freyja, who
+      would lend her feather-dress though it were of silver or gold. Loki
+      flies in it, and it whirrs, until he reaches the realm of the giants.
+    quotes:
+      - text: "Harken, Loki, and heed my words"
+        page: 215
+      - text: "Then Loki flew, and the feather-dress whirred, Till he left behind him the home of the gods, And reached at last the realm of the giants."
+        page: 215
+    names: ["Loki", "Thor", "Freyja"]
+    note: >-
+      Narrative stanzas: the poet tells it. The first quote is Thor's. The
+      dress is Freyja's, not Loki's.
+
+  - id: th5
+    work: thrymskvitha
+    passage: "5–10"
+    volume: poetic-edda
+    pages: [216, 217]
+    topics: [myth]
+    story: theft-of-thors-hammer
+    says: >-
+      Thrym asks Loki why he comes alone to the giants' land. Loki asks
+      whether he has hidden Hlorrithi's hammer. Thrym has, and will give it
+      back only for Freyja as his wife. Loki flies home and tells Thor.
+    quotes:
+      - text: "Then Loki flew. and the feather-dress whirred"
+        page: 216
+      - text: "Trouble I have, and tidings as well: Thrym, king of the giants, keeps thy hammer, And back again shall no man bring it If Freyja he wins not to be his wife."
+        page: 217
+    names: ["Loki", "Thrym", "Freyja", "Hlorrithi", "Thor"]
+    note: >-
+      Narrative stanzas: the poet tells it. The second quote is Loki's, to
+      Thor.
+
+  - id: th17
+    work: thrymskvitha
+    passage: "17–20"
+    volume: poetic-edda
+    pages: [218, 219]
+    topics: [myth, parents, names]
+    story: theft-of-thors-hammer
+    says: >-
+      Thor does not want to wear the bridal veil. Loki, the son of Laufey,
+      bids him be silent: the giants will live in Asgarth if the hammer does
+      not come home. When Thor is dressed as the bride, Loki offers to go with
+      him as his maid-servant.
+    quotes:
+      - text: "Then Loki spake, the son of Laufey: “Be silent, Thor, and speak not thus;"
+        page: 218
+      - text: "As thy maid-servant thither I go with thee ; We two shall haste to the giants’ home."
+        page: 219
+    names: ["Loki", "the son of Laufey", "Thor", "Asgarth"]
+    note: >-
+      Narrative stanzas: the poet tells it. The second quote is Loki's, to
+      Thor.
+
+  - id: th26
+    work: thrymskvitha
+    passage: "26–28"
+    volume: poetic-edda
+    pages: [220, 221]
+    topics: [myth]
+    story: theft-of-thors-hammer
+    says: >-
+      The wise serving-maid has an answer for the giant's every doubt: Freyja
+      has eaten nothing and has not slept for eight nights, so hot was her
+      longing for Jotunheim.
+    quotes:
+      - text: "Hard by there sat the serving-maid wise, So well she answered the giant’s words: “From food has Freyja eight nights fasted"
+        page: 220
+    names: ["the serving-maid", "Freyja", "Jotunheim"]
+    note: >-
+      Narrative stanzas: the poet tells it. The maid is Loki: in stanza 20 he
+      says that he goes as Thor's maid-servant. These stanzas do not name him.
+
+  - id: hn42
+    work: hyndluljoth
+    passage: "42"
+    volume: poetic-edda
+    pages: [270]
+    topics: [myth, children, consorts, names]
+    story: children-of-loki
+    says: >-
+      Loki begot the wolf with Angrbotha, and he bore Sleipnir to Svathilfari.
+      The worst of all marvels was the one that sprang from the brother of
+      Byleist.
+    quotes:
+      - text: "The wolf did Loki with Angrbotha win, And Sleipnir bore he to Svathilfari ; The worst of marvels seemed the one That sprang from the brother of Byleist then."
+        page: 270
+    names: ["Loki", "Angrbotha", "Sleipnir", "Svathilfari", "brother of Byleist"]
+    note: >-
+      Speaker: Hyndla, a giantess, to Freyja. From the part that Bellows calls
+      a fragment of "The Short Voluspo". The wolf is Fenrir and the worst
+      marvel "doubtless" Mithgarthsorm (footnote); neither name is printed in
+      the stanza. That Svathilfari is a stallion and Loki was a mare is in the
+      footnote too. No stanza read calls Hel his daughter.
+
+  - id: hn43
+    work: hyndluljoth
+    passage: "43"
+    volume: poetic-edda
+    pages: [271]
+    topics: [myth, names, children]
+    story: children-of-loki
+    says: >-
+      Loki ate a woman's heart that lay half-cooked in the embers. From the
+      woman Lopt was soon with child, and from that came all the monsters
+      among men.
+    quotes:
+      - text: "A heart ate Loki, — in the embers it lay, And half-cooked found he the woman’s heart; — With child from the woman Lopt soon was, And thence among men came the monsters all."
+        page: 271
+    names: ["Loki", "Lopt"]
+    note: >-
+      Speaker: Hyndla, a giantess, to Freyja. From the part that Bellows calls
+      a fragment of "The Short Voluspo". Nothing more is known of the story
+      (footnote).
+
+  - id: re1
+    work: reginsmol
+    passage: "1"
+    volume: poetic-edda
+    pages: [400, 401]
+    topics: [myth]
+    story: andvaris-gold
+    says: >-
+      Othin, Hönir and Loki come to Andvari's waterfall. Loki throws a stone
+      and kills an otter that sits with a salmon on the bank: it is Otr,
+      brother of Regin and son of Hreithmar. That evening Hreithmar and his
+      sons seize the gods and demand as ransom the skin filled and covered
+      with gold. Loki is sent for the gold. He gets the net of Ron and catches
+      Andvari, who lives in the fall as a pike.
+    quotes:
+      - text: "Loki threw a stone at him and killed him"
+        page: 400
+      - text: "Then they sent Loki to get the gold; he went to Ron and got her net, and went then to Andvari’s fall and cast the net in front of the pike, and the pike leaped into the net."
+        page: 401
+    names: ["Loki", "Othin", "Hönir", "Andvari", "Otr", "Hreithmar", "Ron", "Regin"]
+    note: >-
+      Prose of the compiler, not a stanza; the passage index gives it to the
+      stanza next to it. It is told by Regin to Sigurth.
+
+  - id: re4
+    work: reginsmol
+    passage: "1–5"
+    volume: poetic-edda
+    pages: [401, 402, 403]
+    topics: [myth]
+    story: andvaris-gold
+    says: >-
+      Loki bids the fish ransom its head with gold. Andvari brings out all his
+      gold but holds back one ring, and Loki takes that too. From his rocky
+      hole the dwarf says that the gold shall bring death to two brothers and
+      evil to eight heroes, and that no one shall have joy of his wealth.
+    quotes:
+      - text: "If thy head thou wouldst from hell redeem, Find me the water’s flame."
+        page: 401
+      - text: "he held back one ring, and Loki took this from him."
+        page: 403
+      - text: "Now shall the gold that Gust once had Bring their death to brothers twain, And evil be for heroes eight ;"
+        page: 403
+    names: ["Loki", "Andvari", "Gust"]
+    note: >-
+      Speakers: Loki to Andvari; Andvari. "The water's flame" is gold
+      (footnote). Stanza 5 seems to come from another source (footnote).
+
+  - id: re6
+    work: reginsmol
+    passage: "6–8"
+    volume: poetic-edda
+    pages: [403, 404]
+    topics: [myth]
+    story: andvaris-gold
+    says: >-
+      When Othin has covered the last whisker with the ring Andvaranaut, Loki
+      tells Hreithmar that the gold is a great price for his head, but that it
+      will be the bane of him and his sons. He sees worse to come: heroes yet
+      unborn are doomed to hatred by it.
+    quotes:
+      - text: "The gold is given, and great the price Thou hast my head to save;"
+        page: 403
+      - text: "But fortune thy sons shall find not there, The bane of ye both it is."
+        page: 404
+    names: ["Loki", "Hreithmar", "Othin", "Andvaranaut"]
+    note: >-
+      Speaker: Loki, to Hreithmar. Many editions give stanza 8 to Hreithmar
+      (footnote). Bellows speaks of "Loki's (not Andvari's) curse on the gold"
+      (edition-notes be-p357).
+
+  - id: sv42
+    work: svipdagsmol
+    passage: "42"
+    volume: poetic-edda
+    pages: [285]
+    topics: [names, other]
+    says: >-
+      The weapon Lævatein was once made by Lopt with runes by the doors of
+      death. It lies with Sinmora in Lægjarn's chest, held by nine locks.
+    quotes:
+      - text: "Lævatein is there, that Lopt with runes Once made by the doors of death ; In Lægjarn’s chest by Sinmora lies it"
+        page: 285
+    names: ["Lopt", "Lægjarn", "Lævatein", "Sinmora"]
+    note: >-
+      Speaker: the giant Fjolsvith, to Svipdag. Lopt is Loki: he calls himself
+      so in lokasenna 6. Lægjarn is an editor's change for the manuscripts'
+      "Sægjarn", and only then a name of Loki (footnote). A late poem; it is
+      the only weapon that can kill the cock Vithofnir (stanza 41).
+
+  - id: sv50
+    work: svipdagsmol
+    passage: "50"
+    volume: poetic-edda
+    pages: [287]
+    topics: [other]
+    says: >-
+      Asked which of the gods made the great hall of Mengloth, Fjolsvith names
+      nine others, and with them Loki, the fear of the folk.
+    quotes:
+      - text: "Was Loki, the fear of the folk."
+        page: 287
+    names: ["Loki"]
+    note: >-
+      Speaker: the giant Fjolsvith, to Svipdag. The others are dwarfs
+      (footnote).
+
+silent:
+  - topic: birth
+    how: >-
+      No poem tells of Loki's birth or childhood; "Laufey's son" is all they
+      say of his parents. Farbauti stands in the footnotes only.
+  - topic: worship
+    how: >-
+      No hit and no page read speaks of sacrifice, a temple or a prayer to
+      Loki.
+  - topic: festivals
+    how: >-
+      No hit names a feast of Loki.
+  - topic: domains
+    how: >-
+      No stanza read says what Loki is god of; "fire-god" stands in a footnote
+      only (scan page 192).

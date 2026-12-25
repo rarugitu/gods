@@ -1,0 +1,460 @@
+god: norse/loki
+source: edition-notes
+harvested: 2026-12-24
+
+search:
+  - how: >-
+      Only the volume poetic-edda (Bellows) was searched here: his introductory
+      notes and the footnotes at the foot of the pages. The source edition-notes
+      has no name map; the hits of find.ts norse/loki --source poetic-edda were
+      used, and all footnotes on scan pages 41–67, 107–109, 117–242, 257–291 and
+      399–404 were read whole.
+  - how: >-
+      Where Bellows only retells Snorri, a note says so and the entry is short:
+      the Prose Edda itself is harvested in its own files. Theories of a solar
+      or nature myth are left out.
+coverage: partial
+unread: >-
+  The volumes prose-edda (Anderson), juengere-edda (Neckel and Niedner),
+  heimskringla (Laing) and saxo (Elton and Powell); in Bellows his general
+  introduction (scan pages 15–37), the footnotes to the poems about heroes
+  beyond the pages with a hit, and his index of names.
+
+passages:
+  - id: be-p9
+    work: poetic-edda
+    passage: "p. 8–9"
+    volume: poetic-edda
+    pages: [48, 49]
+    topics: [names, parents]
+    says: >-
+      Hönir sometimes appears in the poems with Othin and Loki. Lothur is
+      apparently an older name for Loki, the treacherous but ingenious son of
+      Laufey, whose divinity Snorri holds for somewhat doubtful. Othin adopted
+      him and later had good reason to regret it.
+    quotes:
+      - text: "apparently an older name for Loki, the treacherous but ingenious son of Laufey, whose divinity Snorri regards as somewhat doubtful"
+        page: 49
+      - text: "He was adopted by Othin, who subsequently had good reason to regret it."
+        page: 49
+    names: ["Lothur", "Loki", "Laufey", "Othin", "Hönir"]
+    note: >-
+      "Apparently": the equation is an opinion. He adds that Loki is probably
+      a blend of two figures, one of them an old fire-god; that is a theory.
+
+  - id: be-p11
+    work: poetic-edda
+    passage: "p. 11–12"
+    volume: poetic-edda
+    pages: [51, 52]
+    topics: [myth]
+    story: sleipnir
+    says: >-
+      Loki had advised the bargain with the giant who rebuilt Asgarth. When
+      the work went too fast, the terrified gods forced him to delay the giant
+      by a trick, so that it was not finished in time.
+    quotes:
+      - text: "forced Loki, who had advised the bargain, to delay the giant by a trick"
+        page: 51
+      - text: "work was not finished in the stipulated time"
+        page: 52
+    names: ["Loki", "Freyja", "Thor", "Asgarth"]
+    note: >-
+      Bellows retells Snorri here: the Prose Edda itself is the better source.
+
+  - id: be-p15
+    work: poetic-edda
+    passage: "p. 14–15"
+    volume: poetic-edda
+    pages: [54, 55]
+    topics: [myth]
+    story: death-of-baldr
+    says: >-
+      Frigg had taken an oath from all things but the mistletoe that they
+      would not harm Baldr, and the gods made a sport of throwing weapons at
+      him. Loki, the trouble-maker, brought the mistletoe to Baldr's blind
+      brother Hoth and guided his hand.
+    quotes:
+      - text: "Loki, the trouble-maker, brought the mistletoe to Baldr’s blind brother, Hoth, and guided his hand in hurling the twig."
+        page: 55
+    names: ["Loki", "Baldr", "Hoth", "Frigg"]
+    note: >-
+      Bellows retells Snorri here: the Prose Edda itself is the better source.
+
+  - id: be-p16
+    work: poetic-edda
+    passage: "p. 15–16"
+    volume: poetic-edda
+    pages: [55, 56]
+    topics: [myth, children, consorts, variant]
+    story: binding-of-loki
+    says: >-
+      In the Hauksbok, Voluspo 35 has other lines: the speaker knows that Vali
+      gnawed his brother and that Loki was bound with the bowels. After the
+      murder of Baldr the gods bound Loki to a rock with the bowels of his son
+      Narfi, whom his other son Vali had torn. A serpent dropped venom on his
+      face; his wife Sigyn sat by him with a basin, and when she emptied it
+      the venom fell on him and the earth shook with his struggles.
+    quotes:
+      - text: "I know that Vali his brother gnawed, / With his bowels then was Loki bound."
+        page: 56
+      - text: "After the murder of Baldr, the gods took Loki and bound him to a rock with the bowels of his son Narfi, who had just been torn to pieces by Loki’s other son, Vali."
+        page: 56
+    names: ["Loki", "Vali", "Narfi", "Sigyn", "Baldr"]
+    note: >-
+      Bellows retells Snorri here: the Prose Edda itself is the better source.
+      It disagrees with the prose after lokasenna 65, where Loki is bound with
+      the bowels of Vali and Narfi becomes a wolf.
+
+  - id: be-p17
+    work: poetic-edda
+    passage: "p. 17"
+    volume: poetic-edda
+    pages: [57]
+    topics: [children, consorts]
+    says: >-
+      The wolf Fenrir is one of the children of Loki and the giantess
+      Angrbotha. The others are Mithgarthsorm and the goddess Hel.
+    quotes:
+      - text: "one of the children of Loki and the giantess Angrbotha (the others being Mithgarthsorm and the goddess Hel)"
+        page: 57
+    names: ["Fenrir", "Loki", "Angrbotha", "Mithgarthsorm", "Hel"]
+    note: >-
+      The poems themselves print only the wolf with Angrbotha (hyndluljoth
+      42). For Hel and the serpent the Prose Edda is needed. Repeated on p.
+      21, 146 and 196.
+
+  - id: be-p22
+    work: poetic-edda
+    passage: "p. 22"
+    volume: poetic-edda
+    pages: [62]
+    topics: [myth, names, siblings, variant]
+    story: ragnarok
+    says: >-
+      "From the north" in Voluspo 51 is a guess; the manuscripts have "east".
+      For "people of Hel" they have "people of Muspell", but these came over
+      the bridge Bifrost, and the people of Hel came in a ship steered by
+      Loki. Of Byleist no more is known than that Loki is his brother.
+    quotes:
+      - text: "the manuscripts have “people of Muspell,”"
+        page: 62
+      - text: "the people of Hel came in a ship steered by Loki"
+        page: 62
+      - text: "The brother of Byleist: Loki."
+        page: 62
+    names: ["Loki", "Byleist", "Hel", "Muspell"]
+    note: >-
+      The printed stanza disagrees here with the manuscripts it is translated
+      from.
+
+  - id: be-p101
+    work: poetic-edda
+    passage: "p. 101"
+    volume: poetic-edda
+    pages: [141]
+    topics: [myth]
+    story: treasures-of-the-gods
+    says: >-
+      The dwarfs who made Skithblathnir also made the golden hair for Thor's
+      wife Sif, after Loki had maliciously cut off her own.
+    quotes:
+      - text: "the golden hair for Thor’s wife, Sif, after Loki had maliciously cut her own hair off"
+        page: 141
+    names: ["Loki", "Sif", "Thor", "Ivaldi"]
+    note: >-
+      Bellows retells Snorri here: the Prose Edda itself is the better source.
+      See also p. 152.
+
+  - id: be-p102
+    work: poetic-edda
+    passage: "p. 102"
+    volume: poetic-edda
+    pages: [142]
+    topics: [myth, children, symbols]
+    story: sleipnir
+    says: >-
+      Othin's eight-legged horse Sleipnir is one of Loki's numerous progeny,
+      borne by him to the stallion Svathilfari. Loki turned himself into a
+      mare to draw the stallion away from the giant's work.
+    quotes:
+      - text: "one of Loki’s numerous progeny, borne by him to the stallion Svathilfari"
+        page: 142
+      - text: "Loki turned himself into a mare, whereupon the stallion ran away"
+        page: 142
+    names: ["Loki", "Sleipnir", "Svathilfari"]
+    note: >-
+      Bellows retells Snorri here: the Prose Edda itself is the better source.
+      Told again on p. 159–160.
+
+  - id: be-p128
+    work: poetic-edda
+    passage: "p. 128"
+    volume: poetic-edda
+    pages: [168]
+    topics: [myth, symbols]
+    story: theft-of-idun
+    says: >-
+      It was through Loki's fault that the giant Thjazi got hold of Ithun and
+      her apples. The gods sent him after her. He flew in Freyja's
+      hawk's-dress, turned Ithun into a nut and carried her back, chased by
+      Thjazi as an eagle.
+    quotes:
+      - text: "Loki, through whose fault she had been betrayed, was sent after her by the gods."
+        page: 168
+      - text: "turned Ithun into a nut, and flew back with her"
+        page: 168
+    names: ["Loki", "Ithun", "Thjazi", "Freyja"]
+    note: >-
+      Bellows retells Snorri here: the Prose Edda itself is the better source.
+
+  - id: be-p151
+    work: poetic-edda
+    passage: "p. 151"
+    volume: poetic-edda
+    pages: [191]
+    topics: [other]
+    says: >-
+      The Lokasenna is probably of the later tenth century. Loki's punishment
+      in its closing prose is, Bellows thinks, joined to the wrong event.
+    quotes:
+      - text: "a conclusion by relating Loki’s punishment, which, presumably, is here connected with the wrong incident"
+        page: 191
+    names: ["Loki"]
+    note: >-
+      The editor's judgement; the reason stands on p. 172.
+
+  - id: be-p152
+    work: poetic-edda
+    passage: "p. 152"
+    volume: poetic-edda
+    pages: [192]
+    topics: [domains]
+    says: >-
+      Loki is the mischief-making fire-god.
+    quotes:
+      - text: "Loki: the mischief-making fire-god"
+        page: 192
+    names: ["Loki"]
+    note: >-
+      The editor's word. No stanza read joins Loki with fire, so it cannot
+      carry a plain statement.
+
+  - id: be-p155
+    work: poetic-edda
+    passage: "p. 155"
+    volume: poetic-edda
+    pages: [195]
+    topics: [myth]
+    story: lokis-insults
+    says: >-
+      No story is known in which Othin and Loki swore blood-brotherhood, but
+      they were so often allies that Bellows finds it reasonable. Mingling
+      blood was done literally.
+    quotes:
+      - text: "There exists no account of any incident in which Othin and Loki thus swore blood-brotherhood"
+        page: 195
+    names: ["Othin", "Loki"]
+
+  - id: be-p157
+    work: poetic-edda
+    passage: "p. 157"
+    volume: poetic-edda
+    pages: [197]
+    topics: [parents, names]
+    says: >-
+      A wish-son is an adopted son. Loki was the son of the giant Farbauti and
+      the giantess Laufey, so he was not of the race of the gods; Othin had as
+      good as adopted him.
+    quotes:
+      - text: "Loki was the son of the giant Farbauti and the giantess Laufey, and hence was not of the race of the gods, but had been virtually adopted by Othin"
+        page: 197
+    names: ["Loki", "Farbauti", "Laufey", "Othin"]
+
+  - id: be-p159
+    work: poetic-edda
+    passage: "p. 159–160"
+    volume: poetic-edda
+    pages: [199, 200]
+    topics: [myth, children]
+    story: sleipnir
+    says: >-
+      Nothing else is known of the eight years that Loki spent under the
+      earth, or of his milking cows. Once, however, he did bear offspring: as
+      a mare he led the stallion Svathilfari astray and later gave birth to
+      Sleipnir. In such contests of abuse a man was often taunted with having
+      borne children.
+    quotes:
+      - text: "There is no other reference to Loki’s having spent eight years underground, or to his cow-milking."
+        page: 199
+      - text: "Loki gave birth to Othin’s eight-legged horse, Sleipnir"
+        page: 200
+    names: ["Loki", "Sleipnir", "Svathilfari"]
+    note: >-
+      Bellows retells Snorri here: the Prose Edda itself is the better source.
+
+  - id: be-p166
+    work: poetic-edda
+    passage: "p. 166–167"
+    volume: poetic-edda
+    pages: [206, 207]
+    topics: [myth]
+    story: ragnarok
+    says: >-
+      In the last battle Heimdall and Loki slay one another.
+    quotes:
+      - text: "In the last battle he and Loki slay one another."
+        page: 207
+    names: ["Heimdall", "Loki"]
+    note: >-
+      "He" is Heimdall, the subject of the note to lokasenna 47 that begins on
+      p. 166. No stanza read says it.
+
+  - id: be-p167
+    work: poetic-edda
+    passage: "p. 167"
+    volume: poetic-edda
+    pages: [207]
+    topics: [children, consorts, myth, variant]
+    story: binding-of-loki
+    says: >-
+      By the prose after the Lokasenna the gods bound Loki with the bowels of
+      Vali and changed Narfi into a wolf. Snorri has it the other way round:
+      Vali is the wolf and tears his brother, and the gods bind Loki with
+      Narfi's bowels. Narfi, and presumably Vali, were sons of Loki and his
+      wife Sigyn.
+    quotes:
+      - text: "Snorri turns the story about, Vali being the wolf, who tears his brother to pieces, the gods then using Narfi’s intestines to bind Loki."
+        page: 207
+      - text: "were the sons of Loki and his wife, Sigyn"
+        page: 207
+    names: ["Loki", "Vali", "Narfi", "Sigyn"]
+    note: >-
+      Names both sides of the disagreement between lokasenna 65 (prose) and
+      the Prose Edda.
+
+  - id: be-p168
+    work: poetic-edda
+    passage: "p. 168"
+    volume: poetic-edda
+    pages: [208]
+    topics: [parents, names]
+    says: >-
+      Little is known of Loki's parents but their names: his father was the
+      giant Farbauti, his mother Laufey, sometimes called Nal.
+    quotes:
+      - text: "His father was the giant Farbauti, his mother Laufey, sometimes called Nal."
+        page: 208
+    names: ["Laufey", "Farbauti", "Nal", "Loki"]
+
+  - id: be-p172
+    work: poetic-edda
+    passage: "p. 172–173"
+    volume: poetic-edda
+    pages: [212, 213]
+    topics: [myth, variant]
+    story: binding-of-loki
+    says: >-
+      Snorri tells of the binding with minor differences, but as the
+      consequence of Loki's part in the slaying of Baldr, which Bellows holds
+      for the correct tradition. The compiler of the poems was confused or
+      only wanted to round out the story.
+    quotes:
+      - text: "makes it the consequence of Loki’s part in the slaying of Baldr, which undoubtedly represents the correct tradition"
+        page: 212
+      - text: "Possibly he did not mean to imply that Loki’s fate was brought upon him by his abuse of the gods"
+        page: 213
+    names: ["Loki", "Baldr"]
+    note: >-
+      It disagrees with the order of the prose after lokasenna 65. Voluspo
+      32–35 also has the bound Loki after Baldr's death.
+
+  - id: be-p231
+    work: poetic-edda
+    passage: "p. 231"
+    volume: poetic-edda
+    pages: [271]
+    topics: [children, other]
+    says: >-
+      Nothing more is known of the myth in which Loki eats a woman's heart and
+      gives birth to a monster. According to Snorri the wolf, the serpent and
+      Hel were all children of Loki and Angrbotha.
+    quotes:
+      - text: "Nothing further is known of the myth here referred to"
+        page: 271
+      - text: "the wolf, the serpent, and Hel were all the children of Loki and Angrbotha"
+        page: 271
+    names: ["Loki", "Lopt", "Hel", "Angrbotha"]
+    note: >-
+      Bellows retells Snorri here: the Prose Edda itself is the better source.
+
+  - id: be-p245
+    work: poetic-edda
+    passage: "p. 245–246"
+    volume: poetic-edda
+    pages: [285, 286]
+    topics: [names]
+    says: >-
+      Lopt is Loki. Lægjarn, "Lover of Ill", is Loki too, by an emendation of
+      the manuscripts' "Sægjarn", which means "Sea Lover".
+    quotes:
+      - text: "(“Lover of Ill”) : Loki"
+        page: 285
+      - text: "emendation for the manuscripts’ “Sægjarn,” meaning “Sea Lover.”"
+        page: 286
+    names: ["Lopt", "Loki", "Lægjarn"]
+    note: >-
+      The recognised text prints "Lœgjarn" here.
+
+  - id: be-p357
+    work: poetic-edda
+    passage: "p. 357"
+    volume: poetic-edda
+    pages: [399]
+    topics: [myth]
+    story: andvaris-gold
+    says: >-
+      It is Loki's curse, not Andvari's, that lies on the gold which the gods
+      took from Andvari and paid to Hreithmar; that Hreithmar dies by his son
+      Fafnir's hand is its first result.
+    quotes:
+      - text: "Loki’s (not Andvari’s) curse on the gold taken by the gods from Andvari and paid to Hreithmar"
+        page: 399
+    names: ["Loki", "Andvari", "Hreithmar", "Fafnir"]
+    note: >-
+      Compare p. 8, where Bellows himself speaks of "the curse which he laid
+      on his treasure", that is Andvari's curse, and stanza 5 of the
+      Reginsmol, which is spoken by the dwarf.
+
+  - id: be-p359
+    work: poetic-edda
+    passage: "p. 359"
+    volume: poetic-edda
+    pages: [401]
+    topics: [myth, variant]
+    story: andvaris-gold
+    says: >-
+      Snorri says that Loki caught the pike with his hands, not with Ron's
+      net.
+    quotes:
+      - text: "says that Loki caught the pike with his hands"
+        page: 401
+    names: ["Loki", "Ron"]
+    note: >-
+      Bellows retells Snorri here: the Prose Edda itself is the better source.
+      It disagrees with the prose before reginsmol 1, where he uses the net.
+
+silent:
+  - topic: birth
+    how: >-
+      No footnote or introductory note read tells of the birth or childhood.
+  - topic: worship
+    how: >-
+      No footnote or introductory note read speaks of sacrifice, temples or
+      prayer to the god.
+  - topic: festivals
+    how: >-
+      No footnote or introductory note read names a feast.
+  - topic: appearance
+    how: >-
+      No footnote or introductory note read describes how the god looks.

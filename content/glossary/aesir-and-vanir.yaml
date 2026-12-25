@@ -1,0 +1,119 @@
+id: aesir-and-vanir
+kind: being
+term:
+  en: Aesir and Vanir
+  pl: Azowie i Wanowie
+pantheons:
+  - norse
+claims:
+  - id: g1
+    text:
+      en: The Aesir are the gods of [[glossary:asgard|Asgard]], the race of [[norse/odin|Odin]] and [[norse/frigg|Frigg]].
+      pl: Azowie to bogowie z [[glossary:asgard|Asgardu]], ród [[norse/odin|Odyna]] i [[norse/frigg|Frigg]].
+    cites:
+      - source: prose-edda
+        work: gylfe
+        passage: "9"
+        volume: prose-edda
+        pages:
+          - 73
+        quotes:
+          - text: Odin seated himself there in the high-seat
+          - text: His wife hight Frigg, and she was the daughter of Fjorgvin, and from their offspring are de- scended the race that we call asas, who inhab- ited Asgard
+          - text: all that race are known to be gods.
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:6c19145794ee4de3
+  - id: g2
+    text:
+      en: The Vanir are another people; [[norse/njord|Njord]], the father of [[norse/freyr|Freyr]] and [[norse/freyja|Freyja]], comes from them.
+      pl: Wanowie to inny lud; wywodzi się z niego [[norse/njord|Njord]], ojciec [[norse/freyr|Frejra]] i [[norse/freyja|Frei]].
+    cites:
+      - source: poetic-edda
+        work: vafthruthnismol
+        passage: 38–39
+        volume: poetic-edda
+        pages:
+          - 119
+        quotes:
+          - text: Whence came up Njorth to the kin of the gods
+          - text: In the home of the Wanes did the wise ones create him, And gave him as pledge to the gods;
+      - source: prose-edda
+        work: gylfe
+        passage: 23–24
+        volume: prose-edda
+        pages:
+          - 92
+          - 93
+        quotes:
+          - text: He was fostered in Vanaheim, but the vans
+            page: 92
+          - text: "Njord, in Noatun, afterward begat two"
+            page: 93
+          - text: "a son, by name Fray, and a daughter, by name Freyja."
+            page: 93
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:bac3eb818fe961ee
+  - id: g3
+    text:
+      en: The two fight a war, make peace and exchange hostages.
+      pl: Azowie i Wanowie toczą ze sobą wojnę, zawierają pokój i wymieniają się zakładnikami.
+    cites:
+      - source: poetic-edda
+        work: voluspo
+        passage: "23"
+        volume: poetic-edda
+        pages:
+          - 51
+        quotes:
+          - text: The wall that girdled the gods was broken, And the field by the warlike Wanes was trodden.
+      - source: prose-edda
+        work: gylfe
+        passage: "23"
+        volume: prose-edda
+        pages:
+          - 92
+        quotes:
+          - text: a hostage to the gods, and received in his stead as an asa-hostage the god whose name is Honer.
+          - text: peace between the gods and vans.
+      - source: prose-edda
+        work: brage
+        passage: "3"
+        volume: prose-edda
+        pages:
+          - 168
+        quotes:
+          - text: the gods had a war with the people that are called vans. They agreed to hold a meeting for the purpose of making peace
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:a4fd01db8a6c28a0
+flags:
+  - note: "The names of the two families. „Azowie” and „Wanowie”, or „Asowie” (Lelewel has „Asy”, „Asów”), or the undeclined „Aesir” and „Vanir”? Recommended: Azowie (Azów) and Wanowie (Wanów), current Polish forms that can be declined."
+    by: checker
+    lang: pl
+    date: 2026-12-24
+    status: resolved
+    answer: "Azowie (Azów) and Wanowie (Wanów), as recommended (standing rule of the owner, 2026-12-24)."
+checked:
+  en:
+    date: 2026-12-24
+    fingerprint: sha256:dee5256ace384878491fdc8b4919f3c0557fcf4341ee7c79aab0f20401755f49
+  pl:
+    date: 2026-12-24
+    fingerprint: sha256:c03ad3f4d4f10323faef12c1b1ea557eeb091dde350dba508742edc83a358c89
+    of: sha256:ac2e1920a5d6dbbf05409d770755c90e29c4b8530cf2227d79d57fe0beb4fad1
+approvals:
+  en:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:dee5256ace384878491fdc8b4919f3c0557fcf4341ee7c79aab0f20401755f49
+    with: norse/freyja
+  pl:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:c03ad3f4d4f10323faef12c1b1ea557eeb091dde350dba508742edc83a358c89
+    with: norse/freyja

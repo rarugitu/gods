@@ -1,0 +1,381 @@
+god: norse/freyja
+source: poetic-edda
+harvested: 2026-12-24
+
+search:
+  - how: >-
+      node tools/sources/find.ts norse/freyja --source poetic-edda --content
+      text: 70 hits (70 sure), all read in context. Many stand in Bellows's
+      introductory notes and footnotes; his words are in edition-notes.yaml.
+  - how: >-
+      Scan pages 41–67, 107–109, 117–242, 257–291, 399–404 and 514 were read
+      whole, among them the Thrymskvitha, the Lokasenna and the Hyndluljoth, so
+      that places where Freyja is not named were seen too (one speaker label,
+      "Frey] a" on scan page 201, is broken).
+  - how: >-
+      The rest of the Hovamol and of the Vafthruthnismol, the Rigsthula and the
+      poems about heroes were searched, not read: Freyja, Oth, Brisings,
+      necklace. The only place there is oddrunargratr 8 (od8).
+  - how: >-
+      Left out because only footnotes see Freyja in them: Gollveig and Heith
+      (voluspo 21–22), Mengloth in the Svipdagsmol. Left out as passing
+      mentions: thrymskvitha 25–28 (the "Freyja" at the giants' feast is Thor in
+      disguise), hyndluljoth 12–29 beyond what hn9 has.
+coverage: full
+unread: ""
+
+passages:
+  - id: vo25
+    work: voluspo
+    passage: "25–26"
+    volume: poetic-edda
+    pages: [51, 52]
+    topics: [myth, consorts, names]
+    story: sleipnir
+    says: >-
+      The gods took council to find who had filled the air with venom or had
+      given Oth's bride to the brood of the giants. Then Thor rose in rage,
+      and the oaths and mighty pledges were broken.
+    quotes:
+      - text: "To find who with venom the air had filled, Or had given Oth’s bride to the giants’ brood."
+        page: 51
+      - text: "And the oaths were broken, the words and bonds"
+        page: 52
+    names: ["Oth's bride", "Thor"]
+    note: >-
+      Speaker: a wise-woman (she does not name herself), to Othin (voluspo 28:
+      "Othin, I know where thine eye is hidden"). The name Freyja is not
+      printed: that Oth's bride is she, and that this is the story of the
+      giant who rebuilt Asgarth and asked for her, is in the footnote
+      (edition-notes be-p11). Compare hn46, where Oth is named to Freyja
+      herself.
+
+  - id: gr14
+    work: grimnismol
+    passage: "14"
+    volume: poetic-edda
+    pages: [130, 131]
+    topics: [domains, variant, other]
+    says: >-
+      The ninth dwelling is Folkvang, where Freyja decrees who shall have
+      seats in the hall. Each day she chooses half of the dead, and half
+      belongs to Othin.
+    quotes:
+      - text: "The ninth is Folkvang, where Freyja decrees"
+        page: 130
+      - text: "Who shall have seats in the hall; The half of the dead each day does she choose, And half does Othin have."
+        page: 131
+    names: ["Freyja", "Folkvang", "Othin"]
+    note: >-
+      Speaker: Othin under the name Grimnir, bound between two fires, to
+      Agnar, son of King Geirröth. Disagrees with grimnismol 8, where Othin
+      each day chooses "the men who have fallen in fight", and with
+      harbarthsljoth 24, "The noble who fall in the fight hath Othin"; neither
+      leaves room for her half. Bellows follows a scholar who sees Frigg
+      behind this stanza (edition-notes be-p90).
+
+  - id: lo1
+    work: lokasenna
+    passage: "1"
+    volume: poetic-edda
+    pages: [192]
+    topics: [myth]
+    story: lokis-insults
+    says: >-
+      Among the guests at Ægir's feast were Njorth and Skathi his wife, Freyr
+      and Freyja.
+    quotes:
+      - text: "There were Njorth and Skathi his wife, Freyr and Freyja"
+        page: 192
+    names: ["Freyja", "Freyr", "Njorth", "Skathi"]
+    note: >-
+      Prose of the compiler, not a stanza; the passage index gives it to the
+      stanza next to it. It does not say how Freyja is related to the others;
+      see th22 (father) and lo32 (brother).
+
+  - id: lo30
+    work: lokasenna
+    passage: "29–31"
+    volume: poetic-edda
+    pages: [201, 202]
+    topics: [myth]
+    story: lokis-insults
+    says: >-
+      Freyja calls Loki mad for boasting of the wrong and shame he has done;
+      Frigg knows the fate of all though she does not say it. Loki answers
+      that Freyja is not sinless herself: each of the gods and elves in the
+      hall has been her lover. She calls his tongue false and says that he
+      will go home in grief.
+    quotes:
+      - text: "Be silent, Freyja ! for fully I know thee, Sinless thou art not thyself;"
+        page: 201
+      - text: "Of the gods and elves who are gathered here, Each one as thy lover has lain."
+        page: 202
+      - text: "False is thy tongue, and soon shalt thou find That it sings thee an evil song;"
+        page: 202
+    names: ["Freyja", "Loki", "Frigg"]
+    note: >-
+      Speakers: Freyja and Loki. An insult that she calls false.
+
+  - id: lo32
+    work: lokasenna
+    passage: "32–33"
+    volume: poetic-edda
+    pages: [202]
+    topics: [myth, siblings]
+    story: lokis-insults
+    says: >-
+      Loki calls Freyja the foulest witch and says that the bright gods caught
+      her in the arms of her brother. Njorth answers that it does little harm
+      if a woman has a lord or a lover or both.
+    quotes:
+      - text: "Be silent, Freyja! thou foulest witch, And steeped full sore in sin ; In the arms of thy brother the bright gods caught thee"
+        page: 202
+      - text: "Small ill does it work though a woman may have A lord or a lover or both ;"
+        page: 202
+    names: ["Freyja", "Loki", "Njorth"]
+    note: >-
+      Speakers: Loki to Freyja; Njorth to Loki. The brother is not named; the
+      footnote has Freyr and says that nothing else points to such a relation
+      between the two. An insult.
+
+  - id: th3
+    work: thrymskvitha
+    passage: "3–4"
+    volume: poetic-edda
+    pages: [215]
+    topics: [myth, symbols]
+    story: theft-of-thors-hammer
+    says: >-
+      Thor and Loki go to the fair dwelling of Freyja and ask for her
+      feather-dress, so that the hammer may be sought. She would give it
+      though it were of silver or of gold. Loki flies in it to the realm of
+      the giants.
+    quotes:
+      - text: "Thine should it be though of silver bright, And I would give it though ’twere of gold."
+        page: 215
+      - text: "Then Loki flew, and the feather-dress whirred"
+        page: 215
+    names: ["Freyja", "Loki"]
+    note: >-
+      Narrative stanzas: the poet tells it. The first quote is Freyja's. The
+      question stands in broken half-lines in the stored text: "Wilt thou,
+      Freyja, thy feather-dress lend me, That so my hammer I may seek?"
+
+  - id: th10
+    work: thrymskvitha
+    passage: "7–12"
+    volume: poetic-edda
+    pages: [216, 217]
+    topics: [myth, symbols, appearance]
+    story: theft-of-thors-hammer
+    says: >-
+      Thrym will give back Thor's hammer only if he wins Freyja as his wife.
+      Told to put on the bridal veil, Freyja the fair snorts in wrath, so that
+      the dwelling of the gods shakes and the mighty necklace of the Brisings
+      bursts: she would look the most lustful of all if she went with him to
+      the giants.
+    quotes:
+      - text: "And back again shall no man bring it If Freyja he wins not to be his wife."
+        page: 217
+      - text: "Freyja the fair then went they to find"
+        page: 217
+      - text: "Wrathful was Freyja, and fiercely she snorted, And the dwelling great of the gods was shaken, And burst was the mighty Brisings’ necklace: “Most lustful indeed should I look to all If I journeyed with thee to the giants’ home.”"
+        page: 217
+    names: ["Freyja", "Thrym", "Brisings"]
+    note: >-
+      Narrative stanzas: the poet tells it. The first quote is Loki's, to
+      Thor; the end of the third is Freyja's. The stanza does not say in so
+      many words that the necklace is hers, but it bursts as she snorts; the
+      footnote calls it Freyja's (edition-notes be-p159).
+
+  - id: th14
+    work: thrymskvitha
+    passage: "13–19"
+    volume: poetic-edda
+    pages: [218, 219]
+    topics: [myth, symbols]
+    story: theft-of-thors-hammer
+    says: >-
+      On Heimdall's advice the gods dress Thor as the bride in her stead, with
+      the bridal veil and the mighty necklace of the Brisings.
+    quotes:
+      - text: "Then bound they on Thor the bridal veil, And next the mighty Brisings’ necklace."
+        page: 219
+    names: ["Thor", "Heimdall", "Brisings"]
+    note: >-
+      Narrative stanzas: the poet tells it. Freyja is not named in these
+      stanzas; the necklace is the one of stanza 12.
+
+  - id: th22
+    work: thrymskvitha
+    passage: "22–23"
+    volume: poetic-edda
+    pages: [219, 220]
+    topics: [myth, parents]
+    story: theft-of-thors-hammer
+    says: >-
+      Thrym bids the giants put straw on the benches, for they bring him
+      Freyja as his bride, the daughter of Njorth out of Noatun. He has cattle
+      with golden horns, black oxen and many jewels; Freyja alone he lacked.
+    quotes:
+      - text: "Now Freyja they bring to be my bride, The daughter of Njorth out of Noatun."
+        page: 220
+      - text: "Many my gems, and many my jewels, Freyja alone did I lack, methinks."
+        page: 220
+    names: ["Freyja", "Njorth", "Noatun", "Thrym"]
+    note: >-
+      Speaker: the giant Thrym, to his giants. The bride who comes is Thor in
+      disguise.
+
+  - id: hn1
+    work: hyndluljoth
+    passage: "1–4"
+    volume: poetic-edda
+    pages: [258, 259]
+    topics: [myth]
+    story: freyja-and-ottar
+    says: >-
+      Freyja wakes Hyndla, whom she calls friend and sister, in her cave at
+      nightfall, to ride with her to Valhall and seek the favor of Heerfather.
+      She promises to honor Thor and ask his favor for her.
+    quotes:
+      - text: "Maiden, awake! wake thee, my friend, My sister Hyndla, in thy hollow cave ! Already comes darkness, and ride must we To Valhall to seek the sacred hall."
+        page: 258
+      - text: "Thor shall I honor, and this shall I ask, That his favor true mayst thou ever find;"
+        page: 259
+    names: ["Freyja", "Hyndla", "Valhall", "Heerfather", "Thor"]
+    note: >-
+      Speaker: Freyja, to Hyndla, a giantess (stanza 49). The stanza does not
+      explain "sister".
+
+  - id: hn5
+    work: hyndluljoth
+    passage: "5–8"
+    volume: poetic-edda
+    pages: [259, 260]
+    topics: [myth, symbols, consorts]
+    story: freyja-and-ottar
+    says: >-
+      Freyja rides a boar and wants Hyndla to ride one of her wolves beside
+      it. Hyndla sees that Freyja's lover, young Ottar, the son of Instein, is
+      with her on the way of the slain. Freyja denies it: there shines only
+      the boar with bristles of gold, Hildisvini, which the dwarfs Dain and
+      Nabbi made.
+    quotes:
+      - text: "On the way of the slain thy lover goes with thee, Ottar the young, the son of Instein."
+        page: 260
+      - text: "There shines the boar with bristles of gold, Hildisvini, he who was made By Dain and Nabbi, the cunning dwarfs."
+        page: 260
+    names: ["Freyja", "Hyndla", "Ottar", "Instein", "Hildisvini", "Dain", "Nabbi"]
+    note: >-
+      Speakers: Hyndla and Freyja. That the boar is Ottar in disguise is in
+      the footnotes; stanza 46 supports it, where she asks for the memory-beer
+      for "my boar" so that Ottar may tell his race. The lines of stanza 5
+      stand in broken half-lines.
+
+  - id: hn9
+    work: hyndluljoth
+    passage: "9–11"
+    volume: poetic-edda
+    pages: [260, 261]
+    topics: [myth, worship]
+    story: freyja-and-ottar
+    says: >-
+      Ottar and Angantyr have made a wager of gold, and Freyja wants to guard
+      his father's wealth for the young hero. He made a shrine of stones for
+      her; the rock has turned to glass, and often it was red with the blood
+      of beasts, for Ottar ever trusted in the goddesses. So Hyndla shall tell
+      of the old names and races.
+    quotes:
+      - text: "A wager have made in the foreign metal Ottar the young and Angantyr;"
+        page: 260
+      - text: "For me a shrine"
+        page: 261
+      - text: "In the goddesses ever"
+        page: 261
+      - text: "did Ottar trust."
+        page: 261
+    names: ["Ottar", "Angantyr"]
+    note: >-
+      Speaker: Freyja, to Hyndla. Stanza 10 stands in broken half-lines in the
+      stored text: "For me a shrine of stones he made, — And now to glass the
+      rock has grown; — Oft with the blood of beasts was it red ; In the
+      goddesses ever did Ottar trust." Hyndla then names Ottar's forebears
+      (stanzas 12–29).
+
+  - id: hn46
+    work: hyndluljoth
+    passage: "46–48"
+    volume: poetic-edda
+    pages: [271, 272]
+    topics: [myth, consorts, names]
+    story: freyja-and-ottar
+    says: >-
+      Freyja asks Hyndla to bring her boar the memory-beer, so that he can
+      repeat all her words on the third morning, when Ottar and Angantyr tell
+      their races. Hyndla refuses and mocks her: she ran to Oth, who loved her
+      ever, and many have crawled under her apron; she leaps out at night as
+      Heithrun goes among the goats.
+    quotes:
+      - text: "To my boar now bring the memory-beer"
+        page: 271
+      - text: "To Oth didst thou run, who loved thee ever, And many under thy apron have crawled ;"
+        page: 272
+    names: ["Oth", "Ottar", "Angantyr", "Heithrun", "Hyndla"]
+    note: >-
+      Speakers: Freyja and Hyndla. An insult. The stanza does not call Oth her
+      husband; voluspo 25 has "Oth's bride", and the footnote to lokasenna 30
+      "her husband, Oth". The stanza that opens on scan page 271 is numbered
+      46 in the notes; the recognised text has lost its number.
+
+  - id: hn49
+    work: hyndluljoth
+    passage: "49–51"
+    volume: poetic-edda
+    pages: [272, 273]
+    topics: [myth]
+    story: freyja-and-ottar
+    says: >-
+      Freyja threatens to raise flames around the giantess, so that she cannot
+      leave unburned. Hyndla sees the earth on fire and gives in, but wishes
+      that the beer may be full of venom for Ottar. Freyja answers that the
+      curse will do no harm: Ottar shall have a fair drink, if she gets the
+      favor of all the gods.
+    quotes:
+      - text: "Around the giantess flames shall I raise, So that forth unburned thou mayst not fare."
+        page: 272
+      - text: "A drink full fair shall Ottar find, If of all the gods the favor I get."
+        page: 273
+    names: ["Freyja", "Ottar", "Hyndla"]
+    note: >-
+      Speaker of both quotes: Freyja, to Hyndla.
+
+  - id: od8
+    work: oddrunargratr
+    passage: "8"
+    volume: poetic-edda
+    pages: [514]
+    topics: [domains, worship]
+    says: >-
+      Borgny, whom Oddrun has helped in childbirth with charms, wishes that
+      the holy ones, Frigg and Freyja and favoring gods, may help Oddrun as
+      she saved her.
+    quotes:
+      - text: "So may the holy ones thee help, Frigg and Freyja and favoring gods, As thou hast saved me from sorrow now."
+        page: 514
+    names: ["Frigg", "Freyja", "Borgny", "Oddrun"]
+    note: >-
+      Speaker: Borgny, a woman of the hero poems, to Oddrun, after the birth
+      of a boy and a girl (stanza 7). A blessing, not a rite.
+
+silent:
+  - topic: birth
+    how: >-
+      No poem tells of Freyja's birth or childhood.
+  - topic: children
+    how: >-
+      No hit names a child of Freyja.
+  - topic: festivals
+    how: >-
+      No hit names a feast of Freyja.

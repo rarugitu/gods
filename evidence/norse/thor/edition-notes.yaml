@@ -1,0 +1,594 @@
+god: norse/thor
+source: edition-notes
+harvested: 2026-12-24
+
+search:
+  - how: >-
+      Only the volume poetic-edda (Bellows) was searched here: his introductory
+      notes and the footnotes at the foot of the pages. The source edition-notes
+      has no name map; the hits of find.ts norse/thor --source poetic-edda were
+      used, and all footnotes on scan pages 41–67, 107–109, 117–242, 257–291 and
+      399–404 were read whole.
+  - how: >-
+      Where Bellows only retells Snorri, a note says so and the entry is short:
+      the Prose Edda itself is harvested in its own files. Theories of a solar
+      or nature myth are left out.
+coverage: partial
+unread: >-
+  The volumes prose-edda (Anderson), juengere-edda (Neckel and Niedner),
+  heimskringla (Laing) and saxo (Elton and Powell); in Bellows his general
+  introduction (scan pages 15–37), the footnotes to the poems about heroes
+  beyond the pages with a hit, and his index of names.
+
+passages:
+  - id: be-p11
+    work: poetic-edda
+    passage: "p. 11–12"
+    volume: poetic-edda
+    pages: [51, 52]
+    topics: [myth]
+    story: sleipnir
+    says: >-
+      Voluspo 25–26 means the rebuilding of Asgarth after the Wanes had
+      destroyed it. A giant was the builder and asked for the sun, the moon
+      and Freyja. When a trick of Loki's kept him from finishing in time he
+      threatened the gods, and Thor slew him. By breaking their oaths to him
+      the gods roused the undying hatred of the giants.
+    quotes:
+      - text: "the rebuilding of Asgarth after its destruction by the Wanes"
+        page: 51
+      - text: "The enraged giant then threatened the gods, whereupon Thor slew him."
+        page: 52
+      - text: "aroused the undying hatred of the giants’ race"
+        page: 52
+    names: ["Thor", "Loki", "Freyja", "Asgarth"]
+    note: >-
+      Bellows retells Snorri here: the Prose Edda itself is the better source.
+      The page has to join the stanzas to this story by this note or by the
+      Prose Edda.
+
+  - id: be-p12
+    work: poetic-edda
+    passage: "p. 12"
+    volume: poetic-edda
+    pages: [52]
+    topics: [domains, parents]
+    says: >-
+      Thor is the thunder-god, the son of Othin and Jorth, that is Earth.
+    quotes:
+      - text: "Thor : the thunder-god, son of Othin and Jorth (Earth)"
+        page: 52
+    names: ["Thor", "Othin", "Jorth"]
+    note: >-
+      No stanza read calls Thor the god of thunder; this is the editor's word.
+
+  - id: be-p23
+    work: poetic-edda
+    passage: "p. 23–24"
+    volume: poetic-edda
+    pages: [63, 64]
+    topics: [names, parents, myth]
+    story: ragnarok
+    says: >-
+      Hlothyn is another name for Jorth, Earth, Thor's mother; his father was
+      Othin. "Othin's son", "the warder of earth" and "the son of Fjorgyn" in
+      Voluspo 55–56 are Thor. After slaying the serpent he is overcome by its
+      venomous breath and dies. Fjorgyn is a name with a masculine form, for
+      Othin, and a feminine form, which seems to mean Jorth.
+    quotes:
+      - text: "another name for Jorth (“Earth”), Thor’s mother; his father was Othin"
+        page: 63
+      - text: "The warder of earth: Thor. The son of Fjorgyn: again"
+        page: 63
+      - text: "Thor, who, after slaying the serpent, is overcome by his venomous breath, and dies."
+        page: 64
+      - text: "In the masculine it is a name for Othin; in the feminine, as here and in Harbarthsljoth, 56, it apparently refers to Jorth."
+        page: 64
+    names: ["Hlothyn", "Jorth", "Thor", "Othin", "Fjorgyn"]
+    note: >-
+      Bellows on the text: both stanzas are "clearly in bad shape"; Regius has
+      only two lines of stanza 55, Snorri mixes the two, and in Regius the
+      last line reads "against the wolf", not "serpent".
+
+  - id: be-p82
+    work: poetic-edda
+    passage: "p. 82–83"
+    volume: poetic-edda
+    pages: [122, 123]
+    topics: [children, symbols, names]
+    says: >-
+      Mothi, "Wrath", and Magni, "Might", are the sons of Thor. After his
+      death they inherit his famous hammer Mjollnir. Vingnir, "the Hurler", is
+      Thor.
+    quotes:
+      - text: "the sons of the god Thor, who after his death inherit his famous hammer, Mjollnir"
+        page: 122
+      - text: "Thor. Concerning his death cf. Voluspo, 56."
+        page: 123
+    names: ["Mothi", "Magni", "Thor", "Mjollnir", "Vingnir"]
+
+  - id: be-p88
+    work: poetic-edda
+    passage: "p. 88"
+    volume: poetic-edda
+    pages: [128]
+    topics: [other, names, consorts]
+    says: >-
+      Thruthheim means the Place of Might. There Thor, the strongest of the
+      gods, has his hall Bilskirnir. Ull, the archer among the gods, is a son
+      of Thor's wife Sif by another marriage.
+    quotes:
+      - text: "the place where Thor, the strongest of the gods, has his hall, Bilskirnir"
+        page: 128
+      - text: "a son of Thor’s wife, Sif, by another marriage"
+        page: 128
+    names: ["Thruthheim", "Thor", "Bilskirnir", "Ull", "Sif"]
+
+  - id: be-p93
+    work: poetic-edda
+    passage: "p. 93–94"
+    volume: poetic-edda
+    pages: [133, 134]
+    topics: [other]
+    says: >-
+      Grimnismol 24 on Bilskirnir, Thor's house, is almost certainly an
+      insertion: its first lines were confused with those on Valhall in stanza
+      23.
+    quotes:
+      - text: "This stanza is almost certainly an interpolation"
+        page: 133
+      - text: "Its description of Thor’s house, Bilskirnir"
+        page: 133
+    names: ["Thor", "Bilskirnir"]
+    note: >-
+      Snorri quotes the stanza in his account of Thor, as the note goes on.
+
+  - id: be-p96
+    work: poetic-edda
+    passage: "p. 96"
+    volume: poetic-edda
+    pages: [136]
+    topics: [other]
+    says: >-
+      Thor has to go on foot in the last days, when the bridge is burning.
+      Others explain that the rainbow bridge grows hot in the sun when Thor
+      leaves the heavens, that is when a thunderstorm is over.
+    quotes:
+      - text: "Thor has to go on foot in the last days of the destruction, when the bridge is burning."
+        page: 136
+      - text: "when Thor leaves the heavens (i.e., when a thunder-storm is over) the rainbow-bridge becomes hot in the sun"
+        page: 136
+    names: ["Thor", "Bifrost"]
+    note: >-
+      Opinion on grimnismol 29. The stanza itself says "each day", not "in the
+      last days".
+
+  - id: be-p122
+    work: poetic-edda
+    passage: "p. 122"
+    volume: poetic-edda
+    pages: [162]
+    topics: [myth]
+    story: thor-and-utgard-loki
+    says: >-
+      The journeys of the thunder-god were almost as many as Othin's. Thor was
+      often worsted for a time but always came out ahead in the end. On his
+      journey in the East he met the giant Skrymir, and in the house of
+      Utgartha-Loki he lifted the cat that was really Mithgarthsorm.
+    quotes:
+      - text: "Thor was often temporarily worsted, but always managed to come out ahead in the end."
+        page: 162
+      - text: "lifted the cat which turned out to be Mithgarthsorm"
+        page: 162
+    names: ["Thor", "Skrymir", "Utgartha-Loki", "Mithgarthsorm"]
+    note: >-
+      Bellows retells Snorri here: the Prose Edda itself is the better source.
+
+  - id: be-p125
+    work: poetic-edda
+    passage: "p. 125"
+    volume: poetic-edda
+    pages: [165]
+    topics: [children, siblings, myth]
+    story: thor-and-hrungnir
+    says: >-
+      Magni is the son of Thor and the giantess Jarnsaxa. Three days old, he
+      was the only one of the gods strong enough to lift the dead Hrungnir's
+      foot from Thor's neck. He and his brother Mothi inherit the hammer.
+      Meili is a hardly known son of Othin.
+    quotes:
+      - text: "son of Thor and the giantess Jarnsaxa"
+        page: 165
+      - text: "though but three days old, was the only one of the gods strong enough to lift the dead giant’s foot from Thor’s neck"
+        page: 165
+    names: ["Magni", "Thor", "Jarnsaxa", "Hrungnir", "Mothi", "Meili"]
+    note: >-
+      Bellows retells Snorri here: the Prose Edda itself is the better source.
+      Hyndluljoth 38 has a Jarnsaxa among the nine mothers of another god,
+      whom the footnote calls Heimdall; no stanza calls her Magni's mother.
+
+  - id: be-p126
+    work: poetic-edda
+    passage: "p. 126–127"
+    volume: poetic-edda
+    pages: [166, 167]
+    topics: [myth, symbols]
+    story: thor-and-hrungnir
+    says: >-
+      Hrungnir wagered his head that his horse Gullfaxi was faster than
+      Sleipnir, lost, and got drunk in the home of the gods. Thor threw him
+      out and accepted his challenge. The giant's heart, head and shield were
+      of stone and his weapon was a grindstone. Thjalfi told him that Thor
+      would come out of the ground, so he stood on his shield. Mjollnir broke
+      the grindstone and his head; a piece of the stone knocked Thor down, and
+      the giant fell with his foot on Thor's neck.
+    quotes:
+      - text: "Thor ejected him, and accepted his challenge to a duel."
+        page: 166
+      - text: "The hammer Mjollnir shattered both the grindstone and Hrungnir’s"
+        page: 166
+      - text: "part of the grindstone knocked Thor down, and the giant fell with his foot on Thor’s neck"
+        page: 167
+    names: ["Hrungnir", "Thor", "Mjollnir", "Thjalfi", "Sleipnir", "Gullfaxi"]
+    note: >-
+      Bellows retells Snorri here: the Prose Edda itself is the better source.
+
+  - id: be-p128
+    work: poetic-edda
+    passage: "p. 128"
+    volume: poetic-edda
+    pages: [168]
+    topics: [myth, variant]
+    story: theft-of-idun
+    says: >-
+      The gods killed Thjazi when he chased Loki and Ithun in the shape of an
+      eagle and the fire they had lit burnt his wings. Snorri does not give
+      the deed to Thor in particular.
+    quotes:
+      - text: "Snorri’s prose version does not attribute this feat particularly to Thor."
+        page: 168
+    names: ["Thjazi", "Thor", "Loki", "Ithun"]
+    note: >-
+      Bellows retells Snorri here: the Prose Edda itself is the better source.
+      It disagrees with harbarthsljoth 19, where Thor boasts of the deed.
+
+  - id: be-p130
+    work: poetic-edda
+    passage: "p. 130"
+    volume: poetic-edda
+    pages: [170]
+    topics: [myth]
+    story: thor-and-utgard-loki
+    says: >-
+      Thor and his companions spent a night in a house in the forest and fled
+      from an earthquake and a terrible noise into a side room. In the morning
+      they found that it had been the giant Skrymir, who lay near them and
+      snored; the house was his glove and the side room its thumb. Skrymir was
+      in fact Utgartha-Loki.
+    quotes:
+      - text: "The house in which they had taken refuge was his glove, the smaller room being the thumb."
+        page: 170
+      - text: "Skrymir was in fact Utgartha-Loki himself."
+        page: 170
+    names: ["Thor", "Skrymir", "Utgartha-Loki", "Fjalar"]
+    note: >-
+      Bellows retells Snorri here: the Prose Edda itself is the better source.
+      He explains harbarthsljoth 26 by it; the name Fjalar there is, he
+      thinks, a confusion.
+
+  - id: be-p129
+    work: poetic-edda
+    passage: "p. 129–130"
+    volume: poetic-edda
+    pages: [169, 170]
+    topics: [domains]
+    says: >-
+      Nowhere but in Harbarthsljoth 24 is it said that Thor has a place for
+      dead peasants.
+    quotes:
+      - text: "Nowhere else is it indicated that Thor has an asylum for dead peasants."
+        page: 170
+    names: ["Thor"]
+    note: >-
+      Bellows sees in the poem a "vigorous piece of broad farce" and warns
+      against reading it as warrior class against peasants (p. 121–122).
+
+  - id: be-p134
+    work: poetic-edda
+    passage: "p. 134–136"
+    volume: poetic-edda
+    pages: [174, 175, 176]
+    topics: [names, consorts, parents]
+    says: >-
+      Sif is Thor's wife, and her lover is presumably Loki. Thor has various
+      names in the poems, such as Vingthor, Vingnir and Hlorrithi; Asathor
+      means "Thor of the Gods". Fjorgyn in Harbarthsljoth 56 evidently means
+      Jorth, Earth, Thor's mother.
+    quotes:
+      - text: "Sif: Thor’s wife, the lover being presumably Loki"
+        page: 174
+      - text: "Thor goes by various names in the poems: e.g., Vingthor, Vingnir, Hlorrithi. Asathor means “Thor of the Gods.”"
+        page: 175
+      - text: "it evidently means Jorth (Earth), Thor’s mother"
+        page: 176
+    names: ["Sif", "Thor", "Loki", "Vingthor", "Vingnir", "Hlorrithi", "Asathor", "Fjorgyn", "Jorth"]
+
+  - id: be-p138
+    work: poetic-edda
+    passage: "p. 138–139"
+    volume: poetic-edda
+    pages: [178, 179]
+    topics: [other]
+    says: >-
+      The Hymiskvitha was put together from scraps of material about Thor and
+      is almost certainly one of the latest poems on the gods, probably from
+      the first half of the eleventh century. Its two main stories are the
+      journey for Hymir's kettle and the fishing trip on which Thor caught
+      Mithgarthsorm.
+    quotes:
+      - text: "The poem is almost certainly one of the latest of those dealing with the gods"
+        page: 178
+      - text: "Thor’s expedition after Hymir’s kettle and the fishing trip in which he caught Mithgarthsorm"
+        page: 179
+    names: ["Thor", "Hymir", "Mithgarthsorm"]
+    note: >-
+      The editor's judgement of the poem.
+
+  - id: be-p142
+    work: poetic-edda
+    passage: "p. 142"
+    volume: poetic-edda
+    pages: [182]
+    topics: [names, domains]
+    says: >-
+      "The foeman of Hroth" means Thor, but nothing is known of an enemy with
+      this name. Thor is the friend of man, above all of the peasant class.
+      Veur is another name of Thor, of uncertain meaning.
+    quotes:
+      - text: "Concerning Thor as the friend of man, particularly of the peasant class"
+        page: 182
+      - text: "another name, of uncertain meaning, for Thor"
+        page: 182
+    names: ["Thor", "Hroth", "Veur"]
+
+  - id: be-p145
+    work: poetic-edda
+    passage: "p. 145"
+    volume: poetic-edda
+    pages: [185]
+    topics: [names, symbols]
+    says: >-
+      Thor is called lord of the goats because goats draw his chariot. "Warder
+      of men" and "the worm's destroyer" are Thor too: in the last battle he
+      slays Mithgarthsorm and is slain by it.
+    quotes:
+      - text: "Lord of the goats: Thor, because of his goat-drawn chariot."
+        page: 185
+      - text: "who in the last battle slays, and is slain by, Mithgarthsorm"
+        page: 185
+    names: ["Thor", "Lord of the goats", "Mithgarthsorm"]
+
+  - id: be-p146
+    work: poetic-edda
+    passage: "p. 146"
+    volume: poetic-edda
+    pages: [186]
+    topics: [myth, variant]
+    story: thor-and-hymir
+    says: >-
+      In Snorri's version Thor pulls so hard that his feet go through the
+      bottom of the boat and he stands on the sea floor. When he has the
+      serpent up, Hymir cuts the line, and so it escapes. Thor knocks Hymir
+      overboard with his hammer and wades ashore.
+    quotes:
+      - text: "When he pulls the serpent up, Hymir cuts the line with his bait-knife, which explains the serpent’s escape."
+        page: 186
+      - text: "Thor, in a rage, knocks Hymir overboard with his hammer, and then wades ashore."
+        page: 186
+    names: ["Thor", "Hymir"]
+    note: >-
+      Bellows retells Snorri here: the Prose Edda itself is the better source.
+      It disagrees with hymiskvitha 25–40, where nobody cuts the line and the
+      two row home together. Bellows thinks that a line or more is lost in
+      stanza 25.
+
+  - id: be-p149
+    work: poetic-edda
+    passage: "p. 149–150"
+    volume: poetic-edda
+    pages: [189, 190]
+    topics: [myth, symbols, variant]
+    story: thor-and-utgard-loki
+    says: >-
+      In Snorri Thor sets out with Loki, not Tyr, and cooks his own goats for
+      supper at a peasant's house. The peasant's son Thjalfi splits a leg-bone
+      for the marrow. Next morning Thor calls the goats to life again, but one
+      is lame, and the peasant gives him both his children as servants. Snorri
+      does not blame Loki.
+    quotes:
+      - text: "Thor was ready to proceed with his journey, he called the goats to life again, but one of them proved irretrievably lame"
+        page: 189
+      - text: "Snorri does not indicate that Loki was in any way to blame."
+        page: 190
+    names: ["Thor", "Loki", "Thjalfi", "Tyr"]
+    note: >-
+      Bellows retells Snorri here: the Prose Edda itself is the better source.
+      It disagrees with hymiskvitha 38, where the evil Loki has lamed the goat
+      on the way home from Hymir.
+
+  - id: be-p152
+    work: poetic-edda
+    passage: "p. 152"
+    volume: poetic-edda
+    pages: [192]
+    topics: [myth, symbols]
+    story: treasures-of-the-gods
+    says: >-
+      Loki cut off the hair of Sif, Thor's wife. The angry Thor made him have
+      the dwarfs fashion new hair of gold for her.
+    quotes:
+      - text: "Loki cut off her hair, and, at the command of the wrathful Thor, was compelled to have the dwarfs fashion her a new supply of hair out of gold"
+        page: 192
+    names: ["Sif", "Loki", "Thor"]
+    note: >-
+      Bellows retells Snorri here: the Prose Edda itself is the better source.
+      Also on p. 101.
+
+  - id: be-p170
+    work: poetic-edda
+    passage: "p. 170"
+    volume: poetic-edda
+    pages: [210]
+    topics: [myth, parents, variant]
+    story: ragnarok
+    says: >-
+      Thor is the son of Othin and Jorth, Earth. According to Snorri and
+      Voluspo 56 he fights with Mithgarthsorm and not with Fenrir, whom Vithar
+      kills.
+    quotes:
+      - text: "Son of Earth: Thor, son of Othin and Jorth (Earth)."
+        page: 210
+      - text: "fights with Mithgarthsorm and not with Fenrir, who is killed by Vithar"
+        page: 210
+    names: ["Thor", "Othin", "Jorth", "Mithgarthsorm", "Fenrir", "Vithar"]
+    note: >-
+      Bellows corrects lokasenna 58, where Loki says that Thor shall fight
+      with the wolf.
+
+  - id: be-p171
+    work: poetic-edda
+    passage: "p. 171"
+    volume: poetic-edda
+    pages: [211]
+    topics: [myth, symbols]
+    story: thor-and-utgard-loki
+    says: >-
+      "Hrungnir's slayer" is the hammer. On the day after the night in the
+      glove Skrymir puts all the food in his wallet, and Thor cannot loosen
+      the straps. In a rage he strikes the sleeping giant three times on the
+      head, but Skrymir dodges the blows.
+    quotes:
+      - text: "Thor tries to get at the food, but cannot loosen the straps of the wallet"
+        page: 211
+    names: ["Thor", "Skrymir", "Hrungnir"]
+    note: >-
+      Bellows retells Snorri here: the Prose Edda itself is the better source.
+
+  - id: be-p174
+    work: poetic-edda
+    passage: "p. 174"
+    volume: poetic-edda
+    pages: [214]
+    topics: [names, symbols, other]
+    says: >-
+      The Thrymskvitha took its present form about 900 and is one of the
+      oldest poems of the collection. Snorri does not quote it, and its story
+      does not stand in the Prose Edda. Vingthor is "Thor the Hurler"; the
+      hammer is Mjollnir.
+    quotes:
+      - text: "nor, rather oddly, does the story occur in the Prose Edda"
+        page: 214
+      - text: "Vingthor (“Thor the Hurler”) : another name for Thor"
+        page: 214
+    names: ["Thor", "Vingthor", "Mjollnir"]
+    note: >-
+      So the theft of the hammer rests on this one poem in the library;
+      Bellows names no other source.
+
+  - id: be-p179
+    work: poetic-edda
+    passage: "p. 179"
+    volume: poetic-edda
+    pages: [219]
+    topics: [symbols]
+    says: >-
+      Thor's wagon was always drawn by goats.
+    quotes:
+      - text: "Thor’s wagon was always drawn by goats"
+        page: 219
+    names: ["Thor"]
+
+  - id: be-p182
+    work: poetic-edda
+    passage: "p. 181–182"
+    volume: poetic-edda
+    pages: [221, 222]
+    topics: [symbols, worship]
+    says: >-
+      What it means to hallow the bride with the hammer is not clear, but
+      other kinds of consecration with the sign of the hammer are known.
+      Snorri has Thor hallow his cooked goat with it. One of the oldest runic
+      signs, thought to have magic power, was named Thor's-hammer.
+    quotes:
+      - text: "references to other kinds of consecration, though not of a bride, with the “sign of the hammer.”"
+        page: 222
+      - text: "One of the oldest runic signs, supposed to have magic power, was named Thor’s-hammer."
+        page: 222
+    names: ["Thor's-hammer", "Vor"]
+    note: >-
+      Bellows also quotes Vigfusson, for whom the hammer was a holy sign of
+      the heathens like the cross of the Christians.
+
+  - id: be-p184
+    work: poetic-edda
+    passage: "p. 184"
+    volume: poetic-edda
+    pages: [224]
+    topics: [children, consorts, symbols]
+    says: >-
+      The bride in the Alvissmol is Thor's daughter. The only daughter of his
+      whose name is recorded is Thruth, "Might". Her mother was Sif, Thor's
+      wife; his sons were born of a giantess. Thor travels habitually in a
+      wagon drawn by goats.
+    quotes:
+      - text: "is the only daughter of his whose name is recorded"
+        page: 224
+      - text: "Her mother was Sif, Thor’s wife, whereas the god’s sons were born of a giantess."
+        page: 224
+      - text: "Thor, who travels habitually on his goat-drawn wagon"
+        page: 224
+    names: ["Thor", "Thruth", "Sif"]
+    note: >-
+      The poem does not name the daughter. Thruth does not appear elsewhere in
+      the poems, as the note says.
+
+  - id: be-p185
+    work: poetic-edda
+    passage: "p. 185"
+    volume: poetic-edda
+    pages: [225]
+    topics: [appearance, names]
+    says: >-
+      Alvis takes Thor for a tramp; the god's uncouth appearance often leads
+      to such mistakes. Sithgrani, "Long-Beard", is Othin.
+    quotes:
+      - text: "Alvis takes Thor for a tramp, the god’s uncouth appearance often leading to such mistakes"
+        page: 225
+    names: ["Alvis", "Thor", "Sithgrani", "Othin"]
+    note: >-
+      Bellows refers to harbarthsljoth 6 for the same.
+
+  - id: be-p194
+    work: poetic-edda
+    passage: "p. 194"
+    volume: poetic-edda
+    pages: [234]
+    topics: [myth]
+    story: thor-and-alvis
+    says: >-
+      The dwarfs cannot endure sunlight: it turns them into stone.
+    quotes:
+      - text: "Concerning the inability of the dwarfs to endure sunlight, which turns them into stone"
+        page: 234
+    names: ["Alvis"]
+    note: >-
+      Explains the end of the Alvissmol, which only says that the day has
+      caught the dwarf.
+
+silent:
+  - topic: birth
+    how: >-
+      No footnote or introductory note read tells of the birth or childhood.
+  - topic: festivals
+    how: >-
+      No footnote or introductory note read names a feast.

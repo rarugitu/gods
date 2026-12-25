@@ -1,0 +1,104 @@
+id: bifrost
+kind: place
+term:
+  en: Bifrost
+  pl: Bifrost
+pantheons:
+  - norse
+claims:
+  - id: g1
+    text:
+      en: Bifrost is the rainbow, a bridge that the gods made from earth to heaven.
+      pl: "Bifrost to tęcza, most, który bogowie zbudowali z ziemi do nieba."
+    cites:
+      - source: prose-edda
+        work: gylfe
+        passage: "13"
+        volume: prose-edda
+        pages: [76]
+        quotes:
+          - text: the gods made a bridge from earth to heaven, which is called Bifrost ?
+          - text: It may be that you call it the rainbow.
+      - source: prose-edda
+        work: gylfe
+        passage: "15"
+        volume: prose-edda
+        pages: [82]
+        quotes:
+          - text: "Does fire burn over Bifrost ? Har answered : The red which you see in the rainbow is burning fire."
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:3d8d1c51cf3bb633
+  - id: g2
+    text:
+      en: "[[norse/heimdall|Heimdall]] guards it against the mountain giants."
+      pl: "[[norse/heimdall|Heimdall]] strzeże tego mostu przed górskimi olbrzymami."
+    cites:
+      - source: prose-edda
+        work: gylfe
+        passage: "27"
+        volume: prose-edda
+        pages: [96]
+        quotes:
+          - text: Heimdal is the name of one.
+          - text: near Bifrost. He is the ward of the gods, and sits at the end of heaven, guarding the bridge against the mountain-giants.
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:df8a0d763a949a80
+  - id: g3
+    text:
+      en: At [[glossary:ragnarok|Ragnarok]] it breaks to pieces when Surt, the ruler of the world of fire, and his followers ride over it.
+      pl: "W czasie [[glossary:ragnarok|Ragnarok]] most rozpada się na kawałki, gdy jedzie po nim Surt, władca świata ognia, ze swoją drużyną."
+    cites:
+      - source: prose-edda
+        work: gylfe
+        passage: "55"
+        volume: prose-edda
+        pages: [148, 150]
+        quotes:
+          - text: "RAGNAROK. 55. Then said Ganglere: What tidings are to be told of"
+            page: 148
+          - text: Surt rides first
+            page: 150
+          - text: As they ride over Bifrost it breaks to pieces
+            page: 150
+      - source: edition-notes
+        work: poetic-edda
+        passage: p. 73
+        volume: poetic-edda
+        pages: [113]
+        quotes:
+          - text: "Surt: the ruler of the fire-world"
+          - text: comes to attack the gods in the last battle
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:f385bdcadf545d92
+flags:
+  - note: "Surt's followers in g3: „drużyna”, „orszak” or „zwolennicy”? Recommended: „drużyna”, the band of a leader; „orszak” is a procession, „zwolennicy” are supporters. The name: Bifrost (Bifrostu), but not declined beside „most” or „tęcza”."
+    by: translator
+    lang: pl
+    date: 2026-12-24
+    status: resolved
+    answer: "„Drużyna”; Bifrost (Bifrostu), not declined beside „most” or „tęcza”, as recommended (standing rule of the owner, 2026-12-24)."
+checked:
+  en:
+    date: 2026-12-24
+    fingerprint: sha256:3ef618d09f89d99ddadc6eff5860b724c452119e8214acc3d36e0521877332fa
+  pl:
+    date: 2026-12-24
+    fingerprint: sha256:e0ef354ab3492bc406adf54517db7eccbf31d763e296d7edf7c4160d4c013151
+    of: sha256:966fb4965da9a8feff65b8b391b1ffcbc1c9c9c57d37efce2c2c403385118b85
+approvals:
+  en:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:3ef618d09f89d99ddadc6eff5860b724c452119e8214acc3d36e0521877332fa
+    with: norse/heimdall
+  pl:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:e0ef354ab3492bc406adf54517db7eccbf31d763e296d7edf7c4160d4c013151
+    with: norse/heimdall

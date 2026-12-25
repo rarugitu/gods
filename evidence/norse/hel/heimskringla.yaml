@@ -1,0 +1,81 @@
+god: norse/hel
+source: heimskringla
+harvested: 2026-12-24
+
+search:
+  - how: "node tools/sources/find.ts norse/hel --source heimskringla --content text: 5 hits (5 sure), all read in context. Two stand in Laing's footnotes (scan pages 255 and 282); his words are not harvested here (rule 6)"
+  - how: "The Ynglinga Saga was read whole (heimskringla-1, scan pages 240–285), with the verses and the footnotes. Hel stands only in three verses of the poet Thiodolf on the deaths of kings, never in the prose. The common word 'hell' in the verses (258, 282) is not the goddess"
+coverage: full
+unread: ""
+
+passages:
+  - id: y20
+    work: ynglinga-saga
+    passage: "20"
+    volume: heimskringla-1
+    pages: [255]
+    topics: [parents, domains]
+    says: >-
+      Thiodolf's verse on the death of King Dyggve says that Loke's daughter
+      wanted a husband of Ingve's race in her house, and therefore snatched
+      Dyggve away from the light of day. The prose says that he died in his
+      bed.
+    quotes:
+      - text: "For Loke's daughter* in her house Of Ingve's race would have a spouse"
+        page: 255
+      - text: "Therefore the fell-one snatched away Brave Dyggve from the light of day."
+        page: 255
+    names: [Loke, Ingve, Dyggve]
+    note: "Speaker of the verse: the poet Thiodolf. The goddess, but the verse does not name her; Laing's footnote does (Hael), and so does the verse in chapter 51 (y51). The asterisk in the first quote is the mark of that footnote. The marriage is the poet's figure for the king's death."
+
+  - id: y51
+    work: ynglinga-saga
+    passage: "51"
+    volume: heimskringla-1
+    pages: [282]
+    topics: [names, parents, domains]
+    says: >-
+      Thiodolf's verse on King Eystein, who was knocked overboard at sea,
+      says that grim Haele, Lokke's girl, clutched his soul away.
+    quotes:
+      - text: "Of Lokkef, Tempest's brother's girl, Grim Haele, clutched his soul away"
+        page: 282
+    names: [Lokke, Haele, Eystein]
+    note: "Speaker of the verse: the poet Thiodolf. The goddess. The f of 'Lokkef' is the mark of Laing's footnote. Eystein dies neither of sickness nor of old age: compare prose-edda gylfe 34 (g34b), where those two deaths lead to Hel."
+
+  - id: y52
+    work: ynglinga-saga
+    passage: "52"
+    volume: heimskringla-1
+    pages: [283]
+    topics: [domains]
+    says: >-
+      Halfdan the Mild died in his bed of sickness. Thiodolf's verse says
+      that the king was called away to Odin's Thing by Haele's summons.
+    quotes:
+      - text: "he died there on the bed of sickness"
+        page: 283
+      - text: "By Hsele's summons, a great king Was called away to Odin's Thing"
+        page: 283
+    names: [Haele, Odin, Halfdan]
+    note: "Speaker of the verse: the poet Thiodolf. The goddess. The verse sets her and Odin side by side: she summons, and the king goes to Odin's assembly. The stored text prints her name as 'Hsele'."
+
+silent:
+  - topic: symbols
+    how: "The saga was read whole; nothing is told."
+  - topic: siblings
+    how: "The saga was read whole; none is named."
+  - topic: consorts
+    how: "The saga was read whole. The 'spouse' of y20 is a dead king, in a figure of the poet; no husband is told of."
+  - topic: children
+    how: "The saga was read whole; none is named."
+  - topic: birth
+    how: "The saga was read whole; nothing is told."
+  - topic: myth
+    how: "The saga was read whole. It tells no story in which she acts."
+  - topic: worship
+    how: "The saga was read whole. No sacrifice or temple is hers."
+  - topic: festivals
+    how: "The saga was read whole; none is named."
+  - topic: appearance
+    how: "The saga was read whole. 'Grim' (y51) is all that is said."

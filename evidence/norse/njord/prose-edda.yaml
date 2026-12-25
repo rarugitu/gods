@@ -1,0 +1,185 @@
+god: norse/njord
+source: prose-edda
+harvested: 2026-12-24
+
+search:
+  - how: "node tools/sources/find.ts norse/njord --source prose-edda --content text: 11 hits (11 sure, 0 to read), all read in context"
+  - how: "Read whole, for eight gods at once: The Fooling of Gylfe, its Afterword, Brage's Talk, its Afterword and the Extracts from the Poetical Diction (scan pages 57–227); of the Foreword scan pages 48–54, the other pages by their hits"
+  - how: "Every passage kept here was compared with the same passage of juengere-edda; the result opens each note. Where Anderson's passage is a stanza that Felix Genzmer translated in the German book, the note says that the comparison is not possible"
+  - how: "Passed over as bare mentions: Njord in the lists of two feasts (161, 195)"
+  - how: "Anderson's own pages (preface, introduction, notes, vocabulary, index) and his footnotes are not harvested here; they belong to edition-notes"
+coverage: full
+unread: ""
+
+passages:
+  # Foreword: the gods as men from Troy
+  - id: f7
+    work: foreword
+    passage: "7"
+    volume: prose-edda
+    pages: [50]
+    topics: [names, variant, other]
+    says: >-
+      Saturn, maimed by his son Jupiter, fled from Crete to Italy,
+      changed his name and called himself Njord, so that his son should
+      not find him. He was the first there to teach men to plow and
+      plant vineyards, and he became chief over all the realms there.
+    quotes:
+      - text: "he changed his name and called himself Njord"
+        page: 50
+      - text: "He was the first there to teach men to plow and plant vineyards."
+        page: 50
+    names: [Njord, Saturn]
+    note: "Cross-check: not found in juengere-edda, which has no Foreword. The learned Foreword makes Njord a man, Saturn of Crete. Disagrees with gylfe 23 (g23b), where he was brought up in Vanaheim."
+
+  # The Fooling of Gylfe. Har, Jafnhar and Thride answer Ganglere (King Gylfe).
+  - id: g23a
+    work: gylfe
+    passage: "23"
+    volume: prose-edda
+    pages: [92]
+    topics: [domains, worship, other]
+    says: >-
+      The third asa is Njord. He lives in Noatun, in heaven. He rules
+      the course of the wind and calms sea and fire. Seafarers and
+      fishermen call on him. He is so rich that he can give land and
+      wealth to those who ask him.
+    quotes:
+      - text: "He dwells in Noatun, which is in heaven. He rules the course of the wind and checks the fury of the sea and of fire."
+        page: 92
+      - text: "He is so rich and wealthy that he can give broad lands and abun- dance to those who call on him for them."
+        page: 92
+    names: [Njord, Noatun]
+    note: "Cross-check: juengere-edda gylfaginning 23 (scan pages 78, 79) agrees. 'He is invoked by sea- farers and by fishermen' is broken over a line and not quoted."
+
+  - id: g23b
+    work: gylfe
+    passage: "23"
+    volume: prose-edda
+    pages: [92]
+    topics: [birth, myth, names]
+    story: war-of-the-aesir-and-vanir
+    says: >-
+      Njord was brought up in Vanaheim. The vans gave him to the gods as
+      a hostage, and the gods gave Honer in return.
+    quotes:
+      - text: "He was fostered in Vanaheim, but the vans"
+        page: 92
+      - text: "gave him as a hostage to the gods, and received in his stead as an asa-hostage the god whose name is Honer."
+        page: 92
+    names: [Njord, Vanaheim, Honer]
+    note: "Cross-check: juengere-edda gylfaginning 23 (scan page 79) agrees except: who made the peace. Anderson has 'He established peace between the gods and vans', which reads as Njord; the German 'dieser gereichte Göttern und Wanen zur Versöhnung' refers to Hönir, named just before. `says` leaves the point out. The German also states 'Vom Asengeschlecht ist Njörd nicht' (he is not of the race of the asas), which Anderson lacks. The war itself is told in brage 3 (scan page 168), without Njord's name."
+
+  - id: g23c
+    work: gylfe
+    passage: "23"
+    volume: prose-edda
+    pages: [92, 93]
+    topics: [consorts, myth]
+    story: njord-and-skadi
+    says: >-
+      Njord married Skade, daughter of the giant Thjasse. She wished to
+      live in her father's home in the mountains, in Thrymheim; he
+      wished to be near the sea. They agreed to spend some nights in
+      each place by turns. In the end Skade went up to the mountain and
+      lived in Thrymheim.
+    quotes:
+      - text: "Njord took to wife Skade, a daughter of the giant Thjasse. She wished to live where her father had dwelt, that is, on the mountains in Thrymheim"
+        page: 92
+      - text: "Njord, on the other hand, preferred to be near the sea."
+        page: 92
+      - text: "Then went Skade up on the mountain, and -dwelt in Thrymheim."
+        page: 93
+    names: [Njord, Skade, Thjasse, Thrymheim, Noatun]
+    note: "Cross-check: juengere-edda gylfaginning 23 (scan page 79) disagrees on the nights: Anderson 'nine nights in Thrymheim and three in Noatun', the German 'immer neun Tage in Thrymheim, und dann neun Tage in Noatun' (nine and nine). The rest agrees; `says` leaves the numbers out. How she came to marry him is in brage 2 (b2e)."
+
+  - id: g23d
+    work: gylfe
+    passage: "23"
+    volume: prose-edda
+    pages: [93]
+    topics: [myth]
+    story: njord-and-skadi
+    says: >-
+      Back from the mountains Njord sang that he was weary of them after
+      nine nights: the howl of the wolves sounded ill beside the song of
+      the swans. Skade sang that she could not sleep by the sea for the
+      scream of the birds; the mew woke her every morning.
+    quotes:
+      - text: "The howl of the wolves Methought sounded ill To the song of the swans."
+        page: 93
+      - text: "Sleep I could not On my sea-strand couch, For the scream of the sea-fowl."
+        page: 93
+    names: [Njord, Skade, Noatun]
+    note: "Cross-check: not possible, the German verse is excluded. The prose around it agrees that each of them made such verses (juengere-edda gylfaginning 23, scan page 79). A quote in verse: the best short quote on the marriage in this book."
+
+  - id: g24a
+    work: gylfe
+    passage: "24"
+    volume: prose-edda
+    pages: [93, 94]
+    topics: [children]
+    says: >-
+      Njord in Noatun then had two children, a son Frey and a daughter
+      Freyja. They were fair of face and mighty.
+    quotes:
+      - text: "Njord, in Noatun, afterward begat two"
+        page: 93
+      - text: "They were fair of face, and"
+        page: 93
+      - text: "Frey is the most famous of the asas."
+        page: 94
+    names: [Njord, Frey, Freyja, Noatun]
+    note: "Cross-check: juengere-edda gylfaginning 24 (scan page 80) agrees. The mother is not named; the sentence follows the account of the marriage with Skade. The stored text prints the son's name here as 'Fray'."
+
+  - id: g38b
+    work: gylfe
+    passage: "38"
+    volume: prose-edda
+    pages: [109, 110]
+    topics: [myth]
+    story: freyr-and-gerd
+    says: >-
+      Njord sent for Skirner, Frey's servant, and told him to ask Frey
+      why he was so angry that he spoke to nobody. Frey said that he had
+      seen a beautiful woman and could not live if he did not get her.
+      He told Skirner to ask for her hand and bring her home, with or
+      without her father's consent.
+    quotes:
+      - text: "Then Njord sent for Skirner, Frey's servant, bade him go to Frey and ask him with whom he was so angry"
+        page: 109
+      - text: "for her sake he had become so filled with grief, that he could not live any longer if he could not get her"
+        page: 110
+    names: [Njord, Frey, Skirner]
+    note: "Cross-check: juengere-edda gylfaginning 37 (scan page 90) agrees. Njord's part in the story is only this errand. The woman is Gerd, Gymer's daughter (scan page 109)."
+
+  # Brage's Talk. Brage tells the stories to Æger.
+  - id: b2e
+    work: brage
+    passage: "2"
+    volume: prose-edda
+    pages: [166]
+    topics: [myth, consorts, appearance]
+    story: skadis-atonement
+    says: >-
+      First, Skade was to choose a husband among the asas, but she might
+      see only their feet. She saw one pair that was wonderfully
+      beautiful and said: 'This one I choose! On Balder there are few
+      blemishes.' But it was Njord of Noatun.
+    quotes:
+      - text: "she should choose herself a husband among the asas, but she was to make her choice by the feet"
+        page: 166
+      - text: "On Balder there are few blemishes. But it was Njord, from Noatun."
+        page: 166
+    names: [Skade, Balder, Njord, Noatun]
+    note: "Cross-check: juengere-edda skaldskaparmal 1 (scan page 126) agrees. Njord does not act or speak here."
+
+silent:
+  - topic: festivals
+    how: "No passage names a feast held for the god or a date."
+  - topic: siblings
+    how: "No passage names a brother or a sister."
+  - topic: parents
+    how: "No passage names his parents; he was brought up in Vanaheim (gylfe 23)."
+  - topic: symbols
+    how: "No passage gives the god an animal, a plant or an object."

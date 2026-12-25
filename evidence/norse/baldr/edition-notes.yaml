@@ -1,0 +1,240 @@
+god: norse/baldr
+source: edition-notes
+harvested: 2026-12-24
+
+search:
+  - how: >-
+      Only the volume poetic-edda (Bellows) was searched here: his introductory
+      notes and the footnotes at the foot of the pages. The source edition-notes
+      has no name map; the hits of find.ts norse/baldr --source poetic-edda were
+      used, and all footnotes on scan pages 41–67, 107–109, 117–242, 257–291 and
+      399–404 were read whole.
+  - how: >-
+      Where Bellows only retells Snorri, a note says so and the entry is short:
+      the Prose Edda itself is harvested in its own files. Theories of a solar
+      or nature myth are left out.
+coverage: partial
+unread: >-
+  The volumes prose-edda (Anderson), juengere-edda (Neckel and Niedner),
+  heimskringla (Laing) and saxo (Elton and Powell); in Bellows his general
+  introduction (scan pages 15–37), the footnotes to the poems about heroes
+  beyond the pages with a hit, and his index of names.
+
+passages:
+  - id: be-p1
+    work: poetic-edda
+    passage: "p. 1–2"
+    volume: poetic-edda
+    pages: [41, 42]
+    topics: [myth]
+    story: death-of-baldr
+    says: >-
+      Baldr, the best and fairest of the gods, is slain through the wiles of
+      Loki. After the end he comes back to the new world.
+    quotes:
+      - text: "of the slaying of Baldr, best and fairest of the gods, through the wiles of Loki"
+        page: 41
+      - text: "Baldr comes back"
+        page: 42
+    names: ["Baldr", "Loki"]
+    note: >-
+      The editor's summary of the Voluspo. The poem itself does not call Baldr
+      best or fairest.
+
+  - id: be-p14
+    work: poetic-edda
+    passage: "p. 14–15"
+    volume: poetic-edda
+    pages: [54, 55]
+    topics: [myth, parents, siblings]
+    story: death-of-baldr
+    says: >-
+      The death of Baldr, the son of Othin and Frigg, was the first of the
+      great disasters to the gods. Frigg had demanded an oath of all things
+      that they would not harm him; only the mistletoe she thought too weak to
+      ask. So the gods made a sport of throwing weapons at him, who took no
+      hurt. Loki brought the mistletoe to Baldr's blind brother Hoth and
+      guided his hand. Baldr was slain, and grief came upon all the gods.
+      Othin begot Vali to avenge him.
+    quotes:
+      - text: "The death of Baldr, the son of Othin and Frigg, was the first of the great disasters to the gods."
+        page: 54
+      - text: "saving only the mistletoe, which she thought too weak"
+        page: 54
+      - text: "brought the mistletoe to Baldr’s blind brother, Hoth, and guided his hand in hurling the twig"
+        page: 55
+    names: ["Baldr", "Othin", "Frigg", "Loki", "Hoth", "Vali"]
+    note: >-
+      Bellows retells Snorri here: the Prose Edda itself is the better source.
+
+  - id: be-p25
+    work: poetic-edda
+    passage: "p. 25"
+    volume: poetic-edda
+    pages: [65]
+    topics: [siblings, myth]
+    story: ragnarok
+    says: >-
+      Baldr and his brother Hoth, who slew him unwittingly at Loki's
+      instigation, return together. Their union is a sign of the new age of
+      peace. They live in Valhall, for Hropt is Othin.
+    quotes:
+      - text: "Baldr and his brother, Hoth, who unwittingly slew him at Loki’s instigation, return together, their union being a symbol of the new age of peace."
+        page: 65
+    names: ["Baldr", "Hoth", "Loki", "Hropt", "Othin"]
+    note: >-
+      That it is a symbol is the editor's reading.
+
+  - id: be-p83
+    work: poetic-edda
+    passage: "p. 83"
+    volume: poetic-edda
+    pages: [123]
+    topics: [myth, parents]
+    story: death-of-baldr
+    says: >-
+      The son in whose ear Othin spoke in Vafthruthnismol 54 is Baldr. Only
+      Othin himself could answer the question.
+    quotes:
+      - text: "His son: Baldr."
+        page: 123
+      - text: "unanswerable save by Othin himself"
+        page: 123
+    names: ["Baldr", "Othin"]
+
+  - id: be-p90
+    work: poetic-edda
+    passage: "p. 90"
+    volume: poetic-edda
+    pages: [130]
+    topics: [names, appearance, other]
+    says: >-
+      Breithablik, "Wide-Shining", is the house in heaven, free from
+      everything unclean, in which Baldr lived, the fairest and best of the
+      gods.
+    quotes:
+      - text: "the house in heaven, free from everything unclean, in which Baldr"
+        page: 130
+      - text: "the fairest and best of the gods, lived"
+        page: 130
+    names: ["Breithablik", "Baldr"]
+
+  - id: be-p91
+    work: poetic-edda
+    passage: "p. 91"
+    volume: poetic-edda
+    pages: [131]
+    topics: [children, consorts]
+    says: >-
+      Snorri tells that Forseti is the son of Baldr and of Nanna, the daughter
+      of Nep.
+    quotes:
+      - text: "the son of Baldr and Nanna, daughter of Nep"
+        page: 131
+    names: ["Forseti", "Baldr", "Nanna", "Nep"]
+    note: >-
+      Bellows retells Snorri here: the Prose Edda itself is the better source.
+      The poems read here never name Baldr's wife or son as such.
+
+  - id: be-p114
+    work: poetic-edda
+    passage: "p. 114"
+    volume: poetic-edda
+    pages: [154]
+    topics: [symbols, myth]
+    story: death-of-baldr
+    says: >-
+      The ring Draupnir, "Dropper", was made by the dwarfs for Othin, who laid
+      it on Baldr's pyre. Baldr sent it back to him from hell. How Freyr got
+      it is told nowhere.
+    quotes:
+      - text: "made by the dwarfs for Othin, who laid it on Baldr’s pyre when the latter’s corpse was burned"
+        page: 154
+      - text: "Baldr, however, sent the ring back to Othin from hell."
+        page: 154
+    names: ["Draupnir", "Othin", "Baldr", "Freyr"]
+    note: >-
+      Bellows retells Snorri here: the Prose Edda itself is the better source.
+
+  - id: be-p161
+    work: poetic-edda
+    passage: "p. 161"
+    volume: poetic-edda
+    pages: [201]
+    topics: [myth]
+    story: death-of-baldr
+    says: >-
+      Baldr was slain through Loki's cunning by the blind Hoth.
+    quotes:
+      - text: "slain through Loki’s cunning by the blind Hoth"
+        page: 201
+    names: ["Baldr", "Loki", "Hoth"]
+    note: >-
+      Explains lokasenna 27–28.
+
+  - id: be-p195
+    work: poetic-edda
+    passage: "p. 195–196"
+    volume: poetic-edda
+    pages: [235, 236]
+    topics: [parents, other]
+    says: >-
+      The Baldrs Draumar is close to the Voluspo in matter and style and not
+      later than the first half of the tenth century. Baldr, the best and
+      noblest of the gods, is hardly ever mentioned but in connection with his
+      death; Snorri has one short passage that praises his virtue and beauty.
+    quotes:
+      - text: "this best and noblest of the gods, the son of Othin and"
+        page: 235
+      - text: "He is almost never mentioned anywhere except in connection with the story of his death, though Snorri has one short passage praising his virtue and beauty."
+        page: 236
+    names: ["Baldr", "Othin", "Frigg"]
+    note: >-
+      Useful for a page that says how little the poems tell of him.
+
+  - id: be-p199
+    work: poetic-edda
+    passage: "p. 199"
+    volume: poetic-edda
+    pages: [239]
+    topics: [myth]
+    story: death-of-baldr
+    says: >-
+      The lines on the maidens who shall weep are thoroughly obscure.
+      According to Bugge they are the waves, the daughters of the sea-god
+      Ægir, whose grief for Baldr will toss the ships to the sky.
+    quotes:
+      - text: "the maidens who are to weep for Baldr are the daughters of the sea-god Ægir, the waves"
+        page: 239
+    names: ["Baldr", "Ægir"]
+    note: >-
+      A guess of Bugge's that Bellows reports.
+
+  - id: be-p228
+    work: poetic-edda
+    passage: "p. 227–228"
+    volume: poetic-edda
+    pages: [267, 268]
+    topics: [other]
+    says: >-
+      Snorri lists twelve gods besides Othin, Baldr among them; so the gods
+      were counted eleven after his death.
+    quotes:
+      - text: "various references to the “twelve” gods (including Baldr)"
+        page: 268
+    names: ["Baldr", "Othin"]
+
+silent:
+  - topic: domains
+    how: >-
+      No footnote or introductory note read says what the god rules.
+  - topic: birth
+    how: >-
+      No footnote or introductory note read tells of the birth or childhood.
+  - topic: worship
+    how: >-
+      No footnote or introductory note read speaks of sacrifice, temples or
+      prayer to the god.
+  - topic: festivals
+    how: >-
+      No footnote or introductory note read names a feast.
