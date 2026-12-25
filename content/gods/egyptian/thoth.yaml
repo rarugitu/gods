@@ -1,0 +1,1122 @@
+id: thoth
+pantheon: egyptian
+type: god
+name:
+  en: Thoth
+original:
+  text: Teḥuti
+  lang: egy-Latn
+otherNames:
+  - text: Thout
+    lang: en
+    cites:
+      - source: mueller
+        passage: p. 34
+        volume: mythology-of-all-races-12
+        pages:
+          - 60
+        quotes:
+          - text: Thout is sometimes
+  - text: Thoth
+    lang: pl
+    cites:
+      - source: swiecicki
+        passage: p. 241
+        volume: swiecicki
+        pages:
+          - 246
+        quotes:
+          - text: Bóg Thoth
+
+domains:
+  - domain: moon
+    cites:
+      - source: breasted
+        passage: p. 12
+        volume: breasted
+        pages:
+          - 36
+        quotes:
+          - text: his friend Thoth the Moon-god
+      - source: mueller
+        passage: p. 33
+        volume: mythology-of-all-races-12
+        pages:
+          - 59
+        quotes:
+          - text: white ibis-god Thout(i)
+  - domain: wisdom
+    cites:
+      - source: mueller
+        passage: p. 34
+        volume: mythology-of-all-races-12
+        pages:
+          - 60
+        quotes:
+          - text: the deity of wisdom, the patron of scribes
+          - text: Thout is sometimes
+  - domain: writing
+    cites:
+      - source: book-of-the-dead
+        work: other-texts
+        passage: p. 25
+        volume: book-of-the-dead-1
+        pages:
+          - 133
+        quotes:
+          - text: Thoth, the scribe of the gods
+      - source: mueller
+        passage: p. 33
+        volume: mythology-of-all-races-12
+        pages:
+          - 59
+        quotes:
+          - text: white ibis-god Thout(i)
+          - text: and writing
+  - domain: magic
+    cites:
+      - source: book-of-the-dead
+        work: chapters
+        passage: 183 p. 625
+        volume: book-of-the-dead-3
+        pages:
+          - 113
+        quotes:
+          - text: of the god Thoth
+          - text: the magical power of the words of his utterance
+      - source: mueller
+        passage: p. 200
+        volume: mythology-of-all-races-12
+        pages:
+          - 234
+        quotes:
+          - text: The master of sorcery among the male divinities is Thout
+  - domain: justice
+    cites:
+      - source: book-of-the-dead
+        work: other-texts
+        passage: p. 26
+        volume: book-of-the-dead-1
+        pages:
+          - 134
+        quotes:
+          - text: Thoth, the judge of Right and Truth of the great
+
+symbols:
+  - id: ibis
+    name:
+      en: Ibis
+    cites:
+      - source: legends-of-the-gods
+        passage: p. 35
+        volume: legends-of-the-gods
+        pages:
+          - 161
+        quotes:
+          - text: shall come into being the Ibis (Aabi) bird of Thoth
+      - source: gods-of-the-egyptians
+        work: vol-1
+        passage: p. 401
+        volume: gods-of-the-egyptians-1
+        pages:
+          - 446
+        quotes:
+          - text: human form with the head of an ibis
+  - id: dog-headed-ape
+    name:
+      en: Dog-headed ape
+    cites:
+      - source: book-of-the-dead
+        work: other-texts
+        passage: p. 25
+        volume: book-of-the-dead-1
+        pages:
+          - 133
+        quotes:
+          - text: sits the dog-headed ape, the companion of Thoth
+      - source: legends-of-the-gods
+        passage: p. 35
+        volume: legends-of-the-gods
+        pages:
+          - 161
+        quotes:
+          - text: shall come into being the dog-headed Ape
+          - text: of Thoth, and he shall act as governor for me
+  - id: pen-and-palette
+    name:
+      en: Reed pen and palette
+    cites:
+      - source: book-of-the-dead
+        work: other-texts
+        passage: p. 25
+        volume: book-of-the-dead-1
+        pages:
+          - 133
+        quotes:
+          - text: stands Thoth, the scribe of the gods, who holds in his hands his reed-pen and palette
+  - id: moon
+    name:
+      en: Crescent moon and disk
+    cites:
+      - source: gods-of-the-egyptians
+        work: vol-1
+        passage: p. 402
+        volume: gods-of-the-egyptians-1
+        pages:
+          - 447
+        quotes:
+          - text: he has upon his head the crescent moon and disk
+          - text: The name of the god Thoth
+
+relatives:
+  - id: ra
+    kind: parent
+    name:
+      en: Ra
+    ref: ra
+    cites:
+      - source: legends-of-the-gods
+        passage: p. 193
+        volume: legends-of-the-gods
+        pages:
+          - 319
+        quotes:
+          - text: am Thoth
+          - text: the firstborn son, the son of Ra
+  - id: maat
+    kind: consort
+    name:
+      en: Maat
+    ref: maat
+    cites:
+      - source: edition-notes
+        work: book-of-the-dead-1
+        passage: p. 4
+        volume: book-of-the-dead-1
+        pages:
+          - 112
+        quotes:
+          - text: The wife of Thoth, and daughter of Ra
+  - id: isis
+    kind: child
+    name:
+      en: Isis
+    ref: isis
+    variant: v-isis
+    cites:
+      - source: isis-and-osiris
+        passage: "12"
+        volume: thrice-greatest-hermes-1
+        pages:
+          - 302
+        quotes:
+          - text: Isis from Hermes
+      - source: edition-notes
+        work: legends-of-the-gods
+        passage: p. 214
+        volume: legends-of-the-gods
+        pages:
+          - 340
+        quotes:
+          - text: The Egyptian Tebuti, or Thoth
+  - id: hermes
+    kind: counterpart
+    name:
+      en: Hermes
+    ref: greek/hermes
+    cites:
+      - source: edition-notes
+        work: legends-of-the-gods
+        passage: p. 214
+        volume: legends-of-the-gods
+        pages:
+          - 340
+        quotes:
+          - text: The Egyptian Tebuti, or Thoth
+      - source: gods-of-the-egyptians
+        work: vol-1
+        passage: p. 414
+        volume: gods-of-the-egyptians-1
+        pages:
+          - 465
+        quotes:
+          - text: wisdom and learning of Thoth, whom they identified with their own Hermes
+
+image: thoth-statuette-met
+
+summary:
+  - id: summary-1
+    text:
+      en: Thoth is the Egyptian god of the moon, of wisdom and of writing, and the scribe of the gods.
+    cites:
+      - source: book-of-the-dead
+        work: other-texts
+        passage: p. 25
+        volume: book-of-the-dead-1
+        pages:
+          - 133
+        quotes:
+          - text: Thoth, the scribe of the gods
+      - source: book-of-the-dead
+        work: chapters
+        passage: 182 p. 621
+        volume: book-of-the-dead-3
+        pages:
+          - 109
+        quotes:
+          - text: T am Thoth, the perfect scribe
+          - text: forth the speech of wisdom and understanding
+      - source: legends-of-the-gods
+        passage: p. 35
+        volume: legends-of-the-gods
+        pages:
+          - 161
+        quotes:
+          - text: therefore shall come into being the
+          - text: Moon-god
+      - source: breasted
+        passage: p. 12
+        volume: breasted
+        pages:
+          - 36
+        quotes:
+          - text: his friend Thoth the Moon-god
+      - source: mueller
+        passage: p. 33
+        volume: mythology-of-all-races-12
+        pages:
+          - 59
+        quotes:
+          - text: white ibis-god Thout(i)
+          - text: and writing
+      - source: mueller
+        passage: p. 34
+        volume: mythology-of-all-races-12
+        pages:
+          - 60
+        quotes:
+          - text: the deity of wisdom, the patron of scribes
+  - id: summary-2
+    text:
+      en: In pictures he has a human body and the head of an ibis, and his companion is a dog-headed ape.
+    cites:
+      - source: book-of-the-dead
+        work: other-texts
+        passage: p. 25
+        volume: book-of-the-dead-1
+        pages:
+          - 133
+        quotes:
+          - text: sits the dog-headed ape, the companion of Thoth
+      - source: book-of-the-dead
+        work: chapters
+        passage: 183 p. 624
+        volume: book-of-the-dead-3
+        pages:
+          - 112
+        quotes:
+          - text: Thoth, ibis-headed, standing upright
+      - source: gods-of-the-egyptians
+        work: vol-1
+        passage: p. 401
+        volume: gods-of-the-egyptians-1
+        pages:
+          - 446
+        quotes:
+          - text: appears in human form with the head of an ibis
+  - id: summary-3
+    text:
+      en: He speaks before the gods for [[egyptian/osiris|Osiris]], the judge of the dead, and for his son [[egyptian/horus|Horus]].
+    cites:
+      - source: isis-and-osiris
+        passage: "19"
+        volume: thrice-greatest-hermes-1
+        pages:
+          - 313
+        quotes:
+          - text: Hermes was counsel for the defence, Horus was judged legitimate by the Gods
+      - source: herodotus
+        passage: "2.144"
+        volume: herodotus-1
+        pages:
+          - 197
+          - 198
+        quotes:
+          - text: was king over Egypt was Oros the son
+            page: 197
+          - text: of Osiris, whom the Hellenes call Apollo
+            page: 198
+      - source: edition-notes
+        work: legends-of-the-gods
+        passage: p. 214
+        volume: legends-of-the-gods
+        pages:
+          - 340
+        quotes:
+          - text: The Egyptian Tebuti, or Thoth
+      - source: edition-notes
+        work: book-of-the-dead-1
+        passage: p. 4
+        volume: book-of-the-dead-1
+        pages:
+          - 112
+        quotes:
+          - text: judge of the dead
+      - source: breasted
+        passage: p. 35
+        volume: breasted
+        pages:
+          - 59
+        quotes:
+          - text: All gods dwelling in the sky are satisfied
+          - text: with this great and mighty word that came out of the mouth of Thoth in favor of Osiris
+  - id: summary-4
+    text:
+      en: At the judgment of the dead he writes down the result of the [[glossary:weighing-of-the-heart|weighing of the heart]].
+    cites:
+      - source: book-of-the-dead
+        work: other-texts
+        passage: p. 25
+        volume: book-of-the-dead-1
+        pages:
+          - 133
+        quotes:
+          - text: stands Thoth, the scribe of the gods, who holds in his hands his reed-pen and palette with which to record the result of the trial
+      - source: book-of-the-dead
+        work: other-texts
+        passage: p. 22
+        volume: book-of-the-dead-1
+        pages:
+          - 130
+        quotes:
+          - text: From the Papyrus of Ani
+  - id: summary-5
+    text:
+      en: Greek writers call him by the name of their own god [[greek/hermes|Hermes]].
+    cites:
+      - source: isis-and-osiris
+        passage: "19"
+        volume: thrice-greatest-hermes-1
+        pages:
+          - 313
+        quotes:
+          - text: Hermes was counsel for the defence
+      - source: diodorus
+        passage: 1 p. 23
+        volume: diodorus-1
+        pages:
+          - 26
+        quotes:
+          - text: he most honoured Hermes
+      - source: edition-notes
+        work: legends-of-the-gods
+        passage: p. 214
+        volume: legends-of-the-gods
+        pages:
+          - 340
+        quotes:
+          - text: The Egyptian Tebuti, or Thoth
+      - source: gods-of-the-egyptians
+        work: vol-1
+        passage: p. 414
+        volume: gods-of-the-egyptians-1
+        pages:
+          - 465
+        quotes:
+          - text: wisdom and learning of Thoth, whom they identified with their own Hermes
+
+myths:
+  - id: deputy
+    title:
+      en: In the place of Ra
+    claims:
+      - id: deputy-1
+        text:
+          en: In the legend *The Destruction of Mankind*, the sun god [[egyptian/ra|Ra]] leaves the earth for the sky and later sends for Thoth.
+        cites:
+          - source: book-of-the-dead
+            work: chapters
+            passage: 97 p. 293
+            volume: book-of-the-dead-2
+            pages:
+              - 89
+            quotes:
+              - text: The Sun-god Ra seated in his boat
+          - source: legends-of-the-gods
+            passage: p. 25
+            volume: legends-of-the-gods
+            pages:
+              - 151
+            quotes:
+              - text: she set the Majesty of Ra upon
+              - text: thou goddess Nut
+          - source: legends-of-the-gods
+            passage: p. 33
+            volume: legends-of-the-gods
+            pages:
+              - 159
+            quotes:
+              - text: me the god Thoth,” and one brought the god to him forthwith
+              - text: heaven, from my place
+      - id: deputy-2
+        text:
+          en: Thoth is to write down what is in the underworld and to punish the evildoers there.
+        cites:
+          - source: book-of-the-dead
+            work: other-texts
+            passage: p. 658
+            volume: book-of-the-dead-3
+            pages:
+              - 146
+            quotes:
+              - text: Tuat (7.e., underworld)
+          - source: legends-of-the-gods
+            passage: p. 33
+            volume: legends-of-the-gods
+            pages:
+              - 159
+            quotes:
+              - text: the god of light (Kuu) in the Tuat
+              - text: Thou shalt write
+              - text: punish those who
+          - source: legends-of-the-gods
+            passage: p. 35
+            volume: legends-of-the-gods
+            pages:
+              - 161
+            quotes:
+              - text: workers who have worked iniquity (or, rebellion)
+              - text: called, O Thoth
+      - id: deputy-3
+        text:
+          en: Ra gives him several powers, and out of these gifts come the ibis, the moon god and the dog-headed ape of Thoth.
+        cites:
+          - source: legends-of-the-gods
+            passage: p. 35
+            volume: legends-of-the-gods
+            pages:
+              - 161
+            quotes:
+              - text: shall come into being the Ibis (Aabi) bird of Thoth
+              - text: therefore shall come into being the
+              - text: Moon-god
+              - text: shall come into being the dog-headed Ape
+      - id: deputy-4
+        text:
+          en: He is now in Ra’s place in the sight of all who see him and bring him offerings.
+        cites:
+          - source: legends-of-the-gods
+            passage: p. 35
+            volume: legends-of-the-gods
+            pages:
+              - 161
+            quotes:
+              - text: called, O Thoth
+              - text: thou art now in my place in the sight of
+              - text: all those who see thee and who present offerings to
+      - id: deputy-5
+        text:
+          en: Every being shall praise him, says Ra, and he calls him God.
+        cites:
+          - source: legends-of-the-gods
+            passage: p. 35
+            volume: legends-of-the-gods
+            pages:
+              - 161
+            quotes:
+              - text: called, O Thoth
+              - text: every being shall ascribe praise unto thiee
+              - text: thou who art God
+  - id: healer
+    title:
+      en: The Eye and the two fighters
+    claims:
+      - id: healer-1
+        text:
+          en: In the *Book of the Dead* the right Eye of Ra rages against [[egyptian/set|Set]], the god who fights with Horus.
+        cites:
+          - source: book-of-the-dead
+            work: chapters
+            passage: 17 p. 98
+            volume: book-of-the-dead-1
+            pages:
+              - 206
+            quotes:
+              - text: It is the day on which Horus fought with Set
+              - text: It is the right Hye of Ra, which raged against [Set |
+      - id: healer-2
+        text:
+          en: Thoth brings the Eye back to its lord, alive, whole and sound.
+        cites:
+          - source: book-of-the-dead
+            work: chapters
+            passage: 17 p. 98
+            volume: book-of-the-dead-1
+            pages:
+              - 206
+            quotes:
+              - text: Thoth raised up the hair[-cloud], and brought the
+              - text: alive, and whole, and sound, and without defect to [its] lord
+      - id: healer-3
+        text:
+          en: Others say, the text adds, that the Eye of Ra is sick and weeps, and that Thoth cleanses it.
+        cites:
+          - source: book-of-the-dead
+            work: chapters
+            passage: 17 p. 98
+            volume: book-of-the-dead-1
+            pages:
+              - 206
+            quotes:
+              - text: (as others say)
+              - text: when it is sick and when it (74) weepeth for its
+              - text: then Thoth standeth up to cleanse it
+      - id: healer-4
+        text:
+          en: In another story, told by the scholar Breasted, he heals the [[glossary:eye-of-horus|eye]] that Horus lost in the fight with Set.
+        cites:
+          - source: breasted
+            passage: p. 31
+            volume: breasted
+            pages:
+              - 55
+            quotes:
+              - text: The battle of Horus with Set
+              - text: lost his eye at the hands of his father's enemy
+              - text: recovered by Thoth, this wise god spat upon the wound and healed it
+      - id: healer-5
+        text:
+          en: A hymn in the *Book of the Dead* says that Thoth has put away the anger in the hearts of the two fighters.
+        cites:
+          - source: book-of-the-dead
+            work: chapters
+            passage: 17 p. 98
+            volume: book-of-the-dead-1
+            pages:
+              - 206
+            quotes:
+              - text: the combat of the two Fighters
+              - text: Horus and Set
+          - source: book-of-the-dead
+            work: chapters
+            passage: 183 p. 625
+            volume: book-of-the-dead-3
+            pages:
+              - 113
+            quotes:
+              - text: of the god Thoth
+              - text: he hath made the two Combatants to be
+              - text: he hath put away the wrath which
+              - text: was in their hearts
+      - id: healer-6
+        text:
+          en: With the magic power of his words he has also destroyed what was evil in the limbs of Osiris.
+        cites:
+          - source: book-of-the-dead
+            work: chapters
+            passage: 183 p. 625
+            volume: book-of-the-dead-3
+            pages:
+              - 113
+            quotes:
+              - text: son of Nut, Osiris
+              - text: of the god Thoth
+              - text: the evil defects which belong to thy members by
+              - text: the magical power of the words of his utterance
+      - id: healer-7
+        text:
+          en: On the Metternich Stele, an Egyptian stone with spells, Thoth comes in Ra’s boat to heal the child Horus, as the page of [[egyptian/isis|Isis]] tells.
+        cites:
+          - source: legends-of-the-gods
+            passage: p. 183
+            volume: legends-of-the-gods
+            pages:
+              - 309
+            quotes:
+              - text: hath smitten (ie. stung) him
+          - source: legends-of-the-gods
+            passage: p. 187
+            volume: legends-of-the-gods
+            pages:
+              - 313
+            quotes:
+              - text: Then came forth Thoth, who is equipped
+              - text: I have come this day in the Divine Boat of the
+              - text: order to heal Horus for his mother
+          - source: edition-notes
+            work: legends-of-the-gods
+            passage: p. lxxi–lxxii
+            volume: legends-of-the-gods
+            pages:
+              - 111
+              - 112
+            quotes:
+              - text: two sides of the Metternich Stele
+                page: 111
+              - text: spells, which are cut in hieroglyphics on all the parts of the stele
+                page: 112
+  - id: scribe
+    title:
+      en: Advocate and scribe
+    claims:
+      - id: scribe-1
+        text:
+          en: In the *Book of the Dead* Thoth says that he made Osiris triumph over his enemies.
+        cites:
+          - source: book-of-the-dead
+            work: chapters
+            passage: 182 p. 622
+            volume: book-of-the-dead-3
+            pages:
+              - 110
+            quotes:
+              - text: Tam Thoth, who made Osiris to triumph
+              - text: his enemies
+      - id: scribe-2
+        text:
+          en: It was Ra, says the scribe Ani in another chapter, who commanded him to do so.
+        cites:
+          - source: book-of-the-dead
+            work: chapters
+            passage: 1 p. 41
+            volume: book-of-the-dead-1
+            pages:
+              - 149
+            quotes:
+              - text: Osiris the scribe Ani
+          - source: book-of-the-dead
+            work: chapters
+            passage: 1 p. 42
+            volume: book-of-the-dead-1
+            pages:
+              - 150
+            quotes:
+              - text: Ra commanded Thoth to make Osiris victorious
+      - id: scribe-3
+        text:
+          en: In the [[glossary:pyramid-texts|Pyramid Texts]], as Breasted translates them, all the gods are satisfied with the mighty word that Thoth speaks for Osiris.
+        cites:
+          - source: breasted
+            passage: p. 35
+            volume: breasted
+            pages:
+              - 59
+            quotes:
+              - text: All gods dwelling in the sky are satisfied
+              - text: All gods dwelling in the earth are satisfied
+              - text: with this great and mighty word that came out of the mouth of Thoth in favor of Osiris
+              - text: Pyr. §§ 1522-3
+      - id: scribe-4
+        text:
+          en: The Greek writer Plutarch tells how Thoth defends Horus before the gods, when Set disputes that Horus is a lawful son.
+        cites:
+          - source: isis-and-osiris
+            passage: "19"
+            volume: thrice-greatest-hermes-1
+            pages:
+              - 313
+            quotes:
+              - text: when Typhon got the chance of bringing a bastardy suit against Horus, and Hermes was counsel for the defence, Horus was judged legitimate by the Gods
+          - source: isis-and-osiris
+            passage: "41"
+            volume: thrice-greatest-hermes-1
+            pages:
+              - 341
+            quotes:
+              - text: Egyptians always call Typhon
+              - text: Seth,
+          - source: edition-notes
+            work: legends-of-the-gods
+            passage: p. 214
+            volume: legends-of-the-gods
+            pages:
+              - 340
+            quotes:
+              - text: The Egyptian Tebuti, or Thoth
+      - id: scribe-5
+        text:
+          en: A picture in the Papyrus of Ani, a roll of the *Book of the Dead*, shows Thoth beside the scales with reed pen and palette.
+        cites:
+          - source: book-of-the-dead
+            work: other-texts
+            passage: p. 22
+            volume: book-of-the-dead-1
+            pages:
+              - 130
+            quotes:
+              - text: From the Papyrus of Ani
+          - source: book-of-the-dead
+            work: other-texts
+            passage: p. 25
+            volume: book-of-the-dead-1
+            pages:
+              - 133
+            quotes:
+              - text: On the right of the balance, behind Anubis, stands Thoth, the scribe of the gods, who holds in his hands his reed-pen and palette
+      - id: scribe-6
+        text:
+          en: His companion, the dog-headed ape, sits on the stand of the scales.
+        cites:
+          - source: book-of-the-dead
+            work: other-texts
+            passage: p. 25
+            volume: book-of-the-dead-1
+            pages:
+              - 133
+            quotes:
+              - text: On the standard of the scales sits the dog-headed ape, the companion of Thoth
+      - id: scribe-7
+        text:
+          en: Thoth declares that no wickedness has been found in the dead man, and the gods accept his words as true.
+        cites:
+          - source: book-of-the-dead
+            work: other-texts
+            passage: p. 26
+            volume: book-of-the-dead-1
+            pages:
+              - 134
+            quotes:
+              - text: Thoth, the judge of Right and Truth of the great
+              - text: been found any wickedness in him
+              - text: The great company of the gods reply to Thoth who
+              - text: cometh forth from thy mouth shall be declared true
+      - id: scribe-8
+        text:
+          en: In the *Book of Breathings*, another text for the dead, Thoth writes the book for a man named Kerasher with his own fingers.
+        cites:
+          - source: book-of-the-dead
+            work: other-texts
+            passage: p. 659
+            volume: book-of-the-dead-3
+            pages:
+              - 147
+            quotes:
+              - text: Osiris Kerasher, the son of Tashenatit
+              - text: Thoth, the most mighty
+              - text: cometh to thee, and he “writeth for thee the
+              - text: his own fingers
+      - id: scribe-9
+        text:
+          en: Thoth invents letters, writes the Greek author Diodorus, and is the scribe to whom Osiris tells all his secrets.
+        cites:
+          - source: diodorus
+            passage: 1 p. 23
+            volume: diodorus-1
+            pages:
+              - 26
+            quotes:
+              - text: he most honoured Hermes
+              - text: He found out * letters
+              - text: Osiris's sacred scribe, to whom he communicated all his secrets
+          - source: edition-notes
+            work: legends-of-the-gods
+            passage: p. 214
+            volume: legends-of-the-gods
+            pages:
+              - 340
+            quotes:
+              - text: The Egyptian Tebuti, or Thoth
+  - id: five-days
+    title:
+      en: Five days won from the moon
+    claims:
+      - id: five-days-1
+        text:
+          en: Plutarch tells how Ra learns that the sky goddess Nut has lain with the earth god Geb in secret.
+        cites:
+          - source: isis-and-osiris
+            passage: "12"
+            volume: thrice-greatest-hermes-1
+            pages:
+              - 300
+            quotes:
+              - text: Ehea 3 secretly united with Kronos, Helios on sensing4
+          - source: edition-notes
+            work: legends-of-the-gods
+            passage: p. 215
+            volume: legends-of-the-gods
+            pages:
+              - 341
+            quotes:
+              - text: Le., Nor, o aif the Sky-goddess
+              - text: Le., Kus, & 5| Rip the Earth-god
+              - text: Le, Ra
+      - id: five-days-2
+        text:
+          en: "He lays a curse on her: she shall not give birth in any month or in any year."
+        cites:
+          - source: isis-and-osiris
+            passage: "12"
+            volume: thrice-greatest-hermes-1
+            pages:
+              - 300
+            quotes:
+              - text: Helios on sensing4 it imprecated her not to bring forth in month or year
+          - source: edition-notes
+            work: legends-of-the-gods
+            passage: p. 215
+            volume: legends-of-the-gods
+            pages:
+              - 341
+            quotes:
+              - text: Le., Nor, o aif the Sky-goddess
+              - text: Le., Kus, & 5| Rip the Earth-god
+              - text: Le, Ra
+      - id: five-days-3
+        text:
+          en: Thoth, who loves Nut, plays draughts with the moon and wins the seventieth part of each of its lights.
+        cites:
+          - source: isis-and-osiris
+            passage: "12"
+            volume: thrice-greatest-hermes-1
+            pages:
+              - 300
+              - 301
+            quotes:
+              - text: Hermes being in love with the Goddess
+                page: 300
+              - text: then playing draughts
+                page: 300
+              - text: against Selene
+                page: 300
+              - text: the seventieth of each
+                page: 300
+              - text: of the lights
+                page: 301
+          - source: edition-notes
+            work: legends-of-the-gods
+            passage: p. 215
+            volume: legends-of-the-gods
+            pages:
+              - 341
+            quotes:
+              - text: Le., Nor, o aif the Sky-goddess
+          - source: edition-notes
+            work: legends-of-the-gods
+            passage: p. 214
+            volume: legends-of-the-gods
+            pages:
+              - 340
+            quotes:
+              - text: The Egyptian Tebuti, or Thoth
+      - id: five-days-4
+        text:
+          en: From his winnings he makes five days and adds them to the 360 days of the year.
+        cites:
+          - source: isis-and-osiris
+            passage: "12"
+            volume: thrice-greatest-hermes-1
+            pages:
+              - 300
+              - 301
+            quotes:
+              - text: Hermes being in love with the Goddess
+                page: 300
+              - text: of the lights, he con-duced from all1 five days and in-duced them into the three hundred and sixty
+                page: 301
+          - source: edition-notes
+            work: legends-of-the-gods
+            passage: p. 214
+            volume: legends-of-the-gods
+            pages:
+              - 340
+            quotes:
+              - text: The Egyptian Tebuti, or Thoth
+      - id: five-days-5
+        text:
+          en: On these days Osiris, Horus the Elder, Set, Isis and [[egyptian/nephthys|Nephthys]] are born, one on each day.
+        cites:
+          - source: isis-and-osiris
+            passage: "12"
+            volume: thrice-greatest-hermes-1
+            pages:
+              - 301
+              - 302
+            quotes:
+              - text: on the first Osiris was born
+                page: 301
+              - text: on the second
+                page: 301
+              - text: some call Elder Horus
+                page: 301
+              - text: On the third that Typhon
+                page: 301
+              - text: On the fourth that Isis was born
+                page: 301
+              - text: On the fifth Nephthys
+                page: 302
+          - source: isis-and-osiris
+            passage: "41"
+            volume: thrice-greatest-hermes-1
+            pages:
+              - 341
+            quotes:
+              - text: Egyptians always call Typhon
+              - text: Seth,
+      - id: five-days-6
+        text:
+          en: The Egyptians, he writes, keep the five days as birthdays of the gods.
+        cites:
+          - source: isis-and-osiris
+            passage: "12"
+            volume: thrice-greatest-hermes-1
+            pages:
+              - 301
+            quotes:
+              - text: five days
+              - text: which Egyptians call
+              - text: and keep as birthdays of the Gods
+
+variants:
+  - id: v-isis
+    of: five-days-5
+    title:
+      en: Father of Isis
+    claims:
+      - id: v-isis-1
+        text:
+          en: Plutarch reports that Isis is a daughter of Thoth; in the teaching of [[glossary:heliopolis|Heliopolis]], the scholar Budge writes, her father is Geb.
+        cites:
+          - source: isis-and-osiris
+            passage: "12"
+            volume: thrice-greatest-hermes-1
+            pages:
+              - 302
+            quotes:
+              - text: Isis from Hermes
+          - source: edition-notes
+            work: legends-of-the-gods
+            passage: p. 201
+            volume: legends-of-the-gods
+            pages:
+              - 327
+            quotes:
+              - text: According to the Egyptian Heliopolitan doctrine, Isis was the daughter of Keb, the Karth-god
+          - source: edition-notes
+            work: legends-of-the-gods
+            passage: p. 214
+            volume: legends-of-the-gods
+            pages:
+              - 340
+            quotes:
+              - text: The Egyptian Tebuti, or Thoth
+  - id: v-self
+    of: ra
+    title:
+      en: Self-created, or come from Ptah
+    claims:
+      - id: v-self-1
+        text:
+          en: Later Egyptian inscriptions, Budge writes, call Thoth self-created and say that nobody gave birth to him.
+        cites:
+          - source: gods-of-the-egyptians
+            work: vol-1
+            passage: p. 400
+            volume: gods-of-the-egyptians-1
+            pages:
+              - 443
+            quotes:
+              - text: inscrip- tions of the later dynastic period
+              - text: self-created, to whom none hath given birth
+      - id: v-self-2
+        text:
+          en: A text on a block of stone, the scholar Müller writes, says that Thoth came from [[egyptian/ptah|Ptah]], the god of Memphis.
+        cites:
+          - source: mueller
+            passage: p. 220
+            volume: mythology-of-all-races-12
+            pages:
+              - 254
+            quotes:
+              - text: a block of stone
+              - text: Ptah, the local deity of Memphis
+              - text: Horus and Thout
+              - text: came from Ptah
+
+sections:
+  - kind: worship
+    claims:
+      - id: worship-1
+        text:
+          en: The chief shrine of Thoth, Budge writes, was in the city of Khemennu, which the Greeks called Hermopolis.
+        cites:
+          - source: edition-notes
+            work: legends-of-the-gods
+            passage: p. 201
+            volume: legends-of-the-gods
+            pages:
+              - 327
+            quotes:
+              - text: wherein was the great sanctuary of Thoth
+          - source: gods-of-the-egyptians
+            work: vol-1
+            passage: p. 401
+            volume: gods-of-the-egyptians-1
+            pages:
+              - 446
+            quotes:
+              - text: The chief shrine of the god was in Khemennu
+              - text: called Hermopolis by the Greeks
+      - id: worship-2
+        text:
+          en: A prayer quoted by Müller calls him a sweet well for the thirsty in the desert, open to those who are silent.
+        cites:
+          - source: mueller
+            passage: p. 233
+            volume: mythology-of-all-races-12
+            pages:
+              - 267
+            quotes:
+              - text: Thou savest the silent, O Thout, Thou sweet well of water for him who is athirst in the desert!
+                shown:
+                  en: {}
+              - text: It is open for the silent
+  - kind: festivals
+    claims:
+      - id: festivals-1
+        text:
+          en: One chapter of the *Book of the Dead* was to be recited on several holy days, among them the festival of Thoth.
+        cites:
+          - source: book-of-the-dead
+            work: chapters
+            passage: 190 p. 643
+            volume: book-of-the-dead-3
+            pages:
+              - 131
+            quotes:
+              - text: This book shall be recited on
+              - text: the festival of Thoth
+      - id: festivals-2
+        text:
+          en: On the nineteenth day of the first month, Plutarch writes, people kept a feast for Thoth and ate honey and figs.
+        cites:
+          - source: isis-and-osiris
+            passage: "68"
+            volume: thrice-greatest-hermes-1
+            pages:
+              - 370
+              - 371
+            quotes:
+              - text: on the nineteenth of the first month
+                page: 370
+              - text: keep a feast to Hermes, they eat honey and figs
+                page: 371
+          - source: edition-notes
+            work: legends-of-the-gods
+            passage: p. 214
+            volume: legends-of-the-gods
+            pages:
+              - 340
+            quotes:
+              - text: The Egyptian Tebuti, or Thoth
+      - id: festivals-3
+        text:
+          en: "As they ate they said: “Truth is sweet.”"
+        cites:
+          - source: isis-and-osiris
+            passage: "68"
+            volume: thrice-greatest-hermes-1
+            pages:
+              - 371
+            quotes:
+              - text: keep a feast to Hermes, they eat honey and figs, saying when so doing, " Truth is sweet

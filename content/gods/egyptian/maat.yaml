@@ -1,0 +1,574 @@
+id: maat
+pantheon: egyptian
+type: god
+name:
+  en: Maat
+original:
+  text: Maāt
+  lang: egy-Latn
+otherNames:
+  - text: Mat
+    lang: en
+    cites:
+      - source: breasted
+        passage: p. 255
+        volume: breasted
+        pages:
+          - 279
+        quotes:
+          - text: Mat (Goddess of Truth)
+
+domains:
+  - domain: truth
+    cites:
+      - source: edition-notes
+        work: book-of-the-dead-1
+        passage: p. 4
+        volume: book-of-the-dead-1
+        pages:
+          - 112
+        quotes:
+          - text: The wife of Thoth, and daughter of Ra
+          - text: order, and of moral rectitude, and of right and truth
+      - source: edition-notes
+        work: legends-of-the-gods
+        passage: p. xix
+        volume: legends-of-the-gods
+        pages:
+          - 49
+        quotes:
+          - text: the goddess of law, order, and truth
+  - domain: justice
+    cites:
+      - source: gods-of-the-egyptians
+        work: vol-1
+        passage: p. 418
+        volume: gods-of-the-egyptians-1
+        pages:
+          - 469
+        quotes:
+          - text: she became the personification of justice
+          - text: in her dual form of Maati
+      - source: mueller
+        passage: p. 135
+        volume: mythology-of-all-races-12
+        pages:
+          - 165
+        quotes:
+          - text: Ma'et, the goddess of justice
+
+symbols:
+  - id: feather
+    name:
+      en: Ostrich feather
+    cites:
+      - source: edition-notes
+        work: book-of-the-dead-1
+        passage: p. 4
+        volume: book-of-the-dead-1
+        pages:
+          - 112
+        quotes:
+          - text: The wife of Thoth, and daughter of Ra
+          - text: Her emblem
+      - source: gods-of-the-egyptians
+        work: vol-1
+        passage: p. 416
+        volume: gods-of-the-egyptians-1
+        pages:
+          - 467
+        quotes:
+          - text: The type and symbol of this goddess is the ostrich feather
+          - text: The goddess Maa, or Maat
+  - id: balance
+    name:
+      en: Scales
+    cites:
+      - source: gods-of-the-egyptians
+        work: vol-1
+        passage: p. 418
+        volume: gods-of-the-egyptians-1
+        pages:
+          - 469
+        quotes:
+          - text: in her dual form of Maati
+          - text: she took at times the form of the Balance itself
+
+relatives:
+  - id: ra
+    kind: parent
+    name:
+      en: Ra
+    ref: ra
+    cites:
+      - source: edition-notes
+        work: book-of-the-dead-1
+        passage: p. 4
+        volume: book-of-the-dead-1
+        pages:
+          - 112
+        quotes:
+          - text: The wife of Thoth, and daughter of Ra
+      - source: gods-of-the-egyptians
+        work: vol-1
+        passage: p. 418
+        volume: gods-of-the-egyptians-1
+        pages:
+          - 469
+        quotes:
+          - text: Maat is said to be the " daughter of Ra
+  - id: thoth
+    kind: consort
+    name:
+      en: Thoth
+    ref: thoth
+    cites:
+      - source: edition-notes
+        work: book-of-the-dead-1
+        passage: p. 4
+        volume: book-of-the-dead-1
+        pages:
+          - 112
+        quotes:
+          - text: The wife of Thoth, and daughter of Ra
+
+image: maat-figure-met
+
+summary:
+  - id: summary-1
+    text:
+      en: Maat, the scholar Budge writes, is the Egyptian goddess of law, order and truth.
+    cites:
+      - source: edition-notes
+        work: book-of-the-dead-1
+        passage: p. 4
+        volume: book-of-the-dead-1
+        pages:
+          - 112
+        quotes:
+          - text: the goddess Maat
+          - text: order, and of moral rectitude, and of right and truth
+      - source: edition-notes
+        work: legends-of-the-gods
+        passage: p. xix
+        volume: legends-of-the-gods
+        pages:
+          - 49
+        quotes:
+          - text: the goddess of law, order, and truth
+      - source: gods-of-the-egyptians
+        work: vol-1
+        passage: p. 417
+        volume: gods-of-the-egyptians-1
+        pages:
+          - 468
+        quotes:
+          - text: The goddess Maat was, then, the personification of physical and moral law, and order and truth
+  - id: summary-2
+    text:
+      en: Her name, he explains, is also the Egyptian word for what is right, true and just.
+    cites:
+      - source: gods-of-the-egyptians
+        work: vol-1
+        passage: p. 416
+        volume: gods-of-the-egyptians-1
+        pages:
+          - 467
+        quotes:
+          - text: the meaning of the word maat
+      - source: gods-of-the-egyptians
+        work: vol-1
+        passage: p. 417
+        volume: gods-of-the-egyptians-1
+        pages:
+          - 468
+        quotes:
+          - text: right, true, truth, real, genuine, upright, righteous, just
+  - id: summary-3
+    text:
+      en: He calls her the daughter of the sun god [[egyptian/ra|Ra]] and the wife of the god [[egyptian/thoth|Thoth]].
+    cites:
+      - source: edition-notes
+        work: book-of-the-dead-1
+        passage: p. 4
+        volume: book-of-the-dead-1
+        pages:
+          - 112
+        quotes:
+          - text: the goddess Maat
+          - text: The wife of Thoth, and daughter of Ra
+      - source: gods-of-the-egyptians
+        work: vol-1
+        passage: p. 418
+        volume: gods-of-the-egyptians-1
+        pages:
+          - 469
+        quotes:
+          - text: Sun-god Maat is said to be the " daughter of Ra
+  - id: summary-4
+    text:
+      en: At the judgment of the dead the heart is weighed against her sign, the ostrich feather.
+    cites:
+      - source: book-of-the-dead
+        work: other-texts
+        passage: p. 22
+        volume: book-of-the-dead-1
+        pages:
+          - 130
+        quotes:
+          - text: is to be weighed in the balance against the feather
+          - text: emblematical of Right and Truth
+      - source: edition-notes
+        work: book-of-the-dead-1
+        passage: p. 30
+        volume: book-of-the-dead-1
+        pages:
+          - 138
+        quotes:
+          - text: and not outweigh the feather of Maat
+      - source: gods-of-the-egyptians
+        work: vol-1
+        passage: p. 416
+        volume: gods-of-the-egyptians-1
+        pages:
+          - 467
+        quotes:
+          - text: The type and symbol of this goddess is the ostrich feather
+          - text: The goddess Maa, or Maat
+
+myths:
+  - id: boat
+    title:
+      en: In the boat of Ra
+    claims:
+      - id: boat-1
+        text:
+          en: In a hymn of the *Book of the Dead* the scribe Ani tells Ra that Maat embraces him in the morning and in the evening.
+        cites:
+          - source: book-of-the-dead
+            work: other-texts
+            passage: p. 3
+            volume: book-of-the-dead-1
+            pages:
+              - 111
+            quotes:
+              - text: A Hymn or Praise To Ra
+          - source: book-of-the-dead
+            work: other-texts
+            passage: p. 4
+            volume: book-of-the-dead-1
+            pages:
+              - 112
+            quotes:
+              - text: Ani the scribe
+              - text: and the goddess Maat
+              - text: embraceth thee both at morn and at eve
+      - id: boat-2
+        text:
+          en: Thoth and Maat, he says, write down the course of Ra for every day.
+        cites:
+          - source: book-of-the-dead
+            work: other-texts
+            passage: p. 5
+            volume: book-of-the-dead-1
+            pages:
+              - 113
+            quotes:
+              - text: O come and acclaim ye Ra
+              - text: The god Thoth® and the goddess “Maat have written down [thy course] for thee daily
+      - id: boat-3
+        text:
+          en: He hopes to see [[egyptian/horus|Horus]] steer the boat, with Thoth and Maat one on each side of him.
+        cites:
+          - source: book-of-the-dead
+            work: other-texts
+            passage: p. 6
+            volume: book-of-the-dead-1
+            pages:
+              - 114
+            quotes:
+              - text: May I see Horus acting as steersman
+              - text: the god Thoth and the goddess Maat, one on each “side of him
+              - text: Osiris Ani
+      - id: boat-4
+        text:
+          en: A spell of the same book tells the serpent [[glossary:apep|Apep]], the enemy of Ra, that Maat has sent out his destruction.
+        cites:
+          - source: book-of-the-dead
+            work: chapters
+            passage: 39 p. 168
+            volume: book-of-the-dead-1
+            pages:
+              - 276
+            quotes:
+              - text: and Maat
+              - text: hath sent forth thy destruction
+              - text: depart, O Apep, thou Enemy of Ra
+  - id: hall
+    title:
+      en: The hall of the two Maats
+    claims:
+      - id: hall-1
+        text:
+          en: In the *Book of the Dead* a dead man named Nu enters the hall of the double Maat, where 42 gods are with [[egyptian/osiris|Osiris]].
+        cites:
+          - source: book-of-the-dead
+            work: chapters
+            passage: 125 p. 360
+            volume: book-of-the-dead-2
+            pages:
+              - 156
+            quotes:
+              - text: HALu (2) oF DOUBLE MAATI
+              - text: T know the name[s] of the two and forty gods who
+              - text: in the presence of the god Un-nefer
+          - source: book-of-the-dead
+            work: chapters
+            passage: 128 p. 387
+            volume: book-of-the-dead-2
+            pages:
+              - 183
+            quotes:
+              - text: Homage to thee, O Osiris Un-nefer, triumphant
+      - id: hall-2
+        text:
+          en: A picture of the hall shows two goddesses called Maat, each on a throne with a sceptre and the sign of life.
+        cites:
+          - source: book-of-the-dead
+            work: chapters
+            passage: 125 p. 366
+            volume: book-of-the-dead-2
+            pages:
+              - 162
+            quotes:
+              - text: The Maati goddesses, each seated upon a throne and holding a sceptre in her right hand, and the emblem of life in her left
+          - source: gods-of-the-egyptians
+            work: vol-1
+            passage: p. 418
+            volume: gods-of-the-egyptians-1
+            pages:
+              - 469
+            quotes:
+              - text: in her dual form of Maati
+      - id: hall-3
+        text:
+          en: In the roll of a woman named Anhai the gods sit in two rows, and nearly all of them wear the feather of Maat.
+        cites:
+          - source: book-of-the-dead
+            work: chapters
+            passage: 110 p. 323
+            volume: book-of-the-dead-2
+            pages:
+              - 119
+            quotes:
+              - text: the lady Anhai
+          - source: book-of-the-dead
+            work: chapters
+            passage: 125 p. 366
+            volume: book-of-the-dead-2
+            pages:
+              - 162
+            quotes:
+              - text: In the Papyrus of Anhai the gods are seated in a double row
+              - text: nearly all wear the feather of Maat
+      - id: hall-4
+        text:
+          en: The scribe Nebseni speaks to 42 beings in turn and tells each of them a wrong that he has not done.
+        cites:
+          - source: book-of-the-dead
+            work: chapters
+            passage: 125 p. 366
+            volume: book-of-the-dead-2
+            pages:
+              - 162
+            quotes:
+              - text: The scribe Nebseni, triumphant, saith
+              - text: I have not done iniquity
+          - source: book-of-the-dead
+            work: chapters
+            passage: 125 p. 371
+            volume: book-of-the-dead-2
+            pages:
+              - 167
+            quotes:
+              - text: Hail, thou who bringest thine own arm
+              - text: thought scorn of the god who is in my city
+          - source: mueller
+            passage: p. 176
+            volume: mythology-of-all-races-12
+            pages:
+              - 210
+            quotes:
+              - text: forty-two assessors
+              - text: forty-two sins
+      - id: hall-5
+        text:
+          en: He has not stolen, killed or lied, he says.
+        cites:
+          - source: book-of-the-dead
+            work: chapters
+            passage: 125 p. 366
+            volume: book-of-the-dead-2
+            pages:
+              - 162
+            quotes:
+              - text: The scribe Nebseni, triumphant, saith
+          - source: book-of-the-dead
+            work: chapters
+            passage: 125 p. 367
+            volume: book-of-the-dead-2
+            pages:
+              - 163
+            quotes:
+              - text: I have not ‘committed theft
+              - text: have not slain man or woman
+              - text: I have not uttered “ falsehood
+      - id: hall-6
+        text:
+          en: In the *Book of Breathings*, another text for the dead, the two Maats purify a man named Kerasher in the great hall.
+        cites:
+          - source: book-of-the-dead
+            work: other-texts
+            passage: p. 658
+            volume: book-of-the-dead-3
+            pages:
+              - 146
+            quotes:
+              - text: Osiris Kerasher, the son of Tashenatit
+              - text: purified by the two Maat god-
+              - text: desses in the Great Hall
+  - id: scales
+    title:
+      en: On the scales
+    claims:
+      - id: scales-1
+        text:
+          en: In the Papyrus of Ani, a roll of the *Book of the Dead*, the [[glossary:weighing-of-the-heart|heart is weighed]] against the feather of right and truth.
+        cites:
+          - source: book-of-the-dead
+            work: other-texts
+            passage: p. 22
+            volume: book-of-the-dead-1
+            pages:
+              - 130
+            quotes:
+              - text: From the Papyrus of Ani
+              - text: weighed in the balance against the feather
+              - text: emblematical of Right and Truth
+      - id: scales-2
+        text:
+          en: In other pictures, Budge writes, a figure of the goddess herself often lies in the pan instead of the feather.
+        cites:
+          - source: edition-notes
+            work: book-of-the-dead-1
+            passage: p. 30
+            volume: book-of-the-dead-1
+            pages:
+              - 138
+            quotes:
+              - text: which is in one pan of the scales, is often exchanged for the figure of the goddess herself
+      - id: scales-3
+        text:
+          en: Sometimes, he adds, it is Maat who weighs the heart.
+        cites:
+          - source: edition-notes
+            work: book-of-the-dead-1
+            passage: p. 30
+            volume: book-of-the-dead-1
+            pages:
+              - 138
+            quotes:
+              - text: The actual weighing of the heart is performed sometimes by Anubis
+              - text: sometimes by Maat
+      - id: scales-4
+        text:
+          en: In some rolls, writes the scholar Breasted, the goddess stands at the entrance and leads the newly arrived soul into the hall.
+        cites:
+          - source: breasted
+            passage: p. 305
+            volume: breasted
+            pages:
+              - 329
+            quotes:
+              - text: In other rolls we not infrequently find standing at the entrance the goddess "Truth, daughter of Re," who ushers into the hall of judgment the newly arrived soul
+
+variants:
+  - id: v-sisters
+    of: hall-2
+    title:
+      en: Isis and Nephthys as the two Maats
+    claims:
+      - id: v-sisters-1
+        text:
+          en: The two goddesses with feathers at the judgment, the scholar Müller writes, were in time taken for [[egyptian/isis|Isis]] and [[egyptian/nephthys|Nephthys]].
+        cites:
+          - source: mueller
+            passage: p. 101
+            volume: mythology-of-all-races-12
+            pages:
+              - 127
+            quotes:
+              - text: When this doctrine of the "double justice" became popular, Isis and Nephthys 24 were identified with these two feather- wearing goddesses at the judgement of Osiris
+
+sections:
+  - kind: worship
+    claims:
+      - id: worship-1
+        text:
+          en: Whoever recited the legend *The Destruction of Mankind* had to have a figure of Maat drawn on his tongue in green ochre.
+        cites:
+          - source: legends-of-the-gods
+            passage: p. 35
+            volume: legends-of-the-gods
+            pages:
+              - 161
+            quotes:
+              - text: WHOSOEVER SHALL RECITE the words of
+          - source: legends-of-the-gods
+            passage: p. 37
+            volume: legends-of-the-gods
+            pages:
+              - 163
+            quotes:
+              - text: THE DESTRUCTION OF MANKIND
+              - text: a figure of the goddess Maat shall be drawn upon his tongue with green-coloured ochre
+      - id: worship-2
+        text:
+          en: In the *Book of the Dead* a man offers cakes, ale and meat to a long row of gods, among them Maat.
+        cites:
+          - source: book-of-the-dead
+            work: chapters
+            passage: 142 p. 429
+            volume: book-of-the-dead-2
+            pages:
+              - 225
+            quotes:
+              - text: maketh offerings of cakes, and ale, and oxen, and feathered fowl, and joints of roast meat
+              - text: to Maat
+      - id: worship-3
+        text:
+          en: The chief judge in Egypt, writes the Greek author Diodorus, wore a picture of truth on a golden chain; he does not name the goddess.
+        cites:
+          - source: diodorus
+            passage: 1 p. 78
+            volume: diodorus-1
+            pages:
+              - 80
+            quotes:
+              - text: chose one^ the most eminent among them, to be president
+              - text: about his neck be wore a golden chain, at which hung a picture representing truths
+      - id: worship-4
+        text:
+          en: At the court of the Ancient Empire, Müller writes, the worship of Maat was widespread.
+        cites:
+          - source: edition-notes
+            work: mythology-of-all-races-12
+            passage: p. 387
+            volume: mythology-of-all-races-12
+            pages:
+              - 495
+            quotes:
+              - text: The extensive worship of Ma'et ("Justice") at the court of the Ancient Empire
+
+notKnown:
+  - festivals
