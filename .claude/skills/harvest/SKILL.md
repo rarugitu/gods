@@ -71,7 +71,7 @@ Hits, read, kept, by topic · story labels, new ones marked · by-names · relat
 ## For the session
 
 1. Count for every source: `node tools/sources/find.ts <pantheon>/<god> --count --content text`, and again with `--content notes`. Choose the sources with the table in `sources.md`.
-2. Divide them over agents, one writer per file. One large source is one agent's work; two or three small ones fit together. `prose-edda` and `juengere-edda` go to one agent, because the first is checked against the second. At most three agents run at once. How to start an agent: `.claude/skills/god-page/SKILL.md`.
+2. Divide them over agents, one writer per file. When the pages of a whole pantheon are to be written and its books tell of many gods at once (the Egyptian books do), give an agent one book and all the gods: it reads the book once and writes one file for each god, `says` and quotes chosen for that god. Otherwise work god by god. One large source is one agent's work; two or three small ones fit together. `prose-edda` and `juengere-edda` go to one agent, because the first is checked against the second. At most three agents run at once. How to start an agent: `.claude/skills/god-page/SKILL.md`.
 3. Give each agent the labels in use and, for stories you can foresee, the labels to use, with a word on what each covers where two stories are alike. For a god with a counterpart, take the labels of the counterpart's `index.md`. Agents that work side by side cannot see each other's.
 4. When all have reported, make the labels one: list them with
    `grep -noE 'story: .*' evidence/<pantheon>/<god>/*.yaml`
