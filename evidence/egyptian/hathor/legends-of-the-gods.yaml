@@ -1,0 +1,166 @@
+god: egyptian/hathor
+source: legends-of-the-gods
+harvested: 2026-12-25
+
+search:
+  - how: >-
+      node tools/sources/find.ts egyptian/hathor --source
+      legends-of-the-gods --content text: 6 hits. 3 of them stand in the
+      legends, printed pp. 2–197, and all were read in context; 3 stand
+      in the part after Plutarch (p. 198 to the end), which is not
+      harvested here: the source isis-and-osiris has it. They were left
+      aside
+  - how: >-
+      The English translation of all the legends, printed pp. 3–197 (odd
+      pages, scan pages 129–323), was read whole, once for the fourteen
+      Egyptian gods together. The hieroglyph pages (even pages) hold no
+      translation; their English footnotes and those on the odd pages
+      are Budge's and are not harvested here, nor are his preface and
+      introduction (scan pages 1–127)
+  - how: >-
+      The Destruction of Mankind was read with an eye to the name of
+      each goddess, and the page images of pp. 19 and 21 were looked at:
+      the print has 'Hathor' twice on p. 19, then 'Sekhet' on pp. 19 and
+      21, then only 'this goddess', 'Amit', and at last 'the festival of
+      Hathor' (p. 23)
+  - how: >-
+      In speeches the book prints an opening quotation mark at the head
+      of every line; those marks and the line numbers of the Egyptian
+      text stand inside some quotes, because the stored text has them
+      there
+coverage: full
+unread: ""
+
+passages:
+  - id: d1
+    passage: "p. 19"
+    volume: legends-of-the-gods
+    pages: [145]
+    topics: [names, myth]
+    story: destruction-of-mankind
+    says: >-
+      The gods advise Ra to send his Eye against those who revile him;
+      no eye can resist it when it goes in the form of Hathor.
+    quotes:
+      - text: "Let thine Eye go forth “and let it destroy for thee those who revile thee"
+        page: 145
+      - text: "it when it *“journeyeth in the form of Hathor"
+        page: 145
+    names: [Hathor, Eye]
+    note: >-
+      The gods speak to Ra.
+
+  - id: d2
+    passage: "p. 19"
+    volume: legends-of-the-gods
+    pages: [145]
+    topics: [myth]
+    story: destruction-of-mankind
+    says: >-
+      The goddess goes forth and slays the men and women on the
+      mountain. Ra calls to her, 'Come in peace, O Hathor', for the work
+      is done; she answers that it was sweet to her heart when she
+      gained the mastery over men and women.
+    quotes:
+      - text: "this goddess went forth and slew the men and the women who were on the mountain (or, desert land)"
+        page: 145
+      - text: "Come, come in “peace, O Hathor, for the work is accomplished"
+        page: 145
+      - text: "it was sweet to my heart"
+        page: 145
+    names: [Hathor, Ra]
+    note: >-
+      'This goddess' is the Eye in the form of Hathor, named in the line
+      before. The next sentence but one says that 'Sekhet of the
+      offerings' waded in the blood by night: there the name changes,
+      and the text does not explain how the two are related.
+
+  - id: d3
+    passage: "p. 21–23"
+    volume: legends-of-the-gods
+    pages: [147, 149]
+    topics: [myth]
+    story: destruction-of-mankind
+    says: >-
+      Ra has beer poured out where the slaughter was. At dawn the
+      goddess finds the fields flooded, drinks, is glad and becomes
+      drunk, and pays no more heed to men and women.
+    quotes:
+      - text: "when this goddess arrived at the dawn of day, she found these"
+        page: 147
+      - text: "she drank [of the beer and blood], and her heart rejoiced, and she became drunk, and she gave no further attention to men and women"
+        page: 149
+    names: []
+    note: >-
+      The lines name no goddess, only 'the goddess' and 'this goddess'.
+      The last names before are Sekhet (p. 21, who crushes the
+      mandrakes) and Hathor (p. 19, who slew the men); the feast that
+      follows is 'the festival of Hathor' (p. 23). Budge's introduction
+      (scan page 57) takes her to be Hathor.
+
+  - id: d4
+    passage: "p. 23"
+    volume: legends-of-the-gods
+    pages: [149]
+    topics: [names, myth]
+    story: destruction-of-mankind
+    says: >-
+      Ra greets the drunken goddess, 'Come in peace, O Amit', and so
+      beautiful women came into being in the city of Amit.
+    quotes:
+      - text: "Come in peace, come “in peace, O Amit"
+        page: 149
+      - text: "beautiful women came into being in the city of Amit"
+        page: 149
+    names: [Amit, Ra]
+    note: >-
+      The goddess is not named otherwise here; see the entry on pp.
+      21–23. Budge's footnote to the word (p. 22) gives 'the fair and
+      gracious goddess'.
+
+  - id: d5
+    passage: "p. 23"
+    volume: legends-of-the-gods
+    pages: [149]
+    topics: [festivals, worship, myth]
+    story: destruction-of-mankind
+    says: >-
+      Ra orders that vessels of beer that brings sleep be made for this
+      goddess at every holy time and season of the year, as many as he
+      has handmaidens. From that time men have made such beer at the
+      festival of Hathor.
+    quotes:
+      - text: "Let there be made for her vessels “of the beer which produceth sleep at every holy “time and season of the year"
+        page: 149
+      - text: "the festival of Hathor vessels of the beer which make them to sleep"
+        page: 149
+    names: [Hathor, Ra]
+    note: >-
+      The text gives no date for the festival.
+
+silent:
+  - topic: domains
+    how: >-
+      No hit says what Hathor is goddess of.
+  - topic: symbols
+    how: >-
+      No hit names an animal, a plant or an object as hers; she is the
+      form that the Eye of Ra takes (p. 19).
+  - topic: parents
+    how: >-
+      No hit names a father or a mother.
+  - topic: siblings
+    how: >-
+      No hit names a brother or a sister.
+  - topic: consorts
+    how: >-
+      No hit names a husband.
+  - topic: children
+    how: >-
+      No hit names a child.
+  - topic: birth
+    how: >-
+      No hit tells of her birth.
+  - topic: appearance
+    how: >-
+      No hit describes her.

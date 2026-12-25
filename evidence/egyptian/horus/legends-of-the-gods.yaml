@@ -1,0 +1,1107 @@
+god: egyptian/horus
+source: legends-of-the-gods
+harvested: 2026-12-25
+
+search:
+  - how: >-
+      node tools/sources/find.ts egyptian/horus --source
+      legends-of-the-gods --content text: 330 hits. 289 of them stand in
+      the legends, printed pp. 2–197, and all were read in context; 41
+      stand in the part after Plutarch (p. 198 to the end), which is not
+      harvested here: the source isis-and-osiris has it. They were left
+      aside
+  - how: >-
+      The English translation of all the legends, printed pp. 3–197 (odd
+      pages, scan pages 129–323), was read whole, once for the fourteen
+      Egyptian gods together. The hieroglyph pages (even pages) hold no
+      translation; their English footnotes and those on the odd pages
+      are Budge's and are not harvested here, nor are his preface and
+      introduction (scan pages 1–127)
+  - how: >-
+      Two gods are called Horus here and act side by side in the legend
+      of the Winged Disk: Heru-Behutet (Horus of Behutet, Edfu), the son
+      of Ra, and Horus the son of Isis. The first is a form of his own;
+      each passage says which one it means. The Horus of the spells (pp.
+      143–197) is the son of Isis and Osiris
+  - how: >-
+      Looked for and not told in the legends of pp. 3–197: a lawsuit of
+      Horus and Set before the gods, and any wound of Horus's eye. The
+      nearest is the Hymn to Osiris, p. 105, where the gods give Horus
+      the sovereignty
+  - how: >-
+      In speeches the book prints an opening quotation mark at the head
+      of every line; those marks and the line numbers of the Egyptian
+      text stand inside some quotes, because the stored text has them
+      there
+coverage: full
+unread: ""
+
+passages:
+  - id: c1
+    passage: "p. 7"
+    volume: legends-of-the-gods
+    pages: [133]
+    topics: [parents, siblings, birth, names, myth]
+    story: creation
+    says: >-
+      In the History of Creation, Seb and Nut bring forth Osiris,
+      Heru-khent-an-maati, Set, Isis and Nephthys at one birth.
+    quotes:
+      - text: "Nut brought forth Osiris, and Heru-khent-an-maati"
+        page: 133
+      - text: "and Set, and [sis, and Nephthys at one birth"
+        page: 133
+    names: [Seb, Nut, Osiris, Heru-khent-an-maati, Set, Nephthys]
+    note: >-
+      Neb-er-tcher speaks. The text does not say 'Horus' in English:
+      Budge's footnote on the page explains the name as 'the Blind
+      Horus'. He is not the Horus who is the son of Isis and Osiris (p.
+      105). Version B (p. 13) has Shu and Tefnut as the parents and
+      prints the name Heru-khenti-an-maa.
+
+  - id: i1
+    passage: "p. 53–55"
+    volume: legends-of-the-gods
+    pages: [179, 181]
+    topics: [parents, symbols]
+    says: >-
+      Isis speaks to her son Horus of the oath by which Ra shall give
+      his two eyes, and in her spell bids the Eye of Horus come forth
+      from the god and shine outside his mouth.
+    quotes:
+      - text: "she said unto her son Horus"
+        page: 179
+      - text: "let the Eye of “Horus come forth from the god and shine"
+        page: 181
+    names: [Horus, Isis, Eye of Horus]
+    note: >-
+      'She' is Isis; 'the god' is Ra.
+
+  - id: w1
+    passage: "p. 57"
+    volume: legends-of-the-gods
+    pages: [183]
+    topics: [parents, myth]
+    story: winged-disk
+    says: >-
+      Heru-Behutet is in the boat of Ra. He tells his father
+      Ra-Heru-Khuti that he sees the enemies conspiring against their
+      lord. Ra-Harmachis calls him the son of Ra, who came forth from
+      him, and tells him to overthrow the enemies.
+    quotes:
+      - text: "Heru-Behutet was 4 in the boat of Ra, and he said unto his father"
+        page: 183
+      - text: "O son of Ré, thou exalted one, who didst proceed “from me, overthrow thou the enemies"
+        page: 183
+    names: [Heru-Behutet, Ra]
+    note: >-
+      This is Heru-Behutet, Horus of Behutet, not the son of Isis.
+
+  - id: w2
+    passage: "p. 57–59"
+    volume: legends-of-the-gods
+    pages: [183, 185]
+    topics: [names, appearance, symbols, myth]
+    story: winged-disk
+    says: >-
+      Heru-Behutet flies up into the horizon in the form of the great
+      Winged Disk; for this he is called 'Great god, lord of heaven'. He
+      attacks the enemies with such force that they can neither see nor
+      hear, and each slays his fellow.
+    quotes:
+      - text: "Heru-Behutet flew up into the horizon in the form of the great Winged Disk"
+        page: 183
+      - text: "Great god, lord of"
+        page: 183
+      - text: "they could neither see with their eyes nor hear with their ears, and each of them slew his fellow"
+        page: 185
+    names: [Heru-Behutet, Winged Disk]
+    note: >-
+      This is Heru-Behutet, Horus of Behutet, not the son of Isis.
+
+  - id: w3
+    passage: "p. 59"
+    volume: legends-of-the-gods
+    pages: [185]
+    topics: [names, appearance, worship, myth]
+    story: winged-disk
+    says: >-
+      Heru-Behutet comes back to the boat as the great Winged Disk,
+      shining with very many colours. Thoth says that the city Teb shall
+      be called the city of Heru-Behutet.
+    quotes:
+      - text: "shining with very many colours, came in the form of the great Winged Disk"
+        page: 185
+      - text: "The city Teb shall be called the city of “ Heru-Behutet"
+        page: 185
+    names: [Heru-Behutet, Winged Disk, Teb, Thoth]
+    note: >-
+      This is Heru-Behutet, Horus of Behutet, not the son of Isis.
+
+  - id: w4
+    passage: "p. 61"
+    volume: legends-of-the-gods
+    pages: [187]
+    topics: [myth]
+    story: winged-disk
+    says: >-
+      When crocodiles and hippopotami open their jaws against Ra,
+      Heru-Behutet comes with his followers, workers in metal with iron
+      spears and chains. They strike the beasts, and 651 crocodiles are
+      slain before the city of Edfu.
+    quotes:
+      - text: "workers in metal, each having in his hands an iron spear and a chain"
+        page: 187
+      - text: "six hundred and fifty-one crocodiles"
+        page: 187
+    names: [Heru-Behutet, Ra-Heru-Khuti]
+    note: >-
+      This is Heru-Behutet, Horus of Behutet, not the son of Isis. The
+      crocodiles and hippopotami are the enemies of Ra, who had taken
+      these forms.
+
+  - id: w5
+    passage: "p. 61–63"
+    volume: legends-of-the-gods
+    pages: [187, 189]
+    topics: [worship, myth]
+    story: winged-disk
+    says: >-
+      Thoth tells the gods to rejoice, for Horus, the Youthful One,
+      comes in peace after great deeds done according to the Book of
+      Slaying the Hippopotamus. From that day there have been figures of
+      Heru-Behutet in metal. His house is called Nekht-het.
+    quotes:
+      - text: "House of Heru-Behutet is called"
+        page: 187
+      - text: "Horus, the Youthful One, cometh in peace"
+        page: 189
+      - text: "figures of Heru-Behutet in metal have existed"
+        page: 189
+    names: [Horus, Heru-Behutet]
+    note: >-
+      This is Heru-Behutet, Horus of Behutet, not the son of Isis. Here
+      Thoth calls him simply Horus. The name of the house is spoiled in
+      the stored text ('Nekut-yeT').
+
+  - id: w6
+    passage: "p. 63"
+    volume: legends-of-the-gods
+    pages: [189]
+    topics: [symbols, myth]
+    story: winged-disk
+    says: >-
+      As the Winged Disk Heru-Behutet stands on the front of the Boat of
+      Ra, with the goddesses Nekhebet and Uatchet beside him as two
+      serpents to make the enemies quake.
+    quotes:
+      - text: "he placed himself upon the front of the Boat of Ra"
+        page: 189
+      - text: "the goddess Nekhebet’ and the goddess Uatchet,? in the form of two serpents"
+        page: 189
+    names: [Heru-Behutet, Winged Disk, Nekhebet]
+    note: >-
+      This is Heru-Behutet, Horus of Behutet, not the son of Isis.
+
+  - id: w7
+    passage: "p. 65"
+    volume: legends-of-the-gods
+    pages: [191]
+    topics: [parents, variant]
+    says: >-
+      Ra-Harmachis calls Heru-Behutet his exalted son who came forth
+      from Nut.
+    quotes:
+      - text: "Thou art my exalted son who “didst proceed from Nut"
+        page: 191
+    names: [Heru-Behutet, Nut]
+    note: >-
+      This is Heru-Behutet, Horus of Behutet, not the son of Isis.
+      Disagrees with p. 57, where he came forth from Ra himself; the son
+      of Isis has Osiris as his father (p. 105).
+
+  - id: w8
+    passage: "p. 65"
+    volume: legends-of-the-gods
+    pages: [191]
+    topics: [worship, symbols]
+    says: >-
+      Thoth decrees that the acacia and the sycamore shall be the trees
+      of the sanctuary of Heru-Behutet.
+    quotes:
+      - text: "the acacia and the sycamore shall be the trees of the sanctuary"
+        page: 191
+    names: [Heru-Behutet, Thoth]
+    note: >-
+      This is Heru-Behutet, Horus of Behutet, not the son of Isis. There
+      are gaps in the text just before. The scene is near Dendera.
+
+  - id: w9
+    passage: "p. 67"
+    volume: legends-of-the-gods
+    pages: [193]
+    topics: [myth]
+    story: winged-disk
+    says: >-
+      For four days and nights Heru-Behutet hunts the enemies in the
+      swamps of the sea. He slays them, brings 142 and a male
+      hippopotamus to the front of the Boat of Ra, hacks them in pieces
+      with his knife and gives their entrails to his followers.
+    quotes:
+      - text: "the god spent four days and four nights in the water in pursuit of them"
+        page: 193
+      - text: "one hundred and forty-two enemies"
+        page: 193
+      - text: "he hacked them in pieces” with his knife"
+        page: 193
+    names: [Heru-Behutet, Horus of Heben, Winged Disk]
+    note: >-
+      This is Heru-Behutet, Horus of Behutet, not the son of Isis. Ra
+      calls him Horus of Heben and 'Winged Disk'.
+
+  - id: w10
+    passage: "p. 69"
+    volume: legends-of-the-gods
+    pages: [195]
+    topics: [names, myth]
+    story: winged-disk
+    says: >-
+      Heru-Behutet speared the male hippopotamus and mounted upon its
+      back; Thoth says that he shall be called 'Winged Disk, Great God,
+      Smiter of the enemies in the town of Heben' and 'He who standeth
+      on the back'.
+    quotes:
+      - text: "hath speared it, and he hath mounted upon its back"
+        page: 195
+      - text: "Then said Thoth to Ra, “Horus shall be called"
+        page: 195
+      - text: "He who standeth on the “back"
+        page: 195
+    names: [Horus, Thoth, Ra, Heben]
+    note: >-
+      This is Heru-Behutet, Horus of Behutet, not the son of Isis. Ra
+      tells Thoth of the deed (his speech begins on p. 67 and names
+      Heru-Behutet there); Thoth gives the names.
+
+  - id: w11
+    passage: "p. 69–71"
+    volume: legends-of-the-gods
+    pages: [195, 197]
+    topics: [myth]
+    story: winged-disk
+    says: >-
+      The enemies join those who serve Set in the water of Mertet.
+      Heru-Behutet asks his father Ra to steer the boat against them,
+      brings in 381 of them and slaughters them in the front of the Boat
+      of Ra.
+    quotes:
+      - text: "the enemies [who serve] Set and who are in this region"
+        page: 195
+      - text: "in the presence of his father Ra"
+        page: 197
+      - text: "three hundred and eighty-one"
+        page: 197
+      - text: "slaughtered them in the forepart of the Boat of Ra"
+        page: 197
+    names: [Heru-Behutet, Set, Ra]
+    note: >-
+      This is Heru-Behutet, Horus of Behutet, not the son of Isis.
+
+  - id: w12
+    passage: "p. 71–73"
+    volume: legends-of-the-gods
+    pages: [197, 199]
+    topics: [myth]
+    story: winged-disk
+    says: >-
+      Set comes forth and curses because of the slaughter. Heru-Behutet
+      fights the Enemy for a time, hurls his iron lance and throws him
+      down, and brings him before his father Ra with the spear in his
+      neck, his hands chained and his mouth closed by the weapon of
+      Horus.
+    quotes:
+      - text: "raged loudly with words of cursing"
+        page: 197
+      - text: "he hurled his iron lance at him, and he threw him down on the ground"
+        page: 199
+      - text: "his spear was in his neck, and his chain was round his hands and arms"
+        page: 199
+      - text: "O Horus, “thou Winged Disk"
+        page: 199
+    names: [Set, Heru-Behutet, Horus, Winged Disk, Ra]
+    note: >-
+      This is Heru-Behutet, Horus of Behutet, not the son of Isis.
+
+  - id: w13
+    passage: "p. 73–75"
+    volume: legends-of-the-gods
+    pages: [199, 201]
+    topics: [parents, myth]
+    story: winged-disk
+    says: >-
+      Ra gives Set over to Isis and her son Horus. Horus, the son of
+      Isis, cuts off the head of the Enemy and of his fiends in the
+      presence of Ra and the great company of the gods, and drags him by
+      the feet through his district.
+    quotes:
+      - text: "Let the “enemies and Set be given over to Isis and her son “Horus"
+        page: 199
+      - text: "the son of Isis cut off. the head of the Enemy"
+        page: 199
+      - text: "he dragged him by his feet through his district with his spear driven through his head and back"
+        page: 201
+    names: [Isis, Horus, Set, Ra]
+    note: >-
+      This is Horus the son of Isis; Ra calls him 'the son of Osiris'
+      (p. 75). '[Set]' after 'the Enemy' is the translator's addition.
+      On p. 77 Set appears again as a serpent.
+
+  - id: w14
+    passage: "p. 75"
+    volume: legends-of-the-gods
+    pages: [201]
+    topics: [symbols, myth]
+    story: winged-disk
+    says: >-
+      Isis asks Ra that the exalted Winged Disk become the amulet of her
+      son Horus, who has cut off the head of the Enemy.
+    quotes:
+      - text: "Let the exalted Winged “ Disk become the amulet of my son Horus"
+        page: 201
+    names: [Isis, Ra, Winged Disk, Horus]
+    note: >-
+      Isis speaks. Horus the son of Isis is meant, and the Winged Disk
+      is Heru-Behutet.
+
+  - id: w15
+    passage: "p. 75"
+    volume: legends-of-the-gods
+    pages: [201]
+    topics: [appearance, symbols, myth]
+    story: winged-disk
+    says: >-
+      Heru-Behutet has the form of a man of mighty strength with the
+      face and the back of a hawk; he wears the White Crown and the Red
+      Crown, two plumes and two uraei, and holds his spear and his
+      chain. Horus, the son of Isis, takes a similar shape, and together
+      they slay the enemies.
+    quotes:
+      - text: "the face of a hawk, and his head was crowned with the White Crown and the Red Crown, and with two plumes and two uraei, and he had the back of a hawk"
+        page: 201
+      - text: "Horus, the son of Isis, transformed himself into a similar shape"
+        page: 201
+    names: [Heru-Behutet, Horus, Isis, White Crown, Red Crown]
+    note: >-
+      Both gods stand side by side here.
+
+  - id: w16
+    passage: "p. 75–77"
+    volume: legends-of-the-gods
+    pages: [201, 203]
+    topics: [festivals]
+    says: >-
+      The victory at Per-Rehu is set on the seventh day of the first
+      month of the season Pert, and that day has been called the
+      Festival of Sailing ever since.
+    quotes:
+      - text: "these things took place on the 7th day of the first month of. the season Pert"
+        page: 201
+      - text: "of the first month of the season Pert hath been called the"
+        page: 203
+    names: [Per-Rehu, Pert]
+    note: >-
+      The victory is that of Heru-Behutet and Horus the son of Isis
+      together. The name of the feast is spoiled in the stored text
+      ('FestrvaL oF SAILING').
+
+  - id: w17
+    passage: "p. 77"
+    volume: legends-of-the-gods
+    pages: [203]
+    topics: [appearance, symbols, myth]
+    story: winged-disk
+    says: >-
+      Set turns into a hissing serpent and goes into the earth. Horus,
+      the son of Isis, in the form of a hawk-headed staff, sets himself
+      over the place with his mother Isis, so that the serpent may never
+      appear again.
+    quotes:
+      - text: "Then Set took upon himself the form of a hissing serpent"
+        page: 203
+      - text: "Horus, the son of Isis, in the form of a hawk-headed “staff"
+        page: 203
+      - text: "the serpent may never more appear"
+        page: 203
+    names: [Set, Horus, Isis]
+    note: >-
+      Ra gives the command and it is done.
+
+  - id: w18
+    passage: "p. 79"
+    volume: legends-of-the-gods
+    pages: [205]
+    topics: [myth]
+    story: winged-disk
+    says: >-
+      Heru-Behutet pursues the Smai fiends of Set on the Lake of Meh
+      with darts, harpoon and chains, slaughters them before Ra, and
+      makes an end of them in that place.
+    quotes:
+      - text: "his weapons, his darts, and his harpoon"
+        page: 205
+      - text: "he slaughtered them in the presence of Ra"
+        page: 205
+    names: [Heru-Behutet, Set, Ra, Lake of Meh]
+    note: >-
+      This is Heru-Behutet, Horus of Behutet, not the son of Isis. The
+      'Smai fiend Set' is named on p. 77.
+
+  - id: w19
+    passage: "p. 79–81"
+    volume: legends-of-the-gods
+    pages: [205, 207]
+    topics: [festivals, worship]
+    says: >-
+      The rites of Heru-Behutet were performed in the town of Ast-ab on
+      the first day of the first month of the season Akhet, the first
+      day of the first month of Pert, and the twenty-first and
+      twenty-fourth days of the second month of Pert.
+    quotes:
+      - text: "the rites and ceremonies of Heru-Behutet: were performed on the first day of the first month"
+        page: 205
+      - text: "These are the festivals in the town of Ast-ab"
+        page: 207
+    names: [Heru-Behutet, Ast-ab, Akhet, Pert]
+    note: >-
+      This is Heru-Behutet, Horus of Behutet, not the son of Isis.
+
+  - id: w20
+    passage: "p. 81"
+    volume: legends-of-the-gods
+    pages: [207]
+    topics: [myth, appearance]
+    story: winged-disk
+    says: >-
+      Heru-Behutet keeps watch over the Great God in An-rut-f to drive
+      away the Enemy and his Smaiu fiends when they come by night. He
+      has the face of a hawk and holds a harpoon to slay the
+      hippopotamus; Ra likens him to a master-fighter.
+    quotes:
+      - text: "keeping watch as for a king over the Great God in ‘An-rut-f"
+        page: 207
+      - text: "His hand grasped firmly his harpoon to slay the hippopotamus"
+        page: 207
+      - text: "is like a Master-fighter in the slaughter of his"
+        page: 207
+    names: [An-rut-f]
+    note: >-
+      This is Heru-Behutet, Horus of Behutet, not the son of Isis. The
+      text does not name the Great God.
+
+  - id: w21
+    passage: "p. 85"
+    volume: legends-of-the-gods
+    pages: [211]
+    topics: [worship, myth]
+    story: winged-disk
+    says: >-
+      The blacksmiths of Heru-Behutet slay the enemies of Ra in the
+      west, the east and the middle regions. Ra decrees them
+      sanctuaries, offerings and priests, and the god who dwells among
+      them is called Lord of Mesent.
+    quotes:
+      - text: "the works of these blacksmiths of Heru-Behutet “who are in his bodyguard"
+        page: 211
+      - text: "because they have slain the enemies of the god"
+        page: 211
+      - text: "Lord of “Mesent"
+        page: 211
+    names: [Heru-Behutet, Ra, Mesent]
+    note: >-
+      This is Heru-Behutet, Horus of Behutet, not the son of Isis.
+
+  - id: w22
+    passage: "p. 87"
+    volume: legends-of-the-gods
+    pages: [213]
+    topics: [festivals, worship]
+    says: >-
+      In the double town of Mesent, which faces the city of Behutet, the
+      rites of Heru-Behutet are held on the second day of the first
+      month and the twenty-fourth of the fourth month of Akhet, and on
+      the seventh of the first month and the twenty-first of the second
+      month of Pert.
+    quotes:
+      - text: "all the rites and ceremonies of Heru-Behutet on the second day of the first month"
+        page: 213
+      - text: "the seventh day of the first"
+        page: 213
+      - text: "city of Behutet, the hidingplace of Heru-Behutet"
+        page: 213
+    names: [Heru-Behutet, Mesent, Behutet, Akhet, Pert]
+    note: >-
+      This is Heru-Behutet, Horus of Behutet, not the son of Isis. The
+      list differs from the one for Ast-ab (pp. 79–81), another town.
+
+  - id: w23
+    passage: "p. 87–89"
+    volume: legends-of-the-gods
+    pages: [213, 215]
+    topics: [appearance, symbols, myth]
+    story: winged-disk
+    says: >-
+      Heru-Behutet turns himself into a lion with the face of a man and
+      the triple crown. With a paw like a flint knife he tears 142
+      enemies in pieces and tears out their tongues.
+    quotes:
+      - text: "Heru-Behutet transformed himself into a lion"
+        page: 213
+      - text: "which had the face of a man, and which was crowned with the triple crown"
+        page: 215
+      - text: "His paw was like unto a flint knife"
+        page: 215
+    names: [Heru-Behutet]
+    note: >-
+      This is Heru-Behutet, Horus of Behutet, not the son of Isis.
+
+  - id: w24
+    passage: "p. 91"
+    volume: legends-of-the-gods
+    pages: [217]
+    topics: [myth]
+    story: winged-disk
+    says: >-
+      In the country of Uaua the last enemies utter treason against
+      Horus their lord. As the Winged Disk above the bow of the boat,
+      with the goddesses Nekhebit and Uatchit as serpents, Heru-Behutet
+      frightens them so that they die straightway.
+    quotes:
+      - text: "they were uttering treason against Horus their Lord"
+        page: 217
+      - text: "that of the Winged Disk, [and took his place] above the bow"
+        page: 217
+      - text: "they died straightway"
+        page: 217
+    names: [Horus, Winged Disk, Nekhebit, Uatchit]
+    note: >-
+      This is Heru-Behutet, Horus of Behutet, not the son of Isis. The
+      stored text spoils 'Heru-Behutet changed' in this line.
+
+  - id: w25
+    passage: "p. 93–95"
+    volume: legends-of-the-gods
+    pages: [219, 221]
+    topics: [worship, symbols, myth]
+    story: winged-disk
+    says: >-
+      At the command of Ra Thoth sets the image of the Winged Disk in
+      every sanctuary and temple of the South and North, to drive away
+      evil; the temples so become shrines of Heru-Behutet, the great
+      god, lord of heaven.
+    quotes:
+      - text: "Then Thoth made the image of the Winged Disk to be in every sanctuary and in every temple"
+        page: 219
+      - text: "become shrines of Heru-Behutet"
+        page: 219
+      - text: "set it (ie. the Winged Disk) in his every place"
+        page: 221
+    names: [Thoth, Winged Disk, Heru-Behutet]
+    note: >-
+      This is Heru-Behutet, Horus of Behutet, not the son of Isis.
+
+  - id: h1
+    passage: "p. 105"
+    volume: legends-of-the-gods
+    pages: [231]
+    topics: [parents, birth, myth]
+    story: birth-of-horus
+    says: >-
+      Isis draws from the helpless Osiris his essence and makes from it
+      an heir. She suckles the child in solitude, none knows where he
+      is, and he grows in strength.
+    quotes:
+      - text: "she drew from him his essence, and she made therefrom an heir"
+        page: 231
+      - text: "She suckled the child in solitariness and none knew where his place was, and he grew in strength"
+        page: 231
+    names: [Horus, Osiris, Isis]
+    note: >-
+      The hymn names him in the lines below: 'Horus, the son of Osiris
+      [...] the son of Isis, the flesh and bone of Osiris'. The mother
+      is Isis (p. 103).
+
+  - id: h2
+    passage: "p. 105"
+    volume: legends-of-the-gods
+    pages: [231]
+    topics: [parents, myth]
+    story: judgment-of-horus
+    says: >-
+      Horus, the triumphant one, the son of Isis and the flesh and bone
+      of Osiris, comes into the House of Keb. The gods, the Tchatcha of
+      Truth, Neb-er-tcher and the lords of Truth rejoice and gather to
+      give him the divine rank and the sovereignty that is his by right.
+    quotes:
+      - text: "rejoice greatly at the coming of Horus, the son of Osiris, whose heart is firmly stablished, the triumphant one, the son of Isis, the flesh and bone of Osiris"
+        page: 231
+      - text: "the sovereignty upon him whose it is by right"
+        page: 231
+    names: [Horus, Osiris, Isis, Keb, Neb-er-tcher]
+    note: >-
+      The hymn tells of no accusation and does not name Set here.
+
+  - id: b1
+    passage: "p. 107"
+    volume: legends-of-the-gods
+    pages: [233]
+    topics: [names, other]
+    says: >-
+      Kings of Egypt bear the god's name as a title: an inscription
+      opens with 'The Horus' and 'The Golden Horus' before the names of
+      the king.
+    quotes:
+      - text: "The Golden Horus"
+        page: 233
+      - text: "stablished in sovereignty like Tem"
+        page: 233
+    names: [Horus, Golden Horus]
+    note: >-
+      Only the king is meant, here the king of the story of the Princess
+      of Bekhten. The Legend of the Seven Years' Famine dates by 'the
+      Horus, Neter-Khat' in the same way (p. 121).
+
+  - id: k1
+    passage: "p. 129"
+    volume: legends-of-the-gods
+    pages: [255]
+    topics: [worship]
+    says: >-
+      Horus is among the gods who dwell in the Divine House of Khnemu at
+      Abu (Elephantine).
+    quotes:
+      - text: "in the Divine House of Khnemu"
+        page: 255
+      - text: "Shu, Keb, Nut, Osiris, Horus, Isis, and Nephthys"
+        page: 255
+    names: [Horus, Osiris, Isis, Khnemu]
+    note: >-
+      Matar's report to the king about the city of Abu.
+
+  - id: x1
+    passage: "p. 143–145"
+    volume: legends-of-the-gods
+    pages: [269, 271]
+    topics: [domains, parents]
+    says: >-
+      Horus utters a spell over the poison, spits on it and hacks it in
+      pieces. He is perfect in words of power, and men praise the son of
+      Osiris when they see Ra.
+    quotes:
+      - text: "Horus uttereth a spell over thee, Horus hacketh 4 thee in pieces"
+        page: 269
+      - text: "Horus, who is perfect in words of power"
+        page: 271
+      - text: "praise the son of Osiris"
+        page: 271
+    names: [Horus, Osiris]
+    note: >-
+      A spell against reptiles; the number 4 is a line number of the
+      Egyptian text.
+
+  - id: x2
+    passage: "p. 149"
+    volume: legends-of-the-gods
+    pages: [275]
+    topics: [parents]
+    says: >-
+      Horus is the avenger (or advocate) of his father Osiris.
+    quotes:
+      - text: "haunches of Horus"
+        page: 275
+      - text: "the avenger (or, advocate) of his “ father Osiris"
+        page: 275
+    names: [Horus, Osiris, Set]
+    note: >-
+      From the spell over the Cat, whose haunches are those of Horus;
+      'they shall place Set in the evil which he hath wrought'.
+
+  - id: x3
+    passage: "p. 153"
+    volume: legends-of-the-gods
+    pages: [279]
+    topics: [symbols]
+    says: >-
+      The Eye of Horus is with Osiris on the water, over him, to turn
+      the faces of the creatures of the water upside down.
+    quotes:
+      - text: "Osiris is on the water, the Eye “of Horus is with him"
+        page: 279
+      - text: "the Eye of Horus is over “him to turn your faces upside down"
+        page: 279
+    names: [Eye of Horus, Osiris]
+    note: >-
+      The reciter of the spell speaks to the crocodiles and fish.
+
+  - id: x4
+    passage: "p. 157"
+    volume: legends-of-the-gods
+    pages: [283]
+    topics: [birth, parents, myth]
+    story: isis-and-the-scorpions
+    says: >-
+      Thoth tells Isis to hide with her son the child. He shall grow,
+      strength of every kind shall spring up in him, and he shall avenge
+      his father and sit upon his throne.
+    quotes:
+      - text: "thou thyself with [thy] son the child"
+        page: 283
+      - text: "strength of every kind shall “spring up [in him]"
+        page: 283
+      - text: "his seat upon the throne of his father"
+        page: 283
+    names: [Thoth, Isis]
+    note: >-
+      Isis tells of Thoth's words. Horus is not named on this page; p.
+      163 names 'Horus' as the child of Isis.
+
+  - id: x5
+    passage: "p. 165–167"
+    volume: legends-of-the-gods
+    pages: [291, 293]
+    topics: [symbols, names, myth]
+    story: death-of-horus
+    says: >-
+      Isis runs to the stung Horus and tells him that no evil shall
+      happen to him. He was the Great Bennu, born on the balsam-trees in
+      the House of the Aged One in Heliopolis; he is the brother of the
+      Abtu Fish and the nursling of the Cat in the House of Neith;
+      Reret, Hat and Bes protect his limbs.
+    quotes:
+      - text: "have no fear, have no fear, O son my glory"
+        page: 291
+      - text: "Bennu,? who art boYn"
+        page: 291
+      - text: "House of the Aged “One in Anu (Heliopolis)"
+        page: 293
+      - text: "nursling of the Cat"
+        page: 293
+      - text: "Bes protect thy members"
+        page: 293
+    names: [Horus, Bennu, Abtu Fish, Neith, Reret, Bes]
+    note: >-
+      Isis speaks. The stored text spoils 'born' as 'boYn'.
+
+  - id: x6
+    passage: "p. 167"
+    volume: legends-of-the-gods
+    pages: [293]
+    topics: [parents]
+    says: >-
+      Isis tells her son that he is Horus, the son of the sublime god
+      who came forth from Keb.
+    quotes:
+      - text: "Thou art Horus, and the poison shall not gain “the mastery over thy members. Thou art the son of “the sublime god who proceeded from Keb"
+        page: 293
+    names: [Horus, Keb]
+    note: >-
+      Isis speaks. The sublime god is not named here; p. 101 calls
+      Osiris the heir of Keb.
+
+  - id: x7
+    passage: "p. 171"
+    volume: legends-of-the-gods
+    pages: [297]
+    topics: [myth]
+    story: death-of-horus
+    says: >-
+      Horus is stung in Sekhet-An, north of Hetep-hemt, while his mother
+      is away. His cry goes up to the horizon, the keepers of the holy
+      Acacia Tree start up at his voice, and Heaven orders that he be
+      healed.
+    quotes:
+      - text: "Horus was bitten (ie. stung) in Sekhet-An"
+        page: 297
+      - text: "started up at the voice of Horus"
+        page: 297
+      - text: "Heaven gave the order that Horus was to be healed"
+        page: 297
+    names: [Horus, Sekhet-An, Isis, Osiris]
+    note: >-
+      P. 179–181 tells the same event with Isis away in the city of Am.
+
+  - id: x8
+    passage: "p. 171–173"
+    volume: legends-of-the-gods
+    pages: [297, 299]
+    topics: [domains, worship, names, parents]
+    says: >-
+      In a hymn of praise Horus is greeted as god, son of a god, heir
+      and bull, who came forth from Osiris and was borne by Isis. Keb
+      his father told him his spells and Nut his mother gave them to
+      him: they shut the mouths of all reptiles and drive away lions and
+      crocodiles.
+    quotes:
+      - text: "Homage to thee, god, son of a god"
+        page: 297
+      - text: "forth from 106 Osiris, and wast brought forth by the “goddess Isis"
+        page: 299
+      - text: "father Keb commanded thee [to recite], and thy “mother 111 Nut gave to thee"
+        page: 299
+      - text: "to shut the mouth of"
+        page: 299
+    names: [Horus, Osiris, Isis, Keb, Nut]
+    note: >-
+      Thoth speaks, and the god recites. The same hymn calls Osiris and
+      Isis, and then Keb 'thy father' and Nut 'thy mother'.
+
+  - id: x9
+    passage: "p. 175–177"
+    volume: legends-of-the-gods
+    pages: [301, 303]
+    topics: [parents, variant]
+    says: >-
+      Thoth has come from heaven to protect Horus and drive out the
+      poison. He names each part of his body and calls him Horus the son
+      of Keb, Lord of the Two Eyes, and Horus the Elder, the son of Ra.
+    quotes:
+      - text: "I have come from heaven to make “ protection of Horus"
+        page: 301
+      - text: "Horus, the son of Keb, the “Lord of the Two Eyes"
+        page: 303
+      - text: "thou art Horus the Elder, the son of Ra"
+        page: 303
+    names: [Thoth, Horus, Keb, Horus the Elder, Ra]
+    note: >-
+      Thoth speaks to the stung child of Isis and Osiris. Disagrees with
+      p. 105, p. 173 and p. 179, where his father is Osiris; p. 177
+      itself also has 'thy father Osiris'.
+
+  - id: x10
+    passage: "p. 177"
+    volume: legends-of-the-gods
+    pages: [303]
+    topics: [domains, parents, myth]
+    story: death-of-horus
+    says: >-
+      Thoth tells Horus to receive the rank and dignity of his father
+      Osiris. His strength slaughters his father's enemies, and the
+      strength of Set shall not exist against him.
+    quotes:
+      - text: "great is thy strength to slaughter the “enemies of thy father"
+        page: 303
+      - text: "Receive thou the rank and dignity of “thy father 147 Osiris"
+        page: 303
+      - text: "the strength of Set shall not exist against “thee"
+        page: 303
+    names: [Horus, Osiris, Set]
+    note: >-
+      Thoth speaks. The number in the quote is a line number of the
+      Egyptian text.
+
+  - id: x11
+    passage: "p. 177–179"
+    volume: legends-of-the-gods
+    pages: [303, 305]
+    topics: [domains]
+    says: >-
+      The nations who fight with the bow fall under the feet of Horus.
+      He rules the South, North, West and East and sees like Ra.
+    quotes:
+      - text: "and the nations who fight “with the bow (Peti) fall under thy feet"
+        page: 303
+      - text: "South, North, West, and East, and thou seest"
+        page: 305
+    names: [Horus, Ra]
+    note: >-
+      Thoth speaks.
+
+  - id: x12
+    passage: "p. 179"
+    volume: legends-of-the-gods
+    pages: [305]
+    topics: [birth, parents, myth]
+    story: birth-of-horus
+    says: >-
+      Isis gives birth to Horus, the son of Osiris, in a nest of papyrus
+      plants, and hides him out of fear, for she sees in him one who
+      will make answer for his father.
+    quotes:
+      - text: "gave birth to Horus, the son of Osiris, in a nest of “papyrus plants"
+        page: 305
+      - text: "I hid him, and I concealed “him through fear"
+        page: 305
+    names: [Horus, Osiris]
+    note: >-
+      Isis speaks.
+
+  - id: x13
+    passage: "p. 179–181"
+    volume: legends-of-the-gods
+    pages: [305, 307]
+    topics: [myth, variant]
+    story: death-of-horus
+    says: >-
+      Isis goes to the city of Am to seek food for the child. On her
+      return she finds Horus, the beautiful one of gold, without life:
+      his body motionless, his heart powerless, foam on his lips.
+    quotes:
+      - text: "the city of Am"
+        page: 305
+      - text: "I found him, Horus, the beautiful one 170 “of gold"
+        page: 307
+      - text: "His body was motionless, “his heart was powerless to move"
+        page: 307
+    names: [Horus, Am]
+    note: >-
+      Isis speaks. '[life]' is the translator's addition. Disagrees with
+      p. 171, where Isis was making a libation for Osiris in the
+      celestial houses.
+
+  - id: x14
+    passage: "p. 183"
+    volume: legends-of-the-gods
+    pages: [309]
+    topics: [myth]
+    story: death-of-horus
+    says: >-
+      A lady of the swamps tells Isis that Set shall not enter this
+      region, that a scorpion has stung Horus, and that Horus shall live
+      for his mother. Isis finds the poison in his wound.
+    quotes:
+      - text: "Set shall not enter into this region"
+        page: 309
+      - text: "scorpion hath smitten (ie. stung) him"
+        page: 309
+      - text: "she found that there was poison"
+        page: 309
+    names: [Horus, Set, Isis]
+    note: >-
+      The first two quotes are the lady's words.
+
+  - id: x15
+    passage: "p. 185"
+    volume: legends-of-the-gods
+    pages: [311]
+    topics: [names, parents, myth]
+    story: death-of-horus
+    says: >-
+      Isis laments before Ra: Horus is bitten, the boy of the marsh city
+      of Ateh, the beautiful child of gold, the son of Un-Nefer, in whom
+      there was nothing abominable, the youth among the gods.
+    quotes:
+      - text: "Horus is bitten, O Ra"
+        page: 311
+      - text: "the Boy of the marsh “city of Ateh"
+        page: 311
+      - text: "the son of Un-Nefer"
+        page: 311
+      - text: "the youth among the gods"
+        page: 311
+    names: [Horus, Ra, Un-Nefer, Ateh]
+    note: >-
+      Isis speaks. The page does not say who Un-Nefer is; p. 179 calls
+      Horus the son of Osiris.
+
+  - id: x16
+    passage: "p. 187–189"
+    volume: legends-of-the-gods
+    pages: [313, 315]
+    topics: [myth, names]
+    story: death-of-horus
+    says: >-
+      The boat of Ra stops, and Thoth comes to heal Horus for his
+      mother. He says that Horus is protected as the Dweller in his
+      Disk, as the first-born son in heaven, as the great Dwarf, the
+      Mighty Ram and the Great Hawk that flies through heaven, earth and
+      the Other World.
+    quotes:
+      - text: "order to heal Horus for his mother"
+        page: 313
+      - text: "Horus is protected as the “Dweller in his Disk"
+        page: 315
+      - text: "Horus is protected as the Great"
+        page: 315
+      - text: "Hawk ? 228 which flieth through heaven, earth, and the"
+        page: 315
+    names: [Thoth, Horus, Isis]
+    note: >-
+      Thoth speaks; the spell goes on with the Holy Beetle, the Hidden
+      Body and the Divine Bennu (pp. 189–191).
+
+  - id: x17
+    passage: "p. 191–193"
+    volume: legends-of-the-gods
+    pages: [317, 319]
+    topics: [parents, myth]
+    story: death-of-horus
+    says: >-
+      Thoth bids Horus wake up, for his protection is established.
+      Horus, who has avenged his father, shall make the poison retreat,
+      and the boat stands still until he is healed.
+    quotes:
+      - text: "Wake up, Horus"
+        page: 317
+      - text: "Horus, he 235 who hath avenged “(or, protected) his father shall cause the poison to"
+        page: 317
+      - text: "to “heal Horus for his mother Isis"
+        page: 319
+    names: [Horus, Isis]
+    note: >-
+      Thoth speaks. The number in the quote is a line number of the
+      Egyptian text.
+
+  - id: x18
+    passage: "p. 195"
+    volume: legends-of-the-gods
+    pages: [321]
+    topics: [birth, myth]
+    story: death-of-horus
+    says: >-
+      Isis speaks of the nurses in Buto who have made large offerings so
+      that the child be made strong for his mother. Thoth tells these
+      nurses of the city of Pe that Horus is counted up for life: Horus
+      lives for his mother.
+    quotes:
+      - text: "nurses who dwell in the city"
+        page: 321
+      - text: "in order to cause the child to be made “strong for his mother"
+        page: 321
+      - text: "Horus is to you, he is “counted up for life"
+        page: 321
+      - text: "Horus liveth for his mother"
+        page: 321
+    names: [Horus, Isis, Thoth]
+    note: >-
+      The last two quotes are Thoth's words. The name of the city is
+      printed 'Pe-Tept (Buto)'.
+
+  - id: x19
+    passage: "p. 197"
+    volume: legends-of-the-gods
+    pages: [323]
+    topics: [domains, myth]
+    story: death-of-horus
+    says: >-
+      The poison has lost its strength. Horus shall turn back the paths
+      of the Sebau fiends and take possession of the throne of the Two
+      Lands, and Ra is in heaven to make answer for him and his father.
+    quotes:
+      - text: "the strength “thereof has been made powerless"
+        page: 323
+      - text: "take possession “of the throne of the Two Lands"
+        page: 323
+      - text: "Ra is in heaven to “make answer on 251 behalf of him and his father"
+        page: 323
+    names: [Horus, Ra, Two Lands]
+    note: >-
+      Thoth speaks.
+
+silent:
+  - topic: consorts
+    how: >-
+      No passage of pp. 3–197 names a wife of either Horus.
+  - topic: children
+    how: >-
+      No passage of pp. 3–197 names a child of either Horus. P. 177
+      speaks of 'the Children' who are the gods in his belly, and does
+      not name them.

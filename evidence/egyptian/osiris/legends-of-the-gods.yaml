@@ -1,0 +1,737 @@
+god: egyptian/osiris
+source: legends-of-the-gods
+harvested: 2026-12-25
+
+search:
+  - how: >-
+      node tools/sources/find.ts egyptian/osiris --source
+      legends-of-the-gods --content text: 161 hits. 50 of them stand in
+      the legends, printed pp. 2–197, and all were read in context; 111
+      stand in the part after Plutarch (p. 198 to the end), which is not
+      harvested here: the source isis-and-osiris has it. They were left
+      aside
+  - how: >-
+      The English translation of all the legends, printed pp. 3–197 (odd
+      pages, scan pages 129–323), was read whole, once for the fourteen
+      Egyptian gods together. The hieroglyph pages (even pages) hold no
+      translation; their English footnotes and those on the odd pages
+      are Budge's and are not harvested here, nor are his preface and
+      introduction (scan pages 1–127)
+  - how: >-
+      Looked for and not told in the legends of pp. 3–197: how Osiris
+      was killed, by whom, and any cutting up of his body. The Hymn (p.
+      105) only speaks of the helpless members of 'him whose heart was
+      at rest'
+  - how: >-
+      In speeches the book prints an opening quotation mark at the head
+      of every line; those marks and the line numbers of the Egyptian
+      text stand inside some quotes, because the stored text has them
+      there
+coverage: full
+unread: ""
+
+passages:
+  - id: c1
+    passage: "p. 7"
+    volume: legends-of-the-gods
+    pages: [133]
+    topics: [parents, siblings, birth, myth]
+    story: creation
+    says: >-
+      In the first version of the History of Creation, Shu and Tefnut
+      bring forth [Seb and] Nut, and Seb and Nut bring forth Osiris,
+      Heru-khent-an-maati, Set, Isis and Nephthys at one birth, one
+      after the other.
+    quotes:
+      - text: "Tefnut brought forth [Seb and] Nut"
+        page: 133
+      - text: "Nut brought forth Osiris, and Heru-khent-an-maati"
+        page: 133
+      - text: "and Set, and [sis, and Nephthys at one birth"
+        page: 133
+    names: [Seb, Nut, Shu, Tefnut, Osiris, Heru-khent-an-maati, Set, Nephthys]
+    note: >-
+      The god Neb-er-tcher speaks (named at the head of the text, p. 3).
+      The stored text spoils Isis as '[sis'. '[Seb and]' in the first
+      quote is the translator's addition. The second version (p. 13)
+      names only Shu and Tefnut before the five.
+
+  - id: c2
+    passage: "p. 7"
+    volume: legends-of-the-gods
+    pages: [133]
+    topics: [names, variant]
+    says: >-
+      In the second version of the History of Creation the god
+      Neb-er-tcher, who made himself out of the primeval matter in the
+      form of Khepera, says that his own name is Osiris, the primeval
+      matter of primeval matter.
+    quotes:
+      - text: "My name is AusAres (ie., Osiris)"
+        page: 133
+      - text: "who is the primeval. matter of primeval matter"
+        page: 133
+    names: [AusAres, Osiris, Neb-er-tcher]
+    note: >-
+      Neb-er-tcher speaks. Disagrees within the same text: here Osiris
+      is a name of the creator, but on p. 13 (and in version A, p. 7)
+      Osiris is one of the five born after Shu and Tefnut. '(ie.,
+      Osiris)' is the translator's gloss.
+
+  - id: c3
+    passage: "p. 13"
+    volume: legends-of-the-gods
+    pages: [139]
+    topics: [parents, siblings, variant, myth]
+    story: creation
+    says: >-
+      In the second version of the History of Creation, Shu and Tefnut
+      bring forth Osiris, Heru-khenti-an-maa, Set, Isis and Nephthys,
+      who have produced many children in this earth.
+    quotes:
+      - text: "Then Shu and Tefnut brought forth Osiris"
+        page: 139
+      - text: "and Heru-khenti-an-maa, and Set, ‘and Isis, and “Nephthys, and behold, they have produced"
+        page: 139
+    names: [Shu, Tefnut, Osiris, Heru-khenti-an-maa, Set, Isis, Nephthys]
+    note: >-
+      Neb-er-tcher speaks (p. 7). Disagrees with version A (p. 7), where
+      Seb and Nut, the children of Shu and Tefnut, are the parents; the
+      Hymn to Osiris (p. 101) names Keb as his father and Nut as his
+      mother.
+
+  - id: d1
+    passage: "p. 33"
+    volume: legends-of-the-gods
+    pages: [159]
+    topics: [parents, other]
+    says: >-
+      When Ra leaves the earth, he tells the god Seb that he will give
+      the men who know his words of power over to Seb's son Osiris, and
+      their children shall be watched over.
+    quotes:
+      - text: "I will decree them to thy son"
+        page: 159
+      - text: "Qsiris, and their children shall be watched over"
+        page: 159
+    names: [Qsiris]
+    note: >-
+      Ra speaks; the message is for the god Seb, who is named on p. 31
+      ('Come, with the utmost speed') and here told to be a father to
+      the serpents. The stored text spoils Osiris as 'Qsiris'.
+
+  - id: d2
+    passage: "p. 39"
+    volume: legends-of-the-gods
+    pages: [165]
+    topics: [names, other]
+    says: >-
+      Ra says that his soul is older than time, and lists what it is:
+      among others the soul of Shu, of Nu and of Ra, and the soul of
+      Osiris, lord of Tettu.
+    quotes:
+      - text: "Soul of Osiris, the lord of Tettu"
+        page: 165
+    names: [Osiris, Shu, Nu, Ra]
+    note: >-
+      The Aged One, 'i.e.' Ra in the translator's words (p. 37), speaks
+      to the gods in the east of the sky; the sentence begins on p. 37
+      ('my soul is older than it').
+
+  - id: w1
+    passage: "p. 75"
+    volume: legends-of-the-gods
+    pages: [201]
+    topics: [children]
+    says: >-
+      In the legend of the Winged Disk, Ra calls the Horus who drags the
+      slain Enemy by the feet through his district the son of Osiris.
+    quotes:
+      - text: "Let the son of Osiris drag the being of disaster"
+        page: 201
+    names: [Osiris, Ra, Thoth]
+    note: >-
+      Ra speaks to Thoth. The one who drags is Horus the son of Isis (p.
+      73, 'Then Horus the son of Isis cut off the head of the Enemy').
+      P. 83 has 'Horus, the son of Isis [and] Osiris'.
+
+  - id: h1
+    passage: "p. 97"
+    volume: legends-of-the-gods
+    pages: [223]
+    topics: [names, domains]
+    says: >-
+      The Hymn greets Osiris as lord of eternity and king of the gods.
+      His names are manifold, his transformations sublime, his form is
+      hidden in the temples and his Ka is holy.
+    quotes:
+      - text: "Homage to thee, Osiris, Lord of eternity, King of the gods, whose names are manifold"
+        page: 223
+      - text: "whose form is hidden in the temples, whose Ka is holy"
+        page: 223
+    names: [Osiris]
+    note: >-
+      The unnamed singer of the hymn speaks to Osiris; so in all the
+      entries from pp. 97–105.
+
+  - id: h2
+    passage: "p. 97"
+    volume: legends-of-the-gods
+    pages: [223]
+    topics: [names, worship]
+    says: >-
+      The Hymn calls Osiris by the places where he belongs: Governor of
+      Tetut, lord of praises in the nome of Anetch, President of the
+      tchefa food in Anu, commemorated in Maati, lord of Qerret, the
+      sublime one in White Wall, dwelling in Henensu, praised in Nart,
+      lord of the Great House in the city of the Eight Gods.
+    quotes:
+      - text: "the Governor of Tetut"
+        page: 223
+      - text: "the Lord of praises"
+        page: 223
+      - text: "the sublime one in White Wall"
+        page: 223
+      - text: "the beneficent one, who art praised in Nart"
+        page: 223
+    names: [Tetut, Anetch, Anu, Qerret, White Wall, Henensu, Nart]
+    note: >-
+      The modern names of these places are in Budge's footnotes on pp.
+      96 and 97 (edition-notes), not in the hymn. The spelling 'chefa'
+      and 'Maiti' in the stored text stands for the words with marks
+      over the letters.
+
+  - id: h3
+    passage: "p. 97"
+    volume: legends-of-the-gods
+    pages: [223]
+    topics: [names, other]
+    says: >-
+      The Hymn calls Osiris the mysterious (or hidden) Soul, and the
+      Soul of Ra and Ra's very body.
+    quotes:
+      - text: "the mysterious (or, hidden) Soul"
+        page: 223
+      - text: "the Soul of Ra [and] his very body"
+        page: 223
+    names: [Ra]
+    note: >-
+      The hymn speaks to Osiris (named at the head of the page).
+
+  - id: h4
+    passage: "p. 99"
+    volume: legends-of-the-gods
+    pages: [225]
+    topics: [domains, worship]
+    says: >-
+      Osiris inspires great terror in Shas-hetep, and is lord of
+      eternity and Governor of Abydos. His domain reaches far into
+      Ta-tchesert, and his name is firmly established in the mouths of
+      men.
+    quotes:
+      - text: "great terror in Shas-hetep"
+        page: 225
+      - text: "Governor of Abty"
+        page: 225
+      - text: "seat (or, domain) reacheth far into Ta-tchesert"
+        page: 225
+      - text: "thy name is firmly stablished in the mouth[s] of men"
+        page: 225
+    names: [Shas-hetep, Abty, Abydos, Ta-tchesert]
+    note: >-
+      The hymn speaks to Osiris (named p. 97). The sentence begins at
+      the foot of p. 97, where the translator adds '[who inspirest]'.
+
+  - id: h5
+    passage: "p. 99"
+    volume: legends-of-the-gods
+    pages: [225]
+    topics: [domains]
+    says: >-
+      Osiris is the double substance of the Two Lands and the divine
+      food of the Kau. Nu draws his waters from him; he brings forth the
+      north wind at eventide and wind from his nostrils, and he brings
+      forth the splendour of the tchef food.
+    quotes:
+      - text: "Thou art the two-fold substance of the Two Lands"
+        page: 225
+      - text: "The god Nu draweth his waters from thee"
+        page: 225
+      - text: "thou bringest forth the north wind at eventide"
+        page: 225
+      - text: "Thy heart flourisheth, and thou bringest forth the splendour of tchef food"
+        page: 225
+    names: [Nu, Two Lands]
+    note: >-
+      The hymn speaks to Osiris (named p. 97).
+
+  - id: h6
+    passage: "p. 99"
+    volume: legends-of-the-gods
+    pages: [225]
+    topics: [domains]
+    says: >-
+      Osiris is the Governor of the Companies of the Gods and a
+      beneficent (or perfect) Spirit-soul. The height of heaven and its
+      stars obey him, he makes the great gates of the sky open, and he
+      is praised in the southern and thanked in the northern heaven.
+    quotes:
+      - text: "the Governor of the Companies"
+        page: 225
+      - text: "The height of heaven and the stars [thereof] are obedient unto thee"
+        page: 225
+      - text: "thou makest to be opened the great gates [of the sky]"
+        page: 225
+    names: [Companies]
+    note: >-
+      The hymn speaks to Osiris (named p. 97).
+
+  - id: h7
+    passage: "p. 99–101"
+    volume: legends-of-the-gods
+    pages: [225, 227]
+    topics: [worship]
+    says: >-
+      By the command of Keb offerings appear before Osiris. The
+      Companies of the Gods praise him, the star-gods of the Tuat smell
+      the earth before him, and the ends of the earth make supplication
+      when they see him.
+    quotes:
+      - text: "Offerings appear before thee by the command of Keb"
+        page: 225
+      - text: "of the Tuat smell the earth before thee"
+        page: 225
+      - text: "ends of the earth make supplication to thee"
+        page: 227
+    names: [Keb, Tuat]
+    note: >-
+      The hymn speaks to Osiris (named p. 97).
+
+  - id: h8
+    passage: "p. 101"
+    volume: legends-of-the-gods
+    pages: [227]
+    topics: [worship, festivals]
+    says: >-
+      Men in all lands fear and love Osiris and hold his name
+      pre-eminent. Every man makes offerings to him, he is commemorated
+      in heaven and upon earth, and there are many cries of acclamation
+      to him in the Uak festival.
+    quotes:
+      - text: "Every man maketh offerings unto thee"
+        page: 227
+      - text: "the cries of acclamation to thee in the Uak"
+        page: 227
+    names: [Uak, Two Lands]
+    note: >-
+      The hymn speaks to Osiris (named p. 97). It gives no date for the
+      festival.
+
+  - id: h9
+    passage: "p. 101"
+    volume: legends-of-the-gods
+    pages: [227]
+    topics: [siblings, domains]
+    says: >-
+      Osiris is the eldest and first of his brethren, the Prince of the
+      Company of the Gods, and he establishes Truth throughout the Two
+      Lands.
+    quotes:
+      - text: "Thou art the eldest, the first of thy brethren"
+        page: 227
+      - text: "the Prince of the Company of the Gods, and the stablisher of Truth throughout the Two Lands"
+        page: 227
+    names: [Two Lands]
+    note: >-
+      The hymn speaks to Osiris (named p. 97).
+
+  - id: h10
+    passage: "p. 101"
+    volume: legends-of-the-gods
+    pages: [227]
+    topics: [parents, children]
+    says: >-
+      Osiris sets his son upon the great throne of his father Keb, and
+      he is the beloved one of his mother Nut.
+    quotes:
+      - text: "settest [thy] son upon the great throne of his father"
+        page: 227
+      - text: "Thou art the beloved one of thy mother Nut"
+        page: 227
+    names: [Keb, Nut]
+    note: >-
+      The hymn speaks to Osiris (named p. 97). '[thy]' is the
+      translator's addition; the son is named on p. 105, 'Horus, the son
+      of Osiris'.
+
+  - id: h11
+    passage: "p. 101"
+    volume: legends-of-the-gods
+    pages: [227]
+    topics: [myth]
+    story: reign-of-osiris
+    says: >-
+      With mighty valour Osiris overthrows the Seba Fiend, slaughters
+      his enemy, and puts the fear of himself into his Adversary.
+    quotes:
+      - text: "Thou hast slaughtered thy enemy, and hast put the fear of thee into thy Adversary"
+        page: 227
+      - text: "whose valour is most mighty"
+        page: 227
+    names: [Seba Fiend]
+    note: >-
+      The hymn speaks to Osiris (named p. 97). It does not name Set
+      here.
+
+  - id: h12
+    passage: "p. 101–103"
+    volume: legends-of-the-gods
+    pages: [227, 229]
+    topics: [parents, myth]
+    story: reign-of-osiris
+    says: >-
+      Osiris is the heir of Keb and of the sovereignty of the Two Lands.
+      Keb saw his splendid qualities and commanded him to guide the
+      lands by his hand as long as times and seasons endure.
+    quotes:
+      - text: "thou art the heir of Keb and of the sovereignty of the Two Lands"
+        page: 227
+      - text: "splendid qualities, and hath commanded thee to guide"
+        page: 229
+    names: [Keb, Two Lands]
+    note: >-
+      The hymn speaks to Osiris (named p. 97). 'He' is Keb: the
+      translator adds '(ie., Keb)'.
+
+  - id: h13
+    passage: "p. 103"
+    volume: legends-of-the-gods
+    pages: [229]
+    topics: [domains]
+    says: >-
+      Osiris has made this earth with his hand: its waters, winds, trees
+      and herbs, its cattle, birds, fish, creeping things and
+      four-footed beasts.
+    quotes:
+      - text: "Thou hast made this earth with thy hand, the waters thereof, the winds thereof, the trees and herbs thereof"
+        page: 229
+    names: []
+    note: >-
+      The hymn speaks to Osiris (named p. 97).
+
+  - id: h14
+    passage: "p. 103"
+    volume: legends-of-the-gods
+    pages: [229]
+    topics: [appearance, symbols]
+    says: >-
+      Osiris rolls up into the horizon and sets the light above the
+      darkness; he lights the Two Lands with the light from his two
+      plumes, like the Disk at dawn, and his White Crown pierces the
+      height of heaven.
+    quotes:
+      - text: "settest the light above the darkness"
+        page: 229
+      - text: "with the light from thy two plumes"
+        page: 229
+      - text: "Thy White Crown"
+        page: 229
+      - text: "height of heaven saluting the stars"
+        page: 229
+    names: [White Crown, Disk]
+    note: >-
+      The hymn speaks to Osiris (named p. 97).
+
+  - id: h15
+    passage: "p. 103"
+    volume: legends-of-the-gods
+    pages: [229]
+    topics: [siblings, myth]
+    story: reign-of-osiris
+    says: >-
+      Osiris's sister Isis protects him: she drives his enemies away,
+      averts seasons of calamity and recites the formula with the
+      magical power of her mouth.
+    quotes:
+      - text: "Thy sister [Isis] acted as a protectress to thee"
+        page: 229
+      - text: "she recited the word (or, formula) with the magical power of her mouth"
+        page: 229
+    names: [Isis]
+    note: >-
+      The hymn speaks to Osiris (named p. 97). '[Isis]' is the
+      translator's addition, but the lines below print 'Isis the
+      magician avenged her brother'.
+
+  - id: h16
+    passage: "p. 103–105"
+    volume: legends-of-the-gods
+    pages: [229, 231]
+    topics: [siblings, myth]
+    story: search-of-isis
+    says: >-
+      Isis the magician avenges her brother Osiris and goes about
+      seeking him without tiring. She flies round and round over the
+      earth with wailing cries and does not alight until she has found
+      him; she makes light with her feathers and air with her wings and
+      cries out the death cries for him.
+    quotes:
+      - text: "Isis the magician avenged her"
+        page: 229
+      - text: "She flew round and round over this earth uttering wailing .cries of grief"
+        page: 231
+      - text: "she did not alight on the ground until she had found him"
+        page: 231
+      - text: "she cried out the death cries for her brother"
+        page: 231
+    names: [Isis]
+    note: >-
+      'Her brother' is Osiris, to whom the hymn speaks (named p. 97).
+      The hymn does not say who killed him.
+
+  - id: h17
+    passage: "p. 105"
+    volume: legends-of-the-gods
+    pages: [231]
+    topics: [children, myth]
+    story: birth-of-horus
+    says: >-
+      Isis raises up the helpless members of the one whose heart was at
+      rest, draws from him his essence and makes from it an heir, whom
+      she suckles where no one knows.
+    quotes:
+      - text: "She made to rise up the helpless members of him whose heart was at rest, she drew from him his essence, and she made therefrom an heir"
+        page: 231
+    names: []
+    note: >-
+      'She' is Isis and 'him' her brother Osiris (p. 103, 'Isis the
+      magician avenged her brother'); the child is named lower on the
+      page, 'Horus, the son of Osiris'.
+
+  - id: h18
+    passage: "p. 105"
+    volume: legends-of-the-gods
+    pages: [231]
+    topics: [children, myth]
+    story: judgment-of-horus
+    says: >-
+      The Company of the Gods rejoices when Horus, the son of Osiris,
+      comes. The Tchatcha of Truth, Neb-er-tcher and the lords of Truth
+      gather in the House of Keb to give the divine rank and the
+      sovereignty to him to whom it belongs by right.
+    quotes:
+      - text: "rejoice greatly at the coming of Horus, the son of Osiris"
+        page: 231
+      - text: "to bestow the divine rank and dignity upon him to whom it belongeth, and the sovereignty upon him whose it is by right"
+        page: 231
+    names: [Horus, Osiris, Isis, Keb, Neb-er-tcher]
+    note: >-
+      The hymn tells of no accusation and no opponent. Neb-er-tcher
+      stands here beside Osiris and his son as a god of his own; Budge's
+      footnote on the page calls him a name of Osiris.
+
+  - id: k1
+    passage: "p. 129"
+    volume: legends-of-the-gods
+    pages: [255]
+    topics: [worship]
+    says: >-
+      Osiris is among the gods who dwell in the Divine House of Khnemu
+      at Abu (Elephantine).
+    quotes:
+      - text: "in the Divine House of Khnemu"
+        page: 255
+      - text: "Shu, Keb, Nut, Osiris, Horus, Isis, and Nephthys"
+        page: 255
+    names: [Osiris, Shu, Keb, Nut, Horus, Isis, Nephthys, Khnemu]
+    note: >-
+      Matar's report to the king about the city of Abu (Elephantine).
+
+  - id: x1
+    passage: "p. 149"
+    volume: legends-of-the-gods
+    pages: [275]
+    topics: [names, domains]
+    says: >-
+      In a spell every part of a bitten Cat is said to be that of a god:
+      her belly is the belly of Osiris, lord of Busiris, and the poison
+      shall do nothing in it.
+    quotes:
+      - text: "thy belly is the belly of Osiris, Lord of “ Busiris"
+        page: 275
+    names: [Osiris, Busiris]
+    note: >-
+      Spoken over the Cat by the reciter of the Chapter of casting a
+      spell on the Cat (p. 145).
+
+  - id: x2
+    passage: "p. 149"
+    volume: legends-of-the-gods
+    pages: [275]
+    topics: [children]
+    says: >-
+      The haunches of the Cat are the haunches of Horus, the avenger (or
+      advocate) of his father Osiris.
+    quotes:
+      - text: "the avenger (or, advocate) of his “ father Osiris"
+        page: 275
+    names: [Horus, Osiris, Set]
+    note: >-
+      The same spell; it adds that Horus's haunches shall place Set in
+      the evil which he has wrought.
+
+  - id: x3
+    passage: "p. 153"
+    volume: legends-of-the-gods
+    pages: [279]
+    topics: [other]
+    says: >-
+      In a spell for safety on the water Osiris is on the water and the
+      Eye of Horus is with him; a great Beetle spreads himself over him.
+      The crocodiles and fish must let Osiris journey over them to
+      Busiris.
+    quotes:
+      - text: "Osiris is on the water, the Eye “of Horus is with him"
+        page: 279
+      - text: "When Osiris journayeth over you, permit ye him to “go to Busiris"
+        page: 279
+    names: [Osiris, Eye, Busiris, Horus]
+    note: >-
+      The reciter of the spell speaks to the creatures of the water. The
+      text is hard to understand in places.
+
+  - id: x4
+    passage: "p. 153"
+    volume: legends-of-the-gods
+    pages: [279]
+    topics: [names, other]
+    says: >-
+      Osiris-Ra rises up in his Boat to look at the gods of Kher-ahat,
+      and the lords of the Tuat stand up to slay Neha-her when he comes
+      against Osiris.
+    quotes:
+      - text: "Ra riseth up in his Boat to look at the gods of Kher"
+        page: 279
+      - text: "comest, O Neha-her, 42 against Osiris"
+        page: 279
+    names: [Osiris, Neha-her, Tuat, Kher]
+    note: >-
+      The stored text breaks 'Osiris-Ra' over two lines. Budge's
+      introduction (scan page 113) says that Neha-her is Set; the legend
+      of the Winged Disk calls Set 'this fiend Nehaha-hra' (p. 71).
+
+  - id: x5
+    passage: "p. 153–155"
+    volume: legends-of-the-gods
+    pages: [279, 281]
+    topics: [other]
+    says: >-
+      Ra shuts the mouths of the creatures in the water, Sekhet stops
+      their throats, Thoth cuts out their tongues and Heka blinds their
+      eyes: these four great gods protect Osiris by their magical power.
+    quotes:
+      - text: "Ré shutteth up your mouths, Sekhet stoppeth up"
+        page: 279
+      - text: "Heka blindeth your eyes"
+        page: 281
+      - text: "protect Osiris by their magical power"
+        page: 281
+    names: [Sekhet, Thoth, Heka, Osiris]
+    note: >-
+      The reciter of the spell speaks to the crocodiles and fish. The
+      name of Ra is spoiled in the stored text of p. 153 ('Ré').
+
+  - id: x6
+    passage: "p. 169–171"
+    volume: legends-of-the-gods
+    pages: [295, 297]
+    topics: [worship, names]
+    says: >-
+      An inscription was restored in the Temple of Osiris-Mnevis; the
+      man who restored it hopes that his lord Osiris-Mnevis will give
+      him a long life and a beautiful burial for it.
+    quotes:
+      - text: "Temple of Osiris-Mnevis"
+        page: 295
+      - text: "Osiris-Mnevis shall make long his life with happiness"
+        page: 295
+      - text: "a beautiful burial after"
+        page: 297
+    names: [Osiris-Mnevis]
+    note: >-
+      Words of the scribe Ankh-Semptek, set between the spells and the
+      story of Horus.
+
+  - id: x7
+    passage: "p. 171"
+    volume: legends-of-the-gods
+    pages: [297]
+    topics: [siblings, worship]
+    says: >-
+      Isis was in the celestial houses, making a libation for her
+      brother Osiris, when Horus was stung.
+    quotes:
+      - text: "his mother Isis was in the celestial houses making a libation 91 for her brother Osiris"
+        page: 297
+    names: [Isis, Osiris, Horus]
+    note: >-
+      The number 91 in the quote is a line number of the Egyptian text.
+
+  - id: x8
+    passage: "p. 179"
+    volume: legends-of-the-gods
+    pages: [305]
+    topics: [consorts, children, myth]
+    story: birth-of-horus
+    says: >-
+      Isis conceives a child by her husband and gives birth to Horus,
+      the son of Osiris, in a nest of papyrus plants. She rejoices
+      because he will make answer for his father.
+    quotes:
+      - text: "who conceived a child by her husband"
+        page: 305
+      - text: "gave birth to Horus, the son of Osiris, in a nest of “papyrus plants"
+        page: 305
+      - text: "make “answer for his father"
+        page: 305
+    names: [Horus, Osiris]
+    note: >-
+      Isis speaks (her name is spoiled in the stored text, 'dsis'). The
+      page does not print that her husband is Osiris in one phrase, but
+      calls the child of that husband the son of Osiris. She does not
+      say here that Osiris was already dead.
+
+  - id: x9
+    passage: "p. 185"
+    volume: legends-of-the-gods
+    pages: [311]
+    topics: [names, children]
+    says: >-
+      Isis, lamenting over the stung child, calls Horus the son of
+      Un-Nefer.
+    quotes:
+      - text: "the son of Un-Nefer"
+        page: 311
+    names: [Un-Nefer]
+    note: >-
+      The passage does not say who Un-Nefer is; the name map gives him
+      as a by-name of Osiris, and p. 179 calls Horus 'the son of
+      Osiris'.
+
+  - id: x10
+    passage: "p. 191"
+    volume: legends-of-the-gods
+    pages: [317]
+    topics: [names, worship]
+    says: >-
+      Thoth says that Horus is protected by the names of his father
+      [Osiris] in his forms in the nomes.
+    quotes:
+      - text: "names of his father [Osiris] in"
+        page: 317
+      - text: "his forms in the “nomes"
+        page: 317
+    names: [Osiris]
+    note: >-
+      Thoth speaks. '[Osiris]' is the translator's addition.
+

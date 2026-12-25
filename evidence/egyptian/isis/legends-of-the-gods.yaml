@@ -1,0 +1,949 @@
+god: egyptian/isis
+source: legends-of-the-gods
+harvested: 2026-12-25
+
+search:
+  - how: >-
+      node tools/sources/find.ts egyptian/isis --source
+      legends-of-the-gods --content text: 140 hits. 68 of them stand in
+      the legends, printed pp. 2–197, and all were read in context; 72
+      stand in the part after Plutarch (p. 198 to the end), which is not
+      harvested here: the source isis-and-osiris has it. They were left
+      aside
+  - how: >-
+      The English translation of all the legends, printed pp. 3–197 (odd
+      pages, scan pages 129–323), was read whole, once for the fourteen
+      Egyptian gods together. The hieroglyph pages (even pages) hold no
+      translation; their English footnotes and those on the odd pages
+      are Budge's and are not harvested here, nor are his preface and
+      introduction (scan pages 1–127)
+  - how: >-
+      The Narrative of Isis (pp. 157–197) is told by Isis herself for
+      the most part; the stored text spoils her name there in places
+      ('{' am Isis', 'dsis', 'Tsis')
+  - how: >-
+      In speeches the book prints an opening quotation mark at the head
+      of every line; those marks and the line numbers of the Egyptian
+      text stand inside some quotes, because the stored text has them
+      there
+coverage: full
+unread: ""
+
+passages:
+  - id: c1
+    passage: "p. 7"
+    volume: legends-of-the-gods
+    pages: [133]
+    topics: [parents, siblings, birth, myth]
+    story: creation
+    says: >-
+      In the first version of the History of Creation, Seb and Nut bring
+      forth Osiris, Heru-khent-an-maati, Set, Isis and Nephthys at one
+      birth, one after the other.
+    quotes:
+      - text: "Nut brought forth Osiris, and Heru-khent-an-maati"
+        page: 133
+      - text: "and Set, and [sis, and Nephthys at one birth"
+        page: 133
+    names: [Seb, Nut, Osiris, Heru-khent-an-maati, Set, Nephthys]
+    note: >-
+      The god Neb-er-tcher speaks (named p. 3). The stored text spoils
+      Isis as '[sis'. Version B (p. 13) differs on the parents.
+
+  - id: c2
+    passage: "p. 13"
+    volume: legends-of-the-gods
+    pages: [139]
+    topics: [parents, siblings, variant, myth]
+    story: creation
+    says: >-
+      In the second version of the History of Creation, Shu and Tefnut
+      bring forth Osiris, Heru-khenti-an-maa, Set, Isis and Nephthys,
+      who have brought forth many children in this earth.
+    quotes:
+      - text: "Then Shu and Tefnut brought forth Osiris"
+        page: 139
+      - text: "and Heru-khenti-an-maa, and Set, ‘and Isis, and “Nephthys"
+        page: 139
+    names: [Shu, Tefnut, Osiris, Heru-khenti-an-maa, Set, Isis, Nephthys]
+    note: >-
+      Neb-er-tcher speaks (p. 7). Disagrees with version A (p. 7), where
+      Seb and Nut, the children of Shu and Tefnut, are the parents.
+
+  - id: i1
+    passage: "p. 43"
+    volume: legends-of-the-gods
+    pages: [169]
+    topics: [domains, myth]
+    story: ra-and-isis
+    says: >-
+      Isis lives in the form of a woman and has the knowledge of words
+      of power. She is weary of the millions of men and prefers the
+      millions of the gods, and still more the millions of the spirits.
+    quotes:
+      - text: "goddess Isis lived in the form of a woman, who had the knowledge of words [of power]"
+        page: 169
+      - text: "away in disgust from the millions of men"
+        page: 169
+    names: [Isis]
+    note: >-
+      '[of power]' is the translator's addition here.
+
+  - id: i2
+    passage: "p. 43"
+    volume: legends-of-the-gods
+    pages: [169]
+    topics: [myth]
+    story: ra-and-isis
+    says: >-
+      Isis ponders whether she could become like Ra in heaven and on
+      earth, mistress of the earth and a mighty goddess, by knowing the
+      Name of the holy god.
+    quotes:
+      - text: "to make [herself] mistress of the earth, and a [mighty] goddess"
+        page: 169
+      - text: "Name of the holy god"
+        page: 169
+    names: [Ra]
+    note: >-
+      'She' is Isis, named in the lines above. The stored text reads
+      'even as was Ré in heaven'.
+
+  - id: i3
+    passage: "p. 45"
+    volume: legends-of-the-gods
+    pages: [171]
+    topics: [myth]
+    story: ra-and-isis
+    says: >-
+      Isis kneads Ra's spittle in her hand with dust, shapes it into a
+      sacred serpent in the form of a dart, from which no one can escape
+      alive, and leaves it lying on the road where the great god
+      travels.
+    quotes:
+      - text: "Isis kneaded in her hand"
+        page: 171
+      - text: "in the form of a sacred serpent"
+        page: 171
+      - text: "upon the road whereon the great god travelled"
+        page: 171
+    names: [Isis]
+    note: >-
+      The spittle is that of 'the divine one' who had become old, Ra (p.
+      43).
+
+  - id: i4
+    passage: "p. 49"
+    volume: legends-of-the-gods
+    pages: [175]
+    topics: [domains, myth]
+    story: ra-and-isis
+    says: >-
+      When Ra calls the gods who possess words of magic, Isis comes with
+      hers. The place of her mouth is filled with the breath of life;
+      her words destroy diseases and make those live whose throats are
+      choked.
+    quotes:
+      - text: "came with her words of magic"
+        page: 175
+      - text: "words which she putteth together destroy diseases"
+        page: 175
+      - text: "her words make to live those whose throats are choked"
+        page: 175
+    names: [Isis]
+    note: >-
+      '(ie., the dead)' after the last words is the translator's.
+
+  - id: i5
+    passage: "p. 49"
+    volume: legends-of-the-gods
+    pages: [175]
+    topics: [myth]
+    story: ra-and-isis
+    says: >-
+      Isis asks her divine father whether a serpent, a thing he has
+      made, has lifted its head against him, and promises to overthrow
+      it with beneficent words of power.
+    quotes:
+      - text: "What is this, O divine “father"
+        page: 175
+      - text: "overthrown by beneficent words of power"
+        page: 175
+    names: [Isis]
+    note: >-
+      Isis speaks to Ra. She calls him 'divine father' here and on p.
+      51; Seb and Nut are her parents on p. 7.
+
+  - id: i6
+    passage: "p. 51"
+    volume: legends-of-the-gods
+    pages: [177]
+    topics: [myth]
+    story: ra-and-isis
+    says: >-
+      Isis asks Ra to tell her his name, because he who can pronounce
+      his name lives.
+    quotes:
+      - text: "Isis said unto Ra, “O my divine father, tell me thy name"
+        page: 177
+    names: [Isis, Ra]
+
+  - id: i7
+    passage: "p. 53"
+    volume: legends-of-the-gods
+    pages: [179]
+    topics: [myth]
+    story: ra-and-isis
+    says: >-
+      Isis tells Ra that his name is not among the things he has named,
+      and that the poison will leave him when he declares it. Ra lets
+      himself be searched through by her, and his name shall go from his
+      body into hers.
+    quotes:
+      - text: "thy name hath not “been mentioned"
+        page: 179
+      - text: "searched through by Isis, and my name shall come “forth from my body and go into hers"
+        page: 179
+    names: [Isis, Ra]
+
+  - id: i8
+    passage: "p. 53"
+    volume: legends-of-the-gods
+    pages: [179]
+    topics: [children, myth]
+    story: ra-and-isis
+    says: >-
+      When the time comes for the heart to come forth from the god, Isis
+      says to her son Horus that the great god shall bind himself by an
+      oath to give his two eyes. So Ra is made to yield up his name.
+    quotes:
+      - text: "her son Horus"
+        page: 179
+      - text: "bind “himself by an oath to give his two eyes"
+        page: 179
+      - text: "Thus was the great god made to yield up his name"
+        page: 179
+    names: [Horus]
+    note: >-
+      'She' is Isis, named in the lines above; '[from the god]' is the
+      translator's addition.
+
+  - id: i9
+    passage: "p. 55"
+    volume: legends-of-the-gods
+    pages: [181]
+    topics: [names, domains, myth]
+    story: ra-and-isis
+    says: >-
+      Isis, the great lady of enchantments, commands the poison to flow
+      out of Ra: Ra shall live and the poison die, for the name has been
+      taken from the great god. She is called the great lady, the
+      mistress of the gods, who had knowledge of Ra in his own name.
+    quotes:
+      - text: "great lady: of enchantments"
+        page: 181
+      - text: "I have worked, and I make the poison “to fall on the ground"
+        page: 181
+      - text: "Isis, the great lady, the mistress of the gods, and she had knowledge of Ra in his own name"
+        page: 181
+    names: [Isis, Ra, Eye of Horus]
+    note: >-
+      The text does not say what the name was.
+
+  - id: i10
+    passage: "p. 55"
+    volume: legends-of-the-gods
+    pages: [181]
+    topics: [worship]
+    says: >-
+      The words of Isis are to be said over images of Temu,
+      Heru-Hekennu, Isis and Horus; they save a man from poison as they
+      saved Ra.
+    quotes:
+      - text: "image of Isis and an image of Horus"
+        page: 181
+      - text: "The above words shall be said over an image"
+        page: 181
+    names: [Isis, Horus, Temu, Heru-Hekennu]
+    note: >-
+      Directions for the use of the spell.
+
+  - id: w1
+    passage: "p. 73"
+    volume: legends-of-the-gods
+    pages: [199]
+    topics: [children, myth]
+    story: winged-disk
+    says: >-
+      Ra has Set and the enemies given over to Isis and her son Horus,
+      to do with them as they wish. She and her son take their stand
+      with their spears in him.
+    quotes:
+      - text: "Let the “enemies and Set be given over to Isis and her son “Horus"
+        page: 199
+      - text: "she and her son Horus set themselves in position with their spears in him"
+        page: 199
+    names: [Isis, Horus, Set, Ra]
+    note: >-
+      Ra speaks to Thoth in the first quote. 'Him' is Set, 'the Enemy'.
+
+  - id: w2
+    passage: "p. 75"
+    volume: legends-of-the-gods
+    pages: [201]
+    topics: [children, myth]
+    story: winged-disk
+    says: >-
+      Isis, the divine lady, asks Ra that the Winged Disk become the
+      amulet of her son Horus, who has cut off the head of the Enemy and
+      of his fiends.
+    quotes:
+      - text: "And Isis, the divine lady, spake before Ra"
+        page: 201
+      - text: "Disk become the amulet of my son Horus"
+        page: 201
+    names: [Isis, Ra, Horus, Winged Disk]
+
+  - id: w3
+    passage: "p. 77"
+    volume: legends-of-the-gods
+    pages: [203]
+    topics: [children, myth]
+    story: winged-disk
+    says: >-
+      Horus, the son of Isis, in the form of a hawk-headed staff, takes
+      up his abode with his mother Isis over the place where Set went
+      into the earth as a serpent.
+    quotes:
+      - text: "took up his'abode there with his mother Isis"
+        page: 203
+      - text: "Horus, the son of Isis, in the form of a hawk-headed “staff"
+        page: 203
+    names: [Horus, Isis, Set]
+
+  - id: w4
+    passage: "p. 81"
+    volume: legends-of-the-gods
+    pages: [207]
+    topics: [domains, worship, myth]
+    story: winged-disk
+    says: >-
+      Isis makes incantations of every kind to drive away the fiend Ba
+      from An-rut-f and from the Great God there. For this the priestess
+      of the god is called Nebt-Heka.
+    quotes:
+      - text: "Isis made incantations of every kind in order to drive away the fiend Ba from An-rut-f"
+        page: 207
+      - text: "of ‘Nebt-Heka’ for this reason"
+        page: 207
+    names: [Isis, Ba, An-rut-f, Nebt-Heka]
+    note: >-
+      The text does not name the Great God of An-rut-f.
+
+  - id: h1
+    passage: "p. 103"
+    volume: legends-of-the-gods
+    pages: [229]
+    topics: [siblings, domains, myth]
+    story: reign-of-osiris
+    says: >-
+      Isis is the sister of Osiris and his protectress. She drives his
+      enemies away, averts seasons of calamity and recites the formula
+      with the magical power of her mouth, skilled of tongue and never
+      halting for a word.
+    quotes:
+      - text: "Thy sister [Isis] acted as a protectress to thee"
+        page: 229
+      - text: "She drove [thy] enemies away"
+        page: 229
+      - text: "skilled of tongue and never halting for a word"
+        page: 229
+    names: [Isis]
+    note: >-
+      The hymn speaks to Osiris (named p. 97). '[Isis]' is the
+      translator's addition; the text itself names her below.
+
+  - id: h2
+    passage: "p. 103–105"
+    volume: legends-of-the-gods
+    pages: [229, 231]
+    topics: [siblings, myth]
+    story: search-of-isis
+    says: >-
+      Isis the magician avenges her brother Osiris and seeks him without
+      tiring. She flies round and round over the earth with wailing
+      cries and does not alight until she has found him.
+    quotes:
+      - text: "Isis the magician avenged her"
+        page: 229
+      - text: "seeking for him untiringly"
+        page: 229
+      - text: "She flew round and round over this earth uttering wailing .cries of grief"
+        page: 231
+      - text: "she did not alight on the ground until she had found him"
+        page: 231
+    names: [Isis]
+    note: >-
+      The brother is Osiris, to whom the hymn speaks (named p. 97). The
+      hymn does not say how he died, and it does not say that she took
+      the form of a bird: it speaks of her flying, her feathers and her
+      wings.
+
+  - id: h3
+    passage: "p. 105"
+    volume: legends-of-the-gods
+    pages: [231]
+    topics: [appearance, myth]
+    story: search-of-isis
+    says: >-
+      Isis makes light come from her feathers and air from her two
+      wings, and cries out the death cries for her brother.
+    quotes:
+      - text: "from her feathers, she made air to come into being by means of her two wings, and she cried out the death cries for her brother"
+        page: 231
+    names: []
+    note: >-
+      'She' is Isis (p. 103).
+
+  - id: h4
+    passage: "p. 105"
+    volume: legends-of-the-gods
+    pages: [231]
+    topics: [children, consorts, myth]
+    story: birth-of-horus
+    says: >-
+      Isis raises up the helpless members of her brother, whose heart
+      was at rest, draws his essence from him and makes from it an heir.
+      She suckles the child in solitude, and none knows where he is; he
+      is Horus, the son of Osiris and of Isis.
+    quotes:
+      - text: "She made to rise up the helpless members of him whose heart was at rest, she drew from him his essence, and she made therefrom an heir"
+        page: 231
+      - text: "She suckled the child in solitariness and none knew where his place was"
+        page: 231
+      - text: "the coming of Horus, the son of Osiris"
+        page: 231
+    names: [Horus, Osiris, Isis]
+    note: >-
+      'She' is Isis and 'him' Osiris (p. 103).
+
+  - id: k1
+    passage: "p. 129"
+    volume: legends-of-the-gods
+    pages: [255]
+    topics: [worship]
+    says: >-
+      Isis is among the gods who dwell in the Divine House of Khnemu at
+      Abu (Elephantine).
+    quotes:
+      - text: "in the Divine House of Khnemu"
+        page: 255
+      - text: "Shu, Keb, Nut, Osiris, Horus, Isis, and Nephthys"
+        page: 255
+    names: [Isis, Osiris, Horus, Nephthys, Khnemu]
+    note: >-
+      Matar's report to the king about the city of Abu.
+
+  - id: x1
+    passage: "p. 151"
+    volume: legends-of-the-gods
+    pages: [277]
+    topics: [domains, siblings]
+    says: >-
+      Isis weaves and Nephthys spins against the poison, and the woven
+      garment strengthens the one who is perfect in words of power. In
+      the next spell Isis is called to come to her sister and free her
+      from the poison.
+    quotes:
+      - text: "Isis weaveth and Nephthys spinneth against “the poison"
+        page: 277
+      - text: "O Isis, come to thy sister"
+        page: 277
+    names: [Isis, Nephthys]
+    note: >-
+      The reciter speaks. The spells are said over a bitten Cat; the
+      text names neither the Cat nor the sister.
+
+  - id: x2
+    passage: "p. 157"
+    volume: legends-of-the-gods
+    pages: [283]
+    topics: [siblings, myth]
+    story: isis-and-the-scorpions
+    says: >-
+      Isis has come out of the dwelling (or prison) where her brother
+      Set put her.
+    quotes:
+      - text: "wherein my brother Set placed me"
+        page: 283
+    names: [Isis, Set]
+    note: >-
+      Isis speaks.
+
+  - id: x3
+    passage: "p. 157"
+    volume: legends-of-the-gods
+    pages: [283]
+    topics: [children, myth]
+    story: isis-and-the-scorpions
+    says: >-
+      Thoth advises Isis to hide with her son the child. He shall grow,
+      gain strength of every kind, avenge his father and sit upon his
+      father's throne.
+    quotes:
+      - text: "Come now, O Isis, thou goddess"
+        page: 283
+      - text: "thou thyself with [thy] son the child"
+        page: 283
+      - text: "his seat upon the throne of his father"
+        page: 283
+    names: [Thoth, Isis]
+    note: >-
+      Isis tells of Thoth's words. The son is Horus, named on p. 163;
+      the father is not named here.
+
+  - id: x4
+    passage: "p. 157"
+    volume: legends-of-the-gods
+    pages: [283]
+    topics: [myth]
+    story: isis-and-the-scorpions
+    says: >-
+      At evening Isis leaves, and seven scorpions go with her: Tefen and
+      Befen behind her, Mestet and Mestetef at her side, and Petet,
+      Thetet and Maatet to prepare the road. She charges them to know no
+      one and to keep their faces to the ground.
+    quotes:
+      - text: "there came forth the Seven Scorpions"
+        page: 283
+      - text: "Two scorpions, Tefen and Befen, were behind me"
+        page: 283
+      - text: "I charged them very strictly"
+        page: 283
+    names: [Seven Scorpions, Tefen, Befen, Mestet, Mestetef, Petet, Thetet, Maatet]
+    note: >-
+      Isis speaks.
+
+  - id: x5
+    passage: "p. 159"
+    volume: legends-of-the-gods
+    pages: [285]
+    topics: [myth]
+    story: isis-and-the-scorpions
+    says: >-
+      Isis comes to the city of the goddesses of the Divine Sandals,
+      before the Papyrus Swamps. A woman of quality sees her coming and
+      shuts her doors on her, but the woman Taha opens hers. The
+      scorpions put all their venom on the tail of Tefen.
+    quotes:
+      - text: "a certain woman of quality spied me as I was journeying along the road, and she shut"
+        page: 285
+      - text: "her doors on me"
+        page: 285
+      - text: "shot out their venom on the tail of the scorpion Tefen"
+        page: 285
+      - text: "the woman Taha"
+        page: 285
+      - text: "opened her door"
+        page: 285
+    names: [Papyrus Swamps, Seven Scorpions, Tefen, Taha]
+    note: >-
+      Isis speaks. Budge's footnote (p. 158) says that Taha may be the
+      name of a woman or a goddess, or may mean a dweller in the swamps.
+
+  - id: x6
+    passage: "p. 159"
+    volume: legends-of-the-gods
+    pages: [285]
+    topics: [myth]
+    story: isis-and-the-scorpions
+    says: >-
+      Tefen slips under the doors and stings the son of Usert. A fire
+      breaks out in the house and there is no water, but the sky rains
+      upon it although it is not the season.
+    quotes:
+      - text: "scorpion, Tefen entered in under the leaves of the door and smote"
+        page: 285
+      - text: "the son of Usert"
+        page: 285
+      - text: "the sky rained upon the house of Usert"
+        page: 285
+    names: [Tefen, Usert]
+    note: >-
+      Isis speaks. Usert is the woman who shut her door (p. 163–165).
+
+  - id: x7
+    passage: "p. 159–161"
+    volume: legends-of-the-gods
+    pages: [285, 287]
+    topics: [domains, myth]
+    story: isis-and-the-scorpions
+    says: >-
+      The woman goes crying through her town and no one comes. Isis is
+      grieved for the innocent child and calls the woman: her own mouth
+      has life, and she can destroy the demon of death by the spell her
+      father taught her.
+    quotes:
+      - text: "for the sake of the child"
+        page: 285
+      - text: "I am a daughter [well] known in her town"
+        page: 287
+      - text: "destroy the demon of death by the spell"
+        page: 287
+      - text: "utterance) which my father taught me to know"
+        page: 287
+    names: []
+    note: >-
+      Isis speaks (named lower on p. 161). The father who taught her is
+      not named here; p. 163 says that Keb gave her his spells.
+
+  - id: x8
+    passage: "p. 161"
+    volume: legends-of-the-gods
+    pages: [287]
+    topics: [names, domains, myth]
+    story: isis-and-the-scorpions
+    says: >-
+      Isis lays her two hands on the child and commands the poison of
+      each scorpion to come out. She calls herself the goddess, the lady
+      of words of power and the maker of words of power.
+    quotes:
+      - text: "Then Isis placed her two hands on the child in order to make to live him whose throat was stopped"
+        page: 287
+      - text: "I am Isis, the goddess, the lady (or, “ mistress) of words of power, and I am the maker of “words of power"
+        page: 287
+    names: [Isis, Tefent, Befent]
+
+  - id: x9
+    passage: "p. 163"
+    volume: legends-of-the-gods
+    pages: [289]
+    topics: [names, domains]
+    says: >-
+      Isis is the great mistress of spells, at the head of the gods. The
+      god Keb gave her his own magical spells for driving away poison.
+    quotes:
+      - text: "the great mistress of spells"
+        page: 289
+      - text: "unto whom the god Keb gave his own"
+        page: 289
+      - text: "spells for the driving away of poison"
+        page: 289
+    names: [Isis, Keb]
+    note: >-
+      The narrator speaks here.
+
+  - id: x10
+    passage: "p. 163–165"
+    volume: legends-of-the-gods
+    pages: [289, 291]
+    topics: [children, myth]
+    story: isis-and-the-scorpions
+    says: >-
+      By the words of Isis the child lives and the poison dies, and the
+      fire goes out. Usert brings her possessions as the penalty for not
+      opening her door, and fills the house of the woman who did.
+    quotes:
+      - text: "the child shall live and the poison die"
+        page: 289
+      - text: "extinguished, and heaven was satisfied"
+        page: 289
+      - text: "utterance of Isis, the goddess"
+        page: 289
+      - text: "penalty for not having opened the door to me"
+        page: 291
+    names: [Isis, Usert, Horus]
+    note: >-
+      The spell adds: 'Verily Horus shall be in good case for his mother
+      Isis'. The name of the poor woman is doubtful in the text, 'Tah
+      (?)'.
+
+  - id: x11
+    passage: "p. 165"
+    volume: legends-of-the-gods
+    pages: [291]
+    topics: [children, myth]
+    story: death-of-horus
+    says: >-
+      The gods of the place call Isis to her Horus, whom a scorpion has
+      stung. She runs out as if a knife were in her body, opens her arms
+      and tells her son not to fear.
+    quotes:
+      - text: "O Isis, O Isis, come thou to thy"
+        page: 291
+      - text: "Isis ran out like one who had"
+        page: 291
+      - text: "she opened her arms wide"
+        page: 291
+      - text: "have no fear, have no fear, O son my glory"
+        page: 291
+    names: [Isis, Horus]
+
+  - id: x12
+    passage: "p. 171"
+    volume: legends-of-the-gods
+    pages: [297]
+    topics: [siblings, worship, myth]
+    story: death-of-horus
+    says: >-
+      Horus is stung in Sekhet-An, to the north of Hetep-hemt, while his
+      mother Isis is in the celestial houses, making a libation for her
+      brother Osiris.
+    quotes:
+      - text: "his mother Isis was in the celestial houses making a libation 91 for her brother Osiris"
+        page: 297
+    names: [Isis, Horus, Osiris, Sekhet-An, Hetep-hemt]
+    note: >-
+      The number 91 in the quote is a line number of the Egyptian text.
+      On p. 179 Isis was in the city of Am seeking food when it
+      happened.
+
+  - id: x13
+    passage: "p. 179"
+    volume: legends-of-the-gods
+    pages: [305]
+    topics: [consorts, children, birth, myth]
+    story: birth-of-horus
+    says: >-
+      Isis conceives by her husband and bears Horus, the son of Osiris,
+      in a nest of papyrus plants. She rejoices because he will make
+      answer for his father, and hides him out of fear.
+    quotes:
+      - text: "who conceived a child by her husband"
+        page: 305
+      - text: "gave birth to Horus, the son of Osiris, in a nest of “papyrus plants"
+        page: 305
+      - text: "I hid him, and I concealed “him through fear of that"
+        page: 305
+    names: [Horus, Osiris]
+    note: >-
+      Isis speaks; the stored text prints her name as 'dsis'. '[fiend
+      (?)]' is the translator's addition, with a question mark.
+
+  - id: x14
+    passage: "p. 179–181"
+    volume: legends-of-the-gods
+    pages: [305, 307]
+    topics: [myth, variant]
+    story: death-of-horus
+    says: >-
+      Isis goes to the city of Am and spends the day looking for food
+      for the child. When she comes back she finds Horus, the beautiful
+      one of gold, without life; the ground is wet with the water of his
+      eye and the foam of his lips.
+    quotes:
+      - text: "the city of Am"
+        page: 305
+      - text: "I passed the day in seeking to provide food"
+        page: 305
+      - text: "on returning to take Horus into “my arms I found him"
+        page: 307
+      - text: "His body was motionless"
+        page: 307
+    names: [Am, Horus]
+    note: >-
+      Isis speaks. Disagrees with p. 171, where she was making a
+      libation for Osiris when Horus was stung.
+
+  - id: x15
+    passage: "p. 181"
+    volume: legends-of-the-gods
+    pages: [307]
+    topics: [parents, siblings, myth]
+    story: death-of-horus
+    says: >-
+      Isis laments that she has no son to answer for her. She bore the
+      child in agony and alone. Her father is in the Tuat, her mother in
+      Aqert and her elder brother in the sarcophagus, and she was in the
+      house of the enemy, whose heart was long angry with her.
+    quotes:
+      - text: "I gave birth to him, 172 I endured “the agony of the birth pangs"
+        page: 307
+      - text: "My father is in the “Tuat, my mother is in Aqert,‘ and my elder brother"
+        page: 307
+      - text: "is in the sarcophagus"
+        page: 307
+    names: [Tuat, Aqert]
+    note: >-
+      Isis speaks. No names are given here; p. 171 calls Osiris her
+      brother, and p. 157 says that her brother Set shut her up in a
+      dwelling.
+
+  - id: x16
+    passage: "p. 181–183"
+    volume: legends-of-the-gods
+    pages: [307, 309]
+    topics: [myth]
+    story: death-of-horus
+    says: >-
+      The dwellers in the papyrus swamps come out of their houses and
+      wail with Isis, but none knows how to make her child live. A lady
+      well known in her city tells her not to fear: Set shall not enter
+      this place, and Horus shall live for his mother.
+    quotes:
+      - text: "people came forth to me from “their houses"
+        page: 307
+      - text: "none there who knew how"
+        page: 309
+      - text: "Be not cast “down, be not cast down, O mother of the god"
+        page: 309
+      - text: "Set shall not enter into this region"
+        page: 309
+      - text: "Horus shall live"
+        page: 309
+    names: [Horus, Set, Tem]
+    note: >-
+      Isis speaks and gives the lady's words.
+
+  - id: x17
+    passage: "p. 183–185"
+    volume: legends-of-the-gods
+    pages: [309, 311]
+    topics: [myth]
+    story: death-of-horus
+    says: >-
+      Isis puts her nose in the mouth of Horus to learn whether he
+      breathes, finds the poison in the wound, takes him in her arms and
+      leaps about like fish laid on hot coals.
+    quotes:
+      - text: "Then Isis placed her nose in his mouth"
+        page: 309
+      - text: "she found that there was poison"
+        page: 309
+      - text: "leaped about with him like fish when they are laid 193 upon the hot coals"
+        page: 311
+    names: [Isis]
+    note: >-
+      'He' is Horus, 'the heir of the god'. The number 193 is a line
+      number of the Egyptian text.
+
+  - id: x18
+    passage: "p. 185"
+    volume: legends-of-the-gods
+    pages: [311]
+    topics: [children, myth]
+    story: death-of-horus
+    says: >-
+      Isis laments before Ra: Horus is bitten, the beautiful child of
+      gold, the son of Un-Nefer, whom she cared for in the womb and who
+      was to answer for his father.
+    quotes:
+      - text: "Horus is bitten, O Ra"
+        page: 311
+      - text: "The beautiful Child of gold is bitten"
+        page: 311
+      - text: "I saw that he would make answer"
+        page: 311
+    names: [Horus, Ra, Un-Nefer]
+    note: >-
+      Isis speaks.
+
+  - id: x19
+    passage: "p. 185"
+    volume: legends-of-the-gods
+    pages: [311]
+    topics: [myth]
+    story: death-of-horus
+    says: >-
+      Nephthys comes weeping through the papyrus swamps, and Serq comes
+      too. They tell Isis to pray to heaven, so that the mariners of Ra
+      stop and the boat of Ra does not travel on while Horus lies dead.
+    quotes:
+      - text: "Then came Nephthys"
+        page: 311
+      - text: "Pray then to heaven, “205 and let the mariners of Ra cease their labours"
+        page: 311
+    names: [Nephthys, Serq, Isis, Horus, Ra]
+    note: >-
+      The page does not call Nephthys her sister. '[came also and they
+      said]' and '[lieth dead]' are the translator's additions.
+
+  - id: x20
+    passage: "p. 187"
+    volume: legends-of-the-gods
+    pages: [313]
+    topics: [domains, myth]
+    story: death-of-horus
+    says: >-
+      Isis sends her voice into heaven and beseeches the Boat of
+      Millions of Years, and the Disk stops in its course. Thoth comes
+      and calls her the goddess who has magical spells and whose mouth
+      has understanding.
+    quotes:
+      - text: "Isis sent forth her voice into heaven"
+        page: 313
+      - text: "Disk stopped"
+        page: 313
+      - text: "goddess who hast magical “spells, 209 whose mouth hath understanding"
+        page: 313
+    names: [Isis, Boat of Millions of Years, Disk, Thoth]
+    note: >-
+      The numbers in the quote are line numbers of the Egyptian text.
+
+  - id: x21
+    passage: "p. 187"
+    volume: legends-of-the-gods
+    pages: [313]
+    topics: [myth]
+    story: death-of-horus
+    says: >-
+      Isis reproaches Thoth: great things are in his heart, but his plan
+      is slow. She asks whether he has come with his spells and
+      incantations, whose number no one knows; Horus's case is evil,
+      death and misery.
+    quotes:
+      - text: "delay belongeth to thy “plan"
+        page: 313
+      - text: "Evil, evil is his case, “death, [and] misery"
+        page: 313
+    names: [Isis, Thoth, Horus]
+    note: >-
+      Isis speaks.
+
+  - id: x22
+    passage: "p. 191"
+    volume: legends-of-the-gods
+    pages: [317]
+    topics: [domains]
+    says: >-
+      Thoth says that the spells which his mother Isis has woven protect
+      Horus, and that the weeping of his mother protects him.
+    quotes:
+      - text: "the spells which his mother Isis “hath woven protect him"
+        page: 317
+      - text: "Horus is protected by the weeping of his “mother"
+        page: 317
+    names: [Horus, Isis]
+    note: >-
+      Thoth speaks. P. 197 has 'The words of power of his mother have
+      lifted up his face'.
+
+  - id: x23
+    passage: "p. 193–197"
+    volume: legends-of-the-gods
+    pages: [319, 321, 323]
+    topics: [children, myth]
+    story: death-of-horus
+    says: >-
+      Thoth heals Horus for his mother Isis; the boat travels on, and
+      Horus lives for his mother.
+    quotes:
+      - text: "to “heal Horus for his mother Isis"
+        page: 319
+      - text: "Horus liveth for his mother"
+        page: 321
+      - text: "The words of power of his mother have lifted up his “face"
+        page: 323
+    names: [Horus, Isis, Thoth]
+    note: >-
+      Thoth speaks.
+
+silent:
+  - topic: symbols
+    how: >-
+      No passage gives Isis an animal, a plant or an object as her sign.
+      The seven scorpions go with her in one story (p. 157), and she has
+      feathers and wings in the Hymn to Osiris (p. 105).
+  - topic: festivals
+    how: >-
+      No passage of pp. 3–197 names a festival of Isis.

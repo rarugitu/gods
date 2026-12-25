@@ -1,0 +1,132 @@
+god: egyptian/amun
+source: legends-of-the-gods
+harvested: 2026-12-25
+
+search:
+  - how: >-
+      node tools/sources/find.ts egyptian/amun --source
+      legends-of-the-gods --content text: 12 hits. 7 of them stand in
+      the legends, printed pp. 2–197, and all were read in context; 5
+      stand in the part after Plutarch (p. 198 to the end), which is not
+      harvested here: the source isis-and-osiris has it. They were left
+      aside
+  - how: >-
+      The English translation of all the legends, printed pp. 3–197 (odd
+      pages, scan pages 129–323), was read whole, once for the fourteen
+      Egyptian gods together. The hieroglyph pages (even pages) hold no
+      translation; their English footnotes and those on the odd pages
+      are Budge's and are not harvested here, nor are his preface and
+      introduction (scan pages 1–127)
+  - how: >-
+      'meri-Amen' and 'setep-[en]-Amen' in the names of kings (pp. 107,
+      179) are not the god
+  - how: >-
+      In speeches the book prints an opening quotation mark at the head
+      of every line; those marks and the line numbers of the Egyptian
+      text stand inside some quotes, because the stored text has them
+      there
+coverage: full
+unread: ""
+
+passages:
+  - id: b1
+    passage: "p. 107"
+    volume: legends-of-the-gods
+    pages: [233]
+    topics: [names, children]
+    says: >-
+      The king is beloved of Amen-Ra, the Lord of the thrones of the Two
+      Lands, and is called the son of Amen, born of Mut.
+    quotes:
+      - text: "the Lord of the thrones of the"
+        page: 233
+      - text: "The beneficent god, the son of Amen, born of Mut"
+        page: 233
+    names: [Amen-Ra, Amen, Mut, Thebes]
+    note: >-
+      Titles of the king in the story of the Princess of Bekhten; the
+      same titles also call the king 'begotten of Heru-khuti'. The
+      stored text spoils 'Two' as 'Tyo'.
+
+  - id: b2
+    passage: "p. 109"
+    volume: legends-of-the-gods
+    pages: [235]
+    topics: [festivals, worship, names]
+    says: >-
+      On the twenty-second day of the second month of the season of
+      Shemu the king is in Thebes and performs the praises of Father
+      Amen, the Lord of the thrones of the Two Lands, in his beautiful
+      Festival of the Southern Apt, the seat of his heart from primaeval
+      time.
+    quotes:
+      - text: "On the twenty-second day of the second month of the season of Shemu"
+        page: 235
+      - text: "of Father Amen, the Lord of the thrones of the Two Lands, in his beautiful Festival of the Southern Apt"
+        page: 235
+      - text: "which was the seat of his heart"
+        page: 235
+    names: [Amen, Southern Apt, Thebes]
+    note: >-
+      From the story of the Princess of Bekhten, whose god is Khensu.
+
+  - id: b3
+    passage: "p. 113"
+    volume: legends-of-the-gods
+    pages: [239]
+    topics: [festivals]
+    says: >-
+      In the twenty-sixth year of the king a messenger comes in the
+      first month of the season of Shemu, on the day of the Festival of
+      Amen, while the king is in Thebes.
+    quotes:
+      - text: "in the first month? of the season of Shemu"
+        page: 239
+      - text: "coincided with that of the Festival.of Amen"
+        page: 239
+    names: [Amen, Thebes, Shemu]
+    note: >-
+      On p. 109 the king keeps the Festival of the Southern Apt in the
+      second month of Shemu; the text does not say whether the same
+      festival is meant.
+
+  - id: x1
+    passage: "p. 149"
+    volume: legends-of-the-gods
+    pages: [275]
+    topics: [names, domains]
+    says: >-
+      In a spell the legs of the bitten Cat are the legs of Amen the
+      Great, Horus, Lord of Thebes, who shall set her feet firm on the
+      earth and overthrow the poison.
+    quotes:
+      - text: "Amen the Great, Horus, Lord of Thebes, who “shall stablish thy feet on the earth"
+        page: 275
+    names: [Amen, Horus, Thebes]
+    note: >-
+      The names stand side by side as in the print; Budge's introduction
+      reads them as one, 'Amen-Horus' (scan page 113).
+
+silent:
+  - topic: symbols
+    how: >-
+      No hit names an animal, a plant or an object as his.
+  - topic: parents
+    how: >-
+      No hit names a father or a mother.
+  - topic: siblings
+    how: >-
+      No hit names a brother or a sister.
+  - topic: consorts
+    how: >-
+      No hit names a wife. The king is called 'the son of Amen, born of
+      Mut' (p. 107), and the text says no more of Mut.
+  - topic: birth
+    how: >-
+      No hit tells of his birth.
+  - topic: myth
+    how: >-
+      No legend of pp. 3–197 tells a story in which Amen acts.
+  - topic: appearance
+    how: >-
+      No hit describes him.
