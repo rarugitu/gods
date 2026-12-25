@@ -89,7 +89,7 @@ Phase 1b also goes public in one release: the 14 pages and the introduction appe
 - **Listed books only.** Every statement about mythology or about a source, background included, is tied to a book in [`SOURCES.md`](SOURCES.md). Anything else is left out, so the site reflects knowledge up to about 1930. Pages about the site itself (About, privacy note) are exempt. *(exemption assumed)*
 - **Citations.** Passage level: the work, the passage and the translation used, e.g. "Hesiod, *Theogony* 453–506, trans. Evelyn-White".
 - **Quotes.** Pages may carry short word-for-word quotes. English pages quote the listed English edition. Polish pages quote a listed Polish translation where one exists; otherwise our own translation, marked as ours.
-- **Old Polish quotes.** The listed Polish translations were printed between 1800 and 1873. Their quotes appear in modern spelling and with the gods' modern names. Where a translator gave a Greek god a Roman name (the *Iliada* of 1800 prints "Jowisz" for Zeus), the quote carries the Greek name in square brackets, so the reader sees that a word was changed. *(brackets assumed)* The Sources page explains this.
+- **Old Polish quotes.** The listed Polish translations were printed between 1800 and 1924. Their quotes appear in modern spelling and with the gods' modern names. Where a translator gave a Greek god a Roman name (the *Iliada* of 1800 prints "Jowisz" for Zeus), the quote carries the Greek name in square brackets, so the reader sees that a word was changed. *(brackets assumed)* The Sources page explains this.
 - **Variants.** Where sources disagree, the highest-ranked source gives the main version. The others follow as alternatives, each cited.
 - **Sensitive content.** Violent and sexual myths are stated plainly and briefly, without graphic detail.
 - **Names.** Each god has one main name per language and a list of other spellings (e.g. Odin, Óðinn, Woden). Names are modern: Polish pages use the forms common in modern Polish. Doubtful cases are settled by the recommended option, and the choice is recorded. *(last sentence: owner, 2026-12-24)*
@@ -178,7 +178,7 @@ Sources may be in any language. Those not in English or Polish are translated by
 | Background from books older than about 1930 may be out of date | Keep background short; prefer what the ancient texts themselves say |
 | The owner cannot check our own translations from other languages | Rank them last and mark them in citations |
 | Old translations give Greek gods Roman names (Jupiter or Jowisz for Zeus) | Pages use the god's own name; quotes show a changed name in brackets; each god has a list of spellings |
-| Polish quotes come from printings of 1800 to 1873 | Modernise spelling and names; the library scans have searchable text |
+| Polish quotes come from printings of 1800 to 1924 | Modernise spelling and names; the library scans have searchable text |
 | Roman-only material is thin for some gods | Accept shorter Roman pages |
 | Egyptian myths survive in fragments, and few public-domain books tell them as a whole | Say which source each part comes from; accept shorter pages; replace a god who is covered too thinly |
 | Older books on Egypt spell the names in many ways, and their translations are partly out of date | Modern main names, the older ones as other spellings; prefer what the ancient texts themselves say |

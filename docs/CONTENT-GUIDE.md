@@ -246,7 +246,7 @@ The reading from the page image has no field of its own; the review sheet links 
 
 ## 10. Old Polish quotes
 
-The listed Polish printings date from 1800 to 1873. Their quotes are shown in modern spelling and with the gods' modern names (PRD, section 7). **Only spelling changes.** The words, their forms, their order and the verse lines stay.
+The listed Polish printings date from 1800 to 1924. Their quotes are shown in modern spelling and with the gods' modern names (PRD, section 7). **Only spelling changes.** The words, their forms, their order and the verse lines stay.
 
 ### 10.1 Spelling changes that are allowed
 
