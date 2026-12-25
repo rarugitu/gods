@@ -233,7 +233,7 @@ Violent and sexual myths are stated plainly and briefly, without graphic detail 
 
 **Polish pages:**
 
-1. Where a listed Polish translation of the work exists, quote it, by the rules of section 10: the *Iliada* (row 3), the *Odyseja* (row 5), the *Eneida* (row 9), the *Przemiany* (row 12), Lelewel's *Edda* (row 16, read from the page image).
+1. Where a listed Polish translation of the work exists, quote it, by the rules of section 10: the *Iliada* (row 3), the *Odyseja* (row 5), the *Eneida* (row 9), the *Przemiany* (row 12), Lelewel's *Edda* (row 16, read from the page image), Śmieszek's Egyptian texts (row 22), the *Dzieje* of Herodotus (row 26). A translation in Święcicki (row 34) is quoted only where it is his own or follows a scholar named in `SOURCES.md`, "Notes on editions"; the note then says whom he follows.
 2. Otherwise translate the English quote ourselves and mark it as ours (`ours: true`). The site then closes its citation with „cytat w przekładzie własnym”, in one pair of brackets with the language of the translation (section 11).
 3. If the Polish translator left the passage out, or renders it so freely that it no longer shows what the sentence says, use rule 2 and say so in the report. *(assumed)*
 
@@ -289,6 +289,7 @@ When in doubt whether a difference is spelling or a different form, keep the pri
 |---|---|---|
 | An old spelling of the same name | Modern form, no mark | Zews → Zeus; Pozejdon → Posejdon; Atene → Atena; Dyonizos → Dionizos (`odyseja`); Dyana, Dijana → Diana (`iliada`, `przemiany`); Wenera → Wenus (`eneida`) |
 | A Roman name for a Greek figure, in a quote on a Greek page | The Greek name in square brackets, in the case the grammar needs | Jowisza → [Zeusa]; Jowiszowi → [Zeusowi]; Juno → [Hera]; Latony → [Leto] (`iliada`) |
+| A Greek name for an Egyptian god, in a quote on an Egyptian page (the *Dzieje*, and the English Herodotus, Plutarch and Diodorus in the same way) | The Egyptian god's main name in square brackets, only where the book itself says which god is meant | Dionyzos → [Ozyrys] (`herodot`) |
 | A byname the original also uses | Kept | Pallas, Feb, Kronid |
 | On a Roman page | Roman names are the gods' own: modern spelling, no brackets | Juno → Junona |
 

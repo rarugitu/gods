@@ -23,6 +23,31 @@ title:
   en: Sources
   pl: Źródła
 
+flags:
+  - note: >-
+      Row 34 (Święcicki), "nobody whose text we use died after 1932", does not hold for the book as it is: many of
+      its Egyptian texts are translated from other scholars' versions, as it says itself, among them hymns to Ra
+      after Budge (scan page 245), who died in 1934 by row 19; also Erman, Loret, Griffith and others, whose years
+      are not recorded. And "published no later than 1901" says more than the row, which has "about 1901" because
+      the title page has no year. Recommended: record in docs/SOURCES.md the years of death of the translators whom
+      the passages we use follow, use no passage after a translator without one, and give the source a basis of its
+      own under basis.own: "EU: J. A. Święcicki died in 1932, and no translator whose version he follows in a
+      passage we use died after {diedLimit}. US: the title page has no year; the National Library of Poland gives
+      1901 (limit: {publishedLimit})."
+    by: checker
+    date: 2026-12-25
+    status: resolved
+    answer: "The years are recorded in docs/SOURCES.md, the use is limited to those scholars, and the source has a basis of its own. (standing rule of the owner, 2026-12-24)"
+  - note: >-
+      The part "Old Polish quotes" explains the square brackets for Greek gods with Roman names only. By the PRD,
+      section 7, a quote on an Egyptian page shows a changed name in the same way, and the listed Polish Herodotus
+      has Greek names for Egyptian gods. Recommended: add after "that a word was changed": "The same is done where
+      a book calls an Egyptian god by a Greek name, as Herodotus does."
+    by: checker
+    date: 2026-12-25
+    status: resolved
+    answer: "The sentence is added. (standing rule of the owner, 2026-12-24)"
+
 # The public-domain rule (docs/PRD.md, section 8). The owner decided on
 # 2026-12-23 that the list keeps these years when the legal limits move on
 # (docs/PLAN.md, task D1).
@@ -81,12 +106,14 @@ notes:
           Some translators gave Greek gods Roman names: the *Iliada* of 1800
           prints {{pl|Jowisz}}, the Polish name of Jupiter, for Zeus. Such a
           quote carries the Greek name in square brackets, [Zeus], so that the
-          reader sees that a word was changed.
+          reader sees that a word was changed. The same is done where a book
+          calls an Egyptian god by a Greek name, as Herodotus does.
         pl: >-
           Niektórzy tłumacze nadawali greckim bogom rzymskie imiona: *Iliada*
           z 1800 r. nazywa Zeusa Jowiszem. W takim cytacie greckie imię stoi
           w nawiasie kwadratowym, [Zeus], żeby było widać, że słowo zostało
-          zmienione.
+          zmienione. Tak samo jest tam, gdzie książka nazywa
+          egipskiego boga greckim imieniem, jak robi to Herodot.
   - title:
       en: Our own translations
       pl: Nasze własne przekłady
@@ -167,6 +194,19 @@ basis:
         UE: ten przekład G. Bootha ukazał się po raz pierwszy w 1700 r., więc
         nikt, z którego tekstu korzystamy, nie mógł umrzeć po {diedLimit} r.
         USA: wydano najpóźniej w 1814 r. (granica: {publishedLimit}).
+    # docs/SOURCES.md, "Notes on editions", row 34.
+    swiecicki:
+      en: >-
+        EU: J. A. Święcicki died in 1932. Where he follows another scholar's
+        translation, we use it only if that scholar died in 1946 or earlier
+        (limit: {diedLimit}). US: the title page has no year; the National
+        Library of Poland gives 1901 (limit: {publishedLimit}).
+      pl: >-
+        UE: J. A. Święcicki zmarł w 1932 r. Z tekstów, które podaje za
+        przekładem innego uczonego, korzystamy tylko wtedy, gdy ten uczony
+        zmarł najpóźniej w 1946 r. (granica: {diedLimit}). USA: na karcie
+        tytułowej nie ma roku; Biblioteka Narodowa podaje 1901 (granica:
+        {publishedLimit}).
     originals:
       en: We use only editions that pass the same rule.
       pl: Korzystamy tylko z wydań, które spełniają te same warunki.
