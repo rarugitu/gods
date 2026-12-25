@@ -1,0 +1,357 @@
+god: roman/venus
+source: fasti
+harvested: 2026-12-24
+
+search:
+  - how: "node tools/sources/find.ts roman/venus --source fasti --content text: 30 hits (30 sure); --content notes: 0 hits. Every hit was read in context"
+  - how: "All six books were read whole in the English (the 178 odd scan pages 41–395), once for eight gods; the pages without a hit gave 2.461–474 (scan page 121, 'Dione')"
+  - how: "Every address was set by the Latin of the facing page, its lines counted from the first line that the page index gives. The Latin was not searched for Venus by itself"
+  - how: "Left out as bare mentions or repetition: 1.451–452 (the white dove burned 'upon Idalian hearths', no goddess named), 3.611 ('the Cytherean hero', Aeneas), 3.694 (nothing ever pleased Venus more than the trick played on Mars), 4.286 (Cythera, 'the sacred isle of Venus'), 4.629 ('the Ides of Venus'), 4.673–676 (Cytherea hurried the horses of the sun downhill, for the sake of Augustus), 5.309 (Dione, whom Hippolytus neglected)"
+  - how: "The page heads, the headings with the dates and the critical notes are the editor's; no statement rests on them. The poem stops at the end of June"
+coverage: full
+unread: ""
+
+passages:
+  - id: b1-39
+    passage: "1.39–40"
+    volume: fasti-1
+    pages: [43]
+    topics: [festivals, children]
+    says: >-
+      In the calendar of Romulus the month of Mars was the first and
+      that of Venus the second, for she was the author of the race and
+      he was the father of Romulus.
+    quotes:
+      - text: "The month of Mars was the first, and that of Venus the second; she was the author of the race, and he his sire"
+        page: 43
+    names: [Venus, Mars]
+    note: >-
+      "His" is Romulus, called Quirinus just before (1.37, same page).
+  - id: b2-461
+    passage: "2.461–474"
+    volume: fasti-1
+    pages: [121]
+    topics: [myth, children]
+    story: typhoeus
+    says: >-
+      Dione, fleeing from Typhon with the little Cupid, comes to the
+      Euphrates and hides on the bank. Frightened by a rustling, she
+      calls on the nymphs and leaps into the water. Two fish carry the
+      two deities on their backs and are now stars. For this reason the
+      Syrians do not eat fish.
+    quotes:
+      - text: "Once on a time Dione, fleeing from the dreadful Typhon, when Jupiter bore arms in defence of heaven, came to the Euphrates, accompanied by the little Cupid"
+        page: 121
+      - text: "Twin fish received her on their backs"
+        page: 121
+    names: [Dione, Cupid, Typhon, Jupiter]
+    note: >-
+      The page does not name Venus: the goddess is Dione, and the child
+      whom she holds is Cupid. Elsewhere the poem calls Venus "Mother of
+      the Twin Loves" (4.1). Whether Dione is Venus here is not said.
+  - id: b3-513
+    passage: "3.513–516"
+    volume: fasti-1
+    pages: [187]
+    topics: [myth, other]
+    story: ariadne-and-bacchus
+    says: >-
+      The crown of Ariadne, which Bacchus sets among the stars, had been
+      a gift of Vulcan to Venus, and Venus had given it to Ariadne.
+    quotes:
+      - text: "that crown which Vulcan gave to Venus, and she to thee"
+        page: 187
+    names: [Venus, Vulcan]
+    note: >-
+      Bacchus speaks to Ariadne. That Vulcan is the husband of Venus is
+      not said.
+  - id: b4-1
+    passage: "4.1–16"
+    volume: fasti-1
+    pages: [217]
+    topics: [names, festivals, symbols, children]
+    says: >-
+      The poet asks the gracious Mother of the Twin Loves for her
+      favour. At her laugh the sky grows clear. He has come to the
+      fourth month, in which she is honoured above all others. She
+      touches his brow with myrtle and bids him finish the work.
+    quotes:
+      - text: "GRACIOUS Mother of the Twin Loves"
+        page: 217
+      - text: "in which thou art honoured above all others, and thou knowest, Venus, that both the"
+        page: 217
+      - text: "touching my brows lightly with myrtle of Cythera"
+        page: 217
+    names: [Venus, "Mother of the Twin Loves"]
+    note: >-
+      The month is April.
+  - id: b4-25
+    passage: "4.25–40"
+    volume: fasti-1
+    pages: [219]
+    topics: [children, consorts, festivals]
+    says: >-
+      Romulus gave the second month to Venus because he came from her
+      through many generations. With Anchises she became the parent of
+      Aeneas, who carried the holy things and his father through the
+      fire. From his line comes Julus, and through him the Julian house.
+    quotes:
+      - text: "should belong to Venus, because he ascertained his descent from her through many generations"
+        page: 219
+      - text: "Next came Anchises, with whom Venus did not disdain to share the name of parent. Of them was born Aeneas"
+        page: 219
+    names: [Venus, Anchises, Aeneas, Julus]
+    note: ""
+  - id: b4-57
+    passage: "4.57–62"
+    volume: fasti-1
+    pages: [221]
+    topics: [names, birth, children, festivals]
+    says: >-
+      Romulus always called Venus and Mars his parents. The poet thinks
+      that the month of Venus has its name from the Greek language, for
+      the goddess was called after the foam of the sea.
+    quotes:
+      - text: "He always averred that his parents were Venus and Mars"
+        page: 221
+      - text: "the month of Venus took its name from the Greek language: the goddess was called after the foam of the sea"
+        page: 221
+    names: [Venus, Mars]
+    note: >-
+      The page does not print the Greek name. It speaks of the name only,
+      not of a birth from the foam; 4.93 and 4.131 call the sea her
+      "native" and "natal" sea.
+  - id: b4-85
+    passage: "4.85–90"
+    volume: fasti-1
+    pages: [223]
+    topics: [festivals, names, variant]
+    says: >-
+      Some would take the month from Venus: they say that April has its
+      name from the open (apertum) season, because spring opens
+      everything. But kindly Venus claims the month.
+    quotes:
+      - text: "For they say that April was named from the open"
+        page: 223
+      - text: "though kindly Venus claims the month and lays her hand on it"
+        page: 223
+    names: [Venus]
+    note: >-
+      Disagrees with 4.61–62, where the month is named from the Greek
+      name of Venus.
+  - id: b4-91
+    passage: "4.91–106"
+    volume: fasti-1
+    pages: [223]
+    topics: [domains]
+    says: >-
+      Venus rules the whole world and gives laws to heaven, earth and
+      her native sea. She made all the gods and gave seeds and trees
+      their beginning. She taught rough men to live in pairs, and
+      through her birds, cattle and fish come together.
+    quotes:
+      - text: "she gives laws to heaven and earth and to her native sea"
+        page: 223
+      - text: "She created all the gods—’twere long to number them ; she bestowed on seeds and trees their origins"
+        page: 223
+    names: [Venus]
+    note: ""
+  - id: b4-107
+    passage: "4.107–114"
+    volume: fasti-1
+    pages: [223]
+    topics: [domains]
+    says: >-
+      Love first took man's savage dress from him and taught him to be
+      clean. The first song was sung by a lover at a barred door. Venus
+      has been the mother of a thousand arts, because the wish to please
+      led to many inventions.
+    quotes:
+      - text: "This goddess has been the mother of a thousand arts; the wish to please has given birth to many inventions"
+        page: 223
+    names: []
+    note: >-
+      The goddess is Venus (4.90, same page).
+  - id: b4-117
+    passage: "4.117–124"
+    volume: fasti-1
+    pages: [225]
+    topics: [worship, myth, children]
+    story: trojan-war
+    says: >-
+      Venus is honoured everywhere, but in Rome most of all. She bore
+      arms for Troy and was wounded in the hand by a spear, and the
+      verdict of a Trojan let her defeat two goddesses. She became the
+      bride of the son of Assaracus, so that Caesar should one day have
+      the Julian line among his fathers.
+    quotes:
+      - text: "she possesses yet more authority in our city. Venus, O Roman, bore arms for thy Troy, what time she groaned at the spear wound in her dainty hand"
+        page: 225
+      - text: "she defeated two heavenly"
+        page: 225
+      - text: "she was called the bride of Assaracus’ son"
+        page: 225
+    names: [Venus, Assaracus, Caesar]
+    note: >-
+      The Trojan judge is not named. By 4.34–36 (scan page 219) Anchises
+      is the grandson of Assaracus; here the Latin has "Assaracique
+      nurus".
+  - id: b4-125
+    passage: "4.125–132"
+    volume: fasti-1
+    pages: [225]
+    topics: [festivals, domains, consorts]
+    says: >-
+      Spring is the right season for Venus: earth, corn and vines are
+      then at their best. In the calendar she stands next to her dear
+      Mars, as usual. In spring she lets the ships go out on the sea of
+      her birth.
+    quotes:
+      - text: "Lovely Venus deserves the lovely season and is attached, as usual, to her dear Mars"
+        page: 225
+      - text: "curved ships fare across her natal seas"
+        page: 225
+    names: [Venus, Mars]
+    note: ""
+  - id: b4-133
+    passage: "4.133–144"
+    volume: fasti-1
+    pages: [225, 227]
+    topics: [festivals, worship, symbols, myth]
+    story: venus-and-the-satyrs
+    says: >-
+      On the first day of April the women of Rome take the golden
+      necklaces from the marble statue of the goddess, wash it, dry it
+      and adorn it again with gold, flowers and fresh roses. They
+      themselves bathe under green myrtle, because the goddess once hid
+      behind myrtle when satyrs saw her naked on the shore.
+    quotes:
+      - text: "Duly do ye worship the goddess, ye Latin mothers and brides, and ye, too, who wear not the fillets and long robe"
+        page: 225
+      - text: "now give her other flowers, now give her the fresh-blown rose"
+        page: 225
+      - text: "screened her body by myrtle interposed"
+        page: 225
+    names: []
+    note: >-
+      The goddess is Venus (4.129, same page). Married women are "Latin
+      mothers and brides"; the others are those who do not wear "the
+      fillets and long robe". The day is the first of the month: only
+      the editor's heading prints it, before a new paragraph.
+  - id: b4-145
+    passage: "4.145–156"
+    volume: fasti-1
+    pages: [227]
+    topics: [festivals, worship]
+    says: >-
+      On that day women also give incense to Virile Fortune at the warm
+      baths, so that she may hide the faults of their bodies from men.
+      They drink poppy with milk and honey, as Venus did when she was
+      first led to her husband. Beauty, virtue and good fame are in her
+      keeping.
+    quotes:
+      - text: "give incense to Virile Fortune in the place which reeks of warm water"
+        page: 227
+      - text: "when Venus was first escorted to her eager spouse, she drank that draught"
+        page: 227
+      - text: "beauty and virtue and good fame are in her keeping"
+        page: 227
+    names: [Venus, "Virile Fortune"]
+    note: >-
+      The husband of Venus is not named.
+  - id: b4-157
+    passage: "4.157–162"
+    volume: fasti-1
+    pages: [227]
+    topics: [worship, names]
+    says: >-
+      When Rome had once fallen from chastity, the old woman of Cumae
+      ordered a temple to be built to Venus. From this Venus has the
+      name Changer of the Heart (Verticordia). The poet asks her to
+      guard the sons of Aeneas and their wives.
+    quotes:
+      - text: "She ordered a temple to be built to Venus, and when that was duly done, Venus took the name of Changer of the Heart (Verticordia)"
+        page: 227
+      - text: "Fairest of goddesses, ever behold the sons of Aeneas with look benign"
+        page: 227
+    names: [Venus, "Changer of the Heart", Verticordia]
+    note: >-
+      "Verticordia" is the translator's word in brackets; the Latin has
+      "verso nomina corde" (4.160).
+  - id: b4-863
+    passage: "4.863–872"
+    volume: fasti-1
+    pages: [277]
+    topics: [festivals, worship, symbols]
+    says: >-
+      At the Vinalia in April the common women honour Venus in her
+      temple by the Colline gate. They ask for beauty, favour and charm,
+      and give her incense, myrtle, mint and rushes hidden in roses.
+    quotes:
+      - text: "Ye common wenches, celebrate the divinity of Venus: Venus favours the earnings of ladies of a liberal profession"
+        page: 277
+      - text: "give to the Queen her own myrtle and the mint she loves, and bands of rushes hid in clustered roses"
+        page: 277
+      - text: "Now is the time to throng her temple next the Colline gate; the temple takes its name from the Sicilian hill"
+        page: 277
+    names: [Venus]
+    note: >-
+      The women are prostitutes (Latin 4.865: "volgares ... puellae";
+      4.866 "professarum"). One day lies between the feast of Pales and
+      this one (4.864); the editor's heading says 23 April.
+  - id: b4-873
+    passage: "4.873–876"
+    volume: fasti-1
+    pages: [277]
+    topics: [worship]
+    says: >-
+      When Claudius had taken Syracuse and Eryx in war, Venus was moved
+      to Rome by an oracle of the Sibyl. She preferred to be worshipped
+      in the city of her own descendants.
+    quotes:
+      - text: "Venus was transferred to Rome in obedience to an oracle of the long-lived Sibyl, and chose to be worshipped in the city of her own offspring"
+        page: 277
+    names: [Venus, Claudius, Eryx]
+    note: >-
+      The temple of the lines before "takes its name from the Sicilian
+      hill"; Eryx is the hill.
+  - id: b4-877
+    passage: "4.877–900"
+    volume: fasti-1
+    pages: [277, 279]
+    topics: [festivals]
+    says: >-
+      The Vinalia belong to Jupiter as well. In the war for the hand of
+      Latin Amata's daughter Turnus promised Mezentius the new
+      wine, and Aeneas vowed it to Jupiter and won.
+    quotes:
+      - text: "Why then do they call the Vinalia a festival of"
+        page: 277
+      - text: "And why does that day belong to Jupiter"
+        page: 277
+      - text: "Hence the day is called the Vinalia: Jupiter claims it for his own"
+        page: 279
+    names: [Venus, Jupiter, Turnus, Aeneas, Mezentius]
+    note: >-
+      The question about Venus is
+      not answered further.
+  - id: b6-375
+    passage: "6.375–376"
+    volume: fasti-1
+    pages: [363]
+    topics: [myth]
+    story: baker-jupiter
+    says: >-
+      When the Gauls besiege the Capitol, Venus pleads with Jupiter for
+      Latium, together with Quirinus and Vesta.
+    quotes:
+      - text: "Then Venus and Quirinus, in the pomp of augur’s staff and striped gown, and Vesta pleaded hard for their own Latium"
+        page: 363
+    names: [Venus, Quirinus, Vesta]
+    note: ""
+
+silent:
+  - topic: parents
+    how: "No line names a parent of Venus."
+  - topic: siblings
+    how: "No line names a brother or a sister."

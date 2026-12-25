@@ -1,0 +1,949 @@
+# Diana. Approved by the checks in both languages, 2026-12-24.
+id: diana
+pantheon: roman
+type: god
+name:
+  en: Diana
+  pl: "Diana"
+original:
+  text: Diana
+  lang: la
+otherNames:
+  - text: Trivia
+    lang: la
+    cites:
+      - source: aeneid
+        passage: 7.769–778
+        volume: aeneid-2
+        pages: [69]
+        quotes:
+          - text: "recalled by the Healer’s herbs and Diana’s love"
+          - text: "But Trivia, kindly goddess, hides Hippolytus in a secret dwell- ing"
+      - source: edition-notes
+        work: metamorphoses-2
+        passage: p. 451
+        volume: metamorphoses-2
+        pages: [461]
+        quotes:
+          - text: "Diana, daughter of Jupiter and Latona"
+          - text: "identified with Hecate or Trivia, because worshipped where three roads meet"
+  - text: Phoebe
+    lang: en
+    cites:
+      - source: edition-notes
+        work: metamorphoses-2
+        passage: p. 484
+        volume: metamorphoses-2
+        pages: [494]
+        quotes:
+          - text: "Phoebe, a name for Diana, twin sister of Phoebus Apollo"
+  - text: Dyana
+    lang: pl
+  - text: Dijana
+    lang: pl
+domains:
+  - domain: hunting
+    cites:
+      - source: metamorphoses
+        passage: "5.375"
+        volume: metamorphoses-1
+        pages: [285]
+        quotes:
+          - text: "Pallas and huntress Diana"
+      - source: edition-notes
+        work: metamorphoses-2
+        passage: p. 451
+        volume: metamorphoses-2
+        pages: [461]
+        quotes:
+          - text: "Diana, daughter of Jupiter and Latona"
+          - text: "represented on earth as goddess of the hunt"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:1554188eb0c5f3b7
+  - domain: moon
+    cites:
+      - source: metamorphoses
+        passage: 15.196–198
+        volume: metamorphoses-2
+        pages: [389]
+        quotes:
+          - text: "Nor has Diana, goddess of the night, the same phase always. She is always less to-day than she will be to- morrow if she is waxing"
+      - source: smith
+        passage: Diana
+        volume: smith-1
+        pages: [1018]
+        quotes:
+          - text: "Diana was the god- dess of the moon"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:fd741c9bbb21be87
+  - domain: childbirth
+    cites:
+      - source: smith
+        passage: Lucina
+        volume: smith-2
+        pages: [839]
+        quotes:
+          - text: "the goddess that presides over the birth of children ; it was therefore used as a surname of Juno and Diana"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:9b65c98861c26375
+symbols:
+  - id: bow
+    name: { en: bow, pl: łuk }
+    cites:
+      - source: aeneid
+        passage: "11.652"
+        volume: aeneid-2
+        pages: [291]
+        quotes:
+          - text: "the golden bow, armour of Diana"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:9f0875225af6fd4f
+  - id: quiver
+    name: { en: quiver, pl: kołczan }
+    cites:
+      - source: aeneid
+        passage: 1.498–501
+        volume: aeneid-1
+        pages: [303]
+        quotes:
+          - text: "along the heights of Cynthus Diana guides her dancing bands"
+          - text: "she bears a quiver on her shoulder"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:50135df0175d74bb
+  - id: hound
+    name: { en: hound, pl: pies myśliwski }
+    cites:
+      - source: fasti
+        passage: 5.137–142
+        volume: fasti-1
+        pages: [295]
+        quotes:
+          - text: "But a dog, carved out of the same stone"
+          - text: "the Lar and Diana’s pack give chase to thieves"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:0cee7b0e82e56296
+  - id: torch
+    name: { en: torch, pl: pochodnia }
+    cites:
+      - source: smith
+        passage: Fascelis
+        volume: smith-2
+        pages: [151]
+        quotes:
+          - text: "a surname of Diana in Italy"
+          - text: "the goddess was generally represented with a torch in her hand"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:73e283f320d52c1d
+relatives:
+  - id: parent-jupiter
+    kind: parent
+    name: { en: Jupiter, pl: Jowisz }
+    ref: jupiter
+    cites:
+      - source: edition-notes
+        work: metamorphoses-2
+        passage: p. 451
+        volume: metamorphoses-2
+        pages: [461]
+        quotes:
+          - text: "Diana, daughter of Jupiter and Latona, twin sister of Apollo"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:e106d4cf23e88f40
+  - id: parent-latona
+    kind: parent
+    name: { en: Latona, pl: Latona }
+    cites:
+      - source: metamorphoses
+        passage: 6.204–215
+        volume: metamorphoses-1
+        pages: [323]
+        quotes:
+          - text: "she thus addressed Apollo and Diana: “Lo, I, your mother, proud of your birth"
+          - text: "To this story of her wrongs Latona would have added prayers"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:65d4ed06e75021a9
+  - id: sibling-apollo
+    kind: sibling
+    name: { en: Apollo, pl: Apollo }
+    ref: apollo
+    cites:
+      - source: metamorphoses
+        passage: 6.204–215
+        volume: metamorphoses-1
+        pages: [323]
+        quotes:
+          - text: "she thus addressed Apollo and Diana: “Lo, I, your mother, proud of your birth"
+      - source: edition-notes
+        work: metamorphoses-2
+        passage: p. 451
+        volume: metamorphoses-2
+        pages: [461]
+        quotes:
+          - text: "Diana, daughter of Jupiter and Latona, twin sister of Apollo"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:29e1106f30ef4af4
+  - id: counterpart-artemis
+    kind: counterpart
+    name: { en: Artemis, pl: Artemida }
+    ref: greek/artemis
+    cites:
+      - source: smith
+        passage: Diana
+        volume: smith-1
+        pages: [1018]
+        quotes:
+          - text: "an original Italian divinity, whom the Romans completely identified with the Greek Artemis"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:4e7bcb7d8921478c
+image: diana-cameo-cleveland
+summary:
+  - id: s1
+    text:
+      en: Diana is the goddess of hunting and the moon.
+      pl: "Diana jest boginią łowów i księżyca."
+    cites:
+      - source: metamorphoses
+        passage: "5.375"
+        volume: metamorphoses-1
+        pages: [285]
+        quotes:
+          - text: "Pallas and huntress Diana"
+      - source: edition-notes
+        work: metamorphoses-2
+        passage: p. 451
+        volume: metamorphoses-2
+        pages: [461]
+        quotes:
+          - text: "Diana, daughter of Jupiter and Latona"
+          - text: "represented on earth as goddess of the hunt"
+          - text: "in heaven as the moon-goddess"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:33d1dec9e1da4abd
+  - id: s2
+    text:
+      en: She is a daughter of [[jupiter|Jupiter]] and the goddess Latona, and the twin sister of [[apollo|Apollo]].
+      pl: "Jest córką [[jupiter|Jowisza]] i bogini Latony oraz siostrą bliźniaczką [[apollo|Apollina]]."
+    cites:
+      - source: metamorphoses
+        passage: 6.204–215
+        volume: metamorphoses-1
+        pages: [323]
+        quotes:
+          - text: "The goddess was angry, and on the top of Cynthus she thus addressed Apollo and Diana: “Lo, I, your mother"
+          - text: "To this story of her wrongs Latona would have added prayers"
+      - source: edition-notes
+        work: metamorphoses-2
+        passage: p. 451
+        volume: metamorphoses-2
+        pages: [461]
+        quotes:
+          - text: "Diana, daughter of Jupiter and Latona, twin sister of Apollo"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:0e5e8d3dda3c9eb8
+  - id: s3
+    text:
+      en: According to Smith's *Dictionary*, she was originally an Italian goddess, whom the Romans identified with the Greek [[greek/artemis|Artemis]].
+      pl: "Według *Słownika* Smitha była pierwotnie boginią italską, którą Rzymianie utożsamili z grecką [[greek/artemis|Artemidą]]."
+    cites:
+      - source: smith
+        passage: Diana
+        volume: smith-1
+        pages: [1018]
+        quotes:
+          - text: "an original Italian divinity, whom the Romans completely identified with the Greek Artemis"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:7db072d8df8bdd0d
+  - id: s4
+    text:
+      en: She had a grove and a lake at Aricia, a town in Latium, the country where Rome stood.
+      pl: "Miała gaj i jezioro w Arycji, mieście w Lacjum, krainie, w której leżał Rzym."
+    cites:
+      - source: fasti
+        passage: 3.261–264
+        volume: fasti-1
+        pages: [171]
+        quotes:
+          - text: "nymph who on Diana’s grove and lake dost wait"
+          - text: "In the Arician vale there is a lake begirt by shady woods and hallowed by religion from of old"
+      - source: edition-notes
+        work: metamorphoses-2
+        passage: p. 439
+        volume: metamorphoses-2
+        pages: [449]
+        quotes:
+          - text: "Aricia, a town in Latium"
+      - source: edition-notes
+        work: metamorphoses-2
+        passage: p. 465
+        volume: metamorphoses-2
+        pages: [475]
+        quotes:
+          - text: "Latium, a country in Central Italy in which Rome was eituated"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:95b8ad69b2497b86
+myths:
+  - id: grove
+    title:
+      en: Egeria and Virbius
+      pl: "Egeria i Wirbiusz"
+    claims:
+      - id: grove-1
+        text:
+          en: In Ovid's *Metamorphoses*, the nymph Egeria flees to the woods of Aricia when her husband, King Numa of Rome, dies.
+          pl: "W *Metamorfozach* Owidiusza nimfa Egeria ucieka do lasów Arycji, gdy umiera jej mąż Numa, król Rzymu."
+        cites:
+          - source: metamorphoses
+            passage: 15.480–492
+            volume: metamorphoses-2
+            pages: [409]
+            quotes:
+              - text: "assumed the guidance of the Latin state. He, blessed with a nymph"
+              - text: "the fathers all mourned for the departed Numa"
+              - text: "his wife fled from the city and hid herself away in the dense forests of the Arician vale"
+          - source: edition-notes
+            work: metamorphoses-2
+            passage: p. 453
+            volume: metamorphoses-2
+            pages: [463]
+            quotes:
+              - text: "Egeria, an Italian nymph, instruc- tress and wife of Numa"
+          - source: edition-notes
+            work: metamorphoses-2
+            passage: p. 475
+            volume: metamorphoses-2
+            pages: [485]
+            quotes:
+              - text: "Numa Pompllius, the second king"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:dc29576f3a26caac
+      - id: grove-2
+        text:
+          en: To comfort her, the hero Hippolytus tells how his frightened horses once dragged him to his death.
+          pl: "By ją pocieszyć, heros Hipolit opowiada, jak kiedyś zginął, wleczony przez własne spłoszone konie."
+        cites:
+          - source: metamorphoses
+            passage: 15.492–529
+            volume: metamorphoses-2
+            pages: [409, 411, 413]
+            quotes:
+              - text: "How often to the weeping nymph the heroic son of Theseus said"
+                page: 409
+              - text: "But even mine can comfort you"
+                page: 409
+              - text: "You may have heard some mention of Hippo- lytus"
+                page: 411
+              - text: "I myself am he"
+                page: 411
+              - text: "horses faced towards the sea and, with ears pricked forward, quaked and trembled with fear"
+                page: 411
+              - text: "see my living flesh dragged along"
+                page: 413
+              - text: "You might see my spent spirit breathed out"
+                page: 413
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:953b7db12d81e31d
+        flags:
+          - note: "Hippolytus is not explained at his first mention. Ovid calls him “the heroic son of Theseus”. Recommended: “To comfort her, the hero Hippolytus tells how his frightened horses once dragged him to his death.”"
+            by: checker
+            date: 2026-12-24
+            status: resolved
+            answer: "As recommended (standing rule of the owner, 2026-12-24)."
+      - id: grove-3
+        text:
+          en: The healer [[glossary:asclepius|Aesculapius]], Apollo's son, gave him back his life.
+          pl: "Życie przywrócił mu uzdrowiciel [[glossary:asclepius|Eskulap]], syn Apollina."
+        cites:
+          - source: aeneid
+            passage: 7.765–773
+            volume: aeneid-2
+            pages: [69]
+            quotes:
+              - text: "For they tell how that Hippolytus, when he fell by his stepdame’s craft"
+              - text: "recalled by the Healer’s herbs and Diana’s love"
+              - text: "the finder of such healing-craft, the Phoebus-born"
+          - source: metamorphoses
+            passage: 15.531–535
+            volume: metamorphoses-2
+            pages: [413]
+            quotes:
+              - text: "And there should I still be had not Apollo’s son by his potent remedies given me back my life"
+          - source: edition-notes
+            work: metamorphoses-2
+            passage: p. 460
+            volume: metamorphoses-2
+            pages: [470]
+            quotes:
+              - text: "Hippolytus, son of Theseus"
+              - text: "restored to life by Aesculapius"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:d4b181af1e28ecca
+      - id: grove-4
+        text:
+          en: Diana hid him in a cloud, made him look older and brought him to this grove.
+          pl: "Diana ukryła Hipolita w chmurze, nadała mu starszy wygląd i przeniosła go do tego gaju."
+        cites:
+          - source: metamorphoses
+            passage: 15.536–545
+            volume: metamorphoses-2
+            pages: [413]
+            quotes:
+              - text: "then Cynthia threw a thick cloud around me"
+              - text: "she gave me the look of age"
+              - text: "she placed me here"
+              - text: "I have dwelt within this grove"
+          - source: edition-notes
+            work: metamorphoses-2
+            passage: p. 460
+            volume: metamorphoses-2
+            pages: [470]
+            quotes:
+              - text: "wholly changed in appearance, and placed in Italy by Diana"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:3f3040814b6c4722
+      - id: grove-5
+        text:
+          en: She named him Virbius, and he now lives there as one of the lesser gods and her follower.
+          pl: "Nazwała go Wirbiuszem, a on mieszka tam teraz jako jeden z pomniejszych bogów i należy do jej orszaku."
+        cites:
+          - source: metamorphoses
+            passage: 15.542–546
+            volume: metamorphoses-2
+            pages: [413]
+            quotes:
+              - text: "You who were Hip- polytus shall now be Virbius."
+                shown:
+                  en:
+                    text: "You who were Hippolytus shall now be Virbius."
+              - text: "one of the lesser deities, I hide beneath my mistress' deity and am accepted as her follower"
+          - source: przemiany
+            passage: "15.550"
+            volume: przemiany-3
+            pages: [328]
+            quotes:
+              - text: "Niech się odtąd Hipolit Wirbisem nazywa."
+                shown:
+                  pl:
+                    text: "Niech się odtąd Hipolit Wirbiuszem nazywa."
+          - source: edition-notes
+            work: metamorphoses-2
+            passage: p. 460
+            volume: metamorphoses-2
+            pages: [470]
+            quotes:
+              - text: "placed in Italy by Diana"
+              - text: "here he was known by the name of Virbius"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:52a428595ba70573
+      - id: grove-6
+        text:
+          en: Egeria still weeps until Diana, in pity, turns her body into a cool spring.
+          pl: "Egeria wciąż płacze, aż Diana z litości zamienia ciało nimfy w chłodne źródło."
+        cites:
+          - source: metamorphoses
+            passage: 15.547–551
+            volume: metamorphoses-2
+            pages: [413]
+            quotes:
+              - text: "Egeria's grief could not be assuaged by the woes of others"
+              - text: "she melted away in tears ; until Phoebus' sister, in pity of her faithful sorrow, made her body into a cool spring"
+          - source: edition-notes
+            work: metamorphoses-2
+            passage: p. 451
+            volume: metamorphoses-2
+            pages: [461]
+            quotes:
+              - text: "Diana, daughter of Jupiter and Latona, twin sister of Apollo"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:2025d04cfc4277c1
+  - id: heifer
+    title:
+      en: The heifer of the Sabine
+      pl: "Jałówka pewnego Sabina"
+    claims:
+      - id: heifer-1
+        text:
+          en: Livy tells how a heifer of extraordinary size and beauty is born among the Sabines, a people of Italy.
+          pl: "Liwiusz opowiada, jak u Sabinów, ludu z Italii, rodzi się jałówka niezwykłej wielkości i urody."
+        cites:
+          - source: livy
+            work: history
+            passage: 1.45.4
+            volume: livy-1
+            pages: [199]
+            quotes:
+              - text: "In the Sabine country, on the farm of a certain head of a family, there was born a heifer of extraordinary size and beauty"
+          - source: edition-notes
+            work: metamorphoses-2
+            passage: p. 489
+            volume: metamorphoses-2
+            pages: [499]
+            quotes:
+              - text: "Sabini, the Sabines, a people of Central Italy"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:c2e5dc0915c1129e
+      - id: heifer-2
+        text:
+          en: Soothsayers foretell that the state whose citizens sacrifice her to Diana will be the seat of empire.
+          pl: "Wróżbici przepowiadają, że siedzibą imperium będzie państwo, którego obywatele złożą ją w ofierze Dianie."
+        cites:
+          - source: livy
+            work: history
+            passage: 1.45.5
+            volume: livy-1
+            pages: [199]
+            quotes:
+              - text: "prophesied that the state whose citizens should sacri- fice the animal to Diana would be the seat of empire"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:06894721130ea4a8
+      - id: heifer-3
+        text:
+          en: When a Sabine leads her to Diana's altar in Rome, the priest there remembers the prophecy.
+          pl: "Gdy pewien Sabin przyprowadza jałówkę przed ołtarz Diany w Rzymie, tamtejszy kapłan przypomina sobie przepowiednię."
+        cites:
+          - source: livy
+            work: history
+            passage: 1.45.6
+            volume: livy-1
+            pages: [199]
+            quotes:
+              - text: "the Sabine drove the heifer to Rome, and bringing her to the shrine of Diana, led her up to the altar"
+              - text: "There the Roman priest"
+              - text: "recalling the prophecy"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:b3796c976045ed28
+      - id: heifer-4
+        text:
+          en: He tells the stranger to wash in the river Tiber first, and meanwhile sacrifices the heifer himself.
+          pl: "Każe przybyszowi najpierw obmyć się w rzece Tyber, a tymczasem sam składa jałówkę w ofierze."
+        cites:
+          - source: livy
+            work: history
+            passage: 1.45.6–7
+            volume: livy-1
+            pages: [199]
+            quotes:
+              - text: "There the Roman priest"
+              - text: "Would you sacrifice, unpurified, to Diana ? Not so ! First bathe in a running stream ; the Tiber flows by in the bottom of the valley."
+              - text: "at once descended to the Tiber. Mean- while the Roman offered the heifer to Diana"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:30a9b047070ddd6f
+  - id: camilla
+    title:
+      en: Camilla, vowed to Diana
+      pl: "Kamilla, przyrzeczona Dianie"
+    claims:
+      - id: camilla-1
+        text:
+          en: In the *Aeneid*, Diana tells how Metabus, driven from his realm, flees with his baby daughter Camilla.
+          pl: "W *Eneidzie* Diana opowiada, jak Metabus, wygnany ze swojego królestwa, ucieka z maleńką córką Kamillą."
+        cites:
+          - source: aeneid
+            passage: 11.532–543
+            volume: aeneid-2
+            pages: [283]
+            quotes:
+              - text: "Latona’s daughter addressed fleet Opis"
+              - text: "For no new love is this that has come to Diana"
+              - text: "driven from his realm through hatred of his tyrant might, Metabus was leaving Privernum’s ancient city"
+              - text: "he took with him his infant child to share his exile, and called her, after her mother Casmilla’s name, but slightly changed, Camilla"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:a81f4a15547eb7ff
+      - id: camilla-2
+        text:
+          en: At a river in flood he ties her to his spear, vows her to Diana and throws the spear across.
+          pl: "Nad wezbraną rzeką przywiązuje dziecko do swojej włóczni, przyrzeka je Dianie i przerzuca włócznię na drugi brzeg."
+        cites:
+          - source: aeneid
+            passage: 11.537–566
+            volume: aeneid-2
+            pages: [283, 285]
+            quotes:
+              - text: "For no new love is this that has come to Diana"
+                page: 283
+              - text: "Amasenus was foaming in flood above his highest banks"
+                page: 283
+              - text: "to this he fastens his child"
+                page: 285
+              - text: "Latonian maid, this child I vow to thy service"
+                page: 285
+              - text: "over the rushing river flees hapless Camilla upon the whizzing steel"
+                page: 285
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:288695be5b1c3f06
+      - id: camilla-3
+        text:
+          en: Camilla grows up in the wilds, content with Diana alone.
+          pl: "Kamilla dorasta w dzikich ostępach i wystarcza jej sama Diana."
+        cites:
+          - source: aeneid
+            passage: 11.570–584
+            volume: aeneid-2
+            pages: [285, 287]
+            quotes:
+              - text: "Here amid brakes and beasts’ rugged lairs he nursed his child"
+                page: 285
+              - text: "content with Diana alone, she cherishes unsullied a lifelong love for her weapons and her maidenhood"
+                page: 287
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:d1439729f1a7ff2e
+      - id: camilla-4
+        text:
+          en: When she goes to war against the Trojans, Diana sends the nymph Opis with an arrow to kill whoever wounds her.
+          pl: "Gdy dziewczyna rusza na wojnę z Trojanami, Diana posyła nimfę Opis, by strzałą zabiła każdego, kto zrani Kamillę."
+        cites:
+          - source: aeneid
+            passage: 11.532–537
+            volume: aeneid-2
+            pages: [283]
+            quotes:
+              - text: "Latona’s daughter addressed fleet Opis"
+              - text: "Camilla goes forth to the cruel war"
+              - text: "For no new love is this that has come to Diana"
+          - source: aeneid
+            passage: 11.584–596
+            volume: aeneid-2
+            pages: [287]
+            quotes:
+              - text: "essaying to brave the Teucrians"
+              - text: "glide from heaven, O nymph"
+              - text: "draw from my quiver an avenging shaft: by it let the foe, whoe’er he be, Trojan or Italian, that with wound shall profane her sacred limbs, pay me forfeit in like manner with his blood"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:e893e1ada8af65ef
+      - id: camilla-5
+        text:
+          en: A warrior named Arruns kills Camilla with his spear, and Opis shoots him dead.
+          pl: "Wojownik imieniem Arruns zabija Kamillę włócznią, a nimfa Opis śmiertelnie trafia go strzałą."
+        cites:
+          - source: aeneid
+            passage: 11.784–804
+            volume: aeneid-2
+            pages: [301]
+            quotes:
+              - text: "Arruns from ambush summons his lance"
+              - text: "To o’erthrow and strike down Camilla in sudden death, he yielded to his prayer"
+              - text: "the spear, sped from his hand"
+          - source: aeneid
+            passage: 11.836–867
+            volume: aeneid-2
+            pages: [303, 305]
+            quotes:
+              - text: "But Opis, Trivia’s sentinel"
+                page: 303
+              - text: "she espied Camilla done piteously to death"
+                page: 305
+              - text: "Arruns heard the whistling dart and whirring air, and the steel was lodged in his breast"
+                page: 305
+              - text: "gasping and moan- ing his last"
+                page: 305
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:38a1f4ccf3238be9
+  - id: shared
+    title:
+      en: Shared myths
+      pl: "Wspólne mity"
+    claims:
+      - id: shared-1
+        text:
+          en: Ovid tells how Diana turns Actaeon, who has seen her bathing, into a stag; it is told on the page of [[greek/artemis|Artemis]].
+          pl: "Owidiusz opowiada, jak Diana zamienia w jelenia Akteona, który widział ją w kąpieli; można o tym przeczytać na stronie [[greek/artemis|Artemidy]]."
+        cites:
+          - source: metamorphoses
+            passage: 3.173–198
+            volume: metamorphoses-1
+            pages: [157, 159]
+            quotes:
+              - text: "enters Diana's grove"
+                page: 157
+              - text: "Now you are free to tell that you have seen me all unrobed"
+                page: 157
+              - text: "horns of the long-lived stag"
+                page: 159
+          - source: edition-notes
+            work: metamorphoses-2
+            passage: p. 451
+            volume: metamorphoses-2
+            pages: [461]
+            quotes:
+              - text: "changes Actaeon into a stag"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:924246b76a4f6a90
+      - id: shared-2
+        text:
+          en: "In Ovid, Diana is said to replace the girl Iphigenia, about to be sacrificed, with a hind; it is told on the page of [[greek/artemis|Artemis]]."
+          pl: "U Owidiusza Diana podobno podstawia łanię w miejsce Ifigenii, dziewczyny, która ma zostać złożona w ofierze; można o tym przeczytać na stronie [[greek/artemis|Artemidy]]."
+        cites:
+          - source: metamorphoses
+            passage: 12.27–38
+            volume: metamorphoses-2
+            pages: [193]
+            quotes:
+              - text: "Iphigenia was standing before the altar ready to shed her innocent blood"
+              - text: "she is said to have substituted a hind for the maiden of Mycenae. When therefore, as ’twas fitting, Diana had been appeased"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:00e3d4b629bd8865
+        flags:
+          - note: "A reader who does not know the story cannot tell who Iphigenia is or what happens at the altar. Recommended: “Ovid reports that Diana replaced the girl Iphigenia, about to be sacrificed, with a hind; it is told on the page of [[greek/artemis|Artemis]].”"
+            by: checker
+            date: 2026-12-24
+            status: resolved
+            answer: "As recommended (standing rule of the owner, 2026-12-24)."
+variants:
+  - id: v-virbius
+    of: grove-3
+    title:
+      en: Who revived Virbius
+      pl: "Kto wskrzesił Wirbiusza"
+    claims:
+      - id: v-virbius-1
+        text:
+          en: Smith's *Dictionary* calls Virbius a mythical king of Aricia and says that Diana called him to life when he had died.
+          pl: "*Słownik* Smitha nazywa Wirbiusza mitycznym królem Arycji i podaje, że gdy umarł, Diana przywołała go do życia."
+        cites:
+          - source: smith
+            passage: Virbius
+            volume: smith-3
+            pages: [1275]
+            quotes:
+              - text: "an ancient mythical king of Aricia and a favcfurite of Diana"
+              - text: "who, when he had died, called him to life"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:897e47413f827129
+sections:
+  - kind: worship
+    claims:
+      - id: worship-1
+        text:
+          en: Ovid writes that women whose prayers had been answered often carried burning torches from the city to her lake.
+          pl: "Owidiusz pisze, że kobiety, których modlitwy zostały wysłuchane, często niosły płonące pochodnie z miasta nad jezioro Diany."
+        cites:
+          - source: fasti
+            passage: 3.261–270
+            volume: fasti-1
+            pages: [171]
+            quotes:
+              - text: "nymph who on Diana’s grove and lake dost wait"
+              - text: "In the Arician vale there is a lake"
+              - text: "Often doth a woman, whose prayer has been answered, carry from the city burning torches"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:8f6269ff75cb12cf
+      - id: worship-2
+        text:
+          en: Virgil says that horses were kept out of her groves because horses had killed Hippolytus.
+          pl: "Wergiliusz mówi, że do gajów Diany nie wpuszczano koni, ponieważ to konie zabiły Hipolita."
+        cites:
+          - source: aeneid
+            passage: 7.765–780
+            volume: aeneid-2
+            pages: [69]
+            quotes:
+              - text: "torn asunder by frightened steeds"
+              - text: "But Trivia, kindly goddess, hides Hippolytus"
+              - text: "Hence, too, hoofed horses are kept far from Trivia’s temple and hallowed groves, for that they, affrighted by ocean-monsters, strewed chariot and youth along the shore"
+          - source: edition-notes
+            work: metamorphoses-2
+            passage: p. 451
+            volume: metamorphoses-2
+            pages: [461]
+            quotes:
+              - text: "Diana, daughter of Jupiter and Latona"
+              - text: "identified with Hecate or Trivia"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:4421ebde14b6eb35
+      - id: worship-3
+        text:
+          en: According to Smith's *Dictionary*, her priest at Aricia was always a runaway slave, and a slave who killed him in a fight succeeded him.
+          pl: "Według *Słownika* Smitha jej kapłanem w Arycji był zawsze zbiegły niewolnik, a niewolnik, który zabił go w walce, zostawał jego następcą."
+        cites:
+          - source: fasti
+            passage: 3.261–272
+            volume: fasti-1
+            pages: [171]
+            quotes:
+              - text: "nymph who on Diana’s grove and lake dost wait"
+              - text: "In the Arician vale there is a lake"
+              - text: "The strong of hand and fleet of foot do there reign kings, and each is slain thereafter even as himself had slain"
+          - source: smith
+            passage: Aricina
+            volume: smith-1
+            pages: [303]
+            quotes:
+              - text: "the priest of the Arician Artemis was always a run-away slave"
+              - text: "if he was conquered and killed, the victorious slave became his successor"
+          - source: smith
+            passage: Virbius
+            volume: smith-3
+            pages: [1275]
+            quotes:
+              - text: "king of Aricia and a favcfurite of Diana"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:b634952ad290f364
+      - id: worship-4
+        text:
+          en: Livy writes that King Servius Tullius persuaded the peoples of Latium to join the Romans in building a shrine of Diana in Rome.
+          pl: "Liwiusz pisze, że król Serwiusz Tuliusz nakłonił ludy Lacjum, by razem z Rzymianami zbudowały w Rzymie sanktuarium Diany."
+        cites:
+          - source: livy
+            work: history
+            passage: 1.45.1–3
+            volume: livy-1
+            pages: [197]
+            quotes:
+              - text: "Servius praised in superlative terms to the Latin nobles"
+              - text: "By dint of reiterating the same arguments he finally carried his point, and a shrine of Diana was built in Rome by the nations of Latium conjointly with the Roman People"
+          - source: livy
+            work: history
+            passage: 1.48.8
+            volume: livy-1
+            pages: [211]
+            quotes:
+              - text: "Servius Tullius had ruled forty-four years"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:f3a8c7bc9dad9a30
+  - kind: festivals
+    claims:
+      - id: festivals-1
+        text:
+          en: According to Smith's *Dictionary*, Servius Tullius is said to have dedicated a temple to her on the Aventine, a hill in Rome, in August.
+          pl: "Według *Słownika* Smitha Serwiusz Tuliusz podobno poświęcił jej w sierpniu świątynię na Awentynie, wzgórzu w Rzymie."
+        cites:
+          - source: aeneid
+            passage: "7.659"
+            volume: aeneid-2
+            pages: [61]
+            quotes:
+              - text: "wood of the Aventine hill"
+          - source: smith
+            passage: Diana
+            volume: smith-1
+            pages: [1018]
+            quotes:
+              - text: "Servius Tullius, who is said to have dedicated to her a temple on the Aventine, on the ides of Sextilis. (Augustus.)"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:6b0b27e2aaca2d0c
+      - id: festivals-2
+        text:
+          en: The book adds that slaves, whom she protected, celebrated its dedication every year, as the day of the slaves.
+          pl: "Książka dodaje, że niewolnicy, których Diana chroniła, co roku obchodzili rocznicę poświęcenia tej świątyni jako dzień niewolników."
+        cites:
+          - source: smith
+            passage: Diana
+            volume: smith-1
+            pages: [1018]
+            quotes:
+              - text: "Diana was the protectress of the slaves, the day on which that temple had been dedicated was afterwards celebrated every year by slaves of both sexes, find was called the day of the slaves"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:c6cbf9ff14c60f30
+flags:
+  - note: "Kiciński prints „Wirbisem” (Przemiany 15.550, read on the page image), an old Polish form of Virbius. Guide, section 10.3: the old form of a god’s own name becomes the modern one without a mark, as Wenera becomes Wenus. Recommended: „Wirbiuszem” in the quote, the form that the page uses."
+    by: translator
+    lang: pl
+    date: 2026-12-24
+    status: resolved
+    answer: "„Wirbiuszem”, as recommended (standing rule of the owner, 2026-12-24)."
+  - note: "Polish names that the guide does not list: Wirbiusz, Hipolit, Eskulap (as on the page of the Roman Apollo), Arycja, Metabus, Kamilla, Opis, Arruns, Serwiusz Tuliusz, Awentyn. “Vowed to Diana” is „przyrzeczona Dianie”, because „poślubiona” would be read as “married”. Recommended: these forms."
+    by: translator
+    lang: pl
+    date: 2026-12-24
+    status: resolved
+    answer: "These forms are taken (standing rule of the owner, 2026-12-24)."
+  - note: "“Her follower” in grove-5: „należy do jej orszaku” or „jest jej wyznawcą”? Recommended: the first; Virbius is himself a god in her company, and „wyznawca” is a word for a believer."
+    by: checker
+    lang: pl
+    date: 2026-12-24
+    status: resolved
+    answer: "„Należy do jej orszaku”, as recommended (standing rule of the owner, 2026-12-24)."
+checked:
+  en:
+    date: 2026-12-24
+    fingerprint: sha256:05180de1dac85fdb89122235bbe225d8210bd81b748b251ca098c8a12710b8ed
+  pl:
+    date: 2026-12-24
+    fingerprint: sha256:f8f9ad46c15dc3fd708642f2852b51f3a2138756171bcf92d167d22b2e51101b
+    of: sha256:45f3711eaa1f76b283eac2a4f949fa29c8e1c73374d4a140c1157cae4a7b55b4
+approvals:
+  en:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:05180de1dac85fdb89122235bbe225d8210bd81b748b251ca098c8a12710b8ed
+  pl:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:f8f9ad46c15dc3fd708642f2852b51f3a2138756171bcf92d167d22b2e51101b

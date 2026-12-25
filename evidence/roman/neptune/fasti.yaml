@@ -1,0 +1,127 @@
+god: roman/neptune
+source: fasti
+harvested: 2026-12-24
+
+search:
+  - how: "node tools/sources/find.ts roman/neptune --source fasti --content text: 3 hits (3 sure), on scan pages 73, 229 and 319; --content notes: 0 hits. Every hit was read in context"
+  - how: "All six books were read whole in the English (the 178 odd scan pages 41–395) for an earlier harvest; the pages of the hits and the pages with 'trident', 'Consus', 'deep sea', 'blue god' and 'Circus' were read again for Neptune. The Latin was not searched by itself"
+  - how: "Every address was set by the Latin of the facing page, its lines counted and compared with the numbers in the margin"
+  - how: "Left out: 6.739–742 (the bull that rises from the sea before Hippolytus; no god is named)"
+  - how: "Looked for and not found: a feast, a temple or an altar of Neptune. The poem stops at the end of June, so a feast in another month cannot be in it"
+  - how: "The page heads, the headings with the dates and the critical notes are the editor's; no statement rests on them"
+coverage: full
+unread: ""
+
+passages:
+  - id: b1-525
+    passage: "1.525–526"
+    volume: fasti-1
+    pages: [73]
+    topics: [names, other]
+    says: >-
+      Carmentis foretells the fall of Troy and calls the city Neptunian
+      Pergamum.
+    quotes:
+      - text: "consume Neptunian Pergamum"
+        page: 73
+    names: [Neptunian]
+    note: >-
+      The page does not say why Troy is called Neptune's.
+  - id: b3-199
+    passage: "3.199–200"
+    volume: fasti-1
+    pages: [165]
+    topics: [festivals, myth]
+    story: sabine-women
+    says: >-
+      Romulus prepared a feast for Consus on the day when the Romans
+      carried off wives from their neighbours. The story is to be told
+      when the poem reaches the rites of Consus.
+    quotes:
+      - text: "Romulus prepared a feast for Consus. The rest that happened on that day Consus will tell thee, when thou shalt come to sing of his rites"
+        page: 165
+    names: [Consus, Romulus]
+    note: >-
+      Mars speaks. Neptune is not named: Livy (1.9.6) gives the same games
+      to "the equestrian Neptune" and calls them Consualia; Ovid gives
+      them to Consus. The six books do not come to the rites of Consus.
+  - id: b3-873
+    passage: "3.873–874"
+    volume: fasti-1
+    pages: [213]
+    topics: [consorts, myth]
+    story: phrixus-and-helle
+    says: >-
+      Phrixus weeps for his sister, who has fallen from the ram into the
+      sea. He does not know that she has become the wife of the blue
+      god.
+    quotes:
+      - text: "wotting not that she was wedded to the blue god"
+        page: 213
+    names: ["the blue god"]
+    note: >-
+      The god is not named; the Latin has "caeruleo ... deo" (3.874).
+      That he is Neptune is not said on the page. The sister is Helle
+      (3.857, scan page 211).
+  - id: b4-173
+    passage: "4.172–174"
+    volume: fasti-1
+    pages: [229]
+    topics: [consorts]
+    says: >-
+      Two of the Pleiades, Alcyone and Celaeno, shared the bed of
+      Neptune.
+    quotes:
+      - text: "Alcyone and fair Celaeno with Neptune"
+        page: 229
+    names: [Neptune, Alcyone, Celaeno]
+    note: >-
+      One of two reasons why only six of the seven stars are seen.
+  - id: b4-599
+    passage: "4.599–600"
+    volume: fasti-1
+    pages: [259]
+    topics: [domains, myth]
+    story: division-of-the-world
+    says: >-
+      Jupiter says that his own kingdom is in the sky, and that another
+      owns the waters and another the void of chaos.
+    quotes:
+      - text: "my royalty is in the sky, another owns the waters, and another the void of chaos"
+        page: 259
+    names: []
+    note: >-
+      Jupiter speaks to Ceres. No name is given; "his brother who reigns
+      in the deep sea" stands at 5.495 (scan page 319). The word
+      "brother" is not in these lines.
+  - id: b5-495
+    passage: "5.495–514"
+    volume: fasti-1
+    pages: [319, 321]
+    topics: [myth, siblings, domains]
+    story: orion
+    says: >-
+      Jupiter, his brother who reigns in the deep sea, and Mercury travel
+      together, and old Hyrieus takes them into his cottage without
+      knowing them. The god of the sea receives the first cup, drinks,
+      and says that Jupiter should be served next. At this name the old
+      man grows pale.
+    quotes:
+      - text: "Jupiter, and his brother who reigns in the deep sea, and Mercury, were journeying together"
+        page: 319
+      - text: "The god of the sea received the first cup"
+        page: 319
+      - text: "At the word Jupiter the old man paled"
+        page: 321
+    names: ["god of the sea", Jupiter, Mercury, Hyrieus]
+    note: >-
+      Neptune is not named. The gods give the childless old man a son,
+      Orion (5.531–536, scan page 321).
+
+silent:
+  - topic: worship
+    how: "No line names a temple, an altar or a priest of Neptune."
+  - topic: symbols
+    how: "No line of the six books names the trident."
+  - topic: children
+    how: "No line names a child of his alone; Orion is made by three gods."

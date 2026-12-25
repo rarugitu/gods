@@ -1,0 +1,285 @@
+god: roman/neptune
+source: aeneid
+harvested: 2026-12-24
+
+search:
+  - how: "node tools/sources/find.ts roman/neptune --source aeneid --content text: 24 hits (all sure), all read in context on their whole English pages; one stands only in an editor's footnote (scan page 315) and was not harvested"
+  - how: "The Latin and English pages without a hit were searched by word (Neptun-, trident, god of the sea, Consus): nothing more on him; the pages on which a passage goes on (1.153–156, 5.809–826) were read whole"
+  - how: "Left out as adding nothing: 2.624–625 and 3.1–3 (Troy is called Neptune's Troy; see the note at 9.144–145), 5.13–14 (Palinurus asks Father Neptune what he is preparing), 5.195 (Neptune grants victory in the ship race) and the later lines that call Messapus his seed"
+  - how: "Every address was set by the stored Latin of the facing page, its lines counted and compared with the margin numbers"
+coverage: full
+unread: ""
+
+passages:
+  - id: b1-124
+    passage: "1.124–156"
+    volume: aeneid-1
+    pages: [277, 279]
+    topics: [myth, domains, siblings]
+    story: wanderings-of-aeneas
+    says: >-
+      Neptune notices the storm that has been let loose on the sea, raises
+      his calm face above the water and sees the fleet of Aeneas
+      scattered. The wiles of Juno do not escape him, her brother. He
+      rebukes the winds for acting without his command, calms the sea,
+      drives off the clouds and brings back the sun. With his trident he
+      lifts the ships from the rock, and he glides over the water in his
+      car. The poet compares him to a respected man who quiets a rioting
+      crowd with his words.
+    quotes:
+      - text: "swifter than liis word he calms the swollen seas, puts to flight the gathered clouds, and brings back the sun"
+        page: 277
+      - text: "the god himself upheaves them with his trident, opens the vast quicksands, allays the flood, and on light wheels glides over the topmost waters"
+        page: 277
+    names: [Neptune, Juno]
+    note: >-
+      "liis" is a misreading of "his" in the stored text. The end of the
+      comparison and the drive over the calm sea (1.153–156) stand on scan
+      page 279, where he is called "the Sire". Cymothoe and Triton help to
+      push the ships free.
+  - id: b1-137
+    passage: "1.137–141"
+    volume: aeneid-1
+    pages: [277]
+    topics: [domains, symbols]
+    says: >-
+      Neptune sends word to Aeolus, king of the winds, that the lordship of
+      the sea and the trident were given by lot to him and not to Aeolus.
+      Aeolus may rule in the prison of the winds.
+    quotes:
+      - text: "Not to him, but to me were given by lot the"
+        page: 277
+      - text: "of the sea and the dread trident"
+        page: 277
+    names: [Neptune, Aeolus]
+    note: >-
+      Neptune speaks to the winds; he is named at 1.125, same page. The
+      word "lordship" between the two quotes is misread in the stored
+      text. The lines do not say who else drew lots.
+  - id: b2-199
+    passage: "2.199–205"
+    volume: aeneid-1
+    pages: [335]
+    topics: [myth, worship]
+    story: laocoon
+    says: >-
+      Laocoon, chosen by lot as priest of Neptune, is slaying a great bull
+      at the altars when a pair of serpents comes over the sea from
+      Tenedos.
+    quotes:
+      - text: "priest of Neptune, as drawn by lot, was slaying a great bull at the wonted altars"
+        page: 335
+    names: [Neptune, Laocoon]
+    note: >-
+      Aeneas tells the story. The serpents kill Laocoon and his two sons
+      and then hide at the feet of Minerva's image (2.212–227, same page);
+      the lines do not say that Neptune sent them.
+  - id: b2-608
+    passage: "2.608–612"
+    volume: aeneid-1
+    pages: [361]
+    topics: [myth, symbols]
+    story: fall-of-troy
+    says: >-
+      While Troy falls, Neptune shakes the walls and the foundations, which
+      he has heaved up with his great trident, and uproots the whole city.
+    quotes:
+      - text: "Neptune shakes the walls and foundations that his mighty trident hath"
+        page: 361
+      - text: "and uproots all the city from her base"
+        page: 361
+    names: [Neptune]
+    note: >-
+      Venus shows this to Aeneas. Juno, Pallas and Jupiter also work
+      against the city in the next lines.
+  - id: b3-73
+    passage: "3.73–74"
+    volume: aeneid-1
+    pages: [379]
+    topics: [other]
+    says: >-
+      The holy island in the middle of the sea, where Apollo's town stands,
+      is most dear to the mother of the Nereids and to Aegean Neptune.
+    quotes:
+      - text: "mother of the Nereids and Aegean Neptune"
+        page: 379
+    names: ["Aegean Neptune"]
+    note: >-
+      Aeneas speaks. The text does not name the island here; the editor's
+      footnote gives Delos.
+  - id: b3-118
+    passage: "3.118–120"
+    volume: aeneid-1
+    pages: [383]
+    topics: [worship]
+    says: >-
+      Before the Trojans sail for Crete, Anchises sacrifices a bull to
+      Neptune, a bull to Apollo, a black sheep to the storm-god and a white
+      one to the Zephyrs.
+    quotes:
+      - text: "a bull to Neptune, a bull to thee, fair Apollo"
+        page: 383
+    names: [Neptune, Apollo]
+    note: >-
+      Aeneas speaks of his father Anchises (3.102–103, scan page 381).
+  - id: b5-359
+    passage: "5.359–360"
+    volume: aeneid-1
+    pages: [495]
+    topics: [worship]
+    says: >-
+      Aeneas gives as a prize a shield, the work of Didymaon, which Greeks
+      had once taken down from the sacred doorway of Neptune.
+    quotes:
+      - text: "once taken down by Greeks from Neptune's hallowed doorway"
+        page: 495
+    names: [Neptune]
+    note: >-
+      The text does not say where the temple stood.
+  - id: b5-639
+    passage: "5.639–640"
+    volume: aeneid-1
+    pages: [515]
+    topics: [myth, worship]
+    story: fire-of-the-ships-in-sicily
+    says: >-
+      On the shore of Sicily stand four altars to Neptune. The false Beroe
+      calls on the Trojan women to burn the ships and says that the god
+      himself lends them the brands and the courage.
+    quotes:
+      - text: "four altars to Neptune"
+        page: 515
+      - text: "The god himself lends the brands and the resolve"
+        page: 515
+    names: [Neptune]
+    note: >-
+      The speaker is not Beroe but Iris in Beroe's shape, sent by Juno
+      (5.606–620, scan page 513). What is said of Neptune's will is her
+      claim.
+  - id: b5-799
+    passage: "5.799–815"
+    volume: aeneid-1
+    pages: [525, 527]
+    topics: [myth, domains, parents]
+    story: wanderings-of-aeneas
+    says: >-
+      Venus begs Neptune to let the Trojans cross the sea in safety. Saturn's
+      son, lord of the deep, answers that she may trust his realm, from
+      which she was born. He recalls how he caught Aeneas away in a cloud
+      when Aeneas faced Achilles, although he wished to overthrow the walls
+      of perjured Troy, which his own hands had built. The fleet will arrive
+      safely, but one man will be lost at sea: one life for many.
+    quotes:
+      - text: "Then Saturn's son, lord of the deep sea, spake thus"
+        page: 525
+      - text: "one life shall be given for many"
+        page: 527
+    names: ["Saturn's son", "lord of the deep sea"]
+    note: >-
+      Venus addresses him as Neptune at 5.779–782, scan page 525. The one
+      man is the helmsman Palinurus, whom the god of Sleep throws into the
+      sea (5.838–861, scan page 529).
+  - id: b5-816
+    passage: "5.816–826"
+    volume: aeneid-1
+    pages: [527]
+    topics: [appearance, symbols]
+    says: >-
+      Neptune yokes his wild horses with gold and flies over the water in a
+      sea-blue car. The waves sink and the clouds vanish. With him go
+      whales, the company of Glaucus, Palaemon, the Tritons, the host of
+      Phorcus, and Thetis with other sea maidens.
+    quotes:
+      - text: "over the water's surface lightly he flies in azure car"
+        page: 527
+      - text: "monstrous whales, the aged company of Glaucus, with Ino's son, Palaemon, the swift Tritons, and the whole host of Phorcus"
+        page: 527
+    names: [Sire]
+    note: >-
+      He is only "the Sire" here; the lines follow his answer to Venus.
+  - id: b5-862
+    passage: "5.862–863"
+    volume: aeneid-1
+    pages: [529]
+    topics: [myth]
+    story: wanderings-of-aeneas
+    says: >-
+      After Palinurus has fallen into the sea, the fleet sails on without
+      fear, trusting in the promise of Father Neptune.
+    quotes:
+      - text: "trusting in Father Neptune's promise, glides on unafraid"
+        page: 529
+    names: ["Father Neptune"]
+  - id: b7-21
+    passage: "7.21–24"
+    volume: aeneid-2
+    pages: [17]
+    topics: [myth]
+    story: wanderings-of-aeneas
+    says: >-
+      Neptune fills the sails of the Trojans with good winds and carries
+      them past the shore of Circe, who turns men into beasts.
+    quotes:
+      - text: "Neptune filled their sails with favouring winds, and gave them escape, and bore them past the seething shallows"
+        page: 17
+    names: [Neptune, Circe]
+  - id: b7-691
+    passage: "7.691–694"
+    volume: aeneid-2
+    pages: [63]
+    topics: [children]
+    says: >-
+      Messapus, tamer of horses, is the seed of Neptune. No one may kill him
+      with fire or steel. He leads his people to war on the side of Turnus.
+    quotes:
+      - text: "Messapus, tamer of horses, the seed of Neptune, whom none may lay low with fire or steel"
+        page: 63
+    names: [Messapus, Neptune]
+    note: >-
+      Among his people are the men of Fescennium, the Falisci and those of
+      Soracte (7.695–697, same page). He is called Neptune's seed again at
+      9.523 (scan page 161), 10.353 (scan page 207) and 12.128 (scan page
+      319).
+  - id: b8-698
+    passage: "8.695–700"
+    volume: aeneid-2
+    pages: [121]
+    topics: [other]
+    says: >-
+      On the shield of Aeneas the battle of Actium is shown. The sea,
+      Neptune's fields, is red with slaughter, and the monstrous gods of
+      Egypt hold their weapons against Neptune, Venus and Minerva.
+    quotes:
+      - text: "Neptune’s fields redden with fresh slaughter"
+        page: 121
+      - text: "barking Anubis wield weapons against Neptune and Venus and against Minerva"
+        page: 121
+    names: [Neptune, Venus, Minerva]
+    note: >-
+      The battle is named Actium at 8.675, scan page 119.
+  - id: b9-144
+    passage: "9.144–145"
+    volume: aeneid-2
+    pages: [135]
+    topics: [myth]
+    story: laomedon
+    says: >-
+      Turnus reminds his men that the battlements of Troy, made by the hand
+      of Neptune, sank in flames.
+    quotes:
+      - text: "the work of Neptune’s hand, sink in flames"
+        page: 135
+    names: [Neptune]
+    note: >-
+      Turnus speaks. Neptune himself says that he built the walls
+      (5.810–811, scan page 527). Neither place tells why he built them;
+      "perjured" Troy is all that points to a broken oath, and Laomedon is
+      not named.
+
+silent:
+  - topic: festivals
+    how: "No hit names a feast day of Neptune, and the word search for Consus found nothing."
+  - topic: consorts
+    how: "No hit names a wife. Thetis and other sea maidens are only in his train (5.825–826)."
+  - topic: birth
+    how: "No hit tells of his birth; he is Saturn's son at 5.799."

@@ -634,6 +634,26 @@ relatives:
       verdict: supported
       date: 2026-12-24
       fingerprint: sha256:0ce22e1bff6451f7
+  - id: child-vulcan
+    kind: child
+    name:
+      en: Vulcan
+      pl: Wulkan
+    ref: vulcan
+    cites:
+      - source: edition-notes
+        work: metamorphoses-2
+        passage: p. 464
+        volume: metamorphoses-2
+        pages:
+          - 474
+        quotes:
+          - text: luppiter, the son of Saturn and Rhea (see Saturnius)
+          - text: wife, who is also his sister, is Juno, and his sons by her are Vulcan and Mars
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:32862024975b9a4a
   - id: child-bacchus
     kind: child
     name:
@@ -847,8 +867,8 @@ myths:
         text:
           en:
             "In Virgil's *Aeneid*, [[venus|Venus]] reminds her father Jupiter of a promise: the Romans will
-            arise from the people of fallen Troy."
-          pl: "W *Eneidzie* Wergiliusza [[venus|Wenus]] przypomina swemu ojcu Jowiszowi obietnicę: Rzymianie będą się wywodzić z ludu upadłej Troi."
+            arise from the people of fallen [[glossary:troy|Troy]]."
+          pl: "W *Eneidzie* Wergiliusza [[venus|Wenus]] przypomina swemu ojcu Jowiszowi obietnicę: Rzymianie będą się wywodzić z ludu upadłej [[glossary:troy|Troi]]."
         cites:
           - source: aeneid
             passage: 1.223–239
@@ -866,7 +886,7 @@ myths:
         check:
           verdict: supported
           date: 2026-12-24
-          fingerprint: sha256:ff30e9b4fb0ff706
+          fingerprint: sha256:7f7bfab36ecea37e
       - id: empire-2
         text:
           en: He answers that he has given the Romans power without limit or end.
@@ -998,10 +1018,8 @@ myths:
           fingerprint: sha256:f29af16e4e23451b
       - id: stayer-2
         text:
-          en:
-            Romulus, the city's founder, begs Jupiter to stop the flight and vows a temple to him as the
-            Stayer.
-          pl: Romulus, założyciel miasta, błaga Jowisza o powstrzymanie ucieczki i ślubuje mu świątynię jako Powstrzymującemu.
+          en: "[[glossary:romulus|Romulus]], the city's founder, begs Jupiter to stop the flight and vows a temple to him as the Stayer."
+          pl: "[[glossary:romulus|Romulus]], założyciel miasta, błaga Jowisza o powstrzymanie ucieczki i ślubuje mu świątynię jako Powstrzymującemu."
         cites:
           - source: livy
             work: history
@@ -1017,7 +1035,7 @@ myths:
         check:
           verdict: supported
           date: 2026-12-24
-          fingerprint: sha256:4e6503c63f7e4471
+          fingerprint: sha256:d8c4a33618faa4a8
         flags:
           - note: "The byname. Livy’s Latin calls the god Stator, and Polish books usually keep „Jowisz Stator”. The English page gives the meaning, “the Stayer”, as Foster does. „Jowisz Stator” or a Polish word?"
             by: translator
@@ -1622,17 +1640,17 @@ flags:
 checked:
   en:
     date: 2026-12-24
-    fingerprint: sha256:08b3bc07ad0a58fc22d0e50f3bfdc20e7efdf13926823f71e2deb094a8b9697b
+    fingerprint: sha256:6b722c2d2c308ce90bc31e41a6dfd2803fd29aabf9c2d5dded7f878b70fce40f
   pl:
     date: 2026-12-24
-    fingerprint: sha256:d6169d689fbb54f21fc65e91a05f02688688b4d419e57d85fe2e60ec40220934
-    of: sha256:e909eb66b81ee3c9a19d21c4d77fd6d1101509df3b6a50c4d685e3bd03db6d59
+    fingerprint: sha256:991115e3bd064ec9d6aa1fa5bdab293c75b7efe5e280bf3931c7794d6d87705c
+    of: sha256:97095055681a7fef6fd4dea3af5734c0dbd80a42667c8960c7b2f1a48cece3f9
 approvals:
   en:
     by: checks
     date: 2026-12-24
-    fingerprint: sha256:08b3bc07ad0a58fc22d0e50f3bfdc20e7efdf13926823f71e2deb094a8b9697b
+    fingerprint: sha256:6b722c2d2c308ce90bc31e41a6dfd2803fd29aabf9c2d5dded7f878b70fce40f
   pl:
     by: checks
     date: 2026-12-24
-    fingerprint: sha256:d6169d689fbb54f21fc65e91a05f02688688b4d419e57d85fe2e60ec40220934
+    fingerprint: sha256:991115e3bd064ec9d6aa1fa5bdab293c75b7efe5e280bf3931c7794d6d87705c

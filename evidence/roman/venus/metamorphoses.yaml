@@ -1,0 +1,498 @@
+god: roman/venus
+source: metamorphoses
+harvested: 2026-12-24
+
+search:
+  - how: "node tools/sources/find.ts roman/venus --source metamorphoses --content text: 49 hits (46 sure, 3 to read), all read in context; the pages of the kept passages were read whole. The flagged hits are not the goddess: a hound (3.220), the Cyprian land (10.645), a footnote on \"Idalian\" (14.694)"
+  - how: "The Latin side of every opening was searched for Venus and its cases, Cytherea, Cythereius, Erycina, Paphius and Cyprius, the English side for goddess, dove, swan, myrtle, Paphos and Cyprus"
+  - how: "A selection for a short Roman page. Read and left out: 4.190–192 (she takes vengeance on the Sun with a love), 4.288–291 (a son of hers and Mercury, reared on Ida; the fountain of Salmacis), 5.331 (a fish in Egypt, in the song of a Pierid), 7.802, 9.424–425 (she asks for the youth of Anchises), 9.482, 9.796 (at the wedding of Iphis with Juno and Hymen), 13.759, 14.27 (offended by the Sun), 14.477–495 (she pursues Diomede for her old wound), 14.572–573 (she sees the victory of her son over Turnus), 14.634, 14.693–694 (the Idalian goddess hates the hard of heart), 14.760–761 (a temple of the Gazing Venus at Salamis), 15.807–819 (Jupiter tells her that Caesar's time is up and that he will be a god)"
+  - how: "Pages without a hit were searched only, not read for this file. The editor's footnotes and index were not harvested (rule 6)"
+coverage: full
+unread: ""
+
+passages:
+  - id: b1-463
+    passage: "1.463–465"
+    volume: metamorphoses-1
+    pages: [55]
+    topics: [children]
+    says: "The son of Venus answers Apollo that his own dart shall pierce him."
+    quotes:
+      - text: "Thy dart may pierce all things else, Apollo, but mine shall pierce thee"
+        page: 55
+    names: [Venus, Apollo]
+    note: >-
+      "Venus' son" is Cupid: "the malicious wrath of Cupid",
+      1.453 (same page).
+  - id: b3-132
+    passage: "3.132–133"
+    volume: metamorphoses-1
+    pages: [153]
+    topics: [children]
+    says: "Cadmus has Mars and Venus as the parents of his bride."
+    quotes:
+      - text: "hast obtained Mars and Venus, too, as parents of thy bride"
+        page: 153
+    names: [Mars, Venus, Cadmus]
+    note: >-
+      The poet speaks to Cadmus. The bride is not named here. Ino,
+      daughter of Cadmus, is the granddaughter of Venus at 4.531 (scan
+      page 235).
+  - id: b4-171
+    passage: "4.171–189"
+    volume: metamorphoses-1
+    pages: [211]
+    topics: [myth, consorts]
+    story: ares-and-aphrodite
+    says: >-
+      The Sun sees the adultery of Venus with Mars and tells her
+      husband Vulcan. Vulcan catches the two in a net of fine bronze
+      links and calls the gods, who laugh.
+    quotes:
+      - text: "he revealed her sin to the goddess' husband, Vulcan, Juno's son"
+        page: 211
+      - text: "they were both caught and held fast in each other's arms"
+        page: 211
+    names: [Mars, Venus, Vulcan, Juno, Sun]
+    note: "Told by Leuconoë, one of the daughters of Minyas."
+  - id: b4-531
+    passage: "4.531–542"
+    volume: metamorphoses-1
+    pages: [235, 237]
+    topics: [myth, birth, names]
+    story: athamas-and-ino
+    says: >-
+      Venus pities her granddaughter Ino, who has leaped into the sea
+      with her child, and asks Neptune, her uncle, to take them among
+      the gods of the sea. The sea owes her a favour: she was once
+      foam in its depths, and her Greek name comes from this. Neptune
+      grants it.
+    quotes:
+      - text: "But Venus, pitying the undeserved sufferings of her granddaughter"
+        page: 235
+      - text: "in its sacred depths my being sprang once from foam, and in the Greek tongue I have a name from this"
+        page: 237
+    names: [Venus, Neptune, Ino, Palaemon, Leucothoé]
+    note: >-
+      The second quote is said by Venus. The Greek name itself is not
+      printed. Birth from foam stands beside "her father" Jupiter at
+      14.585–595 (scan pages 351, 353).
+  - id: b5-363
+    passage: "5.363–384"
+    volume: metamorphoses-1
+    pages: [283, 285]
+    topics: [myth, names, domains, children]
+    story: abduction-of-persephone
+    says: >-
+      From her mountain in Sicily Venus Erycina sees Dis. She asks
+      Cupid, her winged son and the source of all her power, to shoot
+      him: they rule the gods, Jove himself and the sea, so why not
+      the underworld? Pallas and Diana have already turned from her,
+      and the daughter of Ceres means to do the same. Cupid strikes
+      Dis through the heart.
+    quotes:
+      - text: "Then Venus Erycina saw him wandering to and fro, as she was seated on her sacred mountain"
+        page: 283
+      - text: "Why do you not extend your mother’s empire and your own"
+        page: 285
+      - text: "with his barbed arrow smote Dis through the heart"
+        page: 285
+    names: ["Venus Erycina", Cupid, Jove, Tartarus, Pallas, Diana, Ceres, Dis]
+    note: >-
+      From the song of the Muse Calliope; the second quote is said by
+      Venus. The story goes on in
+      evidence/roman/ceres/metamorphoses.yaml.
+  - id: b10-228
+    passage: "10.228–242"
+    volume: metamorphoses-2
+    pages: [91]
+    topics: [myth]
+    story: propoetides
+    says: >-
+      In Amathus on Cyprus the horned Cerastae kill their guests at
+      the altar of Jove. Venus, offended, changes them into bulls. The
+      Propoetides deny that she is a goddess; in her anger she makes
+      them the first women to sell their bodies, and then, as they
+      lose all shame, they turn to stone.
+    quotes:
+      - text: "so she changes their big bodies into savage bulls"
+        page: 91
+      - text: "the foul Propoetides dared to deny the divinity of Venus"
+        page: 91
+      - text: "through the wrath of the goddess they are said to have been the first to prostitute their bodies and their fame"
+        page: 91
+    names: [Venus, Propoetides, Amathus, Cerastae, Jove]
+    note: "Sung by Orpheus. It leads to the story of Pygmalion."
+  - id: b10-243
+    passage: "10.243–269"
+    volume: metamorphoses-2
+    pages: [91, 93]
+    topics: [myth]
+    story: pygmalion
+    says: >-
+      Pygmalion, disgusted by the Propoetides, lives without a wife.
+      He carves a woman of ivory, more beautiful than any ever born,
+      and falls in love with his work. He kisses it, speaks to it,
+      brings it gifts, dresses it and lays it on a couch.
+    quotes:
+      - text: "with wondrous art he successfully carves a figure out of snowy ivory"
+        page: 93
+      - text: "with his own work he falls in love"
+        page: 93
+    names: [Pygmalion]
+    note: "Sung by Orpheus. The ivory woman has no name in the poem."
+  - id: b10-270
+    passage: "10.270–279"
+    volume: metamorphoses-2
+    pages: [93, 95]
+    topics: [myth, festivals, worship]
+    story: pygmalion
+    says: >-
+      On the feast of Venus, kept by all Cyprus, white heifers with
+      gilded horns are killed and incense burns. Pygmalion prays at
+      the altar for a wife like his ivory maid; he does not dare to
+      ask for the maid herself. Golden Venus, present at her feast,
+      understands, and the flame leaps up three times.
+    quotes:
+      - text: "now the festal day of Venus had come, which all Cyprus thronged to celebrate"
+        page: 93
+      - text: "golden Venus (for she herself was present at her feast) knew what that prayer meant"
+        page: 95
+      - text: "thrice did the flame burn brightly and leap high in air"
+        page: 95
+    names: [Venus, Cyprus, Pygmalion]
+    note: >-
+      Sung by Orpheus. The feast is one of Cyprus, not of Rome; it has
+      no name and no date.
+  - id: b10-280
+    passage: "10.280–297"
+    volume: metamorphoses-2
+    pages: [95]
+    topics: [myth]
+    story: pygmalion
+    says: >-
+      At home he kisses the statue, and it is warm; the ivory grows
+      soft like wax under his hands and is living flesh. He thanks
+      Venus. The girl feels his kisses, blushes and looks up. The
+      goddess comes to the wedding she has made. Their daughter is
+      Paphos, from whom the island has its name.
+    quotes:
+      - text: "The ivory grew soft to his touch"
+        page: 95
+      - text: "Then did the Paphian hero pour out copious thanks to Venus"
+        page: 95
+      - text: "The goddess graced with her presence the marriage she had made"
+        page: 95
+    names: [Venus, Paphos]
+    note: "Sung by Orpheus."
+  - id: b10-524
+    passage: "10.524–541"
+    volume: metamorphoses-2
+    pages: [111, 113]
+    topics: [myth]
+    story: adonis
+    says: >-
+      Cupid, kissing his mother, grazes her breast by accident with an
+      arrow. She falls in love with the mortal Adonis and forgets
+      Cythera, Paphos, Cnidos, Amathus and even heaven. With her dress
+      tucked up like Diana she hunts with him over hills and through
+      woods, but only harmless animals, never boars, wolves, bears or
+      lions.
+    quotes:
+      - text: "smitten with the beauty of a mortal, she cares no more for the borders of Cythera"
+        page: 111
+      - text: "She stays away even from the skies; Adonis is preferred to heaven"
+        page: 113
+      - text: "with her garments girt up to her knees after the manner of Diana"
+        page: 113
+    names: [Venus, Cythera, Paphos, Cnidos, Amathus, Adonis, Diana]
+    note: >-
+      Sung by Orpheus. Adonis is the son of Myrrha by her own father
+      Cinyras and was born from the tree into which she was changed
+      (10.503–514, scan page 111; "son of his sister and his
+      grandfather", 10.520–521).
+  - id: b10-542
+    passage: "10.542–559"
+    volume: metamorphoses-2
+    pages: [113]
+    topics: [myth]
+    story: adonis
+    says: >-
+      She warns Adonis: be brave against animals that flee, but do not
+      provoke those that nature has armed; youth and beauty, which
+      moved Venus, do not move lions and boars. She lies down with him
+      in the shade of a poplar and tells him why she hates these
+      beasts.
+    quotes:
+      - text: "against bold creatures boldness is not safe"
+        page: 113
+      - text: "Neither youth nor beauty, nor the things which have moved Venus, move lions and bristling boars"
+        page: 113
+    names: [Adonis, Venus]
+    note: "Venus speaks to Adonis in both quotes. Sung by Orpheus."
+  - id: b10-560
+    passage: "10.560–572"
+    volume: metamorphoses-2
+    pages: [115]
+    topics: [myth]
+    story: atalanta
+    says: >-
+      Venus tells Adonis of Atalanta, the fastest of runners. An
+      oracle warned her against a husband. She lives unmarried in the
+      woods and tells her suitors that she will marry only the man who
+      beats her in a race; the losers must die.
+    quotes:
+      - text: "Contest the race with me. Wife and couch shall be given as prize unto the swift, but death shall be the reward of those who lag behind"
+        page: 115
+    names: [Atalanta]
+    note: >-
+      Venus speaks; the quote is said by Atalanta in her story. The
+      daughter of Schoeneus (10.609, scan page 117).
+  - id: b10-638
+    passage: "10.638–680"
+    volume: metamorphoses-2
+    pages: [119, 121, 123]
+    topics: [myth, worship, symbols]
+    story: atalanta
+    says: >-
+      Hippomenes, great-grandson of Neptune, calls on Cytherea before
+      the race. She is moved. From a tree with golden leaves in her
+      field of Tamasus on Cyprus she brings three golden apples, and,
+      seen by him alone, teaches him their use. In the race he throws
+      them one by one. Atalanta turns aside to pick them up; at the
+      third Venus makes her take it and makes it heavier. Atalanta is
+      beaten, and Hippomenes leads away his prize.
+    quotes:
+      - text: "may Cytherea"
+        page: 119
+      - text: "I chanced to have in my hand three golden apples which I had plucked"
+        page: 121
+      - text: "I forced her to take it up, and added weight to the fruit she carried"
+        page: 123
+    names: [Hippomenes, Cytherea, Tamasus, Megareus, Schoeneus, Neptune]
+    note: >-
+      Venus speaks to Adonis. The field was given to her by the people
+      of old, to enrich her temples (10.644–647, scan page 121).
+  - id: b10-681
+    passage: "10.681–707"
+    volume: metamorphoses-2
+    pages: [123, 125]
+    topics: [myth]
+    story: atalanta
+    says: >-
+      Hippomenes gives the goddess neither thanks nor incense. Angry,
+      she fills him with desire as the two rest beside a temple of the
+      Mother of the gods, and he defiles the holy place. The Mother
+      turns them into lions that draw the car of Cybele. Venus begs
+      Adonis to keep away from such beasts.
+    quotes:
+      - text: "forgetful of my services, he neither thanked nor offered incense to me"
+        page: 123
+      - text: "now as lions, to others terrible, with tamed mouths they champed the bits of Cybele"
+        page: 125
+    names: [Adonis, Echion, Hippomenes, Cybele]
+    note: "Venus speaks to Adonis."
+  - id: b10-708
+    passage: "10.708–716"
+    volume: metamorphoses-2
+    pages: [125]
+    topics: [myth, symbols]
+    story: adonis
+    says: >-
+      Venus drives away through the air behind her swans. The courage
+      of Adonis will not hear advice. His hounds rouse a wild boar; he
+      wounds it, and it sinks its tusks deep into his groin and lays
+      him dying on the sand.
+    quotes:
+      - text: "through the air, drawn by her swans, she took her way"
+        page: 125
+      - text: "deep in the groin he sank his long"
+        page: 125
+    names: [Cinyras]
+    note: >-
+      Adonis is "the young grandson of Cinyras" in the translation; the
+      Latin has "iuvenis Cinyreius" (10.712, scan page 124). His name
+      stands at 10.725 (scan page 127). Sung by Orpheus.
+  - id: b10-717
+    passage: "10.717–739"
+    volume: metamorphoses-2
+    pages: [125, 127]
+    topics: [myth, symbols, festivals]
+    story: adonis
+    says: >-
+      Cytherea hears his groans in the air, turns her white swans, and
+      finds him lifeless in his blood. She tears her dress and hair,
+      reproaches the fates and promises that each year his death will
+      be shown again in memory of her grief. She sprinkles his blood
+      with nectar, and within an hour a blood-red flower springs up,
+      short-lived, named after the winds that shake it off.
+    quotes:
+      - text: "Borne through the middle air by flying swans on her light car"
+        page: 125
+      - text: "each passing year in memory of your death shall give an imitation of my grief"
+        page: 127
+      - text: "But your blood shall be changed to a flower"
+        page: 127
+    names: [Cytherea, Cyprus, Adonis, Persephone, Cinyras]
+    note: >-
+      The second and third quotes are said by Venus. The flower is not
+      named in the lines; Miller's footnote says the anemone. Sung by
+      Orpheus.
+  - id: b13-624
+    passage: "13.624–627"
+    volume: metamorphoses-2
+    pages: [283]
+    topics: [children]
+    says: >-
+      The fates do not let the hope of Troy die with its walls: the
+      hero who is the son of Cytherea carries away the holy images and
+      his father on his shoulders, and takes his son Ascanius.
+    quotes:
+      - text: "of Cytherea bore away upon his shoulders her sacred images and, another sacred thing, his father, a venerable burden"
+        page: 283
+    names: [Troy, Cytherea, Ascanius]
+    note: >-
+      The hero is Aeneas: named in the footnote and at 13.665 (scan
+      page 285); he is "son of Venus ... Aeneas" at 14.246–247 (scan
+      page 327). "Her sacred images" are Troy's. The quote is cut
+      before "of" because a footnote mark stands after "son".
+  - id: b14-585
+    passage: "14.584–595"
+    volume: metamorphoses-2
+    pages: [351, 353]
+    topics: [myth, parents, children]
+    story: deification-of-aeneas
+    says: >-
+      Aeneas is ripe for heaven. Venus has gone round among the gods.
+      She puts her arms around her father's neck and asks a godhead,
+      however small, for her Aeneas, his grandson. The gods agree,
+      even Jove's queen, and Father Jove grants it.
+    quotes:
+      - text: "Venus had approached the heavenly gods and, throwing her arms around her father’s"
+        page: 351
+      - text: "To my Aeneas, who is thy grandson and of our blood, grant, O most excellent, some divinity, however small"
+        page: 353
+    names: [Cytherea, Venus, Aeneas, Jove]
+    note: "The second quote is said by Venus to Jupiter."
+  - id: b14-596
+    passage: "14.596–608"
+    volume: metamorphoses-2
+    pages: [353]
+    topics: [myth, symbols]
+    story: deification-of-aeneas
+    says: >-
+      Drawn by her doves through the air Venus comes to the coast of
+      Laurentum and bids the river Numicius wash away all that is
+      mortal in Aeneas. She anoints him with divine perfume, touches
+      his lips with ambrosia and nectar and makes him a god. The
+      people of Rome call him Indiges and honour him with a temple and
+      sacrifices.
+    quotes:
+      - text: "borne aloft through the yielding air by her harnessed doves"
+        page: 353
+      - text: "She bade the river-god wash away from Aeneas all his mortal part"
+        page: 353
+      - text: "so made him a god, whom the Roman populace styled Indiges and honoured with temple and with sacrifice"
+        page: 353
+    names: [Venus, Laurentian, Numicius, Aeneas, Indiges]
+    note: "The poet speaks. Told of Rome."
+  - id: b14-783
+    passage: "14.783–799"
+    volume: metamorphoses-2
+    pages: [367]
+    topics: [myth]
+    story: janus-and-the-sabines
+    says: >-
+      Juno has unbarred a gate of Rome to the Sabines. Venus alone
+      notices it. She may not undo what a god has done, so she asks
+      the nymphs who live beside the fane of Janus for help. They heat
+      their cold spring with sulphur and pitch, and the hot water
+      closes the way until the Romans have armed.
+    quotes:
+      - text: "Venus alone perceived that the gate's bars had fallen, and would have closed it"
+        page: 367
+      - text: "Venus asked aid of these, nor did the nymphs refuse the goddess her just request"
+        page: 367
+    names: [Juno, Venus, Janus, Ausonian, Sabines]
+    note: "The poet speaks. Told of Rome, under Romulus."
+  - id: b15-385
+    passage: "15.385–386"
+    volume: metamorphoses-2
+    pages: [403]
+    topics: [symbols]
+    says: "Doves are the birds of Cytherea, as the peacock is Juno's and the eagle Jove's."
+    quotes:
+      - text: "Cytherea’s doves"
+        page: 403
+    names: [Juno, Jove, Cytherea]
+    note: >-
+      Pythagoras speaks. The page has "Juno's bird, which wears starry
+      spots on its tail" and "the weapon-bearing bird of Jove", without
+      the words peacock and eagle. At 13.673–674 Anius calls white doves
+      the birds of Anchises' consort, who is not named (scan page
+      287).
+  - id: b15-760
+    passage: "15.760–778"
+    volume: metamorphoses-2
+    pages: [429]
+    topics: [myth, children]
+    story: deification-of-caesar
+    says: >-
+      So that his son should not be born of mortal seed, Caesar had to
+      become a god. The golden mother of Aeneas sees the plot against
+      her high priest, grows pale and goes from god to god: his life
+      is all that is left to her from Dardanian Iulus. She recalls the
+      spear of Diomede, the fall of Troy, the wanderings of her son
+      and the war with Turnus, and begs them to prevent the crime.
+    quotes:
+      - text: "Caesar must needs be made a god"
+        page: 429
+      - text: "that life is sought which alone remains to me from Dardanian Iülus"
+        page: 429
+    names: [Aeneas, Caesar, Iülus, Diomede, Troy, Turnus, Juno, Vesta]
+    note: >-
+      The second quote is said by Venus. She is "the golden mother of
+      Aeneas" in the lines; her name stands at 15.779 in the Latin
+      (scan page 430) and at 15.844 (scan page 435). Told of Rome.
+  - id: b15-779
+    passage: "15.779–806"
+    volume: metamorphoses-2
+    pages: [431]
+    topics: [myth]
+    story: deification-of-caesar
+    says: >-
+      The gods cannot break the decrees of the fates, but send signs.
+      When swords are carried into the senate house, Cytherea beats
+      her breast and tries to hide Caesar in the cloud in which she
+      once saved Paris from the son of Atreus and Aeneas from Diomede.
+    quotes:
+      - text: "Then indeed did Cytherea smite on her breast with both her hands and strive to hide her Caesar in a cloud"
+        page: 431
+    names: [Cytherea, Caesar, Paris, Atrides, Aeneas, Diomede]
+    note: >-
+      Jupiter stops her and foretells the future (15.807–842, scan
+      pages 431, 433, 435; see
+      evidence/roman/jupiter/metamorphoses.yaml).
+  - id: b15-843
+    passage: "15.843–851"
+    volume: metamorphoses-2
+    pages: [435]
+    topics: [myth]
+    story: deification-of-caesar
+    says: >-
+      Unseen by all, kindly Venus stands in the senate house, takes up
+      the soul of her Caesar from his body and carries it to the stars.
+      It glows and burns; she lets it go from her bosom, and it rises
+      higher than the moon with a long fiery trail and shines as a
+      star.
+    quotes:
+      - text: "caught up the passing soul of her Caesar from his body"
+        page: 435
+      - text: "leaving behind it a long fiery train, gleamed as a star"
+        page: 435
+    names: [Venus, Caesar]
+    note: "The poet speaks. Told of Rome."
+
+silent:
+  - topic: siblings
+    how: "No hit names a brother or a sister of hers as such."

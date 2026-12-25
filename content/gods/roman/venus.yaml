@@ -1,0 +1,1047 @@
+# Venus. Approved by the checks in both languages, 2026-12-24.
+id: venus
+pantheon: roman
+type: god
+name:
+  en: Venus
+  pl: "Wenus"
+original:
+  text: Venus
+  lang: la
+otherNames:
+  - text: Cytherea
+    lang: en
+  - text: Wenera
+    lang: pl
+domains:
+  - domain: love
+    cites:
+      - source: aeneid
+        passage: 8.370–373
+        volume: aeneid-2
+        pages: [97]
+        quotes:
+          - text: "But Venus, her mother’s heart dismayed by no idle fear"
+          - text: "breathing into her words divine love"
+      - source: fasti
+        passage: 4.90–98
+        volume: fasti-1
+        pages: [223]
+        quotes:
+          - text: "Venus claims the month"
+          - text: "taught them to pair each with his mate"
+      - source: smith
+        passage: Venus
+        volume: smith-3
+        pages: [1251]
+        quotes:
+          - text: "VENUS, the goddess of love among the Ro-mans"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:5a372716f17f0223
+    flags:
+      - note: "The quote “Venus claims the month” is line 4.90, outside the cited 4.91–98, and it alone names the goddess. The other two citations carry the domain. Recommended: 4.90–98."
+        by: checker
+        date: 2026-12-24
+        status: resolved
+        answer: "4.90–98: the address is widened (standing rule of the owner, 2026-12-24)."
+  - domain: beauty
+    cites:
+      - source: fasti
+        passage: 4.155–160
+        volume: fasti-1
+        pages: [227]
+        quotes:
+          - text: "beauty and virtue and good fame are in her keeping"
+          - text: "ordered a temple to be built to Venus"
+      - source: fasti
+        passage: 4.865–867
+        volume: fasti-1
+        pages: [277]
+        quotes:
+          - text: "celebrate the divinity of Venus"
+          - text: "incense and pray for beauty and popular favour"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:78df29fb39b479c1
+  - domain: fertility
+    cites:
+      - source: fasti
+        passage: 4.90–96
+        volume: fasti-1
+        pages: [223]
+        quotes:
+          - text: "Venus claims the month"
+          - text: "keeps every species in being"
+          - text: "she bestowed on seeds and trees their origins"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:184815987afa0ca6
+symbols:
+  - id: myrtle
+    name: { en: myrtle, pl: mirt }
+    cites:
+      - source: aeneid
+        passage: "5.72"
+        volume: aeneid-1
+        pages: [477]
+        quotes:
+          - text: "he crowns his brows with his mother's myrtle"
+      - source: fasti
+        passage: 4.865–870
+        volume: fasti-1
+        pages: [277]
+        quotes:
+          - text: "celebrate the divinity of Venus"
+          - text: "give to the Queen her own myrtle"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:676a411a75181a04
+  - id: dove
+    name: { en: dove, pl: gołąb }
+    cites:
+      - source: metamorphoses
+        passage: 14.594–597
+        volume: metamorphoses-2
+        pages: [353]
+        quotes:
+          - text: "He spoke, and Venus, rejoicing, gave her father thanks"
+          - text: "the yielding air by her harnessed doves"
+      - source: metamorphoses
+        passage: "15.386"
+        volume: metamorphoses-2
+        pages: [403]
+        quotes:
+          - text: "Cytherea’s doves"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:b26980f583f850a3
+  - id: swan
+    name: { en: swan, pl: łabędź }
+    cites:
+      - source: metamorphoses
+        passage: 10.708–720
+        volume: metamorphoses-2
+        pages: [125]
+        quotes:
+          - text: "drawn by her swans, she took her way"
+          - text: "Borne through the middle air by flying swans on her light car, Cytherea had not yet come to Cyprus"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:75168811e555e38c
+  - id: rose
+    name: { en: rose, pl: róża }
+    cites:
+      - source: fasti
+        passage: 4.129–138
+        volume: fasti-1
+        pages: [225]
+        quotes:
+          - text: "Lovely Venus deserves the lovely season"
+          - text: "now give her the fresh-blown rose"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:0cfc3fd368560f0f
+relatives:
+  - id: parent-jupiter
+    kind: parent
+    name: { en: Jupiter, pl: Jowisz }
+    ref: jupiter
+    cites:
+      - source: aeneid
+        passage: 1.223–256
+        volume: aeneid-1
+        pages: [283, 285]
+        quotes:
+          - text: "Jupiter looked forth upon the sail-winged sea"
+            page: 283
+          - text: "Venus, saddened and her bright eyes brimming with tears, spake to him"
+            page: 283
+          - text: "the Father of men and gods gently kissed his daughter's lips"
+            page: 285
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:92fd7ab26c33f2a5
+  - id: parent-dione
+    kind: parent
+    name: { en: Dione, pl: Dione }
+    cites:
+      - source: aeneid
+        passage: 3.18–20
+        volume: aeneid-1
+        pages: [375]
+        quotes:
+          - text: "my own name fashion the name Aeneadae"
+          - text: "I was offering sacrifice to my mother, Dione's daughter"
+      - source: edition-notes
+        work: metamorphoses-2
+        passage: p. 499
+        volume: metamorphoses-2
+        pages: [509]
+        quotes:
+          - text: "Venus, daughter of Jupiter and Dione"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:90e7f132df88bc86
+  - id: consort-vulcan
+    kind: consort
+    name: { en: Vulcan, pl: Wulkan }
+    ref: vulcan
+    cites:
+      - source: aeneid
+        passage: 8.370–377
+        volume: aeneid-2
+        pages: [97, 99]
+        quotes:
+          - text: "addresses Vulcan, and in her golden nuptial chamber thus begins"
+            page: 97
+          - text: "dearest consort"
+            page: 99
+      - source: edition-notes
+        work: metamorphoses-2
+        passage: p. 499
+        volume: metamorphoses-2
+        pages: [509]
+        quotes:
+          - text: "husband is Vulcan"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:1756d844195773c5
+  - id: consort-mars
+    kind: consort
+    name: { en: Mars, pl: Mars }
+    ref: mars
+    cites:
+      - source: fasti
+        passage: 4.129–130
+        volume: fasti-1
+        pages: [225]
+        quotes:
+          - text: "Lovely Venus deserves the lovely season and is attached, as usual, to her dear Mars"
+      - source: metamorphoses
+        passage: 4.171–172
+        volume: metamorphoses-1
+        pages: [211]
+        quotes:
+          - text: "see the shame of Mars and Venus"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:70091b82a114f76e
+  - id: consort-anchises
+    kind: consort
+    name: { en: Anchises, pl: Anchizes }
+    cites:
+      - source: aeneid
+        passage: 1.617–618
+        volume: aeneid-1
+        pages: [311]
+        quotes:
+          - text: "Art thou that Aeneas, whom gracious Venus btire to Dardanian Anchises"
+      - source: fasti
+        passage: 4.35–37
+        volume: fasti-1
+        pages: [219]
+        quotes:
+          - text: "Next came Anchises, with whom Venus did not disdain to share the name of parent. Of them was born Aeneas"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:08ceb5815607947d
+  - id: consort-adonis
+    kind: consort
+    name: { en: Adonis, pl: Adonis }
+    cites:
+      - source: metamorphoses
+        passage: 10.524–533
+        volume: metamorphoses-2
+        pages: [111, 113]
+        quotes:
+          - text: "now he excites even Venus’ love"
+            page: 111
+          - text: "Adonis is preferred to heaven"
+            page: 113
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:c30840de56fd863e
+  - id: child-aeneas
+    kind: child
+    name: { en: Aeneas, pl: Eneasz }
+    ref: glossary:aeneas
+    cites:
+      - source: aeneid
+        passage: 1.617–618
+        volume: aeneid-1
+        pages: [311]
+        quotes:
+          - text: "Art thou that Aeneas, whom gracious Venus btire to Dardanian Anchises"
+      - source: fasti
+        passage: 4.35–37
+        volume: fasti-1
+        pages: [219]
+        quotes:
+          - text: "Next came Anchises, with whom Venus did not disdain to share the name of parent. Of them was born Aeneas"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:eac1f678590465af
+  - id: child-cupid
+    kind: child
+    name: { en: Cupid, pl: Kupidyn }
+    cites:
+      - source: aeneid
+        passage: 1.657–664
+        volume: aeneid-1
+        pages: [313]
+        quotes:
+          - text: "how Cupid, changed in face and form"
+          - text: "Son, who art alone my strength"
+      - source: edition-notes
+        work: metamorphoses-2
+        passage: p. 499
+        volume: metamorphoses-2
+        pages: [509]
+        quotes:
+          - text: "is the mother of Cupid"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:4e01c7b0c499b222
+  - id: child-harmonia
+    kind: child
+    name: { en: Harmonia, pl: Harmonia }
+    cites:
+      - source: edition-notes
+        work: metamorphoses-2
+        passage: p. 468
+        volume: metamorphoses-2
+        pages: [478]
+        quotes:
+          - text: "Mars (and see Mavors), son of Jupiter and Juno, the god of war"
+          - text: "father by Venus of Har-monia, wife of Cadmus"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:947385d85f31bf54
+  - id: counterpart-aphrodite
+    kind: counterpart
+    name: { en: Aphrodite, pl: Afrodyta }
+    ref: greek/aphrodite
+    cites:
+      - source: smith
+        passage: Venus
+        volume: smith-3
+        pages: [1251]
+        quotes:
+          - text: "her identification with the Greek Aphrodite"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:194b44c7456ea9f5
+
+image: venus-antefix-met
+summary:
+  - id: s1
+    text:
+      en: Venus is the goddess of love and a daughter of [[jupiter|Jupiter]].
+      pl: "Wenus jest boginią miłości i córką [[jupiter|Jowisza]]."
+    cites:
+      - source: aeneid
+        passage: 1.223–256
+        volume: aeneid-1
+        pages: [283, 285]
+        quotes:
+          - text: "Jupiter looked forth upon the sail-winged sea"
+            page: 283
+          - text: "Venus, saddened and her bright eyes brimming with tears, spake to him"
+            page: 283
+          - text: "the Father of men and gods gently kissed his daughter's lips"
+            page: 285
+      - source: fasti
+        passage: 4.90–98
+        volume: fasti-1
+        pages: [223]
+        quotes:
+          - text: "Venus claims the month"
+          - text: "taught them to pair each with his mate"
+      - source: smith
+        passage: Venus
+        volume: smith-3
+        pages: [1251]
+        quotes:
+          - text: "VENUS, the goddess of love among the Ro-mans"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:669bbe43cf83f3d6
+    flags:
+      - note: "The Fasti citation begins one line late: Venus is named at 4.90, not in 4.91–98. Smith carries “goddess of love” by itself. Recommended: 4.90–98."
+        by: checker
+        date: 2026-12-24
+        status: resolved
+        answer: "4.90–98: the address is widened (standing rule of the owner, 2026-12-24)."
+  - id: s2
+    text:
+      en: Ovid writes that beauty, virtue and good fame are in her keeping.
+      pl: "Owidiusz pisze, że piękno, cnota i dobra sława są w jej pieczy."
+    cites:
+      - source: fasti
+        passage: 4.153–160
+        volume: fasti-1
+        pages: [227]
+        quotes:
+          - text: "when Venus was first escorted to her eager spouse"
+          - text: "beauty and virtue and good fame are in her keeping"
+            shown:
+              en:
+                text: "[B]eauty and virtue and good fame are in her keeping"
+              pl:
+                text: "Piękno i cnota, i dobra sława są w jej pieczy"
+                ours: true
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:ec3e3d0785a50632
+  - id: s3
+    text:
+      en: Through her son [[glossary:aeneas|Aeneas]] she is an ancestress of [[glossary:romulus|Romulus]], the founder of Rome.
+      pl: "Przez swojego syna [[glossary:aeneas|Eneasza]] jest przodkinią [[glossary:romulus|Romulusa]], założyciela Rzymu."
+    cites:
+      - source: fasti
+        passage: 4.23–60
+        volume: fasti-1
+        pages: [219, 221]
+        quotes:
+          - text: "the second month should belong to Venus, because he ascertained his descent from her through many generations"
+            page: 219
+          - text: "Next came Anchises, with whom Venus did not disdain to share the name of parent. Of them was born Aeneas"
+            page: 219
+          - text: "gave birth to thee, Quirinus, and thy twin brother Remus"
+            page: 221
+      - source: fasti
+        passage: 2.475–476
+        volume: fasti-1
+        pages: [123]
+        quotes:
+          - text: "dedicated to Quirinus. He who owns this name was Romulus before"
+      - source: livy
+        work: history
+        passage: 1.7.3
+        volume: livy-1
+        pages: [65]
+        quotes:
+          - text: "Thus Romulus acquired sole power, and the city, thus founded, was called by its founder's name"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:f74eb8852b5bad9d
+myths:
+  - id: pygmalion
+    title:
+      en: Pygmalion and the ivory maiden
+      pl: "Pigmalion i dziewczyna z kości słoniowej"
+    claims:
+      - id: pygmalion-1
+        text:
+          en: In Ovid's *Metamorphoses*, the singer Orpheus tells how Pygmalion of Cyprus carves the figure of a woman from ivory.
+          pl: "W *Metamorfozach* Owidiusza pieśniarz Orfeusz opowiada, jak Pigmalion z Cypru rzeźbi z kości słoniowej postać kobiety."
+        cites:
+          - source: metamorphoses
+            passage: 10.243–248
+            volume: metamorphoses-2
+            pages: [91, 93]
+            quotes:
+              - text: "Pygmalion had seen these women"
+                page: 91
+              - text: "art he successfully carves a figure out of snowy ivory"
+                page: 93
+          - source: metamorphoses
+            passage: 11.1–5
+            volume: metamorphoses-2
+            pages: [131]
+            quotes:
+              - text: "with such songs the bard of Thrace"
+              - text: "Orpheus from a hill-top, fitting songs to the music of"
+          - source: edition-notes
+            work: metamorphoses-2
+            passage: p. 488
+            volume: metamorphoses-2
+            pages: [498]
+            quotes:
+              - text: "Pygmalion, a Cyprian, who made a beautiful ivory maiden"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:da83751719a69f82
+      - id: pygmalion-2
+        text:
+          en: It is more beautiful than any living woman, and he falls in love with it.
+          pl: "Jest ona piękniejsza niż jakakolwiek żywa kobieta i rzeźbiarz się w niej zakochuje."
+        cites:
+          - source: metamorphoses
+            passage: 10.247–249
+            volume: metamorphoses-2
+            pages: [93]
+            quotes:
+              - text: "giving it a beauty more perfect than that of any woman ever born"
+              - text: "with his own work he falls in love"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:47708f8c0ac60792
+      - id: pygmalion-3
+        text:
+          en: At the feast of Venus he prays for a wife like his ivory maiden.
+          pl: "W święto Wenus modli się o żonę podobną do swojej dziewczyny z kości słoniowej."
+        cites:
+          - source: metamorphoses
+            passage: 10.270–276
+            volume: metamorphoses-2
+            pages: [93, 95]
+            quotes:
+              - text: "the festal day of Venus had come, which all Cyprus thronged to celebrate"
+                page: 93
+              - text: "one like my ivory maid"
+                page: 95
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:c6de2a18b9b38094
+      - id: pygmalion-4
+        text:
+          en: Venus knows what he means, and as a sign of her favour the flame on her altar leaps up three times.
+          pl: "Wenus wie, co ma on na myśli, i na znak jej przychylności płomień na jej ołtarzu trzykrotnie strzela w górę."
+        cites:
+          - source: metamorphoses
+            passage: 10.273–279
+            volume: metamorphoses-2
+            pages: [93, 95]
+            quotes:
+              - text: "the altars smoked with incense"
+                page: 93
+              - text: "knew what that prayer meant"
+                page: 95
+              - text: "golden Venus"
+                page: 95
+              - text: "thrice did the flame burn brightly and leap high in air."
+                page: 95
+                shown:
+                  en:
+                    text: "[T]hrice did the flame burn brightly and leap high in air."
+          - source: przemiany
+            passage: 10.281–284
+            volume: przemiany-2
+            pages: [334]
+            quotes:
+              - text: "Trzykroć błysła płomieniem życzliwa Bogini."
+                shown:
+                  pl:
+                    text: "Trzykroć błysła płomieniem życzliwa bogini."
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:c45e8cd9b7f54ab8
+        flags:
+          - note: "“The flame” comes from nowhere: the altars are not mentioned. Recommended: “Venus knows what he means, and as a sign of her favour the flame on her altar leaps up three times.”, adding 10.273 to the cited lines."
+            by: checker
+            date: 2026-12-24
+            status: resolved
+            answer: "“The flame on her altar”, with 10.273 cited, as recommended (standing rule of the owner, 2026-12-24)."
+      - id: pygmalion-5
+        text:
+          en: At home he kisses the figure, and under his hands the ivory grows soft and comes to life.
+          pl: "W domu Pigmalion całuje rzeźbę, a pod jego dłońmi kość słoniowa mięknie i ożywa."
+        cites:
+          - source: metamorphoses
+            passage: 10.280–294
+            volume: metamorphoses-2
+            pages: [95]
+            quotes:
+              - text: "When he returned he sought the image of his maid"
+              - text: "The ivory grew soft to his touch"
+              - text: "Yes, it was real flesh!"
+              - text: "she saw the sky and her lover at the same time"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:fba900794014d776
+      - id: pygmalion-6
+        text:
+          en: Venus attends the wedding, and the couple have a daughter, Paphos.
+          pl: "Wenus jest obecna na weselu, a parze rodzi się córka, Pafos."
+        cites:
+          - source: metamorphoses
+            passage: 10.290–297
+            volume: metamorphoses-2
+            pages: [95]
+            quotes:
+              - text: "pour out copious thanks to Venus"
+              - text: "The goddess graced with her presence the marriage she had made"
+              - text: "daughter was born to them, Paphos"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:bb6b7be063abc8a1
+  - id: adonis
+    title:
+      en: Venus and Adonis
+      pl: "Wenus i Adonis"
+    claims:
+      - id: adonis-1
+        text:
+          en: Orpheus also tells how the arrow of her son Cupid grazes Venus by accident, and she falls in love with the mortal Adonis.
+          pl: "Orfeusz opowiada też, jak Wenus zostaje przypadkiem draśnięta strzałą swojego syna Kupidyna i zakochuje się w śmiertelniku Adonisie."
+        cites:
+          - source: metamorphoses
+            passage: 10.524–533
+            volume: metamorphoses-2
+            pages: [111, 113]
+            quotes:
+              - text: "For while the goddess’ son, with quiver on shoulder, was kissing his mother, he chanced unwittingly to graze her breast"
+                page: 111
+              - text: "smitten with the beauty of a mortal"
+                page: 111
+              - text: "Adonis is preferred to heaven"
+                page: 113
+          - source: metamorphoses
+            passage: 11.1–5
+            volume: metamorphoses-2
+            pages: [131]
+            quotes:
+              - text: "with such songs the bard of Thrace"
+              - text: "Orpheus from a hill-top, fitting songs to the music of"
+          - source: edition-notes
+            work: metamorphoses-2
+            passage: p. 499
+            volume: metamorphoses-2
+            pages: [509]
+            quotes:
+              - text: "is the mother of Cupid"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:344470403bef140b
+        flags:
+          - note: "Cupid is not explained at his first mention in the text. Recommended: “Orpheus also tells how the arrow of her son Cupid grazes Venus by accident, and she falls in love with the mortal Adonis.”"
+            by: checker
+            date: 2026-12-24
+            status: resolved
+            answer: "“The arrow of her son Cupid”, as recommended (standing rule of the owner, 2026-12-24)."
+      - id: adonis-2
+        text:
+          en: She stays away from heaven and hunts with him over hills and through woods.
+          pl: "Trzyma się z dala od nieba i poluje z nim na wzgórzach i w lasach."
+        cites:
+          - source: metamorphoses
+            passage: 10.532–539
+            volume: metamorphoses-2
+            pages: [113]
+            quotes:
+              - text: "even from the skies; Adonis is preferred to heaven"
+              - text: "through the woods, over rocky places set with thorns, she ranges"
+              - text: "cheers on the hounds and pursues those creatures which are safe to hunt"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:670398d56c58b0e2
+      - id: adonis-3
+        text:
+          en: She warns him against boars and lions, but he attacks a wild boar and is killed.
+          pl: "Ostrzega go przed dzikami i lwami, ale on atakuje dzika i ginie."
+        cites:
+          - source: metamorphoses
+            passage: 10.542–552
+            volume: metamorphoses-2
+            pages: [113]
+            quotes:
+              - text: "She warns you, too, Adonis, to fear these beasts"
+              - text: "Boars have the force of a lightning stroke in their curving tusks"
+          - source: metamorphoses
+            passage: 10.709–721
+            volume: metamorphoses-2
+            pages: [125]
+            quotes:
+              - text: "roused up a wild boar from his hiding-place"
+              - text: "pierced him with a glancing blow"
+              - text: "she saw him lying lifeless"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:43bc1609d7d59824
+      - id: adonis-4
+        text:
+          en: In memory of him Venus makes a red flower spring up, but the wind soon shakes it down.
+          pl: "Na jego pamiątkę Wenus sprawia, że wyrasta czerwony kwiat, ale wiatr szybko go strąca."
+        cites:
+          - source: metamorphoses
+            passage: 10.717–739
+            volume: metamorphoses-2
+            pages: [125, 127]
+            quotes:
+              - text: "Cytherea had not yet come to Cyprus"
+                page: 125
+              - text: "My grief, Adonis, shall have an enduring monument"
+                page: 127
+              - text: "a flower sprang up of blood-red hue"
+                page: 127
+              - text: "for the winds from which it takes its name"
+                page: 127
+              - text: "off the flower so delicately clinging"
+                page: 127
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:4d5844440f379b64
+  - id: aeneas
+    title:
+      en: The mother of Aeneas
+      pl: "Matka Eneasza"
+    claims:
+      - id: aeneas-1
+        text:
+          en: In Virgil's *Aeneid*, Venus asks her husband [[vulcan|Vulcan]] to forge arms for Aeneas, who is at war in Italy.
+          pl: "W *Eneidzie* Wergiliusza Wenus prosi swojego męża [[vulcan|Wulkana]], by wykuł oręż dla Eneasza, który toczy wojnę w Italii."
+        cites:
+          - source: aeneid
+            passage: 8.370–386
+            volume: aeneid-2
+            pages: [97, 99]
+            quotes:
+              - text: "moved by the threats and stern uprising of the Laurentes, addresses Vulcan"
+                page: 97
+              - text: "many the tears I shed for Aeneas"
+                page: 99
+              - text: "come a suppliant, and ask arms of the deity I revere, a mother for her son"
+                page: 99
+          - source: aeneid
+            passage: 1.263–264
+            volume: aeneid-1
+            pages: [285]
+            quotes:
+              - text: "wage a great war in Italy"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:820c1bc1129f9155
+      - id: aeneas-2
+        text:
+          en: She brings him the finished work herself, with a shield that shows the future triumphs of Rome.
+          pl: "Sama przynosi synowi gotowe dzieło wraz z tarczą, która ukazuje przyszłe triumfy Rzymu."
+        cites:
+          - source: aeneid
+            passage: 8.608–628
+            volume: aeneid-2
+            pages: [113, 115]
+            quotes:
+              - text: "But Venus, lovely goddess, drew nigh, bearing her gifts"
+                page: 113
+              - text: "set up the arms all radiant under an oak before him"
+                page: 115
+              - text: "the shield’s ineffable fabric"
+                page: 115
+              - text: "There the story of Italy and the triumphs of Rome had the Lord of Fire fashioned, not unversed in prophecy"
+                page: 115
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:ccef3805119265e0
+      - id: aeneas-3
+        text:
+          en: In the *Metamorphoses*, she later asks Jupiter to make Aeneas a god, and he consents.
+          pl: "W *Metamorfozach* prosi później Jowisza, by uczynił Eneasza bogiem, a on się zgadza."
+        cites:
+          - source: metamorphoses
+            passage: 14.585–595
+            volume: metamorphoses-2
+            pages: [351, 353]
+            quotes:
+              - text: "Venus had approached the heavenly gods"
+                page: 351
+              - text: "To my Aeneas, who is thy grandson and of our blood, grant, O most excellent, some divinity"
+                page: 353
+              - text: "Father Jove declared"
+                page: 353
+              - text: "Have then, my daughter, what thou dost desire"
+                page: 353
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:29e49c6a369d3ef2
+      - id: aeneas-4
+        text:
+          en: A river washes away his mortal part, and she touches his lips with ambrosia and nectar.
+          pl: "Rzeka zmywa z Eneasza to, co śmiertelne, a Wenus dotyka jego ust ambrozją i nektarem."
+        cites:
+          - source: metamorphoses
+            passage: 14.600–607
+            volume: metamorphoses-2
+            pages: [353]
+            quotes:
+              - text: "The horned god obeyed Venus"
+              - text: "in his waters cleansed and washed quite away whatever was mortal in Aeneas"
+              - text: "with ambrosia and sweet nectar mixed, and so made him a god"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:390efb3709527304
+  - id: shared
+    title:
+      en: Shared myths
+      pl: "Wspólne mity"
+    claims:
+      - id: shared-1
+        text:
+          en: Ovid tells how Vulcan catches Venus and [[mars|Mars]] in a net; it is told on the page of [[greek/aphrodite|Aphrodite]].
+          pl: "Owidiusz opowiada, jak Wulkan chwyta Wenus i [[mars|Marsa]] w sieć; można o tym przeczytać na stronie [[greek/aphrodite|Afrodyty]]."
+        cites:
+          - source: metamorphoses
+            passage: 4.171–187
+            volume: metamorphoses-1
+            pages: [211]
+            quotes:
+              - text: "see the shame of Mars and Venus"
+              - text: "Straightway he fashioned a net of fine links of bronze"
+              - text: "Straight-way Vulcan, the Lemnian, opened wide the ivory doors"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:1600f226cc724916
+      - id: shared-2
+        text:
+          en: Ovid mentions her wound in the [[glossary:troy|Trojan]] war and a Trojan who judged her above two goddesses; both are told on the page of [[greek/aphrodite|Aphrodite]].
+          pl: "Owidiusz wspomina jej ranę z wojny [[glossary:troy|trojańskiej]] i Trojanina, który ocenił ją wyżej niż dwie boginie; o obu sprawach można przeczytać na stronie [[greek/aphrodite|Afrodyty]]."
+        cites:
+          - source: fasti
+            passage: 4.117–122
+            volume: fasti-1
+            pages: [225]
+            quotes:
+              - text: "Venus, O"
+              - text: "bore arms for thy Troy, what time she groaned at the spear wound in her dainty hand"
+              - text: "verdict she defeated two heavenly"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:86e67104ad8ea926
+        flags:
+          - note: "“A Trojan's verdict for her over two goddesses” is hard to understand. Recommended: “Ovid mentions her wound in the [[glossary:troy|Trojan]] war and a Trojan who judged her above two goddesses; both are told on the page of [[greek/aphrodite|Aphrodite]].”"
+            by: checker
+            date: 2026-12-24
+            status: resolved
+            answer: "The recommended sentence stands (standing rule of the owner, 2026-12-24)."
+variants:
+  - id: v-sea
+    of: parent-dione
+    title:
+      en: Born from the sea
+      pl: "Zrodzona z morza"
+    claims:
+      - id: v-sea-1
+        text:
+          en: In the *Aeneid*, Aeneas calls Venus Dione's daughter, but [[neptune|Neptune]] says that she drew her birth from the sea.
+          pl: "W *Eneidzie* Eneasz nazywa Wenus córką Dione, ale [[neptune|Neptun]] mówi, że zrodziła się ona z morza."
+        cites:
+          - source: aeneid
+            passage: 3.18–20
+            volume: aeneid-1
+            pages: [375]
+            quotes:
+              - text: "my own name fashion the name Aeneadae"
+              - text: "I was offering sacrifice to my mother, Dione's daughter"
+          - source: aeneid
+            passage: 5.779–801
+            volume: aeneid-1
+            pages: [525]
+            quotes:
+              - text: "But Venus meanwhile"
+              - text: "speaks thus to Neptune"
+              - text: "Then Saturn's son, lord of the deep sea, spake"
+              - text: "O Cytherean, to put trust in this, my realm, whence thou drawest birth"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:cfa6bc388d8eabef
+      - id: v-sea-2
+        text:
+          en: In the *Metamorphoses*, she says herself that she sprang from the foam of the sea.
+          pl: "W *Metamorfozach* bogini sama mówi, że powstała z morskiej piany."
+        cites:
+          - source: metamorphoses
+            passage: 4.531–538
+            volume: metamorphoses-1
+            pages: [235, 237]
+            quotes:
+              - text: "But Venus, pitying the undeserved sufferings"
+                page: 235
+              - text: "in its sacred depths my being sprang once from foam"
+                page: 237
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:fa2dd4f1c20c4407
+        flags:
+          - note: "“Its foam” points back to the sea of the sentence before, across the name of another book. Recommended: “In the *Metamorphoses*, she says herself that she sprang from the foam of the sea.”"
+            by: checker
+            date: 2026-12-24
+            status: resolved
+            answer: "“From the foam of the sea”, as recommended (standing rule of the owner, 2026-12-24)."
+  - id: v-vinalia
+    of: festivals-2
+    title:
+      en: The Vinalia and Venus
+      pl: "Winalia a Wenus"
+    claims:
+      - id: v-vinalia-1
+        text:
+          en: Smith's *Dictionary* says that the Vinalia was linked with Venus only because its name was misunderstood.
+          pl: "*Słownik* Smitha podaje, że Winalia łączono z Wenus tylko dlatego, że źle rozumiano ich nazwę."
+        cites:
+          - source: smith
+            passage: Venus
+            volume: smith-3
+            pages: [1251]
+            quotes:
+              - text: "were connected with this goddess only by a misinterpretation of the name"
+              - text: "the Vinalia (on the 23d of April and 19th of August)"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:01625b88914dfd88
+        flags:
+          - note: "The title of this variant, “Whose feast was the Vinalia?”, is a question that the sentence does not answer. Recommended title: “The Vinalia and Venus”."
+            by: checker
+            date: 2026-12-24
+            status: resolved
+            answer: "The title is “The Vinalia and Venus”, as recommended (standing rule of the owner, 2026-12-24)."
+sections:
+  - kind: worship
+    claims:
+      - id: worship-1
+        text:
+          en: Ovid writes that when chastity had declined in Rome, she was given a temple as {{la|Verticordia}}, the Changer of the Heart.
+          pl: "Owidiusz pisze, że gdy w Rzymie podupadła czystość obyczajów, wzniesiono jej świątynię jako Odmieniającej Serca, po łacinie {{la|Verticordia}}."
+        cites:
+          - source: fasti
+            passage: 4.157–160
+            volume: fasti-1
+            pages: [227]
+            quotes:
+              - text: "Rome had fallen from a state of chastity, and the ancients consulted the old woman of Cumae"
+              - text: "ordered a temple to be built to Venus"
+              - text: "Venus took the name of Changer of the Heart"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:e9e6969c3234e87c
+      - id: worship-2
+        text:
+          en: Another temple stood by the Colline Gate; in obedience to an oracle, she had been brought to Rome from the hill of Eryx in Sicily.
+          pl: "Inna świątynia stała przy Bramie Kollińskiej; zgodnie z nakazem wyroczni sprowadzono boginię do Rzymu ze wzgórza Eryks na Sycylii."
+        cites:
+          - source: fasti
+            passage: 4.871–876
+            volume: fasti-1
+            pages: [277]
+            quotes:
+              - text: "her temple next the Colline"
+              - text: "takes its name from the Sicilian hill"
+              - text: "and captured thee, too, Eryx, in war"
+              - text: "Venus was transferred"
+              - text: "to Rome in obedience to an oracle"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:1c6198a6673af8e9
+  - kind: festivals
+    claims:
+      - id: festivals-1
+        text:
+          en: In April, her month, women washed her statue, gave it flowers, and bathed under green myrtle.
+          pl: "W kwietniu, jej miesiącu, kobiety obmywały jej posąg, dawały mu kwiaty i kąpały się pod zielonym mirtem."
+        cites:
+          - source: fasti
+            passage: 4.13–14
+            volume: fasti-1
+            pages: [217]
+            quotes:
+              - text: "and thou knowest, Venus, that both the poet and"
+              - text: "the month are thine"
+          - source: fasti
+            passage: 4.85–90
+            volume: fasti-1
+            pages: [223]
+            quotes:
+              - text: "they say that April was named"
+              - text: "Venus claims the month"
+          - source: fasti
+            passage: 4.129–139
+            volume: fasti-1
+            pages: [225]
+            quotes:
+              - text: "Lovely Venus deserves the lovely season"
+              - text: "Duly do ye worship the goddess, ye Latin mothers and brides"
+              - text: "the goddess must be washed from top to toe"
+              - text: "now give her other flowers, now give her the fresh-blown rose"
+              - text: "Ye, too, she herself bids bathe under the green myrtle"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:d1273485d4c1faab
+      - id: festivals-2
+        text:
+          en: At the Vinalia, courtesans brought her incense, myrtle, mint and roses and prayed for beauty.
+          pl: "Podczas Winaliów kurtyzany przynosiły jej kadzidło, mirt, miętę i róże i modliły się o urodę."
+        cites:
+          - source: fasti
+            passage: 4.863–870
+            volume: fasti-1
+            pages: [277]
+            quotes:
+              - text: "the festival of the Vinalia"
+              - text: "Ye common wenches, celebrate the divinity of Venus"
+              - text: "give to the Queen her own myrtle and the mint she loves, and bands of rushes hid in clustered roses"
+          - source: smith
+            passage: Venus
+            volume: smith-3
+            pages: [1251]
+            quotes:
+              - text: "led courtesans to regard the 23d of April as a holiday of their own"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:b4b8abccdd79db9a
+flags:
+  - note: "Polish names that the guide does not list: Pigmalion, Pafos, Kupidyn, Orfeusz, Brama Kollińska, Eryks, Odmieniająca Serca (for Verticordia, “the Changer of the Heart”; the plural is the usual Polish turn). Recommended: these forms."
+    by: translator
+    lang: pl
+    date: 2026-12-24
+    status: resolved
+    answer: "These forms are taken (standing rule of the owner, 2026-12-24)."
+checked:
+  en:
+    date: 2026-12-24
+    fingerprint: sha256:f3d28d4a8abd074b0f2c174a509eead18f2c462cc3461347dffc99660d26b6c2
+  pl:
+    date: 2026-12-24
+    fingerprint: sha256:e4d13e16ab0a027a3028c1bbd0fa14c7dcd24624d1eefbf528038e0ed4e908bf
+    of: sha256:4b549e149885c09dc20862385701dd4e687ee02d69f47ff652aede086e25cfff
+approvals:
+  en:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:f3d28d4a8abd074b0f2c174a509eead18f2c462cc3461347dffc99660d26b6c2
+  pl:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:e4d13e16ab0a027a3028c1bbd0fa14c7dcd24624d1eefbf528038e0ed4e908bf

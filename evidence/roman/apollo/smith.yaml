@@ -1,0 +1,267 @@
+god: roman/apollo
+source: smith
+harvested: 2026-12-24
+
+search:
+  - how: "node tools/sources/find.ts roman/apollo --source smith --content text --count: 857 hits (824 sure, 33 to read); the name is the same for the Greek and the Roman god. The lines with Apollo were filtered for words on Rome, temples, games, Augustus, Actium, the Sibyl, augury and medicine; the 857 hits were not read one by one"
+  - how: "The Roman god stands in the last part of the article Apollo (smith-1, scan page 250), which was read whole from the head of the page; the Greek part is in evidence/greek/apollo/smith.yaml"
+  - how: "Read whole: Palatinus, Sosianus, Marcius, Begoe, Mento (No. 1), Sibylla, Soranus (the Sabine divinity), Deiphobe"
+  - how: "Read in part, around the name: Scopas, Myron, Penates, Brutus (No. 1), Diana"
+  - how: "Read and left out: Sibylla (the article does not tie the Sibyls of Italy to Apollo), Deiphobe, works of art in Roman temples of Apollo (Myron, Philiscus), and all Greek matter"
+coverage: partial
+unread: >-
+  Hits outside the filter were not seen. The refs in the notes were copied
+  from the articles and were not looked up. No page image was looked at.
+
+passages:
+  - id: apollo-1
+    passage: "Apollo"
+    volume: smith-1
+    pages: [250]
+    topics: [other, worship]
+    says: >-
+      The religion of the early Romans has no trace of the worship of Apollo.
+      The Romans came to know him through the Greeks and took all their ideas
+      about him from them.
+    quotes:
+      - text: "In the religion of the early Romans there is no trace of the worship of Apollo."
+        page: 250
+      - text: "adopted all their notions and ideas about him from the latter people"
+        page: 250
+    names: ["Apollo"]
+    note: "The latter people are the Greeks."
+
+  - id: apollo-2
+    passage: "Apollo"
+    volume: smith-1
+    pages: [250]
+    topics: [worship]
+    says: >-
+      Tradition says that the Romans asked his oracle at Delphi for advice
+      even before the kings were driven out.
+    quotes:
+      - text: "they consulted his oracle at Delphi even before the expulsion of the kings"
+        page: 250
+    names: ["Delphi"]
+    note: "\"His\" is Apollo's. The story is in brutus-1."
+
+  - id: brutus-1
+    passage: "Brutus"
+    volume: smith-1
+    pages: [525]
+    topics: [myth]
+    story: brutus-at-delphi
+    says: >-
+      King Tarquin, alarmed by a snake that crawled from the altar in his
+      palace, sent his sons Titus and Aruns to the oracle at Delphi, and
+      their cousin Brutus went with them. The youths asked who would reign at
+      Rome after Tarquin. The priestess answered: he who first kisses his
+      mother. Brutus understood, pretended to stumble and kissed the earth,
+      the mother of them all.
+    quotes:
+      - text: "He who first kisses his mother."
+        page: 525
+      - text: "stumbled upon the ground as they quitted the temple, and kissed the earth, mother of them all"
+        page: 525
+    names: ["Tarquin", "Titus", "Aruns", "Brutus", "Delphi"]
+    note: >-
+      Apollo is not named in the passage; the oracle at Delphi is his
+      (apollo-2). That Brutus only pretended is our reading of "who better
+      understood the meaning of the oracle, stumbled". Smith calls the
+      greater part of the story poetry.
+
+  - id: apollo-3
+    passage: "Apollo"
+    volume: smith-1
+    pages: [250]
+    topics: [worship]
+    says: >-
+      Apollo is first heard of at Rome in 430 B.C. To turn away a plague a
+      temple was raised to him, and the consul C. Julius dedicated it soon
+      after. A second was built in 350 B.C. One of the two stood outside the
+      porta Capena.
+    quotes:
+      - text: "for the purpose of averting a plague, a temple was raised to him, and soon after dedicated by the consul, C. Julius"
+        page: 250
+      - text: "A second temple was built to him in the year b. c. 350."
+        page: 250
+    names: ["Apollo", "C. Julius"]
+    note: >-
+      Which of the two stood there is not certain, the article says. The
+      article Mento (smith-2, scan page 1058) says that C. Julius Mento,
+      consul in 431 B.C., dedicated a temple to Apollo in that year. Refs as
+      printed: Liv. iv. 25, 29.
+
+  - id: apollo-4
+    passage: "Apollo"
+    volume: smith-1
+    pages: [250]
+    topics: [festivals]
+    says: >-
+      In 212 B.C., during the second Punic war, the ludi Apollinares, games
+      in honour of Apollo, were founded.
+    quotes:
+      - text: "in b. c. 212, the"
+        page: 250
+      - text: "were instituted in honour of Apollo"
+        page: 250
+    names: ["ludi Apollinares", "Apollo"]
+    note: >-
+      The stored text prints "ludi ApoUinares". No day of the year is given.
+      Refs as printed: Liv. xxv. 12; Macrob. Sat. i. 17.
+
+  - id: marcius-1
+    passage: "Marcius"
+    volume: smith-2
+    pages: [958]
+    topics: [festivals]
+    says: >-
+      The prophetic verses of the Italian seer Marcius were first found in
+      213 B.C. One of them foretold the Roman defeat at Cannae, another
+      ordered the founding of the Ludi Apollinares. They were later kept in
+      the Capitol with the Sibylline books.
+    quotes:
+      - text: "commanding the institution of the Ludi Apollinares"
+        page: 958
+      - text: "preserved in the Capitol along with the Sibylline books"
+        page: 958
+    names: ["Marcius", "Ludi Apollinares", "Sibylline books"]
+    note: >-
+      Smith doubts that this Marcius ever lived. Refs as printed: Liv. xxv.
+      12; Macrob. Sat. i. 17; Serv. ad Virg. Aen. vi. 72.
+
+  - id: begoe-1
+    passage: "Begoe"
+    volume: smith-1
+    pages: [497]
+    topics: [worship, variant]
+    says: >-
+      The book of the Etruscan nymph Begoe on places struck by lightning was
+      kept at Rome in the temple of Apollo, together with the Sibylline books
+      and the verses of the Marcii.
+    quotes:
+      - text: "in the temple of Apollo together with the Sibylline books and the Carmina of the Marcii"
+        page: 497
+    names: ["Begoe", "Apollo", "Sibylline books", "Marcii"]
+    note: >-
+      Variant: against marcius-1, where the same books are kept in the
+      Capitol. Both articles cite the same place, Serv. ad Aen. vi. 72.
+
+  - id: apollo-5
+    passage: "Apollo"
+    volume: smith-1
+    pages: [250]
+    topics: [worship]
+    says: >-
+      His worship was not very prominent at Rome until the time of Augustus.
+      After the battle of Actium Augustus gave him a part of the spoils,
+      built or adorned his temple at Actium, founded a new one at Rome on the
+      Palatine and set up games at Actium, held every fifth year.
+    quotes:
+      - text: "did not form a very prominent part in the religion of the"
+        page: 250
+      - text: "founded a new one at Rome on the Palatine, and instituted quinquennial games at Actium"
+        page: 250
+    names: ["Augustus", "Actium"]
+    note: >-
+      "Quinquennial" was rendered in the ancient way of counting; the
+      article does not explain it. Refs as printed: Suet. Aug. 31, 52.
+
+  - id: palatinus-1
+    passage: "Palatinus"
+    volume: smith-3
+    pages: [105]
+    topics: [names, worship]
+    says: >-
+      Palatinus is a surname of Apollo at Rome. Augustus dedicated a temple
+      to him on the Palatine hill in memory of the battle of Actium. Later a
+      library was set up in it.
+    quotes:
+      - text: "a surname of Apollo at Rome, where Augustus, in commemoration of the battle of Actium, dedicated a temple to the god on the Palatine hill, in which subsequently a library was established"
+        page: 105
+    names: ["Palatinus", "Apollo", "Augustus"]
+    note: >-
+      The article Myron (smith-2, scan page 1145) dates the temple to 28 B.C.
+      Refs as printed: Dion Cass. liii. 1; Horat. Carm. i. 31; Propert. iv.
+      6. 11.
+
+  - id: scopas-1
+    passage: "Scopas"
+    volume: smith-3
+    pages: [768]
+    topics: [appearance, names]
+    says: >-
+      In his temple on the Palatine Augustus placed a statue by Scopas, which
+      showed Apollo playing the lyre. On Roman coins it is called Apollo
+      Actius or Palatinus.
+    quotes:
+      - text: "Apollo playing on the lyre in a statue, which Augustus placed in the temple which he built to Apollo on the Palatine, in thanksgiving for his victory at Actium"
+        page: 768
+      - text: "Apollo Actius or Palatinus"
+        page: 768
+    names: ["Scopas", "Apollo Actius", "Apollo Palatinus", "Augustus"]
+    note: >-
+      The lines of Propertius quoted there (ii. 31, 10–14) set the god
+      between his mother and his sister, in a long robe.
+
+  - id: sosianus-1
+    passage: "Sosianus"
+    volume: smith-3
+    pages: [892]
+    topics: [names]
+    says: >-
+      Sosianus is a surname of Apollo at Rome. It comes from C. Sosius, who
+      brought the god's statue from Seleucia to Rome.
+    quotes:
+      - text: "a surname of Apollo at Rome, derived from the quaestor C. Sosius"
+        page: 892
+    names: ["Sosianus", "Apollo", "C. Sosius"]
+    note: >-
+      Refs as printed: Cic. ad Att. viii. 6; Plin. H. N. xiii. 5, xxxvi. 4.
+
+  - id: soranus-1
+    passage: "Soranus"
+    volume: smith-3
+    pages: [890]
+    topics: [names, festivals]
+    says: >-
+      Roman poets sometimes identified the Sabine god Soranus, a god of the
+      lower world, with Apollo. At his festival on mount Soracte the Hirpi, a
+      few Sabine families, walked barefoot over glowing coals of fir wood,
+      carrying the entrails of the victims.
+    quotes:
+      - text: "identified Soranus with the Greek Apollo"
+        page: 890
+      - text: "Soracte, walked with bare feet upon the glowing coals"
+        page: 890
+    names: ["Soranus", "Apollo", "Soracte", "Hirpi"]
+    note: >-
+      The festival belongs to Soranus; the article does not call it a feast
+      of Apollo. Refs as printed: Virg. Aen. xi. 786; Serv. ad Aen. xi. 784;
+      Plin. H. N. vii. 2.
+
+  - id: penates-1
+    passage: "Penates"
+    volume: smith-3
+    pages: [195]
+    topics: [other]
+    says: >-
+      Some guessed that the Penates of Rome were Neptune and Apollo, because
+      these two had put walls round Troy.
+    quotes:
+      - text: "conjectured that the Penates were Neptune and Apollo, because these divinities had surrounded Troy with walls"
+        page: 195
+    names: ["Penates", "Neptune", "Apollo"]
+    note: >-
+      One of several opinions in the article. Refs as printed: Arnob. iii.
+      40; Macrob. l. c.
+
+silent:
+  - topic: parents
+    how: "Nothing on the Roman side; the Greek parents stand under Apollo."
+  - topic: birth
+    how: "Nothing on the Roman side."
+  - topic: domains
+    how: "The Roman part of the article names no domain; only the plague of apollo-3 points to healing."
+  - topic: symbols
+    how: "Nothing on the Roman side, apart from the lyre of the statue in scopas-1."

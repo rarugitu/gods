@@ -212,7 +212,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 #### <a id="st-counterpart-diana"></a>`counterpart-diana`
 
-<strong>Counterparts: Diana<sup>→ roman/diana, no page yet</sup></strong>
+<strong>Counterparts: Diana<sup>→ roman/diana</sup></strong>
 
 - Smith, *Dictionary of Greek and Roman Biography and Mythology*, Artemis<br>source `smith` · rank 20 · group B · volume `smith-1` · [scan page 394](https://archive.org/details/dictionaryofgre01smituoft/page/n393/mode/1up) (printed 376)
 

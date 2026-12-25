@@ -195,12 +195,12 @@ Each batch runs the chain of section 7 for its pages. Glossary entries are draft
 | Greek 2 | Athena, Apollo, Artemis, Hermes | done |
 | Greek 3 | Ares, Aphrodite, Hephaestus, Dionysus | done |
 | Greek 4 | Introduction to Greek mythology; pass over links and glossary | done |
-| Roman 1 | Juno, Minerva, Mars, Venus | todo |
-| Roman 2 | Vesta, Janus, Saturn, Ceres | todo |
-| Roman 3 | Neptune, Apollo, Diana, Vulcan, Mercury | todo |
-| Roman 4 | Introduction to Roman mythology; pass over links and glossary | todo |
-| Norse 1 | Thor, Loki, Baldr, Frigg | todo |
-| Norse 2 | Freyja, Freyr, Njord, Skadi | todo |
+| Roman 1 | Juno, Minerva, Mars, Venus | done |
+| Roman 2 | Vesta, Janus, Saturn, Ceres | done |
+| Roman 3 | Neptune, Apollo, Diana, Vulcan, Mercury | done |
+| Roman 4 | Introduction to Roman mythology; pass over links and glossary | done |
+| Norse 1 | Thor, Loki, Baldr, Frigg | doing: being harvested on `milestone/m5-norse` |
+| Norse 2 | Freyja, Freyr, Njord, Skadi | doing: being harvested on `milestone/m5-norse` |
 | Norse 3 | Tyr, Heimdall, Idun, Bragi, Hel | todo |
 | Norse 4 | Introduction to Norse mythology; pass over links and glossary | todo |
 

@@ -1,0 +1,58 @@
+god: roman/vulcan
+source: livy
+harvested: 2026-12-24
+
+search:
+  - how: "node tools/sources/find.ts roman/vulcan --source livy --content text: 1 hit (1 sure), on scan page 175, read in context; the facing Latin (174) has 'id votum Volcano erat'"
+  - how: "The stored text of the volume was searched for Vulcan as well; it gave no other place"
+  - how: "Pages read whole in the English for this god: 175, 179, 181 (the birth of Servius Tullius, where Livy does not name Vulcan). The other pages of book 1 were searched, not read"
+coverage: full
+unread: ""
+
+passages:
+  - id: l1-37-5
+    work: history
+    passage: "1.37.5"
+    volume: livy-1
+    pages: [175]
+    topics: [worship]
+    says: >-
+      After his victory over the Sabines King Tarquinius heaped up the
+      captured arms and set fire to them. He had vowed this to Vulcan.
+    quotes:
+      - text: "making a huge pile of the captured arms and setting fire to it, in fulfilment of a vow to Vulcan"
+        page: 175
+    names: [Vulcan, Tarquinius]
+    note: >-
+      The king is the elder Tarquinius (Tarquinius Priscus, 1.39.5, scan
+      page 181).
+  - id: l1-39-1
+    work: history
+    passage: "1.39.1–6"
+    volume: livy-1
+    pages: [179, 181]
+    topics: [variant, myth]
+    story: birth-of-servius-tullius
+    says: >-
+      In the king's house the head of the sleeping child Servius Tullius
+      burst into flames. Queen Tanaquil forbade anybody to put the fire
+      out, and it went when he woke. Some said that he was the son of a
+      slave. Livy rather believes that his father was the chief man of
+      Corniculum, killed when the town was taken, and that his mother
+      bore him in the king's house in Rome.
+    quotes:
+      - text: "lay sleeping, his head burst into flames in the sight of many"
+        page: 179
+      - text: "when Servius Tullius, the chief man of that city, had been slain, his wife, who was great with child"
+        page: 181
+    names: ["Servius Tullius", Tanaquil]
+    note: >-
+      Vulcan is not named. Disagrees with Ovid (fasti 6.625–636), where
+      Vulcan is the father of Servius and the flame on his head is the
+      token of it. The end of 1.39.5 and 1.39.6 stand on scan page 181.
+
+silent:
+  - topic: festivals
+    how: "The one hit names no feast."
+  - topic: domains
+    how: "The one hit does not say what he is god of."

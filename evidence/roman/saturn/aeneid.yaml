@@ -1,0 +1,225 @@
+god: roman/saturn
+source: aeneid
+harvested: 2026-12-24
+
+search:
+  - how: "node tools/sources/find.ts roman/saturn --source aeneid --content text: 30 hits (all sure), all read in context on their whole English pages. The poem was searched once for eight gods (Juno, Minerva, Mars, Venus, Vesta, Janus, Saturn, Ceres): each of the 145 English pages with a hit for any of them was read whole"
+  - how: "The other English pages and their facing Latin pages were searched for Saturn, golden age, sickle and Hesperian: nothing more on him"
+  - how: "Most hits are by-names of others: 'daughter of Saturn', 'Saturnian Juno' and the like for Juno (1.23 stands for them all), 'the Saturnian sire' for Jupiter (4.372), 'Saturn's son' for Neptune (5.799). The name in the editor's footnotes (1.569, 8.322, 9.84, 12.820) was not harvested"
+  - how: "Every address was set by the stored Latin of the facing page, its lines counted and compared with the margin numbers"
+coverage: full
+unread: ""
+
+passages:
+  - id: b1-23
+    passage: "1.23–24"
+    volume: aeneid-1
+    pages: [269]
+    topics: [children]
+    says: >-
+      Juno is the daughter of Saturn.
+    quotes:
+      - text: "The daughter of Saturn, fearful of this and mindful of the old war"
+        page: 269
+    names: [Saturn]
+    note: >-
+      The poet speaks of Juno (1.15 and 1.36, same page). "Juno, daughter
+      of Saturn" stands in one phrase at 5.606 (scan page 513).
+  - id: b1-569
+    passage: "1.569–571"
+    volume: aeneid-1
+    pages: [307]
+    topics: [names, domains]
+    says: >-
+      Dido names great Hesperia and the fields of Saturn as the land to
+      which the Trojans may wish to go.
+    quotes:
+      - text: "Whether your choice be great Hesperia and the fields of Saturn"
+        page: 307
+    names: [Saturn]
+    note: >-
+      Dido speaks to the Trojans. The page does not print the name Italy
+      in these lines; Hesperia is the land now called Italy at 3.163–166
+      (scan page 385).
+  - id: b5-799
+    passage: "5.799"
+    volume: aeneid-1
+    pages: [525]
+    topics: [children]
+    says: >-
+      The lord of the deep sea is Saturn's son.
+    quotes:
+      - text: "Then Saturn's son, lord of the deep sea, spake thus"
+        page: 525
+    names: [Saturn]
+    note: >-
+      The son is Neptune, whom Venus addresses by name at 5.782 (same
+      page).
+  - id: b6-791
+    passage: "6.791–794"
+    volume: aeneid-1
+    pages: [587, 589]
+    topics: [myth, domains]
+    story: saturn-in-latium
+    says: >-
+      Anchises foretells that Augustus Caesar will set up again the Golden
+      Age in the fields where Saturn once reigned.
+    quotes:
+      - text: "Augustus Caesar, son of a god"
+        page: 587
+      - text: "who shall again set up the Golden Age amid the fields where"
+        page: 587
+      - text: "Saturn once reigned"
+        page: 589
+    names: [Saturn]
+    note: >-
+      Anchises speaks to Aeneas in the lower world. Latin 6.793 has
+      "Latio" for the fields; the English does not print Latium.
+  - id: b7-47
+    passage: "7.47–49"
+    volume: aeneid-2
+    pages: [19]
+    topics: [children]
+    says: >-
+      Picus, the father of Faunus, claims Saturn as his father; Saturn is
+      the first founder of the line.
+    quotes:
+      - text: "Faunus’ sire was Picus, and he boasts thee, O Saturn, as his father; thou art first founder of the line"
+        page: 19
+    names: [Saturn, Picus, Faunus]
+    note: >-
+      The line is that of King Latinus, "illustrious seed of Faunus"
+      (7.213, scan page 29).
+  - id: b7-177
+    passage: "7.177–182"
+    volume: aeneid-2
+    pages: [27]
+    topics: [appearance, worship]
+    says: >-
+      In the vestibule of the old palace of Picus, in the city of
+      Latinus, stand cedar images of the forefathers, among them aged
+      Saturn and two-faced Janus.
+    quotes:
+      - text: "aged Saturn, and the likeness of two-faced Janus—all standing in the vestibule"
+        page: 27
+    names: [Saturn, Janus]
+    note: >-
+      The curved pruning-hook in these lines belongs to the image of
+      Sabinus, not to Saturn.
+  - id: b7-202
+    passage: "7.202–204"
+    volume: aeneid-2
+    pages: [29]
+    topics: [children, worship]
+    says: >-
+      Latinus tells the Trojans that the Latins are Saturn's race,
+      righteous not by bond or laws but of their own will and by the
+      custom of their ancient god.
+    quotes:
+      - text: "the Latins are Saturn’s race, righteous not by bond or laws, but self-controlled of their own free will and by the custom of their ancient god"
+        page: 29
+    names: [Saturn]
+    note: >-
+      Latinus speaks. Evander says at 8.322 that Saturn gave the people
+      laws.
+  - id: b8-319
+    passage: "8.319–325"
+    volume: aeneid-2
+    pages: [95]
+    topics: [myth, domains]
+    story: saturn-in-latium
+    says: >-
+      Saturn came from Olympus, fleeing from the weapons of Jove and
+      exiled from his lost realm. He gathered the wild people scattered
+      over the mountains, gave them laws and chose the name Latium for the
+      land, since he had found a safe hiding-place there. Under him were
+      the golden ages that men tell of; he ruled in perfect peace.
+    quotes:
+      - text: "First from heavenly"
+        page: 95
+      - text: "came Saturn, fleeing from the weapons of Jove and exiled from his lost realm"
+        page: 95
+      - text: "gave them laws, and chose that the land be called Latium, since in these borders he had found a safe hiding-place"
+        page: 95
+      - text: "Under his reign were the golden ages men tell of"
+        page: 95
+    names: [Saturn, Jove]
+    note: >-
+      Evander speaks to Aeneas at the place where Rome will stand. The
+      people had no rule or art of life before (8.315–318, scan pages 93
+      and 95).
+  - id: b8-326
+    passage: "8.326–329"
+    volume: aeneid-2
+    pages: [95]
+    topics: [myth, names]
+    story: saturn-in-latium
+    says: >-
+      Little by little a worse and duller race came in, with the frenzy of
+      war and the passion for gain. New peoples arrived, and the land of
+      Saturn often laid aside her name.
+    quotes:
+      - text: "there crept in a race of worse sort and duller hue, the frenzy of war, and the passion for gain"
+        page: 95
+      - text: "ofttimes the land of Saturn laid aside her name"
+        page: 95
+    names: [Saturn]
+    note: >-
+      Evander still speaks. The lines do not say what became of Saturn.
+  - id: b8-355
+    passage: "8.355–358"
+    volume: aeneid-2
+    pages: [97]
+    topics: [myth, names]
+    story: saturn-in-latium
+    says: >-
+      Evander shows Aeneas two old towns with fallen walls. Father Janus
+      built one fort and Saturn the other, which was called Saturnia.
+    quotes:
+      - text: "thou seest the relics and memorials of men of old"
+        page: 97
+      - text: "This fort father Janus built, that Saturn; Janiculum was this called, that Saturnia"
+        page: 97
+    names: [Saturn, Janus]
+    note: >-
+      Evander speaks. Where Saturnia stood is said only in the editor's
+      footnote.
+  - id: b11-252
+    passage: "11.252–254"
+    volume: aeneid-2
+    pages: [263]
+    topics: [domains]
+    says: >-
+      Diomede calls the Latins the happy peoples of Saturn's realm, sons
+      of old Ausonia, whose calm is now disturbed.
+    quotes:
+      - text: "happy peoples of Saturn’s realm, sons of old Ausonia"
+        page: 263
+    names: [Saturn]
+    note: >-
+      Diomede's answer, reported by the envoy Venulus (11.242).
+  - id: b12-829
+    passage: "12.829–831"
+    volume: aeneid-2
+    pages: [369]
+    topics: [children]
+    says: >-
+      Juno is the true sister of Jove and Saturn's other child.
+    quotes:
+      - text: "True sister of Jove art thou, and Saturn’s other child"
+        page: 369
+    names: [Saturn, Jove]
+    note: >-
+      Jupiter speaks to Juno (12.841, same page).
+
+silent:
+  - topic: consorts
+    how: "No hit names a wife of Saturn."
+  - topic: parents
+    how: "No hit names his father or mother."
+  - topic: birth
+    how: "No hit speaks of his birth."
+  - topic: symbols
+    how: "No hit gives him an object, an animal or a plant."
+  - topic: festivals
+    how: "No hit names a feast day of Saturn."

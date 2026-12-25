@@ -1,0 +1,824 @@
+# Vesta. Approved by the checks in both languages, 2026-12-24.
+id: vesta
+pantheon: roman
+type: god
+name:
+  en: Vesta
+  pl: Westa
+original:
+  text: Vesta
+  lang: la
+otherNames:
+  - text: Saturnia
+    lang: la
+    cites:
+      - source: smith
+        passage: Saturnia
+        volume: smith-3
+        pages: [735]
+        quotes:
+          - text: "that is, a daughter of Saturnus, and accordingly used as a surname of Juno and Vesta"
+domains:
+  - domain: hearth
+    cites:
+      - source: fasti
+        passage: 6.303–304
+        volume: fasti-1
+        pages: [359]
+        quotes:
+          - text: "in praying we begin by addressing Vesta"
+      - source: smith
+        passage: Vesta
+        volume: smith-3
+        pages: [1261]
+        quotes:
+          - text: "VESTA, one of the great Roman divinities"
+          - text: "She was the goddess of the hearth"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:039b34ed69a76d9c
+  - domain: fire
+    cites:
+      - source: fasti
+        passage: 6.249–260
+        volume: fasti-1
+        pages: [355]
+        quotes:
+          - text: "O Vesta, grant me thy favour"
+          - text: "the goddess, Guardian of Fire, was received in her temple"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:62598c2b9130d5ee
+symbols:
+  - id: fire-symbol
+    name:
+      en: fire
+      pl: ogień
+    cites:
+      - source: fasti
+        passage: 6.295–298
+        volume: fasti-1
+        pages: [357]
+        quotes:
+          - text: "An undying fire is hidden in that temple"
+      - source: smith
+        passage: Vesta
+        volume: smith-3
+        pages: [1261]
+        quotes:
+          - text: "the eternal fire burning on the hearth or altar was her living symbol"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:dc8478fa405c1d53
+  - id: ass
+    name:
+      en: ass
+      pl: osioł
+    cites:
+      - source: fasti
+        passage: 6.335–348
+        volume: fasti-1
+        pages: [361]
+        quotes:
+          - text: "He spied Vesta too"
+          - text: "That animal, goddess, thou dost adorn with necklaces of loaves in memory of the event"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:db31406216c53fa4
+relatives:
+  - id: parent-saturn
+    kind: parent
+    name:
+      en: Saturn
+      pl: Saturn
+    ref: saturn
+    cites:
+      - source: fasti
+        passage: 6.375–384
+        volume: fasti-1
+        pages: [363]
+        quotes:
+          - text: "Only do thou, Vesta, look to it"
+          - text: "the virgin daughter of Saturn assented to her brother’s command"
+      - source: edition-notes
+        work: metamorphoses-2
+        passage: p. 499
+        volume: metamorphoses-2
+        pages: [509]
+        quotes:
+          - text: "Vesta, daughter of Saturn, goddess of the hearth"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:16a1c6066c6ed6d9
+  - id: parent-ops
+    kind: parent
+    name:
+      en: Ops
+      pl: Ops
+    cites:
+      - source: fasti
+        passage: 6.285–286
+        volume: fasti-1
+        pages: [357]
+        quotes:
+          - text: "Juno and Ceres were born of Ops by Saturn’s seed"
+          - text: "third daughter was Vesta"
+      - source: edition-notes
+        work: metamorphoses-2
+        passage: p. 490
+        volume: metamorphoses-2
+        pages: [500]
+        quotes:
+          - text: "his wife was Ops, his sister"
+          - text: "also Juno, Ceres, and Vesta"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:004a32a2ef0c2631
+  - id: sibling-jupiter
+    kind: sibling
+    name:
+      en: Jupiter
+      pl: Jowisz
+    ref: jupiter
+    cites:
+      - source: fasti
+        passage: 6.375–384
+        volume: fasti-1
+        pages: [363]
+        quotes:
+          - text: "Only do thou, Vesta, look to it"
+          - text: "So Jupiter commanded, and the virgin daughter of Saturn assented to her brother’s command"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:be1c966ff98b517e
+  - id: sibling-juno
+    kind: sibling
+    name:
+      en: Juno
+      pl: Junona
+    ref: juno
+    cites:
+      - source: fasti
+        passage: 6.285–286
+        volume: fasti-1
+        pages: [357]
+        quotes:
+          - text: "Juno and Ceres were born of Ops by Saturn’s seed"
+          - text: "third daughter was Vesta"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:6c6f56c5245e200d
+  - id: sibling-ceres
+    kind: sibling
+    name:
+      en: Ceres
+      pl: Ceres
+    ref: ceres
+    cites:
+      - source: fasti
+        passage: 6.285–286
+        volume: fasti-1
+        pages: [357]
+        quotes:
+          - text: "Juno and Ceres were born of Ops by Saturn’s seed"
+          - text: "third daughter was Vesta"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:b2494a922c491ce7
+  - id: sibling-neptune
+    kind: sibling
+    name:
+      en: Neptune
+      pl: Neptun
+    ref: neptune
+    cites:
+      - source: edition-notes
+        work: metamorphoses-2
+        passage: p. 490
+        volume: metamorphoses-2
+        pages: [500]
+        quotes:
+          - text: "he was dethroned by his three sons (Jupiter, Neptune, and Pluto"
+          - text: "also Juno, Ceres, and Vesta"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:dad06da2b99abfa5
+  - id: sibling-pluto
+    kind: sibling
+    name:
+      en: Pluto
+      pl: Pluton
+    cites:
+      - source: edition-notes
+        work: metamorphoses-2
+        passage: p. 490
+        volume: metamorphoses-2
+        pages: [500]
+        quotes:
+          - text: "he was dethroned by his three sons (Jupiter, Neptune, and Pluto"
+          - text: "also Juno, Ceres, and Vesta"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:d220d821284d8b2e
+  - id: counterpart-hestia
+    kind: counterpart
+    name:
+      en: Hestia
+      pl: Hestia
+    ref: greek/hestia
+    cites:
+      - source: smith
+        passage: Vesta
+        volume: smith-3
+        pages: [1261]
+        quotes:
+          - text: "VESTA, one of the great Roman divinities, identical with the Greek Hestia both in name and import"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:8a6f634f71496956
+image: vesta-engraving-rijksmuseum
+summary:
+  - id: s1
+    text:
+      en: Vesta is the Roman goddess of the hearth, whom Ovid calls the Guardian of Fire.
+      pl: "Westa jest rzymską boginią ogniska domowego, którą Owidiusz nazywa Strażniczką Ognia."
+    cites:
+      - source: fasti
+        passage: 6.249–260
+        volume: fasti-1
+        pages: [355]
+        quotes:
+          - text: "O Vesta, grant me thy favour"
+          - text: "the goddess, Guardian of Fire, was received in her temple"
+      - source: smith
+        passage: Vesta
+        volume: smith-3
+        pages: [1261]
+        quotes:
+          - text: "VESTA, one of the great Roman divinities"
+          - text: "She was the goddess of the hearth"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:122c68422021be11
+  - id: s2
+    text:
+      en: She is a daughter of [[saturn|Saturn]] and a sister of [[jupiter|Jupiter]].
+      pl: "Jest córką [[saturn|Saturna]] i siostrą [[jupiter|Jowisza]]."
+    cites:
+      - source: fasti
+        passage: 6.375–384
+        volume: fasti-1
+        pages: [363]
+        quotes:
+          - text: "Only do thou, Vesta, look to it"
+          - text: "So Jupiter commanded, and the virgin daughter of Saturn assented to her brother’s command"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:0f2a046262157566
+  - id: s3
+    text:
+      en: Ovid reports that her sisters [[juno|Juno]] and [[ceres|Ceres]] married, but that Vesta refused a husband.
+      pl: "Owidiusz podaje, że jej siostry [[juno|Junona]] i [[ceres|Ceres]] wyszły za mąż, Westa zaś odmówiła zamążpójścia."
+    cites:
+      - source: fasti
+        passage: 6.285–288
+        volume: fasti-1
+        pages: [357]
+        quotes:
+          - text: "They say that Juno and Ceres were born of Ops by Saturn’s seed"
+          - text: "third daughter was Vesta. The other two married"
+          - text: "of the three one remained, who refused to submit to a husband"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:a2c4c1ba48e63325
+  - id: s4
+    text:
+      en: According to Smith's *Dictionary*, every common meal at the hearth of an ancient Roman house was an act of worship of Vesta.
+      pl: "Według *Słownika* Smitha w starożytnym rzymskim domu każdy wspólny posiłek przy ognisku był aktem czci wobec Westy."
+    cites:
+      - source: smith
+        passage: Vesta
+        volume: smith-3
+        pages: [1261]
+        quotes:
+          - text: "In the ancient Roman house, the hearth was the central part, and around it all the inmates daily assembled for their common meal"
+          - text: "an act of worship of Vesta combined with a sacrifice to her and the Penates"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:f76b89aa79b583d3
+myths:
+  - id: ass-story
+    title:
+      en: The ass that woke Vesta
+      pl: Osioł, który obudził Westę
+    claims:
+      - id: ass-1
+        text:
+          en: Ovid tells how Cybele, a goddess with a crown of towers, invites the gods to a feast.
+          pl: "Owidiusz opowiada, jak Kybele, bogini w koronie z wież, zaprasza bogów na ucztę."
+        cites:
+          - source: fasti
+            passage: "4.191"
+            volume: fasti-1
+            pages: [229]
+            quotes:
+              - text: "The Cybelean goddess spied her learned granddaughters"
+          - source: fasti
+            passage: 6.321–322
+            volume: fasti-1
+            pages: [359]
+            quotes:
+              - text: "Cybele, whose brow is crowned with a coronet of towers, invited the eternal gods to her feast"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:58d47a0ee0868c30
+      - id: ass-2
+        text:
+          en: That night Vesta lies down to rest, with her head on a piece of turf.
+          pl: "Tej nocy Westa kładzie się na spoczynek z głową na kępie darni."
+        cites:
+          - source: fasti
+            passage: 6.325–333
+            volume: fasti-1
+            pages: [359, 361]
+            quotes:
+              - text: "the livelong night was passed in deep potations"
+                page: 359
+              - text: "careless took her peaceful rest, just as she was, her head"
+                page: 359
+              - text: "low laid and propped upon a sod"
+                page: 361
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:e84777fb22f34efa
+      - id: ass-3
+        text:
+          en: Priapus, the guardian of gardens, desires her and steals up to her on tiptoe.
+          pl: "Priap, strażnik ogrodów, pożąda jej i skrada się do niej na palcach."
+        cites:
+          - source: fasti
+            passage: 6.319–338
+            volume: fasti-1
+            pages: [359, 361]
+            quotes:
+              - text: "rubicund Priapus"
+                page: 359
+              - text: "the ruddy guardian of gardens courted nymphs and goddesses"
+                page: 361
+              - text: "He spied Vesta too"
+                page: 361
+              - text: "He conceived a wanton hope, and tried to approach her furtively"
+                page: 361
+              - text: "he walked on tiptoe with throbbing heart"
+                page: 361
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:c9b038079164f616
+      - id: ass-4
+        text:
+          en: Then an ass brays, and the goddess starts up in fright.
+          pl: "Wtedy osioł ryczy, a bogini zrywa się przestraszona."
+        cites:
+          - source: fasti
+            passage: 6.339–343
+            volume: fasti-1
+            pages: [361]
+            quotes:
+              - text: "the ass uttered an ill-timed bray"
+              - text: "Frightened by the deep voice, the goddess started up"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:173e5e810c89ba8b
+      - id: ass-5
+        text:
+          en: The others come running, and Priapus escapes.
+          pl: "Pozostali nadbiegają, a Priap ucieka."
+        cites:
+          - source: fasti
+            passage: 6.343–344
+            volume: fasti-1
+            pages: [361]
+            quotes:
+              - text: "the whole troop flocked together"
+              - text: "Priapus made his escape between hands that would have stopped him"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:9f40f0da80e580b6
+      - id: ass-6
+        text:
+          en: In memory of this, Ovid says, Vesta adorns the ass with necklaces of loaves.
+          pl: "Na pamiątkę tego zdarzenia, jak mówi Owidiusz, Westa stroi osła w naszyjniki z bochenków chleba."
+        cites:
+          - source: fasti
+            passage: 6.335–348
+            volume: fasti-1
+            pages: [361]
+            quotes:
+              - text: "He spied Vesta too"
+              - text: "That animal, goddess, thou dost adorn with necklaces of loaves in memory of the event"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:55fc37095a9573d5
+  - id: siege
+    title:
+      en: The siege of the Capitol
+      pl: Oblężenie Kapitolu
+    claims:
+      - id: siege-1
+        text:
+          en: In Ovid's *Fasti*, the Gauls, enemies from the Alps, besiege the Capitol, a hill in Rome, and the Romans on it starve.
+          pl: "W *Fasti* Owidiusza Galowie, wrogowie z Alp, oblegają Kapitol, wzgórze w Rzymie, a przebywający na nim Rzymianie głodują."
+        cites:
+          - source: fasti
+            passage: 6.351–374
+            volume: fasti-1
+            pages: [361, 363]
+            quotes:
+              - text: "The Capitol was surrounded and hard pressed by the fierce Gauls: the long siege had already caused a famine"
+                page: 361
+              - text: "Rome lies at the foot of the Alpine foe"
+                page: 361
+              - text: "they are shut up and pressed hard on their own hill by a barbarous mob"
+                page: 363
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:9e06e86ab22869d7
+      - id: siege-2
+        text:
+          en: Vesta, [[venus|Venus]] and the god [[glossary:romulus|Quirinus]] plead with [[jupiter|Jupiter]] for Latium, their own land.
+          pl: "Westa, [[venus|Wenus]] i bóg [[glossary:romulus|Kwirynus]] wstawiają się u [[jupiter|Jowisza]] za Lacjum, swoją własną krainą."
+        cites:
+          - source: fasti
+            passage: 6.353–378
+            volume: fasti-1
+            pages: [361, 363]
+            quotes:
+              - text: "Having summoned the celestial gods to his royal throne, Jupiter said to Mars"
+                page: 361
+              - text: "Then Venus and Quirinus, in the pomp of augur’s staff and striped gown, and Vesta pleaded hard for their own Latium"
+                page: 363
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:719c73b1be328289
+      - id: siege-3
+        text:
+          en: Jupiter tells Vesta to make the missing grain seem plentiful, and she agrees.
+          pl: "Jowisz każe Weście sprawić, by zdawało się, że brakującego zboża jest pod dostatkiem, a ona się zgadza."
+        cites:
+          - source: fasti
+            passage: 6.377–384
+            volume: fasti-1
+            pages: [363]
+            quotes:
+              - text: "Only do thou, Vesta, look to it that the corn which is lacking may be thought to abound"
+              - text: "So Jupiter commanded, and the virgin daughter of Saturn assented to her brother’s command"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:e07f169ebb267513
+      - id: siege-4
+        text:
+          en: At midnight he orders the Roman leaders to throw down on the enemy the last thing they would wish to give up.
+          pl: "O północy Jowisz nakazuje rzymskim dowódcom zrzucić na nieprzyjaciół to, z czym najmniej chcieliby się rozstać."
+        cites:
+          - source: fasti
+            passage: 6.384–388
+            volume: fasti-1
+            pages: [363]
+            quotes:
+              - text: "It was the hour of midnight: now sleep had overcome the wearied leaders"
+              - text: "Jupiter chode them, and with his sacred lips informed them of his will"
+              - text: "cast into the midst of the foe the last resource which ye would wish to yield"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:86fa7375ea801907
+      - id: siege-5
+        text:
+          en: They throw down their grain, and it clatters on the helmets of the Gauls.
+          pl: "Zrzucają swoje zboże, a ono z łoskotem spada na hełmy Galów."
+        cites:
+          - source: fasti
+            passage: 6.351–352
+            volume: fasti-1
+            pages: [361]
+            quotes:
+              - text: "The Capitol was surrounded and hard pressed by the fierce Gauls"
+          - source: fasti
+            passage: 6.389–392
+            volume: fasti-1
+            pages: [363]
+            quotes:
+              - text: "They thought it must be corn."
+              - text: "They threw down the gifts of the Corn-goddess, which, in falling, clattered upon the helmets and long shields of the foe"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:f1916c8bd8c7f679
+      - id: siege-6
+        text:
+          en: The Gauls lose hope of starving out the citadel and are driven back.
+          pl: "Galowie tracą nadzieję, że wezmą twierdzę głodem, i zostają odparci."
+        cites:
+          - source: fasti
+            passage: 6.351–352
+            volume: fasti-1
+            pages: [361]
+            quotes:
+              - text: "The Capitol was surrounded and hard pressed by the fierce Gauls"
+          - source: fasti
+            passage: 6.393–394
+            volume: fasti-1
+            pages: [363, 365]
+            quotes:
+              - text: "The hope that the"
+                page: 363
+              - text: "citadel could be reduced by famine now vanished"
+                page: 365
+              - text: "the enemy was repulsed"
+                page: 365
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:3a5d150301c6879f
+variants:
+  - id: v-lotis
+    of: ass-6
+    title:
+      en: Priapus and the nymph Lotis
+      pl: Priap i nimfa Lotis
+    claims:
+      - id: v-lotis-1
+        text:
+          en: Earlier in the *Fasti*, Ovid tells the same story of the nymph Lotis, and there the ass is killed for its bray.
+          pl: "Wcześniej w *Fasti* Owidiusz opowiada tę samą historię o nimfie Lotis, a tam osioł za swój ryk zostaje zabity."
+        cites:
+          - source: fasti
+            passage: 1.415–440
+            volume: fasti-1
+            pages: [67]
+            quotes:
+              - text: "Priapus, glory and guard of gardens, lost his heart to Lotis"
+              - text: "Silenus’ saddle-ass, with raucous weasand braying, gave out an ill-timed roar"
+              - text: "The author of the hubbub paid for it with his life"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:84e9ee2b89b33e9c
+sections:
+  - kind: worship
+    claims:
+      - id: worship-1
+        text:
+          en: Ovid writes that her temple in Rome was the work of King Numa.
+          pl: "Owidiusz pisze, że jej świątynia w Rzymie była dziełem króla Numy."
+        cites:
+          - source: fasti
+            passage: 6.257–264
+            volume: fasti-1
+            pages: [355]
+            quotes:
+              - text: "They say that Rome had forty times celebrated the Parilia when the goddess, Guardian of Fire, was received in her temple"
+              - text: "it was the work of that peaceful king"
+              - text: "This little spot, which now supports the Hall of Vesta, was then the great palace of unshorn Numa"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:7b10e6d2aa71681d
+      - id: worship-2
+        text:
+          en: It held an undying fire, but no image of Vesta.
+          pl: "Płonął w niej nigdy niegasnący ogień, ale nie było w niej wizerunku Westy."
+        cites:
+          - source: fasti
+            passage: 6.295–298
+            volume: fasti-1
+            pages: [357]
+            quotes:
+              - text: "An undying fire is hidden in that temple ; but there is no effigy of Vesta nor of the fire."
+                shown:
+                  en:
+                    text: An undying fire is hidden in that temple; but there is no effigy of Vesta nor of the fire.
+                  pl:
+                    text: W tej świątyni kryje się nigdy niegasnący ogień, lecz nie ma tam wizerunku ani Westy, ani ognia.
+                    ours: true
+          - source: smith
+            passage: Vesta
+            volume: smith-3
+            pages: [1261]
+            quotes:
+              - text: "not represented in her temple by a statue"
+              - text: "the eternal fire burning on the hearth or altar was her living symbol"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:3a5c89187ff9c2d2
+      - id: worship-5
+        text:
+          en: In the *Fasti*, Ovid calls Vesta the same as the Earth, and also nothing but the living flame.
+          pl: "W *Fasti* Owidiusz mówi, że Westa jest tym samym co Ziemia, a także że jest jedynie żywym płomieniem."
+        cites:
+          - source: fasti
+            passage: 6.267–268
+            volume: fasti-1
+            pages: [355]
+            quotes:
+              - text: "Vesta is the same as the Earth; under both of them is a perpetual fire"
+          - source: fasti
+            passage: 6.291–292
+            volume: fasti-1
+            pages: [357]
+            quotes:
+              - text: "Conceive of Vesta as"
+              - text: "naught but the living flame"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:d97553ae528f9963
+      - id: worship-3
+        text:
+          en: Her priestesses, the [[glossary:vestal-virgins|Vestal Virgins]], tended the fire.
+          pl: "Ognia strzegły jej kapłanki, [[glossary:vestal-virgins|westalki]]."
+        cites:
+          - source: metamorphoses
+            passage: 15.730–731
+            volume: metamorphoses-2
+            pages: [427]
+            quotes:
+              - text: "the maids who tend thy fires, O Trojan Vesta"
+          - source: smith
+            passage: Vesta
+            volume: smith-3
+            pages: [1261]
+            quotes:
+              - text: "was kept up and attended to by the Vestals, her virgin priestesses"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:844d119107cc6c8a
+      - id: worship-6
+        text:
+          en: In Virgil's *Aeneid*, the Trojan Hector appears to the hero [[glossary:aeneas|Aeneas]] in a dream and gives him Vesta and her fire to take from Troy.
+          pl: "W *Eneidzie* Wergiliusza Trojanin Hektor ukazuje się we śnie herosowi [[glossary:aeneas|Eneaszowi]] i daje mu Westę oraz jej ogień, by zabrał je z Troi."
+        cites:
+          - source: aeneid
+            passage: 2.1–2
+            volume: aeneid-1
+            pages: [321]
+            quotes:
+              - text: "from his lofty couch father Aeneas thus began"
+          - source: aeneid
+            passage: 2.268–297
+            volume: aeneid-1
+            pages: [339, 341]
+            quotes:
+              - text: "there seemed to stand Hector"
+                page: 339
+              - text: "O surest hope of the Trojans"
+                page: 339
+              - text: "Troy commits to thee her holy things and household gods ; take them to share thy fortunes"
+                page: 341
+              - text: "in his hands brings forth from the inner shrine the fillets, great Vesta, and the umhing fire"
+                page: 341
+          - source: smith
+            passage: Vesta
+            volume: smith-3
+            pages: [1261]
+            quotes:
+              - text: "Aeneas was believed to have brought the eternal fire of Vesta from Troy"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:800e7fa16cc7ade6
+      - id: worship-4
+        text:
+          en: According to Ovid, Vesta also guards the [[glossary:palladium|Palladium]], an image of [[minerva|Minerva]] believed to have come down from heaven.
+          pl: "Według Owidiusza Westa strzeże też [[glossary:palladium|Palladium]], wizerunku [[minerva|Minerwy]], który, jak wierzono, spadł z nieba."
+        cites:
+          - source: fasti
+            passage: 6.421–436
+            volume: fasti-1
+            pages: [367]
+            quotes:
+              - text: "a celestial image of armed Minerva is believed to have leaped down on the hills of the Ilian city"
+              - text: "the thing"
+              - text: "is now at Rome: Vesta guards it"
+          - source: smith
+            passage: Metellus
+            volume: smith-2
+            pages: [1070]
+            quotes:
+              - text: "he rescued the Palladium when the temple of Vesta was on fire"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:ed879c6fa7ed114f
+  - kind: festivals
+    claims:
+      - id: festivals-1
+        text:
+          en: "According to Smith's *Dictionary*, the Vestalia were held for her on 9 June: only women then walked to her temple, and they went barefoot."
+          pl: "Według *Słownika* Smitha Westalia obchodzono na jej cześć 9 czerwca: do jej świątyni szły wtedy tylko kobiety, i to boso."
+        cites:
+          - source: smith
+            passage: Vesta
+            volume: smith-3
+            pages: [1261]
+            quotes:
+              - text: "the Vestalia was celebrated in honour of the goddess, on which occasion none but women walked to the temple, and that with bare feet"
+              - text: "on the 9th of June"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:3b7d6736b31338e9
+      - id: festivals-2
+        text:
+          en: Ovid and Smith both pass on a report that her fire was renewed every year on 1 March.
+          pl: "Zarówno Owidiusz, jak i Smith przytaczają wiadomość, że jej ogień odnawiano co roku 1 marca."
+        cites:
+          - source: fasti
+            passage: 3.135–144
+            volume: fasti-1
+            pages: [161]
+            quotes:
+              - text: "the Calends of March"
+              - text: "that Vesta also may make a brave show, dressed in fresh leaves"
+              - text: "Besides ’tis said that a new fire is lighted in her secret shrine"
+          - source: smith
+            passage: Vesta
+            volume: smith-3
+            pages: [1261]
+            quotes:
+              - text: "it is stated, that every year, on the 1st of March her sacred fire, and the laurel tree which shaded her hearth, were renewed"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:9ebf71d90959c662
+flags:
+  - note: "The page never says where her fire came from, though Smith (Vesta) says that Aeneas was believed to have brought it from Troy, and Virgil, Aeneid 2.293-297, has Hector hand Vesta and the fire to him. Recommended: add one sentence to the worship, with a link to Aeneas: In Virgil's *Aeneid*, the hero Aeneas is given Vesta and her fire to take with him from Troy."
+    by: checker
+    date: 2026-12-24
+    status: resolved
+    answer: "Added as worship-6, with Hector named as the giver (standing rule of the owner, 2026-12-24)."
+  - note: "The variant v-earth departs from nothing in s1: a goddess of the hearth can also be called the Earth or the flame, and the two sentences only add to it. Recommended: drop the variant and put its content into the main text, after worship-2: In the *Fasti*, Ovid calls Vesta the same as the Earth, and also nothing but the living flame."
+    by: checker
+    date: 2026-12-24
+    status: resolved
+    answer: "The variant is dropped; its content stands in the new sentence worship-5 (standing rule of the owner, 2026-12-24)."
+  - note: 'notKnown lists the variants, so the site prints "Not known from the sources." under "Other versions". But the Fasti tell the story of the ass a second time, of the nymph Lotis (1.415–440, fasti-1, scan page 67; the harvest notes it at fasti b6-319), and there the ass is killed, while here Vesta adorns it. Recommended: drop notKnown and add a variant of the story with the title Priapus and the nymph Lotis: Earlier in the *Fasti*, Ovid tells the same story of the nymph Lotis, and there the ass is killed for its bray.'
+    by: checker
+    date: 2026-12-24
+    status: resolved
+    answer: "notKnown is dropped; the variant v-lotis is added as recommended (standing rule of the owner, 2026-12-24)."
+  - note: "Length. Guide, section 4.2: worship and festivals together have two to six sentences. Here there are eight. Is that acceptable?"
+    by: checker
+    date: 2026-12-24
+    status: resolved
+    answer: "It may stand: the session asked the Checker to judge it; each sentence says something of its own, and the page has 374 words (standing rule of the owner, 2026-12-24)."
+  - note: "Polish names that the guide does not list, on this page and in the entries on the Vestal Virgins and the Palladium: Kybele, Priap, Lotis, Galowie, Kapitol, Lacjum, Kwirynus, Westalia, westalki, Hektor, Helenos. Which forms? Recommended: these. Kybele is close to the Greek, like the names on the Greek pages, and the more Latin „Cybela” is the other possibility; Lotis is not declined. Polish has one everyday word, „westalki”, for both “Vestal Virgins” and “Vestals”, so the entry says „zwane też dziewicami Westy” for the longer name."
+    by: translator
+    lang: pl
+    date: 2026-12-24
+    status: resolved
+    answer: "These forms are taken; later Roman pages follow them (standing rule of the owner, 2026-12-24)."
+checked:
+  en:
+    date: 2026-12-24
+    fingerprint: sha256:5b5701f3874b623b49a958e9a4e30b3d1560726765b412bc547985dbfa22a5c6
+  pl:
+    date: 2026-12-24
+    fingerprint: sha256:751f8f9cb403493a3dad2b9f90d1bc243ef6a6435d25e8736219e1092f81c947
+    of: sha256:ed17e1ef74673f0c9a10c19e4c5798d5664ace02a4f91bb86d96a7436b35252d
+approvals:
+  en:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:5b5701f3874b623b49a958e9a4e30b3d1560726765b412bc547985dbfa22a5c6
+  pl:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:751f8f9cb403493a3dad2b9f90d1bc243ef6a6435d25e8736219e1092f81c947

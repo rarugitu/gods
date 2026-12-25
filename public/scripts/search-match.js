@@ -197,8 +197,8 @@ function cost(field, how) {
  * The entries that hold every word of a query, the best first: a name comes
  * before a fact, a fact before the text, and a whole word before the
  * beginning of one. Of what is equally good, the page whose own name holds
- * more of the words comes first, and then the order of the index decides. One
- * letter alone is looked for in names only.
+ * more of the words is put before the others, and then the order of the index
+ * decides. One letter alone is looked for in names only.
  *
  * Who names a mythology, or gods at all, looks for what belongs to one: a page
  * that belongs to nothing, such as "About", then comes last, unless its name holds a word.

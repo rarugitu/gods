@@ -258,7 +258,7 @@ Belongs to the variant [`v-mother`](#var-v-mother), not to the main version.
 
 #### <a id="st-counterpart-apollo"></a>`counterpart-apollo`
 
-<strong>Counterparts: Apollo<sup>→ roman/apollo, no page yet</sup></strong>
+<strong>Counterparts: Apollo<sup>→ roman/apollo</sup></strong>
 
 - Smith, *Dictionary of Greek and Roman Biography and Mythology*, Apollo<br>source `smith` · rank 20 · group B · volume `smith-1` · [scan page 250](https://archive.org/details/dictionaryofgre01smituoft/page/n249/mode/1up) (printed 232)
 
@@ -1391,9 +1391,10 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 
 ### <a id="g-asclepius"></a>Asclepius (`glossary:asclepius`)
 
-- **File:** [`content/glossary/asclepius.yaml`](../../../content/glossary/asclepius.yaml) · Person · Greek
+- **File:** [`content/glossary/asclepius.yaml`](../../../content/glossary/asclepius.yaml) · Person · Greek, Roman
 - **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
 - **Term:** Asclepius
+- **Other spellings:** Aesculapius (`en`, English); Eskulap (`pl`, Polski)
 
 #### <a id="g-asclepius--g1"></a>`g1`
 
@@ -1620,7 +1621,7 @@ The fingerprint does not cover the checker's verdicts and the flags: they are no
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
 | `greek/apollo` | `en` | `sha256:46fbe5c371863284df14189ec937962812d3feec93baa84858a6a7d2ff98b1e7` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
-| `glossary:asclepius` | `en` | `sha256:810c8d1df0cc4eeb768909085706dac18508f3cc2bd64007876ee8cb39d837ff`<br>recorded with `with: greek/apollo` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
+| `glossary:asclepius` | `en` | `sha256:1cfa584bcdba457eab884c8c108433dbd85f5c636be501461e6ddaa47ae13260`<br>recorded with `with: greek/apollo` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 | `glossary:delos` | `en` | `sha256:f68debcfb1c231600e7a3576a40bbb486f59b7630d5b6bf2087564eb9e3a6efe`<br>recorded with `with: greek/apollo` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 | `glossary:delphi` | `en` | `sha256:1226f3003c63bb4e97cdf10177461a0ea4de9957cb5c7c6fdfa4adb3165222d0`<br>recorded with `with: greek/apollo` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 | `image:apollo-fragment-cleveland` | `en` | `sha256:df91268995175d37bea8085ca19f6268ac10ab6ba4e60c2927eae97bd431d691` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |

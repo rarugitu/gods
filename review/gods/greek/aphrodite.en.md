@@ -383,7 +383,7 @@ Belongs to the variant [`v-eros`](#var-v-eros), not to the main version.
 
 #### <a id="st-counterpart-venus"></a>`counterpart-venus`
 
-<strong>Counterparts: Venus<sup>→ roman/venus, no page yet</sup></strong>
+<strong>Counterparts: Venus<sup>→ roman/venus</sup></strong>
 
 - Smith, *Dictionary of Greek and Roman Biography and Mythology*, Venus<br>source `smith` · rank 20 · group B · volume `smith-3` · [scan page 1251](https://archive.org/details/dictionaryofgree03smituoft/page/n1250/mode/1up) (printed 1239)
 

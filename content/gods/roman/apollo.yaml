@@ -1,0 +1,954 @@
+# Apollo. Approved by the checks in both languages, 2026-12-24.
+id: apollo
+pantheon: roman
+type: god
+name:
+  en: Apollo
+  pl: "Apollo"
+original:
+  text: Apollo
+  lang: la
+otherNames:
+  - text: Phoebus
+    lang: en
+    cites:
+      - source: metamorphoses
+        passage: 1.452–455
+        volume: metamorphoses-1
+        pages: [55]
+        quotes:
+          - text: "Now the first love of Phoebus was Daphne"
+          - text: "Delian Apollo, while still exulting over his conquest of the serpent"
+  - text: Feb
+    lang: pl
+domains:
+  - domain: prophecy
+    cites:
+      - source: aeneid
+        passage: 6.9–12
+        volume: aeneid-1
+        pages: [533]
+        quotes:
+          - text: "the heights, where Apollo sits enthroned"
+          - text: "into whom the Delian seer breathes a mighty mind and soul, revealing the future"
+      - source: edition-notes
+        work: metamorphoses-2
+        passage: p. 438
+        volume: metamorphoses-2
+        pages: [448]
+        quotes:
+          - text: "Apollo, son of Jupiter"
+          - text: "the god of prophecy"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:56a029857cb0ff42
+  - domain: healing
+    cites:
+      - source: metamorphoses
+        passage: 1.490–522
+        volume: metamorphoses-1
+        pages: [57, 59]
+        quotes:
+          - text: "Phoebus loves Daphne at sight"
+            page: 57
+          - text: "The art of medicine is my discovery. I am called Help-Bringer throughout the world"
+            page: 59
+      - source: edition-notes
+        work: metamorphoses-2
+        passage: p. 438
+        volume: metamorphoses-2
+        pages: [448]
+        quotes:
+          - text: "Apollo, son of Jupiter"
+          - text: "god of the healing art"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:e7d97eae102a0fb6
+  - domain: music
+    cites:
+      - source: aeneid
+        passage: 12.391–394
+        volume: aeneid-2
+        pages: [337, 339]
+        quotes:
+          - text: "now drew near Iapyx"
+            page: 337
+          - text: "to whom once gladly did Apollo’s self, with love’s sting smitten, offer his own arts, his own powers—his augury, his lyre and swift arrows"
+            page: 339
+      - source: edition-notes
+        work: metamorphoses-2
+        passage: p. 438
+        volume: metamorphoses-2
+        pages: [448]
+        quotes:
+          - text: "Apollo, son of Jupiter"
+          - text: "god of music and especially of the lyre"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:c760ad5daaa60a0e
+  - domain: archery
+    cites:
+      - source: aeneid
+        passage: 12.391–394
+        volume: aeneid-2
+        pages: [337, 339]
+        quotes:
+          - text: "now drew near Iapyx"
+            page: 337
+          - text: "to whom once gladly did Apollo’s self, with love’s sting smitten, offer his own arts, his own powers—his augury, his lyre and swift arrows"
+            page: 339
+      - source: edition-notes
+        work: metamorphoses-2
+        passage: p. 438
+        volume: metamorphoses-2
+        pages: [448]
+        quotes:
+          - text: "Apollo, son of Jupiter"
+          - text: "god of the bow"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:80a7f0fc781458b7
+symbols:
+  - id: laurel
+    name: { en: laurel, pl: wawrzyn }
+    cites:
+      - source: metamorphoses
+        passage: 1.553–559
+        volume: metamorphoses-1
+        pages: [61]
+        quotes:
+          - text: "even now in this new form Apollo loved her"
+          - text: "My hair, my lyre, my quiver shall always be entwined with thee, O laurel"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:ba8415f4140b9222
+  - id: lyre
+    name: { en: lyre, pl: lira }
+    cites:
+      - source: aeneid
+        passage: 12.391–394
+        volume: aeneid-2
+        pages: [337, 339]
+        quotes:
+          - text: "now drew near Iapyx"
+            page: 337
+          - text: "to whom once gladly did Apollo’s self, with love’s sting smitten, offer his own arts, his own powers—his augury, his lyre and swift arrows"
+            page: 339
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:e2aed1b7033d400d
+  - id: bow
+    name: { en: bow, pl: łuk }
+    cites:
+      - source: aeneid
+        passage: 8.704–705
+        volume: aeneid-2
+        pages: [121]
+        quotes:
+          - text: "Actian Apollo saw the sight, and from above was bending his bow"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:fe4196a7a65cf7f5
+  - id: raven
+    name: { en: raven, pl: kruk }
+    cites:
+      - source: fasti
+        passage: 2.247–251
+        volume: fasti-1
+        pages: [107]
+        quotes:
+          - text: "Go, my bird,’ said Phoebus"
+          - text: "The raven caught up a gilded bowl in his hooked claws"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:7b923b6575807182
+relatives:
+  - id: parent-jupiter
+    kind: parent
+    name: { en: Jupiter, pl: Jowisz }
+    ref: jupiter
+    cites:
+      - source: metamorphoses
+        passage: 1.490–517
+        volume: metamorphoses-1
+        pages: [57, 59]
+        quotes:
+          - text: "Phoebus loves Daphne at sight"
+            page: 57
+          - text: "Jove is my father"
+            page: 59
+      - source: edition-notes
+        work: metamorphoses-2
+        passage: p. 438
+        volume: metamorphoses-2
+        pages: [448]
+        quotes:
+          - text: "Apollo, son of Jupiter"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:5c2c6a92781e1043
+  - id: parent-latona
+    kind: parent
+    name: { en: Latona, pl: Latona }
+    cites:
+      - source: metamorphoses
+        passage: 6.204–215
+        volume: metamorphoses-1
+        pages: [323]
+        quotes:
+          - text: "she thus addressed Apollo and Diana: “Lo, I, your mother, proud of your birth"
+          - text: "To this story of her wrongs Latona would have added prayers"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:65d4ed06e75021a9
+  - id: sibling-diana
+    kind: sibling
+    name: { en: Diana, pl: Diana }
+    ref: diana
+    cites:
+      - source: metamorphoses
+        passage: 6.204–215
+        volume: metamorphoses-1
+        pages: [323]
+        quotes:
+          - text: "she thus addressed Apollo and Diana: “Lo, I, your mother, proud of your birth"
+      - source: edition-notes
+        work: metamorphoses-2
+        passage: p. 438
+        volume: metamorphoses-2
+        pages: [448]
+        quotes:
+          - text: "Latona; twin brother of Diana"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:e039c6b002138687
+  - id: consort-coronis
+    kind: consort
+    name: { en: Coronis, pl: Koronis }
+    cites:
+      - source: fasti
+        passage: "1.291"
+        volume: fasti-1
+        pages: [57]
+        quotes:
+          - text: "received him whom the nymph Coronis bore to Phoebus"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:e27c1e9058f23257
+  - id: child-aesculapius
+    kind: child
+    name: { en: Aesculapius, pl: Eskulap }
+    cites:
+      - source: metamorphoses
+        passage: 15.638–639
+        volume: metamorphoses-2
+        pages: [421]
+        quotes:
+          - text: "Nor have you any need of Apollo to abate your troubles, but of Apollo’s son"
+      - source: edition-notes
+        work: metamorphoses-2
+        passage: p. 434
+        volume: metamorphoses-2
+        pages: [444]
+        quotes:
+          - text: "Aesculapius, son of Apollo and Coronis"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:8c52cab797a6b73a
+  - id: counterpart-apollo
+    kind: counterpart
+    name: { en: Apollo, pl: Apollo }
+    ref: greek/apollo
+    cites:
+      - source: smith
+        passage: Apollo
+        volume: smith-1
+        pages: [250]
+        quotes:
+          - text: "The Romans be- came acquainted with this divinity through the Greeks, and adopted all their notions and ideas about him from the latter people."
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:74c061b045d9d2fe
+image: apollo-relief-cleveland
+summary:
+  - id: s1
+    text:
+      en: Apollo is a son of [[jupiter|Jupiter]] and the goddess Latona, and the twin brother of [[diana|Diana]].
+      pl: "Apollo jest synem [[jupiter|Jowisza]] i bogini Latony oraz bratem bliźniakiem [[diana|Diany]]."
+    cites:
+      - source: metamorphoses
+        passage: 6.204–215
+        volume: metamorphoses-1
+        pages: [323]
+        quotes:
+          - text: "The goddess was angry, and on the top of Cynthus she thus addressed Apollo and Diana: “Lo, I, your mother"
+          - text: "To this story of her wrongs Latona would have added prayers"
+      - source: edition-notes
+        work: metamorphoses-2
+        passage: p. 438
+        volume: metamorphoses-2
+        pages: [448]
+        quotes:
+          - text: "Apollo, son of Jupiter"
+          - text: "Latona; twin brother of Diana"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:65c13fe11c4f08e1
+  - id: s2
+    text:
+      en: In Ovid's *Metamorphoses*, he says that he reveals past, present and future, and that he discovered medicine.
+      pl: "W *Metamorfozach* Owidiusza Apollo mówi, że odsłania przeszłość, teraźniejszość i przyszłość oraz że odkrył sztukę leczenia."
+    cites:
+      - source: metamorphoses
+        passage: 1.490–522
+        volume: metamorphoses-1
+        pages: [57, 59]
+        quotes:
+          - text: "Phoebus loves Daphne at sight"
+            page: 57
+          - text: "I who pursue thee am no enemy"
+            page: 57
+          - text: "By me what shall be, has been, and what is are all revealed"
+            page: 59
+          - text: "The art of medicine is my discovery"
+            page: 59
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:9201d440e4c819e1
+  - id: s3
+    text:
+      en: According to Smith's *Dictionary*, the early Romans show no trace of his worship and came to know him through the Greeks.
+      pl: "Według *Słownika* Smitha u najdawniejszych Rzymian nie ma śladu jego kultu, a poznali oni Apollina dzięki Grekom."
+    cites:
+      - source: smith
+        passage: Apollo
+        volume: smith-1
+        pages: [250]
+        quotes:
+          - text: "In the religion of the early Romans there is no trace of the worship of Apollo. The Romans be- came acquainted with this divinity through the Greeks"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:2a36f9442da248fe
+myths:
+  - id: daphne
+    title:
+      en: Daphne and the laurel
+      pl: "Dafne i wawrzyn"
+    claims:
+      - id: daphne-1
+        text:
+          en: In Ovid's *Metamorphoses*, Cupid, the son of [[venus|Venus]], shoots Apollo, who has mocked him, with a golden arrow that kindles love.
+          pl: "W *Metamorfozach* Owidiusza Kupidyn, syn [[venus|Wenus]], trafia Apollina, który z niego szydził, złotą strzałą rozpalającą miłość."
+        cites:
+          - source: metamorphoses
+            passage: 1.452–474
+            volume: metamorphoses-1
+            pages: [55]
+            quotes:
+              - text: "the malicious wrath of Cupid"
+              - text: "What hast thou to do with the arms of men, thou wanton boy?"
+              - text: "And to him Venus’ son replied"
+              - text: "The one which kindles love is of gold"
+              - text: "with the other he smote Apollo"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:d08a46a474c9d543
+      - id: daphne-2
+        text:
+          en: He shoots Daphne, the daughter of a river-god, with one tipped with lead, which drives love away.
+          pl: "Dafne, córkę boga rzeki, trafia strzałą z ołowianym grotem, która odpędza miłość."
+        cites:
+          - source: metamorphoses
+            passage: 1.452–474
+            volume: metamorphoses-1
+            pages: [55]
+            quotes:
+              - text: "Daphne, daughter of Peneus, the river-god"
+              - text: "one puts to flight, the other kindles the flame of love"
+              - text: "the other is blunt and tipped with lead"
+              - text: "This last the god fixed in the heart of Peneus’ daughter"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:4bffe9be2473da4a
+      - id: daphne-3
+        text:
+          en: Apollo wants to marry her, but she runs from him.
+          pl: "Apollo chce ją poślubić, ale Dafne przed nim ucieka."
+        cites:
+          - source: metamorphoses
+            passage: 1.490–504
+            volume: metamorphoses-1
+            pages: [57]
+            quotes:
+              - text: "Phoebus loves Daphne at sight, and longs to wed her"
+              - text: "But she flees him swifter than the fleeting breeze, nor does she stop when he calls after her"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:b70be1d75c8397b9
+      - id: daphne-4
+        text:
+          en: When her strength fails, she begs her father to change and destroy her beauty.
+          pl: "Gdy opuszczają ją siły, błaga ojca, by odmienił i zniszczył jej urodę."
+        cites:
+          - source: metamorphoses
+            passage: 1.543–547
+            volume: metamorphoses-1
+            pages: [61]
+            quotes:
+              - text: "Now was her strength all gone"
+              - text: "seeing her father's waters near, she cried"
+              - text: "change and destroy this beauty by which I pleased"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:4b686659267bc9cb
+        flags:
+          - note: "Daphne does not ask to be changed as a whole: “change and destroy this beauty by which I pleased o'er well”. Recommended: “When her strength fails, she begs her father to change and destroy her beauty.”"
+            by: checker
+            date: 2026-12-24
+            status: resolved
+            answer: "As recommended (standing rule of the owner, 2026-12-24)."
+      - id: daphne-5
+        text:
+          en: Her hair turns to leaves, her arms to branches and her feet to roots.
+          pl: "Jej włosy zamieniają się w liście, ręce w gałęzie, a stopy w korzenie."
+        cites:
+          - source: metamorphoses
+            passage: 1.548–552
+            volume: metamorphoses-1
+            pages: [61]
+            quotes:
+              - text: "Her hair was changed to leaves, her arms to branches. Her feet, but now so swift, grew fast in sluggish roots"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:715523313ffc455d
+      - id: daphne-6
+        text:
+          en: Since she cannot be his wife, Apollo says, she shall be his tree, the laurel.
+          pl: "Skoro Dafne nie może być jego żoną, mówi Apollo, będzie jego drzewem, wawrzynem."
+        cites:
+          - source: metamorphoses
+            passage: 1.553–559
+            volume: metamorphoses-1
+            pages: [61]
+            quotes:
+              - text: "even now in this new form Apollo loved her"
+              - text: "Since thou canst not be my bride, thou shalt at least be my tree. My hair, my lyre, my quiver shall always be entwined with thee, O laurel."
+                shown:
+                  en: {}
+          - source: przemiany
+            passage: 1.568–570
+            volume: przemiany-1
+            pages: [92]
+            quotes:
+              - text: "Kiedy nie możesz Dafne zostać moją zoną, Będziesz choć drzewem mojem; twym liściem uwieńczę Kołczany, łuki, liry, i skronie młodzieńcze."
+                shown:
+                  pl:
+                    text: |-
+                      Kiedy nie możesz Dafne zostać moją żoną,
+                      Będziesz choć drzewem mojem; twym liściem uwieńczę
+                      Kołczany, łuki, liry, i skronie młodzieńcze.
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:43b7df24374073ad
+      - id: daphne-7
+        text:
+          en: He promises that Roman generals will wear it in their triumphs.
+          pl: "Obiecuje, że rzymscy wodzowie będą nosić wawrzyn podczas swoich triumfów."
+        cites:
+          - source: metamorphoses
+            passage: 1.553–561
+            volume: metamorphoses-1
+            pages: [61]
+            quotes:
+              - text: "even now in this new form Apollo loved her"
+              - text: "With thee shall Roman generals wreathe their heads, when shouts of joy shall acclaim their triumph"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:bb1898c1dd396c2c
+  - id: sibyl
+    title:
+      en: The Sibyl of Cumae
+      pl: "Sybilla z Kume"
+    claims:
+      - id: sibyl-1
+        text:
+          en: In the *Metamorphoses*, the Sibyl, Apollo's priestess at Cumae, leads the hero [[glossary:aeneas|Aeneas]] through the underworld.
+          pl: "W *Metamorfozach* Sybilla, kapłanka Apollina w Kume, prowadzi herosa [[glossary:aeneas|Eneasza]] przez podziemia."
+        cites:
+          - source: metamorphoses
+            passage: 14.104–121
+            volume: metamorphoses-2
+            pages: [317, 319]
+            quotes:
+              - text: "entering the grotto of the long-lived sibyl"
+                page: 317
+              - text: "with my guidance you shall see the dwell- ings of Elysium"
+                page: 319
+              - text: "Aeneas obeyed; then saw grim Orcus' pos- sessions"
+                page: 319
+          - source: edition-notes
+            work: metamorphoses-2
+            passage: p. 491
+            volume: metamorphoses-2
+            pages: [501]
+            quotes:
+              - text: "Sibylla, the priestess of Apollo at his temple in Cumae"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:1566154859fae7e4
+      - id: sibyl-2
+        text:
+          en: On the way back she tells him that Apollo once loved her and let her choose a gift.
+          pl: "W drodze powrotnej opowiada mu, że Apollo kiedyś ją kochał i pozwolił jej wybrać dar."
+        cites:
+          - source: metamorphoses
+            passage: 14.120–136
+            volume: metamorphoses-2
+            pages: [319, 321]
+            quotes:
+              - text: "As he retraced his weary steps along the upward way"
+                page: 319
+              - text: "had my virgin modesty consented to Phoe- bus'love"
+                page: 319
+              - text: "sought to break my will with gifts"
+                page: 319
+              - text: "maiden of Cumae, and you shall have your choice"
+                page: 321
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:5fda9433648a5e1f
+      - id: sibyl-3
+        text:
+          en: She asked for as many years as a heap of sand had grains, but forgot to ask for lasting youth.
+          pl: "Poprosiła o tyle lat, ile ziaren było w kopcu piasku, ale zapomniała poprosić o trwałą młodość."
+        cites:
+          - source: metamorphoses
+            passage: 14.136–139
+            volume: metamorphoses-2
+            pages: [321]
+            quotes:
+              - text: "as many years of life as there were sand-grains in the pile; but I forgot to ask that those years might be perpetually young"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:2f6de369ea12cf9c
+      - id: sibyl-4
+        text:
+          en: Apollo gave her the years and promised her youth too for her love, but she refused him.
+          pl: "Apollo dał jej te lata, a za jej miłość obiecał także młodość, ale Sybilla go odtrąciła."
+        cites:
+          - source: metamorphoses
+            passage: 14.140–142
+            volume: metamorphoses-2
+            pages: [321]
+            quotes:
+              - text: "He granted me the years, and promised endless youth as well, if I would yield to love. I spurned Phoebus' gift and am still unwedded."
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:6109fae86572b5cd
+      - id: sibyl-5
+        text:
+          en: She has lived seven centuries, she says, and has 300 years still to live.
+          pl: "Przeżyła już, jak mówi, siedem stuleci, a ma przed sobą jeszcze 300 lat życia."
+        cites:
+          - source: metamorphoses
+            passage: 14.143–146
+            volume: metamorphoses-2
+            pages: [321]
+            quotes:
+              - text: "you see me after seven centuries of life"
+              - text: "I still must behold three hundred harvest-times, three hundred vintages"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:6a3b66fe32ad8aa4
+      - id: sibyl-6
+        text:
+          en: Age will shrink her to a tiny thing, she says, but the fates will leave her her voice.
+          pl: "Starość, jak mówi, skurczy ją do czegoś maleńkiego, ale przeznaczenie pozostawi jej głos."
+        cites:
+          - source: metamorphoses
+            passage: 14.147–153
+            volume: metamorphoses-2
+            pages: [321]
+            quotes:
+              - text: "length of days will shrivel me from my full form to but a tiny thing"
+              - text: "the fates will leave me my voice"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:72e47555cef679e8
+  - id: aesculapius
+    title:
+      en: The healer comes to Rome
+      pl: "Uzdrowiciel przybywa do Rzymu"
+    claims:
+      - id: aesculapius-1
+        text:
+          en: In the *Metamorphoses*, the Romans, struck by a plague, ask Apollo's oracle at [[glossary:delphi|Delphi]] for help.
+          pl: "W *Metamorfozach* Rzymianie, których dotknęła zaraza, proszą o pomoc wyrocznię Apollina w [[glossary:delphi|Delfach]]."
+        cites:
+          - source: metamorphoses
+            passage: 15.626–637
+            volume: metamorphoses-2
+            pages: [419, 421]
+            quotes:
+              - text: "a deadly pestilence had corrupted Latium's air"
+                page: 419
+              - text: "coming to Delphi, situate in the earth's central spot, the sacred oracle of Phoebus, they begged"
+                page: 419
+              - text: "end the woes of their great city"
+                page: 419
+              - text: "from this place you should have sought, O Roman"
+                page: 421
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:75491c2fea92f108
+      - id: aesculapius-2
+        text:
+          en: The god answers that they need not him but his son.
+          pl: "Bóg odpowiada, że potrzebują nie jego, lecz jego syna."
+        cites:
+          - source: metamorphoses
+            passage: 15.637–640
+            volume: metamorphoses-2
+            pages: [421]
+            quotes:
+              - text: "Nor have you any need of Apollo to abate your troubles, but of Apollo’s son"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:8850bf5d78ea63cb
+      - id: aesculapius-3
+        text:
+          en: So they send a ship to Epidaurus in Greece, the home of his son [[glossary:asclepius|Aesculapius]].
+          pl: "Wysyłają więc okręt do Epidauros w Grecji, gdzie mieszka syn Apollina, [[glossary:asclepius|Eskulap]]."
+        cites:
+          - source: metamorphoses
+            passage: 15.641–645
+            volume: metamorphoses-2
+            pages: [421]
+            quotes:
+              - text: "they sought in what city the son of Phoebus dwelt, and sent an embassy by ship to seek out the"
+              - text: "the council of the Grecian elders"
+          - source: edition-notes
+            work: metamorphoses-2
+            passage: p. 454
+            volume: metamorphoses-2
+            pages: [464]
+            quotes:
+              - text: "Epidaurius, from Epidaurus, a city of Argolis, sacred to Aescu- lapius"
+          - source: edition-notes
+            work: metamorphoses-2
+            passage: p. 434
+            volume: metamorphoses-2
+            pages: [444]
+            quotes:
+              - text: "Aesculapius, son of Apollo and Coronis"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:aac8f8ffcad143e5
+      - id: aesculapius-4
+        text:
+          en: While the elders there disagree, the healing god appears to a Roman in a dream and promises to come as a serpent.
+          pl: "Podczas gdy tamtejsza starszyzna nie może się zgodzić, bóg uzdrowiciel ukazuje się jednemu z Rzymian we śnie i obiecuje przybyć pod postacią węża."
+        cites:
+          - source: metamorphoses
+            passage: 15.645–664
+            volume: metamorphoses-2
+            pages: [421]
+            quotes:
+              - text: "The elders disagreed and sat with varying minds"
+              - text: "health-giving god seem in your dreams to stand before your couch, O Roman"
+              - text: "I shall come and leave my shrine. Only look upon this serpent"
+              - text: "I shall change myself to this"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:d40b24736eec0624
+      - id: aesculapius-5
+        text:
+          en: In that shape he goes on board the ship.
+          pl: "W tej postaci wchodzi na pokład okrętu."
+        cites:
+          - source: metamorphoses
+            passage: 15.669–693
+            volume: metamorphoses-2
+            pages: [423]
+            quotes:
+              - text: "god, in the form of a serpent with high crest"
+              - text: "took his place within the Ausonian ship"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:b68940b22e561b6c
+      - id: aesculapius-6
+        text:
+          en: On the island in the Tiber, in Rome, he takes his divine form again and ends the plague.
+          pl: "Na wyspie na Tybrze, w Rzymie, znów przybiera boską postać i kładzie kres zarazie."
+        cites:
+          - source: metamorphoses
+            passage: 15.624–627
+            volume: metamorphoses-2
+            pages: [419]
+            quotes:
+              - text: "the island bathed by the deep Tiber"
+              - text: "a deadly pestilence had corrupted Latium's air"
+          - source: metamorphoses
+            passage: 15.736–744
+            volume: metamorphoses-2
+            pages: [427]
+            quotes:
+              - text: "And now the ship had entered Rome"
+              - text: "serpent-son of Phoebus disembarked from the Latian ship and, resuming his heavenly form, put an end to the people's woes"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:f632e6136af81778
+  - id: shared
+    title:
+      en: Shared myths
+      pl: "Wspólne mity"
+    claims:
+      - id: shared-1
+        text:
+          en: Ovid tells how a raven betrays Coronis, whom Apollo loves; it is told on the page of the [[greek/apollo|Greek Apollo]].
+          pl: "Owidiusz opowiada, jak kruk donosi na Koronis, którą kocha Apollo; można o tym przeczytać na stronie [[greek/apollo|greckiego Apollina]]."
+        cites:
+          - source: metamorphoses
+            passage: 2.596–608
+            volume: metamorphoses-1
+            pages: [121, 123]
+            quotes:
+              - text: "In reply to all this the raven said"
+                page: 121
+              - text: "told him that he had seen Coronis lying beside the youth of Thessaly. When that charge was heard the laurel glided from the lover's head"
+                page: 123
+              - text: "right, O Phoebus"
+                page: 123
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:2b3d8de59869129c
+variants:
+  - id: v-laurel
+    of: daphne-5
+    title:
+      en: Daphne and the earth
+      pl: "Dafne i Ziemia"
+    claims:
+      - id: v-laurel-1
+        text:
+          en: Smith's *Dictionary* tells that Daphne, pursued by Apollo, prays to her mother, the Earth, who takes her in and creates the laurel to console him.
+          pl: "*Słownik* Smitha podaje, że ścigana przez Apollina Dafne modli się do swojej matki, Ziemi, która przyjmuje ją do siebie i na pocieszenie boga stwarza wawrzyn."
+        cites:
+          - source: smith
+            passage: Daphne
+            volume: smith-1
+            pages: [957]
+            quotes:
+              - text: "loved and pursued by Apollo"
+              - text: "she prayed to her mother, Ge, who opened the earth and received her, and in order to console Apollo she created the ever-green laurel-tree"
+          - source: smith
+            passage: Gaea
+            volume: smith-2
+            pages: [209]
+            quotes:
+              - text: "the personification of the earth"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:2468299a4cd05212
+        flags:
+          - note: "The guide (section 8) gives a Roman page the Roman names, and “Ge” is Greek; “is taken in” does not say that the earth opens for her. Recommended: “Smith's *Dictionary* tells that Daphne, pursued by Apollo, prays to her mother, the Earth, who takes her in and creates the laurel to console him.” (25 words)"
+            by: checker
+            date: 2026-12-24
+            status: resolved
+            answer: "As recommended (standing rule of the owner, 2026-12-24)."
+sections:
+  - kind: worship
+    claims:
+      - id: worship-1
+        text:
+          en: His worship in Rome is first heard of, says Smith's *Dictionary*, when a temple was raised in the 5th century BC to avert a plague.
+          pl: "Według *Słownika* Smitha pierwsza wiadomość o jego kulcie w Rzymie dotyczy świątyni, którą wzniesiono w V w. p.n.e., by zażegnać zarazę."
+        cites:
+          - source: smith
+            passage: Apollo
+            volume: smith-1
+            pages: [250]
+            quotes:
+              - text: "But the first time that we hear of the worship of Apollo at Rome is in the year b. c. 430, when, for the purpose of averting a plague, a temple was raised to him"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:bbb254b2447b4965
+        flags:
+          - note: "Two articles of Smith's Dictionary date the first temple differently: Apollo gives 430 BC for its raising and a dedication soon after, Mento gives 431 BC for the dedication by the same consul. Recommended: “in the 5th century BC”, which both support."
+            by: drafter
+            date: 2026-12-24
+            status: resolved
+            answer: "“In the 5th century BC”, as recommended (standing rule of the owner, 2026-12-24)."
+      - id: worship-2
+        text:
+          en: In the *Aeneid*, Aeneas' shield shows Apollo bending his bow over the sea battle of Actium, and the enemies of the emperor Augustus flee.
+          pl: "W *Eneidzie* tarcza Eneasza ukazuje Apollina, który napina łuk nad bitwą morską pod Akcjum, a wrogowie cesarza Augusta uciekają."
+        cites:
+          - source: aeneid
+            passage: 8.606–625
+            volume: aeneid-2
+            pages: [113, 115]
+            quotes:
+              - text: "Hither come father Aeneas"
+                page: 113
+              - text: "the shield's ineffable fabric"
+                page: 115
+          - source: aeneid
+            passage: 8.675–681
+            volume: aeneid-2
+            pages: [119]
+            quotes:
+              - text: "In the centre could be seen brazen ships with Actium’s battle"
+              - text: "Here Augustus Caesar, leading Italians to strife"
+          - source: aeneid
+            passage: 8.704–706
+            volume: aeneid-2
+            pages: [121]
+            quotes:
+              - text: "Actian Apollo saw the sight, and from above was bending his bow; at that terror all Egypt and India, all Arabians, all Sabaeans, turned to flee"
+          - source: aeneid
+            passage: "8.729"
+            volume: aeneid-2
+            pages: [123]
+            quotes:
+              - text: "Such sights he admires on the shield of Vulcan"
+          - source: smith
+            passage: Augustus
+            volume: smith-1
+            pages: [442]
+            quotes:
+              - text: "AUGUSTUS, the first emperor of the Roman empire"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:99a0b4e080068e8c
+      - id: worship-3
+        text:
+          en: According to Smith's *Dictionary*, Augustus dedicated a temple to him on the Palatine, a hill in Rome, in memory of that battle.
+          pl: "Według *Słownika* Smitha August na pamiątkę tej bitwy poświęcił Apollinowi świątynię na Palatynie, wzgórzu w Rzymie."
+        cites:
+          - source: smith
+            passage: Palatinus
+            volume: smith-3
+            pages: [105]
+            quotes:
+              - text: "a surname of Apollo at Rome, where Augustus, in commemoration of the battle of Actium, dedicated a temple to the god on the Pala- tine hill"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:13488366c630f790
+        flags:
+          - note: "Goes with the flag on worship-2: once Augustus is called the emperor there, the words “the emperor” are not needed here. Recommended: “According to Smith's *Dictionary*, Augustus dedicated a temple to him on the Palatine, a hill in Rome, in memory of that battle.”"
+            by: checker
+            date: 2026-12-24
+            status: resolved
+            answer: "As recommended (standing rule of the owner, 2026-12-24)."
+  - kind: festivals
+    claims:
+      - id: festivals-1
+        text:
+          en: In the *Aeneid*, Aeneas vows him a marble temple and feast days in his name.
+          pl: "W *Eneidzie* Eneasz ślubuje Apollinowi marmurową świątynię i święta noszące jego imię."
+        cites:
+          - source: aeneid
+            passage: 6.51–70
+            volume: aeneid-1
+            pages: [537]
+            quotes:
+              - text: "Trojan Aeneas ? For till then"
+              - text: "their king pours forth prayers from inmost heart"
+              - text: "Then to Phoebus and Trivia will I set up a temple of solid mai-ble, and festal days in Phoebus' name"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:7bc9a4d7e4cf4a7e
+      - id: festivals-2
+        text:
+          en: According to Smith's *Dictionary*, the {{la|ludi Apollinares}}, games in honour of Apollo, were founded in 212 BC.
+          pl: "Według *Słownika* Smitha igrzyska na cześć Apollina, po łacinie {{la|ludi Apollinares}}, ustanowiono w 212 r. p.n.e."
+        cites:
+          - source: smith
+            passage: Apollo
+            volume: smith-1
+            pages: [250]
+            quotes:
+              - text: "in b. c. 212, the ludi ApoUinares were instituted in honour of Apollo"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:07a5921cfde4e89f
+flags:
+  - note: "Polish names that the guide does not list: Eskulap (the Roman form that Polish has in use; the page of the Greek Apollo and the glossary keep Asklepios), Koronis and Dafne (not declined, like Arachne), Sybilla, Kume (not declined), Epidauros, Akcjum, Palatyn. Recommended: these forms."
+    by: translator
+    lang: pl
+    date: 2026-12-24
+    status: resolved
+    answer: "These forms are taken (standing rule of the owner, 2026-12-24)."
+  - note: "“The fates” in sibyl-6: „los” or „przeznaczenie”? Recommended: „przeznaczenie”: „los pozostawi jej głos” rhymes by accident, and „los” also means a lot that is drawn."
+    by: checker
+    lang: pl
+    date: 2026-12-24
+    status: resolved
+    answer: "„Przeznaczenie”, as recommended (standing rule of the owner, 2026-12-24)."
+  - note: "“Feast days in his name” in festivals-1: „święta jego imienia” or „święta noszące jego imię”? Recommended: the second; the first sounds like a school named after a patron."
+    by: checker
+    lang: pl
+    date: 2026-12-24
+    status: resolved
+    answer: "„Święta noszące jego imię”, as recommended (standing rule of the owner, 2026-12-24)."
+checked:
+  en:
+    date: 2026-12-24
+    fingerprint: sha256:6ffdcb43fe23f052b3c30d7ff2dc8e36d960ba5cdecfffb139392e114855b678
+  pl:
+    date: 2026-12-24
+    fingerprint: sha256:80b0adcf8ad1b6667cca2dc02677e5fed4c37d47527591dfe3bb6aa35aad0df1
+    of: sha256:a5b1cb0ca4758b3575595c42b241a2b8dea70f01dc564521f5c3c1e7cbd23d38
+approvals:
+  en:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:6ffdcb43fe23f052b3c30d7ff2dc8e36d960ba5cdecfffb139392e114855b678
+  pl:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:80b0adcf8ad1b6667cca2dc02677e5fed4c37d47527591dfe3bb6aa35aad0df1

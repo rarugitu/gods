@@ -1,0 +1,402 @@
+god: roman/juno
+source: fasti
+harvested: 2026-12-24
+
+search:
+  - how: "node tools/sources/find.ts roman/juno --source fasti --content text: 36 hits (32 sure, 4 to read); --content notes: 2 hits, not harvested here (the editor's preface). Every hit was read in context. Of the 4 hits to read, 'daughter of Saturn' on scan pages 301 and 373 is Juno and on 363 is Vesta; 'iuno' on 371 stands in a critical note"
+  - how: "All six books were read whole in the English (the 178 odd scan pages 41–395), once for eight gods; every page that gave a passage has a hit"
+  - how: "Every address was set by the Latin of the facing page, its lines counted from the first line that the page index gives. The Latin was not searched for Iuno by itself"
+  - how: "Left out as bare mentions or repetition: 1.638 ('where high Moneta lifts her steps', scan page 81, beside the temple of Concord), 2.605–608 (the nymph Lara tells Juno of Jupiter's love for Juturna), 3.83 (Juno worshipped by Sparta and Mycenae; see 6.47), 3.767–770 (the unnamed stepmother who seeks the child Bacchus), 4.720 (a sign of the zodiac 'against the will of Juno')"
+  - how: "The page heads, the headings with the dates and the critical notes are the editor's; no statement rests on them. The poem stops at the end of June"
+coverage: full
+unread: ""
+
+passages:
+  - id: b1-55
+    passage: "1.55"
+    volume: fasti-1
+    pages: [43]
+    topics: [worship, festivals]
+    says: >-
+      The Calends, the first day of the month, are given to the worship
+      of Juno in Italy.
+    quotes:
+      - text: "The worship of Juno claims Ausonia’s Calends"
+        page: 43
+    names: [Juno]
+    note: >-
+      Of every month (1.61: "These remarks
+      apply to the whole calendar", scan page 45). "Ausonia's" is the
+      page's word for "of Italy".
+  - id: b1-265
+    passage: "1.265–266"
+    volume: fasti-1
+    pages: [57]
+    topics: [myth]
+    story: janus-and-the-sabines
+    says: >-
+      When the Sabines attacked the citadel, Saturn's envious daughter
+      took the bars from the gate for them.
+    quotes:
+      - text: "the gate from which Saturn’s envious daughter had removed"
+        page: 57
+    names: ["Saturn's envious daughter"]
+    note: >-
+      Janus speaks. The page does not name her; Latin 1.265 "Saturnia".
+      Juno is "Saturn's daughter" at 2.191 (scan page 103) too, and says
+      at 6.49 that she favoured old Tatius.
+  - id: b2-55
+    passage: "2.55–60"
+    volume: fasti-1
+    pages: [95]
+    topics: [festivals, worship, names]
+    says: >-
+      On the first day of February Juno the Saviour (Sospita) is said to
+      have received new shrines, beside the Phrygian Mother Goddess.
+      They have since fallen down with age.
+    quotes:
+      - text: "At the beginning of the month Saviour"
+        page: 95
+      - text: "Juno, the neighbour of the Phrygian Mother Goddess, is said to have been honoured with new shrines"
+        page: 95
+      - text: "tumbled down they are with the long lapse of time"
+        page: 95
+    names: [Juno, Sospita]
+    note: >-
+      The stored text has "(Sospzta)" between the first two quotes; Latin
+      2.56 "Sospita". The month is February (2.1).
+  - id: b2-177
+    passage: "2.177–192"
+    volume: fasti-1
+    pages: [103]
+    topics: [myth]
+    story: callisto
+    says: >-
+      Juno in her rage changes the shape of Callisto, whom Jupiter had
+      taken by force, into that of a she-bear. When Callisto and her son
+      become stars, Juno begs Tethys never to let the Bear bathe in her
+      waters.
+    quotes:
+      - text: "The injured Juno raged and changed the damsel’s"
+        page: 103
+      - text: "Still Saturn’s daughter frets and begs grey Tethys never to touch and wash with her waters the Bear of Maenalus"
+        page: 103
+    names: [Juno, "Saturn's daughter", Jove, Jupiter, Tethys]
+    note: >-
+      Callisto is named at 2.156 (scan page 101).
+  - id: b2-429
+    passage: "2.429–448"
+    volume: fasti-1
+    pages: [119, 121]
+    topics: [myth, worship, domains]
+    story: oracle-in-the-grove-of-juno
+    says: >-
+      In the days of Romulus few children were born. Husbands and wives
+      prayed in a grove of great Juno below the Esquiline, and her voice
+      said that a he-goat should go in to the Italian matrons. An
+      Etruscan augur understood: he killed a goat, and the women let
+      themselves be struck with thongs of its hide. Ten months later
+      they were mothers.
+    quotes:
+      - text: "a sacred grove, untouched by woodman’s axe for many a year, went by the name of the great Juno"
+        page: 119
+      - text: "at his bidding the damsels offered their backs to be beaten with thongs cut from the hide"
+        page: 119
+      - text: "the husband was suddenly made a father and the wife a mother"
+        page: 121
+    names: [Juno, Romulus]
+    note: >-
+      Told on the day of the Luperci in February, as the reason why women
+      are struck with thongs.
+  - id: b2-449
+    passage: "2.449–452"
+    volume: fasti-1
+    pages: [121]
+    topics: [names, domains, worship]
+    says: >-
+      The goddess is called Lucina from the sacred grove (lucus) or
+      because the light (lux) begins with her. She is asked to spare
+      pregnant women and to ease their births.
+    quotes:
+      - text: "Thanks to Lucina! this name, goddess, thou didst take from the sacred grove"
+        page: 121
+      - text: "Gracious Lucina, spare, I pray, women with child, and gently lift the ripe burden from the womb"
+        page: 121
+    names: [Lucina]
+    note: >-
+      Lucina is the Juno of the lines before (2.437, scan page 119); at
+      6.39 Juno herself says that she is called Lucina. The stored text
+      has "(Jucus)" and "(duces)" for the Latin words in brackets.
+  - id: b3-205
+    passage: "3.205–206"
+    volume: fasti-1
+    pages: [165]
+    topics: [worship, myth]
+    story: sabine-women
+    says: >-
+      In the war over the ravished Sabine women the wives meet in the
+      temple of Juno, before they step between the armies.
+    quotes:
+      - text: "when the wives assembled by appointment in the temple of Juno"
+        page: 165
+    names: [Juno]
+    note: >-
+      Mars speaks. The page says "the ravished brides"; the word "Sabine"
+      stands in the page head and at 3.201 as "Cures".
+  - id: b3-245
+    passage: "3.245–252"
+    volume: fasti-1
+    pages: [169]
+    topics: [festivals, worship, children, domains]
+    says: >-
+      On the first day of March the Latin matrons founded a temple of
+      Juno on the Esquiline. Mars says that his mother loves brides, and
+      that this is the best reason why the matrons keep the day.
+    quotes:
+      - text: "a temple was founded, if I remember"
+        page: 169
+      - text: "very day by the Latin matrons in honour of Juno"
+        page: 169
+      - text: "My mother loves brides; a crowd of mothers throngs my temple"
+        page: 169
+    names: [Juno]
+    note: >-
+      Mars speaks. The day: "the first day, my Calends" (3.229, scan page
+      167).
+  - id: b3-253
+    passage: "3.253–258"
+    volume: fasti-1
+    pages: [169]
+    topics: [worship, names, symbols, domains]
+    says: >-
+      On that day people bring the goddess flowers, which she loves, and
+      wreathe their heads. As Lucina she has given them the light of
+      life and hears women in labour. A pregnant woman unbinds her hair
+      before she prays, so that the goddess may gently loosen her womb.
+    quotes:
+      - text: "Bring ye flowers to the goddess; this goddess delights in flowering plants; with fresh flowers wreathe your heads"
+        page: 169
+      - text: "Thou dost hear the prayer of women in travail"
+        page: 169
+    names: [Lucina]
+    note: >-
+      The goddess is Juno, named a few lines before (3.247).
+  - id: b5-229
+    passage: "5.229–244"
+    volume: fasti-1
+    pages: [301, 303]
+    topics: [myth, children, consorts, parents]
+    story: birth-of-mars
+    says: >-
+      Juno is grieved that Jupiter has brought forth Minerva without
+      her, and goes to complain to Ocean. Tired, she stops at Flora's
+      door and says that she will try every drug in the world to become
+      a mother without a husband.
+    quotes:
+      - text: "Holy Juno grieved that Jupiter had not needed her services when Minerva was born without a mother"
+        page: 301
+      - text: "I will try all the drugs in the wide world"
+        page: 303
+    names: [Juno, "daughter of Saturn", Jupiter, Minerva]
+    note: >-
+      Flora speaks to the poet and reports the words of Juno.
+  - id: b5-245
+    passage: "5.245–258"
+    volume: fasti-1
+    pages: [303]
+    topics: [myth, children]
+    story: birth-of-mars
+    says: >-
+      Juno swears by the Styx not to tell who helped her. Flora touches
+      her with a flower from the fields of Olenus; she conceives, goes
+      to Thrace and the left shore of the Propontis, and bears Mars.
+    quotes:
+      - text: "touched Juno, and she conceived when it touched her bosom"
+        page: 303
+      - text: "she passed to Thrace and the left shores of the Propontis ; her wish was granted, and Mars was born"
+        page: 303
+    names: [Juno, Mars, Jupiter]
+    note: >-
+      Flora speaks.
+  - id: b6-17
+    passage: "6.17–34"
+    volume: fasti-1
+    pages: [339, 341]
+    topics: [names, festivals, consorts, siblings, parents, worship]
+    says: >-
+      Juno appears to the poet and tells him that June has its name from
+      her. She is the wife and the sister of Jupiter and the first child
+      of Saturn, after whom Rome was once called Saturnia. Her temple is
+      joined to that of Tarpeian Jupiter.
+    quotes:
+      - text: "know that June takes its name from"
+        page: 339
+      - text: "It is something to have married Jupiter and to be Jupiter’s sister"
+        page: 339
+      - text: "I was the first to call Saturn by the name of father"
+        page: 339
+      - text: "I am called the consort of the Thunderer, and my temple is joined to that of Tarpeian Jupiter"
+        page: 341
+    names: [Jupiter, Saturn, Thunderer]
+    note: >-
+      Juno speaks; her name stands at 6.65 (scan page 343): "So Juno
+      ended". The poet knows her as the one "who stands within Jove's
+      citadel" (6.18).
+  - id: b6-35
+    passage: "6.35–40"
+    volume: fasti-1
+    pages: [341]
+    topics: [names, symbols]
+    says: >-
+      Juno is called Queen and chief of goddesses, has a golden sceptre
+      in her right hand, and is called Lucina from the days (luces) that
+      make up the month.
+    quotes:
+      - text: "am I called Queen and chief of goddesses ? Why did they put a golden sceptre in my right hand"
+        page: 341
+      - text: "make up a month and I be called Lucina after them"
+        page: 341
+    names: [Queen, Lucina]
+    note: >-
+      Juno speaks. "A leman could give her name to the month of May":
+      Maia (5.85–88). Another origin of Lucina: 2.449–450.
+  - id: b6-41
+    passage: "6.41–56"
+    volume: fasti-1
+    pages: [341]
+    topics: [myth, worship, symbols]
+    story: reconciliation-with-juno
+    says: >-
+      Juno has laid aside her anger at the Trojans, though she had two
+      reasons for it: the rape of Ganymede and the judgement of Paris on
+      her beauty. She has given up Carthage, where her chariot and arms
+      are, and Sparta, Argos, Mycenae and Samos for the sake of Latium.
+      No people is dearer to her. Mavors gave the walls of Rome into her
+      care, and she is honoured at a hundred altars.
+    quotes:
+      - text: "I fretted at the rape of Ganymede, and my beauty was misprized by the Idaean judge"
+        page: 341
+      - text: "battlements of Carthage, since my chariot and arms are there"
+        page: 341
+      - text: "there is no people dearer to me: here may I be worshipped, here may I occupy the temple with my own Jupiter"
+        page: 341
+      - text: "I am celebrated at a hundred altars"
+        page: 341
+    names: [Juno, Jupiter, Mavors, Ganymede]
+    note: >-
+      Juno speaks. The page says "the offspring of Electra and the
+      Dardanian house" for the Trojans and "the Idaean judge" for Paris;
+      6.15 (scan page 339) speaks of "Priam's son" on Ida.
+  - id: b6-57
+    passage: "6.57–64"
+    volume: fasti-1
+    pages: [341, 343]
+    topics: [festivals, worship, children]
+    says: >-
+      Other towns near Rome also have a month named after Juno: Aricia,
+      Laurentum, her own Lanuvium, Tibur and Praeneste. Rome was the
+      city of her grandson Romulus.
+    quotes:
+      - text: "Look at the calendar of woodland Aricia, and the calendars of the Laurentine folk and of my own Lanuvium"
+        page: 341
+      - text: "but Rome was the city of my grandson"
+        page: 343
+    names: [Juno, Romulus]
+    note: >-
+      Juno speaks.
+  - id: b6-65
+    passage: "6.65–76"
+    volume: fasti-1
+    pages: [343]
+    topics: [children, worship]
+    says: >-
+      The wife of Hercules calls Juno her mother and claims the name of
+      June for herself, as a petitioner. Her mother, she says, owns the
+      golden Capitol and shares the temple there with Jupiter.
+    quotes:
+      - text: "My mother owns the golden Capitol, where she shares the temple, and, as is right, occupies the summit along with Jupiter"
+        page: 343
+    names: [Juno, Jupiter, Hercules]
+    note: >-
+      The daughter is not named: "The wife of Hercules" (6.65). She
+      derives June from the young, "iuvenes" (6.83–88, same page).
+  - id: b6-89
+    passage: "6.89–100"
+    volume: fasti-1
+    pages: [343, 345]
+    topics: [festivals, variant]
+    says: >-
+      Concord comes and gives a third origin of June: the joining of
+      Romans and Sabines. The poet does not decide between the three.
+    quotes:
+      - text: "gets its name from their junction"
+        page: 345
+      - text: "Thus were three causes pleaded. But pardon me, ye goddesses; the matter is not one to be decided by my judgement"
+        page: 345
+    names: [Concord]
+    note: >-
+      Disagrees with 6.26, where Juno says that June has its name from
+      her, and with 6.83–88 (from the young; so also 5.77–78, scan page
+      291).
+  - id: b6-183
+    passage: "6.183–186"
+    volume: fasti-1
+    pages: [349]
+    topics: [worship, festivals, names]
+    says: >-
+      On the first day of June a temple of Juno Moneta was founded on
+      the top of the citadel, as Camillus had vowed, where the house of
+      Manlius had stood.
+    quotes:
+      - text: "the temple of Juno Moneta was founded in fulfilment of thy vow, Camillus, on the summit"
+        page: 349
+      - text: "formerly it had been the house of Manlius"
+        page: 349
+    names: ["Juno Moneta", Camillus, Manlius]
+    note: >-
+      The day: 6.101 (scan page 345) "The first day", and "on these
+      Calends" (scan page 349). The page does not explain the name
+      Moneta.
+  - id: b6-285
+    passage: "6.285–288"
+    volume: fasti-1
+    pages: [357]
+    topics: [parents, siblings]
+    says: >-
+      Juno, Ceres and Vesta were the daughters of Ops by Saturn. Juno
+      and Ceres married and had children.
+    quotes:
+      - text: "Juno and Ceres were born of Ops by Saturn’s seed"
+        page: 357
+      - text: "both are reported to have had offspring"
+        page: 357
+    names: [Juno, Ceres, Vesta, Ops, Saturn]
+    note: >-
+      The poet gives it as a report: "They say".
+  - id: b6-485
+    passage: "6.485–512"
+    volume: fasti-1
+    pages: [371, 373]
+    topics: [myth]
+    story: athamas-and-ino
+    says: >-
+      Juno is enraged that Ino brings up Bacchus, the son of Jupiter's
+      lover Semele. Athamas is haunted by furies and kills his son, and
+      Ino leaps into the sea with the other. When she comes to the mouth
+      of the Tiber, Juno in disguise sets the Bacchant women of Latium
+      against her.
+    quotes:
+      - text: "Juno swelled with rage that Ino should rear the son who had been snatched from his leman mother"
+        page: 371
+      - text: "daughter of Saturn slily incited the Latian Bacchanals by glozing words"
+        page: 373
+    names: [Juno, "daughter of Saturn", Ino, Semele, Bacchus, Athamas]
+    note: >-
+      That Juno sends the furies is not said outright: "Hence Athamas was
+      haunted by the furies". Hercules comes to Ino's help (6.519–524)
+      and asks whether the same deity harasses her who harasses him. Told
+      on the feast of Mater Matuta.
+
+silent:
+  - topic: birth
+    how: "Only that she was the first child of Saturn (6.29–30) and born of Ops (6.285); no line tells of her birth."

@@ -1,0 +1,181 @@
+god: roman/mercury
+source: aeneid
+harvested: 2026-12-24
+
+search:
+  - how: "node tools/sources/find.ts roman/mercury --source aeneid --content text: 11 hits (9 sure, 2 to read), all read in context on their whole English pages; the 2 to read (\"messenger of the gods\", scan pages 445 and 447) are Mercury. The hit in the footnote on scan page 439 is the editor's and was not harvested"
+  - how: "The Latin and English pages without a hit were searched by word (Mercuri-, Maia, Cylleni-, Atlas, messenger): nothing more on him; scan page 461, where the dream goes on, was read whole"
+  - how: "Looked for and not found: any line that connects him with trade, merchants, thieves or roads"
+  - how: "Every address was set by the stored Latin of the facing page, its lines counted and compared with the margin numbers"
+coverage: full
+unread: ""
+
+passages:
+  - id: b1-297
+    passage: "1.297–304"
+    volume: aeneid-1
+    pages: [289]
+    topics: [myth, parents, appearance]
+    story: wanderings-of-aeneas
+    says: >-
+      Jupiter sends the son of Maia down from heaven so that Carthage will
+      receive the Trojans. He flies through the air on wings, lands in
+      Libya and does his bidding: the Phoenicians put aside their savage
+      thoughts, and Dido becomes friendly towards the Trojans.
+    quotes:
+      - text: "he sends the son of Maia down from heaven"
+        page: 289
+      - text: "Through the wide air he flies on the oarage of wings, and speedily alights on the Libyan coasts"
+        page: 289
+    names: ["son of Maia"]
+    note: >-
+      "He" who sends is Jupiter, who has just spoken to Venus (1.254–296).
+      The lines do not use the name Mercury.
+  - id: b4-219
+    passage: "4.219–237"
+    volume: aeneid-1
+    pages: [437]
+    topics: [myth, parents, domains]
+    story: aeneas-and-dido
+    says: >-
+      The Almighty hears the prayer of a rejected suitor of Dido, looks at
+      Carthage and sends Mercury, whom he calls his son, to Aeneas.
+      Mercury is to call the Zephyrs, glide down on his wings and carry the
+      words: Aeneas is to rule Italy, and he must set sail.
+    quotes:
+      - text: "Then thus to Mercury he speaks and gives this charge"
+        page: 437
+      - text: "Go forth, my son, call the Zephyrs, glide on thy wings, and speak to the Dardan chief"
+        page: 437
+    names: [Mercury]
+    note: >-
+      The Almighty is Jupiter.
+  - id: b4-238
+    passage: "4.238–246"
+    volume: aeneid-1
+    pages: [439]
+    topics: [symbols, domains]
+    says: >-
+      Mercury binds on the golden shoes that carry him on wings over sea
+      and land, as swift as the wind. He takes his wand. With it he calls
+      pale ghosts out of Orcus and sends others down to Tartarus, gives
+      sleep and takes it away, and opens eyes in death. With its help he
+      drives the winds and passes through the clouds.
+    quotes:
+      - text: "first binds on his feet the golden shoes which carry him upborne on wings over seas or land"
+        page: 439
+      - text: "with this he calls pale ghosts from Orcus and sends others down to gloomy Tartarus"
+        page: 439
+      - text: "gives or takes away sleep and unseals eyes in death"
+        page: 439
+    names: []
+    note: >-
+      He is "the god" here; Mercury is named at 4.222, scan page 437. The
+      word caduceus stands only in the editor's footnote.
+  - id: b4-252
+    passage: "4.252–258"
+    volume: aeneid-1
+    pages: [439]
+    topics: [names, parents]
+    says: >-
+      The Cyllenian first stops on Mount Atlas, then dives to the waves like
+      a bird that flies low round the shores and the cliffs full of fish.
+      He comes from his mother's father.
+    quotes:
+      - text: "the Cyllenian first halted"
+        page: 439
+      - text: "nursling to Libya's sandy shore, and cut the winds, coming from his mother's sire"
+        page: 439
+    names: [Cyllenian, Cyllene]
+    note: >-
+      The mother's father is Atlas, who is described as a mountain and as an
+      old man in the lines before (4.246–251, same page).
+  - id: b4-259
+    passage: "4.259–280"
+    volume: aeneid-1
+    pages: [439, 441]
+    topics: [myth, domains]
+    story: aeneas-and-dido
+    says: >-
+      Mercury finds Aeneas building in Carthage and reproaches him: he is
+      forgetting his own kingdom. The sovereign of the gods has sent him,
+      and Aeneas must think of Ascanius, to whom Italy and the Roman land
+      are due. Then the god vanishes into thin air. Aeneas is struck dumb.
+    quotes:
+      - text: "Art thou now laving the foundations of lofty Carthage"
+        page: 439
+      - text: "Such words the Cyllenian spake, and while yet speaking left the sight of men and far away from their eyes vanished into thin air"
+        page: 441
+    names: [Cyllenian]
+    note: >-
+      "laving" is a misreading of "laying" in the stored text.
+  - id: b4-356
+    passage: "4.356–359"
+    volume: aeneid-1
+    pages: [445, 447]
+    topics: [names, myth]
+    story: aeneas-and-dido
+    says: >-
+      Aeneas tells Dido that the messenger of the gods, sent by Jove
+      himself, brought him the command. He saw the god in clear daylight
+      come within the walls and heard his voice.
+    quotes:
+      - text: "Now, too, the messenger of the gods"
+        page: 445
+      - text: "eyes saw the god in the clear light of day come within our walls and these ears drank in his words"
+        page: 447
+    names: ["messenger of the gods", Jove]
+    note: >-
+      Dido repeats the title in scorn at 4.377–378, scan page 447.
+  - id: b4-556
+    passage: "4.556–577"
+    volume: aeneid-1
+    pages: [459, 461]
+    topics: [myth, appearance]
+    story: aeneas-and-dido
+    says: >-
+      As Aeneas sleeps on his ship, a vision of the god comes to him, like
+      Mercury in everything: voice, colour, golden hair and the graceful
+      limbs of youth. It warns him to flee before dawn and melts into the
+      night. Aeneas wakes his men and calls on the god, whoever he is, to
+      help them.
+    quotes:
+      - text: "in all points like to Mercury, in voice and hue, in golden hair and the graceful limbs of youth"
+        page: 459
+      - text: "holy among gods, whoe'er thou art, and again joyfully obey thy command"
+        page: 461
+    names: [Mercury]
+    note: >-
+      The text says that the vision was like Mercury, not outright that it
+      was he.
+  - id: b8-138
+    passage: "8.138–142"
+    volume: aeneid-2
+    pages: [83]
+    topics: [parents, children, birth]
+    says: >-
+      Aeneas tells Evander that Mercury is the father of Evander's line.
+      Fair Maia conceived him and bore him on the cold peak of Cyllene, and
+      Maia is the child of Atlas. So Trojans and Arcadians are of one
+      blood.
+    quotes:
+      - text: "Your sire is Mercury, whom fair Maia conceived and bore on Cyllene’s cold peak"
+        page: 83
+      - text: "is child of Atlas, the same Atlas who uplifts the starry heavens"
+        page: 83
+    names: [Mercury, Maia, Atlas, Cyllene]
+    note: >-
+      Aeneas speaks to King Evander, whose town stands where Rome will be
+      (8.337–361, scan pages 95 and 97). "Your" is plural in the Latin
+      ("vobis"). The Trojans descend from Atlas through Electra
+      (8.134–137, scan pages 81 and 83).
+
+silent:
+  - topic: worship
+    how: "No hit names a temple, an altar or a sacrifice of Mercury."
+  - topic: festivals
+    how: "No hit names a feast day of Mercury."
+  - topic: consorts
+    how: "No hit names a wife or a beloved."
+  - topic: siblings
+    how: "No hit names a brother or sister."

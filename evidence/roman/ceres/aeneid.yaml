@@ -1,0 +1,119 @@
+god: roman/ceres
+source: aeneid
+harvested: 2026-12-24
+
+search:
+  - how: "node tools/sources/find.ts roman/ceres --source aeneid --content text: 7 hits (all sure), all read in context on their whole English pages and all kept. The poem was searched once for eight gods (Juno, Minerva, Mars, Venus, Vesta, Janus, Saturn, Ceres): each of the 145 English pages with a hit for any of them was read whole"
+  - how: "The other English pages and their facing Latin pages were searched for Ceres and its cases, corn, sickle and goddess. The Latin has her name for bread once more, at 7.113 ('exiguam in Cererem', with 'Cereale solum' at 7.111), where the English prints 'the slender cakes' (aeneid-2 scan page 23): not kept"
+  - how: "Every address was set by the stored Latin of the facing page, its lines counted and compared with the margin numbers"
+coverage: full
+unread: ""
+
+passages:
+  - id: b1-177
+    passage: "1.177–179"
+    volume: aeneid-1
+    pages: [279]
+    topics: [domains]
+    says: >-
+      After the storm the Trojans bring out the corn of Ceres, spoiled by
+      the waves, and the tools of Ceres, to parch the grain and crush it
+      under the stone.
+    quotes:
+      - text: "of Ceres, spoiled by the waves, with the tools of Ceres"
+        page: 279
+      - text: "parch the rescued grain in the fire and crush it under the stone"
+        page: 279
+    names: [Ceres]
+    note: >-
+      The stored text prints "the com of Ceres" for "the corn of Ceres".
+      The Latin uses her name for the corn itself (1.177, "Cererem").
+  - id: b2-713
+    passage: "2.713–716"
+    volume: aeneid-1
+    pages: [369]
+    topics: [worship]
+    says: >-
+      Outside Troy there is a mound with an ancient temple of forlorn
+      Ceres and an old cypress beside it, spared for many years out of
+      reverence. Aeneas names it as the meeting place for the flight.
+    quotes:
+      - text: "there is a mound and ancient temple of forlorn Ceres, with an old cypress hard by"
+        page: 369
+    names: ["forlorn Ceres"]
+    note: >-
+      Aeneas speaks. The lines do not say why she is "forlorn" (Latin
+      2.714, "desertae Cereris").
+  - id: b2-742
+    passage: "2.742–744"
+    volume: aeneid-1
+    pages: [369, 371]
+    topics: [worship]
+    says: >-
+      The fugitives gather at the mound and hallowed home of ancient
+      Ceres; only the wife of Aeneas is missing.
+    quotes:
+      - text: "until we came to the mound"
+        page: 369
+      - text: "and ancient Ceres' hallowed home"
+        page: 371
+    names: ["ancient Ceres"]
+    note: >-
+      Aeneas speaks. The wife is Creusa (2.738, scan page 369).
+  - id: b4-56
+    passage: "4.56–59"
+    volume: aeneid-1
+    pages: [427]
+    topics: [domains, worship]
+    says: >-
+      Dido and her sister go to the shrines and slay chosen sheep to Ceres
+      the law-giver, to Phoebus and Lyaeus, and before all to Juno.
+    quotes:
+      - text: "they slay chosen sheep to Ceres the law-giver"
+        page: 427
+    names: ["Ceres the law-giver"]
+    note: >-
+      The rite is at Carthage. Latin 4.58: "legiferae Cereri".
+  - id: b6-484
+    passage: "6.484"
+    volume: aeneid-1
+    pages: [565]
+    topics: [worship]
+    says: >-
+      Among the dead Trojan warriors in the lower world Aeneas sees
+      Polyboetes, priest of Ceres.
+    quotes:
+      - text: "Polyboetes, priest of Ceres"
+        page: 565
+    names: [Ceres]
+  - id: b8-180
+    passage: "8.179–181"
+    volume: aeneid-2
+    pages: [85]
+    topics: [domains]
+    says: >-
+      At Evander's feast young men and the priest of the altar bring roast
+      meat, pile the gifts of Ceres in baskets and serve the wine of
+      Bacchus.
+    quotes:
+      - text: "pile on baskets the gifts of Ceres, fashioned well, and serve the wine of Bacchus"
+        page: 85
+    names: [Ceres]
+    note: >-
+      The page does not say what the gifts are; they lie in baskets beside
+      the meat. The feast is held in honour of Hercules (8.102–103, scan
+      page 79, and its footnote).
+
+silent:
+  - topic: parents
+    how: "No hit names her father or mother."
+  - topic: siblings
+    how: "No hit names a brother or sister."
+  - topic: consorts
+    how: "No hit names a husband or lover."
+  - topic: children
+    how: "No hit names a child. Proserpine is named in the poem (4.698, 6.142) without Ceres."
+  - topic: birth
+    how: "No hit speaks of her birth."
+  - topic: festivals
+    how: "No hit names a feast day of Ceres, and none speaks of her temple in Rome."

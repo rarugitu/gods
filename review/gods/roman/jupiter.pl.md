@@ -11,7 +11,7 @@ This sheet is the record of the language check of the **Polish** text. That chec
 - **Sentences:** 33 · **texts without a Polish form:** 0
 - **Notes of the language check:** 0 open · 6 answered
 - **Quotes shown on the Polish page:** 2
-- **Fingerprint of the Polish text:** `sha256:d6169d689fbb54f21fc65e91a05f02688688b4d419e57d85fe2e60ec40220934`
+- **Fingerprint of the Polish text:** `sha256:991115e3bd064ec9d6aa1fa5bdab293c75b7efe5e280bf3931c7794d6d87705c`
 
 ## <a id="contents"></a>Contents
 
@@ -54,6 +54,7 @@ Nothing on this sheet is marked for attention.
 | Relative `child-minerva` | Minerva | Minerwa |
 | Relative `child-apollo` | Apollo | Apollo |
 | Relative `child-diana` | Diana | Diana |
+| Relative `child-vulcan` | Vulcan | Wulkan |
 | Relative `child-bacchus` | Bacchus | Bachus |
 | Relative `child-proserpina` | Proserpina | Prozerpina |
 | Relative `child-hercules` | Hercules | Herkules |
@@ -90,7 +91,7 @@ Labels the page takes from the data files. They are shared by all pages and are 
 |   | English | Polish |
 |---|---|---|
 | <a id="st-s1"></a>`s1` | Jupiter is the king of gods and men, and clears the sky and its storms. | Jowisz jest królem bogów i ludzi, rozpogadza niebo i rozprasza burze. |
-| <a id="st-s2"></a>`s2` | He is a son of Saturn<sup>→ roman/saturn, no page yet</sup>, and Juno<sup>→ roman/juno, no page yet</sup> is both his sister and wife. | Jest synem Saturna<sup>→ roman/saturn, no page yet</sup>, a Junona<sup>→ roman/juno, no page yet</sup> jest zarazem jego siostrą i żoną. |
+| <a id="st-s2"></a>`s2` | He is a son of <ins>Saturn</ins><sup>→ roman/saturn</sup>, and <ins>Juno</ins><sup>→ roman/juno</sup> is both his sister and wife. | Jest synem <ins>Saturna</ins><sup>→ roman/saturn</sup>, a <ins>Junona</ins><sup>→ roman/juno</sup> jest zarazem jego siostrą i żoną. |
 | <a id="st-s3"></a>`s3` | According to Smith's <em>Dictionary</em>, the Romans believed that he decided the course of human affairs. | Według <em>Słownika</em> Smitha Rzymianie wierzyli, że to on decyduje o biegu ludzkich spraw. |
 | <a id="st-s4"></a>`s4` | In Virgil's <em>Aeneid</em> he grants the Romans their empire. | W <em>Eneidzie</em> Wergiliusza Jowisz daje Rzymianom imperium. |
 
@@ -98,7 +99,7 @@ Labels the page takes from the data files. They are shared by all pages and are 
 
 |   | English | Polish |
 |---|---|---|
-| <a id="st-empire-1"></a>`empire-1` | In Virgil's <em>Aeneid</em>, Venus<sup>→ roman/venus, no page yet</sup> reminds her father Jupiter of a promise: the Romans will arise from the people of fallen Troy. | W <em>Eneidzie</em> Wergiliusza Wenus<sup>→ roman/venus, no page yet</sup> przypomina swemu ojcu Jowiszowi obietnicę: Rzymianie będą się wywodzić z ludu upadłej Troi. |
+| <a id="st-empire-1"></a>`empire-1` | In Virgil's <em>Aeneid</em>, <ins>Venus</ins><sup>→ roman/venus</sup> reminds her father Jupiter of a promise: the Romans will arise from the people of fallen <ins>Troy</ins><sup>→ glossary:troy</sup>. | W <em>Eneidzie</em> Wergiliusza <ins>Wenus</ins><sup>→ roman/venus</sup> przypomina swemu ojcu Jowiszowi obietnicę: Rzymianie będą się wywodzić z ludu upadłej <ins>Troi</ins><sup>→ glossary:troy</sup>. |
 | <a id="st-empire-2"></a>`empire-2` | He answers that he has given the Romans power without limit or end. | Jowisz odpowiada, że dał Rzymianom władzę bez granic i bez końca.<br><br>**Flag, answered** (translator, 2026-12-24): Which words of Dmochowski’s \*Eneida\* does the Polish page show? The citation stores two pieces, line 1.286 and the first half of 1.287 („Bez końca dałem władzę”). Shown both, they would print as two separate quotes with the same source line, and the page would have three quotes where the guide (section 9) allows two. **Answer:** Only line 1.286 is shown: it is a whole line of verse and says both “no bounds” and “no periods” (standing rule of the owner, 2026-12-24). |
 | <a id="st-empire-4"></a>`empire-4` | Later Jupiter forbids Juno to pursue the Trojans further. | Później Jowisz zabrania Junonie dalej ścigać Trojan. |
 | <a id="st-empire-5"></a>`empire-5` | She yields, but asks that the Latins, the Trojans' future allies, keep their name, language and dress. | Junona ustępuje, lecz prosi, by Latynowie, przyszli sprzymierzeńcy Trojan, zachowali swoją nazwę, język i strój. |
@@ -109,7 +110,7 @@ Labels the page takes from the data files. They are shared by all pages and are 
 |   | English | Polish |
 |---|---|---|
 | <a id="st-stayer-1"></a>`stayer-1` | Livy tells that Rome's enemies, the Sabines, hold its citadel and put its army to flight. | Liwiusz opowiada, że wrogowie Rzymu, Sabinowie, mają w ręku jego twierdzę i zmuszają rzymskie wojsko do ucieczki. |
-| <a id="st-stayer-2"></a>`stayer-2` | Romulus, the city's founder, begs Jupiter to stop the flight and vows a temple to him as the Stayer. | Romulus, założyciel miasta, błaga Jowisza o powstrzymanie ucieczki i ślubuje mu świątynię jako Powstrzymującemu.<br><br>**Flag, answered** (translator, 2026-12-24): The byname. Livy’s Latin calls the god Stator, and Polish books usually keep „Jowisz Stator”. The English page gives the meaning, “the Stayer”, as Foster does. „Jowisz Stator” or a Polish word? **Answer:** „Jowisz Powstrzymujący”: it says what the English says, and the reader sees the tie to the flight that he stops („powstrzymanie ucieczki”) (standing rule of the owner, 2026-12-24). |
+| <a id="st-stayer-2"></a>`stayer-2` | <ins>Romulus</ins><sup>→ glossary:romulus</sup>, the city's founder, begs Jupiter to stop the flight and vows a temple to him as the Stayer. | <ins>Romulus</ins><sup>→ glossary:romulus</sup>, założyciel miasta, błaga Jowisza o powstrzymanie ucieczki i ślubuje mu świątynię jako Powstrzymującemu.<br><br>**Flag, answered** (translator, 2026-12-24): The byname. Livy’s Latin calls the god Stator, and Polish books usually keep „Jowisz Stator”. The English page gives the meaning, “the Stayer”, as Foster does. „Jowisz Stator” or a Polish word? **Answer:** „Jowisz Powstrzymujący”: it says what the English says, and the reader sees the tie to the flight that he stops („powstrzymanie ucieczki”) (standing rule of the owner, 2026-12-24). |
 | <a id="st-stayer-3"></a>`stayer-3` | He cries that Jupiter commands them to fight on, and they stand as though directed by a voice from heaven. | Woła, że Jowisz każe Rzymianom walczyć dalej, a oni zatrzymują się, jakby kierował nimi głos z nieba. |
 | <a id="st-stayer-4"></a>`stayer-4` | The battle is renewed, and the Romans have the advantage. | Bitwa rozpoczyna się na nowo, a przewagę mają Rzymianie. |
 
@@ -132,7 +133,7 @@ Labels the page takes from the data files. They are shared by all pages and are 
 |---|---|---|
 | <a id="st-shared-1"></a>`shared-1` | Ovid tells how Saturn swallows a stone in place of the newborn Jupiter; it is told on the page of <ins>Zeus</ins><sup>→ greek/zeus</sup>. | Owidiusz opowiada, jak Saturn połyka kamień zamiast nowo narodzonego Jowisza; można o tym przeczytać na stronie <ins>Zeusa</ins><sup>→ greek/zeus</sup>.<br><br>**Flag, answered** (checker, 2026-12-24): The pointer “it is told on the page of Zeus” (shared-1 to shared-3) will return on every Roman page. „Mówi o tym strona Zeusa” makes the page speak and sounds translated. Which Polish formula? **Answer:** „Można o tym przeczytać na stronie Zeusa”: the usual Polish way to point to another page. Later Roman pages follow this (standing rule of the owner, 2026-12-24). |
 | <a id="st-shared-2"></a>`shared-2` | Ovid tells how Saturn, dethroned by Jupiter, stirs up the <ins>Titans</ins><sup>→ glossary:titans</sup>; their war is told on the page of <ins>Zeus</ins><sup>→ greek/zeus</sup>. | Owidiusz opowiada, jak Saturn, pozbawiony tronu przez Jowisza, podburza <ins>Tytanów</ins><sup>→ glossary:titans</sup>; o ich wojnie można przeczytać na stronie <ins>Zeusa</ins><sup>→ greek/zeus</sup>. |
-| <a id="st-shared-3"></a>`shared-3` | Ovid writes that Minerva<sup>→ roman/minerva, no page yet</sup> is said to have leaped from the head of her father, Jupiter; it is told on the page of <ins>Zeus</ins><sup>→ greek/zeus</sup>. | Owidiusz pisze, że Minerwa<sup>→ roman/minerva, no page yet</sup> podobno wyskoczyła z głowy swego ojca, Jowisza; można o tym przeczytać na stronie <ins>Zeusa</ins><sup>→ greek/zeus</sup>. |
+| <a id="st-shared-3"></a>`shared-3` | Ovid writes that <ins>Minerva</ins><sup>→ roman/minerva</sup> is said to have leaped from the head of her father, Jupiter; it is told on the page of <ins>Zeus</ins><sup>→ greek/zeus</sup>. | Owidiusz pisze, że <ins>Minerwa</ins><sup>→ roman/minerva</sup> podobno wyskoczyła z głowy swego ojca, Jowisza; można o tym przeczytać na stronie <ins>Zeusa</ins><sup>→ greek/zeus</sup>. |
 
 ### Variant: The offering on the Ides
 
@@ -292,7 +293,7 @@ This review covers language and name forms only, so this fingerprint does not co
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `roman/jupiter` | `pl` | `sha256:d6169d689fbb54f21fc65e91a05f02688688b4d419e57d85fe2e60ec40220934` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
+| `roman/jupiter` | `pl` | `sha256:991115e3bd064ec9d6aa1fa5bdab293c75b7efe5e280bf3931c7794d6d87705c` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 | `image:jupiter-statuette-met` | `pl` | `sha256:02c17738f228313d92246b57ce0715859c4609bf7a31ca4ce91ec98bdb041ef4` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint roman/jupiter pl` prints it from the content file.

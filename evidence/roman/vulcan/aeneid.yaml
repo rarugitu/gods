@@ -1,0 +1,294 @@
+god: roman/vulcan
+source: aeneid
+harvested: 2026-12-24
+
+search:
+  - how: "node tools/sources/find.ts roman/vulcan --source aeneid --content text: 26 hits (all sure), all read in context on their whole English pages; those that stand only in editors' footnotes (scan pages 99 and 319) were not harvested"
+  - how: "The Latin and English pages without a hit were searched by word (Volcan-, Ignipotens, Mulciber, Lemni-, forge, Caeculus, Cacus): this added scan page 89 (the death of Cacus) and the beginning of the lines on Caeculus on scan page 61"
+  - how: "Left out as adding nothing: 8.535–536, 8.729 and 9.148 (the arms are Vulcan's work)"
+  - how: "Every address was set by the stored Latin of the facing page, its lines counted and compared with the margin numbers"
+coverage: full
+unread: ""
+
+passages:
+  - id: b5-662
+    passage: "5.662–663"
+    volume: aeneid-1
+    pages: [517]
+    topics: [names, domains]
+    says: >-
+      When the Trojan women set the ships on fire, the poet calls the fire
+      itself Vulcan: he rages with free rein among the benches, the oars
+      and the painted hulls.
+    quotes:
+      - text: "free rein Vulcan riots amid thwarts and oars and hulls of painted pine"
+        page: 517
+    names: [Vulcan]
+    note: >-
+      The name stands for fire in the same way at 9.76 (scan page 129, "the
+      Fire-god") and 10.408 (scan page 211, "Vulcan's bristling
+      battle-line").
+  - id: b7-678
+    passage: "7.678–681"
+    volume: aeneid-2
+    pages: [61, 63]
+    topics: [children, myth]
+    story: caeculus
+    says: >-
+      Caeculus, king and founder of Praeneste, comes to the war. Every age
+      has believed that he was born to Vulcan among the herds of the
+      countryside and found on the hearth.
+    quotes:
+      - text: "the founder of Praeneste’s city absent"
+        page: 61
+      - text: "was born to Vulcan among the rural herds, and found upon the hearth"
+        page: 63
+    names: [Caeculus, Praeneste, Vulcan]
+    note: >-
+      The full sentence says that he was not absent. The mother is not
+      named. At 10.543–544 (scan page 219) he is "born of Vulcan's race".
+  - id: b8-193
+    passage: "8.193–199"
+    volume: aeneid-2
+    pages: [85, 87]
+    topics: [children, myth]
+    story: hercules-and-cacus
+    says: >-
+      In a deep cave on the site of Rome lived the half-human Cacus. The
+      ground was always wet with fresh blood, and heads of men hung at his
+      doors. Vulcan was the father of this monster, and it was Vulcan's
+      black fire that he breathed out.
+    quotes:
+      - text: "where dwelt the awful shape of half-human Cacus"
+        page: 85
+      - text: "This monster’s sire was Vulcan; his were the black fires he belched forth, as he moved in mighty bulk"
+        page: 87
+    names: [Cacus, Vulcan]
+    note: >-
+      King Evander tells the story to Aeneas to explain the yearly rite of
+      Hercules (8.184–189, scan page 85). The hill is the Aventine (8.231,
+      scan page 89).
+  - id: b8-225
+    passage: "8.225–260"
+    volume: aeneid-2
+    pages: [87, 89]
+    topics: [myth, domains]
+    story: hercules-and-cacus
+    says: >-
+      Cacus has stolen cattle from Hercules and shuts himself in the cave
+      behind a giant rock that hung on iron by his father's craft. Hercules
+      tears the top off the cave. Cacus breathes out smoke and flame, but
+      Hercules leaps through the fire and seizes him.
+    quotes:
+      - text: "dropped the giant rock suspended in iron by his father’s craft"
+        page: 87
+      - text: "belches from his throat dense smoke, wondrous to tell"
+        page: 89
+    names: [Cacus]
+    note: >-
+      The father is Vulcan (8.198, scan page 87). The poem calls Hercules
+      Alcides and the Tirynthian here. The end of the fight stands on scan
+      page 91.
+  - id: b8-370
+    passage: "8.370–393"
+    volume: aeneid-2
+    pages: [97, 99]
+    topics: [myth, consorts]
+    story: arms-of-aeneas
+    says: >-
+      Venus, afraid for her son, speaks to her husband Vulcan in their
+      golden bridal chamber and asks him for arms for Aeneas. She reminds
+      him that the daughter of Nereus and the wife of Tithonus moved him
+      with tears. He hesitates; she puts her arms round him, and he feels
+      the old flame.
+    quotes:
+      - text: "addresses Vulcan, and in her golden nuptial chamber thus begins"
+        page: 97
+      - text: "ask arms of the deity I revere, a mother for her son"
+        page: 99
+      - text: "At once he caught the wonted flame"
+        page: 99
+    names: [Venus, Vulcan]
+    note: >-
+      She calls him "dearest consort" (8.377, scan page 99).
+  - id: b8-394
+    passage: "8.394–406"
+    volume: aeneid-2
+    pages: [99, 101]
+    topics: [myth, domains]
+    story: arms-of-aeneas
+    says: >-
+      Vulcan, bound by immortal love, says that he could have armed the
+      Trojans even in the earlier war; neither the almighty Father nor Fate
+      forbade Troy to stand ten years more. He promises whatever can be made
+      with iron or molten electrum, with fire and air, and falls asleep in
+      the arms of Venus.
+    quotes:
+      - text: "Then spoke her lord, enchained by immortal love"
+        page: 99
+      - text: "with iron or molten electrum, whatever fire and air may avail"
+        page: 101
+    names: []
+    note: >-
+      "Her lord" is Vulcan, named at 8.372, scan page 97.
+  - id: b8-407
+    passage: "8.407–415"
+    volume: aeneid-2
+    pages: [101]
+    topics: [names, domains]
+    says: >-
+      In the middle of the night, at the hour when a housewife wakes the
+      embers to begin her spinning, the Lord of Fire rises from his soft bed
+      to the work of his smithy.
+    quotes:
+      - text: "the Lord of Fire rises from his soft couch to the work of his smithy"
+        page: 101
+    names: ["Lord of Fire"]
+    note: >-
+      "Lord of Fire" is the Latin Ignipotens.
+  - id: b8-416
+    passage: "8.416–423"
+    volume: aeneid-2
+    pages: [101]
+    topics: [names, other]
+    says: >-
+      Near the coast of Sicily and Aeolian Lipare rises an island with
+      smoking rocks. Under it thunder the caves where the Cyclopes have
+      their forges. It is the home of Vulcan, and the land bears his name.
+    quotes:
+      - text: "Hard by the Sicanian coast and Aeolian Lipare rises an island, steep with smoking rocks"
+        page: 101
+      - text: "the home of Vulcan and the land Vulcan’s by name"
+        page: 101
+    names: [Vulcan, Lipare]
+  - id: b8-424
+    passage: "8.424–453"
+    volume: aeneid-2
+    pages: [101, 103]
+    topics: [myth, domains]
+    story: arms-of-aeneas
+    says: >-
+      In the cave the Cyclopes Brontes, Steropes and Pyracmon are at work on
+      a thunderbolt for the Father, a chariot for Mars and the aegis of
+      Pallas. Vulcan tells them to put everything aside and make arms for a
+      brave man. They melt bronze, gold and steel and shape a giant shield
+      in seven layers.
+    quotes:
+      - text: "Arms for a brave warrior must ye make"
+        page: 103
+      - text: "A giant shield they shape"
+        page: 103
+    names: [Cyclopes, Brontes, Steropes, Pyracmon]
+    note: >-
+      Vulcan speaks; he is "the Lord of Fire" at 8.423, scan page 101.
+  - id: b8-454
+    passage: "8.454"
+    volume: aeneid-2
+    pages: [103]
+    topics: [names]
+    says: >-
+      Vulcan, hastening the work on the Aeolian shores, is called the lord
+      of Lemnos.
+    quotes:
+      - text: "the lord of Lemnos speeds on this work"
+        page: 103
+    names: ["lord of Lemnos"]
+    note: >-
+      The Latin has "pater ... Lemnius", the Lemnian father.
+  - id: b8-612
+    passage: "8.612–629"
+    volume: aeneid-2
+    pages: [115]
+    topics: [myth, domains]
+    story: arms-of-aeneas
+    says: >-
+      Venus brings Aeneas the arms made by her husband's skill: helmet,
+      sword, corslet, greaves, spear and shield. On the shield the Lord of
+      Fire, who knew prophecy and the age to come, had made the story of
+      Italy and the triumphs of Rome, with all the line of Ascanius and
+      their wars.
+    quotes:
+      - text: "the story of Italy and the triumphs of Rome had the Lord of Fire fashioned, not unversed in prophecy, or unknowing of the age to come"
+        page: 115
+    names: ["Lord of Fire"]
+    note: >-
+      The pictures follow to the end of the book, from the she-wolf with the
+      twins to the battle of Actium and Caesar's triumph (8.630–728, scan
+      pages 115–123).
+  - id: b8-724
+    passage: "8.724–731"
+    volume: aeneid-2
+    pages: [123]
+    topics: [names, myth]
+    story: arms-of-aeneas
+    says: >-
+      Mulciber has also shown on the shield the peoples whom Caesar has
+      conquered. Aeneas wonders at the shield of Vulcan, does not know what
+      it shows, and lifts to his shoulder the fame and the fortunes of his
+      children's children.
+    quotes:
+      - text: "Here Mulciber had portrayed the Nomad race"
+        page: 123
+      - text: "Such sights he admires on the shield of Vulcan, his mother’s gift"
+        page: 123
+    names: [Mulciber, Vulcan]
+    note: >-
+      The poem does not explain the name Mulciber.
+  - id: b10-242
+    passage: "10.242–243"
+    volume: aeneid-2
+    pages: [199]
+    topics: [myth, names]
+    story: arms-of-aeneas
+    says: >-
+      A sea nymph tells Aeneas to take up the shield that the Lord of Fire
+      himself gave him, unconquerable and edged with gold.
+    quotes:
+      - text: "the shield which the Lord of Fire himself gave thee"
+        page: 199
+    names: ["Lord of Fire"]
+    note: >-
+      Cymodocea speaks, once one of the ships of Aeneas.
+  - id: b11-438
+    passage: "11.438–440"
+    volume: aeneid-2
+    pages: [277]
+    topics: [myth]
+    story: making-of-the-arms-of-achilles
+    says: >-
+      Turnus will face Aeneas even if he is a match for Achilles and wears
+      armour like his, made by the hands of Vulcan.
+    quotes:
+      - text: "even though he match the great Achilles and don like armour"
+        page: 277
+    names: [Achilles, Vulcan]
+    note: >-
+      Turnus speaks. The stored text misreads the name as "Vulean" here.
+  - id: b12-90
+    passage: "12.90–91"
+    volume: aeneid-2
+    pages: [317]
+    topics: [domains, other]
+    says: >-
+      The sword of Turnus was made by the divine Lord of Fire himself for
+      his father Daunus and dipped, glowing, in the water of the Styx.
+    quotes:
+      - text: "the sword the divine Lord of Fire had himself wrought for his father Daunus and dipped"
+        page: 317
+    names: ["Lord of Fire", Daunus]
+    note: >-
+      Turnus leaves this sword behind by mistake. The one he took instead,
+      made by a mortal, breaks like ice on the armour made by Vulcan
+      (12.735–741, scan page 361).
+
+silent:
+  - topic: parents
+    how: "No hit names his father or mother."
+  - topic: birth
+    how: "No hit speaks of his birth or of a fall from heaven; Lemnos is only a title (8.454)."
+  - topic: worship
+    how: "No hit names a temple, an altar or a priest of Vulcan."
+  - topic: festivals
+    how: "No hit names a feast day of Vulcan."
+  - topic: appearance
+    how: "No hit describes him, and none says that he is lame."

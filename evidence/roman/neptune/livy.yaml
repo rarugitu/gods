@@ -1,0 +1,62 @@
+god: roman/neptune
+source: livy
+harvested: 2026-12-24
+
+search:
+  - how: "node tools/sources/find.ts roman/neptune --source livy --content text: 2 hits (2 sure), both on scan page 75. The first is Livy's text; the second stands in the editor's footnote and was not harvested"
+  - how: "The stored text of the volume was searched for Neptunus and its cases as well; besides the index of names it gave only the facing page 74 (Latin)"
+  - how: "Pages read whole in the English for this god: 75, 77. The other pages of book 1 were searched, not read"
+coverage: full
+unread: ""
+
+passages:
+  - id: l1-9-6
+    work: history
+    passage: "1.9.6–7"
+    volume: livy-1
+    pages: [75]
+    topics: [festivals, worship, names, myth]
+    story: sabine-women
+    says: >-
+      The neighbours will not give wives to the Romans. Romulus hides his
+      anger and prepares solemn games in honour of the equestrian
+      Neptune, which he calls Consualia. He has them announced to the
+      peoples round about.
+    quotes:
+      - text: "ready solemn games in honour of the equestrian Neptune, which he called"
+        page: 75
+      - text: "proclaim the spectacle to the surrounding peoples"
+        page: 75
+    names: ["equestrian Neptune", Consualia, Romulus]
+    note: >-
+      Latin 1.9.6 (scan page 74): "Neptuno equestri sollemnis; Consualia
+      vocat". Livy gives no date and does not name Consus. Ovid gives the
+      feast to Consus (fasti 3.199).
+  - id: l1-9-10
+    work: history
+    passage: "1.9.10–13"
+    volume: livy-1
+    pages: [77]
+    topics: [festivals, myth]
+    story: sabine-women
+    says: >-
+      When everybody is watching the show, the young Romans seize the
+      girls at a signal. The games break up in panic. The parents flee
+      and call on the gods to whose solemn games they had come and been
+      deceived.
+    quotes:
+      - text: "At a given signal the young Romans darted this way and that, to seize and carry off the maidens"
+        page: 77
+      - text: "invoked the gods to whose solemn games they had come, deceived in violation of religion and honour"
+        page: 77
+    names: []
+    note: >-
+      The English has "the gods"; the Latin has one god ("deumque
+      invocantes", 1.9.13, scan page 76). The games are Neptune's (1.9.6,
+      scan page 75).
+
+silent:
+  - topic: domains
+    how: "The hit calls him 'equestrian' and does not speak of the sea."
+  - topic: parents
+    how: "The hit names no relative."

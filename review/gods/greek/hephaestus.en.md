@@ -332,7 +332,7 @@ Belongs to the variant [`v-wife`](#var-v-wife), not to the main version.
 
 #### <a id="st-counterpart-vulcan"></a>`counterpart-vulcan`
 
-<strong>Counterparts: Vulcan<sup>→ roman/vulcan, no page yet</sup></strong>
+<strong>Counterparts: Vulcan<sup>→ roman/vulcan</sup></strong>
 
 - Smith, *Dictionary of Greek and Roman Biography and Mythology*, Hephaestus<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 399](https://archive.org/details/dictionaryofgree02smituoft/page/n398/mode/1up) (printed 385)
 

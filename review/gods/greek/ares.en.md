@@ -381,7 +381,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 #### <a id="st-counterpart-mars"></a>`counterpart-mars`
 
-<strong>Counterparts: Mars<sup>→ roman/mars, no page yet</sup></strong>
+<strong>Counterparts: Mars<sup>→ roman/mars</sup></strong>
 
 - Smith, *Dictionary of Greek and Roman Biography and Mythology*, Ares<br>source `smith` · rank 20 · group B · volume `smith-1` · [scan page 294](https://archive.org/details/dictionaryofgre01smituoft/page/n293/mode/1up) (printed 276)
 

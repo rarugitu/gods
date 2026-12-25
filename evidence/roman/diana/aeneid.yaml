@@ -1,0 +1,311 @@
+god: roman/diana
+source: aeneid
+harvested: 2026-12-24
+
+search:
+  - how: "node tools/sources/find.ts roman/diana --source aeneid --content text: 30 hits (24 sure, 6 to read), all read in context on their whole English pages. Of the 6 to read, five are Hecate and one is Phoebe; only 4.511 joins Hecate to Diana by name, and it was kept"
+  - how: "The Latin and English pages without a hit were searched by word (Dian-, Trivia, Hecate, Latona, Latonia, Phoebe, Aricia, Egeria, huntress): this added the prayer of Nisus (9.403–409), the oath by the children of Latona (12.198) and the lines on Aricia on scan page 67"
+  - how: "Left out: 3.681 (a grove of Diana in a comparison), 10.215–216 (Phoebe is only the moon in her car), 10.537 (a priest of Phoebus and Trivia who is killed) and the footnotes of the editor (the grove of Diana at Nemi on scan page 51, the boar on 37)"
+  - how: "Every address was set by the stored Latin of the facing page, its lines counted and compared with the margin numbers"
+coverage: full
+unread: ""
+
+passages:
+  - id: b1-329
+    passage: "1.327–329"
+    volume: aeneid-1
+    pages: [291]
+    topics: [siblings]
+    says: >-
+      Aeneas meets his mother in the shape of a huntress and does not know
+      her. He takes her for a goddess and asks whether she is the sister of
+      Phoebus or a nymph.
+    quotes:
+      - text: "or one of the race of Nymphs"
+        page: 291
+    names: []
+    note: >-
+      Aeneas speaks to Venus. The stored text has "sister of Plioebus", a
+      misreading of Phoebus. Diana is not named.
+  - id: b1-498
+    passage: "1.498–502"
+    volume: aeneid-1
+    pages: [303]
+    topics: [appearance, symbols, parents]
+    says: >-
+      Dido is compared to Diana leading her dances on the banks of the
+      Eurotas or the heights of Cynthus. A thousand Oreads follow her. She
+      carries a quiver on her shoulder and is taller than all the
+      goddesses, and Latona is silently glad.
+    quotes:
+      - text: "along the heights of Cynthus Diana guides her dancing bands"
+        page: 303
+      - text: "she bears a quiver on her shoulder"
+        page: 303
+      - text: "joys thrill Latona's silent breast"
+        page: 303
+    names: [Diana, Latona]
+  - id: b4-509
+    passage: "4.509–511"
+    volume: aeneid-1
+    pages: [457]
+    topics: [names, appearance]
+    says: >-
+      At the pyre of Dido a priestess calls on three hundred gods, on Erebus
+      and Chaos, on threefold Hecate and the three faces of the maiden
+      Diana.
+    quotes:
+      - text: "threefold Hecate, triple-faced maiden Diana"
+        page: 457
+    names: [Hecate, Diana]
+    note: >-
+      Elsewhere in the poem Hecate stands alone: her name is cried at night
+      at the cross-roads of cities (4.609, scan page 463), she is mighty in
+      Heaven and in Hell (6.247, scan page 549), and she set the Sibyl over
+      the groves of Avernus (6.118 and 6.564, scan pages 541 and 571). Those
+      lines do not name Diana.
+  - id: b6-13
+    passage: "6.13"
+    volume: aeneid-1
+    pages: [533]
+    topics: [worship, names]
+    says: >-
+      At Cumae the Trojans pass into the grove of Trivia and under the
+      golden roof.
+    quotes:
+      - text: "Now they pass under the grove of Trivia and the roof of gold"
+        page: 533
+    names: [Trivia]
+    note: >-
+      The temple there is Apollo's (6.9–19, same page). That Trivia is Diana
+      is shown by 7.764–778, where both names are used for one goddess.
+  - id: b6-35
+    passage: "6.35–36"
+    volume: aeneid-1
+    pages: [535]
+    topics: [worship]
+    says: >-
+      The Sibyl Deiphobe, daughter of Glaucus, is priestess of Phoebus and
+      Trivia.
+    quotes:
+      - text: "the priestess of Phoebus and Trivia, Deiphobe, daughter of Glaucus"
+        page: 535
+    names: [Phoebus, Trivia, Deiphobe]
+  - id: b6-69
+    passage: "6.69–70"
+    volume: aeneid-1
+    pages: [537]
+    topics: [worship]
+    says: >-
+      Aeneas vows a temple of solid marble to Phoebus and Trivia together.
+      The feast days he vows are in the name of Phoebus.
+    quotes:
+      - text: "Then to Phoebus and Trivia will I set up a temple of solid"
+        page: 537
+    names: [Phoebus, Trivia]
+    note: >-
+      Aeneas speaks. The editor's footnote refers this to the temple of
+      Apollo on the Palatine; the poem does not.
+  - id: b7-304
+    passage: "7.304–307"
+    volume: aeneid-2
+    pages: [37]
+    topics: [myth]
+    story: calydonian-boar
+    says: >-
+      Juno complains that the father of the gods himself gave up old Calydon
+      to the anger of Diana, though Calydon had not deserved such a
+      punishment.
+    quotes:
+      - text: "yielded ancient Calydon to Diana’s wrath"
+        page: 37
+    names: [Diana]
+    note: >-
+      Juno speaks. The boar and the reason for the anger stand only in the
+      editor's footnote.
+  - id: b7-515
+    passage: "7.515–516"
+    volume: aeneid-2
+    pages: [51]
+    topics: [worship]
+    says: >-
+      When the Fury blows the horn of war in Latium, it is heard as far as
+      the lake of Trivia.
+    quotes:
+      - text: "It was heard by Trivia’s lake afar"
+        page: 51
+    names: [Trivia]
+    note: >-
+      The text does not say where the lake lies; the editor's footnote gives
+      Nemi and a grove of Diana beside it.
+  - id: b7-761
+    passage: "7.761–777"
+    volume: aeneid-2
+    pages: [67, 69]
+    topics: [myth, worship]
+    story: death-of-hippolytus
+    says: >-
+      Virbius, son of Hippolytus, is sent to the war by his mother Aricia.
+      He grew up in the grove of Egeria, where the rich and gracious altar
+      of Diana stands. Hippolytus had been torn apart by frightened horses
+      through his stepmother's craft, but came back to life through healing
+      herbs and Diana's love. Trivia hid him and sent him to the nymph
+      Egeria and her grove, to live unknown in the woods of Italy under the
+      new name Virbius.
+    quotes:
+      - text: "where stands Diana’s altar, rich and gracious"
+        page: 69
+      - text: "recalled by the Healer’s herbs and Diana’s love"
+        page: 69
+      - text: "there alone, amid Italian woods, he might live out his inglorious days, and take the altered name of Virbius"
+        page: 69
+    names: [Diana, Trivia, Hippolytus, Virbius, Egeria, Aricia]
+    note: >-
+      Father and son have the same name, Virbius. The Father killed the
+      healer with his thunder (7.770–773, same page).
+  - id: b7-778
+    passage: "7.778–780"
+    volume: aeneid-2
+    pages: [69]
+    topics: [worship]
+    says: >-
+      Horses are kept away from the temple and the holy groves of Trivia,
+      because horses frightened by sea monsters threw Hippolytus and his
+      chariot on the shore.
+    quotes:
+      - text: "are kept far from Trivia’s temple and hallowed groves"
+        page: 69
+    names: [Trivia]
+    note: >-
+      The poem gives this as the reason for the custom.
+  - id: b9-403
+    passage: "9.403–409"
+    volume: aeneid-2
+    pages: [153]
+    topics: [domains, worship, parents]
+    says: >-
+      Nisus looks up to the moon and prays to the goddess, the daughter of
+      Latona, glory of the stars and guardian of the groves, to guide his
+      spear. He reminds her of the gifts of his father and of his own hunting
+      spoils, which he hung in her temple.
+    quotes:
+      - text: "daughter, glory of the stars and guardian of the groves"
+        page: 153
+      - text: "looking up to the moon on high, thus prays"
+        page: 153
+    names: ["Latona’s daughter"]
+    note: >-
+      Nisus speaks. The name Diana does not stand here.
+  - id: b11-532
+    passage: "11.532–543"
+    volume: aeneid-2
+    pages: [283]
+    topics: [myth, parents]
+    story: camilla
+    says: >-
+      In heaven Latona's daughter speaks sadly to Opis, one of the maidens
+      of her holy band. Camilla is going to the cruel war, and she is dearer
+      to Diana than all others. Her father Metabus, driven from Privernum,
+      took her with him as a baby.
+    quotes:
+      - text: "daughter addressed fleet Opis, one of her maiden sisterhood and sacred band"
+        page: 283
+      - text: "For no new love is this that has come to Diana"
+        page: 283
+    names: [Diana, Opis, Camilla, Metabus]
+  - id: b11-552
+    passage: "11.552–566"
+    volume: aeneid-2
+    pages: [285]
+    topics: [myth, names, worship]
+    story: camilla
+    says: >-
+      Metabus, pursued and stopped by a river in flood, tied his baby to his
+      spear, vowed her to the Latonian maid, dweller in the woods, as her
+      servant, and threw the spear across. Then he swam over and pulled the
+      spear and the girl, his gift to Trivia, out of the grass.
+    quotes:
+      - text: "Gracious one, dweller in the woodland, Latonian maid, this child I vow to thy service, I her father"
+        page: 285
+      - text: "plucks from the grassy turf his offering to Trivia, the spear and the maid"
+        page: 285
+    names: ["Latonian maid", Trivia, Metabus, Camilla]
+    note: >-
+      Diana tells the story to Opis. The river is the Amasenus (11.547, scan
+      page 283).
+  - id: b11-582
+    passage: "11.582–594"
+    volume: aeneid-2
+    pages: [287]
+    topics: [myth, domains]
+    story: camilla
+    says: >-
+      Camilla is content with Diana alone and keeps a lifelong love for her
+      weapons and her maidenhood. Diana wishes she had stayed out of the war
+      as one of her companions. She sends Opis down with an avenging arrow
+      from her quiver: whoever wounds Camilla shall pay with his blood. Diana herself will carry the
+      body home in a cloud.
+    quotes:
+      - text: "content with Diana alone, she cherishes unsullied a lifelong love for her weapons and her maidenhood"
+        page: 287
+      - text: "Then in the hollow of a cloud I will bear body and armour of the hapless maid unspoiled to the tomb"
+        page: 287
+    names: [Diana]
+    note: >-
+      Diana speaks.
+  - id: b11-648
+    passage: "11.648–652"
+    volume: aeneid-2
+    pages: [291]
+    topics: [symbols]
+    says: >-
+      Camilla fights like an Amazon. The golden bow, the weapon of Diana,
+      sounds on her shoulder.
+    quotes:
+      - text: "the golden bow, armour of Diana, clangs from her shoulders"
+        page: 291
+    names: [Camilla, Diana]
+  - id: b11-836
+    passage: "11.836–867"
+    volume: aeneid-2
+    pages: [303, 305]
+    topics: [myth]
+    story: camilla
+    says: >-
+      Opis, set on guard by Trivia, sees Camilla die and says that her queen
+      has not left her without honour. From the burial mound of the old king
+      Dercennus she shoots Arruns, who killed Camilla, and flies back to
+      Olympus.
+    quotes:
+      - text: "Opis, Trivia’s sentinel, has long been seated high on the mountain top"
+        page: 303
+      - text: "Shalt thou, even thou, die by Diana’s darts"
+        page: 305
+    names: [Opis, Trivia, Camilla, Diana, Arruns]
+    note: >-
+      Apollo had let Arruns kill Camilla but not come home (11.794–798, scan
+      page 301).
+  - id: b12-197
+    passage: "12.197–198"
+    volume: aeneid-2
+    pages: [325]
+    topics: [parents, siblings, worship]
+    says: >-
+      Latinus swears to the treaty by Earth, Sea and Stars, and by the two
+      children of Latona.
+    quotes:
+      - text: "Latona’s twofold offspring, and two-faced Janus"
+        page: 325
+    names: [Latona]
+    note: >-
+      Latinus speaks. The children are not named.
+
+silent:
+  - topic: birth
+    how: "No hit tells of her birth."
+  - topic: festivals
+    how: "No hit names a feast day of Diana; the feast days vowed at 6.70 are those of Phoebus."
+  - topic: consorts
+    how: "No hit names a husband or a beloved."
+  - topic: children
+    how: "No hit names a child."

@@ -1,0 +1,276 @@
+god: roman/mars
+source: aeneid
+harvested: 2026-12-24
+
+search:
+  - how: "node tools/sources/find.ts roman/mars --source aeneid --content text: 34 hits (all sure), all read in context on their whole English pages. The poem was searched once for eight gods (Juno, Minerva, Mars, Venus, Vesta, Janus, Saturn, Ceres): each of the 145 English pages with a hit for any of them was read whole"
+  - how: "The other English pages and their facing Latin pages were searched for Mars, Mavors, Gradivus, war-god, Quirinus, Ilia, wolf and the Latin Mart-, Mavort-, bellipotens; the places that these words pointed to were read in context. In the Latin, Mars often stands for battle where the English prints no name (for example 2.335, 7.540, 7.550, 8.676, 9.518, 10.237, 11.110, 12.1, 12.73, 12.497, 12.712): not kept"
+  - how: "This is a selection for a short Roman page, not every mention. Read and left out: the bracketed lines before 1.1, 2.440 and 6.165 (the god of war for battle), 3.13–14 (Thrace as 'the war-god's land'), 7.304 (Mars could destroy the Lapiths), 7.582, 8.557, 9.685, 10.280, 10.755, 11.153, 11.374, 12.410, 12.790"
+  - how: "Every address was set by the stored Latin of the facing page, its lines counted and compared with the margin numbers"
+coverage: full
+unread: ""
+
+passages:
+  - id: b1-273
+    passage: "1.273–277"
+    volume: aeneid-1
+    pages: [287]
+    topics: [myth, children, consorts]
+    story: birth-of-romulus-and-remus
+    says: >-
+      Jupiter foretells that Ilia, a royal priestess, will bear twins to
+      Mars. Romulus, in the tawny hide of the she-wolf, his nurse, will
+      found the walls of Mars and call the people Romans after his own
+      name.
+    quotes:
+      - text: "a royal priestess, shall bear to Mars her twin"
+        page: 287
+      - text: "Romulus, proud in the tawny hide of the she-wolf"
+        page: 287
+      - text: "call the people Romans after his own name"
+        page: 287
+    names: [Mars, Ilia, Romulus]
+    note: >-
+      Jupiter speaks to Venus. The page prints "his lun-se" for "his
+      nurse"; Latin 1.276–277 "Mavortia ... moenia" for the walls. The
+      lines do not name the second twin; Remus stands at 1.292.
+  - id: b3-34
+    passage: "3.34–36"
+    volume: aeneid-1
+    pages: [377]
+    topics: [worship, domains, names]
+    says: >-
+      In Thrace, frightened by an omen, Aeneas prays to the woodland
+      Nymphs and to father Gradivus, who rules over the Getic fields.
+    quotes:
+      - text: "I prayed the woodland Nymphs, and father Gi'adivus, who rules over the Getic fields"
+        page: 377
+    names: [Gradivus]
+    note: >-
+      Aeneas speaks. The stored text prints "Gi'adivus" (Latin 3.35:
+      "Gradivum"). The lines do not say that Gradivus is Mars; at 3.13
+      (scan page 375) the country is "the war-god's land" (Latin
+      "Mavortia"), and the index of names in the second volume makes
+      Gradivus a name of Mars.
+  - id: b6-777
+    passage: "6.777–780"
+    volume: aeneid-1
+    pages: [587]
+    topics: [myth, children, consorts]
+    story: birth-of-romulus-and-remus
+    says: >-
+      In the lower world Anchises shows Aeneas the child of Mars, Romulus,
+      whom Ilia will bear of the blood of Assaracus. Twin plumes stand on
+      his crest, and his father already marks him with his own token for
+      the world above.
+    quotes:
+      - text: "a child of Mars shall join"
+        page: 587
+      - text: "even Romulus, whom his mother Ilia shall bear of the blood of Assaracus"
+        page: 587
+      - text: "his father himself by his own token even now marks him for the world above"
+        page: 587
+    names: [Mars, Romulus, Ilia]
+    note: >-
+      Anchises speaks. "His father" (Latin 6.780, "pater ipse") is taken
+      here as Mars, whom 6.777 names; the page has a footnote on the
+      place.
+  - id: b6-872
+    passage: "6.872–873"
+    volume: aeneid-1
+    pages: [595]
+    topics: [names, worship]
+    says: >-
+      Anchises, foretelling the mourning for the young Marcellus, calls
+      Rome the mighty city of Mavors.
+    quotes:
+      - text: "waft to Mavors' mighty city"
+        page: 595
+    names: [Mavors]
+    note: >-
+      Anchises speaks to Aeneas. The page does not print the name Rome
+      here; the young man is "of Ilian stock" and the land is "the land of
+      Romulus" (6.875–877).
+  - id: b7-601
+    passage: "7.601–615"
+    volume: aeneid-2
+    pages: [57]
+    topics: [worship]
+    says: >-
+      Rome, like Latium and the Alban cities before, keeps this custom
+      when it rouses the war-god to battle: there are twin gates of War,
+      held holy in awe and in the terror of fierce Mars. When the Fathers
+      have decided on war, the Consul himself opens them and calls out the
+      war.
+    quotes:
+      - text: "there are twin gates"
+        page: 57
+      - text: "hallowed by religious awe and the terrors of fierce Mars"
+        page: 57
+      - text: "when the sentence of the Fathers is firmly fixed on war, the Consul"
+        page: 57
+    names: [Mars, "war-god"]
+    note: >-
+      The keeper of the gates is Janus (7.610).
+  - id: b8-433
+    passage: "8.433–434"
+    volume: aeneid-2
+    pages: [103]
+    topics: [symbols, domains]
+    says: >-
+      In Vulcan's workshop the Cyclopes are making a chariot with flying
+      wheels for Mars, with which he stirs up men and cities.
+    quotes:
+      - text: "they were hurrying on for Mars a chariot and flying wheels, wherewith he stirs up men and cities"
+        page: 103
+    names: [Mars]
+  - id: b8-630
+    passage: "8.630–634"
+    volume: aeneid-2
+    pages: [115]
+    topics: [myth, symbols]
+    story: birth-of-romulus-and-remus
+    says: >-
+      On the shield of Aeneas the mother wolf lies in the green cave of
+      Mars, twin boys play at her teats without fear, and she licks them
+      into shape.
+    quotes:
+      - text: "the mother-wolf outstretched in the green cave of Mars"
+        page: 115
+      - text: "around her teats the twin boys hung playing, and mouthed their dam without fear"
+        page: 115
+    names: [Mars]
+    note: >-
+      The lines do not name the boys. The shield shows "the story of Italy
+      and the triumphs of Rome" (8.626), and Rome and the Sabines come
+      next (8.635).
+  - id: b8-700
+    passage: "8.700–701"
+    volume: aeneid-2
+    pages: [121]
+    topics: [appearance, names]
+    says: >-
+      On the shield, in the middle of the battle of Actium, Mavors rages,
+      worked in steel, with the Furies from on high.
+    quotes:
+      - text: "In the midst of the fray storms Mavors, embossed in steel, with the fell Furies from on high"
+        page: 121
+    names: [Mavors]
+    note: >-
+      Discord and Bellona follow (8.702–703). Actium is named at 8.675
+      (scan page 119).
+  - id: b9-565
+    passage: "9.565–566"
+    volume: aeneid-2
+    pages: [163]
+    topics: [symbols]
+    says: >-
+      In a simile the wolf of Mars snatches a lamb from the fold.
+    quotes:
+      - text: "when the wolf of Mars"
+        page: 163
+      - text: "has snatched from the fold a lamb that its mother seeks with much bleating"
+        page: 163
+    names: [Mars]
+    note: >-
+      Latin 9.566: "Martius ... lupus".
+  - id: b9-717
+    passage: "9.717–721"
+    volume: aeneid-2
+    pages: [173, 175]
+    topics: [myth, domains]
+    story: war-in-latium
+    says: >-
+      Mars, mighty in war, gives the Latins new strength and courage,
+      drives them on and sends Flight and dark Terror among the Trojans.
+    quotes:
+      - text: "Mars, the mighty in war, lent fresh strength and valour to the Latins, and in their hearts plied his eager goads, and let slip Flight and dark Terror among the Teucrians"
+        page: 173
+      - text: "of battle seizes on their souls"
+        page: 175
+    names: [Mars]
+  - id: b10-541
+    passage: "10.541–542"
+    volume: aeneid-2
+    pages: [219]
+    topics: [worship, names]
+    says: >-
+      When Aeneas has killed a priest of Phoebus in battle, the armour is
+      carried off as a trophy to King Gradivus.
+    quotes:
+      - text: "a trophy, King Gradivus, unto thee"
+        page: 219
+    names: ["King Gradivus"]
+    note: >-
+      The poet addresses the god. The lines do not say that Gradivus is
+      Mars (see 3.34–36).
+  - id: b11-5
+    passage: "11.5–8"
+    volume: aeneid-2
+    pages: [247]
+    topics: [worship]
+    says: >-
+      After his victory Aeneas sets an oak, its branches cut off, on a
+      mound and dresses it in the arms of Mezentius as a trophy to the
+      Lord of War.
+    quotes:
+      - text: "arrays in the gleaming arms stripped from Mezentius the chief, a trophy to thee, thou Lord of War"
+        page: 247
+    names: ["Lord of War"]
+    note: >-
+      The name Mars is not printed; Latin 11.8 has "bellipotens".
+  - id: b11-661
+    passage: "11.659–663"
+    volume: aeneid-2
+    pages: [291]
+    topics: [children]
+    says: >-
+      Camilla's companions are like the Amazons of Thrace round Hippolyte,
+      or when Penthesilea, child of Mars, comes back in her chariot.
+    quotes:
+      - text: "when Penthesilea, child of Mars, returns in her chariot"
+        page: 291
+    names: [Mars, Penthesilea]
+    note: >-
+      "Child of Mars" is the translator's rendering; the Latin has "Martia
+      ... Penthesilea" (11.661–662), an adjective.
+  - id: b12-179
+    passage: "12.179–180"
+    volume: aeneid-2
+    pages: [323]
+    topics: [domains, names]
+    says: >-
+      In his oath before the duel Aeneas calls on famed Mavors, the sire
+      who holds all warfare under his sway.
+    quotes:
+      - text: "famed Mavors, thou the sire that wieldest all warfare under thy sway"
+        page: 323
+    names: [Mavors]
+    note: >-
+      Aeneas speaks.
+  - id: b12-331
+    passage: "12.331–336"
+    volume: aeneid-2
+    pages: [333, 335]
+    topics: [appearance, symbols, names]
+    says: >-
+      Turnus in his chariot is like blood-stained Mavors by the icy
+      Hebrus, who thunders with his shield and gives rein to his raging
+      horses; Thrace groans under their hooves, and Terror, Anger and
+      Ambush go with the god.
+    quotes:
+      - text: "by the streams of icy Hebrus blood-stained Mavors thunders with his shield, and, rousing war, gives rein to his frenzied steeds"
+        page: 333
+      - text: "speed black Terror’s forms, and Anger, and Ambush, attendants on the god"
+        page: 335
+    names: [Mavors]
+
+silent:
+  - topic: parents
+    how: "No hit names his father or mother."
+  - topic: birth
+    how: "No hit speaks of his birth."
+  - topic: siblings
+    how: "No hit names a brother or sister. Bellona and Discord only appear beside him (8.700–703)."
+  - topic: festivals
+    how: "No hit names a feast day of Mars. The dancing Salii (8.663) stand on the shield without a god's name."

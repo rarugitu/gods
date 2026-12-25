@@ -1,0 +1,964 @@
+# Mars. Approved by the checks in both languages, 2026-12-24.
+id: mars
+pantheon: roman
+type: god
+name:
+  en: Mars
+  pl: "Mars"
+original:
+  text: Mars
+  lang: la
+otherNames:
+  - text: Mavors
+    lang: en
+  - text: Gradivus
+    lang: en
+domains:
+  - domain: war
+    cites:
+      - source: aeneid
+        passage: 12.179–180
+        volume: aeneid-2
+        pages: [323]
+        quotes:
+          - text: "famed Mavors, thou the sire that wieldest all warfare under thy sway"
+      - source: aeneid
+        passage: "9.717"
+        volume: aeneid-2
+        pages: [173]
+        quotes:
+          - text: "Hereupon Mars, the mighty in war"
+      - source: fasti
+        passage: 3.85–86
+        volume: fasti-1
+        pages: [157]
+        quotes:
+          - text: "Mars was the god to be revered by Latium, for that he is the patron of the sword"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:b979a0186714499c
+  - domain: farming
+    cites:
+      - source: smith
+        passage: Mars
+        volume: smith-2
+        pages: [975, 976]
+        quotes:
+          - text: "sacrifices were offered to him for the prosperity of the fields and flocks"
+            page: 975
+          - text: "Mars was also the protector of the most honourable pursuit, i. e. agriculture"
+            page: 976
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:adea4fa794ee2bb4
+symbols:
+  - id: spear
+    name: { en: spear, pl: włócznia }
+    cites:
+      - source: fasti
+        passage: 3.1–2
+        volume: fasti-1
+        pages: [153]
+        quotes:
+          - text: "warlike Mars; lay down thy shield and spear"
+      - source: smith
+        passage: Mars
+        volume: smith-2
+        pages: [975]
+        quotes:
+          - text: "a lance was honoured at Rome as well as at Praeneste as the symbol of Mars"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:154d9604738e7e99
+  - id: shield
+    name: { en: shield, pl: tarcza }
+    cites:
+      - source: fasti
+        passage: 3.1–2
+        volume: fasti-1
+        pages: [153]
+        quotes:
+          - text: "warlike Mars; lay down thy shield and spear"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:a1efa261bfba1fd1
+  - id: helmet
+    name: { en: helmet, pl: hełm }
+    cites:
+      - source: fasti
+        passage: 3.1–2
+        volume: fasti-1
+        pages: [153]
+        quotes:
+          - text: "warlike Mars; lay down thy shield and spear for a brief space, and from thy helmet loose thy glistering locks"
+      - source: metamorphoses
+        passage: 14.806–807
+        volume: metamorphoses-2
+        pages: [367]
+        quotes:
+          - text: "when Mars put off his gleaming helmet"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:ec57fc26fe1aafa8
+  - id: chariot
+    name: { en: chariot, pl: rydwan }
+    cites:
+      - source: fasti
+        passage: 2.857–858
+        volume: fasti-1
+        pages: [147]
+        quotes:
+          - text: "Mars urges on the swift steeds yoked to his chariot"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:a5a1f80eb8aa25a7
+  - id: wolf
+    name: { en: wolf, pl: wilk }
+    cites:
+      - source: aeneid
+        passage: 9.565–566
+        volume: aeneid-2
+        pages: [163]
+        quotes:
+          - text: "the wolf of Mars"
+      - source: smith
+        passage: Mars
+        volume: smith-2
+        pages: [976]
+        quotes:
+          - text: "The wolf also was sacred to Mars"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:23368b069e9b4b40
+  - id: woodpecker
+    name: { en: woodpecker, pl: dzięcioł }
+    cites:
+      - source: fasti
+        passage: 3.37–38
+        volume: fasti-1
+        pages: [155]
+        quotes:
+          - text: "woodpecker—the bird of Mars"
+      - source: smith
+        passage: Romulus
+        volume: smith-3
+        pages: [671]
+        quotes:
+          - text: "the woodpecker, a bird sacred to Mars, brought it to them"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:2647a3314b88fc0b
+relatives:
+  - id: parent-juno
+    kind: parent
+    name: { en: Juno, pl: Junona }
+    ref: juno
+    cites:
+      - source: fasti
+        passage: 5.255–258
+        volume: fasti-1
+        pages: [303]
+        quotes:
+          - text: "touched Juno, and she conceived when it touched her bosom"
+          - text: "her wish was granted, and Mars was born"
+      - source: edition-notes
+        work: metamorphoses-2
+        passage: p. 468
+        volume: metamorphoses-2
+        pages: [478]
+        quotes:
+          - text: "Mars (and see Mavors), son of Jupiter and Juno, the god of war"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:b72a0db20ebd56e5
+  - id: parent-jupiter
+    kind: parent
+    name: { en: Jupiter, pl: Jowisz }
+    ref: jupiter
+    variant: v-father
+    cites:
+      - source: edition-notes
+        work: metamorphoses-2
+        passage: p. 468
+        volume: metamorphoses-2
+        pages: [478]
+        quotes:
+          - text: "Mars (and see Mavors), son of Jupiter and Juno, the god of war"
+      - source: hyginus
+        work: genealogies
+        passage: p. 12
+        volume: hyginus
+        pages: [74]
+        quotes:
+          - text: "ex love et lunone Mars"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:744f72d20595407f
+  - id: consort-venus
+    kind: consort
+    name: { en: Venus, pl: Wenus }
+    ref: venus
+    cites:
+      - source: fasti
+        passage: 4.129–130
+        volume: fasti-1
+        pages: [225]
+        quotes:
+          - text: "Lovely Venus deserves the lovely season and is attached, as usual, to her dear Mars"
+      - source: metamorphoses
+        passage: 4.171–172
+        volume: metamorphoses-1
+        pages: [211]
+        quotes:
+          - text: "see the shame of Mars and Venus"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:abd70afbea1cf0f9
+  - id: consort-silvia
+    kind: consort
+    name: { en: Silvia, pl: Sylwia }
+    cites:
+      - source: fasti
+        passage: 3.11–24
+        volume: fasti-1
+        pages: [153]
+        quotes:
+          - text: "Silvia the Vestal"
+          - text: "Mars saw her"
+          - text: "within her womb there was Rome’s founder"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:976d28dec711cd6b
+  - id: child-romulus
+    kind: child
+    name: { en: Romulus, pl: Romulus }
+    ref: glossary:romulus
+    cites:
+      - source: fasti
+        passage: 4.55–56
+        volume: fasti-1
+        pages: [221]
+        quotes:
+          - text: "Ilia found favour in the eyes of Mars and gave birth to thee, Quirinus, and thy twin brother Remus"
+      - source: edition-notes
+        work: metamorphoses-2
+        passage: p. 468
+        volume: metamorphoses-2
+        pages: [478]
+        quotes:
+          - text: "father by Ilia of Romulus and Remus"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:9bd729a555a17fa3
+  - id: child-remus
+    kind: child
+    name: { en: Remus, pl: Remus }
+    cites:
+      - source: fasti
+        passage: 4.55–56
+        volume: fasti-1
+        pages: [221]
+        quotes:
+          - text: "Ilia found favour in the eyes of Mars and gave birth to thee, Quirinus, and thy twin brother Remus"
+      - source: edition-notes
+        work: metamorphoses-2
+        passage: p. 468
+        volume: metamorphoses-2
+        pages: [478]
+        quotes:
+          - text: "father by Ilia of Romulus and Remus"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:3854b0763168aee0
+  - id: child-harmonia
+    kind: child
+    name: { en: Harmonia, pl: Harmonia }
+    cites:
+      - source: edition-notes
+        work: metamorphoses-2
+        passage: p. 468
+        volume: metamorphoses-2
+        pages: [478]
+        quotes:
+          - text: "father by Venus of Har-monia, wife of Cadmus"
+      - source: hyginus
+        work: genealogies
+        passage: p. 12
+        volume: hyginus
+        pages: [74]
+        quotes:
+          - text: "ex Venere et Marte Harmonia et"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:02ffefdb3aa33010
+  - id: counterpart-ares
+    kind: counterpart
+    name: { en: Ares, pl: Ares }
+    ref: greek/ares
+    cites:
+      - source: smith
+        passage: Mars
+        volume: smith-2
+        pages: [975]
+        quotes:
+          - text: "early period identified by the Romans with the Greek Ares"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:3fa5f7007145013b
+
+image: mars-relief-cleveland
+summary:
+  - id: s1
+    text:
+      en: Mars is the Roman god of war and the father of [[glossary:romulus|Romulus]], who founded Rome.
+      pl: "Mars jest rzymskim bogiem wojny i ojcem [[glossary:romulus|Romulusa]], który założył Rzym."
+    cites:
+      - source: aeneid
+        passage: "9.717"
+        volume: aeneid-2
+        pages: [173]
+        quotes:
+          - text: "Hereupon Mars, the mighty in war"
+      - source: fasti
+        passage: 3.72–86
+        volume: fasti-1
+        pages: [157]
+        quotes:
+          - text: "thus the father of the eternal city spake"
+          - text: "the first month shall be called by my father’s name"
+          - text: "Mars was the god to be revered by Latium, for that he is the patron of the sword"
+            shown:
+              en:
+                text: "Mars was the god to be revered by Latium, for that he is the patron of the sword"
+              pl:
+                text: "Mars był bogiem, którego miało czcić Lacjum, ponieważ jest on opiekunem miecza"
+                ours: true
+      - source: livy
+        work: history
+        passage: 1.7.3
+        volume: livy-1
+        pages: [65]
+        quotes:
+          - text: "Thus Romulus acquired sole power, and the city, thus founded, was called by its founder's name"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:f9ec93603a2bceab
+  - id: s2
+    text:
+      en: Livy writes that the Romans call him their own father too.
+      pl: "Liwiusz pisze, że Rzymianie nazywają go także własnym ojcem."
+    cites:
+      - source: livy
+        work: preface
+        passage: "7"
+        volume: livy-1
+        pages: [45]
+        quotes:
+          - text: "they profess that their Father and the Father of their Founder was none other than Mars"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:1559e705e1402a56
+  - id: s3
+    text:
+      en: According to Smith's *Dictionary*, only [[jupiter|Jupiter]] was honoured more at Rome, and Mars also protected farming.
+      pl: "Według *Słownika* Smitha tylko [[jupiter|Jowisza]] czczono w Rzymie bardziej, a Mars opiekował się także rolnictwem."
+    cites:
+      - source: smith
+        passage: Mars
+        volume: smith-2
+        pages: [975, 976]
+        quotes:
+          - text: "Next to Jupiter, Mars enjoyed the liighest honours at Rome"
+            page: 975
+          - text: "Mars was also the protector of the most honourable pursuit, i. e. agriculture"
+            page: 976
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:81663935d37b0ab7
+myths:
+  - id: birth
+    title:
+      en: The birth of Mars
+      pl: "Narodziny Marsa"
+    claims:
+      - id: birth-1
+        text:
+          en: In Ovid's *Fasti*, the flower goddess Flora tells how [[juno|Juno]] wants to become a mother without a husband.
+          pl: "W *Fasti* Owidiusza Flora, bogini kwiatów, opowiada, jak [[juno|Junona]] chce zostać matką bez męża."
+        cites:
+          - source: fasti
+            passage: "5.195"
+            volume: fasti-1
+            pages: [299]
+            quotes:
+              - text: "now am called Flora"
+          - source: fasti
+            passage: 5.231–242
+            volume: fasti-1
+            pages: [301, 303]
+            quotes:
+              - text: "Holy Juno grieved"
+                page: 301
+              - text: "why should I despair of"
+                page: 301
+              - text: "becoming a mother without a husband"
+                page: 303
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:0e95213e1ce6363b
+      - id: birth-2
+        text:
+          en: Flora touches her with a flower from her garden, Juno conceives, and Mars is born, a son without a father.
+          pl: "Flora dotyka jej kwiatem ze swojego ogrodu, Junona zachodzi w ciążę i rodzi się Mars, syn bez ojca."
+        cites:
+          - source: fasti
+            passage: 5.241–258
+            volume: fasti-1
+            pages: [303]
+            quotes:
+              - text: "bringing forth without contact with a man"
+              - text: "It is the only flower of the kind in my garden"
+              - text: "touched Juno, and she conceived when it touched her bosom"
+              - text: "her wish was granted, and Mars was born"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:fc8936cdf17b9ed8
+      - id: birth-3
+        text:
+          en: Flora prays that Jupiter, who does not know of it, may never find out.
+          pl: "Flora modli się, by Jowisz, który o tym nie wie, nigdy się nie dowiedział."
+        cites:
+          - source: fasti
+            passage: 5.229–230
+            volume: fasti-1
+            pages: [301]
+            quotes:
+              - text: "Mars, too, was brought to the birth by my contrivance"
+              - text: "I pray that Jupiter, who thus far knows it not, may never know it"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:c01e50e56fccddbd
+  - id: twins
+    title:
+      en: Silvia and the twins
+      pl: "Sylwia i bliźnięta"
+    claims:
+      - id: twins-1
+        text:
+          en: Ovid tells how Silvia, a priestess of [[vesta|Vesta]], goes to fetch water and falls asleep on the bank.
+          pl: "Owidiusz opowiada, jak Sylwia, kapłanka [[vesta|Westy]], idzie po wodę i zasypia na brzegu."
+        cites:
+          - source: fasti
+            passage: 3.11–20
+            volume: fasti-1
+            pages: [153]
+            quotes:
+              - text: "Silvia the Vestal"
+              - text: "went in the morning to fetch water to wash the holy things"
+              - text: "Sweet slumber overpowered"
+          - source: fasti
+            passage: 3.45–48
+            volume: fasti-1
+            pages: [155]
+            quotes:
+              - text: "Silvia became a mother"
+              - text: "the altar of the goddess trembled, when her priestess was brought to bed"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:3e2f16e6b19a4cbe
+      - id: twins-2
+        text:
+          en: Mars rapes her while she sleeps.
+          pl: "Mars gwałci ją, gdy śpi."
+        cites:
+          - source: fasti
+            passage: 3.19–24
+            volume: fasti-1
+            pages: [153]
+            quotes:
+              - text: "Mars saw her; the sight inspired him with desire, and his desire was followed by possession"
+              - text: "Sleep left her"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:e3298c8aad7821ec
+        flags:
+          - note: "Which word for the act? Ovid says that Mars sees Silvia asleep, and that “his desire was followed by possession” before she wakes (Fasti 3.21–23); Livy says that the Vestal “was ravished” (1.4.2), Smith that Mars “overpowered her”. Another place of Ovid is milder: she “found favour in the eyes of Mars” (Fasti 4.55). Recommended: “rapes”, because she is asleep and cannot consent, and two further sources name force; the act is named once and without detail."
+            by: drafter
+            date: 2026-12-24
+            status: resolved
+            answer: "“Rapes”, once and without detail (standing rule of the owner, 2026-12-24)."
+      - id: twins-3
+        text:
+          en: She bears twins, Romulus and Remus, whom King Amulius, her uncle, orders to be drowned in the river.
+          pl: "Sylwia rodzi bliźnięta, Romulusa i Remusa, które jej stryj, król Amuliusz, każe utopić w rzece."
+        cites:
+          - source: fasti
+            passage: 2.383–386
+            volume: fasti-1
+            pages: [115]
+            quotes:
+              - text: "Silvia, a Vestal, had given birth to heavenly babes, what time her uncle sat upon the throne"
+              - text: "He ordered the infant boys to be carried away and drowned in the river"
+          - source: fasti
+            passage: 3.41–50
+            volume: fasti-1
+            pages: [155]
+            quotes:
+              - text: "Remus was growing, and growing, too, was Quirinus"
+              - text: "Amulius learned of this"
+              - text: "he ordered the twins to be sunk in the river"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:12f1c38ba9a98953
+      - id: twins-4
+        text:
+          en: The water draws back from the crime, a she-wolf suckles them, and a woodpecker brings them food.
+          pl: "Woda cofa się przed tą zbrodnią, wilczyca karmi bliźnięta swoim mlekiem, a dzięcioł przynosi im pożywienie."
+        cites:
+          - source: fasti
+            passage: 3.51–54
+            volume: fasti-1
+            pages: [155]
+            quotes:
+              - text: "The water shrank from such a crime, and the boys were left on dry land"
+              - text: "a woodpecker often brought food to the abandoned babes"
+          - source: fasti
+            passage: 2.413–418
+            volume: fasti-1
+            pages: [117, 119]
+            quotes:
+              - text: "whelps came, wondrous to tell, to the abandoned twins"
+                page: 117
+              - text: "suckled by a wolf"
+                page: 119
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:678360ba5695ac3b
+      - id: twins-5
+        text:
+          en: Grown up, they learn who their father is, and Romulus kills Amulius.
+          pl: "Gdy dorastają, dowiadują się, kto jest ich ojcem, a Romulus zabija Amuliusza."
+        cites:
+          - source: fasti
+            passage: 3.59–68
+            volume: fasti-1
+            pages: [157]
+            quotes:
+              - text: "When they heard the secret of their birth, their spirits rose with the revelation of their sire"
+              - text: "Amulius fell, pierced by the sword of Romulus"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:04fa8a7766d69686
+      - id: twins-6
+        text:
+          en: Romulus founds a city and names the first month of its year, March, after Mars.
+          pl: "Romulus zakłada miasto, a pierwszy miesiąc jego roku, marzec, nazywa od imienia Marsa."
+        cites:
+          - source: fasti
+            passage: 3.69–78
+            volume: fasti-1
+            pages: [157]
+            quotes:
+              - text: "Walls were built"
+              - text: "the first month shall be called by my father’s name"
+              - text: "The promise was kept"
+          - source: fasti
+            passage: "1.39"
+            volume: fasti-1
+            pages: [43]
+            quotes:
+              - text: "The month of Mars was the first"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:7886108afca8760e
+  - id: quirinus
+    title:
+      en: Romulus becomes a god
+      pl: "Romulus staje się bogiem"
+    claims:
+      - id: quirinus-1
+        text:
+          en: Later Mars reminds Jupiter of a promise that one of the twins shall be raised to heaven.
+          pl: "Później Mars przypomina Jowiszowi obietnicę, że jeden z bliźniaków zostanie wyniesiony do nieba."
+        cites:
+          - source: fasti
+            passage: 2.481–488
+            volume: fasti-1
+            pages: [123]
+            quotes:
+              - text: "For when the father, lord of arms, saw the new walls and the many wars waged by the hand of Romulus"
+              - text: "Though one of the two has perished, the one who is left to me will suffice both for himself and for Remus"
+              - text: "hast said to me that there will be one whom thou wilt exalt to the blue welkin"
+          - source: metamorphoses
+            passage: 14.806–815
+            volume: metamorphoses-2
+            pages: [367, 369]
+            quotes:
+              - text: "when Mars put off his gleaming helmet and thus addressed the father of gods and men"
+                page: 367
+              - text: "One shall there be whom thou shalt bear up to the azure blue of heaven."
+                page: 369
+                shown:
+                  en:
+                    text: "One shall there be whom thou shalt bear up to the azure blue of heaven."
+          - source: przemiany
+            passage: "14.825"
+            volume: przemiany-3
+            pages: [280]
+            quotes:
+              - text: "Przyrzekłeś iż mój Romul będzie w niebo wzięty."
+                shown:
+                  pl: {}
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:092803a510e6cf03
+      - id: quirinus-2
+        text:
+          en: Jupiter nods, and a storm breaks over the place where Romulus is judging his people.
+          pl: "Jowisz skinieniem wyraża zgodę, a nad miejscem, w którym Romulus sądzi swój lud, rozpętuje się burza."
+        cites:
+          - source: fasti
+            passage: 2.489–494
+            volume: fasti-1
+            pages: [123]
+            quotes:
+              - text: "Jupiter nodded assent"
+              - text: "It chanced that there, Romulus, thou wast judging thy people"
+              - text: "there fell a heavy shower of rain in torrents"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:749cdeedd0c3d861
+      - id: quirinus-3
+        text:
+          en: With his father's horses Romulus rises to the stars and becomes the god Quirinus.
+          pl: "Na koniach swojego ojca Romulus wznosi się do gwiazd i staje się bogiem Kwirynusem."
+        cites:
+          - source: fasti
+            passage: 2.475–496
+            volume: fasti-1
+            pages: [123]
+            quotes:
+              - text: "dedicated to Quirinus. He who owns this name was Romulus before"
+              - text: "the king upon his father’s steeds soared to the stars"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:b4506c0d9cb541b1
+  - id: shared
+    title:
+      en: Shared myths
+      pl: "Wspólne mity"
+    claims:
+      - id: shared-1
+        text:
+          en: Ovid tells how [[vulcan|Vulcan]], the husband of [[venus|Venus]], catches her and Mars in a net; it is told on the page of [[greek/ares|Ares]].
+          pl: "Owidiusz opowiada, jak [[vulcan|Wulkan]], mąż [[venus|Wenus]], chwyta ją i Marsa w sieć; można o tym przeczytać na stronie [[greek/ares|Aresa]]."
+        cites:
+          - source: metamorphoses
+            passage: 4.171–187
+            volume: metamorphoses-1
+            pages: [211]
+            quotes:
+              - text: "see the shame of Mars and Venus"
+              - text: "he revealed her sin to the goddess' husband, Vulcan"
+              - text: "Straightway he fashioned a net of fine links of bronze"
+              - text: "Straight-way Vulcan, the Lemnian, opened wide the ivory doors"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:adc41f69942335c4
+        flags:
+          - note: "Vulcan is not explained, and without him being the husband the story cannot be understood. Recommended: “Ovid tells how Vulcan, the husband of [[venus|Venus]], catches her and Mars in a net; it is told on the page of [[greek/ares|Ares]].” (4.173 calls Vulcan “the goddess' husband”.)"
+            by: checker
+            date: 2026-12-24
+            status: resolved
+            answer: "Vulcan is called the husband of Venus, as recommended (standing rule of the owner, 2026-12-24)."
+      - id: shared-2
+        text:
+          en: Ovid also tells how the hero [[glossary:cadmus|Cadmus]] meets the serpent of Mars; it is told on the page of [[greek/ares|Ares]].
+          pl: "Owidiusz opowiada też, jak heros [[glossary:cadmus|Kadmos]] spotyka węża Marsa; można o tym przeczytać na stronie [[greek/ares|Aresa]]."
+        cites:
+          - source: metamorphoses
+            passage: 3.24–32
+            volume: metamorphoses-1
+            pages: [147]
+            quotes:
+              - text: "Cadmus gave thanks"
+              - text: "deep within dwelt a serpent sacred to Mars"
+          - source: edition-notes
+            work: metamorphoses-2
+            passage: p. 468
+            volume: metamorphoses-2
+            pages: [478]
+            quotes:
+              - text: "serpent slain by Cadmus"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:12f499d4a5394e30
+variants:
+  - id: v-father
+    of: birth-2
+    title:
+      en: Jupiter as the father
+      pl: "Jowisz jako ojciec"
+    claims:
+      - id: v-father-1
+        text:
+          en: The index of Miller's edition of Ovid's *Metamorphoses* calls Mars a son of Jupiter and Juno.
+          pl: "Indeks do wydania *Metamorfoz* Owidiusza w opracowaniu Millera nazywa Marsa synem Jowisza i Junony."
+        cites:
+          - source: edition-notes
+            work: metamorphoses-2
+            passage: p. 468
+            volume: metamorphoses-2
+            pages: [478]
+            quotes:
+              - text: "Mars (and see Mavors), son of Jupiter and Juno, the god of war"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:f10021be142a15ef
+      - id: v-father-2
+        text:
+          en: So do the lists of families of the gods in Hyginus.
+          pl: "Tak samo podają spisy boskich rodów u Hyginusa."
+        cites:
+          - source: hyginus
+            work: genealogies
+            passage: p. 12
+            volume: hyginus
+            pages: [74]
+            quotes:
+              - text: "ex love et lunone Mars"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:03fd9f2d6c96c7eb
+  - id: v-doubt
+    of: twins-2
+    title:
+      en: Livy's doubt
+      pl: "Wątpliwości Liwiusza"
+    claims:
+      - id: v-doubt-1
+        text:
+          en: Livy writes that the priestess named Mars as the twins' father, either because she believed it or because a god made her fault seem less.
+          pl: "Liwiusz pisze, że kapłanka nazwała Marsa ojcem bliźniąt, bo w to wierzyła albo dlatego, że gdy sprawcą był bóg, jej wina wydawała się mniejsza."
+        cites:
+          - source: livy
+            work: history
+            passage: 1.4.2
+            volume: livy-1
+            pages: [57, 59]
+            quotes:
+              - text: "having given birth to twin sons, named Mars as the father of her doubtful offspring, whether actually so believing, or because it seemed less wrong if a god"
+                page: 57
+              - text: "were the author of her fault"
+                page: 59
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:7e57c8c9b8689a28
+        flags:
+          - note: "On the page this stands in the section of variants, away from the story, and does not say whose father Mars is. Recommended: “Livy writes that the priestess named Mars as the twins' father, either because she believed it or because a god made her fault seem less.” (25 words)"
+            by: checker
+            date: 2026-12-24
+            status: resolved
+            answer: "The sentence says whose father, as recommended (standing rule of the owner, 2026-12-24)."
+sections:
+  - kind: worship
+    claims:
+      - id: worship-1
+        text:
+          en: According to Livy, King Numa gave Mars a {{la|flamen}}, a priest of his own, and chose twelve other priests, the Salii, for him.
+          pl: "Według Liwiusza król Numa wyznaczył Marsowi osobnego kapłana, zwanego po łacinie {{la|flamen}}, i wybrał dla niego 12 innych kapłanów, saliów."
+        cites:
+          - source: livy
+            work: history
+            passage: 1.20.1–4
+            volume: livy-1
+            pages: [111]
+            quotes:
+              - text: "He then turned his attention to the appoint-ment of priests"
+              - text: "appointed a flamen for Jupiter, as his perpetual priest"
+              - text: "To him he added two other flamens, one for Mars"
+              - text: "He likewise chose twelve Salii for Mars Gradivus"
+          - source: livy
+            work: history
+            passage: 1.18.9–10
+            volume: livy-1
+            pages: [107]
+            quotes:
+              - text: "Numa was declared king"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:d6dbf9164b96978f
+        flags:
+          - note: "The Salii are not explained. Livy lists them under the appointment of priests (1.20.1). Recommended: “According to Livy, King Numa gave Mars a {{la|flamen}}, a priest of his own, and chose twelve other priests, the Salii, for him.”, citing 1.20.1–4."
+            by: checker
+            date: 2026-12-24
+            status: resolved
+            answer: "The Salii are called priests and the citation is 1.20.1–4, as recommended (standing rule of the owner, 2026-12-24)."
+      - id: worship-2
+        text:
+          en: They went through the city with divine shields, singing hymns and dancing.
+          pl: "Przechodzili oni przez miasto z boskimi tarczami, śpiewając hymny i tańcząc."
+        cites:
+          - source: livy
+            work: history
+            passage: 1.20.4
+            volume: livy-1
+            pages: [111]
+            quotes:
+              - text: "twelve Salii for Mars Gradivus"
+              - text: "bearing the divine shields which men call ancilia"
+              - text: "City, chanting their hymns to the triple beat of their solemn dance"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:4b198bc62dd75fb1
+        flags:
+          - note: "“Sacred shields” is weaker than Livy's “divine shields”. Recommended: “They went through the city with divine shields, singing hymns and dancing.”"
+            by: checker
+            date: 2026-12-24
+            status: resolved
+            answer: "“Divine shields”, as recommended (standing rule of the owner, 2026-12-24)."
+      - id: worship-3
+        text:
+          en: Ovid writes that the emperor Augustus, before a battle, vowed a temple to Mars as the Avenger if he won.
+          pl: "Owidiusz pisze, że cesarz August przed bitwą ślubował Marsowi świątynię jako Mścicielowi, jeśli zwycięży."
+        cites:
+          - source: fasti
+            passage: 5.569–578
+            volume: fasti-1
+            pages: [323, 325]
+            quotes:
+              - text: "Augustus had vowed it in his youth at the time when he took up arms in duty’s cause"
+                page: 323
+              - text: "come, Mars, and glut the sword"
+                page: 325
+              - text: "receive a temple, and shalt be called Avenger, when victory"
+                page: 325
+          - source: smith
+            passage: Augustus
+            volume: smith-1
+            pages: [442]
+            quotes:
+              - text: "AUGUSTUS, the first emperor of the Roman empire"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:e0918d518cd46d26
+  - kind: festivals
+    claims:
+      - id: festivals-1
+        text:
+          en: The Equirria, horse races on his own field, were held near the end of February.
+          pl: "Ekwiria, wyścigi konne na jego własnym polu, odbywały się pod koniec lutego."
+        cites:
+          - source: fasti
+            passage: 2.857–861
+            volume: fasti-1
+            pages: [147, 149]
+            quotes:
+              - text: "And now two nights of the second month are left, and Mars urges on the swift steeds"
+                page: 147
+              - text: "derived from the races which the god himself"
+                page: 147
+              - text: "beholds in his own plain"
+                page: 149
+          - source: fasti
+            passage: 2.1–2
+            volume: fasti-1
+            pages: [91]
+            quotes:
+              - text: "JANUARY is over"
+              - text: "even as this second month, so may my second book proceed"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:f4aca2e02653fe9d
+      - id: festivals-2
+        text:
+          en: On 1 June he had a festival; his temple stood outside the city's Capene Gate.
+          pl: "Dnia 1 czerwca miał swoje święto; jego świątynia stała poza miastem, za Bramą Kapeńską."
+        cites:
+          - source: fasti
+            passage: 6.96–101
+            volume: fasti-1
+            pages: [345]
+            quotes:
+              - text: "The month of June"
+              - text: "The first day is given to thee, Carna"
+          - source: fasti
+            passage: 6.191–192
+            volume: fasti-1
+            pages: [351]
+            quotes:
+              - text: "The same day is a festival of Mars, whose temple, set beside the Covered Way, is seen afar without the walls from the Capene Gate"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:6c4ecdd109318adf
+flags:
+  - note: "Polish names that the guide does not list: Sylwia, Amuliusz, Remus, Kwirynus, saliowie (a small letter, as the name of a body of priests), Ekwiria (formed like Winalia on the page of Jupiter), Brama Kapeńska, Mściciel. “Uncle” is „stryj”: Amulius is the brother of Silvia’s father. Recommended: these forms."
+    by: translator
+    lang: pl
+    date: 2026-12-24
+    status: resolved
+    answer: "These forms are taken (standing rule of the owner, 2026-12-24)."
+  - note: "Shared-2 speaks of „wąż”, and the page of Ares, to which it leads, of „smok”; and Cadmus is „heros” here. „Wąż” or „smok”, „heros” or „bohater”? Recommended: „wąż”, because the English makes the same difference (serpent here, after Ovid; dragon there, after Apollodorus), and „heros”, the word for a hero of myth that the other pages use."
+    by: checker
+    lang: pl
+    date: 2026-12-24
+    status: resolved
+    answer: "„Wąż” and „heros”, as recommended (standing rule of the owner, 2026-12-24)."
+checked:
+  en:
+    date: 2026-12-24
+    fingerprint: sha256:eae8729139158089c5457c5846a1b942d062f3f5e15bf0c67e16ba35066414d7
+  pl:
+    date: 2026-12-24
+    fingerprint: sha256:0c0a121c01714cbcf029c205d25c6606e556bbb08b187670a2cc15ccede9369e
+    of: sha256:ff14f15f16281831dafa0e145622db21e77b007a2f10af95bf3e46a7048c6c31
+approvals:
+  en:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:eae8729139158089c5457c5846a1b942d062f3f5e15bf0c67e16ba35066414d7
+  pl:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:0c0a121c01714cbcf029c205d25c6606e556bbb08b187670a2cc15ccede9369e

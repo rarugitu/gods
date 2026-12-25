@@ -1,0 +1,916 @@
+# Minerva. Approved by the checks in both languages, 2026-12-24.
+id: minerva
+pantheon: roman
+type: god
+name:
+  en: Minerva
+  pl: "Minerwa"
+original:
+  text: Minerva
+  lang: la
+otherNames:
+  - text: Pallas
+    lang: en
+  - text: Pallas
+    lang: pl
+  - text: Pallada
+    lang: pl
+domains:
+  - domain: craft
+    cites:
+      - source: fasti
+        passage: 3.815–834
+        volume: fasti-1
+        pages: [209]
+        quotes:
+          - text: "When once they have won the favour of Pallas, let girls learn to card the wool"
+          - text: "She is the goddess of a thousand works"
+      - source: smith
+        passage: Minerva
+        volume: smith-2
+        pages: [1104]
+        quotes:
+          - text: "wor-shipped as the patroness of all the arts and trades"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:c82014645934636c
+  - domain: war
+    cites:
+      - source: fasti
+        passage: 3.809–814
+        volume: fasti-1
+        pages: [207]
+        quotes:
+          - text: "because Minerva was born on that day"
+          - text: "the warlike goddess delights in drawn swords"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:35c63434087795b5
+  - domain: wisdom
+    cites:
+      - source: fasti
+        passage: 3.815–816
+        volume: fasti-1
+        pages: [209]
+        quotes:
+          - text: "he who shall have won the favour of Pallas will be learned"
+      - source: edition-notes
+        work: metamorphoses-2
+        passage: p. 471
+        volume: metamorphoses-2
+        pages: [481]
+        quotes:
+          - text: "Minerva, daughter of Jupiter"
+          - text: "goddess of wisdom and technical skill"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:6a25ff4bee80c93f
+  - domain: music
+    cites:
+      - source: fasti
+        passage: 6.652–655
+        volume: fasti-1
+        pages: [383]
+        quotes:
+          - text: "yellow-haired Minerva"
+          - text: "Tritonia answer me"
+      - source: fasti
+        passage: 6.695–698
+        volume: fasti-1
+        pages: [385]
+        quotes:
+          - text: "I was the first, by piercing"
+          - text: "boxwood with holes wide apart, to produce the music of"
+      - source: smith
+        passage: Minerva
+        volume: smith-2
+        pages: [1104]
+        quotes:
+          - text: "Minerva was further believed to be the inventor of musical instruments, especially wind instruments"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:662be56510546f36
+symbols:
+  - id: aegis
+    name: { en: aegis, pl: egida }
+    ref: glossary:aegis
+    cites:
+      - source: fasti
+        passage: 3.847–848
+        volume: fasti-1
+        pages: [211]
+        quotes:
+          - text: "O Pallas, do thou hold thine aegis ever before our leaders"
+      - source: metamorphoses
+        passage: 4.798–803
+        volume: metamorphoses-1
+        pages: [255]
+        quotes:
+          - text: "in Minerva's temple"
+          - text: "hid her chaste eyes behind her aegis"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:627f5da2fe83bdbe
+  - id: olive-tree
+    name: { en: olive tree, pl: drzewo oliwne }
+    cites:
+      - source: metamorphoses
+        passage: 6.70–102
+        volume: metamorphoses-1
+        pages: [313, 315]
+        quotes:
+          - text: "Pallas pictures the hill of Mars"
+            page: 313
+          - text: "upsprings a pale-green olive-tree"
+            page: 315
+          - text: "with her own tree, her task was done"
+            page: 315
+      - source: edition-notes
+        work: metamorphoses-2
+        passage: p. 471
+        volume: metamorphoses-2
+        pages: [481]
+        quotes:
+          - text: "Minerva, daughter of Jupiter"
+          - text: "her favourite tree, the olive"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:ab07e40e0420c8a9
+  - id: spear
+    name: { en: spear, pl: włócznia }
+    cites:
+      - source: fasti
+        passage: 6.652–655
+        volume: fasti-1
+        pages: [383]
+        quotes:
+          - text: "yellow-haired Minerva"
+          - text: "Tritonia answer me, when she had laid aside her spear"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:96329d95678f4343
+  - id: shield
+    name: { en: shield, pl: tarcza }
+    cites:
+      - source: fasti
+        passage: 3.837–842
+        volume: fasti-1
+        pages: [209]
+        quotes:
+          - text: "the small shrine of Minerva Capta"
+          - text: "she is said to have leaped forth motherless with her shield"
+      - source: smith
+        passage: Minerva
+        volume: smith-2
+        pages: [1104]
+        quotes:
+          - text: "Hence she was represented with a helmet, shield, and a coat of mail"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:3dddf228f8d36cbd
+  - id: helmet
+    name: { en: helmet, pl: hełm }
+    cites:
+      - source: metamorphoses
+        passage: 6.70–79
+        volume: metamorphoses-1
+        pages: [313, 315]
+        quotes:
+          - text: "Pallas pictures the hill of Mars"
+            page: 313
+          - text: "the goddess gives a shield and a sharp-pointed spear, and a helmet for her head"
+            page: 315
+      - source: smith
+        passage: Minerva
+        volume: smith-2
+        pages: [1104]
+        quotes:
+          - text: "Hence she was represented with a helmet, shield, and a coat of mail"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:5b46819618c3d31f
+  - id: owl
+    name: { en: owl, pl: sowa }
+    cites:
+      - source: edition-notes
+        work: metamorphoses-2
+        passage: p. 471
+        volume: metamorphoses-2
+        pages: [481]
+        quotes:
+          - text: "Minerva, daughter of Jupiter"
+          - text: "her earlier favourite bird was the crow, but later the owl"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:78477931a8949d41
+relatives:
+  - id: parent-jupiter
+    kind: parent
+    name: { en: Jupiter, pl: Jowisz }
+    ref: jupiter
+    cites:
+      - source: fasti
+        passage: 5.231–232
+        volume: fasti-1
+        pages: [301]
+        quotes:
+          - text: "Holy Juno grieved that Jupiter had not needed her services when Minerva was born without a mother"
+      - source: smith
+        passage: Minerva
+        volume: smith-2
+        pages: [1104]
+        quotes:
+          - text: "is said to have wielded the thunderbolts of Jupiter, her father"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:fa86fc9528ea4e30
+  - id: counterpart-athena
+    kind: counterpart
+    name: { en: Athena, pl: Atena }
+    ref: greek/athena
+    cites:
+      - source: smith
+        passage: Minerva
+        volume: smith-2
+        pages: [1104]
+        quotes:
+          - text: "the Romans easily identified her with the Greek Athena"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:37e710e47cc16f41
+
+image: minerva-statuette-met
+summary:
+  - id: s1
+    text:
+      en: Minerva is a goddess of the crafts and of war, and a daughter of [[jupiter|Jupiter]].
+      pl: "Minerwa jest boginią rzemiosł i wojny oraz córką [[jupiter|Jowisza]]."
+    cites:
+      - source: fasti
+        passage: 3.809–814
+        volume: fasti-1
+        pages: [207]
+        quotes:
+          - text: "because Minerva was born on that day"
+          - text: "the warlike goddess delights in drawn swords"
+      - source: fasti
+        passage: 3.815–834
+        volume: fasti-1
+        pages: [209]
+        quotes:
+          - text: "pray now to Pallas"
+          - text: "She is the goddess of a thousand works"
+      - source: fasti
+        passage: 5.231–232
+        volume: fasti-1
+        pages: [301]
+        quotes:
+          - text: "Holy Juno grieved that Jupiter had not needed her services when Minerva was born without a mother"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:555973d9512137cd
+  - id: s2
+    text:
+      en: In the *Fasti*, Ovid's poem on the Roman year, doctors, teachers, painters and sculptors are told to honour her.
+      pl: "*Fasti*, poemat Owidiusza o rzymskim roku, każą czcić ją lekarzom, nauczycielom, malarzom i rzeźbiarzom."
+    cites:
+      - source: fasti
+        passage: 3.827–834
+        volume: fasti-1
+        pages: [209]
+        quotes:
+          - text: "if Pallas be angry with him. Ye too, who banish sicknesses by Phoebus’ art, bring from your earnings a few gifts to the goddess"
+          - text: "And spurn her not"
+          - text: "paint pictures in encaustic colours, and thou who dost mould the stone with deft hand (spurn not the goddess)"
+          - text: "She is the goddess of a thousand works: certainly she is the goddess of song"
+            shown:
+              en:
+                text: "She is the goddess of a thousand works: certainly she is the goddess of song"
+              pl:
+                text: "Jest boginią tysiąca prac: z pewnością jest boginią pieśni"
+                ours: true
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:ac7509cb952187fc
+  - id: s3
+    text:
+      en: According to Smith's *Dictionary*, she gave women skill in spinning and weaving, and guided men in the dangers of war.
+      pl: "Według *Słownika* Smitha dawała kobietom biegłość w przędzeniu i tkaniu, a mężczyznami kierowała wśród niebezpieczeństw wojny."
+    cites:
+      - source: smith
+        passage: Minerva
+        volume: smith-2
+        pages: [1104]
+        quotes:
+          - text: "Minerva, however, was the patroness, not only of females, on whom she conferred skill in sewing, spinning, weaving, &c., but she also guided men in the dangers of war"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:89c2d3ce7fa239c4
+myths:
+  - id: arachne
+    title:
+      en: Arachne the weaver
+      pl: "Tkaczka Arachne"
+    claims:
+      - id: arachne-1
+        text:
+          en: Ovid's *Metamorphoses* tells of Arachne, a girl of humble birth, famous in the towns of Lydia for her weaving.
+          pl: "*Metamorfozy* Owidiusza opowiadają o Arachne, dziewczynie skromnego pochodzenia, słynnej w miastach Lidii ze swego tkactwa."
+        cites:
+          - source: metamorphoses
+            passage: 6.5–13
+            volume: metamorphoses-1
+            pages: [309]
+            quotes:
+              - text: "in the art of spinning and weaving wool"
+              - text: "the girl, Arachne, had gained fame for her skill throughout the Lydian towns, although she herself had sprung from a humble home"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:107f52f1bffa64a6
+      - id: arachne-2
+        text:
+          en: She denies that Minerva taught her, and challenges the goddess to a contest.
+          pl: "Dziewczyna zaprzecza, że uczyła ją Minerwa, i wyzywa boginię do zawodów."
+        cites:
+          - source: metamorphoses
+            passage: 6.5–25
+            volume: metamorphoses-1
+            pages: [309, 311]
+            quotes:
+              - text: "the girl, Arachne"
+                page: 309
+              - text: "Pallas had taught her. Yet she denied it"
+                page: 311
+              - text: "Let her but strive with me"
+                page: 311
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:5d76677f14f34828
+      - id: arachne-3
+        text:
+          en: Disguised as an old woman, Minerva advises her to beg the goddess for pardon.
+          pl: "Minerwa w przebraniu starej kobiety radzi jej, by błagała boginię o przebaczenie."
+        cites:
+          - source: metamorphoses
+            passage: 6.26–33
+            volume: metamorphoses-1
+            pages: [311]
+            quotes:
+              - text: "Then Pallas assumed the form of an old woman"
+              - text: "yield place to the goddess, and with humble prayer beg her pardon for your words, reckless girl"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:6ce0d738a0053290
+      - id: arachne-4
+        text:
+          en: Arachne refuses, so Minerva reveals herself, and both sit down to weave.
+          pl: "Arachne odmawia, więc Minerwa ujawnia, kim jest, i obie zasiadają do tkania."
+        cites:
+          - source: metamorphoses
+            passage: 6.40–54
+            volume: metamorphoses-1
+            pages: [311, 313]
+            quotes:
+              - text: "able to advise myself"
+                page: 311
+              - text: "she revealed Pallas"
+                page: 311
+              - text: "Arachne alone remained unafraid"
+                page: 311
+              - text: "They both set up the looms"
+                page: 313
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:9fd55f1dd746fb83
+      - id: arachne-5
+        text:
+          en: Minerva pictures mortals punished for their pride, and Arachne pictures gods deceiving women.
+          pl: "Minerwa przedstawia śmiertelników ukaranych za pychę, a Arachne – bogów, którzy zwodzą kobiety."
+        cites:
+          - source: metamorphoses
+            passage: 6.83–114
+            volume: metamorphoses-1
+            pages: [315, 317]
+            quotes:
+              - text: "what reward she may expect for her mad daring, she weaves in the four corners of the web four scenes of contest"
+                page: 315
+              - text: "once audacious mortals who dared assume the names of the most high gods"
+                page: 315
+              - text: "Arachne pictures Europa cheated by the disguise of the bull"
+                page: 315
+              - text: "in a golden shower he tricked"
+                page: 317
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:e10204197e1e3e8c
+      - id: arachne-6
+        text:
+          en: No flaw can be found in Arachne's work, but Minerva, angry at her success, tears it and strikes her.
+          pl: "W dziele Arachne nie sposób znaleźć skazy, ale Minerwa, rozgniewana jej powodzeniem, rozdziera je i uderza dziewczynę."
+        cites:
+          - source: metamorphoses
+            passage: 6.129–133
+            volume: metamorphoses-1
+            pages: [317]
+            quotes:
+              - text: "Not Pallas, nor Envy himself, could find a flaw in that work"
+              - text: "in-dignant at her success, and rent the embroidered web with its heavenly crimes"
+              - text: "she struck Idmonian Arachne's head"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:78a9f803c55c2d98
+      - id: arachne-7
+        text:
+          en: Arachne tries to take her own life.
+          pl: "Arachne próbuje odebrać sobie życie."
+        cites:
+          - source: metamorphoses
+            passage: 6.133–135
+            volume: metamorphoses-1
+            pages: [317]
+            quotes:
+              - text: "Idmonian Arachne's head"
+              - text: "The wretched girl could not endure it, and put a noose about her bold neck"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:f92f19152c19af12
+      - id: arachne-8
+        text:
+          en: Minerva pities her and lets her live on, but as a spider that still weaves.
+          pl: "Minerwa lituje się nad nią i pozwala jej żyć dalej, ale pod postacią pająka, który wciąż tka."
+        cites:
+          - source: metamorphoses
+            passage: 6.135–145
+            volume: metamorphoses-1
+            pages: [317, 319]
+            quotes:
+              - text: "Pallas lifted her in pity"
+                page: 317
+              - text: "Live on, indeed, wicked girl, but hang thou still"
+                page: 317
+              - text: "Still from this she ever spins a thread; and now, as a spider, she exercises her old-time weaver-art."
+                page: 319
+                shown:
+                  en:
+                    text: "Still from this she ever spins a thread; and now, as a spider, she exercises her old-time weaver-art."
+          - source: przemiany
+            passage: 6.147–148
+            volume: przemiany-2
+            pages: [20]
+            quotes:
+              - text: "Żołądek ma największy, nić snuje z żołądka, Nie jestto już Arachne, lecz jeszcze jest prządka."
+                shown:
+                  pl:
+                    text: |-
+                      Żołądek ma największy, nić snuje z żołądka,
+                      Nie jest to już Arachne, lecz jeszcze jest prządka.
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:6deb116cd3d4fab7
+  - id: flute-players
+    title:
+      en: The masked flute-players
+      pl: "Fleciści w maskach"
+    claims:
+      - id: flute-players-1
+        text:
+          en: In the *Fasti*, Ovid asks Minerva why flute-players in masks and long gowns roam Rome on one of her feast days.
+          pl: "W *Fasti* Owidiusz pyta Minerwę, dlaczego w jedno z jej świąt fleciści w maskach i długich szatach krążą po Rzymie."
+        cites:
+          - source: fasti
+            passage: 6.651–655
+            volume: fasti-1
+            pages: [383]
+            quotes:
+              - text: "Now favour my undertaking, thou yellow-haired Minerva"
+              - text: "Why does the flute-player march at large through the whole city? What mean the masks? What means the long gown?"
+              - text: "Tritonia answer me"
+          - source: fasti
+            passage: 6.691–695
+            volume: fasti-1
+            pages: [385]
+            quotes:
+              - text: "wear their new garb on the Ides"
+              - text: "A festival of mine"
+          - source: fasti
+            passage: 6.709–710
+            volume: fasti-1
+            pages: [387]
+            quotes:
+              - text: "profession keeps my days holy"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:0dda3dc4b982171a
+        flags:
+          - note: "The quotes “on the Ides” (6.691) and “A festival of mine” (6.695) stand outside the cited 6.692–694. Recommended: 6.691–695."
+            by: checker
+            date: 2026-12-24
+            status: resolved
+            answer: "6.691–695: the address is widened (standing rule of the owner, 2026-12-24)."
+      - id: flute-players-2
+        text:
+          en: She tells that an official once allowed only ten players at a funeral, and the flute-players left Rome for the town of Tibur.
+          pl: "Bogini opowiada, że pewien urzędnik zezwolił kiedyś tylko na dziesięciu grających na pogrzebie, a fleciści przenieśli się z Rzymu do miasta Tybur."
+        cites:
+          - source: fasti
+            passage: 6.655–666
+            volume: fasti-1
+            pages: [383]
+            quotes:
+              - text: "Tritonia answer me"
+              - text: "the aedile had ordered that the musicians who accompanied funeral processions"
+              - text: "should be ten, no more. The flute-players went"
+              - text: "into exile from the city and retired to Tibur"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:4431963022a54658
+      - id: flute-players-3
+        text:
+          en: Rome misses the flute in the theatre and at the altars.
+          pl: "Rzymowi brakuje fletu w teatrze i przy ołtarzach."
+        cites:
+          - source: fasti
+            passage: 6.665–668
+            volume: fasti-1
+            pages: [383]
+            quotes:
+              - text: "The hollow flute was missed in the theatre, missed at the altars"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:bc5e36deee1a0945
+      - id: flute-players-4
+        text:
+          en: One night in Tibur the players get drunk at a banquet, and their host sends them off in a wagon.
+          pl: "Pewnej nocy w Tyburze fleciści upijają się na uczcie, a gospodarz odsyła ich wozem."
+        cites:
+          - source: fasti
+            passage: 6.669–680
+            volume: fasti-1
+            pages: [383]
+            quotes:
+              - text: "he made ready a banquet and invited the tuneful throng"
+              - text: "It was night, and their eyes and heads swam with wine"
+              - text: "he packed them in a wain that was well lined with rushes"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:ad62a4d13b0de861
+      - id: flute-players-5
+        text:
+          en: They fall asleep, and in the morning the wagon stands in the Forum of Rome.
+          pl: "Zasypiają, a rano wóz stoi na Forum w Rzymie."
+        cites:
+          - source: fasti
+            passage: 6.681–684
+            volume: fasti-1
+            pages: [385]
+            quotes:
+              - text: "The time, the motion, and the wine allured to slumber"
+              - text: "the wain had entered the city of Rome by the Esquiline, and at morn it stood in the middle of the Forum"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:cb13ea6d025ef0cf
+      - id: flute-players-6
+        text:
+          en: Masks and long gowns hide from the Senate that the players have come back.
+          pl: "Maski i długie szaty ukrywają przed senatem, że fleciści wrócili."
+        cites:
+          - source: fasti
+            passage: 6.685–690
+            volume: fasti-1
+            pages: [385]
+            quotes:
+              - text: "In order to deceive the Senate as to their persons"
+              - text: "and their number, Plautius commanded that their faces should be covered with masks"
+              - text: "ordered them to wear long garments"
+              - text: "lest they should be censured for having come back against the orders of his colleague"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:27e77382a73522bc
+        flags:
+          - note: "The reader is not told why anything is to be hidden from the Senate: the players have come back against orders (6.689–690). Recommended: “Masks and long gowns hide from the Senate that the players have come back.”"
+            by: checker
+            date: 2026-12-24
+            status: resolved
+            answer: "“Hide from the Senate that the players have come back”, as recommended (standing rule of the owner, 2026-12-24)."
+      - id: flute-players-7
+        text:
+          en: Minerva adds that she made the first long flute, but threw it away because playing it puffed up her cheeks.
+          pl: "Minerwa dodaje, że zrobiła pierwszy długi flet, ale go wyrzuciła, bo gra na nim wydymała jej policzki."
+        cites:
+          - source: fasti
+            passage: 6.693–702
+            volume: fasti-1
+            pages: [385]
+            quotes:
+              - text: "A festival of mine"
+              - text: "I was the first, by piercing"
+              - text: "boxwood with holes wide apart, to produce the music of"
+              - text: "I saw my virgin cheeks puffed up"
+              - text: "and threw it away"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:d2981d3bf4940a12
+  - id: shared
+    title:
+      en: Shared myths
+      pl: "Wspólne mity"
+    claims:
+      - id: shared-1
+        text:
+          en: Ovid writes that she is said to have leaped from her father's head; it is told on the page of [[greek/athena|Athena]].
+          pl: "Owidiusz pisze, że Minerwa podobno wyskoczyła z głowy swego ojca; można o tym przeczytać na stronie [[greek/athena|Ateny]]."
+        cites:
+          - source: fasti
+            passage: 3.837–842
+            volume: fasti-1
+            pages: [209]
+            quotes:
+              - text: "the small shrine of Minerva Capta"
+              - text: "she is said to have leaped forth motherless with her shield from the crown of her father’s head"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:58629c68780e006a
+      - id: shared-2
+        text:
+          en: On her web, Minerva's olive tree wins her dispute with [[neptune|Neptune]] over the naming of a land; it is told on the page of [[greek/athena|Athena]].
+          pl: "Na tkaninie Minerwy jej drzewo oliwne wygrywa spór z [[neptune|Neptunem]] o nazwę pewnej krainy; można o tym przeczytać na stronie [[greek/athena|Ateny]]."
+        cites:
+          - source: metamorphoses
+            passage: 6.70–82
+            volume: metamorphoses-1
+            pages: [313, 315]
+            quotes:
+              - text: "Pallas pictures the hill of Mars"
+                page: 313
+              - text: "that old dispute over the naming of the land"
+                page: 313
+              - text: "upsprings a pale-green olive-tree"
+                page: 315
+              - text: "crowns her work"
+                page: 315
+          - source: edition-notes
+            work: metamorphoses-2
+            passage: p. 471
+            volume: metamorphoses-2
+            pages: [481]
+            quotes:
+              - text: "Minerva, daughter of Jupiter"
+              - text: "strove with Neptune for the right to name the land"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:9cf6f9a8553062e9
+      - id: shared-3
+        text:
+          en: In Ovid, a crow tells how Minerva hides the child Erichthonius in a box; his birth is told on the page of [[greek/athena|Athena]].
+          pl: "U Owidiusza wrona opowiada, jak Minerwa ukrywa w skrzyni dziecko, Erichtoniosa; o jego narodzinach można przeczytać na stronie [[greek/athena|Ateny]]."
+        cites:
+          - source: metamorphoses
+            passage: 2.547–563
+            volume: metamorphoses-1
+            pages: [119]
+            quotes:
+              - text: "The gossiping crow followed him"
+              - text: "Once upon a time a child was born, named Erichthonius, a child without a mother"
+              - text: "Him Pallas hid in a box woven of Actaean osiers"
+              - text: "I was turned out of my place as Minerva’s attendant"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:b8accd5223031307
+        flags:
+          - note: "“Ovid's crow tells” sounds as if Ovid kept a crow, and nothing says that the bird speaks in a story. Recommended: “In Ovid, a crow tells how Minerva hides the child Erichthonius in a box; his birth is told on the page of [[greek/athena|Athena]].”"
+            by: checker
+            date: 2026-12-24
+            status: resolved
+            answer: "“In Ovid, a crow tells how”, as recommended (standing rule of the owner, 2026-12-24)."
+variants:
+  - id: v-quinquatrus
+    of: festivals-1
+    title:
+      en: The name of the Quinquatrus
+      pl: "Nazwa Quinquatrus"
+    claims:
+      - id: v-quinquatrus-1
+        text:
+          en: Smith's *Dictionary* says that the festival was so called because it began on 19 March, the fifth day after the Ides of the month.
+          pl: "*Słownik* Smitha podaje, że święto nazwano tak, ponieważ zaczynało się 19 marca, piątego dnia po idach tego miesiąca."
+        cites:
+          - source: smith
+            passage: Minerva
+            volume: smith-2
+            pages: [1104]
+            quotes:
+              - text: "from the 19th to the 23d of March, and was called Quinquatrus, because it began on the fifth day after the ides of the month"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:171284269745149e
+        flags:
+          - note: "A reader who knows no Roman calendar cannot place “the Ides of March”. Recommended: “Smith's *Dictionary* says that the festival was so called because it began on 19 March, the fifth day after the Ides of the month.”, with the quote lengthened to take in “from the 19th to the 23d of March”."
+            by: checker
+            date: 2026-12-24
+            status: resolved
+            answer: "The sentence gives the date, 19 March, and the quote is lengthened, as recommended (standing rule of the owner, 2026-12-24)."
+sections:
+  - kind: worship
+    claims:
+      - id: worship-1
+        text:
+          en: According to Smith's *Dictionary*, she shared the temple on the Capitol, a hill in Rome, with Jupiter and [[juno|Juno]].
+          pl: "Według *Słownika* Smitha dzieliła świątynię na Kapitolu, wzgórzu w Rzymie, z Jowiszem i [[juno|Junoną]]."
+        cites:
+          - source: smith
+            passage: Minerva
+            volume: smith-2
+            pages: [1104]
+            quotes:
+              - text: "Minerva was the third. in the number of the Capitoline divinities"
+              - text: "united the three divinities in one common temple"
+          - source: smith
+            passage: Juno
+            volume: smith-2
+            pages: [672]
+            quotes:
+              - text: "a temple on the Capitoline hill"
+          - source: smith
+            passage: Penates
+            volume: smith-3
+            pages: [195]
+            quotes:
+              - text: "Jupiter, Juno, and Minerva, to whom Tarquinius built a common temple on the Capitol"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:1e201b780c57a2b2
+      - id: worship-2
+        text:
+          en: As Minerva Capta she had a small shrine at the foot of the Caelian, another hill in the city.
+          pl: "Jako Minerwa Capta miała małe sanktuarium u stóp Celiusa, innego wzgórza w mieście."
+        cites:
+          - source: fasti
+            passage: 3.835–838
+            volume: fasti-1
+            pages: [209]
+            quotes:
+              - text: "Where the Caelian Mount descends from the height into the plain"
+              - text: "you may see the small shrine of Minerva Capta"
+          - source: smith
+            passage: Minerva
+            volume: smith-2
+            pages: [1104]
+            quotes:
+              - text: "she had a chapel at the foot of the Caelian hill, where she bore the surname of Capta"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:e0545f335476d1f1
+      - id: worship-3
+        text:
+          en: Ovid offers several explanations of this name and calls its origin doubtful.
+          pl: "Owidiusz podaje kilka wyjaśnień tego przydomka i nazywa jego pochodzenie wątpliwym."
+        cites:
+          - source: fasti
+            passage: 3.838–847
+            volume: fasti-1
+            pages: [209, 211]
+            quotes:
+              - text: "The origin of the name Capta is doubtful"
+                page: 209
+              - text: "Or because she came to us as a captive at the conquest of Falerii?"
+                page: 209
+              - text: "From whatsoever source thou dost derive the title, O Pallas"
+                page: 211
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:f8fbf2cd95a2f1ec
+  - kind: festivals
+    claims:
+      - id: festivals-1
+        text:
+          en: Ovid writes that the Quinquatrus, her festival in March, is named after a group of five days.
+          pl: "Owidiusz pisze, że Quinquatrus, jej marcowe święto, bierze nazwę od grupy pięciu dni."
+        cites:
+          - source: fasti
+            passage: 3.809–810
+            volume: fasti-1
+            pages: [207]
+            quotes:
+              - text: "rites are performed in honour of Minerva, which get their name from a group of five days"
+          - source: fasti
+            passage: 6.694–695
+            volume: fasti-1
+            pages: [385]
+            quotes:
+              - text: "why that day is called Quinquatrus"
+              - text: "celebrated under that name in the month of March"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:85d4eb78af2bf6d1
+        flags:
+          - note: "The second quote runs into 6.695, outside the cited 6.693–694. Recommended: 6.694–695."
+            by: checker
+            date: 2026-12-24
+            status: resolved
+            answer: "6.694–695: the address is corrected (standing rule of the owner, 2026-12-24)."
+      - id: festivals-2
+        text:
+          en: No swords were drawn on the first day, her birthday, but fights were held on the other four.
+          pl: "Pierwszego dnia, w jej urodziny, nie dobywano mieczy, ale w pozostałe cztery odbywały się walki."
+        cites:
+          - source: fasti
+            passage: 3.811–814
+            volume: fasti-1
+            pages: [207]
+            quotes:
+              - text: "The first day is bloodless, and it is unlawful to combat with"
+              - text: "the sword, because Minerva was born on that day"
+              - text: "The second day and three besides are celebrated by the spreading of sand: the warlike goddess delights in drawn swords"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:620593e5e926732b
+      - id: festivals-3
+        text:
+          en: On the last day the trumpets were purified.
+          pl: "Ostatniego dnia oczyszczano trąby."
+        cites:
+          - source: fasti
+            passage: 3.849–850
+            volume: fasti-1
+            pages: [211]
+            quotes:
+              - text: "The last day of the five reminds us to purify the melodious trumpets and to sacrifice to the strong goddess"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:931d8958885ff46d
+flags:
+  - note: "Which Polish quote stands beside arachne-8? Kiciński (Przemiany 6.147–148, read on the page image) renders Ovid freely and has no word for “spider”. He still shows what the sentence says: she draws the thread from her belly, is no longer Arachne and is still a spinner. Recommended: Kiciński, both lines, with only “jestto” written “jest to”; the sentence above the quote names the spider."
+    by: translator
+    lang: pl
+    date: 2026-12-24
+    status: resolved
+    answer: "Kiciński’s two lines are shown (standing rule of the owner, 2026-12-24)."
+  - note: "“Flute” in the story of the players and in flute-players-7. The page of Apollo calls what Athena threw away „piszczałki”, after Apollodorus; Ovid here speaks of one long flute. Recommended: „flet” and „fleciści” throughout this page, because the players and Minerva’s flute belong together."
+    by: translator
+    lang: pl
+    date: 2026-12-24
+    status: resolved
+    answer: "„Flet” and „fleciści”, as recommended (standing rule of the owner, 2026-12-24)."
+  - note: "Polish names that the guide does not list: Arachne (not declined, like Semele), Lidia, Tybur, Celius, Minerwa Capta, Quinquatrus (kept in Latin, not declined). Erichtonios keeps the form of the page of Athena, to which the sentence leads. Recommended: these forms."
+    by: translator
+    lang: pl
+    date: 2026-12-24
+    status: resolved
+    answer: "These forms are taken (standing rule of the owner, 2026-12-24)."
+checked:
+  en:
+    date: 2026-12-24
+    fingerprint: sha256:25134627145df844cca82ae4e2c6f4141d3a8f0dc1673865f2a20c1b1a810159
+  pl:
+    date: 2026-12-24
+    fingerprint: sha256:bb008be6a6da7aa045fb8986da82ccaa601c287eb09099273cd398be1c554212
+    of: sha256:1476c55fea340757f987f08d65c6049fc2fc28b04fe727cc5e8690ca4cf47a52
+approvals:
+  en:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:25134627145df844cca82ae4e2c6f4141d3a8f0dc1673865f2a20c1b1a810159
+  pl:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:bb008be6a6da7aa045fb8986da82ccaa601c287eb09099273cd398be1c554212

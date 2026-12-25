@@ -1,0 +1,106 @@
+god: roman/vesta
+source: aeneid
+harvested: 2026-12-24
+
+search:
+  - how: "node tools/sources/find.ts roman/vesta --source aeneid --content text: 5 hits (all sure), all read in context on their whole English pages and all kept. The poem was searched once for eight gods (Juno, Minerva, Mars, Venus, Vesta, Janus, Saturn, Ceres): each of the 145 English pages with a hit for any of them was read whole"
+  - how: "The other English pages and their facing Latin pages were searched for Vesta, hearth, Penates, veil and goddess; the places that these words pointed to were read in context. None of them speaks of Vesta: the Penates appear without her at 3.148 and 8.679"
+  - how: "Every address was set by the stored Latin of the facing page, its lines counted and compared with the margin numbers"
+coverage: full
+unread: ""
+
+passages:
+  - id: b1-291
+    passage: "1.291–293"
+    volume: aeneid-1
+    pages: [287]
+    topics: [myth, domains]
+    story: jupiters-prophecy-of-rome
+    says: >-
+      Jupiter foretells that wars will cease and the rough ages soften;
+      then hoary Faith and Vesta, and Quirinus with his brother Remus,
+      will give laws.
+    quotes:
+      - text: "Then shall wars cease and the rough ages soften ; hoary Faith and Vesta, Quirinus with his brother Remus"
+        page: 287
+    names: [Vesta, Faith, Quirinus, Remus]
+    note: >-
+      Jupiter speaks to Venus (1.254–257, scan page 285).
+  - id: b2-293
+    passage: "2.293–297"
+    volume: aeneid-1
+    pages: [341]
+    topics: [myth, worship, symbols]
+    story: fall-of-troy
+    says: >-
+      In a dream Hector entrusts to Aeneas the holy things and household
+      gods of Troy, for which he is to find a city over the sea. From the
+      inner shrine he brings out in his hands the fillets, great Vesta and
+      the fire.
+    quotes:
+      - text: "Troy commits to thee her holy things and household gods"
+        page: 341
+      - text: "in his hands brings forth from the inner shrine the fillets, great Vesta, and the"
+        page: 341
+    names: ["great Vesta"]
+    note: >-
+      Aeneas tells it; Hector is named on the page before (2.270–282).
+      The stored text prints "umhing fire" where the Latin has "aeternum
+      ... ignem" (2.297), the undying fire.
+  - id: b2-567
+    passage: "2.567–574"
+    volume: aeneid-1
+    pages: [359]
+    topics: [worship]
+    says: >-
+      As Troy burns, Aeneas sees the daughter of Tyndareus hiding close to
+      Vesta's shrine and crouching by the altars.
+    quotes:
+      - text: "close to Vesta's shrine and silently hiding in the sacred dwelling, the daughter of Tyndareus"
+        page: 359
+    names: [Vesta]
+    note: >-
+      Aeneas tells it. The page's footnote says that she is Helen. The
+      shrine is in Troy.
+  - id: b5-743
+    passage: "5.743–745"
+    volume: aeneid-1
+    pages: [521]
+    topics: [worship]
+    says: >-
+      In the night Aeneas wakes the slumbering fire and with holy meal and
+      a full censer worships the Lar of Troy and the shrine of hoary
+      Vesta.
+    quotes:
+      - text: "he rouses the embers of the slumbering fires, and with holy meal and full censer humbly worships the Lar of Troy and the shrine of hoary Vesta"
+        page: 521
+    names: ["hoary Vesta"]
+    note: >-
+      This happens in Sicily, after his father has appeared to him.
+  - id: b9-257
+    passage: "9.257–261"
+    volume: aeneid-2
+    pages: [143]
+    topics: [worship]
+    says: >-
+      Ascanius adjures Nisus and Euryalus by the great gods of the house,
+      by the Lar of Assaracus and by the shrine of hoary Vesta to bring
+      his father back.
+    quotes:
+      - text: "by the great gods of the house, by the Lar of Assaracus, and by hoary Vesta’s shrine"
+        page: 143
+    names: ["hoary Vesta"]
+    note: >-
+      Ascanius speaks.
+
+silent:
+  - topic: parents
+    how: "No hit names her father or mother."
+  - topic: siblings
+    how: "No hit names a brother or sister."
+  - topic: consorts
+    how: "No hit speaks of a husband or of her maidenhood."
+  - topic: birth
+    how: "No hit speaks of her birth."
+  - topic: festivals
+    how: "No hit names a feast day of Vesta, and none names the Vestal virgins or a temple of hers in Rome."

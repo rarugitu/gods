@@ -1,0 +1,137 @@
+god: roman/vulcan
+source: fasti
+harvested: 2026-12-24
+
+search:
+  - how: "node tools/sources/find.ts roman/vulcan --source fasti --content text: 6 hits (6 sure), on scan pages 75, 157, 187, 335 and 381; --content notes: 0 hits. Every hit was read in context"
+  - how: "All six books were read whole in the English (the 178 odd scan pages 41–395) for an earlier harvest; the pages of the hits, and the pages about Servius Tullius (377, 379, 381, 393), were read again for Vulcan. The Latin was not searched by itself"
+  - how: "Every address was set by the Latin of the facing page, its lines counted and compared with the numbers in the margin"
+  - how: "Looked for and not found: a temple or an altar of Vulcan, the Volcanalia, his priest. The poem stops at the end of June, so a feast in another month cannot be in it"
+  - how: "The page heads, the headings with the dates and the critical notes are the editor's; no statement rests on them"
+coverage: full
+unread: ""
+
+passages:
+  - id: b1-549
+    passage: "1.549–556"
+    volume: fasti-1
+    pages: [75]
+    topics: [children, names, myth]
+    story: hercules-and-cacus
+    says: >-
+      The robber Cacus, the terror of the Aventine wood, was a huge and
+      grim monster who lived in a deep cave. His father was Mulciber. He
+      dragged two of the bulls of Hercules backwards into his cave.
+    quotes:
+      - text: "Cacus the terror and the shame of the Aventine wood"
+        page: 75
+      - text: "the monster’s sire was Mulciber"
+        page: 75
+    names: [Mulciber, Cacus]
+    note: >-
+      Mulciber is Vulcan: the two names stand for one god at 6.626–627
+      (scan page 381). Hercules kills Cacus in the lines that follow.
+      Livy tells of Cacus as a shepherd and names no father
+      (1.7.5–7).
+  - id: b3-82
+    passage: "3.82"
+    volume: fasti-1
+    pages: [157]
+    topics: [worship]
+    says: >-
+      As Latium honours Mars above the other gods, the land of Hypsipyle
+      worships Vulcan.
+    quotes:
+      - text: "Vulcan by the"
+        page: 157
+    names: [Vulcan]
+    note: >-
+      The page has "the Hypsipylean land" (broken at the line end); it
+      does not name the island.
+  - id: b3-513
+    passage: "3.513–516"
+    volume: fasti-1
+    pages: [187]
+    topics: [myth, other]
+    story: ariadne-and-bacchus
+    says: >-
+      The crown of Ariadne, now a constellation of nine stars, was a gift
+      of Vulcan to Venus, and Venus gave it to Ariadne.
+    quotes:
+      - text: "that crown which Vulcan gave to Venus, and she to thee"
+        page: 187
+    names: [Vulcan, Venus]
+    note: >-
+      Bacchus speaks to Ariadne. That Venus is the wife of Vulcan is not
+      said.
+  - id: b5-725
+    passage: "5.725–726"
+    volume: fasti-1
+    pages: [335]
+    topics: [festivals, worship, domains]
+    says: >-
+      A day in the second half of May belongs to Vulcan. It is called
+      Tubilustria: the trumpets that he makes are cleansed and purified.
+    quotes:
+      - text: "The next day belongs to Vulcan ; they call it Tubilustria"
+        page: 335
+      - text: "The trumpets which he makes are then cleansed and purified"
+        page: 335
+    names: [Vulcan, Tubilustria]
+    note: >-
+      DATE FROM THE EDITOR'S HEADING ONLY: 23 May. The verses say "the
+      next day", after the night when the dog of Erigone rises. The last
+      day of Minerva's feast in March also has a cleansing of the
+      trumpets (3.849–850, scan page 211), without Vulcan.
+  - id: b6-625
+    passage: "6.625–628"
+    volume: fasti-1
+    pages: [381]
+    topics: [children, myth, names]
+    story: birth-of-servius-tullius
+    says: >-
+      When the temple of Fortune burned, the fire spared the statue of
+      King Servius Tullius: Mulciber himself saved his son. For the
+      father of Tullius was Vulcan, and his mother was the beautiful
+      Ocresia of Corniculum.
+    quotes:
+      - text: "This temple was once burnt, yet the fire spared the statue: Mulciber himself rescued his son"
+        page: 381
+      - text: "father of Tullius was Vulcan"
+        page: 381
+    names: [Mulciber, Vulcan, Tullius, Ocresia]
+    note: >-
+      The temple is that of Fortune, founded by Servius (6.569, scan page
+      377; 6.613–620, 379). Told under the editor's heading of 11 June.
+      Livy gives Servius a human father (1.39.5).
+  - id: b6-629
+    passage: "6.629–636"
+    volume: fasti-1
+    pages: [381]
+    topics: [children, myth, symbols]
+    story: birth-of-servius-tullius
+    says: >-
+      Queen Tanaquil had the captive Ocresia pour wine on the hearth. A
+      male shape was seen in the ashes, and Ocresia, ordered to sit by
+      the hearth, conceived Servius, who was so of heavenly seed. His
+      father showed that the child was his when a cap of flame blazed on
+      the hair of the king.
+    quotes:
+      - text: "She conceived Servius, who thus was begotten of seed from"
+        page: 381
+      - text: "when he touched the head of Servius with gleaming fire, and when on the king’s hair there blazed a cap of flame"
+        page: 381
+    names: [Tanaquil, Ocresia, Servius]
+    note: >-
+      The father is Vulcan (6.627, same page). At 6.783–784 (scan page
+      393) Tullius is "born of a slave woman", without the god.
+
+silent:
+  - topic: parents
+    how: "No line names his parents."
+  - topic: consorts
+    how: "No line names a wife."
+  - topic: birth
+    how: "No line tells of his birth or his fall."
+  - topic: appearance
+    how: "No line describes him."

@@ -1,0 +1,123 @@
+god: roman/venus
+source: hyginus
+harvested: 2026-12-24
+
+search:
+  - how: "node tools/sources/find.ts roman/venus --source hyginus --content text --count: 46 hits, all sure"
+  - how: "evidence/greek/ has the Greek stories of this source under the counterpart; its list of fables was used to find those with a Roman trait or a telling of their own. Read in the stored text by this harvester: scan pages 71–74, 78, 79, 88, 150, 188, 192, 201 and 202 (fable 252), 205–207, 210, 214 and 215 (of 88, 150, 188, 192, 201, 202, 206, 207, 210, 214 and 215 a part only)"
+  - how: "The whole volume was searched for Saturn, Roma, Latin, Lavin, Capitol, Vestal, Vestae, Palladi, sacerd, festum, templum, Quirin, Romul, Remus, lupa, Ilia and Aenea"
+  - how: "Kept: the genealogies; the fables that touch Aeneas (94, 260); fable 197, a birth unlike that of the poets"
+  - how: "The text is Latin and no translation is listed: every `says` is the harvester's own summary. `names` gives the forms as printed, with the usual recognition errors undone (stored 'lovis', 'love', 'luno' are Iovis, Iove, Iuno); they were not compared with the page images. Quotes are as stored"
+coverage: partial
+unread: >-
+  The Greek fables with a hit were not read again here;
+  evidence/greek/aphrodite/hyginus.yaml has them. They were left out
+  on purpose.
+
+passages:
+  - id: g12-1
+    work: genealogies
+    passage: "p. 12"
+    volume: hyginus
+    pages: [74]
+    topics: [parents]
+    says: >-
+      Of Dione and Jupiter was born Venus.
+    quotes:
+      - text: "Ex Dione et love Venus"
+        page: 74
+    names: ["Dione", "Iove", "Venus"]
+    note: ""
+
+  - id: g12-2
+    work: genealogies
+    passage: "p. 12"
+    volume: hyginus
+    pages: [74]
+    topics: [consorts, children]
+    says: >-
+      Of Venus and Mars were born Harmonia and Formido (Fear).
+    quotes:
+      - text: "ex Venere et Marte Harmonia et"
+        page: 74
+      - text: "Formido"
+        page: 74
+    names: ["Venere", "Marte", "Harmonia", "Formido"]
+    note: >-
+      The words run over a line that carries a number in the margin.
+
+  - id: f94-1
+    work: fabulae
+    passage: "94 p. 88"
+    volume: hyginus
+    pages: [150]
+    topics: [consorts, children, myth]
+    story: anchises-struck-by-lightning
+    says: >-
+      Venus is said to have loved Anchises, the son of Assaracus, and
+      to have lain with him. She bore him Aeneas and told him not to
+      speak of it among men. Anchises told it to his companions over
+      wine, and for this Jupiter struck him with a thunderbolt. Some
+      say that he died a natural death.
+    quotes:
+      - text: "Anchisam Assaraci filium amasse et cum eo concubuisse dicitur. ex quo procreavit Aeneam eique praecepit, ne id apud homines enunciaret"
+        page: 150
+      - text: "ob id a love fulmine est ictus"
+        page: 150
+    names: ["Venus", "Anchisam", "Assaraci", "Aeneam", "Iove"]
+    note: >-
+      Stored "Yenus" is Venus.
+
+  - id: f260-1
+    work: fabulae
+    passage: "260 p. 144"
+    volume: hyginus
+    pages: [206]
+    topics: [children, worship]
+    says: >-
+      Eryx was the son of Venus and Butes and was killed by Hercules.
+      The mountain where he was buried has his name, and on it Aeneas
+      set up a temple of Venus.
+    quotes:
+      - text: "Eryx Veneris et Butae filius fuit qui occisus ab Hercule est"
+        page: 206
+      - text: "in quo Aeneas Veneris templum constituit"
+        page: 206
+    names: ["Eryx", "Veneris", "Butae", "Hercule", "Aeneas"]
+    note: >-
+      The whole fable stands in square brackets: the editor holds it
+      to be a later addition. Compare the article Erycina in Smith
+      (smith-2, scan page 65).
+
+  - id: f197-1
+    work: fabulae
+    passage: "197 p. 126"
+    volume: hyginus
+    pages: [188]
+    topics: [birth, myth, variant]
+    story: syrian-venus
+    says: >-
+      An egg of wonderful size is said to have fallen from the sky
+      into the river Euphrates. Fishes rolled it to the bank, and
+      doves sat on it and hatched Venus, who was later called the
+      Syrian goddess. For this reason the Syrians do not eat fish and
+      hold doves among the gods.
+    quotes:
+      - text: "In Euphratem flumen de coelo ovum mira magnitudine cecidisse dicitur"
+        page: 188
+      - text: "Syrìa est appellata"
+        page: 188
+      - text: "ob id Syri pisces non edunt et columbas ex deorum numero habent"
+        page: 188
+    names: ["Euphratem", "Venerem", "dea Syria", "Syri"]
+    note: >-
+      Variant: against g12-1, where she is the daughter of Jupiter and
+      Dione. The goddess of the tale is the Syrian one. Stored
+      "Yenerem" is Venerem. The text is damaged before the last
+      sentence, and the editor moved "non edunt".
+
+silent:
+  - topic: names
+    how: "No by-name of the goddess is explained in the passages read, apart from \"the Syrian goddess\" (f197-1)."
+  - topic: festivals
+    how: "No festival in the search named above."

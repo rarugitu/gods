@@ -1,0 +1,855 @@
+# Vulcan. Approved by the checks in both languages, 2026-12-24.
+id: vulcan
+pantheon: roman
+type: god
+name:
+  en: Vulcan
+  pl: Wulkan
+original:
+  text: Volcanus
+  lang: la
+otherNames:
+  - text: Vulcanus
+    lang: la
+    cites:
+      - source: smith
+        passage: Vulcanus
+        volume: smith-3
+        pages: [1297]
+        quotes:
+          - text: "NUS, the Roman god of fire"
+  - text: Mulciber
+    lang: la
+    cites:
+      - source: fasti
+        passage: 6.626–627
+        volume: fasti-1
+        pages: [381]
+        quotes:
+          - text: "Mulciber himself rescued his son. For the father of Tullius was Vulcan"
+domains:
+  - domain: fire
+    cites:
+      - source: aeneid
+        passage: 8.414–423
+        volume: aeneid-2
+        pages: [101]
+        quotes:
+          - text: "the Lord of Fire rises from his soft couch to the work of his smithy"
+          - text: "the home of Vulcan and the land Vulcan’s by name"
+      - source: smith
+        passage: Vulcanus
+        volume: smith-3
+        pages: [1297]
+        quotes:
+          - text: "the Roman god of fire"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:e5926f4f4f665111
+  - domain: craft
+    cites:
+      - source: aeneid
+        passage: 8.370–403
+        volume: aeneid-2
+        pages: [97, 99, 101]
+        quotes:
+          - text: "addresses Vulcan"
+            page: 97
+          - text: "whatever care I can promise in my craft"
+            page: 99
+          - text: "with iron or molten electrum"
+            page: 101
+      - source: edition-notes
+        work: metamorphoses-2
+        passage: p. 500
+        volume: metamorphoses-2
+        pages: [510]
+        quotes:
+          - text: "he is the god of fire, the blacksmith god, very skilful in working in metals"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:107e96d9a218b760
+symbols:
+  - id: flame
+    name: { en: fire, pl: ogień }
+    cites:
+      - source: aeneid
+        passage: 5.662–663
+        volume: aeneid-1
+        pages: [517]
+        quotes:
+          - text: "free rein Vulcan riots amid thwarts and oars and hulls of painted pine"
+      - source: fasti
+        passage: 6.627–636
+        volume: fasti-1
+        pages: [381]
+        quotes:
+          - text: "the father of Tullius was Vulcan"
+          - text: "he touched the head of Servius with gleaming fire"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:62c64a9f36bb244d
+relatives:
+  - id: parent-juno
+    kind: parent
+    name: { en: Juno, pl: Junona }
+    ref: juno
+    cites:
+      - source: metamorphoses
+        passage: 4.173–174
+        volume: metamorphoses-1
+        pages: [211]
+        quotes:
+          - text: "Vulcan, Juno's son"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:6afd4f7a80686661
+  - id: parent-jupiter
+    kind: parent
+    name: { en: Jupiter, pl: Jowisz }
+    ref: jupiter
+    cites:
+      - source: edition-notes
+        work: metamorphoses-2
+        passage: p. 464
+        volume: metamorphoses-2
+        pages: [474]
+        quotes:
+          - text: "luppiter, the son of Saturn and Rhea (see Saturnius)"
+          - text: "wife, who is also his sister, is Juno, and his sons by her are Vulcan and Mars"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:44eae508953ecdae
+  - id: sibling-mars
+    kind: sibling
+    name: { en: Mars, pl: Mars }
+    ref: mars
+    cites:
+      - source: edition-notes
+        work: metamorphoses-2
+        passage: p. 464
+        volume: metamorphoses-2
+        pages: [474]
+        quotes:
+          - text: "luppiter, the son of Saturn and Rhea (see Saturnius)"
+          - text: "wife, who is also his sister, is Juno, and his sons by her are Vulcan and Mars"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:ffa6afa328f801f5
+  - id: consort-venus
+    kind: consort
+    name: { en: Venus, pl: Wenus }
+    ref: venus
+    cites:
+      - source: aeneid
+        passage: 8.370–377
+        volume: aeneid-2
+        pages: [97, 99]
+        quotes:
+          - text: "But Venus, her mother’s heart dismayed"
+            page: 97
+          - text: "addresses Vulcan, and in her golden nuptial chamber thus begins"
+            page: 97
+          - text: "dearest consort"
+            page: 99
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:a8155aabd477ccb9
+  - id: child-cacus
+    kind: child
+    name: { en: Cacus, pl: Kakus }
+    cites:
+      - source: aeneid
+        passage: 8.193–199
+        volume: aeneid-2
+        pages: [85, 87]
+        quotes:
+          - text: "the awful shape of half-human Cacus"
+            page: 85
+          - text: "This monster’s sire was Vulcan"
+            page: 87
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:aad97fffac6dba29
+  - id: child-caeculus
+    kind: child
+    name: { en: Caeculus, pl: Cekulus }
+    cites:
+      - source: aeneid
+        passage: 7.678–681
+        volume: aeneid-2
+        pages: [61, 63]
+        quotes:
+          - text: "Caeculus, the king who, as every age has believed"
+            page: 61
+          - text: "was born to Vulcan among the rural herds"
+            page: 63
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:381e572fdd5adc84
+  - id: child-servius
+    kind: child
+    name: { en: Servius Tullius, pl: Serwiusz Tuliusz }
+    cites:
+      - source: fasti
+        passage: 6.627–634
+        volume: fasti-1
+        pages: [381]
+        quotes:
+          - text: "the father of Tullius was Vulcan"
+          - text: "conceived Servius"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:82fe9e232f2271f2
+  - id: child-erichthonius
+    kind: child
+    name: { en: Erichthonius, pl: Erichtonios }
+    cites:
+      - source: edition-notes
+        work: metamorphoses-2
+        passage: p. 454
+        volume: metamorphoses-2
+        pages: [464]
+        quotes:
+          - text: "Erichthonius, a son of Vulcan"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:f6d7306cd9722e4e
+  - id: counterpart-hephaestus
+    kind: counterpart
+    name: { en: Hephaestus, pl: Hefajstos }
+    ref: greek/hephaestus
+    cites:
+      - source: smith
+        passage: Vulcanus
+        volume: smith-3
+        pages: [1297]
+        quotes:
+          - text: "related of the Greek Hephaestus to their own Vulcan, the two divinities having in the course of time been completely identified"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:62a578a3b2746feb
+image: vulcan-engraving-rijksmuseum
+summary:
+  - id: s1
+    text:
+      en: Vulcan is the Roman god of fire and of the smith's craft.
+      pl: "Wulkan jest rzymskim bogiem ognia i rzemiosła kowalskiego."
+    cites:
+      - source: aeneid
+        passage: 8.414–423
+        volume: aeneid-2
+        pages: [101]
+        quotes:
+          - text: "the Lord of Fire rises from his soft couch to the work of his smithy"
+          - text: "the home of Vulcan"
+      - source: edition-notes
+        work: metamorphoses-2
+        passage: p. 500
+        volume: metamorphoses-2
+        pages: [510]
+        quotes:
+          - text: "Vulcan, son of Juno"
+          - text: "he is the god of fire, the blacksmith god, very skilful in working in metals"
+      - source: smith
+        passage: Vulcanus
+        volume: smith-3
+        pages: [1297]
+        quotes:
+          - text: "the Roman god of fire"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:e405580e98ebee6d
+    flags:
+      - note: 'The sentence rests on group B alone and names no source (guide, section 5, rule 3). Recommended: keep the sentence and cite first Aeneid 8.414–423 (aeneid-2, scan page 101), "the Lord of Fire rises from his soft couch to the work of his smithy" and "the home of Vulcan".'
+        by: checker
+        date: 2026-12-24
+        status: resolved
+        answer: "Aeneid 8.414–423 is cited first; the sentence stays (standing rule of the owner, 2026-12-24)."
+  - id: s2
+    text:
+      en: He is a son of [[juno|Juno]] and the husband of [[venus|Venus]].
+      pl: "Jest synem [[juno|Junony]] i mężem [[venus|Wenus]]."
+    cites:
+      - source: aeneid
+        passage: 8.370–377
+        volume: aeneid-2
+        pages: [97, 99]
+        quotes:
+          - text: "But Venus, her mother’s heart dismayed"
+            page: 97
+          - text: "addresses Vulcan, and in her golden nuptial chamber thus begins"
+            page: 97
+          - text: "dearest consort"
+            page: 99
+      - source: metamorphoses
+        passage: 4.173–174
+        volume: metamorphoses-1
+        pages: [211]
+        quotes:
+          - text: "Vulcan, Juno's son"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:b05373ea2ae29e0e
+  - id: s3
+    text:
+      en: According to Smith's *Dictionary*, Roman poets tell of him all the stories of the Greek [[greek/hephaestus|Hephaestus]].
+      pl: "Według *Słownika* Smitha rzymscy poeci opowiadają o nim wszystkie historie greckiego [[greek/hephaestus|Hefajstosa]]."
+    cites:
+      - source: smith
+        passage: Vulcanus
+        volume: smith-3
+        pages: [1297]
+        quotes:
+          - text: "The Roman poets transfer all the stories which are related of the Greek Hephaestus to their own Vulcan"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:32835789194d1f03
+myths:
+  - id: arms
+    title:
+      en: The arms of Aeneas
+      pl: Oręż Eneasza
+    claims:
+      - id: arms-1
+        text:
+          en: In Virgil's *Aeneid*, Venus fears for her son, the hero [[glossary:aeneas|Aeneas]], who faces enemies in Italy.
+          pl: "W *Eneidzie* Wergiliusza Wenus boi się o swojego syna, herosa [[glossary:aeneas|Eneasza]], któremu w Italii grożą wrogowie."
+        cites:
+          - source: aeneid
+            passage: 8.370–386
+            volume: aeneid-2
+            pages: [97, 99]
+            quotes:
+              - text: "But Venus, her mother’s heart dismayed by no idle fear, moved by the threats and stern uprising of the Laurentes"
+                page: 97
+              - text: "Aeneas’ sore distress"
+                page: 99
+              - text: "he has set foot in the Rutulian borders"
+                page: 99
+          - source: edition-notes
+            work: metamorphoses-2
+            passage: p. 497
+            volume: metamorphoses-2
+            pages: [507]
+            quotes:
+              - text: "Turnus, a king of the Rutuli in Italy, who opposes the peaceful entrance of Aeneas into Latium"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:c3b530cf7ac9deef
+      - id: arms-2
+        text:
+          en: She asks Vulcan to make arms for him, and embraces her husband when he hesitates.
+          pl: "Prosi Wulkana, by wykuł dla Eneasza oręż, a gdy mąż się waha, obejmuje go."
+        cites:
+          - source: aeneid
+            passage: 8.372–388
+            volume: aeneid-2
+            pages: [97, 99]
+            quotes:
+              - text: "addresses Vulcan"
+                page: 97
+              - text: "ask arms of the deity I revere, a mother for her son"
+                page: 99
+              - text: "as he falters, throws her snowy arms round about him"
+                page: 99
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:74147c27dbb4ae17
+      - id: arms-3
+        text:
+          en: Overcome by love, he promises her all that his craft can do.
+          pl: "Pokonany przez miłość, Wulkan obiecuje jej wszystko, co może zdziałać swoim kunsztem."
+        cites:
+          - source: aeneid
+            passage: 8.394–403
+            volume: aeneid-2
+            pages: [99, 101]
+            quotes:
+              - text: "Then spoke her lord, enchained by immortal love"
+                page: 99
+              - text: "whatever care I can promise in my craft"
+                page: 99
+              - text: "with iron or molten electrum, whatever fire and air may avail"
+                page: 101
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:e799cd3c8805bc38
+      - id: arms-4
+        text:
+          en: That night he goes down to his smithy, a cave under a smoking island near Sicily.
+          pl: "Tej nocy schodzi do swojej kuźni, jaskini pod dymiącą wyspą w pobliżu Sycylii."
+        cites:
+          - source: aeneid
+            passage: 8.407–423
+            volume: aeneid-2
+            pages: [101]
+            quotes:
+              - text: "in the mid career of now waning night"
+              - text: "the Lord of Fire rises from his soft couch to the work of his smithy"
+              - text: "Hard by the Sicanian coast and Aeolian Lipare rises an island, steep with smoking rocks. Beneath it thunders a cave"
+              - text: "the home of Vulcan and the land Vulcan’s by name"
+          - source: edition-notes
+            work: metamorphoses-2
+            passage: p. 491
+            volume: metamorphoses-2
+            pages: [501]
+            quotes:
+              - text: "Sicania, a name for Sicily"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:7af16e384c56537a
+      - id: arms-5
+        text:
+          en: There he tells the [[glossary:cyclopes|Cyclopes]], who are forging iron, to put their work aside and make these arms.
+          pl: "Tam każe [[glossary:cyclopes|Cyklopom]], którzy kują żelazo, odłożyć pracę i wykonać ten oręż."
+        cites:
+          - source: aeneid
+            passage: 8.422–424
+            volume: aeneid-2
+            pages: [101]
+            quotes:
+              - text: "the home of Vulcan and the land Vulcan’s by name"
+              - text: "vast cave the Cyclopes were forging iron"
+          - source: aeneid
+            passage: 8.439–441
+            volume: aeneid-2
+            pages: [103]
+            quotes:
+              - text: "take hence your tasks begun, Cyclopes of Aetna"
+              - text: "Arms for a brave warrior must ye make."
+                shown:
+                  en: {}
+          - source: eneida
+            passage: "8.453"
+            volume: eneida
+            pages: [286]
+            quotes:
+              - text: "Dzielnemu mężu, zbroią trzeba się przysłużyć."
+                shown:
+                  pl:
+                    text: Dzielnemu mężu zbroją trzeba się przysłużyć.
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:245541c1db71cad0
+      - id: arms-6
+        text:
+          en: On the shield he pictures the story of Italy and the triumphs of Rome, for he knows the future.
+          pl: "Na tarczy przedstawia dzieje Italii i triumfy Rzymu, ponieważ zna przyszłość."
+        cites:
+          - source: aeneid
+            passage: 8.626–629
+            volume: aeneid-2
+            pages: [115]
+            quotes:
+              - text: "There the story of Italy and the triumphs of Rome had the Lord of Fire fashioned, not unversed in prophecy, or unknowing of the age to come"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:1af77d7444174624
+      - id: arms-7
+        text:
+          en: Aeneas takes up the shield with joy, though he does not know the deeds that it shows.
+          pl: "Eneasz z radością bierze tarczę, choć nie zna czynów, które są na niej ukazane."
+        cites:
+          - source: aeneid
+            passage: 8.617–619
+            volume: aeneid-2
+            pages: [115]
+            quotes:
+              - text: "He, rejoicing in the divine gift"
+          - source: aeneid
+            passage: 8.729–731
+            volume: aeneid-2
+            pages: [123]
+            quotes:
+              - text: "Such sights he admires on the shield of Vulcan, his mother’s gift, and, though he knows not the deeds, he rejoices in their portraiture, uplifting on his shoulder"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:f04f6dd514f5764b
+  - id: servius
+    title:
+      en: The king born from the hearth
+      pl: Król zrodzony z domowego ogniska
+    claims:
+      - id: servius-1
+        text:
+          en: In Ovid's *Fasti*, Tanaquil, a queen of Rome, orders her captive Ocresia to pour wine on the hearth and sit down there.
+          pl: "W *Fasti* Owidiusza Tanakwil, królowa Rzymu, każe swojej brance Okrezji wylać wino na domowe ognisko i usiąść przy nim."
+        cites:
+          - source: fasti
+            passage: 6.629–634
+            volume: fasti-1
+            pages: [381]
+            quotes:
+              - text: "Tanaquil ordered Ocresia to pour"
+              - text: "wine on the hearth"
+              - text: "Ordered by her mistress, the captive Ocresia sat down at the hearth"
+          - source: livy
+            work: history
+            passage: 1.39.2–3
+            volume: livy-1
+            pages: [179]
+            quotes:
+              - text: "brought the king and queen to the place"
+              - text: "taking her husband aside, Tanaquil said"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:5589914bb74fa3b8
+      - id: servius-2
+        text:
+          en: There Ocresia conceives Servius Tullius, a later king of Rome, and Vulcan is the father.
+          pl: "Tam Okrezja poczyna Serwiusza Tuliusza, późniejszego króla Rzymu, a ojcem jest Wulkan."
+        cites:
+          - source: fasti
+            passage: 6.623–634
+            volume: fasti-1
+            pages: [379, 381]
+            quotes:
+              - text: "king in our city"
+                page: 379
+              - text: "the father of Tullius was Vulcan"
+                page: 381
+              - text: "sat down at the hearth. She conceived Servius"
+                page: 381
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:447b1753dcf5d095
+      - id: servius-3
+        text:
+          en: As a sign of this, the god touches the head of Servius with fire, and a flame blazes on his hair.
+          pl: "Na znak tego bóg dotyka ogniem głowy Serwiusza, a na włosach syna rozpala się płomień."
+        cites:
+          - source: fasti
+            passage: 6.627–636
+            volume: fasti-1
+            pages: [381]
+            quotes:
+              - text: "the father of Tullius was Vulcan"
+              - text: "His begetter gave a token of his paternity when he touched the head of Servius with gleaming fire, and when on the king’s hair there blazed a cap of flame"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:ba3a9a4c7dbe389f
+      - id: servius-4
+        text:
+          en: When a temple with a statue of Servius burns, Vulcan saves the statue of his son.
+          pl: "Gdy płonie świątynia z posągiem Serwiusza, Wulkan ratuje posąg swojego syna."
+        cites:
+          - source: fasti
+            passage: 6.625–627
+            volume: fasti-1
+            pages: [381]
+            quotes:
+              - text: "This temple was once burnt, yet the fire spared the statue: Mulciber himself rescued his son. For the father of Tullius was Vulcan"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:556a962f63ca59d2
+  - id: caeculus
+    title:
+      en: Caeculus and the sign of fire
+      pl: Cekulus i znak ognia
+    claims:
+      - id: caeculus-1
+        text:
+          en: Smith's *Dictionary* tells of a woman who sits by the hearth when a spark falls into her lap, and so she becomes a mother.
+          pl: "*Słownik* Smitha opowiada o kobiecie, która siedzi przy domowym ognisku, gdy na kolana spada jej iskra, i w ten sposób zostaje matką."
+        cites:
+          - source: smith
+            passage: Caeculus
+            volume: smith-1
+            pages: [549]
+            quotes:
+              - text: "while she was sitting by the fire of the hearth, a spark fell into her lap, whereby"
+              - text: "she became the mother of a son"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:0ae2fccc92566fb7
+      - id: caeculus-2
+        text:
+          en: She abandons her son Caeculus, and girls find him lying beside a fire.
+          pl: "Kobieta porzuca swojego syna Cekulusa, a dziewczęta znajdują go leżącego obok ognia."
+        cites:
+          - source: smith
+            passage: Caeculus
+            volume: smith-1
+            pages: [549]
+            quotes:
+              - text: "whom she exposed near the temple of Jupiter. Here the infant was found, lying by the side of a fire, by maidens"
+              - text: "This child was Caeculus"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:96b79bf8804ff96f
+      - id: caeculus-3
+        text:
+          en: As a man, he builds the town of Praeneste and calls on people to settle there, saying that he is Vulcan's son.
+          pl: "Gdy Cekulus dorasta, buduje miasto Preneste i wzywa ludzi, by się tam osiedlili, mówiąc, że jest synem Wulkana."
+        cites:
+          - source: aeneid
+            passage: 7.678–681
+            volume: aeneid-2
+            pages: [61, 63]
+            quotes:
+              - text: "the founder of Praeneste’s city"
+                page: 61
+              - text: "was born to Vulcan among the rural herds"
+                page: 63
+          - source: smith
+            passage: Caeculus
+            volume: smith-1
+            pages: [549]
+            quotes:
+              - text: "built the town of Prae-neste"
+              - text: "he called upon them to settle in the newly built town, and he gave weight to his demand by declaring that he was a son of Vulcan"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:c11aeaa65ec5e223
+      - id: caeculus-4
+        text:
+          en: They do not believe him until he prays to Vulcan and a bright flame surrounds the whole crowd.
+          pl: "Ludzie mu nie wierzą, dopóki nie pomodli się do Wulkana i jasny płomień nie otoczy całego tłumu."
+        cites:
+          - source: smith
+            passage: Caeculus
+            volume: smith-1
+            pages: [549]
+            quotes:
+              - text: "when the people disbelieved his assertions, he prayed Vulcan to send a sign, whereupon the whole assembly was surrounded by a bright flame"
+              - text: "induced the people to recognize him as the son of Vulcan, and to settle at Praeneste"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:3caa41a34965debd
+  - id: shared
+    title:
+      en: Shared myths
+      pl: Wspólne mity
+    claims:
+      - id: shared-1
+        text:
+          en: Ovid tells how Vulcan catches Venus and [[mars|Mars]] in a net; it is told on the page of [[greek/hephaestus|Hephaestus]].
+          pl: "Owidiusz opowiada, jak Wulkan chwyta Wenus i [[mars|Marsa]] w sieć; można o tym przeczytać na stronie [[greek/hephaestus|Hefajstosa]]."
+        cites:
+          - source: metamorphoses
+            passage: 4.171–187
+            volume: metamorphoses-1
+            pages: [211]
+            quotes:
+              - text: "see the shame of Mars and Venus"
+              - text: "Straightway he fashioned a net of fine links of bronze"
+              - text: "Straight-way Vulcan, the Lemnian, opened wide the ivory doors"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:e43e026aa4a8e795
+      - id: shared-2
+        text:
+          en: Virgil mentions the armour that Vulcan makes for the hero [[glossary:achilles|Achilles]]; the story is told on the page of [[greek/hephaestus|Hephaestus]].
+          pl: "Wergiliusz wspomina zbroję, którą Wulkan wykuwa dla herosa [[glossary:achilles|Achillesa]]; można o tym przeczytać na stronie [[greek/hephaestus|Hefajstosa]]."
+        cites:
+          - source: aeneid
+            passage: 11.438–440
+            volume: aeneid-2
+            pages: [277]
+            quotes:
+              - text: "even though he match the great Achilles and don like armour, wrought by Vulean’s hands"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:d609522a0ca73e39
+        flags:
+          - note: 'The sentence names no author, and "that page" is no link. Recommended: Virgil mentions the armour that Vulcan makes for the hero [[glossary:achilles|Achilles]]; the story is told on the page of [[greek/hephaestus|Hephaestus]].'
+            by: checker
+            date: 2026-12-24
+            status: resolved
+            answer: "The recommended sentence is taken (standing rule of the owner, 2026-12-24)."
+variants:
+  - id: v-servius
+    of: servius-2
+    title:
+      en: The father of King Servius
+      pl: Ojciec króla Serwiusza
+    claims:
+      - id: v-servius-1
+        text:
+          en: Livy follows those who say that the father of King Servius Tullius is a mortal, the chief man of the town of Corniculum.
+          pl: "Liwiusz przychyla się do zdania tych, według których ojcem króla Serwiusza Tuliusza jest śmiertelnik, najważniejszy człowiek w mieście Kornikulum."
+        cites:
+          - source: livy
+            work: history
+            passage: 1.39.5
+            volume: livy-1
+            pages: [181]
+            quotes:
+              - text: "I am rather of the opinion of those who say, that on the capture of Corniculum, when Servius Tullius, the chief man of that city, had been slain, his wife, who was great with child"
+              - text: "had brought forth her child at Rome"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:67f052eac5af9af0
+        flags:
+          - note: 'A variant is read by itself, and "another account" points to nothing there. Recommended: Livy follows those who say that the father of King Servius Tullius is a mortal, the chief man of the town of Corniculum.'
+            by: checker
+            date: 2026-12-24
+            status: resolved
+            answer: "The recommended sentence is taken (standing rule of the owner, 2026-12-24)."
+  - id: v-birth
+    of: parent-jupiter
+    title:
+      en: Born without a father
+      pl: Zrodzony bez ojca
+    claims:
+      - id: v-birth-1
+        text:
+          en: The lists of families of the gods in Hyginus say that Juno had Vulcan without a father.
+          pl: "Spisy boskich rodów u Hyginusa podają, że Junona urodziła Wulkana bez ojca."
+        cites:
+          - source: hyginus
+            work: genealogies
+            passage: p. 12
+            volume: hyginus
+            pages: [74]
+            quotes:
+              - text: "ex lunone sine patre Vulcanus"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:e1ba2c0375879a05
+sections:
+  - kind: worship
+    claims:
+      - id: worship-1
+        text:
+          en: According to Smith's *Dictionary*, a temple of Vulcan is said to have stood in Rome as early as the time of King [[glossary:romulus|Romulus]].
+          pl: "Według *Słownika* Smitha świątynia Wulkana miała stać w Rzymie już w czasach króla [[glossary:romulus|Romulusa]]."
+        cites:
+          - source: smith
+            passage: Vulcanus
+            volume: smith-3
+            pages: [1297]
+            quotes:
+              - text: "a temple is said to have been erected to him close by the comitiura as early as the time of Romulus and Tatius"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:1899b12856002462
+      - id: worship-2
+        text:
+          en: Livy writes that Tarquinius, a king of Rome, burnt a huge pile of arms taken in war to fulfil a vow to Vulcan.
+          pl: "Liwiusz pisze, że Tarkwiniusz, król Rzymu, spalił ogromny stos oręża zdobytego na wojnie, by wypełnić ślub złożony Wulkanowi."
+        cites:
+          - source: livy
+            work: history
+            passage: 1.37.5
+            volume: livy-1
+            pages: [175]
+            quotes:
+              - text: "Tarquinius thought it proper to follow up his victory"
+              - text: "making a huge pile of the captured arms and setting fire to it, in fulfilment of a vow to Vulcan"
+          - source: livy
+            work: history
+            passage: 1.40.1
+            volume: livy-1
+            pages: [181]
+            quotes:
+              - text: "Tarquinius had begun to reign"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:0f37b5d996dd8e54
+  - kind: festivals
+    claims:
+      - id: festivals-1
+        text:
+          en: According to Smith, Vulcan's great festival, the Vulcanalia, was celebrated on 23 August.
+          pl: "Według Smitha wielkie święto Wulkana, Wulkanalia, obchodzono 23 sierpnia."
+        cites:
+          - source: smith
+            passage: Vulcanus
+            volume: smith-3
+            pages: [1297]
+            quotes:
+              - text: "his great festival was called Vulcanalia, and was celebrated on the 23d of August"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:39234afcae860e9b
+      - id: festivals-2
+        text:
+          en: Ovid gives Vulcan another day, the Tubilustria in May, when the trumpets that he makes were cleansed.
+          pl: "Owidiusz przypisuje temu bogu inny dzień, Tubilustria w maju, kiedy oczyszczano trąby, które wyrabia Wulkan."
+        cites:
+          - source: fasti
+            passage: "5.1"
+            volume: fasti-1
+            pages: [287]
+            quotes:
+              - text: "the name of the month of May"
+          - source: fasti
+            passage: 5.725–726
+            volume: fasti-1
+            pages: [335]
+            quotes:
+              - text: "The next day belongs to Vulcan ; they call it Tubilustria."
+              - text: "The trumpets which he makes are then cleansed and purified."
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:8afe17a4b7dde50a
+flags:
+  - note: "Polish names that the guide does not list: Kakus, Cekulus, Serwiusz Tulliusz, Tanakwil, Okrezja, Preneste, Kornikulum, Wulkanalia, Tubilustria. Which forms? Recommended: these; Tanakwil, Preneste and Kornikulum are not declined. Kakus also stands in Dmochowski’s *Eneida*. “Arms” is „oręż” for Aeneas, as on the page of Venus, and „zbroja” for Achilles, as on the page of Hephaestus."
+    by: translator
+    lang: pl
+    date: 2026-12-24
+    status: resolved
+    answer: "These forms are taken; later Roman pages follow them (standing rule of the owner, 2026-12-24)."
+  - note: "Servius Tullius: „Serwiusz Tulliusz”, as the flag above has it, or „Serwiusz Tuliusz”, as on the page of Diana? Recommended: „Serwiusz Tuliusz” on every page, the usual form in Polish books on Rome."
+    by: checker
+    lang: pl
+    date: 2026-12-24
+    status: resolved
+    answer: "„Serwiusz Tuliusz”, which replaces the form in the flag above (standing rule of the owner, 2026-12-24)."
+checked:
+  en:
+    date: 2026-12-24
+    fingerprint: sha256:0906c0d6c4f6fb463046f6c73cc3237bc2c56f536dfc66189d8e35b9d11d3e87
+  pl:
+    date: 2026-12-24
+    fingerprint: sha256:be0289e57fb4e4116ee1a4c0c1f38cd75ec318d9f648f6d2baeb253eafbb5fff
+    of: sha256:35d24255b6f2afea7994e007282b4921af4b3ce576132310f8da335daffd3867
+approvals:
+  en:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:0906c0d6c4f6fb463046f6c73cc3237bc2c56f536dfc66189d8e35b9d11d3e87
+  pl:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:be0289e57fb4e4116ee1a4c0c1f38cd75ec318d9f648f6d2baeb253eafbb5fff
